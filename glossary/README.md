@@ -1,0 +1,22 @@
+# Glosario inicial
+
+- **Fracciones y combinaciones**: Una fracción a/b representa a partes de b, con b distinto de cero. Para sumar se utiliza denominador común. C(n,k)=n!/(k!(n-k)!) cuenta subconjuntos sin orden.
+- **Intersecciones de conjuntos**: Si dos subconjuntos de tamaño k se extraen de n, la probabilidad de intersección j es C(k,j) C(n-k,k-j)/C(n,k). j es el tamaño común.
+- **Frecuencias y equiprobabilidad**: En un dado uniforme P(X=i)=1/6. La frecuencia observada es f_i/N y no tiene que ser igual al valor teórico.
+- **Distribución Poisson**: P(X=k)=exp(-lambda) lambda^k/k!, lambda es la media de eventos en el intervalo. Supone un modelo de recuento; no implica independencia entre marcadores reales.
+- **Softmax**: p_i=exp(s_i)/sum_j exp(s_j). s_i es una puntuación real; p_i no garantiza calibración. Restar el máximo evita desbordamiento.
+- **Cobertura de pruebas**: Una colección de bloques cubre interacciones t cuando cada subconjunto de t aparece al menos una vez. C(n,t)/C(k,t) da una cota inferior redondeada.
+- **Rachas y aleatoriedad**: Una racha es una subsecuencia maximal de símbolos iguales. Frecuencias y rachas pueden detectar algunas anomalías, no demostrar seguridad criptográfica.
+- **Caos determinista**: El mapa logístico x(t+1)=r*x(t)*(1-x(t)) es determinista y puede ser muy sensible a condiciones iniciales.
+- **Cuantiles y colas**: El cuantil q95 de una distribución de pérdidas delimita aproximadamente el 95% inferior. La media de cola cuantifica severidad en los valores extremos; su definición discreta requiere cuidado.
+- **RTP y margen**: RTP=retorno esperado/volumen; margen teórico=1-RTP. No confundir con ingresos netos ni garantía de resultado.
+- **Probabilidades de un mercado ficticio**: Para dos eventos exhaustivos y excluyentes, p1+p2=1. En mercados reales el precio puede incorporar comisiones, liquidez y sesgos.
+- **Búsqueda de expresiones**: Se compara una familia de expresiones y se minimiza el error cuadrático sobre datos de entrenamiento. Debe usarse evidencia separada para comprobar extrapolación.
+- **Regla de Born**: Un qubit puro a|0>+b|1> exige |a|²+|b|²=1. La medición devuelve probabilidades dadas por módulos cuadrados.
+- **Verificación y prueba**: Verificar una identidad sobre valores finitos no es demostrarla para todos los naturales. La identidad de Pascal se prueba separando subconjuntos que contienen un elemento fijo de aquellos que no.
+- **Comparación regulatoria**: Aumentar n con k fijo aumenta C(n,k); no prueba el motivo de una reforma. Separar hecho, vigencia y causalidad.
+- **Cotas y reconstrucción**: Cada bloque de k elementos cubre C(k,t) subconjuntos; contar incidencias da la cota ceil(C(n,t)/C(k,t)). Solapamientos pueden exigir más bloques.
+- **Comparar algoritmos**: Verificar equivalencia antes de medir tiempo. Registrar tamaño de entrada, versiones, calentamiento y repeticiones.
+- **Independencia y sesgos**: Si A y B son independientes, P(A|B)=P(A). Una racha no altera la probabilidad siguiente en una moneda justa independiente.
+- **Brier y calibración**: Brier=promedio de (p-y)^2 con y binario. Menor es mejor para el mismo conjunto de evaluación; no prueba generalización.
+- **Proveniencia y revisión**: Una huella SHA-256 verifica igualdad de bytes respecto de una referencia confiable; no certifica la veracidad del contenido. Registrar autor, fuente, versión y evidencia.

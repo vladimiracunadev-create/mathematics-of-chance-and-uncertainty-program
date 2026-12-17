@@ -1,0 +1,3228 @@
+[
+  {
+    "id": "01",
+    "title": "Aritmética",
+    "previous": 20,
+    "active": 20,
+    "added": 10,
+    "rationale": "La aritmética debe enseñar magnitudes y errores antes de modelar dinero y probabilidades.",
+    "prerequisites": [],
+    "topics_added": [
+      "Recta numérica y orden",
+      "Signos y valor absoluto",
+      "Equivalencia de fracciones y simplificación",
+      "Conversión de unidades",
+      "Porcentajes sucesivos y puntos porcentuales",
+      "Notación científica",
+      "Redondeo y cifras significativas",
+      "Cálculo mental y control de plausibilidad",
+      "Tasas por unidad y escalas",
+      "Aritmética exacta frente a coma flotante"
+    ]
+  },
+  {
+    "id": "02",
+    "title": "Álgebra elemental",
+    "previous": 20,
+    "active": 21,
+    "added": 11,
+    "rationale": "Separar el lenguaje algebraico de los problemas inversos y de la interpretación gráfica.",
+    "prerequisites": [
+      "01"
+    ],
+    "topics_added": [
+      "Expresiones equivalentes y propiedades",
+      "Identidades notables",
+      "Ecuaciones con fracciones",
+      "Sistemas incompatibles e indeterminados",
+      "Intervalos y valor absoluto",
+      "Inecuaciones racionales",
+      "Funciones por tramos",
+      "Exponenciales y logaritmos",
+      "Modelos de crecimiento y decrecimiento",
+      "Cambio de variable y despeje de fórmulas",
+      "Análisis dimensional de ecuaciones"
+    ]
+  },
+  {
+    "id": "03",
+    "title": "Funciones y cálculo",
+    "previous": 20,
+    "active": 28,
+    "added": 18,
+    "rationale": "El cálculo requiere una cadena de conceptos y una introducción multivariable que será usada en optimización.",
+    "prerequisites": [
+      "02"
+    ],
+    "topics_added": [
+      "Gráficas y transformaciones",
+      "Sucesiones y límites de sucesiones",
+      "Límites laterales e infinitos",
+      "Teorema del valor intermedio",
+      "Reglas de derivación y cadena",
+      "Derivación implícita",
+      "Teorema del valor medio",
+      "Extremos y concavidad",
+      "Integral de Riemann",
+      "Teorema fundamental del cálculo",
+      "Integración por sustitución y partes",
+      "Integrales impropias",
+      "Series de potencias y radio de convergencia",
+      "Funciones multivariables",
+      "Derivadas parciales y gradiente",
+      "Hessiano y aproximación local",
+      "Integración múltiple",
+      "Jacobianos y cambios de variables"
+    ]
+  },
+  {
+    "id": "04",
+    "title": "Álgebra lineal",
+    "previous": 20,
+    "active": 26,
+    "added": 16,
+    "rationale": "Ampliar las herramientas para estadística, optimización y circuitos cuánticos, no solo operaciones matriciales.",
+    "prerequisites": [
+      "02"
+    ],
+    "topics_added": [
+      "Espacios vectoriales y subespacios",
+      "Independencia lineal y bases",
+      "Transformaciones lineales",
+      "Núcleo e imagen",
+      "Eliminación gaussiana",
+      "Matrices inversas y condicionamiento",
+      "Proyecciones y mínimos cuadrados",
+      "Gram-Schmidt y QR",
+      "Diagonalización",
+      "Matrices simétricas y espectrales",
+      "Matrices positivas semidefinidas",
+      "Números y espacios complejos",
+      "Producto tensorial",
+      "Descomposición LU",
+      "Normas inducidas y error numérico",
+      "Matrices dispersas"
+    ]
+  },
+  {
+    "id": "05",
+    "title": "Lógica y demostración",
+    "previous": 20,
+    "active": 22,
+    "added": 12,
+    "rationale": "La demostración debe distinguir evidencia empírica y certeza lógica, antes de verificar algoritmos.",
+    "prerequisites": [
+      "02"
+    ],
+    "topics_added": [
+      "Tablas de verdad",
+      "Equivalencias y leyes de De Morgan",
+      "Cuantificadores negados",
+      "Demostración directa",
+      "Existencia y unicidad",
+      "Inducción estructural",
+      "Demostración por casos",
+      "Principio del buen orden",
+      "Errores lógicos y circularidad",
+      "Conjetura frente a teorema",
+      "Demostraciones asistidas por computador",
+      "Lectura y crítica de una prueba"
+    ]
+  },
+  {
+    "id": "06",
+    "title": "Conjuntos y relaciones",
+    "previous": 20,
+    "active": 21,
+    "added": 11,
+    "rationale": "Las relaciones y cardinalidades fundamentan diseños combinatorios y eventos medibles.",
+    "prerequisites": [
+      "05"
+    ],
+    "topics_added": [
+      "Familias indexadas de conjuntos",
+      "Particiones y clases de equivalencia",
+      "Álgebra de conjuntos",
+      "Diagramas de Venn y límites",
+      "Funciones inyectivas y sobreyectivas",
+      "Biyecciones",
+      "Conjuntos numerables",
+      "Conjunto potencia",
+      "Órdenes parciales y diagramas de Hasse",
+      "Conjuntos no numerables",
+      "Relaciones de incidencia"
+    ]
+  },
+  {
+    "id": "07",
+    "title": "Teoría de números",
+    "previous": 20,
+    "active": 24,
+    "added": 14,
+    "rationale": "La teoría de números conecta razonamiento discreto con criptografía; no requiere aún criptografía aplicada.",
+    "prerequisites": [
+      "05",
+      "06"
+    ],
+    "topics_added": [
+      "Teorema fundamental de la aritmética",
+      "Algoritmo de Euclides extendido",
+      "Identidad de Bézout",
+      "Inversos modulares",
+      "Teorema chino del resto",
+      "Exponenciación modular",
+      "Función totiente",
+      "Pequeño teorema de Fermat y sus hipótesis",
+      "Orden multiplicativo",
+      "Residuos cuadráticos",
+      "Pruebas probabilísticas de primalidad",
+      "Criba de Eratóstenes",
+      "Diferencia entre factorización y primalidad",
+      "Aplicaciones criptográficas y supuestos"
+    ]
+  },
+  {
+    "id": "08",
+    "title": "Grafos",
+    "previous": 20,
+    "active": 24,
+    "added": 14,
+    "rationale": "Modelar relaciones, redes y restricciones con algoritmos verificables.",
+    "prerequisites": [
+      "06"
+    ],
+    "topics_added": [
+      "Grafos dirigidos y ponderados",
+      "Matrices de adyacencia e incidencia",
+      "BFS y DFS",
+      "Distancias y caminos mínimos",
+      "Árboles generadores",
+      "DAG y orden topológico",
+      "Ciclos eulerianos y hamiltonianos",
+      "Componentes fuertemente conexas",
+      "Cortes y conectividad",
+      "Teorema flujo máximo corte mínimo",
+      "Teorema de Hall",
+      "Grafos aleatorios",
+      "Redes de dependencias curriculares",
+      "Complejidad de coloreo"
+    ]
+  },
+  {
+    "id": "09",
+    "title": "Recurrencias",
+    "previous": 20,
+    "active": 20,
+    "added": 10,
+    "rationale": "Diferenciar fórmulas recurrentes, implementación y costos, enlazando a conteo avanzado.",
+    "prerequisites": [
+      "05",
+      "06"
+    ],
+    "topics_added": [
+      "Ecuaciones características",
+      "Recurrencias no homogéneas",
+      "Recurrencias de divide y vencerás",
+      "Teorema maestro y límites",
+      "Tabulación de estados",
+      "Reconstrucción de soluciones",
+      "Recurrencias matriciales",
+      "Series generadoras ordinarias y exponenciales",
+      "Convergencia de sucesiones recursivas",
+      "Verificación de casos base"
+    ]
+  },
+  {
+    "id": "10",
+    "title": "Complejidad discreta",
+    "previous": 20,
+    "active": 25,
+    "added": 15,
+    "rationale": "La dificultad de cálculo no es igual a la imposibilidad matemática ni predictiva.",
+    "prerequisites": [
+      "05",
+      "09"
+    ],
+    "topics_added": [
+      "Modelo RAM y modelo de Turing",
+      "Complejidad de peor caso y promedio",
+      "Complejidad parametrizada",
+      "Problemas de decisión y optimización",
+      "Certificados verificables",
+      "Reducciones polinómicas",
+      "Teorema de Cook-Levin",
+      "NP-dureza",
+      "Clases PSPACE y BPP",
+      "Algoritmos de aproximación",
+      "Costos de entrada y salida",
+      "Complejidad de consultas",
+      "Límites inferiores",
+      "Decidibilidad e indecidibilidad",
+      "Diferencia entre P versus NP y azar"
+    ]
+  },
+  {
+    "id": "11",
+    "title": "Conteo básico",
+    "previous": 20,
+    "active": 23,
+    "added": 13,
+    "rationale": "Antes de condensar combinaciones, aprender a reconocer qué se cuenta y qué queda fuera.",
+    "prerequisites": [
+      "01",
+      "06"
+    ],
+    "topics_added": [
+      "Principio de biyección",
+      "Orden con y sin reemplazo",
+      "Selección sin orden",
+      "Conteo de arreglos con elementos repetidos",
+      "Coeficientes multinomiales",
+      "Identidades de Pascal y Vandermonde",
+      "Estrellas y barras",
+      "Conteo por complemento",
+      "Doble conteo",
+      "Enumeración lexicográfica",
+      "Muestreo uniforme de combinaciones",
+      "Verificación de conteos pequeños",
+      "Crecimiento de C(n,k) con k fijo y variable"
+    ]
+  },
+  {
+    "id": "12",
+    "title": "Conteo avanzado",
+    "previous": 20,
+    "active": 24,
+    "added": 14,
+    "rationale": "Ampliar métodos de conteo con simetrías, recurrencias y análisis de casos.",
+    "prerequisites": [
+      "09",
+      "11"
+    ],
+    "topics_added": [
+      "Inclusión-exclusión generalizada",
+      "Identidades por doble conteo",
+      "Funciones generadoras exponenciales",
+      "Particiones restringidas",
+      "Números de Bell",
+      "Permutaciones con ciclos",
+      "Caminos de Dyck",
+      "Acciones de grupos",
+      "Lema de Burnside con ejemplos",
+      "Índice de ciclos",
+      "Conteo de configuraciones equivalentes",
+      "Conteo asintótico",
+      "Método probabilístico introductorio",
+      "Conteo exacto versus aproximado"
+    ]
+  },
+  {
+    "id": "13",
+    "title": "Cobertura combinatoria",
+    "previous": 20,
+    "active": 30,
+    "added": 20,
+    "rationale": "Es el núcleo de cobertura: enseñar definiciones, cotas, construcciones y certificados en profundidad.",
+    "prerequisites": [
+      "08",
+      "11"
+    ],
+    "topics_added": [
+      "Notación C(v,k,t) y cuantificadores",
+      "Diferencia entre packing y covering",
+      "Cotas de conteo y redondeo",
+      "Recurrencia de Schönheim y ejemplos",
+      "Cotas superiores constructivas",
+      "Diseños de Steiner",
+      "Diseños de bloques incompletos balanceados",
+      "Complementos y dualidad de incidencia",
+      "Cobertura de fuerza variable",
+      "Reducción a set cover",
+      "Construcción codiciosa sobre instancias sintéticas",
+      "Búsqueda exacta para instancias pequeñas",
+      "Eliminación de simetrías",
+      "Certificado de cobertura y contraejemplo",
+      "Verificación bitset",
+      "Cobertura parcial y métricas",
+      "Coste de almacenamiento y generación",
+      "Diseños resilientes a fallos",
+      "Comparación con tablas de cobertura publicadas",
+      "Aplicación a pruebas de software y diseño experimental"
+    ]
+  },
+  {
+    "id": "14",
+    "title": "Condensación combinatoria",
+    "previous": 20,
+    "active": 26,
+    "added": 16,
+    "rationale": "Reconstruir el método histórico como hipótesis contrastable, sin confundirlo con predicción o garantía económica.",
+    "prerequisites": [
+      "13",
+      "16"
+    ],
+    "topics_added": [
+      "Cronología documentada de Mandel",
+      "Separación del método rumano y las compras exhaustivas",
+      "Lectura crítica de la reconstrucción de Stömmer",
+      "Interpretación de C(15,6,5)",
+      "Hipótesis de inclusión de subconjuntos",
+      "Cobertura condicional frente a incondicional",
+      "Probabilidad de pertenecer a un universo reducido",
+      "Garantías de aciertos parciales y límites",
+      "Diferencia entre cubrir y acertar",
+      "Comparación con diseños de cobertura clásicos",
+      "Certificados para ejemplos didácticos pequeños",
+      "Análisis del costo abstracto de cobertura",
+      "Resultados incompatibles con las hipótesis",
+      "Evidencia histórica primaria y secundaria",
+      "Revisión de cambios de reglas y causalidad",
+      "Reproducción científica sin apuestas reales"
+    ]
+  },
+  {
+    "id": "15",
+    "title": "Pruebas combinatorias",
+    "previous": 20,
+    "active": 24,
+    "added": 14,
+    "rationale": "Transferir la matemática de cobertura a pruebas de software y configuraciones reales.",
+    "prerequisites": [
+      "13"
+    ],
+    "topics_added": [
+      "Modelo de factores y niveles",
+      "Cobertura de pares frente a cobertura exhaustiva",
+      "Covering arrays mixtos",
+      "Restricciones lógicas de configuraciones",
+      "Generación incremental de casos",
+      "Interacciones de fuerza variable",
+      "Casos negativos e inválidos",
+      "Combinación con pruebas basadas en propiedades",
+      "Mutación de software",
+      "Cobertura de requisitos y trazabilidad",
+      "Diseño de experimentos frente a testing",
+      "Reporte de defectos y reproducibilidad",
+      "Costes de CI",
+      "Auditoría de cobertura NIST ACTS"
+    ]
+  },
+  {
+    "id": "16",
+    "title": "Probabilidad clásica",
+    "previous": 20,
+    "active": 28,
+    "added": 18,
+    "rationale": "La probabilidad necesita axiomas, modelos de azar e independencia explícita antes de cualquier predicción.",
+    "prerequisites": [
+      "06",
+      "11"
+    ],
+    "topics_added": [
+      "Eventos elementales y compuestos",
+      "Álgebra de eventos",
+      "Axioma de aditividad numerable",
+      "Probabilidad de conjuntos disjuntos",
+      "Regla de la suma generalizada",
+      "Cotas de unión y Bonferroni",
+      "Extracciones con reemplazo",
+      "Extracciones sin reemplazo",
+      "Muestreo uniforme y sesgo de selección",
+      "Independencia por pares y mutua",
+      "Eventos de probabilidad cero",
+      "Frecuencia empírica frente a probabilidad teórica",
+      "Probabilidad geométrica",
+      "Espacios finitos y numerables",
+      "Construcción de contraejemplos",
+      "Azar físico y modelamiento",
+      "Diferencia entre probabilidad y certeza lógica",
+      "Representación mediante simulación y cálculo exacto"
+    ]
+  },
+  {
+    "id": "17",
+    "title": "Probabilidad condicional",
+    "previous": 20,
+    "active": 24,
+    "added": 14,
+    "rationale": "Condicionamiento e inferencia requieren ejercicios de tasas base y fallos de interpretación.",
+    "prerequisites": [
+      "16"
+    ],
+    "topics_added": [
+      "Regla de la multiplicación",
+      "Particiones y ley de probabilidad total",
+      "Bayes con tres o más hipótesis",
+      "Razones de verosimilitud",
+      "Odds previas y posteriores",
+      "Sensibilidad y especificidad",
+      "Pruebas diagnósticas y prevalencia",
+      "Dependencia por variable latente",
+      "Colisionadores y condicionamiento",
+      "Redes bayesianas elementales",
+      "Tablas de contingencia con datos faltantes",
+      "Falsos positivos en eventos raros",
+      "Condicionamiento de eventos de probabilidad cero como límite",
+      "Calibración de probabilidades condicionadas"
+    ]
+  },
+  {
+    "id": "18",
+    "title": "Variables aleatorias",
+    "previous": 20,
+    "active": 27,
+    "added": 17,
+    "rationale": "Las variables aleatorias son objetos matemáticos, no meros números; conectar con simulación y riesgo.",
+    "prerequisites": [
+      "03",
+      "16"
+    ],
+    "topics_added": [
+      "Soporte y distribución de una variable",
+      "Funciones de distribución por tramos",
+      "Cuantiles y función inversa",
+      "Esperanza de funciones de variables",
+      "Linealidad de la esperanza",
+      "Desigualdad de Jensen",
+      "Varianza de sumas",
+      "Distribuciones conjuntas",
+      "Marginalización",
+      "Distribuciones condicionales",
+      "Correlación frente a independencia",
+      "Cambio de variables discreto y continuo",
+      "Función generadora de momentos",
+      "Función característica",
+      "Covarianza de vectores aleatorios",
+      "Esperanza infinita y contraejemplos",
+      "Momentos inexistentes"
+    ]
+  },
+  {
+    "id": "19",
+    "title": "Distribuciones discretas",
+    "previous": 20,
+    "active": 25,
+    "added": 15,
+    "rationale": "Las distribuciones discretas requieren elección del modelo y supuestos de dependencia.",
+    "prerequisites": [
+      "18"
+    ],
+    "topics_added": [
+      "Indicadores y suma de Bernoulli",
+      "Binomial y ensayos heterogéneos",
+      "Poisson-binomial",
+      "Geométrica y ausencia de memoria",
+      "Hipergeométrica y poblaciones finitas",
+      "Hipergeométrica multivariante",
+      "Aproximaciones binomial-Poisson",
+      "Truncamiento y censura",
+      "Distribuciones con exceso de ceros",
+      "Distribución categórica",
+      "Distribución discreta empírica",
+      "Mezclas finitas",
+      "Distribución del número de aciertos",
+      "Cálculo exacto con recurrencias",
+      "Ajuste y comprobación de supuestos"
+    ]
+  },
+  {
+    "id": "20",
+    "title": "Distribuciones continuas",
+    "previous": 20,
+    "active": 26,
+    "added": 16,
+    "rationale": "Distinguir densidad de probabilidad, colas y parámetros mediante modelos continuos.",
+    "prerequisites": [
+      "18"
+    ],
+    "topics_added": [
+      "Cambio de escala y localización",
+      "Transformación de densidades con Jacobiano",
+      "Logaritmos de densidad",
+      "Normal multivariante",
+      "Distribución F",
+      "Distribución Cauchy",
+      "Distribución logística",
+      "Distribución triangular",
+      "Distribuciones truncadas",
+      "Mezclas gaussianas",
+      "Modelos de supervivencia y hazard",
+      "Cuantiles y percentiles extremos",
+      "Métodos de ajuste por máxima verosimilitud",
+      "Comparación de familias con gráficos Q-Q",
+      "Momentos y colas pesadas",
+      "Simulación por transformación inversa"
+    ]
+  },
+  {
+    "id": "21",
+    "title": "Estadística descriptiva",
+    "previous": 20,
+    "active": 22,
+    "added": 12,
+    "rationale": "La descripción de datos debe enseñar robustez y visualización honesta, no solo medidas centrales.",
+    "prerequisites": [
+      "18"
+    ],
+    "topics_added": [
+      "Escalas de medición",
+      "Tablas de frecuencia acumulada",
+      "Media ponderada y geométrica",
+      "Varianza muestral frente a poblacional",
+      "IQR y desviación absoluta mediana",
+      "Diagramas de caja",
+      "ECDF",
+      "Gráficos de dispersión",
+      "Asociación lineal y no lineal",
+      "Estadística por subgrupos",
+      "Datos faltantes y calidad descriptiva",
+      "Visualizaciones engañosas y ejes truncados"
+    ]
+  },
+  {
+    "id": "22",
+    "title": "Muestreo",
+    "previous": 20,
+    "active": 24,
+    "added": 14,
+    "rationale": "El diseño de muestra determina inferencia válida y riesgos de selección.",
+    "prerequisites": [
+      "16",
+      "21"
+    ],
+    "topics_added": [
+      "Marco muestral y cobertura",
+      "Probabilidades de inclusión",
+      "Muestreo sistemático",
+      "Muestreo multietápico",
+      "Ponderadores y estimadores de encuesta",
+      "Efecto de diseño",
+      "No respuesta",
+      "Muestreo por conveniencia y límites",
+      "Corrección por población finita",
+      "Cálculo de precisión y tamaño",
+      "Bootstrap por bloques",
+      "Jackknife",
+      "Muestreo de eventos raros",
+      "Datos observacionales frente a experimentales"
+    ]
+  },
+  {
+    "id": "23",
+    "title": "Inferencia frecuentista",
+    "previous": 20,
+    "active": 28,
+    "added": 18,
+    "rationale": "Separar estimación, contrastes, decisiones y replicación.",
+    "prerequisites": [
+      "18",
+      "22",
+      "27"
+    ],
+    "topics_added": [
+      "Máxima verosimilitud",
+      "Método de momentos",
+      "Información de Fisher",
+      "Cota de Cramér-Rao",
+      "Propiedades de estimadores",
+      "Intervalos exactos y asintóticos",
+      "Pruebas z y t",
+      "Pruebas chi-cuadrado",
+      "Pruebas no paramétricas",
+      "Pruebas de permutación",
+      "Control FWER y FDR",
+      "Equivalencia y no inferioridad",
+      "Análisis de potencia previo",
+      "Intervalos de predicción",
+      "Interpretación incorrecta del valor p",
+      "P-hacking y análisis multiverso",
+      "Replicación y preregistro",
+      "Robustez a especificación errónea"
+    ]
+  },
+  {
+    "id": "24",
+    "title": "Inferencia bayesiana",
+    "previous": 20,
+    "active": 28,
+    "added": 18,
+    "rationale": "Profundizar construcción, cálculo y crítica de modelos bayesianos.",
+    "prerequisites": [
+      "17",
+      "18"
+    ],
+    "topics_added": [
+      "Priors informativas y débiles",
+      "Priors impropias y posterior propia",
+      "Modelo normal-normal",
+      "Modelo Gamma-Poisson",
+      "Modelos jerárquicos y pooling parcial",
+      "Posterior predictiva",
+      "Chequeos predictivos previos",
+      "Chequeos predictivos posteriores",
+      "Integración numérica",
+      "Metropolis-Hastings",
+      "Gibbs sampling",
+      "Hamiltonian Monte Carlo",
+      "Diagnósticos R-hat y ESS",
+      "Inferencia variacional",
+      "Factores de Bayes y límites",
+      "LOO y WAIC",
+      "Calibración por simulación",
+      "Sensibilidad y robustez a priors"
+    ]
+  },
+  {
+    "id": "25",
+    "title": "Regresión y causalidad",
+    "previous": 20,
+    "active": 30,
+    "added": 20,
+    "rationale": "La regresión debe distinguir predicción, explicación y causalidad; introducir identificación explícita.",
+    "prerequisites": [
+      "04",
+      "21",
+      "23"
+    ],
+    "topics_added": [
+      "Mínimos cuadrados y proyecciones",
+      "Supuestos de regresión lineal",
+      "Heterocedasticidad y errores robustos",
+      "Multicolinealidad",
+      "Interacciones y no linealidad",
+      "GLM y funciones de enlace",
+      "Modelos binomiales y de conteo",
+      "Sobredispersión",
+      "Validación cruzada",
+      "Variables omitidas",
+      "Criterio backdoor",
+      "Selección y colisionadores",
+      "Experimentos aleatorizados",
+      "Experimentos naturales",
+      "Diferencias en diferencias",
+      "Variables instrumentales",
+      "Regresión discontinua",
+      "Propensity scores y límites",
+      "Análisis de sensibilidad a confusión",
+      "Estimandos causales frente a predicción"
+    ]
+  },
+  {
+    "id": "26",
+    "title": "Procesos estocásticos",
+    "previous": 20,
+    "active": 29,
+    "added": 19,
+    "rationale": "Procesos dependientes exigen separar dinámicas discretas, continuas y filtraciones.",
+    "prerequisites": [
+      "18",
+      "17"
+    ],
+    "topics_added": [
+      "Distribuciones finito-dimensionales",
+      "Cadenas de Markov y matrices de transición",
+      "Estados recurrentes y transitorios",
+      "Clases comunicantes",
+      "Distribución estacionaria",
+      "Cadenas absorbentes",
+      "Tiempos de llegada",
+      "Procesos de renovación",
+      "Procesos de nacimiento y muerte",
+      "Procesos de Poisson no homogéneos",
+      "Procesos gaussianos",
+      "Movimiento browniano geométrico",
+      "Variación cuadrática",
+      "Martingalas y submartingalas",
+      "Teorema de parada opcional e hipótesis",
+      "Simulación de trayectorias",
+      "Modelos ocultos de Markov",
+      "Series de tiempo y autocovarianza",
+      "Ecuaciones estocásticas introductorias"
+    ]
+  },
+  {
+    "id": "27",
+    "title": "Teoremas límite",
+    "previous": 20,
+    "active": 26,
+    "added": 16,
+    "rationale": "Los teoremas límite requieren modos de convergencia, hipótesis y contraejemplos.",
+    "prerequisites": [
+      "18"
+    ],
+    "topics_added": [
+      "Convergencia casi segura",
+      "Convergencia en probabilidad",
+      "Convergencia en distribución",
+      "Convergencia en Lp",
+      "Desigualdad de Jensen aplicada",
+      "Desigualdad de Chernoff",
+      "Borel-Cantelli",
+      "Ley de grandes números con supuestos",
+      "TCL y corrección de continuidad",
+      "TCL para variables no idénticas",
+      "Teorema de Slutsky",
+      "Teorema de mapeo continuo",
+      "Convergencia de estimadores",
+      "Concentración para variables acotadas",
+      "Contraejemplos con varianza infinita",
+      "Tasas de convergencia y Berry-Esseen"
+    ]
+  },
+  {
+    "id": "28",
+    "title": "Caos y dinámica",
+    "previous": 20,
+    "active": 25,
+    "added": 15,
+    "rationale": "El caos determinista no equivale al azar: explorar dinámicas y observabilidad.",
+    "prerequisites": [
+      "03",
+      "04"
+    ],
+    "topics_added": [
+      "Sistemas discretos y continuos",
+      "Estabilidad lineal",
+      "Retratos de fase",
+      "Sistemas no lineales",
+      "Bifurcación de duplicación de periodo",
+      "Exponente de Lyapunov numérico",
+      "Horizonte de predicción",
+      "Atractores extraños",
+      "Dimensión fractal",
+      "Sección de Poincaré",
+      "Integración numérica y sensibilidad",
+      "Reconstrucción de espacio de fases",
+      "Ruido de medición",
+      "Límites para inferir determinismo desde series",
+      "Caos y pseudoaleatoriedad"
+    ]
+  },
+  {
+    "id": "29",
+    "title": "Medida y ergodicidad",
+    "previous": 20,
+    "active": 27,
+    "added": 17,
+    "rationale": "Formalizar probabilidad sobre espacios generales y corregir la interpretación de largo plazo.",
+    "prerequisites": [
+      "03",
+      "06",
+      "18",
+      "27"
+    ],
+    "topics_added": [
+      "Álgebras y sigma-álgebras generadas",
+      "Conjuntos medibles de Borel",
+      "Medidas exteriores",
+      "Medida de Lebesgue",
+      "Funciones medibles",
+      "Integral de Lebesgue",
+      "Teorema de convergencia monótona",
+      "Lema de Fatou",
+      "Medidas producto y Fubini",
+      "Continuidad absoluta",
+      "Radon-Nikodym",
+      "Esperanza condicional formal",
+      "Transformaciones que preservan medida",
+      "Teorema ergódico en cadenas",
+      "Ergodicidad frente a estacionariedad",
+      "Ejemplos no ergódicos",
+      "Medidas singulares y eventos nulos"
+    ]
+  },
+  {
+    "id": "30",
+    "title": "Riesgos extremos",
+    "previous": 20,
+    "active": 27,
+    "added": 17,
+    "rationale": "Riesgo de cola y extremos requieren modelos, diagnóstico e incertidumbre de extrapolación.",
+    "prerequisites": [
+      "20",
+      "23",
+      "26"
+    ],
+    "topics_added": [
+      "Colas subexponenciales",
+      "Regular variation",
+      "Índice de cola",
+      "Block maxima",
+      "Peaks over threshold",
+      "Selección de umbral",
+      "Estimación de parámetros extremos",
+      "Niveles de retorno",
+      "Intervalos para cuantiles extremos",
+      "Cópulas y dependencia extrema",
+      "Riesgo agregado de cola",
+      "Expected shortfall y limitaciones",
+      "Estrés inverso",
+      "Eventos compuestos",
+      "Modelos no estacionarios",
+      "Backtesting de extremos",
+      "Comunicación de incertidumbre de catástrofes"
+    ]
+  },
+  {
+    "id": "31",
+    "title": "Optimización clásica",
+    "previous": 20,
+    "active": 26,
+    "added": 16,
+    "rationale": "Separar formulación, geometría, algoritmos y certificados de optimalidad.",
+    "prerequisites": [
+      "03",
+      "04"
+    ],
+    "topics_added": [
+      "Conjuntos convexos",
+      "Funciones convexas y subgradientes",
+      "Formulación matricial de LP",
+      "Método simplex conceptual",
+      "Puntos interiores",
+      "Dualidad débil y fuerte",
+      "Holgura complementaria",
+      "Condiciones de Slater",
+      "Descenso de gradiente y búsqueda de paso",
+      "Newton y quasi-Newton",
+      "Optimización no diferenciable",
+      "Restricciones de igualdad",
+      "Optimización multiobjetivo y Pareto",
+      "Estabilidad de soluciones",
+      "Certificados numéricos",
+      "Escalado y condicionamiento"
+    ]
+  },
+  {
+    "id": "32",
+    "title": "Optimización discreta",
+    "previous": 20,
+    "active": 27,
+    "added": 17,
+    "rationale": "Distinguir algoritmos exactos, aproximados y heurísticos mediante evidencia.",
+    "prerequisites": [
+      "10",
+      "13",
+      "31"
+    ],
+    "topics_added": [
+      "Modelado binario y entero mixto",
+      "Relajaciones lineales",
+      "Planos de corte",
+      "Branch and cut",
+      "Problemas de cobertura y empaquetamiento",
+      "Asignación y transporte",
+      "Restricciones lógicas",
+      "Satisfacibilidad y CNF",
+      "Satisfacción de restricciones",
+      "Simetrías en problemas discretos",
+      "Programación dinámica combinatoria",
+      "Aproximación de set cover",
+      "Búsqueda local",
+      "Metaheurísticas y límites",
+      "Optimalidad y brecha",
+      "Benchmarks reproducibles",
+      "Modelos robustos y escenarios"
+    ]
+  },
+  {
+    "id": "33",
+    "title": "Simulación",
+    "previous": 20,
+    "active": 26,
+    "added": 16,
+    "rationale": "La simulación no sustituye una prueba: enseñar error, reproducibilidad y eficiencia.",
+    "prerequisites": [
+      "19",
+      "20",
+      "27",
+      "108"
+    ],
+    "topics_added": [
+      "PRNG para simulación y seguridad",
+      "Replicaciones independientes",
+      "Error Monte Carlo",
+      "Control de varianza por variables de control",
+      "Muestreo por hipercubo latino",
+      "Simulación de eventos discretos",
+      "Muestreo de distribuciones multivariadas",
+      "Estimación de eventos raros",
+      "Importance sampling y pesos degenerados",
+      "Intervalos de confianza de simulación",
+      "Diseño de escenarios",
+      "Verificación contra soluciones exactas",
+      "Semillas y flujos paralelos",
+      "Sensibilidad global",
+      "Comparación de implementaciones",
+      "Presupuesto computacional"
+    ]
+  },
+  {
+    "id": "34",
+    "title": "Decisiones y utilidad",
+    "previous": 20,
+    "active": 24,
+    "added": 14,
+    "rationale": "Conectar incertidumbre con decisiones humanas y no confundir beneficio esperado con garantía.",
+    "prerequisites": [
+      "18",
+      "24",
+      "31"
+    ],
+    "topics_added": [
+      "Matrices de decisión",
+      "Funciones de pérdida asimétricas",
+      "Utilidad logarítmica y límites",
+      "Dominancia estocástica",
+      "Equivalente cierto",
+      "Decisiones secuenciales",
+      "Valor esperado de información perfecta",
+      "Ambigüedad y probabilidades imprecisas",
+      "Optimización robusta por escenarios",
+      "Arrepentimiento máximo",
+      "Riesgo de cola y utilidad",
+      "Criterio de Kelly como objeto matemático y límites",
+      "Riesgo de ruina con dependencia",
+      "Decisiones reversibles y valor de esperar"
+    ]
+  },
+  {
+    "id": "35",
+    "title": "Información y problemas inversos",
+    "previous": 20,
+    "active": 26,
+    "added": 16,
+    "rationale": "Separar entropía estadística, información física e identificabilidad de modelos.",
+    "prerequisites": [
+      "04",
+      "18",
+      "25"
+    ],
+    "topics_added": [
+      "Entropía condicional",
+      "Regla de cadena de información",
+      "Desigualdad de procesamiento de datos",
+      "Entropía diferencial",
+      "Divergencia Jensen-Shannon",
+      "Compresión y redundancia",
+      "Canales ruidosos",
+      "Capacidad de canal",
+      "Información de Fisher y estimación",
+      "Identificabilidad estructural y práctica",
+      "Regularización de Tikhonov",
+      "Problemas inversos bayesianos",
+      "Incertidumbre de observación",
+      "No identificabilidad en series aleatorias",
+      "Límites de inferencia desde salidas",
+      "Entropía frente a complejidad algorítmica"
+    ]
+  },
+  {
+    "id": "36",
+    "title": "Orígenes históricos",
+    "previous": 20,
+    "active": 22,
+    "added": 12,
+    "rationale": "La historia necesita contexto, fuentes y transición conceptual, no biografías duplicadas.",
+    "prerequisites": [
+      "05",
+      "16"
+    ],
+    "topics_added": [
+      "El problema de los puntos",
+      "Correspondencia Pascal-Fermat y contexto",
+      "Ars Conjectandi y límites históricos",
+      "De Moivre y aproximación normal",
+      "Laplace y probabilidad inversa",
+      "Markov y dependencia",
+      "Borel y teoría de la medida",
+      "Nacimiento de estadística moderna",
+      "Historia del cálculo actuarial",
+      "Mujeres e investigadores omitidos en historiografías",
+      "Fuentes de época frente a relatos modernos",
+      "Cronología de formalización del azar"
+    ]
+  },
+  {
+    "id": "37",
+    "title": "Matemáticos de loterías",
+    "previous": 20,
+    "active": 26,
+    "added": 16,
+    "rationale": "Estudiar cada caso separando premio bruto, beneficio, testimonio y evidencia; incorporar fracasos y cambios regulatorios.",
+    "prerequisites": [
+      "14",
+      "16",
+      "36"
+    ],
+    "topics_added": [
+      "Lotería francesa de 1729 y contexto fiscal",
+      "Archivo de casos Mandel por jurisdicción",
+      "Irlanda 1992 y causalidad del cambio de formato",
+      "Cash WinFall e informe del inspector general",
+      "Diferencia entre premios y ganancias netas en los Selbee",
+      "MIT y metodología documentada",
+      "Joan Ginther y ausencia de prueba del método",
+      "Mohan Srivastava y divulgación responsable",
+      "Texas 2023 y documentación oficial",
+      "Casos de grupos sin rentabilidad",
+      "Auditoría de cifras monetarias históricas",
+      "Selección de ganadores y sesgo de supervivencia",
+      "Comparación de evidencia entre investigadores",
+      "Controles regulatorios posteriores",
+      "Reconstrucción matemática bajo hipótesis",
+      "Matriz de fuentes primarias por caso"
+    ]
+  },
+  {
+    "id": "38",
+    "title": "Matemáticos de casinos",
+    "previous": 20,
+    "active": 22,
+    "added": 12,
+    "rationale": "Distinguir estudios de cartas, ruleta, diseño matemático y teoría estratégica.",
+    "prerequisites": [
+      "16",
+      "36",
+      "64"
+    ],
+    "topics_added": [
+      "Historia de la matemática del blackjack",
+      "Thorp y el uso histórico de computadores",
+      "Shannon y la física de la ruleta",
+      "Limitaciones de dispositivos históricos",
+      "Julian Braun y simulaciones de cartas",
+      "Historia del análisis matemático de póker",
+      "Diseñadores de pagos y volatilidad",
+      "Laboratorios de ensayo de casinos",
+      "Restricciones jurídicas de dispositivos",
+      "Investigaciones que no demostraron ventajas",
+      "Revisión de fuentes biográficas y publicaciones",
+      "Transferencia de teoría de juegos a ciencia y economía"
+    ]
+  },
+  {
+    "id": "39",
+    "title": "Investigadores de deportes e hípica",
+    "previous": 20,
+    "active": 23,
+    "added": 13,
+    "rationale": "La hípica y el deporte requieren verificar resultados fuera de muestra y distinguir investigación de ganancias atribuidas.",
+    "prerequisites": [
+      "25",
+      "36"
+    ],
+    "topics_added": [
+      "Benter y su publicación original",
+      "Bolton y Chapman: comparación de modelos",
+      "Woods y límites de evidencia pública",
+      "Modelos de rango y orden",
+      "Dixon-Coles y corrección de resultados bajos",
+      "Elo como sistema de rating",
+      "Glicko y estimación de incertidumbre",
+      "Ziemba y finanzas de mercados",
+      "Investigadores de predicción deportiva contemporánea",
+      "Historia de bases de datos deportivas",
+      "Estudios de eficiencia y resultados contradictorios",
+      "Validación retrospectiva frente a prospectiva",
+      "Transferencia a clasificación y pronósticos no comerciales"
+    ]
+  },
+  {
+    "id": "40",
+    "title": "Métodos históricos y fracasos",
+    "previous": 20,
+    "active": 23,
+    "added": 13,
+    "rationale": "Los métodos refutados requieren explicación matemática y análisis de daños, no instrucciones de juego.",
+    "prerequisites": [
+      "26",
+      "34",
+      "37"
+    ],
+    "topics_added": [
+      "Progresiones y expectativa negativa",
+      "Martingalas matemáticas frente a sistema histórico",
+      "Límites de capital y de mesa",
+      "Distribución de pérdidas acumuladas",
+      "Estrategias con sesgo retrospectivo",
+      "Prueba de independencia de rondas",
+      "Ilusión de patrones en secuencias",
+      "Sesgo de selección de sistemas ganadores",
+      "Falacias de extrapolación",
+      "Pruebas múltiples de estrategias",
+      "Publicaciones comerciales sin evidencia",
+      "Simulación de escenarios negativos",
+      "Revisión ética de afirmaciones de ganancias"
+    ]
+  },
+  {
+    "id": "41",
+    "title": "Loterías: diseño",
+    "previous": 20,
+    "active": 26,
+    "added": 16,
+    "rationale": "El diseño de loterías incluye reglas, distribución económica, integridad y protección del público.",
+    "prerequisites": [
+      "13",
+      "19"
+    ],
+    "topics_added": [
+      "Modalidades numéricas y de boletos",
+      "Premios fijos y variables",
+      "Probabilidad de cada categoría",
+      "Distribución de premios compartidos",
+      "Bolsas acumuladas y mecanismos de redistribución",
+      "Sorteos adicionales y dependencia",
+      "Reglas de elegibilidad y caducidad",
+      "Costo administrativo y destino de fondos",
+      "Diseño de sorteos físicos",
+      "Diseño de sorteos digitales certificados",
+      "Controles de venta y emisión",
+      "Conciliación de boletos",
+      "Publicación de probabilidades",
+      "Auditoría de reglas históricas",
+      "Evaluación de cambios de formato",
+      "Impacto social y evaluación de equidad"
+    ]
+  },
+  {
+    "id": "42",
+    "title": "Loterías de Chile",
+    "previous": 20,
+    "active": 27,
+    "added": 17,
+    "rationale": "Chile requiere separar operadores, productos, leyes, fiscalización y datos versionados.",
+    "prerequisites": [
+      "41",
+      "96"
+    ],
+    "topics_added": [
+      "Historia de Polla Chilena",
+      "Historia de Lotería de Concepción",
+      "Marco legal de Polla y sus autorizaciones",
+      "Marco legal de Lotería y sus autorizaciones",
+      "Loto: historial de formatos y categorías",
+      "Kino: historial de formatos y categorías",
+      "Juegos adicionales y reglamentos específicos",
+      "Premios de lotería frente a otros premios",
+      "Sorteos y procedimientos de fiscalización",
+      "Obtención de datos públicos y límites de acceso",
+      "Validación de series históricas",
+      "Comparación de versiones de reglamentos",
+      "Tratamiento de premios no cobrados",
+      "Organismos competentes y atribuciones",
+      "Protección del consumidor y menores",
+      "Apuestas en línea y evolución judicial y legislativa",
+      "Cronología legal con vigencia y evidencia"
+    ]
+  },
+  {
+    "id": "43",
+    "title": "Loterías de América",
+    "previous": 20,
+    "active": 17,
+    "added": 17,
+    "rationale": "América tiene regímenes nacionales y subnacionales: no basta una ficha por país.",
+    "prerequisites": [
+      "41",
+      "96"
+    ],
+    "topics_added": [
+      "Federalismo de loterías en Estados Unidos",
+      "Powerball y Mega Millions como diseños diferentes",
+      "Sorteos estatales de Estados Unidos",
+      "Casos de Massachusetts y Texas",
+      "Canadá y provincias",
+      "Ontario y protección de ganadores",
+      "Brasil y loterías federales",
+      "Argentina y jurisdicciones provinciales",
+      "Regulación en México",
+      "Regulación y operadores en Colombia",
+      "Uruguay y Perú: fuentes de contraste",
+      "Ecuador y Paraguay",
+      "América Central y Caribe: muestreo de jurisdicciones",
+      "Comparación de compras y canales",
+      "Privacidad del ganador y cobro internacional",
+      "Cronologías de reformas con causalidad documentada",
+      "Matriz de impuestos remitida a B102"
+    ]
+  },
+  {
+    "id": "44",
+    "title": "Loterías de Europa",
+    "previous": 20,
+    "active": 18,
+    "added": 18,
+    "rationale": "Separar regulación nacional, operadores y cooperación multinacional.",
+    "prerequisites": [
+      "41",
+      "96"
+    ],
+    "topics_added": [
+      "EuroMillions y gobernanza compartida",
+      "EuroJackpot y reglas por territorio",
+      "España y loterías nacionales",
+      "Reino Unido y evolución de Lotto",
+      "Irlanda y reformas de formato",
+      "Francia y concesiones",
+      "Alemania y regulación regional",
+      "Italia y estructura de juegos",
+      "Portugal y particularidades",
+      "Rumania y contexto histórico",
+      "Austria y Suiza",
+      "Bélgica y Países Bajos",
+      "Países nórdicos y modelos de monopolio",
+      "Europa central y oriental",
+      "Diferencia entre reglas nacionales y coordinación europea",
+      "Comparación documental de sanciones y protección",
+      "Fiscalidad remitida a B102",
+      "Historial de cambios y contramedidas verificadas"
+    ]
+  },
+  {
+    "id": "45",
+    "title": "Loterías de Asia y Oceanía",
+    "previous": 20,
+    "active": 16,
+    "added": 16,
+    "rationale": "Separar Asia y Oceanía de África, y distinguir países de regiones administrativas.",
+    "prerequisites": [
+      "41",
+      "96"
+    ],
+    "topics_added": [
+      "Australia: diferencias estatales",
+      "Nueva Zelanda y regulación",
+      "Japón: estructuras de lotería",
+      "Corea del Sur: operadores y marco público",
+      "Singapur y licencias",
+      "Hong Kong como región administrativa",
+      "India y diversidad estatal",
+      "Filipinas y loterías públicas",
+      "China continental y loterías autorizadas",
+      "Taiwán y particularidades regulatorias",
+      "Tailandia y Vietnam",
+      "Indonesia y restricciones",
+      "Pacífico insular y disponibilidad de fuentes",
+      "Comparación de controles digitales",
+      "Evidencia de reformas por jurisdicción",
+      "Puente documental hacia África y Oriente Medio en B107"
+    ]
+  },
+  {
+    "id": "46",
+    "title": "Casinos y ruleta",
+    "previous": 20,
+    "active": 23,
+    "added": 13,
+    "rationale": "Estudiar la ruleta como sistema probabilístico y físico auditado, no como entrenamiento de apuestas.",
+    "prerequisites": [
+      "16",
+      "18"
+    ],
+    "topics_added": [
+      "Historia de ruedas y reglas",
+      "Espacios de resultados y categorías",
+      "Distribuciones de pagos hipotéticos",
+      "Esperanza y varianza de pagos",
+      "Dependencia y sesgo bajo hipótesis",
+      "Diferencia entre desviación muestral y sesgo físico",
+      "Instrumentos de certificación mecánica",
+      "Condiciones de observación y error",
+      "Sistemas de progresión y falacias",
+      "Ruletas digitales frente a mecánicas",
+      "Comparación de reglas publicadas",
+      "Simulaciones neutrales de riesgo",
+      "Riesgo económico y medidas de protección"
+    ]
+  },
+  {
+    "id": "47",
+    "title": "Juegos de cartas",
+    "previous": 20,
+    "active": 25,
+    "added": 15,
+    "rationale": "Los juegos de cartas difieren por información, reglas y dependencia; ampliar sin uniformar.",
+    "prerequisites": [
+      "17",
+      "19",
+      "64"
+    ],
+    "topics_added": [
+      "Distribución de manos de cinco cartas",
+      "Combinatoria de barajas múltiples",
+      "Dependencia entre extracciones",
+      "Probabilidad condicional y actualización de estados",
+      "Blackjack como proceso finito abstracto",
+      "Baccarat y variantes reglamentarias",
+      "Póker como juego de información imperfecta",
+      "Equidad y distribución de resultados",
+      "Mezcla de barajas y uniformidad",
+      "Pruebas de integridad de mezclado",
+      "Auditoría de reglas de pagos",
+      "Teoría de decisiones sin dinero real",
+      "Sesgos cognitivos en cartas",
+      "Comparación de simulaciones y cálculo exacto",
+      "Límites de generalización entre reglas"
+    ]
+  },
+  {
+    "id": "48",
+    "title": "Máquinas y juegos electrónicos",
+    "previous": 20,
+    "active": 26,
+    "added": 16,
+    "rationale": "Los juegos electrónicos necesitan matemática de premios, RNG, ensayos y protección del consumidor.",
+    "prerequisites": [
+      "18",
+      "20"
+    ],
+    "topics_added": [
+      "Máquinas de estados y resultados",
+      "Distribuciones de premios discretas",
+      "Volatilidad y frecuencia de resultados",
+      "Retorno teórico versus observado",
+      "Intervalos para RTP observado",
+      "Eventos raros y jackpots",
+      "Premios acumulados y obligaciones",
+      "Separación de lógica de juego y presentación",
+      "RNG físico y criptográfico",
+      "Versionado de tablas de premios",
+      "Pruebas de conformidad",
+      "Auditoría de eventos y registros",
+      "Interfaces y percepción de casi acierto",
+      "Accesibilidad y protección de menores",
+      "Verificación independiente de cambios",
+      "Impacto de diseño sobre bienestar"
+    ]
+  },
+  {
+    "id": "49",
+    "title": "Casinos digitales",
+    "previous": 20,
+    "active": 26,
+    "added": 16,
+    "rationale": "Arquitectura digital con seguridad y controles verificables, sin conexión a operadores comerciales.",
+    "prerequisites": [
+      "48",
+      "71",
+      "91"
+    ],
+    "topics_added": [
+      "Flujos de registro y verificación de identidad",
+      "Separación de dominios y servicios",
+      "Gestión de sesiones",
+      "Controles de jurisdicción",
+      "Ledger de pruebas y conciliación",
+      "Idempotencia de transacciones",
+      "Integridad de resultados y versiones",
+      "Auditoría de cambios de configuración",
+      "Seguridad de proveedores",
+      "Privacidad y retención de datos",
+      "Pruebas de carga",
+      "Gestión de incidentes",
+      "Autoexclusión y protección efectiva",
+      "Requisitos de accesibilidad",
+      "Certificación previa y posterior",
+      "Resiliencia frente a fallos de red"
+    ]
+  },
+  {
+    "id": "50",
+    "title": "Economía de casinos",
+    "previous": 20,
+    "active": 22,
+    "added": 12,
+    "rationale": "La economía debe explicar ingresos, pasivos y costos sin confundir margen y beneficio.",
+    "prerequisites": [
+      "18",
+      "41"
+    ],
+    "topics_added": [
+      "Ingresos brutos de juego y definiciones contables",
+      "Premios devengados y pagados",
+      "Pasivos por jackpots",
+      "Flujos de caja y liquidez",
+      "Costos tecnológicos y operativos",
+      "Tributos por jurisdicción",
+      "Riesgo de contraparte",
+      "Concentración y correlación de premios",
+      "Estimación de volatilidad de ingresos",
+      "Escenarios de estrés",
+      "Externalidades y costos sociales",
+      "Auditoría financiera y límites del modelo"
+    ]
+  },
+  {
+    "id": "51",
+    "title": "Hípica: estructura",
+    "previous": 20,
+    "active": 22,
+    "added": 12,
+    "rationale": "Introducción a la competición hípica, bienestar animal y reglas antes del modelamiento.",
+    "prerequisites": [
+      "21"
+    ],
+    "topics_added": [
+      "Tipos de carreras y reglamentos",
+      "Edad y categorías de caballos",
+      "Condiciones de pista y mediciones",
+      "Jockeys y entrenadores como factores",
+      "Handicap y criterios de asignación",
+      "Cronometraje y empates",
+      "Retiradas y resultados oficiales",
+      "Calendario y estacionalidad",
+      "Bienestar animal y controles veterinarios",
+      "Fuentes de datos oficiales",
+      "Diferencias entre jurisdicciones",
+      "Limitaciones de comparabilidad"
+    ]
+  },
+  {
+    "id": "52",
+    "title": "Datos hípicos",
+    "previous": 20,
+    "active": 24,
+    "added": 14,
+    "rationale": "La calidad y temporalidad del dato hípico son condiciones de cualquier estudio.",
+    "prerequisites": [
+      "21",
+      "51",
+      "72"
+    ],
+    "topics_added": [
+      "Modelo relacional caballo-carrera-participante",
+      "Deduplicación de identidades",
+      "Cambios de nombre y trazabilidad",
+      "Normalización de superficies y distancias",
+      "Tiempos y unidades",
+      "Fecha de disponibilidad de cada variable",
+      "Datos faltantes no aleatorios",
+      "Resultados anulados y revisiones",
+      "Separación temporal entrenamiento-prueba",
+      "Variables derivadas sin fuga",
+      "Calidad y contratos de datos",
+      "Linaje de fuentes y versiones",
+      "Licencias y protección de datos",
+      "Conjuntos sintéticos de referencia"
+    ]
+  },
+  {
+    "id": "53",
+    "title": "Modelos hípicos",
+    "previous": 20,
+    "active": 26,
+    "added": 16,
+    "rationale": "Estudiar ranking, incertidumbre y calibración sin generar apuestas recomendadas.",
+    "prerequisites": [
+      "24",
+      "25",
+      "51",
+      "52"
+    ],
+    "topics_added": [
+      "Probabilidad de orden y ranking",
+      "Modelo Bradley-Terry",
+      "Modelos Plackett-Luce con empates",
+      "Logit condicional",
+      "Modelos multinomiales y efectos jerárquicos",
+      "Efectos de pista y distancia",
+      "Modelos de tiempo y supervivencia",
+      "Datos censurados por abandono",
+      "Interacciones caballo-jockey",
+      "Validación por temporada",
+      "Evaluación de probabilidades multiclase",
+      "Calibración por subgrupos",
+      "Baselines no informativos",
+      "Estimación de incertidumbre",
+      "Deriva entre hipódromos",
+      "Sesgo de publicación y comparación científica"
+    ]
+  },
+  {
+    "id": "54",
+    "title": "Mercados hípicos",
+    "previous": 20,
+    "active": 22,
+    "added": 12,
+    "rationale": "Los mercados hípicos de fondos comunes son distintos de cuotas fijas.",
+    "prerequisites": [
+      "51",
+      "61"
+    ],
+    "topics_added": [
+      "Estructura de pools y liquidación",
+      "Deducciones y normativa",
+      "Premios compartidos en fondos comunes",
+      "Información agregada y temporalidad",
+      "Diferencias entre parimutuel y cuotas fijas",
+      "Impacto de retiros y anulaciones",
+      "Riesgo de concentración",
+      "Eficiencia informacional como hipótesis",
+      "Liquidez y cambios de estimaciones",
+      "Auditoría de transparencia",
+      "Bienestar y ética de la industria",
+      "Comparación de mercados históricos"
+    ]
+  },
+  {
+    "id": "55",
+    "title": "Auditoría hípica",
+    "previous": 20,
+    "active": 22,
+    "added": 12,
+    "rationale": "Auditoría hípica debe proteger integridad, datos y bienestar, sin acusar desde anomalías.",
+    "prerequisites": [
+      "52",
+      "91",
+      "94"
+    ],
+    "topics_added": [
+      "Integridad de inscripciones y resultados",
+      "Control de cambios en datos",
+      "Anomalías de cronometraje",
+      "Controles de acceso a sistemas",
+      "Registro de incidentes",
+      "Falsos positivos y explicaciones alternativas",
+      "Sesgo por disponibilidad de datos",
+      "Auditoría de proveedores",
+      "Integridad deportiva y organismos competentes",
+      "Bienestar animal y documentación",
+      "Protección de denunciantes",
+      "Informe de evidencia sin atribuciones infundadas"
+    ]
+  },
+  {
+    "id": "56",
+    "title": "Deportes: datos",
+    "previous": 20,
+    "active": 19,
+    "added": 18,
+    "rationale": "Cada deporte tiene reglas, unidades y estructura de datos propias; ampliar a modalidades omitidas.",
+    "prerequisites": [
+      "21",
+      "72"
+    ],
+    "topics_added": [
+      "Modelo de eventos frente a resultados finales",
+      "Fútbol: estructura temporal y reglas",
+      "Baloncesto: posesiones y ritmo",
+      "Tenis: puntos, juegos y sets",
+      "Béisbol: entradas y estados",
+      "Hockey y prórrogas",
+      "Rugby y anotación",
+      "Voleibol y rotaciones",
+      "Cricket y formatos",
+      "Automovilismo y abandonos",
+      "Ciclismo y etapas",
+      "Atletismo y marcas",
+      "Natación y tiempos",
+      "Combates y categorías",
+      "Competiciones femeninas y sesgos de cobertura",
+      "Lesiones y datos sensibles",
+      "Fuentes oficiales y licencias",
+      "Normalización entre temporadas y torneos"
+    ]
+  },
+  {
+    "id": "57",
+    "title": "Modelos deportivos",
+    "previous": 20,
+    "active": 27,
+    "added": 17,
+    "rationale": "Modelos deportivos necesitan separar distribución, evaluación y calibración fuera de muestra.",
+    "prerequisites": [
+      "24",
+      "25",
+      "56",
+      "77"
+    ],
+    "topics_added": [
+      "Modelos de conteo independientes",
+      "Poisson bivariante",
+      "Corrección Dixon-Coles y supuestos",
+      "Modelos de goles esperados",
+      "Ratings dinámicos y ventaja local",
+      "Modelos jerárquicos por liga",
+      "Estados de partido y covariables",
+      "Series temporales con cambios de régimen",
+      "Modelos de clasificación ordinal",
+      "Modelos de duración y eventos",
+      "Incertidumbre por alineaciones",
+      "Comparación entre deportes",
+      "Calibración de probabilidades multiclase",
+      "Validación rolling origin",
+      "Comparación con baseline histórico",
+      "Incertidumbre por datos limitados",
+      "Resultados negativos y reproducibilidad"
+    ]
+  },
+  {
+    "id": "58",
+    "title": "Eventos en vivo",
+    "previous": 20,
+    "active": 24,
+    "added": 14,
+    "rationale": "Los eventos en vivo son un problema de ingeniería temporal y auditoría, no de ejecución comercial.",
+    "prerequisites": [
+      "26",
+      "56",
+      "72"
+    ],
+    "topics_added": [
+      "Tiempo de evento y tiempo de procesamiento",
+      "Orden causal y relojes",
+      "Watermarks",
+      "Ventanas temporales",
+      "Eventos duplicados e idempotencia",
+      "Correcciones y retractaciones",
+      "Contratos de feeds",
+      "Simulación de latencia",
+      "Pérdida de eventos y recuperación",
+      "Consistencia de estado",
+      "Procesamiento por lotes frente a streaming",
+      "Evaluación sin información futura",
+      "Observabilidad y alertas",
+      "Protección de datos de participantes"
+    ]
+  },
+  {
+    "id": "59",
+    "title": "eSports y virtuales",
+    "previous": 20,
+    "active": 24,
+    "added": 14,
+    "rationale": "Diferenciar competiciones humanas, simulaciones virtuales y aleatoriedad certificada.",
+    "prerequisites": [
+      "48",
+      "56"
+    ],
+    "topics_added": [
+      "Tipos de eSports y reglas",
+      "Cambios de parches y deriva",
+      "Mapas y selección de equipos",
+      "Datos de eventos y telemetría",
+      "Integridad competitiva y antitrampas defensiva",
+      "Privacidad de jugadores",
+      "Simulaciones de deportes virtuales",
+      "Diferencia entre física simulada y RNG",
+      "Pruebas de distribución de resultados",
+      "Comparabilidad entre versiones",
+      "Protección de menores",
+      "Licencias de datos y propiedad intelectual",
+      "Sesgos de representación",
+      "Auditoría de competiciones"
+    ]
+  },
+  {
+    "id": "60",
+    "title": "Mercados de predicción",
+    "previous": 20,
+    "active": 25,
+    "added": 15,
+    "rationale": "Investigar agregación de creencias y diseño de mercados, separando legalidad y calidad informativa.",
+    "prerequisites": [
+      "17",
+      "34",
+      "64"
+    ],
+    "topics_added": [
+      "Eventos verificables y resolución",
+      "Contratos contingentes como modelo económico",
+      "Probabilidad implícita y límites",
+      "Libro de órdenes sintético",
+      "Spreads y liquidez",
+      "Mecanismos de puntuación",
+      "Market makers automatizados en simulación",
+      "Selección adversa e información desigual",
+      "Sesgos de participantes",
+      "Mercados incompletos",
+      "Calibración y precisión colectiva",
+      "Manipulación como riesgo de integridad",
+      "Resolución disputada",
+      "Jurisdicción y protección del consumidor",
+      "Comparación con encuestas y pronósticos expertos"
+    ]
+  },
+  {
+    "id": "61",
+    "title": "Matemática de operadores",
+    "previous": 20,
+    "active": 25,
+    "added": 15,
+    "rationale": "Distinguir métricas teóricas de juego, observadas y contables; mostrar impacto de reglas sobre consumidores.",
+    "prerequisites": [
+      "18",
+      "19",
+      "41"
+    ],
+    "topics_added": [
+      "Probabilidad implícita y normalización",
+      "Overround y límites de interpretación",
+      "RTP teórico de categorías",
+      "Ventaja matemática y supuestos",
+      "Hold observado frente al esperado",
+      "Takeout y fondos comunes",
+      "Premios compartidos y riesgo agregado",
+      "Distribución de pasivos",
+      "Reservas y liquidez",
+      "Correlación de resultados",
+      "Costos de operación y beneficio neto",
+      "Pruebas de estrés",
+      "Transparencia de probabilidades",
+      "Evaluación de escenarios de protección",
+      "Revisión de evidencia de modelos propietarios"
+    ]
+  },
+  {
+    "id": "62",
+    "title": "Economía de plataformas",
+    "previous": 20,
+    "active": 23,
+    "added": 13,
+    "rationale": "La plataforma no es solo motor matemático: costos, gobernanza y externalidades.",
+    "prerequisites": [
+      "50",
+      "61"
+    ],
+    "topics_added": [
+      "Modelos de ingresos y separación contable",
+      "Costos de infraestructura y datos",
+      "Costos de cumplimiento",
+      "Costos de certificación",
+      "Economías de escala",
+      "Dependencia de proveedores",
+      "Efectos de red",
+      "Concentración y competencia",
+      "Incentivos y conflictos",
+      "Externalidades sanitarias y sociales",
+      "Costos de reclamaciones y errores",
+      "Sostenibilidad financiera y ética",
+      "Métricas de impacto y transparencia"
+    ]
+  },
+  {
+    "id": "63",
+    "title": "Gestión de riesgo institucional",
+    "previous": 20,
+    "active": 27,
+    "added": 17,
+    "rationale": "Gestión de riesgo institucional requiere modelos, controles y supervisión independiente.",
+    "prerequisites": [
+      "30",
+      "34",
+      "61"
+    ],
+    "topics_added": [
+      "Taxonomía de riesgo",
+      "Apetito y tolerancia de riesgo",
+      "VaR histórico y paramétrico",
+      "Expected shortfall y coherencia",
+      "Correlaciones bajo estrés",
+      "Riesgo de liquidez",
+      "Riesgo de contraparte",
+      "Riesgo de fraude interno",
+      "Riesgo tecnológico y continuidad",
+      "Riesgo de modelo y validación independiente",
+      "Escenarios severos pero plausibles",
+      "Estrés inverso",
+      "Capital económico y reservas",
+      "Indicadores de riesgo y escalamiento",
+      "Gobernanza de cambios",
+      "Pruebas de sensibilidad y backtesting",
+      "Auditoría y límites de métricas"
+    ]
+  },
+  {
+    "id": "64",
+    "title": "Teoría de juegos",
+    "previous": 20,
+    "active": 29,
+    "added": 19,
+    "rationale": "La teoría de juegos requiere matemática de información imperfecta, repetición y mecanismos.",
+    "prerequisites": [
+      "17",
+      "34"
+    ],
+    "topics_added": [
+      "Forma normal y extensiva",
+      "Estrategias puras y mixtas",
+      "Eliminación de dominadas",
+      "Juegos de suma cero",
+      "Teorema minimax",
+      "Existencia de equilibrio de Nash",
+      "Juegos de coordinación",
+      "Dilema del prisionero",
+      "Equilibrios correlacionados",
+      "Inducción hacia atrás",
+      "Equilibrio perfecto en subjuegos",
+      "Juegos bayesianos y tipos",
+      "Señalización e información asimétrica",
+      "Juegos repetidos y cooperación",
+      "Diseño de mecanismos",
+      "Subastas y compatibilidad de incentivos",
+      "Juegos evolutivos",
+      "Límites de racionalidad",
+      "Experimentos sintéticos y evaluación ética"
+    ]
+  },
+  {
+    "id": "65",
+    "title": "Empresas y proveedores",
+    "previous": 20,
+    "active": 16,
+    "added": 13,
+    "rationale": "Investigar empresas como sistemas de roles y fuentes verificables, sin atribuir algoritmos privados.",
+    "prerequisites": [
+      "49",
+      "61",
+      "95"
+    ],
+    "topics_added": [
+      "Mapa de operadores y proveedores",
+      "Roles de matemático de juegos y científico de datos",
+      "Roles de trading y control de riesgos",
+      "Laboratorios y alcance de acreditación",
+      "Sportradar y documentación pública",
+      "Hong Kong Jockey Club y fuentes institucionales",
+      "GLI y normas",
+      "Fabricantes y cambios de propiedad",
+      "Proveedores de datos deportivos",
+      "Contratos y dependencia tecnológica",
+      "Requisitos de licencias y auditorías",
+      "Conflictos de interés y separación funcional",
+      "Investigación de modelos propietarios sin especulación"
+    ]
+  },
+  {
+    "id": "66",
+    "title": "Psicología del azar",
+    "previous": 20,
+    "active": 23,
+    "added": 13,
+    "rationale": "El comportamiento humano requiere mecanismos cognitivos, evidencia y límites de diagnóstico.",
+    "prerequisites": [
+      "17",
+      "21"
+    ],
+    "topics_added": [
+      "Sesgos en percepción de secuencias",
+      "Ilusión de causalidad",
+      "Interpretación de eventos raros",
+      "Representatividad y tamaños muestrales",
+      "Efecto de casi acierto",
+      "Memoria selectiva",
+      "Falacia de mano caliente y evidencia",
+      "Independencia y errores intuitivos",
+      "Presión social y decisiones",
+      "Estrés y control inhibitorio",
+      "Toma de decisiones con incertidumbre",
+      "Diseño de estudios cognitivos",
+      "Comunicación de riesgo y prevención"
+    ]
+  },
+  {
+    "id": "67",
+    "title": "Economía conductual",
+    "previous": 20,
+    "active": 24,
+    "added": 14,
+    "rationale": "Economía conductual requiere teorías alternativas, experimentos y bienestar, no técnicas persuasivas.",
+    "prerequisites": [
+      "34",
+      "66"
+    ],
+    "topics_added": [
+      "Utilidad esperada frente a prospect theory",
+      "Ponderación de probabilidades",
+      "Puntos de referencia",
+      "Descuento hiperbólico",
+      "Preferencias inconsistentes",
+      "Contabilidad mental y presupuesto",
+      "Aversión a ambigüedad",
+      "Racionalidad limitada",
+      "Experimentos de laboratorio y validez externa",
+      "Sesgo de statu quo",
+      "Incentivos y efectos no deseados",
+      "Arquitectura de decisiones responsable",
+      "Evaluación de bienestar",
+      "Replicación y controversias"
+    ]
+  },
+  {
+    "id": "68",
+    "title": "Psicometría",
+    "previous": 20,
+    "active": 27,
+    "added": 17,
+    "rationale": "Psicometría exige evidencia de fiabilidad y validez, y límites éticos de uso.",
+    "prerequisites": [
+      "21",
+      "23",
+      "66"
+    ],
+    "topics_added": [
+      "Teoría clásica de tests",
+      "Error estándar de medición",
+      "Consistencia interna y omega",
+      "Fiabilidad test-retest",
+      "Validez de contenido",
+      "Validez de constructo",
+      "Análisis factorial exploratorio",
+      "Análisis factorial confirmatorio",
+      "Teoría de respuesta al ítem",
+      "Invarianza de medición",
+      "Funcionamiento diferencial de ítems",
+      "Interpretación de escalas y normas",
+      "Instrumentos de riesgo y licencias",
+      "Sesgos culturales",
+      "Privacidad y consentimiento",
+      "No diagnóstico y derivación profesional",
+      "Evaluación de resultados longitudinales"
+    ]
+  },
+  {
+    "id": "69",
+    "title": "Diseño digital responsable",
+    "previous": 20,
+    "active": 23,
+    "added": 13,
+    "rationale": "Evaluar interfaces desde autonomía y protección; no diseñar mecanismos de explotación conductual.",
+    "prerequisites": [
+      "66",
+      "67",
+      "75"
+    ],
+    "topics_added": [
+      "Patrones oscuros y taxonomía",
+      "Información clara de costos y probabilidades",
+      "Diseño de límites y pausas",
+      "Autoexclusión y su verificación",
+      "Accesibilidad cognitiva",
+      "Fricción protectora",
+      "Notificaciones y consentimiento",
+      "Evaluación ética de A/B",
+      "Detección de sesgo de interfaz",
+      "Protección de menores",
+      "Auditoría de publicidad",
+      "Pruebas de comprensión",
+      "Documentación de decisiones de diseño"
+    ]
+  },
+  {
+    "id": "70",
+    "title": "Impacto social y salud",
+    "previous": 20,
+    "active": 25,
+    "added": 15,
+    "rationale": "La dimensión social necesita prevención, evidencia epidemiológica y acceso a apoyo.",
+    "prerequisites": [
+      "66",
+      "68"
+    ],
+    "topics_added": [
+      "Distinción entre participación y trastorno",
+      "Factores de riesgo y protección",
+      "Consecuencias económicas familiares",
+      "Estigma y barreras de ayuda",
+      "Investigación epidemiológica y sus límites",
+      "Indicadores poblacionales",
+      "Protección de personas vulnerables",
+      "Prevención primaria, secundaria y terciaria",
+      "Política de autoexclusión",
+      "Publicidad y exposición de menores",
+      "Impactos laborales y sociales",
+      "Recursos de ayuda por jurisdicción",
+      "Evaluación de intervenciones",
+      "Investigación con consentimiento",
+      "Comunicación no estigmatizante"
+    ]
+  },
+  {
+    "id": "71",
+    "title": "Arquitectura de software",
+    "previous": 20,
+    "active": 24,
+    "added": 14,
+    "rationale": "Arquitectura transferible a sistemas científicos y transaccionales, con decisiones justificadas.",
+    "prerequisites": [
+      "05",
+      "08"
+    ],
+    "topics_added": [
+      "Requisitos funcionales y no funcionales",
+      "Modelado de dominio y límites de contexto",
+      "Contratos de API y versionado",
+      "Separación de cálculo, datos y presentación",
+      "Diseño modular y dependencias",
+      "Arquitectura orientada a eventos",
+      "Consistencia y eventual consistency",
+      "Patrones de resiliencia",
+      "Pruebas de contrato",
+      "Manejo de fallos",
+      "Arquitectura reproducible de experimentos",
+      "ADR y trade-offs",
+      "Deuda técnica y migraciones",
+      "Evaluación de seguridad por diseño"
+    ]
+  },
+  {
+    "id": "72",
+    "title": "Datos e ingeniería",
+    "previous": 20,
+    "active": 27,
+    "added": 17,
+    "rationale": "La ingeniería de datos debe cubrir calidad, temporalidad, trazabilidad y reproducción.",
+    "prerequisites": [
+      "21",
+      "71"
+    ],
+    "topics_added": [
+      "Tipos y esquemas de datos",
+      "Normalización relacional",
+      "Claves e integridad referencial",
+      "SQL analítico y ventanas",
+      "Formatos columnares",
+      "Ingesta por lotes",
+      "Ingesta incremental",
+      "Particionamiento y almacenamiento",
+      "Contratos de datos",
+      "Pruebas de calidad",
+      "Datos faltantes y duplicados",
+      "Linaje y metadatos",
+      "Versionado de datasets",
+      "Temporalidad bitemporal",
+      "Licencias y minimización",
+      "DuckDB y SQLite en bajo consumo",
+      "Reproducción local y Colab"
+    ]
+  },
+  {
+    "id": "73",
+    "title": "Sistemas transaccionales",
+    "previous": 20,
+    "active": 25,
+    "added": 15,
+    "rationale": "El dinero sintético y los eventos requieren integridad contable y seguridad transaccional.",
+    "prerequisites": [
+      "71",
+      "72"
+    ],
+    "topics_added": [
+      "Partida doble y cuentas sintéticas",
+      "Invariantes contables",
+      "Transacciones ACID",
+      "Niveles de aislamiento",
+      "Condiciones de carrera y bloqueos",
+      "Idempotencia y deduplicación",
+      "Outbox e inbox",
+      "Conciliación de tres fuentes",
+      "Reversos y correcciones",
+      "Registro inmutable lógico",
+      "Auditoría de autorizaciones",
+      "Pruebas de concurrencia",
+      "Recuperación después de fallos",
+      "Trazabilidad sin datos sensibles",
+      "Protección de información financiera"
+    ]
+  },
+  {
+    "id": "74",
+    "title": "Infraestructura",
+    "previous": 20,
+    "active": 23,
+    "added": 13,
+    "rationale": "La infraestructura necesita perfiles de ejecución, costos y recuperación, no despliegues obligatorios.",
+    "prerequisites": [
+      "71"
+    ],
+    "topics_added": [
+      "Entornos reproducibles con uv y pnpm",
+      "Dependencias bloqueadas",
+      "Perfiles CPU y RAM",
+      "Contenedores opcionales",
+      "Automatización CI multiplataforma",
+      "Cachés y artefactos",
+      "Logs, métricas y trazas",
+      "Copias y restauración probada",
+      "Gestión de secretos",
+      "Presupuesto y costos cloud",
+      "Escalado bajo demanda",
+      "Limpieza de recursos",
+      "Pruebas en hardware limitado"
+    ]
+  },
+  {
+    "id": "75",
+    "title": "Interfaces educativas",
+    "previous": 20,
+    "active": 23,
+    "added": 13,
+    "rationale": "El portal debe convertir la investigación en una experiencia pedagógica accesible.",
+    "prerequisites": [
+      "71"
+    ],
+    "topics_added": [
+      "Arquitectura de información",
+      "Navegación curricular y prerrequisitos",
+      "Búsqueda local e índices",
+      "Markdown y fórmulas accesibles",
+      "SVG con textos alternativos",
+      "Contraste y modo oscuro",
+      "Diseño mobile-first",
+      "Teclado y lectores de pantalla",
+      "Impresión y PDF",
+      "Caché offline opcional",
+      "Enlaces estables",
+      "Indicadores de progreso veraces",
+      "Pruebas de usabilidad y accesibilidad"
+    ]
+  },
+  {
+    "id": "76",
+    "title": "Aprendizaje automático",
+    "previous": 20,
+    "active": 29,
+    "added": 19,
+    "rationale": "Introducción rigurosa a ML con modelos simples, evaluación y reproducibilidad antes de redes.",
+    "prerequisites": [
+      "04",
+      "21",
+      "25"
+    ],
+    "topics_added": [
+      "Preparación y separación de datos",
+      "Ingeniería de variables",
+      "Codificación categórica",
+      "Escalado e imputación",
+      "Regresión lineal como baseline",
+      "Regresión logística",
+      "Árboles de decisión",
+      "Vecinos cercanos",
+      "Máquinas de vectores soporte",
+      "Random forests",
+      "Gradient boosting",
+      "Aprendizaje no supervisado",
+      "Clustering",
+      "Reducción dimensional",
+      "Pipelines y validación cruzada",
+      "Selección de hiperparámetros",
+      "Desbalance de clases",
+      "Interpretación de errores",
+      "Reproducibilidad y costos"
+    ]
+  },
+  {
+    "id": "77",
+    "title": "Evaluación predictiva",
+    "previous": 20,
+    "active": 29,
+    "added": 19,
+    "rationale": "Un modelo útil requiere evaluación adecuada a la pregunta, calibración y prevención de fuga.",
+    "prerequisites": [
+      "23",
+      "76"
+    ],
+    "topics_added": [
+      "Separación temporal y por grupos",
+      "Validación cruzada anidada",
+      "Rolling origin",
+      "Métricas de clasificación multiclase",
+      "PR-AUC y clases raras",
+      "Curvas de calibración",
+      "Brier y descomposición",
+      "Log loss y reglas propias",
+      "Intervalos de predicción",
+      "Evaluación de ranking",
+      "Errores por subgrupos",
+      "Comparación estadística de modelos",
+      "Incertidumbre de métricas",
+      "Fuga de etiquetas y variables posteriores",
+      "Overfitting de hiperparámetros",
+      "Validación externa",
+      "Monitoreo de deriva",
+      "Pruebas negativas y baseline",
+      "Reporte reproducible de resultados"
+    ]
+  },
+  {
+    "id": "78",
+    "title": "IA avanzada",
+    "previous": 20,
+    "active": 28,
+    "added": 18,
+    "rationale": "Separar arquitecturas, tareas, limitaciones y costo real; profundizar series temporales.",
+    "prerequisites": [
+      "76",
+      "77"
+    ],
+    "topics_added": [
+      "Perceptrón y redes multicapa",
+      "Retropropagación y optimización",
+      "Regularización en redes",
+      "CNN y datos estructurados",
+      "RNN y LSTM",
+      "Atención y Transformers",
+      "Embeddings y representación",
+      "Modelos de series temporales",
+      "ARIMA y baselines clásicos",
+      "Estacionalidad y cambios de régimen",
+      "Modelos probabilísticos de pronóstico",
+      "Ensembles y stacking",
+      "Transferencia y adaptación",
+      "AutoML y selección honesta",
+      "Incertidumbre epistémica y aleatoria",
+      "Explicabilidad local y global",
+      "Evaluación fuera de distribución",
+      "Consumo computacional y reproducibilidad"
+    ]
+  },
+  {
+    "id": "79",
+    "title": "Aprendizaje por refuerzo",
+    "previous": 20,
+    "active": 27,
+    "added": 17,
+    "rationale": "RL debe enseñar decisiones secuenciales y limitaciones de evaluación, en simuladores neutrales.",
+    "prerequisites": [
+      "26",
+      "34",
+      "76"
+    ],
+    "topics_added": [
+      "Procesos de decisión de Markov",
+      "Descuento y horizonte",
+      "Ecuaciones de Bellman",
+      "Evaluación de políticas",
+      "Iteración de valor y política",
+      "Monte Carlo para RL",
+      "Diferencias temporales",
+      "SARSA y Q-learning",
+      "Aproximación de funciones",
+      "Policy gradients",
+      "Actor-critic",
+      "Exploración y explotación en tareas neutras",
+      "Aprendizaje offline",
+      "Evaluación contrafactual de políticas",
+      "Recompensas mal especificadas",
+      "Seguridad y restricciones",
+      "Comparación con políticas simples"
+    ]
+  },
+  {
+    "id": "80",
+    "title": "Agentes de investigación",
+    "previous": 20,
+    "active": 26,
+    "added": 16,
+    "rationale": "Los agentes deben ser instrumentos científicos auditables, no ejecutores de decisiones financieras.",
+    "prerequisites": [
+      "71",
+      "72",
+      "76"
+    ],
+    "topics_added": [
+      "Contratos de herramientas",
+      "Roles y permisos mínimos",
+      "Planificación de tareas",
+      "Orquestación y estados",
+      "RAG y recuperación de fuentes",
+      "Embeddings y metadatos",
+      "Citas y trazabilidad",
+      "Memoria documental versionada",
+      "Validación de salidas",
+      "Agentes críticos independientes",
+      "Inyección de instrucciones y fuentes no confiables",
+      "Presupuesto de tokens y recursos",
+      "Evaluación de tareas",
+      "Pruebas de fallos",
+      "Aprobación humana y límites de acción",
+      "Registro y reproducción de ejecuciones"
+    ]
+  },
+  {
+    "id": "81",
+    "title": "Descubrimiento algorítmico",
+    "previous": 20,
+    "active": 27,
+    "added": 17,
+    "rationale": "La IA puede descubrir algoritmos, pero cada resultado exige prueba, benchmark y contraejemplos.",
+    "prerequisites": [
+      "10",
+      "32",
+      "76",
+      "108"
+    ],
+    "topics_added": [
+      "Búsqueda de programas y espacio de hipótesis",
+      "Representación de algoritmos",
+      "Evaluación automática y fitness",
+      "Algoritmos evolutivos",
+      "Mutación y recombinación",
+      "Optimización multiobjetivo",
+      "AlphaTensor y evidencia publicada",
+      "AlphaEvolve y evaluación de código",
+      "Búsqueda asistida por LLM",
+      "Pruebas de propiedades",
+      "Contraejemplos automáticos",
+      "Corrección frente a rapidez",
+      "Comparación con algoritmos clásicos",
+      "Costos de búsqueda y escalamiento",
+      "Sesgo de selección de benchmarks",
+      "Reproducción independiente de resultados",
+      "Límites de descubrimientos empíricos"
+    ]
+  },
+  {
+    "id": "82",
+    "title": "Razonamiento matemático",
+    "previous": 20,
+    "active": 27,
+    "added": 17,
+    "rationale": "Demostración formal no es generación de texto; profundizar lenguaje, certificados y verificación.",
+    "prerequisites": [
+      "05",
+      "10",
+      "81"
+    ],
+    "topics_added": [
+      "Sintaxis y semántica formal",
+      "Tipos dependientes y proposiciones",
+      "Correspondencia Curry-Howard",
+      "Tácticas de Lean",
+      "Lemas y bibliotecas",
+      "Construcción de pruebas elementales",
+      "Inducción formal",
+      "Reescritura y simplificación",
+      "Demostración asistida por SMT",
+      "Certificados de solvers",
+      "Extracción y validación de contraejemplos",
+      "AlphaProof y evidencia científica",
+      "Verificación de hipótesis de LLM",
+      "Axiomas y consistencia",
+      "Teoremas falsos por formalización incorrecta",
+      "Límites de decidibilidad e incompletitud",
+      "Integración de pruebas en CI"
+    ]
+  },
+  {
+    "id": "83",
+    "title": "Regresión simbólica",
+    "previous": 20,
+    "active": 26,
+    "added": 16,
+    "rationale": "Regresión simbólica debe distinguir descubrimiento de una ley y ajuste accidental.",
+    "prerequisites": [
+      "03",
+      "25",
+      "76"
+    ],
+    "topics_added": [
+      "Espacios de expresiones",
+      "Gramáticas y operadores válidos",
+      "Complejidad de expresiones",
+      "Unidades y consistencia dimensional",
+      "Búsqueda evolutiva",
+      "Optimización de parámetros",
+      "Frontera error-complejidad",
+      "Ruido y errores de medición",
+      "Identificabilidad",
+      "Validación fuera de muestra",
+      "Extrapolación y fallos",
+      "Comparación con regresión clásica",
+      "Contraejemplos",
+      "Descubrimiento de relaciones en datos sintéticos",
+      "Pruebas formales de identidades",
+      "Resultados negativos"
+    ]
+  },
+  {
+    "id": "84",
+    "title": "IA adversarial y robustez",
+    "previous": 20,
+    "active": 23,
+    "added": 13,
+    "rationale": "Robustez y seguridad experimental deben estudiar errores y defensas en entornos propios.",
+    "prerequisites": [
+      "77",
+      "91"
+    ],
+    "topics_added": [
+      "Perturbaciones de datos sintéticos",
+      "Ataques de datos como taxonomía defensiva",
+      "Sensibilidad a variables",
+      "Incertidumbre y abstención",
+      "Pruebas de estrés por subgrupos",
+      "Robustez a ruido",
+      "Evaluación de instrucciones no confiables",
+      "Controles de acceso de agentes",
+      "Validación de salidas",
+      "Pruebas de degradación controlada",
+      "Monitoreo de modelos",
+      "Separación de entrenamiento y evaluación",
+      "Reporte de riesgos residuales"
+    ]
+  },
+  {
+    "id": "85",
+    "title": "Ciencia autónoma supervisada",
+    "previous": 20,
+    "active": 26,
+    "added": 16,
+    "rationale": "La ciencia asistida exige controles de independencia, falsabilidad y evaluación de evidencia.",
+    "prerequisites": [
+      "77",
+      "80",
+      "98"
+    ],
+    "topics_added": [
+      "Formulación de hipótesis falsables",
+      "Prerregistro de experimentos",
+      "Diseño y tamaño de muestra",
+      "Agentes proponentes y críticos",
+      "Control de múltiples hipótesis",
+      "Registro de configuraciones",
+      "Linaje de datos y resultados",
+      "Resultados nulos y publicación",
+      "Replicación independiente",
+      "Revisión bibliográfica reproducible",
+      "Auditoría de citas de IA",
+      "Verificación de resultados",
+      "Ética y autoría",
+      "Límites de autonomía",
+      "Gobernanza y aprobación humana",
+      "Informe de reproducibilidad"
+    ]
+  },
+  {
+    "id": "86",
+    "title": "Fundamentos cuánticos",
+    "previous": 20,
+    "active": 31,
+    "added": 21,
+    "rationale": "Computación cuántica exige álgebra compleja, medición y circuitos antes de algoritmos.",
+    "prerequisites": [
+      "04",
+      "18",
+      "108"
+    ],
+    "topics_added": [
+      "Amplitudes complejas",
+      "Vectores normalizados",
+      "Esfera de Bloch",
+      "Notación bra-ket",
+      "Operadores hermíticos",
+      "Regla de Born y medición",
+      "Bases de medición",
+      "Puertas de un qubit",
+      "Puertas controladas",
+      "Producto tensorial y registros",
+      "Estados separables y entrelazados",
+      "Estados de Bell",
+      "Interferencia y fases relativas",
+      "Circuitos reversibles",
+      "Matrices densidad",
+      "Estados mixtos",
+      "Canales cuánticos y ruido",
+      "Decoherencia",
+      "No clonación",
+      "Simulación de circuitos pequeños",
+      "Medición repetida y error estadístico"
+    ]
+  },
+  {
+    "id": "87",
+    "title": "Algoritmos cuánticos",
+    "previous": 20,
+    "active": 27,
+    "added": 17,
+    "rationale": "Evaluar complejidad de consultas, preparación de estados y ventajas bajo supuestos explícitos.",
+    "prerequisites": [
+      "10",
+      "86"
+    ],
+    "topics_added": [
+      "Oráculos y su costo de construcción",
+      "Búsqueda no estructurada",
+      "Derivación geométrica de Grover",
+      "Probabilidad de éxito y número de iteraciones",
+      "Estimación de amplitud y error",
+      "Transformada cuántica de Fourier",
+      "Algoritmo de Deutsch-Jozsa",
+      "Algoritmo de Simon",
+      "Shor como fundamento de riesgo criptográfico",
+      "Complejidad clásica y cuántica",
+      "Qubit lógico frente a físico",
+      "Costo de preparación de datos",
+      "Profundidad y conteo de puertas",
+      "Simulación clásica y comparación",
+      "Corrección de errores introductoria",
+      "Ventaja teórica frente a práctica",
+      "Límites de predicción de eventos independientes"
+    ]
+  },
+  {
+    "id": "88",
+    "title": "Optimización cuántica",
+    "previous": 20,
+    "active": 27,
+    "added": 17,
+    "rationale": "Optimización cuántica exige formular problemas, medir calidad y comparar con solvers clásicos.",
+    "prerequisites": [
+      "31",
+      "32",
+      "86"
+    ],
+    "topics_added": [
+      "Transformación de problemas binarios a QUBO",
+      "Hamiltonianos Ising",
+      "Penalizaciones y factibilidad",
+      "Mapeo de restricciones",
+      "QAOA y circuitos alternantes",
+      "Parámetros y optimización clásica",
+      "Annealing cuántico y modelos físicos",
+      "VQE y principio variacional",
+      "Embedding y conectividad",
+      "Ruido y muestreo de soluciones",
+      "Brecha de optimalidad",
+      "Comparación con CP-SAT",
+      "Comparación con heurísticas clásicas",
+      "Costo total de ejecución",
+      "Benchmarks escalables",
+      "Validación de soluciones",
+      "No prometer ventaja cuántica sin evidencia"
+    ]
+  },
+  {
+    "id": "89",
+    "title": "IA cuántica",
+    "previous": 20,
+    "active": 21,
+    "added": 11,
+    "rationale": "IA cuántica requiere comparación justa, costo de codificación y validación en dispositivos pequeños.",
+    "prerequisites": [
+      "76",
+      "86",
+      "88"
+    ],
+    "topics_added": [
+      "Codificación de amplitud y ángulo",
+      "Medición y funciones de pérdida",
+      "Gradientes por parameter shift",
+      "Optimizadores híbridos",
+      "Ruido y estimación de métricas",
+      "Datos sintéticos de tamaño controlado",
+      "Comparación con kernels clásicos",
+      "Comparación con redes pequeñas",
+      "Generalización y tamaño de muestra",
+      "Costo de entrenamiento",
+      "Experimentos falsables y resultados nulos"
+    ]
+  },
+  {
+    "id": "90",
+    "title": "Aleatoriedad y futuro cuántico",
+    "previous": 20,
+    "active": 26,
+    "added": 16,
+    "rationale": "Distinguir aleatoriedad cuántica, extracción y seguridad poscuántica sin exagerar capacidades.",
+    "prerequisites": [
+      "86",
+      "92"
+    ],
+    "topics_added": [
+      "Fuentes físicas de entropía",
+      "Generación por medición cuántica",
+      "Sesgo de dispositivos",
+      "Modelos de adversario para QRNG",
+      "Extractores de aleatoriedad",
+      "Entropía mínima",
+      "Pruebas de salud de fuentes",
+      "Certificación de QRNG",
+      "Generadores híbridos",
+      "Comparación con CSPRNG",
+      "Costos de hardware",
+      "Errores de medición",
+      "Riesgo criptográfico por Shor",
+      "Migración poscuántica y criptoagilidad",
+      "Limitaciones de inferir futuros sorteos",
+      "Evaluación de afirmaciones comerciales"
+    ]
+  },
+  {
+    "id": "91",
+    "title": "Seguridad informática",
+    "previous": 20,
+    "active": 27,
+    "added": 17,
+    "rationale": "Seguridad de sistemas propios desde diseño, operación y respuesta, sin instrucciones de abuso.",
+    "prerequisites": [
+      "71"
+    ],
+    "topics_added": [
+      "Modelado de amenazas",
+      "Fronteras de confianza",
+      "Autenticación y autorización",
+      "MFA y recuperación",
+      "Gestión de secretos",
+      "Principio de menor privilegio",
+      "Seguridad de dependencias y cadena de suministro",
+      "SBOM y procedencia",
+      "Validación de entradas",
+      "Seguridad de APIs",
+      "Registros sin datos sensibles",
+      "Configuración segura",
+      "Protección de copias",
+      "Continuidad y recuperación",
+      "Pruebas autorizadas",
+      "Privacidad por diseño",
+      "Divulgación responsable"
+    ]
+  },
+  {
+    "id": "92",
+    "title": "Criptografía",
+    "previous": 20,
+    "active": 27,
+    "added": 17,
+    "rationale": "Criptografía requiere distinguir confidencialidad, autenticidad, entropía y migración.",
+    "prerequisites": [
+      "07",
+      "16",
+      "91"
+    ],
+    "topics_added": [
+      "Funciones hash y colisiones",
+      "MAC y autenticación",
+      "Cifrado simétrico autenticado",
+      "Criptografía asimétrica",
+      "Intercambio de claves",
+      "Firmas y verificación",
+      "Certificados y PKI",
+      "CSPRNG y fuentes de entropía",
+      "Semillas y no reutilización",
+      "Gestión de claves y rotación",
+      "Custodia y recuperación",
+      "Commit-reveal como evidencia limitada",
+      "Pruebas de integridad de registros",
+      "Criptografía poscuántica y estándares NIST",
+      "Migración híbrida y compatibilidad",
+      "Amenazas cuánticas y límites",
+      "Implementaciones y bibliotecas seguras"
+    ]
+  },
+  {
+    "id": "93",
+    "title": "Auditoría de aleatoriedad",
+    "previous": 20,
+    "active": 27,
+    "added": 17,
+    "rationale": "La auditoría de azar exige modelos nulos, potencia estadística y límites de certificación.",
+    "prerequisites": [
+      "23",
+      "35",
+      "92"
+    ],
+    "topics_added": [
+      "Uniformidad frente a independencia",
+      "Hipótesis nula de secuencias",
+      "Pruebas de frecuencia",
+      "Pruebas de rachas",
+      "Autocorrelación y espectro",
+      "Pruebas de bloques",
+      "Test chi cuadrado y tamaño esperado",
+      "Pruebas múltiples y FDR",
+      "Potencia ante sesgos conocidos",
+      "Estimación de entropía mínima",
+      "Fuentes físicas y pruebas de salud",
+      "NIST SP 800-90 y alcance",
+      "Suites estadísticas y límites",
+      "Muestras sintéticas con defectos",
+      "Reproducibilidad y semillas",
+      "Diferencia entre aprobar pruebas y ser impredecible",
+      "Informe de auditoría con incertidumbre"
+    ]
+  },
+  {
+    "id": "94",
+    "title": "Integridad y antifraude",
+    "previous": 20,
+    "active": 27,
+    "added": 17,
+    "rationale": "Antifraude requiere evidencia, controles institucionales y protección contra acusaciones infundadas.",
+    "prerequisites": [
+      "73",
+      "91",
+      "93"
+    ],
+    "topics_added": [
+      "Taxonomía de fraude y amenazas internas",
+      "Segregación de funciones",
+      "Aprobación dual",
+      "Trazabilidad de cambios",
+      "Conciliación de transacciones",
+      "Detección de anomalías supervisada",
+      "Anomalías no supervisadas",
+      "Falsos positivos y tasas base",
+      "Calibración de alertas",
+      "Revisión humana y debido proceso",
+      "Privacidad y minimización",
+      "Integridad de evidencias",
+      "Auditoría de proveedores",
+      "Controles de acceso y privilegios",
+      "Fraude digital y suplantación",
+      "Gestión de incidentes",
+      "Simulación de incidentes defensivos"
+    ]
+  },
+  {
+    "id": "95",
+    "title": "Certificación y estándares",
+    "previous": 20,
+    "active": 25,
+    "added": 15,
+    "rationale": "Certificar no es demostrar ausencia de fallos; distinguir normas, auditoría y responsabilidades.",
+    "prerequisites": [
+      "91",
+      "93",
+      "94"
+    ],
+    "topics_added": [
+      "Alcance y versión de estándares",
+      "UK Gambling Commission RTS",
+      "GLI y diferencias por producto",
+      "NIST y generación aleatoria",
+      "ISO y sistemas de gestión",
+      "Laboratorios acreditados",
+      "Independencia y conflictos de interés",
+      "Diseño de planes de ensayo",
+      "Muestreo de pruebas",
+      "Cadena de evidencia",
+      "Hallazgos y no conformidades",
+      "Remediación y seguimiento",
+      "Control de versiones certificadas",
+      "Auditoría de cambios",
+      "Límites de certificación y comunicación pública"
+    ]
+  },
+  {
+    "id": "96",
+    "title": "Derecho comparado",
+    "previous": 20,
+    "active": 26,
+    "added": 16,
+    "rationale": "Derecho comparado exige fuentes primarias, competencia territorial y vigencia, no generalizaciones.",
+    "prerequisites": [
+      "05"
+    ],
+    "topics_added": [
+      "Constitución, leyes y reglamentos",
+      "Competencia administrativa y judicial",
+      "Jurisdicciones nacionales y subnacionales",
+      "Licencias y concesiones",
+      "Monopolios y modelos mixtos",
+      "Legalidad de operadores digitales",
+      "Publicidad y menores",
+      "Intermediarios y pagos",
+      "Prevención de lavado de activos",
+      "Fiscalidad y remisión a B102",
+      "Contratos y controversias",
+      "Regulación transfronteriza",
+      "Historia legislativa y versiones",
+      "Lectura de resoluciones y sentencias",
+      "Comparación jurídica y límites",
+      "Matriz de evidencia con fecha de consulta"
+    ]
+  },
+  {
+    "id": "97",
+    "title": "Contramedidas y política pública",
+    "previous": 20,
+    "active": 25,
+    "added": 15,
+    "rationale": "No atribuir reformas a ganadores sin prueba causal; analizar objetivos y consecuencias reales.",
+    "prerequisites": [
+      "37",
+      "41",
+      "96"
+    ],
+    "topics_added": [
+      "Tipos de cambios de formato",
+      "Cambio de probabilidades y distribución de premios",
+      "Restricciones de ventas y logística",
+      "Regulación de grupos e intermediarios",
+      "Auditoría de mecanismos de redistribución",
+      "Casos documentados Australia e Irlanda",
+      "Casos documentados Estados Unidos",
+      "Reformas de protección del consumidor",
+      "Cambios comerciales no atribuibles a matemáticos",
+      "Cronologías y fuentes primarias",
+      "Inferencia causal de reformas",
+      "Efectos distributivos",
+      "Proporcionalidad y debido proceso",
+      "Evaluación de políticas mediante datos",
+      "Transparencia y recomendaciones regulatorias no comerciales"
+    ]
+  },
+  {
+    "id": "98",
+    "title": "Ética y metodología",
+    "previous": 20,
+    "active": 26,
+    "added": 16,
+    "rationale": "La metodología y ética deben formar competencias transversales desde el inicio.",
+    "prerequisites": [
+      "05"
+    ],
+    "topics_added": [
+      "Pregunta investigable",
+      "Hipótesis y falsación",
+      "Diseño experimental y observacional",
+      "Prerregistro",
+      "Consentimiento y protección de datos",
+      "Minimización y anonimización",
+      "Licencias y atribución",
+      "Autoría y uso de IA",
+      "Conflictos de interés",
+      "Sesgo de publicación",
+      "Reproducibilidad y replicabilidad",
+      "Resultados nulos",
+      "Comunicación de incertidumbre",
+      "Investigación de poblaciones vulnerables",
+      "Divulgación responsable",
+      "Política de no daño"
+    ]
+  },
+  {
+    "id": "99",
+    "title": "Observatorio científico",
+    "previous": 20,
+    "active": 24,
+    "added": 14,
+    "rationale": "El observatorio necesita vigilancia científica trazable y revisiones de vigencia, no actualización automática sin pruebas.",
+    "prerequisites": [
+      "72",
+      "98"
+    ],
+    "topics_added": [
+      "Estrategias de búsqueda bibliográfica",
+      "Identificadores DOI y versiones",
+      "Literatura gris y evaluación crítica",
+      "Matriz de afirmaciones y evidencia",
+      "Catálogos de países y operadores",
+      "Seguimiento de legislación y vigencia",
+      "Registro de cambios tecnológicos",
+      "Alertas y deduplicación",
+      "Clasificación de fuentes primarias",
+      "Extracción de metadatos",
+      "Revisión de enlaces",
+      "Control de contradicciones",
+      "Publicación de notas de investigación",
+      "Gobernanza editorial y corrección pública"
+    ]
+  },
+  {
+    "id": "100",
+    "title": "Proyecto integrador",
+    "previous": 20,
+    "active": 14,
+    "added": 14,
+    "rationale": "El proyecto integrador debe elegir un problema y demostrar resultados; no obligar IA o cuántica sin razón.",
+    "prerequisites": [
+      "85",
+      "95",
+      "97",
+      "98"
+    ],
+    "topics_added": [
+      "Selección de pregunta y alcance",
+      "Mapa de prerrequisitos",
+      "Hipótesis falsable y preregistro",
+      "Obtención lícita de datos",
+      "Baseline matemático",
+      "Simulación y verificación",
+      "Modelo alternativo si justificado",
+      "Evaluación comparativa",
+      "Incertidumbre y contraejemplos",
+      "Auditoría de datos y seguridad",
+      "Revisión legal y ética",
+      "Informe y repositorio reproducible",
+      "Defensa y revisión independiente",
+      "Transferencia a otro dominio"
+    ]
+  },
+  {
+    "id": "101",
+    "title": "Gestión inmediata después de ganar un premio",
+    "previous": 20,
+    "active": 32,
+    "added": 12,
+    "rationale": "Añadir gestión documental, decisiones reversibles, protección y contingencias posteriores al cobro.",
+    "prerequisites": [
+      "41",
+      "66",
+      "96"
+    ],
+    "topics_added": [
+      "Canales oficiales y prevención de falsos cobros",
+      "Boleto extraviado, deteriorado o disputado: investigación de reglas",
+      "Premios de menores y capacidad jurídica",
+      "Ganadores no residentes y cobro transfronterizo",
+      "Inventario documental y expediente seguro",
+      "Cálculo de monto bruto, descuentos y líquido",
+      "Plan de liquidez transitorio sin decisiones irreversibles",
+      "Entrevista y evaluación de asesores con conflictos de interés",
+      "Presupuesto de transición y obligaciones existentes",
+      "Plan de comunicación con familia y trabajo",
+      "Errores de divulgación irreversible",
+      "Protocolo frente a incidentes durante el cobro"
+    ]
+  },
+  {
+    "id": "102",
+    "title": "Legislación, impuestos y protección jurídica internacional",
+    "previous": 20,
+    "active": 38,
+    "added": 18,
+    "rationale": "La complejidad jurídica depende del tipo de premio, residencia, jurisdicción y patrimonio; ampliar casos y controles.",
+    "prerequisites": [
+      "96",
+      "101"
+    ],
+    "topics_added": [
+      "Jerarquía y vigencia de normas tributarias",
+      "Diferencia entre impuesto único, retención y declaración",
+      "Premios compartidos y atribución fiscal",
+      "Premios en especie, valoración y liquidez fiscal",
+      "Convenios tributarios y crédito por impuestos extranjeros",
+      "Residencia múltiple y cambio de residencia",
+      "Chile: tributación de donaciones y herencias",
+      "Chile: documentación de inversiones y ganancias",
+      "Estados Unidos: diferencias estatales y no residentes",
+      "Canadá y Australia: comparar tratamiento de premio y rentas posteriores",
+      "España: premios sujetos a regímenes especiales",
+      "Alemania, Francia y Portugal: fuentes oficiales comparadas",
+      "América Latina: modelos nacionales y subnacionales",
+      "Sucesiones internacionales y ley aplicable",
+      "Beneficiarios efectivos y estructuras lícitas",
+      "Prevención de evasión y declaraciones incorrectas",
+      "Controversias, reclamaciones y asistencia profesional",
+      "Simulador de impuestos parametrizado por vigencia y supuestos"
+    ]
+  },
+  {
+    "id": "103",
+    "title": "Banca nacional, internacional y gestión financiera",
+    "previous": 20,
+    "active": 37,
+    "added": 17,
+    "rationale": "El riesgo de banca exige separar productos, derechos, garantías, contrapartes y operaciones internacionales.",
+    "prerequisites": [
+      "01",
+      "63",
+      "101"
+    ],
+    "topics_added": [
+      "Balance bancario y creación de dinero",
+      "Depósitos frente a fondos de inversión y custodia segregada",
+      "Garantía de depósitos en Chile: productos, titulares y condiciones",
+      "Garantías de depósitos extranjeras y diferencias de cobertura",
+      "Resolución bancaria y prelación de acreedores",
+      "Riesgo sistémico y contagio financiero",
+      "Concentración por entidad y grupo económico",
+      "Banca privada frente a asesoría independiente",
+      "Verificación de bancos e intermediarios regulados",
+      "Banca digital y fintech: derechos y riesgos",
+      "Costos de conversión y transferencias",
+      "Controles de doble autorización",
+      "Prevención de errores y fraude en transferencias",
+      "Auditoría de estados de cuenta",
+      "Riesgo de inflación y moneda en reservas",
+      "Plan de contingencia ante caída de servicios",
+      "Comparación documental de productos y comisiones"
+    ]
+  },
+  {
+    "id": "104",
+    "title": "Inversiones, preservación y crecimiento patrimonial",
+    "previous": 20,
+    "active": 43,
+    "added": 23,
+    "rationale": "La preservación patrimonial requiere matemática financiera, diversificación, gobernanza y escenarios de largo plazo.",
+    "prerequisites": [
+      "03",
+      "18",
+      "30",
+      "34",
+      "103"
+    ],
+    "topics_added": [
+      "Flujos de caja y anualidades",
+      "Capitalización continua y tasas equivalentes",
+      "Tasa interna de retorno y valor presente neto",
+      "Tasa real y ecuación de Fisher",
+      "Riesgo de mercado, crédito y liquidez",
+      "Curva de rendimientos y convexidad",
+      "Bonos indexados a inflación",
+      "Renta variable y valoración fundamental introductoria",
+      "Fondos y ETF: tracking error y estructura de costos",
+      "Custodia y separación de activos",
+      "Bienes raíces: liquidez, impuestos y mantenimiento",
+      "Alternativos y activos ilíquidos",
+      "Diversificación por factores y geografías",
+      "Frontera de Markowitz y sus limitaciones",
+      "Riesgo de estimación de correlaciones",
+      "Simulación de shocks y pérdidas de cola",
+      "Retiros sostenibles como hipótesis",
+      "Longevidad y riesgo de secuencia",
+      "Costos, impuestos y rentabilidad neta",
+      "Inversiones empresariales y riesgo de concentración",
+      "Fraudes de inversión y conflictos de interés",
+      "Política de decisiones y revisión profesional",
+      "Escenarios de sucesión y objetivos intergeneracionales"
+    ]
+  },
+  {
+    "id": "105",
+    "title": "Monedas digitales, criptoactivos y custodia tecnológica",
+    "previous": 20,
+    "active": 40,
+    "added": 20,
+    "rationale": "Los activos digitales necesitan distinguir naturaleza jurídica, custodia, seguridad, volatilidad y fiscalidad.",
+    "prerequisites": [
+      "92",
+      "103"
+    ],
+    "topics_added": [
+      "Contabilidad de dinero electrónico y depósitos tokenizados",
+      "CBDC minorista y mayorista",
+      "Blockchain pública y permisos",
+      "Consenso y finalidad de transacciones",
+      "Riesgos de redes y gobernanza",
+      "Stablecoins respaldadas y algorítmicas",
+      "Reservas, atestaciones y auditorías",
+      "Custodia segregada y derecho en insolvencia",
+      "Diferencias entre exchange y billetera",
+      "Modelos de amenaza de autocustodia",
+      "Copias de recuperación y sucesión segura",
+      "Firmas múltiples y límites operativos",
+      "Dispositivos falsificados y cadena de suministro",
+      "Contratos inteligentes, oráculos y auditorías",
+      "Puentes y riesgos entre redes",
+      "Registros de costo fiscal y reportes",
+      "Regulación y debida diligencia de proveedores",
+      "Criptoactivos y riesgo de moneda",
+      "Migración criptográfica poscuántica sin promesas",
+      "Evaluación de afirmaciones de rendimientos garantizados"
+    ]
+  },
+  {
+    "id": "106",
+    "title": "Seguridad personal, estafas, familia y continuidad patrimonial",
+    "previous": 20,
+    "active": 41,
+    "added": 21,
+    "rationale": "La seguridad patrimonial es física, digital, familiar, psicológica y jurídica; requiere protocolos verificables y asistencia profesional.",
+    "prerequisites": [
+      "66",
+      "70",
+      "91",
+      "94",
+      "101"
+    ],
+    "topics_added": [
+      "Modelo de amenazas según nivel de exposición",
+      "Minimización de datos y búsqueda de exposición pública",
+      "Seguridad de identidad y recuperación de cuentas",
+      "SIM swap y controles preventivos",
+      "Fraude por correo, mensajería y llamadas",
+      "Verificación independiente de solicitudes de transferencia",
+      "Deepfakes de voz y video: protocolo de confirmación",
+      "Falsas plataformas e inversiones fraudulentas",
+      "Estafas de recuperación de fondos",
+      "Presión familiar y límites de comunicación",
+      "Planificación de ayuda a familiares sin dependencia",
+      "Abuso económico y coerción",
+      "Privacidad de menores y dependientes",
+      "Seguros y exclusiones de cobertura",
+      "Amenazas y conservación lícita de evidencia",
+      "Respuesta coordinada con bancos y autoridades",
+      "Salud mental y cambio de identidad social",
+      "Filantropía con debida diligencia",
+      "Incapacidad, poderes y gobernanza de acceso",
+      "Sucesión digital y continuidad de patrimonio",
+      "Plan anual de revisión y ejercicios de contingencia"
+    ]
+  },
+  {
+    "id": "107",
+    "title": "Loterías de África y Oriente Medio",
+    "previous": 0,
+    "active": 18,
+    "added": 18,
+    "rationale": "África y Oriente Medio estaban ausentes o mal ubicados en Asia/Oceanía; requieren bloque propio y evidencia local.",
+    "prerequisites": [
+      "41",
+      "96"
+    ],
+    "topics_added": [
+      "Sudáfrica: regulación y operador de lotería",
+      "Kenia: fuentes y marco institucional",
+      "Nigeria: diferencias nacionales y regionales",
+      "Ghana: estructura de lotería",
+      "Marruecos: marco y fuentes oficiales",
+      "Egipto: alcance de productos autorizados",
+      "Otros países africanos: investigación por disponibilidad de fuentes",
+      "Israel: lotería y regulación",
+      "Turquía: evolución de concesiones",
+      "Emiratos Árabes Unidos: marco y evolución regulatoria",
+      "Países del Golfo: distinguir prohibición, autorización y ausencia de evidencia",
+      "Comparación con Asia y Oceanía",
+      "Canales digitales y licencias",
+      "Protección del consumidor y menores",
+      "Fiscalidad y cobro remitidos a B102",
+      "Comparación de cambios normativos con fechas",
+      "Matriz de jurisdicciones y fuentes no verificadas",
+      "Proyecto documental regional"
+    ]
+  },
+  {
+    "id": "108",
+    "title": "Cálculo científico y reproducibilidad numérica",
+    "previous": 0,
+    "active": 22,
+    "added": 22,
+    "rationale": "Faltaba cálculo científico reproducible: las simulaciones, IA y cuántica dependen de precisión numérica y experimentación.",
+    "prerequisites": [
+      "01",
+      "03",
+      "04",
+      "05"
+    ],
+    "topics_added": [
+      "Representación binaria de números",
+      "IEEE 754 y error de redondeo",
+      "Aritmética racional y decimal exacta",
+      "Error absoluto y relativo",
+      "Estabilidad numérica y cancelación",
+      "Condicionamiento de problemas",
+      "Suma compensada",
+      "Evaluación estable de probabilidades pequeñas",
+      "Log-sum-exp y underflow",
+      "Interpolación y aproximación",
+      "Búsqueda de raíces por bisección y Newton",
+      "Integración y cuadratura numérica",
+      "Solución numérica de ecuaciones diferenciales",
+      "Métodos iterativos de álgebra lineal",
+      "Comparación de precisión con SymPy",
+      "Vectorización y memoria",
+      "Benchmarks de tiempo y recursos",
+      "Pruebas de tolerancias y propiedades",
+      "Reproducibilidad de semillas y versiones",
+      "Cuadernos científicos autónomos",
+      "Comparación Python R Julia y C++",
+      "Registros de experimentos y verificación independiente"
+    ]
+  }
+]

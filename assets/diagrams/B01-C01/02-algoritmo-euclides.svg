@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420" font-family="sans-serif">
+<title>Algoritmo de Euclides para 1071 y 462</title>
+<desc>Diagrama de proceso: se divide repetidamente y se sustituye el par (a, b) por (b, r) hasta que el resto es cero; el último divisor, 21, es el máximo común divisor de 1071 y 462.</desc>
+<defs><marker id="f" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#212121"/></marker></defs>
+<rect width="800" height="420" fill="#f5f5f5"/>
+<text x="400" y="30" text-anchor="middle" font-size="20" font-weight="bold" fill="#212121">Algoritmo de Euclides: MCD(1071, 462)</text>
+<g stroke="#212121" stroke-width="2" fill="none" marker-end="url(#f)">
+<path d="M200,95 L200,125"/><path d="M200,185 L200,215"/><path d="M200,275 L200,305"/>
+<path d="M310,245 L380,245"/><path d="M310,155 L380,155"/>
+</g>
+<rect x="90" y="60" width="220" height="35" rx="18" fill="#263238"/>
+<text x="200" y="83" text-anchor="middle" font-size="15" fill="#ffffff">Entrada: a = 1071, b = 462</text>
+<rect x="90" y="125" width="220" height="60" fill="#fff59d" stroke="#f9a825" stroke-width="2"/>
+<text x="200" y="150" text-anchor="middle" font-size="14" fill="#212121">Paso 1: 1071 = 2·462 + 147</text>
+<text x="200" y="170" text-anchor="middle" font-size="13" fill="#212121">nuevo par (462, 147)</text>
+<rect x="90" y="215" width="220" height="60" fill="#fff59d" stroke="#f9a825" stroke-width="2"/>
+<text x="200" y="240" text-anchor="middle" font-size="14" fill="#212121">Paso 2: 462 = 3·147 + 21</text>
+<text x="200" y="260" text-anchor="middle" font-size="13" fill="#212121">nuevo par (147, 21)</text>
+<rect x="90" y="305" width="220" height="60" fill="#fff59d" stroke="#f9a825" stroke-width="2"/>
+<text x="200" y="330" text-anchor="middle" font-size="14" fill="#212121">Paso 3: 147 = 7·21 + 0</text>
+<text x="200" y="350" text-anchor="middle" font-size="13" fill="#212121">resto cero: se detiene</text>
+<polygon points="520,115 640,155 520,195 400,155" fill="#b3e5fc" stroke="#0277bd" stroke-width="2"/>
+<text x="520" y="152" text-anchor="middle" font-size="13" fill="#01579b">¿resto = 0?</text>
+<text x="520" y="170" text-anchor="middle" font-size="12" fill="#01579b">no: repetir</text>
+<polygon points="520,205 640,245 520,285 400,245" fill="#b3e5fc" stroke="#0277bd" stroke-width="2"/>
+<text x="520" y="242" text-anchor="middle" font-size="13" fill="#01579b">¿resto = 0?</text>
+<text x="520" y="260" text-anchor="middle" font-size="12" fill="#01579b">no: repetir</text>
+<g stroke="#212121" stroke-width="2" fill="none" marker-end="url(#f)"><path d="M310,335 L400,335"/></g>
+<rect x="400" y="305" width="330" height="60" rx="14" fill="#c8e6c9" stroke="#2e7d32" stroke-width="2"/>
+<text x="565" y="332" text-anchor="middle" font-size="15" fill="#1b5e20">Salida: MCD = último divisor = 21</text>
+<text x="565" y="352" text-anchor="middle" font-size="13" fill="#1b5e20">y 21 = 7·462 − 3·1071 (Bézout)</text>
+<text x="665" y="155" font-size="12" fill="#212121">1.er resto 147 ≠ 0</text>
+<text x="665" y="245" font-size="12" fill="#212121">2.º resto 21 ≠ 0</text>
+<text x="400" y="400" text-anchor="middle" font-size="13" fill="#212121">Cada paso conserva el MCD: MCD(a, b) = MCD(b, r).</text>
+</svg>
