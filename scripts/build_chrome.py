@@ -69,6 +69,22 @@ PAGES = {  # ruta -> (emoji, título)
 }
 
 
+def _block_pages():
+    import json
+    out = {}
+    blocks = {b['id']: b['title'] for b in json.loads((ROOT / 'curriculum/blocks.json').read_text(encoding='utf-8'))}
+    for i, t in blocks.items():
+        r = ROOT / 'curriculum' / f'B{i}' / 'README.md'
+        if r.is_file() and '<!-- bloque:redactado -->' in r.read_text(encoding='utf-8'):
+            out[f'curriculum/B{i}/README.md'] = ('📘', f'Bloque {i} — {t}')
+            if (ROOT / 'curriculum' / f'B{i}' / 'AUTOEVALUACION.md').is_file():
+                out[f'curriculum/B{i}/AUTOEVALUACION.md'] = ('📝', f'Autoevaluación — B{i}')
+    return out
+
+
+PAGES.update(_block_pages())
+
+
 def stats():
     s = json.loads((ROOT / 'curriculum/summary.json').read_text(encoding='utf-8'))
     from scripts.audit_curriculum import audit
@@ -190,13 +206,15 @@ def build(path, st, write=True):
     text = re.sub(r'\A# .*\n+', '', text, count=1)  # el título pasa a la cabecera
     body = text.lstrip('\n').rstrip() + '\n'
     heads = [re.sub(r'^[^\w¿¡(]+', '', h).strip() for h in re.findall(r'(?m)^## (.+)$', body)]
-    svg_rel = f'assets/diagramas/paginas/{slug(path)}.svg'
+    mb = re.match(r'curriculum/B(\d+)/README\.md$', path)
+    svg_rel = f'assets/diagramas/bloques/B{mb.group(1)}.svg' if mb else f'assets/diagramas/paginas/{slug(path)}.svg'
     prefix = '../' * path.count('/')
     fig = f'<!-- figura:inicio -->\n![Mapa de la página: {title}]({prefix}{svg_rel})\n<!-- figura:fin -->\n\n'
     out = header(path, emoji, title, st) + '\n' + fig + body + '\n' + footer(path)
     if write:
         f.write_text(out, encoding='utf-8')
-        (ROOT / svg_rel).write_text(page_svg(title, heads), encoding='utf-8')
+        if not mb:
+            (ROOT / svg_rel).write_text(page_svg(title, heads), encoding='utf-8')
     return out
 
 
