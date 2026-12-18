@@ -1,32 +1,79 @@
-# Cambios
+<!-- cabecera:inicio -->
+<div align="center">
 
-## Clases piloto (0.1.0)
-- Primeras 5 clases desarrolladas (B01-C01, C03, C05, C07, C09) con >5.000 palabras, SVG propios y ejercicios resueltos; validador estricto `scripts/validate_lesson.py` con pruebas positivas y negativas. Revisión independiente pendiente.
+# 📜 Registro de cambios
 
-## 0.1.0
-- 100 bloques y 2000 fichas; 10000 consignas sin resolver.
-- 20 microclases y 20 experimentos de referencia con cuadernos autónomos.
-- Portal, SQLite, catálogos iniciales, roles de agentes, puerta de revisión, CI y despliegue manual.
-- Pendientes explícitos: 2000 clases completas, investigación de 50 jurisdicciones, integraciones avanzadas, agentes autónomos e índice vectorial.
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 unidades · 5 clases desarrolladas**
 
-### Revisión de la base 0.1.0 (sin nuevo tag)
-- Política de licencias MIT para código y CC BY-NC-SA 4.0 para nuevo contenido educativo original; preservación de permisos históricos.
-- Estándar de 5.000 palabras por clase, 3 SVG, fuentes y ejercicios resueltos; plantilla y auditoría inicial del progreso.
-- Contenidos y laboratorios previos conservados; no se certifican clases completas.
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](curriculum/README.md) [![unidades](https://img.shields.io/badge/unidades-2743-1f6feb?style=flat-square)](curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-5-2e8b57?style=flat-square)](docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](LICENSE-CONTENT.md)
 
-## Ampliación de la base 0.1.0 (sin publicación confirmada)
+[🏠 Inicio](README.md) ·
+[👋 Empieza](docs/EMPIEZA-AQUI.md) ·
+[📋 Currículo](curriculum/README.md) ·
+[🧭 Rutas](docs/RUTAS_DE_APRENDIZAJE.md) ·
+[📖 Documentación](docs/README.md) ·
+[📚 Fuentes](docs/FUENTES.md) ·
+[❓ FAQ](docs/PREGUNTAS_FRECUENTES.md)
 
-- Se preservan B01–B100 y L01–L20. B101–B106: 120 nuevas fichas y 600 actividades propuestas; índice, portal y SQLite actualizados.
-- Se incorporan fuentes oficiales iniciales y laboratorio complementario de patrimonio, no asesoría personalizada.
+</div>
 
-## Revisión curricular orgánica de la base (sin nuevo tag)
+---
+<!-- cabecera:fin -->
 
-- 108 bloques y 2.743 unidades de temario activo; 1.056 redirecciones históricas.
-- Diagnóstico y ampliación de cada bloque; B107 y B108; dependencias entre bloques.
-- Los ejercicios genéricos anteriores quedan archivados, sin simular soluciones. Catálogos, portal, SQLite y pruebas sincronizados.
+<!-- figura:inicio -->
+![Mapa de la página: Registro de cambios](assets/diagramas/paginas/changelog.svg)
+<!-- figura:fin -->
 
-## Consolidación de la identidad del programa (base 0.1.0)
+Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). El proyecto permanece en **0.1.0** durante la construcción inicial: las ampliaciones se registran dentro de esta versión mientras no se autorice un nuevo número.
 
-- Nombre del repositorio: `mathematics-of-chance-and-uncertainty-program`. La revisión sustituye la denominación del repositorio anterior, no su currículo.
-- Se alinean README, metadatos Python y JavaScript, citación y portal; se preservan los artefactos históricos, las licencias, identificadores, el currículo orgánico, los laboratorios y los catálogos.
-- Se documentan la transición y el alcance vigente. No se crea ni publica un tag nuevo.
+## 0.1.0 — Base inicial
+
+### Añadido
+- **Documentación profesional**: cabecera, mapa visual y pie uniformes en todos los documentos (`scripts/build_chrome.py`); `CODE_OF_CONDUCT`, `SUPPORT`, `INSTALL`, `DISCLAIMER`, `GOVERNANCE`, `LICENSING_AUDIT`, `AGENTS`; guías de estudiante y formador, rutas generadas desde los catálogos, glosario, preguntas frecuentes, metodología, ética, fuentes, validación, pruebas, alcance, competencias y programa.
+- **Plantillas de GitHub**: formularios de issues (clase, fuente, error), plantilla de pull request, `CODEOWNERS`, Dependabot y flujos de seguridad y enlaces.
+- **Verificadores**: `scripts/check_links.py` (enlaces internos y anclas) y pruebas de documentación.
+- **Cinco clases piloto desarrolladas** (B01-C01, C03, C05, C07, C09): más de 5.000 palabras válidas cada una, 3–4 SVG originales, 6–7 ejercicios resueltos y código verificado. Revisión independiente pendiente.
+- **Validador estricto** `scripts/validate_lesson.py` con pruebas positivas y negativas; guía de redacción de una clase.
+- Política de licencias: MIT para código y CC BY-NC-SA 4.0 para contenido educativo original nuevo; preservación de permisos históricos.
+- Especialización de patrimonio sobrevenido (B101–B106) y laboratorio complementario `src/wealth_lab.py`, sin asesoría personalizada.
+- Bloques B107 (África y Oriente Medio) y B108 (cálculo científico y reproducibilidad numérica).
+
+### Cambiado
+- Revisión curricular orgánica: **108 bloques y 2.743 unidades** de temario activo; 1.056 redirecciones históricas; sin cuota uniforme por bloque. Los ejercicios genéricos anteriores quedan archivados, sin soluciones simuladas.
+- Identidad: el repositorio se denomina `mathematics-of-chance-and-uncertainty-program`; el nombre anterior es solo referencia histórica.
+- Titular del copyright MIT: Vladimir Acuña, coherente con los demás programas del propietario.
+- Las pruebas de laboratorio comparan con tolerancia de coma flotante para que el CI sea estable en Linux, macOS y Windows.
+
+### Pendiente (explícito)
+- Desarrollar y revisar las 2.738 unidades restantes; revisión humana independiente de las 5 clases piloto.
+- Verificar las fuentes (hoy «localizadas»), investigar a fondo las 50 jurisdicciones y la vigencia normativa.
+- Integraciones avanzadas: agentes ejecutables, índice vectorial, IA y cuántica experimentales.
+- Mediciones reales de recursos; pruebas en Android, ChromeOS, Colab y RStudio; Docker.
+- Revisión de accesibilidad del portal.
+
+<!-- pie:inicio -->
+---
+
+<div align="center">
+
+**Define · calcula · simula · verifica · interpreta · duda**
+
+**[Inicio](README.md)** · **[Currículo](curriculum/README.md)** · **[Rutas](docs/RUTAS_DE_APRENDIZAJE.md)** ·
+**[Glosario](docs/GLOSARIO.md)** · **[Fuentes](docs/FUENTES.md)** · **[Estado](docs/status.md)** ·
+**[Cambios](CHANGELOG.md)** · **[Contribuir](CONTRIBUTING.md)** · **[Seguridad](SECURITY.md)** ·
+**[Ayuda](SUPPORT.md)** · **[Licencias](LICENSING_AUDIT.md)**
+
+<br>
+
+Programa de estudio e investigación. No es un servicio de apuestas, de asesoría financiera ni de predicción de sorteos.
+
+**¿Te resulta útil? ⭐ Dale una estrella al repositorio.**
+
+[![GitHub stars](https://img.shields.io/github/stars/vladimiracunadev-create/mathematics-of-chance-and-uncertainty-program?style=social)](https://github.com/vladimiracunadev-create/mathematics-of-chance-and-uncertainty-program/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/vladimiracunadev-create/mathematics-of-chance-and-uncertainty-program?style=social)](https://github.com/vladimiracunadev-create/mathematics-of-chance-and-uncertainty-program/network/members)
+[![Follow](https://img.shields.io/github/followers/vladimiracunadev-create?style=social&label=Follow)](https://github.com/vladimiracunadev-create)
+
+Hecho con 📐 y ☕ por [Vladimir Acuña](https://github.com/vladimiracunadev-create)
+
+</div>
+<!-- pie:fin -->

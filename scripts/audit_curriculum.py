@@ -8,10 +8,25 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 
 
+def strip_fences(text):
+    """Elimina bloques de código cercados (``` o ~~~) en tiempo lineal."""
+    out, fence = [], None
+    for line in text.splitlines(keepends=True):
+        m = re.match(r'\s*(`{3,}|~{3,})', line)
+        if fence is None:
+            if m:
+                fence = m.group(1)
+                continue
+            out.append(line)
+        elif m and m.group(1)[0] == fence[0] and len(m.group(1)) >= len(fence) and line.strip() == m.group(1):
+            fence = None
+    return ''.join(out)
+
+
 def count_words(text):
     """Conteo conservador: prosa Markdown, sin código, tablas ni bibliografía final."""
     text = re.sub(r'\A---\s*\n.*?\n---\s*\n', '', text, flags=re.S)
-    text = re.sub(r'(?ms)^\s*(`{3,}|~{3,}).*?^\s*\1\s*$', '', text)
+    text = strip_fences(text)
     text = re.sub(r'(?im)^#{1,6}\s+(referencias|bibliograf[ií]a|fuentes)(?:\s.*)?\n[\s\S]*', '', text)
     text = re.sub(r'\$\$[\s\S]*?\$\$|\$[^\n$]*\$|`[^`\n]*`', '', text)
     text = re.sub(r'!\[[^\]]*\]\([^)]*\)|<[^>]*>|https?://\S+', '', text)

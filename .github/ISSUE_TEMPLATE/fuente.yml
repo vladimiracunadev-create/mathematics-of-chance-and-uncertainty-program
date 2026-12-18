@@ -1,0 +1,27 @@
+name: 📚 Fuente rota o dudosa
+description: Una referencia que no abre, no existe o no respalda la afirmación
+title: "[Fuente] "
+labels: ["fuentes"]
+body:
+  - type: input
+    id: ref
+    attributes:
+      label: ID de la referencia o clase
+      placeholder: R28 / B01-C03
+    validations: {required: true}
+  - type: dropdown
+    id: problema
+    attributes:
+      label: Problema
+      options:
+        - No abre (enlace roto)
+        - No respalda la afirmación
+        - Versión o vigencia desactualizada
+        - Licencia o derechos de redistribución
+        - Otro
+    validations: {required: true}
+  - type: textarea
+    id: detalle
+    attributes:
+      label: Detalle y fuente alternativa (autor, título, fecha, DOI o URL oficial)
+    validations: {required: true}

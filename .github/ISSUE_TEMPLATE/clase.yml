@@ -1,0 +1,26 @@
+name: 🎓 Propuesta de clase o mejora curricular
+description: Proponer desarrollar, fusionar, dividir o mover una unidad
+title: "[Clase] "
+labels: ["currículo"]
+body:
+  - type: input
+    id: id
+    attributes:
+      label: ID de la unidad o bloque
+      placeholder: B11-C05
+    validations: {required: true}
+  - type: dropdown
+    id: tipo
+    attributes:
+      label: Tipo de cambio
+      options: [Desarrollar la clase, Corregir alcance, Fusionar, Dividir, Mover, Nueva unidad]
+    validations: {required: true}
+  - type: textarea
+    id: justificacion
+    attributes:
+      label: Justificación (resultados de aprendizaje, prerrequisitos, solapamientos)
+    validations: {required: true}
+  - type: textarea
+    id: fuentes
+    attributes:
+      label: Fuentes propuestas (solo las que hayas abierto)

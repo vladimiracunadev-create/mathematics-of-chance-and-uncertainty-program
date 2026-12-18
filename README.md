@@ -1,50 +1,190 @@
-# Mathematics of Chance and Uncertainty Program
+<div align="center">
 
-**Programa de Aprendizaje e Investigación en Matemática del Azar, la Incertidumbre y la Computación Inteligente** · v0.1.0 · MIT (código) · CC BY-NC-SA 4.0 (nuevo contenido educativo original)
+# 🎲 Matemática del Azar y la Incertidumbre
 
-Programa de aprendizaje e investigación científica, desde los fundamentos hasta la investigación avanzada. Loterías, hípica, deportes, casinos y sistemas digitales como objetos de estudio; estadística, optimización, IA, computación cuántica, regulación y protección del consumidor. No permite apostar, no predice sorteos genuinamente aleatorios y no contiene conexiones a operadores.
+![Portada del programa: bloques, unidades, clases desarrolladas y laboratorios](assets/diagramas/portada.svg)
 
-La identidad del programa, la migración nominal y los documentos históricos están descritos en [Identidad del programa](docs/IDENTIDAD-DEL-PROGRAMA.md). El [mapa curricular vigente](curriculum/README.md) es la referencia académica actual. Los laboratorios, el portal y la infraestructura son recursos pedagógicos, no un sistema de apuestas.
+## **108 bloques · 2.743 unidades · de la aritmética a la investigación**
 
-## Inicio rápido
+**Programa de Aprendizaje e Investigación en Matemática del Azar, la Incertidumbre y la Computación Inteligente.**
+Combinatoria, probabilidad, estadística, simulación, optimización, historia, regulación, inteligencia artificial, computación cuántica, seguridad y patrimonio — con las loterías, los casinos, la hípica y los deportes como **objetos de estudio**, no de apuesta.
+
+[![CI](https://github.com/vladimiracunadev-create/mathematics-of-chance-and-uncertainty-program/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/vladimiracunadev-create/mathematics-of-chance-and-uncertainty-program/actions/workflows/ci.yml)
+[![Seguridad](https://github.com/vladimiracunadev-create/mathematics-of-chance-and-uncertainty-program/actions/workflows/security.yml/badge.svg?branch=main)](https://github.com/vladimiracunadev-create/mathematics-of-chance-and-uncertainty-program/actions/workflows/security.yml)
+[![Enlaces](https://github.com/vladimiracunadev-create/mathematics-of-chance-and-uncertainty-program/actions/workflows/links.yml/badge.svg?branch=main)](https://github.com/vladimiracunadev-create/mathematics-of-chance-and-uncertainty-program/actions/workflows/links.yml)
+
+[![Versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=for-the-badge)](CHANGELOG.md)
+[![Bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=for-the-badge)](curriculum/README.md)
+[![Unidades](https://img.shields.io/badge/unidades-2.743-1f6feb?style=for-the-badge)](curriculum/README.md)
+[![Desarrolladas](https://img.shields.io/badge/desarrolladas-5-2e8b57?style=for-the-badge)](docs/status.md)
+[![Laboratorios](https://img.shields.io/badge/laboratorios-20-e67e22?style=for-the-badge)](laboratories/README.md)
+[![Idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=for-the-badge)](README.md)
+[![Código](https://img.shields.io/badge/código-MIT-3fb950?style=for-the-badge)](LICENSE)
+[![Contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-7c5cff?style=for-the-badge)](LICENSE-CONTENT.md)
+
+[![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat-square&logo=python&logoColor=white)](INSTALL.md)
+[![SQLite](https://img.shields.io/badge/SQLite-catálogo-003B57?style=flat-square&logo=sqlite&logoColor=white)](knowledge-base/README.md)
+[![Jupyter](https://img.shields.io/badge/Jupyter-notebooks-F37626?style=flat-square&logo=jupyter&logoColor=white)](notebooks/)
+[![Markdown](https://img.shields.io/badge/Markdown-contenido-000000?style=flat-square&logo=markdown&logoColor=white)](curriculum/README.md)
+[![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-portal-222?style=flat-square&logo=githubpages&logoColor=white)](portal/README.md)
+
+[👋 Empieza aquí](docs/EMPIEZA-AQUI.md) ·
+[📋 Currículo](curriculum/README.md) ·
+[🧭 Rutas](docs/RUTAS_DE_APRENDIZAJE.md) ·
+[🎓 Guía del estudiante](docs/GUIA_DEL_ESTUDIANTE.md) ·
+[🧑‍🏫 Guía del formador](docs/GUIA_DEL_FORMADOR.md) ·
+[📖 Glosario](docs/GLOSARIO.md) ·
+[🧪 Laboratorios](laboratories/README.md) ·
+[📚 Fuentes](docs/FUENTES.md) ·
+[📊 Estado](docs/status.md) ·
+[❓ FAQ](docs/PREGUNTAS_FRECUENTES.md) ·
+[🗺️ Roadmap](ROADMAP.md) ·
+[🤝 Contribuir](CONTRIBUTING.md) ·
+[🔐 Seguridad](SECURITY.md)
+
+</div>
+
+---
+
+> [!IMPORTANT]
+> **Esto es un programa de aprendizaje e investigación.** No permite apostar, no predice sorteos genuinamente aleatorios, no es asesoría financiera ni jurídica y no se conecta a operadores, bancos ni exchanges. Lee el [aviso](DISCLAIMER.md).
+
+> [!NOTE]
+> **Estado honesto:** el temario está completo (108 bloques, 2.743 unidades), pero **solo 5 clases están desarrolladas** y ninguna está aún revisada por una persona experta. Cada ficha muestra su estado. Véase el [estado del programa](docs/status.md).
+
+## 👋 ¿Primera vez aquí?
+
+No necesitas saber nada ni instalar nada. **[Empieza aquí](docs/EMPIEZA-AQUI.md)**: eliges la frase que más se parece a ti y te dice con qué clase partir. La primera clase es [B01-C01 Enteros](curriculum/B01/B01-C01.md).
+
+## 🎯 Qué es esto
+
+Un currículo **secuencial y orgánico** que parte de los enteros y llega a la investigación avanzada. El número de clases de cada bloque depende de su alcance, no de una cuota; el orden de estudio lo marca el [grafo de prerrequisitos](docs/RUTAS_DE_APRENDIZAJE.md), no la numeración. Cada clase desarrollada incluye:
+
+- 🎯 **Resultados de aprendizaje** observables.
+- 💡 **Intuición**, **definición simple y formal** y **cálculo manual** paso a paso.
+- 🧩 **Al menos 3 diagramas SVG originales** y explicados.
+- 💻 **Código comentado** y ejecutable, con verificación por una segunda vía.
+- ✍️ **Al menos 5 ejercicios resueltos** con verificación e interpretación.
+- ⚠️ **Errores frecuentes** y **contraejemplos**; **glosario bilingüe**; **autoevaluación**.
+- 📚 **Referencias** trazables, con lo no consultado rotulado como tal.
+
+## 🧭 Mapa del programa
+
+```mermaid
+flowchart LR
+    A["🧱 Fundamentos<br/>B01–B10"] --> B["🔢 Conteo<br/>B11–B15"]
+    B --> C["🎲 Probabilidad y estadística<br/>B16–B27"]
+    C --> D["🌀 Modelos y decisión<br/>B28–B35"]
+    C --> E["🌎 Historia, industrias y regulación<br/>B36–B65"]
+    C --> F["🤖 IA y ⚛️ cuántica<br/>B76–B90"]
+    E --> G["🏦 Patrimonio<br/>B101–B106"]
+    F --> H["🔬 Investigación<br/>B99–B100"]
+    D --> H
+    G --> H
+```
+
+| Etapa | Bloques | Contenido |
+|---|---|---|
+| 🧱 Fundamentos | B01–B10 | Aritmética, álgebra, funciones, álgebra lineal, lógica, conjuntos, números, grafos, recurrencias, complejidad |
+| 🔢 Conteo | B11–B15 | Conteo, cobertura, condensación y pruebas combinatorias |
+| 🎲 Probabilidad y estadística | B16–B27 | Probabilidad, variables, distribuciones, muestreo, inferencia, regresión, procesos, teoremas límite |
+| 🌀 Modelos | B28–B35 | Caos, medida, riesgos extremos, optimización, simulación, utilidad, información |
+| 📜 Historia | B36–B40 | Orígenes, investigadores, métodos y fracasos |
+| 🌎 Industrias y regulación | B41–B65, B96–B97, B107 | Loterías, casinos, hípica, deportes, mercados, operadores, derecho comparado |
+| 🧠 Conducta y sociedad | B66–B70 | Psicología, economía conductual, psicometría, diseño responsable, impacto social |
+| 💻 Ingeniería | B71–B75, B108 | Software, datos, sistemas, infraestructura, cálculo numérico |
+| 🤖 IA | B76–B85 | Aprendizaje automático, agentes, descubrimiento algorítmico |
+| ⚛️ Cuántica | B86–B90 | Fundamentos, algoritmos, optimización, aleatoriedad |
+| 🔐 Seguridad | B91–B95 | Seguridad, criptografía, auditoría de aleatoriedad, antifraude, estándares |
+| 🔬 Investigación | B98–B100 | Ética, observatorio científico, proyecto integrador |
+| 🏦 Patrimonio | B101–B106 | Premio, impuestos, banca, inversiones, criptoactivos, seguridad personal |
+
+## 🚀 Inicio rápido
 
 Requisitos: Python 3.10+; sin dependencias. Desde la raíz:
 
-```sh
-uv run python -m unittest discover -s tests -v
-uv run python src/chance_lab.py 6
-python -m http.server 8000 --directory portal
+```bash
+python3 -m unittest discover -s tests -v
 ```
 
-Sin uv: usar `python` directamente. Abrir http://localhost:8000 o `portal/index.html`. Node/pnpm opcionales: `pnpm run check`. Docker opcional: `docker compose up --build` y `docker compose down`. No ejecutar todos los perfiles simultáneamente.
+```bash
+python3 src/chance_lab.py 6
+```
 
-## Navegación
+```bash
+python3 -m http.server 8000 --directory portal
+```
 
-- [Mapa curricular](curriculum/README.md): 108 bloques y 2.743 unidades activas de temario; conteos derivados del catálogo.
-- [Microclases desarrolladas](curriculum/developed/README.md): 20 con ejemplos y autoevaluación resuelta.
-- [Laboratorios](laboratories/README.md): 20 experimentos de referencia; [notebooks](notebooks/) autónomos.
-- [Investigadores](researchers/README.md), [casos](historical-cases/), [métodos](mathematical-methods/README.md), [industrias](industries/), [operadores](operators/README.md).
-- [Jurisdicciones](countries/README.md), [normas](regulations/README.md), [fuentes](references/README.md).
-- [Base de conocimiento](knowledge-base/README.md), [agentes](agents/), [subagentes](subagents/), [skills](skills/), [harness](harness/README.md).
-- [Arquitectura](docs/architecture.md), [pedagogía](docs/pedagogy.md), [estado y limitaciones](docs/status.md), [roadmap](ROADMAP.md).
+Abre <http://localhost:8000> o `portal/index.html`. En Windows usa `py -3`; con uv, `uv run python`. Docker es opcional. [Instalación completa](INSTALL.md).
 
-Estado real: 5 de 2.743 clases desarrolladas (B01-C01, C03, C05, C07, C09), pendientes de revisión independiente; ver [estado](docs/status.md). El currículo completo es un objetivo, no una afirmación de que las clases están desarrolladas. Cada ficha identifica su estado. El ZIP no contiene el prompt maestro externo.
+## 🧪 Laboratorios y práctica
 
-## Publicación
+20 laboratorios de referencia (L01–L20) con resultados esperados y pruebas; un laboratorio patrimonial independiente (`python3 src/wealth_lab.py`); 20 notebooks autónomos; 20 microclases con autoevaluación. Todo con **datos sintéticos y unidades ficticias**. → [Laboratorios](laboratories/README.md) · [Notebooks](notebooks/) · [Microclases](curriculum/developed/README.md)
 
-Probar localmente; crear rama e inspeccionar `git status`, no sobrescribir un repositorio existente. El workflow Pages es manual y requiere habilitar GitHub Actions como fuente de Pages. Publicar únicamente tras aprobación humana. Código original MIT; contenido educativo nuevo original CC BY-NC-SA 4.0; terceros según su licencia. Los permisos anteriores se conservan.
+## 🔬 Investigación e infraestructura
 
+| Recurso | Contenido |
+|---|---|
+| [Investigadores](researchers/README.md) · [Casos históricos](historical-cases/) | 33 fichas y casos con hechos, interpretaciones y conjeturas separados |
+| [Jurisdicciones](countries/README.md) · [Normas](regulations/README.md) | 50 jurisdicciones iniciales, vigencia pendiente de verificación |
+| [Industrias](industries/) · [Operadores](operators/README.md) · [Métodos](mathematical-methods/README.md) | Modelos públicos y sintéticos |
+| [Fuentes](docs/FUENTES.md) · [Base de conocimiento](knowledge-base/README.md) | 33 referencias de partida y catálogo SQLite |
+| [Agentes](agents/catalog.json) · [Subagentes](subagents/) · [Skills](skills/) · [Harness](harness/README.md) | Roles y puerta de revisión; **no son servicios en ejecución** |
+| [Portal](portal/README.md) | Sitio estático, ligero y sin red |
 
-## Estándar académico ampliado
+## 📏 Calidad y verificación
 
-[![Código MIT](https://img.shields.io/badge/código-MIT-3fb950)](LICENSE) [![Contenido CC BY-NC-SA 4.0](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff)](LICENSE-CONTENT.md)
+```mermaid
+flowchart LR
+    R["Redacción"] --> V["validate_lesson.py<br/>(automático)"]
+    V --> H["Revisión independiente<br/>(humana)"]
+    H --> A["Aprobación"]
+    A --> P["Publicación"]
+```
 
-Cada clase completa: mínimo 5.000 palabras, 3 SVG originales, 3 fuentes verificadas salvo excepción revisada, 5 ejercicios resueltos y revisión independiente. Véanse [pedagogía](docs/pedagogy.md), [licencias](docs/LICENCIAS.md) y [estado](docs/status.md). Auditoría preliminar: `python scripts/audit_curriculum.py`.
+El validador estricto comprueba palabras, SVG seguros, ejercicios resueltos, referencias, licencia, duplicación y ejecución del código. **No** certifica exactitud ni veracidad de fuentes: eso corresponde a la revisión humana. [Validación](docs/VALIDACION.md) · [Pruebas](docs/PRUEBAS.md).
 
-## Especialización: patrimonio sobrevenido
+## 📜 Licencias
 
-[B101–B106](curriculum/README.md): gestión inmediata, impuestos, banca, inversiones, activos digitales y seguridad integral. [Guía de integración](docs/patrimonio-sobrevenido.md). 231 unidades activas de temario en la especialización. Laboratorio complementario independiente: `python src/wealth_lab.py`.
+| Qué | Licencia |
+|---|---|
+| 💻 Código (scripts, motores, pruebas, portal) | [MIT](LICENSE) |
+| 📚 Contenido educativo original (clases, ejercicios, SVG, guías) | [CC BY-NC-SA 4.0](LICENSE-CONTENT.md) |
+| 🗃️ Datos, 🖼️ recursos, 🌐 terceros, ™️ marcas | Condiciones de origen: [datos](DATA_LICENSES.md) · [recursos](ASSET_LICENSES.md) · [terceros](THIRD_PARTY_NOTICES.md) · [marcas](TRADEMARKS.md) |
 
-## Revisión curricular
+Los permisos anteriores se conservan. [Auditoría de licencias](LICENSING_AUDIT.md) · [Historia](docs/LICENSING_HISTORY.md).
 
-[Informe por bloque](docs/revision-curricular.md). No se exige una cuota uniforme de clases. Los identificadores históricos se preservan o redirigen. Los conteos del catálogo se recalculan y las fichas no se presentan como enseñanza completa.
+## 📖 Citar
+
+Véase [CITATION.cff](CITATION.cff). GitHub ofrece «Cite this repository» en la barra lateral.
+
+## 🪪 Identidad
+
+El repositorio anterior, `mathematics-of-chance-and-intelligent-systems`, solo se conserva como referencia histórica: [identidad del programa](docs/IDENTIDAD-DEL-PROGRAMA.md).
+
+<!-- pie:inicio -->
+---
+
+<div align="center">
+
+**Define · calcula · simula · verifica · interpreta · duda**
+
+**[Inicio](README.md)** · **[Currículo](curriculum/README.md)** · **[Rutas](docs/RUTAS_DE_APRENDIZAJE.md)** ·
+**[Glosario](docs/GLOSARIO.md)** · **[Fuentes](docs/FUENTES.md)** · **[Estado](docs/status.md)** ·
+**[Cambios](CHANGELOG.md)** · **[Contribuir](CONTRIBUTING.md)** · **[Seguridad](SECURITY.md)** ·
+**[Ayuda](SUPPORT.md)** · **[Licencias](LICENSING_AUDIT.md)**
+
+<br>
+
+Programa de estudio e investigación. No es un servicio de apuestas, de asesoría financiera ni de predicción de sorteos.
+
+**¿Te resulta útil? ⭐ Dale una estrella al repositorio.**
+
+[![GitHub stars](https://img.shields.io/github/stars/vladimiracunadev-create/mathematics-of-chance-and-uncertainty-program?style=social)](https://github.com/vladimiracunadev-create/mathematics-of-chance-and-uncertainty-program/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/vladimiracunadev-create/mathematics-of-chance-and-uncertainty-program?style=social)](https://github.com/vladimiracunadev-create/mathematics-of-chance-and-uncertainty-program/network/members)
+[![Follow](https://img.shields.io/github/followers/vladimiracunadev-create?style=social&label=Follow)](https://github.com/vladimiracunadev-create)
+
+Hecho con 📐 y ☕ por [Vladimir Acuña](https://github.com/vladimiracunadev-create)
+
+</div>
+<!-- pie:fin -->
