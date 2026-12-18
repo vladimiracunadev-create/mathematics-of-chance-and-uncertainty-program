@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 540" width="1000" height="540" font-family="sans-serif">
+<title>Mapa para elegir una distribución discreta</title>
+<desc>Diagrama de decisión que parte de la pregunta qué se está contando y conduce a Bernoulli, binomial, hipergeométrica, geométrica, binomial negativa, Poisson, uniforme discreta y multinomial según la situación.</desc>
+<rect width="1000" height="540" fill="#f4f7fb"/>
+<text x="500" y="34" font-size="21" font-weight="bold" text-anchor="middle" fill="#2b2b2b">¿Qué distribución discreta uso? Empieza por lo que cuentas</text>
+<rect x="380" y="56" width="240" height="50" rx="10" fill="#fff2cc" stroke="#555" stroke-width="1.5"/><text x="500.0" y="86.0" font-size="16" text-anchor="middle" fill="#222" font-weight="bold">¿Qué estás contando?</text>
+<line x1="500" y1="106" x2="110" y2="160" stroke="#666" stroke-width="1.5"/>
+<rect x="30" y="160" width="160" height="56" rx="10" fill="#dff0d8" stroke="#555" stroke-width="1.5"/><text x="110.0" y="193.0" font-size="16" text-anchor="middle" fill="#222" font-weight="bold">Un solo intento</text>
+<line x1="500" y1="106" x2="295" y2="160" stroke="#666" stroke-width="1.5"/>
+<rect x="215" y="160" width="160" height="56" rx="10" fill="#dff0d8" stroke="#555" stroke-width="1.5"/><text x="295.0" y="193.0" font-size="16" text-anchor="middle" fill="#222" font-weight="bold">Éxitos en n intentos</text>
+<line x1="500" y1="106" x2="480" y2="160" stroke="#666" stroke-width="1.5"/>
+<rect x="400" y="160" width="160" height="56" rx="10" fill="#dff0d8" stroke="#555" stroke-width="1.5"/><text x="480.0" y="193.0" font-size="16" text-anchor="middle" fill="#222" font-weight="bold">Intentos hasta el éxito</text>
+<line x1="500" y1="106" x2="670" y2="160" stroke="#666" stroke-width="1.5"/>
+<rect x="590" y="160" width="160" height="56" rx="10" fill="#dff0d8" stroke="#555" stroke-width="1.5"/><text x="670.0" y="193.0" font-size="16" text-anchor="middle" fill="#222" font-weight="bold">Sucesos por unidad</text>
+<line x1="500" y1="106" x2="870" y2="160" stroke="#666" stroke-width="1.5"/>
+<rect x="790" y="160" width="160" height="56" rx="10" fill="#dff0d8" stroke="#555" stroke-width="1.5"/><text x="870.0" y="193.0" font-size="16" text-anchor="middle" fill="#222" font-weight="bold">Varias categorías</text>
+<line x1="110" y1="216" x2="110" y2="270" stroke="#666" stroke-width="1.5"/>
+<rect x="30" y="270" width="160" height="60" rx="10" fill="#e3dcf7" stroke="#555" stroke-width="1.5"/><text x="110.0" y="300.0" font-size="16" text-anchor="middle" fill="#222" font-weight="bold">Bernoulli</text><text x="110.0" y="318.0" font-size="12" text-anchor="middle" fill="#333">0 o 1, con probabilidad p</text>
+<line x1="295" y1="216" x2="295" y2="270" stroke="#666" stroke-width="1.5"/>
+<rect x="215" y="270" width="160" height="60" rx="10" fill="#e3dcf7" stroke="#555" stroke-width="1.5"/><text x="295.0" y="300.0" font-size="16" text-anchor="middle" fill="#222" font-weight="bold">Binomial</text><text x="295.0" y="318.0" font-size="12" text-anchor="middle" fill="#333">con reposición, p fija</text>
+<line x1="295" y1="330" x2="295" y2="350" stroke="#666" stroke-width="1.5"/>
+<rect x="215" y="350" width="160" height="60" rx="10" fill="#e3dcf7" stroke="#555" stroke-width="1.5"/><text x="295.0" y="380.0" font-size="16" text-anchor="middle" fill="#222" font-weight="bold">Hipergeométrica</text><text x="295.0" y="398.0" font-size="12" text-anchor="middle" fill="#333">sin reposición, población finita</text>
+<line x1="480" y1="216" x2="480" y2="270" stroke="#666" stroke-width="1.5"/>
+<rect x="400" y="270" width="160" height="60" rx="10" fill="#e3dcf7" stroke="#555" stroke-width="1.5"/><text x="480.0" y="300.0" font-size="16" text-anchor="middle" fill="#222" font-weight="bold">Geométrica</text><text x="480.0" y="318.0" font-size="12" text-anchor="middle" fill="#333">hasta el primer éxito</text>
+<line x1="480" y1="330" x2="480" y2="350" stroke="#666" stroke-width="1.5"/>
+<rect x="400" y="350" width="160" height="60" rx="10" fill="#e3dcf7" stroke="#555" stroke-width="1.5"/><text x="480.0" y="380.0" font-size="16" text-anchor="middle" fill="#222" font-weight="bold">Binomial negativa</text><text x="480.0" y="398.0" font-size="12" text-anchor="middle" fill="#333">hasta el r-ésimo éxito</text>
+<line x1="670" y1="216" x2="670" y2="270" stroke="#666" stroke-width="1.5"/>
+<rect x="590" y="270" width="160" height="60" rx="10" fill="#e3dcf7" stroke="#555" stroke-width="1.5"/><text x="670.0" y="300.0" font-size="16" text-anchor="middle" fill="#222" font-weight="bold">Poisson</text><text x="670.0" y="318.0" font-size="12" text-anchor="middle" fill="#333">tasa media λ, sucesos raros</text>
+<line x1="670" y1="330" x2="670" y2="350" stroke="#666" stroke-width="1.5"/>
+<rect x="590" y="350" width="160" height="60" rx="10" fill="#fde2e0" stroke="#555" stroke-width="1.5"/><text x="670.0" y="380.0" font-size="16" text-anchor="middle" fill="#222" font-weight="bold">Uniforme discreta</text><text x="670.0" y="398.0" font-size="12" text-anchor="middle" fill="#333">valores igual de probables</text>
+<line x1="870" y1="216" x2="870" y2="270" stroke="#666" stroke-width="1.5"/>
+<rect x="790" y="270" width="160" height="60" rx="10" fill="#e3dcf7" stroke="#555" stroke-width="1.5"/><text x="870.0" y="300.0" font-size="16" text-anchor="middle" fill="#222" font-weight="bold">Multinomial</text><text x="870.0" y="318.0" font-size="12" text-anchor="middle" fill="#333">cuántas veces cae cada categoría</text>
+<text x="500" y="470" font-size="15" text-anchor="middle" fill="#444">Regla de uso: elige por la historia del problema, no por la fórmula. Luego comprueba los supuestos (independencia, p constante).</text>
+<text x="500" y="496" font-size="15" text-anchor="middle" fill="#444">Si los supuestos fallan, el nombre del modelo no te protege: revisa mezclas, heterogeneidad o dependencia.</text>
+</svg>

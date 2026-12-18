@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" width="1200" height="560" font-family="sans-serif">
+<title>Del universo a la estimación: dónde entran los errores del muestreo</title>
+<desc>Cadena de cuatro cajas: población objetivo, marco muestral, muestra seleccionada y datos respondidos, con las flechas de error de cobertura, de selección y de no respuesta, y debajo la estimación con su error estándar.</desc>
+<rect width="1200" height="560" fill="#fbf8f2"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#444"/></marker></defs>
+<text x="600" y="38" font-size="24" text-anchor="middle" font-weight="bold" fill="#3a2a14">De la población a la estimación: por dónde se cuelan los errores</text>
+<rect x="40" y="100" width="250" height="110" rx="12" fill="#e6f4ea" stroke="#2e7d32" stroke-width="3"/>
+<text x="165" y="145" font-size="19" text-anchor="middle" font-weight="bold" fill="#2e7d32">Población objetivo</text>
+<text x="165" y="175" font-size="13.5" text-anchor="middle" fill="#222">Todo lo que queremos conocer</text>
+<rect x="330" y="100" width="250" height="110" rx="12" fill="#e3f0fb" stroke="#1f5fa0" stroke-width="3"/>
+<text x="455" y="145" font-size="19" text-anchor="middle" font-weight="bold" fill="#1f5fa0">Marco muestral</text>
+<text x="455" y="175" font-size="13.5" text-anchor="middle" fill="#222">Lista desde la que se puede elegir</text>
+<rect x="620" y="100" width="250" height="110" rx="12" fill="#fff0d9" stroke="#b26a00" stroke-width="3"/>
+<text x="745" y="145" font-size="19" text-anchor="middle" font-weight="bold" fill="#b26a00">Muestra seleccionada</text>
+<text x="745" y="175" font-size="13.5" text-anchor="middle" fill="#222">Unidades elegidas con probabilidad conocida</text>
+<rect x="910" y="100" width="250" height="110" rx="12" fill="#f6e3f3" stroke="#8a2f7d" stroke-width="3"/>
+<text x="1035" y="145" font-size="19" text-anchor="middle" font-weight="bold" fill="#8a2f7d">Datos obtenidos</text>
+<text x="1035" y="175" font-size="13.5" text-anchor="middle" fill="#222">Quienes responden y se miden</text>
+<line x1="290" y1="155" x2="330" y2="155" stroke="#444" stroke-width="3" marker-end="url(#a)"/>
+<rect x="248.0" y="235" width="124" height="66" rx="8" fill="#ffe9e9" stroke="#b3261e" stroke-width="2"/>
+<text x="310.0" y="258" font-size="12.5" text-anchor="middle" font-weight="bold" fill="#8c1d18">Error de cobertura</text>
+<text x="310.0" y="278" font-size="11.5" text-anchor="middle" fill="#333">faltan o sobran unidades</text>
+<line x1="310.0" y1="235" x2="310.0" y2="158" stroke="#b3261e" stroke-width="2" stroke-dasharray="5 4"/>
+<line x1="580" y1="155" x2="620" y2="155" stroke="#444" stroke-width="3" marker-end="url(#a)"/>
+<rect x="538.0" y="235" width="124" height="66" rx="8" fill="#ffe9e9" stroke="#b3261e" stroke-width="2"/>
+<text x="600.0" y="258" font-size="12.5" text-anchor="middle" font-weight="bold" fill="#8c1d18">Azar de la selección</text>
+<text x="600.0" y="278" font-size="11.5" text-anchor="middle" fill="#333">error de muestreo (se mide)</text>
+<line x1="600.0" y1="235" x2="600.0" y2="158" stroke="#b3261e" stroke-width="2" stroke-dasharray="5 4"/>
+<line x1="870" y1="155" x2="910" y2="155" stroke="#444" stroke-width="3" marker-end="url(#a)"/>
+<rect x="828.0" y="235" width="124" height="66" rx="8" fill="#ffe9e9" stroke="#b3261e" stroke-width="2"/>
+<text x="890.0" y="258" font-size="12.5" text-anchor="middle" font-weight="bold" fill="#8c1d18">No respuesta y medición</text>
+<text x="890.0" y="278" font-size="11.5" text-anchor="middle" fill="#333">sesgo si responden distinto</text>
+<line x1="890.0" y1="235" x2="890.0" y2="158" stroke="#b3261e" stroke-width="2" stroke-dasharray="5 4"/>
+<rect x="40" y="350" width="1120" height="150" rx="12" fill="#ffffff" stroke="#555" stroke-width="2"/>
+<text x="600" y="383" font-size="18" text-anchor="middle" font-weight="bold" fill="#222">Estimación con su incertidumbre</text>
+<text x="600" y="415" font-size="15" text-anchor="middle" fill="#222">Estimador (media, proporción, total) = promedio ponderado por el inverso de la probabilidad de inclusión</text>
+<text x="600" y="443" font-size="15" text-anchor="middle" fill="#222">Error estándar = qué tanto cambiaría el estimador si repitiéramos todo el procedimiento</text>
+<text x="600" y="471" font-size="15" text-anchor="middle" fill="#222">El azar del diseño se cuantifica; la cobertura y la no respuesta exigen supuestos y verificaciones</text>
+<line x1="165" y1="212" x2="165" y2="350" stroke="#777" stroke-width="2" stroke-dasharray="3 5"/>
+<line x1="1035" y1="212" x2="1035" y2="350" stroke="#777" stroke-width="2" stroke-dasharray="3 5" marker-end="url(#a)"/>
+<text x="600" y="535" font-size="13.5" text-anchor="middle" fill="#444">Un diseño bueno no elimina los errores: los reduce, los reparte y los deja a la vista.</text>
+</svg>
