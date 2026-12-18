@@ -2,7 +2,7 @@
 
 Las relaciones y cardinalidades fundamentan diseños combinatorios y eventos medibles.
 
-**21 unidades activas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B05](../B05/README.md). Los identificadores no determinan el orden: sigue la secuencia.
+**21 clases previstas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B05](../B05/README.md). Los identificadores no determinan el orden: sigue la secuencia.
 
 ## Secuencia propuesta
 

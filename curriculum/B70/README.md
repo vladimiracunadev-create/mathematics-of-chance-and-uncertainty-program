@@ -2,7 +2,7 @@
 
 La dimensión social necesita prevención, evidencia epidemiológica y acceso a apoyo.
 
-**25 unidades activas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B66](../B66/README.md), [B68](../B68/README.md). Los identificadores no determinan el orden: sigue la secuencia.
+**25 clases previstas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B66](../B66/README.md), [B68](../B68/README.md). Los identificadores no determinan el orden: sigue la secuencia.
 
 ## Secuencia propuesta
 

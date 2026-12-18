@@ -2,7 +2,7 @@
 
 América tiene regímenes nacionales y subnacionales: no basta una ficha por país.
 
-**17 unidades activas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B41](../B41/README.md), [B96](../B96/README.md). Los identificadores no determinan el orden: sigue la secuencia.
+**17 clases previstas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B41](../B41/README.md), [B96](../B96/README.md). Los identificadores no determinan el orden: sigue la secuencia.
 
 ## Secuencia propuesta
 

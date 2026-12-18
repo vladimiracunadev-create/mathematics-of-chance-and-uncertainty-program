@@ -2,7 +2,7 @@
 
 Separar entropía estadística, información física e identificabilidad de modelos.
 
-**26 unidades activas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B04](../B04/README.md), [B18](../B18/README.md), [B25](../B25/README.md). Los identificadores no determinan el orden: sigue la secuencia.
+**26 clases previstas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B04](../B04/README.md), [B18](../B18/README.md), [B25](../B25/README.md). Los identificadores no determinan el orden: sigue la secuencia.
 
 ## Secuencia propuesta
 

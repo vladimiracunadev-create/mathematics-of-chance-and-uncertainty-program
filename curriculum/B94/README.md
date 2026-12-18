@@ -2,7 +2,7 @@
 
 Antifraude requiere evidencia, controles institucionales y protección contra acusaciones infundadas.
 
-**27 unidades activas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B73](../B73/README.md), [B91](../B91/README.md), [B93](../B93/README.md). Los identificadores no determinan el orden: sigue la secuencia.
+**27 clases previstas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B73](../B73/README.md), [B91](../B91/README.md), [B93](../B93/README.md). Los identificadores no determinan el orden: sigue la secuencia.
 
 ## Secuencia propuesta
 

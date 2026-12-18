@@ -2,7 +2,7 @@
 
 Auditoría hípica debe proteger integridad, datos y bienestar, sin acusar desde anomalías.
 
-**22 unidades activas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B52](../B52/README.md), [B91](../B91/README.md), [B94](../B94/README.md). Los identificadores no determinan el orden: sigue la secuencia.
+**22 clases previstas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B52](../B52/README.md), [B91](../B91/README.md), [B94](../B94/README.md). Los identificadores no determinan el orden: sigue la secuencia.
 
 ## Secuencia propuesta
 

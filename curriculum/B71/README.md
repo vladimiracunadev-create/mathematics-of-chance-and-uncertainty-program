@@ -2,7 +2,7 @@
 
 Arquitectura transferible a sistemas científicos y transaccionales, con decisiones justificadas.
 
-**24 unidades activas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B05](../B05/README.md), [B08](../B08/README.md). Los identificadores no determinan el orden: sigue la secuencia.
+**24 clases previstas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B05](../B05/README.md), [B08](../B08/README.md). Los identificadores no determinan el orden: sigue la secuencia.
 
 ## Secuencia propuesta
 

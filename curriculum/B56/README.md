@@ -2,7 +2,7 @@
 
 Cada deporte tiene reglas, unidades y estructura de datos propias; ampliar a modalidades omitidas.
 
-**19 unidades activas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B21](../B21/README.md), [B72](../B72/README.md). Los identificadores no determinan el orden: sigue la secuencia.
+**19 clases previstas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B21](../B21/README.md), [B72](../B72/README.md). Los identificadores no determinan el orden: sigue la secuencia.
 
 ## Secuencia propuesta
 

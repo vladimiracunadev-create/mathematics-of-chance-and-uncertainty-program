@@ -2,7 +2,7 @@
 
 El comportamiento humano requiere mecanismos cognitivos, evidencia y límites de diagnóstico.
 
-**23 unidades activas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B17](../B17/README.md), [B21](../B21/README.md). Los identificadores no determinan el orden: sigue la secuencia.
+**23 clases previstas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B17](../B17/README.md), [B21](../B21/README.md). Los identificadores no determinan el orden: sigue la secuencia.
 
 ## Secuencia propuesta
 

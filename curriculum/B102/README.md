@@ -2,7 +2,7 @@
 
 La complejidad jurídica depende del tipo de premio, residencia, jurisdicción y patrimonio; ampliar casos y controles.
 
-**38 unidades activas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B96](../B96/README.md), [B101](../B101/README.md). Los identificadores no determinan el orden: sigue la secuencia.
+**38 clases previstas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B96](../B96/README.md), [B101](../B101/README.md). Los identificadores no determinan el orden: sigue la secuencia.
 
 Conexiones originales: B96, B97, B98, B101.
 

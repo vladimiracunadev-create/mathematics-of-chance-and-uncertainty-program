@@ -2,7 +2,7 @@
 
 Evaluar complejidad de consultas, preparación de estados y ventajas bajo supuestos explícitos.
 
-**27 unidades activas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B10](../B10/README.md), [B86](../B86/README.md). Los identificadores no determinan el orden: sigue la secuencia.
+**27 clases previstas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B10](../B10/README.md), [B86](../B86/README.md). Los identificadores no determinan el orden: sigue la secuencia.
 
 ## Secuencia propuesta
 

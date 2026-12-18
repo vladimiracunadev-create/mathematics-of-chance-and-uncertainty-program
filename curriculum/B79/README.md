@@ -2,7 +2,7 @@
 
 RL debe enseñar decisiones secuenciales y limitaciones de evaluación, en simuladores neutrales.
 
-**27 unidades activas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B26](../B26/README.md), [B34](../B34/README.md), [B76](../B76/README.md). Los identificadores no determinan el orden: sigue la secuencia.
+**27 clases previstas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B26](../B26/README.md), [B34](../B34/README.md), [B76](../B76/README.md). Los identificadores no determinan el orden: sigue la secuencia.
 
 ## Secuencia propuesta
 

@@ -2,7 +2,7 @@
 
 Añadir gestión documental, decisiones reversibles, protección y contingencias posteriores al cobro.
 
-**32 unidades activas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B41](../B41/README.md), [B66](../B66/README.md), [B96](../B96/README.md). Los identificadores no determinan el orden: sigue la secuencia.
+**32 clases previstas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B41](../B41/README.md), [B66](../B66/README.md), [B96](../B96/README.md). Los identificadores no determinan el orden: sigue la secuencia.
 
 Conexiones originales: B41, B66, B96.
 

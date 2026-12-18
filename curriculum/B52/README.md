@@ -2,7 +2,7 @@
 
 La calidad y temporalidad del dato hípico son condiciones de cualquier estudio.
 
-**24 unidades activas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B21](../B21/README.md), [B51](../B51/README.md), [B72](../B72/README.md). Los identificadores no determinan el orden: sigue la secuencia.
+**24 clases previstas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B21](../B21/README.md), [B51](../B51/README.md), [B72](../B72/README.md). Los identificadores no determinan el orden: sigue la secuencia.
 
 ## Secuencia propuesta
 

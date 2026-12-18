@@ -2,7 +2,7 @@
 
 Ampliar las herramientas para estadística, optimización y circuitos cuánticos, no solo operaciones matriciales.
 
-**26 unidades activas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B02](../B02/README.md). Los identificadores no determinan el orden: sigue la secuencia.
+**26 clases previstas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B02](../B02/README.md). Los identificadores no determinan el orden: sigue la secuencia.
 
 ## Secuencia propuesta
 

@@ -2,7 +2,7 @@
 
 Los métodos refutados requieren explicación matemática y análisis de daños, no instrucciones de juego.
 
-**23 unidades activas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B26](../B26/README.md), [B34](../B34/README.md), [B37](../B37/README.md). Los identificadores no determinan el orden: sigue la secuencia.
+**23 clases previstas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B26](../B26/README.md), [B34](../B34/README.md), [B37](../B37/README.md). Los identificadores no determinan el orden: sigue la secuencia.
 
 ## Secuencia propuesta
 

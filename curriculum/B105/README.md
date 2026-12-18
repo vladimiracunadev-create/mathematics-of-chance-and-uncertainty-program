@@ -2,7 +2,7 @@
 
 Los activos digitales necesitan distinguir naturaleza jurídica, custodia, seguridad, volatilidad y fiscalidad.
 
-**40 unidades activas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B92](../B92/README.md), [B103](../B103/README.md). Los identificadores no determinan el orden: sigue la secuencia.
+**40 clases previstas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B92](../B92/README.md), [B103](../B103/README.md). Los identificadores no determinan el orden: sigue la secuencia.
 
 Conexiones originales: B86, B91, B92, B102, B103.
 

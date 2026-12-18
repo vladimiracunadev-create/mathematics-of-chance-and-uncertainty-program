@@ -2,7 +2,7 @@
 
 Reconstruir el método histórico como hipótesis contrastable, sin confundirlo con predicción o garantía económica.
 
-**26 unidades activas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B13](../B13/README.md), [B16](../B16/README.md). Los identificadores no determinan el orden: sigue la secuencia.
+**26 clases previstas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B13](../B13/README.md), [B16](../B16/README.md). Los identificadores no determinan el orden: sigue la secuencia.
 
 ## Secuencia propuesta
 

@@ -2,7 +2,7 @@
 
 Los mercados hípicos de fondos comunes son distintos de cuotas fijas.
 
-**22 unidades activas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B51](../B51/README.md), [B61](../B61/README.md). Los identificadores no determinan el orden: sigue la secuencia.
+**22 clases previstas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B51](../B51/README.md), [B61](../B61/README.md). Los identificadores no determinan el orden: sigue la secuencia.
 
 ## Secuencia propuesta
 

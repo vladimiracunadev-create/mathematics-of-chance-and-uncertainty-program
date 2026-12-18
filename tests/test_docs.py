@@ -57,7 +57,7 @@ class Docs(unittest.TestCase):
         s = json.loads((ROOT / 'curriculum/summary.json').read_text(encoding='utf-8'))
         r = (ROOT / 'README.md').read_text(encoding='utf-8')
         self.assertIn(f"bloques-{s['blocks']}-", r)
-        self.assertIn(f"unidades-{s['active_lessons']:,}".replace(',', '.'), r)
+        self.assertIn(f"previstas-{s['active_lessons']:,}".replace(',', '.'), r)
 
     def test_svgs_are_safe(self):
         from scripts.validate_lesson import check_svg

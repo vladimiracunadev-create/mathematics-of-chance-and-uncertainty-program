@@ -2,7 +2,7 @@
 
 La simulación no sustituye una prueba: enseñar error, reproducibilidad y eficiencia.
 
-**26 unidades activas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B19](../B19/README.md), [B20](../B20/README.md), [B27](../B27/README.md), [B108](../B108/README.md). Los identificadores no determinan el orden: sigue la secuencia.
+**26 clases previstas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B19](../B19/README.md), [B20](../B20/README.md), [B27](../B27/README.md), [B108](../B108/README.md). Los identificadores no determinan el orden: sigue la secuencia.
 
 ## Secuencia propuesta
 

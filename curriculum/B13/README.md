@@ -2,7 +2,7 @@
 
 Es el núcleo de cobertura: enseñar definiciones, cotas, construcciones y certificados en profundidad.
 
-**30 unidades activas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B08](../B08/README.md), [B11](../B11/README.md). Los identificadores no determinan el orden: sigue la secuencia.
+**30 clases previstas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B08](../B08/README.md), [B11](../B11/README.md). Los identificadores no determinan el orden: sigue la secuencia.
 
 ## Secuencia propuesta
 

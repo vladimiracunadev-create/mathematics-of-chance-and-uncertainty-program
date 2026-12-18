@@ -2,7 +2,7 @@
 
 Estudiar la ruleta como sistema probabilístico y físico auditado, no como entrenamiento de apuestas.
 
-**23 unidades activas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B16](../B16/README.md), [B18](../B18/README.md). Los identificadores no determinan el orden: sigue la secuencia.
+**23 clases previstas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B16](../B16/README.md), [B18](../B18/README.md). Los identificadores no determinan el orden: sigue la secuencia.
 
 ## Secuencia propuesta
 

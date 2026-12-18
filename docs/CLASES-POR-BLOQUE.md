@@ -3,9 +3,9 @@
 
 # 📐 Clases por bloque
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 unidades · 5 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 5 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../curriculum/README.md) [![unidades](https://img.shields.io/badge/unidades-2743-1f6feb?style=flat-square)](../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-5-2e8b57?style=flat-square)](../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-5-2e8b57?style=flat-square)](../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) ·
 [👋 Empieza](../docs/EMPIEZA-AQUI.md) ·
@@ -31,13 +31,13 @@ El número de clases de cada bloque **no es una cuota**: lo fija el alcance, la 
 | Dato | Valor |
 |---|---:|
 | Bloques | 108 |
-| Unidades activas de temario | 2.743 |
+| Clases previstas de temario | 2.743 |
 | Mínimo por bloque | 14 |
 | Máximo por bloque | 43 |
 | Promedio | 25,4 |
 | Tamaños distintos | 23 |
 
-> Son unidades de **temario**, no clases escritas. Hoy solo algunas están desarrolladas: véase el [estado](status.md).
+> Cada fila cuenta **clases previstas en el temario** (cada una es una ficha con su título y su lugar en la ruta). Escritas y publicadas hay muchas menos: véase el [estado](status.md).
 
 ## 📊 Cuántos bloques tienen cada tamaño
 
@@ -69,11 +69,11 @@ El número de clases de cada bloque **no es una cuota**: lo fija el alcance, la 
 
 ## 🔎 Lectura honesta de la distribución
 
-Hay 23 tamaños distintos, pero la mayoría se concentra: 78 de 108 bloques (72 %) tienen entre 22 y 27 unidades. Los extremos sí responden al tema: B104 Inversiones, preservación y crecimiento patrimonial (43), B106 Seguridad personal, estafas, familia y continuidad patrimonial (41), B105 Monedas digitales, criptoactivos y custodia tecnológica (40), B102 Legislación, impuestos y protección jurídica internacional (38), B103 Banca nacional, internacional y gestión financiera (37) son los más extensos; B100 Proyecto integrador (14), B45 Loterías de Asia y Oceanía (16), B65 Empresas y proveedores (16), B43 Loterías de América (17), B44 Loterías de Europa (18) los más acotados. La concentración central refleja que gran parte del temario tiene un alcance comparable; **no se ha verificado** con revisión experta que cada tamaño sea el óptimo. Si un bloque debería ser más grande o más pequeño, [propónlo](https://github.com/vladimiracunadev-create/mathematics-of-chance-and-uncertainty-program/issues/new?template=clase.yml).
+Hay 23 tamaños distintos, pero la mayoría se concentra: 78 de 108 bloques (72 %) tienen entre 22 y 27 clases previstas. Los extremos sí responden al tema: B104 Inversiones, preservación y crecimiento patrimonial (43), B106 Seguridad personal, estafas, familia y continuidad patrimonial (41), B105 Monedas digitales, criptoactivos y custodia tecnológica (40), B102 Legislación, impuestos y protección jurídica internacional (38), B103 Banca nacional, internacional y gestión financiera (37) son los más extensos; B100 Proyecto integrador (14), B45 Loterías de Asia y Oceanía (16), B65 Empresas y proveedores (16), B43 Loterías de América (17), B44 Loterías de Europa (18) los más acotados. La concentración central refleja que gran parte del temario tiene un alcance comparable; **no se ha verificado** con revisión experta que cada tamaño sea el óptimo. Si un bloque debería ser más grande o más pequeño, [propónlo](https://github.com/vladimiracunadev-create/mathematics-of-chance-and-uncertainty-program/issues/new?template=clase.yml).
 
 ## 🗂️ Los 108 bloques
 
-«Antes» es el número de fichas de la malla previa; «ahora», las unidades activas tras la revisión orgánica; «nuevas», las incorporadas con justificación.
+«Antes» es el número de fichas de la malla previa; «ahora», las Clases previstas tras la revisión orgánica; «nuevas», las incorporadas con justificación.
 
 | Bloque | Tema | Antes | Ahora | Nuevas | Por qué este tamaño |
 |---|---|---:|---:|---:|---|
@@ -188,7 +188,7 @@ Hay 23 tamaños distintos, pero la mayoría se concentra: 78 de 108 bloques (72 
 
 ## 🧭 Cómo se decide el tamaño
 
-Un tema que no justifica 5.000 palabras sustantivas se integra en otra clase compatible; uno que exige más profundidad se divide en unidades con objetivos realmente distintos. Se preservan los 2.120 identificadores históricos y las 1.056 redirecciones ([aliases](../curriculum/aliases.json)). Si la investigación aconseja ampliar, fusionar o mover unidades, se hace con migración documentada y se regenera esta página. Véanse la [revisión curricular](revision-curricular.md) y las [rutas](RUTAS_DE_APRENDIZAJE.md).
+Un tema que no justifica 5.000 palabras sustantivas se integra en otra clase compatible; uno que exige más profundidad se divide en clases con objetivos realmente distintos. Se preservan los 2.120 identificadores históricos y las 1.056 redirecciones ([aliases](../curriculum/aliases.json)). Si la investigación aconseja ampliar, fusionar o mover unidades, se hace con migración documentada y se regenera esta página. Véanse la [revisión curricular](revision-curricular.md) y las [rutas](RUTAS_DE_APRENDIZAJE.md).
 
 <!-- pie:inicio -->
 ---

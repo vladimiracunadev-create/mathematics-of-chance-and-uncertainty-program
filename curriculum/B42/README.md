@@ -2,7 +2,7 @@
 
 Chile requiere separar operadores, productos, leyes, fiscalización y datos versionados.
 
-**27 unidades activas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B41](../B41/README.md), [B96](../B96/README.md). Los identificadores no determinan el orden: sigue la secuencia.
+**27 clases previstas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B41](../B41/README.md), [B96](../B96/README.md). Los identificadores no determinan el orden: sigue la secuencia.
 
 ## Secuencia propuesta
 

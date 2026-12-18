@@ -2,7 +2,7 @@
 
 Certificar no es demostrar ausencia de fallos; distinguir normas, auditoría y responsabilidades.
 
-**25 unidades activas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B91](../B91/README.md), [B93](../B93/README.md), [B94](../B94/README.md). Los identificadores no determinan el orden: sigue la secuencia.
+**25 clases previstas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B91](../B91/README.md), [B93](../B93/README.md), [B94](../B94/README.md). Los identificadores no determinan el orden: sigue la secuencia.
 
 ## Secuencia propuesta
 

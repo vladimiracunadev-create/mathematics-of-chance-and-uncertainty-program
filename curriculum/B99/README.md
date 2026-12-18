@@ -2,7 +2,7 @@
 
 El observatorio necesita vigilancia científica trazable y revisiones de vigencia, no actualización automática sin pruebas.
 
-**24 unidades activas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B72](../B72/README.md), [B98](../B98/README.md). Los identificadores no determinan el orden: sigue la secuencia.
+**24 clases previstas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B72](../B72/README.md), [B98](../B98/README.md). Los identificadores no determinan el orden: sigue la secuencia.
 
 ## Secuencia propuesta
 

@@ -2,7 +2,7 @@
 
 Faltaba cálculo científico reproducible: las simulaciones, IA y cuántica dependen de precisión numérica y experimentación.
 
-**22 unidades activas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B01](../B01/README.md), [B03](../B03/README.md), [B04](../B04/README.md), [B05](../B05/README.md). Los identificadores no determinan el orden: sigue la secuencia.
+**22 clases previstas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B01](../B01/README.md), [B03](../B03/README.md), [B04](../B04/README.md), [B05](../B05/README.md). Los identificadores no determinan el orden: sigue la secuencia.
 
 ## Secuencia propuesta
 

@@ -2,7 +2,7 @@
 
 Economía conductual requiere teorías alternativas, experimentos y bienestar, no técnicas persuasivas.
 
-**24 unidades activas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B34](../B34/README.md), [B66](../B66/README.md). Los identificadores no determinan el orden: sigue la secuencia.
+**24 clases previstas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B34](../B34/README.md), [B66](../B66/README.md). Los identificadores no determinan el orden: sigue la secuencia.
 
 ## Secuencia propuesta
 

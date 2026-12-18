@@ -2,7 +2,7 @@
 
 Transferir la matemática de cobertura a pruebas de software y configuraciones reales.
 
-**24 unidades activas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B13](../B13/README.md). Los identificadores no determinan el orden: sigue la secuencia.
+**24 clases previstas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B13](../B13/README.md). Los identificadores no determinan el orden: sigue la secuencia.
 
 ## Secuencia propuesta
 

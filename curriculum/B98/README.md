@@ -2,7 +2,7 @@
 
 La metodología y ética deben formar competencias transversales desde el inicio.
 
-**26 unidades activas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B05](../B05/README.md). Los identificadores no determinan el orden: sigue la secuencia.
+**26 clases previstas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B05](../B05/README.md). Los identificadores no determinan el orden: sigue la secuencia.
 
 ## Secuencia propuesta
 

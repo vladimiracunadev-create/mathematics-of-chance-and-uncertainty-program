@@ -2,7 +2,7 @@
 
 La historia necesita contexto, fuentes y transición conceptual, no biografías duplicadas.
 
-**22 unidades activas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B05](../B05/README.md), [B16](../B16/README.md). Los identificadores no determinan el orden: sigue la secuencia.
+**22 clases previstas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B05](../B05/README.md), [B16](../B16/README.md). Los identificadores no determinan el orden: sigue la secuencia.
 
 ## Secuencia propuesta
 

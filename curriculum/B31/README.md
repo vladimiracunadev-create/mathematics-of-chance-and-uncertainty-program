@@ -2,7 +2,7 @@
 
 Separar formulación, geometría, algoritmos y certificados de optimalidad.
 
-**26 unidades activas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B03](../B03/README.md), [B04](../B04/README.md). Los identificadores no determinan el orden: sigue la secuencia.
+**26 clases previstas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B03](../B03/README.md), [B04](../B04/README.md). Los identificadores no determinan el orden: sigue la secuencia.
 
 ## Secuencia propuesta
 

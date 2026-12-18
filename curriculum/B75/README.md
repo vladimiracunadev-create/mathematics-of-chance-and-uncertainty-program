@@ -2,7 +2,7 @@
 
 El portal debe convertir la investigación en una experiencia pedagógica accesible.
 
-**23 unidades activas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B71](../B71/README.md). Los identificadores no determinan el orden: sigue la secuencia.
+**23 clases previstas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B71](../B71/README.md). Los identificadores no determinan el orden: sigue la secuencia.
 
 ## Secuencia propuesta
 

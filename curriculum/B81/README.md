@@ -2,7 +2,7 @@
 
 La IA puede descubrir algoritmos, pero cada resultado exige prueba, benchmark y contraejemplos.
 
-**27 unidades activas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B10](../B10/README.md), [B32](../B32/README.md), [B76](../B76/README.md), [B108](../B108/README.md). Los identificadores no determinan el orden: sigue la secuencia.
+**27 clases previstas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B10](../B10/README.md), [B32](../B32/README.md), [B76](../B76/README.md), [B108](../B108/README.md). Los identificadores no determinan el orden: sigue la secuencia.
 
 ## Secuencia propuesta
 

@@ -2,7 +2,7 @@
 
 Distinguir métricas teóricas de juego, observadas y contables; mostrar impacto de reglas sobre consumidores.
 
-**25 unidades activas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B18](../B18/README.md), [B19](../B19/README.md), [B41](../B41/README.md). Los identificadores no determinan el orden: sigue la secuencia.
+**25 clases previstas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B18](../B18/README.md), [B19](../B19/README.md), [B41](../B41/README.md). Los identificadores no determinan el orden: sigue la secuencia.
 
 ## Secuencia propuesta
 

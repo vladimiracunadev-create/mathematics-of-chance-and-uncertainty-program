@@ -2,7 +2,7 @@
 
 IA cuántica requiere comparación justa, costo de codificación y validación en dispositivos pequeños.
 
-**21 unidades activas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B76](../B76/README.md), [B86](../B86/README.md), [B88](../B88/README.md). Los identificadores no determinan el orden: sigue la secuencia.
+**21 clases previstas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B76](../B76/README.md), [B86](../B86/README.md), [B88](../B88/README.md). Los identificadores no determinan el orden: sigue la secuencia.
 
 ## Secuencia propuesta
 

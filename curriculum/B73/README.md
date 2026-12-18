@@ -2,7 +2,7 @@
 
 El dinero sintético y los eventos requieren integridad contable y seguridad transaccional.
 
-**25 unidades activas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B71](../B71/README.md), [B72](../B72/README.md). Los identificadores no determinan el orden: sigue la secuencia.
+**25 clases previstas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B71](../B71/README.md), [B72](../B72/README.md). Los identificadores no determinan el orden: sigue la secuencia.
 
 ## Secuencia propuesta
 

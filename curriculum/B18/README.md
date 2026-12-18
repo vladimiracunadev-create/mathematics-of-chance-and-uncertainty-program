@@ -2,7 +2,7 @@
 
 Las variables aleatorias son objetos matemáticos, no meros números; conectar con simulación y riesgo.
 
-**27 unidades activas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B03](../B03/README.md), [B16](../B16/README.md). Los identificadores no determinan el orden: sigue la secuencia.
+**27 clases previstas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B03](../B03/README.md), [B16](../B16/README.md). Los identificadores no determinan el orden: sigue la secuencia.
 
 ## Secuencia propuesta
 

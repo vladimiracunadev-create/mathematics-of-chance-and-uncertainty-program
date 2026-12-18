@@ -3,9 +3,9 @@
 
 # 🧭 Rutas de aprendizaje
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 unidades · 5 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 5 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../curriculum/README.md) [![unidades](https://img.shields.io/badge/unidades-2743-1f6feb?style=flat-square)](../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-5-2e8b57?style=flat-square)](../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-5-2e8b57?style=flat-square)](../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) ·
 [👋 Empieza](../docs/EMPIEZA-AQUI.md) ·
@@ -51,7 +51,7 @@ Cada flecha indica una dependencia conceptual general; los prerrequisitos exacto
 
 Aritmética, álgebra, funciones, lógica, conjuntos, números y grafos.
 
-| Bloque | Tema | Unidades | Prerrequisitos |
+| Bloque | Tema | Clases previstas | Prerrequisitos |
 |---|---|---:|---|
 | [B01](../curriculum/B01/README.md) | Aritmética | 20 | — |
 | [B02](../curriculum/B02/README.md) | Álgebra elemental | 21 | B01 |
@@ -68,7 +68,7 @@ Aritmética, álgebra, funciones, lógica, conjuntos, números y grafos.
 
 De contar casos a cubrir, condensar y demostrar.
 
-| Bloque | Tema | Unidades | Prerrequisitos |
+| Bloque | Tema | Clases previstas | Prerrequisitos |
 |---|---|---:|---|
 | [B11](../curriculum/B11/README.md) | Conteo básico | 23 | B01, B06 |
 | [B12](../curriculum/B12/README.md) | Conteo avanzado | 24 | B09, B11 |
@@ -80,7 +80,7 @@ De contar casos a cubrir, condensar y demostrar.
 
 Del espacio muestral a la inferencia, la regresión y los teoremas límite.
 
-| Bloque | Tema | Unidades | Prerrequisitos |
+| Bloque | Tema | Clases previstas | Prerrequisitos |
 |---|---|---:|---|
 | [B16](../curriculum/B16/README.md) | Probabilidad clásica | 28 | B06, B11 |
 | [B17](../curriculum/B17/README.md) | Probabilidad condicional | 24 | B16 |
@@ -99,7 +99,7 @@ Del espacio muestral a la inferencia, la regresión y los teoremas límite.
 
 Caos, medida, riesgos extremos, optimización, simulación, utilidad e información.
 
-| Bloque | Tema | Unidades | Prerrequisitos |
+| Bloque | Tema | Clases previstas | Prerrequisitos |
 |---|---|---:|---|
 | [B28](../curriculum/B28/README.md) | Caos y dinámica | 25 | B03, B04 |
 | [B29](../curriculum/B29/README.md) | Medida y ergodicidad | 27 | B03, B06, B18, B27 |
@@ -114,7 +114,7 @@ Caos, medida, riesgos extremos, optimización, simulación, utilidad e informaci
 
 Orígenes, matemáticos de loterías y casinos, métodos y fracasos.
 
-| Bloque | Tema | Unidades | Prerrequisitos |
+| Bloque | Tema | Clases previstas | Prerrequisitos |
 |---|---|---:|---|
 | [B36](../curriculum/B36/README.md) | Orígenes históricos | 22 | B05, B16 |
 | [B37](../curriculum/B37/README.md) | Matemáticos de loterías | 26 | B14, B16, B36 |
@@ -126,7 +126,7 @@ Orígenes, matemáticos de loterías y casinos, métodos y fracasos.
 
 Loterías, casinos, hípica, deportes, mercados y operadores; derecho comparado.
 
-| Bloque | Tema | Unidades | Prerrequisitos |
+| Bloque | Tema | Clases previstas | Prerrequisitos |
 |---|---|---:|---|
 | [B41](../curriculum/B41/README.md) | Loterías: diseño | 26 | B13, B19 |
 | [B42](../curriculum/B42/README.md) | Loterías de Chile | 27 | B41, B96 |
@@ -161,7 +161,7 @@ Loterías, casinos, hípica, deportes, mercados y operadores; derecho comparado.
 
 Psicología, economía conductual, psicometría, diseño responsable e impacto social.
 
-| Bloque | Tema | Unidades | Prerrequisitos |
+| Bloque | Tema | Clases previstas | Prerrequisitos |
 |---|---|---:|---|
 | [B66](../curriculum/B66/README.md) | Psicología del azar | 23 | B17, B21 |
 | [B67](../curriculum/B67/README.md) | Economía conductual | 24 | B34, B66 |
@@ -173,7 +173,7 @@ Psicología, economía conductual, psicometría, diseño responsable e impacto s
 
 Arquitectura, datos, sistemas transaccionales, infraestructura y cálculo numérico.
 
-| Bloque | Tema | Unidades | Prerrequisitos |
+| Bloque | Tema | Clases previstas | Prerrequisitos |
 |---|---|---:|---|
 | [B71](../curriculum/B71/README.md) | Arquitectura de software | 24 | B05, B08 |
 | [B72](../curriculum/B72/README.md) | Datos e ingeniería | 27 | B21, B71 |
@@ -186,7 +186,7 @@ Arquitectura, datos, sistemas transaccionales, infraestructura y cálculo numér
 
 Aprendizaje automático, agentes, descubrimiento algorítmico y ciencia supervisada.
 
-| Bloque | Tema | Unidades | Prerrequisitos |
+| Bloque | Tema | Clases previstas | Prerrequisitos |
 |---|---|---:|---|
 | [B76](../curriculum/B76/README.md) | Aprendizaje automático | 29 | B04, B21, B25 |
 | [B77](../curriculum/B77/README.md) | Evaluación predictiva | 29 | B23, B76 |
@@ -203,7 +203,7 @@ Aprendizaje automático, agentes, descubrimiento algorítmico y ciencia supervis
 
 Fundamentos, algoritmos, optimización y aleatoriedad cuántica.
 
-| Bloque | Tema | Unidades | Prerrequisitos |
+| Bloque | Tema | Clases previstas | Prerrequisitos |
 |---|---|---:|---|
 | [B86](../curriculum/B86/README.md) | Fundamentos cuánticos | 31 | B04, B18, B108 |
 | [B87](../curriculum/B87/README.md) | Algoritmos cuánticos | 27 | B10, B86 |
@@ -215,7 +215,7 @@ Fundamentos, algoritmos, optimización y aleatoriedad cuántica.
 
 Seguridad, criptografía, auditoría de aleatoriedad, antifraude y certificación.
 
-| Bloque | Tema | Unidades | Prerrequisitos |
+| Bloque | Tema | Clases previstas | Prerrequisitos |
 |---|---|---:|---|
 | [B91](../curriculum/B91/README.md) | Seguridad informática | 27 | B71 |
 | [B92](../curriculum/B92/README.md) | Criptografía | 27 | B07, B16, B91 |
@@ -227,7 +227,7 @@ Seguridad, criptografía, auditoría de aleatoriedad, antifraude y certificació
 
 Ética, metodología, observatorio científico y proyecto integrador.
 
-| Bloque | Tema | Unidades | Prerrequisitos |
+| Bloque | Tema | Clases previstas | Prerrequisitos |
 |---|---|---:|---|
 | [B98](../curriculum/B98/README.md) | Ética y metodología | 26 | B05 |
 | [B99](../curriculum/B99/README.md) | Observatorio científico | 24 | B72, B98 |
@@ -237,7 +237,7 @@ Seguridad, criptografía, auditoría de aleatoriedad, antifraude y certificació
 
 Gestión inmediata, impuestos, banca, inversiones, criptoactivos y seguridad personal.
 
-| Bloque | Tema | Unidades | Prerrequisitos |
+| Bloque | Tema | Clases previstas | Prerrequisitos |
 |---|---|---:|---|
 | [B101](../curriculum/B101/README.md) | Gestión inmediata después de ganar un premio | 32 | B41, B66, B96 |
 | [B102](../curriculum/B102/README.md) | Legislación, impuestos y protección jurídica internacional | 38 | B96, B101 |

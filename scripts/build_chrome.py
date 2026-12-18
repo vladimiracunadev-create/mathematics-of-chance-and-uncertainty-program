@@ -92,13 +92,13 @@ def header(path, emoji, title, st):
     b = lambda label, val, color, link: f'[![{label}](https://img.shields.io/badge/{label}-{val}-{color}?style=flat-square)]({prefix}{link})'
     badges = ' '.join([b('versión', st['version'], 'e67e22', 'CHANGELOG.md'),
                        b('bloques', str(st['blocks']), '7c5cff', 'curriculum/README.md'),
-                       b('unidades', str(st['lessons']), '1f6feb', 'curriculum/README.md'),
+                       b('previstas', str(st['lessons']), '1f6feb', 'curriculum/README.md'),
                        b('desarrolladas', str(st['developed']), '2e8b57', 'docs/status.md'),
                        b('idioma', 'español', '1f6feb', 'README.md'),
                        b('código', 'MIT', '3fb950', 'LICENSE'),
                        b('contenido', 'CC_BY--NC--SA_4.0', '7c5cff', 'LICENSE-CONTENT.md')])
     return (f'<!-- cabecera:inicio -->\n<div align="center">\n\n# {emoji} {title}\n\n'
-            f'**{PROGRAM} · {st["blocks"]} bloques · {fmt(st["lessons"])} unidades · {st["developed"]} clases desarrolladas**\n\n'
+            f'**{PROGRAM} · {st["blocks"]} bloques · {fmt(st["lessons"])} clases previstas · {st["developed"]} clases desarrolladas**\n\n'
             f'{badges}\n\n{nav(prefix)}\n\n</div>\n\n---\n<!-- cabecera:fin -->\n')
 
 
@@ -151,14 +151,14 @@ def page_svg(title, headings):
 
 
 def cover_svg(st):
-    cards = [(fmt(st['blocks']), 'bloques', '#7c5cff'), (fmt(st['lessons']), 'unidades de temario', '#1f6feb'),
+    cards = [(fmt(st['blocks']), 'bloques', '#7c5cff'), (fmt(st['lessons']), 'clases previstas', '#1f6feb'),
              (str(st['developed']), 'clases desarrolladas', '#2e8b57'), ('20', 'laboratorios', '#e67e22')]
     g = ''.join(f'<rect x="{40 + 215*i}" y="150" width="195" height="100" rx="12" fill="{c}" fill-opacity="0.15" stroke="{c}" stroke-width="2"/>'
                 f'<text x="{137 + 215*i}" y="200" text-anchor="middle" font-size="34" font-weight="bold" fill="#1a1a2e">{n}</text>'
                 f'<text x="{137 + 215*i}" y="228" text-anchor="middle" font-size="14" fill="#1a1a2e">{escape(l)}</text>' for i, (n, l, c) in enumerate(cards))
     return ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" role="img">'
             '<title>Portada: Mathematics of Chance and Uncertainty Program</title>'
-            f'<desc>Cuatro cifras del programa: {st["blocks"]} bloques, {st["lessons"]} unidades de temario, {st["developed"]} clases desarrolladas y 20 laboratorios.</desc>'
+            f'<desc>Cuatro cifras del programa: {st["blocks"]} bloques, {st["lessons"]} clases previstas, {st["developed"]} clases desarrolladas y 20 laboratorios.</desc>'
             '<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6f5ff"/><stop offset="1" stop-color="#e8f0ff"/></linearGradient></defs>'
             '<rect width="900" height="300" rx="16" fill="url(#g)" stroke="#7c5cff" stroke-width="2"/>'
             '<g font-family="sans-serif"><text x="450" y="64" text-anchor="middle" font-size="26" font-weight="bold" fill="#2b1f6b">Matemática del azar y la incertidumbre</text>'

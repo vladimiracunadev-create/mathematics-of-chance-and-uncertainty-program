@@ -2,9 +2,9 @@
 
 # 🎲 Matemática del Azar y la Incertidumbre
 
-![Portada del programa: bloques, unidades, clases desarrolladas y laboratorios](assets/diagramas/portada.svg)
+![Portada del programa: bloques, clases previstas, clases desarrolladas y laboratorios](assets/diagramas/portada.svg)
 
-## **108 bloques · 2.743 unidades · de la aritmética a la investigación**
+## **108 bloques · 2.743 clases previstas · 5 ya escritas**
 
 **Programa de Aprendizaje e Investigación en Matemática del Azar, la Incertidumbre y la Computación Inteligente.**
 Combinatoria, probabilidad, estadística, simulación, optimización, historia, regulación, inteligencia artificial, computación cuántica, seguridad y patrimonio — con las loterías, los casinos, la hípica y los deportes como **objetos de estudio**, no de apuesta.
@@ -15,7 +15,7 @@ Combinatoria, probabilidad, estadística, simulación, optimización, historia, 
 
 [![Versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=for-the-badge)](CHANGELOG.md)
 [![Bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=for-the-badge)](curriculum/README.md)
-[![Unidades](https://img.shields.io/badge/unidades-2.743-1f6feb?style=for-the-badge)](curriculum/README.md)
+[![Clases previstas](https://img.shields.io/badge/clases%20previstas-2.743-1f6feb?style=for-the-badge)](curriculum/README.md)
 [![Desarrolladas](https://img.shields.io/badge/desarrolladas-5-2e8b57?style=for-the-badge)](docs/status.md)
 [![Laboratorios](https://img.shields.io/badge/laboratorios-20-e67e22?style=for-the-badge)](laboratories/README.md)
 [![Idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=for-the-badge)](README.md)
@@ -52,7 +52,7 @@ Combinatoria, probabilidad, estadística, simulación, optimización, historia, 
 > **Esto es un programa de aprendizaje e investigación.** No permite apostar, no predice sorteos genuinamente aleatorios, no es asesoría financiera ni jurídica y no se conecta a operadores, bancos ni exchanges. Lee el [aviso](DISCLAIMER.md).
 
 > [!NOTE]
-> **Estado honesto:** el temario está completo (108 bloques, 2.743 unidades), pero **solo 5 clases están desarrolladas** y ninguna está aún revisada por una persona experta. Cada ficha muestra su estado. Véase el [estado del programa](docs/status.md).
+> **Estado honesto:** el temario está completo (108 bloques, 2.743 clases previstas), pero **solo 5 clases están desarrolladas** y ninguna está aún revisada por una persona experta. Cada ficha muestra su estado. Véase el [estado del programa](docs/status.md).
 
 ## 👋 ¿Primera vez aquí?
 
@@ -70,9 +70,32 @@ Un currículo **secuencial y orgánico** que parte de los enteros y llega a la i
 - ⚠️ **Errores frecuentes** y **contraejemplos**; **glosario bilingüe**; **autoevaluación**.
 - 📚 **Referencias** trazables, con lo no consultado rotulado como tal.
 
+## 🧩 Cómo está organizado el programa (en 30 segundos)
+
+Hay **tres niveles** y una sola palabra para la unidad de estudio: **clase**.
+
+| Nivel | Qué es | Cuántos hay |
+|---|---|---:|
+| 📦 **Programa** | Todo el recorrido, de la aritmética a la investigación | 1 |
+| 🗂️ **Bloque** | Un tema (p. ej. B01 Aritmética, B16 Probabilidad clásica). Agrupa varias clases | **108** |
+| 📄 **Clase** | Un documento de estudio con un objetivo propio (p. ej. B01-C05 Decimales) | **2.743 previstas** |
+
+- Cada clase **prevista** es hoy una *ficha*: título, lugar en la ruta y prerrequisitos. La clase solo se escribe completa (≥ 5.000 palabras, 3 diagramas, 5 ejercicios resueltos) cuando se **desarrolla**.
+- Hoy hay **5 clases desarrolladas** (todas en B01) y **2.738 fichas** pendientes. Ninguna está aún revisada por una persona.
+- **No es lo mismo** «2.743 clases previstas» que «2.743 clases escritas». Antes algunos documentos las llamaban «unidades»: es lo mismo que una clase prevista.
+- Cada bloque tiene un **número distinto de clases**, según su tema: va de 14 (B100) a 43 (B104). Ejemplos: B01 Aritmética, 20; B03 Funciones y cálculo, 28; B13 Cobertura combinatoria, 30; B16 Probabilidad clásica, 28; B41 Loterías: diseño, 26; B104 Inversiones, 43. Lista completa: [Clases por bloque](docs/CLASES-POR-BLOQUE.md).
+
+```mermaid
+flowchart TD
+    P["📦 Programa<br/>1"] --> B["🗂️ Bloques<br/>108"]
+    B --> C["📄 Clases previstas<br/>2.743"]
+    C --> D["✅ Desarrolladas<br/>5"]
+    D --> R["🔎 Revisadas por una persona<br/>0"]
+```
+
 ## 📐 ¿Cuántas clases tiene cada bloque?
 
-**Depende del tema, no de una cuota.** Los 108 bloques van de **14** (B100 Proyecto integrador) a **43** unidades (B104 Inversiones y preservación patrimonial), con 23 tamaños distintos y un promedio de 25,4. La tabla completa, con la justificación de cada bloque, está en [Clases por bloque](docs/CLASES-POR-BLOQUE.md).
+**Depende del tema, no de una cuota.** Los 108 bloques van de **14** (B100 Proyecto integrador) a **43** clases (B104 Inversiones y preservación patrimonial), con 23 tamaños distintos y un promedio de 25,4. La tabla completa, con la justificación de cada bloque, está en [Clases por bloque](docs/CLASES-POR-BLOQUE.md).
 
 ## 🧭 Mapa del programa
 

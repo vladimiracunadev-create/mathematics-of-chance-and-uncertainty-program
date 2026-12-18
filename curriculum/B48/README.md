@@ -2,7 +2,7 @@
 
 Los juegos electrónicos necesitan matemática de premios, RNG, ensayos y protección del consumidor.
 
-**26 unidades activas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B18](../B18/README.md), [B20](../B20/README.md). Los identificadores no determinan el orden: sigue la secuencia.
+**26 clases previstas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B18](../B18/README.md), [B20](../B20/README.md). Los identificadores no determinan el orden: sigue la secuencia.
 
 ## Secuencia propuesta
 

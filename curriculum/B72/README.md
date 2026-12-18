@@ -2,7 +2,7 @@
 
 La ingeniería de datos debe cubrir calidad, temporalidad, trazabilidad y reproducción.
 
-**27 unidades activas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B21](../B21/README.md), [B71](../B71/README.md). Los identificadores no determinan el orden: sigue la secuencia.
+**27 clases previstas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B21](../B21/README.md), [B71](../B71/README.md). Los identificadores no determinan el orden: sigue la secuencia.
 
 ## Secuencia propuesta
 

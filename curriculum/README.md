@@ -1,6 +1,6 @@
 # Mapa curricular revisado
 
-108 bloques, 2.743 unidades activas de temario; 1.056 redirecciones históricas. La cantidad de clases se deriva del alcance, no de una cuota. Consulta el [informe de revisión](../docs/revision-curricular.md) y [orden topológico de prerrequisitos](prerequisite-order.json).
+108 bloques, 2.743 clases previstas; 1.056 redirecciones históricas. La cantidad de clases se deriva del alcance, no de una cuota. Consulta el [informe de revisión](../docs/revision-curricular.md) y [orden topológico de prerrequisitos](prerequisite-order.json).
 
 | Bloque | Tema | Clases previstas |
 |---|---|---:|

@@ -2,7 +2,7 @@
 
 Separar regulación nacional, operadores y cooperación multinacional.
 
-**18 unidades activas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B41](../B41/README.md), [B96](../B96/README.md). Los identificadores no determinan el orden: sigue la secuencia.
+**18 clases previstas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B41](../B41/README.md), [B96](../B96/README.md). Los identificadores no determinan el orden: sigue la secuencia.
 
 ## Secuencia propuesta
 

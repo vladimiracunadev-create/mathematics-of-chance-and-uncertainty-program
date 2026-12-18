@@ -61,7 +61,7 @@ DIRS = {
 def table(ids):
     if not ids:
         return ''
-    rows = ['| Bloque | Tema | Unidades | Estado |', '|---|---|---:|---|']
+    rows = ['| Bloque | Tema | Clases previstas | Estado |', '|---|---|---:|---|']
     for i in ids:
         b = BLOCKS[i]
         rows.append(f'| [B{i}](../curriculum/B{i}/README.md) | {b["title"]} | {b["lesson_count"]} | temario revisado |')

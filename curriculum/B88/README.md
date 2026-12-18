@@ -2,7 +2,7 @@
 
 Optimización cuántica exige formular problemas, medir calidad y comparar con solvers clásicos.
 
-**27 unidades activas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B31](../B31/README.md), [B32](../B32/README.md), [B86](../B86/README.md). Los identificadores no determinan el orden: sigue la secuencia.
+**27 clases previstas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B31](../B31/README.md), [B32](../B32/README.md), [B86](../B86/README.md). Los identificadores no determinan el orden: sigue la secuencia.
 
 ## Secuencia propuesta
 

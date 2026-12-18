@@ -2,7 +2,7 @@
 
 Los eventos en vivo son un problema de ingeniería temporal y auditoría, no de ejecución comercial.
 
-**24 unidades activas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B26](../B26/README.md), [B56](../B56/README.md), [B72](../B72/README.md). Los identificadores no determinan el orden: sigue la secuencia.
+**24 clases previstas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B26](../B26/README.md), [B56](../B56/README.md), [B72](../B72/README.md). Los identificadores no determinan el orden: sigue la secuencia.
 
 ## Secuencia propuesta
 

@@ -2,7 +2,7 @@
 
 Condicionamiento e inferencia requieren ejercicios de tasas base y fallos de interpretación.
 
-**24 unidades activas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B16](../B16/README.md). Los identificadores no determinan el orden: sigue la secuencia.
+**24 clases previstas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B16](../B16/README.md). Los identificadores no determinan el orden: sigue la secuencia.
 
 ## Secuencia propuesta
 

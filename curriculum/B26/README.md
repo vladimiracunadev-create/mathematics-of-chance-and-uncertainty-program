@@ -2,7 +2,7 @@
 
 Procesos dependientes exigen separar dinámicas discretas, continuas y filtraciones.
 
-**29 unidades activas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B18](../B18/README.md), [B17](../B17/README.md). Los identificadores no determinan el orden: sigue la secuencia.
+**29 clases previstas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B18](../B18/README.md), [B17](../B17/README.md). Los identificadores no determinan el orden: sigue la secuencia.
 
 ## Secuencia propuesta
 

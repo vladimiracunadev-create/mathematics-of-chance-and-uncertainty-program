@@ -2,7 +2,7 @@
 
 La aritmética debe enseñar magnitudes y errores antes de modelar dinero y probabilidades.
 
-**20 unidades activas** (temario revisado; no clases desarrolladas). Prerrequisitos: Diagnóstico de entrada. Los identificadores no determinan el orden: sigue la secuencia.
+**20 clases previstas** (temario revisado; no clases desarrolladas). Prerrequisitos: Diagnóstico de entrada. Los identificadores no determinan el orden: sigue la secuencia.
 
 ## Secuencia propuesta
 

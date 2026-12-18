@@ -2,7 +2,7 @@
 
 Criptografía requiere distinguir confidencialidad, autenticidad, entropía y migración.
 
-**27 unidades activas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B07](../B07/README.md), [B16](../B16/README.md), [B91](../B91/README.md). Los identificadores no determinan el orden: sigue la secuencia.
+**27 clases previstas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B07](../B07/README.md), [B16](../B16/README.md), [B91](../B91/README.md). Los identificadores no determinan el orden: sigue la secuencia.
 
 ## Secuencia propuesta
 

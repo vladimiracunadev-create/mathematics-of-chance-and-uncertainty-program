@@ -2,7 +2,7 @@
 
 La plataforma no es solo motor matemático: costos, gobernanza y externalidades.
 
-**23 unidades activas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B50](../B50/README.md), [B61](../B61/README.md). Los identificadores no determinan el orden: sigue la secuencia.
+**23 clases previstas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B50](../B50/README.md), [B61](../B61/README.md). Los identificadores no determinan el orden: sigue la secuencia.
 
 ## Secuencia propuesta
 

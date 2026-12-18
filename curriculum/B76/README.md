@@ -2,7 +2,7 @@
 
 Introducción rigurosa a ML con modelos simples, evaluación y reproducibilidad antes de redes.
 
-**29 unidades activas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B04](../B04/README.md), [B21](../B21/README.md), [B25](../B25/README.md). Los identificadores no determinan el orden: sigue la secuencia.
+**29 clases previstas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B04](../B04/README.md), [B21](../B21/README.md), [B25](../B25/README.md). Los identificadores no determinan el orden: sigue la secuencia.
 
 ## Secuencia propuesta
 

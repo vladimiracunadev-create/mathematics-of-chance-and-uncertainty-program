@@ -2,7 +2,7 @@
 
 Separar el lenguaje algebraico de los problemas inversos y de la interpretación gráfica.
 
-**21 unidades activas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B01](../B01/README.md). Los identificadores no determinan el orden: sigue la secuencia.
+**21 clases previstas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B01](../B01/README.md). Los identificadores no determinan el orden: sigue la secuencia.
 
 ## Secuencia propuesta
 

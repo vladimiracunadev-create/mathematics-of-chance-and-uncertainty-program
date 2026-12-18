@@ -2,7 +2,7 @@
 
 La teoría de números conecta razonamiento discreto con criptografía; no requiere aún criptografía aplicada.
 
-**24 unidades activas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B05](../B05/README.md), [B06](../B06/README.md). Los identificadores no determinan el orden: sigue la secuencia.
+**24 clases previstas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B05](../B05/README.md), [B06](../B06/README.md). Los identificadores no determinan el orden: sigue la secuencia.
 
 ## Secuencia propuesta
 

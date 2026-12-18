@@ -2,7 +2,7 @@
 
 La regresión debe distinguir predicción, explicación y causalidad; introducir identificación explícita.
 
-**30 unidades activas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B04](../B04/README.md), [B21](../B21/README.md), [B23](../B23/README.md). Los identificadores no determinan el orden: sigue la secuencia.
+**30 clases previstas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B04](../B04/README.md), [B21](../B21/README.md), [B23](../B23/README.md). Los identificadores no determinan el orden: sigue la secuencia.
 
 ## Secuencia propuesta
 

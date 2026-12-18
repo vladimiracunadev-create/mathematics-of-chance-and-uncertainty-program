@@ -2,7 +2,7 @@
 
 La hípica y el deporte requieren verificar resultados fuera de muestra y distinguir investigación de ganancias atribuidas.
 
-**23 unidades activas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B25](../B25/README.md), [B36](../B36/README.md). Los identificadores no determinan el orden: sigue la secuencia.
+**23 clases previstas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B25](../B25/README.md), [B36](../B36/README.md). Los identificadores no determinan el orden: sigue la secuencia.
 
 ## Secuencia propuesta
 

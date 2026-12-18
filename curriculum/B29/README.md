@@ -2,7 +2,7 @@
 
 Formalizar probabilidad sobre espacios generales y corregir la interpretación de largo plazo.
 
-**27 unidades activas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B03](../B03/README.md), [B06](../B06/README.md), [B18](../B18/README.md), [B27](../B27/README.md). Los identificadores no determinan el orden: sigue la secuencia.
+**27 clases previstas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B03](../B03/README.md), [B06](../B06/README.md), [B18](../B18/README.md), [B27](../B27/README.md). Los identificadores no determinan el orden: sigue la secuencia.
 
 ## Secuencia propuesta
 

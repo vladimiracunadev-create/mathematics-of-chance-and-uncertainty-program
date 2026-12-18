@@ -2,7 +2,7 @@
 
 Modelos deportivos necesitan separar distribución, evaluación y calibración fuera de muestra.
 
-**27 unidades activas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B24](../B24/README.md), [B25](../B25/README.md), [B56](../B56/README.md), [B77](../B77/README.md). Los identificadores no determinan el orden: sigue la secuencia.
+**27 clases previstas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B24](../B24/README.md), [B25](../B25/README.md), [B56](../B56/README.md), [B77](../B77/README.md). Los identificadores no determinan el orden: sigue la secuencia.
 
 ## Secuencia propuesta
 

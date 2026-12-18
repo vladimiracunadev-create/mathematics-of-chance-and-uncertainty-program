@@ -2,7 +2,7 @@
 
 Investigar agregación de creencias y diseño de mercados, separando legalidad y calidad informativa.
 
-**25 unidades activas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B17](../B17/README.md), [B34](../B34/README.md), [B64](../B64/README.md). Los identificadores no determinan el orden: sigue la secuencia.
+**25 clases previstas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B17](../B17/README.md), [B34](../B34/README.md), [B64](../B64/README.md). Los identificadores no determinan el orden: sigue la secuencia.
 
 ## Secuencia propuesta
 

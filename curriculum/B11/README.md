@@ -2,7 +2,7 @@
 
 Antes de condensar combinaciones, aprender a reconocer qué se cuenta y qué queda fuera.
 
-**23 unidades activas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B01](../B01/README.md), [B06](../B06/README.md). Los identificadores no determinan el orden: sigue la secuencia.
+**23 clases previstas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B01](../B01/README.md), [B06](../B06/README.md). Los identificadores no determinan el orden: sigue la secuencia.
 
 ## Secuencia propuesta
 

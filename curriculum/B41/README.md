@@ -2,7 +2,7 @@
 
 El diseño de loterías incluye reglas, distribución económica, integridad y protección del público.
 
-**26 unidades activas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B13](../B13/README.md), [B19](../B19/README.md). Los identificadores no determinan el orden: sigue la secuencia.
+**26 clases previstas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B13](../B13/README.md), [B19](../B19/README.md). Los identificadores no determinan el orden: sigue la secuencia.
 
 ## Secuencia propuesta
 

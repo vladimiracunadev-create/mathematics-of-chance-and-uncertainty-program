@@ -2,7 +2,7 @@
 
 Estudiar cada caso separando premio bruto, beneficio, testimonio y evidencia; incorporar fracasos y cambios regulatorios.
 
-**26 unidades activas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B14](../B14/README.md), [B16](../B16/README.md), [B36](../B36/README.md). Los identificadores no determinan el orden: sigue la secuencia.
+**26 clases previstas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B14](../B14/README.md), [B16](../B16/README.md), [B36](../B36/README.md). Los identificadores no determinan el orden: sigue la secuencia.
 
 ## Secuencia propuesta
 

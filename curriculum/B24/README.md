@@ -2,7 +2,7 @@
 
 Profundizar construcción, cálculo y crítica de modelos bayesianos.
 
-**28 unidades activas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B17](../B17/README.md), [B18](../B18/README.md). Los identificadores no determinan el orden: sigue la secuencia.
+**28 clases previstas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B17](../B17/README.md), [B18](../B18/README.md). Los identificadores no determinan el orden: sigue la secuencia.
 
 ## Secuencia propuesta
 

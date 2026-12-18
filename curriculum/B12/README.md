@@ -2,7 +2,7 @@
 
 Ampliar métodos de conteo con simetrías, recurrencias y análisis de casos.
 
-**24 unidades activas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B09](../B09/README.md), [B11](../B11/README.md). Los identificadores no determinan el orden: sigue la secuencia.
+**24 clases previstas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B09](../B09/README.md), [B11](../B11/README.md). Los identificadores no determinan el orden: sigue la secuencia.
 
 ## Secuencia propuesta
 

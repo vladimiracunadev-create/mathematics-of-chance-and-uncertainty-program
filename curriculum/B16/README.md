@@ -2,7 +2,7 @@
 
 La probabilidad necesita axiomas, modelos de azar e independencia explícita antes de cualquier predicción.
 
-**28 unidades activas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B06](../B06/README.md), [B11](../B11/README.md). Los identificadores no determinan el orden: sigue la secuencia.
+**28 clases previstas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B06](../B06/README.md), [B11](../B11/README.md). Los identificadores no determinan el orden: sigue la secuencia.
 
 ## Secuencia propuesta
 

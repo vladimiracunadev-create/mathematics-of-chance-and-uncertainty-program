@@ -2,7 +2,7 @@
 
 Evaluar interfaces desde autonomía y protección; no diseñar mecanismos de explotación conductual.
 
-**23 unidades activas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B66](../B66/README.md), [B67](../B67/README.md), [B75](../B75/README.md). Los identificadores no determinan el orden: sigue la secuencia.
+**23 clases previstas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B66](../B66/README.md), [B67](../B67/README.md), [B75](../B75/README.md). Los identificadores no determinan el orden: sigue la secuencia.
 
 ## Secuencia propuesta
 

@@ -2,7 +2,7 @@
 
 Un modelo útil requiere evaluación adecuada a la pregunta, calibración y prevención de fuga.
 
-**29 unidades activas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B23](../B23/README.md), [B76](../B76/README.md). Los identificadores no determinan el orden: sigue la secuencia.
+**29 clases previstas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B23](../B23/README.md), [B76](../B76/README.md). Los identificadores no determinan el orden: sigue la secuencia.
 
 ## Secuencia propuesta
 

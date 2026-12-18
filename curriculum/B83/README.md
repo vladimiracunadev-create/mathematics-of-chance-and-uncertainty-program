@@ -2,7 +2,7 @@
 
 Regresión simbólica debe distinguir descubrimiento de una ley y ajuste accidental.
 
-**26 unidades activas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B03](../B03/README.md), [B25](../B25/README.md), [B76](../B76/README.md). Los identificadores no determinan el orden: sigue la secuencia.
+**26 clases previstas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B03](../B03/README.md), [B25](../B25/README.md), [B76](../B76/README.md). Los identificadores no determinan el orden: sigue la secuencia.
 
 ## Secuencia propuesta
 

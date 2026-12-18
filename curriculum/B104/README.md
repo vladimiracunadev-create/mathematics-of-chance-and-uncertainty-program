@@ -2,7 +2,7 @@
 
 La preservación patrimonial requiere matemática financiera, diversificación, gobernanza y escenarios de largo plazo.
 
-**43 unidades activas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B03](../B03/README.md), [B18](../B18/README.md), [B30](../B30/README.md), [B34](../B34/README.md), [B103](../B103/README.md). Los identificadores no determinan el orden: sigue la secuencia.
+**43 clases previstas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B03](../B03/README.md), [B18](../B18/README.md), [B30](../B30/README.md), [B34](../B34/README.md), [B103](../B103/README.md). Los identificadores no determinan el orden: sigue la secuencia.
 
 Conexiones originales: B16, B25, B30, B35, B103.
 

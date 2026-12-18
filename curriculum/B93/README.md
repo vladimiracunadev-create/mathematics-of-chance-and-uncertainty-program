@@ -2,7 +2,7 @@
 
 La auditoría de azar exige modelos nulos, potencia estadística y límites de certificación.
 
-**27 unidades activas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B23](../B23/README.md), [B35](../B35/README.md), [B92](../B92/README.md). Los identificadores no determinan el orden: sigue la secuencia.
+**27 clases previstas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B23](../B23/README.md), [B35](../B35/README.md), [B92](../B92/README.md). Los identificadores no determinan el orden: sigue la secuencia.
 
 ## Secuencia propuesta
 

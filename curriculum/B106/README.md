@@ -2,7 +2,7 @@
 
 La seguridad patrimonial es física, digital, familiar, psicológica y jurídica; requiere protocolos verificables y asistencia profesional.
 
-**41 unidades activas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B66](../B66/README.md), [B70](../B70/README.md), [B91](../B91/README.md), [B94](../B94/README.md), [B101](../B101/README.md). Los identificadores no determinan el orden: sigue la secuencia.
+**41 clases previstas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B66](../B66/README.md), [B70](../B70/README.md), [B91](../B91/README.md), [B94](../B94/README.md), [B101](../B101/README.md). Los identificadores no determinan el orden: sigue la secuencia.
 
 Conexiones originales: B66, B70, B91, B94, B98, B101-B105.
 

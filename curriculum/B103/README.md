@@ -2,7 +2,7 @@
 
 El riesgo de banca exige separar productos, derechos, garantías, contrapartes y operaciones internacionales.
 
-**37 unidades activas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B01](../B01/README.md), [B63](../B63/README.md), [B101](../B101/README.md). Los identificadores no determinan el orden: sigue la secuencia.
+**37 clases previstas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B01](../B01/README.md), [B63](../B63/README.md), [B101](../B101/README.md). Los identificadores no determinan el orden: sigue la secuencia.
 
 Conexiones originales: B16, B25, B65, B102.
 

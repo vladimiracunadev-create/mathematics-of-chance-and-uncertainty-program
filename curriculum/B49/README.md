@@ -2,7 +2,7 @@
 
 Arquitectura digital con seguridad y controles verificables, sin conexión a operadores comerciales.
 
-**26 unidades activas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B48](../B48/README.md), [B71](../B71/README.md), [B91](../B91/README.md). Los identificadores no determinan el orden: sigue la secuencia.
+**26 clases previstas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B48](../B48/README.md), [B71](../B71/README.md), [B91](../B91/README.md). Los identificadores no determinan el orden: sigue la secuencia.
 
 ## Secuencia propuesta
 

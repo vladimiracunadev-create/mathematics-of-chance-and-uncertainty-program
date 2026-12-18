@@ -2,7 +2,7 @@
 
 Los agentes deben ser instrumentos científicos auditables, no ejecutores de decisiones financieras.
 
-**26 unidades activas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B71](../B71/README.md), [B72](../B72/README.md), [B76](../B76/README.md). Los identificadores no determinan el orden: sigue la secuencia.
+**26 clases previstas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B71](../B71/README.md), [B72](../B72/README.md), [B76](../B76/README.md). Los identificadores no determinan el orden: sigue la secuencia.
 
 ## Secuencia propuesta
 

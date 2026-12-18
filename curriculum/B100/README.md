@@ -2,7 +2,7 @@
 
 El proyecto integrador debe elegir un problema y demostrar resultados; no obligar IA o cuántica sin razón.
 
-**14 unidades activas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B85](../B85/README.md), [B95](../B95/README.md), [B97](../B97/README.md), [B98](../B98/README.md). Los identificadores no determinan el orden: sigue la secuencia.
+**14 clases previstas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B85](../B85/README.md), [B95](../B95/README.md), [B97](../B97/README.md), [B98](../B98/README.md). Los identificadores no determinan el orden: sigue la secuencia.
 
 ## Secuencia propuesta
 

@@ -2,7 +2,7 @@
 
 El cálculo requiere una cadena de conceptos y una introducción multivariable que será usada en optimización.
 
-**28 unidades activas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B02](../B02/README.md). Los identificadores no determinan el orden: sigue la secuencia.
+**28 clases previstas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B02](../B02/README.md). Los identificadores no determinan el orden: sigue la secuencia.
 
 ## Secuencia propuesta
 

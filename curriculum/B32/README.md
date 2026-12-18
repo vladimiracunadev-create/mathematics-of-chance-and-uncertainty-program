@@ -2,7 +2,7 @@
 
 Distinguir algoritmos exactos, aproximados y heurísticos mediante evidencia.
 
-**27 unidades activas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B10](../B10/README.md), [B13](../B13/README.md), [B31](../B31/README.md). Los identificadores no determinan el orden: sigue la secuencia.
+**27 clases previstas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B10](../B10/README.md), [B13](../B13/README.md), [B31](../B31/README.md). Los identificadores no determinan el orden: sigue la secuencia.
 
 ## Secuencia propuesta
 

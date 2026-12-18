@@ -2,7 +2,7 @@
 
 Investigar empresas como sistemas de roles y fuentes verificables, sin atribuir algoritmos privados.
 
-**16 unidades activas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B49](../B49/README.md), [B61](../B61/README.md), [B95](../B95/README.md). Los identificadores no determinan el orden: sigue la secuencia.
+**16 clases previstas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B49](../B49/README.md), [B61](../B61/README.md), [B95](../B95/README.md). Los identificadores no determinan el orden: sigue la secuencia.
 
 ## Secuencia propuesta
 

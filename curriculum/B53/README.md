@@ -2,7 +2,7 @@
 
 Estudiar ranking, incertidumbre y calibración sin generar apuestas recomendadas.
 
-**26 unidades activas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B24](../B24/README.md), [B25](../B25/README.md), [B51](../B51/README.md), [B52](../B52/README.md). Los identificadores no determinan el orden: sigue la secuencia.
+**26 clases previstas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B24](../B24/README.md), [B25](../B25/README.md), [B51](../B51/README.md), [B52](../B52/README.md). Los identificadores no determinan el orden: sigue la secuencia.
 
 ## Secuencia propuesta
 

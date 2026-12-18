@@ -2,7 +2,7 @@
 
 Gestión de riesgo institucional requiere modelos, controles y supervisión independiente.
 
-**27 unidades activas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B30](../B30/README.md), [B34](../B34/README.md), [B61](../B61/README.md). Los identificadores no determinan el orden: sigue la secuencia.
+**27 clases previstas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B30](../B30/README.md), [B34](../B34/README.md), [B61](../B61/README.md). Los identificadores no determinan el orden: sigue la secuencia.
 
 ## Secuencia propuesta
 

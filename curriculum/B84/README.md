@@ -2,7 +2,7 @@
 
 Robustez y seguridad experimental deben estudiar errores y defensas en entornos propios.
 
-**23 unidades activas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B77](../B77/README.md), [B91](../B91/README.md). Los identificadores no determinan el orden: sigue la secuencia.
+**23 clases previstas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B77](../B77/README.md), [B91](../B91/README.md). Los identificadores no determinan el orden: sigue la secuencia.
 
 ## Secuencia propuesta
 

@@ -2,7 +2,7 @@
 
 Separar arquitecturas, tareas, limitaciones y costo real; profundizar series temporales.
 
-**28 unidades activas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B76](../B76/README.md), [B77](../B77/README.md). Los identificadores no determinan el orden: sigue la secuencia.
+**28 clases previstas** (temario revisado; no clases desarrolladas). Prerrequisitos: [B76](../B76/README.md), [B77](../B77/README.md). Los identificadores no determinan el orden: sigue la secuencia.
 
 ## Secuencia propuesta
 
