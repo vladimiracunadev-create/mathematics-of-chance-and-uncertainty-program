@@ -69,15 +69,32 @@ PAGES = {  # ruta -> (emoji, título)
 }
 
 
-def _block_pages():
+def _blocks():
     import json
-    out = {}
-    blocks = {b['id']: b['title'] for b in json.loads((ROOT / 'curriculum/blocks.json').read_text(encoding='utf-8'))}
-    for i, t in blocks.items():
+    return [(b['id'], b['title'], b['lesson_count']) for b in json.loads((ROOT / 'curriculum/blocks.json').read_text(encoding='utf-8'))]
+
+
+_OK = {}
+
+
+def is_redacted(i):
+    """Un bloque cuenta como redactado solo si su guía pasa scripts/validate_block.py (así el índice no promete lo que no existe)."""
+    if i not in _OK:
         r = ROOT / 'curriculum' / f'B{i}' / 'README.md'
         if r.is_file() and '<!-- bloque:redactado -->' in r.read_text(encoding='utf-8'):
+            from scripts.validate_block import validate
+            _OK[i] = not validate(i)['errors']
+        else:
+            _OK[i] = False
+    return _OK[i]
+
+
+def _block_pages():
+    out = {}
+    for i, t, _ in _blocks():
+        if (ROOT / 'curriculum' / f'B{i}' / 'README.md').is_file():
             out[f'curriculum/B{i}/README.md'] = ('📘', f'Bloque {i} — {t}')
-            if (ROOT / 'curriculum' / f'B{i}' / 'AUTOEVALUACION.md').is_file():
+            if is_redacted(i) and (ROOT / 'curriculum' / f'B{i}' / 'AUTOEVALUACION.md').is_file():
                 out[f'curriculum/B{i}/AUTOEVALUACION.md'] = ('📝', f'Autoevaluación — B{i}')
     return out
 
@@ -97,10 +114,38 @@ def fmt(n):
 
 
 def nav(prefix):
-    items = [('🏠 Inicio', 'README.md'), ('👋 Empieza', 'docs/EMPIEZA-AQUI.md'), ('📋 Currículo', 'curriculum/README.md'),
+    items = [('🏠 Inicio', 'README.md'), ('👋 Empieza', 'docs/EMPIEZA-AQUI.md'), ('📚 Los 108 bloques', 'README.md#-los-108-bloques'), ('📋 Currículo', 'curriculum/README.md'),
              ('🧭 Rutas', 'docs/RUTAS_DE_APRENDIZAJE.md'), ('📖 Documentación', 'docs/README.md'),
              ('📚 Fuentes', 'docs/FUENTES.md'), ('❓ FAQ', 'docs/PREGUNTAS_FRECUENTES.md')]
     return ' ·\n'.join(f'[{t}]({prefix}{p})' for t, p in items)
+
+
+def block_nav(path):
+    """Barra «← anterior · todos los bloques · README principal · siguiente →» de un README de bloque (o su autoevaluación)."""
+    m = re.match(r'curriculum/B(\d+)/(README|AUTOEVALUACION)\.md$', path)
+    if not m:
+        return ''
+    ids = [i for i, _, _ in _blocks()]
+    titles = {i: t for i, t, _ in _blocks()}
+    k = ids.index(m.group(1))
+    prefix = '../' * path.count('/')
+    here = m.group(1)
+    parts = []
+    parts.append(f'[← B{ids[k-1]} {titles[ids[k-1]]}](../B{ids[k-1]}/README.md)' if k > 0 else '⛔ primer bloque')
+    if m.group(2) == 'AUTOEVALUACION':
+        parts.append(f'[↩ Volver a la guía del bloque B{here}](README.md)')
+    parts.append(f'[📚 Todos los bloques]({prefix}README.md#-los-108-bloques)')
+    parts.append(f'[🏠 README principal]({prefix}README.md)')
+    parts.append(f'[B{ids[k+1]} {titles[ids[k+1]]} →](../B{ids[k+1]}/README.md)' if k < len(ids) - 1 else 'último bloque ⛔')
+    return ' · '.join(parts)
+
+
+def block_index():
+    rows = ['| Bloque | Tema | Clases previstas | Contenido |', '|---|---|---:|---|']
+    for i, t, n in _blocks():
+        ok = is_redacted(i)
+        rows.append(f'| [B{i}](curriculum/B{i}/README.md) | [{t}](curriculum/B{i}/README.md) | {n} | ' + ('📘 guía de estudio + [autoevaluación](curriculum/B%s/AUTOEVALUACION.md)' % i if ok else '📝 ficha del bloque (guía pendiente)') + ' |')
+    return '\n'.join(rows)
 
 
 def header(path, emoji, title, st):
@@ -115,7 +160,7 @@ def header(path, emoji, title, st):
                        b('contenido', 'CC_BY--NC--SA_4.0', '7c5cff', 'LICENSE-CONTENT.md')])
     return (f'<!-- cabecera:inicio -->\n<div align="center">\n\n# {emoji} {title}\n\n'
             f'**{PROGRAM} · {st["blocks"]} bloques · {fmt(st["lessons"])} clases previstas · {st["developed"]} clases desarrolladas**\n\n'
-            f'{badges}\n\n{nav(prefix)}\n\n</div>\n\n---\n<!-- cabecera:fin -->\n')
+            f'{badges}\n\n{nav(prefix)}\n\n' + (f'**{block_nav(path)}**\n\n' if block_nav(path) else '') + '</div>\n\n---\n<!-- cabecera:fin -->\n')
 
 
 def footer(path):
@@ -125,7 +170,7 @@ def footer(path):
 
 <div align="center">
 
-**Define · calcula · simula · verifica · interpreta · duda**
+{('**' + block_nav(path) + '**' + chr(10) + chr(10)) if block_nav(path) else ''}**Define · calcula · simula · verifica · interpreta · duda**
 
 **[Inicio]({p}README.md)** · **[Currículo]({p}curriculum/README.md)** · **[Rutas]({p}docs/RUTAS_DE_APRENDIZAJE.md)** ·
 **[Glosario]({p}docs/GLOSARIO.md)** · **[Fuentes]({p}docs/FUENTES.md)** · **[Estado]({p}docs/status.md)** ·
@@ -189,6 +234,7 @@ def slug(path):
 def build_readme(st, write=True):
     f = ROOT / 'README.md'
     text = f.read_text(encoding='utf-8')
+    text = re.sub(r'<!-- bloques:inicio -->.*?<!-- bloques:fin -->', lambda m: '<!-- bloques:inicio -->\n' + block_index() + '\n<!-- bloques:fin -->', text, flags=re.S)
     text = re.sub(r'\n*<!-- pie:inicio -->.*?<!-- pie:fin -->\n*', '\n', text, flags=re.S).rstrip() + '\n\n' + footer('README.md')
     if write:
         f.write_text(text, encoding='utf-8')
@@ -207,6 +253,8 @@ def build(path, st, write=True):
     body = text.lstrip('\n').rstrip() + '\n'
     heads = [re.sub(r'^[^\w¿¡(]+', '', h).strip() for h in re.findall(r'(?m)^## (.+)$', body)]
     mb = re.match(r'curriculum/B(\d+)/README\.md$', path)
+    if mb and not is_redacted(mb.group(1)):
+        mb = None
     svg_rel = f'assets/diagramas/bloques/B{mb.group(1)}.svg' if mb else f'assets/diagramas/paginas/{slug(path)}.svg'
     prefix = '../' * path.count('/')
     fig = f'<!-- figura:inicio -->\n![Mapa de la página: {title}]({prefix}{svg_rel})\n<!-- figura:fin -->\n\n'

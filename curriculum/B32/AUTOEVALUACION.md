@@ -9,11 +9,14 @@
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
+[📚 Los 108 bloques](../../README.md#-los-108-bloques) ·
 [📋 Currículo](../../curriculum/README.md) ·
 [🧭 Rutas](../../docs/RUTAS_DE_APRENDIZAJE.md) ·
 [📖 Documentación](../../docs/README.md) ·
 [📚 Fuentes](../../docs/FUENTES.md) ·
 [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
+
+**[← B31 Optimización clásica](../B31/README.md) · [↩ Volver a la guía del bloque B32](README.md) · [📚 Todos los bloques](../../README.md#-los-108-bloques) · [🏠 README principal](../../README.md) · [B33 Simulación →](../B33/README.md)**
 
 </div>
 
@@ -114,6 +117,8 @@ Un equipo informa que su método metaheurístico «encontró el mejor valor» tr
 ---
 
 <div align="center">
+
+**[← B31 Optimización clásica](../B31/README.md) · [↩ Volver a la guía del bloque B32](README.md) · [📚 Todos los bloques](../../README.md#-los-108-bloques) · [🏠 README principal](../../README.md) · [B33 Simulación →](../B33/README.md)**
 
 **Define · calcula · simula · verifica · interpreta · duda**
 

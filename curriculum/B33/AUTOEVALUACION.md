@@ -9,11 +9,14 @@
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
+[📚 Los 108 bloques](../../README.md#-los-108-bloques) ·
 [📋 Currículo](../../curriculum/README.md) ·
 [🧭 Rutas](../../docs/RUTAS_DE_APRENDIZAJE.md) ·
 [📖 Documentación](../../docs/README.md) ·
 [📚 Fuentes](../../docs/FUENTES.md) ·
 [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
+
+**[← B32 Optimización discreta](../B32/README.md) · [↩ Volver a la guía del bloque B33](README.md) · [📚 Todos los bloques](../../README.md#-los-108-bloques) · [🏠 README principal](../../README.md) · [B34 Decisiones y utilidad →](../B34/README.md)**
 
 </div>
 
@@ -102,6 +105,8 @@ Un estudiante dice: «Mil millones de simulaciones cumplen la propiedad, así qu
 ---
 
 <div align="center">
+
+**[← B32 Optimización discreta](../B32/README.md) · [↩ Volver a la guía del bloque B33](README.md) · [📚 Todos los bloques](../../README.md#-los-108-bloques) · [🏠 README principal](../../README.md) · [B34 Decisiones y utilidad →](../B34/README.md)**
 
 **Define · calcula · simula · verifica · interpreta · duda**
 

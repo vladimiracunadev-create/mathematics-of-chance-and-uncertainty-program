@@ -9,11 +9,14 @@
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
+[📚 Los 108 bloques](../../README.md#-los-108-bloques) ·
 [📋 Currículo](../../curriculum/README.md) ·
 [🧭 Rutas](../../docs/RUTAS_DE_APRENDIZAJE.md) ·
 [📖 Documentación](../../docs/README.md) ·
 [📚 Fuentes](../../docs/FUENTES.md) ·
 [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
+
+**[← B16 Probabilidad clásica](../B16/README.md) · [↩ Volver a la guía del bloque B17](README.md) · [📚 Todos los bloques](../../README.md#-los-108-bloques) · [🏠 README principal](../../README.md) · [B18 Variables aleatorias →](../B18/README.md)**
 
 </div>
 
@@ -114,6 +117,8 @@ Un pronosticador dice «70 % de probabilidad de lluvia» en 200 días y llueve e
 ---
 
 <div align="center">
+
+**[← B16 Probabilidad clásica](../B16/README.md) · [↩ Volver a la guía del bloque B17](README.md) · [📚 Todos los bloques](../../README.md#-los-108-bloques) · [🏠 README principal](../../README.md) · [B18 Variables aleatorias →](../B18/README.md)**
 
 **Define · calcula · simula · verifica · interpreta · duda**
 

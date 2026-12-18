@@ -9,11 +9,14 @@
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
+[📚 Los 108 bloques](../../README.md#-los-108-bloques) ·
 [📋 Currículo](../../curriculum/README.md) ·
 [🧭 Rutas](../../docs/RUTAS_DE_APRENDIZAJE.md) ·
 [📖 Documentación](../../docs/README.md) ·
 [📚 Fuentes](../../docs/FUENTES.md) ·
 [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
+
+**[← B22 Muestreo](../B22/README.md) · [↩ Volver a la guía del bloque B23](README.md) · [📚 Todos los bloques](../../README.md#-los-108-bloques) · [🏠 README principal](../../README.md) · [B24 Inferencia bayesiana →](../B24/README.md)**
 
 </div>
 
@@ -114,6 +117,8 @@ Una prueba no rechaza la nula con p = 0,30. Un investigador concluye: «queda de
 ---
 
 <div align="center">
+
+**[← B22 Muestreo](../B22/README.md) · [↩ Volver a la guía del bloque B23](README.md) · [📚 Todos los bloques](../../README.md#-los-108-bloques) · [🏠 README principal](../../README.md) · [B24 Inferencia bayesiana →](../B24/README.md)**
 
 **Define · calcula · simula · verifica · interpreta · duda**
 

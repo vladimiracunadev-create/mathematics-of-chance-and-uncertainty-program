@@ -9,11 +9,14 @@
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
+[📚 Los 108 bloques](../../README.md#-los-108-bloques) ·
 [📋 Currículo](../../curriculum/README.md) ·
 [🧭 Rutas](../../docs/RUTAS_DE_APRENDIZAJE.md) ·
 [📖 Documentación](../../docs/README.md) ·
 [📚 Fuentes](../../docs/FUENTES.md) ·
 [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
+
+**⛔ primer bloque · [📚 Todos los bloques](../../README.md#-los-108-bloques) · [🏠 README principal](../../README.md) · [B02 Álgebra elemental →](../B02/README.md)**
 
 </div>
 
@@ -515,6 +518,8 @@ Licencia del contenido educativo original: CC BY-NC-SA 4.0; código de ejemplo: 
 ---
 
 <div align="center">
+
+**⛔ primer bloque · [📚 Todos los bloques](../../README.md#-los-108-bloques) · [🏠 README principal](../../README.md) · [B02 Álgebra elemental →](../B02/README.md)**
 
 **Define · calcula · simula · verifica · interpreta · duda**
 

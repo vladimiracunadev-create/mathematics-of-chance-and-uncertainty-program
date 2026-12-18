@@ -9,11 +9,14 @@
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
+[📚 Los 108 bloques](../../README.md#-los-108-bloques) ·
 [📋 Currículo](../../curriculum/README.md) ·
 [🧭 Rutas](../../docs/RUTAS_DE_APRENDIZAJE.md) ·
 [📖 Documentación](../../docs/README.md) ·
 [📚 Fuentes](../../docs/FUENTES.md) ·
 [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
+
+**[← B26 Procesos estocásticos](../B26/README.md) · [↩ Volver a la guía del bloque B27](README.md) · [📚 Todos los bloques](../../README.md#-los-108-bloques) · [🏠 README principal](../../README.md) · [B28 Caos y dinámica →](../B28/README.md)**
 
 </div>
 
@@ -108,6 +111,8 @@ Un estimador puede ser sesgado y consistente a la vez. Da un ejemplo y explica p
 ---
 
 <div align="center">
+
+**[← B26 Procesos estocásticos](../B26/README.md) · [↩ Volver a la guía del bloque B27](README.md) · [📚 Todos los bloques](../../README.md#-los-108-bloques) · [🏠 README principal](../../README.md) · [B28 Caos y dinámica →](../B28/README.md)**
 
 **Define · calcula · simula · verifica · interpreta · duda**
 

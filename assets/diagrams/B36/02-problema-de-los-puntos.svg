@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 540" width="1000" height="540" font-family="sans-serif">
+<title>El problema de los puntos: a A le faltan 2 victorias y a B le faltan 3</title>
+<desc>Gráfico de barras con el número de secuencias de cuatro partidas ficticias de las dieciséis posibles según cuántas gane A: 1, 4, 6, 4 y 1. Las barras de dos o más victorias, que suman 11, se colorean porque en ellas A completa su meta; las otras suman 5. De ahí sale el reparto de once dieciseisavos a cinco dieciseisavos.</desc>
+<rect width="1000" height="540" fill="#f7f4ec"/>
+<text x="500" y="36" font-size="22" text-anchor="middle" fill="#2b2b2b" font-weight="bold">Problema de los puntos: A necesita 2 victorias y B necesita 3</text>
+<text x="500" y="62" font-size="14" text-anchor="middle" fill="#444">Se imaginan 4 partidas más (el máximo que podría hacer falta), cada una con la misma opción de ganar para cada jugador</text>
+<line x1="110" y1="420" x2="640" y2="420" stroke="#333" stroke-width="2"/>
+<line x1="110" y1="110" x2="110" y2="420" stroke="#333" stroke-width="2"/>
+<text x="70" y="270" font-size="13" fill="#444" transform="rotate(-90 70 270)" text-anchor="middle">secuencias de 16 posibles</text>
+<rect x="140" y="400" width="70" height="20" fill="#c9c3b3" stroke="#6b6552" stroke-width="1.5"/>
+<rect x="240" y="320" width="70" height="100" fill="#c9c3b3" stroke="#6b6552" stroke-width="1.5"/>
+<rect x="340" y="270" width="70" height="150" fill="#2e8b57" stroke="#14532d" stroke-width="1.5"/>
+<rect x="440" y="320" width="70" height="100" fill="#2e8b57" stroke="#14532d" stroke-width="1.5"/>
+<rect x="540" y="400" width="70" height="20" fill="#2e8b57" stroke="#14532d" stroke-width="1.5"/>
+<text x="175" y="394" font-size="16" text-anchor="middle" fill="#222" font-weight="bold">1</text>
+<text x="275" y="314" font-size="16" text-anchor="middle" fill="#222" font-weight="bold">4</text>
+<text x="375" y="264" font-size="16" text-anchor="middle" fill="#222" font-weight="bold">6</text>
+<text x="475" y="314" font-size="16" text-anchor="middle" fill="#222" font-weight="bold">4</text>
+<text x="575" y="394" font-size="16" text-anchor="middle" fill="#222" font-weight="bold">1</text>
+<text x="175" y="444" font-size="14" text-anchor="middle" fill="#222">A gana 0</text>
+<text x="275" y="444" font-size="14" text-anchor="middle" fill="#222">A gana 1</text>
+<text x="375" y="444" font-size="14" text-anchor="middle" fill="#222">A gana 2</text>
+<text x="475" y="444" font-size="14" text-anchor="middle" fill="#222">A gana 3</text>
+<text x="575" y="444" font-size="14" text-anchor="middle" fill="#222">A gana 4</text>
+<text x="375" y="470" font-size="13" text-anchor="middle" fill="#444">de las 4 partidas</text>
+<rect x="680" y="110" width="290" height="150" rx="12" fill="#dff1e4" stroke="#2e8b57" stroke-width="2"/>
+<text x="825" y="138" font-size="15" text-anchor="middle" fill="#14532d" font-weight="bold">Verde: A completa su meta</text>
+<text x="825" y="166" font-size="14" text-anchor="middle" fill="#222">6 + 4 + 1 = 11 secuencias</text>
+<text x="825" y="192" font-size="14" text-anchor="middle" fill="#222">11 de 16 = 11/16</text>
+<text x="825" y="218" font-size="13" text-anchor="middle" fill="#444">Con un bote ficticio de 64</text>
+<text x="825" y="240" font-size="14" text-anchor="middle" fill="#14532d" font-weight="bold">A recibe 44</text>
+<rect x="680" y="280" width="290" height="110" rx="12" fill="#ece9de" stroke="#6b6552" stroke-width="2"/>
+<text x="825" y="308" font-size="15" text-anchor="middle" fill="#4a4636" font-weight="bold">Gris: B completa su meta</text>
+<text x="825" y="336" font-size="14" text-anchor="middle" fill="#222">1 + 4 = 5 secuencias</text>
+<text x="825" y="362" font-size="14" text-anchor="middle" fill="#222">5/16 · B recibe 20</text>
+<rect x="680" y="410" width="290" height="100" rx="12" fill="#fff" stroke="#999" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="825" y="436" font-size="13" text-anchor="middle" fill="#222" font-weight="bold">Truco del método</text>
+<text x="825" y="458" font-size="12" text-anchor="middle" fill="#444">Se completan partidas que quizá no</text>
+<text x="825" y="476" font-size="12" text-anchor="middle" fill="#444">se jugarían, para contar casos igual</text>
+<text x="825" y="494" font-size="12" text-anchor="middle" fill="#444">de probables. Los datos son ficticios.</text>
+</svg>

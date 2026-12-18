@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" width="960" height="520" font-family="sans-serif">
+<title>Cómo se dispara la apuesta al doblar tras cada derrota</title>
+<desc>Barras que muestran la apuesta necesaria tras 0 a 9 derrotas seguidas en una progresión de doblar: 1, 2, 4, 8, 16, 32, 64, 128, 256 y 512 unidades. Una línea marca un capital de 1.000 unidades, que se agota en la décima apuesta.</desc>
+<rect width="960" height="520" fill="#f7f4ec"/>
+<text x="480" y="36" font-size="21" text-anchor="middle" fill="#2b2b2b" font-weight="bold">Doblar tras cada derrota: la apuesta crece como una potencia de 2</text>
+<text x="480" y="60" font-size="14" text-anchor="middle" fill="#555">Las alturas no están a escala lineal: se comprimen para que quepan 512 y 1 en la misma figura.</text>
+<rect x="70" y="370" width="60" height="30" rx="4" fill="#e9a23b" stroke="#5a3a00"/>
+<text x="100" y="362" font-size="15" text-anchor="middle" fill="#222" font-weight="bold">1</text>
+<text x="100" y="420" font-size="13" text-anchor="middle" fill="#333">0 derrotas</text>
+<text x="100" y="438" font-size="12" text-anchor="middle" fill="#666">perdido: 0</text>
+<rect x="155" y="343" width="60" height="57" rx="4" fill="#e9a23b" stroke="#5a3a00"/>
+<text x="185" y="335" font-size="15" text-anchor="middle" fill="#222" font-weight="bold">2</text>
+<text x="185" y="420" font-size="13" text-anchor="middle" fill="#333">1 derrotas</text>
+<text x="185" y="438" font-size="12" text-anchor="middle" fill="#666">perdido: 1</text>
+<rect x="240" y="316" width="60" height="84" rx="4" fill="#e9a23b" stroke="#5a3a00"/>
+<text x="270" y="308" font-size="15" text-anchor="middle" fill="#222" font-weight="bold">4</text>
+<text x="270" y="420" font-size="13" text-anchor="middle" fill="#333">2 derrotas</text>
+<text x="270" y="438" font-size="12" text-anchor="middle" fill="#666">perdido: 3</text>
+<rect x="325" y="289" width="60" height="111" rx="4" fill="#e9a23b" stroke="#5a3a00"/>
+<text x="355" y="281" font-size="15" text-anchor="middle" fill="#222" font-weight="bold">8</text>
+<text x="355" y="420" font-size="13" text-anchor="middle" fill="#333">3 derrotas</text>
+<text x="355" y="438" font-size="12" text-anchor="middle" fill="#666">perdido: 7</text>
+<rect x="410" y="262" width="60" height="138" rx="4" fill="#e9a23b" stroke="#5a3a00"/>
+<text x="440" y="254" font-size="15" text-anchor="middle" fill="#222" font-weight="bold">16</text>
+<text x="440" y="420" font-size="13" text-anchor="middle" fill="#333">4 derrotas</text>
+<text x="440" y="438" font-size="12" text-anchor="middle" fill="#666">perdido: 15</text>
+<rect x="495" y="235" width="60" height="165" rx="4" fill="#e9a23b" stroke="#5a3a00"/>
+<text x="525" y="227" font-size="15" text-anchor="middle" fill="#222" font-weight="bold">32</text>
+<text x="525" y="420" font-size="13" text-anchor="middle" fill="#333">5 derrotas</text>
+<text x="525" y="438" font-size="12" text-anchor="middle" fill="#666">perdido: 31</text>
+<rect x="580" y="208" width="60" height="192" rx="4" fill="#e9a23b" stroke="#5a3a00"/>
+<text x="610" y="200" font-size="15" text-anchor="middle" fill="#222" font-weight="bold">64</text>
+<text x="610" y="420" font-size="13" text-anchor="middle" fill="#333">6 derrotas</text>
+<text x="610" y="438" font-size="12" text-anchor="middle" fill="#666">perdido: 63</text>
+<rect x="665" y="181" width="60" height="219" rx="4" fill="#c0392b" stroke="#5a3a00"/>
+<text x="695" y="173" font-size="15" text-anchor="middle" fill="#222" font-weight="bold">128</text>
+<text x="695" y="420" font-size="13" text-anchor="middle" fill="#333">7 derrotas</text>
+<text x="695" y="438" font-size="12" text-anchor="middle" fill="#666">perdido: 127</text>
+<rect x="750" y="154" width="60" height="246" rx="4" fill="#c0392b" stroke="#5a3a00"/>
+<text x="780" y="146" font-size="15" text-anchor="middle" fill="#222" font-weight="bold">256</text>
+<text x="780" y="420" font-size="13" text-anchor="middle" fill="#333">8 derrotas</text>
+<text x="780" y="438" font-size="12" text-anchor="middle" fill="#666">perdido: 255</text>
+<rect x="835" y="127" width="60" height="273" rx="4" fill="#c0392b" stroke="#5a3a00"/>
+<text x="865" y="119" font-size="15" text-anchor="middle" fill="#222" font-weight="bold">512</text>
+<text x="865" y="420" font-size="13" text-anchor="middle" fill="#333">9 derrotas</text>
+<text x="865" y="438" font-size="12" text-anchor="middle" fill="#666">perdido: 511</text>
+<line x1="50" y1="400" x2="930" y2="400" stroke="#333" stroke-width="2"/>
+<rect x="60" y="440" width="840" height="60" rx="10" fill="#fff" stroke="#999"/>
+<text x="480" y="465" font-size="14" text-anchor="middle" fill="#222">Con un capital de 1.000 unidades, tras 9 derrotas seguidas se han perdido 511 y la siguiente apuesta sería 512.</text>
+<text x="480" y="486" font-size="14" text-anchor="middle" fill="#222">Pero 511 + 512 = 1.023 supera el capital: esa apuesta ya no se puede hacer. Ganar solo devolvería 1 unidad de beneficio.</text>
+</svg>

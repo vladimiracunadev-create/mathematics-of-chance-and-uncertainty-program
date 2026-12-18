@@ -9,11 +9,14 @@
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
+[📚 Los 108 bloques](../../README.md#-los-108-bloques) ·
 [📋 Currículo](../../curriculum/README.md) ·
 [🧭 Rutas](../../docs/RUTAS_DE_APRENDIZAJE.md) ·
 [📖 Documentación](../../docs/README.md) ·
 [📚 Fuentes](../../docs/FUENTES.md) ·
 [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
+
+**[← B13 Cobertura combinatoria](../B13/README.md) · [↩ Volver a la guía del bloque B14](README.md) · [📚 Todos los bloques](../../README.md#-los-108-bloques) · [🏠 README principal](../../README.md) · [B15 Pruebas combinatorias →](../B15/README.md)**
 
 </div>
 
@@ -114,6 +117,8 @@ Con un universo reducido de nueve números dentro de doce, y un sorteo ficticio 
 ---
 
 <div align="center">
+
+**[← B13 Cobertura combinatoria](../B13/README.md) · [↩ Volver a la guía del bloque B14](README.md) · [📚 Todos los bloques](../../README.md#-los-108-bloques) · [🏠 README principal](../../README.md) · [B15 Pruebas combinatorias →](../B15/README.md)**
 
 **Define · calcula · simula · verifica · interpreta · duda**
 

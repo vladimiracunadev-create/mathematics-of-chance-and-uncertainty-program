@@ -9,11 +9,14 @@
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
+[📚 Los 108 bloques](../../README.md#-los-108-bloques) ·
 [📋 Currículo](../../curriculum/README.md) ·
 [🧭 Rutas](../../docs/RUTAS_DE_APRENDIZAJE.md) ·
 [📖 Documentación](../../docs/README.md) ·
 [📚 Fuentes](../../docs/FUENTES.md) ·
 [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
+
+**[← B11 Conteo básico](../B11/README.md) · [↩ Volver a la guía del bloque B12](README.md) · [📚 Todos los bloques](../../README.md#-los-108-bloques) · [🏠 README principal](../../README.md) · [B13 Cobertura combinatoria →](../B13/README.md)**
 
 </div>
 
@@ -120,6 +123,8 @@ Demuestra por doble conteo que la suma de k·C(n,k), con k de 0 a n, vale n·2^(
 ---
 
 <div align="center">
+
+**[← B11 Conteo básico](../B11/README.md) · [↩ Volver a la guía del bloque B12](README.md) · [📚 Todos los bloques](../../README.md#-los-108-bloques) · [🏠 README principal](../../README.md) · [B13 Cobertura combinatoria →](../B13/README.md)**
 
 **Define · calcula · simula · verifica · interpreta · duda**
 

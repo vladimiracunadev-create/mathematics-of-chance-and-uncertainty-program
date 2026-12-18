@@ -9,6 +9,7 @@
 
 [🏠 Inicio](README.md) ·
 [👋 Empieza](docs/EMPIEZA-AQUI.md) ·
+[📚 Los 108 bloques](README.md#-los-108-bloques) ·
 [📋 Currículo](curriculum/README.md) ·
 [🧭 Rutas](docs/RUTAS_DE_APRENDIZAJE.md) ·
 [📖 Documentación](docs/README.md) ·

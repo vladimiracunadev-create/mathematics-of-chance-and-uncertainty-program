@@ -9,11 +9,14 @@
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
+[📚 Los 108 bloques](../../README.md#-los-108-bloques) ·
 [📋 Currículo](../../curriculum/README.md) ·
 [🧭 Rutas](../../docs/RUTAS_DE_APRENDIZAJE.md) ·
 [📖 Documentación](../../docs/README.md) ·
 [📚 Fuentes](../../docs/FUENTES.md) ·
 [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
+
+**[← B05 Lógica y demostración](../B05/README.md) · [↩ Volver a la guía del bloque B06](README.md) · [📚 Todos los bloques](../../README.md#-los-108-bloques) · [🏠 README principal](../../README.md) · [B07 Teoría de números →](../B07/README.md)**
 
 </div>
 
@@ -114,6 +117,8 @@ En un plano de Fano con 7 puntos y 7 líneas de 3 puntos cada una, ¿cuántas in
 ---
 
 <div align="center">
+
+**[← B05 Lógica y demostración](../B05/README.md) · [↩ Volver a la guía del bloque B06](README.md) · [📚 Todos los bloques](../../README.md#-los-108-bloques) · [🏠 README principal](../../README.md) · [B07 Teoría de números →](../B07/README.md)**
 
 **Define · calcula · simula · verifica · interpreta · duda**
 

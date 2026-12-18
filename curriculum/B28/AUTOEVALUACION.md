@@ -9,11 +9,14 @@
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
+[📚 Los 108 bloques](../../README.md#-los-108-bloques) ·
 [📋 Currículo](../../curriculum/README.md) ·
 [🧭 Rutas](../../docs/RUTAS_DE_APRENDIZAJE.md) ·
 [📖 Documentación](../../docs/README.md) ·
 [📚 Fuentes](../../docs/FUENTES.md) ·
 [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
+
+**[← B27 Teoremas límite](../B27/README.md) · [↩ Volver a la guía del bloque B28](README.md) · [📚 Todos los bloques](../../README.md#-los-108-bloques) · [🏠 README principal](../../README.md) · [B29 Medida y ergodicidad →](../B29/README.md)**
 
 </div>
 
@@ -150,6 +153,8 @@ La regla x → 2x módulo 1 es caótica sobre el papel. ¿Qué pasa si se itera 
 ---
 
 <div align="center">
+
+**[← B27 Teoremas límite](../B27/README.md) · [↩ Volver a la guía del bloque B28](README.md) · [📚 Todos los bloques](../../README.md#-los-108-bloques) · [🏠 README principal](../../README.md) · [B29 Medida y ergodicidad →](../B29/README.md)**
 
 **Define · calcula · simula · verifica · interpreta · duda**
 

@@ -9,11 +9,14 @@
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
+[📚 Los 108 bloques](../../README.md#-los-108-bloques) ·
 [📋 Currículo](../../curriculum/README.md) ·
 [🧭 Rutas](../../docs/RUTAS_DE_APRENDIZAJE.md) ·
 [📖 Documentación](../../docs/README.md) ·
 [📚 Fuentes](../../docs/FUENTES.md) ·
 [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
+
+**[← B15 Pruebas combinatorias](../B15/README.md) · [↩ Volver a la guía del bloque B16](README.md) · [📚 Todos los bloques](../../README.md#-los-108-bloques) · [🏠 README principal](../../README.md) · [B17 Probabilidad condicional →](../B17/README.md)**
 
 </div>
 
@@ -108,6 +111,8 @@ Un amigo lanza una moneda honesta y salen diez cruces seguidas. Dice que la pró
 ---
 
 <div align="center">
+
+**[← B15 Pruebas combinatorias](../B15/README.md) · [↩ Volver a la guía del bloque B16](README.md) · [📚 Todos los bloques](../../README.md#-los-108-bloques) · [🏠 README principal](../../README.md) · [B17 Probabilidad condicional →](../B17/README.md)**
 
 **Define · calcula · simula · verifica · interpreta · duda**
 

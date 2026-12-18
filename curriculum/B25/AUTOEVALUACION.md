@@ -9,11 +9,14 @@
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
+[📚 Los 108 bloques](../../README.md#-los-108-bloques) ·
 [📋 Currículo](../../curriculum/README.md) ·
 [🧭 Rutas](../../docs/RUTAS_DE_APRENDIZAJE.md) ·
 [📖 Documentación](../../docs/README.md) ·
 [📚 Fuentes](../../docs/FUENTES.md) ·
 [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
+
+**[← B24 Inferencia bayesiana](../B24/README.md) · [↩ Volver a la guía del bloque B25](README.md) · [📚 Todos los bloques](../../README.md#-los-108-bloques) · [🏠 README principal](../../README.md) · [B26 Procesos estocásticos →](../B26/README.md)**
 
 </div>
 
@@ -138,6 +141,8 @@ Explica en dos o tres frases la diferencia entre un estimando predictivo y uno c
 ---
 
 <div align="center">
+
+**[← B24 Inferencia bayesiana](../B24/README.md) · [↩ Volver a la guía del bloque B25](README.md) · [📚 Todos los bloques](../../README.md#-los-108-bloques) · [🏠 README principal](../../README.md) · [B26 Procesos estocásticos →](../B26/README.md)**
 
 **Define · calcula · simula · verifica · interpreta · duda**
 

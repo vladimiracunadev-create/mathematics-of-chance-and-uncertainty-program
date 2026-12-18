@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 520" width="1000" height="520" font-family="sans-serif">
+<title>Flujo de dinero y reglas de un sorteo de lotería</title>
+<desc>Esquema del recorrido del dinero en una lotería ficticia: ventas, reparto entre premios, gastos y destino social, tramos de premio por niveles, pozo que se acumula cuando no hay ganador y controles de auditoría a lo largo del proceso.</desc>
+<rect width="1000" height="520" fill="#f7f4ec"/>
+<defs><marker id="f" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#555"/></marker></defs>
+<text x="500" y="36" font-size="22" text-anchor="middle" font-weight="bold" fill="#2b2b2b">De la venta de boletos al premio: el recorrido de un diseño</text>
+<rect x="30" y="200" width="150" height="80" rx="10" fill="#ffe9c9" stroke="#c9730a" stroke-width="2"/>
+<text x="105" y="232" font-size="15" text-anchor="middle" font-weight="bold" fill="#222">Ventas</text>
+<text x="105" y="254" font-size="13" text-anchor="middle" fill="#444">boletos emitidos</text>
+<text x="105" y="271" font-size="13" text-anchor="middle" fill="#444">y conciliados</text>
+<line x1="180" y1="240" x2="250" y2="240" stroke="#555" stroke-width="2" marker-end="url(#f)"/>
+<rect x="255" y="60" width="190" height="70" rx="10" fill="#d6ecf5" stroke="#2a7fa5" stroke-width="2"/>
+<text x="350" y="90" font-size="15" text-anchor="middle" font-weight="bold" fill="#222">Fondo de premios</text>
+<text x="350" y="112" font-size="13" text-anchor="middle" fill="#444">parte fijada por la regla</text>
+<rect x="255" y="215" width="190" height="60" rx="10" fill="#e6e0f5" stroke="#6a4fb3" stroke-width="2"/>
+<text x="350" y="242" font-size="15" text-anchor="middle" font-weight="bold" fill="#222">Costo administrativo</text>
+<text x="350" y="261" font-size="13" text-anchor="middle" fill="#444">operación y emisión</text>
+<rect x="255" y="360" width="190" height="60" rx="10" fill="#dff1df" stroke="#2e8b57" stroke-width="2"/>
+<text x="350" y="387" font-size="15" text-anchor="middle" font-weight="bold" fill="#222">Destino de fondos</text>
+<text x="350" y="406" font-size="13" text-anchor="middle" fill="#444">según la norma vigente</text>
+<line x1="215" y1="240" x2="215" y2="100" stroke="#555" stroke-width="2"/>
+<line x1="215" y1="100" x2="250" y2="100" stroke="#555" stroke-width="2" marker-end="url(#f)"/>
+<line x1="215" y1="240" x2="215" y2="390" stroke="#555" stroke-width="2"/>
+<line x1="215" y1="390" x2="250" y2="390" stroke="#555" stroke-width="2" marker-end="url(#f)"/>
+<line x1="180" y1="240" x2="250" y2="245" stroke="#555" stroke-width="2" marker-end="url(#f)"/>
+<line x1="445" y1="95" x2="520" y2="95" stroke="#555" stroke-width="2" marker-end="url(#f)"/>
+<rect x="525" y="50" width="200" height="190" rx="10" fill="#fff" stroke="#c9730a" stroke-width="2"/>
+<text x="625" y="76" font-size="15" text-anchor="middle" font-weight="bold" fill="#222">Premios por niveles</text>
+<text x="625" y="106" font-size="13" text-anchor="middle" fill="#444">Nivel 1: máximo (pocos)</text>
+<text x="625" y="131" font-size="13" text-anchor="middle" fill="#444">Nivel 2: alto</text>
+<text x="625" y="156" font-size="13" text-anchor="middle" fill="#444">Nivel 3: medio</text>
+<text x="625" y="181" font-size="13" text-anchor="middle" fill="#444">Nivel 4: bajo (muchos)</text>
+<text x="625" y="214" font-size="12" text-anchor="middle" fill="#7a3b00">cada nivel se reparte</text>
+<text x="625" y="230" font-size="12" text-anchor="middle" fill="#7a3b00">entre sus ganadores</text>
+<line x1="725" y1="145" x2="790" y2="145" stroke="#555" stroke-width="2" marker-end="url(#f)"/>
+<rect x="795" y="105" width="175" height="80" rx="10" fill="#ffe9c9" stroke="#c9730a" stroke-width="2"/>
+<text x="882" y="138" font-size="15" text-anchor="middle" font-weight="bold" fill="#222">Pago a ganadores</text>
+<text x="882" y="160" font-size="13" text-anchor="middle" fill="#444">premio compartido</text>
+<text x="882" y="176" font-size="13" text-anchor="middle" fill="#444">si hay varios</text>
+<path d="M625,240 C625,300 760,300 790,300" fill="none" stroke="#555" stroke-width="2" marker-end="url(#f)"/>
+<rect x="795" y="260" width="175" height="80" rx="10" fill="#d6ecf5" stroke="#2a7fa5" stroke-width="2"/>
+<text x="882" y="293" font-size="15" text-anchor="middle" font-weight="bold" fill="#222">Pozo acumulado</text>
+<text x="882" y="315" font-size="13" text-anchor="middle" fill="#444">si un nivel queda vacío</text>
+<text x="882" y="331" font-size="13" text-anchor="middle" fill="#444">pasa al sorteo siguiente</text>
+<path d="M882,340 C882,470 100,470 105,285" fill="none" stroke="#2a7fa5" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#f)"/>
+<text x="560" y="462" font-size="13" text-anchor="middle" fill="#2a7fa5">el pozo vuelve a engrosar el fondo del sorteo siguiente</text>
+<rect x="30" y="470" width="940" height="38" rx="8" fill="#fbeed0" stroke="#c9730a" stroke-width="1.5"/>
+<text x="500" y="494" font-size="14" text-anchor="middle" fill="#7a3b00">Controles en todo el recorrido: conciliación de boletos, sorteo auditable, publicación de reglas y probabilidades.</text>
+</svg>

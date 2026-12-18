@@ -9,11 +9,14 @@
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
+[📚 Los 108 bloques](../../README.md#-los-108-bloques) ·
 [📋 Currículo](../../curriculum/README.md) ·
 [🧭 Rutas](../../docs/RUTAS_DE_APRENDIZAJE.md) ·
 [📖 Documentación](../../docs/README.md) ·
 [📚 Fuentes](../../docs/FUENTES.md) ·
 [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
+
+**[← B38 Matemáticos de casinos](../B38/README.md) · [↩ Volver a la guía del bloque B39](README.md) · [📚 Todos los bloques](../../README.md#-los-108-bloques) · [🏠 README principal](../../README.md) · [B40 Métodos históricos y fracasos →](../B40/README.md)**
 
 </div>
 
@@ -102,6 +105,8 @@ Alguien dice que cierto grupo ganó mucho con un modelo, sin mostrar registros. 
 ---
 
 <div align="center">
+
+**[← B38 Matemáticos de casinos](../B38/README.md) · [↩ Volver a la guía del bloque B39](README.md) · [📚 Todos los bloques](../../README.md#-los-108-bloques) · [🏠 README principal](../../README.md) · [B40 Métodos históricos y fracasos →](../B40/README.md)**
 
 **Define · calcula · simula · verifica · interpreta · duda**
 

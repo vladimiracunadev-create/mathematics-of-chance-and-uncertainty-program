@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Problema directo y problema inverso con ruido</title>
+<desc>Esquema del problema directo, que va del parámetro a los datos pasando por un modelo y ruido, y del problema inverso, que intenta volver de los datos al parámetro. Abajo, un ejemplo de mal condicionamiento: dos parámetros muy distintos producen datos casi iguales, y la regularización elige uno razonable.</desc>
+<rect width="1000" height="560" fill="#fbf7f0"/>
+<defs><marker id="g" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#444"/></marker>
+<marker id="r" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#b03a2e"/></marker></defs>
+<text x="500" y="34" font-size="22" text-anchor="middle" font-weight="bold" fill="#2b2b2b">Ir hacia delante es fácil; volver atrás, no tanto</text>
+<rect x="40" y="70" width="200" height="90" rx="12" fill="#e8e1f5" stroke="#6a4fb3" stroke-width="2"/>
+<text x="140" y="108" font-size="17" text-anchor="middle" font-weight="bold" fill="#222">Parámetro θ</text>
+<text x="140" y="132" font-size="13" text-anchor="middle" fill="#444">lo que queremos saber</text>
+<rect x="400" y="70" width="200" height="90" rx="12" fill="#d6ecf5" stroke="#2a7fa5" stroke-width="2"/>
+<text x="500" y="108" font-size="17" text-anchor="middle" font-weight="bold" fill="#222">Modelo f(θ)</text>
+<text x="500" y="132" font-size="13" text-anchor="middle" fill="#444">la regla que conocemos</text>
+<rect x="760" y="70" width="200" height="90" rx="12" fill="#ffe9c9" stroke="#c9730a" stroke-width="2"/>
+<text x="860" y="108" font-size="17" text-anchor="middle" font-weight="bold" fill="#222">Datos y</text>
+<text x="860" y="132" font-size="13" text-anchor="middle" fill="#444">y = f(θ) + ruido</text>
+<line x1="240" y1="115" x2="398" y2="115" stroke="#444" stroke-width="3" marker-end="url(#g)"/>
+<line x1="600" y1="115" x2="758" y2="115" stroke="#444" stroke-width="3" marker-end="url(#g)"/>
+<text x="500" y="58" font-size="14" text-anchor="middle" fill="#444">Problema directo (bien planteado)</text>
+<path d="M860 162 C860 250 140 250 140 164" fill="none" stroke="#b03a2e" stroke-width="3" stroke-dasharray="8 5" marker-end="url(#r)"/>
+<text x="500" y="226" font-size="15" text-anchor="middle" fill="#b03a2e" font-weight="bold">Problema inverso: ¿qué θ explica y?</text>
+<text x="500" y="246" font-size="13" text-anchor="middle" fill="#b03a2e">puede no tener solución única ni estable</text>
+<text x="500" y="300" font-size="18" text-anchor="middle" font-weight="bold" fill="#2b2b2b">Un caso con dos incógnitas casi indistinguibles</text>
+<line x1="80" y1="470" x2="480" y2="470" stroke="#555" stroke-width="2"/>
+<line x1="80" y1="470" x2="80" y2="330" stroke="#555" stroke-width="2"/>
+<text x="280" y="500" font-size="13" text-anchor="middle" fill="#444">parámetro θ₁</text>
+<text x="50" y="400" font-size="13" text-anchor="middle" fill="#444" transform="rotate(-90 50 400)">parámetro θ₂</text>
+<line x1="100" y1="450" x2="460" y2="350" stroke="#6a4fb3" stroke-width="14" opacity="0.28"/>
+<text x="330" y="338" font-size="12" fill="#6a4fb3">valle largo y estrecho: datos casi iguales</text>
+<circle cx="170" cy="431" r="7" fill="#b03a2e"/><text x="170" y="456" font-size="12" text-anchor="middle" fill="#b03a2e">(2,0)</text>
+<circle cx="390" cy="370" r="7" fill="#b03a2e"/><text x="390" y="394" font-size="12" text-anchor="middle" fill="#b03a2e">(0,2)</text>
+<circle cx="280" cy="400" r="7" fill="#2e7d32"/><text x="305" y="424" font-size="12" fill="#2e7d32">(1,1) elegida</text>
+<rect x="540" y="330" width="420" height="170" rx="12" fill="#ffffff" stroke="#999" stroke-width="1.5"/>
+<text x="560" y="358" font-size="14" fill="#222" font-weight="bold">Números del ejemplo guiado 4</text>
+<text x="560" y="384" font-size="13" fill="#333">· Número de condición de la matriz: unos 40 002</text>
+<text x="560" y="408" font-size="13" fill="#333">· Un cambio de 0,0001 en un dato mueve la</text>
+<text x="560" y="426" font-size="13" fill="#333">  solución de (1, 1) a (0, 2)</text>
+<text x="560" y="450" font-size="13" fill="#333">· Con Tikhonov (λ = 0,01) y el dato original: (0,9975; 0,9975)</text>
+<text x="560" y="470" font-size="13" fill="#333">  y con el dato alterado: (0,9975; 0,9976), casi igual</text>
+<text x="560" y="490" font-size="12" fill="#666">Regularizar cambia un poco la respuesta y gana estabilidad.</text>
+</svg>

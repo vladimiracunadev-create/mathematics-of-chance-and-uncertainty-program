@@ -9,11 +9,14 @@
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
+[📚 Los 108 bloques](../../README.md#-los-108-bloques) ·
 [📋 Currículo](../../curriculum/README.md) ·
 [🧭 Rutas](../../docs/RUTAS_DE_APRENDIZAJE.md) ·
 [📖 Documentación](../../docs/README.md) ·
 [📚 Fuentes](../../docs/FUENTES.md) ·
 [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
+
+**[← B29 Medida y ergodicidad](../B29/README.md) · [📚 Todos los bloques](../../README.md#-los-108-bloques) · [🏠 README principal](../../README.md) · [B31 Optimización clásica →](../B31/README.md)**
 
 </div>
 
@@ -658,6 +661,8 @@ Licencia del contenido educativo original: CC BY-NC-SA 4.0; código de ejemplo: 
 ---
 
 <div align="center">
+
+**[← B29 Medida y ergodicidad](../B29/README.md) · [📚 Todos los bloques](../../README.md#-los-108-bloques) · [🏠 README principal](../../README.md) · [B31 Optimización clásica →](../B31/README.md)**
 
 **Define · calcula · simula · verifica · interpreta · duda**
 

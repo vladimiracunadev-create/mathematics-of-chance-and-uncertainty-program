@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 600" width="1000" height="600" font-family="sans-serif">
+<title>Mapa de ideas del bloque B35: información e inversos</title>
+<desc>Mapa en tres columnas. A la izquierda las medidas de información (entropía, entropía cruzada, KL, información mutua). En el centro la comunicación y la compresión (codificación, canal, capacidad). A la derecha los problemas inversos (identificabilidad, mal condicionamiento, regularización, enfoque bayesiano). Flechas muestran qué idea sostiene a cuál.</desc>
+<rect width="1000" height="600" fill="#f6f3ea"/>
+<defs><marker id="f" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#555"/></marker></defs>
+<text x="500" y="36" font-size="22" text-anchor="middle" font-weight="bold" fill="#2b2b2b">B35 · Tres familias de ideas y cómo se apoyan</text>
+<text x="170" y="80" font-size="15" text-anchor="middle" font-weight="bold" fill="#7a3b00">1. Medir la información</text>
+<text x="500" y="80" font-size="15" text-anchor="middle" font-weight="bold" fill="#0b4f6c">2. Transmitir y comprimir</text>
+<text x="830" y="80" font-size="15" text-anchor="middle" font-weight="bold" fill="#3c6e1f">3. Invertir con incertidumbre</text>
+<rect x="60" y="100" width="220" height="64" rx="10" fill="#ffe9c9" stroke="#c9730a" stroke-width="2"/>
+<text x="170" y="128" font-size="16" text-anchor="middle" font-weight="bold" fill="#222">Entropía H</text>
+<text x="170" y="148" font-size="12" text-anchor="middle" fill="#444">sorpresa media, en bits</text>
+<rect x="60" y="205" width="220" height="64" rx="10" fill="#ffe9c9" stroke="#c9730a" stroke-width="2"/>
+<text x="170" y="233" font-size="16" text-anchor="middle" font-weight="bold" fill="#222">Entropía cruzada</text>
+<text x="170" y="253" font-size="12" text-anchor="middle" fill="#444">coste de usar un modelo q</text>
+<rect x="60" y="310" width="220" height="64" rx="10" fill="#ffe9c9" stroke="#c9730a" stroke-width="2"/>
+<text x="170" y="338" font-size="16" text-anchor="middle" font-weight="bold" fill="#222">Divergencia KL</text>
+<text x="170" y="358" font-size="12" text-anchor="middle" fill="#444">coste extra por equivocarse</text>
+<rect x="60" y="415" width="220" height="64" rx="10" fill="#ffe9c9" stroke="#c9730a" stroke-width="2"/>
+<text x="170" y="443" font-size="16" text-anchor="middle" font-weight="bold" fill="#222">Información mutua</text>
+<text x="170" y="463" font-size="12" text-anchor="middle" fill="#444">lo que X revela de Y</text>
+<rect x="390" y="150" width="220" height="64" rx="10" fill="#d6ecf5" stroke="#2a7fa5" stroke-width="2"/>
+<text x="500" y="178" font-size="16" text-anchor="middle" font-weight="bold" fill="#222">Codificación y compresión</text>
+<text x="500" y="198" font-size="12" text-anchor="middle" fill="#444">longitud media ≥ H</text>
+<rect x="390" y="290" width="220" height="64" rx="10" fill="#d6ecf5" stroke="#2a7fa5" stroke-width="2"/>
+<text x="500" y="318" font-size="16" text-anchor="middle" font-weight="bold" fill="#222">Canal ruidoso</text>
+<text x="500" y="338" font-size="12" text-anchor="middle" fill="#444">la señal llega con errores</text>
+<rect x="390" y="430" width="220" height="64" rx="10" fill="#d6ecf5" stroke="#2a7fa5" stroke-width="2"/>
+<text x="500" y="458" font-size="16" text-anchor="middle" font-weight="bold" fill="#222">Capacidad de canal</text>
+<text x="500" y="478" font-size="12" text-anchor="middle" fill="#444">máximo de I(X;Y)</text>
+<rect x="720" y="100" width="220" height="64" rx="10" fill="#e1f0d3" stroke="#4c8a2b" stroke-width="2"/>
+<text x="830" y="128" font-size="16" text-anchor="middle" font-weight="bold" fill="#222">Identificabilidad</text>
+<text x="830" y="148" font-size="12" text-anchor="middle" fill="#444">¿hay un único parámetro?</text>
+<rect x="720" y="205" width="220" height="64" rx="10" fill="#e1f0d3" stroke="#4c8a2b" stroke-width="2"/>
+<text x="830" y="233" font-size="16" text-anchor="middle" font-weight="bold" fill="#222">Información de Fisher</text>
+<text x="830" y="253" font-size="12" text-anchor="middle" fill="#444">cuánto enseñan los datos</text>
+<rect x="720" y="310" width="220" height="64" rx="10" fill="#e1f0d3" stroke="#4c8a2b" stroke-width="2"/>
+<text x="830" y="338" font-size="16" text-anchor="middle" font-weight="bold" fill="#222">Mal condicionamiento</text>
+<text x="830" y="358" font-size="12" text-anchor="middle" fill="#444">el ruido se amplifica</text>
+<rect x="720" y="415" width="220" height="64" rx="10" fill="#e1f0d3" stroke="#4c8a2b" stroke-width="2"/>
+<text x="830" y="443" font-size="16" text-anchor="middle" font-weight="bold" fill="#222">Regularización y Bayes</text>
+<text x="830" y="463" font-size="12" text-anchor="middle" fill="#444">añadir conocimiento previo</text>
+<line x1="170" y1="164" x2="170" y2="203" stroke="#555" stroke-width="2" marker-end="url(#f)"/>
+<line x1="170" y1="269" x2="170" y2="308" stroke="#555" stroke-width="2" marker-end="url(#f)"/>
+<line x1="170" y1="374" x2="170" y2="413" stroke="#555" stroke-width="2" marker-end="url(#f)"/>
+<line x1="280" y1="132" x2="388" y2="175" stroke="#555" stroke-width="2" marker-end="url(#f)"/>
+<line x1="280" y1="447" x2="388" y2="462" stroke="#555" stroke-width="2" marker-end="url(#f)"/>
+<line x1="500" y1="214" x2="500" y2="288" stroke="#555" stroke-width="2" marker-end="url(#f)"/>
+<line x1="500" y1="354" x2="500" y2="428" stroke="#555" stroke-width="2" marker-end="url(#f)"/>
+<line x1="280" y1="342" x2="718" y2="237" stroke="#555" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#f)"/>
+<line x1="830" y1="164" x2="830" y2="203" stroke="#555" stroke-width="2" marker-end="url(#f)"/>
+<line x1="830" y1="269" x2="830" y2="308" stroke="#555" stroke-width="2" marker-end="url(#f)"/>
+<line x1="830" y1="374" x2="830" y2="413" stroke="#555" stroke-width="2" marker-end="url(#f)"/>
+<text x="500" y="540" font-size="14" text-anchor="middle" fill="#333">Línea continua: «sirve de base para». Línea discontinua: la KL mide la ganancia de información que Fisher mide en pequeño.</text>
+<text x="500" y="565" font-size="13" text-anchor="middle" fill="#666">Prerrequisitos: álgebra lineal (B04), variables aleatorias (B18), regresión y causalidad (B25).</text>
+</svg>

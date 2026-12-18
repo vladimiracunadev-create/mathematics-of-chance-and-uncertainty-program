@@ -9,11 +9,14 @@
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
+[📚 Los 108 bloques](../../README.md#-los-108-bloques) ·
 [📋 Currículo](../../curriculum/README.md) ·
 [🧭 Rutas](../../docs/RUTAS_DE_APRENDIZAJE.md) ·
 [📖 Documentación](../../docs/README.md) ·
 [📚 Fuentes](../../docs/FUENTES.md) ·
 [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
+
+**[← B04 Álgebra lineal](../B04/README.md) · [↩ Volver a la guía del bloque B05](README.md) · [📚 Todos los bloques](../../README.md#-los-108-bloques) · [🏠 README principal](../../README.md) · [B06 Conjuntos y relaciones →](../B06/README.md)**
 
 </div>
 
@@ -114,6 +117,8 @@ En una prueba por inducción se omitió el caso base, pero el paso inductivo es 
 ---
 
 <div align="center">
+
+**[← B04 Álgebra lineal](../B04/README.md) · [↩ Volver a la guía del bloque B05](README.md) · [📚 Todos los bloques](../../README.md#-los-108-bloques) · [🏠 README principal](../../README.md) · [B06 Conjuntos y relaciones →](../B06/README.md)**
 
 **Define · calcula · simula · verifica · interpreta · duda**
 
