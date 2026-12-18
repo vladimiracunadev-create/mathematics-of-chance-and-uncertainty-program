@@ -13,7 +13,7 @@ jobs:
     name: Escaneo de secretos (gitleaks)
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Instalar gitleaks
         env:
           GITLEAKS_VERSION: "8.18.4"
@@ -25,6 +25,6 @@ jobs:
     name: SVG seguros
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - run: |
           if grep -rIlE "<script|foreignObject|\son[a-z]+=" --include=*.svg assets; then echo "SVG inseguro"; exit 1; fi
