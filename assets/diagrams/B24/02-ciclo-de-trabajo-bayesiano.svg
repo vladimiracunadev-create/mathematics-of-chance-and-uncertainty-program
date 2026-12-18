@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 640" width="1000" height="640" font-family="sans-serif">
+<title>El ciclo de trabajo bayesiano</title>
+<desc>Esquema en seis pasos: plantear el modelo con su prior y su verosimilitud, comprobar la prior con simulaciones previas, calcular la posterior de forma exacta o con muestreo, diagnosticar el cálculo, criticar el modelo con chequeos posteriores y comparar o probar la sensibilidad, con una flecha que vuelve al inicio.</desc>
+<defs><marker id="fl" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#555"/></marker></defs>
+<rect width="1000" height="640" fill="#fbfaf5"/>
+<text x="500" y="38" font-size="22" text-anchor="middle" font-weight="bold" fill="#2b2b2b">Un análisis bayesiano es un ciclo, no una fórmula</text>
+<text x="500" y="64" font-size="15" text-anchor="middle" fill="#555">Cada caja corresponde a clases del bloque; la flecha de vuelta indica que se repite</text>
+<rect x="60" y="110" width="260" height="100" rx="14" fill="#fff3d6" stroke="#c98a00" stroke-width="3"/><text x="190.0" y="156.0" font-size="18" font-weight="bold" text-anchor="middle" fill="#222">1. Plantear</text><text x="190.0" y="180.0" font-size="14" text-anchor="middle" fill="#444">prior y verosimilitud</text>
+<rect x="370" y="110" width="260" height="100" rx="14" fill="#e3efff" stroke="#1f6feb" stroke-width="3"/><text x="500.0" y="156.0" font-size="18" font-weight="bold" text-anchor="middle" fill="#222">2. Chequeo previo</text><text x="500.0" y="180.0" font-size="14" text-anchor="middle" fill="#444">¿la prior produce datos creíbles?</text>
+<rect x="680" y="110" width="260" height="100" rx="14" fill="#e5f5ea" stroke="#1b6e3c" stroke-width="3"/><text x="810.0" y="156.0" font-size="18" font-weight="bold" text-anchor="middle" fill="#222">3. Calcular</text><text x="810.0" y="180.0" font-size="14" text-anchor="middle" fill="#444">exacto (conjugación) o MCMC</text>
+<rect x="680" y="350" width="260" height="100" rx="14" fill="#f3e8ff" stroke="#6a3fb5" stroke-width="3"/><text x="810.0" y="396.0" font-size="18" font-weight="bold" text-anchor="middle" fill="#222">4. Diagnosticar</text><text x="810.0" y="420.0" font-size="14" text-anchor="middle" fill="#444">R-hat, ESS, trazas</text>
+<rect x="370" y="350" width="260" height="100" rx="14" fill="#ffe6e3" stroke="#b3261e" stroke-width="3"/><text x="500.0" y="396.0" font-size="18" font-weight="bold" text-anchor="middle" fill="#222">5. Criticar</text><text x="500.0" y="420.0" font-size="14" text-anchor="middle" fill="#444">chequeo predictivo posterior</text>
+<rect x="60" y="350" width="260" height="100" rx="14" fill="#e3efff" stroke="#1f6feb" stroke-width="3"/><text x="190.0" y="396.0" font-size="18" font-weight="bold" text-anchor="middle" fill="#222">6. Comparar y probar</text><text x="190.0" y="420.0" font-size="14" text-anchor="middle" fill="#444">modelos, LOO, sensibilidad</text>
+<line x1="320" y1="160" x2="368" y2="160" stroke="#555" stroke-width="3" marker-end="url(#fl)"/>
+<line x1="630" y1="160" x2="678" y2="160" stroke="#555" stroke-width="3" marker-end="url(#fl)"/>
+<line x1="810" y1="212" x2="810" y2="348" stroke="#555" stroke-width="3" marker-end="url(#fl)"/>
+<line x1="678" y1="400" x2="632" y2="400" stroke="#555" stroke-width="3" marker-end="url(#fl)"/>
+<line x1="368" y1="400" x2="322" y2="400" stroke="#555" stroke-width="3" marker-end="url(#fl)"/>
+<path d="M 190 452 C 190 540, 60 540, 60 300 C 60 240, 80 215, 110 212" fill="none" stroke="#555" stroke-width="3" marker-end="url(#fl)"/>
+<text x="500" y="520" font-size="17" text-anchor="middle" fill="#222" font-weight="bold">Si el modelo no se parece a los datos, se vuelve al paso 1</text>
+<text x="500" y="548" font-size="15" text-anchor="middle" fill="#444">Un modelo nuevo no es un fracaso: es la manera normal de aprender de un modelo imperfecto.</text>
+<text x="500" y="590" font-size="14" text-anchor="middle" fill="#555">Esquema didáctico original; los pasos 2, 4 y 5 son los que más se omiten en la práctica.</text>
+</svg>

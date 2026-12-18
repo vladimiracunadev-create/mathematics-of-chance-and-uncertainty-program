@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Cotas de cola frente a la probabilidad exacta</title>
+<desc>Gráfico de barras para cien lanzamientos de moneda: la probabilidad de obtener sesenta o más caras en cien lanzamientos es 0,0284, mientras las cotas de Markov, Chebyshev, Hoeffding y Chernoff valen 0,833, 0,25, 0,135 y 0,1335.</desc>
+<rect width="1000" height="560" fill="#f6f3ea"/>
+<text x="500" y="36" font-size="21" text-anchor="middle" fill="#2b2b2b" font-weight="bold">¿Cuánto se pasan las cotas? P(60 o más caras en 100 lanzamientos)</text>
+<text x="500" y="60" font-size="13" text-anchor="middle" fill="#555">Moneda justa. Cuanto más abajo la barra, más ajustada la cota. La barra negra es el valor exacto.</text>
+<line x1="150" y1="90" x2="150" y2="470" stroke="#333" stroke-width="2"/>
+<line x1="150" y1="470" x2="940" y2="470" stroke="#333" stroke-width="2"/>
+<line x1="146" y1="470" x2="940" y2="470" stroke="#ccc" stroke-dasharray="4 4"/><text x="138" y="474" font-size="12" text-anchor="end" fill="#333">0</text>
+<line x1="146" y1="386" x2="940" y2="386" stroke="#ccc" stroke-dasharray="4 4"/><text x="138" y="390" font-size="12" text-anchor="end" fill="#333">0,2</text>
+<line x1="146" y1="301" x2="940" y2="301" stroke="#ccc" stroke-dasharray="4 4"/><text x="138" y="305" font-size="12" text-anchor="end" fill="#333">0,4</text>
+<line x1="146" y1="217" x2="940" y2="217" stroke="#ccc" stroke-dasharray="4 4"/><text x="138" y="221" font-size="12" text-anchor="end" fill="#333">0,6</text>
+<line x1="146" y1="132" x2="940" y2="132" stroke="#ccc" stroke-dasharray="4 4"/><text x="138" y="136" font-size="12" text-anchor="end" fill="#333">0,8</text>
+<rect x="190" y="118" width="115" height="352" fill="#c2410c"/>
+<text x="247" y="110" font-size="14" text-anchor="middle" fill="#222" font-weight="bold">0,8333</text>
+<text x="247" y="495" font-size="14" text-anchor="middle" fill="#222">Markov</text>
+<rect x="340" y="364" width="115" height="106" fill="#b45309"/>
+<text x="397" y="356" font-size="14" text-anchor="middle" fill="#222" font-weight="bold">0,25</text>
+<text x="397" y="495" font-size="14" text-anchor="middle" fill="#222">Chebyshev</text>
+<rect x="490" y="413" width="115" height="57" fill="#1d4ed8"/>
+<text x="547" y="405" font-size="14" text-anchor="middle" fill="#222" font-weight="bold">0,1353</text>
+<text x="547" y="495" font-size="14" text-anchor="middle" fill="#222">Hoeffding</text>
+<rect x="640" y="414" width="115" height="56" fill="#0f766e"/>
+<text x="697" y="406" font-size="14" text-anchor="middle" fill="#222" font-weight="bold">0,1335</text>
+<text x="697" y="495" font-size="14" text-anchor="middle" fill="#222">Chernoff</text>
+<rect x="790" y="458" width="115" height="12" fill="#111827"/>
+<text x="847" y="450" font-size="14" text-anchor="middle" fill="#222" font-weight="bold">0,0284</text>
+<text x="847" y="495" font-size="14" text-anchor="middle" fill="#222">Exacto</text>
+<text x="500" y="535" font-size="13" text-anchor="middle" fill="#444">Markov solo usa la media; Chebyshev añade la varianza; Hoeffding y Chernoff usan que cada lanzamiento está acotado.</text>
+</svg>

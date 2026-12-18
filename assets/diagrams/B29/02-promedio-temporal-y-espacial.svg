@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 520" width="1000" height="520" font-family="sans-serif">
+<title>Promedio temporal frente a promedio espacial en una rotación del círculo</title>
+<desc>Dos paneles. A la izquierda, una rotación irracional del círculo cuya órbita llena el círculo y cuyo promedio temporal coincide con el espacial, 0,25. A la derecha, una rotación de media vuelta cuya órbita visita solo dos puntos y cuyo promedio temporal depende del punto de partida.</desc>
+<rect width="1000" height="520" fill="#f6f3ee"/>
+<text x="500" y="34" font-size="21" text-anchor="middle" fill="#2b2b2b" font-weight="bold">Ergodicidad: ¿el promedio en el tiempo iguala al promedio en el espacio?</text>
+<rect x="30" y="55" width="450" height="400" rx="12" fill="#ffffff" stroke="#2a7fa5" stroke-width="2"/>
+<rect x="520" y="55" width="450" height="400" rx="12" fill="#ffffff" stroke="#c9730a" stroke-width="2"/>
+<text x="255" y="85" font-size="16" text-anchor="middle" fill="#0b4f6c" font-weight="bold">Giro irracional (ángulo √2 − 1)</text>
+<text x="745" y="85" font-size="16" text-anchor="middle" fill="#7a3b00" font-weight="bold">Giro de media vuelta (ángulo 1/2)</text>
+<circle cx="255" cy="235" r="105" fill="none" stroke="#999" stroke-width="2"/>
+<path d="M255 130 A105 105 0 0 1 360 235" fill="none" stroke="#d9534f" stroke-width="8"/>
+<circle cx="745" cy="235" r="105" fill="none" stroke="#999" stroke-width="2"/>
+<path d="M745 130 A105 105 0 0 1 850 235" fill="none" stroke="#d9534f" stroke-width="8"/>
+<g fill="#2a7fa5">
+<circle cx="276" cy="135" r="4"/><circle cx="350" cy="205" r="4"/><circle cx="326" cy="302" r="4"/><circle cx="223" cy="336" r="4"/><circle cx="153" cy="262" r="4"/><circle cx="168" cy="164" r="4"/><circle cx="243" cy="130" r="4"/><circle cx="337" cy="170" r="4"/><circle cx="356" cy="262" r="4"/><circle cx="287" cy="333" r="4"/><circle cx="189" cy="320" r="4"/><circle cx="152" cy="222" r="4"/><circle cx="204" cy="145" r="4"/><circle cx="304" cy="144" r="4"/><circle cx="357" cy="238" r="4"/>
+</g>
+<g fill="#c9730a">
+<circle cx="800" cy="145" r="7"/><circle cx="690" cy="325" r="7"/>
+</g>
+<text x="255" y="250" font-size="14" text-anchor="middle" fill="#222">Los puntos de la órbita</text>
+<text x="255" y="268" font-size="14" text-anchor="middle" fill="#222">acaban por llenar el círculo.</text>
+<text x="745" y="250" font-size="14" text-anchor="middle" fill="#222">La órbita salta entre</text>
+<text x="745" y="268" font-size="14" text-anchor="middle" fill="#222">solo dos puntos opuestos.</text>
+<text x="255" y="378" font-size="14" text-anchor="middle" fill="#222">Arco rojo = evento A = [0; 0,25), medida 0,25.</text>
+<text x="255" y="402" font-size="14" text-anchor="middle" fill="#0b4f6c" font-weight="bold">Promedio temporal = 0,25 desde casi cualquier salida.</text>
+<text x="255" y="424" font-size="14" text-anchor="middle" fill="#0b4f6c" font-weight="bold">Es ergódico.</text>
+<text x="745" y="378" font-size="14" text-anchor="middle" fill="#222">Salida 0,1: pasa por 0,1 y 0,6, promedio 0,5.</text>
+<text x="745" y="402" font-size="14" text-anchor="middle" fill="#222">Salida 0,3: pasa por 0,3 y 0,8, promedio 0.</text>
+<text x="745" y="424" font-size="14" text-anchor="middle" fill="#7a3b00" font-weight="bold">El promedio depende de la salida: no es ergódico.</text>
+<text x="500" y="490" font-size="14" text-anchor="middle" fill="#555">En ambos casos la medida uniforme es invariante; solo en el de la izquierda no hay conjuntos invariantes intermedios.</text>
+</svg>

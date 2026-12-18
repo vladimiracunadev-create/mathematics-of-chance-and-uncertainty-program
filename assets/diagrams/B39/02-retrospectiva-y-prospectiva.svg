@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 520" width="1000" height="520" font-family="sans-serif">
+<title>Validación retrospectiva y prospectiva en una línea de tiempo</title>
+<desc>Línea de tiempo con tres tramos: datos de ajuste, datos reservados y futuro todavía no ocurrido. Muestra que probar un modelo sobre el pasado ya visto es menos exigente que anotar la predicción antes de que ocurra el resultado.</desc>
+<rect width="1000" height="520" fill="#f6f3ea"/>
+<defs><marker id="g" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#333"/></marker></defs>
+<text x="500" y="36" font-size="22" text-anchor="middle" font-weight="bold" fill="#2b2b2b">Tres maneras de mirar el tiempo al evaluar un modelo</text>
+<line x1="40" y1="110" x2="960" y2="110" stroke="#333" stroke-width="3" marker-end="url(#g)"/>
+<text x="965" y="100" font-size="12" text-anchor="end" fill="#333">tiempo</text>
+<rect x="40" y="125" width="420" height="50" rx="8" fill="#ffe9c9" stroke="#c9730a" stroke-width="2"/>
+<text x="250" y="156" font-size="15" text-anchor="middle" fill="#222">Pasado conocido: datos de ajuste</text>
+<rect x="470" y="125" width="220" height="50" rx="8" fill="#d6ecf5" stroke="#2a7fa5" stroke-width="2"/>
+<text x="580" y="156" font-size="15" text-anchor="middle" fill="#222">Datos reservados</text>
+<rect x="700" y="125" width="260" height="50" rx="8" fill="#fff" stroke="#555" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="830" y="156" font-size="15" text-anchor="middle" fill="#222">Futuro: aún no ocurrió</text>
+<text x="40" y="225" font-size="16" font-weight="bold" fill="#7a3b00">A. Ajustar y medir sobre lo mismo</text>
+<rect x="40" y="235" width="420" height="22" fill="#c9730a" opacity="0.55"/>
+<text x="480" y="252" font-size="13" fill="#333">Riesgo máximo de autoengaño: el modelo ya vio las respuestas.</text>
+<text x="40" y="305" font-size="16" font-weight="bold" fill="#0b4f6c">B. Retrospectiva honesta: ajustar antes, medir en lo reservado</text>
+<rect x="40" y="315" width="420" height="22" fill="#c9730a" opacity="0.55"/>
+<rect x="470" y="315" width="220" height="22" fill="#2a7fa5" opacity="0.65"/>
+<text x="700" y="332" font-size="13" fill="#333">Mejor, pero la elección de modelo puede filtrarse.</text>
+<text x="40" y="385" font-size="16" font-weight="bold" fill="#2d5a14">C. Prospectiva: registrar la predicción y esperar</text>
+<rect x="40" y="395" width="650" height="22" fill="#9bbf86" opacity="0.7"/>
+<rect x="700" y="395" width="260" height="22" fill="#4e8a2e" opacity="0.8"/>
+<text x="40" y="440" font-size="13" fill="#333">Se fija el método, se anota la predicción con fecha y solo después se conoce el resultado.</text>
+<text x="40" y="462" font-size="13" fill="#333">Es la prueba más exigente, y la que más pesa para creer una afirmación.</text>
+<text x="500" y="500" font-size="12" text-anchor="middle" fill="#555">Esquema conceptual: no representa datos reales.</text>
+</svg>

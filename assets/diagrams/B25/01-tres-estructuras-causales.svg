@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 520" width="1000" height="520" font-family="sans-serif">
+<title>Tres estructuras causales básicas: confusor, mediador y colisionador</title>
+<desc>Tres diagramas de flechas. En el confusor, una causa común Z influye en X y en Y, y conviene ajustar por Z. En el mediador, X influye en M y M en Y, y ajustar por M tapa parte del efecto. En el colisionador, X e Y influyen en C, y condicionar por C crea una asociación falsa entre X e Y.</desc>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#333"/></marker></defs>
+<rect width="1000" height="520" fill="#f7f9fc"/>
+<text x="500" y="36" font-size="22" text-anchor="middle" font-weight="bold" fill="#2b2b2b">Tres formas básicas de conectar causas: qué ajustar y qué no</text>
+<rect x="20" y="60" width="310" height="440" rx="14" fill="#ffffff" stroke="#c9730a" stroke-width="2"/>
+<text x="175" y="92" font-size="19" text-anchor="middle" font-weight="bold" fill="#c9730a">1 · Confusor</text>
+<text x="175" y="114" font-size="14" text-anchor="middle" fill="#555">Z = causa común</text>
+<rect x="345" y="60" width="310" height="440" rx="14" fill="#ffffff" stroke="#1d4f91" stroke-width="2"/>
+<text x="500" y="92" font-size="19" text-anchor="middle" font-weight="bold" fill="#1d4f91">2 · Mediador</text>
+<text x="500" y="114" font-size="14" text-anchor="middle" fill="#555">M = paso intermedio</text>
+<rect x="670" y="60" width="310" height="440" rx="14" fill="#ffffff" stroke="#a12b2b" stroke-width="2"/>
+<text x="825" y="92" font-size="19" text-anchor="middle" font-weight="bold" fill="#a12b2b">3 · Colisionador</text>
+<text x="825" y="114" font-size="14" text-anchor="middle" fill="#555">C = efecto común</text>
+<circle cx="175" cy="170" r="34" fill="#fff3dc" stroke="#c9730a" stroke-width="2.5"/><text x="175" y="175" font-size="15" text-anchor="middle" font-weight="bold" fill="#2b2b2b">Z</text>
+<circle cx="90" cy="300" r="34" fill="#fff3dc" stroke="#c9730a" stroke-width="2.5"/><text x="90" y="305" font-size="15" text-anchor="middle" font-weight="bold" fill="#2b2b2b">X</text>
+<circle cx="260" cy="300" r="34" fill="#fff3dc" stroke="#c9730a" stroke-width="2.5"/><text x="260" y="305" font-size="15" text-anchor="middle" font-weight="bold" fill="#2b2b2b">Y</text>
+<line x1="160" y1="201" x2="105" y2="269" stroke="#333" stroke-width="2.5" marker-end="url(#f)"/>
+<line x1="190" y1="201" x2="245" y2="269" stroke="#333" stroke-width="2.5" marker-end="url(#f)"/>
+<line x1="124" y1="300" x2="224" y2="300" stroke="#1d4f91" stroke-width="2.5" marker-end="url(#f)" stroke-dasharray="7 5"/>
+<text x="175" y="335" font-size="13" text-anchor="middle" fill="#1d4f91">efecto de X sobre Y (el que se busca)</text>
+<text x="175" y="385" font-size="14" text-anchor="middle" fill="#2b2b2b">Z abre un camino falso entre X e Y.</text>
+<text x="175" y="409" font-size="14" text-anchor="middle" fill="#2b2b2b">Regla: ajustar por Z cierra ese camino.</text>
+<text x="175" y="433" font-size="14" text-anchor="middle" fill="#2b2b2b">Ejemplo: gravedad (Z) → tratamiento (X)</text>
+<text x="175" y="457" font-size="14" text-anchor="middle" fill="#2b2b2b">y gravedad → desenlace (Y).</text>
+<circle cx="405" cy="230" r="34" fill="#fff3dc" stroke="#c9730a" stroke-width="2.5"/><text x="405" y="235" font-size="15" text-anchor="middle" font-weight="bold" fill="#2b2b2b">X</text>
+<circle cx="500" cy="330" r="34" fill="#e8f1fb" stroke="#1d4f91" stroke-width="2.5"/><text x="500" y="335" font-size="15" text-anchor="middle" font-weight="bold" fill="#2b2b2b">M</text>
+<circle cx="595" cy="230" r="34" fill="#fff3dc" stroke="#c9730a" stroke-width="2.5"/><text x="595" y="235" font-size="15" text-anchor="middle" font-weight="bold" fill="#2b2b2b">Y</text>
+<line x1="430" y1="254" x2="475" y2="306" stroke="#333" stroke-width="2.5" marker-end="url(#f)"/>
+<line x1="525" y1="306" x2="570" y2="254" stroke="#333" stroke-width="2.5" marker-end="url(#f)"/>
+<line x1="440" y1="230" x2="560" y2="230" stroke="#1d4f91" stroke-width="2.5" marker-end="url(#f)" stroke-dasharray="7 5"/>
+<text x="500" y="200" font-size="13" text-anchor="middle" fill="#1d4f91">efecto directo (si lo hay)</text>
+<text x="500" y="400" font-size="14" text-anchor="middle" fill="#2b2b2b">M transmite parte del efecto de X.</text>
+<text x="500" y="424" font-size="14" text-anchor="middle" fill="#2b2b2b">Regla: no ajustar por M si buscas</text>
+<text x="500" y="448" font-size="14" text-anchor="middle" fill="#2b2b2b">el efecto total de X sobre Y.</text>
+<text x="500" y="472" font-size="14" text-anchor="middle" fill="#2b2b2b">Ajustar por M mide solo el directo.</text>
+<circle cx="740" cy="170" r="34" fill="#fff3dc" stroke="#c9730a" stroke-width="2.5"/><text x="740" y="175" font-size="15" text-anchor="middle" font-weight="bold" fill="#2b2b2b">X</text>
+<circle cx="910" cy="170" r="34" fill="#fff3dc" stroke="#c9730a" stroke-width="2.5"/><text x="910" y="175" font-size="15" text-anchor="middle" font-weight="bold" fill="#2b2b2b">Y</text>
+<circle cx="825" cy="300" r="34" fill="#fde8e8" stroke="#a12b2b" stroke-width="2.5"/><text x="825" y="305" font-size="15" text-anchor="middle" font-weight="bold" fill="#2b2b2b">C</text>
+<line x1="758" y1="199" x2="805" y2="270" stroke="#333" stroke-width="2.5" marker-end="url(#f)"/>
+<line x1="892" y1="199" x2="845" y2="270" stroke="#333" stroke-width="2.5" marker-end="url(#f)"/>
+<text x="825" y="160" font-size="22" text-anchor="middle" fill="#a12b2b">?</text>
+<text x="825" y="205" font-size="13" text-anchor="middle" fill="#555">sin relación causal entre X e Y</text>
+<text x="825" y="385" font-size="14" text-anchor="middle" fill="#2b2b2b">C recibe flechas de X e Y.</text>
+<text x="825" y="409" font-size="14" text-anchor="middle" fill="#2b2b2b">Regla: NO condicionar por C.</text>
+<text x="825" y="433" font-size="14" text-anchor="middle" fill="#2b2b2b">Hacerlo (o seleccionar por C) crea</text>
+<text x="825" y="457" font-size="14" text-anchor="middle" fill="#2b2b2b">una asociación falsa entre X e Y.</text>
+</svg>
