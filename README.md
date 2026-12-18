@@ -34,6 +34,8 @@ Combinatoria, probabilidad, estadística, simulación, optimización, historia, 
 [🎓 Guía del estudiante](docs/GUIA_DEL_ESTUDIANTE.md) ·
 [🧑‍🏫 Guía del formador](docs/GUIA_DEL_FORMADOR.md) ·
 [📖 Glosario](docs/GLOSARIO.md) ·
+[📐 Clases por bloque](docs/CLASES-POR-BLOQUE.md) ·
+[🧮 Calidad](docs/MATRIZ_DE_CALIDAD.md) ·
 [🧪 Laboratorios](laboratories/README.md) ·
 [📚 Fuentes](docs/FUENTES.md) ·
 [📊 Estado](docs/status.md) ·
@@ -67,6 +69,10 @@ Un currículo **secuencial y orgánico** que parte de los enteros y llega a la i
 - ✍️ **Al menos 5 ejercicios resueltos** con verificación e interpretación.
 - ⚠️ **Errores frecuentes** y **contraejemplos**; **glosario bilingüe**; **autoevaluación**.
 - 📚 **Referencias** trazables, con lo no consultado rotulado como tal.
+
+## 📐 ¿Cuántas clases tiene cada bloque?
+
+**Depende del tema, no de una cuota.** Los 108 bloques van de **14** (B100 Proyecto integrador) a **43** unidades (B104 Inversiones y preservación patrimonial), con 23 tamaños distintos y un promedio de 25,4. La tabla completa, con la justificación de cada bloque, está en [Clases por bloque](docs/CLASES-POR-BLOQUE.md).
 
 ## 🧭 Mapa del programa
 

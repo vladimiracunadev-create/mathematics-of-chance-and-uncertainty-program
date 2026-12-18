@@ -8,7 +8,9 @@ REQUIRED = ['README.md', 'LICENSE', 'LICENSE-CONTENT.md', 'DATA_LICENSES.md', 'A
             'INSTALL.md', 'DISCLAIMER.md', 'GOVERNANCE.md', 'LICENSING_AUDIT.md', 'AGENTS.md', 'CITATION.cff', 'VERSION',
             'docs/README.md', 'docs/EMPIEZA-AQUI.md', 'docs/GUIA_DEL_ESTUDIANTE.md', 'docs/GUIA_DEL_FORMADOR.md', 'docs/GLOSARIO.md',
             'docs/PREGUNTAS_FRECUENTES.md', 'docs/RUTAS_DE_APRENDIZAJE.md', 'docs/METODOLOGIA.md', 'docs/ETICA.md', 'docs/FUENTES.md',
-            'docs/VALIDACION.md', 'docs/PRUEBAS.md', 'docs/ALCANCE.md', 'docs/COMPETENCIAS.md', 'docs/PROGRAMA.md',
+            'docs/VALIDACION.md', 'docs/CLASES-POR-BLOQUE.md', 'docs/MANUAL_DEL_INVESTIGADOR.md', 'docs/GUIA_DE_DESARROLLO.md', 'docs/DOCUMENTACION_DE_AGENTES.md',
+            'docs/MODELO_DE_AMENAZAS.md', 'docs/ACCESIBILIDAD.md', 'docs/RESULTADOS_CIENTIFICOS.md', 'docs/CITACION.md', 'docs/MATRIZ_DE_CALIDAD.md', 'docs/INFORME-0.1.0.md',
+            'references/references.bib', 'references/references.csl.json', 'datasets/catalog.json', 'docs/PRUEBAS.md', 'docs/ALCANCE.md', 'docs/COMPETENCIAS.md', 'docs/PROGRAMA.md',
             '.github/PULL_REQUEST_TEMPLATE.md', '.github/CODEOWNERS', '.github/dependabot.yml',
             '.github/ISSUE_TEMPLATE/config.yml', '.github/ISSUE_TEMPLATE/error-de-contenido.yml',
             '.github/ISSUE_TEMPLATE/fuente.yml', '.github/ISSUE_TEMPLATE/clase.yml',
@@ -28,6 +30,22 @@ class Docs(unittest.TestCase):
         for p in build_chrome.PAGES:
             self.assertEqual(build_chrome.build(p, st, write=False), (ROOT / p).read_text(encoding='utf-8'), p)
         self.assertEqual(build_chrome.build_readme(st, write=False), (ROOT / 'README.md').read_text(encoding='utf-8'))
+
+    def test_catalogs_up_to_date(self):
+        from scripts import build_catalogs
+        for p, fn in build_catalogs.TARGETS.items():
+            self.assertEqual((ROOT / p).read_text(encoding='utf-8'), fn(), p)
+
+    def test_class_sizes_page_covers_every_block(self):
+        import json
+        page = (ROOT / 'docs/CLASES-POR-BLOQUE.md').read_text(encoding='utf-8')
+        for b in json.loads((ROOT / 'curriculum/blocks.json').read_text(encoding='utf-8')):
+            self.assertIn(f"| [B{b['id']}](", page)
+
+    def test_dataset_hash(self):
+        import hashlib, json
+        for d in json.loads((ROOT / 'datasets/catalog.json').read_text(encoding='utf-8')):
+            self.assertEqual(hashlib.sha256((ROOT / d['path']).read_bytes()).hexdigest(), d['sha256'])
 
     def test_version_consistent(self):
         v = (ROOT / 'VERSION').read_text().strip()

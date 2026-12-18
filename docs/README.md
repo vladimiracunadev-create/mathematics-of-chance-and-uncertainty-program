@@ -38,12 +38,16 @@
 - [Estándar pedagógico](pedagogy.md)
 - [Competencias](COMPETENCIAS.md)
 - [Guía de redacción de una clase](guia-redaccion-clase.md)
+- [Clases por bloque](CLASES-POR-BLOQUE.md)
 
 ## 🔬 Para investigar
 - [Fuentes y evidencia](FUENTES.md)
 - [Revisión curricular](revision-curricular.md)
 - [Patrimonio sobrevenido](patrimonio-sobrevenido.md)
 - [Ética, seguridad y gobernanza](ETICA.md)
+- [Manual del investigador](MANUAL_DEL_INVESTIGADOR.md)
+- [Resultados científicos](RESULTADOS_CIENTIFICOS.md)
+- [Cómo citar](CITACION.md)
 
 ## 🏗️ Sobre el proyecto
 - [Programa académico](PROGRAMA.md)
@@ -51,6 +55,12 @@
 - [Arquitectura](architecture.md)
 - [Validación](VALIDACION.md)
 - [Pruebas](PRUEBAS.md)
+- [Matriz de calidad](MATRIZ_DE_CALIDAD.md)
+- [Guía de desarrollo](GUIA_DE_DESARROLLO.md)
+- [Documentación de agentes](DOCUMENTACION_DE_AGENTES.md)
+- [Modelo de amenazas](MODELO_DE_AMENAZAS.md)
+- [Accesibilidad](ACCESIBILIDAD.md)
+- [Informe de la iteración 0.1.0](INFORME-0.1.0.md)
 - [Estado del programa](status.md)
 - [Identidad del programa](IDENTIDAD-DEL-PROGRAMA.md)
 - [Hoja de ruta](../ROADMAP.md) · [Cambios](../CHANGELOG.md)

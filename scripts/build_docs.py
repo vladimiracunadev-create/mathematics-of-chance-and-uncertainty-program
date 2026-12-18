@@ -77,7 +77,49 @@ def sources():
     (ROOT / 'docs/FUENTES.md').write_text('\n'.join(out), encoding='utf-8')
 
 
+def sizes():
+    blocks = J('curriculum/blocks.json')
+    review = {r['id']: r for r in J('curriculum/review.json')}
+    n = [b['lesson_count'] for b in blocks]
+    total = sum(n)
+    dist = {}
+    for b in blocks:
+        dist.setdefault(b['lesson_count'], []).append(b['id'])
+    out = ['# Clases por bloque', '',
+           'El número de clases de cada bloque **no es una cuota**: lo fija el alcance, la profundidad, las dependencias y la carga cognitiva de su tema. '
+           'Esta página se genera con `python3 scripts/build_docs.py` desde [`blocks.json`](../curriculum/blocks.json) y [`review.json`](../curriculum/review.json).', '',
+           '## 📏 En resumen', '', '| Dato | Valor |', '|---|---:|',
+           f'| Bloques | {len(blocks)} |', f'| Unidades activas de temario | {total:,} |'.replace(',', '.'),
+           f'| Mínimo por bloque | {min(n)} |', f'| Máximo por bloque | {max(n)} |', f'| Promedio | {total/len(blocks):.1f} |'.replace('.', ','),
+           f'| Tamaños distintos | {len(dist)} |', '',
+           '> Son unidades de **temario**, no clases escritas. Hoy solo algunas están desarrolladas: véase el [estado](status.md).', '',
+           '## 📊 Cuántos bloques tienen cada tamaño', '', '| Clases por bloque | Bloques | Cuáles |', '|---:|---:|---|']
+    for k in sorted(dist):
+        out.append(f'| {k} | {len(dist[k])} | {", ".join("B" + i for i in dist[k])} |')
+    mid = sum(1 for x in n if 22 <= x <= 27)
+    big = sorted(blocks, key=lambda b: -b['lesson_count'])[:5]
+    small = sorted(blocks, key=lambda b: b['lesson_count'])[:5]
+    out += ['', '## 🔎 Lectura honesta de la distribución', '',
+            f'Hay {len(dist)} tamaños distintos, pero la mayoría se concentra: {mid} de {len(blocks)} bloques ({100*mid/len(blocks):.0f} %) tienen entre 22 y 27 unidades. '
+            'Los extremos sí responden al tema: ' + ', '.join(f'B{b["id"]} {b["title"]} ({b["lesson_count"]})' for b in big) + ' son los más extensos; '
+            + ', '.join(f'B{b["id"]} {b["title"]} ({b["lesson_count"]})' for b in small) + ' los más acotados. '
+            'La concentración central refleja que gran parte del temario tiene un alcance comparable; **no se ha verificado** con revisión experta que cada tamaño sea el óptimo. '
+            'Si un bloque debería ser más grande o más pequeño, [propónlo](https://github.com/vladimiracunadev-create/mathematics-of-chance-and-uncertainty-program/issues/new?template=clase.yml).', '',
+            '## 🗂️ Los 108 bloques', '',
+            '«Antes» es el número de fichas de la malla previa; «ahora», las unidades activas tras la revisión orgánica; «nuevas», las incorporadas con justificación.', '',
+            '| Bloque | Tema | Antes | Ahora | Nuevas | Por qué este tamaño |', '|---|---|---:|---:|---:|---|']
+    for b in blocks:
+        r = review.get(b['id'], {})
+        out.append(f'| [B{b["id"]}](../curriculum/B{b["id"]}/README.md) | {b["title"]} | {r.get("previous", "—")} | **{b["lesson_count"]}** | {r.get("added", "—")} | {b["review_rationale"]} |')
+    out += ['', '## 🧭 Cómo se decide el tamaño', '',
+            'Un tema que no justifica 5.000 palabras sustantivas se integra en otra clase compatible; uno que exige más profundidad se divide en unidades con objetivos realmente distintos. '
+            'Se preservan los 2.120 identificadores históricos y las 1.056 redirecciones ([aliases](../curriculum/aliases.json)). Si la investigación aconseja ampliar, fusionar o mover unidades, '
+            'se hace con migración documentada y se regenera esta página. Véanse la [revisión curricular](revision-curricular.md) y las [rutas](RUTAS_DE_APRENDIZAJE.md).', '']
+    (ROOT / 'docs/CLASES-POR-BLOQUE.md').write_text('\n'.join(out), encoding='utf-8')
+
+
 if __name__ == '__main__':
+    sizes()
     routes()
     sources()
     print('ok')
