@@ -147,18 +147,18 @@ Entra a cualquier bloque con un clic. Dentro de cada uno encontrarás las barras
 | [B41](curriculum/B41/README.md) | [Loterías: diseño](curriculum/B41/README.md) | 26 | 📘 guía de estudio + [autoevaluación](curriculum/B41/AUTOEVALUACION.md) |
 | [B42](curriculum/B42/README.md) | [Loterías de Chile](curriculum/B42/README.md) | 27 | 📘 guía de estudio + [autoevaluación](curriculum/B42/AUTOEVALUACION.md) |
 | [B43](curriculum/B43/README.md) | [Loterías de América](curriculum/B43/README.md) | 17 | 📘 guía de estudio + [autoevaluación](curriculum/B43/AUTOEVALUACION.md) |
-| [B44](curriculum/B44/README.md) | [Loterías de Europa](curriculum/B44/README.md) | 18 | 📝 ficha del bloque (guía pendiente) |
-| [B45](curriculum/B45/README.md) | [Loterías de Asia y Oceanía](curriculum/B45/README.md) | 16 | 📝 ficha del bloque (guía pendiente) |
-| [B46](curriculum/B46/README.md) | [Casinos y ruleta](curriculum/B46/README.md) | 23 | 📝 ficha del bloque (guía pendiente) |
-| [B47](curriculum/B47/README.md) | [Juegos de cartas](curriculum/B47/README.md) | 25 | 📝 ficha del bloque (guía pendiente) |
-| [B48](curriculum/B48/README.md) | [Máquinas y juegos electrónicos](curriculum/B48/README.md) | 26 | 📝 ficha del bloque (guía pendiente) |
-| [B49](curriculum/B49/README.md) | [Casinos digitales](curriculum/B49/README.md) | 26 | 📝 ficha del bloque (guía pendiente) |
-| [B50](curriculum/B50/README.md) | [Economía de casinos](curriculum/B50/README.md) | 22 | 📝 ficha del bloque (guía pendiente) |
-| [B51](curriculum/B51/README.md) | [Hípica: estructura](curriculum/B51/README.md) | 22 | 📝 ficha del bloque (guía pendiente) |
-| [B52](curriculum/B52/README.md) | [Datos hípicos](curriculum/B52/README.md) | 24 | 📝 ficha del bloque (guía pendiente) |
-| [B53](curriculum/B53/README.md) | [Modelos hípicos](curriculum/B53/README.md) | 26 | 📝 ficha del bloque (guía pendiente) |
-| [B54](curriculum/B54/README.md) | [Mercados hípicos](curriculum/B54/README.md) | 22 | 📝 ficha del bloque (guía pendiente) |
-| [B55](curriculum/B55/README.md) | [Auditoría hípica](curriculum/B55/README.md) | 22 | 📝 ficha del bloque (guía pendiente) |
+| [B44](curriculum/B44/README.md) | [Loterías de Europa](curriculum/B44/README.md) | 18 | 📘 guía de estudio + [autoevaluación](curriculum/B44/AUTOEVALUACION.md) |
+| [B45](curriculum/B45/README.md) | [Loterías de Asia y Oceanía](curriculum/B45/README.md) | 16 | 📘 guía de estudio + [autoevaluación](curriculum/B45/AUTOEVALUACION.md) |
+| [B46](curriculum/B46/README.md) | [Casinos y ruleta](curriculum/B46/README.md) | 23 | 📘 guía de estudio + [autoevaluación](curriculum/B46/AUTOEVALUACION.md) |
+| [B47](curriculum/B47/README.md) | [Juegos de cartas](curriculum/B47/README.md) | 25 | 📘 guía de estudio + [autoevaluación](curriculum/B47/AUTOEVALUACION.md) |
+| [B48](curriculum/B48/README.md) | [Máquinas y juegos electrónicos](curriculum/B48/README.md) | 26 | 📘 guía de estudio + [autoevaluación](curriculum/B48/AUTOEVALUACION.md) |
+| [B49](curriculum/B49/README.md) | [Casinos digitales](curriculum/B49/README.md) | 26 | 📘 guía de estudio + [autoevaluación](curriculum/B49/AUTOEVALUACION.md) |
+| [B50](curriculum/B50/README.md) | [Economía de casinos](curriculum/B50/README.md) | 22 | 📘 guía de estudio + [autoevaluación](curriculum/B50/AUTOEVALUACION.md) |
+| [B51](curriculum/B51/README.md) | [Hípica: estructura](curriculum/B51/README.md) | 22 | 📘 guía de estudio + [autoevaluación](curriculum/B51/AUTOEVALUACION.md) |
+| [B52](curriculum/B52/README.md) | [Datos hípicos](curriculum/B52/README.md) | 24 | 📘 guía de estudio + [autoevaluación](curriculum/B52/AUTOEVALUACION.md) |
+| [B53](curriculum/B53/README.md) | [Modelos hípicos](curriculum/B53/README.md) | 26 | 📘 guía de estudio + [autoevaluación](curriculum/B53/AUTOEVALUACION.md) |
+| [B54](curriculum/B54/README.md) | [Mercados hípicos](curriculum/B54/README.md) | 22 | 📘 guía de estudio + [autoevaluación](curriculum/B54/AUTOEVALUACION.md) |
+| [B55](curriculum/B55/README.md) | [Auditoría hípica](curriculum/B55/README.md) | 22 | 📘 guía de estudio + [autoevaluación](curriculum/B55/AUTOEVALUACION.md) |
 | [B56](curriculum/B56/README.md) | [Deportes: datos](curriculum/B56/README.md) | 19 | 📝 ficha del bloque (guía pendiente) |
 | [B57](curriculum/B57/README.md) | [Modelos deportivos](curriculum/B57/README.md) | 27 | 📝 ficha del bloque (guía pendiente) |
 | [B58](curriculum/B58/README.md) | [Eventos en vivo](curriculum/B58/README.md) | 24 | 📝 ficha del bloque (guía pendiente) |

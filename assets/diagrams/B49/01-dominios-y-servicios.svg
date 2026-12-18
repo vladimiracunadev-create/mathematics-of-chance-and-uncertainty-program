@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 620" width="1000" height="620" font-family="sans-serif">
+<title>Dominios y servicios de una plataforma de juego digital de laboratorio</title>
+<desc>Esquema en capas: el cliente habla con una puerta de entrada que aplica controles de acceso y jurisdicción; detrás hay servicios separados de identidad, sesiones, billetera con libro mayor, motor de juego con versiones y registro de eventos; una capa de auditoría observa todo sin poder modificarlo.</desc>
+<rect width="1000" height="620" fill="#f4f6fb"/>
+<text x="500" y="44" font-size="24" text-anchor="middle" fill="#1f2a44" font-weight="bold">Una plataforma digital separada por dominios</text>
+<text x="500" y="80" font-size="15" text-anchor="middle" fill="#4a5578">Cada caja es un servicio con una sola responsabilidad; las flechas son llamadas autorizadas</text>
+<defs><marker id="f" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="#44506e"/></marker></defs>
+<rect x="380" y="115" width="240" height="56" rx="10" fill="#dfe7ff" stroke="#3b5bdb" stroke-width="2"/>
+<text x="500" y="149" font-size="17" text-anchor="middle" fill="#1f2a44" font-weight="bold">Cliente (navegador o app)</text>
+<line x1="500" y1="171" x2="500" y2="205" stroke="#44506e" stroke-width="2" marker-end="url(#f)"/>
+<rect x="250" y="208" width="500" height="64" rx="10" fill="#ffe8cc" stroke="#d9480f" stroke-width="2"/>
+<text x="500" y="237" font-size="17" text-anchor="middle" fill="#1f2a44" font-weight="bold">Puerta de entrada</text>
+<text x="500" y="260" font-size="14" text-anchor="middle" fill="#5c3b1e">controles de acceso, jurisdicción y límites de uso</text>
+<line x1="330" y1="272" x2="135" y2="316" stroke="#44506e" stroke-width="2" marker-end="url(#f)"/>
+<line x1="420" y1="272" x2="330" y2="316" stroke="#44506e" stroke-width="2" marker-end="url(#f)"/>
+<line x1="500" y1="272" x2="500" y2="316" stroke="#44506e" stroke-width="2" marker-end="url(#f)"/>
+<line x1="580" y1="272" x2="670" y2="316" stroke="#44506e" stroke-width="2" marker-end="url(#f)"/>
+<line x1="670" y1="272" x2="850" y2="316" stroke="#44506e" stroke-width="2" marker-end="url(#f)"/>
+<rect x="40" y="320" width="190" height="110" rx="10" fill="#d3f9d8" stroke="#2b8a3e" stroke-width="2"/>
+<text x="135" y="354" font-size="17" text-anchor="middle" fill="#1f2a44" font-weight="bold">Identidad</text>
+<text x="135" y="381" font-size="13" text-anchor="middle" fill="#2b4a33">registro y verificación</text>
+<text x="135" y="402" font-size="13" text-anchor="middle" fill="#2b4a33">autoexclusión</text>
+<rect x="240" y="320" width="200" height="110" rx="10" fill="#d3f9d8" stroke="#2b8a3e" stroke-width="2"/>
+<text x="340" y="354" font-size="17" text-anchor="middle" fill="#1f2a44" font-weight="bold">Sesiones</text>
+<text x="340" y="381" font-size="13" text-anchor="middle" fill="#2b4a33">inicio, caducidad</text>
+<text x="340" y="402" font-size="13" text-anchor="middle" fill="#2b4a33">cierre y recuperación</text>
+<rect x="450" y="320" width="200" height="110" rx="10" fill="#d3f9d8" stroke="#2b8a3e" stroke-width="2"/>
+<text x="550" y="354" font-size="17" text-anchor="middle" fill="#1f2a44" font-weight="bold">Billetera ficticia</text>
+<text x="550" y="381" font-size="13" text-anchor="middle" fill="#2b4a33">libro mayor</text>
+<text x="550" y="402" font-size="13" text-anchor="middle" fill="#2b4a33">claves de idempotencia</text>
+<rect x="670" y="320" width="150" height="110" rx="10" fill="#d3f9d8" stroke="#2b8a3e" stroke-width="2"/>
+<text x="745" y="354" font-size="17" text-anchor="middle" fill="#1f2a44" font-weight="bold">Juego</text>
+<text x="745" y="381" font-size="13" text-anchor="middle" fill="#2b4a33">motor aleatorio</text>
+<text x="745" y="402" font-size="13" text-anchor="middle" fill="#2b4a33">versión fijada</text>
+<rect x="835" y="320" width="130" height="110" rx="10" fill="#d3f9d8" stroke="#2b8a3e" stroke-width="2"/>
+<text x="900" y="354" font-size="17" text-anchor="middle" fill="#1f2a44" font-weight="bold">Proveedores</text>
+<text x="900" y="381" font-size="13" text-anchor="middle" fill="#2b4a33">externos aislados</text>
+<text x="900" y="402" font-size="13" text-anchor="middle" fill="#2b4a33">de confianza mínima</text>
+<line x1="500" y1="430" x2="500" y2="470" stroke="#44506e" stroke-width="2" marker-end="url(#f)" stroke-dasharray="6 5"/>
+<rect x="150" y="474" width="700" height="52" rx="10" fill="#e5dbff" stroke="#6741d9" stroke-width="2"/>
+<text x="500" y="506" font-size="17" text-anchor="middle" fill="#1f2a44" font-weight="bold">Registro de eventos encadenado (solo se añade, nunca se edita)</text>
+<line x1="500" y1="526" x2="500" y2="555" stroke="#44506e" stroke-width="2" marker-end="url(#f)" stroke-dasharray="6 5"/>
+<rect x="250" y="558" width="500" height="44" rx="10" fill="#fff3bf" stroke="#e67700" stroke-width="2"/>
+<text x="500" y="587" font-size="16" text-anchor="middle" fill="#1f2a44" font-weight="bold">Auditoría: lee, concilia y verifica</text>
+</svg>

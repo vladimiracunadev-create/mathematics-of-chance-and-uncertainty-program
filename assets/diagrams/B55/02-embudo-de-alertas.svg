@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 540" width="1000" height="540" font-family="sans-serif">
+<title>El embudo de alertas: pocas anomalías reales entre muchas falsas</title>
+<desc>Barras horizontales con un caso ficticio de mil carreras: dos son realmente irregulares, el detector marca unas cincuenta falsas alarmas y menos de dos verdaderas, de modo que solo cerca de tres de cada cien alertas son reales.</desc>
+<rect width="1000" height="540" fill="#f6f3ea"/>
+<text x="500" y="44" font-size="24" font-weight="bold" text-anchor="middle" fill="#2b2b2b">El embudo de alertas (caso ficticio)</text>
+<text x="500" y="78" font-size="15" text-anchor="middle" fill="#555">1.000 carreras revisadas por un detector razonablemente bueno</text>
+<text x="40" y="132" font-size="15" font-weight="bold" fill="#222">Carreras revisadas</text>
+<rect x="40" y="146" width="920" height="40" rx="6" fill="#bfdbfe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="500" y="172" font-size="15" text-anchor="middle" fill="#1e3a8a">1.000</text>
+<text x="40" y="232" font-size="15" font-weight="bold" fill="#222">Alertas del detector (unas 52)</text>
+<rect x="40" y="246" width="48" height="40" rx="6" fill="#fde68a" stroke="#d97706" stroke-width="1.5"/>
+<text x="110" y="272" font-size="14" fill="#78350f">≈ 52 alertas en total</text>
+<text x="40" y="332" font-size="15" font-weight="bold" fill="#222">De ellas, falsas alarmas (≈ 49,9)</text>
+<rect x="40" y="346" width="46" height="40" rx="6" fill="#fecaca" stroke="#dc2626" stroke-width="1.5"/>
+<text x="110" y="372" font-size="14" fill="#991b1b">≈ 49,9 sin irregularidad real</text>
+<text x="40" y="432" font-size="15" font-weight="bold" fill="#222">De ellas, aciertos (≈ 1,8)</text>
+<rect x="40" y="446" width="2" height="40" fill="#16a34a" stroke="#16a34a" stroke-width="1"/>
+<text x="110" y="472" font-size="14" fill="#14532d">≈ 1,8 con irregularidad real</text>
+<text x="500" y="518" font-size="14" text-anchor="middle" fill="#333">Solo unas 3 de cada 100 alertas (3,5 %) son reales: por eso la alerta se revisa, no se castiga.</text>
+</svg>
