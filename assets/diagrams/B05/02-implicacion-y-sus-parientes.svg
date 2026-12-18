@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Una implicación y sus tres parientes</title>
+<desc>Esquema de la implicación «si P entonces Q» con su contrapositiva, su recíproca y su inversa. La contrapositiva es equivalente a la original; la recíproca y la inversa son equivalentes entre sí pero no a la original.</desc>
+<rect width="1000" height="560" fill="#fbf6ee"/>
+<defs><marker id="b" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#444"/></marker></defs>
+<text x="500" y="38" font-size="22" text-anchor="middle" fill="#222" font-weight="bold">Una implicación y sus tres parientes</text>
+<text x="500" y="64" font-size="14" text-anchor="middle" fill="#555">Ejemplo: P = «n es múltiplo de 4», Q = «n es par»</text>
+<rect x="60" y="100" width="380" height="140" rx="12" fill="#d9ecf7" stroke="#2c6e9b" stroke-width="2"/>
+<text x="250" y="132" font-size="14" text-anchor="middle" fill="#2c6e9b" font-weight="bold">Original: si P entonces Q</text>
+<text x="250" y="164" font-size="16" text-anchor="middle" fill="#222">Si n es múltiplo de 4,</text>
+<text x="250" y="188" font-size="16" text-anchor="middle" fill="#222">entonces n es par.</text>
+<text x="250" y="222" font-size="14" text-anchor="middle" fill="#1d6b2f" font-weight="bold">Verdadera</text>
+<rect x="560" y="100" width="380" height="140" rx="12" fill="#d9ecf7" stroke="#2c6e9b" stroke-width="2"/>
+<text x="750" y="132" font-size="14" text-anchor="middle" fill="#2c6e9b" font-weight="bold">Contrapositiva: si no Q entonces no P</text>
+<text x="750" y="164" font-size="16" text-anchor="middle" fill="#222">Si n no es par,</text>
+<text x="750" y="188" font-size="16" text-anchor="middle" fill="#222">entonces n no es múltiplo de 4.</text>
+<text x="750" y="222" font-size="14" text-anchor="middle" fill="#1d6b2f" font-weight="bold">Verdadera (siempre igual que la original)</text>
+<rect x="60" y="320" width="380" height="140" rx="12" fill="#fbe0dc" stroke="#b03a2e" stroke-width="2"/>
+<text x="250" y="352" font-size="14" text-anchor="middle" fill="#b03a2e" font-weight="bold">Recíproca: si Q entonces P</text>
+<text x="250" y="384" font-size="16" text-anchor="middle" fill="#222">Si n es par,</text>
+<text x="250" y="408" font-size="16" text-anchor="middle" fill="#222">entonces n es múltiplo de 4.</text>
+<text x="250" y="442" font-size="14" text-anchor="middle" fill="#b03a2e" font-weight="bold">Falsa: n = 6 lo refuta</text>
+<rect x="560" y="320" width="380" height="140" rx="12" fill="#fbe0dc" stroke="#b03a2e" stroke-width="2"/>
+<text x="750" y="352" font-size="14" text-anchor="middle" fill="#b03a2e" font-weight="bold">Inversa: si no P entonces no Q</text>
+<text x="750" y="384" font-size="16" text-anchor="middle" fill="#222">Si n no es múltiplo de 4,</text>
+<text x="750" y="408" font-size="16" text-anchor="middle" fill="#222">entonces n no es par.</text>
+<text x="750" y="442" font-size="14" text-anchor="middle" fill="#b03a2e" font-weight="bold">Falsa: n = 6 también la refuta</text>
+<line x1="440" y1="170" x2="556" y2="170" stroke="#444" stroke-width="3" marker-end="url(#b)"/>
+<line x1="556" y1="190" x2="444" y2="190" stroke="#444" stroke-width="3" marker-end="url(#b)"/>
+<text x="500" y="152" font-size="13" text-anchor="middle" fill="#444">equivalentes</text>
+<line x1="440" y1="390" x2="556" y2="390" stroke="#444" stroke-width="3" marker-end="url(#b)"/>
+<line x1="556" y1="410" x2="444" y2="410" stroke="#444" stroke-width="3" marker-end="url(#b)"/>
+<text x="500" y="372" font-size="13" text-anchor="middle" fill="#444">equivalentes</text>
+<text x="500" y="505" font-size="14" text-anchor="middle" fill="#333">Arriba y abajo no son equivalentes entre sí: confundir la original con su recíproca es un error clásico.</text>
+<text x="500" y="531" font-size="14" text-anchor="middle" fill="#333">Para probar la original puedes probar su contrapositiva, que a veces es mucho más fácil.</text>
+</svg>

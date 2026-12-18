@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Lema de Burnside aplicado a un collar de cuatro cuentas</title>
+<desc>Tabla con las cuatro rotaciones de un collar de cuatro cuentas con dos colores, cuántas coloraciones deja fijas cada una y la media que da seis collares distintos.</desc>
+<rect width="1000" height="560" fill="#fbfaf5"/>
+<text x="500" y="38" font-size="22" font-weight="bold" text-anchor="middle" fill="#2b2b2b">Burnside: contar collares promediando coloraciones fijas</text>
+<text x="500" y="62" font-size="15" text-anchor="middle" fill="#444">Cuatro cuentas, dos colores (16 coloraciones en total) y cuatro giros posibles.</text>
+<text x="60" y="108" font-size="16" font-weight="bold" fill="#222">Simetría</text><text x="300" y="108" font-size="16" font-weight="bold" fill="#222">Qué coloraciones deja fijas</text><text x="780" y="108" font-size="16" font-weight="bold" fill="#222">Cuántas</text>
+<rect x="40" y="125" width="920" height="64" rx="8" fill="#ffffff" stroke="#c9730a" stroke-width="2"/>
+<text x="60" y="164" font-size="17" fill="#222">Giro de 0 grados</text>
+<text x="300" y="164" font-size="17" fill="#222">todas se quedan igual</text>
+<circle cx="810" cy="157" r="22" fill="#c9730a"/>
+<text x="810" y="164" font-size="20" font-weight="bold" text-anchor="middle" fill="#ffffff">16</text>
+<rect x="40" y="205" width="920" height="64" rx="8" fill="#ffffff" stroke="#1f6feb" stroke-width="2"/>
+<text x="60" y="244" font-size="17" fill="#222">Giro de 90 grados</text>
+<text x="300" y="244" font-size="17" fill="#222">solo las de un color único</text>
+<circle cx="810" cy="237" r="22" fill="#1f6feb"/>
+<text x="810" y="244" font-size="20" font-weight="bold" text-anchor="middle" fill="#ffffff">2</text>
+<rect x="40" y="285" width="920" height="64" rx="8" fill="#ffffff" stroke="#2e8b57" stroke-width="2"/>
+<text x="60" y="324" font-size="17" fill="#222">Giro de 180 grados</text>
+<text x="300" y="324" font-size="17" fill="#222">las que repiten por pares opuestos</text>
+<circle cx="810" cy="317" r="22" fill="#2e8b57"/>
+<text x="810" y="324" font-size="20" font-weight="bold" text-anchor="middle" fill="#ffffff">4</text>
+<rect x="40" y="365" width="920" height="64" rx="8" fill="#ffffff" stroke="#6a3fb5" stroke-width="2"/>
+<text x="60" y="404" font-size="17" fill="#222">Giro de 270 grados</text>
+<text x="300" y="404" font-size="17" fill="#222">solo las de un color único</text>
+<circle cx="810" cy="397" r="22" fill="#6a3fb5"/>
+<text x="810" y="404" font-size="20" font-weight="bold" text-anchor="middle" fill="#ffffff">2</text>
+<path d="M 150 450 L 850 450" stroke="#333" stroke-width="2"/>
+<text x="500" y="485" font-size="20" text-anchor="middle" fill="#222">(16 + 2 + 4 + 2) / 4 = 24 / 4 = 6 collares distintos</text>
+<text x="500" y="520" font-size="15" text-anchor="middle" fill="#444">Se suman las coloraciones fijas de cada giro y se divide entre el número de giros.</text>
+</svg>

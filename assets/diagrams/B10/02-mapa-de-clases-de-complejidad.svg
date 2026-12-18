@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 620" width="1000" height="620" font-family="sans-serif">
+<title>Mapa de clases de complejidad y problemas indecidibles</title>
+<desc>Diagrama de conjuntos anidados: P dentro de NP, NP dentro de PSPACE, todo dentro de los problemas decidibles, y fuera de ellos los indecidibles. NP-completos aparecen en el borde de NP, con una flecha de reducción desde cualquier problema de NP hacia ellos.</desc>
+<defs><marker id="f" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="#333"/></marker></defs>
+<rect width="1000" height="620" fill="#f7f4ec"/>
+<text x="500" y="36" font-size="22" text-anchor="middle" fill="#2b2b2b" font-weight="bold">Mapa de clases: de lo fácil de resolver a lo imposible de decidir</text>
+<text x="500" y="60" font-size="14" text-anchor="middle" fill="#555">Lo que se sabe: las inclusiones. Lo que no se sabe: si alguna es estricta entre P y PSPACE.</text>
+<rect x="30" y="80" width="940" height="520" rx="26" fill="#f0e3e3" stroke="#a02020" stroke-width="2"/>
+<text x="60" y="112" font-size="15" fill="#a02020" font-weight="bold">Fuera de lo decidible: indecidibles (por ejemplo, el problema de la parada)</text>
+<rect x="60" y="130" width="880" height="445" rx="24" fill="#e6eff5" stroke="#0b4f6c" stroke-width="2"/>
+<text x="85" y="160" font-size="15" fill="#0b4f6c" font-weight="bold">Decidibles: existe un algoritmo que siempre termina</text>
+<ellipse cx="420" cy="385" rx="330" ry="190" fill="#e8f2e4" stroke="#2e8b57" stroke-width="2"/>
+<text x="420" y="214" font-size="15" text-anchor="middle" fill="#1d5c37" font-weight="bold">PSPACE: espacio polinómico</text>
+<ellipse cx="400" cy="400" rx="250" ry="140" fill="#fff0d6" stroke="#c9730a" stroke-width="2"/>
+<text x="400" y="290" font-size="15" text-anchor="middle" fill="#7a3b00" font-weight="bold">NP: solución verificable en tiempo polinómico</text>
+<ellipse cx="330" cy="415" rx="130" ry="70" fill="#fde0c0" stroke="#c9730a" stroke-width="2"/>
+<text x="330" y="405" font-size="15" text-anchor="middle" fill="#7a3b00" font-weight="bold">P</text>
+<text x="330" y="426" font-size="12" text-anchor="middle" fill="#555">ordenar, buscar, camino mínimo</text>
+<ellipse cx="545" cy="375" rx="85" ry="48" fill="#ffd2d2" stroke="#a02020" stroke-width="2"/>
+<text x="545" y="372" font-size="14" text-anchor="middle" fill="#a02020" font-weight="bold">NP-completos</text>
+<text x="545" y="391" font-size="12" text-anchor="middle" fill="#555">SAT, mochila, ciclo hamiltoniano</text>
+<line x1="395" y1="455" x2="485" y2="395" stroke="#333" stroke-width="2" marker-end="url(#f)"/>
+<text x="405" y="468" font-size="12" fill="#333">reducción</text>
+<rect x="730" y="200" width="190" height="130" rx="10" fill="#ffffff" stroke="#555"/>
+<text x="825" y="224" font-size="13" text-anchor="middle" fill="#222" font-weight="bold">Cómo leerlo</text>
+<text x="742" y="246" font-size="12" fill="#333">Cada óvalo contiene al anterior.</text>
+<text x="742" y="266" font-size="12" fill="#333">P ⊆ NP ⊆ PSPACE (conocido).</text>
+<text x="742" y="286" font-size="12" fill="#333">¿P = NP? Pregunta abierta.</text>
+<text x="742" y="306" font-size="12" fill="#333">BPP: azar con error acotado.</text>
+<rect x="730" y="360" width="190" height="90" rx="10" fill="#ffffff" stroke="#555"/>
+<text x="825" y="384" font-size="13" text-anchor="middle" fill="#222" font-weight="bold">Importante</text>
+<text x="742" y="406" font-size="12" fill="#333">Difícil de calcular no es lo</text>
+<text x="742" y="424" font-size="12" fill="#333">mismo que imposible ni que</text>
+<text x="742" y="442" font-size="12" fill="#333">impredecible por azar.</text>
+</svg>

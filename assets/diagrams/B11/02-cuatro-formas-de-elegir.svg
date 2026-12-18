@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 600" width="1000" height="600" font-family="sans-serif">
+<title>Las cuatro formas de elegir k objetos entre n</title>
+<desc>Cuadro de doble entrada: el orden importa o no, y se permite repetir o no. Cada casilla muestra la fórmula y su valor para n igual a 4 y k igual a 2: 16, 12, 10 y 6.</desc>
+<rect width="1000" height="600" fill="#fbf8f1"/>
+<text x="500" y="38" font-size="22" text-anchor="middle" fill="#2b2b2b" font-weight="bold">Elegir k objetos entre n: cuatro situaciones</text>
+<text x="500" y="64" font-size="14" text-anchor="middle" fill="#555">Ejemplo con n = 4 objetos (A, B, C, D) y k = 2 elecciones</text>
+<text x="480" y="112" font-size="16" text-anchor="middle" fill="#222" font-weight="bold">Con repetición (se puede volver a elegir)</text>
+<text x="780" y="112" font-size="16" text-anchor="middle" fill="#222" font-weight="bold">Sin repetición (cada objeto, una vez)</text>
+<rect x="330" y="125" width="290" height="205" rx="12" fill="#ffe9c9" stroke="#b35c00" stroke-width="2"/>
+<text x="475" y="157" font-size="16" text-anchor="middle" fill="#222" font-weight="bold">Variaciones con repetición</text>
+<text x="475" y="197" font-size="22" text-anchor="middle" fill="#b35c00" font-weight="bold">n^k = 4^2</text>
+<text x="475" y="237" font-size="30" text-anchor="middle" fill="#222" font-weight="bold">16</text>
+<text x="475" y="270" font-size="13" text-anchor="middle" fill="#444">AA, AB, AC, AD, BA, BB, ...</text>
+<text x="475" y="290" font-size="13" text-anchor="middle" fill="#444">el orden cuenta: AB y BA son distintos</text>
+<rect x="640" y="125" width="290" height="205" rx="12" fill="#d8ecf5" stroke="#1f6c91" stroke-width="2"/>
+<text x="785" y="157" font-size="16" text-anchor="middle" fill="#222" font-weight="bold">Variaciones sin repetición</text>
+<text x="785" y="197" font-size="22" text-anchor="middle" fill="#1f6c91" font-weight="bold">n!/(n−k)! = 4·3</text>
+<text x="785" y="237" font-size="30" text-anchor="middle" fill="#222" font-weight="bold">12</text>
+<text x="785" y="270" font-size="13" text-anchor="middle" fill="#444">AB, AC, AD, BA, BC, BD, ...</text>
+<text x="785" y="290" font-size="13" text-anchor="middle" fill="#444">el orden cuenta; no hay AA</text>
+<rect x="330" y="340" width="290" height="205" rx="12" fill="#e4f2dc" stroke="#3b7a22" stroke-width="2"/>
+<text x="475" y="372" font-size="16" text-anchor="middle" fill="#222" font-weight="bold">Multiconjuntos</text>
+<text x="475" y="412" font-size="22" text-anchor="middle" fill="#3b7a22" font-weight="bold">C(n+k−1, k) = C(5,2)</text>
+<text x="475" y="452" font-size="30" text-anchor="middle" fill="#222" font-weight="bold">10</text>
+<text x="475" y="485" font-size="13" text-anchor="middle" fill="#444">AA, AB, AC, AD, BB, BC, BD,</text>
+<text x="475" y="505" font-size="13" text-anchor="middle" fill="#444">CC, CD, DD: AB y BA son lo mismo</text>
+<rect x="640" y="340" width="290" height="205" rx="12" fill="#f1e1f3" stroke="#8a3d96" stroke-width="2"/>
+<text x="785" y="372" font-size="16" text-anchor="middle" fill="#222" font-weight="bold">Combinaciones</text>
+<text x="785" y="412" font-size="22" text-anchor="middle" fill="#8a3d96" font-weight="bold">C(n,k) = 4·3 / 2</text>
+<text x="785" y="452" font-size="30" text-anchor="middle" fill="#222" font-weight="bold">6</text>
+<text x="785" y="485" font-size="13" text-anchor="middle" fill="#444">AB, AC, AD, BC, BD, CD</text>
+<text x="785" y="505" font-size="13" text-anchor="middle" fill="#444">sin orden y sin repetir</text>
+<text x="170" y="228" font-size="17" text-anchor="middle" fill="#222" font-weight="bold">El orden</text>
+<text x="170" y="250" font-size="17" text-anchor="middle" fill="#222" font-weight="bold">importa</text>
+<text x="170" y="443" font-size="17" text-anchor="middle" fill="#222" font-weight="bold">El orden</text>
+<text x="170" y="465" font-size="17" text-anchor="middle" fill="#222" font-weight="bold">no importa</text>
+<text x="500" y="584" font-size="13" text-anchor="middle" fill="#444">Pregunta guía: ¿se distingue AB de BA? ¿se puede repetir un objeto? Con eso eliges la casilla.</text>
+</svg>
