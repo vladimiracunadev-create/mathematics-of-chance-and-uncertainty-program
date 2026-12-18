@@ -13,6 +13,6 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - run: python scripts/build_docs.py && git diff --exit-code docs/RUTAS_DE_APRENDIZAJE.md docs/FUENTES.md
+      - run: python scripts/build_docs.py && python scripts/build_chrome.py && git diff --exit-code docs/RUTAS_DE_APRENDIZAJE.md docs/FUENTES.md
       - run: python scripts/build_chrome.py --check
       - run: python scripts/check_links.py
