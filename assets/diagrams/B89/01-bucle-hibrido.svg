@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 520" width="1000" height="520" font-family="sans-serif">
+<title>Bucle híbrido de un modelo cuántico variacional</title>
+<desc>Esquema del entrenamiento híbrido: un dato clásico se codifica en un circuito cuántico con parámetros, se mide, se calcula una pérdida en un ordenador clásico y un optimizador actualiza los parámetros, mientras una línea base clásica se evalúa aparte con los mismos datos.</desc>
+<rect width="1000" height="520" fill="#f7f6fb"/>
+<text x="500" y="38" font-size="22" text-anchor="middle" font-weight="bold" fill="#2b2b3a">Entrenamiento híbrido: un bucle entre dos mundos</text>
+<text x="500" y="68" font-size="15" text-anchor="middle" fill="#555">Lo cuántico es solo una pieza del bucle; el resto es cómputo clásico de siempre</text>
+<rect x="30" y="100" width="940" height="170" rx="14" fill="#eef3ff" stroke="#9db4ea" stroke-width="2"/>
+<text x="50" y="126" font-size="15" font-weight="bold" fill="#2a4a9a">Parte clásica</text>
+<rect x="30" y="300" width="940" height="110" rx="14" fill="#fff4e6" stroke="#e8b46d" stroke-width="2"/>
+<text x="50" y="326" font-size="15" font-weight="bold" fill="#9a5a0c">Parte cuántica (simulada o en dispositivo pequeño y ruidoso)</text>
+<rect x="60" y="150" width="190" height="90" rx="10" fill="#fff" stroke="#2a4a9a" stroke-width="2"/>
+<text x="155" y="185" font-size="16" text-anchor="middle" font-weight="bold" fill="#222">Dato x</text>
+<text x="155" y="210" font-size="14" text-anchor="middle" fill="#444">cifras reales o</text>
+<text x="155" y="228" font-size="14" text-anchor="middle" fill="#444">sintéticas pequeñas</text>
+<rect x="400" y="150" width="190" height="90" rx="10" fill="#fff" stroke="#2a4a9a" stroke-width="2"/>
+<text x="495" y="185" font-size="16" text-anchor="middle" font-weight="bold" fill="#222">Pérdida L</text>
+<text x="495" y="210" font-size="14" text-anchor="middle" fill="#444">compara la salida</text>
+<text x="495" y="228" font-size="14" text-anchor="middle" fill="#444">con la etiqueta</text>
+<rect x="740" y="150" width="190" height="90" rx="10" fill="#fff" stroke="#2a4a9a" stroke-width="2"/>
+<text x="835" y="185" font-size="16" text-anchor="middle" font-weight="bold" fill="#222">Optimizador</text>
+<text x="835" y="210" font-size="14" text-anchor="middle" fill="#444">propone nuevos</text>
+<text x="835" y="228" font-size="14" text-anchor="middle" fill="#444">parámetros θ</text>
+<rect x="60" y="350" width="190" height="40" rx="10" fill="#fff" stroke="#9a5a0c" stroke-width="2"/>
+<text x="155" y="376" font-size="15" text-anchor="middle" font-weight="bold" fill="#222">Codificación U(x)</text>
+<rect x="400" y="350" width="190" height="40" rx="10" fill="#fff" stroke="#9a5a0c" stroke-width="2"/>
+<text x="495" y="376" font-size="15" text-anchor="middle" font-weight="bold" fill="#222">Circuito V(θ)</text>
+<rect x="740" y="350" width="190" height="40" rx="10" fill="#fff" stroke="#9a5a0c" stroke-width="2"/>
+<text x="835" y="376" font-size="15" text-anchor="middle" font-weight="bold" fill="#222">Medición (muchos disparos)</text>
+<path d="M155 240 L155 350" stroke="#444" stroke-width="2.5" fill="none"/>
+<path d="M250 370 L400 370" stroke="#444" stroke-width="2.5" fill="none"/>
+<path d="M590 370 L740 370" stroke="#444" stroke-width="2.5" fill="none"/>
+<path d="M880 350 L880 255 L545 255 L545 240" stroke="#444" stroke-width="2.5" fill="none"/><path d="M790 240 L790 290 L450 290 L450 350" stroke="#444" stroke-width="2.5" fill="none"/>
+<path d="M590 195 L740 195" stroke="#444" stroke-width="2.5" fill="none"/>
+<text x="712" y="273" font-size="13" text-anchor="middle" fill="#444">estimación ruidosa</text><text x="560" y="282" font-size="13" text-anchor="middle" fill="#444">nuevos θ al circuito</text>
+<rect x="60" y="440" width="880" height="56" rx="10" fill="#e9f6ee" stroke="#6bb88a" stroke-width="2"/>
+<text x="500" y="466" font-size="15" text-anchor="middle" font-weight="bold" fill="#1b5a38">Línea base clásica aparte, con los mismos datos, la misma partición y el mismo presupuesto</text>
+<text x="500" y="486" font-size="14" text-anchor="middle" fill="#2c6a48">Sin esta fila, ninguna cifra del modelo cuántico se puede interpretar</text>
+</svg>

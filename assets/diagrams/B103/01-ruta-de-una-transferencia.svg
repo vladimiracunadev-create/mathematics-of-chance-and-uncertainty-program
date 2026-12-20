@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 460" role="img" aria-labelledby="t1 d1">
+  <title id="t1">Ruta de una transferencia internacional</title>
+  <desc id="d1">Esquema en cuatro etapas: ordenante, banco de origen, banco corresponsal y banco de destino, con los costos que pueden aparecer en cada tramo y el mensaje SWIFT que acompaña la instrucción.</desc>
+  <rect width="900" height="460" fill="#f7f9fc"/>
+  <text x="450" y="40" text-anchor="middle" font-family="sans-serif" font-size="24" font-weight="bold" fill="#1b2a41">Ruta de una transferencia internacional</text>
+  <text x="450" y="70" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#4a5a70">Ejemplo ficticio: cada tramo puede sumar tiempo y costo</text>
+  <g font-family="sans-serif" font-size="15" text-anchor="middle">
+    <rect x="30" y="130" width="170" height="90" rx="10" fill="#dbe8ff" stroke="#2f5da8" stroke-width="2"/>
+    <text x="115" y="170" fill="#1b2a41" font-weight="bold">Ordenante</text>
+    <text x="115" y="194" fill="#1b2a41">da la instrucción</text>
+    <rect x="250" y="130" width="170" height="90" rx="10" fill="#e3f5e6" stroke="#2e7d4f" stroke-width="2"/>
+    <text x="335" y="170" fill="#1b2a41" font-weight="bold">Banco de origen</text>
+    <text x="335" y="194" fill="#1b2a41">cambia la moneda</text>
+    <rect x="470" y="130" width="170" height="90" rx="10" fill="#fff0d6" stroke="#b9770e" stroke-width="2"/>
+    <text x="555" y="170" fill="#1b2a41" font-weight="bold">Corresponsal</text>
+    <text x="555" y="194" fill="#1b2a41">banco intermedio</text>
+    <rect x="690" y="130" width="180" height="90" rx="10" fill="#f3e0f7" stroke="#8a3fa0" stroke-width="2"/>
+    <text x="780" y="170" fill="#1b2a41" font-weight="bold">Banco de destino</text>
+    <text x="780" y="194" fill="#1b2a41">abona al beneficiario</text>
+  </g>
+  <g stroke="#1b2a41" stroke-width="3" fill="none">
+    <path d="M200 175 L246 175"/><path d="M420 175 L466 175"/><path d="M640 175 L686 175"/>
+  </g>
+  <g fill="#1b2a41"><polygon points="246,168 258,175 246,182"/><polygon points="466,168 478,175 466,182"/><polygon points="686,168 698,175 686,182"/></g>
+  <rect x="250" y="270" width="620" height="44" rx="8" fill="#e8eaf0" stroke="#7a869a"/>
+  <text x="560" y="298" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#1b2a41">Mensaje SWIFT: transporta la instrucción, no el dinero</text>
+  <g font-family="sans-serif" font-size="14" fill="#1b2a41" text-anchor="middle">
+    <text x="335" y="355">comisión fija</text><text x="335" y="377">diferencia de cambio</text>
+    <text x="555" y="355">comisión de paso</text><text x="555" y="377">espera de liquidación</text>
+    <text x="780" y="355">comisión de recepción</text><text x="780" y="377">verificación de datos</text>
+    <text x="115" y="355">revisa nombre y</text><text x="115" y="377">cuenta destino</text>
+  </g>
+  <text x="450" y="430" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#4a5a70">Costos y plazos reales dependen de cada banco, país y fecha: verifica en documentos oficiales</text>
+</svg>

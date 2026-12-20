@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 600" width="1000" height="600" font-family="sans-serif">
+<title>Compromiso con revelación y árbol de Merkle</title>
+<desc>A la izquierda, las tres fases de un compromiso con revelación: comprometer, publicar el compromiso y revelar el valor con su nonce. A la derecha, un árbol de Merkle de cuatro registros con la prueba de inclusión del primero.</desc>
+<defs><marker id="f" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#555"/></marker></defs>
+<rect width="1000" height="600" fill="#f7f4ec"/>
+<text x="500" y="38" font-size="22" text-anchor="middle" font-weight="bold" fill="#222">Dos formas de dejar evidencia con funciones hash</text>
+<text x="250" y="90" font-size="16" text-anchor="middle" font-weight="bold" fill="#7a3b00">Compromiso con revelación</text>
+<rect x="60" y="115" width="380" height="95" rx="10" fill="#ffe9c9" stroke="#c9730a" stroke-width="2"/>
+<text x="250" y="145" font-size="14" text-anchor="middle" font-weight="bold" fill="#222">1. Comprometer</text>
+<text x="250" y="170" font-size="13" text-anchor="middle" fill="#222">Se elige un valor y un nonce secreto</text>
+<text x="250" y="190" font-size="13" text-anchor="middle" fill="#222">C = hash(nonce | valor)</text>
+<line x1="250" y1="212" x2="250" y2="248" stroke="#555" stroke-width="2" marker-end="url(#f)"/>
+<rect x="60" y="252" width="380" height="95" rx="10" fill="#e8f0fe" stroke="#3b6fd4" stroke-width="2"/>
+<text x="250" y="282" font-size="14" text-anchor="middle" font-weight="bold" fill="#222">2. Publicar solo C</text>
+<text x="250" y="307" font-size="13" text-anchor="middle" fill="#222">Todos ven C, nadie ve el valor</text>
+<text x="250" y="327" font-size="13" text-anchor="middle" fill="#222">C queda fijado en un registro con fecha</text>
+<line x1="250" y1="349" x2="250" y2="385" stroke="#555" stroke-width="2" marker-end="url(#f)"/>
+<rect x="60" y="389" width="380" height="95" rx="10" fill="#e6f4ea" stroke="#2e8b57" stroke-width="2"/>
+<text x="250" y="419" font-size="14" text-anchor="middle" font-weight="bold" fill="#222">3. Revelar y comprobar</text>
+<text x="250" y="444" font-size="13" text-anchor="middle" fill="#222">Se entrega nonce y valor</text>
+<text x="250" y="464" font-size="13" text-anchor="middle" fill="#222">Cualquiera recalcula el hash y lo compara con C</text>
+<text x="250" y="520" font-size="12.5" text-anchor="middle" fill="#555">Evidencia limitada: no prueba que el valor fuera aleatorio</text>
+<text x="250" y="540" font-size="12.5" text-anchor="middle" fill="#555">ni que quien reveló no pudiera abstenerse de revelar.</text>
+<line x1="500" y1="75" x2="500" y2="560" stroke="#bbb" stroke-width="1.5" stroke-dasharray="6 6"/>
+<text x="750" y="90" font-size="16" text-anchor="middle" font-weight="bold" fill="#0b4f6c">Árbol de Merkle con cuatro registros</text>
+<rect x="670" y="115" width="160" height="50" rx="8" fill="#fce8e6" stroke="#c0392b" stroke-width="2"/>
+<text x="750" y="137" font-size="13" text-anchor="middle" font-weight="bold" fill="#222">Raíz</text>
+<text x="750" y="154" font-size="12" text-anchor="middle" fill="#222">hash(H01 | H23)</text>
+<line x1="720" y1="167" x2="620" y2="222" stroke="#555" stroke-width="1.5"/>
+<line x1="780" y1="167" x2="880" y2="222" stroke="#555" stroke-width="1.5"/>
+<rect x="540" y="225" width="160" height="50" rx="8" fill="#e8f0fe" stroke="#3b6fd4" stroke-width="2"/>
+<text x="620" y="247" font-size="13" text-anchor="middle" font-weight="bold" fill="#222">H01</text>
+<text x="620" y="264" font-size="12" text-anchor="middle" fill="#222">hash(H1 | H2)</text>
+<rect x="800" y="225" width="160" height="50" rx="8" fill="#fff2cc" stroke="#c9a30a" stroke-width="2"/>
+<text x="880" y="247" font-size="13" text-anchor="middle" font-weight="bold" fill="#222">H23 (en la prueba)</text>
+<text x="880" y="264" font-size="12" text-anchor="middle" fill="#222">hash(H3 | H4)</text>
+<line x1="590" y1="277" x2="570" y2="332" stroke="#555" stroke-width="1.5"/>
+<line x1="650" y1="277" x2="670" y2="332" stroke="#555" stroke-width="1.5"/>
+<line x1="850" y1="277" x2="830" y2="332" stroke="#555" stroke-width="1.5"/>
+<line x1="910" y1="277" x2="930" y2="332" stroke="#555" stroke-width="1.5"/>
+<rect x="475" y="335" width="90" height="46" rx="8" fill="#d7f0dc" stroke="#666" stroke-width="1.5"/>
+<text x="520" y="355" font-size="13" text-anchor="middle" font-weight="bold" fill="#222">H1</text>
+<text x="520" y="372" font-size="11.5" text-anchor="middle" fill="#222">registro 1</text>
+<rect x="595" y="335" width="90" height="46" rx="8" fill="#fff2cc" stroke="#666" stroke-width="1.5"/>
+<text x="640" y="355" font-size="13" text-anchor="middle" font-weight="bold" fill="#222">H2</text>
+<text x="640" y="372" font-size="11.5" text-anchor="middle" fill="#222">registro 2</text>
+<rect x="735" y="335" width="90" height="46" rx="8" fill="#eceff1" stroke="#666" stroke-width="1.5"/>
+<text x="780" y="355" font-size="13" text-anchor="middle" font-weight="bold" fill="#222">H3</text>
+<text x="780" y="372" font-size="11.5" text-anchor="middle" fill="#222">registro 3</text>
+<rect x="855" y="335" width="90" height="46" rx="8" fill="#eceff1" stroke="#666" stroke-width="1.5"/>
+<text x="900" y="355" font-size="13" text-anchor="middle" font-weight="bold" fill="#222">H4</text>
+<text x="900" y="372" font-size="11.5" text-anchor="middle" fill="#222">registro 4</text>
+<text x="750" y="425" font-size="13" text-anchor="middle" fill="#222">Para probar que el registro 1 (verde) está incluido,</text>
+<text x="750" y="445" font-size="13" text-anchor="middle" fill="#222">se entregan solo H2 y H23 (en amarillo).</text>
+<text x="750" y="465" font-size="13" text-anchor="middle" fill="#222">Con ellas se recalcula la raíz y se compara.</text>
+<text x="750" y="500" font-size="12.5" text-anchor="middle" fill="#555">Con n registros, la prueba tiene unos log2(n) hashes,</text>
+<text x="750" y="520" font-size="12.5" text-anchor="middle" fill="#555">no n. Cambiar un registro cambia la raíz.</text>
+</svg>

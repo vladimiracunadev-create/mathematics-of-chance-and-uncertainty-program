@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 620" width="1000" height="620" font-family="sans-serif">
+<title>Embudo de alertas y tasa base</title>
+<desc>Embudo con un caso sintético de cien mil operaciones: quinientas fraudulentas, un detector que genera dos mil cuatrocientas cuarenta alertas de las cuales cuatrocientas cincuenta son fraude real, y cincuenta fraudes que el detector no ve.</desc>
+<rect width="1000" height="620" fill="#f6f3f8"/>
+<text x="500" y="38" font-size="22" text-anchor="middle" fill="#2a1f33" font-weight="bold">El embudo de alertas: por qué la mayoría de alertas son falsas</text>
+<text x="500" y="64" font-size="14" text-anchor="middle" fill="#555">Caso sintético: 100.000 operaciones, prevalencia 0,5 %, sensibilidad 90 %, falsas alarmas 2 %</text>
+<defs><marker id="b" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#555"/></marker></defs>
+<rect x="150" y="100" width="700" height="70" rx="10" fill="#e4dcef" stroke="#6b4c9a" stroke-width="2"/>
+<text x="500" y="130" font-size="18" text-anchor="middle" fill="#222" font-weight="bold">100.000 operaciones</text>
+<text x="500" y="154" font-size="14" text-anchor="middle" fill="#333">500 fraudulentas (0,5 %) y 99.500 legítimas</text>
+<line x1="500" y1="172" x2="500" y2="212" stroke="#555" stroke-width="2" marker-end="url(#b)"/>
+<text x="520" y="198" font-size="13" fill="#444">el detector puntúa cada operación</text>
+<rect x="250" y="216" width="500" height="70" rx="10" fill="#ffe3b8" stroke="#c9730a" stroke-width="2"/>
+<text x="500" y="246" font-size="18" text-anchor="middle" fill="#222" font-weight="bold">2.440 alertas</text>
+<text x="500" y="270" font-size="14" text-anchor="middle" fill="#333">1.990 + 450 = lo que llega a revisión humana</text>
+<line x1="400" y1="288" x2="270" y2="338" stroke="#555" stroke-width="2" marker-end="url(#b)"/>
+<line x1="600" y1="288" x2="730" y2="338" stroke="#555" stroke-width="2" marker-end="url(#b)"/>
+<rect x="60" y="342" width="400" height="90" rx="10" fill="#f7d4d4" stroke="#b03a3a" stroke-width="2"/>
+<text x="260" y="374" font-size="17" text-anchor="middle" fill="#222" font-weight="bold">1.990 falsas alarmas</text>
+<text x="260" y="398" font-size="14" text-anchor="middle" fill="#333">operaciones legítimas señaladas (2 % de 99.500)</text>
+<text x="260" y="418" font-size="13" text-anchor="middle" fill="#555">cada una es una persona con derecho a explicación</text>
+<rect x="540" y="342" width="400" height="90" rx="10" fill="#cfe9d6" stroke="#2e7d4f" stroke-width="2"/>
+<text x="740" y="374" font-size="17" text-anchor="middle" fill="#222" font-weight="bold">450 fraudes detectados</text>
+<text x="740" y="398" font-size="14" text-anchor="middle" fill="#333">90 % de las 500 fraudulentas</text>
+<text x="740" y="418" font-size="13" text-anchor="middle" fill="#555">valor predictivo positivo: 450 de 2.440, cerca de 18,4 %</text>
+<rect x="60" y="470" width="880" height="70" rx="10" fill="#fff" stroke="#888" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="500" y="500" font-size="15" text-anchor="middle" fill="#222" font-weight="bold">Y además 50 fraudes no se ven (falsos negativos)</text>
+<text x="500" y="524" font-size="13" text-anchor="middle" fill="#444">Bajar las falsas alarmas al 0,2 % subiría la precisión a cerca de 69,3 %, con la misma sensibilidad.</text>
+<text x="500" y="590" font-size="13" text-anchor="middle" fill="#444">Moraleja: con una prevalencia baja, incluso un detector bueno genera más alarmas falsas que verdaderas.</text>
+</svg>

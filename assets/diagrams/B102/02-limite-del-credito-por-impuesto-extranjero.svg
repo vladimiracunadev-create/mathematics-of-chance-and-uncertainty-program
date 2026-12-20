@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 600" width="1000" height="600" font-family="sans-serif">
+<title>Límite del crédito por impuesto extranjero en dos escenarios ficticios</title>
+<desc>Gráfico de barras con dos escenarios ficticios sobre una renta extranjera de 200.000 unidades. Con impuesto extranjero de 30.000 el crédito es 30.000 y quedan 20.000 por pagar. Con impuesto extranjero de 60.000 el crédito se limita a 50.000 y quedan 10.000 sin recuperar.</desc>
+<rect width="1000" height="600" fill="#fbf8f1"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" font-weight="bold" fill="#2b2b2b">El crédito tiene un tope</text>
+<text x="500" y="72" font-size="15" text-anchor="middle" fill="#5a5a5a">Renta extranjera ficticia de 200.000; impuesto interno supuesto del 25 %, es decir 50.000</text>
+<line x1="110" y1="500" x2="940" y2="500" stroke="#555" stroke-width="2"/>
+<line x1="110" y1="140" x2="110" y2="500" stroke="#555" stroke-width="2"/>
+<text x="100" y="505" font-size="12" text-anchor="end" fill="#555">0</text>
+<line x1="106" y1="320" x2="940" y2="320" stroke="#d6d0c2" stroke-width="1" stroke-dasharray="5 5"/>
+<text x="100" y="325" font-size="12" text-anchor="end" fill="#555">30.000</text>
+<line x1="106" y1="200" x2="940" y2="200" stroke="#b5483a" stroke-width="2" stroke-dasharray="9 5"/>
+<text x="100" y="205" font-size="12" text-anchor="end" fill="#555">50.000</text>
+<text x="935" y="190" font-size="13" text-anchor="end" fill="#b5483a" font-weight="bold">Tope: impuesto interno sobre esa renta</text>
+<line x1="106" y1="140" x2="940" y2="140" stroke="#d6d0c2" stroke-width="1" stroke-dasharray="5 5"/>
+<text x="100" y="145" font-size="12" text-anchor="end" fill="#555">60.000</text>
+<rect x="190" y="320" width="130" height="180" fill="#2f7fb8"/>
+<text x="255" y="350" font-size="14" text-anchor="middle" fill="#ffffff" font-weight="bold">Crédito 30.000</text>
+<rect x="190" y="200" width="130" height="120" fill="#f1c27a" stroke="#c9730a" stroke-width="2"/>
+<text x="255" y="268" font-size="14" text-anchor="middle" fill="#5a3500" font-weight="bold">Por pagar 20.000</text>
+<text x="255" y="540" font-size="15" text-anchor="middle" fill="#2b2b2b" font-weight="bold">Escenario A</text>
+<text x="255" y="562" font-size="13" text-anchor="middle" fill="#5a5a5a">impuesto extranjero 30.000</text>
+<rect x="500" y="200" width="130" height="300" fill="#2f7fb8"/>
+<text x="565" y="350" font-size="14" text-anchor="middle" fill="#ffffff" font-weight="bold">Crédito 50.000</text>
+<rect x="500" y="140" width="130" height="60" fill="#e6b7b0" stroke="#b5483a" stroke-width="2"/>
+<text x="565" y="176" font-size="14" text-anchor="middle" fill="#6b1f14" font-weight="bold">Sin recuperar 10.000</text>
+<text x="565" y="540" font-size="15" text-anchor="middle" fill="#2b2b2b" font-weight="bold">Escenario B</text>
+<text x="565" y="562" font-size="13" text-anchor="middle" fill="#5a5a5a">impuesto extranjero 60.000</text>
+<rect x="720" y="260" width="215" height="130" rx="10" fill="#ffffff" stroke="#bdb6a3"/>
+<text x="827" y="288" font-size="13" text-anchor="middle" fill="#2b2b2b" font-weight="bold">Regla del ejemplo</text>
+<text x="827" y="312" font-size="13" text-anchor="middle" fill="#444">crédito = el menor entre</text>
+<text x="827" y="332" font-size="13" text-anchor="middle" fill="#444">lo pagado afuera y</text>
+<text x="827" y="352" font-size="13" text-anchor="middle" fill="#444">el impuesto interno</text>
+<text x="827" y="372" font-size="13" text-anchor="middle" fill="#444">sobre esa renta</text>
+</svg>

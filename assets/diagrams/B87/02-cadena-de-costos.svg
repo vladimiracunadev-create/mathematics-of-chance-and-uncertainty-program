@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>La cadena de costos de un algoritmo cuántico</title>
+<desc>Cinco etapas encadenadas: cargar los datos, construir el oráculo, aplicar el algoritmo, medir y repetir, y leer el resultado clásico. Debajo de cada etapa se indica el costo que suele ocultarse al presentar solo el número de consultas.</desc>
+<rect width="1000" height="560" fill="#fbf6ee"/>
+<text x="500" y="36" font-size="22" text-anchor="middle" font-weight="bold" fill="#3a2a14">La ventaja se mide en toda la cadena, no en una sola pieza</text>
+<text x="500" y="62" font-size="14" text-anchor="middle" fill="#6b5a46">El conteo de consultas es solo la tercera caja</text>
+<defs><marker id="f" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#6b5a46"/></marker></defs>
+<rect x="30" y="130" width="160" height="110" rx="12" fill="#fde2c8" stroke="#c9730a" stroke-width="2"/>
+<text x="110" y="165" font-size="14" text-anchor="middle" fill="#555">Etapa 1</text>
+<text x="110" y="195" font-size="16" text-anchor="middle" font-weight="bold" fill="#222">Cargar datos</text>
+<text x="110" y="220" font-size="13" text-anchor="middle" fill="#555">estado inicial</text>
+<line x1="192" y1="185" x2="218" y2="185" stroke="#6b5a46" stroke-width="2.5" marker-end="url(#f)"/>
+<rect x="30" y="290" width="160" height="110" rx="10" fill="#ffffff" stroke="#c9730a" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="110" y="325" font-size="13" text-anchor="middle" fill="#333">Puede costar</text>
+<text x="110" y="349" font-size="13" text-anchor="middle" fill="#333">tanto como N</text>
+<text x="110" y="373" font-size="13" text-anchor="middle" fill="#333">(preparar amplitudes)</text>
+<rect x="220" y="130" width="160" height="110" rx="12" fill="#e3efd6" stroke="#5a8f2f" stroke-width="2"/>
+<text x="300" y="165" font-size="14" text-anchor="middle" fill="#555">Etapa 2</text>
+<text x="300" y="195" font-size="16" text-anchor="middle" font-weight="bold" fill="#222">Oráculo</text>
+<text x="300" y="220" font-size="13" text-anchor="middle" fill="#555">marca la solución</text>
+<line x1="382" y1="185" x2="408" y2="185" stroke="#6b5a46" stroke-width="2.5" marker-end="url(#f)"/>
+<rect x="220" y="290" width="160" height="110" rx="10" fill="#ffffff" stroke="#5a8f2f" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="300" y="325" font-size="13" text-anchor="middle" fill="#333">Hay que construir</text>
+<text x="300" y="349" font-size="13" text-anchor="middle" fill="#333">el circuito que</text>
+<text x="300" y="373" font-size="13" text-anchor="middle" fill="#333">decide «¿sirve?»</text>
+<rect x="410" y="130" width="160" height="110" rx="12" fill="#d6e8f5" stroke="#2a7fa5" stroke-width="2"/>
+<text x="490" y="165" font-size="14" text-anchor="middle" fill="#555">Etapa 3</text>
+<text x="490" y="195" font-size="16" text-anchor="middle" font-weight="bold" fill="#222">Algoritmo</text>
+<text x="490" y="220" font-size="13" text-anchor="middle" fill="#555">consultas ≈ √N</text>
+<line x1="572" y1="185" x2="598" y2="185" stroke="#6b5a46" stroke-width="2.5" marker-end="url(#f)"/>
+<rect x="410" y="290" width="160" height="110" rx="10" fill="#ffffff" stroke="#2a7fa5" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="490" y="325" font-size="13" text-anchor="middle" fill="#333">Profundidad y</text>
+<text x="490" y="349" font-size="13" text-anchor="middle" fill="#333">conteo de puertas</text>
+<text x="490" y="373" font-size="13" text-anchor="middle" fill="#333">del circuito</text>
+<rect x="600" y="130" width="160" height="110" rx="12" fill="#efdcf2" stroke="#8a4aa0" stroke-width="2"/>
+<text x="680" y="165" font-size="14" text-anchor="middle" fill="#555">Etapa 4</text>
+<text x="680" y="195" font-size="16" text-anchor="middle" font-weight="bold" fill="#222">Medir y repetir</text>
+<text x="680" y="220" font-size="13" text-anchor="middle" fill="#555">estadística</text>
+<line x1="762" y1="185" x2="788" y2="185" stroke="#6b5a46" stroke-width="2.5" marker-end="url(#f)"/>
+<rect x="600" y="290" width="160" height="110" rx="10" fill="#ffffff" stroke="#8a4aa0" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="680" y="325" font-size="13" text-anchor="middle" fill="#333">Cada disparo da</text>
+<text x="680" y="349" font-size="13" text-anchor="middle" fill="#333">una sola muestra;</text>
+<text x="680" y="373" font-size="13" text-anchor="middle" fill="#333">hay que repetir</text>
+<rect x="790" y="130" width="160" height="110" rx="12" fill="#f8e3e3" stroke="#b0302a" stroke-width="2"/>
+<text x="870" y="165" font-size="14" text-anchor="middle" fill="#555">Etapa 5</text>
+<text x="870" y="195" font-size="16" text-anchor="middle" font-weight="bold" fill="#222">Leer y verificar</text>
+<text x="870" y="220" font-size="13" text-anchor="middle" fill="#555">resultado clásico</text>
+<rect x="790" y="290" width="160" height="110" rx="10" fill="#ffffff" stroke="#b0302a" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="870" y="325" font-size="13" text-anchor="middle" fill="#333">Comprobar con un</text>
+<text x="870" y="349" font-size="13" text-anchor="middle" fill="#333">verificador clásico</text>
+<text x="870" y="373" font-size="13" text-anchor="middle" fill="#333">y comparar</text>
+<text x="500" y="275" font-size="14" text-anchor="middle" fill="#6b5a46" font-weight="bold">Costo que suele quedar fuera del titular</text>
+<rect x="30" y="440" width="940" height="80" rx="12" fill="#ffffff" stroke="#c9b99f" stroke-width="2"/>
+<text x="500" y="472" font-size="15" text-anchor="middle" fill="#3a2a14" font-weight="bold">Regla de lectura: compara siempre con la mejor línea base clásica</text>
+<text x="500" y="498" font-size="13" text-anchor="middle" fill="#6b5a46">Sin el costo de cargar y de construir el oráculo, una raíz cuadrada no garantiza ventaja práctica.</text>
+</svg>

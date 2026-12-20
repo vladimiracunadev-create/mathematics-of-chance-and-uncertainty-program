@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Grover como una rotación en un plano</title>
+<desc>Plano con el estado marcado en el eje vertical y los estados no marcados en el eje horizontal. El estado inicial forma un ángulo theta con el eje horizontal y cada iteración de Grover lo gira dos veces theta hacia el estado marcado. Se muestran las posiciones tras 0, 1, 2 y 3 iteraciones para dieciséis elementos.</desc>
+<rect width="1000" height="560" fill="#f4f7fb"/>
+<text x="500" y="36" font-size="22" text-anchor="middle" font-weight="bold" fill="#1d2b3a">Grover: cada iteración gira el estado un ángulo fijo</text>
+<text x="500" y="62" font-size="14" text-anchor="middle" fill="#46586b">Ejemplo con N = 16 elementos y un solo elemento marcado</text>
+<line x1="160" y1="470" x2="490" y2="470" stroke="#444" stroke-width="2"/>
+<line x1="160" y1="470" x2="160" y2="140" stroke="#444" stroke-width="2"/>
+<path d="M460.0,470.0 A300,300 0 0 0 160.0,170.0" fill="none" stroke="#9fb3c8" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="498" y="475" font-size="13" fill="#333">no marcados</text>
+<text x="168" y="132" font-size="13" fill="#333">estado marcado</text>
+<line x1="160" y1="470" x2="450.5" y2="395.0" stroke="#7a8793" stroke-width="3"/>
+<circle cx="450.5" cy="395.0" r="6" fill="#7a8793"/>
+<line x1="160" y1="470" x2="377.9" y2="263.8" stroke="#2a7fa5" stroke-width="3"/>
+<circle cx="377.9" cy="263.8" r="6" fill="#2a7fa5"/>
+<line x1="160" y1="470" x2="250.8" y2="184.1" stroke="#c9730a" stroke-width="3"/>
+<circle cx="250.8" cy="184.1" r="6" fill="#c9730a"/>
+<line x1="160" y1="470" x2="101.0" y2="175.9" stroke="#b0302a" stroke-width="3"/>
+<circle cx="101.0" cy="175.9" r="6" fill="#b0302a"/>
+<rect x="560" y="100" width="400" height="400" rx="12" fill="#ffffff" stroke="#c5d2df" stroke-width="2"/>
+<text x="580" y="132" font-size="16" font-weight="bold" fill="#1d2b3a">Probabilidad de medir el marcado</text>
+<rect x="580" y="159" width="28" height="8" fill="#7a8793"/>
+<text x="620" y="169" font-size="15" font-weight="bold" fill="#222">0 iteraciones</text>
+<text x="620" y="191" font-size="13" fill="#46586b">ángulo 14.5° · probabilidad 0.0625</text>
+<rect x="580" y="221" width="28" height="8" fill="#2a7fa5"/>
+<text x="620" y="231" font-size="15" font-weight="bold" fill="#222">1 iteración</text>
+<text x="620" y="253" font-size="13" fill="#46586b">ángulo 43.4° · probabilidad 0.4727</text>
+<rect x="580" y="283" width="28" height="8" fill="#c9730a"/>
+<text x="620" y="293" font-size="15" font-weight="bold" fill="#222">2 iteraciones</text>
+<text x="620" y="315" font-size="13" fill="#46586b">ángulo 72.4° · probabilidad 0.9084</text>
+<rect x="580" y="345" width="28" height="8" fill="#b0302a"/>
+<text x="620" y="355" font-size="15" font-weight="bold" fill="#222">3 iteraciones</text>
+<text x="620" y="377" font-size="13" fill="#46586b">ángulo 101.3° · probabilidad 0.9613</text>
+<text x="580" y="425" font-size="13" fill="#46586b">Con 3 iteraciones se pasa casi de largo: el</text>
+<text x="580" y="445" font-size="13" fill="#46586b">ángulo supera 90° y la probabilidad baja si</text>
+<text x="580" y="465" font-size="13" fill="#46586b">se sigue iterando. Hay que parar a tiempo.</text>
+<text x="220" y="448" font-size="13" fill="#555">θ</text>
+<text x="160" y="500" font-size="13" fill="#333">sen θ = 1/√N = 1/4 → θ ≈ 14,5°</text>
+</svg>

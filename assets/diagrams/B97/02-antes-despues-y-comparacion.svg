@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 620" width="1000" height="620" font-family="sans-serif">
+<title>Antes y después con grupo de comparación</title>
+<desc>Gráfico con datos ficticios de ventas semanales de dos regiones, una con reforma y otra sin ella. La región con reforma baja ocho puntos, la de comparación baja dos, y el efecto estimado por diferencia en diferencias es de seis puntos.</desc>
+<rect width="1000" height="620" fill="#fbf8f1"/>
+<text x="500" y="38" font-size="22" text-anchor="middle" fill="#2b2b2b" font-weight="bold">¿Cuánto se debe a la reforma? Antes, después y comparación</text>
+<text x="500" y="62" font-size="14" text-anchor="middle" fill="#5a5448">Datos ficticios: índice de ventas semanales, base 100</text>
+<line x1="80" y1="470" x2="900" y2="470" stroke="#777" stroke-width="1.5"/><line x1="80" y1="80" x2="80" y2="470" stroke="#777" stroke-width="1.5"/>
+<line x1="80" y1="410" x2="900" y2="410" stroke="#ddd" stroke-dasharray="4 4"/>
+<text x="70" y="415" font-size="12" text-anchor="end" fill="#555">90</text>
+<line x1="80" y1="260" x2="900" y2="260" stroke="#ddd" stroke-dasharray="4 4"/>
+<text x="70" y="265" font-size="12" text-anchor="end" fill="#555">95</text>
+<line x1="80" y1="110" x2="900" y2="110" stroke="#ddd" stroke-dasharray="4 4"/>
+<text x="70" y="115" font-size="12" text-anchor="end" fill="#555">100</text>
+<text x="110" y="492" font-size="12" text-anchor="middle" fill="#555">Sem. 1</text>
+<text x="210" y="492" font-size="12" text-anchor="middle" fill="#555">Sem. 2</text>
+<text x="310" y="492" font-size="12" text-anchor="middle" fill="#555">Sem. 3</text>
+<text x="410" y="492" font-size="12" text-anchor="middle" fill="#555">Sem. 4</text>
+<text x="510" y="492" font-size="12" text-anchor="middle" fill="#555">Sem. 5</text>
+<text x="610" y="492" font-size="12" text-anchor="middle" fill="#555">Sem. 6</text>
+<text x="710" y="492" font-size="12" text-anchor="middle" fill="#555">Sem. 7</text>
+<text x="810" y="492" font-size="12" text-anchor="middle" fill="#555">Sem. 8</text>
+<line x1="460.0" y1="85" x2="460.0" y2="470" stroke="#a33" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="460.0" y="78" font-size="13" text-anchor="middle" fill="#a33" font-weight="bold">Reforma</text>
+<polyline points="110,110 210,80 310,140 410,110 510,350 610,380 710,320 810,350" fill="none" stroke="#c0392b" stroke-width="3"/>
+<circle cx="110" cy="110" r="4.5" fill="#c0392b"/>
+<circle cx="210" cy="80" r="4.5" fill="#c0392b"/>
+<circle cx="310" cy="140" r="4.5" fill="#c0392b"/>
+<circle cx="410" cy="110" r="4.5" fill="#c0392b"/>
+<circle cx="510" cy="350" r="4.5" fill="#c0392b"/>
+<circle cx="610" cy="380" r="4.5" fill="#c0392b"/>
+<circle cx="710" cy="320" r="4.5" fill="#c0392b"/>
+<circle cx="810" cy="350" r="4.5" fill="#c0392b"/>
+<polyline points="110,110 210,110 310,80 410,140 510,170 610,200 710,170 810,140" fill="none" stroke="#2a7ca3" stroke-width="3"/>
+<circle cx="110" cy="110" r="4.5" fill="#2a7ca3"/>
+<circle cx="210" cy="110" r="4.5" fill="#2a7ca3"/>
+<circle cx="310" cy="80" r="4.5" fill="#2a7ca3"/>
+<circle cx="410" cy="140" r="4.5" fill="#2a7ca3"/>
+<circle cx="510" cy="170" r="4.5" fill="#2a7ca3"/>
+<circle cx="610" cy="200" r="4.5" fill="#2a7ca3"/>
+<circle cx="710" cy="170" r="4.5" fill="#2a7ca3"/>
+<circle cx="810" cy="140" r="4.5" fill="#2a7ca3"/>
+<text x="828" y="378" font-size="14" fill="#c0392b" font-weight="bold">Con reforma</text>
+<text x="828" y="156" font-size="14" fill="#2a7ca3" font-weight="bold">Sin reforma</text>
+<rect x="80" y="520" width="260" height="76" rx="10" fill="#fde8e4" stroke="#c0392b" stroke-width="2"/>
+<text x="210" y="545" font-size="14" text-anchor="middle" fill="#222" font-weight="bold">Con reforma: 100 → 92</text>
+<text x="210" y="568" font-size="13" text-anchor="middle" fill="#444">cambio de menos 8 (ingenuo)</text>
+<rect x="370" y="520" width="260" height="76" rx="10" fill="#e1eff6" stroke="#2a7ca3" stroke-width="2"/>
+<text x="500" y="545" font-size="14" text-anchor="middle" fill="#222" font-weight="bold">Sin reforma: 100 → 98</text>
+<text x="500" y="568" font-size="13" text-anchor="middle" fill="#444">cambio de menos 2 (lo que pasaba igual)</text>
+<rect x="660" y="520" width="260" height="76" rx="10" fill="#e6f2e3" stroke="#3b8a3e" stroke-width="2"/>
+<text x="790" y="545" font-size="14" text-anchor="middle" fill="#222" font-weight="bold">Efecto estimado: menos 6</text>
+<text x="790" y="568" font-size="13" text-anchor="middle" fill="#444">(−8) − (−2), si hay tendencias paralelas</text>
+</svg>

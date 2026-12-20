@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Del problema a la evidencia en optimización cuántica</title>
+<desc>Flujo en seis pasos: formular el problema, convertirlo a QUBO o Ising, resolverlo con un método cuántico o híbrido, validar la solución, compararla con una línea base clásica y concluir con evidencia. Una vía paralela muestra el solver clásico que siempre se ejecuta.</desc>
+<defs><marker id="f" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="#444"/></marker></defs>
+<rect width="1000" height="560" fill="#fbf7ee"/>
+<text x="500" y="38" font-size="22" text-anchor="middle" fill="#2b2b2b" font-weight="bold">Del problema a la evidencia</text>
+<text x="500" y="64" font-size="14" text-anchor="middle" fill="#555">Cada resultado cuántico se mide contra un camino clásico</text>
+<rect x="30" y="110" width="140" height="80" rx="10" fill="#fde7c8" stroke="#c9730a" stroke-width="2"/>
+<text x="100" y="145" font-size="14" text-anchor="middle" font-weight="bold" fill="#222">1. Formular</text>
+<text x="100" y="166" font-size="12" text-anchor="middle" fill="#444">variables y objetivo</text>
+<rect x="190" y="110" width="140" height="80" rx="10" fill="#fde7c8" stroke="#c9730a" stroke-width="2"/>
+<text x="260" y="145" font-size="14" text-anchor="middle" font-weight="bold" fill="#222">2. Traducir</text>
+<text x="260" y="166" font-size="12" text-anchor="middle" fill="#444">QUBO o Ising</text>
+<rect x="350" y="110" width="140" height="80" rx="10" fill="#e9dcf7" stroke="#7a3fb0" stroke-width="2"/>
+<text x="420" y="145" font-size="14" text-anchor="middle" font-weight="bold" fill="#222">3. Resolver</text>
+<text x="420" y="166" font-size="12" text-anchor="middle" fill="#444">QAOA, annealing, VQE</text>
+<rect x="510" y="110" width="140" height="80" rx="10" fill="#e9dcf7" stroke="#7a3fb0" stroke-width="2"/>
+<text x="580" y="145" font-size="14" text-anchor="middle" font-weight="bold" fill="#222">4. Muestrear</text>
+<text x="580" y="166" font-size="12" text-anchor="middle" fill="#444">leer muchas soluciones</text>
+<rect x="670" y="110" width="140" height="80" rx="10" fill="#d6ecf5" stroke="#2a7fa5" stroke-width="2"/>
+<text x="740" y="145" font-size="14" text-anchor="middle" font-weight="bold" fill="#222">5. Validar</text>
+<text x="740" y="166" font-size="12" text-anchor="middle" fill="#444">factible y objetivo</text>
+<rect x="830" y="110" width="140" height="80" rx="10" fill="#d6ecf5" stroke="#2a7fa5" stroke-width="2"/>
+<text x="900" y="145" font-size="14" text-anchor="middle" font-weight="bold" fill="#222">6. Comparar</text>
+<text x="900" y="166" font-size="12" text-anchor="middle" fill="#444">brecha y costo total</text>
+<line x1="170" y1="150" x2="188" y2="150" stroke="#444" stroke-width="2" marker-end="url(#f)"/>
+<line x1="330" y1="150" x2="348" y2="150" stroke="#444" stroke-width="2" marker-end="url(#f)"/>
+<line x1="490" y1="150" x2="508" y2="150" stroke="#444" stroke-width="2" marker-end="url(#f)"/>
+<line x1="650" y1="150" x2="668" y2="150" stroke="#444" stroke-width="2" marker-end="url(#f)"/>
+<line x1="810" y1="150" x2="828" y2="150" stroke="#444" stroke-width="2" marker-end="url(#f)"/>
+<text x="500" y="250" font-size="14" text-anchor="middle" fill="#7a3fb0" font-weight="bold">Vía cuántica o híbrida (pasos 3 y 4)</text>
+<path d="M350 232 L650 232" stroke="#7a3fb0" stroke-width="2" fill="none"/>
+<rect x="350" y="320" width="300" height="80" rx="10" fill="#dcf1e0" stroke="#2e8b57" stroke-width="2"/>
+<text x="500" y="355" font-size="14" text-anchor="middle" font-weight="bold" fill="#222">Línea base clásica</text>
+<text x="500" y="376" font-size="12" text-anchor="middle" fill="#444">CP-SAT, búsqueda local, recocido simulado</text>
+<line x1="260" y1="190" x2="260" y2="360" stroke="#2e8b57" stroke-width="2" stroke-dasharray="6 5"/>
+<line x1="260" y1="360" x2="348" y2="360" stroke="#2e8b57" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#f)"/>
+<line x1="650" y1="360" x2="900" y2="360" stroke="#2e8b57" stroke-width="2" stroke-dasharray="6 5"/>
+<line x1="900" y1="360" x2="900" y2="192" stroke="#2e8b57" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#f)"/>
+<text x="272" y="300" font-size="12" fill="#2e8b57">mismo problema</text>
+<text x="660" y="388" font-size="12" fill="#2e8b57">misma métrica y mismo tiempo</text>
+<rect x="150" y="450" width="700" height="70" rx="10" fill="#fff" stroke="#999" stroke-width="1.5"/>
+<text x="500" y="480" font-size="14" text-anchor="middle" fill="#222" font-weight="bold">Conclusión permitida: solo lo que muestran los pasos 5 y 6</text>
+<text x="500" y="502" font-size="12.5" text-anchor="middle" fill="#444">Si no hay comparación justa, no hay afirmación de ventaja.</text>
+</svg>

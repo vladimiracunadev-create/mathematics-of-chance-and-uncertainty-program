@@ -189,29 +189,29 @@ Entra a cualquier bloque con un clic. Dentro de cada uno encontrarás las barras
 | [B83](curriculum/B83/README.md) | [Regresión simbólica](curriculum/B83/README.md) | 26 | 📘 guía de estudio + [autoevaluación](curriculum/B83/AUTOEVALUACION.md) |
 | [B84](curriculum/B84/README.md) | [IA adversarial y robustez](curriculum/B84/README.md) | 23 | 📘 guía de estudio + [autoevaluación](curriculum/B84/AUTOEVALUACION.md) |
 | [B85](curriculum/B85/README.md) | [Ciencia autónoma supervisada](curriculum/B85/README.md) | 26 | 📘 guía de estudio + [autoevaluación](curriculum/B85/AUTOEVALUACION.md) |
-| [B86](curriculum/B86/README.md) | [Fundamentos cuánticos](curriculum/B86/README.md) | 31 | 📝 ficha del bloque (guía pendiente) |
-| [B87](curriculum/B87/README.md) | [Algoritmos cuánticos](curriculum/B87/README.md) | 27 | 📝 ficha del bloque (guía pendiente) |
-| [B88](curriculum/B88/README.md) | [Optimización cuántica](curriculum/B88/README.md) | 27 | 📝 ficha del bloque (guía pendiente) |
-| [B89](curriculum/B89/README.md) | [IA cuántica](curriculum/B89/README.md) | 21 | 📝 ficha del bloque (guía pendiente) |
-| [B90](curriculum/B90/README.md) | [Aleatoriedad y futuro cuántico](curriculum/B90/README.md) | 26 | 📝 ficha del bloque (guía pendiente) |
-| [B91](curriculum/B91/README.md) | [Seguridad informática](curriculum/B91/README.md) | 27 | 📝 ficha del bloque (guía pendiente) |
-| [B92](curriculum/B92/README.md) | [Criptografía](curriculum/B92/README.md) | 27 | 📝 ficha del bloque (guía pendiente) |
-| [B93](curriculum/B93/README.md) | [Auditoría de aleatoriedad](curriculum/B93/README.md) | 27 | 📝 ficha del bloque (guía pendiente) |
-| [B94](curriculum/B94/README.md) | [Integridad y antifraude](curriculum/B94/README.md) | 27 | 📝 ficha del bloque (guía pendiente) |
-| [B95](curriculum/B95/README.md) | [Certificación y estándares](curriculum/B95/README.md) | 25 | 📝 ficha del bloque (guía pendiente) |
-| [B96](curriculum/B96/README.md) | [Derecho comparado](curriculum/B96/README.md) | 26 | 📝 ficha del bloque (guía pendiente) |
-| [B97](curriculum/B97/README.md) | [Contramedidas y política pública](curriculum/B97/README.md) | 25 | 📝 ficha del bloque (guía pendiente) |
-| [B98](curriculum/B98/README.md) | [Ética y metodología](curriculum/B98/README.md) | 26 | 📝 ficha del bloque (guía pendiente) |
-| [B99](curriculum/B99/README.md) | [Observatorio científico](curriculum/B99/README.md) | 24 | 📝 ficha del bloque (guía pendiente) |
-| [B100](curriculum/B100/README.md) | [Proyecto integrador](curriculum/B100/README.md) | 14 | 📝 ficha del bloque (guía pendiente) |
-| [B101](curriculum/B101/README.md) | [Gestión inmediata después de ganar un premio](curriculum/B101/README.md) | 32 | 📝 ficha del bloque (guía pendiente) |
-| [B102](curriculum/B102/README.md) | [Legislación, impuestos y protección jurídica internacional](curriculum/B102/README.md) | 38 | 📝 ficha del bloque (guía pendiente) |
-| [B103](curriculum/B103/README.md) | [Banca nacional, internacional y gestión financiera](curriculum/B103/README.md) | 37 | 📝 ficha del bloque (guía pendiente) |
-| [B104](curriculum/B104/README.md) | [Inversiones, preservación y crecimiento patrimonial](curriculum/B104/README.md) | 43 | 📝 ficha del bloque (guía pendiente) |
-| [B105](curriculum/B105/README.md) | [Monedas digitales, criptoactivos y custodia tecnológica](curriculum/B105/README.md) | 40 | 📝 ficha del bloque (guía pendiente) |
-| [B106](curriculum/B106/README.md) | [Seguridad personal, estafas, familia y continuidad patrimonial](curriculum/B106/README.md) | 41 | 📝 ficha del bloque (guía pendiente) |
-| [B107](curriculum/B107/README.md) | [Loterías de África y Oriente Medio](curriculum/B107/README.md) | 18 | 📝 ficha del bloque (guía pendiente) |
-| [B108](curriculum/B108/README.md) | [Cálculo científico y reproducibilidad numérica](curriculum/B108/README.md) | 22 | 📝 ficha del bloque (guía pendiente) |
+| [B86](curriculum/B86/README.md) | [Fundamentos cuánticos](curriculum/B86/README.md) | 31 | 📘 guía de estudio + [autoevaluación](curriculum/B86/AUTOEVALUACION.md) |
+| [B87](curriculum/B87/README.md) | [Algoritmos cuánticos](curriculum/B87/README.md) | 27 | 📘 guía de estudio + [autoevaluación](curriculum/B87/AUTOEVALUACION.md) |
+| [B88](curriculum/B88/README.md) | [Optimización cuántica](curriculum/B88/README.md) | 27 | 📘 guía de estudio + [autoevaluación](curriculum/B88/AUTOEVALUACION.md) |
+| [B89](curriculum/B89/README.md) | [IA cuántica](curriculum/B89/README.md) | 21 | 📘 guía de estudio + [autoevaluación](curriculum/B89/AUTOEVALUACION.md) |
+| [B90](curriculum/B90/README.md) | [Aleatoriedad y futuro cuántico](curriculum/B90/README.md) | 26 | 📘 guía de estudio + [autoevaluación](curriculum/B90/AUTOEVALUACION.md) |
+| [B91](curriculum/B91/README.md) | [Seguridad informática](curriculum/B91/README.md) | 27 | 📘 guía de estudio + [autoevaluación](curriculum/B91/AUTOEVALUACION.md) |
+| [B92](curriculum/B92/README.md) | [Criptografía](curriculum/B92/README.md) | 27 | 📘 guía de estudio + [autoevaluación](curriculum/B92/AUTOEVALUACION.md) |
+| [B93](curriculum/B93/README.md) | [Auditoría de aleatoriedad](curriculum/B93/README.md) | 27 | 📘 guía de estudio + [autoevaluación](curriculum/B93/AUTOEVALUACION.md) |
+| [B94](curriculum/B94/README.md) | [Integridad y antifraude](curriculum/B94/README.md) | 27 | 📘 guía de estudio + [autoevaluación](curriculum/B94/AUTOEVALUACION.md) |
+| [B95](curriculum/B95/README.md) | [Certificación y estándares](curriculum/B95/README.md) | 25 | 📘 guía de estudio + [autoevaluación](curriculum/B95/AUTOEVALUACION.md) |
+| [B96](curriculum/B96/README.md) | [Derecho comparado](curriculum/B96/README.md) | 26 | 📘 guía de estudio + [autoevaluación](curriculum/B96/AUTOEVALUACION.md) |
+| [B97](curriculum/B97/README.md) | [Contramedidas y política pública](curriculum/B97/README.md) | 25 | 📘 guía de estudio + [autoevaluación](curriculum/B97/AUTOEVALUACION.md) |
+| [B98](curriculum/B98/README.md) | [Ética y metodología](curriculum/B98/README.md) | 26 | 📘 guía de estudio + [autoevaluación](curriculum/B98/AUTOEVALUACION.md) |
+| [B99](curriculum/B99/README.md) | [Observatorio científico](curriculum/B99/README.md) | 24 | 📘 guía de estudio + [autoevaluación](curriculum/B99/AUTOEVALUACION.md) |
+| [B100](curriculum/B100/README.md) | [Proyecto integrador](curriculum/B100/README.md) | 14 | 📘 guía de estudio + [autoevaluación](curriculum/B100/AUTOEVALUACION.md) |
+| [B101](curriculum/B101/README.md) | [Gestión inmediata después de ganar un premio](curriculum/B101/README.md) | 32 | 📘 guía de estudio + [autoevaluación](curriculum/B101/AUTOEVALUACION.md) |
+| [B102](curriculum/B102/README.md) | [Legislación, impuestos y protección jurídica internacional](curriculum/B102/README.md) | 38 | 📘 guía de estudio + [autoevaluación](curriculum/B102/AUTOEVALUACION.md) |
+| [B103](curriculum/B103/README.md) | [Banca nacional, internacional y gestión financiera](curriculum/B103/README.md) | 37 | 📘 guía de estudio + [autoevaluación](curriculum/B103/AUTOEVALUACION.md) |
+| [B104](curriculum/B104/README.md) | [Inversiones, preservación y crecimiento patrimonial](curriculum/B104/README.md) | 43 | 📘 guía de estudio + [autoevaluación](curriculum/B104/AUTOEVALUACION.md) |
+| [B105](curriculum/B105/README.md) | [Monedas digitales, criptoactivos y custodia tecnológica](curriculum/B105/README.md) | 40 | 📘 guía de estudio + [autoevaluación](curriculum/B105/AUTOEVALUACION.md) |
+| [B106](curriculum/B106/README.md) | [Seguridad personal, estafas, familia y continuidad patrimonial](curriculum/B106/README.md) | 41 | 📘 guía de estudio + [autoevaluación](curriculum/B106/AUTOEVALUACION.md) |
+| [B107](curriculum/B107/README.md) | [Loterías de África y Oriente Medio](curriculum/B107/README.md) | 18 | 📘 guía de estudio + [autoevaluación](curriculum/B107/AUTOEVALUACION.md) |
+| [B108](curriculum/B108/README.md) | [Cálculo científico y reproducibilidad numérica](curriculum/B108/README.md) | 22 | 📘 guía de estudio + [autoevaluación](curriculum/B108/AUTOEVALUACION.md) |
 <!-- bloques:fin -->
 
 ## 🧭 Mapa del programa

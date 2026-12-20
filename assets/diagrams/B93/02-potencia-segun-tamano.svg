@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" width="900" height="540" font-family="sans-serif">
+<title>La potencia de una prueba crece con el tamaño de la muestra</title>
+<desc>Gráfico de barras: probabilidad de detectar un sesgo del uno por ciento en la frecuencia de unos (probabilidad 0,51 en lugar de 0,50) con una prueba de nivel 0,05, para mil, diez mil y cien mil bits. Las potencias son aproximadamente 0,10, 0,52 y 1,00.</desc>
+<rect width="900" height="540" fill="#fbf8f1"/>
+<text x="450" y="38" font-size="21" text-anchor="middle" fill="#2b2b2b" font-weight="bold">Una prueba solo ve lo que su muestra permite ver</text>
+<text x="450" y="66" font-size="14" text-anchor="middle" fill="#555">Probabilidad de detectar que los unos tienen frecuencia 0,51 en lugar de 0,50 (nivel 0,05)</text>
+<line x1="120" y1="420" x2="820" y2="420" stroke="#d6d0c0" stroke-width="1"/>
+<text x="108" y="425" font-size="13" text-anchor="end" fill="#555">0</text>
+<line x1="120" y1="350.0" x2="820" y2="350.0" stroke="#d6d0c0" stroke-width="1"/>
+<text x="108" y="355.0" font-size="13" text-anchor="end" fill="#555">0,25</text>
+<line x1="120" y1="280.0" x2="820" y2="280.0" stroke="#d6d0c0" stroke-width="1"/>
+<text x="108" y="285.0" font-size="13" text-anchor="end" fill="#555">0,5</text>
+<line x1="120" y1="210.0" x2="820" y2="210.0" stroke="#d6d0c0" stroke-width="1"/>
+<text x="108" y="215.0" font-size="13" text-anchor="end" fill="#555">0,75</text>
+<line x1="120" y1="140.0" x2="820" y2="140.0" stroke="#d6d0c0" stroke-width="1"/>
+<text x="108" y="145.0" font-size="13" text-anchor="end" fill="#555">1,0</text>
+<text x="30" y="270" font-size="13" fill="#555" transform="rotate(-90 30 270)" text-anchor="middle">Potencia (probabilidad de detectar)</text>
+<rect x="190" y="392.84" width="120" height="27.16" fill="#4f8fba" stroke="#1d5a82" stroke-width="2"/>
+<text x="250" y="382.84" font-size="16" text-anchor="middle" fill="#1d3a50" font-weight="bold">0,10</text>
+<text x="250" y="446" font-size="14" text-anchor="middle" fill="#222">1.000 bits</text>
+<rect x="410" y="275.52" width="120" height="144.48000000000002" fill="#4f8fba" stroke="#1d5a82" stroke-width="2"/>
+<text x="470" y="265.52" font-size="16" text-anchor="middle" fill="#1d3a50" font-weight="bold">0,52</text>
+<text x="470" y="446" font-size="14" text-anchor="middle" fill="#222">10.000 bits</text>
+<rect x="630" y="140.0" width="120" height="280.0" fill="#4f8fba" stroke="#1d5a82" stroke-width="2"/>
+<text x="690" y="130.0" font-size="16" text-anchor="middle" fill="#1d3a50" font-weight="bold">1,00</text>
+<text x="690" y="446" font-size="14" text-anchor="middle" fill="#222">100.000 bits</text>
+<line x1="120" y1="406.0" x2="820" y2="406.0" stroke="#b03a2e" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="822" y="398.0" font-size="12" fill="#b03a2e" text-anchor="end">Nivel 0,05: falsas alarmas</text>
+<line x1="120" y1="420" x2="820" y2="420" stroke="#333" stroke-width="2"/>
+<text x="450" y="486" font-size="14" text-anchor="middle" fill="#333">Con pocos bits, un generador defectuoso suele aprobar: no haber detectado nada no prueba que no haya nada.</text>
+<text x="450" y="510" font-size="12" text-anchor="middle" fill="#666">Cálculo con la aproximación normal de la prueba de frecuencia, bilateral. Datos sintéticos.</text>
+</svg>
