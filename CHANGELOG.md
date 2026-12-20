@@ -27,6 +27,12 @@
 
 Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). El proyecto permanece en **0.1.0** durante la construcción inicial: las ampliaciones se registran dentro de esta versión mientras no se autorice un nuevo número.
 
+## Sin publicar (sigue en 0.1.0)
+
+- **Guía de estudio de los 108 bloques** (`curriculum/Bxx/README.md`): más de 5.000 palabras cada una (983.839 en total; la menor tiene 5.644), 2 SVG originales por bloque, ejemplos con cifras comprobadas, glosario bilingüe y autoevaluación (`AUTOEVALUACION.md`, al menos 10 preguntas con respuesta). Validadas con `scripts/validate_block.py`; sin revisión humana independiente.
+- **Navegación entre bloques** (anterior · todos los bloques · README principal · siguiente) e índice de los 108 bloques en el README principal.
+- `docs/guia-redaccion-bloque.md`, `scripts/validate_block.py`, `scripts/build_block_readmes.py`, `tests/test_validate_block.py` y un paso nuevo del CI que valida los bloques.
+
 ## 0.1.0 — Base inicial
 
 ### Añadido

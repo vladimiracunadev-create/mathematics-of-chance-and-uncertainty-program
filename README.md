@@ -99,7 +99,7 @@ flowchart TD
 
 ## 📚 Los 108 bloques
 
-Entra a cualquier bloque con un clic. Dentro de cada uno encontrarás las barras **← bloque anterior · todos los bloques · README principal · bloque siguiente →** arriba y abajo, para recorrer el programa sin volver aquí. Los bloques con 📘 ya tienen su guía de estudio completa (más de 5.000 palabras, diagramas y autoevaluación); los 📝 tienen la ficha del bloque y su guía está en redacción.
+Entra a cualquier bloque con un clic. Dentro de cada uno encontrarás las barras **← bloque anterior · todos los bloques · README principal · bloque siguiente →** arriba y abajo, para recorrer el programa sin volver aquí. Los 108 bloques tienen su **guía de estudio** (📘: más de 5.000 palabras, explicación paso a paso, diagramas SVG, ejemplos comprobados y autoevaluación). Ojo: la guía explica el *tema del bloque*; las clases individuales siguen siendo fichas, salvo las 5 ya desarrolladas.
 
 <!-- bloques:inicio -->
 | Bloque | Tema | Clases previstas | Contenido |
