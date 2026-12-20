@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 600" width="1000" height="600" font-family="sans-serif">
+<title>Comandos, eventos y vistas de lectura</title>
+<desc>Flujo en que un cliente envía un comando con clave de idempotencia, el modelo de escritura registra un evento, un canal lo reparte a varias vistas de lectura que se actualizan con retraso, y el cliente consulta esas vistas.</desc>
+<rect width="1000" height="600" fill="#fbf8f2"/>
+<defs><marker id="g" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#4a4a4a"/></marker></defs>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#2b2b2b" font-weight="bold">Comandos, eventos y lecturas</text>
+<text x="500" y="72" font-size="15" text-anchor="middle" fill="#5a5a5a">Escribir y leer siguen caminos distintos; las vistas se ponen al día con un pequeño retraso</text>
+<rect x="40" y="200" width="150" height="90" rx="12" fill="#e3ecf9" stroke="#3b6fb0" stroke-width="2"/>
+<text x="115" y="238" font-size="17" text-anchor="middle" fill="#143a66" font-weight="bold">Cliente</text>
+<text x="115" y="262" font-size="13" text-anchor="middle" fill="#2d4a6b">envía una orden</text>
+<rect x="260" y="200" width="190" height="90" rx="12" fill="#fff0d2" stroke="#c9840a" stroke-width="2"/>
+<text x="355" y="232" font-size="17" text-anchor="middle" fill="#6b4300" font-weight="bold">Comando</text>
+<text x="355" y="256" font-size="13" text-anchor="middle" fill="#6b5320">con clave única</text>
+<text x="355" y="274" font-size="13" text-anchor="middle" fill="#6b5320">(idempotencia)</text>
+<rect x="520" y="200" width="190" height="90" rx="12" fill="#e0f2e9" stroke="#2f8a5b" stroke-width="2"/>
+<text x="615" y="232" font-size="17" text-anchor="middle" fill="#14532d" font-weight="bold">Escritura</text>
+<text x="615" y="256" font-size="13" text-anchor="middle" fill="#2d5a41">valida y guarda</text>
+<text x="615" y="274" font-size="13" text-anchor="middle" fill="#2d5a41">un evento</text>
+<rect x="780" y="200" width="190" height="90" rx="12" fill="#f3e3f5" stroke="#8b3f9e" stroke-width="2"/>
+<text x="875" y="232" font-size="17" text-anchor="middle" fill="#4d1a5c" font-weight="bold">Canal de eventos</text>
+<text x="875" y="256" font-size="13" text-anchor="middle" fill="#5c3a68">reparte copias</text>
+<text x="875" y="274" font-size="13" text-anchor="middle" fill="#5c3a68">a quien escucha</text>
+<path d="M190 245 L254 245" stroke="#4a4a4a" stroke-width="2.5" fill="none" marker-end="url(#g)"/>
+<path d="M450 245 L514 245" stroke="#4a4a4a" stroke-width="2.5" fill="none" marker-end="url(#g)"/>
+<path d="M710 245 L774 245" stroke="#4a4a4a" stroke-width="2.5" fill="none" marker-end="url(#g)"/>
+<rect x="560" y="400" width="190" height="80" rx="12" fill="#ffffff" stroke="#7a8a9a" stroke-width="2"/>
+<text x="655" y="432" font-size="16" text-anchor="middle" fill="#2b3a4a" font-weight="bold">Vista de saldos</text>
+<text x="655" y="456" font-size="13" text-anchor="middle" fill="#4a5a6a">lectura rápida</text>
+<rect x="790" y="400" width="190" height="80" rx="12" fill="#ffffff" stroke="#7a8a9a" stroke-width="2"/>
+<text x="885" y="432" font-size="16" text-anchor="middle" fill="#2b3a4a" font-weight="bold">Vista de informes</text>
+<text x="885" y="456" font-size="13" text-anchor="middle" fill="#4a5a6a">agregados para análisis</text>
+<path d="M850 290 L705 392" stroke="#8b3f9e" stroke-width="2.5" stroke-dasharray="7 5" fill="none" marker-end="url(#g)"/>
+<path d="M890 290 L890 392" stroke="#8b3f9e" stroke-width="2.5" stroke-dasharray="7 5" fill="none" marker-end="url(#g)"/>
+<text x="780" y="355" font-size="13" fill="#5c3a68">retraso: lectura</text>
+<text x="780" y="373" font-size="13" fill="#5c3a68">no siempre al día</text>
+<path d="M560 440 L130 440 L130 296" stroke="#3b6fb0" stroke-width="2.5" fill="none" marker-end="url(#g)"/>
+<text x="340" y="428" font-size="13" text-anchor="middle" fill="#143a66">el cliente consulta aquí</text>
+<rect x="40" y="520" width="930" height="52" rx="10" fill="#fff8e1" stroke="#d9b64a" stroke-width="1.5"/>
+<text x="505" y="552" font-size="14" text-anchor="middle" fill="#5a4a10">Si la respuesta se pierde y el cliente repite la orden, la misma clave evita aplicarla dos veces</text>
+</svg>

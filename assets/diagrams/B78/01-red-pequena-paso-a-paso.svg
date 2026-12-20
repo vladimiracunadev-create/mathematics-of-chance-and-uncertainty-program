@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 600" width="1000" height="600" font-family="sans-serif">
+<title>Una red neuronal diminuta, paso a paso</title>
+<desc>Red de dos entradas, dos neuronas ocultas con activación ReLU y una salida con sigmoide. Muestra los pesos, los valores calculados en el pase hacia delante (probabilidad 0,343 y pérdida 1,070) y la señal de error que vuelve hacia atrás en la retropropagación.</desc>
+<rect width="1000" height="600" fill="#fbfaf5"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" font-weight="bold" fill="#2b2b2b">Una red neuronal diminuta, paso a paso</text>
+<text x="500" y="72" font-size="15" text-anchor="middle" fill="#555">Ejemplo con números inventados: entrada (1, 2) y etiqueta verdadera 1</text>
+<g stroke="#7a8aa8" stroke-width="2.5" fill="none">
+<line x1="150" y1="200" x2="430" y2="200"/>
+<line x1="150" y1="200" x2="430" y2="380"/>
+<line x1="150" y1="380" x2="430" y2="200"/>
+<line x1="150" y1="380" x2="430" y2="380"/>
+<line x1="470" y1="200" x2="730" y2="290"/>
+<line x1="470" y1="380" x2="730" y2="290"/>
+</g>
+<g font-size="14" text-anchor="middle" fill="#234">
+<rect x="262" y="172" width="50" height="22" fill="#fbfaf5"/><text x="287" y="189">0,5</text>
+<rect x="196" y="238" width="50" height="22" fill="#fbfaf5"/><text x="221" y="255">1,5</text>
+<rect x="196" y="318" width="50" height="22" fill="#fbfaf5"/><text x="221" y="335">−1,0</text>
+<rect x="262" y="390" width="50" height="22" fill="#fbfaf5"/><text x="287" y="407">0,5</text>
+<rect x="560" y="212" width="50" height="22" fill="#fbfaf5"/><text x="585" y="229">1,0</text>
+<rect x="560" y="316" width="50" height="22" fill="#fbfaf5"/><text x="585" y="333">−0,5</text>
+</g>
+<circle cx="130" cy="200" r="30" fill="#e8eef9" stroke="#4a6fa5" stroke-width="3"/>
+<circle cx="130" cy="380" r="30" fill="#e8eef9" stroke="#4a6fa5" stroke-width="3"/>
+<circle cx="450" cy="200" r="34" fill="#fff4dc" stroke="#c9730a" stroke-width="3"/>
+<circle cx="450" cy="380" r="34" fill="#fff4dc" stroke="#c9730a" stroke-width="3"/>
+<circle cx="750" cy="290" r="38" fill="#e6f4ea" stroke="#1b6e3c" stroke-width="3"/>
+<g font-size="17" text-anchor="middle" fill="#222" font-weight="bold">
+<text x="130" y="206">x₁ = 1</text><text x="130" y="386">x₂ = 2</text>
+<text x="450" y="206">h₁ = 0</text><text x="450" y="386">h₂ = 1,5</text>
+<text x="750" y="296">p = 0,343</text>
+</g>
+<g font-size="14" text-anchor="middle" fill="#444">
+<text x="130" y="250">entradas</text>
+<text x="450" y="148">neurona oculta 1</text><text x="450" y="166">suma z = −1,5 → ReLU → 0</text>
+<text x="450" y="436">neurona oculta 2</text><text x="450" y="454">suma z = 1,5 → ReLU → 1,5</text>
+<text x="750" y="232">salida (sigmoide)</text><text x="750" y="350">suma o = −0,65</text>
+</g>
+<rect x="60" y="490" width="880" height="84" rx="12" fill="#ffffff" stroke="#bbb" stroke-width="2"/>
+<text x="80" y="520" font-size="15" fill="#333">Pase hacia delante: la pérdida vale −ln(0,343) = 1,070, un error grande porque la etiqueta es 1.</text>
+<text x="80" y="546" font-size="15" fill="#b3261e">Retropropagación: la señal de error p − y = −0,657 vuelve hacia atrás y reparte culpas por la regla de la cadena.</text>
+<text x="80" y="566" font-size="13" fill="#666">Tras un paso con tasa 0,5 la probabilidad sube a 0,605 y la pérdida baja a 0,503.</text>
+<path d="M 830 270 C 830 205 600 120 470 150" stroke="#b3261e" stroke-width="2.5" fill="none" stroke-dasharray="7 5"/>
+<polygon points="470,150 484,141 484,159" fill="#b3261e"/>
+<text x="840" y="228" font-size="13" fill="#b3261e">error hacia atrás</text>
+</svg>

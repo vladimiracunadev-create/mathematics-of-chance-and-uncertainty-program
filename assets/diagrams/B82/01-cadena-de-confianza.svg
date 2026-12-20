@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 520" width="1000" height="520" font-family="sans-serif">
+<title>La cadena de confianza de una prueba formal</title>
+<desc>Esquema de cinco etapas: idea o enunciado en lenguaje natural, formalización, búsqueda de la prueba por una persona, una táctica o un modelo de IA, comprobación por el núcleo verificador y aceptación. Se marca que el verificador comprueba la prueba pero no que el enunciado formal diga lo que se quería decir.</desc>
+<defs><marker id="f" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#444"/></marker></defs>
+<rect width="1000" height="520" fill="#f6f3ea"/>
+<text x="500" y="40" font-size="22" text-anchor="middle" font-weight="bold" fill="#222">De una idea a una prueba aceptada</text>
+<text x="500" y="68" font-size="14" text-anchor="middle" fill="#555">Cada flecha es un paso donde puede fallar algo distinto</text>
+<rect x="30" y="130" width="160" height="100" rx="10" fill="#ffe9c9" stroke="#c9730a" stroke-width="2"/>
+<text x="110" y="168" font-size="14" text-anchor="middle" font-weight="bold" fill="#222">1. Enunciado</text>
+<text x="110" y="192" font-size="12" text-anchor="middle" fill="#444">en lenguaje</text>
+<text x="110" y="209" font-size="12" text-anchor="middle" fill="#444">natural</text>
+<rect x="225" y="130" width="160" height="100" rx="10" fill="#ffe9c9" stroke="#c9730a" stroke-width="2"/>
+<text x="305" y="168" font-size="14" text-anchor="middle" font-weight="bold" fill="#222">2. Formalización</text>
+<text x="305" y="192" font-size="12" text-anchor="middle" fill="#444">definiciones y</text>
+<text x="305" y="209" font-size="12" text-anchor="middle" fill="#444">tipo del teorema</text>
+<rect x="420" y="130" width="160" height="100" rx="10" fill="#d6ecf5" stroke="#2a7fa5" stroke-width="2"/>
+<text x="500" y="168" font-size="14" text-anchor="middle" font-weight="bold" fill="#222">3. Búsqueda</text>
+<text x="500" y="192" font-size="12" text-anchor="middle" fill="#444">persona, tácticas,</text>
+<text x="500" y="209" font-size="12" text-anchor="middle" fill="#444">solver o modelo</text>
+<rect x="615" y="130" width="160" height="100" rx="10" fill="#d9f0dc" stroke="#2e8b57" stroke-width="2"/>
+<text x="695" y="168" font-size="14" text-anchor="middle" font-weight="bold" fill="#222">4. Núcleo</text>
+<text x="695" y="192" font-size="12" text-anchor="middle" fill="#444">pequeño verificador</text>
+<text x="695" y="209" font-size="12" text-anchor="middle" fill="#444">comprueba cada paso</text>
+<rect x="810" y="130" width="160" height="100" rx="10" fill="#d9f0dc" stroke="#2e8b57" stroke-width="2"/>
+<text x="890" y="168" font-size="14" text-anchor="middle" font-weight="bold" fill="#222">5. Aceptada</text>
+<text x="890" y="192" font-size="12" text-anchor="middle" fill="#444">la prueba es</text>
+<text x="890" y="209" font-size="12" text-anchor="middle" fill="#444">válida</text>
+<line x1="190" y1="180" x2="222" y2="180" stroke="#444" stroke-width="2" marker-end="url(#f)"/>
+<line x1="385" y1="180" x2="417" y2="180" stroke="#444" stroke-width="2" marker-end="url(#f)"/>
+<line x1="580" y1="180" x2="612" y2="180" stroke="#444" stroke-width="2" marker-end="url(#f)"/>
+<line x1="775" y1="180" x2="807" y2="180" stroke="#444" stroke-width="2" marker-end="url(#f)"/>
+<rect x="225" y="290" width="160" height="70" rx="8" fill="#fde0e0" stroke="#b03030" stroke-width="2"/>
+<text x="305" y="320" font-size="13" text-anchor="middle" font-weight="bold" fill="#7a1f1f">Riesgo humano</text>
+<text x="305" y="340" font-size="12" text-anchor="middle" fill="#7a1f1f">el enunciado no dice lo querido</text>
+<line x1="305" y1="232" x2="305" y2="287" stroke="#b03030" stroke-width="2" stroke-dasharray="5 4"/>
+<rect x="420" y="290" width="160" height="70" rx="8" fill="#eef0f2" stroke="#666" stroke-width="2"/>
+<text x="500" y="320" font-size="13" text-anchor="middle" font-weight="bold" fill="#333">Puede equivocarse</text>
+<text x="500" y="340" font-size="12" text-anchor="middle" fill="#333">no se le exige fiabilidad</text>
+<line x1="500" y1="232" x2="500" y2="287" stroke="#666" stroke-width="2" stroke-dasharray="5 4"/>
+<rect x="615" y="290" width="355" height="70" rx="8" fill="#eaf6ec" stroke="#2e8b57" stroke-width="2"/>
+<text x="792" y="320" font-size="13" text-anchor="middle" font-weight="bold" fill="#1d5a38">Lo que se confía a la máquina</text>
+<text x="792" y="340" font-size="12" text-anchor="middle" fill="#1d5a38">que cada paso sigue las reglas de la lógica</text>
+<line x1="695" y1="232" x2="695" y2="287" stroke="#2e8b57" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="500" y="430" font-size="14" text-anchor="middle" fill="#222" font-weight="bold">El verificador garantiza la prueba, no la fidelidad de la formalización.</text>
+<text x="500" y="458" font-size="13" text-anchor="middle" fill="#555">Por eso hay que leer el enunciado formal con tanto cuidado como una prueba.</text>
+</svg>

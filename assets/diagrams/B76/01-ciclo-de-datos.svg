@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 520" width="1000" height="520" font-family="sans-serif">
+<title>Cómo se reparten los datos en un proyecto de aprendizaje automático</title>
+<desc>Una barra dividida en tres tramos (entrenamiento, validación y prueba) con flechas que indican para qué sirve cada tramo: ajustar parámetros, elegir modelo e hiperparámetros, y dar la nota final una sola vez.</desc>
+<rect width="1000" height="520" fill="#fbfaf5"/>
+<text x="500" y="40" font-size="22" text-anchor="middle" font-weight="bold" fill="#2b2b2b">Tres porciones de datos, tres trabajos distintos</text>
+<text x="500" y="70" font-size="15" text-anchor="middle" fill="#555">Reparto de ejemplo (60 % - 20 % - 20 %); lo importante es la separación, no los porcentajes</text>
+<rect x="60" y="110" width="480" height="80" rx="6" fill="#f2c36b" stroke="#8a5a00" stroke-width="2"/>
+<rect x="540" y="110" width="200" height="80" rx="6" fill="#8fc1e8" stroke="#1d5f8f" stroke-width="2"/>
+<rect x="740" y="110" width="200" height="80" rx="6" fill="#a9d8a6" stroke="#25692b" stroke-width="2"/>
+<text x="300" y="158" font-size="22" text-anchor="middle" font-weight="bold" fill="#3a2600">Entrenamiento</text>
+<text x="640" y="158" font-size="22" text-anchor="middle" font-weight="bold" fill="#0f3550">Validación</text>
+<text x="840" y="158" font-size="22" text-anchor="middle" font-weight="bold" fill="#173f1b">Prueba</text>
+<line x1="300" y1="196" x2="300" y2="260" stroke="#8a5a00" stroke-width="3"/>
+<polygon points="300,270 292,255 308,255" fill="#8a5a00"/>
+<line x1="640" y1="196" x2="640" y2="260" stroke="#1d5f8f" stroke-width="3"/>
+<polygon points="640,270 632,255 648,255" fill="#1d5f8f"/>
+<line x1="840" y1="196" x2="840" y2="260" stroke="#25692b" stroke-width="3"/>
+<polygon points="840,270 832,255 848,255" fill="#25692b"/>
+<rect x="60" y="280" width="480" height="150" rx="8" fill="#fff6e0" stroke="#8a5a00" stroke-width="1.5"/>
+<text x="300" y="312" font-size="17" text-anchor="middle" font-weight="bold" fill="#3a2600">El modelo aprende aquí</text>
+<text x="300" y="342" font-size="15" text-anchor="middle" fill="#3a2600">Se ajustan los parámetros:</text>
+<text x="300" y="364" font-size="15" text-anchor="middle" fill="#3a2600">pendientes, umbrales, pesos.</text>
+<text x="300" y="394" font-size="15" text-anchor="middle" fill="#3a2600">Aquí el error siempre luce bien.</text>
+<rect x="540" y="280" width="200" height="150" rx="8" fill="#eaf4fb" stroke="#1d5f8f" stroke-width="1.5"/>
+<text x="640" y="312" font-size="17" text-anchor="middle" font-weight="bold" fill="#0f3550">Tú decides aquí</text>
+<text x="640" y="342" font-size="14" text-anchor="middle" fill="#0f3550">Qué modelo, qué</text>
+<text x="640" y="362" font-size="14" text-anchor="middle" fill="#0f3550">hiperparámetros, qué</text>
+<text x="640" y="382" font-size="14" text-anchor="middle" fill="#0f3550">variables conservar.</text>
+<rect x="760" y="280" width="200" height="150" rx="8" fill="#eef8ec" stroke="#25692b" stroke-width="1.5"/>
+<text x="860" y="312" font-size="17" text-anchor="middle" font-weight="bold" fill="#173f1b">La nota final</text>
+<text x="860" y="342" font-size="14" text-anchor="middle" fill="#173f1b">Se usa una sola vez,</text>
+<text x="860" y="362" font-size="14" text-anchor="middle" fill="#173f1b">al terminar. Si la</text>
+<text x="860" y="382" font-size="14" text-anchor="middle" fill="#173f1b">miras para decidir,</text>
+<text x="860" y="402" font-size="14" text-anchor="middle" fill="#173f1b">deja de ser neutral.</text>
+<text x="500" y="474" font-size="16" text-anchor="middle" fill="#7a1f1f" font-weight="bold">Regla de oro: lo que decide no puede ser lo que evalúa.</text>
+<text x="500" y="500" font-size="14" text-anchor="middle" fill="#555">Con pocos datos se sustituye la validación por validación cruzada (clase B76-C35).</text>
+</svg>

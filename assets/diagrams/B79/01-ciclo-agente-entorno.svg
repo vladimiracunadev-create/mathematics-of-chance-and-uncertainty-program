@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>El ciclo agente-entorno del aprendizaje por refuerzo</title>
+<desc>Esquema del bucle de interacción: el agente observa el estado y la recompensa, elige una acción según su política, el entorno responde con un nuevo estado y una nueva recompensa, y el agente actualiza su estimación de valor.</desc>
+<rect width="1000" height="560" fill="#f4f7fb"/>
+<defs><marker id="f" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="#35506b"/></marker></defs>
+<text x="500" y="40" font-size="23" text-anchor="middle" font-weight="bold" fill="#1d2d3e">El ciclo de decisión: observar, actuar, recibir, aprender</text>
+<text x="500" y="70" font-size="14" text-anchor="middle" fill="#4a5a6a">Cada vuelta del ciclo es un paso de tiempo t; el aprendizaje ocurre repitiendo muchas vueltas</text>
+<rect x="90" y="130" width="280" height="190" rx="14" fill="#dff0e3" stroke="#2f7d4a" stroke-width="2.5"/>
+<text x="230" y="168" font-size="20" text-anchor="middle" font-weight="bold" fill="#1d4a2d">Agente</text>
+<text x="230" y="202" font-size="14" text-anchor="middle" fill="#234">Política: cómo elige la acción</text>
+<text x="230" y="228" font-size="14" text-anchor="middle" fill="#234">Valor: cuánto espera ganar</text>
+<text x="230" y="254" font-size="14" text-anchor="middle" fill="#234">Regla de actualización</text>
+<text x="230" y="290" font-size="13" text-anchor="middle" fill="#456">(lo que se aprende)</text>
+<rect x="630" y="130" width="280" height="190" rx="14" fill="#fde8d2" stroke="#c9730a" stroke-width="2.5"/>
+<text x="770" y="168" font-size="20" text-anchor="middle" font-weight="bold" fill="#6a3a05">Entorno</text>
+<text x="770" y="202" font-size="14" text-anchor="middle" fill="#432">Simulador neutral y sintético</text>
+<text x="770" y="228" font-size="14" text-anchor="middle" fill="#432">Reglas de transición (azar)</text>
+<text x="770" y="254" font-size="14" text-anchor="middle" fill="#432">Función de recompensa</text>
+<text x="770" y="290" font-size="13" text-anchor="middle" fill="#654">(lo que no controla el agente)</text>
+<path d="M370 175 L630 175" stroke="#35506b" stroke-width="2.5" fill="none" marker-end="url(#f)"/>
+<text x="500" y="162" font-size="15" text-anchor="middle" font-weight="bold" fill="#1d2d3e">acción a(t)</text>
+<path d="M630 255 L370 255" stroke="#35506b" stroke-width="2.5" fill="none" marker-end="url(#f)"/>
+<text x="500" y="243" font-size="15" text-anchor="middle" font-weight="bold" fill="#1d2d3e">estado s(t+1)</text>
+<text x="500" y="285" font-size="15" text-anchor="middle" font-weight="bold" fill="#1d2d3e">recompensa r(t+1)</text>
+<rect x="90" y="380" width="820" height="130" rx="12" fill="#ffffff" stroke="#9bb0c4" stroke-width="1.5"/>
+<text x="500" y="412" font-size="16" text-anchor="middle" font-weight="bold" fill="#1d2d3e">Lo que se maximiza: el retorno descontado</text>
+<text x="500" y="442" font-size="15" text-anchor="middle" fill="#234">G = r1 + γ·r2 + γ²·r3 + …   con 0 ≤ γ ≤ 1</text>
+<text x="500" y="472" font-size="14" text-anchor="middle" fill="#456">γ (gamma) es el factor de descuento: cuanto menor, más pesa el presente</text>
+<text x="500" y="496" font-size="14" text-anchor="middle" fill="#456">Un entorno aleatorio no se predice: se estima el promedio de muchas vueltas</text>
+</svg>

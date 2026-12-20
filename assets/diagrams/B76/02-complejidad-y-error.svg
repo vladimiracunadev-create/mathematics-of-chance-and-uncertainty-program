@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 540" width="1000" height="540" font-family="sans-serif">
+<title>Complejidad del modelo y error: subajuste y sobreajuste</title>
+<desc>Gráfico esquemático con la complejidad del modelo en el eje horizontal y el error en el vertical. La curva de entrenamiento baja siempre; la de validación baja y luego sube. Se marcan las zonas de subajuste, punto razonable y sobreajuste. Es una ilustración cualitativa, sin datos reales.</desc>
+<rect width="1000" height="540" fill="#fbfaf5"/>
+<text x="500" y="38" font-size="22" text-anchor="middle" font-weight="bold" fill="#2b2b2b">Más complejo no siempre es mejor</text>
+<text x="500" y="64" font-size="14" text-anchor="middle" fill="#555">Ilustración cualitativa: la forma de las curvas es típica, no corresponde a un conjunto de datos concreto</text>
+<rect x="110" y="100" width="260" height="330" fill="#fdecea" opacity="0.7"/>
+<rect x="370" y="100" width="200" height="330" fill="#eaf6ea" opacity="0.8"/>
+<rect x="570" y="100" width="320" height="330" fill="#fdecea" opacity="0.7"/>
+<line x1="110" y1="430" x2="890" y2="430" stroke="#333" stroke-width="2.5"/>
+<line x1="110" y1="100" x2="110" y2="430" stroke="#333" stroke-width="2.5"/>
+<path d="M 110 190 C 250 260, 350 330, 460 360 S 760 405, 890 415" fill="none" stroke="#c9730a" stroke-width="4"/>
+<path d="M 110 195 C 220 290, 320 300, 470 290 S 690 250, 890 175" fill="none" stroke="#1d5f8f" stroke-width="4"/>
+<line x1="470" y1="100" x2="470" y2="430" stroke="#25692b" stroke-width="2" stroke-dasharray="7 6"/>
+<text x="240" y="132" font-size="18" text-anchor="middle" font-weight="bold" fill="#7a1f1f">Subajuste</text>
+<text x="240" y="154" font-size="13" text-anchor="middle" fill="#7a1f1f">el modelo es muy simple</text>
+<text x="470" y="132" font-size="18" text-anchor="middle" font-weight="bold" fill="#25692b">Zona razonable</text>
+<text x="730" y="132" font-size="18" text-anchor="middle" font-weight="bold" fill="#7a1f1f">Sobreajuste</text>
+<text x="730" y="154" font-size="13" text-anchor="middle" fill="#7a1f1f">memoriza el ruido</text>
+<text x="750" y="398" font-size="15" fill="#c9730a" font-weight="bold">Error de entrenamiento</text>
+<text x="640" y="222" font-size="15" fill="#1d5f8f" font-weight="bold">Error de validación</text>
+<text x="500" y="482" font-size="16" text-anchor="middle" fill="#333">Complejidad del modelo (más variables, más profundidad, menos regularización)</text>
+<text x="50" y="270" font-size="16" text-anchor="middle" fill="#333" transform="rotate(-90 50 270)">Error</text>
+<text x="500" y="514" font-size="14" text-anchor="middle" fill="#555">El mejor modelo es el de menor error de validación, no el de menor error de entrenamiento.</text>
+</svg>

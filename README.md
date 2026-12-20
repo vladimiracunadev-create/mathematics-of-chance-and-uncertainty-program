@@ -172,23 +172,23 @@ Entra a cualquier bloque con un clic. Dentro de cada uno encontrarás las barras
 | [B66](curriculum/B66/README.md) | [Psicología del azar](curriculum/B66/README.md) | 23 | 📘 guía de estudio + [autoevaluación](curriculum/B66/AUTOEVALUACION.md) |
 | [B67](curriculum/B67/README.md) | [Economía conductual](curriculum/B67/README.md) | 24 | 📘 guía de estudio + [autoevaluación](curriculum/B67/AUTOEVALUACION.md) |
 | [B68](curriculum/B68/README.md) | [Psicometría](curriculum/B68/README.md) | 27 | 📘 guía de estudio + [autoevaluación](curriculum/B68/AUTOEVALUACION.md) |
-| [B69](curriculum/B69/README.md) | [Diseño digital responsable](curriculum/B69/README.md) | 23 | 📝 ficha del bloque (guía pendiente) |
-| [B70](curriculum/B70/README.md) | [Impacto social y salud](curriculum/B70/README.md) | 25 | 📝 ficha del bloque (guía pendiente) |
-| [B71](curriculum/B71/README.md) | [Arquitectura de software](curriculum/B71/README.md) | 24 | 📝 ficha del bloque (guía pendiente) |
-| [B72](curriculum/B72/README.md) | [Datos e ingeniería](curriculum/B72/README.md) | 27 | 📝 ficha del bloque (guía pendiente) |
-| [B73](curriculum/B73/README.md) | [Sistemas transaccionales](curriculum/B73/README.md) | 25 | 📝 ficha del bloque (guía pendiente) |
-| [B74](curriculum/B74/README.md) | [Infraestructura](curriculum/B74/README.md) | 23 | 📝 ficha del bloque (guía pendiente) |
+| [B69](curriculum/B69/README.md) | [Diseño digital responsable](curriculum/B69/README.md) | 23 | 📘 guía de estudio + [autoevaluación](curriculum/B69/AUTOEVALUACION.md) |
+| [B70](curriculum/B70/README.md) | [Impacto social y salud](curriculum/B70/README.md) | 25 | 📘 guía de estudio + [autoevaluación](curriculum/B70/AUTOEVALUACION.md) |
+| [B71](curriculum/B71/README.md) | [Arquitectura de software](curriculum/B71/README.md) | 24 | 📘 guía de estudio + [autoevaluación](curriculum/B71/AUTOEVALUACION.md) |
+| [B72](curriculum/B72/README.md) | [Datos e ingeniería](curriculum/B72/README.md) | 27 | 📘 guía de estudio + [autoevaluación](curriculum/B72/AUTOEVALUACION.md) |
+| [B73](curriculum/B73/README.md) | [Sistemas transaccionales](curriculum/B73/README.md) | 25 | 📘 guía de estudio + [autoevaluación](curriculum/B73/AUTOEVALUACION.md) |
+| [B74](curriculum/B74/README.md) | [Infraestructura](curriculum/B74/README.md) | 23 | 📘 guía de estudio + [autoevaluación](curriculum/B74/AUTOEVALUACION.md) |
 | [B75](curriculum/B75/README.md) | [Interfaces educativas](curriculum/B75/README.md) | 23 | 📘 guía de estudio + [autoevaluación](curriculum/B75/AUTOEVALUACION.md) |
-| [B76](curriculum/B76/README.md) | [Aprendizaje automático](curriculum/B76/README.md) | 29 | 📝 ficha del bloque (guía pendiente) |
-| [B77](curriculum/B77/README.md) | [Evaluación predictiva](curriculum/B77/README.md) | 29 | 📝 ficha del bloque (guía pendiente) |
-| [B78](curriculum/B78/README.md) | [IA avanzada](curriculum/B78/README.md) | 28 | 📝 ficha del bloque (guía pendiente) |
-| [B79](curriculum/B79/README.md) | [Aprendizaje por refuerzo](curriculum/B79/README.md) | 27 | 📝 ficha del bloque (guía pendiente) |
-| [B80](curriculum/B80/README.md) | [Agentes de investigación](curriculum/B80/README.md) | 26 | 📝 ficha del bloque (guía pendiente) |
-| [B81](curriculum/B81/README.md) | [Descubrimiento algorítmico](curriculum/B81/README.md) | 27 | 📝 ficha del bloque (guía pendiente) |
-| [B82](curriculum/B82/README.md) | [Razonamiento matemático](curriculum/B82/README.md) | 27 | 📝 ficha del bloque (guía pendiente) |
-| [B83](curriculum/B83/README.md) | [Regresión simbólica](curriculum/B83/README.md) | 26 | 📝 ficha del bloque (guía pendiente) |
-| [B84](curriculum/B84/README.md) | [IA adversarial y robustez](curriculum/B84/README.md) | 23 | 📝 ficha del bloque (guía pendiente) |
-| [B85](curriculum/B85/README.md) | [Ciencia autónoma supervisada](curriculum/B85/README.md) | 26 | 📝 ficha del bloque (guía pendiente) |
+| [B76](curriculum/B76/README.md) | [Aprendizaje automático](curriculum/B76/README.md) | 29 | 📘 guía de estudio + [autoevaluación](curriculum/B76/AUTOEVALUACION.md) |
+| [B77](curriculum/B77/README.md) | [Evaluación predictiva](curriculum/B77/README.md) | 29 | 📘 guía de estudio + [autoevaluación](curriculum/B77/AUTOEVALUACION.md) |
+| [B78](curriculum/B78/README.md) | [IA avanzada](curriculum/B78/README.md) | 28 | 📘 guía de estudio + [autoevaluación](curriculum/B78/AUTOEVALUACION.md) |
+| [B79](curriculum/B79/README.md) | [Aprendizaje por refuerzo](curriculum/B79/README.md) | 27 | 📘 guía de estudio + [autoevaluación](curriculum/B79/AUTOEVALUACION.md) |
+| [B80](curriculum/B80/README.md) | [Agentes de investigación](curriculum/B80/README.md) | 26 | 📘 guía de estudio + [autoevaluación](curriculum/B80/AUTOEVALUACION.md) |
+| [B81](curriculum/B81/README.md) | [Descubrimiento algorítmico](curriculum/B81/README.md) | 27 | 📘 guía de estudio + [autoevaluación](curriculum/B81/AUTOEVALUACION.md) |
+| [B82](curriculum/B82/README.md) | [Razonamiento matemático](curriculum/B82/README.md) | 27 | 📘 guía de estudio + [autoevaluación](curriculum/B82/AUTOEVALUACION.md) |
+| [B83](curriculum/B83/README.md) | [Regresión simbólica](curriculum/B83/README.md) | 26 | 📘 guía de estudio + [autoevaluación](curriculum/B83/AUTOEVALUACION.md) |
+| [B84](curriculum/B84/README.md) | [IA adversarial y robustez](curriculum/B84/README.md) | 23 | 📘 guía de estudio + [autoevaluación](curriculum/B84/AUTOEVALUACION.md) |
+| [B85](curriculum/B85/README.md) | [Ciencia autónoma supervisada](curriculum/B85/README.md) | 26 | 📘 guía de estudio + [autoevaluación](curriculum/B85/AUTOEVALUACION.md) |
 | [B86](curriculum/B86/README.md) | [Fundamentos cuánticos](curriculum/B86/README.md) | 31 | 📝 ficha del bloque (guía pendiente) |
 | [B87](curriculum/B87/README.md) | [Algoritmos cuánticos](curriculum/B87/README.md) | 27 | 📝 ficha del bloque (guía pendiente) |
 | [B88](curriculum/B88/README.md) | [Optimización cuántica](curriculum/B88/README.md) | 27 | 📝 ficha del bloque (guía pendiente) |

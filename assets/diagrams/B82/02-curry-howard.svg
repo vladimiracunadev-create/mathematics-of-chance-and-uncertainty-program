@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 540" width="1000" height="540" font-family="sans-serif">
+<title>Proposiciones como tipos, pruebas como programas</title>
+<desc>Tabla visual de dos columnas que traduce el vocabulario de la lógica al de la programación con tipos: implicación como función, conjunción como par, disyunción como suma, verdadero como tipo con un habitante y falso como tipo vacío.</desc>
+<rect width="1000" height="540" fill="#f4f7fb"/>
+<text x="500" y="40" font-size="22" text-anchor="middle" font-weight="bold" fill="#222">Dos lenguajes para la misma idea</text>
+<text x="500" y="68" font-size="14" text-anchor="middle" fill="#555">La correspondencia de Curry y Howard, en cinco filas</text>
+<rect x="60" y="100" width="380" height="46" rx="8" fill="#d6ecf5" stroke="#2a7fa5" stroke-width="2"/>
+<text x="250" y="130" font-size="16" text-anchor="middle" font-weight="bold" fill="#0b4f6c">Lógica (proposiciones)</text>
+<rect x="560" y="100" width="380" height="46" rx="8" fill="#ffe9c9" stroke="#c9730a" stroke-width="2"/>
+<text x="750" y="130" font-size="16" text-anchor="middle" font-weight="bold" fill="#7a3b00">Programas (tipos)</text>
+<text x="500" y="130" font-size="22" text-anchor="middle" fill="#444">=</text>
+<rect x="60" y="165" width="380" height="56" rx="8" fill="#ffffff" stroke="#9db4c4" stroke-width="1.5"/>
+<text x="250" y="199" font-size="15" text-anchor="middle" fill="#222">Si A entonces B</text>
+<rect x="560" y="165" width="380" height="56" rx="8" fill="#ffffff" stroke="#d6b88a" stroke-width="1.5"/>
+<text x="750" y="199" font-size="15" text-anchor="middle" fill="#222">Función que recibe A y devuelve B</text>
+<rect x="60" y="237" width="380" height="56" rx="8" fill="#ffffff" stroke="#9db4c4" stroke-width="1.5"/>
+<text x="250" y="271" font-size="15" text-anchor="middle" fill="#222">A y B</text>
+<rect x="560" y="237" width="380" height="56" rx="8" fill="#ffffff" stroke="#d6b88a" stroke-width="1.5"/>
+<text x="750" y="271" font-size="15" text-anchor="middle" fill="#222">Par: un valor de A y uno de B</text>
+<rect x="60" y="309" width="380" height="56" rx="8" fill="#ffffff" stroke="#9db4c4" stroke-width="1.5"/>
+<text x="250" y="343" font-size="15" text-anchor="middle" fill="#222">A o B</text>
+<rect x="560" y="309" width="380" height="56" rx="8" fill="#ffffff" stroke="#d6b88a" stroke-width="1.5"/>
+<text x="750" y="343" font-size="15" text-anchor="middle" fill="#222">Suma: un valor de A o uno de B</text>
+<rect x="60" y="381" width="380" height="56" rx="8" fill="#ffffff" stroke="#9db4c4" stroke-width="1.5"/>
+<text x="250" y="415" font-size="15" text-anchor="middle" fill="#222">Verdadero</text>
+<rect x="560" y="381" width="380" height="56" rx="8" fill="#ffffff" stroke="#d6b88a" stroke-width="1.5"/>
+<text x="750" y="415" font-size="15" text-anchor="middle" fill="#222">Tipo con un único valor</text>
+<rect x="60" y="453" width="380" height="56" rx="8" fill="#ffffff" stroke="#9db4c4" stroke-width="1.5"/>
+<text x="250" y="487" font-size="15" text-anchor="middle" fill="#222">Falso (contradicción)</text>
+<rect x="560" y="453" width="380" height="56" rx="8" fill="#ffffff" stroke="#d6b88a" stroke-width="1.5"/>
+<text x="750" y="487" font-size="15" text-anchor="middle" fill="#222">Tipo vacío: no tiene valores</text>
+<text x="500" y="199" font-size="20" text-anchor="middle" fill="#444">↔</text>
+<text x="500" y="271" font-size="20" text-anchor="middle" fill="#444">↔</text>
+<text x="500" y="343" font-size="20" text-anchor="middle" fill="#444">↔</text>
+<text x="500" y="415" font-size="20" text-anchor="middle" fill="#444">↔</text>
+<text x="500" y="487" font-size="20" text-anchor="middle" fill="#444">↔</text>
+</svg>

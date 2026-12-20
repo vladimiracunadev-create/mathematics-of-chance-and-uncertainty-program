@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 520" width="1000" height="520" font-family="sans-serif">
+<title>Ciclo de pruebas de robustez</title>
+<desc>Esquema de seis pasos que se repiten: fijar la línea base, perturbar los datos de forma sintética, medir la degradación, aplicar una defensa, reevaluar con datos independientes y reportar el riesgo residual.</desc>
+<rect width="1000" height="520" fill="#f7f9fc"/>
+<text x="500" y="40" font-size="22" font-weight="bold" text-anchor="middle" fill="#1f2a44">Un ciclo de pruebas de robustez en entorno propio</text>
+<text x="500" y="68" font-size="15" text-anchor="middle" fill="#4a5568">Cada vuelta termina con un reporte honesto, no con una promesa de seguridad</text>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#44546a"/></marker></defs>
+<rect x="60" y="120" width="250" height="110" rx="14" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="185" y="155" font-size="18" font-weight="bold" text-anchor="middle" fill="#1e3a8a">1. Línea base</text>
+<text x="185" y="182" font-size="14" text-anchor="middle" fill="#1e293b">Medir el modelo con datos</text>
+<text x="185" y="202" font-size="14" text-anchor="middle" fill="#1e293b">limpios y compararlo con</text>
+<text x="185" y="222" font-size="14" text-anchor="middle" fill="#1e293b">una regla clásica simple</text>
+<rect x="375" y="120" width="250" height="110" rx="14" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="500" y="155" font-size="18" font-weight="bold" text-anchor="middle" fill="#92400e">2. Perturbar</text>
+<text x="500" y="182" font-size="14" text-anchor="middle" fill="#1e293b">Ruido, desplazamientos y</text>
+<text x="500" y="202" font-size="14" text-anchor="middle" fill="#1e293b">casos raros, siempre con</text>
+<text x="500" y="222" font-size="14" text-anchor="middle" fill="#1e293b">datos sintéticos propios</text>
+<rect x="690" y="120" width="250" height="110" rx="14" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<text x="815" y="155" font-size="18" font-weight="bold" text-anchor="middle" fill="#991b1b">3. Medir el daño</text>
+<text x="815" y="182" font-size="14" text-anchor="middle" fill="#1e293b">Caída de exactitud, de</text>
+<text x="815" y="202" font-size="14" text-anchor="middle" fill="#1e293b">calibración y diferencias</text>
+<text x="815" y="222" font-size="14" text-anchor="middle" fill="#1e293b">entre subgrupos</text>
+<rect x="690" y="310" width="250" height="110" rx="14" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="815" y="345" font-size="18" font-weight="bold" text-anchor="middle" fill="#166534">4. Defender</text>
+<text x="815" y="372" font-size="14" text-anchor="middle" fill="#1e293b">Validar entradas y salidas,</text>
+<text x="815" y="392" font-size="14" text-anchor="middle" fill="#1e293b">abstenerse, limitar permisos</text>
+<text x="815" y="412" font-size="14" text-anchor="middle" fill="#1e293b">y vigilar el modelo</text>
+<rect x="375" y="310" width="250" height="110" rx="14" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="500" y="345" font-size="18" font-weight="bold" text-anchor="middle" fill="#5b21b6">5. Reevaluar</text>
+<text x="500" y="372" font-size="14" text-anchor="middle" fill="#1e293b">Con datos que la defensa</text>
+<text x="500" y="392" font-size="14" text-anchor="middle" fill="#1e293b">nunca vio, idealmente</text>
+<text x="500" y="412" font-size="14" text-anchor="middle" fill="#1e293b">por una persona distinta</text>
+<rect x="60" y="310" width="250" height="110" rx="14" fill="#e2e8f0" stroke="#475569" stroke-width="2"/>
+<text x="185" y="345" font-size="18" font-weight="bold" text-anchor="middle" fill="#1e293b">6. Reportar</text>
+<text x="185" y="372" font-size="14" text-anchor="middle" fill="#1e293b">Qué se probó, qué falló</text>
+<text x="185" y="392" font-size="14" text-anchor="middle" fill="#1e293b">y qué riesgo residual</text>
+<text x="185" y="412" font-size="14" text-anchor="middle" fill="#1e293b">sigue en pie</text>
+<line x1="310" y1="175" x2="371" y2="175" stroke="#44546a" stroke-width="3" marker-end="url(#f)"/>
+<line x1="625" y1="175" x2="686" y2="175" stroke="#44546a" stroke-width="3" marker-end="url(#f)"/>
+<line x1="815" y1="230" x2="815" y2="306" stroke="#44546a" stroke-width="3" marker-end="url(#f)"/>
+<line x1="686" y1="365" x2="629" y2="365" stroke="#44546a" stroke-width="3" marker-end="url(#f)"/>
+<line x1="371" y1="365" x2="314" y2="365" stroke="#44546a" stroke-width="3" marker-end="url(#f)"/>
+<path d="M 185 306 L 185 240" fill="none" stroke="#44546a" stroke-width="3" marker-end="url(#f)" stroke-dasharray="8 6"/>
+<text x="500" y="475" font-size="15" text-anchor="middle" fill="#334155">La flecha punteada vuelve a la línea base: el reporte genera nuevas preguntas y el ciclo se repite.</text>
+<text x="500" y="500" font-size="14" text-anchor="middle" fill="#64748b">Todo ocurre en un entorno propio, con datos sintéticos y sin tocar sistemas ajenos.</text>
+</svg>
