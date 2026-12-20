@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 620" width="1000" height="620" font-family="sans-serif">
+<title>Libro de órdenes sintético de un contrato de eventos</title>
+<desc>Libro de órdenes con compras (bids) y ventas (asks) a precios entre 0 y 1 de un contrato que paga 1 si el evento ocurre; muestra el mejor bid 0,60, el mejor ask 0,64, el precio medio 0,62 y un spread de 0,04.</desc>
+<rect width="1000" height="620" fill="#f7f9fc"/>
+<text x="500" y="38" font-size="22" text-anchor="middle" font-weight="bold" fill="#2b2b2b">Un libro de órdenes sintético</text>
+<text x="500" y="64" font-size="14" text-anchor="middle" fill="#555">Contrato ficticio: paga 1 si el evento ocurre y 0 si no. Los precios van de 0 a 1.</text>
+<line x1="70" y1="420" x2="930" y2="420" stroke="#333" stroke-width="2"/>
+<line x1="80" y1="420" x2="80" y2="428" stroke="#333" stroke-width="2"/><text x="80" y="448" font-size="14" text-anchor="middle" fill="#222">0,50</text>
+<line x1="271" y1="420" x2="271" y2="428" stroke="#333" stroke-width="2"/><text x="271" y="448" font-size="14" text-anchor="middle" fill="#222">0,550</text>
+<line x1="462" y1="420" x2="462" y2="428" stroke="#333" stroke-width="2"/><text x="462" y="448" font-size="14" text-anchor="middle" fill="#222">0,60</text>
+<line x1="653" y1="420" x2="653" y2="428" stroke="#333" stroke-width="2"/><text x="653" y="448" font-size="14" text-anchor="middle" fill="#222">0,650</text>
+<line x1="844" y1="420" x2="844" y2="428" stroke="#333" stroke-width="2"/><text x="844" y="448" font-size="14" text-anchor="middle" fill="#222">0,70</text>
+<text x="500" y="472" font-size="14" text-anchor="middle" fill="#444">Precio del contrato (también se lee como probabilidad implícita)</text>
+<rect x="257" y="240" width="28" height="180" fill="#2e8b57"/><text x="271" y="232" font-size="13" text-anchor="middle" fill="#1b5e3a">200</text>
+<rect x="371" y="330" width="28" height="90" fill="#2e8b57"/><text x="385" y="322" font-size="13" text-anchor="middle" fill="#1b5e3a">100</text>
+<rect x="448" y="285" width="28" height="135" fill="#2e8b57"/><text x="462" y="277" font-size="13" text-anchor="middle" fill="#1b5e3a">150</text>
+<rect x="601" y="330" width="28" height="90" fill="#c0392b"/><text x="615" y="322" font-size="13" text-anchor="middle" fill="#8e2a20">100</text>
+<rect x="639" y="348" width="28" height="72" fill="#c0392b"/><text x="653" y="340" font-size="13" text-anchor="middle" fill="#8e2a20">80</text>
+<rect x="715" y="312" width="28" height="108" fill="#c0392b"/><text x="729" y="304" font-size="13" text-anchor="middle" fill="#8e2a20">120</text>
+<rect x="830" y="240" width="28" height="180" fill="#c0392b"/><text x="844" y="232" font-size="13" text-anchor="middle" fill="#8e2a20">200</text>
+<path d="M 462 470 L 462 482 L 615 482 L 615 470" fill="none" stroke="#6a3fb5" stroke-width="2"/>
+<text x="538" y="506" font-size="14" text-anchor="middle" fill="#6a3fb5" font-weight="bold">spread = 0,04</text>
+<line x1="538" y1="110" x2="538" y2="420" stroke="#6a3fb5" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="538" y="102" font-size="14" text-anchor="middle" fill="#6a3fb5" font-weight="bold">precio medio 0,62</text>
+<text x="240" y="150" font-size="16" text-anchor="middle" fill="#1b5e3a" font-weight="bold">Compras (bids)</text><text x="240" y="170" font-size="13" text-anchor="middle" fill="#1b5e3a">quien quiere comprar y cuánto paga</text>
+<text x="800" y="150" font-size="16" text-anchor="middle" fill="#8e2a20" font-weight="bold">Ventas (asks)</text><text x="800" y="170" font-size="13" text-anchor="middle" fill="#8e2a20">quien quiere vender y cuánto pide</text>
+<text x="500" y="560" font-size="14" text-anchor="middle" fill="#333">Altura de cada barra = cantidad de contratos ofrecidos a ese precio. Un cruce ocurre cuando una compra alcanza una venta.</text>
+<text x="500" y="584" font-size="13" text-anchor="middle" fill="#666">Cifras ficticias. Comprar 250 contratos de golpe recorre el libro y cuesta 162,9: precio medio 0,6516.</text>
+</svg>

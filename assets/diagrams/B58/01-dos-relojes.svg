@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Tiempo de evento y tiempo de procesamiento</title>
+<desc>Dos líneas de tiempo paralelas: arriba cuándo ocurrió cada evento y abajo cuándo llegó al sistema. Las flechas muestran el retraso de cada evento y el cruce del evento 4, que llega tarde y cae en otra ventana de 60 segundos.</desc>
+<rect width="1000" height="560" fill="#f4f7fb"/>
+<defs><marker id="f" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#555"/></marker><marker id="r" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#c0392b"/></marker></defs>
+<text x="500" y="38" font-size="22" text-anchor="middle" fill="#1d2b3a" font-weight="bold">Dos relojes para el mismo evento</text>
+<text x="500" y="64" font-size="14" text-anchor="middle" fill="#3b4a5a">Los números son identificadores de eventos ficticios; el eje va en segundos</text>
+<line x1="480" y1="105" x2="480" y2="440" stroke="#8a97a6" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="488" y="112" font-size="13" fill="#5a6877">frontera de ventana: segundo 60</text>
+<text x="60" y="140" font-size="15" fill="#1d4e89" font-weight="bold">Tiempo de evento: cuándo ocurrió en el partido</text>
+<line x1="50" y1="190" x2="950" y2="190" stroke="#1d4e89" stroke-width="3"/>
+<line x1="50" y1="420" x2="950" y2="420" stroke="#9a5b13" stroke-width="3"/>
+<text x="60" y="480" font-size="15" fill="#9a5b13" font-weight="bold">Tiempo de procesamiento: cuándo llegó al sistema</text>
+<line x1="95" y1="198" x2="109" y2="412" stroke="#555" stroke-width="2" marker-end="url(#f)"/>
+<circle cx="95" cy="190" r="8" fill="#1d4e89"/><text x="95" y="172" font-size="14" text-anchor="middle" fill="#1d2b3a" font-weight="bold">1</text>
+<circle cx="109" cy="420" r="8" fill="#9a5b13"/><text x="109" y="446" font-size="14" text-anchor="middle" fill="#1d2b3a" font-weight="bold">1</text>
+<line x1="410" y1="198" x2="424" y2="412" stroke="#555" stroke-width="2" marker-end="url(#f)"/>
+<circle cx="410" cy="190" r="8" fill="#1d4e89"/><text x="410" y="172" font-size="14" text-anchor="middle" fill="#1d2b3a" font-weight="bold">3</text>
+<circle cx="424" cy="420" r="8" fill="#9a5b13"/><text x="424" y="446" font-size="14" text-anchor="middle" fill="#1d2b3a" font-weight="bold">3</text>
+<line x1="466" y1="198" x2="585" y2="412" stroke="#c0392b" stroke-width="2" marker-end="url(#r)"/>
+<circle cx="466" cy="190" r="8" fill="#1d4e89"/><text x="466" y="172" font-size="14" text-anchor="middle" fill="#1d2b3a" font-weight="bold">4</text>
+<circle cx="585" cy="420" r="8" fill="#9a5b13"/><text x="585" y="446" font-size="14" text-anchor="middle" fill="#1d2b3a" font-weight="bold">4</text>
+<line x1="487" y1="198" x2="690" y2="412" stroke="#555" stroke-width="2" marker-end="url(#f)"/>
+<circle cx="487" cy="190" r="8" fill="#1d4e89"/><text x="487" y="172" font-size="14" text-anchor="middle" fill="#1d2b3a" font-weight="bold">6</text>
+<circle cx="690" cy="420" r="8" fill="#9a5b13"/><text x="690" y="446" font-size="14" text-anchor="middle" fill="#1d2b3a" font-weight="bold">6</text>
+<line x1="508" y1="198" x2="515" y2="412" stroke="#555" stroke-width="2" marker-end="url(#f)"/>
+<circle cx="508" cy="190" r="8" fill="#1d4e89"/><text x="508" y="172" font-size="14" text-anchor="middle" fill="#1d2b3a" font-weight="bold">5</text>
+<circle cx="515" cy="420" r="8" fill="#9a5b13"/><text x="515" y="446" font-size="14" text-anchor="middle" fill="#1d2b3a" font-weight="bold">5</text>
+<line x1="550" y1="198" x2="564" y2="412" stroke="#555" stroke-width="2" marker-end="url(#f)"/>
+<circle cx="550" cy="190" r="8" fill="#1d4e89"/><text x="550" y="172" font-size="14" text-anchor="middle" fill="#1d2b3a" font-weight="bold">8</text>
+<circle cx="564" cy="420" r="8" fill="#9a5b13"/><text x="564" y="446" font-size="14" text-anchor="middle" fill="#1d2b3a" font-weight="bold">8</text>
+<line x1="893" y1="198" x2="907" y2="412" stroke="#555" stroke-width="2" marker-end="url(#f)"/>
+<circle cx="893" cy="190" r="8" fill="#1d4e89"/><text x="893" y="172" font-size="14" text-anchor="middle" fill="#1d2b3a" font-weight="bold">7</text>
+<circle cx="907" cy="420" r="8" fill="#9a5b13"/><text x="907" y="446" font-size="14" text-anchor="middle" fill="#1d2b3a" font-weight="bold">7</text>
+<rect x="60" y="505" width="880" height="38" rx="8" fill="#fdecea" stroke="#c0392b"/>
+<text x="500" y="529" font-size="14" text-anchor="middle" fill="#7b241c">El evento 4 ocurrió en el segundo 58 pero llegó en el 75: por tiempo de evento es de la ventana 1, por llegada es de la 2.</text>
+</svg>

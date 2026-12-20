@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 660" width="1000" height="660" font-family="sans-serif">
+<title>Del dato deportivo al pronóstico evaluado</title>
+<desc>Flujo en cuatro etapas: datos de partidos, tres familias de modelos (conteo, ratings y regresión jerárquica o series), probabilidades pronosticadas y evaluación con calibración, puntuación y validación rolling origin. Debajo, una línea de tiempo muestra cómo el origen de entrenamiento avanza sin mirar el futuro.</desc>
+<defs><marker id="f" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="#44506b"/></marker></defs>
+<rect width="1000" height="660" fill="#f4f7f2"/>
+<text x="500" y="40" font-size="22" text-anchor="middle" font-weight="bold" fill="#1d3a2f">B57 Modelos deportivos: del dato al pronóstico evaluado</text>
+<text x="500" y="70" font-size="14" text-anchor="middle" fill="#4a5a52">Cada etapa responde a una pregunta distinta y se juzga por separado</text>
+
+<rect x="30" y="110" width="190" height="230" rx="12" fill="#e3efe7" stroke="#3c8a63" stroke-width="2"/>
+<text x="125" y="140" font-size="16" text-anchor="middle" font-weight="bold" fill="#1d3a2f">1. Datos</text>
+<text x="125" y="170" font-size="13" text-anchor="middle" fill="#2c3b34">Resultados y fechas</text>
+<text x="125" y="196" font-size="13" text-anchor="middle" fill="#2c3b34">Local o visitante</text>
+<text x="125" y="222" font-size="13" text-anchor="middle" fill="#2c3b34">Ligas y temporadas</text>
+<text x="125" y="248" font-size="13" text-anchor="middle" fill="#2c3b34">Alineaciones y lesiones</text>
+<text x="125" y="274" font-size="13" text-anchor="middle" fill="#2c3b34">Eventos del partido</text>
+<text x="125" y="318" font-size="12" text-anchor="middle" fill="#6a4a00">Pocos datos = más incertidumbre</text>
+
+<rect x="270" y="110" width="270" height="230" rx="12" fill="#e4ebf8" stroke="#3b63b8" stroke-width="2"/>
+<text x="405" y="140" font-size="16" text-anchor="middle" font-weight="bold" fill="#1a2c55">2. Familias de modelos</text>
+<rect x="288" y="158" width="234" height="48" rx="8" fill="#ffffff" stroke="#3b63b8"/>
+<text x="405" y="179" font-size="13" text-anchor="middle" font-weight="bold" fill="#1a2c55">Conteo de goles</text>
+<text x="405" y="196" font-size="12" text-anchor="middle" fill="#2c3b5c">Poisson, Dixon-Coles</text>
+<rect x="288" y="216" width="234" height="48" rx="8" fill="#ffffff" stroke="#3b63b8"/>
+<text x="405" y="237" font-size="13" text-anchor="middle" font-weight="bold" fill="#1a2c55">Ratings que se actualizan</text>
+<text x="405" y="254" font-size="12" text-anchor="middle" fill="#2c3b5c">Elo, Glicko</text>
+<rect x="288" y="274" width="234" height="48" rx="8" fill="#ffffff" stroke="#3b63b8"/>
+<text x="405" y="295" font-size="13" text-anchor="middle" font-weight="bold" fill="#1a2c55">Regresión y estructura</text>
+<text x="405" y="312" font-size="12" text-anchor="middle" fill="#2c3b5c">Jerárquicos, series, ordinales</text>
+
+<rect x="590" y="110" width="170" height="230" rx="12" fill="#fbeedb" stroke="#c9801a" stroke-width="2"/>
+<text x="675" y="140" font-size="16" text-anchor="middle" font-weight="bold" fill="#5a3500">3. Pronóstico</text>
+<text x="675" y="172" font-size="13" text-anchor="middle" fill="#4a3a20">Probabilidades de</text>
+<text x="675" y="190" font-size="13" text-anchor="middle" fill="#4a3a20">victoria, empate, derrota</text>
+<text x="675" y="224" font-size="13" text-anchor="middle" fill="#4a3a20">Distribución de</text>
+<text x="675" y="242" font-size="13" text-anchor="middle" fill="#4a3a20">marcadores</text>
+<text x="675" y="276" font-size="13" text-anchor="middle" fill="#4a3a20">Un número con su</text>
+<text x="675" y="294" font-size="13" text-anchor="middle" fill="#4a3a20">margen de duda</text>
+
+<rect x="810" y="110" width="170" height="230" rx="12" fill="#f3e4ee" stroke="#9a3f78" stroke-width="2"/>
+<text x="895" y="140" font-size="16" text-anchor="middle" font-weight="bold" fill="#4d1a3b">4. Evaluación</text>
+<text x="895" y="172" font-size="13" text-anchor="middle" fill="#4a2a40">Puntuación (Brier)</text>
+<text x="895" y="204" font-size="13" text-anchor="middle" fill="#4a2a40">Calibración</text>
+<text x="895" y="236" font-size="13" text-anchor="middle" fill="#4a2a40">Baseline histórico</text>
+<text x="895" y="268" font-size="13" text-anchor="middle" fill="#4a2a40">Fuera de muestra</text>
+<text x="895" y="316" font-size="12" text-anchor="middle" fill="#6a2f55">Se informa también si no mejora</text>
+
+<line x1="220" y1="225" x2="266" y2="225" stroke="#44506b" stroke-width="2.5" marker-end="url(#f)"/>
+<line x1="540" y1="225" x2="586" y2="225" stroke="#44506b" stroke-width="2.5" marker-end="url(#f)"/>
+<line x1="760" y1="225" x2="806" y2="225" stroke="#44506b" stroke-width="2.5" marker-end="url(#f)"/>
+
+<text x="30" y="400" font-size="16" font-weight="bold" fill="#1d3a2f">Validación rolling origin: el origen avanza y nunca se mira el futuro</text>
+<line x1="60" y1="590" x2="960" y2="590" stroke="#333" stroke-width="2" marker-end="url(#f)"/>
+<text x="960" y="620" font-size="13" text-anchor="end" fill="#333">tiempo (jornadas)</text>
+
+<rect x="60" y="430" width="300" height="30" fill="#8fbf9f"/>
+<rect x="360" y="430" width="60" height="30" fill="#e8a33d"/>
+<text x="70" y="450" font-size="12" fill="#10281e">Entrena con jornadas 1 a 10</text>
+<text x="427" y="450" font-size="12" fill="#222">Pronostica la 11</text>
+
+<rect x="60" y="480" width="360" height="30" fill="#8fbf9f"/>
+<rect x="420" y="480" width="60" height="30" fill="#e8a33d"/>
+<text x="70" y="500" font-size="12" fill="#10281e">Entrena con jornadas 1 a 11</text>
+<text x="487" y="500" font-size="12" fill="#222">Pronostica la 12</text>
+
+<rect x="60" y="530" width="420" height="30" fill="#8fbf9f"/>
+<rect x="480" y="530" width="60" height="30" fill="#e8a33d"/>
+<text x="70" y="550" font-size="12" fill="#10281e">Entrena con jornadas 1 a 12</text>
+<text x="547" y="550" font-size="12" fill="#222">Pronostica la 13</text>
+
+<rect x="640" y="430" width="320" height="130" rx="10" fill="#ffffff" stroke="#9aa5b8"/>
+<text x="800" y="458" font-size="13" text-anchor="middle" font-weight="bold" fill="#333">Qué se promedia al final</text>
+<text x="800" y="484" font-size="12" text-anchor="middle" fill="#444">La puntuación de cada pronóstico</text>
+<text x="800" y="504" font-size="12" text-anchor="middle" fill="#444">hecho sin conocer su resultado,</text>
+<text x="800" y="524" font-size="12" text-anchor="middle" fill="#444">comparada con la del baseline.</text>
+<text x="800" y="548" font-size="11" text-anchor="middle" fill="#666">Verde: pasado. Ámbar: partido a pronosticar.</text>
+</svg>

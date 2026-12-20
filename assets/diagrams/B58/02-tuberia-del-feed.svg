@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 540" width="1000" height="540" font-family="sans-serif">
+<title>Tubería de un feed en vivo, con fallos y métricas</title>
+<desc>Seis etapas en fila, desde la fuente hasta el consumo. Bajo cada etapa se indica qué puede fallar y qué conviene medir para observarla.</desc>
+<rect width="1000" height="540" fill="#f6f3fa"/>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#555"/></marker></defs>
+<text x="500" y="38" font-size="22" text-anchor="middle" fill="#2c1b47" font-weight="bold">El recorrido de un evento en vivo</text>
+<text x="500" y="64" font-size="14" text-anchor="middle" fill="#4a3b63">Cada etapa puede fallar de una forma propia y cada fallo se vigila con una métrica</text>
+<text x="25" y="108" font-size="15" fill="#5b3a9a" font-weight="bold">Etapa</text>
+<text x="25" y="256" font-size="15" fill="#a23b2a" font-weight="bold">Qué puede fallar</text>
+<text x="25" y="392" font-size="15" fill="#1e6b4a" font-weight="bold">Qué conviene medir</text>
+<rect x="25" y="120" width="140" height="95" rx="10" fill="#e6dcf7" stroke="#5b3a9a" stroke-width="2"/>
+<text x="95" y="148" font-size="15" text-anchor="middle" fill="#2c1b47" font-weight="bold">1 · Fuente</text>
+<text x="95" y="174" font-size="13" text-anchor="middle" fill="#2c1b47">el partido emite</text>
+<text x="95" y="193" font-size="13" text-anchor="middle" fill="#2c1b47">eventos</text>
+<line x1="167" y1="167" x2="185" y2="167" stroke="#555" stroke-width="2" marker-end="url(#a)"/>
+<rect x="25" y="270" width="140" height="75" rx="10" fill="#fbe4df" stroke="#a23b2a" stroke-width="2"/>
+<text x="95" y="302" font-size="13" text-anchor="middle" fill="#222">correcciones y</text>
+<text x="95" y="324" font-size="13" text-anchor="middle" fill="#222">reloj propio</text>
+<rect x="25" y="406" width="140" height="75" rx="10" fill="#dff3e8" stroke="#1e6b4a" stroke-width="2"/>
+<text x="95" y="449" font-size="13" text-anchor="middle" fill="#222">tasa de eventos</text>
+<rect x="187" y="120" width="140" height="95" rx="10" fill="#e6dcf7" stroke="#5b3a9a" stroke-width="2"/>
+<text x="257" y="148" font-size="15" text-anchor="middle" fill="#2c1b47" font-weight="bold">2 · Transporte</text>
+<text x="257" y="174" font-size="13" text-anchor="middle" fill="#2c1b47">red y colas</text>
+<text x="257" y="193" font-size="13" text-anchor="middle" fill="#2c1b47">entre sistemas</text>
+<line x1="329" y1="167" x2="347" y2="167" stroke="#555" stroke-width="2" marker-end="url(#a)"/>
+<rect x="187" y="270" width="140" height="75" rx="10" fill="#fbe4df" stroke="#a23b2a" stroke-width="2"/>
+<text x="257" y="302" font-size="13" text-anchor="middle" fill="#222">retrasos, pérdidas</text>
+<text x="257" y="324" font-size="13" text-anchor="middle" fill="#222">y desorden</text>
+<rect x="187" y="406" width="140" height="75" rx="10" fill="#dff3e8" stroke="#1e6b4a" stroke-width="2"/>
+<text x="257" y="438" font-size="13" text-anchor="middle" fill="#222">latencia p95/p99</text>
+<text x="257" y="460" font-size="13" text-anchor="middle" fill="#222">y huecos</text>
+<rect x="349" y="120" width="140" height="95" rx="10" fill="#e6dcf7" stroke="#5b3a9a" stroke-width="2"/>
+<text x="419" y="148" font-size="15" text-anchor="middle" fill="#2c1b47" font-weight="bold">3 · Validación</text>
+<text x="419" y="174" font-size="13" text-anchor="middle" fill="#2c1b47">esquema, duplicados</text>
+<text x="419" y="193" font-size="13" text-anchor="middle" fill="#2c1b47">y secuencia</text>
+<line x1="491" y1="167" x2="509" y2="167" stroke="#555" stroke-width="2" marker-end="url(#a)"/>
+<rect x="349" y="270" width="140" height="75" rx="10" fill="#fbe4df" stroke="#a23b2a" stroke-width="2"/>
+<text x="419" y="302" font-size="13" text-anchor="middle" fill="#222">duplicados y</text>
+<text x="419" y="324" font-size="13" text-anchor="middle" fill="#222">mensajes rotos</text>
+<rect x="349" y="406" width="140" height="75" rx="10" fill="#dff3e8" stroke="#1e6b4a" stroke-width="2"/>
+<text x="419" y="438" font-size="13" text-anchor="middle" fill="#222">% de duplicados</text>
+<text x="419" y="460" font-size="13" text-anchor="middle" fill="#222">y rechazos</text>
+<rect x="511" y="120" width="140" height="95" rx="10" fill="#e6dcf7" stroke="#5b3a9a" stroke-width="2"/>
+<text x="581" y="148" font-size="15" text-anchor="middle" fill="#2c1b47" font-weight="bold">4 · Orden</text>
+<text x="581" y="174" font-size="13" text-anchor="middle" fill="#2c1b47">relojes y</text>
+<text x="581" y="193" font-size="13" text-anchor="middle" fill="#2c1b47">watermark</text>
+<line x1="653" y1="167" x2="671" y2="167" stroke="#555" stroke-width="2" marker-end="url(#a)"/>
+<rect x="511" y="270" width="140" height="75" rx="10" fill="#fbe4df" stroke="#a23b2a" stroke-width="2"/>
+<text x="581" y="302" font-size="13" text-anchor="middle" fill="#222">datos tardíos y</text>
+<text x="581" y="324" font-size="13" text-anchor="middle" fill="#222">relojes distintos</text>
+<rect x="511" y="406" width="140" height="75" rx="10" fill="#dff3e8" stroke="#1e6b4a" stroke-width="2"/>
+<text x="581" y="438" font-size="13" text-anchor="middle" fill="#222">retraso del</text>
+<text x="581" y="460" font-size="13" text-anchor="middle" fill="#222">watermark</text>
+<rect x="673" y="120" width="140" height="95" rx="10" fill="#e6dcf7" stroke="#5b3a9a" stroke-width="2"/>
+<text x="743" y="148" font-size="15" text-anchor="middle" fill="#2c1b47" font-weight="bold">5 · Ventanas</text>
+<text x="743" y="174" font-size="13" text-anchor="middle" fill="#2c1b47">y estado del</text>
+<text x="743" y="193" font-size="13" text-anchor="middle" fill="#2c1b47">partido</text>
+<line x1="815" y1="167" x2="833" y2="167" stroke="#555" stroke-width="2" marker-end="url(#a)"/>
+<rect x="673" y="270" width="140" height="75" rx="10" fill="#fbe4df" stroke="#a23b2a" stroke-width="2"/>
+<text x="743" y="302" font-size="13" text-anchor="middle" fill="#222">estado distinto</text>
+<text x="743" y="324" font-size="13" text-anchor="middle" fill="#222">tras recuperarse</text>
+<rect x="673" y="406" width="140" height="75" rx="10" fill="#dff3e8" stroke="#1e6b4a" stroke-width="2"/>
+<text x="743" y="438" font-size="13" text-anchor="middle" fill="#222">correcciones y</text>
+<text x="743" y="460" font-size="13" text-anchor="middle" fill="#222">tamaño del estado</text>
+<rect x="835" y="120" width="140" height="95" rx="10" fill="#e6dcf7" stroke="#5b3a9a" stroke-width="2"/>
+<text x="905" y="148" font-size="15" text-anchor="middle" fill="#2c1b47" font-weight="bold">6 · Consumo</text>
+<text x="905" y="174" font-size="13" text-anchor="middle" fill="#2c1b47">panel, modelo</text>
+<text x="905" y="193" font-size="13" text-anchor="middle" fill="#2c1b47">o archivo</text>
+<rect x="835" y="270" width="140" height="75" rx="10" fill="#fbe4df" stroke="#a23b2a" stroke-width="2"/>
+<text x="905" y="302" font-size="13" text-anchor="middle" fill="#222">mirar el futuro y</text>
+<text x="905" y="324" font-size="13" text-anchor="middle" fill="#222">exponer datos</text>
+<rect x="835" y="406" width="140" height="75" rx="10" fill="#dff3e8" stroke="#1e6b4a" stroke-width="2"/>
+<text x="905" y="438" font-size="13" text-anchor="middle" fill="#222">antigüedad del</text>
+<text x="905" y="460" font-size="13" text-anchor="middle" fill="#222">dato servido</text>
+<text x="500" y="520" font-size="13" text-anchor="middle" fill="#4a3b63">Lo que no se mide no se puede auditar: sin métricas, un feed degradado parece un feed sano.</text>
+</svg>

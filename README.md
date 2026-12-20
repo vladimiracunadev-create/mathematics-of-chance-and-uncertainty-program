@@ -159,26 +159,26 @@ Entra a cualquier bloque con un clic. Dentro de cada uno encontrarás las barras
 | [B53](curriculum/B53/README.md) | [Modelos hípicos](curriculum/B53/README.md) | 26 | 📘 guía de estudio + [autoevaluación](curriculum/B53/AUTOEVALUACION.md) |
 | [B54](curriculum/B54/README.md) | [Mercados hípicos](curriculum/B54/README.md) | 22 | 📘 guía de estudio + [autoevaluación](curriculum/B54/AUTOEVALUACION.md) |
 | [B55](curriculum/B55/README.md) | [Auditoría hípica](curriculum/B55/README.md) | 22 | 📘 guía de estudio + [autoevaluación](curriculum/B55/AUTOEVALUACION.md) |
-| [B56](curriculum/B56/README.md) | [Deportes: datos](curriculum/B56/README.md) | 19 | 📝 ficha del bloque (guía pendiente) |
-| [B57](curriculum/B57/README.md) | [Modelos deportivos](curriculum/B57/README.md) | 27 | 📝 ficha del bloque (guía pendiente) |
-| [B58](curriculum/B58/README.md) | [Eventos en vivo](curriculum/B58/README.md) | 24 | 📝 ficha del bloque (guía pendiente) |
-| [B59](curriculum/B59/README.md) | [eSports y virtuales](curriculum/B59/README.md) | 24 | 📝 ficha del bloque (guía pendiente) |
-| [B60](curriculum/B60/README.md) | [Mercados de predicción](curriculum/B60/README.md) | 25 | 📝 ficha del bloque (guía pendiente) |
-| [B61](curriculum/B61/README.md) | [Matemática de operadores](curriculum/B61/README.md) | 25 | 📝 ficha del bloque (guía pendiente) |
-| [B62](curriculum/B62/README.md) | [Economía de plataformas](curriculum/B62/README.md) | 23 | 📝 ficha del bloque (guía pendiente) |
-| [B63](curriculum/B63/README.md) | [Gestión de riesgo institucional](curriculum/B63/README.md) | 27 | 📝 ficha del bloque (guía pendiente) |
-| [B64](curriculum/B64/README.md) | [Teoría de juegos](curriculum/B64/README.md) | 29 | 📝 ficha del bloque (guía pendiente) |
-| [B65](curriculum/B65/README.md) | [Empresas y proveedores](curriculum/B65/README.md) | 16 | 📝 ficha del bloque (guía pendiente) |
-| [B66](curriculum/B66/README.md) | [Psicología del azar](curriculum/B66/README.md) | 23 | 📝 ficha del bloque (guía pendiente) |
-| [B67](curriculum/B67/README.md) | [Economía conductual](curriculum/B67/README.md) | 24 | 📝 ficha del bloque (guía pendiente) |
-| [B68](curriculum/B68/README.md) | [Psicometría](curriculum/B68/README.md) | 27 | 📝 ficha del bloque (guía pendiente) |
+| [B56](curriculum/B56/README.md) | [Deportes: datos](curriculum/B56/README.md) | 19 | 📘 guía de estudio + [autoevaluación](curriculum/B56/AUTOEVALUACION.md) |
+| [B57](curriculum/B57/README.md) | [Modelos deportivos](curriculum/B57/README.md) | 27 | 📘 guía de estudio + [autoevaluación](curriculum/B57/AUTOEVALUACION.md) |
+| [B58](curriculum/B58/README.md) | [Eventos en vivo](curriculum/B58/README.md) | 24 | 📘 guía de estudio + [autoevaluación](curriculum/B58/AUTOEVALUACION.md) |
+| [B59](curriculum/B59/README.md) | [eSports y virtuales](curriculum/B59/README.md) | 24 | 📘 guía de estudio + [autoevaluación](curriculum/B59/AUTOEVALUACION.md) |
+| [B60](curriculum/B60/README.md) | [Mercados de predicción](curriculum/B60/README.md) | 25 | 📘 guía de estudio + [autoevaluación](curriculum/B60/AUTOEVALUACION.md) |
+| [B61](curriculum/B61/README.md) | [Matemática de operadores](curriculum/B61/README.md) | 25 | 📘 guía de estudio + [autoevaluación](curriculum/B61/AUTOEVALUACION.md) |
+| [B62](curriculum/B62/README.md) | [Economía de plataformas](curriculum/B62/README.md) | 23 | 📘 guía de estudio + [autoevaluación](curriculum/B62/AUTOEVALUACION.md) |
+| [B63](curriculum/B63/README.md) | [Gestión de riesgo institucional](curriculum/B63/README.md) | 27 | 📘 guía de estudio + [autoevaluación](curriculum/B63/AUTOEVALUACION.md) |
+| [B64](curriculum/B64/README.md) | [Teoría de juegos](curriculum/B64/README.md) | 29 | 📘 guía de estudio + [autoevaluación](curriculum/B64/AUTOEVALUACION.md) |
+| [B65](curriculum/B65/README.md) | [Empresas y proveedores](curriculum/B65/README.md) | 16 | 📘 guía de estudio + [autoevaluación](curriculum/B65/AUTOEVALUACION.md) |
+| [B66](curriculum/B66/README.md) | [Psicología del azar](curriculum/B66/README.md) | 23 | 📘 guía de estudio + [autoevaluación](curriculum/B66/AUTOEVALUACION.md) |
+| [B67](curriculum/B67/README.md) | [Economía conductual](curriculum/B67/README.md) | 24 | 📘 guía de estudio + [autoevaluación](curriculum/B67/AUTOEVALUACION.md) |
+| [B68](curriculum/B68/README.md) | [Psicometría](curriculum/B68/README.md) | 27 | 📘 guía de estudio + [autoevaluación](curriculum/B68/AUTOEVALUACION.md) |
 | [B69](curriculum/B69/README.md) | [Diseño digital responsable](curriculum/B69/README.md) | 23 | 📝 ficha del bloque (guía pendiente) |
 | [B70](curriculum/B70/README.md) | [Impacto social y salud](curriculum/B70/README.md) | 25 | 📝 ficha del bloque (guía pendiente) |
 | [B71](curriculum/B71/README.md) | [Arquitectura de software](curriculum/B71/README.md) | 24 | 📝 ficha del bloque (guía pendiente) |
 | [B72](curriculum/B72/README.md) | [Datos e ingeniería](curriculum/B72/README.md) | 27 | 📝 ficha del bloque (guía pendiente) |
 | [B73](curriculum/B73/README.md) | [Sistemas transaccionales](curriculum/B73/README.md) | 25 | 📝 ficha del bloque (guía pendiente) |
 | [B74](curriculum/B74/README.md) | [Infraestructura](curriculum/B74/README.md) | 23 | 📝 ficha del bloque (guía pendiente) |
-| [B75](curriculum/B75/README.md) | [Interfaces educativas](curriculum/B75/README.md) | 23 | 📝 ficha del bloque (guía pendiente) |
+| [B75](curriculum/B75/README.md) | [Interfaces educativas](curriculum/B75/README.md) | 23 | 📘 guía de estudio + [autoevaluación](curriculum/B75/AUTOEVALUACION.md) |
 | [B76](curriculum/B76/README.md) | [Aprendizaje automático](curriculum/B76/README.md) | 29 | 📝 ficha del bloque (guía pendiente) |
 | [B77](curriculum/B77/README.md) | [Evaluación predictiva](curriculum/B77/README.md) | 29 | 📝 ficha del bloque (guía pendiente) |
 | [B78](curriculum/B78/README.md) | [IA avanzada](curriculum/B78/README.md) | 28 | 📝 ficha del bloque (guía pendiente) |

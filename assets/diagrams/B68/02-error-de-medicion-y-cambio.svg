@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 520" width="1000" height="520" font-family="sans-serif">
+<title>Error estándar de medición y cambio real</title>
+<desc>Escala de puntajes de 70 a 130. Un puntaje observado de 100 con error estándar 4,5 tiene un intervalo del 95 % de 91,2 a 108,8. Debajo, un cambio observado de 12 puntos se compara con el umbral de cambio fiable de 16,1 y queda dentro de la zona compatible con el ruido.</desc>
+<rect width="1000" height="520" fill="#fbfaf5"/>
+<text x="500" y="44" font-size="24" text-anchor="middle" font-weight="bold" fill="#2b2b2b">Cuánto ruido cabe en un puntaje</text>
+<text x="500" y="76" font-size="16" text-anchor="middle" fill="#555">Ejemplo ficticio: desviación 15; arriba fiabilidad 0,91 y abajo fiabilidad 0,85</text>
+<line x1="80" y1="190" x2="920" y2="190" stroke="#333" stroke-width="3"/>
+<g stroke="#333" stroke-width="2" font-size="15" text-anchor="middle" fill="#222">
+<line x1="80" y1="182" x2="80" y2="198"/><text x="80" y="222" stroke="none">70</text>
+<line x1="290" y1="182" x2="290" y2="198"/><text x="290" y="222" stroke="none">85</text>
+<line x1="500" y1="182" x2="500" y2="198"/><text x="500" y="222" stroke="none">100</text>
+<line x1="710" y1="182" x2="710" y2="198"/><text x="710" y="222" stroke="none">115</text>
+<line x1="920" y1="182" x2="920" y2="198"/><text x="920" y="222" stroke="none">130</text>
+</g>
+<rect x="383" y="150" width="234" height="26" fill="#cfe3f7" stroke="#1f4f9a" stroke-width="2"/>
+<circle cx="500" cy="163" r="9" fill="#1f4f9a"/>
+<text x="500" y="128" font-size="17" text-anchor="middle" font-weight="bold" fill="#1f4f9a">Puntaje observado: 100</text>
+<text x="383" y="262" font-size="15" text-anchor="middle" fill="#1f4f9a">91,2</text>
+<text x="617" y="262" font-size="15" text-anchor="middle" fill="#1f4f9a">108,8</text>
+<text x="500" y="290" font-size="16" text-anchor="middle" fill="#333">Intervalo del 95 %: más o menos 8,8 puntos (1,96 por 4,5)</text>
+<line x1="60" y1="330" x2="940" y2="330" stroke="#ccc" stroke-width="2"/>
+<text x="500" y="368" font-size="18" text-anchor="middle" font-weight="bold" fill="#2b2b2b">¿Un cambio de 12 puntos es cambio real?</text>
+<line x1="150" y1="430" x2="850" y2="430" stroke="#333" stroke-width="3"/>
+<rect x="270" y="410" width="460" height="40" fill="#fdf0d9" stroke="#c9730a" stroke-width="2"/>
+<text x="500" y="436" font-size="15" text-anchor="middle" fill="#8a4b00">zona compatible con ruido: ±16,1</text>
+<line x1="500" y1="400" x2="500" y2="460" stroke="#333" stroke-width="2"/>
+<text x="500" y="486" font-size="14" text-anchor="middle" fill="#222">0</text>
+<line x1="662" y1="396" x2="662" y2="464" stroke="#b3261e" stroke-width="3"/>
+<text x="662" y="388" font-size="15" text-anchor="middle" font-weight="bold" fill="#b3261e">+12 observado</text>
+<text x="730" y="486" font-size="14" text-anchor="middle" fill="#222">+16,1</text>
+<text x="270" y="486" font-size="14" text-anchor="middle" fill="#222">-16,1</text>
+<text x="60" y="506" font-size="14" fill="#555">Cae dentro de la zona: no basta para afirmar cambio fiable (índice 1,46 frente a 1,96).</text>
+</svg>
