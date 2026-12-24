@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Orden lexicográfico de versiones</title>
+<desc>Las versiones con número mayor y menor se comparan primero por el mayor y solo en caso de empate por el menor.</desc>
+<rect width="1000" height="560" fill="#fbfaf7"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#1f2933" font-weight="bold">Orden lexicográfico: primero el mayor, luego el menor</text>
+<rect x="70" y="130" width="120" height="80" rx="8" fill="#1f6feb" fill-opacity="0.1" stroke="#1f6feb" stroke-width="2"/>
+<text x="130" y="178" font-size="26" text-anchor="middle" fill="#1f2933" font-weight="bold">1.2</text>
+<line x1="196" y1="170" x2="249" y2="170" stroke="#1f2933" stroke-width="3"/>
+<polygon points="249.0,170.0 238.2,164.8 238.2,175.2" fill="#1f2933"/>
+<rect x="255" y="130" width="120" height="80" rx="8" fill="#1f6feb" fill-opacity="0.1" stroke="#1f6feb" stroke-width="2"/>
+<text x="315" y="178" font-size="26" text-anchor="middle" fill="#1f2933" font-weight="bold">1.9</text>
+<line x1="381" y1="170" x2="434" y2="170" stroke="#1f2933" stroke-width="3"/>
+<polygon points="434.0,170.0 423.2,164.8 423.2,175.2" fill="#1f2933"/>
+<rect x="440" y="130" width="120" height="80" rx="8" fill="#1f6feb" fill-opacity="0.1" stroke="#1f6feb" stroke-width="2"/>
+<text x="500" y="178" font-size="26" text-anchor="middle" fill="#1f2933" font-weight="bold">1.10</text>
+<line x1="566" y1="170" x2="619" y2="170" stroke="#1f2933" stroke-width="3"/>
+<polygon points="619.0,170.0 608.2,164.8 608.2,175.2" fill="#1f2933"/>
+<rect x="625" y="130" width="120" height="80" rx="8" fill="#2e8b57" fill-opacity="0.1" stroke="#2e8b57" stroke-width="2"/>
+<text x="685" y="178" font-size="26" text-anchor="middle" fill="#1f2933" font-weight="bold">2.0</text>
+<line x1="751" y1="170" x2="804" y2="170" stroke="#1f2933" stroke-width="3"/>
+<polygon points="804.0,170.0 793.2,164.8 793.2,175.2" fill="#1f2933"/>
+<rect x="810" y="130" width="120" height="80" rx="8" fill="#2e8b57" fill-opacity="0.1" stroke="#2e8b57" stroke-width="2"/>
+<text x="870" y="178" font-size="26" text-anchor="middle" fill="#1f2933" font-weight="bold">2.1</text>
+<text x="315" y="255" font-size="17" text-anchor="middle" fill="#1f6feb">Mayor = 1: decide el menor (2 &lt; 9 &lt; 10)</text>
+<text x="785" y="255" font-size="17" text-anchor="middle" fill="#2e8b57">Mayor = 2: decide el menor</text>
+<text x="500" y="320" font-size="20" text-anchor="middle" fill="#1f2933" font-weight="bold">Como texto, carácter a carácter, el orden cambia:</text>
+<rect x="70" y="350" width="120" height="80" rx="8" fill="#b42318" fill-opacity="0.08" stroke="#b42318" stroke-width="2"/>
+<text x="130" y="398" font-size="26" text-anchor="middle" fill="#1f2933">1.10</text>
+<line x1="196" y1="390" x2="249" y2="390" stroke="#b42318" stroke-width="3"/>
+<polygon points="249.0,390.0 238.2,384.8 238.2,395.2" fill="#b42318"/>
+<rect x="255" y="350" width="120" height="80" rx="8" fill="#b42318" fill-opacity="0.08" stroke="#b42318" stroke-width="2"/>
+<text x="315" y="398" font-size="26" text-anchor="middle" fill="#1f2933">1.2</text>
+<line x1="381" y1="390" x2="434" y2="390" stroke="#b42318" stroke-width="3"/>
+<polygon points="434.0,390.0 423.2,384.8 423.2,395.2" fill="#b42318"/>
+<rect x="440" y="350" width="120" height="80" rx="8" fill="#b42318" fill-opacity="0.08" stroke="#b42318" stroke-width="2"/>
+<text x="500" y="398" font-size="26" text-anchor="middle" fill="#1f2933">1.9</text>
+<line x1="566" y1="390" x2="619" y2="390" stroke="#b42318" stroke-width="3"/>
+<polygon points="619.0,390.0 608.2,384.8 608.2,395.2" fill="#b42318"/>
+<rect x="625" y="350" width="120" height="80" rx="8" fill="#b42318" fill-opacity="0.08" stroke="#b42318" stroke-width="2"/>
+<text x="685" y="398" font-size="26" text-anchor="middle" fill="#1f2933">2.0</text>
+<line x1="751" y1="390" x2="804" y2="390" stroke="#b42318" stroke-width="3"/>
+<polygon points="804.0,390.0 793.2,384.8 793.2,395.2" fill="#b42318"/>
+<rect x="810" y="350" width="120" height="80" rx="8" fill="#b42318" fill-opacity="0.08" stroke="#b42318" stroke-width="2"/>
+<text x="870" y="398" font-size="26" text-anchor="middle" fill="#1f2933">2.1</text>
+<text x="500" y="480" font-size="18" text-anchor="middle" fill="#1f2933">El texto "1.10" queda antes que "1.2" porque el carácter 1 precede al 2.</text>
+<text x="500" y="515" font-size="18" text-anchor="middle" fill="#8a94a6">Un orden depende de la clave que se compara, no solo de los objetos.</text>
+</svg>

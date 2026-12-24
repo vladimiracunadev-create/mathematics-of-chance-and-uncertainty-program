@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Niveles de anidamiento</title>
+<desc>El objeto a, el conjunto que lo contiene y el conjunto que contiene a ese conjunto son tres cosas distintas.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#43505f"/></marker></defs>
+<rect x="0" y="0" width="1000" height="560" fill="#fbfcfe"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#1d2733" font-weight="bold">El elemento y la caja que lo contiene no son lo mismo</text>
+<text x="170" y="115" font-size="20" text-anchor="middle" fill="#1d2733" font-weight="bold">a</text>
+<circle cx="170" cy="250" r="30" fill="#fdf3d6" stroke="#9a6b00" stroke-width="2"/>
+<text x="170" y="256" font-size="20" text-anchor="middle" fill="#1d2733" font-weight="bold">a</text>
+<text x="500" y="115" font-size="20" text-anchor="middle" fill="#1d2733" font-weight="bold">{a}</text>
+<rect x="430" y="185" width="140" height="130" rx="10" fill="#e8f0fb" stroke="#1f5fa8" stroke-width="2"/>
+<circle cx="500" cy="250" r="30" fill="#fdf3d6" stroke="#9a6b00" stroke-width="2"/>
+<text x="500" y="256" font-size="20" text-anchor="middle" fill="#1d2733" font-weight="bold">a</text>
+<text x="830" y="115" font-size="20" text-anchor="middle" fill="#1d2733" font-weight="bold">{{a}}</text>
+<rect x="730" y="150" width="200" height="200" rx="10" fill="#efeafb" stroke="#5b3fa8" stroke-width="2"/>
+<rect x="760" y="185" width="140" height="130" rx="10" fill="#e8f0fb" stroke="#1f5fa8" stroke-width="2"/>
+<circle cx="830" cy="250" r="30" fill="#fdf3d6" stroke="#9a6b00" stroke-width="2"/>
+<text x="830" y="256" font-size="20" text-anchor="middle" fill="#1d2733" font-weight="bold">a</text>
+<text x="170" y="385" font-size="18" text-anchor="middle" fill="#1d2733">un objeto</text>
+<text x="500" y="385" font-size="18" text-anchor="middle" fill="#1d2733">1 elemento: a</text>
+<text x="830" y="385" font-size="18" text-anchor="middle" fill="#1d2733">1 elemento: {a}</text>
+<rect x="60" y="420" width="880" height="100" rx="10" fill="#ffffff" stroke="#43505f" stroke-width="2"/>
+<text x="500" y="460" font-size="20" text-anchor="middle" fill="#2e7d4f" font-weight="bold">Verdadero: a ∈ {a}   y   {a} ∈ {{a}}</text>
+<text x="500" y="495" font-size="20" text-anchor="middle" fill="#b3402f" font-weight="bold">Falso: a ∈ {{a}}, porque solo se mira un nivel de llaves</text>
+</svg>

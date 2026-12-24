@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cadena de inclusiones</title>
+<desc>Cuatro conjuntos anidados: certificadas dentro de aprobadas, dentro de asistentes, dentro de inscritas.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#43505f"/></marker></defs>
+<rect x="0" y="0" width="1000" height="560" fill="#fbfcfe"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#1d2733" font-weight="bold">Inclusión: todo lo de dentro está también fuera</text>
+<rect x="60" y="80" width="880" height="420" rx="10" fill="#eef1f5" stroke="#43505f" stroke-width="2"/>
+<text x="90" y="112" font-size="18" text-anchor="start" fill="#1d2733" font-weight="bold">P = personas inscritas</text>
+<rect x="120" y="140" width="760" height="330" rx="30" fill="#e8f0fb" stroke="#1f5fa8" stroke-width="2"/>
+<text x="150" y="175" font-size="18" text-anchor="start" fill="#1f5fa8" font-weight="bold">S = asisten a la sesión</text>
+<rect x="180" y="205" width="560" height="235" rx="30" fill="#e6f4ea" stroke="#2e7d4f" stroke-width="2"/>
+<text x="210" y="240" font-size="18" text-anchor="start" fill="#2e7d4f" font-weight="bold">L = aprobaron el laboratorio</text>
+<rect x="240" y="270" width="300" height="140" rx="30" fill="#fdf3d6" stroke="#9a6b00" stroke-width="2"/>
+<text x="390" y="330" font-size="18" text-anchor="middle" fill="#9a6b00" font-weight="bold">C = certificadas</text>
+<text x="390" y="365" font-size="18" text-anchor="middle" fill="#1d2733">x está aquí</text>
+<text x="500" y="535" font-size="20" text-anchor="middle" fill="#1d2733" font-weight="bold">C ⊆ L ⊆ S ⊆ P, por tanto x está en los cuatro conjuntos</text>
+</svg>

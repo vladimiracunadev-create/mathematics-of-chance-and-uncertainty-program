@@ -3,9 +3,9 @@
 
 # 📘 Bloque 06 — Conjuntos y relaciones
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 117 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 138 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-117-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-138-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -43,7 +43,7 @@ La justificación del bloque dentro del programa es breve: las relaciones y card
 
 Este documento es una guía de estudio. Explica con calma lo que se estudia en cada clase, cómo se enlazan las ideas y qué se espera que domines al final. Puedes leerlo de corrido, como un pequeño libro, o volver a una sección cuando una clase se te resista. Los números de los ejemplos se han comprobado con código, de modo que puedes confiar en las cifras.
 
-Una advertencia honesta sobre el estado del trabajo. El temario de las veintiuna clases está revisado, pero todas ellas son todavía fichas por desarrollar. El estado de cada clase figura en la tabla de clases de la guía del bloque y el de todo el programa en el [estado del programa](../../docs/status.md); ninguna se considera completa sin revisión humana independiente. Lo que lees aquí no es una clase terminada ni revisada por una persona independiente, sino la explicación del temario que esas clases desarrollarán.
+Una advertencia honesta sobre el estado del trabajo. Las clases de este bloque están desarrolladas, cada una con diagramas, ejercicios resueltos y fuentes; ninguna se considera completa sin una revisión humana independiente. El estado de cada clase figura en la tabla de clases de la guía del bloque y el de todo el programa en el [estado del programa](../../docs/status.md); ninguna se considera completa sin revisión humana independiente. Lo que lees aquí no es una clase terminada ni revisada por una persona independiente, sino la explicación del temario que esas clases desarrollarán.
 
 ## Por qué está en ese lugar de la ruta
 
@@ -124,32 +124,32 @@ Lo que enseña la figura es la diferencia entre un orden total, donde dos elemen
 <!-- clases:inicio -->
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
-| [B06-C01 — Pertenencia](B06-C01.md) | 📝 ficha (por desarrollar) | B05 |
-| [B06-C03 — Subconjuntos](B06-C03.md) | 📝 ficha (por desarrollar) | B05 |
-| [B06-C05 — Unión](B06-C05.md) | 📝 ficha (por desarrollar) | B05 |
-| [B06-C07 — Intersección](B06-C07.md) | 📝 ficha (por desarrollar) | B05 |
-| [B06-C09 — Complemento](B06-C09.md) | 📝 ficha (por desarrollar) | B05 |
-| [B06-C11 — Producto cartesiano](B06-C11.md) | 📝 ficha (por desarrollar) | B05 |
-| [B06-C13 — Relaciones](B06-C13.md) | 📝 ficha (por desarrollar) | B05 |
-| [B06-C15 — Equivalencias](B06-C15.md) | 📝 ficha (por desarrollar) | B05 |
-| [B06-C17 — Órdenes](B06-C17.md) | 📝 ficha (por desarrollar) | B05 |
-| [B06-C19 — Cardinalidad](B06-C19.md) | 📝 ficha (por desarrollar) | B05 |
-| [B06-C21 — Familias indexadas de conjuntos](B06-C21.md) | 📝 ficha (por desarrollar) | B05 |
-| [B06-C22 — Particiones y clases de equivalencia](B06-C22.md) | 📝 ficha (por desarrollar) | B05 |
-| [B06-C23 — Álgebra de conjuntos](B06-C23.md) | 📝 ficha (por desarrollar) | B05 |
-| [B06-C24 — Diagramas de Venn y límites](B06-C24.md) | 📝 ficha (por desarrollar) | B05 |
-| [B06-C25 — Funciones inyectivas y sobreyectivas](B06-C25.md) | 📝 ficha (por desarrollar) | B05 |
-| [B06-C26 — Biyecciones](B06-C26.md) | 📝 ficha (por desarrollar) | B05 |
-| [B06-C27 — Conjuntos numerables](B06-C27.md) | 📝 ficha (por desarrollar) | B05 |
-| [B06-C28 — Conjunto potencia](B06-C28.md) | 📝 ficha (por desarrollar) | B05 |
-| [B06-C29 — Órdenes parciales y diagramas de Hasse](B06-C29.md) | 📝 ficha (por desarrollar) | B05 |
-| [B06-C30 — Conjuntos no numerables](B06-C30.md) | 📝 ficha (por desarrollar) | B05 |
-| [B06-C31 — Relaciones de incidencia](B06-C31.md) | 📝 ficha (por desarrollar) | B05 |
+| [B06-C01 — Pertenencia](B06-C01.md) | ✅ desarrollada | B05 |
+| [B06-C03 — Subconjuntos](B06-C03.md) | ✅ desarrollada | B05 |
+| [B06-C05 — Unión](B06-C05.md) | ✅ desarrollada | B05 |
+| [B06-C07 — Intersección](B06-C07.md) | ✅ desarrollada | B05 |
+| [B06-C09 — Complemento](B06-C09.md) | ✅ desarrollada | B05 |
+| [B06-C11 — Producto cartesiano](B06-C11.md) | ✅ desarrollada | B05 |
+| [B06-C13 — Relaciones](B06-C13.md) | ✅ desarrollada | B05 |
+| [B06-C15 — Equivalencias](B06-C15.md) | ✅ desarrollada | B05 |
+| [B06-C17 — Órdenes](B06-C17.md) | ✅ desarrollada | B05 |
+| [B06-C19 — Cardinalidad](B06-C19.md) | ✅ desarrollada | B05 |
+| [B06-C21 — Familias indexadas de conjuntos](B06-C21.md) | ✅ desarrollada | B05 |
+| [B06-C22 — Particiones y clases de equivalencia](B06-C22.md) | ✅ desarrollada | B05 |
+| [B06-C23 — Álgebra de conjuntos](B06-C23.md) | ✅ desarrollada | B05 |
+| [B06-C24 — Diagramas de Venn y límites](B06-C24.md) | ✅ desarrollada | B05 |
+| [B06-C25 — Funciones inyectivas y sobreyectivas](B06-C25.md) | ✅ desarrollada | B05 |
+| [B06-C26 — Biyecciones](B06-C26.md) | ✅ desarrollada | B05 |
+| [B06-C27 — Conjuntos numerables](B06-C27.md) | ✅ desarrollada | B05 |
+| [B06-C28 — Conjunto potencia](B06-C28.md) | ✅ desarrollada | B05 |
+| [B06-C29 — Órdenes parciales y diagramas de Hasse](B06-C29.md) | ✅ desarrollada | B05 |
+| [B06-C30 — Conjuntos no numerables](B06-C30.md) | ✅ desarrollada | B05 |
+| [B06-C31 — Relaciones de incidencia](B06-C31.md) | ✅ desarrollada | B05 |
 <!-- clases:fin -->
 
 ## Clase por clase
 
-Aquí se describe qué se estudia en cada clase. Cada descripción sigue el mismo guion: la pregunta que responde, la idea central, un ejemplo breve, lo que suele costar y con qué otras clases se conecta. Todas las clases de este bloque son fichas por desarrollar; lo que sigue explica su contenido previsto, no un texto ya escrito.
+Aquí se describe qué se estudia en cada clase. Cada descripción sigue el mismo guion: la pregunta que responde, la idea central, un ejemplo breve, lo que suele costar y con qué otras clases se conecta.
 
 ### B06-C01 — Pertenencia
 
@@ -513,7 +513,7 @@ Puedes dar el bloque por cerrado cuando se cumplan estas condiciones, todas a la
 
 Como prueba final, intenta lo siguiente sin mirar. Cuenta con inclusión y exclusión los números de un rango que no son múltiplos de dos valores dados. Decide, con prueba o contraejemplo, si una relación sobre un conjunto de cuatro elementos es reflexiva, simétrica, antisimétrica o transitiva. Halla las clases de una equivalencia y explica por qué forman una partición. Dibuja el diagrama de Hasse de los divisores de 18. Cuenta las funciones inyectivas entre dos conjuntos finitos. Construye una biyección entre los naturales y los enteros. Explica con tus palabras qué demuestra y qué no demuestra el argumento diagonal. Si lo logras con calma y con comprobación, estás listo para pasar al siguiente bloque.
 
-Una nota sobre el estado del proyecto. Este documento cierra el temario del bloque, pero no certifica que las clases estén desarrolladas: las veintiuna siguen siendo fichas por desarrollar, y ninguna se considera completa sin una revisión humana independiente.
+Una nota sobre el estado del proyecto.
 
 ## Referencias
 
