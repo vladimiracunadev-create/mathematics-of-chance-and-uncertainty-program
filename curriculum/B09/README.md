@@ -3,9 +3,9 @@
 
 # 📘 Bloque 09 — Recurrencias
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 186 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 206 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-186-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-206-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -39,7 +39,7 @@ El bloque tiene tres hilos que se trenzan. El primero es matemático: qué suces
 
 ¿Por qué esto importa en un programa sobre azar e incertidumbre? Porque muchas cantidades de ese mundo se definen paso a paso. Las probabilidades de un recorrido aleatorio se calculan sumando las del paso anterior. El número de secuencias de resultados que cumplen una condición se cuenta con una recurrencia. Los procesos que evolucionan en el tiempo, como un saldo o una cola, son sucesiones recursivas. Y el coste de los algoritmos que usaremos en simulación y en conteo se expresa con recurrencias. Este bloque da el lenguaje y las herramientas para todo eso, y deja preparado el terreno para el conteo avanzado.
 
-Un aviso sobre el estado del trabajo. El temario de las veinte clases está revisado, pero las clases de este bloque son fichas por desarrollar. El estado de cada clase figura en la tabla de clases de la guía del bloque y el de todo el programa en el [estado del programa](../../docs/status.md); ninguna se considera completa sin revisión humana independiente. Lo que lees aquí es una guía de estudio del bloque entero, no una clase terminada, y nada de ello está revisado todavía por una persona ajena al proyecto.
+Un aviso sobre el estado del trabajo. Las clases de este bloque están desarrolladas, cada una con diagramas, ejercicios resueltos y fuentes; ninguna se considera completa sin una revisión humana independiente. El estado de cada clase figura en la tabla de clases de la guía del bloque y el de todo el programa en el [estado del programa](../../docs/status.md); ninguna se considera completa sin revisión humana independiente. Lo que lees aquí es una guía de estudio del bloque entero, no una clase terminada, y nada de ello está revisado todavía por una persona ajena al proyecto.
 
 ## Por qué está en ese lugar de la ruta
 
@@ -111,31 +111,31 @@ Lo que enseña el árbol es que escribir bien una recurrencia no basta. Hay que 
 <!-- clases:inicio -->
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
-| [B09-C01 — Sucesiones](B09-C01.md) | 📝 ficha (por desarrollar) | B05, B06 |
-| [B09-C03 — Recursión](B09-C03.md) | 📝 ficha (por desarrollar) | B05, B06 |
-| [B09-C05 — Fibonacci](B09-C05.md) | 📝 ficha (por desarrollar) | B05, B06 |
-| [B09-C07 — Recurrencias lineales](B09-C07.md) | 📝 ficha (por desarrollar) | B05, B06 |
-| [B09-C09 — Funciones generadoras](B09-C09.md) | 📝 ficha (por desarrollar) | B05, B06 |
-| [B09-C11 — Memoización](B09-C11.md) | 📝 ficha (por desarrollar) | B05, B06 |
-| [B09-C13 — Programación dinámica](B09-C13.md) | 📝 ficha (por desarrollar) | B05, B06 |
-| [B09-C15 — Invariantes](B09-C15.md) | 📝 ficha (por desarrollar) | B05, B06 |
-| [B09-C17 — Cotas](B09-C17.md) | 📝 ficha (por desarrollar) | B05, B06 |
-| [B09-C19 — Inducción fuerte](B09-C19.md) | 📝 ficha (por desarrollar) | B05, B06 |
-| [B09-C21 — Ecuaciones características](B09-C21.md) | 📝 ficha (por desarrollar) | B05, B06 |
-| [B09-C22 — Recurrencias no homogéneas](B09-C22.md) | 📝 ficha (por desarrollar) | B05, B06 |
-| [B09-C23 — Recurrencias de divide y vencerás](B09-C23.md) | 📝 ficha (por desarrollar) | B05, B06 |
-| [B09-C24 — Teorema maestro y límites](B09-C24.md) | 📝 ficha (por desarrollar) | B05, B06 |
-| [B09-C25 — Tabulación de estados](B09-C25.md) | 📝 ficha (por desarrollar) | B05, B06 |
-| [B09-C26 — Reconstrucción de soluciones](B09-C26.md) | 📝 ficha (por desarrollar) | B05, B06 |
-| [B09-C27 — Recurrencias matriciales](B09-C27.md) | 📝 ficha (por desarrollar) | B05, B06 |
-| [B09-C28 — Series generadoras ordinarias y exponenciales](B09-C28.md) | 📝 ficha (por desarrollar) | B05, B06 |
-| [B09-C29 — Convergencia de sucesiones recursivas](B09-C29.md) | 📝 ficha (por desarrollar) | B05, B06 |
-| [B09-C30 — Verificación de casos base](B09-C30.md) | 📝 ficha (por desarrollar) | B05, B06 |
+| [B09-C01 — Sucesiones](B09-C01.md) | ✅ desarrollada | B05, B06 |
+| [B09-C03 — Recursión](B09-C03.md) | ✅ desarrollada | B05, B06 |
+| [B09-C05 — Fibonacci](B09-C05.md) | ✅ desarrollada | B05, B06 |
+| [B09-C07 — Recurrencias lineales](B09-C07.md) | ✅ desarrollada | B05, B06 |
+| [B09-C09 — Funciones generadoras](B09-C09.md) | ✅ desarrollada | B05, B06 |
+| [B09-C11 — Memoización](B09-C11.md) | ✅ desarrollada | B05, B06 |
+| [B09-C13 — Programación dinámica](B09-C13.md) | ✅ desarrollada | B05, B06 |
+| [B09-C15 — Invariantes](B09-C15.md) | ✅ desarrollada | B05, B06 |
+| [B09-C17 — Cotas](B09-C17.md) | ✅ desarrollada | B05, B06 |
+| [B09-C19 — Inducción fuerte](B09-C19.md) | ✅ desarrollada | B05, B06 |
+| [B09-C21 — Ecuaciones características](B09-C21.md) | ✅ desarrollada | B05, B06 |
+| [B09-C22 — Recurrencias no homogéneas](B09-C22.md) | ✅ desarrollada | B05, B06 |
+| [B09-C23 — Recurrencias de divide y vencerás](B09-C23.md) | ✅ desarrollada | B05, B06 |
+| [B09-C24 — Teorema maestro y límites](B09-C24.md) | ✅ desarrollada | B05, B06 |
+| [B09-C25 — Tabulación de estados](B09-C25.md) | ✅ desarrollada | B05, B06 |
+| [B09-C26 — Reconstrucción de soluciones](B09-C26.md) | ✅ desarrollada | B05, B06 |
+| [B09-C27 — Recurrencias matriciales](B09-C27.md) | ✅ desarrollada | B05, B06 |
+| [B09-C28 — Series generadoras ordinarias y exponenciales](B09-C28.md) | ✅ desarrollada | B05, B06 |
+| [B09-C29 — Convergencia de sucesiones recursivas](B09-C29.md) | ✅ desarrollada | B05, B06 |
+| [B09-C30 — Verificación de casos base](B09-C30.md) | ✅ desarrollada | B05, B06 |
 <!-- clases:fin -->
 
 ## Clase por clase
 
-Cada descripción sigue el mismo guion: la pregunta que responde la clase, su idea central, un ejemplo breve, lo que suele costar y con qué otras clases se conecta. Todas las clases de este bloque son fichas por desarrollar. Lo que sigue describe lo que se estudia, no una clase ya escrita.
+Cada descripción sigue el mismo guion: la pregunta que responde la clase, su idea central, un ejemplo breve, lo que suele costar y con qué otras clases se conecta. Lo que sigue describe lo que se estudia, no una clase ya escrita.
 
 ### B09-C01 — Sucesiones
 
@@ -553,7 +553,7 @@ Puedes dar el bloque por cerrado cuando se cumplan estas condiciones, todas a la
 
 Como prueba final, intenta lo siguiente sin mirar. Escribe la recurrencia y los casos base de un problema de conteo nuevo y calcula sus primeros términos. Halla la fórmula cerrada de una recurrencia lineal de orden dos con la ecuación característica y compruébala. Dibuja el árbol de llamadas de una función recursiva y decide si merece memoización. Rellena la tabla de un problema de programación dinámica pequeño y recupera una solución concreta. Resuelve el coste de un algoritmo de divide y vencerás. Y explica con un invariante o una inducción por qué un proceso repetitivo es correcto. Si lo logras con calma y con comprobación, estás listo para pasar al siguiente bloque.
 
-Una nota sobre el estado del proyecto. Este documento cierra el temario del bloque, pero no certifica que las clases estén completas: las veinte clases de B09 son fichas por desarrollar, y ninguna se considera completa sin una revisión humana independiente.
+Una nota sobre el estado del proyecto.
 
 ## Referencias
 

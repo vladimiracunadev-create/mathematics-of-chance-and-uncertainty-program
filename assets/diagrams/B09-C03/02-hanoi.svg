@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Torres de Hanói: un problema en tres partes</title>
+<desc>Para mover n discos se mueven n menos 1 al poste auxiliar, se mueve el mayor y se vuelven a mover n menos 1 encima.</desc>
+<rect x="0" y="0" width="1000" height="560" fill="#fbfaf7"/>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4b5563"/></marker></defs>
+<text x="500" y="44" font-size="24" text-anchor="middle" fill="#1f2937" font-weight="bold">Mover 3 discos de A a C</text>
+<text x="40" y="110" font-size="16" text-anchor="start" fill="#1f2937" font-weight="bold">Inicio</text>
+<line x1="480" y1="88" x2="480" y2="168" stroke="#1f2937" stroke-width="4"/>
+<line x1="405" y1="168" x2="555" y2="168" stroke="#1f2937" stroke-width="3"/>
+<rect x="407.5" y="152" width="145" height="16" rx="4" fill="#dcfce7" stroke="#1f2937" stroke-width="1.5"/>
+<rect x="425.0" y="134" width="110" height="16" rx="4" fill="#fde7cf" stroke="#1f2937" stroke-width="1.5"/>
+<rect x="442.5" y="116" width="75" height="16" rx="4" fill="#dbeafe" stroke="#1f2937" stroke-width="1.5"/>
+<text x="480" y="188" font-size="14" text-anchor="middle" fill="#1f2937">A</text>
+<line x1="670" y1="88" x2="670" y2="168" stroke="#1f2937" stroke-width="4"/>
+<line x1="595" y1="168" x2="745" y2="168" stroke="#1f2937" stroke-width="3"/>
+<text x="670" y="188" font-size="14" text-anchor="middle" fill="#1f2937">B</text>
+<line x1="860" y1="88" x2="860" y2="168" stroke="#1f2937" stroke-width="4"/>
+<line x1="785" y1="168" x2="935" y2="168" stroke="#1f2937" stroke-width="3"/>
+<text x="860" y="188" font-size="14" text-anchor="middle" fill="#1f2937">C</text>
+<text x="40" y="215" font-size="16" text-anchor="start" fill="#1f2937" font-weight="bold">1) 2 discos a B</text>
+<line x1="480" y1="193" x2="480" y2="273" stroke="#1f2937" stroke-width="4"/>
+<line x1="405" y1="273" x2="555" y2="273" stroke="#1f2937" stroke-width="3"/>
+<rect x="407.5" y="257" width="145" height="16" rx="4" fill="#dcfce7" stroke="#1f2937" stroke-width="1.5"/>
+<text x="480" y="293" font-size="14" text-anchor="middle" fill="#1f2937">A</text>
+<line x1="670" y1="193" x2="670" y2="273" stroke="#1f2937" stroke-width="4"/>
+<line x1="595" y1="273" x2="745" y2="273" stroke="#1f2937" stroke-width="3"/>
+<rect x="615.0" y="257" width="110" height="16" rx="4" fill="#fde7cf" stroke="#1f2937" stroke-width="1.5"/>
+<rect x="632.5" y="239" width="75" height="16" rx="4" fill="#dbeafe" stroke="#1f2937" stroke-width="1.5"/>
+<text x="670" y="293" font-size="14" text-anchor="middle" fill="#1f2937">B</text>
+<line x1="860" y1="193" x2="860" y2="273" stroke="#1f2937" stroke-width="4"/>
+<line x1="785" y1="273" x2="935" y2="273" stroke="#1f2937" stroke-width="3"/>
+<text x="860" y="293" font-size="14" text-anchor="middle" fill="#1f2937">C</text>
+<text x="40" y="320" font-size="16" text-anchor="start" fill="#1f2937" font-weight="bold">2) mayor a C</text>
+<line x1="480" y1="298" x2="480" y2="378" stroke="#1f2937" stroke-width="4"/>
+<line x1="405" y1="378" x2="555" y2="378" stroke="#1f2937" stroke-width="3"/>
+<text x="480" y="398" font-size="14" text-anchor="middle" fill="#1f2937">A</text>
+<line x1="670" y1="298" x2="670" y2="378" stroke="#1f2937" stroke-width="4"/>
+<line x1="595" y1="378" x2="745" y2="378" stroke="#1f2937" stroke-width="3"/>
+<rect x="615.0" y="362" width="110" height="16" rx="4" fill="#fde7cf" stroke="#1f2937" stroke-width="1.5"/>
+<rect x="632.5" y="344" width="75" height="16" rx="4" fill="#dbeafe" stroke="#1f2937" stroke-width="1.5"/>
+<text x="670" y="398" font-size="14" text-anchor="middle" fill="#1f2937">B</text>
+<line x1="860" y1="298" x2="860" y2="378" stroke="#1f2937" stroke-width="4"/>
+<line x1="785" y1="378" x2="935" y2="378" stroke="#1f2937" stroke-width="3"/>
+<rect x="787.5" y="362" width="145" height="16" rx="4" fill="#dcfce7" stroke="#1f2937" stroke-width="1.5"/>
+<text x="860" y="398" font-size="14" text-anchor="middle" fill="#1f2937">C</text>
+<text x="40" y="425" font-size="16" text-anchor="start" fill="#1f2937" font-weight="bold">3) 2 discos a C</text>
+<line x1="480" y1="403" x2="480" y2="483" stroke="#1f2937" stroke-width="4"/>
+<line x1="405" y1="483" x2="555" y2="483" stroke="#1f2937" stroke-width="3"/>
+<text x="480" y="503" font-size="14" text-anchor="middle" fill="#1f2937">A</text>
+<line x1="670" y1="403" x2="670" y2="483" stroke="#1f2937" stroke-width="4"/>
+<line x1="595" y1="483" x2="745" y2="483" stroke="#1f2937" stroke-width="3"/>
+<text x="670" y="503" font-size="14" text-anchor="middle" fill="#1f2937">B</text>
+<line x1="860" y1="403" x2="860" y2="483" stroke="#1f2937" stroke-width="4"/>
+<line x1="785" y1="483" x2="935" y2="483" stroke="#1f2937" stroke-width="3"/>
+<rect x="787.5" y="467" width="145" height="16" rx="4" fill="#dcfce7" stroke="#1f2937" stroke-width="1.5"/>
+<rect x="805.0" y="449" width="110" height="16" rx="4" fill="#fde7cf" stroke="#1f2937" stroke-width="1.5"/>
+<rect x="822.5" y="431" width="75" height="16" rx="4" fill="#dbeafe" stroke="#1f2937" stroke-width="1.5"/>
+<text x="860" y="503" font-size="14" text-anchor="middle" fill="#1f2937">C</text>
+<text x="40" y="243" font-size="16" text-anchor="start" fill="#4b5563">3 movimientos</text>
+<text x="40" y="348" font-size="16" text-anchor="start" fill="#4b5563">1 movimiento</text>
+<text x="40" y="453" font-size="16" text-anchor="start" fill="#4b5563">3 movimientos</text>
+<text x="500" y="540" font-size="16" text-anchor="middle" fill="#1f2937">Total: T(3) = T(2) + 1 + T(2) = 7, en general T(n) = 2ⁿ − 1.</text>
+</svg>

@@ -3,9 +3,9 @@
 
 # 📘 Bloque 06 — Conjuntos y relaciones
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 186 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 206 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-186-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-206-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -73,7 +73,7 @@ Y una cuestión de ánimo. Muchas personas encuentran «abstracta» esta parte d
 
 El bloque tiene veintiuna clases en dos fases. La primera fase, el núcleo conceptual, reúne diez clases que construyen las ideas básicas: pertenencia, subconjuntos, unión, intersección, complemento, producto cartesiano, relaciones, equivalencias, órdenes y cardinalidad. La segunda fase, de profundización y transferencia, reúne once clases que afinan lo anterior, lo conectan con las funciones y lo llevan hasta el infinito: familias indexadas, particiones, álgebra de conjuntos, diagramas de Venn y sus límites, funciones inyectivas y sobreyectivas, biyecciones, numerabilidad, conjunto potencia, órdenes parciales, conjuntos no numerables y relaciones de incidencia.
 
-Esto responde a una pregunta natural: ¿cuántas clases hay en el bloque? Veintiuna. No hay clases «grandes» y «pequeñas» escondidas: cada una tiene su ficha y su tema. Los identificadores del núcleo avanzan de dos en dos (C01, C03, C05 y así hasta C19) por una herencia de la numeración del programa; los de la profundización avanzan de uno en uno (C21 a C31). El orden de estudio lo marca la secuencia de la tabla, no el número.
+Esto responde a una pregunta natural: ¿cuántas clases hay en el bloque? Veintiuna. No hay clases «grandes» y «pequeñas» escondidas: cada una tiene su página y su tema. Los identificadores del núcleo avanzan de dos en dos (C01, C03, C05 y así hasta C19) por una herencia de la numeración del programa; los de la profundización avanzan de uno en uno (C21 a C31). El orden de estudio lo marca la secuencia de la tabla, no el número.
 
 El diagrama siguiente muestra cómo se apoyan unas ideas en otras. Una flecha se lee «ayuda a entender a».
 

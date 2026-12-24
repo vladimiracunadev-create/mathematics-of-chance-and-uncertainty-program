@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Los mismos tres términos, dos continuaciones</title>
+<desc>La lista 1, 2, 4 continúa como potencias de dos o como sumas crecientes: 1, 2, 4, 8, 16 frente a 1, 2, 4, 7, 11.</desc>
+<rect x="0" y="0" width="1000" height="560" fill="#fbfaf7"/>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4b5563"/></marker></defs>
+<text x="500" y="44" font-size="24" text-anchor="middle" fill="#1f2937" font-weight="bold">Tres términos no determinan la regla</text>
+<rect x="60" y="250" width="80" height="60" rx="6" fill="#dcfce7" stroke="#1f2937" stroke-width="1.5"/>
+<text x="100.0" y="288.4" font-size="24" text-anchor="middle" fill="#1f2937">1</text>
+<rect x="170" y="250" width="80" height="60" rx="6" fill="#dcfce7" stroke="#1f2937" stroke-width="1.5"/>
+<text x="210.0" y="288.4" font-size="24" text-anchor="middle" fill="#1f2937">2</text>
+<rect x="280" y="250" width="80" height="60" rx="6" fill="#dcfce7" stroke="#1f2937" stroke-width="1.5"/>
+<text x="320.0" y="288.4" font-size="24" text-anchor="middle" fill="#1f2937">4</text>
+<text x="200" y="345" font-size="16" text-anchor="middle" fill="#4b5563">datos observados</text>
+<line x1="380" y1="265" x2="450" y2="170" stroke="#4b5563" stroke-width="2" marker-end="url(#f)"/>
+<line x1="380" y1="295" x2="450" y2="390" stroke="#4b5563" stroke-width="2" marker-end="url(#f)"/>
+<text x="690" y="110" font-size="17" text-anchor="middle" fill="#1f2937" font-weight="bold">Regla A: cada término duplica al anterior</text>
+<text x="690" y="450" font-size="17" text-anchor="middle" fill="#1f2937" font-weight="bold">Regla B: se suma 1, luego 2, luego 3, 4...</text>
+<rect x="470" y="140" width="80" height="60" rx="6" fill="#dbeafe" stroke="#1f2937" stroke-width="1.5"/>
+<text x="510.0" y="177.7" font-size="22" text-anchor="middle" fill="#1f2937">8</text>
+<rect x="470" y="360" width="80" height="60" rx="6" fill="#fde7cf" stroke="#1f2937" stroke-width="1.5"/>
+<text x="510.0" y="397.7" font-size="22" text-anchor="middle" fill="#1f2937">7</text>
+<rect x="585" y="140" width="80" height="60" rx="6" fill="#dbeafe" stroke="#1f2937" stroke-width="1.5"/>
+<text x="625.0" y="177.7" font-size="22" text-anchor="middle" fill="#1f2937">16</text>
+<rect x="585" y="360" width="80" height="60" rx="6" fill="#fde7cf" stroke="#1f2937" stroke-width="1.5"/>
+<text x="625.0" y="397.7" font-size="22" text-anchor="middle" fill="#1f2937">11</text>
+<rect x="700" y="140" width="80" height="60" rx="6" fill="#dbeafe" stroke="#1f2937" stroke-width="1.5"/>
+<text x="740.0" y="177.7" font-size="22" text-anchor="middle" fill="#1f2937">32</text>
+<rect x="700" y="360" width="80" height="60" rx="6" fill="#fde7cf" stroke="#1f2937" stroke-width="1.5"/>
+<text x="740.0" y="397.7" font-size="22" text-anchor="middle" fill="#1f2937">16</text>
+<rect x="815" y="140" width="80" height="60" rx="6" fill="#dbeafe" stroke="#1f2937" stroke-width="1.5"/>
+<text x="855.0" y="177.7" font-size="22" text-anchor="middle" fill="#1f2937">64</text>
+<rect x="815" y="360" width="80" height="60" rx="6" fill="#fde7cf" stroke="#1f2937" stroke-width="1.5"/>
+<text x="855.0" y="397.7" font-size="22" text-anchor="middle" fill="#1f2937">22</text>
+<text x="690" y="235" font-size="18" text-anchor="middle" fill="#1f2937">a(n) = 2ⁿ</text>
+<text x="690" y="335" font-size="18" text-anchor="middle" fill="#1f2937">b(n) = 1 + n(n+1)/2</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#1f2937">Ambas reglas reproducen 1, 2, 4: hace falta una definición, no solo ejemplos.</text>
+</svg>

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Llamadas con y sin memoria para Fibonacci</title>
+<desc>Para n igual a 5, 10, 15, 20 y 25, las llamadas ingenuas crecen de 15 a 242785 y las memoizadas de 9 a 49.</desc>
+<rect x="0" y="0" width="1000" height="560" fill="#fbfaf7"/>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4b5563"/></marker></defs>
+<text x="500" y="44" font-size="24" text-anchor="middle" fill="#1f2937" font-weight="bold">Llamadas totales para calcular fib(n)</text>
+<line x1="150" y1="450" x2="940" y2="450" stroke="#d1d5db" stroke-width="1"/>
+<text x="135" y="455" font-size="14" text-anchor="end" fill="#1f2937">1</text>
+<line x1="150" y1="395" x2="940" y2="395" stroke="#d1d5db" stroke-width="1"/>
+<text x="135" y="400" font-size="14" text-anchor="end" fill="#1f2937">10</text>
+<line x1="150" y1="340" x2="940" y2="340" stroke="#d1d5db" stroke-width="1"/>
+<text x="135" y="345" font-size="14" text-anchor="end" fill="#1f2937">100</text>
+<line x1="150" y1="285" x2="940" y2="285" stroke="#d1d5db" stroke-width="1"/>
+<text x="135" y="290" font-size="14" text-anchor="end" fill="#1f2937">1.000</text>
+<line x1="150" y1="230" x2="940" y2="230" stroke="#d1d5db" stroke-width="1"/>
+<text x="135" y="235" font-size="14" text-anchor="end" fill="#1f2937">10.000</text>
+<line x1="150" y1="175" x2="940" y2="175" stroke="#d1d5db" stroke-width="1"/>
+<text x="135" y="180" font-size="14" text-anchor="end" fill="#1f2937">100.000</text>
+<line x1="150" y1="120" x2="940" y2="120" stroke="#d1d5db" stroke-width="1"/>
+<text x="135" y="125" font-size="14" text-anchor="end" fill="#1f2937">1.000.000</text>
+<rect x="190" y="385.3149807519375" width="48" height="64.68501924806247" rx="2" fill="#fde7cf" stroke="#1f2937" stroke-width="1.5"/>
+<text x="214" y="377.3149807519375" font-size="14" text-anchor="middle" fill="#1f2937">15</text>
+<rect x="245" y="397.5166619808371" width="48" height="52.483338019162865" rx="2" fill="#dbeafe" stroke="#1f2937" stroke-width="1.5"/>
+<text x="269" y="389.5166619808371" font-size="14" text-anchor="middle" fill="#1f2937">9</text>
+<text x="242" y="478" font-size="16" text-anchor="middle" fill="#1f2937">n = 5</text>
+<rect x="345" y="326.36147035010066" width="48" height="123.63852964989935" rx="2" fill="#fde7cf" stroke="#1f2937" stroke-width="1.5"/>
+<text x="369" y="318.36147035010066" font-size="14" text-anchor="middle" fill="#1f2937">177</text>
+<rect x="400" y="379.66855194759444" width="48" height="70.33144805240559" rx="2" fill="#dbeafe" stroke="#1f2937" stroke-width="1.5"/>
+<text x="424" y="371.66855194759444" font-size="14" text-anchor="middle" fill="#1f2937">19</text>
+<text x="397" y="478" font-size="16" text-anchor="middle" fill="#1f2937">n = 10</text>
+<rect x="500" y="268.7680103111295" width="48" height="181.2319896888705" rx="2" fill="#fde7cf" stroke="#1f2937" stroke-width="1.5"/>
+<text x="524" y="260.7680103111295" font-size="14" text-anchor="middle" fill="#1f2937">1.973</text>
+<rect x="555" y="369.56811011555743" width="48" height="80.43188988444258" rx="2" fill="#dbeafe" stroke="#1f2937" stroke-width="1.5"/>
+<text x="579" y="361.56811011555743" font-size="14" text-anchor="middle" fill="#1f2937">29</text>
+<text x="552" y="478" font-size="16" text-anchor="middle" fill="#1f2937">n = 15</text>
+<rect x="655" y="211.28539194652183" width="48" height="238.71460805347817" rx="2" fill="#fde7cf" stroke="#1f2937" stroke-width="1.5"/>
+<text x="679" y="203.28539194652183" font-size="14" text-anchor="middle" fill="#1f2937">21.891</text>
+<rect x="710" y="362.49144661354256" width="48" height="87.50855338645745" rx="2" fill="#dbeafe" stroke="#1f2937" stroke-width="1.5"/>
+<text x="734" y="354.49144661354256" font-size="14" text-anchor="middle" fill="#1f2937">39</text>
+<text x="707" y="478" font-size="16" text-anchor="middle" fill="#1f2937">n = 20</text>
+<rect x="810" y="153.81279818452623" width="48" height="296.18720181547377" rx="2" fill="#fde7cf" stroke="#1f2937" stroke-width="1.5"/>
+<text x="834" y="145.81279818452623" font-size="14" text-anchor="middle" fill="#1f2937">242.785</text>
+<rect x="865" y="357.0392155984317" width="48" height="92.96078440156825" rx="2" fill="#dbeafe" stroke="#1f2937" stroke-width="1.5"/>
+<text x="889" y="349.0392155984317" font-size="14" text-anchor="middle" fill="#1f2937">49</text>
+<text x="862" y="478" font-size="16" text-anchor="middle" fill="#1f2937">n = 25</text>
+<rect x="200" y="500" width="22" height="16" rx="6" fill="#fde7cf" stroke="#1f2937" stroke-width="1.5"/>
+<text x="232" y="514" font-size="16" text-anchor="start" fill="#1f2937">sin memoria</text>
+<rect x="430" y="500" width="22" height="16" rx="6" fill="#dbeafe" stroke="#1f2937" stroke-width="1.5"/>
+<text x="462" y="514" font-size="16" text-anchor="start" fill="#1f2937">con memoria</text>
+<text x="660" y="514" font-size="15" text-anchor="start" fill="#4b5563">escala logarítmica</text>
+</svg>

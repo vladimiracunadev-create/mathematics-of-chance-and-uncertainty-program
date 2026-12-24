@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Recorrido de una llamada memoizada</title>
+<desc>Antes de calcular se consulta la tabla; si el argumento está se devuelve, y si no se calcula, se guarda y se devuelve.</desc>
+<rect x="0" y="0" width="1000" height="560" fill="#fbfaf7"/>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4b5563"/></marker></defs>
+<text x="500" y="44" font-size="24" text-anchor="middle" fill="#1f2937" font-weight="bold">Consultar antes de calcular</text>
+<rect x="360" y="80" width="280" height="54" rx="6" fill="#dbeafe" stroke="#1f2937" stroke-width="1.5"/>
+<text x="500.0" y="113.65" font-size="19" text-anchor="middle" fill="#1f2937">llega f(clave)</text>
+<line x1="500" y1="134" x2="500" y2="175" stroke="#4b5563" stroke-width="2" marker-end="url(#f)"/>
+<rect x="350" y="180" width="300" height="64" rx="6" fill="#fde7cf" stroke="#1f2937" stroke-width="1.5"/>
+<text x="500.0" y="218.65" font-size="19" text-anchor="middle" fill="#1f2937">¿clave en la tabla?</text>
+<line x1="650" y1="212" x2="750" y2="212" stroke="#4b5563" stroke-width="2" marker-end="url(#f)"/>
+<text x="700" y="200" font-size="16" text-anchor="middle" fill="#1f2937" font-weight="bold">sí</text>
+<rect x="755" y="180" width="200" height="64" rx="6" fill="#dcfce7" stroke="#1f2937" stroke-width="1.5"/>
+<text x="855.0" y="206.04999999999998" font-size="17" text-anchor="middle" fill="#1f2937">devolver lo</text>
+<text x="855.0" y="229.84999999999997" font-size="17" text-anchor="middle" fill="#1f2937">guardado</text>
+<line x1="500" y1="244" x2="500" y2="290" stroke="#4b5563" stroke-width="2" marker-end="url(#f)"/>
+<text x="530" y="272" font-size="16" text-anchor="middle" fill="#1f2937" font-weight="bold">no</text>
+<rect x="330" y="295" width="340" height="54" rx="6" fill="#ffffff" stroke="#1f2937" stroke-width="1.5"/>
+<text x="500.0" y="328.3" font-size="18" text-anchor="middle" fill="#1f2937">calcular con la recurrencia</text>
+<line x1="500" y1="349" x2="500" y2="385" stroke="#4b5563" stroke-width="2" marker-end="url(#f)"/>
+<rect x="330" y="390" width="340" height="54" rx="6" fill="#ffffff" stroke="#1f2937" stroke-width="1.5"/>
+<text x="500.0" y="423.3" font-size="18" text-anchor="middle" fill="#1f2937">guardar tabla[clave] = valor</text>
+<line x1="500" y1="444" x2="500" y2="480" stroke="#4b5563" stroke-width="2" marker-end="url(#f)"/>
+<rect x="360" y="485" width="280" height="48" rx="6" fill="#dcfce7" stroke="#1f2937" stroke-width="1.5"/>
+<text x="500.0" y="515.3" font-size="18" text-anchor="middle" fill="#1f2937">devolver valor</text>
+<line x1="330" y1="322" x2="200" y2="322" stroke="#4b5563" stroke-width="2"/>
+<line x1="200" y1="322" x2="200" y2="107" stroke="#4b5563" stroke-width="2"/>
+<line x1="200" y1="107" x2="356" y2="107" stroke="#4b5563" stroke-width="2" marker-end="url(#f)"/>
+<text x="108" y="230" font-size="15" text-anchor="middle" fill="#4b5563">subllamadas</text>
+<text x="108" y="252" font-size="15" text-anchor="middle" fill="#4b5563">más pequeñas</text>
+</svg>

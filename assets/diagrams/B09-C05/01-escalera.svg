@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Formas de subir cuatro peldaños</title>
+<desc>Las cinco formas se dividen según el último paso: tres terminan en paso de uno y dos en paso de dos.</desc>
+<rect x="0" y="0" width="1000" height="560" fill="#fbfaf7"/>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4b5563"/></marker></defs>
+<text x="500" y="44" font-size="24" text-anchor="middle" fill="#1f2937" font-weight="bold">Subir 4 peldaños con pasos de 1 o 2</text>
+<rect x="360" y="80" width="280" height="54" rx="6" fill="#dcfce7" stroke="#1f2937" stroke-width="1.5"/>
+<text x="500.0" y="114.0" font-size="20" text-anchor="middle" fill="#1f2937">W(4) = 5 formas</text>
+<line x1="440" y1="134" x2="260" y2="180" stroke="#4b5563" stroke-width="2" marker-end="url(#f)"/>
+<line x1="560" y1="134" x2="740" y2="180" stroke="#4b5563" stroke-width="2" marker-end="url(#f)"/>
+<rect x="100" y="185" width="320" height="60" rx="6" fill="#dbeafe" stroke="#1f2937" stroke-width="1.5"/>
+<text x="260.0" y="209.04999999999998" font-size="17" text-anchor="middle" fill="#1f2937">último paso de 1</text>
+<text x="260.0" y="232.84999999999997" font-size="17" text-anchor="middle" fill="#1f2937">quedan 3: W(3) = 3</text>
+<rect x="580" y="185" width="320" height="60" rx="6" fill="#fde7cf" stroke="#1f2937" stroke-width="1.5"/>
+<text x="740.0" y="209.04999999999998" font-size="17" text-anchor="middle" fill="#1f2937">último paso de 2</text>
+<text x="740.0" y="232.84999999999997" font-size="17" text-anchor="middle" fill="#1f2937">quedan 2: W(2) = 2</text>
+<rect x="130" y="280" width="260" height="46" rx="6" fill="#ffffff" stroke="#1f2937" stroke-width="1.5"/>
+<text x="260.0" y="309.3" font-size="18" text-anchor="middle" fill="#1f2937">1+1+1  luego 1</text>
+<rect x="130" y="345" width="260" height="46" rx="6" fill="#ffffff" stroke="#1f2937" stroke-width="1.5"/>
+<text x="260.0" y="374.3" font-size="18" text-anchor="middle" fill="#1f2937">1+2  luego 1</text>
+<rect x="130" y="410" width="260" height="46" rx="6" fill="#ffffff" stroke="#1f2937" stroke-width="1.5"/>
+<text x="260.0" y="439.3" font-size="18" text-anchor="middle" fill="#1f2937">2+1  luego 1</text>
+<rect x="610" y="280" width="260" height="46" rx="6" fill="#ffffff" stroke="#1f2937" stroke-width="1.5"/>
+<text x="740.0" y="309.3" font-size="18" text-anchor="middle" fill="#1f2937">1+1  luego 2</text>
+<rect x="610" y="345" width="260" height="46" rx="6" fill="#ffffff" stroke="#1f2937" stroke-width="1.5"/>
+<text x="740.0" y="374.3" font-size="18" text-anchor="middle" fill="#1f2937">2  luego 2</text>
+<text x="500" y="515" font-size="16" text-anchor="middle" fill="#1f2937">Los dos grupos no comparten caminos y juntos los cubren todos:</text>
+<text x="500" y="540" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="bold">W(n) = W(n−1) + W(n−2)</text>
+</svg>
