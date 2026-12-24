@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" role="img" font-family="sans-serif">
+<title>Negar una condición paso a paso</title>
+<desc>La negación de si p entonces (q o r) se transforma en p y no q y no r, aplicando una ley en cada línea.</desc>
+<rect x="0" y="0" width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="23" text-anchor="middle" fill="#0f172a" font-weight="bold">Negar una condición paso a paso</text>
+<rect x="90" y="75" width="480" height="62" rx="10" fill="#dbeafe" stroke="#334155" stroke-width="2"/>
+<text x="330.0" y="112.6" font-size="20" text-anchor="middle" fill="#0f172a">no ( p → (q o r) )</text>
+<rect x="640" y="75" width="270" height="62" rx="10" fill="#fef3c7" stroke="#334155" stroke-width="2"/>
+<text x="775.0" y="111.6" font-size="17" text-anchor="middle" fill="#0f172a">expresión de partida</text>
+<line x1="330" y1="137" x2="330" y2="170" stroke="#334155" stroke-width="2.5"/>
+<polygon points="330.0,170.0 335.2,159.2 324.8,159.2" fill="#334155"/>
+<rect x="90" y="172" width="480" height="62" rx="10" fill="#dbeafe" stroke="#334155" stroke-width="2"/>
+<text x="330.0" y="209.6" font-size="20" text-anchor="middle" fill="#0f172a">no ( (no p) o (q o r) )</text>
+<rect x="640" y="172" width="270" height="62" rx="10" fill="#fef3c7" stroke="#334155" stroke-width="2"/>
+<text x="775.0" y="208.6" font-size="17" text-anchor="middle" fill="#0f172a">quitar la flecha</text>
+<line x1="330" y1="234" x2="330" y2="267" stroke="#334155" stroke-width="2.5"/>
+<polygon points="330.0,267.0 335.2,256.2 324.8,256.2" fill="#334155"/>
+<rect x="90" y="269" width="480" height="62" rx="10" fill="#dbeafe" stroke="#334155" stroke-width="2"/>
+<text x="330.0" y="306.6" font-size="20" text-anchor="middle" fill="#0f172a">(no no p) y no (q o r)</text>
+<rect x="640" y="269" width="270" height="62" rx="10" fill="#fef3c7" stroke="#334155" stroke-width="2"/>
+<text x="775.0" y="305.6" font-size="17" text-anchor="middle" fill="#0f172a">De Morgan</text>
+<line x1="330" y1="331" x2="330" y2="364" stroke="#334155" stroke-width="2.5"/>
+<polygon points="330.0,364.0 335.2,353.2 324.8,353.2" fill="#334155"/>
+<rect x="90" y="366" width="480" height="62" rx="10" fill="#dbeafe" stroke="#334155" stroke-width="2"/>
+<text x="330.0" y="403.6" font-size="20" text-anchor="middle" fill="#0f172a">p y no (q o r)</text>
+<rect x="640" y="366" width="270" height="62" rx="10" fill="#fef3c7" stroke="#334155" stroke-width="2"/>
+<text x="775.0" y="402.6" font-size="17" text-anchor="middle" fill="#0f172a">doble negación</text>
+<line x1="330" y1="428" x2="330" y2="461" stroke="#334155" stroke-width="2.5"/>
+<polygon points="330.0,461.0 335.2,450.2 324.8,450.2" fill="#334155"/>
+<rect x="90" y="463" width="480" height="62" rx="10" fill="#dcfce7" stroke="#334155" stroke-width="2"/>
+<text x="330.0" y="500.6" font-size="20" text-anchor="middle" fill="#0f172a">p y (no q) y (no r)</text>
+<rect x="640" y="463" width="270" height="62" rx="10" fill="#fef3c7" stroke="#334155" stroke-width="2"/>
+<text x="775.0" y="499.6" font-size="17" text-anchor="middle" fill="#0f172a">De Morgan otra vez</text>
+</svg>

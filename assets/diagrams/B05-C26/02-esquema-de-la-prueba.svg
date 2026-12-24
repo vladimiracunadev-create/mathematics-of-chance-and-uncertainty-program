@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Esquema de una inducción estructural</title>
+<desc>Se prueba la propiedad en los casos base y en cada constructor suponiéndola para las partes.</desc>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4b5563"/></marker></defs>
+<rect width="1000" height="560" fill="#fbfbfd"/>
+<text x="500" y="48" font-size="24" text-anchor="middle" fill="#1f2937" font-weight="bold">Una demostración copia la forma de la definición</text>
+<rect x="70" y="100" width="380" height="110" rx="10" fill="#e9f7ee" stroke="#2e8b57" stroke-width="2"/>
+<text x="260.0" y="134" font-size="18" text-anchor="middle" fill="#1f2937">Caso base: hoja</text>
+<text x="260.0" y="161" font-size="18" text-anchor="middle" fill="#1f2937">L = 1 e I = 0</text>
+<text x="260.0" y="188" font-size="18" text-anchor="middle" fill="#1f2937">1 = 0 + 1, se cumple</text>
+<rect x="550" y="100" width="380" height="110" rx="10" fill="#e8f1fd" stroke="#1f6feb" stroke-width="2"/>
+<text x="740.0" y="134" font-size="18" text-anchor="middle" fill="#1f2937">Paso: nodo con hijos A y B</text>
+<text x="740.0" y="161" font-size="18" text-anchor="middle" fill="#1f2937">hipótesis: L(A) = I(A) + 1</text>
+<text x="740.0" y="188" font-size="18" text-anchor="middle" fill="#1f2937">hipótesis: L(B) = I(B) + 1</text>
+<line x1="260" y1="210" x2="400" y2="290" stroke="#4b5563" stroke-width="2.5" marker-end="url(#f)"/>
+<line x1="740" y1="210" x2="600" y2="290" stroke="#4b5563" stroke-width="2.5" marker-end="url(#f)"/>
+<rect x="250" y="295" width="500" height="110" rx="10" fill="#f1ecfd" stroke="#7c5cff" stroke-width="2"/>
+<text x="500.0" y="329" font-size="18" text-anchor="middle" fill="#1f2937">L = L(A) + L(B) = I(A) + I(B) + 2</text>
+<text x="500.0" y="356" font-size="18" text-anchor="middle" fill="#1f2937">I = I(A) + I(B) + 1</text>
+<text x="500.0" y="383" font-size="18" text-anchor="middle" fill="#1f2937">luego L = I + 1</text>
+<line x1="500" y1="405" x2="500" y2="445" stroke="#4b5563" stroke-width="2.5" marker-end="url(#f)"/>
+<rect x="250" y="450" width="500" height="70" rx="10" fill="#fef3e2" stroke="#e67e22" stroke-width="2"/>
+<text x="500.0" y="492" font-size="19" text-anchor="middle" fill="#1f2937">Vale para todo árbol generado</text>
+</svg>

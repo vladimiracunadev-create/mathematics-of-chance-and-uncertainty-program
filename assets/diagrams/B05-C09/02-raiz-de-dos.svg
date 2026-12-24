@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Por qué la raíz de 2 no es racional</title>
+<desc>Si a y b no tienen factores comunes y a cuadrado es 2 b cuadrado, ambos resultan pares.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#43505f"/></marker></defs>
+<rect x="0" y="0" width="1000" height="560" fill="#fbfcfe"/>
+<text x="500" y="45" font-size="22" text-anchor="middle" fill="#1d2733" font-weight="bold">Supuesto: raíz de 2 = a/b, fracción irreducible</text>
+<rect x="160" y="80" width="680" height="65" rx="10" fill="#e7f0fb" stroke="#1f5fa8" stroke-width="2"/>
+<text x="500.0" y="119.15" font-size="19" text-anchor="middle" fill="#1d2733">a² = 2b²</text>
+<rect x="160" y="175" width="680" height="65" rx="10" fill="#e7f0fb" stroke="#1f5fa8" stroke-width="2"/>
+<text x="500.0" y="214.15" font-size="19" text-anchor="middle" fill="#1d2733">a² es par, así que a es par: a = 2c</text>
+<line x1="500" y1="148" x2="500" y2="172" stroke="#43505f" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="160" y="270" width="680" height="65" rx="10" fill="#e7f0fb" stroke="#1f5fa8" stroke-width="2"/>
+<text x="500.0" y="309.15" font-size="19" text-anchor="middle" fill="#1d2733">4c² = 2b², es decir, b² = 2c²</text>
+<line x1="500" y1="243" x2="500" y2="267" stroke="#43505f" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="160" y="365" width="680" height="65" rx="10" fill="#e7f0fb" stroke="#1f5fa8" stroke-width="2"/>
+<text x="500.0" y="404.15" font-size="19" text-anchor="middle" fill="#1d2733">b² es par, así que b es par</text>
+<line x1="500" y1="338" x2="500" y2="362" stroke="#43505f" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="160" y="460" width="680" height="65" rx="10" fill="#fbe9e7" stroke="#b3402f" stroke-width="2"/>
+<text x="500.0" y="499.15" font-size="19" text-anchor="middle" fill="#1d2733">a y b pares: comparten el factor 2. ¡Contradicción!</text>
+<line x1="500" y1="433" x2="500" y2="457" stroke="#43505f" stroke-width="2.5" marker-end="url(#a)"/>
+</svg>

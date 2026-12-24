@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Inducción como fila de dominó</title>
+<desc>El caso base empuja la primera ficha y el paso inductivo asegura que cada ficha tumba la siguiente.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#43505f"/></marker></defs>
+<rect x="0" y="0" width="1000" height="560" fill="#fbfcfe"/>
+<text x="500" y="45" font-size="22" text-anchor="middle" fill="#1d2733" font-weight="bold">Dos obligaciones para alcanzar todos los naturales</text>
+<rect x="80" y="170" width="90" height="180" rx="10" fill="#e6f4ea" stroke="#2e7d4f" stroke-width="2"/>
+<text x="125.0" y="267.0" font-size="20" text-anchor="middle" fill="#1d2733">P(1)</text>
+<line x1="175" y1="260" x2="223" y2="260" stroke="#43505f" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="230" y="170" width="90" height="180" rx="10" fill="#e7f0fb" stroke="#1f5fa8" stroke-width="2"/>
+<text x="275.0" y="267.0" font-size="20" text-anchor="middle" fill="#1d2733">P(2)</text>
+<line x1="325" y1="260" x2="373" y2="260" stroke="#43505f" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="380" y="170" width="90" height="180" rx="10" fill="#e7f0fb" stroke="#1f5fa8" stroke-width="2"/>
+<text x="425.0" y="267.0" font-size="20" text-anchor="middle" fill="#1d2733">P(3)</text>
+<line x1="475" y1="260" x2="523" y2="260" stroke="#43505f" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="530" y="170" width="90" height="180" rx="10" fill="#e7f0fb" stroke="#1f5fa8" stroke-width="2"/>
+<text x="575.0" y="267.0" font-size="20" text-anchor="middle" fill="#1d2733">...</text>
+<line x1="625" y1="260" x2="673" y2="260" stroke="#43505f" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="680" y="170" width="90" height="180" rx="10" fill="#e7f0fb" stroke="#1f5fa8" stroke-width="2"/>
+<text x="725.0" y="267.0" font-size="20" text-anchor="middle" fill="#1d2733">P(k)</text>
+<line x1="775" y1="260" x2="823" y2="260" stroke="#43505f" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="830" y="170" width="90" height="180" rx="10" fill="#e7f0fb" stroke="#1f5fa8" stroke-width="2"/>
+<text x="875.0" y="267.0" font-size="20" text-anchor="middle" fill="#1d2733">P(k+1)</text>
+<rect x="60" y="400" width="380" height="100" rx="10" fill="#e6f4ea" stroke="#2e7d4f" stroke-width="2"/>
+<text x="250.0" y="442.5" font-size="20" text-anchor="middle" fill="#1d2733" font-weight="bold">Caso base</text>
+<text x="250.0" y="471.5" font-size="20" text-anchor="middle" fill="#1d2733">compruebo P(1)</text>
+<rect x="560" y="400" width="380" height="100" rx="10" fill="#fdf3dd" stroke="#9a6a00" stroke-width="2"/>
+<text x="750.0" y="442.5" font-size="20" text-anchor="middle" fill="#1d2733" font-weight="bold">Paso inductivo</text>
+<text x="750.0" y="471.5" font-size="20" text-anchor="middle" fill="#1d2733">si P(k), entonces P(k+1)</text>
+<line x1="125" y1="395" x2="125" y2="358" stroke="#43505f" stroke-width="2.5" marker-end="url(#a)"/>
+<text x="500" y="120" font-size="18" text-anchor="middle" fill="#1d2733">Cada flecha es la misma implicación, válida para cualquier k ≥ 1.</text>
+</svg>

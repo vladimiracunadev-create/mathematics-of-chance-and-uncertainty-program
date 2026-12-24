@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Método del contraejemplo mínimo</title>
+<desc>Se supone que hay contraejemplos, se toma el menor y se llega a una contradicción.</desc>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4b5563"/></marker></defs>
+<rect width="1000" height="560" fill="#fbfbfd"/>
+<text x="500" y="48" font-size="24" text-anchor="middle" fill="#1f2937" font-weight="bold">Cómo se prueba con el menor contraejemplo</text>
+<rect x="230" y="85" width="540" height="70" rx="10" fill="#e8f1fd" stroke="#1f6feb" stroke-width="2"/>
+<text x="500.0" y="126" font-size="18" text-anchor="middle" fill="#1f2937">1. C = conjunto de los n que fallan</text>
+<line x1="500" y1="155" x2="500" y2="190" stroke="#4b5563" stroke-width="2.5" marker-end="url(#f)"/>
+<rect x="230" y="195" width="540" height="70" rx="10" fill="#ffffff" stroke="#6b7280" stroke-width="2"/>
+<text x="500.0" y="236" font-size="18" text-anchor="middle" fill="#1f2937">2. Supón C no vacío: existe m, su mínimo</text>
+<line x1="500" y1="265" x2="500" y2="300" stroke="#4b5563" stroke-width="2.5" marker-end="url(#f)"/>
+<rect x="230" y="305" width="540" height="70" rx="10" fill="#ffffff" stroke="#6b7280" stroke-width="2"/>
+<text x="500.0" y="346" font-size="18" text-anchor="middle" fill="#1f2937">3. Los valores menores que m sí cumplen</text>
+<line x1="500" y1="375" x2="500" y2="410" stroke="#4b5563" stroke-width="2.5" marker-end="url(#f)"/>
+<rect x="120" y="415" width="360" height="100" rx="10" fill="#fdecec" stroke="#c0392b" stroke-width="2"/>
+<text x="300.0" y="458" font-size="18" text-anchor="middle" fill="#1f2937">4a. m cumple la propiedad:</text>
+<text x="300.0" y="485" font-size="18" text-anchor="middle" fill="#1f2937">contradice m en C</text>
+<rect x="520" y="415" width="360" height="100" rx="10" fill="#fdecec" stroke="#c0392b" stroke-width="2"/>
+<text x="700.0" y="458" font-size="18" text-anchor="middle" fill="#1f2937">4b. hay un fallo menor:</text>
+<text x="700.0" y="485" font-size="18" text-anchor="middle" fill="#1f2937">contradice que m es mínimo</text>
+<line x1="420" y1="375" x2="330" y2="412" stroke="#4b5563" stroke-width="2.5" marker-end="url(#f)"/>
+<line x1="580" y1="375" x2="670" y2="412" stroke="#4b5563" stroke-width="2.5" marker-end="url(#f)"/>
+</svg>

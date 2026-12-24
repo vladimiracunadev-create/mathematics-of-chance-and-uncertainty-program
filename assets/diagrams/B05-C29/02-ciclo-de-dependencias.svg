@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Razonamiento circular como ciclo</title>
+<desc>Si A se prueba con B, B con C y C con A, nada queda apoyado en un punto de partida.</desc>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4b5563"/></marker></defs>
+<rect width="1000" height="560" fill="#fbfbfd"/>
+<text x="500" y="48" font-size="24" text-anchor="middle" fill="#1f2937" font-weight="bold">Dependencias de una demostración</text>
+<text x="250" y="100" font-size="19" text-anchor="middle" fill="#1f2937" font-weight="bold">Circular: hay un ciclo</text>
+<rect x="170" y="130" width="160" height="60" rx="10" fill="#fdecec" stroke="#c0392b" stroke-width="2"/>
+<text x="250.0" y="167" font-size="19" text-anchor="middle" fill="#1f2937">Lema A</text>
+<rect x="320" y="310" width="160" height="60" rx="10" fill="#fdecec" stroke="#c0392b" stroke-width="2"/>
+<text x="400.0" y="347" font-size="19" text-anchor="middle" fill="#1f2937">Lema B</text>
+<rect x="30" y="310" width="160" height="60" rx="10" fill="#fdecec" stroke="#c0392b" stroke-width="2"/>
+<text x="110.0" y="347" font-size="19" text-anchor="middle" fill="#1f2937">Lema C</text>
+<line x1="300" y1="190" x2="390" y2="308" stroke="#4b5563" stroke-width="2.5" marker-end="url(#f)"/>
+<line x1="318" y1="340" x2="192" y2="340" stroke="#4b5563" stroke-width="2.5" marker-end="url(#f)"/>
+<line x1="110" y1="308" x2="200" y2="192" stroke="#4b5563" stroke-width="2.5" marker-end="url(#f)"/>
+<text x="250" y="430" font-size="16" text-anchor="middle" fill="#1f2937">flecha: «usa como premisa»</text>
+<text x="750" y="100" font-size="19" text-anchor="middle" fill="#1f2937" font-weight="bold">Sana: termina en axiomas</text>
+<rect x="670" y="130" width="160" height="60" rx="10" fill="#e9f7ee" stroke="#2e8b57" stroke-width="2"/>
+<text x="750.0" y="167" font-size="19" text-anchor="middle" fill="#1f2937">Teorema</text>
+<rect x="560" y="270" width="160" height="60" rx="10" fill="#e9f7ee" stroke="#2e8b57" stroke-width="2"/>
+<text x="640.0" y="307" font-size="19" text-anchor="middle" fill="#1f2937">Lema 1</text>
+<rect x="780" y="270" width="160" height="60" rx="10" fill="#e9f7ee" stroke="#2e8b57" stroke-width="2"/>
+<text x="860.0" y="307" font-size="19" text-anchor="middle" fill="#1f2937">Lema 2</text>
+<rect x="650" y="420" width="200" height="60" rx="10" fill="#e8f1fd" stroke="#1f6feb" stroke-width="2"/>
+<text x="750.0" y="457" font-size="19" text-anchor="middle" fill="#1f2937">Axiomas</text>
+<line x1="720" y1="190" x2="650" y2="268" stroke="#4b5563" stroke-width="2.5" marker-end="url(#f)"/>
+<line x1="780" y1="190" x2="850" y2="268" stroke="#4b5563" stroke-width="2.5" marker-end="url(#f)"/>
+<line x1="650" y1="330" x2="710" y2="418" stroke="#4b5563" stroke-width="2.5" marker-end="url(#f)"/>
+<line x1="850" y1="330" x2="790" y2="418" stroke="#4b5563" stroke-width="2.5" marker-end="url(#f)"/>
+<rect x="150" y="500" width="700" height="44" rx="10" fill="#fef3e2" stroke="#e67e22" stroke-width="2"/>
+<text x="500.0" y="528" font-size="18" text-anchor="middle" fill="#1f2937">Un ciclo no demuestra ninguno de sus miembros</text>
+</svg>

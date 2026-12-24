@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Construcción de árboles binarios completos</title>
+<desc>Una hoja es un árbol; unir dos árboles bajo un nodo nuevo da otro árbol. Se cuentan hojas e internos.</desc>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4b5563"/></marker></defs>
+<rect width="1000" height="560" fill="#fbfbfd"/>
+<text x="500" y="48" font-size="24" text-anchor="middle" fill="#1f2937" font-weight="bold">Dos reglas que generan todos los árboles binarios completos</text>
+<text x="165" y="100" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="bold">Base: una hoja</text>
+<circle cx="165" cy="190" r="28" fill="#e9f7ee" stroke="#2e8b57" stroke-width="2"/>
+<text x="165" y="196" font-size="17" text-anchor="middle" fill="#1f2937">h</text>
+<text x="165" y="260" font-size="16" text-anchor="middle" fill="#1f2937">hojas 1, internos 0</text>
+<text x="470" y="100" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="bold">Regla: unir dos árboles</text>
+<line x1="455" y1="170" x2="405" y2="235" stroke="#4b5563" stroke-width="2.5"/>
+<line x1="485" y1="170" x2="535" y2="235" stroke="#4b5563" stroke-width="2.5"/>
+<circle cx="470" cy="150" r="28" fill="#e8f1fd" stroke="#1f6feb" stroke-width="2"/>
+<text x="470" y="156" font-size="17" text-anchor="middle" fill="#1f2937">n</text>
+<circle cx="390" cy="260" r="32" fill="#e9f7ee" stroke="#2e8b57" stroke-width="2"/>
+<text x="390" y="266" font-size="17" text-anchor="middle" fill="#1f2937">A</text>
+<circle cx="550" cy="260" r="32" fill="#e9f7ee" stroke="#2e8b57" stroke-width="2"/>
+<text x="550" y="266" font-size="17" text-anchor="middle" fill="#1f2937">B</text>
+<text x="820" y="100" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="bold">Ejemplo ya construido</text>
+<line x1="805" y1="164" x2="760" y2="226" stroke="#4b5563" stroke-width="2.5"/>
+<line x1="835" y1="164" x2="880" y2="226" stroke="#4b5563" stroke-width="2.5"/>
+<line x1="866" y1="266" x2="832" y2="328" stroke="#4b5563" stroke-width="2.5"/>
+<line x1="894" y1="266" x2="928" y2="328" stroke="#4b5563" stroke-width="2.5"/>
+<circle cx="820" cy="145" r="24" fill="#e8f1fd" stroke="#1f6feb" stroke-width="2"/>
+<text x="820" y="151" font-size="17" text-anchor="middle" fill="#1f2937">n</text>
+<circle cx="750" cy="247" r="24" fill="#e9f7ee" stroke="#2e8b57" stroke-width="2"/>
+<text x="750" y="253" font-size="17" text-anchor="middle" fill="#1f2937">h</text>
+<circle cx="890" cy="247" r="24" fill="#e8f1fd" stroke="#1f6feb" stroke-width="2"/>
+<text x="890" y="253" font-size="17" text-anchor="middle" fill="#1f2937">n</text>
+<circle cx="820" cy="350" r="24" fill="#e9f7ee" stroke="#2e8b57" stroke-width="2"/>
+<text x="820" y="356" font-size="17" text-anchor="middle" fill="#1f2937">h</text>
+<circle cx="940" cy="350" r="24" fill="#e9f7ee" stroke="#2e8b57" stroke-width="2"/>
+<text x="940" y="356" font-size="17" text-anchor="middle" fill="#1f2937">h</text>
+<rect x="120" y="420" width="760" height="90" rx="10" fill="#fef3e2" stroke="#e67e22" stroke-width="2"/>
+<text x="500.0" y="458" font-size="18" text-anchor="middle" fill="#1f2937">Ejemplo: 3 hojas y 2 nodos internos</text>
+<text x="500.0" y="485" font-size="18" text-anchor="middle" fill="#1f2937">En los tres dibujos: hojas = internos + 1</text>
+</svg>

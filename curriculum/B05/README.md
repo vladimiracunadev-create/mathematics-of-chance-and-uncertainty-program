@@ -3,9 +3,9 @@
 
 # 📘 Bloque 05 — Lógica y demostración
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 95 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 117 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-95-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-117-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -43,7 +43,7 @@ Esa distinción importa mucho en un programa sobre azar. La probabilidad trabaja
 
 Este documento es una guía de estudio. No sustituye a las clases, pero explica con calma lo que se estudia en ellas, cómo se conectan y qué se espera que domines al final. Puedes leerlo de principio a fin o consultar una sección cuando una clase se te atragante. Los números que aparecen en los ejemplos se han comprobado con código, y cuando un ejemplo no es numérico se resuelve como un pequeño caso de análisis.
 
-Una advertencia sobre el estado del trabajo. El temario del bloque está revisado, pero las veintidós clases son todavía fichas por desarrollar. El estado de cada clase figura en la tabla de clases de la guía del bloque y el de todo el programa en el [estado del programa](../../docs/status.md); ninguna se considera completa sin revisión humana independiente. Aquí describimos lo que se estudia, y nada de lo que leas debe entenderse como una clase terminada ni revisada por una persona ajena al proyecto.
+Una advertencia sobre el estado del trabajo. Las clases de este bloque están desarrolladas, cada una con diagramas, ejercicios resueltos y fuentes; ninguna se considera completa sin una revisión humana independiente. El estado de cada clase figura en la tabla de clases de la guía del bloque y el de todo el programa en el [estado del programa](../../docs/status.md); ninguna se considera completa sin revisión humana independiente. Aquí describimos lo que se estudia, y nada de lo que leas debe entenderse como una clase terminada ni revisada por una persona ajena al proyecto.
 
 ## Por qué está en ese lugar de la ruta
 
@@ -118,33 +118,33 @@ El esquema toma la frase «si n es múltiplo de 4, entonces n es par». En la fi
 <!-- clases:inicio -->
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
-| [B05-C01 — Proposiciones](B05-C01.md) | 📝 ficha (por desarrollar) | B02 |
-| [B05-C03 — Cuantificadores](B05-C03.md) | 📝 ficha (por desarrollar) | B02 |
-| [B05-C05 — Implicación](B05-C05.md) | 📝 ficha (por desarrollar) | B02 |
-| [B05-C07 — Contraposición](B05-C07.md) | 📝 ficha (por desarrollar) | B02 |
-| [B05-C09 — Contradicción](B05-C09.md) | 📝 ficha (por desarrollar) | B02 |
-| [B05-C11 — Inducción](B05-C11.md) | 📝 ficha (por desarrollar) | B02 |
-| [B05-C13 — Contraejemplos](B05-C13.md) | 📝 ficha (por desarrollar) | B02 |
-| [B05-C15 — Invariantes](B05-C15.md) | 📝 ficha (por desarrollar) | B02 |
-| [B05-C17 — Axiomas](B05-C17.md) | 📝 ficha (por desarrollar) | B02 |
-| [B05-C19 — Demostraciones constructivas](B05-C19.md) | 📝 ficha (por desarrollar) | B02 |
-| [B05-C21 — Tablas de verdad](B05-C21.md) | 📝 ficha (por desarrollar) | B02 |
-| [B05-C22 — Equivalencias y leyes de De Morgan](B05-C22.md) | 📝 ficha (por desarrollar) | B02 |
-| [B05-C23 — Cuantificadores negados](B05-C23.md) | 📝 ficha (por desarrollar) | B02 |
-| [B05-C24 — Demostración directa](B05-C24.md) | 📝 ficha (por desarrollar) | B02 |
-| [B05-C25 — Existencia y unicidad](B05-C25.md) | 📝 ficha (por desarrollar) | B02 |
-| [B05-C26 — Inducción estructural](B05-C26.md) | 📝 ficha (por desarrollar) | B02 |
-| [B05-C27 — Demostración por casos](B05-C27.md) | 📝 ficha (por desarrollar) | B02 |
-| [B05-C28 — Principio del buen orden](B05-C28.md) | 📝 ficha (por desarrollar) | B02 |
-| [B05-C29 — Errores lógicos y circularidad](B05-C29.md) | 📝 ficha (por desarrollar) | B02 |
-| [B05-C30 — Conjetura frente a teorema](B05-C30.md) | 📝 ficha (por desarrollar) | B02 |
-| [B05-C31 — Demostraciones asistidas por computador](B05-C31.md) | 📝 ficha (por desarrollar) | B02 |
-| [B05-C32 — Lectura y crítica de una prueba](B05-C32.md) | 📝 ficha (por desarrollar) | B02 |
+| [B05-C01 — Proposiciones](B05-C01.md) | ✅ desarrollada | B02 |
+| [B05-C03 — Cuantificadores](B05-C03.md) | ✅ desarrollada | B02 |
+| [B05-C05 — Implicación](B05-C05.md) | ✅ desarrollada | B02 |
+| [B05-C07 — Contraposición](B05-C07.md) | ✅ desarrollada | B02 |
+| [B05-C09 — Contradicción](B05-C09.md) | ✅ desarrollada | B02 |
+| [B05-C11 — Inducción](B05-C11.md) | ✅ desarrollada | B02 |
+| [B05-C13 — Contraejemplos](B05-C13.md) | ✅ desarrollada | B02 |
+| [B05-C15 — Invariantes](B05-C15.md) | ✅ desarrollada | B02 |
+| [B05-C17 — Axiomas](B05-C17.md) | ✅ desarrollada | B02 |
+| [B05-C19 — Demostraciones constructivas](B05-C19.md) | ✅ desarrollada | B02 |
+| [B05-C21 — Tablas de verdad](B05-C21.md) | ✅ desarrollada | B02 |
+| [B05-C22 — Equivalencias y leyes de De Morgan](B05-C22.md) | ✅ desarrollada | B02 |
+| [B05-C23 — Cuantificadores negados](B05-C23.md) | ✅ desarrollada | B02 |
+| [B05-C24 — Demostración directa](B05-C24.md) | ✅ desarrollada | B02 |
+| [B05-C25 — Existencia y unicidad](B05-C25.md) | ✅ desarrollada | B02 |
+| [B05-C26 — Inducción estructural](B05-C26.md) | ✅ desarrollada | B02 |
+| [B05-C27 — Demostración por casos](B05-C27.md) | ✅ desarrollada | B02 |
+| [B05-C28 — Principio del buen orden](B05-C28.md) | ✅ desarrollada | B02 |
+| [B05-C29 — Errores lógicos y circularidad](B05-C29.md) | ✅ desarrollada | B02 |
+| [B05-C30 — Conjetura frente a teorema](B05-C30.md) | ✅ desarrollada | B02 |
+| [B05-C31 — Demostraciones asistidas por computador](B05-C31.md) | ✅ desarrollada | B02 |
+| [B05-C32 — Lectura y crítica de una prueba](B05-C32.md) | ✅ desarrollada | B02 |
 <!-- clases:fin -->
 
 ## Clase por clase
 
-Cada ficha describe lo que se estudia en la clase. Recuerda que todas son fichas por desarrollar: el texto de abajo es una guía de lo que vas a encontrar, no una clase terminada.
+
 
 ### B05-C01 — Proposiciones
 
@@ -552,7 +552,7 @@ El cuarto es el de los límites de la propia lógica formal. Existen resultados 
 
 El quinto límite es de este programa. Que una afirmación se pueda probar no significa que sea útil para decidir en la vida real. Un teorema es verdadero dentro de su marco, bajo sus hipótesis. Aplicarlo a un fenómeno concreto exige comprobar que el modelo encaja, y eso es un juicio empírico, no una demostración. Del mismo modo, ningún razonamiento lógico, ni la inteligencia artificial, ni la computación cuántica permiten predecir el resultado de un sorteo genuinamente aleatorio: lo que las matemáticas ofrecen son leyes sobre el comportamiento conjunto, no profecías sobre el caso individual.
 
-El último matiz es sobre el estado de este material. Las clases del bloque son fichas por desarrollar, y los ejemplos de esta guía son ilustraciones, no sustitutos de las clases. Mientras no haya revisión humana independiente, el contenido debe leerse como borrador de estudio.
+El último matiz es sobre el estado de este material. Mientras no haya revisión humana independiente, el contenido debe leerse como borrador de estudio.
 
 ## Cómo estudiar el bloque
 

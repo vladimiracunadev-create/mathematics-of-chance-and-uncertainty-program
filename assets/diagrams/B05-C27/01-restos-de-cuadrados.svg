@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Restos de un cuadrado módulo 4</title>
+<desc>Los cuatro restos posibles de un entero y el resto de su cuadrado: siempre 0 o 1.</desc>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4b5563"/></marker></defs>
+<rect width="1000" height="560" fill="#fbfbfd"/>
+<text x="500" y="48" font-size="24" text-anchor="middle" fill="#1f2937" font-weight="bold">Cuatro casos cubren todos los enteros</text>
+<rect x="50" y="110" width="210" height="70" rx="10" fill="#e8f1fd" stroke="#1f6feb" stroke-width="2"/>
+<text x="155.0" y="152" font-size="20" text-anchor="middle" fill="#1f2937">n = 4k</text>
+<line x1="155" y1="180" x2="155" y2="230" stroke="#4b5563" stroke-width="2.5" marker-end="url(#f)"/>
+<rect x="50" y="235" width="210" height="80" rx="10" fill="#ffffff" stroke="#6b7280" stroke-width="2"/>
+<text x="155.0" y="268" font-size="17" text-anchor="middle" fill="#1f2937">n² =</text>
+<text x="155.0" y="294" font-size="17" text-anchor="middle" fill="#1f2937">16k²</text>
+<line x1="155" y1="315" x2="155" y2="365" stroke="#4b5563" stroke-width="2.5" marker-end="url(#f)"/>
+<rect x="50" y="370" width="210" height="70" rx="10" fill="#e9f7ee" stroke="#2e8b57" stroke-width="2"/>
+<text x="155.0" y="412" font-size="20" text-anchor="middle" fill="#1f2937">resto 0</text>
+<rect x="280" y="110" width="210" height="70" rx="10" fill="#e8f1fd" stroke="#1f6feb" stroke-width="2"/>
+<text x="385.0" y="152" font-size="20" text-anchor="middle" fill="#1f2937">n = 4k+1</text>
+<line x1="385" y1="180" x2="385" y2="230" stroke="#4b5563" stroke-width="2.5" marker-end="url(#f)"/>
+<rect x="280" y="235" width="210" height="80" rx="10" fill="#ffffff" stroke="#6b7280" stroke-width="2"/>
+<text x="385.0" y="268" font-size="17" text-anchor="middle" fill="#1f2937">n² =</text>
+<text x="385.0" y="294" font-size="17" text-anchor="middle" fill="#1f2937">16k² + 8k + 1</text>
+<line x1="385" y1="315" x2="385" y2="365" stroke="#4b5563" stroke-width="2.5" marker-end="url(#f)"/>
+<rect x="280" y="370" width="210" height="70" rx="10" fill="#fef3e2" stroke="#e67e22" stroke-width="2"/>
+<text x="385.0" y="412" font-size="20" text-anchor="middle" fill="#1f2937">resto 1</text>
+<rect x="510" y="110" width="210" height="70" rx="10" fill="#e8f1fd" stroke="#1f6feb" stroke-width="2"/>
+<text x="615.0" y="152" font-size="20" text-anchor="middle" fill="#1f2937">n = 4k+2</text>
+<line x1="615" y1="180" x2="615" y2="230" stroke="#4b5563" stroke-width="2.5" marker-end="url(#f)"/>
+<rect x="510" y="235" width="210" height="80" rx="10" fill="#ffffff" stroke="#6b7280" stroke-width="2"/>
+<text x="615.0" y="268" font-size="17" text-anchor="middle" fill="#1f2937">n² =</text>
+<text x="615.0" y="294" font-size="17" text-anchor="middle" fill="#1f2937">16k² + 16k + 4</text>
+<line x1="615" y1="315" x2="615" y2="365" stroke="#4b5563" stroke-width="2.5" marker-end="url(#f)"/>
+<rect x="510" y="370" width="210" height="70" rx="10" fill="#e9f7ee" stroke="#2e8b57" stroke-width="2"/>
+<text x="615.0" y="412" font-size="20" text-anchor="middle" fill="#1f2937">resto 0</text>
+<rect x="740" y="110" width="210" height="70" rx="10" fill="#e8f1fd" stroke="#1f6feb" stroke-width="2"/>
+<text x="845.0" y="152" font-size="20" text-anchor="middle" fill="#1f2937">n = 4k+3</text>
+<line x1="845" y1="180" x2="845" y2="230" stroke="#4b5563" stroke-width="2.5" marker-end="url(#f)"/>
+<rect x="740" y="235" width="210" height="80" rx="10" fill="#ffffff" stroke="#6b7280" stroke-width="2"/>
+<text x="845.0" y="268" font-size="17" text-anchor="middle" fill="#1f2937">n² =</text>
+<text x="845.0" y="294" font-size="17" text-anchor="middle" fill="#1f2937">16k² + 24k + 9</text>
+<line x1="845" y1="315" x2="845" y2="365" stroke="#4b5563" stroke-width="2.5" marker-end="url(#f)"/>
+<rect x="740" y="370" width="210" height="70" rx="10" fill="#fef3e2" stroke="#e67e22" stroke-width="2"/>
+<text x="845.0" y="412" font-size="20" text-anchor="middle" fill="#1f2937">resto 1</text>
+<text x="500" y="500" font-size="19" text-anchor="middle" fill="#1f2937" font-weight="bold">Ningún cuadrado deja resto 2 ni resto 3 al dividir entre 4</text>
+</svg>
