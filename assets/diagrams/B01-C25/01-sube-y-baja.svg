@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif" role="img">
+<title>Subir 20 por ciento y bajar 20 por ciento no devuelve el valor inicial</title>
+<desc>Barras de 100, 120 y 96. La segunda se obtiene multiplicando por 1,2 y la tercera multiplicando por 0,8.</desc>
+<rect x="0" y="0" width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="55" font-size="24" fill="#1f2933" text-anchor="middle" font-weight="bold">+20 % y después −20 % termina en 96, no en 100</text>
+<rect x="130" y="200" width="160" height="250" rx="0" fill="#64748b" stroke="#64748b" stroke-width="2"/>
+<text x="210" y="186" font-size="26" fill="#64748b" text-anchor="middle" font-weight="bold">100</text>
+<text x="210" y="490" font-size="20" fill="#1f2933" text-anchor="middle">inicio</text>
+<rect x="420" y="150" width="160" height="300" rx="0" fill="#1f6feb" stroke="#1f6feb" stroke-width="2"/>
+<text x="500" y="136" font-size="26" fill="#1f6feb" text-anchor="middle" font-weight="bold">120</text>
+<text x="500" y="490" font-size="20" fill="#1f2933" text-anchor="middle">tras subir</text>
+<rect x="710" y="210" width="160" height="240" rx="0" fill="#c2620a" stroke="#c2620a" stroke-width="2"/>
+<text x="790" y="196" font-size="26" fill="#c2620a" text-anchor="middle" font-weight="bold">96</text>
+<text x="790" y="490" font-size="20" fill="#1f2933" text-anchor="middle">tras bajar</text>
+<line x1="90" y1="450" x2="910" y2="450" stroke="#1f2933" stroke-width="3"/>
+<line x1="90" y1="200" x2="750" y2="200" stroke="#b42318" stroke-width="2" stroke-dasharray="8 6"/>
+<line x1="830" y1="200" x2="910" y2="200" stroke="#b42318" stroke-width="2" stroke-dasharray="8 6"/>
+<line x1="300" y1="100" x2="410" y2="100" stroke="#1f6feb" stroke-width="3"/>
+<polygon points="410.0,100.0 399.2,94.8 399.2,105.2" fill="#1f6feb"/>
+<text x="355" y="88" font-size="22" fill="#1f6feb" text-anchor="middle" font-weight="bold">× 1,2</text>
+<line x1="590" y1="100" x2="700" y2="100" stroke="#c2620a" stroke-width="3"/>
+<polygon points="700.0,100.0 689.2,94.8 689.2,105.2" fill="#c2620a"/>
+<text x="645" y="88" font-size="22" fill="#c2620a" text-anchor="middle" font-weight="bold">× 0,8</text>
+<text x="910" y="188" font-size="16" fill="#b42318" text-anchor="end">nivel 100</text>
+<text x="500" y="530" font-size="22" fill="#1f2933" text-anchor="middle" font-weight="bold">factor total: 1,2 × 0,8 = 0,96, es decir, −4 %</text>
+</svg>

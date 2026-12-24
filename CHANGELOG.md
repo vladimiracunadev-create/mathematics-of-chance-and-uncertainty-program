@@ -3,9 +3,9 @@
 
 # 📜 Registro de cambios
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 5 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 20 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-5-2e8b57?style=flat-square)](docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-20-2e8b57?style=flat-square)](docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](LICENSE-CONTENT.md)
 
 [🏠 Inicio](README.md) ·
 [👋 Empieza](docs/EMPIEZA-AQUI.md) ·
@@ -29,6 +29,8 @@ Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). E
 
 ## Sin publicar (sigue en 0.1.0)
 
+- **Bloque B01 con sus 20 clases desarrolladas**: 15 clases nuevas, cada una con 2 SVG, ejercicios resueltos, laboratorio en Python y referencias; sin revisión humana independiente.
+- **Estándar de clase ajustado**: al menos 5.000 caracteres de prosa, 2 SVG y 3 ejercicios; las clases tienen navegación anterior/siguiente.
 - **Guía de estudio de los 108 bloques** (`curriculum/Bxx/README.md`): más de 5.000 palabras cada una (983.839 en total; la menor tiene 5.644), 2 SVG originales por bloque, ejemplos con cifras comprobadas, glosario bilingüe y autoevaluación (`AUTOEVALUACION.md`, al menos 10 preguntas con respuesta). Validadas con `scripts/validate_block.py`; sin revisión humana independiente.
 - **Navegación entre bloques** (anterior · todos los bloques · README principal · siguiente) e índice de los 108 bloques en el README principal.
 - `docs/guia-redaccion-bloque.md`, `scripts/validate_block.py`, `scripts/build_block_readmes.py`, `tests/test_validate_block.py` y un paso nuevo del CI que valida los bloques.

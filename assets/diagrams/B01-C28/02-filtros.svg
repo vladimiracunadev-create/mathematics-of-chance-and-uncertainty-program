@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif" role="img">
+<title>Cadena de controles de plausibilidad</title>
+<desc>Cuatro filtros sucesivos: signo y unidades, rango, orden de magnitud y última cifra o resto módulo 9.</desc>
+<rect x="0" y="0" width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="55" font-size="26" fill="#1f2937" text-anchor="middle" font-weight="bold">Cuatro filtros para un resultado sospechoso</text>
+<rect x="40" y="130" width="200" height="180" rx="10" fill="#e8f0fe" stroke="#1f6feb" stroke-width="2"/>
+<text x="140.0" y="201.2" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">1. Sentido</text>
+<text x="140.0" y="225.2" font-size="15" fill="#1f2937" text-anchor="middle">signo y unidades</text>
+<text x="140.0" y="249.2" font-size="15" fill="#1f2937" text-anchor="middle">¿puede ser negativo?</text>
+<line x1="240" y1="220" x2="278" y2="220" stroke="#6b7280" stroke-width="2"/>
+<polygon points="278.0,220.0 268.1,224.8 268.1,215.2" fill="#6b7280"/>
+<line x1="140" y1="310" x2="140" y2="385" stroke="#b91c1c" stroke-width="2"/>
+<polygon points="140.0,385.0 135.2,375.1 144.8,375.1" fill="#b91c1c"/>
+<rect x="280" y="130" width="200" height="180" rx="10" fill="#e8f0fe" stroke="#1f6feb" stroke-width="2"/>
+<text x="380.0" y="201.2" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">2. Rango</text>
+<text x="380.0" y="225.2" font-size="15" fill="#1f2937" text-anchor="middle">cotas baja y alta</text>
+<text x="380.0" y="249.2" font-size="15" fill="#1f2937" text-anchor="middle">¿cabe entre ambas?</text>
+<line x1="480" y1="220" x2="518" y2="220" stroke="#6b7280" stroke-width="2"/>
+<polygon points="518.0,220.0 508.1,224.8 508.1,215.2" fill="#6b7280"/>
+<line x1="380" y1="310" x2="380" y2="385" stroke="#b91c1c" stroke-width="2"/>
+<polygon points="380.0,385.0 375.2,375.1 384.8,375.1" fill="#b91c1c"/>
+<rect x="520" y="130" width="200" height="180" rx="10" fill="#e8f0fe" stroke="#1f6feb" stroke-width="2"/>
+<text x="620.0" y="201.2" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">3. Tamaño</text>
+<text x="620.0" y="225.2" font-size="15" fill="#1f2937" text-anchor="middle">potencia de diez</text>
+<text x="620.0" y="249.2" font-size="15" fill="#1f2937" text-anchor="middle">¿miles o millones?</text>
+<line x1="720" y1="220" x2="758" y2="220" stroke="#6b7280" stroke-width="2"/>
+<polygon points="758.0,220.0 748.1,224.8 748.1,215.2" fill="#6b7280"/>
+<line x1="620" y1="310" x2="620" y2="385" stroke="#b91c1c" stroke-width="2"/>
+<polygon points="620.0,385.0 615.2,375.1 624.8,375.1" fill="#b91c1c"/>
+<rect x="760" y="130" width="200" height="180" rx="10" fill="#e8f0fe" stroke="#1f6feb" stroke-width="2"/>
+<text x="860.0" y="201.2" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">4. Huella</text>
+<text x="860.0" y="225.2" font-size="15" fill="#1f2937" text-anchor="middle">cifra final, resto 9</text>
+<text x="860.0" y="249.2" font-size="15" fill="#1f2937" text-anchor="middle">¿coinciden?</text>
+<line x1="860" y1="310" x2="860" y2="385" stroke="#b91c1c" stroke-width="2"/>
+<polygon points="860.0,385.0 855.2,375.1 864.8,375.1" fill="#b91c1c"/>
+<rect x="40" y="390" width="920" height="60" rx="10" fill="#fde8e8" stroke="#b91c1c" stroke-width="2"/>
+<text x="500.0" y="427.0" font-size="20" fill="#1f2937" text-anchor="middle">Si un filtro falla: el resultado está mal, se rehace</text>
+<rect x="40" y="475" width="920" height="60" rx="10" fill="#e6f4ea" stroke="#1a7f37" stroke-width="2"/>
+<text x="500.0" y="512.0" font-size="20" fill="#1f2937" text-anchor="middle">Si pasan los cuatro: es plausible, todavía no demostrado</text>
+</svg>

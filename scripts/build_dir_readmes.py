@@ -12,7 +12,7 @@ R = lambda a, b: [f'{i:02}' for i in range(a, b + 1)]
 # carpeta: (emoji, título, introducción, bloques, contenido [(ruta, descripción)], notas)
 DIRS = {
     'mathematics': ('🧱', 'Matemática base', 'Los fundamentos que sostienen todo lo demás: aritmética, álgebra, funciones, álgebra lineal, lógica, conjuntos, números, grafos, recurrencias y complejidad.', R(1, 10),
-                    [('../curriculum/B01/README.md', 'Plan del bloque B01 (con cinco clases desarrolladas)'), ('../laboratories/L01/README.md', 'L01: fracciones exactas y coeficientes binomiales')],
+                    [('../curriculum/B01/README.md', 'Plan del bloque B01 (con sus 20 clases desarrolladas)'), ('../laboratories/L01/README.md', 'L01: fracciones exactas y coeficientes binomiales')],
                     ['Se enfatizan fracciones, funciones, demostraciones y complejidad como base de la probabilidad.']),
     'combinatorics': ('🔢', 'Combinatoria', 'Contar casos sin enumerarlos: conteo básico y avanzado, coberturas, condensación y pruebas combinatorias.', R(11, 15),
                       [('../laboratories/L02/README.md', 'L02: distribución exacta de intersecciones'), ('../laboratories/L06/README.md', 'L06: cobertura de pruebas de software'), ('../laboratories/L16/README.md', 'L16: cota combinatoria de un diseño pequeño')],

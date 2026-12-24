@@ -3,9 +3,9 @@
 
 # 📘 Bloque 01 — Aritmética
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 5 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 20 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-5-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-20-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -41,7 +41,7 @@ La razón de fondo está en la justificación del propio bloque: la aritmética 
 
 Este documento es una guía de estudio. No sustituye a las clases, pero explica con calma lo que se estudia en ellas, cómo se conectan entre sí y qué se espera que domines al final. Puedes leerlo de principio a fin como si fuera un pequeño libro, o volver a una sección concreta cuando una clase se te atragante. Cuando una idea necesite un número, usaremos números reales y comprobados con código, nunca cifras decorativas.
 
-Una advertencia sobre el estado del trabajo. El temario de las veinte clases está revisado, pero solo cinco de ellas están desarrolladas por completo: Enteros, Fracciones, Decimales, Razones y Proporciones. Las otras quince están descritas aquí, y su redacción completa está pendiente. Nada de lo que verás en este documento debe leerse como una clase terminada y revisada por una persona ajena al proyecto.
+Sobre el estado del trabajo: las veinte clases del bloque están desarrolladas, cada una con diagramas, ejercicios resueltos y fuentes. Ninguna tiene todavía revisión independiente, así que conviene leerlas con ojo crítico y comprobar los cálculos.
 
 ## Por qué está en ese lugar de la ruta
 
@@ -117,26 +117,26 @@ En la recta, cada número es un punto. El menos tres medios queda entre el menos
 | [B01-C05 — Decimales](B01-C05.md) | ✅ desarrollada | Diagnóstico de entrada |
 | [B01-C07 — Razones](B01-C07.md) | ✅ desarrollada | Diagnóstico de entrada |
 | [B01-C09 — Proporciones](B01-C09.md) | ✅ desarrollada | Diagnóstico de entrada |
-| [B01-C11 — Porcentajes](B01-C11.md) | 📝 ficha (por desarrollar) | Diagnóstico de entrada |
-| [B01-C13 — Potencias](B01-C13.md) | 📝 ficha (por desarrollar) | Diagnóstico de entrada |
-| [B01-C15 — Raíces](B01-C15.md) | 📝 ficha (por desarrollar) | Diagnóstico de entrada |
-| [B01-C17 — Orden de operaciones](B01-C17.md) | 📝 ficha (por desarrollar) | Diagnóstico de entrada |
-| [B01-C19 — Estimación](B01-C19.md) | 📝 ficha (por desarrollar) | Diagnóstico de entrada |
-| [B01-C21 — Recta numérica y orden](B01-C21.md) | 📝 ficha (por desarrollar) | Diagnóstico de entrada |
-| [B01-C22 — Signos y valor absoluto](B01-C22.md) | 📝 ficha (por desarrollar) | Diagnóstico de entrada |
-| [B01-C23 — Equivalencia de fracciones y simplificación](B01-C23.md) | 📝 ficha (por desarrollar) | Diagnóstico de entrada |
-| [B01-C24 — Conversión de unidades](B01-C24.md) | 📝 ficha (por desarrollar) | Diagnóstico de entrada |
-| [B01-C25 — Porcentajes sucesivos y puntos porcentuales](B01-C25.md) | 📝 ficha (por desarrollar) | Diagnóstico de entrada |
-| [B01-C26 — Notación científica](B01-C26.md) | 📝 ficha (por desarrollar) | Diagnóstico de entrada |
-| [B01-C27 — Redondeo y cifras significativas](B01-C27.md) | 📝 ficha (por desarrollar) | Diagnóstico de entrada |
-| [B01-C28 — Cálculo mental y control de plausibilidad](B01-C28.md) | 📝 ficha (por desarrollar) | Diagnóstico de entrada |
-| [B01-C29 — Tasas por unidad y escalas](B01-C29.md) | 📝 ficha (por desarrollar) | Diagnóstico de entrada |
-| [B01-C30 — Aritmética exacta frente a coma flotante](B01-C30.md) | 📝 ficha (por desarrollar) | Diagnóstico de entrada |
+| [B01-C11 — Porcentajes](B01-C11.md) | ✅ desarrollada | Diagnóstico de entrada |
+| [B01-C13 — Potencias](B01-C13.md) | ✅ desarrollada | Diagnóstico de entrada |
+| [B01-C15 — Raíces](B01-C15.md) | ✅ desarrollada | Diagnóstico de entrada |
+| [B01-C17 — Orden de operaciones](B01-C17.md) | ✅ desarrollada | Diagnóstico de entrada |
+| [B01-C19 — Estimación](B01-C19.md) | ✅ desarrollada | Diagnóstico de entrada |
+| [B01-C21 — Recta numérica y orden](B01-C21.md) | ✅ desarrollada | Diagnóstico de entrada |
+| [B01-C22 — Signos y valor absoluto](B01-C22.md) | ✅ desarrollada | Diagnóstico de entrada |
+| [B01-C23 — Equivalencia de fracciones y simplificación](B01-C23.md) | ✅ desarrollada | Diagnóstico de entrada |
+| [B01-C24 — Conversión de unidades](B01-C24.md) | ✅ desarrollada | Diagnóstico de entrada |
+| [B01-C25 — Porcentajes sucesivos y puntos porcentuales](B01-C25.md) | ✅ desarrollada | Diagnóstico de entrada |
+| [B01-C26 — Notación científica](B01-C26.md) | ✅ desarrollada | Diagnóstico de entrada |
+| [B01-C27 — Redondeo y cifras significativas](B01-C27.md) | ✅ desarrollada | Diagnóstico de entrada |
+| [B01-C28 — Cálculo mental y control de plausibilidad](B01-C28.md) | ✅ desarrollada | Diagnóstico de entrada |
+| [B01-C29 — Tasas por unidad y escalas](B01-C29.md) | ✅ desarrollada | Diagnóstico de entrada |
+| [B01-C30 — Aritmética exacta frente a coma flotante](B01-C30.md) | ✅ desarrollada | Diagnóstico de entrada |
 <!-- clases:fin -->
 
 ## Clase por clase
 
-Aquí se describe qué se estudia en cada clase. Cada descripción sigue el mismo guion: la pregunta que responde la clase, su idea central, un ejemplo breve, lo que suele costar y con qué otras clases se conecta. Las clases que figuran como desarrolladas en la tabla anterior son Enteros, Fracciones, Decimales, Razones y Proporciones; el resto es temario revisado cuyo desarrollo está pendiente.
+Aquí se describe qué se estudia en cada clase. Cada descripción sigue el mismo guion: la pregunta que responde la clase, su idea central, un ejemplo breve, lo que suele costar y con qué otras clases se conecta. Las veinte clases figuran como desarrolladas en la tabla anterior y puedes abrir cada una desde ella.
 
 ### B01-C01 — Enteros
 
@@ -503,7 +503,7 @@ Puedes dar el bloque por cerrado cuando se cumplan estas condiciones, todas a la
 
 Como prueba final, intenta lo siguiente sin mirar. Calcula un máximo común divisor con Euclides, suma dos fracciones con denominadores distintos, encadena dos porcentajes y justifica el resultado, convierte una velocidad cancelando unidades, escribe un número muy pequeño en notación científica, y explica por qué en Python la suma de 0,1 y 0,2 no da exactamente 0,3. Si lo logras con calma y con comprobación, estás listo para pasar al siguiente bloque.
 
-Una nota sobre el estado del proyecto. Este documento cierra el temario del bloque, pero no certifica que las clases estén completas: solo las cinco marcadas como desarrolladas lo están en contenido, y ninguna se considera completa sin una revisión humana independiente.
+Una nota sobre el estado del proyecto. Las clases del bloque están desarrolladas, pero ninguna se considera completa hasta que una persona la revise.
 
 ## Referencias
 

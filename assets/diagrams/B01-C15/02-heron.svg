@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Método de Herón para la raíz de 50</title>
+<desc>Rectángulos de área 50 que se acercan a un cuadrado: 10 por 5, 7,5 por 6,667 y 7,083 por 7,059.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Método de Herón: promediar los lados acerca el rectángulo a un cuadrado</text>
+<rect x="60" y="205" width="270" height="135" rx="0" fill="#dbeafe" stroke="#334155" stroke-width="1.5"/>
+<text x="195.0" y="272.5" font-size="18" text-anchor="middle" fill="#0f172a">área 50</text>
+<text x="195.0" y="375" font-size="17" text-anchor="middle" fill="#0f172a">base 10</text>
+<text x="195.0" y="402" font-size="17" text-anchor="middle" fill="#0f172a">altura 5</text>
+<text x="195.0" y="130" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">paso 0</text>
+<rect x="415" y="159.9991" width="202.5" height="180.0009" rx="0" fill="#fef3c7" stroke="#334155" stroke-width="1.5"/>
+<text x="516.25" y="249.99955" font-size="18" text-anchor="middle" fill="#0f172a">área 50</text>
+<text x="516.25" y="375" font-size="17" text-anchor="middle" fill="#0f172a">base 7,5</text>
+<text x="516.25" y="402" font-size="17" text-anchor="middle" fill="#0f172a">altura 6,667</text>
+<text x="516.25" y="130" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">paso 1</text>
+<rect x="702.5" y="149.41240000000002" width="191.2491" height="190.58759999999998" rx="0" fill="#dcfce7" stroke="#334155" stroke-width="1.5"/>
+<text x="798.12455" y="244.70620000000002" font-size="18" text-anchor="middle" fill="#0f172a">área 50</text>
+<text x="798.12455" y="375" font-size="17" text-anchor="middle" fill="#0f172a">base 7,083</text>
+<text x="798.12455" y="402" font-size="17" text-anchor="middle" fill="#0f172a">altura 7,059</text>
+<text x="798.12455" y="130" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">paso 2</text>
+<text x="500" y="460" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Nuevo lado = (lado + 50 / lado) / 2</text>
+<text x="500" y="500" font-size="18" text-anchor="middle" fill="#0f172a">(10 + 5) / 2 = 7,5; después (7,5 + 6,667) / 2 = 7,083</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#0f172a">El valor de √50 queda siempre entre la base y la altura.</text>
+</svg>
