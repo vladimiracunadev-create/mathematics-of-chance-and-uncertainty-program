@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" role="img" font-family="sans-serif">
+<title>Cadena de Miller-Rabin para 561 en base 2</title>
+<desc>Se calcula 2 elevado a 35 y se eleva al cuadrado; aparece 1 sin haber pasado por 560.</desc>
+<rect x="0" y="0" width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="50" font-size="24" fill="#1f2937" text-anchor="middle" font-weight="bold">561 con base 2:  560 = 2⁴ · 35</text>
+<text x="120" y="140" font-size="18" fill="#1f2937" text-anchor="middle">2^35</text>
+<rect x="60" y="160" width="120" height="70" rx="8" fill="#ffffff" stroke="#6b7280" stroke-width="1.5"/>
+<text x="120" y="204" font-size="26" fill="#1f2937" text-anchor="middle" font-weight="bold">263</text>
+<line x1="184" y1="195" x2="246" y2="195" stroke="#6b7280" stroke-width="2"/>
+<polygon points="246.0,195.0 236.1,190.2 236.1,199.8" fill="#6b7280"/>
+<text x="310" y="140" font-size="18" fill="#1f2937" text-anchor="middle">2^70</text>
+<rect x="250" y="160" width="120" height="70" rx="8" fill="#ffffff" stroke="#6b7280" stroke-width="1.5"/>
+<text x="310" y="204" font-size="26" fill="#1f2937" text-anchor="middle" font-weight="bold">166</text>
+<line x1="374" y1="195" x2="436" y2="195" stroke="#6b7280" stroke-width="2"/>
+<polygon points="436.0,195.0 426.1,190.2 426.1,199.8" fill="#6b7280"/>
+<text x="500" y="140" font-size="18" fill="#1f2937" text-anchor="middle">2^140</text>
+<rect x="440" y="160" width="120" height="70" rx="8" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.5"/>
+<text x="500" y="204" font-size="26" fill="#1f2937" text-anchor="middle" font-weight="bold">67</text>
+<line x1="564" y1="195" x2="626" y2="195" stroke="#6b7280" stroke-width="2"/>
+<polygon points="626.0,195.0 616.1,190.2 616.1,199.8" fill="#6b7280"/>
+<text x="690" y="140" font-size="18" fill="#1f2937" text-anchor="middle">2^280</text>
+<rect x="630" y="160" width="120" height="70" rx="8" fill="#dcfce7" stroke="#6b7280" stroke-width="1.5"/>
+<text x="690" y="204" font-size="26" fill="#1f2937" text-anchor="middle" font-weight="bold">1</text>
+<line x1="754" y1="195" x2="816" y2="195" stroke="#6b7280" stroke-width="2"/>
+<polygon points="816.0,195.0 806.1,190.2 806.1,199.8" fill="#6b7280"/>
+<text x="880" y="140" font-size="18" fill="#1f2937" text-anchor="middle">2^560</text>
+<rect x="820" y="160" width="120" height="70" rx="8" fill="#dcfce7" stroke="#6b7280" stroke-width="1.5"/>
+<text x="880" y="204" font-size="26" fill="#1f2937" text-anchor="middle" font-weight="bold">1</text>
+<text x="500" y="275" font-size="17" fill="#6b7280" text-anchor="middle">Cada flecha eleva al cuadrado y reduce módulo 561</text>
+<rect x="90" y="310" width="820" height="200" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+<text x="500" y="350" font-size="20" fill="#1f2937" text-anchor="middle" font-weight="bold">67² ≡ 1 (mod 561), pero 67 no es 1 ni 560.</text>
+<text x="500" y="390" font-size="18" fill="#1f2937" text-anchor="middle">Módulo un primo, las únicas raíces de 1 son 1 y -1.</text>
+<text x="500" y="426" font-size="18" fill="#1f2937" text-anchor="middle">Por tanto 561 es compuesto: 561 = 3 · 11 · 17.</text>
+<text x="500" y="462" font-size="18" fill="#b91c1c" text-anchor="middle">La prueba de Fermat no lo ve: 2^560 ≡ 1 (mod 561).</text>
+</svg>

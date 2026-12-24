@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cadena de parejas del algoritmo de Euclides</title>
+<desc>Las parejas 1071 y 462, 462 y 147, 147 y 21, 21 y 0 tienen el mismo mcd.</desc>
+<rect x="0" y="0" width="1000" height="560" fill="#fbfaf7"/>
+<text x="500" y="45" font-size="24" fill="#1f2933" text-anchor="middle" font-weight="bold">Cada paso cambia la pareja sin cambiar el mcd</text>
+<rect x="90" y="95" width="240" height="58" rx="4" fill="#dbeafe" stroke="#1f6feb" stroke-width="1.5"/>
+<text x="210" y="132" font-size="22" fill="#1f2933" text-anchor="middle" font-weight="normal">(1071, 462)</text>
+<text x="380" y="131" font-size="20" fill="#1f2933" text-anchor="start" font-weight="normal">1071 = 2 × 462 + 147</text>
+<line x1="210" y1="155" x2="210" y2="188" stroke="#1f2933" stroke-width="2"/><polygon points="210.0,188.0 214.3,177.9 205.7,177.9" fill="#1f2933"/>
+<rect x="90" y="190" width="240" height="58" rx="4" fill="#dbeafe" stroke="#1f6feb" stroke-width="1.5"/>
+<text x="210" y="227" font-size="22" fill="#1f2933" text-anchor="middle" font-weight="normal">(462, 147)</text>
+<text x="380" y="226" font-size="20" fill="#1f2933" text-anchor="start" font-weight="normal">462 = 3 × 147 + 21</text>
+<line x1="210" y1="250" x2="210" y2="283" stroke="#1f2933" stroke-width="2"/><polygon points="210.0,283.0 214.3,272.9 205.7,272.9" fill="#1f2933"/>
+<rect x="90" y="285" width="240" height="58" rx="4" fill="#dbeafe" stroke="#1f6feb" stroke-width="1.5"/>
+<text x="210" y="322" font-size="22" fill="#1f2933" text-anchor="middle" font-weight="normal">(147, 21)</text>
+<text x="380" y="321" font-size="20" fill="#1f2933" text-anchor="start" font-weight="normal">147 = 7 × 21 + 0</text>
+<line x1="210" y1="345" x2="210" y2="378" stroke="#1f2933" stroke-width="2"/><polygon points="210.0,378.0 214.3,367.9 205.7,367.9" fill="#1f2933"/>
+<rect x="90" y="380" width="240" height="58" rx="4" fill="#dbeafe" stroke="#1f6feb" stroke-width="1.5"/>
+<text x="210" y="417" font-size="22" fill="#1f2933" text-anchor="middle" font-weight="normal">(21, 0)</text>
+<text x="380" y="416" font-size="20" fill="#1f2933" text-anchor="start" font-weight="normal">resto 0: se detiene</text>
+<rect x="700" y="380" width="230" height="58" rx="4" fill="#d7f0df" stroke="#2e7d4f" stroke-width="1.5"/>
+<text x="815" y="417" font-size="24" fill="#1f2933" text-anchor="middle" font-weight="bold">mcd = 21</text>
+<text x="500" y="498" font-size="19" fill="#1f2933" text-anchor="middle" font-weight="normal">Invariante: un número divide a a y b si, y solo si, divide a b y r.</text>
+<text x="500" y="532" font-size="18" fill="#b45309" text-anchor="middle" font-weight="normal">El segundo número baja estrictamente: 462, 147, 21, 0.</text>
+</svg>

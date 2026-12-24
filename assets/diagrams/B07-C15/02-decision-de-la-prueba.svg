@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Árbol de decisión de la prueba de Fermat</title>
+<desc>Un resto distinto de 1 demuestra composición; un resto 1 no decide.</desc>
+<rect x="0" y="0" width="1000" height="560" fill="#fbfaf7"/>
+<text x="500" y="45" font-size="23" fill="#1f2933" text-anchor="middle" font-weight="bold">La prueba de Fermat solo puede decir «compuesto» con certeza</text>
+<rect x="330" y="80" width="340" height="60" rx="4" fill="#dbeafe" stroke="#1f6feb" stroke-width="1.5"/>
+<text x="500" y="117" font-size="20" fill="#1f2933" text-anchor="middle" font-weight="normal">Elegir a coprima con n</text>
+<line x1="500" y1="140" x2="500" y2="185" stroke="#1f2933" stroke-width="2"/><polygon points="500.0,185.0 504.3,174.9 495.7,174.9" fill="#1f2933"/>
+<rect x="290" y="188" width="420" height="60" rx="4" fill="#fdecc8" stroke="#b45309" stroke-width="1.5"/>
+<text x="500" y="225" font-size="20" fill="#1f2933" text-anchor="middle" font-weight="normal">¿Es a elevado a n − 1 ≡ 1 mód n?</text>
+<line x1="370" y1="248" x2="250" y2="305" stroke="#1f2933" stroke-width="2"/><polygon points="250.0,305.0 261.0,304.5 257.3,296.8" fill="#1f2933"/>
+<line x1="630" y1="248" x2="750" y2="305" stroke="#1f2933" stroke-width="2"/><polygon points="750.0,305.0 742.7,296.8 739.0,304.5" fill="#1f2933"/>
+<text x="270" y="270" font-size="19" fill="#b42318" text-anchor="middle" font-weight="bold">no</text>
+<text x="730" y="270" font-size="19" fill="#2e7d4f" text-anchor="middle" font-weight="bold">sí</text>
+<rect x="80" y="308" width="340" height="75" rx="4" fill="#fbdcd9" stroke="#b42318" stroke-width="1.5"/>
+<text x="250" y="340" font-size="21" fill="#1f2933" text-anchor="middle" font-weight="bold">n es compuesto</text>
+<text x="250" y="368" font-size="17" fill="#1f2933" text-anchor="middle" font-weight="normal">es una demostración</text>
+<rect x="580" y="308" width="340" height="75" rx="4" fill="#e5e7eb" stroke="#1f2933" stroke-width="1.5"/>
+<text x="750" y="340" font-size="21" fill="#1f2933" text-anchor="middle" font-weight="bold">no se decide</text>
+<text x="750" y="368" font-size="17" fill="#1f2933" text-anchor="middle" font-weight="normal">primo o falso positivo</text>
+<text x="80" y="430" font-size="18" fill="#1f2933" text-anchor="start" font-weight="normal">n = 91 = 7 × 13, a = 2: resto 64, así que 91 es compuesto</text>
+<text x="80" y="468" font-size="18" fill="#1f2933" text-anchor="start" font-weight="normal">n = 91, a = 3: resto 1, el compuesto pasa la prueba</text>
+<text x="80" y="506" font-size="18" fill="#1f2933" text-anchor="start" font-weight="normal">n = 561 = 3 × 11 × 17: pasa con toda base coprima (Carmichael)</text>
+</svg>

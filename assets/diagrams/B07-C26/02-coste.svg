@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" role="img" font-family="sans-serif">
+<title>Multiplicaciones necesarias: método directo frente a binario</title>
+<desc>Para exponentes 45, 1000 y 1000000, el método directo necesita e-1 multiplicaciones; el binario 8, 14 y 25.</desc>
+<rect x="0" y="0" width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="23" fill="#1f2937" text-anchor="middle" font-weight="bold">Multiplicaciones modulares para calcular aᵉ mod m</text>
+<text x="330" y="105" font-size="19" fill="#1f2937" text-anchor="end" font-weight="bold">exponente e</text>
+<text x="470" y="105" font-size="19" fill="#b91c1c" text-anchor="start" font-weight="bold">directo: e − 1</text>
+<text x="730" y="105" font-size="19" fill="#15803d" text-anchor="start" font-weight="bold">binario</text>
+<text x="330" y="173" font-size="24" fill="#1f2937" text-anchor="end">45</text>
+<rect x="470" y="135" width="200" height="60" rx="8" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.5"/>
+<text x="570" y="174" font-size="24" fill="#1f2937" text-anchor="middle">44</text>
+<rect x="730" y="135" width="200" height="60" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+<text x="830" y="174" font-size="24" fill="#1f2937" text-anchor="middle" font-weight="bold">8</text>
+<line x1="360" y1="165" x2="455" y2="165" stroke="#6b7280" stroke-width="2"/>
+<polygon points="455.0,165.0 445.1,160.2 445.1,169.8" fill="#6b7280"/>
+<text x="330" y="263" font-size="24" fill="#1f2937" text-anchor="end">1000</text>
+<rect x="470" y="225" width="200" height="60" rx="8" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.5"/>
+<text x="570" y="264" font-size="24" fill="#1f2937" text-anchor="middle">999</text>
+<rect x="730" y="225" width="200" height="60" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+<text x="830" y="264" font-size="24" fill="#1f2937" text-anchor="middle" font-weight="bold">14</text>
+<line x1="360" y1="255" x2="455" y2="255" stroke="#6b7280" stroke-width="2"/>
+<polygon points="455.0,255.0 445.1,250.2 445.1,259.8" fill="#6b7280"/>
+<text x="330" y="353" font-size="24" fill="#1f2937" text-anchor="end">1000000</text>
+<rect x="470" y="315" width="200" height="60" rx="8" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.5"/>
+<text x="570" y="354" font-size="24" fill="#1f2937" text-anchor="middle">999999</text>
+<rect x="730" y="315" width="200" height="60" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+<text x="830" y="354" font-size="24" fill="#1f2937" text-anchor="middle" font-weight="bold">25</text>
+<line x1="360" y1="345" x2="455" y2="345" stroke="#6b7280" stroke-width="2"/>
+<polygon points="455.0,345.0 445.1,340.2 445.1,349.8" fill="#6b7280"/>
+<rect x="90" y="420" width="820" height="100" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+<text x="500" y="460" font-size="20" fill="#1f2937" text-anchor="middle">El binario crece con el número de bits de e, no con e.</text>
+<text x="500" y="495" font-size="19" fill="#1f2937" text-anchor="middle">Cuadrados: bits − 1.  Productos extra: número de unos − 1.</text>
+</svg>

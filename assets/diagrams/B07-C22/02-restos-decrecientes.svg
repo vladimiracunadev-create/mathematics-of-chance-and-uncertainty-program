@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" role="img" font-family="sans-serif">
+<title>Restos decrecientes del algoritmo de Euclides</title>
+<desc>Barras de longitud proporcional a 240, 46, 10, 6, 4, 2; el proceso termina al llegar a 0.</desc>
+<rect x="0" y="0" width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="22" fill="#1f2937" text-anchor="middle" font-weight="bold">Los restos solo pueden bajar, así que el algoritmo termina</text>
+<rect x="80" y="90" width="576.0" height="40" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="682" y="116" font-size="19" fill="#1f2937" text-anchor="start">240</text>
+<rect x="80" y="155" width="110.39999999999999" height="40" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="208.39999999999998" y="181" font-size="19" fill="#1f2937" text-anchor="start">46</text>
+<rect x="80" y="220" width="24.0" height="40" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="122.0" y="246" font-size="19" fill="#1f2937" text-anchor="start">10 = 240 - 5·46</text>
+<rect x="80" y="285" width="14.399999999999999" height="40" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="112.4" y="311" font-size="19" fill="#1f2937" text-anchor="start">6 = 46 - 4·10</text>
+<rect x="80" y="350" width="9.6" height="40" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="107.6" y="376" font-size="19" fill="#1f2937" text-anchor="start">4 = 10 - 1·6</text>
+<rect x="80" y="415" width="4.8" height="40" rx="3" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+<text x="102.8" y="441" font-size="19" fill="#1f2937" text-anchor="start">2 = 6 - 1·4</text>
+<text x="500" y="510" font-size="19" fill="#1f2937" text-anchor="middle" font-weight="bold">El siguiente resto es 0: el último resto no nulo, 2, es el mcd.</text>
+</svg>

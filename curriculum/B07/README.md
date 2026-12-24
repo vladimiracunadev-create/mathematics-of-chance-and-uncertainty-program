@@ -3,9 +3,9 @@
 
 # 📘 Bloque 07 — Teoría de números
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 138 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 162 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-138-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-162-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -39,7 +39,7 @@ La segunda mitad del bloque usa esas herramientas para resolver problemas concre
 
 La justificación del bloque, tal como figura en el currículo, es que la teoría de números conecta el razonamiento discreto con la criptografía, aunque no requiere todavía criptografía aplicada. Eso fija el tono. Aquí se estudian las matemáticas que hacen posible la criptografía moderna, pero no se diseña ni se implementa ningún sistema de seguridad. Cuando aparezca una aplicación, se explicará qué supuesto matemático la sostiene y qué no demuestra.
 
-Una advertencia sobre el estado del trabajo. El temario de las veinticuatro clases está revisado, pero las clases del bloque son todavía fichas por desarrollar. El estado de cada clase figura en la tabla de clases de la guía del bloque y el de todo el programa en el [estado del programa](../../docs/status.md); ninguna se considera completa sin revisión humana independiente. Este documento es la guía de estudio del bloque B07: explica con calma lo que se estudiará en cada clase, cómo se conectan entre sí y qué se espera que domines al final. Nada de lo que leerás aquí debe entenderse como una clase terminada ni revisada por una persona ajena al proyecto.
+Una advertencia sobre el estado del trabajo. Las clases de este bloque están desarrolladas, cada una con diagramas, ejercicios resueltos y fuentes; ninguna se considera completa sin una revisión humana independiente. El estado de cada clase figura en la tabla de clases de la guía del bloque y el de todo el programa en el [estado del programa](../../docs/status.md); ninguna se considera completa sin revisión humana independiente. Este documento es la guía de estudio del bloque B07: explica con calma lo que se estudiará en cada clase, cómo se conectan entre sí y qué se espera que domines al final. Nada de lo que leerás aquí debe entenderse como una clase terminada ni revisada por una persona ajena al proyecto.
 
 Los números de los ejemplos se han comprobado ejecutando código. No hay cifras decorativas. Y los datos son siempre ejemplos ficticios o puramente matemáticos: no hay juegos de azar, premios ni dinero en este bloque.
 
@@ -120,35 +120,35 @@ Léelo así. Los siete números del círculo son los restos posibles al dividir 
 <!-- clases:inicio -->
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
-| [B07-C01 — Divisibilidad](B07-C01.md) | 📝 ficha (por desarrollar) | B05, B06 |
-| [B07-C03 — Primos](B07-C03.md) | 📝 ficha (por desarrollar) | B05, B06 |
-| [B07-C05 — MCD](B07-C05.md) | 📝 ficha (por desarrollar) | B05, B06 |
-| [B07-C07 — Congruencias](B07-C07.md) | 📝 ficha (por desarrollar) | B05, B06 |
-| [B07-C09 — Aritmética modular](B07-C09.md) | 📝 ficha (por desarrollar) | B05, B06 |
-| [B07-C11 — Euclides](B07-C11.md) | 📝 ficha (por desarrollar) | B05, B06 |
-| [B07-C13 — Euler](B07-C13.md) | 📝 ficha (por desarrollar) | B05, B06 |
-| [B07-C15 — Fermat](B07-C15.md) | 📝 ficha (por desarrollar) | B05, B06 |
-| [B07-C17 — Residuos](B07-C17.md) | 📝 ficha (por desarrollar) | B05, B06 |
-| [B07-C19 — Primalidad](B07-C19.md) | 📝 ficha (por desarrollar) | B05, B06 |
-| [B07-C21 — Teorema fundamental de la aritmética](B07-C21.md) | 📝 ficha (por desarrollar) | B05, B06 |
-| [B07-C22 — Algoritmo de Euclides extendido](B07-C22.md) | 📝 ficha (por desarrollar) | B05, B06 |
-| [B07-C23 — Identidad de Bézout](B07-C23.md) | 📝 ficha (por desarrollar) | B05, B06 |
-| [B07-C24 — Inversos modulares](B07-C24.md) | 📝 ficha (por desarrollar) | B05, B06 |
-| [B07-C25 — Teorema chino del resto](B07-C25.md) | 📝 ficha (por desarrollar) | B05, B06 |
-| [B07-C26 — Exponenciación modular](B07-C26.md) | 📝 ficha (por desarrollar) | B05, B06 |
-| [B07-C27 — Función totiente](B07-C27.md) | 📝 ficha (por desarrollar) | B05, B06 |
-| [B07-C28 — Pequeño teorema de Fermat y sus hipótesis](B07-C28.md) | 📝 ficha (por desarrollar) | B05, B06 |
-| [B07-C29 — Orden multiplicativo](B07-C29.md) | 📝 ficha (por desarrollar) | B05, B06 |
-| [B07-C30 — Residuos cuadráticos](B07-C30.md) | 📝 ficha (por desarrollar) | B05, B06 |
-| [B07-C31 — Pruebas probabilísticas de primalidad](B07-C31.md) | 📝 ficha (por desarrollar) | B05, B06 |
-| [B07-C32 — Criba de Eratóstenes](B07-C32.md) | 📝 ficha (por desarrollar) | B05, B06 |
-| [B07-C33 — Diferencia entre factorización y primalidad](B07-C33.md) | 📝 ficha (por desarrollar) | B05, B06 |
-| [B07-C34 — Aplicaciones criptográficas y supuestos](B07-C34.md) | 📝 ficha (por desarrollar) | B05, B06 |
+| [B07-C01 — Divisibilidad](B07-C01.md) | ✅ desarrollada | B05, B06 |
+| [B07-C03 — Primos](B07-C03.md) | ✅ desarrollada | B05, B06 |
+| [B07-C05 — MCD](B07-C05.md) | ✅ desarrollada | B05, B06 |
+| [B07-C07 — Congruencias](B07-C07.md) | ✅ desarrollada | B05, B06 |
+| [B07-C09 — Aritmética modular](B07-C09.md) | ✅ desarrollada | B05, B06 |
+| [B07-C11 — Euclides](B07-C11.md) | ✅ desarrollada | B05, B06 |
+| [B07-C13 — Euler](B07-C13.md) | ✅ desarrollada | B05, B06 |
+| [B07-C15 — Fermat](B07-C15.md) | ✅ desarrollada | B05, B06 |
+| [B07-C17 — Residuos](B07-C17.md) | ✅ desarrollada | B05, B06 |
+| [B07-C19 — Primalidad](B07-C19.md) | ✅ desarrollada | B05, B06 |
+| [B07-C21 — Teorema fundamental de la aritmética](B07-C21.md) | ✅ desarrollada | B05, B06 |
+| [B07-C22 — Algoritmo de Euclides extendido](B07-C22.md) | ✅ desarrollada | B05, B06 |
+| [B07-C23 — Identidad de Bézout](B07-C23.md) | ✅ desarrollada | B05, B06 |
+| [B07-C24 — Inversos modulares](B07-C24.md) | ✅ desarrollada | B05, B06 |
+| [B07-C25 — Teorema chino del resto](B07-C25.md) | ✅ desarrollada | B05, B06 |
+| [B07-C26 — Exponenciación modular](B07-C26.md) | ✅ desarrollada | B05, B06 |
+| [B07-C27 — Función totiente](B07-C27.md) | ✅ desarrollada | B05, B06 |
+| [B07-C28 — Pequeño teorema de Fermat y sus hipótesis](B07-C28.md) | ✅ desarrollada | B05, B06 |
+| [B07-C29 — Orden multiplicativo](B07-C29.md) | ✅ desarrollada | B05, B06 |
+| [B07-C30 — Residuos cuadráticos](B07-C30.md) | ✅ desarrollada | B05, B06 |
+| [B07-C31 — Pruebas probabilísticas de primalidad](B07-C31.md) | ✅ desarrollada | B05, B06 |
+| [B07-C32 — Criba de Eratóstenes](B07-C32.md) | ✅ desarrollada | B05, B06 |
+| [B07-C33 — Diferencia entre factorización y primalidad](B07-C33.md) | ✅ desarrollada | B05, B06 |
+| [B07-C34 — Aplicaciones criptográficas y supuestos](B07-C34.md) | ✅ desarrollada | B05, B06 |
 <!-- clases:fin -->
 
 ## Clase por clase
 
-Aquí se describe qué se estudia en cada clase. Cada descripción sigue el mismo guion: la pregunta que responde la clase, su idea central, un ejemplo breve, lo que suele costar y con qué otras clases se conecta. Todas las clases del bloque son por ahora fichas por desarrollar; este texto describe el temario, no clases ya escritas ni revisadas.
+Aquí se describe qué se estudia en cada clase. Cada descripción sigue el mismo guion: la pregunta que responde la clase, su idea central, un ejemplo breve, lo que suele costar y con qué otras clases se conecta.
 
 ### B07-C01 — Divisibilidad
 
@@ -636,7 +636,7 @@ Puedes dar el bloque por cerrado cuando se cumplan estas condiciones, todas a la
 
 Como prueba final, intenta lo siguiente sin mirar. Calcula un mcd con Euclides y escríbelo como combinación entera. Halla un inverso modular y úsalo para resolver una congruencia lineal. Resuelve un sistema de dos o tres congruencias con el teorema chino. Calcula una potencia modular grande reduciendo el exponente. Explica con un ejemplo por qué superar el test de Fermat no demuestra que un número sea primo. Y di con claridad qué se supone, y no se demuestra, cuando se afirma que un sistema de clave pública es seguro. Si lo logras con calma y con comprobación, estás listo para pasar al siguiente bloque.
 
-Una nota sobre el estado del proyecto. Este documento cierra el temario del bloque, pero no certifica que las clases estén completas: las clases de B07 son fichas por desarrollar, y ninguna se considera completa sin una revisión humana independiente.
+Una nota sobre el estado del proyecto.
 
 ## Referencias
 

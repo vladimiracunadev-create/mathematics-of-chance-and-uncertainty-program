@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="Arial, Helvetica, sans-serif">
+<title>RSA de juguete: la mecánica con números pequeños</title>
+<desc>Flujo de generación de claves, cifrado y descifrado con p igual a 61 y q igual a 53.</desc>
+<rect x="0" y="0" width="1000" height="560" fill="#fbfaf7"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" font-weight="bold" fill="#1f2933">RSA de juguete: la mecánica con números pequeños</text>
+<rect x="60" y="80" width="880" height="85" rx="8" fill="#fde3b0" stroke="#475569" stroke-width="1.5"/>
+<text x="500.0" y="115.1" font-size="20" text-anchor="middle" font-weight="normal" fill="#1f2933">Secreto: p = 61, q = 53, φ(n) = 60 · 52 = 3120, d = 2753</text>
+<text x="500.0" y="143.1" font-size="20" text-anchor="middle" font-weight="normal" fill="#1f2933">Público: n = p · q = 3233, e = 17 (17 · 2753 deja 1 módulo 3120)</text>
+<rect x="60" y="260" width="230" height="90" rx="8" fill="#dbeafe" stroke="#475569" stroke-width="1.5"/>
+<text x="175.0" y="297.23" font-size="21" text-anchor="middle" font-weight="bold" fill="#1f2933">mensaje</text>
+<text x="175.0" y="326.63" font-size="21" text-anchor="middle" font-weight="normal" fill="#1f2933">m = 65</text>
+<rect x="385" y="260" width="230" height="90" rx="8" fill="#e5e7eb" stroke="#475569" stroke-width="1.5"/>
+<text x="500.0" y="297.23" font-size="21" text-anchor="middle" font-weight="bold" fill="#1f2933">cifrado</text>
+<text x="500.0" y="326.63" font-size="21" text-anchor="middle" font-weight="normal" fill="#1f2933">c = 2790</text>
+<rect x="710" y="260" width="230" height="90" rx="8" fill="#d3f0dc" stroke="#475569" stroke-width="1.5"/>
+<text x="825.0" y="297.23" font-size="21" text-anchor="middle" font-weight="bold" fill="#1f2933">recuperado</text>
+<text x="825.0" y="326.63" font-size="21" text-anchor="middle" font-weight="normal" fill="#1f2933">m = 65</text>
+<line x1="297" y1="305" x2="378" y2="305" stroke="#475569" stroke-width="2"/>
+<polygon points="378,305 368,309 368,301" fill="#475569"/>
+<line x1="622" y1="305" x2="703" y2="305" stroke="#475569" stroke-width="2"/>
+<polygon points="703,305 693,309 693,301" fill="#475569"/>
+<text x="337" y="230" font-size="18" text-anchor="middle" font-weight="normal" fill="#1f2933">m^17 mod 3233</text>
+<text x="663" y="230" font-size="18" text-anchor="middle" font-weight="normal" fill="#1f2933">c^2753 mod 3233</text>
+<text x="337" y="390" font-size="17" text-anchor="middle" font-weight="normal" fill="#1f2933">usa la clave pública</text>
+<text x="663" y="390" font-size="17" text-anchor="middle" font-weight="normal" fill="#1f2933">usa la clave privada</text>
+<rect x="60" y="430" width="880" height="95" rx="8" fill="#fbd5d5" stroke="#475569" stroke-width="1.5"/>
+<text x="500.0" y="470.1" font-size="20" text-anchor="middle" font-weight="bold" fill="#1f2933">Inseguro a propósito: 3233 se factoriza a mano (53 · 61)</text>
+<text x="500.0" y="498.1" font-size="20" text-anchor="middle" font-weight="normal" fill="#1f2933">y este esquema sin relleno aleatorio no protege nada real.</text>
+</svg>

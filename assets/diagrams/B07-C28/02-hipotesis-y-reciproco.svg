@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="Arial, Helvetica, sans-serif">
+<title>Lo que el teorema afirma y lo que no</title>
+<desc>Esquema con la implicación verdadera de primo a congruencia, el recíproco falso con 341 y 561, y la contrapositiva útil.</desc>
+<rect x="0" y="0" width="1000" height="560" fill="#fbfaf7"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" font-weight="bold" fill="#1f2933">Lo que el teorema afirma y lo que no</text>
+<rect x="70" y="90" width="270" height="100" rx="8" fill="#dbeafe" stroke="#475569" stroke-width="1.5"/>
+<text x="205.0" y="132.6" font-size="20" text-anchor="middle" font-weight="normal" fill="#1f2933">n es primo</text>
+<text x="205.0" y="160.6" font-size="20" text-anchor="middle" font-weight="normal" fill="#1f2933">y no divide a a</text>
+<rect x="650" y="90" width="270" height="100" rx="8" fill="#d3f0dc" stroke="#475569" stroke-width="1.5"/>
+<text x="785.0" y="132.6" font-size="20" text-anchor="middle" font-weight="normal" fill="#1f2933">a^(n−1) deja 1</text>
+<text x="785.0" y="160.6" font-size="20" text-anchor="middle" font-weight="normal" fill="#1f2933">módulo n</text>
+<line x1="350" y1="120" x2="640" y2="120" stroke="#475569" stroke-width="2"/>
+<polygon points="640,120 630,124 630,116" fill="#475569"/>
+<text x="495" y="105" font-size="18" text-anchor="middle" font-weight="normal" fill="#1f2933">siempre (teorema)</text>
+<line x1="640" y1="165" x2="350" y2="165" stroke="#475569" stroke-width="2"/>
+<polygon points="350,165 360,161 360,169" fill="#475569"/>
+<text x="495" y="195" font-size="18" text-anchor="middle" font-weight="normal" fill="#b91c1c">NO siempre (recíproco)</text>
+<rect x="70" y="250" width="860" height="90" rx="8" fill="#fde3b0" stroke="#475569" stroke-width="1.5"/>
+<text x="500.0" y="287.96999999999997" font-size="19" text-anchor="middle" font-weight="normal" fill="#1f2933">Contraejemplo con base 2: 341 = 11 · 31 y 2^340 deja 1.</text>
+<text x="500.0" y="314.57" font-size="19" text-anchor="middle" font-weight="normal" fill="#1f2933">Con base 3 el mismo 341 deja 56: ahí queda descubierto.</text>
+<rect x="70" y="360" width="860" height="70" rx="8" fill="#fbd5d5" stroke="#475569" stroke-width="1.5"/>
+<text x="500.0" y="401.27" font-size="19" text-anchor="middle" font-weight="normal" fill="#1f2933">561 = 3 · 11 · 17 engaña con toda base coprima (número de Carmichael).</text>
+<rect x="70" y="450" width="860" height="80" rx="8" fill="#d3f0dc" stroke="#475569" stroke-width="1.5"/>
+<text x="500.0" y="482.96999999999997" font-size="19" text-anchor="middle" font-weight="bold" fill="#1f2933">Sí es seguro: si a^(n−1) NO deja 1 (y 0 &lt; a &lt; n),</text>
+<text x="500.0" y="509.57" font-size="19" text-anchor="middle" font-weight="normal" fill="#1f2933">entonces n es compuesto, aunque no conozcas sus factores.</text>
+</svg>

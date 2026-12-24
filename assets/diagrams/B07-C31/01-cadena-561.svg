@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="Arial, Helvetica, sans-serif">
+<title>Miller y Rabin desenmascaran a 561 con la base 2</title>
+<desc>Cadena de cuadrados 263, 166, 67, 1: aparece un 1 sin haber pasado por 560, lo que prueba que 561 es compuesto.</desc>
+<rect x="0" y="0" width="1000" height="560" fill="#fbfaf7"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" font-weight="bold" fill="#1f2933">Miller y Rabin desenmascaran a 561 con la base 2</text>
+<text x="500" y="85" font-size="22" text-anchor="middle" font-weight="bold" fill="#1f2933">561 − 1 = 560 = 2⁴ · 35</text>
+<rect x="60" y="120" width="160" height="100" rx="8" fill="#dbeafe" stroke="#475569" stroke-width="1.5"/>
+<text x="140.0" y="161.85999999999999" font-size="22" text-anchor="middle" font-weight="bold" fill="#1f2933">2^35</text>
+<text x="140.0" y="192.65999999999997" font-size="22" text-anchor="middle" font-weight="normal" fill="#1f2933">≡ 263</text>
+<line x1="228" y1="170" x2="292" y2="170" stroke="#475569" stroke-width="2"/>
+<polygon points="292,170 282,174 282,166" fill="#475569"/>
+<rect x="300" y="120" width="160" height="100" rx="8" fill="#dbeafe" stroke="#475569" stroke-width="1.5"/>
+<text x="380.0" y="161.85999999999999" font-size="22" text-anchor="middle" font-weight="bold" fill="#1f2933">2^70</text>
+<text x="380.0" y="192.65999999999997" font-size="22" text-anchor="middle" font-weight="normal" fill="#1f2933">≡ 166</text>
+<line x1="468" y1="170" x2="532" y2="170" stroke="#475569" stroke-width="2"/>
+<polygon points="532,170 522,174 522,166" fill="#475569"/>
+<rect x="540" y="120" width="160" height="100" rx="8" fill="#fbd5d5" stroke="#475569" stroke-width="1.5"/>
+<text x="620.0" y="161.85999999999999" font-size="22" text-anchor="middle" font-weight="bold" fill="#1f2933">2^140</text>
+<text x="620.0" y="192.65999999999997" font-size="22" text-anchor="middle" font-weight="normal" fill="#1f2933">≡ 67</text>
+<line x1="708" y1="170" x2="772" y2="170" stroke="#475569" stroke-width="2"/>
+<polygon points="772,170 762,174 762,166" fill="#475569"/>
+<rect x="780" y="120" width="160" height="100" rx="8" fill="#fbd5d5" stroke="#475569" stroke-width="1.5"/>
+<text x="860.0" y="161.85999999999999" font-size="22" text-anchor="middle" font-weight="bold" fill="#1f2933">2^280</text>
+<text x="860.0" y="192.65999999999997" font-size="22" text-anchor="middle" font-weight="normal" fill="#1f2933">≡ 1</text>
+<text x="500" y="265" font-size="19" text-anchor="middle" font-weight="normal" fill="#1f2933">Cada flecha es elevar al cuadrado y reducir módulo 561.</text>
+<rect x="70" y="295" width="860" height="100" rx="8" fill="#fde3b0" stroke="#475569" stroke-width="1.5"/>
+<text x="500.0" y="337.96999999999997" font-size="19" text-anchor="middle" font-weight="normal" fill="#1f2933">67² ≡ 1 con 67 distinto de 1 y de 560:</text>
+<text x="500.0" y="364.57" font-size="19" text-anchor="middle" font-weight="normal" fill="#1f2933">1 tendría más de dos raíces cuadradas, imposible si el módulo fuera primo.</text>
+<rect x="70" y="420" width="400" height="110" rx="8" fill="#d3f0dc" stroke="#475569" stroke-width="1.5"/>
+<text x="270.0" y="454.66999999999996" font-size="19" text-anchor="middle" font-weight="normal" fill="#1f2933">Un primo pasa si</text>
+<text x="270.0" y="481.27" font-size="19" text-anchor="middle" font-weight="normal" fill="#1f2933">2^35 ≡ 1, o alguno de la</text>
+<text x="270.0" y="507.86999999999995" font-size="19" text-anchor="middle" font-weight="normal" fill="#1f2933">cadena vale n − 1 (−1)</text>
+<rect x="530" y="420" width="400" height="110" rx="8" fill="#fbd5d5" stroke="#475569" stroke-width="1.5"/>
+<text x="730.0" y="454.66999999999996" font-size="19" text-anchor="middle" font-weight="normal" fill="#1f2933">561 no cumple ninguna:</text>
+<text x="730.0" y="481.27" font-size="19" text-anchor="middle" font-weight="normal" fill="#1f2933">veredicto COMPUESTO,</text>
+<text x="730.0" y="507.86999999999995" font-size="19" text-anchor="middle" font-weight="normal" fill="#1f2933">sin hallar ningún factor</text>
+</svg>

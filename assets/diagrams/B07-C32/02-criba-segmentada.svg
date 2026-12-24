@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="Arial, Helvetica, sans-serif">
+<title>Criba segmentada: memoria para un tramo</title>
+<desc>Primero se criban los primos base hasta la raíz del tope y luego se usan para tachar tramos sucesivos de tamaño fijo.</desc>
+<rect x="0" y="0" width="1000" height="560" fill="#fbfaf7"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" font-weight="bold" fill="#1f2933">Criba segmentada: memoria para un tramo</text>
+<rect x="90" y="90" width="820" height="80" rx="8" fill="#fde3b0" stroke="#475569" stroke-width="1.5"/>
+<text x="500.0" y="122.6" font-size="20" text-anchor="middle" font-weight="bold" fill="#1f2933">Paso 1: criba simple hasta √N</text>
+<text x="500.0" y="150.6" font-size="20" text-anchor="middle" font-weight="normal" fill="#1f2933">Ejemplo: N = 100, primos base 2, 3, 5, 7</text>
+<rect x="90" y="250" width="260" height="110" rx="8" fill="#dbeafe" stroke="#475569" stroke-width="1.5"/>
+<text x="220.0" y="283.6" font-size="20" text-anchor="middle" font-weight="bold" fill="#1f2933">tramo 11 a 40</text>
+<text x="220.0" y="311.6" font-size="20" text-anchor="middle" font-weight="normal" fill="#1f2933">30 casillas</text>
+<text x="220.0" y="339.6" font-size="20" text-anchor="middle" font-weight="normal" fill="#1f2933">8 primos</text>
+<line x1="300" y1="176" x2="220" y2="242" stroke="#475569" stroke-width="2"/>
+<polygon points="220,242 225,232 231,239" fill="#475569"/>
+<rect x="370" y="250" width="260" height="110" rx="8" fill="#dbeafe" stroke="#475569" stroke-width="1.5"/>
+<text x="500.0" y="283.6" font-size="20" text-anchor="middle" font-weight="bold" fill="#1f2933">tramo 41 a 70</text>
+<text x="500.0" y="311.6" font-size="20" text-anchor="middle" font-weight="normal" fill="#1f2933">30 casillas</text>
+<text x="500.0" y="339.6" font-size="20" text-anchor="middle" font-weight="normal" fill="#1f2933">7 primos</text>
+<line x1="500" y1="176" x2="500" y2="242" stroke="#475569" stroke-width="2"/>
+<polygon points="500,242 496,232 504,232" fill="#475569"/>
+<rect x="650" y="250" width="260" height="110" rx="8" fill="#dbeafe" stroke="#475569" stroke-width="1.5"/>
+<text x="780.0" y="283.6" font-size="20" text-anchor="middle" font-weight="bold" fill="#1f2933">tramo 71 a 100</text>
+<text x="780.0" y="311.6" font-size="20" text-anchor="middle" font-weight="normal" fill="#1f2933">30 casillas</text>
+<text x="780.0" y="339.6" font-size="20" text-anchor="middle" font-weight="normal" fill="#1f2933">6 primos</text>
+<line x1="700" y1="176" x2="780" y2="242" stroke="#475569" stroke-width="2"/>
+<polygon points="780,242 769,239 775,232" fill="#475569"/>
+<rect x="90" y="400" width="820" height="70" rx="8" fill="#d3f0dc" stroke="#475569" stroke-width="1.5"/>
+<text x="500.0" y="441.93" font-size="21" text-anchor="middle" font-weight="bold" fill="#1f2933">4 primos base + 8 + 7 + 6 = 25 primos hasta 100</text>
+<text x="500" y="510" font-size="18" text-anchor="middle" font-weight="normal" fill="#1f2933">En cada tramo, el primer múltiplo de p es el mayor entre p² y el</text>
+<text x="500" y="535" font-size="18" text-anchor="middle" font-weight="normal" fill="#1f2933">primer múltiplo de p que no queda por debajo del inicio.</text>
+</svg>

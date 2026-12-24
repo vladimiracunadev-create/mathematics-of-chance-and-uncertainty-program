@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" role="img" font-family="sans-serif">
+<title>Construcción de la solución con piezas que valen 1 y 0</title>
+<desc>Para módulos 3, 5 y 7, cada pieza vale 1 en un módulo y 0 en los otros; se suman ponderadas por los restos.</desc>
+<rect x="0" y="0" width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="23" fill="#1f2937" text-anchor="middle" font-weight="bold">Piezas “1 en un módulo, 0 en los demás” (M = 105)</text>
+<text x="150" y="100" font-size="19" fill="#1f2937" text-anchor="middle" font-weight="bold">pieza</text>
+<text x="380" y="100" font-size="19" fill="#1f2937" text-anchor="middle" font-weight="bold">mod 3</text>
+<text x="510" y="100" font-size="19" fill="#1f2937" text-anchor="middle" font-weight="bold">mod 5</text>
+<text x="640" y="100" font-size="19" fill="#1f2937" text-anchor="middle" font-weight="bold">mod 7</text>
+<text x="830" y="100" font-size="19" fill="#1f2937" text-anchor="middle" font-weight="bold">resto pedido</text>
+<rect x="70" y="125" width="160" height="55" rx="8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="150" y="161" font-size="24" fill="#1f2937" text-anchor="middle" font-weight="bold">70</text>
+<rect x="330" y="125" width="100" height="55" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+<text x="380" y="161" font-size="22" fill="#1f2937" text-anchor="middle">1</text>
+<rect x="460" y="125" width="100" height="55" rx="8" fill="#ffffff" stroke="#6b7280" stroke-width="1.5"/>
+<text x="510" y="161" font-size="22" fill="#1f2937" text-anchor="middle">0</text>
+<rect x="590" y="125" width="100" height="55" rx="8" fill="#ffffff" stroke="#6b7280" stroke-width="1.5"/>
+<text x="640" y="161" font-size="22" fill="#1f2937" text-anchor="middle">0</text>
+<rect x="750" y="125" width="160" height="55" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+<text x="830" y="161" font-size="22" fill="#1f2937" text-anchor="middle">× 2</text>
+<rect x="70" y="200" width="160" height="55" rx="8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="150" y="236" font-size="24" fill="#1f2937" text-anchor="middle" font-weight="bold">21</text>
+<rect x="330" y="200" width="100" height="55" rx="8" fill="#ffffff" stroke="#6b7280" stroke-width="1.5"/>
+<text x="380" y="236" font-size="22" fill="#1f2937" text-anchor="middle">0</text>
+<rect x="460" y="200" width="100" height="55" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+<text x="510" y="236" font-size="22" fill="#1f2937" text-anchor="middle">1</text>
+<rect x="590" y="200" width="100" height="55" rx="8" fill="#ffffff" stroke="#6b7280" stroke-width="1.5"/>
+<text x="640" y="236" font-size="22" fill="#1f2937" text-anchor="middle">0</text>
+<rect x="750" y="200" width="160" height="55" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+<text x="830" y="236" font-size="22" fill="#1f2937" text-anchor="middle">× 3</text>
+<rect x="70" y="275" width="160" height="55" rx="8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="150" y="311" font-size="24" fill="#1f2937" text-anchor="middle" font-weight="bold">15</text>
+<rect x="330" y="275" width="100" height="55" rx="8" fill="#ffffff" stroke="#6b7280" stroke-width="1.5"/>
+<text x="380" y="311" font-size="22" fill="#1f2937" text-anchor="middle">0</text>
+<rect x="460" y="275" width="100" height="55" rx="8" fill="#ffffff" stroke="#6b7280" stroke-width="1.5"/>
+<text x="510" y="311" font-size="22" fill="#1f2937" text-anchor="middle">0</text>
+<rect x="590" y="275" width="100" height="55" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+<text x="640" y="311" font-size="22" fill="#1f2937" text-anchor="middle">1</text>
+<rect x="750" y="275" width="160" height="55" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+<text x="830" y="311" font-size="22" fill="#1f2937" text-anchor="middle">× 2</text>
+<rect x="90" y="380" width="820" height="135" rx="8" fill="#ffffff" stroke="#1f2937" stroke-width="1.5"/>
+<text x="500" y="420" font-size="24" fill="#1f2937" text-anchor="middle" font-weight="bold">x = 2·70 + 3·21 + 2·15 = 233</text>
+<text x="500" y="458" font-size="22" fill="#1f2937" text-anchor="middle">233 ≡ 23 (mod 105)</text>
+<text x="500" y="494" font-size="18" fill="#15803d" text-anchor="middle">23 deja restos 2, 3 y 2 al dividir entre 3, 5 y 7.</text>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" role="img" font-family="sans-serif">
+<title>Árbol de decisión para ax ≡ b (mod m)</title>
+<desc>Según d = mcd(a,m): sin solución si d no divide a b; si divide, hay d soluciones.</desc>
+<rect x="0" y="0" width="1000" height="560" fill="#f8fafc"/>
+<rect x="300" y="30" width="400" height="60" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+<text x="500" y="68" font-size="21" fill="#1f2937" text-anchor="middle" font-weight="bold">Resolver a·x ≡ b (mod m)</text>
+<line x1="500" y1="90" x2="500" y2="130" stroke="#6b7280" stroke-width="2"/>
+<polygon points="500.0,130.0 504.8,120.1 495.2,120.1" fill="#6b7280"/>
+<rect x="330" y="132" width="340" height="56" rx="8" fill="#ffffff" stroke="#1f2937" stroke-width="1.5"/>
+<text x="500" y="167" font-size="19" fill="#1f2937" text-anchor="middle">calcular d = mcd(a, m)</text>
+<line x1="500" y1="188" x2="500" y2="228" stroke="#6b7280" stroke-width="2"/>
+<polygon points="500.0,228.0 504.8,218.1 495.2,218.1" fill="#6b7280"/>
+<rect x="370" y="230" width="260" height="56" rx="8" fill="#ffffff" stroke="#1f2937" stroke-width="1.5"/>
+<text x="500" y="265" font-size="20" fill="#1f2937" text-anchor="middle" font-weight="bold">¿d divide a b?</text>
+<line x1="370" y1="258" x2="200" y2="350" stroke="#b91c1c" stroke-width="2"/>
+<polygon points="200.0,350.0 211.0,349.5 206.4,341.1" fill="#b91c1c"/>
+<text x="250" y="290" font-size="20" fill="#b91c1c" text-anchor="middle">no</text>
+<line x1="630" y1="258" x2="780" y2="350" stroke="#15803d" stroke-width="2"/>
+<polygon points="780.0,350.0 774.1,340.7 769.1,348.9" fill="#15803d"/>
+<text x="740" y="290" font-size="20" fill="#15803d" text-anchor="middle">sí</text>
+<rect x="60" y="355" width="300" height="80" rx="8" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.5"/>
+<text x="210" y="402" font-size="21" fill="#1f2937" text-anchor="middle" font-weight="bold">ninguna solución</text>
+<rect x="470" y="355" width="480" height="80" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+<text x="710" y="388" font-size="19" fill="#1f2937" text-anchor="middle">resolver a'x ≡ b' (mod m')</text>
+<text x="710" y="418" font-size="18" fill="#1f2937" text-anchor="middle">con a, b, m divididos por d</text>
+<line x1="710" y1="435" x2="710" y2="465" stroke="#6b7280" stroke-width="2"/>
+<polygon points="710.0,465.0 714.8,455.1 705.2,455.1" fill="#6b7280"/>
+<rect x="470" y="468" width="480" height="62" rx="8" fill="#ffffff" stroke="#15803d" stroke-width="1.5"/>
+<text x="710" y="506" font-size="18" fill="#1f2937" text-anchor="middle">d soluciones módulo m, separadas m/d</text>
+</svg>
