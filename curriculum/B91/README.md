@@ -3,9 +3,9 @@
 
 # 📘 Bloque 91 — Seguridad informática
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 20 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 41 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-20-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-41-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -67,7 +67,7 @@ La tercera es haber visto alguna vez un archivo de configuración, un registro d
 
 La cuarta es una actitud. Practicarás sobre cosas tuyas: una máquina virtual, un repositorio de prueba, una cuenta de laboratorio creada para eso. No uses este material para probar sistemas de terceros. Probar un sistema ajeno sin permiso escrito puede ser ilegal y puede causar daño real, aunque la intención sea buena. La clase sobre pruebas autorizadas lo explica con detalle.
 
-Una nota de honestidad sobre el estado del material. El temario de este bloque está revisado, pero las clases que lo componen son fichas por desarrollar. En todo el programa solo B01-C01, C03, C05, C07 y C09 están desarrolladas. Esta guía es el mapa completo del terreno, no el terreno recorrido.
+Una nota de honestidad sobre el estado del material. El temario de este bloque está revisado, pero las clases que lo componen son fichas por desarrollar. El estado de cada clase figura en la tabla de clases de la guía del bloque y el de todo el programa en el [estado del programa](../../docs/status.md); ninguna se considera completa sin revisión humana independiente. Esta guía es el mapa completo del terreno, no el terreno recorrido.
 
 ## Mapa del bloque
 

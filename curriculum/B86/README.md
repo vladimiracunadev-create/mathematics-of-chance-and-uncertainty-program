@@ -3,9 +3,9 @@
 
 # 📘 Bloque 86 — Fundamentos cuánticos
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 20 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 41 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-20-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-41-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -39,7 +39,7 @@ El bloque tiene treinta y una clases. Las diez primeras forman el núcleo concep
 
 Lo que vas a encontrar aquí es una guía de estudio. Explica con calma cada idea, la conecta con las demás y propone ejemplos con números comprobados. No sustituye a las clases, pero te permite entender de qué va el bloque antes de entrar en el detalle.
 
-Una advertencia de honestidad, que repetiremos más de una vez. El temario de las treinta y una clases está revisado, pero las clases de este bloque son fichas por desarrollar. Hoy solo están desarrolladas B01-C01, C03, C05, C07 y C09, y ninguna de ellas pertenece a este bloque. Por eso este documento describe lo que se estudiará, no clases ya escritas ni revisadas por una persona ajena al proyecto.
+Una advertencia de honestidad, que repetiremos más de una vez. El temario de las treinta y una clases está revisado, pero las clases de este bloque son fichas por desarrollar. El estado de cada clase figura en la tabla de clases de la guía del bloque y el de todo el programa en el [estado del programa](../../docs/status.md); ninguna se considera completa sin revisión humana independiente. Por eso este documento describe lo que se estudiará, no clases ya escritas ni revisadas por una persona ajena al proyecto.
 
 Otra advertencia, esta vez sobre el tema. La computación cuántica atrae mucho ruido comercial. Aquí separaremos siempre cuatro cosas: la **teoría** (lo que dicen las matemáticas), la **simulación** (lo que calcula un programa clásico), el **resultado experimental** (lo que midió un aparato real) y la **afirmación comercial** (lo que alguien quiere vender). Nada de esto predice sorteos. Un sorteo genuinamente aleatorio no se adivina, ni con una IA ni con un ordenador cuántico. Y cuando comparemos algo cuántico con algo clásico, la comparación honesta empieza por una línea base clásica bien hecha.
 

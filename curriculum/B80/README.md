@@ -3,9 +3,9 @@
 
 # 📘 Bloque 80 — Agentes de investigación
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 20 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 41 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-20-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-41-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -41,7 +41,7 @@ Para organizar un asunto tan amplio, el bloque lo recorre en dos vueltas. La pri
 
 Este documento es una guía de estudio. Explica con calma lo que se aprende, cómo se conecta y cómo saber si lo has entendido. No sustituye a las clases. Puedes leerlo entero como un pequeño libro o volver a una sección concreta cuando algo se te atragante. Cuando una idea necesite un número, usaremos números reales que hemos comprobado ejecutando código, y los casos serán ficticios o inventados para el ejercicio.
 
-Una advertencia sobre el estado del trabajo. El temario del bloque está revisado, pero las clases de B80 son fichas por desarrollar. Hasta ahora solo cinco clases de todo el programa están desarrolladas (B01-C01, C03, C05, C07 y C09), y ninguna es de este bloque. Lo que lees aquí es la guía que prepara el terreno. Nada debe leerse como una clase terminada y revisada por una persona ajena al proyecto.
+Una advertencia sobre el estado del trabajo. El temario del bloque está revisado, pero las clases de B80 son fichas por desarrollar. El estado de cada clase figura en la tabla de clases de la guía del bloque y el de todo el programa en el [estado del programa](../../docs/status.md); ninguna se considera completa sin revisión humana independiente. Lo que lees aquí es la guía que prepara el terreno. Nada debe leerse como una clase terminada y revisada por una persona ajena al proyecto.
 
 Una última aclaración, porque este es un programa sobre azar e incertidumbre. Un agente, por listo que sea, no predice sorteos genuinamente aleatorios. Si un resultado depende de una moneda justa, de una bola que sale de un bombo o de un generador de números aleatorios bien hecho, ninguna cantidad de herramientas lo adivina. Lo que sí puede hacer un agente es ayudarte a leer, calcular, comparar con una línea base y avisarte cuando una afirmación es demasiado buena para ser cierta.
 
@@ -154,7 +154,7 @@ En esa figura el recuadro de la izquierda enumera qué guarda cada fragmento: ve
 
 ## Clase por clase
 
-Aquí se describe qué se estudia en cada clase. Cada descripción sigue el mismo guion: la pregunta que responde, su idea central, un ejemplo breve, lo que suele costar y con qué otras clases conecta. Hay que decirlo con claridad: las veintiséis clases de este bloque son fichas por desarrollar. De todo el programa solo están desarrolladas B01-C01, C03, C05, C07 y C09, así que lo que sigue describe lo que se estudiará, no clases ya escritas.
+Aquí se describe qué se estudia en cada clase. Cada descripción sigue el mismo guion: la pregunta que responde, su idea central, un ejemplo breve, lo que suele costar y con qué otras clases conecta. Hay que decirlo con claridad: las veintiséis clases de este bloque son fichas por desarrollar. El estado de cada clase figura en la tabla de clases de la guía del bloque y el de todo el programa en el [estado del programa](../../docs/status.md); ninguna se considera completa sin revisión humana independiente.
 
 ### B80-C01 — Herramientas
 

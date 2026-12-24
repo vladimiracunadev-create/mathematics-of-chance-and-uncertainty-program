@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" role="img" font-family="sans-serif">
+<title>Despejar es deshacer en orden inverso</title>
+<desc>De Celsius a Fahrenheit se multiplica por 9/5 y se suma 32; para volver se resta 32 y se multiplica por 5/9.</desc>
+<rect width="1000" height="560" fill="#fdf8ee"/>
+<text x="500.0" y="45.0" text-anchor="middle" font-size="22" fill="#1f2430" font-weight="bold">Despejar C de F = 9C/5 + 32: deshacer en orden inverso</text>
+<text x="500.0" y="120.0" text-anchor="middle" font-size="19" fill="#1d4e89" font-weight="bold">Ida: construir la fórmula</text>
+<rect x="80" y="145" width="140" height="70" rx="6" fill="#ffffff" stroke="#1d4e89" stroke-width="2"/>
+<text x="150.0" y="188.0" text-anchor="middle" font-size="22" fill="#1f2430">C = 25</text>
+<rect x="430" y="145" width="140" height="70" rx="6" fill="#ffffff" stroke="#1d4e89" stroke-width="2"/>
+<text x="500.0" y="188.0" text-anchor="middle" font-size="22" fill="#1f2430">45</text>
+<rect x="780" y="145" width="140" height="70" rx="6" fill="#ffffff" stroke="#1d4e89" stroke-width="2"/>
+<text x="850.0" y="188.0" text-anchor="middle" font-size="22" fill="#1f2430">F = 77</text>
+<polyline points="230.0,180.0 420.0,180.0" fill="none" stroke="#1d4e89" stroke-width="3"/>
+<polygon points="420.0,180.0 409.2,174.8 409.2,185.2" fill="#1d4e89"/>
+<text x="325.0" y="164.0" text-anchor="middle" font-size="20" fill="#1d4e89">× 9/5</text>
+<polyline points="580.0,180.0 770.0,180.0" fill="none" stroke="#1d4e89" stroke-width="3"/>
+<polygon points="770.0,180.0 759.2,174.8 759.2,185.2" fill="#1d4e89"/>
+<text x="675.0" y="164.0" text-anchor="middle" font-size="20" fill="#1d4e89">+ 32</text>
+<text x="500.0" y="320.0" text-anchor="middle" font-size="19" fill="#a23b0c" font-weight="bold">Vuelta: despejar C = 5(F − 32)/9</text>
+<rect x="80" y="345" width="140" height="70" rx="6" fill="#ffffff" stroke="#a23b0c" stroke-width="2"/>
+<text x="150.0" y="388.0" text-anchor="middle" font-size="22" fill="#1f2430">F = 77</text>
+<rect x="430" y="345" width="140" height="70" rx="6" fill="#ffffff" stroke="#a23b0c" stroke-width="2"/>
+<text x="500.0" y="388.0" text-anchor="middle" font-size="22" fill="#1f2430">45</text>
+<rect x="780" y="345" width="140" height="70" rx="6" fill="#ffffff" stroke="#a23b0c" stroke-width="2"/>
+<text x="850.0" y="388.0" text-anchor="middle" font-size="22" fill="#1f2430">C = 25</text>
+<polyline points="230.0,380.0 420.0,380.0" fill="none" stroke="#a23b0c" stroke-width="3"/>
+<polygon points="420.0,380.0 409.2,374.8 409.2,385.2" fill="#a23b0c"/>
+<text x="325.0" y="364.0" text-anchor="middle" font-size="20" fill="#a23b0c">− 32</text>
+<polyline points="580.0,380.0 770.0,380.0" fill="none" stroke="#a23b0c" stroke-width="3"/>
+<polygon points="770.0,380.0 759.2,374.8 759.2,385.2" fill="#a23b0c"/>
+<text x="675.0" y="364.0" text-anchor="middle" font-size="20" fill="#a23b0c">× 5/9</text>
+<text x="500.0" y="480.0" text-anchor="middle" font-size="19" fill="#1f2430">La última operación de la ida es la primera que se deshace.</text>
+<text x="500.0" y="515.0" text-anchor="middle" font-size="19" fill="#1f2430">Verificación: ida y vuelta devuelven el valor de partida.</text>
+</svg>

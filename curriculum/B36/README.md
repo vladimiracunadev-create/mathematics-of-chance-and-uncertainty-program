@@ -3,9 +3,9 @@
 
 # 📘 Bloque 36 — Orígenes históricos
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 20 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 41 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-20-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-41-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -43,7 +43,7 @@ Una advertencia que se repetirá varias veces. Aquí no se afirman fechas, cifra
 
 Este documento es una guía de estudio. Explica con calma lo que se estudia, cómo se conecta y cómo se aprende. Los cálculos de los ejemplos se han comprobado con código, y los casos son ficticios o clásicos y aparecen siempre sin recomendaciones de apuesta. El bloque forma parte de un programa de aprendizaje e investigación, no de un servicio de juego.
 
-Sobre el estado del trabajo: el temario de las veintidós clases está revisado, pero las clases de este bloque son fichas por desarrollar. En todo el programa solo están desarrolladas B01-C01, B01-C03, B01-C05, B01-C07 y B01-C09. Lo que lees aquí describe lo que se estudiará; no es una clase terminada ni ha tenido revisión humana independiente.
+Sobre el estado del trabajo: el temario de las veintidós clases está revisado, pero las clases de este bloque son fichas por desarrollar. El estado de cada clase figura en la tabla de clases de la guía del bloque y el de todo el programa en el [estado del programa](../../docs/status.md); ninguna se considera completa sin revisión humana independiente. Lo que lees aquí describe lo que se estudiará; no es una clase terminada ni ha tenido revisión humana independiente.
 
 ## Por qué está en ese lugar de la ruta
 
@@ -142,7 +142,7 @@ Las barras cuentan cuántas de las dieciséis secuencias de cuatro partidas dan 
 
 ## Clase por clase
 
-Aquí se describe qué se estudia en cada clase. Cada descripción sigue un guion fijo: la pregunta que responde la clase, su idea central, un ejemplo breve, lo que suele costar y con qué otras clases conecta. Las clases de este bloque son fichas por desarrollar. Solo B01-C01, B01-C03, B01-C05, B01-C07 y B01-C09 están desarrolladas en todo el programa, y la tabla de arriba muestra el estado real de cada una.
+Aquí se describe qué se estudia en cada clase. Cada descripción sigue un guion fijo: la pregunta que responde la clase, su idea central, un ejemplo breve, lo que suele costar y con qué otras clases conecta. Las clases de este bloque son fichas por desarrollar. El estado de cada clase figura en la tabla de clases de la guía del bloque y el de todo el programa en el [estado del programa](../../docs/status.md); ninguna se considera completa sin revisión humana independiente.
 
 ### B36-C01 — Pascal
 
@@ -628,7 +628,7 @@ Puedes dar el bloque por cerrado cuando se cumplan estas condiciones, todas a la
 
 Como prueba final, intenta lo siguiente sin mirar. Resuelve el problema de los puntos para otras metas, como 1 contra 3, con dos métodos. Explica con un ejemplo por qué la ley de los grandes números no dice que las rachas se compensen. Calcula una probabilidad binomial aproximada con corrección de continuidad y compárala con la exacta. Resuelve una probabilidad inversa con una tabla de casos. Explica qué cambia al pasar de independencia a dependencia de Markov. Y analiza una afirmación histórica con el protocolo de fuentes, distinguiendo texto de relato.
 
-Una nota sobre el estado del proyecto. Este documento cierra el temario del bloque, pero no certifica que las clases estén completas: las clases de B36 son fichas por desarrollar, y solo B01-C01, B01-C03, B01-C05, B01-C07 y B01-C09 están desarrolladas en todo el programa. Ninguna clase se considera completa sin una revisión humana independiente.
+Una nota sobre el estado del proyecto. El estado de cada clase figura en la tabla de clases de la guía del bloque y el de todo el programa en el [estado del programa](../../docs/status.md); ninguna se considera completa sin revisión humana independiente. Ninguna clase se considera completa sin una revisión humana independiente.
 
 ## Referencias
 

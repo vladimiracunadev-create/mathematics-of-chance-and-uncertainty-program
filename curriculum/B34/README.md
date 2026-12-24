@@ -3,9 +3,9 @@
 
 # 📘 Bloque 34 — Decisiones y utilidad
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 20 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 41 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-20-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-41-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -43,7 +43,7 @@ La segunda mitad del bloque amplía el mapa. Habla de la frontera eficiente, de 
 
 Una aclaración de enfoque. Este bloque no es un curso de apuestas ni de inversión. Los ejemplos usan dinero ficticio, negocios imaginarios y juegos de monedas porque son fáciles de calcular. No se dan recomendaciones personales de ninguna clase. Se enseña a **razonar** sobre decisiones, no a ganar con ellas. Tampoco se enseña a predecir sorteos genuinamente aleatorios: ninguna técnica de este bloque lo permite, y ni la inteligencia artificial ni la computación cuántica cambian eso.
 
-Una advertencia sobre el estado del trabajo. El temario de las veinticuatro clases está revisado, pero las clases de este bloque son fichas por desarrollar. Solo B01-C01, B01-C03, B01-C05, B01-C07 y B01-C09 están desarrolladas en todo el programa. Esta guía describe lo que se estudia en cada ficha y cómo se conecta, pero nada de lo que sigue debe leerse como una clase terminada ni como una revisión humana independiente.
+Una advertencia sobre el estado del trabajo. El temario de las veinticuatro clases está revisado, pero las clases de este bloque son fichas por desarrollar. El estado de cada clase figura en la tabla de clases de la guía del bloque y el de todo el programa en el [estado del programa](../../docs/status.md); ninguna se considera completa sin revisión humana independiente. Esta guía describe lo que se estudia en cada ficha y cómo se conecta, pero nada de lo que sigue debe leerse como una clase terminada ni como una revisión humana independiente.
 
 ## Por qué está en ese lugar de la ruta
 

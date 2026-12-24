@@ -3,9 +3,9 @@
 
 # 📘 Bloque 85 — Ciencia autónoma supervisada
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 20 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 41 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-20-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-41-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -41,7 +41,7 @@ Conviene fijar desde el principio una distinción que atraviesa todo el bloque. 
 
 Hay también una advertencia que el programa repite en muchos bloques. Ni la inteligencia artificial ni la computación cuántica predicen sorteos genuinamente aleatorios. Un agente puede encontrar «patrones» en una serie de sorteos, y casi siempre serán ruido interpretado como señal. Lo veremos como un caso de estudio de lo que un supervisor debe desconfiar, y siempre comparando con una línea base clásica, es decir, con el método sencillo de toda la vida contra el que se mide cualquier novedad.
 
-Este documento es una guía de estudio. Explica con calma lo que se aprende en las clases, cómo se conectan y qué se espera que domines al final. Puedes leerlo entero o saltar a una sección cuando lo necesites. Sobre el estado del trabajo: el temario está revisado, pero las veintiséis clases de este bloque son fichas por desarrollar. Solo cinco clases del programa completo están desarrolladas, y todas pertenecen al primer bloque. Por eso nada de lo que sigue debe leerse como una clase terminada o revisada por una persona independiente.
+Este documento es una guía de estudio. Explica con calma lo que se aprende en las clases, cómo se conectan y qué se espera que domines al final. Puedes leerlo entero o saltar a una sección cuando lo necesites. Sobre el estado del trabajo: el temario está revisado, pero las veintiséis clases de este bloque son fichas por desarrollar. El estado de cada clase figura en la tabla de clases de la guía del bloque y el de todo el programa en el [estado del programa](../../docs/status.md); ninguna se considera completa sin revisión humana independiente. Por eso nada de lo que sigue debe leerse como una clase terminada o revisada por una persona independiente.
 
 ## Por qué está en ese lugar de la ruta
 

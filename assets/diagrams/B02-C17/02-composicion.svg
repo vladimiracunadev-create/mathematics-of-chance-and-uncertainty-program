@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Componer funciones en distinto orden</title>
+<desc>Dos cadenas de máquinas: elevar al cuadrado y luego aplicar 2x más 3 convierte 4 en 35; en el orden inverso convierte 4 en 121.</desc>
+<rect x="0" y="0" width="1000" height="560" fill="#fbfaf7"/>
+<text x="500" y="48" font-size="26" text-anchor="middle" fill="#1f2937" font-weight="bold">El orden de las máquinas importa</text>
+<text x="500" y="125" font-size="19" text-anchor="middle" fill="#1f6feb" font-weight="bold">f(g(4)): primero g, después f</text>
+<rect x="60" y="150" width="90" height="60" rx="30" fill="#ffffff" stroke="#1f2937" stroke-width="1.5"/>
+<text x="105" y="188" font-size="24" text-anchor="middle" fill="#1f2937" font-weight="normal">4</text>
+<line x1="150" y1="180" x2="238" y2="180" stroke="#1f2937" stroke-width="2"/>
+<polygon points="238.0,180.0 228.1,184.8 228.1,175.2" fill="#1f2937"/>
+<rect x="240" y="145" width="180" height="70" rx="10" fill="#dbeafe" stroke="#1f2937" stroke-width="1.5"/>
+<text x="330" y="187" font-size="19" text-anchor="middle" fill="#1f2937" font-weight="normal">g: al cuadrado</text>
+<line x1="420" y1="180" x2="508" y2="180" stroke="#1f2937" stroke-width="2"/>
+<polygon points="508.0,180.0 498.1,184.8 498.1,175.2" fill="#1f2937"/>
+<rect x="510" y="150" width="90" height="60" rx="30" fill="#ffffff" stroke="#1f2937" stroke-width="1.5"/>
+<text x="555" y="188" font-size="24" text-anchor="middle" fill="#1f2937" font-weight="normal">16</text>
+<line x1="600" y1="180" x2="688" y2="180" stroke="#1f2937" stroke-width="2"/>
+<polygon points="688.0,180.0 678.1,184.8 678.1,175.2" fill="#1f2937"/>
+<rect x="690" y="145" width="180" height="70" rx="10" fill="#fde7cf" stroke="#1f2937" stroke-width="1.5"/>
+<text x="780" y="187" font-size="19" text-anchor="middle" fill="#1f2937" font-weight="normal">f: 2x + 3</text>
+<line x1="870" y1="180" x2="906" y2="180" stroke="#1f2937" stroke-width="2"/>
+<polygon points="906.0,180.0 896.1,184.8 896.1,175.2" fill="#1f2937"/>
+<text x="945" y="188" font-size="26" text-anchor="middle" fill="#1f6feb" font-weight="bold">35</text>
+<text x="500" y="305" font-size="19" text-anchor="middle" fill="#7c5cff" font-weight="bold">g(f(4)): primero f, después g</text>
+<rect x="60" y="330" width="90" height="60" rx="30" fill="#ffffff" stroke="#1f2937" stroke-width="1.5"/>
+<text x="105" y="368" font-size="24" text-anchor="middle" fill="#1f2937" font-weight="normal">4</text>
+<line x1="150" y1="360" x2="238" y2="360" stroke="#1f2937" stroke-width="2"/>
+<polygon points="238.0,360.0 228.1,364.8 228.1,355.2" fill="#1f2937"/>
+<rect x="240" y="325" width="180" height="70" rx="10" fill="#dbeafe" stroke="#1f2937" stroke-width="1.5"/>
+<text x="330" y="367" font-size="19" text-anchor="middle" fill="#1f2937" font-weight="normal">f: 2x + 3</text>
+<line x1="420" y1="360" x2="508" y2="360" stroke="#1f2937" stroke-width="2"/>
+<polygon points="508.0,360.0 498.1,364.8 498.1,355.2" fill="#1f2937"/>
+<rect x="510" y="330" width="90" height="60" rx="30" fill="#ffffff" stroke="#1f2937" stroke-width="1.5"/>
+<text x="555" y="368" font-size="24" text-anchor="middle" fill="#1f2937" font-weight="normal">11</text>
+<line x1="600" y1="360" x2="688" y2="360" stroke="#1f2937" stroke-width="2"/>
+<polygon points="688.0,360.0 678.1,364.8 678.1,355.2" fill="#1f2937"/>
+<rect x="690" y="325" width="180" height="70" rx="10" fill="#fde7cf" stroke="#1f2937" stroke-width="1.5"/>
+<text x="780" y="367" font-size="19" text-anchor="middle" fill="#1f2937" font-weight="normal">g: al cuadrado</text>
+<line x1="870" y1="360" x2="906" y2="360" stroke="#1f2937" stroke-width="2"/>
+<polygon points="906.0,360.0 896.1,364.8 896.1,355.2" fill="#1f2937"/>
+<text x="945" y="368" font-size="26" text-anchor="middle" fill="#7c5cff" font-weight="bold">121</text>
+<text x="330" y="470" font-size="22" text-anchor="middle" fill="#1f2937" font-weight="normal">f(g(x)) = 2x² + 3</text>
+<text x="680" y="470" font-size="22" text-anchor="middle" fill="#1f2937" font-weight="normal">g(f(x)) = (2x + 3)²</text>
+<text x="500" y="515" font-size="16" text-anchor="middle" fill="#6b7280" font-weight="normal">Se lee de dentro hacia fuera: la función interior actúa primero.</text>
+</svg>

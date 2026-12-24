@@ -3,9 +3,9 @@
 
 # 📘 Bloque 48 — Máquinas y juegos electrónicos
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 20 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 41 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-20-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-41-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -43,7 +43,7 @@ Hay una advertencia que conviene hacer desde el principio. Este programa es de a
 
 El enfoque es el de una persona que analiza el producto: una estudiante de matemáticas, un ingeniero de software, una persona que trabaja en cumplimiento normativo o alguien que investiga el diseño de interfaces. Verás cifras, pero siempre sobre juegos ficticios inventados para enseñar. No encontrarás datos de productos reales, ni porcentajes de ningún operador, ni afirmaciones sobre normas concretas. Cuando un dato dependa de una jurisdicción, de una fecha o de un texto vigente, el bloque te dirá que debes consultar la fuente primaria.
 
-Una nota sobre el estado del trabajo. El temario de las veintiséis clases está revisado, pero son fichas por desarrollar. Hasta ahora solo cinco clases de todo el programa están desarrolladas por completo, y todas pertenecen al bloque B01 (C01, C03, C05, C07 y C09). Este documento es la guía de estudio del bloque: explica lo que se aprenderá, no sustituye a las clases futuras y no debe leerse como una clase terminada ni revisada por una persona independiente.
+Una nota sobre el estado del trabajo. El temario de las veintiséis clases está revisado, pero son fichas por desarrollar. El estado de cada clase figura en la tabla de clases de la guía del bloque y el de todo el programa en el [estado del programa](../../docs/status.md); ninguna se considera completa sin revisión humana independiente. Este documento es la guía de estudio del bloque: explica lo que se aprenderá, no sustituye a las clases futuras y no debe leerse como una clase terminada ni revisada por una persona independiente.
 
 ## Por qué está en ese lugar de la ruta
 

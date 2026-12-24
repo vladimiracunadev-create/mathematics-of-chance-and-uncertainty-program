@@ -3,9 +3,9 @@
 
 # 📘 Bloque 74 — Infraestructura
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 20 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 41 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-20-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-41-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -41,7 +41,7 @@ Hay una idea que atraviesa todo el bloque. La infraestructura no es un fin. Es u
 
 La justificación del bloque dice algo muy preciso: la infraestructura necesita perfiles de ejecución, costos y recuperación, no despliegues obligatorios. Léelo con calma, porque marca el tono. No vamos a exigir que montes servidores ni que contrates servicios. Vamos a aprender a describir cuánto necesita un trabajo, cuánto costaría ejecutarlo y cómo se recuperaría si desapareciera. Lo que se pide es entender y decidir, no desplegar por desplegar.
 
-Una advertencia sobre el estado del trabajo. El temario de las veintitrés clases está revisado, pero las clases de este bloque son todavía fichas por desarrollar. De todo el programa, solo las clases B01-C01, B01-C03, B01-C05, B01-C07 y B01-C09 están desarrolladas. Lo que lees aquí es una guía de estudio que explica qué se aprenderá en cada clase y cómo se relacionan. No es una clase terminada ni ha sido revisada por una persona ajena al proyecto.
+Una advertencia sobre el estado del trabajo. El temario de las veintitrés clases está revisado, pero las clases de este bloque son todavía fichas por desarrollar. El estado de cada clase figura en la tabla de clases de la guía del bloque y el de todo el programa en el [estado del programa](../../docs/status.md); ninguna se considera completa sin revisión humana independiente. Lo que lees aquí es una guía de estudio que explica qué se aprenderá en cada clase y cómo se relacionan. No es una clase terminada ni ha sido revisada por una persona ajena al proyecto.
 
 Una segunda advertencia, más práctica. Esta guía explica conceptos y métodos de análisis. No es un manual de administración de sistemas ni una receta para tu entorno concreto. Las órdenes, las versiones y los precios de cualquier herramienta cambian con el tiempo, así que cuando un dato dependa de una versión o de un proveedor, la guía te dirá que debe verificarse en la documentación oficial vigente. Las cifras de los ejemplos son ficticias y están pensadas para practicar el razonamiento.
 

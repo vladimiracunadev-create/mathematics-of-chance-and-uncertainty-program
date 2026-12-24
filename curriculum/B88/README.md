@@ -3,9 +3,9 @@
 
 # 📘 Bloque 88 — Optimización cuántica
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 20 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 41 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-20-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-41-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -41,7 +41,7 @@ Conviene fijar desde ya cuatro palabras que usaremos con cuidado. **Teoría** es
 
 Una advertencia que se repite en todo el programa: ni la inteligencia artificial ni la computación cuántica predicen sorteos genuinamente aleatorios. Un sorteo bien hecho no tiene patrón que descubrir. Optimizar una decisión con reglas conocidas es otra cosa: ahí sí hay estructura que explotar, y de eso trata este bloque. Los ejemplos son siempre ficticios y sin datos personales.
 
-Por último, el estado del trabajo. El temario de las 27 clases está revisado, pero las clases de este bloque son fichas por desarrollar. Solo cinco clases de todo el programa están desarrolladas, y pertenecen a B01 (C01, C03, C05, C07 y C09). Este documento es una guía de estudio que explica qué se aprende, cómo se conecta y cómo se comprueba. No debe leerse como una clase terminada ni como un contenido revisado por una persona ajena al proyecto.
+Por último, el estado del trabajo. El temario de las 27 clases está revisado, pero las clases de este bloque son fichas por desarrollar. El estado de cada clase figura en la tabla de clases de la guía del bloque y el de todo el programa en el [estado del programa](../../docs/status.md); ninguna se considera completa sin revisión humana independiente. Este documento es una guía de estudio que explica qué se aprende, cómo se conecta y cómo se comprueba. No debe leerse como una clase terminada ni como un contenido revisado por una persona ajena al proyecto.
 
 ## Por qué está en ese lugar de la ruta
 

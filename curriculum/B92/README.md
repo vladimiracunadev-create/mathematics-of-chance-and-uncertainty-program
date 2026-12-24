@@ -3,9 +3,9 @@
 
 # 📘 Bloque 92 — Criptografía
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 20 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 41 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-20-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-41-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -43,7 +43,7 @@ La justificación de este bloque dentro del programa dice que la criptografía e
 
 Aquí aparece el vínculo con el resto del programa, que trata del azar y la incertidumbre. En criptografía la incertidumbre no es un adorno: es el recurso que se protege. Una clave es, en el fondo, una elección al azar entre muchísimas posibilidades, y su seguridad se mide con la misma matemática que mide el azar en los bloques de probabilidad. Por eso este bloque se apoya en la probabilidad clásica y en la teoría de números, además de en la seguridad informática.
 
-Una advertencia sobre el estado del trabajo. El temario de las veintisiete clases está revisado, pero **son fichas por desarrollar**. En todo el programa solo están desarrolladas las clases B01-C01, B01-C03, B01-C05, B01-C07 y B01-C09, y ninguna de este bloque lo está. Lo que lees aquí es una guía de estudio: explica lo que se estudia en cada clase, cómo se conectan y qué se espera que domines. No es una clase terminada ni revisada por una persona ajena al proyecto.
+Una advertencia sobre el estado del trabajo. El temario de las veintisiete clases está revisado, pero **son fichas por desarrollar**. El estado de cada clase figura en la tabla de clases de la guía del bloque y el de todo el programa en el [estado del programa](../../docs/status.md); ninguna se considera completa sin revisión humana independiente. Lo que lees aquí es una guía de estudio: explica lo que se estudia en cada clase, cómo se conectan y qué se espera que domines. No es una clase terminada ni revisada por una persona ajena al proyecto.
 
 ## Por qué está en ese lugar de la ruta
 
@@ -585,7 +585,7 @@ Puedes dar el bloque por cerrado cuando se cumplan estas condiciones, que convie
 6. Eres capaz de escribir una lista de verificación para una aplicación ficticia: dónde se generan las claves, quién las guarda, cada cuánto se rotan, cómo se recuperan y cómo se cambiaría de algoritmo.
 7. Sabes decir cuándo **no** usarías tu propia implementación, y qué buscarías en una biblioteca.
 
-Sobre el estado: este bloque es una guía de estudio con el temario revisado. Las veintisiete clases son fichas por desarrollar, y solo B01-C01, C03, C05, C07 y C09 están desarrolladas en todo el programa. El bloque no se declara completo mientras no pase una revisión humana independiente.
+Sobre el estado: este bloque es una guía de estudio con el temario revisado. El estado de cada clase figura en la tabla de clases de la guía del bloque y el de todo el programa en el [estado del programa](../../docs/status.md); ninguna se considera completa sin revisión humana independiente. El bloque no se declara completo mientras no pase una revisión humana independiente.
 
 ## Referencias
 

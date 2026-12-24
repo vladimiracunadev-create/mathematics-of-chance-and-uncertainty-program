@@ -3,9 +3,9 @@
 
 # 📘 Bloque 77 — Evaluación predictiva
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 20 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 41 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-20-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-41-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -41,7 +41,7 @@ Hay un hilo común. Toda métrica es un resumen, y todo resumen esconde algo. To
 
 Una advertencia que atraviesa el bloque entero. Evaluar bien un modelo no lo convierte en un adivino. Si el fenómeno es genuinamente aleatorio, como el sorteo de una lotería justa, ningún modelo de aprendizaje automático, ninguna red neuronal y ningún ordenador cuántico puede predecirlo mejor que el azar. Aquí lo veremos desde el lado de la evaluación: una buena prueba negativa es precisamente la que muestra que un modelo no gana a una moneda donde no hay nada que aprender. Conviene separar siempre cuatro cosas: lo que dice la teoría, lo que muestra una simulación, lo que se midió en un experimento y lo que afirma un folleto comercial. Son cuatro niveles de evidencia muy distintos.
 
-Sobre el estado del trabajo, con total honestidad. El temario de las veintinueve clases está revisado, pero las clases de este bloque son fichas por desarrollar. En todo el programa solo cinco clases están desarrolladas, y son las de B01: Enteros, Fracciones, Decimales, Razones y Proporciones. Esta guía describe lo que se estudia en cada clase de B77; no es la clase misma, y ninguna clase se declara completa sin una revisión humana independiente.
+Sobre el estado del trabajo, con total honestidad. El temario de las veintinueve clases está revisado, pero las clases de este bloque son fichas por desarrollar. El estado de cada clase figura en la tabla de clases de la guía del bloque y el de todo el programa en el [estado del programa](../../docs/status.md); ninguna se considera completa sin revisión humana independiente. Esta guía describe lo que se estudia en cada clase de B77; no es la clase misma, y ninguna clase se declara completa sin una revisión humana independiente.
 
 ## Por qué está en ese lugar de la ruta
 
@@ -471,7 +471,7 @@ Puedes dar el bloque por cerrado cuando se cumplan estas condiciones a la vez. H
 
 Como prueba final, intenta lo siguiente sin mirar. Calcula Brier y pérdida logarítmica sobre una lista corta y compara con una línea base. Explica con un ejemplo por qué la exactitud engaña con una clase rara. Diseña una partición temporal con origen móvil para doce meses. Escribe tres formas de fuga que podrían afectar a un conjunto de datos concreto. Y explica a otra persona por qué un modelo no puede predecir un sorteo de azar genuino, y qué prueba lo mostraría.
 
-Una nota sobre el estado del proyecto. Esta guía cierra el temario del bloque, pero no certifica que las clases estén completas: las clases de B77 son fichas por desarrollar y, en todo el programa, solo cinco clases de B01 están desarrolladas. Ninguna se considera completa sin una revisión humana independiente.
+Una nota sobre el estado del proyecto. El estado de cada clase figura en la tabla de clases de la guía del bloque y el de todo el programa en el [estado del programa](../../docs/status.md); ninguna se considera completa sin revisión humana independiente. Ninguna se considera completa sin una revisión humana independiente.
 
 ## Referencias
 

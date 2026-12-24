@@ -3,9 +3,9 @@
 
 # 📘 Bloque 03 — Funciones y cálculo
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 20 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 41 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-20-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-41-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -41,7 +41,7 @@ El bloque tiene veintiocho clases. Empieza con las funciones en sí: su dominio,
 
 La justificación del bloque en el programa es concreta: el cálculo requiere una cadena de conceptos y una introducción multivariable que será usada en optimización. Dicho sin rodeos, si más adelante quieres entender cómo una máquina «aprende» ajustando números, o cómo se calcula una esperanza como un área, necesitas estas herramientas.
 
-Una advertencia de honestidad sobre el estado del material. El temario de las veintiocho clases está revisado, pero las clases de este bloque son fichas por desarrollar: todavía no están escritas. En todo el programa, solo B01-C01, B01-C03, B01-C05, B01-C07 y B01-C09 están desarrolladas. Esta guía, en cambio, sí está redactada completa: explica el contenido de todo el bloque para que sepas qué vas a estudiar y cómo encaja.
+Una advertencia de honestidad sobre el estado del material. El temario de las veintiocho clases está revisado, pero las clases de este bloque son fichas por desarrollar: todavía no están escritas. El estado de cada clase figura en la tabla de clases de la guía del bloque y el de todo el programa en el [estado del programa](../../docs/status.md); ninguna se considera completa sin revisión humana independiente. Esta guía, en cambio, sí está redactada completa: explica el contenido de todo el bloque para que sepas qué vas a estudiar y cómo encaja.
 
 ## Por qué está en ese lugar de la ruta
 

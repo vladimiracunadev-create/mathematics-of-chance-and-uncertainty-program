@@ -3,9 +3,9 @@
 
 # 📘 Bloque 28 — Caos y dinámica
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 20 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 41 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-20-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-41-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -41,7 +41,7 @@ El bloque recorre ese territorio en dos tramos. El primero trabaja con sistemas 
 
 Esto no es un bloque de matemática pura aislada. Es un bloque sobre una frontera del programa: la que separa lo impredecible por falta de información de lo impredecible por la propia dinámica. Esa distinción importa cuando más adelante se simulen experimentos, se generen números pseudoaleatorios o se juzgue si una serie «parece» aleatoria. Un generador de números que usa una regla caótica es determinista y reproducible, pero no por eso equivale a un dado. Y una serie que parece azarosa puede ser perfectamente ordenada por dentro.
 
-Dos advertencias de honestidad antes de seguir. La primera: nada de lo que se explica aquí permite predecir sorteos genuinamente aleatorios, ni con ideas de caos, ni con inteligencia artificial, ni con computación cuántica. El caos describe sistemas deterministas, y un sorteo bien hecho no lo es. La segunda: el temario de las veinticinco clases está revisado, pero las clases son fichas por desarrollar. De momento solo están desarrolladas B01-C01, B01-C03, B01-C05, B01-C07 y B01-C09, y ninguna de este bloque. Lo que lees es una guía de estudio, no una clase terminada ni revisada por una persona independiente.
+Dos advertencias de honestidad antes de seguir. La primera: nada de lo que se explica aquí permite predecir sorteos genuinamente aleatorios, ni con ideas de caos, ni con inteligencia artificial, ni con computación cuántica. El caos describe sistemas deterministas, y un sorteo bien hecho no lo es. La segunda: el temario de las veinticinco clases está revisado, pero las clases son fichas por desarrollar. El estado de cada clase figura en la tabla de clases de la guía del bloque y el de todo el programa en el [estado del programa](../../docs/status.md); ninguna se considera completa sin revisión humana independiente. Lo que lees es una guía de estudio, no una clase terminada ni revisada por una persona independiente.
 
 Cuando un ejemplo necesite números, estos se han comprobado ejecutando código. Los ejemplos son ejercicios ficticios de modelado, no pronósticos reales de nada.
 

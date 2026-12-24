@@ -3,9 +3,9 @@
 
 # 📘 Bloque 81 — Descubrimiento algorítmico
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 20 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 41 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-20-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-41-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -43,7 +43,7 @@ El tono del bloque es el de un laboratorio honesto. Distinguimos con cuidado cua
 
 También conviene dejar claro lo que este bloque no es. No es un curso de apuestas ni promete predecir sorteos. Un sorteo genuinamente aleatorio no se puede adivinar con ninguna técnica, sea una red neuronal, una búsqueda evolutiva o una máquina cuántica. Lo que sí se puede hacer es descubrir mejores métodos de cálculo, y eso es muy distinto. Tampoco hablamos de computación cuántica como si fuera una herramienta mágica: cuando se menciona, es para recordar que hay que distinguir teoría de experimento y comparar siempre con una línea base clásica.
 
-Este documento es una guía de estudio. Explica con calma qué se aprende en cada clase, cómo se conectan entre sí y cómo saber que lo has entendido. Hay ejemplos con números reales, comprobados ejecutando código. Y hay una advertencia sobre el estado del proyecto: el temario de las veintisiete clases está revisado, pero las clases de este bloque son todavía fichas por desarrollar. De todo el programa, solo cinco clases del bloque B01 (C01, C03, C05, C07 y C09) están desarrolladas, y ninguna se considera completa sin una revisión humana independiente.
+Este documento es una guía de estudio. Explica con calma qué se aprende en cada clase, cómo se conectan entre sí y cómo saber que lo has entendido. Hay ejemplos con números reales, comprobados ejecutando código. Y hay una advertencia sobre el estado del proyecto: el temario de las veintisiete clases está revisado, pero las clases de este bloque son todavía fichas por desarrollar. El estado de cada clase figura en la tabla de clases de la guía del bloque y el de todo el programa en el [estado del programa](../../docs/status.md); ninguna se considera completa sin revisión humana independiente.
 
 ## Por qué está en ese lugar de la ruta
 
@@ -611,7 +611,7 @@ Puedes dar el bloque por cerrado cuando se cumplan todas estas condiciones a la 
 
 Como prueba final, intenta lo siguiente sin mirar. Dibuja el bucle de descubrimiento y señala dónde está cada control externo. Calcula el frente de Pareto de un conjunto de cinco candidatos que inventes. Escribe una propiedad para una función sencilla e imagina un generador que la pondría en aprietos. Explica por qué elegir el mejor de cien variantes equivalentes da una mejora aparente. Y redacta, en cuatro líneas, cómo evaluarías una noticia que dice que una IA descubrió un algoritmo mejor que el clásico. Si lo logras con calma, estás listo para el siguiente bloque.
 
-Una nota sobre el estado del proyecto. Este documento cierra el temario del bloque, pero no certifica que las clases estén completas: las veintisiete son fichas por desarrollar, y solo cinco clases de todo el programa, las de B01 ya mencionadas, están desarrolladas. Ninguna se considera completa sin una revisión humana independiente.
+Una nota sobre el estado del proyecto. El estado de cada clase figura en la tabla de clases de la guía del bloque y el de todo el programa en el [estado del programa](../../docs/status.md); ninguna se considera completa sin revisión humana independiente. Ninguna se considera completa sin una revisión humana independiente.
 
 ## Referencias
 

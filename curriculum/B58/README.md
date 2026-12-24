@@ -3,9 +3,9 @@
 
 # 📘 Bloque 58 — Eventos en vivo
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 20 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 41 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-20-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-41-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -41,7 +41,7 @@ La idea central se puede decir en una frase: **un dato en vivo es una afirmació
 
 El bloque tiene veinticuatro clases. Las diez primeras construyen el vocabulario: flujos, latencia, orden, datos tardíos, estado del partido, ventanas, deriva, observabilidad, integridad y validación sin futuro. Las catorce siguientes profundizan: relojes, marcas de agua, duplicados, correcciones, contratos, simulación, pérdidas, consistencia, lotes frente a flujo, evaluación honesta, alertas y protección de datos.
 
-Una aclaración de honestidad sobre el estado del material. Las clases de este bloque son fichas por desarrollar: el temario está revisado, pero las clases todavía no están escritas. En todo el programa, solo B01-C01, B01-C03, B01-C05, B01-C07 y B01-C09 están desarrolladas. Esta guía sí es un texto completo y autónomo, y por eso explica con detalle lo que cada clase tratará de enseñar.
+Una aclaración de honestidad sobre el estado del material. Las clases de este bloque son fichas por desarrollar: el temario está revisado, pero las clases todavía no están escritas. El estado de cada clase figura en la tabla de clases de la guía del bloque y el de todo el programa en el [estado del programa](../../docs/status.md); ninguna se considera completa sin revisión humana independiente. Esta guía sí es un texto completo y autónomo, y por eso explica con detalle lo que cada clase tratará de enseñar.
 
 ## Por qué está en ese lugar de la ruta
 
@@ -552,7 +552,7 @@ Puedes dar el bloque por cerrado cuando se cumplan estas condiciones a la vez. H
 
 Dado un pequeño registro de eventos con su tiempo de evento y de llegada, cuentas por ventana con cada reloj y explicas la diferencia. Dada una tolerancia, calculas la marca de agua y señalas los eventos tardíos. Con un conjunto de mensajes repetidos, produces un resultado idempotente. Con números de secuencia, localizas los huecos y propones cómo recuperarlos. Con un registro de eventos y de versiones, reconstruyes lo que sabía el sistema en un instante dado y justificas por qué la respuesta honesta difiere de la «limpia». Y ante una afirmación de un proveedor sobre latencia o fiabilidad, enumeras las preguntas que habría que hacer.
 
-Una nota sobre el estado del proyecto. Esta guía cierra el temario del bloque, pero no certifica que las clases estén completas: las clases de B58 son fichas por desarrollar y, en todo el programa, solo cinco clases de B01 están desarrolladas. Ninguna se considera completa sin una revisión humana independiente.
+Una nota sobre el estado del proyecto. El estado de cada clase figura en la tabla de clases de la guía del bloque y el de todo el programa en el [estado del programa](../../docs/status.md); ninguna se considera completa sin revisión humana independiente. Ninguna se considera completa sin una revisión humana independiente.
 
 ## Referencias
 

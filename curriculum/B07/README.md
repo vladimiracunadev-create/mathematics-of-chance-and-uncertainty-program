@@ -3,9 +3,9 @@
 
 # 📘 Bloque 07 — Teoría de números
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 20 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 41 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-20-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-41-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -39,7 +39,7 @@ La segunda mitad del bloque usa esas herramientas para resolver problemas concre
 
 La justificación del bloque, tal como figura en el currículo, es que la teoría de números conecta el razonamiento discreto con la criptografía, aunque no requiere todavía criptografía aplicada. Eso fija el tono. Aquí se estudian las matemáticas que hacen posible la criptografía moderna, pero no se diseña ni se implementa ningún sistema de seguridad. Cuando aparezca una aplicación, se explicará qué supuesto matemático la sostiene y qué no demuestra.
 
-Una advertencia sobre el estado del trabajo. El temario de las veinticuatro clases está revisado, pero las clases del bloque son todavía fichas por desarrollar. Solo están desarrolladas las clases B01-C01, B01-C03, B01-C05, B01-C07 y B01-C09, que pertenecen al bloque de aritmética. Este documento es la guía de estudio del bloque B07: explica con calma lo que se estudiará en cada clase, cómo se conectan entre sí y qué se espera que domines al final. Nada de lo que leerás aquí debe entenderse como una clase terminada ni revisada por una persona ajena al proyecto.
+Una advertencia sobre el estado del trabajo. El temario de las veinticuatro clases está revisado, pero las clases del bloque son todavía fichas por desarrollar. El estado de cada clase figura en la tabla de clases de la guía del bloque y el de todo el programa en el [estado del programa](../../docs/status.md); ninguna se considera completa sin revisión humana independiente. Este documento es la guía de estudio del bloque B07: explica con calma lo que se estudiará en cada clase, cómo se conectan entre sí y qué se espera que domines al final. Nada de lo que leerás aquí debe entenderse como una clase terminada ni revisada por una persona ajena al proyecto.
 
 Los números de los ejemplos se han comprobado ejecutando código. No hay cifras decorativas. Y los datos son siempre ejemplos ficticios o puramente matemáticos: no hay juegos de azar, premios ni dinero en este bloque.
 

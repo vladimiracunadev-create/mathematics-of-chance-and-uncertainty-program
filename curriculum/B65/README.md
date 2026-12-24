@@ -3,9 +3,9 @@
 
 # 📘 Bloque 65 — Empresas y proveedores
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 20 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 41 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-20-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-41-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -39,7 +39,7 @@ Por eso el bloque no es un catálogo de nombres propios. Aparecen nombres, sí, 
 
 El bloque tiene cuatro grandes zonas. La primera presenta los grandes actores de la industria como ejemplos de proveedores y fabricantes. La segunda explica cómo se compra y se contrata en este sector, y qué dependencia crea una decisión de compra. La tercera describe los roles profesionales: quién calcula, quién fija precios, quién controla el riesgo. La cuarta trata de la verificación independiente: laboratorios, acreditaciones, normas, licencias, auditorías y conflictos de interés. Al final, una clase de cierre reúne el método: cómo estudiar modelos propietarios sin especular.
 
-Una advertencia de honestidad. Este programa es de aprendizaje e investigación. No recomienda empresas, no recomienda jugar y no asesora sobre inversiones, contratos o licencias de nadie. Todo caso numérico que aparece usa datos ficticios, inventados para practicar. Y las dieciséis clases del bloque son fichas por desarrollar: solo cinco clases de todo el programa, las cinco primeras de B01, están desarrolladas. Lo que lees aquí es una guía de estudio del temario, no un conjunto de clases terminadas.
+Una advertencia de honestidad. Este programa es de aprendizaje e investigación. No recomienda empresas, no recomienda jugar y no asesora sobre inversiones, contratos o licencias de nadie. Todo caso numérico que aparece usa datos ficticios, inventados para practicar. El estado de cada clase figura en la tabla de clases de la guía del bloque y el de todo el programa en el [estado del programa](../../docs/status.md); ninguna se considera completa sin revisión humana independiente. Lo que lees aquí es una guía de estudio del temario, no un conjunto de clases terminadas.
 
 ## Por qué está en ese lugar de la ruta
 
@@ -474,7 +474,7 @@ Hay también un hilo con otros bloques. De B49 viene la idea de plataforma. De B
 
 **Límites del bloque.** Este bloque no verifica ninguna cifra de ninguna empresa real. No afirma fechas, propietarios, ingresos, certificaciones ni normas vigentes. No explica cómo funcionan los modelos privados de nadie, porque no se pueden conocer desde fuera. No ofrece asesoría jurídica, financiera ni tributaria. No incluye recomendaciones de apuesta ni ayuda para evadir controles. Y todos los casos numéricos usan datos ficticios. Si necesitas un dato concreto de una empresa o norma, acude a la fuente primaria y comprueba su vigencia.
 
-**Estado del trabajo.** El temario de las dieciséis clases está revisado, pero todas son fichas por desarrollar. Solo cinco clases del programa completo, las cinco primeras de B01, figuran como desarrolladas. Esta guía no sustituye una revisión humana independiente.
+**Estado del trabajo.** El temario de las dieciséis clases está revisado, pero todas son fichas por desarrollar. El estado de cada clase figura en la tabla de clases de la guía del bloque y el de todo el programa en el [estado del programa](../../docs/status.md); ninguna se considera completa sin revisión humana independiente. Esta guía no sustituye una revisión humana independiente.
 
 ## Cómo estudiar el bloque
 

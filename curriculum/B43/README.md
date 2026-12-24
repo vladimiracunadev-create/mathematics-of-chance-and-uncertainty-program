@@ -3,9 +3,9 @@
 
 # 📘 Bloque 43 — Loterías de América
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 20 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 41 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-20-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-41-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -41,7 +41,7 @@ Los datos concretos cambian. Un precio, un porcentaje de premios, un plazo para 
 
 La segunda gran idea es el contraste. Cuando comparas dos sistemas, lo interesante no es quién «gana», sino qué decisión de diseño explica la diferencia. Un juego con muchas bolas tiene probabilidades más pequeñas que uno con pocas. Un juego que se vende en varios territorios acumula premios mayores que uno local. Un país donde hay un operador único se parece poco a uno donde conviven operadores de cada provincia. Este bloque te da el vocabulario para decir esas cosas con precisión.
 
-Una advertencia sobre el estado del trabajo. El bloque tiene diecisiete clases y todas son fichas por desarrollar: su temario está revisado, pero ninguna está escrita todavía como clase completa. Solo las clases B01-C01, B01-C03, B01-C05, B01-C07 y B01-C09 del programa están desarrolladas. Todo lo que lees aquí es una guía de estudio del bloque, no una clase terminada ni una revisión humana independiente.
+Una advertencia sobre el estado del trabajo. El bloque tiene diecisiete clases y todas son fichas por desarrollar: su temario está revisado, pero ninguna está escrita todavía como clase completa. El estado de cada clase figura en la tabla de clases de la guía del bloque y el de todo el programa en el [estado del programa](../../docs/status.md); ninguna se considera completa sin revisión humana independiente. Todo lo que lees aquí es una guía de estudio del bloque, no una clase terminada ni una revisión humana independiente.
 
 ## Por qué está en ese lugar de la ruta
 

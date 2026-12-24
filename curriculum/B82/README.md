@@ -3,9 +3,9 @@
 
 # 📘 Bloque 82 — Razonamiento matemático
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 20 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 41 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-20-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-41-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -39,7 +39,7 @@ El bloque recorre cinco territorios. El primero es el lenguaje: qué es una sint
 
 No hace falta venir de la lógica pura. Se parte de ideas que probablemente ya conoces, como las tablas de verdad, el método de inducción o la noción de algoritmo, y se las endurece poco a poco. Nada de lo que se explica aquí exige instalar programas para entenderlo. Cuando un ejemplo necesite números, los verás comprobados con código corto en Python, que sirve como cuaderno de comprobación y no como obstáculo.
 
-Un aviso sobre el estado de este material. El temario de las veintisiete clases está revisado, pero ninguna está desarrollada todavía: solo cinco clases de todo el programa, las de la primera aritmética, lo están. Lo que lees es una guía de estudio que explica qué se aprenderá en cada clase y cómo encaja con las demás. Las clases de este bloque son fichas por desarrollar, y ninguna debe leerse como un contenido terminado ni revisado por una persona ajena al proyecto.
+Un aviso sobre el estado de este material. El estado de cada clase figura en la tabla de clases de la guía del bloque y el de todo el programa en el [estado del programa](../../docs/status.md); ninguna se considera completa sin revisión humana independiente. Lo que lees es una guía de estudio que explica qué se aprenderá en cada clase y cómo encaja con las demás. Las clases de este bloque son fichas por desarrollar, y ninguna debe leerse como un contenido terminado ni revisado por una persona ajena al proyecto.
 
 Un segundo aviso, esta vez sobre el tono. Este es un programa de aprendizaje e investigación, no una plataforma de apuestas ni un servicio de predicción. Aquí la inteligencia artificial aparece como una herramienta para razonar y comprobar matemáticas, y se distinguen con cuidado cuatro cosas que suelen mezclarse: una teoría, una simulación, un resultado experimental y una afirmación comercial. Ninguna de ellas predice sorteos genuinamente aleatorios, y el bloque lo repite cada vez que el tema lo roza.
 

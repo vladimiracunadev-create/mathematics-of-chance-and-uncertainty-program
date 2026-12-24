@@ -3,9 +3,9 @@
 
 # 📘 Bloque 99 — Observatorio científico
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 20 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 41 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-20-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-41-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -41,7 +41,7 @@ La segunda mitad se ocupa de ordenar y de comunicar. Allí aparecen la matriz qu
 
 La justificación del bloque dice algo muy claro: el observatorio necesita vigilancia científica trazable y revisiones de vigencia, no actualización automática sin pruebas. Esa frase es el hilo de todo lo que sigue. Se puede automatizar la búsqueda y el aviso. No se puede automatizar el juicio de si una afirmación sigue siendo cierta hoy.
 
-Este documento es una guía de estudio. Explica con calma lo que se trabaja en las veinticuatro clases, cómo se conectan y qué se espera al final. Una advertencia sobre el estado del trabajo: el temario está revisado, pero las clases de este bloque son fichas por desarrollar. Hoy solo están desarrolladas cinco clases de todo el programa, y todas pertenecen al bloque B01 (C01, C03, C05, C07 y C09). Nada de lo que lees aquí debe tomarse como una clase terminada ni como una revisión humana independiente.
+Este documento es una guía de estudio. Explica con calma lo que se trabaja en las veinticuatro clases, cómo se conectan y qué se espera al final. Una advertencia sobre el estado del trabajo: el temario está revisado, pero las clases de este bloque son fichas por desarrollar. El estado de cada clase figura en la tabla de clases de la guía del bloque y el de todo el programa en el [estado del programa](../../docs/status.md); ninguna se considera completa sin revisión humana independiente. Nada de lo que lees aquí debe tomarse como una clase terminada ni como una revisión humana independiente.
 
 Una segunda advertencia, de contenido. Este bloque habla de normas, de operadores y de tecnología, pero no es un curso de derecho ni una guía de apuestas, ni da asesoría jurídica o financiera. Enseña un método para buscar, registrar y contrastar. Los datos concretos, como fechas de leyes o nombres de operadores, deben verificarse siempre en la fuente primaria y en la fecha de consulta. Los ejemplos de este documento son ficticios y están rotulados como tales.
 
@@ -138,7 +138,7 @@ En esa figura, el paso cinco tiene un color distinto a propósito. Es el único 
 
 ## Clase por clase
 
-Aquí se describe qué se estudia en cada clase. Cada descripción sigue el mismo guion: la pregunta que responde la clase, su idea central, un ejemplo breve, lo que suele costar y con qué otras clases se conecta. Todas las clases de este bloque son fichas por desarrollar. Solo B01-C01, B01-C03, B01-C05, B01-C07 y B01-C09 están desarrolladas en el programa, así que lo que sigue describe temario revisado, no clases terminadas.
+Aquí se describe qué se estudia en cada clase. Cada descripción sigue el mismo guion: la pregunta que responde la clase, su idea central, un ejemplo breve, lo que suele costar y con qué otras clases se conecta. Todas las clases de este bloque son fichas por desarrollar. El estado de cada clase figura en la tabla de clases de la guía del bloque y el de todo el programa en el [estado del programa](../../docs/status.md); ninguna se considera completa sin revisión humana independiente.
 
 ### B99-C01 — Búsqueda bibliográfica
 

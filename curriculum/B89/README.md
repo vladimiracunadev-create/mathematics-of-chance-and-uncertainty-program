@@ -3,9 +3,9 @@
 
 # 📘 Bloque 89 — IA cuántica
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 20 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 41 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-20-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-41-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -41,7 +41,7 @@ Lo que sí es: un entrenamiento de pensamiento crítico aplicado a un campo con 
 
 El recorrido tiene una lógica natural. Primero se ve cómo entra un dato clásico en un circuito, lo que se llama codificación o *feature map*. Luego se ve cómo se construye un modelo con parámetros ajustables, el circuito variacional, y cómo se entrena en bucle con un ordenador clásico. Después aparecen los problemas: gradientes que se apagan, ruido que borra la señal, datos escasos. Por último llega lo más importante, que es el método: comparar con líneas base clásicas, plantear hipótesis falsables y aceptar un resultado nulo sin dramatismo.
 
-Este documento es una guía de estudio. Explica con calma lo que se estudia en las clases y cómo se conectan entre sí. Una advertencia sobre el estado real del trabajo: el temario de las veintiuna clases está revisado, pero las clases de este bloque son fichas por desarrollar. De todo el programa, solo B01-C01, B01-C03, B01-C05, B01-C07 y B01-C09 están desarrolladas. Lo que leas aquí es una guía, no una clase terminada ni revisada por alguien ajeno al proyecto.
+Este documento es una guía de estudio. Explica con calma lo que se estudia en las clases y cómo se conectan entre sí. Una advertencia sobre el estado real del trabajo: el temario de las veintiuna clases está revisado, pero las clases de este bloque son fichas por desarrollar. El estado de cada clase figura en la tabla de clases de la guía del bloque y el de todo el programa en el [estado del programa](../../docs/status.md); ninguna se considera completa sin revisión humana independiente. Lo que leas aquí es una guía, no una clase terminada ni revisada por alguien ajeno al proyecto.
 
 Los números de los ejemplos se calcularon con código antes de escribirse. Los ejemplos son pedagógicos y usan datos sintéticos, sin conexión a ningún proveedor de hardware cuántico y sin ningún dato personal.
 

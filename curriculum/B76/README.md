@@ -3,9 +3,9 @@
 
 # 📘 Bloque 76 — Aprendizaje automático
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 20 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 41 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-20-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-41-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -41,7 +41,7 @@ Hay una segunda mitad del bloque, tan importante como la primera. Es la que ense
 
 Una advertencia que conviene hacer desde ya, porque este es un programa de estudio sobre azar e incertidumbre. El aprendizaje automático no puede predecir un sorteo genuinamente aleatorio. Si los resultados de un sorteo no dependen de nada que podamos observar, ningún modelo, por sofisticado que sea, encontrará una regla útil. Lo máximo que logrará es ajustarse al ruido de los sorteos pasados y fallar con los siguientes. La computación cuántica no cambia esto. Y cuando alguien presente una cifra espectacular, hay que preguntar si es teoría, simulación, resultado experimental o afirmación comercial, y con qué línea base clásica se comparó.
 
-Este documento es una guía de estudio. No sustituye a las clases, pero explica con calma qué se estudia en cada una, cómo se enlazan y qué se espera que domines al final. Los números de los ejemplos se calcularon con código en Python y puedes repetirlos. El bloque tiene veintinueve clases, y todas ellas son fichas de temario revisado que están por desarrollar. En todo el programa solo están desarrolladas B01-C01, C03, C05, C07 y C09, así que nada de lo que lees aquí debe tomarse como una clase terminada y revisada por una persona independiente.
+Este documento es una guía de estudio. No sustituye a las clases, pero explica con calma qué se estudia en cada una, cómo se enlazan y qué se espera que domines al final. Los números de los ejemplos se calcularon con código en Python y puedes repetirlos. El bloque tiene veintinueve clases, y todas ellas son fichas de temario revisado que están por desarrollar. El estado de cada clase figura en la tabla de clases de la guía del bloque y el de todo el programa en el [estado del programa](../../docs/status.md); ninguna se considera completa sin revisión humana independiente.
 
 ## Por qué está en ese lugar de la ruta
 

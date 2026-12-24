@@ -3,9 +3,9 @@
 
 # 📘 Bloque 78 — IA avanzada
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 20 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 41 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-20-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-41-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -41,7 +41,7 @@ Una advertencia de honestidad que se repite a lo largo del programa. Ninguna té
 
 Las técnicas se presentan como herramientas de aprendizaje e investigación. No se ofrece ningún consejo de inversión, de apuestas ni de decisiones personales, y los ejemplos usan datos inventados o simulados. Conviene separar siempre cuatro niveles de afirmación: lo que dice la teoría, lo que muestra una simulación, lo que reporta un experimento medido y lo que promete un folleto comercial. Cada nivel tiene un peso distinto como evidencia, y mezclarlos es una fuente clásica de confusión.
 
-El bloque tiene veintiocho clases. Las diez primeras forman el núcleo conceptual: dan una visión de conjunto de redes, Transformers, embeddings, series temporales, AutoML, ensembles, transferencia, deriva, explicabilidad y costo computacional. Las dieciocho siguientes son la profundización: bajan al detalle de cada pieza, desde el perceptrón hasta la reproducibilidad. Importa decir con claridad el estado del proyecto. Las clases de este bloque son fichas de temario por desarrollar. De todo el programa, solo cinco clases del bloque B01 están desarrolladas. Esta guía te cuenta qué vas a estudiar, pero no sustituye a las clases futuras.
+El bloque tiene veintiocho clases. Las diez primeras forman el núcleo conceptual: dan una visión de conjunto de redes, Transformers, embeddings, series temporales, AutoML, ensembles, transferencia, deriva, explicabilidad y costo computacional. Las dieciocho siguientes son la profundización: bajan al detalle de cada pieza, desde el perceptrón hasta la reproducibilidad. Importa decir con claridad el estado del proyecto. Las clases de este bloque son fichas de temario por desarrollar. El estado de cada clase figura en la tabla de clases de la guía del bloque y el de todo el programa en el [estado del programa](../../docs/status.md); ninguna se considera completa sin revisión humana independiente. Esta guía te cuenta qué vas a estudiar, pero no sustituye a las clases futuras.
 
 ## Por qué está en ese lugar de la ruta
 
@@ -547,7 +547,7 @@ Puedes dar el bloque por cerrado cuando se cumplan estas condiciones, todas a la
 
 Como prueba final, intenta lo siguiente sin mirar. Calcula el pase hacia delante de una red de dos capas con tres números. Calcula una atención con tres posiciones. Evalúa tres pronósticos simples sobre una serie con ciclo y compáralos con una referencia escalada. Explica por qué un ensemble de modelos idénticos no ayuda. Describe un caso donde la deriva degradaría un modelo y qué indicador usarías para detectarla. Y redacta, en un párrafo, qué información te daría una explicación local y qué no.
 
-Una nota sobre el estado del proyecto. Este documento cierra el temario del bloque, pero no certifica que las clases estén completas. De todo el programa, solo cinco clases de B01 están desarrolladas en contenido, y ninguna se considera completa sin una revisión humana independiente. Las veintiocho clases de B78 son fichas de temario por desarrollar.
+Una nota sobre el estado del proyecto. Este documento cierra el temario del bloque, pero no certifica que las clases estén completas. El estado de cada clase figura en la tabla de clases de la guía del bloque y el de todo el programa en el [estado del programa](../../docs/status.md); ninguna se considera completa sin revisión humana independiente. Las veintiocho clases de B78 son fichas de temario por desarrollar.
 
 ## Referencias
 

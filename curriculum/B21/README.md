@@ -3,9 +3,9 @@
 
 # 📘 Bloque 21 — Estadística descriptiva
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 20 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 41 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-20-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-41-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -43,7 +43,7 @@ La segunda mitad profundiza. Se aclara qué se puede calcular según la escala e
 
 Todo esto tiene una razón de ser dentro del programa. Más adelante se simularán azares, se compararán modelos con datos y se juzgarán afirmaciones sobre riesgo. En cada una de esas tareas aparecerá una tabla de resultados. Quien no sabe describirla con rigor tiende a quedarse con la primera cifra bonita que encuentra. Aquí se aprende a no hacerlo.
 
-Una advertencia sobre el estado del trabajo. El temario de las veintidós clases está revisado, pero las clases de este bloque son fichas por desarrollar. Solo están desarrolladas B01-C01, B01-C03, B01-C05, B01-C07 y B01-C09, todas del primer bloque. Este documento describe lo que se estudiará y explica los conceptos con calma; no debe leerse como una clase terminada ni revisada por una persona ajena al proyecto. Los datos de todos los ejemplos son ficticios y los cálculos se comprobaron con código.
+Una advertencia sobre el estado del trabajo. El temario de las veintidós clases está revisado, pero las clases de este bloque son fichas por desarrollar. El estado de cada clase figura en la tabla de clases de la guía del bloque y el de todo el programa en el [estado del programa](../../docs/status.md); ninguna se considera completa sin revisión humana independiente. Este documento describe lo que se estudiará y explica los conceptos con calma; no debe leerse como una clase terminada ni revisada por una persona ajena al proyecto. Los datos de todos los ejemplos son ficticios y los cálculos se comprobaron con código.
 
 ## Por qué está en ese lugar de la ruta
 
@@ -141,7 +141,7 @@ Ningún dato cambió entre los dos paneles. Cambió solo el marco, y con él la 
 
 ## Clase por clase
 
-Aquí se describe qué se estudia en cada clase. Cada descripción sigue el mismo guion: la pregunta que responde la clase, su idea central, un ejemplo breve, lo que suele costar y con qué otras clases se conecta. Recuerda que las clases de este bloque son fichas por desarrollar: de todo el programa solo B01-C01, B01-C03, B01-C05, B01-C07 y B01-C09 están desarrolladas. Lo que sigue es el temario revisado, explicado para que sepas qué te espera.
+Aquí se describe qué se estudia en cada clase. Cada descripción sigue el mismo guion: la pregunta que responde la clase, su idea central, un ejemplo breve, lo que suele costar y con qué otras clases se conecta. El estado de cada clase figura en la tabla de clases de la guía del bloque y el de todo el programa en el [estado del programa](../../docs/status.md); ninguna se considera completa sin revisión humana independiente. Lo que sigue es el temario revisado, explicado para que sepas qué te espera.
 
 ### B21-C01 — Media
 

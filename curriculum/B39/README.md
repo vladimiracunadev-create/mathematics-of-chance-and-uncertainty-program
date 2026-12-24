@@ -3,9 +3,9 @@
 
 # 📘 Bloque 39 — Investigadores de deportes e hípica
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 20 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 41 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-20-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-41-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -39,7 +39,7 @@ El bloque no enseña a apostar. Tampoco promete que exista un modelo que gane di
 
 Hay una razón para unir deporte e hípica en un mismo bloque. Ambos son laboratorios naturales. Producen resultados repetidos, con reglas estables y con un registro público de lo ocurrido. Eso permite comprobar una predicción contra la realidad, algo imposible en muchos otros terrenos. Al mismo tiempo, son terrenos con mucho ruido, con mercados que reaccionan a la información y con relatos muy atractivos que no siempre resisten un examen. Esa mezcla los hace ideales para aprender a pensar con cuidado.
 
-Una advertencia sobre el estado del trabajo. Este documento es la guía de estudio del bloque. Describe qué se estudia, cómo se conecta y cómo se aprende. Las veintitrés clases que cita son fichas por desarrollar: solo las clases B01-C01, B01-C03, B01-C05, B01-C07 y B01-C09, del primer bloque del programa, están desarrolladas. Aquí encontrarás explicaciones y ejemplos con cifras comprobadas con código, pero nada de esto equivale a una clase terminada y revisada por una persona ajena al proyecto.
+Una advertencia sobre el estado del trabajo. Este documento es la guía de estudio del bloque. Describe qué se estudia, cómo se conecta y cómo se aprende. El estado de cada clase figura en la tabla de clases de la guía del bloque y el de todo el programa en el [estado del programa](../../docs/status.md); ninguna se considera completa sin revisión humana independiente. Aquí encontrarás explicaciones y ejemplos con cifras comprobadas con código, pero nada de esto equivale a una clase terminada y revisada por una persona ajena al proyecto.
 
 Otra advertencia, que conviene tener presente desde el inicio. Los nombres, fechas, resultados y cifras históricas concretos no se afirman aquí salvo que sean muy conocidos y seguros. Cuando una cifra o un hecho dependa de una fuente, se dice que debe verificarse con la fuente primaria y con su vigencia. Esa honestidad forma parte de la lección: en este terreno circulan muchas cifras repetidas sin comprobar.
 

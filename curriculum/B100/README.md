@@ -3,9 +3,9 @@
 
 # 📘 Bloque 100 — Proyecto integrador
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 20 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 41 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-20-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-41-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -43,7 +43,7 @@ La justificación del bloque en el currículo lo dice con claridad: el proyecto 
 
 Una advertencia de identidad. Este programa es de estudio e investigación. No es una plataforma de apuestas ni de asesoría financiera, y ningún proyecto de este bloque debe predecir sorteos genuinamente aleatorios ni recomendar jugadas. Los datos de los ejemplos son sintéticos o públicos y autorizados. Si tu proyecto toca dinero, regulación o personas, lo tratarás como análisis de conceptos y de métodos, no como consejo.
 
-Una aclaración sobre el estado del material. Este documento es la guía de estudio del bloque. Las catorce clases que describe son fichas con su temario revisado y su desarrollo pendiente. Hasta hoy, en todo el programa solo están desarrolladas las clases B01-C01, C03, C05, C07 y C09. Ninguna de las clases de este bloque lo está, y ninguna se considera completa sin una revisión humana independiente.
+Una aclaración sobre el estado del material. Este documento es la guía de estudio del bloque. Las catorce clases que describe son fichas con su temario revisado y su desarrollo pendiente. El estado de cada clase figura en la tabla de clases de la guía del bloque y el de todo el programa en el [estado del programa](../../docs/status.md); ninguna se considera completa sin revisión humana independiente. Ninguna de las clases de este bloque lo está, y ninguna se considera completa sin una revisión humana independiente.
 
 ## Por qué está en ese lugar de la ruta
 
@@ -535,7 +535,7 @@ Como prueba final, intenta lo siguiente sin mirar. Calcula cuántos lanzamientos
 
 Hay además un criterio de entrega. Tu repositorio debe poder ejecutarse por otra persona con un solo comando y producir las mismas tablas. Tu informe debe declarar la hipótesis, el plan, las comparaciones realizadas, la incertidumbre y los límites. Y debe existir al menos una revisión independiente por escrito, con tu respuesta a cada observación.
 
-Una nota sobre el estado del proyecto. Este documento cierra el temario del bloque, pero no certifica que las clases estén completas. Hasta ahora solo B01-C01, C03, C05, C07 y C09 están desarrolladas en todo el programa. Las catorce clases de este bloque son fichas por desarrollar, y ninguna se considera completa sin una revisión humana independiente.
+Una nota sobre el estado del proyecto. Este documento cierra el temario del bloque, pero no certifica que las clases estén completas. El estado de cada clase figura en la tabla de clases de la guía del bloque y el de todo el programa en el [estado del programa](../../docs/status.md); ninguna se considera completa sin revisión humana independiente. Las catorce clases de este bloque son fichas por desarrollar, y ninguna se considera completa sin una revisión humana independiente.
 
 ## Referencias
 

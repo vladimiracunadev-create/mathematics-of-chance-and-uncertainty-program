@@ -3,9 +3,9 @@
 
 # 📘 Bloque 52 — Datos hípicos
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 20 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 41 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-20-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-41-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -41,7 +41,7 @@ Conviene aclarar de entrada qué no es este bloque. No es una guía para apostar
 
 La justificación del bloque cabe en una frase: la calidad y la temporalidad del dato hípico son condiciones de cualquier estudio. «Calidad» quiere decir que el dato es completo, coherente y trazable. «Temporalidad» quiere decir que sabemos cuándo existía cada dato, y por tanto qué podía conocerse en cada momento. Las dos ideas sostienen todo lo que sigue.
 
-Esta guía de estudio explica con calma lo que se verá en las clases y cómo se conecta. No sustituye a las clases. Una advertencia sobre el estado del trabajo: el temario de las veinticuatro unidades está revisado, pero todavía son fichas por desarrollar. En todo el programa solo están desarrolladas cinco clases, que son las del bloque B01 (C01, C03, C05, C07 y C09). Ninguna de las clases de B52 está terminada, y nada de lo que lees aquí debe tomarse como una clase ya revisada por una persona independiente.
+Esta guía de estudio explica con calma lo que se verá en las clases y cómo se conecta. No sustituye a las clases. Una advertencia sobre el estado del trabajo: el temario de las veinticuatro unidades está revisado, pero todavía son fichas por desarrollar. El estado de cada clase figura en la tabla de clases de la guía del bloque y el de todo el programa en el [estado del programa](../../docs/status.md); ninguna se considera completa sin revisión humana independiente. Ninguna de las clases de B52 está terminada, y nada de lo que lees aquí debe tomarse como una clase ya revisada por una persona independiente.
 
 ## Por qué está en ese lugar de la ruta
 
@@ -146,7 +146,7 @@ Fíjate también en un detalle de numeración. Las clases de la primera fase ava
 
 ## Clase por clase
 
-Aquí se describe qué se estudia en cada clase. Cada descripción sigue el mismo guion: la pregunta que responde la clase, su idea central, un ejemplo breve, lo que suele costar y con qué otras clases se conecta. Todas estas clases son fichas por desarrollar: el temario está revisado, pero su redacción completa está pendiente. En todo el programa solo están desarrolladas B01-C01, C03, C05, C07 y C09, y ninguna de ellas pertenece a este bloque.
+Aquí se describe qué se estudia en cada clase. Cada descripción sigue el mismo guion: la pregunta que responde la clase, su idea central, un ejemplo breve, lo que suele costar y con qué otras clases se conecta. Todas estas clases son fichas por desarrollar: el temario está revisado, pero su redacción completa está pendiente. El estado de cada clase figura en la tabla de clases de la guía del bloque y el de todo el programa en el [estado del programa](../../docs/status.md); ninguna se considera completa sin revisión humana independiente.
 
 ### B52-C01 — Identificadores
 
@@ -629,7 +629,7 @@ Puedes dar el bloque por cerrado cuando se cumplan estas condiciones, todas a la
 
 Como prueba final, intenta lo siguiente sin mirar. Diseña las tres tablas del modelo relacional y señala sus claves. Normaliza una lista de nombres y explica qué evidencia adicional pedirías antes de fusionar dos. Convierte un tiempo escrito en minutos y segundos a segundos y calcula una velocidad media. Construye una variable con las tres carreras anteriores y demuestra, con fechas, que no hay fuga. Muestra con un ejemplo cómo una ausencia no aleatoria sesga una media. Y escribe cuatro reglas de un contrato de datos con sus umbrales.
 
-Una nota sobre el estado del proyecto. Este documento cierra el temario del bloque, pero no certifica que las clases estén completas. Las veinticuatro clases de B52 son fichas por desarrollar, y en todo el programa solo B01-C01, C03, C05, C07 y C09 están desarrolladas. Ninguna se considera completa sin una revisión humana independiente.
+Una nota sobre el estado del proyecto. Este documento cierra el temario del bloque, pero no certifica que las clases estén completas. El estado de cada clase figura en la tabla de clases de la guía del bloque y el de todo el programa en el [estado del programa](../../docs/status.md); ninguna se considera completa sin revisión humana independiente. Ninguna se considera completa sin una revisión humana independiente.
 
 ## Referencias
 

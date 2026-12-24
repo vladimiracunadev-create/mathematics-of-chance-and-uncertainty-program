@@ -3,9 +3,9 @@
 
 # 📘 Bloque 46 — Casinos y ruleta
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 20 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 41 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-20-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-41-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -41,7 +41,7 @@ El bloque se organiza en tres movimientos. En el primero conocemos las dos rueda
 
 Hay una idea que atraviesa todo: que algo sea **calculable** no significa que sea **recomendable**. Con las mismas cuentas con que un matemático descubre que una apuesta pierde, en promedio, una fracción fija de lo apostado, una persona puede entender por qué jugar tiene un costo esperado. Ese resultado no es una invitación ni una prohibición. Es información, y la información se usa para decidir con claridad, o para decidir no jugar.
 
-Una advertencia de honestidad sobre el estado del trabajo. El temario de las veintitrés clases de este bloque está revisado, pero todas ellas son todavía fichas por desarrollar. Solo cinco clases de todo el programa están desarrolladas por completo, y son las de aritmética de B01: Enteros, Fracciones, Decimales, Razones y Proporciones. Lo que lees aquí es una guía de estudio que explica el contenido y su lógica, no una clase terminada ni revisada por una persona independiente.
+Una advertencia de honestidad sobre el estado del trabajo. El temario de las veintitrés clases de este bloque está revisado, pero todas ellas son todavía fichas por desarrollar. El estado de cada clase figura en la tabla de clases de la guía del bloque y el de todo el programa en el [estado del programa](../../docs/status.md); ninguna se considera completa sin revisión humana independiente. Lo que lees aquí es una guía de estudio que explica el contenido y su lógica, no una clase terminada ni revisada por una persona independiente.
 
 Una segunda advertencia, esta vez sobre datos concretos. En este bloque aparecen cifras que salen de un modelo ideal, como una probabilidad de uno entre treinta y siete. Esas cifras se pueden comprobar con código y con papel. En cambio, no encontrarás aquí fechas de origen, nombres de casinos ni listas de leyes. Cuando una afirmación depende de una fuente histórica o de una norma vigente, el texto lo dice y te invita a verificarla con la fuente primaria, porque la vigencia y la jurisdicción cambian.
 

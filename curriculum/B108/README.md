@@ -3,9 +3,9 @@
 
 # 📘 Bloque 108 — Cálculo científico y reproducibilidad numérica
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 20 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 41 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-20-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-41-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -41,7 +41,7 @@ Las dos mitades hablan de confianza. En la primera, confianza en la cifra: ¿cu�
 
 Este bloque importa especialmente en un programa sobre azar e incertidumbre. Las simulaciones de Monte Carlo suman millones de términos. Los modelos probabilísticos multiplican cientos de probabilidades diminutas. Los algoritmos de aprendizaje automático y los simuladores cuánticos viven de álgebra lineal con decimales finitos. Si el cálculo numérico es frágil, todo lo que se apoya en él lo es. La justificación del bloque lo dice sin rodeos: faltaba cálculo científico reproducible, porque las simulaciones, la IA y la cuántica dependen de precisión numérica y experimentación.
 
-Una advertencia de honestidad sobre el estado del trabajo. El temario de las 22 clases está revisado, pero **ninguna de ellas está desarrollada todavía**. Las clases del bloque son fichas por desarrollar; solo B01-C01, C03, C05, C07 y C09 están desarrolladas en todo el programa, y pertenecen al bloque de aritmética. Lo que lees aquí es una guía de estudio: explica qué se estudia, por qué y cómo se conecta, pero no sustituye a las clases ni ha pasado una revisión humana independiente. Los números de los ejemplos se calcularon ejecutando código, y aun así conviene que los repitas tú.
+Una advertencia de honestidad sobre el estado del trabajo. El temario de las 22 clases está revisado, pero **ninguna de ellas está desarrollada todavía**. El estado de cada clase figura en la tabla de clases de la guía del bloque y el de todo el programa en el [estado del programa](../../docs/status.md); ninguna se considera completa sin revisión humana independiente. Lo que lees aquí es una guía de estudio: explica qué se estudia, por qué y cómo se conecta, pero no sustituye a las clases ni ha pasado una revisión humana independiente. Los números de los ejemplos se calcularon ejecutando código, y aun así conviene que los repitas tú.
 
 Una última precisión. Nada de lo que se cuenta aquí es asesoría de inversión, de apuestas ni de cualquier otra decisión personal. Es técnica de cálculo aplicada a datos ficticios o sintéticos, y las cifras reales de cualquier dominio deben verificarse con fuente primaria.
 

@@ -3,9 +3,9 @@
 
 # 📘 Bloque 16 — Probabilidad clásica
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 20 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 41 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-20-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-41-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -43,7 +43,7 @@ Hay un hilo que recorre todo el bloque y conviene decirlo desde ahora. La probab
 
 Este programa es de estudio e investigación. No es un servicio de apuestas ni ofrece predicción de sorteos. Los casos que verás son dados, monedas, urnas, naipes y fábricas ficticias, elegidos porque son fáciles de describir con exactitud.
 
-Una advertencia sobre el estado del trabajo. El temario de las veintiocho clases está revisado, pero las clases individuales de este bloque son todavía fichas por desarrollar. Hasta ahora solo cinco clases de todo el programa están desarrolladas, y todas pertenecen al bloque B01 (las clases C01, C03, C05, C07 y C09). Este documento explica qué se estudia en cada clase de B16, pero no equivale a una clase terminada ni revisada por una persona ajena al proyecto.
+Una advertencia sobre el estado del trabajo. El temario de las veintiocho clases está revisado, pero las clases individuales de este bloque son todavía fichas por desarrollar. El estado de cada clase figura en la tabla de clases de la guía del bloque y el de todo el programa en el [estado del programa](../../docs/status.md); ninguna se considera completa sin revisión humana independiente. Este documento explica qué se estudia en cada clase de B16, pero no equivale a una clase terminada ni revisada por una persona ajena al proyecto.
 
 ## Por qué está en ese lugar de la ruta
 

@@ -3,9 +3,9 @@
 
 # 📘 Bloque 56 — Deportes: datos
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 20 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 41 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-20-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-41-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -43,7 +43,7 @@ El bloque encaja en el programa porque casi cualquier asunto de azar e incertidu
 
 Esta guía es un texto de estudio. Explica con calma lo que se estudia en cada clase, cómo se conectan las ideas y qué se espera que domines al final. Los ejemplos numéricos son ficticios o artificiales, y sus cuentas se comprobaron con código antes de escribirse. Cuando mencionemos una regla concreta de un deporte, nos limitaremos a lo que es ampliamente conocido; los reglamentos cambian, y el detalle vigente debe consultarse siempre en la fuente oficial de la competición.
 
-Una advertencia sobre el estado del trabajo. El temario de las diecinueve clases está revisado, pero todavía son fichas por desarrollar. En todo el programa solo están desarrolladas B01-C01, B01-C03, B01-C05, B01-C07 y B01-C09. Nada de lo que verás aquí debe leerse como una clase terminada, ni como un contenido que haya pasado una revisión humana independiente.
+Una advertencia sobre el estado del trabajo. El temario de las diecinueve clases está revisado, pero todavía son fichas por desarrollar. El estado de cada clase figura en la tabla de clases de la guía del bloque y el de todo el programa en el [estado del programa](../../docs/status.md); ninguna se considera completa sin revisión humana independiente. Nada de lo que verás aquí debe leerse como una clase terminada, ni como un contenido que haya pasado una revisión humana independiente.
 
 ## Por qué está en ese lugar de la ruta
 

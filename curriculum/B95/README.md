@@ -3,9 +3,9 @@
 
 # 📘 Bloque 95 — Certificación y estándares
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 20 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 41 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-20-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-41-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -43,7 +43,7 @@ La justificación del bloque en el currículo lo resume así: certificar no es d
 
 Una advertencia sobre el enfoque. Este es un bloque defensivo y educativo. Se estudia cómo se evalúa y se audita un sistema propio o autorizado. No se explican maneras de saltarse controles, de engañar a un laboratorio ni de adivinar resultados de generadores de azar ajenos. Tampoco es un manual jurídico: lo que una jurisdicción exige hoy debe leerse en el texto vigente de su regulador, no aquí.
 
-Una advertencia sobre el estado del trabajo. El temario de las veinticinco clases está revisado, pero las clases individuales de este bloque son fichas por desarrollar. Solo cinco clases de todo el programa están desarrolladas, y todas pertenecen al bloque B01: C01, C03, C05, C07 y C09. Lo que lees aquí es una guía para orientarte, no una clase terminada ni revisada por una persona ajena al proyecto.
+Una advertencia sobre el estado del trabajo. El temario de las veinticinco clases está revisado, pero las clases individuales de este bloque son fichas por desarrollar. El estado de cada clase figura en la tabla de clases de la guía del bloque y el de todo el programa en el [estado del programa](../../docs/status.md); ninguna se considera completa sin revisión humana independiente. Lo que lees aquí es una guía para orientarte, no una clase terminada ni revisada por una persona ajena al proyecto.
 
 ## Por qué está en ese lugar de la ruta
 
@@ -142,7 +142,7 @@ Puedes usar la segunda figura como brújula. Cada vez que estudies una clase, pr
 
 ## Clase por clase
 
-Aquí se describe qué se estudia en cada clase. Cada descripción sigue el mismo guion: la pregunta que responde, la idea central, un ejemplo breve, lo que suele costar y con qué otras clases se conecta. Ninguna de estas veinticinco clases está desarrollada todavía: son fichas de un temario revisado. Los datos concretos de cada documento de referencia (números de apartado, plazos, umbrales) no se dan aquí y deben leerse en la edición vigente del texto original.
+Aquí se describe qué se estudia en cada clase. Cada descripción sigue el mismo guion: la pregunta que responde, la idea central, un ejemplo breve, lo que suele costar y con qué otras clases se conecta. El estado de cada clase figura en la tabla de clases de la guía del bloque y el de todo el programa en el [estado del programa](../../docs/status.md); ninguna se considera completa sin revisión humana independiente. Los datos concretos de cada documento de referencia (números de apartado, plazos, umbrales) no se dan aquí y deben leerse en la edición vigente del texto original.
 
 ### B95-C01 — UK RTS
 

@@ -3,9 +3,9 @@
 
 # 📘 Bloque 68 — Psicometría
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 20 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 41 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-20-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-41-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -39,7 +39,7 @@ El hilo conductor es una frase sencilla: un puntaje no es el rasgo, es una huell
 
 El bloque recorre dos grandes territorios. El primero, el núcleo conceptual, presenta las ideas de fondo: constructos, validez, fiabilidad, escalas, sesgos de respuesta, medición a lo largo del tiempo, equidad, privacidad, consentimiento y los límites de lo que un test puede decir. El segundo, de profundización, entra en las herramientas formales: la teoría clásica de los tests, el error estándar de medición, la consistencia interna, el análisis factorial, la teoría de respuesta al ítem, la invarianza y el funcionamiento diferencial de los ítems, además de la interpretación de normas, los instrumentos con licencia y la evaluación de cambios.
 
-Una advertencia de honestidad sobre el estado del trabajo. El temario de las veintisiete clases está revisado, pero las clases individuales son todavía fichas por desarrollar: ninguna de ellas está escrita en forma completa. Solo cinco clases de todo el programa, las de B01 numeradas C01, C03, C05, C07 y C09, están desarrolladas. Esta guía explica con calma qué se estudiará, no afirma que las clases existan.
+Una advertencia de honestidad sobre el estado del trabajo. El temario de las veintisiete clases está revisado, pero las clases individuales son todavía fichas por desarrollar: ninguna de ellas está escrita en forma completa. El estado de cada clase figura en la tabla de clases de la guía del bloque y el de todo el programa en el [estado del programa](../../docs/status.md); ninguna se considera completa sin revisión humana independiente. Esta guía explica con calma qué se estudiará, no afirma que las clases existan.
 
 Otra advertencia, esta vez de contenido. Aquí se describe lo que la evidencia respalda y se dice con claridad dónde no llega. No se citan estudios concretos ni cifras de investigaciones, porque no se han consultado fuentes primarias para este texto. Los números que aparecen son de ejemplos ficticios, calculados con código, y sirven para entender un método, no para afirmar cómo es la población real. Tampoco hay aquí técnicas para influir en la conducta de nadie ni para perfilar personas. El enfoque es el contrario: enseñar a medir con cuidado, a comunicar la incertidumbre y a negarse a usar un test para lo que no sirve.
 

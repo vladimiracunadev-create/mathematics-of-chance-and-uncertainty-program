@@ -3,9 +3,9 @@
 
 # 📘 Bloque 37 — Matemáticos de loterías
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 20 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 41 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-20-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-41-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -43,7 +43,7 @@ La justificación del bloque lo resume bien: estudiar cada caso separando premio
 
 Una advertencia de honestidad sobre este documento. Los nombres, fechas, cifras de premios y detalles jurídicos de los casos reales no se afirman aquí con precisión, porque no se han consultado fuentes primarias en esta redacción. Donde hace falta un dato, verás la fórmula «debe verificarse con fuente primaria y vigencia». Los números que sí aparecen en los ejemplos pertenecen a loterías ficticias que se inventan para practicar, y se han comprobado con código.
 
-Una segunda advertencia, sobre el estado del trabajo. El temario de las veintiséis clases está revisado, pero las clases son fichas por desarrollar. Solo cinco clases de todo el programa están desarrolladas, y pertenecen al bloque B01 (C01, C03, C05, C07 y C09). Nada de lo que describe esta guía debe leerse como una clase terminada ni revisada por una persona independiente.
+Una segunda advertencia, sobre el estado del trabajo. El temario de las veintiséis clases está revisado, pero las clases son fichas por desarrollar. El estado de cada clase figura en la tabla de clases de la guía del bloque y el de todo el programa en el [estado del programa](../../docs/status.md); ninguna se considera completa sin revisión humana independiente. Nada de lo que describe esta guía debe leerse como una clase terminada ni revisada por una persona independiente.
 
 Este programa es de estudio e investigación. No es un servicio de apuestas, ni de asesoría financiera, tributaria o jurídica. Si alguna vez una norma, un impuesto o un premio concreto te importa de verdad, consulta el texto vigente de tu jurisdicción y a un profesional cualificado.
 
@@ -638,7 +638,7 @@ Puedes dar el bloque por cerrado cuando se cumplan estas condiciones, todas a la
 
 Como prueba final, intenta lo siguiente sin mirar. Calcula cuántos boletos distintos tiene una lotería de seis números entre cuarenta y la probabilidad de acertar tres. Calcula el valor esperado de un boleto con una tabla de premios inventada. Rehace la cuenta de un titular ficticio separando bruto, neto y beneficio. Explica con un cálculo por qué en un grupo grande aparece casi seguro alguien con varios premios. Ordena cinco fuentes en la escalera de evidencia. Y redacta una fila de la matriz de fuentes con el estado «por verificar» donde corresponda.
 
-Una nota sobre el estado del proyecto. Este documento cierra el temario del bloque, pero no certifica que las clases estén completas: las veintiséis clases de B37 son fichas por desarrollar. Solo B01-C01, C03, C05, C07 y C09 están desarrolladas en todo el programa, y ninguna clase se considera completa sin una revisión humana independiente.
+Una nota sobre el estado del proyecto. Este documento cierra el temario del bloque, pero no certifica que las clases estén completas: las veintiséis clases de B37 son fichas por desarrollar. El estado de cada clase figura en la tabla de clases de la guía del bloque y el de todo el programa en el [estado del programa](../../docs/status.md); ninguna se considera completa sin revisión humana independiente.
 
 ## Referencias
 

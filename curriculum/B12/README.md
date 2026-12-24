@@ -3,9 +3,9 @@
 
 # 📘 Bloque 12 — Conteo avanzado
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 20 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 41 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-20-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-41-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -39,7 +39,7 @@ El bloque se organiza en torno a seis familias de ideas. La primera es excluir y
 
 Al final de la ruta de este bloque sabrás decidir qué herramienta usar ante un problema de conteo. A veces es sumar con signos alternados. A veces es dividir por una simetría. A veces es una recurrencia, y a veces es una fórmula aproximada que basta para saber el orden de magnitud. Elegir bien es la mitad del trabajo.
 
-Una advertencia de honestidad. Este documento es una guía de estudio. El temario de las veinticuatro clases está revisado, pero ninguna de ellas está todavía desarrollada: son fichas por desarrollar. De todo el programa, solo cinco clases del primer bloque (B01-C01, C03, C05, C07 y C09) están desarrolladas. Todo lo que lees aquí describe lo que se estudiará y no sustituye a una clase terminada ni revisada por una persona ajena al proyecto. Los números de los ejemplos sí se han comprobado ejecutando código.
+Una advertencia de honestidad. Este documento es una guía de estudio. El temario de las veinticuatro clases está revisado, pero ninguna de ellas está todavía desarrollada: son fichas por desarrollar. El estado de cada clase figura en la tabla de clases de la guía del bloque y el de todo el programa en el [estado del programa](../../docs/status.md); ninguna se considera completa sin revisión humana independiente. Todo lo que lees aquí describe lo que se estudiará y no sustituye a una clase terminada ni revisada por una persona ajena al proyecto. Los números de los ejemplos sí se han comprobado ejecutando código.
 
 Dos aclaraciones sobre el espíritu del programa. Esto es matemática de conteo, no una guía de apuestas: los juegos de azar aparecen solo como lugar donde la combinatoria nació y como fuente de ejemplos limpios, sin ninguna recomendación de juego. Y los casos son siempre ficticios o abstractos, sin datos personales.
 

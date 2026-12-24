@@ -3,9 +3,9 @@
 
 # 📘 Bloque 61 — Matemática de operadores
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 20 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 41 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-20-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-41-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -41,7 +41,7 @@ Después de esas cinco ideas vienen las que miran el riesgo del operador: el val
 
 El cierre del bloque vuelve a la persona consumidora. Se estudia qué significa que un operador sea transparente con sus probabilidades, cómo se evalúa un escenario de protección y cómo se lee con prudencia la evidencia de un modelo propietario, es decir, un modelo cuya fórmula la empresa no publica. La justificación oficial del bloque lo resume bien: distinguir métricas teóricas de juego, observadas y contables, y mostrar el impacto de las reglas sobre los consumidores.
 
-Una advertencia sobre el estado del trabajo. El temario del bloque tiene veinticinco clases y está revisado, pero ninguna de ellas está desarrollada todavía: solo cinco clases de todo el programa, las del primer bloque, lo están. Lo que aquí lees es una guía que explica qué se estudia en cada clase y cómo se conectan. No es una clase terminada ni ha pasado por revisión humana independiente. Nada de lo que sigue debe leerse como asesoría financiera, jurídica o fiscal, ni como invitación a jugar.
+Una advertencia sobre el estado del trabajo. El estado de cada clase figura en la tabla de clases de la guía del bloque y el de todo el programa en el [estado del programa](../../docs/status.md); ninguna se considera completa sin revisión humana independiente. Lo que aquí lees es una guía que explica qué se estudia en cada clase y cómo se conectan. No es una clase terminada ni ha pasado por revisión humana independiente. Nada de lo que sigue debe leerse como asesoría financiera, jurídica o fiscal, ni como invitación a jugar.
 
 ## Por qué está en ese lugar de la ruta
 

@@ -3,9 +3,9 @@
 
 # 📘 Bloque 97 — Contramedidas y política pública
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 20 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 41 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-20-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-41-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -41,7 +41,7 @@ Hay una advertencia que conviene dejar clara desde el principio. La justificaci�
 
 También conviene decir qué no es este bloque. No es un manual para evitar controles ni una guía para encontrar huecos en una norma. No contiene asesoría jurídica, tributaria ni financiera. No recomienda jugar ni dejar de jugar. Los datos que aparecen son ficticios o ejemplos de análisis, y los casos reales solo se describen como preguntas de método: qué fuente primaria habría que consultar, qué fechas verificar, qué texto vigente leer.
 
-Una última aclaración sobre el estado del material. El temario de las veinticinco clases está revisado, pero las clases de este bloque son fichas por desarrollar. De todo el programa, solo cinco clases están desarrolladas por completo: B01-C01, B01-C03, B01-C05, B01-C07 y B01-C09. Lo que lees aquí es una guía de estudio que explica con calma lo que se estudiaría en cada clase. No debe leerse como una clase terminada ni como un contenido revisado por una persona ajena al proyecto.
+Una última aclaración sobre el estado del material. El temario de las veinticinco clases está revisado, pero las clases de este bloque son fichas por desarrollar. El estado de cada clase figura en la tabla de clases de la guía del bloque y el de todo el programa en el [estado del programa](../../docs/status.md); ninguna se considera completa sin revisión humana independiente. Lo que lees aquí es una guía de estudio que explica con calma lo que se estudiaría en cada clase. No debe leerse como una clase terminada ni como un contenido revisado por una persona ajena al proyecto.
 
 ## Por qué está en ese lugar de la ruta
 
@@ -136,7 +136,7 @@ Lo importante de la figura no es el número, sino la estructura. Hay un antes y 
 
 ## Clase por clase
 
-Aquí se describe qué se estudia en cada clase. Cada descripción sigue el mismo guion: la pregunta que responde la clase, su idea central, un ejemplo breve, lo que suele costar y con qué otras clases se conecta. Recuerda que todas las clases de este bloque son fichas por desarrollar: el temario está revisado, pero la redacción completa de cada clase está pendiente. De todo el programa, solo B01-C01, B01-C03, B01-C05, B01-C07 y B01-C09 están desarrolladas.
+Aquí se describe qué se estudia en cada clase. Cada descripción sigue el mismo guion: la pregunta que responde la clase, su idea central, un ejemplo breve, lo que suele costar y con qué otras clases se conecta. Recuerda que todas las clases de este bloque son fichas por desarrollar: el temario está revisado, pero la redacción completa de cada clase está pendiente. El estado de cada clase figura en la tabla de clases de la guía del bloque y el de todo el programa en el [estado del programa](../../docs/status.md); ninguna se considera completa sin revisión humana independiente.
 
 ### B97-C01 — Ampliación de formatos
 

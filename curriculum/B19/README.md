@@ -3,9 +3,9 @@
 
 # 📘 Bloque 19 — Distribuciones discretas
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 20 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 41 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-20-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-41-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -41,7 +41,7 @@ El bloque tiene tres tramos. El primero presenta las distribuciones clásicas: B
 
 La justificación del bloque dice que las distribuciones discretas requieren elección del modelo y supuestos de dependencia. Esa frase es el corazón de todo lo que sigue. Una fórmula correcta aplicada a un problema que no cumple sus supuestos da un número limpio y equivocado. Por eso, en cada modelo preguntaremos qué se supone, cuándo se rompe y cómo se nota.
 
-Una advertencia sobre el estado del trabajo. El temario de las 25 clases está revisado, pero todas son todavía fichas por desarrollar. Solo B01-C01, C03, C05, C07 y C09 están desarrolladas en todo el programa, y ninguna de ellas pertenece a este bloque. Esta guía explica lo que se estudiará en cada clase, pero no es una clase terminada ni cuenta con revisión humana independiente. Los ejemplos numéricos de esta guía se calcularon con código antes de escribirlos.
+Una advertencia sobre el estado del trabajo. El temario de las 25 clases está revisado, pero todas son todavía fichas por desarrollar. El estado de cada clase figura en la tabla de clases de la guía del bloque y el de todo el programa en el [estado del programa](../../docs/status.md); ninguna se considera completa sin revisión humana independiente. Esta guía explica lo que se estudiará en cada clase, pero no es una clase terminada ni cuenta con revisión humana independiente. Los ejemplos numéricos de esta guía se calcularon con código antes de escribirlos.
 
 Un último apunte de propósito. Todo el material usa datos ficticios y situaciones neutras: piezas defectuosas, llamadas a una centralita, dados, monedas, cartas. Son modelos de aprendizaje, no instrumentos para decidir apuestas ni inversiones.
 

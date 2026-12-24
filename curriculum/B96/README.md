@@ -3,9 +3,9 @@
 
 # 📘 Bloque 96 — Derecho comparado
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 20 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 41 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-20-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-41-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -149,7 +149,7 @@ Lee los filtros en orden, de arriba abajo. El primero, la jerarquía, evita comp
 | [B96-C36 — Matriz de evidencia con fecha de consulta](B96-C36.md) | 📝 ficha (por desarrollar) | B05 |
 <!-- clases:fin -->
 
-Una advertencia de estado, para ser claros. Las veintiséis clases de este bloque son **fichas por desarrollar**. El temario está revisado, pero el contenido de cada clase aún no está escrito. En todo el programa, solo B01-C01, B01-C03, B01-C05, B01-C07 y B01-C09 están desarrolladas y validadas, y ninguna se declara completa sin revisión humana independiente. Esta guía existe para que puedas estudiar el tema desde ya con el hilo claro, sin esperar a las clases.
+Una advertencia de estado, para ser claros. Las veintiséis clases de este bloque son **fichas por desarrollar**. El temario está revisado, pero el contenido de cada clase aún no está escrito. El estado de cada clase figura en la tabla de clases de la guía del bloque y el de todo el programa en el [estado del programa](../../docs/status.md); ninguna se considera completa sin revisión humana independiente. Esta guía existe para que puedas estudiar el tema desde ya con el hilo claro, sin esperar a las clases.
 
 ## Clase por clase
 
@@ -552,7 +552,7 @@ Puedes dar el bloque por cerrado cuando se cumplan estas condiciones a la vez. H
 
 Como prueba final, intenta lo siguiente sin mirar. Dibuja la pirámide normativa de un sistema ficticio y explica qué ocurre si un reglamento contradice a una ley. Distingue licencia de concesión con un ejemplo. Redacta una afirmación jurídica con sus cuatro ejes. Comprueba la vigencia de una norma ficticia en tres fechas. Lee una resolución inventada y separa hechos, normas, razonamiento y fallo. Y completa una matriz pequeña indicando qué celdas quedan como «consulta en línea no verificada». Si lo logras con calma y con comprobación, estás listo para pasar al siguiente bloque.
 
-Una nota sobre el estado del proyecto. Esta guía cierra el temario del bloque, pero no certifica que las clases estén completas. Las clases de B96 son fichas por desarrollar; solo cinco clases de todo el programa, las de B01, están desarrolladas, y ninguna se considera completa sin una revisión humana independiente.
+Una nota sobre el estado del proyecto. Esta guía cierra el temario del bloque, pero no certifica que las clases estén completas. El estado de cada clase figura en la tabla de clases de la guía del bloque y el de todo el programa en el [estado del programa](../../docs/status.md); ninguna se considera completa sin revisión humana independiente.
 
 ## Referencias
 

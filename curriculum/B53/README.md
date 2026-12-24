@@ -3,9 +3,9 @@
 
 # 📘 Bloque 53 — Modelos hípicos
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 20 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 41 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-20-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-41-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -45,7 +45,7 @@ Por último, el bloque trata de la honestidad con la incertidumbre. Los datos h�
 
 Una advertencia de fondo. Este bloque es de matemáticas y de método científico. No contiene recomendaciones de apuesta, no promete ganancias y no enseña a sacar provecho de ningún operador. Los datos que verás son ficticios o sintéticos. Cuando se mencione la práctica real de la industria, se hará como caso de estudio para analizar sus preguntas, no como receta. Y cuando una cifra concreta del mundo real no sea universalmente conocida y segura, se dirá que debe verificarse con fuente primaria y vigencia.
 
-Otra advertencia, sobre el estado del trabajo. El temario de las veintiséis clases está revisado, pero todas ellas son todavía fichas por desarrollar. Solo cinco clases de todo el programa están desarrolladas, y pertenecen al bloque B01: C01, C03, C05, C07 y C09. Este documento es la guía de estudio del bloque; explica lo que se estudiará, pero no equivale a las clases ni ha pasado por una revisión humana independiente.
+Otra advertencia, sobre el estado del trabajo. El temario de las veintiséis clases está revisado, pero todas ellas son todavía fichas por desarrollar. El estado de cada clase figura en la tabla de clases de la guía del bloque y el de todo el programa en el [estado del programa](../../docs/status.md); ninguna se considera completa sin revisión humana independiente. Este documento es la guía de estudio del bloque; explica lo que se estudiará, pero no equivale a las clases ni ha pasado por una revisión humana independiente.
 
 ## Por qué está en ese lugar de la ruta
 
@@ -157,7 +157,7 @@ La lección de la figura es incómoda y valiosa. Mucha gente mira un gráfico de
 
 ## Clase por clase
 
-Aquí se describe qué se estudia en cada clase. Cada descripción sigue el mismo guion: la pregunta que responde, la idea central, un ejemplo breve, lo que suele costar y con qué otras clases se conecta. Las veintiséis clases del bloque son fichas por desarrollar: el temario está revisado, pero la redacción de cada clase está pendiente. Hasta ahora solo B01-C01, C03, C05, C07 y C09 están desarrolladas en todo el programa.
+Aquí se describe qué se estudia en cada clase. Cada descripción sigue el mismo guion: la pregunta que responde, la idea central, un ejemplo breve, lo que suele costar y con qué otras clases se conecta. Las veintiséis clases del bloque son fichas por desarrollar: el temario está revisado, pero la redacción de cada clase está pendiente. El estado de cada clase figura en la tabla de clases de la guía del bloque y el de todo el programa en el [estado del programa](../../docs/status.md); ninguna se considera completa sin revisión humana independiente.
 
 ### B53-C01 — Logit multinomial
 

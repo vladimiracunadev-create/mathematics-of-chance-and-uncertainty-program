@@ -3,9 +3,9 @@
 
 # 📘 Bloque 30 — Riesgos extremos
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 20 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 41 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-20-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-41-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -41,7 +41,7 @@ Hay una dificultad que atraviesa todo el bloque y conviene decirla desde ya. Los
 
 También conviene aclarar el tono. Este programa es de estudio e investigación. Todo caso es ficticio o de ejemplo, no se dan recomendaciones de inversión ni de seguros, y no se predice ningún suceso concreto. Los métodos que verás sirven para razonar con cuidado sobre magnitudes y probabilidades, no para anunciar cuándo ocurrirá nada.
 
-Por último, una nota honesta sobre el estado del trabajo. El temario de las veintisiete clases está revisado, pero ninguna de las clases de este bloque está desarrollada todavía. Lo que lees aquí es una guía de estudio que explica qué se aprenderá, en qué orden y por qué. Las clases individuales son fichas por desarrollar, y ninguna debe considerarse completa sin revisión humana independiente. En el programa completo solo las clases B01-C01, C03, C05, C07 y C09 están desarrolladas.
+Por último, una nota honesta sobre el estado del trabajo. El temario de las veintisiete clases está revisado, pero ninguna de las clases de este bloque está desarrollada todavía. Lo que lees aquí es una guía de estudio que explica qué se aprenderá, en qué orden y por qué. Las clases individuales son fichas por desarrollar, y ninguna debe considerarse completa sin revisión humana independiente. El estado de cada clase figura en la tabla de clases de la guía del bloque y el de todo el programa en el [estado del programa](../../docs/status.md); ninguna se considera completa sin revisión humana independiente.
 
 ## Por qué está en ese lugar de la ruta
 

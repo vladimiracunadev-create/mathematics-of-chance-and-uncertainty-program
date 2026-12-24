@@ -3,9 +3,9 @@
 
 # 📘 Bloque 73 — Sistemas transaccionales
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 20 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 41 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-20-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-41-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -43,7 +43,7 @@ También se estudia la mirada de fuera: la conciliación, que compara nuestro li
 
 Este documento es una guía de estudio. No sustituye a las clases, pero explica con calma lo que se estudia en ellas, cómo se conectan y qué se espera que domines al final. Los ejemplos con números se han comprobado ejecutando código en Python con una base de datos pequeña en memoria.
 
-Una advertencia sobre el estado del trabajo. Las veinticinco clases del bloque tienen su temario revisado, pero son fichas por desarrollar: de todo el programa, solo cinco clases del bloque B01 (C01, C03, C05, C07 y C09) están desarrolladas. Este texto describe lo que se estudia; no afirma que las clases estén escritas, y nada aquí sustituye una revisión humana independiente.
+Una advertencia sobre el estado del trabajo. El estado de cada clase figura en la tabla de clases de la guía del bloque y el de todo el programa en el [estado del programa](../../docs/status.md); ninguna se considera completa sin revisión humana independiente. Este texto describe lo que se estudia; no afirma que las clases estén escritas, y nada aquí sustituye una revisión humana independiente.
 
 Otra advertencia, esta de alcance. Este bloque no te enseña a operar un banco ni a cumplir una norma concreta de pagos. No da asesoría jurídica ni financiera. Enseña ideas de ingeniería y de análisis que valen para cualquier sistema que lleve cuentas. Cuando una regla depende de un país, una fecha o un contrato, se dice que debe verificarse con la fuente primaria.
 

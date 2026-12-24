@@ -3,9 +3,9 @@
 
 # 📘 Bloque 87 — Algoritmos cuánticos
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 20 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 41 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-20-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-41-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -43,7 +43,7 @@ Una advertencia de honestidad que atraviesa el documento. Distinguiremos cuatro 
 
 También hay un límite que conviene fijar ya, porque este programa trata de azar. Ni la inteligencia artificial ni la computación cuántica pueden predecir un sorteo genuinamente aleatorio. Si los resultados son independientes y uniformes, no hay patrón que buscar, y ningún algoritmo, por sofisticado que sea, saca información de donde no la hay. Grover acelera la búsqueda de algo que existe y se puede reconocer; no adivina el futuro. La clase final del bloque retoma este punto con calma.
 
-Este documento es una guía de estudio. Explica lo que se estudia en cada clase, cómo se conectan las clases entre sí y qué se espera que domines al final. Las veintisiete clases del bloque están descritas aquí, pero son fichas por desarrollar: de todo el programa solo B01-C01, B01-C03, B01-C05, B01-C07 y B01-C09 están desarrolladas. Nada de lo que sigue debe leerse como una clase terminada ni como un resultado revisado por una persona ajena al proyecto.
+Este documento es una guía de estudio. Explica lo que se estudia en cada clase, cómo se conectan las clases entre sí y qué se espera que domines al final. El estado de cada clase figura en la tabla de clases de la guía del bloque y el de todo el programa en el [estado del programa](../../docs/status.md); ninguna se considera completa sin revisión humana independiente. Nada de lo que sigue debe leerse como una clase terminada ni como un resultado revisado por una persona ajena al proyecto.
 
 ## Por qué está en ese lugar de la ruta
 
@@ -613,7 +613,7 @@ Como prueba final, intenta lo siguiente sin mirar. Calcula cuántas rondas de Gr
 
 Si lo logras con calma y puedes explicarlo a otra persona, el bloque está cerrado para ti y puedes pasar a B88, donde se estudian los métodos de optimización cuántica, que ya no tienen garantías tan limpias.
 
-Una nota sobre el estado del proyecto. Este documento cierra el temario del bloque, pero no certifica que las clases estén completas: las veintisiete clases de B87 son fichas por desarrollar, y ninguna se considera completa sin una revisión humana independiente. Del programa completo, solo B01-C01, B01-C03, B01-C05, B01-C07 y B01-C09 están desarrolladas.
+Una nota sobre el estado del proyecto. Este documento cierra el temario del bloque, pero no certifica que las clases estén completas: las veintisiete clases de B87 son fichas por desarrollar, y ninguna se considera completa sin una revisión humana independiente. El estado de cada clase figura en la tabla de clases de la guía del bloque y el de todo el programa en el [estado del programa](../../docs/status.md); ninguna se considera completa sin revisión humana independiente.
 
 ## Referencias
 

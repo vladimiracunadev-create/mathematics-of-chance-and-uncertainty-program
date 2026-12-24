@@ -3,9 +3,9 @@
 
 # 📘 Bloque 15 — Pruebas combinatorias
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 20 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 41 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-20-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-41-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -41,7 +41,7 @@ El bloque tiene dos mitades. La primera, de diez clases, construye las herramien
 
 Dos aclaraciones sobre el enfoque. Primero, esto es matemática aplicada a la verificación de software, no una receta para apostar. Los ejemplos hablan de configuraciones, formularios y servicios, y los datos son inventados. Segundo, las pruebas nunca demuestran que un programa esté libre de errores. Solo reducen la incertidumbre. Este bloque se mueve en el mundo de la incertidumbre medida: queremos saber cuánta confianza compra cada caso de prueba.
 
-Una advertencia sobre el estado del trabajo. El temario de las 24 clases está revisado, pero ninguna de ellas está desarrollada todavía. Son fichas por desarrollar. Solo cinco clases de todo el programa, las de B01 (Enteros, Fracciones, Decimales, Razones y Proporciones), están desarrolladas. Este documento es una guía de estudio del bloque: explica qué se estudia y cómo se conecta, pero no sustituye a las clases ni debe leerse como si estuvieran terminadas y revisadas por una persona ajena al proyecto.
+Una advertencia sobre el estado del trabajo. El temario de las 24 clases está revisado, pero ninguna de ellas está desarrollada todavía. Son fichas por desarrollar. El estado de cada clase figura en la tabla de clases de la guía del bloque y el de todo el programa en el [estado del programa](../../docs/status.md); ninguna se considera completa sin revisión humana independiente. Este documento es una guía de estudio del bloque: explica qué se estudia y cómo se conecta, pero no sustituye a las clases ni debe leerse como si estuvieran terminadas y revisadas por una persona ajena al proyecto.
 
 ## Por qué está en ese lugar de la ruta
 

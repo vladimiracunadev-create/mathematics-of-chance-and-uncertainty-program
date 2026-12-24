@@ -3,9 +3,9 @@
 
 # 📘 Bloque 02 — Álgebra elemental
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 20 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 41 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-20-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-41-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -43,7 +43,7 @@ La justificación del bloque en el programa es separar el lenguaje algebraico de
 
 Este documento es una guía de estudio y no sustituye a las clases. Explica en lenguaje sencillo lo que se estudia en cada una, cómo se enlazan y qué se espera que domines al final. Los números de los ejemplos se han comprobado con código antes de escribirlos.
 
-Una advertencia honesta sobre el estado del trabajo. El temario de las veintiuna clases está revisado, pero todas ellas son por ahora fichas por desarrollar: ninguna clase de este bloque está escrita todavía en su versión completa. Solo cinco clases de todo el programa, las impares del primer tramo de B01 (de B01-C01 a B01-C09), están desarrolladas. Así que lo que lees aquí es una guía honesta del temario, no el sustituto de unas clases terminadas ni una obra revisada por una persona ajena al proyecto.
+Una advertencia honesta sobre el estado del trabajo. Las veintiuna clases del bloque están desarrolladas, cada una con diagramas, ejercicios resueltos y fuentes. Ninguna tiene todavía revisión por una persona ajena al proyecto, así que conviene leerlas con ojo crítico y comprobar los cálculos.
 
 ## Por qué está en ese lugar de la ruta
 
@@ -105,7 +105,7 @@ flowchart TD
   CV --> AD[Análisis dimensional]
 ```
 
-La primera figura es el mapa de las veintiuna clases, ordenadas como se estudian. Se lee de izquierda a derecha y de arriba abajo. El ámbar es el núcleo conceptual, de la clase uno a la diez. El azul es la profundización, de la once a la veintiuno. Al pie del mapa verás que son fichas por desarrollar: es un mapa del temario, no una colección de clases terminadas.
+La primera figura es el mapa de las veintiuna clases, ordenadas como se estudian. Se lee de izquierda a derecha y de arriba abajo. El ámbar es el núcleo conceptual, de la clase uno a la diez. El azul es la profundización, de la once a la veintiuno.
 
 ![Mapa de las veintiuna clases del bloque en dos fases](../../assets/diagrams/B02/01-mapa-de-clases.svg)
 
@@ -122,32 +122,32 @@ Mira cómo lo mismo se dice de dos maneras. En el lenguaje algebraico, la ecuaci
 <!-- clases:inicio -->
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
-| [B02-C01 — Variables](B02-C01.md) | 📝 ficha (por desarrollar) | B01 |
-| [B02-C03 — Expresiones](B02-C03.md) | 📝 ficha (por desarrollar) | B01 |
-| [B02-C05 — Ecuaciones lineales](B02-C05.md) | 📝 ficha (por desarrollar) | B01 |
-| [B02-C07 — Sistemas lineales](B02-C07.md) | 📝 ficha (por desarrollar) | B01 |
-| [B02-C09 — Desigualdades](B02-C09.md) | 📝 ficha (por desarrollar) | B01 |
-| [B02-C11 — Polinomios](B02-C11.md) | 📝 ficha (por desarrollar) | B01 |
-| [B02-C13 — Factorización](B02-C13.md) | 📝 ficha (por desarrollar) | B01 |
-| [B02-C15 — Ecuaciones cuadráticas](B02-C15.md) | 📝 ficha (por desarrollar) | B01 |
-| [B02-C17 — Funciones](B02-C17.md) | 📝 ficha (por desarrollar) | B01 |
-| [B02-C19 — Gráficas](B02-C19.md) | 📝 ficha (por desarrollar) | B01 |
-| [B02-C21 — Expresiones equivalentes y propiedades](B02-C21.md) | 📝 ficha (por desarrollar) | B01 |
-| [B02-C22 — Identidades notables](B02-C22.md) | 📝 ficha (por desarrollar) | B01 |
-| [B02-C23 — Ecuaciones con fracciones](B02-C23.md) | 📝 ficha (por desarrollar) | B01 |
-| [B02-C24 — Sistemas incompatibles e indeterminados](B02-C24.md) | 📝 ficha (por desarrollar) | B01 |
-| [B02-C25 — Intervalos y valor absoluto](B02-C25.md) | 📝 ficha (por desarrollar) | B01 |
-| [B02-C26 — Inecuaciones racionales](B02-C26.md) | 📝 ficha (por desarrollar) | B01 |
-| [B02-C27 — Funciones por tramos](B02-C27.md) | 📝 ficha (por desarrollar) | B01 |
-| [B02-C28 — Exponenciales y logaritmos](B02-C28.md) | 📝 ficha (por desarrollar) | B01 |
-| [B02-C29 — Modelos de crecimiento y decrecimiento](B02-C29.md) | 📝 ficha (por desarrollar) | B01 |
-| [B02-C30 — Cambio de variable y despeje de fórmulas](B02-C30.md) | 📝 ficha (por desarrollar) | B01 |
-| [B02-C31 — Análisis dimensional de ecuaciones](B02-C31.md) | 📝 ficha (por desarrollar) | B01 |
+| [B02-C01 — Variables](B02-C01.md) | ✅ desarrollada | B01 |
+| [B02-C03 — Expresiones](B02-C03.md) | ✅ desarrollada | B01 |
+| [B02-C05 — Ecuaciones lineales](B02-C05.md) | ✅ desarrollada | B01 |
+| [B02-C07 — Sistemas lineales](B02-C07.md) | ✅ desarrollada | B01 |
+| [B02-C09 — Desigualdades](B02-C09.md) | ✅ desarrollada | B01 |
+| [B02-C11 — Polinomios](B02-C11.md) | ✅ desarrollada | B01 |
+| [B02-C13 — Factorización](B02-C13.md) | ✅ desarrollada | B01 |
+| [B02-C15 — Ecuaciones cuadráticas](B02-C15.md) | ✅ desarrollada | B01 |
+| [B02-C17 — Funciones](B02-C17.md) | ✅ desarrollada | B01 |
+| [B02-C19 — Gráficas](B02-C19.md) | ✅ desarrollada | B01 |
+| [B02-C21 — Expresiones equivalentes y propiedades](B02-C21.md) | ✅ desarrollada | B01 |
+| [B02-C22 — Identidades notables](B02-C22.md) | ✅ desarrollada | B01 |
+| [B02-C23 — Ecuaciones con fracciones](B02-C23.md) | ✅ desarrollada | B01 |
+| [B02-C24 — Sistemas incompatibles e indeterminados](B02-C24.md) | ✅ desarrollada | B01 |
+| [B02-C25 — Intervalos y valor absoluto](B02-C25.md) | ✅ desarrollada | B01 |
+| [B02-C26 — Inecuaciones racionales](B02-C26.md) | ✅ desarrollada | B01 |
+| [B02-C27 — Funciones por tramos](B02-C27.md) | ✅ desarrollada | B01 |
+| [B02-C28 — Exponenciales y logaritmos](B02-C28.md) | ✅ desarrollada | B01 |
+| [B02-C29 — Modelos de crecimiento y decrecimiento](B02-C29.md) | ✅ desarrollada | B01 |
+| [B02-C30 — Cambio de variable y despeje de fórmulas](B02-C30.md) | ✅ desarrollada | B01 |
+| [B02-C31 — Análisis dimensional de ecuaciones](B02-C31.md) | ✅ desarrollada | B01 |
 <!-- clases:fin -->
 
 ## Clase por clase
 
-Aquí se describe qué se estudia en cada clase. Todas siguen un mismo guion: la pregunta que responde, su idea central, un ejemplo breve, lo que suele costar y con qué otras clases se enlaza. Recuerda el estado real: las veintiuna clases de este bloque son fichas por desarrollar. Lo que sigue describe el temario revisado, no unas clases ya escritas ni revisadas por una persona independiente.
+Aquí se describe qué se estudia en cada clase. Todas siguen un mismo guion: la pregunta que responde, su idea central, un ejemplo breve, lo que suele costar y con qué otras clases se enlaza. El desarrollo completo de cada una se abre desde la tabla de clases.
 
 ### B02-C01 — Variables
 
@@ -596,7 +596,7 @@ Puedes dar el bloque por cerrado cuando se cumplan estas condiciones a la vez. H
 
 Como prueba final, intenta lo siguiente sin mirar. Resuelve una ecuación lineal y comprueba el resultado. Resuelve un sistema de dos ecuaciones y di si es compatible. Resuelve una desigualdad con un coeficiente negativo y expresa la solución como un intervalo. Factoriza un polinomio de segundo grado y úsalo para hallar sus raíces. Calcula el discriminante de una cuadrática e interpreta lo que dice. Dibuja a grandes rasgos una recta y una parábola y señala sus cortes con los ejes. Plantea un crecimiento con un porcentaje y despeja el tiempo con un logaritmo. Despeja una letra de una fórmula y revisa las unidades del resultado. Si lo logras con calma y con comprobación, estás listo para el siguiente bloque.
 
-Una nota sobre el estado del proyecto. Este documento cierra el temario del bloque, pero no certifica que las clases estén completas: las veintiuna de B02 son fichas por desarrollar, y ninguna clase se considera completa sin una revisión humana independiente.
+Una nota sobre el estado del proyecto. Las clases de B02 están desarrolladas, pero ninguna se considera completa sin una revisión humana independiente.
 
 ## Referencias
 

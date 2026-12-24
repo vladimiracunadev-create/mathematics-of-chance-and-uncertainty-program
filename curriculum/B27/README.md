@@ -3,9 +3,9 @@
 
 # 📘 Bloque 27 — Teoremas límite
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 20 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 41 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-20-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-41-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -39,7 +39,7 @@ El bloque se organiza en tres grandes tareas. La primera es entender las **leyes
 
 A esas tres tareas se suman herramientas de apoyo muy útiles en la práctica: el método delta para estudiar funciones de un promedio, el teorema de Slutsky para sustituir cantidades desconocidas por estimaciones, el teorema de mapeo continuo, el lema de Borel-Cantelli y la desigualdad de Jensen. Al final aparecen la cuestión de la rapidez (¿con cuánta velocidad se aplica la aproximación normal?) y los contraejemplos con varianza infinita, que enseñan dónde falla todo esto.
 
-Una advertencia sobre el estado del trabajo. El temario de las veintiséis clases está revisado, pero las clases de este bloque son fichas por desarrollar. Solo cinco clases de todo el programa están desarrolladas: B01-C01, C03, C05, C07 y C09, y ninguna pertenece a este bloque. Este documento es una guía de estudio. Explica lo que se estudiará en cada clase y cómo se conectan, pero no debe leerse como una clase terminada ni revisada por una persona independiente. Cuando necesite cifras, las he calculado con código antes de escribirlas.
+Una advertencia sobre el estado del trabajo. El temario de las veintiséis clases está revisado, pero las clases de este bloque son fichas por desarrollar. El estado de cada clase figura en la tabla de clases de la guía del bloque y el de todo el programa en el [estado del programa](../../docs/status.md); ninguna se considera completa sin revisión humana independiente. Este documento es una guía de estudio. Explica lo que se estudiará en cada clase y cómo se conectan, pero no debe leerse como una clase terminada ni revisada por una persona independiente. Cuando necesite cifras, las he calculado con código antes de escribirlas.
 
 Un último aviso de honestidad. Todo lo que sigue habla de azar como objeto de estudio. Los teoremas límite describen promedios de muchas repeticiones; no sirven para adivinar el resultado del próximo sorteo, ni para «vencer» a un juego de azar. De hecho, una de las lecciones centrales es justo la contraria: que la próxima moneda no recuerda a las anteriores, y que la estabilidad del promedio no significa que el azar «compense» lo que pasó antes.
 

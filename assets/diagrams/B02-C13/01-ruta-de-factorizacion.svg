@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Ruta de decisión para factorizar</title>
+<desc>Diagrama de flujo: primero sacar el factor común; después contar términos: dos, buscar diferencia de cuadrados; tres, buscar pareja de números; cuatro, agrupar; al final multiplicar para comprobar.</desc>
+<rect x="0" y="0" width="1000" height="560" fill="#fbfaf7"/>
+<text x="500" y="42" font-size="26" text-anchor="middle" fill="#1f2937" font-weight="bold">Qué probar y en qué orden</text>
+<rect x="320" y="70" width="360" height="56" rx="10" fill="#fde7cf" stroke="#1f2937" stroke-width="1.5"/>
+<text x="500" y="105" font-size="19" text-anchor="middle" fill="#1f2937" font-weight="normal">1. Saca el factor común</text>
+<line x1="500" y1="126" x2="500" y2="160" stroke="#1f2937" stroke-width="2"/>
+<polygon points="500.0,160.0 495.2,150.1 504.8,150.1" fill="#1f2937"/>
+<rect x="320" y="160" width="360" height="56" rx="10" fill="#e9e3ff" stroke="#1f2937" stroke-width="1.5"/>
+<text x="500" y="195" font-size="19" text-anchor="middle" fill="#1f2937" font-weight="normal">2. ¿Cuántos términos quedan?</text>
+<line x1="500" y1="216" x2="170" y2="292" stroke="#1f2937" stroke-width="2"/>
+<polygon points="170.0,292.0 178.6,285.1 180.7,294.4" fill="#1f2937"/>
+<rect x="30" y="294" width="280" height="90" rx="10" fill="#dbeafe" stroke="#1f2937" stroke-width="1.5"/>
+<text x="170" y="328" font-size="19" text-anchor="middle" fill="#1f2937" font-weight="bold">Dos términos</text>
+<text x="170" y="362" font-size="17" text-anchor="middle" fill="#1f2937" font-weight="normal">a² - b² = (a-b)(a+b)</text>
+<line x1="170" y1="384" x2="500" y2="448" stroke="#1f2937" stroke-width="2"/>
+<polygon points="500.0,448.0 489.4,450.8 491.2,441.4" fill="#1f2937"/>
+<line x1="500" y1="216" x2="500" y2="292" stroke="#1f2937" stroke-width="2"/>
+<polygon points="500.0,292.0 495.2,282.1 504.8,282.1" fill="#1f2937"/>
+<rect x="360" y="294" width="280" height="90" rx="10" fill="#d9f0e3" stroke="#1f2937" stroke-width="1.5"/>
+<text x="500" y="328" font-size="19" text-anchor="middle" fill="#1f2937" font-weight="bold">Tres términos</text>
+<text x="500" y="362" font-size="17" text-anchor="middle" fill="#1f2937" font-weight="normal">pareja: suma y producto</text>
+<line x1="500" y1="384" x2="500" y2="448" stroke="#1f2937" stroke-width="2"/>
+<polygon points="500.0,448.0 495.2,438.1 504.8,438.1" fill="#1f2937"/>
+<line x1="500" y1="216" x2="830" y2="292" stroke="#1f2937" stroke-width="2"/>
+<polygon points="830.0,292.0 819.3,294.4 821.4,285.1" fill="#1f2937"/>
+<rect x="690" y="294" width="280" height="90" rx="10" fill="#dbeafe" stroke="#1f2937" stroke-width="1.5"/>
+<text x="830" y="328" font-size="19" text-anchor="middle" fill="#1f2937" font-weight="bold">Cuatro términos</text>
+<text x="830" y="362" font-size="17" text-anchor="middle" fill="#1f2937" font-weight="normal">agrupa de dos en dos</text>
+<line x1="830" y1="384" x2="500" y2="448" stroke="#1f2937" stroke-width="2"/>
+<polygon points="500.0,448.0 508.8,441.4 510.6,450.8" fill="#1f2937"/>
+<rect x="280" y="450" width="440" height="56" rx="10" fill="#fde7cf" stroke="#1f2937" stroke-width="1.5"/>
+<text x="500" y="485" font-size="19" text-anchor="middle" fill="#1f2937" font-weight="normal">3. Multiplica los factores y compara</text>
+<text x="500" y="540" font-size="15" text-anchor="middle" fill="#6b7280" font-weight="normal">Si nada funciona con enteros, puede ser irreducible: también es una respuesta.</text>
+</svg>

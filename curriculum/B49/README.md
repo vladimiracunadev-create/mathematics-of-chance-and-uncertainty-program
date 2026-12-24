@@ -3,9 +3,9 @@
 
 # 📘 Bloque 49 — Casinos digitales
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 20 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 41 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-20-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-41-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -41,7 +41,7 @@ El temario tiene veintiséis clases. Empiezan por los conceptos básicos: licenc
 
 Hay una idea que atraviesa todo. Lo importante no es que el sistema «parezca» honesto, sino que pueda demostrarlo con pruebas que se conservan, que no se pueden alterar sin dejar rastro y que un tercero puede verificar. En el programa esto se resume en una frase de la justificación del bloque: arquitectura digital con seguridad y controles verificables, sin conexión a operadores comerciales.
 
-Una advertencia de honestidad sobre el estado del trabajo. El temario de las veintiséis clases está revisado, pero todas ellas son fichas por desarrollar. De todo el programa, solo las clases B01-C01, C03, C05, C07 y C09 están desarrolladas, y ninguna pertenece a este bloque. Lo que lees aquí es una guía de estudio que explica el contenido previsto. No debe leerse como una clase terminada ni revisada por una persona independiente.
+Una advertencia de honestidad sobre el estado del trabajo. El temario de las veintiséis clases está revisado, pero todas ellas son fichas por desarrollar. El estado de cada clase figura en la tabla de clases de la guía del bloque y el de todo el programa en el [estado del programa](../../docs/status.md); ninguna se considera completa sin revisión humana independiente. Lo que lees aquí es una guía de estudio que explica el contenido previsto. No debe leerse como una clase terminada ni revisada por una persona independiente.
 
 Otra advertencia, esta vez sobre los datos. Este bloque toca temas jurídicos, regulatorios y de industria. No afirmaremos leyes concretas, fechas, requisitos numéricos ni nombres de organismos como si fueran universales. Lo que sí haremos es enseñar los métodos: cómo se lee una norma, cómo se separa un hecho de una interpretación, qué preguntas conviene hacer a un documento y cómo se comprueba que algo sigue vigente. Cuando un dato concreto importe, la guía te dirá que debes verificarlo con la fuente primaria y con su fecha de vigencia.
 

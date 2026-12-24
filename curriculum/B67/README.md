@@ -3,9 +3,9 @@
 
 # 📘 Bloque 67 — Economía conductual
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 20 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 41 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-20-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-41-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -41,7 +41,7 @@ La justificación del bloque, tal como figura en el temario, es clara. La econom
 
 Hay una idea que atraviesa todo el bloque y conviene decirla desde ya. Casi ningún resultado de esta disciplina es una ley como las de la física. Son regularidades que dependen de la población, del contexto, de cómo se hizo la pregunta y de cómo se midió. Por eso la honestidad pesa tanto. Siempre que aparezca un efecto, preguntaremos cuánto se ha replicado, con qué tamaño y en qué situaciones. Y cuando un dato concreto no sea universalmente conocido, diremos que debe verificarse en la fuente primaria.
 
-Este documento es una guía de estudio. No sustituye a las clases, pero explica con calma lo que se estudia en cada una, cómo se enlazan y qué se espera que sepas al final. Úsalo como un pequeño libro o como un mapa al que volver. Un aviso sobre el estado del trabajo: el temario de las veinticuatro clases está revisado, pero todas están todavía por desarrollar. Hasta ahora solo cinco clases de todo el programa están desarrolladas, y pertenecen al bloque B01. Aquí describimos lo que se estudiará, no clases ya terminadas.
+Este documento es una guía de estudio. No sustituye a las clases, pero explica con calma lo que se estudia en cada una, cómo se enlazan y qué se espera que sepas al final. Úsalo como un pequeño libro o como un mapa al que volver. Un aviso sobre el estado del trabajo: el temario de las veinticuatro clases está revisado, pero todas están todavía por desarrollar. El estado de cada clase figura en la tabla de clases de la guía del bloque y el de todo el programa en el [estado del programa](../../docs/status.md); ninguna se considera completa sin revisión humana independiente. Aquí describimos lo que se estudiará, no clases ya terminadas.
 
 ## Por qué está en ese lugar de la ruta
 
@@ -143,7 +143,7 @@ Con las dos figuras en la cabeza, el resto del bloque se organiza solo. Todo lo 
 
 ## Clase por clase
 
-Aquí se describe qué se estudia en cada clase: la pregunta que responde, la idea central, un ejemplo breve, lo que suele costar y con qué otras clases se conecta. Todas las clases de este bloque son fichas por desarrollar: el temario está revisado, pero su redacción completa está pendiente. Hasta ahora solo B01-C01, C03, C05, C07 y C09 están desarrolladas, y ninguna de ellas es de este bloque.
+Aquí se describe qué se estudia en cada clase: la pregunta que responde, la idea central, un ejemplo breve, lo que suele costar y con qué otras clases se conecta. Todas las clases de este bloque son fichas por desarrollar: el temario está revisado, pero su redacción completa está pendiente. El estado de cada clase figura en la tabla de clases de la guía del bloque y el de todo el programa en el [estado del programa](../../docs/status.md); ninguna se considera completa sin revisión humana independiente.
 
 ### B67-C01 — Prospect theory
 

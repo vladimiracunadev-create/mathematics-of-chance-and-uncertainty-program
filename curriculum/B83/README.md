@@ -3,9 +3,9 @@
 
 # 📘 Bloque 83 — Regresión simbólica
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 20 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 41 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-20-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-41-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -41,7 +41,7 @@ El bloque se organiza en tres movimientos. El primero presenta las piezas: árbo
 
 Este documento es una guía de estudio. Explica con calma qué se estudia en cada clase, cómo se conectan las ideas y qué se espera que domines al final. Los ejemplos numéricos se han comprobado con código antes de escribirse. Los datos son sintéticos o proceden de valores astronómicos muy conocidos, y se rotulan como tales.
 
-Una advertencia sobre el estado del trabajo. El temario de las veintiséis clases está revisado, pero las clases de este bloque son fichas por desarrollar. Hasta ahora, solo cinco clases de todo el programa están desarrolladas (B01-C01, C03, C05, C07 y C09), y ninguna pertenece a este bloque. Lo que lees aquí es una guía de estudio del temario, no un conjunto de clases terminadas ni revisadas por una persona independiente.
+Una advertencia sobre el estado del trabajo. El temario de las veintiséis clases está revisado, pero las clases de este bloque son fichas por desarrollar. El estado de cada clase figura en la tabla de clases de la guía del bloque y el de todo el programa en el [estado del programa](../../docs/status.md); ninguna se considera completa sin revisión humana independiente. Lo que lees aquí es una guía de estudio del temario, no un conjunto de clases terminadas ni revisadas por una persona independiente.
 
 Una segunda advertencia, esta de contenido. Este bloque trata de ciencia y de datos, no de juegos de azar. Cuando aparezcan sorteos, será para mostrar lo que una fórmula no puede hacer: ninguna búsqueda de expresiones, ni clásica ni basada en inteligencia artificial o computación cuántica, predice un sorteo genuinamente aleatorio. Lo retomaremos con un ejemplo numérico más adelante.
 
@@ -560,7 +560,7 @@ Puedes dar el bloque por cerrado cuando se cumplan estas condiciones, todas a la
 
 Como prueba final, intenta lo siguiente sin mirar. Dibuja el árbol de una fórmula dada y evalúalo. Comprueba las unidades de una fórmula de física elemental. Cuenta cuántas expresiones hay con tres operadores en un menú dado. Explica por qué un polinomio de grado alto que pasa por todos los puntos no demuestra nada. Explica qué haría falta para tratar una fórmula como candidata a ley. Si lo logras con calma y con comprobación, estás listo para el siguiente bloque.
 
-Una nota sobre el estado del proyecto. Este documento cierra el temario del bloque, pero no certifica que las clases estén completas. Las veintiséis clases de B83 son fichas por desarrollar. En todo el programa solo B01-C01, C03, C05, C07 y C09 están desarrolladas, y ninguna se considera completa sin una revisión humana independiente.
+Una nota sobre el estado del proyecto. Este documento cierra el temario del bloque, pero no certifica que las clases estén completas. Las veintiséis clases de B83 son fichas por desarrollar. El estado de cada clase figura en la tabla de clases de la guía del bloque y el de todo el programa en el [estado del programa](../../docs/status.md); ninguna se considera completa sin revisión humana independiente.
 
 ## Referencias
 

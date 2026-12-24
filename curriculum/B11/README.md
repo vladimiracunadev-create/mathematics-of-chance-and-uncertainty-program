@@ -3,9 +3,9 @@
 
 # 📘 Bloque 11 — Conteo básico
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 20 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 41 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-20-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-41-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -41,7 +41,7 @@ Después aparecen los coeficientes binomiales, que son los números de las combi
 
 La última parte del bloque trata de estrategias y de hábitos. Contar por complemento, es decir, contar lo que no queremos y restarlo del total. Contar dos veces la misma cosa de dos maneras para obtener una igualdad. Enumerar combinaciones en orden lexicográfico, que es el orden del diccionario. Elegir una combinación al azar de modo que todas tengan la misma probabilidad. Verificar con ordenador los conteos pequeños. Y, por fin, entender cómo crece la cantidad de combinaciones cuando cambian los parámetros, algo que explica por qué ciertos problemas pasan en pocos pasos de «manejables» a «imposibles de enumerar».
 
-Una advertencia sobre el estado del trabajo. El temario de las veintitrés clases está revisado, pero todas ellas son todavía fichas por desarrollar. Solo cinco clases de todo el programa, las de aritmética B01-C01, C03, C05, C07 y C09, están desarrolladas. Este documento es, por tanto, una guía de estudio que explica con calma lo que se estudiará, no una colección de clases terminadas ni revisadas por una persona independiente. Los ejemplos numéricos que aparecen aquí se comprobaron con código antes de escribirlos.
+Una advertencia sobre el estado del trabajo. El temario de las veintitrés clases está revisado, pero todas ellas son todavía fichas por desarrollar. El estado de cada clase figura en la tabla de clases de la guía del bloque y el de todo el programa en el [estado del programa](../../docs/status.md); ninguna se considera completa sin revisión humana independiente. Este documento es, por tanto, una guía de estudio que explica con calma lo que se estudiará, no una colección de clases terminadas ni revisadas por una persona independiente. Los ejemplos numéricos que aparecen aquí se comprobaron con código antes de escribirlos.
 
 Un último matiz sobre el espíritu del bloque. Aquí no hay apuestas, ni sistemas, ni consejos para ganar. Los ejemplos hablan de claves, comités, cajas, palabras y barajas, y cualquier mención a sorteos es solo un caso de conteo. Contar bien las posibilidades no permite predecir un sorteo honesto; permite, como mucho, saber qué tan pequeña es la parte favorable dentro del conjunto total.
 

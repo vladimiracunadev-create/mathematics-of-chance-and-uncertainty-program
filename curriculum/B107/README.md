@@ -3,9 +3,9 @@
 
 # 📘 Bloque 107 — Loterías de África y Oriente Medio
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 20 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 41 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-20-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-41-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -41,7 +41,7 @@ Conviene decir desde el principio qué no hace este bloque. No afirma qué es le
 
 Hay también una razón matemática para estudiar esto dentro de un programa sobre azar e incertidumbre. Un juego de azar es una máquina de generar incertidumbre con reglas escritas. Las reglas determinan las probabilidades, el porcentaje que vuelve a los participantes y el reparto de lo que se recauda. Esas reglas las fija un marco institucional que cambia de un país a otro. Comparar loterías sin entender ese marco es como comparar dados sin saber cuántas caras tienen.
 
-Una advertencia sobre el estado del trabajo. El temario de las dieciocho clases está revisado, pero todas ellas están todavía por desarrollar. Solo cinco clases de todo el programa, las de Enteros, Fracciones, Decimales, Razones y Proporciones del bloque B01, están desarrolladas. Lo que lees aquí es una guía de estudio que explica qué se aprenderá, y nada en ella debe leerse como una clase terminada ni revisada por una persona independiente.
+Una advertencia sobre el estado del trabajo. El temario de las dieciocho clases está revisado, pero todas ellas están todavía por desarrollar. El estado de cada clase figura en la tabla de clases de la guía del bloque y el de todo el programa en el [estado del programa](../../docs/status.md); ninguna se considera completa sin revisión humana independiente. Lo que lees aquí es una guía de estudio que explica qué se aprenderá, y nada en ella debe leerse como una clase terminada ni revisada por una persona independiente.
 
 ## Por qué está en ese lugar de la ruta
 

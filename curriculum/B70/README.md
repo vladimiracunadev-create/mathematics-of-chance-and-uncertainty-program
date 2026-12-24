@@ -3,9 +3,9 @@
 
 # 📘 Bloque 70 — Impacto social y salud
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 20 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 41 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-20-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-41-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -136,7 +136,7 @@ Entre las dos fases hay un salto de enfoque. En la primera aprendes qué hay y q
 | [B70-C35 — Comunicación no estigmatizante](B70-C35.md) | 📝 ficha (por desarrollar) | B66, B68 |
 <!-- clases:fin -->
 
-Las clases de este bloque son fichas de temario revisado y desarrollo pendiente. Todavía no están redactadas como lecciones completas. Solo cinco clases de todo el programa, B01-C01, C03, C05, C07 y C09, están desarrolladas, y ninguna se considera completa sin revisión humana independiente. Esta guía te sirve para estudiar el tema mientras tanto y para saber qué esperar de cada ficha.
+Las clases de este bloque son fichas de temario revisado y desarrollo pendiente. Todavía no están redactadas como lecciones completas. El estado de cada clase figura en la tabla de clases de la guía del bloque y el de todo el programa en el [estado del programa](../../docs/status.md); ninguna se considera completa sin revisión humana independiente. Esta guía te sirve para estudiar el tema mientras tanto y para saber qué esperar de cada ficha.
 
 ## Clase por clase
 
@@ -543,7 +543,7 @@ Puedes dar el bloque por cerrado cuando se cumplan estas condiciones a la vez. H
 
 Como prueba final, intenta lo siguiente. Explica con tus palabras la diferencia entre riesgo, daño y trastorno. Calcula qué parte de un ingreso representa una pérdida dada. Construye la tabla de un cribado con sensibilidad, especificidad y prevalencia dadas y calcula su valor predictivo positivo. Estima un efecto con diferencia de diferencias y menciona el supuesto que lo sostiene. Reescribe un titular sensacionalista de modo que informe y oriente sin estigmatizar. Y describe cómo buscarías ayuda confiable en tu jurisdicción.
 
-Una nota sobre el estado del proyecto. Las clases de este bloque son fichas de temario revisado con desarrollo pendiente. Esta guía cierra el temario, pero no certifica que las clases estén completas: solo B01-C01, C03, C05, C07 y C09 están desarrolladas, y ninguna se considera completa sin una revisión humana independiente.
+Una nota sobre el estado del proyecto. Las clases de este bloque son fichas de temario revisado con desarrollo pendiente. El estado de cada clase figura en la tabla de clases de la guía del bloque y el de todo el programa en el [estado del programa](../../docs/status.md); ninguna se considera completa sin revisión humana independiente.
 
 ## Referencias
 

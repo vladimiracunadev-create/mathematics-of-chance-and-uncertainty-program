@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" role="img" font-family="sans-serif">
+<title>Cómo se elige el tramo</title>
+<desc>Recta de consumo partida en tres intervalos, cada uno con su fórmula de cobro.</desc>
+<rect width="1000" height="560" fill="#fdf8ee"/>
+<text x="500.0" y="45.0" text-anchor="middle" font-size="21" fill="#1f2430" font-weight="bold">Primero se ubica x en la recta; después se aplica una sola fórmula</text>
+<polyline points="60.0,150.0 940.0,150.0" fill="none" stroke="#1f2430" stroke-width="3"/>
+<circle cx="60.0" cy="150.0" r="7" fill="#1f2430" stroke="#1f2430" stroke-width="3"/>
+<circle cx="360.0" cy="150.0" r="7" fill="#1f2430" stroke="#1f2430" stroke-width="3"/>
+<circle cx="660.0" cy="150.0" r="7" fill="#1f2430" stroke="#1f2430" stroke-width="3"/>
+<polyline points="925.0,141.0 940.0,150.0 925.0,159.0" fill="none" stroke="#1f2430" stroke-width="3"/>
+<text x="60.0" y="190.0" text-anchor="middle" font-size="18" fill="#1f2430">0</text>
+<text x="360.0" y="190.0" text-anchor="middle" font-size="18" fill="#1f2430">10</text>
+<text x="660.0" y="190.0" text-anchor="middle" font-size="18" fill="#1f2430">25</text>
+<text x="930.0" y="190.0" text-anchor="middle" font-size="18" fill="#1f2430">x (m³)</text>
+<polyline points="200.0,160.0 200.0,240.0" fill="none" stroke="#1d4e89" stroke-width="2"/>
+<polygon points="200.0,240.0 205.2,229.2 194.8,229.2" fill="#1d4e89"/>
+<rect x="68" y="250" width="270" height="170" rx="6" fill="#ffffff" stroke="#1d4e89" stroke-width="2"/>
+<text x="203.0" y="290.0" text-anchor="middle" font-size="20" fill="#1d4e89" font-weight="bold">0 ≤ x ≤ 10</text>
+<text x="203.0" y="345.0" text-anchor="middle" font-size="18" fill="#1f2430">3000 + 500x</text>
+<text x="203.0" y="395.0" text-anchor="middle" font-size="16" fill="#1f2430">termina en 8000</text>
+<polyline points="500.0,160.0 500.0,240.0" fill="none" stroke="#1f6f43" stroke-width="2"/>
+<polygon points="500.0,240.0 505.2,229.2 494.8,229.2" fill="#1f6f43"/>
+<rect x="368" y="250" width="270" height="170" rx="6" fill="#ffffff" stroke="#1f6f43" stroke-width="2"/>
+<text x="503.0" y="290.0" text-anchor="middle" font-size="20" fill="#1f6f43" font-weight="bold">10 &lt; x ≤ 25</text>
+<text x="503.0" y="345.0" text-anchor="middle" font-size="18" fill="#1f2430">8000 + 800(x − 10)</text>
+<text x="503.0" y="395.0" text-anchor="middle" font-size="16" fill="#1f2430">termina en 20 000</text>
+<polyline points="800.0,160.0 800.0,240.0" fill="none" stroke="#a23b0c" stroke-width="2"/>
+<polygon points="800.0,240.0 805.2,229.2 794.8,229.2" fill="#a23b0c"/>
+<rect x="668" y="250" width="270" height="170" rx="6" fill="#ffffff" stroke="#a23b0c" stroke-width="2"/>
+<text x="803.0" y="290.0" text-anchor="middle" font-size="20" fill="#a23b0c" font-weight="bold">x &gt; 25</text>
+<text x="803.0" y="345.0" text-anchor="middle" font-size="18" fill="#1f2430">20 000 + 1200(x − 25)</text>
+<text x="803.0" y="395.0" text-anchor="middle" font-size="16" fill="#1f2430">sigue creciendo</text>
+<text x="500.0" y="485.0" text-anchor="middle" font-size="18" fill="#1f2430">Cada frontera pertenece a un solo tramo: 10 al primero y 25 al segundo.</text>
+<text x="500.0" y="520.0" text-anchor="middle" font-size="18" fill="#1f2430">Sin huecos ni solapes en el dominio x ≥ 0.</text>
+</svg>

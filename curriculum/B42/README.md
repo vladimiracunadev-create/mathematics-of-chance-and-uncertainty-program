@@ -3,9 +3,9 @@
 
 # 📘 Bloque 42 — Loterías de Chile
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 20 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 41 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-20-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-41-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -41,7 +41,7 @@ Por eso el bloque trabaja sobre todo con métodos. ¿Cómo se lee una norma? ¿Q
 
 Una advertencia de honestidad, que repetiremos a lo largo del texto. Este documento no afirma fechas, cifras, premios, nombres ni contenidos de normas concretas, salvo que sean universalmente conocidos y seguros. Todo lo demás debe comprobarse con una fuente primaria y con su vigencia. Cuando aquí aparece un número, es de un caso ficticio y se dice expresamente. Y nada de lo escrito es una recomendación de apuesta, ni asesoría jurídica, financiera o tributaria.
 
-El estado real del trabajo también importa. El temario de las veintisiete clases está revisado, pero las clases de este bloque son fichas por desarrollar. De todo el programa, solo cinco clases del bloque B01 (C01, C03, C05, C07 y C09) están desarrolladas por completo. Esta guía explica lo que se estudiará, no sustituye a clases que aún no existen, y ninguna de ellas ha pasado por una revisión humana independiente.
+El estado real del trabajo también importa. El temario de las veintisiete clases está revisado, pero las clases de este bloque son fichas por desarrollar. El estado de cada clase figura en la tabla de clases de la guía del bloque y el de todo el programa en el [estado del programa](../../docs/status.md); ninguna se considera completa sin revisión humana independiente. Esta guía explica lo que se estudiará, no sustituye a clases que aún no existen, y ninguna de ellas ha pasado por una revisión humana independiente.
 
 Una última aclaración sobre el tono. El tema toca dinero, azar y derecho, tres terrenos donde es fácil dejarse llevar por la anécdota. Aquí se hace lo contrario. Se mira el sistema con calma, se anota cada dato con su fuente y se acepta con naturalidad decir «esto no lo sé todavía». Esa humildad no es debilidad. Es la mejor herramienta de quien analiza.
 

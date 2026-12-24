@@ -3,9 +3,9 @@
 
 # 📘 Bloque 59 — eSports y virtuales
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 20 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 41 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-20-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-41-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -41,7 +41,7 @@ Los contenidos se agrupan en cuatro familias. La primera mira la competición co
 
 Verás pocas fórmulas nuevas. Casi todas las herramientas matemáticas vienen de bloques anteriores, y aquí se usan en un terreno concreto. Lo nuevo es la manera de preguntar. Cuando alguien afirma que «este personaje está roto» o que «este simulador es justo», la tarea es transformar la frase en algo que se pueda medir, y después medirlo con honestidad.
 
-Una advertencia sobre el estado del trabajo. El temario de las veinticuatro clases está revisado, pero ninguna de ellas está desarrollada todavía. Las únicas clases desarrolladas de todo el programa son B01-C01, C03, C05, C07 y C09. Lo que lees aquí es una guía de estudio que describe cada clase como una ficha por desarrollar. No es una clase terminada ni revisada por una persona ajena al proyecto.
+Una advertencia sobre el estado del trabajo. El temario de las veinticuatro clases está revisado, pero ninguna de ellas está desarrollada todavía. El estado de cada clase figura en la tabla de clases de la guía del bloque y el de todo el programa en el [estado del programa](../../docs/status.md); ninguna se considera completa sin revisión humana independiente. Lo que lees aquí es una guía de estudio que describe cada clase como una ficha por desarrollar. No es una clase terminada ni revisada por una persona ajena al proyecto.
 
 Un último aviso sobre los datos. Todos los números de esta guía son sintéticos o salen de cálculos que puedes repetir. Cuando mencionamos normas, mercados, cifras de industria o ejemplos de juegos concretos, lo hacemos de forma general. Cualquier dato real, como una fecha, un porcentaje oficial o el texto de una ley, debe verificarse en su fuente primaria y en su versión vigente.
 
@@ -150,7 +150,7 @@ La lectura de la figura es esta. En la competición humana el resultado nace de 
 
 ## Clase por clase
 
-Aquí se describe qué se estudia en cada clase. Cada descripción sigue el mismo guion: la pregunta que responde, la idea central, un ejemplo breve, lo que suele costar y con qué otras clases se conecta. Todas las clases de este bloque son fichas por desarrollar. Solo B01-C01, C03, C05, C07 y C09 están desarrolladas en el programa, y ninguna se considera completa sin una revisión humana independiente.
+Aquí se describe qué se estudia en cada clase. Cada descripción sigue el mismo guion: la pregunta que responde, la idea central, un ejemplo breve, lo que suele costar y con qué otras clases se conecta. Todas las clases de este bloque son fichas por desarrollar. El estado de cada clase figura en la tabla de clases de la guía del bloque y el de todo el programa en el [estado del programa](../../docs/status.md); ninguna se considera completa sin revisión humana independiente.
 
 ### B59-C01 — Reglas competitivas
 

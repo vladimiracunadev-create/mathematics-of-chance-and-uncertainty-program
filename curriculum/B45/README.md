@@ -3,9 +3,9 @@
 
 # 📘 Bloque 45 — Loterías de Asia y Oceanía
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 20 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 41 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-20-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-41-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -39,7 +39,7 @@ El bloque no es una guía para jugar ni una comparación de «dónde conviene».
 
 Hay una advertencia que conviene hacer desde el principio. En esta guía no encontrarás fechas de leyes, nombres de reguladores, cifras de ventas ni importes de premios de ningún país. No es una omisión descuidada: es una decisión de honestidad. Esos datos cambian, se publican en fuentes oficiales y deben consultarse allí, con su fecha de vigencia. Lo que sí encontrarás es la manera de buscarlos, de leerlos y de desconfiar de ellos con criterio. Los números de los ejemplos son ficticios y se han comprobado con código; no describen ningún país real.
 
-El estado del trabajo también merece claridad. El temario de las dieciséis clases está revisado, pero ninguna está todavía desarrollada: son fichas por desarrollar. Solo cinco clases de todo el programa, las de la aritmética básica del bloque B01 (C01, C03, C05, C07 y C09), están desarrolladas. Esta guía explica lo que se estudiará en cada clase de B45, y su redacción completa queda pendiente de una revisión humana independiente.
+El estado del trabajo también merece claridad. El temario de las dieciséis clases está revisado, pero ninguna está todavía desarrollada: son fichas por desarrollar. El estado de cada clase figura en la tabla de clases de la guía del bloque y el de todo el programa en el [estado del programa](../../docs/status.md); ninguna se considera completa sin revisión humana independiente. Esta guía explica lo que se estudiará en cada clase de B45, y su redacción completa queda pendiente de una revisión humana independiente.
 
 Una última idea para situarte. En este bloque el «cálculo» es sencillo, casi siempre fracciones, porcentajes y repartos. La dificultad está en otra parte: en no afirmar más de lo que sabes. Si al terminar sabes decir «esto está comprobado, esto es una interpretación y esto lo tengo que verificar», has aprendido lo más importante.
 

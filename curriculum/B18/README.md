@@ -3,9 +3,9 @@
 
 # 📘 Bloque 18 — Variables aleatorias
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 20 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 41 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-20-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-41-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -47,7 +47,7 @@ La justificación del bloque, tal como figura en el programa, es esta: las varia
 
 Este documento es una guía de estudio del bloque. Explica con calma lo que se estudia en cada clase, cómo se conectan entre sí y qué se espera que domines al final. Puedes leerlo entero como un pequeño libro o volver a una sección concreta cuando algo se resista. Los números de los ejemplos se han comprobado con código antes de escribirlos.
 
-Una advertencia honesta sobre el estado del trabajo. El bloque tiene veintisiete clases previstas, y todas ellas son por ahora fichas por desarrollar: el temario está revisado, pero ninguna clase de este bloque está desarrollada todavía. En todo el programa, las únicas clases desarrolladas son B01-C01, B01-C03, B01-C05, B01-C07 y B01-C09. Lo que lees aquí es la guía que explica el contenido; no debe leerse como si las clases ya estuvieran escritas ni revisadas por una persona ajena al proyecto.
+Una advertencia honesta sobre el estado del trabajo. El bloque tiene veintisiete clases previstas, y todas ellas son por ahora fichas por desarrollar: el temario está revisado, pero ninguna clase de este bloque está desarrollada todavía. El estado de cada clase figura en la tabla de clases de la guía del bloque y el de todo el programa en el [estado del programa](../../docs/status.md); ninguna se considera completa sin revisión humana independiente. Lo que lees aquí es la guía que explica el contenido; no debe leerse como si las clases ya estuvieran escritas ni revisadas por una persona ajena al proyecto.
 
 ## Por qué está en ese lugar de la ruta
 

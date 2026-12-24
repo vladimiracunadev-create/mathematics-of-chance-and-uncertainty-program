@@ -3,9 +3,9 @@
 
 # 📘 Bloque 103 — Banca nacional, internacional y gestión financiera
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 20 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 41 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-20-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-41-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -43,7 +43,7 @@ La tercera parte mira el orden en casa. Conciliar movimientos, auditar estados d
 
 Una advertencia honesta. Todos los casos de este bloque son **ficticios**. Los números sirven para razonar, no para decidir. Ninguna tasa, cobertura o norma se da por universal. Este bloque no es asesoría financiera, tributaria ni jurídica personalizada. No recomienda productos ni instituciones. Tampoco enseña a esquivar controles: la trazabilidad y la identificación del cliente protegen al sistema y a la propia persona. Cuando una decisión sea real, corresponde acudir a profesionales habilitados y leer los documentos oficiales vigentes.
 
-Un último aviso sobre el estado del material. Este temario está revisado. Las 37 clases del bloque son fichas por desarrollar: aún no tienen su desarrollo completo con ejercicios y laboratorios. En todo el programa solo B01-C01, B01-C03, B01-C05, B01-C07 y B01-C09 están desarrolladas. Esta guía te da el mapa, el vocabulario y el método para cuando lleguen.
+Un último aviso sobre el estado del material. Este temario está revisado. Las 37 clases del bloque son fichas por desarrollar: aún no tienen su desarrollo completo con ejercicios y laboratorios. El estado de cada clase figura en la tabla de clases de la guía del bloque y el de todo el programa en el [estado del programa](../../docs/status.md); ninguna se considera completa sin revisión humana independiente. Esta guía te da el mapa, el vocabulario y el método para cuando lleguen.
 
 ## Por qué está en ese lugar de la ruta
 
@@ -577,7 +577,7 @@ Considera el bloque cerrado cuando puedas cumplir, sin ayuda, estos puntos.
 - Reconocer por lo menos tres señales de alerta de fraude en una solicitud de transferencia.
 - Resolver la autoevaluación con al menos ocho aciertos y explicar los dos que falten.
 
-Un cierre honesto también incluye saber lo que no sabes: qué norma local aplica, qué cifra está vigente, qué producto concreto conviene. Eso se resuelve con fuentes primarias y con profesionales habilitados, no con esta guía. Recuerda que las clases son fichas por desarrollar: la guía te prepara el camino, pero no sustituye el desarrollo futuro con ejercicios revisados. Solo B01-C01, B01-C03, B01-C05, B01-C07 y B01-C09 están desarrolladas en todo el programa.
+Un cierre honesto también incluye saber lo que no sabes: qué norma local aplica, qué cifra está vigente, qué producto concreto conviene. Eso se resuelve con fuentes primarias y con profesionales habilitados, no con esta guía. Recuerda que las clases son fichas por desarrollar: la guía te prepara el camino, pero no sustituye el desarrollo futuro con ejercicios revisados. El estado de cada clase figura en la tabla de clases de la guía del bloque y el de todo el programa en el [estado del programa](../../docs/status.md); ninguna se considera completa sin revisión humana independiente.
 
 ## Referencias
 

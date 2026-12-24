@@ -3,9 +3,9 @@
 
 # 📘 Bloque 106 — Seguridad personal, estafas, familia y continuidad patrimonial
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 20 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 41 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-20-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-41-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -39,7 +39,7 @@ Por eso el bloque mezcla cinco mundos. El mundo físico: la casa, los desplazami
 
 Una advertencia de honestidad antes de seguir. Esto es una guía de estudio con conceptos y razonamiento. No es asesoría jurídica, financiera, tributaria ni de seguridad personalizada. Ninguna tasa, cobertura o norma se presume universal: depende del país, de la fecha y del texto vigente. Cuando un asunto exija decisiones reales, la recomendación constante del bloque es acudir a profesionales habilitados y a las autoridades competentes.
 
-Otra advertencia sobre el estado del trabajo. El temario de las 41 clases está revisado, pero solo cinco clases de todo el programa están desarrolladas por completo (B01-C01, C03, C05, C07 y C09). Las 41 clases de este bloque son fichas por desarrollar. Aquí encontrarás lo que se estudiará en cada una, explicado con calma, pero no la clase terminada ni revisada por una persona independiente.
+Otra advertencia sobre el estado del trabajo. El estado de cada clase figura en la tabla de clases de la guía del bloque y el de todo el programa en el [estado del programa](../../docs/status.md); ninguna se considera completa sin revisión humana independiente. Las 41 clases de este bloque son fichas por desarrollar. Aquí encontrarás lo que se estudiará en cada una, explicado con calma, pero no la clase terminada ni revisada por una persona independiente.
 
 El tono será cercano y práctico. Verás pocas fórmulas y las que aparezcan se explican símbolo a símbolo. Los números de los ejemplos se han comprobado con código. Son ilustrativos, no datos del mundo real: sirven para entender un razonamiento, no para predecir lo que te ocurrirá.
 

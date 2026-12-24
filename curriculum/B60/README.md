@@ -3,9 +3,9 @@
 
 # 📘 Bloque 60 — Mercados de predicción
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 20 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 41 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-20-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-41-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -39,7 +39,7 @@ Es un tema que mezcla probabilidad, economía y diseño de reglas. De la probabi
 
 Conviene dejar clara la postura del programa desde el principio. Esto es un curso de análisis, no una invitación a participar en ningún mercado. No hay recomendaciones de compra ni de venta, no hay instrucciones para operar y no se conecta con ninguna plataforma real. Todos los libros de órdenes, precios y resultados de la guía son sintéticos, inventados para poder calcular y comprobar. Cuando se habla de regulación, el bloque enseña a leer una norma y a distinguir jurisdicciones, no a afirmar qué está permitido en un lugar concreto.
 
-También conviene decir con honestidad en qué estado está el trabajo. El temario de las veinticinco clases está revisado, pero cada una de ellas es todavía una ficha por desarrollar. Solo las clases B01-C01, B01-C03, B01-C05, B01-C07 y B01-C09, del primer bloque, están desarrolladas por completo. Lo que lees aquí es una guía de estudio que explica lo que se verá, cómo se conecta y cómo se aprende, no una clase terminada ni revisada por una persona independiente.
+También conviene decir con honestidad en qué estado está el trabajo. El temario de las veinticinco clases está revisado, pero cada una de ellas es todavía una ficha por desarrollar. El estado de cada clase figura en la tabla de clases de la guía del bloque y el de todo el programa en el [estado del programa](../../docs/status.md); ninguna se considera completa sin revisión humana independiente. Lo que lees aquí es una guía de estudio que explica lo que se verá, cómo se conecta y cómo se aprende, no una clase terminada ni revisada por una persona independiente.
 
 Una última aclaración antes de seguir. Nada de lo que se explica convierte a nadie en alguien capaz de «ganarle» a un mercado. Si los precios de un mercado incorporan bien la información, ganar sistemáticamente es difícil; si no la incorporan, hay que saber por qué y a qué coste. Entender esa tensión es justo el objetivo del bloque.
 
