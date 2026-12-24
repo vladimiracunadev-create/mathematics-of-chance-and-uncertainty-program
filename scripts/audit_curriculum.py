@@ -29,7 +29,7 @@ def prose(text):
     text = strip_fences(text)
     text = re.sub(r'(?im)^#{1,6}\s+(referencias|bibliograf[ií]a|fuentes)(?:\s.*)?\n[\s\S]*', '', text)
     text = re.sub(r'\$\$[\s\S]*?\$\$|\$[^\n$]*\$|`[^`\n]*`', '', text)
-    text = re.sub(r'!\[[^\]]*\]\([^)]*\)|<[^>]*>|https?://\S+', '', text)
+    text = re.sub(r'!\[[^\]]*\]\([^)]*\)|<!--[\s\S]*?-->|</?[a-zA-Z][^<>\n]*>|https?://\S+', '', text)
     text = re.sub(r'\[([^\]]+)\]\([^)]*\)', r'\1', text)
     text = '\n'.join(line for line in text.splitlines() if not line.lstrip().startswith(('#', '|', '>', 'Estado:', 'Licencia:')))
     return text

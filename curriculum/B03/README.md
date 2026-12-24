@@ -3,9 +3,9 @@
 
 # 📘 Bloque 03 — Funciones y cálculo
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 41 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 69 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-41-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-69-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -41,7 +41,7 @@ El bloque tiene veintiocho clases. Empieza con las funciones en sí: su dominio,
 
 La justificación del bloque en el programa es concreta: el cálculo requiere una cadena de conceptos y una introducción multivariable que será usada en optimización. Dicho sin rodeos, si más adelante quieres entender cómo una máquina «aprende» ajustando números, o cómo se calcula una esperanza como un área, necesitas estas herramientas.
 
-Una advertencia de honestidad sobre el estado del material. El temario de las veintiocho clases está revisado, pero las clases de este bloque son fichas por desarrollar: todavía no están escritas. El estado de cada clase figura en la tabla de clases de la guía del bloque y el de todo el programa en el [estado del programa](../../docs/status.md); ninguna se considera completa sin revisión humana independiente. Esta guía, en cambio, sí está redactada completa: explica el contenido de todo el bloque para que sepas qué vas a estudiar y cómo encaja.
+Una advertencia de honestidad sobre el estado del material. Las clases de este bloque están desarrolladas, cada una con diagramas, ejercicios resueltos y fuentes; ninguna se considera completa sin una revisión humana independiente. El estado de cada clase figura en la tabla de clases de la guía del bloque y el de todo el programa en el [estado del programa](../../docs/status.md); ninguna se considera completa sin revisión humana independiente. Esta guía, en cambio, sí está redactada completa: explica el contenido de todo el bloque para que sepas qué vas a estudiar y cómo encaja.
 
 ## Por qué está en ese lugar de la ruta
 
@@ -112,39 +112,39 @@ En la parte izquierda, la secante naranja une los puntos de abscisa 0,5 y 1, y t
 <!-- clases:inicio -->
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
-| [B03-C01 — Dominio](B03-C01.md) | 📝 ficha (por desarrollar) | B02 |
-| [B03-C03 — Composición](B03-C03.md) | 📝 ficha (por desarrollar) | B02 |
-| [B03-C05 — Inversa](B03-C05.md) | 📝 ficha (por desarrollar) | B02 |
-| [B03-C07 — Límites](B03-C07.md) | 📝 ficha (por desarrollar) | B02 |
-| [B03-C09 — Continuidad](B03-C09.md) | 📝 ficha (por desarrollar) | B02 |
-| [B03-C11 — Derivada](B03-C11.md) | 📝 ficha (por desarrollar) | B02 |
-| [B03-C13 — Integral](B03-C13.md) | 📝 ficha (por desarrollar) | B02 |
-| [B03-C15 — Series](B03-C15.md) | 📝 ficha (por desarrollar) | B02 |
-| [B03-C17 — Taylor](B03-C17.md) | 📝 ficha (por desarrollar) | B02 |
-| [B03-C19 — Optimización univariada](B03-C19.md) | 📝 ficha (por desarrollar) | B02 |
-| [B03-C21 — Gráficas y transformaciones](B03-C21.md) | 📝 ficha (por desarrollar) | B02 |
-| [B03-C22 — Sucesiones y límites de sucesiones](B03-C22.md) | 📝 ficha (por desarrollar) | B02 |
-| [B03-C23 — Límites laterales e infinitos](B03-C23.md) | 📝 ficha (por desarrollar) | B02 |
-| [B03-C24 — Teorema del valor intermedio](B03-C24.md) | 📝 ficha (por desarrollar) | B02 |
-| [B03-C25 — Reglas de derivación y cadena](B03-C25.md) | 📝 ficha (por desarrollar) | B02 |
-| [B03-C26 — Derivación implícita](B03-C26.md) | 📝 ficha (por desarrollar) | B02 |
-| [B03-C27 — Teorema del valor medio](B03-C27.md) | 📝 ficha (por desarrollar) | B02 |
-| [B03-C28 — Extremos y concavidad](B03-C28.md) | 📝 ficha (por desarrollar) | B02 |
-| [B03-C29 — Integral de Riemann](B03-C29.md) | 📝 ficha (por desarrollar) | B02 |
-| [B03-C30 — Teorema fundamental del cálculo](B03-C30.md) | 📝 ficha (por desarrollar) | B02 |
-| [B03-C31 — Integración por sustitución y partes](B03-C31.md) | 📝 ficha (por desarrollar) | B02 |
-| [B03-C32 — Integrales impropias](B03-C32.md) | 📝 ficha (por desarrollar) | B02 |
-| [B03-C33 — Series de potencias y radio de convergencia](B03-C33.md) | 📝 ficha (por desarrollar) | B02 |
-| [B03-C34 — Funciones multivariables](B03-C34.md) | 📝 ficha (por desarrollar) | B02 |
-| [B03-C35 — Derivadas parciales y gradiente](B03-C35.md) | 📝 ficha (por desarrollar) | B02 |
-| [B03-C36 — Hessiano y aproximación local](B03-C36.md) | 📝 ficha (por desarrollar) | B02 |
-| [B03-C37 — Integración múltiple](B03-C37.md) | 📝 ficha (por desarrollar) | B02 |
-| [B03-C38 — Jacobianos y cambios de variables](B03-C38.md) | 📝 ficha (por desarrollar) | B02 |
+| [B03-C01 — Dominio](B03-C01.md) | ✅ desarrollada | B02 |
+| [B03-C03 — Composición](B03-C03.md) | ✅ desarrollada | B02 |
+| [B03-C05 — Inversa](B03-C05.md) | ✅ desarrollada | B02 |
+| [B03-C07 — Límites](B03-C07.md) | ✅ desarrollada | B02 |
+| [B03-C09 — Continuidad](B03-C09.md) | ✅ desarrollada | B02 |
+| [B03-C11 — Derivada](B03-C11.md) | ✅ desarrollada | B02 |
+| [B03-C13 — Integral](B03-C13.md) | ✅ desarrollada | B02 |
+| [B03-C15 — Series](B03-C15.md) | ✅ desarrollada | B02 |
+| [B03-C17 — Taylor](B03-C17.md) | ✅ desarrollada | B02 |
+| [B03-C19 — Optimización univariada](B03-C19.md) | ✅ desarrollada | B02 |
+| [B03-C21 — Gráficas y transformaciones](B03-C21.md) | ✅ desarrollada | B02 |
+| [B03-C22 — Sucesiones y límites de sucesiones](B03-C22.md) | ✅ desarrollada | B02 |
+| [B03-C23 — Límites laterales e infinitos](B03-C23.md) | ✅ desarrollada | B02 |
+| [B03-C24 — Teorema del valor intermedio](B03-C24.md) | ✅ desarrollada | B02 |
+| [B03-C25 — Reglas de derivación y cadena](B03-C25.md) | ✅ desarrollada | B02 |
+| [B03-C26 — Derivación implícita](B03-C26.md) | ✅ desarrollada | B02 |
+| [B03-C27 — Teorema del valor medio](B03-C27.md) | ✅ desarrollada | B02 |
+| [B03-C28 — Extremos y concavidad](B03-C28.md) | ✅ desarrollada | B02 |
+| [B03-C29 — Integral de Riemann](B03-C29.md) | ✅ desarrollada | B02 |
+| [B03-C30 — Teorema fundamental del cálculo](B03-C30.md) | ✅ desarrollada | B02 |
+| [B03-C31 — Integración por sustitución y partes](B03-C31.md) | ✅ desarrollada | B02 |
+| [B03-C32 — Integrales impropias](B03-C32.md) | ✅ desarrollada | B02 |
+| [B03-C33 — Series de potencias y radio de convergencia](B03-C33.md) | ✅ desarrollada | B02 |
+| [B03-C34 — Funciones multivariables](B03-C34.md) | ✅ desarrollada | B02 |
+| [B03-C35 — Derivadas parciales y gradiente](B03-C35.md) | ✅ desarrollada | B02 |
+| [B03-C36 — Hessiano y aproximación local](B03-C36.md) | ✅ desarrollada | B02 |
+| [B03-C37 — Integración múltiple](B03-C37.md) | ✅ desarrollada | B02 |
+| [B03-C38 — Jacobianos y cambios de variables](B03-C38.md) | ✅ desarrollada | B02 |
 <!-- clases:fin -->
 
 ## Clase por clase
 
-Cada ficha describe qué se estudia, no que la clase ya esté escrita. Las veintiocho clases de este bloque son fichas por desarrollar. Se presentan en el orden de la secuencia de estudio, y cada una indica con qué otras se conecta.
+Se presentan en el orden de la secuencia de estudio, y cada una indica con qué otras se conecta.
 
 ### B03-C01 — Dominio
 
@@ -619,7 +619,7 @@ Por último, un límite de alcance: este bloque no cubre ecuaciones diferenciale
 
 Sigue la secuencia de la tabla de clases, sin saltarte la primera fase. Aunque hayas visto derivadas antes, repasar dominio, composición y límites con calma te ahorrará errores después.
 
-Dedica cada sesión a una sola idea. Un buen ritmo es leer la ficha de la clase, resolver a mano dos o tres ejercicios y comprobar con una pequeña comprobación numérica. Si trabajas con Python, usa una función auxiliar que calcule diferencias finitas y compara con tu derivada exacta; si coinciden en cuatro cifras, lo más probable es que estés bien.
+Dedica cada sesión a una sola idea. Un buen ritmo es leer la clase, resolver a mano dos o tres ejercicios y comprobar con una pequeña comprobación numérica. Si trabajas con Python, usa una función auxiliar que calcule diferencias finitas y compara con tu derivada exacta; si coinciden en cuatro cifras, lo más probable es que estés bien.
 
 Dibuja siempre. Una gráfica aproximada de la función, de su derivada y del área en juego da una comprobación visual inmediata. Si tu derivada es positiva donde la función baja, hay un error.
 
@@ -640,7 +640,7 @@ Puedes dar el bloque por cerrado cuando cumplas estas condiciones.
 - Calculas un gradiente y un hessiano, y clasificas un punto crítico de una función de dos variables.
 - Has contestado la autoevaluación con al menos el 80 % de aciertos y entiendes las respuestas que fallaste.
 
-Este criterio es de autoevaluación. El programa no declara una clase «completa» sin una revisión humana independiente, y las fichas del bloque siguen por desarrollar. Dar por cerrado el bloque significa estar listo para continuar, no que el material esté terminado.
+Este criterio es de autoevaluación. Dar por cerrado el bloque significa estar listo para continuar, no que el material esté terminado.
 
 ## Referencias
 

@@ -50,6 +50,10 @@ class ValidateLesson(unittest.TestCase):
         self.assertTrue(any('referencias' in e for e in self.run_case(refs=2)))
         self.assertTrue(any('licencia' in e for e in self.run_case(lic=False)))
 
+    def test_comparisons_are_not_stripped_as_html(self):
+        from scripts.audit_curriculum import count_words
+        self.assertEqual(count_words('si a < b\nentonces esto cuenta\ny c > d'), 9)
+
     def test_duplication(self):
         s = 'Esta oración larga se repite de forma artificial muchas veces. '
         self.assertGreater(duplication_ratio(s * 20), 0.5)
