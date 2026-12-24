@@ -3,9 +3,9 @@
 
 # 📘 Bloque 08 — Grafos
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 162 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 186 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-162-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-186-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -41,7 +41,7 @@ La justificación del bloque dentro del programa es breve: modelar relaciones, r
 
 Un grafo también es la forma más cómoda de hablar de probabilidad sin números. Un torneo, una cadena de decisiones o un sistema de dependencias entre eventos se ven mejor dibujados. Cuando el programa llegue al conteo y a la probabilidad, los grafos aparecerán como mapas de posibilidades, y los grafos aleatorios mostrarán cómo el azar entra en las propias redes.
 
-Una advertencia sobre el estado del trabajo. El temario de las veinticuatro clases está revisado, pero ninguna está todavía desarrollada: son fichas por desarrollar. El estado de cada clase figura en la tabla de clases de la guía del bloque y el de todo el programa en el [estado del programa](../../docs/status.md); ninguna se considera completa sin revisión humana independiente. Todo lo que lees aquí es una guía de estudio del bloque: explica lo que se estudiará y cómo se conecta, pero no equivale a una clase terminada ni revisada por una persona ajena al proyecto.
+Una advertencia sobre el estado del trabajo. Las clases de este bloque están desarrolladas, cada una con diagramas, ejercicios resueltos y fuentes; ninguna se considera completa sin una revisión humana independiente. El estado de cada clase figura en la tabla de clases de la guía del bloque y el de todo el programa en el [estado del programa](../../docs/status.md); ninguna se considera completa sin revisión humana independiente. Todo lo que lees aquí es una guía de estudio del bloque: explica lo que se estudiará y cómo se conecta, pero no equivale a una clase terminada ni revisada por una persona ajena al proyecto.
 
 ## Por qué está en ese lugar de la ruta
 
@@ -117,35 +117,35 @@ La segunda figura muestra una red de flujo diminuta, con una fuente $s$, un dest
 <!-- clases:inicio -->
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
-| [B08-C01 — Vértices](B08-C01.md) | 📝 ficha (por desarrollar) | B06 |
-| [B08-C03 — Aristas](B08-C03.md) | 📝 ficha (por desarrollar) | B06 |
-| [B08-C05 — Caminos](B08-C05.md) | 📝 ficha (por desarrollar) | B06 |
-| [B08-C07 — Conectividad](B08-C07.md) | 📝 ficha (por desarrollar) | B06 |
-| [B08-C09 — Árboles](B08-C09.md) | 📝 ficha (por desarrollar) | B06 |
-| [B08-C11 — Grafos bipartitos](B08-C11.md) | 📝 ficha (por desarrollar) | B06 |
-| [B08-C13 — Coloreo](B08-C13.md) | 📝 ficha (por desarrollar) | B06 |
-| [B08-C15 — Flujos](B08-C15.md) | 📝 ficha (por desarrollar) | B06 |
-| [B08-C17 — Emparejamiento](B08-C17.md) | 📝 ficha (por desarrollar) | B06 |
-| [B08-C19 — Hipergrafos](B08-C19.md) | 📝 ficha (por desarrollar) | B06 |
-| [B08-C21 — Grafos dirigidos y ponderados](B08-C21.md) | 📝 ficha (por desarrollar) | B06 |
-| [B08-C22 — Matrices de adyacencia e incidencia](B08-C22.md) | 📝 ficha (por desarrollar) | B06 |
-| [B08-C23 — BFS y DFS](B08-C23.md) | 📝 ficha (por desarrollar) | B06 |
-| [B08-C24 — Distancias y caminos mínimos](B08-C24.md) | 📝 ficha (por desarrollar) | B06 |
-| [B08-C25 — Árboles generadores](B08-C25.md) | 📝 ficha (por desarrollar) | B06 |
-| [B08-C26 — DAG y orden topológico](B08-C26.md) | 📝 ficha (por desarrollar) | B06 |
-| [B08-C27 — Ciclos eulerianos y hamiltonianos](B08-C27.md) | 📝 ficha (por desarrollar) | B06 |
-| [B08-C28 — Componentes fuertemente conexas](B08-C28.md) | 📝 ficha (por desarrollar) | B06 |
-| [B08-C29 — Cortes y conectividad](B08-C29.md) | 📝 ficha (por desarrollar) | B06 |
-| [B08-C30 — Teorema flujo máximo corte mínimo](B08-C30.md) | 📝 ficha (por desarrollar) | B06 |
-| [B08-C31 — Teorema de Hall](B08-C31.md) | 📝 ficha (por desarrollar) | B06 |
-| [B08-C32 — Grafos aleatorios](B08-C32.md) | 📝 ficha (por desarrollar) | B06 |
-| [B08-C33 — Redes de dependencias curriculares](B08-C33.md) | 📝 ficha (por desarrollar) | B06 |
-| [B08-C34 — Complejidad de coloreo](B08-C34.md) | 📝 ficha (por desarrollar) | B06 |
+| [B08-C01 — Vértices](B08-C01.md) | ✅ desarrollada | B06 |
+| [B08-C03 — Aristas](B08-C03.md) | ✅ desarrollada | B06 |
+| [B08-C05 — Caminos](B08-C05.md) | ✅ desarrollada | B06 |
+| [B08-C07 — Conectividad](B08-C07.md) | ✅ desarrollada | B06 |
+| [B08-C09 — Árboles](B08-C09.md) | ✅ desarrollada | B06 |
+| [B08-C11 — Grafos bipartitos](B08-C11.md) | ✅ desarrollada | B06 |
+| [B08-C13 — Coloreo](B08-C13.md) | ✅ desarrollada | B06 |
+| [B08-C15 — Flujos](B08-C15.md) | ✅ desarrollada | B06 |
+| [B08-C17 — Emparejamiento](B08-C17.md) | ✅ desarrollada | B06 |
+| [B08-C19 — Hipergrafos](B08-C19.md) | ✅ desarrollada | B06 |
+| [B08-C21 — Grafos dirigidos y ponderados](B08-C21.md) | ✅ desarrollada | B06 |
+| [B08-C22 — Matrices de adyacencia e incidencia](B08-C22.md) | ✅ desarrollada | B06 |
+| [B08-C23 — BFS y DFS](B08-C23.md) | ✅ desarrollada | B06 |
+| [B08-C24 — Distancias y caminos mínimos](B08-C24.md) | ✅ desarrollada | B06 |
+| [B08-C25 — Árboles generadores](B08-C25.md) | ✅ desarrollada | B06 |
+| [B08-C26 — DAG y orden topológico](B08-C26.md) | ✅ desarrollada | B06 |
+| [B08-C27 — Ciclos eulerianos y hamiltonianos](B08-C27.md) | ✅ desarrollada | B06 |
+| [B08-C28 — Componentes fuertemente conexas](B08-C28.md) | ✅ desarrollada | B06 |
+| [B08-C29 — Cortes y conectividad](B08-C29.md) | ✅ desarrollada | B06 |
+| [B08-C30 — Teorema flujo máximo corte mínimo](B08-C30.md) | ✅ desarrollada | B06 |
+| [B08-C31 — Teorema de Hall](B08-C31.md) | ✅ desarrollada | B06 |
+| [B08-C32 — Grafos aleatorios](B08-C32.md) | ✅ desarrollada | B06 |
+| [B08-C33 — Redes de dependencias curriculares](B08-C33.md) | ✅ desarrollada | B06 |
+| [B08-C34 — Complejidad de coloreo](B08-C34.md) | ✅ desarrollada | B06 |
 <!-- clases:fin -->
 
 ## Clase por clase
 
-Aquí se describe lo que se estudia en cada clase. Cada descripción sigue el mismo guion: la pregunta que responde, la idea central, un ejemplo breve, lo que suele costar y con qué otras clases se conecta. Ninguna clase de este bloque está desarrollada todavía; son fichas de temario revisado cuyo desarrollo está pendiente, y la tabla anterior lo refleja.
+Aquí se describe lo que se estudia en cada clase. Cada descripción sigue el mismo guion: la pregunta que responde, la idea central, un ejemplo breve, lo que suele costar y con qué otras clases se conecta.
 
 ### B08-C01 — Vértices
 
@@ -537,7 +537,7 @@ El tercer límite es el de los datos reales. Las redes reales son grandes, ruido
 
 Hay además un debate de enseñanza. Algunos defienden empezar por los algoritmos y las aplicaciones, porque motivan. Otros prefieren las demostraciones, porque fijan el significado. Este bloque intenta mantener las dos cosas a la vez: cada algoritmo va acompañado de la razón por la que funciona.
 
-Por último, un límite de honestidad. Las clases de este bloque son fichas por desarrollar. Los ejemplos de esta guía son pequeños, inventados y comprobados, y no pretenden ser un tratamiento completo. Cualquier dato histórico o resultado que quieras citar debe verificarse en una fuente primaria. Los casos con personas, páginas web o carreras son ficticios o ilustrativos, y no sustituyen a una auditoría de datos reales.
+Por último, un límite de honestidad. Los ejemplos de esta guía son pequeños, inventados y comprobados, y no pretenden ser un tratamiento completo. Cualquier dato histórico o resultado que quieras citar debe verificarse en una fuente primaria. Los casos con personas, páginas web o carreras son ficticios o ilustrativos, y no sustituyen a una auditoría de datos reales.
 
 ## Cómo estudiar el bloque
 

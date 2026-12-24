@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif" role="img">
+<title>Por qué un peso negativo engaña a Dijkstra</title>
+<desc>Tres vértices dirigidos donde un arco de peso negativo crea un camino más barato a un vértice ya fijado.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="22" fill="#1f2933" text-anchor="middle" font-weight="bold">Por qué un peso negativo engaña a Dijkstra</text>
+<line x1="180.9" y1="251.7" x2="479.5" y2="171.0" stroke="#1f2933" stroke-width="3"/><polygon points="489.1,168.3 478.4,178.5 474.7,165.0" fill="#1f2933"/>
+<line x1="179.9" y1="271.3" x2="480.7" y2="385.1" stroke="#1f2933" stroke-width="3"/><polygon points="490.1,388.7 475.4,390.6 480.4,377.5" fill="#1f2933"/>
+<line x1="520.0" y1="368.0" x2="520.0" y2="202.0" stroke="#b91c1c" stroke-width="4"/><polygon points="520.0,192.0 527.0,205.0 513.0,205.0" fill="#b91c1c"/>
+<rect x="316.0" y="197" width="28" height="26" rx="6" fill="#f8fafc" stroke="#1f2933" stroke-width="1"/><text x="330" y="216" font-size="16" fill="#1f2933" text-anchor="middle">2</text>
+<rect x="316.0" y="317" width="28" height="26" rx="6" fill="#f8fafc" stroke="#1f2933" stroke-width="1"/><text x="330" y="336" font-size="16" fill="#1f2933" text-anchor="middle">5</text>
+<rect x="504.0" y="267" width="32" height="26" rx="6" fill="#f8fafc" stroke="#b91c1c" stroke-width="1"/><text x="520" y="286" font-size="16" fill="#b91c1c" text-anchor="middle">-4</text>
+<circle cx="150" cy="260" r="30" fill="#ffffff" stroke="#1d4ed8" stroke-width="3"/><text x="150" y="266" font-size="18" fill="#1f2933" text-anchor="middle" font-weight="bold">A</text>
+<circle cx="520" cy="160" r="30" fill="#ffffff" stroke="#1d4ed8" stroke-width="3"/><text x="520" y="166" font-size="18" fill="#1f2933" text-anchor="middle" font-weight="bold">B</text>
+<circle cx="520" cy="400" r="30" fill="#ffffff" stroke="#1d4ed8" stroke-width="3"/><text x="520" y="406" font-size="18" fill="#1f2933" text-anchor="middle" font-weight="bold">C</text>
+<text x="640" y="190" font-size="18" fill="#1f2933" text-anchor="start" font-weight="bold">Dijkstra fija B con 2</text>
+<text x="640" y="218" font-size="16" fill="#1f2933" text-anchor="start">antes de mirar C.</text>
+<text x="640" y="300" font-size="18" fill="#1f2933" text-anchor="start" font-weight="bold">Por A, C, B se llega con</text>
+<text x="640" y="328" font-size="18" fill="#b91c1c" text-anchor="start">5 - 4 = 1, que es menor.</text>
+<text x="500" y="500" font-size="18" fill="#1f2933" text-anchor="middle">La hipótesis que falla: «alargar un camino nunca lo abarata».</text>
+<text x="500" y="532" font-size="16" fill="#1f2933" text-anchor="middle">Bellman-Ford no la necesita y devuelve 1.</text>
+</svg>

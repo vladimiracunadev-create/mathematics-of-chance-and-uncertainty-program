@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Arco residual que deshace una decisión</title>
+<desc>Un primer camino bloquea la red; el arco inverso permite reorganizar y llegar a flujo dos.</desc>
+<rect x="0" y="0" width="1000" height="560" fill="#f8fafc"/>
+<rect x="30" y="95" width="440" height="360" rx="10" fill="#ffffff" stroke="#9aa5b1" stroke-width="2"/>
+<rect x="530" y="95" width="440" height="360" rx="10" fill="#ffffff" stroke="#9aa5b1" stroke-width="2"/>
+<line x1="102" y1="277" x2="228" y2="203" stroke="#2e7d4f" stroke-width="6"/>
+<polygon points="228,203 220,216 213,204" fill="#2e7d4f"/>
+<line x1="102" y1="303" x2="228" y2="377" stroke="#9aa5b1" stroke-width="3"/>
+<polygon points="228,377 213,376 220,364" fill="#9aa5b1"/>
+<line x1="250" y1="216" x2="250" y2="364" stroke="#2e7d4f" stroke-width="6"/>
+<polygon points="250,364 243,351 257,351" fill="#2e7d4f"/>
+<line x1="272" y1="203" x2="398" y2="277" stroke="#9aa5b1" stroke-width="3"/>
+<polygon points="398,277 383,276 390,264" fill="#9aa5b1"/>
+<line x1="272" y1="377" x2="398" y2="303" stroke="#2e7d4f" stroke-width="6"/>
+<polygon points="398,303 390,316 383,304" fill="#2e7d4f"/>
+<circle cx="80" cy="290" r="24" fill="#dbe9ff" stroke="#1f6feb" stroke-width="3"/>
+<circle cx="250" cy="190" r="24" fill="#dbe9ff" stroke="#1f6feb" stroke-width="3"/>
+<circle cx="250" cy="390" r="24" fill="#dbe9ff" stroke="#1f6feb" stroke-width="3"/>
+<circle cx="420" cy="290" r="24" fill="#dbe9ff" stroke="#1f6feb" stroke-width="3"/>
+<line x1="602" y1="277" x2="728" y2="203" stroke="#9aa5b1" stroke-width="3"/>
+<polygon points="728,203 720,216 713,204" fill="#9aa5b1"/>
+<line x1="602" y1="303" x2="728" y2="377" stroke="#2e7d4f" stroke-width="6"/>
+<polygon points="728,377 713,376 720,364" fill="#2e7d4f"/>
+<line x1="750" y1="364" x2="750" y2="216" stroke="#2e7d4f" stroke-width="6" stroke-dasharray="8 6"/>
+<polygon points="750,216 757,229 743,229" fill="#2e7d4f"/>
+<line x1="772" y1="203" x2="898" y2="277" stroke="#2e7d4f" stroke-width="6"/>
+<polygon points="898,277 883,276 890,264" fill="#2e7d4f"/>
+<line x1="772" y1="377" x2="898" y2="303" stroke="#9aa5b1" stroke-width="3"/>
+<polygon points="898,303 890,316 883,304" fill="#9aa5b1"/>
+<circle cx="580" cy="290" r="24" fill="#dbe9ff" stroke="#1f6feb" stroke-width="3"/>
+<circle cx="750" cy="190" r="24" fill="#dbe9ff" stroke="#1f6feb" stroke-width="3"/>
+<circle cx="750" cy="390" r="24" fill="#dbe9ff" stroke="#1f6feb" stroke-width="3"/>
+<circle cx="920" cy="290" r="24" fill="#dbe9ff" stroke="#1f6feb" stroke-width="3"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#1f2933" font-weight="bold">El arco residual permite arrepentirse</text>
+<text x="500" y="70" font-size="16" text-anchor="middle" fill="#1f2933" font-weight="normal">Todas las capacidades valen 1</text>
+<text x="250" y="130" font-size="18" text-anchor="middle" fill="#1f2933" font-weight="bold">Paso 1: s-a-b-t (valor 1)</text>
+<text x="80" y="296" font-size="18" text-anchor="middle" fill="#1f2933" font-weight="bold">s</text>
+<text x="250" y="196" font-size="18" text-anchor="middle" fill="#1f2933" font-weight="bold">a</text>
+<text x="250" y="396" font-size="18" text-anchor="middle" fill="#1f2933" font-weight="bold">b</text>
+<text x="420" y="296" font-size="18" text-anchor="middle" fill="#1f2933" font-weight="bold">t</text>
+<text x="750" y="130" font-size="18" text-anchor="middle" fill="#1f2933" font-weight="bold">Paso 2: s-b-a-t (valor 2)</text>
+<text x="580" y="296" font-size="18" text-anchor="middle" fill="#1f2933" font-weight="bold">s</text>
+<text x="750" y="196" font-size="18" text-anchor="middle" fill="#1f2933" font-weight="bold">a</text>
+<text x="750" y="396" font-size="18" text-anchor="middle" fill="#1f2933" font-weight="bold">b</text>
+<text x="920" y="296" font-size="18" text-anchor="middle" fill="#1f2933" font-weight="bold">t</text>
+<text x="500" y="495" font-size="18" text-anchor="middle" fill="#1f2933" font-weight="normal">En el paso 2, b-a es el arco residual (discontinuo) de a-b: cancela ese envío.</text>
+<text x="500" y="525" font-size="18" text-anchor="middle" fill="#1f2933" font-weight="normal">Resultado final: s-a-t y s-b-t, una unidad cada uno.</text>
+</svg>

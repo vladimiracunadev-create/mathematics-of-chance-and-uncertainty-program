@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif" role="img">
+<title>Grafo residual con un arco inverso</title>
+<desc>Capacidades residuales tras cinco unidades; el camino s b a t deshace una unidad del arco a b.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<rect x="740" y="120" width="235" height="300" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<line x1="132.2" y1="269.2" x2="377.8" y2="370.8" stroke="#b91c1c" stroke-width="5"/>
+<polygon points="377.8,370.8 362.2,371.9 367.6,359.0" fill="#b91c1c"/>
+<line x1="400.0" y1="356.0" x2="400.0" y2="164.0" stroke="#b91c1c" stroke-width="5" stroke-dasharray="9 7"/>
+<polygon points="400.0,164.0 407.0,178.0 393.0,178.0" fill="#b91c1c"/>
+<line x1="422.2" y1="149.2" x2="667.8" y2="250.8" stroke="#b91c1c" stroke-width="5"/>
+<polygon points="667.8,250.8 652.2,251.9 657.6,239.0" fill="#b91c1c"/>
+<line x1="377.8" y1="149.2" x2="132.2" y2="250.8" stroke="#6b7280" stroke-width="3"/>
+<polygon points="132.2,250.8 142.4,239.0 147.8,251.9" fill="#6b7280"/>
+<line x1="667.8" y1="269.2" x2="422.2" y2="370.8" stroke="#6b7280" stroke-width="3"/>
+<polygon points="422.2,370.8 432.4,359.0 437.8,371.9" fill="#6b7280"/>
+<text x="500" y="45" font-size="23" text-anchor="middle" fill="#1f2937" font-weight="bold">Grafo residual con flujo 5: lo que aún se puede mover</text>
+<circle cx="110" cy="260" r="24" fill="#dbeafe" stroke="#1f2937" stroke-width="2"/>
+<text x="110" y="266.3" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="bold">s</text>
+<circle cx="400" cy="140" r="24" fill="#dbeafe" stroke="#1f2937" stroke-width="2"/>
+<text x="400" y="146.3" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="bold">a</text>
+<circle cx="400" cy="380" r="24" fill="#dbeafe" stroke="#1f2937" stroke-width="2"/>
+<text x="400" y="386.3" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="bold">b</text>
+<circle cx="690" cy="260" r="24" fill="#dbeafe" stroke="#1f2937" stroke-width="2"/>
+<text x="690" y="266.3" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="bold">t</text>
+<text x="225" y="175" font-size="18" text-anchor="middle" fill="#6b7280">vuelta 4</text>
+<text x="225" y="360" font-size="18" text-anchor="middle" fill="#b91c1c" font-weight="bold">queda 2</text>
+<text x="455" y="267" font-size="18" text-anchor="middle" fill="#b91c1c" font-weight="bold">vuelta 3</text>
+<text x="590" y="175" font-size="18" text-anchor="middle" fill="#b91c1c" font-weight="bold">queda 1</text>
+<text x="590" y="360" font-size="18" text-anchor="middle" fill="#6b7280">vuelta 4</text>
+<text x="857" y="160" font-size="17" text-anchor="middle" fill="#1f2937">Camino en rojo:</text>
+<text x="857" y="200" font-size="17" text-anchor="middle" fill="#1f2937" font-weight="bold">s → b → a → t</text>
+<text x="857" y="240" font-size="17" text-anchor="middle" fill="#1f2937">mínimo(2, 3, 1) = 1</text>
+<text x="857" y="280" font-size="17" text-anchor="middle" fill="#1f2937">El tramo b → a</text>
+<text x="857" y="320" font-size="17" text-anchor="middle" fill="#1f2937">deshace 1 unidad</text>
+<text x="857" y="360" font-size="17" text-anchor="middle" fill="#1f2937">que iba de a a b</text>
+<text x="857" y="400" font-size="17" text-anchor="middle" fill="#1f2937" font-weight="bold">Flujo nuevo: 6</text>
+<text x="400" y="480" font-size="18" text-anchor="middle" fill="#1f2937">"queda" = capacidad libre; "vuelta" = flujo que se puede devolver</text>
+<text x="400" y="520" font-size="17" text-anchor="middle" fill="#1f2937">No se dibujan las vueltas de 1 en s-b y en a-t</text>
+</svg>

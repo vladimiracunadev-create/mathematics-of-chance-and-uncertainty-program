@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Condensación del digrafo</title>
+<desc>Al contraer cada componente queda un grafo acíclico con dos fuentes y un sumidero.</desc>
+<rect x="0" y="0" width="1000" height="560" fill="#f8fafc"/>
+<rect x="150" y="450" width="700" height="80" rx="10" fill="#ffffff" stroke="#9aa5b1" stroke-width="2"/>
+<circle cx="200" cy="190" r="55" fill="#dbe9ff" stroke="#1f6feb" stroke-width="3"/>
+<circle cx="500" cy="330" r="55" fill="#d8f0e0" stroke="#2e7d4f" stroke-width="3"/>
+<circle cx="800" cy="190" r="55" fill="#fde9c8" stroke="#b45309" stroke-width="3"/>
+<line x1="254" y1="215" x2="446" y2="305" stroke="#1f2933" stroke-width="3"/>
+<polygon points="446,305 431,305 437,293" fill="#1f2933"/>
+<line x1="746" y1="215" x2="554" y2="305" stroke="#1f2933" stroke-width="3"/>
+<polygon points="554,305 563,293 569,305" fill="#1f2933"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#1f2933" font-weight="bold">La condensación es un DAG</text>
+<text x="500" y="70" font-size="16" text-anchor="middle" fill="#1f2933" font-weight="normal">Cada nodo grande es una componente entera</text>
+<text x="200" y="196" font-size="24" text-anchor="middle" fill="#1f2933" font-weight="bold">ABC</text>
+<text x="500" y="336" font-size="24" text-anchor="middle" fill="#1f2933" font-weight="bold">DEF</text>
+<text x="800" y="196" font-size="24" text-anchor="middle" fill="#1f2933" font-weight="bold">GH</text>
+<text x="200" y="110" font-size="18" text-anchor="middle" fill="#1f2933" font-weight="normal">fuente (no le entra nada)</text>
+<text x="800" y="110" font-size="18" text-anchor="middle" fill="#1f2933" font-weight="normal">fuente (no le entra nada)</text>
+<text x="500" y="420" font-size="18" text-anchor="middle" fill="#1f2933" font-weight="normal">sumidero (no sale nada)</text>
+<text x="500" y="482" font-size="18" text-anchor="middle" fill="#1f2933" font-weight="normal">Kosaraju: primero DFS para anotar tiempos de salida,</text>
+<text x="500" y="510" font-size="18" text-anchor="middle" fill="#1f2933" font-weight="normal">después DFS en el grafo invertido, del último al primero</text>
+</svg>

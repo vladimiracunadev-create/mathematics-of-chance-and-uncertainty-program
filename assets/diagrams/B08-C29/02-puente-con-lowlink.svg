@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Puentes, vértices de corte y valores low</title>
+<desc>Un triángulo, una arista puente y un cuadrado, con tiempos de DFS disc y low.</desc>
+<rect x="0" y="0" width="1000" height="560" fill="#f8fafc"/>
+<rect x="150" y="485" width="700" height="55" rx="10" fill="#ffffff" stroke="#9aa5b1" stroke-width="2"/>
+<line x1="110" y1="214" x2="110" y2="366" stroke="#1f2933" stroke-width="3"/>
+<line x1="131" y1="378" x2="259" y2="302" stroke="#1f2933" stroke-width="3"/>
+<line x1="259" y1="278" x2="131" y2="202" stroke="#1f2933" stroke-width="3"/>
+<line x1="304" y1="290" x2="466" y2="290" stroke="#b42318" stroke-width="6"/>
+<line x1="510" y1="276" x2="640" y2="184" stroke="#1f2933" stroke-width="3"/>
+<line x1="680" y1="184" x2="810" y2="276" stroke="#1f2933" stroke-width="3"/>
+<line x1="810" y1="304" x2="680" y2="396" stroke="#1f2933" stroke-width="3"/>
+<line x1="640" y1="396" x2="510" y2="304" stroke="#1f2933" stroke-width="3"/>
+<circle cx="110" cy="190" r="24" fill="#dbe9ff" stroke="#1f6feb" stroke-width="3"/>
+<circle cx="110" cy="390" r="24" fill="#dbe9ff" stroke="#1f6feb" stroke-width="3"/>
+<circle cx="280" cy="290" r="24" fill="#fde9c8" stroke="#b45309" stroke-width="3"/>
+<circle cx="490" cy="290" r="24" fill="#fde9c8" stroke="#b45309" stroke-width="3"/>
+<circle cx="660" cy="170" r="24" fill="#dbe9ff" stroke="#1f6feb" stroke-width="3"/>
+<circle cx="830" cy="290" r="24" fill="#dbe9ff" stroke="#1f6feb" stroke-width="3"/>
+<circle cx="660" cy="410" r="24" fill="#dbe9ff" stroke="#1f6feb" stroke-width="3"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#1f2933" font-weight="bold">Encontrar el puente con un solo DFS</text>
+<text x="500" y="70" font-size="16" text-anchor="middle" fill="#1f2933" font-weight="normal">Bajo cada vértice: disc / low</text>
+<text x="110" y="196" font-size="18" text-anchor="middle" fill="#1f2933" font-weight="bold">A</text>
+<text x="110" y="396" font-size="18" text-anchor="middle" fill="#1f2933" font-weight="bold">B</text>
+<text x="280" y="296" font-size="18" text-anchor="middle" fill="#1f2933" font-weight="bold">C</text>
+<text x="490" y="296" font-size="18" text-anchor="middle" fill="#1f2933" font-weight="bold">D</text>
+<text x="660" y="176" font-size="18" text-anchor="middle" fill="#1f2933" font-weight="bold">E</text>
+<text x="830" y="296" font-size="18" text-anchor="middle" fill="#1f2933" font-weight="bold">F</text>
+<text x="660" y="416" font-size="18" text-anchor="middle" fill="#1f2933" font-weight="bold">G</text>
+<text x="110" y="150" font-size="16" text-anchor="middle" fill="#1f2933" font-weight="normal">1 / 1</text>
+<text x="110" y="440" font-size="16" text-anchor="middle" fill="#1f2933" font-weight="normal">2 / 1</text>
+<text x="300" y="350" font-size="16" text-anchor="middle" fill="#1f2933" font-weight="normal">3 / 1</text>
+<text x="470" y="350" font-size="16" text-anchor="middle" fill="#1f2933" font-weight="normal">4 / 4</text>
+<text x="660" y="130" font-size="16" text-anchor="middle" fill="#1f2933" font-weight="normal">5 / 4</text>
+<text x="905" y="296" font-size="16" text-anchor="middle" fill="#1f2933" font-weight="normal">6 / 4</text>
+<text x="660" y="460" font-size="16" text-anchor="middle" fill="#1f2933" font-weight="normal">7 / 4</text>
+<text x="385" y="270" font-size="18" text-anchor="middle" fill="#b42318" font-weight="bold">puente</text>
+<text x="500" y="519" font-size="18" text-anchor="middle" fill="#1f2933" font-weight="normal">low(D) = 4 &gt; disc(C) = 3, así que C-D es un puente</text>
+</svg>
