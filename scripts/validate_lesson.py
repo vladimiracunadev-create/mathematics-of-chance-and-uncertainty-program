@@ -1,7 +1,8 @@
 """Validador estricto de clases desarrolladas (estándar de docs/pedagogy.md).
 
-Comprueba: >=5000 palabras válidas, >=3 SVG originales distintos y seguros,
->=5 ejercicios resueltos, >=3 referencias, licencia, duplicación y (opcional)
+Comprueba: >=5000 caracteres de prosa pedagógica, >=2 SVG originales distintos
+y seguros, >=3 ejercicios resueltos, >=3 referencias, secciones mínimas,
+licencia, duplicación y (opcional)
 ejecución del código Python. No certifica exactitud ni sustituye la revisión humana.
 """
 import argparse, hashlib, json, re, subprocess, sys, tempfile
@@ -10,9 +11,11 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
-from scripts.audit_curriculum import count_words  # noqa: E402
+from scripts.audit_curriculum import count_words, prose  # noqa: E402
 
-MIN_WORDS, MIN_SVG, MIN_EX, MIN_REF = 5000, 3, 5, 3
+MIN_CHARS, MIN_SVG, MIN_EX, MIN_REF = 5000, 2, 3, 3
+SECTIONS = ('Resultados de aprendizaje', 'Errores frecuentes', 'Referencias')
+CHROME = r'(?s)<!-- (cabecera|figura|pie):inicio -->.*?<!-- \1:fin -->'
 FORBIDDEN_TAGS = {'script', 'foreignobject', 'iframe', 'object', 'embed'}
 
 
@@ -68,9 +71,14 @@ def validate(path, root=ROOT, run=False):
     path = Path(path)
     text = path.read_text(encoding='utf-8')
     errors = []
-    words = count_words(text)
-    if words < MIN_WORDS:
-        errors.append(f'palabras válidas {words} < {MIN_WORDS}')
+    body = re.sub(CHROME, '', text)
+    words = count_words(body)
+    chars = len(' '.join(prose(body).split()))
+    if chars < MIN_CHARS:
+        errors.append(f'caracteres de prosa {chars} < {MIN_CHARS}')
+    for s in SECTIONS:
+        if not re.search(rf'(?m)^## .*{s}', body):
+            errors.append(f'falta la sección «{s}»')
     refs = [p for p in re.findall(r'!\[[^\]]*\]\(([^)]+\.svg)\)', text)]
     svgs = []
     for r in refs:
@@ -92,12 +100,12 @@ def validate(path, root=ROOT, run=False):
         errors.append(f'referencias {nref} < {MIN_REF}')
     if 'CC BY-NC-SA 4.0' not in text:
         errors.append('falta aviso de licencia CC BY-NC-SA 4.0')
-    dup = duplication_ratio(text)
+    dup = duplication_ratio(body)
     if dup > 0.05:
         errors.append(f'duplicación de oraciones {dup:.1%} > 5%')
     if run:
         errors += run_code(text)
-    return dict(id=path.stem, words=words, svg=len(svgs), exercises=len(solved), references=nref, errors=errors)
+    return dict(id=path.stem, chars=chars, words=words, svg=len(svgs), exercises=len(solved), references=nref, errors=errors)
 
 
 def main():

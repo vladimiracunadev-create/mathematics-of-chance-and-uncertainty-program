@@ -43,7 +43,7 @@ Lee [AGENTS.md](AGENTS.md), la [metodología](docs/METODOLOGIA.md), el [estánda
 
 ```mermaid
 flowchart LR
-    A["Elegir ficha<br/>según prerrequisitos"] --> B["Redactar ≥ 5.000 palabras<br/>+ 3 SVG + 5 ejercicios"]
+    A["Elegir ficha<br/>según prerrequisitos"] --> B["Redactar ≥ 5.000 caracteres<br/>+ 2 SVG + 3 ejercicios"]
     B --> C["validate_lesson.py<br/>--run-code"]
     C -->|errores| B
     C -->|sin errores| D["Pull request<br/>estado: desarrollada"]

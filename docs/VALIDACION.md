@@ -58,7 +58,7 @@ flowchart LR
 
 ## 🧪 Casos negativos demostrados
 
-Las pruebas comprueban que el validador **rechaza**: una clase de menos de 5.000 palabras, un SVG inválido o inseguro, menos de 3 SVG distintos, menos de 5 ejercicios resueltos, menos de 3 referencias, ausencia de licencia y duplicación excesiva. Y la auditoría rechaza el estado «completa» mientras no exista revisión integral.
+Las pruebas comprueban que el validador **rechaza**: una clase de menos de 5.000 caracteres, un SVG inválido o inseguro, menos de 2 SVG distintos, menos de 3 ejercicios resueltos, menos de 3 referencias, ausencia de licencia y duplicación excesiva. Y la auditoría rechaza el estado «completa» mientras no exista revisión integral.
 
 <!-- pie:inicio -->
 ---

@@ -42,7 +42,7 @@ Programa de aprendizaje e investigación científica, no una plataforma de apues
 - [Malla curricular](../curriculum/README.md): 108 bloques, 2.743 unidades curriculares previstas y 23 tamaños de bloque entre 14 y 43.
 - [Informe de revisión por bloque](revision-curricular.md): justificación editorial, nuevas unidades, conexiones y vacíos.
 - [Patrimonio sobrevenido](patrimonio-sobrevenido.md): especialización B101–B106, 231 unidades previstas, integrada con regulación, economía, seguridad y riesgo.
-- [Estándar pedagógico](pedagogy.md): mínimo de 5.000 palabras sustantivas por clase, 3 diagramas SVG, fuentes verificadas, 5 ejercicios resueltos y revisión independiente.
+- [Estándar pedagógico](pedagogy.md): mínimo de 5.000 caracteres de prosa por clase, 2 diagramas SVG, fuentes, 3 ejercicios resueltos y revisión independiente.
 - [Estado](status.md): 20 microclases iniciales, 20 experimentos y notebooks más laboratorio patrimonial complementario. Cero clases certificadas conforme al estándar de 5.000 palabras. Mantener diferenciados los resultados existentes y las metas.
 - [Licencias](LICENCIAS.md): MIT para código original y CC BY-NC-SA 4.0 para nuevo contenido educativo original; respetar permisos históricos y terceros.
 - [Arquitectura](architecture.md): infraestructura de apoyo separada de objetivos académicos.

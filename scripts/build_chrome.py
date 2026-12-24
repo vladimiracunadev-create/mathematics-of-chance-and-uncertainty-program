@@ -102,6 +102,32 @@ def _block_pages():
 PAGES.update(_block_pages())
 
 
+def _lessons():
+    return json.loads((ROOT / 'curriculum/lessons.json').read_text(encoding='utf-8'))
+
+
+def _developed(x):
+    f = ROOT / 'curriculum' / f"B{x['block']}" / f"{x['id']}.md"
+    return f.is_file() and re.search(r'(?m)^Estado:\s*desarrollada', f.read_text(encoding='utf-8'))
+
+
+LESSON = re.compile(r'curriculum/B(\d+)/(B\d+-C\d+)\.md$')
+PAGES.update({f"curriculum/B{x['block']}/{x['id']}.md": ('📗', f"{x['id']} — {x['title']}") for x in _lessons() if _developed(x)})
+
+
+def lesson_nav(path):
+    """Barra «← clase anterior · guía del bloque · clase siguiente →» de una clase desarrollada."""
+    m = LESSON.match(path)
+    if not m:
+        return ''
+    ls = [x for x in _lessons() if x['block'] == m.group(1)]
+    k = [x['id'] for x in ls].index(m.group(2))
+    parts = [f"[← {ls[k-1]['id']} {ls[k-1]['title']}]({ls[k-1]['id']}.md)" if k else '⛔ primera clase',
+             f'[📘 Guía del bloque B{m.group(1)}](README.md)', '[🏠 README principal](../../README.md)',
+             f"[{ls[k+1]['id']} {ls[k+1]['title']} →]({ls[k+1]['id']}.md)" if k < len(ls) - 1 else 'última clase ⛔']
+    return ' · '.join(parts)
+
+
 def stats():
     s = json.loads((ROOT / 'curriculum/summary.json').read_text(encoding='utf-8'))
     from scripts.audit_curriculum import audit
@@ -124,7 +150,7 @@ def block_nav(path):
     """Barra «← anterior · todos los bloques · README principal · siguiente →» de un README de bloque (o su autoevaluación)."""
     m = re.match(r'curriculum/B(\d+)/(README|AUTOEVALUACION)\.md$', path)
     if not m:
-        return ''
+        return lesson_nav(path)
     ids = [i for i, _, _ in _blocks()]
     titles = {i: t for i, t, _ in _blocks()}
     k = ids.index(m.group(1))
@@ -258,10 +284,13 @@ def build(path, st, write=True):
     svg_rel = f'assets/diagramas/bloques/B{mb.group(1)}.svg' if mb else f'assets/diagramas/paginas/{slug(path)}.svg'
     prefix = '../' * path.count('/')
     fig = f'<!-- figura:inicio -->\n![Mapa de la página: {title}]({prefix}{svg_rel})\n<!-- figura:fin -->\n\n'
+    lesson = LESSON.match(path)
+    if lesson:
+        fig = ''
     out = header(path, emoji, title, st) + '\n' + fig + body + '\n' + footer(path)
     if write:
         f.write_text(out, encoding='utf-8')
-        if not mb:
+        if not mb and not lesson:
             (ROOT / svg_rel).write_text(page_svg(title, heads), encoding='utf-8')
     return out
 

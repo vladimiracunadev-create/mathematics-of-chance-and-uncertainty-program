@@ -29,13 +29,16 @@ Archivo canónico: `curriculum/Bxx/Bxx-Cyy.md` (se reemplaza la ficha, conservan
 
 Requisitos que verifica `python scripts/validate_lesson.py <archivo> --run-code`:
 
-1. Al menos 5.000 palabras válidas de prosa pedagógica original en español (no cuentan código, fórmulas `$..$`, tablas, líneas que empiezan por `#`, `|`, `>`, ni la sección `## Referencias`). Sin relleno ni oraciones repetidas (duplicación < 5 %).
-2. Al menos 3 SVG originales y distintos en `assets/diagrams/<ID>/01-…svg`, enlazados con `![descripción](../../assets/diagrams/<ID>/01-x.svg)` y cada uno explicado en el texto. Cada SVG: `viewBox`, `<title>`, `<desc>`, texto en español, sin script, foreignObject, eventos ni enlaces externos, legible en tema claro y oscuro (fondo propio explícito).
-3. Al menos 5 ejercicios con encabezado `### Ejercicio N`, cada uno con `**Enunciado**`, `**Solución**` paso a paso, `**Verificación**` e interpretación.
-4. Sección `## Referencias` con al menos 3 viñetas `- `, solo obras cuya existencia el autor conozca con certeza; sin DOI, páginas ni URLs inventados; indicar «consulta en línea no verificada» cuando no se haya abierto la fuente.
-5. Aviso: `Licencia del contenido educativo original: CC BY-NC-SA 4.0; código de ejemplo: MIT.`
-6. Línea `Estado: desarrollada; revisión independiente pendiente.` (nunca «completa»: la aprobación es humana).
-7. Código Python comentado, ejecutable desde cero con la biblioteca estándar.
+1. Al menos **5.000 caracteres** de prosa pedagógica original en español (no cuentan código, fórmulas `$..$`, tablas, encabezados, citas `>` ni la sección `## Referencias`). Es un mínimo, no una meta: una clase típica ronda las 1.500–2.500 palabras. Sin relleno (duplicación < 5 %).
+2. Al menos 2 SVG originales y distintos en `assets/diagrams/<ID>/01-…svg`, enlazados con `![descripción](../../assets/diagrams/<ID>/01-x.svg)` y explicados en el texto. Cada SVG: `viewBox`, `<title>`, `<desc>`, fondo propio, texto en español sin solapes, sin script, eventos ni enlaces externos.
+3. Al menos 3 ejercicios con encabezado `### Ejercicio N`, cada uno con `**Enunciado**`, `**Solución**` y `**Verificación**`.
+4. Secciones `## Resultados de aprendizaje`, `## Errores frecuentes` y `## Referencias` (mínimo 3 viñetas). Solo obras cuya existencia sea segura; una URL se incluye únicamente si se abrió, con fecha de consulta; lo demás se rotula «consulta en línea no verificada».
+5. Aviso de licencia `CC BY-NC-SA 4.0` y línea `Estado: desarrollada; revisión independiente pendiente.` (nunca «completa»: la aprobación es humana).
+6. Código Python comentado, ejecutable desde cero con la biblioteca estándar.
+
+## Estructura recomendada
+
+Resultados de aprendizaje · Concepto y glosario · Caso de apertura · Explicación paso a paso · Ejemplo trabajado · Laboratorio guiado · Errores frecuentes · Ejercicios resueltos · Autoevaluación · Qué sostiene la evidencia y qué no · Referencias.
 
 <!-- pie:inicio -->
 ---

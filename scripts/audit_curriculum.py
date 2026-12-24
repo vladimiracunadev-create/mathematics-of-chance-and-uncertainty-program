@@ -23,8 +23,8 @@ def strip_fences(text):
     return ''.join(out)
 
 
-def count_words(text):
-    """Conteo conservador: prosa Markdown, sin código, tablas ni bibliografía final."""
+def prose(text):
+    """Prosa Markdown: sin código, fórmulas, encabezados, tablas ni bibliografía final."""
     text = re.sub(r'\A---\s*\n.*?\n---\s*\n', '', text, flags=re.S)
     text = strip_fences(text)
     text = re.sub(r'(?im)^#{1,6}\s+(referencias|bibliograf[ií]a|fuentes)(?:\s.*)?\n[\s\S]*', '', text)
@@ -32,7 +32,12 @@ def count_words(text):
     text = re.sub(r'!\[[^\]]*\]\([^)]*\)|<[^>]*>|https?://\S+', '', text)
     text = re.sub(r'\[([^\]]+)\]\([^)]*\)', r'\1', text)
     text = '\n'.join(line for line in text.splitlines() if not line.lstrip().startswith(('#', '|', '>', 'Estado:', 'Licencia:')))
-    return len(re.findall(r'[^\W\d_]+(?:[-’\'][^\W\d_]+)*', text, re.UNICODE))
+    return text
+
+
+def count_words(text):
+    """Conteo conservador de palabras de la prosa."""
+    return len(re.findall(r'[^\W\d_]+(?:[-’\'][^\W\d_]+)*', prose(text), re.UNICODE))
 
 
 def audit(root=ROOT):

@@ -63,9 +63,9 @@ pie showData
 
 | Criterio | Cómo se comprueba | Quién |
 |---|---|---|
-| ≥ 5.000 palabras válidas | `validate_lesson.py` | Automático |
-| ≥ 3 SVG originales y seguros | `validate_lesson.py` | Automático |
-| ≥ 5 ejercicios resueltos | `validate_lesson.py` | Automático |
+| ≥ 5.000 caracteres de prosa | `validate_lesson.py` | Automático |
+| ≥ 2 SVG originales y seguros | `validate_lesson.py` | Automático |
+| ≥ 3 ejercicios resueltos | `validate_lesson.py` | Automático |
 | ≥ 3 referencias | `validate_lesson.py` | Automático |
 | Código ejecutable | `validate_lesson.py --run-code` | Automático |
 | Exactitud matemática | Revisión experta | **Persona** |

@@ -80,7 +80,7 @@ Hay **tres niveles** y una sola palabra para la unidad de estudio: **clase**.
 | 🗂️ **Bloque** | Un tema (p. ej. B01 Aritmética, B16 Probabilidad clásica). Agrupa varias clases | **108** |
 | 📄 **Clase** | Un documento de estudio con un objetivo propio (p. ej. B01-C05 Decimales) | **2.743 previstas** |
 
-- Cada clase **prevista** es hoy una *ficha*: título, lugar en la ruta y prerrequisitos. La clase solo se escribe completa (≥ 5.000 palabras, 3 diagramas, 5 ejercicios resueltos) cuando se **desarrolla**.
+- Cada clase **prevista** es hoy una *ficha*: título, lugar en la ruta y prerrequisitos. La clase solo se escribe completa (≥ 5.000 caracteres de explicación, 2 diagramas, 3 ejercicios resueltos, fuentes) cuando se **desarrolla**.
 - Hoy hay **5 clases desarrolladas** (todas en B01) y **2.738 fichas** pendientes. Ninguna está aún revisada por una persona.
 - **No es lo mismo** «2.743 clases previstas» que «2.743 clases escritas». Antes algunos documentos las llamaban «unidades»: es lo mismo que una clase prevista.
 - Cada bloque tiene un **número distinto de clases**, según su tema: va de 14 (B100) a 43 (B104). Ejemplos: B01 Aritmética, 20; B03 Funciones y cálculo, 28; B13 Cobertura combinatoria, 30; B16 Probabilidad clásica, 28; B41 Loterías: diseño, 26; B104 Inversiones, 43. Lista completa: [Clases por bloque](docs/CLASES-POR-BLOQUE.md).

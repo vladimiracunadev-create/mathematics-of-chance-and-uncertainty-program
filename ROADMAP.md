@@ -49,7 +49,7 @@ timeline
 
 ## 🚦 Puerta de calidad por clase
 
-Antes de declarar completa una clase: ≥ 5.000 palabras de enseñanza, 3 SVG originales, fuentes verificadas, 5 ejercicios resueltos, código cuando corresponda y **revisión independiente**. Primero validadores exhaustivos; luego se amplía por bloques sin alterar identificadores ni licencias previamente concedidas.
+Antes de declarar completa una clase: ≥ 5.000 caracteres de enseñanza, 2 SVG originales, fuentes verificadas, 3 ejercicios resueltos, código cuando corresponda y **revisión independiente**. Primero validadores exhaustivos; luego se amplía por bloques sin alterar identificadores ni licencias previamente concedidas.
 
 ## 📌 Prioridades inmediatas
 

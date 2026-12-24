@@ -36,7 +36,7 @@ Formar la capacidad de **modelar, calcular, simular y evaluar críticamente** si
 | Componente | Descripción | Dónde |
 |---|---|---|
 | Malla curricular | 108 bloques y 2.743 clases previstas | [curriculum](../curriculum/README.md) |
-| Clases desarrolladas | Con ≥ 5.000 palabras, SVG y ejercicios resueltos | [estado](status.md) |
+| Clases desarrolladas | Con ≥ 5.000 caracteres, SVG y ejercicios resueltos | [estado](status.md) |
 | Microclases | 20 con ejemplos y autoevaluación | [curriculum/developed](../curriculum/developed/README.md) |
 | Laboratorios | L01–L20 reproducibles y un laboratorio patrimonial | [laboratorios](../laboratories/README.md) |
 | Notebooks | 20 autónomos | [notebooks](../notebooks/) |
