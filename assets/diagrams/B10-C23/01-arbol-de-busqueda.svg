@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Árbol de búsqueda para una cubierta con k = 2</title>
+<desc>Árbol binario: se elige una arista sin cubrir y se prueba con cada uno de sus dos extremos; la profundidad es k.</desc>
+<rect x="0" y="0" width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Árbol de búsqueda para una cubierta con k = 2</text>
+<rect x="330" y="75" width="340" height="66" rx="8" fill="#dbeafe" stroke="#334155" stroke-width="1.5"/>
+<text x="500.0" y="102" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Arista a-b sin cubrir</text>
+<text x="500.0" y="125" font-size="16" text-anchor="middle" fill="#0f172a">k = 2</text>
+<rect x="90" y="215" width="340" height="66" rx="8" fill="#dbeafe" stroke="#334155" stroke-width="1.5"/>
+<text x="260.0" y="242" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Tomo a. Queda c-d</text>
+<text x="260.0" y="265" font-size="16" text-anchor="middle" fill="#0f172a">k = 1</text>
+<rect x="570" y="215" width="340" height="66" rx="8" fill="#dbeafe" stroke="#334155" stroke-width="1.5"/>
+<text x="740.0" y="242" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Tomo b. Quedan a-c, c-d</text>
+<text x="740.0" y="265" font-size="16" text-anchor="middle" fill="#0f172a">k = 1</text>
+<line x1="420" y1="143" x2="270" y2="213" stroke="#334155" stroke-width="2"/>
+<polygon points="270.0,213.0 282.0,212.8 277.9,203.9" fill="#334155"/>
+<line x1="580" y1="143" x2="730" y2="213" stroke="#334155" stroke-width="2"/>
+<polygon points="730.0,213.0 722.1,203.9 718.0,212.8" fill="#334155"/>
+<rect x="40" y="370" width="200" height="70" rx="8" fill="#dcfce7" stroke="#334155" stroke-width="1.5"/>
+<text x="140.0" y="399" font-size="15" text-anchor="middle" fill="#0f172a" font-weight="bold">Tomo c</text>
+<text x="140.0" y="421" font-size="15" text-anchor="middle" fill="#0f172a">cubre todo</text>
+<rect x="280" y="370" width="200" height="70" rx="8" fill="#dcfce7" stroke="#334155" stroke-width="1.5"/>
+<text x="380.0" y="399" font-size="15" text-anchor="middle" fill="#0f172a" font-weight="bold">Tomo d</text>
+<text x="380.0" y="421" font-size="15" text-anchor="middle" fill="#0f172a">cubre todo</text>
+<rect x="520" y="370" width="200" height="70" rx="8" fill="#fee2e2" stroke="#334155" stroke-width="1.5"/>
+<text x="620.0" y="399" font-size="15" text-anchor="middle" fill="#0f172a" font-weight="bold">Tomo a: queda c-d</text>
+<text x="620.0" y="421" font-size="15" text-anchor="middle" fill="#0f172a">k = 0, falla</text>
+<rect x="760" y="370" width="200" height="70" rx="8" fill="#dcfce7" stroke="#334155" stroke-width="1.5"/>
+<text x="860.0" y="399" font-size="15" text-anchor="middle" fill="#0f172a" font-weight="bold">Tomo c</text>
+<text x="860.0" y="421" font-size="15" text-anchor="middle" fill="#0f172a">cubre todo</text>
+<line x1="200" y1="283" x2="140" y2="368" stroke="#334155" stroke-width="2"/>
+<polygon points="140.0,368.0 150.3,361.9 142.3,356.2" fill="#334155"/>
+<line x1="320" y1="283" x2="380" y2="368" stroke="#334155" stroke-width="2"/>
+<polygon points="380.0,368.0 377.7,356.2 369.7,361.9" fill="#334155"/>
+<line x1="680" y1="283" x2="620" y2="368" stroke="#334155" stroke-width="2"/>
+<polygon points="620.0,368.0 630.3,361.9 622.3,356.2" fill="#334155"/>
+<line x1="800" y1="283" x2="860" y2="368" stroke="#334155" stroke-width="2"/>
+<polygon points="860.0,368.0 857.7,356.2 849.7,361.9" fill="#334155"/>
+<text x="500" y="490" font-size="16" text-anchor="middle" fill="#0f172a">Grafo de tres aristas: a-b, a-c y c-d</text>
+<text x="500" y="525" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Como máximo 2^k hojas, sin importar cuántos vértices haya</text>
+</svg>

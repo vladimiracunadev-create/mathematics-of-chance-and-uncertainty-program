@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Probador y verificador</title>
+<desc>El probador busca sin límite y entrega un certificado; el verificador lo comprueba en tiempo polinómico y acepta o rechaza.</desc>
+<rect x="0" y="0" width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Probador y verificador</text>
+<rect x="60" y="170" width="250" height="130" rx="8" fill="#ffedd5" stroke="#334155" stroke-width="1.5"/>
+<text x="185.0" y="216" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Probador</text>
+<text x="185.0" y="241" font-size="17" text-anchor="middle" fill="#0f172a">busca como quiera</text>
+<text x="185.0" y="266" font-size="17" text-anchor="middle" fill="#0f172a">(puede tardar mucho)</text>
+<rect x="410" y="195" width="180" height="80" rx="8" fill="#eef2f7" stroke="#334155" stroke-width="1.5"/>
+<text x="500.0" y="241" font-size="17" text-anchor="middle" fill="#0f172a">Certificado c</text>
+<rect x="690" y="170" width="250" height="130" rx="8" fill="#dbeafe" stroke="#334155" stroke-width="1.5"/>
+<text x="815.0" y="216" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Verificador V(x, c)</text>
+<text x="815.0" y="241" font-size="17" text-anchor="middle" fill="#0f172a">tiempo polinómico</text>
+<text x="815.0" y="266" font-size="17" text-anchor="middle" fill="#0f172a">en el tamaño de x</text>
+<line x1="312" y1="235" x2="408" y2="235" stroke="#334155" stroke-width="2"/>
+<polygon points="408.0,235.0 397.0,230.1 397.0,239.9" fill="#334155"/>
+<line x1="592" y1="235" x2="688" y2="235" stroke="#334155" stroke-width="2"/>
+<polygon points="688.0,235.0 677.0,230.1 677.0,239.9" fill="#334155"/>
+<rect x="380" y="70" width="240" height="56" rx="8" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<text x="500.0" y="104" font-size="17" text-anchor="middle" fill="#0f172a">Instancia x</text>
+<line x1="378" y1="100" x2="190" y2="168" stroke="#334155" stroke-width="2"/>
+<polygon points="190.0,168.0 202.0,168.9 198.6,159.7" fill="#334155"/>
+<line x1="622" y1="100" x2="810" y2="168" stroke="#334155" stroke-width="2"/>
+<polygon points="810.0,168.0 801.4,159.7 798.0,168.9" fill="#334155"/>
+<rect x="580" y="390" width="170" height="60" rx="8" fill="#dcfce7" stroke="#334155" stroke-width="1.5"/>
+<text x="665.0" y="426" font-size="18" text-anchor="middle" fill="#0f172a">Acepta</text>
+<rect x="790" y="390" width="170" height="60" rx="8" fill="#fee2e2" stroke="#334155" stroke-width="1.5"/>
+<text x="875.0" y="426" font-size="18" text-anchor="middle" fill="#0f172a">Rechaza</text>
+<line x1="770" y1="302" x2="670" y2="388" stroke="#334155" stroke-width="2"/>
+<polygon points="670.0,388.0 681.5,384.6 675.1,377.1" fill="#334155"/>
+<line x1="840" y1="302" x2="870" y2="388" stroke="#334155" stroke-width="2"/>
+<polygon points="870.0,388.0 871.0,376.0 861.8,379.3" fill="#334155"/>
+<text x="60" y="400" font-size="17" text-anchor="start" fill="#0f172a">Si x es SÍ: existe algún c aceptado</text>
+<text x="60" y="436" font-size="17" text-anchor="start" fill="#0f172a">Si x es NO: ningún c es aceptado</text>
+<text x="500" y="520" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Un rechazo de un c concreto no demuestra que x sea NO</text>
+</svg>

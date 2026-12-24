@@ -3,9 +3,9 @@
 
 # 📘 Bloque 10 — Complejidad discreta
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 206 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 231 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-206-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-231-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -39,7 +39,7 @@ El bloque sigue después hacia los lados. Mira el espacio de memoria, el coste p
 
 Una idea atraviesa todo el bloque, y la justificación del temario la resume muy bien: la dificultad de cálculo no es igual a la imposibilidad matemática ni predictiva. Que un problema sea difícil de calcular no significa que no tenga respuesta, ni que su respuesta sea impredecible. Tampoco significa que sea azaroso. Un candado con diez mil millones de combinaciones tiene una combinación bien definida; lo que cuesta es encontrarla. Más adelante veremos por qué confundir estas cosas lleva a errores serios al hablar de azar, de criptografía y de lotería.
 
-Este documento es una guía de estudio. Explica con calma qué se aprende en cada clase, cómo se conectan las ideas y qué se espera que domines al final. Los números de los ejemplos se han comprobado ejecutando código. Y una advertencia honesta sobre el estado del trabajo: el temario de las veinticinco clases está revisado, pero todas son todavía fichas por desarrollar. El estado de cada clase figura en la tabla de clases de la guía del bloque y el de todo el programa en el [estado del programa](../../docs/status.md); ninguna se considera completa sin revisión humana independiente. Nada de lo que se describe aquí debe leerse como una clase terminada ni revisada por una persona independiente.
+Este documento es una guía de estudio. Explica con calma qué se aprende en cada clase, cómo se conectan las ideas y qué se espera que domines al final. Los números de los ejemplos se han comprobado ejecutando código. Las clases de este bloque están desarrolladas, cada una con diagramas, ejercicios resueltos y fuentes; ninguna se considera completa sin una revisión humana independiente. El estado de cada clase figura en la tabla de clases de la guía del bloque y el de todo el programa en el [estado del programa](../../docs/status.md); ninguna se considera completa sin revisión humana independiente. Nada de lo que se describe aquí debe leerse como una clase terminada ni revisada por una persona independiente.
 
 ## Por qué está en ese lugar de la ruta
 
@@ -110,36 +110,36 @@ Fíjate en un detalle de la numeración. Los identificadores de la primera fase 
 <!-- clases:inicio -->
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
-| [B10-C01 — Notación O](B10-C01.md) | 📝 ficha (por desarrollar) | B05, B09 |
-| [B10-C03 — Omega](B10-C03.md) | 📝 ficha (por desarrollar) | B05, B09 |
-| [B10-C05 — Theta](B10-C05.md) | 📝 ficha (por desarrollar) | B05, B09 |
-| [B10-C07 — P](B10-C07.md) | 📝 ficha (por desarrollar) | B05, B09 |
-| [B10-C09 — NP](B10-C09.md) | 📝 ficha (por desarrollar) | B05, B09 |
-| [B10-C11 — NP-completitud](B10-C11.md) | 📝 ficha (por desarrollar) | B05, B09 |
-| [B10-C13 — Reducciones](B10-C13.md) | 📝 ficha (por desarrollar) | B05, B09 |
-| [B10-C15 — Complejidad espacial](B10-C15.md) | 📝 ficha (por desarrollar) | B05, B09 |
-| [B10-C17 — Amortización](B10-C17.md) | 📝 ficha (por desarrollar) | B05, B09 |
-| [B10-C19 — Límites de cómputo](B10-C19.md) | 📝 ficha (por desarrollar) | B05, B09 |
-| [B10-C21 — Modelo RAM y modelo de Turing](B10-C21.md) | 📝 ficha (por desarrollar) | B05, B09 |
-| [B10-C22 — Complejidad de peor caso y promedio](B10-C22.md) | 📝 ficha (por desarrollar) | B05, B09 |
-| [B10-C23 — Complejidad parametrizada](B10-C23.md) | 📝 ficha (por desarrollar) | B05, B09 |
-| [B10-C24 — Problemas de decisión y optimización](B10-C24.md) | 📝 ficha (por desarrollar) | B05, B09 |
-| [B10-C25 — Certificados verificables](B10-C25.md) | 📝 ficha (por desarrollar) | B05, B09 |
-| [B10-C26 — Reducciones polinómicas](B10-C26.md) | 📝 ficha (por desarrollar) | B05, B09 |
-| [B10-C27 — Teorema de Cook-Levin](B10-C27.md) | 📝 ficha (por desarrollar) | B05, B09 |
-| [B10-C28 — NP-dureza](B10-C28.md) | 📝 ficha (por desarrollar) | B05, B09 |
-| [B10-C29 — Clases PSPACE y BPP](B10-C29.md) | 📝 ficha (por desarrollar) | B05, B09 |
-| [B10-C30 — Algoritmos de aproximación](B10-C30.md) | 📝 ficha (por desarrollar) | B05, B09 |
-| [B10-C31 — Costos de entrada y salida](B10-C31.md) | 📝 ficha (por desarrollar) | B05, B09 |
-| [B10-C32 — Complejidad de consultas](B10-C32.md) | 📝 ficha (por desarrollar) | B05, B09 |
-| [B10-C33 — Límites inferiores](B10-C33.md) | 📝 ficha (por desarrollar) | B05, B09 |
-| [B10-C34 — Decidibilidad e indecidibilidad](B10-C34.md) | 📝 ficha (por desarrollar) | B05, B09 |
-| [B10-C35 — Diferencia entre P versus NP y azar](B10-C35.md) | 📝 ficha (por desarrollar) | B05, B09 |
+| [B10-C01 — Notación O](B10-C01.md) | ✅ desarrollada | B05, B09 |
+| [B10-C03 — Omega](B10-C03.md) | ✅ desarrollada | B05, B09 |
+| [B10-C05 — Theta](B10-C05.md) | ✅ desarrollada | B05, B09 |
+| [B10-C07 — P](B10-C07.md) | ✅ desarrollada | B05, B09 |
+| [B10-C09 — NP](B10-C09.md) | ✅ desarrollada | B05, B09 |
+| [B10-C11 — NP-completitud](B10-C11.md) | ✅ desarrollada | B05, B09 |
+| [B10-C13 — Reducciones](B10-C13.md) | ✅ desarrollada | B05, B09 |
+| [B10-C15 — Complejidad espacial](B10-C15.md) | ✅ desarrollada | B05, B09 |
+| [B10-C17 — Amortización](B10-C17.md) | ✅ desarrollada | B05, B09 |
+| [B10-C19 — Límites de cómputo](B10-C19.md) | ✅ desarrollada | B05, B09 |
+| [B10-C21 — Modelo RAM y modelo de Turing](B10-C21.md) | ✅ desarrollada | B05, B09 |
+| [B10-C22 — Complejidad de peor caso y promedio](B10-C22.md) | ✅ desarrollada | B05, B09 |
+| [B10-C23 — Complejidad parametrizada](B10-C23.md) | ✅ desarrollada | B05, B09 |
+| [B10-C24 — Problemas de decisión y optimización](B10-C24.md) | ✅ desarrollada | B05, B09 |
+| [B10-C25 — Certificados verificables](B10-C25.md) | ✅ desarrollada | B05, B09 |
+| [B10-C26 — Reducciones polinómicas](B10-C26.md) | ✅ desarrollada | B05, B09 |
+| [B10-C27 — Teorema de Cook-Levin](B10-C27.md) | ✅ desarrollada | B05, B09 |
+| [B10-C28 — NP-dureza](B10-C28.md) | ✅ desarrollada | B05, B09 |
+| [B10-C29 — Clases PSPACE y BPP](B10-C29.md) | ✅ desarrollada | B05, B09 |
+| [B10-C30 — Algoritmos de aproximación](B10-C30.md) | ✅ desarrollada | B05, B09 |
+| [B10-C31 — Costos de entrada y salida](B10-C31.md) | ✅ desarrollada | B05, B09 |
+| [B10-C32 — Complejidad de consultas](B10-C32.md) | ✅ desarrollada | B05, B09 |
+| [B10-C33 — Límites inferiores](B10-C33.md) | ✅ desarrollada | B05, B09 |
+| [B10-C34 — Decidibilidad e indecidibilidad](B10-C34.md) | ✅ desarrollada | B05, B09 |
+| [B10-C35 — Diferencia entre P versus NP y azar](B10-C35.md) | ✅ desarrollada | B05, B09 |
 <!-- clases:fin -->
 
 ## Clase por clase
 
-Cada descripción responde a las mismas preguntas: qué quiere averiguar la clase, cuál es su idea central, un ejemplo breve, qué suele costar y con qué otras clases se conecta. Todas son fichas por desarrollar. Lo que sigue describe lo que se estudia, no una clase ya escrita.
+Cada descripción responde a las mismas preguntas: qué quiere averiguar la clase, cuál es su idea central, un ejemplo breve, qué suele costar y con qué otras clases se conecta. Lo que sigue describe lo que se estudia, no una clase ya escrita.
 
 ### B10-C01 — Notación O
 
@@ -598,7 +598,7 @@ Puedes dar el bloque por cerrado cuando se cumplan estas condiciones, todas a la
 
 Como prueba final, intenta lo siguiente sin mirar. Demuestra que un polinomio de segundo grado es O de n al cuadrado, eligiendo constante y punto de partida. Explica por qué la búsqueda binaria necesita unas veinte comparaciones para un millón de elementos. Construye un certificado para un problema de NP y di quién lo verifica y cuánto cuesta. Reduce conjunto independiente a cobertura de vértices e indica las dos direcciones del «si y solo si». Calcula el coste amortizado de duplicar un arreglo. Y cuenta con tus palabras por qué el problema de la parada no tiene solución algorítmica y por qué eso no es lo mismo que decir que es difícil.
 
-Una nota sobre el estado del proyecto. Este documento cierra el temario del bloque, pero no certifica que las clases estén completas: las veinticinco son fichas por desarrollar, y ninguna se considera completa sin una revisión humana independiente.
+Una nota sobre el estado del proyecto.
 
 ## Referencias
 

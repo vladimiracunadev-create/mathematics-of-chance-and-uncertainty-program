@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Búsqueda binaria sobre el umbral k</title>
+<desc>Con ocho vértices se pregunta por k igual a 4, 2 y 3 hasta acotar que el mínimo es 4.</desc>
+<rect x="0" y="0" width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Búsqueda binaria sobre el umbral k</text>
+<text x="40" y="95" font-size="16" text-anchor="start" fill="#0f172a">Pregunta 1</text>
+<rect x="88" y="118" width="64" height="44" rx="8" fill="#dcfce7" stroke="#334155" stroke-width="1.5"/>
+<text x="120.0" y="146" font-size="17" text-anchor="middle" fill="#0f172a">0</text>
+<rect x="183" y="118" width="64" height="44" rx="8" fill="#dcfce7" stroke="#334155" stroke-width="1.5"/>
+<text x="215.0" y="146" font-size="17" text-anchor="middle" fill="#0f172a">1</text>
+<rect x="278" y="118" width="64" height="44" rx="8" fill="#dcfce7" stroke="#334155" stroke-width="1.5"/>
+<text x="310.0" y="146" font-size="17" text-anchor="middle" fill="#0f172a">2</text>
+<rect x="373" y="118" width="64" height="44" rx="8" fill="#dcfce7" stroke="#334155" stroke-width="1.5"/>
+<text x="405.0" y="146" font-size="17" text-anchor="middle" fill="#0f172a">3</text>
+<rect x="468" y="118" width="64" height="44" rx="8" fill="#ffedd5" stroke="#334155" stroke-width="1.5"/>
+<text x="500.0" y="146" font-size="17" text-anchor="middle" fill="#0f172a">4</text>
+<rect x="563" y="118" width="64" height="44" rx="8" fill="#dcfce7" stroke="#334155" stroke-width="1.5"/>
+<text x="595.0" y="146" font-size="17" text-anchor="middle" fill="#0f172a">5</text>
+<rect x="658" y="118" width="64" height="44" rx="8" fill="#dcfce7" stroke="#334155" stroke-width="1.5"/>
+<text x="690.0" y="146" font-size="17" text-anchor="middle" fill="#0f172a">6</text>
+<rect x="753" y="118" width="64" height="44" rx="8" fill="#dcfce7" stroke="#334155" stroke-width="1.5"/>
+<text x="785.0" y="146" font-size="17" text-anchor="middle" fill="#0f172a">7</text>
+<rect x="848" y="118" width="64" height="44" rx="8" fill="#dcfce7" stroke="#334155" stroke-width="1.5"/>
+<text x="880.0" y="146" font-size="17" text-anchor="middle" fill="#0f172a">8</text>
+<text x="500" y="192" font-size="16" text-anchor="middle" fill="#0f172a">¿k ≤ 4? sí: el mínimo está entre 0 y 4</text>
+<text x="40" y="215" font-size="16" text-anchor="start" fill="#0f172a">Pregunta 2</text>
+<rect x="88" y="238" width="64" height="44" rx="8" fill="#dcfce7" stroke="#334155" stroke-width="1.5"/>
+<text x="120.0" y="266" font-size="17" text-anchor="middle" fill="#0f172a">0</text>
+<rect x="183" y="238" width="64" height="44" rx="8" fill="#dcfce7" stroke="#334155" stroke-width="1.5"/>
+<text x="215.0" y="266" font-size="17" text-anchor="middle" fill="#0f172a">1</text>
+<rect x="278" y="238" width="64" height="44" rx="8" fill="#ffedd5" stroke="#334155" stroke-width="1.5"/>
+<text x="310.0" y="266" font-size="17" text-anchor="middle" fill="#0f172a">2</text>
+<rect x="373" y="238" width="64" height="44" rx="8" fill="#dcfce7" stroke="#334155" stroke-width="1.5"/>
+<text x="405.0" y="266" font-size="17" text-anchor="middle" fill="#0f172a">3</text>
+<rect x="468" y="238" width="64" height="44" rx="8" fill="#dcfce7" stroke="#334155" stroke-width="1.5"/>
+<text x="500.0" y="266" font-size="17" text-anchor="middle" fill="#0f172a">4</text>
+<rect x="563" y="238" width="64" height="44" rx="8" fill="#eef2f7" stroke="#334155" stroke-width="1.5"/>
+<text x="595.0" y="266" font-size="17" text-anchor="middle" fill="#0f172a">5</text>
+<rect x="658" y="238" width="64" height="44" rx="8" fill="#eef2f7" stroke="#334155" stroke-width="1.5"/>
+<text x="690.0" y="266" font-size="17" text-anchor="middle" fill="#0f172a">6</text>
+<rect x="753" y="238" width="64" height="44" rx="8" fill="#eef2f7" stroke="#334155" stroke-width="1.5"/>
+<text x="785.0" y="266" font-size="17" text-anchor="middle" fill="#0f172a">7</text>
+<rect x="848" y="238" width="64" height="44" rx="8" fill="#eef2f7" stroke="#334155" stroke-width="1.5"/>
+<text x="880.0" y="266" font-size="17" text-anchor="middle" fill="#0f172a">8</text>
+<text x="500" y="312" font-size="16" text-anchor="middle" fill="#0f172a">¿k ≤ 2? no: el mínimo está entre 3 y 4</text>
+<text x="40" y="335" font-size="16" text-anchor="start" fill="#0f172a">Pregunta 3</text>
+<rect x="88" y="358" width="64" height="44" rx="8" fill="#eef2f7" stroke="#334155" stroke-width="1.5"/>
+<text x="120.0" y="386" font-size="17" text-anchor="middle" fill="#0f172a">0</text>
+<rect x="183" y="358" width="64" height="44" rx="8" fill="#eef2f7" stroke="#334155" stroke-width="1.5"/>
+<text x="215.0" y="386" font-size="17" text-anchor="middle" fill="#0f172a">1</text>
+<rect x="278" y="358" width="64" height="44" rx="8" fill="#eef2f7" stroke="#334155" stroke-width="1.5"/>
+<text x="310.0" y="386" font-size="17" text-anchor="middle" fill="#0f172a">2</text>
+<rect x="373" y="358" width="64" height="44" rx="8" fill="#ffedd5" stroke="#334155" stroke-width="1.5"/>
+<text x="405.0" y="386" font-size="17" text-anchor="middle" fill="#0f172a">3</text>
+<rect x="468" y="358" width="64" height="44" rx="8" fill="#dcfce7" stroke="#334155" stroke-width="1.5"/>
+<text x="500.0" y="386" font-size="17" text-anchor="middle" fill="#0f172a">4</text>
+<rect x="563" y="358" width="64" height="44" rx="8" fill="#eef2f7" stroke="#334155" stroke-width="1.5"/>
+<text x="595.0" y="386" font-size="17" text-anchor="middle" fill="#0f172a">5</text>
+<rect x="658" y="358" width="64" height="44" rx="8" fill="#eef2f7" stroke="#334155" stroke-width="1.5"/>
+<text x="690.0" y="386" font-size="17" text-anchor="middle" fill="#0f172a">6</text>
+<rect x="753" y="358" width="64" height="44" rx="8" fill="#eef2f7" stroke="#334155" stroke-width="1.5"/>
+<text x="785.0" y="386" font-size="17" text-anchor="middle" fill="#0f172a">7</text>
+<rect x="848" y="358" width="64" height="44" rx="8" fill="#eef2f7" stroke="#334155" stroke-width="1.5"/>
+<text x="880.0" y="386" font-size="17" text-anchor="middle" fill="#0f172a">8</text>
+<text x="500" y="432" font-size="16" text-anchor="middle" fill="#0f172a">¿k ≤ 3? no: el mínimo es 4</text>
+<text x="500" y="495" font-size="16" text-anchor="middle" fill="#0f172a">Naranja: valor preguntado. Verde: valores todavía posibles</text>
+<text x="500" y="525" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">3 preguntas en lugar de 9</text>
+</svg>

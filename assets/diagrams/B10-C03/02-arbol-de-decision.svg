@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Árbol de decisión para ordenar tres elementos</title>
+<desc>Cada comparación tiene dos salidas y las hojas deben cubrir las seis ordenaciones posibles.</desc>
+<rect x="0" y="0" width="1000" height="560" fill="#fbfaf7"/>
+<text x="500" y="48" font-size="24" text-anchor="middle" fill="#1f2937" font-weight="bold">Ordenar a, b, c: seis respuestas posibles, seis hojas</text>
+<rect x="440.0" y="90" width="120" height="44" rx="8" fill="#dbeafe" stroke="#1f2937" stroke-width="1.5"/>
+<text x="500.0" y="118" font-size="17" text-anchor="middle" fill="#1f2937">¿a &lt; b?</text>
+<rect x="210.0" y="180" width="120" height="44" rx="8" fill="#dbeafe" stroke="#1f2937" stroke-width="1.5"/>
+<text x="270.0" y="208" font-size="17" text-anchor="middle" fill="#1f2937">¿b &lt; c?</text>
+<rect x="670.0" y="180" width="120" height="44" rx="8" fill="#dbeafe" stroke="#1f2937" stroke-width="1.5"/>
+<text x="730.0" y="208" font-size="17" text-anchor="middle" fill="#1f2937">¿a &lt; c?</text>
+<line x1="470" y1="134" x2="290" y2="180" stroke="#374151" stroke-width="2"/>
+<line x1="530" y1="134" x2="710" y2="180" stroke="#374151" stroke-width="2"/>
+<text x="350" y="148" font-size="17" text-anchor="middle" fill="#1f2937">sí</text>
+<text x="650" y="148" font-size="17" text-anchor="middle" fill="#1f2937">no</text>
+<rect x="50.0" y="290" width="100" height="44" rx="8" fill="#dcfce7" stroke="#1f2937" stroke-width="1.5"/>
+<text x="100.0" y="318" font-size="17" text-anchor="middle" fill="#1f2937">a&lt;b&lt;c</text>
+<rect x="280.0" y="290" width="120" height="44" rx="8" fill="#dbeafe" stroke="#1f2937" stroke-width="1.5"/>
+<text x="340.0" y="318" font-size="17" text-anchor="middle" fill="#1f2937">¿a &lt; c?</text>
+<rect x="610.0" y="290" width="100" height="44" rx="8" fill="#dcfce7" stroke="#1f2937" stroke-width="1.5"/>
+<text x="660.0" y="318" font-size="17" text-anchor="middle" fill="#1f2937">b&lt;a&lt;c</text>
+<rect x="830.0" y="290" width="120" height="44" rx="8" fill="#dbeafe" stroke="#1f2937" stroke-width="1.5"/>
+<text x="890.0" y="318" font-size="17" text-anchor="middle" fill="#1f2937">¿b &lt; c?</text>
+<line x1="250" y1="224" x2="110" y2="290" stroke="#374151" stroke-width="2"/>
+<line x1="290" y1="224" x2="340" y2="290" stroke="#374151" stroke-width="2"/>
+<line x1="710" y1="224" x2="660" y2="290" stroke="#374151" stroke-width="2"/>
+<line x1="750" y1="224" x2="880" y2="290" stroke="#374151" stroke-width="2"/>
+<rect x="220.0" y="400" width="100" height="44" rx="8" fill="#dcfce7" stroke="#1f2937" stroke-width="1.5"/>
+<text x="270.0" y="428" font-size="17" text-anchor="middle" fill="#1f2937">a&lt;c&lt;b</text>
+<rect x="360.0" y="400" width="100" height="44" rx="8" fill="#dcfce7" stroke="#1f2937" stroke-width="1.5"/>
+<text x="410.0" y="428" font-size="17" text-anchor="middle" fill="#1f2937">c&lt;a&lt;b</text>
+<rect x="765.0" y="400" width="100" height="44" rx="8" fill="#dcfce7" stroke="#1f2937" stroke-width="1.5"/>
+<text x="815.0" y="428" font-size="17" text-anchor="middle" fill="#1f2937">b&lt;c&lt;a</text>
+<rect x="885.0" y="400" width="90" height="44" rx="8" fill="#dcfce7" stroke="#1f2937" stroke-width="1.5"/>
+<text x="930.0" y="428" font-size="17" text-anchor="middle" fill="#1f2937">c&lt;b&lt;a</text>
+<line x1="320" y1="334" x2="270" y2="400" stroke="#374151" stroke-width="2"/>
+<line x1="360" y1="334" x2="410" y2="400" stroke="#374151" stroke-width="2"/>
+<line x1="870" y1="334" x2="815" y2="400" stroke="#374151" stroke-width="2"/>
+<line x1="910" y1="334" x2="930" y2="400" stroke="#374151" stroke-width="2"/>
+<text x="500" y="495" font-size="17" text-anchor="middle" fill="#1f2937">Altura mínima: 3, porque con 2 comparaciones solo hay 4 hojas y 4 &lt; 6.</text>
+<text x="500" y="525" font-size="16" text-anchor="middle" fill="#4b5563">En general hacen falta al menos ⌈log₂ n!⌉ comparaciones en el peor caso.</text>
+</svg>

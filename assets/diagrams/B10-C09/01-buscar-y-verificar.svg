@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Buscar frente a verificar</title>
+<desc>Encontrar un subconjunto puede exigir 64 pruebas; verificar uno propuesto exige sumar sus elementos.</desc>
+<rect x="0" y="0" width="1000" height="560" fill="#fbfaf7"/>
+<text x="500" y="48" font-size="24" text-anchor="middle" fill="#1f2937" font-weight="bold">Conjunto {3, 34, 4, 12, 5, 2} y meta 9</text>
+<rect x="60" y="120" width="400" height="70" rx="8" fill="#fee2e2" stroke="#1f2937" stroke-width="1.5"/>
+<text x="260.0" y="162" font-size="19" text-anchor="middle" fill="#1f2937">Buscar sin pistas</text>
+<rect x="540" y="120" width="400" height="70" rx="8" fill="#dcfce7" stroke="#1f2937" stroke-width="1.5"/>
+<text x="740.0" y="162" font-size="19" text-anchor="middle" fill="#1f2937">Verificar un certificado</text>
+<rect x="60" y="230" width="400" height="180" rx="8" fill="#ffffff" stroke="#1f2937" stroke-width="1.5"/>
+<text x="260.0" y="276" font-size="18" text-anchor="middle" fill="#1f2937">2⁶ = 64 subconjuntos</text>
+<text x="260.0" y="301" font-size="18" text-anchor="middle" fill="#1f2937">{3} suma 3: no</text>
+<text x="260.0" y="326" font-size="18" text-anchor="middle" fill="#1f2937">{34, 4} suma 38: no</text>
+<text x="260.0" y="352" font-size="18" text-anchor="middle" fill="#1f2937">y así hasta acertar</text>
+<text x="260.0" y="377" font-size="18" text-anchor="middle" fill="#1f2937">o agotarlos todos</text>
+<rect x="540" y="230" width="400" height="180" rx="8" fill="#ffffff" stroke="#1f2937" stroke-width="1.5"/>
+<text x="740.0" y="288" font-size="18" text-anchor="middle" fill="#1f2937">Certificado: {4, 5}</text>
+<text x="740.0" y="314" font-size="18" text-anchor="middle" fill="#1f2937">¿están en el conjunto? sí</text>
+<text x="740.0" y="339" font-size="18" text-anchor="middle" fill="#1f2937">4 + 5 = 9</text>
+<text x="740.0" y="364" font-size="18" text-anchor="middle" fill="#1f2937">respuesta: sí</text>
+<text x="500" y="470" font-size="18" text-anchor="middle" fill="#1f2937">La búsqueda crece como 2ⁿ; la comprobación crece como n.</text>
+<text x="500" y="510" font-size="16" text-anchor="middle" fill="#4b5563">No saber buscar rápido no demuestra que sea imposible.</text>
+</svg>

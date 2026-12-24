@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cómo se arma la prueba de Cook-Levin</title>
+<desc>Dos partes: SAT está en NP porque se verifica una asignación; y todo problema de NP se reduce a SAT mediante cuatro familias de cláusulas.</desc>
+<rect x="0" y="0" width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Cómo se arma la prueba de Cook-Levin</text>
+<rect x="60" y="80" width="880" height="70" rx="8" fill="#dcfce7" stroke="#334155" stroke-width="1.5"/>
+<text x="500.0" y="109" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Parte 1: SAT está en NP</text>
+<text x="500.0" y="133" font-size="17" text-anchor="middle" fill="#0f172a">el certificado es una asignación y se evalúa en tiempo lineal</text>
+<text x="500" y="200" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">Parte 2: todo lenguaje de NP se reduce a SAT</text>
+<rect x="40" y="230" width="200" height="120" rx="8" fill="#dbeafe" stroke="#334155" stroke-width="1.5"/>
+<text x="140.0" y="272" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Unicidad</text>
+<text x="140.0" y="296" font-size="16" text-anchor="middle" fill="#0f172a">un estado, un</text>
+<text x="140.0" y="319" font-size="16" text-anchor="middle" fill="#0f172a">cabezal, un símbolo</text>
+<line x1="140" y1="352" x2="500" y2="428" stroke="#334155" stroke-width="2"/>
+<polygon points="500.0,428.0 490.3,420.9 488.3,430.5" fill="#334155"/>
+<rect x="280" y="230" width="200" height="120" rx="8" fill="#dbeafe" stroke="#334155" stroke-width="1.5"/>
+<text x="380.0" y="272" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Inicio</text>
+<text x="380.0" y="296" font-size="16" text-anchor="middle" fill="#0f172a">la cinta contiene</text>
+<text x="380.0" y="319" font-size="16" text-anchor="middle" fill="#0f172a">la entrada x</text>
+<line x1="380" y1="352" x2="500" y2="428" stroke="#334155" stroke-width="2"/>
+<polygon points="500.0,428.0 493.4,418.0 488.1,426.3" fill="#334155"/>
+<rect x="520" y="230" width="200" height="120" rx="8" fill="#dbeafe" stroke="#334155" stroke-width="1.5"/>
+<text x="620.0" y="272" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Transición</text>
+<text x="620.0" y="296" font-size="16" text-anchor="middle" fill="#0f172a">cada fila sigue</text>
+<text x="620.0" y="319" font-size="16" text-anchor="middle" fill="#0f172a">de la anterior</text>
+<line x1="620" y1="352" x2="500" y2="428" stroke="#334155" stroke-width="2"/>
+<polygon points="500.0,428.0 511.9,426.3 506.6,418.0" fill="#334155"/>
+<rect x="760" y="230" width="200" height="120" rx="8" fill="#dbeafe" stroke="#334155" stroke-width="1.5"/>
+<text x="860.0" y="272" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Aceptación</text>
+<text x="860.0" y="296" font-size="16" text-anchor="middle" fill="#0f172a">al final se está</text>
+<text x="860.0" y="319" font-size="16" text-anchor="middle" fill="#0f172a">en estado qa</text>
+<line x1="860" y1="352" x2="500" y2="428" stroke="#334155" stroke-width="2"/>
+<polygon points="500.0,428.0 511.7,430.5 509.7,420.9" fill="#334155"/>
+<rect x="250" y="430" width="500" height="64" rx="8" fill="#ffedd5" stroke="#334155" stroke-width="1.5"/>
+<text x="500.0" y="468" font-size="18" text-anchor="middle" fill="#0f172a">Fórmula φ(x): conjunción de todo</text>
+<text x="500" y="535" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">φ(x) es satisfacible si y solo si la máquina puede aceptar x</text>
+</svg>

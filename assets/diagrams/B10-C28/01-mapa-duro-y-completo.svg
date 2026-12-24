@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="Arial, Helvetica, sans-serif">
+<title>NP-duro frente a NP-completo (suponiendo P distinto de NP)</title>
+<desc>La región NP contiene a P y comparte con la región NP-dura los problemas NP-completos; fuera de NP quedan problemas duros como la parada y el viajante de optimización.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5b6678"/></marker></defs>
+<rect x="0" y="0" width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="22" text-anchor="middle" font-weight="bold" fill="#1b2533">NP-duro frente a NP-completo (suponiendo P distinto de NP)</text>
+<rect x="40" y="90" width="490" height="330" rx="14" fill="#e3efff" stroke="#1f6feb" stroke-width="2.5"/>
+<rect x="290" y="140" width="670" height="265" rx="14" fill="#fdf0e0" fill-opacity="0.75" stroke="#c96a12" stroke-width="2.5"/>
+<text x="160" y="120" font-size="16" text-anchor="middle" font-weight="bold" fill="#1b2533">NP (se verifica rápido)</text>
+<rect x="60" y="240" width="200" height="130" rx="10" fill="#e4f6ea" stroke="#2e8b57" stroke-width="2"/>
+<text x="160" y="287.6" font-size="16" text-anchor="middle" font-weight="bold" fill="#1b2533">P</text>
+<text x="160" y="310.6" font-size="16" text-anchor="middle" font-weight="normal" fill="#1b2533">ordenar</text>
+<text x="160" y="333.6" font-size="16" text-anchor="middle" font-weight="normal" fill="#1b2533">camino mínimo</text>
+<rect x="310" y="180" width="200" height="190" rx="10" fill="#eee9ff" stroke="#6a4fd0" stroke-width="2"/>
+<text x="410" y="246.1" font-size="16" text-anchor="middle" font-weight="bold" fill="#1b2533">NP-completos</text>
+<text x="410" y="269.1" font-size="16" text-anchor="middle" font-weight="normal" fill="#1b2533">satisfacibilidad</text>
+<text x="410" y="292.1" font-size="16" text-anchor="middle" font-weight="normal" fill="#1b2533">ciclo hamiltoniano</text>
+<text x="410" y="315.1" font-size="16" text-anchor="middle" font-weight="normal" fill="#1b2533">viajante (decisión)</text>
+<text x="750" y="170" font-size="16" text-anchor="middle" font-weight="bold" fill="#1b2533">NP-duro (incluye a los completos)</text>
+<rect x="590" y="200" width="340" height="80" rx="10" fill="#ffffff" stroke="#8a94a6" stroke-width="2"/>
+<text x="760" y="234.25" font-size="15" text-anchor="middle" font-weight="bold" fill="#1b2533">viajante de optimización</text>
+<text x="760" y="256.25" font-size="15" text-anchor="middle" font-weight="normal" fill="#1b2533">devuelve una ruta, no sí/no</text>
+<rect x="590" y="300" width="340" height="80" rx="10" fill="#fde8e8" stroke="#c0392b" stroke-width="2"/>
+<text x="760" y="334.25" font-size="15" text-anchor="middle" font-weight="bold" fill="#1b2533">problema de la parada</text>
+<text x="760" y="356.25" font-size="15" text-anchor="middle" font-weight="normal" fill="#1b2533">indecidible</text>
+<line x1="60" y1="450" x2="940" y2="450" stroke="#5b6678" stroke-width="2.5" marker-end="url(#a)"/>
+<text x="500" y="485" font-size="16" text-anchor="middle" font-weight="normal" fill="#1b2533">La dificultad crece hacia la derecha; NP-duro no tiene techo</text>
+<text x="500" y="515" font-size="15" text-anchor="middle" font-weight="normal" fill="#1b2533">Si P = NP, este dibujo cambia: nadie lo ha decidido</text>
+</svg>

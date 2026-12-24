@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="Arial, Helvetica, sans-serif">
+<title>Del ciclo hamiltoniano al viajante</title>
+<desc>A la izquierda un grafo de cinco vértices; a la derecha las mismas ciudades con coste 1 en las aristas y coste 2 en las parejas sin arista, con presupuesto 5.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5b6678"/></marker></defs>
+<rect x="0" y="0" width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="22" text-anchor="middle" font-weight="bold" fill="#1b2533">Del ciclo hamiltoniano al viajante</text>
+<line x1="220" y1="150" x2="344" y2="240" stroke="#5b6678" stroke-width="2.5"/>
+<line x1="220" y1="150" x2="96" y2="240" stroke="#5b6678" stroke-width="2.5"/>
+<line x1="344" y1="240" x2="296" y2="385" stroke="#5b6678" stroke-width="2.5"/>
+<line x1="344" y1="240" x2="144" y2="385" stroke="#5b6678" stroke-width="2.5"/>
+<line x1="296" y1="385" x2="144" y2="385" stroke="#5b6678" stroke-width="2.5"/>
+<line x1="144" y1="385" x2="96" y2="240" stroke="#5b6678" stroke-width="2.5"/>
+<circle cx="220" cy="150" r="24" fill="#e3efff" stroke="#1f6feb" stroke-width="2.5"/>
+<text x="220" y="156" font-size="16" text-anchor="middle" font-weight="bold" fill="#1b2533">0</text>
+<circle cx="344" cy="240" r="24" fill="#e3efff" stroke="#1f6feb" stroke-width="2.5"/>
+<text x="344" y="246" font-size="16" text-anchor="middle" font-weight="bold" fill="#1b2533">1</text>
+<circle cx="296" cy="385" r="24" fill="#e3efff" stroke="#1f6feb" stroke-width="2.5"/>
+<text x="296" y="391" font-size="16" text-anchor="middle" font-weight="bold" fill="#1b2533">2</text>
+<circle cx="144" cy="385" r="24" fill="#e3efff" stroke="#1f6feb" stroke-width="2.5"/>
+<text x="144" y="391" font-size="16" text-anchor="middle" font-weight="bold" fill="#1b2533">3</text>
+<circle cx="96" cy="240" r="24" fill="#e3efff" stroke="#1f6feb" stroke-width="2.5"/>
+<text x="96" y="246" font-size="16" text-anchor="middle" font-weight="bold" fill="#1b2533">4</text>
+<line x1="720" y1="150" x2="844" y2="240" stroke="#2e8b57" stroke-width="2.5"/>
+<line x1="720" y1="150" x2="796" y2="385" stroke="#c0392b" stroke-width="2.5" stroke-dasharray="7 6"/>
+<line x1="720" y1="150" x2="644" y2="385" stroke="#c0392b" stroke-width="2.5" stroke-dasharray="7 6"/>
+<line x1="720" y1="150" x2="596" y2="240" stroke="#2e8b57" stroke-width="2.5"/>
+<line x1="844" y1="240" x2="796" y2="385" stroke="#2e8b57" stroke-width="2.5"/>
+<line x1="844" y1="240" x2="644" y2="385" stroke="#2e8b57" stroke-width="2.5"/>
+<line x1="844" y1="240" x2="596" y2="240" stroke="#c0392b" stroke-width="2.5" stroke-dasharray="7 6"/>
+<line x1="796" y1="385" x2="644" y2="385" stroke="#2e8b57" stroke-width="2.5"/>
+<line x1="796" y1="385" x2="596" y2="240" stroke="#c0392b" stroke-width="2.5" stroke-dasharray="7 6"/>
+<line x1="644" y1="385" x2="596" y2="240" stroke="#2e8b57" stroke-width="2.5"/>
+<circle cx="720" cy="150" r="24" fill="#e3efff" stroke="#1f6feb" stroke-width="2.5"/>
+<text x="720" y="156" font-size="16" text-anchor="middle" font-weight="bold" fill="#1b2533">0</text>
+<circle cx="844" cy="240" r="24" fill="#e3efff" stroke="#1f6feb" stroke-width="2.5"/>
+<text x="844" y="246" font-size="16" text-anchor="middle" font-weight="bold" fill="#1b2533">1</text>
+<circle cx="796" cy="385" r="24" fill="#e3efff" stroke="#1f6feb" stroke-width="2.5"/>
+<text x="796" y="391" font-size="16" text-anchor="middle" font-weight="bold" fill="#1b2533">2</text>
+<circle cx="644" cy="385" r="24" fill="#e3efff" stroke="#1f6feb" stroke-width="2.5"/>
+<text x="644" y="391" font-size="16" text-anchor="middle" font-weight="bold" fill="#1b2533">3</text>
+<circle cx="596" cy="240" r="24" fill="#e3efff" stroke="#1f6feb" stroke-width="2.5"/>
+<text x="596" y="246" font-size="16" text-anchor="middle" font-weight="bold" fill="#1b2533">4</text>
+<text x="220" y="95" font-size="17" text-anchor="middle" font-weight="bold" fill="#1b2533">Grafo G: ¿hay ciclo?</text>
+<text x="720" y="95" font-size="17" text-anchor="middle" font-weight="bold" fill="#1b2533">Ciudades: ¿vuelta de coste 5 o menos?</text>
+<line x1="390" y1="280" x2="540" y2="280" stroke="#5b6678" stroke-width="2.5" marker-end="url(#a)"/>
+<text x="465" y="262" font-size="15" text-anchor="middle" font-weight="normal" fill="#1b2533">reducción</text>
+<text x="500" y="460" font-size="15" text-anchor="middle" font-weight="normal" fill="#1b2533">Línea continua: coste 1 (arista). Línea discontinua: coste 2 (no hay arista)</text>
+<text x="500" y="495" font-size="16" text-anchor="middle" font-weight="bold" fill="#1b2533">Cinco tramos: coste 5 solo si todos son aristas</text>
+</svg>

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Máquina de Turing frente a máquina RAM</title>
+<desc>A la izquierda una cinta con un cabezal que solo se mueve a la celda vecina; a la derecha registros numerados con acceso directo.</desc>
+<rect x="0" y="0" width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Máquina de Turing frente a máquina RAM</text>
+<text x="250" y="90" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">Turing: acceso secuencial</text>
+<rect x="60" y="150" width="56" height="56" rx="8" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<text x="88.0" y="185" font-size="20" text-anchor="middle" fill="#0f172a">1</text>
+<rect x="116" y="150" width="56" height="56" rx="8" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<text x="144.0" y="185" font-size="20" text-anchor="middle" fill="#0f172a">0</text>
+<rect x="172" y="150" width="56" height="56" rx="8" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<text x="200.0" y="185" font-size="20" text-anchor="middle" fill="#0f172a">1</text>
+<rect x="228" y="150" width="56" height="56" rx="8" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<text x="256.0" y="185" font-size="20" text-anchor="middle" fill="#0f172a">1</text>
+<rect x="284" y="150" width="56" height="56" rx="8" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<text x="312.0" y="185" font-size="20" text-anchor="middle" fill="#0f172a">0</text>
+<rect x="340" y="150" width="56" height="56" rx="8" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<text x="368.0" y="185" font-size="20" text-anchor="middle" fill="#0f172a">1</text>
+<rect x="396" y="150" width="56" height="56" rx="8" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<text x="424.0" y="185" font-size="20" text-anchor="middle" fill="#0f172a">_</text>
+<line x1="200" y1="270" x2="200" y2="212" stroke="#334155" stroke-width="2"/>
+<polygon points="200.0,212.0 195.1,223.0 204.9,223.0" fill="#334155"/>
+<rect x="110" y="272" width="180" height="54" rx="8" fill="#ffedd5" stroke="#334155" stroke-width="1.5"/>
+<text x="200.0" y="305" font-size="17" text-anchor="middle" fill="#0f172a">estado q</text>
+<text x="250" y="370" font-size="16" text-anchor="middle" fill="#0f172a">Un paso: leer, escribir,</text>
+<text x="250" y="394" font-size="16" text-anchor="middle" fill="#0f172a">mover UNA celda</text>
+<text x="250" y="440" font-size="16" text-anchor="middle" fill="#0f172a">Ir de un extremo a otro: n pasos</text>
+<line x1="500" y1="75" x2="500" y2="500" stroke="#94a3b8" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="750" y="90" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">RAM: acceso directo</text>
+<rect x="790" y="120" width="150" height="38" rx="8" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<text x="865.0" y="145" font-size="16" text-anchor="middle" fill="#0f172a">R0 = 5</text>
+<rect x="790" y="164" width="150" height="38" rx="8" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<text x="865.0" y="189" font-size="16" text-anchor="middle" fill="#0f172a">R1 = 1</text>
+<rect x="790" y="208" width="150" height="38" rx="8" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<text x="865.0" y="233" font-size="16" text-anchor="middle" fill="#0f172a">R2 = 0</text>
+<rect x="790" y="252" width="150" height="38" rx="8" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<text x="865.0" y="277" font-size="16" text-anchor="middle" fill="#0f172a">R3 = 1</text>
+<rect x="790" y="296" width="150" height="38" rx="8" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<text x="865.0" y="321" font-size="16" text-anchor="middle" fill="#0f172a">R4 = 1</text>
+<rect x="790" y="340" width="150" height="38" rx="8" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<text x="865.0" y="365" font-size="16" text-anchor="middle" fill="#0f172a">R5 = 1</text>
+<rect x="560" y="230" width="150" height="60" rx="8" fill="#ffedd5" stroke="#334155" stroke-width="1.5"/>
+<text x="635.0" y="254" font-size="15" text-anchor="middle" fill="#0f172a" font-weight="bold">programa</text>
+<text x="635.0" y="276" font-size="15" text-anchor="middle" fill="#0f172a">y contador</text>
+<line x1="712" y1="260" x2="786" y2="315" stroke="#334155" stroke-width="2"/>
+<polygon points="786.0,315.0 780.1,304.5 774.3,312.4" fill="#334155"/>
+<text x="750" y="420" font-size="16" text-anchor="middle" fill="#0f172a">Un paso: operar con el registro</text>
+<text x="750" y="444" font-size="16" text-anchor="middle" fill="#0f172a">cuya dirección se calcule</text>
+<text x="500" y="530" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Ambas calculan lo mismo; cambia el precio de llegar a un dato</text>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Valor frente a tamaño de la entrada</title>
+<desc>La división por tentativa hace unas raíz de N divisiones, que es exponencial en el número de bits.</desc>
+<rect x="0" y="0" width="1000" height="560" fill="#fbfaf7"/>
+<text x="500" y="48" font-size="24" text-anchor="middle" fill="#1f2937" font-weight="bold">El tamaño de un número es su cantidad de bits</text>
+<text x="190" y="110" font-size="19" text-anchor="middle" fill="#1f2937" font-weight="bold">bits de N</text>
+<text x="500" y="110" font-size="19" text-anchor="middle" fill="#1f2937" font-weight="bold">divisiones ≤ √N</text>
+<text x="810" y="110" font-size="19" text-anchor="middle" fill="#1f2937" font-weight="bold">Euclides (orden)</text>
+<rect x="70" y="135" width="860" height="62" rx="8" fill="#dcfce7" stroke="#1f2937" stroke-width="1.5"/>
+<text x="190" y="173" font-size="19" text-anchor="middle" fill="#1f2937">10</text>
+<text x="500" y="173" font-size="19" text-anchor="middle" fill="#1f2937">≈ 32</text>
+<text x="810" y="173" font-size="19" text-anchor="middle" fill="#1f2937">≈ 10 pasos</text>
+<rect x="70" y="213" width="860" height="62" rx="8" fill="#dbeafe" stroke="#1f2937" stroke-width="1.5"/>
+<text x="190" y="251" font-size="19" text-anchor="middle" fill="#1f2937">20</text>
+<text x="500" y="251" font-size="19" text-anchor="middle" fill="#1f2937">≈ 1 024</text>
+<text x="810" y="251" font-size="19" text-anchor="middle" fill="#1f2937">≈ 20 pasos</text>
+<rect x="70" y="291" width="860" height="62" rx="8" fill="#fde7cf" stroke="#1f2937" stroke-width="1.5"/>
+<text x="190" y="329" font-size="19" text-anchor="middle" fill="#1f2937">40</text>
+<text x="500" y="329" font-size="19" text-anchor="middle" fill="#1f2937">≈ 1 048 576</text>
+<text x="810" y="329" font-size="19" text-anchor="middle" fill="#1f2937">≈ 40 pasos</text>
+<rect x="70" y="369" width="860" height="62" rx="8" fill="#fee2e2" stroke="#1f2937" stroke-width="1.5"/>
+<text x="190" y="407" font-size="19" text-anchor="middle" fill="#1f2937">80</text>
+<text x="500" y="407" font-size="19" text-anchor="middle" fill="#1f2937">≈ 1,1·10¹²</text>
+<text x="810" y="407" font-size="19" text-anchor="middle" fill="#1f2937">≈ 80 pasos</text>
+<text x="500" y="500" font-size="16" text-anchor="middle" fill="#4b5563">Cada 20 bits más multiplica por 1 024 las divisiones, pero solo suma pasos a Euclides.</text>
+</svg>

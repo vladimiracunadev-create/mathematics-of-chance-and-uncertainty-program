@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="Arial, Helvetica, sans-serif">
+<title>Los datos viajan en bloques de B elementos</title>
+<desc>Memoria lenta con muchos bloques a la izquierda y memoria rápida de tamaño M a la derecha; una transferencia mueve un bloque.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5b6678"/></marker></defs>
+<rect x="0" y="0" width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="22" text-anchor="middle" font-weight="bold" fill="#1b2533">Los datos viajan en bloques de B elementos</text>
+<text x="210" y="100" font-size="17" text-anchor="middle" font-weight="bold" fill="#1b2533">Memoria lenta: N elementos</text>
+<rect x="80" y="125" width="62" height="44" rx="6" fill="#ffffff" stroke="#8a94a6" stroke-width="2"/>
+<rect x="148" y="125" width="62" height="44" rx="6" fill="#ffffff" stroke="#8a94a6" stroke-width="2"/>
+<rect x="216" y="125" width="62" height="44" rx="6" fill="#ffffff" stroke="#8a94a6" stroke-width="2"/>
+<rect x="284" y="125" width="62" height="44" rx="6" fill="#ffffff" stroke="#8a94a6" stroke-width="2"/>
+<rect x="80" y="177" width="62" height="44" rx="6" fill="#ffffff" stroke="#8a94a6" stroke-width="2"/>
+<rect x="148" y="177" width="62" height="44" rx="6" fill="#ffffff" stroke="#8a94a6" stroke-width="2"/>
+<rect x="216" y="177" width="62" height="44" rx="6" fill="#ffffff" stroke="#8a94a6" stroke-width="2"/>
+<rect x="284" y="177" width="62" height="44" rx="6" fill="#fdf0e0" stroke="#8a94a6" stroke-width="2"/>
+<rect x="80" y="229" width="62" height="44" rx="6" fill="#ffffff" stroke="#8a94a6" stroke-width="2"/>
+<rect x="148" y="229" width="62" height="44" rx="6" fill="#ffffff" stroke="#8a94a6" stroke-width="2"/>
+<rect x="216" y="229" width="62" height="44" rx="6" fill="#ffffff" stroke="#8a94a6" stroke-width="2"/>
+<rect x="284" y="229" width="62" height="44" rx="6" fill="#ffffff" stroke="#8a94a6" stroke-width="2"/>
+<rect x="80" y="281" width="62" height="44" rx="6" fill="#ffffff" stroke="#8a94a6" stroke-width="2"/>
+<rect x="148" y="281" width="62" height="44" rx="6" fill="#ffffff" stroke="#8a94a6" stroke-width="2"/>
+<rect x="216" y="281" width="62" height="44" rx="6" fill="#ffffff" stroke="#8a94a6" stroke-width="2"/>
+<rect x="284" y="281" width="62" height="44" rx="6" fill="#ffffff" stroke="#8a94a6" stroke-width="2"/>
+<rect x="80" y="333" width="62" height="44" rx="6" fill="#ffffff" stroke="#8a94a6" stroke-width="2"/>
+<rect x="148" y="333" width="62" height="44" rx="6" fill="#ffffff" stroke="#8a94a6" stroke-width="2"/>
+<rect x="216" y="333" width="62" height="44" rx="6" fill="#ffffff" stroke="#8a94a6" stroke-width="2"/>
+<rect x="284" y="333" width="62" height="44" rx="6" fill="#ffffff" stroke="#8a94a6" stroke-width="2"/>
+<text x="210" y="420" font-size="15" text-anchor="middle" font-weight="normal" fill="#1b2533">cada casilla es un bloque de B</text>
+<rect x="650" y="150" width="280" height="210" rx="10" fill="#e3efff" stroke="#1f6feb" stroke-width="2"/>
+<text x="790" y="130" font-size="17" text-anchor="middle" font-weight="bold" fill="#1b2533">Memoria rápida: M elementos</text>
+<rect x="680" y="170" width="220" height="48" rx="10" fill="#fdf0e0" stroke="#c96a12" stroke-width="2"/>
+<text x="790" y="199.25" font-size="15" text-anchor="middle" font-weight="normal" fill="#1b2533">bloque recién traído</text>
+<rect x="680" y="228" width="220" height="48" rx="10" fill="#ffffff" stroke="#8a94a6" stroke-width="2"/>
+<text x="790" y="257.25" font-size="15" text-anchor="middle" font-weight="normal" fill="#1b2533">bloque</text>
+<rect x="680" y="286" width="220" height="48" rx="10" fill="#ffffff" stroke="#8a94a6" stroke-width="2"/>
+<text x="790" y="315.25" font-size="15" text-anchor="middle" font-weight="normal" fill="#1b2533">bloque</text>
+<line x1="360" y1="200" x2="645" y2="200" stroke="#5b6678" stroke-width="2.5" marker-end="url(#a)"/>
+<text x="502" y="180" font-size="15" text-anchor="middle" font-weight="normal" fill="#1b2533">1 transferencia = 1 bloque</text>
+<text x="790" y="395" font-size="15" text-anchor="middle" font-weight="normal" fill="#1b2533">caben M / B bloques</text>
+<text x="500" y="480" font-size="16" text-anchor="middle" font-weight="bold" fill="#1b2533">Solo se cuentan los viajes; calcular sobre la mesa es gratis en el modelo</text>
+<text x="500" y="515" font-size="15" text-anchor="middle" font-weight="normal" fill="#1b2533">Leer todo en orden: N / B viajes</text>
+</svg>
