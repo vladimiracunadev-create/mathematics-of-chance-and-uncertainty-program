@@ -3,9 +3,9 @@
 
 # 📝 Autoevaluación — B04
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 69 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 95 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-69-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-95-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -27,7 +27,7 @@
 ![Mapa de la página: Autoevaluación — B04](../../assets/diagramas/paginas/curriculum_b04_autoevaluacion.svg)
 <!-- figura:fin -->
 
-Responde primero por tu cuenta, a mano y con papel, y solo después lee la respuesta. Las verificaciones numéricas se comprobaron con Python. Recuerda que las clases de B04 siguen siendo fichas por desarrollar: esta autoevaluación comprueba tu comprensión de la guía de estudio.
+Responde primero por tu cuenta, a mano y con papel, y solo después lee la respuesta. Las verificaciones numéricas se comprobaron con Python. Las clases de este bloque están desarrolladas, cada una con diagramas, ejercicios resueltos y fuentes; ninguna se considera completa sin una revisión humana independiente.
 
 ### Pregunta 1
 

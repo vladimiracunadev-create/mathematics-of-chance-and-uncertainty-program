@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif" fill="#1f2937"><title>Cambiar de base para diagonalizar</title><desc>Recorrido en tres pasos: cambiar a coordenadas propias, escalar cada eje y volver.</desc><rect width="1000" height="560" fill="#fbfbf9"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#1f2937" font-weight="bold">Potencias por el camino de los autovectores</text>
+<rect x="60" y="120" width="250" height="90" rx="6" fill="#dbeafe" stroke="#9ca3af"/>
+<text x="185.0" y="157.35" font-size="17" text-anchor="middle" fill="#1f2937">Vector x</text>
+<text x="185.0" y="184.55" font-size="17" text-anchor="middle" fill="#1f2937">coordenadas usuales</text>
+<rect x="690" y="120" width="250" height="90" rx="6" fill="#dbeafe" stroke="#9ca3af"/>
+<text x="815.0" y="157.35" font-size="17" text-anchor="middle" fill="#1f2937">Vector A x</text>
+<text x="815.0" y="184.55" font-size="17" text-anchor="middle" fill="#1f2937">coordenadas usuales</text>
+<rect x="60" y="360" width="250" height="90" rx="6" fill="#fef3c7" stroke="#9ca3af"/>
+<text x="185.0" y="397.34999999999997" font-size="17" text-anchor="middle" fill="#1f2937">Coordenadas c</text>
+<text x="185.0" y="424.54999999999995" font-size="17" text-anchor="middle" fill="#1f2937">c = P⁻¹ x</text>
+<rect x="690" y="360" width="250" height="90" rx="6" fill="#fef3c7" stroke="#9ca3af"/>
+<text x="815.0" y="397.34999999999997" font-size="17" text-anchor="middle" fill="#1f2937">Coordenadas escaladas</text>
+<text x="815.0" y="424.54999999999995" font-size="17" text-anchor="middle" fill="#1f2937">D c</text>
+<line x1="316" y1="165" x2="674.0" y2="165.0" stroke="#1d4ed8" stroke-width="3"/>
+<polygon points="682.0,165.0 670.3,159.3 670.3,170.7" fill="#1d4ed8"/>
+<text x="500" y="145" font-size="17" text-anchor="middle" fill="#1d4ed8">multiplicar por A (mezcla ejes)</text>
+<line x1="185" y1="216" x2="185.0" y2="344.0" stroke="#b45309" stroke-width="3"/>
+<polygon points="185.0,352.0 190.7,340.3 179.3,340.3" fill="#b45309"/>
+<text x="202" y="290" font-size="20" text-anchor="start" fill="#b45309">P⁻¹</text>
+<line x1="316" y1="405" x2="674.0" y2="405.0" stroke="#b45309" stroke-width="3"/>
+<polygon points="682.0,405.0 670.3,399.3 670.3,410.7" fill="#b45309"/>
+<text x="500" y="385" font-size="17" text-anchor="middle" fill="#b45309">D: cada eje por su autovalor</text>
+<line x1="815" y1="352" x2="815.0" y2="226.0" stroke="#b45309" stroke-width="3"/>
+<polygon points="815.0,218.0 809.3,229.7 820.7,229.7" fill="#b45309"/>
+<text x="798" y="290" font-size="20" text-anchor="end" fill="#b45309">P</text>
+<text x="500" y="510" font-size="19" text-anchor="middle" fill="#1f2937" font-weight="bold">A = P D P⁻¹, y repetir k veces solo cambia D por Dᵏ</text>
+</svg>

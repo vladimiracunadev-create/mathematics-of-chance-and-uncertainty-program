@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Prueba de subespacio en tres pasos</title>
+<desc>Diagrama de decisión: vector cero, cierre por suma y cierre por escalar.</desc>
+<rect x="0" y="0" width="1000" height="560" fill="#fbfaf7"/>
+<text x="500" y="44" font-size="24" text-anchor="middle" fill="#1f2937" font-weight="bold">Las tres preguntas para un subconjunto W</text>
+<rect x="60" y="80" width="380" height="80" rx="6" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="250" y="127" font-size="20" text-anchor="middle" fill="#1f2937">1. ¿Está el vector cero?</text>
+<line x1="442" y1="120" x2="578" y2="120" stroke="#b91c1c" stroke-width="2.5"/>
+<polygon points="578.0,120.0 566.1,114.7 566.1,125.3" fill="#b91c1c" stroke="#b91c1c" stroke-width="1"/>
+<text x="510" y="108" font-size="17" text-anchor="middle" fill="#b91c1c">no</text>
+<rect x="580" y="80" width="370" height="80" rx="6" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.5"/>
+<text x="765" y="113" font-size="17" text-anchor="middle" fill="#b91c1c" font-weight="bold">W no es subespacio</text>
+<text x="765" y="140" font-size="16" text-anchor="middle" fill="#1f2937">falla: x + y = 1</text>
+<line x1="250" y1="162" x2="250" y2="213" stroke="#15803d" stroke-width="2.5"/>
+<polygon points="250.0,213.0 255.3,201.1 244.7,201.1" fill="#15803d" stroke="#15803d" stroke-width="1"/>
+<text x="270" y="194" font-size="17" text-anchor="start" fill="#15803d">sí</text>
+<rect x="60" y="215" width="380" height="80" rx="6" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="250" y="262" font-size="20" text-anchor="middle" fill="#1f2937">2. ¿u + v sigue en W?</text>
+<line x1="442" y1="255" x2="578" y2="255" stroke="#b91c1c" stroke-width="2.5"/>
+<polygon points="578.0,255.0 566.1,249.7 566.1,260.3" fill="#b91c1c" stroke="#b91c1c" stroke-width="1"/>
+<text x="510" y="243" font-size="17" text-anchor="middle" fill="#b91c1c">no</text>
+<rect x="580" y="215" width="370" height="80" rx="6" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.5"/>
+<text x="765" y="248" font-size="17" text-anchor="middle" fill="#b91c1c" font-weight="bold">W no es subespacio</text>
+<text x="765" y="275" font-size="16" text-anchor="middle" fill="#1f2937">falla: la unión de los dos ejes</text>
+<line x1="250" y1="297" x2="250" y2="348" stroke="#15803d" stroke-width="2.5"/>
+<polygon points="250.0,348.0 255.3,336.1 244.7,336.1" fill="#15803d" stroke="#15803d" stroke-width="1"/>
+<text x="270" y="329" font-size="17" text-anchor="start" fill="#15803d">sí</text>
+<rect x="60" y="350" width="380" height="80" rx="6" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="250" y="397" font-size="20" text-anchor="middle" fill="#1f2937">3. ¿c·u sigue en W?</text>
+<line x1="442" y1="390" x2="578" y2="390" stroke="#b91c1c" stroke-width="2.5"/>
+<polygon points="578.0,390.0 566.1,384.7 566.1,395.3" fill="#b91c1c" stroke="#b91c1c" stroke-width="1"/>
+<text x="510" y="378" font-size="17" text-anchor="middle" fill="#b91c1c">no</text>
+<rect x="580" y="350" width="370" height="80" rx="6" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.5"/>
+<text x="765" y="383" font-size="17" text-anchor="middle" fill="#b91c1c" font-weight="bold">W no es subespacio</text>
+<text x="765" y="410" font-size="16" text-anchor="middle" fill="#1f2937">falla: x ≥ 0 con c = −1</text>
+<line x1="250" y1="432" x2="250" y2="483" stroke="#15803d" stroke-width="2.5"/>
+<polygon points="250.0,483.0 255.3,471.1 244.7,471.1" fill="#15803d" stroke="#15803d" stroke-width="1"/>
+<text x="270" y="464" font-size="17" text-anchor="start" fill="#15803d">sí</text>
+<rect x="90" y="485" width="320" height="55" rx="6" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+<text x="250" y="519" font-size="19" text-anchor="middle" fill="#15803d" font-weight="bold">W es un subespacio</text>
+</svg>

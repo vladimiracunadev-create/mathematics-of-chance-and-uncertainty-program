@@ -3,9 +3,9 @@
 
 # 📘 Bloque 04 — Álgebra lineal
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 69 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 95 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-69-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-95-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -45,7 +45,7 @@ La justificación oficial del bloque lo resume bien: ampliar las herramientas pa
 
 Esta guía es un texto de estudio. Explica con calma lo que se aprende en cada clase, cómo se conecta con las demás y qué se espera de ti al final. Puedes leerla de corrido o volver a una sección cuando una clase se te resista. Cuando una idea necesite números, usaremos cifras reales, comprobadas con un pequeño programa antes de escribirlas.
 
-Una advertencia honesta sobre el estado del trabajo. El estado de cada clase figura en la tabla de clases de la guía del bloque y el de todo el programa en el [estado del programa](../../docs/status.md); ninguna se considera completa sin revisión humana independiente. Las de B04 son fichas por desarrollar. Aquí se explican con detalle, pero su redacción completa y su revisión por una persona independiente están pendientes. Nada de lo que leas en este documento debe tomarse como una clase terminada.
+Una advertencia honesta sobre el estado del trabajo. El estado de cada clase figura en la tabla de clases de la guía del bloque y el de todo el programa en el [estado del programa](../../docs/status.md); ninguna se considera completa sin revisión humana independiente. Las clases de este bloque están desarrolladas, cada una con diagramas, ejercicios resueltos y fuentes; ninguna se considera completa sin una revisión humana independiente. Aquí se explican con detalle, pero su redacción completa y su revisión por una persona independiente están pendientes. Nada de lo que leas en este documento debe tomarse como una clase terminada.
 
 ## Por qué está en ese lugar de la ruta
 
@@ -124,32 +124,32 @@ En la figura, la matriz con columnas $(3, 1)$ y $(1, 2)$ lleva el vector horizon
 <!-- clases:inicio -->
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
-| [B04-C01 — Vectores](B04-C01.md) | 📝 ficha (por desarrollar) | B02 |
-| [B04-C03 — Matrices](B04-C03.md) | 📝 ficha (por desarrollar) | B02 |
-| [B04-C05 — Producto escalar](B04-C05.md) | 📝 ficha (por desarrollar) | B02 |
-| [B04-C07 — Sistemas](B04-C07.md) | 📝 ficha (por desarrollar) | B02 |
-| [B04-C09 — Rango](B04-C09.md) | 📝 ficha (por desarrollar) | B02 |
-| [B04-C11 — Determinantes](B04-C11.md) | 📝 ficha (por desarrollar) | B02 |
-| [B04-C13 — Autovalores](B04-C13.md) | 📝 ficha (por desarrollar) | B02 |
-| [B04-C15 — Ortogonalidad](B04-C15.md) | 📝 ficha (por desarrollar) | B02 |
-| [B04-C17 — SVD](B04-C17.md) | 📝 ficha (por desarrollar) | B02 |
-| [B04-C19 — Normas](B04-C19.md) | 📝 ficha (por desarrollar) | B02 |
-| [B04-C21 — Espacios vectoriales y subespacios](B04-C21.md) | 📝 ficha (por desarrollar) | B02 |
-| [B04-C22 — Independencia lineal y bases](B04-C22.md) | 📝 ficha (por desarrollar) | B02 |
-| [B04-C23 — Transformaciones lineales](B04-C23.md) | 📝 ficha (por desarrollar) | B02 |
-| [B04-C24 — Núcleo e imagen](B04-C24.md) | 📝 ficha (por desarrollar) | B02 |
-| [B04-C25 — Eliminación gaussiana](B04-C25.md) | 📝 ficha (por desarrollar) | B02 |
-| [B04-C26 — Matrices inversas y condicionamiento](B04-C26.md) | 📝 ficha (por desarrollar) | B02 |
-| [B04-C27 — Proyecciones y mínimos cuadrados](B04-C27.md) | 📝 ficha (por desarrollar) | B02 |
-| [B04-C28 — Gram-Schmidt y QR](B04-C28.md) | 📝 ficha (por desarrollar) | B02 |
-| [B04-C29 — Diagonalización](B04-C29.md) | 📝 ficha (por desarrollar) | B02 |
-| [B04-C30 — Matrices simétricas y espectrales](B04-C30.md) | 📝 ficha (por desarrollar) | B02 |
-| [B04-C31 — Matrices positivas semidefinidas](B04-C31.md) | 📝 ficha (por desarrollar) | B02 |
-| [B04-C32 — Números y espacios complejos](B04-C32.md) | 📝 ficha (por desarrollar) | B02 |
-| [B04-C33 — Producto tensorial](B04-C33.md) | 📝 ficha (por desarrollar) | B02 |
-| [B04-C34 — Descomposición LU](B04-C34.md) | 📝 ficha (por desarrollar) | B02 |
-| [B04-C35 — Normas inducidas y error numérico](B04-C35.md) | 📝 ficha (por desarrollar) | B02 |
-| [B04-C36 — Matrices dispersas](B04-C36.md) | 📝 ficha (por desarrollar) | B02 |
+| [B04-C01 — Vectores](B04-C01.md) | ✅ desarrollada | B02 |
+| [B04-C03 — Matrices](B04-C03.md) | ✅ desarrollada | B02 |
+| [B04-C05 — Producto escalar](B04-C05.md) | ✅ desarrollada | B02 |
+| [B04-C07 — Sistemas](B04-C07.md) | ✅ desarrollada | B02 |
+| [B04-C09 — Rango](B04-C09.md) | ✅ desarrollada | B02 |
+| [B04-C11 — Determinantes](B04-C11.md) | ✅ desarrollada | B02 |
+| [B04-C13 — Autovalores](B04-C13.md) | ✅ desarrollada | B02 |
+| [B04-C15 — Ortogonalidad](B04-C15.md) | ✅ desarrollada | B02 |
+| [B04-C17 — SVD](B04-C17.md) | ✅ desarrollada | B02 |
+| [B04-C19 — Normas](B04-C19.md) | ✅ desarrollada | B02 |
+| [B04-C21 — Espacios vectoriales y subespacios](B04-C21.md) | ✅ desarrollada | B02 |
+| [B04-C22 — Independencia lineal y bases](B04-C22.md) | ✅ desarrollada | B02 |
+| [B04-C23 — Transformaciones lineales](B04-C23.md) | ✅ desarrollada | B02 |
+| [B04-C24 — Núcleo e imagen](B04-C24.md) | ✅ desarrollada | B02 |
+| [B04-C25 — Eliminación gaussiana](B04-C25.md) | ✅ desarrollada | B02 |
+| [B04-C26 — Matrices inversas y condicionamiento](B04-C26.md) | ✅ desarrollada | B02 |
+| [B04-C27 — Proyecciones y mínimos cuadrados](B04-C27.md) | ✅ desarrollada | B02 |
+| [B04-C28 — Gram-Schmidt y QR](B04-C28.md) | ✅ desarrollada | B02 |
+| [B04-C29 — Diagonalización](B04-C29.md) | ✅ desarrollada | B02 |
+| [B04-C30 — Matrices simétricas y espectrales](B04-C30.md) | ✅ desarrollada | B02 |
+| [B04-C31 — Matrices positivas semidefinidas](B04-C31.md) | ✅ desarrollada | B02 |
+| [B04-C32 — Números y espacios complejos](B04-C32.md) | ✅ desarrollada | B02 |
+| [B04-C33 — Producto tensorial](B04-C33.md) | ✅ desarrollada | B02 |
+| [B04-C34 — Descomposición LU](B04-C34.md) | ✅ desarrollada | B02 |
+| [B04-C35 — Normas inducidas y error numérico](B04-C35.md) | ✅ desarrollada | B02 |
+| [B04-C36 — Matrices dispersas](B04-C36.md) | ✅ desarrollada | B02 |
 <!-- clases:fin -->
 
 ## Clase por clase
@@ -553,7 +553,7 @@ Reserva un tiempo semanal para el repaso espaciado. Cada vez que termines una cl
 
 Pide ayuda con precisión. Cuando una clase se atasque, localiza el primer punto en el que dejas de entender, y formula la duda con un ejemplo concreto. «No entiendo los autovalores» es una duda difícil de resolver; «no entiendo por qué el determinante de $A - \lambda I$ debe ser cero» se resuelve en minutos.
 
-Respeta el orden de la secuencia, no el de los identificadores. Y recuerda que las clases del bloque son todavía fichas por desarrollar: mientras no estén escritas, apóyate en esta guía y en las referencias para estudiar cada tema por tu cuenta, y trata cualquier afirmación como material de estudio y no como autoridad cerrada.
+Respeta el orden de la secuencia, no el de los identificadores.
 
 ## Para dar el bloque por cerrado
 

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Amplificación del error por el número de condición</title>
+<desc>Cambiar b en 0.0001 cambia la solución de (1, 1) a (0, 2).</desc>
+<rect x="0" y="0" width="1000" height="560" fill="#fbfaf7"/>
+<text x="500" y="44" font-size="24" text-anchor="middle" fill="#1f2937" font-weight="bold">Un cambio diminuto en b, un cambio enorme en x</text>
+<text x="500" y="95" font-size="19" text-anchor="middle" fill="#1f2937">Sistema: x + y = b₁,   x + 1.0001·y = b₂</text>
+<rect x="90" y="140" width="290" height="90" rx="6" fill="#ffffff" stroke="#1f2937" stroke-width="1.5"/>
+<text x="235" y="193" font-size="21" text-anchor="middle" fill="#1f2937">b = (2, 2.0001)</text>
+<line x1="382" y1="185" x2="618" y2="185" stroke="#1f2937" stroke-width="2"/>
+<polygon points="618.0,185.0 606.1,179.7 606.1,190.3" fill="#1f2937" stroke="#1f2937" stroke-width="1"/>
+<text x="500" y="168" font-size="17" text-anchor="middle" fill="#1f2937">resolver</text>
+<rect x="620" y="140" width="290" height="90" rx="6" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+<text x="765" y="193" font-size="21" text-anchor="middle" fill="#15803d" font-weight="bold">x = (1, 1)</text>
+<rect x="90" y="320" width="290" height="90" rx="6" fill="#ffffff" stroke="#1f2937" stroke-width="1.5"/>
+<text x="235" y="373" font-size="21" text-anchor="middle" fill="#1f2937">b = (2, 2.0002)</text>
+<line x1="382" y1="365" x2="618" y2="365" stroke="#1f2937" stroke-width="2"/>
+<polygon points="618.0,365.0 606.1,359.7 606.1,370.3" fill="#1f2937" stroke="#1f2937" stroke-width="1"/>
+<text x="500" y="348" font-size="17" text-anchor="middle" fill="#1f2937">resolver</text>
+<rect x="620" y="320" width="290" height="90" rx="6" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.5"/>
+<text x="765" y="373" font-size="21" text-anchor="middle" fill="#b91c1c" font-weight="bold">x = (0, 2)</text>
+<text x="235" y="280" font-size="18" text-anchor="middle" fill="#1f2937">cambio relativo ≈ 0.005 %</text>
+<text x="765" y="280" font-size="18" text-anchor="middle" fill="#b91c1c">cambio relativo = 100 %</text>
+<text x="500" y="470" font-size="22" text-anchor="middle" fill="#1f2937" font-weight="bold">Número de condición (norma máximo) ≈ 40 000</text>
+<text x="500" y="515" font-size="17" text-anchor="middle" fill="#6b7280">Es la cota de cuántas veces puede crecer el error relativo.</text>
+</svg>

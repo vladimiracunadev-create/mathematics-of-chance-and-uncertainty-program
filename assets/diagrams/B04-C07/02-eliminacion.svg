@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="Arial, Helvetica, sans-serif">
+<title>Eliminación paso a paso</title>
+<desc>Tres tableros muestran cómo restar múltiplos de filas deja un sistema escalonado que se resuelve de abajo arriba.</desc>
+<rect x="0" y="0" width="1000" height="560" fill="#fbfaf7"/>
+<text x="500" y="40" font-size="24" fill="#1f2937" text-anchor="middle" font-weight="bold">Eliminar hasta dejar una escalera</text>
+<text x="180" y="95" font-size="20" fill="#1f5fbf" text-anchor="middle" font-weight="bold">1. Sistema</text>
+<rect x="40" y="115" width="280" height="200" rx="8" fill="#dbeafe" stroke="#1f5fbf" stroke-width="2"/>
+<text x="180" y="165" font-size="20" fill="#1f2937" text-anchor="middle">x + y + z = 6</text>
+<text x="180" y="220" font-size="20" fill="#1f2937" text-anchor="middle">2x + 3y + z = 11</text>
+<text x="180" y="275" font-size="20" fill="#1f2937" text-anchor="middle">x − y + 2z = 5</text>
+<text x="500" y="95" font-size="20" fill="#b45309" text-anchor="middle" font-weight="bold">2. Sin x abajo</text>
+<rect x="360" y="115" width="280" height="200" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="500" y="165" font-size="20" fill="#1f2937" text-anchor="middle">x + y + z = 6</text>
+<text x="500" y="220" font-size="20" fill="#1f2937" text-anchor="middle">y − z = −1</text>
+<text x="500" y="275" font-size="20" fill="#1f2937" text-anchor="middle">−2y + z = −1</text>
+<text x="820" y="95" font-size="20" fill="#166534" text-anchor="middle" font-weight="bold">3. Escalonado</text>
+<rect x="680" y="115" width="280" height="200" rx="8" fill="#dcfce7" stroke="#166534" stroke-width="2"/>
+<text x="820" y="165" font-size="20" fill="#1f2937" text-anchor="middle">x + y + z = 6</text>
+<text x="820" y="220" font-size="20" fill="#1f2937" text-anchor="middle">y − z = −1</text>
+<text x="820" y="275" font-size="20" fill="#1f2937" text-anchor="middle">−z = −3</text>
+<line x1="322.0" y1="215.0" x2="348.0" y2="215.0" stroke="#1f2937" stroke-width="2"/>
+<polygon points="358.0,215.0 344.0,222.0 344.0,208.0" fill="#1f2937"/>
+<line x1="642.0" y1="215.0" x2="668.0" y2="215.0" stroke="#1f2937" stroke-width="2"/>
+<polygon points="678.0,215.0 664.0,222.0 664.0,208.0" fill="#1f2937"/>
+<text x="340" y="355" font-size="16" fill="#1f2937" text-anchor="middle">F2 − 2·F1  y  F3 − F1</text>
+<text x="660" y="355" font-size="16" fill="#1f2937" text-anchor="middle">F3 + 2·F2</text>
+<rect x="200" y="390" width="600" height="130" rx="8" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<text x="500" y="425" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="bold">Sustitución de abajo arriba</text>
+<text x="500" y="460" font-size="18" fill="#1f2937" text-anchor="middle">z = 3</text>
+<text x="500" y="485" font-size="18" fill="#1f2937" text-anchor="middle">y = −1 + z = 2</text>
+<text x="500" y="510" font-size="18" fill="#1f2937" text-anchor="middle">x = 6 − y − z = 1</text>
+</svg>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="Arial, Helvetica, sans-serif">
+<title>Criterio de rangos para un sistema</title>
+<desc>Comparando el rango de A con el de la ampliada y con el número de incógnitas se decide el número de soluciones.</desc>
+<rect x="0" y="0" width="1000" height="560" fill="#fbfaf7"/>
+<text x="500" y="45" font-size="24" fill="#1f2937" text-anchor="middle" font-weight="bold">Decidir sin resolver: comparar rangos (n incógnitas)</text>
+<rect x="330" y="80" width="340" height="70" rx="8" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<text x="500" y="122" font-size="20" fill="#1f2937" text-anchor="middle">¿rango(A) = rango([A | b])?</text>
+<line x1="360.0" y1="150.0" x2="213.9" y2="225.4" stroke="#1f2937" stroke-width="2"/>
+<polygon points="205.0,230.0 214.2,217.4 220.7,229.8" fill="#1f2937"/>
+<line x1="640.0" y1="150.0" x2="751.7" y2="224.5" stroke="#1f2937" stroke-width="2"/>
+<polygon points="760.0,230.0 744.5,228.1 752.2,216.4" fill="#1f2937"/>
+<text x="240" y="180" font-size="18" fill="#b91c1c" text-anchor="middle">no</text>
+<text x="750" y="180" font-size="18" fill="#166534" text-anchor="middle">sí</text>
+<rect x="60" y="232" width="290" height="70" rx="8" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+<text x="205" y="275" font-size="22" fill="#b91c1c" text-anchor="middle" font-weight="bold">Sin solución</text>
+<rect x="590" y="232" width="340" height="70" rx="8" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<text x="760" y="275" font-size="20" fill="#1f2937" text-anchor="middle">¿rango(A) = n?</text>
+<line x1="680.0" y1="302.0" x2="597.2" y2="383.0" stroke="#1f2937" stroke-width="2"/>
+<polygon points="590.0,390.0 595.1,375.2 604.9,385.2" fill="#1f2937"/>
+<line x1="840.0" y1="302.0" x2="866.8" y2="380.5" stroke="#1f2937" stroke-width="2"/>
+<polygon points="870.0,390.0 858.9,379.0 872.1,374.5" fill="#1f2937"/>
+<text x="600" y="340" font-size="18" fill="#166534" text-anchor="middle">sí</text>
+<text x="895" y="340" font-size="18" fill="#b45309" text-anchor="middle">no</text>
+<rect x="430" y="392" width="300" height="70" rx="8" fill="#dcfce7" stroke="#166534" stroke-width="2"/>
+<text x="580" y="435" font-size="22" fill="#166534" text-anchor="middle" font-weight="bold">Una solución</text>
+<rect x="750" y="392" width="220" height="70" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="860" y="435" font-size="22" fill="#b45309" text-anchor="middle" font-weight="bold">Infinitas</text>
+<text x="60" y="440" font-size="18" fill="#1f2937" text-anchor="start">Variables libres:</text>
+<text x="60" y="475" font-size="20" fill="#1f2937" text-anchor="start" font-weight="bold">n − rango(A)</text>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Composición de transformaciones en dos órdenes</title>
+<desc>Girar y luego estirar no da lo mismo que estirar y luego girar.</desc>
+<rect x="0" y="0" width="1000" height="560" fill="#fbfaf7"/>
+<text x="500" y="44" font-size="24" text-anchor="middle" fill="#1f2937" font-weight="bold">El orden importa: partimos del vector (1, 0)</text>
+<rect x="30" y="150" width="130" height="70" rx="6" fill="#ffffff" stroke="#1f2937" stroke-width="1.5"/>
+<text x="95" y="193" font-size="20" text-anchor="middle" fill="#1f2937">(1, 0)</text>
+<line x1="162" y1="185" x2="338" y2="185" stroke="#1f2937" stroke-width="2"/>
+<polygon points="338.0,185.0 326.1,179.7 326.1,190.3" fill="#1f2937" stroke="#1f2937" stroke-width="1"/>
+<text x="250" y="168" font-size="17" text-anchor="middle" fill="#1d4ed8">girar 90°</text>
+<rect x="340" y="150" width="130" height="70" rx="6" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="405" y="193" font-size="20" text-anchor="middle" fill="#1f2937">(0, 1)</text>
+<line x1="472" y1="185" x2="648" y2="185" stroke="#1f2937" stroke-width="2"/>
+<polygon points="648.0,185.0 636.1,179.7 636.1,190.3" fill="#1f2937" stroke="#1f2937" stroke-width="1"/>
+<text x="560" y="168" font-size="17" text-anchor="middle" fill="#b45309">estirar x por 3</text>
+<rect x="650" y="150" width="130" height="70" rx="6" fill="#fde7cf" stroke="#b45309" stroke-width="1.5"/>
+<text x="715" y="193" font-size="20" text-anchor="middle" fill="#1f2937">(0, 1)</text>
+<text x="890" y="193" font-size="20" text-anchor="middle" fill="#15803d" font-weight="bold">Matriz S·R</text>
+<rect x="30" y="370" width="130" height="70" rx="6" fill="#ffffff" stroke="#1f2937" stroke-width="1.5"/>
+<text x="95" y="413" font-size="20" text-anchor="middle" fill="#1f2937">(1, 0)</text>
+<line x1="162" y1="405" x2="338" y2="405" stroke="#1f2937" stroke-width="2"/>
+<polygon points="338.0,405.0 326.1,399.7 326.1,410.3" fill="#1f2937" stroke="#1f2937" stroke-width="1"/>
+<text x="250" y="388" font-size="17" text-anchor="middle" fill="#1d4ed8">estirar x por 3</text>
+<rect x="340" y="370" width="130" height="70" rx="6" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="405" y="413" font-size="20" text-anchor="middle" fill="#1f2937">(3, 0)</text>
+<line x1="472" y1="405" x2="648" y2="405" stroke="#1f2937" stroke-width="2"/>
+<polygon points="648.0,405.0 636.1,399.7 636.1,410.3" fill="#1f2937" stroke="#1f2937" stroke-width="1"/>
+<text x="560" y="388" font-size="17" text-anchor="middle" fill="#b45309">girar 90°</text>
+<rect x="650" y="370" width="130" height="70" rx="6" fill="#fde7cf" stroke="#b45309" stroke-width="1.5"/>
+<text x="715" y="413" font-size="20" text-anchor="middle" fill="#1f2937">(0, 3)</text>
+<text x="890" y="413" font-size="20" text-anchor="middle" fill="#15803d" font-weight="bold">Matriz R·S</text>
+<text x="500" y="290" font-size="18" text-anchor="middle" fill="#1f2937">En la matriz, la primera operación se escribe a la derecha.</text>
+<text x="500" y="515" font-size="17" text-anchor="middle" fill="#b91c1c">Resultados finales distintos: (0, 1) frente a (0, 3).</text>
+</svg>

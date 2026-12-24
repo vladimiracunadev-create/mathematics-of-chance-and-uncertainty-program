@@ -3,9 +3,9 @@
 
 # 🗺️ Hoja de ruta
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 69 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 95 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-69-2e8b57?style=flat-square)](docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-95-2e8b57?style=flat-square)](docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](LICENSE-CONTENT.md)
 
 [🏠 Inicio](README.md) ·
 [👋 Empieza](docs/EMPIEZA-AQUI.md) ·
@@ -31,7 +31,7 @@ Cada hito depende de **evidencia**, no de números de archivos. Nunca se realiza
 
 | Versión | Foco | Estado |
 |---|---|---|
-| **0.1.x** | Clases por lote, verificar fuentes, completar glosario, ampliar pruebas | 🟡 en curso (69 clases desarrolladas: B01 a B03 completos) |
+| **0.1.x** | Clases por lote, verificar fuentes, completar glosario, ampliar pruebas | 🟡 en curso (95 clases desarrolladas: B01 a B04 completos) |
 | **0.2** | Datasets históricos con licencias, perfiles R y Python científico, auditoría y documentación | ⚪ pendiente |
 | **0.3** | Modelos de IA con líneas base, RAG local opcional y revisión independiente | ⚪ pendiente |
 | **0.4** | Qiskit, PennyLane y Lean opcionales; reproducibilidad; comparación de costo y recursos | ⚪ pendiente |
@@ -54,7 +54,7 @@ Antes de declarar completa una clase: ≥ 5.000 caracteres de enseñanza, 2 SVG 
 ## 📌 Prioridades inmediatas
 
 1. Terminar B01 (15 clases previstas restantes) siguiendo los prerrequisitos.
-2. Revisión humana independiente de las 69 clases desarrolladas.
+2. Revisión humana independiente de las 95 clases desarrolladas.
 3. Verificar las referencias R28–R29 usadas por B01 y marcar su estado real.
 4. Medir recursos y probar en más plataformas.
 

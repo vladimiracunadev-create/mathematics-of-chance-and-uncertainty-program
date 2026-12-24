@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="Arial, Helvetica, sans-serif">
+<title>El orden de dos transformaciones importa</title>
+<desc>Estirar y luego girar el cuadrado unidad no da la misma figura que girar y luego estirar.</desc>
+<rect x="0" y="0" width="1000" height="560" fill="#fbfaf7"/>
+<text x="500" y="40" font-size="24" fill="#1f2937" text-anchor="middle" font-weight="bold">Girar 90° (R) y estirar en horizontal (E)</text>
+<line x1="30.0" y1="380.0" x2="30.0" y2="170.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="100.0" y1="380.0" x2="100.0" y2="170.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="170.0" y1="380.0" x2="170.0" y2="170.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="240.0" y1="380.0" x2="240.0" y2="170.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="30.0" y1="380.0" x2="240.0" y2="380.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="30.0" y1="310.0" x2="240.0" y2="310.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="30.0" y1="240.0" x2="240.0" y2="240.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="30.0" y1="170.0" x2="240.0" y2="170.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="30.0" y1="380.0" x2="240.0" y2="380.0" stroke="#9ca3af" stroke-width="2"/>
+<line x1="170.0" y1="380.0" x2="170.0" y2="170.0" stroke="#9ca3af" stroke-width="2"/>
+<polygon points="170.0,380.0 240.0,380.0 240.0,310.0 170.0,310.0" fill="#ffffff" fill-opacity="0.75" stroke="#1f2937" stroke-width="2"/>
+<circle cx="170.0" cy="380.0" r="5" fill="#1f2937"/>
+<text x="100" y="110" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="bold">Cuadrado inicial</text>
+<line x1="330.0" y1="380.0" x2="330.0" y2="170.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="400.0" y1="380.0" x2="400.0" y2="170.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="470.0" y1="380.0" x2="470.0" y2="170.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="540.0" y1="380.0" x2="540.0" y2="170.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="330.0" y1="380.0" x2="540.0" y2="380.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="330.0" y1="310.0" x2="540.0" y2="310.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="330.0" y1="240.0" x2="540.0" y2="240.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="330.0" y1="170.0" x2="540.0" y2="170.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="330.0" y1="380.0" x2="540.0" y2="380.0" stroke="#9ca3af" stroke-width="2"/>
+<line x1="470.0" y1="380.0" x2="470.0" y2="170.0" stroke="#9ca3af" stroke-width="2"/>
+<polygon points="470.0,380.0 470.0,240.0 400.0,240.0 400.0,380.0" fill="#dbeafe" fill-opacity="0.75" stroke="#1f5fbf" stroke-width="2"/>
+<circle cx="470.0" cy="380.0" r="5" fill="#1f2937"/>
+<text x="400" y="110" font-size="18" fill="#1f5fbf" text-anchor="middle" font-weight="bold">R·E: primero E</text>
+<line x1="680.0" y1="380.0" x2="680.0" y2="170.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="750.0" y1="380.0" x2="750.0" y2="170.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="820.0" y1="380.0" x2="820.0" y2="170.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="890.0" y1="380.0" x2="890.0" y2="170.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="680.0" y1="380.0" x2="890.0" y2="380.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="680.0" y1="310.0" x2="890.0" y2="310.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="680.0" y1="240.0" x2="890.0" y2="240.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="680.0" y1="170.0" x2="890.0" y2="170.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="680.0" y1="380.0" x2="890.0" y2="380.0" stroke="#9ca3af" stroke-width="2"/>
+<line x1="820.0" y1="380.0" x2="820.0" y2="170.0" stroke="#9ca3af" stroke-width="2"/>
+<polygon points="820.0,380.0 820.0,310.0 680.0,310.0 680.0,380.0" fill="#fef3c7" fill-opacity="0.75" stroke="#b45309" stroke-width="2"/>
+<circle cx="820.0" cy="380.0" r="5" fill="#1f2937"/>
+<text x="750" y="110" font-size="18" fill="#b45309" text-anchor="middle" font-weight="bold">E·R: primero R</text>
+<text x="100" y="450" font-size="16" fill="#1f2937" text-anchor="middle">lado 1 por 1</text>
+<text x="400" y="450" font-size="16" fill="#1f2937" text-anchor="middle">ancho 1, alto 2</text>
+<text x="750" y="450" font-size="16" fill="#1f2937" text-anchor="middle">ancho 2, alto 1</text>
+<text x="500" y="515" font-size="18" fill="#1f2937" text-anchor="middle">E duplica la coordenada horizontal; R envía (x, y) a (−y, x)</text>
+</svg>
