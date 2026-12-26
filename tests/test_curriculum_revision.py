@@ -27,13 +27,19 @@ class CurriculumRevision(unittest.TestCase):
             self.assertEqual(block['topics'],[x['title'] for x in units])
             self.assertTrue(block['review_rationale'])
     def test_aliases_and_archive(self):
-        l=load('curriculum/lessons.json'); a=load('curriculum/aliases.json'); old=load('curriculum/legacy/lesson-ids.json'); active={x['id'] for x in l}; aliases={x['id'] for x in a}
-        self.assertFalse(active&aliases); self.assertEqual(len(aliases),len(a)); self.assertTrue(set(old)<=active|aliases); self.assertTrue(all(x['target'] in active for x in a))
+        l=load('curriculum/lessons.json'); a=load('curriculum/aliases.json'); old=load('curriculum/legacy/lesson-ids.json'); active={x['id'] for x in l}; aliases={x['id'] for x in a}; renum=load('curriculum/alias-clases.json')['mapa']
+        self.assertFalse(active&aliases); self.assertEqual(len(aliases),len(a)); self.assertTrue(set(old)<=active|aliases|set(renum))
+        self.assertTrue(all(v in active for v in renum.values())); self.assertFalse(aliases&set(renum)); self.assertTrue(all(x['target'] in active for x in a))
         for x in l+a:
             p=ROOT/'curriculum'/x['id'].split('-')[0]/(x['id']+'.md'); self.assertTrue(p.is_file(),str(p))
             if x['id'] in aliases:self.assertIn(x['target'],p.read_text(encoding='utf8'))
         with zipfile.ZipFile(ROOT/'curriculum/legacy/curriculum-v0.1.0-patrimonio.zip') as z:
             self.assertIsNone(z.testzip()); self.assertEqual({p.rsplit('/',1)[-1][:-3] for p in z.namelist() if '-C' in p and p.endswith('.md')},set(old))
+    def test_numeracion_consecutiva_desde_b16(self):
+        l=load('curriculum/lessons.json'); blocks=Counter(x['block'] for x in l)
+        for b,n in blocks.items():
+            ids=[x['id'] for x in l if x['block']==b]
+            self.assertEqual(ids,[f'B{b}-C{i:02d}' for i in range(1,n+1)] if int(b)>=16 else ids)
     def test_sqlite_portal_and_references(self):
         l=load('curriculum/lessons.json'); a=load('curriculum/aliases.json'); b=load('curriculum/blocks.json'); refs=load('references/catalog.json'); rids={r['id'] for r in refs}
         self.assertTrue(all(set(x['reference_seeds'])<=rids for x in l))

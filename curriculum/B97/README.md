@@ -108,30 +108,30 @@ Lo importante de la figura no es el número, sino la estructura. Hay un antes y 
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
 | [B97-C01 — Ampliación de formatos](B97-C01.md) | 📝 ficha (por desarrollar) | B37, B41, B96 |
-| [B97-C03 — Reglas de venta](B97-C03.md) | 📝 ficha (por desarrollar) | B37, B41, B96 |
-| [B97-C05 — Redistribución de premios](B97-C05.md) | 📝 ficha (por desarrollar) | B37, B41, B96 |
-| [B97-C07 — Límites](B97-C07.md) | 📝 ficha (por desarrollar) | B37, B41, B96 |
-| [B97-C09 — Intermediación](B97-C09.md) | 📝 ficha (por desarrollar) | B37, B41, B96 |
-| [B97-C11 — Auditoría](B97-C11.md) | 📝 ficha (por desarrollar) | B37, B41, B96 |
-| [B97-C13 — Causalidad histórica](B97-C13.md) | 📝 ficha (por desarrollar) | B37, B41, B96 |
-| [B97-C15 — Impactos distributivos](B97-C15.md) | 📝 ficha (por desarrollar) | B37, B41, B96 |
-| [B97-C17 — Evaluación de políticas](B97-C17.md) | 📝 ficha (por desarrollar) | B37, B41, B96 |
-| [B97-C19 — Proporcionalidad](B97-C19.md) | 📝 ficha (por desarrollar) | B37, B41, B96 |
-| [B97-C21 — Tipos de cambios de formato](B97-C21.md) | 📝 ficha (por desarrollar) | B37, B41, B96 |
-| [B97-C22 — Cambio de probabilidades y distribución de premios](B97-C22.md) | 📝 ficha (por desarrollar) | B37, B41, B96 |
-| [B97-C23 — Restricciones de ventas y logística](B97-C23.md) | 📝 ficha (por desarrollar) | B37, B41, B96 |
-| [B97-C24 — Regulación de grupos e intermediarios](B97-C24.md) | 📝 ficha (por desarrollar) | B37, B41, B96 |
-| [B97-C25 — Auditoría de mecanismos de redistribución](B97-C25.md) | 📝 ficha (por desarrollar) | B37, B41, B96 |
-| [B97-C26 — Casos documentados Australia e Irlanda](B97-C26.md) | 📝 ficha (por desarrollar) | B37, B41, B96 |
-| [B97-C27 — Casos documentados Estados Unidos](B97-C27.md) | 📝 ficha (por desarrollar) | B37, B41, B96 |
-| [B97-C28 — Reformas de protección del consumidor](B97-C28.md) | 📝 ficha (por desarrollar) | B37, B41, B96 |
-| [B97-C29 — Cambios comerciales no atribuibles a matemáticos](B97-C29.md) | 📝 ficha (por desarrollar) | B37, B41, B96 |
-| [B97-C30 — Cronologías y fuentes primarias](B97-C30.md) | 📝 ficha (por desarrollar) | B37, B41, B96 |
-| [B97-C31 — Inferencia causal de reformas](B97-C31.md) | 📝 ficha (por desarrollar) | B37, B41, B96 |
-| [B97-C32 — Efectos distributivos](B97-C32.md) | 📝 ficha (por desarrollar) | B37, B41, B96 |
-| [B97-C33 — Proporcionalidad y debido proceso](B97-C33.md) | 📝 ficha (por desarrollar) | B37, B41, B96 |
-| [B97-C34 — Evaluación de políticas mediante datos](B97-C34.md) | 📝 ficha (por desarrollar) | B37, B41, B96 |
-| [B97-C35 — Transparencia y recomendaciones regulatorias no comerciales](B97-C35.md) | 📝 ficha (por desarrollar) | B37, B41, B96 |
+| [B97-C02 — Reglas de venta](B97-C02.md) | 📝 ficha (por desarrollar) | B37, B41, B96 |
+| [B97-C03 — Redistribución de premios](B97-C03.md) | 📝 ficha (por desarrollar) | B37, B41, B96 |
+| [B97-C04 — Límites](B97-C04.md) | 📝 ficha (por desarrollar) | B37, B41, B96 |
+| [B97-C05 — Intermediación](B97-C05.md) | 📝 ficha (por desarrollar) | B37, B41, B96 |
+| [B97-C06 — Auditoría](B97-C06.md) | 📝 ficha (por desarrollar) | B37, B41, B96 |
+| [B97-C07 — Causalidad histórica](B97-C07.md) | 📝 ficha (por desarrollar) | B37, B41, B96 |
+| [B97-C08 — Impactos distributivos](B97-C08.md) | 📝 ficha (por desarrollar) | B37, B41, B96 |
+| [B97-C09 — Evaluación de políticas](B97-C09.md) | 📝 ficha (por desarrollar) | B37, B41, B96 |
+| [B97-C10 — Proporcionalidad](B97-C10.md) | 📝 ficha (por desarrollar) | B37, B41, B96 |
+| [B97-C11 — Tipos de cambios de formato](B97-C11.md) | 📝 ficha (por desarrollar) | B37, B41, B96 |
+| [B97-C12 — Cambio de probabilidades y distribución de premios](B97-C12.md) | 📝 ficha (por desarrollar) | B37, B41, B96 |
+| [B97-C13 — Restricciones de ventas y logística](B97-C13.md) | 📝 ficha (por desarrollar) | B37, B41, B96 |
+| [B97-C14 — Regulación de grupos e intermediarios](B97-C14.md) | 📝 ficha (por desarrollar) | B37, B41, B96 |
+| [B97-C15 — Auditoría de mecanismos de redistribución](B97-C15.md) | 📝 ficha (por desarrollar) | B37, B41, B96 |
+| [B97-C16 — Casos documentados Australia e Irlanda](B97-C16.md) | 📝 ficha (por desarrollar) | B37, B41, B96 |
+| [B97-C17 — Casos documentados Estados Unidos](B97-C17.md) | 📝 ficha (por desarrollar) | B37, B41, B96 |
+| [B97-C18 — Reformas de protección del consumidor](B97-C18.md) | 📝 ficha (por desarrollar) | B37, B41, B96 |
+| [B97-C19 — Cambios comerciales no atribuibles a matemáticos](B97-C19.md) | 📝 ficha (por desarrollar) | B37, B41, B96 |
+| [B97-C20 — Cronologías y fuentes primarias](B97-C20.md) | 📝 ficha (por desarrollar) | B37, B41, B96 |
+| [B97-C21 — Inferencia causal de reformas](B97-C21.md) | 📝 ficha (por desarrollar) | B37, B41, B96 |
+| [B97-C22 — Efectos distributivos](B97-C22.md) | 📝 ficha (por desarrollar) | B37, B41, B96 |
+| [B97-C23 — Proporcionalidad y debido proceso](B97-C23.md) | 📝 ficha (por desarrollar) | B37, B41, B96 |
+| [B97-C24 — Evaluación de políticas mediante datos](B97-C24.md) | 📝 ficha (por desarrollar) | B37, B41, B96 |
+| [B97-C25 — Transparencia y recomendaciones regulatorias no comerciales](B97-C25.md) | 📝 ficha (por desarrollar) | B37, B41, B96 |
 <!-- clases:fin -->
 
 ## Clase por clase
@@ -142,147 +142,147 @@ Aquí se describe qué se estudia en cada clase. Cada descripción sigue el mism
 
 La pregunta de esta clase es qué pasa con un juego cuando se amplía el conjunto de números entre los que se elige. La idea central es que una ampliación, por pequeña que parezca, multiplica el número de combinaciones posibles. Pasar de elegir seis números entre cuarenta y cinco a elegir seis entre cuarenta y nueve hace que las combinaciones crezcan de 8.145.060 a 13.983.816, es decir, unas 1,72 veces más. La probabilidad de acertar el premio mayor baja en la misma proporción.
 
-Lo que suele costar es la intuición: cuatro números más en el bombo parecen poca cosa, pero el efecto sobre las combinaciones es grande porque crecen de forma multiplicativa. También cuesta separar lo matemático, que se calcula, de lo comercial, que se discute: por qué se amplía y a quién beneficia. La clase conecta con Tipos de cambios de formato (C21) y con Cambio de probabilidades y distribución de premios (C22), que la generalizan.
+Lo que suele costar es la intuición: cuatro números más en el bombo parecen poca cosa, pero el efecto sobre las combinaciones es grande porque crecen de forma multiplicativa. También cuesta separar lo matemático, que se calcula, de lo comercial, que se discute: por qué se amplía y a quién beneficia. La clase conecta con Tipos de cambios de formato (C11) y con Cambio de probabilidades y distribución de premios (C12), que la generalizan.
 
-### B97-C03 — Reglas de venta
+### B97-C02 — Reglas de venta
 
 Esta clase pregunta qué cambia cuando se modifican las condiciones bajo las cuales se vende un boleto. Las reglas de venta incluyen el precio, el horario de cierre, el canal de compra, la edad mínima y la forma de pago. La idea central es que una regla de venta no altera la probabilidad de un sorteo bien hecho, pero sí cambia quién compra, cuánto y cuándo. Esos cambios afectan a las ventas totales y, a través de ellas, al tamaño de los premios.
 
-Un ejemplo breve: si se adelanta una hora el cierre de ventas de cada sorteo, algunas personas dejarán de comprar ese día y otras comprarán antes. El efecto neto es una pregunta empírica, no una deducción. Lo que cuesta es resistir la tentación de dar por segura una consecuencia que solo es plausible. La clase se relaciona con Límites (C07) y con Restricciones de ventas y logística (C23), que ven el mismo asunto desde la restricción y la operación.
+Un ejemplo breve: si se adelanta una hora el cierre de ventas de cada sorteo, algunas personas dejarán de comprar ese día y otras comprarán antes. El efecto neto es una pregunta empírica, no una deducción. Lo que cuesta es resistir la tentación de dar por segura una consecuencia que solo es plausible. La clase se relaciona con Límites (C04) y con Restricciones de ventas y logística (C13), que ven el mismo asunto desde la restricción y la operación.
 
-### B97-C05 — Redistribución de premios
+### B97-C03 — Redistribución de premios
 
 La pregunta es cómo se reparte el dinero que se destina a premios y qué ocurre cuando ese reparto cambia. La idea central es que, con una cantidad fija para premios, mover dinero de una categoría a otra no crea riqueza: cambia la forma de la distribución. Si se reduce la parte del premio mayor y se aumenta la de las categorías bajas, habrá premios medianos más frecuentes y un bote que crece más despacio.
 
-Un ejemplo con cifras ficticias: sobre un fondo de cinco millones, pasar de destinar el cuarenta por ciento al premio mayor a destinar el treinta por ciento deja dos millones en un caso y un millón y medio en el otro. Lo difícil es separar el valor esperado, que no cambia, de la variabilidad, que sí. Conecta con Cambio de probabilidades y distribución de premios (C22) y con Auditoría de mecanismos de redistribución (C25).
+Un ejemplo con cifras ficticias: sobre un fondo de cinco millones, pasar de destinar el cuarenta por ciento al premio mayor a destinar el treinta por ciento deja dos millones en un caso y un millón y medio en el otro. Lo difícil es separar el valor esperado, que no cambia, de la variabilidad, que sí. Conecta con Cambio de probabilidades y distribución de premios (C12) y con Auditoría de mecanismos de redistribución (C15).
 
-### B97-C07 — Límites
+### B97-C04 — Límites
 
 Esta clase estudia qué son los límites y para qué sirven: topes de compra por persona o por operación, topes de gasto, límites de tiempo o de depósito. La pregunta es qué problema pretende resolver cada límite y cómo se comprueba si lo resuelve. La idea central es que un límite es una intervención con un objetivo, con un coste para quien lo soporta y con maneras de medir si funcionó.
 
-Un ejemplo breve: un tope de compra por boleto busca evitar compras masivas. Para saber si funcionó habría que observar si disminuyeron las compras muy grandes y si no aparecieron efectos no previstos, como un desplazamiento a otros canales. La dificultad es que un límite se puede evaluar por sus intenciones o por sus resultados, y no son lo mismo. La clase conecta con Proporcionalidad (C19) y con Proporcionalidad y debido proceso (C33).
+Un ejemplo breve: un tope de compra por boleto busca evitar compras masivas. Para saber si funcionó habría que observar si disminuyeron las compras muy grandes y si no aparecieron efectos no previstos, como un desplazamiento a otros canales. La dificultad es que un límite se puede evaluar por sus intenciones o por sus resultados, y no son lo mismo. La clase conecta con Proporcionalidad (C10) y con Proporcionalidad y debido proceso (C23).
 
-### B97-C09 — Intermediación
+### B97-C05 — Intermediación
 
 La pregunta es qué papel juegan las personas o empresas que se interponen entre quien organiza el juego y quien compra el boleto, y por qué se regulan. Un intermediario puede ser una tienda autorizada, un agente o una plataforma. La idea central es que la intermediación añade comodidad y alcance, pero también riesgos: cobros no previstos, falta de información o dificultad para saber quién responde si algo falla.
 
-Un ejemplo breve: si una persona entrega dinero a un tercero para que juegue por ella, hace falta saber qué documento prueba la compra y a quién se reclama si hay un premio. Lo que suele costar es distinguir el servicio legítimo del abuso, porque desde fuera pueden parecerse. La clase se relaciona con Regulación de grupos e intermediarios (C24) y con Auditoría (C11).
+Un ejemplo breve: si una persona entrega dinero a un tercero para que juegue por ella, hace falta saber qué documento prueba la compra y a quién se reclama si hay un premio. Lo que suele costar es distinguir el servicio legítimo del abuso, porque desde fuera pueden parecerse. La clase se relaciona con Regulación de grupos e intermediarios (C14) y con Auditoría (C06).
 
-### B97-C11 — Auditoría
+### B97-C06 — Auditoría
 
 Esta clase pregunta cómo se comprueba que un sistema hace lo que dice que hace. Una auditoría revisa registros, procedimientos y resultados contra una referencia. La idea central es que casi nunca se puede revisar todo, así que se revisa una muestra, y la pregunta técnica es cuán grande debe ser para detectar un problema con una probabilidad aceptable.
 
-Un ejemplo breve: si el uno por ciento de los registros tiene un defecto y se revisan cien al azar, la probabilidad de ver al menos uno es de 0,634, aproximadamente un sesenta y tres por ciento. Lo que cuesta es entender que «no encontré nada» no equivale a «no hay nada». La clase conecta con Auditoría de mecanismos de redistribución (C25) y con Evaluación de políticas (C17).
+Un ejemplo breve: si el uno por ciento de los registros tiene un defecto y se revisan cien al azar, la probabilidad de ver al menos uno es de 0,634, aproximadamente un sesenta y tres por ciento. Lo que cuesta es entender que «no encontré nada» no equivale a «no hay nada». La clase conecta con Auditoría de mecanismos de redistribución (C15) y con Evaluación de políticas (C09).
 
-### B97-C13 — Causalidad histórica
+### B97-C07 — Causalidad histórica
 
 La pregunta es cuándo se puede decir que un hecho causó una reforma. La idea central es que la sucesión en el tiempo no basta. Que un cambio llegue después de un suceso no prueba que el suceso lo provocara. Para sostener una causa hay que mostrar un mecanismo plausible, descartar explicaciones rivales y apoyarse en documentos de la época.
 
-Un ejemplo breve de análisis: si un juego cambió su formato poco después de que se hablara de una racha de aciertos, hay que preguntarse también si ya estaba previsto, si hubo presión comercial o si cambió la ley. Lo difícil es resistir la narrativa atractiva. La clase conecta con Cambios comerciales no atribuibles a matemáticos (C29), Cronologías y fuentes primarias (C30) e Inferencia causal de reformas (C31).
+Un ejemplo breve de análisis: si un juego cambió su formato poco después de que se hablara de una racha de aciertos, hay que preguntarse también si ya estaba previsto, si hubo presión comercial o si cambió la ley. Lo difícil es resistir la narrativa atractiva. La clase conecta con Cambios comerciales no atribuibles a matemáticos (C19), Cronologías y fuentes primarias (C20) e Inferencia causal de reformas (C21).
 
-### B97-C15 — Impactos distributivos
+### B97-C08 — Impactos distributivos
 
 Esta clase pregunta quién gana y quién pierde con una medida, y en qué proporción. La idea central es que una misma política puede ser neutra en promedio y muy desigual en sus efectos. Para verlo hay que desagregar por grupos, por ejemplo por nivel de ingresos, por región o por frecuencia de juego.
 
-Un ejemplo con datos ficticios: si un gasto de 300 euros anuales se compara con un ingreso de 12.000, pesa el 2,5 por ciento; el mismo gasto con un ingreso de 100.000 pesaría el 0,3 por ciento. Lo que cuesta es pasar del promedio a la distribución. La clase conecta con Efectos distributivos (C32) y con Evaluación de políticas (C17).
+Un ejemplo con datos ficticios: si un gasto de 300 euros anuales se compara con un ingreso de 12.000, pesa el 2,5 por ciento; el mismo gasto con un ingreso de 100.000 pesaría el 0,3 por ciento. Lo que cuesta es pasar del promedio a la distribución. La clase conecta con Efectos distributivos (C22) y con Evaluación de políticas (C09).
 
-### B97-C17 — Evaluación de políticas
+### B97-C09 — Evaluación de políticas
 
 La pregunta es cómo se decide si una política funcionó. La idea central es que evaluar exige tres cosas: un objetivo declarado, un indicador medible y una comparación con lo que habría pasado sin la política. Sin objetivo no hay criterio; sin indicador no hay medida; sin comparación no hay causa.
 
-Un ejemplo breve: si el objetivo es reducir las compras muy grandes, el indicador podría ser la proporción de operaciones por encima de cierto importe, y la comparación podría ser una región sin la medida. Lo que cuesta es elegir un indicador que no se pueda manipular con facilidad. La clase conecta con Evaluación de políticas mediante datos (C34) y con Inferencia causal de reformas (C31).
+Un ejemplo breve: si el objetivo es reducir las compras muy grandes, el indicador podría ser la proporción de operaciones por encima de cierto importe, y la comparación podría ser una región sin la medida. Lo que cuesta es elegir un indicador que no se pueda manipular con facilidad. La clase conecta con Evaluación de políticas mediante datos (C24) y con Inferencia causal de reformas (C21).
 
-### B97-C19 — Proporcionalidad
+### B97-C10 — Proporcionalidad
 
 Esta clase pregunta cuándo una medida es adecuada a su fin. La proporcionalidad, en lenguaje simple, pide que la medida sirva de verdad al objetivo, que no haya otra menos gravosa que consiga lo mismo y que la carga sea razonable frente al beneficio. La idea central es que un buen objetivo no justifica cualquier medio.
 
-Un ejemplo de análisis: prohibir toda venta nocturna para frenar un abuso poco frecuente puede ser desmedido si bastaría un aviso o un límite por compra. Lo difícil es que el juicio de proporcionalidad mezcla datos y valores, y no se reduce a una cuenta. La clase conecta con Límites (C07) y con Proporcionalidad y debido proceso (C33).
+Un ejemplo de análisis: prohibir toda venta nocturna para frenar un abuso poco frecuente puede ser desmedido si bastaría un aviso o un límite por compra. Lo difícil es que el juicio de proporcionalidad mezcla datos y valores, y no se reduce a una cuenta. La clase conecta con Límites (C04) y con Proporcionalidad y debido proceso (C23).
 
-### B97-C21 — Tipos de cambios de formato
+### B97-C11 — Tipos de cambios de formato
 
 La pregunta es cómo se clasifican los cambios que se pueden hacer a un juego. La idea central es ordenarlos según qué tocan: el espacio de números, el precio del boleto, el número de categorías de premio, el reparto o la frecuencia de los sorteos. Cada tipo altera una parte distinta de las probabilidades y del flujo de dinero.
 
-Un ejemplo breve: añadir una bola extra, subir el precio o añadir una categoría de premio son tres cambios distintos que se estudian con herramientas distintas. Lo que cuesta es no mezclarlos cuando se discute el efecto global. La clase amplía Ampliación de formatos (C01) y conecta con Cambio de probabilidades y distribución de premios (C22).
+Un ejemplo breve: añadir una bola extra, subir el precio o añadir una categoría de premio son tres cambios distintos que se estudian con herramientas distintas. Lo que cuesta es no mezclarlos cuando se discute el efecto global. La clase amplía Ampliación de formatos (C01) y conecta con Cambio de probabilidades y distribución de premios (C12).
 
-### B97-C22 — Cambio de probabilidades y distribución de premios
+### B97-C12 — Cambio de probabilidades y distribución de premios
 
 Esta clase pregunta cómo se recalcula todo cuando un cambio de formato altera a la vez las probabilidades y el reparto. La idea central es que hay que recalcular, categoría por categoría, la probabilidad de acertar y el premio esperado, y comprobar que la suma cuadra con lo recaudado.
 
-Un ejemplo con cifras: en el formato de seis entre cuarenta y nueve, acertar exactamente tres números tiene probabilidad de 246.820 entre 13.983.816, es decir, 0,0177; en el de seis entre cuarenta y cinco es 0,0224. Lo que cuesta es llevar la cuenta sin perder categorías. La clase conecta con Redistribución de premios (C05) y con Auditoría de mecanismos de redistribución (C25).
+Un ejemplo con cifras: en el formato de seis entre cuarenta y nueve, acertar exactamente tres números tiene probabilidad de 246.820 entre 13.983.816, es decir, 0,0177; en el de seis entre cuarenta y cinco es 0,0224. Lo que cuesta es llevar la cuenta sin perder categorías. La clase conecta con Redistribución de premios (C03) y con Auditoría de mecanismos de redistribución (C15).
 
-### B97-C23 — Restricciones de ventas y logística
+### B97-C13 — Restricciones de ventas y logística
 
 La pregunta es qué efectos prácticos tienen las restricciones sobre cómo y dónde se vende. La idea central es que una restricción cambia la logística: puntos de venta, horarios, soporte de pago y plazos. A veces el efecto buscado se logra, y a veces la compra se desplaza hacia otro lugar sin disminuir.
 
-Un ejemplo de análisis: limitar las ventas en un tipo de local puede reducir las compras ahí y aumentarlas en otro canal. Para saberlo hay que medir ambos. Lo que cuesta es no ver el desplazamiento. La clase conecta con Reglas de venta (C03) y con Evaluación de políticas mediante datos (C34).
+Un ejemplo de análisis: limitar las ventas en un tipo de local puede reducir las compras ahí y aumentarlas en otro canal. Para saberlo hay que medir ambos. Lo que cuesta es no ver el desplazamiento. La clase conecta con Reglas de venta (C02) y con Evaluación de políticas mediante datos (C24).
 
-### B97-C24 — Regulación de grupos e intermediarios
+### B97-C14 — Regulación de grupos e intermediarios
 
 Esta clase pregunta cómo se regulan los grupos que compran en común y los intermediarios que los organizan. La idea central es que un grupo de compra reparte un premio entre varias personas, y para que eso sea justo hacen falta reglas claras sobre quién participa, cuánto aporta y cómo se reparte lo ganado.
 
-Un ejemplo breve: diez personas aportan lo mismo a un boleto colectivo; si hay premio, cada una recibe una décima parte, y el acuerdo debería constar por escrito. Lo que cuesta es equilibrar la libertad de asociarse con la protección de quien confía su dinero a otro. La clase amplía Intermediación (C09).
+Un ejemplo breve: diez personas aportan lo mismo a un boleto colectivo; si hay premio, cada una recibe una décima parte, y el acuerdo debería constar por escrito. Lo que cuesta es equilibrar la libertad de asociarse con la protección de quien confía su dinero a otro. La clase amplía Intermediación (C05).
 
-### B97-C25 — Auditoría de mecanismos de redistribución
+### B97-C15 — Auditoría de mecanismos de redistribución
 
 La pregunta es cómo se verifica que el dinero destinado a premios se reparte tal como establece la regla. La idea central es recomponer el reparto: tomar las ventas, aplicar el porcentaje de premios, repartir por categorías y comparar con lo realmente pagado. Si hay una diferencia, hay que explicarla.
 
-Un ejemplo con cifras ficticias: con ventas de diez millones y un cincuenta por ciento destinado a premios, el fondo es de cinco millones, y cada categoría debe recibir su parte declarada. Lo que cuesta es tener los registros completos y saber qué diferencias son normales, como los redondeos. La clase amplía Auditoría (C11) y se apoya en Redistribución de premios (C05).
+Un ejemplo con cifras ficticias: con ventas de diez millones y un cincuenta por ciento destinado a premios, el fondo es de cinco millones, y cada categoría debe recibir su parte declarada. Lo que cuesta es tener los registros completos y saber qué diferencias son normales, como los redondeos. La clase amplía Auditoría (C06) y se apoya en Redistribución de premios (C03).
 
-### B97-C26 — Casos documentados Australia e Irlanda
+### B97-C16 — Casos documentados Australia e Irlanda
 
 Esta clase pregunta cómo se estudia un caso nacional sin repetir un relato popular. La idea central es que cada caso se trabaja como un problema de fuentes: qué cambió, en qué fecha, según qué documento, con qué datos y qué otras explicaciones existían. En este material no se afirman fechas ni cifras concretas de esos países: deben verificarse con fuente primaria y con su vigencia.
 
-Un ejemplo de método: antes de aceptar que un cambio se debió a un hecho concreto, se busca el texto original de la norma o del anuncio y se compara con lo que cuentan los medios. Lo que cuesta es acceder a las fuentes y distinguirlas de los resúmenes. La clase conecta con Cronologías y fuentes primarias (C30) y con Casos documentados Estados Unidos (C27).
+Un ejemplo de método: antes de aceptar que un cambio se debió a un hecho concreto, se busca el texto original de la norma o del anuncio y se compara con lo que cuentan los medios. Lo que cuesta es acceder a las fuentes y distinguirlas de los resúmenes. La clase conecta con Cronologías y fuentes primarias (C20) y con Casos documentados Estados Unidos (C17).
 
-### B97-C27 — Casos documentados Estados Unidos
+### B97-C17 — Casos documentados Estados Unidos
 
 La pregunta es cómo se compara un caso de un sistema federal, donde distintos territorios tienen reglas distintas. La idea central es que esa variedad es útil para evaluar, porque permite comparar territorios con una reforma y territorios sin ella. Al mismo tiempo exige cuidado: cada territorio tiene su texto, su fecha y su contexto.
 
-Un ejemplo de método: tabular, para cada territorio, qué regla cambió y cuándo, antes de comparar resultados. Los hechos concretos deben verificarse con fuente primaria. Lo que cuesta es que la diversidad de normas dificulta generalizar. La clase conecta con Casos documentados Australia e Irlanda (C26) y con Inferencia causal de reformas (C31).
+Un ejemplo de método: tabular, para cada territorio, qué regla cambió y cuándo, antes de comparar resultados. Los hechos concretos deben verificarse con fuente primaria. Lo que cuesta es que la diversidad de normas dificulta generalizar. La clase conecta con Casos documentados Australia e Irlanda (C16) y con Inferencia causal de reformas (C21).
 
-### B97-C28 — Reformas de protección del consumidor
+### B97-C18 — Reformas de protección del consumidor
 
 Esta clase pregunta qué medidas protegen a quien participa y cómo se evalúa si funcionan. Las medidas incluyen información clara sobre probabilidades y reparto, avisos, límites voluntarios y procedimientos de reclamación. La idea central es que una medida de protección se evalúa por su efecto real, no por su existencia.
 
-Un ejemplo de análisis: un aviso sobre las probabilidades puede estar presente y no ser leído; evaluar si cambia la conducta exige medirla. Lo que cuesta es distinguir información disponible de información comprendida. La clase conecta con Transparencia y recomendaciones regulatorias no comerciales (C35) y con Proporcionalidad (C19).
+Un ejemplo de análisis: un aviso sobre las probabilidades puede estar presente y no ser leído; evaluar si cambia la conducta exige medirla. Lo que cuesta es distinguir información disponible de información comprendida. La clase conecta con Transparencia y recomendaciones regulatorias no comerciales (C25) y con Proporcionalidad (C10).
 
-### B97-C29 — Cambios comerciales no atribuibles a matemáticos
+### B97-C19 — Cambios comerciales no atribuibles a matemáticos
 
 La pregunta es qué cambios de un juego responden a motivos de negocio y no a hallazgos matemáticos de jugadores. La idea central es que un operador puede cambiar un formato para mantener el interés, aumentar las ventas, adaptarse a una norma o renovar su oferta, sin que haya ningún aprovechamiento previo.
 
-Un ejemplo de análisis: si un cambio de formato coincide con una campaña de lanzamiento, esa campaña ya es una explicación rival. Lo que cuesta es no dar por hecho el motivo más dramático. La clase conecta con Causalidad histórica (C13) y con Inferencia causal de reformas (C31).
+Un ejemplo de análisis: si un cambio de formato coincide con una campaña de lanzamiento, esa campaña ya es una explicación rival. Lo que cuesta es no dar por hecho el motivo más dramático. La clase conecta con Causalidad histórica (C07) y con Inferencia causal de reformas (C21).
 
-### B97-C30 — Cronologías y fuentes primarias
+### B97-C20 — Cronologías y fuentes primarias
 
 Esta clase pregunta cómo se construye una cronología fiable. La idea central es ordenar los hechos con fecha y fuente, separar la fuente primaria, como un texto legal o un comunicado original, de la secundaria, como un artículo que lo comenta, y anotar la vigencia de cada documento.
 
-Un ejemplo breve: una tabla con tres columnas, hecho, fecha y fuente, donde las celdas sin fuente se marcan «consulta en línea no verificada». Lo que cuesta es la disciplina de no rellenar huecos con lo que «debió pasar». La clase sostiene a Causalidad histórica (C13) y a los casos de C26 y C27.
+Un ejemplo breve: una tabla con tres columnas, hecho, fecha y fuente, donde las celdas sin fuente se marcan «consulta en línea no verificada». Lo que cuesta es la disciplina de no rellenar huecos con lo que «debió pasar». La clase sostiene a Causalidad histórica (C07) y a los casos de C16 y C17.
 
-### B97-C31 — Inferencia causal de reformas
+### B97-C21 — Inferencia causal de reformas
 
 La pregunta es cómo se estima el efecto de una reforma con datos. La idea central es comparar el cambio en el grupo afectado con el cambio en un grupo de referencia. La diferencia entre ambos cambios es una estimación del efecto, siempre que los dos grupos evolucionaran de forma parecida antes.
 
-Un ejemplo con cifras ficticias: una región baja de 100 a 92 y otra, sin reforma, baja de 100 a 98; el efecto estimado es menos seis. Lo que cuesta es defender el supuesto de tendencias paralelas y no confundir correlación con causa. La clase conecta con Evaluación de políticas mediante datos (C34).
+Un ejemplo con cifras ficticias: una región baja de 100 a 92 y otra, sin reforma, baja de 100 a 98; el efecto estimado es menos seis. Lo que cuesta es defender el supuesto de tendencias paralelas y no confundir correlación con causa. La clase conecta con Evaluación de políticas mediante datos (C24).
 
-### B97-C32 — Efectos distributivos
+### B97-C22 — Efectos distributivos
 
 Esta clase pregunta cómo se mide la desigualdad del efecto de una política. La idea central es comparar la carga como proporción del ingreso en distintos grupos, y no solo en euros. Una medida puede ser regresiva si pesa relativamente más en los ingresos bajos.
 
-Un ejemplo con datos ficticios: cinco grupos con gastos de 300, 360, 396, 416 y 500 y con ingresos de 12.000, 24.000, 36.000, 52.000 y 100.000 tienen cargas de 2,5, 1,5, 1,1, 0,8 y 0,5 por ciento. Lo que cuesta es no confundir «paga más» con «pesa más». La clase amplía Impactos distributivos (C15).
+Un ejemplo con datos ficticios: cinco grupos con gastos de 300, 360, 396, 416 y 500 y con ingresos de 12.000, 24.000, 36.000, 52.000 y 100.000 tienen cargas de 2,5, 1,5, 1,1, 0,8 y 0,5 por ciento. Lo que cuesta es no confundir «paga más» con «pesa más». La clase amplía Impactos distributivos (C08).
 
-### B97-C33 — Proporcionalidad y debido proceso
+### B97-C23 — Proporcionalidad y debido proceso
 
 La pregunta es cómo se garantiza que una medida de control no castigue sin motivo ni sin posibilidad de defensa. La idea central es que una señal de alerta no equivale a una culpa. Una persona señalada debe saber por qué, poder responder y obtener una revisión.
 
-Un ejemplo con cifras: si una regla detecta al noventa por ciento de los casos reales, pero señala por error al cinco por ciento de los no problemáticos, y los casos reales son el uno por ciento, solo el 15,4 por ciento de las alertas son correctas. Lo que cuesta es aceptar que una regla «buena» genere mayoría de falsas alertas. La clase conecta con Proporcionalidad (C19) y con Límites (C07).
+Un ejemplo con cifras: si una regla detecta al noventa por ciento de los casos reales, pero señala por error al cinco por ciento de los no problemáticos, y los casos reales son el uno por ciento, solo el 15,4 por ciento de las alertas son correctas. Lo que cuesta es aceptar que una regla «buena» genere mayoría de falsas alertas. La clase conecta con Proporcionalidad (C10) y con Límites (C04).
 
-### B97-C34 — Evaluación de políticas mediante datos
+### B97-C24 — Evaluación de políticas mediante datos
 
 Esta clase pregunta cómo se organiza una evaluación completa con datos. La idea central es un protocolo: declarar el objetivo, elegir indicadores antes de mirar, definir el grupo de comparación, comprobar tendencias previas, estimar y reportar la incertidumbre.
 
-Un ejemplo breve: separar las cuatro semanas anteriores en dos mitades y comprobar que la diferencia entre grupos ya era pequeña antes, una especie de prueba de placebo. Lo que cuesta es resistir el impulso de elegir el indicador que mejor sale. La clase integra Evaluación de políticas (C17) e Inferencia causal de reformas (C31).
+Un ejemplo breve: separar las cuatro semanas anteriores en dos mitades y comprobar que la diferencia entre grupos ya era pequeña antes, una especie de prueba de placebo. Lo que cuesta es resistir el impulso de elegir el indicador que mejor sale. La clase integra Evaluación de políticas (C09) e Inferencia causal de reformas (C21).
 
-### B97-C35 — Transparencia y recomendaciones regulatorias no comerciales
+### B97-C25 — Transparencia y recomendaciones regulatorias no comerciales
 
 La pregunta de cierre es cómo se redacta una recomendación responsable. La idea central es que una recomendación debe indicar el problema, la evidencia, sus límites, las alternativas consideradas y cómo se evaluará después. Debe ser no comercial: no promueve el consumo ni busca ventajas para un operador.
 
@@ -501,11 +501,11 @@ El décimo es pensar que este bloque enseña a vencer los controles. Es lo contr
 
 ## El hilo entre las clases
 
-El bloque puede leerse como una historia en cuatro actos. En el primero, de la clase C01 a la C09, se describe el escenario: qué se puede cambiar de un juego, cómo se vende, cómo se reparte y quién interviene. En el segundo, de C11 a C17, se aprenden las herramientas para mirar: auditar, preguntar por la causa, medir quién gana y quién pierde y evaluar. El tercer acto, de C19 a C25, vuelve sobre los límites y la proporcionalidad y profundiza en los formatos, las probabilidades y la auditoría del reparto.
+El bloque puede leerse como una historia en cuatro actos. En el primero, de la clase C01 a la C05, se describe el escenario: qué se puede cambiar de un juego, cómo se vende, cómo se reparte y quién interviene. En el segundo, de C06 a C09, se aprenden las herramientas para mirar: auditar, preguntar por la causa, medir quién gana y quién pierde y evaluar. El tercer acto, de C10 a C15, vuelve sobre los límites y la proporcionalidad y profundiza en los formatos, las probabilidades y la auditoría del reparto.
 
-El cuarto acto, de C26 a C35, aplica todo a casos y a datos. Primero a casos documentados, tratados como ejercicios de fuentes y cronologías, no como relatos. Después a la inferencia causal y a los efectos distributivos. Al final, a la redacción de recomendaciones.
+El cuarto acto, de C16 a C25, aplica todo a casos y a datos. Primero a casos documentados, tratados como ejercicios de fuentes y cronologías, no como relatos. Después a la inferencia causal y a los efectos distributivos. Al final, a la redacción de recomendaciones.
 
-Hay hilos que cruzan los actos. El de la causalidad une C13, C29, C30 y C31: se empieza dudando de las historias, se aprende a ordenar fuentes y se termina estimando efectos. El de la distribución une C15 y C32. El de la proporcionalidad une C07, C19 y C33. El de la medición une C11, C25 y C34: auditar, verificar el reparto y evaluar con datos. Cuando una clase te parezca aislada, busca el hilo al que pertenece y recuerda qué pregunta responde dentro de él.
+Hay hilos que cruzan los actos. El de la causalidad une C07, C19, C20 y C21: se empieza dudando de las historias, se aprende a ordenar fuentes y se termina estimando efectos. El de la distribución une C08 y C22. El de la proporcionalidad une C04, C10 y C23. El de la medición une C06, C15 y C24: auditar, verificar el reparto y evaluar con datos. Cuando una clase te parezca aislada, busca el hilo al que pertenece y recuerda qué pregunta responde dentro de él.
 
 La conexión con los bloques anteriores también cuenta. Los cálculos de formato retoman lo aprendido en el diseño de loterías. La cautela con las historias de éxito retoma la de los matemáticos de loterías. La variación de las reglas según el lugar retoma el derecho comparado. Y la salida hacia la ética y la metodología prepara el bloque siguiente.
 

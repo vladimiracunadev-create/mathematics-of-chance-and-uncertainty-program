@@ -123,7 +123,7 @@ La segunda figura es un esquema del recorrido completo. Arriba se ve la cadena d
 
 Esa segunda figura es una brújula. Cuando una clase te parezca un detalle aislado, vuelve a ella y busca en qué caja cae. Casi todo lo que se estudia es o una forma de describir la distribución, o un número que resume la distribución, o una operación que lleva de unas variables a otras. Y el recuadro final recuerda por qué el bloque termina donde termina: los resúmenes tienen condiciones, y saber cuándo fallan es parte de saber usarlos.
 
-Fíjate también en un detalle de numeración. Las clases del núcleo conceptual llevan números impares de dos en dos (C01, C03 y así hasta C19), y las de profundización avanzan de uno en uno desde C21 hasta C37. Es una huella de la numeración heredada del programa y no indica dificultad. Lo que manda es la secuencia de estudio, que es la del diagrama y la de la tabla de clases.
+Las clases se numeran de forma consecutiva, de C01 a C27, en el mismo orden en que se estudian.
 
 ## Las clases
 
@@ -131,32 +131,32 @@ Fíjate también en un detalle de numeración. Las clases del núcleo conceptual
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
 | [B18-C01 — Variables discretas](B18-C01.md) | 📝 ficha (por desarrollar) | B03, B16 |
-| [B18-C03 — Variables continuas](B18-C03.md) | 📝 ficha (por desarrollar) | B03, B16 |
-| [B18-C05 — PMF](B18-C05.md) | 📝 ficha (por desarrollar) | B03, B16 |
-| [B18-C07 — PDF](B18-C07.md) | 📝 ficha (por desarrollar) | B03, B16 |
-| [B18-C09 — CDF](B18-C09.md) | 📝 ficha (por desarrollar) | B03, B16 |
-| [B18-C11 — Esperanza](B18-C11.md) | 📝 ficha (por desarrollar) | B03, B16 |
-| [B18-C13 — Varianza](B18-C13.md) | 📝 ficha (por desarrollar) | B03, B16 |
-| [B18-C15 — Covarianza](B18-C15.md) | 📝 ficha (por desarrollar) | B03, B16 |
-| [B18-C17 — Momentos](B18-C17.md) | 📝 ficha (por desarrollar) | B03, B16 |
-| [B18-C19 — Transformaciones](B18-C19.md) | 📝 ficha (por desarrollar) | B03, B16 |
-| [B18-C21 — Soporte y distribución de una variable](B18-C21.md) | 📝 ficha (por desarrollar) | B03, B16 |
-| [B18-C22 — Funciones de distribución por tramos](B18-C22.md) | 📝 ficha (por desarrollar) | B03, B16 |
-| [B18-C23 — Cuantiles y función inversa](B18-C23.md) | 📝 ficha (por desarrollar) | B03, B16 |
-| [B18-C24 — Esperanza de funciones de variables](B18-C24.md) | 📝 ficha (por desarrollar) | B03, B16 |
-| [B18-C25 — Linealidad de la esperanza](B18-C25.md) | 📝 ficha (por desarrollar) | B03, B16 |
-| [B18-C26 — Desigualdad de Jensen](B18-C26.md) | 📝 ficha (por desarrollar) | B03, B16 |
-| [B18-C27 — Varianza de sumas](B18-C27.md) | 📝 ficha (por desarrollar) | B03, B16 |
-| [B18-C28 — Distribuciones conjuntas](B18-C28.md) | 📝 ficha (por desarrollar) | B03, B16 |
-| [B18-C29 — Marginalización](B18-C29.md) | 📝 ficha (por desarrollar) | B03, B16 |
-| [B18-C30 — Distribuciones condicionales](B18-C30.md) | 📝 ficha (por desarrollar) | B03, B16 |
-| [B18-C31 — Correlación frente a independencia](B18-C31.md) | 📝 ficha (por desarrollar) | B03, B16 |
-| [B18-C32 — Cambio de variables discreto y continuo](B18-C32.md) | 📝 ficha (por desarrollar) | B03, B16 |
-| [B18-C33 — Función generadora de momentos](B18-C33.md) | 📝 ficha (por desarrollar) | B03, B16 |
-| [B18-C34 — Función característica](B18-C34.md) | 📝 ficha (por desarrollar) | B03, B16 |
-| [B18-C35 — Covarianza de vectores aleatorios](B18-C35.md) | 📝 ficha (por desarrollar) | B03, B16 |
-| [B18-C36 — Esperanza infinita y contraejemplos](B18-C36.md) | 📝 ficha (por desarrollar) | B03, B16 |
-| [B18-C37 — Momentos inexistentes](B18-C37.md) | 📝 ficha (por desarrollar) | B03, B16 |
+| [B18-C02 — Variables continuas](B18-C02.md) | 📝 ficha (por desarrollar) | B03, B16 |
+| [B18-C03 — PMF](B18-C03.md) | 📝 ficha (por desarrollar) | B03, B16 |
+| [B18-C04 — PDF](B18-C04.md) | 📝 ficha (por desarrollar) | B03, B16 |
+| [B18-C05 — CDF](B18-C05.md) | 📝 ficha (por desarrollar) | B03, B16 |
+| [B18-C06 — Esperanza](B18-C06.md) | 📝 ficha (por desarrollar) | B03, B16 |
+| [B18-C07 — Varianza](B18-C07.md) | 📝 ficha (por desarrollar) | B03, B16 |
+| [B18-C08 — Covarianza](B18-C08.md) | 📝 ficha (por desarrollar) | B03, B16 |
+| [B18-C09 — Momentos](B18-C09.md) | 📝 ficha (por desarrollar) | B03, B16 |
+| [B18-C10 — Transformaciones](B18-C10.md) | 📝 ficha (por desarrollar) | B03, B16 |
+| [B18-C11 — Soporte y distribución de una variable](B18-C11.md) | 📝 ficha (por desarrollar) | B03, B16 |
+| [B18-C12 — Funciones de distribución por tramos](B18-C12.md) | 📝 ficha (por desarrollar) | B03, B16 |
+| [B18-C13 — Cuantiles y función inversa](B18-C13.md) | 📝 ficha (por desarrollar) | B03, B16 |
+| [B18-C14 — Esperanza de funciones de variables](B18-C14.md) | 📝 ficha (por desarrollar) | B03, B16 |
+| [B18-C15 — Linealidad de la esperanza](B18-C15.md) | 📝 ficha (por desarrollar) | B03, B16 |
+| [B18-C16 — Desigualdad de Jensen](B18-C16.md) | 📝 ficha (por desarrollar) | B03, B16 |
+| [B18-C17 — Varianza de sumas](B18-C17.md) | 📝 ficha (por desarrollar) | B03, B16 |
+| [B18-C18 — Distribuciones conjuntas](B18-C18.md) | 📝 ficha (por desarrollar) | B03, B16 |
+| [B18-C19 — Marginalización](B18-C19.md) | 📝 ficha (por desarrollar) | B03, B16 |
+| [B18-C20 — Distribuciones condicionales](B18-C20.md) | 📝 ficha (por desarrollar) | B03, B16 |
+| [B18-C21 — Correlación frente a independencia](B18-C21.md) | 📝 ficha (por desarrollar) | B03, B16 |
+| [B18-C22 — Cambio de variables discreto y continuo](B18-C22.md) | 📝 ficha (por desarrollar) | B03, B16 |
+| [B18-C23 — Función generadora de momentos](B18-C23.md) | 📝 ficha (por desarrollar) | B03, B16 |
+| [B18-C24 — Función característica](B18-C24.md) | 📝 ficha (por desarrollar) | B03, B16 |
+| [B18-C25 — Covarianza de vectores aleatorios](B18-C25.md) | 📝 ficha (por desarrollar) | B03, B16 |
+| [B18-C26 — Esperanza infinita y contraejemplos](B18-C26.md) | 📝 ficha (por desarrollar) | B03, B16 |
+| [B18-C27 — Momentos inexistentes](B18-C27.md) | 📝 ficha (por desarrollar) | B03, B16 |
 <!-- clases:fin -->
 
 ## Clase por clase
@@ -171,7 +171,7 @@ Un ejemplo breve: lanzas dos monedas y defines X como el número de caras. Los r
 
 Lo que más cuesta es separar el resultado del experimento del número que lo representa, y entender que X no es un valor, sino la regla. Conecta hacia delante con la PMF, que dice cuánta probabilidad tiene cada valor, y hacia atrás con el espacio muestral de B16.
 
-### B18-C03 — Variables continuas
+### B18-C02 — Variables continuas
 
 Esta clase responde a una pregunta incómoda: ¿qué pasa cuando los valores posibles llenan un intervalo, como el tiempo de espera en una ventanilla o la altura de una persona? La idea central es que ya no se puede asignar probabilidad a cada valor aislado, porque hay demasiados. Lo que sí tiene probabilidad son los intervalos. De hecho, la probabilidad de que una variable continua tome exactamente un valor concreto es cero.
 
@@ -179,7 +179,7 @@ Un ejemplo breve: si el tiempo de espera es un número cualquiera entre cero y d
 
 La clase prepara el terreno para la densidad. Conecta con las integrales de B03 y con la clase anterior, de la que es la versión continua.
 
-### B18-C05 — PMF
+### B18-C03 — PMF
 
 La pregunta es cómo describir de forma completa una variable discreta. La respuesta es la función de masa de probabilidad, llamada PMF por sus siglas en inglés: una lista que da, para cada valor posible, su probabilidad. Debe cumplir dos reglas simples. Todas las probabilidades son mayores o iguales que cero, y su suma total es uno. Se escribe p de x, que significa «la probabilidad de que la variable valga x».
 
@@ -187,7 +187,7 @@ Un ejemplo breve: con la suma de dos dados, la masa del siete es seis treinta y 
 
 Lo que suele costar es calcular la masa contando bien los casos, sin olvidar los resultados que dan el mismo valor. Conecta con la CDF, que acumula la masa, y con la esperanza, que la usa como peso.
 
-### B18-C07 — PDF
+### B18-C04 — PDF
 
 La pregunta es cómo describir una variable continua si no podemos dar probabilidad a cada punto. La respuesta es la función de densidad de probabilidad, la PDF. Su idea central es que la probabilidad de un intervalo es el área bajo la curva sobre ese intervalo. La densidad en sí no es una probabilidad: puede valer más que uno, y solo se vuelve probabilidad al multiplicarla por una anchura pequeña.
 
@@ -195,7 +195,7 @@ Un ejemplo breve: la densidad f de x igual a dos x en el intervalo de cero a uno
 
 Lo más difícil es resistir la tentación de leer la altura de la curva como una probabilidad. Conecta con las integrales de B03 y con la CDF, que es su área acumulada.
 
-### B18-C09 — CDF
+### B18-C05 — CDF
 
 Esta clase introduce la función de distribución acumulada, que responde a una sola pregunta: ¿cuál es la probabilidad de que la variable sea menor o igual que x? Se escribe F de x. Su gran virtud es que sirve para todo tipo de variables, discretas, continuas o mezcladas, y por eso es la descripción más general que existe.
 
@@ -203,7 +203,7 @@ Un ejemplo breve: para la suma de dos dados, F de siete es siete doceavos, que e
 
 Hay cuatro propiedades que se estudian y se memorizan mejor entendiéndolas: nunca decrece, vale cero lejos a la izquierda, vale uno lejos a la derecha y es continua por la derecha. Lo que cuesta es el sentido de la desigualdad, menor o igual, que importa en las variables discretas. Conecta con cuantiles y con la clase de funciones por tramos.
 
-### B18-C11 — Esperanza
+### B18-C06 — Esperanza
 
 La pregunta es cuál es el valor típico de una variable aleatoria si repetimos el experimento muchas veces. La esperanza, o valor esperado, responde con un promedio ponderado: cada valor se multiplica por su probabilidad y se suman los productos. En el caso continuo la suma se convierte en integral. Es el centro de gravedad de la distribución, el punto donde se equilibraría si las probabilidades fueran pesos.
 
@@ -211,7 +211,7 @@ Un ejemplo breve: en un dado justo la esperanza es tres y medio, aunque nunca se
 
 Lo que cuesta es no confundirla con «el valor más probable» ni con «el valor que va a salir». Conecta con la varianza, con la linealidad y, al final del bloque, con los casos en que la esperanza es infinita.
 
-### B18-C13 — Varianza
+### B18-C07 — Varianza
 
 La pregunta es cuánto se aleja una variable de su centro. La varianza mide la dispersión: es el promedio del cuadrado de la distancia entre la variable y su esperanza. Se eleva al cuadrado para que las desviaciones hacia un lado y hacia el otro no se cancelen. La raíz cuadrada de la varianza es la desviación típica, que vuelve a tener las mismas unidades que la variable.
 
@@ -219,7 +219,7 @@ Un ejemplo breve: en un dado justo la varianza es treinta y cinco doceavos, apro
 
 Lo que cuesta es entender por qué cuadrados y no valores absolutos, y recordar que al multiplicar la variable por una constante la varianza se multiplica por la constante al cuadrado. Conecta con la esperanza, con la covarianza y con la varianza de sumas.
 
-### B18-C15 — Covarianza
+### B18-C08 — Covarianza
 
 La pregunta es cómo se mueven dos variables a la vez. La covarianza es el promedio del producto de las desviaciones de cada variable respecto de su esperanza. Si cuando una está por encima de su centro la otra también tiende a estarlo, la covarianza es positiva; si tienden a ir en sentidos opuestos, es negativa; si no hay tendencia lineal, es cercana a cero. Dividida entre las desviaciones típicas da la correlación, un número entre menos uno y uno.
 
@@ -227,7 +227,7 @@ Un ejemplo breve: la estatura y el peso de una persona suelen tener covarianza p
 
 Lo que cuesta es interpretar su tamaño, porque depende de las unidades. Conecta con la varianza, que es la covarianza de una variable consigo misma, y con la distribución conjunta.
 
-### B18-C17 — Momentos
+### B18-C09 — Momentos
 
 La pregunta es qué otros números, además de la esperanza y la varianza, describen la forma de una distribución. Los momentos son esperanzas de potencias de la variable: el primer momento es la esperanza, el segundo es la esperanza del cuadrado, y así sucesivamente. Los momentos centrales se calculan restando antes la esperanza, y el segundo momento central es la varianza.
 
@@ -235,7 +235,7 @@ Un ejemplo breve: el tercer momento central normalizado mide la asimetría de la
 
 Lo que cuesta es ver para qué sirven los momentos de orden alto y recordar que no siempre existen: la clase final del bloque vuelve a ello. Conecta con la función generadora de momentos, que los empaqueta todos.
 
-### B18-C19 — Transformaciones
+### B18-C10 — Transformaciones
 
 La pregunta es qué distribución tiene Y igual a g de X cuando se conoce la de X. La idea central es que una transformación no cambia el experimento, solo cambia la regla que asigna números. En el caso discreto se reagrupan las masas: si dos valores de X dan el mismo valor de Y, sus masas se suman. En el continuo se pasa por la acumulada.
 
@@ -243,7 +243,7 @@ Un ejemplo breve: si X vale menos uno, cero o uno con la misma probabilidad y Y 
 
 Lo que cuesta es que la transformación puede no ser inyectiva y entonces hay que reunir varios valores. Conecta con el cambio de variables, que da la fórmula general para las densidades.
 
-### B18-C21 — Soporte y distribución de una variable
+### B18-C11 — Soporte y distribución de una variable
 
 La pregunta es cuándo dos variables aleatorias son «la misma» a efectos de probabilidad. La clase separa dos ideas: el soporte, que es el conjunto de valores que la variable puede tomar con probabilidad positiva (o, en el caso continuo, donde la densidad no es cero), y la distribución, que es la ley completa de cómo se reparte la probabilidad entre esos valores.
 
@@ -251,7 +251,7 @@ Un ejemplo breve: dos personas lanzan cada una su moneda justa y definen X como 
 
 Lo que cuesta es entender que la distribución no determina la variable: la misma ley puede vivir en variables muy diferentes. Conecta con la CDF, que caracteriza la distribución, y con las variables independientes e idénticamente distribuidas de bloques posteriores.
 
-### B18-C22 — Funciones de distribución por tramos
+### B18-C12 — Funciones de distribución por tramos
 
 La pregunta es qué hacer cuando una variable no es ni del todo discreta ni del todo continua, o cuando su acumulada se escribe con fórmulas distintas en distintos tramos. La clase enseña a leer y construir acumuladas definidas por partes, con saltos donde hay masa puntual y tramos suaves donde hay densidad.
 
@@ -259,7 +259,7 @@ Un ejemplo breve y ficticio: el tiempo de espera en una ventanilla es cero con p
 
 Lo que cuesta es fijarse en los saltos y en el sentido de la desigualdad. Conecta con la clase de CDF y con la de cuantiles, donde las acumuladas con saltos y con tramos planos obligan a definir bien la inversa.
 
-### B18-C23 — Cuantiles y función inversa
+### B18-C13 — Cuantiles y función inversa
 
 La pregunta es cómo pasar de una probabilidad a un valor. El cuantil de orden p es el menor valor x tal que la acumulada en x alcanza al menos p. La mediana es el cuantil de orden un medio; los cuartiles y los percentiles son otros casos. Cuando la acumulada es continua y creciente, el cuantil es simplemente su función inversa.
 
@@ -267,7 +267,7 @@ Un ejemplo breve: para la densidad dos x en el intervalo de cero a uno, la acumu
 
 Lo que cuesta es manejar acumuladas con saltos o tramos planos, donde la inversa no existe tal cual. Conecta con CDF, con simulación y con el valor en riesgo de bloques posteriores.
 
-### B18-C24 — Esperanza de funciones de variables
+### B18-C14 — Esperanza de funciones de variables
 
 La pregunta es cómo calcular el promedio de g de X sin tener que averiguar antes la distribución completa de Y igual a g de X. La respuesta es una regla muy práctica, a veces llamada «la ley del estadístico inconsciente»: basta promediar los valores de g sobre la distribución original de X, con suma si es discreta y con integral si es continua.
 
@@ -275,7 +275,7 @@ Un ejemplo breve: para un dado, la esperanza de X al cuadrado es la media de uno
 
 Lo que cuesta es recordar que, en general, la esperanza de g de X no es g de la esperanza de X; justo eso detalla Jensen. Conecta con la esperanza, con los momentos y con la varianza.
 
-### B18-C25 — Linealidad de la esperanza
+### B18-C15 — Linealidad de la esperanza
 
 La pregunta es qué pasa con el promedio de una suma. La respuesta, sorprendentemente simple y potente, es que la esperanza de una suma es la suma de las esperanzas, y la de una constante por una variable es la constante por la esperanza. Todo eso se cumple siempre, sin exigir independencia entre las variables.
 
@@ -283,7 +283,7 @@ Un ejemplo breve: la esperanza de la suma de dos dados es tres y medio más tres
 
 Lo que cuesta es creer que no hace falta independencia, porque con la varianza sí hace falta. Conecta con la esperanza, con la varianza de sumas y con las leyes de grandes números.
 
-### B18-C26 — Desigualdad de Jensen
+### B18-C16 — Desigualdad de Jensen
 
 La pregunta es qué relación hay entre el promedio de una función y la función del promedio. La desigualdad de Jensen dice que, si g es convexa, es decir, con forma de valle, entonces la esperanza de g de X es mayor o igual que g de la esperanza de X. Si g es cóncava, con forma de colina, la desigualdad se invierte.
 
@@ -291,7 +291,7 @@ Un ejemplo breve: con un dado, la esperanza del cuadrado es 15,17, mayor que el 
 
 Lo que cuesta es recordar el sentido y comprobar la convexidad. Conecta con la varianza, que es un caso particular, y con la aversión al riesgo, donde la forma de una función de utilidad cambia las comparaciones.
 
-### B18-C27 — Varianza de sumas
+### B18-C17 — Varianza de sumas
 
 La pregunta es cuánto se dispersa una suma de variables. A diferencia de la esperanza, aquí las relaciones entre variables importan: la varianza de X más Y es la varianza de X, más la de Y, más dos veces la covarianza entre ambas. Si las variables no están correlacionadas, el término cruzado desaparece y las varianzas se suman.
 
@@ -299,7 +299,7 @@ Un ejemplo breve: con dos dados independientes, la varianza de la suma es 35/6, 
 
 Lo que cuesta es olvidar el término cruzado. Conecta con la covarianza, con la linealidad y con la desviación típica del promedio de muchas observaciones.
 
-### B18-C28 — Distribuciones conjuntas
+### B18-C18 — Distribuciones conjuntas
 
 La pregunta es cómo describir dos o más variables que viven en el mismo experimento. La distribución conjunta da la probabilidad de cada combinación de valores: en el caso discreto, una tabla; en el continuo, una densidad sobre el plano, de modo que las probabilidades son volúmenes. Contiene toda la información, incluidas las relaciones entre variables.
 
@@ -307,7 +307,7 @@ Un ejemplo breve: dos variables que valen cero o uno pueden describirse con una 
 
 Lo que cuesta es ver que conocer cada variable por separado no basta para conocer la pareja: dos tablas distintas pueden tener las mismas marginales. Conecta con la covarianza, con las marginales y las condicionales, y con la independencia.
 
-### B18-C29 — Marginalización
+### B18-C19 — Marginalización
 
 La pregunta es cómo recuperar la distribución de una sola variable a partir de la conjunta. Se «marginaliza»: para obtener la distribución de X se suman las probabilidades de la tabla sobre todos los valores de Y, o se integra la densidad conjunta respecto de Y. El nombre viene de que, en una tabla, las sumas se escriben en los márgenes.
 
@@ -315,7 +315,7 @@ Un ejemplo breve: en una tabla de dos por dos, sumar cada fila da la distribuci�
 
 Lo que cuesta es entender qué información se pierde al marginalizar. Conecta con la distribución conjunta, con la probabilidad total de B16 y con la independencia, que se reconoce comparando conjunta y marginales.
 
-### B18-C30 — Distribuciones condicionales
+### B18-C20 — Distribuciones condicionales
 
 La pregunta es cómo cambia lo que sabemos de una variable cuando conocemos el valor de otra. La distribución condicional de Y dado que X vale x es la conjunta dividida entre la marginal de X en ese valor: una cantidad de probabilidad de B16 llevada a variables. De ella sale la esperanza condicional, el promedio de Y cuando X vale x.
 
@@ -323,7 +323,7 @@ Un ejemplo breve: en una tabla, se toma la fila correspondiente al valor x de X,
 
 Lo que cuesta es mantener claro cuál es la variable condicionante y no confundir la condicional con la conjunta. Conecta con la marginalización, con la independencia, que es el caso en que condicionar no cambia nada, y con el teorema de Bayes.
 
-### B18-C31 — Correlación frente a independencia
+### B18-C21 — Correlación frente a independencia
 
 La pregunta es si dos variables sin correlación son independientes. La respuesta es que no. La independencia exige que la conjunta sea el producto de las marginales, una condición fuerte que implica correlación cero. La correlación cero es solo una condición débil: dice que no hay tendencia lineal, pero puede haber una relación fuerte de otro tipo.
 
@@ -331,7 +331,7 @@ Un ejemplo breve: sea X igual a menos uno, cero o uno con la misma probabilidad 
 
 Lo que cuesta es abandonar el atajo mental «sin correlación, sin relación». Conecta con la covarianza, con las condicionales y con los análisis de riesgo donde una correlación baja da falsa tranquilidad.
 
-### B18-C32 — Cambio de variables discreto y continuo
+### B18-C22 — Cambio de variables discreto y continuo
 
 La pregunta es cómo obtener la distribución de una función de variables cuando se quiere una fórmula. En el caso discreto se suman las masas de los valores que dan el mismo resultado. En el continuo y con una función monótona, la nueva densidad es la antigua evaluada en la inversa y multiplicada por el valor absoluto de la derivada de la inversa. Ese factor corrige el hecho de que la transformación estira o comprime el eje.
 
@@ -339,7 +339,7 @@ Un ejemplo breve: si X es uniforme entre cero y uno e Y es X al cuadrado, la den
 
 Lo que cuesta es no olvidar el factor de la derivada. Conecta con las transformaciones, con las integrales de B03 y con las distribuciones continuas de B20.
 
-### B18-C33 — Función generadora de momentos
+### B18-C23 — Función generadora de momentos
 
 La pregunta es si existe un objeto único que contenga todos los momentos. La función generadora de momentos de X, que llamamos M de t, es la esperanza de e elevado a t por X. Sus derivadas en cero devuelven los momentos: la primera es la esperanza, la segunda es el segundo momento. Además, la generadora de una suma de variables independientes es el producto de las generadoras.
 
@@ -347,7 +347,7 @@ Un ejemplo breve: para una variable que vale uno con probabilidad p y cero con p
 
 Lo que cuesta es que puede no existir en un entorno del cero y que no siempre determina la distribución. Conecta con los momentos, con la función característica y con las sumas de variables independientes.
 
-### B18-C34 — Función característica
+### B18-C24 — Función característica
 
 La pregunta es qué hacer cuando la función generadora no existe. La función característica es la esperanza de e elevado a i por t por X, donde i es la unidad imaginaria. Como el módulo de ese exponente complejo siempre vale uno, la esperanza existe para toda variable aleatoria. Eso la hace una herramienta universal.
 
@@ -355,7 +355,7 @@ Un ejemplo breve: la variable de Cauchy no tiene esperanza ni generadora, pero s
 
 Lo que cuesta es trabajar con números complejos sin perder la intuición. Conecta con la función generadora, con la suma de variables independientes y con los teoremas de convergencia de bloques posteriores. La clase se limita a lo básico: qué es, por qué existe siempre y para qué sirve.
 
-### B18-C35 — Covarianza de vectores aleatorios
+### B18-C25 — Covarianza de vectores aleatorios
 
 La pregunta es cómo resumir de una vez las relaciones entre varias variables. Un vector aleatorio junta variables en una columna. Su vector de esperanzas junta los centros y su matriz de covarianzas ordena en una tabla todas las covarianzas: las varianzas van en la diagonal, y fuera de ella están las covarianzas entre pares.
 
@@ -363,7 +363,7 @@ Un ejemplo breve: con dos variables, la matriz es de dos por dos, simétrica, co
 
 Lo que cuesta es manejar la notación matricial, no la idea. Conecta con la covarianza, con la varianza de sumas y con el análisis de carteras de bloques posteriores.
 
-### B18-C36 — Esperanza infinita y contraejemplos
+### B18-C26 — Esperanza infinita y contraejemplos
 
 La pregunta es si toda variable aleatoria tiene esperanza. No. Hay variables cuya esperanza es infinita, y otras para las que la serie o la integral que la define no converge de forma que dé un resultado único. La clase estudia el ejemplo clásico del juego de San Petersburgo, donde el premio se duplica cada vez que sale cara.
 
@@ -371,7 +371,7 @@ Un ejemplo breve: si el premio es dos elevado a k cuando la primera cara sale en
 
 Lo que cuesta es aceptar que el promedio de muchas repeticiones no se estabiliza. Conecta con la esperanza, con la ley de los grandes números y con el riesgo, porque la esperanza deja de ser un resumen útil.
 
-### B18-C37 — Momentos inexistentes
+### B18-C27 — Momentos inexistentes
 
 La pregunta final es cuándo un momento no existe y qué consecuencias tiene. Una variable tiene momento de orden k solo si la esperanza del valor absoluto de la variable elevado a k es finita. Hay variables con esperanza finita pero varianza infinita, y otras, como la de Cauchy, sin ningún momento. Las colas pesadas son la causa.
 

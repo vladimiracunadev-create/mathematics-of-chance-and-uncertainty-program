@@ -111,7 +111,7 @@ La segunda figura baja a un ejemplo concreto que se usará durante todo el bloqu
 
 ![Cuadrícula de 36 resultados de dos dados con los eventos suma siete y al menos un seis](../../assets/diagrams/B16/02-cuadricula-de-dos-dados.svg)
 
-Fíjate en una cosa que el mapa deja ver. Los números de las clases saltan: C01, C03, C05 y así hasta C19, y luego C21, C22, C23 y todas las siguientes. Los identificadores no determinan el orden de estudio. Lo que manda es la secuencia, que es la que sigue este documento. Los identificadores se conservan porque otros archivos del programa se apoyan en ellos, y cambiarlos rompería enlaces.
+Las clases se numeran de forma consecutiva, de C01 a C28, en el mismo orden en que se estudian.
 
 ## Las clases
 
@@ -119,33 +119,33 @@ Fíjate en una cosa que el mapa deja ver. Los números de las clases saltan: C01
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
 | [B16-C01 — Espacio muestral](B16-C01.md) | 📝 ficha (por desarrollar) | B06, B11 |
-| [B16-C03 — Eventos](B16-C03.md) | 📝 ficha (por desarrollar) | B06, B11 |
-| [B16-C05 — Equiprobabilidad](B16-C05.md) | 📝 ficha (por desarrollar) | B06, B11 |
-| [B16-C07 — Complemento](B16-C07.md) | 📝 ficha (por desarrollar) | B06, B11 |
-| [B16-C09 — Unión](B16-C09.md) | 📝 ficha (por desarrollar) | B06, B11 |
-| [B16-C11 — Intersección](B16-C11.md) | 📝 ficha (por desarrollar) | B06, B11 |
-| [B16-C13 — Independencia](B16-C13.md) | 📝 ficha (por desarrollar) | B06, B11 |
-| [B16-C15 — Exclusión mutua](B16-C15.md) | 📝 ficha (por desarrollar) | B06, B11 |
-| [B16-C17 — Probabilidad total](B16-C17.md) | 📝 ficha (por desarrollar) | B06, B11 |
-| [B16-C19 — Axiomas de Kolmogórov](B16-C19.md) | 📝 ficha (por desarrollar) | B06, B11 |
-| [B16-C21 — Eventos elementales y compuestos](B16-C21.md) | 📝 ficha (por desarrollar) | B06, B11 |
-| [B16-C22 — Álgebra de eventos](B16-C22.md) | 📝 ficha (por desarrollar) | B06, B11 |
-| [B16-C23 — Axioma de aditividad numerable](B16-C23.md) | 📝 ficha (por desarrollar) | B06, B11 |
-| [B16-C24 — Probabilidad de conjuntos disjuntos](B16-C24.md) | 📝 ficha (por desarrollar) | B06, B11 |
-| [B16-C25 — Regla de la suma generalizada](B16-C25.md) | 📝 ficha (por desarrollar) | B06, B11 |
-| [B16-C26 — Cotas de unión y Bonferroni](B16-C26.md) | 📝 ficha (por desarrollar) | B06, B11 |
-| [B16-C27 — Extracciones con reemplazo](B16-C27.md) | 📝 ficha (por desarrollar) | B06, B11 |
-| [B16-C28 — Extracciones sin reemplazo](B16-C28.md) | 📝 ficha (por desarrollar) | B06, B11 |
-| [B16-C29 — Muestreo uniforme y sesgo de selección](B16-C29.md) | 📝 ficha (por desarrollar) | B06, B11 |
-| [B16-C30 — Independencia por pares y mutua](B16-C30.md) | 📝 ficha (por desarrollar) | B06, B11 |
-| [B16-C31 — Eventos de probabilidad cero](B16-C31.md) | 📝 ficha (por desarrollar) | B06, B11 |
-| [B16-C32 — Frecuencia empírica frente a probabilidad teórica](B16-C32.md) | 📝 ficha (por desarrollar) | B06, B11 |
-| [B16-C33 — Probabilidad geométrica](B16-C33.md) | 📝 ficha (por desarrollar) | B06, B11 |
-| [B16-C34 — Espacios finitos y numerables](B16-C34.md) | 📝 ficha (por desarrollar) | B06, B11 |
-| [B16-C35 — Construcción de contraejemplos](B16-C35.md) | 📝 ficha (por desarrollar) | B06, B11 |
-| [B16-C36 — Azar físico y modelamiento](B16-C36.md) | 📝 ficha (por desarrollar) | B06, B11 |
-| [B16-C37 — Diferencia entre probabilidad y certeza lógica](B16-C37.md) | 📝 ficha (por desarrollar) | B06, B11 |
-| [B16-C38 — Representación mediante simulación y cálculo exacto](B16-C38.md) | 📝 ficha (por desarrollar) | B06, B11 |
+| [B16-C02 — Eventos](B16-C02.md) | 📝 ficha (por desarrollar) | B06, B11 |
+| [B16-C03 — Equiprobabilidad](B16-C03.md) | 📝 ficha (por desarrollar) | B06, B11 |
+| [B16-C04 — Complemento](B16-C04.md) | 📝 ficha (por desarrollar) | B06, B11 |
+| [B16-C05 — Unión](B16-C05.md) | 📝 ficha (por desarrollar) | B06, B11 |
+| [B16-C06 — Intersección](B16-C06.md) | 📝 ficha (por desarrollar) | B06, B11 |
+| [B16-C07 — Independencia](B16-C07.md) | 📝 ficha (por desarrollar) | B06, B11 |
+| [B16-C08 — Exclusión mutua](B16-C08.md) | 📝 ficha (por desarrollar) | B06, B11 |
+| [B16-C09 — Probabilidad total](B16-C09.md) | 📝 ficha (por desarrollar) | B06, B11 |
+| [B16-C10 — Axiomas de Kolmogórov](B16-C10.md) | 📝 ficha (por desarrollar) | B06, B11 |
+| [B16-C11 — Eventos elementales y compuestos](B16-C11.md) | 📝 ficha (por desarrollar) | B06, B11 |
+| [B16-C12 — Álgebra de eventos](B16-C12.md) | 📝 ficha (por desarrollar) | B06, B11 |
+| [B16-C13 — Axioma de aditividad numerable](B16-C13.md) | 📝 ficha (por desarrollar) | B06, B11 |
+| [B16-C14 — Probabilidad de conjuntos disjuntos](B16-C14.md) | 📝 ficha (por desarrollar) | B06, B11 |
+| [B16-C15 — Regla de la suma generalizada](B16-C15.md) | 📝 ficha (por desarrollar) | B06, B11 |
+| [B16-C16 — Cotas de unión y Bonferroni](B16-C16.md) | 📝 ficha (por desarrollar) | B06, B11 |
+| [B16-C17 — Extracciones con reemplazo](B16-C17.md) | 📝 ficha (por desarrollar) | B06, B11 |
+| [B16-C18 — Extracciones sin reemplazo](B16-C18.md) | 📝 ficha (por desarrollar) | B06, B11 |
+| [B16-C19 — Muestreo uniforme y sesgo de selección](B16-C19.md) | 📝 ficha (por desarrollar) | B06, B11 |
+| [B16-C20 — Independencia por pares y mutua](B16-C20.md) | 📝 ficha (por desarrollar) | B06, B11 |
+| [B16-C21 — Eventos de probabilidad cero](B16-C21.md) | 📝 ficha (por desarrollar) | B06, B11 |
+| [B16-C22 — Frecuencia empírica frente a probabilidad teórica](B16-C22.md) | 📝 ficha (por desarrollar) | B06, B11 |
+| [B16-C23 — Probabilidad geométrica](B16-C23.md) | 📝 ficha (por desarrollar) | B06, B11 |
+| [B16-C24 — Espacios finitos y numerables](B16-C24.md) | 📝 ficha (por desarrollar) | B06, B11 |
+| [B16-C25 — Construcción de contraejemplos](B16-C25.md) | 📝 ficha (por desarrollar) | B06, B11 |
+| [B16-C26 — Azar físico y modelamiento](B16-C26.md) | 📝 ficha (por desarrollar) | B06, B11 |
+| [B16-C27 — Diferencia entre probabilidad y certeza lógica](B16-C27.md) | 📝 ficha (por desarrollar) | B06, B11 |
+| [B16-C28 — Representación mediante simulación y cálculo exacto](B16-C28.md) | 📝 ficha (por desarrollar) | B06, B11 |
 <!-- clases:fin -->
 
 ## Clase por clase
@@ -156,165 +156,165 @@ Cada ficha siguiente explica qué se estudia en la clase: la pregunta que respon
 
 La pregunta es: ¿qué puede pasar? Antes de hablar de probabilidades hay que escribir con claridad la lista de resultados posibles. A esa lista se le llama espacio muestral y se representa con la letra griega Ω. Cada elemento de Ω es un resultado, y los resultados deben ser excluyentes entre sí (solo uno ocurre) y completos (alguno ocurre).
 
-Un ejemplo breve: al lanzar una moneda, Ω tiene dos elementos, cara y cruz. Al lanzar dos monedas distinguibles, tiene cuatro: cara-cara, cara-cruz, cruz-cara y cruz-cruz. Lo que más cuesta es decidir qué se considera «distinto». Si las dos monedas fueran idénticas y no se pudieran distinguir, ¿cuenta cara-cruz una vez o dos? El modelo correcto es el que trata las monedas como distinguibles. Esta clase prepara a todas las demás y se apoya en el conteo de B11. Conecta de inmediato con los eventos de B16-C03.
+Un ejemplo breve: al lanzar una moneda, Ω tiene dos elementos, cara y cruz. Al lanzar dos monedas distinguibles, tiene cuatro: cara-cara, cara-cruz, cruz-cara y cruz-cruz. Lo que más cuesta es decidir qué se considera «distinto». Si las dos monedas fueran idénticas y no se pudieran distinguir, ¿cuenta cara-cruz una vez o dos? El modelo correcto es el que trata las monedas como distinguibles. Esta clase prepara a todas las demás y se apoya en el conteo de B11. Conecta de inmediato con los eventos de B16-C02.
 
-### B16-C03 — Eventos
+### B16-C02 — Eventos
 
 La pregunta es: ¿qué grupo de resultados me interesa? Un evento es un subconjunto del espacio muestral. «Que la suma de dos dados sea 7» es un evento. Se reúne en él todos los resultados que cumplen la condición, que son (1,6), (2,5), (3,4), (4,3), (5,2) y (6,1).
 
 Se dice que un evento «ocurre» cuando el resultado real pertenece a ese subconjunto. Esto convierte una frase del lenguaje corriente en un objeto matemático preciso, y por eso es la clase que más se parece a B06. Lo que suele costar es traducir un enunciado. «Al menos un seis» y «exactamente un seis» son eventos distintos, y confundirlos es uno de los errores más repetidos. Esta clase enlaza hacia atrás con el espacio muestral y hacia delante con todas las operaciones: complemento, unión e intersección.
 
-### B16-C05 — Equiprobabilidad
+### B16-C03 — Equiprobabilidad
 
 La pregunta es: ¿cuándo basta con contar? Si todos los resultados de un espacio muestral finito tienen la misma probabilidad, la probabilidad de un evento es el número de resultados favorables dividido por el número de resultados posibles. Es la definición clásica, asociada al nombre de Laplace.
 
 Un ejemplo: en un dado honesto, la probabilidad de sacar un número par es 3 entre 6, es decir, un medio. Lo importante es la condición. No es una ley de la naturaleza que los resultados sean equiprobables; es un supuesto de modelado. Un dado cargado, o una moneda doblada, rompen el supuesto. La clase insiste en que la fórmula es válida solo si se ha justificado esa igualdad. Se apoya en el conteo de B11 y es la base de las extracciones, el muestreo y la simulación que aparecen más adelante.
 
-### B16-C07 — Complemento
+### B16-C04 — Complemento
 
 La pregunta es: ¿es más fácil calcular lo contrario? El complemento de un evento A reúne todos los resultados que no están en A. Como A y su complemento no se solapan y juntos cubren todo el espacio, sus probabilidades suman 1. De ahí sale la regla P(no A) = 1 − P(A).
 
 Un ejemplo: la probabilidad de que salga al menos un seis al tirar dos dados es más fácil por el camino contrario. Que no salga ningún seis tiene 25 casos de 36, así que el evento pedido tiene 1 − 25/36 = 11/36. Lo que suele costar es reconocer cuándo conviene este atajo: casi siempre que aparece la expresión «al menos uno». La clase conecta con la unión, porque el complemento permite pasar de «y» a «o», y con los axiomas, de los que esta regla es la primera consecuencia.
 
-### B16-C09 — Unión
+### B16-C05 — Unión
 
 La pregunta es: ¿cuál es la probabilidad de que ocurra A, o B, o ambos? La unión de dos eventos reúne los resultados que están en uno, en otro o en los dos. Si se suman sin más las probabilidades de A y de B, los resultados comunes se cuentan dos veces.
 
 La regla correcta resta ese exceso: P(A o B) = P(A) + P(B) − P(A y B). Un ejemplo con una baraja de 52 naipes: sacar un corazón o una figura. Hay 13 corazones, 12 figuras y 3 naipes que son ambas cosas, de modo que la probabilidad es (13 + 12 − 3) entre 52, es decir, 22/52, que simplificado es 11/26. El error típico es olvidar el término que se resta. La clase prepara la suma generalizada y las cotas de Bonferroni de la fase 2.
 
-### B16-C11 — Intersección
+### B16-C06 — Intersección
 
 La pregunta es: ¿cuál es la probabilidad de que ocurran A y B a la vez? La intersección reúne los resultados que están en ambos eventos. En la cuadrícula de dos dados, «la suma es 7» y «sale al menos un 6» comparten solo dos casillas: (1,6) y (6,1).
 
 Calcular una intersección exige mirar los resultados concretos o conocer cómo se relacionan los eventos. No hay una fórmula universal que dé P(A y B) solo a partir de P(A) y P(B). Esa es una de las ideas que más cuesta aceptar, porque el producto parece tentador. Solo bajo independencia, que es la siguiente clase, el producto es correcto. La intersección conecta con la unión (aparece en su fórmula) y con la probabilidad total, y es la puerta de entrada a la probabilidad condicionada de bloques posteriores.
 
-### B16-C13 — Independencia
+### B16-C07 — Independencia
 
 La pregunta es: ¿saber que ocurrió A cambia lo que espero de B? Dos eventos son independientes cuando la probabilidad de que ocurran ambos es el producto de sus probabilidades: P(A y B) = P(A) × P(B). En palabras, conocer uno no aporta información sobre el otro.
 
 Un ejemplo: al lanzar dos monedas, «la primera sale cara» y «la segunda sale cara» son independientes, y la probabilidad de que ocurran las dos es 1/2 por 1/2, es decir, 1/4. Lo que suele costar es distinguir independencia de otras ideas que suenan parecido, sobre todo de la exclusión mutua. Dos eventos de probabilidad positiva que no pueden ocurrir juntos son dependientes, no independientes. La clase es esencial para las extracciones con reemplazo y para toda la estadística posterior.
 
-### B16-C15 — Exclusión mutua
+### B16-C08 — Exclusión mutua
 
 La pregunta es: ¿pueden ocurrir a la vez? Dos eventos son mutuamente excluyentes, o disjuntos, cuando no comparten ningún resultado. Que un dado muestre un número par y que muestre un 3 son eventos disjuntos.
 
 Para eventos disjuntos, la regla de la suma se simplifica: la probabilidad de la unión es la suma de las probabilidades, porque la intersección es vacía y su probabilidad es cero. Lo que suele costar es la confusión con la independencia. Un evento y su complemento son excluyentes y, sin embargo, fuertemente dependientes: si ocurre uno, sabes con certeza que el otro no. La clase aclara esa frontera con ejemplos y conecta con los axiomas, donde la aditividad para disjuntos es una de las reglas fundacionales.
 
-### B16-C17 — Probabilidad total
+### B16-C09 — Probabilidad total
 
 La pregunta es: ¿cómo calculo la probabilidad de un evento cuando depende de qué «escenario» ocurrió antes? La idea es dividir y vencer. Se parte el espacio en trozos que no se solapan y que juntos lo cubren, se calcula la probabilidad del evento dentro de cada trozo y se combinan ponderando por el peso de cada trozo.
 
 Un ejemplo ficticio: una fábrica tiene tres máquinas que producen el 50 %, el 30 % y el 20 % de las piezas, con defectos del 1 %, el 2 % y el 3 %. La probabilidad de que una pieza elegida al azar sea defectuosa es 0,5 × 0,01 + 0,3 × 0,02 + 0,2 × 0,03 = 0,017. La dificultad está en elegir bien la partición. La clase enlaza con la intersección, con los axiomas y, más adelante, con la regla de Bayes.
 
-### B16-C19 — Axiomas de Kolmogórov
+### B16-C10 — Axiomas de Kolmogórov
 
 La pregunta es: ¿cuáles son las reglas mínimas de las que se deduce todo lo demás? En 1933, Andréi Kolmogórov propuso una base axiomática para la probabilidad. Son tres reglas: toda probabilidad es mayor o igual que cero; la probabilidad del espacio muestral completo es uno; y la probabilidad de la unión de eventos disjuntos es la suma de sus probabilidades.
 
 Todo lo demás se deduce. Por ejemplo, la regla del complemento sale de la segunda y la tercera juntas. Lo que suele costar es el cambio de mentalidad: ya no se define qué «es» la probabilidad, sino qué propiedades debe cumplir cualquier asignación para llamarse así. Es una clase de síntesis que ordena las diez anteriores y abre la fase 2.
 
-### B16-C21 — Eventos elementales y compuestos
+### B16-C11 — Eventos elementales y compuestos
 
 La pregunta es: ¿cómo se construyen los eventos complejos a partir de los más simples? Un evento elemental contiene un único resultado, como el par (3,4) al lanzar dos dados. Un evento compuesto reúne varios, y su probabilidad se obtiene sumando las de los elementales que lo forman.
 
-Esta descomposición es la herramienta de cálculo más fiable cuando hay dudas. Si no sabes qué fórmula usar, enumera los resultados elementales y suma. Un ejemplo: «la suma es 7» es la unión de seis eventos elementales, cada uno con probabilidad 1/36, de modo que la probabilidad es 6/36. Cuesta más cuando los elementales no son equiprobables, porque entonces no basta con contar. La clase se apoya en B16-C03 y B16-C05 y prepara el álgebra de eventos.
+Esta descomposición es la herramienta de cálculo más fiable cuando hay dudas. Si no sabes qué fórmula usar, enumera los resultados elementales y suma. Un ejemplo: «la suma es 7» es la unión de seis eventos elementales, cada uno con probabilidad 1/36, de modo que la probabilidad es 6/36. Cuesta más cuando los elementales no son equiprobables, porque entonces no basta con contar. La clase se apoya en B16-C02 y B16-C03 y prepara el álgebra de eventos.
 
-### B16-C22 — Álgebra de eventos
+### B16-C12 — Álgebra de eventos
 
 La pregunta es: ¿qué conjuntos de eventos forman un sistema coherente al que asignar probabilidades? Un álgebra de eventos es una familia de eventos cerrada bajo las operaciones básicas: si A está en ella, también su complemento; si A y B lo están, también su unión. De ese modo cualquier combinación lógica de eventos sigue siendo un evento al que se le puede asignar probabilidad.
 
 En espacios finitos se puede tomar todos los subconjuntos y no hay problema. Lo sutil aparece con espacios infinitos, donde no siempre es posible asignar probabilidad a todos los subconjuntos. La clase usa las leyes de De Morgan de B06 para mostrar que cerrarse bajo complemento y unión basta para cerrarse también bajo intersección. Prepara la aditividad numerable.
 
-### B16-C23 — Axioma de aditividad numerable
+### B16-C13 — Axioma de aditividad numerable
 
 La pregunta es: ¿qué pasa cuando hay infinitos eventos? El tercer axioma de Kolmogórov, en su forma completa, exige que la probabilidad de la unión de una lista infinita de eventos disjuntos, numerada como primero, segundo, tercero y así sucesivamente, sea la suma de la serie de sus probabilidades.
 
 Un ejemplo: lanzar una moneda hasta que salga cara. El número de lanzamientos puede ser 1, 2, 3 y así sin límite. Con probabilidades 1/2, 1/4, 1/8 y siguientes, la serie suma 1, como debe. Lo que suele costar es aceptar que una suma infinita puede dar un número finito, algo que se apoya en las series geométricas. La clase conecta con los eventos de probabilidad cero y con los espacios numerables.
 
-### B16-C24 — Probabilidad de conjuntos disjuntos
+### B16-C14 — Probabilidad de conjuntos disjuntos
 
 La pregunta es: ¿cuándo se puede simplemente sumar? Si una lista de eventos no tiene resultados en común de dos en dos, la probabilidad de que ocurra alguno es la suma de sus probabilidades. Es la forma práctica del tercer axioma.
 
 Un ejemplo con un dado: la probabilidad de sacar 1, 2 o 3 es 1/6 + 1/6 + 1/6, que es 1/2. El truco más útil de la clase es trocear un evento complicado en piezas disjuntas, aunque no sean equiprobables, y sumar. El error típico es sumar probabilidades de eventos que sí se solapan, lo cual puede dar un total superior a 1, una señal inequívoca de que algo falla. La clase conecta con la exclusión mutua y con la regla de la suma generalizada.
 
-### B16-C25 — Regla de la suma generalizada
+### B16-C15 — Regla de la suma generalizada
 
 La pregunta es: ¿cómo se calcula la unión de tres o más eventos que se solapan? Para dos eventos se resta la intersección. Para tres, se suman las probabilidades individuales, se restan las de las intersecciones de dos en dos y se vuelve a sumar la intersección de los tres. Es el principio de inclusión y exclusión de B11 con probabilidades en lugar de cardinales.
 
 Un ejemplo: con tres eventos, la suma alterna sumar, restar y sumar de nuevo corrige los conteos dobles y triples. Lo que suele costar es llevar la cuenta de los signos y de qué intersecciones faltan. Una buena comprobación es que el resultado nunca puede superar 1. La clase conecta con las cotas de Bonferroni, que son versiones truncadas de esta fórmula.
 
-### B16-C26 — Cotas de unión y Bonferroni
+### B16-C16 — Cotas de unión y Bonferroni
 
 La pregunta es: ¿qué se puede decir de una unión cuando no se conocen las intersecciones? La cota de la unión afirma que la probabilidad de que ocurra al menos uno de varios eventos no supera la suma de sus probabilidades individuales. Las desigualdades de Bonferroni refinan esa idea: truncar la fórmula de inclusión y exclusión tras un término sumado da una cota superior, y tras un término restado da una cota inferior.
 
 Un ejemplo con tres dados: la probabilidad de que salga algún seis es 91/216, que son 0,4213 aproximadamente. La cota superior da 0,5 y la inferior de segundo orden da 0,4167. Lo que suele costar es recordar que es una cota y no una igualdad. Sirve cuando calcular lo exacto es difícil, y conecta con la regla de la suma y con la simulación.
 
-### B16-C27 — Extracciones con reemplazo
+### B16-C17 — Extracciones con reemplazo
 
 La pregunta es: ¿qué pasa si, al sacar una bola de una urna, la devuelvo antes de volver a sacar? Entonces la urna es idéntica en cada extracción y las extracciones son independientes. Las probabilidades se multiplican.
 
 Un ejemplo ficticio: una urna con 5 bolas rojas y 3 azules. La probabilidad de sacar dos rojas con reemplazo es (5/8) por (5/8), que es 25/64. Lo que suele costar es traducir un enunciado con palabras como «con reposición» o «devolviendo la bola». La clase se apoya en la independencia y prepara el contraste con la clase siguiente. Es también el modelo que justifica tratar una población grande como si las extracciones fueran independientes.
 
-### B16-C28 — Extracciones sin reemplazo
+### B16-C18 — Extracciones sin reemplazo
 
 La pregunta es: ¿qué cambia si la bola extraída no se devuelve? La composición de la urna cambia después de cada extracción, y por eso las extracciones ya no son independientes. La probabilidad de la segunda depende de lo que salió primero.
 
 Con la misma urna de 5 rojas y 3 azules, sacar dos rojas sin reemplazo tiene probabilidad (5/8) por (4/7), que es 20/56, o sea 5/14. Es menor que los 25/64 del caso con reemplazo. Se puede contar también con combinaciones, lo cual da el mismo resultado. Lo que suele costar es actualizar el número de bolas en cada paso. La clase conecta con el conteo de B11 y con la probabilidad condicionada de bloques posteriores.
 
-### B16-C29 — Muestreo uniforme y sesgo de selección
+### B16-C19 — Muestreo uniforme y sesgo de selección
 
 La pregunta es: ¿cuándo una muestra representa de verdad a la población? En el muestreo uniforme cada elemento de la población tiene la misma probabilidad de ser elegido. Es el modelo equiprobable aplicado a la selección.
 
 Un ejemplo ficticio: para opinar sobre un servicio, se entrevista solo a quienes pasan por la puerta de una oficina un martes por la mañana. Esa muestra no es uniforme: deja fuera a quien no pasó por allí. Es un sesgo de selección. Lo que suele costar es ver el sesgo, porque los números de la muestra pueden ser correctos y aun así describir otra población. La clase conecta con la equiprobabilidad y con la frecuencia empírica.
 
-### B16-C30 — Independencia por pares y mutua
+### B16-C20 — Independencia por pares y mutua
 
 La pregunta es: ¿basta con que cada par de eventos sea independiente para que el grupo lo sea? No. Independencia por pares exige que cada pareja cumpla la regla del producto. Independencia mutua exige además que lo cumplan todas las subfamilias, incluida la intersección de todos.
 
 El ejemplo clásico usa dos monedas justas. Sea A «la primera es cara», B «la segunda es cara» y C «las dos coinciden». Cada pareja es independiente, con probabilidad conjunta de 1/4, pero la intersección de los tres tiene probabilidad 1/4 y no 1/8. Se atribuye a Bernstein una construcción de este tipo. Lo que suele costar es aceptar que la información puede estar escondida en el grupo y no en las parejas. La clase enlaza con la construcción de contraejemplos.
 
-### B16-C31 — Eventos de probabilidad cero
+### B16-C21 — Eventos de probabilidad cero
 
 La pregunta es: ¿probabilidad cero significa imposible? En un espacio finito con resultados equiprobables, sí. Pero en espacios continuos, no. Si se elige un punto al azar de un segmento, la probabilidad de acertar exactamente un valor concreto es cero, y aun así algún valor sale.
 
 La explicación es que hay infinitos puntos posibles y la probabilidad se reparte entre ellos de modo que cada uno recibe una parte nula, mientras que los tramos reciben partes positivas. De ahí la expresión «casi seguro»: un evento de probabilidad uno que no es lógicamente seguro. Lo que suele costar es abandonar la identificación entre probabilidad y posibilidad. La clase conecta con la aditividad numerable y con la probabilidad geométrica.
 
-### B16-C32 — Frecuencia empírica frente a probabilidad teórica
+### B16-C22 — Frecuencia empírica frente a probabilidad teórica
 
 La pregunta es: ¿qué relación hay entre lo que se calcula y lo que se observa? La probabilidad teórica sale del modelo. La frecuencia empírica es la fracción de veces que ocurrió el evento en una serie de repeticiones. Para dos dados, la probabilidad teórica de sumar 7 es 1/6, que es 0,1667; en una simulación de 100.000 lanzamientos con semilla 16 se obtuvo una frecuencia de 0,16708.
 
 La frecuencia se acerca a la teórica al repetir muchas veces, pero no coincide exactamente ni compensa rachas pasadas. Lo que suele costar es la falacia de que «ya tocaba». La clase prepara la simulación y conecta con la equiprobabilidad. No demuestra ninguna ley de los grandes números, que se estudia en bloques posteriores.
 
-### B16-C33 — Probabilidad geométrica
+### B16-C23 — Probabilidad geométrica
 
 La pregunta es: ¿cómo se mide la probabilidad cuando los resultados llenan un continuo? Se sustituye el conteo por la medida: longitud, área o volumen. Si un punto se elige al azar de forma uniforme dentro de una región, la probabilidad de caer en una parte es el cociente entre la medida de esa parte y la medida del total.
 
 Un ejemplo: se eligen dos números al azar entre 0 y 1. ¿Cuál es la probabilidad de que su suma sea menor que 1? Es el área del triángulo bajo la diagonal del cuadrado unidad, que es 1/2. Una simulación con 200.000 pares y semilla 16 dio 0,50173. Lo que suele costar es decidir qué significa «al azar»; la paradoja de Bertrand muestra que distintas elecciones de «azar» dan respuestas distintas. La clase conecta con los eventos de probabilidad cero.
 
-### B16-C34 — Espacios finitos y numerables
+### B16-C24 — Espacios finitos y numerables
 
 La pregunta es: ¿qué cambia cuando hay infinitos resultados que se pueden numerar? Un espacio finito tiene un número limitado de resultados. Uno numerable tiene infinitos, pero se pueden listar uno detrás de otro, como los números naturales. El número de lanzamientos hasta la primera cara es un caso típico.
 
 En un espacio numerable no puede haber equiprobabilidad: si todos los resultados tuvieran la misma probabilidad positiva, la suma sería infinita; y si fuera cero, la suma sería cero. La probabilidad debe decrecer. Lo que suele costar es asumir que el modelo «de contar casos» ya no sirve. La clase se apoya en la aditividad numerable y prepara los modelos de probabilidad con series.
 
-### B16-C35 — Construcción de contraejemplos
+### B16-C25 — Construcción de contraejemplos
 
 La pregunta es: ¿cómo se demuestra que una afirmación general es falsa? Con un único caso concreto en el que no se cumple. En probabilidad, los contraejemplos son la mejor defensa contra las intuiciones engañosas.
 
 Algunos ejemplos que se trabajan: dos eventos disjuntos que no son independientes; tres eventos independientes por pares pero no mutuamente; un evento de probabilidad cero que sí ocurre. La clase enseña un método: formular la afirmación, buscar el espacio muestral más pequeño posible donde falle y comprobarlo con números exactos. Lo que suele costar es resistirse a «demostrar» con ejemplos que sí cumplen la regla. Un ejemplo favorable nunca prueba una afirmación general; uno contrario sí la refuta.
 
-### B16-C36 — Azar físico y modelamiento
+### B16-C26 — Azar físico y modelamiento
 
 La pregunta es: ¿cuándo se parece un modelo de azar a un dispositivo real? Una moneda, un dado o una ruleta son objetos físicos. Que sean equiprobables es una hipótesis de modelado que debe contrastarse con mediciones, no una verdad matemática.
 
 Un ejemplo: tratar una moneda real como si diera cara con probabilidad 1/2 es razonable, pero no es exacto, y un dado desgastado puede alejarse del modelo. En este programa los dados y las monedas se usan como casos ficticios e ideales. La clase discute la diferencia entre aleatoriedad del dispositivo y falta de información, y recuerda que la inteligencia artificial y la computación cuántica no pueden predecir un sorteo genuinamente aleatorio. Conecta con la frecuencia empírica.
 
-### B16-C37 — Diferencia entre probabilidad y certeza lógica
+### B16-C27 — Diferencia entre probabilidad y certeza lógica
 
 La pregunta es: ¿un resultado muy probable es un resultado seguro? No. La certeza lógica es una propiedad de una deducción: si las premisas son verdaderas, la conclusión lo es necesariamente. La probabilidad cuantifica el grado de confianza bajo incertidumbre.
 
 Un ejemplo: la probabilidad de que no salga ningún seis en tres dados es 125/216, un 58 %, y eso no impide que salga uno. Lo que suele costar es el paso contrario: tomar una probabilidad alta por una garantía, o una probabilidad baja por una imposibilidad. La clase también distingue entre un modelo con probabilidades exactas y una afirmación sobre el mundo, que depende de supuestos. Conecta con el complemento y con los eventos de probabilidad cero.
 
-### B16-C38 — Representación mediante simulación y cálculo exacto
+### B16-C28 — Representación mediante simulación y cálculo exacto
 
 La pregunta es: ¿cuándo conviene calcular y cuándo simular? El cálculo exacto da el valor del modelo, con fracciones si el espacio es finito. La simulación genera muchos resultados con un generador pseudoaleatorio y mide la frecuencia del evento, que se aproxima al valor exacto con un margen de error.
 

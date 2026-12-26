@@ -124,33 +124,33 @@ Observa que esta segunda figura es independiente de cualquier modelo concreto. S
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
 | [B24-C01 — Prior](B24-C01.md) | 📝 ficha (por desarrollar) | B17, B18 |
-| [B24-C03 — Verosimilitud](B24-C03.md) | 📝 ficha (por desarrollar) | B17, B18 |
-| [B24-C05 — Posterior](B24-C05.md) | 📝 ficha (por desarrollar) | B17, B18 |
-| [B24-C07 — Conjugación](B24-C07.md) | 📝 ficha (por desarrollar) | B17, B18 |
-| [B24-C09 — Beta-binomial](B24-C09.md) | 📝 ficha (por desarrollar) | B17, B18 |
-| [B24-C11 — Predictiva](B24-C11.md) | 📝 ficha (por desarrollar) | B17, B18 |
-| [B24-C13 — Intervalos creíbles](B24-C13.md) | 📝 ficha (por desarrollar) | B17, B18 |
-| [B24-C15 — MCMC](B24-C15.md) | 📝 ficha (por desarrollar) | B17, B18 |
-| [B24-C17 — Sensibilidad](B24-C17.md) | 📝 ficha (por desarrollar) | B17, B18 |
-| [B24-C19 — Comparación de modelos](B24-C19.md) | 📝 ficha (por desarrollar) | B17, B18 |
-| [B24-C21 — Priors informativas y débiles](B24-C21.md) | 📝 ficha (por desarrollar) | B17, B18 |
-| [B24-C22 — Priors impropias y posterior propia](B24-C22.md) | 📝 ficha (por desarrollar) | B17, B18 |
-| [B24-C23 — Modelo normal-normal](B24-C23.md) | 📝 ficha (por desarrollar) | B17, B18 |
-| [B24-C24 — Modelo Gamma-Poisson](B24-C24.md) | 📝 ficha (por desarrollar) | B17, B18 |
-| [B24-C25 — Modelos jerárquicos y pooling parcial](B24-C25.md) | 📝 ficha (por desarrollar) | B17, B18 |
-| [B24-C26 — Posterior predictiva](B24-C26.md) | 📝 ficha (por desarrollar) | B17, B18 |
-| [B24-C27 — Chequeos predictivos previos](B24-C27.md) | 📝 ficha (por desarrollar) | B17, B18 |
-| [B24-C28 — Chequeos predictivos posteriores](B24-C28.md) | 📝 ficha (por desarrollar) | B17, B18 |
-| [B24-C29 — Integración numérica](B24-C29.md) | 📝 ficha (por desarrollar) | B17, B18 |
-| [B24-C30 — Metropolis-Hastings](B24-C30.md) | 📝 ficha (por desarrollar) | B17, B18 |
-| [B24-C31 — Gibbs sampling](B24-C31.md) | 📝 ficha (por desarrollar) | B17, B18 |
-| [B24-C32 — Hamiltonian Monte Carlo](B24-C32.md) | 📝 ficha (por desarrollar) | B17, B18 |
-| [B24-C33 — Diagnósticos R-hat y ESS](B24-C33.md) | 📝 ficha (por desarrollar) | B17, B18 |
-| [B24-C34 — Inferencia variacional](B24-C34.md) | 📝 ficha (por desarrollar) | B17, B18 |
-| [B24-C35 — Factores de Bayes y límites](B24-C35.md) | 📝 ficha (por desarrollar) | B17, B18 |
-| [B24-C36 — LOO y WAIC](B24-C36.md) | 📝 ficha (por desarrollar) | B17, B18 |
-| [B24-C37 — Calibración por simulación](B24-C37.md) | 📝 ficha (por desarrollar) | B17, B18 |
-| [B24-C38 — Sensibilidad y robustez a priors](B24-C38.md) | 📝 ficha (por desarrollar) | B17, B18 |
+| [B24-C02 — Verosimilitud](B24-C02.md) | 📝 ficha (por desarrollar) | B17, B18 |
+| [B24-C03 — Posterior](B24-C03.md) | 📝 ficha (por desarrollar) | B17, B18 |
+| [B24-C04 — Conjugación](B24-C04.md) | 📝 ficha (por desarrollar) | B17, B18 |
+| [B24-C05 — Beta-binomial](B24-C05.md) | 📝 ficha (por desarrollar) | B17, B18 |
+| [B24-C06 — Predictiva](B24-C06.md) | 📝 ficha (por desarrollar) | B17, B18 |
+| [B24-C07 — Intervalos creíbles](B24-C07.md) | 📝 ficha (por desarrollar) | B17, B18 |
+| [B24-C08 — MCMC](B24-C08.md) | 📝 ficha (por desarrollar) | B17, B18 |
+| [B24-C09 — Sensibilidad](B24-C09.md) | 📝 ficha (por desarrollar) | B17, B18 |
+| [B24-C10 — Comparación de modelos](B24-C10.md) | 📝 ficha (por desarrollar) | B17, B18 |
+| [B24-C11 — Priors informativas y débiles](B24-C11.md) | 📝 ficha (por desarrollar) | B17, B18 |
+| [B24-C12 — Priors impropias y posterior propia](B24-C12.md) | 📝 ficha (por desarrollar) | B17, B18 |
+| [B24-C13 — Modelo normal-normal](B24-C13.md) | 📝 ficha (por desarrollar) | B17, B18 |
+| [B24-C14 — Modelo Gamma-Poisson](B24-C14.md) | 📝 ficha (por desarrollar) | B17, B18 |
+| [B24-C15 — Modelos jerárquicos y pooling parcial](B24-C15.md) | 📝 ficha (por desarrollar) | B17, B18 |
+| [B24-C16 — Posterior predictiva](B24-C16.md) | 📝 ficha (por desarrollar) | B17, B18 |
+| [B24-C17 — Chequeos predictivos previos](B24-C17.md) | 📝 ficha (por desarrollar) | B17, B18 |
+| [B24-C18 — Chequeos predictivos posteriores](B24-C18.md) | 📝 ficha (por desarrollar) | B17, B18 |
+| [B24-C19 — Integración numérica](B24-C19.md) | 📝 ficha (por desarrollar) | B17, B18 |
+| [B24-C20 — Metropolis-Hastings](B24-C20.md) | 📝 ficha (por desarrollar) | B17, B18 |
+| [B24-C21 — Gibbs sampling](B24-C21.md) | 📝 ficha (por desarrollar) | B17, B18 |
+| [B24-C22 — Hamiltonian Monte Carlo](B24-C22.md) | 📝 ficha (por desarrollar) | B17, B18 |
+| [B24-C23 — Diagnósticos R-hat y ESS](B24-C23.md) | 📝 ficha (por desarrollar) | B17, B18 |
+| [B24-C24 — Inferencia variacional](B24-C24.md) | 📝 ficha (por desarrollar) | B17, B18 |
+| [B24-C25 — Factores de Bayes y límites](B24-C25.md) | 📝 ficha (por desarrollar) | B17, B18 |
+| [B24-C26 — LOO y WAIC](B24-C26.md) | 📝 ficha (por desarrollar) | B17, B18 |
+| [B24-C27 — Calibración por simulación](B24-C27.md) | 📝 ficha (por desarrollar) | B17, B18 |
+| [B24-C28 — Sensibilidad y robustez a priors](B24-C28.md) | 📝 ficha (por desarrollar) | B17, B18 |
 <!-- clases:fin -->
 
 ## Clase por clase
@@ -165,7 +165,7 @@ El ejemplo breve: con la beta 2 y 2, esperas que la moneda sea más o menos just
 
 Cuesta aceptar que escribir una prior es una decisión visible y discutible. Pero toda inferencia parte de supuestos, y la prior es la forma honesta de mostrarlos. Conecta con Verosimilitud y Posterior, que completan el trío, y con las clases de priors informativas, impropias y de sensibilidad.
 
-### B24-C03 — Verosimilitud
+### B24-C02 — Verosimilitud
 
 Responde a qué valor del parámetro hace más esperables los datos que ves. La verosimilitud toma los datos como fijos y deja variar el parámetro. Es la misma fórmula que la probabilidad de los datos, pero leída al revés. Con siete caras en diez lanzamientos y un parámetro θ, la verosimilitud es proporcional a θ elevado a 7 por (1 − θ) elevado a 3.
 
@@ -173,7 +173,7 @@ El ejemplo breve: esa expresión alcanza su máximo en θ = 0,7. Con θ = 0,5 va
 
 También se estudia por qué la verosimilitud es el vínculo entre el modelo y el mundo: aquí se decide cómo se generan los datos, por ejemplo binomial para conteos de éxitos. Conecta con la binomial y la Poisson de B18, con Prior y Posterior, y con la comparación de modelos, donde se promedia la verosimilitud sobre la prior.
 
-### B24-C05 — Posterior
+### B24-C03 — Posterior
 
 La pregunta central de todo el bloque: ¿qué sé del parámetro después de ver los datos? La posterior es proporcional a la prior multiplicada por la verosimilitud. Es el teorema de Bayes escrito para un parámetro continuo. El «proporcional» importa: falta una constante que hace que el área sume uno, y calcularla es la parte difícil de casi todo el bloque.
 
@@ -181,7 +181,7 @@ El ejemplo breve: con prior beta 2 y 2 y siete caras en diez lanzamientos, la po
 
 Cuesta ver la posterior como un compromiso: ni la prior ni los datos mandan solos. Lo que decide el reparto es cuánta información aporta cada uno. Conecta con Conjugación, que da fórmulas exactas, con Intervalos creíbles y Predictiva, que resumen la posterior, y con MCMC, que la aproxima cuando no hay fórmula.
 
-### B24-C07 — Conjugación
+### B24-C04 — Conjugación
 
 Responde a cuándo la posterior pertenece a la misma familia que la prior, de modo que actualizar es solo cambiar dos números. Una prior es conjugada de una verosimilitud si, al multiplicarlas, el resultado vuelve a tener la forma de la prior. Es un regalo matemático: evita integrales y deja la actualización como una suma.
 
@@ -189,7 +189,7 @@ El ejemplo breve: con la beta y la binomial, sumas los éxitos al primer paráme
 
 Cuesta recordar que la conjugación es una comodidad, no una verdad sobre el mundo. A veces la prior conjugada no representa lo que de verdad sabes. Conecta con Beta-binomial, Normal-normal y Gamma-Poisson, que son tres casos concretos, y con MCMC, que aparece cuando ya no hay conjugación.
 
-### B24-C09 — Beta-binomial
+### B24-C05 — Beta-binomial
 
 Responde al problema más básico de la inferencia: estimar una proporción a partir de éxitos y fracasos. El modelo beta-binomial une una prior beta con una verosimilitud binomial. Es el modelo de laboratorio del bloque, pequeño pero completo.
 
@@ -197,7 +197,7 @@ El ejemplo breve: lanzas una moneda diez veces y salen siete caras. Con prior un
 
 Cuesta captar que el peso de la prior se mide en tamaño muestral equivalente. La clase pide interpretar los parámetros como éxitos y fracasos previos. Conecta con Prior, Conjugación, Predictiva y Sensibilidad, y se retoma al llegar a los modelos jerárquicos, donde muchas proporciones se estiman a la vez.
 
-### B24-C11 — Predictiva
+### B24-C06 — Predictiva
 
 Responde a qué esperas ver en datos futuros, no solo qué crees del parámetro. La distribución predictiva promedia las predicciones de todos los valores plausibles de θ, ponderadas por la posterior. Así la incertidumbre del parámetro se traslada a la predicción.
 
@@ -205,7 +205,7 @@ El ejemplo breve: con la posterior beta 9 y 5, quieres predecir cuántas caras s
 
 Cuesta distinguir la incertidumbre sobre el parámetro de la variabilidad de los datos. Son dos fuentes distintas y la predictiva suma las dos. Conecta con Posterior, con Posterior predictiva y los chequeos predictivos, y con Gamma-Poisson, donde la predictiva tiene una forma conocida.
 
-### B24-C13 — Intervalos creíbles
+### B24-C07 — Intervalos creíbles
 
 Responde a cómo resumir una posterior en un rango. Un intervalo creíble del 95 % es un tramo que contiene al parámetro con probabilidad 0,95, según la posterior. A diferencia del intervalo de confianza frecuentista, se lee de forma directa: hay un 95 % de probabilidad de que θ esté dentro, dados el modelo y los datos.
 
@@ -213,7 +213,7 @@ El ejemplo breve: para la beta 9 y 5, el intervalo central de 95 % va de 0,386 a
 
 Cuesta no sobreinterpretar: el intervalo depende de la prior y del modelo, no es una propiedad del mundo. Y hay muchos intervalos del mismo nivel, de modo que hay que declarar cuál se usa. Conecta con Posterior, con MCMC, donde se calcula con cuantiles de una muestra, y con Calibración por simulación.
 
-### B24-C15 — MCMC
+### B24-C08 — MCMC
 
 Responde a qué hacer cuando no hay fórmula para la posterior. MCMC significa Monte Carlo por cadenas de Markov. La idea es construir un paseo aleatorio que visite cada valor de θ con frecuencia proporcional a su plausibilidad posterior. Después de caminar el tiempo suficiente, el historial del paseo funciona como una muestra de la posterior.
 
@@ -221,7 +221,7 @@ El ejemplo breve: aunque la beta 9 y 5 sí tiene fórmula, sirve para comprobar 
 
 Cuesta aceptar que la muestra no es independiente: cada paso depende del anterior. Eso obliga a diagnosticar. La clase presenta la idea general; los algoritmos concretos llegan después. Conecta con Integración numérica, con Metropolis-Hastings, Gibbs y Hamiltonian Monte Carlo, y con Diagnósticos R-hat y ESS.
 
-### B24-C17 — Sensibilidad
+### B24-C09 — Sensibilidad
 
 Responde a cuánto cambian las conclusiones si cambia la prior. La idea es repetir el análisis con varias priors razonables y comparar. Si las conclusiones casi no se mueven, son robustas. Si se mueven mucho, los datos no alcanzan para decidir y hay que decirlo.
 
@@ -229,7 +229,7 @@ El ejemplo breve: con siete caras en diez lanzamientos, la media posterior es 0,
 
 Cuesta porque exige trabajo extra y a veces produce resultados incómodos. Pero un análisis que no muestra su sensibilidad pide confianza ciega. Conecta con Prior, con Priors informativas y débiles, y se profundiza en la última clase del bloque.
 
-### B24-C19 — Comparación de modelos
+### B24-C10 — Comparación de modelos
 
 Responde a cómo elegir entre dos explicaciones de los mismos datos. Cada modelo es una combinación de prior y verosimilitud. Una manera de compararlos es mirar qué probabilidad asigna cada uno a los datos observados, promediando sobre su prior. Eso se llama verosimilitud marginal o evidencia.
 
@@ -237,7 +237,7 @@ El ejemplo breve: un modelo dice que la moneda es exactamente justa (θ = 0,5) y
 
 Cuesta ver que un modelo más flexible no gana por serlo: paga un precio por repartir su prior en muchos valores. Conecta con Verosimilitud, con Factores de Bayes y límites, y con LOO y WAIC, que miden la capacidad predictiva en lugar de la evidencia.
 
-### B24-C21 — Priors informativas y débiles
+### B24-C11 — Priors informativas y débiles
 
 Responde a cuánta información debe llevar una prior. Una prior informativa expresa conocimiento sustancial, por ejemplo de estudios anteriores o de límites físicos. Una prior débil solo descarta lo absurdo, como proporciones negativas o alturas humanas de diez metros, sin empujar la conclusión.
 
@@ -245,7 +245,7 @@ El ejemplo breve: una beta 20 y 20 afirma que θ está, con probabilidad cercana
 
 Cuesta encontrar el equilibrio, y sobre él hay discusión legítima. La clase enseña a documentar de dónde sale cada prior y a probar alternativas. Conecta con Prior y Sensibilidad, con Chequeos predictivos previos, que ayudan a ver qué datos permite cada prior, y con modelos jerárquicos, donde la prior se aprende de los datos.
 
-### B24-C22 — Priors impropias y posterior propia
+### B24-C12 — Priors impropias y posterior propia
 
 Responde a qué pasa cuando una prior no suma uno, como la «plana en toda la recta real». Una prior impropia no es una distribución válida porque su área es infinita. A veces, aun así, la posterior resulta propia, es decir, sí es una distribución legítima. A veces no, y entonces el análisis es un espejismo.
 
@@ -253,7 +253,7 @@ El ejemplo breve: en un modelo normal con media desconocida, una prior plana sob
 
 Cuesta porque exige comprobar una condición matemática que el ordenador no avisa. Conecta con Priors informativas y débiles, con Normal-normal, y con Diagnósticos, porque una posterior impropia puede aparecer como cadenas que se escapan sin estabilizarse.
 
-### B24-C23 — Modelo normal-normal
+### B24-C13 — Modelo normal-normal
 
 Responde a cómo se actualiza una media cuando los datos son normales y la prior sobre la media también. Con la desviación típica de los datos conocida, la posterior vuelve a ser normal. La media posterior es un promedio ponderado entre la media previa y la media muestral, con pesos dados por las precisiones, que son los inversos de las varianzas.
 
@@ -261,7 +261,7 @@ El ejemplo breve, ficticio: una prueba tiene prior normal de media 100 y desviac
 
 Cuesta tomar la precisión como idea natural: más precisión significa más peso. Conecta con Conjugación, con Priors, con Modelos jerárquicos, donde este promedio ponderado se llama contracción, y con Posterior predictiva, que en este modelo suma la incertidumbre de la media y la del dato.
 
-### B24-C24 — Modelo Gamma-Poisson
+### B24-C14 — Modelo Gamma-Poisson
 
 Responde a cómo se estiman tasas de conteos: llamadas por hora, fallos por semana, partículas por segundo. La verosimilitud es Poisson, que cuenta eventos, y la prior sobre la tasa es Gamma, que vive en los positivos. Es otro caso conjugado: la posterior vuelve a ser Gamma.
 
@@ -269,7 +269,7 @@ El ejemplo breve y ficticio: prior Gamma de forma 3 y tasa 1, con media 3. Se ob
 
 Cuesta recordar qué es «forma» y qué es «tasa», y que a veces las bibliotecas usan escala, que es el inverso. La clase insiste en mirar siempre la convención. Conecta con Conjugación, con Predictiva, cuya forma exacta es la binomial negativa, y con modelos jerárquicos de conteos.
 
-### B24-C25 — Modelos jerárquicos y pooling parcial
+### B24-C15 — Modelos jerárquicos y pooling parcial
 
 Responde a cómo estimar muchos grupos parecidos a la vez, sin tratarlos como idénticos ni como totalmente independientes. En un modelo jerárquico, cada grupo tiene su parámetro, y esos parámetros comparten una prior cuyos propios parámetros se aprenden de los datos. El resultado es el pooling parcial: cada estimación se acerca a la media general en proporción a su incertidumbre.
 
@@ -277,7 +277,7 @@ El ejemplo breve y ficticio: un grupo con 4 estudiantes y media 60, y otro con 1
 
 Cuesta aceptar que una estimación se aleje de su propio promedio muestral y que eso sea una virtud. Conecta con Normal-normal, con Beta-binomial, con MCMC, porque estos modelos casi nunca tienen fórmula exacta, y con Chequeos posteriores.
 
-### B24-C26 — Posterior predictiva
+### B24-C16 — Posterior predictiva
 
 Responde a qué datos produciría el modelo ya ajustado. Es la distribución predictiva de la clase anterior aplicada a la práctica: se extrae un valor de θ de la posterior y luego se simula un dato con ese valor, y se repite muchas veces. La nube de datos simulados dice qué considera normal el modelo.
 
@@ -285,7 +285,7 @@ El ejemplo breve: con la posterior beta 9 y 5, la media de las caras esperadas e
 
 Cuesta ver que la predictiva sirve para dos cosas: predecir y criticar. Son usos distintos. Conecta con Predictiva, con Chequeos predictivos previos y posteriores, y con MCMC, ya que la simulación se hace sobre las muestras de la cadena.
 
-### B24-C27 — Chequeos predictivos previos
+### B24-C17 — Chequeos predictivos previos
 
 Responde a si la prior, antes de ver datos, genera datos razonables. Se simula un parámetro desde la prior, luego un conjunto de datos desde la verosimilitud, y se mira si lo simulado es plausible. Es un control de cordura previo al análisis.
 
@@ -293,7 +293,7 @@ El ejemplo breve: con la prior beta 2 y 2 y diez lanzamientos, la probabilidad p
 
 Cuesta porque obliga a pensar en datos, no en parámetros, y los parámetros suelen ser abstractos. Conecta con Priors informativas y débiles, con Priors impropias, con Posterior predictiva y con Calibración por simulación.
 
-### B24-C28 — Chequeos predictivos posteriores
+### B24-C18 — Chequeos predictivos posteriores
 
 Responde a si el modelo ajustado puede reproducir rasgos importantes de los datos reales. Se simulan muchos conjuntos de datos desde la posterior predictiva y se comparan con el observado mediante un estadístico elegido: máximo, número de rachas, proporción de ceros. Si el dato real queda en el extremo, el modelo falla en ese aspecto.
 
@@ -301,7 +301,7 @@ El ejemplo breve: si se ajusta un modelo de conteos Poisson y los datos reales t
 
 Cuesta elegir el estadístico: debe medir algo que te importe y que el modelo no haya ajustado directamente. También cuesta no interpretar un único valor extremo como prueba de nada. Conecta con Posterior predictiva, Comparación de modelos y Calibración, y cierra el paso 5 del ciclo de trabajo.
 
-### B24-C29 — Integración numérica
+### B24-C19 — Integración numérica
 
 Responde a cómo calcular la constante que falta para que la posterior sume uno. Esa constante es una integral sobre todos los valores del parámetro, la evidencia. En el ejemplo de la moneda es fácil. Con varios parámetros, deja de serlo, y la integral explota en dificultad.
 
@@ -309,7 +309,7 @@ El ejemplo breve: para el kernel θ⁸(1 − θ)⁴ de la beta 9 y 5, una cuadr�
 
 Cuesta ver por qué fallan las cuadrículas en dimensiones altas: es lo que se llama la maldición de la dimensionalidad. Conecta con Posterior, con MCMC, que es la salida a ese callejón, y con Factores de Bayes, donde esas integrales son el objeto de interés.
 
-### B24-C30 — Metropolis-Hastings
+### B24-C20 — Metropolis-Hastings
 
 Responde a cómo construir concretamente una cadena que muestree una posterior. En cada paso se propone un valor nuevo cerca del actual. Si la posterior allí es mayor, se acepta. Si es menor, se acepta con una probabilidad igual al cociente de ambas. La constante desconocida se cancela, y por eso funciona sin saber normalizar.
 
@@ -317,7 +317,7 @@ El ejemplo breve: para la beta 9 y 5 con saltos normales de desviación 0,15, la
 
 Cuesta la lógica de aceptar movimientos «peores». Es necesaria para no quedar atrapado en un máximo. Conecta con MCMC, con Gibbs y Hamiltonian Monte Carlo, que mejoran las propuestas, y con Diagnósticos R-hat y ESS.
 
-### B24-C31 — Gibbs sampling
+### B24-C21 — Gibbs sampling
 
 Responde a cómo muestrear varios parámetros cuando cada uno es fácil de muestrear dado el resto. En el muestreo de Gibbs se actualiza un parámetro cada vez, extrayéndolo de su distribución condicional. Es un caso especial de Metropolis-Hastings en el que toda propuesta se acepta.
 
@@ -325,7 +325,7 @@ El ejemplo breve: en un modelo normal con media y varianza desconocidas, dado el
 
 Cuesta cuando los parámetros están muy correlacionados: la cadena avanza a pasitos y hace falta mucho tiempo. Conecta con Metropolis-Hastings, con Modelos jerárquicos, donde se usa con frecuencia, y con Diagnósticos y ESS.
 
-### B24-C32 — Hamiltonian Monte Carlo
+### B24-C22 — Hamiltonian Monte Carlo
 
 Responde a cómo explorar posteriores complicadas con pasos largos y pocos rechazos. La idea es tratar el parámetro como una partícula que rueda por el paisaje de la log-posterior, con una velocidad aleatoria. Usa el gradiente, es decir, la pendiente, para saber hacia dónde ir. Es la base de varias herramientas modernas.
 
@@ -333,7 +333,7 @@ El ejemplo breve: en una posterior con forma de valle estrecho y largo, un salto
 
 Cuesta porque la física es una metáfora y requiere calcular gradientes y ajustar parámetros internos. Además no maneja bien parámetros discretos. Conecta con Metropolis-Hastings, Gibbs y Diagnósticos, y con Inferencia variacional, que también usa gradientes pero con otra filosofía.
 
-### B24-C33 — Diagnósticos R-hat y ESS
+### B24-C23 — Diagnósticos R-hat y ESS
 
 Responde a cuándo puedes confiar en una muestra obtenida con MCMC. Se corren varias cadenas desde puntos de partida distintos. R-hat compara la variación entre cadenas con la variación dentro de cada una. Si todas exploran la misma región, vale casi uno. ESS es el tamaño de muestra efectivo: cuántas muestras independientes equivalen a la cadena correlacionada.
 
@@ -341,7 +341,7 @@ El ejemplo breve: cuatro cadenas largas para la beta 9 y 5, con 1.500 pasos úti
 
 Cuesta aceptar que un buen R-hat no prueba que el modelo sea correcto; solo que el cálculo convergió. Conecta con MCMC y los tres algoritmos, y con Calibración por simulación.
 
-### B24-C34 — Inferencia variacional
+### B24-C24 — Inferencia variacional
 
 Responde a cómo aproximar la posterior de forma más rápida que con muestreo, aunque menos exacta. En lugar de muestrear, se elige una familia sencilla, por ejemplo normales independientes, y se busca dentro de ella la distribución más parecida a la posterior, midiendo el parecido con una divergencia. Convierte la integración en optimización.
 
@@ -349,7 +349,7 @@ El ejemplo breve: para un modelo con millones de datos, MCMC puede tardar demasi
 
 Cuesta saber cuándo confiar en la aproximación. La clase recomienda comparar con MCMC en un caso pequeño antes de usarla en uno grande. Conecta con MCMC, con Hamiltonian Monte Carlo y con Diagnósticos, ya que estos no se aplican igual a un método determinista.
 
-### B24-C35 — Factores de Bayes y límites
+### B24-C25 — Factores de Bayes y límites
 
 Responde a cómo cuantificar la evidencia a favor de un modelo frente a otro con un solo número. El factor de Bayes es el cociente de las evidencias de ambos modelos. Un valor mayor que uno favorece al primero. Es elegante, pero muy sensible a la prior.
 
@@ -357,7 +357,7 @@ El ejemplo breve: con setenta caras en cien lanzamientos y prior plana, el facto
 
 Cuesta usar las etiquetas verbales «débil» o «fuerte» sin convertirlas en dogma. La clase insiste en los límites: dependencia de la prior, imposibilidad con priors impropias y dificultad de cálculo. Conecta con Comparación de modelos, Integración numérica y LOO y WAIC.
 
-### B24-C36 — LOO y WAIC
+### B24-C26 — LOO y WAIC
 
 Responde a qué modelo predice mejor datos nuevos, sin necesidad de guardar datos aparte. LOO es validación cruzada dejando uno fuera: se evalúa cada observación con un modelo ajustado sin ella. WAIC es una aproximación analítica de lo mismo. Ambos suman la capacidad predictiva punto a punto y penalizan modelos que se ajustan de más.
 
@@ -365,7 +365,7 @@ El ejemplo breve: dos modelos de conteos, uno Poisson y otro binomial negativo. 
 
 Cuesta leer los avisos: algunos puntos pueden ser muy influyentes y hacer poco fiable la aproximación. Conecta con Comparación de modelos, con Factores de Bayes, con Posterior predictiva y con Calibración, porque cada una responde a una pregunta distinta.
 
-### B24-C37 — Calibración por simulación
+### B24-C27 — Calibración por simulación
 
 Responde a si el método de inferencia hace lo que dice. El procedimiento es simular un parámetro desde la prior, simular datos con él, hacer la inferencia y ver si el verdadero valor cae dentro del intervalo creíble tantas veces como se prometió. Si el método es correcto, la cobertura coincide con el nivel nominal.
 
@@ -373,7 +373,7 @@ El ejemplo breve: con prior beta 2 y 2, diez lanzamientos y un intervalo creíbl
 
 Cuesta distinguir entre detectar errores de código y detectar un mal modelo del mundo. La clase aborda la primera, y deja claro que la segunda exige chequeos con datos reales. Conecta con Intervalos creíbles, con Diagnósticos y con Chequeos predictivos.
 
-### B24-C38 — Sensibilidad y robustez a priors
+### B24-C28 — Sensibilidad y robustez a priors
 
 Responde a cómo comunicar una conclusión que depende de la prior. Cierra el bloque ampliando la sensibilidad del núcleo: se define un conjunto de priors razonables, se calcula la conclusión bajo cada una y se informa del rango. También se estudian priors más resistentes a datos extremos, de colas más pesadas.
 

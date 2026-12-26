@@ -77,7 +77,7 @@ Por último, la regla de datos del programa también rige aquí: se trabaja con 
 
 El bloque tiene veintiséis clases en dos fases. La primera reúne diez clases de núcleo conceptual, que son Herramientas, Roles, Orquestación, Memoria documental, RAG, Trazabilidad, Permisos, Inyección de prompts, Evaluación y Revisión humana. La segunda reúne dieciséis clases de profundización y transferencia, que retoman esos temas con más detalle y añaden otros.
 
-La numeración heredada del programa salta un poco: el núcleo usa números impares de C01 a C19 y la profundización va de C21 a C36. No indica dificultad. Lo que manda es la secuencia de estudio que sigue la tabla de clases.
+Las clases se numeran de forma consecutiva, de C01 a C26, en el mismo orden en que se estudian.
 
 El siguiente diagrama muestra cómo se apoyan las ideas. Las flechas se leen como «ayuda a entender a».
 
@@ -125,31 +125,31 @@ En esa figura el recuadro de la izquierda enumera qué guarda cada fragmento: ve
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
 | [B80-C01 — Herramientas](B80-C01.md) | 📝 ficha (por desarrollar) | B71, B72, B76 |
-| [B80-C03 — Roles](B80-C03.md) | 📝 ficha (por desarrollar) | B71, B72, B76 |
-| [B80-C05 — Orquestación](B80-C05.md) | 📝 ficha (por desarrollar) | B71, B72, B76 |
-| [B80-C07 — Memoria documental](B80-C07.md) | 📝 ficha (por desarrollar) | B71, B72, B76 |
-| [B80-C09 — RAG](B80-C09.md) | 📝 ficha (por desarrollar) | B71, B72, B76 |
-| [B80-C11 — Trazabilidad](B80-C11.md) | 📝 ficha (por desarrollar) | B71, B72, B76 |
-| [B80-C13 — Permisos](B80-C13.md) | 📝 ficha (por desarrollar) | B71, B72, B76 |
-| [B80-C15 — Inyección de prompts](B80-C15.md) | 📝 ficha (por desarrollar) | B71, B72, B76 |
-| [B80-C17 — Evaluación](B80-C17.md) | 📝 ficha (por desarrollar) | B71, B72, B76 |
-| [B80-C19 — Revisión humana](B80-C19.md) | 📝 ficha (por desarrollar) | B71, B72, B76 |
-| [B80-C21 — Contratos de herramientas](B80-C21.md) | 📝 ficha (por desarrollar) | B71, B72, B76 |
-| [B80-C22 — Roles y permisos mínimos](B80-C22.md) | 📝 ficha (por desarrollar) | B71, B72, B76 |
-| [B80-C23 — Planificación de tareas](B80-C23.md) | 📝 ficha (por desarrollar) | B71, B72, B76 |
-| [B80-C24 — Orquestación y estados](B80-C24.md) | 📝 ficha (por desarrollar) | B71, B72, B76 |
-| [B80-C25 — RAG y recuperación de fuentes](B80-C25.md) | 📝 ficha (por desarrollar) | B71, B72, B76 |
-| [B80-C26 — Embeddings y metadatos](B80-C26.md) | 📝 ficha (por desarrollar) | B71, B72, B76 |
-| [B80-C27 — Citas y trazabilidad](B80-C27.md) | 📝 ficha (por desarrollar) | B71, B72, B76 |
-| [B80-C28 — Memoria documental versionada](B80-C28.md) | 📝 ficha (por desarrollar) | B71, B72, B76 |
-| [B80-C29 — Validación de salidas](B80-C29.md) | 📝 ficha (por desarrollar) | B71, B72, B76 |
-| [B80-C30 — Agentes críticos independientes](B80-C30.md) | 📝 ficha (por desarrollar) | B71, B72, B76 |
-| [B80-C31 — Inyección de instrucciones y fuentes no confiables](B80-C31.md) | 📝 ficha (por desarrollar) | B71, B72, B76 |
-| [B80-C32 — Presupuesto de tokens y recursos](B80-C32.md) | 📝 ficha (por desarrollar) | B71, B72, B76 |
-| [B80-C33 — Evaluación de tareas](B80-C33.md) | 📝 ficha (por desarrollar) | B71, B72, B76 |
-| [B80-C34 — Pruebas de fallos](B80-C34.md) | 📝 ficha (por desarrollar) | B71, B72, B76 |
-| [B80-C35 — Aprobación humana y límites de acción](B80-C35.md) | 📝 ficha (por desarrollar) | B71, B72, B76 |
-| [B80-C36 — Registro y reproducción de ejecuciones](B80-C36.md) | 📝 ficha (por desarrollar) | B71, B72, B76 |
+| [B80-C02 — Roles](B80-C02.md) | 📝 ficha (por desarrollar) | B71, B72, B76 |
+| [B80-C03 — Orquestación](B80-C03.md) | 📝 ficha (por desarrollar) | B71, B72, B76 |
+| [B80-C04 — Memoria documental](B80-C04.md) | 📝 ficha (por desarrollar) | B71, B72, B76 |
+| [B80-C05 — RAG](B80-C05.md) | 📝 ficha (por desarrollar) | B71, B72, B76 |
+| [B80-C06 — Trazabilidad](B80-C06.md) | 📝 ficha (por desarrollar) | B71, B72, B76 |
+| [B80-C07 — Permisos](B80-C07.md) | 📝 ficha (por desarrollar) | B71, B72, B76 |
+| [B80-C08 — Inyección de prompts](B80-C08.md) | 📝 ficha (por desarrollar) | B71, B72, B76 |
+| [B80-C09 — Evaluación](B80-C09.md) | 📝 ficha (por desarrollar) | B71, B72, B76 |
+| [B80-C10 — Revisión humana](B80-C10.md) | 📝 ficha (por desarrollar) | B71, B72, B76 |
+| [B80-C11 — Contratos de herramientas](B80-C11.md) | 📝 ficha (por desarrollar) | B71, B72, B76 |
+| [B80-C12 — Roles y permisos mínimos](B80-C12.md) | 📝 ficha (por desarrollar) | B71, B72, B76 |
+| [B80-C13 — Planificación de tareas](B80-C13.md) | 📝 ficha (por desarrollar) | B71, B72, B76 |
+| [B80-C14 — Orquestación y estados](B80-C14.md) | 📝 ficha (por desarrollar) | B71, B72, B76 |
+| [B80-C15 — RAG y recuperación de fuentes](B80-C15.md) | 📝 ficha (por desarrollar) | B71, B72, B76 |
+| [B80-C16 — Embeddings y metadatos](B80-C16.md) | 📝 ficha (por desarrollar) | B71, B72, B76 |
+| [B80-C17 — Citas y trazabilidad](B80-C17.md) | 📝 ficha (por desarrollar) | B71, B72, B76 |
+| [B80-C18 — Memoria documental versionada](B80-C18.md) | 📝 ficha (por desarrollar) | B71, B72, B76 |
+| [B80-C19 — Validación de salidas](B80-C19.md) | 📝 ficha (por desarrollar) | B71, B72, B76 |
+| [B80-C20 — Agentes críticos independientes](B80-C20.md) | 📝 ficha (por desarrollar) | B71, B72, B76 |
+| [B80-C21 — Inyección de instrucciones y fuentes no confiables](B80-C21.md) | 📝 ficha (por desarrollar) | B71, B72, B76 |
+| [B80-C22 — Presupuesto de tokens y recursos](B80-C22.md) | 📝 ficha (por desarrollar) | B71, B72, B76 |
+| [B80-C23 — Evaluación de tareas](B80-C23.md) | 📝 ficha (por desarrollar) | B71, B72, B76 |
+| [B80-C24 — Pruebas de fallos](B80-C24.md) | 📝 ficha (por desarrollar) | B71, B72, B76 |
+| [B80-C25 — Aprobación humana y límites de acción](B80-C25.md) | 📝 ficha (por desarrollar) | B71, B72, B76 |
+| [B80-C26 — Registro y reproducción de ejecuciones](B80-C26.md) | 📝 ficha (por desarrollar) | B71, B72, B76 |
 <!-- clases:fin -->
 
 ## Clase por clase
@@ -164,7 +164,7 @@ La idea central es que una herramienta es una frontera entre el lenguaje y el mu
 
 Lo que cuesta es decidir qué herramientas dar. Cada una amplía lo que el agente puede hacer, pero también lo que puede romper. Conecta con Contratos de herramientas, que fija cómo se piden y devuelven los datos, y con Permisos, que limita cuáles se usan.
 
-### B80-C03 — Roles
+### B80-C02 — Roles
 
 Esta clase responde a una pregunta de organización: ¿conviene un solo agente que lo haga todo o varios con tareas distintas? Un rol es una función con responsabilidades acotadas, como buscar fuentes, resumir, calcular o criticar.
 
@@ -172,7 +172,7 @@ La idea central es separar para controlar. Un agente que busca y a la vez decide
 
 Cuesta porque más roles significan más coordinación y más coste. Hay que justificar cada uno. La clase conecta con Orquestación, que gobierna cómo se hablan los roles, y con Roles y permisos mínimos, que decide qué puede tocar cada uno.
 
-### B80-C05 — Orquestación
+### B80-C03 — Orquestación
 
 La pregunta es quién dirige el orden de los pasos. La orquestación es la capa que decide qué rol actúa, en qué momento, con qué entrada y qué se hace si algo falla. Piensa en el director de una pequeña orquesta: no toca, pero marca el compás.
 
@@ -180,7 +180,7 @@ La idea central es que el flujo de trabajo debe ser explícito. Un ejemplo breve
 
 Lo que cuesta es equilibrar rigidez y flexibilidad. Un plan demasiado fijo no se adapta, y uno demasiado libre no se puede auditar. Conecta con Planificación de tareas y con Orquestación y estados, que la retoman en detalle.
 
-### B80-C07 — Memoria documental
+### B80-C04 — Memoria documental
 
 ¿Qué recuerda un agente entre un paso y el siguiente, y entre una sesión y otra? La memoria documental es el conjunto de documentos, notas y resultados guardados fuera del modelo, a los que el agente puede volver. Es distinta de lo que el modelo «sabe» por su entrenamiento.
 
@@ -188,7 +188,7 @@ La idea central es que recordar bien es escribir bien. Una nota de memoria debe 
 
 Lo que cuesta es que la memoria envejece. Un dato guardado puede quedar obsoleto o ser falso. Conecta con RAG, que usa esa memoria para responder, y con Memoria documental versionada, que añade control de cambios.
 
-### B80-C09 — RAG
+### B80-C05 — RAG
 
 RAG viene del inglés «retrieval-augmented generation», generación aumentada por recuperación. La pregunta es cómo hacer que un modelo responda apoyándose en documentos concretos y no solo en su memoria interna. La respuesta es buscar primero los fragmentos relevantes y entregárselos al modelo junto con la pregunta.
 
@@ -196,7 +196,7 @@ La idea central es separar «encontrar» de «redactar». Un ejemplo breve: ante
 
 Cuesta porque recuperar mal estropea todo lo posterior, y porque el modelo puede ignorar lo recuperado. Conecta con Embeddings y metadatos, con Recuperación de fuentes y con Trazabilidad.
 
-### B80-C11 — Trazabilidad
+### B80-C06 — Trazabilidad
 
 La pregunta es cómo saber de dónde salió cada afirmación. La trazabilidad es la capacidad de seguir un resultado hacia atrás, hasta las fuentes, las herramientas y las decisiones que lo produjeron. Es lo que convierte un texto en evidencia revisable.
 
@@ -204,7 +204,7 @@ La idea central es que cada dato lleva su historia. Un ejemplo: una cifra del in
 
 Lo que cuesta es la disciplina: registrar cuesta trabajo y se tiende a omitirlo cuando hay prisa. Conecta con Citas y trazabilidad, con Registro y reproducción de ejecuciones y con Memoria documental.
 
-### B80-C13 — Permisos
+### B80-C07 — Permisos
 
 ¿Qué tiene permitido hacer el agente y qué no? Los permisos son las reglas que limitan acciones: leer, escribir, ejecutar, acceder a la red. La idea central es el principio de mínimo privilegio, que consiste en dar solo lo imprescindible para la tarea.
 
@@ -212,7 +212,7 @@ Un ejemplo breve: un agente que resume documentos necesita permiso de lectura so
 
 Lo que cuesta es que dar permisos amplios es cómodo y recortarlos exige pensar. Cada permiso extra es una puerta más. Conecta con Roles y permisos mínimos, con Aprobación humana y límites de acción y con Inyección de prompts, porque los permisos son la última defensa cuando el resto falla.
 
-### B80-C15 — Inyección de prompts
+### B80-C08 — Inyección de prompts
 
 Esta clase responde a una pregunta de seguridad: ¿qué pasa si un documento que el agente lee contiene órdenes dirigidas a él? La inyección de prompts es el ataque que consiste en esconder instrucciones en un texto para que el sistema las obedezca como si vinieran de su dueño.
 
@@ -220,7 +220,7 @@ La idea central es que el modelo no distingue por sí solo entre «dato» e «in
 
 Cuesta porque no existe una defensa única y perfecta. Hay que combinar capas. Conecta con Permisos y con Inyección de instrucciones y fuentes no confiables.
 
-### B80-C17 — Evaluación
+### B80-C09 — Evaluación
 
 La pregunta es cómo sabemos si un agente funciona bien. Evaluar es medir su rendimiento con tareas de prueba y criterios definidos antes de mirar los resultados. No basta con probar tres ejemplos que salen bien.
 
@@ -228,7 +228,7 @@ La idea central es medir contra una línea base. Un ejemplo breve: si el agente 
 
 Cuesta porque medir tareas abiertas es más difícil que medir clasificaciones. Conecta con Evaluación de tareas y con Pruebas de fallos, y se apoya en lo que se vio en aprendizaje automático.
 
-### B80-C19 — Revisión humana
+### B80-C10 — Revisión humana
 
 ¿Cuándo debe intervenir una persona y cómo? La revisión humana es el paso en que alguien con criterio comprueba, corrige o rechaza lo que produjo el agente antes de que se use.
 
@@ -236,7 +236,7 @@ La idea central es que la persona no es un sello de goma. Si revisa sin informac
 
 Lo que cuesta es el cansancio: revisar cien resultados correctos hace que el ciento uno, defectuoso, pase. Conecta con Aprobación humana y límites de acción y con Agentes críticos independientes, que reducen la carga.
 
-### B80-C21 — Contratos de herramientas
+### B80-C11 — Contratos de herramientas
 
 La pregunta es cómo se describe con precisión lo que una herramienta pide y devuelve. Un contrato fija nombre, entradas, tipos, salidas, errores posibles y efectos. Es como la hoja de especificaciones de una pieza de repuesto.
 
@@ -244,7 +244,7 @@ La idea central es que un contrato claro evita malentendidos entre el modelo y l
 
 Cuesta porque los modelos a veces mandan datos con formato dudoso, y hay que decidir si se rechazan o se corrigen. Conecta con Herramientas, con Validación de salidas y con Pruebas de fallos.
 
-### B80-C22 — Roles y permisos mínimos
+### B80-C12 — Roles y permisos mínimos
 
 Esta clase une dos ideas: cada rol tiene su lista corta de permisos. La pregunta es qué necesita realmente cada rol para hacer su trabajo y nada más.
 
@@ -252,7 +252,7 @@ La idea central es diseñar una matriz que cruza roles con acciones. El buscador
 
 Lo que cuesta es mantener esa matriz al día cuando el sistema crece. Conecta con Roles, con Permisos y con Aprobación humana y límites de acción.
 
-### B80-C23 — Planificación de tareas
+### B80-C13 — Planificación de tareas
 
 La pregunta es cómo descompone un agente un problema grande en pasos manejables. Planificar es decidir el orden, las dependencias y los criterios de «hecho» de cada paso antes de ejecutarlos.
 
@@ -260,7 +260,7 @@ La idea central es que un buen plan es revisable. Un ejemplo breve: para «resum
 
 Lo que cuesta es que los planes largos se desvían y que el modelo tiende a planear con demasiado optimismo. Conecta con Orquestación, con Presupuesto de tokens y recursos y con Orquestación y estados.
 
-### B80-C24 — Orquestación y estados
+### B80-C14 — Orquestación y estados
 
 Esta clase trata de qué «sabe» el sistema sobre dónde va. Un estado es una foto de la situación: qué pasos están hechos, cuáles pendientes, qué falló. La orquestación puede entenderse como una máquina de estados.
 
@@ -268,7 +268,7 @@ La idea central es que guardar el estado permite reanudar, repetir y auditar. Un
 
 Cuesta porque los estados mal definidos permiten situaciones imposibles, como una tarea terminada que a la vez está en curso. Conecta con Orquestación, con Pruebas de fallos y con Registro y reproducción de ejecuciones.
 
-### B80-C25 — RAG y recuperación de fuentes
+### B80-C15 — RAG y recuperación de fuentes
 
 La pregunta es cómo elegir bien los fragmentos que se entregan al modelo. Recuperar es buscar, ordenar y seleccionar. Las decisiones son cuántos fragmentos traer, de qué tamaño y con qué criterio.
 
@@ -276,7 +276,7 @@ La idea central es que recuperar es un problema con aciertos y fallos medibles. 
 
 Lo que cuesta es el equilibrio: traer pocos pierde información y traer muchos mete ruido y gasta presupuesto. Conecta con RAG, con Embeddings y metadatos y con Evaluación de tareas.
 
-### B80-C26 — Embeddings y metadatos
+### B80-C16 — Embeddings y metadatos
 
 ¿Cómo hace una máquina para decir que dos textos se parecen en significado? Un embedding es una lista de números que representa un texto de modo que los textos parecidos quedan cerca. Los metadatos son los datos sobre el dato: autor, fecha, versión, licencia.
 
@@ -284,7 +284,7 @@ La idea central es que la cercanía se mide con una operación geométrica, como
 
 Cuesta porque la cercanía de significado no es verdad: dos frases opuestas pueden quedar cerca. Conecta con RAG y recuperación y con Citas y trazabilidad.
 
-### B80-C27 — Citas y trazabilidad
+### B80-C17 — Citas y trazabilidad
 
 La pregunta es qué hace que una cita sea buena. Una cita comprobable identifica el documento, su versión, el lugar exacto y el texto citado, de modo que cualquiera pueda ir y verificarlo.
 
@@ -292,7 +292,7 @@ La idea central es que la cita no decora, sostiene. Un ejemplo: «según el docu
 
 Lo que cuesta es que los modelos pueden fabricar citas verosímiles que no existen. Por eso hay que comprobarlas con una herramienta, no con la intuición. Conecta con Trazabilidad, con Validación de salidas y con Agentes críticos independientes.
 
-### B80-C28 — Memoria documental versionada
+### B80-C18 — Memoria documental versionada
 
 Esta clase aborda qué ocurre cuando un documento cambia. Versionar es guardar cada estado con un identificador y, si hace falta, una huella criptográfica que detecta cualquier alteración.
 
@@ -300,7 +300,7 @@ La idea central es que una cita debe apuntar a una versión, no a «el documento
 
 Cuesta porque versionar tiene coste de almacenamiento y de organización. Conecta con Memoria documental, con Citas y trazabilidad y con Registro y reproducción de ejecuciones.
 
-### B80-C29 — Validación de salidas
+### B80-C19 — Validación de salidas
 
 La pregunta es cómo comprobar lo que el agente entrega antes de aceptarlo. Validar es aplicar reglas automáticas: ¿el formato es el pedido?, ¿las citas existen?, ¿los números cuadran?, ¿hay afirmaciones sin fuente?
 
@@ -308,7 +308,7 @@ La idea central es que la validación no usa el mismo razonamiento que produjo e
 
 Lo que cuesta es que las reglas solo atrapan los errores que alguien imaginó. Conecta con Contratos de herramientas, con Agentes críticos independientes y con Pruebas de fallos.
 
-### B80-C30 — Agentes críticos independientes
+### B80-C20 — Agentes críticos independientes
 
 ¿Puede un agente revisar a otro? Un agente crítico es un rol cuya tarea es buscar errores, huecos y contradicciones en lo producido por otro. Para que sirva, debe ser independiente: otras instrucciones, idealmente otro modelo y acceso a las fuentes.
 
@@ -316,7 +316,7 @@ La idea central es que dos revisores que se equivocan igual no se corrigen. Un e
 
 Cuesta porque los críticos también alucinan y tienden a coincidir con el texto que revisan. Conecta con Revisión humana y Validación de salidas.
 
-### B80-C31 — Inyección de instrucciones y fuentes no confiables
+### B80-C21 — Inyección de instrucciones y fuentes no confiables
 
 Esta clase profundiza en la defensa. La pregunta es cómo tratar un texto cuyo origen no controlas. Una fuente no confiable es cualquier contenido que puede haber escrito alguien con malas intenciones o con descuido.
 
@@ -324,7 +324,7 @@ La idea central es separar canales: las instrucciones vienen del operador, los d
 
 Lo que cuesta es que ningún filtro atrapa todo. La defensa real es en capas: aislamiento, permisos mínimos y aprobación humana. Conecta con Inyección de prompts y Permisos.
 
-### B80-C32 — Presupuesto de tokens y recursos
+### B80-C22 — Presupuesto de tokens y recursos
 
 La pregunta es cuánto texto y cuánto cómputo se puede gastar. Un token es la unidad en que el modelo lee y escribe; el contexto es la cantidad máxima que cabe a la vez. El presupuesto reparte ese espacio entre instrucciones, herramientas, historial y fragmentos.
 
@@ -332,7 +332,7 @@ La idea central es que el espacio es finito y hay que repartirlo. Un ejemplo con
 
 Cuesta porque ahorrar demasiado deja al agente sin evidencia. Conecta con RAG, con Planificación y con Evaluación de tareas.
 
-### B80-C33 — Evaluación de tareas
+### B80-C23 — Evaluación de tareas
 
 Esta clase responde cómo diseñar pruebas para tareas abiertas. Una buena evaluación define casos, criterios de acierto, una línea base y una forma de resumir resultados con su incertidumbre.
 
@@ -340,7 +340,7 @@ La idea central es que el resultado es una estimación, no una verdad. Un ejempl
 
 Lo que cuesta es escribir criterios que no dependan de gustos. Conecta con Evaluación, con Pruebas de fallos y con Revisión humana.
 
-### B80-C34 — Pruebas de fallos
+### B80-C24 — Pruebas de fallos
 
 La pregunta es qué pasa cuando las cosas salen mal. Una prueba de fallos provoca a propósito errores, como una herramienta que no responde, un documento vacío, una cita inexistente o una instrucción maliciosa, para ver cómo reacciona el sistema.
 
@@ -348,7 +348,7 @@ La idea central es que un agente fiable se reconoce por cómo falla. Un ejemplo:
 
 Cuesta porque los fallos reales son más variados que los que imaginamos. Una cadena de pasos que acierta el 95 % cada uno acierta solo cerca del 60 % tras diez pasos. Conecta con Orquestación y estados y con Validación de salidas.
 
-### B80-C35 — Aprobación humana y límites de acción
+### B80-C25 — Aprobación humana y límites de acción
 
 Esta clase fija qué acciones nunca se delegan. Los límites de acción son las fronteras de lo que el agente puede hacer solo, y la aprobación humana es el requisito previo para lo que las cruza.
 
@@ -356,7 +356,7 @@ La idea central es graduar según el riesgo y la reversibilidad. Leer es bajo ri
 
 Lo que cuesta es evitar que la aprobación se vuelva un trámite. Conecta con Revisión humana y con Permisos.
 
-### B80-C36 — Registro y reproducción de ejecuciones
+### B80-C26 — Registro y reproducción de ejecuciones
 
 La pregunta final es cómo repetir lo que hizo el agente. Un registro de ejecución guarda entradas, salidas, herramientas llamadas, versiones de documentos, parámetros y semillas aleatorias. Reproducir es volver a correr con los mismos datos.
 

@@ -112,31 +112,31 @@ Mira el gráfico con calma. Entre el primer punto y el segundo hay un factor cie
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
 | [B33-C01 — Monte Carlo](B33-C01.md) | 📝 ficha (por desarrollar) | B19, B20, B27, B108 |
-| [B33-C03 — Semillas](B33-C03.md) | 📝 ficha (por desarrollar) | B19, B20, B27, B108 |
-| [B33-C05 — Muestreo inverso](B33-C05.md) | 📝 ficha (por desarrollar) | B19, B20, B27, B108 |
-| [B33-C07 — Rechazo](B33-C07.md) | 📝 ficha (por desarrollar) | B19, B20, B27, B108 |
-| [B33-C09 — Variables antitéticas](B33-C09.md) | 📝 ficha (por desarrollar) | B19, B20, B27, B108 |
-| [B33-C11 — Estratificación](B33-C11.md) | 📝 ficha (por desarrollar) | B19, B20, B27, B108 |
-| [B33-C13 — Importance sampling](B33-C13.md) | 📝 ficha (por desarrollar) | B19, B20, B27, B108 |
-| [B33-C15 — Quasi Monte Carlo](B33-C15.md) | 📝 ficha (por desarrollar) | B19, B20, B27, B108 |
-| [B33-C17 — Intervalos](B33-C17.md) | 📝 ficha (por desarrollar) | B19, B20, B27, B108 |
-| [B33-C19 — Validación](B33-C19.md) | 📝 ficha (por desarrollar) | B19, B20, B27, B108 |
-| [B33-C21 — PRNG para simulación y seguridad](B33-C21.md) | 📝 ficha (por desarrollar) | B19, B20, B27, B108 |
-| [B33-C22 — Replicaciones independientes](B33-C22.md) | 📝 ficha (por desarrollar) | B19, B20, B27, B108 |
-| [B33-C23 — Error Monte Carlo](B33-C23.md) | 📝 ficha (por desarrollar) | B19, B20, B27, B108 |
-| [B33-C24 — Control de varianza por variables de control](B33-C24.md) | 📝 ficha (por desarrollar) | B19, B20, B27, B108 |
-| [B33-C25 — Muestreo por hipercubo latino](B33-C25.md) | 📝 ficha (por desarrollar) | B19, B20, B27, B108 |
-| [B33-C26 — Simulación de eventos discretos](B33-C26.md) | 📝 ficha (por desarrollar) | B19, B20, B27, B108 |
-| [B33-C27 — Muestreo de distribuciones multivariadas](B33-C27.md) | 📝 ficha (por desarrollar) | B19, B20, B27, B108 |
-| [B33-C28 — Estimación de eventos raros](B33-C28.md) | 📝 ficha (por desarrollar) | B19, B20, B27, B108 |
-| [B33-C29 — Importance sampling y pesos degenerados](B33-C29.md) | 📝 ficha (por desarrollar) | B19, B20, B27, B108 |
-| [B33-C30 — Intervalos de confianza de simulación](B33-C30.md) | 📝 ficha (por desarrollar) | B19, B20, B27, B108 |
-| [B33-C31 — Diseño de escenarios](B33-C31.md) | 📝 ficha (por desarrollar) | B19, B20, B27, B108 |
-| [B33-C32 — Verificación contra soluciones exactas](B33-C32.md) | 📝 ficha (por desarrollar) | B19, B20, B27, B108 |
-| [B33-C33 — Semillas y flujos paralelos](B33-C33.md) | 📝 ficha (por desarrollar) | B19, B20, B27, B108 |
-| [B33-C34 — Sensibilidad global](B33-C34.md) | 📝 ficha (por desarrollar) | B19, B20, B27, B108 |
-| [B33-C35 — Comparación de implementaciones](B33-C35.md) | 📝 ficha (por desarrollar) | B19, B20, B27, B108 |
-| [B33-C36 — Presupuesto computacional](B33-C36.md) | 📝 ficha (por desarrollar) | B19, B20, B27, B108 |
+| [B33-C02 — Semillas](B33-C02.md) | 📝 ficha (por desarrollar) | B19, B20, B27, B108 |
+| [B33-C03 — Muestreo inverso](B33-C03.md) | 📝 ficha (por desarrollar) | B19, B20, B27, B108 |
+| [B33-C04 — Rechazo](B33-C04.md) | 📝 ficha (por desarrollar) | B19, B20, B27, B108 |
+| [B33-C05 — Variables antitéticas](B33-C05.md) | 📝 ficha (por desarrollar) | B19, B20, B27, B108 |
+| [B33-C06 — Estratificación](B33-C06.md) | 📝 ficha (por desarrollar) | B19, B20, B27, B108 |
+| [B33-C07 — Importance sampling](B33-C07.md) | 📝 ficha (por desarrollar) | B19, B20, B27, B108 |
+| [B33-C08 — Quasi Monte Carlo](B33-C08.md) | 📝 ficha (por desarrollar) | B19, B20, B27, B108 |
+| [B33-C09 — Intervalos](B33-C09.md) | 📝 ficha (por desarrollar) | B19, B20, B27, B108 |
+| [B33-C10 — Validación](B33-C10.md) | 📝 ficha (por desarrollar) | B19, B20, B27, B108 |
+| [B33-C11 — PRNG para simulación y seguridad](B33-C11.md) | 📝 ficha (por desarrollar) | B19, B20, B27, B108 |
+| [B33-C12 — Replicaciones independientes](B33-C12.md) | 📝 ficha (por desarrollar) | B19, B20, B27, B108 |
+| [B33-C13 — Error Monte Carlo](B33-C13.md) | 📝 ficha (por desarrollar) | B19, B20, B27, B108 |
+| [B33-C14 — Control de varianza por variables de control](B33-C14.md) | 📝 ficha (por desarrollar) | B19, B20, B27, B108 |
+| [B33-C15 — Muestreo por hipercubo latino](B33-C15.md) | 📝 ficha (por desarrollar) | B19, B20, B27, B108 |
+| [B33-C16 — Simulación de eventos discretos](B33-C16.md) | 📝 ficha (por desarrollar) | B19, B20, B27, B108 |
+| [B33-C17 — Muestreo de distribuciones multivariadas](B33-C17.md) | 📝 ficha (por desarrollar) | B19, B20, B27, B108 |
+| [B33-C18 — Estimación de eventos raros](B33-C18.md) | 📝 ficha (por desarrollar) | B19, B20, B27, B108 |
+| [B33-C19 — Importance sampling y pesos degenerados](B33-C19.md) | 📝 ficha (por desarrollar) | B19, B20, B27, B108 |
+| [B33-C20 — Intervalos de confianza de simulación](B33-C20.md) | 📝 ficha (por desarrollar) | B19, B20, B27, B108 |
+| [B33-C21 — Diseño de escenarios](B33-C21.md) | 📝 ficha (por desarrollar) | B19, B20, B27, B108 |
+| [B33-C22 — Verificación contra soluciones exactas](B33-C22.md) | 📝 ficha (por desarrollar) | B19, B20, B27, B108 |
+| [B33-C23 — Semillas y flujos paralelos](B33-C23.md) | 📝 ficha (por desarrollar) | B19, B20, B27, B108 |
+| [B33-C24 — Sensibilidad global](B33-C24.md) | 📝 ficha (por desarrollar) | B19, B20, B27, B108 |
+| [B33-C25 — Comparación de implementaciones](B33-C25.md) | 📝 ficha (por desarrollar) | B19, B20, B27, B108 |
+| [B33-C26 — Presupuesto computacional](B33-C26.md) | 📝 ficha (por desarrollar) | B19, B20, B27, B108 |
 <!-- clases:fin -->
 
 ## Clase por clase
@@ -147,103 +147,103 @@ Aquí se describe qué se estudia en cada clase. Cada descripción plantea la pr
 
 La pregunta es cómo estimar una cantidad difícil de calcular repitiendo un experimento aleatorio. La idea central es que un valor esperado se aproxima con el promedio de muchas muestras: si puedes simular la variable, puedes estimar su media. El ejemplo clásico es lanzar dos dados virtuales muchas veces y contar la fracción de veces que suman siete. Con un millón de lanzamientos una ejecución dio 0,1669, muy cerca de un sexto. Lo que suele costar es aceptar que el resultado cambia de una ejecución a otra y que eso no es un fallo. Esta clase abre la puerta a todas las demás: de ella dependen el error, los intervalos y cada técnica de mejora.
 
-### B33-C03 — Semillas
+### B33-C02 — Semillas
 
-La pregunta es cómo repetir exactamente un experimento aleatorio. Un generador de números pseudoaleatorios no es azar auténtico: es una fórmula que, desde un punto de partida llamado semilla, produce una secuencia de apariencia aleatoria pero totalmente determinada. Con la misma semilla sale la misma secuencia. Por eso un resultado simulado es reproducible. El ejemplo cotidiano es una lista de reproducción en orden «aleatorio» que siempre suena igual si recuerdas la configuración inicial. Cuesta entender que fijar la semilla no resta rigor, sino que lo añade, siempre que no se escoja la semilla que mejor sale. Conecta con los PRNG de C21 y con los flujos paralelos de C33.
+La pregunta es cómo repetir exactamente un experimento aleatorio. Un generador de números pseudoaleatorios no es azar auténtico: es una fórmula que, desde un punto de partida llamado semilla, produce una secuencia de apariencia aleatoria pero totalmente determinada. Con la misma semilla sale la misma secuencia. Por eso un resultado simulado es reproducible. El ejemplo cotidiano es una lista de reproducción en orden «aleatorio» que siempre suena igual si recuerdas la configuración inicial. Cuesta entender que fijar la semilla no resta rigor, sino que lo añade, siempre que no se escoja la semilla que mejor sale. Conecta con los PRNG de C11 y con los flujos paralelos de C23.
 
-### B33-C05 — Muestreo inverso
+### B33-C03 — Muestreo inverso
 
 La pregunta es cómo convertir números uniformes entre cero y uno en muestras de cualquier distribución. La idea es invertir la función de distribución acumulada: si F(x) es la probabilidad de quedar por debajo de x y U es uniforme, entonces F⁻¹(U) tiene la distribución deseada. Para la exponencial con tasa lambda, la inversa es menos el logaritmo de uno menos U, dividido entre lambda. Una media de cien mil muestras con lambda 0,5 dio 1,994, muy cerca del valor teórico 2. Cuesta recordar que no todas las distribuciones tienen inversa sencilla. Conecta con el rechazo de la clase siguiente, que cubre esos casos.
 
-### B33-C07 — Rechazo
+### B33-C04 — Rechazo
 
 La pregunta es cómo muestrear una distribución cuando no sabemos invertir su función acumulada. La idea es proponer puntos con una distribución fácil y descartar los que caen fuera de la forma deseada, como lanzar dardos a un rectángulo y quedarse con los que caen bajo una curva. En un ejemplo guiado más abajo se muestrea la densidad 6x(1−x) con una envolvente de altura 1,5, y se acepta cerca del 67 % de los intentos. Lo que cuesta es elegir una envolvente ajustada: si es demasiado alta se desperdicia casi todo. Conecta con muestreo inverso, con importance sampling y con las distribuciones multivariadas.
 
-### B33-C09 — Variables antitéticas
+### B33-C05 — Variables antitéticas
 
 La pregunta es si se puede reducir el error sin aumentar el número de evaluaciones. La idea es emparejar cada muestra con su «espejo»: si usas U, usa también 1−U. Si la función es monótona, ambos extremos se compensan y el promedio fluctúa menos. Para estimar la media de e elevado a U, una ejecución con diez mil parejas bajó el error estándar de 0,0035 a 0,0006 frente a veinte mil muestras independientes. Cuesta ver cuándo no ayuda: con funciones que suben y bajan puede empeorar. Conecta con estratificación y con variables de control.
 
-### B33-C11 — Estratificación
+### B33-C06 — Estratificación
 
 La pregunta es cómo evitar que el azar deje huecos o apelotone puntos. La idea es dividir el rango de la entrada en tramos, llamados estratos, y tomar muestras en cada uno. Es como encuestar a cada barrio en proporción a su tamaño en lugar de confiar en que el sorteo los cubra a todos. Con diez estratos de cien muestras, estimar la media de e elevado a U dio un error de 0,0012, frente a 0,018 con mil muestras sin estratos en la misma comparación. Cuesta elegir los estratos y repartir el esfuerzo. Conecta con el hipercubo latino y con la validación.
 
-### B33-C13 — Importance sampling
+### B33-C07 — Importance sampling
 
 La pregunta es cómo estimar bien probabilidades pequeñas o zonas poco visitadas. La idea es muestrear donde ocurre lo interesante y corregir con pesos, que son cocientes entre la densidad real y la de muestreo. Es como entrevistar con más frecuencia a un grupo poco numeroso y luego dar a cada respuesta el peso que le corresponde. Para la cola de una normal más allá de 4, el método simple casi no ve ningún caso. Lo que cuesta es escoger una buena distribución de muestreo y vigilar los pesos. Conecta con eventos raros y con pesos degenerados.
 
-### B33-C15 — Quasi Monte Carlo
+### B33-C08 — Quasi Monte Carlo
 
 La pregunta es si usar puntos que no son aleatorios puede estimar mejor que los aleatorios. La idea es sustituir el azar por secuencias deterministas, llamadas de baja discrepancia, que reparten los puntos de manera pareja en el espacio. Para estimar pi con la secuencia de Van der Corput en bases 2 y 3, con 100.000 puntos el error fue de 0,0005, y con la misma cantidad de puntos aleatorios fue de 0,003 en una ejecución. Cuesta que el error ya no se estima con la fórmula habitual. Conecta con estratificación y con las dimensiones altas.
 
-### B33-C17 — Intervalos
+### B33-C09 — Intervalos
 
 La pregunta es cómo expresar la incertidumbre de una estimación en forma de rango. La idea es construir un intervalo alrededor del estimador, usando el error estándar y el teorema central del límite: aproximadamente, estimador más o menos 1,96 errores estándar da un intervalo del 95 %. Con 10.000 lanzamientos de dados salió 0,1676 y un intervalo de 0,1603 a 0,1749, que contiene al valor exacto 0,1667. Cuesta interpretarlo bien: no dice que el valor verdadero esté dentro con 95 % de probabilidad en esta ejecución. Conecta con replicaciones y con el error de Monte Carlo.
 
-### B33-C19 — Validación
+### B33-C10 — Validación
 
-La pregunta es cómo saber si el programa simula lo que creemos que simula. La idea es contrastar con casos donde la respuesta se conoce, con límites extremos y con propiedades que deben cumplirse siempre. Un simulador de dos dados que no da casi un sexto para la suma siete tiene un error de código, no de azar. Es la versión de «probar el termómetro en agua con hielo». Cuesta tomarse el tiempo de hacerlo cuando el resultado parece razonable. Conecta con la verificación frente a soluciones exactas de C32 y con la comparación de implementaciones de C35.
+La pregunta es cómo saber si el programa simula lo que creemos que simula. La idea es contrastar con casos donde la respuesta se conoce, con límites extremos y con propiedades que deben cumplirse siempre. Un simulador de dos dados que no da casi un sexto para la suma siete tiene un error de código, no de azar. Es la versión de «probar el termómetro en agua con hielo». Cuesta tomarse el tiempo de hacerlo cuando el resultado parece razonable. Conecta con la verificación frente a soluciones exactas de C22 y con la comparación de implementaciones de C25.
 
-### B33-C21 — PRNG para simulación y seguridad
+### B33-C11 — PRNG para simulación y seguridad
 
 La pregunta es si cualquier generador de números aleatorios sirve para todo. La respuesta es no: hay generadores buenos para simular y otros diseñados para ser impredecibles ante un adversario. El estándar de Python para simulación es una elección razonable para muestreo, pero no para generar claves o fichas secretas, que requieren un módulo pensado para seguridad. La idea central es que se pide cosas distintas: uniformidad y rapidez en un caso, impredecibilidad en el otro. Cuesta recordar que reproducibilidad y secreto chocan. Conecta con semillas y con flujos paralelos.
 
-### B33-C22 — Replicaciones independientes
+### B33-C12 — Replicaciones independientes
 
 La pregunta es cómo obtener un error fiable cuando las salidas de una simulación están correlacionadas. La idea es ejecutar la simulación completa varias veces con semillas distintas e independientes, y tratar cada resultado global como una observación. En el ejemplo, diez replicaciones de mil lanzamientos dieron medias entre 0,145 y 0,183, con media 0,1674 y error estándar de 0,0042. Cuesta decidir cuántas replicaciones y cuánta longitud de cada una. Conecta con intervalos, con eventos discretos y con la comparación de alternativas.
 
-### B33-C23 — Error Monte Carlo
+### B33-C13 — Error Monte Carlo
 
 La pregunta es qué tamaño tiene el error y de qué depende. La idea central es que el error típico de un promedio es sigma entre raíz de n, donde sigma es la desviación típica de una muestra y n el número de repeticiones. Por eso, cien veces más muestras dan solo diez veces menos error. Para estimar 1/6 con medio milésimo de semiancho de intervalo hacen falta unas 533.000 repeticiones. Cuesta aceptar que el coste crece tanto. Conecta con todas las técnicas de reducción de varianza y con el presupuesto computacional.
 
-### B33-C24 — Control de varianza por variables de control
+### B33-C14 — Control de varianza por variables de control
 
 La pregunta es cómo aprovechar una cantidad cuyo valor exacto conocemos para corregir una estimación. La idea es restar a nuestro estimador la desviación que observamos en esa cantidad conocida y que está correlacionada con él. Si estimas el tiempo de un proceso complejo y conoces la media exacta de uno simplificado, la diferencia entre lo observado y lo sabido te dice cuánto te has desviado. Cuesta elegir una variable de control muy correlacionada. Conecta con antitéticas y con regresión.
 
-### B33-C25 — Muestreo por hipercubo latino
+### B33-C15 — Muestreo por hipercubo latino
 
 La pregunta es cómo repartir pocos puntos de manera pareja en muchas dimensiones. La idea es dividir cada variable en tramos iguales y colocar exactamente un punto en cada tramo de cada variable, mezclando los emparejamientos al azar. Es como llenar un tablero de ajedrez con torres que no se atacan. Es muy útil cuando evaluar el modelo es caro. Cuesta que no garantiza buena cobertura conjunta, solo en cada eje. Conecta con estratificación, con sensibilidad global y con diseño de escenarios.
 
-### B33-C26 — Simulación de eventos discretos
+### B33-C16 — Simulación de eventos discretos
 
 La pregunta es cómo simular sistemas donde las cosas pasan en instantes sueltos: llegadas, servicios, averías. La idea es mantener un reloj y una lista de eventos futuros, y saltar de evento en evento en lugar de avanzar en pasos fijos. Piensa en la cola de una ventanilla: llega alguien, empieza el servicio, termina, llega otro. Cuesta organizar bien la lista de eventos y las colas. Conecta con muestreo de distribuciones, con replicaciones y con diseño de escenarios.
 
-### B33-C27 — Muestreo de distribuciones multivariadas
+### B33-C17 — Muestreo de distribuciones multivariadas
 
 La pregunta es cómo generar varias variables que no son independientes entre sí. La idea es construir la dependencia paso a paso, por ejemplo muestreando una variable y luego la otra dada la primera, o transformando variables independientes con una matriz que imponga la correlación. Dos alturas de hermanos no se simulan como dos sorteos separados. Cuesta ver que la correlación no lo dice todo sobre la dependencia. Conecta con muestreo inverso, rechazo y eventos discretos.
 
-### B33-C28 — Estimación de eventos raros
+### B33-C18 — Estimación de eventos raros
 
 La pregunta es cómo estimar probabilidades muy pequeñas sin gastar millones de simulaciones. La idea es que, si el evento ocurre una vez cada cien mil intentos, la simulación simple casi nunca lo ve, y su error relativo es enorme. Para la cola de una normal más allá de 4, con valor exacto 0,0000317, cien mil muestras simples dieron 0,00002, con error relativo teórico cercano al 56 %. Cuesta aceptar que «no vi ninguno» no significa «imposible». Conecta con importance sampling y con pesos degenerados.
 
-### B33-C29 — Importance sampling y pesos degenerados
+### B33-C19 — Importance sampling y pesos degenerados
 
 La pregunta es qué pasa cuando unos pocos pesos dominan la suma y el estimador se vuelve inestable. La idea es que una mala distribución de muestreo produce algunos pesos gigantes y muchos casi nulos, de modo que la estimación depende de unas pocas muestras. Se vigila con el tamaño efectivo de muestra y con la varianza de los pesos. Cuesta detectarlo porque el promedio puede parecer razonable. Conecta con eventos raros y con intervalos.
 
-### B33-C30 — Intervalos de confianza de simulación
+### B33-C20 — Intervalos de confianza de simulación
 
-La pregunta es cómo construir intervalos fiables cuando el estimador no es un simple promedio de observaciones independientes. La idea es usar replicaciones, lotes de observaciones o remuestreo para estimar la variabilidad real. Cuando las salidas están correlacionadas, el error estándar ingenuo es demasiado optimista. Cuesta formar lotes largos sin perder demasiada información. Conecta con replicaciones, con intervalos de C17 y con el error de Monte Carlo.
+La pregunta es cómo construir intervalos fiables cuando el estimador no es un simple promedio de observaciones independientes. La idea es usar replicaciones, lotes de observaciones o remuestreo para estimar la variabilidad real. Cuando las salidas están correlacionadas, el error estándar ingenuo es demasiado optimista. Cuesta formar lotes largos sin perder demasiada información. Conecta con replicaciones, con intervalos de C09 y con el error de Monte Carlo.
 
-### B33-C31 — Diseño de escenarios
+### B33-C21 — Diseño de escenarios
 
 La pregunta es qué casos conviene simular y cómo organizarlos. La idea es decidir qué entradas varían, en qué rangos y con qué combinación, en lugar de probar cualquier cosa al azar. Un escenario es un conjunto coherente de supuestos, como «demanda alta y servicio lento». Cuesta evitar el sesgo de elegir solo los escenarios cómodos. Conecta con hipercubo latino, sensibilidad global y presupuesto computacional.
 
-### B33-C32 — Verificación contra soluciones exactas
+### B33-C22 — Verificación contra soluciones exactas
 
 La pregunta es cómo comprobar que un método funciona cuando existe una respuesta cerrada. La idea es probar el simulador en problemas pequeños cuya solución exacta conoces y verificar que la diferencia es compatible con el error estimado. Es como calibrar una balanza con una pesa certificada. En el bloque se contrasta, por ejemplo, la suma siete de dos dados con el valor exacto 1/6. Cuesta recordar que una coincidencia en un caso fácil no garantiza lo mismo en uno difícil. Conecta con validación y con comparación de implementaciones.
 
-### B33-C33 — Semillas y flujos paralelos
+### B33-C23 — Semillas y flujos paralelos
 
 La pregunta es cómo repartir una simulación entre varios procesos sin que repitan o correlacionen sus números. La idea es dar a cada proceso un flujo independiente, derivado de una semilla maestra de manera controlada, en lugar de «semilla 1, semilla 2, semilla 3», que puede producir secuencias relacionadas. Cuesta entender que el resultado debe ser el mismo con uno o con ocho procesos. Conecta con semillas, PRNG y presupuesto computacional.
 
-### B33-C34 — Sensibilidad global
+### B33-C24 — Sensibilidad global
 
 La pregunta es qué entradas del modelo influyen más en el resultado. La idea es variar todas las entradas a la vez en sus rangos completos, no una por una alrededor de un punto, y medir cuánta varianza de la salida explica cada una. Cuesta distinguir interacciones de efectos aislados. Conecta con hipercubo latino, diseño de escenarios y variables de control.
 
-### B33-C35 — Comparación de implementaciones
+### B33-C25 — Comparación de implementaciones
 
 La pregunta es cómo saber si dos programas distintos simulan lo mismo. La idea es compararlos con las mismas semillas cuando se puede, con replicaciones independientes cuando no, y con tolerancias que reconozcan el error estadístico. Un cambio de lenguaje o de biblioteca no debe cambiar las conclusiones. Cuesta separar diferencias reales de ruido. Conecta con validación, con verificación y con reproducibilidad numérica de B108.
 
-### B33-C36 — Presupuesto computacional
+### B33-C26 — Presupuesto computacional
 
 La pregunta es cuánto cálculo gastar y cómo repartirlo. La idea es que el error depende del tiempo disponible: con un presupuesto fijo, una técnica que reduce la varianza a la mitad vale lo mismo que duplicar las muestras, siempre que no cueste el doble de tiempo. Cuesta medir el coste real, no solo el número de muestras. Conecta con error de Monte Carlo, reducción de varianza y flujos paralelos.
 

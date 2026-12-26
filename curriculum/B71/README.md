@@ -121,29 +121,29 @@ Una observación sobre la numeración: los números de las clases del núcleo av
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
 | [B71-C01 — Dominios](B71-C01.md) | 📝 ficha (por desarrollar) | B05, B08 |
-| [B71-C03 — Capas](B71-C03.md) | 📝 ficha (por desarrollar) | B05, B08 |
-| [B71-C05 — APIs](B71-C05.md) | 📝 ficha (por desarrollar) | B05, B08 |
-| [B71-C07 — Contratos](B71-C07.md) | 📝 ficha (por desarrollar) | B05, B08 |
-| [B71-C09 — Monolito modular](B71-C09.md) | 📝 ficha (por desarrollar) | B05, B08 |
-| [B71-C11 — Servicios](B71-C11.md) | 📝 ficha (por desarrollar) | B05, B08 |
-| [B71-C13 — Eventos](B71-C13.md) | 📝 ficha (por desarrollar) | B05, B08 |
-| [B71-C15 — CQRS](B71-C15.md) | 📝 ficha (por desarrollar) | B05, B08 |
-| [B71-C17 — Idempotencia](B71-C17.md) | 📝 ficha (por desarrollar) | B05, B08 |
-| [B71-C19 — ADR](B71-C19.md) | 📝 ficha (por desarrollar) | B05, B08 |
-| [B71-C21 — Requisitos funcionales y no funcionales](B71-C21.md) | 📝 ficha (por desarrollar) | B05, B08 |
-| [B71-C22 — Modelado de dominio y límites de contexto](B71-C22.md) | 📝 ficha (por desarrollar) | B05, B08 |
-| [B71-C23 — Contratos de API y versionado](B71-C23.md) | 📝 ficha (por desarrollar) | B05, B08 |
-| [B71-C24 — Separación de cálculo, datos y presentación](B71-C24.md) | 📝 ficha (por desarrollar) | B05, B08 |
-| [B71-C25 — Diseño modular y dependencias](B71-C25.md) | 📝 ficha (por desarrollar) | B05, B08 |
-| [B71-C26 — Arquitectura orientada a eventos](B71-C26.md) | 📝 ficha (por desarrollar) | B05, B08 |
-| [B71-C27 — Consistencia y eventual consistency](B71-C27.md) | 📝 ficha (por desarrollar) | B05, B08 |
-| [B71-C28 — Patrones de resiliencia](B71-C28.md) | 📝 ficha (por desarrollar) | B05, B08 |
-| [B71-C29 — Pruebas de contrato](B71-C29.md) | 📝 ficha (por desarrollar) | B05, B08 |
-| [B71-C30 — Manejo de fallos](B71-C30.md) | 📝 ficha (por desarrollar) | B05, B08 |
-| [B71-C31 — Arquitectura reproducible de experimentos](B71-C31.md) | 📝 ficha (por desarrollar) | B05, B08 |
-| [B71-C32 — ADR y trade-offs](B71-C32.md) | 📝 ficha (por desarrollar) | B05, B08 |
-| [B71-C33 — Deuda técnica y migraciones](B71-C33.md) | 📝 ficha (por desarrollar) | B05, B08 |
-| [B71-C34 — Evaluación de seguridad por diseño](B71-C34.md) | 📝 ficha (por desarrollar) | B05, B08 |
+| [B71-C02 — Capas](B71-C02.md) | 📝 ficha (por desarrollar) | B05, B08 |
+| [B71-C03 — APIs](B71-C03.md) | 📝 ficha (por desarrollar) | B05, B08 |
+| [B71-C04 — Contratos](B71-C04.md) | 📝 ficha (por desarrollar) | B05, B08 |
+| [B71-C05 — Monolito modular](B71-C05.md) | 📝 ficha (por desarrollar) | B05, B08 |
+| [B71-C06 — Servicios](B71-C06.md) | 📝 ficha (por desarrollar) | B05, B08 |
+| [B71-C07 — Eventos](B71-C07.md) | 📝 ficha (por desarrollar) | B05, B08 |
+| [B71-C08 — CQRS](B71-C08.md) | 📝 ficha (por desarrollar) | B05, B08 |
+| [B71-C09 — Idempotencia](B71-C09.md) | 📝 ficha (por desarrollar) | B05, B08 |
+| [B71-C10 — ADR](B71-C10.md) | 📝 ficha (por desarrollar) | B05, B08 |
+| [B71-C11 — Requisitos funcionales y no funcionales](B71-C11.md) | 📝 ficha (por desarrollar) | B05, B08 |
+| [B71-C12 — Modelado de dominio y límites de contexto](B71-C12.md) | 📝 ficha (por desarrollar) | B05, B08 |
+| [B71-C13 — Contratos de API y versionado](B71-C13.md) | 📝 ficha (por desarrollar) | B05, B08 |
+| [B71-C14 — Separación de cálculo, datos y presentación](B71-C14.md) | 📝 ficha (por desarrollar) | B05, B08 |
+| [B71-C15 — Diseño modular y dependencias](B71-C15.md) | 📝 ficha (por desarrollar) | B05, B08 |
+| [B71-C16 — Arquitectura orientada a eventos](B71-C16.md) | 📝 ficha (por desarrollar) | B05, B08 |
+| [B71-C17 — Consistencia y eventual consistency](B71-C17.md) | 📝 ficha (por desarrollar) | B05, B08 |
+| [B71-C18 — Patrones de resiliencia](B71-C18.md) | 📝 ficha (por desarrollar) | B05, B08 |
+| [B71-C19 — Pruebas de contrato](B71-C19.md) | 📝 ficha (por desarrollar) | B05, B08 |
+| [B71-C20 — Manejo de fallos](B71-C20.md) | 📝 ficha (por desarrollar) | B05, B08 |
+| [B71-C21 — Arquitectura reproducible de experimentos](B71-C21.md) | 📝 ficha (por desarrollar) | B05, B08 |
+| [B71-C22 — ADR y trade-offs](B71-C22.md) | 📝 ficha (por desarrollar) | B05, B08 |
+| [B71-C23 — Deuda técnica y migraciones](B71-C23.md) | 📝 ficha (por desarrollar) | B05, B08 |
+| [B71-C24 — Evaluación de seguridad por diseño](B71-C24.md) | 📝 ficha (por desarrollar) | B05, B08 |
 <!-- clases:fin -->
 
 ## Clase por clase
@@ -158,7 +158,7 @@ La idea central es que el código debe hablar el idioma del dominio. Si los expe
 
 Lo que suele costar es separar el dominio de los detalles técnicos. Es tentador mezclar la regla «una réplica necesita una semilla» con el formato del archivo donde se guarda. La clase enseña a identificar términos, reglas e invariantes antes de pensar en tecnología. Se conecta con Modelado de dominio y límites de contexto, que lo lleva más lejos, y con Capas, que decide dónde vive ese conocimiento.
 
-### B71-C03 — Capas
+### B71-C02 — Capas
 
 La pregunta es cómo ordenar un programa para que un cambio en una parte no obligue a tocar todas. Una arquitectura en capas reparte responsabilidades en niveles: presentación, aplicación, dominio e infraestructura. Cada capa tiene un trabajo y solo conoce a ciertas vecinas.
 
@@ -166,7 +166,7 @@ La idea central es la dirección de las dependencias. Lo estable, las reglas del
 
 Cuesta porque en proyectos pequeños las capas parecen burocracia. También cuesta resistir el atajo de llamar directamente a la base de datos desde la pantalla. La clase enseña a notar cuándo las capas aportan valor y cuándo son ceremonia vacía. Conecta con Dominios, que pone contenido en la capa central, y con Diseño modular y dependencias, que formaliza la regla.
 
-### B71-C05 — APIs
+### B71-C03 — APIs
 
 La pregunta es cómo ofrece una pieza sus servicios a otra sin enseñar sus entrañas. Una API, interfaz de programación de aplicaciones, es la superficie visible de un componente: qué operaciones ofrece, qué necesita de entrada y qué devuelve. Puede ser un conjunto de funciones de una biblioteca o un servicio al que se llama por red.
 
@@ -174,7 +174,7 @@ La idea central es que una buena API esconde lo que puede cambiar y expone lo qu
 
 Lo que más cuesta es diseñar nombres y formas pensando en quien usa la API y no en quien la escribió, y evitar exponer de más. Cualquier detalle expuesto se convierte en una promesa que luego es difícil retirar. La clase conecta con Contratos, que precisa la promesa, y con Contratos de API y versionado, que trata cómo evoluciona sin romper a nadie.
 
-### B71-C07 — Contratos
+### B71-C04 — Contratos
 
 La pregunta es qué se comprometen a cumplir exactamente dos piezas que se comunican. Un contrato describe qué debe cumplir quien llama, las precondiciones, y qué garantiza quien responde, las postcondiciones, además de los errores posibles. Es la versión escrita y comprobable de una API.
 
@@ -182,7 +182,7 @@ La idea central es que una conversación entre componentes mejora cuando se pone
 
 Cuesta porque los contratos se quedan cortos en lo implícito: unidades, zonas horarias, qué pasa con valores ausentes. La clase propone hacer explícito lo que casi todos dan por sabido. Conecta con APIs, con Pruebas de contrato, que comprueban que se cumple, y con la lógica de B05, de donde sale la forma precondición-postcondición.
 
-### B71-C09 — Monolito modular
+### B71-C05 — Monolito modular
 
 La pregunta es si hace falta repartir un sistema en muchos programas para que esté bien organizado. Un monolito modular es un único programa desplegable cuyo interior está dividido en módulos con límites claros y con contratos internos entre ellos.
 
@@ -190,7 +190,7 @@ La idea central es que la modularidad es una propiedad del diseño, no del despl
 
 Lo que cuesta es mantener la disciplina cuando nada obliga a ella, porque en un solo programa es fácil saltarse un límite con una importación. Por eso se usan reglas automáticas que prohíben ciertas dependencias. La clase prepara el terreno para Servicios, porque un módulo bien delimitado es un buen candidato a separarse más adelante.
 
-### B71-C11 — Servicios
+### B71-C06 — Servicios
 
 La pregunta es cuándo conviene que una parte del sistema sea un programa independiente que se comunica por red. Un servicio es un componente que se despliega, escala y falla por su cuenta, y que ofrece su función mediante una API.
 
@@ -198,7 +198,7 @@ La idea central es que separar en servicios compra independencia y cuesta comple
 
 Cuesta dejar de pensar que «más servicios es más moderno». La clase pide comparar con el monolito modular según el tamaño del equipo, la necesidad de escalar y el coste operativo. Conecta con Monolito modular, con Eventos, que ofrecen otra forma de comunicación, y con Patrones de resiliencia, que ayudan a convivir con la red.
 
-### B71-C13 — Eventos
+### B71-C07 — Eventos
 
 La pregunta es cómo avisar de que algo ocurrió sin saber quién quiere enterarse. Un evento es un hecho ya sucedido y registrado, como «réplica completada» o «operación aceptada». Quien lo publica no sabe quién lo escucha, y quien lo escucha reacciona a su manera.
 
@@ -206,7 +206,7 @@ La idea central es el desacoplamiento en el tiempo y en el conocimiento mutuo. U
 
 Cuesta porque el flujo deja de leerse de arriba abajo. Para entender qué pasa hay que seguir eventos, y los fallos son más difíciles de rastrear. También cuesta distinguir un evento, que es un hecho, de un comando, que es una petición. La clase conecta con CQRS, con Idempotencia, porque los eventos pueden entregarse más de una vez, y con Arquitectura orientada a eventos.
 
-### B71-C15 — CQRS
+### B71-C08 — CQRS
 
 La pregunta es si tiene sentido usar un modelo distinto para escribir que para leer. CQRS son las siglas en inglés de separación de responsabilidades entre comandos y consultas. Los comandos cambian el estado. Las consultas lo leen sin cambiarlo.
 
@@ -214,7 +214,7 @@ La idea central es que las necesidades de escribir y de leer suelen ser muy dife
 
 Lo que cuesta es aceptar que la vista de lectura puede ir un poco retrasada. Eso obliga a pensar en consistencia eventual. Además, CQRS añade piezas y no es una receta universal: en sistemas sencillos sobra. La clase conecta con Eventos, que alimentan las vistas, y con Consistencia y eventual consistency.
 
-### B71-C17 — Idempotencia
+### B71-C09 — Idempotencia
 
 La pregunta es qué pasa si la misma orden llega dos veces. Una operación es idempotente cuando aplicarla varias veces produce el mismo efecto que aplicarla una sola. Poner un interruptor en «encendido» es idempotente. Sumar diez a un saldo no lo es.
 
@@ -222,7 +222,7 @@ La idea central es que en redes y colas los reintentos son normales, y por tanto
 
 Cuesta porque la repetición solo aparece bajo fallos, y en las pruebas simples todo funciona. La clase enseña a diseñar pensando en el fallo. Conecta con Eventos, con Manejo de fallos y con Patrones de resiliencia, donde los reintentos son una herramienta clave.
 
-### B71-C19 — ADR
+### B71-C10 — ADR
 
 La pregunta es cómo evitar que se pierda el porqué de las decisiones. Un ADR, registro de decisión de arquitectura, es un documento breve que anota un contexto, la decisión tomada, las alternativas consideradas y las consecuencias aceptadas.
 
@@ -230,7 +230,7 @@ La idea central es que el código muestra qué se hizo, pero no por qué. Dentro
 
 Cuesta escribirlos con honestidad, incluyendo lo que se sacrifica. Un ADR que solo elogia no es un ADR. La clase conecta con ADR y trade-offs, que lo profundiza, y con Requisitos, que dan el contexto de la decisión.
 
-### B71-C21 — Requisitos funcionales y no funcionales
+### B71-C11 — Requisitos funcionales y no funcionales
 
 La pregunta es qué debe hacer el sistema y con qué calidad. Los requisitos funcionales dicen qué hace: «registrar un experimento». Los no funcionales dicen cómo debe comportarse: cuánto tarda, cuánto aguanta, cuánto puede estar caído, qué seguridad ofrece.
 
@@ -238,7 +238,7 @@ La idea central es que los requisitos no funcionales son los que más moldean la
 
 Cuesta porque la gente expresa estos requisitos de forma vaga: «que sea rápido». La clase enseña a volverlos medibles. Conecta con ADR, que registra cómo se decide frente a ellos, y con Patrones de resiliencia y Seguridad por diseño, que los satisfacen.
 
-### B71-C22 — Modelado de dominio y límites de contexto
+### B71-C12 — Modelado de dominio y límites de contexto
 
 La pregunta es dónde acaba un modelo y empieza otro. Un límite de contexto es una frontera dentro de la cual cada palabra tiene un significado único. La palabra «resultado» puede significar una cosa para quien ejecuta experimentos y otra para quien redacta informes.
 
@@ -246,7 +246,7 @@ La idea central es que intentar un único modelo para todo produce un modelo con
 
 Cuesta decidir dónde poner las fronteras, y se suele acertar solo tras equivocarse. La clase conecta con Dominios, con Servicios, porque un límite de contexto es un buen candidato a servicio, y con Contratos, que describen la traducción.
 
-### B71-C23 — Contratos de API y versionado
+### B71-C13 — Contratos de API y versionado
 
 La pregunta es cómo cambiar una API sin romper a quienes ya la usan. El versionado es la práctica de numerar o etiquetar las versiones de un contrato para que los cambios sean visibles y gestionables.
 
@@ -254,7 +254,7 @@ La idea central es distinguir cambios compatibles de incompatibles. Añadir un c
 
 Cuesta porque quien cambia rara vez conoce a todos los clientes. La clase enseña políticas de deprecación, avisos y convivencia de versiones. Conecta con APIs, Contratos, Pruebas de contrato y Deuda técnica y migraciones.
 
-### B71-C24 — Separación de cálculo, datos y presentación
+### B71-C14 — Separación de cálculo, datos y presentación
 
 La pregunta es cómo conseguir que un cálculo científico se pueda reutilizar, probar y repetir. La idea es separar tres cosas: el cálculo, que transforma datos de entrada en resultados; los datos, que se guardan y se leen; y la presentación, que muestra gráficas y tablas.
 
@@ -262,7 +262,7 @@ La idea central es que el cálculo debe poder ejecutarse sin pantalla y sin base
 
 Cuesta porque los cuadernos y los scripts mezclan todo con naturalidad. La clase enseña a extraer el cálculo sin romper el flujo de trabajo. Conecta con Capas, con Arquitectura reproducible de experimentos y con Diseño modular y dependencias.
 
-### B71-C25 — Diseño modular y dependencias
+### B71-C15 — Diseño modular y dependencias
 
 La pregunta es cómo medir y controlar lo enredados que están los módulos. Dos conceptos ayudan. El acoplamiento mide cuánto depende un módulo de otros. La cohesión mide cuán relacionadas están entre sí las cosas dentro de un módulo.
 
@@ -270,7 +270,7 @@ La idea central es buscar bajo acoplamiento y alta cohesión. Un ejemplo con nú
 
 Cuesta porque las dependencias se acumulan sin que nadie las decida. La clase pide dibujar el grafo de dependencias, buscar ciclos y aplicar reglas. Conecta fuertemente con grafos de B08 y con Capas y Monolito modular.
 
-### B71-C26 — Arquitectura orientada a eventos
+### B71-C16 — Arquitectura orientada a eventos
 
 La pregunta es cómo construir un sistema entero alrededor de eventos y no solo usarlos como aviso. Aquí los eventos son el medio principal de comunicación y, en algunos diseños, la fuente de verdad: el estado se obtiene repasando los eventos pasados.
 
@@ -278,7 +278,7 @@ La idea central es el valor del registro histórico. Si guardas todos los hechos
 
 Cuesta el diseño de los eventos mismos: cuánta información llevan, cómo evolucionan y en qué orden se entregan. Conecta con Eventos, CQRS, Idempotencia y Consistencia eventual.
 
-### B71-C27 — Consistencia y eventual consistency
+### B71-C17 — Consistencia y eventual consistency
 
 La pregunta es qué significa que dos copias de un dato coincidan y cuándo. Consistencia fuerte quiere decir que, tras una escritura, todas las lecturas ven el valor nuevo. Consistencia eventual significa que, si dejan de llegar cambios, todas las copias acabarán coincidiendo, aunque durante un rato pueden diferir.
 
@@ -286,7 +286,7 @@ La idea central es que tener varias copias reparte la carga y mejora la toleranc
 
 Cuesta aceptar que «a veces ves un dato viejo» sea una decisión legítima de diseño, y saber cuándo no lo es. Conecta con CQRS, Eventos y Patrones de resiliencia.
 
-### B71-C28 — Patrones de resiliencia
+### B71-C18 — Patrones de resiliencia
 
 La pregunta es cómo hacer que un sistema siga funcionando, aunque sea a medias, cuando una pieza falla. Un patrón de resiliencia es una técnica repetible para limitar el daño de un fallo. Ejemplos son los plazos máximos de espera, los reintentos con espera creciente, el cortacircuitos y los compartimentos estancos.
 
@@ -294,7 +294,7 @@ La idea central es que los fallos son normales y hay que diseñar para ellos. Un
 
 Cuesta porque los reintentos mal hechos empeoran las caídas, y porque hay que combinarlos con idempotencia. Conecta con Idempotencia, Manejo de fallos y Servicios.
 
-### B71-C29 — Pruebas de contrato
+### B71-C19 — Pruebas de contrato
 
 La pregunta es cómo saber que dos piezas siguen entendiéndose sin ejecutarlas juntas. Una prueba de contrato comprueba que un proveedor cumple lo que prometió y que un consumidor solo exige lo que está prometido.
 
@@ -302,7 +302,7 @@ La idea central es poner el contrato como árbitro. El consumidor escribe ejempl
 
 Cuesta mantener los ejemplos actualizados y decidir cuánto especificar. Demasiado detalle vuelve frágil la prueba. Conecta con Contratos, Contratos de API y versionado y Deuda técnica y migraciones.
 
-### B71-C30 — Manejo de fallos
+### B71-C20 — Manejo de fallos
 
 La pregunta es qué debe hacer el sistema cuando algo sale mal, y cómo enterarse. El manejo de fallos incluye clasificar errores, decidir si se reintenta, se degrada o se aborta, y dejar rastros útiles.
 
@@ -310,7 +310,7 @@ La idea central es distinguir fallos transitorios, que pasan solos, de permanent
 
 Cuesta porque el código del camino feliz es fácil y el del camino triste se descuida. Además cuesta registrar sin exponer datos sensibles. Conecta con Patrones de resiliencia, Idempotencia y Seguridad por diseño.
 
-### B71-C31 — Arquitectura reproducible de experimentos
+### B71-C21 — Arquitectura reproducible de experimentos
 
 La pregunta es cómo conseguir que otra persona, o tú dentro de un año, obtenga el mismo resultado. Un experimento reproducible fija todo lo que influye: configuración, versión del código, semilla del generador pseudoaleatorio y entorno.
 
@@ -318,7 +318,7 @@ La idea central es tratar el experimento como una función determinista de su co
 
 Cuesta porque hay detalles escondidos, como el orden de procesos paralelos o las versiones de bibliotecas. Conecta con Separación de cálculo, datos y presentación, con ADR y con las clases de simulación de bloques posteriores.
 
-### B71-C32 — ADR y trade-offs
+### B71-C22 — ADR y trade-offs
 
 La pregunta es cómo decidir cuando toda opción sacrifica algo. Un trade-off, compromiso o intercambio, es una situación donde mejorar una cualidad empeora otra. Más rapidez puede costar menos consistencia, y más seguridad puede costar comodidad.
 
@@ -326,7 +326,7 @@ La idea central es que no existe la mejor arquitectura, existe la más adecuada 
 
 Cuesta comparar opciones con criterios explícitos y no con gustos. Conecta con ADR, Requisitos y Consistencia.
 
-### B71-C33 — Deuda técnica y migraciones
+### B71-C23 — Deuda técnica y migraciones
 
 La pregunta es qué hacer con las decisiones que ayer eran razonables y hoy estorban. La deuda técnica es el coste futuro de haber elegido una solución rápida. Como una deuda financiera, genera intereses: cada cambio posterior cuesta algo más.
 
@@ -334,7 +334,7 @@ La idea central es que la deuda no es mala por sí misma, puede ser una buena in
 
 Cuesta tener el valor de dedicar tiempo a lo que no se ve. Un ejemplo breve: sustituir un módulo por otro manteniendo ambos un tiempo y comparando resultados. Conecta con ADR, Versionado y Pruebas de contrato.
 
-### B71-C34 — Evaluación de seguridad por diseño
+### B71-C24 — Evaluación de seguridad por diseño
 
 La pregunta es cómo incorporar la seguridad desde el plano y no como un parche final. Seguridad por diseño significa pensar desde el principio qué se protege, de qué amenazas y con qué límites.
 

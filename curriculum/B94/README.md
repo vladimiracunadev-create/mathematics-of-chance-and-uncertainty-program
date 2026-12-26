@@ -69,7 +69,7 @@ Un último consejo de actitud. Este es un bloque donde es fácil sentirse detect
 
 ## Mapa del bloque
 
-El bloque tiene veintisiete clases repartidas en dos fases. La fase de núcleo conceptual reúne diez clases impares (C01 a C19) que presentan los diez temas fundamentales: amenazas internas, segregación, trazas, conciliación, anomalías, falsos positivos, privacidad, controles de cambios, investigación autorizada y divulgación. La fase de profundización y transferencia reúne diecisiete clases (C21 a C37) que vuelven sobre esos temas con más detalle y añaden otros: la taxonomía del fraude, la aprobación dual, la calibración de alertas, la integridad de evidencias, la auditoría de proveedores, los accesos, el fraude digital y los incidentes.
+El bloque tiene veintisiete clases repartidas en dos fases. La fase de núcleo conceptual reúne diez clases (C01 a C10) que presentan los diez temas fundamentales: amenazas internas, segregación, trazas, conciliación, anomalías, falsos positivos, privacidad, controles de cambios, investigación autorizada y divulgación. La fase de profundización y transferencia reúne diecisiete clases (C11 a C27) que vuelven sobre esos temas con más detalle y añaden otros: la taxonomía del fraude, la aprobación dual, la calibración de alertas, la integridad de evidencias, la auditoría de proveedores, los accesos, el fraude digital y los incidentes.
 
 El diagrama siguiente muestra cómo se apoyan las ideas. Las flechas indican «ayuda a entender a». Léelo de arriba abajo: primero entender la amenaza, luego prevenir, después detectar y, por último, responder.
 
@@ -114,32 +114,32 @@ En la figura, la caja de la izquierda representa a las personas inocentes señal
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
 | [B94-C01 — Amenazas internas](B94-C01.md) | 📝 ficha (por desarrollar) | B73, B91, B93 |
-| [B94-C03 — Segregación](B94-C03.md) | 📝 ficha (por desarrollar) | B73, B91, B93 |
-| [B94-C05 — Trazas](B94-C05.md) | 📝 ficha (por desarrollar) | B73, B91, B93 |
-| [B94-C07 — Conciliación](B94-C07.md) | 📝 ficha (por desarrollar) | B73, B91, B93 |
-| [B94-C09 — Anomalías](B94-C09.md) | 📝 ficha (por desarrollar) | B73, B91, B93 |
-| [B94-C11 — Falsos positivos](B94-C11.md) | 📝 ficha (por desarrollar) | B73, B91, B93 |
-| [B94-C13 — Privacidad](B94-C13.md) | 📝 ficha (por desarrollar) | B73, B91, B93 |
-| [B94-C15 — Controles de cambios](B94-C15.md) | 📝 ficha (por desarrollar) | B73, B91, B93 |
-| [B94-C17 — Investigación autorizada](B94-C17.md) | 📝 ficha (por desarrollar) | B73, B91, B93 |
-| [B94-C19 — Divulgación](B94-C19.md) | 📝 ficha (por desarrollar) | B73, B91, B93 |
-| [B94-C21 — Taxonomía de fraude y amenazas internas](B94-C21.md) | 📝 ficha (por desarrollar) | B73, B91, B93 |
-| [B94-C22 — Segregación de funciones](B94-C22.md) | 📝 ficha (por desarrollar) | B73, B91, B93 |
-| [B94-C23 — Aprobación dual](B94-C23.md) | 📝 ficha (por desarrollar) | B73, B91, B93 |
-| [B94-C24 — Trazabilidad de cambios](B94-C24.md) | 📝 ficha (por desarrollar) | B73, B91, B93 |
-| [B94-C25 — Conciliación de transacciones](B94-C25.md) | 📝 ficha (por desarrollar) | B73, B91, B93 |
-| [B94-C26 — Detección de anomalías supervisada](B94-C26.md) | 📝 ficha (por desarrollar) | B73, B91, B93 |
-| [B94-C27 — Anomalías no supervisadas](B94-C27.md) | 📝 ficha (por desarrollar) | B73, B91, B93 |
-| [B94-C28 — Falsos positivos y tasas base](B94-C28.md) | 📝 ficha (por desarrollar) | B73, B91, B93 |
-| [B94-C29 — Calibración de alertas](B94-C29.md) | 📝 ficha (por desarrollar) | B73, B91, B93 |
-| [B94-C30 — Revisión humana y debido proceso](B94-C30.md) | 📝 ficha (por desarrollar) | B73, B91, B93 |
-| [B94-C31 — Privacidad y minimización](B94-C31.md) | 📝 ficha (por desarrollar) | B73, B91, B93 |
-| [B94-C32 — Integridad de evidencias](B94-C32.md) | 📝 ficha (por desarrollar) | B73, B91, B93 |
-| [B94-C33 — Auditoría de proveedores](B94-C33.md) | 📝 ficha (por desarrollar) | B73, B91, B93 |
-| [B94-C34 — Controles de acceso y privilegios](B94-C34.md) | 📝 ficha (por desarrollar) | B73, B91, B93 |
-| [B94-C35 — Fraude digital y suplantación](B94-C35.md) | 📝 ficha (por desarrollar) | B73, B91, B93 |
-| [B94-C36 — Gestión de incidentes](B94-C36.md) | 📝 ficha (por desarrollar) | B73, B91, B93 |
-| [B94-C37 — Simulación de incidentes defensivos](B94-C37.md) | 📝 ficha (por desarrollar) | B73, B91, B93 |
+| [B94-C02 — Segregación](B94-C02.md) | 📝 ficha (por desarrollar) | B73, B91, B93 |
+| [B94-C03 — Trazas](B94-C03.md) | 📝 ficha (por desarrollar) | B73, B91, B93 |
+| [B94-C04 — Conciliación](B94-C04.md) | 📝 ficha (por desarrollar) | B73, B91, B93 |
+| [B94-C05 — Anomalías](B94-C05.md) | 📝 ficha (por desarrollar) | B73, B91, B93 |
+| [B94-C06 — Falsos positivos](B94-C06.md) | 📝 ficha (por desarrollar) | B73, B91, B93 |
+| [B94-C07 — Privacidad](B94-C07.md) | 📝 ficha (por desarrollar) | B73, B91, B93 |
+| [B94-C08 — Controles de cambios](B94-C08.md) | 📝 ficha (por desarrollar) | B73, B91, B93 |
+| [B94-C09 — Investigación autorizada](B94-C09.md) | 📝 ficha (por desarrollar) | B73, B91, B93 |
+| [B94-C10 — Divulgación](B94-C10.md) | 📝 ficha (por desarrollar) | B73, B91, B93 |
+| [B94-C11 — Taxonomía de fraude y amenazas internas](B94-C11.md) | 📝 ficha (por desarrollar) | B73, B91, B93 |
+| [B94-C12 — Segregación de funciones](B94-C12.md) | 📝 ficha (por desarrollar) | B73, B91, B93 |
+| [B94-C13 — Aprobación dual](B94-C13.md) | 📝 ficha (por desarrollar) | B73, B91, B93 |
+| [B94-C14 — Trazabilidad de cambios](B94-C14.md) | 📝 ficha (por desarrollar) | B73, B91, B93 |
+| [B94-C15 — Conciliación de transacciones](B94-C15.md) | 📝 ficha (por desarrollar) | B73, B91, B93 |
+| [B94-C16 — Detección de anomalías supervisada](B94-C16.md) | 📝 ficha (por desarrollar) | B73, B91, B93 |
+| [B94-C17 — Anomalías no supervisadas](B94-C17.md) | 📝 ficha (por desarrollar) | B73, B91, B93 |
+| [B94-C18 — Falsos positivos y tasas base](B94-C18.md) | 📝 ficha (por desarrollar) | B73, B91, B93 |
+| [B94-C19 — Calibración de alertas](B94-C19.md) | 📝 ficha (por desarrollar) | B73, B91, B93 |
+| [B94-C20 — Revisión humana y debido proceso](B94-C20.md) | 📝 ficha (por desarrollar) | B73, B91, B93 |
+| [B94-C21 — Privacidad y minimización](B94-C21.md) | 📝 ficha (por desarrollar) | B73, B91, B93 |
+| [B94-C22 — Integridad de evidencias](B94-C22.md) | 📝 ficha (por desarrollar) | B73, B91, B93 |
+| [B94-C23 — Auditoría de proveedores](B94-C23.md) | 📝 ficha (por desarrollar) | B73, B91, B93 |
+| [B94-C24 — Controles de acceso y privilegios](B94-C24.md) | 📝 ficha (por desarrollar) | B73, B91, B93 |
+| [B94-C25 — Fraude digital y suplantación](B94-C25.md) | 📝 ficha (por desarrollar) | B73, B91, B93 |
+| [B94-C26 — Gestión de incidentes](B94-C26.md) | 📝 ficha (por desarrollar) | B73, B91, B93 |
+| [B94-C27 — Simulación de incidentes defensivos](B94-C27.md) | 📝 ficha (por desarrollar) | B73, B91, B93 |
 <!-- clases:fin -->
 
 ## Clase por clase
@@ -152,163 +152,163 @@ La pregunta de esta clase es incómoda pero necesaria: qué pasa cuando el probl
 
 Un ejemplo breve: una persona de soporte puede ver todos los premios pendientes de pago. Casi siempre lo usa para ayudar. Pero si nadie revisa cuándo ni por qué consulta una cuenta concreta, ese acceso es una puerta abierta. La clase distingue entre el acto malicioso, el error honesto y la negligencia, porque la respuesta correcta es distinta en cada caso.
 
-Lo que suele costar es hablar de esto sin caer en la sospecha generalizada. El objetivo no es desconfiar de las personas, sino diseñar sistemas donde ninguna persona necesite ser digna de confianza absoluta. Conecta con segregación (C03), con trazas (C05) y con privacidad (C13).
+Lo que suele costar es hablar de esto sin caer en la sospecha generalizada. El objetivo no es desconfiar de las personas, sino diseñar sistemas donde ninguna persona necesite ser digna de confianza absoluta. Conecta con segregación (C02), con trazas (C03) y con privacidad (C07).
 
-### B94-C03 — Segregación
+### B94-C02 — Segregación
 
 Esta clase pregunta cómo se reparte el trabajo para que nadie pueda hacer solo algo peligroso de principio a fin. Segregar es separar tareas incompatibles entre personas distintas. La idea central es sencilla: quien registra no debería ser quien aprueba, y quien aprueba no debería ser quien paga.
 
-Un ejemplo concreto: en una cuenta de premios, una persona da de alta al beneficiario, otra aprueba el importe y una tercera, o un sistema, ordena el pago. Para cometer un fraude hacen falta ahora dos o tres complicidades, no una. Lo que suele costar es entender que segregar no es burocracia sin sentido, sino reducir el daño posible de cada persona. Conecta con la clase de segregación de funciones (C22), con la aprobación dual (C23) y con los accesos (C34).
+Un ejemplo concreto: en una cuenta de premios, una persona da de alta al beneficiario, otra aprueba el importe y una tercera, o un sistema, ordena el pago. Para cometer un fraude hacen falta ahora dos o tres complicidades, no una. Lo que suele costar es entender que segregar no es burocracia sin sentido, sino reducir el daño posible de cada persona. Conecta con la clase de segregación de funciones (C12), con la aprobación dual (C13) y con los accesos (C24).
 
-### B94-C05 — Trazas
+### B94-C03 — Trazas
 
 Aquí se estudia cómo se deja constancia de lo que ocurre. Una traza, o registro de auditoría, es la anotación ordenada en el tiempo de quién hizo qué, cuándo y sobre qué objeto. La idea central es que sin traza no hay forma de reconstruir los hechos, y con una traza que se puede editar en silencio tampoco.
 
-Un ejemplo breve: si un administrador cambia el límite de un premio de 500 a 5.000 y la traza lo anota con usuario, hora y valor anterior, el cambio puede revisarse. Si la traza puede borrarse por el mismo administrador, vale poco. Lo que cuesta es decidir qué registrar sin acumular tanto dato que nadie lo mire. Conecta con la trazabilidad de cambios (C24), con la integridad de evidencias (C32) y con la privacidad (C13).
+Un ejemplo breve: si un administrador cambia el límite de un premio de 500 a 5.000 y la traza lo anota con usuario, hora y valor anterior, el cambio puede revisarse. Si la traza puede borrarse por el mismo administrador, vale poco. Lo que cuesta es decidir qué registrar sin acumular tanto dato que nadie lo mire. Conecta con la trazabilidad de cambios (C14), con la integridad de evidencias (C22) y con la privacidad (C07).
 
-### B94-C07 — Conciliación
+### B94-C04 — Conciliación
 
 La clase responde a una pregunta contable: cómo se comprueba que dos registros independientes cuentan la misma historia. Conciliar es comparar dos fuentes de datos sobre las mismas operaciones y explicar cada diferencia. La idea central es que un fraude o un error casi siempre rompe una igualdad que debía cumplirse, como que el total pagado coincida con el total aprobado.
 
-Un ejemplo breve: el sistema interno dice que se pagaron 561,50 y el banco ficticio dice 330,50. La diferencia de 231,00 no es un dato; es una pregunta, y la conciliación la descompone en operaciones que faltan, que sobran o que difieren en importe. Lo que cuesta es la paciencia de seguir cada partida hasta el final. Conecta con la conciliación de transacciones (C25), con los sistemas transaccionales de B73 y con la auditoría de proveedores (C33).
+Un ejemplo breve: el sistema interno dice que se pagaron 561,50 y el banco ficticio dice 330,50. La diferencia de 231,00 no es un dato; es una pregunta, y la conciliación la descompone en operaciones que faltan, que sobran o que difieren en importe. Lo que cuesta es la paciencia de seguir cada partida hasta el final. Conecta con la conciliación de transacciones (C15), con los sistemas transaccionales de B73 y con la auditoría de proveedores (C23).
 
-### B94-C09 — Anomalías
+### B94-C05 — Anomalías
 
 Esta clase pregunta qué significa que algo sea «raro» y cómo se mide. Una anomalía es una observación que se aleja de lo que el resto de los datos hace habitual. La idea central es que raro no equivale a fraudulento: una anomalía es solo una invitación a mirar, nunca una prueba.
 
-Un ejemplo breve: si los importes diarios de un puesto suelen rondar los cincuenta y de pronto aparece uno de 400, el dato llama la atención. Puede ser un error de tecleo, una venta legítima excepcional o un abuso. La clase enseña a cuantificar la distancia al comportamiento habitual y a no confundir distancia con culpa. Lo que cuesta es resistirse a leer una cifra como un veredicto. Conecta con las anomalías supervisadas (C26), las no supervisadas (C27) y los falsos positivos (C11).
+Un ejemplo breve: si los importes diarios de un puesto suelen rondar los cincuenta y de pronto aparece uno de 400, el dato llama la atención. Puede ser un error de tecleo, una venta legítima excepcional o un abuso. La clase enseña a cuantificar la distancia al comportamiento habitual y a no confundir distancia con culpa. Lo que cuesta es resistirse a leer una cifra como un veredicto. Conecta con las anomalías supervisadas (C16), las no supervisadas (C17) y los falsos positivos (C06).
 
-### B94-C11 — Falsos positivos
+### B94-C06 — Falsos positivos
 
 La clase responde a por qué una alerta que acierta a menudo puede estar equivocada casi siempre. Un falso positivo es una alerta sobre algo que en realidad no es un problema. La idea central es que la utilidad de una alerta depende no solo de lo buena que sea, sino de lo frecuente que es aquello que busca.
 
-Un ejemplo breve: si solo una operación de cada doscientas es fraudulenta y el detector se equivoca el dos por ciento de las veces con las legítimas, la mayoría de las alertas serán falsas. Lo que cuesta es que la intuición dice lo contrario. Conecta con las tasas base (C28), con la calibración (C29) y con la revisión humana (C30).
+Un ejemplo breve: si solo una operación de cada doscientas es fraudulenta y el detector se equivoca el dos por ciento de las veces con las legítimas, la mayoría de las alertas serán falsas. Lo que cuesta es que la intuición dice lo contrario. Conecta con las tasas base (C18), con la calibración (C19) y con la revisión humana (C20).
 
-### B94-C13 — Privacidad
+### B94-C07 — Privacidad
 
 Esta clase pregunta cuánto se puede vigilar sin dañar a las personas vigiladas. La privacidad, en este contexto, es el derecho de las personas a que sus datos se usen solo para fines legítimos y en la medida necesaria. La idea central es la minimización: recoger y conservar solo lo imprescindible, durante el tiempo imprescindible.
 
-Un ejemplo breve: para detectar duplicados de pago basta con un identificador seudonimizado, no hace falta ver el nombre completo. Lo que cuesta es aceptar que menos datos a veces significa menos capacidad de detección, y que hay que decidir con criterio. Conecta con la privacidad y minimización (C31), con las trazas (C05) y con la investigación autorizada (C17). Las normas concretas dependen de la jurisdicción y deben verificarse en fuente primaria.
+Un ejemplo breve: para detectar duplicados de pago basta con un identificador seudonimizado, no hace falta ver el nombre completo. Lo que cuesta es aceptar que menos datos a veces significa menos capacidad de detección, y que hay que decidir con criterio. Conecta con la privacidad y minimización (C21), con las trazas (C03) y con la investigación autorizada (C09). Las normas concretas dependen de la jurisdicción y deben verificarse en fuente primaria.
 
-### B94-C15 — Controles de cambios
+### B94-C08 — Controles de cambios
 
 La clase responde a cómo se evita que una modificación en el sistema abra un hueco sin que nadie lo note. Un control de cambios es el procedimiento por el que una modificación se solicita, se justifica, se revisa, se aprueba y se registra antes de aplicarse. La idea central es que muchos fraudes y fallos comienzan con un cambio legítimo en apariencia.
 
-Un ejemplo breve: alguien modifica una regla de cálculo de premios. Con control de cambios, otra persona revisa la diferencia, y el registro dice qué se tocó, quién lo pidió y quién lo aprobó. Lo que cuesta es mantener el rigor en los cambios «pequeños» y «urgentes». Conecta con la trazabilidad de cambios (C24), con la aprobación dual (C23) y con la gestión de incidentes (C36).
+Un ejemplo breve: alguien modifica una regla de cálculo de premios. Con control de cambios, otra persona revisa la diferencia, y el registro dice qué se tocó, quién lo pidió y quién lo aprobó. Lo que cuesta es mantener el rigor en los cambios «pequeños» y «urgentes». Conecta con la trazabilidad de cambios (C14), con la aprobación dual (C13) y con la gestión de incidentes (C26).
 
-### B94-C17 — Investigación autorizada
+### B94-C09 — Investigación autorizada
 
 Esta clase pregunta cómo se investiga una sospecha sin cometer abusos. La investigación autorizada es la que se hace con mandato claro, alcance limitado, registro de lo actuado y respeto a los derechos de las personas implicadas. La idea central es que investigar no da carta blanca: quien investiga también está sujeto a control.
 
-Un ejemplo breve: ante una alerta sobre un empleado, se pide autorización para consultar solo los registros relacionados con las operaciones señaladas, y todo acceso queda anotado. Lo que cuesta es ceñirse al alcance cuando uno «ya está dentro» y la curiosidad empuja a mirar más. Conecta con la revisión humana (C30), la integridad de evidencias (C32) y la privacidad (C13).
+Un ejemplo breve: ante una alerta sobre un empleado, se pide autorización para consultar solo los registros relacionados con las operaciones señaladas, y todo acceso queda anotado. Lo que cuesta es ceñirse al alcance cuando uno «ya está dentro» y la curiosidad empuja a mirar más. Conecta con la revisión humana (C20), la integridad de evidencias (C22) y la privacidad (C07).
 
-### B94-C19 — Divulgación
+### B94-C10 — Divulgación
 
 La clase responde a quién debe saber qué, cuándo y cómo, cuando se descubre un problema. La divulgación es la comunicación responsable de un hallazgo a las personas, organismos o clientes que tienen derecho o necesidad de conocerlo. La idea central es que ocultar y publicar de golpe son dos extremos erróneos, y que hay un camino intermedio ordenado.
 
-Un ejemplo breve: al descubrir un fallo que permitía duplicar un pago, se informa primero a quien puede corregirlo, se fija un plazo razonable y se comunica después a las partes afectadas con datos exactos y sin acusar a nadie sin pruebas. Lo que cuesta es equilibrar transparencia, seguridad y presunción de inocencia. Los deberes legales de notificación dependen de cada jurisdicción y deben verificarse. Conecta con la gestión de incidentes (C36) y con la investigación (C17).
+Un ejemplo breve: al descubrir un fallo que permitía duplicar un pago, se informa primero a quien puede corregirlo, se fija un plazo razonable y se comunica después a las partes afectadas con datos exactos y sin acusar a nadie sin pruebas. Lo que cuesta es equilibrar transparencia, seguridad y presunción de inocencia. Los deberes legales de notificación dependen de cada jurisdicción y deben verificarse. Conecta con la gestión de incidentes (C26) y con la investigación (C09).
 
-### B94-C21 — Taxonomía de fraude y amenazas internas
+### B94-C11 — Taxonomía de fraude y amenazas internas
 
 Esta clase pregunta cómo se clasifican los fraudes para poder hablar de ellos con orden. Una taxonomía es una clasificación con criterios explícitos. La idea central es que no todos los fraudes son iguales: se distinguen por quién lo comete (interno, externo, colusión), por qué se busca (apropiación de activos, falseamiento de información, corrupción) y por dónde entra (proceso, dato, persona).
 
-Un ejemplo breve: un pago duplicado hecho por error, una factura falsa de un proveedor ficticio y una suplantación de identidad pertenecen a familias distintas y piden controles distintos. Lo que cuesta es no forzar cada caso en una casilla única, porque los límites son borrosos. Conecta con las amenazas internas (C01), el fraude digital (C35) y la auditoría de proveedores (C33).
+Un ejemplo breve: un pago duplicado hecho por error, una factura falsa de un proveedor ficticio y una suplantación de identidad pertenecen a familias distintas y piden controles distintos. Lo que cuesta es no forzar cada caso en una casilla única, porque los límites son borrosos. Conecta con las amenazas internas (C01), el fraude digital (C25) y la auditoría de proveedores (C23).
 
-### B94-C22 — Segregación de funciones
+### B94-C12 — Segregación de funciones
 
 La clase profundiza en cómo se diseña la separación de tareas. La segregación de funciones se concreta en una matriz que muestra qué combinaciones de permisos serían peligrosas en manos de una sola persona. La idea central es que el riesgo está en las combinaciones, no en cada permiso aislado.
 
-Un ejemplo breve: crear un proveedor y aprobar pagos a proveedores son tareas razonables por separado, pero juntas permiten pagar a un proveedor inventado. Lo que cuesta es que en equipos pequeños la separación completa no siempre es posible, y entonces se compensa con revisiones adicionales. Conecta con la segregación básica (C03), la aprobación dual (C23) y los accesos (C34).
+Un ejemplo breve: crear un proveedor y aprobar pagos a proveedores son tareas razonables por separado, pero juntas permiten pagar a un proveedor inventado. Lo que cuesta es que en equipos pequeños la separación completa no siempre es posible, y entonces se compensa con revisiones adicionales. Conecta con la segregación básica (C02), la aprobación dual (C13) y los accesos (C24).
 
-### B94-C23 — Aprobación dual
+### B94-C13 — Aprobación dual
 
 Esta clase estudia el control de dos personas, a veces llamado «cuatro ojos». La aprobación dual exige que dos personas distintas autoricen una operación sensible antes de que se ejecute. La idea central es que el control solo vale si ambas personas revisan de verdad y si no pueden aprobar su propia solicitud.
 
-Un ejemplo breve: un cambio del porcentaje de retorno de un juego ficticio requiere una persona que lo proponga y otra que lo apruebe, y el sistema impide que sean la misma. Lo que cuesta es el aprobador que firma sin mirar por rutina. Conecta con la segregación (C22), el control de cambios (C15) y la revisión humana (C30).
+Un ejemplo breve: un cambio del porcentaje de retorno de un juego ficticio requiere una persona que lo proponga y otra que lo apruebe, y el sistema impide que sean la misma. Lo que cuesta es el aprobador que firma sin mirar por rutina. Conecta con la segregación (C12), el control de cambios (C08) y la revisión humana (C20).
 
-### B94-C24 — Trazabilidad de cambios
+### B94-C14 — Trazabilidad de cambios
 
 La clase pregunta cómo se reconstruye la historia completa de un dato o de una configuración. La trazabilidad de cambios es la capacidad de seguir cada modificación desde su origen hasta su estado actual. La idea central es la inmutabilidad práctica: los registros nuevos se añaden, los antiguos no se reescriben, y se puede demostrar que nadie los alteró.
 
-Un ejemplo breve: una cadena de huellas en la que cada entrada incluye la huella de la anterior hace evidente cualquier alteración posterior. Lo que cuesta es entender que la huella detecta el cambio, pero no impide hacerlo. Conecta con las trazas (C05), el control de cambios (C15) y la integridad de evidencias (C32).
+Un ejemplo breve: una cadena de huellas en la que cada entrada incluye la huella de la anterior hace evidente cualquier alteración posterior. Lo que cuesta es entender que la huella detecta el cambio, pero no impide hacerlo. Conecta con las trazas (C03), el control de cambios (C08) y la integridad de evidencias (C22).
 
-### B94-C25 — Conciliación de transacciones
+### B94-C15 — Conciliación de transacciones
 
 Esta clase lleva la conciliación al nivel de la operación individual. Conciliar transacciones es emparejar cada registro de un libro con su contraparte en otro, y clasificar las que no tienen pareja o tienen importes distintos. La idea central es que las diferencias se agrupan en pocos tipos: faltante, sobrante y discrepancia de importe.
 
-Un ejemplo breve: de cinco operaciones del libro interno, una no aparece en el extracto ajeno, otra aparece con 54,25 en vez de 45,25 y el extracto trae una más que el libro desconoce. Lo que cuesta es distinguir un desfase de fechas, que se resuelve solo, de una diferencia real. Conecta con la conciliación básica (C07), con las trazas y con la auditoría de proveedores (C33).
+Un ejemplo breve: de cinco operaciones del libro interno, una no aparece en el extracto ajeno, otra aparece con 54,25 en vez de 45,25 y el extracto trae una más que el libro desconoce. Lo que cuesta es distinguir un desfase de fechas, que se resuelve solo, de una diferencia real. Conecta con la conciliación básica (C04), con las trazas y con la auditoría de proveedores (C23).
 
-### B94-C26 — Detección de anomalías supervisada
+### B94-C16 — Detección de anomalías supervisada
 
 La clase pregunta qué hacer cuando ya existen ejemplos etiquetados de fraude y de operación normal. En la detección supervisada un modelo aprende de casos pasados con la etiqueta «fraude» o «legítimo» y puntúa los nuevos. La idea central es que el modelo solo reconoce lo que se parece a lo que ya vio.
 
-Un ejemplo breve: con un historial sintético etiquetado se entrena un clasificador y se mide cuántos fraudes encuentra y cuántas alarmas falsas genera. Lo que cuesta son dos cosas: que los fraudes etiquetados son pocos y a menudo llegan tarde, y que las etiquetas pueden estar equivocadas. Conecta con los falsos positivos (C11, C28) y con la calibración (C29).
+Un ejemplo breve: con un historial sintético etiquetado se entrena un clasificador y se mide cuántos fraudes encuentra y cuántas alarmas falsas genera. Lo que cuesta son dos cosas: que los fraudes etiquetados son pocos y a menudo llegan tarde, y que las etiquetas pueden estar equivocadas. Conecta con los falsos positivos (C06, C18) y con la calibración (C19).
 
-### B94-C27 — Anomalías no supervisadas
+### B94-C17 — Anomalías no supervisadas
 
 Esta clase estudia el caso contrario: no hay etiquetas. La detección no supervisada busca observaciones que se alejan del patrón general sin saber de antemano qué es fraude. La idea central es medir la rareza respecto al grupo, con estadísticos robustos que no se dejen arrastrar por los propios valores extremos.
 
-Un ejemplo breve: con la mediana y la desviación absoluta mediana, un importe de 400 entre valores cercanos a 50 destaca con claridad, mientras que con la media y la desviación estándar clásicas queda disimulado. Lo que cuesta es que la rareza depende de cómo se define lo normal. Conecta con las anomalías (C09), la privacidad (C31) y la revisión humana (C30).
+Un ejemplo breve: con la mediana y la desviación absoluta mediana, un importe de 400 entre valores cercanos a 50 destaca con claridad, mientras que con la media y la desviación estándar clásicas queda disimulado. Lo que cuesta es que la rareza depende de cómo se define lo normal. Conecta con las anomalías (C05), la privacidad (C21) y la revisión humana (C20).
 
-### B94-C28 — Falsos positivos y tasas base
+### B94-C18 — Falsos positivos y tasas base
 
-La clase afronta con números el problema que C11 presentó con intuición. La tasa base es la frecuencia con que ocurre aquello que se busca, antes de mirar ninguna señal. La idea central es el teorema de Bayes, que dice cómo se actualiza una probabilidad con una evidencia, aplicado a alertas.
+La clase afronta con números el problema que C06 presentó con intuición. La tasa base es la frecuencia con que ocurre aquello que se busca, antes de mirar ninguna señal. La idea central es el teorema de Bayes, que dice cómo se actualiza una probabilidad con una evidencia, aplicado a alertas.
 
-Un ejemplo breve: con prevalencia de 0,5 %, sensibilidad de 90 % y 2 % de falsas alarmas, solo cerca del 18 % de las alertas son fraude real. Lo que cuesta es distinguir P(alerta | fraude) de P(fraude | alerta), que son cosas muy distintas. Conecta con C11, con la calibración (C29) y con la revisión humana (C30).
+Un ejemplo breve: con prevalencia de 0,5 %, sensibilidad de 90 % y 2 % de falsas alarmas, solo cerca del 18 % de las alertas son fraude real. Lo que cuesta es distinguir P(alerta | fraude) de P(fraude | alerta), que son cosas muy distintas. Conecta con C06, con la calibración (C19) y con la revisión humana (C20).
 
-### B94-C29 — Calibración de alertas
+### B94-C19 — Calibración de alertas
 
 Esta clase pregunta cómo se elige el umbral a partir del cual salta una alerta. Calibrar es ajustar el umbral y comprobar que las puntuaciones del detector se corresponden con frecuencias reales. La idea central es que el umbral es una decisión de coste, no solo de estadística: depende de cuántas alertas puede revisar el equipo y de cuánto cuesta cada tipo de error.
 
-Un ejemplo breve: con capacidad para revisar unas mil alertas al día, un umbral que genera dos mil cuatrocientas no sirve, aunque detecte más. Lo que cuesta es renunciar a detectarlo todo. Conecta con las tasas base (C28), con la detección supervisada (C26) y con la gestión de incidentes (C36).
+Un ejemplo breve: con capacidad para revisar unas mil alertas al día, un umbral que genera dos mil cuatrocientas no sirve, aunque detecte más. Lo que cuesta es renunciar a detectarlo todo. Conecta con las tasas base (C18), con la detección supervisada (C16) y con la gestión de incidentes (C26).
 
-### B94-C30 — Revisión humana y debido proceso
+### B94-C20 — Revisión humana y debido proceso
 
 La clase responde a cómo se garantiza que una decisión automática no acabe en una sanción injusta. El debido proceso es el conjunto de garantías mínimas: informar a la persona, permitirle responder, decidir con evidencia y poder revisar la decisión. La idea central es que la alerta inicia una revisión y nunca equivale a una condena.
 
-Un ejemplo breve: una cuenta marcada por una puntuación alta se revisa con un segundo criterio y se da a su titular la posibilidad de explicar los movimientos antes de bloquearla. Lo que cuesta es la tentación de confiar en el automatismo por comodidad. Conecta con los falsos positivos (C11), la investigación (C17) y la aprobación dual (C23). Las garantías exactas dependen de la jurisdicción.
+Un ejemplo breve: una cuenta marcada por una puntuación alta se revisa con un segundo criterio y se da a su titular la posibilidad de explicar los movimientos antes de bloquearla. Lo que cuesta es la tentación de confiar en el automatismo por comodidad. Conecta con los falsos positivos (C06), la investigación (C09) y la aprobación dual (C13). Las garantías exactas dependen de la jurisdicción.
 
-### B94-C31 — Privacidad y minimización
+### B94-C21 — Privacidad y minimización
 
 Esta clase baja la privacidad a técnicas concretas. La minimización, la seudonimización y la limitación de la finalidad son las tres herramientas principales: recoger menos, ocultar identidades cuando no hacen falta y no reutilizar datos para fines que no se anunciaron. La idea central es que la protección de datos y la detección de fraude se pueden diseñar juntas.
 
-Un ejemplo breve: sustituir el nombre por un código estable permite detectar un mismo beneficiario repetido sin que el analista sepa quién es, y solo se revela la identidad si una investigación autorizada lo justifica. Lo que cuesta es conciliar la utilidad analítica con el derecho de las personas. Conecta con C13, con las anomalías no supervisadas (C27) y con la investigación (C17).
+Un ejemplo breve: sustituir el nombre por un código estable permite detectar un mismo beneficiario repetido sin que el analista sepa quién es, y solo se revela la identidad si una investigación autorizada lo justifica. Lo que cuesta es conciliar la utilidad analítica con el derecho de las personas. Conecta con C07, con las anomalías no supervisadas (C17) y con la investigación (C09).
 
-### B94-C32 — Integridad de evidencias
+### B94-C22 — Integridad de evidencias
 
 La clase pregunta cómo se conserva una prueba de modo que siga valiendo después. La integridad de la evidencia es la capacidad de demostrar que un dato no ha cambiado desde que se recogió. La idea central combina tres cosas: una huella criptográfica del contenido, un registro de quién lo manejó (cadena de custodia) y un almacenamiento que impida alterarlo.
 
-Un ejemplo breve: al copiar un registro de operaciones se calcula su huella, se anota quién lo copió y cuándo, y se guarda la huella aparte. Si luego la huella no coincide, algo cambió. Lo que cuesta es la disciplina de documentar cada manejo. Conecta con las trazas (C05), la trazabilidad (C24) y la investigación (C17). Los requisitos probatorios los fija cada ordenamiento.
+Un ejemplo breve: al copiar un registro de operaciones se calcula su huella, se anota quién lo copió y cuándo, y se guarda la huella aparte. Si luego la huella no coincide, algo cambió. Lo que cuesta es la disciplina de documentar cada manejo. Conecta con las trazas (C03), la trazabilidad (C14) y la investigación (C09). Los requisitos probatorios los fija cada ordenamiento.
 
-### B94-C33 — Auditoría de proveedores
+### B94-C23 — Auditoría de proveedores
 
 Esta clase estudia el riesgo que entra por terceros. La auditoría de proveedores es la revisión periódica de lo que hacen quienes prestan un servicio crítico: cumplimiento, controles, registros y resultados. La idea central es que externalizar una tarea no externaliza la responsabilidad.
 
-Un ejemplo breve: un proveedor ficticio de generación de números aleatorios entrega informes mensuales, y la auditoría contrasta sus totales con los propios y revisa que sus certificados estén vigentes. Lo que cuesta es auditar con respeto, sin acceso más allá del acordado. Conecta con la conciliación (C07, C25), con la auditoría de aleatoriedad de B93 y con los accesos (C34).
+Un ejemplo breve: un proveedor ficticio de generación de números aleatorios entrega informes mensuales, y la auditoría contrasta sus totales con los propios y revisa que sus certificados estén vigentes. Lo que cuesta es auditar con respeto, sin acceso más allá del acordado. Conecta con la conciliación (C04, C15), con la auditoría de aleatoriedad de B93 y con los accesos (C24).
 
-### B94-C34 — Controles de acceso y privilegios
+### B94-C24 — Controles de acceso y privilegios
 
 La clase pregunta quién puede hacer qué y por cuánto tiempo. El control de acceso decide qué identidades pueden usar qué recursos. La idea central es el mínimo privilegio: cada persona o proceso recibe solo los permisos que necesita para su tarea, y los pierde cuando deja de necesitarlos.
 
-Un ejemplo breve: una cuenta de analista que lee registros no debería poder editarlos, y los permisos de quien cambia de puesto se revisan al cambiar. Lo que cuesta es la acumulación silenciosa de permisos con los años. Conecta con la segregación (C03, C22), con la seguridad informática de B91 y con las amenazas internas (C01).
+Un ejemplo breve: una cuenta de analista que lee registros no debería poder editarlos, y los permisos de quien cambia de puesto se revisan al cambiar. Lo que cuesta es la acumulación silenciosa de permisos con los años. Conecta con la segregación (C02, C12), con la seguridad informática de B91 y con las amenazas internas (C01).
 
-### B94-C35 — Fraude digital y suplantación
+### B94-C25 — Fraude digital y suplantación
 
 Esta clase estudia cómo se defiende una organización de quien se hace pasar por otro. La suplantación es actuar con la identidad de alguien, mediante engaño o credenciales robadas. La idea central es defensiva: reconocer las señales, verificar por un segundo canal y proteger las cuentas con autenticación fuerte.
 
-Un ejemplo breve: llega un mensaje que parece de la dirección pidiendo un pago urgente. El procedimiento correcto es confirmar la petición por otro medio conocido, antes de ejecutar nada. Lo que cuesta es que la urgencia y la apariencia de autoridad apagan el espíritu crítico. No se enseñan técnicas de ataque, sino de reconocimiento y respuesta. Conecta con los accesos (C34), los incidentes (C36) y la taxonomía (C21).
+Un ejemplo breve: llega un mensaje que parece de la dirección pidiendo un pago urgente. El procedimiento correcto es confirmar la petición por otro medio conocido, antes de ejecutar nada. Lo que cuesta es que la urgencia y la apariencia de autoridad apagan el espíritu crítico. No se enseñan técnicas de ataque, sino de reconocimiento y respuesta. Conecta con los accesos (C24), los incidentes (C26) y la taxonomía (C11).
 
-### B94-C36 — Gestión de incidentes
+### B94-C26 — Gestión de incidentes
 
 La clase responde a qué se hace cuando ya ha ocurrido. La gestión de incidentes es el proceso ordenado de detectar, contener, investigar, resolver y aprender de un suceso que afecta a la integridad. La idea central es que improvisar en plena crisis cuesta más que haber ensayado.
 
-Un ejemplo breve: una conciliación revela un descuadre; se contiene congelando los pagos afectados, se preserva la evidencia, se analiza la causa y se corrige el control que falló. Lo que cuesta es documentar mientras se actúa. Conecta con la divulgación (C19), la integridad de evidencias (C32) y la simulación (C37).
+Un ejemplo breve: una conciliación revela un descuadre; se contiene congelando los pagos afectados, se preserva la evidencia, se analiza la causa y se corrige el control que falló. Lo que cuesta es documentar mientras se actúa. Conecta con la divulgación (C10), la integridad de evidencias (C22) y la simulación (C27).
 
-### B94-C37 — Simulación de incidentes defensivos
+### B94-C27 — Simulación de incidentes defensivos
 
 La última clase ofrece un ensayo. Un simulacro defensivo es un ejercicio planificado, con datos sintéticos y en un entorno propio, donde el equipo practica detectar y responder a un incidente inventado. La idea central es que los planes escritos no valen hasta que se ponen a prueba.
 
-Un ejemplo breve: se «inyecta» en un entorno de pruebas un descuadre ficticio y se mide cuánto tarda el equipo en detectarlo, contenerlo y comunicarlo. Lo que cuesta es tratar el simulacro como aprendizaje y no como examen para buscar culpables. Siempre se hace con autorización y sobre sistemas propios. Conecta con todo el bloque, en especial con la gestión de incidentes (C36) y la calibración (C29).
+Un ejemplo breve: se «inyecta» en un entorno de pruebas un descuadre ficticio y se mide cuánto tarda el equipo en detectarlo, contenerlo y comunicarlo. Lo que cuesta es tratar el simulacro como aprendizaje y no como examen para buscar culpables. Siempre se hace con autorización y sobre sistemas propios. Conecta con todo el bloque, en especial con la gestión de incidentes (C26) y la calibración (C19).
 
 ## Conceptos clave paso a paso
 

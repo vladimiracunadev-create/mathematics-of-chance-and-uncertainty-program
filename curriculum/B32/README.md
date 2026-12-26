@@ -118,7 +118,7 @@ La primera figura es un mapa de las 27 clases agrupadas en esas cuatro familias.
 
 ![Las veintisiete clases del bloque agrupadas en cuatro familias](../../assets/diagrams/B32/01-familias-de-clases.svg)
 
-Hay un detalle de numeración que conviene saber. Los identificadores del núcleo avanzan de dos en dos (C01, C03, C05 y así hasta C19), mientras que los de la profundización avanzan de uno en uno (C21 a C37). Es un rastro de la numeración heredada del programa. No indica dificultad: lo que manda es la secuencia de estudio de la tabla de clases, no el número.
+Las clases se numeran de forma consecutiva, de C01 a C27, en el mismo orden en que se estudian.
 
 La segunda figura resume la idea más importante del bloque: la **idea del sándwich**. En un problema de maximizar, cualquier solución que cumpla las restricciones da una cota inferior del óptimo, porque el óptimo es al menos tan bueno como ella. Y cualquier versión relajada del problema da una cota superior, porque al quitar restricciones solo se pueden obtener resultados iguales o mejores. El óptimo queda atrapado entre las dos.
 
@@ -132,32 +132,32 @@ En la figura, un método voraz encuentra una mochila de valor 110, el óptimo ex
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
 | [B32-C01 — Programación entera](B32-C01.md) | 📝 ficha (por desarrollar) | B10, B13, B31 |
-| [B32-C03 — Set cover](B32-C03.md) | 📝 ficha (por desarrollar) | B10, B13, B31 |
-| [B32-C05 — Knapsack](B32-C05.md) | 📝 ficha (por desarrollar) | B10, B13, B31 |
-| [B32-C07 — Branch and bound](B32-C07.md) | 📝 ficha (por desarrollar) | B10, B13, B31 |
-| [B32-C09 — SAT](B32-C09.md) | 📝 ficha (por desarrollar) | B10, B13, B31 |
-| [B32-C11 — MaxSAT](B32-C11.md) | 📝 ficha (por desarrollar) | B10, B13, B31 |
-| [B32-C13 — CP-SAT](B32-C13.md) | 📝 ficha (por desarrollar) | B10, B13, B31 |
-| [B32-C15 — Heurísticas](B32-C15.md) | 📝 ficha (por desarrollar) | B10, B13, B31 |
-| [B32-C17 — Cotas](B32-C17.md) | 📝 ficha (por desarrollar) | B10, B13, B31 |
-| [B32-C19 — Certificados](B32-C19.md) | 📝 ficha (por desarrollar) | B10, B13, B31 |
-| [B32-C21 — Modelado binario y entero mixto](B32-C21.md) | 📝 ficha (por desarrollar) | B10, B13, B31 |
-| [B32-C22 — Relajaciones lineales](B32-C22.md) | 📝 ficha (por desarrollar) | B10, B13, B31 |
-| [B32-C23 — Planos de corte](B32-C23.md) | 📝 ficha (por desarrollar) | B10, B13, B31 |
-| [B32-C24 — Branch and cut](B32-C24.md) | 📝 ficha (por desarrollar) | B10, B13, B31 |
-| [B32-C25 — Problemas de cobertura y empaquetamiento](B32-C25.md) | 📝 ficha (por desarrollar) | B10, B13, B31 |
-| [B32-C26 — Asignación y transporte](B32-C26.md) | 📝 ficha (por desarrollar) | B10, B13, B31 |
-| [B32-C27 — Restricciones lógicas](B32-C27.md) | 📝 ficha (por desarrollar) | B10, B13, B31 |
-| [B32-C28 — Satisfacibilidad y CNF](B32-C28.md) | 📝 ficha (por desarrollar) | B10, B13, B31 |
-| [B32-C29 — Satisfacción de restricciones](B32-C29.md) | 📝 ficha (por desarrollar) | B10, B13, B31 |
-| [B32-C30 — Simetrías en problemas discretos](B32-C30.md) | 📝 ficha (por desarrollar) | B10, B13, B31 |
-| [B32-C31 — Programación dinámica combinatoria](B32-C31.md) | 📝 ficha (por desarrollar) | B10, B13, B31 |
-| [B32-C32 — Aproximación de set cover](B32-C32.md) | 📝 ficha (por desarrollar) | B10, B13, B31 |
-| [B32-C33 — Búsqueda local](B32-C33.md) | 📝 ficha (por desarrollar) | B10, B13, B31 |
-| [B32-C34 — Metaheurísticas y límites](B32-C34.md) | 📝 ficha (por desarrollar) | B10, B13, B31 |
-| [B32-C35 — Optimalidad y brecha](B32-C35.md) | 📝 ficha (por desarrollar) | B10, B13, B31 |
-| [B32-C36 — Benchmarks reproducibles](B32-C36.md) | 📝 ficha (por desarrollar) | B10, B13, B31 |
-| [B32-C37 — Modelos robustos y escenarios](B32-C37.md) | 📝 ficha (por desarrollar) | B10, B13, B31 |
+| [B32-C02 — Set cover](B32-C02.md) | 📝 ficha (por desarrollar) | B10, B13, B31 |
+| [B32-C03 — Knapsack](B32-C03.md) | 📝 ficha (por desarrollar) | B10, B13, B31 |
+| [B32-C04 — Branch and bound](B32-C04.md) | 📝 ficha (por desarrollar) | B10, B13, B31 |
+| [B32-C05 — SAT](B32-C05.md) | 📝 ficha (por desarrollar) | B10, B13, B31 |
+| [B32-C06 — MaxSAT](B32-C06.md) | 📝 ficha (por desarrollar) | B10, B13, B31 |
+| [B32-C07 — CP-SAT](B32-C07.md) | 📝 ficha (por desarrollar) | B10, B13, B31 |
+| [B32-C08 — Heurísticas](B32-C08.md) | 📝 ficha (por desarrollar) | B10, B13, B31 |
+| [B32-C09 — Cotas](B32-C09.md) | 📝 ficha (por desarrollar) | B10, B13, B31 |
+| [B32-C10 — Certificados](B32-C10.md) | 📝 ficha (por desarrollar) | B10, B13, B31 |
+| [B32-C11 — Modelado binario y entero mixto](B32-C11.md) | 📝 ficha (por desarrollar) | B10, B13, B31 |
+| [B32-C12 — Relajaciones lineales](B32-C12.md) | 📝 ficha (por desarrollar) | B10, B13, B31 |
+| [B32-C13 — Planos de corte](B32-C13.md) | 📝 ficha (por desarrollar) | B10, B13, B31 |
+| [B32-C14 — Branch and cut](B32-C14.md) | 📝 ficha (por desarrollar) | B10, B13, B31 |
+| [B32-C15 — Problemas de cobertura y empaquetamiento](B32-C15.md) | 📝 ficha (por desarrollar) | B10, B13, B31 |
+| [B32-C16 — Asignación y transporte](B32-C16.md) | 📝 ficha (por desarrollar) | B10, B13, B31 |
+| [B32-C17 — Restricciones lógicas](B32-C17.md) | 📝 ficha (por desarrollar) | B10, B13, B31 |
+| [B32-C18 — Satisfacibilidad y CNF](B32-C18.md) | 📝 ficha (por desarrollar) | B10, B13, B31 |
+| [B32-C19 — Satisfacción de restricciones](B32-C19.md) | 📝 ficha (por desarrollar) | B10, B13, B31 |
+| [B32-C20 — Simetrías en problemas discretos](B32-C20.md) | 📝 ficha (por desarrollar) | B10, B13, B31 |
+| [B32-C21 — Programación dinámica combinatoria](B32-C21.md) | 📝 ficha (por desarrollar) | B10, B13, B31 |
+| [B32-C22 — Aproximación de set cover](B32-C22.md) | 📝 ficha (por desarrollar) | B10, B13, B31 |
+| [B32-C23 — Búsqueda local](B32-C23.md) | 📝 ficha (por desarrollar) | B10, B13, B31 |
+| [B32-C24 — Metaheurísticas y límites](B32-C24.md) | 📝 ficha (por desarrollar) | B10, B13, B31 |
+| [B32-C25 — Optimalidad y brecha](B32-C25.md) | 📝 ficha (por desarrollar) | B10, B13, B31 |
+| [B32-C26 — Benchmarks reproducibles](B32-C26.md) | 📝 ficha (por desarrollar) | B10, B13, B31 |
+| [B32-C27 — Modelos robustos y escenarios](B32-C27.md) | 📝 ficha (por desarrollar) | B10, B13, B31 |
 <!-- clases:fin -->
 
 ## Clase por clase
@@ -172,7 +172,7 @@ Un ejemplo breve: tienes tres proyectos con costes 4, 3 y 5 y beneficios 7, 4 y 
 
 Lo que más cuesta es el salto mental de «hacer cuentas» a «declarar un modelo». Primero se dice qué es cada variable, luego qué debe cumplirse y al final qué se quiere lograr. Conecta con Modelado binario y entero mixto, que lleva el lenguaje más lejos, y con Relajaciones lineales, que explica el truco de suavizar el problema.
 
-### B32-C03 — Set cover
+### B32-C02 — Set cover
 
 La pregunta es cuántos conjuntos hacen falta, como mínimo, para cubrir todos los elementos de un universo. Cada subconjunto tiene un coste, y se busca la colección más barata cuya unión contenga todo. Es la versión de optimización de lo que ya viste en cobertura combinatoria: la idea central es que muchos problemas de ubicación y de vigilancia son, en el fondo, este mismo problema con otros nombres.
 
@@ -180,7 +180,7 @@ Un ejemplo breve: ocho zonas de una ciudad y tres antenas posibles. La antena X 
 
 Lo que suele costar es aceptar que «escoger lo que más cubre» no es lo mismo que «escoger lo mejor». La clase se enlaza con Aproximación de set cover, que mide cuánto se puede perder con la estrategia voraz, y con Cobertura y empaquetamiento, que lo generaliza.
 
-### B32-C05 — Knapsack
+### B32-C03 — Knapsack
 
 La pregunta es qué objetos meter en una mochila de capacidad limitada para llevarte el mayor valor posible. Cada objeto tiene un peso y un valor, y solo puedes llevarlo entero o dejarlo. La idea central es que es un problema muy sencillo de enunciar pero que contiene toda la dificultad de la optimización discreta en miniatura.
 
@@ -188,13 +188,13 @@ Un ejemplo breve: cinco objetos con valores 60, 50, 70, 30 y 20 y pesos 5, 4, 6,
 
 Lo que más cuesta es distinguir un problema difícil en teoría de uno difícil en la práctica. Esta clase prepara el terreno de Programación dinámica combinatoria y de Branch and bound, y es el laboratorio favorito del resto del bloque.
 
-### B32-C07 — Branch and bound
+### B32-C04 — Branch and bound
 
 La pregunta es cómo encontrar el óptimo exacto sin mirar todas las combinaciones. *Branch and bound*, que en español se suele traducir como «ramificación y acotación», organiza la búsqueda como un árbol. En cada nodo se fija una decisión: «meto este objeto» o «no lo meto». Esto es **ramificar**. Antes de seguir por una rama se calcula una cota optimista de lo mejor que podría lograrse allí. Si esa cota ya no supera la mejor solución conocida, la rama se **poda** y no se recorre. Esa poda es la **acotación**.
 
 Un ejemplo breve: con la mochila anterior, un árbol completo de cinco decisiones tiene 63 nodos, pero con buenas cotas el algoritmo visita solo 10 y demuestra que 120 es el óptimo. Lo que más cuesta es ver que la calidad de la cota decide todo: una cota floja no poda nada y el método degenera en fuerza bruta. Conecta con Relajaciones lineales, que fabrica cotas, y con Branch and cut, su versión profesional.
 
-### B32-C09 — SAT
+### B32-C05 — SAT
 
 La pregunta es si existe una asignación de valores verdadero o falso a unas variables que haga cierta una fórmula lógica. Es el problema de **satisfacibilidad**, abreviado SAT. La idea central es doble: por un lado, SAT fue el primer problema del que se demostró que es «tan difícil como cualquier otro» de cierta gran familia; por otro, los resolutores modernos de SAT son sorprendentemente eficaces en problemas reales enormes.
 
@@ -202,7 +202,7 @@ Un ejemplo breve: con tres variables x₁, x₂ y x₃, la fórmula «(x₁ o x�
 
 Lo que suele costar es entender que una respuesta «sí» viene con una prueba muy corta, la propia asignación, mientras que una respuesta «no» es mucho más difícil de justificar. Conecta con Satisfacibilidad y CNF y con MaxSAT.
 
-### B32-C11 — MaxSAT
+### B32-C06 — MaxSAT
 
 La pregunta es qué hacer cuando no todas las condiciones pueden cumplirse a la vez. **MaxSAT** pide una asignación que haga ciertas tantas cláusulas como sea posible. La idea central es pasar de una pregunta de sí o no a una pregunta de cuánto: ya no hay «fórmula insatisfacible», hay «solución con n cláusulas incumplidas».
 
@@ -210,7 +210,7 @@ Un ejemplo breve: a las cuatro cláusulas del ejemplo de SAT se añaden tres exi
 
 Lo que más cuesta es distinguir las cláusulas **duras**, que no se pueden romper, de las **blandas**, que se prefieren pero se pueden sacrificar. Conecta con SAT, que es el caso especial en que todo es duro, y con Restricciones lógicas.
 
-### B32-C13 — CP-SAT
+### B32-C07 — CP-SAT
 
 La pregunta es cómo combinar lo mejor de la programación entera, de las restricciones lógicas y de los resolutores SAT en una sola herramienta. CP-SAT es el nombre de una familia de resolutores que modelan con variables enteras y restricciones expresivas, y que por dentro traducen y resuelven con técnicas de SAT. La idea central es que la herramienta importa tanto como el modelo: el mismo problema puede ser fácil o imposible según cómo se escriba.
 
@@ -218,7 +218,7 @@ Un ejemplo breve: repartir cinco turnos entre tres personas de modo que nadie ha
 
 Lo que suele costar es resistir la tentación de pensar en «cómo se resuelve» en lugar de «qué se pide». Esta clase usa una herramienta concreta como ejemplo, pero su contenido se aplica a la familia. Conecta con Satisfacción de restricciones, Simetrías y Benchmarks reproducibles.
 
-### B32-C15 — Heurísticas
+### B32-C08 — Heurísticas
 
 La pregunta es cómo conseguir soluciones buenas rápido cuando no se puede esperar a una solución perfecta. Una **heurística** es una regla práctica que da una solución aceptable sin garantía de ser la mejor. La idea central es que una heurística útil siempre se acompaña de una forma de medir qué tan buena es.
 
@@ -226,7 +226,7 @@ Un ejemplo breve: en la mochila, «ordena por valor entre peso y llena hasta que
 
 Lo que más cuesta es no confundir «funciona en mis ejemplos» con «funciona». Conecta con Búsqueda local, Metaheurísticas y límites y Aproximación de set cover, donde una heurística recibe por fin una garantía.
 
-### B32-C17 — Cotas
+### B32-C09 — Cotas
 
 La pregunta es cuánto de bueno puede ser el óptimo, sin haberlo encontrado. Una **cota** es un número que el óptimo no puede superar (cota superior, en un problema de maximizar) o que no puede bajar de él (cota inferior). La idea central es la del sándwich: dos cotas que se acercan atrapan el óptimo aunque nunca lo veas.
 
@@ -234,7 +234,7 @@ Un ejemplo breve: en la mochila de 120, la versión suavizada, que permite lleva
 
 Lo que cuesta es entender que una cota floja no equivale a una mala solución, sino a ignorancia sobre ella. Conecta con Relajaciones lineales, Optimalidad y brecha y Certificados.
 
-### B32-C19 — Certificados
+### B32-C10 — Certificados
 
 La pregunta es cómo convencer a otra persona de que tu respuesta es correcta sin que tenga que repetir todo tu trabajo. Un **certificado** es una prueba corta y comprobable. Si dices «esta asignación satisface la fórmula», el certificado es la asignación misma. Si dices «el óptimo es al menos 120», el certificado es la mochila de valor 120. La idea central es que comprobar suele ser mucho más fácil que encontrar.
 
@@ -242,7 +242,7 @@ Un ejemplo breve: te entregan una cobertura de ocho zonas con dos antenas. Verif
 
 Lo que suele costar es la asimetría: un certificado de «sí» es corto, uno de «no» no siempre. Conecta con SAT, con Cotas y con Benchmarks reproducibles.
 
-### B32-C21 — Modelado binario y entero mixto
+### B32-C11 — Modelado binario y entero mixto
 
 La pregunta es cómo traducir reglas del mundo real a variables y desigualdades. La idea central es que casi toda regla se puede expresar con unas pocas plantillas: «como mucho uno», «si elijo A entonces elijo B», «o una cosa o la otra», «activa este coste solo si lo uso». Una variable binaria se convierte en un interruptor que enciende o apaga partes del modelo.
 
@@ -250,7 +250,7 @@ Un ejemplo breve: «si instalo la antena G, no puedo instalar la antena X» se e
 
 Lo que más cuesta es elegir números grandes ajustados, porque uno demasiado holgado produce modelos débiles y lentos. Conecta con Programación entera, con Restricciones lógicas y con Relajaciones lineales.
 
-### B32-C22 — Relajaciones lineales
+### B32-C12 — Relajaciones lineales
 
 La pregunta es qué pasa si, por un momento, permitimos que las variables binarias tomen valores fraccionarios entre 0 y 1. Esa versión suavizada es la **relajación lineal**. La idea central es que es mucho más fácil de resolver y que su resultado es una cota superior (si se maximiza) del problema original, porque se han quitado exigencias.
 
@@ -258,7 +258,7 @@ Un ejemplo breve: en la mochila de capacidad 10, la relajación lleva enteros lo
 
 Lo que cuesta es interpretar una solución fraccionaria: no es una decisión, es información. Conecta con Cotas, Branch and bound y Planos de corte.
 
-### B32-C23 — Planos de corte
+### B32-C13 — Planos de corte
 
 La pregunta es cómo apretar una relajación para que se parezca más al problema entero. Un **plano de corte** es una desigualdad nueva que elimina la solución fraccionaria actual sin eliminar ninguna solución entera válida. La idea central es que cada corte recorta un trozo de la zona factible que no contenía soluciones reales.
 
@@ -266,7 +266,7 @@ Un ejemplo breve: en el triángulo, la desigualdad «la suma de los tres vértic
 
 Lo que suele costar es que hay infinitos cortes posibles y que los buenos se encuentran con ideas del problema concreto. Conecta con Relajaciones lineales, que da la solución que se corta, y con Branch and cut, que mezcla cortes con ramificación.
 
-### B32-C24 — Branch and cut
+### B32-C14 — Branch and cut
 
 La pregunta es cómo se combinan los dos grandes métodos exactos. *Branch and cut* ejecuta *branch and bound* y, en cada nodo del árbol, añade cortes que mejoran la cota. La idea central es que cotas más firmes podan antes, y podar antes reduce el árbol de forma radical. Es la estructura que usan los resolutores profesionales.
 
@@ -274,7 +274,7 @@ Un ejemplo breve: en un nodo se obtiene una relajación con valor 121,67. Se añ
 
 Lo que más cuesta es el equilibrio: demasiados cortes ralentizan cada nodo, pocos dejan un árbol enorme. Conecta con Branch and bound, Planos de corte y Optimalidad y brecha.
 
-### B32-C25 — Problemas de cobertura y empaquetamiento
+### B32-C15 — Problemas de cobertura y empaquetamiento
 
 La pregunta es qué relación hay entre cubrir todo con pocos conjuntos y colocar muchos conjuntos sin que se solapen. **Cobertura** exige que cada elemento esté al menos en un conjunto elegido; **empaquetamiento** exige que esté como mucho en uno. La idea central es que son problemas «gemelos» y que sus relajaciones lineales se miran en espejo.
 
@@ -282,7 +282,7 @@ Un ejemplo breve: elegir qué reuniones caben en una sala. Cada reunión ocupa u
 
 Lo que cuesta es distinguir la desigualdad que corresponde a cada caso, mayor o igual en una y menor o igual en otra. Conecta con Set cover, Asignación y transporte y Modelado binario.
 
-### B32-C26 — Asignación y transporte
+### B32-C16 — Asignación y transporte
 
 La pregunta es cómo repartir recursos entre destinos al menor coste. En la **asignación**, cada persona hace exactamente una tarea y cada tarea se hace una vez. En el **transporte**, varias unidades salen de unos orígenes hacia unos destinos con coste por unidad. La idea central es que estos problemas, aunque piden soluciones enteras, tienen una estructura tan ordenada que su relajación lineal ya da respuestas enteras.
 
@@ -290,7 +290,7 @@ Un ejemplo breve: tres personas y tres tareas con costes 9, 2 y 7 para la primer
 
 Lo que suele costar es convencerse de que ese comportamiento no es general. Conecta con Relajaciones lineales y Problemas de cobertura.
 
-### B32-C27 — Restricciones lógicas
+### B32-C17 — Restricciones lógicas
 
 La pregunta es cómo expresar con desigualdades las conexiones «y», «o», «no» y «si... entonces». La idea central es que cada conector tiene una traducción lineal sobre variables binarias. «A o B» se vuelve x_A + x_B ≥ 1. «No ambos» se vuelve x_A + x_B ≤ 1. «Si A entonces B» se vuelve x_A ≤ x_B.
 
@@ -298,7 +298,7 @@ Un ejemplo breve: «si contrato a Marta, debo contratar también a Luis, pero no
 
 Lo que más cuesta es no olvidar un caso, y traducir con cuidado una implicación en sentido correcto. Conecta con Modelado binario, SAT y CP-SAT.
 
-### B32-C28 — Satisfacibilidad y CNF
+### B32-C18 — Satisfacibilidad y CNF
 
 La pregunta es en qué formato conviene escribir una fórmula lógica para que un resolutor la entienda. La **forma normal conjuntiva**, CNF, es una conjunción de cláusulas, y cada cláusula es una disyunción de **literales** (una variable o su negación). La idea central es que cualquier fórmula se puede reescribir en este formato sin cambiar su satisfacibilidad, aunque a veces añadiendo variables auxiliares.
 
@@ -306,7 +306,7 @@ Un ejemplo breve: la regla «x₁ implica x₃» equivale a la cláusula «no x�
 
 Lo que suele costar es la traducción de fórmulas largas sin que explote el tamaño. Conecta con SAT, MaxSAT y Satisfacción de restricciones.
 
-### B32-C29 — Satisfacción de restricciones
+### B32-C19 — Satisfacción de restricciones
 
 La pregunta es cómo resolver problemas donde solo importa cumplir reglas, sin función objetivo. Un problema de **satisfacción de restricciones** tiene variables, dominios (los valores que cada una puede tomar) y restricciones entre ellas. La idea central es la **propagación**: cada restricción reduce los dominios de las demás variables antes de probar nada.
 
@@ -314,7 +314,7 @@ Un ejemplo breve: colorear tres regiones vecinas con tres colores de forma que d
 
 Lo que más cuesta es elegir en qué orden probar las variables. Conecta con CP-SAT, Simetrías y Satisfacibilidad.
 
-### B32-C30 — Simetrías en problemas discretos
+### B32-C20 — Simetrías en problemas discretos
 
 La pregunta es qué hacer cuando muchas soluciones son, en el fondo, la misma con otro nombre. Una **simetría** es un cambio que transforma una solución válida en otra equivalente. La idea central es que el resolutor pierde enorme cantidad de tiempo explorando copias idénticas, y que añadir restricciones que las rompan acelera la búsqueda.
 
@@ -322,7 +322,7 @@ Un ejemplo breve: repartir seis tareas entre tres máquinas idénticas. Intercam
 
 Lo que suele costar es romper simetrías sin eliminar soluciones esenciales. Conecta con Satisfacción de restricciones, Branch and bound y Benchmarks reproducibles.
 
-### B32-C31 — Programación dinámica combinatoria
+### B32-C21 — Programación dinámica combinatoria
 
 La pregunta es cómo resolver un problema grande guardando las respuestas de problemas más pequeños para no repetirlas. La idea central es que si el problema tiene **subestructura óptima**, la solución buena contiene soluciones buenas de piezas menores, y si las piezas se repiten, conviene recordarlas.
 
@@ -330,7 +330,7 @@ Un ejemplo breve: contar de cuántas formas se suma exactamente 10 con las canti
 
 Lo que más cuesta es ver que «tiempo razonable» depende del tamaño de los números, no solo de su cantidad. Conecta con Knapsack y con Complejidad discreta.
 
-### B32-C32 — Aproximación de set cover
+### B32-C22 — Aproximación de set cover
 
 La pregunta es cuánto se aleja de lo mejor posible un método rápido y sencillo. En *set cover*, el método voraz elige en cada paso el conjunto que cubre más elementos aún sin cubrir. La idea central es que existe una **garantía demostrada**: el coste voraz no supera al óptimo multiplicado por un factor que crece de forma lenta, con el logaritmo del número de elementos.
 
@@ -338,7 +338,7 @@ Un ejemplo breve: con las antenas del ejemplo anterior, el voraz elige G, luego 
 
 Lo que suele costar es leer bien una garantía: es un peor caso, no lo que ocurre de ordinario. Conecta con Set cover, Heurísticas y Optimalidad y brecha.
 
-### B32-C33 — Búsqueda local
+### B32-C23 — Búsqueda local
 
 La pregunta es cómo mejorar una solución haciendo cambios pequeños. Parte de una solución cualquiera, mira su **vecindario**, que es el conjunto de soluciones que se obtienen con un cambio mínimo, y se mueve a una vecina mejor mientras exista. La idea central es que termina en un **óptimo local**: ninguna vecina es mejor, aunque pueda haber otra mucho mejor más lejos.
 
@@ -346,7 +346,7 @@ Un ejemplo breve: separar los cinco vértices de un pentágono en dos grupos par
 
 Lo que más cuesta es elegir qué cuenta como «cambio pequeño». Conecta con Heurísticas, Metaheurísticas y límites y Optimalidad y brecha.
 
-### B32-C34 — Metaheurísticas y límites
+### B32-C24 — Metaheurísticas y límites
 
 La pregunta es qué hacer para escapar de los óptimos locales y qué se puede afirmar de los métodos que lo intentan. Una **metaheurística** es un marco general, como el recocido simulado o los algoritmos genéticos, que combina exploración y mejora. La idea central es que sirven pero no prometen. Sin garantía, su valor depende de la evidencia experimental.
 
@@ -354,7 +354,7 @@ Un ejemplo breve: un método con aleatoriedad que, en 30 ejecuciones, da resulta
 
 Lo que suele costar es resistir las metáforas atractivas de la naturaleza, que no demuestran nada. Conecta con Búsqueda local, Heurísticas y Benchmarks reproducibles.
 
-### B32-C35 — Optimalidad y brecha
+### B32-C25 — Optimalidad y brecha
 
 La pregunta es cuánto de lejos del óptimo puede estar una solución. La **brecha de optimalidad** compara la mejor solución conocida con la mejor cota. En un problema de maximizar, es la diferencia entre la cota superior y la solución, expresada a veces en tanto por ciento. La idea central es que una brecha pequeña es evidencia y una brecha cero es una prueba.
 
@@ -362,7 +362,7 @@ Un ejemplo breve: con una solución de 110 y una cota de 121,67, la brecha es de
 
 Lo que más cuesta es decidir con qué número se divide, y decirlo siempre. Conecta con Cotas, Certificados y Branch and cut.
 
-### B32-C36 — Benchmarks reproducibles
+### B32-C26 — Benchmarks reproducibles
 
 La pregunta es cómo comparar métodos sin engañarse ni engañar. Un ***benchmark*** es un conjunto de instancias de prueba con reglas fijas de medición. Es **reproducible** si otra persona puede repetirlo y obtener lo mismo. La idea central es que sin semillas aleatorias fijas, versiones registradas, límites de tiempo declarados y hardware descrito, una comparación no vale nada.
 
@@ -370,7 +370,7 @@ Un ejemplo breve: dos métodos se prueban en 20 instancias. Uno gana en 12 y el 
 
 Lo que suele costar es elegir instancias que no favorezcan a quien las escogió. Conecta con Metaheurísticas y límites, Optimalidad y brecha y CP-SAT.
 
-### B32-C37 — Modelos robustos y escenarios
+### B32-C27 — Modelos robustos y escenarios
 
 La pregunta es qué pasa cuando los datos del problema no son seguros. En un **modelo por escenarios** se listan varias versiones posibles del futuro, cada una con sus números. En un **modelo robusto** se busca una decisión que funcione razonablemente bien en todas. La idea central es que la mejor decisión para un caso promedio puede ser pésima si ocurre otro caso.
 

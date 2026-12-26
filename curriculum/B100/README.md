@@ -120,27 +120,27 @@ Cómo leer la figura. A la izquierda, cada barra es una puntuación de Brier, un
 <!-- clases:inicio -->
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
-| [B100-C21 — Selección de pregunta y alcance](B100-C21.md) | 📝 ficha (por desarrollar) | B85, B95, B97, B98 |
-| [B100-C22 — Mapa de prerrequisitos](B100-C22.md) | 📝 ficha (por desarrollar) | B85, B95, B97, B98 |
-| [B100-C23 — Hipótesis falsable y preregistro](B100-C23.md) | 📝 ficha (por desarrollar) | B85, B95, B97, B98 |
-| [B100-C24 — Obtención lícita de datos](B100-C24.md) | 📝 ficha (por desarrollar) | B85, B95, B97, B98 |
-| [B100-C25 — Baseline matemático](B100-C25.md) | 📝 ficha (por desarrollar) | B85, B95, B97, B98 |
-| [B100-C26 — Simulación y verificación](B100-C26.md) | 📝 ficha (por desarrollar) | B85, B95, B97, B98 |
-| [B100-C27 — Modelo alternativo si justificado](B100-C27.md) | 📝 ficha (por desarrollar) | B85, B95, B97, B98 |
-| [B100-C28 — Evaluación comparativa](B100-C28.md) | 📝 ficha (por desarrollar) | B85, B95, B97, B98 |
-| [B100-C29 — Incertidumbre y contraejemplos](B100-C29.md) | 📝 ficha (por desarrollar) | B85, B95, B97, B98 |
-| [B100-C30 — Auditoría de datos y seguridad](B100-C30.md) | 📝 ficha (por desarrollar) | B85, B95, B97, B98 |
-| [B100-C31 — Revisión legal y ética](B100-C31.md) | 📝 ficha (por desarrollar) | B85, B95, B97, B98 |
-| [B100-C32 — Informe y repositorio reproducible](B100-C32.md) | 📝 ficha (por desarrollar) | B85, B95, B97, B98 |
-| [B100-C33 — Defensa y revisión independiente](B100-C33.md) | 📝 ficha (por desarrollar) | B85, B95, B97, B98 |
-| [B100-C34 — Transferencia a otro dominio](B100-C34.md) | 📝 ficha (por desarrollar) | B85, B95, B97, B98 |
+| [B100-C01 — Selección de pregunta y alcance](B100-C01.md) | 📝 ficha (por desarrollar) | B85, B95, B97, B98 |
+| [B100-C02 — Mapa de prerrequisitos](B100-C02.md) | 📝 ficha (por desarrollar) | B85, B95, B97, B98 |
+| [B100-C03 — Hipótesis falsable y preregistro](B100-C03.md) | 📝 ficha (por desarrollar) | B85, B95, B97, B98 |
+| [B100-C04 — Obtención lícita de datos](B100-C04.md) | 📝 ficha (por desarrollar) | B85, B95, B97, B98 |
+| [B100-C05 — Baseline matemático](B100-C05.md) | 📝 ficha (por desarrollar) | B85, B95, B97, B98 |
+| [B100-C06 — Simulación y verificación](B100-C06.md) | 📝 ficha (por desarrollar) | B85, B95, B97, B98 |
+| [B100-C07 — Modelo alternativo si justificado](B100-C07.md) | 📝 ficha (por desarrollar) | B85, B95, B97, B98 |
+| [B100-C08 — Evaluación comparativa](B100-C08.md) | 📝 ficha (por desarrollar) | B85, B95, B97, B98 |
+| [B100-C09 — Incertidumbre y contraejemplos](B100-C09.md) | 📝 ficha (por desarrollar) | B85, B95, B97, B98 |
+| [B100-C10 — Auditoría de datos y seguridad](B100-C10.md) | 📝 ficha (por desarrollar) | B85, B95, B97, B98 |
+| [B100-C11 — Revisión legal y ética](B100-C11.md) | 📝 ficha (por desarrollar) | B85, B95, B97, B98 |
+| [B100-C12 — Informe y repositorio reproducible](B100-C12.md) | 📝 ficha (por desarrollar) | B85, B95, B97, B98 |
+| [B100-C13 — Defensa y revisión independiente](B100-C13.md) | 📝 ficha (por desarrollar) | B85, B95, B97, B98 |
+| [B100-C14 — Transferencia a otro dominio](B100-C14.md) | 📝 ficha (por desarrollar) | B85, B95, B97, B98 |
 <!-- clases:fin -->
 
 ## Clase por clase
 
 Las catorce fichas siguientes describen lo que se estudia en cada paso. Son temario revisado, no clases terminadas: ninguna de ellas está desarrollada todavía, y la tabla de arriba lo refleja con honestidad. Léelas como una hoja de ruta de lo que trabajarás.
 
-### B100-C21 — Selección de pregunta y alcance
+### B100-C01 — Selección de pregunta y alcance
 
 La pregunta de esta clase es cómo escoger un problema que se pueda terminar. Una buena pregunta de proyecto es concreta, responde con datos que puedes conseguir de forma lícita y cabe en el tiempo que tienes. «¿Cómo funciona el azar?» es un tema, no una pregunta. «¿Un predictor que usa el resultado anterior mejora a una moneda simulada de probabilidad un medio?» es una pregunta.
 
@@ -148,7 +148,7 @@ La idea central es el alcance: decidir qué entra y qué queda fuera, y escribir
 
 Lo que más cuesta es renunciar. Casi todo el mundo empieza con una pregunta demasiado ancha y le da pena recortarla. Una prueba útil es imaginar el informe final y preguntarse si cabe en veinte páginas. Esta clase conecta hacia atrás con el bloque de ética y metodología, de donde viene el cuidado por la pregunta, y hacia adelante con el mapa de prerrequisitos y con la hipótesis falsable.
 
-### B100-C22 — Mapa de prerrequisitos
+### B100-C02 — Mapa de prerrequisitos
 
 Esta clase responde a una pregunta práctica: qué necesito saber para poder responder mi pregunta. Un mapa de prerrequisitos es una lista ordenada de los conceptos y las herramientas que tu proyecto usa, con una nota de cuánto dominas cada uno.
 
@@ -156,7 +156,7 @@ La idea central es separar lo que ya sabes de lo que tienes que aprender, y de l
 
 Lo que suele costar es la honestidad con uno mismo. Es tentador marcar todo como dominado. La prueba es explicar el concepto en voz alta sin mirar apuntes. Los huecos que aparezcan se resuelven volviendo a la clase correspondiente, y esa es la gracia: el proyecto te devuelve a lo anterior con un propósito. La clase se apoya en la selección de pregunta, y le sirve de base a la hipótesis y al baseline.
 
-### B100-C23 — Hipótesis falsable y preregistro
+### B100-C03 — Hipótesis falsable y preregistro
 
 La pregunta aquí es cómo evitar engañarte. Una hipótesis falsable es una afirmación que podría resultar falsa con datos posibles. «El predictor funciona» no sirve porque no dice cuándo fallaría. «El predictor reduce la puntuación de Brier en al menos 0,01 respecto del baseline» sí sirve, porque unos datos concretos podrían contradecirla.
 
@@ -164,7 +164,7 @@ El preregistro consiste en escribir, antes de ver los resultados, la hipótesis,
 
 Lo que más cuesta es resistir la tentación de mirar y luego ajustar la pregunta a lo que salió. Esa práctica, llamada a veces buscar entre los datos hasta que algo salga, produce falsos hallazgos. La clase se apoya en la pregunta acotada y en el mapa, y prepara la obtención de datos, el baseline y la evaluación comparativa.
 
-### B100-C24 — Obtención lícita de datos
+### B100-C04 — Obtención lícita de datos
 
 Esta clase responde a una pregunta que muchos olvidan: de dónde salen los datos y con qué derecho los usas. Un dato es lícito cuando su origen es claro, su licencia permite el uso que le das y no contiene información que identifique a personas sin autorización.
 
@@ -172,7 +172,7 @@ La idea central es preferir las opciones más seguras: datos sintéticos generad
 
 Lo que cuesta es resistir la comodidad de un conjunto de datos «que ya está ahí» sin mirar su procedencia. Se habla además de sesgos de selección: los datos que tienes pueden no ser los que importan. Esta clase se apoya en el alcance y la hipótesis, y conecta con la auditoría de datos y con la revisión legal y ética, que vuelven sobre el mismo asunto con más detalle.
 
-### B100-C25 — Baseline matemático
+### B100-C05 — Baseline matemático
 
 La pregunta es contra qué comparas. Un baseline, o línea base, es la referencia más simple y honesta que podrías usar. Antes de preguntarte si un modelo complicado es bueno, tienes que saber cuánto se logra sin ningún modelo. En un fenómeno aleatorio, la referencia suele ser la probabilidad teórica o la frecuencia constante.
 
@@ -180,7 +180,7 @@ La idea central es que el baseline se calcula con matemáticas exactas siempre q
 
 Lo que cuesta es elegir un baseline que no sea un hombre de paja, es decir, tan malo que cualquier cosa lo supere. Un buen baseline es difícil de batir a propósito. La clase se apoya en la hipótesis y en los datos, y alimenta la simulación, el modelo alternativo y la evaluación comparativa.
 
-### B100-C26 — Simulación y verificación
+### B100-C06 — Simulación y verificación
 
 Aquí la pregunta es cómo sabes que tu programa hace lo que crees. Simular es generar datos artificiales con reglas conocidas. Verificar es comprobar que la simulación, el código y los resultados son correctos, comparándolos con algo que ya se sabe.
 
@@ -188,7 +188,7 @@ La idea central es contrastar la simulación con el baseline matemático. Un eje
 
 Lo que cuesta es confiar en que «si corre sin errores, es correcto». Un programa puede correr perfectamente y calcular lo equivocado. Se verifica también con casos extremos, con semillas distintas y con pruebas automáticas. La clase se apoya en el baseline y precede al modelo alternativo y a la evaluación comparativa.
 
-### B100-C27 — Modelo alternativo si justificado
+### B100-C07 — Modelo alternativo si justificado
 
 La pregunta de esta clase es cuándo vale la pena complicar. Un modelo alternativo es cualquier propuesta más rica que el baseline: una regresión, un modelo de cadena de Markov, una red neuronal. La expresión «si justificado» es la clave: solo se prueba una alternativa cuando hay una razón concreta para esperar que mejore.
 
@@ -196,7 +196,7 @@ La idea central es que cada pieza de complejidad debe pagarse con una mejora med
 
 Lo que cuesta es resistir el atractivo de la herramienta de moda. La buena práctica es escribir en el preregistro por qué esperas que la alternativa mejore y qué evidencia te haría abandonarla. La clase se apoya en el baseline y en la simulación, y alimenta la evaluación comparativa.
 
-### B100-C28 — Evaluación comparativa
+### B100-C08 — Evaluación comparativa
 
 La pregunta es cómo comparar justamente dos o más métodos. La evaluación comparativa exige las mismas condiciones para todos: los mismos datos de prueba, la misma medida, la misma semilla cuando corresponda y la misma regla de decisión escrita de antemano.
 
@@ -204,7 +204,7 @@ La idea central es medir con una puntuación adecuada y acompañarla de su incer
 
 Lo que más cuesta es la tentación de escoger la medida que favorece a tu modelo después de ver los resultados. Otra trampa son las comparaciones múltiples: si pruebas muchas variantes, alguna ganará por azar. La clase se apoya en el baseline, la simulación y el modelo alternativo, y desemboca en el balance de la incertidumbre.
 
-### B100-C29 — Incertidumbre y contraejemplos
+### B100-C09 — Incertidumbre y contraejemplos
 
 Esta clase pregunta cuánto puedes fiarte de tu resultado y qué lo rompería. La incertidumbre es lo que queda de duda tras el análisis, y se expresa con intervalos, con errores típicos y con la explicación de los supuestos. Un contraejemplo es un caso concreto que contradice una afirmación general.
 
@@ -212,7 +212,7 @@ La idea central es buscar activamente lo que te llevaría la contraria. Un ejemp
 
 Lo que cuesta es aceptar que un intervalo ancho es una respuesta honesta, no un fracaso. Y es difícil ir a buscar tus propios fallos con la misma energía con que buscas aciertos. La clase se apoya en la evaluación comparativa y alimenta el informe, donde cada afirmación debe llevar su grado de confianza.
 
-### B100-C30 — Auditoría de datos y seguridad
+### B100-C10 — Auditoría de datos y seguridad
 
 La pregunta es qué podría estar mal con los datos y con el entorno de trabajo. Una auditoría revisa de manera ordenada la calidad, la procedencia y la protección de lo que usas. Cubre cosas como valores faltantes, duplicados, rangos imposibles, mezclas de versiones y secretos guardados por descuido.
 
@@ -220,7 +220,7 @@ La idea central es tratar la auditoría como una lista de comprobaciones que se 
 
 Lo que cuesta es la rutina: una auditoría aburrida y sin hallazgos parece tiempo perdido, hasta el día en que encuentra algo. La clase se apoya en la obtención lícita de datos y se complementa con la revisión legal y ética. Sus resultados pasan al informe.
 
-### B100-C31 — Revisión legal y ética
+### B100-C11 — Revisión legal y ética
 
 La pregunta es qué límites de ley y de conciencia afectan a tu proyecto. Esta clase no te convierte en abogada ni sustituye la asesoría de un profesional. Te enseña a hacerte las preguntas correctas: quién podría resultar perjudicado, qué normas de privacidad, de propiedad intelectual o de juego podrían aplicarse y qué licencias tienen tus datos y tu código.
 
@@ -228,7 +228,7 @@ La idea central es que ninguna norma, tasa o cobertura se presume universal: dep
 
 Lo que cuesta es evitar dos extremos: ignorar el asunto o paralizarse por miedo. La clase se apoya en la auditoría, en la ética metodológica y en la política pública estudiada antes, y alimenta el informe con una sección de límites y riesgos.
 
-### B100-C32 — Informe y repositorio reproducible
+### B100-C12 — Informe y repositorio reproducible
 
 La pregunta es cómo dejar tu trabajo de modo que otra persona pueda entenderlo y repetirlo. Un informe cuenta la pregunta, el método, los resultados y las dudas. Un repositorio reproducible guarda el código, los datos o la forma de regenerarlos, las semillas, las versiones de las herramientas y las instrucciones para ejecutar todo.
 
@@ -236,7 +236,7 @@ La idea central es que la reproducibilidad se diseña desde el principio. Un eje
 
 Lo que cuesta es escribir pensando en alguien que no estuvo contigo, y recordar documentar lo que a ti te parece obvio. También cuesta separar el relato honesto de lo que pasó del relato pulido de lo que habría sido ideal. La clase reúne los productos de todas las anteriores, y prepara la defensa.
 
-### B100-C33 — Defensa y revisión independiente
+### B100-C13 — Defensa y revisión independiente
 
 La pregunta es qué pasa cuando otra persona examina tu trabajo con ojos críticos. La defensa es la presentación y discusión de tu proyecto. La revisión independiente es el examen que hace alguien ajeno a él, con libertad para señalar fallos.
 
@@ -244,7 +244,7 @@ La idea central es que la revisión no es un trámite sino parte del método. Un
 
 Lo que cuesta es recibir críticas sin ponerse a la defensiva, y distinguir las objeciones serias de las menores. En este programa, ninguna clase se considera completa sin esta revisión humana independiente. La clase se apoya en el informe y puede devolverte a la hipótesis o al análisis si se encuentra un fallo.
 
-### B100-C34 — Transferencia a otro dominio
+### B100-C14 — Transferencia a otro dominio
 
 La última pregunta del programa es si lo que aprendiste sirve fuera del terreno en que lo aprendiste. Transferir es llevar el método, no el resultado, a otro dominio. La estructura del proyecto, con pregunta acotada, hipótesis refutable, baseline, comparación, incertidumbre y reproducibilidad, no depende del azar de los sorteos.
 

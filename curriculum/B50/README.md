@@ -41,7 +41,7 @@ La segunda mitad del bloque pasa de lo esperado a lo incierto. El resultado de u
 
 Una advertencia de enfoque. Este es un programa de estudio e investigación. No es una plataforma de apuestas, no recomienda jugar y no ofrece asesoría financiera, tributaria ni jurídica. Todos los casos son ficticios y las cifras son de práctica. Cuando una norma, una tasa o una definición contable dependa de un país y de una fecha, el texto te dirá que hay que verificarla con la fuente primaria vigente, y no la afirmará por ti.
 
-Un último punto de honestidad sobre el estado del trabajo. El temario de las veintidós clases está revisado, pero ninguna de ellas está desarrollada todavía: son fichas por desarrollar. Solo cinco clases de todo el programa, las de Aritmética (B01-C01, C03, C05, C07 y C09), están terminadas. Este documento es una guía de estudio que explica lo que se verá, no una clase cerrada ni revisada por una persona ajena al proyecto.
+Un último punto de honestidad sobre el estado del trabajo. El temario de las veintidós clases está revisado, pero ninguna de ellas está desarrollada todavía: son fichas por desarrollar. Solo cinco clases de todo el programa, las de Aritmética (B01-C01, C02, C03, C04 y C05), están terminadas. Este documento es una guía de estudio que explica lo que se verá, no una clase cerrada ni revisada por una persona ajena al proyecto.
 
 La justificación del bloque, tal como la fijó la revisión del temario, es que la economía debe explicar ingresos, pasivos y costos sin confundir margen y beneficio. Esa frase es el hilo de todo lo que sigue. Si al terminar sabes decir, ante una cifra, «¿sobre qué base está calculada, antes o después de qué, y con qué incertidumbre?», el bloque habrá cumplido su objetivo.
 
@@ -111,7 +111,7 @@ La segunda figura es una campana: la distribución aproximada del resultado mens
 
 ![Campana del resultado mensual de un juego ficticio, con media, escenario de estrés y zona de pérdida](../../assets/diagrams/B50/02-esperado-volatilidad-estres.svg)
 
-Fíjate en que los números de las clases del núcleo avanzan de dos en dos (C01, C03, C05 y así hasta C19), mientras que los de la profundización avanzan de uno en uno (C21 a C32). Es un detalle de la numeración heredada. No indica dificultad: lo que manda es la secuencia de estudio de la tabla de clases.
+Las clases se numeran de forma consecutiva, de C01 a C22, en el mismo orden en que se estudian.
 
 ## Las clases
 
@@ -119,27 +119,27 @@ Fíjate en que los números de las clases del núcleo avanzan de dos en dos (C01
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
 | [B50-C01 — Margen](B50-C01.md) | 📝 ficha (por desarrollar) | B18, B41 |
-| [B50-C03 — Hold](B50-C03.md) | 📝 ficha (por desarrollar) | B18, B41 |
-| [B50-C05 — Ingresos brutos](B50-C05.md) | 📝 ficha (por desarrollar) | B18, B41 |
-| [B50-C07 — Costos](B50-C07.md) | 📝 ficha (por desarrollar) | B18, B41 |
-| [B50-C09 — Impuestos](B50-C09.md) | 📝 ficha (por desarrollar) | B18, B41 |
-| [B50-C11 — Riesgo agregado](B50-C11.md) | 📝 ficha (por desarrollar) | B18, B41 |
-| [B50-C13 — Reservas](B50-C13.md) | 📝 ficha (por desarrollar) | B18, B41 |
-| [B50-C15 — Concentración](B50-C15.md) | 📝 ficha (por desarrollar) | B18, B41 |
-| [B50-C17 — Pruebas de estrés](B50-C17.md) | 📝 ficha (por desarrollar) | B18, B41 |
-| [B50-C19 — Protección del consumidor](B50-C19.md) | 📝 ficha (por desarrollar) | B18, B41 |
-| [B50-C21 — Ingresos brutos de juego y definiciones contables](B50-C21.md) | 📝 ficha (por desarrollar) | B18, B41 |
-| [B50-C22 — Premios devengados y pagados](B50-C22.md) | 📝 ficha (por desarrollar) | B18, B41 |
-| [B50-C23 — Pasivos por jackpots](B50-C23.md) | 📝 ficha (por desarrollar) | B18, B41 |
-| [B50-C24 — Flujos de caja y liquidez](B50-C24.md) | 📝 ficha (por desarrollar) | B18, B41 |
-| [B50-C25 — Costos tecnológicos y operativos](B50-C25.md) | 📝 ficha (por desarrollar) | B18, B41 |
-| [B50-C26 — Tributos por jurisdicción](B50-C26.md) | 📝 ficha (por desarrollar) | B18, B41 |
-| [B50-C27 — Riesgo de contraparte](B50-C27.md) | 📝 ficha (por desarrollar) | B18, B41 |
-| [B50-C28 — Concentración y correlación de premios](B50-C28.md) | 📝 ficha (por desarrollar) | B18, B41 |
-| [B50-C29 — Estimación de volatilidad de ingresos](B50-C29.md) | 📝 ficha (por desarrollar) | B18, B41 |
-| [B50-C30 — Escenarios de estrés](B50-C30.md) | 📝 ficha (por desarrollar) | B18, B41 |
-| [B50-C31 — Externalidades y costos sociales](B50-C31.md) | 📝 ficha (por desarrollar) | B18, B41 |
-| [B50-C32 — Auditoría financiera y límites del modelo](B50-C32.md) | 📝 ficha (por desarrollar) | B18, B41 |
+| [B50-C02 — Hold](B50-C02.md) | 📝 ficha (por desarrollar) | B18, B41 |
+| [B50-C03 — Ingresos brutos](B50-C03.md) | 📝 ficha (por desarrollar) | B18, B41 |
+| [B50-C04 — Costos](B50-C04.md) | 📝 ficha (por desarrollar) | B18, B41 |
+| [B50-C05 — Impuestos](B50-C05.md) | 📝 ficha (por desarrollar) | B18, B41 |
+| [B50-C06 — Riesgo agregado](B50-C06.md) | 📝 ficha (por desarrollar) | B18, B41 |
+| [B50-C07 — Reservas](B50-C07.md) | 📝 ficha (por desarrollar) | B18, B41 |
+| [B50-C08 — Concentración](B50-C08.md) | 📝 ficha (por desarrollar) | B18, B41 |
+| [B50-C09 — Pruebas de estrés](B50-C09.md) | 📝 ficha (por desarrollar) | B18, B41 |
+| [B50-C10 — Protección del consumidor](B50-C10.md) | 📝 ficha (por desarrollar) | B18, B41 |
+| [B50-C11 — Ingresos brutos de juego y definiciones contables](B50-C11.md) | 📝 ficha (por desarrollar) | B18, B41 |
+| [B50-C12 — Premios devengados y pagados](B50-C12.md) | 📝 ficha (por desarrollar) | B18, B41 |
+| [B50-C13 — Pasivos por jackpots](B50-C13.md) | 📝 ficha (por desarrollar) | B18, B41 |
+| [B50-C14 — Flujos de caja y liquidez](B50-C14.md) | 📝 ficha (por desarrollar) | B18, B41 |
+| [B50-C15 — Costos tecnológicos y operativos](B50-C15.md) | 📝 ficha (por desarrollar) | B18, B41 |
+| [B50-C16 — Tributos por jurisdicción](B50-C16.md) | 📝 ficha (por desarrollar) | B18, B41 |
+| [B50-C17 — Riesgo de contraparte](B50-C17.md) | 📝 ficha (por desarrollar) | B18, B41 |
+| [B50-C18 — Concentración y correlación de premios](B50-C18.md) | 📝 ficha (por desarrollar) | B18, B41 |
+| [B50-C19 — Estimación de volatilidad de ingresos](B50-C19.md) | 📝 ficha (por desarrollar) | B18, B41 |
+| [B50-C20 — Escenarios de estrés](B50-C20.md) | 📝 ficha (por desarrollar) | B18, B41 |
+| [B50-C21 — Externalidades y costos sociales](B50-C21.md) | 📝 ficha (por desarrollar) | B18, B41 |
+| [B50-C22 — Auditoría financiera y límites del modelo](B50-C22.md) | 📝 ficha (por desarrollar) | B18, B41 |
 <!-- clases:fin -->
 
 ## Clase por clase
@@ -154,7 +154,7 @@ Un ejemplo breve: si de 50 millones apostados la casa retiene 2,25 millones, su 
 
 Lo que más cuesta es resistir la tentación de comparar márgenes con bases distintas. Conecta con Hold, que es el margen observado, y con Costos e Impuestos, que explican por qué el margen bruto no es el beneficio.
 
-### B50-C03 — Hold
+### B50-C02 — Hold
 
 Responde a cuánto retuvo la casa en un periodo real, frente a cuánto esperaba retener la teoría. El hold es la fracción de lo apostado que se queda en la casa en un lapso concreto. La idea central es que el hold observado es una variable aleatoria, mientras que la ventaja teórica es un parámetro fijo del juego.
 
@@ -162,7 +162,7 @@ Un ejemplo breve: con una ventaja teórica de 4 % y 100.000 apuestas de una unid
 
 Cuesta aceptar que un hold bajo en un mes no prueba que algo falle. Conecta con Margen, con Estimación de volatilidad de ingresos y con Auditoría, donde se decide cuándo una desviación merece investigarse.
 
-### B50-C05 — Ingresos brutos
+### B50-C03 — Ingresos brutos
 
 La pregunta es qué se cuenta exactamente como ingreso de un juego. Los ingresos brutos de juego, llamados a menudo GGR por *gross gaming revenue*, son en esencia las apuestas menos los premios pagados. La idea central es que son un resultado antes de impuestos, costos y otros ajustes, y que por eso no son el beneficio.
 
@@ -170,7 +170,7 @@ Un ejemplo breve: 50 millones apostados y 47,75 millones devueltos dejan 2,25 mi
 
 Lo que cuesta es distinguir apuestas, ingresos brutos e ingresos netos, tres cifras muy distintas. Conecta con Margen y Hold, y se afina en la clase de definiciones contables, donde se ve que cada jurisdicción puede definir la base de forma algo diferente.
 
-### B50-C07 — Costos
+### B50-C04 — Costos
 
 Responde a qué hay que pagar para que el juego exista. Los costos son los recursos que consume el negocio: personal, tecnología, instalaciones, licencias, mercadeo y cumplimiento. La idea central es separar los costos fijos, que existen aunque no se juegue nada, de los variables, que crecen con la actividad.
 
@@ -178,7 +178,7 @@ Un ejemplo breve: si el costo operativo del mes es 900.000 y el de mercadeo es 4
 
 Cuesta ver que un costo fijo convierte un buen margen unitario en un resultado frágil. Conecta con Ingresos brutos y con Impuestos, y se amplía en Costos tecnológicos y operativos.
 
-### B50-C09 — Impuestos
+### B50-C05 — Impuestos
 
 La pregunta es cuánto de lo que gana la casa pertenece, por norma, a otra parte. Los impuestos y gravámenes del juego pueden calcularse sobre distintas bases, por ejemplo sobre los ingresos brutos o sobre lo apostado, y las tasas dependen de cada jurisdicción y de cada fecha. La idea central es que la base importa tanto como la tasa.
 
@@ -186,7 +186,7 @@ Un ejemplo breve y puramente ficticio: un gravamen del 15 % sobre 2,25 millones 
 
 Lo que cuesta es no asumir tasas universales: ninguna lo es. La clase enseña el método de lectura, no cifras. Conecta con Ingresos brutos y se desarrolla en Tributos por jurisdicción.
 
-### B50-C11 — Riesgo agregado
+### B50-C06 — Riesgo agregado
 
 Responde a qué pasa cuando se suman muchos juegos, mesas y jugadores. El riesgo agregado es la variabilidad del resultado total. La idea central es que la dispersión de una suma de resultados independientes crece más despacio que la suma misma: con n apuestas independientes, la desviación crece como la raíz de n, mientras que el esperado crece como n.
 
@@ -194,7 +194,7 @@ Un ejemplo breve: con 1.000 apuestas de un juego ficticio el esperado es 40 y la
 
 Cuesta recordar que ese efecto exige independencia, y que si los resultados se mueven juntos el ahorro de riesgo se pierde. Conecta con Hold, con Concentración y con Correlación de premios.
 
-### B50-C13 — Reservas
+### B50-C07 — Reservas
 
 La pregunta es cuánto dinero conviene tener apartado para cubrir lo que pueda salir mal. Una reserva es un colchón de recursos disponibles para absorber pérdidas o pagar obligaciones. La idea central es que su tamaño se elige a partir de un nivel de confianza y de una medida de dispersión, no a ojo.
 
@@ -202,7 +202,7 @@ Un ejemplo breve: si el resultado semanal tiene media 40.000 y desviación 5.448
 
 Cuesta aceptar que cubrir «casi siempre» no es cubrir «siempre». Conecta con Riesgo agregado, con Pruebas de estrés y con Flujos de caja y liquidez.
 
-### B50-C15 — Concentración
+### B50-C08 — Concentración
 
 Responde a cuánto depende el negocio de pocas piezas. La concentración mide si los ingresos o los riesgos se reparten entre muchos elementos o se amontonan en unos pocos. La idea central es que una cifra resumen, como el índice de Herfindahl-Hirschman (suma de los cuadrados de las cuotas), permite comparar situaciones distintas con un solo número.
 
@@ -210,7 +210,7 @@ Un ejemplo breve: con cinco juegos que aportan el 40, 25, 15, 10 y 10 % de los i
 
 Lo que cuesta es entender que el número de productos no es la diversificación real. Conecta con Riesgo agregado y con Concentración y correlación de premios.
 
-### B50-C17 — Pruebas de estrés
+### B50-C09 — Pruebas de estrés
 
 La pregunta es qué ocurre si sucede algo malo y plausible. Una prueba de estrés es un ejercicio de simulación o de cálculo en el que se fuerzan condiciones adversas para ver si el negocio aguanta. La idea central es que no predice el futuro: explora la fragilidad.
 
@@ -218,7 +218,7 @@ Un ejemplo breve: en un juego ficticio se espera acumular 26.000 en premios alto
 
 Cuesta elegir escenarios que no sean ni inofensivos ni absurdos. Conecta con Reservas, con Concentración y con Escenarios de estrés.
 
-### B50-C19 — Protección del consumidor
+### B50-C10 — Protección del consumidor
 
 Responde a qué obligaciones tiene el negocio hacia quienes juegan. La protección del consumidor reúne las reglas y prácticas que reducen daños: información clara, límites, autoexclusión, tratamiento honesto de los premios y reclamaciones. La idea central es que un negocio puede ser rentable y, a la vez, causar costos a otras personas, y que ambas cosas deben mirarse juntas.
 
@@ -226,7 +226,7 @@ Un ejemplo breve de análisis: si una medida reduce el gasto de un grupo reducid
 
 Cuesta no caer en una visión puramente comercial ni puramente moral: se pide describir. Conecta con Externalidades y costos sociales y con Auditoría.
 
-### B50-C21 — Ingresos brutos de juego y definiciones contables
+### B50-C11 — Ingresos brutos de juego y definiciones contables
 
 La pregunta es por qué dos informes pueden dar cifras diferentes de ingresos para el mismo mes. La respuesta está en las definiciones: qué se resta, qué se difiere, cuándo se reconoce un ingreso y cómo se tratan bonos, jackpots y comisiones. La idea central es que cada cifra viene con una definición, y que sin ella no puede compararse.
 
@@ -234,7 +234,7 @@ Un ejemplo breve: si un bono de 100.000 se otorga a los jugadores, una definici�
 
 Lo que cuesta es aceptar que no existe una definición universal. Hay que leer la norma contable o regulatoria aplicable y su fecha. Conecta con Ingresos brutos y con Premios devengados y pagados.
 
-### B50-C22 — Premios devengados y pagados
+### B50-C12 — Premios devengados y pagados
 
 Responde a la diferencia entre deber un premio y haberlo pagado. Un premio devengado es el que ya se ganó y se reconoce como obligación; el pagado es el que salió de caja. La idea central es que el momento del reconocimiento y el momento del pago pueden separarse, sobre todo en premios grandes o pagados en cuotas.
 
@@ -242,7 +242,7 @@ Un ejemplo breve: un premio ficticio de un millón, pagadero en veinte cuotas ig
 
 Cuesta separar «contabilidad» de «caja». Conecta con Ingresos brutos de juego y definiciones contables, con Pasivos por jackpots y con Flujos de caja y liquidez.
 
-### B50-C23 — Pasivos por jackpots
+### B50-C13 — Pasivos por jackpots
 
 La pregunta es qué debe la casa cuando hay un premio progresivo en marcha. Un jackpot progresivo crece con una parte de cada apuesta. Ese dinero ya no es de la casa: es una obligación futura. La idea central es que la contribución a un jackpot se registra como pasivo, no como ganancia.
 
@@ -250,7 +250,7 @@ Un ejemplo breve: si el saldo inicial es 400.000, las contribuciones del mes son
 
 Lo que cuesta es no tratar el pozo como un ingreso. Conecta con Premios devengados y pagados, con Reservas y con Flujos de caja y liquidez.
 
-### B50-C24 — Flujos de caja y liquidez
+### B50-C14 — Flujos de caja y liquidez
 
 Responde a si hay dinero disponible cuando hay que pagar. Un negocio puede tener ganancias en el papel y quedarse sin caja, y ese es precisamente el riesgo de liquidez. La idea central es distinguir el resultado contable del flujo de efectivo y mirar cuándo entra y cuándo sale cada importe.
 
@@ -258,7 +258,7 @@ Un ejemplo breve: un premio mayor que debe pagarse en cinco días, con caja libr
 
 Cuesta recordar que los premios pueden llegar de golpe. Conecta con Reservas, Pasivos por jackpots y Riesgo de contraparte.
 
-### B50-C25 — Costos tecnológicos y operativos
+### B50-C15 — Costos tecnológicos y operativos
 
 La pregunta es qué cuestan la plataforma, la seguridad y la operación. Incluye servidores, licencias de software, auditorías técnicas, atención al cliente y cumplimiento. La idea central es que son costos en buena parte fijos, y que el volumen necesario para cubrirlos se calcula con un punto de equilibrio.
 
@@ -266,7 +266,7 @@ Un ejemplo breve: si el costo operativo mensual es 900.000 y el margen bruto es 
 
 Cuesta pensar en el costo por apuesta en vez del costo total. Conecta con Costos y con Estimación de volatilidad de ingresos.
 
-### B50-C26 — Tributos por jurisdicción
+### B50-C16 — Tributos por jurisdicción
 
 Responde a cómo cambia el resultado según dónde se opere. Las bases, las tasas, las exenciones y las obligaciones de informar difieren entre países, regiones y fechas. La idea central es que la comparación entre jurisdicciones exige llevar todo a una misma base antes de hablar de cuál «cobra más».
 
@@ -274,7 +274,7 @@ Un ejemplo breve de método: dos regímenes ficticios, uno del 10 % sobre apuest
 
 Cuesta resistirse a comparar tasas sin bases. La clase no entrega cifras reales: enseña a leer la fuente primaria. Conecta con Impuestos y con Definiciones contables.
 
-### B50-C27 — Riesgo de contraparte
+### B50-C17 — Riesgo de contraparte
 
 La pregunta es qué pasa si quien debe pagarte, o a quien debes pagar, no cumple. Riesgo de contraparte es la posibilidad de que la otra parte de un contrato incumpla. En este contexto incluye proveedores de plataforma, procesadores de pago y quienes mantienen fondos de jugadores.
 
@@ -282,7 +282,7 @@ Un ejemplo breve: si un procesador retiene 300.000 de fondos pendientes y quiebr
 
 Lo que cuesta es notar riesgos que no aparecen en el juego, sino en la cañería que lo rodea. Conecta con Concentración y con Flujos de caja y liquidez.
 
-### B50-C28 — Concentración y correlación de premios
+### B50-C18 — Concentración y correlación de premios
 
 Responde a si los premios grandes pueden llegar juntos. Dos juegos pueden tener premios independientes o pueden depender de un mismo evento. La idea central es que la dispersión de una suma depende de la correlación, que es una medida de cuánto se mueven dos cantidades a la vez.
 
@@ -290,7 +290,7 @@ Un ejemplo breve: dos juegos con desviación 1.000 cada uno. Si son independient
 
 Cuesta ver la correlación escondida, por ejemplo un jackpot compartido entre varios locales. Conecta con Riesgo agregado, Concentración y Pruebas de estrés.
 
-### B50-C29 — Estimación de volatilidad de ingresos
+### B50-C19 — Estimación de volatilidad de ingresos
 
 La pregunta es cuánto varían los ingresos de un mes a otro y cómo medirlo con pocos datos. La volatilidad se resume con la desviación típica y con el coeficiente de variación, que es la desviación dividida entre la media. La idea central es que con pocos periodos la estimación misma es incierta.
 
@@ -298,7 +298,7 @@ Un ejemplo breve: seis meses ficticios con ingresos brutos de 2,10, 2,35, 1,90, 
 
 Cuesta aceptar que la volatilidad histórica no garantiza la futura. Conecta con Hold, Riesgo agregado y Escenarios de estrés.
 
-### B50-C30 — Escenarios de estrés
+### B50-C20 — Escenarios de estrés
 
 Responde a cómo diseñar casos adversos con método. Un escenario de estrés combina supuestos coherentes, por ejemplo una racha de premios altos junto con una caída de volumen y un aumento de costos. La idea central es que los escenarios deben ser plausibles, trazables y comparables.
 
@@ -306,7 +306,7 @@ Un ejemplo breve: partiendo de un resultado esperado de 4.000, un escenario a do
 
 Cuesta no diseñar escenarios para «aprobar». Conecta con Pruebas de estrés, Reservas y Auditoría.
 
-### B50-C31 — Externalidades y costos sociales
+### B50-C21 — Externalidades y costos sociales
 
 La pregunta es qué costos del juego no pagan quienes lo organizan. Una externalidad es un efecto sobre terceros que no queda reflejado en el precio. En el juego pueden incluir costos sanitarios, familiares o laborales. La idea central es que medirlos es difícil y que los estudios disponibles discrepan.
 
@@ -314,7 +314,7 @@ Un ejemplo breve de análisis: se compara la recaudación ficticia de un gravame
 
 Cuesta separar lo medible de lo opinable. Conecta con Protección del consumidor y Auditoría.
 
-### B50-C32 — Auditoría financiera y límites del modelo
+### B50-C22 — Auditoría financiera y límites del modelo
 
 Responde a cómo se verifica que las cuentas dicen lo que dicen y hasta dónde llegan los modelos. Una auditoría contrasta registros con evidencia, y un modelo siempre simplifica. La idea central es que toda cifra del bloque debe llevar sus supuestos, su base y su margen de error.
 
@@ -556,7 +556,7 @@ El tercer acto baja al detalle contable y financiero. Las definiciones contables
 
 El cuarto acto es el de los límites. La volatilidad y los escenarios de estrés miden lo incierto. El riesgo de contraparte recuerda que hay otras partes involucradas. Las externalidades y la protección del consumidor recuerdan que hay personas. La auditoría recuerda que todo número debe poder justificarse.
 
-Un ejemplo del hilo: el hold de la clase C03 se convierte en el ingreso bruto de C05, que alimenta la volatilidad de C29, que se estresa en C30 y se audita en C32. Es la misma cifra vista en cinco momentos distintos.
+Un ejemplo del hilo: el hold de la clase C02 se convierte en el ingreso bruto de C03, que alimenta la volatilidad de C19, que se estresa en C20 y se audita en C22. Es la misma cifra vista en cinco momentos distintos.
 
 ## Debates abiertos y límites
 

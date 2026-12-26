@@ -41,7 +41,7 @@ Tampoco es un manual jurídico. Las reglas de los fondos comunes cambian de un p
 
 El bloque tiene veintidós clases. Las primeras diez construyen las ideas centrales: el modelo parimutuel, los fondos, la liquidez, la concentración, la información pública, la eficiencia, las comisiones, los riesgos, las reglas comparadas y la integridad deportiva. Las otras doce profundizan y conectan: cómo se liquida un fondo, cómo se leen las deducciones y la normativa, qué pasa con los premios compartidos, cómo se interpreta la información agregada en el tiempo, en qué se distingue de las cuotas fijas, qué efecto tienen los retiros, cómo se mide la concentración, cuándo tiene sentido hablar de eficiencia, cómo se auditan la transparencia y el bienestar, y cómo se comparan mercados históricos.
 
-Una advertencia honesta sobre el estado del trabajo. El temario de las veintidós clases está revisado, pero ninguna clase de este bloque está desarrollada todavía. En todo el programa, solo cinco clases del bloque B01 (C01, C03, C05, C07 y C09) lo están. Lo que lees aquí es una guía de estudio: explica qué se aprenderá, en qué orden y por qué, con ejemplos calculados para que las ideas queden claras. Las clases de B54 son fichas por desarrollar, y nada de este documento debe entenderse como una clase terminada o revisada por una persona independiente.
+Una advertencia honesta sobre el estado del trabajo. El temario de las veintidós clases está revisado, pero ninguna clase de este bloque está desarrollada todavía. En todo el programa, solo cinco clases del bloque B01 (C01, C02, C03, C04 y C05) lo están. Lo que lees aquí es una guía de estudio: explica qué se aprenderá, en qué orden y por qué, con ejemplos calculados para que las ideas queden claras. Las clases de B54 son fichas por desarrollar, y nada de este documento debe entenderse como una clase terminada o revisada por una persona independiente.
 
 ## Por qué está en ese lugar de la ruta
 
@@ -111,7 +111,7 @@ La segunda figura muestra un fenómeno que sorprende a casi todo el mundo la pri
 
 ![Pagos por unidad de cinco caballos ficticios antes y después de dinero tardío en uno de ellos](../../assets/diagrams/B54/02-pagos-antes-y-despues.svg)
 
-Un detalle sobre la numeración. Las clases de la primera fase avanzan de dos en dos, desde C01 hasta C19, y las de la segunda fase avanzan de uno en uno, desde C21 hasta C32. Es una herencia del programa y no indica dificultad. Lo que manda es la secuencia de estudio que sigue el mapa, que va de las ideas centrales a las aplicaciones.
+Las clases se numeran de forma consecutiva, de C01 a C22, en el mismo orden en que se estudian.
 
 Si quisieras reducir el bloque a una sola línea, sería esta: un fondo común convierte las decisiones de muchas personas en un precio, y estudiarlo es aprender a leer ese precio con sus límites. Todo lo demás son variaciones y refinamientos de esa frase.
 
@@ -121,27 +121,27 @@ Si quisieras reducir el bloque a una sola línea, sería esta: un fondo común c
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
 | [B54-C01 — Parimutuel](B54-C01.md) | 📝 ficha (por desarrollar) | B51, B61 |
-| [B54-C03 — Pools](B54-C03.md) | 📝 ficha (por desarrollar) | B51, B61 |
-| [B54-C05 — Liquidez](B54-C05.md) | 📝 ficha (por desarrollar) | B51, B61 |
-| [B54-C07 — Concentración](B54-C07.md) | 📝 ficha (por desarrollar) | B51, B61 |
-| [B54-C09 — Información pública](B54-C09.md) | 📝 ficha (por desarrollar) | B51, B61 |
-| [B54-C11 — Eficiencia](B54-C11.md) | 📝 ficha (por desarrollar) | B51, B61 |
-| [B54-C13 — Comisiones](B54-C13.md) | 📝 ficha (por desarrollar) | B51, B61 |
-| [B54-C15 — Riesgos de mercado](B54-C15.md) | 📝 ficha (por desarrollar) | B51, B61 |
-| [B54-C17 — Reglas comparadas](B54-C17.md) | 📝 ficha (por desarrollar) | B51, B61 |
-| [B54-C19 — Integridad deportiva](B54-C19.md) | 📝 ficha (por desarrollar) | B51, B61 |
-| [B54-C21 — Estructura de pools y liquidación](B54-C21.md) | 📝 ficha (por desarrollar) | B51, B61 |
-| [B54-C22 — Deducciones y normativa](B54-C22.md) | 📝 ficha (por desarrollar) | B51, B61 |
-| [B54-C23 — Premios compartidos en fondos comunes](B54-C23.md) | 📝 ficha (por desarrollar) | B51, B61 |
-| [B54-C24 — Información agregada y temporalidad](B54-C24.md) | 📝 ficha (por desarrollar) | B51, B61 |
-| [B54-C25 — Diferencias entre parimutuel y cuotas fijas](B54-C25.md) | 📝 ficha (por desarrollar) | B51, B61 |
-| [B54-C26 — Impacto de retiros y anulaciones](B54-C26.md) | 📝 ficha (por desarrollar) | B51, B61 |
-| [B54-C27 — Riesgo de concentración](B54-C27.md) | 📝 ficha (por desarrollar) | B51, B61 |
-| [B54-C28 — Eficiencia informacional como hipótesis](B54-C28.md) | 📝 ficha (por desarrollar) | B51, B61 |
-| [B54-C29 — Liquidez y cambios de estimaciones](B54-C29.md) | 📝 ficha (por desarrollar) | B51, B61 |
-| [B54-C30 — Auditoría de transparencia](B54-C30.md) | 📝 ficha (por desarrollar) | B51, B61 |
-| [B54-C31 — Bienestar y ética de la industria](B54-C31.md) | 📝 ficha (por desarrollar) | B51, B61 |
-| [B54-C32 — Comparación de mercados históricos](B54-C32.md) | 📝 ficha (por desarrollar) | B51, B61 |
+| [B54-C02 — Pools](B54-C02.md) | 📝 ficha (por desarrollar) | B51, B61 |
+| [B54-C03 — Liquidez](B54-C03.md) | 📝 ficha (por desarrollar) | B51, B61 |
+| [B54-C04 — Concentración](B54-C04.md) | 📝 ficha (por desarrollar) | B51, B61 |
+| [B54-C05 — Información pública](B54-C05.md) | 📝 ficha (por desarrollar) | B51, B61 |
+| [B54-C06 — Eficiencia](B54-C06.md) | 📝 ficha (por desarrollar) | B51, B61 |
+| [B54-C07 — Comisiones](B54-C07.md) | 📝 ficha (por desarrollar) | B51, B61 |
+| [B54-C08 — Riesgos de mercado](B54-C08.md) | 📝 ficha (por desarrollar) | B51, B61 |
+| [B54-C09 — Reglas comparadas](B54-C09.md) | 📝 ficha (por desarrollar) | B51, B61 |
+| [B54-C10 — Integridad deportiva](B54-C10.md) | 📝 ficha (por desarrollar) | B51, B61 |
+| [B54-C11 — Estructura de pools y liquidación](B54-C11.md) | 📝 ficha (por desarrollar) | B51, B61 |
+| [B54-C12 — Deducciones y normativa](B54-C12.md) | 📝 ficha (por desarrollar) | B51, B61 |
+| [B54-C13 — Premios compartidos en fondos comunes](B54-C13.md) | 📝 ficha (por desarrollar) | B51, B61 |
+| [B54-C14 — Información agregada y temporalidad](B54-C14.md) | 📝 ficha (por desarrollar) | B51, B61 |
+| [B54-C15 — Diferencias entre parimutuel y cuotas fijas](B54-C15.md) | 📝 ficha (por desarrollar) | B51, B61 |
+| [B54-C16 — Impacto de retiros y anulaciones](B54-C16.md) | 📝 ficha (por desarrollar) | B51, B61 |
+| [B54-C17 — Riesgo de concentración](B54-C17.md) | 📝 ficha (por desarrollar) | B51, B61 |
+| [B54-C18 — Eficiencia informacional como hipótesis](B54-C18.md) | 📝 ficha (por desarrollar) | B51, B61 |
+| [B54-C19 — Liquidez y cambios de estimaciones](B54-C19.md) | 📝 ficha (por desarrollar) | B51, B61 |
+| [B54-C20 — Auditoría de transparencia](B54-C20.md) | 📝 ficha (por desarrollar) | B51, B61 |
+| [B54-C21 — Bienestar y ética de la industria](B54-C21.md) | 📝 ficha (por desarrollar) | B51, B61 |
+| [B54-C22 — Comparación de mercados históricos](B54-C22.md) | 📝 ficha (por desarrollar) | B51, B61 |
 <!-- clases:fin -->
 
 ## Clase por clase
@@ -154,127 +154,127 @@ La pregunta de esta clase es cómo puede haber un mercado en el que nadie fija e
 
 Un ejemplo breve. Si en un fondo de cien unidades se retiran quince y el caballo ganador concentraba veinte unidades de apuestas, cada unidad apostada a ese caballo recibe ochenta y cinco entre veinte, es decir, cuatro coma veinticinco. Lo que más cuesta es aceptar que el pago no se conoce hasta que el mercado cierra. Conecta con Pools, que describe el fondo con detalle, y con Diferencias entre parimutuel y cuotas fijas, que lo contrasta con otro sistema.
 
-### B54-C03 — Pools
+### B54-C02 — Pools
 
 Aquí se responde a qué es exactamente un pool y qué tipos hay. Un pool es un fondo separado: cada tipo de apuesta tiene el suyo, y el dinero de uno no se mezcla con el de otro. La apuesta a ganador, la de colocado o las que exigen acertar varios resultados son fondos distintos, con reglas de reparto propias.
 
 Un ejemplo: si hay cuatro caballos y la apuesta pide acertar los dos primeros en orden, hay doce combinaciones posibles, porque el primero se elige entre cuatro y el segundo entre tres. Cuantas más combinaciones, más se reparte el dinero en trozos pequeños y más difícil es que alguna combinación concentre mucha gente. La clase enseña a distinguir fondos, a leer sus nombres y a no mezclar cifras de fondos distintos. Cuesta tender a pensar que «el fondo» es uno solo. Se conecta con Liquidez y con Estructura de pools y liquidación.
 
-### B54-C05 — Liquidez
+### B54-C03 — Liquidez
 
 La pregunta es cuánto dinero hay en el fondo y por qué eso importa. La liquidez, en este contexto, es la profundidad del fondo: con mucho dinero, una apuesta nueva apenas mueve los pagos; con poco, los mueve mucho. Es una propiedad del mercado, no de un caballo.
 
 Piensa en una piscina. Si echas un cubo de agua en una piscina olímpica, el nivel no cambia; si lo echas en una bañera, se desborda. En un fondo pequeño, una sola apuesta puede transformar el pago que ella misma recibiría. La analogía tiene un límite: el agua no tiene opiniones, y el dinero de un fondo sí refleja decisiones de personas. Cuesta separar liquidez de popularidad. Se conecta con Concentración y con Liquidez y cambios de estimaciones.
 
-### B54-C07 — Concentración
+### B54-C04 — Concentración
 
 Esta clase pregunta cómo se reparte el dinero entre las opciones y qué consecuencias tiene que se junte en pocas. Concentración significa que unas pocas opciones, o unas pocas personas, acaparan una parte grande del fondo. Se puede medir con índices sencillos, por ejemplo sumando los cuadrados de las proporciones de cada opción.
 
 Con cinco caballos ficticios que reciben el treinta, veinticinco, veinte, quince y diez por ciento del dinero, esa suma de cuadrados vale cero coma doscientos veinticinco. Si todo el dinero estuviera en un solo caballo valdría uno; si estuviera repartido por igual entre cinco valdría cero coma dos. La clase explica qué dice y qué no dice ese número. Cuesta confundir concentración de dinero con probabilidad de ganar. Conecta con Riesgos de mercado y con Riesgo de concentración.
 
-### B54-C09 — Información pública
+### B54-C05 — Información pública
 
 La pregunta es qué datos se publican durante el mercado y cómo leerlos. En un sistema de fondos comunes suele mostrarse, mientras se apuesta, una estimación del pago. Esa cifra es información pública: cualquiera la ve y puede reaccionar a ella, y al reaccionar la cambia.
 
 La idea central es que esa cifra es una fotografía parcial. Resume lo que se ha apostado hasta ese instante y no lo que se apostará después. Un ejemplo: una estimación que baja de ocho a cuatro puede significar que entró mucho dinero o que el fondo creció en otra parte. La clase enseña a preguntar quién publica, cada cuánto y con qué retraso. Cuesta tratar una estimación como un resultado. Se conecta con Eficiencia y con Información agregada y temporalidad.
 
-### B54-C11 — Eficiencia
+### B54-C06 — Eficiencia
 
 Aquí se responde a qué quiere decir que un mercado sea eficiente. La idea intuitiva es que los precios ya incorporan la información disponible, de modo que nadie puede obtener ventaja sistemática solo con esos datos. Es una idea que se propuso para los mercados financieros y que se discute mucho.
 
 Un ejemplo de razonamiento: si el dinero apostado en cada caballo reflejara fielmente su probabilidad real de ganar, cualquier caballo devolvería lo mismo en promedio, y esa devolución sería lo que queda tras la deducción, no más. La clase estudia qué habría que observar para sostener o refutar eso y por qué es tan difícil de comprobar. Cuesta distinguir «eficiente» de «justo» o de «rentable». Conecta con Eficiencia informacional como hipótesis y con Comisiones.
 
-### B54-C13 — Comisiones
+### B54-C07 — Comisiones
 
 La pregunta es cuánto se queda el sistema antes de repartir y cómo afecta eso a los participantes. La comisión, o deducción, es la parte del fondo que se retira. Es la diferencia entre lo que entra y lo que se reparte, y es el motivo por el que, en conjunto, los participantes reciben menos de lo que ponen.
 
 Con una deducción ficticia del quince por ciento, el conjunto de apostantes recupera como máximo el ochenta y cinco por ciento de lo apostado, y eso antes de cualquier otro efecto. Si el dinero se reinvierte dos veces en fondos con esa misma deducción, el factor es cero coma ochenta y cinco al cuadrado, es decir, cerca del setenta y dos por ciento. La clase calcula, compara y evita afirmar tasas reales sin fuente. Cuesta ver cómo se acumula. Conecta con Deducciones y normativa.
 
-### B54-C15 — Riesgos de mercado
+### B54-C08 — Riesgos de mercado
 
 Esta clase pregunta qué puede salir mal, y para quién, en un mercado de fondos comunes. Hay riesgos para el participante, como pagos que bajan antes del cierre, fondos tan pequeños que se mueven con cualquier apuesta o errores de interpretación. Hay riesgos para el sistema, como la falta de transparencia o los conflictos de interés.
 
 La idea central es clasificar los riesgos antes de medirlos: de información, de liquidez, de operación, de integridad y de conducta. Un ejemplo: un participante que decide mirando una estimación temprana asume un riesgo de información, porque esa cifra cambiará. Cuesta mezclar riesgo con incertidumbre en el sentido vulgar. Conecta con Liquidez, con Concentración y con Integridad deportiva.
 
-### B54-C17 — Reglas comparadas
+### B54-C09 — Reglas comparadas
 
 La pregunta es en qué se parecen y en qué se diferencian las reglas de distintos mercados. Las reglas definen cuánto se deduce, cómo se redondean los pagos, qué ocurre en un empate, qué se hace con un caballo retirado y cuándo cierra el mercado. Dos fondos que parecen iguales pueden dar pagos distintos por reglas distintas.
 
 La clase enseña un método: construir una tabla de reglas con una fila por regla y una columna por mercado, y rellenarla solo con lo que consta en la fuente primaria. Las celdas que no se pudieron verificar se rotulan como tales. Cuesta resistir la tentación de rellenar con lo que «seguro es así». Conecta con Deducciones y normativa y con Comparación de mercados históricos.
 
-### B54-C19 — Integridad deportiva
+### B54-C10 — Integridad deportiva
 
 Aquí se pregunta qué ocurre cuando el resultado de una carrera no es limpio y cómo se protege un mercado de eso. La integridad deportiva abarca la honestidad de las competiciones y de los datos que las rodean. Un mercado que paga según el resultado depende por completo de que el resultado sea legítimo.
 
 La clase estudia conceptos, no casos: qué indicios podrían sugerir irregularidades, qué mecanismos de control existen en general y por qué un movimiento extraño de dinero no prueba nada por sí solo. Un ejemplo de método: separar el hecho observado, la hipótesis que lo explicaría y las explicaciones alternativas inocentes. Cuesta acusar sin pruebas. Conecta con Riesgos de mercado y con Auditoría de transparencia.
 
-### B54-C21 — Estructura de pools y liquidación
+### B54-C11 — Estructura de pools y liquidación
 
 La pregunta es cómo se pasa de las apuestas al pago concreto, paso a paso. La liquidación es el cálculo final: se cierra el fondo, se resta la deducción, se identifican los boletos ganadores, se divide y se redondea según la regla del mercado. Cada paso puede producir diferencias pequeñas.
 
 Un ejemplo: si el cálculo da cuatro coma veinticinco por unidad y la regla paga siempre en múltiplos de cero coma diez hacia abajo, se paga cuatro coma dos, y la diferencia se queda en el sistema o se acumula según lo que diga la norma. La clase enseña a seguir el flujo completo y a detectar dónde se pierden centavos. Cuesta ignorar el redondeo. Conecta con Pools y con Impacto de retiros y anulaciones.
 
-### B54-C22 — Deducciones y normativa
+### B54-C12 — Deducciones y normativa
 
 Esta clase pregunta cómo se lee una norma que fija deducciones y qué destino tiene el dinero deducido. La deducción puede estar compuesta de varias partes, y cada una tiene un destino distinto, según el texto vigente. Leer bien una norma es una habilidad en sí misma.
 
 La idea central es un método: identificar el texto, su fecha, su ámbito, lo que dice literalmente y lo que se interpreta. Un ejemplo: dos reglas que hablan de «deducción» pueden referirse una al fondo total y otra solo a la parte ganadora, lo que cambia el cálculo. Las cifras reales no se afirman aquí; deben consultarse en fuente primaria y vigente. Cuesta trabajar con lenguaje legal. Conecta con Comisiones.
 
-### B54-C23 — Premios compartidos en fondos comunes
+### B54-C13 — Premios compartidos en fondos comunes
 
 La pregunta es qué pasa cuando hay más de un ganador o cuando nadie acierta. Un premio compartido aparece cuando varios boletos tienen derecho al mismo reparto: se divide el fondo entre todos. Si nadie acierta, la regla puede devolver el fondo, acumularlo o repartirlo de otra forma.
 
 Con un empate en la primera posición entre dos caballos ficticios, la regla puede repartir el fondo neto en dos mitades, una por caballo. Con el fondo de ochenta y cinco mil, cada mitad es cuarenta y dos mil quinientos, y el pago por unidad depende del dinero que había en cada uno: uno coma cuarenta y dos para uno y uno coma setenta para el otro, en el ejemplo. La clase enseña a preguntar siempre qué dice la regla. Cuesta suponer una regla universal. Conecta con Estructura de pools y liquidación.
 
-### B54-C24 — Información agregada y temporalidad
+### B54-C14 — Información agregada y temporalidad
 
 Esta clase pregunta cómo cambia lo que se ve a lo largo del tiempo y qué se puede concluir de una serie de fotografías. La información agregada es la suma de lo que hacen todos, no lo que sabe cada uno. La temporalidad recuerda que lo agregado cambia hasta el cierre.
 
 Un ejemplo: tres fotografías de la estimación de un mismo caballo, a una hora, media hora y al cierre, pueden mostrar una caída que se detiene, un salto brusco o una trayectoria suave. Interpretarlas exige saber cuándo se publicaron y qué incluían. La clase propone registrar siempre hora y fondo asociado. Cuesta atribuir intención a un cambio. Conecta con Información pública y con Liquidez y cambios de estimaciones.
 
-### B54-C25 — Diferencias entre parimutuel y cuotas fijas
+### B54-C15 — Diferencias entre parimutuel y cuotas fijas
 
 La pregunta es qué distingue, en lo esencial, un fondo común de una oferta de cuotas fijas. En el primero, el pago final depende de lo que apueste el conjunto y el organizador cobra una deducción. En el segundo, el pago se acuerda al apostar y el organizador asume el riesgo del resultado, con un margen incorporado en las cuotas.
 
 Un ejemplo numérico: si las cuotas decimales de cinco caballos fueran 2,5, 3,2, 4,0, 5,5 y 8,0, la suma de sus inversos, es decir, de las probabilidades implícitas, sería cerca de 1,27. El exceso sobre uno es el margen. En el fondo común, la deducción hace un papel análogo, pero el pago no está garantizado. Cuesta no confundir ambos. Conecta con Parimutuel y con Reglas comparadas.
 
-### B54-C26 — Impacto de retiros y anulaciones
+### B54-C16 — Impacto de retiros y anulaciones
 
 Aquí se pregunta qué pasa con el fondo cuando un caballo se retira o una apuesta se anula. Un retiro puede provocar la devolución del dinero apostado a ese caballo y el recálculo del fondo restante. Una anulación elimina boletos y cambia los totales.
 
 Con el ejemplo de cinco caballos, si se retira el caballo D y se devuelven sus quince mil, el fondo baja a ochenta y cinco mil, el neto a setenta y dos mil doscientos cincuenta y el pago del caballo E pasa de ocho coma cinco a siete coma veinticinco. La clase estudia cómo se recalculan los pagos y por qué el orden de los hechos importa. Cuesta aceptar que un hecho previo a la carrera cambie los números. Conecta con Estructura de pools y liquidación y con Reglas comparadas.
 
-### B54-C27 — Riesgo de concentración
+### B54-C17 — Riesgo de concentración
 
 La pregunta es cuándo la concentración se convierte en un problema. Un fondo con mucho dinero en una sola opción es más sensible a que ese resultado ocurra o no, y un fondo donde una persona aporta una parte muy grande depende de esa persona. La clase distingue concentración por opción, por participante y por canal.
 
 Un ejemplo: si en un fondo de mil unidades un solo participante pone cuatrocientas en un caballo, su apuesta mueve el pago que él mismo recibirá. La clase propone indicadores simples, como la parte del mayor aportante, y explica sus límites. Cuesta pasar de describir a juzgar. Conecta con Concentración, con Liquidez y con Riesgos de mercado.
 
-### B54-C28 — Eficiencia informacional como hipótesis
+### B54-C18 — Eficiencia informacional como hipótesis
 
 Esta clase pregunta si se puede probar que un mercado es eficiente y qué pruebas serían convincentes. La eficiencia informacional es una hipótesis: una afirmación que se puede contrastar con datos, no un hecho garantizado. Contrastarla exige muchas carreras, buena calidad de datos y cuidado con los sesgos.
 
 La idea central es que una regularidad vista en pocos datos puede ser azar. Un ejemplo: si en veinte carreras un tipo de caballo pagó más de lo esperado, eso es compatible con la casualidad, y la clase muestra cómo cuantificar esa compatibilidad. Cuesta aceptar que no haber encontrado ventaja no demuestra eficiencia. Conecta con Eficiencia y con Información agregada y temporalidad.
 
-### B54-C29 — Liquidez y cambios de estimaciones
+### B54-C19 — Liquidez y cambios de estimaciones
 
 La pregunta es cuánto se mueven las estimaciones de pago según la profundidad del fondo. Con un fondo grande, una apuesta mediana cambia poco el pago; con un fondo pequeño, lo cambia mucho. Eso se puede cuantificar con un cálculo directo del pago antes y después.
 
 Con un fondo de mil unidades, quince por ciento de deducción y trescientas unidades en un caballo, el pago es dos coma ochenta y tres. Si se añaden doscientas a ese mismo caballo, el fondo pasa a mil doscientas, el caballo a quinientas y el pago cae a dos coma cero cuatro. La clase relaciona tamaño de apuesta, tamaño de fondo y variación del pago. Cuesta ver el efecto propio. Conecta con Liquidez y con Información pública.
 
-### B54-C30 — Auditoría de transparencia
+### B54-C20 — Auditoría de transparencia
 
 La pregunta es cómo comprobar que un mercado informa lo que dice informar. Auditar la transparencia es revisar qué datos se publican, con qué frecuencia, con qué detalle y si permiten reconstruir el cálculo del pago. Un mercado es más transparente cuanto más se puede verificar desde fuera.
 
 La clase propone una lista de comprobación: ¿se publican los totales por fondo?, ¿se explica la deducción?, ¿se documentan los cambios de regla?, ¿se pueden reproducir los pagos? Un ejemplo: con los totales y la deducción publicados, cualquiera puede recalcular un pago y comprobarlo. Cuesta separar «publica mucho» de «publica lo relevante». Conecta con Integridad deportiva y con Bienestar y ética.
 
-### B54-C31 — Bienestar y ética de la industria
+### B54-C21 — Bienestar y ética de la industria
 
 Aquí se pregunta qué responsabilidades tiene la industria y cómo se mide el efecto sobre las personas. Bienestar significa mirar el daño posible: pérdidas que superan lo razonable, conductas de juego problemático y publicidad que exagera. La ética obliga a hablar de ello con franqueza.
 
 La clase no ofrece consejos personalizados ni de apuesta. Estudia conceptos como juego responsable, límites, información clara y protección de personas vulnerables, y enseña a distinguir lo que una norma exige de lo que una empresa decide hacer por voluntad propia. Cuesta evitar el tono moralista y también el tono complaciente. Conecta con Auditoría de transparencia y con Riesgos de mercado.
 
-### B54-C32 — Comparación de mercados históricos
+### B54-C22 — Comparación de mercados históricos
 
 La última clase pregunta cómo comparar mercados de épocas o lugares distintos sin caer en anacronismos. Comparar exige definir qué se compara, con qué datos y bajo qué reglas. Un mercado de hace décadas operaba con otra tecnología, otras reglas y otra información disponible.
 

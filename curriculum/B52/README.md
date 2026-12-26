@@ -111,7 +111,7 @@ La segunda figura trata del tiempo. Es la imagen de la idea más delicada del bl
 
 La flecha roja de la figura muestra la fuga: información del futuro que se cuela en el pasado. En los dos recuadros de abajo se compara una variable construida bien, con las tres carreras anteriores, y otra construida mal, que incluye la propia carrera. Volveremos a esto con números en los ejemplos guiados. Por ahora quédate con la imagen: el tiempo corre en un solo sentido, y los datos tienen que respetarlo.
 
-Fíjate también en un detalle de numeración. Las clases de la primera fase avanzan de dos en dos en su identificador (C01, C03, C05 y así hasta C19), mientras que las de la segunda avanzan de uno en uno (C21 a C34). Es una herencia de la numeración del programa y no indica dificultad. Lo que manda es la secuencia de estudio, que es la que sigue la tabla de clases.
+Las clases se numeran de forma consecutiva, de C01 a C24, en el mismo orden en que se estudian.
 
 ## Las clases
 
@@ -119,29 +119,29 @@ Fíjate también en un detalle de numeración. Las clases de la primera fase ava
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
 | [B52-C01 — Identificadores](B52-C01.md) | 📝 ficha (por desarrollar) | B21, B51, B72 |
-| [B52-C03 — Historial](B52-C03.md) | 📝 ficha (por desarrollar) | B21, B51, B72 |
-| [B52-C05 — Variables temporales](B52-C05.md) | 📝 ficha (por desarrollar) | B21, B51, B72 |
-| [B52-C07 — Ausentes](B52-C07.md) | 📝 ficha (por desarrollar) | B21, B51, B72 |
-| [B52-C09 — Datos censurados](B52-C09.md) | 📝 ficha (por desarrollar) | B21, B51, B72 |
-| [B52-C11 — Calidad](B52-C11.md) | 📝 ficha (por desarrollar) | B21, B51, B72 |
-| [B52-C13 — Deriva](B52-C13.md) | 📝 ficha (por desarrollar) | B21, B51, B72 |
-| [B52-C15 — Sesgo de selección](B52-C15.md) | 📝 ficha (por desarrollar) | B21, B51, B72 |
-| [B52-C17 — Licencias](B52-C17.md) | 📝 ficha (por desarrollar) | B21, B51, B72 |
-| [B52-C19 — Datasets sintéticos](B52-C19.md) | 📝 ficha (por desarrollar) | B21, B51, B72 |
-| [B52-C21 — Modelo relacional caballo-carrera-participante](B52-C21.md) | 📝 ficha (por desarrollar) | B21, B51, B72 |
-| [B52-C22 — Deduplicación de identidades](B52-C22.md) | 📝 ficha (por desarrollar) | B21, B51, B72 |
-| [B52-C23 — Cambios de nombre y trazabilidad](B52-C23.md) | 📝 ficha (por desarrollar) | B21, B51, B72 |
-| [B52-C24 — Normalización de superficies y distancias](B52-C24.md) | 📝 ficha (por desarrollar) | B21, B51, B72 |
-| [B52-C25 — Tiempos y unidades](B52-C25.md) | 📝 ficha (por desarrollar) | B21, B51, B72 |
-| [B52-C26 — Fecha de disponibilidad de cada variable](B52-C26.md) | 📝 ficha (por desarrollar) | B21, B51, B72 |
-| [B52-C27 — Datos faltantes no aleatorios](B52-C27.md) | 📝 ficha (por desarrollar) | B21, B51, B72 |
-| [B52-C28 — Resultados anulados y revisiones](B52-C28.md) | 📝 ficha (por desarrollar) | B21, B51, B72 |
-| [B52-C29 — Separación temporal entrenamiento-prueba](B52-C29.md) | 📝 ficha (por desarrollar) | B21, B51, B72 |
-| [B52-C30 — Variables derivadas sin fuga](B52-C30.md) | 📝 ficha (por desarrollar) | B21, B51, B72 |
-| [B52-C31 — Calidad y contratos de datos](B52-C31.md) | 📝 ficha (por desarrollar) | B21, B51, B72 |
-| [B52-C32 — Linaje de fuentes y versiones](B52-C32.md) | 📝 ficha (por desarrollar) | B21, B51, B72 |
-| [B52-C33 — Licencias y protección de datos](B52-C33.md) | 📝 ficha (por desarrollar) | B21, B51, B72 |
-| [B52-C34 — Conjuntos sintéticos de referencia](B52-C34.md) | 📝 ficha (por desarrollar) | B21, B51, B72 |
+| [B52-C02 — Historial](B52-C02.md) | 📝 ficha (por desarrollar) | B21, B51, B72 |
+| [B52-C03 — Variables temporales](B52-C03.md) | 📝 ficha (por desarrollar) | B21, B51, B72 |
+| [B52-C04 — Ausentes](B52-C04.md) | 📝 ficha (por desarrollar) | B21, B51, B72 |
+| [B52-C05 — Datos censurados](B52-C05.md) | 📝 ficha (por desarrollar) | B21, B51, B72 |
+| [B52-C06 — Calidad](B52-C06.md) | 📝 ficha (por desarrollar) | B21, B51, B72 |
+| [B52-C07 — Deriva](B52-C07.md) | 📝 ficha (por desarrollar) | B21, B51, B72 |
+| [B52-C08 — Sesgo de selección](B52-C08.md) | 📝 ficha (por desarrollar) | B21, B51, B72 |
+| [B52-C09 — Licencias](B52-C09.md) | 📝 ficha (por desarrollar) | B21, B51, B72 |
+| [B52-C10 — Datasets sintéticos](B52-C10.md) | 📝 ficha (por desarrollar) | B21, B51, B72 |
+| [B52-C11 — Modelo relacional caballo-carrera-participante](B52-C11.md) | 📝 ficha (por desarrollar) | B21, B51, B72 |
+| [B52-C12 — Deduplicación de identidades](B52-C12.md) | 📝 ficha (por desarrollar) | B21, B51, B72 |
+| [B52-C13 — Cambios de nombre y trazabilidad](B52-C13.md) | 📝 ficha (por desarrollar) | B21, B51, B72 |
+| [B52-C14 — Normalización de superficies y distancias](B52-C14.md) | 📝 ficha (por desarrollar) | B21, B51, B72 |
+| [B52-C15 — Tiempos y unidades](B52-C15.md) | 📝 ficha (por desarrollar) | B21, B51, B72 |
+| [B52-C16 — Fecha de disponibilidad de cada variable](B52-C16.md) | 📝 ficha (por desarrollar) | B21, B51, B72 |
+| [B52-C17 — Datos faltantes no aleatorios](B52-C17.md) | 📝 ficha (por desarrollar) | B21, B51, B72 |
+| [B52-C18 — Resultados anulados y revisiones](B52-C18.md) | 📝 ficha (por desarrollar) | B21, B51, B72 |
+| [B52-C19 — Separación temporal entrenamiento-prueba](B52-C19.md) | 📝 ficha (por desarrollar) | B21, B51, B72 |
+| [B52-C20 — Variables derivadas sin fuga](B52-C20.md) | 📝 ficha (por desarrollar) | B21, B51, B72 |
+| [B52-C21 — Calidad y contratos de datos](B52-C21.md) | 📝 ficha (por desarrollar) | B21, B51, B72 |
+| [B52-C22 — Linaje de fuentes y versiones](B52-C22.md) | 📝 ficha (por desarrollar) | B21, B51, B72 |
+| [B52-C23 — Licencias y protección de datos](B52-C23.md) | 📝 ficha (por desarrollar) | B21, B51, B72 |
+| [B52-C24 — Conjuntos sintéticos de referencia](B52-C24.md) | 📝 ficha (por desarrollar) | B21, B51, B72 |
 <!-- clases:fin -->
 
 ## Clase por clase
@@ -156,7 +156,7 @@ Un ejemplo breve: en una tabla aparecen «Lucero Azul», «LUCERO  AZUL» y «Lu
 
 Lo que más cuesta es aceptar que el nombre, que es lo más visible, es lo menos fiable. Conecta con Deduplicación de identidades y con Cambios de nombre y trazabilidad, que la retoman en profundidad, y con el Modelo relacional, donde los identificadores se convierten en claves que unen tablas.
 
-### B52-C03 — Historial
+### B52-C02 — Historial
 
 La pregunta es qué significa el pasado de un caballo en una tabla. Un historial es la lista ordenada de sus carreras anteriores. La idea central es que el historial crece con el tiempo y que, en cada momento, solo contiene lo ocurrido hasta entonces. Quien mira el historial completo de hoy y lo usa para describir una carrera de hace un año está usando datos que no existían entonces.
 
@@ -164,7 +164,7 @@ Un ejemplo breve: un caballo tiene cuatro carreras guardadas. Al describir la te
 
 Cuesta porque el historial total está siempre a mano y resulta tentador usarlo. Conecta con Variables temporales, con Fecha de disponibilidad de cada variable y, sobre todo, con Variables derivadas sin fuga.
 
-### B52-C05 — Variables temporales
+### B52-C03 — Variables temporales
 
 La pregunta es qué cambia con el tiempo y qué no. Algunas variables son estables: la fecha de nacimiento no cambia. Otras varían de una carrera a otra: el peso, la forma reciente, el número de días desde la última salida. La idea central es que cada valor pertenece a un instante, y que mezclar valores de instantes distintos produce tablas incoherentes.
 
@@ -172,7 +172,7 @@ Un ejemplo breve: «días de descanso» es la diferencia entre la fecha de una c
 
 Lo que más cuesta es el trato de las fechas: formatos distintos, fechas imposibles, primeras carreras sin carrera previa. Conecta con Historial, con la Fecha de disponibilidad y con la Separación temporal entre entrenamiento y prueba.
 
-### B52-C07 — Ausentes
+### B52-C04 — Ausentes
 
 La pregunta es qué hacemos cuando falta un valor. Un dato ausente es una casilla vacía. La idea central es que la ausencia nunca es un simple vacío: casi siempre significa algo. Puede significar que no se midió, que no aplica, que se perdió o que se ocultó.
 
@@ -180,7 +180,7 @@ Un ejemplo breve: en una tabla de 8 filas, 2 no tienen tiempo. Una puede ser una
 
 Cuesta porque los programas ofrecen atajos que ocultan el problema. Conecta con Faltantes no aleatorios, que explica cuándo la ausencia depende del propio valor, y con Datos censurados, que es un caso especial y muy frecuente.
 
-### B52-C09 — Datos censurados
+### B52-C05 — Datos censurados
 
 La pregunta es qué hacemos cuando solo sabemos que un valor supera o no alcanza un límite. Un dato censurado es uno que se conoce a medias. La idea central es que ese «a medias» es información, y tirarla o fingir que es exacta sesga el resultado.
 
@@ -188,7 +188,7 @@ Un ejemplo breve: si un cronómetro oficial deja de contar a los 74 segundos, to
 
 Cuesta distinguir el valor registrado del valor real. Conecta con Ausentes, con Resultados anulados y revisiones, y con el cuidado general de leer qué significa exactamente cada columna.
 
-### B52-C11 — Calidad
+### B52-C06 — Calidad
 
 La pregunta es cómo sabemos si una tabla es buena. La calidad de datos no es una nota única; tiene varias dimensiones. Completitud: cuántos valores faltan. Validez: cuántos valores respetan las reglas. Unicidad: cuántas filas se repiten. Coherencia: si las partes concuerdan entre sí. Actualidad: si el dato está al día.
 
@@ -196,7 +196,7 @@ Un ejemplo breve: en una tabla sintética de 8 filas hay un par carrera-caballo 
 
 Cuesta pasar de «parece bien» a «cumple estas reglas». Conecta con Calidad y contratos de datos, con Deriva y con Linaje.
 
-### B52-C13 — Deriva
+### B52-C07 — Deriva
 
 La pregunta es qué pasa cuando los datos de hoy ya no se parecen a los de ayer. La deriva es un cambio con el tiempo en la distribución de los datos o en el significado de una columna. La idea central es que un modelo o una conclusión aprendidos en un periodo pueden dejar de valer en otro.
 
@@ -204,7 +204,7 @@ Un ejemplo breve: con tiempos sintéticos de 1.200 metros, la media de un period
 
 Cuesta porque la deriva no avisa. Conecta con Calidad, con Normalización de superficies y distancias y con Separación temporal.
 
-### B52-C15 — Sesgo de selección
+### B52-C08 — Sesgo de selección
 
 La pregunta es si los datos que tenemos representan a los que no tenemos. Hay sesgo de selección cuando la forma en que entraron los datos favorece a unos casos sobre otros. La idea central es que los datos que no están también cuentan.
 
@@ -212,7 +212,7 @@ Un ejemplo breve: si solo se estudian caballos con al menos tres carreras, queda
 
 Cuesta porque lo ausente no se ve. Conecta con Ausentes, con Datos faltantes no aleatorios y con Separación temporal.
 
-### B52-C17 — Licencias
+### B52-C09 — Licencias
 
 La pregunta es qué se puede hacer con un conjunto de datos. Una licencia es el permiso, con condiciones, que da el titular de los derechos. La idea central es que tener acceso a un dato no equivale a tener permiso para usarlo, copiarlo o publicarlo.
 
@@ -220,7 +220,7 @@ Un ejemplo breve: dos conjuntos parecen iguales, pero uno permite uso con atribu
 
 Cuesta porque las licencias están escritas con lenguaje técnico. Conecta con Licencias y protección de datos, con Linaje y con Datasets sintéticos.
 
-### B52-C19 — Datasets sintéticos
+### B52-C10 — Datasets sintéticos
 
 La pregunta es por qué trabajar con datos inventados. Un dataset sintético se genera con reglas conocidas. La idea central es que, como conocemos la regla que lo produjo, podemos comprobar si nuestro método la recupera.
 
@@ -228,7 +228,7 @@ Un ejemplo breve: se generan carreras con tiempos que siguen una regla fija más
 
 Cuesta recordar que lo sintético no demuestra nada sobre el mundo real: solo prueba que el método funciona bajo las reglas que pusimos. Conecta con Conjuntos sintéticos de referencia y con Licencias, porque los sintéticos evitan muchos problemas de derechos y de privacidad.
 
-### B52-C21 — Modelo relacional caballo-carrera-participante
+### B52-C11 — Modelo relacional caballo-carrera-participante
 
 La pregunta de esta clase es cómo se organiza la información para no repetirla ni contradecirla. El modelo relacional separa las cosas distintas en tablas distintas. Una tabla describe caballos, otra describe carreras y una tercera describe la participación de un caballo en una carrera. Esa tercera tabla es el puente: cada fila dice «este caballo corrió esta carrera con este resultado».
 
@@ -236,7 +236,7 @@ Un ejemplo breve: la distancia pertenece a la carrera, no al caballo. Si se copi
 
 Lo que cuesta es decidir en qué tabla va cada dato. Conecta con Identificadores, con Deduplicación y con Calidad y contratos de datos.
 
-### B52-C22 — Deduplicación de identidades
+### B52-C12 — Deduplicación de identidades
 
 La pregunta es cómo detectar que varias filas describen a la misma entidad, y cómo fusionarlas sin destruir información. La idea central es que hay dos tipos de error opuestos. Fusionar de más une animales distintos. Fusionar de menos deja al mismo animal repartido en varias identidades.
 
@@ -244,7 +244,7 @@ Un ejemplo breve: «Lucero Azul» y «Luzero Azul» difieren en una sola letra. 
 
 Cuesta aceptar que no existe regla perfecta y que cada decisión debe quedar registrada. Conecta con Identificadores, con Cambios de nombre y trazabilidad y con Linaje.
 
-### B52-C23 — Cambios de nombre y trazabilidad
+### B52-C13 — Cambios de nombre y trazabilidad
 
 La pregunta es cómo seguimos a un caballo cuando su nombre cambia. La idea central es que el identificador permanece y el nombre es un atributo con historia. Se guarda una tabla de nombres con fecha de inicio y de fin, de modo que en cada fecha se sepa cómo se llamaba.
 
@@ -252,7 +252,7 @@ Un ejemplo breve: un caballo sintético corre hasta marzo con un nombre y desde 
 
 Cuesta porque exige pensar el nombre como dato con vigencia. Conecta con Identificadores, con Deduplicación y con Linaje de fuentes y versiones.
 
-### B52-C24 — Normalización de superficies y distancias
+### B52-C14 — Normalización de superficies y distancias
 
 La pregunta es cómo hacemos comparables carreras descritas con palabras y medidas distintas. Una misma superficie puede llamarse de varias formas según la fuente, y una misma distancia puede darse en metros o en estadios. La idea central es definir un vocabulario cerrado de categorías y una unidad única.
 
@@ -260,7 +260,7 @@ Un ejemplo breve: un estadio mide 201,168 metros, de modo que 8 estadios son 1.6
 
 Cuesta porque las categorías reales son difusas y los estados de la pista cambian. Conecta con Tiempos y unidades, con Deriva y con Calidad.
 
-### B52-C25 — Tiempos y unidades
+### B52-C15 — Tiempos y unidades
 
 La pregunta es cómo se representa un tiempo para poder compararlo y operar con él. La idea central es guardar siempre una sola unidad, por ejemplo segundos, y convertir en los bordes. Un formato como 1:12,45 es cómodo para leer y malo para calcular.
 
@@ -268,7 +268,7 @@ Un ejemplo breve: 1:12,45 son 72,45 segundos. Sobre 1.200 metros, la velocidad m
 
 Cuesta mantener el control de unidades en cada paso, y comprobar que el orden de magnitud tiene sentido. Conecta con la Aritmética de B01, con Normalización de distancias y con Calidad.
 
-### B52-C26 — Fecha de disponibilidad de cada variable
+### B52-C16 — Fecha de disponibilidad de cada variable
 
 La pregunta es desde cuándo se puede usar cada variable. Toda columna tiene dos fechas: la del hecho que describe y la del momento en que se conoció. Pueden diferir mucho. La idea central es que solo se puede usar lo que ya se conocía en el momento de la decisión.
 
@@ -276,7 +276,7 @@ Un ejemplo breve: el resultado de una carrera se conoce al terminar, no antes. U
 
 Cuesta porque las fuentes rara vez la incluyen. Conecta con Variables temporales, con Separación temporal y con Variables derivadas sin fuga.
 
-### B52-C27 — Datos faltantes no aleatorios
+### B52-C17 — Datos faltantes no aleatorios
 
 La pregunta es qué hacer cuando la ausencia depende del propio valor que falta. Hay ausencias al azar, ausencias explicadas por otras variables y ausencias que dependen del valor ausente. Estas últimas son las más dañinas.
 
@@ -284,7 +284,7 @@ Un ejemplo breve: si los tiempos más lentos son los que no se registran, la med
 
 Cuesta porque no se detecta mirando solo los datos observados. Conecta con Ausentes, con Datos censurados y con Sesgo de selección.
 
-### B52-C28 — Resultados anulados y revisiones
+### B52-C18 — Resultados anulados y revisiones
 
 La pregunta es qué hacemos cuando un resultado se corrige o se anula. Un resultado puede publicarse, revisarse y modificarse. La idea central es no sobrescribir: se conserva cada versión con su fecha, y se marca cuál es la vigente.
 
@@ -292,7 +292,7 @@ Un ejemplo breve: una carrera sintética se publica con un orden de llegada y d�
 
 Cuesta aceptar que el dato oficial de hoy no es el que existía ayer. Conecta con Fecha de disponibilidad, con Linaje y con Datos censurados.
 
-### B52-C29 — Separación temporal entrenamiento-prueba
+### B52-C19 — Separación temporal entrenamiento-prueba
 
 La pregunta es cómo dividir los datos para evaluar de forma honesta. La idea central es que, cuando los datos tienen orden temporal, la división debe respetarlo: el entrenamiento va antes y la prueba va después, separados por una fecha de corte.
 
@@ -300,7 +300,7 @@ Un ejemplo breve: mezclar al azar las carreras de un año en dos grupos hace que
 
 Cuesta porque la división aleatoria es el reflejo habitual y da resultados más bonitos. Conecta con Sesgo de selección, con Deriva y con Variables derivadas sin fuga.
 
-### B52-C30 — Variables derivadas sin fuga
+### B52-C20 — Variables derivadas sin fuga
 
 La pregunta es cómo crear nuevas variables sin contaminarlas con el resultado. Una variable derivada se calcula a partir de otras, por ejemplo una media de tiempos anteriores. La fuga ocurre cuando el cálculo usa información posterior al momento que se describe.
 
@@ -308,7 +308,7 @@ Un ejemplo breve: en cinco carreras sintéticas con tiempos 72,4; 71,8; 73,0; 71
 
 Cuesta porque la fuga es silenciosa y mejora las métricas. Conecta con Historial, con Fecha de disponibilidad y con Separación temporal.
 
-### B52-C31 — Calidad y contratos de datos
+### B52-C21 — Calidad y contratos de datos
 
 La pregunta es cómo convertimos las expectativas sobre una tabla en reglas comprobables. Un contrato de datos es un acuerdo escrito sobre qué columnas existen, qué tipo tienen, qué rangos son válidos y qué claves son únicas. La idea central es que la validación sea automática y falle con un mensaje claro.
 
@@ -316,7 +316,7 @@ Un ejemplo breve: «el tiempo es positivo» y «el par carrera-caballo no se rep
 
 Cuesta decidir el umbral razonable de cada regla. Conecta con Calidad, con Linaje y con Deriva.
 
-### B52-C32 — Linaje de fuentes y versiones
+### B52-C22 — Linaje de fuentes y versiones
 
 La pregunta es cómo sabemos de dónde viene cada dato y qué se le hizo. El linaje es el registro del origen y de las transformaciones. La idea central es que un resultado sin linaje no se puede reproducir ni auditar.
 
@@ -324,7 +324,7 @@ Un ejemplo breve: una columna de tiempos se obtuvo de una fuente, se convirtió 
 
 Cuesta mantener la disciplina cuando el trabajo apremia. Conecta con Resultados anulados, con Contratos de datos y con Licencias.
 
-### B52-C33 — Licencias y protección de datos
+### B52-C23 — Licencias y protección de datos
 
 La pregunta es qué obligaciones acompañan a un dato más allá de lo técnico. Hay dos asuntos distintos: los derechos sobre el conjunto de datos y la protección de la información sobre personas. La idea central es que ambos se revisan antes de usar y de compartir, y que dependen de la jurisdicción y de la fecha.
 
@@ -332,7 +332,7 @@ Un ejemplo breve: una tabla de participantes puede incluir nombres de personas, 
 
 Cuesta porque las normas varían y cambian. Conecta con Licencias, con Linaje y con Conjuntos sintéticos de referencia.
 
-### B52-C34 — Conjuntos sintéticos de referencia
+### B52-C24 — Conjuntos sintéticos de referencia
 
 La pregunta es cómo construimos un conjunto sintético que sirva de patrón para probar todo lo anterior. Un conjunto de referencia incluye defectos conocidos y puestos a propósito: duplicados, ausentes, unidades mezcladas, fugas posibles. Como sabemos exactamente qué defectos hay, podemos medir si el método los encuentra.
 

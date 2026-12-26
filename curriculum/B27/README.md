@@ -118,31 +118,31 @@ La lección de esta figura es doble. Primero, una cota que dice «a lo sumo 0,83
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
 | [B27-C01 — Ley débil](B27-C01.md) | 📝 ficha (por desarrollar) | B18 |
-| [B27-C03 — Ley fuerte](B27-C03.md) | 📝 ficha (por desarrollar) | B18 |
-| [B27-C05 — Teorema central del límite](B27-C05.md) | 📝 ficha (por desarrollar) | B18 |
-| [B27-C07 — Convergencia](B27-C07.md) | 📝 ficha (por desarrollar) | B18 |
-| [B27-C09 — Desigualdad de Markov](B27-C09.md) | 📝 ficha (por desarrollar) | B18 |
-| [B27-C11 — Chebyshev](B27-C11.md) | 📝 ficha (por desarrollar) | B18 |
-| [B27-C13 — Hoeffding](B27-C13.md) | 📝 ficha (por desarrollar) | B18 |
-| [B27-C15 — Concentración](B27-C15.md) | 📝 ficha (por desarrollar) | B18 |
-| [B27-C17 — Delta method](B27-C17.md) | 📝 ficha (por desarrollar) | B18 |
-| [B27-C19 — Errores asintóticos](B27-C19.md) | 📝 ficha (por desarrollar) | B18 |
-| [B27-C21 — Convergencia casi segura](B27-C21.md) | 📝 ficha (por desarrollar) | B18 |
-| [B27-C22 — Convergencia en probabilidad](B27-C22.md) | 📝 ficha (por desarrollar) | B18 |
-| [B27-C23 — Convergencia en distribución](B27-C23.md) | 📝 ficha (por desarrollar) | B18 |
-| [B27-C24 — Convergencia en Lp](B27-C24.md) | 📝 ficha (por desarrollar) | B18 |
-| [B27-C25 — Desigualdad de Jensen aplicada](B27-C25.md) | 📝 ficha (por desarrollar) | B18 |
-| [B27-C26 — Desigualdad de Chernoff](B27-C26.md) | 📝 ficha (por desarrollar) | B18 |
-| [B27-C27 — Borel-Cantelli](B27-C27.md) | 📝 ficha (por desarrollar) | B18 |
-| [B27-C28 — Ley de grandes números con supuestos](B27-C28.md) | 📝 ficha (por desarrollar) | B18 |
-| [B27-C29 — TCL y corrección de continuidad](B27-C29.md) | 📝 ficha (por desarrollar) | B18 |
-| [B27-C30 — TCL para variables no idénticas](B27-C30.md) | 📝 ficha (por desarrollar) | B18 |
-| [B27-C31 — Teorema de Slutsky](B27-C31.md) | 📝 ficha (por desarrollar) | B18 |
-| [B27-C32 — Teorema de mapeo continuo](B27-C32.md) | 📝 ficha (por desarrollar) | B18 |
-| [B27-C33 — Convergencia de estimadores](B27-C33.md) | 📝 ficha (por desarrollar) | B18 |
-| [B27-C34 — Concentración para variables acotadas](B27-C34.md) | 📝 ficha (por desarrollar) | B18 |
-| [B27-C35 — Contraejemplos con varianza infinita](B27-C35.md) | 📝 ficha (por desarrollar) | B18 |
-| [B27-C36 — Tasas de convergencia y Berry-Esseen](B27-C36.md) | 📝 ficha (por desarrollar) | B18 |
+| [B27-C02 — Ley fuerte](B27-C02.md) | 📝 ficha (por desarrollar) | B18 |
+| [B27-C03 — Teorema central del límite](B27-C03.md) | 📝 ficha (por desarrollar) | B18 |
+| [B27-C04 — Convergencia](B27-C04.md) | 📝 ficha (por desarrollar) | B18 |
+| [B27-C05 — Desigualdad de Markov](B27-C05.md) | 📝 ficha (por desarrollar) | B18 |
+| [B27-C06 — Chebyshev](B27-C06.md) | 📝 ficha (por desarrollar) | B18 |
+| [B27-C07 — Hoeffding](B27-C07.md) | 📝 ficha (por desarrollar) | B18 |
+| [B27-C08 — Concentración](B27-C08.md) | 📝 ficha (por desarrollar) | B18 |
+| [B27-C09 — Delta method](B27-C09.md) | 📝 ficha (por desarrollar) | B18 |
+| [B27-C10 — Errores asintóticos](B27-C10.md) | 📝 ficha (por desarrollar) | B18 |
+| [B27-C11 — Convergencia casi segura](B27-C11.md) | 📝 ficha (por desarrollar) | B18 |
+| [B27-C12 — Convergencia en probabilidad](B27-C12.md) | 📝 ficha (por desarrollar) | B18 |
+| [B27-C13 — Convergencia en distribución](B27-C13.md) | 📝 ficha (por desarrollar) | B18 |
+| [B27-C14 — Convergencia en Lp](B27-C14.md) | 📝 ficha (por desarrollar) | B18 |
+| [B27-C15 — Desigualdad de Jensen aplicada](B27-C15.md) | 📝 ficha (por desarrollar) | B18 |
+| [B27-C16 — Desigualdad de Chernoff](B27-C16.md) | 📝 ficha (por desarrollar) | B18 |
+| [B27-C17 — Borel-Cantelli](B27-C17.md) | 📝 ficha (por desarrollar) | B18 |
+| [B27-C18 — Ley de grandes números con supuestos](B27-C18.md) | 📝 ficha (por desarrollar) | B18 |
+| [B27-C19 — TCL y corrección de continuidad](B27-C19.md) | 📝 ficha (por desarrollar) | B18 |
+| [B27-C20 — TCL para variables no idénticas](B27-C20.md) | 📝 ficha (por desarrollar) | B18 |
+| [B27-C21 — Teorema de Slutsky](B27-C21.md) | 📝 ficha (por desarrollar) | B18 |
+| [B27-C22 — Teorema de mapeo continuo](B27-C22.md) | 📝 ficha (por desarrollar) | B18 |
+| [B27-C23 — Convergencia de estimadores](B27-C23.md) | 📝 ficha (por desarrollar) | B18 |
+| [B27-C24 — Concentración para variables acotadas](B27-C24.md) | 📝 ficha (por desarrollar) | B18 |
+| [B27-C25 — Contraejemplos con varianza infinita](B27-C25.md) | 📝 ficha (por desarrollar) | B18 |
+| [B27-C26 — Tasas de convergencia y Berry-Esseen](B27-C26.md) | 📝 ficha (por desarrollar) | B18 |
 <!-- clases:fin -->
 
 ## Clase por clase
@@ -153,103 +153,103 @@ Aquí se describe qué se estudia en cada clase. Cada descripción plantea la pr
 
 La pregunta es qué significa que un promedio «se estabiliza». La ley débil de los grandes números responde así: si tomas el promedio de n observaciones independientes con la misma media, la probabilidad de que ese promedio quede lejos de la media tiende a cero cuando n crece. «Lejos» es cualquier distancia fija, por pequeña que sea. Un ejemplo breve: con un dado justo, el promedio de cien tiradas casi nunca se aleja mucho de 3,5, y el de cien mil se aleja menos todavía. Lo que más cuesta es notar que el enunciado es sobre probabilidades, no sobre una trayectoria concreta: no dice que el promedio se quede cerca para siempre. Conecta con Chebyshev, que da la prueba más sencilla, y con la clase de ley fuerte, que refuerza el resultado.
 
-### B27-C03 — Ley fuerte
+### B27-C02 — Ley fuerte
 
 Aquí la pregunta cambia de forma: ¿qué ocurre con una sola historia infinita de lanzamientos? La ley fuerte afirma que, con probabilidad uno, el promedio de esa historia termina por converger a la esperanza y ya no se separa. Es una afirmación sobre la trayectoria completa, no sobre cada n por separado. Imagina que anotas, tirada tras tirada, el promedio de un dado: la ley fuerte dice que la curva acaba pegada a 3,5, salvo en un conjunto de historias raras cuya probabilidad total es cero. Cuesta entender esa expresión «casi seguro»: no significa «imposible fallar», sino «el fallo tiene probabilidad cero». Se apoya en Borel-Cantelli y se compara con la ley débil en la clase de convergencia casi segura.
 
-### B27-C05 — Teorema central del límite
+### B27-C03 — Teorema central del límite
 
 La pregunta es cómo se reparten las desviaciones del promedio alrededor de la esperanza. El teorema central del límite dice que, si centras la suma o el promedio y lo divides por su desviación típica, la forma de su distribución se parece cada vez más a la campana normal estándar, sea cual sea la distribución de partida (con varianza finita). Ejemplo: sumar cien lanzamientos de moneda da una variable cuya forma ya es casi una campana con media 50 y desviación 5. Lo difícil es entender que la campana aparece en la suma, no en los datos individuales, y que «parecerse» es un modo de convergencia concreto, el de distribución. Conecta con la clase de convergencia en distribución y con la de Berry-Esseen, que mide la rapidez.
 
-### B27-C07 — Convergencia
+### B27-C04 — Convergencia
 
 Esta clase introduce la idea general antes de separar los modos. La pregunta es cómo se dice, con rigor, que una sucesión de variables aleatorias «tiende» a algo. La idea central es que hay que elegir qué se compara: los valores en cada resultado, las probabilidades de estar lejos, los promedios de los errores o solo las distribuciones. Ejemplo corto: la variable que vale uno con probabilidad uno entre n y cero en caso contrario se acerca a cero en un sentido y quizá no en otro. Lo que cuesta es abandonar la intuición de una sola convergencia. La clase sirve de portal para las clases veintiuno a veinticuatro, que estudian cada modo con detalle, y para casi todo lo que sigue.
 
-### B27-C09 — Desigualdad de Markov
+### B27-C05 — Desigualdad de Markov
 
 La pregunta es qué se puede afirmar de la cola de una variable positiva si solo se conoce su media. Markov responde: la probabilidad de que supere un valor a es a lo sumo la esperanza dividida por a. Si el ingreso medio de un grupo ficticio es 100 y alguien pregunta cuántas personas ganan 500 o más, como mucho una de cada cinco. La idea es una especie de balanza: la media no puede ser pequeña si mucha masa está lejos. Cuesta aceptar que una cota tan simple sirva para algo, y a veces es muy floja. Pero es el ladrillo de todo lo demás: Chebyshev, Chernoff y Hoeffding son Markov aplicado a transformaciones inteligentes de la variable.
 
-### B27-C11 — Chebyshev
+### B27-C06 — Chebyshev
 
 La pregunta es qué se gana cuando, además de la media, conoces la varianza. Chebyshev dice que la probabilidad de alejarse de la media más de k desviaciones típicas es a lo sumo uno entre k al cuadrado. Para k igual a 3, la cota es un noveno, sin suponer nada sobre la forma de la distribución. Se obtiene aplicando Markov a la distancia al cuadrado. Lo que cuesta es que la cota vale para todas las distribuciones y por eso es conservadora: en una normal, alejarse tres desviaciones es mucho más raro que un noveno. Conecta hacia atrás con Markov y hacia delante con la ley débil, cuya demostración más corta usa precisamente esta desigualdad.
 
-### B27-C13 — Hoeffding
+### B27-C07 — Hoeffding
 
 La pregunta es qué mejora se obtiene si cada observación está acotada en un intervalo conocido. Hoeffding dice que la probabilidad de que el promedio se aleje t de su esperanza decae como una exponencial en n por t al cuadrado, con una constante que depende del ancho del intervalo. En cien lanzamientos de moneda y una desviación de 0,1, la cota para un solo lado vale e a la menos dos, unos 0,135. Frente al 0,25 de Chebyshev, la mejora es notable, y crece con n. Cuesta recordar las condiciones: independencia y acotación. Sin ellas el resultado no se aplica. Conecta con Chernoff, de donde nace, y con la clase de concentración para variables acotadas.
 
-### B27-C15 — Concentración
+### B27-C08 — Concentración
 
 La pregunta general es por qué muchas cantidades aleatorias quedan pegadas a su valor típico. «Concentración» es el nombre de ese fenómeno: la probabilidad de alejarse mucho es diminuta. La idea central es que sumar muchas pequeñas contribuciones independientes cancela las desviaciones. Ejemplo: en mil lanzamientos, ver menos de 400 caras con moneda justa es tan raro que casi nunca ocurre. Lo que cuesta es distinguir tipos de cola: algunas decaen como una potencia (colas pesadas) y otras como una exponencial (colas ligeras), y la diferencia lo cambia todo. La clase sintetiza Markov, Chebyshev y Hoeffding en una visión común y enlaza con la de varianza infinita, donde la concentración falla.
 
-### B27-C17 — Delta method
+### B27-C09 — Delta method
 
 La pregunta es cómo se propaga la incertidumbre cuando aplicas una función al promedio. Si el promedio es aproximadamente normal, la función suave de ese promedio también lo es, con varianza multiplicada por el cuadrado de la derivada. Ejemplo ficticio: observaciones exponenciales de media 2 y n igual a 100; el logaritmo del promedio tiene desviación aproximada 0,1, y una simulación de veinte mil réplicas dio 0,0998. Lo que cuesta es recordar la hipótesis: la derivada debe existir y no ser cero en el punto. Conecta con Slutsky y mapeo continuo, que justifican los pasos, y con la clase de convergencia de estimadores, donde se usa en la práctica.
 
-### B27-C19 — Errores asintóticos
+### B27-C10 — Errores asintóticos
 
 La pregunta es cuánto error comete una aproximación límite cuando n es finito. Un teorema límite dice qué pasa en el infinito; esta clase pregunta qué pasa en n igual a 30 o a 300. La idea central es separar el resultado exacto, la aproximación y su error, y describir este último con una tasa, por ejemplo «del orden de uno entre raíz de n». Ejemplo: con datos muy sesgados, un intervalo del 95 % basado en la normal cubre menos de lo prometido; en una simulación con n igual a 30 cubrió 91,8 %. Cuesta resistir la tentación de creer que «grande» es un número fijo. Prepara las clases de corrección de continuidad y de Berry-Esseen.
 
-### B27-C21 — Convergencia casi segura
+### B27-C11 — Convergencia casi segura
 
 La pregunta es cuándo la trayectoria completa de una sucesión converge. Casi segura significa que el conjunto de resultados en los que la sucesión no converge tiene probabilidad cero. Ejemplo: el promedio acumulado de tiradas de un dado, historia por historia, converge a 3,5 salvo en historias que juntas pesan cero. Es el modo más fuerte entre los de probabilidad y el que usa la ley fuerte. Cuesta porque exige pensar en el espacio de resultados completo, no variable por variable, y porque su criterio práctico (sumas de probabilidades finitas) viene de Borel-Cantelli. Implica la convergencia en probabilidad, pero no al revés, y esa diferencia es el centro de la clase.
 
-### B27-C22 — Convergencia en probabilidad
+### B27-C12 — Convergencia en probabilidad
 
 La pregunta es qué quiere decir «estar cerca con alta probabilidad». X_n converge en probabilidad a X si, para cada distancia positiva fija, la probabilidad de que X_n y X estén más lejos que esa distancia tiende a cero. Es el modo de la ley débil y el que define la consistencia de un estimador. Ejemplo: la proporción de caras en n lanzamientos converge en probabilidad a un medio. Cuesta ver por qué es más débil que la casi segura: puede haber sucesiones que de vez en cuando dan «saltos» lejanos, cada vez más espaciados, y aun así cumplen la definición. Conecta con Chebyshev como herramienta de prueba y con Slutsky como herramienta de uso.
 
-### B27-C23 — Convergencia en distribución
+### B27-C13 — Convergencia en distribución
 
 La pregunta es cuándo dos variables «se comportan igual» aunque ocurran en lugares distintos del espacio. La convergencia en distribución exige solo que las funciones de distribución se acerquen en cada punto de continuidad del límite. No habla de valores concretos, sino de la forma de las probabilidades. Ejemplo: la suma normalizada de lanzamientos converge en distribución a la normal, pero cada suma sigue siendo discreta. Lo que cuesta es que dos variables pueden converger en distribución sin acercarse en ningún sentido de valores. Es el modo del teorema central del límite y el más débil de los cuatro. Conecta con el teorema de mapeo continuo y con Slutsky.
 
-### B27-C24 — Convergencia en Lp
+### B27-C14 — Convergencia en Lp
 
 La pregunta es qué pasa con el error medio, elevado a una potencia. X_n converge a X en Lp si la esperanza de la distancia elevada a p tiende a cero. Con p igual a dos se llama convergencia en media cuadrática y es el lenguaje natural del error cuadrático medio. Ejemplo: el promedio de n variables con varianza sigma al cuadrado converge en media cuadrática a la esperanza, porque el error cuadrático medio vale sigma al cuadrado entre n. Lo que cuesta es entender que no se deduce de la casi segura: hacen falta condiciones de dominación o de integrabilidad uniforme. Implica la convergencia en probabilidad vía Markov, y conecta con la consistencia de estimadores.
 
-### B27-C25 — Desigualdad de Jensen aplicada
+### B27-C15 — Desigualdad de Jensen aplicada
 
 La pregunta es qué relación hay entre la esperanza de una función y la función de la esperanza. Para una función convexa, Jensen dice que la esperanza de la función es al menos la función de la esperanza. Ejemplo con un dado: la esperanza del cuadrado vale 91/6, unos 15,17, y el cuadrado de la esperanza es 12,25; la diferencia, 2,92, es exactamente la varianza. Otro ejemplo: la media de uno entre X vale 0,408, mientras que uno entre la media vale 0,286. Lo que cuesta es el sentido de la desigualdad: se invierte si la función es cóncava. Conecta con el sesgo de estimadores no lineales y con Chernoff, donde se aplica a la exponencial.
 
-### B27-C26 — Desigualdad de Chernoff
+### B27-C16 — Desigualdad de Chernoff
 
 La pregunta es cómo obtener una cola exponencial sin suponer acotación. Chernoff aplica Markov a la exponencial de un múltiplo de la variable y luego optimiza ese múltiplo. Para sumas de lanzamientos de moneda da una cota con la divergencia de Kullback-Leibler entre las probabilidades. En el ejemplo de sesenta o más caras en cien, la cota es 0,1335, algo mejor que la de Hoeffding (0,1353) y muy por debajo de Chebyshev (0,25). Lo que cuesta es el paso de optimizar el parámetro y reconocer que requiere que la función generadora de momentos exista. Conecta con Jensen, con Markov y con la clase de Hoeffding, que puede verse como una versión simplificada.
 
-### B27-C27 — Borel-Cantelli
+### B27-C17 — Borel-Cantelli
 
 La pregunta es cuándo una lista infinita de sucesos ocurre solo un número finito de veces. El primer lema dice que, si la suma de sus probabilidades es finita, entonces con probabilidad uno solo ocurren finitos. El segundo lema, con independencia, dice lo contrario cuando la suma diverge. Ejemplo: si el suceso n tiene probabilidad uno entre n al cuadrado, la suma vale cerca de 1,645 y los sucesos dejan de ocurrir; con uno entre n, la suma diverge y, siendo independientes, ocurren infinitas veces. Lo que cuesta es recordar que el segundo lema exige independencia. Es la herramienta que convierte desigualdades en convergencia casi segura y conecta directamente con la ley fuerte.
 
-### B27-C28 — Ley de grandes números con supuestos
+### B27-C18 — Ley de grandes números con supuestos
 
 La pregunta es qué hipótesis hacen falta de verdad. Los enunciados sencillos piden independencia y misma distribución; pero hay versiones con menos: variables solo incorrelacionadas, varianzas acotadas, distribuciones distintas. La idea central es separar lo que se necesita (que el promedio de las desviaciones se vaya a cero) de lo que se suele suponer por comodidad. Ejemplo: variables con la misma media y varianza uno que estén ligeramente correlacionadas entre sí pueden seguir cumpliendo la ley. Cuesta distinguir independencia de incorrelación. La clase prepara el terreno para la de varianza infinita, donde la hipótesis de esperanza finita deja de cumplirse, y para la de TCL con variables no idénticas.
 
-### B27-C29 — TCL y corrección de continuidad
+### B27-C19 — TCL y corrección de continuidad
 
 La pregunta es cómo aproximar con una campana una variable que toma solo valores enteros. Si aproximas P(X ≤ 17) en una binomial con 40 lanzamientos y probabilidad un medio, la probabilidad exacta es 0,2148; la normal sin corrección da 0,1714 y con corrección, 0,2146. La corrección consiste en usar 17,5 en lugar de 17, porque cada entero ocupa un intervalo de ancho uno. Cuesta decidir en qué lado sumar o restar medio. La corrección mejora la aproximación, pero no cambia el teorema: sigue siendo una aproximación. Conecta con errores asintóticos y con Berry-Esseen, que explica por qué hay un residuo de tamaño uno entre raíz de n.
 
-### B27-C30 — TCL para variables no idénticas
+### B27-C20 — TCL para variables no idénticas
 
 La pregunta es si la campana sobrevive cuando las variables no tienen la misma distribución. Sí, bajo condiciones. La condición de Lindeberg, o la más práctica de Lyapunov, dice que ninguna variable individual domina la suma. Ejemplo: sumar cien contribuciones de tamaños distintos pero todas pequeñas frente al total da una campana; sumar noventa y nueve diminutas y una enorme, no. Cuesta aceptar que «misma distribución» no es necesaria y que lo que importa es que nadie pese demasiado. La clase generaliza el teorema central del límite básico y conecta con los modelos donde las observaciones vienen de fuentes heterogéneas.
 
-### B27-C31 — Teorema de Slutsky
+### B27-C21 — Teorema de Slutsky
 
 La pregunta es cómo se combinan convergencias de distinto tipo. Slutsky dice que, si una sucesión converge en distribución y otra converge en probabilidad a una constante, su suma, producto y cociente convergen en distribución a lo esperable. Es el teorema que permite cambiar la desviación típica desconocida por la muestral en un estadístico t. Ejemplo: con datos exponenciales de media uno, el intervalo basado en el estadístico t con n igual a 300 cubrió 94,5 % en una simulación, cerca del 95 % nominal. Lo que cuesta es que la segunda sucesión tiene que tender a una constante, no a otra variable aleatoria. Conecta con mapeo continuo y con el método delta.
 
-### B27-C32 — Teorema de mapeo continuo
+### B27-C22 — Teorema de mapeo continuo
 
 La pregunta es qué ocurre con una convergencia al aplicar una función. Si X_n converge en distribución, en probabilidad o casi seguro a X, y g es continua, entonces g(X_n) converge a g(X) en el mismo modo. Ejemplo: si el promedio converge en probabilidad a la media, su cuadrado converge al cuadrado de la media. Con eso, el cuadrado de una normal estándar da una variable chi cuadrado de un grado de libertad. Cuesta recordar que la continuidad debe cumplirse en los puntos que el límite puede tomar. Es la base lógica del método delta y de Slutsky, y conecta con la consistencia de estimadores.
 
-### B27-C33 — Convergencia de estimadores
+### B27-C23 — Convergencia de estimadores
 
 La pregunta es cuándo un estimador «funciona» al crecer la muestra. Un estimador es consistente si converge en probabilidad al parámetro, y asintóticamente normal si, escalado, converge en distribución a una normal. La idea central es que consistencia y normalidad son propiedades distintas. Ejemplo: el promedio de una muestra estima la media; con la ley de los grandes números es consistente, y con el teorema central del límite sus errores son aproximadamente normales. Cuesta distinguir sesgo de consistencia: un estimador puede tener sesgo y ser consistente. Reúne leyes, TCL, Slutsky y método delta y conecta con los bloques posteriores de inferencia.
 
-### B27-C34 — Concentración para variables acotadas
+### B27-C24 — Concentración para variables acotadas
 
 La pregunta es qué desigualdades se usan cuando hay una cota conocida y qué precio tiene ignorarla. Con variables en un intervalo de ancho conocido, Hoeffding da una cola exponencial; con información sobre la varianza, existen refinamientos como las de Bernstein. Ejemplo práctico: para estimar una proporción con error máximo 0,05 y confianza 95 %, Chebyshev exige 2.000 observaciones, Hoeffding 738 y la aproximación normal 385. Cuesta ver que las tres respuestas son correctas, pero con garantías de naturaleza distinta: dos son exactas para cualquier n y una es aproximada. Conecta con la clase de Hoeffding y con los diseños de muestreo.
 
-### B27-C35 — Contraejemplos con varianza infinita
+### B27-C25 — Contraejemplos con varianza infinita
 
 La pregunta es qué se rompe cuando la varianza (o la media) es infinita. La distribución de Cauchy es el ejemplo clásico: su promedio muestral tiene la misma distribución que una sola observación, así que no se estabiliza nunca. En una simulación con cien mil datos, el promedio acumulado fue 0,15 con cien datos, menos 3,63 con mil y menos 1,69 con cien mil: ninguna convergencia. Lo que cuesta es aceptar que más datos no siempre ayudan. La clase enseña a mirar colas antes de aplicar teoremas y conecta con las leyes con supuestos y con el teorema central del límite, que requiere varianza finita.
 
-### B27-C36 — Tasas de convergencia y Berry-Esseen
+### B27-C26 — Tasas de convergencia y Berry-Esseen
 
 La pregunta final es cuán rápido se acerca la distribución del promedio a la normal. Berry-Esseen responde con una cota: la máxima diferencia entre la función de distribución exacta y la normal es, como mucho, una constante por el momento absoluto de tercer orden dividido por la desviación típica al cubo y por raíz de n. En el caso de cien lanzamientos de moneda, la distancia máxima real resultó 0,0398, mientras la cota con una constante inferior a 0,5 (valor que debe verificarse en una fuente) da cerca de 0,047. Cuesta pensar que esa cota es pesimista pero útil. Cierra el bloque y conecta con errores asintóticos y con la corrección de continuidad.
 

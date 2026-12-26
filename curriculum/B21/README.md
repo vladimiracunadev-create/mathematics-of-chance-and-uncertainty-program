@@ -116,27 +116,27 @@ Ningún dato cambió entre los dos paneles. Cambió solo el marco, y con él la 
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
 | [B21-C01 — Media](B21-C01.md) | 📝 ficha (por desarrollar) | B18 |
-| [B21-C03 — Mediana](B21-C03.md) | 📝 ficha (por desarrollar) | B18 |
-| [B21-C05 — Moda](B21-C05.md) | 📝 ficha (por desarrollar) | B18 |
-| [B21-C07 — Cuantiles](B21-C07.md) | 📝 ficha (por desarrollar) | B18 |
-| [B21-C09 — Rango](B21-C09.md) | 📝 ficha (por desarrollar) | B18 |
-| [B21-C11 — Desviación](B21-C11.md) | 📝 ficha (por desarrollar) | B18 |
-| [B21-C13 — Asimetría](B21-C13.md) | 📝 ficha (por desarrollar) | B18 |
-| [B21-C15 — Curtosis](B21-C15.md) | 📝 ficha (por desarrollar) | B18 |
-| [B21-C17 — Histogramas](B21-C17.md) | 📝 ficha (por desarrollar) | B18 |
-| [B21-C19 — Valores atípicos](B21-C19.md) | 📝 ficha (por desarrollar) | B18 |
-| [B21-C21 — Escalas de medición](B21-C21.md) | 📝 ficha (por desarrollar) | B18 |
-| [B21-C22 — Tablas de frecuencia acumulada](B21-C22.md) | 📝 ficha (por desarrollar) | B18 |
-| [B21-C23 — Media ponderada y geométrica](B21-C23.md) | 📝 ficha (por desarrollar) | B18 |
-| [B21-C24 — Varianza muestral frente a poblacional](B21-C24.md) | 📝 ficha (por desarrollar) | B18 |
-| [B21-C25 — IQR y desviación absoluta mediana](B21-C25.md) | 📝 ficha (por desarrollar) | B18 |
-| [B21-C26 — Diagramas de caja](B21-C26.md) | 📝 ficha (por desarrollar) | B18 |
-| [B21-C27 — ECDF](B21-C27.md) | 📝 ficha (por desarrollar) | B18 |
-| [B21-C28 — Gráficos de dispersión](B21-C28.md) | 📝 ficha (por desarrollar) | B18 |
-| [B21-C29 — Asociación lineal y no lineal](B21-C29.md) | 📝 ficha (por desarrollar) | B18 |
-| [B21-C30 — Estadística por subgrupos](B21-C30.md) | 📝 ficha (por desarrollar) | B18 |
-| [B21-C31 — Datos faltantes y calidad descriptiva](B21-C31.md) | 📝 ficha (por desarrollar) | B18 |
-| [B21-C32 — Visualizaciones engañosas y ejes truncados](B21-C32.md) | 📝 ficha (por desarrollar) | B18 |
+| [B21-C02 — Mediana](B21-C02.md) | 📝 ficha (por desarrollar) | B18 |
+| [B21-C03 — Moda](B21-C03.md) | 📝 ficha (por desarrollar) | B18 |
+| [B21-C04 — Cuantiles](B21-C04.md) | 📝 ficha (por desarrollar) | B18 |
+| [B21-C05 — Rango](B21-C05.md) | 📝 ficha (por desarrollar) | B18 |
+| [B21-C06 — Desviación](B21-C06.md) | 📝 ficha (por desarrollar) | B18 |
+| [B21-C07 — Asimetría](B21-C07.md) | 📝 ficha (por desarrollar) | B18 |
+| [B21-C08 — Curtosis](B21-C08.md) | 📝 ficha (por desarrollar) | B18 |
+| [B21-C09 — Histogramas](B21-C09.md) | 📝 ficha (por desarrollar) | B18 |
+| [B21-C10 — Valores atípicos](B21-C10.md) | 📝 ficha (por desarrollar) | B18 |
+| [B21-C11 — Escalas de medición](B21-C11.md) | 📝 ficha (por desarrollar) | B18 |
+| [B21-C12 — Tablas de frecuencia acumulada](B21-C12.md) | 📝 ficha (por desarrollar) | B18 |
+| [B21-C13 — Media ponderada y geométrica](B21-C13.md) | 📝 ficha (por desarrollar) | B18 |
+| [B21-C14 — Varianza muestral frente a poblacional](B21-C14.md) | 📝 ficha (por desarrollar) | B18 |
+| [B21-C15 — IQR y desviación absoluta mediana](B21-C15.md) | 📝 ficha (por desarrollar) | B18 |
+| [B21-C16 — Diagramas de caja](B21-C16.md) | 📝 ficha (por desarrollar) | B18 |
+| [B21-C17 — ECDF](B21-C17.md) | 📝 ficha (por desarrollar) | B18 |
+| [B21-C18 — Gráficos de dispersión](B21-C18.md) | 📝 ficha (por desarrollar) | B18 |
+| [B21-C19 — Asociación lineal y no lineal](B21-C19.md) | 📝 ficha (por desarrollar) | B18 |
+| [B21-C20 — Estadística por subgrupos](B21-C20.md) | 📝 ficha (por desarrollar) | B18 |
+| [B21-C21 — Datos faltantes y calidad descriptiva](B21-C21.md) | 📝 ficha (por desarrollar) | B18 |
+| [B21-C22 — Visualizaciones engañosas y ejes truncados](B21-C22.md) | 📝 ficha (por desarrollar) | B18 |
 <!-- clases:fin -->
 
 ## Clase por clase
@@ -151,7 +151,7 @@ Un ejemplo breve: los datos 2, 4 y 9 suman 15 y son tres, así que la media es 5
 
 Lo que suele costar es entender que la media es sensible. Un único valor enorme la arrastra, como muestra la primera figura del bloque. También cuesta aceptar que la media puede no coincidir con ningún dato real, y que «el promedio de hijos» sea un número con decimales no significa nada absurdo. Esta clase conecta con la Mediana, que es su alternativa robusta, con la Desviación, que mide cuánto se alejan los datos de la media, y con la Media ponderada y geométrica, que la generalizan.
 
-### B21-C03 — Mediana
+### B21-C02 — Mediana
 
 Aquí se responde qué valor deja la mitad de los datos por debajo y la mitad por encima. La mediana es el dato que queda en el medio cuando se ordenan de menor a mayor. Si el número de datos es par, no hay un único dato central y se toma el punto medio entre los dos centrales. Su atractivo es que solo depende del orden, no de cuán grandes sean los extremos.
 
@@ -159,7 +159,7 @@ Un ejemplo breve: con los tiempos 12, 15, 15, 16, 18, 20, 22, 25 y 95 la mediana
 
 Lo que suele costar es recordar que hay que ordenar antes de elegir, y que con cantidad par de datos no se escoge uno, sino que se promedian los dos centrales. También cuesta ver que la mediana pierde información: no distingue entre un 25 y un 2.500 si ambos están por encima del centro. Conecta con Cuantiles, de los que es un caso particular, con Valores atípicos, ante los que resiste, y con IQR y desviación absoluta mediana, que son medidas de dispersión construidas a su alrededor.
 
-### B21-C05 — Moda
+### B21-C03 — Moda
 
 La pregunta es cuál es el valor que más se repite. La moda es el dato de mayor frecuencia, y a diferencia de la media y la mediana no necesita que los datos sean números: sirve para colores, marcas o categorías. Es la única medida central que tiene sentido cuando la variable solo clasifica.
 
@@ -167,7 +167,7 @@ Un ejemplo breve: en los tiempos 12, 15, 15, 16, 18, 20, 22, 25 y 95 la moda es 
 
 Lo que suele costar es que con datos continuos, medidos con muchos decimales, casi nunca hay valores repetidos, y entonces se habla de la clase modal de un histograma, es decir, del tramo más poblado. También cuesta aceptar que una moda puede estar lejos del centro. Conecta con Escalas de medición, que explica por qué la moda es la única medida legítima para categorías, con Histogramas, donde se ve como un pico, y con Estadística por subgrupos, porque dos modas suelen señalar dos subgrupos.
 
-### B21-C07 — Cuantiles
+### B21-C04 — Cuantiles
 
 Esta clase responde a cómo cortar un conjunto ordenado de datos en trozos del mismo tamaño. Un cuantil de orden p deja por debajo una proporción p de los datos. Los cuartiles cortan en cuatro partes, los deciles en diez y los percentiles en cien. La mediana es el cuartil del medio, el percentil 50.
 
@@ -175,7 +175,7 @@ Un ejemplo breve: con los nueve tiempos de espera ficticios, el primer cuartil e
 
 Lo que suele costar es una sorpresa incómoda: no hay una única definición de cuantil. Los programas usan varios métodos de interpolación que dan resultados algo distintos con pocos datos, y con el método exclusivo el tercer cuartil de ese mismo conjunto sería 23,5. La buena práctica es decir siempre qué método se usó. Conecta con Mediana, con Rango y con IQR, porque el rango intercuartílico es la distancia entre dos cuantiles, y con Diagramas de caja y ECDF, que son dibujos de cuantiles.
 
-### B21-C09 — Rango
+### B21-C05 — Rango
 
 La pregunta es cuánto se extiende el conjunto de datos de punta a punta. El rango es el máximo menos el mínimo. Es la medida de dispersión más sencilla que existe y se entiende en un segundo.
 
@@ -183,7 +183,7 @@ Un ejemplo breve: en los tiempos de espera el máximo es 95 y el mínimo es 12, 
 
 Lo que suele costar es entender por qué algo tan simple se usa tan poco como único resumen. El rango solo mira dos datos, el mayor y el menor, y se olvida de todos los demás. Además tiende a crecer cuando se añaden datos, porque cuantos más datos hay, más probable es que aparezca uno extremo. Conecta con Cuantiles, que ofrecen rangos recortados como el intercuartílico, con Desviación, que usa todos los datos, y con Valores atípicos, que son precisamente los que inflan el rango.
 
-### B21-C11 — Desviación
+### B21-C06 — Desviación
 
 Aquí se pregunta cuánto se separan, en promedio, los datos de su centro. La idea es medir la distancia de cada dato a la media y resumirla. Como las distancias con signo suman cero, se elevan al cuadrado, se promedian y se obtiene la varianza. La desviación estándar es la raíz cuadrada de la varianza, y tiene la ventaja de venir en las mismas unidades que los datos.
 
@@ -191,7 +191,7 @@ Un ejemplo breve: para 2, 4, 4, 4, 5, 5, 7 y 9 la media es 5, los cuadrados de l
 
 Lo que suele costar es el porqué del cuadrado y la raíz, que parecen un rodeo, y la diferencia entre dividir entre n o entre n menos uno, que se aclara en otra clase. También cuesta interpretar el número: una desviación de 2 es grande o pequeña según la escala de los datos. Conecta con Media, de la que depende, con Varianza muestral frente a poblacional, con Asimetría y Curtosis, que usan potencias más altas de las mismas desviaciones, y con IQR y desviación absoluta mediana, que son sus versiones robustas.
 
-### B21-C13 — Asimetría
+### B21-C07 — Asimetría
 
 La pregunta es si la distribución se estira más hacia un lado que hacia el otro. Una distribución es simétrica si el lado izquierdo es el espejo del derecho. Es asimétrica positiva si tiene una cola larga hacia los valores altos, y negativa si la cola larga va hacia los bajos. El coeficiente de asimetría resume esto en un número, que es positivo, cero o negativo según el caso.
 
@@ -199,7 +199,7 @@ Un ejemplo breve: los nueve tiempos de espera tienen un coeficiente de asimetrí
 
 Lo que suele costar es el nombre, porque «asimetría positiva» suena a algo bueno y solo describe la dirección de la cola. También cuesta que existan varias fórmulas, algunas con correcciones para muestras pequeñas, y que con pocos datos el número sea muy inestable. Conecta con Media y Mediana, cuya separación es una pista de asimetría, con Curtosis, que mira el siguiente momento, y con Histogramas, donde la asimetría se ve de un vistazo.
 
-### B21-C15 — Curtosis
+### B21-C08 — Curtosis
 
 Aquí se estudia cuánto pesan las colas de una distribución frente a su centro. La curtosis mide, en un número, si los valores extremos son frecuentes o raros. La referencia habitual es la distribución normal, que tiene curtosis 3. Lo que supera ese valor se llama exceso de curtosis positivo y indica colas más pesadas.
 
@@ -207,7 +207,7 @@ Un ejemplo breve: para los nueve tiempos con el 95, la curtosis calculada con mo
 
 Lo que suele costar es la interpretación. Se dice a veces que la curtosis mide «lo puntiaguda» que es una curva, y eso es engañoso: lo que mide es el peso de las colas. Conecta con Asimetría, con Desviación, con Valores atípicos, que son lo que más pesa en ella, y con los bloques posteriores de distribuciones, donde las colas pesadas importan mucho en riesgo.
 
-### B21-C17 — Histogramas
+### B21-C09 — Histogramas
 
 La pregunta es cómo dibujar la forma de una variable numérica. El histograma divide el rango de valores en tramos consecutivos llamados clases o cajones, cuenta cuántos datos caen en cada uno y dibuja una barra por tramo. Las barras van pegadas porque el eje es continuo, y lo que importa es el área.
 
@@ -215,7 +215,7 @@ Un ejemplo breve: con los ocho tiempos sin el 95 y tramos de cinco minutos, el t
 
 Lo que suele costar es la elección del ancho de los tramos. Con tramos demasiado anchos se pierde la forma, y con tramos demasiado estrechos aparece ruido que no significa nada. No existe un ancho perfecto, y por eso se prueban varios. Conecta con Moda, que es el pico, con Asimetría y Curtosis, que describen la forma, con ECDF, que es una alternativa que no necesita elegir tramos, y con Visualizaciones engañosas, porque el histograma también admite trucos.
 
-### B21-C19 — Valores atípicos
+### B21-C10 — Valores atípicos
 
 Se responde a la pregunta de qué hacer con los datos que parecen no pertenecer al grupo. Un valor atípico es uno muy alejado del resto. Hay reglas para señalarlos, como marcar todo dato que quede más allá de una vez y media el rango intercuartílico por fuera de la caja. Pero la regla solo avisa: decidir si el dato es un error, un caso raro verdadero o la señal de un fenómeno distinto exige conocer el contexto.
 
@@ -223,7 +223,7 @@ Un ejemplo breve: con cuartiles 15 y 22, el rango intercuartílico es 7, y las c
 
 Lo que suele costar es resistir dos tentaciones opuestas: borrar los atípicos sin pensar, porque estorban, o ignorar que existen. Se tiene que investigar primero qué son. Conecta con IQR y desviación absoluta mediana, que dan la regla, con Diagramas de caja, que los dibujan, con Datos faltantes y calidad descriptiva, porque muchos atípicos son errores de captura, y con Media y Rango, que son las medidas que más sufren.
 
-### B21-C21 — Escalas de medición
+### B21-C11 — Escalas de medición
 
 La pregunta es qué operaciones tienen sentido según cómo se midió cada variable. La clasificación clásica distingue cuatro escalas. La nominal solo clasifica, como el color o la ciudad. La ordinal además ordena, como «bajo, medio, alto». La de intervalo tiene distancias con sentido pero cero arbitrario, como la temperatura en grados Celsius. La de razón tiene un cero verdadero, como la longitud o el dinero.
 
@@ -231,7 +231,7 @@ Un ejemplo breve: calcular la media de los números de camiseta de un equipo es 
 
 Lo que suele costar es que la clasificación admite matices y debates, y que en la práctica se calculan medias de escalas ordinales, como las encuestas de acuerdo de uno a cinco, con cautela. Conecta con Moda, la única medida válida para categorías, con Mediana, válida desde las ordinales, con Media, que pide intervalo o razón, y con Media geométrica, que pide razón.
 
-### B21-C22 — Tablas de frecuencia acumulada
+### B21-C12 — Tablas de frecuencia acumulada
 
 Aquí se aprende a resumir un conjunto de datos en una tabla que dice cuántas veces aparece cada valor y cuántos datos hay hasta ese valor inclusive. La frecuencia absoluta es el conteo, la relativa es el conteo dividido entre el total, y la acumulada es la suma corrida de las anteriores.
 
@@ -239,7 +239,7 @@ Un ejemplo breve: con los diez datos 1, 2, 2, 3, 3, 3, 4, 4, 4 y 4, el valor 3 a
 
 Lo que suele costar es la lectura inversa, de la tabla a los cuantiles: encontrar el primer valor cuya frecuencia acumulada alcance la proporción buscada. También cuesta cuando los datos se agrupan en intervalos, porque se pierde el valor exacto de cada dato. Conecta con Cuantiles, con Histogramas, de los que es la versión numérica, y con ECDF, que es su versión gráfica y exacta.
 
-### B21-C23 — Media ponderada y geométrica
+### B21-C13 — Media ponderada y geométrica
 
 La pregunta es qué hacer cuando no todos los datos pesan igual, o cuando se combinan por multiplicación. La media ponderada asigna a cada dato un peso y divide la suma de valor por peso entre la suma de los pesos. La media geométrica es la raíz n-ésima del producto de n números positivos, y es la que corresponde a factores de crecimiento.
 
@@ -247,7 +247,7 @@ Un ejemplo breve: una nota final se forma con 20 por ciento de una prueba con 6,
 
 Lo que suele costar es elegir la media adecuada y no usar la aritmética de factores de crecimiento. Conecta con Media, de la que es generalización, con Escalas de medición, y con los bloques de porcentajes del primer bloque del programa y de series posteriores.
 
-### B21-C24 — Varianza muestral frente a poblacional
+### B21-C14 — Varianza muestral frente a poblacional
 
 La pregunta es por qué a veces se divide entre n y a veces entre n menos uno. Si los datos son toda la población, se divide entre n y se obtiene la varianza poblacional. Si son una muestra de una población mayor, se divide entre n menos uno y se obtiene la varianza muestral, que corrige una tendencia a quedarse corta.
 
@@ -255,7 +255,7 @@ Un ejemplo breve: con 2, 4, 4, 4, 5, 5, 7 y 9, la suma de cuadrados de desviacio
 
 Lo que suele costar es el porqué. Una intuición es que las desviaciones respecto a la media de la muestra suman cero, así que solo n menos uno de ellas son libres. Otra es que la media de la muestra está hecha a la medida de esos datos, y por eso las desviaciones respecto a ella son algo menores que respecto a la media real. Conecta con Desviación, con la inferencia posterior, donde esta corrección se demuestra, y con B18, donde la varianza teórica aparece sin esta distinción.
 
-### B21-C25 — IQR y desviación absoluta mediana
+### B21-C15 — IQR y desviación absoluta mediana
 
 Se responde cómo medir la dispersión sin que un dato extremo la dispare. El rango intercuartílico, IQR, es la diferencia entre el tercer y el primer cuartil, la anchura de la mitad central de los datos. La desviación absoluta mediana, MAD, es la mediana de las distancias de cada dato a la mediana.
 
@@ -263,7 +263,7 @@ Un ejemplo breve: los nueve tiempos tienen un IQR de 7 y una MAD de 3. Su desvia
 
 Lo que suele costar es la elección: la robusta no es siempre la mejor, porque a veces el dato extremo es justamente lo importante, como en riesgos de cola. Conecta con Cuantiles, Mediana, Valores atípicos y Diagramas de caja.
 
-### B21-C26 — Diagramas de caja
+### B21-C16 — Diagramas de caja
 
 La pregunta es cómo resumir en un solo dibujo la posición, la dispersión y los atípicos. El diagrama de caja dibuja una caja desde el primer al tercer cuartil con una línea en la mediana, unos bigotes que se extienden hasta el dato más lejano dentro de las cercas, y puntos para lo que queda fuera.
 
@@ -271,7 +271,7 @@ Un ejemplo breve: en la primera figura, la caja va de 15 a 22, la mediana está 
 
 Lo que suele costar es leerlo bien: la caja no muestra la forma interna, y dos distribuciones muy distintas pueden dibujar la misma caja. Es una herramienta para comparar grupos más que para ver la forma. Conecta con Cuantiles, IQR, Valores atípicos y Estadística por subgrupos, donde se dibujan varias cajas juntas.
 
-### B21-C27 — ECDF
+### B21-C17 — ECDF
 
 Aquí se responde cómo mostrar todos los datos acumulados sin elegir tramos. La función de distribución empírica, ECDF por sus siglas en inglés, vale en cada punto x la proporción de datos menores o iguales que x. Es una escalera que sube un escalón de altura uno entre n en cada dato y llega a uno al final.
 
@@ -279,7 +279,7 @@ Un ejemplo breve: con los diez datos 1, 2, 2, 3, 3, 3, 4, 4, 4, 4, la ECDF vale 
 
 Lo que suele costar es que parece menos amable que el histograma, aunque ofrece más: no oculta nada y permite comparar dos grupos dibujando sus escaleras. Conecta con Tablas de frecuencia acumulada, con Cuantiles, con Histogramas, y con la inferencia posterior, donde la ECDF es el estimador de la distribución verdadera.
 
-### B21-C28 — Gráficos de dispersión
+### B21-C18 — Gráficos de dispersión
 
 La pregunta es cómo ver la relación entre dos variables numéricas medidas en los mismos individuos. Cada individuo es un punto cuyas coordenadas son sus dos valores. De la nube de puntos se lee dirección, fuerza, forma y puntos raros.
 
@@ -287,7 +287,7 @@ Un ejemplo breve: con las parejas 1 con 2, 2 con 4, 3 con 5, 4 con 4, 5 con 6 y 
 
 Lo que suele costar es dibujar antes de calcular y mirar la nube con paciencia. También cuesta saber cuál variable va en cada eje y no confundir una nube densa con una relación causal. Conecta con Asociación lineal y no lineal, con Valores atípicos, con Estadística por subgrupos, porque los colores revelan grupos ocultos, y con Visualizaciones engañosas.
 
-### B21-C29 — Asociación lineal y no lineal
+### B21-C19 — Asociación lineal y no lineal
 
 Aquí se estudia cuánto de la relación entre dos variables es una recta. El coeficiente de correlación de Pearson, que se escribe r, vale entre menos uno y uno. Cerca de uno, los puntos suben en línea; cerca de menos uno, bajan; cerca de cero, no hay relación lineal. Pero cero no significa independencia.
 
@@ -295,7 +295,7 @@ Un ejemplo breve: con las equis menos tres a tres y las ye iguales a su cuadrado
 
 Lo que suele costar es recordar que la correlación solo ve rectas y que no prueba causas. Conecta con Gráficos de dispersión, con Valores atípicos, que pueden fabricarla o destruirla, y con los bloques posteriores de regresión y de dependencia entre variables aleatorias.
 
-### B21-C30 — Estadística por subgrupos
+### B21-C20 — Estadística por subgrupos
 
 La pregunta es qué pasa con un resumen general cuando los datos provienen de grupos distintos. Calcular las medidas dentro de cada subgrupo puede cambiar la conclusión. A veces un grupo gana en cada subgrupo y pierde en el total, un fenómeno conocido como paradoja de Simpson.
 
@@ -303,7 +303,7 @@ Un ejemplo breve con datos ficticios: el tratamiento A tiene éxito en 273 de 35
 
 Lo que suele costar es decidir cuál lectura es la correcta, la global o la desglosada. No hay una regla puramente aritmética; depende de la causa que genera los datos. Conecta con Diagramas de caja por grupo, con Asociación lineal, con Datos faltantes y con la inferencia causal posterior.
 
-### B21-C31 — Datos faltantes y calidad descriptiva
+### B21-C21 — Datos faltantes y calidad descriptiva
 
 Aquí se pregunta qué hacemos con las celdas vacías y con los datos dudosos antes de resumir nada. Un dato faltante puede ser un olvido sin importancia o una señal. Si faltan al azar, el resumen pierde precisión; si faltan por una razón ligada a lo que se mide, el resumen se sesga.
 
@@ -311,7 +311,7 @@ Un ejemplo breve: si en una encuesta de ingresos los que más ganan no contestan
 
 Lo que suele costar es la tentación de borrar las filas incompletas o de rellenar con la media sin avisar, lo que encoge artificialmente la dispersión. También cuesta documentar la calidad: unidades, duplicados, rangos imposibles. Conecta con Valores atípicos, con Estadística por subgrupos y con Visualizaciones engañosas, y es un cierre honesto antes de pasar a la inferencia.
 
-### B21-C32 — Visualizaciones engañosas y ejes truncados
+### B21-C22 — Visualizaciones engañosas y ejes truncados
 
 La pregunta final es cuándo un gráfico verdadero engaña. Los trucos habituales son cortar el eje vertical, usar áreas o volúmenes para representar una sola dimensión, elegir la ventana temporal que más conviene, mezclar escalas y omitir la incertidumbre.
 

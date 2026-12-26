@@ -41,7 +41,7 @@ El temario recorre tres territorios. El primero es el de los datos: cómo se reg
 
 Es un bloque conceptual y metodológico. No encontrarás aquí instrucciones para apostar ni para esquivar controles, ni se nombran casos reales ni personas. Los ejemplos usan datos inventados y los números que aparecen se comprobaron con código. Lo que se aprende es un método de análisis que sirve igual en una carrera, en un laboratorio o en una oficina de cuentas.
 
-Una advertencia sobre el estado del trabajo. El temario de las veintidós clases está revisado, pero ninguna de ellas está desarrollada todavía. De todo el programa, solo cinco clases de B01 (C01, C03, C05, C07 y C09) lo están. Este documento explica lo que se estudiará en cada clase de B55 y cómo encajan, pero no sustituye a las clases ni debe leerse como una clase terminada o revisada por una persona independiente.
+Una advertencia sobre el estado del trabajo. El temario de las veintidós clases está revisado, pero ninguna de ellas está desarrollada todavía. De todo el programa, solo cinco clases de B01 (C01, C02, C03, C04 y C05) lo están. Este documento explica lo que se estudiará en cada clase de B55 y cómo encajan, pero no sustituye a las clases ni debe leerse como una clase terminada o revisada por una persona independiente.
 
 Y una advertencia sobre el alcance. Las normas de cada país, de cada hipódromo y de cada organismo cambian con el tiempo. Cuando una clase hable de reglas concretas, habrá que verificarlas con la fuente primaria y con su fecha de vigencia. Aquí se enseña a leer una norma, no se afirma lo que dice ninguna en particular.
 
@@ -115,27 +115,27 @@ El embudo no dice que los detectores sean inútiles. Dice que una alerta es el c
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
 | [B55-C01 — Fraude documental](B55-C01.md) | 📝 ficha (por desarrollar) | B52, B91, B94 |
-| [B55-C03 — Integridad de resultados](B55-C03.md) | 📝 ficha (por desarrollar) | B52, B91, B94 |
-| [B55-C05 — Datos anómalos](B55-C05.md) | 📝 ficha (por desarrollar) | B52, B91, B94 |
-| [B55-C07 — Trazabilidad](B55-C07.md) | 📝 ficha (por desarrollar) | B52, B91, B94 |
-| [B55-C09 — Controles de operador](B55-C09.md) | 📝 ficha (por desarrollar) | B52, B91, B94 |
-| [B55-C11 — Gobernanza](B55-C11.md) | 📝 ficha (por desarrollar) | B52, B91, B94 |
-| [B55-C13 — Explicabilidad](B55-C13.md) | 📝 ficha (por desarrollar) | B52, B91, B94 |
-| [B55-C15 — Revisión humana](B55-C15.md) | 📝 ficha (por desarrollar) | B52, B91, B94 |
-| [B55-C17 — Ética](B55-C17.md) | 📝 ficha (por desarrollar) | B52, B91, B94 |
-| [B55-C19 — Informe reproducible](B55-C19.md) | 📝 ficha (por desarrollar) | B52, B91, B94 |
-| [B55-C21 — Integridad de inscripciones y resultados](B55-C21.md) | 📝 ficha (por desarrollar) | B52, B91, B94 |
-| [B55-C22 — Control de cambios en datos](B55-C22.md) | 📝 ficha (por desarrollar) | B52, B91, B94 |
-| [B55-C23 — Anomalías de cronometraje](B55-C23.md) | 📝 ficha (por desarrollar) | B52, B91, B94 |
-| [B55-C24 — Controles de acceso a sistemas](B55-C24.md) | 📝 ficha (por desarrollar) | B52, B91, B94 |
-| [B55-C25 — Registro de incidentes](B55-C25.md) | 📝 ficha (por desarrollar) | B52, B91, B94 |
-| [B55-C26 — Falsos positivos y explicaciones alternativas](B55-C26.md) | 📝 ficha (por desarrollar) | B52, B91, B94 |
-| [B55-C27 — Sesgo por disponibilidad de datos](B55-C27.md) | 📝 ficha (por desarrollar) | B52, B91, B94 |
-| [B55-C28 — Auditoría de proveedores](B55-C28.md) | 📝 ficha (por desarrollar) | B52, B91, B94 |
-| [B55-C29 — Integridad deportiva y organismos competentes](B55-C29.md) | 📝 ficha (por desarrollar) | B52, B91, B94 |
-| [B55-C30 — Bienestar animal y documentación](B55-C30.md) | 📝 ficha (por desarrollar) | B52, B91, B94 |
-| [B55-C31 — Protección de denunciantes](B55-C31.md) | 📝 ficha (por desarrollar) | B52, B91, B94 |
-| [B55-C32 — Informe de evidencia sin atribuciones infundadas](B55-C32.md) | 📝 ficha (por desarrollar) | B52, B91, B94 |
+| [B55-C02 — Integridad de resultados](B55-C02.md) | 📝 ficha (por desarrollar) | B52, B91, B94 |
+| [B55-C03 — Datos anómalos](B55-C03.md) | 📝 ficha (por desarrollar) | B52, B91, B94 |
+| [B55-C04 — Trazabilidad](B55-C04.md) | 📝 ficha (por desarrollar) | B52, B91, B94 |
+| [B55-C05 — Controles de operador](B55-C05.md) | 📝 ficha (por desarrollar) | B52, B91, B94 |
+| [B55-C06 — Gobernanza](B55-C06.md) | 📝 ficha (por desarrollar) | B52, B91, B94 |
+| [B55-C07 — Explicabilidad](B55-C07.md) | 📝 ficha (por desarrollar) | B52, B91, B94 |
+| [B55-C08 — Revisión humana](B55-C08.md) | 📝 ficha (por desarrollar) | B52, B91, B94 |
+| [B55-C09 — Ética](B55-C09.md) | 📝 ficha (por desarrollar) | B52, B91, B94 |
+| [B55-C10 — Informe reproducible](B55-C10.md) | 📝 ficha (por desarrollar) | B52, B91, B94 |
+| [B55-C11 — Integridad de inscripciones y resultados](B55-C11.md) | 📝 ficha (por desarrollar) | B52, B91, B94 |
+| [B55-C12 — Control de cambios en datos](B55-C12.md) | 📝 ficha (por desarrollar) | B52, B91, B94 |
+| [B55-C13 — Anomalías de cronometraje](B55-C13.md) | 📝 ficha (por desarrollar) | B52, B91, B94 |
+| [B55-C14 — Controles de acceso a sistemas](B55-C14.md) | 📝 ficha (por desarrollar) | B52, B91, B94 |
+| [B55-C15 — Registro de incidentes](B55-C15.md) | 📝 ficha (por desarrollar) | B52, B91, B94 |
+| [B55-C16 — Falsos positivos y explicaciones alternativas](B55-C16.md) | 📝 ficha (por desarrollar) | B52, B91, B94 |
+| [B55-C17 — Sesgo por disponibilidad de datos](B55-C17.md) | 📝 ficha (por desarrollar) | B52, B91, B94 |
+| [B55-C18 — Auditoría de proveedores](B55-C18.md) | 📝 ficha (por desarrollar) | B52, B91, B94 |
+| [B55-C19 — Integridad deportiva y organismos competentes](B55-C19.md) | 📝 ficha (por desarrollar) | B52, B91, B94 |
+| [B55-C20 — Bienestar animal y documentación](B55-C20.md) | 📝 ficha (por desarrollar) | B52, B91, B94 |
+| [B55-C21 — Protección de denunciantes](B55-C21.md) | 📝 ficha (por desarrollar) | B52, B91, B94 |
+| [B55-C22 — Informe de evidencia sin atribuciones infundadas](B55-C22.md) | 📝 ficha (por desarrollar) | B52, B91, B94 |
 <!-- clases:fin -->
 
 ## Clase por clase
@@ -146,87 +146,87 @@ Aquí se describe qué se estudia en cada clase. Cada descripción responde a un
 
 ¿Cómo se reconoce que un papel o un archivo no es lo que dice ser? La idea central es que un documento es una afirmación, y toda afirmación puede comprobarse contra otra fuente independiente. Un certificado, una inscripción o una hoja de resultados dicen algo sobre el mundo, y esa afirmación se contrasta con registros paralelos. Un ejemplo ficticio: una hoja de resultados indica que el caballo B llegó segundo, pero el registro de la fotografía de llegada, guardado por otra persona, lo sitúa tercero. La discrepancia no prueba mala intención, pero obliga a averiguar cuál de los dos registros es el fiel. Lo que más cuesta es no confundir un error de copia con una falsificación. La clase se apoya en lo aprendido en B94 y abre el camino a Integridad de resultados y a Trazabilidad, que ofrecen las herramientas para contrastar.
 
-### B55-C03 — Integridad de resultados
+### B55-C02 — Integridad de resultados
 
 ¿Qué significa que el resultado publicado de una carrera sea íntegro? Significa que coincide con lo que ocurrió y que nadie lo cambió después sin dejar rastro. La clase separa tres capas: el hecho (el orden real de llegada), el registro (lo que se anotó) y la publicación (lo que se difundió). Cada paso entre capas es una oportunidad de error o de manipulación, y por tanto un punto donde conviene un control. Un caso ficticio: se corrige un puesto una hora después de publicarse; la corrección es legítima si queda anotado quién la pidió, por qué y con qué prueba. Cuesta entender que integridad no es lo mismo que exactitud: un dato puede ser íntegro y estar equivocado desde el origen. Conecta con Fraude documental, Control de cambios en datos y Anomalías de cronometraje.
 
-### B55-C05 — Datos anómalos
+### B55-C03 — Datos anómalos
 
 ¿Qué es un dato raro y qué hacemos con él? Un dato anómalo es un valor que se aparta de lo que el resto de los datos hace esperar. La clase presenta dos maneras de medir ese apartamiento: contar cuántas desviaciones típicas separan un valor de la media y comparar con la mediana y su desviación robusta. Un ejemplo breve: en diez tiempos de una prueba ficticia, un tiempo de 65,0 segundos se aleja unas tres desviaciones de la media del grupo. La clase insiste en que anómalo no significa incorrecto ni sospechoso: significa merecedor de una mirada. Lo que más cuesta es resistir la tentación de borrar el valor incómodo para que el modelo funcione. Se conecta con Falsos positivos, Cronometraje y Sesgo por disponibilidad de datos.
 
-### B55-C07 — Trazabilidad
+### B55-C04 — Trazabilidad
 
 ¿Puedo reconstruir de dónde salió un dato y qué le pasó por el camino? La trazabilidad es la capacidad de seguir un dato desde su origen hasta su uso, con quién lo tocó y cuándo. La clase explica el registro de actividad, las versiones y los resúmenes criptográficos, que sirven para detectar que algo cambió sin necesidad de ver qué. Un ejemplo ficticio: tres registros encadenados, cada uno con el resumen del anterior, de modo que alterar el segundo estropea los resúmenes de todos los que le siguen. Cuesta distinguir entre registrar mucho y registrar bien: un diario enorme que nadie puede leer no es trazabilidad. Conecta con Control de cambios, Registro de incidentes y Informe reproducible.
 
-### B55-C09 — Controles de operador
+### B55-C05 — Controles de operador
 
 ¿Qué controles debe tener quien gestiona una competición o un sistema de datos? Un operador es quien administra, y por eso concentra poder sobre los registros. La idea central es que los controles no parten de la desconfianza hacia las personas, sino del reconocimiento de que cualquiera se equivoca. Se estudian la separación de funciones, la doble verificación y las revisiones periódicas. Un ejemplo ficticio: quien carga los resultados no es quien los aprueba. Cuesta ver que un control mal diseñado se convierte en una formalidad que nadie lee. La clase se apoya en B91 y se prolonga en Controles de acceso, Gobernanza y Auditoría de proveedores.
 
-### B55-C11 — Gobernanza
+### B55-C06 — Gobernanza
 
 ¿Quién decide qué, con qué reglas y con qué rendición de cuentas? La gobernanza es el conjunto de papeles, normas y procedimientos que reparten las decisiones. Para auditar hace falta saber primero quién tiene la responsabilidad de cada cosa, porque un hallazgo sin destinatario no sirve. Se estudian conceptos como competencia, conflicto de intereses y rendición de cuentas. Un ejemplo ficticio: si un auditor interno depende del mismo responsable al que audita, su independencia queda comprometida. Lo que cuesta es acostumbrarse a que la respuesta correcta suele depender de la jurisdicción y de la fecha, y debe verificarse en el texto vigente. Conecta con Controles de operador, Organismos competentes y Ética.
 
-### B55-C13 — Explicabilidad
+### B55-C07 — Explicabilidad
 
 ¿Puedo explicar por qué un sistema marcó una carrera como sospechosa? La explicabilidad es la capacidad de decir, en lenguaje humano, qué datos y qué regla llevaron a una alerta. La clase sostiene que una alerta que no se puede explicar no se puede revisar ni defender. Se comparan reglas simples, como un umbral, con modelos más complejos, y se discute qué se gana y qué se pierde con cada uno. Un ejemplo ficticio: «el tiempo estuvo a más de tres desviaciones del grupo» es explicable; «el sistema dio puntuación alta» no lo es. Cuesta aceptar que a veces conviene un método algo menos potente pero comprensible. Conecta con Datos anómalos, Revisión humana y Falsos positivos.
 
-### B55-C15 — Revisión humana
+### B55-C08 — Revisión humana
 
 ¿Qué papel tiene una persona cuando un sistema ya ha marcado una alerta? La clase defiende que la persona no está para firmar lo que dice la máquina, sino para dudar de ella con método. Revisar es buscar explicaciones alternativas, pedir datos que faltan y registrar el razonamiento. Un ejemplo ficticio: ante un tiempo muy rápido, la revisora comprueba el estado de la pista, la sincronización del reloj y el tramo medido antes de concluir nada. Lo que más cuesta es el llamado sesgo de automatización, la tendencia a creer lo que dice la máquina por el simple hecho de que lo dice. Conecta con Explicabilidad, Falsos positivos y Ética.
 
-### B55-C17 — Ética
+### B55-C09 — Ética
 
 ¿Qué debemos y qué no debemos hacer con los datos y con las personas que aparecen en ellos? La ética de la auditoría descansa en unas pocas ideas: proporcionalidad, presunción de inocencia, minimización de datos y respeto al debido proceso. La clase las explica con casos de dilema, no con listas de prohibiciones. Un ejemplo ficticio: publicar el nombre de una persona por una alerta no confirmada puede causar un daño que ninguna rectificación posterior repara. Cuesta ver que también existe un daño por omisión, el de callar algo que sí está probado. Conecta con Gobernanza, Revisión humana, Denunciantes e Informe sin atribuciones infundadas.
 
-### B55-C19 — Informe reproducible
+### B55-C10 — Informe reproducible
 
 ¿Cómo escribo un informe que otra persona pueda repetir y llegar al mismo resultado? Un informe reproducible dice qué datos usó, en qué versión, qué pasos siguió y con qué herramientas. La clase enseña a fijar las entradas con un resumen criptográfico, a guardar las semillas de cualquier proceso aleatorio y a separar los hechos de las conclusiones. Un ejemplo ficticio: el informe incluye el resumen del archivo analizado, de modo que cualquiera comprueba que trabaja con el mismo. Lo que cuesta es documentar mientras se trabaja y no después, cuando ya se olvidó qué se hizo. Se apoya en Trazabilidad y desemboca en Informe sin atribuciones infundadas.
 
-### B55-C21 — Integridad de inscripciones y resultados
+### B55-C11 — Integridad de inscripciones y resultados
 
 ¿Qué puede fallar entre que un caballo se inscribe y que su resultado se publica? La clase sigue el ciclo completo de una participación: inscripción, admisión, carrera, resultado y reclamaciones. En cada etapa hay datos que deben coincidir con los de la etapa anterior. Un ejemplo ficticio: un caballo aparece en los resultados pero no figura en la lista de admitidos, y la discrepancia obliga a revisar ambos registros. Cuesta mantener a la vez la visión de conjunto y el detalle de cada paso. Conecta con Integridad de resultados, Fraude documental y Control de cambios en datos, y las reúne en un recorrido continuo.
 
-### B55-C22 — Control de cambios en datos
+### B55-C12 — Control de cambios en datos
 
 ¿Cómo se gestiona una corrección sin destruir la historia? Un control de cambios exige que cada modificación quede registrada con autor, fecha, motivo y valor anterior, y que el valor anterior no se borre. La clase compara el borrado con la anotación de una nueva versión. Un ejemplo ficticio: un tiempo corregido de 72,4 a 72,1 segundos conserva ambas cifras y la razón del cambio. Lo que más cuesta es aceptar que corregir a escondidas, aunque se corrija bien, destruye la confianza. Se apoya en Trazabilidad, se vincula con Controles de acceso y alimenta el Registro de incidentes.
 
-### B55-C23 — Anomalías de cronometraje
+### B55-C13 — Anomalías de cronometraje
 
 ¿Qué hace sospechoso un tiempo y qué lo hace simplemente inusual? La clase estudia cómo se mide el tiempo en una carrera, qué errores introducen los relojes y la sincronización, y cómo se comparan tiempos de pistas, distancias y estados del terreno distintos. Un ejemplo ficticio: un tiempo rápido en un tramo es poco informativo si la pista se declaró rápida ese día y otros caballos también corrieron más que de costumbre. Cuesta separar el efecto del terreno del efecto del caballo. Conecta con Datos anómalos, Falsos positivos y Sesgo por disponibilidad de datos, y con los conceptos de B52 sobre tiempos y pistas.
 
-### B55-C24 — Controles de acceso a sistemas
+### B55-C14 — Controles de acceso a sistemas
 
 ¿Quién puede ver y quién puede modificar cada dato? La clase aplica la idea de privilegio mínimo: cada persona recibe solo el acceso que necesita para su tarea. Se estudian cuentas personales, registros de entrada, revocación de permisos y revisión periódica de quién tiene qué. Un ejemplo ficticio: una cuenta compartida impide saber quién editó un resultado, y por eso se sustituye por cuentas individuales. Lo que cuesta es que los controles de acceso parecen una molestia hasta el día en que hace falta atribuir un cambio. Se apoya en B91, y se enlaza con Controles de operador, Control de cambios y Registro de incidentes.
 
-### B55-C25 — Registro de incidentes
+### B55-C15 — Registro de incidentes
 
 ¿Cómo se documenta algo que salió mal o parece haber salido mal? Un registro de incidentes anota qué se observó, cuándo, quién lo notó, qué se hizo y qué se decidió. La clase insiste en que se registra lo observable, no las sospechas sobre personas. Un ejemplo ficticio: «el reloj de meta marcó cero segundos de retraso respecto a la fotografía en dos carreras seguidas» es un registro útil; «el cronometrador hizo trampa» no lo es. Cuesta ser breve y exacto a la vez. Conecta con Trazabilidad, Controles de acceso y Denunciantes, y es la materia prima de los informes.
 
-### B55-C26 — Falsos positivos y explicaciones alternativas
+### B55-C16 — Falsos positivos y explicaciones alternativas
 
 ¿Por qué casi todas las alertas de un buen detector pueden ser falsas? Un falso positivo es una alerta sin irregularidad real. La clase explica el efecto de la tasa base con un cálculo de probabilidad condicional: cuando lo buscado es muy raro, hasta un detector bueno produce más falsas alarmas que aciertos. Un ejemplo ficticio: con dos irregularidades reales en mil carreras, solo unas tres de cada cien alertas son reales. Se practica también a listar explicaciones alternativas y a ver qué dato las separaría. Cuesta pensar en frecuencias en lugar de en porcentajes. Se apoya en Datos anómalos y sostiene Revisión humana y el Informe sin atribuciones infundadas.
 
-### B55-C27 — Sesgo por disponibilidad de datos
+### B55-C17 — Sesgo por disponibilidad de datos
 
 ¿Qué pasa con lo que no se midió? Hay carreras con cronometraje electrónico completo y carreras sin él, y hay pistas bien documentadas y otras casi sin registros. La clase explica que auditar solo lo que se puede medir produce una imagen sesgada: las anomalías aparecen donde hay datos, no necesariamente donde hay problemas. Un ejemplo ficticio: si el sistema revisa solo las carreras con cronometraje electrónico, una pista sin ese equipo parecerá «limpia» por ausencia de datos, no por falta de irregularidades. Cuesta recordar que ausencia de alertas no es ausencia de problemas. Conecta con Datos anómalos, Auditoría de proveedores y B52.
 
-### B55-C28 — Auditoría de proveedores
+### B55-C18 — Auditoría de proveedores
 
 ¿Cómo se audita a quien nos entrega los datos o los servicios? Un proveedor, como una empresa de cronometraje o de datos, es una pieza de la cadena de confianza. La clase propone revisar contratos, controles, registros y la forma en que se corrigen los errores, con verificaciones por muestreo. Un ejemplo ficticio: se pide a un proveedor las versiones anteriores de un conjunto de resultados y se comprueba si los cambios están documentados. Cuesta mantener el equilibrio entre confiar y verificar. Se enlaza con Controles de operador, Controles de acceso y Gobernanza, y retoma las ideas de B91 sobre terceros.
 
-### B55-C29 — Integridad deportiva y organismos competentes
+### B55-C19 — Integridad deportiva y organismos competentes
 
 ¿Quién investiga y quién sanciona cuando hay indicios de irregularidad? La clase aclara que el auditor describe y el organismo competente decide. Se estudia cómo identificar la institución con competencia en un caso, qué información necesita y por qué conviene remitir la evidencia sin atribuir intenciones. Un ejemplo ficticio: un auditor que encuentra un patrón anómalo lo comunica al organismo que corresponde, con su método y sus límites, en lugar de difundirlo. Cuesta recordar que quién es competente depende de la jurisdicción y de la fecha, y debe verificarse en fuentes primarias. Conecta con Gobernanza, Ética y Protección de denunciantes.
 
-### B55-C30 — Bienestar animal y documentación
+### B55-C20 — Bienestar animal y documentación
 
 ¿Cómo se documenta el bienestar de los animales de manera que pueda auditarse? La clase trata los registros que acompañan a un caballo: identificación, controles veterinarios, descansos y tratamientos. La idea central es que el bienestar también deja huella documental, y que un hueco en esa documentación es una señal que merece atención. Un ejemplo ficticio: un caballo compite varias veces en pocos días sin que conste su control veterinario, y la ausencia se trata como un dato a aclarar, no como una prueba. Cuesta evitar el juicio sobre las personas y centrarse en el registro. No se dan pautas veterinarias; esas competen a profesionales. Conecta con Fraude documental y Organismos competentes.
 
-### B55-C31 — Protección de denunciantes
+### B55-C21 — Protección de denunciantes
 
 ¿Cómo se protege a quien da la alarma? La clase explica por qué un sistema sin canales seguros pierde información valiosa y por qué la confidencialidad es parte del diseño de una auditoría. Se estudian los canales de aviso, el trato de la identidad y la prohibición de represalias como principios, sin afirmar el texto de ninguna ley concreta. Un ejemplo ficticio: un empleado nota que se editan resultados y puede avisar sin que su nombre llegue al sujeto del aviso. Cuesta equilibrar la protección de quien alerta con los derechos de quien es mencionado. Conecta con Ética, Registro de incidentes y Organismos competentes.
 
-### B55-C32 — Informe de evidencia sin atribuciones infundadas
+### B55-C22 — Informe de evidencia sin atribuciones infundadas
 
 ¿Cómo se escribe un informe que informe sin acusar? El informe final separa cuatro cosas: hechos comprobados, interpretaciones posibles, hipótesis descartadas y límites. La clase enseña un lenguaje cuidadoso: «el registro presenta una discrepancia de tres puestos» en lugar de «se amañó el resultado». Un ejemplo ficticio: el informe incluye una lista de explicaciones alternativas y qué dato permitiría distinguirlas. Cuesta resistir la presión de dar un culpable. Es la clase de cierre: reúne Informe reproducible, Falsos positivos, Revisión humana, Ética y Organismos competentes.
 

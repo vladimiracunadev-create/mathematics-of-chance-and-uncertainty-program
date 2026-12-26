@@ -102,29 +102,29 @@ Una pista de lectura de ambas figuras juntas. La primera te dice quiénes interv
 <!-- clases:inicio -->
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
-| [B65-C07 — Light and Wonder](B65-C07.md) | 📝 ficha (por desarrollar) | B49, B61, B95 |
-| [B65-C09 — IGT](B65-C09.md) | 📝 ficha (por desarrollar) | B49, B61, B95 |
-| [B65-C19 — Compras y contratación](B65-C19.md) | 📝 ficha (por desarrollar) | B49, B61, B95 |
-| [B65-C21 — Mapa de operadores y proveedores](B65-C21.md) | 📝 ficha (por desarrollar) | B49, B61, B95 |
-| [B65-C22 — Roles de matemático de juegos y científico de datos](B65-C22.md) | 📝 ficha (por desarrollar) | B49, B61, B95 |
-| [B65-C23 — Roles de trading y control de riesgos](B65-C23.md) | 📝 ficha (por desarrollar) | B49, B61, B95 |
-| [B65-C24 — Laboratorios y alcance de acreditación](B65-C24.md) | 📝 ficha (por desarrollar) | B49, B61, B95 |
-| [B65-C25 — Sportradar y documentación pública](B65-C25.md) | 📝 ficha (por desarrollar) | B49, B61, B95 |
-| [B65-C26 — Hong Kong Jockey Club y fuentes institucionales](B65-C26.md) | 📝 ficha (por desarrollar) | B49, B61, B95 |
-| [B65-C27 — GLI y normas](B65-C27.md) | 📝 ficha (por desarrollar) | B49, B61, B95 |
-| [B65-C28 — Fabricantes y cambios de propiedad](B65-C28.md) | 📝 ficha (por desarrollar) | B49, B61, B95 |
-| [B65-C29 — Proveedores de datos deportivos](B65-C29.md) | 📝 ficha (por desarrollar) | B49, B61, B95 |
-| [B65-C30 — Contratos y dependencia tecnológica](B65-C30.md) | 📝 ficha (por desarrollar) | B49, B61, B95 |
-| [B65-C31 — Requisitos de licencias y auditorías](B65-C31.md) | 📝 ficha (por desarrollar) | B49, B61, B95 |
-| [B65-C32 — Conflictos de interés y separación funcional](B65-C32.md) | 📝 ficha (por desarrollar) | B49, B61, B95 |
-| [B65-C33 — Investigación de modelos propietarios sin especulación](B65-C33.md) | 📝 ficha (por desarrollar) | B49, B61, B95 |
+| [B65-C01 — Light and Wonder](B65-C01.md) | 📝 ficha (por desarrollar) | B49, B61, B95 |
+| [B65-C02 — IGT](B65-C02.md) | 📝 ficha (por desarrollar) | B49, B61, B95 |
+| [B65-C03 — Compras y contratación](B65-C03.md) | 📝 ficha (por desarrollar) | B49, B61, B95 |
+| [B65-C04 — Mapa de operadores y proveedores](B65-C04.md) | 📝 ficha (por desarrollar) | B49, B61, B95 |
+| [B65-C05 — Roles de matemático de juegos y científico de datos](B65-C05.md) | 📝 ficha (por desarrollar) | B49, B61, B95 |
+| [B65-C06 — Roles de trading y control de riesgos](B65-C06.md) | 📝 ficha (por desarrollar) | B49, B61, B95 |
+| [B65-C07 — Laboratorios y alcance de acreditación](B65-C07.md) | 📝 ficha (por desarrollar) | B49, B61, B95 |
+| [B65-C08 — Sportradar y documentación pública](B65-C08.md) | 📝 ficha (por desarrollar) | B49, B61, B95 |
+| [B65-C09 — Hong Kong Jockey Club y fuentes institucionales](B65-C09.md) | 📝 ficha (por desarrollar) | B49, B61, B95 |
+| [B65-C10 — GLI y normas](B65-C10.md) | 📝 ficha (por desarrollar) | B49, B61, B95 |
+| [B65-C11 — Fabricantes y cambios de propiedad](B65-C11.md) | 📝 ficha (por desarrollar) | B49, B61, B95 |
+| [B65-C12 — Proveedores de datos deportivos](B65-C12.md) | 📝 ficha (por desarrollar) | B49, B61, B95 |
+| [B65-C13 — Contratos y dependencia tecnológica](B65-C13.md) | 📝 ficha (por desarrollar) | B49, B61, B95 |
+| [B65-C14 — Requisitos de licencias y auditorías](B65-C14.md) | 📝 ficha (por desarrollar) | B49, B61, B95 |
+| [B65-C15 — Conflictos de interés y separación funcional](B65-C15.md) | 📝 ficha (por desarrollar) | B49, B61, B95 |
+| [B65-C16 — Investigación de modelos propietarios sin especulación](B65-C16.md) | 📝 ficha (por desarrollar) | B49, B61, B95 |
 <!-- clases:fin -->
 
 ## Clase por clase
 
 Cada descripción sigue el mismo guion: la pregunta que responde la clase, su idea central, un ejemplo breve, lo que suele costar y con qué otras clases conecta. Las dieciséis son fichas por desarrollar: aquí se explica qué se estudia, no se ofrece todavía una clase terminada y revisada por una persona independiente.
 
-### B65-C07 — Light and Wonder
+### B65-C01 — Light and Wonder
 
 La pregunta de esta clase es cómo se estudia una empresa fabricante de juegos y sistemas a partir de lo que publica. Light and Wonder es un caso de estudio: una empresa del sector de contenidos y sistemas de juego, de la que se pueden leer informes anuales, notas de prensa y páginas de producto. La idea central es distinguir tres capas de información. Está lo que la empresa declara de sí misma, lo que dicen de ella documentos oficiales como informes presentados a organismos de supervisión, y lo que opinan terceros.
 
@@ -132,7 +132,7 @@ Un ejemplo breve: una página de producto dice que un juego «ofrece una experie
 
 Lo que suele costar es resistir la tentación de rellenar huecos. Si no sabes cómo se diseña un juego concreto, la respuesta honrada es «no consta en fuentes públicas». Los datos de propiedad, nombres anteriores de la empresa y cifras de negocio deben verificarse con fuente primaria vigente. La clase conecta con la de fabricantes y cambios de propiedad, con la de IGT, por comparación, y con la de investigación de modelos propietarios.
 
-### B65-C09 — IGT
+### B65-C02 — IGT
 
 La pregunta es parecida, pero el interés está en comparar. IGT es otro caso de estudio de un gran proveedor de tecnología y contenidos de juego. La idea central es que dos empresas del mismo sector no se pueden comparar con una sola cifra. Hay que alinear qué vende cada una, a quién se lo vende y cómo lo documenta.
 
@@ -140,7 +140,7 @@ Un ejemplo breve: si una empresa informa ingresos por «juegos» y otra por «si
 
 Cuesta mantener la neutralidad. Es fácil pasar de «esta empresa vende X» a «esta empresa es mejor que aquella». El programa no hace rankings ni valoraciones. La clase se apoya en la anterior y prepara la lectura de contratos y de cambios de propiedad, que es donde las comparaciones se vuelven delicadas.
 
-### B65-C19 — Compras y contratación
+### B65-C03 — Compras y contratación
 
 La pregunta de esta clase es cómo un operador decide a quién comprarle juegos, plataformas o datos, y qué queda escrito en esa decisión. La idea central es que comprar no es solo elegir un precio. Es elegir un modelo de pago, un nivel de servicio, unas obligaciones de prueba y una forma de salir del acuerdo.
 
@@ -148,7 +148,7 @@ Un ejemplo breve: un proveedor puede cobrar una cuota fija, un porcentaje de lo 
 
 Lo difícil es ver lo que no está en el precio: la dificultad de cambiar de proveedor, el plazo de renovación, quién paga las pruebas de un cambio. La clase conecta con la de contratos y dependencia tecnológica y con la de requisitos de licencias y auditorías, porque lo que se compra debe poder certificarse.
 
-### B65-C21 — Mapa de operadores y proveedores
+### B65-C04 — Mapa de operadores y proveedores
 
 La pregunta es quién es quién y en qué se distinguen. La idea central es el mapa por roles de la figura 1: regulador, operador, proveedor de contenido, proveedor de plataforma, proveedor de datos, laboratorio y áreas internas. Un mapa por roles no se queda obsoleto cuando una empresa cambia de nombre o de dueño.
 
@@ -156,7 +156,7 @@ Un ejemplo breve: un casino en línea puede ofrecer juegos que no fabrica. Los c
 
 Cuesta aceptar que las categorías se solapan. Muchas empresas hacen varias cosas, y algunas cambian de actividad con los años. La clase enseña a dibujar el mapa con fecha y fuente, y a rotular las dudas como «por verificar». Es el puente hacia todas las clases siguientes, y una buena práctica es volver a este mapa tras cada una de ellas.
 
-### B65-C22 — Roles de matemático de juegos y científico de datos
+### B65-C05 — Roles de matemático de juegos y científico de datos
 
 La pregunta es qué hacen, día a día, las personas que trabajan con números dentro de estas organizaciones. La idea central es que son dos oficios cercanos pero distintos. El matemático de juegos diseña y analiza juegos: calcula probabilidades, retorno teórico, varianza y comportamiento a largo plazo. El científico de datos trabaja con datos observados: mide, segmenta, detecta patrones y comunica resultados.
 
@@ -164,7 +164,7 @@ Un ejemplo breve: el matemático calcula que un juego devuelve en teoría un por
 
 Cuesta separar las tareas porque en equipos pequeños una persona hace ambas. También cuesta no confundir el oficio con una promesa: saber calcular un juego no permite ganarle. La clase conecta con B61, con la de laboratorios, y con la de conflictos de interés, porque quien diseña no debería ser quien verifica.
 
-### B65-C23 — Roles de trading y control de riesgos
+### B65-C06 — Roles de trading y control de riesgos
 
 La pregunta es cómo se gestiona la incertidumbre cuando una empresa fija precios o acepta exposición. La idea central es una separación de funciones. El trading propone precios, cuotas o límites. El control de riesgos pone topes, vigila concentraciones y exige explicaciones. No son enemigos: son dos llaves que se necesitan.
 
@@ -172,7 +172,7 @@ Un ejemplo breve: si un equipo ofrece un mercado con mucha exposición a un solo
 
 Lo que cuesta es entender que un buen control no elimina el riesgo, solo lo hace visible y acotado. La clase conecta con la matemática de operadores de B61, con la separación funcional que se estudia al final y con el trabajo de proveedores de datos, que alimentan los precios. Aquí tampoco hay consejos de apuesta: se estudia la función de una empresa, no cómo ganarle.
 
-### B65-C24 — Laboratorios y alcance de acreditación
+### B65-C07 — Laboratorios y alcance de acreditación
 
 La pregunta es qué significa realmente que un laboratorio «certificó» algo. La idea central es el alcance. Un laboratorio acreditado lo está para ciertas pruebas, bajo ciertas normas y en cierto momento. Un certificado vale solo dentro de ese perímetro. Fuera de él, no dice nada.
 
@@ -180,7 +180,7 @@ Un ejemplo breve: un informe puede declarar que un generador de números aleator
 
 Cuesta distinguir entre «aprobado» y «acreditado». Lo primero es el resultado de una prueba; lo segundo es la capacidad reconocida del laboratorio. La clase conecta con B95, con la de GLI y normas, con la de requisitos de licencias y con el Ejemplo 3, que calcula el margen de error de una simulación de retorno.
 
-### B65-C25 — Sportradar y documentación pública
+### B65-C08 — Sportradar y documentación pública
 
 La pregunta es qué se puede aprender de una empresa de datos deportivos a partir de su documentación pública. Sportradar es un caso de estudio de proveedor de datos y de servicios relacionados con la integridad deportiva. La idea central es leer documentación técnica y comercial con la escalera de fuentes: qué dice la propia empresa, qué dicen organismos independientes y qué es solo comentario.
 
@@ -188,7 +188,7 @@ Un ejemplo breve: una página explica que ofrece datos en tiempo real de eventos
 
 Lo que cuesta es renunciar a deducir. Es tentador pasar de «proporciona datos» a «sus datos fijan los precios», y eso es especulación. La clase conecta con proveedores de datos deportivos, con contratos y dependencia tecnológica y con conflictos de interés, porque quien vende datos y a la vez vigila su uso ocupa un lugar que merece análisis.
 
-### B65-C26 — Hong Kong Jockey Club y fuentes institucionales
+### B65-C09 — Hong Kong Jockey Club y fuentes institucionales
 
 La pregunta es cómo se lee una organización que no es una empresa comercial típica. El Hong Kong Jockey Club es un caso de estudio de entidad institucional con actividad en carreras de caballos y apuestas, y con una estructura que combina operación y fines sociales declarados. La idea central es que las fuentes institucionales, como informes anuales o publicaciones oficiales, tienen un tono y unos objetivos propios.
 
@@ -196,7 +196,7 @@ Un ejemplo breve: un informe institucional puede presentar cifras de actividad j
 
 Cuesta separar descripción de valoración. Una entidad puede ser admirada o criticada, y ninguna de las dos cosas pertenece a este programa. La clase enseña a extraer hechos verificables y a rotular lo demás. Conecta con la de mapa de actores, con la de licencias y auditorías, y con la de investigación de modelos propietarios.
 
-### B65-C27 — GLI y normas
+### B65-C10 — GLI y normas
 
 La pregunta es quién escribe y quién aplica los estándares técnicos del sector. GLI, Gaming Laboratories International, es un conocido laboratorio de pruebas y certificación del sector, y se estudia como caso de entidad que publica y aplica normas técnicas. La idea central es que una norma es un texto con versión: dice qué debe cumplir un sistema, y se interpreta en el contexto de una jurisdicción.
 
@@ -204,7 +204,7 @@ Un ejemplo breve: una norma puede exigir que un generador aleatorio pase pruebas
 
 Lo difícil es separar el estándar técnico de la ley. Un estándar de laboratorio no es una ley. Una autoridad puede adoptarlo, adaptarlo o ignorarlo. La clase conecta con B95, con la de laboratorios y alcance, y con la de requisitos de licencias y auditorías.
 
-### B65-C28 — Fabricantes y cambios de propiedad
+### B65-C11 — Fabricantes y cambios de propiedad
 
 La pregunta es qué pasa con el análisis cuando una empresa cambia de dueño, de nombre o de estructura. La idea central es que las empresas del sector se compran, se fusionan, se escinden y se renombran. Un documento antiguo puede referirse a una entidad que ya no existe con ese nombre.
 
@@ -212,7 +212,7 @@ Un ejemplo breve: un informe de hace años habla de la «empresa X». Hoy la emp
 
 Cuesta seguir la cadena de documentos. La técnica es fechar cada afirmación, citar la fuente primaria y escribir «según el documento de tal fecha». Los detalles de cada operación societaria deben verificarse con fuente primaria; aquí no se afirman. Conecta con Light and Wonder e IGT, con contratos y con licencias.
 
-### B65-C29 — Proveedores de datos deportivos
+### B65-C12 — Proveedores de datos deportivos
 
 La pregunta es qué es un dato deportivo, quién lo produce y qué hace falta saber antes de fiarse de él. La idea central es que un dato no es un hecho puro. Alguien lo registra, con un método, con un retraso y con posibles errores. Entre el evento y la cifra que llega a un sistema hay una cadena de personas, sensores y software.
 
@@ -220,7 +220,7 @@ Un ejemplo breve: el resultado final de un partido es fácil de verificar. Un da
 
 Cuesta aceptar que los datos tienen autoría y definiciones. La clase enseña a pedir el diccionario de datos, la frecuencia de actualización y las condiciones de uso. Se apoya en la de Sportradar y conecta con contratos y dependencia, porque cambiar de proveedor de datos suele implicar rehacer integraciones.
 
-### B65-C30 — Contratos y dependencia tecnológica
+### B65-C13 — Contratos y dependencia tecnológica
 
 La pregunta es qué ata a una empresa a un proveedor y cómo se mide esa atadura. La idea central es la dependencia: cuanto más difícil o caro sea cambiar, más poder tiene el proveedor. Los contratos fijan plazo, precio, nivel de servicio, propiedad de datos, derechos de auditoría y salida.
 
@@ -228,7 +228,7 @@ Un ejemplo breve: un operador que integró su plataforma con un único proveedor
 
 Cuesta distinguir dependencia de preferencia. Elegir bien a un proveedor no es un error; no poder dejarlo, sí es un riesgo. La clase conecta con compras y contratación, con proveedores de datos y con conflictos de interés, y con la de licencias, porque la regulación puede exigir control sobre lo contratado.
 
-### B65-C31 — Requisitos de licencias y auditorías
+### B65-C14 — Requisitos de licencias y auditorías
 
 La pregunta es qué debe demostrar una empresa para operar legalmente y cómo se comprueba. La idea central es que una licencia es una autorización condicionada, y una auditoría es una revisión independiente de que se cumplen las condiciones. Qué se exige depende de la jurisdicción, la fecha y el texto vigente.
 
@@ -236,7 +236,7 @@ Un ejemplo breve: una autoridad puede exigir pruebas del sistema aleatorio, regi
 
 Cuesta leer normas sin convertirlas en consejos. Esta clase enseña a descomponer un requisito en sujeto, obligación, evidencia y plazo, sin interpretar en nombre de nadie. Conecta con GLI y normas, con laboratorios, con contratos y con conflictos de interés. Nada de lo que se aprende aquí es asesoría jurídica.
 
-### B65-C32 — Conflictos de interés y separación funcional
+### B65-C15 — Conflictos de interés y separación funcional
 
 La pregunta es cuándo una misma persona o empresa no debería ocupar dos lugares a la vez. La idea central es que un conflicto de interés existe cuando un papel puede torcer el juicio en otro. La separación funcional es la medida habitual: quien diseña no aprueba, quien vende no audita, quien fija precios no controla el riesgo.
 
@@ -244,7 +244,7 @@ Un ejemplo breve: si un laboratorio asesora a un fabricante en el diseño de un 
 
 Cuesta no acusar. Señalar un conflicto potencial no equivale a afirmar que haya habido abuso. La clase conecta con casi todas las anteriores y sirve de síntesis. Es el último paso antes de la clase que aplica todo al estudio de modelos propietarios.
 
-### B65-C33 — Investigación de modelos propietarios sin especulación
+### B65-C16 — Investigación de modelos propietarios sin especulación
 
 La pregunta final es cómo hablar de lo que no se puede ver. Los modelos propietarios son fórmulas, parámetros y programas que una empresa no publica. La idea central es el método de tres cajones de la figura 2: hecho, interpretación y especulación. Sobre un algoritmo privado, lo único que se puede afirmar es que existe una declaración pública sobre él, o que no la hay.
 

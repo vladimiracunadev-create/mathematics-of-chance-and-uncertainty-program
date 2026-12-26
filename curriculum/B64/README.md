@@ -126,34 +126,34 @@ Aquí el eje horizontal es la probabilidad con que A juega su primera fila. Cada
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
 | [B64-C01 — Estrategias](B64-C01.md) | 📝 ficha (por desarrollar) | B17, B34 |
-| [B64-C03 — Pagos](B64-C03.md) | 📝 ficha (por desarrollar) | B17, B34 |
-| [B64-C05 — Dominancia](B64-C05.md) | 📝 ficha (por desarrollar) | B17, B34 |
-| [B64-C07 — Nash](B64-C07.md) | 📝 ficha (por desarrollar) | B17, B34 |
-| [B64-C09 — Minimax](B64-C09.md) | 📝 ficha (por desarrollar) | B17, B34 |
-| [B64-C11 — Juegos repetidos](B64-C11.md) | 📝 ficha (por desarrollar) | B17, B34 |
-| [B64-C13 — Información incompleta](B64-C13.md) | 📝 ficha (por desarrollar) | B17, B34 |
-| [B64-C15 — Juegos bayesianos](B64-C15.md) | 📝 ficha (por desarrollar) | B17, B34 |
-| [B64-C17 — Mecanismos](B64-C17.md) | 📝 ficha (por desarrollar) | B17, B34 |
-| [B64-C19 — Cooperación](B64-C19.md) | 📝 ficha (por desarrollar) | B17, B34 |
-| [B64-C21 — Forma normal y extensiva](B64-C21.md) | 📝 ficha (por desarrollar) | B17, B34 |
-| [B64-C22 — Estrategias puras y mixtas](B64-C22.md) | 📝 ficha (por desarrollar) | B17, B34 |
-| [B64-C23 — Eliminación de dominadas](B64-C23.md) | 📝 ficha (por desarrollar) | B17, B34 |
-| [B64-C24 — Juegos de suma cero](B64-C24.md) | 📝 ficha (por desarrollar) | B17, B34 |
-| [B64-C25 — Teorema minimax](B64-C25.md) | 📝 ficha (por desarrollar) | B17, B34 |
-| [B64-C26 — Existencia de equilibrio de Nash](B64-C26.md) | 📝 ficha (por desarrollar) | B17, B34 |
-| [B64-C27 — Juegos de coordinación](B64-C27.md) | 📝 ficha (por desarrollar) | B17, B34 |
-| [B64-C28 — Dilema del prisionero](B64-C28.md) | 📝 ficha (por desarrollar) | B17, B34 |
-| [B64-C29 — Equilibrios correlacionados](B64-C29.md) | 📝 ficha (por desarrollar) | B17, B34 |
-| [B64-C30 — Inducción hacia atrás](B64-C30.md) | 📝 ficha (por desarrollar) | B17, B34 |
-| [B64-C31 — Equilibrio perfecto en subjuegos](B64-C31.md) | 📝 ficha (por desarrollar) | B17, B34 |
-| [B64-C32 — Juegos bayesianos y tipos](B64-C32.md) | 📝 ficha (por desarrollar) | B17, B34 |
-| [B64-C33 — Señalización e información asimétrica](B64-C33.md) | 📝 ficha (por desarrollar) | B17, B34 |
-| [B64-C34 — Juegos repetidos y cooperación](B64-C34.md) | 📝 ficha (por desarrollar) | B17, B34 |
-| [B64-C35 — Diseño de mecanismos](B64-C35.md) | 📝 ficha (por desarrollar) | B17, B34 |
-| [B64-C36 — Subastas y compatibilidad de incentivos](B64-C36.md) | 📝 ficha (por desarrollar) | B17, B34 |
-| [B64-C37 — Juegos evolutivos](B64-C37.md) | 📝 ficha (por desarrollar) | B17, B34 |
-| [B64-C38 — Límites de racionalidad](B64-C38.md) | 📝 ficha (por desarrollar) | B17, B34 |
-| [B64-C39 — Experimentos sintéticos y evaluación ética](B64-C39.md) | 📝 ficha (por desarrollar) | B17, B34 |
+| [B64-C02 — Pagos](B64-C02.md) | 📝 ficha (por desarrollar) | B17, B34 |
+| [B64-C03 — Dominancia](B64-C03.md) | 📝 ficha (por desarrollar) | B17, B34 |
+| [B64-C04 — Nash](B64-C04.md) | 📝 ficha (por desarrollar) | B17, B34 |
+| [B64-C05 — Minimax](B64-C05.md) | 📝 ficha (por desarrollar) | B17, B34 |
+| [B64-C06 — Juegos repetidos](B64-C06.md) | 📝 ficha (por desarrollar) | B17, B34 |
+| [B64-C07 — Información incompleta](B64-C07.md) | 📝 ficha (por desarrollar) | B17, B34 |
+| [B64-C08 — Juegos bayesianos](B64-C08.md) | 📝 ficha (por desarrollar) | B17, B34 |
+| [B64-C09 — Mecanismos](B64-C09.md) | 📝 ficha (por desarrollar) | B17, B34 |
+| [B64-C10 — Cooperación](B64-C10.md) | 📝 ficha (por desarrollar) | B17, B34 |
+| [B64-C11 — Forma normal y extensiva](B64-C11.md) | 📝 ficha (por desarrollar) | B17, B34 |
+| [B64-C12 — Estrategias puras y mixtas](B64-C12.md) | 📝 ficha (por desarrollar) | B17, B34 |
+| [B64-C13 — Eliminación de dominadas](B64-C13.md) | 📝 ficha (por desarrollar) | B17, B34 |
+| [B64-C14 — Juegos de suma cero](B64-C14.md) | 📝 ficha (por desarrollar) | B17, B34 |
+| [B64-C15 — Teorema minimax](B64-C15.md) | 📝 ficha (por desarrollar) | B17, B34 |
+| [B64-C16 — Existencia de equilibrio de Nash](B64-C16.md) | 📝 ficha (por desarrollar) | B17, B34 |
+| [B64-C17 — Juegos de coordinación](B64-C17.md) | 📝 ficha (por desarrollar) | B17, B34 |
+| [B64-C18 — Dilema del prisionero](B64-C18.md) | 📝 ficha (por desarrollar) | B17, B34 |
+| [B64-C19 — Equilibrios correlacionados](B64-C19.md) | 📝 ficha (por desarrollar) | B17, B34 |
+| [B64-C20 — Inducción hacia atrás](B64-C20.md) | 📝 ficha (por desarrollar) | B17, B34 |
+| [B64-C21 — Equilibrio perfecto en subjuegos](B64-C21.md) | 📝 ficha (por desarrollar) | B17, B34 |
+| [B64-C22 — Juegos bayesianos y tipos](B64-C22.md) | 📝 ficha (por desarrollar) | B17, B34 |
+| [B64-C23 — Señalización e información asimétrica](B64-C23.md) | 📝 ficha (por desarrollar) | B17, B34 |
+| [B64-C24 — Juegos repetidos y cooperación](B64-C24.md) | 📝 ficha (por desarrollar) | B17, B34 |
+| [B64-C25 — Diseño de mecanismos](B64-C25.md) | 📝 ficha (por desarrollar) | B17, B34 |
+| [B64-C26 — Subastas y compatibilidad de incentivos](B64-C26.md) | 📝 ficha (por desarrollar) | B17, B34 |
+| [B64-C27 — Juegos evolutivos](B64-C27.md) | 📝 ficha (por desarrollar) | B17, B34 |
+| [B64-C28 — Límites de racionalidad](B64-C28.md) | 📝 ficha (por desarrollar) | B17, B34 |
+| [B64-C29 — Experimentos sintéticos y evaluación ética](B64-C29.md) | 📝 ficha (por desarrollar) | B17, B34 |
 <!-- clases:fin -->
 
 ## Clase por clase
@@ -168,7 +168,7 @@ Un ejemplo breve: dos socios deciden por separado si ponen esfuerzo o se relajan
 
 La clase conecta con Pagos, que da valor a cada combinación, y con Forma normal y extensiva, que enseña a escribirlas de dos maneras distintas.
 
-### B64-C03 — Pagos
+### B64-C02 — Pagos
 
 La pregunta es cómo se mide lo que cada jugador obtiene. Un pago es un número que resume cuánto vale un resultado para un jugador. No tiene por qué ser dinero: puede ser tiempo ahorrado, reputación o satisfacción. Lo esencial es que ordena los resultados según la preferencia del jugador y, si hay azar, permite calcular valores esperados, tal como se estudió en [B34](../B34/README.md).
 
@@ -176,7 +176,7 @@ Un ejemplo: si A prefiere cooperar con B antes que ir solo, y ir solo antes que 
 
 Conecta con Estrategias, que forma las casillas de la tabla, y con Dominancia, que compara pagos dentro de una columna o una fila.
 
-### B64-C05 — Dominancia
+### B64-C03 — Dominancia
 
 La pregunta es si hay opciones que nunca conviene elegir. Una estrategia está dominada si existe otra que da un pago mayor en cada caso posible, con independencia de lo que haga el rival. Si una estrategia es mejor sin importar lo que el otro haga, se llama dominante.
 
@@ -184,7 +184,7 @@ Un ejemplo: en el dilema del prisionero de la figura, delatar da más que cooper
 
 La clase conecta con Eliminación de dominadas, que la aplica una y otra vez, y con Nash, porque un perfil de estrategias dominantes siempre es un equilibrio.
 
-### B64-C07 — Nash
+### B64-C04 — Nash
 
 La pregunta es qué situaciones son estables, en el sentido de que nadie quiere cambiar por su cuenta. Un equilibrio de Nash es un perfil de estrategias en el que cada jugador está dando su mejor respuesta a lo que hacen los demás. Si todos juegan según el perfil, ninguno gana desviándose solo.
 
@@ -192,7 +192,7 @@ Un ejemplo: dos conductores llegan a un cruce y cada uno elige izquierda o derec
 
 Conecta con Dominancia y Minimax como caminos hacia él, con Estrategias puras y mixtas, que amplía el menú, y con Existencia de equilibrio de Nash.
 
-### B64-C09 — Minimax
+### B64-C05 — Minimax
 
 La pregunta es qué puedo asegurarme si el otro jugador quisiera hacerme el mayor daño posible. El criterio maximin elige la acción cuyo peor resultado es el mejor de los peores. Es la actitud de quien se protege. Su espejo, el minimax, es lo que haría el rival al intentar limitar mi ganancia.
 
@@ -200,7 +200,7 @@ Un ejemplo: con una tabla de ganancias de A donde la fila uno da 3 o −1 y la f
 
 Conecta con Juegos de suma cero y con Teorema minimax, que dice cuándo las dos cantidades coinciden.
 
-### B64-C11 — Juegos repetidos
+### B64-C06 — Juegos repetidos
 
 La pregunta es qué cambia cuando el mismo juego se juega muchas veces. La respuesta sorprendente es que cambia casi todo: la sombra del futuro permite recompensar y castigar. Una estrategia ahora incluye reglas como «coopero mientras tú cooperes».
 
@@ -208,7 +208,7 @@ Un ejemplo: en el dilema del prisionero de una sola jugada, delatar es dominante
 
 Conecta con Dilema del prisionero, que es su ejemplo estrella, y con Cooperación y con Juegos repetidos y cooperación, que lo profundizan.
 
-### B64-C13 — Información incompleta
+### B64-C07 — Información incompleta
 
 La pregunta es qué pasa cuando no conozco algo esencial del juego, como los pagos de mi rival. En un juego de información incompleta, cada jugador tiene un «tipo», una característica privada que afecta a sus pagos, y los demás solo tienen creencias sobre ese tipo.
 
@@ -216,133 +216,133 @@ Un ejemplo: yo vendo un objeto y no sé cuánto vale para ti; tú sabes cuánto 
 
 Conecta con Juegos bayesianos, que formaliza la idea, con probabilidad condicional de [B17](../B17/README.md), y con Señalización, donde las acciones revelan el tipo.
 
-### B64-C15 — Juegos bayesianos
+### B64-C08 — Juegos bayesianos
 
 La pregunta es cómo se razona y se juega cuando hay tipos privados. Un juego bayesiano añade al juego una distribución de probabilidad sobre los tipos y define estrategias que dependen del tipo propio. Un jugador elige qué hacer para cada tipo que podría tener. El equilibrio bayesiano exige que, dadas las creencias, cada tipo juegue su mejor respuesta.
 
 Un ejemplo: dos empresas deciden si invertir y cada una sabe si su coste es alto o bajo, pero solo conoce la probabilidad del coste de la otra. La estrategia de cada una es una regla del tipo «invierto si mi coste es bajo». Lo que suele costar es que una estrategia es una función del tipo, no una acción suelta. Conecta con Información incompleta y con Juegos bayesianos y tipos, que desarrolla la maquinaria.
 
-### B64-C17 — Mecanismos
+### B64-C09 — Mecanismos
 
 La pregunta es cómo diseñar reglas de un juego para obtener un resultado deseado cuando los participantes tienen información privada. Se llama diseño de mecanismos y funciona al revés que el análisis: se parte del objetivo y se busca la regla.
 
 Un ejemplo: repartir un bien entre varias personas que lo valoran distinto sin saber cuánto. Una regla bien diseñada hace que decir la verdad sea lo más conveniente. Lo que suele costar es el cambio de punto de vista: el diseñador ya no es un jugador, es quien escribe las reglas. Conecta con Juegos bayesianos, que dan el marco, con Subastas y compatibilidad de incentivos, que es su ejemplo estrella, y con Diseño de mecanismos, que lo trabaja a fondo.
 
-### B64-C19 — Cooperación
+### B64-C10 — Cooperación
 
 La pregunta es cómo puede surgir la colaboración entre agentes que persiguen su propio interés. La teoría ofrece varias respuestas: la repetición, la reputación, los castigos creíbles, los contratos y las normas. Ninguna es mágica; cada una tiene condiciones.
 
 Un ejemplo: dos comerciantes del mismo mercado que se encontrarán a diario cuidan su palabra, porque una mala jugada hoy les cuesta clientes mañana. Lo que suele costar es no asumir que la cooperación es «natural» o «imposible»: depende de la estructura del juego. Conecta con Juegos repetidos, con Dilema del prisionero y con Juegos evolutivos, donde la cooperación aparece sin cálculo racional.
 
-### B64-C21 — Forma normal y extensiva
+### B64-C11 — Forma normal y extensiva
 
 La pregunta es de qué maneras se puede escribir un juego. La forma normal es una tabla: jugadores, estrategias y pagos para cada combinación. La forma extensiva es un árbol: dice quién mueve cuándo, qué sabe en ese momento y qué ocurre al final de cada rama.
 
 Un ejemplo: un juego en el que A mueve primero y B responde cabe en un árbol de dos niveles. Si se pasa a tabla, las estrategias de B pasan a ser «qué hago si A hace lo uno y qué hago si A hace lo otro», y la tabla crece. Lo que suele costar es ver que la tabla pierde información del orden. Conecta con Inducción hacia atrás, que se hace sobre el árbol, y con Equilibrio perfecto en subjuegos.
 
-### B64-C22 — Estrategias puras y mixtas
+### B64-C12 — Estrategias puras y mixtas
 
 La pregunta es qué ocurre cuando conviene ser impredecible. Una estrategia pura es una acción concreta. Una estrategia mixta es una distribución de probabilidad sobre acciones puras: se tira un dado interno y se actúa según el resultado.
 
 Un ejemplo: en un juego de «igualar o desigualar» con dos monedas, no existe una elección fija que no pueda ser explotada. La mezcla de medio y medio hace al rival indiferente. Lo que suele costar es la idea de que mezclar no es dudar sino calcular, y que en equilibrio mixto cada acción usada da el mismo pago esperado. Conecta con Nash, que se extiende a mixtas, con Teorema minimax y con Existencia de equilibrio de Nash.
 
-### B64-C23 — Eliminación de dominadas
+### B64-C13 — Eliminación de dominadas
 
 La pregunta es cuánto se puede simplificar un juego quitando una y otra vez lo que nadie jugaría. Se elimina una estrategia dominada, el juego se reduce, y en el juego reducido pueden aparecer nuevas estrategias dominadas. Se repite hasta que no quede nada por quitar.
 
 Un ejemplo: en una tabla de tres por tres, tras quitar una fila dominada puede que una columna pase a ser dominada, y luego otra fila. En el ejemplo guiado de abajo, el proceso termina en una sola casilla. Lo que suele costar es el supuesto oculto: eliminar de forma iterada exige que cada jugador crea que el otro es racional, y que el otro crea que él lo es, y así sucesivamente. Conecta con Dominancia y con Nash.
 
-### B64-C24 — Juegos de suma cero
+### B64-C14 — Juegos de suma cero
 
 La pregunta es qué ocurre cuando lo que gana uno lo pierde el otro. En un juego de suma cero los pagos de los dos siempre suman cero, de modo que los intereses son estrictamente opuestos y no hay nada que repartir ni nada que cooperar.
 
 Un ejemplo: un duelo de penaltis simplificado en que el portero acierta o no el lado del lanzamiento; lo que uno gana, el otro lo pierde. Lo que suele costar es usar la suma cero fuera de su sitio: muchas situaciones reales, como el comercio, no son de suma cero, porque hay ganancias mutuas. Conecta con Minimax, con Teorema minimax y con Estrategias mixtas.
 
-### B64-C25 — Teorema minimax
+### B64-C15 — Teorema minimax
 
 La pregunta es si lo que puedo asegurarme y lo que el rival puede limitarme llegan a coincidir. El teorema minimax afirma que, en juegos de suma cero finitos de dos jugadores, permitiendo estrategias mixtas, el mejor peor caso de A coincide con el mejor peor caso de B: existe un valor del juego.
 
 Un ejemplo: en el juego de la segunda figura, el valor es 1; A lo garantiza jugando su fila uno con probabilidad seis décimos y B limita a A a ese valor jugando su columna uno con probabilidad un medio. Lo que suele costar es la demostración, que usa convexidad y separación de conjuntos; aquí se estudia la idea y el cálculo. Conecta con Juegos de suma cero, con Estrategias mixtas y con Existencia de equilibrio de Nash.
 
-### B64-C26 — Existencia de equilibrio de Nash
+### B64-C16 — Existencia de equilibrio de Nash
 
 La pregunta es si siempre hay algún equilibrio. La respuesta es que todo juego finito, con estrategias mixtas permitidas, tiene al menos un equilibrio de Nash. Sin mixtas puede no haberlo: en el juego de igualar y desigualar las acciones puras no bastan.
 
 La idea de la demostración es reducir la existencia a un punto fijo: se define una función que, dado un perfil, devuelve mejores respuestas, y se usa un teorema de punto fijo para garantizar que algún perfil se responde a sí mismo. Un ejemplo accesible: en un juego de moneda, el punto fijo es el medio y el medio. Lo que suele costar es tolerar una prueba no constructiva: asegura que existe, no dice cómo hallarlo. Conecta con Nash, con Estrategias mixtas y con Teorema minimax.
 
-### B64-C27 — Juegos de coordinación
+### B64-C17 — Juegos de coordinación
 
 La pregunta es cómo se coordinan jugadores que quieren lo mismo pero deben elegir sin hablar. En un juego de coordinación hay varios equilibrios y a todos les conviene acertar cuál se juega, aunque no coincidan en cuál prefieren.
 
 Un ejemplo: dos amigos quieren encontrarse en una ciudad sin haber quedado, y cada uno elige entre dos plazas. Si coinciden, ganan; si no, pierden. Lo que suele costar es que la teoría no elige entre equilibrios: hace falta un punto focal, una pista cultural o un acuerdo previo. También hay equilibrios mixtos poco atractivos. Conecta con Nash, con Equilibrios correlacionados, que usan una señal común, y con Dilema del prisionero, que es lo opuesto: un solo equilibrio, malo.
 
-### B64-C28 — Dilema del prisionero
+### B64-C18 — Dilema del prisionero
 
 La pregunta es por qué agentes racionales terminan en un resultado que todos consideran peor que otro posible. En el dilema, cada uno tiene una estrategia dominante, delatar, y la combinación de ambas da un resultado peor para los dos que cooperar.
 
 Con los pagos sintéticos de la primera figura, cooperar da 3 a cada uno, delatar mutuamente da 1, y ser traicionado da 0 mientras traicionar da 5. Lo que suele costar es comprender que no es un fallo de lógica: es una divergencia entre lo que conviene a cada uno y lo que conviene a ambos. Se aplica a la contaminación, a los recursos comunes y a las carreras de precios. Conecta con Dominancia, con Nash, con Juegos repetidos y con Cooperación.
 
-### B64-C29 — Equilibrios correlacionados
+### B64-C19 — Equilibrios correlacionados
 
 La pregunta es qué se gana cuando los jugadores reciben una recomendación común, como un semáforo. Un equilibrio correlacionado es una distribución de probabilidad sobre perfiles, sugerida por un mediador que cada jugador oye solo en su parte, y tal que nadie quiere desobedecer.
 
 Un ejemplo: en el juego de la gallina con pagos sintéticos, un semáforo que reparte con igual probabilidad tres combinaciones de las cuatro permite un reparto más equilibrado y un promedio superior al de mezclar a ciegas. Los números se comprueban en los ejemplos guiados. Lo que suele costar es entender que el mediador no obliga; solo señala. Conecta con Juegos de coordinación y con Nash.
 
-### B64-C30 — Inducción hacia atrás
+### B64-C20 — Inducción hacia atrás
 
 La pregunta es cómo se resuelve un juego por turnos de forma sistemática. Se empieza por el último turno, se ve qué haría quien mueve allí, se sustituye esa decisión por su resultado y se retrocede un nivel. Así hasta la raíz.
 
 Un ejemplo: un entrante decide entrar o no en un mercado, y el que ya está decide si pelea o acepta. Como pelear es peor para él una vez que el otro ya entró, la amenaza de pelear no es creíble, y el entrante entra. Lo que suele costar es la credibilidad: una amenaza que no conviene cumplir no disuade. Conecta con Forma normal y extensiva y con Equilibrio perfecto en subjuegos.
 
-### B64-C31 — Equilibrio perfecto en subjuegos
+### B64-C21 — Equilibrio perfecto en subjuegos
 
 La pregunta es cómo descartar equilibrios apoyados en amenazas vacías. Un equilibrio es perfecto en subjuegos si su estrategia es un equilibrio de Nash en cada parte del árbol que, por sí sola, constituye un juego.
 
 Un ejemplo: en el juego de la entrada hay un equilibrio de Nash en el que el entrante no entra por miedo a la pelea, pero ese equilibrio descansa en una amenaza que no se cumpliría. El perfecto en subjuegos lo elimina. Lo que suele costar es la definición de subjuego, que exige que la parte del árbol se pueda aislar sin cortar información. Conecta con Inducción hacia atrás y con Juegos repetidos, donde también hay amenazas creíbles o no.
 
-### B64-C32 — Juegos bayesianos y tipos
+### B64-C22 — Juegos bayesianos y tipos
 
 La pregunta es cómo se construye con rigor un juego con información privada. Se fija un conjunto de tipos para cada jugador, una distribución conjunta sobre ellos y pagos que dependen de los tipos. Una estrategia asigna una acción a cada tipo, y el equilibrio bayesiano exige optimalidad tipo por tipo.
 
 Un ejemplo: un vendedor puede ser de tipo «producto bueno» o «producto malo», y el comprador solo sabe que cada tipo tiene cierta probabilidad. Lo que suele costar es el nivel de abstracción: los tipos viven en la cabeza del modelador, no del jugador. Conecta con Juegos bayesianos, con Probabilidad condicional de [B17](../B17/README.md) y con Señalización e información asimétrica.
 
-### B64-C33 — Señalización e información asimétrica
+### B64-C23 — Señalización e información asimétrica
 
 La pregunta es cuándo una acción costosa puede revelar información que no se puede decir sin más. Si un tipo puede tomar una acción a bajo coste y otro tipo solo a alto coste, esa acción separa a los tipos y funciona como señal creíble.
 
 Un ejemplo sintético: un título cuesta 3 de esfuerzo a un candidato diligente y 7 a otro menos diligente, y el empleador paga 10 al titulado y 4 al resto. El diligente gana 7 con título frente a 4 sin él, y el otro gana 3 con título frente a 4 sin él, así que solo el diligente se titula. Lo que suele costar es el supuesto: la señal funciona por el diferencial de costes, no por la utilidad real del título. Conecta con Juegos bayesianos y con Mecanismos.
 
-### B64-C34 — Juegos repetidos y cooperación
+### B64-C24 — Juegos repetidos y cooperación
 
 La pregunta es bajo qué condiciones exactas se sostiene la cooperación en un juego repetido. Con una estrategia de castigo «gatillo», que coopera mientras el otro coopere y delata para siempre tras una traición, la cooperación es estable si el futuro pesa lo suficiente.
 
 Con los pagos sintéticos de la primera figura, el umbral del factor de descuento es un medio: por debajo, conviene traicionar; en el umbral, es indiferente; por encima, conviene cooperar. Se comprueba abajo. Lo que suele costar es que la cooperación es un equilibrio entre muchos, no el único. Conecta con Juegos repetidos, con Cooperación y con Equilibrio perfecto en subjuegos.
 
-### B64-C35 — Diseño de mecanismos
+### B64-C25 — Diseño de mecanismos
 
 La pregunta es cómo construir reglas para que la información privada se revele y se alcance un objetivo. Un mecanismo es un conjunto de mensajes posibles y una regla que convierte los mensajes en un resultado y en transferencias. El diseñador exige propiedades como que decir la verdad sea lo mejor, que nadie salga perdiendo por participar y que las cuentas cuadren.
 
 Un ejemplo: decidir si un grupo financia un bien común cuyo valor para cada uno es privado. Lo que suele costar es que no todas las propiedades deseables caben a la vez, y el análisis consiste en ver qué se sacrifica. Conecta con Mecanismos, con Subastas y compatibilidad de incentivos y con Juegos bayesianos.
 
-### B64-C36 — Subastas y compatibilidad de incentivos
+### B64-C26 — Subastas y compatibilidad de incentivos
 
 La pregunta es qué regla de subasta lleva a decir la verdad. En la subasta de segundo precio con sobre cerrado, gana quien más ofrece pero paga lo que ofreció el segundo. En ella, ofrecer el propio valor es una estrategia dominante. En la de primer precio, quien gana paga lo que ofreció, y conviene ofrecer menos que el propio valor.
 
 Un ejemplo con números sintéticos: si valoro el objeto en 10 y los rivales ofrecen 3, 7, 9, 11 o 13, ofrecer 10 me da 7, 3, 1, 0 y 0, mientras ofrecer 12 me da en un caso −1. Lo que suele costar es distinguir compatibilidad de incentivos de eficiencia o ingresos. Conecta con Diseño de mecanismos y con Juegos bayesianos.
 
-### B64-C37 — Juegos evolutivos
+### B64-C27 — Juegos evolutivos
 
 La pregunta es qué ocurre cuando las estrategias no se calculan sino que se heredan o se imitan. En un juego evolutivo hay una población, cada individuo usa una estrategia, y las estrategias con mayor pago se extienden. Una estrategia evolutivamente estable resiste la invasión de mutantes.
 
 Un ejemplo: en el juego del halcón y la paloma, con valor 4 y coste 6 en la pelea, la mezcla estable tiene dos tercios de halcones. Con esa proporción, ambas conductas rinden lo mismo. Lo que suele costar es abandonar la idea de intención: aquí nadie decide, la población cambia. Conecta con Nash, con Cooperación y con Límites de racionalidad.
 
-### B64-C38 — Límites de racionalidad
+### B64-C28 — Límites de racionalidad
 
 La pregunta es hasta qué punto las personas juegan como la teoría predice. La evidencia de laboratorio muestra con frecuencia desvíos: se ofrecen y se rechazan repartos que la teoría clásica llama irracionales, se coopera más de lo previsto y se razona un número limitado de pasos. Las explicaciones incluyen preferencias sociales, errores aleatorios y cálculo limitado.
 
 Un ejemplo: en un reparto en que uno propone y otro acepta o rechaza, el equilibrio perfecto dice que se ofrece lo mínimo y se acepta, pero muchas personas rechazan ofertas muy desiguales. Los números concretos de esos experimentos deben verificarse en fuentes primarias. Lo que suele costar es no concluir que la teoría «falla»: cambia qué se llama pago. Conecta con Juegos evolutivos, con Nash y con Experimentos sintéticos.
 
-### B64-C39 — Experimentos sintéticos y evaluación ética
+### B64-C29 — Experimentos sintéticos y evaluación ética
 
 La pregunta es cómo estudiar el comportamiento estratégico sin dañar a nadie ni engañarse. Un experimento sintético usa agentes simulados con reglas conocidas, de modo que se puede explorar un modelo sin personas ni dinero de verdad. La evaluación ética pregunta qué se puede probar, con quién y con qué consentimiento.
 

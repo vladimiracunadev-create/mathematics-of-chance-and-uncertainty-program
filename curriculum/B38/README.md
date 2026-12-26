@@ -117,27 +117,27 @@ Léela así. El eje horizontal indica qué fracción del capital se arriesga en 
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
 | [B38-C01 — Thorp](B38-C01.md) | 📝 ficha (por desarrollar) | B16, B36, B64 |
-| [B38-C03 — Shannon](B38-C03.md) | 📝 ficha (por desarrollar) | B16, B36, B64 |
-| [B38-C05 — Von Neumann](B38-C05.md) | 📝 ficha (por desarrollar) | B16, B36, B64 |
-| [B38-C07 — Morgenstern](B38-C07.md) | 📝 ficha (por desarrollar) | B16, B36, B64 |
-| [B38-C09 — Kelly](B38-C09.md) | 📝 ficha (por desarrollar) | B16, B36, B64 |
-| [B38-C11 — Shackleford](B38-C11.md) | 📝 ficha (por desarrollar) | B16, B36, B64 |
-| [B38-C13 — Jacobson](B38-C13.md) | 📝 ficha (por desarrollar) | B16, B36, B64 |
-| [B38-C15 — Teoría del blackjack](B38-C15.md) | 📝 ficha (por desarrollar) | B16, B36, B64 |
-| [B38-C17 — Computadores históricos](B38-C17.md) | 📝 ficha (por desarrollar) | B16, B36, B64 |
-| [B38-C19 — Reacción de operadores](B38-C19.md) | 📝 ficha (por desarrollar) | B16, B36, B64 |
-| [B38-C21 — Historia de la matemática del blackjack](B38-C21.md) | 📝 ficha (por desarrollar) | B16, B36, B64 |
-| [B38-C22 — Thorp y el uso histórico de computadores](B38-C22.md) | 📝 ficha (por desarrollar) | B16, B36, B64 |
-| [B38-C23 — Shannon y la física de la ruleta](B38-C23.md) | 📝 ficha (por desarrollar) | B16, B36, B64 |
-| [B38-C24 — Limitaciones de dispositivos históricos](B38-C24.md) | 📝 ficha (por desarrollar) | B16, B36, B64 |
-| [B38-C25 — Julian Braun y simulaciones de cartas](B38-C25.md) | 📝 ficha (por desarrollar) | B16, B36, B64 |
-| [B38-C26 — Historia del análisis matemático de póker](B38-C26.md) | 📝 ficha (por desarrollar) | B16, B36, B64 |
-| [B38-C27 — Diseñadores de pagos y volatilidad](B38-C27.md) | 📝 ficha (por desarrollar) | B16, B36, B64 |
-| [B38-C28 — Laboratorios de ensayo de casinos](B38-C28.md) | 📝 ficha (por desarrollar) | B16, B36, B64 |
-| [B38-C29 — Restricciones jurídicas de dispositivos](B38-C29.md) | 📝 ficha (por desarrollar) | B16, B36, B64 |
-| [B38-C30 — Investigaciones que no demostraron ventajas](B38-C30.md) | 📝 ficha (por desarrollar) | B16, B36, B64 |
-| [B38-C31 — Revisión de fuentes biográficas y publicaciones](B38-C31.md) | 📝 ficha (por desarrollar) | B16, B36, B64 |
-| [B38-C32 — Transferencia de teoría de juegos a ciencia y economía](B38-C32.md) | 📝 ficha (por desarrollar) | B16, B36, B64 |
+| [B38-C02 — Shannon](B38-C02.md) | 📝 ficha (por desarrollar) | B16, B36, B64 |
+| [B38-C03 — Von Neumann](B38-C03.md) | 📝 ficha (por desarrollar) | B16, B36, B64 |
+| [B38-C04 — Morgenstern](B38-C04.md) | 📝 ficha (por desarrollar) | B16, B36, B64 |
+| [B38-C05 — Kelly](B38-C05.md) | 📝 ficha (por desarrollar) | B16, B36, B64 |
+| [B38-C06 — Shackleford](B38-C06.md) | 📝 ficha (por desarrollar) | B16, B36, B64 |
+| [B38-C07 — Jacobson](B38-C07.md) | 📝 ficha (por desarrollar) | B16, B36, B64 |
+| [B38-C08 — Teoría del blackjack](B38-C08.md) | 📝 ficha (por desarrollar) | B16, B36, B64 |
+| [B38-C09 — Computadores históricos](B38-C09.md) | 📝 ficha (por desarrollar) | B16, B36, B64 |
+| [B38-C10 — Reacción de operadores](B38-C10.md) | 📝 ficha (por desarrollar) | B16, B36, B64 |
+| [B38-C11 — Historia de la matemática del blackjack](B38-C11.md) | 📝 ficha (por desarrollar) | B16, B36, B64 |
+| [B38-C12 — Thorp y el uso histórico de computadores](B38-C12.md) | 📝 ficha (por desarrollar) | B16, B36, B64 |
+| [B38-C13 — Shannon y la física de la ruleta](B38-C13.md) | 📝 ficha (por desarrollar) | B16, B36, B64 |
+| [B38-C14 — Limitaciones de dispositivos históricos](B38-C14.md) | 📝 ficha (por desarrollar) | B16, B36, B64 |
+| [B38-C15 — Julian Braun y simulaciones de cartas](B38-C15.md) | 📝 ficha (por desarrollar) | B16, B36, B64 |
+| [B38-C16 — Historia del análisis matemático de póker](B38-C16.md) | 📝 ficha (por desarrollar) | B16, B36, B64 |
+| [B38-C17 — Diseñadores de pagos y volatilidad](B38-C17.md) | 📝 ficha (por desarrollar) | B16, B36, B64 |
+| [B38-C18 — Laboratorios de ensayo de casinos](B38-C18.md) | 📝 ficha (por desarrollar) | B16, B36, B64 |
+| [B38-C19 — Restricciones jurídicas de dispositivos](B38-C19.md) | 📝 ficha (por desarrollar) | B16, B36, B64 |
+| [B38-C20 — Investigaciones que no demostraron ventajas](B38-C20.md) | 📝 ficha (por desarrollar) | B16, B36, B64 |
+| [B38-C21 — Revisión de fuentes biográficas y publicaciones](B38-C21.md) | 📝 ficha (por desarrollar) | B16, B36, B64 |
+| [B38-C22 — Transferencia de teoría de juegos a ciencia y economía](B38-C22.md) | 📝 ficha (por desarrollar) | B16, B36, B64 |
 <!-- clases:fin -->
 
 ## Clase por clase
@@ -152,7 +152,7 @@ Un ejemplo breve de cómo se lee una afirmación sobre este tema. Alguien dice q
 
 Lo que suele costar es resistir la biografía épica y quedarse con lo comprobable. Esta clase conecta con la teoría del blackjack, porque el libro se entiende mejor con ella; con computadores históricos y con Thorp y el uso histórico de computadores, que amplían el marco técnico; y con la revisión de fuentes biográficas, que enseña a leer relatos sobre personas reales.
 
-### B38-C03 — Shannon
+### B38-C02 — Shannon
 
 Aquí la pregunta es qué tiene que ver Claude Shannon, el creador de la teoría de la información, con los juegos de azar. Shannon es conocido por haber formalizado la noción de información medida en bits y por su trabajo sobre comunicaciones. La idea central de la clase es que la información sirve para entender el azar: cuanto más impredecible es un resultado, más información aporta saber cuál ha ocurrido. Una moneda justa aporta un bit; un resultado entre treinta y siete casillas equiprobables aporta algo más de cinco bits.
 
@@ -160,7 +160,7 @@ Un ejemplo breve: el logaritmo en base dos de 37 vale aproximadamente 5,209. Eso
 
 Lo que suele costar es entender que la información no es lo mismo que el significado. Un resultado muy sorprendente no es necesariamente importante, solo poco probable. La clase conecta con Kelly, cuyo criterio nace de la teoría de la información; con Shannon y la física de la ruleta, que mira otra cara de su interés por el azar; y con computadores históricos, porque su manera de pensar los dispositivos influyó en la ingeniería.
 
-### B38-C05 — Von Neumann
+### B38-C03 — Von Neumann
 
 La pregunta es cómo se formaliza una situación en la que dos personas deciden y los intereses chocan. John von Neumann es conocido por su teorema minimax, una pieza fundacional de la teoría de juegos, y por sus aportes a la computación y a la física. La idea central es el juego de suma cero: lo que gana uno lo pierde el otro. En ese caso existe una estrategia, posiblemente aleatoria, que garantiza a cada jugador un valor mínimo, y los dos valores coinciden.
 
@@ -168,7 +168,7 @@ Un ejemplo breve. Considera una matriz de pagos en la que el jugador de las fila
 
 Lo que suele costar es aceptar que aleatorizar puede ser racional: no por capricho, sino para no ser predecible. La clase conecta con Morgenstern, con quien escribió el libro fundacional; con el análisis del póker, donde el farol aparece como una estrategia mixta; y con la transferencia a economía y ciencia.
 
-### B38-C07 — Morgenstern
+### B38-C04 — Morgenstern
 
 La pregunta es qué aportó Oskar Morgenstern y por qué su nombre va unido al de Von Neumann. Morgenstern era economista, y el libro conjunto *Theory of Games and Economic Behavior* llevó la teoría de juegos al terreno de la economía. La idea central es la utilidad esperada: cuando una persona decide con incertidumbre, sus preferencias coherentes pueden representarse con una función que se promedia según las probabilidades.
 
@@ -176,7 +176,7 @@ Un ejemplo breve. Se te ofrece cien con seguridad o una moneda al aire por dosci
 
 Lo que suele costar es distinguir utilidad de dinero y esperanza de utilidad esperada. Conecta con Von Neumann, con Kelly, que usa una utilidad logarítmica, y con la transferencia a economía. También ayuda a leer la historia con método: un libro con dos autores exige preguntarse qué puso cada uno.
 
-### B38-C09 — Kelly
+### B38-C05 — Kelly
 
 La pregunta es cuánto de un capital conviene arriesgar en cada ronda de un juego favorable si lo que se quiere es que el capital crezca lo más rápido posible a largo plazo. John L. Kelly Jr. publicó en 1956 un artículo, titulado «A New Interpretation of Information Rate», que ligaba la teoría de la información con la apuesta repetida. La idea central es maximizar el crecimiento logarítmico esperado, que equivale a maximizar la tasa típica de crecimiento del capital.
 
@@ -184,7 +184,7 @@ Un ejemplo breve y totalmente ficticio: una moneda trucada gana con probabilidad
 
 Lo que suele costar es entender que el criterio presupone un juego favorable, probabilidades conocidas y repetición, condiciones casi nunca reales. Y que aun ahí la trayectoria es muy irregular. La clase conecta con Shannon, con Morgenstern y con la transferencia a finanzas y ciencia.
 
-### B38-C11 — Shackleford
+### B38-C06 — Shackleford
 
 Esta clase pregunta qué cambia cuando el análisis matemático de los juegos de casino deja de ser un secreto de especialistas y pasa a estar publicado y comparado en la red. Michael Shackleford es conocido por haber divulgado en un sitio web el cálculo de ventajas de la casa en muchos juegos. La idea central es el análisis exhaustivo: para un juego con reglas bien definidas, se enumeran los casos y se calcula la esperanza exacta de cada apuesta, de modo que dos personas distintas obtienen el mismo número.
 
@@ -192,7 +192,7 @@ Un ejemplo breve: en la ruleta europea, una apuesta a un solo número paga 35 po
 
 Lo que cuesta es distinguir un cálculo exacto de una estimación por simulación y comprobar la versión de las reglas, porque una variante cambia la cifra. Conecta con laboratorios de ensayo, con diseñadores de pagos y con la revisión de fuentes publicadas.
 
-### B38-C13 — Jacobson
+### B38-C07 — Jacobson
 
 Esta clase tiene una particularidad honesta: el nombre «Jacobson» figura en el temario revisado, pero esta guía no afirma a qué persona concreta ni a qué obra se refiere. La pregunta de la clase es, entonces, también una pregunta de método: ¿cómo se identifica con certeza a un autor citado solo por su apellido? La respuesta es buscar la obra primaria, comprobar el nombre completo, la fecha y el tema, y no asumir nada por parecido de apellidos.
 
@@ -200,7 +200,7 @@ Un ejemplo breve. Hay muchísimas personas con el mismo apellido en la literatur
 
 La clase se desarrollará una vez verificada la fuente concreta, y hasta entonces el programa no le atribuye ninguna idea. Lo que suele costar es tolerar la incertidumbre: a veces la respuesta correcta es «aún no se sabe». Conecta con la revisión de fuentes biográficas y con Shackleford, porque ambas tratan sobre cómo se documenta y se cita una autoría.
 
-### B38-C15 — Teoría del blackjack
+### B38-C08 — Teoría del blackjack
 
 La pregunta es cómo se calcula la esperanza de un juego en el que las probabilidades cambian a medida que salen las cartas. En el blackjack no hay independencia: si ya han salido ciertas cartas, las que quedan son distintas. La idea central es la probabilidad condicional sobre un mazo que se va consumiendo, y la distinción entre la estrategia que no mira las cartas ya salidas y la que sí lo hace.
 
@@ -208,7 +208,7 @@ Un ejemplo breve y comprobable. Con un mazo de cincuenta y dos cartas, la probab
 
 Lo que más cuesta es la condicionalidad: la gente tiende a pensar que cada reparto es independiente del anterior, y no lo es cuando las cartas no se barajan de nuevo. Conecta con Thorp, con la historia matemática del blackjack, con Braun y sus simulaciones y con las investigaciones que no demostraron ventaja. Esta clase solo explica el concepto matemático, no cómo explotarlo.
 
-### B38-C17 — Computadores históricos
+### B38-C09 — Computadores históricos
 
 La pregunta es qué podían hacer las primeras máquinas de cálculo y qué papel tuvieron en el análisis de los juegos. La idea central es que un computador cambia lo que es posible calcular: lo que a mano exigía años puede hacerse en horas, y lo que no se podía enumerar se puede simular. Pero también tiene límites de memoria, de velocidad y de fiabilidad que condicionan qué preguntas se pueden responder.
 
@@ -216,7 +216,7 @@ Un ejemplo breve de por qué importa la capacidad. Enumerar todas las manos posi
 
 Lo que suele costar es no proyectar al pasado la potencia actual: un teléfono de hoy supera por mucho a las máquinas de entonces, y juzgar sus resultados con ese rasero lleva a error. Conecta con Thorp y el uso histórico de computadores, con Braun y con los límites de los dispositivos.
 
-### B38-C19 — Reacción de operadores
+### B38-C10 — Reacción de operadores
 
 La pregunta es cómo respondieron los casinos a la publicación de análisis matemáticos de sus juegos. La idea central es que un operador es una organización con incentivos propios: cuida su margen, su reputación y el cumplimiento de la ley, y modifica reglas, barajas o procedimientos cuando considera que un riesgo ha dejado de ser aceptable. La clase estudia esa reacción como un caso de adaptación entre quien analiza y quien diseña.
 
@@ -224,7 +224,7 @@ Un ejemplo breve de análisis, sin datos concretos: si una variante de reglas ca
 
 Lo que cuesta es separar las reacciones documentadas de las leyendas. Conecta con Thorp, con los diseñadores de pagos, con las restricciones jurídicas y con la revisión de fuentes.
 
-### B38-C21 — Historia de la matemática del blackjack
+### B38-C11 — Historia de la matemática del blackjack
 
 La pregunta es cómo fue evolucionando el análisis matemático del blackjack y quién construyó sobre quién. La idea central es una línea de ideas más que una lista de nombres: primero se calcularon estrategias aproximadas con probabilidad, luego se refinaron con cálculo mecánico, después con computadores y finalmente con simulaciones masivas. Entre los trabajos conocidos está un artículo de 1956 de cuatro autores sobre la estrategia óptima del blackjack, publicado en una revista de estadística.
 
@@ -232,7 +232,7 @@ Un ejemplo breve de método: reconstruir una línea temporal con tres columnas, 
 
 Lo que suele costar es la tentación de atribuirlo todo a una sola persona. Conecta con la teoría del blackjack, con Thorp, con Braun y con la revisión de fuentes.
 
-### B38-C22 — Thorp y el uso histórico de computadores
+### B38-C12 — Thorp y el uso histórico de computadores
 
 La pregunta es cómo se combinaron el análisis de Thorp y los recursos de cómputo disponibles en su época. La idea central es que el cálculo con máquina permitió comprobar y refinar tablas de decisión que la teoría sugería. La clase estudia qué preguntas pidió Thorp a las máquinas, cómo las formuló y qué verificaciones hizo.
 
@@ -240,7 +240,7 @@ Un ejemplo breve de método: cuando una tabla de decisión viene de un programa,
 
 Lo que cuesta es distinguir entre un cálculo exacto y uno aproximado. Los detalles de equipos, fechas y centros de cálculo no se afirman aquí y deben verificarse en las publicaciones del autor. Conecta con Computadores históricos, con Braun y con la teoría del blackjack.
 
-### B38-C23 — Shannon y la física de la ruleta
+### B38-C13 — Shannon y la física de la ruleta
 
 La pregunta es si el resultado de una ruleta es predecible en principio, si se conoce la física. La idea central es que la ruleta es un sistema mecánico: una bola y un rotor siguen leyes de movimiento. Si las condiciones iniciales se midieran con precisión absoluta, la trayectoria sería calculable. En la práctica, pequeñas diferencias iniciales se amplifican y los errores de medición, el desgaste y la irregularidad de la superficie limitan cualquier predicción.
 
@@ -248,7 +248,7 @@ Un ejemplo breve de ese límite. Supón que un modelo reduce la incertidumbre so
 
 Lo que cuesta es confundir «determinista» con «predecible». Conecta con Shannon, con límites de dispositivos y con restricciones jurídicas.
 
-### B38-C24 — Limitaciones de dispositivos históricos
+### B38-C14 — Limitaciones de dispositivos históricos
 
 La pregunta es por qué los dispositivos de ayuda al cálculo, tan prometedores en teoría, tuvieron tantos problemas en la práctica. La idea central es que un dispositivo es una cadena de eslabones: medir, calcular, comunicar y actuar. La fiabilidad de la cadena es el producto de la de cada eslabón, así que basta uno débil para arruinarla.
 
@@ -256,7 +256,7 @@ Un ejemplo breve con números ficticios: cuatro eslabones con fiabilidad de 0,95
 
 Lo que cuesta es pensar en sistemas completos y no en componentes aislados. Conecta con computadores históricos, con la física de la ruleta y con las restricciones jurídicas. La clase habla de límites técnicos, no de cómo superarlos.
 
-### B38-C25 — Julian Braun y simulaciones de cartas
+### B38-C15 — Julian Braun y simulaciones de cartas
 
 La pregunta es qué aportaron las simulaciones masivas al análisis de los juegos de cartas. Julian Braun es conocido como un matemático que trabajó con computadores en el análisis del blackjack y cuyas tablas se difundieron en la literatura del tema; cualquier detalle de su biografía debe comprobarse en fuente primaria. La idea central es la simulación de Monte Carlo: repetir el juego muchas veces con un generador de números pseudoaleatorios y promediar.
 
@@ -264,7 +264,7 @@ Un ejemplo breve: con una semilla fija, simular cien mil giros de una ruleta eur
 
 Lo que cuesta es entender que una simulación no prueba, estima. Conecta con computadores históricos, con la teoría del blackjack y con las investigaciones sin ventaja.
 
-### B38-C26 — Historia del análisis matemático de póker
+### B38-C16 — Historia del análisis matemático de póker
 
 La pregunta es cómo se analizó el póker, un juego donde hay información oculta y otros jugadores que se adaptan. La idea central es que el póker no es solo probabilidad de cartas: es también teoría de juegos. El propio Von Neumann propuso modelos simplificados de póker en los que el farol aparece como parte de la estrategia óptima.
 
@@ -272,7 +272,7 @@ Un ejemplo breve de método: en un modelo con dos jugadores, una carta cada uno 
 
 Lo que cuesta es pasar del modelo simplificado al juego real, mucho más grande. Conecta con Von Neumann, Morgenstern y la transferencia a economía.
 
-### B38-C27 — Diseñadores de pagos y volatilidad
+### B38-C17 — Diseñadores de pagos y volatilidad
 
 La pregunta es cómo se diseña un juego de modo que tenga cierto retorno y cierta variabilidad. La idea central es separar dos números: el retorno al jugador, llamado RTP por sus siglas en inglés, que es el promedio a largo plazo de lo que se devuelve por unidad apostada, y la volatilidad, que mide cuánto oscilan los resultados alrededor de ese promedio. Dos juegos pueden tener el mismo retorno y sensaciones muy distintas.
 
@@ -280,7 +280,7 @@ Un ejemplo breve y ficticio. Una máquina A devuelve 0,96 con pagos frecuentes y
 
 Lo que cuesta es entender que un retorno alto no garantiza resultados estables a corto plazo. Conecta con Shackleford, laboratorios de ensayo y reacción de operadores. No se afirma aquí ningún retorno de un producto real.
 
-### B38-C28 — Laboratorios de ensayo de casinos
+### B38-C18 — Laboratorios de ensayo de casinos
 
 La pregunta es cómo se comprueba, con una entidad independiente, que un juego hace lo que dice. La idea central es la certificación: un tercero con competencia técnica examina el generador de números aleatorios, las tablas de pago y el software, y emite un dictamen según una norma. Existen laboratorios acreditados dedicados a esa tarea; qué normas aplican en cada lugar y qué laboratorio es reconocido por cada regulador debe verificarse con la fuente oficial vigente.
 
@@ -288,7 +288,7 @@ Un ejemplo breve de prueba estadística. Si un generador debe producir las trein
 
 Lo que cuesta es entender que «certificado» no significa «ganable» ni «seguro», sino «conforme a una especificación». Conecta con diseñadores de pagos, restricciones jurídicas y la revisión de fuentes.
 
-### B38-C29 — Restricciones jurídicas de dispositivos
+### B38-C19 — Restricciones jurídicas de dispositivos
 
 La pregunta es cómo se lee una norma que limita el uso de dispositivos de ayuda en los juegos. La idea central es que el derecho depende de la jurisdicción, de la fecha y del texto exacto. En varias jurisdicciones existen restricciones sobre dispositivos que asisten el cálculo durante el juego, pero qué se prohíbe, con qué sanción y desde cuándo debe consultarse en la norma vigente de cada lugar. Este programa no ofrece asesoría jurídica.
 
@@ -296,7 +296,7 @@ Un ejemplo breve de método de lectura: ante una norma, identificar quién la di
 
 Lo que cuesta es generalizar: lo que vale en un lugar no vale en otro. Conecta con límites de dispositivos, reacción de operadores y revisión de fuentes. La clase no enseña a eludir controles.
 
-### B38-C30 — Investigaciones que no demostraron ventajas
+### B38-C20 — Investigaciones que no demostraron ventajas
 
 La pregunta es qué se aprende de los análisis que concluyeron que no había ventaja explotable. La idea central es que un resultado nulo es un resultado: si alguien prueba con cuidado una idea y no encuentra efecto, eso informa. El sesgo de publicación hace que se oiga más de los éxitos que de los intentos fallidos, y eso distorsiona la imagen.
 
@@ -304,7 +304,7 @@ Un ejemplo breve: si cien personas prueban cada una un método que en realidad n
 
 Lo que cuesta es aceptar que el azar fabrica rachas convincentes. Conecta con la revisión de fuentes, con los límites de los dispositivos y con la simulación. También con el bloque de pruebas de hipótesis, que se verá más adelante.
 
-### B38-C31 — Revisión de fuentes biográficas y publicaciones
+### B38-C21 — Revisión de fuentes biográficas y publicaciones
 
 La pregunta es cómo se comprueba lo que se dice de una persona o de un libro. La idea central es la jerarquía de fuentes: primero el documento original del autor, luego su edición crítica o comentada, después las crónicas y entrevistas, y al final las repeticiones sin cita. Cada nivel tiene su fiabilidad y su riesgo.
 
@@ -312,7 +312,7 @@ Un ejemplo breve de ejercicio: tomar una afirmación biográfica y anotar para e
 
 Lo que cuesta es resistir las historias redondas. Conecta con todas las clases de personas, en especial Thorp, Shannon y Jacobson, y con las restricciones jurídicas, donde la vigencia importa.
 
-### B38-C32 — Transferencia de teoría de juegos a ciencia y economía
+### B38-C22 — Transferencia de teoría de juegos a ciencia y economía
 
 La pregunta es cómo ideas nacidas en juegos de salón llegaron a la economía, la biología y la informática. La idea central es la transferencia: se conserva la estructura y se cambia el contenido. Un juego de dos jugadores y suma cero se convierte en un modelo de competencia; el equilibrio, introducido por John Nash en 1950, se vuelve una herramienta para analizar mercados, subastas y conflictos.
 

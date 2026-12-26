@@ -116,28 +116,28 @@ La segunda figura es la columna de evidencia. Es un embudo: se prueban mil siste
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
 | [B40-C01 — Martingala](B40-C01.md) | 📝 ficha (por desarrollar) | B26, B34, B37 |
-| [B40-C03 — Fibonacci](B40-C03.md) | 📝 ficha (por desarrollar) | B26, B34, B37 |
-| [B40-C05 — D Alembert](B40-C05.md) | 📝 ficha (por desarrollar) | B26, B34, B37 |
-| [B40-C07 — Labouchère](B40-C07.md) | 📝 ficha (por desarrollar) | B26, B34, B37 |
-| [B40-C09 — Sesgo de supervivencia](B40-C09.md) | 📝 ficha (por desarrollar) | B26, B34, B37 |
-| [B40-C11 — Publicación selectiva](B40-C11.md) | 📝 ficha (por desarrollar) | B26, B34, B37 |
-| [B40-C13 — Falacia del jugador](B40-C13.md) | 📝 ficha (por desarrollar) | B26, B34, B37 |
-| [B40-C15 — Resultados nulos](B40-C15.md) | 📝 ficha (por desarrollar) | B26, B34, B37 |
-| [B40-C17 — Replicación](B40-C17.md) | 📝 ficha (por desarrollar) | B26, B34, B37 |
-| [B40-C19 — Conflictos de interés](B40-C19.md) | 📝 ficha (por desarrollar) | B26, B34, B37 |
-| [B40-C21 — Progresiones y expectativa negativa](B40-C21.md) | 📝 ficha (por desarrollar) | B26, B34, B37 |
-| [B40-C22 — Martingalas matemáticas frente a sistema histórico](B40-C22.md) | 📝 ficha (por desarrollar) | B26, B34, B37 |
-| [B40-C23 — Límites de capital y de mesa](B40-C23.md) | 📝 ficha (por desarrollar) | B26, B34, B37 |
-| [B40-C24 — Distribución de pérdidas acumuladas](B40-C24.md) | 📝 ficha (por desarrollar) | B26, B34, B37 |
-| [B40-C25 — Estrategias con sesgo retrospectivo](B40-C25.md) | 📝 ficha (por desarrollar) | B26, B34, B37 |
-| [B40-C26 — Prueba de independencia de rondas](B40-C26.md) | 📝 ficha (por desarrollar) | B26, B34, B37 |
-| [B40-C27 — Ilusión de patrones en secuencias](B40-C27.md) | 📝 ficha (por desarrollar) | B26, B34, B37 |
-| [B40-C28 — Sesgo de selección de sistemas ganadores](B40-C28.md) | 📝 ficha (por desarrollar) | B26, B34, B37 |
-| [B40-C29 — Falacias de extrapolación](B40-C29.md) | 📝 ficha (por desarrollar) | B26, B34, B37 |
-| [B40-C30 — Pruebas múltiples de estrategias](B40-C30.md) | 📝 ficha (por desarrollar) | B26, B34, B37 |
-| [B40-C31 — Publicaciones comerciales sin evidencia](B40-C31.md) | 📝 ficha (por desarrollar) | B26, B34, B37 |
-| [B40-C32 — Simulación de escenarios negativos](B40-C32.md) | 📝 ficha (por desarrollar) | B26, B34, B37 |
-| [B40-C33 — Revisión ética de afirmaciones de ganancias](B40-C33.md) | 📝 ficha (por desarrollar) | B26, B34, B37 |
+| [B40-C02 — Fibonacci](B40-C02.md) | 📝 ficha (por desarrollar) | B26, B34, B37 |
+| [B40-C03 — D Alembert](B40-C03.md) | 📝 ficha (por desarrollar) | B26, B34, B37 |
+| [B40-C04 — Labouchère](B40-C04.md) | 📝 ficha (por desarrollar) | B26, B34, B37 |
+| [B40-C05 — Sesgo de supervivencia](B40-C05.md) | 📝 ficha (por desarrollar) | B26, B34, B37 |
+| [B40-C06 — Publicación selectiva](B40-C06.md) | 📝 ficha (por desarrollar) | B26, B34, B37 |
+| [B40-C07 — Falacia del jugador](B40-C07.md) | 📝 ficha (por desarrollar) | B26, B34, B37 |
+| [B40-C08 — Resultados nulos](B40-C08.md) | 📝 ficha (por desarrollar) | B26, B34, B37 |
+| [B40-C09 — Replicación](B40-C09.md) | 📝 ficha (por desarrollar) | B26, B34, B37 |
+| [B40-C10 — Conflictos de interés](B40-C10.md) | 📝 ficha (por desarrollar) | B26, B34, B37 |
+| [B40-C11 — Progresiones y expectativa negativa](B40-C11.md) | 📝 ficha (por desarrollar) | B26, B34, B37 |
+| [B40-C12 — Martingalas matemáticas frente a sistema histórico](B40-C12.md) | 📝 ficha (por desarrollar) | B26, B34, B37 |
+| [B40-C13 — Límites de capital y de mesa](B40-C13.md) | 📝 ficha (por desarrollar) | B26, B34, B37 |
+| [B40-C14 — Distribución de pérdidas acumuladas](B40-C14.md) | 📝 ficha (por desarrollar) | B26, B34, B37 |
+| [B40-C15 — Estrategias con sesgo retrospectivo](B40-C15.md) | 📝 ficha (por desarrollar) | B26, B34, B37 |
+| [B40-C16 — Prueba de independencia de rondas](B40-C16.md) | 📝 ficha (por desarrollar) | B26, B34, B37 |
+| [B40-C17 — Ilusión de patrones en secuencias](B40-C17.md) | 📝 ficha (por desarrollar) | B26, B34, B37 |
+| [B40-C18 — Sesgo de selección de sistemas ganadores](B40-C18.md) | 📝 ficha (por desarrollar) | B26, B34, B37 |
+| [B40-C19 — Falacias de extrapolación](B40-C19.md) | 📝 ficha (por desarrollar) | B26, B34, B37 |
+| [B40-C20 — Pruebas múltiples de estrategias](B40-C20.md) | 📝 ficha (por desarrollar) | B26, B34, B37 |
+| [B40-C21 — Publicaciones comerciales sin evidencia](B40-C21.md) | 📝 ficha (por desarrollar) | B26, B34, B37 |
+| [B40-C22 — Simulación de escenarios negativos](B40-C22.md) | 📝 ficha (por desarrollar) | B26, B34, B37 |
+| [B40-C23 — Revisión ética de afirmaciones de ganancias](B40-C23.md) | 📝 ficha (por desarrollar) | B26, B34, B37 |
 <!-- clases:fin -->
 
 ## Clase por clase
@@ -150,133 +150,133 @@ La pregunta es si doblar la apuesta tras cada pérdida garantiza ganar al final.
 
 Un ejemplo breve: se apuesta una unidad a color. Tras tres derrotas seguidas se han perdido siete unidades y la siguiente apuesta es de ocho. Si esa gana, se recuperan las siete y queda una de beneficio. Parece un negocio redondo, hasta que se calcula cuántas derrotas seguidas caben en el capital. Lo que más cuesta es sentir que una racha larga de derrotas es rara, porque lo es en un ciclo, pero con muchos ciclos deja de serlo. Conecta con Límites de capital y de mesa y con Distribución de pérdidas acumuladas.
 
-### B40-C03 — Fibonacci
+### B40-C02 — Fibonacci
 
 La pregunta es si usar una progresión más suave que doblar evita el problema. En la versión que se estudia, las apuestas siguen la sucesión de Fibonacci: uno, uno, dos, tres, cinco, ocho, trece. Tras perder se avanza un paso; tras ganar se retroceden dos. La idea central es que crece más despacio que doblar, pero igualmente sin tope, y que su comodidad es solo aparente.
 
 Un ejemplo breve: tras diez derrotas seguidas se han perdido ciento cuarenta y tres unidades, porque uno más uno más dos y así hasta cincuenta y cinco suman eso. La apuesta siguiente sería de ochenta y nueve. Crece más lento que una martingala, pero crece. Lo que cuesta es entender que «más lento» no es «a salvo»: sigue sin existir ninguna regla de tamaño que cambie el signo de la expectativa. Conecta con Martingala, por contraste, y con Progresiones y expectativa negativa.
 
-### B40-C05 — D Alembert
+### B40-C03 — D Alembert
 
 La pregunta es si una progresión «equilibrada», que sube una unidad tras perder y baja una tras ganar, es más segura. Su nombre recuerda al matemático francés, pero no hace falta creer que él la propusiera: el origen concreto debe verificarse con fuente primaria. La idea central es que el sistema parece prudente porque los saltos son pequeños, y esa apariencia de prudencia es justo lo que la hace atractiva.
 
 Un ejemplo breve: se parte de una unidad. Se pierde, y se pasa a dos. Se pierde otra vez, y se pasa a tres. Se gana, y se baja a dos. Las apuestas oscilan, y quien las sigue siente que «se compensa». Lo que cuesta es ver que compensar el número de victorias y derrotas no compensa el dinero cuando la probabilidad de ganar es menor que un medio. Conecta con Falacia del jugador, porque comparte con ella la creencia en que el azar «equilibra».
 
-### B40-C07 — Labouchère
+### B40-C04 — Labouchère
 
 La pregunta es si un plan escrito con anticipación, que reparte el objetivo de ganancia en una lista de números, protege contra la mala racha. En esta progresión se escribe una lista, la apuesta es la suma de los extremos, y la lista se acorta cuando se gana y se alarga cuando se pierde. La idea central es que el plan fija un beneficio objetivo, la suma de la lista, pero no la probabilidad de alcanzarlo antes de quedarse sin capital.
 
 Un ejemplo breve: con la lista uno, dos, tres, la primera apuesta es cuatro. Si se pierde, la lista pasa a uno, dos, tres, cuatro y la siguiente apuesta es cinco. Si ahora se ganan dos rondas seguidas, la lista queda vacía y el resultado neto es de seis unidades, que es justo la suma inicial. Lo que cuesta es notar que la lista se alarga en las malas rachas, y por tanto la apuesta crece cuando más duele. Conecta con Martingala y con Límites de capital y de mesa.
 
-### B40-C09 — Sesgo de supervivencia
+### B40-C05 — Sesgo de supervivencia
 
 La pregunta es qué conclusión sacamos cuando solo vemos lo que no desapareció. La idea central: si la observación está filtrada por «seguir existiendo», el promedio de lo visible no representa al conjunto. Quien solo conoce a los que acertaron cree que acertar es lo normal.
 
 Un ejemplo breve: mil personas ficticias lanzan una moneda justa diez veces y cada una anota sus aciertos. La probabilidad de acertar las diez es una entre mil veinticuatro, así que esperamos casi una persona con diez aciertos, y es muy posible que haya al menos una. Esa persona parece tener un don, y las novecientas noventa y nueve restantes no cuentan en el relato. Lo que cuesta es acordarse de preguntar por los ausentes. Conecta con Sesgo de selección de sistemas ganadores y con Publicación selectiva.
 
-### B40-C11 — Publicación selectiva
+### B40-C06 — Publicación selectiva
 
 La pregunta es qué pasa cuando se difunden solo los resultados favorables. La idea central: aunque cada resultado publicado sea verdadero, el conjunto de lo publicado puede dar una imagen falsa si se dejaron fuera los que no salieron bien. Es el mismo mecanismo de la supervivencia, pero aplicado a informes, estudios y anuncios.
 
 Un ejemplo breve: una empresa ficticia prueba veinte variantes de un sistema, y presenta solo la que tuvo mejor resultado, sin decir que probó veinte. El resultado presentado es real, y su interpretación es engañosa. Lo que cuesta es que el engaño no requiere mentir: basta con callar. Conecta con Resultados nulos y con Pruebas múltiples de estrategias, porque ambas explican cuánto se infla lo publicado respecto de lo que ocurrió.
 
-### B40-C13 — Falacia del jugador
+### B40-C07 — Falacia del jugador
 
 La pregunta es si, tras una racha, el próximo resultado está «obligado» a cambiar. La idea central: en rondas independientes el azar no tiene memoria, y por tanto la probabilidad de la siguiente ronda no depende de las anteriores. La creencia contraria se llama falacia del jugador.
 
 Un ejemplo breve: se simularon dos millones de lanzamientos de una moneda justa y se miró qué ocurría justo después de cinco caras seguidas. Hubo 62.387 casos y en el cincuenta por ciento de ellos, casi exactamente, salió cara otra vez. La proporción observada fue de 0,5007. Lo que cuesta es que la intuición pide compensación, y la ley de los grandes números no la ofrece: promedia, no corrige. Conecta con Prueba de independencia de rondas y con D'Alembert.
 
-### B40-C15 — Resultados nulos
+### B40-C08 — Resultados nulos
 
 La pregunta es qué valor tiene un estudio que concluye «no hay efecto». La idea central: un resultado nulo es información, no un fracaso. Si solo se publican los hallazgos llamativos, la literatura sobre cualquier sistema parecerá favorable aunque no haya nada.
 
 Un ejemplo breve: cien equipos prueban de forma independiente un método sin ventaja real. Con un umbral del cinco por ciento, cabe esperar unos cinco que «encuentren algo». Si solo esos cinco publican, el lector ve cinco éxitos y ningún fracaso. Lo que cuesta es aceptar que «no pasó nada» sea una conclusión legítima, porque casi nadie aplaude un resultado nulo. Conecta con Publicación selectiva y con Replicación.
 
-### B40-C17 — Replicación
+### B40-C09 — Replicación
 
 La pregunta es cómo sabemos que un resultado no fue un golpe de suerte. La idea central: un hallazgo es más creíble cuando otra persona, con datos nuevos y el mismo método declarado de antemano, llega a lo mismo. Replicar es repetir la prueba en condiciones que podrían haberla refutado.
 
 Un ejemplo breve: un sistema muestra ganancia en una simulación de mil rondas. Se declara su regla por escrito, se genera una simulación nueva con otra semilla y se vuelve a evaluar. Si la ventaja desaparece, probablemente era un artefacto de la primera muestra. Lo que cuesta es resistir la tentación de ajustar la regla después de ver el segundo resultado, porque eso lo convierte en otra prueba más. Conecta con Resultados nulos y con Estrategias con sesgo retrospectivo.
 
-### B40-C19 — Conflictos de interés
+### B40-C10 — Conflictos de interés
 
 La pregunta es quién gana si una afirmación se cree. La idea central: un conflicto de interés no vuelve falsa una afirmación, pero obliga a pedir más evidencia y a mirar cómo se obtuvo. No se trata de acusar, sino de contabilizar incentivos.
 
 Un ejemplo breve: alguien vende un curso que promete un método ganador. Si el método funcionara, vender el curso sería la peor decisión económica, porque compartiría su ventaja con todos. Ese razonamiento no demuestra nada por sí solo, pero obliga a pedir pruebas independientes. Lo que cuesta es distinguir entre desconfiar con método y desconfiar por reflejo. Conecta con Publicaciones comerciales sin evidencia y con Revisión ética de afirmaciones de ganancias.
 
-### B40-C21 — Progresiones y expectativa negativa
+### B40-C11 — Progresiones y expectativa negativa
 
 La pregunta es si alguna progresión puede cambiar el signo de la expectativa. La idea central: no, y se puede explicar sin fórmulas difíciles. La ganancia total es la suma de lo que se gana o pierde en cada apuesta, y cada apuesta tiene expectativa negativa. Cambiar el tamaño de la apuesta ponderando esas expectativas con números positivos no puede dar un total positivo.
 
 Un ejemplo breve: en la ruleta europea, apostar una unidad a color tiene expectativa de menos 1/37, unas 0,027 unidades. Si se aposta ocho, la expectativa es ocho veces esa cifra, también negativa. Lo que cuesta es ver que una progresión puede producir muchas victorias pequeñas, y que eso se confunde con una expectativa positiva. Resume y cierra las cuatro clases de progresiones anteriores.
 
-### B40-C22 — Martingalas matemáticas frente a sistema histórico
+### B40-C12 — Martingalas matemáticas frente a sistema histórico
 
 La pregunta es por qué la palabra «martingala» significa cosas distintas. En probabilidad, una martingala es un proceso cuyo valor esperado futuro, dado el pasado, es igual al valor presente: describe un juego justo. El sistema histórico de doblar apuestas lleva el mismo nombre, pero es otra cosa. La idea central es separar el concepto matemático del truco de apuestas.
 
 Un ejemplo breve: en un juego justo, el capital es una martingala, y ningún plan de apuestas permitido, con capital finito, cambia su valor esperado. En un juego con ventaja de la casa, el capital deja de ser martingala y pasa a tener tendencia a la baja. Lo que cuesta es no mezclar los dos significados, porque comparten palabra y a veces se usan para dar apariencia de rigor. Conecta con B26 y con Martingala.
 
-### B40-C23 — Límites de capital y de mesa
+### B40-C13 — Límites de capital y de mesa
 
 La pregunta es qué pasa cuando el sistema choca con un tope. Hay dos topes. El de capital: nadie tiene fondos infinitos. El de mesa: el establecimiento limita la apuesta máxima. La idea central es que los topes son justo lo que impide la secuencia que el sistema necesita para «recuperar».
 
 Un ejemplo breve: con un capital de 1.000 unidades, nueve derrotas seguidas dejan perdidas 511 y exigen una apuesta de 512, lo que suma 1.023, más que el capital. Si además la mesa limitara la apuesta a 500, tampoco se podría. Lo que cuesta es que el tope aparece muy rara vez, y por eso parece ignorable. Conecta con Martingala y con Distribución de pérdidas acumuladas.
 
-### B40-C24 — Distribución de pérdidas acumuladas
+### B40-C14 — Distribución de pérdidas acumuladas
 
 La pregunta es cómo se reparten los resultados finales, no solo su promedio. La idea central: dos sistemas con la misma expectativa pueden tener formas muy distintas. Una progresión típica produce muchas pequeñas ganancias y unas pocas pérdidas enormes, de modo que la mediana puede ser positiva aunque el promedio sea negativo.
 
 Un ejemplo breve: tras cien rondas de una unidad a color con probabilidad de ganar de dieciocho entre treinta y siete, el resultado esperado es de unas menos 2,7 unidades, y en la simulación el 57 % de los jugadores termina por debajo de cero. Lo que cuesta es leer un histograma con una cola larga. Conecta con Simulación de escenarios negativos y con B26.
 
-### B40-C25 — Estrategias con sesgo retrospectivo
+### B40-C15 — Estrategias con sesgo retrospectivo
 
 La pregunta es qué ocurre cuando una regla se ajusta mirando datos que ya ocurrieron. La idea central: con suficientes parámetros se puede ajustar una regla que «habría ganado» en el pasado, sin que eso diga nada sobre el futuro. El pasado ya está escrito y la regla se hizo a su medida.
 
 Un ejemplo breve: se tiene una secuencia de mil resultados aleatorios y se prueban cientos de reglas hasta encontrar una que habría ganado. Esa regla no tiene poder predictivo: sobre una secuencia nueva rendirá como cualquier otra. Lo que cuesta es notar la diferencia entre ajustar y predecir. Conecta con Replicación y con Pruebas múltiples de estrategias.
 
-### B40-C26 — Prueba de independencia de rondas
+### B40-C16 — Prueba de independencia de rondas
 
 La pregunta es cómo comprobar con datos si una ronda influye en la siguiente. La idea central: se comparan las frecuencias observadas con las que cabría esperar si fueran independientes, y se mide si la diferencia es mayor que la que produciría el azar por sí solo.
 
 Un ejemplo breve: en una secuencia simulada de mil lanzamientos, la correlación entre un resultado y el siguiente fue de 0,049. Para esa longitud, la variación típica del azar es de unos 0,032, así que 0,049 está dentro de lo esperable. Lo que cuesta es entender que «no rechazar la independencia» no es lo mismo que demostrarla. Conecta con Falacia del jugador y con Ilusión de patrones en secuencias.
 
-### B40-C27 — Ilusión de patrones en secuencias
+### B40-C17 — Ilusión de patrones en secuencias
 
 La pregunta es por qué vemos orden donde no lo hay. La idea central: las secuencias aleatorias tienen rachas más largas de lo que nuestra intuición espera, y por eso una secuencia «demasiado regular» es en realidad la sospechosa.
 
 Un ejemplo breve: en cien lanzamientos de una moneda justa, la probabilidad de que aparezca una racha de seis o más resultados iguales seguidos, sean caras o cruces, es de 0,807, es decir, más de cuatro de cada cinco secuencias. Quien la ve cree que hay algo raro, y no lo hay. Lo que cuesta es abandonar la idea de que aleatorio significa alternado. Conecta con Falacia del jugador y con Prueba de independencia de rondas.
 
-### B40-C28 — Sesgo de selección de sistemas ganadores
+### B40-C18 — Sesgo de selección de sistemas ganadores
 
 La pregunta es por qué los sistemas que conocemos suelen «ganar». La idea central: nos llegan los que sobrevivieron al filtrado, y el filtrado no es neutral. Entre muchos sistemas sin ventaja, algunos tendrán un buen historial por casualidad, y son esos los que se promocionan.
 
 Un ejemplo breve: se prueban cincuenta sistemas sin ventaja durante treinta rondas. En promedio, el mejor acierta unas veintiuna veces, aunque cada sistema acertaría quince. Si solo se muestra el mejor, parece extraordinario. Lo que cuesta es que el mejor existe de verdad, y es real que acertó. Conecta con Sesgo de supervivencia y con Pruebas múltiples.
 
-### B40-C29 — Falacias de extrapolación
+### B40-C19 — Falacias de extrapolación
 
 La pregunta es cuándo es legítimo estirar lo observado más allá de donde se observó. La idea central: una tendencia o un promedio válidos en un rango no tienen por qué serlo fuera de él, y menos aún si hay topes, cambios de régimen o colas largas.
 
 Un ejemplo breve: una simulación corta con pocos ciclos muestra una ganancia constante de una unidad por ciclo. Extrapolarla a miles de ciclos ignora que la rara pérdida enorme todavía no ha aparecido. Lo que cuesta es que la extrapolación parece natural, casi una lectura directa de la gráfica. Conecta con Límites de capital y de mesa y con Simulación de escenarios negativos.
 
-### B40-C30 — Pruebas múltiples de estrategias
+### B40-C20 — Pruebas múltiples de estrategias
 
 La pregunta es cómo cambia la evidencia cuando se prueban muchas ideas. La idea central: cada prueba adicional da otra oportunidad de un falso positivo. Con un umbral del cinco por ciento y cien pruebas, se esperan cinco falsos positivos, y la probabilidad de al menos uno es de 0,994.
 
 Un ejemplo breve: con cien pruebas, un umbral corregido de 0,05 entre 100, es decir 0,0005, deja la probabilidad de no tener ningún falso positivo en 0,951. Lo que cuesta es que la corrección parece excesiva hasta que se hace la cuenta. Conecta con Sesgo de selección de sistemas ganadores y con Replicación.
 
-### B40-C31 — Publicaciones comerciales sin evidencia
+### B40-C21 — Publicaciones comerciales sin evidencia
 
 La pregunta es qué debe tener una publicación para merecer crédito. La idea central: no basta con que suene técnica. Una afirmación creíble declara el método, los datos, el número de intentos, el periodo y los resultados desfavorables, y permite que un tercero repita el análisis.
 
 Un ejemplo breve: un folleto ficticio promete «resultados comprobados» sin decir cuántas rondas, qué capital ni qué se dejó fuera. Se puede aplicar una lista de comprobación y comprobar que fallan cinco de seis criterios. Lo que cuesta es que el folleto está bien escrito y usa vocabulario matemático. Conecta con Conflictos de interés y con Revisión ética de afirmaciones de ganancias.
 
-### B40-C32 — Simulación de escenarios negativos
+### B40-C22 — Simulación de escenarios negativos
 
 La pregunta es cómo imaginar lo peor sin ser catastrofista. La idea central: una simulación honesta no muestra solo el caso medio, sino la cola. Se estudian los percentiles bajos, el tiempo hasta la ruina y la fracción de trayectorias que no pueden continuar.
 
 Un ejemplo breve: con una martingala, un capital de 1.000, un límite de mesa de 500 y quinientas rondas, en la simulación el 45 % de las trayectorias termina sin poder seguir el plan, y el capital medio final fue de unas 952 unidades. Lo que cuesta es resistirse a mirar solo el promedio. Conecta con Distribución de pérdidas acumuladas y con Falacias de extrapolación.
 
-### B40-C33 — Revisión ética de afirmaciones de ganancias
+### B40-C23 — Revisión ética de afirmaciones de ganancias
 
 La pregunta es cómo se evalúa, con criterio y con respeto, una promesa de ganancia. La idea central: una afirmación es éticamente defendible si es veraz, verificable y proporcionada al riesgo. Revisar no es denunciar; es preguntar qué evidencia hay y qué daño podría causar si resultara falsa.
 

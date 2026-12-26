@@ -112,7 +112,7 @@ La segunda figura es un frente de Pareto. Muestra seis candidatos ficticios a lo
 
 ![Frente de Pareto: seis candidatos ficticios medidos en corrección y tiempo](../../assets/diagrams/B81/02-frente-de-pareto.svg)
 
-Dos observaciones sobre el mapa. Primero, en la numeración de las clases las del núcleo avanzan de dos en dos (C01, C03, C05 y así hasta C19) y las de profundización de uno en uno (C21 a C37). Es un detalle heredado del programa; lo que manda es el orden de estudio de la tabla. Segundo, el mapa no es una jerarquía de dificultad. Las clases de la segunda fase no son «más difíciles» sino «más finas»: preguntan por los casos raros, los costos y la honestidad de la evidencia.
+Una observación sobre el mapa: el mapa no es una jerarquía de dificultad. Las clases de la segunda fase no son «más difíciles» sino «más finas»: preguntan por los casos raros, los costos y la honestidad de la evidencia.
 
 ## Las clases
 
@@ -120,32 +120,32 @@ Dos observaciones sobre el mapa. Primero, en la numeración de las clases las de
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
 | [B81-C01 — AlphaTensor](B81-C01.md) | 📝 ficha (por desarrollar) | B10, B32, B76, B108 |
-| [B81-C03 — AlphaEvolve](B81-C03.md) | 📝 ficha (por desarrollar) | B10, B32, B76, B108 |
-| [B81-C05 — Búsqueda de programas](B81-C05.md) | 📝 ficha (por desarrollar) | B10, B32, B76, B108 |
-| [B81-C07 — Algoritmos genéticos](B81-C07.md) | 📝 ficha (por desarrollar) | B10, B32, B76, B108 |
-| [B81-C09 — Optimización evolutiva](B81-C09.md) | 📝 ficha (por desarrollar) | B10, B32, B76, B108 |
-| [B81-C11 — Mutaciones](B81-C11.md) | 📝 ficha (por desarrollar) | B10, B32, B76, B108 |
-| [B81-C13 — Fitness](B81-C13.md) | 📝 ficha (por desarrollar) | B10, B32, B76, B108 |
-| [B81-C15 — Baselines](B81-C15.md) | 📝 ficha (por desarrollar) | B10, B32, B76, B108 |
-| [B81-C17 — Costos](B81-C17.md) | 📝 ficha (por desarrollar) | B10, B32, B76, B108 |
-| [B81-C19 — Reproducibilidad](B81-C19.md) | 📝 ficha (por desarrollar) | B10, B32, B76, B108 |
-| [B81-C21 — Búsqueda de programas y espacio de hipótesis](B81-C21.md) | 📝 ficha (por desarrollar) | B10, B32, B76, B108 |
-| [B81-C22 — Representación de algoritmos](B81-C22.md) | 📝 ficha (por desarrollar) | B10, B32, B76, B108 |
-| [B81-C23 — Evaluación automática y fitness](B81-C23.md) | 📝 ficha (por desarrollar) | B10, B32, B76, B108 |
-| [B81-C24 — Algoritmos evolutivos](B81-C24.md) | 📝 ficha (por desarrollar) | B10, B32, B76, B108 |
-| [B81-C25 — Mutación y recombinación](B81-C25.md) | 📝 ficha (por desarrollar) | B10, B32, B76, B108 |
-| [B81-C26 — Optimización multiobjetivo](B81-C26.md) | 📝 ficha (por desarrollar) | B10, B32, B76, B108 |
-| [B81-C27 — AlphaTensor y evidencia publicada](B81-C27.md) | 📝 ficha (por desarrollar) | B10, B32, B76, B108 |
-| [B81-C28 — AlphaEvolve y evaluación de código](B81-C28.md) | 📝 ficha (por desarrollar) | B10, B32, B76, B108 |
-| [B81-C29 — Búsqueda asistida por LLM](B81-C29.md) | 📝 ficha (por desarrollar) | B10, B32, B76, B108 |
-| [B81-C30 — Pruebas de propiedades](B81-C30.md) | 📝 ficha (por desarrollar) | B10, B32, B76, B108 |
-| [B81-C31 — Contraejemplos automáticos](B81-C31.md) | 📝 ficha (por desarrollar) | B10, B32, B76, B108 |
-| [B81-C32 — Corrección frente a rapidez](B81-C32.md) | 📝 ficha (por desarrollar) | B10, B32, B76, B108 |
-| [B81-C33 — Comparación con algoritmos clásicos](B81-C33.md) | 📝 ficha (por desarrollar) | B10, B32, B76, B108 |
-| [B81-C34 — Costos de búsqueda y escalamiento](B81-C34.md) | 📝 ficha (por desarrollar) | B10, B32, B76, B108 |
-| [B81-C35 — Sesgo de selección de benchmarks](B81-C35.md) | 📝 ficha (por desarrollar) | B10, B32, B76, B108 |
-| [B81-C36 — Reproducción independiente de resultados](B81-C36.md) | 📝 ficha (por desarrollar) | B10, B32, B76, B108 |
-| [B81-C37 — Límites de descubrimientos empíricos](B81-C37.md) | 📝 ficha (por desarrollar) | B10, B32, B76, B108 |
+| [B81-C02 — AlphaEvolve](B81-C02.md) | 📝 ficha (por desarrollar) | B10, B32, B76, B108 |
+| [B81-C03 — Búsqueda de programas](B81-C03.md) | 📝 ficha (por desarrollar) | B10, B32, B76, B108 |
+| [B81-C04 — Algoritmos genéticos](B81-C04.md) | 📝 ficha (por desarrollar) | B10, B32, B76, B108 |
+| [B81-C05 — Optimización evolutiva](B81-C05.md) | 📝 ficha (por desarrollar) | B10, B32, B76, B108 |
+| [B81-C06 — Mutaciones](B81-C06.md) | 📝 ficha (por desarrollar) | B10, B32, B76, B108 |
+| [B81-C07 — Fitness](B81-C07.md) | 📝 ficha (por desarrollar) | B10, B32, B76, B108 |
+| [B81-C08 — Baselines](B81-C08.md) | 📝 ficha (por desarrollar) | B10, B32, B76, B108 |
+| [B81-C09 — Costos](B81-C09.md) | 📝 ficha (por desarrollar) | B10, B32, B76, B108 |
+| [B81-C10 — Reproducibilidad](B81-C10.md) | 📝 ficha (por desarrollar) | B10, B32, B76, B108 |
+| [B81-C11 — Búsqueda de programas y espacio de hipótesis](B81-C11.md) | 📝 ficha (por desarrollar) | B10, B32, B76, B108 |
+| [B81-C12 — Representación de algoritmos](B81-C12.md) | 📝 ficha (por desarrollar) | B10, B32, B76, B108 |
+| [B81-C13 — Evaluación automática y fitness](B81-C13.md) | 📝 ficha (por desarrollar) | B10, B32, B76, B108 |
+| [B81-C14 — Algoritmos evolutivos](B81-C14.md) | 📝 ficha (por desarrollar) | B10, B32, B76, B108 |
+| [B81-C15 — Mutación y recombinación](B81-C15.md) | 📝 ficha (por desarrollar) | B10, B32, B76, B108 |
+| [B81-C16 — Optimización multiobjetivo](B81-C16.md) | 📝 ficha (por desarrollar) | B10, B32, B76, B108 |
+| [B81-C17 — AlphaTensor y evidencia publicada](B81-C17.md) | 📝 ficha (por desarrollar) | B10, B32, B76, B108 |
+| [B81-C18 — AlphaEvolve y evaluación de código](B81-C18.md) | 📝 ficha (por desarrollar) | B10, B32, B76, B108 |
+| [B81-C19 — Búsqueda asistida por LLM](B81-C19.md) | 📝 ficha (por desarrollar) | B10, B32, B76, B108 |
+| [B81-C20 — Pruebas de propiedades](B81-C20.md) | 📝 ficha (por desarrollar) | B10, B32, B76, B108 |
+| [B81-C21 — Contraejemplos automáticos](B81-C21.md) | 📝 ficha (por desarrollar) | B10, B32, B76, B108 |
+| [B81-C22 — Corrección frente a rapidez](B81-C22.md) | 📝 ficha (por desarrollar) | B10, B32, B76, B108 |
+| [B81-C23 — Comparación con algoritmos clásicos](B81-C23.md) | 📝 ficha (por desarrollar) | B10, B32, B76, B108 |
+| [B81-C24 — Costos de búsqueda y escalamiento](B81-C24.md) | 📝 ficha (por desarrollar) | B10, B32, B76, B108 |
+| [B81-C25 — Sesgo de selección de benchmarks](B81-C25.md) | 📝 ficha (por desarrollar) | B10, B32, B76, B108 |
+| [B81-C26 — Reproducción independiente de resultados](B81-C26.md) | 📝 ficha (por desarrollar) | B10, B32, B76, B108 |
+| [B81-C27 — Límites de descubrimientos empíricos](B81-C27.md) | 📝 ficha (por desarrollar) | B10, B32, B76, B108 |
 <!-- clases:fin -->
 
 ## Clase por clase
@@ -158,129 +158,129 @@ La pregunta de esta clase es cómo se puede convertir el hallazgo de un algoritm
 
 La idea central es que descubrir un algoritmo y ganar un juego pueden ser la misma cosa si las reglas están bien definidas. El ejemplo de referencia es el de Strassen: en 1969 se mostró que dos matrices de dos por dos se multiplican con siete multiplicaciones en lugar de ocho. La clase usa ese caso, que podrás comprobar con código, para entender qué significa «mejorar» en este terreno.
 
-Lo que suele costar es la noción de tensor y la de «rango». No hace falta dominarlas del todo: basta con entender que menos términos en la descomposición son menos multiplicaciones. También cuesta separar lo que el sistema encontró de lo que se contó en la prensa. Esta clase se conecta con B81-C27, que estudia la evidencia publicada con lupa, y con Complejidad discreta (B10) por la idea de coste.
+Lo que suele costar es la noción de tensor y la de «rango». No hace falta dominarlas del todo: basta con entender que menos términos en la descomposición son menos multiplicaciones. También cuesta separar lo que el sistema encontró de lo que se contó en la prensa. Esta clase se conecta con B81-C17, que estudia la evidencia publicada con lupa, y con Complejidad discreta (B10) por la idea de coste.
 
-### B81-C03 — AlphaEvolve
+### B81-C02 — AlphaEvolve
 
 La pregunta es cómo se combina un modelo de lenguaje con una búsqueda evolutiva para mejorar programas reales. AlphaEvolve es un sistema presentado por Google DeepMind en el que un modelo de lenguaje propone cambios al código y un evaluador automático mide qué tan buenos son. Los mejores se conservan y se vuelven a modificar.
 
 La idea central es la división de tareas. El modelo de lenguaje es creativo pero poco fiable: sugiere mucho y se equivoca a menudo. El evaluador es rígido pero confiable: ejecuta el código y da un número. Juntos forman un buscador que aprovecha lo mejor de cada parte. Es como un estudiante imaginativo que presenta borradores y un profesor estricto que los corrige con una rúbrica fija.
 
-Un ejemplo breve y ficticio: se parte de una función que ordena una lista, se pide al modelo variantes, se ejecutan todas contra mil listas aleatorias y se conserva la que aprueba todas y tarda menos. Lo que cuesta es entender que el evaluador es la parte más importante: si está mal diseñado, el sistema aprende a engañarlo. Se conecta con B81-C28, que profundiza en la evaluación de código, y con B81-C29, sobre la búsqueda asistida por modelos de lenguaje.
+Un ejemplo breve y ficticio: se parte de una función que ordena una lista, se pide al modelo variantes, se ejecutan todas contra mil listas aleatorias y se conserva la que aprueba todas y tarda menos. Lo que cuesta es entender que el evaluador es la parte más importante: si está mal diseñado, el sistema aprende a engañarlo. Se conecta con B81-C18, que profundiza en la evaluación de código, y con B81-C19, sobre la búsqueda asistida por modelos de lenguaje.
 
-### B81-C05 — Búsqueda de programas
+### B81-C03 — Búsqueda de programas
 
 La pregunta es qué significa «buscar» cuando lo que se busca es un programa. La respuesta es que los programas posibles forman un espacio enorme, y que se trata de recorrerlo con una estrategia. Cada programa es un punto del espacio; dos programas son vecinos si se diferencian en un cambio pequeño, como una constante distinta o una instrucción cambiada.
 
 La idea central es que casi todo el diseño está en dos decisiones: cómo se describen los programas y cómo se puntúan. Si el espacio es demasiado grande, la búsqueda se pierde. Si es demasiado pequeño, la solución buena ni siquiera está dentro. Un ejemplo sencillo: buscar una fórmula que ajuste cinco datos entre todas las combinaciones de suma, resta y producto con dos variables. El espacio es pequeño y se puede explorar entero; con más operaciones, la cuenta explota.
 
-Cuesta aceptar que el tamaño del espacio crece de forma exponencial con la longitud del programa. Conviene recordar B32 y su idea de explosión combinatoria. Esta clase se conecta con B81-C21 (espacio de hipótesis), con la representación de algoritmos y con los algoritmos genéticos, que son una forma de caminar por ese espacio.
+Cuesta aceptar que el tamaño del espacio crece de forma exponencial con la longitud del programa. Conviene recordar B32 y su idea de explosión combinatoria. Esta clase se conecta con B81-C11 (espacio de hipótesis), con la representación de algoritmos y con los algoritmos genéticos, que son una forma de caminar por ese espacio.
 
-### B81-C07 — Algoritmos genéticos
+### B81-C04 — Algoritmos genéticos
 
 La pregunta es cómo imitar, de manera muy simplificada, la evolución para resolver problemas. Un algoritmo genético mantiene una población de candidatos, cada uno descrito por una cadena de datos que hace de «genoma». En cada generación se elige a los mejores, se combinan sus genomas, se les introducen pequeños cambios al azar y se obtiene la población siguiente.
 
 La idea central es que no hace falta entender el problema por dentro. Basta con poder puntuar candidatos. Un ejemplo: buscar una cadena de veinte ceros y unos con todos los unos posibles. Una población pequeña, con mutaciones suaves, la encuentra en pocas decenas de generaciones. Verás cifras concretas en los ejemplos guiados.
 
-Lo que suele costar es la analogía biológica, que ayuda pero engaña: aquí no hay organismos, solo datos, y la «supervivencia» es una regla que fija quien programa. Otro error es creer que el método siempre funciona; puede quedarse atascado en soluciones mediocres. Se conecta con mutaciones (B81-C11), fitness (B81-C13) y optimización evolutiva (B81-C09).
+Lo que suele costar es la analogía biológica, que ayuda pero engaña: aquí no hay organismos, solo datos, y la «supervivencia» es una regla que fija quien programa. Otro error es creer que el método siempre funciona; puede quedarse atascado en soluciones mediocres. Se conecta con mutaciones (B81-C06), fitness (B81-C07) y optimización evolutiva (B81-C05).
 
-### B81-C09 — Optimización evolutiva
+### B81-C05 — Optimización evolutiva
 
 La pregunta es cómo usar las ideas evolutivas como método general de optimización, más allá de los algoritmos genéticos clásicos. La optimización evolutiva abarca una familia de técnicas que comparten el bucle de variar, evaluar y seleccionar, pero difieren en el modo de representar candidatos y de elegir a los sobrevivientes.
 
 La idea central es el equilibrio entre explorar y explotar. Explorar es probar zonas nuevas del espacio; explotar es refinar lo que ya parece bueno. Un método muy explorador es lento; uno muy explotador se estanca. Un ejemplo: con una población de un solo individuo que muta y se queda con el mejor entre padre e hijo, el método explota mucho. Con una población grande y selección suave, explora más.
 
-Cuesta entender que estos métodos no ofrecen garantías generales de hallar el óptimo, a diferencia de otros algoritmos de optimización. Solo ofrecen buenas heurísticas, que funcionan bien a menudo. Se conecta con B32, que ya presentó el equilibrio entre explorar y explotar, y con B81-C24, que lo retoma con más detalle.
+Cuesta entender que estos métodos no ofrecen garantías generales de hallar el óptimo, a diferencia de otros algoritmos de optimización. Solo ofrecen buenas heurísticas, que funcionan bien a menudo. Se conecta con B32, que ya presentó el equilibrio entre explorar y explotar, y con B81-C14, que lo retoma con más detalle.
 
-### B81-C11 — Mutaciones
+### B81-C06 — Mutaciones
 
 La pregunta es qué cambios pequeños conviene hacer a un candidato para encontrar uno mejor. Una mutación es una modificación aleatoria y local de un candidato. Si el candidato es una cadena de bits, puede invertir un bit. Si es un programa, puede cambiar una constante, borrar una línea o intercambiar dos instrucciones.
 
 La idea central es que el tamaño de la mutación importa. Si es muy pequeña, la búsqueda avanza despacio. Si es muy grande, destruye lo que ya funcionaba y equivale a empezar de cero. Una regla muy usada para cadenas de bits es invertir cada bit con probabilidad uno entre la longitud de la cadena, de modo que en promedio cambia un solo bit por vez.
 
-Cuesta aceptar que casi todas las mutaciones empeoran al candidato y que el progreso viene de las pocas que mejoran. Por eso se necesitan muchas evaluaciones, lo que enlaza con los costos. En programas, una mutación puede dejar un programa que ni siquiera se ejecuta, y el sistema debe descartarlo. Se conecta con recombinación (B81-C25) y con la búsqueda asistida por modelos de lenguaje, donde el modelo propone mutaciones más inteligentes que las ciegas.
+Cuesta aceptar que casi todas las mutaciones empeoran al candidato y que el progreso viene de las pocas que mejoran. Por eso se necesitan muchas evaluaciones, lo que enlaza con los costos. En programas, una mutación puede dejar un programa que ni siquiera se ejecuta, y el sistema debe descartarlo. Se conecta con recombinación (B81-C15) y con la búsqueda asistida por modelos de lenguaje, donde el modelo propone mutaciones más inteligentes que las ciegas.
 
-### B81-C13 — Fitness
+### B81-C07 — Fitness
 
 La pregunta es cómo se le dice a la máquina qué es un buen candidato. El fitness, o aptitud, es el número que puntúa a cada candidato. En un algoritmo genético de bits puede ser la cantidad de unos. En un caso de programas, puede ser la fracción de pruebas superadas, o una combinación de corrección y velocidad.
 
 La idea central es que el fitness es la definición operativa del problema. La máquina optimiza lo que se mide, no lo que se quiere. Si el fitness premia solo la velocidad, aparecerán programas muy rápidos que dan respuestas incorrectas. Es una versión de la ley de Goodhart, que dice que cuando una medida se convierte en objetivo deja de ser una buena medida.
 
-Un ejemplo breve: un candidato que devuelve siempre una lista vacía supera una prueba que solo comprueba que la salida esté ordenada, pues la lista vacía está trivialmente ordenada. Cuesta imaginar las trampas antes de que ocurran. Se conecta con pruebas de propiedades (B81-C30), que ayudan a cerrar esas trampas, y con evaluación automática (B81-C23).
+Un ejemplo breve: un candidato que devuelve siempre una lista vacía supera una prueba que solo comprueba que la salida esté ordenada, pues la lista vacía está trivialmente ordenada. Cuesta imaginar las trampas antes de que ocurran. Se conecta con pruebas de propiedades (B81-C20), que ayudan a cerrar esas trampas, y con evaluación automática (B81-C13).
 
-### B81-C15 — Baselines
+### B81-C08 — Baselines
 
 La pregunta es «¿mejor que qué?». Un baseline, o línea base, es el método de referencia contra el que se compara un resultado. Sin baseline, una mejora no significa nada. Con uno mal elegido, significa algo falso.
 
 La idea central es que el baseline debe ser fuerte y justo: un buen algoritmo clásico, con el mismo presupuesto de cómputo, medido en los mismos problemas. Un ejemplo: si una búsqueda evolutiva halla una solución tras cien mil evaluaciones, hay que preguntar cuánto habría logrado una búsqueda al azar con esas mismas cien mil evaluaciones. A veces la diferencia es enorme; a veces es escasa.
 
-Suele costar admitir que el mejor baseline es el que más podría desmentirnos, y que hay que dedicarle tanto cuidado como al método nuevo. Un baseline descuidado fabrica victorias fáciles. Se conecta con B81-C33, que compara con algoritmos clásicos, y con el sesgo de selección de benchmarks, que explica por qué se tiende a elegir comparaciones favorables.
+Suele costar admitir que el mejor baseline es el que más podría desmentirnos, y que hay que dedicarle tanto cuidado como al método nuevo. Un baseline descuidado fabrica victorias fáciles. Se conecta con B81-C23, que compara con algoritmos clásicos, y con el sesgo de selección de benchmarks, que explica por qué se tiende a elegir comparaciones favorables.
 
-### B81-C17 — Costos
+### B81-C09 — Costos
 
 La pregunta es cuánto cuesta encontrar un algoritmo y quién lo paga. El costo tiene varias caras: número de evaluaciones, tiempo de cómputo, energía, dinero y también tiempo humano para diseñar el evaluador y revisar resultados.
 
 La idea central es que un descubrimiento no se mide solo por su resultado, sino por resultado y costo juntos. Un ejemplo con números ficticios: cien mil evaluaciones de medio segundo cada una suman cincuenta mil segundos, casi catorce horas de una sola máquina. Si el método clásico logra algo similar en un minuto, la comparación cambia.
 
-Lo que cuesta es registrar todo el gasto, incluidos los intentos fallidos y las búsquedas previas de ajuste. Es fácil informar solo de la mejor corrida. Se conecta con costos de búsqueda y escalamiento (B81-C34), con complejidad discreta (B10) y con reproducibilidad, porque un resultado que solo cabe en un centro de datos es difícil de repetir.
+Lo que cuesta es registrar todo el gasto, incluidos los intentos fallidos y las búsquedas previas de ajuste. Es fácil informar solo de la mejor corrida. Se conecta con costos de búsqueda y escalamiento (B81-C24), con complejidad discreta (B10) y con reproducibilidad, porque un resultado que solo cabe en un centro de datos es difícil de repetir.
 
-### B81-C19 — Reproducibilidad
+### B81-C10 — Reproducibilidad
 
 La pregunta es si otra persona, en otra máquina, puede obtener lo mismo. Reproducir es repetir el procedimiento descrito y obtener resultados consistentes. En búsquedas con azar, «lo mismo» no significa el mismo número exacto, sino el mismo comportamiento estadístico.
 
 La idea central es documentar lo que hace falta para repetir: versión del código, semillas, parámetros, datos de prueba y entorno. Un ejemplo: la búsqueda del ejemplo guiado se ejecutó con treinta semillas fijas, de modo que cualquiera obtiene la misma media de evaluaciones. Sin semillas fijas, cada ejecución daría una cifra algo distinta.
 
-Cuesta aceptar que algunas partes escapan al control, como los modelos de lenguaje alojados por terceros que cambian con el tiempo. Se conecta con Cálculo científico y reproducibilidad numérica (B108) y con la reproducción independiente (B81-C36), que va un paso más allá: no solo repetir el mismo código, sino comprobar con otros medios.
+Cuesta aceptar que algunas partes escapan al control, como los modelos de lenguaje alojados por terceros que cambian con el tiempo. Se conecta con Cálculo científico y reproducibilidad numérica (B108) y con la reproducción independiente (B81-C26), que va un paso más allá: no solo repetir el mismo código, sino comprobar con otros medios.
 
-### B81-C21 — Búsqueda de programas y espacio de hipótesis
+### B81-C11 — Búsqueda de programas y espacio de hipótesis
 
 La pregunta es qué relación hay entre un espacio de programas y un espacio de hipótesis. Una hipótesis es una explicación o regla candidata, y un programa puede ser una forma de escribirla. Buscar programas es, en cierto sentido, buscar hipótesis ejecutables.
 
 La idea central es que cada diseño de espacio es una apuesta sobre qué clase de soluciones merecen ser consideradas. Un espacio restringido, con pocas operaciones, es más fácil de explorar y más fácil de interpretar. Uno amplio puede contener hallazgos inesperados, pero también muchas soluciones que no generalizan. Un ejemplo breve: ajustar una curva con un polinomio de grado dos o con un programa libre que memoriza los puntos; el segundo encaja perfecto y no predice nada.
 
-Cuesta ver que el exceso de libertad produce sobreajuste. Se conecta con B76, donde ya viste ese fenómeno en modelos, con B81-C05 y con B81-C22, sobre cómo representar los algoritmos.
+Cuesta ver que el exceso de libertad produce sobreajuste. Se conecta con B76, donde ya viste ese fenómeno en modelos, con B81-C03 y con B81-C12, sobre cómo representar los algoritmos.
 
-### B81-C22 — Representación de algoritmos
+### B81-C12 — Representación de algoritmos
 
 La pregunta es cómo se escribe un algoritmo para que una máquina pueda modificarlo. Las opciones van de lo más rígido a lo más libre: un vector de números, un árbol de operaciones, una lista de instrucciones o código fuente en un lenguaje real.
 
 La idea central es que la representación decide qué cambios son fáciles. En un vector de parámetros, mutar es sumar un poco de ruido. En un árbol de operaciones, mutar es sustituir una rama. En código fuente, una mutación al azar casi siempre produce un error de sintaxis, por lo que se prefiere que sea un modelo de lenguaje quien proponga las modificaciones.
 
-Cuesta encontrar el punto medio: demasiado rígida, la representación impide hallazgos; demasiado libre, genera casi todo basura. Un ejemplo claro: para evolucionar una expresión aritmética se usa un árbol, y los cambios válidos son cambiar un nodo o intercambiar subárboles. Se conecta con mutación y recombinación (B81-C25) y con búsqueda de programas.
+Cuesta encontrar el punto medio: demasiado rígida, la representación impide hallazgos; demasiado libre, genera casi todo basura. Un ejemplo claro: para evolucionar una expresión aritmética se usa un árbol, y los cambios válidos son cambiar un nodo o intercambiar subárboles. Se conecta con mutación y recombinación (B81-C15) y con búsqueda de programas.
 
-### B81-C23 — Evaluación automática y fitness
+### B81-C13 — Evaluación automática y fitness
 
 La pregunta es cómo diseñar un evaluador que sea rápido, barato y difícil de engañar. Evaluar automáticamente significa ejecutar el candidato sobre un conjunto de casos y resumir el resultado en uno o varios números.
 
 La idea central es que el evaluador es el verdadero jefe del sistema. Todo lo que no mida, el sistema lo ignorará, y todo lo que mida mal, lo explotará. Hay un compromiso entre fidelidad y velocidad: un evaluador muy fiel es lento, y uno veloz deja pasar errores. Una práctica común es usar una evaluación barata para filtrar y una cara y exhaustiva solo para los finalistas.
 
-Un ejemplo: el candidato debe ordenar listas; el evaluador comprueba que la salida esté ordenada y que contenga los mismos elementos, no solo lo primero. Lo que cuesta es pensar adversarialmente, imaginando cómo se podría hacer trampa. Se conecta con fitness (B81-C13), con pruebas de propiedades y con contraejemplos automáticos.
+Un ejemplo: el candidato debe ordenar listas; el evaluador comprueba que la salida esté ordenada y que contenga los mismos elementos, no solo lo primero. Lo que cuesta es pensar adversarialmente, imaginando cómo se podría hacer trampa. Se conecta con fitness (B81-C07), con pruebas de propiedades y con contraejemplos automáticos.
 
-### B81-C24 — Algoritmos evolutivos
+### B81-C14 — Algoritmos evolutivos
 
 La pregunta es cómo se organizan, en conjunto, las piezas de una búsqueda evolutiva completa. Un algoritmo evolutivo define una población, una forma de elegir padres, operadores de variación, un criterio de reemplazo y una condición de parada.
 
 La idea central es que cada pieza es una perilla que se puede ajustar, y que no hay una configuración universalmente mejor. Un ejemplo clásico es el algoritmo de un padre y un hijo: se parte de un candidato, se muta, se evalúa el hijo y se conserva el mejor de los dos. Es sencillo y, para problemas fáciles, sorprendentemente eficaz.
 
-Cuesta aceptar que ajustar las perillas es en sí mismo una búsqueda costosa, y que un buen ajuste para un problema puede ser malo para otro. Hay un resultado teórico conocido como teorema del almuerzo gratis, el no free lunch theorem, que dice que ningún algoritmo de búsqueda es mejor que otro cuando se promedia sobre todos los problemas posibles. Su lectura práctica es que hay que explotar la estructura del problema concreto. Se conecta con optimización evolutiva (B81-C09) y con optimización multiobjetivo.
+Cuesta aceptar que ajustar las perillas es en sí mismo una búsqueda costosa, y que un buen ajuste para un problema puede ser malo para otro. Hay un resultado teórico conocido como teorema del almuerzo gratis, el no free lunch theorem, que dice que ningún algoritmo de búsqueda es mejor que otro cuando se promedia sobre todos los problemas posibles. Su lectura práctica es que hay que explotar la estructura del problema concreto. Se conecta con optimización evolutiva (B81-C05) y con optimización multiobjetivo.
 
-### B81-C25 — Mutación y recombinación
+### B81-C15 — Mutación y recombinación
 
 La pregunta es cuándo conviene mezclar dos candidatos y cuándo basta con modificar uno. La recombinación, o cruce, combina partes de dos padres para formar un hijo. La mutación modifica un solo candidato. Son dos operadores distintos con ideas distintas detrás.
 
 La idea central es que la recombinación solo ayuda si las partes de un candidato tienen sentido por separado. Si un programa es un bloque indivisible, cortar y pegar rompe el funcionamiento. Un ejemplo: si un genoma tiene tres bloques independientes que resuelven tres subproblemas, el cruce puede unir los mejores bloques de dos padres distintos y superar a ambos.
 
-Lo que cuesta es decidir qué partes son separables. En programas, mezclar funciones de dos candidatos rara vez produce algo útil sin cuidado. Los modelos de lenguaje actúan en la práctica como un operador de recombinación aprendido, que mezcla ideas con más criterio que el azar. Se conecta con mutaciones (B81-C11), con representación (B81-C22) y con la búsqueda asistida por LLM.
+Lo que cuesta es decidir qué partes son separables. En programas, mezclar funciones de dos candidatos rara vez produce algo útil sin cuidado. Los modelos de lenguaje actúan en la práctica como un operador de recombinación aprendido, que mezcla ideas con más criterio que el azar. Se conecta con mutaciones (B81-C06), con representación (B81-C12) y con la búsqueda asistida por LLM.
 
-### B81-C26 — Optimización multiobjetivo
+### B81-C16 — Optimización multiobjetivo
 
 La pregunta es qué hacer cuando queremos varias cosas a la vez: que el programa sea correcto, rápido y corto. Cuando los objetivos chocan, no existe un único mejor, sino un conjunto de compromisos.
 
 La idea central es el frente de Pareto. Un candidato domina a otro si es al menos igual de bueno en todos los objetivos y estrictamente mejor en alguno. El frente es el conjunto de los que nadie domina. Un ejemplo con seis candidatos ficticios, que veremos en detalle, deja tres en el frente y tres dominados. La figura segunda del bloque lo dibuja.
 
-Cuesta aceptar que el frente no dice cuál elegir; eso depende de lo que se valore, y es una decisión humana. También cuesta que, con muchos objetivos, casi todo candidato acaba en el frente y el concepto pierde fuerza. Se conecta con corrección frente a rapidez (B81-C32) y con fitness.
+Cuesta aceptar que el frente no dice cuál elegir; eso depende de lo que se valore, y es una decisión humana. También cuesta que, con muchos objetivos, casi todo candidato acaba en el frente y el concepto pierde fuerza. Se conecta con corrección frente a rapidez (B81-C22) y con fitness.
 
-### B81-C27 — AlphaTensor y evidencia publicada
+### B81-C17 — AlphaTensor y evidencia publicada
 
 La pregunta es cómo se lee con ojo crítico un resultado científico espectacular. Esta clase vuelve sobre AlphaTensor, pero con la mirada de quien evalúa la evidencia, no de quien se maravilla.
 
@@ -288,31 +288,31 @@ La idea central es separar las afirmaciones por tipo. Hay afirmaciones demostrad
 
 Cuesta recordar que un esquema correcto sobre el papel puede no ser más rápido en una máquina real, porque influyen la memoria, la estabilidad numérica y las constantes ocultas. Se conecta con C01, con comparación con algoritmos clásicos y con reproducción independiente.
 
-### B81-C28 — AlphaEvolve y evaluación de código
+### B81-C18 — AlphaEvolve y evaluación de código
 
 La pregunta es qué hace falta para que un evaluador de código sea de fiar. Aquí profundizamos en la parte menos vistosa de un sistema como AlphaEvolve: el evaluador, que ejecuta código propuesto, lo mide y lo puntúa.
 
 La idea central es que ejecutar código ajeno exige cuidados. Hay que aislarlo en un entorno controlado, poner límites de tiempo y de memoria, y comprobar tanto la corrección como el rendimiento. Un ejemplo ficticio: un candidato que para pasar la prueba de velocidad devuelve un resultado guardado de antemano. Un evaluador ingenuo lo premia; uno cuidadoso lo detecta variando los datos de prueba.
 
-Cuesta aceptar que los candidatos pueden, sin mala intención, aprovechar fallos del evaluador, porque la búsqueda es implacable. Se conecta con evaluación automática (B81-C23), con pruebas de propiedades y con contraejemplos automáticos.
+Cuesta aceptar que los candidatos pueden, sin mala intención, aprovechar fallos del evaluador, porque la búsqueda es implacable. Se conecta con evaluación automática (B81-C13), con pruebas de propiedades y con contraejemplos automáticos.
 
-### B81-C29 — Búsqueda asistida por LLM
+### B81-C19 — Búsqueda asistida por LLM
 
 La pregunta es qué aporta un modelo de lenguaje a una búsqueda de programas y qué riesgos trae. Un modelo de lenguaje, o LLM por sus siglas en inglés, genera texto, y también código, a partir de ejemplos que ha visto. Usado como operador de mutación, propone cambios con sentido, que una mutación ciega tardaría muchísimo en encontrar.
 
 La idea central es que el modelo no verifica, solo propone. Cada propuesta pasa por el evaluador. Hay sistemas publicados, como FunSearch, que siguen este esquema. El valor está en la combinación: ideas del modelo y filtro del evaluador. Un ejemplo: dado un programa que casi resuelve un problema, el modelo sugiere reordenar un bucle; el evaluador mide si mejora.
 
-Cuesta recordar que el modelo puede repetir sesgos de sus datos de entrenamiento y que su comportamiento cambia entre versiones, lo que complica la reproducibilidad. Se conecta con AlphaEvolve (B81-C03), con mutaciones y con aprendizaje automático (B76).
+Cuesta recordar que el modelo puede repetir sesgos de sus datos de entrenamiento y que su comportamiento cambia entre versiones, lo que complica la reproducibilidad. Se conecta con AlphaEvolve (B81-C02), con mutaciones y con aprendizaje automático (B76).
 
-### B81-C30 — Pruebas de propiedades
+### B81-C20 — Pruebas de propiedades
 
 La pregunta es cómo comprobar un programa sin escribir a mano cada caso de prueba. Una prueba de propiedades enuncia una regla general que el programa debe cumplir siempre, y una herramienta genera muchos casos aleatorios para intentar romperla. Por ejemplo, la propiedad de un ordenador de listas es que la salida está ordenada y tiene los mismos elementos que la entrada.
 
 La idea central es que probar con muchos casos aleatorios es más potente que probar con unos pocos elegidos a mano, pero solo si los casos son variados. Un ejemplo que verás con cifras: un ordenador defectuoso que elimina duplicados falla casi siempre con listas de valores del cero al nueve, pero solo en una de cada cien listas de valores del cero al novecientos noventa y nueve. La calidad del generador importa tanto como la cantidad.
 
-Cuesta elegir buenas propiedades; una propiedad demasiado débil deja pasar errores. Herramientas como QuickCheck popularizaron este estilo. Se conecta con contraejemplos automáticos (B81-C31) y con la evaluación automática.
+Cuesta elegir buenas propiedades; una propiedad demasiado débil deja pasar errores. Herramientas como QuickCheck popularizaron este estilo. Se conecta con contraejemplos automáticos (B81-C21) y con la evaluación automática.
 
-### B81-C31 — Contraejemplos automáticos
+### B81-C21 — Contraejemplos automáticos
 
 La pregunta es cómo se encuentra, sin intervención humana, un caso que demuestra que un candidato falla. Un contraejemplo es un caso concreto donde la afirmación general es falsa. Basta uno para refutar «siempre funciona».
 
@@ -320,7 +320,7 @@ La idea central es la asimetría: ningún número de aciertos prueba una afirmac
 
 Un ejemplo: un candidato que calcula el punto medio de dos enteros como la suma dividida entre dos funciona con números pequeños, pero con enteros de tamaño fijo cercanos al máximo la suma desborda. Cuesta imaginar los casos extremos, como listas vacías, números cero o valores repetidos. Se conecta con pruebas de propiedades y con corrección frente a rapidez.
 
-### B81-C32 — Corrección frente a rapidez
+### B81-C22 — Corrección frente a rapidez
 
 La pregunta es qué se pierde cuando se gana velocidad. Muchas optimizaciones cambian el comportamiento en casos límite, y una búsqueda que solo premia la rapidez tiende a sacrificar corrección sin que nadie lo note.
 
@@ -328,23 +328,23 @@ La idea central es tratar corrección y rapidez como objetivos distintos, con pr
 
 Cuesta aceptar que, en ciertos problemas, una respuesta aproximada es legítima, y en otros es inaceptable. Hay que declarar de antemano qué tolerancia se acepta. Se conecta con optimización multiobjetivo y con contraejemplos.
 
-### B81-C33 — Comparación con algoritmos clásicos
+### B81-C23 — Comparación con algoritmos clásicos
 
 La pregunta es cómo comparar un algoritmo descubierto con uno de toda la vida de manera justa. Un algoritmo clásico, como el de ordenación por mezcla o el producto de matrices por filas y columnas, tiene décadas de ajuste, análisis y librerías muy optimizadas.
 
 La idea central es comparar en igualdad de condiciones: mismos datos, mismo hardware, misma medida, y presupuesto de cálculo equivalente. También hay que comparar con la versión mejor ajustada del clásico, no con una implementación simple. Un ejemplo: un esquema con menos multiplicaciones puede ser más lento en la práctica si exige más sumas y más memoria.
 
-Cuesta resistir la tentación de comparar solo en lo que favorece al método nuevo. Se conecta con baselines (B81-C15), con AlphaTensor y evidencia publicada, y con el sesgo de selección de benchmarks.
+Cuesta resistir la tentación de comparar solo en lo que favorece al método nuevo. Se conecta con baselines (B81-C08), con AlphaTensor y evidencia publicada, y con el sesgo de selección de benchmarks.
 
-### B81-C34 — Costos de búsqueda y escalamiento
+### B81-C24 — Costos de búsqueda y escalamiento
 
 La pregunta es qué pasa con el costo cuando el problema crece. Una búsqueda que funciona para matrices pequeñas puede ser inviable para matrices grandes, porque el espacio de candidatos y el costo de cada evaluación crecen deprisa.
 
 La idea central es medir cómo crece el esfuerzo con el tamaño. Si el espacio se duplica con cada elemento extra, treinta elementos ya son más de mil millones de casos. Un ejemplo: el espacio de cadenas de veinte bits tiene 1.048.576 elementos, y el de treinta bits tiene más de mil millones. Una búsqueda guiada puede evitar recorrerlos todos, pero no siempre.
 
-Cuesta separar el costo de descubrir el algoritmo del costo de usarlo: descubrirlo puede ser carísimo y usarlo, barato, y la comparación honesta debe mostrar ambos. Se conecta con costos (B81-C17), con complejidad discreta (B10) y con reproducibilidad.
+Cuesta separar el costo de descubrir el algoritmo del costo de usarlo: descubrirlo puede ser carísimo y usarlo, barato, y la comparación honesta debe mostrar ambos. Se conecta con costos (B81-C09), con complejidad discreta (B10) y con reproducibilidad.
 
-### B81-C35 — Sesgo de selección de benchmarks
+### B81-C25 — Sesgo de selección de benchmarks
 
 La pregunta es cómo se puede engañar uno, sin querer, al elegir los problemas de prueba. El sesgo de selección ocurre cuando se escogen, o se destacan, solo las pruebas en que el método brilla.
 
@@ -352,15 +352,15 @@ La idea central es que si pruebas muchas variantes y te quedas con la mejor, la 
 
 Cuesta ver el propio sesgo porque casi nunca es deliberado. Las defensas son fijar el benchmark antes de mirar los resultados, usar conjuntos de prueba ocultos y declarar cuántas variantes se probaron. Se conecta con baselines, con reproducción independiente y con la ley de Goodhart.
 
-### B81-C36 — Reproducción independiente de resultados
+### B81-C26 — Reproducción independiente de resultados
 
 La pregunta es cuándo se puede decir que un hallazgo es sólido. La respuesta es: cuando otro grupo, con sus propios medios, llega a lo mismo. La reproducción independiente no es copiar y pegar el código original, sino reimplementar o verificar por otro camino.
 
 La idea central es distinguir tres niveles: repetir la ejecución, reproducir con el mismo código en otra máquina y replicar con una implementación distinta. Para un algoritmo, hay una vía especialmente buena: verificar el resultado por separado. Si un sistema afirma haber encontrado un esquema de multiplicación con menos pasos, cualquiera puede comprobar con álgebra que es correcto, sin repetir la búsqueda.
 
-Cuesta aceptar que reproducir lo que costó una enorme cantidad de cómputo puede ser inviable para la mayoría. Por eso importa publicar el artefacto, no solo el anuncio. Se conecta con reproducibilidad (B81-C19) y con límites de los descubrimientos empíricos.
+Cuesta aceptar que reproducir lo que costó una enorme cantidad de cómputo puede ser inviable para la mayoría. Por eso importa publicar el artefacto, no solo el anuncio. Se conecta con reproducibilidad (B81-C10) y con límites de los descubrimientos empíricos.
 
-### B81-C37 — Límites de descubrimientos empíricos
+### B81-C27 — Límites de descubrimientos empíricos
 
 La pregunta final es qué no podemos afirmar a partir de una búsqueda exitosa. Un descubrimiento empírico, aunque esté verificado, es un hallazgo sobre casos concretos: tamaños concretos, tipos de número concretos, máquinas concretas.
 

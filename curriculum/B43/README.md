@@ -75,7 +75,7 @@ Una nota de lectura. Los números largos se escriben con puntos de millar, como 
 
 ## Mapa del bloque
 
-El bloque tiene diecisiete clases dentro de una sola fase, la de profundización y transferencia. Se recorren en el orden que indica la tabla de clases, que sigue la secuencia propuesta y no el número del identificador. Esto último es importante: los identificadores terminan en C21 a C37 porque conservan la numeración heredada del programa, y esa numeración no indica dificultad.
+El bloque tiene diecisiete clases dentro de una sola fase, la de profundización y transferencia. Se recorren en el orden que indica la tabla de clases, que sigue la secuencia propuesta y no el número del identificador.
 
 La ruta tiene cuatro tramos. El primero, de la clase uno a la cuatro, estudia Estados Unidos, que es el caso más claro de federalismo: no hay una sola lotería, sino muchas, algunas conectadas entre sí. El segundo tramo, de la cinco a la seis, estudia Canadá, con sus provincias y la protección de los ganadores. El tercero, de la siete a la trece, recorre la región latinoamericana y caribeña, desde Brasil hasta América Central. El cuarto, de la catorce a la diecisiete, reúne cuatro temas transversales: canales de compra, privacidad y cobro internacional, cronologías de reformas y la matriz de impuestos.
 
@@ -123,30 +123,30 @@ Las fechas y los campos del dibujo son ficticios. Lo importante es el método. L
 <!-- clases:inicio -->
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
-| [B43-C21 — Federalismo de loterías en Estados Unidos](B43-C21.md) | 📝 ficha (por desarrollar) | B41, B96 |
-| [B43-C22 — Powerball y Mega Millions como diseños diferentes](B43-C22.md) | 📝 ficha (por desarrollar) | B41, B96 |
-| [B43-C23 — Sorteos estatales de Estados Unidos](B43-C23.md) | 📝 ficha (por desarrollar) | B41, B96 |
-| [B43-C24 — Casos de Massachusetts y Texas](B43-C24.md) | 📝 ficha (por desarrollar) | B41, B96 |
-| [B43-C25 — Canadá y provincias](B43-C25.md) | 📝 ficha (por desarrollar) | B41, B96 |
-| [B43-C26 — Ontario y protección de ganadores](B43-C26.md) | 📝 ficha (por desarrollar) | B41, B96 |
-| [B43-C27 — Brasil y loterías federales](B43-C27.md) | 📝 ficha (por desarrollar) | B41, B96 |
-| [B43-C28 — Argentina y jurisdicciones provinciales](B43-C28.md) | 📝 ficha (por desarrollar) | B41, B96 |
-| [B43-C29 — Regulación en México](B43-C29.md) | 📝 ficha (por desarrollar) | B41, B96 |
-| [B43-C30 — Regulación y operadores en Colombia](B43-C30.md) | 📝 ficha (por desarrollar) | B41, B96 |
-| [B43-C31 — Uruguay y Perú: fuentes de contraste](B43-C31.md) | 📝 ficha (por desarrollar) | B41, B96 |
-| [B43-C32 — Ecuador y Paraguay](B43-C32.md) | 📝 ficha (por desarrollar) | B41, B96 |
-| [B43-C33 — América Central y Caribe: muestreo de jurisdicciones](B43-C33.md) | 📝 ficha (por desarrollar) | B41, B96 |
-| [B43-C34 — Comparación de compras y canales](B43-C34.md) | 📝 ficha (por desarrollar) | B41, B96 |
-| [B43-C35 — Privacidad del ganador y cobro internacional](B43-C35.md) | 📝 ficha (por desarrollar) | B41, B96 |
-| [B43-C36 — Cronologías de reformas con causalidad documentada](B43-C36.md) | 📝 ficha (por desarrollar) | B41, B96 |
-| [B43-C37 — Matriz de impuestos remitida a B102](B43-C37.md) | 📝 ficha (por desarrollar) | B41, B96 |
+| [B43-C01 — Federalismo de loterías en Estados Unidos](B43-C01.md) | 📝 ficha (por desarrollar) | B41, B96 |
+| [B43-C02 — Powerball y Mega Millions como diseños diferentes](B43-C02.md) | 📝 ficha (por desarrollar) | B41, B96 |
+| [B43-C03 — Sorteos estatales de Estados Unidos](B43-C03.md) | 📝 ficha (por desarrollar) | B41, B96 |
+| [B43-C04 — Casos de Massachusetts y Texas](B43-C04.md) | 📝 ficha (por desarrollar) | B41, B96 |
+| [B43-C05 — Canadá y provincias](B43-C05.md) | 📝 ficha (por desarrollar) | B41, B96 |
+| [B43-C06 — Ontario y protección de ganadores](B43-C06.md) | 📝 ficha (por desarrollar) | B41, B96 |
+| [B43-C07 — Brasil y loterías federales](B43-C07.md) | 📝 ficha (por desarrollar) | B41, B96 |
+| [B43-C08 — Argentina y jurisdicciones provinciales](B43-C08.md) | 📝 ficha (por desarrollar) | B41, B96 |
+| [B43-C09 — Regulación en México](B43-C09.md) | 📝 ficha (por desarrollar) | B41, B96 |
+| [B43-C10 — Regulación y operadores en Colombia](B43-C10.md) | 📝 ficha (por desarrollar) | B41, B96 |
+| [B43-C11 — Uruguay y Perú: fuentes de contraste](B43-C11.md) | 📝 ficha (por desarrollar) | B41, B96 |
+| [B43-C12 — Ecuador y Paraguay](B43-C12.md) | 📝 ficha (por desarrollar) | B41, B96 |
+| [B43-C13 — América Central y Caribe: muestreo de jurisdicciones](B43-C13.md) | 📝 ficha (por desarrollar) | B41, B96 |
+| [B43-C14 — Comparación de compras y canales](B43-C14.md) | 📝 ficha (por desarrollar) | B41, B96 |
+| [B43-C15 — Privacidad del ganador y cobro internacional](B43-C15.md) | 📝 ficha (por desarrollar) | B41, B96 |
+| [B43-C16 — Cronologías de reformas con causalidad documentada](B43-C16.md) | 📝 ficha (por desarrollar) | B41, B96 |
+| [B43-C17 — Matriz de impuestos remitida a B102](B43-C17.md) | 📝 ficha (por desarrollar) | B41, B96 |
 <!-- clases:fin -->
 
 ## Clase por clase
 
 Aquí se describe qué se estudia en cada clase. Cada descripción sigue un mismo guion: la pregunta que responde, la idea central, un ejemplo breve, lo que suele costar y con qué clases se conecta. Las diecisiete clases del bloque son fichas por desarrollar: su temario está revisado, pero su desarrollo está pendiente y no deben leerse como clases terminadas.
 
-### B43-C21 — Federalismo de loterías en Estados Unidos
+### B43-C01 — Federalismo de loterías en Estados Unidos
 
 La pregunta de esta clase es quién manda sobre las loterías en un país donde el poder está repartido entre un gobierno central y los estados. La idea central es que, en términos generales, no hay una lotería nacional única: cada estado que tiene lotería la organiza bajo su propia ley, y algunos se asocian para ofrecer juegos comunes. Eso produce un mosaico de reglas.
 
@@ -154,7 +154,7 @@ Un ejemplo breve de método: si lees que «en Estados Unidos se hace tal cosa»,
 
 Lo que más cuesta es resistir la generalización. Es tentador decir «allí funciona así». La clase entrena a decir «en este estado, según este texto, en esta fecha». Conecta con B96, que presenta la jerarquía normativa, y sirve de base a las tres clases siguientes del bloque.
 
-### B43-C22 — Powerball y Mega Millions como diseños diferentes
+### B43-C02 — Powerball y Mega Millions como diseños diferentes
 
 Esta clase pregunta qué hace distintos a dos juegos que, a primera vista, parecen iguales: ambos prometen premios muy grandes y se juegan en varios estados. La idea central es que el diseño importa más que el nombre. Dos juegos se diferencian por cuántas bolas hay en cada urna, cuántas se extraen, si hay una bola adicional, cómo se reparten los premios por niveles y cuánto cuesta una apuesta.
 
@@ -162,7 +162,7 @@ Un ejemplo breve: en un diseño hipotético se eligen cinco números de sesenta 
 
 La dificultad principal es confundir «premio más grande» con «mejor diseño». Un premio grande suele ir ligado a una probabilidad pequeña. La clase usa el lenguaje de B41 sobre extracción, niveles y pozo acumulado, y se apoya en la clase anterior.
 
-### B43-C23 — Sorteos estatales de Estados Unidos
+### B43-C03 — Sorteos estatales de Estados Unidos
 
 Después de los juegos multiestatales, la clase mira los juegos que organiza cada estado por su cuenta. Su pregunta es cómo se compara un sorteo local con uno compartido. La idea central es que un juego local tiene menos jugadores, y por tanto un pozo más pequeño y una probabilidad de premio mayor distinta, mientras que un juego compartido junta ventas de muchos lugares.
 
@@ -170,7 +170,7 @@ Un ejemplo breve de análisis: un estado ficticio ofrece un juego de seis númer
 
 Lo que cuesta es entender que una lotería «pequeña» no es una versión pobre de una «grande»: es otro producto, con otra relación entre venta y premio. Conecta con la clase anterior por el diseño y con la siguiente por los casos concretos.
 
-### B43-C24 — Casos de Massachusetts y Texas
+### B43-C04 — Casos de Massachusetts y Texas
 
 Aquí se estudian dos estados como casos de contraste. La pregunta es cómo dos jurisdicciones del mismo país pueden organizar sus loterías de forma distinta y qué enseñan esas diferencias. Se eligen precisamente porque se suelen citar como ejemplos, y la clase insiste en que cualquier afirmación sobre ellos debe apoyarse en fuentes primarias consultadas y fechadas.
 
@@ -178,7 +178,7 @@ Un ejemplo de método: la clase propone una ficha de jurisdicción con campos co
 
 La dificultad es comparar sin caricaturizar. Un caso es una historia particular, no una regla del país. La clase conecta con el federalismo de la primera clase y prepara el uso de la ficha en el resto del bloque.
 
-### B43-C25 — Canadá y provincias
+### B43-C05 — Canadá y provincias
 
 La pregunta de la clase es cómo se organiza una lotería en un país con provincias. La idea central, en términos generales, es que las provincias tienen un papel principal en la organización de los juegos, y que existen entidades que coordinan juegos comunes a varias provincias. La clase te pide leer qué entidad ofrece cada juego y bajo qué marco.
 
@@ -186,7 +186,7 @@ Un ejemplo breve: para un juego pancanadiense hipotético, la ficha debe anotar 
 
 Lo difícil es reconocer que «Canadá» como etiqueta oculta diferencias entre provincias. Conecta con Estados Unidos por el parecido federal y con la clase siguiente, que baja a un caso provincial concreto.
 
-### B43-C26 — Ontario y protección de ganadores
+### B43-C06 — Ontario y protección de ganadores
 
 Esta clase usa un caso provincial para estudiar un tema transversal: la protección de quienes ganan un premio. Su pregunta es qué mecanismos existen para que un premio se pague a la persona correcta, se cobre con garantías y se resuelvan los conflictos. La idea central es que la protección se compone de piezas: reglas de reclamo, plazos, verificación de identidad, canales de queja y supervisión.
 
@@ -194,7 +194,7 @@ Un ejemplo de análisis resuelto: se toma un reglamento ficticio con un plazo de
 
 La dificultad es confundir la protección con la promesa comercial. Un eslogan no es una garantía; una garantía es una obligación con responsable y vía de reclamo. Conecta con B96 por protección del consumidor y con la clase de privacidad.
 
-### B43-C27 — Brasil y loterías federales
+### B43-C07 — Brasil y loterías federales
 
 La pregunta es qué cambia cuando una lotería es federal, es decir, gestionada desde el nivel nacional, mientras conviven otras. La idea central, en términos generales, es que en Brasil existen loterías federales operadas por una entidad nacional y que el sistema tiene además capas estatales cuya situación debe verificarse en fuentes jurídicas actuales.
 
@@ -202,7 +202,7 @@ Un ejemplo breve de método: antes de comparar Brasil con un país de provincias
 
 Lo que cuesta es que el ejemplo brasileño suele leerse con ojos ajenos. Conviene leerlo con sus propias categorías y con fuentes del propio país. Conecta con Argentina por el contraste entre lo federal y lo provincial.
 
-### B43-C28 — Argentina y jurisdicciones provinciales
+### B43-C08 — Argentina y jurisdicciones provinciales
 
 Esta clase pregunta cómo funciona un país donde cada jurisdicción provincial puede organizar sus propios juegos. La idea central es que la unidad de análisis es la jurisdicción, no el país, y que la comparación exige una ficha por jurisdicción, no una sola ficha nacional. Eso es lo que la justificación del bloque advierte cuando dice que no basta una ficha por país.
 
@@ -210,7 +210,7 @@ Un ejemplo breve: para decir algo verificable sobre un juego, hay que saber qué
 
 Lo difícil es no extrapolar de una provincia a todas. Conecta con la clase de Canadá, por el parecido de la estructura subnacional, y con la de México, donde el marco regulatorio es un tema de lectura aparte.
 
-### B43-C29 — Regulación en México
+### B43-C09 — Regulación en México
 
 La pregunta es cómo se lee la regulación de los juegos de azar y sorteos en un país concreto y qué papel juegan las autoridades que otorgan permisos. La idea central es el método: identificar la norma de mayor jerarquía, los reglamentos que la desarrollan, la autoridad que supervisa y los permisos que habilitan a los operadores.
 
@@ -218,7 +218,7 @@ Un ejemplo de método: con un texto normativo ficticio, la clase muestra cómo s
 
 Lo difícil es distinguir un permiso de una prohibición, y una norma general de una práctica administrativa. Conecta con B96 por jerarquía normativa y licencias, y con Colombia, donde el esquema de operadores ofrece otro contraste.
 
-### B43-C30 — Regulación y operadores en Colombia
+### B43-C10 — Regulación y operadores en Colombia
 
 La pregunta es cómo se organiza la relación entre una autoridad que regula y unos operadores que explotan los juegos. La idea central es que el esquema de operadores puede ser público, privado o mixto, y que cada combinación cambia quién responde ante el ganador y ante el Estado.
 
@@ -226,7 +226,7 @@ Un ejemplo breve: se dibuja una cadena ficticia de tres eslabones, la entidad qu
 
 Lo costoso es seguir un esquema con muchos actores sin perder la responsabilidad de cada uno. Conecta con la clase de México por la lectura normativa y con la de comparación de canales.
 
-### B43-C31 — Uruguay y Perú: fuentes de contraste
+### B43-C11 — Uruguay y Perú: fuentes de contraste
 
 Esta clase tiene una pregunta de método: cómo se usan dos países como fuentes de contraste, y no como casos aislados. La idea central es que comparar dos sistemas pequeños o medianos ayuda a ver variables que en uno solo quedan escondidas, como el tipo de operador o el modo de supervisión.
 
@@ -234,7 +234,7 @@ Un ejemplo breve: se arma una ficha con los mismos campos para ambos países y s
 
 La dificultad es que los contrastes parecen explicar más de lo que explican. Dos países que difieren en un rasgo difieren en muchos otros, y no se puede atribuir la diferencia observada a un solo rasgo. Conecta con la clase de cronologías y su exigencia de causalidad documentada.
 
-### B43-C32 — Ecuador y Paraguay
+### B43-C12 — Ecuador y Paraguay
 
 Aquí se amplía el contraste a dos países más. La pregunta es qué se aprende al sumar casos y qué riesgo corre la comparación cuando los casos crecen. La idea central es que cada caso nuevo aumenta las posibilidades de error, porque cada ficha exige sus propias fuentes y su propia fecha de vigencia.
 
@@ -242,7 +242,7 @@ Un ejemplo breve: con cuatro países ya fichados, la clase muestra cómo constru
 
 Lo difícil es aceptar la laguna. Conecta con la clase anterior y con el muestreo de jurisdicciones de la siguiente.
 
-### B43-C33 — América Central y Caribe: muestreo de jurisdicciones
+### B43-C13 — América Central y Caribe: muestreo de jurisdicciones
 
 La pregunta es cómo se estudia una región con muchas jurisdicciones pequeñas sin pretender cubrirlas todas. La idea central es el muestreo: elegir un conjunto acotado de jurisdicciones con un criterio explícito y declarar que la conclusión vale solo para esa muestra.
 
@@ -250,7 +250,7 @@ Un ejemplo de método: se enumeran quince jurisdicciones ficticias y se elige un
 
 Lo costoso es resistir la tentación de generalizar a toda la región. Conecta con la estadística básica de muestras de otros bloques y con la clase de comparación de canales.
 
-### B43-C34 — Comparación de compras y canales
+### B43-C14 — Comparación de compras y canales
 
 Esta clase pregunta cómo se compara lo que cuesta realmente acceder a un juego. La idea central es el precio final: el valor nominal de una apuesta más lo que añade el canal, como comisiones o cargos por servicio, según corresponda. Dos personas que compran el mismo juego por canales distintos pueden pagar cosas distintas.
 
@@ -258,7 +258,7 @@ Un ejemplo breve con números ficticios: una apuesta nominal de una unidad más 
 
 La dificultad es que el canal también cambia la protección: cada canal puede tener reglas distintas para reclamos. Conecta con las clases por país, que aportan los canales, y con la de privacidad.
 
-### B43-C35 — Privacidad del ganador y cobro internacional
+### B43-C15 — Privacidad del ganador y cobro internacional
 
 La pregunta es qué se sabe públicamente de quien gana y qué ocurre cuando el ganador o el billete cruzan una frontera. La idea central es que hay una tensión entre transparencia, que protege la confianza en el sorteo, y privacidad, que protege a la persona. Las jurisdicciones resuelven esa tensión de formas distintas.
 
@@ -266,7 +266,7 @@ Un ejemplo de análisis: con un caso ficticio, la clase sigue qué datos se pide
 
 Lo difícil es no convertir la clase en una guía para ocultarse ni para eludir controles; el objetivo es entender las reglas. Conecta con B96 por protección de datos y con la matriz de impuestos.
 
-### B43-C36 — Cronologías de reformas con causalidad documentada
+### B43-C16 — Cronologías de reformas con causalidad documentada
 
 La pregunta es cómo se cuenta la historia de una reforma sin inventar causas. La idea central es la escalera de evidencia de la segunda figura: un hecho fechado, una correlación, una causalidad documentada. Solo se afirma «porque» cuando un documento de la época lo respalda.
 
@@ -274,7 +274,7 @@ Un ejemplo breve: en una cronología ficticia, una ley nueva precede a un aument
 
 Lo costoso es la fuerza de la narración: una historia con causa y efecto se recuerda mejor que una lista de fechas. Conecta con todas las clases por país, de las que toma sus datos, y con la matriz final.
 
-### B43-C37 — Matriz de impuestos remitida a B102
+### B43-C17 — Matriz de impuestos remitida a B102
 
 La última clase pregunta cómo se organiza la información fiscal sin asumir el papel de asesor. La idea central es construir una matriz con filas por jurisdicción y columnas por tipo de dato, y dejar cada celda con fuente, fecha y la marca «remitido a B102» cuando el detalle pertenece a ese bloque.
 

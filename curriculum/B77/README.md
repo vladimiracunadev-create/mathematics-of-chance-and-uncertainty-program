@@ -114,34 +114,34 @@ Los cuadros azules son datos de entrenamiento, los ámbar son los de prueba y lo
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
 | [B77-C01 — Brier score](B77-C01.md) | 📝 ficha (por desarrollar) | B23, B76 |
-| [B77-C03 — Log loss](B77-C03.md) | 📝 ficha (por desarrollar) | B23, B76 |
-| [B77-C05 — Calibración](B77-C05.md) | 📝 ficha (por desarrollar) | B23, B76 |
-| [B77-C07 — ROC](B77-C07.md) | 📝 ficha (por desarrollar) | B23, B76 |
-| [B77-C09 — Precisión y recall](B77-C09.md) | 📝 ficha (por desarrollar) | B23, B76 |
-| [B77-C11 — MAE](B77-C11.md) | 📝 ficha (por desarrollar) | B23, B76 |
-| [B77-C13 — RMSE](B77-C13.md) | 📝 ficha (por desarrollar) | B23, B76 |
-| [B77-C15 — Backtesting temporal](B77-C15.md) | 📝 ficha (por desarrollar) | B23, B76 |
-| [B77-C17 — Fuga de datos](B77-C17.md) | 📝 ficha (por desarrollar) | B23, B76 |
-| [B77-C19 — Pruebas de permutación](B77-C19.md) | 📝 ficha (por desarrollar) | B23, B76 |
-| [B77-C21 — Separación temporal y por grupos](B77-C21.md) | 📝 ficha (por desarrollar) | B23, B76 |
-| [B77-C22 — Validación cruzada anidada](B77-C22.md) | 📝 ficha (por desarrollar) | B23, B76 |
-| [B77-C23 — Rolling origin](B77-C23.md) | 📝 ficha (por desarrollar) | B23, B76 |
-| [B77-C24 — Métricas de clasificación multiclase](B77-C24.md) | 📝 ficha (por desarrollar) | B23, B76 |
-| [B77-C25 — PR-AUC y clases raras](B77-C25.md) | 📝 ficha (por desarrollar) | B23, B76 |
-| [B77-C26 — Curvas de calibración](B77-C26.md) | 📝 ficha (por desarrollar) | B23, B76 |
-| [B77-C27 — Brier y descomposición](B77-C27.md) | 📝 ficha (por desarrollar) | B23, B76 |
-| [B77-C28 — Log loss y reglas propias](B77-C28.md) | 📝 ficha (por desarrollar) | B23, B76 |
-| [B77-C29 — Intervalos de predicción](B77-C29.md) | 📝 ficha (por desarrollar) | B23, B76 |
-| [B77-C30 — Evaluación de ranking](B77-C30.md) | 📝 ficha (por desarrollar) | B23, B76 |
-| [B77-C31 — Errores por subgrupos](B77-C31.md) | 📝 ficha (por desarrollar) | B23, B76 |
-| [B77-C32 — Comparación estadística de modelos](B77-C32.md) | 📝 ficha (por desarrollar) | B23, B76 |
-| [B77-C33 — Incertidumbre de métricas](B77-C33.md) | 📝 ficha (por desarrollar) | B23, B76 |
-| [B77-C34 — Fuga de etiquetas y variables posteriores](B77-C34.md) | 📝 ficha (por desarrollar) | B23, B76 |
-| [B77-C35 — Overfitting de hiperparámetros](B77-C35.md) | 📝 ficha (por desarrollar) | B23, B76 |
-| [B77-C36 — Validación externa](B77-C36.md) | 📝 ficha (por desarrollar) | B23, B76 |
-| [B77-C37 — Monitoreo de deriva](B77-C37.md) | 📝 ficha (por desarrollar) | B23, B76 |
-| [B77-C38 — Pruebas negativas y baseline](B77-C38.md) | 📝 ficha (por desarrollar) | B23, B76 |
-| [B77-C39 — Reporte reproducible de resultados](B77-C39.md) | 📝 ficha (por desarrollar) | B23, B76 |
+| [B77-C02 — Log loss](B77-C02.md) | 📝 ficha (por desarrollar) | B23, B76 |
+| [B77-C03 — Calibración](B77-C03.md) | 📝 ficha (por desarrollar) | B23, B76 |
+| [B77-C04 — ROC](B77-C04.md) | 📝 ficha (por desarrollar) | B23, B76 |
+| [B77-C05 — Precisión y recall](B77-C05.md) | 📝 ficha (por desarrollar) | B23, B76 |
+| [B77-C06 — MAE](B77-C06.md) | 📝 ficha (por desarrollar) | B23, B76 |
+| [B77-C07 — RMSE](B77-C07.md) | 📝 ficha (por desarrollar) | B23, B76 |
+| [B77-C08 — Backtesting temporal](B77-C08.md) | 📝 ficha (por desarrollar) | B23, B76 |
+| [B77-C09 — Fuga de datos](B77-C09.md) | 📝 ficha (por desarrollar) | B23, B76 |
+| [B77-C10 — Pruebas de permutación](B77-C10.md) | 📝 ficha (por desarrollar) | B23, B76 |
+| [B77-C11 — Separación temporal y por grupos](B77-C11.md) | 📝 ficha (por desarrollar) | B23, B76 |
+| [B77-C12 — Validación cruzada anidada](B77-C12.md) | 📝 ficha (por desarrollar) | B23, B76 |
+| [B77-C13 — Rolling origin](B77-C13.md) | 📝 ficha (por desarrollar) | B23, B76 |
+| [B77-C14 — Métricas de clasificación multiclase](B77-C14.md) | 📝 ficha (por desarrollar) | B23, B76 |
+| [B77-C15 — PR-AUC y clases raras](B77-C15.md) | 📝 ficha (por desarrollar) | B23, B76 |
+| [B77-C16 — Curvas de calibración](B77-C16.md) | 📝 ficha (por desarrollar) | B23, B76 |
+| [B77-C17 — Brier y descomposición](B77-C17.md) | 📝 ficha (por desarrollar) | B23, B76 |
+| [B77-C18 — Log loss y reglas propias](B77-C18.md) | 📝 ficha (por desarrollar) | B23, B76 |
+| [B77-C19 — Intervalos de predicción](B77-C19.md) | 📝 ficha (por desarrollar) | B23, B76 |
+| [B77-C20 — Evaluación de ranking](B77-C20.md) | 📝 ficha (por desarrollar) | B23, B76 |
+| [B77-C21 — Errores por subgrupos](B77-C21.md) | 📝 ficha (por desarrollar) | B23, B76 |
+| [B77-C22 — Comparación estadística de modelos](B77-C22.md) | 📝 ficha (por desarrollar) | B23, B76 |
+| [B77-C23 — Incertidumbre de métricas](B77-C23.md) | 📝 ficha (por desarrollar) | B23, B76 |
+| [B77-C24 — Fuga de etiquetas y variables posteriores](B77-C24.md) | 📝 ficha (por desarrollar) | B23, B76 |
+| [B77-C25 — Overfitting de hiperparámetros](B77-C25.md) | 📝 ficha (por desarrollar) | B23, B76 |
+| [B77-C26 — Validación externa](B77-C26.md) | 📝 ficha (por desarrollar) | B23, B76 |
+| [B77-C27 — Monitoreo de deriva](B77-C27.md) | 📝 ficha (por desarrollar) | B23, B76 |
+| [B77-C28 — Pruebas negativas y baseline](B77-C28.md) | 📝 ficha (por desarrollar) | B23, B76 |
+| [B77-C29 — Reporte reproducible de resultados](B77-C29.md) | 📝 ficha (por desarrollar) | B23, B76 |
 <!-- clases:fin -->
 
 ## Clase por clase
@@ -150,117 +150,117 @@ Cada ficha siguiente describe lo que se estudia en la clase: la pregunta que res
 
 ### B77-C01 — Brier score
 
-La pregunta es qué tan cerca están las probabilidades de un modelo de lo que ocurrió de verdad. La puntuación de Brier toma, para cada caso, la diferencia entre la probabilidad dada y el resultado (uno si ocurrió, cero si no), la eleva al cuadrado y promedia. Cuanto más baja, mejor. Un ejemplo: si el modelo dijo 0,9 y el hecho ocurrió, el error de ese caso es 0,01; si dijo 0,9 y no ocurrió, es 0,81. Lo que suele costar es interpretar el número, porque no tiene un valor «bueno» universal: depende de qué tan difícil es el problema. Por eso se compara con una referencia, como predecir siempre la frecuencia base. Se conecta con la descomposición de Brier (C27) y con la calibración (C05).
+La pregunta es qué tan cerca están las probabilidades de un modelo de lo que ocurrió de verdad. La puntuación de Brier toma, para cada caso, la diferencia entre la probabilidad dada y el resultado (uno si ocurrió, cero si no), la eleva al cuadrado y promedia. Cuanto más baja, mejor. Un ejemplo: si el modelo dijo 0,9 y el hecho ocurrió, el error de ese caso es 0,01; si dijo 0,9 y no ocurrió, es 0,81. Lo que suele costar es interpretar el número, porque no tiene un valor «bueno» universal: depende de qué tan difícil es el problema. Por eso se compara con una referencia, como predecir siempre la frecuencia base. Se conecta con la descomposición de Brier (C17) y con la calibración (C03).
 
-### B77-C03 — Log loss
+### B77-C02 — Log loss
 
-La pregunta es cuánto «sorprende» el resultado real a un modelo que dio probabilidades. La pérdida logarítmica asigna a cada caso el menos logaritmo de la probabilidad que el modelo dio a lo que finalmente ocurrió. Si dio 0,9 a lo que pasó, la pérdida es pequeña; si dio 0,01, es enorme. Ejemplo: dar 0,01 a un hecho que ocurre cuesta 4,6, mientras que dar 0,3 cuesta 1,2. Lo difícil es aceptar que castiga con dureza la seguridad equivocada, y que un solo error rotundo puede dominar todo el promedio. Se conecta con la teoría de la información de bloques anteriores, con la verosimilitud que se maximiza al entrenar y con las reglas de puntuación propias (C28).
+La pregunta es cuánto «sorprende» el resultado real a un modelo que dio probabilidades. La pérdida logarítmica asigna a cada caso el menos logaritmo de la probabilidad que el modelo dio a lo que finalmente ocurrió. Si dio 0,9 a lo que pasó, la pérdida es pequeña; si dio 0,01, es enorme. Ejemplo: dar 0,01 a un hecho que ocurre cuesta 4,6, mientras que dar 0,3 cuesta 1,2. Lo difícil es aceptar que castiga con dureza la seguridad equivocada, y que un solo error rotundo puede dominar todo el promedio. Se conecta con la teoría de la información de bloques anteriores, con la verosimilitud que se maximiza al entrenar y con las reglas de puntuación propias (C18).
 
-### B77-C05 — Calibración
+### B77-C03 — Calibración
 
-La pregunta es si, entre los casos en que el modelo dice «70 %», de verdad ocurre más o menos el 70 %. Un modelo calibrado dice la verdad sobre su propia incertidumbre. La idea central es agrupar las predicciones por nivel de probabilidad y comparar lo dicho con lo observado en cada grupo. Ejemplo: si de cien días con pronóstico de 90 % llueve en sesenta, el modelo está sobreconfiado. Cuesta distinguir calibración de acierto: un modelo puede ordenar muy bien los casos y aun así dar números mal escalados. Se conecta con Brier (C01), con las curvas de calibración (C26) y con los intervalos de predicción (C29).
+La pregunta es si, entre los casos en que el modelo dice «70 %», de verdad ocurre más o menos el 70 %. Un modelo calibrado dice la verdad sobre su propia incertidumbre. La idea central es agrupar las predicciones por nivel de probabilidad y comparar lo dicho con lo observado en cada grupo. Ejemplo: si de cien días con pronóstico de 90 % llueve en sesenta, el modelo está sobreconfiado. Cuesta distinguir calibración de acierto: un modelo puede ordenar muy bien los casos y aun así dar números mal escalados. Se conecta con Brier (C01), con las curvas de calibración (C16) y con los intervalos de predicción (C19).
 
-### B77-C07 — ROC
+### B77-C04 — ROC
 
-La pregunta es qué tan bien separa un modelo los casos positivos de los negativos, sin fijar todavía un umbral de decisión. La curva ROC dibuja, para cada umbral posible, la tasa de verdaderos positivos contra la tasa de falsos positivos. El área bajo la curva, llamada AUC, tiene una lectura sencilla: es la probabilidad de que un positivo al azar reciba una puntuación mayor que un negativo al azar. Ejemplo: un AUC de 0,5 equivale a lanzar una moneda. Cuesta recordar que el AUC no mide calibración ni el costo de los errores. Se conecta con precisión y recall (C09) y con PR-AUC (C25).
+La pregunta es qué tan bien separa un modelo los casos positivos de los negativos, sin fijar todavía un umbral de decisión. La curva ROC dibuja, para cada umbral posible, la tasa de verdaderos positivos contra la tasa de falsos positivos. El área bajo la curva, llamada AUC, tiene una lectura sencilla: es la probabilidad de que un positivo al azar reciba una puntuación mayor que un negativo al azar. Ejemplo: un AUC de 0,5 equivale a lanzar una moneda. Cuesta recordar que el AUC no mide calibración ni el costo de los errores. Se conecta con precisión y recall (C05) y con PR-AUC (C15).
 
-### B77-C09 — Precisión y recall
+### B77-C05 — Precisión y recall
 
-La pregunta es qué hacer cuando importa más una clase que otra, o cuando los casos positivos son raros. La precisión dice qué fracción de lo que el modelo marcó como positivo lo era de verdad. El recall dice qué fracción de los positivos reales logró encontrar. Ejemplo: un detector que marca cuarenta y dos casos, de los cuales doce son reales entre veinte existentes, tiene precisión de 0,29 y recall de 0,60. Lo difícil es aceptar que ambas medidas compiten: subir una suele bajar la otra. Se conecta con ROC (C07), con clases raras (C25) y con las matrices de confusión multiclase (C24).
+La pregunta es qué hacer cuando importa más una clase que otra, o cuando los casos positivos son raros. La precisión dice qué fracción de lo que el modelo marcó como positivo lo era de verdad. El recall dice qué fracción de los positivos reales logró encontrar. Ejemplo: un detector que marca cuarenta y dos casos, de los cuales doce son reales entre veinte existentes, tiene precisión de 0,29 y recall de 0,60. Lo difícil es aceptar que ambas medidas compiten: subir una suele bajar la otra. Se conecta con ROC (C04), con clases raras (C15) y con las matrices de confusión multiclase (C14).
 
-### B77-C11 — MAE
+### B77-C06 — MAE
 
-La pregunta es, en problemas de predecir una cantidad, cuánto se equivoca el modelo en promedio. El error absoluto medio toma la distancia entre predicción y valor real, ignora el signo y promedia. Su gran ventaja es que se expresa en la misma unidad que lo predicho: un MAE de dos grados es dos grados. Ejemplo: errores de uno, menos dos, cero, uno y menos uno dan un MAE de uno. Cuesta decidir si ese número es grande o pequeño sin una línea base, como predecir siempre la mediana. Se conecta con RMSE (C13), con los valores atípicos y con los intervalos (C29).
+La pregunta es, en problemas de predecir una cantidad, cuánto se equivoca el modelo en promedio. El error absoluto medio toma la distancia entre predicción y valor real, ignora el signo y promedia. Su gran ventaja es que se expresa en la misma unidad que lo predicho: un MAE de dos grados es dos grados. Ejemplo: errores de uno, menos dos, cero, uno y menos uno dan un MAE de uno. Cuesta decidir si ese número es grande o pequeño sin una línea base, como predecir siempre la mediana. Se conecta con RMSE (C07), con los valores atípicos y con los intervalos (C19).
 
-### B77-C13 — RMSE
+### B77-C07 — RMSE
 
-La pregunta es qué pasa si los errores grandes duelen mucho más que los pequeños. La raíz del error cuadrático medio eleva cada error al cuadrado, promedia y saca la raíz para volver a la unidad original. Como el cuadrado agranda lo grande, un solo error enorme puede dominar. Ejemplo: con errores de uno, menos dos, cero, uno, menos uno y diez, el MAE es 2,5 y el RMSE es 4,2. Cuesta entender por qué dos métricas del mismo error difieren tanto, y cuál conviene. Se conecta con MAE (C11), con la varianza de B23 y con la incertidumbre de métricas (C33).
+La pregunta es qué pasa si los errores grandes duelen mucho más que los pequeños. La raíz del error cuadrático medio eleva cada error al cuadrado, promedia y saca la raíz para volver a la unidad original. Como el cuadrado agranda lo grande, un solo error enorme puede dominar. Ejemplo: con errores de uno, menos dos, cero, uno, menos uno y diez, el MAE es 2,5 y el RMSE es 4,2. Cuesta entender por qué dos métricas del mismo error difieren tanto, y cuál conviene. Se conecta con MAE (C06), con la varianza de B23 y con la incertidumbre de métricas (C23).
 
-### B77-C15 — Backtesting temporal
+### B77-C08 — Backtesting temporal
 
-La pregunta es cómo probar un modelo que predecirá el futuro usando solo datos del pasado. El backtesting reproduce la situación real: se entrena con lo que había hasta un momento, se predice lo que vino después y se compara con lo que ocurrió. La regla de oro es que nunca se entrena con datos posteriores a los que se predicen. Ejemplo: para evaluar un pronóstico mensual, se entrena con enero a junio y se prueba en julio. Cuesta resistir la tentación de mezclar los datos al azar, que es más cómodo y da cifras mejores pero falsas. Se conecta con rolling origin (C23), con fuga de datos (C17) y con deriva (C37).
+La pregunta es cómo probar un modelo que predecirá el futuro usando solo datos del pasado. El backtesting reproduce la situación real: se entrena con lo que había hasta un momento, se predice lo que vino después y se compara con lo que ocurrió. La regla de oro es que nunca se entrena con datos posteriores a los que se predicen. Ejemplo: para evaluar un pronóstico mensual, se entrena con enero a junio y se prueba en julio. Cuesta resistir la tentación de mezclar los datos al azar, que es más cómodo y da cifras mejores pero falsas. Se conecta con rolling origin (C13), con fuga de datos (C09) y con deriva (C27).
 
-### B77-C17 — Fuga de datos
+### B77-C09 — Fuga de datos
 
-La pregunta es cómo se cuela, sin querer, información del futuro o de la respuesta en el entrenamiento. La fuga ocurre cuando el modelo usa algo que no tendría disponible al predecir de verdad. Puede ser una columna que contiene la respuesta disfrazada, una normalización calculada con todos los datos o duplicados repartidos entre entrenamiento y prueba. Ejemplo: normalizar con la media de todo el conjunto antes de separar ya deja pistas de la prueba en el entrenamiento. Cuesta detectarla porque da resultados excelentes, y lo excelente se celebra antes de sospecharse. Se conecta con fuga de etiquetas (C34) y con el reporte reproducible (C39).
+La pregunta es cómo se cuela, sin querer, información del futuro o de la respuesta en el entrenamiento. La fuga ocurre cuando el modelo usa algo que no tendría disponible al predecir de verdad. Puede ser una columna que contiene la respuesta disfrazada, una normalización calculada con todos los datos o duplicados repartidos entre entrenamiento y prueba. Ejemplo: normalizar con la media de todo el conjunto antes de separar ya deja pistas de la prueba en el entrenamiento. Cuesta detectarla porque da resultados excelentes, y lo excelente se celebra antes de sospecharse. Se conecta con fuga de etiquetas (C24) y con el reporte reproducible (C29).
 
-### B77-C19 — Pruebas de permutación
+### B77-C10 — Pruebas de permutación
 
-La pregunta es si una diferencia observada podría haber salido solo por casualidad. La prueba de permutación baraja las etiquetas o los grupos muchas veces, recalcula la métrica en cada barajado y mira qué tan rara fue la diferencia real. No exige suponer una distribución teórica, y por eso es muy versátil. Ejemplo: con doce valores repartidos en dos grupos de seis, existen 924 formas de repartir; solo dieciocho dan una diferencia tan grande como la observada, así que el valor p es 0,019. Cuesta entender qué se baraja y por qué eso representa «no hay efecto». Se conecta con B23 y con la comparación de modelos (C32).
+La pregunta es si una diferencia observada podría haber salido solo por casualidad. La prueba de permutación baraja las etiquetas o los grupos muchas veces, recalcula la métrica en cada barajado y mira qué tan rara fue la diferencia real. No exige suponer una distribución teórica, y por eso es muy versátil. Ejemplo: con doce valores repartidos en dos grupos de seis, existen 924 formas de repartir; solo dieciocho dan una diferencia tan grande como la observada, así que el valor p es 0,019. Cuesta entender qué se baraja y por qué eso representa «no hay efecto». Se conecta con B23 y con la comparación de modelos (C22).
 
-### B77-C21 — Separación temporal y por grupos
+### B77-C11 — Separación temporal y por grupos
 
-La pregunta es cuándo una partición aleatoria de filas es una trampa. Si varias filas pertenecen a la misma persona, al mismo hospital o al mismo día, repartirlas entre entrenamiento y prueba deja al modelo «reconocer» al grupo en lugar de generalizar. La solución es separar por bloques enteros: por periodo, por individuo o por lugar. Ejemplo: si un paciente aparece diez veces, las diez filas deben ir al mismo lado. Cuesta decidir cuál es la unidad correcta de separación, que depende de dónde se usará el modelo. Se conecta con backtesting (C15), con validación externa (C36) y con fuga de datos (C17).
+La pregunta es cuándo una partición aleatoria de filas es una trampa. Si varias filas pertenecen a la misma persona, al mismo hospital o al mismo día, repartirlas entre entrenamiento y prueba deja al modelo «reconocer» al grupo en lugar de generalizar. La solución es separar por bloques enteros: por periodo, por individuo o por lugar. Ejemplo: si un paciente aparece diez veces, las diez filas deben ir al mismo lado. Cuesta decidir cuál es la unidad correcta de separación, que depende de dónde se usará el modelo. Se conecta con backtesting (C08), con validación externa (C26) y con fuga de datos (C09).
 
-### B77-C22 — Validación cruzada anidada
+### B77-C12 — Validación cruzada anidada
 
-La pregunta es cómo elegir ajustes del modelo y estimar su rendimiento sin engañarse. En la validación cruzada simple, usar los mismos pliegues para elegir hiperparámetros y para informar el resultado produce una cifra optimista. La versión anidada usa un bucle interno para elegir y un bucle externo, con datos que el interno nunca tocó, para evaluar. Ejemplo: cinco pliegues externos, y dentro de cada uno tres internos que deciden el ajuste. Cuesta su coste de cálculo y entender por qué hacen falta dos bucles. Se conecta con overfitting de hiperparámetros (C35) y con incertidumbre de métricas (C33).
+La pregunta es cómo elegir ajustes del modelo y estimar su rendimiento sin engañarse. En la validación cruzada simple, usar los mismos pliegues para elegir hiperparámetros y para informar el resultado produce una cifra optimista. La versión anidada usa un bucle interno para elegir y un bucle externo, con datos que el interno nunca tocó, para evaluar. Ejemplo: cinco pliegues externos, y dentro de cada uno tres internos que deciden el ajuste. Cuesta su coste de cálculo y entender por qué hacen falta dos bucles. Se conecta con overfitting de hiperparámetros (C25) y con incertidumbre de métricas (C23).
 
-### B77-C23 — Rolling origin
+### B77-C13 — Rolling origin
 
-La pregunta es cómo repetir el backtesting varias veces para tener más de una estimación. El origen móvil avanza el punto de corte paso a paso: entrena con los primeros seis, predice el séptimo; entrena con siete, predice el octavo; y así sucesivamente. Se promedian los errores de todas las predicciones. Con doce observaciones y un entrenamiento inicial de seis, se obtienen seis pruebas. Cuesta decidir si la ventana de entrenamiento crece o se desliza, y qué horizonte se predice. Se conecta con backtesting (C15), con separación temporal (C21) y con deriva (C37). La segunda figura de esta guía lo dibuja.
+La pregunta es cómo repetir el backtesting varias veces para tener más de una estimación. El origen móvil avanza el punto de corte paso a paso: entrena con los primeros seis, predice el séptimo; entrena con siete, predice el octavo; y así sucesivamente. Se promedian los errores de todas las predicciones. Con doce observaciones y un entrenamiento inicial de seis, se obtienen seis pruebas. Cuesta decidir si la ventana de entrenamiento crece o se desliza, y qué horizonte se predice. Se conecta con backtesting (C08), con separación temporal (C11) y con deriva (C27). La segunda figura de esta guía lo dibuja.
 
-### B77-C24 — Métricas de clasificación multiclase
+### B77-C14 — Métricas de clasificación multiclase
 
-La pregunta es cómo medir un clasificador con más de dos categorías. La matriz de confusión se agranda y aparecen opciones: promediar las métricas por clase dando igual peso a cada clase (macro), ponderar por frecuencia, o juntar todos los aciertos (micro). Ejemplo: en un problema con tres clases donde una es muy rara, la exactitud global puede ser alta mientras la clase rara casi nunca se detecta; el promedio macro lo delata. Cuesta elegir el promedio, porque cada uno responde una pregunta distinta. Se conecta con precisión y recall (C09) y con errores por subgrupos (C31).
+La pregunta es cómo medir un clasificador con más de dos categorías. La matriz de confusión se agranda y aparecen opciones: promediar las métricas por clase dando igual peso a cada clase (macro), ponderar por frecuencia, o juntar todos los aciertos (micro). Ejemplo: en un problema con tres clases donde una es muy rara, la exactitud global puede ser alta mientras la clase rara casi nunca se detecta; el promedio macro lo delata. Cuesta elegir el promedio, porque cada uno responde una pregunta distinta. Se conecta con precisión y recall (C05) y con errores por subgrupos (C21).
 
-### B77-C25 — PR-AUC y clases raras
+### B77-C15 — PR-AUC y clases raras
 
-La pregunta es por qué el AUC de la curva ROC puede parecer excelente cuando los positivos son muy escasos. La curva de precisión contra recall y su área, llamada PR-AUC, se centran en la clase rara y en la calidad de lo que el modelo marca. Ejemplo: con una prevalencia del 2 %, una tasa de falsos positivos aparentemente pequeña puede producir muchas más alarmas falsas que verdaderas. Cuesta aceptar que la referencia de PR-AUC no es 0,5 sino la prevalencia. Se conecta con ROC (C07), con precisión y recall (C09) y con pruebas negativas y baseline (C38).
+La pregunta es por qué el AUC de la curva ROC puede parecer excelente cuando los positivos son muy escasos. La curva de precisión contra recall y su área, llamada PR-AUC, se centran en la clase rara y en la calidad de lo que el modelo marca. Ejemplo: con una prevalencia del 2 %, una tasa de falsos positivos aparentemente pequeña puede producir muchas más alarmas falsas que verdaderas. Cuesta aceptar que la referencia de PR-AUC no es 0,5 sino la prevalencia. Se conecta con ROC (C04), con precisión y recall (C05) y con pruebas negativas y baseline (C28).
 
-### B77-C26 — Curvas de calibración
+### B77-C16 — Curvas de calibración
 
-La pregunta es cómo ver la calibración de un golpe de vista. Se agrupan las predicciones en tramos de probabilidad, por ejemplo de cero a 0,1, de 0,1 a 0,2 y así hasta uno, y para cada tramo se dibuja la frecuencia observada contra la probabilidad media predicha. Un modelo perfecto cae sobre la diagonal. Ejemplo: si en el tramo de 0,9 solo ocurre el 70 %, el punto queda por debajo de la diagonal, señal de sobreconfianza. Cuesta que, con pocos datos por tramo, la curva sea ruidosa y engañe. Se conecta con calibración (C05) y con Brier y descomposición (C27).
+La pregunta es cómo ver la calibración de un golpe de vista. Se agrupan las predicciones en tramos de probabilidad, por ejemplo de cero a 0,1, de 0,1 a 0,2 y así hasta uno, y para cada tramo se dibuja la frecuencia observada contra la probabilidad media predicha. Un modelo perfecto cae sobre la diagonal. Ejemplo: si en el tramo de 0,9 solo ocurre el 70 %, el punto queda por debajo de la diagonal, señal de sobreconfianza. Cuesta que, con pocos datos por tramo, la curva sea ruidosa y engañe. Se conecta con calibración (C03) y con Brier y descomposición (C17).
 
-### B77-C27 — Brier y descomposición
+### B77-C17 — Brier y descomposición
 
-La pregunta es por qué una puntuación de Brier es buena o mala. La descomposición la parte en tres piezas: la fiabilidad, que mide cuánto se desvía lo dicho de lo ocurrido; la resolución, que mide cuánto separa el modelo casos distintos; y la incertidumbre, que es la dificultad propia del problema. La puntuación es fiabilidad menos resolución más incertidumbre. Ejemplo: en un caso con dos tramos, la fiabilidad es 0,010, la resolución 0,090 y la incertidumbre 0,240, y el total es 0,160. Cuesta distinguir qué pieza se puede mejorar. Se conecta con Brier (C01) y con las curvas (C26).
+La pregunta es por qué una puntuación de Brier es buena o mala. La descomposición la parte en tres piezas: la fiabilidad, que mide cuánto se desvía lo dicho de lo ocurrido; la resolución, que mide cuánto separa el modelo casos distintos; y la incertidumbre, que es la dificultad propia del problema. La puntuación es fiabilidad menos resolución más incertidumbre. Ejemplo: en un caso con dos tramos, la fiabilidad es 0,010, la resolución 0,090 y la incertidumbre 0,240, y el total es 0,160. Cuesta distinguir qué pieza se puede mejorar. Se conecta con Brier (C01) y con las curvas (C16).
 
-### B77-C28 — Log loss y reglas propias
+### B77-C18 — Log loss y reglas propias
 
-La pregunta es qué hace que una regla de puntuación sea honesta. Una regla es propia cuando el modelo obtiene la mejor puntuación esperada diciendo lo que de verdad cree. Brier y la pérdida logarítmica son propias; la exactitud con umbral, no. Ejemplo: con una regla impropia podría convenir exagerar la confianza para ganar puntos, y el modelo aprendería a mentir. Cuesta ver por qué esto importa en la práctica y no solo en teoría. Se conecta con la pérdida logarítmica (C03), con Brier (C01) y con la calibración (C05).
+La pregunta es qué hace que una regla de puntuación sea honesta. Una regla es propia cuando el modelo obtiene la mejor puntuación esperada diciendo lo que de verdad cree. Brier y la pérdida logarítmica son propias; la exactitud con umbral, no. Ejemplo: con una regla impropia podría convenir exagerar la confianza para ganar puntos, y el modelo aprendería a mentir. Cuesta ver por qué esto importa en la práctica y no solo en teoría. Se conecta con la pérdida logarítmica (C02), con Brier (C01) y con la calibración (C03).
 
-### B77-C29 — Intervalos de predicción
+### B77-C19 — Intervalos de predicción
 
-La pregunta es cómo decir no solo «mañana habrá veinte grados» sino «entre dieciocho y veintidós con cierta cobertura». Un intervalo de predicción da un rango donde se espera que caiga una observación futura. Para evaluarlo se miran la cobertura, es decir, la proporción de veces que el valor real cae dentro, y la anchura media. Ejemplo: un intervalo nominal del 90 % que cubre solo el 75 % de los casos es demasiado estrecho. Cuesta no confundirlo con el intervalo de confianza, que habla de un parámetro y no de una observación futura. Se conecta con calibración (C05) y con MAE (C11).
+La pregunta es cómo decir no solo «mañana habrá veinte grados» sino «entre dieciocho y veintidós con cierta cobertura». Un intervalo de predicción da un rango donde se espera que caiga una observación futura. Para evaluarlo se miran la cobertura, es decir, la proporción de veces que el valor real cae dentro, y la anchura media. Ejemplo: un intervalo nominal del 90 % que cubre solo el 75 % de los casos es demasiado estrecho. Cuesta no confundirlo con el intervalo de confianza, que habla de un parámetro y no de una observación futura. Se conecta con calibración (C03) y con MAE (C06).
 
-### B77-C30 — Evaluación de ranking
+### B77-C20 — Evaluación de ranking
 
-La pregunta es cómo medir un modelo cuando lo que importa es el orden de una lista, como los resultados de una búsqueda. Se usan medidas como la precisión en los primeros puestos y la ganancia acumulada descontada normalizada, que premia poner lo más relevante arriba. Ejemplo: con relevancias tres, dos, cero y uno en ese orden, la medida normalizada vale 0,99, porque casi coincide con el orden ideal. Cuesta que la elección del puesto de corte cambie la historia. Se conecta con ROC (C07) y con errores por subgrupos (C31).
+La pregunta es cómo medir un modelo cuando lo que importa es el orden de una lista, como los resultados de una búsqueda. Se usan medidas como la precisión en los primeros puestos y la ganancia acumulada descontada normalizada, que premia poner lo más relevante arriba. Ejemplo: con relevancias tres, dos, cero y uno en ese orden, la medida normalizada vale 0,99, porque casi coincide con el orden ideal. Cuesta que la elección del puesto de corte cambie la historia. Se conecta con ROC (C04) y con errores por subgrupos (C21).
 
-### B77-C31 — Errores por subgrupos
+### B77-C21 — Errores por subgrupos
 
-La pregunta es si un buen promedio esconde un mal desempeño en una parte de la población. Se calcula la métrica por separado en cada subgrupo definido de antemano y se comparan. Ejemplo: un modelo con error medio bajo puede fallar mucho en una región con pocos datos, y el promedio lo tapa. Cuesta que, al abrir muchos subgrupos, algunos parezcan malos solo por azar, así que hay que cuidar el tamaño muestral y las comparaciones múltiples. Se conecta con incertidumbre de métricas (C33), con multiclase (C24) y con validación externa (C36).
+La pregunta es si un buen promedio esconde un mal desempeño en una parte de la población. Se calcula la métrica por separado en cada subgrupo definido de antemano y se comparan. Ejemplo: un modelo con error medio bajo puede fallar mucho en una región con pocos datos, y el promedio lo tapa. Cuesta que, al abrir muchos subgrupos, algunos parezcan malos solo por azar, así que hay que cuidar el tamaño muestral y las comparaciones múltiples. Se conecta con incertidumbre de métricas (C23), con multiclase (C14) y con validación externa (C26).
 
-### B77-C32 — Comparación estadística de modelos
+### B77-C22 — Comparación estadística de modelos
 
-La pregunta es cuándo un modelo es de verdad mejor que otro y no solo ha tenido suerte con la prueba. Se comparan los modelos sobre los mismos casos, mirando las diferencias caso a caso y usando pruebas pareadas, remuestreo o permutación. Ejemplo: un modelo gana por un punto de exactitud, pero la diferencia queda dentro del ruido. Cuesta resistir el impulso de declarar ganador por una décima. Se conecta con permutación (C19), con incertidumbre de métricas (C33) y con el reporte reproducible (C39).
+La pregunta es cuándo un modelo es de verdad mejor que otro y no solo ha tenido suerte con la prueba. Se comparan los modelos sobre los mismos casos, mirando las diferencias caso a caso y usando pruebas pareadas, remuestreo o permutación. Ejemplo: un modelo gana por un punto de exactitud, pero la diferencia queda dentro del ruido. Cuesta resistir el impulso de declarar ganador por una décima. Se conecta con permutación (C10), con incertidumbre de métricas (C23) y con el reporte reproducible (C29).
 
-### B77-C33 — Incertidumbre de métricas
+### B77-C23 — Incertidumbre de métricas
 
-La pregunta es cuánto puede variar una métrica si repitiéramos el experimento con otra muestra. Una exactitud del 83 % sobre cien casos tiene un error estándar cercano a 3,8 puntos, así que un intervalo razonable va de 76 % a 90 %. Se estiman márgenes con fórmulas sencillas o con remuestreo. Cuesta aceptar que una cifra con dos decimales puede ser mucho más imprecisa de lo que sugiere. Se conecta con B23, con RMSE (C13) y con comparación de modelos (C32).
+La pregunta es cuánto puede variar una métrica si repitiéramos el experimento con otra muestra. Una exactitud del 83 % sobre cien casos tiene un error estándar cercano a 3,8 puntos, así que un intervalo razonable va de 76 % a 90 %. Se estiman márgenes con fórmulas sencillas o con remuestreo. Cuesta aceptar que una cifra con dos decimales puede ser mucho más imprecisa de lo que sugiere. Se conecta con B23, con RMSE (C07) y con comparación de modelos (C22).
 
-### B77-C34 — Fuga de etiquetas y variables posteriores
+### B77-C24 — Fuga de etiquetas y variables posteriores
 
-La pregunta es qué variables jamás deberían entrar al modelo aunque estén en la tabla. Una variable posterior es la que se registra después del hecho que se quiere predecir; por ejemplo, un estado de «tratamiento aplicado» para predecir un diagnóstico. Ejemplo: un modelo que predice si un trámite se aprueba y usa la fecha de aprobación. Cuesta porque las columnas sospechosas suelen mejorar mucho el resultado. Se conecta con fuga de datos (C17) y con validación externa (C36).
+La pregunta es qué variables jamás deberían entrar al modelo aunque estén en la tabla. Una variable posterior es la que se registra después del hecho que se quiere predecir; por ejemplo, un estado de «tratamiento aplicado» para predecir un diagnóstico. Ejemplo: un modelo que predice si un trámite se aprueba y usa la fecha de aprobación. Cuesta porque las columnas sospechosas suelen mejorar mucho el resultado. Se conecta con fuga de datos (C09) y con validación externa (C26).
 
-### B77-C35 — Overfitting de hiperparámetros
+### B77-C25 — Overfitting de hiperparámetros
 
-La pregunta es cómo se sobreajusta no el modelo sino el proceso de ajustarlo. Cada vez que se prueba una configuración contra el mismo conjunto de validación y se elige la mejor, se filtra un poco de ese conjunto en la decisión. Con cientos de pruebas, la mejor cifra es en parte suerte. Ejemplo: probar doscientas configuraciones y reportar la mejor sobre la misma validación. Cuesta aceptar que hay que reservar datos que nadie toque hasta el final. Se conecta con la validación anidada (C22) y con la comparación de modelos (C32).
+La pregunta es cómo se sobreajusta no el modelo sino el proceso de ajustarlo. Cada vez que se prueba una configuración contra el mismo conjunto de validación y se elige la mejor, se filtra un poco de ese conjunto en la decisión. Con cientos de pruebas, la mejor cifra es en parte suerte. Ejemplo: probar doscientas configuraciones y reportar la mejor sobre la misma validación. Cuesta aceptar que hay que reservar datos que nadie toque hasta el final. Se conecta con la validación anidada (C12) y con la comparación de modelos (C22).
 
-### B77-C36 — Validación externa
+### B77-C26 — Validación externa
 
-La pregunta es si el modelo funciona en un lugar, momento o población distintos de los que lo vieron nacer. La validación externa prueba con datos de otra fuente, independientes de todo el desarrollo. Ejemplo: un modelo entrenado con datos de un centro y probado en otro. Normalmente el rendimiento baja, y esa bajada es información valiosa. Cuesta conseguir datos independientes y aceptar que el resultado sea peor. Se conecta con separación por grupos (C21), con deriva (C37) y con subgrupos (C31).
+La pregunta es si el modelo funciona en un lugar, momento o población distintos de los que lo vieron nacer. La validación externa prueba con datos de otra fuente, independientes de todo el desarrollo. Ejemplo: un modelo entrenado con datos de un centro y probado en otro. Normalmente el rendimiento baja, y esa bajada es información valiosa. Cuesta conseguir datos independientes y aceptar que el resultado sea peor. Se conecta con separación por grupos (C11), con deriva (C27) y con subgrupos (C21).
 
-### B77-C37 — Monitoreo de deriva
+### B77-C27 — Monitoreo de deriva
 
-La pregunta es qué ocurre cuando el mundo cambia después de desplegar el modelo. La deriva puede afectar a las entradas, a la relación entre entradas y salida, o a la frecuencia de las etiquetas. El monitoreo compara de forma continua la distribución reciente con la de referencia y vigila la métrica cuando llegan las etiquetas reales. Ejemplo: un modelo cuya calibración se desvía poco a poco. Cuesta que las etiquetas lleguen tarde. Se conecta con backtesting (C15), con rolling origin (C23) y con validación externa (C36).
+La pregunta es qué ocurre cuando el mundo cambia después de desplegar el modelo. La deriva puede afectar a las entradas, a la relación entre entradas y salida, o a la frecuencia de las etiquetas. El monitoreo compara de forma continua la distribución reciente con la de referencia y vigila la métrica cuando llegan las etiquetas reales. Ejemplo: un modelo cuya calibración se desvía poco a poco. Cuesta que las etiquetas lleguen tarde. Se conecta con backtesting (C08), con rolling origin (C13) y con validación externa (C26).
 
-### B77-C38 — Pruebas negativas y baseline
+### B77-C28 — Pruebas negativas y baseline
 
-La pregunta es cómo saber que un resultado no es un espejismo. Una línea base es un modelo muy simple, como predecir siempre la clase más frecuente o el valor anterior, contra el que hay que ganar con claridad. Una prueba negativa es un experimento donde se sabe que no hay nada que aprender, por ejemplo etiquetas barajadas, y el modelo debe rendir como el azar. Ejemplo: si con etiquetas aleatorias el modelo sigue «acertando», hay fuga. Cuesta porque da menos gloria que mostrar un número alto. Se conecta con PR-AUC (C25) y con el reporte (C39).
+La pregunta es cómo saber que un resultado no es un espejismo. Una línea base es un modelo muy simple, como predecir siempre la clase más frecuente o el valor anterior, contra el que hay que ganar con claridad. Una prueba negativa es un experimento donde se sabe que no hay nada que aprender, por ejemplo etiquetas barajadas, y el modelo debe rendir como el azar. Ejemplo: si con etiquetas aleatorias el modelo sigue «acertando», hay fuga. Cuesta porque da menos gloria que mostrar un número alto. Se conecta con PR-AUC (C15) y con el reporte (C29).
 
-### B77-C39 — Reporte reproducible de resultados
+### B77-C29 — Reporte reproducible de resultados
 
 La pregunta es cómo dejar escrito un resultado de modo que otra persona lo repita y lo critique. Un buen reporte incluye los datos y su versión, la partición y su justificación, las métricas con su incertidumbre, la línea base, las semillas aleatorias, las versiones del software y las limitaciones. Ejemplo: una tabla de resultados que indique el rango de cada métrica y no solo un número. Cuesta la disciplina de registrar todo mientras se trabaja. Se conecta con todas las demás clases, porque es donde se juntan.
 

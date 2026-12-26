@@ -107,31 +107,31 @@ La figura 2 es el método de trabajo. Los cinco pasos son ubicar la fuente prima
 <!-- clases:inicio -->
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
-| [B44-C21 — EuroMillions y gobernanza compartida](B44-C21.md) | 📝 ficha (por desarrollar) | B41, B96 |
-| [B44-C22 — EuroJackpot y reglas por territorio](B44-C22.md) | 📝 ficha (por desarrollar) | B41, B96 |
-| [B44-C23 — España y loterías nacionales](B44-C23.md) | 📝 ficha (por desarrollar) | B41, B96 |
-| [B44-C24 — Reino Unido y evolución de Lotto](B44-C24.md) | 📝 ficha (por desarrollar) | B41, B96 |
-| [B44-C25 — Irlanda y reformas de formato](B44-C25.md) | 📝 ficha (por desarrollar) | B41, B96 |
-| [B44-C26 — Francia y concesiones](B44-C26.md) | 📝 ficha (por desarrollar) | B41, B96 |
-| [B44-C27 — Alemania y regulación regional](B44-C27.md) | 📝 ficha (por desarrollar) | B41, B96 |
-| [B44-C28 — Italia y estructura de juegos](B44-C28.md) | 📝 ficha (por desarrollar) | B41, B96 |
-| [B44-C29 — Portugal y particularidades](B44-C29.md) | 📝 ficha (por desarrollar) | B41, B96 |
-| [B44-C30 — Rumania y contexto histórico](B44-C30.md) | 📝 ficha (por desarrollar) | B41, B96 |
-| [B44-C31 — Austria y Suiza](B44-C31.md) | 📝 ficha (por desarrollar) | B41, B96 |
-| [B44-C32 — Bélgica y Países Bajos](B44-C32.md) | 📝 ficha (por desarrollar) | B41, B96 |
-| [B44-C33 — Países nórdicos y modelos de monopolio](B44-C33.md) | 📝 ficha (por desarrollar) | B41, B96 |
-| [B44-C34 — Europa central y oriental](B44-C34.md) | 📝 ficha (por desarrollar) | B41, B96 |
-| [B44-C35 — Diferencia entre reglas nacionales y coordinación europea](B44-C35.md) | 📝 ficha (por desarrollar) | B41, B96 |
-| [B44-C36 — Comparación documental de sanciones y protección](B44-C36.md) | 📝 ficha (por desarrollar) | B41, B96 |
-| [B44-C37 — Fiscalidad remitida a B102](B44-C37.md) | 📝 ficha (por desarrollar) | B41, B96 |
-| [B44-C38 — Historial de cambios y contramedidas verificadas](B44-C38.md) | 📝 ficha (por desarrollar) | B41, B96 |
+| [B44-C01 — EuroMillions y gobernanza compartida](B44-C01.md) | 📝 ficha (por desarrollar) | B41, B96 |
+| [B44-C02 — EuroJackpot y reglas por territorio](B44-C02.md) | 📝 ficha (por desarrollar) | B41, B96 |
+| [B44-C03 — España y loterías nacionales](B44-C03.md) | 📝 ficha (por desarrollar) | B41, B96 |
+| [B44-C04 — Reino Unido y evolución de Lotto](B44-C04.md) | 📝 ficha (por desarrollar) | B41, B96 |
+| [B44-C05 — Irlanda y reformas de formato](B44-C05.md) | 📝 ficha (por desarrollar) | B41, B96 |
+| [B44-C06 — Francia y concesiones](B44-C06.md) | 📝 ficha (por desarrollar) | B41, B96 |
+| [B44-C07 — Alemania y regulación regional](B44-C07.md) | 📝 ficha (por desarrollar) | B41, B96 |
+| [B44-C08 — Italia y estructura de juegos](B44-C08.md) | 📝 ficha (por desarrollar) | B41, B96 |
+| [B44-C09 — Portugal y particularidades](B44-C09.md) | 📝 ficha (por desarrollar) | B41, B96 |
+| [B44-C10 — Rumania y contexto histórico](B44-C10.md) | 📝 ficha (por desarrollar) | B41, B96 |
+| [B44-C11 — Austria y Suiza](B44-C11.md) | 📝 ficha (por desarrollar) | B41, B96 |
+| [B44-C12 — Bélgica y Países Bajos](B44-C12.md) | 📝 ficha (por desarrollar) | B41, B96 |
+| [B44-C13 — Países nórdicos y modelos de monopolio](B44-C13.md) | 📝 ficha (por desarrollar) | B41, B96 |
+| [B44-C14 — Europa central y oriental](B44-C14.md) | 📝 ficha (por desarrollar) | B41, B96 |
+| [B44-C15 — Diferencia entre reglas nacionales y coordinación europea](B44-C15.md) | 📝 ficha (por desarrollar) | B41, B96 |
+| [B44-C16 — Comparación documental de sanciones y protección](B44-C16.md) | 📝 ficha (por desarrollar) | B41, B96 |
+| [B44-C17 — Fiscalidad remitida a B102](B44-C17.md) | 📝 ficha (por desarrollar) | B41, B96 |
+| [B44-C18 — Historial de cambios y contramedidas verificadas](B44-C18.md) | 📝 ficha (por desarrollar) | B41, B96 |
 <!-- clases:fin -->
 
 ## Clase por clase
 
 Las dieciocho clases siguientes están en estado «temario revisado; desarrollo pendiente». Cada ficha describe lo que se **estudiará**, no una lección ya escrita. El orden es el de la secuencia propuesta, no el de los identificadores.
 
-### B44-C21 — EuroMillions y gobernanza compartida
+### B44-C01 — EuroMillions y gobernanza compartida
 
 La pregunta de esta clase es cómo se gobierna un juego que no pertenece a un solo país. Cuando varios operadores nacionales venden un mismo juego, alguien tiene que decidir las reglas comunes, repartir lo recaudado y resolver desacuerdos. Eso es la gobernanza compartida.
 
@@ -139,9 +139,9 @@ La idea central es separar dos planos. En el plano del juego hay reglas comunes:
 
 Un ejemplo breve de análisis. Si lees que un juego «se rige por un reglamento común», pregúntate qué parte es común y qué parte sigue siendo nacional. Casi siempre la respuesta es: el diseño del sorteo es común, y la regulación de la venta es local.
 
-Lo que suele costar es dejar de pensar en «la lotería» como una sola entidad. Hay varias organizaciones que cooperan, y los documentos de cada una pueden decir cosas distintas. Esta clase conecta con B44-C22, que estudia otro juego multinacional, y con B44-C35, que sistematiza la diferencia entre lo nacional y lo coordinado. Los datos concretos del juego real, como el formato vigente o los países participantes, deben verificarse en el reglamento oficial actual.
+Lo que suele costar es dejar de pensar en «la lotería» como una sola entidad. Hay varias organizaciones que cooperan, y los documentos de cada una pueden decir cosas distintas. Esta clase conecta con B44-C02, que estudia otro juego multinacional, y con B44-C15, que sistematiza la diferencia entre lo nacional y lo coordinado. Los datos concretos del juego real, como el formato vigente o los países participantes, deben verificarse en el reglamento oficial actual.
 
-### B44-C22 — EuroJackpot y reglas por territorio
+### B44-C02 — EuroJackpot y reglas por territorio
 
 Esta clase responde a otra pregunta de gobernanza: qué cambia de un territorio a otro dentro de un mismo juego multinacional. Si en la clase anterior se estudiaba la estructura común, aquí se estudian las diferencias locales.
 
@@ -149,9 +149,9 @@ La idea central es que «mismo juego» no significa «mismas reglas en todo». P
 
 Un ejemplo breve: imagina dos fichas del mismo juego en dos países. La primera dice que los premios caducan pasado cierto plazo; la segunda no menciona plazo. Antes de concluir que hay una diferencia, hay que comprobar si la segunda ficha simplemente omite el dato o si la norma local es otra. Una ausencia en un documento no es una ausencia en la ley.
 
-Suele costar el error de generalizar: ver una regla en un país y suponerla en todos. La clase conecta con B44-C21, de la que es complemento, y con B44-C36, donde se comparan documentos de protección. El detalle de cada territorio se verifica siempre en su fuente primaria vigente.
+Suele costar el error de generalizar: ver una regla en un país y suponerla en todos. La clase conecta con B44-C01, de la que es complemento, y con B44-C16, donde se comparan documentos de protección. El detalle de cada territorio se verifica siempre en su fuente primaria vigente.
 
-### B44-C23 — España y loterías nacionales
+### B44-C03 — España y loterías nacionales
 
 Esta clase estudia un caso nacional con un rasgo muy visible: la convivencia de varios juegos gestionados por organismos públicos con otros ofrecidos por entidades de naturaleza distinta. La pregunta es cómo se organiza una oferta de loterías dentro de un solo país y qué papel juega cada tipo de entidad.
 
@@ -159,9 +159,9 @@ La idea central es que dentro de un mismo país pueden coexistir varios modelos.
 
 Un ejemplo breve de método: toma un juego cualquiera del país y rellena tres casillas, operador, autorización y control. Si no sabes rellenar una de ellas, esa casilla va a la lista de lo no verificado. Es una forma modesta y muy útil de distinguir lo que sabes de lo que supones.
 
-Lo que suele costar es confundir popularidad con regulación: que un juego sea muy conocido no dice nada sobre quién lo regula. La clase conecta con B44-C29, Portugal, por la cercanía de modelos, y con B44-C35 por la distinción entre lo nacional y lo coordinado. Los nombres de organismos, leyes y fechas se consultan en la fuente oficial vigente.
+Lo que suele costar es confundir popularidad con regulación: que un juego sea muy conocido no dice nada sobre quién lo regula. La clase conecta con B44-C09, Portugal, por la cercanía de modelos, y con B44-C15 por la distinción entre lo nacional y lo coordinado. Los nombres de organismos, leyes y fechas se consultan en la fuente oficial vigente.
 
-### B44-C24 — Reino Unido y evolución de Lotto
+### B44-C04 — Reino Unido y evolución de Lotto
 
 La clase estudia un caso en el que el modelo de organización ha cambiado con el tiempo. La pregunta es qué significa que una lotería nacional se opere mediante licencia y qué consecuencias tiene que esa licencia tenga una duración y pueda renovarse o pasar a otro titular.
 
@@ -169,9 +169,9 @@ La idea central es la distinción entre el **regulador** y el **operador licenci
 
 Un ejemplo breve: un juego puede modificar su formato, su precio o su reparto de premios durante la vida de una licencia. Para estudiar la evolución, la técnica es fechar cada versión del reglamento y compararlas, en lugar de fiarse de una descripción general.
 
-Suele costar separar la historia del juego de la historia de la licencia, porque a veces se cuentan juntas. La clase conecta con B44-C25, Irlanda, que también trata reformas de formato, y con B44-C38, el historial de cambios. Fechas, cifras y nombres de cada etapa se verifican en documentos primarios.
+Suele costar separar la historia del juego de la historia de la licencia, porque a veces se cuentan juntas. La clase conecta con B44-C05, Irlanda, que también trata reformas de formato, y con B44-C18, el historial de cambios. Fechas, cifras y nombres de cada etapa se verifican en documentos primarios.
 
-### B44-C25 — Irlanda y reformas de formato
+### B44-C05 — Irlanda y reformas de formato
 
 La clase responde a una pregunta muy práctica del análisis: cuando un juego cambia su formato, ¿qué se debe recalcular? El formato es el conjunto de reglas de selección, como cuántos números se eligen y de qué rango, y de categorías de premio.
 
@@ -179,9 +179,9 @@ La idea central es que un cambio de formato cambia las probabilidades, y eso se 
 
 Un ejemplo breve con números ficticios: un juego de 6 números entre 49 tiene 13.983.816 combinaciones; si se ampliara el rango a 50, el número de combinaciones sería mayor. Se calcula con la función de combinaciones y se compara. Lo que no se puede deducir solo de la combinatoria es el **motivo** del cambio ni su efecto sobre las ventas, que son interpretaciones y requieren fuente.
 
-Suele costar mezclar «probabilidad de ganar algo» con «probabilidad del premio mayor», que son medidas distintas. La clase conecta con B44-C24 y con B44-C38. Los formatos reales, sus fechas y sus motivos se verifican en fuentes primarias.
+Suele costar mezclar «probabilidad de ganar algo» con «probabilidad del premio mayor», que son medidas distintas. La clase conecta con B44-C04 y con B44-C18. Los formatos reales, sus fechas y sus motivos se verifican en fuentes primarias.
 
-### B44-C26 — Francia y concesiones
+### B44-C06 — Francia y concesiones
 
 Esta clase estudia el modelo de **concesión**: el Estado conserva el control de una actividad y otorga a una entidad el derecho de explotarla bajo condiciones. La pregunta es qué se concede exactamente, por cuánto tiempo y con qué obligaciones.
 
@@ -189,9 +189,9 @@ La idea central es que una concesión es un contrato o un acto con contenido: ob
 
 Un ejemplo breve: ante un texto que dice que cierta entidad explota un juego «en régimen de derechos exclusivos», se hacen tres preguntas. ¿Exclusivos para qué juegos? ¿Hasta cuándo? ¿Quién supervisa? Cada respuesta debe salir del texto y llevar su fecha.
 
-Suele costar distinguir la concesión de la licencia: en la primera hay una cesión de derechos con exclusividad probable, en la segunda un permiso entre varios posibles. La clase conecta con B44-C24, que trata licencias, y con B44-C36, sobre protección. Los detalles del caso real se verifican en fuente primaria vigente.
+Suele costar distinguir la concesión de la licencia: en la primera hay una cesión de derechos con exclusividad probable, en la segunda un permiso entre varios posibles. La clase conecta con B44-C04, que trata licencias, y con B44-C16, sobre protección. Los detalles del caso real se verifican en fuente primaria vigente.
 
-### B44-C27 — Alemania y regulación regional
+### B44-C07 — Alemania y regulación regional
 
 La clase estudia lo que ocurre cuando la competencia sobre los juegos de azar no está concentrada en un único nivel de gobierno. La pregunta es cómo se coordinan varias regiones que comparten un mismo mercado y qué instrumento jurídico usan para ello.
 
@@ -199,9 +199,9 @@ La idea central es que un reparto de competencias exige un mecanismo de coordina
 
 Un ejemplo breve de método: si una ficha dice «la ley permite X», pregunta «¿qué ley?, ¿federal o regional?, ¿de qué fecha?». Sin esas tres respuestas, la afirmación no es utilizable.
 
-Suele costar aceptar que «la ley» de un país puede ser en realidad varias leyes que conviven. La clase conecta con B44-C35, sobre nacional frente a coordinado, y con B44-C36. Los instrumentos concretos y su vigencia se verifican siempre en fuente primaria.
+Suele costar aceptar que «la ley» de un país puede ser en realidad varias leyes que conviven. La clase conecta con B44-C15, sobre nacional frente a coordinado, y con B44-C16. Los instrumentos concretos y su vigencia se verifican siempre en fuente primaria.
 
-### B44-C28 — Italia y estructura de juegos
+### B44-C08 — Italia y estructura de juegos
 
 La pregunta de esta clase es cómo se organiza una **cartera de juegos**: loterías de sorteo, juegos instantáneos y otros productos que comparten operador y marco regulatorio pero tienen diseños matemáticos distintos.
 
@@ -209,9 +209,9 @@ La idea central es que cada producto tiene su propia estructura: su modo de gene
 
 Un ejemplo breve: en un juego de sorteo, la probabilidad de cada categoría sale de contar combinaciones. En un juego instantáneo, suele venir de la proporción de boletos premiados en cada emisión, y esa proporción debe estar publicada por el operador. La técnica es preguntar de dónde sale cada probabilidad.
 
-Suele costar tratar todos los juegos como si fueran sorteos. La clase conecta con B41, de diseño, y con B44-C29. Los productos reales y sus datos se verifican en fuente oficial vigente.
+Suele costar tratar todos los juegos como si fueran sorteos. La clase conecta con B41, de diseño, y con B44-C09. Los productos reales y sus datos se verifican en fuente oficial vigente.
 
-### B44-C29 — Portugal y particularidades
+### B44-C09 — Portugal y particularidades
 
 La clase estudia un caso con rasgos propios y enseña a **no forzar** un país en una tipología. La pregunta es qué es particular de un sistema y cómo se anota una particularidad sin convertirla en regla general.
 
@@ -219,9 +219,9 @@ La idea central es que toda tipología simplifica. Un país puede parecerse a ot
 
 Un ejemplo breve: al comparar dos países, se hace una tabla de rasgos comunes y otra de rasgos propios. Los rasgos propios no se «promedian» ni se descartan: se conservan porque son los que más información dan.
 
-Suele costar resistir la tentación de encajar. La clase conecta con B44-C23, por la comparación ibérica de modelos, y con B44-C34, que trata una región amplia con muchos casos. Cualquier dato concreto debe verificarse en fuente primaria.
+Suele costar resistir la tentación de encajar. La clase conecta con B44-C03, por la comparación ibérica de modelos, y con B44-C14, que trata una región amplia con muchos casos. Cualquier dato concreto debe verificarse en fuente primaria.
 
-### B44-C30 — Rumania y contexto histórico
+### B44-C10 — Rumania y contexto histórico
 
 Esta clase introduce el **contexto histórico** como herramienta de análisis. La pregunta es cómo influye la historia reciente de un país, sus cambios políticos y económicos, en la forma en que organiza hoy las loterías.
 
@@ -229,9 +229,9 @@ La idea central es que un sistema actual es, en parte, el resultado de decisione
 
 Un ejemplo breve de método: de cada afirmación histórica se anota si es un hecho documentado, una interpretación de un autor o una tradición no comprobada. La etiqueta importa tanto como el contenido.
 
-Suele costar evitar el relato lineal, del tipo «primero pasó esto, por eso pasó aquello». Las causas rara vez son tan limpias. La clase conecta con B44-C34, sobre Europa central y oriental, y con B44-C38, el historial de cambios. Las fechas y los hechos se verifican con fuente primaria; aquí no se afirma ninguno.
+Suele costar evitar el relato lineal, del tipo «primero pasó esto, por eso pasó aquello». Las causas rara vez son tan limpias. La clase conecta con B44-C14, sobre Europa central y oriental, y con B44-C18, el historial de cambios. Las fechas y los hechos se verifican con fuente primaria; aquí no se afirma ninguno.
 
-### B44-C31 — Austria y Suiza
+### B44-C11 — Austria y Suiza
 
 La clase compara dos países pequeños y vecinos para practicar la **comparación entre casos cercanos**, donde las diferencias importantes son sutiles. La pregunta es qué diferencias organizativas existen cuando los contextos se parecen.
 
@@ -239,9 +239,9 @@ La idea central es que comparar casos parecidos obliga a precisar. Con casos muy
 
 Un ejemplo breve: dos países con un operador principal cada uno pueden diferir en que uno lo controla una autoridad central y el otro varias autoridades regionales. Esa diferencia, aparentemente técnica, cambia el modo de reclamar y de sancionar.
 
-Suele costar no dar por iguales dos sistemas por compartir idioma o frontera. La clase conecta con B44-C27, por el reparto de competencias, y con B44-C32. Los detalles se verifican en fuentes primarias vigentes de cada país.
+Suele costar no dar por iguales dos sistemas por compartir idioma o frontera. La clase conecta con B44-C07, por el reparto de competencias, y con B44-C12. Los detalles se verifican en fuentes primarias vigentes de cada país.
 
-### B44-C32 — Bélgica y Países Bajos
+### B44-C12 — Bélgica y Países Bajos
 
 Esta clase estudia otra pareja de países vecinos y añade una cuestión: qué ocurre cuando un sistema evoluciona de un modelo más cerrado a uno más abierto, o a la inversa, y cómo se documenta ese tránsito.
 
@@ -249,9 +249,9 @@ La idea central es que un cambio de modelo deja huellas en los documentos: expos
 
 Un ejemplo breve: una exposición de motivos dice que una reforma busca «reforzar la protección». Eso es el **propósito declarado**. Si la protección se reforzó o no, es una pregunta empírica distinta que requiere datos de seguimiento.
 
-Suele costar tomar el propósito declarado como resultado. La clase conecta con B44-C31 y con B44-C36. Los hechos de cada reforma se verifican en fuente primaria.
+Suele costar tomar el propósito declarado como resultado. La clase conecta con B44-C11 y con B44-C16. Los hechos de cada reforma se verifican en fuente primaria.
 
-### B44-C33 — Países nórdicos y modelos de monopolio
+### B44-C13 — Países nórdicos y modelos de monopolio
 
 La clase estudia el **monopolio** como modelo de organización: una única entidad autorizada a ofrecer ciertos juegos. La pregunta es qué razones se dan para mantenerlo, qué críticas recibe y cómo se vigila.
 
@@ -259,9 +259,9 @@ La idea central es que un monopolio no es por sí mismo bueno ni malo; es una de
 
 Un ejemplo breve de método: ante un debate sobre el monopolio, se escriben dos columnas, argumentos y evidencia, y se comprueba que cada argumento tenga evidencia propia o se marca como no verificado.
 
-Suele costar separar el análisis del juicio de valor. La clase conecta con B44-C26, de concesiones, y con B44-C36. Lo que cada país hace hoy debe verificarse en fuente vigente.
+Suele costar separar el análisis del juicio de valor. La clase conecta con B44-C06, de concesiones, y con B44-C16. Lo que cada país hace hoy debe verificarse en fuente vigente.
 
-### B44-C34 — Europa central y oriental
+### B44-C14 — Europa central y oriental
 
 La clase abre el foco a una región con muchos países y trayectorias diversas. La pregunta es cómo estudiar un grupo amplio sin caer en generalizaciones sobre «la región».
 
@@ -269,9 +269,9 @@ La idea central es la **muestra de casos**. En lugar de decir cosas sobre toda l
 
 Un ejemplo breve: si eliges tres países por el tipo de operador, tu conclusión solo vale para esa característica. Si luego quieres hablar de protección, necesitas otro criterio de selección.
 
-Suele costar resistir el atractivo de las frases grandes. La clase conecta con B44-C30, el caso histórico, y con B44-C35. Todo dato concreto debe verificarse con fuente primaria.
+Suele costar resistir el atractivo de las frases grandes. La clase conecta con B44-C10, el caso histórico, y con B44-C15. Todo dato concreto debe verificarse con fuente primaria.
 
-### B44-C35 — Diferencia entre reglas nacionales y coordinación europea
+### B44-C15 — Diferencia entre reglas nacionales y coordinación europea
 
 Esta es la clase de síntesis conceptual del bloque. La pregunta es qué se decide en cada nivel y qué se debe preguntar para ubicar una norma en el nivel correcto.
 
@@ -279,9 +279,9 @@ La idea central es que hay tres tipos de reglas que se confunden con facilidad. 
 
 Un ejemplo breve: ante la frase «en Europa se prohíbe tal práctica», se pregunta quién lo prohíbe, en qué texto y en qué territorios. Muchas veces la respuesta es que lo prohíben ciertos Estados, no «Europa».
 
-Suele costar el uso impreciso de «Europa» como si fuera un legislador único para este tema. La clase retoma la figura 1 y conecta con B44-C21, C22 y C36. Cuál es el alcance exacto de cada marco se verifica en el texto vigente.
+Suele costar el uso impreciso de «Europa» como si fuera un legislador único para este tema. La clase retoma la figura 1 y conecta con B44-C01, C02 y C16. Cuál es el alcance exacto de cada marco se verifica en el texto vigente.
 
-### B44-C36 — Comparación documental de sanciones y protección
+### B44-C16 — Comparación documental de sanciones y protección
 
 La clase enseña a comparar documentos, no países. La pregunta es cómo se comparan las sanciones previstas y las medidas de protección del jugador entre sistemas distintos sin atribuirles una eficacia que no se ha medido.
 
@@ -289,9 +289,9 @@ La idea central es separar tres cosas: lo que la norma **prevé**, lo que la aut
 
 Un ejemplo breve: una ficha anota «prevé sanciones económicas por incumplir los límites de publicidad». No anota la cuantía si no la ha verificado, y no concluye que el sistema «protege más» sin evidencia de resultados.
 
-Suele costar no pasar de «prevé» a «consigue». La clase conecta con B44-C35 y con B44-C38. Los textos y las cifras se verifican en fuente primaria vigente. Nada de esto es asesoría jurídica.
+Suele costar no pasar de «prevé» a «consigue». La clase conecta con B44-C15 y con B44-C18. Los textos y las cifras se verifican en fuente primaria vigente. Nada de esto es asesoría jurídica.
 
-### B44-C37 — Fiscalidad remitida a B102
+### B44-C17 — Fiscalidad remitida a B102
 
 La pregunta de esta clase es por qué la fiscalidad se separa del resto y qué se debe preguntar antes de tratarla en [B102](../B102/README.md). No se estudian tipos ni cuotas, y esa es precisamente la lección.
 
@@ -299,9 +299,9 @@ La idea central es que la fiscalidad de los premios y de los operadores depende 
 
 Un ejemplo breve: ante un premio hipotético, la ficha no calcula un impuesto. Escribe las preguntas y señala que la respuesta está en B102 y en la fuente fiscal oficial vigente.
 
-Suele costar aceptar que no dar la cifra es la respuesta correcta. La clase conecta con B44-C35 y con B44-C38.
+Suele costar aceptar que no dar la cifra es la respuesta correcta. La clase conecta con B44-C15 y con B44-C18.
 
-### B44-C38 — Historial de cambios y contramedidas verificadas
+### B44-C18 — Historial de cambios y contramedidas verificadas
 
 La clase de cierre trata de **mantener vivo** el conocimiento. La pregunta es cómo se registra un cambio normativo o de formato y cómo se comprueba que una contramedida, es decir, una medida adoptada para limitar un problema, existe y funciona.
 
@@ -309,7 +309,7 @@ La idea central es el **registro de cambios**: una tabla con fecha, fuente prima
 
 Un ejemplo breve: una ficha anota «cambio de formato, fecha consultada, fuente». Más adelante, otra persona puede comprobar si sigue vigente. La contramedida se anota como «prevista» hasta que haya evidencia de aplicación, y como «eficaz» solo si un estudio lo respalda.
 
-Suele costar la disciplina de actualizar. La clase conecta con todas las anteriores, en particular con B44-C25, C24 y C36.
+Suele costar la disciplina de actualizar. La clase conecta con todas las anteriores, en particular con B44-C05, C04 y C16.
 
 ## Conceptos clave paso a paso
 

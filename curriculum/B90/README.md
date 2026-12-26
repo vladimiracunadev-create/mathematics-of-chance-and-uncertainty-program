@@ -43,7 +43,7 @@ La justificación del bloque dice que debe distinguir aleatoriedad cuántica, ex
 
 Hay un límite que conviene dejar claro desde la primera página. Ni la inteligencia artificial ni la computación cuántica pueden predecir el resultado de un sorteo genuinamente aleatorio. Si el proceso es justo, ninguna técnica adivina el número que saldrá. Esta guía no ofrece métodos para acertar sorteos ni consejos de apuestas. Es un programa de estudio sobre incertidumbre.
 
-Una advertencia sobre el estado del trabajo. El temario de las veintiséis clases está revisado, pero ninguna de ellas está desarrollada todavía. Solo cinco clases de todo el programa (B01-C01, C03, C05, C07 y C09) lo están. Las clases de este bloque son fichas por desarrollar, y lo que lees aquí es la guía que explica qué se estudiará en cada una. Nada de lo que sigue debe leerse como una clase terminada ni revisada por una persona ajena al proyecto.
+Una advertencia sobre el estado del trabajo. El temario de las veintiséis clases está revisado, pero ninguna de ellas está desarrollada todavía. Solo cinco clases de todo el programa (B01-C01, C02, C03, C04 y C05) lo están. Las clases de este bloque son fichas por desarrollar, y lo que lees aquí es la guía que explica qué se estudiará en cada una. Nada de lo que sigue debe leerse como una clase terminada ni revisada por una persona ajena al proyecto.
 
 ## Por qué está en ese lugar de la ruta
 
@@ -100,7 +100,7 @@ flowchart TD
   P --> V
 ```
 
-La primera figura es un mapa visual de las veintiséis clases en sus dos fases. El ámbar es el núcleo conceptual y el azul es la profundización. Fíjate en que la numeración del núcleo avanza de dos en dos (C01, C03 y así hasta C19) y la de la profundización de uno en uno (C21 a C36). Es un detalle heredado de la numeración del programa y no indica dificultad. Lo que manda es la secuencia de estudio.
+La primera figura es un mapa visual de las veintiséis clases en sus dos fases. El ámbar es el núcleo conceptual y el azul es la profundización. Las clases se numeran de forma consecutiva, de C01 a C26, en el mismo orden en que se estudian.
 
 ![Mapa de las veintiséis clases del bloque en dos fases](../../assets/diagrams/B90/01-mapa-de-clases.svg)
 
@@ -116,31 +116,31 @@ Debajo de cada etapa hay una caja con su fallo típico. Esa es la idea pedagógi
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
 | [B90-C01 — QRNG](B90-C01.md) | 📝 ficha (por desarrollar) | B86, B92 |
-| [B90-C03 — Entropía física](B90-C03.md) | 📝 ficha (por desarrollar) | B86, B92 |
-| [B90-C05 — Extractores](B90-C05.md) | 📝 ficha (por desarrollar) | B86, B92 |
-| [B90-C07 — Pruebas de calidad](B90-C07.md) | 📝 ficha (por desarrollar) | B86, B92 |
-| [B90-C09 — Hardware](B90-C09.md) | 📝 ficha (por desarrollar) | B86, B92 |
-| [B90-C11 — Simuladores](B90-C11.md) | 📝 ficha (por desarrollar) | B86, B92 |
-| [B90-C13 — Mitigación de ruido](B90-C13.md) | 📝 ficha (por desarrollar) | B86, B92 |
-| [B90-C15 — Criptografía poscuántica](B90-C15.md) | 📝 ficha (por desarrollar) | B86, B92 |
-| [B90-C17 — Costos](B90-C17.md) | 📝 ficha (por desarrollar) | B86, B92 |
-| [B90-C19 — Límites predictivos](B90-C19.md) | 📝 ficha (por desarrollar) | B86, B92 |
-| [B90-C21 — Fuentes físicas de entropía](B90-C21.md) | 📝 ficha (por desarrollar) | B86, B92 |
-| [B90-C22 — Generación por medición cuántica](B90-C22.md) | 📝 ficha (por desarrollar) | B86, B92 |
-| [B90-C23 — Sesgo de dispositivos](B90-C23.md) | 📝 ficha (por desarrollar) | B86, B92 |
-| [B90-C24 — Modelos de adversario para QRNG](B90-C24.md) | 📝 ficha (por desarrollar) | B86, B92 |
-| [B90-C25 — Extractores de aleatoriedad](B90-C25.md) | 📝 ficha (por desarrollar) | B86, B92 |
-| [B90-C26 — Entropía mínima](B90-C26.md) | 📝 ficha (por desarrollar) | B86, B92 |
-| [B90-C27 — Pruebas de salud de fuentes](B90-C27.md) | 📝 ficha (por desarrollar) | B86, B92 |
-| [B90-C28 — Certificación de QRNG](B90-C28.md) | 📝 ficha (por desarrollar) | B86, B92 |
-| [B90-C29 — Generadores híbridos](B90-C29.md) | 📝 ficha (por desarrollar) | B86, B92 |
-| [B90-C30 — Comparación con CSPRNG](B90-C30.md) | 📝 ficha (por desarrollar) | B86, B92 |
-| [B90-C31 — Costos de hardware](B90-C31.md) | 📝 ficha (por desarrollar) | B86, B92 |
-| [B90-C32 — Errores de medición](B90-C32.md) | 📝 ficha (por desarrollar) | B86, B92 |
-| [B90-C33 — Riesgo criptográfico por Shor](B90-C33.md) | 📝 ficha (por desarrollar) | B86, B92 |
-| [B90-C34 — Migración poscuántica y criptoagilidad](B90-C34.md) | 📝 ficha (por desarrollar) | B86, B92 |
-| [B90-C35 — Limitaciones de inferir futuros sorteos](B90-C35.md) | 📝 ficha (por desarrollar) | B86, B92 |
-| [B90-C36 — Evaluación de afirmaciones comerciales](B90-C36.md) | 📝 ficha (por desarrollar) | B86, B92 |
+| [B90-C02 — Entropía física](B90-C02.md) | 📝 ficha (por desarrollar) | B86, B92 |
+| [B90-C03 — Extractores](B90-C03.md) | 📝 ficha (por desarrollar) | B86, B92 |
+| [B90-C04 — Pruebas de calidad](B90-C04.md) | 📝 ficha (por desarrollar) | B86, B92 |
+| [B90-C05 — Hardware](B90-C05.md) | 📝 ficha (por desarrollar) | B86, B92 |
+| [B90-C06 — Simuladores](B90-C06.md) | 📝 ficha (por desarrollar) | B86, B92 |
+| [B90-C07 — Mitigación de ruido](B90-C07.md) | 📝 ficha (por desarrollar) | B86, B92 |
+| [B90-C08 — Criptografía poscuántica](B90-C08.md) | 📝 ficha (por desarrollar) | B86, B92 |
+| [B90-C09 — Costos](B90-C09.md) | 📝 ficha (por desarrollar) | B86, B92 |
+| [B90-C10 — Límites predictivos](B90-C10.md) | 📝 ficha (por desarrollar) | B86, B92 |
+| [B90-C11 — Fuentes físicas de entropía](B90-C11.md) | 📝 ficha (por desarrollar) | B86, B92 |
+| [B90-C12 — Generación por medición cuántica](B90-C12.md) | 📝 ficha (por desarrollar) | B86, B92 |
+| [B90-C13 — Sesgo de dispositivos](B90-C13.md) | 📝 ficha (por desarrollar) | B86, B92 |
+| [B90-C14 — Modelos de adversario para QRNG](B90-C14.md) | 📝 ficha (por desarrollar) | B86, B92 |
+| [B90-C15 — Extractores de aleatoriedad](B90-C15.md) | 📝 ficha (por desarrollar) | B86, B92 |
+| [B90-C16 — Entropía mínima](B90-C16.md) | 📝 ficha (por desarrollar) | B86, B92 |
+| [B90-C17 — Pruebas de salud de fuentes](B90-C17.md) | 📝 ficha (por desarrollar) | B86, B92 |
+| [B90-C18 — Certificación de QRNG](B90-C18.md) | 📝 ficha (por desarrollar) | B86, B92 |
+| [B90-C19 — Generadores híbridos](B90-C19.md) | 📝 ficha (por desarrollar) | B86, B92 |
+| [B90-C20 — Comparación con CSPRNG](B90-C20.md) | 📝 ficha (por desarrollar) | B86, B92 |
+| [B90-C21 — Costos de hardware](B90-C21.md) | 📝 ficha (por desarrollar) | B86, B92 |
+| [B90-C22 — Errores de medición](B90-C22.md) | 📝 ficha (por desarrollar) | B86, B92 |
+| [B90-C23 — Riesgo criptográfico por Shor](B90-C23.md) | 📝 ficha (por desarrollar) | B86, B92 |
+| [B90-C24 — Migración poscuántica y criptoagilidad](B90-C24.md) | 📝 ficha (por desarrollar) | B86, B92 |
+| [B90-C25 — Limitaciones de inferir futuros sorteos](B90-C25.md) | 📝 ficha (por desarrollar) | B86, B92 |
+| [B90-C26 — Evaluación de afirmaciones comerciales](B90-C26.md) | 📝 ficha (por desarrollar) | B86, B92 |
 <!-- clases:fin -->
 
 ## Clase por clase
@@ -155,7 +155,7 @@ Un ejemplo breve: se envía un fotón contra un espejo semitransparente. Con igu
 
 Lo que más cuesta es separar la promesa de la teoría de la garantía del dispositivo. Un QRNG no es mágico: es un instrumento que hay que caracterizar. La clase conecta con Entropía física, que mide cuánta imprevisibilidad hay de verdad, y con Certificación de QRNG, que estudia cómo se comprueba la promesa.
 
-### B90-C03 — Entropía física
+### B90-C02 — Entropía física
 
 La pregunta es cuánta imprevisibilidad contiene una fuente real. La entropía es una medida de incertidumbre: cuantos más resultados igual de probables, mayor es. En un bit justo vale un bit; en un bit que sale uno el 70 % de las veces vale menos.
 
@@ -163,7 +163,7 @@ La idea central es que la entropía se mide sobre el modelo de la fuente, no sob
 
 Cuesta aceptar que unos bits de aspecto perfecto pueden venir de una fuente de entropía casi nula. La clase conecta hacia atrás con el cálculo de probabilidades y hacia delante con Entropía mínima, que es la medida prudente, y con Fuentes físicas de entropía, que describe candidatos concretos.
 
-### B90-C05 — Extractores
+### B90-C03 — Extractores
 
 La pregunta es qué se hace con una fuente real, que tiene sesgo y correlaciones, para obtener bits casi perfectos. Un extractor es un procedimiento que toma muchos bits de calidad mediocre y entrega menos bits de mucha mejor calidad. Es como destilar: se parte de un líquido turbio y se obtiene una cantidad menor de líquido limpio.
 
@@ -171,7 +171,7 @@ El ejemplo clásico es el de von Neumann: se leen los bits de dos en dos, se des
 
 Lo que cuesta es que los extractores prometen cosas solo bajo hipótesis. Si los bits no son independientes, el truco de von Neumann deja de ser fiable. La clase conecta con Extractores de aleatoriedad, su versión más general, y con Entropía mínima, que dice cuántos bits se pueden extraer como máximo.
 
-### B90-C07 — Pruebas de calidad
+### B90-C04 — Pruebas de calidad
 
 La pregunta es cómo comprobar si una tira de bits parece aleatoria. Una prueba estadística calcula una cantidad a partir de los bits y la compara con lo que se esperaría de bits perfectos. Si la diferencia es demasiado grande para ser casualidad, la prueba se considera fallida.
 
@@ -179,7 +179,7 @@ Un ejemplo sencillo es la prueba de frecuencia. En mil bits se espera que la mit
 
 Lo que más cuesta es entender que pasar las pruebas no demuestra aleatoriedad. Un generador determinista bien diseñado las pasa todas. Las pruebas detectan defectos, no certifican virtudes. La clase conecta con Pruebas de salud de fuentes, que vigilan la fuente en funcionamiento, y con Certificación de QRNG, donde las pruebas son solo una parte de un proceso más amplio.
 
-### B90-C09 — Hardware
+### B90-C05 — Hardware
 
 La pregunta es qué componentes físicos se usan realmente para generar aleatoriedad. Hay circuitos que amplifican ruido eléctrico, osciladores cuya fase fluctúa, detectores de fotones y chips dedicados que ya vienen en procesadores y teléfonos. La idea central es que todo hardware tiene una cadena: sensor, amplificador, convertidor y lógica.
 
@@ -187,7 +187,7 @@ Un ejemplo breve: un diodo polarizado produce una pequeña tensión fluctuante. 
 
 Cuesta recordar que el hardware envejece y que su temperatura, su alimentación y su entorno modifican el comportamiento. La clase conecta con Sesgo de dispositivos, que analiza esos defectos, y con Costos de hardware, que pone precio a la solución.
 
-### B90-C11 — Simuladores
+### B90-C06 — Simuladores
 
 La pregunta es qué se puede aprender simulando un dispositivo en lugar de construirlo. Un simulador es un programa que imita el comportamiento de un sistema físico. En este tema permite estudiar cómo se comportaría un QRNG con ciertos defectos, probar extractores y entrenarse con pruebas de calidad sin comprar nada.
 
@@ -195,7 +195,7 @@ Un ejemplo: se simula una fuente cuyos bits valen uno con probabilidad 0,7 y se 
 
 Lo que cuesta es distinguir una simulación de un resultado experimental. Un simulador clásico no genera aleatoriedad cuántica: usa un generador determinista que imita el aspecto del azar. Por eso sirve para comprender, nunca para certificar. La clase conecta con Mitigación de ruido y con Evaluación de afirmaciones comerciales, donde se exige distinguir qué es simulación y qué es medición.
 
-### B90-C13 — Mitigación de ruido
+### B90-C07 — Mitigación de ruido
 
 La pregunta es qué se hace con el ruido que estropea los aparatos cuánticos. El ruido es cualquier perturbación que desvía el resultado de lo ideal. En un QRNG, un poco de ruido clásico puede mezclarse con la señal cuántica y hacer que parte de la entropía sea predecible para un observador atento.
 
@@ -203,7 +203,7 @@ La idea central es que mitigar no es eliminar. Se puede reducir el ruido con mej
 
 Cuesta el optimismo de declarar la entropía ideal cuando se mide la real. La clase conecta con Errores de medición, que los cuantifica, y con Extractores, porque el extractor se dimensiona según la entropía que queda tras restar el ruido.
 
-### B90-C15 — Criptografía poscuántica
+### B90-C08 — Criptografía poscuántica
 
 La pregunta es qué algoritmos de cifrado y firma resisten a un ordenador cuántico. La criptografía poscuántica es la que corre en ordenadores normales, pero está diseñada para que ni siquiera un ordenador cuántico grande la rompa con los algoritmos que hoy se conocen. No requiere hardware cuántico.
 
@@ -211,7 +211,7 @@ La idea central es cambiar los problemas matemáticos difíciles en los que se a
 
 Cuesta distinguir entre criptografía poscuántica y criptografía cuántica. La clase conecta con Riesgo criptográfico por Shor, que explica la amenaza, y con Migración poscuántica y criptoagilidad, que explica cómo pasar de un mundo al otro.
 
-### B90-C17 — Costos
+### B90-C09 — Costos
 
 La pregunta es cuánto cuesta cada opción y si compensa. El coste no es solo el precio del aparato. Incluye el diseño, la certificación, la integración con el software, el mantenimiento y el riesgo de depender de un proveedor. La idea central es comparar siempre con la alternativa clásica, que suele costar casi cero.
 
@@ -219,7 +219,7 @@ Un ejemplo de análisis: un sistema necesita mil claves al día. El generador de
 
 Lo que cuesta es ver los costes ocultos. La clase conecta con Costos de hardware, que entra en detalle, y con Evaluación de afirmaciones comerciales, porque un coste no declarado es una de las señales de alarma más comunes.
 
-### B90-C19 — Límites predictivos
+### B90-C10 — Límites predictivos
 
 La pregunta es qué se puede y qué no se puede predecir con inteligencia artificial o con computación cuántica. La respuesta firme es que un proceso genuinamente aleatorio no se predice, por muy potente que sea la máquina. Predecir exige estructura, y un sorteo justo no la tiene.
 
@@ -227,7 +227,7 @@ La idea central es separar dos casos. Si el generador es defectuoso o determinis
 
 Cuesta resistir las historias de «patrones» que aparecen al mirar el pasado de un sorteo. La clase conecta con Limitaciones de inferir futuros sorteos, que profundiza, y con los bloques de estadística donde se explica el sesgo de ver patrones donde no los hay.
 
-### B90-C21 — Fuentes físicas de entropía
+### B90-C11 — Fuentes físicas de entropía
 
 La pregunta es qué fenómenos físicos sirven como fuente de imprevisibilidad. Los candidatos habituales son el ruido térmico de un circuito, las fluctuaciones de fase de osciladores, el tiempo de llegada de eventos, como los de una desintegración, y los resultados de medir fotones. La clase los compara con un mismo criterio: cuánta entropía aportan por lectura y cuánto cuesta aprovecharla.
 
@@ -235,7 +235,7 @@ La idea central es que cada fuente tiene un régimen de funcionamiento donde su 
 
 Cuesta aceptar que una misma fuente puede pasar de buena a mala sin avisar. Por eso la clase conecta con Pruebas de salud de fuentes, que la vigilan, y con Sesgo de dispositivos, donde se estudia cómo se degrada.
 
-### B90-C22 — Generación por medición cuántica
+### B90-C12 — Generación por medición cuántica
 
 La pregunta es cómo se convierte una medición cuántica en bits. El esquema básico prepara un sistema en un estado que, al medirse, da dos resultados igual de probables, y anota el resultado. La regla de la teoría que lo sustenta es que la medición da probabilidades, y esas probabilidades dependen del estado preparado.
 
@@ -243,7 +243,7 @@ La idea central es que la calidad de los bits depende de dos cosas: lo bien prep
 
 Lo que más cuesta es entender que «cuántico» no implica «perfecto». El origen del azar puede ser genuino y los bits finales, defectuosos. La clase conecta con QRNG, de la que es la versión técnica, y con Modelos de adversario para QRNG, que decide cuánta confianza se puede tener en esa preparación.
 
-### B90-C23 — Sesgo de dispositivos
+### B90-C13 — Sesgo de dispositivos
 
 La pregunta es cómo los defectos de un aparato desvían sus bits. El sesgo es una preferencia por un resultado. Puede venir de un umbral mal calibrado, de un detector más sensible que otro o de una deriva con la temperatura. A veces es una preferencia estable; a veces cambia con el tiempo.
 
@@ -251,7 +251,7 @@ La idea central es que el sesgo se mide y se acota, no se ignora. Un ejemplo con
 
 Cuesta distinguir sesgo constante, que un extractor corrige bien, de correlación entre bits, que es más difícil. La clase conecta con Hardware, de donde nace, y con Entropía mínima y Extractores, que lo corrigen.
 
-### B90-C24 — Modelos de adversario para QRNG
+### B90-C14 — Modelos de adversario para QRNG
 
 La pregunta es contra quién se supone que protege el generador. Un modelo de adversario describe qué sabe y qué puede hacer el enemigo. El enemigo ingenuo solo observa la salida. El enemigo fuerte conoce el diseño y quizá influye en el aparato. Otro enemigo, más sutil, es el fabricante.
 
@@ -259,7 +259,7 @@ La idea central es que la seguridad depende del modelo. Se distinguen tres nivel
 
 Cuesta aceptar que no existe una seguridad sin supuestos. La clase conecta con Certificación de QRNG, donde se verifica el modelo, y con la clase de Evaluación de afirmaciones comerciales, que exige saber qué modelo se promete.
 
-### B90-C25 — Extractores de aleatoriedad
+### B90-C15 — Extractores de aleatoriedad
 
 La pregunta es cómo se construye un extractor con garantías demostrables. Mientras la clase de Extractores presenta la idea, esta la formaliza. Un extractor con semilla es una función que combina los bits de la fuente con una pequeña cantidad de bits aleatorios públicos y entrega una salida cuya distancia a la perfección se puede acotar.
 
@@ -267,7 +267,7 @@ La idea central es el compromiso entre entrada, salida y error. Dada una cantida
 
 Lo que más cuesta es fiarse de la entropía de entrada: si se sobrestima, la garantía se rompe en silencio. La clase conecta con Entropía mínima y con Generadores híbridos.
 
-### B90-C26 — Entropía mínima
+### B90-C16 — Entropía mínima
 
 La pregunta es qué medida de entropía es la prudente para seguridad. La entropía de Shannon es un promedio y puede resultar optimista. La entropía mínima se fija en el resultado más probable: es menos el logaritmo de la probabilidad máxima. Mide lo difícil que es adivinar al primer intento.
 
@@ -275,7 +275,7 @@ La idea central es que, para un adversario que prueba la opción más probable, 
 
 Cuesta ver por qué un promedio no basta. La clase conecta con Entropía física, que presenta la entropía, y con Extractores de aleatoriedad y Pruebas de salud, que usan la mínima como referencia.
 
-### B90-C27 — Pruebas de salud de fuentes
+### B90-C17 — Pruebas de salud de fuentes
 
 La pregunta es cómo se vigila una fuente mientras funciona. Una prueba de salud es una comprobación continua y barata que detecta fallos graves, como una fuente que se queda pegada en un valor. No evalúa la entropía fina; detecta averías.
 
@@ -283,7 +283,7 @@ La idea central es que las pruebas de salud se diseñan para que, si la fuente f
 
 Cuesta recordar que las pruebas de salud no sustituyen a una buena fuente. Conecta con Pruebas de calidad y con Certificación de QRNG.
 
-### B90-C28 — Certificación de QRNG
+### B90-C18 — Certificación de QRNG
 
 La pregunta es quién y cómo garantiza que un QRNG hace lo que dice. La certificación es un proceso de evaluación independiente frente a un criterio publicado. Incluye revisar el diseño, medir la salida, auditar el software y documentar el modelo de adversario.
 
@@ -291,7 +291,7 @@ La idea central es que certificar no es probar con una batería de pruebas. Un c
 
 Lo que cuesta es leer un certificado: ¿qué cubre?, ¿qué excluye?, ¿hasta cuándo vale? La clase conecta con Modelos de adversario y con Evaluación de afirmaciones comerciales. Los nombres de normas concretas deben verificarse en la fuente original.
 
-### B90-C29 — Generadores híbridos
+### B90-C19 — Generadores híbridos
 
 La pregunta es por qué mezclar varias fuentes en un solo generador. Un generador híbrido combina entropía física con un generador determinista criptográfico, y a veces combina varias fuentes físicas. La mezcla está pensada para que el fallo de una pieza no destruya al conjunto.
 
@@ -299,7 +299,7 @@ La idea central es que combinar es prudente si se hace con las reglas adecuadas.
 
 Cuesta aceptar que mezclar fuentes que no son independientes no ofrece esa garantía. La clase conecta con Comparación con CSPRNG y con Extractores de aleatoriedad.
 
-### B90-C30 — Comparación con CSPRNG
+### B90-C20 — Comparación con CSPRNG
 
 La pregunta es si un QRNG mejora al generador criptográfico del sistema operativo. Un CSPRNG, generador pseudoaleatorio criptográficamente seguro, es un algoritmo que, a partir de una semilla impredecible, produce una secuencia que ningún adversario realista distingue del azar. Está en todos los sistemas.
 
@@ -307,7 +307,7 @@ La idea central es que la línea base es muy fuerte. Un ejemplo de análisis: si
 
 Cuesta rechazar la intuición de que lo físico siempre supera a lo algorítmico. La clase conecta con Generadores híbridos y con Costos de hardware.
 
-### B90-C31 — Costos de hardware
+### B90-C21 — Costos de hardware
 
 La pregunta es cuánto cuesta construir, integrar y mantener hardware aleatorio. La clase desglosa las partidas: componentes, diseño, validación, ciclo de vida, repuestos y la pieza invisible, que es el tiempo de ingeniería.
 
@@ -315,7 +315,7 @@ La idea central es calcular el coste total de propiedad y compararlo con el ries
 
 Cuesta separar el precio de lista del coste real. La clase conecta con Costos, que da el marco general, y con Evaluación de afirmaciones comerciales.
 
-### B90-C32 — Errores de medición
+### B90-C22 — Errores de medición
 
 La pregunta es qué tipos de error afectan a las mediciones y cómo se propagan. Hay errores aleatorios, que se compensan al repetir, y sistemáticos, que empujan siempre en el mismo sentido y no se compensan. Hay además errores de calibración y de lectura.
 
@@ -323,7 +323,7 @@ La idea central es que cada error reduce la entropía utilizable. Un ejemplo: un
 
 Cuesta que el error sistemático pase desapercibido, porque las pruebas estadísticas suaves no lo ven. La clase conecta con Mitigación de ruido y con Sesgo de dispositivos.
 
-### B90-C33 — Riesgo criptográfico por Shor
+### B90-C23 — Riesgo criptográfico por Shor
 
 La pregunta es qué amenaza plantea el algoritmo de Shor. Es un algoritmo cuántico que, en una máquina grande y con corrección de errores, factoriza enteros y calcula logaritmos discretos en tiempo razonable. Eso rompería sistemas como RSA y los de curva elíptica que hoy protegen casi toda la comunicación.
 
@@ -331,7 +331,7 @@ La idea central es separar teoría y realidad. La teoría dice que el algoritmo 
 
 Cuesta no caer ni en el pánico ni en la despreocupación. La clase conecta con Criptografía poscuántica y con Migración poscuántica y criptoagilidad.
 
-### B90-C34 — Migración poscuántica y criptoagilidad
+### B90-C24 — Migración poscuántica y criptoagilidad
 
 La pregunta es cómo se pasa de los algoritmos actuales a los resistentes sin romper nada. La criptoagilidad es la capacidad de un sistema para cambiar de algoritmo criptográfico con poco esfuerzo. Una migración empieza por un inventario: dónde se usa cifrado, qué algoritmos y con qué vida útil de los datos.
 
@@ -339,7 +339,7 @@ La idea central es priorizar. Los datos que deben seguir secretos muchos años s
 
 Cuesta porque lo difícil no es el algoritmo, sino encontrar todos los lugares donde se usa. La clase conecta con Riesgo por Shor y con Costos.
 
-### B90-C35 — Limitaciones de inferir futuros sorteos
+### B90-C25 — Limitaciones de inferir futuros sorteos
 
 La pregunta es si algún método, incluida la inteligencia artificial, puede inferir resultados futuros de un sorteo. Si el sorteo es justo y sus resultados son independientes, la respuesta es no. Lo que ocurrió antes no cambia la probabilidad de lo que ocurrirá.
 
@@ -347,7 +347,7 @@ La idea central es que un modelo puede ajustarse a cualquier historial, y que aj
 
 Cuesta porque nuestra mente busca patrones. La clase conecta con Límites predictivos y con los bloques de estadística sobre sobreajuste.
 
-### B90-C36 — Evaluación de afirmaciones comerciales
+### B90-C26 — Evaluación de afirmaciones comerciales
 
 La pregunta es cómo leer críticamente lo que anuncia un fabricante. Una afirmación comercial es una frase de venta; no es un resultado verificado. La clase propone una lista de preguntas: ¿qué modelo de adversario?, ¿qué pruebas independientes?, ¿qué línea base?, ¿qué coste total?, ¿qué versión y qué fecha?
 

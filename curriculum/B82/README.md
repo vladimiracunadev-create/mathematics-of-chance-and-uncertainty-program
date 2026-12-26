@@ -111,32 +111,32 @@ Para leerla, piensa en un ejemplo cotidiano. Demostrar «si llueve entonces el s
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
 | [B82-C01 — AlphaProof](B82-C01.md) | 📝 ficha (por desarrollar) | B05, B10, B81 |
-| [B82-C03 — Lean](B82-C03.md) | 📝 ficha (por desarrollar) | B05, B10, B81 |
-| [B82-C05 — Tácticas](B82-C05.md) | 📝 ficha (por desarrollar) | B05, B10, B81 |
-| [B82-C07 — Tipos](B82-C07.md) | 📝 ficha (por desarrollar) | B05, B10, B81 |
-| [B82-C09 — Lemas](B82-C09.md) | 📝 ficha (por desarrollar) | B05, B10, B81 |
-| [B82-C11 — Certificados](B82-C11.md) | 📝 ficha (por desarrollar) | B05, B10, B81 |
-| [B82-C13 — Contraejemplos](B82-C13.md) | 📝 ficha (por desarrollar) | B05, B10, B81 |
-| [B82-C15 — Pruebas automatizadas](B82-C15.md) | 📝 ficha (por desarrollar) | B05, B10, B81 |
-| [B82-C17 — Límites de LLM](B82-C17.md) | 📝 ficha (por desarrollar) | B05, B10, B81 |
-| [B82-C19 — Revisión formal](B82-C19.md) | 📝 ficha (por desarrollar) | B05, B10, B81 |
-| [B82-C21 — Sintaxis y semántica formal](B82-C21.md) | 📝 ficha (por desarrollar) | B05, B10, B81 |
-| [B82-C22 — Tipos dependientes y proposiciones](B82-C22.md) | 📝 ficha (por desarrollar) | B05, B10, B81 |
-| [B82-C23 — Correspondencia Curry-Howard](B82-C23.md) | 📝 ficha (por desarrollar) | B05, B10, B81 |
-| [B82-C24 — Tácticas de Lean](B82-C24.md) | 📝 ficha (por desarrollar) | B05, B10, B81 |
-| [B82-C25 — Lemas y bibliotecas](B82-C25.md) | 📝 ficha (por desarrollar) | B05, B10, B81 |
-| [B82-C26 — Construcción de pruebas elementales](B82-C26.md) | 📝 ficha (por desarrollar) | B05, B10, B81 |
-| [B82-C27 — Inducción formal](B82-C27.md) | 📝 ficha (por desarrollar) | B05, B10, B81 |
-| [B82-C28 — Reescritura y simplificación](B82-C28.md) | 📝 ficha (por desarrollar) | B05, B10, B81 |
-| [B82-C29 — Demostración asistida por SMT](B82-C29.md) | 📝 ficha (por desarrollar) | B05, B10, B81 |
-| [B82-C30 — Certificados de solvers](B82-C30.md) | 📝 ficha (por desarrollar) | B05, B10, B81 |
-| [B82-C31 — Extracción y validación de contraejemplos](B82-C31.md) | 📝 ficha (por desarrollar) | B05, B10, B81 |
-| [B82-C32 — AlphaProof y evidencia científica](B82-C32.md) | 📝 ficha (por desarrollar) | B05, B10, B81 |
-| [B82-C33 — Verificación de hipótesis de LLM](B82-C33.md) | 📝 ficha (por desarrollar) | B05, B10, B81 |
-| [B82-C34 — Axiomas y consistencia](B82-C34.md) | 📝 ficha (por desarrollar) | B05, B10, B81 |
-| [B82-C35 — Teoremas falsos por formalización incorrecta](B82-C35.md) | 📝 ficha (por desarrollar) | B05, B10, B81 |
-| [B82-C36 — Límites de decidibilidad e incompletitud](B82-C36.md) | 📝 ficha (por desarrollar) | B05, B10, B81 |
-| [B82-C37 — Integración de pruebas en CI](B82-C37.md) | 📝 ficha (por desarrollar) | B05, B10, B81 |
+| [B82-C02 — Lean](B82-C02.md) | 📝 ficha (por desarrollar) | B05, B10, B81 |
+| [B82-C03 — Tácticas](B82-C03.md) | 📝 ficha (por desarrollar) | B05, B10, B81 |
+| [B82-C04 — Tipos](B82-C04.md) | 📝 ficha (por desarrollar) | B05, B10, B81 |
+| [B82-C05 — Lemas](B82-C05.md) | 📝 ficha (por desarrollar) | B05, B10, B81 |
+| [B82-C06 — Certificados](B82-C06.md) | 📝 ficha (por desarrollar) | B05, B10, B81 |
+| [B82-C07 — Contraejemplos](B82-C07.md) | 📝 ficha (por desarrollar) | B05, B10, B81 |
+| [B82-C08 — Pruebas automatizadas](B82-C08.md) | 📝 ficha (por desarrollar) | B05, B10, B81 |
+| [B82-C09 — Límites de LLM](B82-C09.md) | 📝 ficha (por desarrollar) | B05, B10, B81 |
+| [B82-C10 — Revisión formal](B82-C10.md) | 📝 ficha (por desarrollar) | B05, B10, B81 |
+| [B82-C11 — Sintaxis y semántica formal](B82-C11.md) | 📝 ficha (por desarrollar) | B05, B10, B81 |
+| [B82-C12 — Tipos dependientes y proposiciones](B82-C12.md) | 📝 ficha (por desarrollar) | B05, B10, B81 |
+| [B82-C13 — Correspondencia Curry-Howard](B82-C13.md) | 📝 ficha (por desarrollar) | B05, B10, B81 |
+| [B82-C14 — Tácticas de Lean](B82-C14.md) | 📝 ficha (por desarrollar) | B05, B10, B81 |
+| [B82-C15 — Lemas y bibliotecas](B82-C15.md) | 📝 ficha (por desarrollar) | B05, B10, B81 |
+| [B82-C16 — Construcción de pruebas elementales](B82-C16.md) | 📝 ficha (por desarrollar) | B05, B10, B81 |
+| [B82-C17 — Inducción formal](B82-C17.md) | 📝 ficha (por desarrollar) | B05, B10, B81 |
+| [B82-C18 — Reescritura y simplificación](B82-C18.md) | 📝 ficha (por desarrollar) | B05, B10, B81 |
+| [B82-C19 — Demostración asistida por SMT](B82-C19.md) | 📝 ficha (por desarrollar) | B05, B10, B81 |
+| [B82-C20 — Certificados de solvers](B82-C20.md) | 📝 ficha (por desarrollar) | B05, B10, B81 |
+| [B82-C21 — Extracción y validación de contraejemplos](B82-C21.md) | 📝 ficha (por desarrollar) | B05, B10, B81 |
+| [B82-C22 — AlphaProof y evidencia científica](B82-C22.md) | 📝 ficha (por desarrollar) | B05, B10, B81 |
+| [B82-C23 — Verificación de hipótesis de LLM](B82-C23.md) | 📝 ficha (por desarrollar) | B05, B10, B81 |
+| [B82-C24 — Axiomas y consistencia](B82-C24.md) | 📝 ficha (por desarrollar) | B05, B10, B81 |
+| [B82-C25 — Teoremas falsos por formalización incorrecta](B82-C25.md) | 📝 ficha (por desarrollar) | B05, B10, B81 |
+| [B82-C26 — Límites de decidibilidad e incompletitud](B82-C26.md) | 📝 ficha (por desarrollar) | B05, B10, B81 |
+| [B82-C27 — Integración de pruebas en CI](B82-C27.md) | 📝 ficha (por desarrollar) | B05, B10, B81 |
 <!-- clases:fin -->
 
 ## Clase por clase
@@ -147,107 +147,107 @@ Cada descripción sigue el mismo guion: la pregunta que responde la clase, su id
 
 La pregunta es qué significa que un sistema de inteligencia artificial «demuestre» un teorema. La idea central es que AlphaProof, según lo comunicado por DeepMind, combina un modelo que propone pasos con un verificador formal, Lean, que acepta o rechaza cada uno. Por eso no basta con que la prueba suene bien: tiene que compilar. Un ejemplo sencillo sirve de brújula. Un modelo puede proponer «aplica inducción sobre n», y el verificador decide si eso deja los objetivos correctos. Lo que cuesta es separar el anuncio de los hechos: cifras, problemas resueltos y condiciones de la prueba deben leerse en la fuente primaria, y aquí se tratan como consulta en línea no verificada. Conecta con Lean, con pruebas automatizadas y con AlphaProof y evidencia científica.
 
-### B82-C03 — Lean
+### B82-C02 — Lean
 
 La pregunta es qué es Lean y por qué sirve para razonar. Lean es un lenguaje de programación y, a la vez, un asistente de pruebas: un entorno donde enunciados y demostraciones son código que se compila. La idea central es que si la demostración compila, el núcleo del sistema ha comprobado cada paso. Un ejemplo breve: el enunciado de que sumar cero a un número natural lo deja igual se escribe como un teorema y se cierra con una prueba corta. Lo difícil al principio es la sintaxis y leer los mensajes de error, que parecen crípticos. Conecta con Tácticas, con Tipos y con la clase de tácticas de Lean de la segunda fase.
 
-### B82-C05 — Tácticas
+### B82-C03 — Tácticas
 
 La pregunta es cómo se construye una prueba sin escribir cada término a mano. Una táctica es una instrucción que transforma el objetivo pendiente en objetivos más simples. La idea central es trabajar hacia atrás: partes de lo que quieres demostrar y lo descompones. Un ejemplo: para probar «p y q», la táctica de constructor deja dos objetivos, uno para p y otro para q. Lo que suele costar es saber qué táctica elegir y entender el estado de la prueba tras aplicarla. Conecta con Lean, con Lemas, con Reescritura y simplificación y con Demostración asistida por SMT, que automatizan tramos enteros.
 
-### B82-C07 — Tipos
+### B82-C04 — Tipos
 
 La pregunta es qué es un tipo y por qué importa en matemáticas. Un tipo clasifica objetos: los números naturales, las listas, las funciones de un conjunto en otro. La idea central es que el verificador rechaza lo que no encaja, igual que no se puede sumar una lista con una fecha. Un ejemplo: una función de naturales a naturales tiene un tipo que dice qué recibe y qué devuelve. Lo que cuesta es abandonar la intuición de conjuntos, donde un objeto puede pertenecer a muchos conjuntos, y aceptar que en la teoría de tipos cada objeto tiene un tipo canónico. Conecta con Tipos dependientes y con Curry-Howard, donde los tipos también expresan proposiciones.
 
-### B82-C09 — Lemas
+### B82-C05 — Lemas
 
 La pregunta es cómo se divide una demostración grande en piezas manejables. Un lema es un resultado auxiliar que se demuestra aparte y se reutiliza. La idea central es la misma que en programación: no repetir código, nombrar lo que se repite. Un ejemplo: para probar una propiedad de las listas ordenadas, primero se prueba un lema sobre insertar un elemento. Lo que cuesta es decidir cuándo conviene extraer un lema y con qué enunciado exacto, porque un lema mal planteado no se puede aplicar. Conecta con Tácticas, con Lemas y bibliotecas de la segunda fase y con Construcción de pruebas elementales.
 
-### B82-C11 — Certificados
+### B82-C06 — Certificados
 
 La pregunta es cómo comprobar con poco esfuerzo algo que costó mucho encontrar. Un certificado es un objeto pequeño que acompaña a una respuesta y permite verificarla con rapidez. La idea central es la asimetría entre buscar y comprobar. Un ejemplo: si alguien afirma que un número es compuesto, basta que entregue un divisor, y comprobarlo es una división. Lo que cuesta es entender qué certifica exactamente y qué sigue siendo confianza ciega, por ejemplo en el programa que comprueba el certificado. Conecta con Complejidad discreta de B10, con Certificados de solvers y con Contraejemplos, que son certificados de falsedad.
 
-### B82-C13 — Contraejemplos
+### B82-C07 — Contraejemplos
 
 La pregunta es cómo se refuta una afirmación universal. Un contraejemplo es un caso concreto que cumple las hipótesis y viola la conclusión. La idea central es que un solo caso basta para derribar un «para todo». Un ejemplo clásico: la expresión n al cuadrado más n más cuarenta y uno da primos para los valores de n de 0 a 39, pero falla en n igual a 40, porque da 1681, que es 41 por 41. Lo que cuesta es buscar con método y no confiar en que «hasta ahora funcionó». Conecta con Extracción y validación de contraejemplos y con Teoremas falsos por formalización incorrecta.
 
-### B82-C15 — Pruebas automatizadas
+### B82-C08 — Pruebas automatizadas
 
 La pregunta es qué parte de una demostración puede encontrar una máquina sin ayuda. Hay procedimientos de decisión para ciertas teorías, como la aritmética lineal, y hay búsqueda guiada por heurísticas o por modelos para el resto. La idea central es que automatizar la búsqueda no obliga a confiar en ella, siempre que el resultado se verifique. Un ejemplo: una táctica que cierra desigualdades lineales entre enteros. Lo que cuesta es entender por qué una táctica falla y qué le falta. Conecta con AlphaProof, con Demostración asistida por SMT y con Integración de pruebas en CI.
 
-### B82-C17 — Límites de LLM
+### B82-C09 — Límites de LLM
 
 La pregunta es qué no pueden hacer de forma fiable los modelos de lenguaje al razonar. Un modelo genera texto probable, no deriva con garantías. La idea central es que su salida puede contener pasos que parecen válidos y no lo son, y que su confianza aparente no es una medida de corrección. Un ejemplo: pedirle una cuenta larga y recibir un resultado limpio pero equivocado en un dígito. Lo que cuesta es no sobrecorregir: los modelos también ayudan, sobre todo proponiendo pasos que luego se verifican. Conecta con Verificación de hipótesis de LLM, con Revisión formal y con AlphaProof.
 
-### B82-C19 — Revisión formal
+### B82-C10 — Revisión formal
 
 La pregunta es qué hay que mirar cuando una prueba ya compila. La idea central es que una prueba aceptada puede probar algo distinto de lo que se quería. La revisión se centra en tres cosas: el enunciado formal, las definiciones usadas y los axiomas adicionales. Un ejemplo: comprobar que una definición de «primo» incluye que el número sea mayor que uno. Lo que cuesta es hacer esa lectura crítica con la misma atención que se pone al buscar la prueba. Conecta con Axiomas y consistencia, con Teoremas falsos por formalización incorrecta y con Integración de pruebas en CI.
 
-### B82-C21 — Sintaxis y semántica formal
+### B82-C11 — Sintaxis y semántica formal
 
 La pregunta es qué distingue la forma de una expresión de su significado. La sintaxis dice qué cadenas de símbolos están bien formadas. La semántica dice qué significan o cuándo son verdaderas. La idea central es que una prueba formal opera sobre la forma, mientras que la verdad se define sobre el significado, y que la corrección de un sistema consiste en que ambas coinciden. Un ejemplo: en lógica proposicional, la fórmula p y no p se rechaza por su forma de contradicción y por su tabla de verdad. Cuesta mantener separados los dos planos. Conecta con Axiomas y consistencia y con Límites de decidibilidad.
 
-### B82-C22 — Tipos dependientes y proposiciones
+### B82-C12 — Tipos dependientes y proposiciones
 
 La pregunta es qué ocurre cuando un tipo puede depender de un valor. Un ejemplo es el tipo de los vectores de longitud n, que cambia con n. La idea central es que, si los tipos pueden depender de valores, también pueden expresar afirmaciones: «n es par» se vuelve un tipo, y tener un valor de ese tipo es tener una prueba. Cuesta aceptar que un tipo pueda ser una afirmación y no solo una colección. Conecta con Tipos, con Curry-Howard y con Construcción de pruebas elementales, donde se ve que las afirmaciones se construyen como se construye cualquier objeto.
 
-### B82-C23 — Correspondencia Curry-Howard
+### B82-C13 — Correspondencia Curry-Howard
 
 La pregunta es por qué las pruebas se parecen tanto a los programas. La correspondencia dice que las proposiciones son tipos y las pruebas son programas de ese tipo. La idea central está en la segunda figura del bloque: una implicación es una función, una conjunción es un par y una disyunción es una suma. Un ejemplo: la prueba de que «A y B» implica «B y A» es el programa que intercambia las dos componentes de un par. Cuesta porque exige pensar con dos vocabularios a la vez. Conecta con Tipos dependientes, con Lean y con Tácticas de Lean.
 
-### B82-C24 — Tácticas de Lean
+### B82-C14 — Tácticas de Lean
 
 La pregunta es cuáles son las tácticas de uso diario y cómo se combinan. Se estudian las que introducen hipótesis, separan casos, aplican lemas, reescriben y cierran objetivos. La idea central es que una buena prueba en tácticas se lee como un guion: cada línea tiene un propósito visible. Un ejemplo: una prueba que introduce dos hipótesis, separa un «y» en dos partes y cierra cada una con una regla conocida. Lo que cuesta es leer el estado de la prueba tras cada paso. Conecta con Tácticas de la primera fase, con Lemas y bibliotecas y con Reescritura y simplificación.
 
-### B82-C25 — Lemas y bibliotecas
+### B82-C15 — Lemas y bibliotecas
 
 La pregunta es cómo aprovechar lo que otras personas ya han formalizado. Una biblioteca es una colección de definiciones y lemas organizada para reutilizarse. La idea central es que buena parte de formalizar consiste en encontrar el lema correcto y ajustar su forma, más que en demostrar desde cero. Un ejemplo: antes de probar que una suma es conmutativa, se busca si la biblioteca ya la incluye. Lo que cuesta es navegar nombres y convenciones. Conecta con Lemas, con Construcción de pruebas elementales y con Integración de pruebas en CI, porque las dependencias deben fijarse por versión.
 
-### B82-C26 — Construcción de pruebas elementales
+### B82-C16 — Construcción de pruebas elementales
 
 La pregunta es cómo se pasa de una demostración en papel a una formal. Se parte de pruebas cortas: propiedades de la lógica, de los naturales y de los conjuntos. La idea central es traducir cada paso informal en una táctica o en un lema, y detectar los pasos que el papel «se saltaba». Un ejemplo: probar que la suma de dos números pares es par obliga a escribir qué significa ser par. Lo que cuesta es la cantidad de detalle que la intuición omite. Conecta con Lemas y bibliotecas, con Inducción formal y con Revisión formal.
 
-### B82-C27 — Inducción formal
+### B82-C17 — Inducción formal
 
 La pregunta es cómo se justifica la inducción dentro de un sistema formal. En Lean, un tipo inductivo como los naturales viene con su principio de inducción: para probar algo de todos los naturales basta probarlo para el cero y probar que si vale para n vale para n más uno. La idea central es que la inducción no es un truco aparte, sino la consecuencia de cómo se define el tipo. Un ejemplo: la suma de los n primeros números impares es n al cuadrado, comprobada por código hasta 499 y demostrada por inducción. Conecta con Reescritura y con Pruebas elementales.
 
-### B82-C28 — Reescritura y simplificación
+### B82-C18 — Reescritura y simplificación
 
 La pregunta es cómo sustituir expresiones equivalentes de forma ordenada. Reescribir es aplicar una igualdad conocida para cambiar una parte de la expresión. Simplificar es hacerlo con un conjunto de reglas hasta que no queden cambios posibles. La idea central es que la igualdad permite cambiar «iguales por iguales», pero la dirección importa para que el proceso termine. Un ejemplo: reescribir cero más n como n con un lema de la biblioteca. Cuesta detectar bucles y saber cuándo una regla no debería ser automática. Conecta con Tácticas de Lean y con Inducción formal.
 
-### B82-C29 — Demostración asistida por SMT
+### B82-C19 — Demostración asistida por SMT
 
 La pregunta es cómo usar un solver de satisfacibilidad módulo teorías. Un solver SMT decide si una fórmula con aritmética, vectores de bits u otras teorías admite una asignación que la haga verdadera. La idea central es probar un teorema pidiendo al solver que busque un caso donde falle: si no existe, el teorema vale. Un ejemplo: comprobar que dos expresiones enteras son equivalentes para todos los valores de entrada. Lo que cuesta es traducir bien el problema y entender un resultado «desconocido». Conecta con Pruebas automatizadas y con Certificados de solvers.
 
-### B82-C30 — Certificados de solvers
+### B82-C20 — Certificados de solvers
 
 La pregunta es cómo desconfiar menos de un solver. Los solvers son programas grandes y pueden tener errores. La idea central es que, cuando responden «insatisfacible» o «satisfacible», pueden entregar un testigo que otro programa más simple valida. Un ejemplo: una asignación que satisface cada cláusula se comprueba en tiempo lineal, y una refutación se comprueba paso a paso. Cuesta entender qué formato de certificado usa cada herramienta y qué parte del proceso queda fuera de la comprobación. Conecta con Certificados, con Demostración asistida por SMT y con Revisión formal.
 
-### B82-C31 — Extracción y validación de contraejemplos
+### B82-C21 — Extracción y validación de contraejemplos
 
 La pregunta es cómo convertir el fallo de un solver en un caso comprensible. Cuando una fórmula no se cumple, el solver suele entregar un modelo, es decir, valores concretos que la violan. La idea central es extraer ese modelo, traducirlo al problema original y comprobarlo con otro método. Un ejemplo: una desigualdad aparentemente cierta falla en un caso límite, como n igual a cero. Cuesta distinguir un contraejemplo real de uno producido por una formalización errónea. Conecta con Contraejemplos, con Certificados de solvers y con Teoremas falsos por formalización incorrecta.
 
-### B82-C32 — AlphaProof y evidencia científica
+### B82-C22 — AlphaProof y evidencia científica
 
 La pregunta es cómo leer críticamente el anuncio de un sistema que resuelve problemas. La idea central es separar cuatro niveles: la teoría que lo sustenta, la simulación o la evaluación interna, el resultado experimental con condiciones publicadas y la afirmación comercial o de divulgación. Un ejemplo: ante la frase «resolvió problemas de olimpiada», se pregunta cuántos, con qué tiempo, con qué traducción del enunciado y con qué recursos. Cuesta resistir el relato épico. No se afirma aquí ninguna cifra sin verificar. Conecta con AlphaProof, con Límites de LLM y con Revisión formal.
 
-### B82-C33 — Verificación de hipótesis de LLM
+### B82-C23 — Verificación de hipótesis de LLM
 
 La pregunta es qué hacer con una conjetura propuesta por un modelo. La idea central es tratarla como una hipótesis: primero se busca un contraejemplo, luego se formaliza y solo entonces se intenta probar. Un ejemplo: un modelo sugiere que cierta fórmula da siempre un número primo, y una búsqueda ordenada la refuta en un caso pequeño. Cuesta mantener la disciplina de verificar incluso lo que parece obvio. Se compara siempre con una línea base clásica, por ejemplo una búsqueda exhaustiva o una prueba hecha a mano. Conecta con Límites de LLM, con Contraejemplos y con Extracción de contraejemplos.
 
-### B82-C34 — Axiomas y consistencia
+### B82-C24 — Axiomas y consistencia
 
 La pregunta es sobre qué se apoya todo el edificio. Un axioma es una afirmación que se acepta sin demostrar, y un sistema es consistente si no permite demostrar una contradicción. La idea central es que añadir un axioma sin cuidado puede volver inútil el sistema, porque de una contradicción se sigue cualquier cosa. Un ejemplo: declarar un axioma falso hace que cualquier teorema «se pruebe». Cuesta aceptar que la consistencia de un sistema potente no se puede demostrar desde dentro. Conecta con Límites de decidibilidad e incompletitud, con Revisión formal y con Teoremas falsos.
 
-### B82-C35 — Teoremas falsos por formalización incorrecta
+### B82-C25 — Teoremas falsos por formalización incorrecta
 
 La pregunta es cómo puede una prueba válida demostrar algo que no es lo que se pretendía. La idea central es que el verificador comprueba el enunciado formal, y ese enunciado puede traducir mal el original. Un ejemplo muy sencillo: en los naturales con división entera, «n dividido entre dos, multiplicado por dos, es igual a n» es falso para n igual a tres, porque da dos. Cuesta detectarlo porque la prueba, si existe, es correcta. Conecta con Revisión formal, con Axiomas y consistencia y con Extracción de contraejemplos.
 
-### B82-C36 — Límites de decidibilidad e incompletitud
+### B82-C26 — Límites de decidibilidad e incompletitud
 
 La pregunta es qué problemas ningún algoritmo puede resolver en general. Un problema es decidible si existe un procedimiento que siempre termina con la respuesta correcta. La idea central es que hay problemas indecidibles, y que los sistemas formales suficientemente potentes tienen enunciados verdaderos que no pueden demostrar. Un ejemplo clásico es el problema de la parada: no existe un programa que decida, para cualquier programa y entrada, si termina. Cuesta no extraer conclusiones exageradas, como que «las matemáticas son inconsistentes». Conecta con Axiomas y consistencia y con Pruebas automatizadas.
 
-### B82-C37 — Integración de pruebas en CI
+### B82-C27 — Integración de pruebas en CI
 
 La pregunta es cómo conseguir que una prueba siga siendo válida cuando el proyecto cambia. La integración continua ejecuta comprobaciones automáticas en cada cambio. La idea central es tratar las demostraciones como código: se compilan, se versionan y se rechazan si fallan. Un ejemplo: un cambio en una definición rompe tres teoremas, y el sistema lo señala antes de aceptar el cambio. Cuesta fijar versiones de herramientas y bibliotecas para que el resultado sea reproducible. Conecta con Lemas y bibliotecas, con Certificados de solvers y con Revisión formal.
 

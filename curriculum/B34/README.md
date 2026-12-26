@@ -108,7 +108,7 @@ La primera figura es un mapa visual de las veinticuatro clases, ordenadas tal co
 
 ![Mapa de las veinticuatro clases del bloque en dos fases](../../assets/diagrams/B34/01-mapa-de-clases.svg)
 
-Fíjate en un detalle del mapa. Los números de la primera fase van de dos en dos: C01, C03, C05 y así hasta C19. Eso no significa que falten clases. Es una huella de que el temario se reordenó y cada clase de esa fase agrupa dos fichas antiguas, de ahí que cada una guarde dos identificadores heredados. La segunda fase usa numeración consecutiva, de C21 a C34.
+Las clases se numeran de forma consecutiva, de C01 a C24, en el mismo orden en que se estudian.
 
 La segunda figura resume la idea más importante de todo el bloque: la utilidad cóncava. Es una curva que sube cada vez más despacio. Cuanto más dinero tienes, menos te aporta un euro adicional. Esa forma de la curva es la que explica por qué una persona puede preferir veinticinco euros seguros a una lotería que en promedio da cincuenta. La figura se explica en detalle más adelante, en el ejemplo uno.
 
@@ -128,29 +128,29 @@ Esta tabla la genera automáticamente el proyecto a partir de la lista oficial d
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
 | [B34-C01 — Pérdidas](B34-C01.md) | 📝 ficha (por desarrollar) | B18, B24, B31 |
-| [B34-C03 — Utilidad esperada](B34-C03.md) | 📝 ficha (por desarrollar) | B18, B24, B31 |
-| [B34-C05 — Aversión al riesgo](B34-C05.md) | 📝 ficha (por desarrollar) | B18, B24, B31 |
-| [B34-C07 — Criterio minimax](B34-C07.md) | 📝 ficha (por desarrollar) | B18, B24, B31 |
-| [B34-C09 — Regret](B34-C09.md) | 📝 ficha (por desarrollar) | B18, B24, B31 |
-| [B34-C11 — Decisión bayesiana](B34-C11.md) | 📝 ficha (por desarrollar) | B18, B24, B31 |
-| [B34-C13 — Valor de información](B34-C13.md) | 📝 ficha (por desarrollar) | B18, B24, B31 |
-| [B34-C15 — Frontera eficiente](B34-C15.md) | 📝 ficha (por desarrollar) | B18, B24, B31 |
-| [B34-C17 — Robustez](B34-C17.md) | 📝 ficha (por desarrollar) | B18, B24, B31 |
-| [B34-C19 — Riesgo de ruina](B34-C19.md) | 📝 ficha (por desarrollar) | B18, B24, B31 |
-| [B34-C21 — Matrices de decisión](B34-C21.md) | 📝 ficha (por desarrollar) | B18, B24, B31 |
-| [B34-C22 — Funciones de pérdida asimétricas](B34-C22.md) | 📝 ficha (por desarrollar) | B18, B24, B31 |
-| [B34-C23 — Utilidad logarítmica y límites](B34-C23.md) | 📝 ficha (por desarrollar) | B18, B24, B31 |
-| [B34-C24 — Dominancia estocástica](B34-C24.md) | 📝 ficha (por desarrollar) | B18, B24, B31 |
-| [B34-C25 — Equivalente cierto](B34-C25.md) | 📝 ficha (por desarrollar) | B18, B24, B31 |
-| [B34-C26 — Decisiones secuenciales](B34-C26.md) | 📝 ficha (por desarrollar) | B18, B24, B31 |
-| [B34-C27 — Valor esperado de información perfecta](B34-C27.md) | 📝 ficha (por desarrollar) | B18, B24, B31 |
-| [B34-C28 — Ambigüedad y probabilidades imprecisas](B34-C28.md) | 📝 ficha (por desarrollar) | B18, B24, B31 |
-| [B34-C29 — Optimización robusta por escenarios](B34-C29.md) | 📝 ficha (por desarrollar) | B18, B24, B31 |
-| [B34-C30 — Arrepentimiento máximo](B34-C30.md) | 📝 ficha (por desarrollar) | B18, B24, B31 |
-| [B34-C31 — Riesgo de cola y utilidad](B34-C31.md) | 📝 ficha (por desarrollar) | B18, B24, B31 |
-| [B34-C32 — Criterio de Kelly como objeto matemático y límites](B34-C32.md) | 📝 ficha (por desarrollar) | B18, B24, B31 |
-| [B34-C33 — Riesgo de ruina con dependencia](B34-C33.md) | 📝 ficha (por desarrollar) | B18, B24, B31 |
-| [B34-C34 — Decisiones reversibles y valor de esperar](B34-C34.md) | 📝 ficha (por desarrollar) | B18, B24, B31 |
+| [B34-C02 — Utilidad esperada](B34-C02.md) | 📝 ficha (por desarrollar) | B18, B24, B31 |
+| [B34-C03 — Aversión al riesgo](B34-C03.md) | 📝 ficha (por desarrollar) | B18, B24, B31 |
+| [B34-C04 — Criterio minimax](B34-C04.md) | 📝 ficha (por desarrollar) | B18, B24, B31 |
+| [B34-C05 — Regret](B34-C05.md) | 📝 ficha (por desarrollar) | B18, B24, B31 |
+| [B34-C06 — Decisión bayesiana](B34-C06.md) | 📝 ficha (por desarrollar) | B18, B24, B31 |
+| [B34-C07 — Valor de información](B34-C07.md) | 📝 ficha (por desarrollar) | B18, B24, B31 |
+| [B34-C08 — Frontera eficiente](B34-C08.md) | 📝 ficha (por desarrollar) | B18, B24, B31 |
+| [B34-C09 — Robustez](B34-C09.md) | 📝 ficha (por desarrollar) | B18, B24, B31 |
+| [B34-C10 — Riesgo de ruina](B34-C10.md) | 📝 ficha (por desarrollar) | B18, B24, B31 |
+| [B34-C11 — Matrices de decisión](B34-C11.md) | 📝 ficha (por desarrollar) | B18, B24, B31 |
+| [B34-C12 — Funciones de pérdida asimétricas](B34-C12.md) | 📝 ficha (por desarrollar) | B18, B24, B31 |
+| [B34-C13 — Utilidad logarítmica y límites](B34-C13.md) | 📝 ficha (por desarrollar) | B18, B24, B31 |
+| [B34-C14 — Dominancia estocástica](B34-C14.md) | 📝 ficha (por desarrollar) | B18, B24, B31 |
+| [B34-C15 — Equivalente cierto](B34-C15.md) | 📝 ficha (por desarrollar) | B18, B24, B31 |
+| [B34-C16 — Decisiones secuenciales](B34-C16.md) | 📝 ficha (por desarrollar) | B18, B24, B31 |
+| [B34-C17 — Valor esperado de información perfecta](B34-C17.md) | 📝 ficha (por desarrollar) | B18, B24, B31 |
+| [B34-C18 — Ambigüedad y probabilidades imprecisas](B34-C18.md) | 📝 ficha (por desarrollar) | B18, B24, B31 |
+| [B34-C19 — Optimización robusta por escenarios](B34-C19.md) | 📝 ficha (por desarrollar) | B18, B24, B31 |
+| [B34-C20 — Arrepentimiento máximo](B34-C20.md) | 📝 ficha (por desarrollar) | B18, B24, B31 |
+| [B34-C21 — Riesgo de cola y utilidad](B34-C21.md) | 📝 ficha (por desarrollar) | B18, B24, B31 |
+| [B34-C22 — Criterio de Kelly como objeto matemático y límites](B34-C22.md) | 📝 ficha (por desarrollar) | B18, B24, B31 |
+| [B34-C23 — Riesgo de ruina con dependencia](B34-C23.md) | 📝 ficha (por desarrollar) | B18, B24, B31 |
+| [B34-C24 — Decisiones reversibles y valor de esperar](B34-C24.md) | 📝 ficha (por desarrollar) | B18, B24, B31 |
 <!-- clases:fin -->
 
 ## Clase por clase
@@ -159,99 +159,99 @@ Cada ficha de esta sección describe qué se estudia, no una clase ya escrita. T
 
 ### B34-C01 — Pérdidas
 
-Pregunta que responde: ¿cómo se pone número al daño de equivocarse? La idea central es la **función de pérdida**: una regla que, para cada acción y cada estado del mundo, dice cuánto cuesta lo ocurrido. Una pérdida puede ser dinero perdido, tiempo desperdiciado o simplemente una medida de error. Ejemplo breve: si predices que mañana habrá treinta clientes y llegan cuarenta, la pérdida puede ser diez, la diferencia entre ambas cifras. Lo que suele costar es aceptar que la pérdida **no es un hecho de la naturaleza**, sino una elección de quien decide. Dos personas con distinta situación asignan pérdidas distintas al mismo suceso. Esta clase abre el bloque y se conecta con la utilidad esperada (C03), con las pérdidas asimétricas (C22) y con las matrices de decisión (C21).
+Pregunta que responde: ¿cómo se pone número al daño de equivocarse? La idea central es la **función de pérdida**: una regla que, para cada acción y cada estado del mundo, dice cuánto cuesta lo ocurrido. Una pérdida puede ser dinero perdido, tiempo desperdiciado o simplemente una medida de error. Ejemplo breve: si predices que mañana habrá treinta clientes y llegan cuarenta, la pérdida puede ser diez, la diferencia entre ambas cifras. Lo que suele costar es aceptar que la pérdida **no es un hecho de la naturaleza**, sino una elección de quien decide. Dos personas con distinta situación asignan pérdidas distintas al mismo suceso. Esta clase abre el bloque y se conecta con la utilidad esperada (C02), con las pérdidas asimétricas (C12) y con las matrices de decisión (C11).
 
-### B34-C03 — Utilidad esperada
+### B34-C02 — Utilidad esperada
 
-Pregunta que responde: si una opción tiene varios resultados posibles, ¿cómo la valoro con un solo número? La idea central es sustituir cada resultado por su **utilidad**, un número que mide cuánto valor tiene para quien decide, y luego promediar esas utilidades con las probabilidades. A ese promedio se le llama utilidad esperada. Ejemplo breve: una lotería que da cien euros o nada, con igual probabilidad, tiene valor esperado cincuenta, pero su utilidad esperada depende de cómo valores el dinero. Cuesta distinguir entre el promedio del dinero y el promedio de lo que el dinero vale. Se conecta con la aversión al riesgo (C05), con el equivalente cierto (C25) y con la utilidad logarítmica (C23).
+Pregunta que responde: si una opción tiene varios resultados posibles, ¿cómo la valoro con un solo número? La idea central es sustituir cada resultado por su **utilidad**, un número que mide cuánto valor tiene para quien decide, y luego promediar esas utilidades con las probabilidades. A ese promedio se le llama utilidad esperada. Ejemplo breve: una lotería que da cien euros o nada, con igual probabilidad, tiene valor esperado cincuenta, pero su utilidad esperada depende de cómo valores el dinero. Cuesta distinguir entre el promedio del dinero y el promedio de lo que el dinero vale. Se conecta con la aversión al riesgo (C03), con el equivalente cierto (C15) y con la utilidad logarítmica (C13).
 
-### B34-C05 — Aversión al riesgo
+### B34-C03 — Aversión al riesgo
 
-Pregunta que responde: ¿por qué mucha gente prefiere una cantidad segura a una apuesta con el mismo promedio? La idea central es que la utilidad del dinero suele ser **cóncava**: cada euro adicional aporta algo menos que el anterior. Con esa forma, un resultado seguro vale más que una mezcla de extremos con el mismo promedio. Ejemplo breve: perder la mitad de tus ahorros duele más de lo que te alegra ganar la mitad extra. Cuesta separar la aversión al riesgo de la mera cobardía; es una propiedad matemática de la curva, no un defecto. Se conecta con la utilidad esperada (C03), la frontera eficiente (C15) y el riesgo de cola (C31).
+Pregunta que responde: ¿por qué mucha gente prefiere una cantidad segura a una apuesta con el mismo promedio? La idea central es que la utilidad del dinero suele ser **cóncava**: cada euro adicional aporta algo menos que el anterior. Con esa forma, un resultado seguro vale más que una mezcla de extremos con el mismo promedio. Ejemplo breve: perder la mitad de tus ahorros duele más de lo que te alegra ganar la mitad extra. Cuesta separar la aversión al riesgo de la mera cobardía; es una propiedad matemática de la curva, no un defecto. Se conecta con la utilidad esperada (C02), la frontera eficiente (C08) y el riesgo de cola (C21).
 
-### B34-C07 — Criterio minimax
+### B34-C04 — Criterio minimax
 
-Pregunta que responde: ¿qué hago si no sé las probabilidades, o no me fío de ellas? La idea central es un criterio prudente: para cada acción miras su **peor resultado** y eliges la acción cuyo peor resultado sea el mejor posible. En un contexto de pérdidas se llama minimax, porque minimizas la pérdida máxima. En un contexto de ganancias se habla de maximin. Ejemplo breve: entre abrir un local pequeño que nunca pierde mucho y uno grande que puede perder bastante, el criterio escoge el pequeño. Cuesta aceptar que ignora por completo las probabilidades, incluso las evidentes. Se conecta con el regret (C09), la robustez (C17) y el arrepentimiento máximo (C30).
+Pregunta que responde: ¿qué hago si no sé las probabilidades, o no me fío de ellas? La idea central es un criterio prudente: para cada acción miras su **peor resultado** y eliges la acción cuyo peor resultado sea el mejor posible. En un contexto de pérdidas se llama minimax, porque minimizas la pérdida máxima. En un contexto de ganancias se habla de maximin. Ejemplo breve: entre abrir un local pequeño que nunca pierde mucho y uno grande que puede perder bastante, el criterio escoge el pequeño. Cuesta aceptar que ignora por completo las probabilidades, incluso las evidentes. Se conecta con el regret (C05), la robustez (C09) y el arrepentimiento máximo (C20).
 
-### B34-C09 — Regret
+### B34-C05 — Regret
 
-Pregunta que responde: ¿cuánto me arrepentiré de mi elección una vez que se conozca el estado del mundo? La idea central es medir, para cada estado, la diferencia entre lo que habrías ganado con la mejor acción posible y lo que ganaste con la que elegiste. Esa diferencia es el **regret** o arrepentimiento. Ejemplo breve: si llevas paraguas y no llueve, el regret es pequeño; si no lo llevas y llueve, es mayor. Cuesta ver que el regret de una acción depende de las demás acciones disponibles, no solo de sí misma. Se conecta con minimax (C07), con el arrepentimiento máximo (C30) y con el valor esperado de información perfecta (C27).
+Pregunta que responde: ¿cuánto me arrepentiré de mi elección una vez que se conozca el estado del mundo? La idea central es medir, para cada estado, la diferencia entre lo que habrías ganado con la mejor acción posible y lo que ganaste con la que elegiste. Esa diferencia es el **regret** o arrepentimiento. Ejemplo breve: si llevas paraguas y no llueve, el regret es pequeño; si no lo llevas y llueve, es mayor. Cuesta ver que el regret de una acción depende de las demás acciones disponibles, no solo de sí misma. Se conecta con minimax (C04), con el arrepentimiento máximo (C20) y con el valor esperado de información perfecta (C17).
 
-### B34-C11 — Decisión bayesiana
+### B34-C06 — Decisión bayesiana
 
-Pregunta que responde: ¿cómo decido cuando tengo creencias previas y nuevos datos? La idea central es combinar dos cosas ya conocidas: la regla de Bayes, que actualiza las probabilidades, y la utilidad esperada, que evalúa las acciones. Se actualiza primero y se elige después, usando las probabilidades a posteriori. Ejemplo breve: una prueba diagnóstica ficticia cambia la probabilidad de que un lote esté defectuoso, y con esa nueva probabilidad se decide si se revisa o no. Cuesta no confundir la probabilidad de la evidencia dado el estado con la probabilidad del estado dada la evidencia. Se conecta con B24, con el valor de información (C13) y con las decisiones secuenciales (C26).
+Pregunta que responde: ¿cómo decido cuando tengo creencias previas y nuevos datos? La idea central es combinar dos cosas ya conocidas: la regla de Bayes, que actualiza las probabilidades, y la utilidad esperada, que evalúa las acciones. Se actualiza primero y se elige después, usando las probabilidades a posteriori. Ejemplo breve: una prueba diagnóstica ficticia cambia la probabilidad de que un lote esté defectuoso, y con esa nueva probabilidad se decide si se revisa o no. Cuesta no confundir la probabilidad de la evidencia dado el estado con la probabilidad del estado dada la evidencia. Se conecta con B24, con el valor de información (C07) y con las decisiones secuenciales (C16).
 
-### B34-C13 — Valor de información
+### B34-C07 — Valor de información
 
-Pregunta que responde: ¿cuánto vale enterarme de algo antes de decidir? La idea central es comparar dos mundos: decidir ahora con lo que sabes y decidir después de observar un dato. La diferencia de utilidad esperada entre ambos es el **valor de la información**. Ejemplo breve: pagar por un análisis de mercado solo tiene sentido si el análisis puede cambiar tu decisión y si cuesta menos que el beneficio que aporta. Cuesta entender que una información que nunca cambia la decisión vale cero, aunque sea muy interesante. Se conecta con la decisión bayesiana (C11), con el valor esperado de información perfecta (C27) y con el valor de esperar (C34).
+Pregunta que responde: ¿cuánto vale enterarme de algo antes de decidir? La idea central es comparar dos mundos: decidir ahora con lo que sabes y decidir después de observar un dato. La diferencia de utilidad esperada entre ambos es el **valor de la información**. Ejemplo breve: pagar por un análisis de mercado solo tiene sentido si el análisis puede cambiar tu decisión y si cuesta menos que el beneficio que aporta. Cuesta entender que una información que nunca cambia la decisión vale cero, aunque sea muy interesante. Se conecta con la decisión bayesiana (C06), con el valor esperado de información perfecta (C17) y con el valor de esperar (C24).
 
-### B34-C15 — Frontera eficiente
+### B34-C08 — Frontera eficiente
 
-Pregunta que responde: entre muchas opciones con distinto promedio y distinta variabilidad, ¿cuáles merece la pena considerar? La idea central es que una opción es **ineficiente** si otra ofrece más rendimiento esperado con el mismo riesgo, o el mismo rendimiento con menos riesgo. Las que no son ineficientes forman la frontera eficiente. Ejemplo breve: de tres proyectos ficticios, uno rinde menos y arriesga más que otro, así que se descarta sin pensar en preferencias. Cuesta recordar que la frontera elimina opciones malas, pero no elige entre las buenas; eso depende de la aversión al riesgo. Se conecta con la aversión (C05), la dominancia estocástica (C24) y el riesgo de cola (C31).
+Pregunta que responde: entre muchas opciones con distinto promedio y distinta variabilidad, ¿cuáles merece la pena considerar? La idea central es que una opción es **ineficiente** si otra ofrece más rendimiento esperado con el mismo riesgo, o el mismo rendimiento con menos riesgo. Las que no son ineficientes forman la frontera eficiente. Ejemplo breve: de tres proyectos ficticios, uno rinde menos y arriesga más que otro, así que se descarta sin pensar en preferencias. Cuesta recordar que la frontera elimina opciones malas, pero no elige entre las buenas; eso depende de la aversión al riesgo. Se conecta con la aversión (C03), la dominancia estocástica (C14) y el riesgo de cola (C21).
 
-### B34-C17 — Robustez
+### B34-C09 — Robustez
 
-Pregunta que responde: ¿qué tan bien aguanta una decisión si mis supuestos están equivocados? La idea central es evaluar la decisión no solo en el escenario más probable, sino en un abanico de escenarios razonables, y preferir las que funcionan aceptablemente en casi todos. Ejemplo breve: un plan que es óptimo si la demanda crece, pero desastroso si se estanca, es frágil frente a otro algo peor en el mejor caso pero tolerable en todos. Cuesta aceptar sacrificar algo de rendimiento esperado a cambio de estabilidad. Se conecta con minimax (C07), la ambigüedad (C28) y la optimización robusta por escenarios (C29).
+Pregunta que responde: ¿qué tan bien aguanta una decisión si mis supuestos están equivocados? La idea central es evaluar la decisión no solo en el escenario más probable, sino en un abanico de escenarios razonables, y preferir las que funcionan aceptablemente en casi todos. Ejemplo breve: un plan que es óptimo si la demanda crece, pero desastroso si se estanca, es frágil frente a otro algo peor en el mejor caso pero tolerable en todos. Cuesta aceptar sacrificar algo de rendimiento esperado a cambio de estabilidad. Se conecta con minimax (C04), la ambigüedad (C18) y la optimización robusta por escenarios (C19).
 
-### B34-C19 — Riesgo de ruina
+### B34-C10 — Riesgo de ruina
 
-Pregunta que responde: ¿cuál es la probabilidad de quedar fuera de juego antes de alcanzar una meta? La idea central es que la ruina es un estado **absorbente**: una vez que el capital llega a cero, no hay vuelta atrás, y por eso el promedio engaña. Ejemplo breve: en un juego de monedas ficticias con ventaja ligeramente negativa, la probabilidad de ruina crece muy deprisa aunque cada jugada parezca inofensiva. Cuesta intuir que los problemas de ruina no se resuelven con el valor esperado. Se conecta con la utilidad logarítmica (C23), con Kelly (C32) y con la ruina con dependencia (C33).
+Pregunta que responde: ¿cuál es la probabilidad de quedar fuera de juego antes de alcanzar una meta? La idea central es que la ruina es un estado **absorbente**: una vez que el capital llega a cero, no hay vuelta atrás, y por eso el promedio engaña. Ejemplo breve: en un juego de monedas ficticias con ventaja ligeramente negativa, la probabilidad de ruina crece muy deprisa aunque cada jugada parezca inofensiva. Cuesta intuir que los problemas de ruina no se resuelven con el valor esperado. Se conecta con la utilidad logarítmica (C13), con Kelly (C22) y con la ruina con dependencia (C23).
 
-### B34-C21 — Matrices de decisión
+### B34-C11 — Matrices de decisión
 
-Pregunta que responde: ¿cómo organizo una decisión con varias acciones y varios estados para verla de un vistazo? La idea central es la tabla de acciones por estados, donde cada celda contiene un resultado, y sobre ella se pueden aplicar todos los criterios del bloque. Ejemplo breve: tres tamaños de local frente a tres niveles de demanda forman una matriz de nueve cifras con la que se calculan promedios, peores casos y arrepentimientos. Cuesta construir bien las celdas, porque exigen decidir qué cuenta como resultado. Se conecta con casi todas las clases anteriores, sobre todo con minimax (C07), regret (C09) y decisión bayesiana (C11).
+Pregunta que responde: ¿cómo organizo una decisión con varias acciones y varios estados para verla de un vistazo? La idea central es la tabla de acciones por estados, donde cada celda contiene un resultado, y sobre ella se pueden aplicar todos los criterios del bloque. Ejemplo breve: tres tamaños de local frente a tres niveles de demanda forman una matriz de nueve cifras con la que se calculan promedios, peores casos y arrepentimientos. Cuesta construir bien las celdas, porque exigen decidir qué cuenta como resultado. Se conecta con casi todas las clases anteriores, sobre todo con minimax (C04), regret (C05) y decisión bayesiana (C06).
 
-### B34-C22 — Funciones de pérdida asimétricas
+### B34-C12 — Funciones de pérdida asimétricas
 
-Pregunta que responde: ¿qué cambia cuando equivocarse por exceso cuesta distinto que equivocarse por defecto? La idea central es que la mejor predicción deja de ser el promedio y pasa a ser un **cuantil**, un punto de la distribución que deja una proporción dada de casos por debajo. Ejemplo breve: si quedarse sin existencias cuesta el triple que tener sobrante, conviene pedir más de lo que se espera vender. Cuesta aceptar que «la mejor estimación» depende de qué error duele más. Se conecta con la clase de pérdidas (C01), con la decisión bayesiana (C11) y con el riesgo de cola (C31).
+Pregunta que responde: ¿qué cambia cuando equivocarse por exceso cuesta distinto que equivocarse por defecto? La idea central es que la mejor predicción deja de ser el promedio y pasa a ser un **cuantil**, un punto de la distribución que deja una proporción dada de casos por debajo. Ejemplo breve: si quedarse sin existencias cuesta el triple que tener sobrante, conviene pedir más de lo que se espera vender. Cuesta aceptar que «la mejor estimación» depende de qué error duele más. Se conecta con la clase de pérdidas (C01), con la decisión bayesiana (C06) y con el riesgo de cola (C21).
 
-### B34-C23 — Utilidad logarítmica y límites
+### B34-C13 — Utilidad logarítmica y límites
 
-Pregunta que responde: ¿qué ocurre si la utilidad del dinero es su logaritmo, y hasta dónde es razonable esa suposición? La idea central es que el logaritmo representa una curva cóncava particular, en la que lo que importa es el cambio **proporcional** del capital y no el cambio absoluto. Ejemplo breve: pasar de cien a doscientos euros aporta lo mismo que pasar de mil a dos mil. Cuesta recordar que el logaritmo es un modelo entre muchos y que no describe por igual a todas las personas ni todas las situaciones. Se conecta con la aversión (C05), con Kelly (C32) y con el riesgo de ruina (C19).
+Pregunta que responde: ¿qué ocurre si la utilidad del dinero es su logaritmo, y hasta dónde es razonable esa suposición? La idea central es que el logaritmo representa una curva cóncava particular, en la que lo que importa es el cambio **proporcional** del capital y no el cambio absoluto. Ejemplo breve: pasar de cien a doscientos euros aporta lo mismo que pasar de mil a dos mil. Cuesta recordar que el logaritmo es un modelo entre muchos y que no describe por igual a todas las personas ni todas las situaciones. Se conecta con la aversión (C03), con Kelly (C22) y con el riesgo de ruina (C10).
 
-### B34-C24 — Dominancia estocástica
+### B34-C14 — Dominancia estocástica
 
-Pregunta que responde: ¿puedo preferir una opción a otra sin conocer la función de utilidad exacta de quien decide? La idea central es la **dominancia**: si una distribución da siempre al menos tanta probabilidad de superar cualquier umbral que otra, la prefieren todos los que prefieren más a menos. Existe una versión más débil que añade aversión al riesgo. Ejemplo breve: una opción que paga veinte o cuarenta con igual probabilidad domina a otra que paga diez o treinta. Cuesta ver que es un criterio parcial: muchas parejas de opciones no se pueden comparar así. Se conecta con la frontera eficiente (C15), la aversión (C05) y la utilidad esperada (C03).
+Pregunta que responde: ¿puedo preferir una opción a otra sin conocer la función de utilidad exacta de quien decide? La idea central es la **dominancia**: si una distribución da siempre al menos tanta probabilidad de superar cualquier umbral que otra, la prefieren todos los que prefieren más a menos. Existe una versión más débil que añade aversión al riesgo. Ejemplo breve: una opción que paga veinte o cuarenta con igual probabilidad domina a otra que paga diez o treinta. Cuesta ver que es un criterio parcial: muchas parejas de opciones no se pueden comparar así. Se conecta con la frontera eficiente (C08), la aversión (C03) y la utilidad esperada (C02).
 
-### B34-C25 — Equivalente cierto
+### B34-C15 — Equivalente cierto
 
-Pregunta que responde: ¿qué cantidad segura me daría lo mismo que esta opción incierta? La idea central es resolver la ecuación en la que la utilidad de esa cantidad iguala la utilidad esperada de la opción. Ese número es el **equivalente cierto**, y la diferencia entre el valor esperado y el equivalente cierto es la **prima de riesgo**. Ejemplo breve: para una lotería de cero o cien con utilidad raíz cuadrada, el equivalente cierto es veinticinco. Cuesta recordar que el equivalente cierto cambia de una persona a otra. Se conecta con la utilidad esperada (C03), la aversión (C05) y la utilidad logarítmica (C23).
+Pregunta que responde: ¿qué cantidad segura me daría lo mismo que esta opción incierta? La idea central es resolver la ecuación en la que la utilidad de esa cantidad iguala la utilidad esperada de la opción. Ese número es el **equivalente cierto**, y la diferencia entre el valor esperado y el equivalente cierto es la **prima de riesgo**. Ejemplo breve: para una lotería de cero o cien con utilidad raíz cuadrada, el equivalente cierto es veinticinco. Cuesta recordar que el equivalente cierto cambia de una persona a otra. Se conecta con la utilidad esperada (C02), la aversión (C03) y la utilidad logarítmica (C13).
 
-### B34-C26 — Decisiones secuenciales
+### B34-C16 — Decisiones secuenciales
 
-Pregunta que responde: ¿cómo decido cuando las decisiones se encadenan y lo que hago hoy cambia lo que puedo hacer mañana? La idea central es razonar **hacia atrás**: primero se resuelve la última decisión, y después se sube paso a paso hasta la primera, usando en cada nodo la mejor elección posterior. Se representa con árboles de decisión. Ejemplo breve: decidir si hacer una prueba piloto y, según el resultado, si lanzar el producto completo. Cuesta separar bien los nodos de decisión de los nodos de azar. Se conecta con el valor de información (C13), con la decisión bayesiana (C11) y con el valor de esperar (C34).
+Pregunta que responde: ¿cómo decido cuando las decisiones se encadenan y lo que hago hoy cambia lo que puedo hacer mañana? La idea central es razonar **hacia atrás**: primero se resuelve la última decisión, y después se sube paso a paso hasta la primera, usando en cada nodo la mejor elección posterior. Se representa con árboles de decisión. Ejemplo breve: decidir si hacer una prueba piloto y, según el resultado, si lanzar el producto completo. Cuesta separar bien los nodos de decisión de los nodos de azar. Se conecta con el valor de información (C07), con la decisión bayesiana (C06) y con el valor de esperar (C24).
 
-### B34-C27 — Valor esperado de información perfecta
+### B34-C17 — Valor esperado de información perfecta
 
-Pregunta que responde: ¿cuánto pagaría como máximo por saber con certeza qué va a pasar? La idea central es calcular el valor esperado si pudieras elegir la mejor acción en cada estado, y restar el valor esperado de la mejor acción sin información. Ese resultado es el **valor esperado de información perfecta**, abreviado EVPI. Ejemplo breve: en el ejemplo tres de esta guía el EVPI es diecinueve unidades. Cuesta recordar que es una cota superior: ninguna información real puede valer más que la perfecta. Se conecta con el regret (C09), con el valor de información (C13) y con las matrices de decisión (C21).
+Pregunta que responde: ¿cuánto pagaría como máximo por saber con certeza qué va a pasar? La idea central es calcular el valor esperado si pudieras elegir la mejor acción en cada estado, y restar el valor esperado de la mejor acción sin información. Ese resultado es el **valor esperado de información perfecta**, abreviado EVPI. Ejemplo breve: en el ejemplo tres de esta guía el EVPI es diecinueve unidades. Cuesta recordar que es una cota superior: ninguna información real puede valer más que la perfecta. Se conecta con el regret (C05), con el valor de información (C07) y con las matrices de decisión (C11).
 
-### B34-C28 — Ambigüedad y probabilidades imprecisas
+### B34-C18 — Ambigüedad y probabilidades imprecisas
 
-Pregunta que responde: ¿qué hago cuando ni siquiera sé cuáles son las probabilidades? La idea central es distinguir **riesgo** (probabilidades conocidas) de **ambigüedad** (probabilidades inciertas) y trabajar con rangos o con conjuntos de distribuciones posibles en lugar de una sola. Ejemplo breve: una moneda de la que solo sabes que la probabilidad de cara está entre cuarenta y sesenta por ciento. Cuesta aceptar que una probabilidad puede ser, ella misma, incierta. Se conecta con la robustez (C17), con la decisión bayesiana (C11) y con la optimización robusta (C29).
+Pregunta que responde: ¿qué hago cuando ni siquiera sé cuáles son las probabilidades? La idea central es distinguir **riesgo** (probabilidades conocidas) de **ambigüedad** (probabilidades inciertas) y trabajar con rangos o con conjuntos de distribuciones posibles en lugar de una sola. Ejemplo breve: una moneda de la que solo sabes que la probabilidad de cara está entre cuarenta y sesenta por ciento. Cuesta aceptar que una probabilidad puede ser, ella misma, incierta. Se conecta con la robustez (C09), con la decisión bayesiana (C06) y con la optimización robusta (C19).
 
-### B34-C29 — Optimización robusta por escenarios
+### B34-C19 — Optimización robusta por escenarios
 
-Pregunta que responde: ¿cómo elijo una acción que se comporte bien en un conjunto de escenarios que yo mismo defino? La idea central es plantear un problema de optimización cuyo objetivo es el peor desempeño sobre la lista de escenarios, o un promedio ponderado con penalización por los malos. Ejemplo breve: elegir un presupuesto que funcione razonablemente bien con tres escenarios de precios. Cuesta decidir qué escenarios incluir, porque la solución solo es robusta frente a lo que la lista contempla. Se conecta con la optimización clásica de B31, con la robustez (C17) y con minimax (C07).
+Pregunta que responde: ¿cómo elijo una acción que se comporte bien en un conjunto de escenarios que yo mismo defino? La idea central es plantear un problema de optimización cuyo objetivo es el peor desempeño sobre la lista de escenarios, o un promedio ponderado con penalización por los malos. Ejemplo breve: elegir un presupuesto que funcione razonablemente bien con tres escenarios de precios. Cuesta decidir qué escenarios incluir, porque la solución solo es robusta frente a lo que la lista contempla. Se conecta con la optimización clásica de B31, con la robustez (C09) y con minimax (C04).
 
-### B34-C30 — Arrepentimiento máximo
+### B34-C20 — Arrepentimiento máximo
 
-Pregunta que responde: ¿qué acción minimiza el peor arrepentimiento posible? La idea central es aplicar el criterio minimax, pero no a las pérdidas directas, sino a la tabla de regrets construida en C09. Ejemplo breve: en el ejemplo tres, el local mediano tiene arrepentimiento máximo cincuenta, menor que los otros dos locales. Cuesta ver que este criterio puede elegir distinto que el minimax sobre pérdidas, porque mide otra cosa. Se conecta con el regret (C09), con el minimax (C07) y con la robustez (C17).
+Pregunta que responde: ¿qué acción minimiza el peor arrepentimiento posible? La idea central es aplicar el criterio minimax, pero no a las pérdidas directas, sino a la tabla de regrets construida en C05. Ejemplo breve: en el ejemplo tres, el local mediano tiene arrepentimiento máximo cincuenta, menor que los otros dos locales. Cuesta ver que este criterio puede elegir distinto que el minimax sobre pérdidas, porque mide otra cosa. Se conecta con el regret (C05), con el minimax (C04) y con la robustez (C09).
 
-### B34-C31 — Riesgo de cola y utilidad
+### B34-C21 — Riesgo de cola y utilidad
 
-Pregunta que responde: ¿cómo se mide y se evita el daño extremo, el que ocurre poco pero duele mucho? La idea central es mirar la **cola** de la distribución, la zona de pérdidas grandes, con medidas como el valor en riesgo y la pérdida esperada condicionada a estar en la cola. Ejemplo breve: dos carteras ficticias con el mismo percentil noventa y cinco, pero una con una cola mucho más pesada. Cuesta aceptar que una sola cifra de riesgo oculta mucha información. Se conecta con la aversión al riesgo (C05), con la frontera eficiente (C15) y con las pérdidas asimétricas (C22).
+Pregunta que responde: ¿cómo se mide y se evita el daño extremo, el que ocurre poco pero duele mucho? La idea central es mirar la **cola** de la distribución, la zona de pérdidas grandes, con medidas como el valor en riesgo y la pérdida esperada condicionada a estar en la cola. Ejemplo breve: dos carteras ficticias con el mismo percentil noventa y cinco, pero una con una cola mucho más pesada. Cuesta aceptar que una sola cifra de riesgo oculta mucha información. Se conecta con la aversión al riesgo (C03), con la frontera eficiente (C08) y con las pérdidas asimétricas (C12).
 
-### B34-C32 — Criterio de Kelly como objeto matemático y límites
+### B34-C22 — Criterio de Kelly como objeto matemático y límites
 
-Pregunta que responde: si repites una jugada con ventaja, ¿qué fracción del capital maximiza el crecimiento a largo plazo? La idea central es maximizar el valor esperado del logaritmo del capital, lo que da una fracción óptima concreta. Se estudia como objeto matemático, con sus supuestos y sus límites, no como consejo. Ejemplo breve: con probabilidad 0,55 y pago uno a uno, la fracción que maximiza el crecimiento es 0,10. Cuesta recordar que exige conocer con exactitud la probabilidad y que apostar el doble de esa fracción anula el crecimiento. Se conecta con la utilidad logarítmica (C23) y con el riesgo de ruina (C19 y C33).
+Pregunta que responde: si repites una jugada con ventaja, ¿qué fracción del capital maximiza el crecimiento a largo plazo? La idea central es maximizar el valor esperado del logaritmo del capital, lo que da una fracción óptima concreta. Se estudia como objeto matemático, con sus supuestos y sus límites, no como consejo. Ejemplo breve: con probabilidad 0,55 y pago uno a uno, la fracción que maximiza el crecimiento es 0,10. Cuesta recordar que exige conocer con exactitud la probabilidad y que apostar el doble de esa fracción anula el crecimiento. Se conecta con la utilidad logarítmica (C13) y con el riesgo de ruina (C10 y C23).
 
-### B34-C33 — Riesgo de ruina con dependencia
+### B34-C23 — Riesgo de ruina con dependencia
 
-Pregunta que responde: ¿cambia el riesgo de ruina cuando los resultados no son independientes entre sí? La idea central es que la dependencia concentra los malos resultados en los mismos momentos y aumenta la probabilidad de ruina, aunque cada pérdida individual tenga la misma probabilidad. Ejemplo breve: dos negocios que fallan cada uno con probabilidad 0,1 fallan a la vez con probabilidad 0,01 si son independientes, y con 0,1 si dependen totalmente uno del otro. Cuesta resistir la tentación de multiplicar probabilidades sin comprobar la independencia. Se conecta con la ruina simple (C19), con el riesgo de cola (C31) y con B18.
+Pregunta que responde: ¿cambia el riesgo de ruina cuando los resultados no son independientes entre sí? La idea central es que la dependencia concentra los malos resultados en los mismos momentos y aumenta la probabilidad de ruina, aunque cada pérdida individual tenga la misma probabilidad. Ejemplo breve: dos negocios que fallan cada uno con probabilidad 0,1 fallan a la vez con probabilidad 0,01 si son independientes, y con 0,1 si dependen totalmente uno del otro. Cuesta resistir la tentación de multiplicar probabilidades sin comprobar la independencia. Se conecta con la ruina simple (C10), con el riesgo de cola (C21) y con B18.
 
-### B34-C34 — Decisiones reversibles y valor de esperar
+### B34-C24 — Decisiones reversibles y valor de esperar
 
-Pregunta que responde: ¿cuándo conviene actuar ya y cuándo esperar a saber más? La idea central es que una decisión que no se puede deshacer exige más cautela, y que esperar tiene valor cuando traerá información que cambie la decisión. Ejemplo breve: en el ejemplo seis, invertir hoy aporta una ganancia esperada de cinco, y esperar a ver el valor del proyecto la eleva a quince, aunque con descuento y costes reales la comparación cambia. Cuesta no confundir esperar con la parálisis, porque esperar también tiene costes. Se conecta con las decisiones secuenciales (C26), con el valor de información (C13) y con la ambigüedad (C28).
+Pregunta que responde: ¿cuándo conviene actuar ya y cuándo esperar a saber más? La idea central es que una decisión que no se puede deshacer exige más cautela, y que esperar tiene valor cuando traerá información que cambie la decisión. Ejemplo breve: en el ejemplo seis, invertir hoy aporta una ganancia esperada de cinco, y esperar a ver el valor del proyecto la eleva a quince, aunque con descuento y costes reales la comparación cambia. Cuesta no confundir esperar con la parálisis, porque esperar también tiene costes. Se conecta con las decisiones secuenciales (C16), con el valor de información (C07) y con la ambigüedad (C18).
 
 ## Conceptos clave paso a paso
 
@@ -455,13 +455,13 @@ Y algo que no figura en ninguna fórmula: **desconfiar con método** de la frase
 
 ## El hilo entre las clases
 
-Si el bloque se lee de corrido, aparece una historia con seis capítulos. El primero es el de **qué duele**: las pérdidas (C01) y la matriz de decisión (C21) dan el vocabulario. Sin ellas no se sabe qué se compara. El segundo es el de **cuánto vale**: la utilidad esperada (C03), la aversión al riesgo (C05) y el equivalente cierto (C25) dicen cómo se convierte un resultado en una cifra de valor personal.
+Si el bloque se lee de corrido, aparece una historia con seis capítulos. El primero es el de **qué duele**: las pérdidas (C01) y la matriz de decisión (C11) dan el vocabulario. Sin ellas no se sabe qué se compara. El segundo es el de **cuánto vale**: la utilidad esperada (C02), la aversión al riesgo (C03) y el equivalente cierto (C15) dicen cómo se convierte un resultado en una cifra de valor personal.
 
-El tercer capítulo es el de **qué hago si no sé las probabilidades**. Ahí viven el minimax (C07), el regret (C09), el arrepentimiento máximo (C30), la robustez (C17), la ambigüedad (C28) y la optimización por escenarios (C29). Todas comparten una actitud: tomar en serio que el modelo puede fallar.
+El tercer capítulo es el de **qué hago si no sé las probabilidades**. Ahí viven el minimax (C04), el regret (C05), el arrepentimiento máximo (C20), la robustez (C09), la ambigüedad (C18) y la optimización por escenarios (C19). Todas comparten una actitud: tomar en serio que el modelo puede fallar.
 
-El cuarto es el de **qué hago si sí tengo probabilidades y puedo aprender**. La decisión bayesiana (C11) lleva al valor de información (C13), a la información perfecta (C27), a las decisiones secuenciales (C26) y a esperar (C34). Aquí la incertidumbre ya no es un fenómeno que se sufre, sino un recurso que se puede reducir pagando.
+El cuarto es el de **qué hago si sí tengo probabilidades y puedo aprender**. La decisión bayesiana (C06) lleva al valor de información (C07), a la información perfecta (C17), a las decisiones secuenciales (C16) y a esperar (C24). Aquí la incertidumbre ya no es un fenómeno que se sufre, sino un recurso que se puede reducir pagando.
 
-El quinto es el de **cuántos riesgos y de qué tipo**. La frontera eficiente (C15), la dominancia estocástica (C24) y el riesgo de cola (C31) ofrecen maneras de comparar opciones que no se resumen en un promedio. El sexto es el de **qué pasa si repito**: el riesgo de ruina (C19), la utilidad logarítmica (C23), Kelly (C32) y la ruina con dependencia (C33) muestran que en procesos repetidos el capital se multiplica y los promedios aritméticos pierden su valor.
+El quinto es el de **cuántos riesgos y de qué tipo**. La frontera eficiente (C08), la dominancia estocástica (C14) y el riesgo de cola (C21) ofrecen maneras de comparar opciones que no se resumen en un promedio. El sexto es el de **qué pasa si repito**: el riesgo de ruina (C10), la utilidad logarítmica (C13), Kelly (C22) y la ruina con dependencia (C23) muestran que en procesos repetidos el capital se multiplica y los promedios aritméticos pierden su valor.
 
 Mirando hacia atrás, cada capítulo reutiliza un bloque previo. El valor esperado viene de [B18](../B18/README.md), el cambio de creencias de [B24](../B24/README.md) y la búsqueda de máximos de [B31](../B31/README.md). Mirando hacia delante, la idea de que decidir exige separar valores, creencias y estrategia sirve para cualquier modelo posterior que ponga números al riesgo.
 
@@ -473,7 +473,7 @@ Este bloque presenta herramientas, no verdades cerradas. Hay varias discusiones 
 
 **¿Se pueden comparar utilidades de personas distintas?** La utilidad de una persona es una escala propia, y no hay una unidad común. Por eso es delicado sumar utilidades de varias personas para decidir en grupo. Este bloque trabaja con una sola persona que decide, y deja fuera los problemas colectivos.
 
-**¿Existen las probabilidades «objetivas»?** En un dado equilibrado, quizá. En el negocio, el clima o la política, las probabilidades son subjetivas o están estimadas con error. La ambigüedad (C28) toma en serio esa duda. Algunos autores sostienen que no todo se resuelve con una sola distribución a priori; otros defienden que siempre se puede, y que lo que hace falta es reflexionar mejor. La discusión sigue abierta.
+**¿Existen las probabilidades «objetivas»?** En un dado equilibrado, quizá. En el negocio, el clima o la política, las probabilidades son subjetivas o están estimadas con error. La ambigüedad (C18) toma en serio esa duda. Algunos autores sostienen que no todo se resuelve con una sola distribución a priori; otros defienden que siempre se puede, y que lo que hace falta es reflexionar mejor. La discusión sigue abierta.
 
 **¿Minimax o Bayes?** Los criterios sin probabilidades y los bayesianos responden a actitudes distintas. Los primeros rinden mejor cuando el costo de equivocarse es catastrófico o cuando los datos son escasos. Los segundos aprovechan toda la información disponible. No hay un árbitro externo, y por eso se enseñan ambos.
 

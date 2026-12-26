@@ -117,7 +117,7 @@ La primera figura resume esos parentescos de otra manera, con las familias como 
 
 Fíjate en las relaciones de la figura, porque ahorran memoria. De la uniforme sale cualquier otra ley por transformación inversa. Sumar exponenciales da una gamma. La chi cuadrado es una suma de cuadrados de normales. La t de Student es una normal dividida entre la raíz de una chi cuadrado ajustada, y con un solo grado de libertad coincide con la Cauchy. La lognormal es la exponencial de una normal. La F es un cociente de dos chi cuadrado. Con ese puñado de relaciones, doce o trece fórmulas se reducen a tres o cuatro ideas.
 
-Hay un detalle de numeración que conviene aclarar. Los identificadores del núcleo conceptual avanzan de dos en dos (C01, C03, C05 y así hasta C19), mientras que los de la profundización avanzan de uno en uno desde C21 hasta C36. Es una herencia del programa y no indica orden de dificultad. Lo que manda es la secuencia de estudio, que es la que sigue la tabla de clases.
+Las clases se numeran de forma consecutiva, de C01 a C26, en el mismo orden en que se estudian.
 
 La segunda figura se centra en lo que da título a este bloque cuando se mira con atención: las colas.
 
@@ -131,31 +131,31 @@ A la izquierda se ven dos densidades de aspecto parecido: una normal y una Cauch
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
 | [B20-C01 — Uniforme](B20-C01.md) | 📝 ficha (por desarrollar) | B18 |
-| [B20-C03 — Normal](B20-C03.md) | 📝 ficha (por desarrollar) | B18 |
-| [B20-C05 — Exponencial](B20-C05.md) | 📝 ficha (por desarrollar) | B18 |
-| [B20-C07 — Gamma](B20-C07.md) | 📝 ficha (por desarrollar) | B18 |
-| [B20-C09 — Beta](B20-C09.md) | 📝 ficha (por desarrollar) | B18 |
-| [B20-C11 — Lognormal](B20-C11.md) | 📝 ficha (por desarrollar) | B18 |
-| [B20-C13 — Weibull](B20-C13.md) | 📝 ficha (por desarrollar) | B18 |
-| [B20-C15 — Pareto](B20-C15.md) | 📝 ficha (por desarrollar) | B18 |
-| [B20-C17 — Student](B20-C17.md) | 📝 ficha (por desarrollar) | B18 |
-| [B20-C19 — Chi cuadrado](B20-C19.md) | 📝 ficha (por desarrollar) | B18 |
-| [B20-C21 — Cambio de escala y localización](B20-C21.md) | 📝 ficha (por desarrollar) | B18 |
-| [B20-C22 — Transformación de densidades con Jacobiano](B20-C22.md) | 📝 ficha (por desarrollar) | B18 |
-| [B20-C23 — Logaritmos de densidad](B20-C23.md) | 📝 ficha (por desarrollar) | B18 |
-| [B20-C24 — Normal multivariante](B20-C24.md) | 📝 ficha (por desarrollar) | B18 |
-| [B20-C25 — Distribución F](B20-C25.md) | 📝 ficha (por desarrollar) | B18 |
-| [B20-C26 — Distribución Cauchy](B20-C26.md) | 📝 ficha (por desarrollar) | B18 |
-| [B20-C27 — Distribución logística](B20-C27.md) | 📝 ficha (por desarrollar) | B18 |
-| [B20-C28 — Distribución triangular](B20-C28.md) | 📝 ficha (por desarrollar) | B18 |
-| [B20-C29 — Distribuciones truncadas](B20-C29.md) | 📝 ficha (por desarrollar) | B18 |
-| [B20-C30 — Mezclas gaussianas](B20-C30.md) | 📝 ficha (por desarrollar) | B18 |
-| [B20-C31 — Modelos de supervivencia y hazard](B20-C31.md) | 📝 ficha (por desarrollar) | B18 |
-| [B20-C32 — Cuantiles y percentiles extremos](B20-C32.md) | 📝 ficha (por desarrollar) | B18 |
-| [B20-C33 — Métodos de ajuste por máxima verosimilitud](B20-C33.md) | 📝 ficha (por desarrollar) | B18 |
-| [B20-C34 — Comparación de familias con gráficos Q-Q](B20-C34.md) | 📝 ficha (por desarrollar) | B18 |
-| [B20-C35 — Momentos y colas pesadas](B20-C35.md) | 📝 ficha (por desarrollar) | B18 |
-| [B20-C36 — Simulación por transformación inversa](B20-C36.md) | 📝 ficha (por desarrollar) | B18 |
+| [B20-C02 — Normal](B20-C02.md) | 📝 ficha (por desarrollar) | B18 |
+| [B20-C03 — Exponencial](B20-C03.md) | 📝 ficha (por desarrollar) | B18 |
+| [B20-C04 — Gamma](B20-C04.md) | 📝 ficha (por desarrollar) | B18 |
+| [B20-C05 — Beta](B20-C05.md) | 📝 ficha (por desarrollar) | B18 |
+| [B20-C06 — Lognormal](B20-C06.md) | 📝 ficha (por desarrollar) | B18 |
+| [B20-C07 — Weibull](B20-C07.md) | 📝 ficha (por desarrollar) | B18 |
+| [B20-C08 — Pareto](B20-C08.md) | 📝 ficha (por desarrollar) | B18 |
+| [B20-C09 — Student](B20-C09.md) | 📝 ficha (por desarrollar) | B18 |
+| [B20-C10 — Chi cuadrado](B20-C10.md) | 📝 ficha (por desarrollar) | B18 |
+| [B20-C11 — Cambio de escala y localización](B20-C11.md) | 📝 ficha (por desarrollar) | B18 |
+| [B20-C12 — Transformación de densidades con Jacobiano](B20-C12.md) | 📝 ficha (por desarrollar) | B18 |
+| [B20-C13 — Logaritmos de densidad](B20-C13.md) | 📝 ficha (por desarrollar) | B18 |
+| [B20-C14 — Normal multivariante](B20-C14.md) | 📝 ficha (por desarrollar) | B18 |
+| [B20-C15 — Distribución F](B20-C15.md) | 📝 ficha (por desarrollar) | B18 |
+| [B20-C16 — Distribución Cauchy](B20-C16.md) | 📝 ficha (por desarrollar) | B18 |
+| [B20-C17 — Distribución logística](B20-C17.md) | 📝 ficha (por desarrollar) | B18 |
+| [B20-C18 — Distribución triangular](B20-C18.md) | 📝 ficha (por desarrollar) | B18 |
+| [B20-C19 — Distribuciones truncadas](B20-C19.md) | 📝 ficha (por desarrollar) | B18 |
+| [B20-C20 — Mezclas gaussianas](B20-C20.md) | 📝 ficha (por desarrollar) | B18 |
+| [B20-C21 — Modelos de supervivencia y hazard](B20-C21.md) | 📝 ficha (por desarrollar) | B18 |
+| [B20-C22 — Cuantiles y percentiles extremos](B20-C22.md) | 📝 ficha (por desarrollar) | B18 |
+| [B20-C23 — Métodos de ajuste por máxima verosimilitud](B20-C23.md) | 📝 ficha (por desarrollar) | B18 |
+| [B20-C24 — Comparación de familias con gráficos Q-Q](B20-C24.md) | 📝 ficha (por desarrollar) | B18 |
+| [B20-C25 — Momentos y colas pesadas](B20-C25.md) | 📝 ficha (por desarrollar) | B18 |
+| [B20-C26 — Simulación por transformación inversa](B20-C26.md) | 📝 ficha (por desarrollar) | B18 |
 <!-- clases:fin -->
 
 ## Clase por clase
@@ -168,151 +168,151 @@ La pregunta de esta clase es cómo se describe «no sé nada, todos los valores 
 
 Un ejemplo breve: una persona llega al azar a una parada en la que pasa un autobús cada diez minutos. Su espera es uniforme entre cero y diez. La probabilidad de esperar entre dos y cinco minutos es tres décimos, y la espera media es cinco. Lo que suele costar es aceptar que la densidad vale lo mismo en todos los puntos y que aun así cada punto tiene probabilidad cero. Conecta con Beta, que es una uniforme flexible, y con Simulación por transformación inversa, donde la uniforme entre cero y uno es la materia prima.
 
-### B20-C03 — Normal
+### B20-C02 — Normal
 
 Aquí se estudia la campana: la distribución que describe cantidades que son la suma de muchos pequeños efectos independientes. La normal tiene dos parámetros. La media mu marca el centro y la desviación típica sigma marca la anchura. La regla práctica dice que cerca del sesenta y ocho por ciento de la probabilidad queda a una desviación del centro, cerca del noventa y cinco por ciento a dos y cerca del noventa y nueve coma siete a tres.
 
 Un ejemplo breve: si las estaturas ficticias de un grupo siguen una normal de media 170 y desviación 7, medir más de 180 equivale a estar a 1,43 desviaciones por encima, y eso ocurre en torno al 7,7 por ciento. Lo que más cuesta es el paso de estandarizar, restando la media y dividiendo entre sigma, y distinguir entre la densidad y la probabilidad. Conecta con casi todo el bloque: Lognormal, Student, Chi cuadrado, Normal multivariante y Mezclas gaussianas nacen de ella.
 
-### B20-C05 — Exponencial
+### B20-C03 — Exponencial
 
 La pregunta es cuánto se espera hasta que ocurra algo cuando el suceso no «envejece». La exponencial tiene un solo parámetro, la tasa lambda, que cuenta sucesos por unidad de tiempo. Su media es uno dividido entre lambda. Su rasgo más llamativo es la falta de memoria: haber esperado ya dos minutos no cambia lo que falta por esperar.
 
 Un ejemplo breve: si llegan, en promedio, medio aviso por minuto, la espera media es de dos minutos y la probabilidad de esperar más de tres es la exponencial de menos uno coma cinco, es decir, unos 22 de cada 100 casos. Lo que suele costar es confundir la tasa con la media, que son inversas una de la otra. Conecta con la distribución de Poisson de B19, que cuenta los sucesos mientras la exponencial mide los tiempos entre ellos, y con Gamma y Weibull, que la generalizan.
 
-### B20-C07 — Gamma
+### B20-C04 — Gamma
 
 Esta clase responde a una pregunta natural después de la exponencial: ¿cuánto hay que esperar hasta que ocurran varios sucesos? La respuesta es una gamma. Tiene un parámetro de forma, que es el número de sucesos cuando es entero, y un parámetro de tasa, que es el mismo lambda de la exponencial. La suma de n exponenciales independientes con la misma tasa es una gamma de forma n.
 
 Un ejemplo breve: con una tasa de medio aviso por minuto, esperar tres avisos lleva seis minutos de media y la varianza es doce. La probabilidad de que lleve más de seis minutos es de 42 por ciento aproximadamente, bastante mayor que la mitad que haría pensar la intuición de «la media es el centro». Lo que cuesta es que la gamma es asimétrica, con cola a la derecha, y que existen dos convenciones para el segundo parámetro, la tasa y la escala. Conecta con Chi cuadrado, que es un caso especial, y con Beta, a través del cociente de gammas.
 
-### B20-C09 — Beta
+### B20-C05 — Beta
 
 La pregunta es cómo describir una cantidad que vive entre cero y uno: una proporción, un porcentaje de éxito, una probabilidad desconocida. La beta tiene dos parámetros positivos, a y b, que mueven la forma. Con a y b iguales a uno es la uniforme. Con a mayor que b, la masa se carga hacia el uno; con a menor, hacia el cero.
 
 Un ejemplo breve: la beta con a igual a tres y b igual a dos tiene media 0,6 y varianza 0,04. La probabilidad de que la proporción sea menor que 0,5 es de 0,3125, que se calcula a mano porque la densidad es un polinomio. Lo que cuesta es la interpretación de los parámetros: no son «éxitos y fracasos» sin más, aunque se parezcan. Conecta con Uniforme, con la binomial de B19 y con Distribuciones truncadas, porque restringe una variable a un intervalo.
 
-### B20-C11 — Lognormal
+### B20-C06 — Lognormal
 
 Se estudia aquí qué ocurre cuando los efectos no se suman, sino que se multiplican. Una variable es lognormal si su logaritmo es normal. Por eso toma solo valores positivos y tiene cola larga a la derecha. Sus parámetros, mu y sigma, son la media y la desviación del logaritmo, no de la variable misma, y ese es el principal motivo de confusión.
 
 Un ejemplo breve: con mu igual a cero y sigma igual a uno, la mediana es uno, pero la media es la raíz de e, unos 1,65, y la moda es 0,37. Tres «centros» distintos para una misma ley. La probabilidad de superar e al cuadrado, unos 7,39, es la misma que la de que una normal estándar supere dos, es decir, 2,3 por ciento. Conecta con Normal, con Cambio de variables con Jacobiano y con Momentos y colas pesadas, porque sus colas son más pesadas que las de una normal.
 
-### B20-C13 — Weibull
+### B20-C07 — Weibull
 
 La pregunta es cómo modelar el tiempo hasta un fallo cuando el riesgo cambia con la edad. La Weibull tiene un parámetro de escala y uno de forma. Si la forma es uno, es una exponencial. Si es menor que uno, el riesgo baja con el tiempo, como en objetos que fallan al principio y luego duran. Si es mayor que uno, el riesgo sube, como en el desgaste.
 
 Un ejemplo breve: con forma dos y escala diez, la probabilidad de sobrevivir hasta el tiempo diez es la exponencial de menos uno, 0,368, y la tasa instantánea de fallo pasa de 0,1 en el tiempo cinco a 0,2 en el diez. Lo que cuesta es leer la forma como «cuánto envejece» el sistema. Conecta con Exponencial, con Supervivencia y hazard y con Simulación inversa, porque su cuantil se escribe en forma cerrada.
 
-### B20-C15 — Pareto
+### B20-C08 — Pareto
 
 Esta clase introduce las colas de potencia. En la Pareto, la probabilidad de superar un valor x decrece como x elevado a menos alfa, y no como una exponencial. Por eso los valores enormes, aunque raros, aparecen con una frecuencia que una campana consideraría imposible. El parámetro alfa manda: cuanto menor es, más pesada es la cola.
 
 Un ejemplo breve: con valor mínimo uno y alfa igual a dos, la probabilidad de superar diez es de uno por ciento y la de superar cien es de 0,01 por ciento, solo cien veces menos aunque el umbral sea diez veces mayor. La media es dos. Con alfa menor o igual que uno la media ni siquiera existe. Lo que cuesta es aceptar que un parámetro pueda hacer desaparecer un momento. Conecta con Cauchy, con Momentos y colas pesadas y con Cuantiles y percentiles extremos.
 
-### B20-C17 — Student
+### B20-C09 — Student
 
 La pregunta es qué distribución sigue una media muestral cuando la desviación típica no se conoce y hay que estimarla con los mismos datos. La respuesta es la t de Student. Se parece a la normal, con forma de campana simétrica, pero con colas más pesadas. Un parámetro, los grados de libertad, controla cuánto: con pocos grados las colas son gruesas y con muchos la t se confunde con la normal.
 
 Un ejemplo breve: con cinco grados de libertad la varianza es cinco tercios, 1,67, frente a uno de la normal; con diez baja a 1,25. Con un solo grado es la Cauchy. Lo que cuesta es entender qué son los grados de libertad, que no son un conteo de datos sin más. Conecta con Chi cuadrado, porque la t se construye con ella en el denominador, con Cauchy y con la inferencia que viene en bloques posteriores.
 
-### B20-C19 — Chi cuadrado
+### B20-C10 — Chi cuadrado
 
 Aquí se estudia la distribución de una suma de cuadrados de normales estándar independientes. El número de sumandos son los grados de libertad. Siempre toma valores positivos y es asimétrica hacia la derecha. Es un caso especial de la gamma, y por eso comparte con ella la elegancia de las fórmulas.
 
 Un ejemplo breve: con un grado de libertad, superar 3,841 tiene probabilidad 0,05, porque equivale a que una normal estándar quede fuera del intervalo de menos 1,96 a 1,96. Con dos grados, el umbral para 0,05 es 5,991. Lo que cuesta es ver por qué elevar al cuadrado cambia la forma de la ley. Conecta con Normal, Gamma, Student y F, y es la base de los contrastes de bondad de ajuste que verás más adelante.
 
-### B20-C21 — Cambio de escala y localización
+### B20-C11 — Cambio de escala y localización
 
 La pregunta es qué le pasa a una distribución cuando cambias de unidades o desplazas el origen: de centímetros a metros, de grados Celsius a Fahrenheit. Si Y es a por X más b, con a positivo, la media se transforma igual que la variable, la desviación se multiplica por a y la densidad se estira y se desplaza, con un factor uno dividido entre a para que el área siga valiendo uno.
 
 Un ejemplo breve: si una uniforme entre cero y uno se convierte en dos veces X más tres, queda uniforme entre tres y cinco, con altura un medio. Lo que cuesta es olvidar ese factor de la altura. Conecta con Normal y Uniforme, que se estandarizan así, con Transformación con Jacobiano, que es su generalización, y con las familias de localización y escala como la logística y la Cauchy.
 
-### B20-C22 — Transformación de densidades con Jacobiano
+### B20-C12 — Transformación de densidades con Jacobiano
 
 Esta clase responde a «si conozco la densidad de X, ¿cuál es la de una función de X?». La regla, para una función estrictamente creciente o decreciente, es que la nueva densidad en y es la antigua evaluada en la preimagen, multiplicada por el valor absoluto de la derivada de la preimagen. Ese factor es el jacobiano. Mide cuánto se estira o se comprime el eje en cada punto.
 
 Un ejemplo breve: si X es normal estándar y se define Y como e elevado a X, la densidad de Y en y es la normal evaluada en el logaritmo de y, dividida entre y. Eso es la lognormal. Lo que cuesta es no olvidar el valor absoluto ni dividir entre el factor equivocado. Conecta con Cambio de escala, con Lognormal, con Chi cuadrado y con Logaritmos de densidad.
 
-### B20-C23 — Logaritmos de densidad
+### B20-C13 — Logaritmos de densidad
 
 La pregunta es por qué los programas casi nunca multiplican densidades, sino que suman sus logaritmos. Porque el producto de cientos de números pequeños se vuelve cero en un ordenador, mientras que la suma de sus logaritmos se mantiene en un rango manejable. Además, el logaritmo convierte potencias y exponenciales en productos y sumas, lo que simplifica los cálculos.
 
 Un ejemplo breve: el logaritmo de la densidad normal estándar en x igual a uno es menos 1,419. Si tienes mil datos, cada uno con densidad cercana a 0,2, el producto sería del orden de diez elevado a menos setecientos, que un ordenador de doble precisión redondea a cero, mientras que la suma de logaritmos, unos menos mil seiscientos, se guarda sin problema. Lo que cuesta es recordar que una densidad puede ser mayor que uno y que su logaritmo sea positivo. Conecta con Jacobiano y con Máxima verosimilitud.
 
-### B20-C24 — Normal multivariante
+### B20-C14 — Normal multivariante
 
 La pregunta es cómo se describen varias variables normales a la vez, con sus dependencias. Se necesita un vector de medias y una matriz de covarianzas, que reúne las varianzas en la diagonal y las covarianzas fuera de ella. Una propiedad notable es que cualquier combinación lineal de variables conjuntamente normales es normal, y que, en este caso especial, correlación cero equivale a independencia.
 
 Un ejemplo breve: con dos variables de varianza uno y correlación 0,6, la suma tiene varianza 3,2, y condicionada a que la primera valga x, la segunda sigue siendo normal con media 0,6 por x y varianza 0,64. Lo que cuesta es visualizar las elipses de densidad constante y recordar que «correlación cero implica independencia» solo vale aquí, no en general. Conecta con Normal, con Covarianza y correlación de bloques anteriores y con Mezclas gaussianas.
 
-### B20-C25 — Distribución F
+### B20-C15 — Distribución F
 
 La pregunta es cómo comparar dos variabilidades. La F es el cociente de dos chi cuadrado, cada una dividida entre sus grados de libertad. Tiene, por tanto, dos parámetros, uno para el numerador y otro para el denominador. Es positiva, asimétrica y, cuando el denominador tiene muchos grados de libertad, su media se acerca a uno.
 
 Un ejemplo breve: con diez grados de libertad en el denominador, la media de la F es diez entre ocho, es decir, 1,25, aunque el cociente de dos varianzas iguales «debería» valer uno. Es un efecto de que el denominador fluctúa. Lo que cuesta es el orden de los grados de libertad, porque intercambiarlos da otra distribución. Conecta con Chi cuadrado, con Student, ya que el cuadrado de una t es una F con un grado en el numerador, y con el análisis de la varianza de bloques posteriores.
 
-### B20-C26 — Distribución Cauchy
+### B20-C16 — Distribución Cauchy
 
 Esta clase es un contraejemplo instructivo. La Cauchy tiene forma de campana, pero sus colas son tan pesadas que no tiene media ni varianza. Sus parámetros no son media y desviación, sino un centro, que es la mediana, y una escala, que es la mitad del rango entre los cuartiles. Es la t de Student con un grado de libertad.
 
 Un ejemplo breve: la probabilidad de que una Cauchy estándar supere diez es 0,0317, unas 3 de cada 100, mientras que en una normal estándar sería menor que diez elevado a menos veintitrés. Si promedias muestras de una Cauchy, el promedio no se estabiliza: el de cien mil datos es tan errático como el de uno solo. Lo que cuesta es aceptar que la ley de los grandes números pueda fallar. Conecta con Student, Pareto y Momentos y colas pesadas.
 
-### B20-C27 — Distribución logística
+### B20-C17 — Distribución logística
 
 La pregunta es qué hay de nuevo en una campana cuyas colas son algo más pesadas que las de la normal y cuya acumulada tiene una forma sencilla. La logística tiene acumulada uno dividido entre uno más e elevado a menos x, con parámetros de localización y escala. Su acumulada tiene forma de S y se puede invertir a mano, lo que facilita simular y ajustar.
 
 Un ejemplo breve: en la logística estándar, la probabilidad de quedar por debajo de dos es 0,881, y la desviación típica es pi entre la raíz de tres, unos 1,81. Lo que cuesta es compararla con la normal sin creer que son lo mismo: se parecen en el centro y se separan en las colas. Conecta con Normal, con Cambio de escala y con la regresión logística de bloques posteriores, donde la función S aparece como modelo de probabilidad.
 
-### B20-C28 — Distribución triangular
+### B20-C18 — Distribución triangular
 
 La pregunta es cómo modelar una cantidad de la que solo se conoce un mínimo, un máximo y un valor más probable. La triangular tiene esos tres parámetros y una densidad en forma de tejado. Es útil cuando faltan datos y se recurre al juicio de personas expertas.
 
 Un ejemplo breve: con mínimo cero, moda dos y máximo seis, la media es la suma de los tres divididos entre tres, 2,67, la varianza es 1,56 y la probabilidad de quedar por debajo de la moda es un tercio. Lo que cuesta es notar que la media no coincide con la moda cuando la forma es asimétrica. Conecta con Uniforme, de la que es una generalización, y con Distribuciones truncadas. Es un modelo de apoyo para simulaciones sencillas, no una ley que la naturaleza produzca por sí sola.
 
-### B20-C29 — Distribuciones truncadas
+### B20-C19 — Distribuciones truncadas
 
 La pregunta es qué ocurre si solo observamos la variable dentro de un tramo, o si sabemos que está dentro de él. La densidad truncada es la original restringida al tramo y reescalada, dividiendo entre la probabilidad de ese tramo, para que el área vuelva a valer uno. Truncar cambia la media y reduce la varianza.
 
 Un ejemplo breve: una normal estándar truncada a valores positivos tiene media 0,798 y varianza 0,363, bastante menor que uno. Si se trunca a valores mayores que uno, la media sube a 1,525. Lo que cuesta es distinguir truncar de censurar: en lo truncado el dato fuera del tramo no existe; en lo censurado se sabe que existe, pero no su valor. Conecta con Normal, Beta, Supervivencia (los datos censurados) y Máxima verosimilitud.
 
-### B20-C30 — Mezclas gaussianas
+### B20-C20 — Mezclas gaussianas
 
 La pregunta es cómo describir datos que provienen de varios grupos mezclados. Una mezcla gaussiana es un promedio ponderado de varias normales. Con ella se pueden producir densidades con dos picos, asimetrías o colas más pesadas que las de cualquier normal individual.
 
 Un ejemplo breve: una mezcla a partes iguales de una normal de media cero y otra de media cuatro, ambas con varianza uno, tiene media dos y varianza cinco, porque a la varianza dentro de cada grupo se suma la varianza entre grupos. Lo que cuesta es no confundir una mezcla con una suma: sumar variables normales da otra normal, y mezclar densidades no. Conecta con Normal multivariante, con Máxima verosimilitud y con la agrupación de datos en bloques de aprendizaje automático.
 
-### B20-C31 — Modelos de supervivencia y hazard
+### B20-C21 — Modelos de supervivencia y hazard
 
 La pregunta es cómo hablar del tiempo hasta un suceso cuando algunos casos aún no han ocurrido. La función de supervivencia es la probabilidad de superar un tiempo t. La función de riesgo o hazard es la tasa instantánea de fallo entre quienes han sobrevivido hasta t. Las dos se obtienen una de la otra y de la densidad.
 
 Un ejemplo breve: en la exponencial el riesgo es constante e igual a lambda; en la Weibull de forma dos crece en línea recta con el tiempo. Lo que cuesta es entender que el riesgo no es una probabilidad sino una tasa, y que los datos censurados, aquellos en que el suceso aún no ocurre al terminar el estudio, no se pueden descartar sin sesgar. Conecta con Exponencial, Weibull, Truncadas y Máxima verosimilitud.
 
-### B20-C32 — Cuantiles y percentiles extremos
+### B20-C22 — Cuantiles y percentiles extremos
 
 La pregunta es qué valor deja una proporción dada de la probabilidad por debajo. El cuantil es la inversa de la acumulada. Los extremos, como el percentil noventa y nueve, importan porque marcan umbrales de riesgo: cuánto hay que aguantar para cubrir casi todos los casos.
 
 Un ejemplo breve: con tasa 0,5, el percentil noventa y nueve de una exponencial es 9,21, mientras que la mediana es solo 1,39. Para una Weibull de forma dos y escala diez son 21,5 y 8,3. Lo que cuesta es que los cuantiles extremos se estiman mal con pocos datos y que dependen mucho de la forma de la cola que se suponga. Conecta con Pareto, Cauchy, Colas pesadas y Gráficos Q-Q.
 
-### B20-C33 — Métodos de ajuste por máxima verosimilitud
+### B20-C23 — Métodos de ajuste por máxima verosimilitud
 
 La pregunta es cómo elegir los parámetros de una familia a partir de datos. La verosimilitud es la densidad evaluada en los datos observados, vista como función de los parámetros. El método de máxima verosimilitud escoge los parámetros que la hacen mayor. En la práctica se maximiza su logaritmo.
 
 Un ejemplo breve: con tiempos de espera dos, tres y cinco, la estimación de la tasa de una exponencial es tres entre diez, 0,3, es decir, uno dividido entre la media. Con datos cuatro, seis y ocho de una normal, la estimación de la varianza es 2,67 si se divide entre n, y 4 si se divide entre n menos uno. Lo que cuesta es que máxima verosimilitud no garantiza ausencia de sesgo. Conecta con Logaritmos de densidad, Truncadas, Mezclas y Gráficos Q-Q.
 
-### B20-C34 — Comparación de familias con gráficos Q-Q
+### B20-C24 — Comparación de familias con gráficos Q-Q
 
 La pregunta es cómo saber si unos datos se parecen a una familia sin depender solo de una prueba numérica. Un gráfico cuantil-cuantil coloca en un eje los cuantiles de los datos y en el otro los de la ley propuesta. Si encajan, los puntos caen sobre una recta. Las desviaciones de la recta tienen forma reconocible: curvas en los extremos delatan colas pesadas o ligeras.
 
 Un ejemplo breve: unos datos exponenciales dibujados contra una normal forman una curva en forma de J, por su asimetría, y los de una Cauchy muestran extremos que se disparan hacia arriba y hacia abajo. Lo que cuesta es leer el gráfico sin ver patrones donde solo hay ruido con pocos puntos. Conecta con Cuantiles extremos, Colas pesadas, Máxima verosimilitud y el análisis exploratorio de B21.
 
-### B20-C35 — Momentos y colas pesadas
+### B20-C25 — Momentos y colas pesadas
 
 La pregunta es cuántos momentos, es decir, promedios de potencias de la variable, existen. Una cola es pesada cuando decrece más despacio que una exponencial. En esos casos, algunos momentos son infinitos o no existen, y los resúmenes habituales dejan de ser fiables.
 
 Un ejemplo breve: en una Pareto con valor mínimo uno y alfa igual a tres, la media es 1,5 y la varianza es 0,75; con alfa igual a dos, la media existe, pero la varianza no. La t de Student con dos grados de libertad tiene media y no tiene varianza. Lo que cuesta es renunciar a la tranquilidad de «la media muestral siempre converge». Conecta con Pareto, Cauchy, Student, Lognormal y Cuantiles extremos.
 
-### B20-C36 — Simulación por transformación inversa
+### B20-C26 — Simulación por transformación inversa
 
 La pregunta final es cómo producir, con un ordenador, números aleatorios de la ley que se quiera. La idea es sencilla: si U es uniforme entre cero y uno y F es la acumulada de la ley deseada, entonces la inversa de F evaluada en U tiene exactamente esa ley. Sirve cuando la inversa se puede escribir.
 
@@ -595,7 +595,7 @@ Simula todo lo que puedas. Genera mil, cien mil datos y compara su histograma, s
 
 Lleva una hoja de «convenciones». Para cada familia, anota cómo la define cada herramienta que uses: tasa o escala, desviación o varianza, grados de libertad. Es una hoja pequeña que evita errores grandes.
 
-Dosifica el ritmo. Las diez primeras clases se pueden estudiar a razón de una por sesión. Las de profundización se agrupan mejor en tres paquetes: herramientas (C21 a C24 y C27), nuevas familias y recortes (C25, C26, C28 a C30), y práctica con datos (C31 a C36). Intercala siempre un día de repaso con la autoevaluación de este bloque, que está en [AUTOEVALUACION.md](AUTOEVALUACION.md).
+Dosifica el ritmo. Las diez primeras clases se pueden estudiar a razón de una por sesión. Las de profundización se agrupan mejor en tres paquetes: herramientas (C11 a C14 y C17), nuevas familias y recortes (C15, C16, C18 a C20), y práctica con datos (C21 a C26). Intercala siempre un día de repaso con la autoevaluación de este bloque, que está en [AUTOEVALUACION.md](AUTOEVALUACION.md).
 
 Por último, tolera la incomodidad de la cola. Es la parte menos intuitiva del bloque, porque trata de sucesos que casi no ocurren. Dedica tiempo extra a las clases de Pareto, Cauchy, momentos y cuantiles extremos, y vuelve a la segunda figura cuando tengas dudas.
 

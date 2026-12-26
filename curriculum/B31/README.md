@@ -106,7 +106,7 @@ La primera figura es un mapa visual de las veintiséis clases en el orden en que
 
 ![Mapa de las veintiséis clases del bloque en dos fases](../../assets/diagrams/B31/01-mapa-de-clases.svg)
 
-Hay un detalle de numeración que conviene entender. Los números de las clases del núcleo avanzan de dos en dos (C01, C03, C05 y así hasta C19), mientras que los de la profundización avanzan de uno en uno (de C21 a C36). Es una herencia de cómo se numeraron las clases en el programa. No indica dificultad: lo que manda es la secuencia de estudio, que es la que sigue el mapa y la tabla de clases.
+Las clases se numeran de forma consecutiva, de C01 a C26, en el mismo orden en que se estudian.
 
 La segunda figura es la imagen que más usaremos en todo el bloque. Muestra un programa lineal de dos variables. El polígono azul es la región factible: todas las decisiones que cumplen las restricciones. Las rectas discontinuas son rectas de nivel del objetivo: puntos donde el objetivo vale lo mismo. A medida que el valor sube, la recta se desplaza hacia arriba y a la derecha. El último punto de la región que la recta alcanza antes de salirse es el óptimo, y aquí es un vértice, el punto (3, 1), donde el objetivo vale 11.
 
@@ -120,31 +120,31 @@ Fíjate en la flecha morada. Es el gradiente del objetivo en el óptimo, un vect
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
 | [B31-C01 — Objetivo](B31-C01.md) | 📝 ficha (por desarrollar) | B03, B04 |
-| [B31-C03 — Restricciones](B31-C03.md) | 📝 ficha (por desarrollar) | B03, B04 |
-| [B31-C05 — Factibilidad](B31-C05.md) | 📝 ficha (por desarrollar) | B03, B04 |
-| [B31-C07 — Óptimo local](B31-C07.md) | 📝 ficha (por desarrollar) | B03, B04 |
-| [B31-C09 — Convexidad](B31-C09.md) | 📝 ficha (por desarrollar) | B03, B04 |
-| [B31-C11 — Programación lineal](B31-C11.md) | 📝 ficha (por desarrollar) | B03, B04 |
-| [B31-C13 — Dualidad](B31-C13.md) | 📝 ficha (por desarrollar) | B03, B04 |
-| [B31-C15 — KKT](B31-C15.md) | 📝 ficha (por desarrollar) | B03, B04 |
-| [B31-C17 — Gradiente](B31-C17.md) | 📝 ficha (por desarrollar) | B03, B04 |
-| [B31-C19 — Sensibilidad](B31-C19.md) | 📝 ficha (por desarrollar) | B03, B04 |
-| [B31-C21 — Conjuntos convexos](B31-C21.md) | 📝 ficha (por desarrollar) | B03, B04 |
-| [B31-C22 — Funciones convexas y subgradientes](B31-C22.md) | 📝 ficha (por desarrollar) | B03, B04 |
-| [B31-C23 — Formulación matricial de LP](B31-C23.md) | 📝 ficha (por desarrollar) | B03, B04 |
-| [B31-C24 — Método simplex conceptual](B31-C24.md) | 📝 ficha (por desarrollar) | B03, B04 |
-| [B31-C25 — Puntos interiores](B31-C25.md) | 📝 ficha (por desarrollar) | B03, B04 |
-| [B31-C26 — Dualidad débil y fuerte](B31-C26.md) | 📝 ficha (por desarrollar) | B03, B04 |
-| [B31-C27 — Holgura complementaria](B31-C27.md) | 📝 ficha (por desarrollar) | B03, B04 |
-| [B31-C28 — Condiciones de Slater](B31-C28.md) | 📝 ficha (por desarrollar) | B03, B04 |
-| [B31-C29 — Descenso de gradiente y búsqueda de paso](B31-C29.md) | 📝 ficha (por desarrollar) | B03, B04 |
-| [B31-C30 — Newton y quasi-Newton](B31-C30.md) | 📝 ficha (por desarrollar) | B03, B04 |
-| [B31-C31 — Optimización no diferenciable](B31-C31.md) | 📝 ficha (por desarrollar) | B03, B04 |
-| [B31-C32 — Restricciones de igualdad](B31-C32.md) | 📝 ficha (por desarrollar) | B03, B04 |
-| [B31-C33 — Optimización multiobjetivo y Pareto](B31-C33.md) | 📝 ficha (por desarrollar) | B03, B04 |
-| [B31-C34 — Estabilidad de soluciones](B31-C34.md) | 📝 ficha (por desarrollar) | B03, B04 |
-| [B31-C35 — Certificados numéricos](B31-C35.md) | 📝 ficha (por desarrollar) | B03, B04 |
-| [B31-C36 — Escalado y condicionamiento](B31-C36.md) | 📝 ficha (por desarrollar) | B03, B04 |
+| [B31-C02 — Restricciones](B31-C02.md) | 📝 ficha (por desarrollar) | B03, B04 |
+| [B31-C03 — Factibilidad](B31-C03.md) | 📝 ficha (por desarrollar) | B03, B04 |
+| [B31-C04 — Óptimo local](B31-C04.md) | 📝 ficha (por desarrollar) | B03, B04 |
+| [B31-C05 — Convexidad](B31-C05.md) | 📝 ficha (por desarrollar) | B03, B04 |
+| [B31-C06 — Programación lineal](B31-C06.md) | 📝 ficha (por desarrollar) | B03, B04 |
+| [B31-C07 — Dualidad](B31-C07.md) | 📝 ficha (por desarrollar) | B03, B04 |
+| [B31-C08 — KKT](B31-C08.md) | 📝 ficha (por desarrollar) | B03, B04 |
+| [B31-C09 — Gradiente](B31-C09.md) | 📝 ficha (por desarrollar) | B03, B04 |
+| [B31-C10 — Sensibilidad](B31-C10.md) | 📝 ficha (por desarrollar) | B03, B04 |
+| [B31-C11 — Conjuntos convexos](B31-C11.md) | 📝 ficha (por desarrollar) | B03, B04 |
+| [B31-C12 — Funciones convexas y subgradientes](B31-C12.md) | 📝 ficha (por desarrollar) | B03, B04 |
+| [B31-C13 — Formulación matricial de LP](B31-C13.md) | 📝 ficha (por desarrollar) | B03, B04 |
+| [B31-C14 — Método simplex conceptual](B31-C14.md) | 📝 ficha (por desarrollar) | B03, B04 |
+| [B31-C15 — Puntos interiores](B31-C15.md) | 📝 ficha (por desarrollar) | B03, B04 |
+| [B31-C16 — Dualidad débil y fuerte](B31-C16.md) | 📝 ficha (por desarrollar) | B03, B04 |
+| [B31-C17 — Holgura complementaria](B31-C17.md) | 📝 ficha (por desarrollar) | B03, B04 |
+| [B31-C18 — Condiciones de Slater](B31-C18.md) | 📝 ficha (por desarrollar) | B03, B04 |
+| [B31-C19 — Descenso de gradiente y búsqueda de paso](B31-C19.md) | 📝 ficha (por desarrollar) | B03, B04 |
+| [B31-C20 — Newton y quasi-Newton](B31-C20.md) | 📝 ficha (por desarrollar) | B03, B04 |
+| [B31-C21 — Optimización no diferenciable](B31-C21.md) | 📝 ficha (por desarrollar) | B03, B04 |
+| [B31-C22 — Restricciones de igualdad](B31-C22.md) | 📝 ficha (por desarrollar) | B03, B04 |
+| [B31-C23 — Optimización multiobjetivo y Pareto](B31-C23.md) | 📝 ficha (por desarrollar) | B03, B04 |
+| [B31-C24 — Estabilidad de soluciones](B31-C24.md) | 📝 ficha (por desarrollar) | B03, B04 |
+| [B31-C25 — Certificados numéricos](B31-C25.md) | 📝 ficha (por desarrollar) | B03, B04 |
+| [B31-C26 — Escalado y condicionamiento](B31-C26.md) | 📝 ficha (por desarrollar) | B03, B04 |
 <!-- clases:fin -->
 
 
@@ -156,103 +156,103 @@ Cada descripción sigue el mismo guion: la pregunta que responde la clase, su id
 
 La pregunta es qué significa «lo mejor». Un objetivo es una función que convierte cada decisión en un número, y optimizar es hacer ese número lo más pequeño (minimizar) o lo más grande (maximizar) posible. Maximizar f equivale a minimizar menos f, así que basta con aprender una de las dos direcciones. Un ejemplo breve: si el beneficio de un taller es 3 por cada unidad del producto A y 2 por cada unidad del B, el objetivo es 3x + 2y. La clase insiste en que elegir el objetivo ya es una decisión importante: dos objetivos razonables pueden dar respuestas opuestas. Lo que suele costar es separar el objetivo de lo que «de verdad» se quiere, porque a veces solo medimos un sustituto. Conecta con Restricciones, que acotan qué decisiones valen, y con Optimización multiobjetivo y Pareto, donde hay varios objetivos a la vez.
 
-### B31-C03 — Restricciones
+### B31-C02 — Restricciones
 
 Aquí se responde a qué decisiones están permitidas. Una restricción es una condición sobre las variables: una desigualdad, como que el peso total no supere cien kilos, o una igualdad, como que las proporciones sumen uno. Las restricciones recortan el espacio de decisiones y suelen ser lo que hace interesante al problema: sin ellas, muchos objetivos no tendrían óptimo. Un ejemplo: con x + y ≤ 4 se dice que el tiempo total entre dos tareas no pasa de cuatro horas. La clase distingue restricciones de desigualdad y de igualdad, lineales y no lineales, y explica por qué una restricción puede estar «activa» (se cumple con igualdad en la solución) o «inactiva». Cuesta olvidarse de las cotas de signo, como x ≥ 0, que también son restricciones. Conecta con Factibilidad y, más adelante, con KKT y Holgura complementaria.
 
-### B31-C05 — Factibilidad
+### B31-C03 — Factibilidad
 
 La pregunta es si existe alguna decisión que cumpla todas las restricciones a la vez. Un punto es factible si las cumple todas; el conjunto de todos esos puntos es la región factible. Puede ser vacía: si pides x ≥ 3 y a la vez x ≤ 2, no hay solución posible. También puede no estar acotada, y entonces un objetivo ambicioso puede crecer sin límite. La clase enseña a distinguir tres desenlaces: hay óptimo, el problema es infactible o el problema es no acotado. Un ejemplo útil es comprobar a mano si el punto (3, 1) cumple las cuatro restricciones del ejemplo del bloque. Lo que suele costar es entender que factible no significa bueno: solo significa permitido. Conecta con Óptimo local y con los métodos de símplex y puntos interiores, que primero deben encontrar un punto factible.
 
-### B31-C07 — Óptimo local
+### B31-C04 — Óptimo local
 
 Aquí se pregunta qué quiere decir que un punto sea el mejor. Un óptimo local es un punto factible que no se puede mejorar moviéndose un poco; un óptimo global es el mejor de toda la región. Imagina una cordillera: la cima de una colina cercana es un máximo local, y el pico más alto del mundo es el máximo global. Para un mínimo, piensa en valles. La clase explica que, en general, un método que solo mira alrededor puede quedarse atascado en un valle que no es el más profundo. Un ejemplo: una función con dos valles tiene dos mínimos locales y solo uno es global. Cuesta aceptar que «mi algoritmo dejó de mejorar» no prueba que sea global. Conecta con Convexidad, la propiedad que elimina el problema, y con Gradiente.
 
-### B31-C09 — Convexidad
+### B31-C05 — Convexidad
 
 La pregunta es qué propiedad hace que un problema sea fácil de resolver con garantías. Un conjunto es convexo si el segmento entre dos puntos cualesquiera del conjunto queda dentro de él. Una función es convexa si el segmento entre dos puntos de su gráfica queda por encima de la gráfica; su forma recuerda a un cuenco. La gran noticia es que, en un problema convexo, todo óptimo local es global. Ejemplo: f(x) = x al cuadrado es convexa, y su único mínimo, en cero, es el mínimo de todos. Lo que suele costar es reconocer convexidad en un problema real y no confiar en la intuición visual. Conecta con Conjuntos convexos, con Funciones convexas y subgradientes y con Dualidad, que funciona especialmente bien en este mundo.
 
-### B31-C11 — Programación lineal
+### B31-C06 — Programación lineal
 
 Se estudia el caso más sencillo y más usado: objetivo lineal y restricciones lineales. La idea central es geométrica. La región factible es un poliedro, una figura con caras planas, y un objetivo lineal alcanza su óptimo en un vértice, siempre que el óptimo exista. Un ejemplo: maximizar 3x + 2y con x + y ≤ 4, x + 3y ≤ 7, x ≤ 3 y x, y ≥ 0 da el vértice (3, 1) con valor 11. La clase explica cómo formular problemas de mezclas, asignación y transporte como programas lineales. Cuesta convertir un enunciado en palabras en variables y desigualdades sin olvidar ninguna condición. Conecta con Formulación matricial de LP, con el método símplex y con Dualidad, porque todo programa lineal tiene otro programa gemelo.
 
-### B31-C13 — Dualidad
+### B31-C07 — Dualidad
 
 La pregunta es si un problema de optimización puede mirarse desde otro lado y qué se gana con ello. A todo problema, llamado primal, se le asocia un problema dual con una variable por cada restricción. Esas variables miden cuánto «vale» cada restricción. La intuición es la de un mercado de recursos: si en vez de producir vendieras tus recursos, ¿a qué precios mínimos te compensaría? En el ejemplo del bloque, los precios son 2 para la restricción x + y ≤ 4, 0 para x + 3y ≤ 7 y 1 para x ≤ 3, y el valor del dual también es 11. Lo que cuesta es ver que el dual da una cota del primal. Conecta con Dualidad débil y fuerte, con Holgura complementaria y con KKT.
 
-### B31-C15 — KKT
+### B31-C08 — KKT
 
 Se responde a cómo reconocer un óptimo cuando hay restricciones. Las condiciones de Karush, Kuhn y Tucker, abreviadas KKT, dicen que en el óptimo el gradiente del objetivo se compensa exactamente con los gradientes de las restricciones activas, ponderados por multiplicadores que no son negativos. Es la imagen de la flecha atrapada por las paredes. Ejemplo: minimizar (x − 2)² + (y − 1)² con x + y ≤ 2 da el punto (3/2, 1/2) y un multiplicador igual a 1. Lo que cuesta es recordar las cuatro piezas: factibilidad del primal, signo de los multiplicadores, holgura complementaria y gradiente compensado. Conecta con Restricciones de igualdad, con Holgura complementaria y con Condiciones de Slater, que dicen cuándo KKT es suficiente y necesario.
 
-### B31-C17 — Gradiente
+### B31-C09 — Gradiente
 
 La pregunta es hacia dónde hay que moverse para mejorar. El gradiente de una función de varias variables es el vector con sus derivadas parciales, y apunta en la dirección de mayor crecimiento. Para minimizar, se camina en sentido contrario. Un ejemplo: para f(x, y) = x² + 3y², el gradiente en (1, 1) es (2, 6), así que el mejor movimiento local es hacia (−2, −6). La clase conecta el gradiente con las curvas de nivel, a las que siempre es perpendicular, y con la condición necesaria de óptimo sin restricciones: gradiente igual a cero. Cuesta recordar que el gradiente solo informa de lo local y que un punto con gradiente cero puede ser mínimo, máximo o punto de silla. Conecta con Descenso de gradiente y búsqueda de paso y con Sensibilidad.
 
-### B31-C19 — Sensibilidad
+### B31-C10 — Sensibilidad
 
 Se pregunta cuánto cambia la solución cuando cambian los datos. Los datos de un problema, como los límites de las restricciones o los coeficientes del objetivo, casi nunca son exactos, así que interesa saber qué pasa si varían un poco. La idea central es que el multiplicador de una restricción es su precio sombra: cuánto mejora el objetivo por cada unidad extra de recurso, mientras no cambie el conjunto de restricciones activas. Ejemplo: subir de 4 a 4,2 el límite de x + y mejora el óptimo en 2 por 0,2, es decir, 0,4. Lo que cuesta es recordar que el precio solo vale dentro de un margen. Conecta con Dualidad, con Estabilidad de soluciones y con Escalado y condicionamiento.
 
-### B31-C21 — Conjuntos convexos
+### B31-C11 — Conjuntos convexos
 
 Aquí se estudia la geometría de las regiones factibles. Un conjunto es convexo si contiene todos los segmentos que unen dos de sus puntos. Rectas, semiplanos, bolas y poliedros lo son; un anillo o una media luna, no. La clase muestra que la intersección de conjuntos convexos es convexa, y por eso las regiones definidas por muchas restricciones convexas siguen siendo convexas. Un ejemplo: la región del bloque es la intersección de cinco semiplanos. También se introduce la combinación convexa, un promedio ponderado con pesos no negativos que suman uno. Lo que cuesta es ver convexidad en espacios de muchas dimensiones donde no se puede dibujar. Conecta con Convexidad y con Funciones convexas y subgradientes.
 
-### B31-C22 — Funciones convexas y subgradientes
+### B31-C12 — Funciones convexas y subgradientes
 
 Se responde a cómo reconocer y manejar funciones convexas, incluso cuando tienen picos. Una función es convexa si la región por encima de su gráfica es un conjunto convexo. Si es derivable, su gráfica queda siempre por encima de cualquier tangente. Cuando no es derivable, como el valor absoluto en cero, aparece el subgradiente: la pendiente de cualquier recta que toca la gráfica y se queda por debajo. Ejemplo: para el valor absoluto, en cero cualquier pendiente entre −1 y 1 es un subgradiente. La clase da criterios sencillos de convexidad, como la segunda derivada no negativa. Cuesta aceptar que en un punto haya muchos subgradientes a la vez. Conecta con Optimización no diferenciable y con Convexidad.
 
-### B31-C23 — Formulación matricial de LP
+### B31-C13 — Formulación matricial de LP
 
 La pregunta es cómo escribir un programa lineal de forma compacta para que cualquier método lo reconozca. La forma habitual es: minimizar c·x con A x ≤ b y x ≥ 0, donde c es el vector de costes, A la matriz de coeficientes y b el vector de límites. Cada fila de A es una restricción. Ejemplo: en el problema del bloque, A tiene filas (1, 1), (1, 3) y (1, 0), y b vale (4, 7, 3). La clase muestra cómo pasar de desigualdades a igualdades añadiendo variables de holgura, que miden lo que sobra en cada restricción. Lo que cuesta es llevar los signos al convertir un máximo en un mínimo. Conecta con Programación lineal y con el símplex, que trabaja justo con esa forma.
 
-### B31-C24 — Método simplex conceptual
+### B31-C14 — Método simplex conceptual
 
 Se explica cómo recorrer los vértices de una región factible para encontrar el mejor. La idea es sencilla: se parte de un vértice, se mira por qué arista mejora el objetivo y se avanza hasta el vértice vecino; cuando ninguna arista mejora, se ha llegado al óptimo. En el ejemplo del bloque, desde el origen se puede ir a (3, 0) con valor 9 y de ahí a (3, 1) con valor 11, donde ninguna arista mejora. La clase es conceptual: no pide mecanizar las tablas, sino entender por qué funciona y por qué casi siempre es rápido. Cuesta aceptar que, en casos patológicos, puede tardar mucho. Conecta con Formulación matricial, con Puntos interiores como alternativa y con Dualidad.
 
-### B31-C25 — Puntos interiores
+### B31-C15 — Puntos interiores
 
 La pregunta es si se puede llegar al óptimo sin caminar por el borde. Los métodos de puntos interiores avanzan por dentro de la región factible, siguiendo una trayectoria que se acerca al óptimo evitando las paredes mediante una función barrera: un término que crece mucho cerca de la frontera. Es como caminar por el centro de un pasillo en lugar de rozar las paredes. La clase explica la idea sin entrar en demostraciones de complejidad y la compara con el símplex: pasos más caros pero muy pocos. Un ejemplo es la barrera logarítmica, que castiga acercarse a una restricción. Cuesta entender el papel de un parámetro que se va reduciendo. Conecta con Programación lineal, con Newton y con Dualidad.
 
-### B31-C26 — Dualidad débil y fuerte
+### B31-C16 — Dualidad débil y fuerte
 
 Se precisa qué garantiza la dualidad. La dualidad débil dice que cualquier valor del dual es una cota del valor del primal: para un problema de mínimo, el dual nunca supera al primal. La dualidad fuerte dice que, bajo ciertas condiciones, los dos valores coinciden. Ejemplo: en el bloque, cualquier plan factible da un valor menor o igual que 11 y cualquier precio factible da un valor mayor o igual que 11; como se alcanzan los dos, 11 es el valor óptimo. La diferencia entre ambos valores se llama brecha de dualidad. Cuesta separar lo que se cumple siempre (la débil) de lo que exige condiciones (la fuerte). Conecta con Condiciones de Slater, con Holgura complementaria y con Certificados numéricos.
 
-### B31-C27 — Holgura complementaria
+### B31-C17 — Holgura complementaria
 
 La pregunta es cómo se relacionan primal y dual en el óptimo. La holgura complementaria dice que, para cada restricción, o está activa o su multiplicador vale cero; no pueden sobrar ambas cosas a la vez. Dicho con el mercado de recursos: un recurso que sobra no tiene precio. Ejemplo: en el óptimo (3, 1), la restricción x + 3y ≤ 7 vale 6, es decir, sobra una unidad, y su multiplicador es 0. Esta condición permite reconstruir la solución de uno desde la del otro. Cuesta recordar que «o lo uno o lo otro» admite que ambos sean cero, el caso degenerado. Conecta con KKT, con Dualidad débil y fuerte y con Sensibilidad.
 
-### B31-C28 — Condiciones de Slater
+### B31-C18 — Condiciones de Slater
 
 Se responde a cuándo se puede confiar en que no hay brecha de dualidad en un problema convexo. La condición de Slater pide que exista un punto estrictamente factible: uno que cumpla todas las desigualdades con holgura, sin rozar ninguna. Si existe, la dualidad fuerte se cumple y KKT es necesaria y suficiente. Ejemplo: la región x + y ≤ 4 con x ≥ 0 tiene el punto (1, 1), con holgura en todas, así que se cumple. En cambio, una región reducida a una sola recta no tiene punto estricto. La clase advierte de que es una condición suficiente, no necesaria. Cuesta distinguirla de otras condiciones de regularidad. Conecta con Dualidad débil y fuerte y con KKT.
 
-### B31-C29 — Descenso de gradiente y búsqueda de paso
+### B31-C19 — Descenso de gradiente y búsqueda de paso
 
 La pregunta es cómo convertir la idea del gradiente en un algoritmo. El descenso de gradiente repite un paso: nuevo punto igual al punto actual menos un tamaño de paso por el gradiente. Si el paso es muy grande, se pasa de largo y puede divergir; si es muy pequeño, avanza con desesperante lentitud. La búsqueda de paso elige ese tamaño en cada iteración, por ejemplo reduciéndolo hasta lograr una mejora suficiente. Ejemplo: en f(x, y) = (10(x − 1)² + (y − 1)²)/2 un paso de 0,1 converge, pero uno de 0,21 diverge. Cuesta entender por qué la forma del valle importa tanto. Conecta con Gradiente, con Newton y con Escalado y condicionamiento.
 
-### B31-C30 — Newton y quasi-Newton
+### B31-C20 — Newton y quasi-Newton
 
 Se responde a cómo ir más rápido usando la curvatura. El método de Newton aproxima la función por una parábola con la derivada segunda, la matriz hessiana en varias variables, y salta al mínimo de esa parábola. Converge muy deprisa cerca de la solución, pero cada paso resuelve un sistema lineal. Los métodos quasi-Newton, como BFGS, evitan calcular el hessiano estimándolo con los gradientes ya vistos. Ejemplo: el método de Newton para la raíz de x al cubo menos 1 empezando en 2 llega a 1,0000000124 en cinco pasos. Cuesta aceptar que lejos del óptimo puede comportarse mal. Conecta con Descenso de gradiente, con Puntos interiores y con Escalado y condicionamiento.
 
-### B31-C31 — Optimización no diferenciable
+### B31-C21 — Optimización no diferenciable
 
 La pregunta es qué hacer cuando la función tiene picos y no existe el gradiente. Aparece en problemas con valores absolutos, máximos o penalizaciones que suman valores absolutos (la llamada norma uno). La clase presenta el método del subgradiente, que sustituye el gradiente por un subgradiente, y explica por qué exige pasos decrecientes y converge más despacio. También menciona reformulaciones: un valor absoluto puede escribirse con variables auxiliares y restricciones lineales, de modo que el problema vuelve al mundo diferenciable. Ejemplo: minimizar el valor absoluto de x − 3 se resuelve mirando el signo de x − 3. Cuesta ver que un subgradiente no siempre da dirección de descenso. Conecta con Funciones convexas y subgradientes y con Programación lineal.
 
-### B31-C32 — Restricciones de igualdad
+### B31-C22 — Restricciones de igualdad
 
 Aquí se estudia qué cambia cuando las restricciones son igualdades. Una igualdad obliga a moverse sobre una curva o superficie, no dentro de una región. La técnica central es el multiplicador de Lagrange: en el óptimo, el gradiente del objetivo es paralelo al de la restricción. Ejemplo: minimizar x² + y² con x + y = 2 da (1, 1) con multiplicador 2, porque el gradiente (2, 2) es el multiplicador por (1, 1). A diferencia de las desigualdades, el multiplicador de una igualdad puede tener cualquier signo. Cuesta olvidar ese detalle. Conecta con KKT, que unifica ambos casos, y con Newton, que resuelve el sistema de condiciones.
 
-### B31-C33 — Optimización multiobjetivo y Pareto
+### B31-C23 — Optimización multiobjetivo y Pareto
 
 La pregunta es qué significa «lo mejor» cuando hay varios objetivos que chocan. Una decisión domina a otra si es al menos tan buena en todos los objetivos y estrictamente mejor en alguno. Las decisiones que nadie domina forman el frente de Pareto. Ejemplo con dos costes a minimizar y seis opciones ficticias: A(2, 9), B(4, 6), C(5, 7), D(7, 3), E(9, 4) y F(10, 1); C está dominada por B y E por D, así que el frente lo forman A, B, D y F. Elegir un punto del frente exige un criterio extra, como unos pesos. Cuesta aceptar que no hay una solución objetivamente mejor. Conecta con Objetivo y con Sensibilidad.
 
-### B31-C34 — Estabilidad de soluciones
+### B31-C24 — Estabilidad de soluciones
 
 Se responde a si una solución sobrevive a pequeños cambios en los datos. Una solución es estable si al perturbar un poco el problema su óptimo se mueve poco. En la práctica importa mucho: los datos tienen error de medida. La clase distingue estabilidad del valor óptimo, que suele ser buena, y estabilidad del punto óptimo, que puede ser frágil. Ejemplo: si dos opciones tienen costes casi iguales, un cambio minúsculo salta de una a otra aunque el valor apenas cambie. Cuesta separar ambas ideas. Conecta con Sensibilidad, con Escalado y condicionamiento y con Certificados numéricos.
 
-### B31-C35 — Certificados numéricos
+### B31-C25 — Certificados numéricos
 
 La pregunta es cómo demostrar, con números que cualquiera pueda comprobar, que una solución es buena. Un certificado es un dato que acompaña a la solución y permite verificarla sin repetir la búsqueda. Para un programa lineal, un plan factible más un precio dual factible con el mismo valor demuestran el óptimo: en el ejemplo, un plan de valor 11 y unos precios de valor 11. Con tolerancias numéricas se mide la brecha y los residuos de KKT. Cuesta fijar tolerancias razonables, porque con aritmética de coma flotante nada es exacto. Conecta con Dualidad débil y fuerte, con KKT y con Escalado y condicionamiento.
 
-### B31-C36 — Escalado y condicionamiento
+### B31-C26 — Escalado y condicionamiento
 
 Se responde a por qué un problema bien planteado puede resolverse mal. El condicionamiento mide cuánto se amplifican los errores; el número de condición de una matriz es el cociente entre su mayor y su menor valor propio, si es simétrica y definida positiva. Un valle muy alargado, con número de condición alto, hace lentísimo el descenso de gradiente. El escalado cambia las unidades de las variables para que el problema sea más equilibrado. Ejemplo: con valores propios 100 y 1, el descenso con paso 0,01 necesita unas 1.000 iteraciones para acercarse bien. Cuesta aceptar que cambiar de unidades cambie un algoritmo. Conecta con Descenso de gradiente, Newton y Certificados numéricos.
 

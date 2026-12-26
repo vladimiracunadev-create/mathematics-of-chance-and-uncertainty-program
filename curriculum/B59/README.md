@@ -109,7 +109,7 @@ La primera figura es un mapa visual de las veinticuatro clases, ordenadas tal co
 
 ![Mapa de las veinticuatro clases del bloque en dos fases](../../assets/diagrams/B59/01-mapa-de-clases.svg)
 
-Fíjate en un detalle de la numeración. Los números de las clases del núcleo avanzan de dos en dos (C01, C03, C05 y así hasta C19), mientras que los de la profundización avanzan de uno en uno (C21 a C34). Es una herencia del programa y no indica dificultad. Lo que manda es la secuencia de estudio, que es la del mapa y la de la tabla de clases.
+Las clases se numeran de forma consecutiva, de C01 a C24, en el mismo orden en que se estudian.
 
 La segunda figura es una comparación de los tres orígenes del resultado. Es la figura central del bloque, y conviene mirarla con calma antes de seguir leyendo. Muestra tres columnas: la competición entre personas, la simulación con modelo y la aleatoriedad certificada. Debajo de cada una aparece de dónde sale el resultado, qué parte es habilidad, qué parte es azar y qué se puede auditar.
 
@@ -123,29 +123,29 @@ La lectura de la figura es esta. En la competición humana el resultado nace de 
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
 | [B59-C01 — Reglas competitivas](B59-C01.md) | 📝 ficha (por desarrollar) | B48, B56 |
-| [B59-C03 — Mapas](B59-C03.md) | 📝 ficha (por desarrollar) | B48, B56 |
-| [B59-C05 — Equipos](B59-C05.md) | 📝 ficha (por desarrollar) | B48, B56 |
-| [B59-C07 — Parche de juego](B59-C07.md) | 📝 ficha (por desarrollar) | B48, B56 |
-| [B59-C09 — Datos sintéticos](B59-C09.md) | 📝 ficha (por desarrollar) | B48, B56 |
-| [B59-C11 — Simulación](B59-C11.md) | 📝 ficha (por desarrollar) | B48, B56 |
-| [B59-C13 — RNG virtual](B59-C13.md) | 📝 ficha (por desarrollar) | B48, B56 |
-| [B59-C15 — Sesgos](B59-C15.md) | 📝 ficha (por desarrollar) | B48, B56 |
-| [B59-C17 — Integridad competitiva](B59-C17.md) | 📝 ficha (por desarrollar) | B48, B56 |
-| [B59-C19 — Comparación de dominios](B59-C19.md) | 📝 ficha (por desarrollar) | B48, B56 |
-| [B59-C21 — Tipos de eSports y reglas](B59-C21.md) | 📝 ficha (por desarrollar) | B48, B56 |
-| [B59-C22 — Cambios de parches y deriva](B59-C22.md) | 📝 ficha (por desarrollar) | B48, B56 |
-| [B59-C23 — Mapas y selección de equipos](B59-C23.md) | 📝 ficha (por desarrollar) | B48, B56 |
-| [B59-C24 — Datos de eventos y telemetría](B59-C24.md) | 📝 ficha (por desarrollar) | B48, B56 |
-| [B59-C25 — Integridad competitiva y antitrampas defensiva](B59-C25.md) | 📝 ficha (por desarrollar) | B48, B56 |
-| [B59-C26 — Privacidad de jugadores](B59-C26.md) | 📝 ficha (por desarrollar) | B48, B56 |
-| [B59-C27 — Simulaciones de deportes virtuales](B59-C27.md) | 📝 ficha (por desarrollar) | B48, B56 |
-| [B59-C28 — Diferencia entre física simulada y RNG](B59-C28.md) | 📝 ficha (por desarrollar) | B48, B56 |
-| [B59-C29 — Pruebas de distribución de resultados](B59-C29.md) | 📝 ficha (por desarrollar) | B48, B56 |
-| [B59-C30 — Comparabilidad entre versiones](B59-C30.md) | 📝 ficha (por desarrollar) | B48, B56 |
-| [B59-C31 — Protección de menores](B59-C31.md) | 📝 ficha (por desarrollar) | B48, B56 |
-| [B59-C32 — Licencias de datos y propiedad intelectual](B59-C32.md) | 📝 ficha (por desarrollar) | B48, B56 |
-| [B59-C33 — Sesgos de representación](B59-C33.md) | 📝 ficha (por desarrollar) | B48, B56 |
-| [B59-C34 — Auditoría de competiciones](B59-C34.md) | 📝 ficha (por desarrollar) | B48, B56 |
+| [B59-C02 — Mapas](B59-C02.md) | 📝 ficha (por desarrollar) | B48, B56 |
+| [B59-C03 — Equipos](B59-C03.md) | 📝 ficha (por desarrollar) | B48, B56 |
+| [B59-C04 — Parche de juego](B59-C04.md) | 📝 ficha (por desarrollar) | B48, B56 |
+| [B59-C05 — Datos sintéticos](B59-C05.md) | 📝 ficha (por desarrollar) | B48, B56 |
+| [B59-C06 — Simulación](B59-C06.md) | 📝 ficha (por desarrollar) | B48, B56 |
+| [B59-C07 — RNG virtual](B59-C07.md) | 📝 ficha (por desarrollar) | B48, B56 |
+| [B59-C08 — Sesgos](B59-C08.md) | 📝 ficha (por desarrollar) | B48, B56 |
+| [B59-C09 — Integridad competitiva](B59-C09.md) | 📝 ficha (por desarrollar) | B48, B56 |
+| [B59-C10 — Comparación de dominios](B59-C10.md) | 📝 ficha (por desarrollar) | B48, B56 |
+| [B59-C11 — Tipos de eSports y reglas](B59-C11.md) | 📝 ficha (por desarrollar) | B48, B56 |
+| [B59-C12 — Cambios de parches y deriva](B59-C12.md) | 📝 ficha (por desarrollar) | B48, B56 |
+| [B59-C13 — Mapas y selección de equipos](B59-C13.md) | 📝 ficha (por desarrollar) | B48, B56 |
+| [B59-C14 — Datos de eventos y telemetría](B59-C14.md) | 📝 ficha (por desarrollar) | B48, B56 |
+| [B59-C15 — Integridad competitiva y antitrampas defensiva](B59-C15.md) | 📝 ficha (por desarrollar) | B48, B56 |
+| [B59-C16 — Privacidad de jugadores](B59-C16.md) | 📝 ficha (por desarrollar) | B48, B56 |
+| [B59-C17 — Simulaciones de deportes virtuales](B59-C17.md) | 📝 ficha (por desarrollar) | B48, B56 |
+| [B59-C18 — Diferencia entre física simulada y RNG](B59-C18.md) | 📝 ficha (por desarrollar) | B48, B56 |
+| [B59-C19 — Pruebas de distribución de resultados](B59-C19.md) | 📝 ficha (por desarrollar) | B48, B56 |
+| [B59-C20 — Comparabilidad entre versiones](B59-C20.md) | 📝 ficha (por desarrollar) | B48, B56 |
+| [B59-C21 — Protección de menores](B59-C21.md) | 📝 ficha (por desarrollar) | B48, B56 |
+| [B59-C22 — Licencias de datos y propiedad intelectual](B59-C22.md) | 📝 ficha (por desarrollar) | B48, B56 |
+| [B59-C23 — Sesgos de representación](B59-C23.md) | 📝 ficha (por desarrollar) | B48, B56 |
+| [B59-C24 — Auditoría de competiciones](B59-C24.md) | 📝 ficha (por desarrollar) | B48, B56 |
 <!-- clases:fin -->
 
 ## Clase por clase
@@ -160,7 +160,7 @@ La idea central es que las reglas de una competición son un modelo de lo que se
 
 Lo que suele costar es distinguir las reglas del juego de las reglas del torneo. Las primeras describen cómo funciona la partida. Las segundas describen cómo se organiza la serie, el calendario, el desempate y las sanciones. Esta clase conecta con Mapas y Equipos, que son las dos entradas principales del reglamento, y con Tipos de eSports y reglas, que la retoma con más variedad.
 
-### B59-C03 — Mapas
+### B59-C02 — Mapas
 
 La pregunta es si todos los escenarios de un juego son equivalentes. Casi nunca lo son. Un mapa es el espacio en el que ocurre la partida, con su geometría, sus objetivos y sus rutas. Esa geometría favorece algunos estilos de juego sobre otros, y por eso el mapa es una variable que hay que tener en cuenta al comparar resultados.
 
@@ -168,7 +168,7 @@ La idea central es que un porcentaje de victorias sin el mapa al lado es una cif
 
 Lo que cuesta es pensar en estratos: separar los datos por mapa antes de promediar. Esta clase conecta con Mapas y selección de equipos, que estudia el proceso por el cual se eligen o se vetan escenarios, y con Sesgos, porque promediar sin estratificar es una fuente clásica de conclusiones engañosas.
 
-### B59-C05 — Equipos
+### B59-C03 — Equipos
 
 La pregunta es qué significa que un equipo sea «mejor» que otro. En un deporte de equipo hay jugadores individuales, roles, sinergias y cambios de alineación. Un equipo no es la suma de sus miembros: dos jugadores buenos pueden rendir peor juntos que separados, y un suplente puede alterar un patrón de juego completo.
 
@@ -176,7 +176,7 @@ La idea central es que una valoración de equipo es una estimación con incertid
 
 Lo que más cuesta es aceptar que una valoración es un resumen y no una verdad. Conecta con Reglas competitivas, porque el formato de la serie modifica cuánto se nota la diferencia de nivel, y con Datos sintéticos, donde se aprende a probar un sistema de valoración sin depender de datos reales.
 
-### B59-C07 — Parche de juego
+### B59-C04 — Parche de juego
 
 La pregunta es qué ocurre con los datos cuando el juego cambia. Un parche es una actualización que modifica reglas, equilibrio de personajes, mapas o sistemas. A diferencia de un deporte tradicional, donde las reglas casi no varían de una temporada a otra, un videojuego puede cambiar de forma notable en pocas semanas.
 
@@ -184,7 +184,7 @@ La idea central es que los datos pertenecen a una versión. Una estadística cal
 
 Lo que cuesta es resistir la tentación de mezclar versiones para tener más datos. Más datos de un juego distinto no son más datos del mismo juego. Esta clase conecta con Cambios de parches y deriva y con Comparabilidad entre versiones, que son su continuación natural en la fase de profundización.
 
-### B59-C09 — Datos sintéticos
+### B59-C05 — Datos sintéticos
 
 La pregunta es cómo practicar el análisis sin datos reales. Un dato sintético es un dato generado por un programa con propiedades que tú controlas. Sirve para ensayar métodos, comprobar que una prueba detecta lo que debe detectar y evitar al mismo tiempo cualquier problema de privacidad.
 
@@ -192,7 +192,7 @@ La idea central es que un método sólo se puede evaluar bien cuando se conoce l
 
 Lo que cuesta es no confundir lo sintético con lo real. Un resultado obtenido con datos inventados demuestra que un método funciona, no que el mundo se comporte así. Esta clase conecta con Simulación, que da el marco para generar datos, y con Privacidad de jugadores, porque los datos sintéticos son una alternativa a compartir registros personales.
 
-### B59-C11 — Simulación
+### B59-C06 — Simulación
 
 La pregunta es cómo se reproduce un proceso incierto en un programa. Simular es repetir muchas veces un experimento imaginario con números aleatorios y observar qué distribución de resultados aparece. Es la herramienta que se usa cuando el cálculo exacto es difícil o cuando se quiere ver el proceso en movimiento.
 
@@ -200,7 +200,7 @@ La idea central es que una simulación es un modelo, y un modelo es una simplifi
 
 Lo que cuesta es recordar que la simulación no descubre nada que no esté en sus supuestos. Esta clase conecta con Datos sintéticos, con RNG virtual, que es su motor, y con Simulaciones de deportes virtuales, que la aplica a un caso concreto.
 
-### B59-C13 — RNG virtual
+### B59-C07 — RNG virtual
 
 La pregunta es de dónde salen los números aleatorios dentro de un programa. Un RNG, por las siglas inglesas de generador de números aleatorios, es un componente que produce valores que se comportan como aleatorios. En un entorno virtual casi siempre es pseudoaleatorio: un algoritmo determinista parte de una semilla y produce una secuencia larga que pasa pruebas estadísticas.
 
@@ -208,7 +208,7 @@ La idea central es que «pseudoaleatorio» no es «falso». Es una manera práct
 
 Lo que cuesta es entender qué se le pide a un RNG en un entorno serio: que sea imprevisible para quien no conozca el estado interno, que no tenga sesgos medibles y que esté protegido frente a manipulación. Esta clase conecta con Simulación, con Física simulada frente a RNG y con Pruebas de distribución de resultados.
 
-### B59-C15 — Sesgos
+### B59-C08 — Sesgos
 
 La pregunta es qué hace que un análisis nos engañe sin que haya error de cálculo. Un sesgo es una desviación sistemática: no es ruido que se compensa al repetir, sino un empuje en una misma dirección. En el mundo de los videojuegos competitivos hay muchos, desde la selección de datos hasta el modo en que se recogen.
 
@@ -216,7 +216,7 @@ La idea central es que el sesgo viene de cómo se mira y no sólo de qué se mir
 
 Lo que cuesta es detectar el sesgo cuando los números salen limpios. Esta clase conecta con Mapas, con Datos de eventos y telemetría y con Sesgos de representación, que lleva la idea a quién aparece y quién no en los datos.
 
-### B59-C17 — Integridad competitiva
+### B59-C09 — Integridad competitiva
 
 La pregunta es qué hace que una competición sea digna de confianza. Integridad significa que el resultado refleja el rendimiento y no una manipulación. Las amenazas son varias: trampas técnicas, acuerdos para perder, uso de información privilegiada y manipulación de partidas por parte de quienes tienen intereses externos.
 
@@ -224,7 +224,7 @@ La idea central es que la integridad se protege con normas, con detección y con
 
 Lo que cuesta es mantener la presunción de inocencia mientras se analizan señales. Esta clase conecta con Antitrampas defensivo, que se centra en la protección, y con Auditoría de competiciones, que sistematiza la revisión.
 
-### B59-C19 — Comparación de dominios
+### B59-C10 — Comparación de dominios
 
 La pregunta es qué se parece y qué no entre el mundo de las competiciones humanas, el de las simulaciones y el del azar certificado. Es la clase que ata los tres mundos. Compara de dónde sale el resultado, cuánta habilidad interviene, qué se puede auditar y qué riesgos aparecen en cada uno.
 
@@ -232,7 +232,7 @@ La idea central es que cada dominio permite hacer unas preguntas y prohíbe otra
 
 Lo que cuesta es no trasladar de manera automática una pregunta de un dominio a otro. Esta clase conecta con casi todas las anteriores y sirve de cierre de la fase conceptual. La retoman las clases de Comparabilidad entre versiones y de Física simulada frente a RNG.
 
-### B59-C21 — Tipos de eSports y reglas
+### B59-C11 — Tipos de eSports y reglas
 
 La pregunta es cuántas formas hay de competir en un videojuego y cómo cambian los datos con cada una. Hay juegos de equipos contra equipos, juegos uno contra uno, juegos de carreras, de cartas, de lucha y de estrategia. Cada género define qué se puntúa, cuánto dura una partida y cuánta aleatoriedad incorpora.
 
@@ -240,7 +240,7 @@ La idea central es que el género condiciona la cantidad de azar que hay en el r
 
 Lo que cuesta es no tratar todos los géneros como si fueran intercambiables. Esta clase conecta con Reglas competitivas, de las que es una versión ampliada, y con Comparación de dominios, a la que aporta variedad de casos.
 
-### B59-C22 — Cambios de parches y deriva
+### B59-C12 — Cambios de parches y deriva
 
 La pregunta es cómo se detecta que un juego ha cambiado de manera gradual. La deriva es un cambio lento y acumulado en la distribución de los datos. Un parche abrupto es fácil de ver, porque tiene fecha. La deriva, no: aparece cuando los jugadores aprenden nuevas estrategias, cuando cambia la población o cuando se corrigen errores pequeños.
 
@@ -248,7 +248,7 @@ La idea central es comparar ventanas de tiempo con cuidado, anotando qué versi�
 
 Lo que cuesta es decidir si un cambio observado es un efecto del parche o un efecto del tiempo. Esta clase conecta con Parche de juego, de la que es la versión estadística, y con Comparabilidad entre versiones.
 
-### B59-C23 — Mapas y selección de equipos
+### B59-C13 — Mapas y selección de equipos
 
 La pregunta es cómo influye el proceso de elegir mapas y de armar equipos en los resultados. En muchos formatos hay vetos, elecciones alternas y reglas de composición. Esas decisiones son parte de la competición, y producen una selección no aleatoria de los datos.
 
@@ -256,7 +256,7 @@ La idea central es que quien elige no lo hace al azar, y por eso un análisis in
 
 Lo que cuesta es ver la elección como parte del dato. Esta clase conecta con Mapas, con Equipos y con Sesgos.
 
-### B59-C24 — Datos de eventos y telemetría
+### B59-C14 — Datos de eventos y telemetría
 
 La pregunta es qué se registra de una partida y cómo se usa. La telemetría es el flujo de eventos que el juego emite: posiciones, acciones, daños, compras, muertes. Un juego puede actualizar su estado decenas de veces por segundo, de modo que una partida genera cantidades enormes de registros.
 
@@ -264,7 +264,7 @@ La idea central es que más registros no significan más información independie
 
 Lo que cuesta es pasar del evento a la pregunta: qué se quiere medir, a qué escala y con qué unidad de análisis. Esta clase conecta con Datos sintéticos, con Privacidad de jugadores y con Sesgos.
 
-### B59-C25 — Integridad competitiva y antitrampas defensiva
+### B59-C15 — Integridad competitiva y antitrampas defensiva
 
 La pregunta es cómo se protege una competición sin entrar en el terreno de la ofensiva. Esta clase adopta un enfoque estrictamente defensivo: qué se puede monitorizar, qué señales merecen revisión, cómo se documenta una investigación y cómo se respetan los derechos de quien es investigado. No se enseña a engañar ni a evadir controles.
 
@@ -272,7 +272,7 @@ La idea central es que detectar anomalías es un problema estadístico con coste
 
 Lo que cuesta es combinar la estadística con el procedimiento justo. Esta clase conecta con Integridad competitiva y con Auditoría de competiciones, y también con Privacidad de jugadores, porque monitorizar tiene un coste para las personas.
 
-### B59-C26 — Privacidad de jugadores
+### B59-C16 — Privacidad de jugadores
 
 La pregunta es qué se puede hacer con los datos de las personas que juegan. Un jugador deja rastros: identificador, horarios, contactos, rendimiento, a veces voz o imagen. Esos datos describen a una persona, y su uso tiene límites éticos y, según la jurisdicción, legales.
 
@@ -280,7 +280,7 @@ La idea central es minimizar: recoger solo lo necesario, separar la identidad de
 
 Lo que cuesta es entender que «datos públicos» no significa «datos sin consecuencias». Esta clase conecta con Datos de eventos y telemetría, con Datos sintéticos y con Protección de menores.
 
-### B59-C27 — Simulaciones de deportes virtuales
+### B59-C17 — Simulaciones de deportes virtuales
 
 La pregunta es cómo se construye un partido virtual que parezca creíble. Un simulador de deporte virtual toma parámetros de equipos ficticios, aplica un modelo de generación de eventos y produce un marcador. A veces se presenta como una retransmisión, con animación incluida.
 
@@ -288,7 +288,7 @@ La idea central es que el resultado procede del modelo y no de una competición 
 
 Lo que cuesta es no tomar la animación por un hecho deportivo. Esta clase conecta con Simulación, con RNG virtual y con Pruebas de distribución de resultados.
 
-### B59-C28 — Diferencia entre física simulada y RNG
+### B59-C18 — Diferencia entre física simulada y RNG
 
 La pregunta es si un resultado sale de reglas físicas simuladas o de un sorteo. En una física simulada, el resultado de una acción depende de posiciones, velocidades y colisiones calculadas por un motor. En un RNG, el resultado se decide sorteando un número y comparándolo con una tabla. Desde fuera pueden parecer iguales.
 
@@ -296,7 +296,7 @@ La idea central es que cambia lo que se puede predecir. Con una física determin
 
 Lo que cuesta es reconocer cuál de los dos mecanismos está en juego cuando la documentación es escasa. Esta clase conecta con RNG virtual, con Simulaciones de deportes virtuales y con Comparación de dominios.
 
-### B59-C29 — Pruebas de distribución de resultados
+### B59-C19 — Pruebas de distribución de resultados
 
 La pregunta es cómo se comprueba que un generador reparte los resultados como dice. Una prueba de distribución compara las frecuencias observadas con las esperadas y mide si la diferencia es compatible con el azar. La más conocida para recuentos es la prueba de ji cuadrado.
 
@@ -304,7 +304,7 @@ La idea central es que una desviación pequeña es normal, y que lo que importa 
 
 Lo que cuesta es interpretar bien un resultado «no significativo»: no prueba que el generador sea perfecto. Esta clase conecta con RNG virtual y con Auditoría de competiciones.
 
-### B59-C30 — Comparabilidad entre versiones
+### B59-C20 — Comparabilidad entre versiones
 
 La pregunta es cuándo se pueden comparar datos de dos versiones de un juego. La comparabilidad exige que lo medido signifique lo mismo en ambos momentos. Si una versión cambia la duración de las partidas o el sistema de puntuación, una columna con el mismo nombre ya no es la misma magnitud.
 
@@ -312,7 +312,7 @@ La idea central es documentar el cambio y decidir si se puede corregir, ajustar 
 
 Lo que cuesta es aceptar que a veces no se puede comparar y que la respuesta honesta es decirlo. Esta clase conecta con Parche de juego, con Cambios de parches y deriva y con Comparación de dominios.
 
-### B59-C31 — Protección de menores
+### B59-C21 — Protección de menores
 
 La pregunta es qué cuidados exige que haya menores entre los jugadores y los espectadores. Una parte importante del público de los videojuegos es joven, y eso obliga a pensar en privacidad reforzada, en límites de contenido y en separación de cualquier actividad de azar con dinero.
 
@@ -320,7 +320,7 @@ La idea central es que la protección de menores es una exigencia de diseño y n
 
 Lo que cuesta es evitar dos extremos: ignorar el problema o resolverlo con una casilla de verificación. Esta clase conecta con Privacidad de jugadores, con Licencias de datos y con Auditoría de competiciones.
 
-### B59-C32 — Licencias de datos y propiedad intelectual
+### B59-C22 — Licencias de datos y propiedad intelectual
 
 La pregunta es qué se puede hacer legalmente con los datos y con el contenido de un juego. Los juegos tienen autores y titulares de derechos. Los datos de partidas pueden estar sujetos a términos de uso, a licencias o a restricciones que impiden redistribuirlos o usarlos con ciertos fines.
 
@@ -328,7 +328,7 @@ La idea central es leer la licencia antes de usar un conjunto de datos y registr
 
 Lo que cuesta es que «accesible» no equivale a «reutilizable». Esta clase no da asesoría jurídica: enseña a leer las condiciones y a registrar lo que se encuentra. Conecta con Datos sintéticos, que evitan el problema, y con Protección de menores y Auditoría.
 
-### B59-C33 — Sesgos de representación
+### B59-C23 — Sesgos de representación
 
 La pregunta es quién aparece en los datos y quién queda fuera. Los registros de una competición representan a quienes participan, y esa población puede no reflejar a quienes juegan en general. Si ciertos grupos tienen menos acceso, menos visibilidad o menos oportunidades, sus experiencias quedan infrarrepresentadas.
 
@@ -336,7 +336,7 @@ La idea central es que un conjunto de datos describe a su población de origen y
 
 Lo que cuesta es hacer visible la ausencia, porque lo que falta no deja rastro en la tabla. Esta clase conecta con Sesgos, con Datos de eventos y telemetría y con Auditoría de competiciones.
 
-### B59-C34 — Auditoría de competiciones
+### B59-C24 — Auditoría de competiciones
 
 La pregunta es cómo se revisa de forma ordenada que una competición cumple lo que dice. Una auditoría reúne la normativa, los registros, las pruebas estadísticas y los procedimientos, y comprueba si encajan. Puede ser interna o externa, puntual o continua.
 

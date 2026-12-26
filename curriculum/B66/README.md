@@ -45,7 +45,7 @@ También hay una advertencia de método. La psicología es una ciencia empírica
 
 Por último, una aclaración de propósito. Este bloque no enseña a influir en la conducta de otras personas ni a perfilarlas. Tampoco diagnostica a nadie: describe tendencias generales de grupos, no rasgos de un individuo. Su fin es defensivo y educativo. Entender cómo nos engaña el azar sirve para decidir mejor, para leer noticias con más criterio y para diseñar estudios y mensajes que respeten a quien los recibe.
 
-Una nota sobre el estado del trabajo. El temario de las veintitrés clases está revisado, pero ninguna de ellas está desarrollada todavía. Son fichas por desarrollar. Solo cinco clases de todo el programa, las de aritmética B01-C01, C03, C05, C07 y C09, tienen desarrollo completo. Lo que lees aquí es una guía de estudio del bloque, no una clase terminada ni revisada por una persona ajena al proyecto.
+Una nota sobre el estado del trabajo. El temario de las veintitrés clases está revisado, pero ninguna de ellas está desarrollada todavía. Son fichas por desarrollar. Solo cinco clases de todo el programa, las de aritmética B01-C01, C02, C03, C04 y C05, tienen desarrollo completo. Lo que lees aquí es una guía de estudio del bloque, no una clase terminada ni revisada por una persona ajena al proyecto.
 
 ## Por qué está en ese lugar de la ruta
 
@@ -110,7 +110,7 @@ La primera figura recoge las veintitrés clases agrupadas en esas cuatro familia
 
 ![Mapa de las veintitrés clases del bloque agrupadas en cuatro familias](../../assets/diagrams/B66/01-mapa-de-clases.svg)
 
-Hay un detalle de numeración que puede despistar. En el núcleo conceptual los números avanzan de dos en dos, de C01 a C19, y en la profundización avanzan de uno en uno, de C21 a C33. Es una herencia de cómo se numeró el programa. No indica dificultad ni orden de importancia. Lo que manda es la secuencia de estudio de la tabla de clases.
+Las clases se numeran de forma consecutiva, de C01 a C23, en el mismo orden en que se estudian.
 
 La segunda figura resume la lección matemática central del bloque: las muestras pequeñas se desvían mucho más de lo que creemos. Muestra, para una moneda justa, cuánto fluctúa la proporción de caras con diez, cien y mil lanzamientos. Volveremos a ella en la explicación de la representatividad, de la ley de los números pequeños y de la mano caliente.
 
@@ -124,28 +124,28 @@ Se lee así. Cada barra es la desviación típica de la proporción de caras, es
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
 | [B66-C01 — Falacia del jugador](B66-C01.md) | 📝 ficha (por desarrollar) | B17, B21 |
-| [B66-C03 — Ilusión de control](B66-C03.md) | 📝 ficha (por desarrollar) | B17, B21 |
-| [B66-C05 — Sesgo de confirmación](B66-C05.md) | 📝 ficha (por desarrollar) | B17, B21 |
-| [B66-C07 — Disponibilidad](B66-C07.md) | 📝 ficha (por desarrollar) | B17, B21 |
-| [B66-C09 — Anclaje](B66-C09.md) | 📝 ficha (por desarrollar) | B17, B21 |
-| [B66-C11 — Representatividad](B66-C11.md) | 📝 ficha (por desarrollar) | B17, B21 |
-| [B66-C13 — Aversión a pérdidas](B66-C13.md) | 📝 ficha (por desarrollar) | B17, B21 |
-| [B66-C15 — Sobreconfianza](B66-C15.md) | 📝 ficha (por desarrollar) | B17, B21 |
-| [B66-C17 — Sesgo retrospectivo](B66-C17.md) | 📝 ficha (por desarrollar) | B17, B21 |
-| [B66-C19 — Decisiones bajo estrés](B66-C19.md) | 📝 ficha (por desarrollar) | B17, B21 |
-| [B66-C21 — Sesgos en percepción de secuencias](B66-C21.md) | 📝 ficha (por desarrollar) | B17, B21 |
-| [B66-C22 — Ilusión de causalidad](B66-C22.md) | 📝 ficha (por desarrollar) | B17, B21 |
-| [B66-C23 — Interpretación de eventos raros](B66-C23.md) | 📝 ficha (por desarrollar) | B17, B21 |
-| [B66-C24 — Representatividad y tamaños muestrales](B66-C24.md) | 📝 ficha (por desarrollar) | B17, B21 |
-| [B66-C25 — Efecto de casi acierto](B66-C25.md) | 📝 ficha (por desarrollar) | B17, B21 |
-| [B66-C26 — Memoria selectiva](B66-C26.md) | 📝 ficha (por desarrollar) | B17, B21 |
-| [B66-C27 — Falacia de mano caliente y evidencia](B66-C27.md) | 📝 ficha (por desarrollar) | B17, B21 |
-| [B66-C28 — Independencia y errores intuitivos](B66-C28.md) | 📝 ficha (por desarrollar) | B17, B21 |
-| [B66-C29 — Presión social y decisiones](B66-C29.md) | 📝 ficha (por desarrollar) | B17, B21 |
-| [B66-C30 — Estrés y control inhibitorio](B66-C30.md) | 📝 ficha (por desarrollar) | B17, B21 |
-| [B66-C31 — Toma de decisiones con incertidumbre](B66-C31.md) | 📝 ficha (por desarrollar) | B17, B21 |
-| [B66-C32 — Diseño de estudios cognitivos](B66-C32.md) | 📝 ficha (por desarrollar) | B17, B21 |
-| [B66-C33 — Comunicación de riesgo y prevención](B66-C33.md) | 📝 ficha (por desarrollar) | B17, B21 |
+| [B66-C02 — Ilusión de control](B66-C02.md) | 📝 ficha (por desarrollar) | B17, B21 |
+| [B66-C03 — Sesgo de confirmación](B66-C03.md) | 📝 ficha (por desarrollar) | B17, B21 |
+| [B66-C04 — Disponibilidad](B66-C04.md) | 📝 ficha (por desarrollar) | B17, B21 |
+| [B66-C05 — Anclaje](B66-C05.md) | 📝 ficha (por desarrollar) | B17, B21 |
+| [B66-C06 — Representatividad](B66-C06.md) | 📝 ficha (por desarrollar) | B17, B21 |
+| [B66-C07 — Aversión a pérdidas](B66-C07.md) | 📝 ficha (por desarrollar) | B17, B21 |
+| [B66-C08 — Sobreconfianza](B66-C08.md) | 📝 ficha (por desarrollar) | B17, B21 |
+| [B66-C09 — Sesgo retrospectivo](B66-C09.md) | 📝 ficha (por desarrollar) | B17, B21 |
+| [B66-C10 — Decisiones bajo estrés](B66-C10.md) | 📝 ficha (por desarrollar) | B17, B21 |
+| [B66-C11 — Sesgos en percepción de secuencias](B66-C11.md) | 📝 ficha (por desarrollar) | B17, B21 |
+| [B66-C12 — Ilusión de causalidad](B66-C12.md) | 📝 ficha (por desarrollar) | B17, B21 |
+| [B66-C13 — Interpretación de eventos raros](B66-C13.md) | 📝 ficha (por desarrollar) | B17, B21 |
+| [B66-C14 — Representatividad y tamaños muestrales](B66-C14.md) | 📝 ficha (por desarrollar) | B17, B21 |
+| [B66-C15 — Efecto de casi acierto](B66-C15.md) | 📝 ficha (por desarrollar) | B17, B21 |
+| [B66-C16 — Memoria selectiva](B66-C16.md) | 📝 ficha (por desarrollar) | B17, B21 |
+| [B66-C17 — Falacia de mano caliente y evidencia](B66-C17.md) | 📝 ficha (por desarrollar) | B17, B21 |
+| [B66-C18 — Independencia y errores intuitivos](B66-C18.md) | 📝 ficha (por desarrollar) | B17, B21 |
+| [B66-C19 — Presión social y decisiones](B66-C19.md) | 📝 ficha (por desarrollar) | B17, B21 |
+| [B66-C20 — Estrés y control inhibitorio](B66-C20.md) | 📝 ficha (por desarrollar) | B17, B21 |
+| [B66-C21 — Toma de decisiones con incertidumbre](B66-C21.md) | 📝 ficha (por desarrollar) | B17, B21 |
+| [B66-C22 — Diseño de estudios cognitivos](B66-C22.md) | 📝 ficha (por desarrollar) | B17, B21 |
+| [B66-C23 — Comunicación de riesgo y prevención](B66-C23.md) | 📝 ficha (por desarrollar) | B17, B21 |
 <!-- clases:fin -->
 
 ## Clase por clase
@@ -156,139 +156,139 @@ Aquí se describe qué se estudia en cada clase. Cada descripción sigue el mism
 
 La pregunta es si una moneda «se pone al día» después de una racha. La idea central es que no. Si los lanzamientos son independientes, el siguiente no recuerda a los anteriores. Después de cinco caras seguidas, la probabilidad de cara sigue siendo un medio. Lo que sí es raro es la racha de cinco, que tenía una probabilidad de 1/32 antes de empezar. Pero «antes de empezar» y «ya ocurrida» son preguntas distintas.
 
-El ejemplo típico es una ruleta ficticia que ha dado rojo seis veces y alguien que «siente» que toca negro. Lo que cuesta es separar la sensación de equilibrio a largo plazo de una obligación de compensar a corto plazo. Esta clase usa la probabilidad condicional de B17 y prepara la clase de independencia y errores intuitivos, C28, y la de mano caliente, C27.
+El ejemplo típico es una ruleta ficticia que ha dado rojo seis veces y alguien que «siente» que toca negro. Lo que cuesta es separar la sensación de equilibrio a largo plazo de una obligación de compensar a corto plazo. Esta clase usa la probabilidad condicional de B17 y prepara la clase de independencia y errores intuitivos, C18, y la de mano caliente, C17.
 
-### B66-C03 — Ilusión de control
+### B66-C02 — Ilusión de control
 
 La pregunta es por qué sentimos que influimos en sucesos que dependen del azar. La idea central es que el control percibido crece cuando intervenimos de forma activa, elegimos o practicamos, aunque el resultado no cambie. Elegir el propio número en un sorteo ficticio, o lanzar el dado uno mismo, hace sentir que se tiene más ventaja, aunque la probabilidad sea idéntica.
 
-Un ejemplo breve: dos personas tienen la misma probabilidad de ganar una rifa ficticia, pero una escribe su número y la otra lo recibe. La primera suele sentirse más segura. Cuesta distinguir entre habilidad real y azar, porque en la vida muchas tareas mezclan ambos. La clase conecta con la memoria selectiva, C26, y con la ilusión de causalidad, C22.
+Un ejemplo breve: dos personas tienen la misma probabilidad de ganar una rifa ficticia, pero una escribe su número y la otra lo recibe. La primera suele sentirse más segura. Cuesta distinguir entre habilidad real y azar, porque en la vida muchas tareas mezclan ambos. La clase conecta con la memoria selectiva, C16, y con la ilusión de causalidad, C12.
 
-### B66-C05 — Sesgo de confirmación
+### B66-C03 — Sesgo de confirmación
 
 La pregunta es por qué tendemos a buscar y recordar lo que apoya lo que ya creemos. La idea central es que probar una hipótesis exige también buscar lo que podría refutarla. Una regla sencilla ilustra el error: si crees que «las caras salen tras una cara», anotarás los casos que cumplen la regla y ignorarás los demás.
 
-Un ejemplo breve: alguien cree que cierto número «sale mucho» y solo anota las veces que sale. Lo que cuesta es que la búsqueda selectiva se siente como sentido común. La clase usa tablas de contingencia de B17 y de B21 y conecta con la memoria selectiva, C26, y con el diseño de estudios, C32, donde se enseña a protegerse contra este sesgo.
+Un ejemplo breve: alguien cree que cierto número «sale mucho» y solo anota las veces que sale. Lo que cuesta es que la búsqueda selectiva se siente como sentido común. La clase usa tablas de contingencia de B17 y de B21 y conecta con la memoria selectiva, C16, y con el diseño de estudios, C22, donde se enseña a protegerse contra este sesgo.
 
-### B66-C07 — Disponibilidad
+### B66-C04 — Disponibilidad
 
 La pregunta es cómo estimamos la frecuencia de un suceso. La idea central es que a menudo lo hacemos por la facilidad con que recordamos ejemplos. Lo que viene a la mente rápido nos parece frecuente. Un suceso llamativo y reciente se recuerda mejor, y por eso se sobrestima, aunque sea raro.
 
-Un ejemplo breve: tras ver varias noticias de un tipo de accidente, creemos que es más común de lo que indican los registros. Lo que cuesta es que la memoria no es una muestra aleatoria de la realidad. La clase se apoya en la estadística descriptiva de B21, conecta con la interpretación de eventos raros, C23, y con la comunicación del riesgo, C33.
+Un ejemplo breve: tras ver varias noticias de un tipo de accidente, creemos que es más común de lo que indican los registros. Lo que cuesta es que la memoria no es una muestra aleatoria de la realidad. La clase se apoya en la estadística descriptiva de B21, conecta con la interpretación de eventos raros, C13, y con la comunicación del riesgo, C23.
 
-### B66-C09 — Anclaje
+### B66-C05 — Anclaje
 
 La pregunta es cómo influye un número inicial, aunque sea irrelevante, en una estimación posterior. La idea central es que partimos de un punto de referencia y ajustamos de forma insuficiente. El ancla puede venir de una pregunta, de un precio anterior o incluso de un número arbitrario.
 
-Un ejemplo breve: se pide estimar la altura de un edificio ficticio y antes se pregunta si supera o no cierta cifra. Las estimaciones tienden a acercarse a esa cifra. Cuesta aceptar que algo irrelevante nos afecte. La clase explica el fenómeno solo para reconocerlo y defenderse, no para usarlo. Conecta con la sobreconfianza, C15, y con la toma de decisiones con incertidumbre, C31.
+Un ejemplo breve: se pide estimar la altura de un edificio ficticio y antes se pregunta si supera o no cierta cifra. Las estimaciones tienden a acercarse a esa cifra. Cuesta aceptar que algo irrelevante nos afecte. La clase explica el fenómeno solo para reconocerlo y defenderse, no para usarlo. Conecta con la sobreconfianza, C08, y con la toma de decisiones con incertidumbre, C21.
 
-### B66-C11 — Representatividad
+### B66-C06 — Representatividad
 
 La pregunta es qué hacemos cuando juzgamos si algo pertenece a una categoría. La idea central es que comparamos con un modelo típico y olvidamos cuán frecuente es la categoría. Si una descripción «suena» a bibliotecario, pensamos que lo es, aunque haya muchos más agricultores en la población.
 
-El ejemplo clásico de la prueba médica ficticia lo resuelve el teorema de Bayes de B17. Con una prevalencia del 1 %, un test bastante bueno da, para quien da positivo, una probabilidad de enfermedad cercana al 9 %. Cuesta porque la tasa base, el peso de cada categoría, parece un dato aburrido. La clase conecta con el tamaño de muestra, C24, y con la comunicación de riesgo, C33.
+El ejemplo clásico de la prueba médica ficticia lo resuelve el teorema de Bayes de B17. Con una prevalencia del 1 %, un test bastante bueno da, para quien da positivo, una probabilidad de enfermedad cercana al 9 %. Cuesta porque la tasa base, el peso de cada categoría, parece un dato aburrido. La clase conecta con el tamaño de muestra, C14, y con la comunicación de riesgo, C23.
 
-### B66-C13 — Aversión a pérdidas
+### B66-C07 — Aversión a pérdidas
 
 La pregunta es por qué una pérdida pesa más que una ganancia del mismo tamaño. La idea central es que la mayoría de las personas valoran perder cien más de lo que valoran ganar cien. Una apuesta ficticia de ganar 150 o perder 100 a cara o cruz tiene valor esperado positivo y, aun así, mucha gente la rechaza.
 
 Un ejemplo breve: aceptar esa apuesta una vez genera incomodidad, pero repetirla muchas veces se acerca al valor esperado. Lo que cuesta es distinguir entre una preferencia legítima y un error de cálculo. La clase presenta la idea de la teoría de las perspectivas con prudencia y prepara el bloque B67, de economía conductual.
 
-### B66-C15 — Sobreconfianza
+### B66-C08 — Sobreconfianza
 
 La pregunta es cuánto nos fiamos de lo que sabemos. La idea central es la calibración: si dices que estás seguro al 90 % de cien afirmaciones, deberías acertar unas noventa. Mucha gente acierta bastantes menos. Los intervalos que se dan como «seguros al 90 %» suelen ser demasiado estrechos.
 
-Un ejemplo breve: diez intervalos ficticios al 90 % de los que solo seis contienen el valor real. Cuesta porque la confianza se siente como un hecho y no como una predicción que se puede medir. La clase se apoya en la estadística de B21 y conecta con el anclaje, C09, y con el sesgo retrospectivo, C17.
+Un ejemplo breve: diez intervalos ficticios al 90 % de los que solo seis contienen el valor real. Cuesta porque la confianza se siente como un hecho y no como una predicción que se puede medir. La clase se apoya en la estadística de B21 y conecta con el anclaje, C05, y con el sesgo retrospectivo, C09.
 
-### B66-C17 — Sesgo retrospectivo
+### B66-C09 — Sesgo retrospectivo
 
 La pregunta es por qué, una vez conocido el resultado, nos parece que «ya se sabía». La idea central es que el conocimiento del desenlace contamina el recuerdo de lo que pensábamos antes. Tras una elección o un partido, creemos que habíamos previsto el resultado más de lo que de verdad lo habíamos previsto.
 
-Un ejemplo breve: anotar una predicción con su probabilidad antes del suceso y compararla después. Lo que cuesta es que el error es invisible desde dentro. La clase conecta con la sobreconfianza, C15, y con el diseño de estudios, C32, porque registrar antes es la mejor defensa. También avisa de un riesgo: juzgar una decisión solo por su resultado.
+Un ejemplo breve: anotar una predicción con su probabilidad antes del suceso y compararla después. Lo que cuesta es que el error es invisible desde dentro. La clase conecta con la sobreconfianza, C08, y con el diseño de estudios, C22, porque registrar antes es la mejor defensa. También avisa de un riesgo: juzgar una decisión solo por su resultado.
 
-### B66-C19 — Decisiones bajo estrés
+### B66-C10 — Decisiones bajo estrés
 
 La pregunta es cómo cambia el estrés la manera de decidir. La idea central, con cautela, es que la presión del tiempo y la carga emocional tienden a favorecer respuestas rápidas y simples. La evidencia es mixta y depende del tipo de tarea y de la persona, por lo que no se pueden dar reglas universales.
 
-Un ejemplo breve: una decisión con límite de tiempo en la que conviene tener un procedimiento previo, como una lista de comprobación. Cuesta porque el estrés no se nota mientras ocurre. La clase se centra en estrategias de diseño, como decidir con calma lo que se hará en caliente, y conecta con el control inhibitorio, C30, y la presión social, C29.
+Un ejemplo breve: una decisión con límite de tiempo en la que conviene tener un procedimiento previo, como una lista de comprobación. Cuesta porque el estrés no se nota mientras ocurre. La clase se centra en estrategias de diseño, como decidir con calma lo que se hará en caliente, y conecta con el control inhibitorio, C20, y la presión social, C19.
 
-### B66-C21 — Sesgos en percepción de secuencias
+### B66-C11 — Sesgos en percepción de secuencias
 
 La pregunta es qué aspecto tiene una secuencia aleatoria de verdad. La idea central es que las secuencias reales tienen más rachas de las que esperamos. Quien inventa una serie de caras y cruces «al azar» suele alternar demasiado, y quien la mira cree ver orden donde no lo hay.
 
-Un ejemplo breve: en veinte lanzamientos, la probabilidad de que aparezca al menos una racha de cinco caras seguidas es casi la de un cuarto. Cuesta porque los patrones llaman la atención. La clase conecta con la falacia del jugador, C01, la mano caliente, C27, y el diseño de estudios, C32.
+Un ejemplo breve: en veinte lanzamientos, la probabilidad de que aparezca al menos una racha de cinco caras seguidas es casi la de un cuarto. Cuesta porque los patrones llaman la atención. La clase conecta con la falacia del jugador, C01, la mano caliente, C17, y el diseño de estudios, C22.
 
-### B66-C22 — Ilusión de causalidad
+### B66-C12 — Ilusión de causalidad
 
 La pregunta es cuándo una coincidencia se convierte, en nuestra cabeza, en una causa. La idea central es que si dos cosas ocurren juntas varias veces, tendemos a creer que una produce la otra. Ver una causa donde solo hay azar o un tercer factor es muy común.
 
-Un ejemplo breve: alguien repite un ritual antes de una prueba y, como un par de veces salió bien, lo toma por eficaz. Cuesta distinguir correlación de causa. La clase usa tablas de dos por dos de B21 y conecta con la ilusión de control, C03, y con la memoria selectiva, C26.
+Un ejemplo breve: alguien repite un ritual antes de una prueba y, como un par de veces salió bien, lo toma por eficaz. Cuesta distinguir correlación de causa. La clase usa tablas de dos por dos de B21 y conecta con la ilusión de control, C02, y con la memoria selectiva, C16.
 
-### B66-C23 — Interpretación de eventos raros
+### B66-C13 — Interpretación de eventos raros
 
 La pregunta es qué significa que ocurra algo muy improbable. La idea central es que un suceso improbable puede ser casi seguro si se cuentan muchas oportunidades. Es la lógica de las coincidencias: raro para una persona, normal en una población.
 
-Un ejemplo breve: con 23 personas, la probabilidad de que dos compartan cumpleaños es algo mayor que un medio, 0,507. Cuesta porque pensamos en un caso concreto y no en todos los pares posibles. La clase conecta con la disponibilidad, C07, y con la comunicación de riesgo, C33.
+Un ejemplo breve: con 23 personas, la probabilidad de que dos compartan cumpleaños es algo mayor que un medio, 0,507. Cuesta porque pensamos en un caso concreto y no en todos los pares posibles. La clase conecta con la disponibilidad, C04, y con la comunicación de riesgo, C23.
 
-### B66-C24 — Representatividad y tamaños muestrales
+### B66-C14 — Representatividad y tamaños muestrales
 
 La pregunta es cuánto deben parecerse los datos a la población. La idea central es que una muestra pequeña se parece menos a la población que una grande, aunque la intuición diga que ambas se parecen igual. Con diez lanzamientos, ver 60 % de caras es corriente. Con mil, es casi imposible.
 
-Un ejemplo breve: dos hospitales ficticios, uno pequeño y otro grande, y la pregunta de cuál registra más días con más del 60 % de niñas. Lo que cuesta es tener presente la dispersión. La clase usa la desviación típica de B21 y conecta con la representatividad, C11, y con el diseño de estudios, C32.
+Un ejemplo breve: dos hospitales ficticios, uno pequeño y otro grande, y la pregunta de cuál registra más días con más del 60 % de niñas. Lo que cuesta es tener presente la dispersión. La clase usa la desviación típica de B21 y conecta con la representatividad, C06, y con el diseño de estudios, C22.
 
-### B66-C25 — Efecto de casi acierto
+### B66-C15 — Efecto de casi acierto
 
 La pregunta es por qué un «casi» se siente como un acercamiento al premio. La idea central es que, en un juego de puro azar, un casi acierto no informa de nada sobre el próximo resultado. Pero se vive con emoción y, en la literatura de investigación, se asocia a más ganas de seguir jugando.
 
-Un ejemplo breve con una máquina ficticia de tres rodillos de diez símbolos: ganar exige acertar los tres, con probabilidad de 1/1000, mientras que dos aciertos y un fallo ocurren con probabilidad de 0,009. La clase se enfoca en reconocer el efecto para protegerse, no en aprovecharlo. Conecta con la ilusión de control, C03, y con la comunicación de riesgo, C33.
+Un ejemplo breve con una máquina ficticia de tres rodillos de diez símbolos: ganar exige acertar los tres, con probabilidad de 1/1000, mientras que dos aciertos y un fallo ocurren con probabilidad de 0,009. La clase se enfoca en reconocer el efecto para protegerse, no en aprovecharlo. Conecta con la ilusión de control, C02, y con la comunicación de riesgo, C23.
 
-### B66-C26 — Memoria selectiva
+### B66-C16 — Memoria selectiva
 
 La pregunta es por qué recordamos unas veces y olvidamos otras. La idea central es que la memoria no registra todo por igual: guarda mejor lo llamativo, lo emocional y lo que encaja con lo que creemos. Quien recuerda sus aciertos y olvida sus fallos se forma una imagen optimista.
 
-Un ejemplo breve: llevar un registro escrito de predicciones y compararlo con el recuerdo. Cuesta porque el recuerdo parece fiable. La clase conecta con el sesgo de confirmación, C05, el sesgo retrospectivo, C17, y la ilusión de causalidad, C22.
+Un ejemplo breve: llevar un registro escrito de predicciones y compararlo con el recuerdo. Cuesta porque el recuerdo parece fiable. La clase conecta con el sesgo de confirmación, C03, el sesgo retrospectivo, C09, y la ilusión de causalidad, C12.
 
-### B66-C27 — Falacia de mano caliente y evidencia
+### B66-C17 — Falacia de mano caliente y evidencia
 
 La pregunta es si un jugador que acierta varios tiros seguidos tiene más probabilidad de acertar el siguiente. La idea central es que es una cuestión empírica y no solo de intuición. Un estudio clásico concluyó que la creencia era una ilusión; trabajos posteriores han revisado el método y matizado la conclusión.
 
-Con una moneda justa, tras tres caras, la frecuencia de cara siguiente es un medio. Pero en secuencias cortas, el promedio de esa frecuencia calculado dentro de cada secuencia sale algo menor, 17/42 en secuencias de cuatro lanzamientos. Cuesta aceptar que una conclusión científica se revise. La clase conecta con la falacia del jugador, C01, y con la percepción de secuencias, C21.
+Con una moneda justa, tras tres caras, la frecuencia de cara siguiente es un medio. Pero en secuencias cortas, el promedio de esa frecuencia calculado dentro de cada secuencia sale algo menor, 17/42 en secuencias de cuatro lanzamientos. Cuesta aceptar que una conclusión científica se revise. La clase conecta con la falacia del jugador, C01, y con la percepción de secuencias, C11.
 
-### B66-C28 — Independencia y errores intuitivos
+### B66-C18 — Independencia y errores intuitivos
 
 La pregunta es qué significa exactamente que dos sucesos sean independientes. La idea central es que A y B son independientes si saber que ocurrió B no cambia la probabilidad de A. No significa que no puedan ocurrir juntos ni que se compensen.
 
-Un ejemplo breve: dos lanzamientos de moneda son independientes; sacar dos bolas de una urna sin devolverlas no lo es. Cuesta porque la intuición mezcla independencia con equilibrio. La clase usa B17 de forma directa y conecta con la falacia del jugador, C01, y con la mano caliente, C27.
+Un ejemplo breve: dos lanzamientos de moneda son independientes; sacar dos bolas de una urna sin devolverlas no lo es. Cuesta porque la intuición mezcla independencia con equilibrio. La clase usa B17 de forma directa y conecta con la falacia del jugador, C01, y con la mano caliente, C17.
 
-### B66-C29 — Presión social y decisiones
+### B66-C19 — Presión social y decisiones
 
 La pregunta es cómo influye lo que hacen los demás en lo que decidimos. La idea central es que la presión del grupo puede llevarnos a coincidir con la mayoría incluso cuando dudamos. No es debilidad: seguir al grupo suele ser una buena regla cuando los demás saben algo que nosotros no.
 
-Un ejemplo breve: elegir un restaurante en el que hay cola frente a uno vacío. Cuesta saber cuándo la mayoría aporta información y cuándo solo copia. La clase se centra en reconocer el fenómeno, sin dar técnicas para ejercerlo, y conecta con el estrés, C19, y con decidir con incertidumbre, C31.
+Un ejemplo breve: elegir un restaurante en el que hay cola frente a uno vacío. Cuesta saber cuándo la mayoría aporta información y cuándo solo copia. La clase se centra en reconocer el fenómeno, sin dar técnicas para ejercerlo, y conecta con el estrés, C10, y con decidir con incertidumbre, C21.
 
-### B66-C30 — Estrés y control inhibitorio
+### B66-C20 — Estrés y control inhibitorio
 
 La pregunta es cómo frenamos un impulso cuando conviene pararse. La idea central es que el control inhibitorio es la capacidad de contener una respuesta automática para dar otra más meditada. El cansancio y el estrés pueden debilitarla, aunque los resultados de investigación varían según el estudio.
 
-Un ejemplo breve: una regla escrita de antemano, como esperar un día antes de una decisión grande. Cuesta porque en caliente las reglas parecen exageradas. La clase conecta con las decisiones bajo estrés, C19, y con la presión social, C29. No es una clase clínica y no sirve para diagnosticar.
+Un ejemplo breve: una regla escrita de antemano, como esperar un día antes de una decisión grande. Cuesta porque en caliente las reglas parecen exageradas. La clase conecta con las decisiones bajo estrés, C10, y con la presión social, C19. No es una clase clínica y no sirve para diagnosticar.
 
-### B66-C31 — Toma de decisiones con incertidumbre
+### B66-C21 — Toma de decisiones con incertidumbre
 
 La pregunta es cómo decidir bien cuando no se conoce el resultado. La idea central es separar la calidad de la decisión de la calidad del resultado. Una buena decisión puede salir mal y una mala puede salir bien. Se evalúa mirando qué se sabía, qué opciones había y qué probabilidades y valores se asignaron.
 
-Un ejemplo breve: comparar dos opciones con una tabla de resultados ficticios y probabilidades, calculando el valor esperado y mirando también el peor caso. Cuesta no juzgar por el desenlace. La clase conecta con el sesgo retrospectivo, C17, el anclaje, C09 y la aversión a pérdidas, C13.
+Un ejemplo breve: comparar dos opciones con una tabla de resultados ficticios y probabilidades, calculando el valor esperado y mirando también el peor caso. Cuesta no juzgar por el desenlace. La clase conecta con el sesgo retrospectivo, C09, el anclaje, C05 y la aversión a pérdidas, C07.
 
-### B66-C32 — Diseño de estudios cognitivos
+### B66-C22 — Diseño de estudios cognitivos
 
 La pregunta es cómo se comprueba, con rigor, que un sesgo existe. La idea central es que un buen estudio tiene una pregunta clara, una comparación justa, asignación al azar cuando es posible, una muestra adecuada y un análisis fijado de antemano. Es lo que separa una anécdota de una evidencia.
 
-Un ejemplo breve: diseñar un experimento ficticio sobre la falacia del jugador con dos grupos y una pregunta de probabilidad. Cuesta porque hay muchas formas de fabricar resultados sin querer. La clase conecta con el tamaño de muestra, C24, y la confirmación, C05, y respeta la ética: sin datos personales ni engaños dañinos.
+Un ejemplo breve: diseñar un experimento ficticio sobre la falacia del jugador con dos grupos y una pregunta de probabilidad. Cuesta porque hay muchas formas de fabricar resultados sin querer. La clase conecta con el tamaño de muestra, C14, y la confirmación, C03, y respeta la ética: sin datos personales ni engaños dañinos.
 
-### B66-C33 — Comunicación de riesgo y prevención
+### B66-C23 — Comunicación de riesgo y prevención
 
 La pregunta es cómo contar un riesgo para que se entienda sin deformarlo. La idea central es que el mismo dato puede entenderse mejor con frecuencias naturales, como «1 de cada 1.000», que con porcentajes o probabilidades. Importa también dar una referencia y distinguir riesgo relativo de riesgo absoluto.
 
-Un ejemplo breve: decir «el riesgo se duplica» sin decir de qué punto parte puede asustar sin motivo. Cuesta ser claro sin ser alarmista. La clase tiene un fin de prevención y honestidad, no de persuasión, y conecta con la disponibilidad, C07, la representatividad, C11 y los eventos raros, C23.
+Un ejemplo breve: decir «el riesgo se duplica» sin decir de qué punto parte puede asustar sin motivo. Cuesta ser claro sin ser alarmista. La clase tiene un fin de prevención y honestidad, no de persuasión, y conecta con la disponibilidad, C04, la representatividad, C06 y los eventos raros, C13.
 
 ## Conceptos clave paso a paso
 

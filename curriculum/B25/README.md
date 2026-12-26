@@ -118,35 +118,35 @@ En el primer panel, una causa común Z abre un camino falso entre X e Y, y ajust
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
 | [B25-C01 — Regresión lineal](B25-C01.md) | 📝 ficha (por desarrollar) | B04, B21, B23 |
-| [B25-C03 — Logística](B25-C03.md) | 📝 ficha (por desarrollar) | B04, B21, B23 |
-| [B25-C05 — Poisson](B25-C05.md) | 📝 ficha (por desarrollar) | B04, B21, B23 |
-| [B25-C07 — Regularización](B25-C07.md) | 📝 ficha (por desarrollar) | B04, B21, B23 |
-| [B25-C09 — Residuos](B25-C09.md) | 📝 ficha (por desarrollar) | B04, B21, B23 |
-| [B25-C11 — Confusores](B25-C11.md) | 📝 ficha (por desarrollar) | B04, B21, B23 |
-| [B25-C13 — DAG causales](B25-C13.md) | 📝 ficha (por desarrollar) | B04, B21, B23 |
-| [B25-C15 — Contrafactuales](B25-C15.md) | 📝 ficha (por desarrollar) | B04, B21, B23 |
-| [B25-C17 — Experimentos](B25-C17.md) | 📝 ficha (por desarrollar) | B04, B21, B23 |
-| [B25-C19 — Validación externa](B25-C19.md) | 📝 ficha (por desarrollar) | B04, B21, B23 |
-| [B25-C21 — Mínimos cuadrados y proyecciones](B25-C21.md) | 📝 ficha (por desarrollar) | B04, B21, B23 |
-| [B25-C22 — Supuestos de regresión lineal](B25-C22.md) | 📝 ficha (por desarrollar) | B04, B21, B23 |
-| [B25-C23 — Heterocedasticidad y errores robustos](B25-C23.md) | 📝 ficha (por desarrollar) | B04, B21, B23 |
-| [B25-C24 — Multicolinealidad](B25-C24.md) | 📝 ficha (por desarrollar) | B04, B21, B23 |
-| [B25-C25 — Interacciones y no linealidad](B25-C25.md) | 📝 ficha (por desarrollar) | B04, B21, B23 |
-| [B25-C26 — GLM y funciones de enlace](B25-C26.md) | 📝 ficha (por desarrollar) | B04, B21, B23 |
-| [B25-C27 — Modelos binomiales y de conteo](B25-C27.md) | 📝 ficha (por desarrollar) | B04, B21, B23 |
-| [B25-C28 — Sobredispersión](B25-C28.md) | 📝 ficha (por desarrollar) | B04, B21, B23 |
-| [B25-C29 — Validación cruzada](B25-C29.md) | 📝 ficha (por desarrollar) | B04, B21, B23 |
-| [B25-C30 — Variables omitidas](B25-C30.md) | 📝 ficha (por desarrollar) | B04, B21, B23 |
-| [B25-C31 — Criterio backdoor](B25-C31.md) | 📝 ficha (por desarrollar) | B04, B21, B23 |
-| [B25-C32 — Selección y colisionadores](B25-C32.md) | 📝 ficha (por desarrollar) | B04, B21, B23 |
-| [B25-C33 — Experimentos aleatorizados](B25-C33.md) | 📝 ficha (por desarrollar) | B04, B21, B23 |
-| [B25-C34 — Experimentos naturales](B25-C34.md) | 📝 ficha (por desarrollar) | B04, B21, B23 |
-| [B25-C35 — Diferencias en diferencias](B25-C35.md) | 📝 ficha (por desarrollar) | B04, B21, B23 |
-| [B25-C36 — Variables instrumentales](B25-C36.md) | 📝 ficha (por desarrollar) | B04, B21, B23 |
-| [B25-C37 — Regresión discontinua](B25-C37.md) | 📝 ficha (por desarrollar) | B04, B21, B23 |
-| [B25-C38 — Propensity scores y límites](B25-C38.md) | 📝 ficha (por desarrollar) | B04, B21, B23 |
-| [B25-C39 — Análisis de sensibilidad a confusión](B25-C39.md) | 📝 ficha (por desarrollar) | B04, B21, B23 |
-| [B25-C40 — Estimandos causales frente a predicción](B25-C40.md) | 📝 ficha (por desarrollar) | B04, B21, B23 |
+| [B25-C02 — Logística](B25-C02.md) | 📝 ficha (por desarrollar) | B04, B21, B23 |
+| [B25-C03 — Poisson](B25-C03.md) | 📝 ficha (por desarrollar) | B04, B21, B23 |
+| [B25-C04 — Regularización](B25-C04.md) | 📝 ficha (por desarrollar) | B04, B21, B23 |
+| [B25-C05 — Residuos](B25-C05.md) | 📝 ficha (por desarrollar) | B04, B21, B23 |
+| [B25-C06 — Confusores](B25-C06.md) | 📝 ficha (por desarrollar) | B04, B21, B23 |
+| [B25-C07 — DAG causales](B25-C07.md) | 📝 ficha (por desarrollar) | B04, B21, B23 |
+| [B25-C08 — Contrafactuales](B25-C08.md) | 📝 ficha (por desarrollar) | B04, B21, B23 |
+| [B25-C09 — Experimentos](B25-C09.md) | 📝 ficha (por desarrollar) | B04, B21, B23 |
+| [B25-C10 — Validación externa](B25-C10.md) | 📝 ficha (por desarrollar) | B04, B21, B23 |
+| [B25-C11 — Mínimos cuadrados y proyecciones](B25-C11.md) | 📝 ficha (por desarrollar) | B04, B21, B23 |
+| [B25-C12 — Supuestos de regresión lineal](B25-C12.md) | 📝 ficha (por desarrollar) | B04, B21, B23 |
+| [B25-C13 — Heterocedasticidad y errores robustos](B25-C13.md) | 📝 ficha (por desarrollar) | B04, B21, B23 |
+| [B25-C14 — Multicolinealidad](B25-C14.md) | 📝 ficha (por desarrollar) | B04, B21, B23 |
+| [B25-C15 — Interacciones y no linealidad](B25-C15.md) | 📝 ficha (por desarrollar) | B04, B21, B23 |
+| [B25-C16 — GLM y funciones de enlace](B25-C16.md) | 📝 ficha (por desarrollar) | B04, B21, B23 |
+| [B25-C17 — Modelos binomiales y de conteo](B25-C17.md) | 📝 ficha (por desarrollar) | B04, B21, B23 |
+| [B25-C18 — Sobredispersión](B25-C18.md) | 📝 ficha (por desarrollar) | B04, B21, B23 |
+| [B25-C19 — Validación cruzada](B25-C19.md) | 📝 ficha (por desarrollar) | B04, B21, B23 |
+| [B25-C20 — Variables omitidas](B25-C20.md) | 📝 ficha (por desarrollar) | B04, B21, B23 |
+| [B25-C21 — Criterio backdoor](B25-C21.md) | 📝 ficha (por desarrollar) | B04, B21, B23 |
+| [B25-C22 — Selección y colisionadores](B25-C22.md) | 📝 ficha (por desarrollar) | B04, B21, B23 |
+| [B25-C23 — Experimentos aleatorizados](B25-C23.md) | 📝 ficha (por desarrollar) | B04, B21, B23 |
+| [B25-C24 — Experimentos naturales](B25-C24.md) | 📝 ficha (por desarrollar) | B04, B21, B23 |
+| [B25-C25 — Diferencias en diferencias](B25-C25.md) | 📝 ficha (por desarrollar) | B04, B21, B23 |
+| [B25-C26 — Variables instrumentales](B25-C26.md) | 📝 ficha (por desarrollar) | B04, B21, B23 |
+| [B25-C27 — Regresión discontinua](B25-C27.md) | 📝 ficha (por desarrollar) | B04, B21, B23 |
+| [B25-C28 — Propensity scores y límites](B25-C28.md) | 📝 ficha (por desarrollar) | B04, B21, B23 |
+| [B25-C29 — Análisis de sensibilidad a confusión](B25-C29.md) | 📝 ficha (por desarrollar) | B04, B21, B23 |
+| [B25-C30 — Estimandos causales frente a predicción](B25-C30.md) | 📝 ficha (por desarrollar) | B04, B21, B23 |
 <!-- clases:fin -->
 
 ## Clase por clase
@@ -161,7 +161,7 @@ Un ejemplo breve: con las horas de estudio X = 1, 2, 3, 4, 5 y las notas Y = 2, 
 
 Lo que más cuesta es resistirse a leer la pendiente como una causa. También cuesta recordar que la recta solo vale dentro del rango de los datos. Esta clase abre el bloque y conecta con Mínimos cuadrados y proyecciones, que la mira con álgebra lineal, y con Residuos, que revisa si la recta se comporta bien.
 
-### B25-C03 — Logística
+### B25-C02 — Logística
 
 Responde a cómo modelar una respuesta que solo puede ser sí o no, como «se recuperó» o «no se recuperó». Una recta no sirve, porque podría predecir probabilidades menores que cero o mayores que uno. La regresión logística modela el logaritmo de las razones de probabilidades, llamado logit, como una función lineal de X. Después se deshace el logaritmo para volver a una probabilidad entre cero y uno.
 
@@ -169,7 +169,7 @@ Un ejemplo breve: si una probabilidad es 0,3, sus razones de probabilidades son 
 
 Cuesta porque el coeficiente no vive en la escala de la probabilidad. Una misma subida del logit produce cambios distintos en la probabilidad según el punto de partida. Conecta con Poisson y con GLM y funciones de enlace, que generalizan la idea, y con Modelos binomiales y de conteo.
 
-### B25-C05 — Poisson
+### B25-C03 — Poisson
 
 La pregunta es cómo modelar un conteo: número de llamadas por hora, de accidentes por mes, de casos por población. La distribución de Poisson describe conteos de eventos que ocurren de forma independiente a una tasa media. La regresión de Poisson hace que esa tasa dependa de las variables explicativas, y lo hace a través del logaritmo, para que la tasa siempre sea positiva.
 
@@ -177,7 +177,7 @@ Un ejemplo breve: si hay 45 eventos en 1.500 personas-año en un grupo y 30 en 2
 
 Lo difícil es aceptar que el modelo supone que la media y la varianza son iguales, algo que en datos reales rara vez se cumple del todo. Esa tensión se retoma en Sobredispersión. Se apoya en la distribución de Poisson de bloques anteriores y conecta con GLM y funciones de enlace.
 
-### B25-C07 — Regularización
+### B25-C04 — Regularización
 
 La pregunta es qué hacer cuando un modelo tiene tantas piezas que se aprende hasta el ruido de los datos de entrenamiento. La regularización añade un precio por tener coeficientes grandes. Con la penalización de la suma de cuadrados, llamada de cresta o ridge, los coeficientes se encogen hacia cero. Con la penalización de valores absolutos, llamada lasso, algunos coeficientes llegan a valer exactamente cero y el modelo se simplifica solo.
 
@@ -185,7 +185,7 @@ Un ejemplo breve: con los cinco datos de la primera clase, la pendiente de míni
 
 Cuesta entender que un estimador a propósito sesgado pueda predecir mejor, y elegir la fuerza de la penalización. Esa elección se hace con validación cruzada. Conecta con Validación cruzada, con Multicolinealidad y con Validación externa. Un recordatorio importante: un coeficiente encogido sirve para predecir, pero no es una estimación honesta de un efecto causal.
 
-### B25-C09 — Residuos
+### B25-C05 — Residuos
 
 Responde a cómo saber si un modelo se está comportando bien mirando lo que no consigue explicar. El residuo es la diferencia entre el valor observado y el predicho. La idea central es que, si el modelo es adecuado, los residuos no deberían mostrar ninguna estructura: ni curvas, ni abanicos, ni tendencias, ni valores extremos aislados.
 
@@ -193,7 +193,7 @@ Un ejemplo breve: en la recta de las cinco horas de estudio los residuos son −
 
 Cuesta porque la gráfica se interpreta con juicio, no con una regla fija. Conecta con Supuestos de regresión lineal, con Heterocedasticidad y errores robustos y con Interacciones y no linealidad, que explican qué significan los patrones que aparecen.
 
-### B25-C11 — Confusores
+### B25-C06 — Confusores
 
 La pregunta es por qué dos variables pueden parecer relacionadas sin que una cause la otra. Un confusor es una variable que influye a la vez en la «causa» y en el «efecto», de modo que mezcla sus asociaciones. La idea central es que comparar grupos que difieren en el confusor compara cosas distintas.
 
@@ -201,7 +201,7 @@ Un ejemplo breve, con datos ficticios: un tratamiento se da más a los pacientes
 
 Lo que cuesta es notar al confusor cuando no está medido. Conecta con Variables omitidas, con DAG causales y con Criterio backdoor, que dan reglas precisas para decidir qué ajustar.
 
-### B25-C13 — DAG causales
+### B25-C07 — DAG causales
 
 Responde a cómo dibujar las hipótesis causales de forma que se puedan discutir, criticar y usar. Un diagrama causal dirigido y sin ciclos, llamado DAG por sus siglas en inglés, es un conjunto de nodos que son variables y de flechas que significan «influye directamente en». La idea central es que el dibujo obliga a declarar qué se supone, incluidas las flechas que se suponen ausentes.
 
@@ -209,7 +209,7 @@ Un ejemplo breve: el riesgo de enfermar depende de la edad, y la edad también i
 
 Cuesta aceptar que el diagrama no sale de los datos: lo aporta quien conoce el problema. Conecta con Confusores, con Criterio backdoor y con Selección y colisionadores. Es la herramienta que da nombre a las tres estructuras de la segunda figura de este documento.
 
-### B25-C15 — Contrafactuales
+### B25-C08 — Contrafactuales
 
 La pregunta es qué significa exactamente «el efecto de un tratamiento sobre una persona». La respuesta es una comparación entre dos mundos: el resultado que tendría la persona si recibe el tratamiento y el que tendría si no lo recibe. Se llaman resultados potenciales, y a los que no ocurrieron, contrafactuales.
 
@@ -217,7 +217,7 @@ Un ejemplo breve: para una persona concreta solo vemos uno de los dos resultados
 
 Cuesta porque obliga a pensar en lo que no se observa. Conecta con Experimentos, que lo resuelve mediante el azar, y con Estimandos causales frente a predicción, donde se precisan efectos como el medio sobre una población o sobre los tratados.
 
-### B25-C17 — Experimentos
+### B25-C09 — Experimentos
 
 Responde a por qué un experimento bien hecho es el mejor camino hacia una causa. La idea central es que, si el tratamiento se asigna por azar, los grupos tratado y no tratado son comparables en todo lo demás, medido o no, salvo por el propio azar. La asignación aleatoria rompe las flechas que llegan al tratamiento.
 
@@ -225,7 +225,7 @@ Un ejemplo breve: en una simulación con 4.000 unidades y un efecto verdadero de
 
 Cuesta recordar que aleatorizar no es una varita mágica: hay incumplimiento, abandono y límites éticos. Esta clase da el panorama general, y Experimentos aleatorizados la profundiza. Conecta con Contrafactuales y con Experimentos naturales.
 
-### B25-C19 — Validación externa
+### B25-C10 — Validación externa
 
 La pregunta es si un modelo seguirá funcionando fuera de los datos con que se construyó. Validar de forma interna significa reservar parte de los datos para probar. Validar de forma externa significa probar en otro lugar, otro periodo u otra población. La idea central es que un buen ajuste en los datos de entrenamiento no garantiza nada fuera de ellos.
 
@@ -233,7 +233,7 @@ Un ejemplo breve: un modelo que predice la demanda de un servicio con datos de u
 
 Cuesta porque exige datos que a menudo no existen. Conecta con Validación cruzada, que es su versión interna, con Regularización y con Estimandos causales frente a predicción: una relación causal estable suele transportarse mejor que una asociación circunstancial.
 
-### B25-C21 — Mínimos cuadrados y proyecciones
+### B25-C11 — Mínimos cuadrados y proyecciones
 
 Responde a de dónde sale la fórmula de mínimos cuadrados y por qué es una proyección. Si la respuesta es un vector y las variables explicativas generan un subespacio, la predicción es el punto de ese subespacio más cercano a la respuesta. El residuo queda perpendicular al subespacio, y de esa perpendicularidad salen las llamadas ecuaciones normales.
 
@@ -241,7 +241,7 @@ Un ejemplo breve: con los cinco datos de la clase de regresión lineal, la perpe
 
 Cuesta ver la geometría si el álgebra lineal está oxidada. Conecta con Regresión lineal, con Multicolinealidad, porque una matriz casi singular hace inestable la solución, y con Validación cruzada, donde la proyección permite atajos de cálculo. Retoma la clase de proyecciones de Álgebra lineal.
 
-### B25-C22 — Supuestos de regresión lineal
+### B25-C12 — Supuestos de regresión lineal
 
 La pregunta es qué hay que creer para que una regresión lineal dé resultados fiables. Los supuestos se agrupan según para qué se necesitan. Para que los coeficientes no tengan sesgo se necesita, sobre todo, que lo omitido no esté relacionado con las variables incluidas. Para que los errores estándar sean correctos se necesita que los errores tengan la misma varianza y sean independientes entre sí.
 
@@ -249,7 +249,7 @@ Un ejemplo breve: si las observaciones son mediciones repetidas de las mismas pe
 
 Cuesta distinguir qué supuesto sostiene qué resultado, y creer que «normalidad» es el más importante cuando casi siempre lo es menos. Conecta con Residuos, para revisarlos, y con Heterocedasticidad y errores robustos y con Variables omitidas.
 
-### B25-C23 — Heterocedasticidad y errores robustos
+### B25-C13 — Heterocedasticidad y errores robustos
 
 Responde a qué pasa cuando la dispersión de los errores no es la misma en todos los niveles de X. Heterocedasticidad es esa varianza cambiante. La idea central es que los coeficientes pueden seguir siendo razonables, pero los errores estándar habituales dejan de serlo, y con ellos los intervalos y los valores p.
 
@@ -257,7 +257,7 @@ Un ejemplo breve: al explicar el gasto con el ingreso, los hogares de ingresos a
 
 Cuesta recordar que lo robusto arregla la incertidumbre, no un sesgo. Conecta con Residuos, con Supuestos de regresión lineal y con Inferencia frecuentista de B23, donde se definió el error estándar.
 
-### B25-C24 — Multicolinealidad
+### B25-C14 — Multicolinealidad
 
 La pregunta es qué ocurre cuando dos variables explicativas se parecen tanto que el modelo no puede separar sus efectos. La idea central es que la predicción global puede seguir siendo buena mientras cada coeficiente individual se vuelve inestable y con intervalos enormes. El modelo sabe que el par ayuda, pero no a quién atribuirlo.
 
@@ -265,7 +265,7 @@ Un ejemplo breve: al explicar el peso con la talla medida en centímetros y tamb
 
 Cuesta distinguir un problema de precisión de un problema de sesgo: la multicolinealidad no sesga, ensancha. Conecta con Regularización, que la amortigua, con Mínimos cuadrados y proyecciones y con el rango de matrices de Álgebra lineal.
 
-### B25-C25 — Interacciones y no linealidad
+### B25-C15 — Interacciones y no linealidad
 
 Responde a qué hacer cuando el efecto de una variable depende de otra, o cuando la relación no es una recta. Una interacción es un término que multiplica dos variables y permite que la pendiente de una cambie según el valor de la otra. La no linealidad se captura con potencias, con tramos o con transformaciones como el logaritmo.
 
@@ -273,7 +273,7 @@ Un ejemplo breve: el efecto de una dosis puede ser mayor en un grupo que en otro
 
 Cuesta interpretar los coeficientes cuando hay interacción, porque el coeficiente principal ya no es «el efecto» sino el efecto cuando la otra variable vale cero. Conecta con Residuos, donde se detectan las curvas, y con GLM y funciones de enlace.
 
-### B25-C26 — GLM y funciones de enlace
+### B25-C16 — GLM y funciones de enlace
 
 La pregunta es cómo reunir en un solo marco la regresión lineal, la logística y la de Poisson. Un modelo lineal generalizado tiene tres piezas. La primera es una distribución para la respuesta, como la normal, la binomial o la de Poisson. La segunda es un predictor lineal, es decir, una combinación de las variables. La tercera es una función de enlace, que conecta el predictor lineal con la media de la respuesta.
 
@@ -281,7 +281,7 @@ Un ejemplo breve: en la logística el enlace es el logit, y en la de Poisson es 
 
 Cuesta porque el coeficiente vive en la escala del enlace, no en la de la respuesta. Retoma Logística y Poisson y abre Modelos binomiales y de conteo y Sobredispersión.
 
-### B25-C27 — Modelos binomiales y de conteo
+### B25-C17 — Modelos binomiales y de conteo
 
 Responde a cómo modelar respuestas que son aciertos de un total conocido, o conteos sin tope claro. Una respuesta binomial cuenta éxitos en un número fijo de intentos, como curados entre pacientes tratados. Un conteo de Poisson no tiene tope, como llamadas en una hora. Si hay exposición distinta, como más personas-año en un grupo, se incluye en el modelo.
 
@@ -289,7 +289,7 @@ Un ejemplo breve: dos hospitales registran 12 y 30 casos, pero atienden a poblac
 
 Cuesta elegir entre la binomial y la de Poisson cuando los casos son raros. Conecta con Logística, Poisson y GLM, y con las distribuciones de bloques de probabilidad previos.
 
-### B25-C28 — Sobredispersión
+### B25-C18 — Sobredispersión
 
 La pregunta es qué pasa cuando los conteos varían más de lo que permite el modelo de Poisson. La distribución de Poisson impone que la varianza iguale a la media. En datos reales, la varianza suele ser mayor, y a ese exceso se le llama sobredispersión. Si se ignora, los errores estándar quedan demasiado pequeños y se declaran significativos efectos que no lo son.
 
@@ -297,7 +297,7 @@ Un ejemplo breve: si el promedio de visitas por paciente es 2 y la varianza obse
 
 Cuesta detectarla sin un diagnóstico explícito. Conecta con Poisson, con Modelos binomiales y de conteo y con Heterocedasticidad y errores robustos.
 
-### B25-C29 — Validación cruzada
+### B25-C19 — Validación cruzada
 
 Responde a cómo estimar el error de un modelo en datos nuevos usando solo los datos que se tienen. La idea es repartir los datos en k partes, ajustar con k menos una, probar en la restante y repetir rotando. El promedio de los errores de prueba es una estimación más honesta que el error en los datos de entrenamiento.
 
@@ -305,7 +305,7 @@ Un ejemplo breve: con los cinco datos de la primera clase, dejando fuera cada pu
 
 Cuesta recordar que todo el preprocesado debe hacerse dentro de cada partición, o se filtra información del conjunto de prueba. Conecta con Regularización, para elegir la penalización, y con Validación externa.
 
-### B25-C30 — Variables omitidas
+### B25-C20 — Variables omitidas
 
 La pregunta es cuánto se equivoca un coeficiente cuando falta en el modelo una variable que importa. Si la variable omitida influye en la respuesta y está relacionada con la explicativa, el coeficiente de esta recoge parte del efecto de la que falta. A ese error se le llama sesgo por variable omitida.
 
@@ -313,7 +313,7 @@ Un ejemplo breve, simulado: la causa común Z tiene efecto 3 sobre Y, el efecto 
 
 Cuesta porque la variable omitida, por definición, no se ve. Conecta con Confusores, con Criterio backdoor y con Análisis de sensibilidad a confusión.
 
-### B25-C31 — Criterio backdoor
+### B25-C21 — Criterio backdoor
 
 Responde a cómo decidir, mirando un diagrama, qué conjunto de variables hay que ajustar para identificar un efecto. Un camino por la puerta trasera es un camino que va de X a Y empezando con una flecha que entra en X. El criterio dice que un conjunto de variables basta si bloquea todos esos caminos y no incluye descendientes de X.
 
@@ -321,7 +321,7 @@ Un ejemplo breve: en el diagrama de confusor, el camino de X a Y por Z entra por
 
 Cuesta aplicar la regla en diagramas grandes, y recordar que solo sirve si el diagrama es correcto. Conecta con DAG causales, Confusores y Selección y colisionadores.
 
-### B25-C32 — Selección y colisionadores
+### B25-C22 — Selección y colisionadores
 
 La pregunta es cómo un ajuste mal pensado puede fabricar relaciones donde no las había. Un colisionador es una variable que recibe flechas de dos o más causas. Condicionar por él, o seleccionar la muestra según su valor, crea una asociación entre las causas aunque fueran independientes.
 
@@ -329,7 +329,7 @@ Un ejemplo breve, simulado: X e Y son independientes, y C es su suma más ruido.
 
 Cuesta porque la intuición dice que más variables siempre es mejor. Conecta con DAG causales, Criterio backdoor y Experimentos naturales, donde la selección también acecha.
 
-### B25-C33 — Experimentos aleatorizados
+### B25-C23 — Experimentos aleatorizados
 
 Responde a cómo se diseña y se analiza un experimento con asignación al azar. Se define quién puede recibir el tratamiento, se asigna por azar, se mide el desenlace y se compara. Se estudian el tamaño de muestra, la estratificación, el incumplimiento y la diferencia entre analizar según lo asignado o según lo recibido.
 
@@ -337,7 +337,7 @@ Un ejemplo breve: si a la mitad de los usuarios de una aplicación se les enseñ
 
 Cuesta aceptar que analizar según lo asignado puede subestimar el efecto del tratamiento recibido. Conecta con Experimentos, con Variables instrumentales, que usa la asignación como instrumento, y con Estimandos causales frente a predicción.
 
-### B25-C34 — Experimentos naturales
+### B25-C24 — Experimentos naturales
 
 La pregunta es qué hacer cuando no se puede aleatorizar pero el mundo hizo algo parecido. Un experimento natural es una situación en que una regla, un accidente o una política asigna la exposición de un modo que se parece al azar. La idea central es que hay que argumentar por qué esa asignación es casi aleatoria, y cuándo no lo es.
 
@@ -345,7 +345,7 @@ Un ejemplo breve de método: si una norma se aplica a una región y no a la veci
 
 Cuesta porque el argumento de casi-aleatoriedad es de contexto, no matemático. Conecta con Diferencias en diferencias, Variables instrumentales y Regresión discontinua, que son tres maneras de explotar esa variación.
 
-### B25-C35 — Diferencias en diferencias
+### B25-C25 — Diferencias en diferencias
 
 Responde a cómo estimar el efecto de una intervención comparando el cambio de un grupo tratado con el cambio de uno no tratado. La idea central es restar dos veces. Primero se resta el antes del después en cada grupo, y luego se restan esos dos cambios. Así se elimina la diferencia fija entre grupos y la tendencia común del tiempo.
 
@@ -353,7 +353,7 @@ Un ejemplo breve: el grupo tratado pasa de 10 a 14 y el de control de 9 a 11. El
 
 Cuesta porque el supuesto de tendencias paralelas no se puede probar, solo defender con datos de periodos previos. Conecta con Experimentos naturales y con Variables omitidas.
 
-### B25-C36 — Variables instrumentales
+### B25-C26 — Variables instrumentales
 
 La pregunta es cómo estimar un efecto cuando hay un confusor que no se mide. Un instrumento es una variable que empuja a X, no influye en Y salvo a través de X y no comparte causas ocultas con Y. Con él se usa solo la parte de la variación de X que viene del instrumento, que está libre de confusión.
 
@@ -361,7 +361,7 @@ Un ejemplo breve, simulado: con un confusor oculto, la pendiente ingenua de Y so
 
 Cuesta porque las condiciones del instrumento no se verifican por completo con los datos y un instrumento débil da resultados muy inestables. Conecta con Experimentos aleatorizados, con Experimentos naturales y con Análisis de sensibilidad.
 
-### B25-C37 — Regresión discontinua
+### B25-C27 — Regresión discontinua
 
 Responde a cómo aprovechar un umbral que decide quién recibe un tratamiento. Si una beca se da a quien saca al menos cierta nota, quienes quedan justo por encima y justo por debajo del corte son muy parecidos entre sí. La diferencia entre ambos lados del umbral se atribuye al tratamiento.
 
@@ -369,7 +369,7 @@ Un ejemplo breve: se ajusta una recta a cada lado del corte y se mide el salto e
 
 Cuesta elegir la ventana alrededor del corte, y detectar si las personas manipulan su nota para cruzarlo. Conecta con Experimentos naturales, Diferencias en diferencias y Estimandos causales frente a predicción.
 
-### B25-C38 — Propensity scores y límites
+### B25-C28 — Propensity scores y límites
 
 La pregunta es cómo comparar tratados y no tratados cuando se parecen en muchas características a la vez. La puntuación de propensión es la probabilidad de recibir el tratamiento dados los rasgos de cada persona. Se comparan personas con puntuaciones parecidas, ya sea emparejando, estratificando o ponderando.
 
@@ -377,7 +377,7 @@ Un ejemplo breve: si dos personas tienen la misma probabilidad estimada de recib
 
 Cuesta aceptar que una técnica sofisticada no resuelve un problema de identificación. Conecta con Confusores, con Criterio backdoor y con Análisis de sensibilidad a confusión.
 
-### B25-C39 — Análisis de sensibilidad a confusión
+### B25-C29 — Análisis de sensibilidad a confusión
 
 Responde a cuánto tendría que pesar un confusor no medido para borrar o invertir un resultado. En vez de afirmar que no existe, se pregunta qué fuerza necesitaría. La idea central es convertir un supuesto indemostrable en una cifra discutible.
 
@@ -385,7 +385,7 @@ Un ejemplo breve: si un estudio observacional muestra un riesgo relativo de 2, s
 
 Cuesta porque no da una respuesta de sí o no, sino una escala de plausibilidad. Conecta con Variables omitidas, Propensity scores y Estimandos causales frente a predicción.
 
-### B25-C40 — Estimandos causales frente a predicción
+### B25-C30 — Estimandos causales frente a predicción
 
 La pregunta final es qué quiere saber realmente quien hace la pregunta. Un estimando es la cantidad que se desea conocer, definida antes de elegir el método. Puede ser una predicción, como «¿cuál será el desenlace de esta persona?», o un efecto causal, como «¿cuánto cambiaría el desenlace si interviniéramos?». Cada uno pide un diseño distinto.
 

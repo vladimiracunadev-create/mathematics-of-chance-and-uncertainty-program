@@ -122,31 +122,31 @@ Fíjate en la estructura del mapa. Arriba hay tres raíces: contar, probar y sab
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
 | [B37-C01 — La Condamine](B37-C01.md) | 📝 ficha (por desarrollar) | B14, B16, B36 |
-| [B37-C03 — Voltaire](B37-C03.md) | 📝 ficha (por desarrollar) | B14, B16, B36 |
-| [B37-C05 — Mandel](B37-C05.md) | 📝 ficha (por desarrollar) | B14, B16, B36 |
-| [B37-C07 — Klincewicz](B37-C07.md) | 📝 ficha (por desarrollar) | B14, B16, B36 |
-| [B37-C09 — Selbee](B37-C09.md) | 📝 ficha (por desarrollar) | B14, B16, B36 |
-| [B37-C11 — Harvey](B37-C11.md) | 📝 ficha (por desarrollar) | B14, B16, B36 |
-| [B37-C13 — Ginther](B37-C13.md) | 📝 ficha (por desarrollar) | B14, B16, B36 |
-| [B37-C15 — Srivastava](B37-C15.md) | 📝 ficha (por desarrollar) | B14, B16, B36 |
-| [B37-C17 — Rook TX](B37-C17.md) | 📝 ficha (por desarrollar) | B14, B16, B36 |
-| [B37-C19 — Métodos no confirmados](B37-C19.md) | 📝 ficha (por desarrollar) | B14, B16, B36 |
-| [B37-C21 — Lotería francesa de 1729 y contexto fiscal](B37-C21.md) | 📝 ficha (por desarrollar) | B14, B16, B36 |
-| [B37-C22 — Archivo de casos Mandel por jurisdicción](B37-C22.md) | 📝 ficha (por desarrollar) | B14, B16, B36 |
-| [B37-C23 — Irlanda 1992 y causalidad del cambio de formato](B37-C23.md) | 📝 ficha (por desarrollar) | B14, B16, B36 |
-| [B37-C24 — Cash WinFall e informe del inspector general](B37-C24.md) | 📝 ficha (por desarrollar) | B14, B16, B36 |
-| [B37-C25 — Diferencia entre premios y ganancias netas en los Selbee](B37-C25.md) | 📝 ficha (por desarrollar) | B14, B16, B36 |
-| [B37-C26 — MIT y metodología documentada](B37-C26.md) | 📝 ficha (por desarrollar) | B14, B16, B36 |
-| [B37-C27 — Joan Ginther y ausencia de prueba del método](B37-C27.md) | 📝 ficha (por desarrollar) | B14, B16, B36 |
-| [B37-C28 — Mohan Srivastava y divulgación responsable](B37-C28.md) | 📝 ficha (por desarrollar) | B14, B16, B36 |
-| [B37-C29 — Texas 2023 y documentación oficial](B37-C29.md) | 📝 ficha (por desarrollar) | B14, B16, B36 |
-| [B37-C30 — Casos de grupos sin rentabilidad](B37-C30.md) | 📝 ficha (por desarrollar) | B14, B16, B36 |
-| [B37-C31 — Auditoría de cifras monetarias históricas](B37-C31.md) | 📝 ficha (por desarrollar) | B14, B16, B36 |
-| [B37-C32 — Selección de ganadores y sesgo de supervivencia](B37-C32.md) | 📝 ficha (por desarrollar) | B14, B16, B36 |
-| [B37-C33 — Comparación de evidencia entre investigadores](B37-C33.md) | 📝 ficha (por desarrollar) | B14, B16, B36 |
-| [B37-C34 — Controles regulatorios posteriores](B37-C34.md) | 📝 ficha (por desarrollar) | B14, B16, B36 |
-| [B37-C35 — Reconstrucción matemática bajo hipótesis](B37-C35.md) | 📝 ficha (por desarrollar) | B14, B16, B36 |
-| [B37-C36 — Matriz de fuentes primarias por caso](B37-C36.md) | 📝 ficha (por desarrollar) | B14, B16, B36 |
+| [B37-C02 — Voltaire](B37-C02.md) | 📝 ficha (por desarrollar) | B14, B16, B36 |
+| [B37-C03 — Mandel](B37-C03.md) | 📝 ficha (por desarrollar) | B14, B16, B36 |
+| [B37-C04 — Klincewicz](B37-C04.md) | 📝 ficha (por desarrollar) | B14, B16, B36 |
+| [B37-C05 — Selbee](B37-C05.md) | 📝 ficha (por desarrollar) | B14, B16, B36 |
+| [B37-C06 — Harvey](B37-C06.md) | 📝 ficha (por desarrollar) | B14, B16, B36 |
+| [B37-C07 — Ginther](B37-C07.md) | 📝 ficha (por desarrollar) | B14, B16, B36 |
+| [B37-C08 — Srivastava](B37-C08.md) | 📝 ficha (por desarrollar) | B14, B16, B36 |
+| [B37-C09 — Rook TX](B37-C09.md) | 📝 ficha (por desarrollar) | B14, B16, B36 |
+| [B37-C10 — Métodos no confirmados](B37-C10.md) | 📝 ficha (por desarrollar) | B14, B16, B36 |
+| [B37-C11 — Lotería francesa de 1729 y contexto fiscal](B37-C11.md) | 📝 ficha (por desarrollar) | B14, B16, B36 |
+| [B37-C12 — Archivo de casos Mandel por jurisdicción](B37-C12.md) | 📝 ficha (por desarrollar) | B14, B16, B36 |
+| [B37-C13 — Irlanda 1992 y causalidad del cambio de formato](B37-C13.md) | 📝 ficha (por desarrollar) | B14, B16, B36 |
+| [B37-C14 — Cash WinFall e informe del inspector general](B37-C14.md) | 📝 ficha (por desarrollar) | B14, B16, B36 |
+| [B37-C15 — Diferencia entre premios y ganancias netas en los Selbee](B37-C15.md) | 📝 ficha (por desarrollar) | B14, B16, B36 |
+| [B37-C16 — MIT y metodología documentada](B37-C16.md) | 📝 ficha (por desarrollar) | B14, B16, B36 |
+| [B37-C17 — Joan Ginther y ausencia de prueba del método](B37-C17.md) | 📝 ficha (por desarrollar) | B14, B16, B36 |
+| [B37-C18 — Mohan Srivastava y divulgación responsable](B37-C18.md) | 📝 ficha (por desarrollar) | B14, B16, B36 |
+| [B37-C19 — Texas 2023 y documentación oficial](B37-C19.md) | 📝 ficha (por desarrollar) | B14, B16, B36 |
+| [B37-C20 — Casos de grupos sin rentabilidad](B37-C20.md) | 📝 ficha (por desarrollar) | B14, B16, B36 |
+| [B37-C21 — Auditoría de cifras monetarias históricas](B37-C21.md) | 📝 ficha (por desarrollar) | B14, B16, B36 |
+| [B37-C22 — Selección de ganadores y sesgo de supervivencia](B37-C22.md) | 📝 ficha (por desarrollar) | B14, B16, B36 |
+| [B37-C23 — Comparación de evidencia entre investigadores](B37-C23.md) | 📝 ficha (por desarrollar) | B14, B16, B36 |
+| [B37-C24 — Controles regulatorios posteriores](B37-C24.md) | 📝 ficha (por desarrollar) | B14, B16, B36 |
+| [B37-C25 — Reconstrucción matemática bajo hipótesis](B37-C25.md) | 📝 ficha (por desarrollar) | B14, B16, B36 |
+| [B37-C26 — Matriz de fuentes primarias por caso](B37-C26.md) | 📝 ficha (por desarrollar) | B14, B16, B36 |
 <!-- clases:fin -->
 
 ## Clase por clase
@@ -161,7 +161,7 @@ La idea central es separar el hecho del relato. Un hecho es algo que un document
 
 Lo que suele costar es resistir lo pintoresco. Las historias famosas se repiten sin comprobarse, y el estudiante debe acostumbrarse a decir «no lo sé todavía». La clase conecta con Voltaire, que comparte el episodio, y con Lotería francesa de 1729 y contexto fiscal, donde se amplía el marco.
 
-### B37-C03 — Voltaire
+### B37-C02 — Voltaire
 
 Aquí se responde a qué papel se atribuye a Voltaire en esa misma historia y cómo evaluar una atribución. Es un caso de reputación: cuando un nombre es famoso, se le pegan hechos que quizá no sean suyos. La clase estudia cómo se comprueba que una persona hizo algo, y qué diferencia hay entre «participó», «se benefició» y «lo organizó».
 
@@ -169,7 +169,7 @@ Un ejemplo breve de análisis: imagina un documento ficticio que lista a veinte 
 
 Cuesta, otra vez, la tentación de adornar. Una frase ingeniosa atribuida a alguien famoso circula más que un recibo. La clase se apoya en La Condamine y prepara la Auditoría de cifras monetarias históricas, porque las cifras de épocas lejanas casi nunca se pueden comparar sin una conversión explícita.
 
-### B37-C05 — Mandel
+### B37-C03 — Mandel
 
 La pregunta es qué significa «cubrir todas las combinaciones» de una lotería y cuándo un plan así puede tener sentido matemático. En el temario, Mandel es el nombre asociado a ese tipo de proyecto. Las cifras y los detalles jurídicos de sus casos, que dependen de la jurisdicción y de la fecha, deben verificarse con fuente primaria.
 
@@ -177,7 +177,7 @@ La idea central es una cuenta de tres números: cuántos boletos hay que comprar
 
 Cuesta ver que «seguro que sale» no equivale a «sale a cuenta». Cubrir todo garantiza acertar, pero no garantiza ganar dinero. La clase conecta con el Archivo de casos Mandel por jurisdicción y con la Reconstrucción matemática bajo hipótesis.
 
-### B37-C07 — Klincewicz
+### B37-C04 — Klincewicz
 
 Esta clase se pregunta qué pasa cuando un grupo organizado actúa sobre un juego cuyas reglas lo permiten. El nombre figura en el temario junto al episodio de Irlanda de 1992, que se estudia con más detalle en una clase de profundización. De nuevo, fechas, cifras y hechos concretos deben verificarse con fuente primaria.
 
@@ -185,7 +185,7 @@ La idea central es la diferencia entre lo posible y lo legítimo. Que un plan se
 
 Lo que cuesta es distinguir correlación temporal de causa. Que algo ocurra después no significa que ocurra por eso. Conecta con Irlanda 1992 y causalidad del cambio de formato, con Mandel por el tipo de plan, y con Controles regulatorios posteriores.
 
-### B37-C09 — Selbee
+### B37-C05 — Selbee
 
 La pregunta es cómo se estudia un caso en el que hubo premios repetidos durante años y qué dicen esos premios sobre la rentabilidad real. Selbee es el nombre del temario para ese caso, en torno a un juego con una característica de diseño que se estudia en otra clase. Las cifras exactas, las fechas y las condiciones del juego deben verificarse con fuente primaria.
 
@@ -193,7 +193,7 @@ La idea central es la distinción entre premio y ganancia neta. Cobrar mucho no 
 
 Cuesta porque los titulares dan siempre el número más grande. Conecta con Diferencia entre premios y ganancias netas en los Selbee, que desarrolla ese cálculo, y con Cash WinFall e informe del inspector general, donde se estudia el diseño del juego.
 
-### B37-C11 — Harvey
+### B37-C06 — Harvey
 
 Se pregunta cómo se documenta una metodología cuando quienes la aplicaron son estudiantes o aficionados y dejan pocos papeles. El temario incluye a Harvey junto al entorno universitario del que se habla en la clase sobre metodología documentada. Los hechos concretos del caso deben verificarse con fuente primaria.
 
@@ -201,7 +201,7 @@ La idea central es que una metodología se puede evaluar si se puede reconstruir
 
 Lo que cuesta es aceptar que «funcionó» no es una explicación. La clase enlaza con MIT y metodología documentada y con Reconstrucción matemática bajo hipótesis.
 
-### B37-C13 — Ginther
+### B37-C07 — Ginther
 
 La pregunta es qué se puede concluir cuando una misma persona figura con varios premios grandes. La clase estudia el caso como ejemplo de cómo se razona ante una coincidencia rara. Los datos concretos del caso real deben verificarse con fuente primaria; aquí se trabaja el método.
 
@@ -209,7 +209,7 @@ La idea central es que «raro» depende de a quién se compara. Es muy raro que 
 
 Cuesta ver que la sorpresa depende de cuándo se mira. Conecta con Joan Ginther y ausencia de prueba del método, con Selección de ganadores y sesgo de supervivencia, y con la combinatoria de B14.
 
-### B37-C15 — Srivastava
+### B37-C08 — Srivastava
 
 Responde a qué hace un analista cuando detecta un defecto en un producto de azar y cómo debe comunicarlo. El temario enlaza este nombre con un caso de billetes rascables y con la idea de divulgación responsable. Los detalles reales deben verificarse con fuente primaria.
 
@@ -217,7 +217,7 @@ La idea central es que un defecto es una dependencia que no debería existir. Si
 
 Cuesta separar el análisis del abuso. La clase se centra en el análisis y en la comunicación al responsable, no en cómo explotar nada. Conecta con Mohan Srivastava y divulgación responsable y con el teorema de Bayes de B16.
 
-### B37-C17 — Rook TX
+### B37-C09 — Rook TX
 
 La pregunta es qué se hace con un caso del que se tienen pocos datos fiables. El temario incluye una entrada llamada Rook TX, sobre la que esta guía no afirma ningún hecho: no se ha consultado una fuente primaria y no se sabe si el nombre corresponde a un episodio, a una localidad o a una etiqueta de archivo. Rotularlo así es la primera lección.
 
@@ -225,7 +225,7 @@ La idea central es que un archivo de casos puede contener entradas de calidades 
 
 Cuesta tolerar un vacío. La clase entrena a dejarlo escrito en lugar de rellenarlo con una conjetura. Conecta con Métodos no confirmados y con Matriz de fuentes primarias por caso.
 
-### B37-C19 — Métodos no confirmados
+### B37-C10 — Métodos no confirmados
 
 La pregunta es qué hacer con los métodos que se atribuyen a ganadores famosos pero nadie ha podido comprobar. Cierra el núcleo conceptual. La idea central es la carga de la prueba: quien afirma que un método funciona debe mostrar datos y supuestos, no basta con que alguien haya ganado.
 
@@ -233,7 +233,7 @@ Un ejemplo breve: un sistema ficticio que dice «jugar los números que menos ha
 
 Lo que cuesta es la falacia del jugador: creer que lo que no ha salido «está debido». La clase la desmonta con cifras. Conecta con Ginther, Rook TX y Selección de ganadores y sesgo de supervivencia, y es el puente hacia la fase de profundización.
 
-### B37-C21 — Lotería francesa de 1729 y contexto fiscal
+### B37-C11 — Lotería francesa de 1729 y contexto fiscal
 
 La pregunta es por qué un Estado organizaría una lotería y qué contexto fiscal la rodeaba. La clase estudia el diseño como instrumento de recaudación, no como juego. Las fechas, las cifras de premios y los detalles del contexto fiscal deben verificarse con fuente primaria y vigencia.
 
@@ -241,7 +241,7 @@ La idea central es que el diseño de una lotería responde a un propósito, y un
 
 Cuesta imaginar el marco de una época con otras monedas y otras normas. Conecta con La Condamine y Voltaire, y con la Auditoría de cifras monetarias históricas.
 
-### B37-C22 — Archivo de casos Mandel por jurisdicción
+### B37-C12 — Archivo de casos Mandel por jurisdicción
 
 La pregunta es cómo se compara un mismo tipo de plan cuando se intentó bajo reglas distintas en lugares distintos. La idea central es que la ley y el diseño del juego condicionan el resultado, y que un mismo método puede ser viable en un sitio e imposible en otro. Cada dato jurídico debe verificarse con fuente primaria y vigencia.
 
@@ -249,7 +249,7 @@ Un ejemplo breve de método: se construye una tabla con una columna por jurisdic
 
 Cuesta no generalizar: una norma de un lugar no vale en otro. Conecta con Mandel y con Controles regulatorios posteriores.
 
-### B37-C23 — Irlanda 1992 y causalidad del cambio de formato
+### B37-C13 — Irlanda 1992 y causalidad del cambio de formato
 
 La pregunta es si un cambio de formato de una lotería se debió a un episodio concreto. Es una clase sobre causalidad. Los hechos del caso real deben verificarse con fuente primaria; aquí se aprende a plantear la pregunta.
 
@@ -257,7 +257,7 @@ La idea central es que para atribuir una causa hacen falta tres cosas: que el ca
 
 Cuesta porque lo secuencial seduce. Conecta con Klincewicz y con Controles regulatorios posteriores.
 
-### B37-C24 — Cash WinFall e informe del inspector general
+### B37-C14 — Cash WinFall e informe del inspector general
 
 La pregunta es qué muestra un informe oficial sobre el diseño de un juego y cómo se lee. Cash WinFall es el nombre de un juego de Massachusetts del que habla el temario, junto a un informe de una inspección general. Las cifras y conclusiones del informe deben verificarse en el documento original.
 
@@ -265,7 +265,7 @@ La idea central es el «roll-down»: cuando el bote llega a un tope sin ganador,
 
 Cuesta captar que el valor esperado depende de cuánta gente compra. Conecta con Selbee, con MIT y metodología documentada y con Reconstrucción matemática bajo hipótesis.
 
-### B37-C25 — Diferencia entre premios y ganancias netas en los Selbee
+### B37-C15 — Diferencia entre premios y ganancias netas en los Selbee
 
 La pregunta es qué parte de lo cobrado es realmente ganancia. La idea central es una resta ordenada: premios brutos, menos coste de boletos, menos impuestos aplicables, menos otros costes, y aparte el valor del tiempo. Las cifras reales de esos casos deben verificarse con fuente primaria; la cuenta se practica con números ficticios.
 
@@ -273,7 +273,7 @@ Un ejemplo breve: con 130.000 de premios, 100.000 de boletos y un impuesto hipot
 
 Cuesta recordar que los impuestos y las condiciones cambian con el lugar y la fecha. Conecta con Selbee y con la Auditoría de cifras monetarias históricas.
 
-### B37-C26 — MIT y metodología documentada
+### B37-C16 — MIT y metodología documentada
 
 La pregunta es qué hace que una metodología sea documentable. La idea central es que un método se puede evaluar cuando se pueden repetir sus pasos. Se describen los elementos mínimos: hipótesis, datos, cálculo y resultado esperado. Los hechos del caso real deben verificarse con fuente primaria.
 
@@ -281,7 +281,7 @@ Un ejemplo breve: una hoja ficticia con las columnas «supuesto», «dato», «f
 
 Cuesta aceptar que documentar da más trabajo que calcular. Conecta con Harvey, con Cash WinFall y con Reconstrucción matemática bajo hipótesis.
 
-### B37-C27 — Joan Ginther y ausencia de prueba del método
+### B37-C17 — Joan Ginther y ausencia de prueba del método
 
 La pregunta es qué significa que no haya prueba de un método. La idea central es que la ausencia de prueba no demuestra que no hubiera método, pero tampoco permite afirmar que lo hubo. La postura honesta es «no hay evidencia suficiente», y se explica por qué. Los datos reales deben verificarse con fuente primaria.
 
@@ -289,7 +289,7 @@ Un ejemplo breve: un jugador ficticio gana tres veces. Hay tres explicaciones: a
 
 Cuesta aceptar la incertidumbre como resultado. Conecta con Ginther y con Selección de ganadores y sesgo de supervivencia.
 
-### B37-C28 — Mohan Srivastava y divulgación responsable
+### B37-C18 — Mohan Srivastava y divulgación responsable
 
 La pregunta es cómo se comunica un fallo de diseño sin causar daño. La idea central es que el análisis puede ser legítimo y el uso de ese análisis puede no serlo. Se estudia el principio de divulgación responsable: avisar al responsable, dar tiempo y no publicar el procedimiento explotable. Los hechos concretos deben verificarse con fuente primaria.
 
@@ -297,7 +297,7 @@ Un ejemplo breve: al detectar un patrón ficticio en billetes, el informe descri
 
 Cuesta equilibrar transparencia y riesgo. Conecta con Srivastava y con Controles regulatorios posteriores.
 
-### B37-C29 — Texas 2023 y documentación oficial
+### B37-C19 — Texas 2023 y documentación oficial
 
 La pregunta es cómo se trabaja con documentación oficial reciente y qué cuidado exige. El temario menciona un episodio en Texas en 2023. No se afirma aquí ningún dato, porque no se ha consultado la documentación; lo que se aprende es el método para leerla.
 
@@ -305,7 +305,7 @@ La idea central es fijar para cada documento su fecha, su autor, su alcance y su
 
 Cuesta distinguir lo que dice el documento de lo que se le atribuye. Conecta con Rook TX, Cash WinFall y Matriz de fuentes primarias por caso.
 
-### B37-C30 — Casos de grupos sin rentabilidad
+### B37-C20 — Casos de grupos sin rentabilidad
 
 La pregunta es qué se aprende de los que intentaron lo mismo y no ganaron. La idea central es que los fracasos son datos igual que los éxitos. Si solo se estudian los grupos que terminaron en prensa, se ve una imagen torcida. Los casos concretos deben verificarse con fuente primaria; aquí se trabaja con ejemplos ficticios.
 
@@ -313,7 +313,7 @@ Un ejemplo breve: de 20 grupos ficticios que ensayan un plan, 3 ganan y 17 pierd
 
 Cuesta encontrar datos de los fracasos, porque nadie los publica. Conecta con Selección de ganadores y sesgo de supervivencia.
 
-### B37-C31 — Auditoría de cifras monetarias históricas
+### B37-C21 — Auditoría de cifras monetarias históricas
 
 La pregunta es cuánto valen las cifras de otras épocas y cómo se comparan. La idea central es que una cifra sin fecha, moneda y fuente no es una cifra, es una frase. Para comparar valores de épocas distintas hay que explicar el índice o la equivalencia usada, y reconocer su incertidumbre.
 
@@ -321,7 +321,7 @@ Un ejemplo breve: una cantidad ficticia de 1.000 unidades en una época y 1.000 
 
 Cuesta resistir el deseo de dar un «equivalente actual». Conecta con La Condamine, Voltaire, Lotería francesa de 1729 y Diferencia entre premios y ganancias netas.
 
-### B37-C32 — Selección de ganadores y sesgo de supervivencia
+### B37-C22 — Selección de ganadores y sesgo de supervivencia
 
 La pregunta es por qué las historias que oímos son las de los que ganaron. La idea central es el sesgo de supervivencia: se observan solo los casos que «sobreviven» a un filtro, y de ellos se concluye algo sobre todos. En loterías el filtro es la noticia: solo se cuenta al que gana.
 
@@ -329,7 +329,7 @@ Un ejemplo breve con números comprobados: si 5.000 personas compran cada una di
 
 Cuesta porque la sorpresa se siente como evidencia. Conecta con Ginther, con Casos de grupos sin rentabilidad y con los cursos de estadística posteriores.
 
-### B37-C33 — Comparación de evidencia entre investigadores
+### B37-C23 — Comparación de evidencia entre investigadores
 
 La pregunta es cómo se comparan dos informes que dicen cosas distintas sobre un mismo caso. La idea central es alinear las afirmaciones: qué dice cada uno, con qué fuente y con qué supuestos. Se pone cada afirmación en una tabla y se marca dónde coinciden y dónde no.
 
@@ -337,7 +337,7 @@ Un ejemplo breve: dos autores ficticios dan cifras distintas del premio. Se desc
 
 Cuesta no tomar partido por quien cuenta mejor la historia. Conecta con la escalera de evidencia, con MIT y metodología documentada y con Matriz de fuentes primarias por caso.
 
-### B37-C34 — Controles regulatorios posteriores
+### B37-C24 — Controles regulatorios posteriores
 
 La pregunta es qué cambios de reglas o de controles siguieron a los casos llamativos y qué buscaban. La idea central es que los controles son respuestas de diseño: topes de compra, cambios de formato, auditorías o requisitos de transparencia. Cuáles existen en cada lugar y desde cuándo debe verificarse con texto vigente.
 
@@ -345,7 +345,7 @@ Un ejemplo breve: un cambio ficticio que elimina el reparto de bote hacia nivele
 
 Cuesta distinguir entre una regla anunciada y una regla en vigor. Conecta con Archivo de casos Mandel, Irlanda 1992, Cash WinFall y Srivastava.
 
-### B37-C35 — Reconstrucción matemática bajo hipótesis
+### B37-C25 — Reconstrucción matemática bajo hipótesis
 
 La pregunta es cómo se reconstruye con números un caso que no se conoce del todo. La idea central es que toda reconstrucción es condicional: «si se cumplen estas hipótesis, entonces sale esto». Se escriben las hipótesis, se hace la cuenta y se prueba qué pasa al cambiarlas.
 
@@ -353,7 +353,7 @@ Un ejemplo breve: en una lotería ficticia, el valor esperado base por boleto es
 
 Cuesta aceptar que la respuesta sea un rango. Conecta con Cash WinFall, con MIT y con el análisis de sensibilidad de otros bloques.
 
-### B37-C36 — Matriz de fuentes primarias por caso
+### B37-C26 — Matriz de fuentes primarias por caso
 
 La pregunta final es cómo dejar organizado todo lo aprendido. La idea central es una matriz con una fila por caso y columnas fijas: afirmación, fuente primaria, fecha, vigencia, tipo de evidencia, cifra verificada y estado. Es el producto que cierra el bloque.
 

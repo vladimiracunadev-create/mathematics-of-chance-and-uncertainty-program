@@ -106,7 +106,7 @@ La segunda figura reúne en una sola imagen las dos ideas más visuales del bloq
 
 ![Corte de la esfera de Bloch y circuito de Bell con sus probabilidades](../../assets/diagrams/B86/02-esfera-de-bloch-y-circuito-de-bell.svg)
 
-Un detalle de la numeración heredada del programa: los identificadores de las diez primeras clases avanzan de dos en dos (C01, C03, C05 y así hasta C19), mientras que los de la segunda fase avanzan de uno en uno (C21 a C41). No indica dificultad. Lo que manda es el orden de estudio, que es el de la tabla de clases.
+Las clases se numeran de forma consecutiva, de C01 a C31, en el mismo orden en que se estudian.
 
 ## Las clases
 
@@ -114,36 +114,36 @@ Un detalle de la numeración heredada del programa: los identificadores de las d
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
 | [B86-C01 — Qubit](B86-C01.md) | 📝 ficha (por desarrollar) | B04, B18, B108 |
-| [B86-C03 — Superposición](B86-C03.md) | 📝 ficha (por desarrollar) | B04, B18, B108 |
-| [B86-C05 — Medición](B86-C05.md) | 📝 ficha (por desarrollar) | B04, B18, B108 |
-| [B86-C07 — Born](B86-C07.md) | 📝 ficha (por desarrollar) | B04, B18, B108 |
-| [B86-C09 — Matrices unitarias](B86-C09.md) | 📝 ficha (por desarrollar) | B04, B18, B108 |
-| [B86-C11 — Puertas](B86-C11.md) | 📝 ficha (por desarrollar) | B04, B18, B108 |
-| [B86-C13 — Entrelazamiento](B86-C13.md) | 📝 ficha (por desarrollar) | B04, B18, B108 |
-| [B86-C15 — Interferencia](B86-C15.md) | 📝 ficha (por desarrollar) | B04, B18, B108 |
-| [B86-C17 — Circuitos](B86-C17.md) | 📝 ficha (por desarrollar) | B04, B18, B108 |
-| [B86-C19 — Ruido](B86-C19.md) | 📝 ficha (por desarrollar) | B04, B18, B108 |
-| [B86-C21 — Amplitudes complejas](B86-C21.md) | 📝 ficha (por desarrollar) | B04, B18, B108 |
-| [B86-C22 — Vectores normalizados](B86-C22.md) | 📝 ficha (por desarrollar) | B04, B18, B108 |
-| [B86-C23 — Esfera de Bloch](B86-C23.md) | 📝 ficha (por desarrollar) | B04, B18, B108 |
-| [B86-C24 — Notación bra-ket](B86-C24.md) | 📝 ficha (por desarrollar) | B04, B18, B108 |
-| [B86-C25 — Operadores hermíticos](B86-C25.md) | 📝 ficha (por desarrollar) | B04, B18, B108 |
-| [B86-C26 — Regla de Born y medición](B86-C26.md) | 📝 ficha (por desarrollar) | B04, B18, B108 |
-| [B86-C27 — Bases de medición](B86-C27.md) | 📝 ficha (por desarrollar) | B04, B18, B108 |
-| [B86-C28 — Puertas de un qubit](B86-C28.md) | 📝 ficha (por desarrollar) | B04, B18, B108 |
-| [B86-C29 — Puertas controladas](B86-C29.md) | 📝 ficha (por desarrollar) | B04, B18, B108 |
-| [B86-C30 — Producto tensorial y registros](B86-C30.md) | 📝 ficha (por desarrollar) | B04, B18, B108 |
-| [B86-C31 — Estados separables y entrelazados](B86-C31.md) | 📝 ficha (por desarrollar) | B04, B18, B108 |
-| [B86-C32 — Estados de Bell](B86-C32.md) | 📝 ficha (por desarrollar) | B04, B18, B108 |
-| [B86-C33 — Interferencia y fases relativas](B86-C33.md) | 📝 ficha (por desarrollar) | B04, B18, B108 |
-| [B86-C34 — Circuitos reversibles](B86-C34.md) | 📝 ficha (por desarrollar) | B04, B18, B108 |
-| [B86-C35 — Matrices densidad](B86-C35.md) | 📝 ficha (por desarrollar) | B04, B18, B108 |
-| [B86-C36 — Estados mixtos](B86-C36.md) | 📝 ficha (por desarrollar) | B04, B18, B108 |
-| [B86-C37 — Canales cuánticos y ruido](B86-C37.md) | 📝 ficha (por desarrollar) | B04, B18, B108 |
-| [B86-C38 — Decoherencia](B86-C38.md) | 📝 ficha (por desarrollar) | B04, B18, B108 |
-| [B86-C39 — No clonación](B86-C39.md) | 📝 ficha (por desarrollar) | B04, B18, B108 |
-| [B86-C40 — Simulación de circuitos pequeños](B86-C40.md) | 📝 ficha (por desarrollar) | B04, B18, B108 |
-| [B86-C41 — Medición repetida y error estadístico](B86-C41.md) | 📝 ficha (por desarrollar) | B04, B18, B108 |
+| [B86-C02 — Superposición](B86-C02.md) | 📝 ficha (por desarrollar) | B04, B18, B108 |
+| [B86-C03 — Medición](B86-C03.md) | 📝 ficha (por desarrollar) | B04, B18, B108 |
+| [B86-C04 — Born](B86-C04.md) | 📝 ficha (por desarrollar) | B04, B18, B108 |
+| [B86-C05 — Matrices unitarias](B86-C05.md) | 📝 ficha (por desarrollar) | B04, B18, B108 |
+| [B86-C06 — Puertas](B86-C06.md) | 📝 ficha (por desarrollar) | B04, B18, B108 |
+| [B86-C07 — Entrelazamiento](B86-C07.md) | 📝 ficha (por desarrollar) | B04, B18, B108 |
+| [B86-C08 — Interferencia](B86-C08.md) | 📝 ficha (por desarrollar) | B04, B18, B108 |
+| [B86-C09 — Circuitos](B86-C09.md) | 📝 ficha (por desarrollar) | B04, B18, B108 |
+| [B86-C10 — Ruido](B86-C10.md) | 📝 ficha (por desarrollar) | B04, B18, B108 |
+| [B86-C11 — Amplitudes complejas](B86-C11.md) | 📝 ficha (por desarrollar) | B04, B18, B108 |
+| [B86-C12 — Vectores normalizados](B86-C12.md) | 📝 ficha (por desarrollar) | B04, B18, B108 |
+| [B86-C13 — Esfera de Bloch](B86-C13.md) | 📝 ficha (por desarrollar) | B04, B18, B108 |
+| [B86-C14 — Notación bra-ket](B86-C14.md) | 📝 ficha (por desarrollar) | B04, B18, B108 |
+| [B86-C15 — Operadores hermíticos](B86-C15.md) | 📝 ficha (por desarrollar) | B04, B18, B108 |
+| [B86-C16 — Regla de Born y medición](B86-C16.md) | 📝 ficha (por desarrollar) | B04, B18, B108 |
+| [B86-C17 — Bases de medición](B86-C17.md) | 📝 ficha (por desarrollar) | B04, B18, B108 |
+| [B86-C18 — Puertas de un qubit](B86-C18.md) | 📝 ficha (por desarrollar) | B04, B18, B108 |
+| [B86-C19 — Puertas controladas](B86-C19.md) | 📝 ficha (por desarrollar) | B04, B18, B108 |
+| [B86-C20 — Producto tensorial y registros](B86-C20.md) | 📝 ficha (por desarrollar) | B04, B18, B108 |
+| [B86-C21 — Estados separables y entrelazados](B86-C21.md) | 📝 ficha (por desarrollar) | B04, B18, B108 |
+| [B86-C22 — Estados de Bell](B86-C22.md) | 📝 ficha (por desarrollar) | B04, B18, B108 |
+| [B86-C23 — Interferencia y fases relativas](B86-C23.md) | 📝 ficha (por desarrollar) | B04, B18, B108 |
+| [B86-C24 — Circuitos reversibles](B86-C24.md) | 📝 ficha (por desarrollar) | B04, B18, B108 |
+| [B86-C25 — Matrices densidad](B86-C25.md) | 📝 ficha (por desarrollar) | B04, B18, B108 |
+| [B86-C26 — Estados mixtos](B86-C26.md) | 📝 ficha (por desarrollar) | B04, B18, B108 |
+| [B86-C27 — Canales cuánticos y ruido](B86-C27.md) | 📝 ficha (por desarrollar) | B04, B18, B108 |
+| [B86-C28 — Decoherencia](B86-C28.md) | 📝 ficha (por desarrollar) | B04, B18, B108 |
+| [B86-C29 — No clonación](B86-C29.md) | 📝 ficha (por desarrollar) | B04, B18, B108 |
+| [B86-C30 — Simulación de circuitos pequeños](B86-C30.md) | 📝 ficha (por desarrollar) | B04, B18, B108 |
+| [B86-C31 — Medición repetida y error estadístico](B86-C31.md) | 📝 ficha (por desarrollar) | B04, B18, B108 |
 <!-- clases:fin -->
 
 ## Clase por clase
@@ -154,123 +154,123 @@ Aquí se describe qué se estudia en cada clase: la pregunta que responde, la id
 
 ¿Qué es un qubit y en qué se parece y se diferencia de un bit? Un bit vale cero o uno. Un qubit es un sistema que, al medirlo, también da cero o uno, pero antes de medirlo se describe con dos números complejos llamados amplitudes. La idea central es que el qubit no es «un bit con suerte», sino un vector de dos componentes. Ejemplo breve: el estado con amplitudes 0,6 y 0,8 da cero con probabilidad 0,36 y uno con 0,64. Lo que más cuesta es soltar la imagen de «vale cero y uno a la vez», que confunde. Mejor pensar en un vector con reglas. Esta clase prepara a Superposición, a Amplitudes complejas y a la esfera de Bloch, y toda la parte restante del bloque la usa sin avisar.
 
-### B86-C03 — Superposición
+### B86-C02 — Superposición
 
 ¿Qué significa que un estado sea una superposición? Significa que el estado es una combinación de los estados básicos, con una amplitud para cada uno. La idea central es que una superposición no es una mezcla de ignorancia: no es «está en cero o en uno, pero no sé cuál». Es un estado definido, con propiedades propias. Ejemplo breve: el estado más, que reparte la amplitud por igual, no es cero ni uno, pero se puede reconocer con otra medición. Cuesta aceptar que dos estados con las mismas probabilidades de salida pueden ser objetos distintos. La clave, que la clase desarrolla, está en las fases. Conecta con Interferencia, Amplitudes complejas y, más adelante, con Estados mixtos.
 
-### B86-C05 — Medición
+### B86-C03 — Medición
 
 ¿Qué pasa cuando miramos un qubit? Se obtiene un resultado, cero o uno, y el estado cambia: después de medir queda en el estado que corresponde al resultado obtenido. La idea central es que medir no es leer pasivamente una etiqueta; es una operación que destruye la superposición original. Ejemplo breve: si preparas el estado más y mides, sale cero o uno con la misma probabilidad, y al medir de nuevo obtienes siempre lo mismo que la primera vez. Lo difícil es aceptar que la información de las amplitudes no se puede leer de una sola medida. Hacen falta muchas repeticiones del experimento. Conecta con Born, con Bases de medición y con Medición repetida y error estadístico.
 
-### B86-C07 — Born
+### B86-C04 — Born
 
 ¿Cómo se pasa de las amplitudes a las probabilidades? Con la regla de Born: la probabilidad de un resultado es el módulo de su amplitud elevado al cuadrado. El módulo de un número complejo a más b i es la raíz de a al cuadrado más b al cuadrado. Ejemplo breve: una amplitud de 0,6 da probabilidad 0,36, y una amplitud de 0,8i, con módulo 0,8, da 0,64. Cuesta recordar que la fase de la amplitud no cambia esa probabilidad, aunque sí cambia lo que ocurre después de aplicar una puerta. La regla exige, además, que las probabilidades sumen uno, lo que lleva a la normalización. Conecta con Vectores normalizados, Regla de Born y medición y con la teoría de probabilidad de B18.
 
-### B86-C09 — Matrices unitarias
+### B86-C05 — Matrices unitarias
 
 ¿Qué transformaciones están permitidas sobre un estado cuántico? Las unitarias. Una matriz unitaria U es una matriz cuadrada cuya traspuesta conjugada, escrita U con una daga, cumple U daga por U igual a la identidad. La idea central es que conserva la longitud del vector, o sea, conserva que las probabilidades sumen uno, y además es reversible. Ejemplo breve: intercambiar cero y uno es unitario; poner a cero un qubit sin más no lo es. Lo que más cuesta es comprobar la propiedad con números complejos, porque hay que conjugar. Conecta con el álgebra de B04, con Puertas y con Circuitos reversibles.
 
-### B86-C11 — Puertas
+### B86-C06 — Puertas
 
 ¿Qué es una puerta cuántica? Es una matriz unitaria con nombre, que actúa sobre uno o varios qubits, igual que una puerta lógica actúa sobre bits. La idea central es que un circuito es una secuencia de puertas, y que cada una se aplica multiplicando una matriz por el vector de estado. Ejemplo breve: la puerta X cambia cero por uno y uno por cero, como la negación clásica. Cuesta entender que, a diferencia de lo clásico, aquí no hay puertas que «borren» información: todas son reversibles. En esta primera presentación se nombran las puertas principales y se ve su efecto sobre los estados básicos. Conecta con Puertas de un qubit, Puertas controladas y con Circuitos.
 
-### B86-C13 — Entrelazamiento
+### B86-C07 — Entrelazamiento
 
 ¿Qué pasa cuando dos qubits están correlacionados de una forma que no admite descripción por separado? Se dice que están entrelazados. La idea central es que el estado conjunto no se puede escribir como un estado del primero por un estado del segundo. Ejemplo breve: en el estado de Bell, al medir los dos qubits siempre coinciden, pero ninguno de los dos resultados estaba fijado de antemano. Lo que más cuesta es no caer en dos tópicos: que el entrelazamiento permite enviar mensajes más rápido que la luz, algo que no ocurre, y que se parece a un par de guantes separados, algo que tampoco es cierto. Conecta con Producto tensorial, Estados separables y entrelazados y Estados de Bell.
 
-### B86-C15 — Interferencia
+### B86-C08 — Interferencia
 
 ¿Por qué las amplitudes pueden cancelarse? Porque son números complejos que pueden tener signos y fases opuestos. La idea central es que, si hay dos caminos posibles para llegar a un mismo resultado, sus amplitudes se suman antes de elevar al cuadrado, y la suma puede dar menos que cada una por separado. Ejemplo breve: aplicar la puerta H dos veces seguidas devuelve exactamente el estado inicial, porque las rutas hacia uno se anulan entre sí. Esto no tiene análogo en la probabilidad ordinaria, donde sumar caminos siempre suma. Lo que cuesta es llevar la cuenta de los signos. Conecta con Superposición, con Interferencia y fases relativas y, en B87, con los algoritmos.
 
-### B86-C17 — Circuitos
+### B86-C09 — Circuitos
 
 ¿Cómo se describe un cálculo cuántico completo? Con un circuito: líneas horizontales, una por qubit, y puertas colocadas de izquierda a derecha, con mediciones al final. La idea central es que el circuito es una receta que se lee en orden, y que cada paso es una multiplicación de matrices. Ejemplo breve: H sobre el primer qubit y luego CNOT entre los dos prepara el estado de Bell. Lo que más cuesta es el orden: las matrices se escriben en sentido contrario al dibujo, porque la primera puerta es la que está más cerca del vector. Conecta con Producto tensorial, Circuitos reversibles y con Simulación de circuitos pequeños.
 
-### B86-C19 — Ruido
+### B86-C10 — Ruido
 
 ¿Por qué los aparatos reales no se comportan como los circuitos ideales? Porque cada puerta, cada espera y cada medición introducen errores. La idea central es que el ruido acumula: pequeños errores por puerta se multiplican en circuitos largos. Ejemplo breve: si cada puerta conserva el estado con fiabilidad 0,99, tras cincuenta puertas queda una fiabilidad de 0,605, es decir, más o menos seis de cada diez veces todo va bien. Se trata de un modelo ilustrativo, no de una cifra de ningún dispositivo concreto. Cuesta pasar de la idea cualitativa a un modelo cuantitativo. Conecta con Matrices densidad, Canales cuánticos y ruido y Decoherencia.
 
-### B86-C21 — Amplitudes complejas
+### B86-C11 — Amplitudes complejas
 
 ¿Por qué hacen falta números complejos? Porque una amplitud necesita guardar dos datos: cuánto pesa y qué fase tiene. Un número complejo a más b i hace las dos cosas. La idea central es la forma polar: un módulo, que da la probabilidad, y un ángulo, que es la fase. Ejemplo breve: la amplitud i tiene módulo uno y ángulo de noventa grados; su cuadrado vale menos uno, de modo que multiplicar por i dos veces invierte el signo. Cuesta ver la fase como algo que no se mide directamente pero que influye en la interferencia. Conecta con Qubit, Interferencia, Esfera de Bloch y con el álgebra lineal de B04.
 
-### B86-C22 — Vectores normalizados
+### B86-C12 — Vectores normalizados
 
 ¿Por qué los estados son vectores de longitud uno? Porque las probabilidades de todos los resultados deben sumar uno. La idea central es la norma: la raíz de la suma de los módulos al cuadrado. Un vector con norma distinta de uno no es un estado válido, pero se puede normalizar dividiendo entre su norma. Ejemplo breve: el vector con amplitudes 1 y 1 tiene norma raíz de dos; al dividir cada componente entre esa norma, se obtiene el estado más. Lo que cuesta es recordar que la normalización no cambia las razones entre componentes. Conecta con Born, Matrices unitarias, que conservan la norma, y con la comprobación numérica de las simulaciones.
 
-### B86-C23 — Esfera de Bloch
+### B86-C13 — Esfera de Bloch
 
 ¿Cómo se dibuja un qubit? Con un punto sobre una esfera. La idea central es que todo estado puro de un qubit corresponde a un punto de la superficie, con |0⟩ en el polo norte y |1⟩ en el polo sur. La altura del punto indica cuánto pesa cada resultado, y el ángulo alrededor del eje vertical es la fase relativa. Ejemplo breve: un estado a sesenta grados del polo norte da cero con probabilidad 0,75 y uno con 0,25. Cuesta recordar que ángulos opuestos en la esfera corresponden a estados ortogonales, no a ángulos opuestos en el vector. Conecta con Amplitudes complejas, Puertas de un qubit, que son giros de la esfera, y con Matrices densidad.
 
-### B86-C24 — Notación bra-ket
+### B86-C14 — Notación bra-ket
 
 ¿Cómo se escribe de forma compacta todo lo anterior? Con la notación de Dirac. Un ket, escrito |ψ⟩, es un vector columna. Un bra, escrito ⟨ψ|, es su traspuesta conjugada, un vector fila. Su producto ⟨φ|ψ⟩ es un número, el producto interno, y |φ⟩⟨ψ| es una matriz. La idea central es que la notación hace obvias las operaciones. Ejemplo breve: ⟨0|1⟩ vale cero porque los estados básicos son ortogonales. Cuesta el cambio de hábito de lectura, de izquierda a derecha. Conecta con Vectores normalizados, Operadores hermíticos y Matrices densidad, donde un proyector se escribe como |ψ⟩⟨ψ|.
 
-### B86-C25 — Operadores hermíticos
+### B86-C15 — Operadores hermíticos
 
 ¿Qué matrices representan cantidades que se pueden medir? Las hermíticas, que son iguales a su traspuesta conjugada. La idea central es que tienen autovalores reales, y esos autovalores son los posibles resultados de la medición. Ejemplo breve: la matriz Z, con unos en la diagonal con signos opuestos, es hermítica y sus autovalores son uno y menos uno. Cuesta distinguir hermítica de unitaria: una describe lo que se mide, la otra lo que se hace al estado, y algunas matrices, como X, Y y Z, son ambas cosas. Conecta con Matrices unitarias, con Bases de medición y con Regla de Born y medición.
 
-### B86-C26 — Regla de Born y medición
+### B86-C16 — Regla de Born y medición
 
 ¿Cómo se formaliza la medición con operadores? Cada resultado posible se asocia a un proyector, una matriz que «recoge» la parte del estado que corresponde a ese resultado. La probabilidad es la longitud al cuadrado de esa parte y, tras medir, el estado se normaliza. Ejemplo breve: medir con el proyector sobre cero deja el estado |0⟩ con probabilidad igual al módulo cuadrado de su amplitud. Cuesta entender que el estado posterior depende del resultado obtenido. Esta clase vuelve sobre Born con más rigor y conecta con Notación bra-ket, Bases de medición y Medición repetida y error estadístico.
 
-### B86-C27 — Bases de medición
+### B86-C17 — Bases de medición
 
 ¿Se puede medir de otra manera que no sea «cero o uno»? Sí. Una base de medición es un conjunto de estados ortogonales de longitud uno, y medir en esa base da como resultado uno de ellos. La idea central es que la misma información cambia de aspecto según la base. Ejemplo breve: el estado |0⟩ medido en la base formada por más y menos da cada resultado con probabilidad un medio, porque el solapamiento entre cero y más tiene módulo cuadrado un medio. Cuesta entender que ninguna base es «la verdadera». Conecta con Operadores hermíticos, Puertas de un qubit, que cambian de base, y con No clonación.
 
-### B86-C28 — Puertas de un qubit
+### B86-C18 — Puertas de un qubit
 
 ¿Qué puertas actúan sobre un solo qubit? Las más habituales son X, Y, Z, H, S y T. La idea central es que cada una es un giro de la esfera de Bloch: X, Y y Z son medias vueltas alrededor de un eje, y H intercambia los ejes Z y X. Ejemplo breve: H aplicada a |0⟩ da el estado más, y aplicada al más devuelve |0⟩. Cuesta recordar cuál puerta cambia qué, y conviene construirse una tabla propia. La clase usa matrices de dos por dos con números complejos. Conecta con Esfera de Bloch, Interferencia y fases relativas y con Circuitos.
 
-### B86-C29 — Puertas controladas
+### B86-C19 — Puertas controladas
 
 ¿Cómo hace una puerta que algo ocurra solo si otro qubit vale uno? Con una puerta controlada. La idea central es que hay un qubit de control y un qubit objetivo: si el control está en cero no pasa nada, y si está en uno se aplica una puerta al objetivo. Ejemplo breve: la CNOT aplicada a los estados 10 y 11 los intercambia, y deja intactos 00 y 01. Cuesta ver que, con el control en superposición, la puerta actúa «en las dos ramas a la vez» y fabrica entrelazamiento. Conecta con Puertas de un qubit, Producto tensorial y registros y Estados de Bell.
 
-### B86-C30 — Producto tensorial y registros
+### B86-C20 — Producto tensorial y registros
 
 ¿Cómo se describen dos o más qubits? Con el producto tensorial, también llamado de Kronecker. La idea central es que un registro de n qubits tiene 2 elevado a n amplitudes: dos qubits, cuatro; diez, mil veinticuatro; treinta, más de mil millones. Ejemplo breve: el producto de |0⟩ por |1⟩ es el estado |01⟩, un vector de cuatro componentes con un uno en la segunda posición. Cuesta el orden de los qubits y la forma de las matrices grandes. Esa explosión de tamaño explica por qué simular circuitos grandes es difícil para un ordenador clásico. Conecta con Entrelazamiento, Puertas controladas y Simulación de circuitos pequeños.
 
-### B86-C31 — Estados separables y entrelazados
+### B86-C21 — Estados separables y entrelazados
 
 ¿Cómo se sabe si dos qubits están entrelazados? Si el estado conjunto se puede escribir como un producto de un estado del primero por uno del segundo, es separable. Si no, es entrelazado. La idea central es que el producto tensorial genera estados separables, pero la suma de dos productos puede dejar de serlo. Ejemplo breve: el estado con amplitud un medio en cada una de las cuatro combinaciones es separable, pues es el producto de más por más; el estado de Bell no lo es. Cuesta aplicar el criterio con números reales. Hay un truco con el determinante de la matriz de amplitudes. Conecta con Entrelazamiento, Estados de Bell y Matrices densidad.
 
-### B86-C32 — Estados de Bell
+### B86-C22 — Estados de Bell
 
 ¿Cuáles son los ejemplos más simples de entrelazamiento máximo? Los cuatro estados de Bell, que forman una base de dos qubits. La idea central es que son combinaciones de 00 y 11, o de 01 y 10, con amplitudes iguales en módulo. Ejemplo breve: el primero se prepara con H sobre el primer qubit y CNOT, y al medir da 00 o 11, cada uno con probabilidad 0,5. Cuesta ver que, medido en la base cero-uno, es indistinguible de una moneda doble con resultados siempre iguales; la diferencia aparece al medir en otras bases. Conecta con Entrelazamiento, Bases de medición y con No clonación.
 
-### B86-C33 — Interferencia y fases relativas
+### B86-C23 — Interferencia y fases relativas
 
 ¿Qué papel juega la fase entre amplitudes? La fase relativa decide si dos caminos se refuerzan o se anulan. La idea central es que la fase global, común a todo el estado, no tiene efecto observable, pero la fase relativa entre componentes sí lo tiene. Ejemplo breve: los estados más y menos tienen las mismas probabilidades al medir en la base cero-uno, pero una puerta H los convierte en |0⟩ y |1⟩, respectivamente. Cuesta distinguir ambos tipos de fase. Esta clase conecta con Puertas de un qubit, con Esfera de Bloch, donde la fase relativa es un ángulo, y con la preparación de los algoritmos.
 
-### B86-C34 — Circuitos reversibles
+### B86-C24 — Circuitos reversibles
 
 ¿Qué significa que un circuito sea reversible? Que se puede deshacer: dado el resultado, se recupera la entrada. La idea central es que toda puerta unitaria tiene inversa, igual a su traspuesta conjugada, y un circuito se invierte aplicando las inversas en orden contrario. Ejemplo breve: la CNOT es su propia inversa, y una puerta no reversible como la conjunción lógica clásica (AND) se puede volver reversible añadiendo un qubit auxiliar. Cuesta ver por qué la reversibilidad no contradice que la medición sea irreversible. Conecta con Matrices unitarias, Circuitos y con Simulación, donde comprobar «circuito seguido de su inverso» sirve de prueba.
 
-### B86-C35 — Matrices densidad
+### B86-C25 — Matrices densidad
 
 ¿Cómo se describe un sistema del que no conocemos del todo el estado? Con una matriz densidad. La idea central es que ρ, la letra griega ro, es una matriz que resume tanto estados puros como mezclas, y que sirve también para describir una parte de un sistema entrelazado. Ejemplo breve: el estado más tiene ρ con cuatro entradas iguales a 0,5, mientras que una mezcla pareja de cero y uno tiene ρ con 0,5 solo en la diagonal. Cuesta ver que ambas dan las mismas probabilidades en la base cero-uno y, aun así, son distintas. Conecta con Notación bra-ket, Estados mixtos y Canales cuánticos.
 
-### B86-C36 — Estados mixtos
+### B86-C26 — Estados mixtos
 
 ¿Qué diferencia hay entre un estado puro y uno mixto? El puro tiene toda la información posible. El mixto refleja incertidumbre clásica: no sabemos cuál de varios estados puros se preparó. La idea central es la pureza, que se mide con la traza de ρ al cuadrado: vale uno si el estado es puro y baja hasta un medio en la mezcla pareja de un qubit. Ejemplo breve: una mezcla pareja de cero y uno tiene pureza 0,5. Cuesta aceptar que la misma matriz puede venir de preparaciones distintas. Conecta con Matrices densidad, Entrelazamiento, pues una mitad de un estado de Bell es mixta, y Decoherencia.
 
-### B86-C37 — Canales cuánticos y ruido
+### B86-C27 — Canales cuánticos y ruido
 
 ¿Cómo se modela el ruido de forma matemática? Con canales cuánticos: transformaciones de matrices densidad que representan lo que le pasa a un qubit al interactuar con su entorno. La idea central es que un canal mezcla el estado con errores con ciertas probabilidades. Ejemplo breve: el canal de desfase con probabilidad 0,1 reduce a 0,4 los valores fuera de la diagonal del estado más y deja las probabilidades de cero y uno intactas; el canal despolarizante con probabilidad 0,2 sobre |0⟩ deja probabilidades 0,9 y 0,1. Cuesta elegir el canal adecuado. Conecta con Ruido, Decoherencia y Matrices densidad.
 
-### B86-C38 — Decoherencia
+### B86-C28 — Decoherencia
 
 ¿Por qué los efectos cuánticos desaparecen en el mundo cotidiano? Por decoherencia: la interacción con el entorno hace que la información de las fases se pierda, y el estado se parece cada vez más a una mezcla clásica. La idea central es que no hace falta que nadie «mire» para que ocurra. Ejemplo breve: en el desfase, los términos fuera de la diagonal se encogen en cada paso, y la interferencia se apaga. Cuesta no confundirla con la medición, aunque se parecen. Se estudia con modelos sencillos, sin afirmar cifras de ningún dispositivo real. Conecta con Ruido, Canales cuánticos y ruido y Estados mixtos.
 
-### B86-C39 — No clonación
+### B86-C29 — No clonación
 
 ¿Se puede copiar un estado cuántico desconocido? No. El teorema de no clonación dice que ninguna operación unitaria copia todos los estados posibles. La idea central es una prueba corta: si una máquina copiara cero y más, entraría en contradicción con la linealidad. Ejemplo breve: copiar |0⟩ y |1⟩ es posible, por ser estados conocidos y ortogonales, como hace la CNOT; copiar el más no. Cuesta distinguir clonar de medir y reproducir. Es una limitación esencial, no técnica. Conecta con Medición, Unitarias y Estados de Bell, y es la base de resultados de criptografía cuántica que se tratarán en otros bloques.
 
-### B86-C40 — Simulación de circuitos pequeños
+### B86-C30 — Simulación de circuitos pequeños
 
 ¿Cómo se comprueba todo lo anterior sin un ordenador cuántico? Simulando el circuito en un ordenador corriente. La idea central es guardar el vector de estado completo, aplicar cada puerta como una multiplicación y calcular las probabilidades al final. Ejemplo breve: con dos qubits, el vector tiene cuatro componentes y el circuito de Bell se simula en tres líneas. Cuesta ver el límite: cada qubit añadido duplica la memoria, así que treinta qubits con números complejos de dieciséis bytes ocupan unos dieciséis gigabytes. Es también la mejor práctica de reproducibilidad: fijar semillas y comparar con resultados exactos. Conecta con B108, Producto tensorial y Medición repetida.
 
-### B86-C41 — Medición repetida y error estadístico
+### B86-C31 — Medición repetida y error estadístico
 
 ¿Cuántas veces hay que repetir un circuito para fiarse de las frecuencias? Depende de la precisión que se busque. La idea central es que cada repetición, llamada tiro o disparo, es un ensayo de Bernoulli, y la frecuencia observada tiene un error típico de la raíz de p por uno menos p, dividida entre la raíz del número de tiros. Ejemplo breve: con probabilidad 0,25 y mil tiros, el error típico es 0,0137; para bajarlo a 0,005 harían falta 7.500. Cuesta aceptar que mejorar la precisión cuesta mucho: para reducir el error a la mitad hace falta cuadruplicar los tiros. Conecta con B18, con Medición y con las comparaciones honestas frente a una línea base clásica.
 

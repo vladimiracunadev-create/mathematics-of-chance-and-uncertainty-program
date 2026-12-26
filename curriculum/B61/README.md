@@ -107,7 +107,7 @@ La segunda figura se centra en el overround. Dibuja dos barras con las mismas tr
 
 ![Barras que comparan probabilidades implícitas y normalizadas con el overround](../../assets/diagrams/B61/02-overround-barras.svg)
 
-Fíjate en la numeración de las clases. En el núcleo avanzan de dos en dos, de C01 a C19, y en la profundización de uno en uno, de C21 a C35. Es un detalle heredado de la forma en que se construyó el temario. No indica dificultad: lo que manda es la secuencia de la tabla.
+Las clases se numeran de forma consecutiva, de C01 a C25, en el mismo orden en que se estudian.
 
 ## Las clases
 
@@ -115,30 +115,30 @@ Fíjate en la numeración de las clases. En el núcleo avanzan de dos en dos, de
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
 | [B61-C01 — Overround](B61-C01.md) | 📝 ficha (por desarrollar) | B18, B19, B41 |
-| [B61-C03 — RTP](B61-C03.md) | 📝 ficha (por desarrollar) | B18, B19, B41 |
-| [B61-C05 — House edge](B61-C05.md) | 📝 ficha (por desarrollar) | B18, B19, B41 |
-| [B61-C07 — Hold](B61-C07.md) | 📝 ficha (por desarrollar) | B18, B19, B41 |
-| [B61-C09 — Takeout](B61-C09.md) | 📝 ficha (por desarrollar) | B18, B19, B41 |
-| [B61-C11 — Valor esperado](B61-C11.md) | 📝 ficha (por desarrollar) | B18, B19, B41 |
-| [B61-C13 — Pasivos](B61-C13.md) | 📝 ficha (por desarrollar) | B18, B19, B41 |
-| [B61-C15 — Reservas](B61-C15.md) | 📝 ficha (por desarrollar) | B18, B19, B41 |
-| [B61-C17 — Exposición](B61-C17.md) | 📝 ficha (por desarrollar) | B18, B19, B41 |
-| [B61-C19 — Escenarios](B61-C19.md) | 📝 ficha (por desarrollar) | B18, B19, B41 |
-| [B61-C21 — Probabilidad implícita y normalización](B61-C21.md) | 📝 ficha (por desarrollar) | B18, B19, B41 |
-| [B61-C22 — Overround y límites de interpretación](B61-C22.md) | 📝 ficha (por desarrollar) | B18, B19, B41 |
-| [B61-C23 — RTP teórico de categorías](B61-C23.md) | 📝 ficha (por desarrollar) | B18, B19, B41 |
-| [B61-C24 — Ventaja matemática y supuestos](B61-C24.md) | 📝 ficha (por desarrollar) | B18, B19, B41 |
-| [B61-C25 — Hold observado frente al esperado](B61-C25.md) | 📝 ficha (por desarrollar) | B18, B19, B41 |
-| [B61-C26 — Takeout y fondos comunes](B61-C26.md) | 📝 ficha (por desarrollar) | B18, B19, B41 |
-| [B61-C27 — Premios compartidos y riesgo agregado](B61-C27.md) | 📝 ficha (por desarrollar) | B18, B19, B41 |
-| [B61-C28 — Distribución de pasivos](B61-C28.md) | 📝 ficha (por desarrollar) | B18, B19, B41 |
-| [B61-C29 — Reservas y liquidez](B61-C29.md) | 📝 ficha (por desarrollar) | B18, B19, B41 |
-| [B61-C30 — Correlación de resultados](B61-C30.md) | 📝 ficha (por desarrollar) | B18, B19, B41 |
-| [B61-C31 — Costos de operación y beneficio neto](B61-C31.md) | 📝 ficha (por desarrollar) | B18, B19, B41 |
-| [B61-C32 — Pruebas de estrés](B61-C32.md) | 📝 ficha (por desarrollar) | B18, B19, B41 |
-| [B61-C33 — Transparencia de probabilidades](B61-C33.md) | 📝 ficha (por desarrollar) | B18, B19, B41 |
-| [B61-C34 — Evaluación de escenarios de protección](B61-C34.md) | 📝 ficha (por desarrollar) | B18, B19, B41 |
-| [B61-C35 — Revisión de evidencia de modelos propietarios](B61-C35.md) | 📝 ficha (por desarrollar) | B18, B19, B41 |
+| [B61-C02 — RTP](B61-C02.md) | 📝 ficha (por desarrollar) | B18, B19, B41 |
+| [B61-C03 — House edge](B61-C03.md) | 📝 ficha (por desarrollar) | B18, B19, B41 |
+| [B61-C04 — Hold](B61-C04.md) | 📝 ficha (por desarrollar) | B18, B19, B41 |
+| [B61-C05 — Takeout](B61-C05.md) | 📝 ficha (por desarrollar) | B18, B19, B41 |
+| [B61-C06 — Valor esperado](B61-C06.md) | 📝 ficha (por desarrollar) | B18, B19, B41 |
+| [B61-C07 — Pasivos](B61-C07.md) | 📝 ficha (por desarrollar) | B18, B19, B41 |
+| [B61-C08 — Reservas](B61-C08.md) | 📝 ficha (por desarrollar) | B18, B19, B41 |
+| [B61-C09 — Exposición](B61-C09.md) | 📝 ficha (por desarrollar) | B18, B19, B41 |
+| [B61-C10 — Escenarios](B61-C10.md) | 📝 ficha (por desarrollar) | B18, B19, B41 |
+| [B61-C11 — Probabilidad implícita y normalización](B61-C11.md) | 📝 ficha (por desarrollar) | B18, B19, B41 |
+| [B61-C12 — Overround y límites de interpretación](B61-C12.md) | 📝 ficha (por desarrollar) | B18, B19, B41 |
+| [B61-C13 — RTP teórico de categorías](B61-C13.md) | 📝 ficha (por desarrollar) | B18, B19, B41 |
+| [B61-C14 — Ventaja matemática y supuestos](B61-C14.md) | 📝 ficha (por desarrollar) | B18, B19, B41 |
+| [B61-C15 — Hold observado frente al esperado](B61-C15.md) | 📝 ficha (por desarrollar) | B18, B19, B41 |
+| [B61-C16 — Takeout y fondos comunes](B61-C16.md) | 📝 ficha (por desarrollar) | B18, B19, B41 |
+| [B61-C17 — Premios compartidos y riesgo agregado](B61-C17.md) | 📝 ficha (por desarrollar) | B18, B19, B41 |
+| [B61-C18 — Distribución de pasivos](B61-C18.md) | 📝 ficha (por desarrollar) | B18, B19, B41 |
+| [B61-C19 — Reservas y liquidez](B61-C19.md) | 📝 ficha (por desarrollar) | B18, B19, B41 |
+| [B61-C20 — Correlación de resultados](B61-C20.md) | 📝 ficha (por desarrollar) | B18, B19, B41 |
+| [B61-C21 — Costos de operación y beneficio neto](B61-C21.md) | 📝 ficha (por desarrollar) | B18, B19, B41 |
+| [B61-C22 — Pruebas de estrés](B61-C22.md) | 📝 ficha (por desarrollar) | B18, B19, B41 |
+| [B61-C23 — Transparencia de probabilidades](B61-C23.md) | 📝 ficha (por desarrollar) | B18, B19, B41 |
+| [B61-C24 — Evaluación de escenarios de protección](B61-C24.md) | 📝 ficha (por desarrollar) | B18, B19, B41 |
+| [B61-C25 — Revisión de evidencia de modelos propietarios](B61-C25.md) | 📝 ficha (por desarrollar) | B18, B19, B41 |
 <!-- clases:fin -->
 
 ## Clase por clase
@@ -151,145 +151,145 @@ La pregunta es cómo se ve el margen de un operador cuando solo se conocen sus c
 
 Un caso de estudio: tres resultados con cuotas 2,10, 3,40 y 3,60. Las probabilidades implícitas son 0,4762, 0,2941 y 0,2778, que suman 1,0481. El exceso es 4,81 puntos porcentuales sobre el cien por cien. Lo que suele costar es entender que esa suma no es una probabilidad de nada, sino un indicador de precio. La clase conecta con la siguiente, RTP, porque el inverso de la suma, cerca de 0,9541, es el reparto medio si el dinero se repartiera de forma proporcional.
 
-### B61-C03 — RTP
+### B61-C02 — RTP
 
 RTP son las siglas inglesas de «return to player», retorno al jugador. Responde a una pregunta directa: de cada unidad apostada, ¿cuántas vuelven a quienes juegan en promedio? Es un cociente entre lo que se devuelve y lo que se apuesta, y se calcula como el valor esperado del pago dividido entre la apuesta. Un RTP de 0,96 significa que, en promedio y a muy largo plazo, regresan 96 unidades por cada 100 apostadas.
 
 El detalle que la clase enfatiza es la palabra «promedio»: no promete nada sobre una sesión corta. El tropiezo habitual es creer que un RTP alto garantiza no perder. Un juego con 0,96 puede dar sesiones con pérdida total y otras con ganancia. Conecta con Valor esperado, que es la herramienta de cálculo, y con House edge, que es su complemento.
 
-### B61-C05 — House edge
+### B61-C03 — House edge
 
 La ventaja de la casa es la otra cara del RTP. Si el RTP mide lo que vuelve, la ventaja mide lo que se queda, también en promedio y por unidad apostada. Se calcula como uno menos el RTP, o como el valor esperado negativo de la apuesta cambiado de signo. La clase insiste en que la ventaja depende de la unidad elegida: puede referirse a lo apostado, a lo arriesgado en una jugada o a la pérdida inicial.
 
 El ejemplo clásico y seguro es la ruleta europea, con treinta y siete casillas. Si apuestas una unidad a un número y se te paga treinta y cinco a uno, ganas treinta y cinco con probabilidad uno entre treinta y siete y pierdes uno el resto. La esperanza es menos uno entre treinta y siete, unos 2,70 por ciento. Cuesta separar «ventaja» de «probabilidad de perder». Se relaciona con RTP y con Ventaja matemática y supuestos.
 
-### B61-C07 — Hold
+### B61-C04 — Hold
 
 El hold es la parte del dinero apostado que el operador retiene en un periodo real. A diferencia de la ventaja, que es teórica, el hold se mide sobre jugadas que ya ocurrieron: se resta lo pagado a lo apostado y se divide entre lo apostado. Responde a la pregunta «¿cuánto se quedó realmente?» y siempre debe ir acompañado de su periodo y su base.
 
 Por ejemplo, si en un periodo se apostaron diez mil unidades y se pagaron nueve mil trescientas, el hold fue del siete por ciento. Eso no dice aún si el juego se comporta como se esperaba. Lo que cuesta es resistir la tentación de llamar «ventaja» a lo que es solo un resultado. La clase prepara la comparación entre hold observado y esperado y se apoya en la distinción entre muestra y población.
 
-### B61-C09 — Takeout
+### B61-C05 — Takeout
 
 El takeout es la fracción que se detrae de un fondo común antes de repartir lo restante entre quienes ganan. Aparece en sistemas de reparto, como los pari-mutuel y algunas loterías, donde quien organiza no fija cuotas sino que reparte lo recaudado. La pregunta es cuánto se descuenta y qué queda para premios.
 
 Un ejemplo ficticio: un fondo de cien mil unidades con un descuento del dieciséis por ciento deja ochenta y cuatro mil para repartir. Si los ganadores apostaron veinte mil, cada unidad apostada a ellos recibe 4,2. Lo que suele costar es ver que aquí el operador casi no asume riesgo: se queda con su porcentaje pase lo que pase. Conecta con Loterías: diseño (B41) y con el siguiente bloque de la secuencia, Valor esperado.
 
-### B61-C11 — Valor esperado
+### B61-C06 — Valor esperado
 
 Es la herramienta de cálculo de todo el bloque. El valor esperado de una variable aleatoria es el promedio al que tienden los resultados si repites el experimento muchas veces. Se obtiene multiplicando cada valor por su probabilidad y sumando. La clase lo aplica a pagos de juegos, de modo que RTP, ventaja y hold se entiendan como casos particulares.
 
 Un caso concreto: un juego paga cero con probabilidad 0,52, una unidad con 0,30, dos con 0,13, cinco con 0,04 y veinte con 0,01. El valor esperado del pago por unidad apostada es 0,30 más 0,26 más 0,20 más 0,20, que es 0,96. Cuesta recordar que el valor esperado puede no ser un resultado posible. Conecta con B18 y prepara Pasivos, donde se pasa del promedio a la distribución completa.
 
-### B61-C13 — Pasivos
+### B61-C07 — Pasivos
 
 Un pasivo es una obligación de pago. Para un operador, cada apuesta aceptada crea un posible pago futuro que depende del resultado. La clase se pregunta cuánto podría deber el operador en total y con qué probabilidad. No basta con el valor esperado: hay que mirar la forma completa de lo que podría deberse.
 
 Imagina un libro con tres resultados donde se aceptan mil, mil quinientas y quinientas unidades, a cuotas 2,10, 3,40 y 3,60. Si gana el primer resultado el operador debe 2.100, si gana el segundo 5.100 y si gana el tercero 1.800, y en todos los casos ha recibido 3.000. Lo que cuesta es pensar en el pasivo como una cantidad que depende de un suceso. Conecta con Reservas y con Exposición.
 
-### B61-C15 — Reservas
+### B61-C08 — Reservas
 
 Las reservas son el dinero apartado para poder pagar obligaciones aunque el azar sea desfavorable. La pregunta es cuánto hace falta apartar para que la probabilidad de no poder pagar sea pequeña. La respuesta depende de la variabilidad de los pagos y del nivel de seguridad que se exija, y no solo del promedio.
 
 Con el juego de pagos descrito en la clase de valor esperado, la desviación típica por jugada es unos 2,21 unidades. En diez mil jugadas de una unidad, la desviación típica del resultado total es unas 221 unidades y la ganancia esperada del operador es 400. Un colchón de unas 115 unidades cubre el noventa y nueve por ciento de los casos bajo una aproximación normal. Lo difícil es no confundir reserva con beneficio. Conecta con Reservas y liquidez.
 
-### B61-C17 — Exposición
+### B61-C09 — Exposición
 
 La exposición es la pérdida máxima o muy probable que el operador asume en un escenario dado. Responde a «¿cuánto podría perder si todo sale mal en este punto?». Se distingue del pasivo en que descuenta lo ya recibido: la exposición mira el resultado neto.
 
 En el libro de tres resultados del ejemplo anterior, el operador recibe 3.000. Si gana el segundo resultado, paga 5.100 y pierde 2.100. Esa es su exposición en ese escenario. Si gana el primero, gana 900, y si gana el tercero, gana 1.200. Cuesta aceptar que una cuota con aparente margen puede dejar una exposición negativa en un resultado concreto. Conecta con Escenarios, la clase siguiente.
 
-### B61-C19 — Escenarios
+### B61-C10 — Escenarios
 
 Un escenario es un resultado posible, o un conjunto de supuestos, con sus consecuencias económicas. La clase enseña a construir tablas de escenarios: qué ocurre si sale cada resultado, cuál es la probabilidad y cuál el efecto en las cuentas. De ahí se pasa a ver que el promedio ponderado de esa tabla es el valor esperado.
 
 Con el libro de las clases anteriores, las probabilidades de cada resultado se estiman y, con ellas, se calcula la ganancia esperada del operador. La dificultad es que esas probabilidades son supuestos del modelo, no hechos. Por eso un escenario siempre se escribe junto a sus supuestos. Cierra el núcleo conceptual y conecta con Pruebas de estrés y con Correlación de resultados.
 
-### B61-C21 — Probabilidad implícita y normalización
+### B61-C11 — Probabilidad implícita y normalización
 
 Esta clase vuelve sobre el overround con más cuidado. La probabilidad implícita es el inverso de la cuota. La normalización consiste en dividir cada una entre la suma para que todas sumen uno. La pregunta es qué se pierde y qué se gana al hacerlo.
 
 En el ejemplo, las probabilidades normalizadas son 0,4543, 0,2806 y 0,2650. Pero hay otras formas de repartir el exceso, por ejemplo restar una cantidad igual a cada una, y dan resultados distintos. Lo que cuesta aceptar es que ninguna de ellas es «la» verdadera. Sirven para comparar, no para descubrir la probabilidad real de un suceso. Conecta con Overround y con la clase siguiente.
 
-### B61-C22 — Overround y límites de interpretación
+### B61-C12 — Overround y límites de interpretación
 
 Si la clase anterior enseña a calcular, esta enseña a desconfiar con método. El overround resume un margen, pero no distingue cuánto es margen, cuánto es ajuste por riesgo y cuánto es sesgo del mercado. Tampoco dice nada cuando los resultados no son exclusivos o la lista no está completa.
 
 Un caso de análisis: dos operadores publican overrounds de 4,81 por ciento y 6,10 por ciento. ¿El primero es más barato para quien juega? Depende de qué resultados se comparen, de si las cuotas se cobran con límites de apuesta y de si hay costos adicionales. La clase entrena a formular esas objeciones. Conecta con Transparencia de probabilidades.
 
-### B61-C23 — RTP teórico de categorías
+### B61-C13 — RTP teórico de categorías
 
 Muchos juegos tienen varias categorías de premio, cada una con su probabilidad y su pago. El RTP total se descompone entonces en una suma de aportes por categoría. La clase pregunta cuánto aporta cada una y por qué eso importa para la experiencia de quien juega.
 
 En el juego de ejemplo, la categoría de pago uno aporta 0,30 al RTP, la de pago dos aporta 0,26, la de cinco aporta 0,20 y la de veinte aporta 0,20. Dos categorías con el mismo aporte no se sienten igual: la de veinte ocurre una vez entre cien. Esa diferencia es la que se estudia después como variabilidad. Conecta con Distribuciones discretas y con Distribución de pasivos.
 
-### B61-C24 — Ventaja matemática y supuestos
+### B61-C14 — Ventaja matemática y supuestos
 
 Una ventaja matemática es siempre una afirmación condicionada: «si las probabilidades son estas y el generador es honesto, entonces la esperanza es esta». La clase enumera los supuestos escondidos: independencia entre jugadas, ausencia de errores, reglas que no cambian a mitad de partida.
 
 Por ejemplo, la ventaja de la ruleta europea de 1/37 supone que cada casilla tiene la misma probabilidad. Si una rueda tuviera un defecto, la ventaja real sería otra. Lo que cuesta es notar que una cifra exacta puede descansar en supuestos inexactos. Conecta con House edge y prepara Hold observado frente al esperado, donde se contrastan datos con modelo.
 
-### B61-C25 — Hold observado frente al esperado
+### B61-C15 — Hold observado frente al esperado
 
 Es una de las clases centrales del bloque. Responde a cuánto puede separarse el hold observado del esperado solo por azar. La idea es que el hold de una muestra tiene su propia desviación típica, que se reduce al aumentar el número de jugadas, aproximadamente con la raíz cuadrada de ese número.
 
 Con el juego de ejemplo, de ventaja esperada del cuatro por ciento, la desviación típica del hold en diez mil jugadas es de unos 2,2 puntos porcentuales. Un hold observado del siete por ciento queda a 1,36 desviaciones del esperado: nada alarmante. Cuesta no concluir demasiado de una muestra pequeña. Conecta con Pruebas de estrés y con Costos de operación.
 
-### B61-C26 — Takeout y fondos comunes
+### B61-C16 — Takeout y fondos comunes
 
 Vuelve al fondo común, ahora con más cuidado. La pregunta es cómo se compone el descuento: puede incluir premios acumulados para futuros sorteos, impuestos o aportes a fines definidos por una norma. Qué se incluye y qué no depende de la jurisdicción y de la fecha, y debe leerse en el texto oficial vigente.
 
 Un ejemplo: si el dieciséis por ciento de un fondo se descuenta por completo como retención, el reparto es del ochenta y cuatro por ciento. Si parte de ese dieciséis va a otro fondo de premios, la comparación con otro sistema cambia. Lo que cuesta es comparar dos «takeouts» sin ver qué contiene cada uno. Conecta con Loterías: diseño y con Premios compartidos.
 
-### B61-C27 — Premios compartidos y riesgo agregado
+### B61-C17 — Premios compartidos y riesgo agregado
 
 En muchos sorteos, un premio se divide entre quienes aciertan. La consecuencia es contraintuitiva: el valor esperado de un tique depende de cuánta gente juega los mismos números. La clase estudia cómo cambia el reparto cuando hay ganadores múltiples y qué riesgo agregado queda para quien organiza.
 
 Con un premio de diez mil unidades y cuatro ganadores, cada uno recibe 2.500. Con un solo ganador recibiría los diez mil enteros. El valor esperado por tique, entonces, no es una constante. Cuesta incorporar que el comportamiento de los demás participa en la cuenta. Conecta con Takeout y con Correlación de resultados.
 
-### B61-C28 — Distribución de pasivos
+### B61-C18 — Distribución de pasivos
 
 Aquí se pasa del promedio al reparto completo. La distribución de pasivos es la tabla o curva que dice con qué probabilidad el operador deberá pagar cada cantidad. La pregunta es qué forma tiene: simétrica, con cola larga, con saltos.
 
 Si cada jugada paga en promedio 0,96 con desviación típica 2,21, el total de miles de jugadas se parece a una campana, por el teorema central del límite. Pero con pocas jugadas y un premio grande la distribución tiene una cola larga a la derecha. Lo que cuesta es decidir cuándo vale la aproximación normal. Conecta con Distribuciones discretas y con Reservas y liquidez.
 
-### B61-C29 — Reservas y liquidez
+### B61-C19 — Reservas y liquidez
 
 Tener reservas no es lo mismo que tener liquidez. Una reserva puede existir en los libros pero no estar disponible a tiempo para pagar un premio. La clase distingue entre solvencia, que mira el total, y liquidez, que mira el calendario de pagos.
 
 Un caso: un operador tiene suficiente patrimonio, pero un premio alto debe pagarse en tres días y sus fondos están inmovilizados. Puede ser solvente e iliquido a la vez. Cuesta ver que el tiempo es una variable más. Conecta con Reservas y con Pruebas de estrés, que ponen a prueba ambas dimensiones.
 
-### B61-C30 — Correlación de resultados
+### B61-C20 — Correlación de resultados
 
 Si las apuestas fueran independientes, el riesgo total crecería con la raíz cuadrada del número de apuestas. Pero en la práctica muchas dependen del mismo suceso: mil personas apostando al mismo partido no son mil sorteos distintos. La correlación mide cuánto se mueven juntas dos variables.
 
 En un ejemplo con dos apuestas de desviación típica 2,21 cada una, la desviación típica de la suma es 3,13 si son independientes, 3,83 si la correlación es 0,5 y 4,43 si es perfecta. Lo que cuesta es notar que diversificar solo ayuda cuando hay independencia. Conecta con Escenarios y con Pruebas de estrés.
 
-### B61-C31 — Costos de operación y beneficio neto
+### B61-C21 — Costos de operación y beneficio neto
 
 El hold es un ingreso bruto. Para llegar al beneficio hay que restar costos: personal, tecnología, comisiones, impuestos y otros gastos que dependen de la normativa de cada lugar. La clase trabaja el paso del hold al beneficio neto y la diferencia entre margen bruto y margen neto.
 
 Con un ejemplo ficticio, un operador con un millón de unidades apostadas y un hold del cuatro por ciento tiene un ingreso de 40.000. Si sus costos son de 25.000, el beneficio es de 15.000, y una variación de medio punto en el hold, 5.000 unidades, cambia el resultado en un tercio. Cuesta recordar que un margen pequeño es sensible. Conecta con Hold observado frente al esperado.
 
-### B61-C32 — Pruebas de estrés
+### B61-C22 — Pruebas de estrés
 
 Una prueba de estrés lleva el modelo a un caso extremo pero verosímil y pregunta si la organización sobrevive. Puede ser una racha de premios altos, un error en las probabilidades publicadas o un hundimiento en la recaudación. La clase enseña a formularlas con supuestos explícitos.
 
 Con el libro de tres resultados, el estrés es que gane el resultado más caro: la pérdida es de 2.100 sobre 3.000 recaudados. Si un error de configuración subiera el RTP real de 0,96 a 0,98 en un millón de unidades apostadas, el costo adicional sería de 20.000. Cuesta fijar qué es «extremo». Conecta con Escenarios y Reservas.
 
-### B61-C33 — Transparencia de probabilidades
+### B61-C23 — Transparencia de probabilidades
 
 La transparencia pregunta qué información debe estar al alcance de quien juega para decidir con conocimiento: probabilidades, pagos, RTP, reglas de reparto. La clase compara información útil con información decorativa, y estudia cómo se verifica que lo publicado se corresponde con lo que ocurre.
 
 Un caso de análisis: una ficha dice «hasta el noventa y ocho por ciento de retorno». Esa frase no informa del promedio, solo de un máximo posible. La clase enseña a pedir la cifra con su definición, su periodo y su fuente. Lo difícil es separar lo que una norma exige de lo que sería deseable. Conecta con Overround y con Evaluación de escenarios de protección.
 
-### B61-C34 — Evaluación de escenarios de protección
+### B61-C24 — Evaluación de escenarios de protección
 
 Una medida de protección busca reducir daños: límites, avisos, pausas, información clara. La pregunta es cómo se evalúa si una medida funciona sin atribuirle efectos que no tiene. La clase trabaja con escenarios y supuestos, no con resultados garantizados.
 
 Por ejemplo, un límite de depósito mensual puede acotar la pérdida máxima de una persona. Pero su efecto real depende de quién lo activa, de si se puede eludir y de si la gente lo conoce. Cuesta resistir las conclusiones tajantes con datos escasos. Conecta con Transparencia de probabilidades y con los bloques de conducta del programa.
 
-### B61-C35 — Revisión de evidencia de modelos propietarios
+### B61-C25 — Revisión de evidencia de modelos propietarios
 
 Un modelo propietario es aquel cuyas fórmulas y datos no se publican. La clase enseña a revisarlos sin acceder a ellos: qué documentación se puede pedir, qué comprobaciones externas son posibles, qué señales de alerta existen y cómo se separa la afirmación de la evidencia.
 

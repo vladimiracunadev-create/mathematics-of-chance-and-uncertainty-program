@@ -93,7 +93,7 @@ flowchart TD
   CT --> VA[Ventaja cuántica con evidencia]
 ```
 
-La primera figura es el mapa visual de las 27 clases, en el orden de estudio. La fila de arriba es el núcleo conceptual, en violeta, y las filas de abajo son la profundización, en azul. Cada tarjeta muestra el número de la clase y su nombre. Al mirarla notarás que la numeración de los identificadores salta (C01, C03, C05…) en la primera fase y avanza de uno en uno en la segunda. Es un detalle heredado del programa. No indica dificultad: manda la secuencia de estudio, que es el número «n.º» de cada tarjeta.
+La primera figura es el mapa visual de las 27 clases, en el orden de estudio. La fila de arriba es el núcleo conceptual, en violeta, y las filas de abajo son la profundización, en azul. Cada tarjeta muestra el número de la clase y su nombre. Las clases se numeran de forma consecutiva, de C01 a C27, en el mismo orden en que se estudian.
 
 ![Mapa de las 27 clases del bloque en dos fases](../../assets/diagrams/B88/01-mapa-de-clases.svg)
 
@@ -109,32 +109,32 @@ El mensaje de la figura es una regla de higiene. La conclusión que puedas escri
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
 | [B88-C01 — QUBO](B88-C01.md) | 📝 ficha (por desarrollar) | B31, B32, B86 |
-| [B88-C03 — Ising](B88-C03.md) | 📝 ficha (por desarrollar) | B31, B32, B86 |
-| [B88-C05 — QAOA](B88-C05.md) | 📝 ficha (por desarrollar) | B31, B32, B86 |
-| [B88-C07 — Annealing](B88-C07.md) | 📝 ficha (por desarrollar) | B31, B32, B86 |
-| [B88-C09 — VQE](B88-C09.md) | 📝 ficha (por desarrollar) | B31, B32, B86 |
-| [B88-C11 — Optimizadores híbridos](B88-C11.md) | 📝 ficha (por desarrollar) | B31, B32, B86 |
-| [B88-C13 — Restricciones](B88-C13.md) | 📝 ficha (por desarrollar) | B31, B32, B86 |
-| [B88-C15 — Comparación clásica](B88-C15.md) | 📝 ficha (por desarrollar) | B31, B32, B86 |
-| [B88-C17 — Escalabilidad](B88-C17.md) | 📝 ficha (por desarrollar) | B31, B32, B86 |
-| [B88-C19 — Ventaja cuántica](B88-C19.md) | 📝 ficha (por desarrollar) | B31, B32, B86 |
-| [B88-C21 — Transformación de problemas binarios a QUBO](B88-C21.md) | 📝 ficha (por desarrollar) | B31, B32, B86 |
-| [B88-C22 — Hamiltonianos Ising](B88-C22.md) | 📝 ficha (por desarrollar) | B31, B32, B86 |
-| [B88-C23 — Penalizaciones y factibilidad](B88-C23.md) | 📝 ficha (por desarrollar) | B31, B32, B86 |
-| [B88-C24 — Mapeo de restricciones](B88-C24.md) | 📝 ficha (por desarrollar) | B31, B32, B86 |
-| [B88-C25 — QAOA y circuitos alternantes](B88-C25.md) | 📝 ficha (por desarrollar) | B31, B32, B86 |
-| [B88-C26 — Parámetros y optimización clásica](B88-C26.md) | 📝 ficha (por desarrollar) | B31, B32, B86 |
-| [B88-C27 — Annealing cuántico y modelos físicos](B88-C27.md) | 📝 ficha (por desarrollar) | B31, B32, B86 |
-| [B88-C28 — VQE y principio variacional](B88-C28.md) | 📝 ficha (por desarrollar) | B31, B32, B86 |
-| [B88-C29 — Embedding y conectividad](B88-C29.md) | 📝 ficha (por desarrollar) | B31, B32, B86 |
-| [B88-C30 — Ruido y muestreo de soluciones](B88-C30.md) | 📝 ficha (por desarrollar) | B31, B32, B86 |
-| [B88-C31 — Brecha de optimalidad](B88-C31.md) | 📝 ficha (por desarrollar) | B31, B32, B86 |
-| [B88-C32 — Comparación con CP-SAT](B88-C32.md) | 📝 ficha (por desarrollar) | B31, B32, B86 |
-| [B88-C33 — Comparación con heurísticas clásicas](B88-C33.md) | 📝 ficha (por desarrollar) | B31, B32, B86 |
-| [B88-C34 — Costo total de ejecución](B88-C34.md) | 📝 ficha (por desarrollar) | B31, B32, B86 |
-| [B88-C35 — Benchmarks escalables](B88-C35.md) | 📝 ficha (por desarrollar) | B31, B32, B86 |
-| [B88-C36 — Validación de soluciones](B88-C36.md) | 📝 ficha (por desarrollar) | B31, B32, B86 |
-| [B88-C37 — No prometer ventaja cuántica sin evidencia](B88-C37.md) | 📝 ficha (por desarrollar) | B31, B32, B86 |
+| [B88-C02 — Ising](B88-C02.md) | 📝 ficha (por desarrollar) | B31, B32, B86 |
+| [B88-C03 — QAOA](B88-C03.md) | 📝 ficha (por desarrollar) | B31, B32, B86 |
+| [B88-C04 — Annealing](B88-C04.md) | 📝 ficha (por desarrollar) | B31, B32, B86 |
+| [B88-C05 — VQE](B88-C05.md) | 📝 ficha (por desarrollar) | B31, B32, B86 |
+| [B88-C06 — Optimizadores híbridos](B88-C06.md) | 📝 ficha (por desarrollar) | B31, B32, B86 |
+| [B88-C07 — Restricciones](B88-C07.md) | 📝 ficha (por desarrollar) | B31, B32, B86 |
+| [B88-C08 — Comparación clásica](B88-C08.md) | 📝 ficha (por desarrollar) | B31, B32, B86 |
+| [B88-C09 — Escalabilidad](B88-C09.md) | 📝 ficha (por desarrollar) | B31, B32, B86 |
+| [B88-C10 — Ventaja cuántica](B88-C10.md) | 📝 ficha (por desarrollar) | B31, B32, B86 |
+| [B88-C11 — Transformación de problemas binarios a QUBO](B88-C11.md) | 📝 ficha (por desarrollar) | B31, B32, B86 |
+| [B88-C12 — Hamiltonianos Ising](B88-C12.md) | 📝 ficha (por desarrollar) | B31, B32, B86 |
+| [B88-C13 — Penalizaciones y factibilidad](B88-C13.md) | 📝 ficha (por desarrollar) | B31, B32, B86 |
+| [B88-C14 — Mapeo de restricciones](B88-C14.md) | 📝 ficha (por desarrollar) | B31, B32, B86 |
+| [B88-C15 — QAOA y circuitos alternantes](B88-C15.md) | 📝 ficha (por desarrollar) | B31, B32, B86 |
+| [B88-C16 — Parámetros y optimización clásica](B88-C16.md) | 📝 ficha (por desarrollar) | B31, B32, B86 |
+| [B88-C17 — Annealing cuántico y modelos físicos](B88-C17.md) | 📝 ficha (por desarrollar) | B31, B32, B86 |
+| [B88-C18 — VQE y principio variacional](B88-C18.md) | 📝 ficha (por desarrollar) | B31, B32, B86 |
+| [B88-C19 — Embedding y conectividad](B88-C19.md) | 📝 ficha (por desarrollar) | B31, B32, B86 |
+| [B88-C20 — Ruido y muestreo de soluciones](B88-C20.md) | 📝 ficha (por desarrollar) | B31, B32, B86 |
+| [B88-C21 — Brecha de optimalidad](B88-C21.md) | 📝 ficha (por desarrollar) | B31, B32, B86 |
+| [B88-C22 — Comparación con CP-SAT](B88-C22.md) | 📝 ficha (por desarrollar) | B31, B32, B86 |
+| [B88-C23 — Comparación con heurísticas clásicas](B88-C23.md) | 📝 ficha (por desarrollar) | B31, B32, B86 |
+| [B88-C24 — Costo total de ejecución](B88-C24.md) | 📝 ficha (por desarrollar) | B31, B32, B86 |
+| [B88-C25 — Benchmarks escalables](B88-C25.md) | 📝 ficha (por desarrollar) | B31, B32, B86 |
+| [B88-C26 — Validación de soluciones](B88-C26.md) | 📝 ficha (por desarrollar) | B31, B32, B86 |
+| [B88-C27 — No prometer ventaja cuántica sin evidencia](B88-C27.md) | 📝 ficha (por desarrollar) | B31, B32, B86 |
 <!-- clases:fin -->
 
 ## Clase por clase
@@ -147,157 +147,157 @@ La pregunta es cómo escribir un problema de decisión de forma que una máquina
 
 Un ejemplo breve: en un grafo, cortar una arista cuesta $-1$ si sus extremos quedan en lados distintos. Eso se escribe con términos $-x_i - x_j + 2x_ix_j$. Lo que suele costar es aceptar que «sin restricciones» no significa que no haya reglas, sino que las reglas se meten dentro del objetivo como castigos. Conecta con Ising, que es su gemelo físico, con Restricciones y con la transformación de problemas binarios a QUBO.
 
-### B88-C03 — Ising
+### B88-C02 — Ising
 
 La pregunta es qué es el modelo de Ising y por qué aparece en optimización. Viene de la física de los imanes: cada partícula tiene un espín que apunta arriba o abajo, y cada pareja de espines tiene una energía que depende de si coinciden. La idea central es que ese modelo es el mismo problema que QUBO con otro cambio de variables, $s_i = 2x_i - 1$, que convierte los 0 y 1 en $-1$ y $+1$.
 
 El ejemplo breve: un sistema de tres espines con energías de pareja se parece a elegir lados de un grafo. Lo que cuesta es el vaivén entre las dos escrituras, porque las constantes y los coeficientes cambian de forma sutil. Conecta con QUBO, con los hamiltonianos Ising de la profundización y con el annealing, que es una máquina pensada para encontrar la energía mínima de un modelo así.
 
-### B88-C05 — QAOA
+### B88-C03 — QAOA
 
 La pregunta es cómo usar un circuito cuántico corto para buscar buenas soluciones. QAOA, *Quantum Approximate Optimization Algorithm*, prepara una superposición de todas las configuraciones y la modifica con dos operaciones que se alternan: una que mira el objetivo y otra que mezcla las configuraciones. Cada operación tiene un parámetro, que se ajusta desde un ordenador clásico.
 
 El ejemplo breve: con una sola capa y un grafo de cuatro nodos, hay solo dos parámetros que afinar. Lo que cuesta es aceptar que no hay garantía de llegar al óptimo, sino una mejora sobre el azar. Conecta con Ising, con la clase de circuitos alternantes y con los optimizadores híbridos, porque el ajuste de parámetros es un bucle clásico.
 
-### B88-C07 — Annealing
+### B88-C04 — Annealing
 
 La pregunta es cómo encontrar el estado de energía mínima dejando que un sistema «se enfríe». El annealing, o recocido, imita lo que hace un metal al enfriarse despacio: sus átomos se acomodan en una configuración estable. La idea central es empezar con un sistema fácil de preparar y cambiarlo con lentitud hacia el que codifica nuestro problema.
 
 El ejemplo breve: si el cambio es suficientemente lento, el sistema permanece en su estado de menor energía; si no lo es, puede quedarse atrapado en un valle poco profundo. Lo que cuesta es distinguir el recocido simulado, que es un algoritmo clásico, del recocido cuántico, que es un dispositivo físico. Conecta con Ising, con el embedding y con la comparación con heurísticas clásicas.
 
-### B88-C09 — VQE
+### B88-C05 — VQE
 
 La pregunta es cómo estimar la energía más baja de un sistema con un circuito de parámetros ajustables. VQE, *Variational Quantum Eigensolver*, prepara un estado con un circuito, mide su energía media y cambia los parámetros para bajarla. La idea central es el principio variacional: la energía de cualquier estado de prueba nunca queda por debajo de la energía mínima real.
 
 El ejemplo breve: con un solo cúbit y un ángulo se puede ver cómo la energía sube y baja al girar el parámetro y cómo su mínimo se acerca al valor exacto. Lo que cuesta es entender que el principio da una cota, no una garantía de acierto. Conecta con QAOA, que comparte el bucle de ajuste, y con la clase sobre VQE y principio variacional.
 
-### B88-C11 — Optimizadores híbridos
+### B88-C06 — Optimizadores híbridos
 
 La pregunta es cómo repartir el trabajo entre un procesador cuántico y uno clásico. Un optimizador híbrido usa el dispositivo cuántico para una parte pequeña, por ejemplo evaluar un circuito, y el ordenador corriente para el resto: elegir parámetros, dividir el problema o corregir la solución. La idea central es que casi toda aplicación actual es híbrida por necesidad.
 
 El ejemplo breve: un problema grande se parte en trozos pequeños, cada trozo se resuelve con un método y el ordenador clásico recompone el resultado. Lo que cuesta es decidir qué parte del mérito corresponde a cada componente. Conecta con QAOA, VQE, la clase de parámetros y la de costo total de ejecución.
 
-### B88-C13 — Restricciones
+### B88-C07 — Restricciones
 
 La pregunta es qué hacer cuando una solución no solo debe ser buena, sino también permitida. Una restricción es una regla que toda solución válida debe cumplir, como «elige exactamente dos» o «no superes el presupuesto». La idea central es que en QUBO las reglas se convierten en penalizaciones: términos que suman una cantidad positiva cuando se rompe la regla.
 
 El ejemplo breve: para exigir que se elijan dos de cuatro elementos se añade $A(\sum x_i - 2)^2$, que vale cero solo si la cuenta es exacta. Lo que cuesta es elegir $A$: demasiado pequeño y se permiten soluciones prohibidas, demasiado grande y se aplana el objetivo. Conecta con penalizaciones y factibilidad, mapeo de restricciones y validación.
 
-### B88-C15 — Comparación clásica
+### B88-C08 — Comparación clásica
 
 La pregunta es contra qué debemos medir a un método cuántico. La respuesta es: contra los mejores métodos clásicos razonables, ejecutados con el mismo esfuerzo. La idea central es la línea base. Sin ella, cualquier número parece un logro.
 
 El ejemplo breve: si un método cuántico obtiene un corte de 3 en un grafo donde el máximo es 4, lo primero es preguntar cuánto obtiene una búsqueda local en menos de un segundo. Lo que cuesta es comparar con rivales débiles por comodidad. Conecta con CP-SAT, con las heurísticas clásicas, con el costo total y con la brecha de optimalidad.
 
-### B88-C17 — Escalabilidad
+### B88-C09 — Escalabilidad
 
 La pregunta es qué pasa cuando el problema crece. Un método puede funcionar de maravilla con 10 variables y fallar con 1.000. La idea central es mirar cómo cambian el tiempo, la calidad y los recursos al aumentar el tamaño, y no quedarse con un solo punto.
 
 El ejemplo breve: el número de configuraciones de $n$ variables binarias es $2^n$; con 20 variables son algo más de un millón y con 50 superan el billón. Lo que cuesta es separar el crecimiento del problema del crecimiento del dispositivo, que tiene un número limitado de cúbits y de conexiones. Conecta con embedding, ruido, benchmarks escalables y ventaja cuántica.
 
-### B88-C19 — Ventaja cuántica
+### B88-C10 — Ventaja cuántica
 
 La pregunta es cuándo podemos decir que una máquina cuántica es realmente mejor que una clásica. La idea central es que «ventaja» exige una tarea definida, una métrica, un rival clásico fuerte y una medición honesta del costo total. Un resultado en un problema hecho a medida para el dispositivo no demuestra ventaja general.
 
 El ejemplo breve: distinguir una ventaja teórica en el peor caso, una ventaja observada en un caso concreto y un anuncio comercial. Lo que cuesta es resistir las frases llamativas. Conecta con Comparación clásica, con No prometer ventaja sin evidencia y con el cierre del bloque.
 
-### B88-C21 — Transformación de problemas binarios a QUBO
+### B88-C11 — Transformación de problemas binarios a QUBO
 
 La pregunta es cómo convertir un problema de decisión corriente en un QUBO paso a paso. La idea central es una receta: definir las variables binarias, escribir el objetivo, traducir cada regla a una penalización cuadrática y sumar todo en una única expresión. Después se ordenan los coeficientes en una matriz.
 
 El ejemplo breve: el corte máximo de un grafo de cuatro nodos y cinco aristas da una matriz con coeficientes $-3$, $-2$, $-3$, $-2$ en la diagonal y $+2$ en las cinco aristas. Lo que cuesta es no perder términos al desarrollar los cuadrados. Conecta con QUBO, Restricciones y Penalizaciones, y con Validación de soluciones.
 
-### B88-C22 — Hamiltonianos Ising
+### B88-C12 — Hamiltonianos Ising
 
 La pregunta es cómo escribir el objetivo como un operador que mide energía. Un hamiltoniano es una función que da la energía de cada configuración. En Ising tiene la forma de una suma de campos sobre cada espín y de acoplamientos entre parejas. La idea central es que cada configuración tiene un valor y el problema es hallar el más bajo.
 
 El ejemplo breve: el corte del grafo anterior corresponde a la suma de productos $s_is_j$ sobre sus aristas; con cinco aristas y un corte de cuatro la energía es $-3$. Lo que cuesta es no confundir la energía con el objetivo original, porque difieren por un factor y una constante. Conecta con Ising, QAOA y annealing.
 
-### B88-C23 — Penalizaciones y factibilidad
+### B88-C13 — Penalizaciones y factibilidad
 
 La pregunta es cuánto castigar a las soluciones prohibidas. La idea central es que el peso de la penalización debe ser lo bastante grande para que romper la regla nunca compense, y lo bastante pequeño para no tapar el objetivo. Una solución es factible si cumple todas las reglas.
 
 El ejemplo breve: con cuatro elementos de valor 5, 4, 3 y 1 y la regla «elige exactamente dos», un peso de 2 elige tres elementos y viola la regla, mientras que un peso de 4 elige los dos mejores. Lo que cuesta es que el peso adecuado depende de la escala del objetivo. Conecta con Restricciones, Mapeo de restricciones y Validación.
 
-### B88-C24 — Mapeo de restricciones
+### B88-C14 — Mapeo de restricciones
 
 La pregunta es cómo se traduce cada tipo de regla. Hay reglas de igualdad, de «como máximo» y de exclusión, y cada una tiene su plantilla. La idea central es que las desigualdades piden variables auxiliares, que añaden tamaño al problema.
 
 El ejemplo breve: «no elegir a la vez A y B» se castiga con $A_{pen}\,x_Ax_B$, un solo término. En cambio, «gastar a lo sumo un presupuesto» necesita variables extra que absorben la holgura. Lo que cuesta es el aumento del número de variables. Conecta con Penalizaciones y factibilidad, Embedding y Escalabilidad.
 
-### B88-C25 — QAOA y circuitos alternantes
+### B88-C15 — QAOA y circuitos alternantes
 
 La pregunta es cómo es por dentro el circuito de QAOA y qué cambia al añadir capas. Cada capa aplica primero una fase que depende del objetivo, controlada por un ángulo $\gamma$, y luego una mezcla, controlada por un ángulo $\beta$. La idea central es que más capas dan más libertad, pero también más parámetros y más ruido.
 
 El ejemplo breve: en el grafo de cuatro nodos, con una capa, los mejores ángulos hallados por rejilla dan una probabilidad de 0,318 de medir un corte óptimo, frente a 0,125 del azar. Lo que cuesta es que más capas no garantizan mejores resultados en un dispositivo ruidoso. Conecta con QAOA, Parámetros y Ruido.
 
-### B88-C26 — Parámetros y optimización clásica
+### B88-C16 — Parámetros y optimización clásica
 
 La pregunta es cómo se eligen los ángulos del circuito. Se usa un optimizador clásico que prueba valores, mide el resultado y ajusta. La idea central es que el paisaje de valores tiene valles falsos y zonas planas, y que cada evaluación cuesta muchas repeticiones del circuito.
 
 El ejemplo breve: recorrer una rejilla de ángulos con 60 valores por parámetro exige 3.600 evaluaciones, y eso ya es costoso en un dispositivo real. Lo que cuesta es aceptar que el optimizador forma parte del método y debe contarse en el costo. Conecta con QAOA, VQE y Costo total.
 
-### B88-C27 — Annealing cuántico y modelos físicos
+### B88-C17 — Annealing cuántico y modelos físicos
 
 La pregunta es cómo funciona físicamente el recocido cuántico. Se parte de un sistema con un campo que mantiene todas las configuraciones en superposición y se reduce ese campo mientras crece el término que codifica el problema. La idea central es el teorema adiabático: si el cambio es lo bastante lento respecto a la separación mínima de energías, el sistema sigue en su estado fundamental.
 
 El ejemplo breve: una separación pequeña obliga a un recorrido largo. Lo que cuesta es que los dispositivos reales no son ideales y operan con ruido y a temperatura finita. Conecta con Annealing, Ising y Embedding.
 
-### B88-C28 — VQE y principio variacional
+### B88-C18 — VQE y principio variacional
 
 La pregunta es por qué el VQE siempre da una cota superior de la energía mínima. Porque cualquier estado de prueba es una mezcla de los estados propios, y esa mezcla no puede tener menos energía que el más bajo. La idea central es que el error del VQE es siempre por exceso.
 
 El ejemplo breve: con la energía $E(\theta)=\cos\theta+0{,}5\sin\theta$ de un cúbit, el mejor ángulo da $-1{,}1180$, igual al valor exacto $-\sqrt{1{,}25}$. Lo que cuesta es que un circuito demasiado simple no puede alcanzar el mínimo. Conecta con VQE, Parámetros y Ruido.
 
-### B88-C29 — Embedding y conectividad
+### B88-C19 — Embedding y conectividad
 
 La pregunta es cómo encajar un problema en un chip cuyos cúbits no están todos conectados con todos. Embedding significa asignar cada variable del problema a uno o varios cúbits físicos, de modo que cada interacción necesaria tenga un camino. La idea central es que una variable puede ocupar una cadena de cúbits que se obligan a coincidir.
 
 El ejemplo breve: un problema con conexiones entre todas las parejas puede necesitar muchos más cúbits que variables. Lo que cuesta es que las cadenas se rompen y añaden error. Conecta con Annealing cuántico, Escalabilidad y Ruido.
 
-### B88-C30 — Ruido y muestreo de soluciones
+### B88-C20 — Ruido y muestreo de soluciones
 
 La pregunta es qué hacemos con un resultado que sale distinto cada vez. Un dispositivo cuántico no devuelve una respuesta, sino una muestra de configuraciones. La idea central es repetir muchas veces y quedarse con la mejor, y estimar cuántas repeticiones hacen falta.
 
 El ejemplo breve: si la probabilidad de obtener un óptimo en una ejecución es 0,318, con 5 repeticiones la probabilidad de verlo al menos una vez sube a 0,852. Lo que cuesta es que el ruido cambia esas probabilidades en el dispositivo real. Conecta con QAOA, Embedding y Brecha de optimalidad.
 
-### B88-C31 — Brecha de optimalidad
+### B88-C21 — Brecha de optimalidad
 
 La pregunta es qué tan lejos queda una solución del óptimo. La brecha se mide como la diferencia relativa entre el valor obtenido y el mejor valor conocido o la mejor cota. La idea central es que sin una cota fiable la brecha solo es una estimación.
 
 El ejemplo breve: con un corte hallado de 3 y un máximo de 4, la brecha es $(4-3)/4 = 0{,}25$, o sea 25 %. Lo que cuesta es conseguir el óptimo para comparar en problemas grandes. Conecta con Comparación con CP-SAT, Validación y Benchmarks.
 
-### B88-C32 — Comparación con CP-SAT
+### B88-C22 — Comparación con CP-SAT
 
 La pregunta es cómo medirse con un solver exacto moderno. CP-SAT es un solver de programación con restricciones que combina búsqueda y razonamiento lógico. La idea central es que, a menudo, resuelve y demuestra el óptimo en problemas pequeños y medianos, y entrega una cota en los grandes.
 
 El ejemplo breve: se formula el mismo problema para ambos y se compara el valor, la cota y el tiempo. Lo que cuesta es darle al solver clásico el mismo esfuerzo de ajuste que al cuántico. Conecta con Comparación clásica, Brecha y Costo total.
 
-### B88-C33 — Comparación con heurísticas clásicas
+### B88-C23 — Comparación con heurísticas clásicas
 
 La pregunta es qué pasa frente a métodos rápidos que no garantizan el óptimo. Entre ellos están la búsqueda local, el recocido simulado y los algoritmos voraces. La idea central es que a menudo son muy competitivos y muy baratos.
 
 El ejemplo breve: una búsqueda local que cambia un nodo de lado si mejora el corte suele alcanzar buenas soluciones en milisegundos. Lo que cuesta es elegir heurísticas fuertes y no caricaturas. Conecta con Annealing, Comparación con CP-SAT y Benchmarks.
 
-### B88-C34 — Costo total de ejecución
+### B88-C24 — Costo total de ejecución
 
 La pregunta es qué hay que contar para saber cuánto cuesta una solución. No solo el tiempo del circuito, sino la preparación, la traducción, el embedding, las repeticiones, la espera en cola, el ajuste de parámetros y la validación. La idea central es el tiempo de punta a punta.
 
 El ejemplo breve: un circuito que dura microsegundos puede necesitar miles de repeticiones y horas de ajuste. Lo que cuesta es incluir costos que un folleto omite. Conecta con Parámetros, Híbridos y Ventaja cuántica.
 
-### B88-C35 — Benchmarks escalables
+### B88-C25 — Benchmarks escalables
 
 La pregunta es cómo diseñar pruebas justas. Un benchmark es un conjunto de problemas con tamaño creciente, semillas fijas y reglas claras. La idea central es medir una familia de instancias, no una sola, y repetir con semillas distintas.
 
 El ejemplo breve: generar grafos de 10, 20, 40 y 80 nodos con semillas fijas y medir la brecha media de cada método. Lo que cuesta es evitar instancias hechas a medida. Conecta con Escalabilidad, Brecha y Ventaja cuántica.
 
-### B88-C36 — Validación de soluciones
+### B88-C26 — Validación de soluciones
 
 La pregunta es cómo sabemos que una solución es buena y válida. Se comprueba, con código sencillo e independiente, que cumple todas las restricciones y que su valor objetivo es el que se afirma. La idea central es no fiarse de la energía del modelo, sino recalcular en el problema original.
 
 El ejemplo breve: una cadena de bits con energía muy baja puede violar una regla si la penalización era débil. Lo que cuesta es hacerlo siempre. Conecta con Penalizaciones, Brecha y Comparación con CP-SAT.
 
-### B88-C37 — No prometer ventaja cuántica sin evidencia
+### B88-C27 — No prometer ventaja cuántica sin evidencia
 
 La pregunta es cómo comunicar resultados sin exagerar. La idea central es separar con claridad teoría, simulación, experimento y publicidad, y declarar qué se comparó, con qué rival y con qué costo. Una conclusión debe ser tan fuerte como la evidencia, y no más.
 
