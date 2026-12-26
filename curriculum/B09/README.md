@@ -98,7 +98,7 @@ La primera figura es el mapa de las veinte clases en su orden de estudio. Cada f
 
 ![Mapa de las veinte clases del bloque B09 en dos fases](../../assets/diagrams/B09/01-mapa-de-clases.svg)
 
-Fíjate en la numeración. Los códigos de la fase uno avanzan de dos en dos, de C01 a C19, y los de la fase dos avanzan de uno en uno, de C21 a C30. Es una herencia de cómo se numeró el programa y no indica dificultad ni orden. Manda la secuencia de estudio, que es la del mapa.
+Fíjate en la numeración. Las clases se numeran de forma consecutiva, de C01 hasta la última, y el número indica el orden de estudio, no la dificultad. Manda la secuencia de estudio, que es la del mapa.
 
 La segunda figura es la imagen que justifica medio bloque. Muestra el árbol de llamadas de la función de Fibonacci escrita de la forma más ingenua. El valor que se pide es el de la posición cinco, y para obtenerlo el programa hace quince llamadas, aunque solo hay seis valores distintos que calcular. Los nodos naranja son repeticiones. Los verdes son la primera vez que se calcula cada valor. A la derecha se ve la lista de seis valores que guarda la versión con memoria.
 

@@ -109,7 +109,7 @@ La primera figura es el mapa de las veintiuna clases, ordenadas como se estudian
 
 ![Mapa de las veintiuna clases del bloque en dos fases](../../assets/diagrams/B02/01-mapa-de-clases.svg)
 
-Hay un detalle de numeración que conviene aclarar. Los identificadores del núcleo avanzan de dos en dos (B02-C01, B02-C02, B02-C03 y así hasta B02-C10), mientras que los de la profundización avanzan de uno en uno (de B02-C11 a B02-C21). Es una herencia de cómo se numeró el programa al principio. No indica dificultad ni orden de estudio. Lo que manda es la secuencia, que es la que sigue el mapa y la tabla de clases.
+Hay un detalle de numeración que conviene aclarar. Las clases se numeran de forma consecutiva, de C01 hasta la última, y el número indica el orden de estudio, no la dificultad. No indica dificultad ni orden de estudio. Lo que manda es la secuencia, que es la que sigue el mapa y la tabla de clases.
 
 La segunda figura es una gráfica que resume el espíritu del bloque. Muestra la parábola de la expresión $x^2 - 5x + 6$. Los puntos rojos donde la curva toca el eje horizontal son las soluciones de la ecuación $x^2 - 5x + 6 = 0$, que son dos y tres. El punto verde es el vértice, el punto más bajo de la curva. El punto morado es el corte con el eje vertical, que vale seis porque es lo que da la expresión cuando $x$ vale cero.
 

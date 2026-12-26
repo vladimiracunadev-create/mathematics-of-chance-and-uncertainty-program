@@ -107,7 +107,7 @@ La primera figura es un mapa visual de las veintitrés clases, ordenadas tal com
 
 ![Mapa de las veintitrés clases del bloque en dos fases](../../assets/diagrams/B11/01-mapa-de-clases.svg)
 
-Hay un detalle de numeración que puede confundir. Los números de las clases del núcleo avanzan de dos en dos (C01, C03, C05 y así hasta C19), mientras que los de la profundización avanzan de uno en uno (C21 a C33). Es una herencia de la numeración antigua del programa y no indica dificultad. Lo que manda es la secuencia de estudio, que es la que sigue el mapa y la tabla de clases.
+Hay un detalle de numeración que puede confundir. Las clases se numeran de forma consecutiva, de C01 hasta la última, y el número indica el orden de estudio, no la dificultad. Lo que manda es la secuencia de estudio, que es la que sigue el mapa y la tabla de clases.
 
 La segunda figura resume el corazón conceptual del bloque: las cuatro maneras de elegir k objetos entre n según dos preguntas. La primera pregunta es si el orden importa, es decir, si «A y luego B» cuenta como algo distinto de «B y luego A». La segunda es si se permite repetir un objeto. Las cuatro combinaciones de respuestas dan cuatro fórmulas. El cuadro muestra un ejemplo pequeño, con cuatro objetos y dos elecciones, donde los resultados son dieciséis, doce, diez y seis.
 

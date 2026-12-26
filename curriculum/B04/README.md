@@ -111,7 +111,7 @@ La primera figura es un mapa de las veintiséis clases en sus dos fases. Los blo
 
 ![Mapa de las veintiséis clases del bloque en dos fases](../../assets/diagrams/B04/01-mapa-de-clases.svg)
 
-Fíjate en un detalle de la numeración. Los números de las clases del núcleo avanzan de dos en dos (C01, C03, y así hasta C19), mientras que los de la profundización avanzan de uno en uno (C21 a C36). Los números pares que faltan en la primera fase son redirecciones curriculares, no clases activas. Es un rasgo heredado del programa y no indica dificultad. Lo que manda es la secuencia de estudio, que es la del mapa y la de la tabla de clases.
+Fíjate en un detalle de la numeración. Las clases se numeran de forma consecutiva, de C01 hasta la última, y el número indica el orden de estudio, no la dificultad. Lo que manda es la secuencia de estudio, que es la del mapa y la de la tabla de clases.
 
 La segunda figura muestra la idea que atraviesa todo el bloque: una matriz es una máquina que transforma el plano. En el dibujo, un cuadrado de lado uno se convierte en un paralelogramo, y los dos vectores que forman las columnas de la matriz dicen adónde van a parar los dos vectores de la base canónica. El área del paralelogramo es el valor absoluto del determinante. Volveremos a esta imagen al hablar de matrices, determinantes, autovalores y SVD.
 

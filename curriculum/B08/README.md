@@ -53,7 +53,7 @@ El bloque también prepara lo que viene después. Los árboles y los recorridos 
 
 Hay una razón pedagógica más. Los grafos obligan a pasar de la intuición visual al argumento exacto. Es fácil «ver» que un dibujo está conectado y difícil justificar que un algoritmo lo detecta siempre. Aprender a dar ese segundo paso es un entrenamiento excelente para el resto del programa.
 
-Por último, conviene saber que el orden de las clases del bloque es una secuencia de estudio, no un orden de dificultad. Los identificadores heredados avanzan de dos en dos hasta C19 y de uno en uno desde C21. No te fíes del número: sigue el orden de la tabla de clases, que es el que se estudia.
+Por último, conviene saber que el orden de las clases del bloque es una secuencia de estudio, no un orden de dificultad. Las clases se numeran de forma consecutiva, de C01 hasta la última, y el número indica el orden de estudio, no la dificultad. No te fíes del número: sigue el orden de la tabla de clases, que es el que se estudia.
 
 ## Antes de empezar
 

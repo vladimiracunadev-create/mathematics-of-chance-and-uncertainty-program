@@ -111,7 +111,7 @@ La segunda figura resume un ejemplo que usaremos más de una vez: contar los col
 
 ![Cuatro giros de un collar y la media que da seis collares distintos](../../assets/diagrams/B12/02-burnside-collar.svg)
 
-Fíjate en un detalle de la numeración. Los números de las clases del núcleo avanzan de dos en dos (C01, C03 y así hasta C19), mientras que los de la profundización avanzan de uno en uno (C21 a C34). Es una herencia del programa y no indica dificultad. Lo que manda es la secuencia de estudio de la tabla de clases.
+Fíjate en un detalle de la numeración. Las clases se numeran de forma consecutiva, de C01 hasta la última, y el número indica el orden de estudio, no la dificultad. Lo que manda es la secuencia de estudio de la tabla de clases.
 
 ## Las clases
 

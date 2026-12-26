@@ -99,7 +99,7 @@ La primera figura es un mapa visual de las veinte clases, ordenadas tal como se 
 
 ![Mapa de las veinte clases del bloque en dos fases](../../assets/diagrams/B01/01-mapa-de-clases.svg)
 
-Fíjate en una cosa que el mapa deja ver. Los números de las clases del núcleo avanzan de dos en dos (C01, C03, C05 y así hasta C19), mientras que los de la profundización avanzan de uno en uno (C21 a C30). Es un detalle de la numeración heredada del programa. No indica orden de dificultad: lo que manda es la secuencia de estudio, que es la que sigue el mapa y la tabla de clases.
+Fíjate en una cosa que el mapa deja ver. Las clases se numeran de forma consecutiva, de C01 hasta la última, y el número indica el orden de estudio, no la dificultad. No indica orden de dificultad: lo que manda es la secuencia de estudio, que es la que sigue el mapa y la tabla de clases.
 
 La segunda figura es una recta numérica. Sirve de columna vertebral conceptual del bloque, porque en ella conviven los enteros, las fracciones y los decimales. Volveremos sobre ella al hablar de la clase de recta y orden y de la de signos y valor absoluto.
 

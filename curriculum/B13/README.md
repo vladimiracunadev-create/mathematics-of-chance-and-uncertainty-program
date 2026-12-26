@@ -570,7 +570,7 @@ Por último, hay una pregunta abierta de enseñanza. ¿Conviene presentar primer
 
 ## Cómo estudiar el bloque
 
-Conviene seguir la secuencia de estudio y no el orden de los identificadores, porque la numeración heredada avanza de dos en dos en la primera parte. Dedica una sesión a cada grupo de tres o cuatro clases. Con treinta clases, un ritmo razonable es de seis a ocho sesiones, con tiempo extra para las clases algorítmicas.
+Las clases se numeran de forma consecutiva, de C01 hasta la última, y el número indica el orden de estudio, no la dificultad. Dedica una sesión a cada grupo de tres o cuatro clases. Con treinta clases, un ritmo razonable es de seis a ocho sesiones, con tiempo extra para las clases algorítmicas.
 
 En cada clase, empieza por la pregunta. Escríbela con tus palabras antes de leer nada. Después intenta resolver a mano un caso diminuto: siete puntos, bloques de tres, pares. Si no logras el caso pequeño, no pases al grande. Es mucho más fácil aprender con un ejemplo que cabe en una hoja que con uno que requiere un ordenador.
 

@@ -73,7 +73,7 @@ Un último consejo de ánimo. El tema suena a «trucos de lotería», y quizá e
 
 El bloque tiene veintiséis clases en dos fases. La primera, llamada núcleo conceptual, reúne diez clases: del problema histórico a la incertidumbre histórica, pasando por la cobertura, el universo reducido, las garantías condicionales, la cota de conteo, el modelo de incidencia, las instancias pequeñas y la validación exacta. La segunda, llamada profundización y transferencia, reúne dieciséis clases que revisan la cronología, separan métodos, leen críticamente la reconstrucción, interpretan un diseño concreto y cierran con la reproducción científica sin apuestas reales.
 
-Una nota sobre la numeración, que es herencia del programa. En el núcleo los números avanzan de dos en dos (C01, C03, hasta C19), y en la profundización avanzan de uno en uno (C21 a C36). No indica dificultad. Lo que manda es la secuencia de estudio que sigue el diagrama y la tabla de clases.
+Las clases se numeran de forma consecutiva, de C01 hasta la última, y el número indica el orden de estudio, no la dificultad. No indica dificultad. Lo que manda es la secuencia de estudio que sigue el diagrama y la tabla de clases.
 
 ```mermaid
 flowchart TD

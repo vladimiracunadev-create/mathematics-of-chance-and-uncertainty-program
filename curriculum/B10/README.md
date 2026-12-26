@@ -103,7 +103,7 @@ La segunda figura es un mapa de clases dibujado como óvalos anidados. P está d
 
 ![Mapa de clases de complejidad: P, NP, NP-completos, PSPACE, decidibles e indecidibles](../../assets/diagrams/B10/02-mapa-de-clases-de-complejidad.svg)
 
-Fíjate en un detalle de la numeración. Los identificadores de la primera fase avanzan de dos en dos (C01, C03 y así hasta C19), mientras que los de la segunda avanzan de uno en uno (C21 a C35). Es herencia de la numeración histórica del programa. No indica dificultad ni orden: manda la secuencia de estudio, que es la del mapa y la de la tabla siguiente.
+Fíjate en un detalle de la numeración. Las clases se numeran de forma consecutiva, de C01 hasta la última, y el número indica el orden de estudio, no la dificultad. No indica dificultad ni orden: manda la secuencia de estudio, que es la del mapa y la de la tabla siguiente.
 
 ## Las clases
 
