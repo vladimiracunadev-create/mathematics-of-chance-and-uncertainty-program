@@ -125,31 +125,31 @@ En la figura, la matriz con columnas $(3, 1)$ y $(1, 2)$ lleva el vector horizon
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
 | [B04-C01 — Vectores](B04-C01.md) | ✅ desarrollada | B02 |
-| [B04-C03 — Matrices](B04-C03.md) | ✅ desarrollada | B02 |
-| [B04-C05 — Producto escalar](B04-C05.md) | ✅ desarrollada | B02 |
-| [B04-C07 — Sistemas](B04-C07.md) | ✅ desarrollada | B02 |
-| [B04-C09 — Rango](B04-C09.md) | ✅ desarrollada | B02 |
-| [B04-C11 — Determinantes](B04-C11.md) | ✅ desarrollada | B02 |
-| [B04-C13 — Autovalores](B04-C13.md) | ✅ desarrollada | B02 |
-| [B04-C15 — Ortogonalidad](B04-C15.md) | ✅ desarrollada | B02 |
-| [B04-C17 — SVD](B04-C17.md) | ✅ desarrollada | B02 |
-| [B04-C19 — Normas](B04-C19.md) | ✅ desarrollada | B02 |
-| [B04-C21 — Espacios vectoriales y subespacios](B04-C21.md) | ✅ desarrollada | B02 |
-| [B04-C22 — Independencia lineal y bases](B04-C22.md) | ✅ desarrollada | B02 |
-| [B04-C23 — Transformaciones lineales](B04-C23.md) | ✅ desarrollada | B02 |
-| [B04-C24 — Núcleo e imagen](B04-C24.md) | ✅ desarrollada | B02 |
-| [B04-C25 — Eliminación gaussiana](B04-C25.md) | ✅ desarrollada | B02 |
-| [B04-C26 — Matrices inversas y condicionamiento](B04-C26.md) | ✅ desarrollada | B02 |
-| [B04-C27 — Proyecciones y mínimos cuadrados](B04-C27.md) | ✅ desarrollada | B02 |
-| [B04-C28 — Gram-Schmidt y QR](B04-C28.md) | ✅ desarrollada | B02 |
-| [B04-C29 — Diagonalización](B04-C29.md) | ✅ desarrollada | B02 |
-| [B04-C30 — Matrices simétricas y espectrales](B04-C30.md) | ✅ desarrollada | B02 |
-| [B04-C31 — Matrices positivas semidefinidas](B04-C31.md) | ✅ desarrollada | B02 |
-| [B04-C32 — Números y espacios complejos](B04-C32.md) | ✅ desarrollada | B02 |
-| [B04-C33 — Producto tensorial](B04-C33.md) | ✅ desarrollada | B02 |
-| [B04-C34 — Descomposición LU](B04-C34.md) | ✅ desarrollada | B02 |
-| [B04-C35 — Normas inducidas y error numérico](B04-C35.md) | ✅ desarrollada | B02 |
-| [B04-C36 — Matrices dispersas](B04-C36.md) | ✅ desarrollada | B02 |
+| [B04-C02 — Matrices](B04-C02.md) | ✅ desarrollada | B02 |
+| [B04-C03 — Producto escalar](B04-C03.md) | ✅ desarrollada | B02 |
+| [B04-C04 — Sistemas](B04-C04.md) | ✅ desarrollada | B02 |
+| [B04-C05 — Rango](B04-C05.md) | ✅ desarrollada | B02 |
+| [B04-C06 — Determinantes](B04-C06.md) | ✅ desarrollada | B02 |
+| [B04-C07 — Autovalores](B04-C07.md) | ✅ desarrollada | B02 |
+| [B04-C08 — Ortogonalidad](B04-C08.md) | ✅ desarrollada | B02 |
+| [B04-C09 — SVD](B04-C09.md) | ✅ desarrollada | B02 |
+| [B04-C10 — Normas](B04-C10.md) | ✅ desarrollada | B02 |
+| [B04-C11 — Espacios vectoriales y subespacios](B04-C11.md) | ✅ desarrollada | B02 |
+| [B04-C12 — Independencia lineal y bases](B04-C12.md) | ✅ desarrollada | B02 |
+| [B04-C13 — Transformaciones lineales](B04-C13.md) | ✅ desarrollada | B02 |
+| [B04-C14 — Núcleo e imagen](B04-C14.md) | ✅ desarrollada | B02 |
+| [B04-C15 — Eliminación gaussiana](B04-C15.md) | ✅ desarrollada | B02 |
+| [B04-C16 — Matrices inversas y condicionamiento](B04-C16.md) | ✅ desarrollada | B02 |
+| [B04-C17 — Proyecciones y mínimos cuadrados](B04-C17.md) | ✅ desarrollada | B02 |
+| [B04-C18 — Gram-Schmidt y QR](B04-C18.md) | ✅ desarrollada | B02 |
+| [B04-C19 — Diagonalización](B04-C19.md) | ✅ desarrollada | B02 |
+| [B04-C20 — Matrices simétricas y espectrales](B04-C20.md) | ✅ desarrollada | B02 |
+| [B04-C21 — Matrices positivas semidefinidas](B04-C21.md) | ✅ desarrollada | B02 |
+| [B04-C22 — Números y espacios complejos](B04-C22.md) | ✅ desarrollada | B02 |
+| [B04-C23 — Producto tensorial](B04-C23.md) | ✅ desarrollada | B02 |
+| [B04-C24 — Descomposición LU](B04-C24.md) | ✅ desarrollada | B02 |
+| [B04-C25 — Normas inducidas y error numérico](B04-C25.md) | ✅ desarrollada | B02 |
+| [B04-C26 — Matrices dispersas](B04-C26.md) | ✅ desarrollada | B02 |
 <!-- clases:fin -->
 
 ## Clase por clase
@@ -160,103 +160,103 @@ Cada clase responde a una pregunta, da la idea central, propone un ejemplo breve
 
 La pregunta es qué es un vector y qué se puede hacer con él. La idea central es que un vector es una lista ordenada de números que se puede ver como una flecha. Solo se permiten dos operaciones básicas: sumar vectores del mismo largo y multiplicar un vector por un número, llamado escalar. Un ejemplo breve: el vector $(3, 1)$ es la flecha que avanza tres pasos a la derecha y uno hacia arriba. Sumarlo con $(1, 2)$ da $(4, 3)$, que es la flecha que resulta de poner una a continuación de la otra. Lo que suele costar es aceptar que un vector no tiene por qué ser una flecha: puede ser una lista de precios o de frecuencias. La clase introduce la combinación lineal, que es una suma de vectores estirados, y prepara todo lo demás. Se conecta con matrices, con espacios vectoriales y con la independencia lineal.
 
-### B04-C03 — Matrices
+### B04-C02 — Matrices
 
 La pregunta es qué es una matriz y qué hace. La idea central es doble: una matriz es una tabla de números con filas y columnas, y también es una máquina que recibe un vector y devuelve otro. Multiplicar una matriz por un vector significa combinar las columnas de la matriz usando los números del vector como pesos. Un ejemplo breve: la matriz con columnas $(3, 1)$ y $(1, 2)$ aplicada al vector $(2, 1)$ da $2(3, 1) + 1(1, 2) = (7, 4)$. Lo que suele costar es el producto de dos matrices, que no es conmutativo: $AB$ y $BA$ pueden ser distintas, o incluso una de ellas no existir. La clase estudia también la suma, la transpuesta y la matriz identidad. Se conecta con sistemas, determinantes y transformaciones lineales.
 
-### B04-C05 — Producto escalar
+### B04-C03 — Producto escalar
 
 La pregunta es cómo medir cuánto se parecen en dirección dos vectores. La idea central es que el producto escalar multiplica componente a componente y suma los resultados, y que ese número se relaciona con el ángulo: es el producto de las longitudes por el coseno del ángulo entre ellos. Un ejemplo breve: para $(2, 1, 2)$ y $(1, 2, 2)$ el producto escalar es $2 + 2 + 4 = 8$, y como cada vector mide 3, el coseno del ángulo es $8/9$, lo que da unos 27,3 grados. Si el producto escalar vale cero, los vectores son perpendiculares. Lo que suele costar es recordar que el resultado es un número y no un vector. Se conecta con las normas, la ortogonalidad, las proyecciones y la estadística, donde la correlación es un coseno.
 
-### B04-C07 — Sistemas
+### B04-C04 — Sistemas
 
 La pregunta es cómo encontrar los números que cumplen varias ecuaciones a la vez. La idea central es leer un sistema de tres maneras equivalentes: como ecuaciones sueltas, como rectas o planos que se cortan, y como la ecuación matricial $Ax = b$, que pregunta qué combinación de las columnas de $A$ produce $b$. Un ejemplo breve: dos rectas que se cruzan dan una sola solución; dos rectas paralelas no dan ninguna; dos rectas iguales dan infinitas. Lo que suele costar es entender por qué solo hay tres casos posibles: ninguna solución, una o infinitas. Nunca hay exactamente dos. La clase prepara el terreno para el rango y para la eliminación gaussiana. Se conecta con matrices, rango y mínimos cuadrados, que tratan el caso en que no hay solución exacta.
 
-### B04-C09 — Rango
+### B04-C05 — Rango
 
 La pregunta es cuánta información independiente contiene una matriz. La idea central es que el rango es el número de columnas (o de filas) realmente independientes. Si una columna se obtiene sumando otras, no aporta nada nuevo. Un ejemplo breve: en una tabla de tres filas en que la segunda es el doble de la primera, el rango es como máximo 2, porque una fila sobra. Lo que suele costar es ver que el rango por filas y el rango por columnas coinciden, un hecho nada obvio. El rango decide si un sistema tiene solución y si es única, y mide cuánto «aplasta» una matriz. Se conecta con sistemas, determinantes, núcleo e imagen, y con SVD, donde el rango es el número de valores singulares distintos de cero.
 
-### B04-C11 — Determinantes
+### B04-C06 — Determinantes
 
 La pregunta es si existe un número que resuma el efecto de una matriz cuadrada. La idea central es que el determinante mide cuánto cambia el área (o el volumen) y si se invierte la orientación. Un ejemplo breve: la matriz con columnas $(3, 1)$ y $(1, 2)$ tiene determinante $3 \cdot 2 - 1 \cdot 1 = 5$, de modo que multiplica por 5 todas las áreas. Si el determinante es 0, la matriz aplasta el plano sobre una recta y no tiene inversa. Lo que suele costar es la fórmula general para tamaños grandes, que no conviene aprender de memoria: se entiende mejor por sus propiedades. Se conecta con matrices inversas, con autovalores (el determinante es el producto de los autovalores) y con el rango.
 
-### B04-C13 — Autovalores
+### B04-C07 — Autovalores
 
 La pregunta es qué direcciones respeta una matriz. La idea central es que un autovector es un vector que la matriz solo estira o encoge sin cambiarle la dirección, y el autovalor es el factor de estiramiento. Un ejemplo breve: la matriz con filas $(2, 1)$ y $(1, 2)$ deja en su sitio la dirección $(1, 1)$ multiplicándola por 3, y la dirección $(1, -1)$ multiplicándola por 1. Los autovalores salen de la ecuación $\det(A - \lambda I) = 0$. Lo que suele costar es que algunas matrices, como las rotaciones, no tienen autovalores reales, y que el autovector se define salvo un factor. Se conecta con la diagonalización, las matrices simétricas, la SVD y los números complejos, donde reaparecen los autovalores que no son reales.
 
-### B04-C15 — Ortogonalidad
+### B04-C08 — Ortogonalidad
 
 La pregunta es qué ventajas tiene trabajar con direcciones perpendiculares. La idea central es que si dos vectores son ortogonales, es decir, de producto escalar cero, no se estorban: las coordenadas en una base ortogonal se calculan una a una, sin resolver ningún sistema. Un ejemplo breve: los vectores $(1, 1)$ y $(1, -1)$ son ortogonales, y para escribir $(5, 3)$ con ellos basta proyectar sobre cada uno, lo que da $4(1, 1) + 1(1, -1)$. Una matriz ortogonal conserva longitudes y ángulos, como una rotación o un reflejo. Lo que suele costar es distinguir ortogonal de ortonormal, que añade la condición de longitud uno. Se conecta con proyecciones, Gram-Schmidt, QR y SVD.
 
-### B04-C17 — SVD
+### B04-C09 — SVD
 
 La pregunta es si toda matriz, incluso no cuadrada, admite una descripción tan limpia como la de los autovalores. La respuesta es sí: la descomposición en valores singulares escribe cualquier matriz como una rotación, un estiramiento a lo largo de ejes y otra rotación. Los estiramientos son los valores singulares, siempre no negativos. Un ejemplo breve: la matriz con filas $(3, 0)$ y $(4, 5)$ tiene valores singulares $3\sqrt{5} \approx 6{,}71$ y $\sqrt{5} \approx 2{,}24$, y su producto, 15, coincide con el valor absoluto de su determinante. Lo que suele costar es la interpretación geométrica, que mejora con el dibujo de la elipse. Se conecta con el rango, las normas, las matrices simétricas, y con la compresión de datos por aproximación de rango bajo.
 
-### B04-C19 — Normas
+### B04-C10 — Normas
 
 La pregunta es cómo medir el tamaño de un vector o de una matriz. La idea central es que existen varias maneras razonables de medir, y cada una responde a una necesidad. La norma euclídea es la longitud de siempre, la norma 1 suma los valores absolutos y la norma infinito toma el mayor. Un ejemplo breve: para el vector $(3, -4, 12)$ la norma 1 vale 19, la euclídea vale 13 y la del máximo vale 12. Lo que suele costar es entender que ninguna es «la correcta»: la elección depende de qué error preocupa. Una norma debe cumplir tres propiedades, entre ellas la desigualdad triangular. Se conecta con el producto escalar, con los errores numéricos y con la optimización.
 
-### B04-C21 — Espacios vectoriales y subespacios
+### B04-C11 — Espacios vectoriales y subespacios
 
 La pregunta es qué tienen en común los vectores de flecha, las listas de números, los polinomios y las funciones. La idea central es que un espacio vectorial es cualquier conjunto donde se pueden sumar elementos y multiplicarlos por escalares cumpliendo unas reglas razonables. Un subespacio es una parte que sigue siendo un espacio por sí misma: debe contener el cero y cerrarse bajo suma y escalares. Un ejemplo breve: los puntos de un plano que pasa por el origen forman un subespacio de tres dimensiones; los de un plano que no pasa por el origen, no. Lo que suele costar es la abstracción, porque se aleja de los dibujos. Se conecta con las bases, el núcleo y la imagen, y con el producto tensorial.
 
-### B04-C22 — Independencia lineal y bases
+### B04-C12 — Independencia lineal y bases
 
 La pregunta es cuántos vectores hacen falta para describir un espacio sin repetir información. La idea central es que unos vectores son linealmente independientes si ninguno se puede escribir como combinación de los demás, y una base es un conjunto independiente que genera todo el espacio. El número de vectores de una base es la dimensión. Un ejemplo breve: en el plano, dos vectores no alineados forman una base; añadir un tercero ya lo hace dependiente. Lo que suele costar es que una misma cosa tiene muchas bases distintas y las coordenadas dependen de la elegida. Se conecta con el rango, el núcleo, las transformaciones lineales y la diagonalización, que busca la mejor base posible.
 
-### B04-C23 — Transformaciones lineales
+### B04-C13 — Transformaciones lineales
 
 La pregunta es qué funciones entre espacios respetan la estructura. La idea central es que una transformación lineal conserva sumas y multiplicaciones por escalares, y que toda transformación lineal entre espacios de dimensión finita se escribe como una matriz una vez elegidas las bases. Un ejemplo breve: girar el plano noventa grados es lineal; trasladarlo no lo es, porque el origen se movería. Lo que suele costar es la idea de que la matriz cambia al cambiar de base aunque la transformación sea la misma. Se conecta con las matrices, con el núcleo y la imagen, y con la diagonalización, que es precisamente una elección de base que hace sencilla la matriz.
 
-### B04-C24 — Núcleo e imagen
+### B04-C14 — Núcleo e imagen
 
 La pregunta es qué se pierde y qué se alcanza al aplicar una transformación. La idea central es que el núcleo reúne los vectores que la matriz manda al cero y la imagen reúne todos los resultados posibles. El teorema de rango y nulidad dice que la dimensión del espacio de partida es la suma de la dimensión del núcleo y la de la imagen. Un ejemplo breve: una matriz de 3 por 3 de rango 2 tiene un núcleo de dimensión 1, es decir, una recta de vectores que desaparecen. Lo que suele costar es distinguir en qué espacio vive cada subespacio. Se conecta con el rango, los sistemas y la existencia de soluciones, y con las inversas.
 
-### B04-C25 — Eliminación gaussiana
+### B04-C15 — Eliminación gaussiana
 
 La pregunta es cómo resolver un sistema de forma ordenada y mecánica. La idea central es usar operaciones de fila (intercambiar, multiplicar una fila por un número, restar un múltiplo de una fila a otra) para convertir el sistema en uno triangular y resolverlo de abajo hacia arriba. Un ejemplo breve: el sistema $2x + y - z = 8$, $-3x - y + 2z = -11$, $-2x + y + 2z = -3$ se reduce a una forma triangular y da $x = 2$, $y = 3$, $z = -1$. Lo que suele costar es la elección del pivote: dividir por un número muy pequeño amplifica los errores. Se conecta con el rango, la descomposición LU y las inversas.
 
-### B04-C26 — Matrices inversas y condicionamiento
+### B04-C16 — Matrices inversas y condicionamiento
 
 La pregunta es cuándo se puede deshacer una matriz y cuánto se puede fiar uno del resultado. La idea central es que la inversa existe solo si la matriz es cuadrada y su determinante no es cero, y que el número de condición mide cuánto se amplifican los errores al resolver un sistema. Un ejemplo breve: el sistema con filas $(1, 1)$ y $(1, 1{,}0001)$ tiene solución $(2, 0)$ para el segundo miembro $(2, 2)$, pero cambiando la segunda componente a $2{,}0001$ la solución salta a $(1, 1)$. Un cambio de una diezmilésima da un cambio de una unidad. Lo que suele costar es que casi nunca se debe calcular la inversa explícita. Se conecta con la eliminación, las normas inducidas y el error numérico.
 
-### B04-C27 — Proyecciones y mínimos cuadrados
+### B04-C17 — Proyecciones y mínimos cuadrados
 
 La pregunta es qué hacer cuando un sistema no tiene solución exacta, como ocurre con datos ruidosos. La idea central es buscar el vector del espacio de columnas más cercano al objetivo: es su proyección ortogonal, y el error queda perpendicular a todas las columnas. Esto lleva a las ecuaciones normales. Un ejemplo breve: para los cuatro puntos $(1, 2)$, $(2, 3)$, $(3, 5)$ y $(4, 4)$, la recta que minimiza la suma de errores al cuadrado es $y = 1{,}5 + 0{,}8x$, con suma de cuadrados de residuos igual a 1,8. Lo que suele costar es entender por qué se elevan al cuadrado los errores. Se conecta con la ortogonalidad, QR y la estadística de regresión.
 
-### B04-C28 — Gram-Schmidt y QR
+### B04-C18 — Gram-Schmidt y QR
 
 La pregunta es cómo fabricar una base perpendicular a partir de vectores cualesquiera. La idea central es tomar los vectores uno a uno y restar de cada uno su proyección sobre los anteriores; lo que queda es perpendicular a ellos. Luego se divide por la longitud. Un ejemplo breve: a partir de $(1, 1, 0)$ y $(1, 0, 1)$ se obtiene el primer vector unitario $(1, 1, 0)/\sqrt{2}$ y el segundo, tras restar la proyección, proporcional a $(1, -1, 2)$. Escrito en forma de matrices, el proceso da la factorización $A = QR$, con $Q$ de columnas ortonormales y $R$ triangular. Lo que suele costar es la inestabilidad numérica de la versión ingenua. Se conecta con mínimos cuadrados y con autovalores calculados numéricamente.
 
-### B04-C29 — Diagonalización
+### B04-C19 — Diagonalización
 
 La pregunta es si se puede elegir una base en la que la matriz sea tan simple como una diagonal. La idea central es que, si hay suficientes autovectores independientes, la matriz se escribe como $A = PDP^{-1}$, con $D$ diagonal y las columnas de $P$ siendo los autovectores. Elevar la matriz a una potencia pasa a ser trivial: basta elevar los números de la diagonal. Un ejemplo breve: para la matriz con filas $(2, 1)$ y $(1, 2)$, de autovalores 3 y 1, la quinta potencia tiene en la diagonal $(3^5 + 1)/2 = 122$ y fuera de ella $(3^5 - 1)/2 = 121$. Lo que suele costar es que no toda matriz es diagonalizable. Se conecta con autovalores, simétricas y sistemas que evolucionan en el tiempo.
 
-### B04-C30 — Matrices simétricas y espectrales
+### B04-C20 — Matrices simétricas y espectrales
 
 La pregunta es por qué las matrices simétricas son las más amables. La idea central es el teorema espectral: toda matriz simétrica real tiene autovalores reales y una base ortonormal de autovectores, de modo que se diagonaliza con una matriz ortogonal. Un ejemplo breve: la matriz con filas $(2, 1)$ y $(1, 2)$ tiene autovectores $(1, 1)$ y $(1, -1)$, que ya son perpendiculares. Lo que suele costar es el uso de la palabra «espectro», que designa simplemente el conjunto de autovalores. Las matrices de covarianza y las de adyacencia de grafos no dirigidos son simétricas. Se conecta con la SVD, las positivas semidefinidas y el análisis de componentes principales.
 
-### B04-C31 — Matrices positivas semidefinidas
+### B04-C21 — Matrices positivas semidefinidas
 
 La pregunta es qué matrices simétricas se comportan como un número no negativo. La idea central es que una matriz simétrica es positiva semidefinida si la expresión $x^T A x$ nunca es negativa, lo que equivale a que todos sus autovalores sean mayores o iguales que cero. Un ejemplo breve: la matriz con filas $(2, 1)$ y $(1, 2)$ tiene autovalores 3 y 1, así que cumple la condición; la de filas $(1, 2)$ y $(2, 1)$ tiene autovalores 3 y $-1$, así que no la cumple. Lo que suele costar es que mirar el signo de las entradas no basta. Las matrices de covarianza siempre son de este tipo. Se conecta con la SVD, la optimización convexa y la estadística.
 
-### B04-C32 — Números y espacios complejos
+### B04-C22 — Números y espacios complejos
 
 La pregunta es por qué hace falta usar números complejos en álgebra lineal. La idea central es que algunas matrices reales, como una rotación, tienen autovalores que solo existen si se admite la raíz de menos uno, y que los espacios complejos tienen un producto escalar propio, que conjuga uno de los factores para que la longitud siga siendo positiva. Un ejemplo breve: $(1 + 2i)(3 - i) = 5 + 5i$, y el módulo de $3 + 4i$ es 5. Lo que suele costar es recordar la conjugación al calcular productos escalares. Las matrices unitarias son el análogo complejo de las ortogonales. Se conecta con autovalores, diagonalización y, de manera esencial, con las amplitudes de la computación cuántica.
 
-### B04-C33 — Producto tensorial
+### B04-C23 — Producto tensorial
 
 La pregunta es cómo se describe un sistema formado por dos partes. La idea central es que el producto tensorial (o de Kronecker, en su versión de matrices) combina cada componente de un vector con cada componente del otro, de modo que las dimensiones se multiplican en lugar de sumarse. Un ejemplo breve: el producto de $(1, 2)$ y $(3, 4)$ es $(3, 4, 6, 8)$. Lo que suele costar es que no todo vector del espacio combinado es un producto de dos vectores; los que no lo son describen correlaciones o entrelazamiento. Se conecta con los espacios vectoriales, con las matrices y con los circuitos cuánticos, donde dos cúbits viven en un espacio de dimensión cuatro.
 
-### B04-C34 — Descomposición LU
+### B04-C24 — Descomposición LU
 
 La pregunta es cómo reutilizar el trabajo de la eliminación cuando hay que resolver muchos sistemas con la misma matriz. La idea central es escribir $A = LU$, con $L$ triangular inferior y $U$ triangular superior. Resolver $Ax = b$ se reduce a dos pasos triangulares, que son muy baratos. Un ejemplo breve: la matriz con filas $(2, 1)$ y $(6, 5)$ se factoriza con $L$ de filas $(1, 0)$ y $(3, 1)$, y $U$ de filas $(2, 1)$ y $(0, 2)$; el 3 es el multiplicador que se usó para eliminar. Lo que suele costar es que a veces hace falta permutar filas, lo que da $PA = LU$. Se conecta con la eliminación gaussiana, el determinante y el coste de los algoritmos.
 
-### B04-C35 — Normas inducidas y error numérico
+### B04-C25 — Normas inducidas y error numérico
 
 La pregunta es cómo medir lo que una matriz puede hacerle a un vector y cuánto error acarrea un cálculo con números aproximados. La idea central es que la norma inducida por una norma vectorial es el mayor estiramiento que la matriz produce, y que con ella se acota el número de condición. Un ejemplo breve: para la matriz con filas $(1, -2)$ y $(3, 4)$, la norma inducida por la norma 1 es la mayor suma de valores absolutos por columnas, que vale 6, y la inducida por la norma infinito es la mayor suma por filas, que vale 7. Lo que suele costar es distinguir norma inducida de la norma de Frobenius. Se conecta con las normas, el condicionamiento y la aritmética de coma flotante.
 
-### B04-C36 — Matrices dispersas
+### B04-C26 — Matrices dispersas
 
 La pregunta es cómo trabajar con matrices enormes cuando casi todas sus entradas son cero. La idea central es guardar solo las entradas distintas de cero, junto con su posición, y diseñar algoritmos que no toquen los ceros. Un ejemplo breve: una matriz de un millón de filas y columnas con diez entradas no nulas por fila ocuparía un billón de números en forma densa, pero solo unos diez millones en forma dispersa. Lo que suele costar es que operar con ellas puede crear entradas nuevas no nulas, y eso exige cuidado. Aparecen en grafos, redes y problemas físicos discretizados. Se conecta con la descomposición LU, los autovalores y la computación a gran escala.
 

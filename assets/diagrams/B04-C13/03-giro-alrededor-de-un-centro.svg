@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Giro alrededor de un centro en tres pasos</title>
+<desc>El punto p=(4,1) gira noventa grados alrededor de c=(2,1): se resta c, se gira en el origen y se suma c, con resultado (2,3).</desc>
+<rect x="0" y="0" width="1000" height="560" fill="#fbfaf7"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#1f2937" font-weight="bold">Girar alrededor de un centro: restar, girar, sumar</text>
+<line x1="70" y1="480" x2="600" y2="480" stroke="#6b7280" stroke-width="1.5"/>
+<line x1="120" y1="520" x2="120" y2="130" stroke="#6b7280" stroke-width="1.5"/>
+<circle cx="120" cy="480" r="5" fill="#1f2937"/>
+<text x="96" y="502" font-size="15" fill="#1f2937">0</text>
+<circle cx="280" cy="400" r="8" fill="#6b7280"/>
+<text x="296" y="396" font-size="16" fill="#1f2937" font-weight="bold">c</text>
+<circle cx="440" cy="400" r="8" fill="#1d4ed8"/>
+<text x="456" y="392" font-size="16" fill="#1d4ed8" font-weight="bold">p = (4, 1)</text>
+<circle cx="280" cy="480" r="8" fill="#b45309"/>
+<text x="296" y="506" font-size="16" fill="#b45309" font-weight="bold">(2, 0)</text>
+<circle cx="120" cy="320" r="8" fill="#b45309"/>
+<text x="136" y="326" font-size="16" fill="#b45309" font-weight="bold">(0, 2)</text>
+<circle cx="280" cy="240" r="8" fill="#15803d"/>
+<text x="296" y="236" font-size="16" fill="#15803d" font-weight="bold">q = (2, 3)</text>
+<line x1="440" y1="400" x2="288" y2="474" stroke="#1d4ed8" stroke-width="2.5" stroke-dasharray="7 5"/>
+<line x1="280" y1="480" x2="128" y2="326" stroke="#b45309" stroke-width="3"/>
+<line x1="120" y1="320" x2="272" y2="244" stroke="#15803d" stroke-width="2.5" stroke-dasharray="7 5"/>
+<rect x="640" y="130" width="330" height="290" rx="10" fill="#ffffff" stroke="#6b7280" stroke-width="1.5"/>
+<text x="805" y="168" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="bold">Tres pasos</text>
+<text x="805" y="208" font-size="15" text-anchor="middle" fill="#1d4ed8">1. Restar c: (4,1) − (2,1) = (2,0)</text>
+<text x="805" y="248" font-size="15" text-anchor="middle" fill="#b45309">2. Girar 90°: (2,0) pasa a (0,2)</text>
+<text x="805" y="288" font-size="15" text-anchor="middle" fill="#15803d">3. Sumar c: (0,2) + (2,1) = (2,3)</text>
+<text x="805" y="336" font-size="16" text-anchor="middle" fill="#1f2937">Resultado: x → R(x − c) + c</text>
+<text x="805" y="372" font-size="16" text-anchor="middle" fill="#6b7280">Es afín, no lineal.</text>
+<text x="805" y="396" font-size="16" text-anchor="middle" fill="#6b7280">El centro c queda fijo.</text>
+</svg>

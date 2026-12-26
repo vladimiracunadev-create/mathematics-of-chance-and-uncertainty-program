@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="Arial, Helvetica, sans-serif">
+<title>El rango numérico depende del umbral elegido</title>
+<desc>Eje logarítmico con el segundo valor singular de cuatro matrices de 2 por 2 y un umbral de 10 elevado a menos 6: las que quedan por debajo cuentan como rango 1 y las que quedan por encima, como rango 2.</desc>
+<rect x="0" y="0" width="1000" height="560" fill="#fbfaf7"/>
+<text x="500" y="40" font-size="24" fill="#1f2937" text-anchor="middle" font-weight="bold">Rango numérico: ¿qué se considera cero?</text>
+<text x="500" y="72" font-size="16" fill="#4b5563" text-anchor="middle">Segundo valor singular de cada matriz en un eje logarítmico</text>
+<line x1="100" y1="300" x2="900" y2="300" stroke="#374151" stroke-width="2"/>
+<line x1="100" y1="292" x2="100" y2="308" stroke="#374151" stroke-width="2"/>
+<line x1="300" y1="292" x2="300" y2="308" stroke="#374151" stroke-width="2"/>
+<line x1="500" y1="292" x2="500" y2="308" stroke="#374151" stroke-width="2"/>
+<line x1="700" y1="292" x2="700" y2="308" stroke="#374151" stroke-width="2"/>
+<line x1="900" y1="292" x2="900" y2="308" stroke="#374151" stroke-width="2"/>
+<text x="100" y="334" font-size="14" fill="#374151" text-anchor="middle">10⁻⁸</text>
+<text x="300" y="334" font-size="14" fill="#374151" text-anchor="middle">10⁻⁶</text>
+<text x="500" y="334" font-size="14" fill="#374151" text-anchor="middle">10⁻⁴</text>
+<text x="700" y="334" font-size="14" fill="#374151" text-anchor="middle">10⁻²</text>
+<text x="900" y="334" font-size="14" fill="#374151" text-anchor="middle">1</text>
+<line x1="300" y1="150" x2="300" y2="290" stroke="#b91c1c" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="300" y="138" font-size="16" fill="#b91c1c" text-anchor="middle" font-weight="bold">umbral elegido: 10⁻⁶</text>
+<circle cx="100" cy="300" r="9" fill="#1f5fbf"/>
+<text x="100" y="262" font-size="16" fill="#1f5fbf" text-anchor="start" font-weight="bold">A: 0</text>
+<circle cx="270" cy="300" r="9" fill="#1f5fbf"/>
+<text x="250" y="262" font-size="16" fill="#1f5fbf" text-anchor="end" font-weight="bold">B: 5·10⁻⁷</text>
+<circle cx="570" cy="300" r="9" fill="#b45309"/>
+<text x="570" y="262" font-size="16" fill="#b45309" text-anchor="middle" font-weight="bold">C: 5·10⁻³</text>
+<circle cx="758" cy="300" r="9" fill="#b45309"/>
+<text x="758" y="370" font-size="16" fill="#b45309" text-anchor="middle" font-weight="bold">D: 0,38</text>
+<rect x="60" y="410" width="880" height="110" fill="#ffffff" stroke="#9ca3af" stroke-width="2"/>
+<text x="80" y="440" font-size="16" fill="#1f2937">Filas de cada matriz: A = (1 1 | 1 1), B = (1 1 | 1 1,000001), C = (1 1 | 1 1,01), D = (1 1 | 1 2).</text>
+<text x="80" y="470" font-size="16" fill="#1f2937">Con el umbral 10⁻⁶, A y B cuentan como rango 1; C y D, como rango 2.</text>
+<text x="80" y="500" font-size="16" fill="#1f2937">En aritmética exacta, B, C y D tienen rango 2 y solo A tiene rango 1.</text>
+</svg>

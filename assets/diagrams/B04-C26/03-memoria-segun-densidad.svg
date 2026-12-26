@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif" fill="#1f2937"><title>Memoria de CSR frente a la matriz densa según la densidad</title><desc>Gráfica de la memoria que ocupa CSR dividida por la que ocupa la matriz densa, en función de la fracción de entradas no nulas. Con valores de 8 bytes e índices de 4, las dos memorias se igualan en una densidad cercana a dos tercios.</desc><rect width="1000" height="560" fill="#fbfbf9"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#1f2937" font-weight="bold">CSR ahorra memoria hasta que la matriz se llena</text>
+<line x1="120" y1="460" x2="880" y2="460" stroke="#1f2937" stroke-width="2"/>
+<line x1="120" y1="460" x2="120" y2="110" stroke="#1f2937" stroke-width="2"/>
+<line x1="120" y1="233" x2="880" y2="233" stroke="#b45309" stroke-width="2" stroke-dasharray="8 6"/>
+<line x1="120" y1="460" x2="880" y2="120" stroke="#1d4ed8" stroke-width="3"/>
+<circle cx="627" cy="233" r="7" fill="#dc2626"/>
+<line x1="627" y1="233" x2="627" y2="460" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="4 4"/>
+<text x="120" y="490" font-size="16" text-anchor="middle" fill="#1f2937">0</text>
+<text x="310" y="490" font-size="16" text-anchor="middle" fill="#1f2937">0,25</text>
+<text x="500" y="490" font-size="16" text-anchor="middle" fill="#1f2937">0,5</text>
+<text x="690" y="490" font-size="16" text-anchor="middle" fill="#1f2937">0,75</text>
+<text x="880" y="490" font-size="16" text-anchor="middle" fill="#1f2937">1</text>
+<text x="500" y="525" font-size="18" text-anchor="middle" fill="#1f2937">densidad: fracción de entradas distintas de cero</text>
+<text x="105" y="466" font-size="16" text-anchor="end" fill="#1f2937">0</text>
+<text x="105" y="239" font-size="16" text-anchor="end" fill="#1f2937">1</text>
+<text x="105" y="126" font-size="16" text-anchor="end" fill="#1f2937">1,5</text>
+<text x="130" y="100" font-size="16" fill="#1f2937">memoria de CSR dividida por la memoria densa</text>
+<text x="160" y="215" font-size="17" fill="#b45309">densa = 1</text>
+<text x="150" y="300" font-size="17" fill="#1d4ed8">CSR crece en línea recta</text>
+<text x="650" y="360" font-size="17" fill="#dc2626">cruce cerca de 2/3</text>
+</svg>

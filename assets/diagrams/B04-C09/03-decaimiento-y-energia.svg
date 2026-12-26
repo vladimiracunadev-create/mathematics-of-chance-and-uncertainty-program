@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="Arial, Helvetica, sans-serif">
+<title>Valores singulares y energía acumulada de una matriz ficticia</title>
+<desc>Barras con cinco valores singulares que decaen deprisa y una línea con la energía acumulada, que supera el 98 % con solo dos capas.</desc>
+<rect x="0" y="0" width="1000" height="560" fill="#fbfaf7"/>
+<text x="500" y="40" font-size="24" fill="#1f2937" text-anchor="middle" font-weight="bold">Cuántas capas hacen falta</text>
+<text x="500" y="72" font-size="16" fill="#4b5563" text-anchor="middle">Matriz ficticia con valores singulares 10, 4, 1, 0,5 y 0,2; energía = suma de cuadrados</text>
+<line x1="120" y1="440" x2="820" y2="440" stroke="#9ca3af" stroke-width="2"/>
+<line x1="120" y1="110" x2="820" y2="110" stroke="#166534" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="860" y="116" font-size="16" fill="#166534" text-anchor="middle" font-weight="bold">100 %</text>
+<rect x="155" y="140" width="70" height="300" fill="#1f5fbf"/>
+<rect x="295" y="320" width="70" height="120" fill="#1f5fbf"/>
+<rect x="435" y="410" width="70" height="30" fill="#1f5fbf"/>
+<rect x="575" y="425" width="70" height="15" fill="#1f5fbf"/>
+<rect x="715" y="434" width="70" height="6" fill="#1f5fbf"/>
+<text x="190" y="132" font-size="16" fill="#1f5fbf" text-anchor="middle" font-weight="bold">10</text>
+<text x="330" y="312" font-size="16" fill="#1f5fbf" text-anchor="middle" font-weight="bold">4</text>
+<text x="470" y="402" font-size="16" fill="#1f5fbf" text-anchor="middle" font-weight="bold">1</text>
+<text x="610" y="417" font-size="16" fill="#1f5fbf" text-anchor="middle" font-weight="bold">0,5</text>
+<text x="750" y="426" font-size="16" fill="#1f5fbf" text-anchor="middle" font-weight="bold">0,2</text>
+<polyline points="190,353 330,128.7 470,115.4 610,110.6 750,110" fill="none" stroke="#b45309" stroke-width="4"/>
+<circle cx="190" cy="353" r="7" fill="#b45309"/>
+<circle cx="330" cy="128.7" r="7" fill="#b45309"/>
+<circle cx="470" cy="115.4" r="7" fill="#b45309"/>
+<circle cx="610" cy="110.6" r="7" fill="#b45309"/>
+<circle cx="750" cy="110" r="7" fill="#b45309"/>
+<text x="190" y="468" font-size="16" fill="#374151" text-anchor="middle">σ₁</text>
+<text x="330" y="468" font-size="16" fill="#374151" text-anchor="middle">σ₂</text>
+<text x="470" y="468" font-size="16" fill="#374151" text-anchor="middle">σ₃</text>
+<text x="610" y="468" font-size="16" fill="#374151" text-anchor="middle">σ₄</text>
+<text x="750" y="468" font-size="16" fill="#374151" text-anchor="middle">σ₅</text>
+<text x="190" y="496" font-size="16" fill="#b45309" text-anchor="middle">85,3 %</text>
+<text x="330" y="496" font-size="16" fill="#b45309" text-anchor="middle">98,9 %</text>
+<text x="470" y="496" font-size="16" fill="#b45309" text-anchor="middle">99,8 %</text>
+<text x="610" y="496" font-size="16" fill="#b45309" text-anchor="middle">99,97 %</text>
+<text x="750" y="496" font-size="16" fill="#b45309" text-anchor="middle">100 %</text>
+<text x="500" y="535" font-size="16" fill="#4b5563" text-anchor="middle">Azul: valor singular. Ocre: energía acumulada con las primeras k capas.</text>
+</svg>

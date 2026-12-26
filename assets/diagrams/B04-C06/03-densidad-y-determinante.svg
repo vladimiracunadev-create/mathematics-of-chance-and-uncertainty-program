@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="Arial, Helvetica, sans-serif">
+<title>El determinante reparte la probabilidad: densidad dividida entre el factor de área</title>
+<desc>Un punto uniforme en el cuadrado unidad se transforma con una matriz de determinante 5 en un punto uniforme sobre un paralelogramo de área 5, donde la densidad baja de 1 a 0,2 y la probabilidad total sigue siendo 1.</desc>
+<rect x="0" y="0" width="1000" height="560" fill="#fbfaf7"/>
+<text x="500" y="40" font-size="24" fill="#1f2937" text-anchor="middle" font-weight="bold">Probabilidad y determinante</text>
+<text x="500" y="72" font-size="16" fill="#4b5563" text-anchor="middle">Un punto al azar en el cuadrado unidad se transforma con A = (3 1 | 1 2), de determinante 5</text>
+<rect x="120" y="380" width="60" height="60" fill="#bfdbfe" stroke="#1f5fbf" stroke-width="3"/>
+<text x="150" y="416" font-size="18" fill="#1f2937" text-anchor="middle">1</text>
+<text x="150" y="462" font-size="16" fill="#1f5fbf" text-anchor="middle" font-weight="bold">densidad 1</text>
+<text x="150" y="480" font-size="16" fill="#1f2937" text-anchor="middle">área 1</text>
+<line x1="290" y1="370" x2="410" y2="370" stroke="#374151" stroke-width="3"/>
+<polygon points="420,370 404,362 404,378" fill="#374151"/>
+<text x="350" y="350" font-size="16" fill="#374151" text-anchor="middle">x ↦ A·x</text>
+<text x="350" y="400" font-size="16" fill="#374151" text-anchor="middle">det A = 5</text>
+<polygon points="520,440 700,380 760,260 580,320" fill="#fde68a" stroke="#b45309" stroke-width="3"/>
+<text x="640" y="370" font-size="18" fill="#1f2937" text-anchor="middle">1/5</text>
+<text x="640" y="470" font-size="16" fill="#b45309" text-anchor="middle" font-weight="bold">densidad 0,2</text>
+<text x="640" y="500" font-size="16" fill="#1f2937" text-anchor="middle">área 5</text>
+<text x="800" y="200" font-size="16" fill="#166534" text-anchor="start">Probabilidad total</text>
+<text x="800" y="226" font-size="16" fill="#166534" text-anchor="start">1 × 1 = 5 × 0,2 = 1</text>
+<text x="500" y="540" font-size="16" fill="#4b5563" text-anchor="middle">La densidad se divide entre |det A|; la probabilidad total no cambia.</text>
+</svg>

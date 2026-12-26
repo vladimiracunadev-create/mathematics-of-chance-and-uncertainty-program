@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="Arial, Helvetica, sans-serif">
+<title>Una matriz de transición mueve probabilidades de un día al siguiente</title>
+<desc>Dos estados, seco y lluvioso, con flechas de probabilidad, la matriz columna-estocástica asociada y la evolución del vector de probabilidades durante tres días.</desc>
+<rect x="0" y="0" width="1000" height="560" fill="#fbfaf7"/>
+<text x="500" y="40" font-size="24" fill="#1f2937" text-anchor="middle" font-weight="bold">Un día después: x(n+1) = M · x(n)</text>
+<circle cx="170" cy="230" r="60" fill="#dbeafe" stroke="#1f5fbf" stroke-width="3"/>
+<circle cx="470" cy="230" r="60" fill="#fde68a" stroke="#b45309" stroke-width="3"/>
+<text x="170" y="236" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="bold">Seco</text>
+<text x="470" y="236" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="bold">Lluvia</text>
+<path d="M 230 205 L 405 205" stroke="#1f5fbf" stroke-width="3" fill="none"/>
+<polygon points="410,205 396,198 396,212" fill="#1f5fbf"/>
+<path d="M 410 255 L 235 255" stroke="#b45309" stroke-width="3" fill="none"/>
+<polygon points="230,255 244,248 244,262" fill="#b45309"/>
+<text x="320" y="190" font-size="16" fill="#1f5fbf" text-anchor="middle">0,2</text>
+<text x="320" y="285" font-size="16" fill="#b45309" text-anchor="middle">0,4</text>
+<path d="M 130 175 C 100 110 240 110 210 175" stroke="#1f5fbf" stroke-width="3" fill="none"/>
+<polygon points="210,177 202,164 216,164" fill="#1f5fbf"/>
+<text x="170" y="112" font-size="16" fill="#1f5fbf" text-anchor="middle">0,8</text>
+<path d="M 430 175 C 400 110 540 110 510 175" stroke="#b45309" stroke-width="3" fill="none"/>
+<polygon points="510,177 502,164 516,164" fill="#b45309"/>
+<text x="470" y="112" font-size="16" fill="#b45309" text-anchor="middle">0,6</text>
+<rect x="590" y="110" width="360" height="150" fill="#ffffff" stroke="#9ca3af" stroke-width="2"/>
+<text x="770" y="145" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="bold">Matriz M (columnas suman 1)</text>
+<text x="660" y="190" font-size="18" fill="#1f2937" text-anchor="middle">0,8</text>
+<text x="780" y="190" font-size="18" fill="#1f2937" text-anchor="middle">0,4</text>
+<text x="660" y="230" font-size="18" fill="#1f2937" text-anchor="middle">0,2</text>
+<text x="780" y="230" font-size="18" fill="#1f2937" text-anchor="middle">0,6</text>
+<text x="880" y="190" font-size="14" fill="#4b5563" text-anchor="middle">fila: seco</text>
+<text x="880" y="230" font-size="14" fill="#4b5563" text-anchor="middle">fila: lluvia</text>
+<rect x="60" y="340" width="880" height="170" fill="#ffffff" stroke="#9ca3af" stroke-width="2"/>
+<text x="500" y="372" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="bold">Probabilidad de día seco (azul) y de lluvia (ocre) si hoy es seco</text>
+<rect x="110" y="400" width="110" height="26" fill="#1f5fbf"/>
+<rect x="220" y="400" width="0" height="26" fill="#b45309"/>
+<text x="130" y="448" font-size="14" fill="#1f2937">día 0: 1,00 seco · 0,00 lluvia</text>
+<rect x="110" y="456" width="88" height="22" fill="#1f5fbf"/>
+<rect x="198" y="456" width="22" height="22" fill="#b45309"/>
+<text x="240" y="473" font-size="14" fill="#1f2937">día 1: 0,80 seco · 0,20 lluvia</text>
+<rect x="540" y="400" width="79" height="22" fill="#1f5fbf"/>
+<rect x="619" y="400" width="31" height="22" fill="#b45309"/>
+<text x="670" y="417" font-size="14" fill="#1f2937">día 2: 0,72 seco · 0,28 lluvia</text>
+<rect x="540" y="456" width="76" height="22" fill="#1f5fbf"/>
+<rect x="616" y="456" width="34" height="22" fill="#b45309"/>
+<text x="670" y="473" font-size="14" fill="#1f2937">día 3: 0,69 seco · 0,31 lluvia</text>
+<text x="500" y="500" font-size="14" fill="#4b5563" text-anchor="middle">Límite: 2/3 seco y 1/3 lluvia</text>
+</svg>
