@@ -54,7 +54,7 @@ Encabezado `# ID | Título`, estado, resultados de aprendizaje, motivación, def
 
 | Criterio | Mínimo |
 |---|---|
-| Prosa pedagógica original | 5.000 caracteres como mínimo (no cuentan código, fórmulas, tablas, bibliografía ni relleno) |
+| Prosa pedagógica original | 5.000 palabras como mínimo (no cuentan código, fórmulas, tablas, bibliografía ni relleno) |
 | Diagramas | 3 SVG originales y distintos, accesibles |
 | Ejercicios | 5 resueltos, con verificación |
 | Referencias | 3 pertinentes y reales (o excepción documentada) |

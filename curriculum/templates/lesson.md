@@ -15,4 +15,4 @@ Licencia de contenido original nuevo: CC BY-NC-SA 4.0; código: MIT; fuentes y r
 ## Glosario bilingüe
 ## Referencias
 
-Requisitos: 5000 caracteres de prosa como mínimo, 2 SVG pertinentes con explicación, 3 fuentes, 3 ejercicios resueltos, revisión independiente. Los encabezados son orientación, no contenido de enseñanza.
+Requisitos: 5000 palabras de prosa como mínimo, 3 SVG pertinentes con explicación, 3 fuentes, 5 ejercicios resueltos, revisión independiente. Los encabezados son orientación, no contenido de enseñanza.

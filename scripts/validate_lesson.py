@@ -1,8 +1,8 @@
 """Validador estricto de clases desarrolladas (estándar de docs/pedagogy.md).
 
-Comprueba: >=5000 caracteres de prosa pedagógica, >=2 SVG originales distintos
-y seguros, >=3 ejercicios resueltos, >=3 referencias, secciones mínimas,
-licencia, duplicación y (opcional)
+Comprueba: >=5000 palabras válidas, >=3 SVG originales distintos y seguros,
+>=5 ejercicios resueltos, >=3 referencias, secciones mínimas, licencia,
+duplicación y (opcional)
 ejecución del código Python. No certifica exactitud ni sustituye la revisión humana.
 """
 import argparse, hashlib, json, re, subprocess, sys, tempfile
@@ -13,7 +13,9 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 from scripts.audit_curriculum import count_words, prose  # noqa: E402
 
-MIN_CHARS, MIN_SVG, MIN_EX, MIN_REF = 5000, 2, 3, 3
+MIN_WORDS, MIN_SVG, MIN_EX, MIN_REF = 5000, 3, 5, 3
+# Clases breves ya publicadas que todavía no cumplen el estándar. No se admiten nuevas.
+PENDING = set(json.loads((ROOT / 'curriculum/pendientes-ampliacion.json').read_text(encoding='utf-8')))
 SECTIONS = ('Resultados de aprendizaje', 'Errores frecuentes', 'Referencias')
 CHROME = r'(?s)<!-- (cabecera|figura|pie):inicio -->.*?<!-- \1:fin -->'
 FORBIDDEN_TAGS = {'script', 'foreignobject', 'iframe', 'object', 'embed'}
@@ -74,8 +76,12 @@ def validate(path, root=ROOT, run=False):
     body = re.sub(CHROME, '', text)
     words = count_words(body)
     chars = len(' '.join(prose(body).split()))
-    if chars < MIN_CHARS:
-        errors.append(f'caracteres de prosa {chars} < {MIN_CHARS}')
+    short = path.stem in PENDING
+    min_svg, min_ex = (2, 3) if short else (MIN_SVG, MIN_EX)
+    if short and chars < 5000:
+        errors.append(f'caracteres de prosa {chars} < 5000')
+    elif not short and words < MIN_WORDS:
+        errors.append(f'palabras válidas {words} < {MIN_WORDS}')
     for s in SECTIONS:
         if not re.search(rf'(?m)^## .*{s}', body):
             errors.append(f'falta la sección «{s}»')
@@ -88,12 +94,12 @@ def validate(path, root=ROOT, run=False):
         else:
             svgs.append(p)
             errors += check_svg(p)
-    if len({hashlib.sha256(p.read_bytes()).hexdigest() for p in svgs}) < MIN_SVG:
-        errors.append(f'menos de {MIN_SVG} SVG distintos')
+    if len({hashlib.sha256(p.read_bytes()).hexdigest() for p in svgs}) < min_svg:
+        errors.append(f'menos de {min_svg} SVG distintos')
     sections = re.split(r'(?m)^### Ejercicio \d+', text)[1:]
     solved = [s for s in sections if re.search(r'\*\*Soluci[óo]n', s) and re.search(r'\*\*Verificaci[óo]n', s)]
-    if len(solved) < MIN_EX:
-        errors.append(f'ejercicios resueltos {len(solved)} < {MIN_EX}')
+    if len(solved) < min_ex:
+        errors.append(f'ejercicios resueltos {len(solved)} < {min_ex}')
     m = re.search(r'(?ms)^## Referencias\s*\n(.*?)(?=^## |\Z)', text)
     nref = len(re.findall(r'(?m)^- ', m.group(1))) if m else 0
     if nref < MIN_REF:

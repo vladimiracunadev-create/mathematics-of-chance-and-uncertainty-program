@@ -32,7 +32,7 @@ Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). E
 - **Clases desarrolladas: los bloques B01 a B10 completos** (231 clases), con 2 SVG, ejercicios resueltos, laboratorio en Python y referencias cada una; sin revisión humana independiente.
 - **Bloque B02 con sus 21 clases desarrolladas** (41 en total), con 2 SVG, ejercicios resueltos, laboratorio en Python y referencias cada una; sin revisión humana independiente.
 - **Bloque B01 con sus 20 clases desarrolladas**: 15 clases nuevas, cada una con 2 SVG, ejercicios resueltos, laboratorio en Python y referencias; sin revisión humana independiente.
-- **Estándar de clase ajustado**: al menos 5.000 caracteres de prosa, 2 SVG y 3 ejercicios; las clases tienen navegación anterior/siguiente.
+- **Estándar de clase**: al menos 5.000 palabras de prosa, 3 SVG y 5 ejercicios. 226 clases ya publicadas son versiones breves pendientes de ampliar.
 - **Guía de estudio de los 108 bloques** (`curriculum/Bxx/README.md`): más de 5.000 palabras cada una (983.839 en total; la menor tiene 5.644), 2 SVG originales por bloque, ejemplos con cifras comprobadas, glosario bilingüe y autoevaluación (`AUTOEVALUACION.md`, al menos 10 preguntas con respuesta). Validadas con `scripts/validate_block.py`; sin revisión humana independiente.
 - **Navegación entre bloques** (anterior · todos los bloques · README principal · siguiente) e índice de los 108 bloques en el README principal.
 - `docs/guia-redaccion-bloque.md`, `scripts/validate_block.py`, `scripts/build_block_readmes.py`, `tests/test_validate_block.py` y un paso nuevo del CI que valida los bloques.

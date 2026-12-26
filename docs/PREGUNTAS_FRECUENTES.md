@@ -42,7 +42,7 @@ Pocas, y se dice con honestidad: consulta el [estado](status.md). Las demás son
 **¿Las clases están revisadas por expertos?**
 No todavía. El estado «desarrollada» significa que pasó un validador automático; la revisión independiente humana está pendiente.
 
-**¿Por qué una clase tiene un mínimo de 5.000 caracteres?**
+**¿Por qué una clase tiene un mínimo de 5.000 palabras?**
 Para obligar a explicar con profundidad. Es un piso, no una medida de calidad, y no se cuenta relleno, código ni tablas.
 
 ## 💻 Técnicas

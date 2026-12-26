@@ -5,7 +5,7 @@ from scripts.validate_lesson import validate, check_svg, duplication_ratio
 GOOD_SVG = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 10 10"><title>t</title><desc>d</desc><rect width="%d" height="5"/></svg>'
 
 
-def make(tmp, words=1500, svgs=2, exercises=3, refs=3, lic=True, bad_svg=None):
+def make(tmp, words=6500, svgs=3, exercises=5, refs=3, lic=True, bad_svg=None):
     tmp = Path(tmp)
     (tmp / 'a').mkdir(exist_ok=True)
     body = ' '.join(f'Concepto{i} explica una idea distinta sobre el tema {i}.' for i in range(words // 9 + 1))
@@ -33,10 +33,10 @@ class ValidateLesson(unittest.TestCase):
         self.assertEqual(self.run_case(), [])
 
     def test_short(self):
-        self.assertTrue(any('caracteres' in e for e in self.run_case(words=100)))
+        self.assertTrue(any('palabras' in e for e in self.run_case(words=3000)))
 
     def test_missing_svgs(self):
-        self.assertTrue(any('SVG' in e for e in self.run_case(svgs=1)))
+        self.assertTrue(any('SVG' in e for e in self.run_case(svgs=2)))
 
     def test_invalid_svg(self):
         self.assertTrue(any('SVG inválido' in e for e in self.run_case(bad_svg='<svg')))
@@ -46,13 +46,18 @@ class ValidateLesson(unittest.TestCase):
         self.assertTrue(any('prohibida' in e for e in self.run_case(bad_svg=bad)))
 
     def test_exercises_refs_license(self):
-        self.assertTrue(any('ejercicios' in e for e in self.run_case(exercises=2)))
+        self.assertTrue(any('ejercicios' in e for e in self.run_case(exercises=4)))
         self.assertTrue(any('referencias' in e for e in self.run_case(refs=2)))
         self.assertTrue(any('licencia' in e for e in self.run_case(lic=False)))
 
     def test_comparisons_are_not_stripped_as_html(self):
         from scripts.audit_curriculum import count_words
         self.assertEqual(count_words('si a < b\nentonces esto cuenta\ny c > d'), 9)
+
+    def test_pending_list_only_shrinks(self):
+        from scripts.validate_lesson import PENDING
+        self.assertLessEqual(len(PENDING), 226)
+        self.assertFalse([i for i in PENDING if i >= 'B11'])
 
     def test_duplication(self):
         s = 'Esta oración larga se repite de forma artificial muchas veces. '
