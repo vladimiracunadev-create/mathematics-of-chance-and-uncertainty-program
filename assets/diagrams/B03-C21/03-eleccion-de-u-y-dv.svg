@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif" role="img">
+<title>Dos elecciones de u y dv para la integral de x por e elevado a x</title>
+<desc>Dos columnas comparan elegir u igual a x, que simplifica la integral restante, con elegir u igual a e elevado a x, que la empeora porque aparece x al cuadrado.</desc>
+<rect x="0" y="0" width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="44" font-size="24" text-anchor="middle" fill="#1f2937" font-weight="bold">Misma integral, dos elecciones: ∫ x·eˣ dx</text>
+<rect x="50" y="80" width="430" height="420" rx="12" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="70" y="120" font-size="22" fill="#15803d" font-weight="bold">Elección buena</text>
+<text x="70" y="170" font-size="18" fill="#1f2937">u = x          dv = eˣ dx</text>
+<text x="70" y="210" font-size="18" fill="#1f2937">du = dx        v = eˣ</text>
+<text x="70" y="270" font-size="18" fill="#1f2937">∫ x·eˣ dx = x·eˣ − ∫ eˣ dx</text>
+<text x="70" y="320" font-size="18" fill="#1f2937">La integral que queda es inmediata.</text>
+<text x="70" y="360" font-size="18" fill="#1f2937">Derivar x lo baja de grado: x pasa a 1.</text>
+<text x="70" y="430" font-size="20" fill="#15803d" font-weight="bold">Resultado: (x − 1)·eˣ + C</text>
+<text x="70" y="470" font-size="16" fill="#1f2937">Entre 0 y 1 vale 1.</text>
+<rect x="520" y="80" width="430" height="420" rx="12" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+<text x="540" y="120" font-size="22" fill="#b91c1c" font-weight="bold">Elección que empeora</text>
+<text x="540" y="170" font-size="18" fill="#1f2937">u = eˣ         dv = x dx</text>
+<text x="540" y="210" font-size="18" fill="#1f2937">du = eˣ dx     v = x²/2</text>
+<text x="540" y="270" font-size="18" fill="#1f2937">∫ x·eˣ dx = x²·eˣ/2 − ∫ x²·eˣ/2 dx</text>
+<text x="540" y="320" font-size="18" fill="#1f2937">La integral que queda es peor:</text>
+<text x="540" y="360" font-size="18" fill="#1f2937">el grado de x subió de 1 a 2.</text>
+<text x="540" y="430" font-size="20" fill="#b91c1c" font-weight="bold">Señal: cambiar la elección</text>
+<text x="540" y="470" font-size="16" fill="#1f2937">Si el grado sube, se invierten u y dv.</text>
+</svg>

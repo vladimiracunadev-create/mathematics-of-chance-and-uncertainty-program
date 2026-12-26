@@ -113,33 +113,33 @@ En la parte izquierda, la secante naranja une los puntos de abscisa 0,5 y 1, y t
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
 | [B03-C01 — Dominio](B03-C01.md) | ✅ desarrollada | B02 |
-| [B03-C03 — Composición](B03-C03.md) | ✅ desarrollada | B02 |
-| [B03-C05 — Inversa](B03-C05.md) | ✅ desarrollada | B02 |
-| [B03-C07 — Límites](B03-C07.md) | ✅ desarrollada | B02 |
-| [B03-C09 — Continuidad](B03-C09.md) | ✅ desarrollada | B02 |
-| [B03-C11 — Derivada](B03-C11.md) | ✅ desarrollada | B02 |
-| [B03-C13 — Integral](B03-C13.md) | ✅ desarrollada | B02 |
-| [B03-C15 — Series](B03-C15.md) | ✅ desarrollada | B02 |
-| [B03-C17 — Taylor](B03-C17.md) | ✅ desarrollada | B02 |
-| [B03-C19 — Optimización univariada](B03-C19.md) | ✅ desarrollada | B02 |
-| [B03-C21 — Gráficas y transformaciones](B03-C21.md) | ✅ desarrollada | B02 |
-| [B03-C22 — Sucesiones y límites de sucesiones](B03-C22.md) | ✅ desarrollada | B02 |
-| [B03-C23 — Límites laterales e infinitos](B03-C23.md) | ✅ desarrollada | B02 |
-| [B03-C24 — Teorema del valor intermedio](B03-C24.md) | ✅ desarrollada | B02 |
-| [B03-C25 — Reglas de derivación y cadena](B03-C25.md) | ✅ desarrollada | B02 |
-| [B03-C26 — Derivación implícita](B03-C26.md) | ✅ desarrollada | B02 |
-| [B03-C27 — Teorema del valor medio](B03-C27.md) | ✅ desarrollada | B02 |
-| [B03-C28 — Extremos y concavidad](B03-C28.md) | ✅ desarrollada | B02 |
-| [B03-C29 — Integral de Riemann](B03-C29.md) | ✅ desarrollada | B02 |
-| [B03-C30 — Teorema fundamental del cálculo](B03-C30.md) | ✅ desarrollada | B02 |
-| [B03-C31 — Integración por sustitución y partes](B03-C31.md) | ✅ desarrollada | B02 |
-| [B03-C32 — Integrales impropias](B03-C32.md) | ✅ desarrollada | B02 |
-| [B03-C33 — Series de potencias y radio de convergencia](B03-C33.md) | ✅ desarrollada | B02 |
-| [B03-C34 — Funciones multivariables](B03-C34.md) | ✅ desarrollada | B02 |
-| [B03-C35 — Derivadas parciales y gradiente](B03-C35.md) | ✅ desarrollada | B02 |
-| [B03-C36 — Hessiano y aproximación local](B03-C36.md) | ✅ desarrollada | B02 |
-| [B03-C37 — Integración múltiple](B03-C37.md) | ✅ desarrollada | B02 |
-| [B03-C38 — Jacobianos y cambios de variables](B03-C38.md) | ✅ desarrollada | B02 |
+| [B03-C02 — Composición](B03-C02.md) | ✅ desarrollada | B02 |
+| [B03-C03 — Inversa](B03-C03.md) | ✅ desarrollada | B02 |
+| [B03-C04 — Límites](B03-C04.md) | ✅ desarrollada | B02 |
+| [B03-C05 — Continuidad](B03-C05.md) | ✅ desarrollada | B02 |
+| [B03-C06 — Derivada](B03-C06.md) | ✅ desarrollada | B02 |
+| [B03-C07 — Integral](B03-C07.md) | ✅ desarrollada | B02 |
+| [B03-C08 — Series](B03-C08.md) | ✅ desarrollada | B02 |
+| [B03-C09 — Taylor](B03-C09.md) | ✅ desarrollada | B02 |
+| [B03-C10 — Optimización univariada](B03-C10.md) | ✅ desarrollada | B02 |
+| [B03-C11 — Gráficas y transformaciones](B03-C11.md) | ✅ desarrollada | B02 |
+| [B03-C12 — Sucesiones y límites de sucesiones](B03-C12.md) | ✅ desarrollada | B02 |
+| [B03-C13 — Límites laterales e infinitos](B03-C13.md) | ✅ desarrollada | B02 |
+| [B03-C14 — Teorema del valor intermedio](B03-C14.md) | ✅ desarrollada | B02 |
+| [B03-C15 — Reglas de derivación y cadena](B03-C15.md) | ✅ desarrollada | B02 |
+| [B03-C16 — Derivación implícita](B03-C16.md) | ✅ desarrollada | B02 |
+| [B03-C17 — Teorema del valor medio](B03-C17.md) | ✅ desarrollada | B02 |
+| [B03-C18 — Extremos y concavidad](B03-C18.md) | ✅ desarrollada | B02 |
+| [B03-C19 — Integral de Riemann](B03-C19.md) | ✅ desarrollada | B02 |
+| [B03-C20 — Teorema fundamental del cálculo](B03-C20.md) | ✅ desarrollada | B02 |
+| [B03-C21 — Integración por sustitución y partes](B03-C21.md) | ✅ desarrollada | B02 |
+| [B03-C22 — Integrales impropias](B03-C22.md) | ✅ desarrollada | B02 |
+| [B03-C23 — Series de potencias y radio de convergencia](B03-C23.md) | ✅ desarrollada | B02 |
+| [B03-C24 — Funciones multivariables](B03-C24.md) | ✅ desarrollada | B02 |
+| [B03-C25 — Derivadas parciales y gradiente](B03-C25.md) | ✅ desarrollada | B02 |
+| [B03-C26 — Hessiano y aproximación local](B03-C26.md) | ✅ desarrollada | B02 |
+| [B03-C27 — Integración múltiple](B03-C27.md) | ✅ desarrollada | B02 |
+| [B03-C28 — Jacobianos y cambios de variables](B03-C28.md) | ✅ desarrollada | B02 |
 <!-- clases:fin -->
 
 ## Clase por clase
@@ -154,7 +154,7 @@ Un ejemplo breve: f(x) = raíz de (x − 3) está definida solo cuando x − 3 e
 
 Lo que más cuesta es recordar que dos fórmulas iguales pueden ser funciones distintas si sus dominios difieren. También cuesta distinguir dominio de recorrido. La clase conecta con Composición, donde el dominio de una función debe cuadrar con el recorrido de la otra, y con Límites, donde importa qué puntos están «cerca» del dominio.
 
-### B03-C03 — Composición
+### B03-C02 — Composición
 
 La pregunta es: ¿qué pasa si la salida de una función se usa como entrada de otra? Componer es encadenar. Si f convierte metros en pies y g convierte pies en pasos, la composición convierte metros en pasos. Se escribe (g∘f)(x) = g(f(x)): primero actúa f, después g, y el orden importa.
 
@@ -162,7 +162,7 @@ Un ejemplo concreto: con f(x) = x + 1 y g(x) = x², la composición g(f(x)) da (
 
 Cuesta leer las composiciones de dentro hacia fuera y no confundirlas con el producto de funciones. La clase prepara directamente la regla de la cadena en Reglas de derivación y cadena, y la idea de deshacer una composición en Inversa. Casi todo modelo moderno es una composición larga de funciones sencillas.
 
-### B03-C05 — Inversa
+### B03-C03 — Inversa
 
 La pregunta es: ¿puedo deshacer lo que hizo una función? La inversa de f es la función que devuelve cada salida a su entrada original. Si f multiplica por 2 y suma 3, su inversa resta 3 y divide entre 2. Se escribe f⁻¹, y no hay que confundir ese «menos uno» con una potencia: no significa 1 sobre f.
 
@@ -170,7 +170,7 @@ Un ejemplo: f(x) = 2x + 3. Para hallar la inversa se despeja x en y = 2x + 3, lo
 
 Lo que más cuesta es la restricción del dominio y el hecho de que la gráfica de la inversa es el reflejo de la original respecto de la recta y = x. La clase conecta con Composición, porque f⁻¹ compuesta con f da la identidad, y más adelante con la derivada de funciones inversas, como el logaritmo y la raíz.
 
-### B03-C07 — Límites
+### B03-C04 — Límites
 
 La pregunta es: ¿hacia qué valor se acerca una función cuando la entrada se acerca a un punto, sin necesidad de llegar a él? Es la idea que sostiene todo el cálculo. El límite de f(x) cuando x tiende a a es el número L al que f(x) se acerca tanto como se quiera, con tal de acercar x lo bastante a a.
 
@@ -178,7 +178,7 @@ Un ejemplo: f(x) = (x² − 4)/(x − 2) no está definida en x = 2, porque da c
 
 Cuesta aceptar que el límite se calcula con puntos cercanos y no con el punto mismo. También cuesta la definición formal con épsilon y delta, que se introduce despacio. La clase conecta con Continuidad, que exige que el límite coincida con el valor, y con Derivada e Integral, que son límites en esencia.
 
-### B03-C09 — Continuidad
+### B03-C05 — Continuidad
 
 La pregunta es: ¿cuándo una función se puede dibujar sin levantar el lápiz? Una función es continua en un punto si existe su valor allí, existe su límite, y ambos coinciden. Es la condición que garantiza que pequeños cambios en la entrada producen pequeños cambios en la salida.
 
@@ -186,7 +186,7 @@ Un ejemplo: la función que vale 1 si x es menor que 0 y vale 2 si x es mayor o 
 
 Lo que más cuesta es distinguir los tipos de discontinuidad: evitable, de salto o infinita. La clase conecta con Límites, de los que depende por completo, con Teorema del valor intermedio, que explota la continuidad, y con Derivada, porque una función derivable es siempre continua.
 
-### B03-C11 — Derivada
+### B03-C06 — Derivada
 
 La pregunta es: ¿con qué rapidez cambia una función en un punto? La derivada es la pendiente de la recta tangente. Se define como el límite del cociente incremental: (f(x + h) − f(x))/h cuando h tiende a cero. Ese cociente es la pendiente de una secante, y al achicar h la secante gira hasta ser la tangente.
 
@@ -194,7 +194,7 @@ Un ejemplo: para f(x) = x² en x = 3, el cociente da (6h + h²)/h = 6 + h, que t
 
 Cuesta ver la derivada como un número que depende del punto, y a la vez como una nueva función. También cuesta entender que existe aunque no se pueda calcular con una tabla. La clase conecta con Límites, de donde nace, con Reglas de derivación y cadena, que la hacen manejable, y con Optimización, que la usa para hallar máximos.
 
-### B03-C13 — Integral
+### B03-C07 — Integral
 
 La pregunta es: ¿cuánto se acumula cuando una cantidad varía? La integral definida mide el área con signo entre una curva y el eje horizontal, y más en general la acumulación total de una tasa. Se escribe con el signo ∫, los límites de integración y el diferencial dx, que recuerda el ancho de cada franja minúscula.
 
@@ -202,7 +202,7 @@ Un ejemplo: si un depósito se llena a 2 litros por minuto durante 5 minutos, se
 
 Cuesta entender que la integral cuenta área por encima del eje con signo positivo y por debajo con signo negativo. La clase presenta la idea intuitiva; el rigor llega en Integral de Riemann. Conecta con Teorema fundamental del cálculo, que la une a la derivada, y con la probabilidad continua más adelante en el programa.
 
-### B03-C15 — Series
+### B03-C08 — Series
 
 La pregunta es: ¿tiene sentido sumar infinitos números? A veces sí. Una serie es la suma de los términos de una sucesión, y converge si las sumas parciales se acercan a un valor fijo. La serie 1/2 + 1/4 + 1/8 + … suma 1, porque cada término cubre la mitad de lo que falta.
 
@@ -210,7 +210,7 @@ Un ejemplo: la serie geométrica con primer término a y razón r, con r de valo
 
 Lo que más cuesta es aceptar que términos que tienden a cero no garantizan convergencia. La clase conecta con Sucesiones y límites, que es su base, con Taylor y Series de potencias, que son series con una variable, y con la probabilidad discreta, donde se suman infinitos casos.
 
-### B03-C17 — Taylor
+### B03-C09 — Taylor
 
 La pregunta es: ¿puedo aproximar una función complicada con polinomios? El polinomio de Taylor de una función en un punto usa sus derivadas allí para construir un polinomio que se le parece cada vez más al añadir términos. Es la idea de «sustituir una curva por una recta, luego por una parábola, y así sucesivamente».
 
@@ -218,7 +218,7 @@ Un ejemplo: la exponencial e^x cerca de 0 se aproxima por 1 + x + x²/2 + x³/6 
 
 Cuesta saber hasta dónde es fiable la aproximación y qué es el resto. La clase conecta con Derivada, que da los coeficientes, con Series, porque Taylor es una serie, y con Optimización y Hessiano, que usan aproximaciones de segundo orden.
 
-### B03-C19 — Optimización univariada
+### B03-C10 — Optimización univariada
 
 La pregunta es: ¿qué valor de la entrada hace máxima o mínima la salida? Es el problema más útil del cálculo. Se buscan los puntos donde la derivada vale cero, se clasifican, y se comparan con los extremos del intervalo si lo hay.
 
@@ -226,7 +226,7 @@ Un ejemplo: con una lámina cuadrada de 12 cm de lado, se recortan cuadrados de 
 
 Cuesta traducir un enunciado en palabras a una función con su dominio, y olvidar comprobar los bordes. La clase conecta con Extremos y concavidad, que da criterios de clasificación, y con Hessiano y aproximación local, que extiende la idea a varias variables.
 
-### B03-C21 — Gráficas y transformaciones
+### B03-C11 — Gráficas y transformaciones
 
 La pregunta es: ¿cómo cambia la gráfica si cambio la fórmula de forma controlada? Sumar una constante desplaza hacia arriba o abajo. Cambiar x por x − a desplaza hacia la derecha. Multiplicar por un número estira o comprime, y un signo negativo refleja.
 
@@ -234,7 +234,7 @@ Un ejemplo: la parábola y = x² se transforma en y = (x − 2)² + 1 desplazán
 
 Lo costoso es el sentido del desplazamiento horizontal, que parece contraintuitivo: restar 2 dentro mueve a la derecha. La clase se apoya en Dominio y Composición y sirve de apoyo visual a todo lo que sigue, sobre todo a Extremos y concavidad.
 
-### B03-C22 — Sucesiones y límites de sucesiones
+### B03-C12 — Sucesiones y límites de sucesiones
 
 La pregunta es: ¿qué ocurre con una lista infinita de números ordenados cuando avanzamos mucho? Una sucesión es una función definida sobre los números naturales. Su límite, si existe, es el valor al que se acercan sus términos.
 
@@ -242,7 +242,7 @@ Un ejemplo: la sucesión 1/n tiende a 0. Con n = 1000 vale 0,001. La sucesión (
 
 Cuesta pasar de «se acerca» a una definición precisa con épsilon y N. La clase conecta con Límites de funciones, que son su versión continua, con Series, cuyas sumas parciales forman una sucesión, y con el método de Newton para aproximar raíces.
 
-### B03-C23 — Límites laterales e infinitos
+### B03-C13 — Límites laterales e infinitos
 
 La pregunta es: ¿qué hace la función al acercarse a un punto solo por un lado, o cuando la entrada crece sin tope? El límite lateral por la derecha o por la izquierda describe cada lado por separado. Un límite en el infinito describe el comportamiento a la larga.
 
@@ -250,7 +250,7 @@ Un ejemplo: 1/x cuando x tiende a 0 por la derecha crece sin cota, y por la izqu
 
 Cuesta distinguir «el límite es infinito» de «el límite no existe». La clase conecta con Límites y Continuidad, que ahora se afinan, y con Integrales impropias, donde aparece un límite en el infinito.
 
-### B03-C24 — Teorema del valor intermedio
+### B03-C14 — Teorema del valor intermedio
 
 La pregunta es: si una función continua pasa de un valor a otro, ¿debe pasar por todos los valores intermedios? Sí. Si f es continua en un intervalo cerrado y toma los valores A y B en sus extremos, toma también todo valor entre A y B.
 
@@ -258,7 +258,7 @@ Un ejemplo: f(x) = x³ + x − 1 vale −1 en 0 y vale 1 en 1. Por tanto, existe
 
 Cuesta ver que el teorema asegura que existe una solución, pero no la calcula. La clase conecta con Continuidad, de la que depende, y con Teorema del valor medio y Extremos, que son otros teoremas de existencia.
 
-### B03-C25 — Reglas de derivación y cadena
+### B03-C15 — Reglas de derivación y cadena
 
 La pregunta es: ¿cómo derivo funciones complicadas sin volver siempre a la definición? Se usan reglas: la de la suma, la del producto, la del cociente y la de la cadena. La regla de la cadena trata las composiciones: la derivada de f(g(x)) es f'(g(x)) multiplicada por g'(x).
 
@@ -266,7 +266,7 @@ Un ejemplo: la derivada de sen(x²) es cos(x²) por 2x. En x = 1 vale 2·cos(1),
 
 Cuesta olvidar el factor interno al derivar una composición. La clase conecta con Composición, que es su base, con Derivación implícita, que la reutiliza, y con la retropropagación de los modelos de aprendizaje automático, que es la regla de la cadena aplicada a gran escala.
 
-### B03-C26 — Derivación implícita
+### B03-C16 — Derivación implícita
 
 La pregunta es: ¿cómo derivo cuando y no está despejada? A veces una curva se describe con una ecuación que mezcla x e y, como x² + y² = 25. Se deriva ambos lados respecto de x, recordando que y depende de x, y se despeja la derivada de y.
 
@@ -274,7 +274,7 @@ Un ejemplo: en la circunferencia x² + y² = 25, derivar da 2x + 2y·y' = 0, de 
 
 Cuesta recordar el factor y' que aparece cada vez que se deriva una expresión con y. La clase conecta con Reglas de derivación y cadena, de las que es consecuencia, y con Inversa, porque la derivada de la inversa se obtiene de manera implícita.
 
-### B03-C27 — Teorema del valor medio
+### B03-C17 — Teorema del valor medio
 
 La pregunta es: si una función suave pasa de un punto a otro, ¿hay algún instante en que su pendiente iguala a la pendiente media? Sí. Si f es continua en [a, b] y derivable en el interior, existe un punto c con f'(c) igual a (f(b) − f(a))/(b − a).
 
@@ -282,7 +282,7 @@ Un ejemplo: si un coche recorre 150 kilómetros en 2 horas, su velocidad media e
 
 Cuesta aceptar que garantiza la existencia, no la ubicación. La clase conecta con Derivada y Continuidad, y sirve de base teórica a Extremos y concavidad y al Teorema fundamental del cálculo.
 
-### B03-C28 — Extremos y concavidad
+### B03-C18 — Extremos y concavidad
 
 La pregunta es: ¿cómo sé si un punto crítico es máximo, mínimo o ninguno? Se usa el signo de la primera derivada, que indica si la función sube o baja, y el de la segunda, que indica si la curva se abre hacia arriba o hacia abajo.
 
@@ -290,7 +290,7 @@ Un ejemplo: f(x) = x³ − 6x² + 9x tiene f'(x) = 3(x − 1)(x − 3). En x = 1
 
 Cuesta recordar que el criterio de la segunda derivada no decide cuando vale cero. La clase conecta con Optimización univariada, con Gráficas y transformaciones para dibujar, y con Hessiano, su versión en varias variables.
 
-### B03-C29 — Integral de Riemann
+### B03-C19 — Integral de Riemann
 
 La pregunta es: ¿cómo se define con precisión el área bajo una curva? Se divide el intervalo en franjas, se construyen rectángulos y se suman sus áreas. Si las sumas por exceso y por defecto convergen al mismo valor al refinar la partición, ese valor es la integral.
 
@@ -298,7 +298,7 @@ Un ejemplo: para x² entre 0 y 1, con diez rectángulos tomados por la izquierda
 
 Cuesta la notación de sumatorios y entender por qué toda función continua es integrable. La clase conecta con Integral, que adelanta la intuición, con Límites, que dan el rigor, y con Teorema fundamental, que ofrece un atajo.
 
-### B03-C30 — Teorema fundamental del cálculo
+### B03-C20 — Teorema fundamental del cálculo
 
 La pregunta es: ¿qué relación hay entre derivar e integrar? El teorema dice dos cosas. La primera: si acumulas el área bajo f desde un punto fijo, la función de área resultante tiene a f como derivada. La segunda: para calcular una integral definida basta una antiderivada F y restar, F(b) − F(a).
 
@@ -306,7 +306,7 @@ Un ejemplo: la antiderivada de x² es x³/3, así que la integral entre 0 y 1 es
 
 Cuesta ver por qué es sorprendente: dos ideas nacidas de problemas distintos, la pendiente y el área, resultan ser operaciones inversas. La clase conecta con Derivada, Integral de Riemann y las técnicas de integración que siguen.
 
-### B03-C31 — Integración por sustitución y partes
+### B03-C21 — Integración por sustitución y partes
 
 La pregunta es: ¿cómo hallo antiderivadas de expresiones que no son inmediatas? La sustitución deshace la regla de la cadena: se cambia de variable para simplificar. La integración por partes deshace la regla del producto: ∫u dv = uv − ∫v du.
 
@@ -314,7 +314,7 @@ Un ejemplo: ∫2x·cos(x²) dx se resuelve con u = x², que da sen(x²). Y ∫x�
 
 Cuesta elegir qué parte llamar u y cuál dv. La clase conecta con Reglas de derivación y cadena, porque son sus inversas, y con Integrales impropias y Jacobianos, donde el cambio de variables vuelve a aparecer.
 
-### B03-C32 — Integrales impropias
+### B03-C22 — Integrales impropias
 
 La pregunta es: ¿qué significa integrar hasta el infinito, o una función que se dispara en un extremo? Se define como el límite de integrales sobre intervalos cada vez mayores. Si el límite existe, la integral converge.
 
@@ -322,7 +322,7 @@ Un ejemplo: la integral de e^(−x) desde 0 hasta el infinito vale 1, porque la 
 
 Cuesta aceptar que un área infinitamente larga puede ser finita. La clase conecta con Límites laterales e infinitos y con Series, porque convergencia de integrales y de series se parecen, y con la probabilidad continua, cuyas densidades se integran sobre toda la recta.
 
-### B03-C33 — Series de potencias y radio de convergencia
+### B03-C23 — Series de potencias y radio de convergencia
 
 La pregunta es: ¿para qué valores de x converge una serie con potencias de x? Una serie de potencias es un polinomio infinito. Su radio de convergencia es la distancia máxima desde el centro dentro de la cual converge.
 
@@ -330,7 +330,7 @@ Un ejemplo: la serie geométrica 1 + x + x² + … converge a 1/(1 − x) cuando
 
 Cuesta determinar qué ocurre exactamente en los extremos del intervalo. La clase conecta con Series y Taylor, de los que es continuación natural, y con Derivación e integración término a término.
 
-### B03-C34 — Funciones multivariables
+### B03-C24 — Funciones multivariables
 
 La pregunta es: ¿cómo funciona una función que depende de dos o más variables? Una función f(x, y) asigna un número a cada pareja. Su gráfica es una superficie, y sus curvas de nivel son los mapas de contorno que se usan en topografía.
 
@@ -338,7 +338,7 @@ Un ejemplo: f(x, y) = x² + y² tiene curvas de nivel circulares, y su gráfica 
 
 Cuesta visualizar superficies y recordar que ahora los límites se toman desde infinitas direcciones. La clase conecta con Dominio, con Límites y Continuidad, y con Derivadas parciales, que la siguen.
 
-### B03-C35 — Derivadas parciales y gradiente
+### B03-C25 — Derivadas parciales y gradiente
 
 La pregunta es: ¿cómo cambia una función de varias variables al mover una sola? La derivada parcial deriva respecto de una variable tratando las demás como constantes. El gradiente reúne todas las parciales en un vector que apunta hacia donde la función crece más deprisa.
 
@@ -346,7 +346,7 @@ Un ejemplo: con f(x, y) = x² + 3xy + y², en (1, 2) la parcial respecto de x es
 
 Cuesta recordar que el gradiente es un vector y no un número. La clase conecta con Derivada, de la que generaliza la idea, con Funciones multivariables y con la optimización de modelos, donde se baja por el gradiente para reducir una pérdida.
 
-### B03-C36 — Hessiano y aproximación local
+### B03-C26 — Hessiano y aproximación local
 
 La pregunta es: ¿cómo se curva una función de varias variables alrededor de un punto? El hessiano es la matriz de las segundas derivadas parciales. Con él se construye la aproximación de segundo orden, y sus propiedades clasifican los puntos críticos.
 
@@ -354,7 +354,7 @@ Un ejemplo: con f(x, y) = x² + 3xy + y², el hessiano es la matriz con filas (2
 
 Cuesta interpretar la matriz como una curvatura en cada dirección. La clase conecta con Extremos y concavidad, de la que es la versión multivariable, con Taylor, y con álgebra lineal más adelante en el programa.
 
-### B03-C37 — Integración múltiple
+### B03-C27 — Integración múltiple
 
 La pregunta es: ¿cómo acumulo una cantidad sobre una región plana o sólida? La integral doble mide el volumen bajo una superficie. Se calcula con dos integrales anidadas, una dentro de otra.
 
@@ -362,7 +362,7 @@ Un ejemplo: el volumen bajo f(x, y) = x·y sobre el cuadrado de 0 a 1 en ambas v
 
 Cuesta describir bien la región y poner los límites. La clase conecta con Integral de Riemann, que se extiende, con Jacobianos, y con la probabilidad conjunta de varias variables.
 
-### B03-C38 — Jacobianos y cambios de variables
+### B03-C28 — Jacobianos y cambios de variables
 
 La pregunta es: ¿cómo cambio de coordenadas dentro de una integral múltiple? Al cambiar de variables, el área o el volumen se estira o comprime, y el jacobiano, que es un determinante de derivadas parciales, mide ese factor.
 

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Valor intermedio: continua frente a saltos</title>
+<desc>A la izquierda una curva continua que va de abajo arriba y corta la altura N. A la derecha una función con un salto que pasa de abajo a arriba sin tomar nunca la altura N.</desc>
+<rect x="0" y="0" width="1000" height="560" fill="#f7f8fa"/>
+<line x1="500" y1="70" x2="500" y2="520" stroke="#c5ccd3" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="250" y="52" font-size="20" font-weight="bold" text-anchor="middle" fill="#1f2933">Continua: alcanza el valor N</text>
+<text x="750" y="52" font-size="20" font-weight="bold" text-anchor="middle" fill="#1f2933">Con salto: se salta el valor N</text>
+<line x1="80" y1="450" x2="460" y2="450" stroke="#8a94a0" stroke-width="2"/>
+<line x1="80" y1="110" x2="80" y2="450" stroke="#8a94a0" stroke-width="2"/>
+<polyline points="100,420 160,405 220,360 280,290 340,215 400,175 450,160" fill="none" stroke="#1f6feb" stroke-width="4"/>
+<line x1="80" y1="300" x2="460" y2="300" stroke="#d9480f" stroke-width="2" stroke-dasharray="8 5"/>
+<circle cx="271" cy="300" r="7" fill="#d9480f"/>
+<text x="95" y="290" font-size="16" fill="#d9480f">N</text>
+<text x="271" y="478" font-size="16" text-anchor="middle" fill="#1f2933">c</text>
+<line x1="271" y1="300" x2="271" y2="456" stroke="#d9480f" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="270" y="512" font-size="16" text-anchor="middle" fill="#1f2933">Existe al menos un c con f(c) = N.</text>
+<line x1="580" y1="450" x2="960" y2="450" stroke="#8a94a0" stroke-width="2"/>
+<line x1="580" y1="110" x2="580" y2="450" stroke="#8a94a0" stroke-width="2"/>
+<line x1="600" y1="410" x2="760" y2="410" stroke="#1f6feb" stroke-width="4"/>
+<circle cx="760" cy="410" r="7" fill="#f7f8fa" stroke="#1f6feb" stroke-width="3"/>
+<line x1="760" y1="170" x2="940" y2="170" stroke="#1f6feb" stroke-width="4"/>
+<circle cx="760" cy="170" r="7" fill="#1f6feb"/>
+<line x1="580" y1="300" x2="960" y2="300" stroke="#d9480f" stroke-width="2" stroke-dasharray="8 5"/>
+<text x="595" y="290" font-size="16" fill="#d9480f">N</text>
+<text x="750" y="512" font-size="16" text-anchor="middle" fill="#1f2933">Ninguna entrada produce N: falta continuidad.</text>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif" role="img">
+<title>Descenso por gradiente en zigzag sobre un valle alargado</title>
+<desc>Curvas de nivel elípticas de la pérdida 0,5 x al cuadrado más 2 y al cuadrado. La trayectoria de descenso por gradiente con paso 0,4 parte del punto 10, 5 y rebota de un lado a otro del eje horizontal mientras se acerca al mínimo en el origen.</desc>
+<rect x="0" y="0" width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="24" text-anchor="middle" fill="#1f2937" font-weight="bold">El gradiente no apunta al mínimo: el descenso zigzaguea</text>
+<ellipse cx="330" cy="300" rx="67.9" ry="33.9" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<ellipse cx="330" cy="300" rx="135.8" ry="67.9" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<ellipse cx="330" cy="300" rx="203.6" ry="101.8" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<ellipse cx="330" cy="300" rx="293.9" ry="147.0" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<line x1="42" y1="300" x2="618" y2="300" stroke="#1f2937" stroke-width="1.5"/>
+<line x1="330" y1="132" x2="330" y2="468" stroke="#1f2937" stroke-width="1.5"/>
+<polyline points="570.0,180.0 474.0,372.0 416.4,256.8 381.8,325.9 361.1,284.4 348.7,309.3 341.2,294.4 336.7,303.4 334.0,298.0" fill="none" stroke="#b91c1c" stroke-width="3"/>
+<circle cx="570.0" cy="180.0" r="5" fill="#b91c1c"/>
+<circle cx="474.0" cy="372.0" r="5" fill="#b91c1c"/>
+<circle cx="416.4" cy="256.8" r="5" fill="#b91c1c"/>
+<circle cx="381.8" cy="325.9" r="5" fill="#b91c1c"/>
+<circle cx="361.1" cy="284.4" r="5" fill="#b91c1c"/>
+<circle cx="348.7" cy="309.3" r="5" fill="#b91c1c"/>
+<circle cx="341.2" cy="294.4" r="5" fill="#b91c1c"/>
+<circle cx="336.7" cy="303.4" r="5" fill="#b91c1c"/>
+<circle cx="334.0" cy="298.0" r="5" fill="#b91c1c"/>
+<text x="556.0" y="172.0" font-size="16" text-anchor="end" fill="#b91c1c">inicio (10, 5)</text>
+<text x="338" y="322" font-size="16" fill="#1f2937">mínimo (0, 0)</text>
+<rect x="640" y="90" width="330" height="400" rx="12" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="660" y="128" font-size="20" fill="#1f2937" font-weight="bold">Cada paso</text>
+<text x="660" y="160" font-size="17" fill="#1f2937">x ← x − 0,4·x</text>
+<text x="660" y="189" font-size="17" fill="#1f2937">y ← y − 0,4·4y = −0,6·y</text>
+<text x="660" y="226" font-size="17" fill="#1f2937">Horizontal: x se</text>
+<text x="660" y="255" font-size="17" fill="#1f2937">multiplica por 0,6.</text>
+<text x="660" y="284" font-size="17" fill="#1f2937">Vertical: y se multiplica</text>
+<text x="660" y="313" font-size="17" fill="#1f2937">por −0,6 y cambia de lado</text>
+<text x="660" y="342" font-size="17" fill="#1f2937">en cada paso.</text>
+<text x="660" y="379" font-size="17" fill="#1f2937">Con paso 0,6 el factor en</text>
+<text x="660" y="408" font-size="17" fill="#1f2937">y sería −1,4: se aleja.</text>
+<text x="660" y="437" font-size="17" fill="#1f2937">El paso máximo estable</text>
+<text x="660" y="466" font-size="17" fill="#1f2937">es menor que 0,5.</text>
+</svg>

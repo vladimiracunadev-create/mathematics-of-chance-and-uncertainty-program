@@ -108,7 +108,7 @@ Entra a cualquier bloque con un clic. Dentro de cada uno encontrarás las barras
 |---|---|---:|---|---|
 | [B01](curriculum/B01/README.md) | [Aritmética](curriculum/B01/README.md) | 20 | ✅ 20 de 20 | 📘 guía de estudio + [autoevaluación](curriculum/B01/AUTOEVALUACION.md) |
 | [B02](curriculum/B02/README.md) | [Álgebra elemental](curriculum/B02/README.md) | 21 | ✅ 21 de 21 | 📘 guía de estudio + [autoevaluación](curriculum/B02/AUTOEVALUACION.md) |
-| [B03](curriculum/B03/README.md) | [Funciones y cálculo](curriculum/B03/README.md) | 28 | 🔸 28 de 28 (28 por ampliar) | 📘 guía de estudio + [autoevaluación](curriculum/B03/AUTOEVALUACION.md) |
+| [B03](curriculum/B03/README.md) | [Funciones y cálculo](curriculum/B03/README.md) | 28 | ✅ 28 de 28 | 📘 guía de estudio + [autoevaluación](curriculum/B03/AUTOEVALUACION.md) |
 | [B04](curriculum/B04/README.md) | [Álgebra lineal](curriculum/B04/README.md) | 26 | 🔸 26 de 26 (26 por ampliar) | 📘 guía de estudio + [autoevaluación](curriculum/B04/AUTOEVALUACION.md) |
 | [B05](curriculum/B05/README.md) | [Lógica y demostración](curriculum/B05/README.md) | 22 | 🔸 22 de 22 (22 por ampliar) | 📘 guía de estudio + [autoevaluación](curriculum/B05/AUTOEVALUACION.md) |
 | [B06](curriculum/B06/README.md) | [Conjuntos y relaciones](curriculum/B06/README.md) | 21 | 🔸 21 de 21 (21 por ampliar) | 📘 guía de estudio + [autoevaluación](curriculum/B06/AUTOEVALUACION.md) |

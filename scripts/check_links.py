@@ -6,7 +6,7 @@ from urllib.parse import unquote
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 from scripts.audit_curriculum import strip_fences  # noqa: E402
-SKIP_DIRS = {'.git', 'node_modules', 'legacy'}
+SKIP_DIRS = {'.git', '.claude', 'node_modules', 'legacy'}
 LINK = re.compile(r'!?\[[^\]]*\]\(([^)\s]+)(?:\s+"[^"]*")?\)')
 
 

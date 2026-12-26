@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Iteración hacia un punto fijo</title>
+<desc>Valores obtenidos al aplicar repetidamente f(x) = x/2 + 1 partiendo de 10: 10, 6, 4, 3, 2,5 y 2,25. La línea de trazos marca el punto fijo 2, al que los valores se acercan.</desc>
+<rect x="0" y="0" width="1000" height="560" fill="#f7f8fa"/>
+<text x="500" y="44" font-size="24" font-weight="bold" text-anchor="middle" fill="#1f2933">Componer f consigo misma: f(x) = x/2 + 1, entrada 10</text>
+<line x1="100" y1="460" x2="920" y2="460" stroke="#8a94a0" stroke-width="2"/>
+<line x1="100" y1="90" x2="100" y2="460" stroke="#8a94a0" stroke-width="2"/>
+<line x1="100" y1="388" x2="920" y2="388" stroke="#d9480f" stroke-width="2" stroke-dasharray="9 6"/>
+<text x="930" y="394" font-size="16" fill="#d9480f">2</text>
+<text x="500" y="420" font-size="16" text-anchor="middle" fill="#d9480f">punto fijo: f(2) = 2</text>
+<polyline points="150,100 280,244 410,316 540,352 670,370 800,379" fill="none" stroke="#1f6feb" stroke-width="3"/>
+<circle cx="150" cy="100" r="7" fill="#1f6feb"/>
+<circle cx="280" cy="244" r="7" fill="#1f6feb"/>
+<circle cx="410" cy="316" r="7" fill="#1f6feb"/>
+<circle cx="540" cy="352" r="7" fill="#1f6feb"/>
+<circle cx="670" cy="370" r="7" fill="#1f6feb"/>
+<circle cx="800" cy="379" r="7" fill="#1f6feb"/>
+<text x="175" y="106" font-size="16" fill="#1f2933">10</text>
+<text x="305" y="250" font-size="16" fill="#1f2933">6</text>
+<text x="435" y="322" font-size="16" fill="#1f2933">4</text>
+<text x="565" y="346" font-size="16" fill="#1f2933">3</text>
+<text x="695" y="360" font-size="16" fill="#1f2933">2,5</text>
+<text x="825" y="372" font-size="16" fill="#1f2933">2,25</text>
+<text x="150" y="486" font-size="16" text-anchor="middle" fill="#1f2933">n = 0</text>
+<text x="280" y="486" font-size="16" text-anchor="middle" fill="#1f2933">n = 1</text>
+<text x="410" y="486" font-size="16" text-anchor="middle" fill="#1f2933">n = 2</text>
+<text x="540" y="486" font-size="16" text-anchor="middle" fill="#1f2933">n = 3</text>
+<text x="670" y="486" font-size="16" text-anchor="middle" fill="#1f2933">n = 4</text>
+<text x="800" y="486" font-size="16" text-anchor="middle" fill="#1f2933">n = 5</text>
+<text x="500" y="525" font-size="16" text-anchor="middle" fill="#1f2933">Cada paso reduce a la mitad la distancia al 2: 8, 4, 2, 1, 0,5, 0,25.</text>
+</svg>

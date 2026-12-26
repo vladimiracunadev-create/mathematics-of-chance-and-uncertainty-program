@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Error numérico de la derivada frente al paso h</title>
+<desc>Error de la diferencia hacia delante y de la diferencia central al aproximar la derivada de e elevado a x en 1, para pasos h entre 0,1 y 10 elevado a menos 15, en escala logarítmica. Ambos errores bajan al principio y vuelven a subir cuando el redondeo domina.</desc>
+<rect x="0" y="0" width="1000" height="560" fill="#f7f8fa"/>
+<text x="500" y="44" font-size="22" font-weight="bold" text-anchor="middle" fill="#1f2933">Error al aproximar la derivada de e^x en 1 (escala logarítmica)</text>
+<line x1="90" y1="90" x2="90" y2="470" stroke="#8a94a0" stroke-width="2"/>
+<line x1="90" y1="470" x2="930" y2="470" stroke="#8a94a0" stroke-width="2"/>
+<text x="84" y="138" font-size="14" text-anchor="end" fill="#1f2933">10⁻¹</text>
+<text x="84" y="269" font-size="14" text-anchor="end" fill="#1f2933">10⁻⁵</text>
+<text x="84" y="400" font-size="14" text-anchor="end" fill="#1f2933">10⁻⁹</text>
+<line x1="86" y1="133" x2="94" y2="133" stroke="#8a94a0" stroke-width="2"/>
+<line x1="86" y1="264" x2="94" y2="264" stroke="#8a94a0" stroke-width="2"/>
+<line x1="86" y1="395" x2="94" y2="395" stroke="#8a94a0" stroke-width="2"/>
+<polyline points="100,128 157,161 214,194 329,259 500,368 729,210 900,113" fill="none" stroke="#1f6feb" stroke-width="3"/>
+<polyline points="100,177 157,242 214,308 329,435 500,368 729,220 900,125" fill="none" stroke="#d9480f" stroke-width="3"/>
+<circle cx="100" cy="128" r="5" fill="#1f6feb"/>
+<circle cx="157" cy="161" r="5" fill="#1f6feb"/>
+<circle cx="214" cy="194" r="5" fill="#1f6feb"/>
+<circle cx="329" cy="259" r="5" fill="#1f6feb"/>
+<circle cx="500" cy="368" r="5" fill="#1f6feb"/>
+<circle cx="729" cy="210" r="5" fill="#1f6feb"/>
+<circle cx="900" cy="113" r="5" fill="#1f6feb"/>
+<circle cx="100" cy="177" r="5" fill="#d9480f"/>
+<circle cx="157" cy="242" r="5" fill="#d9480f"/>
+<circle cx="214" cy="308" r="5" fill="#d9480f"/>
+<circle cx="329" cy="435" r="5" fill="#d9480f"/>
+<circle cx="729" cy="220" r="5" fill="#d9480f"/>
+<circle cx="900" cy="125" r="5" fill="#d9480f"/>
+<text x="100" y="494" font-size="14" text-anchor="middle" fill="#1f2933">0,1</text>
+<text x="214" y="494" font-size="14" text-anchor="middle" fill="#1f2933">10⁻³</text>
+<text x="329" y="494" font-size="14" text-anchor="middle" fill="#1f2933">10⁻⁵</text>
+<text x="500" y="494" font-size="14" text-anchor="middle" fill="#1f2933">10⁻⁸</text>
+<text x="729" y="494" font-size="14" text-anchor="middle" fill="#1f2933">10⁻¹²</text>
+<text x="900" y="494" font-size="14" text-anchor="middle" fill="#1f2933">10⁻¹⁵</text>
+<text x="510" y="518" font-size="16" text-anchor="middle" fill="#1f2933">paso h (cada vez más pequeño hacia la derecha)</text>
+<text x="590" y="410" font-size="16" fill="#1f6feb">azul: diferencia hacia delante</text>
+<text x="590" y="436" font-size="16" fill="#d9480f">naranja: diferencia central</text>
+<text x="500" y="548" font-size="16" text-anchor="middle" fill="#1f2933">Bajar h ayuda hasta cierto punto; después domina el redondeo.</text>
+</svg>
