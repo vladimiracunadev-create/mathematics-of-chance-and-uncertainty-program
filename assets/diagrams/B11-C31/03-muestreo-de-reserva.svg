@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="Arial, Helvetica, sans-serif">
+<title>Muestreo de reserva sobre un flujo</title>
+<desc>La reserva de k elementos se actualiza al llegar cada elemento nuevo con probabilidad k entre m.</desc>
+<rect x="0" y="0" width="1000" height="560" fill="#fbfdff"/>
+<text x="500" y="44" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Muestreo de reserva: un flujo cuyo tamaño no se conoce</text>
+<rect x="50" y="100" width="95" height="60" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="97" y="138" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">e1</text>
+<rect x="165" y="100" width="95" height="60" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="212" y="138" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">e2</text>
+<rect x="280" y="100" width="95" height="60" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="327" y="138" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">e3</text>
+<rect x="395" y="100" width="95" height="60" rx="8" fill="#f1f5f9" stroke="#475569" stroke-width="2"/>
+<text x="442" y="138" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">e4</text>
+<rect x="510" y="100" width="95" height="60" rx="8" fill="#f1f5f9" stroke="#475569" stroke-width="2"/>
+<text x="557" y="138" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">e5</text>
+<rect x="625" y="100" width="95" height="60" rx="8" fill="#f1f5f9" stroke="#475569" stroke-width="2"/>
+<text x="672" y="138" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">e6</text>
+<rect x="740" y="100" width="95" height="60" rx="8" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+<text x="787" y="138" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">e7</text>
+<rect x="855" y="100" width="95" height="60" rx="8" fill="#f1f5f9" stroke="#475569" stroke-width="2"/>
+<text x="902" y="138" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">e8</text>
+<text x="500" y="195" font-size="16" text-anchor="middle" fill="#475569">flujo de llegada, de izquierda a derecha (k = 3)</text>
+<rect x="60" y="230" width="270" height="110" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="195.0" y="265.2" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Primeros k</text>
+<text x="195.0" y="291.3" font-size="18" text-anchor="middle" fill="#0f172a">entran directamente</text>
+<text x="195.0" y="317.4" font-size="18" text-anchor="middle" fill="#0f172a">e1, e2, e3</text>
+<rect x="365" y="230" width="270" height="110" rx="8" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+<text x="500.0" y="265.2" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Llega el elemento m</text>
+<text x="500.0" y="291.3" font-size="18" text-anchor="middle" fill="#0f172a">entra con prob. k/m</text>
+<text x="500.0" y="317.4" font-size="18" text-anchor="middle" fill="#0f172a">por ejemplo 3/7</text>
+<rect x="670" y="230" width="270" height="110" rx="8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+<text x="805.0" y="265.2" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Si entra</text>
+<text x="805.0" y="291.3" font-size="18" text-anchor="middle" fill="#0f172a">expulsa uno de los k</text>
+<text x="805.0" y="317.4" font-size="18" text-anchor="middle" fill="#0f172a">elegido al azar</text>
+<line x1="332" y1="285" x2="362" y2="285" stroke="#475569" stroke-width="2"/>
+<polygon points="362.0,285.0 353.0,280.7 353.0,289.3" fill="#475569"/>
+<line x1="637" y1="285" x2="667" y2="285" stroke="#475569" stroke-width="2"/>
+<polygon points="667.0,285.0 658.0,280.7 658.0,289.3" fill="#475569"/>
+<rect x="200" y="390" width="600" height="100" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="500.0" y="419.09999999999997" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">Invariante tras m elementos</text>
+<text x="500.0" y="446.65" font-size="19" text-anchor="middle" fill="#0f172a">cada subconjunto de k de los m vistos</text>
+<text x="500.0" y="474.2" font-size="19" text-anchor="middle" fill="#0f172a">tiene probabilidad 1 / C(m,k)</text>
+</svg>

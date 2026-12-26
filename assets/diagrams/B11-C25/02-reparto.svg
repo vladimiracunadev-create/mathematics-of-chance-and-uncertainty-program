@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Reparto de diez personas en grupos de 5, 3 y 2</title>
+<desc>Se elige el primer grupo, luego el segundo entre los restantes y el último queda determinado: 2520.</desc>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4b5563"/></marker></defs>
+<rect x="0" y="0" width="1000" height="560" fill="#fbfbf8"/>
+<text x="500" y="40" font-size="22" text-anchor="middle" fill="#1f2933" font-weight="700">10 personas en grupos con nombre de 5, 3 y 2</text>
+<rect x="50" y="100" width="260" height="56" rx="8" fill="#e8f1fb" stroke="#1f6feb" stroke-width="2"/>
+<text x="180.0" y="135" font-size="20" text-anchor="middle" fill="#1f2933" font-weight="700">Grupo A: 5 de 10</text>
+<circle cx="80" cy="205" r="18" fill="#1f6feb" stroke="#4b5563"/>
+<circle cx="130" cy="205" r="18" fill="#1f6feb" stroke="#4b5563"/>
+<circle cx="180" cy="205" r="18" fill="#1f6feb" stroke="#4b5563"/>
+<circle cx="230" cy="205" r="18" fill="#1f6feb" stroke="#4b5563"/>
+<circle cx="280" cy="205" r="18" fill="#1f6feb" stroke="#4b5563"/>
+<circle cx="80" cy="260" r="18" fill="#ffffff" stroke="#4b5563"/>
+<circle cx="130" cy="260" r="18" fill="#ffffff" stroke="#4b5563"/>
+<circle cx="180" cy="260" r="18" fill="#ffffff" stroke="#4b5563"/>
+<circle cx="230" cy="260" r="18" fill="#ffffff" stroke="#4b5563"/>
+<circle cx="280" cy="260" r="18" fill="#ffffff" stroke="#4b5563"/>
+<rect x="50" y="310" width="260" height="70" rx="8" fill="#e8f1fb" stroke="#1f6feb" stroke-width="2"/>
+<text x="180.0" y="352" font-size="22" text-anchor="middle" fill="#1f2933">C(10,5) = 252</text>
+<line x1="315" y1="345" x2="365" y2="345" stroke="#4b5563" stroke-width="2" marker-end="url(#f)"/>
+<rect x="370" y="100" width="260" height="56" rx="8" fill="#fdf1df" stroke="#b9650a" stroke-width="2"/>
+<text x="500.0" y="135" font-size="20" text-anchor="middle" fill="#1f2933" font-weight="700">Grupo B: 3 de 5</text>
+<circle cx="400" cy="205" r="18" fill="#c5ccd6" stroke="#4b5563"/>
+<circle cx="450" cy="205" r="18" fill="#c5ccd6" stroke="#4b5563"/>
+<circle cx="500" cy="205" r="18" fill="#c5ccd6" stroke="#4b5563"/>
+<circle cx="550" cy="205" r="18" fill="#c5ccd6" stroke="#4b5563"/>
+<circle cx="600" cy="205" r="18" fill="#c5ccd6" stroke="#4b5563"/>
+<circle cx="400" cy="260" r="18" fill="#1f6feb" stroke="#4b5563"/>
+<circle cx="450" cy="260" r="18" fill="#1f6feb" stroke="#4b5563"/>
+<circle cx="500" cy="260" r="18" fill="#1f6feb" stroke="#4b5563"/>
+<circle cx="550" cy="260" r="18" fill="#ffffff" stroke="#4b5563"/>
+<circle cx="600" cy="260" r="18" fill="#ffffff" stroke="#4b5563"/>
+<rect x="370" y="310" width="260" height="70" rx="8" fill="#fdf1df" stroke="#b9650a" stroke-width="2"/>
+<text x="500.0" y="352" font-size="22" text-anchor="middle" fill="#1f2933">C(5,3) = 10</text>
+<line x1="635" y1="345" x2="685" y2="345" stroke="#4b5563" stroke-width="2" marker-end="url(#f)"/>
+<rect x="690" y="100" width="260" height="56" rx="8" fill="#e6f4ea" stroke="#23794a" stroke-width="2"/>
+<text x="820.0" y="135" font-size="20" text-anchor="middle" fill="#1f2933" font-weight="700">Grupo C: 2 de 2</text>
+<circle cx="720" cy="205" r="18" fill="#c5ccd6" stroke="#4b5563"/>
+<circle cx="770" cy="205" r="18" fill="#c5ccd6" stroke="#4b5563"/>
+<circle cx="820" cy="205" r="18" fill="#c5ccd6" stroke="#4b5563"/>
+<circle cx="870" cy="205" r="18" fill="#c5ccd6" stroke="#4b5563"/>
+<circle cx="920" cy="205" r="18" fill="#c5ccd6" stroke="#4b5563"/>
+<circle cx="720" cy="260" r="18" fill="#c5ccd6" stroke="#4b5563"/>
+<circle cx="770" cy="260" r="18" fill="#c5ccd6" stroke="#4b5563"/>
+<circle cx="820" cy="260" r="18" fill="#c5ccd6" stroke="#4b5563"/>
+<circle cx="870" cy="260" r="18" fill="#1f6feb" stroke="#4b5563"/>
+<circle cx="920" cy="260" r="18" fill="#1f6feb" stroke="#4b5563"/>
+<rect x="690" y="310" width="260" height="70" rx="8" fill="#e6f4ea" stroke="#23794a" stroke-width="2"/>
+<text x="820.0" y="352" font-size="22" text-anchor="middle" fill="#1f2933">C(2,2) = 1</text>
+<text x="500" y="430" font-size="17" text-anchor="middle" fill="#1f2933">Azul: elegidos en este paso · gris: ya asignados · blanco: disponibles</text>
+<rect x="200" y="460" width="600" height="70" rx="8" fill="#f1edff" stroke="#6b4fd8" stroke-width="2"/>
+<text x="500.0" y="502" font-size="22" text-anchor="middle" fill="#1f2933" font-weight="700">252 × 10 × 1 = 2520 = 10! / (5! 3! 2!)</text>
+</svg>

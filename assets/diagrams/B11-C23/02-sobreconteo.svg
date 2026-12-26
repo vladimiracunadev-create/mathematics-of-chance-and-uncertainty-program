@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Sobreconteo al reservar un elemento</title>
+<desc>Con dos mujeres A y B y dos hombres, forzar primero una mujer y después completar cuenta dos veces el grupo AB.</desc>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4b5563"/></marker></defs>
+<rect x="0" y="0" width="1000" height="560" fill="#fbfbf8"/>
+<text x="500" y="38" font-size="20" text-anchor="middle" fill="#1f2933" font-weight="700">Comité de 2 con al menos una mujer: {A, B} mujeres, {c, d} hombres</text>
+<text x="230" y="80" font-size="16" text-anchor="middle" fill="#1f2933">Paso 1: una mujer · Paso 2: otra persona</text>
+<text x="780" y="80" font-size="17" text-anchor="middle" fill="#1f2933" font-weight="700">Comités distintos</text>
+<rect x="120" y="100" width="220" height="46" rx="8" fill="#fbe9e7" stroke="#b3372b" stroke-width="2"/>
+<text x="230.0" y="129" font-size="18" text-anchor="middle" fill="#1f2933">A luego B</text>
+<line x1="343" y1="123" x2="688" y2="120" stroke="#b3372b" stroke-width="2" marker-end="url(#f)"/>
+<rect x="120" y="166" width="220" height="46" rx="8" fill="#e6f4ea" stroke="#23794a" stroke-width="2"/>
+<text x="230.0" y="195" font-size="18" text-anchor="middle" fill="#1f2933">A luego c</text>
+<line x1="343" y1="189" x2="688" y2="195" stroke="#4b5563" stroke-width="2" marker-end="url(#f)"/>
+<rect x="120" y="232" width="220" height="46" rx="8" fill="#e6f4ea" stroke="#23794a" stroke-width="2"/>
+<text x="230.0" y="261" font-size="18" text-anchor="middle" fill="#1f2933">A luego d</text>
+<line x1="343" y1="255" x2="688" y2="270" stroke="#4b5563" stroke-width="2" marker-end="url(#f)"/>
+<rect x="120" y="298" width="220" height="46" rx="8" fill="#fbe9e7" stroke="#b3372b" stroke-width="2"/>
+<text x="230.0" y="327" font-size="18" text-anchor="middle" fill="#1f2933">B luego A</text>
+<line x1="343" y1="321" x2="688" y2="120" stroke="#b3372b" stroke-width="2" marker-end="url(#f)"/>
+<rect x="120" y="364" width="220" height="46" rx="8" fill="#e6f4ea" stroke="#23794a" stroke-width="2"/>
+<text x="230.0" y="393" font-size="18" text-anchor="middle" fill="#1f2933">B luego c</text>
+<line x1="343" y1="387" x2="688" y2="345" stroke="#4b5563" stroke-width="2" marker-end="url(#f)"/>
+<rect x="120" y="430" width="220" height="46" rx="8" fill="#e6f4ea" stroke="#23794a" stroke-width="2"/>
+<text x="230.0" y="459" font-size="18" text-anchor="middle" fill="#1f2933">B luego d</text>
+<line x1="343" y1="453" x2="688" y2="420" stroke="#4b5563" stroke-width="2" marker-end="url(#f)"/>
+<rect x="690" y="97" width="180" height="46" rx="8" fill="#fbe9e7" stroke="#b3372b" stroke-width="2"/>
+<text x="780.0" y="126" font-size="18" text-anchor="middle" fill="#1f2933">{A, B}</text>
+<rect x="690" y="172" width="180" height="46" rx="8" fill="#e8f1fb" stroke="#1f6feb" stroke-width="2"/>
+<text x="780.0" y="201" font-size="18" text-anchor="middle" fill="#1f2933">{A, c}</text>
+<rect x="690" y="247" width="180" height="46" rx="8" fill="#e8f1fb" stroke="#1f6feb" stroke-width="2"/>
+<text x="780.0" y="276" font-size="18" text-anchor="middle" fill="#1f2933">{A, d}</text>
+<rect x="690" y="322" width="180" height="46" rx="8" fill="#e8f1fb" stroke="#1f6feb" stroke-width="2"/>
+<text x="780.0" y="351" font-size="18" text-anchor="middle" fill="#1f2933">{B, c}</text>
+<rect x="690" y="397" width="180" height="46" rx="8" fill="#e8f1fb" stroke="#1f6feb" stroke-width="2"/>
+<text x="780.0" y="426" font-size="18" text-anchor="middle" fill="#1f2933">{B, d}</text>
+<text x="500" y="535" font-size="18" text-anchor="middle" fill="#1f2933" font-weight="700">2 × 3 = 6 recorridos, pero solo 5 comités: {A, B} llega dos veces</text>
+</svg>

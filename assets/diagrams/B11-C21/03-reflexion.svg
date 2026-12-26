@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Reflexión de un camino que cruza la diagonal</title>
+<desc>Un camino de 3 pasos este y 3 norte que sobrepasa la diagonal se refleja desde su primer punto de falta y termina en el punto (2,4).</desc>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4b5563"/></marker></defs>
+<rect x="0" y="0" width="1000" height="560" fill="#fbfbf8"/>
+<text x="500" y="35" font-size="21" text-anchor="middle" fill="#1f2933" font-weight="700">Reflexión: el tramo posterior a la primera falta intercambia E y N</text>
+<line x1="130" y1="500" x2="130" y2="80" stroke="#d5d9e0"/>
+<line x1="235" y1="500" x2="235" y2="80" stroke="#d5d9e0"/>
+<line x1="340" y1="500" x2="340" y2="80" stroke="#d5d9e0"/>
+<line x1="445" y1="500" x2="445" y2="80" stroke="#d5d9e0"/>
+<line x1="550" y1="500" x2="550" y2="80" stroke="#d5d9e0"/>
+<line x1="130" y1="500" x2="550" y2="500" stroke="#d5d9e0"/>
+<line x1="130" y1="395" x2="550" y2="395" stroke="#d5d9e0"/>
+<line x1="130" y1="290" x2="550" y2="290" stroke="#d5d9e0"/>
+<line x1="130" y1="185" x2="550" y2="185" stroke="#d5d9e0"/>
+<line x1="130" y1="80" x2="550" y2="80" stroke="#d5d9e0"/>
+<line x1="130" y1="500" x2="550" y2="80" stroke="#6b7280" stroke-width="2" stroke-dasharray="3 5"/>
+<polyline fill="none" stroke="#1f6feb" stroke-width="5"  points="130,500 235,500 235,395 235,290 340,290 445,290 445,185"/>
+<polyline fill="none" stroke="#b9650a" stroke-width="5" stroke-dasharray="10 6" points="235,290 235,185 235,80 340,80"/>
+<circle cx="235" cy="290" r="9" fill="#b3372b"/>
+<circle cx="445" cy="185" r="9" fill="#1f6feb"/>
+<circle cx="340" cy="80" r="9" fill="#b9650a"/>
+<text x="130" y="530" font-size="15" text-anchor="middle" fill="#1f2933">(0,0)</text>
+<rect x="600" y="100" width="370" height="70" rx="8" fill="#e8f1fb" stroke="#1f6feb" stroke-width="2"/>
+<text x="785.0" y="129" font-size="17" text-anchor="middle" fill="#1f2933">Original (azul): E N N E E N</text>
+<text x="785.0" y="152" font-size="17" text-anchor="middle" fill="#1f2933">termina en (3,3)</text>
+<rect x="600" y="190" width="370" height="70" rx="8" fill="#fbe9e7" stroke="#b3372b" stroke-width="2"/>
+<text x="785.0" y="219" font-size="17" text-anchor="middle" fill="#1f2933">Primera falta: punto (1,2)</text>
+<text x="785.0" y="242" font-size="17" text-anchor="middle" fill="#1f2933">más pasos N que E</text>
+<rect x="600" y="280" width="370" height="70" rx="8" fill="#fdf1df" stroke="#b9650a" stroke-width="2"/>
+<text x="785.0" y="309" font-size="17" text-anchor="middle" fill="#1f2933">Reflejado (naranja): E N N N N E</text>
+<text x="785.0" y="332" font-size="17" text-anchor="middle" fill="#1f2933">termina en (2,4)</text>
+<rect x="600" y="390" width="370" height="90" rx="8" fill="#e6f4ea" stroke="#23794a" stroke-width="2"/>
+<text x="785.0" y="418" font-size="17" text-anchor="middle" fill="#1f2933">Caminos malos ↔ caminos a (2,4)</text>
+<text x="785.0" y="441" font-size="17" text-anchor="middle" fill="#1f2933">C(6,4) = 15</text>
+<text x="785.0" y="464" font-size="17" text-anchor="middle" fill="#1f2933">buenos = C(6,3) − 15 = 5</text>
+</svg>

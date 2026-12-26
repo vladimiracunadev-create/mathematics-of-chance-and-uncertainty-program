@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="Arial, Helvetica, sans-serif">
+<title>Contar por complemento</title>
+<desc>Claves de 4 símbolos sobre 36: el total menos las que no tienen dígitos da las que tienen al menos uno.</desc>
+<rect x="0" y="0" width="1000" height="560" fill="#fbfdff"/>
+<text x="500" y="44" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Complemento: total menos lo que no queremos</text>
+<rect x="60" y="80" width="880" height="300" rx="8" fill="#f1f5f9" stroke="#475569" stroke-width="2"/>
+<text x="500" y="115" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Universo: todas las claves de 4 símbolos (26 letras + 10 dígitos)</text>
+<text x="500" y="142" font-size="18" text-anchor="middle" fill="#0f172a">36⁴ = 1.679.616</text>
+<rect x="90" y="170" width="240" height="180" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<rect x="345" y="170" width="565" height="180" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="210" y="215" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Sin ningún dígito</text>
+<text x="210" y="247" font-size="17" text-anchor="middle" fill="#0f172a">(solo letras)</text>
+<text x="210" y="279" font-size="17" text-anchor="middle" fill="#0f172a">26⁴ = 456.976</text>
+<text x="210" y="311" font-size="17" text-anchor="middle" fill="#0f172a">fácil de contar</text>
+<text x="627" y="215" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Con al menos un dígito</text>
+<text x="627" y="247" font-size="17" text-anchor="middle" fill="#0f172a">muchos casos: 1, 2, 3 o 4 dígitos</text>
+<text x="627" y="279" font-size="17" text-anchor="middle" fill="#0f172a">1.679.616 - 456.976 = 1.222.640</text>
+<text x="627" y="311" font-size="17" text-anchor="middle" fill="#0f172a">se obtiene sin separar casos</text>
+<rect x="180" y="420" width="640" height="90" rx="8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+<text x="500.0" y="457.875" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">|A| = |U| - |U sin A|</text>
+<text x="500.0" y="485.425" font-size="19" text-anchor="middle" fill="#0f172a">Los dos trozos no se solapan y llenan el universo</text>
+</svg>

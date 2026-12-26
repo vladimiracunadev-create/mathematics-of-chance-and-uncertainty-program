@@ -3,9 +3,9 @@
 
 # 📜 Registro de cambios
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 231 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 254 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-231-2e8b57?style=flat-square)](docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-254-2e8b57?style=flat-square)](docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](LICENSE-CONTENT.md)
 
 [🏠 Inicio](README.md) ·
 [👋 Empieza](docs/EMPIEZA-AQUI.md) ·
@@ -29,7 +29,7 @@ Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). E
 
 ## Sin publicar (sigue en 0.1.0)
 
-- **Clases desarrolladas: los bloques B01 a B10 completos** (231 clases), con 2 SVG, ejercicios resueltos, laboratorio en Python y referencias cada una; sin revisión humana independiente.
+- **Clases desarrolladas: los bloques B01 a B11** (254 clases; 28 cumplen el estándar de 5.000 palabras, 3 SVG y 5 ejercicios, y 226 son versiones breves por ampliar); sin revisión humana independiente.
 - **Bloque B02 con sus 21 clases desarrolladas** (41 en total), con 2 SVG, ejercicios resueltos, laboratorio en Python y referencias cada una; sin revisión humana independiente.
 - **Bloque B01 con sus 20 clases desarrolladas**: 15 clases nuevas, cada una con 2 SVG, ejercicios resueltos, laboratorio en Python y referencias; sin revisión humana independiente.
 - **Estándar de clase**: al menos 5.000 palabras de prosa, 3 SVG y 5 ejercicios. 226 clases ya publicadas son versiones breves pendientes de ampliar.

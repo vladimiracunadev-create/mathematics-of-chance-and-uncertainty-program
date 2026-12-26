@@ -3,9 +3,9 @@
 
 # 📊 Estado del programa
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 231 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 254 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-231-2e8b57?style=flat-square)](../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-254-2e8b57?style=flat-square)](../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) ·
 [👋 Empieza](../docs/EMPIEZA-AQUI.md) ·
@@ -37,11 +37,11 @@ Nombre recomendado de repositorio: `mathematics-of-chance-and-uncertainty-progra
 
 ## Estado de desarrollo real (iteración de clases piloto)
 
-Desarrolladas (estado «desarrollada; revisión independiente pendiente», validadas con `scripts/validate_lesson.py --run-code`): las 231 clases de los bloques B01 a B10.
+Desarrolladas (estado «desarrollada; revisión independiente pendiente», validadas con `scripts/validate_lesson.py --run-code`): las 254 clases de los bloques B01 a B11.
 
-**Extensión:** solo 5 clases (B01-C01, C03, C05, C07 y C09) cumplen el estándar de 5.000 palabras, 3 SVG y 5 ejercicios. Las otras 226 desarrolladas son versiones breves (aproximadamente 1.000 a 1.800 palabras, 2 SVG) y están listadas en `curriculum/pendientes-ampliacion.json`.
+**Extensión:** 28 clases cumplen el estándar de 5.000 palabras, 3 SVG y 5 ejercicios. Otras 226 desarrolladas son versiones breves (aproximadamente 1.000 a 1.800 palabras, 2 SVG), listadas en `curriculum/pendientes-ampliacion.json`.
 
-Limitaciones: ninguna está revisada ni aprobada por una persona; las referencias que no se abrieron están marcadas «consulta en línea no verificada»; el borrador fue redactado con asistencia de IA. Las 2.512 clases restantes siguen en estado «temario revisado; desarrollo pendiente». La meta de 13.715.000 palabras, 8.229 SVG y 13.715 ejercicios NO está cumplida (≈0,2 %). Siguiente: B01-C11 y el resto de B01 por orden de prerrequisitos. Guía: `docs/guia-redaccion-clase.md`.
+Limitaciones: ninguna está revisada ni aprobada por una persona; las referencias que no se abrieron están marcadas «consulta en línea no verificada»; el borrador fue redactado con asistencia de IA. Las 2.489 clases restantes siguen en estado «temario revisado; desarrollo pendiente». La meta de 13.715.000 palabras, 8.229 SVG y 13.715 ejercicios NO está cumplida (≈0,2 %). Siguiente: B01-C11 y el resto de B01 por orden de prerrequisitos. Guía: `docs/guia-redaccion-clase.md`.
 
 <!-- pie:inicio -->
 ---

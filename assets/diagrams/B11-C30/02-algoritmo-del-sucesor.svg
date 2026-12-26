@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="Arial, Helvetica, sans-serif">
+<title>Algoritmo del sucesor</title>
+<desc>Para pasar de 1 4 6 7 a 1 5 6 7 en C(7,4) se busca la posición más a la derecha que aún puede subir.</desc>
+<rect x="0" y="0" width="1000" height="560" fill="#fbfdff"/>
+<text x="500" y="44" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Sucesor de (1,4,6,7) con n = 7, k = 4</text>
+<text x="310" y="88" font-size="15" text-anchor="middle" fill="#475569">posición 1</text>
+<text x="430" y="88" font-size="15" text-anchor="middle" fill="#475569">posición 2</text>
+<text x="550" y="88" font-size="15" text-anchor="middle" fill="#475569">posición 3</text>
+<text x="670" y="88" font-size="15" text-anchor="middle" fill="#475569">posición 4</text>
+<text x="230" y="138" font-size="17" text-anchor="end" fill="#0f172a">actual</text>
+<rect x="260" y="100" width="100" height="56" rx="8" fill="#f1f5f9" stroke="#475569" stroke-width="2"/>
+<text x="310" y="136" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">1</text>
+<rect x="380" y="100" width="100" height="56" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="430" y="136" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">4</text>
+<rect x="500" y="100" width="100" height="56" rx="8" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+<text x="550" y="136" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">6</text>
+<rect x="620" y="100" width="100" height="56" rx="8" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+<text x="670" y="136" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">7</text>
+<text x="230" y="218" font-size="17" text-anchor="end" fill="#0f172a">máximo posible</text>
+<rect x="260" y="180" width="100" height="56" rx="8" fill="#f1f5f9" stroke="#475569" stroke-width="2"/>
+<text x="310" y="216" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">4</text>
+<rect x="380" y="180" width="100" height="56" rx="8" fill="#f1f5f9" stroke="#475569" stroke-width="2"/>
+<text x="430" y="216" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">5</text>
+<rect x="500" y="180" width="100" height="56" rx="8" fill="#f1f5f9" stroke="#475569" stroke-width="2"/>
+<text x="550" y="216" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">6</text>
+<rect x="620" y="180" width="100" height="56" rx="8" fill="#f1f5f9" stroke="#475569" stroke-width="2"/>
+<text x="670" y="216" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">7</text>
+<rect x="120" y="265" width="760" height="70" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="500.0" y="293.625" font-size="17" text-anchor="middle" fill="#0f172a">La posición 4 y la 3 ya están en su máximo (7 y 6).</text>
+<text x="500.0" y="318.275" font-size="17" text-anchor="middle" fill="#0f172a">La primera que puede subir, de derecha a izquierda, es la 2: vale 4 &lt; 5.</text>
+<line x1="500" y1="338" x2="500" y2="372" stroke="#475569" stroke-width="2"/>
+<polygon points="500.0,372.0 504.3,363.0 495.7,363.0" fill="#475569"/>
+<text x="230" y="416" font-size="17" text-anchor="end" fill="#0f172a">sucesor</text>
+<rect x="260" y="378" width="100" height="56" rx="8" fill="#f1f5f9" stroke="#475569" stroke-width="2"/>
+<text x="310" y="414" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">1</text>
+<rect x="380" y="378" width="100" height="56" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="430" y="414" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">5</text>
+<rect x="500" y="378" width="100" height="56" rx="8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+<text x="550" y="414" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">6</text>
+<rect x="620" y="378" width="100" height="56" rx="8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+<text x="670" y="414" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">7</text>
+<text x="500" y="475" font-size="17" text-anchor="middle" fill="#0f172a">Verde: subió en 1. Azul: cada posición posterior toma el valor anterior más 1.</text>
+<text x="500" y="515" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">El máximo de la posición i es n - k + i.</text>
+</svg>

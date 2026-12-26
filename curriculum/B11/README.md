@@ -3,9 +3,9 @@
 
 # 📘 Bloque 11 — Conteo básico
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 231 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 254 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-231-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-254-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -41,7 +41,7 @@ Después aparecen los coeficientes binomiales, que son los números de las combi
 
 La última parte del bloque trata de estrategias y de hábitos. Contar por complemento, es decir, contar lo que no queremos y restarlo del total. Contar dos veces la misma cosa de dos maneras para obtener una igualdad. Enumerar combinaciones en orden lexicográfico, que es el orden del diccionario. Elegir una combinación al azar de modo que todas tengan la misma probabilidad. Verificar con ordenador los conteos pequeños. Y, por fin, entender cómo crece la cantidad de combinaciones cuando cambian los parámetros, algo que explica por qué ciertos problemas pasan en pocos pasos de «manejables» a «imposibles de enumerar».
 
-Una advertencia sobre el estado del trabajo. El temario de las veintitrés clases está revisado, pero todas ellas son todavía fichas por desarrollar. El estado de cada clase figura en la tabla de clases de la guía del bloque y el de todo el programa en el [estado del programa](../../docs/status.md); ninguna se considera completa sin revisión humana independiente. Este documento es, por tanto, una guía de estudio que explica con calma lo que se estudiará, no una colección de clases terminadas ni revisadas por una persona independiente. Los ejemplos numéricos que aparecen aquí se comprobaron con código antes de escribirlos.
+Una advertencia sobre el estado del trabajo. Las clases de este bloque están desarrolladas, cada una con diagramas, ejercicios resueltos y fuentes; ninguna se considera completa sin una revisión humana independiente. El estado de cada clase figura en la tabla de clases de la guía del bloque y el de todo el programa en el [estado del programa](../../docs/status.md); ninguna se considera completa sin revisión humana independiente. Este documento es, por tanto, una guía de estudio que explica con calma lo que se estudiará, no una colección de clases terminadas ni revisadas por una persona independiente. Los ejemplos numéricos que aparecen aquí se comprobaron con código antes de escribirlos.
 
 Un último matiz sobre el espíritu del bloque. Aquí no hay apuestas, ni sistemas, ni consejos para ganar. Los ejemplos hablan de claves, comités, cajas, palabras y barajas, y cualquier mención a sorteos es solo un caso de conteo. Contar bien las posibilidades no permite predecir un sorteo honesto; permite, como mucho, saber qué tan pequeña es la parte favorable dentro del conjunto total.
 
@@ -120,34 +120,34 @@ Para leer el cuadro, empieza por la casilla de arriba a la derecha: elegir sin r
 <!-- clases:inicio -->
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
-| [B11-C01 — Regla aditiva](B11-C01.md) | 📝 ficha (por desarrollar) | B01, B06 |
-| [B11-C03 — Regla multiplicativa](B11-C03.md) | 📝 ficha (por desarrollar) | B01, B06 |
-| [B11-C05 — Factorial](B11-C05.md) | 📝 ficha (por desarrollar) | B01, B06 |
-| [B11-C07 — Permutaciones](B11-C07.md) | 📝 ficha (por desarrollar) | B01, B06 |
-| [B11-C09 — Variaciones](B11-C09.md) | 📝 ficha (por desarrollar) | B01, B06 |
-| [B11-C11 — Combinaciones](B11-C11.md) | 📝 ficha (por desarrollar) | B01, B06 |
-| [B11-C13 — Repeticiones](B11-C13.md) | 📝 ficha (por desarrollar) | B01, B06 |
-| [B11-C15 — Multiconjuntos](B11-C15.md) | 📝 ficha (por desarrollar) | B01, B06 |
-| [B11-C17 — Coeficientes binomiales](B11-C17.md) | 📝 ficha (por desarrollar) | B01, B06 |
-| [B11-C19 — Triángulo de Pascal](B11-C19.md) | 📝 ficha (por desarrollar) | B01, B06 |
-| [B11-C21 — Principio de biyección](B11-C21.md) | 📝 ficha (por desarrollar) | B01, B06 |
-| [B11-C22 — Orden con y sin reemplazo](B11-C22.md) | 📝 ficha (por desarrollar) | B01, B06 |
-| [B11-C23 — Selección sin orden](B11-C23.md) | 📝 ficha (por desarrollar) | B01, B06 |
-| [B11-C24 — Conteo de arreglos con elementos repetidos](B11-C24.md) | 📝 ficha (por desarrollar) | B01, B06 |
-| [B11-C25 — Coeficientes multinomiales](B11-C25.md) | 📝 ficha (por desarrollar) | B01, B06 |
-| [B11-C26 — Identidades de Pascal y Vandermonde](B11-C26.md) | 📝 ficha (por desarrollar) | B01, B06 |
-| [B11-C27 — Estrellas y barras](B11-C27.md) | 📝 ficha (por desarrollar) | B01, B06 |
-| [B11-C28 — Conteo por complemento](B11-C28.md) | 📝 ficha (por desarrollar) | B01, B06 |
-| [B11-C29 — Doble conteo](B11-C29.md) | 📝 ficha (por desarrollar) | B01, B06 |
-| [B11-C30 — Enumeración lexicográfica](B11-C30.md) | 📝 ficha (por desarrollar) | B01, B06 |
-| [B11-C31 — Muestreo uniforme de combinaciones](B11-C31.md) | 📝 ficha (por desarrollar) | B01, B06 |
-| [B11-C32 — Verificación de conteos pequeños](B11-C32.md) | 📝 ficha (por desarrollar) | B01, B06 |
-| [B11-C33 — Crecimiento de C(n,k) con k fijo y variable](B11-C33.md) | 📝 ficha (por desarrollar) | B01, B06 |
+| [B11-C01 — Regla aditiva](B11-C01.md) | ✅ desarrollada | B01, B06 |
+| [B11-C03 — Regla multiplicativa](B11-C03.md) | ✅ desarrollada | B01, B06 |
+| [B11-C05 — Factorial](B11-C05.md) | ✅ desarrollada | B01, B06 |
+| [B11-C07 — Permutaciones](B11-C07.md) | ✅ desarrollada | B01, B06 |
+| [B11-C09 — Variaciones](B11-C09.md) | ✅ desarrollada | B01, B06 |
+| [B11-C11 — Combinaciones](B11-C11.md) | ✅ desarrollada | B01, B06 |
+| [B11-C13 — Repeticiones](B11-C13.md) | ✅ desarrollada | B01, B06 |
+| [B11-C15 — Multiconjuntos](B11-C15.md) | ✅ desarrollada | B01, B06 |
+| [B11-C17 — Coeficientes binomiales](B11-C17.md) | ✅ desarrollada | B01, B06 |
+| [B11-C19 — Triángulo de Pascal](B11-C19.md) | ✅ desarrollada | B01, B06 |
+| [B11-C21 — Principio de biyección](B11-C21.md) | ✅ desarrollada | B01, B06 |
+| [B11-C22 — Orden con y sin reemplazo](B11-C22.md) | ✅ desarrollada | B01, B06 |
+| [B11-C23 — Selección sin orden](B11-C23.md) | ✅ desarrollada | B01, B06 |
+| [B11-C24 — Conteo de arreglos con elementos repetidos](B11-C24.md) | ✅ desarrollada | B01, B06 |
+| [B11-C25 — Coeficientes multinomiales](B11-C25.md) | ✅ desarrollada | B01, B06 |
+| [B11-C26 — Identidades de Pascal y Vandermonde](B11-C26.md) | ✅ desarrollada | B01, B06 |
+| [B11-C27 — Estrellas y barras](B11-C27.md) | ✅ desarrollada | B01, B06 |
+| [B11-C28 — Conteo por complemento](B11-C28.md) | ✅ desarrollada | B01, B06 |
+| [B11-C29 — Doble conteo](B11-C29.md) | ✅ desarrollada | B01, B06 |
+| [B11-C30 — Enumeración lexicográfica](B11-C30.md) | ✅ desarrollada | B01, B06 |
+| [B11-C31 — Muestreo uniforme de combinaciones](B11-C31.md) | ✅ desarrollada | B01, B06 |
+| [B11-C32 — Verificación de conteos pequeños](B11-C32.md) | ✅ desarrollada | B01, B06 |
+| [B11-C33 — Crecimiento de C(n,k) con k fijo y variable](B11-C33.md) | ✅ desarrollada | B01, B06 |
 <!-- clases:fin -->
 
 ## Clase por clase
 
-Aquí se describe qué se estudia en cada clase. Cada descripción sigue el mismo guion: la pregunta que responde la clase, su idea central, un ejemplo breve, lo que suele costar y con qué otras clases se conecta. Las veintitrés clases de este bloque son fichas por desarrollar: el temario está revisado, pero su redacción completa está pendiente. Lo que sigue describe lo que se estudiará, no clases ya escritas.
+Aquí se describe qué se estudia en cada clase. Cada descripción sigue el mismo guion: la pregunta que responde la clase, su idea central, un ejemplo breve, lo que suele costar y con qué otras clases se conecta. Lo que sigue describe lo que se estudiará, no clases ya escritas.
 
 ### B11-C01 — Regla aditiva
 
@@ -556,7 +556,7 @@ Segundo, explicas con tus palabras, y con un ejemplo, por qué `C(n,k) = n!/(k!(
 
 Tercero, comprobaste al menos tres de tus conteos con una enumeración pequeña en Python y entiendes por qué esa comprobación aporta confianza. Cuarto, respondes con soltura la autoevaluación de este bloque: [AUTOEVALUACION.md](AUTOEVALUACION.md), con la mayoría de las preguntas resueltas antes de leer las respuestas.
 
-Quinto, puedes decir qué parte del bloque sigue siendo temario por desarrollar. Las veintitrés clases son fichas, y cerrar el bloque como estudiante no equivale a que el programa lo dé por completo ni a que haya habido revisión humana independiente. Esa honestidad forma parte del criterio.
+Quinto, puedes decir qué parte del bloque sigue siendo temario por desarrollar. Esa honestidad forma parte del criterio.
 
 Cuando todo lo anterior se cumpla, estás listo para pasar a los bloques de probabilidad, donde estos conteos se convierten en probabilidades.
 

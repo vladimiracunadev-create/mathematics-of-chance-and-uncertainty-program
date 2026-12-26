@@ -166,11 +166,28 @@ def block_nav(path):
     return ' · '.join(parts)
 
 
+def block_status(i):
+    """Marca de avance de las clases de un bloque, leída de los archivos."""
+    ls = [x for x in _lessons() if x['block'] == i]
+    done = [x for x in ls if _developed(x)]
+    if not done:
+        return '⬜ pendiente'
+    pend = json.loads((ROOT / 'curriculum/pendientes-ampliacion.json').read_text(encoding='utf-8'))
+    short = sum(1 for x in done if x['id'] in pend)
+    if len(done) < len(ls):
+        return f'🚧 {len(done)} de {len(ls)}'
+    if not short:
+        return f'✅ {len(done)} de {len(ls)}'
+    return f'🔸 {len(done)} de {len(ls)} ({short} por ampliar)'
+
+
 def block_index():
-    rows = ['| Bloque | Tema | Clases previstas | Contenido |', '|---|---|---:|---|']
+    rows = ['**Clases:** ✅ resueltas con el estándar completo (5.000 palabras, 3 SVG, 5 ejercicios) · '
+            '🔸 escritas en versión breve, por ampliar · 🚧 en curso · ⬜ pendientes.', '',
+            '| Bloque | Tema | Clases previstas | Clases resueltas | Contenido |', '|---|---|---:|---|---|']
     for i, t, n in _blocks():
         ok = is_redacted(i)
-        rows.append(f'| [B{i}](curriculum/B{i}/README.md) | [{t}](curriculum/B{i}/README.md) | {n} | ' + ('📘 guía de estudio + [autoevaluación](curriculum/B%s/AUTOEVALUACION.md)' % i if ok else '📝 ficha del bloque (guía pendiente)') + ' |')
+        rows.append(f'| [B{i}](curriculum/B{i}/README.md) | [{t}](curriculum/B{i}/README.md) | {n} | {block_status(i)} | ' + ('📘 guía de estudio + [autoevaluación](curriculum/B%s/AUTOEVALUACION.md)' % i if ok else '📝 ficha del bloque (guía pendiente)') + ' |')
     return '\n'.join(rows)
 
 
