@@ -113,7 +113,7 @@ La segunda figura es la más numérica del bloque. Muestra cómo baja el costo m
 
 En el gráfico, el costo variable es el suelo: el costo medio nunca baja de ahí, por mucho que crezca la plataforma. La distancia entre el precio y ese suelo es el margen por usuario, y el punto naranja marca dónde ese margen, multiplicado por los usuarios, cubre el costo fijo. Antes de ese punto hay pérdida; después, ganancia. Todo lo demás son matices sobre esa estructura.
 
-Una nota sobre la numeración. Como en el resto del programa, los identificadores de las clases del núcleo avanzan de dos en dos (C01, C03, hasta C19) y los de la profundización avanzan de uno en uno (C21 a C33). Es un detalle heredado de la numeración del programa y no indica dificultad. Manda la secuencia de estudio, que es la de la tabla.
+Las clases se numeran de forma consecutiva, de C01 a C23, en el mismo orden en que se estudian.
 
 ## Las clases
 
@@ -121,28 +121,28 @@ Una nota sobre la numeración. Como en el resto del programa, los identificadore
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
 | [B62-C01 — Costos fijos](B62-C01.md) | 📝 ficha (por desarrollar) | B50, B61 |
-| [B62-C03 — Costos variables](B62-C03.md) | 📝 ficha (por desarrollar) | B50, B61 |
-| [B62-C05 — Ingresos](B62-C05.md) | 📝 ficha (por desarrollar) | B50, B61 |
-| [B62-C07 — Impuestos](B62-C07.md) | 📝 ficha (por desarrollar) | B50, B61 |
-| [B62-C09 — Externalidades](B62-C09.md) | 📝 ficha (por desarrollar) | B50, B61 |
-| [B62-C11 — Redes](B62-C11.md) | 📝 ficha (por desarrollar) | B50, B61 |
-| [B62-C13 — Competencia](B62-C13.md) | 📝 ficha (por desarrollar) | B50, B61 |
-| [B62-C15 — Incentivos](B62-C15.md) | 📝 ficha (por desarrollar) | B50, B61 |
-| [B62-C17 — Sostenibilidad](B62-C17.md) | 📝 ficha (por desarrollar) | B50, B61 |
-| [B62-C19 — Auditoría económica](B62-C19.md) | 📝 ficha (por desarrollar) | B50, B61 |
-| [B62-C21 — Modelos de ingresos y separación contable](B62-C21.md) | 📝 ficha (por desarrollar) | B50, B61 |
-| [B62-C22 — Costos de infraestructura y datos](B62-C22.md) | 📝 ficha (por desarrollar) | B50, B61 |
-| [B62-C23 — Costos de cumplimiento](B62-C23.md) | 📝 ficha (por desarrollar) | B50, B61 |
-| [B62-C24 — Costos de certificación](B62-C24.md) | 📝 ficha (por desarrollar) | B50, B61 |
-| [B62-C25 — Economías de escala](B62-C25.md) | 📝 ficha (por desarrollar) | B50, B61 |
-| [B62-C26 — Dependencia de proveedores](B62-C26.md) | 📝 ficha (por desarrollar) | B50, B61 |
-| [B62-C27 — Efectos de red](B62-C27.md) | 📝 ficha (por desarrollar) | B50, B61 |
-| [B62-C28 — Concentración y competencia](B62-C28.md) | 📝 ficha (por desarrollar) | B50, B61 |
-| [B62-C29 — Incentivos y conflictos](B62-C29.md) | 📝 ficha (por desarrollar) | B50, B61 |
-| [B62-C30 — Externalidades sanitarias y sociales](B62-C30.md) | 📝 ficha (por desarrollar) | B50, B61 |
-| [B62-C31 — Costos de reclamaciones y errores](B62-C31.md) | 📝 ficha (por desarrollar) | B50, B61 |
-| [B62-C32 — Sostenibilidad financiera y ética](B62-C32.md) | 📝 ficha (por desarrollar) | B50, B61 |
-| [B62-C33 — Métricas de impacto y transparencia](B62-C33.md) | 📝 ficha (por desarrollar) | B50, B61 |
+| [B62-C02 — Costos variables](B62-C02.md) | 📝 ficha (por desarrollar) | B50, B61 |
+| [B62-C03 — Ingresos](B62-C03.md) | 📝 ficha (por desarrollar) | B50, B61 |
+| [B62-C04 — Impuestos](B62-C04.md) | 📝 ficha (por desarrollar) | B50, B61 |
+| [B62-C05 — Externalidades](B62-C05.md) | 📝 ficha (por desarrollar) | B50, B61 |
+| [B62-C06 — Redes](B62-C06.md) | 📝 ficha (por desarrollar) | B50, B61 |
+| [B62-C07 — Competencia](B62-C07.md) | 📝 ficha (por desarrollar) | B50, B61 |
+| [B62-C08 — Incentivos](B62-C08.md) | 📝 ficha (por desarrollar) | B50, B61 |
+| [B62-C09 — Sostenibilidad](B62-C09.md) | 📝 ficha (por desarrollar) | B50, B61 |
+| [B62-C10 — Auditoría económica](B62-C10.md) | 📝 ficha (por desarrollar) | B50, B61 |
+| [B62-C11 — Modelos de ingresos y separación contable](B62-C11.md) | 📝 ficha (por desarrollar) | B50, B61 |
+| [B62-C12 — Costos de infraestructura y datos](B62-C12.md) | 📝 ficha (por desarrollar) | B50, B61 |
+| [B62-C13 — Costos de cumplimiento](B62-C13.md) | 📝 ficha (por desarrollar) | B50, B61 |
+| [B62-C14 — Costos de certificación](B62-C14.md) | 📝 ficha (por desarrollar) | B50, B61 |
+| [B62-C15 — Economías de escala](B62-C15.md) | 📝 ficha (por desarrollar) | B50, B61 |
+| [B62-C16 — Dependencia de proveedores](B62-C16.md) | 📝 ficha (por desarrollar) | B50, B61 |
+| [B62-C17 — Efectos de red](B62-C17.md) | 📝 ficha (por desarrollar) | B50, B61 |
+| [B62-C18 — Concentración y competencia](B62-C18.md) | 📝 ficha (por desarrollar) | B50, B61 |
+| [B62-C19 — Incentivos y conflictos](B62-C19.md) | 📝 ficha (por desarrollar) | B50, B61 |
+| [B62-C20 — Externalidades sanitarias y sociales](B62-C20.md) | 📝 ficha (por desarrollar) | B50, B61 |
+| [B62-C21 — Costos de reclamaciones y errores](B62-C21.md) | 📝 ficha (por desarrollar) | B50, B61 |
+| [B62-C22 — Sostenibilidad financiera y ética](B62-C22.md) | 📝 ficha (por desarrollar) | B50, B61 |
+| [B62-C23 — Métricas de impacto y transparencia](B62-C23.md) | 📝 ficha (por desarrollar) | B50, B61 |
 <!-- clases:fin -->
 
 ## Clase por clase
@@ -155,133 +155,133 @@ La pregunta es qué paga la plataforma aunque nadie la use. Un costo fijo es el 
 
 Un ejemplo breve: si el costo fijo mensual es de 120.000 y hay 10.000 usuarios, cada uno carga 12 de ese costo. Con 100.000 usuarios, cada uno carga solo 1,2. Lo que más cuesta es distinguir lo fijo de lo que parece fijo: un servidor alquilado por meses es fijo, pero si hay que alquilar más al crecer, el costo se parece más a un escalón. Esta clase conecta con Costos variables, con Economías de escala y con el punto de equilibrio que aparece en el segundo gráfico.
 
-### B62-C03 — Costos variables
+### B62-C02 — Costos variables
 
 La pregunta es qué cuesta cada usuario o cada operación adicional. Un costo variable crece al ritmo del uso: comisiones de pago por transacción, consumo de nube por consulta, soporte por reclamación. La idea central es que el costo variable por unidad fija el «suelo» del costo medio. Por mucho que crezca la plataforma, no se puede bajar de ahí.
 
 Un ejemplo breve: si cada usuario cuesta 3,2 al mes y paga 8, el margen por usuario es 4,8. Eso se llama margen de contribución, porque es lo que cada usuario «contribuye» a pagar los costos fijos. Lo que suele costar es clasificar bien: una misma factura puede tener una parte fija y otra variable. Se conecta con Costos fijos, con Ingresos y con Costos de reclamaciones y errores, donde lo variable se ve en su versión más incómoda.
 
-### B62-C05 — Ingresos
+### B62-C03 — Ingresos
 
 La pregunta es de dónde viene el dinero y cuánto de ese dinero es realmente de la plataforma. Los ingresos pueden venir de suscripciones, de comisiones, de publicidad o de la venta de servicios. La idea central es la diferencia entre **ingreso bruto** y **ingreso neto**: no todo lo que pasa por la plataforma es suyo. Una parte se devuelve, otra se paga a terceros y otra pertenece a quien vende.
 
 Un ejemplo breve: si por la plataforma circulan 2.000.000 y la comisión es del 12 %, el ingreso por comisión es de 240.000, no de 2.000.000. Confundir el volumen que circula con el ingreso propio es uno de los errores más comunes al leer cifras. La clase se conecta con Modelos de ingresos y separación contable, y con Impuestos, porque lo que se declara depende de cómo se defina el ingreso.
 
-### B62-C07 — Impuestos
+### B62-C04 — Impuestos
 
 La pregunta es qué parte de lo que entra debe entregarse al Estado y cómo se razona sobre ello sin mezclar jurisdicciones. Esta clase no enseña tarifas, porque cambian con el país, con la fecha y con el texto vigente. Enseña **el método**: identificar qué hecho genera el impuesto, quién es el sujeto obligado, sobre qué base se calcula y qué periodo cubre.
 
 Un ejemplo breve de método: supongamos un impuesto ficticio del 10 % sobre el ingreso neto. Antes de calcular hay que decidir qué es «ingreso neto», y esa decisión puede mover la cifra mucho más que el porcentaje. Lo que más cuesta es resistir la tentación de aplicar una regla de un lugar a otro. Toda tasa debe verificarse en la fuente primaria. La clase conecta con Ingresos, con Costos de cumplimiento y con Auditoría económica.
 
-### B62-C09 — Externalidades
+### B62-C05 — Externalidades
 
 La pregunta es qué efectos produce la plataforma sobre personas que no son parte del trato. Una **externalidad** es un costo o un beneficio que recae en un tercero y que el precio no recoge. Un ejemplo cotidiano es el humo de una fábrica: la fábrica no paga el daño a los vecinos, y por eso tiende a producir más de lo que sería razonable.
 
 La idea central es que, cuando un costo no se paga, desaparece del cálculo de quien lo causa, pero no de la realidad. En una plataforma, las externalidades pueden ser sociales, sanitarias o de otro tipo, y se estudian con más detalle en la clase de externalidades sanitarias y sociales. Lo que cuesta es medirlas, porque no hay una factura que las registre. Se conecta con Incentivos, con Sostenibilidad y con Métricas de impacto.
 
-### B62-C11 — Redes
+### B62-C06 — Redes
 
 La pregunta es por qué una plataforma vale más cuanta más gente la usa. Una red es un conjunto de usuarios conectados, y su valor depende de cuántas conexiones permite. La idea central es el **efecto de red**: cada usuario nuevo mejora el servicio para los que ya estaban, porque hay más con quién interactuar.
 
 Un ejemplo breve: con 10 usuarios hay 45 parejas posibles, con 100 hay 4.950 y con 1.000 hay 499.500. Las conexiones crecen mucho más deprisa que los usuarios. Pero cuidado: el número de parejas posibles es un adorno, no un valor. No todas las parejas se usan ni tienen el mismo peso. Esta clase prepara la de Efectos de red y la de Concentración y competencia.
 
-### B62-C13 — Competencia
+### B62-C07 — Competencia
 
 La pregunta es qué disciplina a una plataforma cuando hay otras alternativas. En un mercado competitivo, los precios y la calidad se ajustan porque los usuarios pueden irse. La idea central es que la competencia no es solo cuántas empresas hay, sino qué tan fácil es cambiar de una a otra.
 
 Un ejemplo breve: si cambiar de plataforma obliga a perder el historial, los contactos y los saldos, el usuario queda «atado» y la competencia real es menor de lo que parece. Lo que suele costar es distinguir competencia aparente de competencia efectiva. La clase conecta con Redes, con Dependencia de proveedores y con Concentración y competencia, donde se usan índices para medir qué tan repartido está un mercado.
 
-### B62-C15 — Incentivos
+### B62-C08 — Incentivos
 
 La pregunta es por qué la gente y las empresas hacen lo que hacen. Un **incentivo** es lo que premia o penaliza una conducta. La idea central es que, si queremos entender el comportamiento de una plataforma, hay que mirar cómo gana dinero, porque ahí está la brújula que orienta sus decisiones.
 
 Un ejemplo breve: si la plataforma gana más cuanto más tiempo permanece cada usuario, tiene un incentivo a retenerlo, aunque a la persona no le convenga. Eso no demuestra mala fe; describe una estructura. Lo que cuesta es no moralizar y no ingenuamente suponer que todos los intereses coinciden. Se conecta con Externalidades, con Incentivos y conflictos, y con Sostenibilidad financiera y ética.
 
-### B62-C17 — Sostenibilidad
+### B62-C09 — Sostenibilidad
 
 La pregunta es si la plataforma puede mantenerse en el tiempo sin agotar nada, ni su caja ni su entorno. La idea central es que la sostenibilidad tiene al menos dos caras: la **financiera**, que pide que los ingresos cubran los costos de forma estable, y la **social**, que pide que el modelo no dependa de dañar a otros.
 
 Un ejemplo breve: una plataforma puede mostrar beneficios este año porque aplaza inversiones en seguridad. Es rentable hoy y frágil mañana. Lo que cuesta es poner horizonte temporal a las cuentas. La clase conecta con Costos fijos, con Externalidades y con la clase posterior de Sostenibilidad financiera y ética, que la profundiza.
 
-### B62-C19 — Auditoría económica
+### B62-C10 — Auditoría económica
 
 La pregunta es cómo comprobamos que las cuentas dicen la verdad. Auditar es contrastar lo que se afirma con la evidencia disponible. La idea central es que una buena auditoría separa **hechos** (lo que ocurrió y se puede comprobar) de **interpretaciones** (lo que se concluye de ellos) y de **supuestos** (lo que se da por cierto sin comprobar).
 
 Un ejemplo breve: una cifra de ingresos puede ser correcta y, sin embargo, engañosa si mezcla ingresos propios con dinero de terceros. Lo que cuesta es pedir y leer la evidencia en lugar de fiarse del resumen. Esta clase cierra el núcleo y conecta con Impuestos, con Modelos de ingresos y separación contable y con Costos de cumplimiento y certificación.
 
-### B62-C21 — Modelos de ingresos y separación contable
+### B62-C11 — Modelos de ingresos y separación contable
 
 La pregunta es cómo se mantiene ordenado el dinero cuando hay varias fuentes y varios dueños. La idea central es la **separación contable**: llevar por separado lo que es de la plataforma, lo que pertenece a los usuarios y lo que se debe a terceros. Mezclarlo oculta la situación real.
 
 Un ejemplo breve: los saldos que los usuarios tienen depositados no son ingresos de la plataforma, son una obligación hacia ellos. Contarlos como ingreso infla la imagen financiera. Lo que cuesta es entender por qué un saldo alto no es riqueza propia. La clase se apoya en Ingresos y en Auditoría económica, y prepara la lectura de Costos de cumplimiento.
 
-### B62-C22 — Costos de infraestructura y datos
+### B62-C12 — Costos de infraestructura y datos
 
 La pregunta es cuánto cuesta mantener funcionando el soporte técnico: servidores, almacenamiento, redes, seguridad y datos. La idea central es que parte de este costo es fijo y parte variable, y que los datos tienen un costo propio de guardarlos, protegerlos y eliminarlos.
 
 Un ejemplo breve: guardar más datos de los necesarios no es gratis. Cuesta almacenamiento, cuesta custodia y cuesta riesgo si hay una filtración. Lo que suele costar es ver el dato como un activo sin ver también su pasivo. La clase conecta con Costos fijos y variables, con Dependencia de proveedores y con Costos de cumplimiento, porque proteger datos suele ser una obligación.
 
-### B62-C23 — Costos de cumplimiento
+### B62-C13 — Costos de cumplimiento
 
 La pregunta es cuánto cuesta cumplir las reglas. El cumplimiento incluye registros, controles, informes, formación y revisiones. La idea central es que este costo existe aunque no se vea y que tiene una parte fija considerable: la norma pide lo mismo a una plataforma pequeña y a una grande.
 
 Un ejemplo breve: si cumplir cuesta 30.000 al año, para una plataforma con 1.000 usuarios son 30 por persona; para una con 100.000, son 0,30. Eso significa que las reglas pueden favorecer sin querer a las grandes. Qué se exige en cada lugar debe verificarse en la norma vigente. Se conecta con Impuestos, con Certificación y con Economías de escala.
 
-### B62-C24 — Costos de certificación
+### B62-C14 — Costos de certificación
 
 La pregunta es cuánto cuesta demostrar a un tercero que el sistema cumple un estándar. Una certificación suele implicar preparación, auditoría externa, correcciones y renovaciones periódicas. La idea central es que certificar no es un gasto único: se repite, y lo que se certifica cambia cuando cambia el sistema.
 
 Un ejemplo breve: certificar que un generador de números aleatorios funciona como se declara cuesta dinero cada vez que se modifica. Lo que cuesta es presupuestar la renovación y no solo la primera vez. Qué certificaciones existen y cuáles se exigen depende del lugar y de la fecha, y debe verificarse en fuente primaria. La clase conecta con Costos de cumplimiento y con Auditoría económica.
 
-### B62-C25 — Economías de escala
+### B62-C15 — Economías de escala
 
 La pregunta es por qué crecer puede abaratar cada unidad. Hay economías de escala cuando el costo medio baja al aumentar la producción, normalmente porque el costo fijo se reparte entre más unidades. La idea central es la fórmula del costo medio: costo fijo dividido entre unidades, más costo variable por unidad.
 
 Un ejemplo con los números del segundo gráfico: con 10.000 usuarios el costo medio es 15,2; con 25.000 es 8; con 100.000 es 4,4. Baja, pero nunca llega a 3,2. Lo que suele costar es notar que la escala no es magia: tiene un suelo, y a veces, al crecer mucho, aparecen costos nuevos. Conecta con Costos fijos y variables, con Efectos de red y con Concentración.
 
-### B62-C26 — Dependencia de proveedores
+### B62-C16 — Dependencia de proveedores
 
 La pregunta es cuánto depende la plataforma de terceros que no controla. Un proveedor puede ser la nube, el procesador de pagos o el proveedor de datos. La idea central es el **riesgo de concentración en un proveedor**: si uno solo sostiene una función crítica, sus decisiones se vuelven decisiones de la plataforma.
 
 Un ejemplo breve: si un solo procesador de pagos gestiona todos los cobros y cambia sus condiciones, la plataforma tiene poco margen para reaccionar. Lo que cuesta es medir esa dependencia, porque funciona bien hasta que deja de funcionar. Conecta con Costos de infraestructura, con Competencia y con Economías de escala, y prepara la gestión de riesgo institucional del bloque siguiente.
 
-### B62-C27 — Efectos de red
+### B62-C17 — Efectos de red
 
 La pregunta es cómo cambia el valor de un servicio al crecer su base de usuarios, y de qué tipo es ese cambio. Hay efectos **directos**, cuando cada usuario ayuda a los demás, y **indirectos**, cuando más usuarios de un lado atraen a más del otro. La idea central es que estos efectos pueden crear círculos virtuosos, pero también barreras para los recién llegados.
 
 Un ejemplo breve: una plataforma con más oferentes atrae a más usuarios, y con más usuarios atrae a más oferentes. Lo que cuesta es no creer que el efecto de red es siempre positivo ni siempre ilimitado: puede saturarse o volverse negativo si se masifica la mala experiencia. Se apoya en Redes y desemboca en Concentración y competencia.
 
-### B62-C28 — Concentración y competencia
+### B62-C18 — Concentración y competencia
 
 La pregunta es qué tan repartido o concentrado está un mercado. Un índice habitual es la suma de los cuadrados de las cuotas de mercado, expresadas en porcentaje. La idea central es que ese número resume en una cifra cuánto pesan los mayores participantes.
 
 Un ejemplo breve: con cuatro empresas de cuotas 40, 30, 20 y 10, el índice es 3.000. Con cuatro empresas iguales de 25, es 2.500. Si las dos pequeñas se fusionan, el índice sube. Lo que cuesta es interpretar el número: qué umbral se considera preocupante lo fija cada autoridad y cada época, y debe consultarse en la fuente. Conecta con Competencia, con Efectos de red y con Economías de escala.
 
-### B62-C29 — Incentivos y conflictos
+### B62-C19 — Incentivos y conflictos
 
 La pregunta es qué ocurre cuando los intereses de la plataforma, de los usuarios y de otros actores chocan. Un conflicto de interés aparece cuando quien decide gana o pierde según la decisión. La idea central es identificar quién gana con cada conducta y si quien decide es quien se beneficia.
 
 Un ejemplo breve: si la misma entidad fija las reglas, cobra por el servicio y resuelve las quejas, hay un conflicto potencial. No implica que obre mal, pero sí que se necesitan controles. Lo que cuesta es describir el conflicto sin acusar. Se apoya en Incentivos y conecta con Auditoría económica y con Sostenibilidad financiera y ética.
 
-### B62-C30 — Externalidades sanitarias y sociales
+### B62-C20 — Externalidades sanitarias y sociales
 
 La pregunta es cómo se piensan los daños a la salud y al entorno social que produce un servicio. Aquí las externalidades de la clase anterior toman forma concreta: costos para las familias, para los servicios de salud y para la comunidad. La idea central es que son costos reales, aunque se paguen en otra cuenta.
 
 Un ejemplo de método con números ficticios: si de 1.000 usuarios 20 sufren un daño que cuesta 500 a cada uno, el costo social es de 10.000, aunque la plataforma no pague nada. Lo que cuesta es medir sin culpar y sin minimizar. Conecta con Externalidades, con Sostenibilidad y con Métricas de impacto. No contiene consejos personales: es un análisis colectivo.
 
-### B62-C31 — Costos de reclamaciones y errores
+### B62-C21 — Costos de reclamaciones y errores
 
 La pregunta es cuánto cuesta equivocarse y atender a quien reclama. Un error puede ser técnico, humano o de proceso. Cada reclamación consume tiempo, soporte y, a veces, compensaciones. La idea central es que la tasa de errores, multiplicada por el costo de resolver cada uno, es un costo variable que crece con la escala.
 
 Un ejemplo breve: con 1.000.000 de operaciones y una tasa de error del 0,5 %, hay 5.000 casos; si cada uno cuesta 6, son 30.000. Lo que suele costar es ver que un porcentaje pequeño puede ser un costo grande. Conecta con Costos variables, con Auditoría económica y con Métricas de impacto.
 
-### B62-C32 — Sostenibilidad financiera y ética
+### B62-C22 — Sostenibilidad financiera y ética
 
 La pregunta es si el negocio se sostiene sin depender de prácticas que no resistirían la luz. La idea central es unir las dos caras de la sostenibilidad: las cuentas que cuadran y la conducta que se puede explicar en público sin vergüenza.
 
 Un ejemplo de análisis: un modelo que solo es rentable si una pequeña parte de los usuarios sufre daños es financieramente sólido pero éticamente frágil, y a largo plazo también puede ser financieramente frágil si cambia la norma. Lo que cuesta es no reducir la ética a un adorno final. Se apoya en Sostenibilidad, en Incentivos y conflictos y en Externalidades sanitarias y sociales.
 
-### B62-C33 — Métricas de impacto y transparencia
+### B62-C23 — Métricas de impacto y transparencia
 
 La pregunta es qué números mostrar para que otros puedan juzgar a la plataforma. Una métrica de impacto mide efectos, no solo actividad. La idea central es que la transparencia exige definir cada métrica, decir cómo se calcula y publicar también sus límites.
 

@@ -117,33 +117,33 @@ La curva oscura de la izquierda es el mundo en el que no pasa nada. La curva ver
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
 | [B23-C01 — Estimadores](B23-C01.md) | 📝 ficha (por desarrollar) | B18, B22, B27 |
-| [B23-C03 — Sesgo](B23-C03.md) | 📝 ficha (por desarrollar) | B18, B22, B27 |
-| [B23-C05 — Consistencia](B23-C05.md) | 📝 ficha (por desarrollar) | B18, B22, B27 |
-| [B23-C07 — Intervalos](B23-C07.md) | 📝 ficha (por desarrollar) | B18, B22, B27 |
-| [B23-C09 — Hipótesis nula](B23-C09.md) | 📝 ficha (por desarrollar) | B18, B22, B27 |
-| [B23-C11 — Valor p](B23-C11.md) | 📝 ficha (por desarrollar) | B18, B22, B27 |
-| [B23-C13 — Potencia](B23-C13.md) | 📝 ficha (por desarrollar) | B18, B22, B27 |
-| [B23-C15 — Errores I y II](B23-C15.md) | 📝 ficha (por desarrollar) | B18, B22, B27 |
-| [B23-C17 — Comparaciones múltiples](B23-C17.md) | 📝 ficha (por desarrollar) | B18, B22, B27 |
-| [B23-C19 — Tamaño de efecto](B23-C19.md) | 📝 ficha (por desarrollar) | B18, B22, B27 |
-| [B23-C21 — Máxima verosimilitud](B23-C21.md) | 📝 ficha (por desarrollar) | B18, B22, B27 |
-| [B23-C22 — Método de momentos](B23-C22.md) | 📝 ficha (por desarrollar) | B18, B22, B27 |
-| [B23-C23 — Información de Fisher](B23-C23.md) | 📝 ficha (por desarrollar) | B18, B22, B27 |
-| [B23-C24 — Cota de Cramér-Rao](B23-C24.md) | 📝 ficha (por desarrollar) | B18, B22, B27 |
-| [B23-C25 — Propiedades de estimadores](B23-C25.md) | 📝 ficha (por desarrollar) | B18, B22, B27 |
-| [B23-C26 — Intervalos exactos y asintóticos](B23-C26.md) | 📝 ficha (por desarrollar) | B18, B22, B27 |
-| [B23-C27 — Pruebas z y t](B23-C27.md) | 📝 ficha (por desarrollar) | B18, B22, B27 |
-| [B23-C28 — Pruebas chi-cuadrado](B23-C28.md) | 📝 ficha (por desarrollar) | B18, B22, B27 |
-| [B23-C29 — Pruebas no paramétricas](B23-C29.md) | 📝 ficha (por desarrollar) | B18, B22, B27 |
-| [B23-C30 — Pruebas de permutación](B23-C30.md) | 📝 ficha (por desarrollar) | B18, B22, B27 |
-| [B23-C31 — Control FWER y FDR](B23-C31.md) | 📝 ficha (por desarrollar) | B18, B22, B27 |
-| [B23-C32 — Equivalencia y no inferioridad](B23-C32.md) | 📝 ficha (por desarrollar) | B18, B22, B27 |
-| [B23-C33 — Análisis de potencia previo](B23-C33.md) | 📝 ficha (por desarrollar) | B18, B22, B27 |
-| [B23-C34 — Intervalos de predicción](B23-C34.md) | 📝 ficha (por desarrollar) | B18, B22, B27 |
-| [B23-C35 — Interpretación incorrecta del valor p](B23-C35.md) | 📝 ficha (por desarrollar) | B18, B22, B27 |
-| [B23-C36 — P-hacking y análisis multiverso](B23-C36.md) | 📝 ficha (por desarrollar) | B18, B22, B27 |
-| [B23-C37 — Replicación y preregistro](B23-C37.md) | 📝 ficha (por desarrollar) | B18, B22, B27 |
-| [B23-C38 — Robustez a especificación errónea](B23-C38.md) | 📝 ficha (por desarrollar) | B18, B22, B27 |
+| [B23-C02 — Sesgo](B23-C02.md) | 📝 ficha (por desarrollar) | B18, B22, B27 |
+| [B23-C03 — Consistencia](B23-C03.md) | 📝 ficha (por desarrollar) | B18, B22, B27 |
+| [B23-C04 — Intervalos](B23-C04.md) | 📝 ficha (por desarrollar) | B18, B22, B27 |
+| [B23-C05 — Hipótesis nula](B23-C05.md) | 📝 ficha (por desarrollar) | B18, B22, B27 |
+| [B23-C06 — Valor p](B23-C06.md) | 📝 ficha (por desarrollar) | B18, B22, B27 |
+| [B23-C07 — Potencia](B23-C07.md) | 📝 ficha (por desarrollar) | B18, B22, B27 |
+| [B23-C08 — Errores I y II](B23-C08.md) | 📝 ficha (por desarrollar) | B18, B22, B27 |
+| [B23-C09 — Comparaciones múltiples](B23-C09.md) | 📝 ficha (por desarrollar) | B18, B22, B27 |
+| [B23-C10 — Tamaño de efecto](B23-C10.md) | 📝 ficha (por desarrollar) | B18, B22, B27 |
+| [B23-C11 — Máxima verosimilitud](B23-C11.md) | 📝 ficha (por desarrollar) | B18, B22, B27 |
+| [B23-C12 — Método de momentos](B23-C12.md) | 📝 ficha (por desarrollar) | B18, B22, B27 |
+| [B23-C13 — Información de Fisher](B23-C13.md) | 📝 ficha (por desarrollar) | B18, B22, B27 |
+| [B23-C14 — Cota de Cramér-Rao](B23-C14.md) | 📝 ficha (por desarrollar) | B18, B22, B27 |
+| [B23-C15 — Propiedades de estimadores](B23-C15.md) | 📝 ficha (por desarrollar) | B18, B22, B27 |
+| [B23-C16 — Intervalos exactos y asintóticos](B23-C16.md) | 📝 ficha (por desarrollar) | B18, B22, B27 |
+| [B23-C17 — Pruebas z y t](B23-C17.md) | 📝 ficha (por desarrollar) | B18, B22, B27 |
+| [B23-C18 — Pruebas chi-cuadrado](B23-C18.md) | 📝 ficha (por desarrollar) | B18, B22, B27 |
+| [B23-C19 — Pruebas no paramétricas](B23-C19.md) | 📝 ficha (por desarrollar) | B18, B22, B27 |
+| [B23-C20 — Pruebas de permutación](B23-C20.md) | 📝 ficha (por desarrollar) | B18, B22, B27 |
+| [B23-C21 — Control FWER y FDR](B23-C21.md) | 📝 ficha (por desarrollar) | B18, B22, B27 |
+| [B23-C22 — Equivalencia y no inferioridad](B23-C22.md) | 📝 ficha (por desarrollar) | B18, B22, B27 |
+| [B23-C23 — Análisis de potencia previo](B23-C23.md) | 📝 ficha (por desarrollar) | B18, B22, B27 |
+| [B23-C24 — Intervalos de predicción](B23-C24.md) | 📝 ficha (por desarrollar) | B18, B22, B27 |
+| [B23-C25 — Interpretación incorrecta del valor p](B23-C25.md) | 📝 ficha (por desarrollar) | B18, B22, B27 |
+| [B23-C26 — P-hacking y análisis multiverso](B23-C26.md) | 📝 ficha (por desarrollar) | B18, B22, B27 |
+| [B23-C27 — Replicación y preregistro](B23-C27.md) | 📝 ficha (por desarrollar) | B18, B22, B27 |
+| [B23-C28 — Robustez a especificación errónea](B23-C28.md) | 📝 ficha (por desarrollar) | B18, B22, B27 |
 <!-- clases:fin -->
 
 ## Clase por clase
@@ -154,111 +154,111 @@ Aquí se describe qué se estudia en cada clase del bloque. Todas son fichas por
 
 La pregunta es cómo convertir una muestra en un número que represente a un parámetro desconocido. Un estimador es una regla, una función de los datos. La media muestral es el ejemplo más sencillo: sumas y divides entre n. Lo importante es que, antes de ver los datos, el estimador es una variable aleatoria, y por eso tiene una distribución. Si tiras un dado diez veces y calculas el promedio, otra tanda de diez tiradas dará otro promedio. Lo que cuesta es separar el estimador, que es la regla, de la estimación, que es el número concreto que sale con unos datos dados. Esta clase abre el bloque y se apoya en las variables aleatorias de B18. Sin ella no se entiende ninguna de las siguientes.
 
-### B23-C03 — Sesgo
+### B23-C02 — Sesgo
 
 ¿Acierta en promedio el estimador? El sesgo es la diferencia entre la esperanza del estimador y el valor verdadero del parámetro. Si es cero, decimos que el estimador es insesgado. La imagen típica es la de un tirador: un estimador sesgado agrupa los disparos lejos de la diana, aunque estén juntos. El ejemplo clásico es la varianza: dividir la suma de cuadrados entre n da un estimador con sesgo, y dividir entre n menos 1 lo corrige. Cuesta aceptar que un estimador con algo de sesgo puede ser mejor que uno insesgado si su dispersión es mucho menor. Se conecta con la clase siguiente, que mira qué ocurre al crecer la muestra.
 
-### B23-C05 — Consistencia
+### B23-C03 — Consistencia
 
 La consistencia pregunta qué pasa cuando tienes cada vez más datos. Un estimador es consistente si se acerca al valor verdadero al aumentar n. Es la versión, aplicada a estimadores, de la ley de los grandes números de B27. Un ejemplo útil es la frecuencia relativa de caras: con 10 tiradas puede estar lejos de la mitad, con 10.000 casi seguro está cerca. Lo que suele costar es distinguir consistencia de insesgadez, porque un estimador puede ser sesgado en muestras pequeñas y consistente, o insesgado y no consistente. Esta clase da sentido a las aproximaciones para muestras grandes que aparecerán en intervalos y pruebas.
 
-### B23-C07 — Intervalos
+### B23-C04 — Intervalos
 
 Un número solo no dice cuánto debemos fiarnos de él. Un intervalo de confianza añade una banda de incertidumbre. Un intervalo del 95 % se construye con un procedimiento que, repetido muchas veces, captura el parámetro en el 95 % de las ocasiones. Un ejemplo: la altura media de una muestra más o menos dos errores estándar. Lo difícil es la interpretación: el 95 % es una propiedad del método, no una probabilidad de que el parámetro esté dentro de este intervalo concreto. Es la clase donde la mentalidad frecuentista se nota más. Conecta con la consistencia, porque a más datos el intervalo se estrecha, y con los contrastes, que pueden leerse como intervalos.
 
-### B23-C09 — Hipótesis nula
+### B23-C05 — Hipótesis nula
 
 Un contraste de hipótesis empieza por fijar una afirmación que se pone a prueba, la hipótesis nula, que suele significar «no hay efecto» o «no hay diferencia». Frente a ella se plantea la hipótesis alternativa. La lógica recuerda a un juicio: se mantiene la inocencia salvo que la evidencia sea suficientemente fuerte. Un ejemplo: la moneda es justa frente a que no lo es. Lo que más cuesta es entender que no rechazar la nula no la prueba cierta; solo indica que los datos no bastan para descartarla. Esta clase prepara el valor p y los errores de decisión, y supone los estimadores y su variabilidad.
 
-### B23-C11 — Valor p
+### B23-C06 — Valor p
 
 El valor p responde a una pregunta muy precisa: si la hipótesis nula fuera cierta, ¿qué probabilidad habría de obtener un resultado al menos tan extremo como el observado? Es un número entre cero y uno. Un ejemplo: 224 caras en 400 tiradas de una moneda supuestamente justa da un valor p cercano a 0,016. Lo difícil es no leerlo como la probabilidad de que la hipótesis nula sea cierta; no es eso. Se calcula bajo el supuesto de que la nula es verdadera. Esta clase es la más malinterpretada del bloque y por eso se revisita en la clase de interpretaciones incorrectas. Conecta con las pruebas z y t, que son las que producen estos valores.
 
-### B23-C13 — Potencia
+### B23-C07 — Potencia
 
 La potencia es la probabilidad de detectar un efecto cuando de verdad existe. Si una prueba tiene potencia del 80 %, de cada cien estudios con un efecto real, unos ochenta lo detectarían. Depende de tres cosas: el tamaño del efecto, el tamaño de la muestra y el nivel alfa elegido. Un ejemplo: con 400 tiradas, distinguir una moneda que cae cara el 55 % de las veces de una justa solo se logra cerca del 52 % de las veces. Cuesta aceptar que un resultado «no significativo» con potencia baja dice poco. Conecta con la clase de errores y con el análisis de potencia previo.
 
-### B23-C15 — Errores I y II
+### B23-C08 — Errores I y II
 
 Todo contraste puede equivocarse de dos maneras. El error de tipo I es rechazar una hipótesis nula que era cierta, una falsa alarma; su probabilidad se llama alfa. El error de tipo II es no rechazar una nula que era falsa, un efecto que se escapa; su probabilidad se llama beta. La potencia es uno menos beta. Piensa en una alarma de incendios: si es muy sensible, suena sin fuego; si es poco sensible, calla ante un incendio. Los dos errores compiten, y solo más datos reducen ambos a la vez. Esta clase es el centro de la segunda figura y conecta con potencia y comparaciones múltiples.
 
-### B23-C17 — Comparaciones múltiples
+### B23-C09 — Comparaciones múltiples
 
 Si haces una prueba con alfa del 5 %, el riesgo de una falsa alarma es del 5 %. Si haces veinte pruebas independientes sobre efectos que no existen, la probabilidad de al menos una falsa alarma sube a cerca del 64 %. Esa inflación es el problema de las comparaciones múltiples. La clase presenta la idea de corregir los umbrales, de forma sencilla con el método de Bonferroni, que divide alfa entre el número de pruebas. Lo que cuesta es decidir cuántas pruebas «cuentan» realmente. Prepara la clase posterior sobre FWER y FDR y la de p-hacking.
 
-### B23-C19 — Tamaño de efecto
+### B23-C10 — Tamaño de efecto
 
 Un valor p pequeño dice que algo es improbable bajo la nula, pero no dice si el efecto importa. El tamaño de efecto mide cuánto se diferencian los grupos, en unidades comprensibles. Una medida frecuente es la diferencia de medias dividida entre la desviación típica. Un ejemplo: una diferencia de 0,02 puntos puede ser «significativa» con una muestra enorme y, aun así, irrelevante en la práctica. Lo que cuesta es fijar qué es «grande» sin recetas mecánicas, porque depende del contexto. Esta clase conecta con la potencia, que depende del efecto, y con la replicación, donde los efectos tienden a encogerse.
 
-### B23-C21 — Máxima verosimilitud
+### B23-C11 — Máxima verosimilitud
 
 ¿Qué valor del parámetro hace más probables los datos que realmente vimos? Esa es la idea de máxima verosimilitud. Se define una función, la verosimilitud, que mide cuán plausible es cada valor del parámetro dado lo observado, y se elige el valor que la maximiza. Un ejemplo: si en 10 tiradas salen 7 caras, la verosimilitud es máxima en 0,7. Cuesta recordar que la verosimilitud no es una probabilidad del parámetro. El método da estimadores con muy buenas propiedades para muestras grandes. Se conecta con la información de Fisher, que mide cuánta curvatura tiene esa función.
 
-### B23-C22 — Método de momentos
+### B23-C12 — Método de momentos
 
 Es la receta más antigua y directa para construir estimadores: igualar los momentos teóricos con los de la muestra. El primer momento es la media; el segundo, relacionado con la varianza. Un ejemplo: si los datos siguen una exponencial, cuya media teórica es uno entre la tasa, igualas la media de los datos a esa expresión y despejas la tasa. Es sencillo, pero a veces menos eficiente que la máxima verosimilitud. Lo que cuesta es ver cuántos momentos hacen falta: tantos como parámetros. Conecta con la clase anterior como método alternativo y con las propiedades de estimadores.
 
-### B23-C23 — Información de Fisher
+### B23-C13 — Información de Fisher
 
 La información de Fisher mide cuánta información sobre el parámetro lleva una observación. Intuitivamente, si la función de verosimilitud es muy puntiaguda alrededor de su máximo, los datos «señalan» con precisión el parámetro; si es plana, no. Un ejemplo: en una exponencial con tasa lambda, la información de una muestra de n datos es n entre lambda al cuadrado. Cuesta ver por qué una cantidad definida con derivadas tiene un significado tan concreto: determina cuánto puede bajar la varianza. Esta clase prepara de forma directa la cota de Cramér-Rao.
 
-### B23-C24 — Cota de Cramér-Rao
+### B23-C14 — Cota de Cramér-Rao
 
 Existe un límite inferior para la varianza de cualquier estimador insesgado: no puedes ser más preciso que el inverso de la información de Fisher. Eso es la cota de Cramér-Rao. Sirve para decir si un estimador es «el mejor posible» o si queda margen. Un ejemplo: en la exponencial, la varianza mínima de un estimador insesgado de la tasa es lambda al cuadrado entre n. Lo difícil es recordar las condiciones de regularidad que la cota exige y que no siempre se cumplen. Cierra el arco que empieza con máxima verosimilitud y fisher, y conecta con las propiedades de estimadores.
 
-### B23-C25 — Propiedades de estimadores
+### B23-C15 — Propiedades de estimadores
 
 Esta clase reúne los criterios para comparar estimadores: sesgo, varianza, error cuadrático medio, consistencia, eficiencia y suficiencia. El error cuadrático medio suma la varianza y el sesgo al cuadrado, y resume la calidad con un solo número. Un ejemplo: un estimador que «encoge» la media hacia cero puede tener sesgo y, aun así, un error cuadrático menor. Lo que cuesta es aceptar que no existe un criterio único: qué estimador es mejor depende de qué pérdida te importa. Se apoya en sesgo, consistencia y Cramér-Rao, y sirve de puente hacia la robustez.
 
-### B23-C26 — Intervalos exactos y asintóticos
+### B23-C16 — Intervalos exactos y asintóticos
 
 Un intervalo exacto tiene la cobertura prometida para cualquier n, pero solo si se cumplen los supuestos del modelo, por ejemplo datos normales. Uno asintótico solo promete la cobertura cuando n es grande. Un ejemplo: para la media de datos normales, el intervalo con la distribución t de Student es exacto; con la normal estándar y una muestra de 10 se queda corto, cubriendo cerca del 91,6 % en lugar del 95 %. Lo que cuesta es saber cuándo «n grande» es suficiente. Se apoya en la clase de intervalos y en el teorema central del límite de B27.
 
-### B23-C27 — Pruebas z y t
+### B23-C17 — Pruebas z y t
 
 Son las pruebas más usadas para comparar medias. La prueba z se usa cuando la desviación típica es conocida o la muestra es grande; la t, cuando hay que estimarla con pocos datos, y su distribución tiene colas más pesadas. Un ejemplo: contrastar si una media de 12,23 difiere de 12 con diez datos. Lo difícil es decidir entre una y dos colas y recordar los supuestos de independencia y normalidad aproximada. Conecta con el valor p, con los intervalos exactos y con las pruebas no paramétricas, que se usan cuando esos supuestos no se sostienen.
 
-### B23-C28 — Pruebas chi-cuadrado
+### B23-C18 — Pruebas chi-cuadrado
 
 Sirven para datos de conteos: ¿encajan los conteos observados con los esperados? Se calcula la suma, sobre las casillas, de la diferencia al cuadrado entre lo observado y lo esperado, dividida entre lo esperado. Un ejemplo: en una tabla de dos por dos con 200 personas ficticias, se compara si dos grupos eligen de forma distinta entre dos opciones. Cuesta recordar que se necesitan conteos esperados no muy pequeños y que la prueba señala asociación, no causa. Conecta con las pruebas z, porque la chi-cuadrado con un grado de libertad es el cuadrado de una z.
 
-### B23-C29 — Pruebas no paramétricas
+### B23-C19 — Pruebas no paramétricas
 
 ¿Qué hacer cuando no quieres suponer una forma concreta para los datos? Las pruebas no paramétricas usan rangos, es decir, el orden de los datos, en lugar de sus valores. Son más robustas ante datos atípicos o muy asimétricos. Un ejemplo: ordenar todos los datos de dos grupos y comparar las sumas de rangos. Lo que cuesta es entender qué hipótesis exactamente se contrasta, porque a menudo no es la igualdad de medias. Se conecta con las pruebas z y t como alternativa y con las pruebas de permutación, que comparten el espíritu de «pocos supuestos».
 
-### B23-C30 — Pruebas de permutación
+### B23-C20 — Pruebas de permutación
 
 La idea es muy intuitiva: si la hipótesis nula dice que los grupos no se diferencian, las etiquetas de grupo son intercambiables. Entonces se barajan las etiquetas de todas las formas posibles y se mira qué tan extraordinaria es la diferencia observada. Un ejemplo: con dos grupos de cinco datos hay 252 maneras de repartirlos, y se cuenta en cuántas la diferencia es tan grande como la observada. Cuesta pensar en términos de «todas las reparticiones» en vez de fórmulas. Conecta con el valor p, que aquí se calcula contando, y con las no paramétricas.
 
-### B23-C31 — Control FWER y FDR
+### B23-C21 — Control FWER y FDR
 
 Dos filosofías para controlar errores cuando hay muchas pruebas. El FWER, tasa de error por familia, es la probabilidad de cometer al menos una falsa alarma; se controla con Bonferroni o con Holm, que son estrictos. El FDR, tasa de falsos descubrimientos, es la proporción esperada de falsos entre los rechazados; se controla con el procedimiento de Benjamini y Hochberg, que es menos estricto y gana potencia. Un ejemplo: con diez valores p, un método rechaza uno y el otro tres. Cuesta elegir según el objetivo: confirmar o explorar. Continúa la clase de comparaciones múltiples.
 
-### B23-C32 — Equivalencia y no inferioridad
+### B23-C22 — Equivalencia y no inferioridad
 
 A veces la pregunta no es «¿hay diferencia?» sino «¿son prácticamente iguales?» o «¿el nuevo método no es peor que el actual por más de un margen aceptable?». Fallar en rechazar la nula no prueba equivalencia. Hace falta cambiar el planteamiento: se fija un margen y se contrasta que la diferencia queda dentro de él, por ejemplo con dos pruebas unilaterales o con un intervalo que cae por completo dentro del margen. Cuesta justificar el margen, que es una decisión del dominio, no de la estadística. Conecta con intervalos y tamaño de efecto.
 
-### B23-C33 — Análisis de potencia previo
+### B23-C23 — Análisis de potencia previo
 
 Antes de recoger los datos conviene calcular cuántos hacen falta. El análisis de potencia previo parte del efecto que quieres detectar, el alfa y la potencia deseada, y despeja n. Un ejemplo: para distinguir una proporción de 0,50 de otra de 0,55 con potencia del 80 %, hacen falta cerca de 783 observaciones. Cuesta fijar un efecto realista, porque efectos pequeños exigen muestras enormes. Un estudio con potencia baja desperdicia recursos y produce resultados poco fiables. Retoma la clase de potencia y la de tamaño de efecto.
 
-### B23-C34 — Intervalos de predicción
+### B23-C24 — Intervalos de predicción
 
 Un intervalo de confianza habla de un parámetro; un intervalo de predicción habla de una observación futura. Son distintos y el segundo es siempre más ancho, porque suma dos fuentes de incertidumbre: la del parámetro estimado y la variabilidad propia de un dato nuevo. Un ejemplo: con muchos datos la media se conoce casi exacta, pero una observación individual sigue siendo muy variable. Se confunden con frecuencia. Se apoya en la clase de intervalos y anticipa los modelos de regresión de B25.
 
-### B23-C35 — Interpretación incorrecta del valor p
+### B23-C25 — Interpretación incorrecta del valor p
 
 Esta clase recopila los errores típicos. El valor p no es la probabilidad de que la nula sea cierta, ni la probabilidad de que el resultado se deba al azar, ni mide la importancia del efecto. Un valor p de 0,04 y uno de 0,06 no son tan distintos como sugiere el umbral. Se estudia por qué estas lecturas son tentadoras y cómo reformular las conclusiones. Cuesta porque el lenguaje cotidiano empuja hacia la lectura equivocada. Conecta con el valor p y con la replicación, y es una clase de las más prácticas del bloque.
 
-### B23-C36 — P-hacking y análisis multiverso
+### B23-C26 — P-hacking y análisis multiverso
 
 El p-hacking consiste en probar caminos hasta que aparece un valor p pequeño: cambiar la variable, quitar datos, redefinir grupos. Aunque cada paso parezca razonable, el conjunto equivale a muchas pruebas sin corregir. Un ejemplo: con veinte contrastes sobre efectos nulos, cerca del 64 % de las veces alguno sale significativo. El análisis multiverso propone lo contrario: mostrar todos los análisis razonables y ver cuánto cambian las conclusiones. Cuesta reconocer los grados de libertad del analista. Conecta con comparaciones múltiples y prepara el preregistro.
 
-### B23-C37 — Replicación y preregistro
+### B23-C27 — Replicación y preregistro
 
 Un resultado es más creíble si otra persona, con otros datos, lo repite. La replicación evalúa justo eso. El preregistro es una práctica que consiste en dejar por escrito, antes de ver los datos, la hipótesis, el tamaño de la muestra y el plan de análisis. Así se separa lo confirmatorio de lo exploratorio. Un ejemplo: anunciar con antelación una única prueba principal. Cuesta aceptar que explorar no es malo, siempre que se diga que es exploración. Conecta con el p-hacking y con la potencia previa.
 
-### B23-C38 — Robustez a especificación errónea
+### B23-C28 — Robustez a especificación errónea
 
 Todo modelo es una simplificación. ¿Qué pasa con mis conclusiones si los datos no son normales, si hay dependencia o si la varianza no es constante? La robustez estudia cuán sensible es un procedimiento a que sus supuestos fallen un poco. Un ejemplo: el intervalo para la media suele aguantar bien moderadas desviaciones de la normalidad con muestras grandes, pero no la dependencia entre observaciones. Cuesta no confiar ciegamente en una fórmula. Cierra el bloque y conecta con casi todas las clases, y también con los modelos de B25.
 

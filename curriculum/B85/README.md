@@ -112,31 +112,31 @@ En este caso inventado se parte de mil hipótesis candidatas. Cien describen un 
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
 | [B85-C01 — Hipótesis](B85-C01.md) | 📝 ficha (por desarrollar) | B77, B80, B98 |
-| [B85-C03 — Prerregistro](B85-C03.md) | 📝 ficha (por desarrollar) | B77, B80, B98 |
-| [B85-C05 — Diseño experimental](B85-C05.md) | 📝 ficha (por desarrollar) | B77, B80, B98 |
-| [B85-C07 — Agentes críticos](B85-C07.md) | 📝 ficha (por desarrollar) | B77, B80, B98 |
-| [B85-C09 — Registro de experimentos](B85-C09.md) | 📝 ficha (por desarrollar) | B77, B80, B98 |
-| [B85-C11 — Proveniencia](B85-C11.md) | 📝 ficha (por desarrollar) | B77, B80, B98 |
-| [B85-C13 — Resultados nulos](B85-C13.md) | 📝 ficha (por desarrollar) | B77, B80, B98 |
-| [B85-C15 — Replicación](B85-C15.md) | 📝 ficha (por desarrollar) | B77, B80, B98 |
-| [B85-C17 — Publicación](B85-C17.md) | 📝 ficha (por desarrollar) | B77, B80, B98 |
-| [B85-C19 — Gobernanza](B85-C19.md) | 📝 ficha (por desarrollar) | B77, B80, B98 |
-| [B85-C21 — Formulación de hipótesis falsables](B85-C21.md) | 📝 ficha (por desarrollar) | B77, B80, B98 |
-| [B85-C22 — Prerregistro de experimentos](B85-C22.md) | 📝 ficha (por desarrollar) | B77, B80, B98 |
-| [B85-C23 — Diseño y tamaño de muestra](B85-C23.md) | 📝 ficha (por desarrollar) | B77, B80, B98 |
-| [B85-C24 — Agentes proponentes y críticos](B85-C24.md) | 📝 ficha (por desarrollar) | B77, B80, B98 |
-| [B85-C25 — Control de múltiples hipótesis](B85-C25.md) | 📝 ficha (por desarrollar) | B77, B80, B98 |
-| [B85-C26 — Registro de configuraciones](B85-C26.md) | 📝 ficha (por desarrollar) | B77, B80, B98 |
-| [B85-C27 — Linaje de datos y resultados](B85-C27.md) | 📝 ficha (por desarrollar) | B77, B80, B98 |
-| [B85-C28 — Resultados nulos y publicación](B85-C28.md) | 📝 ficha (por desarrollar) | B77, B80, B98 |
-| [B85-C29 — Replicación independiente](B85-C29.md) | 📝 ficha (por desarrollar) | B77, B80, B98 |
-| [B85-C30 — Revisión bibliográfica reproducible](B85-C30.md) | 📝 ficha (por desarrollar) | B77, B80, B98 |
-| [B85-C31 — Auditoría de citas de IA](B85-C31.md) | 📝 ficha (por desarrollar) | B77, B80, B98 |
-| [B85-C32 — Verificación de resultados](B85-C32.md) | 📝 ficha (por desarrollar) | B77, B80, B98 |
-| [B85-C33 — Ética y autoría](B85-C33.md) | 📝 ficha (por desarrollar) | B77, B80, B98 |
-| [B85-C34 — Límites de autonomía](B85-C34.md) | 📝 ficha (por desarrollar) | B77, B80, B98 |
-| [B85-C35 — Gobernanza y aprobación humana](B85-C35.md) | 📝 ficha (por desarrollar) | B77, B80, B98 |
-| [B85-C36 — Informe de reproducibilidad](B85-C36.md) | 📝 ficha (por desarrollar) | B77, B80, B98 |
+| [B85-C02 — Prerregistro](B85-C02.md) | 📝 ficha (por desarrollar) | B77, B80, B98 |
+| [B85-C03 — Diseño experimental](B85-C03.md) | 📝 ficha (por desarrollar) | B77, B80, B98 |
+| [B85-C04 — Agentes críticos](B85-C04.md) | 📝 ficha (por desarrollar) | B77, B80, B98 |
+| [B85-C05 — Registro de experimentos](B85-C05.md) | 📝 ficha (por desarrollar) | B77, B80, B98 |
+| [B85-C06 — Proveniencia](B85-C06.md) | 📝 ficha (por desarrollar) | B77, B80, B98 |
+| [B85-C07 — Resultados nulos](B85-C07.md) | 📝 ficha (por desarrollar) | B77, B80, B98 |
+| [B85-C08 — Replicación](B85-C08.md) | 📝 ficha (por desarrollar) | B77, B80, B98 |
+| [B85-C09 — Publicación](B85-C09.md) | 📝 ficha (por desarrollar) | B77, B80, B98 |
+| [B85-C10 — Gobernanza](B85-C10.md) | 📝 ficha (por desarrollar) | B77, B80, B98 |
+| [B85-C11 — Formulación de hipótesis falsables](B85-C11.md) | 📝 ficha (por desarrollar) | B77, B80, B98 |
+| [B85-C12 — Prerregistro de experimentos](B85-C12.md) | 📝 ficha (por desarrollar) | B77, B80, B98 |
+| [B85-C13 — Diseño y tamaño de muestra](B85-C13.md) | 📝 ficha (por desarrollar) | B77, B80, B98 |
+| [B85-C14 — Agentes proponentes y críticos](B85-C14.md) | 📝 ficha (por desarrollar) | B77, B80, B98 |
+| [B85-C15 — Control de múltiples hipótesis](B85-C15.md) | 📝 ficha (por desarrollar) | B77, B80, B98 |
+| [B85-C16 — Registro de configuraciones](B85-C16.md) | 📝 ficha (por desarrollar) | B77, B80, B98 |
+| [B85-C17 — Linaje de datos y resultados](B85-C17.md) | 📝 ficha (por desarrollar) | B77, B80, B98 |
+| [B85-C18 — Resultados nulos y publicación](B85-C18.md) | 📝 ficha (por desarrollar) | B77, B80, B98 |
+| [B85-C19 — Replicación independiente](B85-C19.md) | 📝 ficha (por desarrollar) | B77, B80, B98 |
+| [B85-C20 — Revisión bibliográfica reproducible](B85-C20.md) | 📝 ficha (por desarrollar) | B77, B80, B98 |
+| [B85-C21 — Auditoría de citas de IA](B85-C21.md) | 📝 ficha (por desarrollar) | B77, B80, B98 |
+| [B85-C22 — Verificación de resultados](B85-C22.md) | 📝 ficha (por desarrollar) | B77, B80, B98 |
+| [B85-C23 — Ética y autoría](B85-C23.md) | 📝 ficha (por desarrollar) | B77, B80, B98 |
+| [B85-C24 — Límites de autonomía](B85-C24.md) | 📝 ficha (por desarrollar) | B77, B80, B98 |
+| [B85-C25 — Gobernanza y aprobación humana](B85-C25.md) | 📝 ficha (por desarrollar) | B77, B80, B98 |
+| [B85-C26 — Informe de reproducibilidad](B85-C26.md) | 📝 ficha (por desarrollar) | B77, B80, B98 |
 <!-- clases:fin -->
 
 Esta tabla la genera un script a partir del manifiesto del currículo. Indica en qué estado real está cada clase. Si no aparece como desarrollada, es una ficha por desarrollar: su tema está revisado y la guía siguiente lo explica, pero la clase como tal está pendiente.
@@ -147,105 +147,105 @@ Cada ficha cuenta qué pregunta responde la clase, su idea central, un ejemplo b
 
 ### B85-C01 — Hipótesis
 
-La pregunta de esta clase es qué es exactamente una hipótesis y en qué se diferencia de una corazonada o de una descripción. La idea central es que una hipótesis científica afirma algo sobre el mundo que podría resultar falso. «Esta moneda está cargada» no basta, porque no dice cómo ni cuánto. «La probabilidad de cara de esta moneda es mayor que 0,5» ya se puede contrastar con lanzamientos. Un ejemplo breve: un agente observa que una serie de resultados ficticios sube y baja, y propone «hay un ciclo de siete pasos». Para que sea una hipótesis hay que decir qué datos nuevos la refutarían. Lo que más cuesta es resistir la tentación de formular la hipótesis después de ver los datos. Esta clase abre el bloque y se conecta con C03, porque el prerregistro congela la hipótesis, y con C21, que la afina.
+La pregunta de esta clase es qué es exactamente una hipótesis y en qué se diferencia de una corazonada o de una descripción. La idea central es que una hipótesis científica afirma algo sobre el mundo que podría resultar falso. «Esta moneda está cargada» no basta, porque no dice cómo ni cuánto. «La probabilidad de cara de esta moneda es mayor que 0,5» ya se puede contrastar con lanzamientos. Un ejemplo breve: un agente observa que una serie de resultados ficticios sube y baja, y propone «hay un ciclo de siete pasos». Para que sea una hipótesis hay que decir qué datos nuevos la refutarían. Lo que más cuesta es resistir la tentación de formular la hipótesis después de ver los datos. Esta clase abre el bloque y se conecta con C02, porque el prerregistro congela la hipótesis, y con C11, que la afina.
 
-### B85-C03 — Prerregistro
+### B85-C02 — Prerregistro
 
-Aquí se pregunta qué se gana anotando el plan antes de mirar los datos. La idea central es que el prerregistro es un documento fechado donde se declara la hipótesis, las variables, el tamaño de muestra y el análisis que se hará. Después, nadie puede cambiar el análisis hasta que salga el resultado que más le conviene. Piensa en apostar a qué lado caerá una moneda antes de lanzarla, no después. Un ejemplo: antes de ejecutar mil simulaciones, el agente guarda un texto que dice «compararé la media de A y B con una prueba de dos colas y alfa igual a 0,05». Lo que cuesta es aceptar que algunas decisiones razonables no se pueden improvisar. Se conecta con C22, que lo detalla, y con C13, porque los análisis exploratorios se declaran como tales.
+Aquí se pregunta qué se gana anotando el plan antes de mirar los datos. La idea central es que el prerregistro es un documento fechado donde se declara la hipótesis, las variables, el tamaño de muestra y el análisis que se hará. Después, nadie puede cambiar el análisis hasta que salga el resultado que más le conviene. Piensa en apostar a qué lado caerá una moneda antes de lanzarla, no después. Un ejemplo: antes de ejecutar mil simulaciones, el agente guarda un texto que dice «compararé la media de A y B con una prueba de dos colas y alfa igual a 0,05». Lo que cuesta es aceptar que algunas decisiones razonables no se pueden improvisar. Se conecta con C12, que lo detalla, y con C07, porque los análisis exploratorios se declaran como tales.
 
-### B85-C05 — Diseño experimental
+### B85-C03 — Diseño experimental
 
-La pregunta es cómo organizar un experimento para que sus conclusiones valgan algo. La idea central es que un buen diseño separa lo que se quiere medir de lo que podría confundirse con ello. Para eso se usan grupos de comparación, asignación al azar, controles y, cuando es posible, medición ciega. Un ejemplo breve: para comparar dos versiones de un algoritmo de ciencia automática, ambas deben probarse con los mismos datos y las mismas semillas, no una en un día y otra en otro. Lo que cuesta es pensar en las explicaciones alternativas antes de empezar. Esta clase se apoya en C01 y C03 y alimenta a C23, donde se calcula cuántos datos hacen falta.
+La pregunta es cómo organizar un experimento para que sus conclusiones valgan algo. La idea central es que un buen diseño separa lo que se quiere medir de lo que podría confundirse con ello. Para eso se usan grupos de comparación, asignación al azar, controles y, cuando es posible, medición ciega. Un ejemplo breve: para comparar dos versiones de un algoritmo de ciencia automática, ambas deben probarse con los mismos datos y las mismas semillas, no una en un día y otra en otro. Lo que cuesta es pensar en las explicaciones alternativas antes de empezar. Esta clase se apoya en C01 y C02 y alimenta a C13, donde se calcula cuántos datos hacen falta.
 
-### B85-C07 — Agentes críticos
+### B85-C04 — Agentes críticos
 
-Se pregunta quién revisa el trabajo de un agente y por qué ese revisor no debería ser una copia del primero. La idea central es que un agente crítico recibe la tarea de buscar fallos: hipótesis vagas, fugas de datos, comparaciones injustas, conclusiones que exceden la evidencia. Su valor depende de su independencia. Si el crítico comparte modelo, instrucciones y sesgos con el proponente, tenderá a darle la razón. Un ejemplo: el proponente dice «el método mejora un 12 por ciento» y el crítico pregunta con qué línea base se comparó. Cuesta entender que un crítico también puede equivocarse, y que ninguno sustituye a una persona. Se conecta con C24, que lo amplía, y con C19.
+Se pregunta quién revisa el trabajo de un agente y por qué ese revisor no debería ser una copia del primero. La idea central es que un agente crítico recibe la tarea de buscar fallos: hipótesis vagas, fugas de datos, comparaciones injustas, conclusiones que exceden la evidencia. Su valor depende de su independencia. Si el crítico comparte modelo, instrucciones y sesgos con el proponente, tenderá a darle la razón. Un ejemplo: el proponente dice «el método mejora un 12 por ciento» y el crítico pregunta con qué línea base se comparó. Cuesta entender que un crítico también puede equivocarse, y que ninguno sustituye a una persona. Se conecta con C14, que lo amplía, y con C10.
 
-### B85-C09 — Registro de experimentos
+### B85-C05 — Registro de experimentos
 
-La pregunta es qué debe anotarse para poder repetir un experimento mañana, o el año que viene. La idea central es que cada ejecución deja una ficha con la fecha, la versión del código, los parámetros, la semilla, los datos usados y el resultado. Sin esa ficha, un hallazgo es una anécdota. Un ejemplo breve: dos ejecuciones con la misma configuración pero distinta semilla dan resultados distintos, y solo el registro permite saber por qué. Lo que cuesta es la disciplina de anotar también las ejecuciones fallidas. Esta clase conecta con C11, porque el registro alimenta la proveniencia, y con C26, que se centra en las configuraciones.
+La pregunta es qué debe anotarse para poder repetir un experimento mañana, o el año que viene. La idea central es que cada ejecución deja una ficha con la fecha, la versión del código, los parámetros, la semilla, los datos usados y el resultado. Sin esa ficha, un hallazgo es una anécdota. Un ejemplo breve: dos ejecuciones con la misma configuración pero distinta semilla dan resultados distintos, y solo el registro permite saber por qué. Lo que cuesta es la disciplina de anotar también las ejecuciones fallidas. Esta clase conecta con C06, porque el registro alimenta la proveniencia, y con C16, que se centra en las configuraciones.
 
-### B85-C11 — Proveniencia
+### B85-C06 — Proveniencia
 
-Se pregunta de dónde viene cada dato y cada cifra de un informe. La idea central es que la proveniencia es la historia completa de un resultado: qué datos de partida, qué transformaciones, qué código y qué personas o agentes intervinieron. Es como la etiqueta de origen de un alimento, pero para la información. Un ejemplo: una tabla del informe se puede rastrear hasta un archivo concreto, identificado por su huella criptográfica, y hasta el programa que lo generó. Cuesta porque los datos se copian, se limpian y se mezclan, y cada paso puede romper la cadena si nadie lo anota. Se conecta con C09 y con C27, donde se estudia el linaje.
+Se pregunta de dónde viene cada dato y cada cifra de un informe. La idea central es que la proveniencia es la historia completa de un resultado: qué datos de partida, qué transformaciones, qué código y qué personas o agentes intervinieron. Es como la etiqueta de origen de un alimento, pero para la información. Un ejemplo: una tabla del informe se puede rastrear hasta un archivo concreto, identificado por su huella criptográfica, y hasta el programa que lo generó. Cuesta porque los datos se copian, se limpian y se mezclan, y cada paso puede romper la cadena si nadie lo anota. Se conecta con C05 y con C17, donde se estudia el linaje.
 
-### B85-C13 — Resultados nulos
+### B85-C07 — Resultados nulos
 
-La pregunta es qué hacer cuando el experimento no encuentra nada. La idea central es que un resultado nulo no es un fracaso: es información. Dice que, con ese diseño y esa muestra, no se detectó un efecto de cierto tamaño. Un ejemplo breve: tras repetir el análisis con la muestra planeada, la diferencia entre grupos queda dentro de lo que produce el azar. Lo difícil es distinguir «no hay efecto» de «no había datos suficientes para verlo». Si se esconden los nulos, la literatura queda sesgada hacia lo llamativo. Esta clase se conecta con C23, que trata de la potencia, y con C28, donde se discute cómo publicarlos.
+La pregunta es qué hacer cuando el experimento no encuentra nada. La idea central es que un resultado nulo no es un fracaso: es información. Dice que, con ese diseño y esa muestra, no se detectó un efecto de cierto tamaño. Un ejemplo breve: tras repetir el análisis con la muestra planeada, la diferencia entre grupos queda dentro de lo que produce el azar. Lo difícil es distinguir «no hay efecto» de «no había datos suficientes para verlo». Si se esconden los nulos, la literatura queda sesgada hacia lo llamativo. Esta clase se conecta con C13, que trata de la potencia, y con C18, donde se discute cómo publicarlos.
 
-### B85-C15 — Replicación
+### B85-C08 — Replicación
 
-Se pregunta si otra persona, con otros datos o con el mismo método, obtiene lo mismo. La idea central es distinguir dos cosas. Reproducir es rehacer el análisis con los mismos datos y el mismo código. Replicar es repetir el estudio con datos nuevos. Un ejemplo: un agente informa de una diferencia en una simulación; una réplica ejecuta la misma simulación con otras semillas y comprueba que la diferencia se mantiene. Lo que cuesta es aceptar que una réplica fallida es un dato valioso, no una ofensa. Esta clase usa lo aprendido en B77 sobre datos nuevos y se continúa en C29.
+Se pregunta si otra persona, con otros datos o con el mismo método, obtiene lo mismo. La idea central es distinguir dos cosas. Reproducir es rehacer el análisis con los mismos datos y el mismo código. Replicar es repetir el estudio con datos nuevos. Un ejemplo: un agente informa de una diferencia en una simulación; una réplica ejecuta la misma simulación con otras semillas y comprueba que la diferencia se mantiene. Lo que cuesta es aceptar que una réplica fallida es un dato valioso, no una ofensa. Esta clase usa lo aprendido en B77 sobre datos nuevos y se continúa en C19.
 
-### B85-C17 — Publicación
+### B85-C09 — Publicación
 
-La pregunta es qué significa publicar bien un resultado generado con ayuda de una máquina. La idea central es que publicar es hacer algo comprobable y citable, no solo visible. Un buen informe indica qué se hizo, con qué datos, con qué limitaciones y qué partes produjo un sistema automático. Un ejemplo breve: en lugar de afirmar «el método funciona», se escribe «en la simulación descrita, con estas semillas, el método redujo el error medio de 0,42 a 0,37». Cuesta resistir el lenguaje inflado. Se conecta con C13 y C28 por los resultados nulos y con C33 por la autoría.
+La pregunta es qué significa publicar bien un resultado generado con ayuda de una máquina. La idea central es que publicar es hacer algo comprobable y citable, no solo visible. Un buen informe indica qué se hizo, con qué datos, con qué limitaciones y qué partes produjo un sistema automático. Un ejemplo breve: en lugar de afirmar «el método funciona», se escribe «en la simulación descrita, con estas semillas, el método redujo el error medio de 0,42 a 0,37». Cuesta resistir el lenguaje inflado. Se conecta con C07 y C18 por los resultados nulos y con C23 por la autoría.
 
-### B85-C19 — Gobernanza
+### B85-C10 — Gobernanza
 
-Se pregunta quién decide qué puede hacer un agente científico y quién responde si algo sale mal. La idea central es que la gobernanza es el conjunto de reglas, roles y registros que ponen límites claros: qué se aprueba antes, qué se puede automatizar, quién firma. Un ejemplo: un laboratorio decide que ningún agente envía un manuscrito sin aprobación de una persona con nombre y apellido. Lo que cuesta es pasar de la buena intención a reglas verificables. Se conecta con C34, sobre límites de autonomía, y con C35, sobre aprobación humana.
+Se pregunta quién decide qué puede hacer un agente científico y quién responde si algo sale mal. La idea central es que la gobernanza es el conjunto de reglas, roles y registros que ponen límites claros: qué se aprueba antes, qué se puede automatizar, quién firma. Un ejemplo: un laboratorio decide que ningún agente envía un manuscrito sin aprobación de una persona con nombre y apellido. Lo que cuesta es pasar de la buena intención a reglas verificables. Se conecta con C24, sobre límites de autonomía, y con C25, sobre aprobación humana.
 
-### B85-C21 — Formulación de hipótesis falsables
+### B85-C11 — Formulación de hipótesis falsables
 
-Esta clase profundiza en cómo escribir hipótesis que de verdad se puedan refutar. La pregunta es cómo pasar de una idea vaga a un enunciado con condiciones de fallo. La idea central es el criterio de falsabilidad: una afirmación es científica en la medida en que prohíbe algunos resultados posibles. Un ejemplo breve: «la regularización ayuda» no prohíbe nada; «con 200 datos, la regularización reduce el error de validación al menos un 5 por ciento» sí. Cuesta fijar de antemano el umbral. Se conecta con C01, que introdujo la idea, y con C22, que la registra.
+Esta clase profundiza en cómo escribir hipótesis que de verdad se puedan refutar. La pregunta es cómo pasar de una idea vaga a un enunciado con condiciones de fallo. La idea central es el criterio de falsabilidad: una afirmación es científica en la medida en que prohíbe algunos resultados posibles. Un ejemplo breve: «la regularización ayuda» no prohíbe nada; «con 200 datos, la regularización reduce el error de validación al menos un 5 por ciento» sí. Cuesta fijar de antemano el umbral. Se conecta con C01, que introdujo la idea, y con C12, que la registra.
 
-### B85-C22 — Prerregistro de experimentos
+### B85-C12 — Prerregistro de experimentos
 
-Aquí se baja al detalle de redactar un prerregistro útil. La pregunta es qué campos son imprescindibles. La idea central es que el documento debe permitir que un tercero reconstruya el análisis sin adivinar: hipótesis, variables, criterios de exclusión de datos, tamaño de muestra, prueba estadística y regla para decidir. Un ejemplo: se anota que se descartarán las ejecuciones que no terminen, y se explica por qué. Cuesta anticipar los imprevistos; por eso se admite una sección de desviaciones, donde se explican los cambios con honestidad. Se conecta con C03 y C26.
+Aquí se baja al detalle de redactar un prerregistro útil. La pregunta es qué campos son imprescindibles. La idea central es que el documento debe permitir que un tercero reconstruya el análisis sin adivinar: hipótesis, variables, criterios de exclusión de datos, tamaño de muestra, prueba estadística y regla para decidir. Un ejemplo: se anota que se descartarán las ejecuciones que no terminen, y se explica por qué. Cuesta anticipar los imprevistos; por eso se admite una sección de desviaciones, donde se explican los cambios con honestidad. Se conecta con C02 y C16.
 
-### B85-C23 — Diseño y tamaño de muestra
+### B85-C13 — Diseño y tamaño de muestra
 
-La pregunta es cuántos datos hacen falta para que el experimento pueda detectar lo que interesa. La idea central es la potencia: la probabilidad de detectar un efecto real de cierto tamaño. Con muy pocos datos, un efecto real pasa desapercibido; con demasiados, hasta diferencias sin importancia salen significativas. Un ejemplo con cifras, que se resuelve más abajo: para distinguir una proporción de 0,30 de otra de 0,40 con alfa de 0,05 y potencia de 0,80 hacen falta unos 356 datos por grupo. Cuesta elegir el efecto mínimo que importa. Se conecta con C05 y C13.
+La pregunta es cuántos datos hacen falta para que el experimento pueda detectar lo que interesa. La idea central es la potencia: la probabilidad de detectar un efecto real de cierto tamaño. Con muy pocos datos, un efecto real pasa desapercibido; con demasiados, hasta diferencias sin importancia salen significativas. Un ejemplo con cifras, que se resuelve más abajo: para distinguir una proporción de 0,30 de otra de 0,40 con alfa de 0,05 y potencia de 0,80 hacen falta unos 356 datos por grupo. Cuesta elegir el efecto mínimo que importa. Se conecta con C03 y C07.
 
-### B85-C24 — Agentes proponentes y críticos
+### B85-C14 — Agentes proponentes y críticos
 
-Esta clase estudia el reparto de papeles entre agentes. La pregunta es cómo organizar un diálogo entre uno que propone y otro que objeta sin que se pongan de acuerdo por inercia. La idea central es que la crítica útil es específica, verificable y viene con una prueba que pueda ejecutarse. Un ejemplo breve: el crítico no dice «parece débil», sino «repite el experimento con otras diez semillas y reporta el rango». Cuesta diseñar la independencia: distintos modelos, distintas instrucciones, acceso limitado a lo que el otro dijo. Se conecta con C07, con C25 y con C32.
+Esta clase estudia el reparto de papeles entre agentes. La pregunta es cómo organizar un diálogo entre uno que propone y otro que objeta sin que se pongan de acuerdo por inercia. La idea central es que la crítica útil es específica, verificable y viene con una prueba que pueda ejecutarse. Un ejemplo breve: el crítico no dice «parece débil», sino «repite el experimento con otras diez semillas y reporta el rango». Cuesta diseñar la independencia: distintos modelos, distintas instrucciones, acceso limitado a lo que el otro dijo. Se conecta con C04, con C15 y con C22.
 
-### B85-C25 — Control de múltiples hipótesis
+### B85-C15 — Control de múltiples hipótesis
 
-La pregunta es qué ocurre cuando se prueban muchas hipótesis a la vez. La idea central es que cada prueba tiene su propia probabilidad de falso positivo, y esas probabilidades se acumulan. Con veinte pruebas independientes y alfa de 0,05, la probabilidad de encontrar al menos un falso positivo es del 64 por ciento. Existen correcciones, como las de Bonferroni, Holm y Benjamini-Hochberg, que se calculan paso a paso en los ejemplos. Cuesta decidir cuál usar según el objetivo. Un agente que explora sin parar es el caso extremo. Se conecta con C03, C23 y C28.
+La pregunta es qué ocurre cuando se prueban muchas hipótesis a la vez. La idea central es que cada prueba tiene su propia probabilidad de falso positivo, y esas probabilidades se acumulan. Con veinte pruebas independientes y alfa de 0,05, la probabilidad de encontrar al menos un falso positivo es del 64 por ciento. Existen correcciones, como las de Bonferroni, Holm y Benjamini-Hochberg, que se calculan paso a paso en los ejemplos. Cuesta decidir cuál usar según el objetivo. Un agente que explora sin parar es el caso extremo. Se conecta con C02, C13 y C18.
 
-### B85-C26 — Registro de configuraciones
+### B85-C16 — Registro de configuraciones
 
-Esta clase se centra en un detalle que arruina muchos experimentos: la configuración. La pregunta es qué parámetros, versiones y entornos deben fijarse y guardarse. La idea central es tratar la configuración como un dato más, con su propia huella. Un ejemplo: dos archivos de configuración que difieren solo en la semilla producen huellas totalmente distintas, y así el cambio no pasa inadvertido. Cuesta mantener el orden cuando se hacen cambios rápidos. Se conecta con C09, con C11 y con C36, porque el informe final se apoya en este registro.
+Esta clase se centra en un detalle que arruina muchos experimentos: la configuración. La pregunta es qué parámetros, versiones y entornos deben fijarse y guardarse. La idea central es tratar la configuración como un dato más, con su propia huella. Un ejemplo: dos archivos de configuración que difieren solo en la semilla producen huellas totalmente distintas, y así el cambio no pasa inadvertido. Cuesta mantener el orden cuando se hacen cambios rápidos. Se conecta con C05, con C06 y con C26, porque el informe final se apoya en este registro.
 
-### B85-C27 — Linaje de datos y resultados
+### B85-C17 — Linaje de datos y resultados
 
-La pregunta es cómo seguir la pista de un resultado hasta sus datos de origen, paso a paso. La idea central es el grafo de linaje: cada archivo derivado apunta a los archivos de los que salió y al programa que lo produjo. Un ejemplo breve: una figura del informe se asocia a una tabla, la tabla a un script, el script a una versión del código y a unos datos con huella conocida. Cuesta cuando los datos pasan por varias manos o por varios agentes. Se conecta con C11, que presentó la idea, y con C32, porque verificar exige poder seguir el rastro.
+La pregunta es cómo seguir la pista de un resultado hasta sus datos de origen, paso a paso. La idea central es el grafo de linaje: cada archivo derivado apunta a los archivos de los que salió y al programa que lo produjo. Un ejemplo breve: una figura del informe se asocia a una tabla, la tabla a un script, el script a una versión del código y a unos datos con huella conocida. Cuesta cuando los datos pasan por varias manos o por varios agentes. Se conecta con C06, que presentó la idea, y con C22, porque verificar exige poder seguir el rastro.
 
-### B85-C28 — Resultados nulos y publicación
+### B85-C18 — Resultados nulos y publicación
 
-Aquí se une lo aprendido sobre los nulos con la manera de darlos a conocer. La pregunta es cómo evitar el sesgo de publicación, es decir, que solo se difundan los resultados llamativos. La idea central es que un nulo bien diseñado se informa con su intervalo de confianza, su potencia y su contexto. Un ejemplo: «no se detectó diferencia mayor de 0,05 con una muestra de 400 por grupo». Cuesta que los sistemas de incentivos premian la novedad. Se conecta con C13, C17 y C29.
+Aquí se une lo aprendido sobre los nulos con la manera de darlos a conocer. La pregunta es cómo evitar el sesgo de publicación, es decir, que solo se difundan los resultados llamativos. La idea central es que un nulo bien diseñado se informa con su intervalo de confianza, su potencia y su contexto. Un ejemplo: «no se detectó diferencia mayor de 0,05 con una muestra de 400 por grupo». Cuesta que los sistemas de incentivos premian la novedad. Se conecta con C07, C09 y C19.
 
-### B85-C29 — Replicación independiente
+### B85-C19 — Replicación independiente
 
-La pregunta es qué hace que una réplica sea de verdad independiente. La idea central es que no basta con repetir: hay que variar quién lo hace, con qué código y con qué datos, de manera que un error de la versión original no se repita sin querer. Un ejemplo breve: una segunda persona reimplementa el análisis desde el prerregistro, sin mirar el código original, y compara. Cuesta el trabajo extra y la posibilidad de discrepar. Se conecta con C15 y con C32.
+La pregunta es qué hace que una réplica sea de verdad independiente. La idea central es que no basta con repetir: hay que variar quién lo hace, con qué código y con qué datos, de manera que un error de la versión original no se repita sin querer. Un ejemplo breve: una segunda persona reimplementa el análisis desde el prerregistro, sin mirar el código original, y compara. Cuesta el trabajo extra y la posibilidad de discrepar. Se conecta con C08 y con C22.
 
-### B85-C30 — Revisión bibliográfica reproducible
+### B85-C20 — Revisión bibliográfica reproducible
 
-Se pregunta cómo hacer una revisión de la literatura que otra persona pueda repetir. La idea central es documentar la estrategia de búsqueda: dónde se buscó, con qué términos, en qué fecha y con qué criterios se incluyó o excluyó cada fuente. Un agente puede ayudar a cribar, pero no debe decidir en silencio. Un ejemplo: se guarda la lista de resultados con su fecha y las razones de cada exclusión. Cuesta aceptar que cada búsqueda es una fotografía de un momento. Se conecta con C31, porque las citas dudosas se detectan aquí.
+Se pregunta cómo hacer una revisión de la literatura que otra persona pueda repetir. La idea central es documentar la estrategia de búsqueda: dónde se buscó, con qué términos, en qué fecha y con qué criterios se incluyó o excluyó cada fuente. Un agente puede ayudar a cribar, pero no debe decidir en silencio. Un ejemplo: se guarda la lista de resultados con su fecha y las razones de cada exclusión. Cuesta aceptar que cada búsqueda es una fotografía de un momento. Se conecta con C21, porque las citas dudosas se detectan aquí.
 
-### B85-C31 — Auditoría de citas de IA
+### B85-C21 — Auditoría de citas de IA
 
-La pregunta es cómo comprobar que las referencias que escribe un modelo existen y dicen lo que se les atribuye. La idea central es que un modelo de lenguaje puede producir citas verosímiles pero inventadas, con autores y títulos que suenan bien. La auditoría consiste en localizar cada fuente en un catálogo, leer el pasaje citado y confirmar que respalda la frase. Un ejemplo breve: de diez citas generadas, se comprueban una a una y se marcan las que no se pueden encontrar. Cuesta el tiempo que lleva. Se conecta con C30 y con C33.
+La pregunta es cómo comprobar que las referencias que escribe un modelo existen y dicen lo que se les atribuye. La idea central es que un modelo de lenguaje puede producir citas verosímiles pero inventadas, con autores y títulos que suenan bien. La auditoría consiste en localizar cada fuente en un catálogo, leer el pasaje citado y confirmar que respalda la frase. Un ejemplo breve: de diez citas generadas, se comprueban una a una y se marcan las que no se pueden encontrar. Cuesta el tiempo que lleva. Se conecta con C20 y con C23.
 
-### B85-C32 — Verificación de resultados
+### B85-C22 — Verificación de resultados
 
-Esta clase pregunta cómo se comprueba que un resultado es correcto antes de darlo por bueno. La idea central es combinar varios caminos: recalcular con otro método, probar casos con respuesta conocida, buscar contraejemplos y comparar con una línea base sencilla. Un ejemplo: si un agente afirma que un método cuántico supera a uno clásico, se pide la comparación con la versión clásica mejor ajustada, y se separa la teoría de la simulación y del experimento. Cuesta aceptar que concordar con uno mismo no es verificar. Se conecta con C15, C27, C29 y C36.
+Esta clase pregunta cómo se comprueba que un resultado es correcto antes de darlo por bueno. La idea central es combinar varios caminos: recalcular con otro método, probar casos con respuesta conocida, buscar contraejemplos y comparar con una línea base sencilla. Un ejemplo: si un agente afirma que un método cuántico supera a uno clásico, se pide la comparación con la versión clásica mejor ajustada, y se separa la teoría de la simulación y del experimento. Cuesta aceptar que concordar con uno mismo no es verificar. Se conecta con C08, C17, C19 y C26.
 
-### B85-C33 — Ética y autoría
+### B85-C23 — Ética y autoría
 
-La pregunta es quién firma un trabajo hecho con ayuda de un agente y qué debe declararse. La idea central es que la autoría implica responsabilidad, y una máquina no puede asumirla. Por eso la persona responde del contenido y declara qué herramientas usó y para qué. Un ejemplo breve: una nota de método que explica que el agente redactó un borrador del código y que una persona lo revisó línea a línea. Cuesta porque las normas de cada revista o institución varían y cambian, y deben consultarse en la fuente. Se conecta con B98, con C17 y con C35.
+La pregunta es quién firma un trabajo hecho con ayuda de un agente y qué debe declararse. La idea central es que la autoría implica responsabilidad, y una máquina no puede asumirla. Por eso la persona responde del contenido y declara qué herramientas usó y para qué. Un ejemplo breve: una nota de método que explica que el agente redactó un borrador del código y que una persona lo revisó línea a línea. Cuesta porque las normas de cada revista o institución varían y cambian, y deben consultarse en la fuente. Se conecta con B98, con C09 y con C25.
 
-### B85-C34 — Límites de autonomía
+### B85-C24 — Límites de autonomía
 
-Se pregunta hasta dónde se puede dejar actuar a un agente sin que una persona intervenga. La idea central es graduar la autonomía según el daño que un error podría causar y lo fácil que sea deshacerlo. Leer datos públicos es de bajo riesgo; gastar recursos, enviar mensajes o publicar es de alto riesgo y exige puerta humana. Un ejemplo: un agente puede ejecutar simulaciones en un entorno aislado, pero no modificar su propio código de evaluación. Cuesta resistir la comodidad de automatizar todo. Se conecta con C19 y C35.
+Se pregunta hasta dónde se puede dejar actuar a un agente sin que una persona intervenga. La idea central es graduar la autonomía según el daño que un error podría causar y lo fácil que sea deshacerlo. Leer datos públicos es de bajo riesgo; gastar recursos, enviar mensajes o publicar es de alto riesgo y exige puerta humana. Un ejemplo: un agente puede ejecutar simulaciones en un entorno aislado, pero no modificar su propio código de evaluación. Cuesta resistir la comodidad de automatizar todo. Se conecta con C10 y C25.
 
-### B85-C35 — Gobernanza y aprobación humana
+### B85-C25 — Gobernanza y aprobación humana
 
-La pregunta es cómo diseñar las puertas de aprobación para que no sean un trámite vacío. La idea central es que una aprobación solo vale si la persona recibe información suficiente, tiene tiempo para entenderla y puede decir que no sin penalización. Un ejemplo breve: antes de la puerta de publicación, se presenta un resumen de una página con el prerregistro, las desviaciones, los nulos y las réplicas. Cuesta evitar la fatiga de aprobar sin leer. Se conecta con C19, C33 y C34.
+La pregunta es cómo diseñar las puertas de aprobación para que no sean un trámite vacío. La idea central es que una aprobación solo vale si la persona recibe información suficiente, tiene tiempo para entenderla y puede decir que no sin penalización. Un ejemplo breve: antes de la puerta de publicación, se presenta un resumen de una página con el prerregistro, las desviaciones, los nulos y las réplicas. Cuesta evitar la fatiga de aprobar sin leer. Se conecta con C10, C23 y C24.
 
-### B85-C36 — Informe de reproducibilidad
+### B85-C26 — Informe de reproducibilidad
 
 La última clase reúne todo en un documento. La pregunta es qué debe contener un informe para que otra persona pueda comprobarlo. La idea central es una lista de verificación: hipótesis, prerregistro, datos y su origen, configuración y semillas, código con versión, resultados con incertidumbre, nulos, réplicas, uso de agentes y limitaciones. Un ejemplo: el informe incluye una tabla de huellas de los archivos, para que se pueda confirmar que no cambiaron. Cuesta el rigor de no omitir lo incómodo. Se conecta con prácticamente todas las clases anteriores.
 
@@ -273,7 +273,7 @@ Los tres engaños crecen cuando una máquina trabaja deprisa. Probar mil ideas c
 
 El valor p responde a una pregunta muy concreta: si no hubiera ningún efecto, ¿con qué frecuencia vería un resultado tan extremo como este? Un valor p de 0,03 significa que, sin efecto, un resultado así aparecería el 3 por ciento de las veces. No significa que la hipótesis sea cierta con un 97 por ciento de probabilidad. Esa confusión es de las más repetidas y se estudia en los bloques de estadística.
 
-Aquí importa por una razón práctica. Si se hacen veinte pruebas y se informa solo la que sale con p menor que 0,05, el valor p ya no significa lo que dice. El número correcto de comparaciones debe entrar en la cuenta, y eso se aborda en la clase C25.
+Aquí importa por una razón práctica. Si se hacen veinte pruebas y se informa solo la que sale con p menor que 0,05, el valor p ya no significa lo que dice. El número correcto de comparaciones debe entrar en la cuenta, y eso se aborda en la clase C15.
 
 ### Potencia y tamaño de muestra
 
@@ -497,9 +497,9 @@ Al terminar el bloque deberías poder hacer cada una de estas cosas, y comprobar
 
 ## El hilo entre las clases
 
-Si se mira de lejos, el bloque cuenta una historia de confianza en cinco actos. En el primero, hipótesis y prerregistro, se decide qué se va a afirmar y se pone por escrito antes de que los datos puedan influir. Aquí viven C01, C03, C21 y C22. El segundo acto es el diseño: C05 y C23 transforman la pregunta en un experimento con comparación, control y datos suficientes.
+Si se mira de lejos, el bloque cuenta una historia de confianza en cinco actos. En el primero, hipótesis y prerregistro, se decide qué se va a afirmar y se pone por escrito antes de que los datos puedan influir. Aquí viven C01, C02, C11 y C12. El segundo acto es el diseño: C03 y C13 transforman la pregunta en un experimento con comparación, control y datos suficientes.
 
-El tercer acto es la ejecución con agentes. Los agentes proponen, otros critican y todo queda anotado. Es el terreno de C07, C24, C09 y C26. El cuarto acto es el de la trazabilidad y el control de la selección: C11 y C27 aseguran que cada cifra tiene un origen, y C25 asegura que el número de pruebas realizadas entra en la cuenta. El quinto acto es el de la rendición de cuentas: resultados nulos, replicación, publicación, verificación, revisión bibliográfica, auditoría de citas, ética, autoría, límites de autonomía, gobernanza e informe. Son C13, C28, C15, C29, C17, C32, C30, C31, C33, C34, C19, C35 y C36.
+El tercer acto es la ejecución con agentes. Los agentes proponen, otros critican y todo queda anotado. Es el terreno de C04, C14, C05 y C16. El cuarto acto es el de la trazabilidad y el control de la selección: C06 y C17 aseguran que cada cifra tiene un origen, y C15 asegura que el número de pruebas realizadas entra en la cuenta. El quinto acto es el de la rendición de cuentas: resultados nulos, replicación, publicación, verificación, revisión bibliográfica, auditoría de citas, ética, autoría, límites de autonomía, gobernanza e informe. Son C07, C18, C08, C19, C09, C22, C20, C21, C23, C24, C10, C25 y C26.
 
 Hay varios hilos que cruzan los actos. Uno es el del azar: aparece en el valor p, la potencia, las comparaciones múltiples y el caso de los sorteos. Otro es el de la independencia: se necesita en el crítico, en la réplica y en la verificación. Otro es el de la honestidad: se concreta en declarar desviaciones, publicar nulos, citar con verdad y no atribuir a la máquina lo que es responsabilidad humana.
 
@@ -527,9 +527,9 @@ Entre los límites propios de este bloque hay uno que debe quedar claro: aquí s
 
 Una ruta razonable es seguir el orden de las clases, pero no hacerlo de golpe. Dedica una sesión a cada grupo de tres o cuatro clases y cierra cada sesión con un pequeño producto propio.
 
-Para el primer grupo, de C01 a C05, redacta una hipótesis falsable sobre un caso ficticio y su prerregistro de media página. Para el segundo, de C07 a C11, monta un registro de tres ejecuciones con semilla y huella, y escribe tres objeciones de un crítico que se puedan comprobar. Para el tercero, de C13 a C19, escribe un breve informe de un resultado nulo y define quién aprueba qué en un proceso inventado.
+Para el primer grupo, de C01 a C03, redacta una hipótesis falsable sobre un caso ficticio y su prerregistro de media página. Para el segundo, de C04 a C06, monta un registro de tres ejecuciones con semilla y huella, y escribe tres objeciones de un crítico que se puedan comprobar. Para el tercero, de C07 a C10, escribe un breve informe de un resultado nulo y define quién aprueba qué en un proceso inventado.
 
-Para el bloque de profundización, de C21 a C36, el trabajo es más práctico. Calcula el tamaño de muestra de un caso. Aplica las tres correcciones a una lista de valores p. Audita diez citas de un texto, aunque sea escrito por ti, comprobando una por una. Redacta una lista de verificación de reproducibilidad.
+Para el bloque de profundización, de C11 a C26, el trabajo es más práctico. Calcula el tamaño de muestra de un caso. Aplica las tres correcciones a una lista de valores p. Audita diez citas de un texto, aunque sea escrito por ti, comprobando una por una. Redacta una lista de verificación de reproducibilidad.
 
 Cuatro hábitos ayudan mucho. Primero, estima antes de calcular: ¿más o menos cuántos datos crees que hacen falta? Segundo, escribe el resultado en una frase que incluya su incertidumbre. Tercero, intenta refutar tu propia conclusión antes de darla por buena. Cuarto, guarda todo, también lo que no funcionó.
 

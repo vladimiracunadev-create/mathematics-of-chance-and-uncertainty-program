@@ -110,7 +110,7 @@ La segunda figura resume la segunda mitad del bloque. Arriba aparece el problema
 
 ![Problema directo y problema inverso con ruido, y un caso de dos incógnitas casi indistinguibles](../../assets/diagrams/B35/02-problema-directo-e-inverso.svg)
 
-Un detalle de numeración. Los números de las clases de la primera fase avanzan de dos en dos (C01, C03, C05, hasta C19) y los de la segunda avanzan de uno en uno (C21 a C36). Es una herencia de cómo se numeraron las clases del programa. No indica dificultad. Manda siempre la secuencia de estudio de la tabla.
+Las clases se numeran de forma consecutiva, de C01 a C26, en el mismo orden en que se estudian.
 
 ## Las clases
 
@@ -118,31 +118,31 @@ Un detalle de numeración. Los números de las clases de la primera fase avanzan
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
 | [B35-C01 — Entropía](B35-C01.md) | 📝 ficha (por desarrollar) | B04, B18, B25 |
-| [B35-C03 — Entropía cruzada](B35-C03.md) | 📝 ficha (por desarrollar) | B04, B18, B25 |
-| [B35-C05 — KL](B35-C05.md) | 📝 ficha (por desarrollar) | B04, B18, B25 |
-| [B35-C07 — Información mutua](B35-C07.md) | 📝 ficha (por desarrollar) | B04, B18, B25 |
-| [B35-C09 — Codificación](B35-C09.md) | 📝 ficha (por desarrollar) | B04, B18, B25 |
-| [B35-C11 — Identificabilidad](B35-C11.md) | 📝 ficha (por desarrollar) | B04, B18, B25 |
-| [B35-C13 — Problemas mal condicionados](B35-C13.md) | 📝 ficha (por desarrollar) | B04, B18, B25 |
-| [B35-C15 — Regularización inversa](B35-C15.md) | 📝 ficha (por desarrollar) | B04, B18, B25 |
-| [B35-C17 — Complejidad descriptiva](B35-C17.md) | 📝 ficha (por desarrollar) | B04, B18, B25 |
-| [B35-C19 — Límites predictivos](B35-C19.md) | 📝 ficha (por desarrollar) | B04, B18, B25 |
-| [B35-C21 — Entropía condicional](B35-C21.md) | 📝 ficha (por desarrollar) | B04, B18, B25 |
-| [B35-C22 — Regla de cadena de información](B35-C22.md) | 📝 ficha (por desarrollar) | B04, B18, B25 |
-| [B35-C23 — Desigualdad de procesamiento de datos](B35-C23.md) | 📝 ficha (por desarrollar) | B04, B18, B25 |
-| [B35-C24 — Entropía diferencial](B35-C24.md) | 📝 ficha (por desarrollar) | B04, B18, B25 |
-| [B35-C25 — Divergencia Jensen-Shannon](B35-C25.md) | 📝 ficha (por desarrollar) | B04, B18, B25 |
-| [B35-C26 — Compresión y redundancia](B35-C26.md) | 📝 ficha (por desarrollar) | B04, B18, B25 |
-| [B35-C27 — Canales ruidosos](B35-C27.md) | 📝 ficha (por desarrollar) | B04, B18, B25 |
-| [B35-C28 — Capacidad de canal](B35-C28.md) | 📝 ficha (por desarrollar) | B04, B18, B25 |
-| [B35-C29 — Información de Fisher y estimación](B35-C29.md) | 📝 ficha (por desarrollar) | B04, B18, B25 |
-| [B35-C30 — Identificabilidad estructural y práctica](B35-C30.md) | 📝 ficha (por desarrollar) | B04, B18, B25 |
-| [B35-C31 — Regularización de Tikhonov](B35-C31.md) | 📝 ficha (por desarrollar) | B04, B18, B25 |
-| [B35-C32 — Problemas inversos bayesianos](B35-C32.md) | 📝 ficha (por desarrollar) | B04, B18, B25 |
-| [B35-C33 — Incertidumbre de observación](B35-C33.md) | 📝 ficha (por desarrollar) | B04, B18, B25 |
-| [B35-C34 — No identificabilidad en series aleatorias](B35-C34.md) | 📝 ficha (por desarrollar) | B04, B18, B25 |
-| [B35-C35 — Límites de inferencia desde salidas](B35-C35.md) | 📝 ficha (por desarrollar) | B04, B18, B25 |
-| [B35-C36 — Entropía frente a complejidad algorítmica](B35-C36.md) | 📝 ficha (por desarrollar) | B04, B18, B25 |
+| [B35-C02 — Entropía cruzada](B35-C02.md) | 📝 ficha (por desarrollar) | B04, B18, B25 |
+| [B35-C03 — KL](B35-C03.md) | 📝 ficha (por desarrollar) | B04, B18, B25 |
+| [B35-C04 — Información mutua](B35-C04.md) | 📝 ficha (por desarrollar) | B04, B18, B25 |
+| [B35-C05 — Codificación](B35-C05.md) | 📝 ficha (por desarrollar) | B04, B18, B25 |
+| [B35-C06 — Identificabilidad](B35-C06.md) | 📝 ficha (por desarrollar) | B04, B18, B25 |
+| [B35-C07 — Problemas mal condicionados](B35-C07.md) | 📝 ficha (por desarrollar) | B04, B18, B25 |
+| [B35-C08 — Regularización inversa](B35-C08.md) | 📝 ficha (por desarrollar) | B04, B18, B25 |
+| [B35-C09 — Complejidad descriptiva](B35-C09.md) | 📝 ficha (por desarrollar) | B04, B18, B25 |
+| [B35-C10 — Límites predictivos](B35-C10.md) | 📝 ficha (por desarrollar) | B04, B18, B25 |
+| [B35-C11 — Entropía condicional](B35-C11.md) | 📝 ficha (por desarrollar) | B04, B18, B25 |
+| [B35-C12 — Regla de cadena de información](B35-C12.md) | 📝 ficha (por desarrollar) | B04, B18, B25 |
+| [B35-C13 — Desigualdad de procesamiento de datos](B35-C13.md) | 📝 ficha (por desarrollar) | B04, B18, B25 |
+| [B35-C14 — Entropía diferencial](B35-C14.md) | 📝 ficha (por desarrollar) | B04, B18, B25 |
+| [B35-C15 — Divergencia Jensen-Shannon](B35-C15.md) | 📝 ficha (por desarrollar) | B04, B18, B25 |
+| [B35-C16 — Compresión y redundancia](B35-C16.md) | 📝 ficha (por desarrollar) | B04, B18, B25 |
+| [B35-C17 — Canales ruidosos](B35-C17.md) | 📝 ficha (por desarrollar) | B04, B18, B25 |
+| [B35-C18 — Capacidad de canal](B35-C18.md) | 📝 ficha (por desarrollar) | B04, B18, B25 |
+| [B35-C19 — Información de Fisher y estimación](B35-C19.md) | 📝 ficha (por desarrollar) | B04, B18, B25 |
+| [B35-C20 — Identificabilidad estructural y práctica](B35-C20.md) | 📝 ficha (por desarrollar) | B04, B18, B25 |
+| [B35-C21 — Regularización de Tikhonov](B35-C21.md) | 📝 ficha (por desarrollar) | B04, B18, B25 |
+| [B35-C22 — Problemas inversos bayesianos](B35-C22.md) | 📝 ficha (por desarrollar) | B04, B18, B25 |
+| [B35-C23 — Incertidumbre de observación](B35-C23.md) | 📝 ficha (por desarrollar) | B04, B18, B25 |
+| [B35-C24 — No identificabilidad en series aleatorias](B35-C24.md) | 📝 ficha (por desarrollar) | B04, B18, B25 |
+| [B35-C25 — Límites de inferencia desde salidas](B35-C25.md) | 📝 ficha (por desarrollar) | B04, B18, B25 |
+| [B35-C26 — Entropía frente a complejidad algorítmica](B35-C26.md) | 📝 ficha (por desarrollar) | B04, B18, B25 |
 <!-- clases:fin -->
 
 ## Clase por clase
@@ -151,107 +151,107 @@ Aquí se describe qué se estudia en cada clase. Cada descripción sigue el mism
 
 ### B35-C01 — Entropía
 
-La pregunta es: ¿cómo se mide cuánta incertidumbre hay en un fenómeno aleatorio? La idea central es la sorpresa. Un suceso muy probable sorprende poco y uno raro sorprende mucho. La entropía es la sorpresa media, ponderando cada resultado por su probabilidad. Se escribe `H(p) = −Σ p(x) log₂ p(x)`, donde `p(x)` es la probabilidad del resultado `x` y la suma recorre todos los resultados posibles. Un ejemplo breve: una moneda equilibrada tiene entropía de 1 bit, un dado equilibrado de 6 caras tiene unos 2,585 bits y una moneda que sale cara el 90 % de las veces tiene unos 0,469 bits. Lo que suele costar es aceptar que la entropía depende solo de las probabilidades, no de los nombres de los resultados, y que se mide en bits solo si el logaritmo es de base 2. Conecta con la entropía cruzada (C03), con la codificación (C09) y, mucho después, con la entropía condicional (C21).
+La pregunta es: ¿cómo se mide cuánta incertidumbre hay en un fenómeno aleatorio? La idea central es la sorpresa. Un suceso muy probable sorprende poco y uno raro sorprende mucho. La entropía es la sorpresa media, ponderando cada resultado por su probabilidad. Se escribe `H(p) = −Σ p(x) log₂ p(x)`, donde `p(x)` es la probabilidad del resultado `x` y la suma recorre todos los resultados posibles. Un ejemplo breve: una moneda equilibrada tiene entropía de 1 bit, un dado equilibrado de 6 caras tiene unos 2,585 bits y una moneda que sale cara el 90 % de las veces tiene unos 0,469 bits. Lo que suele costar es aceptar que la entropía depende solo de las probabilidades, no de los nombres de los resultados, y que se mide en bits solo si el logaritmo es de base 2. Conecta con la entropía cruzada (C02), con la codificación (C05) y, mucho después, con la entropía condicional (C11).
 
-### B35-C03 — Entropía cruzada
+### B35-C02 — Entropía cruzada
 
-La pregunta es: ¿cuánto cuesta describir un fenómeno cuando se usa un modelo que no es el verdadero? La idea central es que a veces ponemos probabilidades `q` a los resultados mientras la realidad sigue `p`. La entropía cruzada promedia la sorpresa que da el modelo `q` sobre los datos que de verdad salen según `p`, y se escribe `H(p, q) = −Σ p(x) log₂ q(x)`. Un ejemplo: si la realidad es (0,5; 0,25; 0,125; 0,125) y un modelo ingenuo reparte por igual (0,25 en cada caso), la entropía cruzada vale 2 bits, mientras que la entropía verdadera era 1,75 bits. Cuesta distinguir el orden de los argumentos, porque `H(p, q)` no es igual a `H(q, p)`. Conecta con la KL (C05) y, en aprendizaje automático, con la función de pérdida con la que se entrenan los clasificadores, algo que se explica solo como idea y sin entrar en programación de modelos concretos.
+La pregunta es: ¿cuánto cuesta describir un fenómeno cuando se usa un modelo que no es el verdadero? La idea central es que a veces ponemos probabilidades `q` a los resultados mientras la realidad sigue `p`. La entropía cruzada promedia la sorpresa que da el modelo `q` sobre los datos que de verdad salen según `p`, y se escribe `H(p, q) = −Σ p(x) log₂ q(x)`. Un ejemplo: si la realidad es (0,5; 0,25; 0,125; 0,125) y un modelo ingenuo reparte por igual (0,25 en cada caso), la entropía cruzada vale 2 bits, mientras que la entropía verdadera era 1,75 bits. Cuesta distinguir el orden de los argumentos, porque `H(p, q)` no es igual a `H(q, p)`. Conecta con la KL (C03) y, en aprendizaje automático, con la función de pérdida con la que se entrenan los clasificadores, algo que se explica solo como idea y sin entrar en programación de modelos concretos.
 
-### B35-C05 — KL
+### B35-C03 — KL
 
-La pregunta es: ¿cuántos bits extra se pagan por equivocarse de modelo? La respuesta es la divergencia de Kullback-Leibler, `D(p‖q) = Σ p(x) log₂ (p(x)/q(x))`. Es la entropía cruzada menos la entropía: `D(p‖q) = H(p, q) − H(p)`. En el ejemplo de la clase anterior, la diferencia 2 − 1,75 da 0,25 bits de coste extra. La divergencia KL nunca es negativa y vale cero solo cuando `p` y `q` coinciden. Lo que más cuesta es que no es una distancia: no es simétrica. Entre p = (0,9; 0,1) y q = (0,5; 0,5), `D(p‖q)` vale unos 0,531 bits y `D(q‖p)` vale unos 0,737. Conecta con la entropía cruzada (C03), con la información mutua (C07), con Jensen-Shannon (C25) y con la información de Fisher (C29).
+La pregunta es: ¿cuántos bits extra se pagan por equivocarse de modelo? La respuesta es la divergencia de Kullback-Leibler, `D(p‖q) = Σ p(x) log₂ (p(x)/q(x))`. Es la entropía cruzada menos la entropía: `D(p‖q) = H(p, q) − H(p)`. En el ejemplo de la clase anterior, la diferencia 2 − 1,75 da 0,25 bits de coste extra. La divergencia KL nunca es negativa y vale cero solo cuando `p` y `q` coinciden. Lo que más cuesta es que no es una distancia: no es simétrica. Entre p = (0,9; 0,1) y q = (0,5; 0,5), `D(p‖q)` vale unos 0,531 bits y `D(q‖p)` vale unos 0,737. Conecta con la entropía cruzada (C02), con la información mutua (C04), con Jensen-Shannon (C15) y con la información de Fisher (C19).
 
-### B35-C07 — Información mutua
+### B35-C04 — Información mutua
 
-La pregunta es: ¿cuánto me dice una variable sobre otra? La idea central es comparar lo que vemos con lo que veríamos si las variables fueran independientes. La información mutua `I(X; Y)` es la KL entre la distribución conjunta de ambas y el producto de sus distribuciones individuales. Si son independientes vale cero; cuanto más se revelan una a otra, mayor es. Ejemplo: si dos bits iguales coinciden con probabilidad 0,8, la información mutua es unos 0,278 bits. Cuesta aceptar que mide cualquier dependencia, no solo la lineal, y que no dice nada sobre causalidad. Conecta con la entropía condicional (C21), con la regla de la cadena (C22), con los canales (C27 y C28) y con el bloque de regresión y causalidad que ya conoces.
+La pregunta es: ¿cuánto me dice una variable sobre otra? La idea central es comparar lo que vemos con lo que veríamos si las variables fueran independientes. La información mutua `I(X; Y)` es la KL entre la distribución conjunta de ambas y el producto de sus distribuciones individuales. Si son independientes vale cero; cuanto más se revelan una a otra, mayor es. Ejemplo: si dos bits iguales coinciden con probabilidad 0,8, la información mutua es unos 0,278 bits. Cuesta aceptar que mide cualquier dependencia, no solo la lineal, y que no dice nada sobre causalidad. Conecta con la entropía condicional (C11), con la regla de la cadena (C12), con los canales (C17 y C18) y con el bloque de regresión y causalidad que ya conoces.
 
-### B35-C09 — Codificación
+### B35-C05 — Codificación
 
-La pregunta es: ¿cómo se escribe un mensaje con el menor número posible de símbolos? La idea central es que a los resultados frecuentes se les asignan palabras de código cortas y a los raros, largas, como en el código Morse, que usa señales breves para las letras comunes. Hay una cota fundamental: la longitud media de un código sin ambigüedades nunca baja de la entropía. Ejemplo: para cuatro símbolos con probabilidades 0,4; 0,3; 0,2 y 0,1, un código de Huffman usa longitudes 1, 2, 3 y 3 y una media de 1,9 bits por símbolo, frente a una entropía de unos 1,846. Cuesta entender por qué «sin ambigüedades» importa tanto, y por qué un código de longitud fija malgasta bits. Conecta con la entropía (C01), con la compresión y la redundancia (C26) y con la capacidad de canal (C28).
+La pregunta es: ¿cómo se escribe un mensaje con el menor número posible de símbolos? La idea central es que a los resultados frecuentes se les asignan palabras de código cortas y a los raros, largas, como en el código Morse, que usa señales breves para las letras comunes. Hay una cota fundamental: la longitud media de un código sin ambigüedades nunca baja de la entropía. Ejemplo: para cuatro símbolos con probabilidades 0,4; 0,3; 0,2 y 0,1, un código de Huffman usa longitudes 1, 2, 3 y 3 y una media de 1,9 bits por símbolo, frente a una entropía de unos 1,846. Cuesta entender por qué «sin ambigüedades» importa tanto, y por qué un código de longitud fija malgasta bits. Conecta con la entropía (C01), con la compresión y la redundancia (C16) y con la capacidad de canal (C18).
 
-### B35-C11 — Identificabilidad
+### B35-C06 — Identificabilidad
 
-La pregunta es: si conociera los datos con precisión perfecta, ¿podría saber cuál es el parámetro? Un modelo es identificable cuando parámetros distintos producen datos distintos. Ejemplo: si solo observamos el producto `a·b` de dos números y vale 6, hay infinitas parejas (1 y 6, 2 y 3, 1,5 y 4, y así) y nunca sabremos cuál es la verdadera, por mucho que midamos. No es falta de datos; es un defecto de la estructura del modelo. Cuesta separar la identificabilidad, que es una propiedad del modelo, de la falta de precisión, que es una propiedad de los datos. Conecta con el mal condicionamiento (C13), con la identificabilidad estructural y práctica (C30) y con la causalidad de B25.
+La pregunta es: si conociera los datos con precisión perfecta, ¿podría saber cuál es el parámetro? Un modelo es identificable cuando parámetros distintos producen datos distintos. Ejemplo: si solo observamos el producto `a·b` de dos números y vale 6, hay infinitas parejas (1 y 6, 2 y 3, 1,5 y 4, y así) y nunca sabremos cuál es la verdadera, por mucho que midamos. No es falta de datos; es un defecto de la estructura del modelo. Cuesta separar la identificabilidad, que es una propiedad del modelo, de la falta de precisión, que es una propiedad de los datos. Conecta con el mal condicionamiento (C07), con la identificabilidad estructural y práctica (C20) y con la causalidad de B25.
 
-### B35-C13 — Problemas mal condicionados
+### B35-C07 — Problemas mal condicionados
 
-La pregunta es: ¿qué pasa si un error diminuto en los datos provoca un error enorme en la respuesta? Un problema está bien condicionado cuando cambios pequeños en los datos producen cambios pequeños en el resultado, y mal condicionado cuando no. El número de condición de una matriz mide cuánto se amplifica el error. Ejemplo: en un sistema de dos ecuaciones con matriz de filas (1, 1) y (1, 1,0001), cambiar un dato en una diezmilésima (0,0001) mueve la solución de (1, 1) a (0, 2). Cuesta aceptar que la culpa no es de la calculadora ni del método, sino del problema. Conecta con el álgebra lineal de B04, con la regularización inversa (C15) y con la de Tikhonov (C31).
+La pregunta es: ¿qué pasa si un error diminuto en los datos provoca un error enorme en la respuesta? Un problema está bien condicionado cuando cambios pequeños en los datos producen cambios pequeños en el resultado, y mal condicionado cuando no. El número de condición de una matriz mide cuánto se amplifica el error. Ejemplo: en un sistema de dos ecuaciones con matriz de filas (1, 1) y (1, 1,0001), cambiar un dato en una diezmilésima (0,0001) mueve la solución de (1, 1) a (0, 2). Cuesta aceptar que la culpa no es de la calculadora ni del método, sino del problema. Conecta con el álgebra lineal de B04, con la regularización inversa (C08) y con la de Tikhonov (C21).
 
-### B35-C15 — Regularización inversa
+### B35-C08 — Regularización inversa
 
-La pregunta es: si un problema es inestable, ¿cómo se obtiene una respuesta útil? La idea central es añadir una preferencia. Entre todas las soluciones que explican los datos más o menos igual de bien, se elige la más sencilla o la más cercana a lo que ya sabíamos. A cambio se acepta un pequeño sesgo, y se gana estabilidad. Ejemplo: entre los puntos (2, 0), (0, 2) y (1, 1), que explican casi igual unos datos, se prefiere el que tiene menor tamaño total. Cuesta ver que regularizar no es «trampa»: es introducir conocimiento previo de forma explícita. Conecta con el mal condicionamiento (C13), con Tikhonov (C31) y con el enfoque bayesiano (C32), donde la preferencia se interpreta como una distribución a priori.
+La pregunta es: si un problema es inestable, ¿cómo se obtiene una respuesta útil? La idea central es añadir una preferencia. Entre todas las soluciones que explican los datos más o menos igual de bien, se elige la más sencilla o la más cercana a lo que ya sabíamos. A cambio se acepta un pequeño sesgo, y se gana estabilidad. Ejemplo: entre los puntos (2, 0), (0, 2) y (1, 1), que explican casi igual unos datos, se prefiere el que tiene menor tamaño total. Cuesta ver que regularizar no es «trampa»: es introducir conocimiento previo de forma explícita. Conecta con el mal condicionamiento (C07), con Tikhonov (C21) y con el enfoque bayesiano (C22), donde la preferencia se interpreta como una distribución a priori.
 
-### B35-C17 — Complejidad descriptiva
+### B35-C09 — Complejidad descriptiva
 
-La pregunta es: ¿qué tan corta puede ser la descripción de un objeto? La idea central es que algo muy regular se describe con pocas palabras y algo caótico necesita casi describirse entero. La cadena formada por mil repeticiones de «01» se resume en una frase, mientras que mil bits sacados de lanzar una moneda justa no tienen un resumen mejor que ellos mismos. Se formaliza con la complejidad de Kolmogorov, que se estudia solo como idea y con sus límites. Cuesta aceptar que la longitud de la descripción más corta no se puede calcular en general. Conecta con la codificación (C09), con la compresión (C26) y con la comparación final entre entropía y complejidad algorítmica (C36).
+La pregunta es: ¿qué tan corta puede ser la descripción de un objeto? La idea central es que algo muy regular se describe con pocas palabras y algo caótico necesita casi describirse entero. La cadena formada por mil repeticiones de «01» se resume en una frase, mientras que mil bits sacados de lanzar una moneda justa no tienen un resumen mejor que ellos mismos. Se formaliza con la complejidad de Kolmogorov, que se estudia solo como idea y con sus límites. Cuesta aceptar que la longitud de la descripción más corta no se puede calcular en general. Conecta con la codificación (C05), con la compresión (C16) y con la comparación final entre entropía y complejidad algorítmica (C26).
 
-### B35-C19 — Límites predictivos
+### B35-C10 — Límites predictivos
 
-La pregunta es: ¿hasta qué punto se puede predecir algo? La idea central es que la entropía pone un techo a la predicción. Si cada resultado es genuinamente independiente y equiprobable, no hay patrón que aprender y ningún algoritmo, por potente que sea, puede acertar más que el azar. Ejemplo: en un sorteo equilibrado de una urna de seis bolas, acertar es 1 de cada 6 en media, y con cualquier método. Cuesta distinguir lo impredecible por naturaleza de lo que es difícil de predecir pero tiene estructura. Conecta con la entropía condicional (C21), con la no identificabilidad en series aleatorias (C34) y con los límites de inferencia desde salidas (C35). Aquí, como en todo el programa, la inteligencia artificial y la computación cuántica no predicen sorteos genuinamente aleatorios.
+La pregunta es: ¿hasta qué punto se puede predecir algo? La idea central es que la entropía pone un techo a la predicción. Si cada resultado es genuinamente independiente y equiprobable, no hay patrón que aprender y ningún algoritmo, por potente que sea, puede acertar más que el azar. Ejemplo: en un sorteo equilibrado de una urna de seis bolas, acertar es 1 de cada 6 en media, y con cualquier método. Cuesta distinguir lo impredecible por naturaleza de lo que es difícil de predecir pero tiene estructura. Conecta con la entropía condicional (C11), con la no identificabilidad en series aleatorias (C24) y con los límites de inferencia desde salidas (C25). Aquí, como en todo el programa, la inteligencia artificial y la computación cuántica no predicen sorteos genuinamente aleatorios.
 
-### B35-C21 — Entropía condicional
+### B35-C11 — Entropía condicional
 
-La pregunta es: ¿cuánta incertidumbre queda en `X` cuando ya conozco `Y`? Se escribe `H(X | Y)` y se lee «entropía de X dado Y». Es el promedio, sobre los valores de `Y`, de la entropía que le queda a `X` tras verlos. Si `Y` lo dice todo, vale cero; si no dice nada, vale `H(X)`. Ejemplo: con los dos bits que coinciden el 80 % de las veces, `H(X)` es 1 bit y `H(X | Y)` es unos 0,722 bits, así que saber `Y` ahorra unos 0,278. Cuesta recordar que, en promedio, conocer algo nunca aumenta la incertidumbre, aunque un dato concreto sí pueda desconcertarnos. Conecta con la información mutua (C07), con la regla de la cadena (C22) y con la predicción (C19).
+La pregunta es: ¿cuánta incertidumbre queda en `X` cuando ya conozco `Y`? Se escribe `H(X | Y)` y se lee «entropía de X dado Y». Es el promedio, sobre los valores de `Y`, de la entropía que le queda a `X` tras verlos. Si `Y` lo dice todo, vale cero; si no dice nada, vale `H(X)`. Ejemplo: con los dos bits que coinciden el 80 % de las veces, `H(X)` es 1 bit y `H(X | Y)` es unos 0,722 bits, así que saber `Y` ahorra unos 0,278. Cuesta recordar que, en promedio, conocer algo nunca aumenta la incertidumbre, aunque un dato concreto sí pueda desconcertarnos. Conecta con la información mutua (C04), con la regla de la cadena (C12) y con la predicción (C10).
 
-### B35-C22 — Regla de cadena de información
+### B35-C12 — Regla de cadena de información
 
-La pregunta es: ¿cómo se descompone la incertidumbre de varias variables a la vez? La idea central es que la entropía conjunta se puede ir sumando por pasos: primero la de `X`, luego la de `Y` sabiendo `X`. Se escribe `H(X, Y) = H(X) + H(Y | X)`. Es la versión para entropías de la regla de la multiplicación de probabilidades. En el ejemplo de los bits coincidentes, `H(X, Y)` es unos 1,722 bits, que es 1 más 0,722. Cuesta entender que, como la suma funciona en cualquier orden, se obtienen identidades útiles para la información mutua. Conecta con la entropía condicional (C21), con la desigualdad de procesamiento (C23) y con la probabilidad condicionada que ya conoces de B18.
+La pregunta es: ¿cómo se descompone la incertidumbre de varias variables a la vez? La idea central es que la entropía conjunta se puede ir sumando por pasos: primero la de `X`, luego la de `Y` sabiendo `X`. Se escribe `H(X, Y) = H(X) + H(Y | X)`. Es la versión para entropías de la regla de la multiplicación de probabilidades. En el ejemplo de los bits coincidentes, `H(X, Y)` es unos 1,722 bits, que es 1 más 0,722. Cuesta entender que, como la suma funciona en cualquier orden, se obtienen identidades útiles para la información mutua. Conecta con la entropía condicional (C11), con la desigualdad de procesamiento (C13) y con la probabilidad condicionada que ya conoces de B18.
 
-### B35-C23 — Desigualdad de procesamiento de datos
+### B35-C13 — Desigualdad de procesamiento de datos
 
-La pregunta es: ¿puede un cálculo posterior crear información que los datos no tenían? La respuesta es no. Si `X` produce `Y` y `Y` produce `Z`, en cadena, `Z` no puede saber de `X` más de lo que sabía `Y`. Se escribe `I(X; Z) ≤ I(X; Y)`. Ejemplo: dos canales ruidosos seguidos, cada uno con 10 % de errores, dejan una probabilidad total de error de 0,18, y la información que llega baja de unos 0,531 bits a unos 0,320. Cuesta desligarla de la intuición de que «procesar mejora los datos»: puede mejorar su utilidad, pero no su contenido. Conecta con la información mutua (C07), con los canales (C27) y con el límite de lo que se puede inferir desde salidas (C35).
+La pregunta es: ¿puede un cálculo posterior crear información que los datos no tenían? La respuesta es no. Si `X` produce `Y` y `Y` produce `Z`, en cadena, `Z` no puede saber de `X` más de lo que sabía `Y`. Se escribe `I(X; Z) ≤ I(X; Y)`. Ejemplo: dos canales ruidosos seguidos, cada uno con 10 % de errores, dejan una probabilidad total de error de 0,18, y la información que llega baja de unos 0,531 bits a unos 0,320. Cuesta desligarla de la intuición de que «procesar mejora los datos»: puede mejorar su utilidad, pero no su contenido. Conecta con la información mutua (C04), con los canales (C17) y con el límite de lo que se puede inferir desde salidas (C25).
 
-### B35-C24 — Entropía diferencial
+### B35-C14 — Entropía diferencial
 
 La pregunta es: ¿qué pasa con la entropía cuando la variable es continua? La idea central es sustituir la suma por una integral con la densidad de probabilidad. Ejemplo: una variable uniforme en un intervalo de longitud 4 tiene entropía diferencial de 2 bits, y una variable normal con desviación típica 2 tiene unos 3,047 bits. Cuesta mucho aceptar que la entropía diferencial puede ser negativa, que cambia al cambiar las unidades y que no cuenta bits en el mismo sentido que la entropía discreta. Lo que sí conserva su sentido son las diferencias, como la información mutua y la KL. Conecta con la entropía (C01), con las distribuciones continuas de B18 y con los canales gaussianos.
 
-### B35-C25 — Divergencia Jensen-Shannon
+### B35-C15 — Divergencia Jensen-Shannon
 
-La pregunta es: ¿cómo comparar dos distribuciones con una medida simétrica y acotada? La idea central es promediar las dos en una mezcla `m = (p + q)/2` y medir cuánto se aleja cada una de esa mezcla. Así, `JS(p, q) = ½ D(p‖m) + ½ D(q‖m)`. A diferencia de la KL, es simétrica y nunca infinita. Ejemplo: para p = (0,5; 0,25; 0,125; 0,125) y q uniforme, la JS vale unos 0,061 bits. Cuesta entender por qué la KL puede dar infinito y la JS no: la mezcla siempre da probabilidad positiva a todo lo que cualquiera de las dos considera posible. Conecta con la KL (C05) y con la comparación de distribuciones en general.
+La pregunta es: ¿cómo comparar dos distribuciones con una medida simétrica y acotada? La idea central es promediar las dos en una mezcla `m = (p + q)/2` y medir cuánto se aleja cada una de esa mezcla. Así, `JS(p, q) = ½ D(p‖m) + ½ D(q‖m)`. A diferencia de la KL, es simétrica y nunca infinita. Ejemplo: para p = (0,5; 0,25; 0,125; 0,125) y q uniforme, la JS vale unos 0,061 bits. Cuesta entender por qué la KL puede dar infinito y la JS no: la mezcla siempre da probabilidad positiva a todo lo que cualquiera de las dos considera posible. Conecta con la KL (C03) y con la comparación de distribuciones en general.
 
-### B35-C26 — Compresión y redundancia
+### B35-C16 — Compresión y redundancia
 
-La pregunta es: ¿cuánto se puede comprimir un mensaje sin perder nada? La idea central es que la redundancia, es decir, la parte previsible, se puede eliminar, y que la entropía fija el suelo. Ejemplo: mil bits independientes que valen 1 con probabilidad 0,1 tienen una entropía total de unos 469 bits. Ningún método sin pérdidas puede, de media, usar menos que eso. Cuesta separar la compresión sin pérdida (se recupera todo) de la que tiene pérdida (se sacrifica algo). Conecta con la codificación (C09), con la complejidad descriptiva (C17) y con la comparación final con la complejidad algorítmica (C36).
+La pregunta es: ¿cuánto se puede comprimir un mensaje sin perder nada? La idea central es que la redundancia, es decir, la parte previsible, se puede eliminar, y que la entropía fija el suelo. Ejemplo: mil bits independientes que valen 1 con probabilidad 0,1 tienen una entropía total de unos 469 bits. Ningún método sin pérdidas puede, de media, usar menos que eso. Cuesta separar la compresión sin pérdida (se recupera todo) de la que tiene pérdida (se sacrifica algo). Conecta con la codificación (C05), con la complejidad descriptiva (C09) y con la comparación final con la complejidad algorítmica (C26).
 
-### B35-C27 — Canales ruidosos
+### B35-C17 — Canales ruidosos
 
-La pregunta es: ¿qué pasa cuando lo que se envía llega con errores? Un canal es una regla probabilística que dice qué se recibe según lo que se envía. El más sencillo es el canal binario simétrico, que cambia cada bit con probabilidad `e`. Ejemplo: con `e = 0,1`, una vez de cada diez, un bit enviado llega cambiado. Cuesta ver que el ruido no se corrige «poniendo más fuerza», sino añadiendo redundancia diseñada con cuidado. Conecta con la información mutua (C07), con la desigualdad de procesamiento (C23) y con la capacidad (C28).
+La pregunta es: ¿qué pasa cuando lo que se envía llega con errores? Un canal es una regla probabilística que dice qué se recibe según lo que se envía. El más sencillo es el canal binario simétrico, que cambia cada bit con probabilidad `e`. Ejemplo: con `e = 0,1`, una vez de cada diez, un bit enviado llega cambiado. Cuesta ver que el ruido no se corrige «poniendo más fuerza», sino añadiendo redundancia diseñada con cuidado. Conecta con la información mutua (C04), con la desigualdad de procesamiento (C13) y con la capacidad (C18).
 
-### B35-C28 — Capacidad de canal
+### B35-C18 — Capacidad de canal
 
-La pregunta es: ¿cuánta información se puede enviar de forma fiable por un canal ruidoso? La capacidad es el máximo de la información mutua entre la entrada y la salida, tomado sobre todas las formas de usar el canal. Para el canal binario simétrico vale `1 − H(e)`, con `H(e)` la entropía de un bit que sale mal con probabilidad `e`. Ejemplo: con `e = 0,1` la capacidad es unos 0,531 bits por uso, y con `e = 0,05` sube a unos 0,714. La idea sorprendente, que se estudia como enunciado y no se demuestra, es que por debajo de la capacidad se puede comunicar con error tan pequeño como se quiera. Cuesta aceptar que el límite sea un número y no una tecnología. Conecta con los canales (C27) y con la información mutua (C07).
+La pregunta es: ¿cuánta información se puede enviar de forma fiable por un canal ruidoso? La capacidad es el máximo de la información mutua entre la entrada y la salida, tomado sobre todas las formas de usar el canal. Para el canal binario simétrico vale `1 − H(e)`, con `H(e)` la entropía de un bit que sale mal con probabilidad `e`. Ejemplo: con `e = 0,1` la capacidad es unos 0,531 bits por uso, y con `e = 0,05` sube a unos 0,714. La idea sorprendente, que se estudia como enunciado y no se demuestra, es que por debajo de la capacidad se puede comunicar con error tan pequeño como se quiera. Cuesta aceptar que el límite sea un número y no una tecnología. Conecta con los canales (C17) y con la información mutua (C04).
 
-### B35-C29 — Información de Fisher y estimación
+### B35-C19 — Información de Fisher y estimación
 
-La pregunta es: ¿cuánto enseñan los datos sobre un parámetro? La información de Fisher mide cuán rápido cambia la distribución de los datos al mover el parámetro: si cambia mucho, el parámetro es fácil de distinguir. Para una moneda con probabilidad `p` de cara, vale `1/(p(1 − p))`. Con p = 0,3 son unos 4,76. El límite de Cramér-Rao dice que ningún estimador sin sesgo puede tener varianza menor que el inverso de esa información. Con 100 lanzamientos y p = 0,3, la varianza mínima es 0,0021 y la desviación típica unos 0,046. Cuesta distinguir información de Fisher (local, para parámetros) de entropía (global, para distribuciones). Conecta con la KL (C05), con la identificabilidad (C11) y con la regresión de B25.
+La pregunta es: ¿cuánto enseñan los datos sobre un parámetro? La información de Fisher mide cuán rápido cambia la distribución de los datos al mover el parámetro: si cambia mucho, el parámetro es fácil de distinguir. Para una moneda con probabilidad `p` de cara, vale `1/(p(1 − p))`. Con p = 0,3 son unos 4,76. El límite de Cramér-Rao dice que ningún estimador sin sesgo puede tener varianza menor que el inverso de esa información. Con 100 lanzamientos y p = 0,3, la varianza mínima es 0,0021 y la desviación típica unos 0,046. Cuesta distinguir información de Fisher (local, para parámetros) de entropía (global, para distribuciones). Conecta con la KL (C03), con la identificabilidad (C06) y con la regresión de B25.
 
-### B35-C30 — Identificabilidad estructural y práctica
+### B35-C20 — Identificabilidad estructural y práctica
 
-La pregunta es: ¿un parámetro es imposible de conocer por el diseño del modelo o por la calidad de los datos? La identificabilidad estructural supone datos perfectos y sin ruido: si ya ahí no se distingue, no hay remedio. La práctica asume datos finitos y ruidosos: un parámetro estructuralmente identificable puede ser inalcanzable en la práctica. Ejemplo: el producto `a·b` es no identificable estructuralmente para `a` y `b`, mientras que dos parámetros casi equivalentes con datos ruidosos son un caso práctico. Cuesta entender que la solución es distinta: en el primer caso se cambia el modelo, y en el segundo se mide más o mejor. Conecta con la identificabilidad (C11), con Fisher (C29) y con el mal condicionamiento (C13).
+La pregunta es: ¿un parámetro es imposible de conocer por el diseño del modelo o por la calidad de los datos? La identificabilidad estructural supone datos perfectos y sin ruido: si ya ahí no se distingue, no hay remedio. La práctica asume datos finitos y ruidosos: un parámetro estructuralmente identificable puede ser inalcanzable en la práctica. Ejemplo: el producto `a·b` es no identificable estructuralmente para `a` y `b`, mientras que dos parámetros casi equivalentes con datos ruidosos son un caso práctico. Cuesta entender que la solución es distinta: en el primer caso se cambia el modelo, y en el segundo se mide más o mejor. Conecta con la identificabilidad (C06), con Fisher (C19) y con el mal condicionamiento (C07).
 
-### B35-C31 — Regularización de Tikhonov
+### B35-C21 — Regularización de Tikhonov
 
-La pregunta es: ¿cómo se estabiliza concretamente un sistema lineal mal condicionado? La idea central es minimizar el error de ajuste más una penalización sobre el tamaño de la solución, con un peso `λ` (lambda). Se resuelve `(AᵀA + λI) x = Aᵀy`. Ejemplo: con la matriz casi singular del ejemplo guiado 4 y `λ = 0,01`, los datos originales dan (0,9975; 0,9975) y los datos alterados dan (0,9975; 0,9976), casi lo mismo, mientras que sin regularizar daban (1, 1) y (0, 2). Cuesta elegir `λ`: pequeño no estabiliza, grande distorsiona. Conecta con la regularización inversa (C15), con el álgebra de B04 y con el enfoque bayesiano (C32).
+La pregunta es: ¿cómo se estabiliza concretamente un sistema lineal mal condicionado? La idea central es minimizar el error de ajuste más una penalización sobre el tamaño de la solución, con un peso `λ` (lambda). Se resuelve `(AᵀA + λI) x = Aᵀy`. Ejemplo: con la matriz casi singular del ejemplo guiado 4 y `λ = 0,01`, los datos originales dan (0,9975; 0,9975) y los datos alterados dan (0,9975; 0,9976), casi lo mismo, mientras que sin regularizar daban (1, 1) y (0, 2). Cuesta elegir `λ`: pequeño no estabiliza, grande distorsiona. Conecta con la regularización inversa (C08), con el álgebra de B04 y con el enfoque bayesiano (C22).
 
-### B35-C32 — Problemas inversos bayesianos
+### B35-C22 — Problemas inversos bayesianos
 
-La pregunta es: ¿cómo se combinan datos y conocimiento previo de forma coherente? La respuesta bayesiana trata el parámetro como una variable aleatoria con una distribución a priori y calcula la distribución a posteriori dado el dato. No devuelve un solo valor sino una distribución, que muestra la incertidumbre. Ejemplo: con prior normal de media 0 y desviación 1, ruido de desviación 0,5 y un dato de 1,2, la posterior tiene media 0,96 y desviación unos 0,447. Cuesta entender que la elección del prior es una decisión que hay que declarar y justificar. Conecta con Tikhonov (C31), porque ambos coinciden en el caso gaussiano, y con la incertidumbre de observación (C33).
+La pregunta es: ¿cómo se combinan datos y conocimiento previo de forma coherente? La respuesta bayesiana trata el parámetro como una variable aleatoria con una distribución a priori y calcula la distribución a posteriori dado el dato. No devuelve un solo valor sino una distribución, que muestra la incertidumbre. Ejemplo: con prior normal de media 0 y desviación 1, ruido de desviación 0,5 y un dato de 1,2, la posterior tiene media 0,96 y desviación unos 0,447. Cuesta entender que la elección del prior es una decisión que hay que declarar y justificar. Conecta con Tikhonov (C21), porque ambos coinciden en el caso gaussiano, y con la incertidumbre de observación (C23).
 
-### B35-C33 — Incertidumbre de observación
+### B35-C23 — Incertidumbre de observación
 
-La pregunta es: ¿cómo cuenta el error de medida en lo que concluimos? Cada dato viene con ruido, y ese ruido tiene forma: puede ser constante o crecer con la señal, independiente o correlacionado. La idea central es modelarlo y propagarlo hasta la conclusión, en lugar de ignorarlo. Ejemplo: con ruido de desviación 0,5 y un dato de 1,2, el intervalo creíble no puede ser más estrecho que lo que el ruido permite. Cuesta separar el error de medida (el instrumento) del error de modelo (la regla). Conecta con la información de Fisher (C29), con los problemas bayesianos (C32) y con la no identificabilidad en series (C34).
+La pregunta es: ¿cómo cuenta el error de medida en lo que concluimos? Cada dato viene con ruido, y ese ruido tiene forma: puede ser constante o crecer con la señal, independiente o correlacionado. La idea central es modelarlo y propagarlo hasta la conclusión, en lugar de ignorarlo. Ejemplo: con ruido de desviación 0,5 y un dato de 1,2, el intervalo creíble no puede ser más estrecho que lo que el ruido permite. Cuesta separar el error de medida (el instrumento) del error de modelo (la regla). Conecta con la información de Fisher (C19), con los problemas bayesianos (C22) y con la no identificabilidad en series (C24).
 
-### B35-C34 — No identificabilidad en series aleatorias
+### B35-C24 — No identificabilidad en series aleatorias
 
-La pregunta es: si veo una serie de números que parece aleatoria, ¿puedo reconstruir el mecanismo que la produjo? A menudo no: varios mecanismos distintos generan series con las mismas propiedades estadísticas. Ejemplo: una serie de bits que parecen independientes y equilibrados es compatible con muchos generadores diferentes, algunos puramente aleatorios y otros deterministas pero complicados. Cuesta resistir la tentación de «encontrar un patrón» en el ruido. Conecta con los límites predictivos (C19), con la complejidad (C17) y con los límites de inferencia (C35).
+La pregunta es: si veo una serie de números que parece aleatoria, ¿puedo reconstruir el mecanismo que la produjo? A menudo no: varios mecanismos distintos generan series con las mismas propiedades estadísticas. Ejemplo: una serie de bits que parecen independientes y equilibrados es compatible con muchos generadores diferentes, algunos puramente aleatorios y otros deterministas pero complicados. Cuesta resistir la tentación de «encontrar un patrón» en el ruido. Conecta con los límites predictivos (C10), con la complejidad (C09) y con los límites de inferencia (C25).
 
-### B35-C35 — Límites de inferencia desde salidas
+### B35-C25 — Límites de inferencia desde salidas
 
-La pregunta es: ¿qué se puede deducir de un sistema viendo solo lo que produce? Por la desigualdad de procesamiento, ninguna transformación de la salida añade información sobre la entrada. Y por la identificabilidad, a veces entradas distintas dan salidas indistinguibles. Ejemplo: si solo vemos el producto `a·b`, no podemos recuperar `a` y `b` aunque tengamos infinitos datos. Cuesta aceptar que los límites son matemáticos y no una falta de potencia de cálculo. Conecta con C23, con C30 y C34, y con la advertencia general del programa sobre lo que la inteligencia artificial puede y no puede hacer.
+La pregunta es: ¿qué se puede deducir de un sistema viendo solo lo que produce? Por la desigualdad de procesamiento, ninguna transformación de la salida añade información sobre la entrada. Y por la identificabilidad, a veces entradas distintas dan salidas indistinguibles. Ejemplo: si solo vemos el producto `a·b`, no podemos recuperar `a` y `b` aunque tengamos infinitos datos. Cuesta aceptar que los límites son matemáticos y no una falta de potencia de cálculo. Conecta con C13, con C20 y C24, y con la advertencia general del programa sobre lo que la inteligencia artificial puede y no puede hacer.
 
-### B35-C36 — Entropía frente a complejidad algorítmica
+### B35-C26 — Entropía frente a complejidad algorítmica
 
-La pregunta es: ¿medir el azar con probabilidades o con descripciones? La entropía mide la incertidumbre de una fuente, es decir, de una distribución. La complejidad algorítmica mide la longitud de la descripción más corta de un objeto concreto. Una cadena puede parecer aleatoria y tener una descripción corta, como las cifras de un número famoso producidas por una fórmula. Cuesta ver que son conceptos distintos que se relacionan solo en promedio. La clase cierra el bloque comparando los dos lenguajes. Conecta con C01, C17, C26 y con la separación inicial entre entropía estadística, información física e identificabilidad de modelos.
+La pregunta es: ¿medir el azar con probabilidades o con descripciones? La entropía mide la incertidumbre de una fuente, es decir, de una distribución. La complejidad algorítmica mide la longitud de la descripción más corta de un objeto concreto. Una cadena puede parecer aleatoria y tener una descripción corta, como las cifras de un número famoso producidas por una fórmula. Cuesta ver que son conceptos distintos que se relacionan solo en promedio. La clase cierra el bloque comparando los dos lenguajes. Conecta con C01, C09, C16 y con la separación inicial entre entropía estadística, información física e identificabilidad de modelos.
 
 ## Conceptos clave paso a paso
 

@@ -116,7 +116,7 @@ La segunda figura trata de la medición. Muestra tres resultados ficticios con s
 
 ![Intervalos de confianza de tres mediciones ficticias frente a un umbral fijado de antemano](../../assets/diagrams/B69/02-incertidumbre-de-la-medicion.svg)
 
-Fíjate en un detalle de numeración. Las clases del núcleo avanzan de dos en dos (C01, C03, y así hasta C19), mientras que las de profundización avanzan de uno en uno (C21 a C33). Es una huella de la numeración heredada del programa. No indica dificultad: lo que manda es la secuencia de estudio, que es la que sigue la tabla de clases.
+Las clases se numeran de forma consecutiva, de C01 a C23, en el mismo orden en que se estudian.
 
 ## Las clases
 
@@ -124,28 +124,28 @@ Fíjate en un detalle de numeración. Las clases del núcleo avanzan de dos en d
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
 | [B69-C01 — Patrones oscuros](B69-C01.md) | 📝 ficha (por desarrollar) | B66, B67, B75 |
-| [B69-C03 — Accesibilidad](B69-C03.md) | 📝 ficha (por desarrollar) | B66, B67, B75 |
-| [B69-C05 — Información de riesgo](B69-C05.md) | 📝 ficha (por desarrollar) | B66, B67, B75 |
-| [B69-C07 — Límites voluntarios](B69-C07.md) | 📝 ficha (por desarrollar) | B66, B67, B75 |
-| [B69-C09 — Pausas](B69-C09.md) | 📝 ficha (por desarrollar) | B66, B67, B75 |
-| [B69-C11 — Autoexclusión](B69-C11.md) | 📝 ficha (por desarrollar) | B66, B67, B75 |
-| [B69-C13 — Notificaciones](B69-C13.md) | 📝 ficha (por desarrollar) | B66, B67, B75 |
-| [B69-C15 — Diseño inclusivo](B69-C15.md) | 📝 ficha (por desarrollar) | B66, B67, B75 |
-| [B69-C17 — Pruebas UX](B69-C17.md) | 📝 ficha (por desarrollar) | B66, B67, B75 |
-| [B69-C19 — Evaluación de daño](B69-C19.md) | 📝 ficha (por desarrollar) | B66, B67, B75 |
-| [B69-C21 — Patrones oscuros y taxonomía](B69-C21.md) | 📝 ficha (por desarrollar) | B66, B67, B75 |
-| [B69-C22 — Información clara de costos y probabilidades](B69-C22.md) | 📝 ficha (por desarrollar) | B66, B67, B75 |
-| [B69-C23 — Diseño de límites y pausas](B69-C23.md) | 📝 ficha (por desarrollar) | B66, B67, B75 |
-| [B69-C24 — Autoexclusión y su verificación](B69-C24.md) | 📝 ficha (por desarrollar) | B66, B67, B75 |
-| [B69-C25 — Accesibilidad cognitiva](B69-C25.md) | 📝 ficha (por desarrollar) | B66, B67, B75 |
-| [B69-C26 — Fricción protectora](B69-C26.md) | 📝 ficha (por desarrollar) | B66, B67, B75 |
-| [B69-C27 — Notificaciones y consentimiento](B69-C27.md) | 📝 ficha (por desarrollar) | B66, B67, B75 |
-| [B69-C28 — Evaluación ética de A/B](B69-C28.md) | 📝 ficha (por desarrollar) | B66, B67, B75 |
-| [B69-C29 — Detección de sesgo de interfaz](B69-C29.md) | 📝 ficha (por desarrollar) | B66, B67, B75 |
-| [B69-C30 — Protección de menores](B69-C30.md) | 📝 ficha (por desarrollar) | B66, B67, B75 |
-| [B69-C31 — Auditoría de publicidad](B69-C31.md) | 📝 ficha (por desarrollar) | B66, B67, B75 |
-| [B69-C32 — Pruebas de comprensión](B69-C32.md) | 📝 ficha (por desarrollar) | B66, B67, B75 |
-| [B69-C33 — Documentación de decisiones de diseño](B69-C33.md) | 📝 ficha (por desarrollar) | B66, B67, B75 |
+| [B69-C02 — Accesibilidad](B69-C02.md) | 📝 ficha (por desarrollar) | B66, B67, B75 |
+| [B69-C03 — Información de riesgo](B69-C03.md) | 📝 ficha (por desarrollar) | B66, B67, B75 |
+| [B69-C04 — Límites voluntarios](B69-C04.md) | 📝 ficha (por desarrollar) | B66, B67, B75 |
+| [B69-C05 — Pausas](B69-C05.md) | 📝 ficha (por desarrollar) | B66, B67, B75 |
+| [B69-C06 — Autoexclusión](B69-C06.md) | 📝 ficha (por desarrollar) | B66, B67, B75 |
+| [B69-C07 — Notificaciones](B69-C07.md) | 📝 ficha (por desarrollar) | B66, B67, B75 |
+| [B69-C08 — Diseño inclusivo](B69-C08.md) | 📝 ficha (por desarrollar) | B66, B67, B75 |
+| [B69-C09 — Pruebas UX](B69-C09.md) | 📝 ficha (por desarrollar) | B66, B67, B75 |
+| [B69-C10 — Evaluación de daño](B69-C10.md) | 📝 ficha (por desarrollar) | B66, B67, B75 |
+| [B69-C11 — Patrones oscuros y taxonomía](B69-C11.md) | 📝 ficha (por desarrollar) | B66, B67, B75 |
+| [B69-C12 — Información clara de costos y probabilidades](B69-C12.md) | 📝 ficha (por desarrollar) | B66, B67, B75 |
+| [B69-C13 — Diseño de límites y pausas](B69-C13.md) | 📝 ficha (por desarrollar) | B66, B67, B75 |
+| [B69-C14 — Autoexclusión y su verificación](B69-C14.md) | 📝 ficha (por desarrollar) | B66, B67, B75 |
+| [B69-C15 — Accesibilidad cognitiva](B69-C15.md) | 📝 ficha (por desarrollar) | B66, B67, B75 |
+| [B69-C16 — Fricción protectora](B69-C16.md) | 📝 ficha (por desarrollar) | B66, B67, B75 |
+| [B69-C17 — Notificaciones y consentimiento](B69-C17.md) | 📝 ficha (por desarrollar) | B66, B67, B75 |
+| [B69-C18 — Evaluación ética de A/B](B69-C18.md) | 📝 ficha (por desarrollar) | B66, B67, B75 |
+| [B69-C19 — Detección de sesgo de interfaz](B69-C19.md) | 📝 ficha (por desarrollar) | B66, B67, B75 |
+| [B69-C20 — Protección de menores](B69-C20.md) | 📝 ficha (por desarrollar) | B66, B67, B75 |
+| [B69-C21 — Auditoría de publicidad](B69-C21.md) | 📝 ficha (por desarrollar) | B66, B67, B75 |
+| [B69-C22 — Pruebas de comprensión](B69-C22.md) | 📝 ficha (por desarrollar) | B66, B67, B75 |
+| [B69-C23 — Documentación de decisiones de diseño](B69-C23.md) | 📝 ficha (por desarrollar) | B66, B67, B75 |
 <!-- clases:fin -->
 
 ## Clase por clase
@@ -160,7 +160,7 @@ Un ejemplo breve: una ventana pide aceptar condiciones. El botón de aceptar es 
 
 Lo que más cuesta es separar el diseño persuasivo legítimo, como destacar el botón principal de una tarea, del diseño que engaña o que obstruye. La frontera depende del contexto y del efecto sobre la decisión. La clase se conecta con Taxonomía de patrones, que los ordena en familias, y con Auditoría de publicidad, que aplica el mismo ojo crítico a los anuncios.
 
-### B69-C03 — Accesibilidad
+### B69-C02 — Accesibilidad
 
 La pregunta de la clase es quién se queda fuera cuando una pantalla se diseña pensando en un único tipo de persona. Accesibilidad significa que personas con distintas capacidades puedan percibir, entender, operar y usar un servicio. Incluye la visión, la audición, el movimiento y la cognición. Su idea central es que las barreras están en el diseño, no en la persona.
 
@@ -168,7 +168,7 @@ Un ejemplo concreto es el contraste del texto. Un gris claro sobre fondo blanco 
 
 Lo que suele costar es entender que la accesibilidad no es un añadido final sino una propiedad de todo el proceso. También cuesta aceptar que cumplir una lista de verificación no garantiza que alguien pueda realmente usar el servicio. Esta clase prepara Diseño inclusivo y Accesibilidad cognitiva, y aporta el lenguaje para hablar de barreras en las auditorías.
 
-### B69-C05 — Información de riesgo
+### B69-C03 — Información de riesgo
 
 Aquí se estudia cómo se muestran los riesgos y las probabilidades para que se entiendan. La pregunta es si una persona, tras leer la pantalla, puede decir con sus palabras cuánto podría perder y con qué frecuencia. La idea central es que el formato importa tanto como el número. Decir «probabilidad de 0,02» y decir «20 de cada 1000» son lo mismo desde el punto de vista matemático, pero se entienden de forma muy distinta.
 
@@ -176,7 +176,7 @@ Un ejemplo breve: en lugar de decir que un premio tiene un dos por ciento de pro
 
 Lo que más cuesta es resistir la tentación de destacar el número favorable y esconder el desfavorable. La clase se apoya en lo visto sobre percepción del azar y se prolonga en Costos y probabilidades claros y en Pruebas de comprensión, que comprueban si el formato elegido funciona.
 
-### B69-C07 — Límites voluntarios
+### B69-C04 — Límites voluntarios
 
 La clase atiende una pregunta práctica: ¿cómo puede una persona fijar de antemano cuánto tiempo o dinero está dispuesta a dedicar, y cómo ayuda la interfaz a respetarlo? Un límite voluntario es un tope que la persona elige ella misma, por ejemplo un máximo diario. La idea central es que el límite sirve a la autonomía: la persona decide en un momento de calma y la interfaz la ayuda a cumplir cuando la calma falta.
 
@@ -184,7 +184,7 @@ Un ejemplo breve: un usuario fija un tope diario de 20 unidades. Cuando lo alcan
 
 Lo que cuesta es distinguir un límite genuinamente voluntario de uno que el servicio coloca por defecto en un valor muy alto, que de poco sirve. La evidencia sobre su eficacia es mixta y debe consultarse en fuentes primarias. La clase conduce a Diseño de límites y pausas y se apoya en lo que B67 dice sobre valores por defecto.
 
-### B69-C09 — Pausas
+### B69-C05 — Pausas
 
 La pregunta es qué pasa cuando una interfaz invita a detenerse un momento. Una pausa es una interrupción breve o un descanso, ofrecido o impuesto con claridad, que permite a la persona reconsiderar si quiere seguir. La idea central es que una pausa solo protege si no se siente como un castigo ni como un trámite que se descarta sin leer.
 
@@ -192,7 +192,7 @@ Un ejemplo breve: tras 45 minutos de uso, aparece un mensaje que pregunta si se 
 
 Lo que cuesta es comprobar si las pausas realmente cambian el comportamiento. La evidencia disponible es variada y depende del contexto, así que esta clase insiste en medir en vez de suponer. Se enlaza con Límites voluntarios, con Fricción protectora y con Pruebas UX, porque una pausa mal diseñada acaba siendo un aviso que todos cierran sin leer.
 
-### B69-C11 — Autoexclusión
+### B69-C06 — Autoexclusión
 
 Esta clase responde a una pregunta seria: cómo puede una persona pedir que se le impida el acceso a un servicio durante un tiempo, y cómo se garantiza que esa petición funcione. La autoexclusión es una herramienta por la cual la persona se bloquea a sí misma, por un plazo o de forma indefinida. La idea central es que su valor depende de que sea fácil de pedir y difícil de burlar por accidente.
 
@@ -200,7 +200,7 @@ Un ejemplo breve: una persona pide una exclusión de seis meses. La interfaz deb
 
 Lo que más cuesta es pensar en todos los caminos por los que la exclusión puede filtrarse: otras cuentas, otros dispositivos, mensajes ya programados. La clase prepara Autoexclusión y su verificación, y se vincula con Notificaciones y Protección de menores, donde también importa que el sistema recuerde una decisión.
 
-### B69-C13 — Notificaciones
+### B69-C07 — Notificaciones
 
 La pregunta es qué hace una notificación y a quién sirve. Una notificación es un aviso que el servicio envía a la persona sin que ella lo haya pedido en ese momento. La idea central es que su valor se mide por la utilidad que tiene para quien la recibe, no por la frecuencia con la que logra que abra la aplicación.
 
@@ -208,7 +208,7 @@ Un ejemplo breve: un recordatorio de que se alcanzó el límite del día es una 
 
 Lo que cuesta es distinguir información necesaria de insistencia. Se necesita también un criterio sobre horarios, frecuencia y canales. La clase conduce a Notificaciones y consentimiento, que añade la noción de permiso explícito, y se conecta con Autoexclusión, porque ningún aviso debería llegar a quien pidió quedar fuera.
 
-### B69-C15 — Diseño inclusivo
+### B69-C08 — Diseño inclusivo
 
 Aquí se pregunta cómo diseñar para la diversidad real de personas, no para un usuario promedio imaginario. El diseño inclusivo considera desde el inicio diferencias de edad, idioma, capacidades, nivel de lectura, conexión a internet y contexto de uso. Su idea central es que lo que resuelve una barrera para unas personas suele mejorar la experiencia de todas.
 
@@ -216,7 +216,7 @@ Un ejemplo breve: los subtítulos ayudan a quien no oye, y también a quien mira
 
 Lo que cuesta es pasar de las buenas intenciones a decisiones concretas, y aceptar que a veces los intereses de grupos distintos chocan. La clase se apoya en Accesibilidad, se prolonga en Accesibilidad cognitiva y Protección de menores, y aporta la visión de conjunto para las pruebas con personas usuarias.
 
-### B69-C17 — Pruebas UX
+### B69-C09 — Pruebas UX
 
 La pregunta de esta clase es cómo saber si una pantalla funciona sin conformarse con la opinión del equipo que la hizo. Una prueba de experiencia de usuario (en inglés, *UX testing*) observa a personas reales realizando tareas y registra dónde se atascan, qué malinterpretan y qué evitan. Su idea central es que el diseñador no es la persona usuaria y no puede ver sus propios puntos ciegos.
 
@@ -224,7 +224,7 @@ Un ejemplo breve: se pide a cinco personas que fijen un límite diario y se obse
 
 Lo que cuesta es interpretar muestras pequeñas con honestidad: cinco personas sirven para descubrir problemas, no para estimar porcentajes. La clase se vincula con Pruebas de comprensión, que cuantifica, con Evaluación ética de A/B, y con Diseño inclusivo, que decide a quién incluir.
 
-### B69-C19 — Evaluación de daño
+### B69-C10 — Evaluación de daño
 
 La pregunta es cómo decidir si un diseño causa daño y de qué tamaño. Evaluar el daño es definir qué se considera un perjuicio, a quién afecta, con qué frecuencia y con qué gravedad. Su idea central es que el daño debe definirse antes de medirlo, y que el promedio puede esconder a las personas más afectadas.
 
@@ -232,7 +232,7 @@ Un ejemplo breve: una función hace que el tiempo medio de uso suba un cinco por
 
 Lo que cuesta es pasar de una impresión de «esto se siente mal» a indicadores observables, sin perder de vista lo que los indicadores no capturan. La clase alimenta Evaluación ética de A/B y Detección de sesgo de interfaz, y es la base de la documentación final.
 
-### B69-C21 — Patrones oscuros y taxonomía
+### B69-C11 — Patrones oscuros y taxonomía
 
 Esta clase vuelve sobre los patrones oscuros para ordenarlos. La pregunta es cómo clasificar de forma útil los distintos recursos engañosos u obstructivos. Una taxonomía es un sistema de clases con nombres y criterios claros, y su idea central es que nombrar bien permite detectar, comparar y discutir con precisión.
 
@@ -240,7 +240,7 @@ Un ejemplo breve: separar los patrones por el mecanismo que explotan, como la ob
 
 Lo que cuesta es que las categorías se solapan y que un mismo elemento puede encajar en varias. La clase se apoya en Patrones oscuros y alimenta Auditoría de publicidad y Detección de sesgo de interfaz, que usan la taxonomía como lista de revisión.
 
-### B69-C22 — Información clara de costos y probabilidades
+### B69-C12 — Información clara de costos y probabilidades
 
 La clase pregunta cuándo un costo o una probabilidad está realmente claro para quien lo lee. Información clara significa que la persona puede decir, sin hacer cuentas complicadas, cuánto pagará y qué puede esperar. Su idea central es que mostrar un dato no equivale a comunicarlo: debe estar visible, comprensible y comparable.
 
@@ -248,7 +248,7 @@ Un ejemplo breve: un servicio cobra una comisión por operación y otra mensual.
 
 Lo que cuesta es decidir qué uso «típico» usar sin sesgarlo, y cómo presentar un rango en lugar de una cifra única. La clase profundiza Información de riesgo, se une a Pruebas de comprensión para comprobar el efecto y a Auditoría de publicidad, donde los costos aparecen en los anuncios.
 
-### B69-C23 — Diseño de límites y pausas
+### B69-C13 — Diseño de límites y pausas
 
 Esta clase junta dos herramientas vistas por separado y pregunta cómo combinarlas bien. Diseñar límites y pausas es decidir valores iniciales, plazos, avisos, formas de cambiar un tope y mensajes, con la autonomía de la persona como criterio. La idea central es que cada detalle cuenta: quién fija el valor, cuándo se puede cambiar y qué dice el mensaje.
 
@@ -256,7 +256,7 @@ Un ejemplo breve: un límite que se puede subir con dos clics y sin espera prote
 
 Lo que cuesta es evaluar sin caer en el paternalismo ni en la indiferencia. La clase se apoya en Límites voluntarios y Pausas y conduce a Fricción protectora, donde se discute el esfuerzo que se pide a propósito.
 
-### B69-C24 — Autoexclusión y su verificación
+### B69-C14 — Autoexclusión y su verificación
 
 La pregunta es cómo comprobar que la autoexclusión realmente funciona. Verificar es diseñar pruebas que intenten saltarse la exclusión de forma legítima y controlada, por ejemplo sobre un sistema de prueba, y medir cuántas veces falla. Su idea central es que una herramienta de protección sin verificación es una promesa sin garantía.
 
@@ -264,7 +264,7 @@ Un ejemplo breve: en una prueba ficticia se simulan 40 intentos de reingreso y 3
 
 Lo que cuesta es aceptar que cero fallos observados no significan cero fallos reales. La clase se apoya en Autoexclusión y en Notificaciones y consentimiento, y desemboca en la documentación de decisiones.
 
-### B69-C25 — Accesibilidad cognitiva
+### B69-C15 — Accesibilidad cognitiva
 
 La clase pregunta qué hace que una pantalla sea difícil de entender, más allá de lo sensorial. Accesibilidad cognitiva es el conjunto de decisiones que reducen el esfuerzo mental de leer, recordar y decidir. Su idea central es que la claridad se diseña: frases cortas, un solo asunto por pantalla, términos consistentes y tiempo suficiente.
 
@@ -272,7 +272,7 @@ Un ejemplo breve: una condición de contrato escrita en una sola oración de cie
 
 Lo que cuesta es que la claridad se confunde con simplificar demasiado y omitir lo importante. La clase se apoya en Accesibilidad y Diseño inclusivo, y prepara Pruebas de comprensión, que miden con personas reales si lo escrito se entiende.
 
-### B69-C26 — Fricción protectora
+### B69-C16 — Fricción protectora
 
 Esta clase estudia un concepto contraintuitivo: a veces un poco de esfuerzo extra ayuda. La fricción protectora es un paso deliberado que hace más lenta una acción de alto riesgo o difícil de deshacer, por ejemplo una confirmación con un resumen claro antes de un gasto elevado. Su idea central es que la fricción es protectora cuando sirve a la persona y es un patrón oscuro cuando sirve al servicio.
 
@@ -280,7 +280,7 @@ Un ejemplo breve: pedir confirmación para aumentar un límite protege. Hacer qu
 
 Lo que cuesta es trazar la línea y comprobar con datos que la fricción realmente ayuda. La clase une Límites y pausas con Patrones oscuros, y obliga a aplicar el criterio de simetría de esfuerzo entre entrar y salir.
 
-### B69-C27 — Notificaciones y consentimiento
+### B69-C17 — Notificaciones y consentimiento
 
 La pregunta es qué significa que una persona haya consentido recibir avisos. Un consentimiento válido es libre, específico, informado y revocable: la persona sabe qué recibirá, puede elegir por tipo, y puede retirar el permiso con el mismo esfuerzo con que lo dio. Su idea central es que un «aceptar todo» no es un consentimiento significativo.
 
@@ -288,7 +288,7 @@ Un ejemplo breve: ofrecer interruptores separados para avisos de seguridad, de n
 
 Lo que cuesta es que las normas sobre consentimiento varían según jurisdicción y época, y aquí solo explicamos principios, no obligaciones legales concretas. La clase se apoya en Notificaciones y Autoexclusión, y se prolonga en Protección de menores.
 
-### B69-C28 — Evaluación ética de A/B
+### B69-C18 — Evaluación ética de A/B
 
 La clase pregunta cuándo es aceptable comparar dos versiones de una pantalla con personas reales. Un experimento A/B asigna al azar a las personas a una de dos versiones y compara resultados. Su idea central es que el método es neutro, pero su uso exige un examen ético: qué se mide, qué daño podría causar una de las versiones y cuándo hay que detener el experimento.
 
@@ -296,7 +296,7 @@ Un ejemplo breve: probar si un texto más claro mejora la comprensión es acepta
 
 Lo que cuesta es que el experimento A/B parece inocuo por ser común. La clase se apoya en Evaluación de daño y Pruebas UX, y se enlaza con Detección de sesgo de interfaz.
 
-### B69-C29 — Detección de sesgo de interfaz
+### B69-C19 — Detección de sesgo de interfaz
 
 La pregunta es cómo descubrir que una interfaz trata de forma desigual a grupos de personas sin que nadie lo haya querido. Sesgo de interfaz es una diferencia sistemática en la experiencia o en los resultados según características como la edad, el idioma o la discapacidad. La idea central es que el sesgo se detecta comparando resultados por grupo, no revisando intenciones.
 
@@ -304,7 +304,7 @@ Un ejemplo breve: si un formulario de autoexclusión se completa con éxito en e
 
 Lo que cuesta es que los grupos pequeños dan estimaciones muy inciertas, y que revisar por grupos sin precaución puede producir falsas alarmas. La clase se apoya en Diseño inclusivo y Evaluación de daño, y aporta material a la documentación.
 
-### B69-C30 — Protección de menores
+### B69-C20 — Protección de menores
 
 Esta clase pregunta cómo se protege a niñas, niños y adolescentes en entornos digitales. La protección de menores comprende decisiones de diseño, como no dirigir ciertas funciones a quien no puede consentir, y cuestiones de verificación de edad, que tienen sus propios riesgos para la privacidad. Su idea central es que lo que es aceptable para una persona adulta puede no serlo para un menor.
 
@@ -312,7 +312,7 @@ Un ejemplo breve: un servicio de azar no debe resultar atractivo ni accesible pa
 
 Lo que cuesta es que no existe una solución técnica perfecta y todas implican compromisos. La clase se apoya en Diseño inclusivo, Notificaciones y consentimiento, y se enlaza con Auditoría de publicidad.
 
-### B69-C31 — Auditoría de publicidad
+### B69-C21 — Auditoría de publicidad
 
 La pregunta es cómo revisar un anuncio con criterio sistemático. Una auditoría de publicidad examina mensajes, imágenes, destinatarios y condiciones para detectar engaño, omisiones y dirigirse a quien no corresponde. Su idea central es aplicar una lista de revisión derivada de la taxonomía de patrones, con criterios escritos antes de mirar.
 
@@ -320,7 +320,7 @@ Un ejemplo breve: un anuncio destaca un premio máximo y apenas menciona que la 
 
 Lo que cuesta es mantener un criterio consistente entre revisores, y la medida de acuerdo entre ellos se calculará en los ejemplos. La clase se apoya en Taxonomía y en Información clara, y se enlaza con Protección de menores.
 
-### B69-C32 — Pruebas de comprensión
+### B69-C22 — Pruebas de comprensión
 
 Esta clase pregunta cómo medir si la gente entiende lo que se le muestra. Una prueba de comprensión plantea preguntas sobre el contenido de una pantalla, por ejemplo cuánto se pagará o qué probabilidad hay, y cuenta los aciertos. Su idea central es que la comprensión se mide con personas, no se supone, y que un porcentaje de aciertos sin intervalo es una cifra incompleta.
 
@@ -328,7 +328,7 @@ Un ejemplo breve: 31 de 40 personas responden bien. La proporción es 0,775, per
 
 Lo que cuesta es fijar de antemano qué nivel de comprensión se considera suficiente y no decidirlo después de ver los datos. La clase une Pruebas UX, Accesibilidad cognitiva e Información clara, y desemboca en la documentación.
 
-### B69-C33 — Documentación de decisiones de diseño
+### B69-C23 — Documentación de decisiones de diseño
 
 La última clase pregunta cómo dejar constancia de por qué se diseñó algo de cierta manera. Documentar una decisión de diseño es registrar el problema, las alternativas, los criterios, la evidencia consultada, el daño posible y quién revisó. Su idea central es que lo que no está escrito no se puede auditar ni corregir.
 

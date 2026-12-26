@@ -39,7 +39,7 @@ El bloque recorre tres grandes familias. La primera es la de los procesos de tie
 
 No hace falta que sientas vértigo ante tanta palabra nueva. Casi todo el bloque nace de dos intuiciones muy sencillas. La primera dice que el futuro depende del presente y no de cómo se llegó a él, y de ahí sale Markov. La segunda dice que los cambios en intervalos separados no se estorban entre sí, y de ahí sale la independencia de incrementos que comparten la caminata, Poisson y Brown. Si retienes esas dos frases, el resto del bloque son variaciones.
 
-Una advertencia de honestidad antes de seguir. Este documento es una guía de estudio y no una clase terminada. El temario de las 29 clases está revisado, pero ninguna de las clases de este bloque está desarrollada todavía: son fichas por desarrollar. Solo cinco clases de todo el programa (B01-C01, C03, C05, C07 y C09) lo están. Por eso aquí verás explicaciones, ejemplos comprobados con código y ejercicios de orientación, pero nunca una afirmación de que una clase del bloque esté completa o revisada por una persona ajena al proyecto.
+Una advertencia de honestidad antes de seguir. Este documento es una guía de estudio y no una clase terminada. El temario de las 29 clases está revisado, pero ninguna de las clases de este bloque está desarrollada todavía: son fichas por desarrollar. Solo cinco clases de todo el programa (B01-C01, C02, C03, C04 y C05) lo están. Por eso aquí verás explicaciones, ejemplos comprobados con código y ejercicios de orientación, pero nunca una afirmación de que una clase del bloque esté completa o revisada por una persona ajena al proyecto.
 
 También conviene dejar claro el espíritu. Los procesos estocásticos se usan para entender colas, inventarios, poblaciones, señales, sistemas de fiabilidad y muchas otras cosas. Aquí los ejemplos de dinero, juegos o precios son ejercicios ficticios de análisis. No son consejos de apuesta ni de inversión, y ningún modelo de este bloque predice un sorteo genuinamente aleatorio.
 
@@ -104,7 +104,7 @@ flowchart TD
   CA --> SI[Simulación de trayectorias]
 ```
 
-La primera figura es un mapa visual de las 29 clases, ordenadas como se estudian. Las diez tarjetas de color ámbar de la parte superior forman el núcleo conceptual y las diecinueve azules de la parte inferior, la profundización. Los números dentro de cada círculo indican la secuencia de estudio, que es la que importa. Los identificadores de clase heredados del programa (por ejemplo C01, C03, C05) avanzan de dos en dos en la primera fase y de uno en uno en la segunda, pero eso no mide dificultad: manda el orden del mapa.
+La primera figura es un mapa visual de las 29 clases, ordenadas como se estudian. Las diez tarjetas de color ámbar de la parte superior forman el núcleo conceptual y las diecinueve azules de la parte inferior, la profundización. Los números dentro de cada círculo indican la secuencia de estudio, que es la que importa. Las clases se numeran de forma consecutiva, de C01 a C29, en el mismo orden en que se estudian.
 
 ![Mapa de las 29 clases del bloque en dos fases](../../assets/diagrams/B26/01-mapa-de-clases.svg)
 
@@ -120,34 +120,34 @@ Si lees ambos dibujos juntos aparece la forma del bloque. El primero te dice por
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
 | [B26-C01 — Procesos indexados](B26-C01.md) | 📝 ficha (por desarrollar) | B18, B17 |
-| [B26-C03 — Estacionariedad](B26-C03.md) | 📝 ficha (por desarrollar) | B18, B17 |
-| [B26-C05 — Incrementos](B26-C05.md) | 📝 ficha (por desarrollar) | B18, B17 |
-| [B26-C07 — Caminata aleatoria](B26-C07.md) | 📝 ficha (por desarrollar) | B18, B17 |
-| [B26-C09 — Markov](B26-C09.md) | 📝 ficha (por desarrollar) | B18, B17 |
-| [B26-C11 — Poisson temporal](B26-C11.md) | 📝 ficha (por desarrollar) | B18, B17 |
-| [B26-C13 — Browniano](B26-C13.md) | 📝 ficha (por desarrollar) | B18, B17 |
-| [B26-C15 — Martingalas](B26-C15.md) | 📝 ficha (por desarrollar) | B18, B17 |
-| [B26-C17 — Tiempo de parada](B26-C17.md) | 📝 ficha (por desarrollar) | B18, B17 |
-| [B26-C19 — Filtraciones](B26-C19.md) | 📝 ficha (por desarrollar) | B18, B17 |
-| [B26-C21 — Distribuciones finito-dimensionales](B26-C21.md) | 📝 ficha (por desarrollar) | B18, B17 |
-| [B26-C22 — Cadenas de Markov y matrices de transición](B26-C22.md) | 📝 ficha (por desarrollar) | B18, B17 |
-| [B26-C23 — Estados recurrentes y transitorios](B26-C23.md) | 📝 ficha (por desarrollar) | B18, B17 |
-| [B26-C24 — Clases comunicantes](B26-C24.md) | 📝 ficha (por desarrollar) | B18, B17 |
-| [B26-C25 — Distribución estacionaria](B26-C25.md) | 📝 ficha (por desarrollar) | B18, B17 |
-| [B26-C26 — Cadenas absorbentes](B26-C26.md) | 📝 ficha (por desarrollar) | B18, B17 |
-| [B26-C27 — Tiempos de llegada](B26-C27.md) | 📝 ficha (por desarrollar) | B18, B17 |
-| [B26-C28 — Procesos de renovación](B26-C28.md) | 📝 ficha (por desarrollar) | B18, B17 |
-| [B26-C29 — Procesos de nacimiento y muerte](B26-C29.md) | 📝 ficha (por desarrollar) | B18, B17 |
-| [B26-C30 — Procesos de Poisson no homogéneos](B26-C30.md) | 📝 ficha (por desarrollar) | B18, B17 |
-| [B26-C31 — Procesos gaussianos](B26-C31.md) | 📝 ficha (por desarrollar) | B18, B17 |
-| [B26-C32 — Movimiento browniano geométrico](B26-C32.md) | 📝 ficha (por desarrollar) | B18, B17 |
-| [B26-C33 — Variación cuadrática](B26-C33.md) | 📝 ficha (por desarrollar) | B18, B17 |
-| [B26-C34 — Martingalas y submartingalas](B26-C34.md) | 📝 ficha (por desarrollar) | B18, B17 |
-| [B26-C35 — Teorema de parada opcional e hipótesis](B26-C35.md) | 📝 ficha (por desarrollar) | B18, B17 |
-| [B26-C36 — Simulación de trayectorias](B26-C36.md) | 📝 ficha (por desarrollar) | B18, B17 |
-| [B26-C37 — Modelos ocultos de Markov](B26-C37.md) | 📝 ficha (por desarrollar) | B18, B17 |
-| [B26-C38 — Series de tiempo y autocovarianza](B26-C38.md) | 📝 ficha (por desarrollar) | B18, B17 |
-| [B26-C39 — Ecuaciones estocásticas introductorias](B26-C39.md) | 📝 ficha (por desarrollar) | B18, B17 |
+| [B26-C02 — Estacionariedad](B26-C02.md) | 📝 ficha (por desarrollar) | B18, B17 |
+| [B26-C03 — Incrementos](B26-C03.md) | 📝 ficha (por desarrollar) | B18, B17 |
+| [B26-C04 — Caminata aleatoria](B26-C04.md) | 📝 ficha (por desarrollar) | B18, B17 |
+| [B26-C05 — Markov](B26-C05.md) | 📝 ficha (por desarrollar) | B18, B17 |
+| [B26-C06 — Poisson temporal](B26-C06.md) | 📝 ficha (por desarrollar) | B18, B17 |
+| [B26-C07 — Browniano](B26-C07.md) | 📝 ficha (por desarrollar) | B18, B17 |
+| [B26-C08 — Martingalas](B26-C08.md) | 📝 ficha (por desarrollar) | B18, B17 |
+| [B26-C09 — Tiempo de parada](B26-C09.md) | 📝 ficha (por desarrollar) | B18, B17 |
+| [B26-C10 — Filtraciones](B26-C10.md) | 📝 ficha (por desarrollar) | B18, B17 |
+| [B26-C11 — Distribuciones finito-dimensionales](B26-C11.md) | 📝 ficha (por desarrollar) | B18, B17 |
+| [B26-C12 — Cadenas de Markov y matrices de transición](B26-C12.md) | 📝 ficha (por desarrollar) | B18, B17 |
+| [B26-C13 — Estados recurrentes y transitorios](B26-C13.md) | 📝 ficha (por desarrollar) | B18, B17 |
+| [B26-C14 — Clases comunicantes](B26-C14.md) | 📝 ficha (por desarrollar) | B18, B17 |
+| [B26-C15 — Distribución estacionaria](B26-C15.md) | 📝 ficha (por desarrollar) | B18, B17 |
+| [B26-C16 — Cadenas absorbentes](B26-C16.md) | 📝 ficha (por desarrollar) | B18, B17 |
+| [B26-C17 — Tiempos de llegada](B26-C17.md) | 📝 ficha (por desarrollar) | B18, B17 |
+| [B26-C18 — Procesos de renovación](B26-C18.md) | 📝 ficha (por desarrollar) | B18, B17 |
+| [B26-C19 — Procesos de nacimiento y muerte](B26-C19.md) | 📝 ficha (por desarrollar) | B18, B17 |
+| [B26-C20 — Procesos de Poisson no homogéneos](B26-C20.md) | 📝 ficha (por desarrollar) | B18, B17 |
+| [B26-C21 — Procesos gaussianos](B26-C21.md) | 📝 ficha (por desarrollar) | B18, B17 |
+| [B26-C22 — Movimiento browniano geométrico](B26-C22.md) | 📝 ficha (por desarrollar) | B18, B17 |
+| [B26-C23 — Variación cuadrática](B26-C23.md) | 📝 ficha (por desarrollar) | B18, B17 |
+| [B26-C24 — Martingalas y submartingalas](B26-C24.md) | 📝 ficha (por desarrollar) | B18, B17 |
+| [B26-C25 — Teorema de parada opcional e hipótesis](B26-C25.md) | 📝 ficha (por desarrollar) | B18, B17 |
+| [B26-C26 — Simulación de trayectorias](B26-C26.md) | 📝 ficha (por desarrollar) | B18, B17 |
+| [B26-C27 — Modelos ocultos de Markov](B26-C27.md) | 📝 ficha (por desarrollar) | B18, B17 |
+| [B26-C28 — Series de tiempo y autocovarianza](B26-C28.md) | 📝 ficha (por desarrollar) | B18, B17 |
+| [B26-C29 — Ecuaciones estocásticas introductorias](B26-C29.md) | 📝 ficha (por desarrollar) | B18, B17 |
 <!-- clases:fin -->
 
 ## Clase por clase
@@ -160,169 +160,169 @@ La pregunta de partida es qué significa tener «una variable aleatoria que camb
 
 Un ejemplo breve: lanzar una moneda cada minuto y anotar cuántas caras van. En el minuto 1 hay una variable, en el minuto 2 otra, y juntas forman el proceso. Una realización completa, por ejemplo 0, 1, 1, 2, 3, se llama trayectoria. Cuesta distinguir el proceso (la regla que genera todas las trayectorias posibles) de una trayectoria concreta (una sola historia ya ocurrida). Esta clase fija el vocabulario: espacio de estados, índice, trayectoria. Todo el bloque se apoya en ella y prepara a Estacionariedad e Incrementos.
 
-### B26-C03 — Estacionariedad
+### B26-C02 — Estacionariedad
 
 Responde a cuándo las reglas de un proceso no cambian con el tiempo. Un proceso es estacionario en sentido estricto si mirar la película desplazada en el tiempo no altera su distribución. Hay una versión más suave, la estacionariedad débil: la media es constante y la covarianza entre dos instantes depende solo de cuánto los separa, no de dónde estén.
 
 Un ejemplo breve: el ruido de fondo de un micrófono en una sala silenciosa suele comportarse igual a las tres y a las cuatro de la tarde. En cambio, el saldo acumulado de una caminata aleatoria se aleja del origen y su varianza crece, así que no es estacionario. Cuesta confundir «estacionario» con «quieto»: un proceso estacionario se mueve mucho, lo que no cambia son sus reglas. Se conecta con Series de tiempo y autocovarianza y con Distribución estacionaria, que usa el mismo adjetivo con otro sentido.
 
-### B26-C05 — Incrementos
+### B26-C03 — Incrementos
 
 La pregunta es qué ocurre entre dos instantes: cuánto cambia el proceso. Un incremento es la diferencia entre el valor final y el inicial de un tramo. Dos propiedades organizan casi todo el bloque. Los incrementos independientes dicen que los cambios en tramos que no se solapan no se influyen. Los incrementos estacionarios dicen que la distribución del cambio solo depende de la longitud del tramo.
 
 Un ejemplo breve: si cuentas las llamadas recibidas de nueve a diez y de diez a once, y las llamadas de la segunda hora no dependen de las de la primera, tienes incrementos independientes. Lo que cuesta es ver que independencia de incrementos no significa independencia de valores: el valor en el instante dos depende del valor en el uno, porque contiene el mismo trozo. Esta clase prepara Caminata aleatoria, Poisson temporal y Browniano.
 
-### B26-C07 — Caminata aleatoria
+### B26-C04 — Caminata aleatoria
 
 Responde a qué pasa cuando se suman pasos aleatorios independientes. En la caminata simple, en cada instante se da un paso de +1 o de −1 con igual probabilidad, y la posición es la suma de los pasos. La idea central es que la posición tiene esperanza cero pero una varianza que crece con el número de pasos, de modo que la dispersión crece como la raíz de ese número.
 
 Un ejemplo breve: tras 4 pasos, la probabilidad de volver al origen es 6/16 = 0,375, porque hay 6 secuencias con dos pasos hacia arriba y dos hacia abajo entre 16 posibles. Tras 10 pasos baja a 252/1024, casi 0,246. Cuesta aceptar que «equilibrado» no implique «vuelve pronto». La clase trata también la ruina del jugador, con datos ficticios. Conecta con Incrementos, Markov y Browniano, que es su límite continuo.
 
-### B26-C09 — Markov
+### B26-C05 — Markov
 
 La pregunta es cuánta memoria necesita un proceso para predecir su futuro. La propiedad de Markov dice que, dado el presente, el pasado no aporta nada más. La probabilidad de lo que viene depende solo del estado actual. Es una simplificación enorme y a la vez razonable en muchos sistemas.
 
 Un ejemplo breve: en un juego de mesa con dado y casillas, la posición siguiente depende de la actual y del dado, no del camino recorrido. Cuesta ver que la propiedad depende de qué llamamos «estado»: si el estado olvida información relevante, el proceso deja de ser markoviano, pero a veces basta ampliar el estado para recuperarla. La clase introduce la idea en general y sirve de puerta a Cadenas de Markov y matrices de transición. Se conecta con Caminata aleatoria, que es su primer ejemplo.
 
-### B26-C11 — Poisson temporal
+### B26-C06 — Poisson temporal
 
 Responde a cómo se modelan eventos que llegan al azar y por separado: clientes, llamadas, fallos. En el proceso de Poisson de tasa λ (la letra griega lambda, el número medio de eventos por unidad de tiempo), el número de eventos en un intervalo de duración t sigue una distribución de Poisson de media λt, y los tiempos entre eventos son exponenciales.
 
 Un ejemplo breve: si llegan 3 clientes por hora en promedio, la probabilidad de que en media hora no llegue ninguno es e elevado a −1,5, aproximadamente 0,223. La probabilidad de que lleguen dos o más es de unos 0,442. Cuesta distinguir los dos relojes: el que cuenta eventos (Poisson) y el que mide esperas (exponencial). Se conecta con Incrementos, con Tiempos de llegada y con los procesos de Poisson no homogéneos.
 
-### B26-C13 — Browniano
+### B26-C07 — Browniano
 
 La pregunta es cómo modelar un movimiento que se agita sin parar, sin saltos y sin dirección. El movimiento browniano estándar parte de cero, tiene incrementos independientes y normales, con varianza igual a la duración del tramo, y trayectorias continuas. Es el equivalente continuo de la caminata aleatoria.
 
 Un ejemplo breve: tomemos una caminata de 100 pasos de ±1; su desviación típica es 10. Con un browniano, la desviación en un tiempo t es la raíz de t. Lo que cuesta es la rareza de sus trayectorias: son continuas pero tan quebradas que no tienen una pendiente definida en ningún punto. La clase se apoya en Caminata aleatoria e Incrementos, y abre Browniano geométrico, Variación cuadrática y Ecuaciones estocásticas.
 
-### B26-C15 — Martingalas
+### B26-C08 — Martingalas
 
 Responde a la pregunta de qué es un «juego justo» en lenguaje matemático. Una martingala es un proceso cuya mejor predicción del futuro, sabiendo todo lo ocurrido, es el valor presente. En promedio, no se gana ni se pierde. Se formaliza con la esperanza condicional, que viene de B17 y B18.
 
 Un ejemplo breve: el saldo de un jugador que apuesta una unidad a cara o cruz con una moneda justa es una martingala, porque su esperanza condicional mañana es el saldo de hoy. Cuesta creer que una martingala no se pueda «batir» con una estrategia ingeniosa, y la clase siguiente matiza esa idea. Se conecta con Filtraciones, que dicen qué información se tiene, y con Martingalas y submartingalas, que la generaliza.
 
-### B26-C17 — Tiempo de parada
+### B26-C09 — Tiempo de parada
 
 La pregunta es cuándo tiene sentido decir «paro cuando ocurra tal cosa». Un tiempo de parada es una regla para detenerse que solo puede mirar el pasado y el presente, nunca el futuro. «Paro la primera vez que mi saldo llega a 10» es una regla legítima. «Paro justo antes de la mayor caída» no lo es, porque exige adivinar.
 
 Un ejemplo breve: en la caminata simple, el primer instante en que se alcanza +5 es un tiempo de parada, y puede ser infinito si nunca se alcanza. Cuesta sentir por qué importa no ver el futuro: por esa razón una estrategia de parada no puede convertir un juego justo en favorable bajo condiciones razonables. Se conecta con Filtraciones y con Teorema de parada opcional e hipótesis.
 
-### B26-C19 — Filtraciones
+### B26-C10 — Filtraciones
 
 Responde a cómo se describe, de forma matemática, la información disponible en cada instante. Una filtración es una sucesión creciente de colecciones de sucesos: la del instante t contiene todo lo que ya se puede saber en t. Crece porque con el tiempo se aprende y no se olvida.
 
 Un ejemplo breve: en tres lanzamientos de moneda, al principio solo se conocen sucesos triviales, después de uno se sabe cómo salió el primero, y así hasta saber las tres caras o cruces. Se dice que un proceso está adaptado si su valor en t se conoce con la información de t. Cuesta porque es muy abstracta; la analogía de una libreta en la que solo se añaden notas ayuda. Cierra el núcleo y sostiene Martingalas, Tiempo de parada y el resto del bloque.
 
-### B26-C21 — Distribuciones finito-dimensionales
+### B26-C11 — Distribuciones finito-dimensionales
 
 La pregunta es qué datos bastan para describir un proceso entero. La respuesta son las distribuciones conjuntas de sus valores en cualquier lista finita de instantes. Si sabemos cómo se reparten juntos (X en t1, X en t2, …, X en tk) para todos los k y todas las listas, el proceso queda determinado en su sentido probabilístico.
 
 Un ejemplo breve: para un browniano, basta saber que cualquier lista de valores es un vector normal con ciertas medias y covarianzas. Cuesta ver que dos procesos distintos como objetos pueden tener las mismas distribuciones finito-dimensionales, de modo que la descripción deja fuera detalles como la continuidad. Se conecta con Procesos gaussianos, donde estas distribuciones son normales, y con Estacionariedad.
 
-### B26-C22 — Cadenas de Markov y matrices de transición
+### B26-C12 — Cadenas de Markov y matrices de transición
 
 Responde a cómo se calculan probabilidades de futuro en un sistema markoviano con un número finito de estados. Todo se guarda en una matriz de transición: la fila i contiene las probabilidades de pasar del estado i a cada estado, y cada fila suma 1. Multiplicar matrices equivale a avanzar varios pasos.
 
 Un ejemplo breve: con estados Seco y Lluvioso y matriz de filas (0,8; 0,2) y (0,4; 0,6), la probabilidad de estar seco dentro de dos días, partiendo de seco, es 18/25 = 0,72. Dentro de tres días es 0,688. Cuesta recordar si se multiplica por la izquierda o por la derecha y confundir filas con columnas. Es la clase central de la segunda fase. Conecta con Markov y desemboca en Recurrentes, Comunicantes, Estacionaria y Absorbentes.
 
-### B26-C23 — Estados recurrentes y transitorios
+### B26-C13 — Estados recurrentes y transitorios
 
 La pregunta es si un sistema que sale de un estado volverá a él. Un estado es recurrente si, partiendo de él, se regresa con probabilidad 1. Es transitorio si existe una probabilidad positiva de no volver jamás. En un estado transitorio, el sistema acaba abandonándolo para siempre.
 
 Un ejemplo breve: en una cadena con un estado «absorbente» al que se puede llegar pero del que no se sale, los demás estados que lo alcanzan son transitorios. Cuesta la diferencia entre «volver con probabilidad 1» y «volver pronto»: un estado puede ser recurrente y tardar, en promedio, muchísimo en volver. La clase usa los tiempos de retorno. Se conecta con Cadenas de Markov y con Clases comunicantes, donde se verá que la recurrencia es una propiedad de la clase entera.
 
-### B26-C24 — Clases comunicantes
+### B26-C14 — Clases comunicantes
 
 Responde a cómo se divide el espacio de estados en bloques que se alcanzan unos a otros. Dos estados se comunican si desde cada uno se puede llegar al otro. Esa relación parte los estados en clases. Una cadena con una sola clase se llama irreducible: desde cualquier estado se puede llegar a cualquier otro.
 
 Un ejemplo breve: en un mapa de metro con una línea cerrada, todas las estaciones se comunican. En un juego donde cada ronda avanza una casilla sin retroceso, ningún estado se comunica con los anteriores. Cuesta distinguir «alcanzar» de «comunicar», porque el primero va en un sentido y el segundo en dos. Se apoya en Recurrentes y Transitorios, y prepara la Distribución estacionaria, que es única en las cadenas irreducibles de la clase adecuada.
 
-### B26-C25 — Distribución estacionaria
+### B26-C15 — Distribución estacionaria
 
 La pregunta es hacia dónde se asienta un sistema tras mucho tiempo. Una distribución estacionaria es un reparto de probabilidades entre estados que, tras aplicar un paso de la cadena, queda igual. Se halla resolviendo un pequeño sistema de ecuaciones. Bajo condiciones razonables, la cadena la alcanza sin importar el estado inicial.
 
 Un ejemplo breve: para la cadena Seco/Lluvioso, la distribución estacionaria es (2/3, 1/3): a la larga, dos de cada tres días son secos, y partir de seco o de lluvioso da lo mismo. Cuesta saber cuándo existe y es única, y cuándo la cadena oscila sin asentarse. Conecta con Clases comunicantes, con Cadenas absorbentes (donde no hay una estacionaria única) y con las simulaciones de cadenas.
 
-### B26-C26 — Cadenas absorbentes
+### B26-C16 — Cadenas absorbentes
 
 Responde a qué pasa cuando hay estados de los que ya no se sale. En una cadena absorbente, hay estados absorbentes y el sistema termina atrapado en alguno. Dos preguntas guían la clase: cuántos pasos se tardará, en promedio, en quedar atrapado, y en cuál de los estados absorbentes se acabará.
 
 Un ejemplo breve: un jugador ficticio con 1, 2 o 3 unidades que apuesta una unidad a la vez con una moneda justa, y se retira con 0 o con 4. La matriz fundamental da esperas medias de 3, 4 y 3 pasos, y probabilidades de llegar a 4 de 1/4, 1/2 y 3/4. Cuesta construir bien la matriz fundamental, una inversa de matriz. Conecta con Cadenas de Markov, Recurrentes y Transitorios y con la ruina del jugador de la caminata aleatoria.
 
-### B26-C27 — Tiempos de llegada
+### B26-C17 — Tiempos de llegada
 
 La pregunta es cuándo ocurre el n-ésimo evento de un proceso de conteo. Si el conteo es de Poisson, los tiempos entre llegadas son exponenciales independientes, y el tiempo hasta la n-ésima llegada es la suma de n exponenciales. Hay una dualidad entre «contar» y «esperar».
 
 Un ejemplo breve: con 3 llegadas por hora, la probabilidad de esperar más de 20 minutos hasta la siguiente es e elevado a −1, cerca de 0,368. Cuesta aceptar la falta de memoria de la exponencial: si ya esperaste 20 minutos, la espera restante tiene la misma distribución que al principio. Se apoya en Poisson temporal, abre Procesos de renovación y se relaciona con Nacimiento y muerte.
 
-### B26-C28 — Procesos de renovación
+### B26-C18 — Procesos de renovación
 
 Responde a qué pasa si las esperas entre eventos son independientes e idénticas pero no exponenciales. Un proceso de renovación cuenta eventos cuyos tiempos entre llegadas son independientes y tienen la misma distribución, la que sea. El de Poisson es el caso particular exponencial.
 
 Un ejemplo breve: una bombilla se cambia al fundirse; el tiempo de vida es la espera, y cada cambio «renueva» el sistema. Si la vida media es de 2 años, a la larga se hacen unos 0,5 cambios por año. Cuesta la paradoja de la inspección: al llegar en un momento cualquiera, el intervalo que nos toca tiende a ser más largo que el típico. Se apoya en Tiempos de llegada y se relaciona con la fiabilidad y las colas.
 
-### B26-C29 — Procesos de nacimiento y muerte
+### B26-C19 — Procesos de nacimiento y muerte
 
 La pregunta es cómo modelar una población o una cola que crece o decrece de uno en uno. En un proceso de nacimiento y muerte, el estado es un entero y solo puede subir o bajar una unidad. Las tasas de subida y de bajada pueden depender del estado, y de ahí salen las colas, las poblaciones y los inventarios.
 
 Un ejemplo breve: en una caja con llegadas a tasa 2 por minuto y servicios a tasa 3, la fracción de tiempo con la caja vacía es 1/3 y el número medio de clientes en el sistema es 2. Cuesta ver que la fórmula solo vale si la tasa de servicio supera a la de llegadas. Conecta con Poisson temporal, con Cadenas de Markov y con la Distribución estacionaria, que aquí se calcula con un balance entre subidas y bajadas.
 
-### B26-C30 — Procesos de Poisson no homogéneos
+### B26-C20 — Procesos de Poisson no homogéneos
 
 Responde a qué pasa cuando la tasa de llegadas cambia con el tiempo. Un proceso de Poisson no homogéneo tiene una función de intensidad que varía, por ejemplo con la hora del día. El número esperado de eventos en un tramo es la integral de la intensidad, y cuando es constante recuperamos el caso homogéneo.
 
 Un ejemplo breve: si la tasa es 2 por hora en la primera hora y 6 en la segunda, el número esperado de eventos en las dos horas es 8, y el conteo sigue una Poisson de media 8. Cuesta recordar que los incrementos siguen siendo independientes pero ya no son estacionarios. Se apoya en Poisson temporal y Tiempos de llegada, y es un modelo habitual de demanda con picos.
 
-### B26-C31 — Procesos gaussianos
+### B26-C21 — Procesos gaussianos
 
 La pregunta es cómo describir un proceso cuya distribución completa se fija con una media y una función de covarianza. Un proceso es gaussiano si cualquier lista finita de sus valores es un vector normal multivariante. Las dos funciones, media y covarianza, determinan todo.
 
 Un ejemplo breve: el movimiento browniano es gaussiano con media cero y covarianza igual al menor de los dos tiempos. Cuesta elegir una covarianza válida, porque la función debe ser «semidefinida positiva», una condición técnica que garantiza varianzas no negativas. Se apoya en Distribuciones finito-dimensionales y Browniano, y se relaciona con Series de tiempo, donde se estudian procesos gaussianos estacionarios.
 
-### B26-C32 — Movimiento browniano geométrico
+### B26-C22 — Movimiento browniano geométrico
 
 Responde a cómo modelar una cantidad positiva cuyo cambio relativo es aleatorio. El browniano geométrico se obtiene al exponenciar un browniano con deriva, de modo que nunca baja de cero y los cambios son multiplicativos. Se usa como modelo de variables positivas ficticias, como precios en ejercicios.
 
 Un ejemplo breve: con valor inicial 100, deriva 0,05 y volatilidad 0,2 al cabo de un año, la media es 100 por e elevado a 0,05, unos 105,13, pero la mediana es unos 103,05, porque la distribución es asimétrica. Cuesta entender por qué la media y la mediana difieren. Se apoya en Browniano y Variación cuadrática, y anticipa las ecuaciones estocásticas. Es un modelo matemático, no una recomendación de inversión.
 
-### B26-C33 — Variación cuadrática
+### B26-C23 — Variación cuadrática
 
 La pregunta es qué mide la «agitación» de una trayectoria. La variación cuadrática suma los cuadrados de los incrementos a lo largo de una partición cada vez más fina. Para el browniano en un tramo de duración t, el resultado es t, aunque sea un proceso aleatorio. Mientras tanto, la variación total (suma de valores absolutos) crece sin límite.
 
 Un ejemplo breve: en una simulación con 1000 pasos de varianza 1/1000, la suma de cuadrados dio 1,0066, muy cerca de 1, y la suma de valores absolutos dio unos 25,4. Cuesta aceptar que una cantidad aleatoria converja a una constante. Explica por qué el cálculo ordinario no sirve para el browniano. Se apoya en Browniano y alimenta Ecuaciones estocásticas.
 
-### B26-C34 — Martingalas y submartingalas
+### B26-C24 — Martingalas y submartingalas
 
 Responde a cómo se describen juegos favorables o desfavorables y no solo justos. Una submartingala tiende a subir en promedio (su esperanza condicional futura es mayor o igual que el valor actual) y una supermartingala tiende a bajar. La martingala es el caso intermedio.
 
 Un ejemplo breve: el cuadrado de una martingala suele ser una submartingala, porque elevar al cuadrado favorece valores extremos y la desigualdad de Jensen de B18 lo garantiza. Cuesta distinguir las tres definiciones y no confundir el sentido de las desigualdades. Se apoya en Martingalas y Filtraciones y conduce al Teorema de parada opcional.
 
-### B26-C35 — Teorema de parada opcional e hipótesis
+### B26-C25 — Teorema de parada opcional e hipótesis
 
 La pregunta es cuándo se puede decir que parar un juego justo en un tiempo de parada deja la esperanza intacta. El teorema de parada opcional afirma que, bajo ciertas hipótesis, la esperanza del proceso en el instante de parada coincide con la inicial. Las hipótesis importan: sin ellas, la conclusión puede fallar.
 
 Un ejemplo breve: en la caminata simple desde 3, deteniéndose al llegar a 0 o a 10, la esperanza final es 3, y por tanto la probabilidad de llegar a 10 es 3/10, comprobada por simulación en 0,299. Cuesta recordar las condiciones, como que el tiempo de parada sea acotado o el proceso esté acotado hasta parar. Se apoya en Tiempo de parada y Martingalas y resuelve la ruina del jugador con elegancia.
 
-### B26-C36 — Simulación de trayectorias
+### B26-C26 — Simulación de trayectorias
 
 Responde a cómo se generan por computador historias posibles de un proceso para estudiarlo. Se usan números pseudoaleatorios y las reglas del proceso: transiciones para una cadena, exponenciales para Poisson, normales para un browniano discretizado. Cada simulación es una muestra, y promediar muchas da estimaciones.
 
 Un ejemplo breve: simular 100.000 caminatas desde 3 con barreras en 0 y 10 y contar cuántas llegan a 10 da una frecuencia cercana a 0,3. Cuesta recordar que una simulación aproxima, tiene error de muestreo y depende de la semilla. Se apoya en todo el bloque, en especial en Caminata, Markov y Browniano, y conecta con los métodos de Monte Carlo de bloques posteriores.
 
-### B26-C37 — Modelos ocultos de Markov
+### B26-C27 — Modelos ocultos de Markov
 
 La pregunta es qué se puede decir de un sistema cuyo estado no se observa directamente. En un modelo oculto, una cadena de Markov invisible emite observaciones. Se plantea cómo calcular la probabilidad de lo observado, cuál fue la secuencia oculta más probable y cómo aprender los parámetros.
 
 Un ejemplo breve: con dos estados ocultos, matrices de transición y de emisión dadas y partida 50/50, la probabilidad de observar la secuencia 0, 1, 0 es unos 0,0994. Cuesta distinguir lo oculto de lo observado y entender el cálculo recursivo «hacia adelante» que evita sumar todas las secuencias. Se apoya en Cadenas de Markov y Distribuciones finito-dimensionales.
 
-### B26-C38 — Series de tiempo y autocovarianza
+### B26-C28 — Series de tiempo y autocovarianza
 
 Responde a cómo se estudian datos ordenados en el tiempo como realizaciones de un proceso. La autocovarianza mide cómo se relacionan los valores separados por un retardo dado. Para procesos débilmente estacionarios depende solo del retardo, y se resume en la autocorrelación.
 
 Un ejemplo breve: un proceso autorregresivo de orden 1 con coeficiente 0,6 tiene autocorrelación 0,6 a un paso, 0,36 a dos, y su varianza es 1/(1−0,36) = 1,5625 veces la del ruido. Cuesta pasar de la teoría, que usa esperanzas, a los datos, donde se usan estimaciones y hay error. Se apoya en Estacionariedad y Procesos gaussianos.
 
-### B26-C39 — Ecuaciones estocásticas introductorias
+### B26-C29 — Ecuaciones estocásticas introductorias
 
 La pregunta es cómo escribir la dinámica de un sistema donde, además de una tendencia, entra un ruido continuo. Una ecuación diferencial estocástica dice que el cambio en un instante es una tendencia por el tiempo más una volatilidad por un incremento browniano. Se presenta como una receta de simulación y como una forma compacta de describir modelos.
 

@@ -26,6 +26,7 @@
 <!-- figura:fin -->
 
 - 108 bloques; 2.743 clases previstas revisado; 1.056 redirecciones. 23 tamaños diferentes.
+- Numeración de clases: en B16–B108 los identificadores son consecutivos (C01…Cn); la correspondencia con los identificadores anteriores está en [alias-clases](../curriculum/alias-clases.json).
 - 20 microclases previas, 20 laboratorios y notebooks originales más laboratorio patrimonial complementario, 50 jurisdicciones y restantes catálogos conservados. 6 fuentes académicas/institucionales adicionales localizadas.
 - Cero clases certificadas bajo el estándar completo de 5.000 palabras. Los ejercicios genéricos anteriores se archivan, no se cuentan como resueltos.
 - Pendiente: desarrollo, revisión independiente, fuentes específicas, diagramas, ejercicios, solapamientos finos, integración IA/cuántica, base vectorial y pruebas externas.

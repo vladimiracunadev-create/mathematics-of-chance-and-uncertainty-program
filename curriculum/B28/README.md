@@ -114,7 +114,7 @@ La segunda figura junta dos ideas de la segunda mitad del bloque. A la izquierda
 
 ![Atractor de Lorenz a la izquierda y divergencia exponencial de dos trayectorias vecinas a la derecha](../../assets/diagrams/B28/02-lorenz-y-divergencia.svg)
 
-Un detalle de lectura. Los identificadores de las clases del núcleo avanzan de dos en dos (C01, C03, hasta C19), mientras que los de la profundización avanzan de uno en uno (C21 a C35). Es herencia de la numeración del programa y no indica dificultad. Manda la secuencia de estudio, que es la del mapa y la de la tabla de clases.
+Las clases se numeran de forma consecutiva, de C01 a C25, en el mismo orden en que se estudian.
 
 ## Las clases
 
@@ -122,30 +122,30 @@ Un detalle de lectura. Los identificadores de las clases del núcleo avanzan de 
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
 | [B28-C01 — Mapas iterados](B28-C01.md) | 📝 ficha (por desarrollar) | B03, B04 |
-| [B28-C03 — Mapa logístico](B28-C03.md) | 📝 ficha (por desarrollar) | B03, B04 |
-| [B28-C05 — Puntos fijos](B28-C05.md) | 📝 ficha (por desarrollar) | B03, B04 |
-| [B28-C07 — Bifurcaciones](B28-C07.md) | 📝 ficha (por desarrollar) | B03, B04 |
-| [B28-C09 — Lyapunov](B28-C09.md) | 📝 ficha (por desarrollar) | B03, B04 |
-| [B28-C11 — Atractores](B28-C11.md) | 📝 ficha (por desarrollar) | B03, B04 |
-| [B28-C13 — Sensibilidad inicial](B28-C13.md) | 📝 ficha (por desarrollar) | B03, B04 |
-| [B28-C15 — Lorenz](B28-C15.md) | 📝 ficha (por desarrollar) | B03, B04 |
-| [B28-C17 — Fractales](B28-C17.md) | 📝 ficha (por desarrollar) | B03, B04 |
-| [B28-C19 — Caos frente a azar](B28-C19.md) | 📝 ficha (por desarrollar) | B03, B04 |
-| [B28-C21 — Sistemas discretos y continuos](B28-C21.md) | 📝 ficha (por desarrollar) | B03, B04 |
-| [B28-C22 — Estabilidad lineal](B28-C22.md) | 📝 ficha (por desarrollar) | B03, B04 |
-| [B28-C23 — Retratos de fase](B28-C23.md) | 📝 ficha (por desarrollar) | B03, B04 |
-| [B28-C24 — Sistemas no lineales](B28-C24.md) | 📝 ficha (por desarrollar) | B03, B04 |
-| [B28-C25 — Bifurcación de duplicación de periodo](B28-C25.md) | 📝 ficha (por desarrollar) | B03, B04 |
-| [B28-C26 — Exponente de Lyapunov numérico](B28-C26.md) | 📝 ficha (por desarrollar) | B03, B04 |
-| [B28-C27 — Horizonte de predicción](B28-C27.md) | 📝 ficha (por desarrollar) | B03, B04 |
-| [B28-C28 — Atractores extraños](B28-C28.md) | 📝 ficha (por desarrollar) | B03, B04 |
-| [B28-C29 — Dimensión fractal](B28-C29.md) | 📝 ficha (por desarrollar) | B03, B04 |
-| [B28-C30 — Sección de Poincaré](B28-C30.md) | 📝 ficha (por desarrollar) | B03, B04 |
-| [B28-C31 — Integración numérica y sensibilidad](B28-C31.md) | 📝 ficha (por desarrollar) | B03, B04 |
-| [B28-C32 — Reconstrucción de espacio de fases](B28-C32.md) | 📝 ficha (por desarrollar) | B03, B04 |
-| [B28-C33 — Ruido de medición](B28-C33.md) | 📝 ficha (por desarrollar) | B03, B04 |
-| [B28-C34 — Límites para inferir determinismo desde series](B28-C34.md) | 📝 ficha (por desarrollar) | B03, B04 |
-| [B28-C35 — Caos y pseudoaleatoriedad](B28-C35.md) | 📝 ficha (por desarrollar) | B03, B04 |
+| [B28-C02 — Mapa logístico](B28-C02.md) | 📝 ficha (por desarrollar) | B03, B04 |
+| [B28-C03 — Puntos fijos](B28-C03.md) | 📝 ficha (por desarrollar) | B03, B04 |
+| [B28-C04 — Bifurcaciones](B28-C04.md) | 📝 ficha (por desarrollar) | B03, B04 |
+| [B28-C05 — Lyapunov](B28-C05.md) | 📝 ficha (por desarrollar) | B03, B04 |
+| [B28-C06 — Atractores](B28-C06.md) | 📝 ficha (por desarrollar) | B03, B04 |
+| [B28-C07 — Sensibilidad inicial](B28-C07.md) | 📝 ficha (por desarrollar) | B03, B04 |
+| [B28-C08 — Lorenz](B28-C08.md) | 📝 ficha (por desarrollar) | B03, B04 |
+| [B28-C09 — Fractales](B28-C09.md) | 📝 ficha (por desarrollar) | B03, B04 |
+| [B28-C10 — Caos frente a azar](B28-C10.md) | 📝 ficha (por desarrollar) | B03, B04 |
+| [B28-C11 — Sistemas discretos y continuos](B28-C11.md) | 📝 ficha (por desarrollar) | B03, B04 |
+| [B28-C12 — Estabilidad lineal](B28-C12.md) | 📝 ficha (por desarrollar) | B03, B04 |
+| [B28-C13 — Retratos de fase](B28-C13.md) | 📝 ficha (por desarrollar) | B03, B04 |
+| [B28-C14 — Sistemas no lineales](B28-C14.md) | 📝 ficha (por desarrollar) | B03, B04 |
+| [B28-C15 — Bifurcación de duplicación de periodo](B28-C15.md) | 📝 ficha (por desarrollar) | B03, B04 |
+| [B28-C16 — Exponente de Lyapunov numérico](B28-C16.md) | 📝 ficha (por desarrollar) | B03, B04 |
+| [B28-C17 — Horizonte de predicción](B28-C17.md) | 📝 ficha (por desarrollar) | B03, B04 |
+| [B28-C18 — Atractores extraños](B28-C18.md) | 📝 ficha (por desarrollar) | B03, B04 |
+| [B28-C19 — Dimensión fractal](B28-C19.md) | 📝 ficha (por desarrollar) | B03, B04 |
+| [B28-C20 — Sección de Poincaré](B28-C20.md) | 📝 ficha (por desarrollar) | B03, B04 |
+| [B28-C21 — Integración numérica y sensibilidad](B28-C21.md) | 📝 ficha (por desarrollar) | B03, B04 |
+| [B28-C22 — Reconstrucción de espacio de fases](B28-C22.md) | 📝 ficha (por desarrollar) | B03, B04 |
+| [B28-C23 — Ruido de medición](B28-C23.md) | 📝 ficha (por desarrollar) | B03, B04 |
+| [B28-C24 — Límites para inferir determinismo desde series](B28-C24.md) | 📝 ficha (por desarrollar) | B03, B04 |
+| [B28-C25 — Caos y pseudoaleatoriedad](B28-C25.md) | 📝 ficha (por desarrollar) | B03, B04 |
 <!-- clases:fin -->
 
 ## Clase por clase
@@ -160,7 +160,7 @@ Un ejemplo breve: toma la regla «duplica y quédate con la parte decimal». Si 
 
 Lo que suele costar es cambiar de mirada: pasar de «evaluar una función» a «ver adónde va una función cuando se la repite». También cuesta no confundir los valores de la órbita con los puntos del dibujo de la función. La clase conecta con el mapa logístico, que es el mapa iterado estrella, y con los puntos fijos, que son las órbitas más tranquilas.
 
-### B28-C03 — Mapa logístico
+### B28-C02 — Mapa logístico
 
 Responde a cómo una regla de una sola línea puede describir una población que crece y se frena. El mapa logístico dice que el valor del año siguiente es r por x por uno menos x. Aquí x es la población como fracción del máximo posible, un número entre cero y uno, y r es un parámetro que mide la fuerza del crecimiento. El factor uno menos x frena el crecimiento cuando la población se acerca al máximo.
 
@@ -168,7 +168,7 @@ Un ejemplo breve: con r igual a 2,5 y x inicial 0,2, el siguiente valor es 0,4 y
 
 Lo que cuesta es aceptar que no hay errores ni ruido: todo es la misma fórmula. También cuesta recordar que r solo tiene sentido entre cero y cuatro si queremos que x se quede entre cero y uno. La clase usa el mapa como laboratorio y prepara las bifurcaciones, la sensibilidad y Lyapunov. Es el modelo al que volverán casi todas las clases siguientes.
 
-### B28-C05 — Puntos fijos
+### B28-C03 — Puntos fijos
 
 La pregunta es dónde puede descansar un sistema. Un punto fijo de un mapa es un valor que no cambia al aplicar la regla: f de x es igual a x. Geométricamente, es donde la gráfica de la función corta la diagonal. La idea central es que no basta con que exista: importa si es estable, es decir, si los valores cercanos se acercan a él, o inestable, si se alejan.
 
@@ -176,7 +176,7 @@ Un ejemplo breve: en el mapa logístico, los puntos fijos son cero y uno menos u
 
 Cuesta el criterio de la derivada, porque mezcla cálculo con intuición geométrica. Conviene dibujar el diagrama de telaraña, que traza visualmente la órbita. Se conecta con la estabilidad lineal, con las bifurcaciones, que ocurren cuando un punto fijo cambia de estabilidad, y con los atractores.
 
-### B28-C07 — Bifurcaciones
+### B28-C04 — Bifurcaciones
 
 Responde a qué ocurre cuando, al mover un parámetro, el comportamiento del sistema cambia de manera cualitativa. Una bifurcación es un valor del parámetro en el que aparecen, desaparecen o cambian de estabilidad los puntos fijos o las órbitas periódicas. Es un cambio de «tipo» de comportamiento, no solo de cantidad.
 
@@ -184,7 +184,7 @@ Un ejemplo breve: en el mapa logístico, para r entre uno y tres hay un punto fi
 
 Cuesta distinguir entre un cambio suave y un cambio de régimen. Para eso se usa el diagrama de bifurcación, la figura del mapa de este bloque. Esta clase se apoya en los puntos fijos y prepara la bifurcación de duplicación de periodo, el camino hacia el caos, y la discusión sobre el horizonte de predicción.
 
-### B28-C09 — Lyapunov
+### B28-C05 — Lyapunov
 
 La pregunta es cómo medir con un solo número cuánto de sensible es un sistema. El exponente de Lyapunov, que se escribe con la letra griega lambda, es la tasa media de crecimiento exponencial de la separación entre dos trayectorias muy próximas. Si lambda es positivo, las trayectorias vecinas se separan exponencialmente: hay sensibilidad y, con otras condiciones, caos. Si es negativo, se acercan y el sistema es estable. Si es cero, la situación es un borde.
 
@@ -192,7 +192,7 @@ Un ejemplo breve: para un mapa de una variable, lambda es el promedio del logari
 
 Lo que cuesta es el paso de la idea intuitiva a la fórmula, y recordar que es un promedio a lo largo de una órbita, no un valor en un punto. Conecta con la sensibilidad inicial, con su cálculo numérico, y con el horizonte de predicción, porque lambda fija cuánto tiempo se puede mirar hacia delante.
 
-### B28-C11 — Atractores
+### B28-C06 — Atractores
 
 Responde a adónde va el sistema después de un tiempo largo, cuando ya olvidó su arranque. Un atractor es el conjunto de estados hacia el que tienden las órbitas que empiezan en una región, la cuenca de atracción. Puede ser un punto, un ciclo de varios puntos o algo más complicado.
 
@@ -200,7 +200,7 @@ Un ejemplo breve: en el mapa logístico con r igual a 3,2, casi cualquier arranq
 
 Cuesta separar la idea de atractor de la de «equilibrio»: un atractor puede ser dinámico. Y cuesta recordar que lo que se dibuja es lo que queda cuando el transitorio se descarta. Se conecta con los puntos fijos, con los atractores extraños, y con la reconstrucción del espacio de fases, donde se intenta dibujar un atractor a partir de datos.
 
-### B28-C13 — Sensibilidad inicial
+### B28-C07 — Sensibilidad inicial
 
 La pregunta es cuánto importa una diferencia diminuta en el punto de partida. La sensibilidad a las condiciones iniciales dice que, en ciertos sistemas, dos arranques casi idénticos producen futuros completamente distintos pasado cierto tiempo. No significa que cualquier cambio pequeño tenga efecto grande en cualquier momento. Significa que la separación crece de forma exponencial hasta alcanzar el tamaño del sistema.
 
@@ -208,7 +208,7 @@ Un ejemplo breve: en el mapa logístico con r igual a 4, dos arranques que difie
 
 Lo que cuesta es compaginar «determinista» con «impredecible». La clave está en distinguir entre la regla, que es exacta, y el estado, que siempre conocemos con error. Conecta con Lyapunov, que cuantifica la sensibilidad, con el horizonte de predicción y con la discusión de caos frente a azar.
 
-### B28-C15 — Lorenz
+### B28-C08 — Lorenz
 
 Responde a cómo se ve el caos en tiempo continuo, con un sistema de tres ecuaciones. El sistema de Lorenz describe cómo cambian tres variables a la vez, x, y y z, y proviene de un modelo muy simplificado de convección atmosférica. Con los valores clásicos de los parámetros (diez, veintiocho y ocho tercios) produce una trayectoria que nunca se repite ni se escapa al infinito.
 
@@ -216,7 +216,7 @@ Un ejemplo breve: dos trayectorias que empiezan con una diferencia de una cienmi
 
 Lo que cuesta es leer una trayectoria en tres dimensiones y entender que dibujarla en el plano pierde información. Conecta con los sistemas discretos y continuos, con los retratos de fase, con los atractores extraños y con la integración numérica. Es una pieza histórica: el trabajo de Edward Lorenz de 1963 es una de las referencias clásicas del tema.
 
-### B28-C17 — Fractales
+### B28-C09 — Fractales
 
 La pregunta es qué tipo de forma geométrica tiene un atractor caótico y, en general, objetos que se ven parecidos a distintas escalas. Un fractal es un conjunto con estructura en todas las escalas, a menudo con autosemejanza: al ampliar una parte se parece al conjunto entero. El conjunto de Cantor, el triángulo de Sierpinski y la curva de Koch son los ejemplos clásicos.
 
@@ -224,7 +224,7 @@ Un ejemplo breve: el conjunto de Cantor se construye quitando el tercio central 
 
 Cuesta aceptar un objeto cuya dimensión es fraccionaria, y distinguir entre fractales exactos construidos con una regla y fractales naturales, que solo lo son de manera aproximada y dentro de un rango de escalas. Conecta con la dimensión fractal, que mide esa «rugosidad», y con los atractores extraños.
 
-### B28-C19 — Caos frente a azar
+### B28-C10 — Caos frente a azar
 
 Responde a si una serie de números que parece azarosa lo es de verdad. Hay dos fuentes de impredecibilidad muy distintas. La del azar genuino viene de que el siguiente valor no está fijado por el anterior. La del caos viene de que sí lo está, pero la sensibilidad amplifica nuestra ignorancia sobre el estado. En la práctica pueden verse parecidas, y la clase enseña qué pruebas las separan y cuáles no.
 
@@ -232,7 +232,7 @@ Un ejemplo breve: una serie del mapa logístico con r igual a 4 pasa muchas prue
 
 Cuesta porque la intuición confunde «no veo el patrón» con «no hay patrón». Conecta con la sensibilidad inicial, con los límites para inferir determinismo, y con la clase final sobre pseudoaleatoriedad. Es una de las lecciones centrales del bloque.
 
-### B28-C21 — Sistemas discretos y continuos
+### B28-C11 — Sistemas discretos y continuos
 
 La pregunta es cuándo conviene modelar el tiempo en pasos y cuándo de forma continua. Un sistema discreto avanza por saltos: el valor de este año depende del anterior. Uno continuo cambia en cada instante, y se describe con una regla para la velocidad de cambio, una ecuación diferencial. Ambos mundos se tocan: muestrear un sistema continuo cada cierto intervalo da un sistema discreto.
 
@@ -240,7 +240,7 @@ Un ejemplo breve: una población que se mide una vez al año se modela bien con 
 
 Cuesta ver cómo se traducen unas descripciones en otras sin perder el comportamiento. Conecta con Lorenz, con la integración numérica y con la sección de Poincaré, que convierte un flujo continuo en un mapa discreto.
 
-### B28-C22 — Estabilidad lineal
+### B28-C12 — Estabilidad lineal
 
 Responde a cómo decidir si un equilibrio es estable mirando solo una versión simplificada del sistema cerca de él. La idea es sustituir la regla, complicada, por su mejor aproximación lineal: una derivada en una variable, una matriz con sus valores propios en varias. Si todos los factores de amplificación tienen valor absoluto menor que uno en el caso discreto, el equilibrio es estable.
 
@@ -248,7 +248,7 @@ Un ejemplo breve: en el mapa logístico, la derivada en el punto fijo positivo e
 
 Lo que cuesta es recordar que el criterio es local y que cuando el valor propio es justo uno en valor absoluto el análisis lineal no basta. Conecta con puntos fijos, con retratos de fase y con bifurcaciones.
 
-### B28-C23 — Retratos de fase
+### B28-C13 — Retratos de fase
 
 La pregunta es cómo ver de un vistazo todo lo que puede hacer un sistema. Un retrato de fase dibuja en el espacio de estados, con una variable por eje, las trayectorias del sistema desde muchos arranques. Se ven equilibrios, ciclos, regiones que atraen y regiones que repelen, y las separatrices que dividen cuencas distintas.
 
@@ -256,7 +256,7 @@ Un ejemplo breve: para un péndulo con rozamiento, el retrato de fase dibuja el 
 
 Cuesta pasar de la imagen al comportamiento temporal, porque en el retrato el tiempo no aparece como eje. Conecta con estabilidad lineal, con sistemas no lineales y con la sección de Poincaré, que corta ese retrato para simplificarlo.
 
-### B28-C24 — Sistemas no lineales
+### B28-C14 — Sistemas no lineales
 
 Responde a qué cambia cuando la regla no es proporcional: cuando duplicar la entrada no duplica la salida. En un sistema lineal, la suma de dos soluciones es otra solución, y todo se resuelve con valores propios. En uno no lineal, esa comodidad se pierde, y es justo ahí donde nacen los ciclos límite, las bifurcaciones y el caos.
 
@@ -264,7 +264,7 @@ Un ejemplo breve: el término de frenado uno menos x del mapa logístico es lo q
 
 Cuesta renunciar a la fórmula cerrada: en general, un sistema no lineal no se resuelve con una expresión y hay que combinar análisis local con cálculo numérico. Conecta con estabilidad lineal, con bifurcaciones y con atractores extraños.
 
-### B28-C25 — Bifurcación de duplicación de periodo
+### B28-C15 — Bifurcación de duplicación de periodo
 
 La pregunta es cómo se llega al caos desde el orden. En una cascada de duplicación de periodo, un ciclo de longitud uno se convierte en uno de longitud dos, luego cuatro, ocho, y así hasta acumularse en un valor del parámetro a partir del cual hay caos. En el mapa logístico, los valores aproximados son 3, 3,4495, 3,5441, 3,5644 y 3,5688, y el límite ronda 3,5699.
 
@@ -272,7 +272,7 @@ Un ejemplo breve: con r igual a 3,5 la órbita repite cuatro valores, aproximada
 
 Cuesta aceptar que una constante así aparezca en sistemas distintos. Conviene advertir que la universalidad se verifica en una familia amplia de mapas con un solo máximo, no en todos. Conecta con bifurcaciones, con el diagrama de la primera figura y con Lyapunov.
 
-### B28-C26 — Exponente de Lyapunov numérico
+### B28-C16 — Exponente de Lyapunov numérico
 
 Responde a cómo se estima lambda en la práctica, cuando no se tiene una fórmula limpia. Para un mapa conocido se promedia el logaritmo del valor absoluto de la derivada a lo largo de una órbita larga, descartando un transitorio. Para un sistema continuo o para datos se siguen dos trayectorias cercanas y se mide su separación, renormalizando cuando se alejan demasiado.
 
@@ -280,7 +280,7 @@ Un ejemplo breve: con doscientas mil iteraciones del mapa logístico con r igual
 
 Conecta con Lyapunov, con la integración numérica, con el ruido de medición y con el horizonte de predicción.
 
-### B28-C27 — Horizonte de predicción
+### B28-C17 — Horizonte de predicción
 
 La pregunta es hasta cuándo se puede predecir un sistema caótico. Si el error inicial es delta cero, y lo que se tolera es un error de tamaño D, el tiempo de predicción es aproximadamente el logaritmo de D entre delta cero, dividido por lambda. Es una estimación, no una ley exacta. Lo importante es la forma: el horizonte crece con el logaritmo de la precisión, no de manera proporcional.
 
@@ -288,7 +288,7 @@ Un ejemplo breve: en el mapa logístico con r igual a 4, lambda vale 0,693 por p
 
 Cuesta aceptar esa conclusión, porque contradice la intuición de que más datos siempre equivalen a mucho más futuro. Conecta con Lyapunov, con la sensibilidad y con los límites para inferir determinismo.
 
-### B28-C28 — Atractores extraños
+### B28-C18 — Atractores extraños
 
 Responde a qué es un atractor que no es ni un punto ni un ciclo. Un atractor extraño es un conjunto al que tienden las trayectorias, con estructura fractal y con sensibilidad dentro de él: dos puntos cercanos del atractor se separan, pero la trayectoria no sale de él. Es la mezcla de estirar, que produce sensibilidad, y plegar, que mantiene todo acotado.
 
@@ -296,7 +296,7 @@ Un ejemplo breve: el atractor de Lorenz, con sus dos alas, y el atractor de Hén
 
 Cuesta imaginar el estirar-y-plegar sin dibujo. Conecta con Lorenz, con fractales, con dimensión fractal y con la reconstrucción del espacio de fases.
 
-### B28-C29 — Dimensión fractal
+### B28-C19 — Dimensión fractal
 
 La pregunta es cómo medir cuán «llena» está una forma intrincada. La dimensión de autosemejanza se calcula con un cociente: el logaritmo del número de copias dividido por el logaritmo del factor de ampliación. La dimensión por conteo de cajas generaliza esa idea a conjuntos que no son exactamente autosemejantes: se cuenta cuántas cajas de lado pequeño hacen falta para cubrir el conjunto.
 
@@ -304,7 +304,7 @@ Un ejemplo breve: el conjunto de Cantor tiene dos copias reducidas a un tercio, 
 
 Cuesta recordar que una estimación con datos reales solo vale en un rango de escalas y que es sensible al ruido. Conecta con fractales, con atractores extraños y con ruido de medición.
 
-### B28-C30 — Sección de Poincaré
+### B28-C20 — Sección de Poincaré
 
 Responde a cómo reducir un flujo continuo a un mapa más fácil de mirar. La sección de Poincaré registra el estado cada vez que la trayectoria cruza una superficie elegida, por ejemplo un plano. Se pasa de una curva en tres dimensiones a una nube de puntos en dos, y de un sistema continuo a uno discreto.
 
@@ -312,7 +312,7 @@ Un ejemplo breve: un ciclo que cruza el plano una sola vez por vuelta aparece co
 
 Cuesta elegir una superficie que la trayectoria cruce de manera transversal y con frecuencia. Conecta con retratos de fase, con Lorenz y con sistemas discretos y continuos.
 
-### B28-C31 — Integración numérica y sensibilidad
+### B28-C21 — Integración numérica y sensibilidad
 
 La pregunta es cuánto confiar en una simulación de un sistema caótico. Para avanzar un sistema continuo se divide el tiempo en pasos pequeños y se aproxima el cambio en cada uno. El método de Euler usa la pendiente al inicio del paso. Métodos como Runge-Kutta de cuarto orden combinan varias pendientes y son mucho más precisos para el mismo paso.
 
@@ -320,7 +320,7 @@ Un ejemplo breve: si se simula Lorenz con dos pasos de tiempo distintos, las tra
 
 Cuesta aceptar que un resultado numérico correcto pueda ser, punto por punto, distinto de otro igualmente correcto. Conecta con Lorenz, con el exponente numérico y con los límites para inferir determinismo.
 
-### B28-C32 — Reconstrucción de espacio de fases
+### B28-C22 — Reconstrucción de espacio de fases
 
 Responde a cómo recuperar la forma de un sistema cuando solo se mide una variable. Con una serie de valores, se construyen vectores con retardos: el valor ahora, el de hace un cierto número de pasos, el de hace el doble, y así. Bajo condiciones adecuadas, el conjunto de esos vectores conserva la forma del atractor original, un resultado asociado a Takens.
 
@@ -328,7 +328,7 @@ Un ejemplo breve: de una serie del mapa logístico, el diagrama del valor en el 
 
 Cuesta porque las condiciones teóricas rara vez se cumplen limpias con datos reales, y porque no hay una receta única de retardo. Conecta con atractores extraños, con ruido de medición y con los límites para inferir determinismo.
 
-### B28-C33 — Ruido de medición
+### B28-C23 — Ruido de medición
 
 La pregunta es qué pasa cuando los datos reales llegan con errores. Hay dos tipos que conviene separar. El ruido de medición se suma a lo que observamos sin afectar al sistema. El ruido dinámico entra en la propia evolución y se amplifica con ella. Ambos emborronan el atractor, pero de manera diferente.
 
@@ -336,7 +336,7 @@ Un ejemplo breve: si a una serie logística periódica de periodo dos se le suma
 
 Cuesta separar lo que es señal de lo que es ruido sin conocer el modelo. Conecta con reconstrucción de fases, con la dimensión fractal y con los límites para inferir determinismo.
 
-### B28-C34 — Límites para inferir determinismo desde series
+### B28-C24 — Límites para inferir determinismo desde series
 
 Responde a si, a partir de una serie finita y ruidosa, puede afirmarse que hay caos determinista. La respuesta honesta es que casi nunca con seguridad. Una serie corta puede ser compatible con varias explicaciones: caos, ruido, o una mezcla. Los métodos existentes dan evidencia, no demostración, y suelen necesitar series largas y limpias.
 
@@ -344,7 +344,7 @@ Un ejemplo breve: cierto ruido con memoria puede dar una estimación de dimensi�
 
 Cuesta resistir la tentación de dar una etiqueta definitiva. Es una clase sobre prudencia estadística y conecta con caos frente a azar, con ruido de medición y con la pseudoaleatoriedad.
 
-### B28-C35 — Caos y pseudoaleatoriedad
+### B28-C25 — Caos y pseudoaleatoriedad
 
 La pregunta final es si una regla caótica sirve como fuente de números aleatorios. Un generador pseudoaleatorio es una regla determinista que produce secuencias con buenas propiedades estadísticas. Lo que importa es la calidad de esas propiedades, la longitud antes de repetirse y, en contextos de seguridad, la imposibilidad práctica de adivinar el siguiente valor. El caos aporta sensibilidad, pero no garantiza nada de eso.
 

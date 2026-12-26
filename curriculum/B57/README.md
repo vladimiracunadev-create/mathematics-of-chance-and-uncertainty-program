@@ -123,32 +123,32 @@ Las dos figuras comparten un mensaje: primero se describe la incertidumbre con u
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
 | [B57-C01 — Poisson](B57-C01.md) | 📝 ficha (por desarrollar) | B24, B25, B56, B77 |
-| [B57-C03 — Dixon-Coles](B57-C03.md) | 📝 ficha (por desarrollar) | B24, B25, B56, B77 |
-| [B57-C05 — Elo](B57-C05.md) | 📝 ficha (por desarrollar) | B24, B25, B56, B77 |
-| [B57-C07 — Glicko](B57-C07.md) | 📝 ficha (por desarrollar) | B24, B25, B56, B77 |
-| [B57-C09 — Regresión](B57-C09.md) | 📝 ficha (por desarrollar) | B24, B25, B56, B77 |
-| [B57-C11 — Modelos jerárquicos](B57-C11.md) | 📝 ficha (por desarrollar) | B24, B25, B56, B77 |
-| [B57-C13 — Series temporales](B57-C13.md) | 📝 ficha (por desarrollar) | B24, B25, B56, B77 |
-| [B57-C15 — Lesiones como incertidumbre](B57-C15.md) | 📝 ficha (por desarrollar) | B24, B25, B56, B77 |
-| [B57-C17 — Calibración](B57-C17.md) | 📝 ficha (por desarrollar) | B24, B25, B56, B77 |
-| [B57-C19 — Pronóstico fuera de muestra](B57-C19.md) | 📝 ficha (por desarrollar) | B24, B25, B56, B77 |
-| [B57-C21 — Modelos de conteo independientes](B57-C21.md) | 📝 ficha (por desarrollar) | B24, B25, B56, B77 |
-| [B57-C22 — Poisson bivariante](B57-C22.md) | 📝 ficha (por desarrollar) | B24, B25, B56, B77 |
-| [B57-C23 — Corrección Dixon-Coles y supuestos](B57-C23.md) | 📝 ficha (por desarrollar) | B24, B25, B56, B77 |
-| [B57-C24 — Modelos de goles esperados](B57-C24.md) | 📝 ficha (por desarrollar) | B24, B25, B56, B77 |
-| [B57-C25 — Ratings dinámicos y ventaja local](B57-C25.md) | 📝 ficha (por desarrollar) | B24, B25, B56, B77 |
-| [B57-C26 — Modelos jerárquicos por liga](B57-C26.md) | 📝 ficha (por desarrollar) | B24, B25, B56, B77 |
-| [B57-C27 — Estados de partido y covariables](B57-C27.md) | 📝 ficha (por desarrollar) | B24, B25, B56, B77 |
-| [B57-C28 — Series temporales con cambios de régimen](B57-C28.md) | 📝 ficha (por desarrollar) | B24, B25, B56, B77 |
-| [B57-C29 — Modelos de clasificación ordinal](B57-C29.md) | 📝 ficha (por desarrollar) | B24, B25, B56, B77 |
-| [B57-C30 — Modelos de duración y eventos](B57-C30.md) | 📝 ficha (por desarrollar) | B24, B25, B56, B77 |
-| [B57-C31 — Incertidumbre por alineaciones](B57-C31.md) | 📝 ficha (por desarrollar) | B24, B25, B56, B77 |
-| [B57-C32 — Comparación entre deportes](B57-C32.md) | 📝 ficha (por desarrollar) | B24, B25, B56, B77 |
-| [B57-C33 — Calibración de probabilidades multiclase](B57-C33.md) | 📝 ficha (por desarrollar) | B24, B25, B56, B77 |
-| [B57-C34 — Validación rolling origin](B57-C34.md) | 📝 ficha (por desarrollar) | B24, B25, B56, B77 |
-| [B57-C35 — Comparación con baseline histórico](B57-C35.md) | 📝 ficha (por desarrollar) | B24, B25, B56, B77 |
-| [B57-C36 — Incertidumbre por datos limitados](B57-C36.md) | 📝 ficha (por desarrollar) | B24, B25, B56, B77 |
-| [B57-C37 — Resultados negativos y reproducibilidad](B57-C37.md) | 📝 ficha (por desarrollar) | B24, B25, B56, B77 |
+| [B57-C02 — Dixon-Coles](B57-C02.md) | 📝 ficha (por desarrollar) | B24, B25, B56, B77 |
+| [B57-C03 — Elo](B57-C03.md) | 📝 ficha (por desarrollar) | B24, B25, B56, B77 |
+| [B57-C04 — Glicko](B57-C04.md) | 📝 ficha (por desarrollar) | B24, B25, B56, B77 |
+| [B57-C05 — Regresión](B57-C05.md) | 📝 ficha (por desarrollar) | B24, B25, B56, B77 |
+| [B57-C06 — Modelos jerárquicos](B57-C06.md) | 📝 ficha (por desarrollar) | B24, B25, B56, B77 |
+| [B57-C07 — Series temporales](B57-C07.md) | 📝 ficha (por desarrollar) | B24, B25, B56, B77 |
+| [B57-C08 — Lesiones como incertidumbre](B57-C08.md) | 📝 ficha (por desarrollar) | B24, B25, B56, B77 |
+| [B57-C09 — Calibración](B57-C09.md) | 📝 ficha (por desarrollar) | B24, B25, B56, B77 |
+| [B57-C10 — Pronóstico fuera de muestra](B57-C10.md) | 📝 ficha (por desarrollar) | B24, B25, B56, B77 |
+| [B57-C11 — Modelos de conteo independientes](B57-C11.md) | 📝 ficha (por desarrollar) | B24, B25, B56, B77 |
+| [B57-C12 — Poisson bivariante](B57-C12.md) | 📝 ficha (por desarrollar) | B24, B25, B56, B77 |
+| [B57-C13 — Corrección Dixon-Coles y supuestos](B57-C13.md) | 📝 ficha (por desarrollar) | B24, B25, B56, B77 |
+| [B57-C14 — Modelos de goles esperados](B57-C14.md) | 📝 ficha (por desarrollar) | B24, B25, B56, B77 |
+| [B57-C15 — Ratings dinámicos y ventaja local](B57-C15.md) | 📝 ficha (por desarrollar) | B24, B25, B56, B77 |
+| [B57-C16 — Modelos jerárquicos por liga](B57-C16.md) | 📝 ficha (por desarrollar) | B24, B25, B56, B77 |
+| [B57-C17 — Estados de partido y covariables](B57-C17.md) | 📝 ficha (por desarrollar) | B24, B25, B56, B77 |
+| [B57-C18 — Series temporales con cambios de régimen](B57-C18.md) | 📝 ficha (por desarrollar) | B24, B25, B56, B77 |
+| [B57-C19 — Modelos de clasificación ordinal](B57-C19.md) | 📝 ficha (por desarrollar) | B24, B25, B56, B77 |
+| [B57-C20 — Modelos de duración y eventos](B57-C20.md) | 📝 ficha (por desarrollar) | B24, B25, B56, B77 |
+| [B57-C21 — Incertidumbre por alineaciones](B57-C21.md) | 📝 ficha (por desarrollar) | B24, B25, B56, B77 |
+| [B57-C22 — Comparación entre deportes](B57-C22.md) | 📝 ficha (por desarrollar) | B24, B25, B56, B77 |
+| [B57-C23 — Calibración de probabilidades multiclase](B57-C23.md) | 📝 ficha (por desarrollar) | B24, B25, B56, B77 |
+| [B57-C24 — Validación rolling origin](B57-C24.md) | 📝 ficha (por desarrollar) | B24, B25, B56, B77 |
+| [B57-C25 — Comparación con baseline histórico](B57-C25.md) | 📝 ficha (por desarrollar) | B24, B25, B56, B77 |
+| [B57-C26 — Incertidumbre por datos limitados](B57-C26.md) | 📝 ficha (por desarrollar) | B24, B25, B56, B77 |
+| [B57-C27 — Resultados negativos y reproducibilidad](B57-C27.md) | 📝 ficha (por desarrollar) | B24, B25, B56, B77 |
 <!-- clases:fin -->
 
 ## Clase por clase
@@ -161,157 +161,157 @@ La pregunta es cómo describir cuántos goles se marcan en un partido. Los goles
 
 Un ejemplo breve: si dos equipos tienen medias 1,5 y 1,1 y se supone que sus goles son independientes, se multiplican las probabilidades de cada marcador y se suman para obtener victoria, empate y derrota. Lo que más cuesta es aceptar que un modelo tan simple sea útil, y a la vez no olvidar que la media y la varianza de Poisson coinciden, algo que los datos reales no siempre respetan. Conecta con Dixon-Coles, que corrige marcadores bajos, y con Modelos de conteo independientes, que generaliza la idea.
 
-### B57-C03 — Dixon-Coles
+### B57-C02 — Dixon-Coles
 
 La pregunta es qué falla en el modelo de Poisson independiente y cómo se arregla un poco. La observación es que los marcadores muy bajos, como 0-0 y 1-1, no se comportan exactamente como predice la independencia. Dixon y Coles propusieron multiplicar la probabilidad de esos cuatro marcadores por un factor τ que depende de un parámetro ρ y deja intactos los demás.
 
 Con ρ = −0,1 y medias 1,5 y 1,1, el 0-0 pasa de 7,4 % a 8,7 % y el 1-1 de 12,3 % a 13,5 %. La clase estudia también que las probabilidades siguen sumando uno y que el modelo pondera más los partidos recientes. Cuesta entender que ρ no mide una «correlación» general, sino un ajuste local en cuatro casillas. Conecta con Poisson, del que parte, y con Corrección Dixon-Coles y supuestos, donde se discute cuándo conviene usarla.
 
-### B57-C05 — Elo
+### B57-C03 — Elo
 
 La pregunta es cómo resumir la fuerza de un equipo con un solo número que se actualice tras cada partido. El sistema Elo, creado para el ajedrez, compara el resultado real con el esperado. La probabilidad esperada de ganar depende de la diferencia de rating, en una escala logística. Después, el rating sube o baja en proporción a la sorpresa, con una constante K que fija la velocidad.
 
 Un ejemplo: con 1500 contra 1400, el esperado es 0,64. Si el favorito gana y K es 20, sube 7,2 puntos; si pierde, baja 12,8. Cuesta entender por qué ganar a un rival débil casi no premia, y cómo elegir K sin copiar un valor ajeno. Conecta con Glicko, que añade incertidumbre al rating, y con Ratings dinámicos y ventaja local.
 
-### B57-C07 — Glicko
+### B57-C04 — Glicko
 
 La pregunta es qué pasa cuando no sabemos cuánta confianza merece un rating. Un equipo con tres partidos y uno con trescientos pueden tener el mismo número, pero no la misma certeza. Glicko añade a cada rating una desviación, que mide esa duda. Cuanto menos se ha jugado, mayor es la desviación y más se mueve el rating con cada resultado.
 
 Un ejemplo sin fórmulas: un equipo recién llegado con rating 1500 y desviación grande debe cambiar rápido con sus primeros resultados, mientras que uno veterano apenas se inmuta. La desviación también crece si pasa mucho tiempo sin jugar. Lo que más cuesta es interpretar la desviación como incertidumbre y no como inconsistencia del equipo. Conecta con Elo, de quien hereda la escala, y con Incertidumbre por datos limitados.
 
-### B57-C09 — Regresión
+### B57-C05 — Regresión
 
 La pregunta es cómo relacionar el resultado de un partido con variables que lo explican. La regresión permite expresar la media de goles como función de la fuerza ofensiva del equipo, la defensiva del rival y la localía. En el caso de los goles se usa la regresión de Poisson, donde el logaritmo de la media es una suma de efectos.
 
 Un ejemplo: si el logaritmo de la media local es el efecto de ataque más el efecto de defensa rival más la ventaja de casa, cada efecto se multiplica sobre la media. Lo que cuesta es interpretar coeficientes en escala logarítmica y no confundir asociación con causa. Conecta con B25, con Modelos jerárquicos, que estabilizan los coeficientes, y con Estados de partido y covariables.
 
-### B57-C11 — Modelos jerárquicos
+### B57-C06 — Modelos jerárquicos
 
 La pregunta es cómo estimar la fuerza de cada equipo cuando hay pocos partidos. La idea es que los equipos de una misma liga se parecen, así que la fuerza de cada uno se modela como una variación alrededor de un promedio común. Esto se llama contracción o «partial pooling»: las estimaciones extremas, basadas en pocos datos, se acercan al promedio.
 
 Un ejemplo: un equipo que promedia 2,33 goles en tres partidos no merece una media estimada de 2,33. Con un peso de 3 sobre 3 + 3, la estimación se queda en 1,84. Cuesta ver que acercarse al promedio no es un error, sino prudencia razonada. Conecta con B24, con Modelos jerárquicos por liga y con Incertidumbre por datos limitados.
 
-### B57-C13 — Series temporales
+### B57-C07 — Series temporales
 
 La pregunta es cómo cambia la fuerza de un equipo a lo largo del tiempo. Una temporada es una serie ordenada y sus datos no son intercambiables: lo que pasó ayer informa más que lo de hace dos años. La clase presenta tendencias, suavizado exponencial y la idea de que los partidos recientes pesan más.
 
 Un ejemplo: si el peso se reduce a la mitad cada 30 días, un partido de hace 60 días pesa 0,25. Lo que más cuesta es decidir la velocidad del olvido: demasiado lento arrastra el pasado, demasiado rápido se deja llevar por el ruido. Conecta con Elo, que es una forma de suavizado, con Series temporales con cambios de régimen y con Pronóstico fuera de muestra.
 
-### B57-C15 — Lesiones como incertidumbre
+### B57-C08 — Lesiones como incertidumbre
 
 La pregunta es cómo tratar que no sepamos quién jugará. Una lesión cambia la fuerza del equipo, pero casi nunca se conoce con exactitud ni su alcance ni la fecha de regreso. La clase propone tratar la ausencia como una variable aleatoria: con cierta probabilidad juega y con otra no, y el pronóstico es una mezcla de ambos escenarios.
 
 Un ejemplo con números inventados: si con el jugador la probabilidad de ganar es 0,55, sin él 0,40, y la probabilidad de que juegue es 0,7, el pronóstico es 0,7 × 0,55 + 0,3 × 0,40 = 0,505. Cuesta resistir la tentación de «adivinar» la alineación. Conecta con Incertidumbre por alineaciones y con Estados de partido y covariables.
 
-### B57-C17 — Calibración
+### B57-C09 — Calibración
 
 La pregunta es si las probabilidades dichas coinciden con las frecuencias observadas. Un modelo está calibrado si, entre todos los partidos en que dijo 70 %, ganó el equipo en torno a siete de cada diez. La clase enseña a dibujar la curva de calibración, agrupando pronósticos por tramos, y a distinguirla de la capacidad de discriminar.
 
 Un ejemplo: diez pronósticos entre 0,2 y 0,9 con sus resultados dan una puntuación de Brier de 0,1465, frente a 0,24 del baseline de la frecuencia global. Cuesta comprender que con pocos partidos la curva sale ruidosa. Conecta con B77, con Pronóstico fuera de muestra y con Calibración de probabilidades multiclase.
 
-### B57-C19 — Pronóstico fuera de muestra
+### B57-C10 — Pronóstico fuera de muestra
 
 La pregunta es cómo comprobar un modelo sin engañarse. Un modelo evaluado con los mismos datos con que se ajustó parece mejor de lo que es. Fuera de muestra significa probar con partidos que el modelo nunca vio, y en deporte eso implica respetar el orden del tiempo: se entrena con el pasado y se pronostica el futuro.
 
 Un ejemplo: ajustar con las jornadas 1 a 20 y puntuar la 21 es honesto; barajar todos los partidos al azar y separar un 20 % filtra información del futuro. Lo más difícil es resistirse a retocar el modelo tras ver los resultados de prueba. Conecta con Validación rolling origin y con Comparación con baseline histórico.
 
-### B57-C21 — Modelos de conteo independientes
+### B57-C11 — Modelos de conteo independientes
 
 La pregunta es cuándo basta modelar cada equipo por separado. Si los goles de local y visitante se tratan como conteos independientes, el modelo se descompone en dos piezas sencillas. La clase repasa los supuestos que lo permiten, sus límites y alternativas como la binomial negativa, que admite más dispersión que Poisson.
 
 Un ejemplo: con medias 1,5 y 1,1 el modelo da una probabilidad de más de 2,5 goles totales de 0,4816. Se estudia cómo detectar sobredispersión comparando media y varianza. Cuesta ver que independencia no significa que los equipos no se influyan, sino que, dadas las medias, el azar de cada uno es separado. Conecta con Poisson y con Poisson bivariante.
 
-### B57-C22 — Poisson bivariante
+### B57-C12 — Poisson bivariante
 
 La pregunta es cómo permitir que los goles de los dos equipos dependan uno del otro. En la versión bivariante, cada equipo tiene un componente propio y ambos comparten un componente común. Si ese componente es positivo, los marcadores altos ocurren juntos, como en partidos abiertos.
 
 Un ejemplo: dos equipos con medias propias 1,2 y 0,8 y un componente compartido 0,3 tienen medias totales 1,5 y 1,1, pero una correlación positiva entre goles. Lo que cuesta es entender qué parte de la media es propia y cuál compartida. Conecta con Modelos de conteo independientes, de los que es una generalización, y con Corrección Dixon-Coles y supuestos.
 
-### B57-C23 — Corrección Dixon-Coles y supuestos
+### B57-C13 — Corrección Dixon-Coles y supuestos
 
 La pregunta es cuándo la corrección de Dixon-Coles ayuda y cuándo es un parche. Esta clase vuelve sobre ρ con ojo crítico: qué supone el modelo, cómo se estima ρ, cuántos datos exige y qué ocurre si la corrección mejora el ajuste pero no el pronóstico fuera de muestra.
 
 Un ejemplo: con ρ = −0,1 el factor para el 0-0 es 1,165 y para el 1-0 es 0,89. El empate sube de 25,8 % a 28,2 %. Cuesta aceptar que un parámetro que mejora el ajuste no siempre mejora la predicción. Conecta con Dixon-Coles, con Validación rolling origin y con Resultados negativos y reproducibilidad.
 
-### B57-C24 — Modelos de goles esperados
+### B57-C14 — Modelos de goles esperados
 
 La pregunta es si los goles son la mejor señal de la calidad de un equipo. Los goles son escasos y muy ruidosos. Los modelos de goles esperados asignan a cada ocasión una probabilidad de convertirse y suman esas probabilidades. Así se obtiene una medida más estable de lo que «debió» ocurrir.
 
 Un ejemplo con números ficticios: tres ocasiones con probabilidades 0,10, 0,30 y 0,05 suman 0,45 goles esperados, aunque la probabilidad de marcar al menos uno es 0,4015. Cuesta distinguir esperados de probables. Conecta con Poisson, con Estados de partido y covariables y con Calibración.
 
-### B57-C25 — Ratings dinámicos y ventaja local
+### B57-C15 — Ratings dinámicos y ventaja local
 
 La pregunta es cómo incorporar al rating el efecto de jugar en casa y la evolución del equipo. La ventaja local se suma a la diferencia de rating antes de calcular la probabilidad. Con una ventaja de 60 puntos, el esperado del favorito pasa de 0,64 a 0,7153 en nuestro ejemplo.
 
 Se estudia que la ventaja no es igual en todos los deportes, ligas ni épocas, y que debe estimarse, no suponerse. Cuesta separar ventaja local de calidad del equipo local. Conecta con Elo, con Glicko y con Comparación entre deportes.
 
-### B57-C26 — Modelos jerárquicos por liga
+### B57-C16 — Modelos jerárquicos por liga
 
 La pregunta es cómo compartir información entre equipos, ligas y temporadas. Se organizan los datos en niveles: partido dentro de equipo, equipo dentro de liga. Cada nivel tiene su variación, y los niveles se informan entre sí.
 
 Un ejemplo: un equipo ascendido, sin historia en la liga, hereda al principio el promedio de equipos ascendidos y se aleja de él a medida que juega. Cuesta decidir qué nivel agrupar y no mezclar ligas con estilos muy distintos. Conecta con Modelos jerárquicos, con Incertidumbre por datos limitados y con Comparación entre deportes.
 
-### B57-C27 — Estados de partido y covariables
+### B57-C17 — Estados de partido y covariables
 
 La pregunta es cómo cambia el juego según el marcador, el minuto o la situación. Un equipo que va ganando juega distinto de uno que va perdiendo. La clase añade covariables, como el marcador parcial, el descanso, los viajes o el clima, y estudia el riesgo de usar información que no estaba disponible antes del partido.
 
 Un ejemplo: una variable como «posesión» se mide durante el partido, así que no sirve para pronosticarlo desde antes. Cuesta distinguir variables previas de variables concurrentes. Conecta con Regresión, con Modelos de duración y eventos y con Lesiones como incertidumbre.
 
-### B57-C28 — Series temporales con cambios de régimen
+### B57-C18 — Series temporales con cambios de régimen
 
 La pregunta es qué hacer cuando el comportamiento de un equipo cambia de golpe. Un cambio de entrenador, de sistema o de plantilla puede alterar la serie. Un modelo con regímenes supone que existen dos o más estados y que el sistema salta de uno a otro con cierta probabilidad.
 
 Un ejemplo: tras un cambio de entrenador, ¿es el nuevo régimen real o solo ruido de pocos partidos? Cuesta no ver cambios donde solo hay mala suerte. Conecta con Series temporales, con Ratings dinámicos y con Resultados negativos y reproducibilidad.
 
-### B57-C29 — Modelos de clasificación ordinal
+### B57-C19 — Modelos de clasificación ordinal
 
 La pregunta es cómo modelar directamente el resultado como victoria, empate o derrota. Estas tres categorías tienen un orden natural: la victoria del visitante, el empate y la victoria del local. Un modelo ordinal usa un único índice de fuerza y dos umbrales que separan las categorías.
 
 Un ejemplo: si la diferencia de fuerza sube, la probabilidad de victoria local aumenta y la de victoria visitante baja, mientras el empate se mantiene en el centro. Cuesta entender que el empate se modela como un tramo intermedio. Conecta con Regresión, con Calibración multiclase y con Elo.
 
-### B57-C30 — Modelos de duración y eventos
+### B57-C20 — Modelos de duración y eventos
 
 La pregunta es cuándo ocurre algo, no solo cuántas veces. Los modelos de duración estudian el tiempo hasta un evento, como el primer gol. Si los goles llegan con una tasa constante por minuto, el tiempo hasta el primero sigue una distribución exponencial; si la tasa cambia, el modelo se complica.
 
 Un ejemplo: con una tasa de 2,6 goles por 90 minutos, la probabilidad de que no haya goles en los primeros 30 minutos es la exponencial de menos 2,6 por un tercio. Cuesta pasar de conteos a tiempos. Conecta con Poisson, con Estados de partido y con B58.
 
-### B57-C31 — Incertidumbre por alineaciones
+### B57-C21 — Incertidumbre por alineaciones
 
 La pregunta es cómo pronosticar cuando la alineación se conoce tarde o cambia. La alineación afecta al resultado, pero se publica poco antes del partido. La clase estudia cómo combinar escenarios con sus probabilidades y cómo actualizar el pronóstico cuando se conoce la alineación.
 
 Un ejemplo: un pronóstico hecho dos días antes es una mezcla; el hecho una hora antes ya es más preciso. Cuesta cuantificar la influencia de un jugador sin sobreajustar. Conecta con Lesiones como incertidumbre y con Modelos jerárquicos.
 
-### B57-C32 — Comparación entre deportes
+### B57-C22 — Comparación entre deportes
 
 La pregunta es si las mismas herramientas valen en otros deportes. Cambian el número de puntos, el empate, la ventaja local y la cantidad de partidos. En deportes con muchos puntos, el mejor equipo gana con más frecuencia; en los de pocos goles, el azar pesa más.
 
 Un ejemplo: con medias de 110 y 105 puntos en un deporte y de 1,5 y 1,1 en otro, la misma diferencia relativa tiene efectos muy distintos sobre la probabilidad. Cuesta no extrapolar parámetros de un deporte a otro. Conecta con Ratings dinámicos, con Poisson y con Modelos jerárquicos.
 
-### B57-C33 — Calibración de probabilidades multiclase
+### B57-C23 — Calibración de probabilidades multiclase
 
 La pregunta es cómo calibrar un pronóstico con tres o más resultados. Hay que evaluar las tres probabilidades a la vez. La puntuación de Brier multiclase suma los cuadrados de las diferencias; la puntuación de probabilidad ordenada (RPS) tiene en cuenta que los resultados están ordenados.
 
 Un ejemplo: con pronóstico (0,50; 0,27; 0,23), el Brier multiclase es 0,3758 si gana el local, 0,8358 si empatan y 0,9158 si gana el visitante. Cuesta interpretar estas cifras sin una referencia. Conecta con Calibración y con Clasificación ordinal.
 
-### B57-C34 — Validación rolling origin
+### B57-C24 — Validación rolling origin
 
 La pregunta es cómo evaluar un modelo cuando los datos están ordenados en el tiempo. En rolling origin, el origen de entrenamiento avanza: se entrena hasta la jornada 10 y se pronostica la 11; luego hasta la 11 y se pronostica la 12, y así sucesivamente. La puntuación final es el promedio de todos esos pronósticos.
 
 Un ejemplo: una temporada de 38 jornadas permite muchos orígenes, pero los primeros pronósticos son más ruidosos por tener poco historial. Cuesta decidir el tamaño mínimo del entrenamiento y cada cuánto reajustar. Conecta con Pronóstico fuera de muestra y con Comparación con baseline histórico.
 
-### B57-C35 — Comparación con baseline histórico
+### B57-C25 — Comparación con baseline histórico
 
 La pregunta es contra qué comparar un modelo. Un baseline es un pronóstico trivial: por ejemplo, la frecuencia histórica de victoria local, empate y visitante. Un modelo solo aporta valor si lo supera de forma consistente y fuera de muestra.
 
 Un ejemplo: con una frecuencia local de 0,6 en el conjunto de prueba, el Brier del baseline es 0,24, mientras que el modelo del ejemplo obtiene 0,1465. Cuesta aceptar que, a veces, el baseline es muy difícil de batir. Conecta con Validación rolling origin y con Resultados negativos.
 
-### B57-C36 — Incertidumbre por datos limitados
+### B57-C26 — Incertidumbre por datos limitados
 
 La pregunta es cómo reconocer que no sabemos. Con pocos partidos, las estimaciones tienen intervalos amplios. La clase muestra cómo propagar esa incertidumbre al pronóstico, ya sea con intervalos o con distribuciones a posteriori, y cómo comunicar un rango en lugar de un número exacto.
 
 Un ejemplo: una media estimada de 1,5 goles con un intervalo amplio produce probabilidades de victoria que también varían dentro de un rango. Cuesta no confundir confianza con precisión. Conecta con Glicko, con Modelos jerárquicos y con B24.
 
-### B57-C37 — Resultados negativos y reproducibilidad
+### B57-C27 — Resultados negativos y reproducibilidad
 
 La pregunta es qué hacer cuando el modelo no funciona y cómo asegurarse de que lo hecho se pueda repetir. Un resultado negativo, como «el modelo complejo no mejora al baseline», es información valiosa. La clase estudia registrar versiones de datos y de código, fijar semillas y documentar todos los intentos, no solo el que salió bien.
 

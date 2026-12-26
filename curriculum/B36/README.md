@@ -117,27 +117,27 @@ Las barras cuentan cuántas de las dieciséis secuencias de cuatro partidas dan 
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
 | [B36-C01 — Pascal](B36-C01.md) | 📝 ficha (por desarrollar) | B05, B16 |
-| [B36-C03 — Fermat](B36-C03.md) | 📝 ficha (por desarrollar) | B05, B16 |
-| [B36-C05 — Huygens](B36-C05.md) | 📝 ficha (por desarrollar) | B05, B16 |
-| [B36-C07 — Jacob Bernoulli](B36-C07.md) | 📝 ficha (por desarrollar) | B05, B16 |
-| [B36-C09 — Daniel Bernoulli](B36-C09.md) | 📝 ficha (por desarrollar) | B05, B16 |
-| [B36-C11 — Bayes](B36-C11.md) | 📝 ficha (por desarrollar) | B05, B16 |
-| [B36-C13 — Laplace](B36-C13.md) | 📝 ficha (por desarrollar) | B05, B16 |
-| [B36-C15 — De Moivre](B36-C15.md) | 📝 ficha (por desarrollar) | B05, B16 |
-| [B36-C17 — Kolmogórov](B36-C17.md) | 📝 ficha (por desarrollar) | B05, B16 |
-| [B36-C19 — Historia de la evidencia](B36-C19.md) | 📝 ficha (por desarrollar) | B05, B16 |
-| [B36-C21 — El problema de los puntos](B36-C21.md) | 📝 ficha (por desarrollar) | B05, B16 |
-| [B36-C22 — Correspondencia Pascal-Fermat y contexto](B36-C22.md) | 📝 ficha (por desarrollar) | B05, B16 |
-| [B36-C23 — Ars Conjectandi y límites históricos](B36-C23.md) | 📝 ficha (por desarrollar) | B05, B16 |
-| [B36-C24 — De Moivre y aproximación normal](B36-C24.md) | 📝 ficha (por desarrollar) | B05, B16 |
-| [B36-C25 — Laplace y probabilidad inversa](B36-C25.md) | 📝 ficha (por desarrollar) | B05, B16 |
-| [B36-C26 — Markov y dependencia](B36-C26.md) | 📝 ficha (por desarrollar) | B05, B16 |
-| [B36-C27 — Borel y teoría de la medida](B36-C27.md) | 📝 ficha (por desarrollar) | B05, B16 |
-| [B36-C28 — Nacimiento de estadística moderna](B36-C28.md) | 📝 ficha (por desarrollar) | B05, B16 |
-| [B36-C29 — Historia del cálculo actuarial](B36-C29.md) | 📝 ficha (por desarrollar) | B05, B16 |
-| [B36-C30 — Mujeres e investigadores omitidos en historiografías](B36-C30.md) | 📝 ficha (por desarrollar) | B05, B16 |
-| [B36-C31 — Fuentes de época frente a relatos modernos](B36-C31.md) | 📝 ficha (por desarrollar) | B05, B16 |
-| [B36-C32 — Cronología de formalización del azar](B36-C32.md) | 📝 ficha (por desarrollar) | B05, B16 |
+| [B36-C02 — Fermat](B36-C02.md) | 📝 ficha (por desarrollar) | B05, B16 |
+| [B36-C03 — Huygens](B36-C03.md) | 📝 ficha (por desarrollar) | B05, B16 |
+| [B36-C04 — Jacob Bernoulli](B36-C04.md) | 📝 ficha (por desarrollar) | B05, B16 |
+| [B36-C05 — Daniel Bernoulli](B36-C05.md) | 📝 ficha (por desarrollar) | B05, B16 |
+| [B36-C06 — Bayes](B36-C06.md) | 📝 ficha (por desarrollar) | B05, B16 |
+| [B36-C07 — Laplace](B36-C07.md) | 📝 ficha (por desarrollar) | B05, B16 |
+| [B36-C08 — De Moivre](B36-C08.md) | 📝 ficha (por desarrollar) | B05, B16 |
+| [B36-C09 — Kolmogórov](B36-C09.md) | 📝 ficha (por desarrollar) | B05, B16 |
+| [B36-C10 — Historia de la evidencia](B36-C10.md) | 📝 ficha (por desarrollar) | B05, B16 |
+| [B36-C11 — El problema de los puntos](B36-C11.md) | 📝 ficha (por desarrollar) | B05, B16 |
+| [B36-C12 — Correspondencia Pascal-Fermat y contexto](B36-C12.md) | 📝 ficha (por desarrollar) | B05, B16 |
+| [B36-C13 — Ars Conjectandi y límites históricos](B36-C13.md) | 📝 ficha (por desarrollar) | B05, B16 |
+| [B36-C14 — De Moivre y aproximación normal](B36-C14.md) | 📝 ficha (por desarrollar) | B05, B16 |
+| [B36-C15 — Laplace y probabilidad inversa](B36-C15.md) | 📝 ficha (por desarrollar) | B05, B16 |
+| [B36-C16 — Markov y dependencia](B36-C16.md) | 📝 ficha (por desarrollar) | B05, B16 |
+| [B36-C17 — Borel y teoría de la medida](B36-C17.md) | 📝 ficha (por desarrollar) | B05, B16 |
+| [B36-C18 — Nacimiento de estadística moderna](B36-C18.md) | 📝 ficha (por desarrollar) | B05, B16 |
+| [B36-C19 — Historia del cálculo actuarial](B36-C19.md) | 📝 ficha (por desarrollar) | B05, B16 |
+| [B36-C20 — Mujeres e investigadores omitidos en historiografías](B36-C20.md) | 📝 ficha (por desarrollar) | B05, B16 |
+| [B36-C21 — Fuentes de época frente a relatos modernos](B36-C21.md) | 📝 ficha (por desarrollar) | B05, B16 |
+| [B36-C22 — Cronología de formalización del azar](B36-C22.md) | 📝 ficha (por desarrollar) | B05, B16 |
 <!-- clases:fin -->
 
 ## Clase por clase
@@ -152,7 +152,7 @@ Un ejemplo breve: dos jugadores ficticios dejan una partida a medias, uno con ve
 
 Lo que más cuesta es no convertir a Pascal en un héroe solitario. Su papel es real, pero se entiende mejor dentro de una conversación con otros. Conecta con Fermat, que es su interlocutor natural, y con El problema de los puntos, donde se aplica el método.
 
-### B36-C03 — Fermat
+### B36-C02 — Fermat
 
 La pregunta aquí es cómo resolvía Fermat los problemas de azar y en qué se parecía o se diferenciaba su método del de Pascal. La idea central es la **enumeración de casos igualmente posibles**: se listan todos los resultados que podrían darse, se cuentan los favorables y se toma el cociente. Es la probabilidad clásica, la que ya conoces de B16, vista en su momento de nacimiento.
 
@@ -160,7 +160,7 @@ Un ejemplo breve: para saber qué parte de un bote se lleva un jugador al quedar
 
 Lo que suele costar es entender por qué se permite «jugar partidas que no se jugarían». La respuesta es que se trata de un recurso para contar con casos igual de probables, no de una predicción de lo que ocurriría. La clase conecta con Pascal, con la combinatoria de B16 y, más adelante, con la distribución binomial que usa De Moivre.
 
-### B36-C05 — Huygens
+### B36-C03 — Huygens
 
 La pregunta de la clase es cómo se convirtió el razonamiento por casos en un pequeño tratado ordenado. La idea central es el **valor de una expectativa**: lo que vale hoy una situación incierta es una suerte de promedio ponderado de lo que podría pasar. Huygens organizó esos razonamientos en un texto que se difundió ampliamente y sirvió de manual durante mucho tiempo.
 
@@ -168,7 +168,7 @@ Un ejemplo breve: una situación en la que con probabilidad un medio se recibe 3
 
 Lo que cuesta es distinguir «valor esperado» de «lo que espero que ocurra». Puede que el valor esperado no sea un resultado posible: el promedio de un dado es tres y medio y nadie lo obtiene en una tirada. Conecta con Pascal y Fermat, con Jacob Bernoulli, que examina qué pasa al repetir, y con Daniel Bernoulli, que cuestiona si el promedio basta.
 
-### B36-C07 — Jacob Bernoulli
+### B36-C04 — Jacob Bernoulli
 
 La pregunta es por qué la frecuencia de un suceso se acerca a su probabilidad y con qué garantía. La idea central es la **ley de los grandes números**, en su forma más antigua: al repetir muchas veces un experimento con probabilidad fija, la frecuencia relativa queda cerca de la probabilidad con una certeza que crece con el número de repeticiones. Aparece en el *Ars Conjectandi*, obra publicada después de la muerte del autor.
 
@@ -176,7 +176,7 @@ Un ejemplo breve: lanzar una moneda justa diez veces da una frecuencia de caras 
 
 Lo que más cuesta es evitar la versión popular: no dice que las caras «se compensen» después de una racha. Dice que la proporción se estabiliza, no que la suma de diferencias se corrija. Conecta con el *Ars Conjectandi* de la clase 23, con De Moivre, que mejora la precisión, y con los grandes números de bloques posteriores.
 
-### B36-C09 — Daniel Bernoulli
+### B36-C05 — Daniel Bernoulli
 
 La pregunta de esta clase es si el valor esperado es un buen criterio para decidir cuánto vale una apuesta. La idea central es que el **valor subjetivo** de una ganancia no crece linealmente con la cantidad: cien unidades más importan mucho a quien tiene poco y poco a quien tiene mucho. Daniel Bernoulli propuso medir ese valor con una función que crece cada vez más despacio, a menudo ilustrada con el logaritmo.
 
@@ -184,7 +184,7 @@ Un ejemplo breve: alguien con una riqueza de 100 acepta o rechaza una apuesta ju
 
 Lo que cuesta es no confundir «es matemáticamente correcto» con «es la única manera de decidir». El logaritmo es una elección de modelo, no un hecho de la naturaleza. Conecta con Huygens, con el cálculo actuarial y con bloques posteriores de decisión bajo incertidumbre.
 
-### B36-C11 — Bayes
+### B36-C06 — Bayes
 
 La pregunta de la clase es cómo cambiar una creencia cuando llegan datos nuevos. La idea central es la **probabilidad inversa**: conociendo con qué frecuencia una causa produce un efecto, queremos saber qué probabilidad tiene la causa dado el efecto observado. La fórmula que hoy lleva su nombre ordena ese cálculo.
 
@@ -192,7 +192,7 @@ Un ejemplo breve y ficticio: una prueba detecta una condición rara con ciertas 
 
 Lo que más cuesta es confundir «la probabilidad del resultado dada la causa» con «la probabilidad de la causa dado el resultado». Parecen lo mismo y no lo son. Conecta con Laplace, que generalizó y usó el método, con la historia de la evidencia y con los bloques de inferencia bayesiana.
 
-### B36-C13 — Laplace
+### B36-C07 — Laplace
 
 La pregunta es cómo usar la probabilidad para aprender del mundo, no solo para analizar juegos. La idea central es que Laplace dio al razonamiento inverso una formulación general y lo aplicó a problemas de ciencia y de población. Entre sus resultados se recuerda la llamada regla de sucesión: si en diez ensayos hubo siete éxitos, una estimación sencilla del siguiente es ocho doceavos, o sea dos tercios.
 
@@ -200,7 +200,7 @@ Un ejemplo breve: tras cinco ensayos sin ningún éxito, la regla da una probabi
 
 Lo que cuesta es notar cuánto dependen estos resultados del punto de partida elegido. Conecta con Bayes, con De Moivre, con la estadística moderna y con el debate entre escuelas de inferencia que se estudia más adelante.
 
-### B36-C15 — De Moivre
+### B36-C08 — De Moivre
 
 La pregunta de la clase es cómo calcular probabilidades de muchos lanzamientos sin sumar cientos de términos. La idea central es una **aproximación**: la distribución binomial, cuando el número de ensayos es grande, se parece mucho a una curva en forma de campana, la normal. Esa aproximación es uno de los primeros resultados del tipo «teorema central del límite».
 
@@ -208,7 +208,7 @@ Un ejemplo breve: la probabilidad de que en cien lanzamientos de una moneda just
 
 Lo que más cuesta es entender qué se aproxima a qué y por qué la corrección de continuidad importa. Conecta con Jacob Bernoulli, porque mejora su cota, con Laplace y con los bloques de distribuciones y límite central.
 
-### B36-C17 — Kolmogórov
+### B36-C09 — Kolmogórov
 
 La pregunta es sobre qué reglas básicas descansa toda la teoría de probabilidad. La idea central es que Kolmogórov, en el siglo veinte, propuso una **axiomatización**: la probabilidad es una medida sobre un espacio de sucesos, no negativa, aditiva y de total uno. Con eso se unificaron enfoques que antes convivían sin acuerdo.
 
@@ -216,7 +216,7 @@ Un ejemplo breve: en un dado equilibrado, las probabilidades de las seis caras s
 
 Lo que cuesta es ver que los axiomas no dicen **qué significa** la probabilidad, solo cómo se calcula con ella. La interpretación (frecuencia, creencia) queda fuera. Conecta con Borel y la medida, con Markov y con todos los bloques formales posteriores.
 
-### B36-C19 — Historia de la evidencia
+### B36-C10 — Historia de la evidencia
 
 La pregunta aquí es cómo llegamos a aceptar que se puede razonar con rigor sobre lo incierto. La idea central es que la noción de evidencia, de peso de una prueba o de grado de confianza, existía mucho antes del cálculo de probabilidades, en el derecho, la medicina y la vida cotidiana. La clase sigue cómo esos usos se fueron cruzando con las matemáticas.
 
@@ -224,7 +224,7 @@ Un ejemplo breve: en un caso ficticio hay tres testimonios, de fiabilidad distin
 
 Lo que cuesta es no proyectar al pasado conceptos actuales. Los antiguos tenían categorías propias de «probable» que no equivalen a un número entre cero y uno. Conecta con Bayes, con Laplace y con la lectura de fuentes de época.
 
-### B36-C21 — El problema de los puntos
+### B36-C11 — El problema de los puntos
 
 La pregunta es cómo repartir una apuesta cuando el juego se interrumpe antes de acabar. La idea central es dividir el bote según la **probabilidad que cada jugador tenía de ganar** en ese momento, calculada sobre las partidas restantes. Es el problema fundacional del bloque.
 
@@ -232,7 +232,7 @@ Un ejemplo breve: a un jugador le faltan dos victorias y a otro tres, con partid
 
 Lo que cuesta es que el reparto «proporcional a lo ganado» parece justo y no lo es. La clase compara varias soluciones propuestas en distintas épocas y las evalúa con un criterio explícito. Conecta con Pascal, Fermat y con la correspondencia de la clase siguiente.
 
-### B36-C22 — Correspondencia Pascal-Fermat y contexto
+### B36-C12 — Correspondencia Pascal-Fermat y contexto
 
 La pregunta es qué dicen realmente las cartas y qué se suele contar sobre ellas. La idea central es separar el **texto de época** de los **relatos posteriores**. Las cartas muestran dos métodos distintos que llegan a resultados compatibles: uno por enumeración de casos y otro por razonamiento recursivo desde los estados finales.
 
@@ -240,7 +240,7 @@ Un ejemplo breve: el reparto del ejemplo anterior se obtiene con ambos métodos.
 
 Lo que cuesta es leer los textos sin imponerles notación moderna. La clase enseña a anotar qué es del autor y qué es tu traducción. Conecta con Pascal, con Fermat y con las clases de fuentes de época.
 
-### B36-C23 — Ars Conjectandi y límites históricos
+### B36-C13 — Ars Conjectandi y límites históricos
 
 La pregunta es qué demuestra exactamente el teorema de Jacob Bernoulli y qué no. La idea central es que su resultado asegura que, para cualquier margen de error y cualquier nivel de certeza, existe un número de ensayos suficiente. Pero la cota que obtuvo es muy pesimista: pide muchos más ensayos de los que hacen falta en la práctica.
 
@@ -248,7 +248,7 @@ Un ejemplo breve: con una moneda justa y un margen de cinco centésimas, con cie
 
 Lo que cuesta es entender que «existe un número suficiente» no dice cuál es. Y que el uso del teorema para inferir probabilidades desconocidas a partir de frecuencias es una lectura distinta, y más delicada, que la de calcular frecuencias a partir de probabilidades conocidas. Conecta con Jacob Bernoulli, De Moivre y Laplace.
 
-### B36-C24 — De Moivre y aproximación normal
+### B36-C14 — De Moivre y aproximación normal
 
 La pregunta es cómo se aproximan las probabilidades binomiales y con qué error. La idea central es que la aproximación mejora cuando crece el número de ensayos y cuando la probabilidad de éxito no es extrema. Además, usar un medio de ajuste, la corrección de continuidad, reduce el error de manera apreciable.
 
@@ -256,7 +256,7 @@ Un ejemplo breve: la probabilidad exacta de sesenta o más caras en cien lanzami
 
 Lo que cuesta es recordar qué se estandariza y con qué desviación. Conecta con De Moivre, con Jacob Bernoulli y con el teorema central del límite de bloques posteriores.
 
-### B36-C25 — Laplace y probabilidad inversa
+### B36-C15 — Laplace y probabilidad inversa
 
 La pregunta es qué supuestos esconde el razonamiento inverso. La idea central es que, para pasar de datos a causas, hace falta una **probabilidad inicial** sobre las causas. Laplace la tomaba uniforme cuando no sabía nada, lo cual es una elección y no un hecho. La clase muestra cómo cambia la respuesta al cambiar esa elección.
 
@@ -264,7 +264,7 @@ Un ejemplo breve: con siete éxitos en diez ensayos y partida uniforme, la estim
 
 Lo que cuesta es aceptar que «no saber nada» no tiene una única traducción matemática. Conecta con Bayes, Laplace y los bloques de inferencia bayesiana y frecuentista.
 
-### B36-C26 — Markov y dependencia
+### B36-C16 — Markov y dependencia
 
 La pregunta es qué ocurre cuando los sucesos no son independientes. La idea central es la **propiedad de Markov**: el futuro depende del presente, pero no de cómo se llegó a él. Con esa sola restricción se pueden modelar secuencias de estados con probabilidades de transición.
 
@@ -272,7 +272,7 @@ Un ejemplo breve y ficticio: el tiempo tiene dos estados, seco y lluvioso. Si ho
 
 Lo que cuesta es distinguir dependencia de dependencia completa del pasado: la propiedad de Markov es una simplificación. Conecta con Jacob Bernoulli, porque la ley de los grandes números se extiende a estos casos, y con bloques de procesos estocásticos.
 
-### B36-C27 — Borel y teoría de la medida
+### B36-C17 — Borel y teoría de la medida
 
 La pregunta es cómo dar sentido a probabilidades en espacios infinitos. La idea central es que la teoría de la medida ofrece un lenguaje para asignar «tamaño» a conjuntos complicados. Con ella, la probabilidad de un suceso es la medida del conjunto de resultados que lo componen.
 
@@ -280,7 +280,7 @@ Un ejemplo breve: la suma de un medio, un cuarto, un octavo y así hasta veinte 
 
 Lo que cuesta es la abstracción: hay conjuntos a los que no se puede asignar medida de manera coherente, y por eso se restringe la familia de sucesos. Conecta con Kolmogórov y con los bloques de análisis y de probabilidad avanzada.
 
-### B36-C28 — Nacimiento de estadística moderna
+### B36-C18 — Nacimiento de estadística moderna
 
 La pregunta es cómo pasó el razonamiento sobre azar de los juegos a los datos reales de poblaciones, cosechas y mediciones. La idea central es que la estadística moderna junta tres cosas: recoger datos de forma ordenada, resumirlos con medidas y gráficos, y razonar con modelos de probabilidad sobre lo que no se observó.
 
@@ -288,7 +288,7 @@ Un ejemplo breve: dos mediciones de la misma cantidad rara vez coinciden. Acepta
 
 Lo que cuesta es no reducir el nacimiento de la estadística a un solo nombre o a una sola fecha. Conecta con Laplace, con el cálculo actuarial y con los bloques de inferencia.
 
-### B36-C29 — Historia del cálculo actuarial
+### B36-C19 — Historia del cálculo actuarial
 
 La pregunta es cómo se usó la probabilidad para valorar seguros, rentas y pensiones. La idea central es que el cálculo actuarial combina **tablas de supervivencia** con **valor del dinero en el tiempo**. Con ellas se calcula cuánto debe costar, en promedio, cubrir un riesgo.
 
@@ -296,7 +296,7 @@ Un ejemplo breve y ficticio: de 800 personas vivas a los cuarenta, quedan 500 a 
 
 Lo que cuesta es no confundir la prima pura con el precio final, que incluye costes y márgenes. Conecta con Daniel Bernoulli, con la estadística moderna y con los bloques de seguros y finanzas.
 
-### B36-C30 — Mujeres e investigadores omitidos en historiografías
+### B36-C20 — Mujeres e investigadores omitidos en historiografías
 
 La pregunta es quién falta en los relatos habituales y por qué. La idea central es que muchas historias de la ciencia se escribieron con criterios que dejaron fuera a mujeres, a calculadores y calculadoras, a observadores locales y a tradiciones no europeas. Detectar esas ausencias es parte del rigor.
 
@@ -304,7 +304,7 @@ Un ejemplo breve de método, no de dato: ante un relato que menciona solo tres n
 
 Lo que cuesta es corregir sin inventar. La clase enseña a señalar lagunas sin atribuir hallazgos sin evidencia. Conecta con las fuentes de época y con la historia de la evidencia.
 
-### B36-C31 — Fuentes de época frente a relatos modernos
+### B36-C21 — Fuentes de época frente a relatos modernos
 
 La pregunta es cómo distinguir lo que dice un texto antiguo de lo que dicen quienes lo resumen. La idea central es una jerarquía de fuentes: primaria (el texto original o su edición crítica), secundaria (estudios de especialistas) y terciaria (manuales y divulgación). Cada nivel añade interpretación.
 
@@ -312,7 +312,7 @@ Un ejemplo breve: una frase célebre atribuida a un autor puede no estar en ning
 
 Lo que cuesta es resistir las anécdotas redondas. Conecta con todas las clases anteriores y con la cronología final.
 
-### B36-C32 — Cronología de formalización del azar
+### B36-C22 — Cronología de formalización del azar
 
 La pregunta es en qué orden y con qué dependencias se fueron fijando las ideas del azar. La idea central es construir una cronología **con grados de certeza**: cada entrada lleva su fuente y una nota de confianza. Así queda claro qué es sólido y qué es hipótesis.
 

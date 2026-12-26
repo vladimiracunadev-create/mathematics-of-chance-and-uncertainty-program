@@ -109,34 +109,34 @@ La segunda figura es un gráfico esquemático de la relación entre la complejid
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
 | [B76-C01 — Features](B76-C01.md) | 📝 ficha (por desarrollar) | B04, B21, B25 |
-| [B76-C03 — Etiquetas](B76-C03.md) | 📝 ficha (por desarrollar) | B04, B21, B25 |
-| [B76-C05 — Entrenamiento](B76-C05.md) | 📝 ficha (por desarrollar) | B04, B21, B25 |
-| [B76-C07 — Validación](B76-C07.md) | 📝 ficha (por desarrollar) | B04, B21, B25 |
-| [B76-C09 — Prueba](B76-C09.md) | 📝 ficha (por desarrollar) | B04, B21, B25 |
-| [B76-C11 — Baseline](B76-C11.md) | 📝 ficha (por desarrollar) | B04, B21, B25 |
-| [B76-C13 — Regresión](B76-C13.md) | 📝 ficha (por desarrollar) | B04, B21, B25 |
-| [B76-C15 — Clasificación](B76-C15.md) | 📝 ficha (por desarrollar) | B04, B21, B25 |
-| [B76-C17 — Regularización](B76-C17.md) | 📝 ficha (por desarrollar) | B04, B21, B25 |
-| [B76-C19 — Generalización](B76-C19.md) | 📝 ficha (por desarrollar) | B04, B21, B25 |
-| [B76-C21 — Preparación y separación de datos](B76-C21.md) | 📝 ficha (por desarrollar) | B04, B21, B25 |
-| [B76-C22 — Ingeniería de variables](B76-C22.md) | 📝 ficha (por desarrollar) | B04, B21, B25 |
-| [B76-C23 — Codificación categórica](B76-C23.md) | 📝 ficha (por desarrollar) | B04, B21, B25 |
-| [B76-C24 — Escalado e imputación](B76-C24.md) | 📝 ficha (por desarrollar) | B04, B21, B25 |
-| [B76-C25 — Regresión lineal como baseline](B76-C25.md) | 📝 ficha (por desarrollar) | B04, B21, B25 |
-| [B76-C26 — Regresión logística](B76-C26.md) | 📝 ficha (por desarrollar) | B04, B21, B25 |
-| [B76-C27 — Árboles de decisión](B76-C27.md) | 📝 ficha (por desarrollar) | B04, B21, B25 |
-| [B76-C28 — Vecinos cercanos](B76-C28.md) | 📝 ficha (por desarrollar) | B04, B21, B25 |
-| [B76-C29 — Máquinas de vectores soporte](B76-C29.md) | 📝 ficha (por desarrollar) | B04, B21, B25 |
-| [B76-C30 — Random forests](B76-C30.md) | 📝 ficha (por desarrollar) | B04, B21, B25 |
-| [B76-C31 — Gradient boosting](B76-C31.md) | 📝 ficha (por desarrollar) | B04, B21, B25 |
-| [B76-C32 — Aprendizaje no supervisado](B76-C32.md) | 📝 ficha (por desarrollar) | B04, B21, B25 |
-| [B76-C33 — Clustering](B76-C33.md) | 📝 ficha (por desarrollar) | B04, B21, B25 |
-| [B76-C34 — Reducción dimensional](B76-C34.md) | 📝 ficha (por desarrollar) | B04, B21, B25 |
-| [B76-C35 — Pipelines y validación cruzada](B76-C35.md) | 📝 ficha (por desarrollar) | B04, B21, B25 |
-| [B76-C36 — Selección de hiperparámetros](B76-C36.md) | 📝 ficha (por desarrollar) | B04, B21, B25 |
-| [B76-C37 — Desbalance de clases](B76-C37.md) | 📝 ficha (por desarrollar) | B04, B21, B25 |
-| [B76-C38 — Interpretación de errores](B76-C38.md) | 📝 ficha (por desarrollar) | B04, B21, B25 |
-| [B76-C39 — Reproducibilidad y costos](B76-C39.md) | 📝 ficha (por desarrollar) | B04, B21, B25 |
+| [B76-C02 — Etiquetas](B76-C02.md) | 📝 ficha (por desarrollar) | B04, B21, B25 |
+| [B76-C03 — Entrenamiento](B76-C03.md) | 📝 ficha (por desarrollar) | B04, B21, B25 |
+| [B76-C04 — Validación](B76-C04.md) | 📝 ficha (por desarrollar) | B04, B21, B25 |
+| [B76-C05 — Prueba](B76-C05.md) | 📝 ficha (por desarrollar) | B04, B21, B25 |
+| [B76-C06 — Baseline](B76-C06.md) | 📝 ficha (por desarrollar) | B04, B21, B25 |
+| [B76-C07 — Regresión](B76-C07.md) | 📝 ficha (por desarrollar) | B04, B21, B25 |
+| [B76-C08 — Clasificación](B76-C08.md) | 📝 ficha (por desarrollar) | B04, B21, B25 |
+| [B76-C09 — Regularización](B76-C09.md) | 📝 ficha (por desarrollar) | B04, B21, B25 |
+| [B76-C10 — Generalización](B76-C10.md) | 📝 ficha (por desarrollar) | B04, B21, B25 |
+| [B76-C11 — Preparación y separación de datos](B76-C11.md) | 📝 ficha (por desarrollar) | B04, B21, B25 |
+| [B76-C12 — Ingeniería de variables](B76-C12.md) | 📝 ficha (por desarrollar) | B04, B21, B25 |
+| [B76-C13 — Codificación categórica](B76-C13.md) | 📝 ficha (por desarrollar) | B04, B21, B25 |
+| [B76-C14 — Escalado e imputación](B76-C14.md) | 📝 ficha (por desarrollar) | B04, B21, B25 |
+| [B76-C15 — Regresión lineal como baseline](B76-C15.md) | 📝 ficha (por desarrollar) | B04, B21, B25 |
+| [B76-C16 — Regresión logística](B76-C16.md) | 📝 ficha (por desarrollar) | B04, B21, B25 |
+| [B76-C17 — Árboles de decisión](B76-C17.md) | 📝 ficha (por desarrollar) | B04, B21, B25 |
+| [B76-C18 — Vecinos cercanos](B76-C18.md) | 📝 ficha (por desarrollar) | B04, B21, B25 |
+| [B76-C19 — Máquinas de vectores soporte](B76-C19.md) | 📝 ficha (por desarrollar) | B04, B21, B25 |
+| [B76-C20 — Random forests](B76-C20.md) | 📝 ficha (por desarrollar) | B04, B21, B25 |
+| [B76-C21 — Gradient boosting](B76-C21.md) | 📝 ficha (por desarrollar) | B04, B21, B25 |
+| [B76-C22 — Aprendizaje no supervisado](B76-C22.md) | 📝 ficha (por desarrollar) | B04, B21, B25 |
+| [B76-C23 — Clustering](B76-C23.md) | 📝 ficha (por desarrollar) | B04, B21, B25 |
+| [B76-C24 — Reducción dimensional](B76-C24.md) | 📝 ficha (por desarrollar) | B04, B21, B25 |
+| [B76-C25 — Pipelines y validación cruzada](B76-C25.md) | 📝 ficha (por desarrollar) | B04, B21, B25 |
+| [B76-C26 — Selección de hiperparámetros](B76-C26.md) | 📝 ficha (por desarrollar) | B04, B21, B25 |
+| [B76-C27 — Desbalance de clases](B76-C27.md) | 📝 ficha (por desarrollar) | B04, B21, B25 |
+| [B76-C28 — Interpretación de errores](B76-C28.md) | 📝 ficha (por desarrollar) | B04, B21, B25 |
+| [B76-C29 — Reproducibilidad y costos](B76-C29.md) | 📝 ficha (por desarrollar) | B04, B21, B25 |
 <!-- clases:fin -->
 
 ## Clase por clase
@@ -151,7 +151,7 @@ Un ejemplo breve: para estimar el precio de un piso ficticio, las característic
 
 Lo que más cuesta es decidir qué incluir. Más características no siempre ayudan, porque algunas aportan ruido y otras repiten lo que ya dicen las demás. También cuesta aceptar que una característica puede estar disponible hoy y no estarlo cuando el modelo se use de verdad. Conecta con Etiquetas, porque ambas forman el par entrada-salida, y con Ingeniería de variables, que las transforma.
 
-### B76-C03 — Etiquetas
+### B76-C02 — Etiquetas
 
 Esta clase responde a qué queremos predecir y de dónde sale la respuesta correcta con la que se entrena. La etiqueta, u objetivo, es la columna que el modelo debe aprender a anticipar. Puede ser un número, como el precio, o una categoría, como «aprobó» o «no aprobó». La idea central es que una etiqueta es una decisión humana de medición, y puede tener errores o sesgos igual que cualquier otro dato.
 
@@ -159,7 +159,7 @@ Un ejemplo breve: si queremos predecir qué correos son basura, alguien tuvo que
 
 Cuesta distinguir entre la etiqueta que queremos y la que tenemos. A veces el objetivo real es difícil de medir y se usa un sustituto, y el modelo aprende a predecir el sustituto. También cuesta ver cuándo la etiqueta se conoce demasiado tarde para ser útil. Conecta con Features y con Clasificación y Regresión, que se definen según el tipo de etiqueta.
 
-### B76-C05 — Entrenamiento
+### B76-C03 — Entrenamiento
 
 La pregunta es cómo aprende un modelo. Entrenar significa buscar los valores de los parámetros que hagan mínimo el error sobre los datos de entrenamiento. Los parámetros son los números internos del modelo, como la pendiente y la ordenada de una recta. La idea central es la función de pérdida: una fórmula que resume cuánto se equivoca el modelo, y que el entrenamiento intenta reducir.
 
@@ -167,7 +167,7 @@ Un ejemplo breve: una recta que predice y a partir de x tiene dos parámetros. L
 
 Lo que cuesta es entender la diferencia entre parámetros, que el modelo aprende, e hiperparámetros, que tú fijas antes de entrenar. También cuesta aceptar que reducir la pérdida de entrenamiento no es el objetivo final. Conecta con Validación, que comprueba si lo aprendido sirve, y con Regularización, que modifica la pérdida.
 
-### B76-C07 — Validación
+### B76-C04 — Validación
 
 La pregunta es cómo elegir entre varias opciones sin engañarnos. El conjunto de validación es un tramo de datos que el modelo no usó para ajustar sus parámetros y que sirve para comparar modelos y configuraciones. La idea central es que el error medido sobre los mismos datos con que se entrenó es un optimista incurable. El de validación es una estimación más honesta.
 
@@ -175,7 +175,7 @@ Un ejemplo breve: probamos un modelo sencillo y otro más complejo. El complejo 
 
 Cuesta sobre todo la disciplina. Cada vez que decides algo mirando la validación, le cuentas un poco de su contenido al modelo, y a fuerza de decidir mucho se vuelve también optimista. Por eso existe el tramo de prueba. Conecta con Prueba, con Generalización y, más adelante, con Pipelines y validación cruzada, que usa los datos con más eficiencia.
 
-### B76-C09 — Prueba
+### B76-C05 — Prueba
 
 Responde a la pregunta de cuánto puedes esperar de tu modelo en el futuro. El conjunto de prueba es un tramo apartado desde el principio, que no se usa ni para entrenar ni para elegir. Se mira una vez, al final, y su resultado es la estimación honesta del rendimiento. La idea central es que la prueba solo es útil mientras siga sin tocar.
 
@@ -183,7 +183,7 @@ Un ejemplo breve: tras elegir modelo con la validación, se calcula el error en 
 
 Lo que cuesta es resistir la tentación. También cuesta ver que la prueba solo vale si se parece al uso real. Si los datos futuros son de otra época o de otra población, la nota de la prueba no se traslada. Conecta con Validación, con Generalización y con Reproducibilidad, porque la separación debe poder repetirse.
 
-### B76-C11 — Baseline
+### B76-C06 — Baseline
 
 La pregunta es contra qué nos comparamos. Una línea base es un modelo muy simple que sirve de punto de referencia: predecir siempre la media, siempre la clase más frecuente o una regla trivial. La idea central es que un resultado solo significa algo frente a una comparación. Un error de 4 no es bueno ni malo hasta que sabes que la línea base tenía un error de 60.
 
@@ -191,7 +191,7 @@ Un ejemplo breve: si el ochenta por ciento de los casos es de una clase, un mode
 
 Cuesta porque comparar con algo tan simple parece poco ambicioso. Es lo contrario: protege del autoengaño. Conecta con Regresión lineal como baseline, con Desbalance de clases y con todo el bloque, pues cada modelo posterior se juzga frente a una línea base.
 
-### B76-C13 — Regresión
+### B76-C07 — Regresión
 
 La pregunta es cómo predecir una cantidad continua. La regresión es la familia de problemas en que la etiqueta es un número: un precio, una temperatura, un tiempo. La idea central es que el modelo devuelve un valor y se mide cuánto se aleja del real. Las medidas típicas son el error cuadrático medio, su raíz y el error absoluto medio.
 
@@ -199,7 +199,7 @@ Un ejemplo breve: si el modelo predice 12 y el valor real es 15, el error es 3 y
 
 Cuesta interpretar las unidades: el error cuadrático medio está en unidades al cuadrado, y su raíz vuelve a las unidades originales. También cuesta recordar que predecir bien no es explicar causas. Conecta con Regresión y causalidad de B25, con Regresión lineal como baseline y con Regularización.
 
-### B76-C15 — Clasificación
+### B76-C08 — Clasificación
 
 La pregunta es cómo predecir una categoría. En la clasificación la etiqueta es una clase: spam o no spam, enfermo o sano en un ejemplo ficticio, una de varias especies. La idea central es que el modelo suele producir una puntuación o una probabilidad, y luego un umbral la convierte en una decisión. Mover el umbral cambia los tipos de error que se cometen.
 
@@ -207,7 +207,7 @@ Un ejemplo breve: con una matriz de confusión se cuentan cuatro casos. Los verd
 
 Lo que cuesta es que la exactitud global engaña cuando las clases están desiguales, como veremos en un ejemplo. Conecta con Regresión logística, con Desbalance de clases y con Interpretación de errores, y retoma las probabilidades de los bloques anteriores.
 
-### B76-C17 — Regularización
+### B76-C09 — Regularización
 
 La pregunta es cómo evitar que un modelo se pase de listo. La regularización añade a la pérdida un castigo por la complejidad, por ejemplo por tener coeficientes grandes. La idea central es aceptar un pequeño aumento del error de entrenamiento a cambio de un modelo más estable con datos nuevos.
 
@@ -215,7 +215,7 @@ Un ejemplo breve: en la regresión de cresta se suma a la pérdida un término p
 
 Cuesta saber cuánto regularizar, porque lambda es un hiperparámetro que se elige con validación. También cuesta recordar que las variables deben estar en escalas comparables para que el castigo sea justo. Conecta con Generalización, con Escalado e imputación y con Selección de hiperparámetros.
 
-### B76-C19 — Generalización
+### B76-C10 — Generalización
 
 La pregunta central de todo el aprendizaje automático: ¿funcionará con datos que no he visto? Generalizar es rendir bien más allá de los ejemplos de entrenamiento. La idea central es la tensión entre subajuste y sobreajuste, que la segunda figura de este documento resume. Un modelo demasiado simple no capta la señal. Uno demasiado flexible capta también el ruido.
 
@@ -223,7 +223,7 @@ Un ejemplo breve: un modelo de vecinos cercanos con un solo vecino acierta siemp
 
 Cuesta aceptar que generalizar depende también de que los datos futuros se parezcan a los pasados. Si el mundo cambia, el modelo envejece. Conecta con Validación, Prueba y Regularización, y cierra la fase conceptual. Es la idea que reaparece en todas las clases siguientes.
 
-### B76-C21 — Preparación y separación de datos
+### B76-C11 — Preparación y separación de datos
 
 La pregunta es cómo dejar los datos listos sin contaminarlos. Preparar es limpiar, revisar valores ausentes, corregir tipos y, sobre todo, separar en entrenamiento, validación y prueba antes de aprender nada de ellos. La idea central es que toda transformación que aprende algo de los datos, como una media, debe aprenderse solo del entrenamiento.
 
@@ -231,7 +231,7 @@ Un ejemplo breve: si calculas la media de una variable con todo el conjunto y lu
 
 Cuesta ver las fugas sutiles: una variable que se registra después del hecho que se predice, filas duplicadas repartidas entre tramos o varios registros de la misma persona en tramos distintos. Conecta con Escalado e imputación, con Pipelines y con Reproducibilidad.
 
-### B76-C22 — Ingeniería de variables
+### B76-C12 — Ingeniería de variables
 
 La pregunta es cómo ayudar al modelo creando mejores características. La ingeniería de variables transforma o combina columnas para que la señal sea más fácil de captar. La idea central es que un modelo simple con buenas variables suele superar a uno complejo con variables pobres.
 
@@ -239,7 +239,7 @@ Un ejemplo breve: de una fecha se pueden sacar el día de la semana y el mes, qu
 
 Cuesta la tentación de inventar demasiadas variables y encontrar una que, por casualidad, funcione bien en validación. Eso es sobreajustar a la validación. Conecta con Features, con Codificación categórica y con Reducción dimensional, que hace lo contrario: resumir muchas variables en pocas.
 
-### B76-C23 — Codificación categórica
+### B76-C13 — Codificación categórica
 
 La pregunta es cómo hablar con un modelo numérico de cosas que no son números. Una variable categórica toma valores como «norte», «sur» y «este», que no tienen orden ni distancia. La codificación las convierte en números de modo que el modelo no invente relaciones falsas. La idea central es que numerar las categorías como 1, 2 y 3 sugiere un orden y una cercanía que no existen.
 
@@ -247,7 +247,7 @@ Un ejemplo breve: la codificación de una columna por indicadores crea una colum
 
 Cuesta cuando hay muchísimas categorías, porque las columnas se multiplican, y cuando aparecen categorías nuevas en los datos de uso que el modelo nunca vio. Conecta con Preparación de datos y con Ingeniería de variables, y condiciona qué modelos se pueden usar, pues los árboles y las regresiones las tratan de modos distintos.
 
-### B76-C24 — Escalado e imputación
+### B76-C14 — Escalado e imputación
 
 La pregunta es qué hacer cuando las variables tienen escalas muy distintas o faltan valores. Escalar es poner las variables en rangos comparables, por ejemplo restando la media y dividiendo por la desviación típica. Imputar es rellenar los valores ausentes con una estimación razonable, como la mediana. La idea central es que ambas operaciones aprenden números de los datos y por eso deben calcularse solo con el entrenamiento.
 
@@ -255,7 +255,7 @@ Un ejemplo breve: si una variable mide metros cuadrados, con valores de cientos,
 
 Cuesta recordar que no todos los modelos lo necesitan: los árboles no se ven afectados por el escalado. Y cuesta ver que imputar oculta información, pues a veces el hecho de que falte un dato ya es informativo. Conecta con Regularización, con Vecinos cercanos y con Pipelines, que garantizan que estos pasos no se contaminen.
 
-### B76-C25 — Regresión lineal como baseline
+### B76-C15 — Regresión lineal como baseline
 
 La pregunta es por qué el primer modelo serio casi siempre es una recta. La regresión lineal predice una combinación ponderada de las características más una constante. La idea central es que es rápida, interpretable y sorprendentemente difícil de superar en muchos problemas, de modo que sirve de línea base para todo lo demás.
 
@@ -263,7 +263,7 @@ Un ejemplo breve: en el ejemplo guiado de este bloque, una recta ajustada con tr
 
 Cuesta interpretar los coeficientes cuando las variables están correlacionadas entre sí, y no confundir lectura predictiva con lectura causal. Conecta con Regresión y causalidad de B25, con Regularización y con Baseline.
 
-### B76-C26 — Regresión logística
+### B76-C16 — Regresión logística
 
 La pregunta es cómo predecir una probabilidad cuando la etiqueta es de dos clases. A pesar de su nombre, la regresión logística es un modelo de clasificación. Calcula una combinación lineal de las características y la pasa por la función logística, que convierte cualquier número en un valor entre cero y uno. La idea central es que el resultado se lee como probabilidad.
 
@@ -271,7 +271,7 @@ Un ejemplo breve: si la combinación lineal vale cero, la probabilidad es 0,5. S
 
 Cuesta distinguir la probabilidad del modelo de la probabilidad real: un modelo mal calibrado puede decir 0,9 y acertar mucho menos. Conecta con Clasificación, con Regresión lineal como baseline y con Evaluación predictiva de B77.
 
-### B76-C27 — Árboles de decisión
+### B76-C17 — Árboles de decisión
 
 La pregunta es cómo predecir con una cadena de preguntas de sí o no. Un árbol divide los datos con reglas del tipo «¿la variable es mayor que tal valor?» y repite el proceso en cada rama, hasta llegar a una hoja con una predicción. La idea central es elegir, en cada paso, la pregunta que deja los grupos más puros.
 
@@ -279,7 +279,7 @@ Un ejemplo breve: una forma de medir la pureza es la impureza de Gini. Un grupo 
 
 Cuesta porque un árbol sin límite memoriza los datos: crece hasta una hoja por ejemplo. Se controla limitando la profundidad. Conecta con Random forests y Gradient boosting, que combinan muchos árboles, y con Interpretación de errores, porque un árbol pequeño se puede leer.
 
-### B76-C28 — Vecinos cercanos
+### B76-C18 — Vecinos cercanos
 
 La pregunta es si se puede predecir mirando a los casos más parecidos. En el método de los k vecinos más cercanos, para predecir un ejemplo nuevo se buscan los k ejemplos de entrenamiento más próximos y se vota o se promedia. La idea central es que no hay fase de entrenamiento en sentido estricto: el modelo es los propios datos.
 
@@ -287,7 +287,7 @@ Un ejemplo breve: en un conjunto sintético de doscientos puntos, con k igual a 
 
 Cuesta porque depende por completo de la noción de distancia, y por eso del escalado. Se vuelve lento con muchos datos y funciona peor con muchísimas variables. Conecta con Escalado, con Álgebra lineal de B04 y con Generalización.
 
-### B76-C29 — Máquinas de vectores soporte
+### B76-C19 — Máquinas de vectores soporte
 
 La pregunta es cómo trazar la frontera más segura entre dos clases. Una máquina de vectores soporte busca la línea, o el plano, que separa las clases con el mayor margen posible, es decir, lo más lejos posible de los puntos de ambos lados. La idea central es que solo importan los puntos cercanos a la frontera, los llamados vectores soporte.
 
@@ -295,7 +295,7 @@ Un ejemplo breve: con dos nubes de puntos bien separadas, muchas rectas las divi
 
 Cuesta la intuición geométrica del núcleo y la elección de sus parámetros. Es más difícil de interpretar que un árbol. Conecta con Álgebra lineal, con Regularización, porque el parámetro de tolerancia es una forma de ella, y con Selección de hiperparámetros.
 
-### B76-C30 — Random forests
+### B76-C20 — Random forests
 
 La pregunta es cómo conseguir un modelo estable a partir de muchos árboles inestables. Un bosque aleatorio entrena muchos árboles, cada uno con una muestra distinta de los datos y con un subconjunto aleatorio de variables en cada división, y promedia sus respuestas. La idea central es que los errores de los árboles individuales se compensan entre sí.
 
@@ -303,7 +303,7 @@ Un ejemplo breve: un solo árbol cambia mucho si cambian unos pocos datos. Cien 
 
 Cuesta que se pierde la lectura sencilla de un árbol único. Se recupera algo con la importancia de las variables, que hay que leer con cuidado porque puede favorecer variables con muchos valores distintos. Conecta con Árboles de decisión, con Gradient boosting y con Reproducibilidad, pues el azar interno exige fijar una semilla.
 
-### B76-C31 — Gradient boosting
+### B76-C21 — Gradient boosting
 
 La pregunta es cómo corregir los errores de un modelo con otro modelo. En el refuerzo de gradiente se construyen árboles pequeños uno detrás de otro, y cada uno intenta predecir los errores que dejaron los anteriores. La idea central es sumar muchas correcciones pequeñas, controladas por una tasa de aprendizaje.
 
@@ -311,7 +311,7 @@ Un ejemplo breve: el primer árbol predice y deja un residuo. El segundo se entr
 
 Cuesta porque tiene muchos hiperparámetros que interactúan: número de árboles, profundidad y tasa de aprendizaje. Y cuesta no creer que es siempre el ganador. En datos tabulares suele rendir muy bien, pero hay que compararlo con la línea base. Conecta con Random forests, con Selección de hiperparámetros y con Costos computacionales.
 
-### B76-C32 — Aprendizaje no supervisado
+### B76-C22 — Aprendizaje no supervisado
 
 La pregunta es qué se puede aprender cuando no hay etiquetas. En el aprendizaje no supervisado solo hay características, sin respuesta correcta que imitar. Se busca estructura: grupos, patrones, direcciones principales de variación. La idea central es que sin una respuesta correcta, es más difícil saber si el resultado es bueno.
 
@@ -319,7 +319,7 @@ Un ejemplo breve: una tienda ficticia tiene los datos de compra de sus clientes,
 
 Cuesta aceptar que el resultado depende de decisiones del analista, como la distancia o el número de grupos. Y que hallar estructura no demuestra que exista. Conecta con Clustering y Reducción dimensional, que son sus dos grandes familias, y con Estadística descriptiva de B21.
 
-### B76-C33 — Clustering
+### B76-C23 — Clustering
 
 La pregunta es cómo agrupar ejemplos parecidos sin etiquetas. El agrupamiento, o clustering, reparte los datos en grupos de modo que los de un mismo grupo se parezcan más entre sí que a los de otros. El método más conocido es k-medias: se eligen k centros, cada punto se asigna al centro más cercano, los centros se recalculan como promedio de sus puntos y se repite hasta que nada cambia.
 
@@ -327,7 +327,7 @@ Un ejemplo breve: con los valores 1, 2, 3, 10, 11, 12 y 30 y dos centros inicial
 
 Cuesta elegir k, y los resultados pueden cambiar según los centros iniciales. Conecta con Aprendizaje no supervisado, con Escalado, porque las distancias dependen de la escala, y con Reproducibilidad.
 
-### B76-C34 — Reducción dimensional
+### B76-C24 — Reducción dimensional
 
 La pregunta es cómo resumir muchas variables en pocas sin perder lo esencial. La reducción dimensional busca una representación de menos dimensiones que conserve la mayor parte de la información. La técnica clásica es el análisis de componentes principales, que halla las direcciones en que los datos más varían.
 
@@ -335,7 +335,7 @@ Un ejemplo breve: si dos variables están muy correlacionadas, casi toda la info
 
 Cuesta que los componentes ya no son variables con significado directo, y que la reducción debe ajustarse solo con el entrenamiento. Conecta con Ingeniería de variables, con Clustering y con Álgebra lineal, y ayuda a dibujar datos de muchas dimensiones en un plano.
 
-### B76-C35 — Pipelines y validación cruzada
+### B76-C25 — Pipelines y validación cruzada
 
 La pregunta es cómo encadenar todos los pasos sin filtraciones y cómo usar mejor los datos para evaluar. Una tubería, o pipeline, junta la preparación y el modelo en un solo objeto, de modo que cada paso se ajusta únicamente con los datos de entrenamiento. La validación cruzada divide los datos en k partes, entrena con k menos una y evalúa en la restante, y repite rotando.
 
@@ -343,7 +343,7 @@ Un ejemplo breve: con cuarenta datos y cinco partes de ocho, el error cuadrátic
 
 Cuesta recordar que la validación cruzada estima el rendimiento de un procedimiento y que, si los datos tienen orden temporal o grupos, hay que cortar respetándolos. Conecta con Preparación de datos, con Selección de hiperparámetros y con Reproducibilidad.
 
-### B76-C36 — Selección de hiperparámetros
+### B76-C26 — Selección de hiperparámetros
 
 La pregunta es cómo elegir los ajustes que el modelo no aprende solo. Los hiperparámetros son configuraciones fijadas antes de entrenar: el k de los vecinos, la profundidad de un árbol, la lambda de la regularización. La idea central es buscar la combinación con mejor resultado de validación, probando una rejilla o una muestra aleatoria de valores.
 
@@ -351,7 +351,7 @@ Un ejemplo breve: probar cinco valores de k y tres de profundidad son quince com
 
 Cuesta equilibrar el esfuerzo de búsqueda con el beneficio, y no gastar la prueba durante la búsqueda. Conecta con Pipelines y validación cruzada, con Regularización y con Costos computacionales.
 
-### B76-C37 — Desbalance de clases
+### B76-C27 — Desbalance de clases
 
 La pregunta es qué pasa cuando una clase es mucho más rara que la otra. En muchos problemas reales, como detectar fraudes o enfermedades raras en datos ficticios, la clase de interés es una pequeña fracción. La idea central es que la exactitud global deja de ser una buena medida, porque un modelo que nunca detecta nada ya acierta casi siempre.
 
@@ -359,7 +359,7 @@ Un ejemplo breve: de mil casos, veinte son positivos. Un modelo que predice siem
 
 Cuesta decidir qué error pesa más, y eso es una decisión de contexto, no matemática. Entre las herramientas están ponderar las clases, cambiar el umbral o remuestrear, siempre solo en el entrenamiento. Conecta con Clasificación, con Baseline y con Interpretación de errores.
 
-### B76-C38 — Interpretación de errores
+### B76-C28 — Interpretación de errores
 
 La pregunta es dónde, cuándo y por qué se equivoca el modelo. Interpretar errores es mirar los casos fallidos en lugar de quedarse con un único número. Se examinan los residuos en regresión y la matriz de confusión en clasificación, por subgrupos y por situaciones. La idea central es que un promedio puede esconder zonas donde el modelo falla mucho.
 
@@ -367,7 +367,7 @@ Un ejemplo breve: un modelo con buen error global puede fallar sistemáticamente
 
 Cuesta porque exige mirar casos uno a uno y formular hipótesis sin dejarse llevar por una anécdota. También cuesta distinguir importancia predictiva de explicación causal. Conecta con Clasificación, Desbalance de clases y Evaluación predictiva de B77.
 
-### B76-C39 — Reproducibilidad y costos
+### B76-C29 — Reproducibilidad y costos
 
 La pregunta es si otra persona, o tú mismo dentro de seis meses, podrá obtener el mismo resultado, y cuánto cuesta lograrlo. Reproducir exige fijar las semillas del azar, guardar las versiones de las bibliotecas, registrar los datos y la separación usada, y escribir el procedimiento completo. La idea central es que un resultado que no se puede repetir es una anécdota.
 

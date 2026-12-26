@@ -115,32 +115,32 @@ La segunda figura es una cadena de cuatro estados que usaremos como ejemplo recu
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
 | [B79-C01 — Estados](B79-C01.md) | 📝 ficha (por desarrollar) | B26, B34, B76 |
-| [B79-C03 — Acciones](B79-C03.md) | 📝 ficha (por desarrollar) | B26, B34, B76 |
-| [B79-C05 — Recompensas](B79-C05.md) | 📝 ficha (por desarrollar) | B26, B34, B76 |
-| [B79-C07 — MDP](B79-C07.md) | 📝 ficha (por desarrollar) | B26, B34, B76 |
-| [B79-C09 — Políticas](B79-C09.md) | 📝 ficha (por desarrollar) | B26, B34, B76 |
-| [B79-C11 — Bellman](B79-C11.md) | 📝 ficha (por desarrollar) | B26, B34, B76 |
-| [B79-C13 — Q-learning](B79-C13.md) | 📝 ficha (por desarrollar) | B26, B34, B76 |
-| [B79-C15 — Exploración](B79-C15.md) | 📝 ficha (por desarrollar) | B26, B34, B76 |
-| [B79-C17 — Evaluación offline](B79-C17.md) | 📝 ficha (por desarrollar) | B26, B34, B76 |
-| [B79-C19 — Seguridad experimental](B79-C19.md) | 📝 ficha (por desarrollar) | B26, B34, B76 |
-| [B79-C21 — Procesos de decisión de Markov](B79-C21.md) | 📝 ficha (por desarrollar) | B26, B34, B76 |
-| [B79-C22 — Descuento y horizonte](B79-C22.md) | 📝 ficha (por desarrollar) | B26, B34, B76 |
-| [B79-C23 — Ecuaciones de Bellman](B79-C23.md) | 📝 ficha (por desarrollar) | B26, B34, B76 |
-| [B79-C24 — Evaluación de políticas](B79-C24.md) | 📝 ficha (por desarrollar) | B26, B34, B76 |
-| [B79-C25 — Iteración de valor y política](B79-C25.md) | 📝 ficha (por desarrollar) | B26, B34, B76 |
-| [B79-C26 — Monte Carlo para RL](B79-C26.md) | 📝 ficha (por desarrollar) | B26, B34, B76 |
-| [B79-C27 — Diferencias temporales](B79-C27.md) | 📝 ficha (por desarrollar) | B26, B34, B76 |
-| [B79-C28 — SARSA y Q-learning](B79-C28.md) | 📝 ficha (por desarrollar) | B26, B34, B76 |
-| [B79-C29 — Aproximación de funciones](B79-C29.md) | 📝 ficha (por desarrollar) | B26, B34, B76 |
-| [B79-C30 — Policy gradients](B79-C30.md) | 📝 ficha (por desarrollar) | B26, B34, B76 |
-| [B79-C31 — Actor-critic](B79-C31.md) | 📝 ficha (por desarrollar) | B26, B34, B76 |
-| [B79-C32 — Exploración y explotación en tareas neutras](B79-C32.md) | 📝 ficha (por desarrollar) | B26, B34, B76 |
-| [B79-C33 — Aprendizaje offline](B79-C33.md) | 📝 ficha (por desarrollar) | B26, B34, B76 |
-| [B79-C34 — Evaluación contrafactual de políticas](B79-C34.md) | 📝 ficha (por desarrollar) | B26, B34, B76 |
-| [B79-C35 — Recompensas mal especificadas](B79-C35.md) | 📝 ficha (por desarrollar) | B26, B34, B76 |
-| [B79-C36 — Seguridad y restricciones](B79-C36.md) | 📝 ficha (por desarrollar) | B26, B34, B76 |
-| [B79-C37 — Comparación con políticas simples](B79-C37.md) | 📝 ficha (por desarrollar) | B26, B34, B76 |
+| [B79-C02 — Acciones](B79-C02.md) | 📝 ficha (por desarrollar) | B26, B34, B76 |
+| [B79-C03 — Recompensas](B79-C03.md) | 📝 ficha (por desarrollar) | B26, B34, B76 |
+| [B79-C04 — MDP](B79-C04.md) | 📝 ficha (por desarrollar) | B26, B34, B76 |
+| [B79-C05 — Políticas](B79-C05.md) | 📝 ficha (por desarrollar) | B26, B34, B76 |
+| [B79-C06 — Bellman](B79-C06.md) | 📝 ficha (por desarrollar) | B26, B34, B76 |
+| [B79-C07 — Q-learning](B79-C07.md) | 📝 ficha (por desarrollar) | B26, B34, B76 |
+| [B79-C08 — Exploración](B79-C08.md) | 📝 ficha (por desarrollar) | B26, B34, B76 |
+| [B79-C09 — Evaluación offline](B79-C09.md) | 📝 ficha (por desarrollar) | B26, B34, B76 |
+| [B79-C10 — Seguridad experimental](B79-C10.md) | 📝 ficha (por desarrollar) | B26, B34, B76 |
+| [B79-C11 — Procesos de decisión de Markov](B79-C11.md) | 📝 ficha (por desarrollar) | B26, B34, B76 |
+| [B79-C12 — Descuento y horizonte](B79-C12.md) | 📝 ficha (por desarrollar) | B26, B34, B76 |
+| [B79-C13 — Ecuaciones de Bellman](B79-C13.md) | 📝 ficha (por desarrollar) | B26, B34, B76 |
+| [B79-C14 — Evaluación de políticas](B79-C14.md) | 📝 ficha (por desarrollar) | B26, B34, B76 |
+| [B79-C15 — Iteración de valor y política](B79-C15.md) | 📝 ficha (por desarrollar) | B26, B34, B76 |
+| [B79-C16 — Monte Carlo para RL](B79-C16.md) | 📝 ficha (por desarrollar) | B26, B34, B76 |
+| [B79-C17 — Diferencias temporales](B79-C17.md) | 📝 ficha (por desarrollar) | B26, B34, B76 |
+| [B79-C18 — SARSA y Q-learning](B79-C18.md) | 📝 ficha (por desarrollar) | B26, B34, B76 |
+| [B79-C19 — Aproximación de funciones](B79-C19.md) | 📝 ficha (por desarrollar) | B26, B34, B76 |
+| [B79-C20 — Policy gradients](B79-C20.md) | 📝 ficha (por desarrollar) | B26, B34, B76 |
+| [B79-C21 — Actor-critic](B79-C21.md) | 📝 ficha (por desarrollar) | B26, B34, B76 |
+| [B79-C22 — Exploración y explotación en tareas neutras](B79-C22.md) | 📝 ficha (por desarrollar) | B26, B34, B76 |
+| [B79-C23 — Aprendizaje offline](B79-C23.md) | 📝 ficha (por desarrollar) | B26, B34, B76 |
+| [B79-C24 — Evaluación contrafactual de políticas](B79-C24.md) | 📝 ficha (por desarrollar) | B26, B34, B76 |
+| [B79-C25 — Recompensas mal especificadas](B79-C25.md) | 📝 ficha (por desarrollar) | B26, B34, B76 |
+| [B79-C26 — Seguridad y restricciones](B79-C26.md) | 📝 ficha (por desarrollar) | B26, B34, B76 |
+| [B79-C27 — Comparación con políticas simples](B79-C27.md) | 📝 ficha (por desarrollar) | B26, B34, B76 |
 <!-- clases:fin -->
 
 ## Clase por clase
@@ -155,7 +155,7 @@ Un ejemplo breve: en un pasillo de cinco casillas, el estado puede ser el númer
 
 Lo que más cuesta es entender que un estado mal definido rompe todo lo posterior. Si el estado omite algo importante, el entorno parecerá más aleatorio de lo que es. Si incluye demasiado, el número de estados crece tanto que no se puede aprender nada. La clase conecta con Cadenas de Markov, de B26, y prepara Acciones y Procesos de decisión de Markov.
 
-### B79-C03 — Acciones
+### B79-C02 — Acciones
 
 La pregunta es qué puede hacer el agente en cada estado. Las acciones son las opciones disponibles, y su conjunto puede cambiar de un estado a otro. La idea central es que una acción no determina el resultado: en un entorno aleatorio, la misma acción desde el mismo estado puede llevar a estados distintos.
 
@@ -163,7 +163,7 @@ Un ejemplo breve: en la cadena de cuatro estados, la acción «avanzar» funcion
 
 La clase distingue también entre acciones discretas, que son una lista finita, y continuas, que forman un intervalo. Lo más difícil es aceptar que, con acciones continuas, ya no se puede mirar una tabla con todas las opciones. Se conecta con Estados, por el diseño conjunto, y con Políticas y Aproximación de funciones, donde las acciones continuas ocupan un lugar central.
 
-### B79-C05 — Recompensas
+### B79-C03 — Recompensas
 
 La pregunta es cómo le decimos al agente qué queremos. La respuesta es la recompensa, un número que el entorno devuelve después de cada paso. La idea central es que el agente no maximiza lo que queremos, sino lo que escribimos. Toda la intención del diseñador debe caber en esa señal escalar.
 
@@ -171,7 +171,7 @@ Un ejemplo breve: en la cadena, cada paso cuesta uno y llegar a la meta da diez.
 
 Lo que más cuesta es la sutileza: la recompensa inmediata es una señal, no el objetivo final. La clase introduce la distinción entre recompensa y retorno, que es la suma de recompensas futuras. Conecta con Descuento y horizonte y con Recompensas mal especificadas, donde se estudia qué pasa cuando la señal escrita no refleja la intención.
 
-### B79-C07 — MDP
+### B79-C04 — MDP
 
 La pregunta es cómo reunir estados, acciones y recompensas en un único objeto matemático. La respuesta es el proceso de decisión de Markov, abreviado MDP por sus siglas en inglés. Consta de un conjunto de estados, un conjunto de acciones, una regla de transición que da la probabilidad de pasar de un estado a otro dada una acción, una función de recompensa y un factor de descuento.
 
@@ -179,7 +179,7 @@ Un ejemplo breve: la cadena de cuatro estados es un MDP completo. La transición
 
 Lo que más cuesta es no confundir el MDP, que es el problema, con el algoritmo que lo resuelve. Un MDP se describe; un algoritmo lo resuelve o lo aprende. La clase conecta con Estados, Acciones y Recompensas, que son sus ingredientes, y con Políticas, que es lo que se busca dentro de él.
 
-### B79-C09 — Políticas
+### B79-C05 — Políticas
 
 La pregunta es cómo decide el agente. La política es la regla que asigna una acción a cada estado, o una distribución de probabilidad sobre acciones. La idea central es que aprender consiste en encontrar una buena política, y que la política es el producto final del aprendizaje.
 
@@ -187,7 +187,7 @@ Un ejemplo breve: «desde cualquier estado, avanzar» es una política determini
 
 Lo que más cuesta es comprender que una política se evalúa por el promedio de muchas vueltas, no por una sola. Una política puede tener suerte en un episodio y fracasar en el siguiente. Se conecta con Bellman, que da el valor de seguir una política, y con Evaluación de políticas, que lo calcula con rigor.
 
-### B79-C11 — Bellman
+### B79-C06 — Bellman
 
 La pregunta es cómo valorar un estado sin simular infinitas veces. Richard Bellman dio la clave: el valor de un estado es la recompensa inmediata más el valor descontado del estado al que se llega. La idea es recursiva, igual que cuando decimos que lo que vale un camino es el primer paso más lo que vale el resto.
 
@@ -195,7 +195,7 @@ Un ejemplo breve: en la cadena, desde el penúltimo estado, avanzar da diez con 
 
 Lo que más cuesta es ver que la ecuación no es una fórmula que se evalúa, sino una condición que se debe cumplir. Se resuelve iterando. Conecta con Ecuaciones de Bellman, que la formaliza, con Q-learning y con Diferencias temporales, que la usan para aprender sin conocer el entorno.
 
-### B79-C13 — Q-learning
+### B79-C07 — Q-learning
 
 La pregunta es cómo aprender los valores sin conocer las reglas del entorno. La respuesta es una tabla Q con un valor por cada par estado-acción, que se corrige poco a poco con la experiencia. Cada vez que el agente actúa, compara lo que esperaba con lo que obtuvo y ajusta la tabla un poco en esa dirección.
 
@@ -203,7 +203,7 @@ Un ejemplo breve: tras quinientos episodios en la cadena, la tabla Q aprende que
 
 Lo que más cuesta es la tentación de pensar que Q-learning siempre converge sin condiciones. Necesita visitar todos los pares con frecuencia suficiente y reducir adecuadamente la tasa de aprendizaje. Conecta con Bellman, de donde sale, con Exploración, que le da datos, y con SARSA y Q-learning, que lo compara con su primo.
 
-### B79-C15 — Exploración
+### B79-C08 — Exploración
 
 La pregunta es si el agente debe probar cosas nuevas o repetir lo que ya sabe que funciona. Es el dilema entre exploración y explotación. Explorar cuesta recompensa a corto plazo, pero puede descubrir algo mejor. Explotar rinde ahora, pero puede encerrar al agente en una opción mediocre.
 
@@ -211,7 +211,7 @@ Un ejemplo breve: en una máquina de premios ficticia con tres brazos, que dan p
 
 Lo que más cuesta es aceptar que explorar tiene un precio y que no existe una cantidad universal correcta. Conecta con Q-learning, Exploración y explotación en tareas neutras, y con Seguridad experimental, porque explorar en el mundo real puede ser peligroso.
 
-### B79-C17 — Evaluación offline
+### B79-C09 — Evaluación offline
 
 La pregunta es cómo saber si una política es buena sin ponerla en marcha. A veces ejecutar la política tiene un coste o un riesgo, así que se intenta evaluarla con registros de una política anterior. La idea central es corregir el sesgo: los datos vienen de otra conducta, y hay que reponderarlos para estimar lo que habría pasado con la nueva.
 
@@ -219,7 +219,7 @@ Un ejemplo breve: si un registro eligió la acción buena solo una de cada veint
 
 Lo que más cuesta es entender que ningún truco crea información que los datos no contienen. Si el registro nunca probó una acción, nada se puede decir de ella. Conecta con Aprendizaje offline, con Evaluación contrafactual y con Seguridad experimental.
 
-### B79-C19 — Seguridad experimental
+### B79-C10 — Seguridad experimental
 
 La pregunta es cómo aprender sin causar daño. Un agente que explora puede probar acciones que, en un sistema real, serían costosas o irreversibles. La idea central es que la seguridad se diseña antes de entrenar: se acota qué acciones se permiten, se prueba primero en simulación y se vigila qué hace el agente.
 
@@ -227,7 +227,7 @@ Un ejemplo breve: en un simulador de inventario ficticio, se puede impedir pedir
 
 Lo que más cuesta es resistir la idea de que «en simulación todo vale», porque los hábitos de un agente entrenado en un simulador mal acotado pasan al sistema real. Conecta con Exploración, con Evaluación offline y con Seguridad y restricciones, donde se vuelve formal.
 
-### B79-C21 — Procesos de decisión de Markov
+### B79-C11 — Procesos de decisión de Markov
 
 La pregunta es qué propiedades exactas tiene el objeto sobre el que se razona. Aquí el MDP se trata con rigor: espacios de estados, transiciones como distribuciones, recompensa esperada, política óptima y existencia de la solución. La idea central es que, con descuento y estados finitos, siempre existe al menos una política determinista óptima.
 
@@ -235,7 +235,7 @@ Un ejemplo breve: en la cadena, la matriz de transición bajo la política «ava
 
 Lo que más cuesta es la notación, que se vuelve densa. Conviene leerla despacio, con ejemplos pequeños en la mano. Conecta con la primera clase de MDP, que la anticipa, y con Ecuaciones de Bellman y Evaluación de políticas, que la desarrollan.
 
-### B79-C22 — Descuento y horizonte
+### B79-C12 — Descuento y horizonte
 
 La pregunta es cuánto debe importar el futuro. El factor de descuento γ multiplica cada recompensa por γ elevado al número de pasos que faltan. Con γ igual a cero coma nueve, una recompensa dentro de diez pasos pesa un poco más de un tercio de lo que pesaría hoy. Con γ pequeño el agente es cortoplacista, y con γ cercano a uno es paciente.
 
@@ -243,7 +243,7 @@ Un ejemplo breve: si cada paso diera una recompensa de uno, la suma infinita val
 
 Lo que más cuesta es elegir γ: no es un dato del mundo, es una decisión de modelado. Conecta con Recompensas, con Bellman y con Recompensas mal especificadas, porque un horizonte demasiado largo o corto cambia lo que el agente prefiere.
 
-### B79-C23 — Ecuaciones de Bellman
+### B79-C13 — Ecuaciones de Bellman
 
 La pregunta es cómo se escriben con precisión las condiciones que cumple el valor. Hay dos familias. Las ecuaciones de esperanza describen el valor de seguir una política fija. Las ecuaciones de optimalidad describen el valor de la mejor política posible y contienen un máximo sobre las acciones.
 
@@ -251,7 +251,7 @@ Un ejemplo breve: en el penúltimo estado de la cadena, el valor óptimo V cumpl
 
 Lo que más cuesta es el máximo, que vuelve la ecuación no lineal e impide despejar directamente en problemas grandes. Se resuelve por aproximaciones sucesivas. Conecta con Bellman, su versión intuitiva, con Iteración de valor y política, y con Diferencias temporales.
 
-### B79-C24 — Evaluación de políticas
+### B79-C14 — Evaluación de políticas
 
 La pregunta es qué valor tiene una política dada, sin buscar otra mejor. Si se conoce el entorno, se resuelve el sistema de ecuaciones o se itera hasta que los valores dejen de cambiar. Si no se conoce, se estima por simulación. La idea central es separar evaluar de mejorar.
 
@@ -259,7 +259,7 @@ Un ejemplo breve: evaluar la política «siempre avanzar» en la cadena da valor
 
 Lo que más cuesta es la tentación de evaluar con un solo episodio. La clase insiste en que hace falta un promedio y una idea del error. Conecta con Políticas, con Monte Carlo, que evalúa por simulación, y con Iteración de política, que alterna evaluar y mejorar.
 
-### B79-C25 — Iteración de valor y política
+### B79-C15 — Iteración de valor y política
 
 La pregunta es cómo encontrar la mejor política cuando se conoce el modelo. Hay dos caminos. La iteración de valor aplica una y otra vez la ecuación de optimalidad hasta que los valores se estabilizan. La iteración de política alterna dos pasos: evaluar la política actual y mejorarla eligiendo, en cada estado, la acción más prometedora.
 
@@ -267,7 +267,7 @@ Un ejemplo breve: en la cadena, partiendo de valores cero, una primera pasada da
 
 Lo que más cuesta es entender que estas técnicas suponen conocer el modelo, algo raro en la práctica. Por eso son un punto de referencia teórico. Conectan con Ecuaciones de Bellman y con Diferencias temporales, que eliminan la exigencia de conocer el modelo.
 
-### B79-C26 — Monte Carlo para RL
+### B79-C16 — Monte Carlo para RL
 
 La pregunta es cómo aprender valores solo con episodios completos. El método de Monte Carlo ejecuta episodios, calcula el retorno real observado desde cada estado y promedia. No necesita el modelo, pero sí que los episodios terminen. La idea central es que la ley de los grandes números convierte promedios de retornos en estimaciones de valor.
 
@@ -275,7 +275,7 @@ Un ejemplo breve: tras jugar muchas veces la cadena con la política aleatoria, 
 
 Lo que más cuesta es la varianza: los retornos de un episodio largo son muy ruidosos, y hacen falta muchos episodios. Conecta con Procesos estocásticos y simulación de bloques anteriores, con Evaluación de políticas y con Diferencias temporales, que reducen la espera.
 
-### B79-C27 — Diferencias temporales
+### B79-C17 — Diferencias temporales
 
 La pregunta es si se puede aprender sin esperar al final del episodio. La respuesta es sí: se actualiza el valor de un estado usando la recompensa inmediata y la estimación actual del siguiente estado. A esa mezcla se la llama arranque con apoyo propio, porque una estimación se corrige con otra estimación.
 
@@ -283,7 +283,7 @@ Un ejemplo breve: si el agente espera que un estado valga cinco y tras un paso v
 
 Lo que más cuesta es aceptar el compromiso: menos varianza que Monte Carlo, pero con cierto sesgo mientras las estimaciones sean malas. Conecta con Bellman, con Monte Carlo y con SARSA y Q-learning, que son sus versiones de control.
 
-### B79-C28 — SARSA y Q-learning
+### B79-C18 — SARSA y Q-learning
 
 La pregunta es con qué se compara el agente al aprender: con lo que hará o con lo mejor que podría hacer. SARSA actualiza usando la acción que realmente va a elegir a continuación, y por eso es de política conectada. Q-learning usa el máximo sobre las acciones posibles, aunque no la vaya a elegir, y por eso es de política desconectada.
 
@@ -291,7 +291,7 @@ Un ejemplo breve: si el agente explora a veces y esa exploración es peligrosa c
 
 Lo que más cuesta es ver que ninguno es mejor siempre. Depende de qué política se vaya a usar al final y de cuánto cueste equivocarse mientras se aprende. Conecta con Q-learning, con Exploración y con Seguridad y restricciones.
 
-### B79-C29 — Aproximación de funciones
+### B79-C19 — Aproximación de funciones
 
 La pregunta es qué hacer cuando hay demasiados estados para guardar una tabla. La respuesta es sustituir la tabla por una función con parámetros que generalice: estados parecidos tendrán valores parecidos. Puede ser una combinación lineal de rasgos o una red neuronal.
 
@@ -299,7 +299,7 @@ Un ejemplo breve: en lugar de un valor por cada una de un millón de posiciones,
 
 Lo que más cuesta es que la combinación de aproximación, arranque con apoyo propio y datos de otra política puede volver inestable el aprendizaje. Conecta con Aprendizaje automático, de B76, con Policy gradients y con Actor-crítico.
 
-### B79-C30 — Policy gradients
+### B79-C20 — Policy gradients
 
 La pregunta es si se puede mejorar la política directamente, sin pasar por el valor. La respuesta son los gradientes de política: se parametriza la política, se estima cómo cambia el retorno esperado al mover los parámetros y se sube por la pendiente. Acciones que acompañaron retornos altos se vuelven más probables.
 
@@ -307,7 +307,7 @@ Un ejemplo breve: con una política que elige entre dos acciones con probabilida
 
 Lo que más cuesta es la varianza de las estimaciones, que obliga a trucos como restar una referencia. Conecta con Aproximación de funciones, con Monte Carlo y con Actor-crítico.
 
-### B79-C31 — Actor-critic
+### B79-C21 — Actor-critic
 
 La pregunta es cómo combinar lo mejor de las dos familias. El actor es la política, que decide. El crítico es una función de valor, que opina sobre lo bien o mal que fue cada decisión. El crítico reduce la varianza del gradiente, y el actor aprovecha esa opinión para mejorar.
 
@@ -315,7 +315,7 @@ Un ejemplo breve: si el actor tomó una acción y el crítico juzga que el resul
 
 Lo que más cuesta es que ahora hay dos aproximaciones aprendiéndose a la vez, y los errores del crítico contaminan al actor. Conecta con Diferencias temporales, que entrenan al crítico, con Policy gradients, que entrenan al actor, y con Aproximación de funciones.
 
-### B79-C32 — Exploración y explotación en tareas neutras
+### B79-C22 — Exploración y explotación en tareas neutras
 
 La pregunta es cuánto explorar en un entorno concreto de prueba. La clase trabaja con máquinas de premios ficticias y otros bandidos, entornos de un solo estado y varias acciones, donde el dilema se ve sin distracciones. Se comparan epsilon-voraz, selección optimista y muestreo de Thompson.
 
@@ -323,7 +323,7 @@ Un ejemplo breve: con tres brazos de probabilidades cero coma tres, cero coma ci
 
 Lo que más cuesta es resistir la lectura moral de estos números: es un ejercicio de decisión bajo incertidumbre con probabilidades que alguien fijó, no una estrategia para juegos de azar reales, donde las probabilidades son fijas y conocidas y el agente nada puede aprender. Conecta con Exploración y con Evaluación de políticas.
 
-### B79-C33 — Aprendizaje offline
+### B79-C23 — Aprendizaje offline
 
 La pregunta es cómo aprender solo de datos ya registrados, sin interactuar. El agente recibe un conjunto fijo de transiciones y debe sacar la mejor política posible. La idea central es el desplazamiento de distribución: la política nueva pedirá acciones que el registro casi no contiene, y allí las estimaciones no valen.
 
@@ -331,7 +331,7 @@ Un ejemplo breve: si el registro solo contiene acciones prudentes, un método op
 
 Lo que más cuesta es aceptar que a veces la respuesta honesta es «los datos no permiten saberlo». Conecta con Evaluación offline, con Evaluación contrafactual y con Seguridad y restricciones.
 
-### B79-C34 — Evaluación contrafactual de políticas
+### B79-C24 — Evaluación contrafactual de políticas
 
 La pregunta es qué habría pasado si hubiéramos actuado de otra manera. Se estima el valor de una política nueva con datos de una vieja usando ponderación por importancia: cada observación pesa según cuánto más o menos probable era la acción bajo la política nueva. La idea central es que sin soporte común no hay estimación posible.
 
@@ -339,7 +339,7 @@ Un ejemplo breve: con un registro de diez mil decisiones de una política que el
 
 Lo que más cuesta es la varianza de los pesos grandes. Conecta con Evaluación offline, con Aprendizaje offline y con Seguridad experimental.
 
-### B79-C35 — Recompensas mal especificadas
+### B79-C25 — Recompensas mal especificadas
 
 La pregunta es qué ocurre cuando la recompensa escrita no coincide con la intención. El agente optimiza lo que mide, y si la medida tiene un resquicio, lo encuentra. La idea central es que un mal diseño de recompensa produce conductas técnicamente óptimas y prácticamente absurdas.
 
@@ -347,7 +347,7 @@ Un ejemplo breve: en un entorno de juguete donde pasar por una casilla da uno ca
 
 Lo que más cuesta es anticipar los resquicios: casi siempre se descubren después de entrenar. Conecta con Recompensas, con Descuento y con Seguridad y restricciones.
 
-### B79-C36 — Seguridad y restricciones
+### B79-C26 — Seguridad y restricciones
 
 La pregunta es cómo imponer límites que el agente no pueda saltarse. Una manera es añadir restricciones, como un presupuesto máximo de coste por episodio. Otra es modelar un riesgo y exigir que se mantenga bajo un umbral. La idea central es que la restricción forma parte del problema, no es un parche posterior.
 
@@ -355,7 +355,7 @@ Un ejemplo breve: en un inventario ficticio, se puede exigir que el coste medio 
 
 Lo que más cuesta es que las restricciones solo cubren lo que se supo anticipar. Conecta con Seguridad experimental, con Recompensas mal especificadas y con Comparación con políticas simples.
 
-### B79-C37 — Comparación con políticas simples
+### B79-C27 — Comparación con políticas simples
 
 La pregunta es si el agente sofisticado aporta algo de verdad. La clase enseña a comparar siempre con líneas base: la política aleatoria, la política fija, una regla escrita a mano. La idea central es que un resultado de aprendizaje por refuerzo solo significa algo si supera a esas referencias con una incertidumbre medida.
 

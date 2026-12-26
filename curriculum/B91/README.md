@@ -108,32 +108,32 @@ Las cuatro etapas se encadenan con flechas y forman un círculo. Lo que se apren
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
 | [B91-C01 — Activos](B91-C01.md) | 📝 ficha (por desarrollar) | B71 |
-| [B91-C03 — Amenazas](B91-C03.md) | 📝 ficha (por desarrollar) | B71 |
-| [B91-C05 — Autorización](B91-C05.md) | 📝 ficha (por desarrollar) | B71 |
-| [B91-C07 — Mínimo privilegio](B91-C07.md) | 📝 ficha (por desarrollar) | B71 |
-| [B91-C09 — Secretos](B91-C09.md) | 📝 ficha (por desarrollar) | B71 |
-| [B91-C11 — Dependencias](B91-C11.md) | 📝 ficha (por desarrollar) | B71 |
-| [B91-C13 — SBOM](B91-C13.md) | 📝 ficha (por desarrollar) | B71 |
-| [B91-C15 — Validación de entrada](B91-C15.md) | 📝 ficha (por desarrollar) | B71 |
-| [B91-C17 — Registro](B91-C17.md) | 📝 ficha (por desarrollar) | B71 |
-| [B91-C19 — Respuesta a incidentes](B91-C19.md) | 📝 ficha (por desarrollar) | B71 |
-| [B91-C21 — Modelado de amenazas](B91-C21.md) | 📝 ficha (por desarrollar) | B71 |
-| [B91-C22 — Fronteras de confianza](B91-C22.md) | 📝 ficha (por desarrollar) | B71 |
-| [B91-C23 — Autenticación y autorización](B91-C23.md) | 📝 ficha (por desarrollar) | B71 |
-| [B91-C24 — MFA y recuperación](B91-C24.md) | 📝 ficha (por desarrollar) | B71 |
-| [B91-C25 — Gestión de secretos](B91-C25.md) | 📝 ficha (por desarrollar) | B71 |
-| [B91-C26 — Principio de menor privilegio](B91-C26.md) | 📝 ficha (por desarrollar) | B71 |
-| [B91-C27 — Seguridad de dependencias y cadena de suministro](B91-C27.md) | 📝 ficha (por desarrollar) | B71 |
-| [B91-C28 — SBOM y procedencia](B91-C28.md) | 📝 ficha (por desarrollar) | B71 |
-| [B91-C29 — Validación de entradas](B91-C29.md) | 📝 ficha (por desarrollar) | B71 |
-| [B91-C30 — Seguridad de APIs](B91-C30.md) | 📝 ficha (por desarrollar) | B71 |
-| [B91-C31 — Registros sin datos sensibles](B91-C31.md) | 📝 ficha (por desarrollar) | B71 |
-| [B91-C32 — Configuración segura](B91-C32.md) | 📝 ficha (por desarrollar) | B71 |
-| [B91-C33 — Protección de copias](B91-C33.md) | 📝 ficha (por desarrollar) | B71 |
-| [B91-C34 — Continuidad y recuperación](B91-C34.md) | 📝 ficha (por desarrollar) | B71 |
-| [B91-C35 — Pruebas autorizadas](B91-C35.md) | 📝 ficha (por desarrollar) | B71 |
-| [B91-C36 — Privacidad por diseño](B91-C36.md) | 📝 ficha (por desarrollar) | B71 |
-| [B91-C37 — Divulgación responsable](B91-C37.md) | 📝 ficha (por desarrollar) | B71 |
+| [B91-C02 — Amenazas](B91-C02.md) | 📝 ficha (por desarrollar) | B71 |
+| [B91-C03 — Autorización](B91-C03.md) | 📝 ficha (por desarrollar) | B71 |
+| [B91-C04 — Mínimo privilegio](B91-C04.md) | 📝 ficha (por desarrollar) | B71 |
+| [B91-C05 — Secretos](B91-C05.md) | 📝 ficha (por desarrollar) | B71 |
+| [B91-C06 — Dependencias](B91-C06.md) | 📝 ficha (por desarrollar) | B71 |
+| [B91-C07 — SBOM](B91-C07.md) | 📝 ficha (por desarrollar) | B71 |
+| [B91-C08 — Validación de entrada](B91-C08.md) | 📝 ficha (por desarrollar) | B71 |
+| [B91-C09 — Registro](B91-C09.md) | 📝 ficha (por desarrollar) | B71 |
+| [B91-C10 — Respuesta a incidentes](B91-C10.md) | 📝 ficha (por desarrollar) | B71 |
+| [B91-C11 — Modelado de amenazas](B91-C11.md) | 📝 ficha (por desarrollar) | B71 |
+| [B91-C12 — Fronteras de confianza](B91-C12.md) | 📝 ficha (por desarrollar) | B71 |
+| [B91-C13 — Autenticación y autorización](B91-C13.md) | 📝 ficha (por desarrollar) | B71 |
+| [B91-C14 — MFA y recuperación](B91-C14.md) | 📝 ficha (por desarrollar) | B71 |
+| [B91-C15 — Gestión de secretos](B91-C15.md) | 📝 ficha (por desarrollar) | B71 |
+| [B91-C16 — Principio de menor privilegio](B91-C16.md) | 📝 ficha (por desarrollar) | B71 |
+| [B91-C17 — Seguridad de dependencias y cadena de suministro](B91-C17.md) | 📝 ficha (por desarrollar) | B71 |
+| [B91-C18 — SBOM y procedencia](B91-C18.md) | 📝 ficha (por desarrollar) | B71 |
+| [B91-C19 — Validación de entradas](B91-C19.md) | 📝 ficha (por desarrollar) | B71 |
+| [B91-C20 — Seguridad de APIs](B91-C20.md) | 📝 ficha (por desarrollar) | B71 |
+| [B91-C21 — Registros sin datos sensibles](B91-C21.md) | 📝 ficha (por desarrollar) | B71 |
+| [B91-C22 — Configuración segura](B91-C22.md) | 📝 ficha (por desarrollar) | B71 |
+| [B91-C23 — Protección de copias](B91-C23.md) | 📝 ficha (por desarrollar) | B71 |
+| [B91-C24 — Continuidad y recuperación](B91-C24.md) | 📝 ficha (por desarrollar) | B71 |
+| [B91-C25 — Pruebas autorizadas](B91-C25.md) | 📝 ficha (por desarrollar) | B71 |
+| [B91-C26 — Privacidad por diseño](B91-C26.md) | 📝 ficha (por desarrollar) | B71 |
+| [B91-C27 — Divulgación responsable](B91-C27.md) | 📝 ficha (por desarrollar) | B71 |
 <!-- clases:fin -->
 
 ## Clase por clase
@@ -148,7 +148,7 @@ Un ejemplo breve: una tienda pequeña tiene un catálogo público, una lista de 
 
 Lo que más cuesta es el trabajo de inventariar, que parece aburrido y se pospone. Esta clase abre el bloque y se conecta con amenazas, porque una amenaza solo tiene sentido frente a un activo.
 
-### B91-C03 — Amenazas
+### B91-C02 — Amenazas
 
 Aquí se pregunta qué puede salir mal y por qué. Una amenaza es una causa posible de daño a un activo. Puede ser un error humano, un fallo técnico, un descuido de un proveedor o un abuso deliberado. La idea central es separar tres cosas: la amenaza, la debilidad que le permite actuar y el daño que resultaría.
 
@@ -156,7 +156,7 @@ Ejemplo: una copia de seguridad guardada en el mismo disco que el original. La a
 
 Cuesta resistir la tentación de pensar solo en atacantes. La mayoría de los incidentes reales nacen de errores y descuidos. Esta clase da entrada a los modelos de amenazas de la segunda fase.
 
-### B91-C05 — Autorización
+### B91-C03 — Autorización
 
 La pregunta es quién puede hacer qué sobre qué. Autorizar es decidir si una identidad ya conocida tiene permiso para una acción concreta sobre un recurso concreto. La idea central es que el permiso se comprueba en cada acción y en el lado que controlas, nunca confiando en lo que dice el cliente.
 
@@ -164,7 +164,7 @@ Ejemplo: un usuario consulta la factura número 120. El sistema debe comprobar q
 
 Suele costar distinguir autorización de autenticación, que se tratan por separado más adelante. Esta clase se apoya en activos y prepara el mínimo privilegio.
 
-### B91-C07 — Mínimo privilegio
+### B91-C04 — Mínimo privilegio
 
 La pregunta es cuánto poder conviene dar. El principio dice que cada persona, programa o servicio debe tener solo los permisos necesarios para su tarea, y solo mientras los necesita. La idea central es que un permiso que no existe no puede abusarse ni por error ni por mala intención.
 
@@ -172,7 +172,7 @@ Ejemplo: un programa que genera informes solo necesita leer una tabla. Si se le 
 
 Cuesta porque dar más permisos es cómodo y quitarlos exige conocer el uso real. Conecta con autorización y con la clase posterior que lo retoma en contextos de nube y automatización.
 
-### B91-C09 — Secretos
+### B91-C05 — Secretos
 
 La pregunta es cómo manejar lo que debe permanecer reservado: contraseñas, claves de interfaces, certificados, llaves de firma. Un secreto es un valor cuyo conocimiento da poder. La idea central es que los secretos no viven en el código, no se envían por canales de chat y se pueden rotar, es decir, cambiar sin romper el sistema.
 
@@ -180,7 +180,7 @@ Ejemplo: una clave de servicio escrita dentro de un archivo que luego se sube a 
 
 Cuesta aceptar que la rotación es parte normal de la vida, no una emergencia. Esta clase se amplía en la de gestión de secretos y se apoya en lo que verás en criptografía.
 
-### B91-C11 — Dependencias
+### B91-C06 — Dependencias
 
 La pregunta es qué código ajeno usa tu programa y qué pasa si ese código falla. Casi todo software moderno se construye con bibliotecas de terceros. La idea central es que cada dependencia es confianza delegada, y que esa confianza se extiende a las dependencias de las dependencias.
 
@@ -188,7 +188,7 @@ Ejemplo: un proyecto pequeño declara diez bibliotecas. Al instalarlas, se desca
 
 Cuesta porque actualizar rompe cosas y no actualizar acumula riesgo. Esta clase se continúa con la lista de componentes y con la cadena de suministro.
 
-### B91-C13 — SBOM
+### B91-C07 — SBOM
 
 La pregunta es cómo saber de qué está hecho un programa. Una SBOM, o lista de materiales de software, es un inventario legible por máquinas de los componentes y versiones que forman un producto. La idea central es la misma de una etiqueta de ingredientes: si aparece un aviso sobre un componente, puedes saber de inmediato si lo usas.
 
@@ -196,7 +196,7 @@ Ejemplo: se publica un fallo en la versión 2.3 de una biblioteca de imágenes. 
 
 Cuesta mantenerla actualizada y decidir qué detalle incluir. Se conecta con dependencias y con la clase de procedencia, que añade el origen verificable de cada pieza.
 
-### B91-C15 — Validación de entrada
+### B91-C08 — Validación de entrada
 
 La pregunta es cómo tratar lo que llega desde fuera. Todo dato que cruza una frontera de confianza puede ser incorrecto, inesperado o malicioso. La idea central es comprobar forma, tipo, rango y longitud antes de usarlo, y preferir listas de lo permitido a listas de lo prohibido.
 
@@ -204,7 +204,7 @@ Ejemplo: un campo de edad debe ser un entero entre 0 y 130. Si llega «-5» o un
 
 Cuesta porque los datos válidos tienen muchas formas, y porque validar no sustituye a tratar los datos de forma segura después. Esta clase se amplía en validación de entradas y en seguridad de interfaces.
 
-### B91-C17 — Registro
+### B91-C09 — Registro
 
 La pregunta es qué dejar anotado para poder entender lo ocurrido. Un registro, o log, es la bitácora de eventos de un sistema: accesos, errores, cambios. La idea central es que un buen registro responde quién, qué, cuándo y desde dónde, con la hora y el resultado.
 
@@ -212,7 +212,7 @@ Ejemplo: si una cuenta falla veinte veces seguidas al iniciar sesión, el regist
 
 Cuesta equilibrar el detalle con la privacidad, porque anotar demasiado crea otro riesgo. Esta clase se complementa con la de registros sin datos sensibles y con la de respuesta a incidentes.
 
-### B91-C19 — Respuesta a incidentes
+### B91-C10 — Respuesta a incidentes
 
 La pregunta es qué hacer cuando algo ya salió mal. Un incidente es un evento que compromete o amenaza un activo. La idea central es tener un plan antes de necesitarlo: quién decide, a quién se avisa, cómo se contiene el daño y cómo se recupera el servicio.
 
@@ -220,7 +220,7 @@ Ejemplo: se detecta que una clave pudo filtrarse. El plan indica revocarla, emit
 
 Cuesta porque nadie quiere ensayar el desastre. Se conecta con registros, copias y continuidad, y cierra el núcleo conceptual.
 
-### B91-C21 — Modelado de amenazas
+### B91-C11 — Modelado de amenazas
 
 La pregunta es cómo pensar en lo que puede fallar antes de construir. El modelado de amenazas es un ejercicio estructurado: se dibuja el sistema, se marcan sus partes y se examina cada una buscando qué podría ir mal y qué se hará al respecto. La idea central es que es más barato corregir un diseño en papel que un sistema en producción.
 
@@ -228,7 +228,7 @@ Ejemplo: al dibujar un formulario de contacto aparece que envía datos a un serv
 
 Cuesta empezar sin ser exhaustivo. Se apoya en activos y amenazas, y se enlaza con las fronteras de confianza.
 
-### B91-C22 — Fronteras de confianza
+### B91-C12 — Fronteras de confianza
 
 La pregunta es dónde cambia el nivel de confianza. Una frontera de confianza es el punto en que los datos o las órdenes pasan de una zona con un nivel de control a otra con otro distinto. La idea central es que en cada cruce hay que comprobar, no suponer.
 
@@ -236,7 +236,7 @@ Ejemplo: el navegador de un usuario y tu servidor están a ambos lados de una fr
 
 Cuesta ver las fronteras interiores, como la que separa un servicio interno de otro. Esta clase da forma concreta al modelado y a la validación.
 
-### B91-C23 — Autenticación y autorización
+### B91-C13 — Autenticación y autorización
 
 La pregunta es cómo se demuestra quién eres y qué se te permite después. Autenticar es verificar una identidad; autorizar es decidir qué puede hacer esa identidad. La idea central es que son dos pasos distintos y que confundirlos produce fallos.
 
@@ -244,7 +244,7 @@ Ejemplo: iniciar sesión con usuario y clave autentica. Que luego solo puedas ve
 
 Cuesta porque en las bibliotecas ambos pasos suelen venir mezclados. Esta clase retoma la clase de autorización con más profundidad y prepara el segundo factor.
 
-### B91-C24 — MFA y recuperación
+### B91-C14 — MFA y recuperación
 
 La pregunta es cómo reforzar el inicio de sesión y qué hacer cuando alguien pierde el acceso. La autenticación multifactor, o MFA, combina al menos dos tipos de prueba: algo que sabes, algo que tienes o algo que eres. La idea central es que la recuperación de cuenta es tan importante como el acceso, porque suele ser el eslabón más débil.
 
@@ -252,7 +252,7 @@ Ejemplo: un usuario pierde su teléfono. Si el procedimiento de recuperación so
 
 Cuesta equilibrar comodidad y protección. Se conecta con la clase anterior y con la de privacidad por diseño.
 
-### B91-C25 — Gestión de secretos
+### B91-C15 — Gestión de secretos
 
 La pregunta es cómo organizar secretos a escala. Cuando hay muchos servicios y entornos, se necesita un lugar controlado donde guardarlos, un registro de quién los usa y una rutina de rotación. La idea central es separar el secreto del código y entregarlo en tiempo de ejecución con acceso limitado.
 
@@ -260,7 +260,7 @@ Ejemplo: en lugar de copiar una clave en cada servidor, los servicios la piden a
 
 Cuesta pasar del «funciona» al «funciona y se puede rotar». Retoma la clase de secretos y se apoya en el mínimo privilegio.
 
-### B91-C26 — Principio de menor privilegio
+### B91-C16 — Principio de menor privilegio
 
 La pregunta es cómo aplicar el mínimo poder en sistemas reales y cambiantes. Aquí se estudia cómo se revisan permisos con el tiempo, cómo se otorgan accesos temporales y cómo se separan funciones. La idea central es que los permisos se acumulan si nadie los poda.
 
@@ -268,7 +268,7 @@ Ejemplo: una persona cambia de equipo y conserva los accesos del anterior. A los
 
 Cuesta porque exige disciplina de proceso, no solo de técnica. Es la ampliación natural de la clase de mínimo privilegio.
 
-### B91-C27 — Seguridad de dependencias y cadena de suministro
+### B91-C17 — Seguridad de dependencias y cadena de suministro
 
 La pregunta es cómo confiar en todo lo que se incorpora al producto. La cadena de suministro de software incluye bibliotecas, herramientas de construcción, repositorios y proveedores. La idea central es que un eslabón débil afecta a todo lo que viene después.
 
@@ -276,7 +276,7 @@ Ejemplo: un paquete popular cambia de mantenedor y publica una versión con comp
 
 Cuesta equilibrar la velocidad de actualización con la prudencia. Amplía la clase de dependencias y precede a la de procedencia.
 
-### B91-C28 — SBOM y procedencia
+### B91-C18 — SBOM y procedencia
 
 La pregunta es cómo comprobar de dónde viene cada pieza y que no fue alterada. La procedencia es el registro verificable de cómo y por quién se produjo un componente. La idea central es unir el inventario con pruebas de origen, por ejemplo firmas.
 
@@ -284,7 +284,7 @@ Ejemplo: antes de desplegar, el sistema verifica que el paquete coincide con el 
 
 Cuesta porque los ecosistemas varían y las herramientas evolucionan; cualquier detalle concreto debe contrastarse con la documentación vigente. Retoma la clase de SBOM.
 
-### B91-C29 — Validación de entradas
+### B91-C19 — Validación de entradas
 
 La pregunta es cómo sistematizar la validación en todo el sistema. Ya no se trata de un campo, sino de una política: dónde se valida, con qué reglas y qué se hace al rechazar. La idea central es centralizar las reglas para no olvidar ningún punto de entrada.
 
@@ -292,7 +292,7 @@ Ejemplo: un servicio recibe datos de un formulario, de un archivo y de otro serv
 
 Cuesta cubrir todos los canales, incluidos los poco obvios como nombres de archivo o cabeceras. Amplía la clase de validación de entrada.
 
-### B91-C30 — Seguridad de APIs
+### B91-C20 — Seguridad de APIs
 
 La pregunta es cómo proteger las interfaces que otros programas usan. Una API expone operaciones; cada una es una puerta. La idea central es combinar autenticación, autorización por recurso, validación, límites de uso y registros.
 
@@ -300,7 +300,7 @@ Ejemplo: una operación «ver pedido» debe comprobar que el pedido pertenece a 
 
 Cuesta porque las interfaces crecen rápido y se documentan poco. Reúne lo visto sobre autorización, entradas y registros.
 
-### B91-C31 — Registros sin datos sensibles
+### B91-C21 — Registros sin datos sensibles
 
 La pregunta es cómo registrar sin crear un nuevo problema. Los registros pueden acabar con contraseñas, números personales o claves si nadie lo evita. La idea central es decidir de antemano qué no se anota y enmascarar lo que deba aparecer de forma parcial.
 
@@ -308,7 +308,7 @@ Ejemplo: en lugar de guardar un correo completo se guarda su primera letra y el 
 
 Cuesta porque los errores se escriben automáticamente y pueden arrastrar datos. Retoma la clase de registro con el enfoque de privacidad.
 
-### B91-C32 — Configuración segura
+### B91-C22 — Configuración segura
 
 La pregunta es cómo dejar un sistema bien ajustado desde el inicio. Muchos incidentes nacen de ajustes por defecto, puertos abiertos o cuentas de prueba olvidadas. La idea central es partir de una base mínima y endurecida, y comprobar que no se desvía con el tiempo.
 
@@ -316,7 +316,7 @@ Ejemplo: un panel de administración que queda accesible desde cualquier red por
 
 Cuesta mantener la coherencia entre entornos. Se conecta con mínimo privilegio y con copias.
 
-### B91-C33 — Protección de copias
+### B91-C23 — Protección de copias
 
 La pregunta es cómo hacer que las copias de seguridad sirvan de verdad. Una copia que puede ser borrada o alterada junto con el original no protege. La idea central es separar las copias, controlar quién accede a ellas y cifrarlas cuando contienen datos sensibles.
 
@@ -324,7 +324,7 @@ Ejemplo: copias nocturnas guardadas en un lugar distinto, con permisos de solo e
 
 Cuesta recordar que las copias también son un activo con datos. Prepara la clase de continuidad.
 
-### B91-C34 — Continuidad y recuperación
+### B91-C24 — Continuidad y recuperación
 
 La pregunta es cuánto tiempo y cuántos datos se pueden perder. Se definen dos metas: el tiempo máximo de recuperación y la antigüedad máxima aceptable de los datos recuperados. La idea central es que una recuperación no probada es solo una esperanza.
 
@@ -332,7 +332,7 @@ Ejemplo: si las copias se hacen cada seis horas, la pérdida máxima de datos es
 
 Cuesta ensayar de verdad. Reúne copias, registros y respuesta a incidentes.
 
-### B91-C35 — Pruebas autorizadas
+### B91-C25 — Pruebas autorizadas
 
 La pregunta es cómo comprobar la seguridad sin causar daño ni cometer una infracción. Una prueba autorizada tiene alcance, fechas y permiso escrito. La idea central es que la autorización es lo que separa una auditoría de una intrusión.
 
@@ -340,7 +340,7 @@ Ejemplo: antes de revisar una aplicación de un cliente se firma qué se puede p
 
 Cuesta aceptar los límites del permiso. Esta clase es deliberadamente conceptual y no enseña técnicas de ataque.
 
-### B91-C36 — Privacidad por diseño
+### B91-C26 — Privacidad por diseño
 
 La pregunta es cómo evitar problemas de privacidad desde el principio. La idea central es recoger solo los datos necesarios, guardarlos el menor tiempo posible y dar control a las personas. El mejor dato protegido es el que nunca se recogió.
 
@@ -348,7 +348,7 @@ Ejemplo: un formulario que pide fecha de nacimiento completa cuando solo necesit
 
 Cuesta porque los datos parecen útiles «por si acaso». Las normas aplicables dependen de la jurisdicción y deben consultarse en su texto vigente.
 
-### B91-C37 — Divulgación responsable
+### B91-C27 — Divulgación responsable
 
 La pregunta es qué hacer al encontrar un fallo en un sistema, propio o ajeno. La divulgación responsable es el proceso de avisar a quien puede corregirlo, darle tiempo razonable y coordinar la publicación. La idea central es proteger a los usuarios por encima del reconocimiento personal.
 

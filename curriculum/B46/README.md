@@ -120,28 +120,28 @@ Esta figura es la base de las clases sobre sesgo físico, desviación muestral y
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
 | [B46-C01 — Ruleta europea](B46-C01.md) | 📝 ficha (por desarrollar) | B16, B18 |
-| [B46-C03 — Ruleta americana](B46-C03.md) | 📝 ficha (por desarrollar) | B16, B18 |
-| [B46-C05 — Espacio muestral](B46-C05.md) | 📝 ficha (por desarrollar) | B16, B18 |
-| [B46-C07 — Sesgo físico](B46-C07.md) | 📝 ficha (por desarrollar) | B16, B18 |
-| [B46-C09 — Independencia](B46-C09.md) | 📝 ficha (por desarrollar) | B16, B18 |
-| [B46-C11 — Margen de casa](B46-C11.md) | 📝 ficha (por desarrollar) | B16, B18 |
-| [B46-C13 — Volatilidad](B46-C13.md) | 📝 ficha (por desarrollar) | B16, B18 |
-| [B46-C15 — Inspección mecánica](B46-C15.md) | 📝 ficha (por desarrollar) | B16, B18 |
-| [B46-C17 — Historia](B46-C17.md) | 📝 ficha (por desarrollar) | B16, B18 |
-| [B46-C19 — Juego responsable](B46-C19.md) | 📝 ficha (por desarrollar) | B16, B18 |
-| [B46-C21 — Historia de ruedas y reglas](B46-C21.md) | 📝 ficha (por desarrollar) | B16, B18 |
-| [B46-C22 — Espacios de resultados y categorías](B46-C22.md) | 📝 ficha (por desarrollar) | B16, B18 |
-| [B46-C23 — Distribuciones de pagos hipotéticos](B46-C23.md) | 📝 ficha (por desarrollar) | B16, B18 |
-| [B46-C24 — Esperanza y varianza de pagos](B46-C24.md) | 📝 ficha (por desarrollar) | B16, B18 |
-| [B46-C25 — Dependencia y sesgo bajo hipótesis](B46-C25.md) | 📝 ficha (por desarrollar) | B16, B18 |
-| [B46-C26 — Diferencia entre desviación muestral y sesgo físico](B46-C26.md) | 📝 ficha (por desarrollar) | B16, B18 |
-| [B46-C27 — Instrumentos de certificación mecánica](B46-C27.md) | 📝 ficha (por desarrollar) | B16, B18 |
-| [B46-C28 — Condiciones de observación y error](B46-C28.md) | 📝 ficha (por desarrollar) | B16, B18 |
-| [B46-C29 — Sistemas de progresión y falacias](B46-C29.md) | 📝 ficha (por desarrollar) | B16, B18 |
-| [B46-C30 — Ruletas digitales frente a mecánicas](B46-C30.md) | 📝 ficha (por desarrollar) | B16, B18 |
-| [B46-C31 — Comparación de reglas publicadas](B46-C31.md) | 📝 ficha (por desarrollar) | B16, B18 |
-| [B46-C32 — Simulaciones neutrales de riesgo](B46-C32.md) | 📝 ficha (por desarrollar) | B16, B18 |
-| [B46-C33 — Riesgo económico y medidas de protección](B46-C33.md) | 📝 ficha (por desarrollar) | B16, B18 |
+| [B46-C02 — Ruleta americana](B46-C02.md) | 📝 ficha (por desarrollar) | B16, B18 |
+| [B46-C03 — Espacio muestral](B46-C03.md) | 📝 ficha (por desarrollar) | B16, B18 |
+| [B46-C04 — Sesgo físico](B46-C04.md) | 📝 ficha (por desarrollar) | B16, B18 |
+| [B46-C05 — Independencia](B46-C05.md) | 📝 ficha (por desarrollar) | B16, B18 |
+| [B46-C06 — Margen de casa](B46-C06.md) | 📝 ficha (por desarrollar) | B16, B18 |
+| [B46-C07 — Volatilidad](B46-C07.md) | 📝 ficha (por desarrollar) | B16, B18 |
+| [B46-C08 — Inspección mecánica](B46-C08.md) | 📝 ficha (por desarrollar) | B16, B18 |
+| [B46-C09 — Historia](B46-C09.md) | 📝 ficha (por desarrollar) | B16, B18 |
+| [B46-C10 — Juego responsable](B46-C10.md) | 📝 ficha (por desarrollar) | B16, B18 |
+| [B46-C11 — Historia de ruedas y reglas](B46-C11.md) | 📝 ficha (por desarrollar) | B16, B18 |
+| [B46-C12 — Espacios de resultados y categorías](B46-C12.md) | 📝 ficha (por desarrollar) | B16, B18 |
+| [B46-C13 — Distribuciones de pagos hipotéticos](B46-C13.md) | 📝 ficha (por desarrollar) | B16, B18 |
+| [B46-C14 — Esperanza y varianza de pagos](B46-C14.md) | 📝 ficha (por desarrollar) | B16, B18 |
+| [B46-C15 — Dependencia y sesgo bajo hipótesis](B46-C15.md) | 📝 ficha (por desarrollar) | B16, B18 |
+| [B46-C16 — Diferencia entre desviación muestral y sesgo físico](B46-C16.md) | 📝 ficha (por desarrollar) | B16, B18 |
+| [B46-C17 — Instrumentos de certificación mecánica](B46-C17.md) | 📝 ficha (por desarrollar) | B16, B18 |
+| [B46-C18 — Condiciones de observación y error](B46-C18.md) | 📝 ficha (por desarrollar) | B16, B18 |
+| [B46-C19 — Sistemas de progresión y falacias](B46-C19.md) | 📝 ficha (por desarrollar) | B16, B18 |
+| [B46-C20 — Ruletas digitales frente a mecánicas](B46-C20.md) | 📝 ficha (por desarrollar) | B16, B18 |
+| [B46-C21 — Comparación de reglas publicadas](B46-C21.md) | 📝 ficha (por desarrollar) | B16, B18 |
+| [B46-C22 — Simulaciones neutrales de riesgo](B46-C22.md) | 📝 ficha (por desarrollar) | B16, B18 |
+| [B46-C23 — Riesgo económico y medidas de protección](B46-C23.md) | 📝 ficha (por desarrollar) | B16, B18 |
 <!-- clases:fin -->
 
 ## Clase por clase
@@ -156,7 +156,7 @@ Un ejemplo breve: la probabilidad de que salga un número concreto es 1/37, apro
 
 Lo que suele costar es distinguir «igualmente posibles» de «igualmente pagados». Las casillas tienen la misma probabilidad, pero una apuesta a un color cubre 18 casillas y una apuesta a un número cubre una, y eso cambia mucho cómo se reparten los pagos. La clase conecta con la siguiente, la ruleta americana, y con Espacio muestral, que formaliza el conjunto de resultados.
 
-### B46-C03 — Ruleta americana
+### B46-C02 — Ruleta americana
 
 Aquí se pregunta qué cambia cuando la rueda tiene dos casillas especiales en lugar de una. La ruleta americana tiene 38 casillas: el 0, el 00 y los números del 1 al 36. La idea central es que añadir una casilla que nunca paga a las apuestas de color, paridad o número reduce la probabilidad de acertar sin cambiar los pagos habituales.
 
@@ -164,7 +164,7 @@ Un ejemplo breve: la probabilidad de un número pasa de 1/37 a 1/38, y la de un 
 
 Lo que suele costar es la tentación de pensar que «una casilla más» es un detalle pequeño. Pequeño en casillas no es pequeño en efecto: se duplica casi la pérdida esperada. La clase comenta también que existen apuestas propias de esta rueda con un margen distinto, y que cada una debe analizarse con su pago publicado. Conecta con Ruleta europea, con Margen de casa y con Comparación de reglas publicadas.
 
-### B46-C05 — Espacio muestral
+### B46-C03 — Espacio muestral
 
 La pregunta es qué es el conjunto de todos los resultados posibles y cómo se describe sin ambigüedad. El espacio muestral es esa lista completa, y cada resultado es un elemento suyo. En la ruleta europea, el espacio muestral es {0, 1, 2, …, 36}. En la americana añade el 00. La idea central es que todo lo demás, apuestas, probabilidades y pagos, se define como subconjuntos de ese espacio.
 
@@ -172,7 +172,7 @@ Un ejemplo breve: el evento «sale un número par distinto de cero» es el subco
 
 Lo que suele costar es decidir qué cuenta como «el mismo resultado» y cómo tratar el cero, que es un resultado legítimo pero no pertenece a ciertas categorías. La clase prepara el terreno para Independencia, para las categorías de resultados y para todas las clases de pagos. Conecta con lo aprendido en probabilidad clásica de B16.
 
-### B46-C07 — Sesgo físico
+### B46-C04 — Sesgo físico
 
 Esta clase pregunta si una rueda real puede favorecer unas casillas sobre otras y cómo se piensa esa posibilidad. Un sesgo físico es una desigualdad de probabilidades causada por una propiedad material del aparato: desnivel, desgaste, holgura. La idea central es que el modelo ideal es una hipótesis, no un hecho, y que desviarse de él es, en principio, posible.
 
@@ -180,7 +180,7 @@ Un ejemplo breve y puramente hipotético: si una casilla tuviera una probabilida
 
 Lo que suele costar es entender que «posible» no es lo mismo que «frecuente» ni que «aprovechable». Un sesgo diminuto exige muchísimas observaciones para detectarse, y las reglas de inspección existen precisamente para que no se sostenga en el tiempo. La clase conecta con Inspección mecánica, con Dependencia y sesgo bajo hipótesis y con la clase que diferencia desviación muestral y sesgo físico.
 
-### B46-C09 — Independencia
+### B46-C05 — Independencia
 
 La pregunta es si lo que salió antes influye en lo que sale ahora. En un modelo ideal, los giros son independientes: el resultado de uno no cambia las probabilidades del siguiente. La idea central es que la rueda no tiene memoria. No sabe cuántas veces salió rojo ni cuánto «le toca» a otro color.
 
@@ -188,7 +188,7 @@ Un ejemplo breve: la probabilidad de cinco rojos seguidos en una rueda europea e
 
 Lo que suele costar es la falacia del jugador, la creencia de que una racha obliga a un «equilibrio» inmediato. La ley de los grandes números habla de proporciones a largo plazo, no de compensaciones giro a giro. La clase conecta con Sistemas de progresión y falacias, con Dependencia bajo hipótesis y con la independencia estudiada en probabilidad.
 
-### B46-C11 — Margen de casa
+### B46-C06 — Margen de casa
 
 La pregunta es cuánto se pierde, en promedio, por cada unidad apostada. El margen de casa es la esperanza negativa del pago para quien apuesta, expresada como fracción de lo apostado. Su idea central es que no depende de la suerte de una noche, sino de la estructura de la apuesta: probabilidades y pagos.
 
@@ -196,7 +196,7 @@ Un ejemplo breve: en una apuesta a número pleno en la rueda europea, con pago d
 
 Lo que suele costar es interpretar el número. No significa que se pierda 2,70 % en cada giro, sino que, a muy largo plazo y en promedio, la pérdida tiende a esa fracción de lo apostado. En un giro concreto se gana o se pierde por completo. La clase conecta con Esperanza y varianza de pagos, con Volatilidad y con Riesgo económico y medidas de protección.
 
-### B46-C13 — Volatilidad
+### B46-C07 — Volatilidad
 
 La pregunta es cuánto se mueve el resultado alrededor del promedio. La volatilidad es la dispersión de los pagos, medida por la varianza o por su raíz, la desviación típica. Su idea central es que dos apuestas con el mismo margen pueden ser muy distintas en lo emocional y en lo económico, porque una agita mucho más el resultado.
 
@@ -204,7 +204,7 @@ Un ejemplo breve: una apuesta a rojo en la rueda europea tiene desviación típi
 
 Lo que suele costar es creer que menos volatilidad significa menos riesgo de perder. No es así: con pérdida esperada negativa, jugar más giros acerca el resultado al promedio, y eso, con una apuesta de baja volatilidad, vuelve casi segura la pérdida acumulada. La clase conecta con Margen de casa, con Distribuciones de pagos y con Riesgo económico.
 
-### B46-C15 — Inspección mecánica
+### B46-C08 — Inspección mecánica
 
 La pregunta es cómo se comprueba que una rueda real se parece al modelo. La inspección mecánica es el conjunto de revisiones físicas de nivel, simetría, desgaste, estado de las divisiones y funcionamiento. La idea central es que la confianza en una rueda no se declara: se construye con procedimientos repetibles y registrados.
 
@@ -212,7 +212,7 @@ Un ejemplo breve y genérico: una lista de comprobación puede incluir verificar
 
 Lo que suele costar es entender que inspeccionar no es medir probabilidades, sino reducir las causas físicas de sesgo. La clase conecta con Sesgo físico, con Instrumentos de certificación mecánica y con Condiciones de observación y error.
 
-### B46-C17 — Historia
+### B46-C09 — Historia
 
 La pregunta es de dónde viene el juego y cómo cambió. La clase estudia la historia de la ruleta como un caso para aprender a leer fuentes: qué se sabe con seguridad, qué se cuenta por tradición y qué es leyenda. La idea central es que la historia de un juego mezcla invención, regulación, comercio y cultura, y que cada afirmación debe tener fuente.
 
@@ -220,7 +220,7 @@ Un ejemplo breve de método: ante una frase del tipo «esta rueda se inventó po
 
 Lo que suele costar es resistir las anécdotas redondas, que suenan bien y rara vez resisten una comprobación. La clase conecta con Historia de ruedas y reglas, con Comparación de reglas publicadas y con Juego responsable, porque la regulación nace de preocupaciones sociales.
 
-### B46-C19 — Juego responsable
+### B46-C10 — Juego responsable
 
 La pregunta es qué significa jugar sin que el juego haga daño. El juego responsable reúne conceptos y herramientas que protegen a las personas: límites de tiempo y de dinero, pausas, autoexclusión y acceso a ayuda profesional. La idea central es que, como el margen de la casa es negativo para quien apuesta, jugar es un gasto de ocio con un costo esperado, no una forma de ingreso.
 
@@ -228,7 +228,7 @@ Un ejemplo breve: si alguien decide un presupuesto de ocio de 50 unidades y apue
 
 Lo que suele costar es el autoengaño: recordar los aciertos y olvidar las pérdidas, o perseguir las pérdidas para recuperarlas. La clase no da consejos personalizados; presenta el marco y señala que ante dudas conviene hablar con profesionales y recursos locales. Conecta con Riesgo económico y medidas de protección y con Sistemas de progresión y falacias.
 
-### B46-C21 — Historia de ruedas y reglas
+### B46-C11 — Historia de ruedas y reglas
 
 La pregunta es cómo difieren las ruedas y las reglas entre lugares y épocas. La idea central es que «la ruleta» no es un único objeto: hay variantes de rueda, de pagos y de reglas especiales, y cada variante cambia las cuentas. La clase enseña a catalogarlas con una ficha estándar: número de casillas, pagos, trato del cero y reglas especiales.
 
@@ -236,7 +236,7 @@ Un ejemplo breve: dos mesas con la misma rueda de 37 casillas pueden diferir en 
 
 Lo que suele costar es no generalizar. Cada afirmación del tipo «la ruleta paga tanto» necesita su contexto. La clase conecta con Historia, con Comparación de reglas publicadas y con Margen de casa.
 
-### B46-C22 — Espacios de resultados y categorías
+### B46-C12 — Espacios de resultados y categorías
 
 La pregunta es cómo se agrupan los resultados en categorías sin perder información ni duplicar casos. Las categorías habituales son color, paridad, mitad, docena, columna y número. La idea central es que cada categoría es un subconjunto del espacio muestral, y que varias categorías pueden solaparse o dejar fuera el cero.
 
@@ -244,7 +244,7 @@ Un ejemplo breve: en la rueda europea, una docena tiene 12 casillas, una mitad t
 
 Lo que suele costar es el cero, que queda fuera de casi todas las categorías, y la tentación de razonar con «mitades iguales». La clase conecta con Espacio muestral, con Distribuciones de pagos hipotéticos y con la probabilidad de uniones e intersecciones de B16.
 
-### B46-C23 — Distribuciones de pagos hipotéticos
+### B46-C13 — Distribuciones de pagos hipotéticos
 
 La pregunta es cómo se escribe, como variable aleatoria, lo que se gana o se pierde con una apuesta. Una distribución de pagos es la lista de valores posibles del pago y de la probabilidad de cada uno. La idea central es que, en este tema, el pago no se confunde con el resultado: el resultado es una casilla, el pago es una cantidad que depende de la apuesta elegida.
 
@@ -252,7 +252,7 @@ Un ejemplo breve: para una apuesta de una unidad a rojo en la rueda europea, el 
 
 Lo que suele costar es mezclar pago bruto y pago neto, es decir, olvidar que la ficha apostada se pierde o se devuelve. La clase conecta con Esperanza y varianza de pagos y con la definición de variable aleatoria de B18. Todo es hipotético: se trabaja con apuestas de ficción y sin dinero real.
 
-### B46-C24 — Esperanza y varianza de pagos
+### B46-C14 — Esperanza y varianza de pagos
 
 La pregunta es cómo se resume una distribución de pagos en dos números. La esperanza es el promedio ponderado por probabilidades. La varianza es el promedio ponderado de las distancias al cuadrado respecto de la esperanza. La idea central es que ambos números juntos describen qué se pierde en promedio y cuánto se mueve el resultado.
 
@@ -260,7 +260,7 @@ Un ejemplo breve: para el número pleno europeo, la esperanza es −1/37, unos �
 
 Lo que suele costar es la fórmula de la varianza y su interpretación, porque eleva al cuadrado y cambia las unidades. La raíz cuadrada devuelve la medida a unidades de pago. La clase conecta con Margen de casa, con Volatilidad y con la ley de los grandes números.
 
-### B46-C25 — Dependencia y sesgo bajo hipótesis
+### B46-C15 — Dependencia y sesgo bajo hipótesis
 
 La pregunta es qué cambiaría si los giros no fueran independientes o si una casilla tuviera más probabilidad. Se trabaja con hipótesis explícitas: «supongamos que la probabilidad de la casilla X es p». La idea central es que, si se declara el supuesto, se pueden calcular sus consecuencias sin afirmar que sea real.
 
@@ -268,7 +268,7 @@ Un ejemplo breve: supón una rueda ficticia donde una casilla tiene probabilidad
 
 Lo que suele costar es no confundir una hipótesis de trabajo con una conclusión. Un modelo con sesgo es un ejercicio de sensibilidad, igual que lo sería en ingeniería. La clase conecta con Sesgo físico, con Independencia y con la inferencia estadística de bloques posteriores.
 
-### B46-C26 — Diferencia entre desviación muestral y sesgo físico
+### B46-C16 — Diferencia entre desviación muestral y sesgo físico
 
 La pregunta es cómo distinguir el ruido del azar de un defecto real. La desviación muestral es la diferencia entre lo observado y lo esperado en una muestra finita, y ocurre incluso en una rueda perfecta. El sesgo físico es una diferencia en la probabilidad misma. La idea central es que una desviación no prueba un sesgo.
 
@@ -276,7 +276,7 @@ Un ejemplo breve, con la figura del bloque: en 3.700 giros se esperan 100 aparic
 
 Lo que suele costar es el problema de las comparaciones múltiples: si miras muchas casillas, algo llamativo aparece por casualidad. La clase conecta con Condiciones de observación y error, con la prueba chi cuadrado y con la inferencia de bloques de estadística.
 
-### B46-C27 — Instrumentos de certificación mecánica
+### B46-C17 — Instrumentos de certificación mecánica
 
 La pregunta es con qué herramientas y procedimientos se certifica que un aparato cumple una especificación. La idea central es que una certificación no es una opinión: es un conjunto de mediciones, con instrumentos calibrados, criterios escritos y un registro que otra persona puede auditar. Qué laboratorios o entes certifican y bajo qué norma cambia según la jurisdicción.
 
@@ -284,7 +284,7 @@ Un ejemplo breve y genérico: un nivel de burbuja o un instrumento de medición 
 
 Lo que suele costar es entender que un certificado dice «cumple lo medido, bajo estas condiciones, en esta fecha», no «es perfecto para siempre». La clase conecta con Inspección mecánica, con Condiciones de observación y error y con Ruletas digitales frente a mecánicas.
 
-### B46-C28 — Condiciones de observación y error
+### B46-C18 — Condiciones de observación y error
 
 La pregunta es qué hace fiable o no una observación. Toda medición tiene error: de instrumento, de registro, de tamaño de muestra y de selección. La idea central es que los datos de una rueda solo valen si se sabe cómo se obtuvieron: quién anotó, cuántos giros, en qué condiciones, si se eligieron las casillas antes o después de mirar.
 
@@ -292,7 +292,7 @@ Un ejemplo breve: si una persona anota resultados a mano durante horas, es plaus
 
 Lo que suele costar es el sesgo de selección: contar solo lo que llamó la atención. La clase conecta con Desviación y sesgo, con Inspección mecánica y con las ideas de calidad de datos de bloques de estadística.
 
-### B46-C29 — Sistemas de progresión y falacias
+### B46-C19 — Sistemas de progresión y falacias
 
 La pregunta es si cambiar el tamaño de las apuestas según lo ocurrido modifica la esperanza. Un sistema de progresión es una regla para ajustar la apuesta tras ganar o perder; el ejemplo más citado es duplicar tras perder. La idea central es que, con giros independientes y esperanza negativa, ninguna regla de ajuste convierte una esperanza negativa en positiva.
 
@@ -300,7 +300,7 @@ Un ejemplo breve y de análisis: con una reserva de 63 unidades y apuesta base d
 
 Lo que suele costar es que el sistema «parece funcionar» muchas veces seguidas. Las ganancias pequeñas y frecuentes ocultan una pérdida rara y enorme. La clase conecta con Independencia, con Volatilidad y con Juego responsable, y no recomienda ninguna regla de apuesta.
 
-### B46-C30 — Ruletas digitales frente a mecánicas
+### B46-C20 — Ruletas digitales frente a mecánicas
 
 La pregunta es en qué se parecen y en qué se diferencian una rueda física y una ruleta simulada por software. La idea central es que en una rueda digital el azar lo produce un generador de números pseudoaleatorios, un algoritmo, y no una bola real. Su calidad no se inspecciona con un nivel sino con pruebas estadísticas y con revisión del código y del proceso.
 
@@ -308,7 +308,7 @@ Un ejemplo breve: una ruleta digital europea elige un número entre 0 y 36 con u
 
 Lo que suele costar es entender que «digital» no significa «amañado» ni «perfecto». Significa que las preguntas de auditoría cambian: semilla, algoritmo, registro y certificación del software. La clase conecta con Instrumentos de certificación mecánica, con Condiciones de observación y con los bloques sobre generadores de números pseudoaleatorios. Recuerda además que ni la inteligencia artificial ni la computación cuántica pueden predecir un sorteo genuinamente aleatorio.
 
-### B46-C31 — Comparación de reglas publicadas
+### B46-C21 — Comparación de reglas publicadas
 
 La pregunta es cómo se compara, de forma justa, dos reglamentos de ruleta. Se usa una ficha homogénea: casillas, pagos por tipo de apuesta, trato del cero, reglas especiales, límites. La idea central es que comparar exige las mismas condiciones: misma unidad apostada y mismo tipo de apuesta, y entonces se calcula la esperanza de cada reglamento.
 
@@ -316,7 +316,7 @@ Un ejemplo breve: dos reglamentos hipotéticos A y B pagan igual a número pleno
 
 Lo que suele costar es leer el texto normativo con precisión y no confiar en resúmenes de terceros. La clase conecta con Historia de ruedas y reglas, con Margen de casa y con Simulaciones neutrales. Cualquier regla real debe leerse en su versión vigente y de su jurisdicción.
 
-### B46-C32 — Simulaciones neutrales de riesgo
+### B46-C22 — Simulaciones neutrales de riesgo
 
 La pregunta es cómo se usa el ordenador para ver el comportamiento del riesgo sin apostar. Una simulación neutral genera giros ficticios, calcula pagos y resume resultados, sin buscar una táctica. La idea central es que simular sirve para ver distribuciones, comprobar fórmulas y entender la variabilidad.
 
@@ -324,7 +324,7 @@ Un ejemplo breve: simular 1.000 giros de una unidad a rojo en la rueda europea m
 
 Lo que suele costar es interpretar bien: que una simulación acabe en ganancia no desmiente la esperanza negativa. La clase conecta con Esperanza y varianza, con Volatilidad y con los bloques de simulación Monte Carlo. Todo dato es sintético.
 
-### B46-C33 — Riesgo económico y medidas de protección
+### B46-C23 — Riesgo económico y medidas de protección
 
 La pregunta es cómo se piensa el riesgo cuando hay dinero real de una persona real. Se estudian la pérdida acumulada, la ruina, el costo esperado de jugar y las medidas de protección como límites de depósito, de tiempo y de pérdida, y la autoexclusión. La idea central es que el riesgo económico se entiende con las mismas cuentas del bloque y se gestiona con decisiones de protección, no con tácticas de juego.
 

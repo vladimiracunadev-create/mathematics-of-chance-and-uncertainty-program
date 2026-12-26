@@ -120,32 +120,32 @@ Arriba se ve un puntaje de 100 con su intervalo, que va de 91,2 a 108,8. Abajo s
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
 | [B68-C01 — Constructos](B68-C01.md) | 📝 ficha (por desarrollar) | B21, B23, B66 |
-| [B68-C03 — Validez](B68-C03.md) | 📝 ficha (por desarrollar) | B21, B23, B66 |
-| [B68-C05 — Fiabilidad](B68-C05.md) | 📝 ficha (por desarrollar) | B21, B23, B66 |
-| [B68-C07 — Escalas](B68-C07.md) | 📝 ficha (por desarrollar) | B21, B23, B66 |
-| [B68-C09 — Sesgo de respuesta](B68-C09.md) | 📝 ficha (por desarrollar) | B21, B23, B66 |
-| [B68-C11 — Medición longitudinal](B68-C11.md) | 📝 ficha (por desarrollar) | B21, B23, B66 |
-| [B68-C13 — Equidad](B68-C13.md) | 📝 ficha (por desarrollar) | B21, B23, B66 |
-| [B68-C15 — Privacidad](B68-C15.md) | 📝 ficha (por desarrollar) | B21, B23, B66 |
-| [B68-C17 — Consentimiento](B68-C17.md) | 📝 ficha (por desarrollar) | B21, B23, B66 |
-| [B68-C19 — Límites diagnósticos](B68-C19.md) | 📝 ficha (por desarrollar) | B21, B23, B66 |
-| [B68-C21 — Teoría clásica de tests](B68-C21.md) | 📝 ficha (por desarrollar) | B21, B23, B66 |
-| [B68-C22 — Error estándar de medición](B68-C22.md) | 📝 ficha (por desarrollar) | B21, B23, B66 |
-| [B68-C23 — Consistencia interna y omega](B68-C23.md) | 📝 ficha (por desarrollar) | B21, B23, B66 |
-| [B68-C24 — Fiabilidad test-retest](B68-C24.md) | 📝 ficha (por desarrollar) | B21, B23, B66 |
-| [B68-C25 — Validez de contenido](B68-C25.md) | 📝 ficha (por desarrollar) | B21, B23, B66 |
-| [B68-C26 — Validez de constructo](B68-C26.md) | 📝 ficha (por desarrollar) | B21, B23, B66 |
-| [B68-C27 — Análisis factorial exploratorio](B68-C27.md) | 📝 ficha (por desarrollar) | B21, B23, B66 |
-| [B68-C28 — Análisis factorial confirmatorio](B68-C28.md) | 📝 ficha (por desarrollar) | B21, B23, B66 |
-| [B68-C29 — Teoría de respuesta al ítem](B68-C29.md) | 📝 ficha (por desarrollar) | B21, B23, B66 |
-| [B68-C30 — Invarianza de medición](B68-C30.md) | 📝 ficha (por desarrollar) | B21, B23, B66 |
-| [B68-C31 — Funcionamiento diferencial de ítems](B68-C31.md) | 📝 ficha (por desarrollar) | B21, B23, B66 |
-| [B68-C32 — Interpretación de escalas y normas](B68-C32.md) | 📝 ficha (por desarrollar) | B21, B23, B66 |
-| [B68-C33 — Instrumentos de riesgo y licencias](B68-C33.md) | 📝 ficha (por desarrollar) | B21, B23, B66 |
-| [B68-C34 — Sesgos culturales](B68-C34.md) | 📝 ficha (por desarrollar) | B21, B23, B66 |
-| [B68-C35 — Privacidad y consentimiento](B68-C35.md) | 📝 ficha (por desarrollar) | B21, B23, B66 |
-| [B68-C36 — No diagnóstico y derivación profesional](B68-C36.md) | 📝 ficha (por desarrollar) | B21, B23, B66 |
-| [B68-C37 — Evaluación de resultados longitudinales](B68-C37.md) | 📝 ficha (por desarrollar) | B21, B23, B66 |
+| [B68-C02 — Validez](B68-C02.md) | 📝 ficha (por desarrollar) | B21, B23, B66 |
+| [B68-C03 — Fiabilidad](B68-C03.md) | 📝 ficha (por desarrollar) | B21, B23, B66 |
+| [B68-C04 — Escalas](B68-C04.md) | 📝 ficha (por desarrollar) | B21, B23, B66 |
+| [B68-C05 — Sesgo de respuesta](B68-C05.md) | 📝 ficha (por desarrollar) | B21, B23, B66 |
+| [B68-C06 — Medición longitudinal](B68-C06.md) | 📝 ficha (por desarrollar) | B21, B23, B66 |
+| [B68-C07 — Equidad](B68-C07.md) | 📝 ficha (por desarrollar) | B21, B23, B66 |
+| [B68-C08 — Privacidad](B68-C08.md) | 📝 ficha (por desarrollar) | B21, B23, B66 |
+| [B68-C09 — Consentimiento](B68-C09.md) | 📝 ficha (por desarrollar) | B21, B23, B66 |
+| [B68-C10 — Límites diagnósticos](B68-C10.md) | 📝 ficha (por desarrollar) | B21, B23, B66 |
+| [B68-C11 — Teoría clásica de tests](B68-C11.md) | 📝 ficha (por desarrollar) | B21, B23, B66 |
+| [B68-C12 — Error estándar de medición](B68-C12.md) | 📝 ficha (por desarrollar) | B21, B23, B66 |
+| [B68-C13 — Consistencia interna y omega](B68-C13.md) | 📝 ficha (por desarrollar) | B21, B23, B66 |
+| [B68-C14 — Fiabilidad test-retest](B68-C14.md) | 📝 ficha (por desarrollar) | B21, B23, B66 |
+| [B68-C15 — Validez de contenido](B68-C15.md) | 📝 ficha (por desarrollar) | B21, B23, B66 |
+| [B68-C16 — Validez de constructo](B68-C16.md) | 📝 ficha (por desarrollar) | B21, B23, B66 |
+| [B68-C17 — Análisis factorial exploratorio](B68-C17.md) | 📝 ficha (por desarrollar) | B21, B23, B66 |
+| [B68-C18 — Análisis factorial confirmatorio](B68-C18.md) | 📝 ficha (por desarrollar) | B21, B23, B66 |
+| [B68-C19 — Teoría de respuesta al ítem](B68-C19.md) | 📝 ficha (por desarrollar) | B21, B23, B66 |
+| [B68-C20 — Invarianza de medición](B68-C20.md) | 📝 ficha (por desarrollar) | B21, B23, B66 |
+| [B68-C21 — Funcionamiento diferencial de ítems](B68-C21.md) | 📝 ficha (por desarrollar) | B21, B23, B66 |
+| [B68-C22 — Interpretación de escalas y normas](B68-C22.md) | 📝 ficha (por desarrollar) | B21, B23, B66 |
+| [B68-C23 — Instrumentos de riesgo y licencias](B68-C23.md) | 📝 ficha (por desarrollar) | B21, B23, B66 |
+| [B68-C24 — Sesgos culturales](B68-C24.md) | 📝 ficha (por desarrollar) | B21, B23, B66 |
+| [B68-C25 — Privacidad y consentimiento](B68-C25.md) | 📝 ficha (por desarrollar) | B21, B23, B66 |
+| [B68-C26 — No diagnóstico y derivación profesional](B68-C26.md) | 📝 ficha (por desarrollar) | B21, B23, B66 |
+| [B68-C27 — Evaluación de resultados longitudinales](B68-C27.md) | 📝 ficha (por desarrollar) | B21, B23, B66 |
 <!-- clases:fin -->
 
 ## Clase por clase
@@ -156,107 +156,107 @@ Esta sección describe lo que se estudia en cada clase. Recuerda que las clases 
 
 ¿Qué significa medir algo que no se puede tocar? Un constructo es una idea teórica que usamos para explicar regularidades en la conducta, como la memoria de trabajo, la motivación o el estrés percibido. No está en el mundo como una piedra: lo proponemos nosotros, con una definición y con predicciones que podrían fallar. Por ejemplo, si decimos que existe la «autoeficacia», esperamos que quien la tiene alta responda de cierta manera a ciertas situaciones y no a otras. Lo que más cuesta es resistirse a la cosificación: tratar el nombre como si fuera una cosa. Que exista una palabra y un cuestionario no prueba que haya un rasgo único detrás. Esta clase es la raíz del bloque y conecta con la validez, las escalas y el análisis factorial.
 
-### B68-C03 — Validez
+### B68-C02 — Validez
 
 La pregunta de la clase es si las interpretaciones que hacemos de un puntaje están justificadas. Conviene subrayar que la validez no es una propiedad del test, sino de la interpretación y del uso que se hace de él. Un mismo test puede ser razonable para una decisión y inadecuado para otra. La clase presenta la validez como un argumento que se construye con varias fuentes de evidencia: el contenido, el proceso de respuesta, la estructura interna, la relación con otras variables y las consecuencias del uso. Un ejemplo breve: una prueba de lectura que sirve para orientar la enseñanza no tiene por qué servir para seleccionar personal. Lo difícil es abandonar la idea de «test válido o no válido» y pensar en grados de apoyo. Se conecta con la validez de contenido y de constructo, y con la equidad.
 
-### B68-C05 — Fiabilidad
+### B68-C03 — Fiabilidad
 
 Si midieras a la misma persona dos veces en las mismas condiciones, ¿obtendrías números parecidos? La fiabilidad es el grado en que los puntajes son consistentes y poco afectados por el azar de la medición. Se estudia con tres miradas: la consistencia entre ítems, la estabilidad en el tiempo y el acuerdo entre quienes puntúan. Un ejemplo: una balanza que da 70,1 kg, luego 69,9 y luego 70,0 es fiable; una que da 70, 74 y 66 no lo es. Cuesta recordar que un test puede ser muy fiable y aun así no medir lo que pretende. Fiabilidad no es validez. Esta clase abre la puerta a la teoría clásica de tests, al error estándar de medición y a los coeficientes de consistencia interna.
 
-### B68-C07 — Escalas
+### B68-C04 — Escalas
 
 Una escala es una regla para asignar números a las respuestas. La clase revisa los niveles clásicos de medición: nominal, ordinal, de intervalo y de razón, y pregunta qué operaciones tienen sentido en cada uno. Un caso típico es el de una escala de acuerdo con cinco opciones, de «nada de acuerdo» a «totalmente de acuerdo»: ¿la distancia entre la opción uno y la dos es la misma que entre la cuatro y la cinco? Quizá no. Lo que más cuesta es aceptar que promediar números ordinales es una decisión que hay que justificar, no un automatismo. Se estudian también formatos de respuesta y su efecto. Conecta con el sesgo de respuesta, con el análisis factorial y con la teoría de respuesta al ítem.
 
-### B68-C09 — Sesgo de respuesta
+### B68-C05 — Sesgo de respuesta
 
 Las personas no responden como un termómetro mide. La clase explica los patrones que distorsionan las respuestas sin que cambie el rasgo: tendencia a estar de acuerdo con cualquier afirmación, a elegir siempre el centro o los extremos, a mostrar la mejor imagen propia o a responder sin leer. Un ejemplo sencillo: si todos los ítems de un cuestionario están redactados en positivo, quien tiende a decir «sí» a todo obtendrá un puntaje alto sin tener más del rasgo. Lo que cuesta es distinguir entre sesgo y rasgo, porque a veces el estilo de respuesta es en sí un rasgo de interés. Se mencionan estrategias de diseño, como mezclar redacciones positivas y negativas, y sus límites. Conecta con la validez, con la fiabilidad y con los sesgos culturales.
 
-### B68-C11 — Medición longitudinal
+### B68-C06 — Medición longitudinal
 
 Medir a las mismas personas a lo largo del tiempo parece sencillo: se resta el antes del después. La clase muestra por qué no lo es. Entre dos aplicaciones intervienen el error de medición, la regresión a la media, los efectos de práctica y los cambios en cómo se interpreta el propio instrumento. Un ejemplo: si seleccionas a quienes sacaron puntajes muy bajos en una primera medida, es esperable que en la segunda, en promedio, mejoren un poco aunque no se haga nada. Lo que cuesta es separar el cambio real del ruido y del artefacto. Se presentan ideas para planificar medidas repetidas y para interpretarlas con cautela. Conecta con la fiabilidad test-retest, el error estándar de medición y la evaluación de resultados.
 
-### B68-C13 — Equidad
+### B68-C07 — Equidad
 
 La pregunta es si un instrumento trata de manera justa a personas de distintos grupos. Equidad no significa que todos los grupos obtengan el mismo promedio, sino que las diferencias observadas no se deban a rasgos del instrumento que nada tienen que ver con lo medido, como el idioma, la familiaridad con el formato o el acceso a recursos. Un ejemplo breve: un problema de matemáticas con un enunciado lingüísticamente complejo puede medir comprensión del idioma además de matemáticas. Cuesta separar tres cosas: diferencia entre grupos, sesgo del instrumento y desigualdad real de oportunidades. Esta clase prepara el terreno para la invarianza, el funcionamiento diferencial de ítems y los sesgos culturales.
 
-### B68-C15 — Privacidad
+### B68-C08 — Privacidad
 
 Las respuestas a un cuestionario psicológico son datos sensibles por naturaleza. La clase estudia qué se recoge, para qué, cuánto tiempo se guarda, quién accede y cómo se reduce el riesgo, con ideas como minimizar los datos, separar la identidad de las respuestas y pensar en la reidentificación. Un ejemplo: unos pocos datos aparentemente inofensivos, combinados, pueden señalar a una persona concreta en un grupo pequeño. Lo que cuesta es entender que «anónimo» es una afirmación fuerte que hay que justificar. Se recuerda que las normas varían según el país y la fecha, y que deben consultarse en su texto vigente. Conecta con el consentimiento, la equidad y los límites diagnósticos.
 
-### B68-C17 — Consentimiento
+### B68-C09 — Consentimiento
 
 Participar en una evaluación debería ser una decisión informada. La clase explica qué elementos debe tener un buen consentimiento: propósito claro, qué se pedirá a la persona, qué se hará con los datos, a quién se comunicarán los resultados, riesgos razonables y la posibilidad real de negarse o retirarse sin penalización. Un ejemplo: una prueba psicológica obligatoria para acceder a un trabajo plantea la pregunta de hasta qué punto el consentimiento es libre. Lo que más cuesta es pasar de la firma como trámite al consentimiento como proceso de comprensión, sobre todo con menores o personas en situación de dependencia. Las exigencias concretas dependen de la jurisdicción y deben verificarse. Conecta con la privacidad y con la derivación profesional.
 
-### B68-C19 — Límites diagnósticos
+### B68-C10 — Límites diagnósticos
 
 Un puntaje alto en un cuestionario de síntomas no es un diagnóstico. La clase explica por qué: un diagnóstico es un juicio clínico que integra entrevista, historia, contexto y varias fuentes, hecho por profesionales habilitados. Un cribado, en cambio, es una herramienta breve que ayuda a decidir a quién mirar con más detalle. Se introducen sensibilidad, especificidad y valor predictivo con un ejemplo: cuando una condición es poco frecuente, incluso un cribado bueno produce muchos falsos positivos. Lo difícil es comunicar que un resultado positivo es una señal para mirar mejor y no una sentencia. Conecta con la probabilidad condicionada, con la interpretación de normas y con la derivación profesional.
 
-### B68-C21 — Teoría clásica de tests
+### B68-C11 — Teoría clásica de tests
 
 Es el modelo más sencillo y más usado. Dice que el puntaje observado es la suma de un puntaje verdadero y un error: X = V + E. La idea de fondo es poderosa: si el error es aleatorio y no se relaciona con el puntaje verdadero, la varianza observada se reparte en una parte «verdadera» y una parte de error, y la fiabilidad es la proporción de la primera. Un ejemplo: si el 91 % de la varianza es verdadera, la fiabilidad es 0,91. Cuesta aceptar que el «puntaje verdadero» es un concepto del modelo y no una verdad oculta sobre la persona. Esta clase sostiene el resto del tramo formal: error estándar, consistencia interna y test-retest.
 
-### B68-C22 — Error estándar de medición
+### B68-C12 — Error estándar de medición
 
 Responde a una pregunta práctica: ¿cuánto puede moverse el puntaje de una persona por puro ruido? El error estándar de medición, abreviado SEM por su nombre en inglés, se calcula a partir de la desviación típica del test y de su fiabilidad. Con él se construyen intervalos alrededor de un puntaje. Un ejemplo con números ficticios: con desviación 15 y fiabilidad 0,91, el SEM es 4,5, y un puntaje de 100 tiene un intervalo del 95 % de 91,2 a 108,8. Cuesta resistir la tentación de comparar dos personas por una diferencia de dos o tres puntos. Conecta con la teoría clásica, la medición longitudinal y la interpretación de escalas.
 
-### B68-C23 — Consistencia interna y omega
+### B68-C13 — Consistencia interna y omega
 
 Si los ítems de una escala miden lo mismo, deberían moverse juntos. La consistencia interna cuantifica ese acuerdo. La clase presenta el coeficiente alfa de Cronbach, cómo se calcula con las varianzas de los ítems y del total, y el coeficiente omega, que se apoya en un modelo factorial y no exige que todos los ítems pesen igual. Un ejemplo con seis personas y cuatro ítems da un alfa de 0,95. Lo que cuesta es entender que un alfa muy alto puede indicar redundancia y no calidad, y que alfa no prueba que la escala sea unidimensional. Conecta con la fiabilidad, el análisis factorial y las condiciones de uso de cada coeficiente.
 
-### B68-C24 — Fiabilidad test-retest
+### B68-C14 — Fiabilidad test-retest
 
 Aquí la fiabilidad se mira en el tiempo: se aplica el mismo instrumento dos veces y se correlacionan los puntajes. El resultado depende del intervalo entre aplicaciones. Si es muy corto, la persona recuerda sus respuestas y la correlación se infla; si es muy largo, el rasgo puede haber cambiado de verdad y la correlación baja sin que el instrumento sea malo. Un ejemplo con ocho personas ficticias da una correlación de 0,93. Cuesta decidir qué correlación es suficiente: depende del rasgo y del uso. Un estado de ánimo no debería ser tan estable como un rasgo de personalidad. Conecta con la fiabilidad, la medición longitudinal y el error estándar.
 
-### B68-C25 — Validez de contenido
+### B68-C15 — Validez de contenido
 
 ¿Los ítems cubren de forma representativa el dominio que dicen medir? Esta clase estudia cómo se define el dominio, cómo se escribe una tabla de especificaciones, cómo revisan los ítems personas expertas y cómo se detectan tanto la omisión de áreas importantes como la inclusión de material irrelevante. Un ejemplo: un examen de «estadística básica» donde todos los ítems son de cálculo de medias deja fuera la interpretación y el diseño. Lo difícil es que la evidencia de contenido es en gran parte un juicio razonado, no un coeficiente. Conecta con la validez, con el constructo y con la equidad del lenguaje de los ítems.
 
-### B68-C26 — Validez de constructo
+### B68-C16 — Validez de constructo
 
 Es la pregunta de si el puntaje se comporta como la teoría predice. Se acumula evidencia de varios tipos: correlación esperada con medidas del mismo constructo, correlación débil con medidas de constructos distintos, diferencias entre grupos que la teoría anticipa y estructura interna coherente. Un ejemplo: una escala de ansiedad debería relacionarse más con otra de ansiedad que con una de habilidad espacial. Cuesta aceptar que nunca hay una prueba única y final; la validez es un proceso que se revisa. Si los resultados contradicen la teoría, hay que preguntarse si falla la teoría, el instrumento o el estudio. Conecta con el análisis factorial, el sesgo de respuesta y la invarianza.
 
-### B68-C27 — Análisis factorial exploratorio
+### B68-C17 — Análisis factorial exploratorio
 
 Cuando tienes muchos ítems, ¿cuántas ideas distintas hay detrás? El análisis factorial exploratorio busca pocas dimensiones latentes que expliquen por qué ciertos ítems se correlacionan entre sí. Un ejemplo ficticio: diez ítems agrupados en dos bloques, unos sobre dificultades para dormir y otros sobre preocupación, que se correlacionan más dentro del bloque que entre bloques. Lo que cuesta son las decisiones: cuántos factores retener, cómo rotarlos y cómo nombrarlos sin inventar. Un factor con nombre atractivo no es necesariamente un rasgo real. Conecta con la validez de constructo, el análisis factorial confirmatorio y la consistencia interna.
 
-### B68-C28 — Análisis factorial confirmatorio
+### B68-C18 — Análisis factorial confirmatorio
 
 Si el exploratorio descubre estructuras, el confirmatorio pone a prueba una estructura propuesta de antemano. Se especifica qué ítems dependen de qué factor y se evalúa cuán bien ese modelo reproduce los datos, con índices de ajuste. Un ejemplo: probar si un cuestionario de tres subescalas se ajusta mejor a un modelo de tres factores que a uno de un solo factor. Lo que cuesta es entender que un buen ajuste no demuestra que el modelo sea verdadero, solo que no es incompatible con los datos, y que los umbrales de los índices son orientativos y discutidos. Conecta con el exploratorio, la invarianza de medición y la validez de constructo.
 
-### B68-C29 — Teoría de respuesta al ítem
+### B68-C19 — Teoría de respuesta al ítem
 
 Cambia la perspectiva: en lugar de sumar respuestas, modela la probabilidad de acertar o de aprobar cada ítem en función del nivel de la persona, representado por θ. Cada ítem tiene su dificultad y, en modelos más ricos, su capacidad de discriminar. Un ejemplo: con un ítem de dificultad 0, una persona de nivel 0 tiene un 50 % de probabilidad de acertar, y una de nivel 1 tiene alrededor de un 73 %. Cuesta aceptar que la precisión no es igual para todos los niveles: un test puede medir muy bien en la zona media y mal en los extremos. Conecta con la teoría clásica, con las escalas y con el funcionamiento diferencial de los ítems.
 
-### B68-C30 — Invarianza de medición
+### B68-C20 — Invarianza de medición
 
 Antes de comparar los puntajes de dos grupos, hay que preguntarse si el instrumento significa lo mismo en ambos. La invarianza de medición evalúa, por niveles, si la estructura, las cargas de los ítems y los umbrales son equivalentes entre grupos o momentos. Un ejemplo: si en un grupo un ítem sobre «sentirse cansado» pesa mucho en el factor de depresión y en otro casi nada, comparar las medias de los dos grupos puede ser engañoso. Lo difícil es que la invarianza total es rara y hay que decidir qué grado de diferencia es tolerable. Conecta con el análisis factorial confirmatorio, la equidad y el funcionamiento diferencial de ítems.
 
-### B68-C31 — Funcionamiento diferencial de ítems
+### B68-C21 — Funcionamiento diferencial de ítems
 
 Un ítem funciona de forma diferencial cuando personas con el mismo nivel del rasgo, pero de grupos distintos, tienen probabilidades diferentes de responder de cierta manera. Esta clase explica la idea con un ejemplo: dos personas con igual comprensión lectora, de las que una habla el idioma del examen como lengua materna y otra no, deberían tener la misma probabilidad de acertar un ítem; si no es así, el ítem merece una revisión. Cuesta distinguir entre una diferencia de grupo en el rasgo, que es legítima, y una diferencia en el ítem, que puede ser un sesgo. Y que detectarlo estadísticamente no explica por qué ocurre. Conecta con la teoría de respuesta al ítem y la invarianza.
 
-### B68-C32 — Interpretación de escalas y normas
+### B68-C22 — Interpretación de escalas y normas
 
 Un puntaje bruto, por sí solo, casi no dice nada. Para interpretarlo se compara con un grupo de referencia, la norma, y se convierte a puntuaciones tipificadas, percentiles u otras escalas. Un ejemplo: con media 100 y desviación 15, un puntaje de 115 queda una desviación por encima de la media, en torno al percentil 84. La clase insiste en que una norma es útil solo si el grupo de referencia se parece a la persona evaluada y si es reciente. Cuesta recordar que el percentil no es porcentaje de aciertos. Conecta con la estadística descriptiva, el error estándar y la equidad.
 
-### B68-C33 — Instrumentos de riesgo y licencias
+### B68-C23 — Instrumentos de riesgo y licencias
 
 Muchos instrumentos son propiedad de editoriales o autores y se distribuyen con condiciones: licencias, restricciones de formación, derechos sobre los ítems y límites de reproducción. La clase explica por qué esas restricciones existen, en parte para evitar que se difundan las claves y se invaliden pruebas, y en parte por derechos de autor. Se estudia también cómo documentar el uso de un instrumento y cómo evitar copiarlo o adaptarlo sin permiso. Un ejemplo: traducir un cuestionario protegido sin autorización puede vulnerar derechos, además de dar una versión no validada. Lo difícil es que las condiciones cambian de un instrumento a otro y deben consultarse en la fuente. Conecta con la privacidad y con los límites diagnósticos.
 
-### B68-C34 — Sesgos culturales
+### B68-C24 — Sesgos culturales
 
 Los instrumentos nacen en un contexto, con un idioma y supuestos propios. Traducirlos palabra por palabra no basta. La clase estudia la adaptación cultural: equivalencia de significado, pruebas previas con personas de la población destino, retrotraducción y evidencia estadística de equivalencia. Un ejemplo: un ítem sobre «salir a cenar con amistades» no significa lo mismo en todas partes. Lo que cuesta es evitar dos extremos, creer que un instrumento es universal por defecto y concluir que cualquier comparación entre culturas es imposible. Conecta con la invarianza, el funcionamiento diferencial de ítems y la equidad.
 
-### B68-C35 — Privacidad y consentimiento
+### B68-C25 — Privacidad y consentimiento
 
 Esta clase junta las dos ideas anteriores en un ejercicio de diseño de un caso completo. Se parte de un instrumento ficticio y se piensan, en orden, la finalidad, los datos mínimos necesarios, la información que se da a las personas, el modo de recoger la aceptación, la conservación, el acceso, la devolución de resultados y el modo de retirarse. Un ejemplo: una encuesta escolar sobre bienestar pide decidir si los resultados serán individuales o solo agregados, y qué ocurre si una respuesta indica riesgo. Cuesta anticipar los casos incómodos antes de recoger datos. Conecta con las clases de privacidad y consentimiento, y con la derivación profesional.
 
-### B68-C36 — No diagnóstico y derivación profesional
+### B68-C26 — No diagnóstico y derivación profesional
 
 La clase se centra en qué hacer cuando un resultado preocupa. Un instrumento de cribado no hace un diagnóstico, y quien aplica la prueba debe tener claro su rol y sus límites. Se estudian los pasos razonables: comunicar el resultado con cuidado y sin alarmismo, explicar la incertidumbre, ofrecer vías de consulta y derivar a profesionales habilitados cuando corresponde. Un ejemplo: si un cuestionario educativo detecta una posible situación de riesgo, hay que tener un protocolo previo y recursos de ayuda locales. Lo difícil es el equilibrio entre no alarmar y no ignorar. Esta guía no sustituye la consulta profesional. Conecta con límites diagnósticos y consentimiento.
 
-### B68-C37 — Evaluación de resultados longitudinales
+### B68-C27 — Evaluación de resultados longitudinales
 
 La última clase integra lo aprendido para juzgar si una intervención, un programa o un periodo se asocian con cambios medibles. Se usan el error estándar de la diferencia, el índice de cambio fiable, la regresión a la media y las trayectorias individuales. Un ejemplo: un cambio de 12 puntos con una escala de desviación 15 y fiabilidad 0,85 no supera el umbral de cambio fiable, que es de 16,1. Cuesta resistir las narrativas de éxito basadas en promedios y en casos seleccionados. Un cambio fiable tampoco es un cambio importante para la persona. Conecta con la medición longitudinal, el test-retest y el error estándar.
 

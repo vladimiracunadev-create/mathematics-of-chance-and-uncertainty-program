@@ -123,28 +123,28 @@ Léela de arriba abajo. En la franja superior hay un eje de tiempo con tres tram
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
 | [B39-C01 — Benter](B39-C01.md) | 📝 ficha (por desarrollar) | B25, B36 |
-| [B39-C03 — Woods](B39-C03.md) | 📝 ficha (por desarrollar) | B25, B36 |
-| [B39-C05 — Bolton](B39-C05.md) | 📝 ficha (por desarrollar) | B25, B36 |
-| [B39-C07 — Chapman](B39-C07.md) | 📝 ficha (por desarrollar) | B25, B36 |
-| [B39-C09 — Dixon](B39-C09.md) | 📝 ficha (por desarrollar) | B25, B36 |
-| [B39-C11 — Coles](B39-C11.md) | 📝 ficha (por desarrollar) | B25, B36 |
-| [B39-C13 — Elo](B39-C13.md) | 📝 ficha (por desarrollar) | B25, B36 |
-| [B39-C15 — Glickman](B39-C15.md) | 📝 ficha (por desarrollar) | B25, B36 |
-| [B39-C17 — Ziemba](B39-C17.md) | 📝 ficha (por desarrollar) | B25, B36 |
-| [B39-C19 — Mercados eficientes](B39-C19.md) | 📝 ficha (por desarrollar) | B25, B36 |
-| [B39-C21 — Benter y su publicación original](B39-C21.md) | 📝 ficha (por desarrollar) | B25, B36 |
-| [B39-C22 — Bolton y Chapman: comparación de modelos](B39-C22.md) | 📝 ficha (por desarrollar) | B25, B36 |
-| [B39-C23 — Woods y límites de evidencia pública](B39-C23.md) | 📝 ficha (por desarrollar) | B25, B36 |
-| [B39-C24 — Modelos de rango y orden](B39-C24.md) | 📝 ficha (por desarrollar) | B25, B36 |
-| [B39-C25 — Dixon-Coles y corrección de resultados bajos](B39-C25.md) | 📝 ficha (por desarrollar) | B25, B36 |
-| [B39-C26 — Elo como sistema de rating](B39-C26.md) | 📝 ficha (por desarrollar) | B25, B36 |
-| [B39-C27 — Glicko y estimación de incertidumbre](B39-C27.md) | 📝 ficha (por desarrollar) | B25, B36 |
-| [B39-C28 — Ziemba y finanzas de mercados](B39-C28.md) | 📝 ficha (por desarrollar) | B25, B36 |
-| [B39-C29 — Investigadores de predicción deportiva contemporánea](B39-C29.md) | 📝 ficha (por desarrollar) | B25, B36 |
-| [B39-C30 — Historia de bases de datos deportivas](B39-C30.md) | 📝 ficha (por desarrollar) | B25, B36 |
-| [B39-C31 — Estudios de eficiencia y resultados contradictorios](B39-C31.md) | 📝 ficha (por desarrollar) | B25, B36 |
-| [B39-C32 — Validación retrospectiva frente a prospectiva](B39-C32.md) | 📝 ficha (por desarrollar) | B25, B36 |
-| [B39-C33 — Transferencia a clasificación y pronósticos no comerciales](B39-C33.md) | 📝 ficha (por desarrollar) | B25, B36 |
+| [B39-C02 — Woods](B39-C02.md) | 📝 ficha (por desarrollar) | B25, B36 |
+| [B39-C03 — Bolton](B39-C03.md) | 📝 ficha (por desarrollar) | B25, B36 |
+| [B39-C04 — Chapman](B39-C04.md) | 📝 ficha (por desarrollar) | B25, B36 |
+| [B39-C05 — Dixon](B39-C05.md) | 📝 ficha (por desarrollar) | B25, B36 |
+| [B39-C06 — Coles](B39-C06.md) | 📝 ficha (por desarrollar) | B25, B36 |
+| [B39-C07 — Elo](B39-C07.md) | 📝 ficha (por desarrollar) | B25, B36 |
+| [B39-C08 — Glickman](B39-C08.md) | 📝 ficha (por desarrollar) | B25, B36 |
+| [B39-C09 — Ziemba](B39-C09.md) | 📝 ficha (por desarrollar) | B25, B36 |
+| [B39-C10 — Mercados eficientes](B39-C10.md) | 📝 ficha (por desarrollar) | B25, B36 |
+| [B39-C11 — Benter y su publicación original](B39-C11.md) | 📝 ficha (por desarrollar) | B25, B36 |
+| [B39-C12 — Bolton y Chapman: comparación de modelos](B39-C12.md) | 📝 ficha (por desarrollar) | B25, B36 |
+| [B39-C13 — Woods y límites de evidencia pública](B39-C13.md) | 📝 ficha (por desarrollar) | B25, B36 |
+| [B39-C14 — Modelos de rango y orden](B39-C14.md) | 📝 ficha (por desarrollar) | B25, B36 |
+| [B39-C15 — Dixon-Coles y corrección de resultados bajos](B39-C15.md) | 📝 ficha (por desarrollar) | B25, B36 |
+| [B39-C16 — Elo como sistema de rating](B39-C16.md) | 📝 ficha (por desarrollar) | B25, B36 |
+| [B39-C17 — Glicko y estimación de incertidumbre](B39-C17.md) | 📝 ficha (por desarrollar) | B25, B36 |
+| [B39-C18 — Ziemba y finanzas de mercados](B39-C18.md) | 📝 ficha (por desarrollar) | B25, B36 |
+| [B39-C19 — Investigadores de predicción deportiva contemporánea](B39-C19.md) | 📝 ficha (por desarrollar) | B25, B36 |
+| [B39-C20 — Historia de bases de datos deportivas](B39-C20.md) | 📝 ficha (por desarrollar) | B25, B36 |
+| [B39-C21 — Estudios de eficiencia y resultados contradictorios](B39-C21.md) | 📝 ficha (por desarrollar) | B25, B36 |
+| [B39-C22 — Validación retrospectiva frente a prospectiva](B39-C22.md) | 📝 ficha (por desarrollar) | B25, B36 |
+| [B39-C23 — Transferencia a clasificación y pronósticos no comerciales](B39-C23.md) | 📝 ficha (por desarrollar) | B25, B36 |
 <!-- clases:fin -->
 
 ## Clase por clase
@@ -159,7 +159,7 @@ Un ejemplo breve: si el mercado asigna un veinte por ciento a un caballo y tu mo
 
 Lo que más cuesta es entender que un modelo puede ser bueno como modelo y aun así no servir para ganar frente a un mercado competitivo. Conecta con la clase de regresión del bloque B25, con la de Benter y su publicación original, y con la de mercados eficientes.
 
-### B39-C03 — Woods
+### B39-C02 — Woods
 
 Esta clase responde a una pregunta metodológica: qué hacemos cuando de un personaje solo conocemos relatos y no datos. El nombre de Woods aparece en el temario como caso de evidencia pública limitada. La idea central es que una historia de éxito es una afirmación, no una prueba. Para evaluarla hay que preguntar quién la cuenta, con qué documentos, con qué cifras auditables y con qué intereses.
 
@@ -167,7 +167,7 @@ Un ejemplo breve: imagina que alguien asegura haber ganado mucho con un sistema,
 
 Lo que cuesta es resistir el atractivo del relato. Las historias de éxito convencen más que las tablas. La clase entrena la costumbre de separar hecho, interpretación y rumor. Conecta con la de Woods y límites de evidencia pública, con la de estudios contradictorios y con los criterios de fuentes del bloque B36.
 
-### B39-C05 — Bolton
+### B39-C03 — Bolton
 
 La pregunta es qué estructura estadística permite estimar, para una carrera con varios caballos, la probabilidad de que cada uno gane. El nombre de Bolton se asocia, junto con el de Chapman, con un modelo de elección múltiple aplicado a carreras. La idea central es sencilla: a cada caballo se le asigna una puntuación que combina sus rasgos, y esa puntuación se convierte en probabilidad de manera que todas las probabilidades de la carrera sumen uno.
 
@@ -175,7 +175,7 @@ Un ejemplo breve: con cuatro caballos y puntuaciones 1,2, 0,8, 0,5 y 0, la proba
 
 Lo que cuesta es comprender por qué se usa la exponencial y qué significa que las probabilidades «compitan» entre sí dentro de una carrera. Conecta con la regresión logística de B25, con la clase de Chapman y con los modelos de rango y orden.
 
-### B39-C07 — Chapman
+### B39-C04 — Chapman
 
 Esta clase responde a una pregunta de comparación: ¿qué ocurre cuando un mismo problema se modela de formas distintas y se pide a los modelos que den la cara? Chapman es el segundo nombre del par de investigadores asociado con la comparación de modelos de carreras. La idea central es que un modelo no se juzga por su elegancia, sino por cómo predice datos que no vio.
 
@@ -183,7 +183,7 @@ Un ejemplo breve: dos modelos pueden asignar probabilidades distintas a las mism
 
 Lo que cuesta es abandonar la idea de que «acertar al ganador» es la medida correcta. Un pronóstico probabilístico se mide por su calibración y por su capacidad de separar casos, no solo por el acierto. Conecta con las clases de Bolton, de Bolton y Chapman comparación de modelos, y de validación prospectiva.
 
-### B39-C09 — Dixon
+### B39-C05 — Dixon
 
 La pregunta es cómo modelar cuántos goles marca cada equipo en un partido de fútbol. El nombre de Dixon forma pareja con el de Coles. La idea central es tratar los goles de cada equipo como conteos aleatorios, descritos con la distribución de Poisson, cuya media depende de la fuerza ofensiva del equipo y de la fuerza defensiva del rival, con un ajuste por jugar en casa.
 
@@ -191,7 +191,7 @@ Un ejemplo breve: si se espera que un equipo marque 1,5 goles y el otro 1,1, la 
 
 Lo que cuesta es aceptar que los goles no son independientes en la realidad, y que el modelo simple los trata como si lo fueran. Conecta con la distribución de Poisson de bloques anteriores, con la clase de Coles y con la de corrección de resultados bajos.
 
-### B39-C11 — Coles
+### B39-C06 — Coles
 
 Esta clase completa a la anterior y responde a la pregunta: ¿cómo se estiman en la práctica las fuerzas de los equipos y cómo se mantienen al día? Coles es el segundo nombre del modelo de fútbol de Dixon y Coles. La idea central es que los parámetros se estiman por máxima verosimilitud, es decir, eligiendo los valores que hacen más probables los resultados observados, y que los partidos recientes pesan más que los antiguos.
 
@@ -199,7 +199,7 @@ Un ejemplo breve: un equipo que goleaba hace tres temporadas y hoy es mediocre n
 
 Lo que cuesta es entender que la elección de cuánto pesa el pasado es una decisión del investigador y se debe justificar con datos reservados. Conecta con la clase de Dixon, con la de Dixon-Coles y corrección de resultados bajos, y con la de Elo, que resuelve un problema parecido con otra técnica.
 
-### B39-C13 — Elo
+### B39-C07 — Elo
 
 La pregunta es cómo asignar a cada participante una cifra de fuerza que se actualice con cada resultado. Elo se asocia con un sistema pensado para el ajedrez que ha sido adoptado en muchos otros ámbitos. La idea central es que la diferencia de puntuación entre dos rivales fija una probabilidad esperada de victoria, y que tras el partido la puntuación se corrige en proporción a la sorpresa.
 
@@ -207,7 +207,7 @@ Un ejemplo breve: con 1600 frente a 1500 puntos, la probabilidad esperada del fa
 
 Lo que cuesta es entender qué mide realmente la cifra: es una estimación relativa, que depende del grupo de rivales y no de una escala absoluta. Conecta con la clase de Elo como sistema de rating, con la de Glickman, y con la regresión logística de B25.
 
-### B39-C15 — Glickman
+### B39-C08 — Glickman
 
 La pregunta es cuánto podemos fiarnos de una puntuación de fuerza. Glickman se asocia con el sistema Glicko, que añade a cada puntuación una medida de su incertidumbre. La idea central es que una cifra de rating sin margen de error engaña: un jugador que no compite hace meses es menos conocido que uno que juega cada semana, aunque ambos tengan la misma puntuación.
 
@@ -215,7 +215,7 @@ Un ejemplo breve: dos jugadores con 1600 puntos no son iguales si de uno sabemos
 
 Lo que cuesta es pasar de pensar en un número a pensar en una distribución. Conecta con Elo, con la clase de Glicko y estimación de incertidumbre, y con la idea de intervalo de los bloques de inferencia anteriores.
 
-### B39-C17 — Ziemba
+### B39-C09 — Ziemba
 
 Esta clase se pregunta qué ocurre cuando se mira el mercado de apuestas con las herramientas de las finanzas. Ziemba es el nombre asociado con trabajos sobre mercados de carreras y sobre gestión de capital con riesgo. La idea central es que los precios de un mercado de apuestas pueden estudiarse como precios de activos: ¿reflejan bien la información?, ¿hay sesgos sistemáticos?
 
@@ -223,7 +223,7 @@ Un ejemplo breve: si las cuotas implícitas de todos los participantes de una ca
 
 Lo que cuesta es separar el análisis del mercado de la tentación de explotar sus supuestos errores. Esta clase no entra en cuánto apostar. Conecta con mercados eficientes, con Ziemba y finanzas de mercados, y con el bloque de finanzas del programa.
 
-### B39-C19 — Mercados eficientes
+### B39-C10 — Mercados eficientes
 
 La pregunta es si el precio de un mercado ya contiene toda la información disponible. La idea central es la hipótesis de eficiencia, que admite grados: en su versión débil, los precios incorporan la información de los precios pasados; en versiones más fuertes, incorporan información pública o incluso privada. Que se cumpla o no es una cuestión empírica y depende del mercado y de la época.
 
@@ -231,7 +231,7 @@ Un ejemplo breve: si un modelo público supera al mercado durante un tiempo, la 
 
 Lo que cuesta es entender que «eficiente» no significa «perfecto», sino «difícil de superar de forma sistemática tras descontar costos». Conecta con Ziemba, con la clase de estudios contradictorios y con la de validación prospectiva.
 
-### B39-C21 — Benter y su publicación original
+### B39-C11 — Benter y su publicación original
 
 Esta clase pide leer despacio una fuente primaria. La pregunta es qué dice exactamente el texto original y qué se le ha añadido después en resúmenes y comentarios. La idea central es la lectura por capas: primero lo que el autor afirma, luego los datos que presenta, luego lo que deja sin demostrar.
 
@@ -239,7 +239,7 @@ Un ejemplo breve: un artículo puede describir un modelo con detalle y mostrar b
 
 Lo que cuesta es leer sin dejarse llevar por la reputación del autor. Conecta con la clase de Benter, con la de Woods y límites de evidencia pública y con las fuentes del programa.
 
-### B39-C22 — Bolton y Chapman: comparación de modelos
+### B39-C12 — Bolton y Chapman: comparación de modelos
 
 La pregunta es cómo comparar con justicia dos modelos de carreras. La idea central es que la comparación debe hacerse sobre los mismos datos, con la misma partición temporal y con una medida de calidad elegida de antemano. Si cada modelo se mide con un criterio distinto, la comparación no significa nada.
 
@@ -247,7 +247,7 @@ Un ejemplo breve: dos modelos dan probabilidades distintas a cinco carreras. Con
 
 Lo que cuesta es aceptar que «mejor» depende del criterio. Conecta con Bolton, con Chapman, con la validación retrospectiva frente a prospectiva y con las medidas de calibración.
 
-### B39-C23 — Woods y límites de evidencia pública
+### B39-C13 — Woods y límites de evidencia pública
 
 La pregunta es hasta dónde se puede llegar con evidencia pública incompleta. La idea central es graduar la confianza: lo documentado, lo plausible, lo conjeturable y lo desconocido. Cada afirmación recibe una etiqueta, y las conclusiones se redactan con el nivel de seguridad que esas etiquetas permiten.
 
@@ -255,7 +255,7 @@ Un ejemplo breve: «existe un modelo» puede estar documentado; «el modelo gana
 
 Lo que cuesta es redactar con prudencia sin caer en el escepticismo vacío. Dudar no es negar. Conecta con la clase de Woods, con la de estudios de eficiencia y con la de investigadores contemporáneos.
 
-### B39-C24 — Modelos de rango y orden
+### B39-C14 — Modelos de rango y orden
 
 La pregunta es qué hacer cuando no interesa solo quién gana, sino el orden completo de llegada. La idea central es que, a partir de las probabilidades de ganar, se pueden construir las de quedar segundo, tercero y así sucesivamente, suponiendo una regla de elección secuencial. Es la lógica de los modelos de orden, de los que existen varias variantes.
 
@@ -263,7 +263,7 @@ Un ejemplo breve: con las probabilidades de victoria 0,405, 0,272, 0,201 y 0,122
 
 Lo que cuesta es notar que esa regla es un supuesto, no una verdad, y que puede fallar en los puestos bajos. Conecta con Bolton, con Chapman y con la validación de pronósticos.
 
-### B39-C25 — Dixon-Coles y corrección de resultados bajos
+### B39-C15 — Dixon-Coles y corrección de resultados bajos
 
 La pregunta es por qué el modelo simple de goles falla con los marcadores más bajos. La idea central es que el empate a cero, el empate a uno y las victorias por uno a cero aparecen con frecuencias algo distintas de las que predice la distribución de Poisson independiente. El modelo añade un factor de corrección, controlado por un parámetro llamado rho, para esos cuatro marcadores.
 
@@ -271,7 +271,7 @@ Un ejemplo breve: con medias de 1,5 y 1,1 goles y rho igual a menos 0,1, el empa
 
 Lo que cuesta es entender que el parámetro se estima con datos y que su valor depende de la liga y del periodo. Conecta con Dixon, con Coles y con la validación.
 
-### B39-C26 — Elo como sistema de rating
+### B39-C16 — Elo como sistema de rating
 
 La pregunta es qué propiedades tiene un sistema de puntuación por actualización y qué decisiones de diseño esconde. La idea central es que la regla de actualización tiene un parámetro de velocidad, la letra K, que fija cuánto se mueve la puntuación tras cada partido. Un K alto reacciona rápido pero es nervioso; un K bajo es estable pero lento.
 
@@ -279,7 +279,7 @@ Un ejemplo breve: con K igual a 20, un favorito de 1600 que gana a uno de 1500 g
 
 Lo que cuesta es decidir el K y tratar con jugadores nuevos, sin historial. Conecta con la clase de Elo, con la de Glicko y con la de transferencia a clasificaciones no comerciales.
 
-### B39-C27 — Glicko y estimación de incertidumbre
+### B39-C17 — Glicko y estimación de incertidumbre
 
 La pregunta es cómo se propaga la incertidumbre de la puntuación a la predicción. La idea central es que, cuando el rival es poco conocido, su puntuación pesa menos y la probabilidad esperada se acerca a medio. Se logra con un factor reductor que depende de la desviación de la valoración.
 
@@ -287,7 +287,7 @@ Un ejemplo breve: con 1600 frente a 1500, la probabilidad esperada es 0,640 si n
 
 Lo que cuesta es relacionar este factor con una idea probabilística y no verlo como un truco. Conecta con Glickman, con Elo y con los intervalos de bloques de inferencia.
 
-### B39-C28 — Ziemba y finanzas de mercados
+### B39-C18 — Ziemba y finanzas de mercados
 
 La pregunta es qué se gana y qué se pierde al tratar un mercado de apuestas como un mercado financiero. La idea central es la analogía de los activos: cada resultado posible es como un activo que paga si ocurre algo. La analogía ilumina, pero tiene límites, porque los mercados de apuestas son cerrados, de suma negativa tras el margen y con información muy particular.
 
@@ -295,7 +295,7 @@ Un ejemplo breve: tres cuotas de 2,50, 3,40 y 3,10 implican probabilidades que s
 
 Lo que cuesta es no confundir el estudio con una receta. Conecta con Ziemba, con mercados eficientes y con el estudio de riesgo de bloques anteriores.
 
-### B39-C29 — Investigadores de predicción deportiva contemporánea
+### B39-C19 — Investigadores de predicción deportiva contemporánea
 
 La pregunta es qué cambió con los datos modernos, el aprendizaje automático y la investigación abierta. La idea central es que hoy hay más datos y más potencia de cálculo, pero también más posibilidades de autoengaño, porque se pueden probar miles de modelos hasta que uno parezca bueno por casualidad.
 
@@ -303,7 +303,7 @@ Un ejemplo breve: si se prueban cien modelos inútiles sobre los mismos datos, u
 
 Lo que cuesta es distinguir un avance real de una mejora de laboratorio. Esta clase no afirma nombres concretos; indica cómo identificar fuentes serias. Conecta con validación prospectiva y con las bases de datos deportivas.
 
-### B39-C30 — Historia de bases de datos deportivas
+### B39-C20 — Historia de bases de datos deportivas
 
 La pregunta es cómo se registran los resultados y por qué eso condiciona lo que se puede investigar. La idea central es que todo dato nace de decisiones de registro: qué se anota, quién lo anota y con qué criterio. Una base mal documentada puede inducir conclusiones falsas sin que nadie lo note.
 
@@ -311,7 +311,7 @@ Un ejemplo breve: si un registro histórico anota solo carreras de ciertas categ
 
 Lo que cuesta es investigar el origen de los datos, que suele ser aburrido y decisivo. Los detalles históricos concretos deben verificarse con fuente primaria. Conecta con las clases de Benter, de Elo y de contemporáneos.
 
-### B39-C31 — Estudios de eficiencia y resultados contradictorios
+### B39-C21 — Estudios de eficiencia y resultados contradictorios
 
 La pregunta es por qué distintos estudios sobre la eficiencia de los mercados de apuestas llegan a conclusiones diferentes. La idea central es que las diferencias suelen venir de los datos, el periodo, la definición de ganancia, la inclusión de costos y el método de prueba, más que de que unos tengan razón y otros no.
 
@@ -319,7 +319,7 @@ Un ejemplo breve: un estudio puede encontrar una ventaja antes de costos, y otro
 
 Lo que cuesta es comparar estudios sin tomar partido. Conecta con mercados eficientes, con Woods y con la validación.
 
-### B39-C32 — Validación retrospectiva frente a prospectiva
+### B39-C22 — Validación retrospectiva frente a prospectiva
 
 La pregunta es cómo se prueba de verdad un modelo. La idea central es la que muestra la segunda figura: ajustar y medir sobre los mismos datos infla el resultado; reservar datos mejora la prueba; registrar predicciones antes de que ocurran los resultados es lo más exigente. Entre medias hay filtraciones sutiles, como usar información que no estaba disponible en la fecha del pronóstico.
 
@@ -327,7 +327,7 @@ Un ejemplo breve: un modelo con muy buena medida cuadrática sobre lo ya visto y
 
 Lo que cuesta es mantener la disciplina de no mirar los datos reservados hasta el final. Conecta con todas las clases anteriores.
 
-### B39-C33 — Transferencia a clasificación y pronósticos no comerciales
+### B39-C23 — Transferencia a clasificación y pronósticos no comerciales
 
 La pregunta es qué de todo esto sirve fuera de las apuestas. La idea central es que los sistemas de rating, los modelos de conteo y la evaluación de pronósticos se aplican a clasificaciones, a competiciones y a previsiones de demanda o de ocupación, sin ninguna relación con apostar.
 

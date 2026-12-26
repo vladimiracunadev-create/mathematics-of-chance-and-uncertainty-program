@@ -113,7 +113,7 @@ La primera figura es un mapa visual de las veinticinco clases, ordenadas tal com
 
 ![Mapa de las veinticinco clases del bloque en cinco etapas](../../assets/diagrams/B47/01-mapa-de-clases.svg)
 
-Una advertencia sobre la numeración. Los identificadores del núcleo avanzan de dos en dos (C01, C03, C05 y así hasta C19), mientras que los de la profundización van de uno en uno (C21 a C35). Es un detalle heredado de la numeración del programa y no indica dificultad. Lo que manda es la secuencia de estudio, la misma que sigue el mapa.
+Las clases se numeran de forma consecutiva, de C01 a C25, en el mismo orden en que se estudian.
 
 La segunda figura es un gráfico de barras. Reparte las 2.598.960 manos posibles de cinco cartas según su patrón de rangos: cinco rangos distintos, una pareja, doble pareja, trío, full y póker.
 
@@ -129,30 +129,30 @@ Antes de seguir, conviene fijar un vocabulario mínimo que usaremos sin parar. U
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
 | [B47-C01 — Barajas](B47-C01.md) | 📝 ficha (por desarrollar) | B17, B19, B64 |
-| [B47-C03 — Muestreo sin reemplazo](B47-C03.md) | 📝 ficha (por desarrollar) | B17, B19, B64 |
-| [B47-C05 — Blackjack](B47-C05.md) | 📝 ficha (por desarrollar) | B17, B19, B64 |
-| [B47-C07 — Baccarat](B47-C07.md) | 📝 ficha (por desarrollar) | B17, B19, B64 |
-| [B47-C09 — Póker](B47-C09.md) | 📝 ficha (por desarrollar) | B17, B19, B64 |
-| [B47-C11 — Información imperfecta](B47-C11.md) | 📝 ficha (por desarrollar) | B17, B19, B64 |
-| [B47-C13 — Equilibrios](B47-C13.md) | 📝 ficha (por desarrollar) | B17, B19, B64 |
-| [B47-C15 — Reglas de mesa](B47-C15.md) | 📝 ficha (por desarrollar) | B17, B19, B64 |
-| [B47-C17 — Auditoría de barajas](B47-C17.md) | 📝 ficha (por desarrollar) | B17, B19, B64 |
-| [B47-C19 — Simulación educativa](B47-C19.md) | 📝 ficha (por desarrollar) | B17, B19, B64 |
-| [B47-C21 — Distribución de manos de cinco cartas](B47-C21.md) | 📝 ficha (por desarrollar) | B17, B19, B64 |
-| [B47-C22 — Combinatoria de barajas múltiples](B47-C22.md) | 📝 ficha (por desarrollar) | B17, B19, B64 |
-| [B47-C23 — Dependencia entre extracciones](B47-C23.md) | 📝 ficha (por desarrollar) | B17, B19, B64 |
-| [B47-C24 — Probabilidad condicional y actualización de estados](B47-C24.md) | 📝 ficha (por desarrollar) | B17, B19, B64 |
-| [B47-C25 — Blackjack como proceso finito abstracto](B47-C25.md) | 📝 ficha (por desarrollar) | B17, B19, B64 |
-| [B47-C26 — Baccarat y variantes reglamentarias](B47-C26.md) | 📝 ficha (por desarrollar) | B17, B19, B64 |
-| [B47-C27 — Póker como juego de información imperfecta](B47-C27.md) | 📝 ficha (por desarrollar) | B17, B19, B64 |
-| [B47-C28 — Equidad y distribución de resultados](B47-C28.md) | 📝 ficha (por desarrollar) | B17, B19, B64 |
-| [B47-C29 — Mezcla de barajas y uniformidad](B47-C29.md) | 📝 ficha (por desarrollar) | B17, B19, B64 |
-| [B47-C30 — Pruebas de integridad de mezclado](B47-C30.md) | 📝 ficha (por desarrollar) | B17, B19, B64 |
-| [B47-C31 — Auditoría de reglas de pagos](B47-C31.md) | 📝 ficha (por desarrollar) | B17, B19, B64 |
-| [B47-C32 — Teoría de decisiones sin dinero real](B47-C32.md) | 📝 ficha (por desarrollar) | B17, B19, B64 |
-| [B47-C33 — Sesgos cognitivos en cartas](B47-C33.md) | 📝 ficha (por desarrollar) | B17, B19, B64 |
-| [B47-C34 — Comparación de simulaciones y cálculo exacto](B47-C34.md) | 📝 ficha (por desarrollar) | B17, B19, B64 |
-| [B47-C35 — Límites de generalización entre reglas](B47-C35.md) | 📝 ficha (por desarrollar) | B17, B19, B64 |
+| [B47-C02 — Muestreo sin reemplazo](B47-C02.md) | 📝 ficha (por desarrollar) | B17, B19, B64 |
+| [B47-C03 — Blackjack](B47-C03.md) | 📝 ficha (por desarrollar) | B17, B19, B64 |
+| [B47-C04 — Baccarat](B47-C04.md) | 📝 ficha (por desarrollar) | B17, B19, B64 |
+| [B47-C05 — Póker](B47-C05.md) | 📝 ficha (por desarrollar) | B17, B19, B64 |
+| [B47-C06 — Información imperfecta](B47-C06.md) | 📝 ficha (por desarrollar) | B17, B19, B64 |
+| [B47-C07 — Equilibrios](B47-C07.md) | 📝 ficha (por desarrollar) | B17, B19, B64 |
+| [B47-C08 — Reglas de mesa](B47-C08.md) | 📝 ficha (por desarrollar) | B17, B19, B64 |
+| [B47-C09 — Auditoría de barajas](B47-C09.md) | 📝 ficha (por desarrollar) | B17, B19, B64 |
+| [B47-C10 — Simulación educativa](B47-C10.md) | 📝 ficha (por desarrollar) | B17, B19, B64 |
+| [B47-C11 — Distribución de manos de cinco cartas](B47-C11.md) | 📝 ficha (por desarrollar) | B17, B19, B64 |
+| [B47-C12 — Combinatoria de barajas múltiples](B47-C12.md) | 📝 ficha (por desarrollar) | B17, B19, B64 |
+| [B47-C13 — Dependencia entre extracciones](B47-C13.md) | 📝 ficha (por desarrollar) | B17, B19, B64 |
+| [B47-C14 — Probabilidad condicional y actualización de estados](B47-C14.md) | 📝 ficha (por desarrollar) | B17, B19, B64 |
+| [B47-C15 — Blackjack como proceso finito abstracto](B47-C15.md) | 📝 ficha (por desarrollar) | B17, B19, B64 |
+| [B47-C16 — Baccarat y variantes reglamentarias](B47-C16.md) | 📝 ficha (por desarrollar) | B17, B19, B64 |
+| [B47-C17 — Póker como juego de información imperfecta](B47-C17.md) | 📝 ficha (por desarrollar) | B17, B19, B64 |
+| [B47-C18 — Equidad y distribución de resultados](B47-C18.md) | 📝 ficha (por desarrollar) | B17, B19, B64 |
+| [B47-C19 — Mezcla de barajas y uniformidad](B47-C19.md) | 📝 ficha (por desarrollar) | B17, B19, B64 |
+| [B47-C20 — Pruebas de integridad de mezclado](B47-C20.md) | 📝 ficha (por desarrollar) | B17, B19, B64 |
+| [B47-C21 — Auditoría de reglas de pagos](B47-C21.md) | 📝 ficha (por desarrollar) | B17, B19, B64 |
+| [B47-C22 — Teoría de decisiones sin dinero real](B47-C22.md) | 📝 ficha (por desarrollar) | B17, B19, B64 |
+| [B47-C23 — Sesgos cognitivos en cartas](B47-C23.md) | 📝 ficha (por desarrollar) | B17, B19, B64 |
+| [B47-C24 — Comparación de simulaciones y cálculo exacto](B47-C24.md) | 📝 ficha (por desarrollar) | B17, B19, B64 |
+| [B47-C25 — Límites de generalización entre reglas](B47-C25.md) | 📝 ficha (por desarrollar) | B17, B19, B64 |
 <!-- clases:fin -->
 
 ## Clase por clase
@@ -161,103 +161,103 @@ Cada ficha describe lo que se estudia en la clase: la pregunta que responde, la 
 
 ### B47-C01 — Barajas
 
-La pregunta es qué es exactamente una baraja y cuántos órdenes distintos admite. Una baraja francesa tiene cincuenta y dos cartas, todas distintas, y se puede ordenar de $52!$ maneras. El símbolo $52!$ se lee «cincuenta y dos factorial» y es el producto $52 \times 51 \times \dots \times 1$. Vale aproximadamente $8{,}07 \times 10^{67}$, una cifra con sesenta y ocho dígitos. Es tan grande que, en la práctica, cada mezcla bien hecha produce un orden que nunca había existido antes en la historia. La clase enseña a describir una carta por su rango y su palo, a tratar el mazo como una lista ordenada y a distinguir «mano» de «orden». Lo que suele costar es aceptar que dos mazos pueden tener las mismas cartas y ser objetos distintos. Conecta con el muestreo sin reemplazo (C03) y, mucho más tarde, con la mezcla y la uniformidad (C29).
+La pregunta es qué es exactamente una baraja y cuántos órdenes distintos admite. Una baraja francesa tiene cincuenta y dos cartas, todas distintas, y se puede ordenar de $52!$ maneras. El símbolo $52!$ se lee «cincuenta y dos factorial» y es el producto $52 \times 51 \times \dots \times 1$. Vale aproximadamente $8{,}07 \times 10^{67}$, una cifra con sesenta y ocho dígitos. Es tan grande que, en la práctica, cada mezcla bien hecha produce un orden que nunca había existido antes en la historia. La clase enseña a describir una carta por su rango y su palo, a tratar el mazo como una lista ordenada y a distinguir «mano» de «orden». Lo que suele costar es aceptar que dos mazos pueden tener las mismas cartas y ser objetos distintos. Conecta con el muestreo sin reemplazo (C02) y, mucho más tarde, con la mezcla y la uniformidad (C19).
 
-### B47-C03 — Muestreo sin reemplazo
+### B47-C02 — Muestreo sin reemplazo
 
-La pregunta es qué pasa con las probabilidades cuando una carta que sale no vuelve al mazo. Tomar cartas sin devolverlas se llama muestreo sin reemplazo. La probabilidad de sacar dos ases seguidos no es $(4/52)^2$, sino $\frac{4}{52}\cdot\frac{3}{51}$, que es $1/221$. Fíjate en que el segundo factor cambió: ya no hay cuatro ases entre cincuenta y dos cartas, sino tres entre cincuenta y una. La clase compara este caso con el muestreo con reemplazo, donde la carta se devuelve y todo se simplifica. Lo que cuesta es la tentación de multiplicar siempre las mismas fracciones. Conecta con la dependencia entre extracciones (C23) y, a través de B17, con la probabilidad condicional.
+La pregunta es qué pasa con las probabilidades cuando una carta que sale no vuelve al mazo. Tomar cartas sin devolverlas se llama muestreo sin reemplazo. La probabilidad de sacar dos ases seguidos no es $(4/52)^2$, sino $\frac{4}{52}\cdot\frac{3}{51}$, que es $1/221$. Fíjate en que el segundo factor cambió: ya no hay cuatro ases entre cincuenta y dos cartas, sino tres entre cincuenta y una. La clase compara este caso con el muestreo con reemplazo, donde la carta se devuelve y todo se simplifica. Lo que cuesta es la tentación de multiplicar siempre las mismas fracciones. Conecta con la dependencia entre extracciones (C13) y, a través de B17, con la probabilidad condicional.
 
-### B47-C05 — Blackjack
+### B47-C03 — Blackjack
 
-La pregunta es cómo se describe un juego de cartas con reglas fijas de valores y de decisión. En el blackjack, cada carta numérica vale su número, las figuras valen diez y el as vale uno u once según convenga. El objetivo abstracto es acercarse a veintiuno sin pasarse. La clase presenta el juego como un modelo: estados (la suma y si hay un as flexible), acciones (pedir otra carta o plantarse) y resultados. Un ejemplo básico es la probabilidad de que las dos primeras cartas sean un as y una carta de valor diez, que con una baraja vale $32/663$, casi un 4,83 %. Lo que cuesta es separar el cálculo del modelo de cualquier idea de «jugada ganadora». Conecta con C25 y con las barajas múltiples (C22).
+La pregunta es cómo se describe un juego de cartas con reglas fijas de valores y de decisión. En el blackjack, cada carta numérica vale su número, las figuras valen diez y el as vale uno u once según convenga. El objetivo abstracto es acercarse a veintiuno sin pasarse. La clase presenta el juego como un modelo: estados (la suma y si hay un as flexible), acciones (pedir otra carta o plantarse) y resultados. Un ejemplo básico es la probabilidad de que las dos primeras cartas sean un as y una carta de valor diez, que con una baraja vale $32/663$, casi un 4,83 %. Lo que cuesta es separar el cálculo del modelo de cualquier idea de «jugada ganadora». Conecta con C15 y con las barajas múltiples (C12).
 
-### B47-C07 — Baccarat
+### B47-C04 — Baccarat
 
-La pregunta es cómo funciona un juego cuyos valores se reducen módulo diez. En el baccarat, las cartas del diez al rey cuentan cero, el as cuenta uno, y el total de una mano es el resto de dividir la suma entre diez. La clase estudia cómo se reparten esos totales. Con una baraja y dos cartas, el total nueve aparece con probabilidad $256/2652$, algo más de un 9,6 %. Las reglas para pedir una tercera carta existen y varían según la mesa; esta clase solo explica su estructura, sin fijar una versión como universal. Lo que cuesta es entender la aritmética módulo diez. Conecta con C26, sobre variantes reglamentarias, y con las reglas de mesa (C15).
+La pregunta es cómo funciona un juego cuyos valores se reducen módulo diez. En el baccarat, las cartas del diez al rey cuentan cero, el as cuenta uno, y el total de una mano es el resto de dividir la suma entre diez. La clase estudia cómo se reparten esos totales. Con una baraja y dos cartas, el total nueve aparece con probabilidad $256/2652$, algo más de un 9,6 %. Las reglas para pedir una tercera carta existen y varían según la mesa; esta clase solo explica su estructura, sin fijar una versión como universal. Lo que cuesta es entender la aritmética módulo diez. Conecta con C16, sobre variantes reglamentarias, y con las reglas de mesa (C08).
 
-### B47-C09 — Póker
+### B47-C05 — Póker
 
-La pregunta es cómo se clasifican y se cuentan las manos en un juego donde importan las combinaciones. Se estudian las categorías clásicas: carta alta, pareja, doble pareja, trío, escalera, color, full, póker y escalera de color. El ejemplo central es contar cuántas de las 2.598.960 manos de cinco cartas son un póker: 624. Se calcula eligiendo el rango de las cuatro cartas iguales (13 formas) y la quinta carta (48 formas). La clase insiste en que contar es un método, no un truco. Lo que cuesta es no contar dos veces una misma mano. Conecta con C21, la distribución completa, y con la información imperfecta (C11).
+La pregunta es cómo se clasifican y se cuentan las manos en un juego donde importan las combinaciones. Se estudian las categorías clásicas: carta alta, pareja, doble pareja, trío, escalera, color, full, póker y escalera de color. El ejemplo central es contar cuántas de las 2.598.960 manos de cinco cartas son un póker: 624. Se calcula eligiendo el rango de las cuatro cartas iguales (13 formas) y la quinta carta (48 formas). La clase insiste en que contar es un método, no un truco. Lo que cuesta es no contar dos veces una misma mano. Conecta con C11, la distribución completa, y con la información imperfecta (C06).
 
-### B47-C11 — Información imperfecta
+### B47-C06 — Información imperfecta
 
-La pregunta es qué cambia cuando los jugadores no ven las mismas cartas. Un juego de información perfecta, como el ajedrez, muestra todo a todos. En un juego de cartas, cada jugador conoce las suyas y desconoce las ajenas. La clase presenta la idea de información privada y de conjunto de información: todas las situaciones que, desde tu punto de vista, no se distinguen entre sí. Un ejemplo ficticio: ves cinco cartas de una baraja de cincuenta y dos; quedan cuarenta y siete desconocidas, y de ellas nueve completan un cierto color. La probabilidad de que la siguiente carta sea una de esas nueve es $9/47$, cerca del 19,1 %. Lo que cuesta es distinguir lo que sabes de lo que sabe el otro. Conecta con B64, con C13 y con C27.
+La pregunta es qué cambia cuando los jugadores no ven las mismas cartas. Un juego de información perfecta, como el ajedrez, muestra todo a todos. En un juego de cartas, cada jugador conoce las suyas y desconoce las ajenas. La clase presenta la idea de información privada y de conjunto de información: todas las situaciones que, desde tu punto de vista, no se distinguen entre sí. Un ejemplo ficticio: ves cinco cartas de una baraja de cincuenta y dos; quedan cuarenta y siete desconocidas, y de ellas nueve completan un cierto color. La probabilidad de que la siguiente carta sea una de esas nueve es $9/47$, cerca del 19,1 %. Lo que cuesta es distinguir lo que sabes de lo que sabe el otro. Conecta con B64, con C07 y con C17.
 
-### B47-C13 — Equilibrios
+### B47-C07 — Equilibrios
 
-La pregunta es qué significa «jugar bien» cuando el otro también decide. Un equilibrio es un par de estrategias, una por jugador, tales que nadie gana cambiando solo la suya. La clase usa juegos pequeños y ficticios de dos jugadores con una carta alta y una baja, y fichas sin valor. Enseña a ver por qué a veces conviene mezclar las acciones al azar: si tu comportamiento fuera previsible, el rival lo aprovecharía. Lo que cuesta es entender que una estrategia mixta no es indecisión, sino protección. Conecta con el equilibrio de B64 y con el póker de información imperfecta (C27).
+La pregunta es qué significa «jugar bien» cuando el otro también decide. Un equilibrio es un par de estrategias, una por jugador, tales que nadie gana cambiando solo la suya. La clase usa juegos pequeños y ficticios de dos jugadores con una carta alta y una baja, y fichas sin valor. Enseña a ver por qué a veces conviene mezclar las acciones al azar: si tu comportamiento fuera previsible, el rival lo aprovecharía. Lo que cuesta es entender que una estrategia mixta no es indecisión, sino protección. Conecta con el equilibrio de B64 y con el póker de información imperfecta (C17).
 
-### B47-C15 — Reglas de mesa
+### B47-C08 — Reglas de mesa
 
-La pregunta es por qué dos mesas con la misma baraja pueden ser juegos distintos. Cambiar el número de mazos, la regla de la tercera carta o la forma de pagar altera todo el análisis. La clase enseña a leer un reglamento como se lee un enunciado de problema: qué está fijado, qué es opcional, qué queda a decisión del jugador. Un ejemplo es comparar la probabilidad de un par de ases en un mazo y en ocho, que pasa de $1/221$ a $31/5395$, como muestran los ejemplos guiados. Lo que cuesta es no dar por válida una regla recordada. Conecta con C22, C26 y C31.
+La pregunta es por qué dos mesas con la misma baraja pueden ser juegos distintos. Cambiar el número de mazos, la regla de la tercera carta o la forma de pagar altera todo el análisis. La clase enseña a leer un reglamento como se lee un enunciado de problema: qué está fijado, qué es opcional, qué queda a decisión del jugador. Un ejemplo es comparar la probabilidad de un par de ases en un mazo y en ocho, que pasa de $1/221$ a $31/5395$, como muestran los ejemplos guiados. Lo que cuesta es no dar por válida una regla recordada. Conecta con C12, C16 y C21.
 
-### B47-C17 — Auditoría de barajas
+### B47-C09 — Auditoría de barajas
 
-La pregunta es cómo se comprueba que un mazo es el que dice ser. La clase enseña tareas prácticas y sencillas: verificar que están las cincuenta y dos cartas, que no hay repetidas y que la composición coincide con lo anunciado. Es una auditoría de contenido, no de orden. Un ejemplo ficticio: si en un mazo faltan dos ases, las probabilidades de todo cambian, aunque el reparto parezca normal. Lo que cuesta es pensar en el proceso de revisión como algo reproducible y documentado. Conecta con las pruebas de integridad de mezclado (C30) y con la auditoría de pagos (C31).
+La pregunta es cómo se comprueba que un mazo es el que dice ser. La clase enseña tareas prácticas y sencillas: verificar que están las cincuenta y dos cartas, que no hay repetidas y que la composición coincide con lo anunciado. Es una auditoría de contenido, no de orden. Un ejemplo ficticio: si en un mazo faltan dos ases, las probabilidades de todo cambian, aunque el reparto parezca normal. Lo que cuesta es pensar en el proceso de revisión como algo reproducible y documentado. Conecta con las pruebas de integridad de mezclado (C20) y con la auditoría de pagos (C21).
 
-### B47-C19 — Simulación educativa
+### B47-C10 — Simulación educativa
 
-La pregunta es qué enseña simular un reparto y qué no. Simular es repetir muchas veces un experimento aleatorio en el ordenador y contar cuántas veces ocurre un suceso. La frecuencia observada se aproxima a la probabilidad, con un error que baja lento al aumentar las repeticiones. En los ejemplos guiados, doscientas mil manos simuladas dan una pareja en un 42,2 % de los casos, frente al valor exacto 42,26 %. Lo que cuesta es interpretar la diferencia sin ver magia ni fallo. La clase insiste en fijar una semilla para reproducir el resultado. Conecta con C34, que compara simulación y cálculo exacto, y con B01 por la exactitud numérica.
+La pregunta es qué enseña simular un reparto y qué no. Simular es repetir muchas veces un experimento aleatorio en el ordenador y contar cuántas veces ocurre un suceso. La frecuencia observada se aproxima a la probabilidad, con un error que baja lento al aumentar las repeticiones. En los ejemplos guiados, doscientas mil manos simuladas dan una pareja en un 42,2 % de los casos, frente al valor exacto 42,26 %. Lo que cuesta es interpretar la diferencia sin ver magia ni fallo. La clase insiste en fijar una semilla para reproducir el resultado. Conecta con C24, que compara simulación y cálculo exacto, y con B01 por la exactitud numérica.
 
-### B47-C21 — Distribución de manos de cinco cartas
+### B47-C11 — Distribución de manos de cinco cartas
 
-La pregunta es cómo se reparten las 2.598.960 manos de cinco cartas entre las categorías. La clase obtiene la distribución completa contando con combinaciones y comprueba que los recuentos suman el total. Por ejemplo, una pareja ocupa 1.098.240 manos, un 42,26 %, y una doble pareja 123.552, un 4,75 %. Se aprende a organizar el conteo en tres pasos: elegir los rangos, elegir los palos y elegir las cartas sueltas. Lo que cuesta es la disciplina para no repetir casos. Conecta con el póker (C09), con C28 sobre equidad y con la simulación (C19).
+La pregunta es cómo se reparten las 2.598.960 manos de cinco cartas entre las categorías. La clase obtiene la distribución completa contando con combinaciones y comprueba que los recuentos suman el total. Por ejemplo, una pareja ocupa 1.098.240 manos, un 42,26 %, y una doble pareja 123.552, un 4,75 %. Se aprende a organizar el conteo en tres pasos: elegir los rangos, elegir los palos y elegir las cartas sueltas. Lo que cuesta es la disciplina para no repetir casos. Conecta con el póker (C05), con C18 sobre equidad y con la simulación (C10).
 
-### B47-C22 — Combinatoria de barajas múltiples
+### B47-C12 — Combinatoria de barajas múltiples
 
-La pregunta es qué cambia al usar varias barajas mezcladas en un mismo mazo. Con ocho barajas hay cuatrocientas dieciséis cartas, cada una repetida ocho veces, y dejan de existir manos imposibles, como cinco ases. La clase compara los recuentos y las probabilidades con los de una baraja. Un ejemplo claro: la probabilidad de recibir un as y una carta de valor diez pasa de $32/663$ a $256/5395$, aproximadamente un 4,83 % y un 4,75 %. Lo que cuesta es notar que más barajas acercan el modelo al de reemplazo, sin llegar a serlo. Conecta con C03, con C05 y con las reglas de mesa (C15).
+La pregunta es qué cambia al usar varias barajas mezcladas en un mismo mazo. Con ocho barajas hay cuatrocientas dieciséis cartas, cada una repetida ocho veces, y dejan de existir manos imposibles, como cinco ases. La clase compara los recuentos y las probabilidades con los de una baraja. Un ejemplo claro: la probabilidad de recibir un as y una carta de valor diez pasa de $32/663$ a $256/5395$, aproximadamente un 4,83 % y un 4,75 %. Lo que cuesta es notar que más barajas acercan el modelo al de reemplazo, sin llegar a serlo. Conecta con C02, con C03 y con las reglas de mesa (C08).
 
-### B47-C23 — Dependencia entre extracciones
+### B47-C13 — Dependencia entre extracciones
 
-La pregunta es cuándo dos cartas del mismo mazo son independientes y cuándo no. Dos sucesos son independientes si saber uno no cambia la probabilidad del otro. Aquí no lo son: la probabilidad de que la segunda carta sea un as es $4/52$ si no sabes nada de la primera, pero $3/51$ si la primera fue un as y $4/51$ si no lo fue. La clase muestra el sorprendente efecto de simetría: sin información, la segunda carta se comporta igual que la primera. Lo que cuesta es distinguir «dependiente» de «predecible». Conecta con B17 y con C24.
+La pregunta es cuándo dos cartas del mismo mazo son independientes y cuándo no. Dos sucesos son independientes si saber uno no cambia la probabilidad del otro. Aquí no lo son: la probabilidad de que la segunda carta sea un as es $4/52$ si no sabes nada de la primera, pero $3/51$ si la primera fue un as y $4/51$ si no lo fue. La clase muestra el sorprendente efecto de simetría: sin información, la segunda carta se comporta igual que la primera. Lo que cuesta es distinguir «dependiente» de «predecible». Conecta con B17 y con C14.
 
-### B47-C24 — Probabilidad condicional y actualización de estados
+### B47-C14 — Probabilidad condicional y actualización de estados
 
-La pregunta es cómo se recalculan las probabilidades a medida que se ven cartas. Se define un estado como lo que sabes sobre el mazo en un momento dado, y cada carta vista lo actualiza. La clase usa la regla $P(A \mid B) = P(A \cap B)/P(B)$ y el árbol de probabilidades. Ejemplo: tras ver los cuatro ases, la probabilidad de que la siguiente carta sea un as es cero. Lo que cuesta es mantener limpio el registro de lo que ya salió. Conecta con B17, con el blackjack abstracto (C25) y con el póker (C27).
+La pregunta es cómo se recalculan las probabilidades a medida que se ven cartas. Se define un estado como lo que sabes sobre el mazo en un momento dado, y cada carta vista lo actualiza. La clase usa la regla $P(A \mid B) = P(A \cap B)/P(B)$ y el árbol de probabilidades. Ejemplo: tras ver los cuatro ases, la probabilidad de que la siguiente carta sea un as es cero. Lo que cuesta es mantener limpio el registro de lo que ya salió. Conecta con B17, con el blackjack abstracto (C15) y con el póker (C17).
 
-### B47-C25 — Blackjack como proceso finito abstracto
+### B47-C15 — Blackjack como proceso finito abstracto
 
-La pregunta es cómo se convierte un juego de reglas en un modelo matemático completo. Un proceso finito tiene un conjunto limitado de estados, reglas de transición y estados finales. En el blackjack, el estado puede ser la suma actual y si hay un as que cuenta once; las transiciones dependen de la carta que sale. La clase estudia cómo calcular, para una regla fija como «pedir hasta llegar a diecisiete», la distribución de las sumas finales. No se busca ninguna jugada rentable, sino entender el modelo. Lo que cuesta es la contabilidad del as. Conecta con C05, C22 y C24.
+La pregunta es cómo se convierte un juego de reglas en un modelo matemático completo. Un proceso finito tiene un conjunto limitado de estados, reglas de transición y estados finales. En el blackjack, el estado puede ser la suma actual y si hay un as que cuenta once; las transiciones dependen de la carta que sale. La clase estudia cómo calcular, para una regla fija como «pedir hasta llegar a diecisiete», la distribución de las sumas finales. No se busca ninguna jugada rentable, sino entender el modelo. Lo que cuesta es la contabilidad del as. Conecta con C03, C12 y C14.
 
-### B47-C26 — Baccarat y variantes reglamentarias
+### B47-C16 — Baccarat y variantes reglamentarias
 
-La pregunta es cómo se compara un mismo juego bajo reglas ligeramente distintas. El baccarat existe en versiones que difieren en comisiones, en la regla de la tercera carta y en el número de mazos. La clase enseña un método: escribir cada variante como una tabla de reglas, calcular la misma magnitud en cada una y comparar. No se afirma qué variante se usa en qué lugar; eso debe verificarse con el reglamento vigente de cada mesa. Lo que cuesta es resistir la tentación de generalizar una cifra de una variante a otra. Conecta con C07, C15 y C35.
+La pregunta es cómo se compara un mismo juego bajo reglas ligeramente distintas. El baccarat existe en versiones que difieren en comisiones, en la regla de la tercera carta y en el número de mazos. La clase enseña un método: escribir cada variante como una tabla de reglas, calcular la misma magnitud en cada una y comparar. No se afirma qué variante se usa en qué lugar; eso debe verificarse con el reglamento vigente de cada mesa. Lo que cuesta es resistir la tentación de generalizar una cifra de una variante a otra. Conecta con C04, C08 y C25.
 
-### B47-C27 — Póker como juego de información imperfecta
+### B47-C17 — Póker como juego de información imperfecta
 
-La pregunta es cómo se modela un juego donde la información es privada y las apuestas, en fichas ficticias, revelan algo. Se introduce la idea de rango: el conjunto de manos que un jugador podría tener según cómo se comportó. La clase usa casos pequeños, con dos jugadores y pocas cartas, para calcular probabilidades condicionales dados los datos observados. Con las cartas visibles se calcula, por ejemplo, la probabilidad de completar un color en una o dos cartas: 19,1 % en una y 35,0 % en dos. Lo que cuesta es no confundir estimar con adivinar. Conecta con C11, C13 y C32.
+La pregunta es cómo se modela un juego donde la información es privada y las apuestas, en fichas ficticias, revelan algo. Se introduce la idea de rango: el conjunto de manos que un jugador podría tener según cómo se comportó. La clase usa casos pequeños, con dos jugadores y pocas cartas, para calcular probabilidades condicionales dados los datos observados. Con las cartas visibles se calcula, por ejemplo, la probabilidad de completar un color en una o dos cartas: 19,1 % en una y 35,0 % en dos. Lo que cuesta es no confundir estimar con adivinar. Conecta con C06, C07 y C22.
 
-### B47-C28 — Equidad y distribución de resultados
+### B47-C18 — Equidad y distribución de resultados
 
-La pregunta es cuándo se puede decir que un reparto es justo. Un reparto es equitativo si, antes de ver nada, todos los jugadores tienen la misma distribución de resultados posibles. No significa que todos ganen lo mismo en una partida; significa que nadie parte con ventaja por la posición o por el mazo. La clase distingue equidad de simetría y de igualdad de resultados. Ejemplo: en un reparto de cinco cartas, la probabilidad de recibir una pareja es la misma para el primer y para el último jugador de la mesa. Lo que cuesta es separar la equidad del proceso de la del resultado. Conecta con C21, C29 y C31.
+La pregunta es cuándo se puede decir que un reparto es justo. Un reparto es equitativo si, antes de ver nada, todos los jugadores tienen la misma distribución de resultados posibles. No significa que todos ganen lo mismo en una partida; significa que nadie parte con ventaja por la posición o por el mazo. La clase distingue equidad de simetría y de igualdad de resultados. Ejemplo: en un reparto de cinco cartas, la probabilidad de recibir una pareja es la misma para el primer y para el último jugador de la mesa. Lo que cuesta es separar la equidad del proceso de la del resultado. Conecta con C11, C19 y C21.
 
-### B47-C29 — Mezcla de barajas y uniformidad
+### B47-C19 — Mezcla de barajas y uniformidad
 
-La pregunta es qué es una mezcla buena. Una mezcla es uniforme si cada uno de los $52!$ órdenes es igualmente probable. La clase estudia mezclas imperfectas, como cortar o entrelazar, y algoritmos de mezcla informáticos. Ejemplo ilustrativo con tres cartas: un algoritmo defectuoso intercambia cada posición con otra elegida al azar entre las tres, y produce 27 caminos para solo 6 órdenes, de modo que no pueden repartirse por igual. Lo que cuesta es entender que «parecer aleatorio» no es «ser uniforme». Conecta con C01, C30 y B64 de modo indirecto.
+La pregunta es qué es una mezcla buena. Una mezcla es uniforme si cada uno de los $52!$ órdenes es igualmente probable. La clase estudia mezclas imperfectas, como cortar o entrelazar, y algoritmos de mezcla informáticos. Ejemplo ilustrativo con tres cartas: un algoritmo defectuoso intercambia cada posición con otra elegida al azar entre las tres, y produce 27 caminos para solo 6 órdenes, de modo que no pueden repartirse por igual. Lo que cuesta es entender que «parecer aleatorio» no es «ser uniforme». Conecta con C01, C20 y B64 de modo indirecto.
 
-### B47-C30 — Pruebas de integridad de mezclado
+### B47-C20 — Pruebas de integridad de mezclado
 
-La pregunta es cómo se detecta una mezcla defectuosa a partir de sus resultados. Se usan pruebas estadísticas sencillas: contar dónde cae una carta marcada, medir cuántas cartas permanecen en su posición o comparar frecuencias con las esperadas mediante la prueba de ji cuadrado, una medida de lo lejos que están las frecuencias observadas de las esperadas. La clase advierte que una prueba solo detecta ciertos defectos y que aprobar no demuestra uniformidad. Lo que cuesta es interpretar un valor de la prueba sin convertirlo en una sentencia. Conecta con C17, C29 y con la inferencia estadística de bloques anteriores.
+La pregunta es cómo se detecta una mezcla defectuosa a partir de sus resultados. Se usan pruebas estadísticas sencillas: contar dónde cae una carta marcada, medir cuántas cartas permanecen en su posición o comparar frecuencias con las esperadas mediante la prueba de ji cuadrado, una medida de lo lejos que están las frecuencias observadas de las esperadas. La clase advierte que una prueba solo detecta ciertos defectos y que aprobar no demuestra uniformidad. Lo que cuesta es interpretar un valor de la prueba sin convertirlo en una sentencia. Conecta con C09, C19 y con la inferencia estadística de bloques anteriores.
 
-### B47-C31 — Auditoría de reglas de pagos
+### B47-C21 — Auditoría de reglas de pagos
 
-La pregunta es cómo se examina una tabla de pagos como objeto matemático. Una tabla de pagos asigna un premio a cada resultado; combinada con las probabilidades, produce un valor esperado, que es el promedio a largo plazo. La clase enseña a calcularlo en juegos ficticios con fichas sin valor y a leer la regla de pago como un contrato: qué suceso exacto se paga y con qué condiciones. No se afirma ninguna cifra real de pagos; esas cifras dependen de cada jurisdicción y deben verificarse con fuente primaria. Lo que cuesta es detectar ambigüedades del texto. Conecta con C15, C26 y C32.
+La pregunta es cómo se examina una tabla de pagos como objeto matemático. Una tabla de pagos asigna un premio a cada resultado; combinada con las probabilidades, produce un valor esperado, que es el promedio a largo plazo. La clase enseña a calcularlo en juegos ficticios con fichas sin valor y a leer la regla de pago como un contrato: qué suceso exacto se paga y con qué condiciones. No se afirma ninguna cifra real de pagos; esas cifras dependen de cada jurisdicción y deben verificarse con fuente primaria. Lo que cuesta es detectar ambigüedades del texto. Conecta con C08, C16 y C22.
 
-### B47-C32 — Teoría de decisiones sin dinero real
+### B47-C22 — Teoría de decisiones sin dinero real
 
-La pregunta es cómo se razona cuando decides con incertidumbre, pero sin dinero en juego. Se usan puntos o fichas ficticias para comparar decisiones por su valor esperado y por su dispersión. La clase introduce la utilidad como medida subjetiva de lo que valen los resultados y explica por qué dos personas razonables pueden elegir distinto ante el mismo reparto. Ejemplo: elegir entre un punto seguro y una carta que da cero o dos con la misma probabilidad. Lo que cuesta es aceptar que maximizar el promedio no es la única forma racional de decidir. Conecta con B64, C13 y C33.
+La pregunta es cómo se razona cuando decides con incertidumbre, pero sin dinero en juego. Se usan puntos o fichas ficticias para comparar decisiones por su valor esperado y por su dispersión. La clase introduce la utilidad como medida subjetiva de lo que valen los resultados y explica por qué dos personas razonables pueden elegir distinto ante el mismo reparto. Ejemplo: elegir entre un punto seguro y una carta que da cero o dos con la misma probabilidad. Lo que cuesta es aceptar que maximizar el promedio no es la única forma racional de decidir. Conecta con B64, C07 y C23.
 
-### B47-C33 — Sesgos cognitivos en cartas
+### B47-C23 — Sesgos cognitivos en cartas
 
-La pregunta es qué errores de razonamiento provocan las cartas en las personas. Destacan la falacia del jugador, que cree que tras una racha el resultado contrario es más probable; la ilusión de control, que atribuye al propio gesto lo que decidió el azar; y la sensibilidad a la narrativa, que hace ver patrones en repartos aleatorios. La clase propone experimentos con simulación para comprobar cuán a menudo aparecen rachas largas por puro azar. Lo que cuesta es reconocer el propio sesgo. Conecta con C32 y con los bloques de psicología de la decisión.
+La pregunta es qué errores de razonamiento provocan las cartas en las personas. Destacan la falacia del jugador, que cree que tras una racha el resultado contrario es más probable; la ilusión de control, que atribuye al propio gesto lo que decidió el azar; y la sensibilidad a la narrativa, que hace ver patrones en repartos aleatorios. La clase propone experimentos con simulación para comprobar cuán a menudo aparecen rachas largas por puro azar. Lo que cuesta es reconocer el propio sesgo. Conecta con C22 y con los bloques de psicología de la decisión.
 
-### B47-C34 — Comparación de simulaciones y cálculo exacto
+### B47-C24 — Comparación de simulaciones y cálculo exacto
 
-La pregunta es cuándo fiarse de una simulación y cuándo exigir una fórmula. El cálculo exacto da el valor sin error, pero a veces es inabordable. La simulación siempre se puede hacer, pero lleva un error de muestreo, que baja con la raíz cuadrada del número de repeticiones. Con $n$ repeticiones y probabilidad $p$, el error típico es $\sqrt{p(1-p)/n}$. En el ejemplo de la pareja, con 200.000 manos, ese error es de unos 0,11 puntos porcentuales. La clase enseña a contrastar ambos métodos. Lo que cuesta es entender qué significa «coincidir». Conecta con C19 y con B01.
+La pregunta es cuándo fiarse de una simulación y cuándo exigir una fórmula. El cálculo exacto da el valor sin error, pero a veces es inabordable. La simulación siempre se puede hacer, pero lleva un error de muestreo, que baja con la raíz cuadrada del número de repeticiones. Con $n$ repeticiones y probabilidad $p$, el error típico es $\sqrt{p(1-p)/n}$. En el ejemplo de la pareja, con 200.000 manos, ese error es de unos 0,11 puntos porcentuales. La clase enseña a contrastar ambos métodos. Lo que cuesta es entender qué significa «coincidir». Conecta con C10 y con B01.
 
-### B47-C35 — Límites de generalización entre reglas
+### B47-C25 — Límites de generalización entre reglas
 
-La pregunta es hasta dónde vale lo que descubrimos en un juego cuando cambian las reglas. Un resultado exacto es válido solo bajo los supuestos con que se obtuvo. Cambiar el número de mazos, la información disponible o el criterio de pago puede invalidar una conclusión. La clase propone un método de cierre: para cada resultado del bloque, escribir los supuestos de los que depende y comprobar, con un ejemplo, qué pasa cuando se altera uno. Lo que cuesta es la humildad de decir «aquí no sé». Conecta con todas las clases anteriores, sobre todo con C15, C26 y C34.
+La pregunta es hasta dónde vale lo que descubrimos en un juego cuando cambian las reglas. Un resultado exacto es válido solo bajo los supuestos con que se obtuvo. Cambiar el número de mazos, la información disponible o el criterio de pago puede invalidar una conclusión. La clase propone un método de cierre: para cada resultado del bloque, escribir los supuestos de los que depende y comprobar, con un ejemplo, qué pasa cuando se altera uno. Lo que cuesta es la humildad de decir «aquí no sé». Conecta con todas las clases anteriores, sobre todo con C08, C16 y C24.
 
 ## Conceptos clave paso a paso
 

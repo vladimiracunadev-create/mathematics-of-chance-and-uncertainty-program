@@ -111,7 +111,7 @@ La segunda figura muestra la ficha de evidencia. Arriba hay una línea de tiempo
 
 Esa ficha es el producto central del bloque. Todas las clases terminan, de un modo u otro, alimentándola. Quien llena bien seis campos por cada afirmación ya trabaja como un buen analista, aunque no sepa nada de derecho.
 
-Un detalle sobre la numeración. Los identificadores de las clases del núcleo avanzan de dos en dos (C01, C03, y así hasta C19), y los de la profundización avanzan de uno en uno (C21 a C37). Es una herencia del programa y no indica dificultad. Manda la secuencia de estudio que muestra la tabla.
+Las clases se numeran de forma consecutiva, de C01 a C27, en el mismo orden en que se estudian.
 
 ## Las clases
 
@@ -119,32 +119,32 @@ Un detalle sobre la numeración. Los identificadores de las clases del núcleo a
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
 | [B42-C01 — Polla](B42-C01.md) | 📝 ficha (por desarrollar) | B41, B96 |
-| [B42-C03 — Lotería de Concepción](B42-C03.md) | 📝 ficha (por desarrollar) | B41, B96 |
-| [B42-C05 — Loto](B42-C05.md) | 📝 ficha (por desarrollar) | B41, B96 |
-| [B42-C07 — Kino](B42-C07.md) | 📝 ficha (por desarrollar) | B41, B96 |
-| [B42-C09 — Decreto 542](B42-C09.md) | 📝 ficha (por desarrollar) | B41, B96 |
-| [B42-C11 — Ley 18568](B42-C11.md) | 📝 ficha (por desarrollar) | B41, B96 |
-| [B42-C13 — Historial normativo](B42-C13.md) | 📝 ficha (por desarrollar) | B41, B96 |
-| [B42-C15 — Validación de boletos](B42-C15.md) | 📝 ficha (por desarrollar) | B41, B96 |
-| [B42-C17 — Datos oficiales](B42-C17.md) | 📝 ficha (por desarrollar) | B41, B96 |
-| [B42-C19 — Comparación histórica](B42-C19.md) | 📝 ficha (por desarrollar) | B41, B96 |
-| [B42-C21 — Historia de Polla Chilena](B42-C21.md) | 📝 ficha (por desarrollar) | B41, B96 |
-| [B42-C22 — Historia de Lotería de Concepción](B42-C22.md) | 📝 ficha (por desarrollar) | B41, B96 |
-| [B42-C23 — Marco legal de Polla y sus autorizaciones](B42-C23.md) | 📝 ficha (por desarrollar) | B41, B96 |
-| [B42-C24 — Marco legal de Lotería y sus autorizaciones](B42-C24.md) | 📝 ficha (por desarrollar) | B41, B96 |
-| [B42-C25 — Loto: historial de formatos y categorías](B42-C25.md) | 📝 ficha (por desarrollar) | B41, B96 |
-| [B42-C26 — Kino: historial de formatos y categorías](B42-C26.md) | 📝 ficha (por desarrollar) | B41, B96 |
-| [B42-C27 — Juegos adicionales y reglamentos específicos](B42-C27.md) | 📝 ficha (por desarrollar) | B41, B96 |
-| [B42-C28 — Premios de lotería frente a otros premios](B42-C28.md) | 📝 ficha (por desarrollar) | B41, B96 |
-| [B42-C29 — Sorteos y procedimientos de fiscalización](B42-C29.md) | 📝 ficha (por desarrollar) | B41, B96 |
-| [B42-C30 — Obtención de datos públicos y límites de acceso](B42-C30.md) | 📝 ficha (por desarrollar) | B41, B96 |
-| [B42-C31 — Validación de series históricas](B42-C31.md) | 📝 ficha (por desarrollar) | B41, B96 |
-| [B42-C32 — Comparación de versiones de reglamentos](B42-C32.md) | 📝 ficha (por desarrollar) | B41, B96 |
-| [B42-C33 — Tratamiento de premios no cobrados](B42-C33.md) | 📝 ficha (por desarrollar) | B41, B96 |
-| [B42-C34 — Organismos competentes y atribuciones](B42-C34.md) | 📝 ficha (por desarrollar) | B41, B96 |
-| [B42-C35 — Protección del consumidor y menores](B42-C35.md) | 📝 ficha (por desarrollar) | B41, B96 |
-| [B42-C36 — Apuestas en línea y evolución judicial y legislativa](B42-C36.md) | 📝 ficha (por desarrollar) | B41, B96 |
-| [B42-C37 — Cronología legal con vigencia y evidencia](B42-C37.md) | 📝 ficha (por desarrollar) | B41, B96 |
+| [B42-C02 — Lotería de Concepción](B42-C02.md) | 📝 ficha (por desarrollar) | B41, B96 |
+| [B42-C03 — Loto](B42-C03.md) | 📝 ficha (por desarrollar) | B41, B96 |
+| [B42-C04 — Kino](B42-C04.md) | 📝 ficha (por desarrollar) | B41, B96 |
+| [B42-C05 — Decreto 542](B42-C05.md) | 📝 ficha (por desarrollar) | B41, B96 |
+| [B42-C06 — Ley 18568](B42-C06.md) | 📝 ficha (por desarrollar) | B41, B96 |
+| [B42-C07 — Historial normativo](B42-C07.md) | 📝 ficha (por desarrollar) | B41, B96 |
+| [B42-C08 — Validación de boletos](B42-C08.md) | 📝 ficha (por desarrollar) | B41, B96 |
+| [B42-C09 — Datos oficiales](B42-C09.md) | 📝 ficha (por desarrollar) | B41, B96 |
+| [B42-C10 — Comparación histórica](B42-C10.md) | 📝 ficha (por desarrollar) | B41, B96 |
+| [B42-C11 — Historia de Polla Chilena](B42-C11.md) | 📝 ficha (por desarrollar) | B41, B96 |
+| [B42-C12 — Historia de Lotería de Concepción](B42-C12.md) | 📝 ficha (por desarrollar) | B41, B96 |
+| [B42-C13 — Marco legal de Polla y sus autorizaciones](B42-C13.md) | 📝 ficha (por desarrollar) | B41, B96 |
+| [B42-C14 — Marco legal de Lotería y sus autorizaciones](B42-C14.md) | 📝 ficha (por desarrollar) | B41, B96 |
+| [B42-C15 — Loto: historial de formatos y categorías](B42-C15.md) | 📝 ficha (por desarrollar) | B41, B96 |
+| [B42-C16 — Kino: historial de formatos y categorías](B42-C16.md) | 📝 ficha (por desarrollar) | B41, B96 |
+| [B42-C17 — Juegos adicionales y reglamentos específicos](B42-C17.md) | 📝 ficha (por desarrollar) | B41, B96 |
+| [B42-C18 — Premios de lotería frente a otros premios](B42-C18.md) | 📝 ficha (por desarrollar) | B41, B96 |
+| [B42-C19 — Sorteos y procedimientos de fiscalización](B42-C19.md) | 📝 ficha (por desarrollar) | B41, B96 |
+| [B42-C20 — Obtención de datos públicos y límites de acceso](B42-C20.md) | 📝 ficha (por desarrollar) | B41, B96 |
+| [B42-C21 — Validación de series históricas](B42-C21.md) | 📝 ficha (por desarrollar) | B41, B96 |
+| [B42-C22 — Comparación de versiones de reglamentos](B42-C22.md) | 📝 ficha (por desarrollar) | B41, B96 |
+| [B42-C23 — Tratamiento de premios no cobrados](B42-C23.md) | 📝 ficha (por desarrollar) | B41, B96 |
+| [B42-C24 — Organismos competentes y atribuciones](B42-C24.md) | 📝 ficha (por desarrollar) | B41, B96 |
+| [B42-C25 — Protección del consumidor y menores](B42-C25.md) | 📝 ficha (por desarrollar) | B41, B96 |
+| [B42-C26 — Apuestas en línea y evolución judicial y legislativa](B42-C26.md) | 📝 ficha (por desarrollar) | B41, B96 |
+| [B42-C27 — Cronología legal con vigencia y evidencia](B42-C27.md) | 📝 ficha (por desarrollar) | B41, B96 |
 <!-- clases:fin -->
 
 ## Clase por clase
@@ -157,215 +157,215 @@ La pregunta es qué es la Polla y qué papel cumple en el conjunto de loterías 
 
 Un ejemplo breve: si alguien dice «la Polla pagó tal premio», conviene separar tres afirmaciones. Que existió un sorteo, que lo organizó cierto operador y que el premio correspondía a cierto producto. Cada una necesita su fuente. La clase pide además anotar qué parte de lo que sabes viene de un documento y qué parte de la memoria colectiva.
 
-Lo que más cuesta es resistir la tentación de recitar anécdotas. Esta clase conecta con la historia del operador (C21), con su marco legal (C23) y con los productos (C05 y C07).
+Lo que más cuesta es resistir la tentación de recitar anécdotas. Esta clase conecta con la historia del operador (C11), con su marco legal (C13) y con los productos (C03 y C04).
 
-### B42-C03 — Lotería de Concepción
+### B42-C02 — Lotería de Concepción
 
 Aquí se responde a la misma pregunta, pero para el segundo operador histórico. La idea central es la comparación de naturaleza: dos organizaciones que ofrecen sorteos pueden tener orígenes, fines y marcos distintos, y no se deben tratar como si fueran gemelas. La clase enseña a armar una ficha del operador con campos fijos: quién es, quién lo autoriza, qué ofrece y qué fuente lo dice.
 
 Un ejemplo breve: al llenar dos fichas en paralelo, una para Polla y otra para la Lotería de Concepción, se ve enseguida qué campos coinciden y cuáles quedan en blanco por falta de fuente. Esos blancos son información valiosa, porque señalan lo que hay que ir a buscar.
 
-La dificultad está en no suponer. Si no tienes el documento, el campo queda vacío. Esta clase conecta con C01 como pareja de contraste, con la historia de la Lotería (C22) y con su marco legal (C24).
+La dificultad está en no suponer. Si no tienes el documento, el campo queda vacío. Esta clase conecta con C01 como pareja de contraste, con la historia de la Lotería (C12) y con su marco legal (C14).
 
-### B42-C05 — Loto
+### B42-C03 — Loto
 
 La pregunta es cómo funciona un juego de elegir números de un conjunto y qué lo caracteriza. La idea central es traducir un reglamento a un modelo matemático: cuántos números hay, cuántos se eligen, qué categorías de premio existen y cómo se define un acierto. Con esos datos se calculan combinaciones y probabilidades con las herramientas de B41.
 
-Un ejemplo breve, con un juego ficticio de seis números entre cuarenta: hay 3.838.380 combinaciones posibles, así que acertar los seis tiene una probabilidad de uno entre esa cifra. Para un juego real, el formato debe tomarse del reglamento vigente, porque cambia con el tiempo, como veremos en C25.
+Un ejemplo breve, con un juego ficticio de seis números entre cuarenta: hay 3.838.380 combinaciones posibles, así que acertar los seis tiene una probabilidad de uno entre esa cifra. Para un juego real, el formato debe tomarse del reglamento vigente, porque cambia con el tiempo, como veremos en C15.
 
-Cuesta distinguir «categoría de premio» de «número de aciertos», porque no siempre coinciden. Conecta con Kino (C07), con la validación de boletos (C15) y con el historial de formatos (C25).
+Cuesta distinguir «categoría de premio» de «número de aciertos», porque no siempre coinciden. Conecta con Kino (C04), con la validación de boletos (C08) y con el historial de formatos (C15).
 
-### B42-C07 — Kino
+### B42-C04 — Kino
 
 La pregunta es cómo difiere el Kino del Loto y por qué no se pueden tratar igual. La idea central es que dos juegos de números pueden tener estructuras distintas: otro conjunto de números, otra cantidad elegida, otras categorías y otras reglas de reparto. Dos juegos parecidos en la superficie producen probabilidades muy diferentes.
 
 Un ejemplo breve de método: antes de comparar dos juegos, se escribe cada uno como una terna de datos (tamaño del universo, cantidad elegida y regla de acierto). Si las ternas difieren, las probabilidades no se pueden comparar a ojo. Para el juego real, esos datos se leen en el reglamento vigente.
 
-Lo que más cuesta es no arrastrar de un juego a otro una regla que parecía común. Conecta con Loto (C05), con el historial de formatos del Kino (C26) y con los juegos adicionales (C27).
+Lo que más cuesta es no arrastrar de un juego a otro una regla que parecía común. Conecta con Loto (C03), con el historial de formatos del Kino (C16) y con los juegos adicionales (C17).
 
-### B42-C09 — Decreto 542
+### B42-C05 — Decreto 542
 
 La pregunta es cómo se lee una norma con nombre y número. Esta clase usa el Decreto 542 como ejemplo de **instrumento normativo**: un texto con un tipo (decreto), un número, una autoridad que lo dicta y un lugar en la jerarquía de las normas. Aquí no se afirma qué dispone; eso se verifica con el texto oficial vigente.
 
 La idea central es leer en cuatro pasos: identificar el tipo y el emisor, localizar la fecha y la vigencia, subrayar qué se ordena, qué se permite y qué se prohíbe, y anotar a qué otras normas remite. Un ejemplo breve con una norma ficticia: «el artículo 3 autoriza a un operador a realizar sorteos bajo ciertas condiciones» es un hecho del texto; «por tanto el juego es legal para todos» es una interpretación que el texto no dice.
 
-Cuesta aceptar que un decreto sin su contexto dice poco. Conecta con la Ley 18568 (C11), con el historial (C13) y con las autorizaciones de C23 y C24.
+Cuesta aceptar que un decreto sin su contexto dice poco. Conecta con la Ley 18568 (C06), con el historial (C07) y con las autorizaciones de C13 y C14.
 
-### B42-C11 — Ley 18568
+### B42-C06 — Ley 18568
 
 La pregunta es qué lugar ocupa una ley frente a un decreto. Con la Ley 18568 como segundo ejemplo de instrumento, se estudia la jerarquía: la ley está por encima del decreto, y el decreto suele desarrollarla. La clase enseña a no confundir los niveles ni a atribuirle a uno lo que dice el otro. Qué contiene la ley debe verificarse en su texto vigente.
 
 Un ejemplo breve de análisis: si una ley fija un principio y un decreto lo detalla, un cambio del decreto no cambia la ley, pero un cambio de la ley puede dejar sin base al decreto. La clase pide dibujar ese árbol de dependencias para cada tema.
 
-Lo difícil es el vocabulario: derogar, modificar, reglamentar, remitir. Conecta con C09, con el historial normativo (C13) y con los organismos competentes (C34).
+Lo difícil es el vocabulario: derogar, modificar, reglamentar, remitir. Conecta con C05, con el historial normativo (C07) y con los organismos competentes (C24).
 
-### B42-C13 — Historial normativo
+### B42-C07 — Historial normativo
 
 La pregunta es cómo cambia una norma con el tiempo y cómo se sigue esa evolución. La idea central es que una norma no es un objeto fijo: tiene versiones. Cada reforma crea una nueva y deja a la anterior como histórica. Saber qué versión regía en una fecha dada es indispensable para analizar un hecho de esa fecha.
 
 Un ejemplo breve con tres versiones ficticias, A, B y C: un sorteo de la época de B se analiza con B, aunque hoy rija C. Citar C para explicarlo sería un anacronismo. La clase introduce la ficha de evidencia de la segunda figura y la usa en cada versión.
 
-Cuesta porque el texto vigente es el que más se encuentra, y el histórico exige buscar. Conecta con C09 y C11 como material, con la comparación de reglamentos (C32) y con la cronología final (C37).
+Cuesta porque el texto vigente es el que más se encuentra, y el histórico exige buscar. Conecta con C05 y C06 como material, con la comparación de reglamentos (C22) y con la cronología final (C27).
 
-### B42-C15 — Validación de boletos
+### B42-C08 — Validación de boletos
 
 La pregunta es cómo se comprueba que un boleto es auténtico y qué derecho da. La idea central es separar el acto de **verificar** (¿este boleto corresponde a un sorteo y a una jugada válidos?) del acto de **cobrar** (¿cumple las condiciones para pagarse?). Son dos operaciones con reglas propias, y cada una depende del reglamento vigente.
 
 Un ejemplo breve con un juego ficticio: un boleto con seis números se contrasta con el resultado del sorteo. Se cuenta cuántos coinciden, se ubica la categoría y se comprueba si el boleto está dentro de su plazo. Los plazos reales se toman de la norma, no de la memoria.
 
-Lo que más cuesta es entender que el boleto es un documento con condiciones, no una promesa abstracta. Conecta con Loto (C05), con premios no cobrados (C33) y con protección del consumidor (C35).
+Lo que más cuesta es entender que el boleto es un documento con condiciones, no una promesa abstracta. Conecta con Loto (C03), con premios no cobrados (C23) y con protección del consumidor (C25).
 
-### B42-C17 — Datos oficiales
+### B42-C09 — Datos oficiales
 
 La pregunta es qué datos publica la fuente oficial y qué se puede hacer con ellos. La idea central es el concepto de **fuente primaria**: el dato tal como lo difunde quien lo produce, con su fecha y su formato, frente al dato de segunda mano, copiado en un foro o un resumen. Para un análisis serio, la diferencia es enorme.
 
 Un ejemplo breve: una serie de resultados copiada a mano en una hoja de cálculo puede tener errores de tipeo. La misma serie, descargada de la fuente oficial y guardada con su fecha de captura, permite repetir el análisis y detectar discrepancias. La clase enseña a anotar siempre procedencia, fecha y formato.
 
-Cuesta aceptar que «lo encontré en internet» no es una fuente. Conecta con la obtención de datos (C30), con la validación de series (C31) y con la comparación histórica (C19).
+Cuesta aceptar que «lo encontré en internet» no es una fuente. Conecta con la obtención de datos (C20), con la validación de series (C21) y con la comparación histórica (C10).
 
-### B42-C19 — Comparación histórica
+### B42-C10 — Comparación histórica
 
 La pregunta es cuándo es legítimo comparar dos épocas. La idea central es que comparar exige **condiciones comparables**: mismas reglas, misma definición de las categorías y mismas unidades. Si el juego cambió de formato, la probabilidad de acertar cambió, y comparar «el porcentaje de ganadores» entre épocas sin corregir es engañoso.
 
 Un ejemplo breve ficticio: un juego pasa de elegir seis números entre treinta y seis a seis entre cuarenta. La cantidad de combinaciones sube, así que la probabilidad del primer premio baja. Un aumento del premio mayor en pesos no basta para decir que el juego «mejoró». También hay que corregir por el valor del dinero en el tiempo.
 
-Lo más difícil es la tentación de contar una historia con dos cifras. Conecta con el historial de formatos (C25 y C26), con la validación de series (C31) y con premios (C28).
+Lo más difícil es la tentación de contar una historia con dos cifras. Conecta con el historial de formatos (C15 y C16), con la validación de series (C21) y con premios (C18).
 
-### B42-C21 — Historia de Polla Chilena
+### B42-C11 — Historia de Polla Chilena
 
 La pregunta es cómo se escribe la historia de una organización sin inventarla. La idea central es el método histórico mínimo: cada hecho necesita una fuente, cada fecha una evidencia, y lo que no se sabe se declara. Esta clase no entrega una cronología hecha; enseña a construirla y a rotular lo no verificado.
 
 Un ejemplo breve de método: de una frase como «se fundó con tal propósito» se extraen tres piezas (la fecha, el propósito y la fuente) y cada una se verifica por separado. Si falta la fuente, la frase pasa a una lista de hipótesis pendientes.
 
-Cuesta separar la historia oficial de la historia comentada. Conecta con Polla (C01), con el marco legal de sus autorizaciones (C23) y con la cronología final (C37).
+Cuesta separar la historia oficial de la historia comentada. Conecta con Polla (C01), con el marco legal de sus autorizaciones (C13) y con la cronología final (C27).
 
-### B42-C22 — Historia de Lotería de Concepción
+### B42-C12 — Historia de Lotería de Concepción
 
 La pregunta es la misma, aplicada al otro operador, y la idea central también: construir una historia con fuentes. La novedad es el trabajo comparado. Al tener dos historias hechas con el mismo método, se pueden contrastar sin forzar paralelos que las fuentes no sostienen.
 
 Un ejemplo breve: una tabla de dos columnas con las mismas filas (origen, propósito declarado, autorización, cambios relevantes). Cada celda se llena con una cita o se deja vacía. Las celdas vacías son la tarea siguiente.
 
-Lo que cuesta es no completar los huecos con lo que «seguramente» pasó. Conecta con C03, con C21 como par comparativo y con el marco legal de la Lotería (C24).
+Lo que cuesta es no completar los huecos con lo que «seguramente» pasó. Conecta con C02, con C11 como par comparativo y con el marco legal de la Lotería (C14).
 
-### B42-C23 — Marco legal de Polla y sus autorizaciones
+### B42-C13 — Marco legal de Polla y sus autorizaciones
 
 La pregunta es en virtud de qué se autoriza a un operador a ofrecer juegos. La idea central es distinguir **norma de creación**, **norma de autorización** y **reglamento de cada juego**. Son tres niveles que a menudo se citan juntos, y la clase enseña a ubicar cada cita en su nivel.
 
 Un ejemplo breve ficticio: una ley crea una entidad, un decreto autoriza un juego y un reglamento fija las reglas del sorteo. Si el reglamento cambia, la ley sigue igual. Entender esa escalera evita decir que «cambió la ley» cuando solo cambió un reglamento.
 
-Cuesta la lectura de remisiones: un artículo que manda a otro. Conecta con C09 y C11, con C21 y con la comparación de versiones (C32).
+Cuesta la lectura de remisiones: un artículo que manda a otro. Conecta con C05 y C06, con C11 y con la comparación de versiones (C22).
 
-### B42-C24 — Marco legal de Lotería y sus autorizaciones
+### B42-C14 — Marco legal de Lotería y sus autorizaciones
 
 La pregunta es la del marco jurídico, para el segundo operador. La idea central es la **no extrapolación**: que dos operadores existan en un mismo país no significa que compartan la misma base legal ni las mismas condiciones. Cada autorización se lee en su propio texto.
 
 Un ejemplo breve: se arman dos escaleras jurídicas en paralelo, una por operador, y se marcan los puntos donde coinciden y donde difieren. Una coincidencia aparente en el nombre de un trámite puede esconder una diferencia de fondo.
 
-Lo difícil es resistir la analogía fácil. Conecta con C23 como par, con la Lotería (C03, C22) y con los organismos competentes (C34).
+Lo difícil es resistir la analogía fácil. Conecta con C13 como par, con la Lotería (C02, C12) y con los organismos competentes (C24).
 
-### B42-C25 — Loto: historial de formatos y categorías
+### B42-C15 — Loto: historial de formatos y categorías
 
 La pregunta es cómo ha cambiado el juego en el tiempo y qué implica cada cambio. La idea central es tratar cada formato como una **versión** con sus datos propios: universo de números, cantidad elegida, categorías y reparto. Una serie histórica de resultados solo se interpreta bien sabiendo qué versión rigió en cada fecha.
 
 Un ejemplo breve ficticio: dos versiones de un mismo juego, con 36 y 40 números. Para cada una se calcula la cantidad de combinaciones y la probabilidad de cada categoría. La diferencia se lee con la tabla de aciertos, no con la intuición.
 
-Cuesta llevar el control de versiones sin perderse. Conecta con C05, con C19 y con la validación de series (C31).
+Cuesta llevar el control de versiones sin perderse. Conecta con C03, con C10 y con la validación de series (C21).
 
-### B42-C26 — Kino: historial de formatos y categorías
+### B42-C16 — Kino: historial de formatos y categorías
 
-La pregunta y el método son los de C25, aplicados al Kino. La idea central es que el trabajo de versionar se hace de manera independiente por producto. No se heredan fechas ni formatos del Loto, porque cada juego tiene su propio calendario de cambios.
+La pregunta y el método son los de C15, aplicados al Kino. La idea central es que el trabajo de versionar se hace de manera independiente por producto. No se heredan fechas ni formatos del Loto, porque cada juego tiene su propio calendario de cambios.
 
 Un ejemplo breve: una tabla con una fila por versión y columnas fijas (fecha de inicio, formato, categorías, fuente, estado de verificación). Si dos filas tienen la misma fuente, se revisa que no sea una copia de una sola cita.
 
-Lo difícil es la disciplina: llenar la tabla con paciencia. Conecta con C07, con C25 como par y con la comparación de reglamentos (C32).
+Lo difícil es la disciplina: llenar la tabla con paciencia. Conecta con C04, con C15 como par y con la comparación de reglamentos (C22).
 
-### B42-C27 — Juegos adicionales y reglamentos específicos
+### B42-C17 — Juegos adicionales y reglamentos específicos
 
 La pregunta es qué hay más allá de los juegos principales y cómo se lee un reglamento particular. La idea central es que cada juego tiene su propio reglamento, y que un reglamento es un documento con partes típicas: definiciones, forma de participar, sorteo, premios, plazos y reclamos. Leerlo con esa plantilla evita perderse.
 
 Un ejemplo breve de método: dado un reglamento ficticio, se subrayan en colores las definiciones, las condiciones de participación y las reglas de pago. Luego se redacta, en tres frases, qué ofrece el juego y a qué se obliga el operador.
 
-Cuesta porque los juegos adicionales son muchos y cambian. Conecta con C05 y C07, con C32 y con premios (C28).
+Cuesta porque los juegos adicionales son muchos y cambian. Conecta con C03 y C04, con C22 y con premios (C18).
 
-### B42-C28 — Premios de lotería frente a otros premios
+### B42-C18 — Premios de lotería frente a otros premios
 
 La pregunta es en qué se distingue un premio de lotería de otros premios, como los de un concurso o un sorteo promocional. La idea central es que la naturaleza del premio importa: depende de cómo se obtiene la participación, de quién organiza y de qué norma lo regula. Los efectos jurídicos y tributarios pueden diferir, y por eso aquí no se afirman.
 
 Un ejemplo breve de clasificación: una tabla con cuatro preguntas (¿se paga por participar?, ¿decide el azar?, ¿quién organiza?, ¿qué norma aplica?). Con cuatro respuestas se ubica cada caso en una familia. Los efectos concretos se verifican con una fuente especializada.
 
-Lo más difícil es no confundir «premio» con «ganancia». Conecta con C15, con C33 y con la protección del consumidor (C35).
+Lo más difícil es no confundir «premio» con «ganancia». Conecta con C08, con C23 y con la protección del consumidor (C25).
 
-### B42-C29 — Sorteos y procedimientos de fiscalización
+### B42-C19 — Sorteos y procedimientos de fiscalización
 
 La pregunta es cómo se asegura que un sorteo sea limpio y quién lo comprueba. La idea central es separar las **garantías técnicas** (el mecanismo es realmente aleatorio, está sellado y se registra) de las **garantías institucionales** (hay un tercero que observa y deja constancia). Una cosa sin la otra deja huecos.
 
 Un ejemplo breve: para un sorteo ficticio con bolillas, se lista qué puede fallar (sesgo del aparato, manipulación, error de registro) y qué control cubre cada falla. Cuando una falla no tiene control, aparece una pregunta pendiente.
 
-Cuesta entender que «confiar» y «verificar» no son lo mismo. Conecta con C34, con C15 y con C31.
+Cuesta entender que «confiar» y «verificar» no son lo mismo. Conecta con C24, con C08 y con C21.
 
-### B42-C30 — Obtención de datos públicos y límites de acceso
+### B42-C20 — Obtención de datos públicos y límites de acceso
 
 La pregunta es cómo conseguir datos sin saltarse reglas. La idea central es el **acceso legítimo**: usar lo que la fuente publica, respetar sus condiciones de uso y no sortear controles técnicos. Que algo sea técnicamente alcanzable no lo vuelve permitido.
 
 Un ejemplo breve: antes de descargar una serie, se anotan tres cosas. La condición de uso declarada, la fecha de captura y el formato. Si la condición no está clara, se consulta a la fuente. No se aceptan datos con datos personales y no se tocan sistemas que requieran credenciales.
 
-Lo difícil es la impaciencia. Conecta con C17, con C31 y con la protección de las personas (C35).
+Lo difícil es la impaciencia. Conecta con C09, con C21 y con la protección de las personas (C25).
 
-### B42-C31 — Validación de series históricas
+### B42-C21 — Validación de series históricas
 
 La pregunta es cómo saber si una serie de sorteos está completa y es coherente. La idea central son las **comprobaciones básicas**: que la numeración sea consecutiva, que no haya duplicados, que las fechas estén en orden, que los números estén dentro del rango del formato vigente en esa fecha y que cada fila cite su fuente.
 
 Un ejemplo breve con una serie ficticia de doce sorteos: falta el número 7 y el 9 aparece dos veces. Sin esas comprobaciones, el análisis posterior heredaría un error silencioso. En el apartado de ejemplos guiados se resuelve con código.
 
-Cuesta porque la validación es poco vistosa. Conecta con C17, con C25 y C26, y con C19.
+Cuesta porque la validación es poco vistosa. Conecta con C09, con C15 y C16, y con C10.
 
-### B42-C32 — Comparación de versiones de reglamentos
+### B42-C22 — Comparación de versiones de reglamentos
 
 La pregunta es cómo se detectan los cambios entre dos versiones de un texto. La idea central es el **cotejo ordenado**: alinear los artículos de ambas versiones, marcar lo agregado, lo suprimido y lo modificado, y clasificar cada cambio según su efecto (de forma, de plazo, de reparto, de condiciones).
 
 Un ejemplo breve: dos versiones ficticias de un mismo artículo, en las que el plazo de reclamo pasa de un número de días a otro. El cambio se anota con fecha de vigencia, de modo que se sepa a qué sorteos aplica cada plazo.
 
-Lo más difícil es separar un cambio de fondo de una simple reescritura. Conecta con C13, con C25 y C26, y con C37.
+Lo más difícil es separar un cambio de fondo de una simple reescritura. Conecta con C07, con C15 y C16, y con C27.
 
-### B42-C33 — Tratamiento de premios no cobrados
+### B42-C23 — Tratamiento de premios no cobrados
 
 La pregunta es qué ocurre con un premio que nadie reclama y por qué importa para el análisis. La idea central es que los premios no cobrados son parte del flujo de dinero del juego, y que su destino lo fija la norma, no la costumbre. Dónde van y tras cuánto tiempo se debe verificar en el texto vigente.
 
 Un ejemplo breve ficticio: de diez mil premios, el siete por ciento no se cobra. Son setecientos premios. Si el valor medio es de cuatro mil pesos, la suma sin cobrar es de dos millones ochocientos mil pesos. Es una cifra inventada para ilustrar el cálculo, no un dato real.
 
-Cuesta porque casi nunca hay datos limpios. Conecta con C15, con C28 y con C35.
+Cuesta porque casi nunca hay datos limpios. Conecta con C08, con C18 y con C25.
 
-### B42-C34 — Organismos competentes y atribuciones
+### B42-C24 — Organismos competentes y atribuciones
 
 La pregunta es quién puede hacer qué. La idea central es la **atribución**: una autoridad solo puede hacer lo que una norma le permite. Por eso, para cada función (autorizar, fiscalizar, sancionar, informar) se busca qué organismo la tiene y en qué texto consta.
 
 Un ejemplo breve: una tabla con tres columnas (función, organismo, norma que lo dice). Si la tercera columna está vacía, la afirmación no está sostenida. Los nombres y alcances concretos se verifican con las fuentes vigentes.
 
-Lo que cuesta es que las competencias se reparten y a veces se solapan. Conecta con C11, con C29 y con la protección de las personas (C35).
+Lo que cuesta es que las competencias se reparten y a veces se solapan. Conecta con C06, con C19 y con la protección de las personas (C25).
 
-### B42-C35 — Protección del consumidor y menores
+### B42-C25 — Protección del consumidor y menores
 
 La pregunta es cómo se protege a quien participa y, en particular, a quien no debería hacerlo. La idea central es distinguir entre **información** (que las reglas sean claras), **acceso** (quién puede participar) y **reclamo** (qué hacer si algo falla). Cada una tiene sus normas y sus responsables, y deben leerse en el texto vigente.
 
 Un ejemplo breve de análisis: se toma un reglamento ficticio y se verifica si informa de forma clara la probabilidad de cada categoría, si dice quién puede participar y si indica cómo reclamar. Cada «no» es una observación, no una acusación.
 
-Es un tema sensible, porque toca el riesgo de conductas dañinas. El bloque lo trata con seriedad y sin dramatizar. Conecta con C15, con C33 y con las apuestas en línea (C36).
+Es un tema sensible, porque toca el riesgo de conductas dañinas. El bloque lo trata con seriedad y sin dramatizar. Conecta con C08, con C23 y con las apuestas en línea (C26).
 
-### B42-C36 — Apuestas en línea y evolución judicial y legislativa
+### B42-C26 — Apuestas en línea y evolución judicial y legislativa
 
 La pregunta es cómo se regula lo que ocurre por internet y cómo han reaccionado los tribunales y el legislador. La idea central es que este es un terreno en movimiento: proyectos, fallos y reformas se suceden, y lo vigente hoy puede no serlo mañana. Por eso la clase enseña a seguir un proceso con fechas y estado, no a memorizar un resultado.
 
 Un ejemplo breve: para un proyecto de ley ficticio se anota la fecha de ingreso, su estado de tramitación y la fecha de consulta. Un proyecto no es una ley, y un fallo no es una norma general. Esa distinción es la lección.
 
-Lo más difícil es resistir las noticias, que mezclan proyectos con leyes. Conecta con C34, con C35 y con la cronología final (C37).
+Lo más difícil es resistir las noticias, que mezclan proyectos con leyes. Conecta con C24, con C25 y con la cronología final (C27).
 
-### B42-C37 — Cronología legal con vigencia y evidencia
+### B42-C27 — Cronología legal con vigencia y evidencia
 
 La pregunta final es cómo se arma una cronología confiable. La idea central es el trabajo integrador: reunir las fichas de evidencia del bloque en una línea de tiempo donde cada hito tenga fecha, vigencia, fuente, fecha de consulta y estado de verificación. Una cronología sin esos campos es un relato, no una evidencia.
 
 Un ejemplo breve: tres hitos ficticios, con una norma que se modifica y luego se deroga. Se ve en qué intervalo rigió cada versión y qué hechos caen en cada intervalo. Los vacíos se señalan con honestidad.
 
-Cuesta mantener el rigor hasta el final. Esta clase usa lo aprendido en C13, C19, C31, C32 y C36.
+Cuesta mantener el rigor hasta el final. Esta clase usa lo aprendido en C07, C10, C21, C22 y C26.
 
 ## Conceptos clave paso a paso
 
@@ -431,7 +431,7 @@ Un dato versionado es un dato que se guarda con la versión de las reglas bajo l
 
 Una buena práctica es guardar tres cosas junto a cada serie: la fuente, la fecha de captura y la versión de reglas. Con ellas, otra persona puede repetir tu análisis y llegar a lo mismo. Eso se llama reproducibilidad, y es una exigencia mínima de cualquier trabajo serio.
 
-Los errores frecuentes aquí son tres: mezclar en una serie datos de formatos distintos, perder la fecha de captura y editar los datos a mano sin dejar registro. La validación de la clase C31 combate los tres.
+Los errores frecuentes aquí son tres: mezclar en una serie datos de formatos distintos, perder la fecha de captura y editar los datos a mano sin dejar registro. La validación de la clase C21 combate los tres.
 
 ### Hecho, interpretación y juicio
 
@@ -604,17 +604,17 @@ La lección: separar las tres piezas no quita fuerza al análisis. Se la da, por
 
 Las veintisiete clases cuentan una sola historia, que se puede resumir en cinco movimientos.
 
-El primero es **nombrar** (C01, C03, C05, C07). Se identifican los operadores y los productos, y se aprende a no confundirlos. Es el movimiento más simple y el más importante, porque todo lo demás se apoya en nombrar bien.
+El primero es **nombrar** (C01, C02, C03, C04). Se identifican los operadores y los productos, y se aprende a no confundirlos. Es el movimiento más simple y el más importante, porque todo lo demás se apoya en nombrar bien.
 
-El segundo es **leer las normas** (C09, C11, C13). Se estudian dos instrumentos con nombre propio, su jerarquía y su evolución. Aquí aparece la vigencia, que acompañará al resto del bloque.
+El segundo es **leer las normas** (C05, C06, C07). Se estudian dos instrumentos con nombre propio, su jerarquía y su evolución. Aquí aparece la vigencia, que acompañará al resto del bloque.
 
-El tercero es **comprobar** (C15, C17, C19). Se validan boletos, se usan datos oficiales y se comparan épocas con cuidado. Pasamos de leer textos a mirar registros.
+El tercero es **comprobar** (C08, C09, C10). Se validan boletos, se usan datos oficiales y se comparan épocas con cuidado. Pasamos de leer textos a mirar registros.
 
-El cuarto es **profundizar** (C21 a C29). Se escriben las historias con método, se separan los marcos legales de cada operador, se versionan los formatos, se leen reglamentos específicos y se mira cómo se fiscalizan los sorteos. Es el tramo más largo y el que más ejercita la ficha de evidencia.
+El cuarto es **profundizar** (C11 a C19). Se escriben las historias con método, se separan los marcos legales de cada operador, se versionan los formatos, se leen reglamentos específicos y se mira cómo se fiscalizan los sorteos. Es el tramo más largo y el que más ejercita la ficha de evidencia.
 
-El quinto es **cerrar con rigor** (C30 a C37). Se obtienen datos con límites, se validan series, se comparan versiones, se trata el destino de los premios no cobrados, se ubican los organismos, se piensa en la protección de las personas, se sigue la evolución de las apuestas en línea y se arma la cronología final.
+El quinto es **cerrar con rigor** (C20 a C27). Se obtienen datos con límites, se validan series, se comparan versiones, se trata el destino de los premios no cobrados, se ubican los organismos, se piensa en la protección de las personas, se sigue la evolución de las apuestas en línea y se arma la cronología final.
 
-Hay hilos transversales que cruzan los cinco movimientos. El de la **vigencia** va desde C13 hasta C37. El de las **fuentes primarias** nace en C17 y se vuelve exigencia en C30. El de la **separación de capas** se aplica en cada clase. Y el de la **honestidad** (decir «no verificado» cuando corresponde) es la actitud que sostiene todo el bloque.
+Hay hilos transversales que cruzan los cinco movimientos. El de la **vigencia** va desde C07 hasta C27. El de las **fuentes primarias** nace en C09 y se vuelve exigencia en C20. El de la **separación de capas** se aplica en cada clase. Y el de la **honestidad** (decir «no verificado» cuando corresponde) es la actitud que sostiene todo el bloque.
 
 Otra forma de ver el hilo es por las preguntas. Primero, «¿de qué hablamos?». Luego, «¿qué dice el texto?». Después, «¿qué dicen los datos?». Más tarde, «¿quién controla?». Y al final, «¿qué podemos afirmar con evidencia, y a qué fecha?». Cada clase responde una de esas preguntas, y las últimas las responden todas juntas.
 

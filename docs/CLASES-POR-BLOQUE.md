@@ -189,7 +189,7 @@ Hay 23 tamaños distintos, pero la mayoría se concentra: 78 de 108 bloques (72 
 
 ## 🧭 Cómo se decide el tamaño
 
-Un tema que no justifica 5.000 palabras sustantivas se integra en otra clase compatible; uno que exige más profundidad se divide en clases con objetivos realmente distintos. Se preservan los 2.120 identificadores históricos y las 1.056 redirecciones ([aliases](../curriculum/aliases.json)). Si la investigación aconseja ampliar, fusionar o mover unidades, se hace con migración documentada y se regenera esta página. Véanse la [revisión curricular](revision-curricular.md) y las [rutas](RUTAS_DE_APRENDIZAJE.md).
+Un tema que no justifica 5.000 palabras sustantivas se integra en otra clase compatible; uno que exige más profundidad se divide en clases con objetivos realmente distintos. Se preservan los 2.120 identificadores históricos y las 1.056 redirecciones (150 en [aliases](../curriculum/aliases.json) para B01–B15 y 906 fichas fusionadas de B16–B108 recogidas en [alias-clases](../curriculum/alias-clases.json), junto con el mapa de renumeración consecutiva). Si la investigación aconseja ampliar, fusionar o mover unidades, se hace con migración documentada y se regenera esta página. Véanse la [revisión curricular](revision-curricular.md) y las [rutas](RUTAS_DE_APRENDIZAJE.md).
 
 <!-- pie:inicio -->
 ---

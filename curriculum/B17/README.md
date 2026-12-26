@@ -110,7 +110,7 @@ flowchart TD
   CO --> CZ[Probabilidad cero como límite]
 ```
 
-El orden de estudio no es exactamente el de las flechas, sino el de la secuencia de la tabla de clases. Los identificadores del núcleo avanzan de dos en dos (C01, C03, C05 y así hasta C19) y los de la profundización avanzan de uno en uno (C21 a C34). Es un detalle de la numeración heredada del programa, que se conserva para no romper enlaces. No indica dificultad: lo que manda es la secuencia.
+El orden de estudio no es exactamente el de las flechas, sino el de la secuencia de la tabla de clases. Las clases se numeran de forma consecutiva, de C01 a C24, en el mismo orden en que se estudian.
 
 La primera figura es el árbol de frecuencias naturales de una prueba diagnóstica ficticia. Parte de diez mil personas, las divide según tengan o no la condición y luego según el resultado de la prueba. Al final se cuentan los positivos: noventa son verdaderos y cuatrocientos noventa y cinco son falsos. Es la imagen que más conviene grabar de todo el bloque, porque convierte un cálculo con porcentajes en un simple recuento de personas.
 
@@ -130,29 +130,29 @@ Las dos figuras comparten una enseñanza: el número que importa depende de qué
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
 | [B17-C01 — Condicionamiento](B17-C01.md) | 📝 ficha (por desarrollar) | B16 |
-| [B17-C03 — Bayes](B17-C03.md) | 📝 ficha (por desarrollar) | B16 |
-| [B17-C05 — Tablas de contingencia](B17-C05.md) | 📝 ficha (por desarrollar) | B16 |
-| [B17-C07 — Árboles](B17-C07.md) | 📝 ficha (por desarrollar) | B16 |
-| [B17-C09 — Odds](B17-C09.md) | 📝 ficha (por desarrollar) | B16 |
-| [B17-C11 — Independencia condicional](B17-C11.md) | 📝 ficha (por desarrollar) | B16 |
-| [B17-C13 — Paradoja de Simpson](B17-C13.md) | 📝 ficha (por desarrollar) | B16 |
-| [B17-C15 — Monty Hall](B17-C15.md) | 📝 ficha (por desarrollar) | B16 |
-| [B17-C17 — Tasas base](B17-C17.md) | 📝 ficha (por desarrollar) | B16 |
-| [B17-C19 — Probabilidades posteriores](B17-C19.md) | 📝 ficha (por desarrollar) | B16 |
-| [B17-C21 — Regla de la multiplicación](B17-C21.md) | 📝 ficha (por desarrollar) | B16 |
-| [B17-C22 — Particiones y ley de probabilidad total](B17-C22.md) | 📝 ficha (por desarrollar) | B16 |
-| [B17-C23 — Bayes con tres o más hipótesis](B17-C23.md) | 📝 ficha (por desarrollar) | B16 |
-| [B17-C24 — Razones de verosimilitud](B17-C24.md) | 📝 ficha (por desarrollar) | B16 |
-| [B17-C25 — Odds previas y posteriores](B17-C25.md) | 📝 ficha (por desarrollar) | B16 |
-| [B17-C26 — Sensibilidad y especificidad](B17-C26.md) | 📝 ficha (por desarrollar) | B16 |
-| [B17-C27 — Pruebas diagnósticas y prevalencia](B17-C27.md) | 📝 ficha (por desarrollar) | B16 |
-| [B17-C28 — Dependencia por variable latente](B17-C28.md) | 📝 ficha (por desarrollar) | B16 |
-| [B17-C29 — Colisionadores y condicionamiento](B17-C29.md) | 📝 ficha (por desarrollar) | B16 |
-| [B17-C30 — Redes bayesianas elementales](B17-C30.md) | 📝 ficha (por desarrollar) | B16 |
-| [B17-C31 — Tablas de contingencia con datos faltantes](B17-C31.md) | 📝 ficha (por desarrollar) | B16 |
-| [B17-C32 — Falsos positivos en eventos raros](B17-C32.md) | 📝 ficha (por desarrollar) | B16 |
-| [B17-C33 — Condicionamiento de eventos de probabilidad cero como límite](B17-C33.md) | 📝 ficha (por desarrollar) | B16 |
-| [B17-C34 — Calibración de probabilidades condicionadas](B17-C34.md) | 📝 ficha (por desarrollar) | B16 |
+| [B17-C02 — Bayes](B17-C02.md) | 📝 ficha (por desarrollar) | B16 |
+| [B17-C03 — Tablas de contingencia](B17-C03.md) | 📝 ficha (por desarrollar) | B16 |
+| [B17-C04 — Árboles](B17-C04.md) | 📝 ficha (por desarrollar) | B16 |
+| [B17-C05 — Odds](B17-C05.md) | 📝 ficha (por desarrollar) | B16 |
+| [B17-C06 — Independencia condicional](B17-C06.md) | 📝 ficha (por desarrollar) | B16 |
+| [B17-C07 — Paradoja de Simpson](B17-C07.md) | 📝 ficha (por desarrollar) | B16 |
+| [B17-C08 — Monty Hall](B17-C08.md) | 📝 ficha (por desarrollar) | B16 |
+| [B17-C09 — Tasas base](B17-C09.md) | 📝 ficha (por desarrollar) | B16 |
+| [B17-C10 — Probabilidades posteriores](B17-C10.md) | 📝 ficha (por desarrollar) | B16 |
+| [B17-C11 — Regla de la multiplicación](B17-C11.md) | 📝 ficha (por desarrollar) | B16 |
+| [B17-C12 — Particiones y ley de probabilidad total](B17-C12.md) | 📝 ficha (por desarrollar) | B16 |
+| [B17-C13 — Bayes con tres o más hipótesis](B17-C13.md) | 📝 ficha (por desarrollar) | B16 |
+| [B17-C14 — Razones de verosimilitud](B17-C14.md) | 📝 ficha (por desarrollar) | B16 |
+| [B17-C15 — Odds previas y posteriores](B17-C15.md) | 📝 ficha (por desarrollar) | B16 |
+| [B17-C16 — Sensibilidad y especificidad](B17-C16.md) | 📝 ficha (por desarrollar) | B16 |
+| [B17-C17 — Pruebas diagnósticas y prevalencia](B17-C17.md) | 📝 ficha (por desarrollar) | B16 |
+| [B17-C18 — Dependencia por variable latente](B17-C18.md) | 📝 ficha (por desarrollar) | B16 |
+| [B17-C19 — Colisionadores y condicionamiento](B17-C19.md) | 📝 ficha (por desarrollar) | B16 |
+| [B17-C20 — Redes bayesianas elementales](B17-C20.md) | 📝 ficha (por desarrollar) | B16 |
+| [B17-C21 — Tablas de contingencia con datos faltantes](B17-C21.md) | 📝 ficha (por desarrollar) | B16 |
+| [B17-C22 — Falsos positivos en eventos raros](B17-C22.md) | 📝 ficha (por desarrollar) | B16 |
+| [B17-C23 — Condicionamiento de eventos de probabilidad cero como límite](B17-C23.md) | 📝 ficha (por desarrollar) | B16 |
+| [B17-C24 — Calibración de probabilidades condicionadas](B17-C24.md) | 📝 ficha (por desarrollar) | B16 |
 <!-- clases:fin -->
 
 ## Clase por clase
@@ -167,7 +167,7 @@ Un ejemplo breve: se lanzan dos dados y se sabe que al menos uno ha dado seis. H
 
 Lo que más cuesta es aceptar que la información cambia el denominador, no solo el numerador. También cuesta no confundir «y» con «dado que». La clase abre el bloque y todas las demás dependen de ella. Conecta de inmediato con Regla de la multiplicación y con Tablas de contingencia.
 
-### B17-C03 — Bayes
+### B17-C02 — Bayes
 
 Esta clase responde a una pregunta de dirección: si conocemos la probabilidad de B cuando A es cierto, ¿podemos hallar la probabilidad de A cuando B es cierto? El teorema de Bayes dice que sí, siempre que conozcamos también cuán probable era A antes de la pista. La fórmula es $P(A \mid B) = P(B \mid A)\,P(A) / P(B)$.
 
@@ -175,7 +175,7 @@ Piensa en un detective. Antes de ver la pista tiene una sospecha inicial, la pro
 
 Un ejemplo breve: una prueba acierta el 90 % de las veces entre quienes tienen la condición y falla el 5 % entre quienes no la tienen. Si la condición afecta al 1 %, un positivo sitúa la probabilidad en torno al 15 %, no en el 90 %. Lo difícil es resistir la tentación de invertir la condicional sin más. La clase conecta con Tasas base, Probabilidades posteriores y Bayes con tres o más hipótesis.
 
-### B17-C05 — Tablas de contingencia
+### B17-C03 — Tablas de contingencia
 
 La pregunta es cómo ordenar los datos para que las probabilidades condicionales se lean casi a simple vista. Una tabla de contingencia, también llamada tabla de doble entrada, cruza dos características. Por ejemplo, filas para «positivo» y «negativo», columnas para «con la condición» y «sin la condición». En cada celda se anota cuántos casos cumplen las dos cosas.
 
@@ -183,7 +183,7 @@ La idea central es que cada probabilidad condicional es una razón entre una cel
 
 Un ejemplo breve: de cien personas, veinte fuman y de ellas doce tosen. La probabilidad de toser dado que fuman es doce entre veinte, es decir 0,6. Lo que cuesta es elegir el total correcto como denominador. La clase prepara Paradoja de Simpson y Tablas con datos faltantes.
 
-### B17-C07 — Árboles
+### B17-C04 — Árboles
 
 La pregunta es cómo calcular probabilidades cuando los sucesos ocurren por etapas, una tras otra. Un árbol de probabilidad dibuja cada etapa como una ramificación. Sobre cada rama se escribe la probabilidad condicionada a todo lo que ocurrió antes, y para hallar la probabilidad de un camino completo se multiplican las ramas que lo forman.
 
@@ -191,7 +191,7 @@ La idea central es doble: se multiplica a lo largo de un camino y se suma entre 
 
 Un ejemplo breve: una urna tiene 4 bolas rojas y 6 azules, y se extraen dos sin devolver. La probabilidad de sacar dos rojas es 4/10 por 3/9, que vale 2/15. Lo que cuesta es recordar que, sin reposición, la segunda rama cambia. La clase se apoya en Condicionamiento y alimenta Bayes y Probabilidad total.
 
-### B17-C09 — Odds
+### B17-C05 — Odds
 
 Esta clase introduce otra forma de decir lo mismo que una probabilidad. Los odds de un suceso son la razón entre la probabilidad de que ocurra y la de que no ocurra. Si la probabilidad es 0,2, los odds son 0,2 entre 0,8, es decir 1 a 4. Se pasa de uno a otro con $p/(1-p)$ en un sentido y $o/(1+o)$ en el otro, donde $o$ son los odds.
 
@@ -199,7 +199,7 @@ La idea central es que, en odds, actualizar con una pista se reduce a multiplica
 
 Un ejemplo breve: probabilidad 0,5 equivale a odds 1 a 1; probabilidad 0,75 equivale a 3 a 1. Aquí «odds» no es el término de las casas de apuestas: es un concepto matemático y no se hablará de apuestas. Lo que cuesta es no confundir odds con probabilidad. La clase conecta con Razones de verosimilitud y Odds previas y posteriores.
 
-### B17-C11 — Independencia condicional
+### B17-C06 — Independencia condicional
 
 La pregunta es si dos sucesos, que parecen relacionados, dejan de estarlo cuando conocemos un tercer dato. Dos sucesos A y B son condicionalmente independientes dado C si, una vez que sabes C, saber B ya no cambia la probabilidad de A. En símbolos, $P(A \mid B \cap C) = P(A \mid C)$.
 
@@ -207,7 +207,7 @@ La idea central es que la independencia no es absoluta: depende de qué sepas. D
 
 Un ejemplo breve: dos termómetros que miden la misma habitación marcan valores parecidos entre sí, pero, conocida la temperatura real, cada error es suyo. Lo que cuesta es distinguir independencia, independencia condicional e incompatibilidad. La clase prepara Variable latente, Colisionadores y Redes bayesianas.
 
-### B17-C13 — Paradoja de Simpson
+### B17-C07 — Paradoja de Simpson
 
 La pregunta es cómo puede una tendencia invertirse al juntar grupos. La paradoja de Simpson ocurre cuando una opción es mejor en cada subgrupo y, sin embargo, parece peor en el conjunto. Es una paradoja de apariencia: no hay ninguna contradicción aritmética.
 
@@ -215,7 +215,7 @@ La idea central es que el resultado conjunto es un promedio ponderado de los de 
 
 Un ejemplo breve con datos ficticios está resuelto más adelante. Lo que cuesta es decidir cuál lectura es la correcta: la separada o la conjunta. La respuesta depende de la causa de la mezcla y no sale de la tabla sola. Conecta con Tablas de contingencia, Colisionadores y Variable latente.
 
-### B17-C15 — Monty Hall
+### B17-C08 — Monty Hall
 
 La pregunta es un acertijo célebre. Hay tres puertas, con un premio detrás de una y nada detrás de las otras dos. Eliges una. Quien presenta el concurso, que sabe dónde está el premio, abre otra puerta que no tiene premio y te ofrece cambiar. ¿Conviene cambiar?
 
@@ -223,7 +223,7 @@ La respuesta es que sí: cambiar gana dos de cada tres veces, y mantenerse gana 
 
 Un ejemplo breve: eliges la puerta uno. Con probabilidad 1/3 el premio estaba ahí; con 2/3 estaba en una de las otras y te la acaban señalando. Lo que cuesta es la intuición del «50 por ciento». Conecta con Bayes, Probabilidades posteriores y Colisionadores.
 
-### B17-C17 — Tasas base
+### B17-C09 — Tasas base
 
 La pregunta es por qué ignoramos lo frecuente que es algo antes de evaluar una pista. La tasa base, o prevalencia en un contexto médico, es la proporción del suceso en la población antes de cualquier prueba. Olvidarla es el error de la tasa base: se atiende solo a la pista y no a lo que ya sabíamos.
 
@@ -231,7 +231,7 @@ La idea central es que una pista fuerte no basta si lo buscado es muy raro. La p
 
 Un ejemplo breve: si solo una de cada mil piezas es defectuosa, un detector que se equivoca el 2 % de las veces marcará muchas piezas buenas por cada defectuosa. El árbol de frecuencias lo muestra con claridad. Lo que cuesta es tomar en serio un número que parece irrelevante. La clase conecta con Bayes, Sensibilidad y especificidad y Falsos positivos en eventos raros.
 
-### B17-C19 — Probabilidades posteriores
+### B17-C10 — Probabilidades posteriores
 
 La pregunta es cómo se actualiza una creencia al ir llegando datos. La probabilidad posterior es la probabilidad de una hipótesis tras ver la evidencia. Si luego llega más evidencia, la posterior de hoy se convierte en la previa de mañana, y se repite el proceso.
 
@@ -239,7 +239,7 @@ La idea central es el aprendizaje en cadena: cada dato reajusta lo que pensábam
 
 Lo que cuesta es entender que una posterior no es una verdad, sino un estado de información que depende de la previa elegida. La clase conecta con Bayes, Odds previas y posteriores y Calibración. Aquí la palabra «creencia» se usa en sentido técnico: un grado de confianza expresado en números, que debe corregirse con datos.
 
-### B17-C21 — Regla de la multiplicación
+### B17-C11 — Regla de la multiplicación
 
 La pregunta es cómo hallar la probabilidad de que ocurran dos sucesos a la vez. La regla de la multiplicación dice que $P(A \cap B) = P(A)\,P(B \mid A)$. Para tres sucesos se encadena: $P(A \cap B \cap C) = P(A)\,P(B \mid A)\,P(C \mid A \cap B)$.
 
@@ -247,7 +247,7 @@ La idea central es que es la definición de condicional leída al revés: si $P(
 
 Lo que cuesta es usar la probabilidad sin condicionar en el segundo factor. Se confunde con la independencia, que es el caso especial en el que $P(B \mid A)=P(B)$. La clase da el fundamento a Árboles y a Redes bayesianas.
 
-### B17-C22 — Particiones y ley de probabilidad total
+### B17-C12 — Particiones y ley de probabilidad total
 
 La pregunta es cómo calcular la probabilidad de un suceso cuando depende de varios escenarios posibles. Una partición es un reparto del universo en trozos que no se solapan y que juntos lo cubren todo. La ley de probabilidad total dice que $P(B) = \sum_i P(B \mid A_i)\,P(A_i)$: la probabilidad de B es el promedio ponderado de sus probabilidades en cada trozo.
 
@@ -255,7 +255,7 @@ La idea central es dividir para vencer. En lugar de calcular B de golpe, se calc
 
 Un ejemplo breve: una fábrica con tres máquinas que producen distintas proporciones con distintas tasas de fallo, y la pregunta global es qué fracción de piezas falla. Lo que cuesta es comprobar que los trozos de verdad forman una partición. La clase es el denominador de Bayes: sin ella no se puede normalizar. Conecta con Bayes con tres o más hipótesis.
 
-### B17-C23 — Bayes con tres o más hipótesis
+### B17-C13 — Bayes con tres o más hipótesis
 
 La pregunta es qué ocurre cuando hay más de dos explicaciones posibles. Con dos hipótesis, A y no A, el teorema es simple. Con tres o más, se calcula el producto de previa por verosimilitud para cada hipótesis y se divide cada uno entre la suma de todos.
 
@@ -263,7 +263,7 @@ La idea central es la normalización: las posteriores deben sumar uno, y el deno
 
 Lo que cuesta es llevar la contabilidad sin perderse. Conviene una tabla con tres columnas: previa, verosimilitud y producto. La clase conecta con Particiones y con Probabilidades posteriores.
 
-### B17-C24 — Razones de verosimilitud
+### B17-C14 — Razones de verosimilitud
 
 La pregunta es cuánto pesa una pista, con un único número. La razón de verosimilitud compara la probabilidad de la evidencia si la hipótesis es cierta con la probabilidad de la misma evidencia si es falsa. Si vale 18, la pista es dieciocho veces más esperable cuando la hipótesis es cierta.
 
@@ -271,7 +271,7 @@ La idea central es que esa razón mide la pista sin depender de la tasa base. La
 
 Un ejemplo breve: con sensibilidad 90 % y especificidad 95 %, la razón de un positivo es 0,90 entre 0,05, es decir 18. Lo que cuesta es no confundirla con una probabilidad. Una razón de 18 no significa «18 por ciento». La clase conecta con Odds, con Sensibilidad y especificidad y con Odds previas y posteriores.
 
-### B17-C25 — Odds previas y posteriores
+### B17-C15 — Odds previas y posteriores
 
 La pregunta es cómo encadenar pistas con la menor cantidad de cuentas posible. La regla es: odds posteriores igual a odds previas por razón de verosimilitud. Con varias pistas, se multiplican todas las razones, siempre que las pistas sean condicionalmente independientes.
 
@@ -279,7 +279,7 @@ La idea central es que la actualización pasa a ser una multiplicación sencilla
 
 Lo que cuesta es justificar la independencia condicional entre pruebas. Si las dos pruebas fallan por el mismo motivo, multiplicar las razones exagera la certeza. La clase conecta con Independencia condicional, Razones de verosimilitud y Probabilidades posteriores.
 
-### B17-C26 — Sensibilidad y especificidad
+### B17-C16 — Sensibilidad y especificidad
 
 La pregunta es cómo describir la calidad de una prueba sin mezclarla con la población. La sensibilidad es la probabilidad de dar positivo entre quienes tienen la condición. La especificidad es la probabilidad de dar negativo entre quienes no la tienen. Son dos condicionales con el condicionante «real», no «resultado».
 
@@ -287,7 +287,7 @@ La idea central es que son propiedades de la prueba, mientras que el valor predi
 
 Un ejemplo breve: sensibilidad de 90 % significa que, de cien personas que la tienen, noventa dan positivo y diez dan falso negativo. Lo que cuesta es no mezclar los nombres. Conviene recordar que una prueba muy sensible sirve para descartar y una muy específica para confirmar, siempre con matices. La clase conecta con Razones de verosimilitud y con Pruebas diagnósticas.
 
-### B17-C27 — Pruebas diagnósticas y prevalencia
+### B17-C17 — Pruebas diagnósticas y prevalencia
 
 La pregunta es qué significa realmente un resultado positivo o negativo en un grupo concreto. Aquí se juntan las piezas: prevalencia, sensibilidad y especificidad producen los valores predictivos positivo y negativo. El valor predictivo positivo es la probabilidad de tener la condición dado un positivo; el negativo, la de no tenerla dado un negativo.
 
@@ -295,7 +295,7 @@ La idea central es que cambiar de población cambia los valores predictivos aunq
 
 Un ejemplo breve: una prueba con sensibilidad 90 % y especificidad 95 % tiene valor predictivo positivo de unos 15 % si la prevalencia es 1 %. Este bloque no da consejo médico: enseña a leer una cifra, y cualquier decisión de salud corresponde a profesionales sanitarios. Lo que cuesta es hablar de «la fiabilidad de la prueba» como un solo número. Conecta con Tasas base y con Falsos positivos en eventos raros.
 
-### B17-C28 — Dependencia por variable latente
+### B17-C18 — Dependencia por variable latente
 
 La pregunta es por qué cosas aparentemente sin relación aparecen asociadas. Una variable latente es una causa que no se observa directamente y que afecta a varias cosas observadas. Si dos resultados dependen de ella, parecen conectados entre sí aunque no se influyan.
 
@@ -303,7 +303,7 @@ La idea central es que condicionar a la variable latente, cuando se conoce, elim
 
 Lo que cuesta es que el factor oculto no se ve en los datos. También se estudia cómo la dependencia latente rompe la hipótesis de pruebas independientes: dos pruebas que dependen de la misma condición de fondo no suman evidencia por separado. La clase conecta con Independencia condicional y con Paradoja de Simpson.
 
-### B17-C29 — Colisionadores y condicionamiento
+### B17-C19 — Colisionadores y condicionamiento
 
 La pregunta es cuándo condicionar crea una relación en lugar de quitarla. Un colisionador es una variable que recibe flechas de dos causas distintas. Si esas causas son independientes entre sí, condicionar al colisionador las hace dependientes.
 
@@ -311,7 +311,7 @@ La idea central es el sesgo de selección: cuando miras solo a quienes cumplen u
 
 Un ejemplo breve con una simulación de datos ficticios está resuelto en este documento: dos cualidades sin relación que, tras la selección, muestran una correlación negativa fuerte. Lo que cuesta es que contradice la costumbre de «ajustar por todo». La clase conecta con Variable latente, Simpson y Redes bayesianas.
 
-### B17-C30 — Redes bayesianas elementales
+### B17-C20 — Redes bayesianas elementales
 
 La pregunta es cómo organizar muchas variables y sus dependencias en un solo modelo. Una red bayesiana es un grafo de flechas donde cada variable depende solo de sus padres, y la probabilidad conjunta es el producto de las probabilidades condicionadas de cada nodo.
 
@@ -319,7 +319,7 @@ La idea central es que el grafo codifica independencias condicionales: lo que no
 
 Un ejemplo breve: lluvia y riego son causas de que el césped esté mojado. Si el césped está mojado y descubres que el riego estaba encendido, la lluvia se vuelve menos probable: es el efecto de «explicar». Lo que cuesta es leer correctamente las flechas. La clase usa Regla de la multiplicación, Independencia condicional y Colisionadores, y es una introducción a los modelos gráficos.
 
-### B17-C31 — Tablas de contingencia con datos faltantes
+### B17-C21 — Tablas de contingencia con datos faltantes
 
 La pregunta es qué hacer cuando algunas celdas o algunas respuestas no se conocen. Los datos faltantes pueden faltar al azar o por una razón ligada a lo que se mide. En el segundo caso, ignorarlos sesga las probabilidades condicionales.
 
@@ -327,7 +327,7 @@ La idea central es plantearse por qué falta cada dato antes de calcular. Un eje
 
 Lo que cuesta es que no hay un truco matemático que sustituya a saber por qué se perdieron los datos. La clase muestra cotas, es decir, el peor y el mejor valor posibles según qué ocurra con los datos ausentes, y mantiene la honestidad sobre lo que no se sabe. Conecta con Tablas de contingencia, Paradoja de Simpson y Calibración.
 
-### B17-C32 — Falsos positivos en eventos raros
+### B17-C22 — Falsos positivos en eventos raros
 
 La pregunta es cómo se comporta una prueba muy buena cuando lo buscado es excepcional. Si la condición afecta a una persona entre diez mil, hasta una prueba con 99 % de sensibilidad y de especificidad produce muchos más falsos positivos que verdaderos.
 
@@ -335,7 +335,7 @@ La idea central es contar: de un millón de personas, cien tienen la condición 
 
 Lo que cuesta es que el resultado choca con la intuición de que «un 99 % es casi seguro». La clase discute estrategias razonables: repetir la prueba con otra independiente o aplicarla solo donde la prevalencia sea mayor. Conecta con Tasas base, Pruebas diagnósticas y Odds posteriores.
 
-### B17-C33 — Condicionamiento de eventos de probabilidad cero como límite
+### B17-C23 — Condicionamiento de eventos de probabilidad cero como límite
 
 La pregunta es qué significa condicionar a un suceso que tiene probabilidad cero, algo que ocurre al medir cantidades continuas. La fórmula habitual divide entre $P(B)$, y no se puede dividir entre cero.
 
@@ -343,7 +343,7 @@ La idea central es tratar el suceso como el límite de sucesos cada vez más est
 
 Un ejemplo breve de la dificultad: sobre una esfera, condicionar a un meridiano o a un paralelo, que son ambos conjuntos de probabilidad cero, puede dar respuestas distintas según cómo se aproxime el conjunto. Este es un tema de frontera dentro del bloque y se presenta de forma intuitiva, sin teoría de la medida. Lo que cuesta es aceptar que el resultado depende de cómo se tome el límite. La clase conecta con Condicionamiento y Probabilidades posteriores.
 
-### B17-C34 — Calibración de probabilidades condicionadas
+### B17-C24 — Calibración de probabilidades condicionadas
 
 La pregunta es cómo saber si las probabilidades que damos son fiables. Un pronosticador está calibrado si, entre todos los días en que dijo «70 % de probabilidad de lluvia», llovió aproximadamente el 70 % de ellos. La calibración compara lo que se dice con lo que ocurre.
 

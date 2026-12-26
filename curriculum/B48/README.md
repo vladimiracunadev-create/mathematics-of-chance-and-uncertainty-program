@@ -114,7 +114,7 @@ La segunda figura es un gráfico de barras de un juego ficticio con siete result
 
 Fíjate en el contraste. El premio de 1 aparece en una de cada cuatro partidas y aporta 0,25 al retorno. El premio de 500 aparece en una de cada diez mil y aporta 0,05. Los premios altos casi no se ven, pero pesan en el promedio y, sobre todo, dominan la variabilidad. Esa idea recorre el bloque entero.
 
-Un detalle sobre la numeración. Las clases del núcleo avanzan de dos en dos (C01, C03, hasta C19) y las de la profundización de uno en uno (C21 a C36). Es una herencia de la numeración del programa. No indica dificultad: lo que manda es la secuencia de estudio de la tabla siguiente.
+Las clases se numeran de forma consecutiva, de C01 a C26, en el mismo orden en que se estudian.
 
 ## Las clases
 
@@ -122,31 +122,31 @@ Un detalle sobre la numeración. Las clases del núcleo avanzan de dos en dos (C
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
 | [B48-C01 — RNG](B48-C01.md) | 📝 ficha (por desarrollar) | B18, B20 |
-| [B48-C03 — Tablas de premios](B48-C03.md) | 📝 ficha (por desarrollar) | B18, B20 |
-| [B48-C05 — RTP](B48-C05.md) | 📝 ficha (por desarrollar) | B18, B20 |
-| [B48-C07 — Volatilidad](B48-C07.md) | 📝 ficha (por desarrollar) | B18, B20 |
-| [B48-C09 — Frecuencia de pago](B48-C09.md) | 📝 ficha (por desarrollar) | B18, B20 |
-| [B48-C11 — Eventos bonus](B48-C11.md) | 📝 ficha (por desarrollar) | B18, B20 |
-| [B48-C13 — Diseño de interfaces](B48-C13.md) | 📝 ficha (por desarrollar) | B18, B20 |
-| [B48-C15 — Certificación](B48-C15.md) | 📝 ficha (por desarrollar) | B18, B20 |
-| [B48-C17 — Pruebas estadísticas](B48-C17.md) | 📝 ficha (por desarrollar) | B18, B20 |
-| [B48-C19 — Transparencia](B48-C19.md) | 📝 ficha (por desarrollar) | B18, B20 |
-| [B48-C21 — Máquinas de estados y resultados](B48-C21.md) | 📝 ficha (por desarrollar) | B18, B20 |
-| [B48-C22 — Distribuciones de premios discretas](B48-C22.md) | 📝 ficha (por desarrollar) | B18, B20 |
-| [B48-C23 — Volatilidad y frecuencia de resultados](B48-C23.md) | 📝 ficha (por desarrollar) | B18, B20 |
-| [B48-C24 — Retorno teórico versus observado](B48-C24.md) | 📝 ficha (por desarrollar) | B18, B20 |
-| [B48-C25 — Intervalos para RTP observado](B48-C25.md) | 📝 ficha (por desarrollar) | B18, B20 |
-| [B48-C26 — Eventos raros y jackpots](B48-C26.md) | 📝 ficha (por desarrollar) | B18, B20 |
-| [B48-C27 — Premios acumulados y obligaciones](B48-C27.md) | 📝 ficha (por desarrollar) | B18, B20 |
-| [B48-C28 — Separación de lógica de juego y presentación](B48-C28.md) | 📝 ficha (por desarrollar) | B18, B20 |
-| [B48-C29 — RNG físico y criptográfico](B48-C29.md) | 📝 ficha (por desarrollar) | B18, B20 |
-| [B48-C30 — Versionado de tablas de premios](B48-C30.md) | 📝 ficha (por desarrollar) | B18, B20 |
-| [B48-C31 — Pruebas de conformidad](B48-C31.md) | 📝 ficha (por desarrollar) | B18, B20 |
-| [B48-C32 — Auditoría de eventos y registros](B48-C32.md) | 📝 ficha (por desarrollar) | B18, B20 |
-| [B48-C33 — Interfaces y percepción de casi acierto](B48-C33.md) | 📝 ficha (por desarrollar) | B18, B20 |
-| [B48-C34 — Accesibilidad y protección de menores](B48-C34.md) | 📝 ficha (por desarrollar) | B18, B20 |
-| [B48-C35 — Verificación independiente de cambios](B48-C35.md) | 📝 ficha (por desarrollar) | B18, B20 |
-| [B48-C36 — Impacto de diseño sobre bienestar](B48-C36.md) | 📝 ficha (por desarrollar) | B18, B20 |
+| [B48-C02 — Tablas de premios](B48-C02.md) | 📝 ficha (por desarrollar) | B18, B20 |
+| [B48-C03 — RTP](B48-C03.md) | 📝 ficha (por desarrollar) | B18, B20 |
+| [B48-C04 — Volatilidad](B48-C04.md) | 📝 ficha (por desarrollar) | B18, B20 |
+| [B48-C05 — Frecuencia de pago](B48-C05.md) | 📝 ficha (por desarrollar) | B18, B20 |
+| [B48-C06 — Eventos bonus](B48-C06.md) | 📝 ficha (por desarrollar) | B18, B20 |
+| [B48-C07 — Diseño de interfaces](B48-C07.md) | 📝 ficha (por desarrollar) | B18, B20 |
+| [B48-C08 — Certificación](B48-C08.md) | 📝 ficha (por desarrollar) | B18, B20 |
+| [B48-C09 — Pruebas estadísticas](B48-C09.md) | 📝 ficha (por desarrollar) | B18, B20 |
+| [B48-C10 — Transparencia](B48-C10.md) | 📝 ficha (por desarrollar) | B18, B20 |
+| [B48-C11 — Máquinas de estados y resultados](B48-C11.md) | 📝 ficha (por desarrollar) | B18, B20 |
+| [B48-C12 — Distribuciones de premios discretas](B48-C12.md) | 📝 ficha (por desarrollar) | B18, B20 |
+| [B48-C13 — Volatilidad y frecuencia de resultados](B48-C13.md) | 📝 ficha (por desarrollar) | B18, B20 |
+| [B48-C14 — Retorno teórico versus observado](B48-C14.md) | 📝 ficha (por desarrollar) | B18, B20 |
+| [B48-C15 — Intervalos para RTP observado](B48-C15.md) | 📝 ficha (por desarrollar) | B18, B20 |
+| [B48-C16 — Eventos raros y jackpots](B48-C16.md) | 📝 ficha (por desarrollar) | B18, B20 |
+| [B48-C17 — Premios acumulados y obligaciones](B48-C17.md) | 📝 ficha (por desarrollar) | B18, B20 |
+| [B48-C18 — Separación de lógica de juego y presentación](B48-C18.md) | 📝 ficha (por desarrollar) | B18, B20 |
+| [B48-C19 — RNG físico y criptográfico](B48-C19.md) | 📝 ficha (por desarrollar) | B18, B20 |
+| [B48-C20 — Versionado de tablas de premios](B48-C20.md) | 📝 ficha (por desarrollar) | B18, B20 |
+| [B48-C21 — Pruebas de conformidad](B48-C21.md) | 📝 ficha (por desarrollar) | B18, B20 |
+| [B48-C22 — Auditoría de eventos y registros](B48-C22.md) | 📝 ficha (por desarrollar) | B18, B20 |
+| [B48-C23 — Interfaces y percepción de casi acierto](B48-C23.md) | 📝 ficha (por desarrollar) | B18, B20 |
+| [B48-C24 — Accesibilidad y protección de menores](B48-C24.md) | 📝 ficha (por desarrollar) | B18, B20 |
+| [B48-C25 — Verificación independiente de cambios](B48-C25.md) | 📝 ficha (por desarrollar) | B18, B20 |
+| [B48-C26 — Impacto de diseño sobre bienestar](B48-C26.md) | 📝 ficha (por desarrollar) | B18, B20 |
 <!-- clases:fin -->
 
 ## Clase por clase
@@ -159,151 +159,151 @@ La pregunta es de dónde sale el azar dentro de una máquina. Un generador de n�
 
 Un ejemplo breve: si el generador entrega números de 0 a 9999 y el juego toma uno por partida, cada valor debe salir con la misma probabilidad, una entre diez mil. Lo que más cuesta es aceptar que «parecer aleatorio» es una propiedad que se mide con pruebas, no con la vista. Conecta con Pruebas estadísticas, que las diseña, con RNG físico y criptográfico, que amplía el origen del azar, y con Tablas de premios, que es lo primero que consume esos números.
 
-### B48-C03 — Tablas de premios
+### B48-C02 — Tablas de premios
 
 La pregunta es cómo se convierte un número aleatorio en un pago. Una tabla de premios, o *paytable*, lista los resultados posibles, la probabilidad de cada uno y lo que paga. La idea central es que esa tabla es la definición completa del juego desde el punto de vista matemático. Con ella se calcula todo lo demás.
 
 Un ejemplo: en un juego ficticio, el 65 % de las partidas no paga nada, el 25 % devuelve la apuesta y el resto paga entre 2 y 500 veces. La suma de las probabilidades debe dar exactamente uno. Lo que cuesta es distinguir entre la probabilidad de un símbolo en un rodillo y la probabilidad del premio final, que combina varios rodillos. Conecta con RTP, que se calcula a partir de la tabla, con Distribuciones de premios discretas, que la formaliza, y con Versionado de tablas de premios.
 
-### B48-C05 — RTP
+### B48-C03 — RTP
 
 La pregunta es cuánto devuelve un juego a largo plazo. El RTP, o retorno al jugador, es el promedio de lo que se paga dividido entre lo que se apuesta. Matemáticamente es la esperanza del premio por unidad apostada. La idea central es que describe un promedio teórico sobre un número enorme de partidas, no lo que ocurrirá en una sesión.
 
 Un ejemplo: si el RTP es 0,92, por cada unidad apostada se devuelven en promedio 0,92 y 0,08 se queda en la casa. Esa diferencia es la ventaja de la casa. Lo que más cuesta es no leerlo como una garantía individual. Un RTP del 92 % no significa que cada persona recupere 92 de cada 100. Conecta con Tablas de premios, con Retorno teórico versus observado y con Intervalos para RTP observado.
 
-### B48-C07 — Volatilidad
+### B48-C04 — Volatilidad
 
 La pregunta es cuánto se mueven los resultados alrededor del promedio. Dos juegos pueden tener el mismo RTP y comportarse de manera muy distinta. La volatilidad, también llamada varianza del juego, mide esa dispersión. La idea central es que un juego muy volátil paga poco a menudo y mucho muy de vez en cuando, mientras que uno poco volátil paga cantidades pequeñas con frecuencia.
 
 Un ejemplo: en el juego ficticio del bloque, la desviación típica de un premio por partida es de unas 6,9 unidades, aunque el retorno medio sea 0,92. Lo que cuesta es entender que la volatilidad no cambia el promedio, pero sí cambia el camino. Conecta con Frecuencia de pago, con Volatilidad y frecuencia de resultados y con Eventos raros y jackpots.
 
-### B48-C09 — Frecuencia de pago
+### B48-C05 — Frecuencia de pago
 
 La pregunta es cada cuántas partidas se recibe algún premio. La frecuencia de pago, o *hit frequency*, es la probabilidad de que una partida pague algo distinto de cero. La idea central es que se calcula sumando las probabilidades de todos los resultados con premio.
 
 Un ejemplo: en la tabla ficticia, 25 % + 6 % + 3 % + 0,8 % + 0,19 % + 0,01 % da 35 %. Más o menos una de cada tres partidas paga algo. Lo que cuesta es confundirla con el RTP: una frecuencia alta puede convivir con un retorno bajo si los premios son pequeños, incluso menores que la apuesta. Conecta con Volatilidad, con Tablas de premios y con Interfaces, porque la frecuencia condiciona lo que la persona percibe.
 
-### B48-C11 — Eventos bonus
+### B48-C06 — Eventos bonus
 
 La pregunta es cómo encajan en el cálculo las rondas especiales: tiradas gratis, minijuegos o multiplicadores. Un evento bonus es una fase del juego que se activa con cierta probabilidad y que tiene su propia tabla de resultados. La idea central es que se calcula en dos etapas: la probabilidad de activarlo y el valor esperado de lo que paga una vez activo.
 
 Un ejemplo: si un bonus se activa una vez cada 200 partidas y su valor esperado es 20 veces la apuesta, aporta 0,1 al retorno por partida. Lo que cuesta es no olvidar el bonus al sumar el retorno total. Conecta con Máquinas de estados, que modelan el paso al bonus, con Eventos raros y con Premios acumulados.
 
-### B48-C13 — Diseño de interfaces
+### B48-C07 — Diseño de interfaces
 
 La pregunta es qué hace la pantalla por encima de lo que dicen las matemáticas. La interfaz es todo lo que la persona ve y oye: colores, animaciones, sonidos, mensajes y botones. La idea central es que la interfaz no cambia las probabilidades, pero sí cambia lo que se percibe y lo que se recuerda.
 
 Un ejemplo: celebrar con luces y sonido un premio que devuelve menos de lo apostado puede hacer que parezca una victoria. Lo que cuesta es separar la responsabilidad del diseño de la del cálculo. Conecta con Separación de lógica de juego y presentación, con Interfaces y percepción de casi acierto y con Accesibilidad y protección de menores.
 
-### B48-C15 — Certificación
+### B48-C08 — Certificación
 
 La pregunta es quién comprueba que un juego hace lo que dice. La certificación es el proceso por el cual un laboratorio independiente prueba el generador, las tablas y el software, y emite un informe. La idea central es que la confianza no se declara, se construye con pruebas repetibles y con un tercero.
 
 Un ejemplo: el laboratorio recibe el código, la tabla de premios y la documentación, simula millones de partidas y comprueba que el retorno coincide con el declarado dentro de un margen. Lo que cuesta es saber que cada jurisdicción tiene sus propios requisitos y que deben verificarse en la fuente vigente. Conecta con Pruebas estadísticas, con Pruebas de conformidad y con Verificación independiente de cambios.
 
-### B48-C17 — Pruebas estadísticas
+### B48-C09 — Pruebas estadísticas
 
 La pregunta es cómo se decide que un generador es bueno. Una prueba estadística toma una muestra de números y calcula una medida que, si el generador es ideal, debería caer en cierto rango. La idea central es que ninguna prueba demuestra que un generador es perfecto: solo puede no encontrar defectos.
 
 Un ejemplo: se genera una muestra de 600 tiradas de un dado ficticio, se cuentan las caras y se calcula la medida de ji cuadrada. Si el valor es pequeño, no hay evidencia de sesgo. Lo que cuesta es interpretar bien el valor p y recordar que, con muchas pruebas, alguna fallará por puro azar. Conecta con RNG, con Certificación y con Pruebas de conformidad.
 
-### B48-C19 — Transparencia
+### B48-C10 — Transparencia
 
 La pregunta es qué debe poder saber la persona que usa el juego. La transparencia es la información pública sobre cómo funciona el producto: el retorno teórico, las reglas y los límites. La idea central es que informar bien no es lo mismo que informar mucho. Un dato correcto pero enterrado en letra pequeña transparenta poco.
 
 Un ejemplo: mostrar el retorno teórico y la frecuencia de pago en un lugar visible y en lenguaje claro. Lo que cuesta es equilibrar la información técnica con la comprensión de una persona sin formación. Conecta con Diseño de interfaces, con Auditoría de eventos y registros y con Impacto de diseño sobre bienestar.
 
-### B48-C21 — Máquinas de estados y resultados
+### B48-C11 — Máquinas de estados y resultados
 
 La pregunta es cómo se organiza el desarrollo de una partida. Una máquina de estados describe el juego como una lista de situaciones y de pasos permitidos entre ellas: esperando apuesta, girando, evaluando, pagando, en bonus. La idea central es que en cada estado solo ciertas acciones son válidas, y eso evita errores y trampas.
 
 Un ejemplo: no se puede pasar de «apuesta aceptada» a «premio pagado» sin haber pasado por «resultado decidido». Lo que cuesta es modelar los casos límite, como un corte de energía a mitad de una partida. Conecta con Auditoría de eventos y registros, con Eventos bonus y con Separación de lógica de juego y presentación.
 
-### B48-C22 — Distribuciones de premios discretas
+### B48-C12 — Distribuciones de premios discretas
 
 La pregunta es cómo se describe matemáticamente el premio de una partida. El premio es una variable aleatoria discreta: toma un número finito de valores, cada uno con su probabilidad. La idea central es que, con la tabla, se calculan la esperanza, la varianza, la moda y los cuantiles.
 
 Un ejemplo: en el juego ficticio, el premio más probable es 0, con 65 %, pero la media es 0,92. La media no es un valor que se pueda recibir en una partida. Lo que cuesta es aceptar que el promedio y el resultado típico son cosas distintas. Conecta con RTP, con Volatilidad y con Retorno teórico versus observado.
 
-### B48-C23 — Volatilidad y frecuencia de resultados
+### B48-C13 — Volatilidad y frecuencia de resultados
 
 La pregunta es cómo se combinan la dispersión y la frecuencia para describir el carácter de un juego. Esta clase pone juntas dos medidas y muestra cómo se parecen y cómo se distinguen. La idea central es que la frecuencia dice cuánto se cobra y la volatilidad dice cuánto se mueve el resultado.
 
 Un ejemplo: dos juegos con el mismo RTP, uno que paga siempre la mitad de las veces premios pequeños y otro que paga rara vez premios grandes, tienen volatilidades muy distintas. Se estudian también las rachas, es decir, cuántas partidas seguidas sin premio son normales. Lo que cuesta es la intuición sobre rachas: son más largas de lo que se espera. Conecta con Frecuencia de pago y con Eventos raros.
 
-### B48-C24 — Retorno teórico versus observado
+### B48-C14 — Retorno teórico versus observado
 
 La pregunta es por qué el retorno medido nunca coincide exactamente con el calculado. El retorno teórico sale de la tabla. El observado sale de una muestra de partidas reales o simuladas. La idea central es que la diferencia entre ambos es esperable y depende del tamaño de la muestra.
 
 Un ejemplo: tras 100.000 partidas simuladas del juego ficticio, el retorno observado fue 0,9225 frente al teórico 0,92. La diferencia es pequeña, pero con 1.000 partidas habría sido normal una diferencia mucho mayor. Lo que cuesta es no ver señales donde solo hay ruido. Conecta con Intervalos para RTP observado y con Pruebas de conformidad.
 
-### B48-C25 — Intervalos para RTP observado
+### B48-C15 — Intervalos para RTP observado
 
 La pregunta es cuánto puede alejarse el retorno observado del teórico solo por azar. Un intervalo de confianza da un rango razonable para ese retorno. La idea central es que el ancho del rango depende de la desviación típica del premio y del tamaño de la muestra: disminuye con la raíz del número de partidas.
 
 Un ejemplo: con una desviación típica de 6,9 y 100.000 partidas, el margen al 95 % es de unos 0,043. Lo que cuesta es entender por qué se necesitan muchísimas partidas para afinar la medida cuando hay premios raros y altos. Conecta con Retorno teórico versus observado, con Pruebas de conformidad y con la aproximación normal de B20.
 
-### B48-C26 — Eventos raros y jackpots
+### B48-C16 — Eventos raros y jackpots
 
 La pregunta es cómo pensar en sucesos muy poco probables. Un jackpot es un premio máximo con probabilidad muy pequeña. La idea central es que «muy raro» no significa «imposible» ni «le toca a alguien»: depende de cuántas partidas se jueguen en total.
 
 Un ejemplo: con probabilidad 1 entre 10.000 por partida, la probabilidad de verlo al menos una vez en 10.000 partidas es 63 %, no 100 %. Lo que cuesta es la ilusión de que, tras muchas partidas sin él, el premio «está por salir». Conecta con Volatilidad, con Premios acumulados y con Retorno teórico versus observado.
 
-### B48-C27 — Premios acumulados y obligaciones
+### B48-C17 — Premios acumulados y obligaciones
 
 La pregunta es cómo se financia y se comporta un premio que crece. Un premio acumulado, o progresivo, se alimenta con una pequeña parte de cada apuesta hasta que alguien lo gana. La idea central es que esa parte forma una obligación: dinero que ya no pertenece al operador y debe pagarse.
 
 Un ejemplo: si cada apuesta aporta un 1 % al fondo, el retorno total de un juego con base 0,95 sube a 0,96 al contar el fondo. Lo que cuesta es modelar el retorno cuando el premio varía con el tiempo. Conecta con Eventos raros y jackpots, con Auditoría de eventos y registros y con Transparencia.
 
-### B48-C28 — Separación de lógica de juego y presentación
+### B48-C18 — Separación de lógica de juego y presentación
 
 La pregunta es por qué se separa el cerebro del juego de su pantalla. La lógica decide el resultado y la presentación lo muestra. La idea central es que, si están separadas, se puede probar y certificar la lógica sin depender de animaciones, y se puede cambiar la apariencia sin tocar las probabilidades.
 
 Un ejemplo: cambiar los dibujos de los símbolos no debería obligar a repetir las pruebas del retorno. Lo que cuesta es mantener la separación en un producto real, donde la tentación de «ajustar» lo que se ve es constante. Conecta con Diseño de interfaces, con Máquinas de estados y con Verificación independiente de cambios.
 
-### B48-C29 — RNG físico y criptográfico
+### B48-C19 — RNG físico y criptográfico
 
 La pregunta es qué tipos de fuente de azar existen y cuándo conviene cada una. Un generador físico toma ruido de un fenómeno del mundo real. Un generador criptográfico es un algoritmo diseñado para que sea inviable predecir su siguiente salida. La idea central es que el azar de calidad depende de la entropía, la cantidad de incertidumbre real que alimenta al generador.
 
 Un ejemplo: un generador que arranca siempre con la misma semilla produce siempre la misma secuencia, y eso es un defecto grave en producción, aunque sea útil en una prueba. Lo que cuesta es distinguir entre «estadísticamente bueno» y «impredecible para un adversario». Conecta con RNG, con Pruebas estadísticas y con Certificación.
 
-### B48-C30 — Versionado de tablas de premios
+### B48-C20 — Versionado de tablas de premios
 
 La pregunta es cómo se controlan los cambios en la definición del juego. Versionar una tabla es darle un identificador y una huella, de modo que cada partida quede asociada a la versión exacta con que se jugó. La idea central es que un cambio de tabla es un cambio de producto y debe tratarse como tal.
 
 Un ejemplo: pasar un premio de 20 a 25 veces la apuesta altera el retorno y exige repetir cálculos y pruebas. Lo que cuesta es la disciplina de no editar tablas «a mano». Conecta con Tablas de premios, con Verificación independiente de cambios y con Auditoría de eventos y registros.
 
-### B48-C31 — Pruebas de conformidad
+### B48-C21 — Pruebas de conformidad
 
 La pregunta es cómo se comprueba que el juego instalado coincide con el juego aprobado. Una prueba de conformidad compara el comportamiento real con la especificación. La idea central es que se verifica tanto el cálculo, por ejemplo el retorno, como las reglas, por ejemplo que no se pague dos veces el mismo premio.
 
 Un ejemplo: se ejecutan millones de partidas simuladas y se comprueba que el retorno cae dentro del intervalo esperado. Lo que cuesta es decidir qué margen se considera aceptable. Conecta con Certificación, con Intervalos para RTP observado y con Pruebas estadísticas.
 
-### B48-C32 — Auditoría de eventos y registros
+### B48-C22 — Auditoría de eventos y registros
 
 La pregunta es qué debe anotar el sistema para poder reconstruir lo ocurrido. Un registro de eventos guarda cada apuesta, cada resultado y cada cambio de estado con sello de tiempo. La idea central es que un buen registro permite responder a una disputa sin depender de la memoria de nadie.
 
 Un ejemplo: si una persona reclama un premio, el registro debe mostrar el número generado, la versión de la tabla y el pago. Lo que cuesta es equilibrar el detalle con la privacidad, porque el registro no debe guardar datos personales innecesarios. Conecta con Máquinas de estados, con Transparencia y con Versionado de tablas.
 
-### B48-C33 — Interfaces y percepción de casi acierto
+### B48-C23 — Interfaces y percepción de casi acierto
 
 La pregunta es por qué ciertos resultados parecen «casi premios». Un casi acierto es un resultado perdedor que se muestra visualmente cerca de uno ganador. La idea central es que la mente lo interpreta como una señal de que se estuvo cerca, aunque matemáticamente sea una pérdida como cualquier otra.
 
 Un ejemplo: con tres rodillos de diez posiciones y un símbolo máximo por rodillo, ver exactamente dos de tres es 27 veces más frecuente que ver los tres. Lo que cuesta es separar la medida matemática de la percepción. Conecta con Diseño de interfaces, con Impacto de diseño sobre bienestar y con Transparencia.
 
-### B48-C34 — Accesibilidad y protección de menores
+### B48-C24 — Accesibilidad y protección de menores
 
 La pregunta es cómo se diseña para que el producto sea usable por todas las personas y no esté al alcance de quienes no deben usarlo. La accesibilidad es la capacidad de usar el producto con distintas capacidades visuales, auditivas, motoras y cognitivas. La protección de menores son los controles que impiden el acceso a quien no tiene edad.
 
 Un ejemplo: ofrecer contraste suficiente, texto legible y avisos que no dependan solo del color. Lo que cuesta es que los requisitos concretos varían según la jurisdicción y deben verificarse en la norma vigente. Conecta con Diseño de interfaces, con Transparencia y con Impacto de diseño sobre bienestar.
 
-### B48-C35 — Verificación independiente de cambios
+### B48-C25 — Verificación independiente de cambios
 
 La pregunta es cómo se asegura que una modificación no altera lo aprobado. Cada cambio de código, de tabla o de configuración debe ser revisado por alguien que no lo hizo. La idea central es que la independencia reduce los errores y los conflictos de interés.
 
 Un ejemplo: un cambio que solo toca colores debe poder demostrarse que no toca la lógica, por ejemplo comparando la huella del módulo de cálculo antes y después. Lo que cuesta es saber qué cambios son menores y cuáles exigen volver a certificar. Conecta con Separación de lógica y presentación, con Versionado de tablas y con Certificación.
 
-### B48-C36 — Impacto de diseño sobre bienestar
+### B48-C26 — Impacto de diseño sobre bienestar
 
 La pregunta es qué efectos tiene el diseño de un juego sobre la salud y las finanzas de las personas. El bienestar se estudia con evidencia, no con intuiciones. La idea central es que decisiones de diseño aparentemente neutrales, como la velocidad de juego, los sonidos de celebración o la ausencia de pausas, pueden influir en cuánto tiempo y dinero se gasta.
 

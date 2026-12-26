@@ -115,119 +115,119 @@ Fíjate en que la figura no afirma que un país reparta así. Es un molde. Cada 
 <!-- clases:inicio -->
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
-| [B45-C21 — Australia: diferencias estatales](B45-C21.md) | 📝 ficha (por desarrollar) | B41, B96 |
-| [B45-C22 — Nueva Zelanda y regulación](B45-C22.md) | 📝 ficha (por desarrollar) | B41, B96 |
-| [B45-C23 — Japón: estructuras de lotería](B45-C23.md) | 📝 ficha (por desarrollar) | B41, B96 |
-| [B45-C24 — Corea del Sur: operadores y marco público](B45-C24.md) | 📝 ficha (por desarrollar) | B41, B96 |
-| [B45-C25 — Singapur y licencias](B45-C25.md) | 📝 ficha (por desarrollar) | B41, B96 |
-| [B45-C26 — Hong Kong como región administrativa](B45-C26.md) | 📝 ficha (por desarrollar) | B41, B96 |
-| [B45-C27 — India y diversidad estatal](B45-C27.md) | 📝 ficha (por desarrollar) | B41, B96 |
-| [B45-C28 — Filipinas y loterías públicas](B45-C28.md) | 📝 ficha (por desarrollar) | B41, B96 |
-| [B45-C29 — China continental y loterías autorizadas](B45-C29.md) | 📝 ficha (por desarrollar) | B41, B96 |
-| [B45-C30 — Taiwán y particularidades regulatorias](B45-C30.md) | 📝 ficha (por desarrollar) | B41, B96 |
-| [B45-C31 — Tailandia y Vietnam](B45-C31.md) | 📝 ficha (por desarrollar) | B41, B96 |
-| [B45-C32 — Indonesia y restricciones](B45-C32.md) | 📝 ficha (por desarrollar) | B41, B96 |
-| [B45-C33 — Pacífico insular y disponibilidad de fuentes](B45-C33.md) | 📝 ficha (por desarrollar) | B41, B96 |
-| [B45-C34 — Comparación de controles digitales](B45-C34.md) | 📝 ficha (por desarrollar) | B41, B96 |
-| [B45-C35 — Evidencia de reformas por jurisdicción](B45-C35.md) | 📝 ficha (por desarrollar) | B41, B96 |
-| [B45-C36 — Puente documental hacia África y Oriente Medio en B107](B45-C36.md) | 📝 ficha (por desarrollar) | B41, B96 |
+| [B45-C01 — Australia: diferencias estatales](B45-C01.md) | 📝 ficha (por desarrollar) | B41, B96 |
+| [B45-C02 — Nueva Zelanda y regulación](B45-C02.md) | 📝 ficha (por desarrollar) | B41, B96 |
+| [B45-C03 — Japón: estructuras de lotería](B45-C03.md) | 📝 ficha (por desarrollar) | B41, B96 |
+| [B45-C04 — Corea del Sur: operadores y marco público](B45-C04.md) | 📝 ficha (por desarrollar) | B41, B96 |
+| [B45-C05 — Singapur y licencias](B45-C05.md) | 📝 ficha (por desarrollar) | B41, B96 |
+| [B45-C06 — Hong Kong como región administrativa](B45-C06.md) | 📝 ficha (por desarrollar) | B41, B96 |
+| [B45-C07 — India y diversidad estatal](B45-C07.md) | 📝 ficha (por desarrollar) | B41, B96 |
+| [B45-C08 — Filipinas y loterías públicas](B45-C08.md) | 📝 ficha (por desarrollar) | B41, B96 |
+| [B45-C09 — China continental y loterías autorizadas](B45-C09.md) | 📝 ficha (por desarrollar) | B41, B96 |
+| [B45-C10 — Taiwán y particularidades regulatorias](B45-C10.md) | 📝 ficha (por desarrollar) | B41, B96 |
+| [B45-C11 — Tailandia y Vietnam](B45-C11.md) | 📝 ficha (por desarrollar) | B41, B96 |
+| [B45-C12 — Indonesia y restricciones](B45-C12.md) | 📝 ficha (por desarrollar) | B41, B96 |
+| [B45-C13 — Pacífico insular y disponibilidad de fuentes](B45-C13.md) | 📝 ficha (por desarrollar) | B41, B96 |
+| [B45-C14 — Comparación de controles digitales](B45-C14.md) | 📝 ficha (por desarrollar) | B41, B96 |
+| [B45-C15 — Evidencia de reformas por jurisdicción](B45-C15.md) | 📝 ficha (por desarrollar) | B41, B96 |
+| [B45-C16 — Puente documental hacia África y Oriente Medio en B107](B45-C16.md) | 📝 ficha (por desarrollar) | B41, B96 |
 <!-- clases:fin -->
 
 ## Clase por clase
 
 Aquí se describe qué se estudia en cada clase. Todas siguen el mismo guion: la pregunta que responde, su idea central, un ejemplo breve y ficticio, lo que suele costar y con qué otras clases conecta. Ninguna de las dieciséis está desarrollada todavía: son fichas con el temario revisado. Lo que sigue es el mapa de lo que se estudiará, no una clase terminada. Los ejemplos de esta sección son inventados para aprender; no describen ningún país.
 
-### B45-C21 — Australia: diferencias estatales
+### B45-C01 — Australia: diferencias estatales
 
 La pregunta de esta clase es qué cambia cuando un mismo país no tiene una sola regulación sino varias. Australia es una federación, es decir, un país formado por estados y territorios con competencias propias, y en materia de juego buena parte de las decisiones se toman en ese nivel. La idea central es que «la ley de Australia» puede no existir como una sola cosa: hay que decir de qué estado o territorio se habla y qué nivel federal interviene, algo que debe verificarse en la fuente.
 
-Un ejemplo ficticio: imagina que dos estados de un país imaginario permiten el mismo juego, pero uno exige que el operador publique un informe anual de pagos y el otro no. Al comparar «el país» sin separar los estados, concluirías algo falso. Lo que suele costar es resistir la tentación de generalizar. Conecta con [B45-C27](#b45-c27--india-y-diversidad-estatal), que plantea el mismo problema en otra federación, y con [B45-C35](#b45-c35--evidencia-de-reformas-por-jurisdicción), que enseña a fechar los cambios.
+Un ejemplo ficticio: imagina que dos estados de un país imaginario permiten el mismo juego, pero uno exige que el operador publique un informe anual de pagos y el otro no. Al comparar «el país» sin separar los estados, concluirías algo falso. Lo que suele costar es resistir la tentación de generalizar. Conecta con [B45-C07](#b45-c07--india-y-diversidad-estatal), que plantea el mismo problema en otra federación, y con [B45-C15](#b45-c15--evidencia-de-reformas-por-jurisdicción), que enseña a fechar los cambios.
 
-### B45-C22 — Nueva Zelanda y regulación
+### B45-C02 — Nueva Zelanda y regulación
 
 Esta clase pregunta cómo se lee una regulación cuando el país es más pequeño y las reglas se concentran en menos niveles. La idea central es contraste: después de Australia, ver un caso con menos capas permite notar qué parte de la complejidad se debía a la estructura federal y qué parte a la naturaleza del juego. Se estudia qué tipo de texto fija las reglas, qué organismo supervisa y cómo se distribuye, en general, el dinero que no vuelve en premios, siempre a comprobar en fuente primaria.
 
-Un ejemplo ficticio: un país imaginario con una sola ley de juego y un solo organismo. Para saber si «el juego es legal», basta consultar un texto, pero hay que mirar su fecha y sus modificaciones. Lo que cuesta es creer que, por ser un caso sencillo, no necesita verificación. Conecta con Australia, de la que es contrapunto, y con [B45-C34](#b45-c34--comparación-de-controles-digitales), porque ambos países se comparan luego en controles de canal digital.
+Un ejemplo ficticio: un país imaginario con una sola ley de juego y un solo organismo. Para saber si «el juego es legal», basta consultar un texto, pero hay que mirar su fecha y sus modificaciones. Lo que cuesta es creer que, por ser un caso sencillo, no necesita verificación. Conecta con Australia, de la que es contrapunto, y con [B45-C14](#b45-c14--comparación-de-controles-digitales), porque ambos países se comparan luego en controles de canal digital.
 
-### B45-C23 — Japón: estructuras de lotería
+### B45-C03 — Japón: estructuras de lotería
 
 La pregunta aquí es cómo se organizan las loterías cuando su diseño institucional es el centro del análisis. La idea central es separar tres cosas que se confunden con facilidad: quién tiene la competencia de autorizar, quién opera el juego y a quién se destina lo recaudado. Se estudia qué tipos de juego existen, cómo se clasifican y qué parte de ellos se vende como lotería frente a otros formatos de azar, con la advertencia de que cada dato debe confirmarse.
 
-Un ejemplo ficticio: un país imaginario tiene un juego de números y otro de rasca. Ambos pueden depender de operadores distintos y de reglas distintas, aunque el público los llame a los dos «lotería». Lo que cuesta es usar una sola palabra para estructuras diferentes. Conecta con [B45-C24](#b45-c24--corea-del-sur-operadores-y-marco-público), porque las dos clases comparan modelos con fuerte presencia pública, y con B41, de donde procede la clasificación de los juegos.
+Un ejemplo ficticio: un país imaginario tiene un juego de números y otro de rasca. Ambos pueden depender de operadores distintos y de reglas distintas, aunque el público los llame a los dos «lotería». Lo que cuesta es usar una sola palabra para estructuras diferentes. Conecta con [B45-C04](#b45-c04--corea-del-sur-operadores-y-marco-público), porque las dos clases comparan modelos con fuerte presencia pública, y con B41, de donde procede la clasificación de los juegos.
 
-### B45-C24 — Corea del Sur: operadores y marco público
+### B45-C04 — Corea del Sur: operadores y marco público
 
 Esta clase responde a una pregunta de organización: qué significa que un marco sea «público» y cómo se reconoce en los textos. La idea central es que lo público puede referirse a la propiedad del operador, al origen de la autorización, al destino de los fondos o a la supervisión, y que son cuatro cosas distintas. Se estudia cómo desglosar la palabra y qué documento prueba cada parte.
 
-Un ejemplo ficticio: un operador imaginario es de propiedad estatal, pero su dinero va a una cuenta general; otro es privado, pero destina un porcentaje fijo a un fin social. Llamar «público» a ambos sin matizar engaña. Lo que más cuesta es tolerar la ambigüedad de las palabras. La clase conecta con Japón, por la comparación de estructuras, y con [B45-C25](#b45-c25--singapur-y-licencias), donde la licencia es otro modo de combinar lo público con lo privado.
+Un ejemplo ficticio: un operador imaginario es de propiedad estatal, pero su dinero va a una cuenta general; otro es privado, pero destina un porcentaje fijo a un fin social. Llamar «público» a ambos sin matizar engaña. Lo que más cuesta es tolerar la ambigüedad de las palabras. La clase conecta con Japón, por la comparación de estructuras, y con [B45-C05](#b45-c05--singapur-y-licencias), donde la licencia es otro modo de combinar lo público con lo privado.
 
-### B45-C25 — Singapur y licencias
+### B45-C05 — Singapur y licencias
 
 La pregunta de esta clase es qué es una licencia y qué cambia entre tener un monopolio, una concesión y una autorización. La idea central es que la licencia no es un sello de calidad: es una condición jurídica que autoriza algo bajo ciertas obligaciones y que puede revocarse. Se estudia cómo identificar quién concede la licencia, a quién, por cuánto tiempo y bajo qué condiciones, y cómo contrastar eso con lo que publica el regulador.
 
-Un ejemplo ficticio: dos operadores imaginarios dicen estar «licenciados», pero uno tiene una licencia nacional para un solo juego y el otro una autorización temporal para un evento. La palabra es la misma, el alcance es otro. Lo que cuesta es fiarse de los avisos comerciales en vez de leer el registro oficial. Conecta con Corea del Sur, por el reparto público-privado, y con [B45-C34](#b45-c34--comparación-de-controles-digitales), donde la licencia exige requisitos digitales.
+Un ejemplo ficticio: dos operadores imaginarios dicen estar «licenciados», pero uno tiene una licencia nacional para un solo juego y el otro una autorización temporal para un evento. La palabra es la misma, el alcance es otro. Lo que cuesta es fiarse de los avisos comerciales en vez de leer el registro oficial. Conecta con Corea del Sur, por el reparto público-privado, y con [B45-C14](#b45-c14--comparación-de-controles-digitales), donde la licencia exige requisitos digitales.
 
-### B45-C26 — Hong Kong como región administrativa
+### B45-C06 — Hong Kong como región administrativa
 
 Esta clase aborda una confusión muy común: tratar a una región administrativa como si fuera un país o como si fuera una provincia más. Hong Kong es una región administrativa especial de China, con un sistema jurídico y administrativo propio dentro de un marco más amplio. La idea central es que, para estudiar su regulación, hay que aceptar tanto la pertenencia como la diferencia, y no resolverlas por intuición.
 
-Un ejemplo ficticio: un territorio imaginario forma parte de un estado mayor pero conserva sus propias leyes de juego. Si un informe habla del estado y omite al territorio, o a la inversa, sus cifras no se pueden comparar. Lo que cuesta es mantener las dos ideas a la vez. La clase conecta con [B45-C29](#b45-c29--china-continental-y-loterías-autorizadas), que estudia el otro lado de la misma frontera, y con [B45-C30](#b45-c30--taiwán-y-particularidades-regulatorias), donde la delimitación documental también importa.
+Un ejemplo ficticio: un territorio imaginario forma parte de un estado mayor pero conserva sus propias leyes de juego. Si un informe habla del estado y omite al territorio, o a la inversa, sus cifras no se pueden comparar. Lo que cuesta es mantener las dos ideas a la vez. La clase conecta con [B45-C09](#b45-c09--china-continental-y-loterías-autorizadas), que estudia el otro lado de la misma frontera, y con [B45-C10](#b45-c10--taiwán-y-particularidades-regulatorias), donde la delimitación documental también importa.
 
-### B45-C27 — India y diversidad estatal
+### B45-C07 — India y diversidad estatal
 
 La pregunta es cómo estudiar un país con muchos estados cuando las reglas sobre loterías pueden variar de uno a otro. La idea central es la misma que en Australia, pero con otra escala y otra historia: hay un nivel central, hay niveles estatales, y cada afirmación debe indicar a cuál se refiere. Qué se permite, qué se prohíbe y quién opera puede diferir de un estado a otro, y esto debe verificarse con fuente primaria de cada uno.
 
-Un ejemplo ficticio: un país imaginario con diez estados donde tres tienen lotería propia, dos la prohíben y cinco no tienen una regla clara en las fuentes consultadas. Un titular que diga «el país permite las loterías» sería falso por exceso. Lo que más cuesta es el trabajo paciente de mirar estado por estado. Conecta con [B45-C21](#b45-c21--australia-diferencias-estatales) y con [B45-C35](#b45-c35--evidencia-de-reformas-por-jurisdicción).
+Un ejemplo ficticio: un país imaginario con diez estados donde tres tienen lotería propia, dos la prohíben y cinco no tienen una regla clara en las fuentes consultadas. Un titular que diga «el país permite las loterías» sería falso por exceso. Lo que más cuesta es el trabajo paciente de mirar estado por estado. Conecta con [B45-C01](#b45-c01--australia-diferencias-estatales) y con [B45-C15](#b45-c15--evidencia-de-reformas-por-jurisdicción).
 
-### B45-C28 — Filipinas y loterías públicas
+### B45-C08 — Filipinas y loterías públicas
 
 Esta clase se pregunta qué significa que una lotería sea pública y cómo se documenta ese carácter en un archipiélago con administración propia. La idea central es mirar el vínculo entre el juego y el interés público: quién lo organiza, cuál es su finalidad declarada y cómo se rinde cuentas. Se estudia a distinguir lo que declara un organismo sobre sí mismo de lo que verifica un tercero, y a no confundir la finalidad anunciada con el resultado medido.
 
-Un ejemplo ficticio: un organismo imaginario afirma que «parte de lo recaudado financia programas sociales». La clase enseña a preguntar qué parte, cuánto en cifras, según qué informe y de qué año. Lo que cuesta es no conformarse con la frase general. Conecta con Corea del Sur, por la noción de marco público, y con [B45-C34](#b45-c34--comparación-de-controles-digitales).
+Un ejemplo ficticio: un organismo imaginario afirma que «parte de lo recaudado financia programas sociales». La clase enseña a preguntar qué parte, cuánto en cifras, según qué informe y de qué año. Lo que cuesta es no conformarse con la frase general. Conecta con Corea del Sur, por la noción de marco público, y con [B45-C14](#b45-c14--comparación-de-controles-digitales).
 
-### B45-C29 — China continental y loterías autorizadas
+### B45-C09 — China continental y loterías autorizadas
 
 La pregunta de esta clase es qué quiere decir «autorizadas» cuando la actividad está sometida a una fuerte reserva estatal y se publica poca información detallada en idiomas accesibles. La idea central es que autorizar no equivale a liberalizar: puede significar que solo ciertos juegos, bajo ciertas entidades, están permitidos y que el resto no lo está. Se estudia cómo expresarlo con precisión y cómo señalar qué parte de la cuestión no se ha podido comprobar.
 
-Un ejemplo ficticio: en un país imaginario solo dos modalidades están autorizadas y todas las demás se consideran ilegales. Escribir que «se permiten las loterías» sin decir cuáles sería impreciso. Lo que cuesta es la barrera del idioma y de las fuentes. Conecta con [B45-C26](#b45-c26--hong-kong-como-región-administrativa), que marca la diferencia entre el continente y la región, y con [B45-C33](#b45-c33--pacífico-insular-y-disponibilidad-de-fuentes) en lo que toca a límites de evidencia.
+Un ejemplo ficticio: en un país imaginario solo dos modalidades están autorizadas y todas las demás se consideran ilegales. Escribir que «se permiten las loterías» sin decir cuáles sería impreciso. Lo que cuesta es la barrera del idioma y de las fuentes. Conecta con [B45-C06](#b45-c06--hong-kong-como-región-administrativa), que marca la diferencia entre el continente y la región, y con [B45-C13](#b45-c13--pacífico-insular-y-disponibilidad-de-fuentes) en lo que toca a límites de evidencia.
 
-### B45-C30 — Taiwán y particularidades regulatorias
+### B45-C10 — Taiwán y particularidades regulatorias
 
 Esta clase estudia cómo describir con neutralidad una jurisdicción cuyo estatus se discute en el terreno político, sin tomar posición en ese debate. A efectos de este bloque, que es documental, Taiwán se trata como un ámbito regulatorio propio: se pregunta qué norma rige allí, quién opera y qué se publica. La idea central es separar la descripción de la regulación de cualquier juicio político, y decir expresamente que se hace así por método.
 
-Un ejemplo ficticio: un informe imaginario agrupa varios territorios bajo un nombre y mezcla sus normas de juego. La clase enseña a desagregar y a anotar que la unidad de análisis es la regulación y no la soberanía. Lo que cuesta es mantener el foco sin deslizarse a otros debates. Conecta con las clases de Hong Kong y China continental, y con [B45-C35](#b45-c35--evidencia-de-reformas-por-jurisdicción) por la importancia de fechar los textos.
+Un ejemplo ficticio: un informe imaginario agrupa varios territorios bajo un nombre y mezcla sus normas de juego. La clase enseña a desagregar y a anotar que la unidad de análisis es la regulación y no la soberanía. Lo que cuesta es mantener el foco sin deslizarse a otros debates. Conecta con las clases de Hong Kong y China continental, y con [B45-C15](#b45-c15--evidencia-de-reformas-por-jurisdicción) por la importancia de fechar los textos.
 
-### B45-C31 — Tailandia y Vietnam
+### B45-C11 — Tailandia y Vietnam
 
 La pregunta es cómo estudiar dos países vecinos que no tienen por qué compartir criterios, sin suponer que se parecen porque están cerca. La idea central es que la proximidad geográfica no implica parentesco regulatorio: cada uno tiene su historia, su régimen y su manera de tratar el juego, y cada afirmación necesita su propia fuente. Se estudia el método de comparación por pares, con una tabla de cuatro columnas y sin rellenar las celdas que no se pueden respaldar.
 
-Un ejemplo ficticio: dos países imaginarios limítrofes, uno con lotería pública permitida y otro con prohibición general salvo ciertas excepciones. Concluir que «en la zona se permite» sería un error. Lo que cuesta es renunciar a las generalizaciones regionales. Conecta con [B45-C32](#b45-c32--indonesia-y-restricciones), porque ambos son estudios por pares, y con [B45-C34](#b45-c34--comparación-de-controles-digitales).
+Un ejemplo ficticio: dos países imaginarios limítrofes, uno con lotería pública permitida y otro con prohibición general salvo ciertas excepciones. Concluir que «en la zona se permite» sería un error. Lo que cuesta es renunciar a las generalizaciones regionales. Conecta con [B45-C12](#b45-c12--indonesia-y-restricciones), porque ambos son estudios por pares, y con [B45-C14](#b45-c14--comparación-de-controles-digitales).
 
-### B45-C32 — Indonesia y restricciones
+### B45-C12 — Indonesia y restricciones
 
 Esta clase pregunta cómo se estudia una jurisdicción donde el juego tiene restricciones importantes. La idea central es que describir una prohibición es tan riguroso como describir una autorización: hay que decir qué actividad se restringe, qué texto lo establece, qué excepciones existen y cómo se aplica, y todo ello debe consultarse en fuentes oficiales. La clase no enseña a eludir nada; enseña a leer y a describir restricciones sin exagerar ni minimizar.
 
 Un ejemplo ficticio: una norma imaginaria prohíbe «el juego» pero admite ciertas modalidades bajo control estatal. Un resumen que diga solo «prohibido» omitiría la excepción y uno que diga solo «permitido» omitiría la regla. Lo que cuesta es leer la letra pequeña. Conecta con Tailandia y Vietnam, por el trabajo de comparación, y con las clases sobre controles digitales y reformas.
 
-### B45-C33 — Pacífico insular y disponibilidad de fuentes
+### B45-C13 — Pacífico insular y disponibilidad de fuentes
 
 La pregunta de esta clase no es sobre una ley sino sobre el conocimiento: qué hacemos cuando hay muy poca información accesible sobre un grupo de pequeñas jurisdicciones insulares. La idea central es que la ausencia de fuentes no es una prueba de que no haya regulación, ni de que la haya. Se estudia a clasificar el hueco: no existe, existe pero no está publicado, está publicado pero en un formato o idioma que no se ha consultado.
 
-Un ejemplo ficticio: cinco islas imaginarias, de las que solo para dos hay texto legal accesible. La conclusión honesta es «dos descritas, tres sin evidencia», no «tres sin regulación». Lo que cuesta es tolerar la incertidumbre sin rellenarla. Conecta con [B45-C29](#b45-c29--china-continental-y-loterías-autorizadas), por el límite de evidencia, y con [B45-C36](#b45-c36--puente-documental-hacia-áfrica-y-oriente-medio-en-b107), que traslada el mismo cuidado a otra región.
+Un ejemplo ficticio: cinco islas imaginarias, de las que solo para dos hay texto legal accesible. La conclusión honesta es «dos descritas, tres sin evidencia», no «tres sin regulación». Lo que cuesta es tolerar la incertidumbre sin rellenarla. Conecta con [B45-C09](#b45-c09--china-continental-y-loterías-autorizadas), por el límite de evidencia, y con [B45-C16](#b45-c16--puente-documental-hacia-áfrica-y-oriente-medio-en-b107), que traslada el mismo cuidado a otra región.
 
-### B45-C34 — Comparación de controles digitales
+### B45-C14 — Comparación de controles digitales
 
 Esta clase responde cómo se comparan controles de juego en línea entre jurisdicciones sin inventar equivalencias. La idea central es construir una lista común de controles, como verificación de edad, identificación de la persona, límites de depósito, autoexclusión, auditoría de aleatoriedad y registros, y marcar para cada jurisdicción si existe, no existe o no se ha verificado. La clase se limita a controles protectores y a su lectura; no instruye a evadirlos.
 
 Un ejemplo ficticio: tres jurisdicciones imaginarias y seis controles forman una cuadrícula de dieciocho celdas. Algunas se rellenan con fuente, otras quedan en blanco con la nota «por verificar». Lo que cuesta es aceptar celdas vacías. Conecta con Singapur y con Nueva Zelanda, donde el canal digital se estudia dentro de la licencia, y con la clase de reformas, que fecha los cambios.
 
-### B45-C35 — Evidencia de reformas por jurisdicción
+### B45-C15 — Evidencia de reformas por jurisdicción
 
 La pregunta es cómo se sabe si una reforma ocurrió, cuándo y con qué efecto. La idea central es distinguir tres niveles: que una reforma fue propuesta, que fue aprobada y que fue aplicada con efectos medibles. Muchos errores nacen de tratar un proyecto como si fuera una norma o una norma como si fuera una práctica. Se estudia a construir una línea del tiempo con fuente en cada hito y a evitar atribuir causas sin evidencia.
 
-Un ejemplo ficticio: tras una reforma imaginaria, las ventas bajan. ¿Fue la reforma? Podría ser también una crisis económica o un cambio de hábitos. Lo que cuesta es renunciar a la historia causal sencilla. Conecta con las clases de federaciones, Australia e India, donde cada estado tiene su ritmo, y con [B45-C36](#b45-c36--puente-documental-hacia-áfrica-y-oriente-medio-en-b107).
+Un ejemplo ficticio: tras una reforma imaginaria, las ventas bajan. ¿Fue la reforma? Podría ser también una crisis económica o un cambio de hábitos. Lo que cuesta es renunciar a la historia causal sencilla. Conecta con las clases de federaciones, Australia e India, donde cada estado tiene su ritmo, y con [B45-C16](#b45-c16--puente-documental-hacia-áfrica-y-oriente-medio-en-b107).
 
-### B45-C36 — Puente documental hacia África y Oriente Medio en B107
+### B45-C16 — Puente documental hacia África y Oriente Medio en B107
 
 La última clase pregunta cómo se pasa de una región a otra sin perder el método. La idea central es que el puente es un conjunto de hábitos y no de datos: la lista de las cuatro preguntas, el cuaderno de tres columnas, la separación entre hechos e interpretaciones y la costumbre de anotar «por verificar». Se estudia qué se trae de Asia y Oceanía y qué hay que recalibrar al entrar en otro contexto con otras fuentes.
 

@@ -108,7 +108,7 @@ La segunda figura ilustra una idea que se estudia con detalle en las clases de d
 
 La línea discontinua roja marca el tope. Es la altura del impuesto interno sobre esa renta. Las barras azules son el crédito efectivamente aprovechable. La parte ámbar del escenario A es lo que aún se paga en el país de residencia. La parte rosada del escenario B es el exceso que no se recupera. Los números de esta figura se calculan paso a paso en uno de los ejemplos guiados.
 
-Una observación sobre la numeración. Las clases de la primera fase avanzan de C01 a C20 y las de la segunda de C21 a C38. A diferencia de otros bloques, aquí no hay saltos. La secuencia de estudio es la de la tabla de clases.
+Las clases se numeran de forma consecutiva, de C01 a C38, en el mismo orden en que se estudian.
 
 ## Las clases
 

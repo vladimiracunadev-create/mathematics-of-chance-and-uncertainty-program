@@ -39,7 +39,7 @@ El bloque se organiza en tres grandes piezas. La primera es el escenario: el hip
 
 También entran en el temario dos conceptos propios del dinero que circula en una carrera. El primero es el *pool*, que es el fondo común formado por lo que se apuesta. El segundo es el *takeout*, la parte que se retira de ese fondo antes de repartirlo. Los explicamos como aritmética de reparto, con números inventados, porque entender de dónde sale un pago es una lección valiosa de lectura crítica de cifras, venga de donde venga.
 
-Una advertencia sobre el estado del trabajo. El temario de las 22 clases está revisado, pero **ninguna de ellas está desarrollada todavía**. Hoy son fichas por desarrollar. Solo cinco clases de todo el programa, las de B01 (C01, C03, C05, C07 y C09), tienen redacción completa. Este documento es la guía de estudio del bloque: explica con calma qué se aprenderá en cada clase, pero no sustituye a las clases ni debe leerse como si ya estuvieran terminadas y revisadas por alguien ajeno al proyecto.
+Una advertencia sobre el estado del trabajo. El temario de las 22 clases está revisado, pero **ninguna de ellas está desarrollada todavía**. Hoy son fichas por desarrollar. Solo cinco clases de todo el programa, las de B01 (C01, C02, C03, C04 y C05), tienen redacción completa. Este documento es la guía de estudio del bloque: explica con calma qué se aprenderá en cada clase, pero no sustituye a las clases ni debe leerse como si ya estuvieran terminadas y revisadas por alguien ajeno al proyecto.
 
 Otra advertencia, igual de importante. En temas de historia, derecho e industria no daremos fechas, cifras, nombres de leyes ni porcentajes concretos de ningún país. No porque no existan, sino porque cambian con el tiempo y con la jurisdicción, y un dato desactualizado engaña más que ayuda. Lo que sí daremos son **preguntas y métodos**: cómo se lee un reglamento, cómo se separa un hecho de una interpretación y cómo se comprueba si dos cifras se pueden comparar. Todo dato concreto debe verificarse en la fuente primaria y con la versión vigente.
 
@@ -111,7 +111,7 @@ La segunda figura se dedica a una idea más estrecha, pero muy instructiva: cóm
 
 En la figura, un fondo de 100.000 unidades pierde el 18 % y deja 82.000 unidades. Si 20.000 de esas unidades estaban en el boleto ganador, cada unidad cobra 4,10. No es un dato de ningún lugar: es una cuenta para aprender a leer cualquier reparto. En la clase de takeout se verá con más calma, y en los ejemplos guiados de esta guía se resuelve con código.
 
-Un detalle de numeración que conviene conocer. Los identificadores de las clases del núcleo avanzan de dos en dos (C01, C03, C05 y así hasta C19), mientras que los de la profundización avanzan de uno en uno (C21 a C32). Es una herencia del programa y no indica dificultad. Lo que manda es la secuencia de estudio de la tabla.
+Las clases se numeran de forma consecutiva, de C01 a C22, en el mismo orden en que se estudian.
 
 ## Las clases
 
@@ -119,27 +119,27 @@ Un detalle de numeración que conviene conocer. Los identificadores de las clase
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
 | [B51-C01 — Hipódromos](B51-C01.md) | 📝 ficha (por desarrollar) | B21 |
-| [B51-C03 — Participantes](B51-C03.md) | 📝 ficha (por desarrollar) | B21 |
-| [B51-C05 — Distancia](B51-C05.md) | 📝 ficha (por desarrollar) | B21 |
-| [B51-C07 — Superficie](B51-C07.md) | 📝 ficha (por desarrollar) | B21 |
-| [B51-C09 — Clima](B51-C09.md) | 📝 ficha (por desarrollar) | B21 |
-| [B51-C11 — Handicap](B51-C11.md) | 📝 ficha (por desarrollar) | B21 |
-| [B51-C13 — Resultados](B51-C13.md) | 📝 ficha (por desarrollar) | B21 |
-| [B51-C15 — Pools](B51-C15.md) | 📝 ficha (por desarrollar) | B21 |
-| [B51-C17 — Takeout](B51-C17.md) | 📝 ficha (por desarrollar) | B21 |
-| [B51-C19 — Reglamentos](B51-C19.md) | 📝 ficha (por desarrollar) | B21 |
-| [B51-C21 — Tipos de carreras y reglamentos](B51-C21.md) | 📝 ficha (por desarrollar) | B21 |
-| [B51-C22 — Edad y categorías de caballos](B51-C22.md) | 📝 ficha (por desarrollar) | B21 |
-| [B51-C23 — Condiciones de pista y mediciones](B51-C23.md) | 📝 ficha (por desarrollar) | B21 |
-| [B51-C24 — Jockeys y entrenadores como factores](B51-C24.md) | 📝 ficha (por desarrollar) | B21 |
-| [B51-C25 — Handicap y criterios de asignación](B51-C25.md) | 📝 ficha (por desarrollar) | B21 |
-| [B51-C26 — Cronometraje y empates](B51-C26.md) | 📝 ficha (por desarrollar) | B21 |
-| [B51-C27 — Retiradas y resultados oficiales](B51-C27.md) | 📝 ficha (por desarrollar) | B21 |
-| [B51-C28 — Calendario y estacionalidad](B51-C28.md) | 📝 ficha (por desarrollar) | B21 |
-| [B51-C29 — Bienestar animal y controles veterinarios](B51-C29.md) | 📝 ficha (por desarrollar) | B21 |
-| [B51-C30 — Fuentes de datos oficiales](B51-C30.md) | 📝 ficha (por desarrollar) | B21 |
-| [B51-C31 — Diferencias entre jurisdicciones](B51-C31.md) | 📝 ficha (por desarrollar) | B21 |
-| [B51-C32 — Limitaciones de comparabilidad](B51-C32.md) | 📝 ficha (por desarrollar) | B21 |
+| [B51-C02 — Participantes](B51-C02.md) | 📝 ficha (por desarrollar) | B21 |
+| [B51-C03 — Distancia](B51-C03.md) | 📝 ficha (por desarrollar) | B21 |
+| [B51-C04 — Superficie](B51-C04.md) | 📝 ficha (por desarrollar) | B21 |
+| [B51-C05 — Clima](B51-C05.md) | 📝 ficha (por desarrollar) | B21 |
+| [B51-C06 — Handicap](B51-C06.md) | 📝 ficha (por desarrollar) | B21 |
+| [B51-C07 — Resultados](B51-C07.md) | 📝 ficha (por desarrollar) | B21 |
+| [B51-C08 — Pools](B51-C08.md) | 📝 ficha (por desarrollar) | B21 |
+| [B51-C09 — Takeout](B51-C09.md) | 📝 ficha (por desarrollar) | B21 |
+| [B51-C10 — Reglamentos](B51-C10.md) | 📝 ficha (por desarrollar) | B21 |
+| [B51-C11 — Tipos de carreras y reglamentos](B51-C11.md) | 📝 ficha (por desarrollar) | B21 |
+| [B51-C12 — Edad y categorías de caballos](B51-C12.md) | 📝 ficha (por desarrollar) | B21 |
+| [B51-C13 — Condiciones de pista y mediciones](B51-C13.md) | 📝 ficha (por desarrollar) | B21 |
+| [B51-C14 — Jockeys y entrenadores como factores](B51-C14.md) | 📝 ficha (por desarrollar) | B21 |
+| [B51-C15 — Handicap y criterios de asignación](B51-C15.md) | 📝 ficha (por desarrollar) | B21 |
+| [B51-C16 — Cronometraje y empates](B51-C16.md) | 📝 ficha (por desarrollar) | B21 |
+| [B51-C17 — Retiradas y resultados oficiales](B51-C17.md) | 📝 ficha (por desarrollar) | B21 |
+| [B51-C18 — Calendario y estacionalidad](B51-C18.md) | 📝 ficha (por desarrollar) | B21 |
+| [B51-C19 — Bienestar animal y controles veterinarios](B51-C19.md) | 📝 ficha (por desarrollar) | B21 |
+| [B51-C20 — Fuentes de datos oficiales](B51-C20.md) | 📝 ficha (por desarrollar) | B21 |
+| [B51-C21 — Diferencias entre jurisdicciones](B51-C21.md) | 📝 ficha (por desarrollar) | B21 |
+| [B51-C22 — Limitaciones de comparabilidad](B51-C22.md) | 📝 ficha (por desarrollar) | B21 |
 <!-- clases:fin -->
 
 ## Clase por clase
@@ -154,7 +154,7 @@ La idea central es que el lugar forma parte del experimento. Un resultado nunca 
 
 Lo que suele costar es abandonar la idea de que «una pista es una pista». Se estudian además los aspectos de organización: quién gestiona el recinto, qué autoridad lo supervisa y qué datos publica. Esta clase abre el bloque y conecta de inmediato con distancia, superficie y condiciones de pista.
 
-### B51-C03 — Participantes
+### B51-C02 — Participantes
 
 ¿Quiénes intervienen en una carrera? Esta clase hace el censo. Están los caballos, que son los competidores. Están los jinetes, que los montan y toman decisiones durante la carrera. Están los entrenadores, que los preparan. Y están los propietarios y los responsables de la organización, como comisarios y veterinarios.
 
@@ -162,7 +162,7 @@ La idea central es que «participante» no es un solo tipo de cosa. Cada uno apo
 
 Lo que cuesta es entender que esos participantes no son independientes: comparten entrenador, pista y circunstancias. Esa dependencia aparecerá en bloques posteriores de modelamiento. La clase prepara el terreno para las de edad y categorías y para la de jockeys y entrenadores como factores.
 
-### B51-C05 — Distancia
+### B51-C03 — Distancia
 
 ¿Cuánto se corre y en qué unidades? La distancia parece un dato trivial y no lo es. Se mide en metros en unos lugares y en estadios o millas en otros. Un estadio (en inglés, *furlong*) equivale a 220 yardas, es decir, 201,168 metros, y una milla son ocho estadios, esto es, 1.609,344 metros. Esos factores de conversión son universalmente conocidos.
 
@@ -170,7 +170,7 @@ La idea central es que la distancia cambia la naturaleza de la carrera. Una carr
 
 Lo que cuesta es la rutina de convertir unidades con cuidado, tarea que enlaza con el bloque de aritmética. La clase se conecta con cronometraje, con condiciones de pista y con la de limitaciones de comparabilidad, porque una misma distancia nominal puede recorrerse en trazados distintos.
 
-### B51-C07 — Superficie
+### B51-C04 — Superficie
 
 ¿Sobre qué se corre? La superficie es el material de la pista. Las categorías habituales son la hierba (césped), la arena o tierra, y las superficies sintéticas. Cada una responde de manera distinta al peso, a la lluvia y al desgaste, y cada una exige algo diferente al caballo.
 
@@ -178,7 +178,7 @@ La idea central es que la superficie es una variable categórica que condiciona 
 
 Lo difícil es que las categorías no son tan limpias como parecen. Los nombres de superficies y sus subtipos varían de un lugar a otro, y una misma palabra puede designar cosas distintas. La clase conecta con clima, condiciones de pista y, sobre todo, con la lectura de datos de fuentes diferentes.
 
-### B51-C09 — Clima
+### B51-C05 — Clima
 
 ¿Qué influye desde fuera de la pista? El clima: lluvia, temperatura, viento, humedad. La clase explica cómo el tiempo atmosférico afecta a la pista y, de forma indirecta, al resultado. La lluvia, por ejemplo, cambia la consistencia del suelo. El viento puede favorecer o frenar a los caballos en la recta.
 
@@ -186,7 +186,7 @@ La idea central es que el clima actúa como un **intermediario**: no corre nadie
 
 Lo que cuesta es separar causa y correlación. Es fácil atribuir un resultado «al clima» cuando solo hay una coincidencia. La clase conecta con superficie, calendario y estacionalidad, y con la medición de condiciones, donde se aprende que el estado de la pista es una estimación hecha por personas.
 
-### B51-C11 — Handicap
+### B51-C06 — Handicap
 
 ¿Cómo se iguala una competición desigual? Un handicap es un sistema que asigna ventajas o cargas para que los participantes tengan oportunidades más parecidas. En hípica, lo más conocido es asignar pesos distintos: al caballo considerado mejor se le da más peso para llevar.
 
@@ -194,7 +194,7 @@ La idea central es que el handicap es una **regla de igualación**, no una predi
 
 Se estudia qué se busca (equilibrio), cómo se calcula y qué efectos tiene. Cuesta entender que un handicap perfecto sería aquel donde todos tuvieran igual probabilidad, algo que en la práctica no se logra. La clase conecta con la de criterios de asignación, con edad y categorías y con resultados.
 
-### B51-C13 — Resultados
+### B51-C07 — Resultados
 
 ¿Qué queda registrado cuando termina la carrera? La clase estudia la anatomía de un resultado: el orden de llegada, las distancias entre llegadas, el tiempo del ganador y, en su caso, las observaciones de los comisarios. Cada dato tiene su propia lógica de medición.
 
@@ -202,7 +202,7 @@ La idea central es que un resultado es un **registro construido**, no un hecho b
 
 Lo que cuesta es leer con atención lo que significan columnas aparentemente simples. Esta clase enlaza con cronometraje y empates, con retiradas y resultados oficiales y con pools, porque los pagos dependen del resultado.
 
-### B51-C15 — Pools
+### B51-C08 — Pools
 
 ¿Qué es un pool y cómo se forma? Un pool es el fondo común que se constituye con lo que aportan quienes participan en una modalidad de apuesta organizada en forma mutua. A diferencia de un pago fijo contra una casa, el pago depende de cómo se reparte el total.
 
@@ -210,7 +210,7 @@ La idea central es aritmética de reparto: lo que se cobra es una porción del t
 
 Lo que cuesta es captar que el pago no refleja una «probabilidad real», sino la distribución del dinero entre los participantes. Es un resultado de reparto, no una medida del mundo. La clase prepara el takeout y conecta con resultados y reglamentos.
 
-### B51-C17 — Takeout
+### B51-C09 — Takeout
 
 ¿Qué parte del pool no se reparte? El takeout (también llamado deducción) es la fracción que se retira del pool antes de repartirlo. De ella suelen salir costes de organización, impuestos o aportes a otros fines, según cada jurisdicción. No hay una cifra universal.
 
@@ -218,7 +218,7 @@ La idea central es muy matemática: si se retira una fracción t del total, qued
 
 Lo que suele costar es ver que esa suma mayor que uno no es un error, sino el reflejo de la deducción. La clase conecta con pools y con fuentes de datos, y es un buen momento para recordar los porcentajes de B01.
 
-### B51-C19 — Reglamentos
+### B51-C10 — Reglamentos
 
 ¿Quién fija las reglas y cómo se leen? Un reglamento es el conjunto de normas que rige las carreras: quién puede participar, cómo se parte, qué se sanciona y cómo se resuelven las dudas. Lo emiten autoridades o entidades de cada lugar y se actualiza con el tiempo.
 
@@ -226,7 +226,7 @@ La idea central es aprender a **leer normas**: identificar quién la dicta, desd
 
 Lo difícil es resistir la tentación de generalizar. Una regla encontrada en un lugar no es «la regla de la hípica». Esta clase cierra el núcleo conceptual y conecta con tipos de carreras, diferencias entre jurisdicciones y bienestar animal.
 
-### B51-C21 — Tipos de carreras y reglamentos
+### B51-C11 — Tipos de carreras y reglamentos
 
 ¿Todas las carreras son iguales? No. Existen carreras de velocidad en plano, de obstáculos, con jinetes profesionales o aficionados, de distintos niveles de dotación y de distintas condiciones de admisión. La clase organiza esa variedad en una taxonomía simple.
 
@@ -234,7 +234,7 @@ La idea central es que el **tipo de carrera** define qué comparaciones son razo
 
 Se estudia cómo cada tipo se vincula con su reglamento. Lo que cuesta es memorizar nombres que cambian de un lugar a otro. Por eso la clase insiste en el método de clasificación más que en las etiquetas, y se conecta con handicap, edad y categorías y reglamentos.
 
-### B51-C22 — Edad y categorías de caballos
+### B51-C12 — Edad y categorías de caballos
 
 ¿Cómo se agrupa a los caballos? Por edad, por sexo y por nivel de experiencia o de logros. Esas categorías determinan en qué carreras pueden entrar. La clase explica por qué se usan y cómo se calcula la edad a efectos de competencia, algo que depende de la normativa de cada lugar.
 
@@ -242,7 +242,7 @@ La idea central es que las categorías buscan **comparar a los comparables**. Un
 
 Lo que cuesta es entender que la edad no equivale a calidad y que la categoría es una etiqueta administrativa, no una medida. La clase conecta con participantes, con handicap y con tipos de carreras.
 
-### B51-C23 — Condiciones de pista y mediciones
+### B51-C13 — Condiciones de pista y mediciones
 
 ¿Cómo se describe el estado del suelo y quién lo mide? El estado de la pista se resume con etiquetas, como «firme» o «pesada». Esas etiquetas son escalas ordinales que se asignan por observación o con instrumentos, y varían por jurisdicción.
 
@@ -250,7 +250,7 @@ La idea central es que una etiqueta de estado de pista es una **medición con in
 
 Se estudian el error de medición y la comparabilidad de escalas, con enlace directo a estadística descriptiva (B21). Esta clase conecta con superficie, clima y cronometraje.
 
-### B51-C24 — Jockeys y entrenadores como factores
+### B51-C14 — Jockeys y entrenadores como factores
 
 ¿Cuánto importa quién monta y quién entrena? La clase plantea la pregunta con cuidado, porque es una de las más tentadoras y más fáciles de responder mal. Jinete y entrenador son factores humanos que podrían influir en el resultado, pero se confunden con otros factores.
 
@@ -258,7 +258,7 @@ La idea central es la **confusión de causas**. Un jinete con muy buenos resulta
 
 Lo difícil es resistir la narrativa del «mérito» sin separar efectos. La clase conecta con participantes, con handicap y, más adelante en el programa, con modelos donde se ajusta por varios factores a la vez.
 
-### B51-C25 — Handicap y criterios de asignación
+### B51-C15 — Handicap y criterios de asignación
 
 Esta clase profundiza en la anterior: ¿con qué criterios se decide cuánto peso lleva cada caballo? Aquí interesan los criterios y su justificación, la transparencia del proceso y sus límites.
 
@@ -266,7 +266,7 @@ La idea central es que asignar una carga es una **decisión con reglas explícit
 
 Se estudia cómo preguntar por el criterio: qué datos se usan, qué periodo cubren, cómo se actualiza una valoración. Lo que cuesta es aceptar que no existe una asignación única «correcta». La clase conecta con edad y categorías, con resultados y con diferencias entre jurisdicciones.
 
-### B51-C26 — Cronometraje y empates
+### B51-C16 — Cronometraje y empates
 
 ¿Cómo se mide el tiempo y qué pasa cuando dos llegan juntos? El cronometraje registra el tiempo de cada carrera con cierta precisión que depende de la tecnología. Un empate en la llegada, llamado en inglés *dead heat*, ocurre cuando no se puede separar a dos o más participantes.
 
@@ -274,7 +274,7 @@ La idea central es que medir tiene un límite de resolución. Si el instrumento 
 
 El empate plantea además un problema de reparto: qué se hace con premios y pagos. Eso depende del reglamento. La clase conecta con resultados, pools y distancia, y se vincula con la noción de redondeo de B01.
 
-### B51-C27 — Retiradas y resultados oficiales
+### B51-C17 — Retiradas y resultados oficiales
 
 ¿Puede cambiar un resultado después de la carrera? Sí. Un caballo puede retirarse antes de partir, y un resultado provisional puede modificarse tras una revisión de los comisarios o un control. La clase distingue entre resultado provisional y resultado oficial.
 
@@ -282,7 +282,7 @@ La idea central es que «oficial» es un **estado** en un proceso, no una propie
 
 Para quien trabaja con datos, la consecuencia es práctica: hay que registrar cuándo se obtuvo cada dato y si es definitivo. Lo que cuesta es acordarse de verificarlo. La clase conecta con resultados, reglamentos, bienestar y controles, y con fuentes de datos.
 
-### B51-C28 — Calendario y estacionalidad
+### B51-C18 — Calendario y estacionalidad
 
 ¿Se corre igual todo el año? Por lo general no. Hay temporadas, fechas señaladas y pausas. La estacionalidad es un patrón que se repite en el tiempo, y en hípica se mezcla con el clima, con la edad de los caballos y con el calendario de pruebas importantes.
 
@@ -290,7 +290,7 @@ La idea central es que el tiempo tiene estructura, y esa estructura puede confun
 
 Se estudia cómo representar y descomponer un calendario con las herramientas de B21. Lo que cuesta es no ver patrones donde solo hay coincidencia. La clase conecta con clima, con edad y categorías y con limitaciones de comparabilidad.
 
-### B51-C29 — Bienestar animal y controles veterinarios
+### B51-C19 — Bienestar animal y controles veterinarios
 
 ¿Qué se protege y cómo? Esta clase pone el bienestar del caballo en el centro. Se estudian conceptos generales: controles antes y después de competir, reglas sobre sustancias, descanso, estado físico y seguridad de la pista. Todo esto responde a una exigencia ética, y también a una exigencia regulatoria.
 
@@ -298,7 +298,7 @@ La idea central es que el bienestar no es un añadido, sino una **condición** d
 
 Las normas concretas varían y deben consultarse en la fuente oficial. Lo que cuesta es hablar del tema con rigor, sin sensacionalismo ni complacencia. La clase conecta con reglamentos, retiradas y resultados oficiales y con fuentes de datos.
 
-### B51-C30 — Fuentes de datos oficiales
+### B51-C20 — Fuentes de datos oficiales
 
 ¿De dónde salen los datos fiables? La clase enseña a distinguir las fuentes: las de la autoridad que regula la actividad, las de los hipódromos, las de organizaciones especializadas y las de terceros comerciales. Cada una tiene un propósito y un grado de fiabilidad distinto.
 
@@ -306,7 +306,7 @@ La idea central es que toda fuente tiene un **productor** y una intención. Un e
 
 Lo que cuesta es la disciplina: citar bien y no mezclar versiones. La clase conecta con retiradas y resultados oficiales, con diferencias entre jurisdicciones y con la última clase del bloque. Aquí aplicamos la regla del programa: lo no consultado se rotula «consulta en línea no verificada».
 
-### B51-C31 — Diferencias entre jurisdicciones
+### B51-C21 — Diferencias entre jurisdicciones
 
 ¿Por qué lo que vale en un lugar no vale en otro? Cada jurisdicción tiene su autoridad, su reglamento, sus unidades, sus categorías y su forma de publicar datos. La clase compara conceptos, no países concretos: qué preguntas hacer para detectar diferencias.
 
@@ -314,7 +314,7 @@ La idea central es que las **palabras iguales pueden esconder reglas distintas**
 
 Se aprende a elaborar una ficha de comparación con campos como unidad, definición, fecha de vigencia y fuente. Lo que cuesta es la paciencia que exige. La clase conecta con reglamentos, fuentes de datos y con la clase final del bloque.
 
-### B51-C32 — Limitaciones de comparabilidad
+### B51-C22 — Limitaciones de comparabilidad
 
 Esta clase cierra el bloque con una pregunta crítica: ¿cuándo dos datos se pueden comparar de verdad? Unir tiempos, pesos o resultados de carreras distintas exige que las condiciones sean equivalentes o que se corrijan las diferencias.
 

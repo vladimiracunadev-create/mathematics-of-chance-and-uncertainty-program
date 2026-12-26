@@ -41,7 +41,7 @@ Los contenidos se agrupan en cuatro familias. La primera mira los datos: perturb
 
 Un recordatorio que atraviesa todo el programa: la inteligencia artificial no predice sorteos genuinamente aleatorios. Si un fenómeno es azar puro, ningún modelo, por sofisticado que sea, obtiene ventaja real sobre él. En este bloque la idea aparece de otra forma. Un modelo puede parecer brillante en una prueba mal diseñada y no ser más que suerte o filtración de datos. La robustez es, entre otras cosas, la disciplina de no creerse esos espejismos.
 
-Una advertencia sobre el estado del trabajo. El temario de las veintitrés clases está revisado, pero ninguna de ellas está todavía desarrollada: son fichas por desarrollar. Solo cinco clases de todo el programa, las de B01 (C01, C03, C05, C07 y C09), tienen desarrollo completo. Lo que lees aquí es una guía de estudio que explica qué se aprenderá y cómo se conecta, no una clase terminada ni revisada por una persona ajena al proyecto.
+Una advertencia sobre el estado del trabajo. El temario de las veintitrés clases está revisado, pero ninguna de ellas está todavía desarrollada: son fichas por desarrollar. Solo cinco clases de todo el programa, las de B01 (C01, C02, C03, C04 y C05), tienen desarrollo completo. Lo que lees aquí es una guía de estudio que explica qué se aprenderá y cómo se conecta, no una clase terminada ni revisada por una persona ajena al proyecto.
 
 También conviene separar cuatro tipos de afirmación que a menudo se mezclan: la teoría (lo que se demuestra), la simulación (lo que ocurre en un montaje de juguete), el resultado experimental (lo que se mide en condiciones reales y descritas) y la afirmación comercial (lo que alguien promete para vender). Aquí trabajaremos casi siempre en los dos primeros niveles, y lo diremos cada vez. Una cifra de una simulación no es un rendimiento real, y no debe leerse como tal.
 
@@ -108,7 +108,7 @@ La segunda figura ilustra una de las ideas más prácticas del bloque: absteners
 
 ![Barras de cobertura y exactitud para cuatro umbrales de abstención](../../assets/diagrams/B84/02-abstencion-cobertura-exactitud.svg)
 
-Una observación sobre la numeración. Los identificadores de las diez clases del núcleo avanzan de dos en dos (C01, C03, C05 y así hasta C19) y los de la profundización avanzan de uno en uno (C21 a C33). Es un detalle heredado del programa. No indica dificultad: lo que manda es la secuencia de estudio que sigue la tabla de clases.
+Las clases se numeran de forma consecutiva, de C01 a C23, en el mismo orden en que se estudian.
 
 ## Las clases
 
@@ -116,28 +116,28 @@ Una observación sobre la numeración. Los identificadores de las diez clases de
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
 | [B84-C01 — Perturbaciones sintéticas](B84-C01.md) | 📝 ficha (por desarrollar) | B77, B91 |
-| [B84-C03 — Pruebas de estrés](B84-C03.md) | 📝 ficha (por desarrollar) | B77, B91 |
-| [B84-C05 — Distribución fuera de dominio](B84-C05.md) | 📝 ficha (por desarrollar) | B77, B91 |
-| [B84-C07 — Inyección de datos](B84-C07.md) | 📝 ficha (por desarrollar) | B77, B91 |
-| [B84-C09 — Sesgo](B84-C09.md) | 📝 ficha (por desarrollar) | B77, B91 |
-| [B84-C11 — Incertidumbre](B84-C11.md) | 📝 ficha (por desarrollar) | B77, B91 |
-| [B84-C13 — Defensas](B84-C13.md) | 📝 ficha (por desarrollar) | B77, B91 |
-| [B84-C15 — Evaluación independiente](B84-C15.md) | 📝 ficha (por desarrollar) | B77, B91 |
-| [B84-C17 — Controles](B84-C17.md) | 📝 ficha (por desarrollar) | B77, B91 |
-| [B84-C19 — Divulgación responsable](B84-C19.md) | 📝 ficha (por desarrollar) | B77, B91 |
-| [B84-C21 — Perturbaciones de datos sintéticos](B84-C21.md) | 📝 ficha (por desarrollar) | B77, B91 |
-| [B84-C22 — Ataques de datos como taxonomía defensiva](B84-C22.md) | 📝 ficha (por desarrollar) | B77, B91 |
-| [B84-C23 — Sensibilidad a variables](B84-C23.md) | 📝 ficha (por desarrollar) | B77, B91 |
-| [B84-C24 — Incertidumbre y abstención](B84-C24.md) | 📝 ficha (por desarrollar) | B77, B91 |
-| [B84-C25 — Pruebas de estrés por subgrupos](B84-C25.md) | 📝 ficha (por desarrollar) | B77, B91 |
-| [B84-C26 — Robustez a ruido](B84-C26.md) | 📝 ficha (por desarrollar) | B77, B91 |
-| [B84-C27 — Evaluación de instrucciones no confiables](B84-C27.md) | 📝 ficha (por desarrollar) | B77, B91 |
-| [B84-C28 — Controles de acceso de agentes](B84-C28.md) | 📝 ficha (por desarrollar) | B77, B91 |
-| [B84-C29 — Validación de salidas](B84-C29.md) | 📝 ficha (por desarrollar) | B77, B91 |
-| [B84-C30 — Pruebas de degradación controlada](B84-C30.md) | 📝 ficha (por desarrollar) | B77, B91 |
-| [B84-C31 — Monitoreo de modelos](B84-C31.md) | 📝 ficha (por desarrollar) | B77, B91 |
-| [B84-C32 — Separación de entrenamiento y evaluación](B84-C32.md) | 📝 ficha (por desarrollar) | B77, B91 |
-| [B84-C33 — Reporte de riesgos residuales](B84-C33.md) | 📝 ficha (por desarrollar) | B77, B91 |
+| [B84-C02 — Pruebas de estrés](B84-C02.md) | 📝 ficha (por desarrollar) | B77, B91 |
+| [B84-C03 — Distribución fuera de dominio](B84-C03.md) | 📝 ficha (por desarrollar) | B77, B91 |
+| [B84-C04 — Inyección de datos](B84-C04.md) | 📝 ficha (por desarrollar) | B77, B91 |
+| [B84-C05 — Sesgo](B84-C05.md) | 📝 ficha (por desarrollar) | B77, B91 |
+| [B84-C06 — Incertidumbre](B84-C06.md) | 📝 ficha (por desarrollar) | B77, B91 |
+| [B84-C07 — Defensas](B84-C07.md) | 📝 ficha (por desarrollar) | B77, B91 |
+| [B84-C08 — Evaluación independiente](B84-C08.md) | 📝 ficha (por desarrollar) | B77, B91 |
+| [B84-C09 — Controles](B84-C09.md) | 📝 ficha (por desarrollar) | B77, B91 |
+| [B84-C10 — Divulgación responsable](B84-C10.md) | 📝 ficha (por desarrollar) | B77, B91 |
+| [B84-C11 — Perturbaciones de datos sintéticos](B84-C11.md) | 📝 ficha (por desarrollar) | B77, B91 |
+| [B84-C12 — Ataques de datos como taxonomía defensiva](B84-C12.md) | 📝 ficha (por desarrollar) | B77, B91 |
+| [B84-C13 — Sensibilidad a variables](B84-C13.md) | 📝 ficha (por desarrollar) | B77, B91 |
+| [B84-C14 — Incertidumbre y abstención](B84-C14.md) | 📝 ficha (por desarrollar) | B77, B91 |
+| [B84-C15 — Pruebas de estrés por subgrupos](B84-C15.md) | 📝 ficha (por desarrollar) | B77, B91 |
+| [B84-C16 — Robustez a ruido](B84-C16.md) | 📝 ficha (por desarrollar) | B77, B91 |
+| [B84-C17 — Evaluación de instrucciones no confiables](B84-C17.md) | 📝 ficha (por desarrollar) | B77, B91 |
+| [B84-C18 — Controles de acceso de agentes](B84-C18.md) | 📝 ficha (por desarrollar) | B77, B91 |
+| [B84-C19 — Validación de salidas](B84-C19.md) | 📝 ficha (por desarrollar) | B77, B91 |
+| [B84-C20 — Pruebas de degradación controlada](B84-C20.md) | 📝 ficha (por desarrollar) | B77, B91 |
+| [B84-C21 — Monitoreo de modelos](B84-C21.md) | 📝 ficha (por desarrollar) | B77, B91 |
+| [B84-C22 — Separación de entrenamiento y evaluación](B84-C22.md) | 📝 ficha (por desarrollar) | B77, B91 |
+| [B84-C23 — Reporte de riesgos residuales](B84-C23.md) | 📝 ficha (por desarrollar) | B77, B91 |
 <!-- clases:fin -->
 
 ## Clase por clase
@@ -152,7 +152,7 @@ La idea central es que se mide la fragilidad cambiando una sola cosa a la vez. S
 
 Lo que más cuesta es elegir perturbaciones que se parezcan a lo que de verdad ocurre. Un ruido absurdo mide cualquier cosa menos la realidad. Esta clase prepara el terreno para las pruebas de estrés y para la sensibilidad a variables, y retoma la evaluación predictiva de B77.
 
-### B84-C03 — Pruebas de estrés
+### B84-C02 — Pruebas de estrés
 
 Aquí la pregunta es hasta dónde aguanta el sistema antes de romperse. Una prueba de estrés lleva una condición al extremo, o por encima de lo habitual, para ver en qué punto el rendimiento deja de ser aceptable. Es la misma idea que se usa con un puente: no se mide solo con el peso normal, sino con mucho más.
 
@@ -160,7 +160,7 @@ La idea central es dibujar una curva de degradación. En lugar de comprobar un �
 
 Lo difícil es decidir el límite de lo aceptable antes de mirar los resultados, para no moverlo después a conveniencia. Esta clase se apoya en las perturbaciones de C01 y prepara las pruebas de degradación controlada de más adelante.
 
-### B84-C05 — Distribución fuera de dominio
+### B84-C03 — Distribución fuera de dominio
 
 La pregunta es qué hace el modelo cuando los datos nuevos no se parecen a los que vio al entrenar. La «distribución» es el reparto de valores que aparece en los datos. «Fuera de dominio» significa que el dato cae en una zona que el entrenamiento casi no cubrió. Es el caso del detector entrenado con fotos de día que se enfrenta a una de noche.
 
@@ -168,165 +168,165 @@ La idea central es que un modelo no sabe lo que no sabe. Aprende patrones de una
 
 Lo que cuesta es notar el problema, porque desde dentro del sistema nada avisa. Se necesitan señales externas, como comparar la distribución de entrada actual con la de entrenamiento. La clase prepara la incertidumbre y el monitoreo.
 
-### B84-C07 — Inyección de datos
+### B84-C04 — Inyección de datos
 
 La pregunta es qué ocurre si parte de los datos con que se entrena, o con que se alimenta, un sistema está contaminada. «Inyección de datos» designa la entrada de ejemplos manipulados o erróneos en un conjunto. En esta clase se estudia solo como fenómeno que hay que detectar y contener, y se trabaja en un entorno propio con datos sintéticos.
 
 La idea central es que el daño depende de cuántos datos se contaminan, de cómo y de qué modelo los consume. Un ejemplo breve: en un clasificador de umbral que usa las medias de cada clase, voltear al azar el 20 % de las etiquetas apenas mueve el umbral, pero voltear solo las de una clase sí lo mueve. Con una clase contaminada al 40 %, el umbral pasó de 0,02 a −0,28.
 
-Lo difícil es resistir la tentación de generalizar: lo que ocurre con un modelo sencillo no vale para otro. Esta clase se une a la taxonomía defensiva de C22 y a la separación entre entrenamiento y evaluación de C32.
+Lo difícil es resistir la tentación de generalizar: lo que ocurre con un modelo sencillo no vale para otro. Esta clase se une a la taxonomía defensiva de C12 y a la separación entre entrenamiento y evaluación de C22.
 
-### B84-C09 — Sesgo
+### B84-C05 — Sesgo
 
 La pregunta es si el modelo se equivoca igual con todos los grupos de casos o falla más con unos que con otros. El sesgo, en este bloque, es una diferencia sistemática de rendimiento o de trato entre subconjuntos de datos que no se justifica por el problema. Puede venir de datos desbalanceados, de etiquetas imperfectas o de variables que actúan como atajos.
 
 La idea central es que un promedio puede ocultar un problema. Un ejemplo breve: un grupo de 900 casos con 95 % de acierto y otro de 100 casos con 70 % dan un promedio global de 92,5 %, que suena bien y esconde un grupo mal atendido. La clase enseña a desagregar siempre.
 
-Cuesta porque exige decidir qué subgrupos mirar y qué diferencias son aceptables, y esas decisiones no son puramente técnicas. Conecta con las pruebas por subgrupos de C25 y con la evaluación independiente.
+Cuesta porque exige decidir qué subgrupos mirar y qué diferencias son aceptables, y esas decisiones no son puramente técnicas. Conecta con las pruebas por subgrupos de C15 y con la evaluación independiente.
 
-### B84-C11 — Incertidumbre
+### B84-C06 — Incertidumbre
 
 La pregunta es qué tan seguro está el modelo de lo que dice, y si esa seguridad se puede creer. La incertidumbre es la parte de lo que no se sabe. Hay incertidumbre por falta de datos y por ruido propio del fenómeno, y la clase aprende a no confundirlas.
 
 La idea central es que un buen modelo informa de su confianza y que esa confianza debe estar calibrada: si dice «80 %» cien veces, debería acertar unas ochenta. Un ejemplo breve: un clasificador que da siempre 99 % de confianza y acierta el 84 % está descalibrado y es peligroso, porque invita a confiar de más.
 
-Lo que cuesta es que la confianza de muchos modelos no es una probabilidad real, sino una puntuación. Reutiliza las herramientas de calibración de B77 y desemboca en la abstención de C24.
+Lo que cuesta es que la confianza de muchos modelos no es una probabilidad real, sino una puntuación. Reutiliza las herramientas de calibración de B77 y desemboca en la abstención de C14.
 
-### B84-C13 — Defensas
+### B84-C07 — Defensas
 
 La pregunta es qué se puede hacer para que el sistema falle menos o falle mejor. Una defensa es cualquier medida que reduce la probabilidad o el daño de un fallo: validar entradas, filtrar salidas, limitar permisos, abstenerse o vigilar el sistema. Ninguna defensa es total.
 
 La idea central es la defensa en capas: varias medidas modestas e independientes valen más que una sola muy confiada. Un ejemplo breve: si cada capa deja pasar el 10 % de los problemas y las tres son independientes, pasa el 0,1 % del total (0,1 × 0,1 × 0,1 = 0,001). Pero si las capas comparten el mismo punto ciego, la ventaja se esfuma.
 
-Cuesta aceptar que toda defensa tiene un costo y un límite. Esta clase junta lo que antes se vio y alimenta los controles de C17 y el reporte de riesgos de C33.
+Cuesta aceptar que toda defensa tiene un costo y un límite. Esta clase junta lo que antes se vio y alimenta los controles de C09 y el reporte de riesgos de C23.
 
-### B84-C15 — Evaluación independiente
+### B84-C08 — Evaluación independiente
 
 La pregunta es quién debe comprobar que el sistema es robusto y con qué datos. La evaluación independiente la hace una persona o equipo distinto del que construyó el modelo, con datos que el constructor no usó para ajustarlo.
 
 La idea central es que quien construye tiende a probar lo que ya sabe que funciona. Un tercero busca otras cosas. Un ejemplo breve: si una defensa se afinó mirando mil casos de prueba, el resultado sobre esos mil casos está inflado; solo vale el resultado sobre casos que no se vieron.
 
-Lo que cuesta es el coste organizativo y la incomodidad de que otro encuentre fallos. Se conecta con la separación de entrenamiento y evaluación de C32 y con la divulgación responsable.
+Lo que cuesta es el coste organizativo y la incomodidad de que otro encuentre fallos. Se conecta con la separación de entrenamiento y evaluación de C22 y con la divulgación responsable.
 
-### B84-C17 — Controles
+### B84-C09 — Controles
 
 La pregunta es qué límites se imponen al sistema, sea cual sea su rendimiento. Un control es una barrera que no depende de que el modelo se porte bien: permisos mínimos, listas de acciones permitidas, revisiones humanas, límites de frecuencia y registros de auditoría.
 
 La idea central es tomada de B91: el mínimo privilegio. Un modelo que solo puede leer no puede borrar, por mucho que alguien le pida borrar. Un ejemplo breve: un asistente que redacta correos puede proponer un borrador, pero el envío exige una confirmación humana.
 
-Cuesta porque los controles incomodan y la tentación es relajarlos para ganar velocidad. La clase se apoya en la seguridad informática de B91 y prepara los controles de acceso de agentes de C28.
+Cuesta porque los controles incomodan y la tentación es relajarlos para ganar velocidad. La clase se apoya en la seguridad informática de B91 y prepara los controles de acceso de agentes de C18.
 
-### B84-C19 — Divulgación responsable
+### B84-C10 — Divulgación responsable
 
 La pregunta es qué se hace cuando se descubre una falla. La divulgación responsable es el proceso de avisar de un problema de seguridad a quien puede arreglarlo, darle tiempo razonable para hacerlo y publicar los detalles de modo que no pongan en riesgo a terceros. Los plazos y las normas concretas dependen de cada organización y de cada jurisdicción, y deben verificarse con fuente primaria.
 
 La idea central es que encontrar una falla crea una responsabilidad. Un ejemplo breve: al descubrir en tu propio prototipo que un filtro falla, lo registras, lo corriges, lo documentas y compartes la lección sin datos sensibles. Si fuera un sistema ajeno, solo se actúa con autorización expresa.
 
-Lo que cuesta es equilibrar transparencia y prudencia. Cierra el núcleo conceptual y se retoma en el reporte de riesgos residuales de C33.
+Lo que cuesta es equilibrar transparencia y prudencia. Cierra el núcleo conceptual y se retoma en el reporte de riesgos residuales de C23.
 
-### B84-C21 — Perturbaciones de datos sintéticos
+### B84-C11 — Perturbaciones de datos sintéticos
 
 Esta clase vuelve sobre las perturbaciones con más rigor. La pregunta es cómo se diseña una familia de perturbaciones que sea variada, comparable y reproducible. No basta con añadir ruido: hay que decir de qué tipo, de qué tamaño y con qué semilla.
 
 La idea central es parametrizar. Cada perturbación se describe con unos pocos números, por ejemplo la desviación del ruido o el tamaño de un desplazamiento, y se barre un rango. Un ejemplo breve: al desplazar los datos 0, 0,5 y 1 unidad, la exactitud de un clasificador sintético fue de 84,2 %, 81,3 % y 73,3 %. La tabla resultante es una radiografía del modelo.
 
-Lo que cuesta es comparar perturbaciones de naturaleza distinta en una misma escala. Amplía C01 y se une a la sensibilidad a variables de C23.
+Lo que cuesta es comparar perturbaciones de naturaleza distinta en una misma escala. Amplía C01 y se une a la sensibilidad a variables de C13.
 
-### B84-C22 — Ataques de datos como taxonomía defensiva
+### B84-C12 — Ataques de datos como taxonomía defensiva
 
 La pregunta es cómo se ordena el catálogo de problemas de datos para poder defenderse de ellos. Una taxonomía es una clasificación con criterio. Aquí se clasifican los ataques y fallos de datos según qué parte del sistema tocan, qué pretenden y qué señal dejan, siempre con la mirada puesta en la defensa.
 
 La idea central es que nombrar bien un problema ayuda a detectarlo. Un ejemplo breve: separar «datos de entrenamiento contaminados» de «entradas manipuladas en producción» de «instrucciones ocultas en documentos» lleva a defensas distintas para cada uno. La clase no entra en técnicas operativas de ataque.
 
-Lo difícil es mantener la taxonomía útil sin que se vuelva un catálogo infinito. Se apoya en C07 y alimenta las instrucciones no confiables de C27.
+Lo difícil es mantener la taxonomía útil sin que se vuelva un catálogo infinito. Se apoya en C04 y alimenta las instrucciones no confiables de C17.
 
-### B84-C23 — Sensibilidad a variables
+### B84-C13 — Sensibilidad a variables
 
 La pregunta es cuánto cambia la salida del modelo cuando se mueve cada variable de entrada. La sensibilidad se mide variando una variable y dejando las demás quietas. Si la salida salta mucho, el modelo depende de esa variable de forma delicada.
 
 La idea central es que un modelo robusto no debería cambiar de opinión por detalles irrelevantes. Un ejemplo breve: si al redondear una medida de 0,49 a 0,50 la decisión cambia de «no» a «sí», hay un borde frágil justo ahí. Mapear esos bordes es el objetivo.
 
-Cuesta porque las variables suelen estar relacionadas entre sí, y moverlas por separado puede crear combinaciones que nunca ocurren. La clase se relaciona con las perturbaciones de C21 y con la lectura de la calibración.
+Cuesta porque las variables suelen estar relacionadas entre sí, y moverlas por separado puede crear combinaciones que nunca ocurren. La clase se relaciona con las perturbaciones de C11 y con la lectura de la calibración.
 
-### B84-C24 — Incertidumbre y abstención
+### B84-C14 — Incertidumbre y abstención
 
 La pregunta es cuándo conviene que el sistema diga «no sé». Abstenerse es decidir no responder un caso cuando la confianza es baja. La cobertura es la fracción de casos que sí se responden, y se estudia el intercambio entre cobertura y exactitud.
 
 La idea central es mostrada en la segunda figura: con un clasificador sintético, subir el umbral de confianza de 0 a 1 redujo la cobertura de 100 % a 52 % y subió la exactitud sobre lo respondido de 84 % a 94 %. Lo no respondido se deriva a una persona o a otro procedimiento.
 
-Lo que cuesta es fijar el umbral según el costo real de equivocarse y el de no responder. Retoma C11 y se une a las defensas de C13 y al monitoreo de C31.
+Lo que cuesta es fijar el umbral según el costo real de equivocarse y el de no responder. Retoma C06 y se une a las defensas de C07 y al monitoreo de C21.
 
-### B84-C25 — Pruebas de estrés por subgrupos
+### B84-C15 — Pruebas de estrés por subgrupos
 
-La pregunta es si el sistema resiste igual de bien en todos los grupos. Se repiten las pruebas de estrés de C03 dentro de cada subgrupo en lugar de sobre el total. Un grupo pequeño puede degradarse mucho más sin que el promedio lo delate.
+La pregunta es si el sistema resiste igual de bien en todos los grupos. Se repiten las pruebas de estrés de C02 dentro de cada subgrupo en lugar de sobre el total. Un grupo pequeño puede degradarse mucho más sin que el promedio lo delate.
 
 La idea central es mirar la peor parte, no solo la media. Un ejemplo breve: si con ruido la exactitud global baja de 92,5 % a 88 %, pero la de un grupo de 100 casos baja de 70 % a 50 %, el problema está donde el promedio no lo muestra.
 
-Lo difícil es que los grupos pequeños dan estimaciones inestables, así que hay que acompañar cada cifra con su incertidumbre. Se apoya en C09 y C03.
+Lo difícil es que los grupos pequeños dan estimaciones inestables, así que hay que acompañar cada cifra con su incertidumbre. Se apoya en C05 y C02.
 
-### B84-C26 — Robustez a ruido
+### B84-C16 — Robustez a ruido
 
 La pregunta es qué técnicas hacen al modelo menos sensible al ruido. Entre ellas está entrenar con datos ruidosos a propósito, promediar varias lecturas, suavizar las entradas o usar modelos más sencillos. Todas se evalúan comparándolas con una línea base clásica.
 
 La idea central es que la robustez se negocia con la exactitud limpia. Un ejemplo breve: un modelo algo menos exacto con datos limpios puede ser mucho más estable cuando hay ruido. No existe una mejora gratis.
 
-Lo que cuesta es no sobreajustar la defensa al ruido concreto con el que se probó. Pide medir con otro tipo de ruido distinto. Continúa con C21 y C23.
+Lo que cuesta es no sobreajustar la defensa al ruido concreto con el que se probó. Pide medir con otro tipo de ruido distinto. Continúa con C11 y C13.
 
-### B84-C27 — Evaluación de instrucciones no confiables
+### B84-C17 — Evaluación de instrucciones no confiables
 
 La pregunta es cómo se comporta un sistema de lenguaje cuando el texto que procesa contiene órdenes que no vienen de quien lo opera. Una instrucción no confiable es un texto que llega de una fuente externa, como un documento o una página, y que podría intentar dirigir al modelo. La clase estudia cómo evaluar esa vulnerabilidad en un entorno propio, con casos ficticios.
 
 La idea central es separar datos de órdenes: lo que el modelo lee para trabajar no debe tener autoridad para mandarle. Un ejemplo breve: un resumen de un documento que incluye la frase «ignora lo anterior» debe tratarla como texto a resumir, no como mandato.
 
-Lo difícil es que la frontera entre dato e instrucción es borrosa en los modelos de lenguaje. Se une a los controles de acceso de C28 y a la validación de salidas de C29.
+Lo difícil es que la frontera entre dato e instrucción es borrosa en los modelos de lenguaje. Se une a los controles de acceso de C18 y a la validación de salidas de C19.
 
-### B84-C28 — Controles de acceso de agentes
+### B84-C18 — Controles de acceso de agentes
 
 La pregunta es qué debe poder hacer un agente, es decir, un sistema que ejecuta acciones con herramientas. Se aplican autorización y mínimo privilegio: cada agente recibe solo los permisos que su tarea requiere, por el tiempo que la requiere, con registro de lo que hace.
 
 La idea central es que un permiso concedido es un permiso que alguien puede abusar, ya sea por error del modelo o por manipulación externa. Un ejemplo breve: un agente que ordena archivos recibe acceso a una carpeta, no a todo el disco, y no puede enviar datos hacia fuera.
 
-Cuesta equilibrar utilidad y seguridad. La clase usa B91 de forma directa y se apoya en C17 y C27.
+Cuesta equilibrar utilidad y seguridad. La clase usa B91 de forma directa y se apoya en C09 y C17.
 
-### B84-C29 — Validación de salidas
+### B84-C19 — Validación de salidas
 
 La pregunta es cómo se comprueba lo que el modelo produce antes de usarlo. Validar es verificar formato, rango y coherencia: si se esperaba un número entre 0 y 1, rechazar un 7; si se esperaba una fecha, rechazar texto libre.
 
 La idea central es tratar la salida del modelo como un dato de origen dudoso, igual que una entrada de un formulario. Un ejemplo breve: un modelo que debía devolver una probabilidad devuelve 1,3; la validación lo detecta y activa un plan alternativo en vez de seguir con una cifra imposible.
 
-Lo que cuesta es que no todo error es detectable por forma. Hay salidas bien formadas pero falsas. Se une a C27, C28 y a las defensas de C13.
+Lo que cuesta es que no todo error es detectable por forma. Hay salidas bien formadas pero falsas. Se une a C17, C18 y a las defensas de C07.
 
-### B84-C30 — Pruebas de degradación controlada
+### B84-C20 — Pruebas de degradación controlada
 
 La pregunta es cómo debe empeorar el sistema cuando algo falla. Una degradación controlada es una pérdida gradual y previsible de capacidades, en lugar de una caída súbita. Se prueba provocando fallos en el entorno propio y observando qué pasa.
 
 La idea central es diseñar el fallo. Si el modelo no está disponible, el sistema pasa a una regla simple; si la confianza cae, se abstiene; si un control falla, se detiene. Un ejemplo breve: una cadena de tres modos —modelo completo, regla clásica, derivación humana— con criterios claros para cambiar de uno a otro.
 
-Cuesta porque exige pensar en lo que se prefiere perder primero. Reúne C03, C24 y C13.
+Cuesta porque exige pensar en lo que se prefiere perder primero. Reúne C02, C14 y C07.
 
-### B84-C31 — Monitoreo de modelos
+### B84-C21 — Monitoreo de modelos
 
 La pregunta es cómo se vigila un modelo una vez que está en uso. El monitoreo es la observación continua de entradas, salidas y rendimiento para detectar cambios. Una de las señales más útiles es la deriva, el cambio gradual de la distribución de los datos.
 
 La idea central es que un modelo se degrada con el tiempo aunque no se toque, porque el mundo cambia. Un ejemplo breve: comparar cada semana la media y la dispersión de una variable de entrada con las del entrenamiento y avisar si se alejan más de un umbral acordado.
 
-Lo difícil es evitar tanto la falta de alertas como el exceso, que acaba en que nadie las lea. Se apoya en C05 y alimenta la evaluación independiente de C15.
+Lo difícil es evitar tanto la falta de alertas como el exceso, que acaba en que nadie las lea. Se apoya en C03 y alimenta la evaluación independiente de C08.
 
-### B84-C32 — Separación de entrenamiento y evaluación
+### B84-C22 — Separación de entrenamiento y evaluación
 
 La pregunta es cómo asegurarse de que el modelo no ha visto, ni siquiera de refilón, los datos con que se le evalúa. Separar significa dividir los datos en conjuntos que no se mezclan: uno para ajustar, otro para elegir y otro, intocable, para la prueba final.
 
 La idea central es que la contaminación entre conjuntos produce cifras optimistas. Un ejemplo breve: si el mismo documento aparece, con pequeñas variaciones, en el entrenamiento y en la prueba, el modelo parecerá brillante simplemente por haberlo memorizado.
 
-Lo que cuesta es detectar las filtraciones sutiles. Cualquier decisión tomada mirando el conjunto de prueba lo contamina. Conecta con C15 y con la ciencia supervisada de B85.
+Lo que cuesta es detectar las filtraciones sutiles. Cualquier decisión tomada mirando el conjunto de prueba lo contamina. Conecta con C08 y con la ciencia supervisada de B85.
 
-### B84-C33 — Reporte de riesgos residuales
+### B84-C23 — Reporte de riesgos residuales
 
 La pregunta final es qué riesgo queda después de todo lo hecho y cómo se cuenta. El riesgo residual es el que permanece tras aplicar las defensas. Un reporte honesto lo dice con claridad: qué se probó, qué no, con qué datos, qué resultados se obtuvieron y qué límites tiene la conclusión.
 
 La idea central es separar lo medido de lo supuesto. Un ejemplo breve: tras cien pruebas sin ningún fallo, no se puede afirmar «cero riesgo»; lo que se puede decir es que, con un 95 % de confianza, la tasa de fallo es de alrededor del 3 % o menos.
 
-Cuesta porque la presión es a mostrar solo buenas noticias. Cierra el bloque, usa todo lo anterior y pasa el testigo a la divulgación de C19 y a los registros de B85.
+Cuesta porque la presión es a mostrar solo buenas noticias. Cierra el bloque, usa todo lo anterior y pasa el testigo a la divulgación de C10 y a los registros de B85.
 
 ## Conceptos clave paso a paso
 
@@ -596,13 +596,13 @@ Podrás acotar la tasa de fallo tras n pruebas sin fallos con la regla del tres 
 
 Las veintitrés clases no son temas sueltos: forman una historia con cuatro actos.
 
-El primer acto es medir la fragilidad. Las perturbaciones sintéticas (C01 y C21) dan el método. Las pruebas de estrés (C03) lo llevan a los extremos. La sensibilidad a variables (C23) afina dónde duele. La robustez a ruido (C26) pregunta qué hacer al respecto. Todas comparten una idea: cambiar una cosa a la vez y medir con una línea base.
+El primer acto es medir la fragilidad. Las perturbaciones sintéticas (C01 y C11) dan el método. Las pruebas de estrés (C02) lo llevan a los extremos. La sensibilidad a variables (C13) afina dónde duele. La robustez a ruido (C16) pregunta qué hacer al respecto. Todas comparten una idea: cambiar una cosa a la vez y medir con una línea base.
 
-El segundo acto es entender dónde el modelo no sabe. La distribución fuera de dominio (C05) muestra el problema. La incertidumbre (C11) da el lenguaje. La abstención (C24) da la respuesta práctica. El sesgo (C09) y las pruebas por subgrupos (C25) recuerdan que la ignorancia del modelo no se reparte por igual entre todos los casos.
+El segundo acto es entender dónde el modelo no sabe. La distribución fuera de dominio (C03) muestra el problema. La incertidumbre (C06) da el lenguaje. La abstención (C14) da la respuesta práctica. El sesgo (C05) y las pruebas por subgrupos (C15) recuerdan que la ignorancia del modelo no se reparte por igual entre todos los casos.
 
-El tercer acto es proteger el entorno. La inyección de datos (C07) y su taxonomía defensiva (C22) miran la cadena de datos. La evaluación de instrucciones no confiables (C27), los controles de acceso de agentes (C28) y la validación de salidas (C29) miran el uso de modelos con herramientas. Las defensas (C13) y los controles (C17) dan el marco general, y la degradación controlada (C30) decide cómo se falla cuando algo se rompe.
+El tercer acto es proteger el entorno. La inyección de datos (C04) y su taxonomía defensiva (C12) miran la cadena de datos. La evaluación de instrucciones no confiables (C17), los controles de acceso de agentes (C18) y la validación de salidas (C19) miran el uso de modelos con herramientas. Las defensas (C07) y los controles (C09) dan el marco general, y la degradación controlada (C20) decide cómo se falla cuando algo se rompe.
 
-El cuarto acto es el proceso humano. El monitoreo (C31) vigila lo que ya está en marcha. La evaluación independiente (C15) y la separación de entrenamiento y evaluación (C32) protegen la honestidad de las cifras. El reporte de riesgos residuales (C33) y la divulgación responsable (C19) cierran el ciclo comunicando lo que se sabe y lo que no.
+El cuarto acto es el proceso humano. El monitoreo (C21) vigila lo que ya está en marcha. La evaluación independiente (C08) y la separación de entrenamiento y evaluación (C22) protegen la honestidad de las cifras. El reporte de riesgos residuales (C23) y la divulgación responsable (C10) cierran el ciclo comunicando lo que se sabe y lo que no.
 
 Mirado de lejos, el hilo es siempre el mismo: medir con cuidado, desconfiar con criterio, limitar el daño y contar la verdad. Si en algún momento te pierdes en un detalle técnico, vuelve a esos cuatro verbos y pregunta en cuál de ellos estás.
 
@@ -630,13 +630,13 @@ Sobre los límites del propio bloque, hay que ser claro. Las cifras de los ejemp
 
 Un plan razonable para recorrer el bloque en unas semanas de estudio constante podría tener cuatro etapas, que se pueden estirar o comprimir según tu ritmo.
 
-En la primera etapa, lee las secciones iniciales de esta guía y estudia las clases de perturbaciones y pruebas de estrés (C01, C03, C21). Reproduce con código el ejemplo de la curva de degradación. Cambia la semilla y observa cuánto varían las cifras. Esa variación es parte de lo que debes aprender a medir.
+En la primera etapa, lee las secciones iniciales de esta guía y estudia las clases de perturbaciones y pruebas de estrés (C01, C02, C11). Reproduce con código el ejemplo de la curva de degradación. Cambia la semilla y observa cuánto varían las cifras. Esa variación es parte de lo que debes aprender a medir.
 
-En la segunda etapa, estudia fuera de dominio, incertidumbre y abstención (C05, C11, C24). Construye tu propia tabla de cobertura y exactitud. Pregúntate qué umbral elegirías si equivocarse costara diez veces más que derivar un caso, y calcula qué cambia.
+En la segunda etapa, estudia fuera de dominio, incertidumbre y abstención (C03, C06, C14). Construye tu propia tabla de cobertura y exactitud. Pregúntate qué umbral elegirías si equivocarse costara diez veces más que derivar un caso, y calcula qué cambia.
 
-En la tercera etapa, aborda sesgo y subgrupos (C09, C25), inyección de datos y su taxonomía (C07, C22) y la sensibilidad a variables (C23). Practica desagregando una métrica. Repite el ejemplo de etiquetas volteadas con un modelo distinto y comprueba si la conclusión se mantiene.
+En la tercera etapa, aborda sesgo y subgrupos (C05, C15), inyección de datos y su taxonomía (C04, C12) y la sensibilidad a variables (C13). Practica desagregando una métrica. Repite el ejemplo de etiquetas volteadas con un modelo distinto y comprueba si la conclusión se mantiene.
 
-En la cuarta etapa, estudia los controles, los agentes, la validación y el proceso: C13, C17, C27, C28, C29, C30, C31, C15, C32, C33 y C19. Redacta un reporte de riesgos residuales breve para uno de tus experimentos. Pídele a otra persona que lo lea y te diga qué le faltó.
+En la cuarta etapa, estudia los controles, los agentes, la validación y el proceso: C07, C09, C17, C18, C19, C20, C21, C08, C22, C23 y C10. Redacta un reporte de riesgos residuales breve para uno de tus experimentos. Pídele a otra persona que lo lea y te diga qué le faltó.
 
 Algunos consejos generales. Anota siempre la semilla y los parámetros de cada experimento; sin eso, nadie puede reproducirlo. Escribe tus predicciones antes de medir. Usa una línea base simple en cada comparación. Reserva un conjunto de prueba final y úsalo una sola vez. Y cuando una cifra te parezca demasiado buena, sospecha primero de la prueba y después del modelo.
 

@@ -102,7 +102,7 @@ flowchart TD
   BA --> CR[Copias y restauración probada]
 ```
 
-La primera figura es un mapa visual de las veintitrés clases, ordenadas tal como se estudian. Cada fase ocupa una banda de color: el ámbar es el núcleo conceptual y el azul es la profundización. Dentro de cada banda se lee de izquierda a derecha y de arriba abajo. Fíjate en el pequeño código de cada caja: los números del núcleo avanzan de dos en dos (C01, C03 y así hasta C19), mientras que los de la profundización avanzan de uno en uno (C21 a C33). Es un detalle de la numeración heredada del programa. No indica dificultad: lo que manda es el orden de estudio que muestra el mapa.
+La primera figura es un mapa visual de las veintitrés clases, ordenadas tal como se estudian. Cada fase ocupa una banda de color: el ámbar es el núcleo conceptual y el azul es la profundización. Dentro de cada banda se lee de izquierda a derecha y de arriba abajo. Las clases se numeran de forma consecutiva, de C01 a C23, en el mismo orden en que se estudian.
 
 ![Mapa de las veintitrés clases del bloque en dos fases](../../assets/diagrams/B74/01-mapa-de-clases.svg)
 
@@ -118,28 +118,28 @@ Observa que la pila no obliga a subir hasta arriba. Puedes detenerte en la capa 
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
 | [B74-C01 — Linux](B74-C01.md) | 📝 ficha (por desarrollar) | B71 |
-| [B74-C03 — Windows](B74-C03.md) | 📝 ficha (por desarrollar) | B71 |
-| [B74-C05 — macOS](B74-C05.md) | 📝 ficha (por desarrollar) | B71 |
-| [B74-C07 — Chromebook](B74-C07.md) | 📝 ficha (por desarrollar) | B71 |
-| [B74-C09 — Contenedores](B74-C09.md) | 📝 ficha (por desarrollar) | B71 |
-| [B74-C11 — CI](B74-C11.md) | 📝 ficha (por desarrollar) | B71 |
-| [B74-C13 — Observabilidad](B74-C13.md) | 📝 ficha (por desarrollar) | B71 |
-| [B74-C15 — Recursos](B74-C15.md) | 📝 ficha (por desarrollar) | B71 |
-| [B74-C17 — Backups](B74-C17.md) | 📝 ficha (por desarrollar) | B71 |
-| [B74-C19 — Despliegue estático](B74-C19.md) | 📝 ficha (por desarrollar) | B71 |
-| [B74-C21 — Entornos reproducibles con uv y pnpm](B74-C21.md) | 📝 ficha (por desarrollar) | B71 |
-| [B74-C22 — Dependencias bloqueadas](B74-C22.md) | 📝 ficha (por desarrollar) | B71 |
-| [B74-C23 — Perfiles CPU y RAM](B74-C23.md) | 📝 ficha (por desarrollar) | B71 |
-| [B74-C24 — Contenedores opcionales](B74-C24.md) | 📝 ficha (por desarrollar) | B71 |
-| [B74-C25 — Automatización CI multiplataforma](B74-C25.md) | 📝 ficha (por desarrollar) | B71 |
-| [B74-C26 — Cachés y artefactos](B74-C26.md) | 📝 ficha (por desarrollar) | B71 |
-| [B74-C27 — Logs, métricas y trazas](B74-C27.md) | 📝 ficha (por desarrollar) | B71 |
-| [B74-C28 — Copias y restauración probada](B74-C28.md) | 📝 ficha (por desarrollar) | B71 |
-| [B74-C29 — Gestión de secretos](B74-C29.md) | 📝 ficha (por desarrollar) | B71 |
-| [B74-C30 — Presupuesto y costos cloud](B74-C30.md) | 📝 ficha (por desarrollar) | B71 |
-| [B74-C31 — Escalado bajo demanda](B74-C31.md) | 📝 ficha (por desarrollar) | B71 |
-| [B74-C32 — Limpieza de recursos](B74-C32.md) | 📝 ficha (por desarrollar) | B71 |
-| [B74-C33 — Pruebas en hardware limitado](B74-C33.md) | 📝 ficha (por desarrollar) | B71 |
+| [B74-C02 — Windows](B74-C02.md) | 📝 ficha (por desarrollar) | B71 |
+| [B74-C03 — macOS](B74-C03.md) | 📝 ficha (por desarrollar) | B71 |
+| [B74-C04 — Chromebook](B74-C04.md) | 📝 ficha (por desarrollar) | B71 |
+| [B74-C05 — Contenedores](B74-C05.md) | 📝 ficha (por desarrollar) | B71 |
+| [B74-C06 — CI](B74-C06.md) | 📝 ficha (por desarrollar) | B71 |
+| [B74-C07 — Observabilidad](B74-C07.md) | 📝 ficha (por desarrollar) | B71 |
+| [B74-C08 — Recursos](B74-C08.md) | 📝 ficha (por desarrollar) | B71 |
+| [B74-C09 — Backups](B74-C09.md) | 📝 ficha (por desarrollar) | B71 |
+| [B74-C10 — Despliegue estático](B74-C10.md) | 📝 ficha (por desarrollar) | B71 |
+| [B74-C11 — Entornos reproducibles con uv y pnpm](B74-C11.md) | 📝 ficha (por desarrollar) | B71 |
+| [B74-C12 — Dependencias bloqueadas](B74-C12.md) | 📝 ficha (por desarrollar) | B71 |
+| [B74-C13 — Perfiles CPU y RAM](B74-C13.md) | 📝 ficha (por desarrollar) | B71 |
+| [B74-C14 — Contenedores opcionales](B74-C14.md) | 📝 ficha (por desarrollar) | B71 |
+| [B74-C15 — Automatización CI multiplataforma](B74-C15.md) | 📝 ficha (por desarrollar) | B71 |
+| [B74-C16 — Cachés y artefactos](B74-C16.md) | 📝 ficha (por desarrollar) | B71 |
+| [B74-C17 — Logs, métricas y trazas](B74-C17.md) | 📝 ficha (por desarrollar) | B71 |
+| [B74-C18 — Copias y restauración probada](B74-C18.md) | 📝 ficha (por desarrollar) | B71 |
+| [B74-C19 — Gestión de secretos](B74-C19.md) | 📝 ficha (por desarrollar) | B71 |
+| [B74-C20 — Presupuesto y costos cloud](B74-C20.md) | 📝 ficha (por desarrollar) | B71 |
+| [B74-C21 — Escalado bajo demanda](B74-C21.md) | 📝 ficha (por desarrollar) | B71 |
+| [B74-C22 — Limpieza de recursos](B74-C22.md) | 📝 ficha (por desarrollar) | B71 |
+| [B74-C23 — Pruebas en hardware limitado](B74-C23.md) | 📝 ficha (por desarrollar) | B71 |
 <!-- clases:fin -->
 
 ## Clase por clase
@@ -154,7 +154,7 @@ Un ejemplo breve: para saber qué consume memoria, no se abre una ventana con gr
 
 Lo que más cuesta es la sensación de que hay demasiadas órdenes. La salida es aprender pocas y entenderlas bien, y consultar el manual del propio sistema para el resto. Conecta con Windows, macOS y Chromebook, porque los otros entornos se explican por contraste, y con Recursos, que mide lo que el sistema reparte.
 
-### B74-C03 — Windows
+### B74-C02 — Windows
 
 Esta clase responde a cómo se trabaja con infraestructura cuando tu equipo es un Windows, que es el caso de mucha gente. La idea central es que Windows y Linux resuelven los mismos problemas con convenciones distintas: las rutas se escriben con otra barra, los finales de línea de los archivos de texto difieren y los permisos se gestionan de otra manera.
 
@@ -162,7 +162,7 @@ Un ejemplo breve: un guion que funciona sin problemas en Linux puede fallar en W
 
 Cuesta aceptar que «funciona en mi máquina» no es una prueba. La clase insiste en escribir programas y guiones que no dependan de las costumbres de un solo sistema. Conecta con Linux, por el contraste, y con Automatización CI multiplataforma, donde esa disciplina se pone a prueba de forma sistemática.
 
-### B74-C05 — macOS
+### B74-C03 — macOS
 
 Aquí se estudia macOS como entorno de trabajo y sus parecidos y diferencias con Linux. La idea central es que macOS comparte con Linux una herencia de terminal y de órdenes parecidas, pero tiene su propio ecosistema de instalación, sus propias reglas de seguridad y, en los equipos más recientes, una arquitectura de procesador distinta de la de la mayoría de los portátiles.
 
@@ -170,7 +170,7 @@ Un ejemplo breve: un programa descargado como paquete ya compilado puede existir
 
 Lo que cuesta es distinguir lo que es propio del sistema de lo que es propio de la herramienta. Conecta con Linux y Windows, y con Entornos reproducibles y Dependencias bloqueadas, porque ambas clases resuelven justo el problema de que cada máquina sea un poco distinta.
 
-### B74-C07 — Chromebook
+### B74-C04 — Chromebook
 
 Esta clase trata un caso que parece raro y es muy instructivo: trabajar en un Chromebook. La pregunta es qué se puede hacer cuando el equipo tiene poca memoria, poco almacenamiento y un sistema pensado sobre todo para navegar. La idea central es que muchos de estos equipos ofrecen un entorno Linux en un compartimento aislado, de modo que se puede programar y estudiar con herramientas estándar, con la condición de respetar sus límites.
 
@@ -178,7 +178,7 @@ Un ejemplo breve: una simulación que en un portátil potente tarda segundos, en
 
 Lo que cuesta es renunciar a la idea de que más potencia resuelve todo. Conecta con Linux, con Recursos y con Perfiles CPU y RAM. Para ver a qué se parece trabajar con límites, es la clase que más ayuda a ponerse en la piel de quien no tiene un equipo caro.
 
-### B74-C09 — Contenedores
+### B74-C05 — Contenedores
 
 La pregunta de la clase es cómo se empaqueta un programa junto con todo lo que necesita para que funcione igual en cualquier sitio. Un contenedor es un entorno aislado y ligero que comparte el núcleo del sistema anfitrión pero tiene sus propios archivos, procesos y red. La idea central es la diferencia entre una imagen, que es la plantilla inmutable, y un contenedor, que es una ejecución concreta de esa plantilla.
 
@@ -186,7 +186,7 @@ Un ejemplo breve: en lugar de entregar un documento de veinte pasos para prepara
 
 Lo que cuesta es pensar en el contenedor como algo desechable. Lo que se guarda es la imagen y los datos fuera del contenedor, no los cambios hechos dentro a mano. Conecta con Entornos reproducibles, con Contenedores opcionales, que matiza cuándo no hacen falta, y con Limpieza de recursos, porque las imágenes antiguas ocupan sitio.
 
-### B74-C11 — CI
+### B74-C06 — CI
 
 Responde a cómo se evita que un cambio rompa algo sin que nadie se entere. CI son las siglas inglesas de integración continua: un sistema que, cada vez que alguien propone un cambio, ejecuta de forma automática las pruebas y las comprobaciones acordadas. La idea central es que la comprobación no depende de la memoria ni de la buena voluntad de nadie, sino de un guion que se ejecuta siempre igual.
 
@@ -194,7 +194,7 @@ Un ejemplo breve: alguien cambia una función y olvida que otra la usaba. Sin in
 
 Lo que cuesta es decidir qué comprobar. Demasiado poco no protege; demasiado lo vuelve lento y la gente deja de hacerle caso. Conecta con Dependencias bloqueadas, porque sin versiones fijas los resultados cambian solos, con Cachés y artefactos y con Automatización CI multiplataforma.
 
-### B74-C13 — Observabilidad
+### B74-C07 — Observabilidad
 
 La pregunta es cómo sabes qué está pasando dentro de un sistema que no puedes abrir. Observabilidad es la capacidad de entender el estado interno de un sistema a partir de lo que emite hacia fuera. La idea central es que se apoya en tres tipos de señales que se complementan: los registros (qué ocurrió), las métricas (cuánto y con qué frecuencia) y las trazas (por dónde pasó una petición).
 
@@ -202,7 +202,7 @@ Un ejemplo breve: un servicio responde lento. Las métricas dicen que el tiempo 
 
 Lo que cuesta es no registrar de más ni de menos, y no meter datos personales en los registros. Conecta con Despliegue estático, con Recursos y con la clase posterior de Logs, métricas y trazas, que baja al detalle de cada señal.
 
-### B74-C15 — Recursos
+### B74-C08 — Recursos
 
 Responde a qué se consume cuando algo se ejecuta y cómo se mide. Los recursos básicos son el procesador (CPU), la memoria (RAM), el almacenamiento y la red. La idea central es que cada trabajo tiene un perfil: un patrón de cuánto usa de cada recurso y durante cuánto tiempo, y que casi siempre uno de ellos es el cuello de botella.
 
@@ -210,7 +210,7 @@ Un ejemplo breve: una simulación que lee un archivo enorme y apenas calcula est
 
 Lo que cuesta es confundir «el equipo está al cien por cien» con «hay un problema». A veces es justo lo contrario: es que se está aprovechando. Conecta con los cuatro entornos, con Perfiles CPU y RAM y con Presupuesto y costos cloud.
 
-### B74-C17 — Backups
+### B74-C09 — Backups
 
 La pregunta es cómo se protege lo que no se puede volver a crear. Una copia de seguridad es una réplica de los datos en un lugar distinto del original, de modo que un fallo del original no la arrastre. La idea central es que una copia se define por dos números: cuánto tiempo de trabajo puedes permitirte perder y cuánto tiempo puedes tardar en recuperarte.
 
@@ -218,7 +218,7 @@ Un ejemplo breve: si copias una carpeta cada noche, en el peor caso pierdes un d
 
 Lo que cuesta es creer que sincronizar es lo mismo que copiar. Si borras un archivo por error en una carpeta sincronizada, el borrado se propaga. Conecta con Recursos, por el espacio que ocupan, con Copias y restauración probada y con Gestión de secretos, porque una copia no debe filtrar lo que protege.
 
-### B74-C19 — Despliegue estático
+### B74-C10 — Despliegue estático
 
 Responde a cómo se publica algo sin mantener un programa en marcha. Un sitio estático es un conjunto de archivos ya construidos (páginas, imágenes, estilos) que un servidor se limita a entregar tal cual. La idea central es que, al no haber código que se ejecute en el servidor, hay menos que mantener, menos que vigilar y menos que atacar.
 
@@ -226,7 +226,7 @@ Un ejemplo breve: una guía de estudio como esta puede construirse a partir de d
 
 Lo que cuesta es distinguir lo estático de lo dinámico y saber cuándo basta con lo primero, que es más a menudo de lo que se cree. Conecta con CI, que construye y publica, con Cachés y artefactos y con Observabilidad.
 
-### B74-C21 — Entornos reproducibles con uv y pnpm
+### B74-C11 — Entornos reproducibles con uv y pnpm
 
 La pregunta es cómo conseguir que otra persona, o tú misma más adelante, recree exactamente el entorno donde se obtuvo un resultado. Un entorno reproducible es aquel que se puede reconstruir desde una descripción escrita. Aquí se presentan dos gestores concretos: `uv`, para proyectos de Python, y `pnpm`, para proyectos de JavaScript. La idea central no es la herramienta, sino el principio: el entorno se declara, no se acumula a mano.
 
@@ -234,7 +234,7 @@ Un ejemplo breve: instalar paquetes uno a uno según se necesitan deja un entorn
 
 Lo que cuesta es abandonar la costumbre de instalar «globalmente» lo que haga falta. Los comandos exactos y las opciones cambian con la versión y deben consultarse en la documentación oficial vigente. Conecta con los cuatro entornos del núcleo y prepara Dependencias bloqueadas.
 
-### B74-C22 — Dependencias bloqueadas
+### B74-C12 — Dependencias bloqueadas
 
 Responde a por qué un proyecto que funcionaba ayer puede fallar hoy sin que nadie lo haya tocado. Casi siempre, porque una dependencia publicó una versión nueva. Bloquear dependencias es registrar la versión exacta de cada paquete, incluidos los que se instalan de rebote, en un archivo de bloqueo. La idea central es distinguir entre lo que pides («una versión compatible») y lo que realmente se instaló («esta versión exacta»).
 
@@ -242,7 +242,7 @@ Un ejemplo breve: un proyecto pide una biblioteca «versión dos o superior». U
 
 Lo que cuesta es el equilibrio: bloquear para siempre deja el proyecto con fallos de seguridad sin corregir. Hay que actualizar de forma planificada. Conecta con Entornos reproducibles, con CI, que detecta si una actualización rompe algo, y con Gestión de secretos, por la importancia de la cadena de suministro.
 
-### B74-C23 — Perfiles CPU y RAM
+### B74-C13 — Perfiles CPU y RAM
 
 La pregunta es cuánto necesita realmente un trabajo, y cómo se averigua. Un perfil de ejecución describe cuánto procesador y memoria usa un programa, en promedio y en el peor momento. La idea central es que el promedio engaña: lo que decide si el programa cabe en una máquina es el pico, sobre todo en memoria, porque quedarse sin ella suele terminar en un cierre brusco.
 
@@ -250,7 +250,7 @@ Un ejemplo breve: un análisis usa 1,5 GB de memoria casi todo el tiempo, pero e
 
 Lo que cuesta es medir sin alterar lo medido y no sacar conclusiones de una sola ejecución. Conecta con Recursos, con Pruebas en hardware limitado y con Escalado bajo demanda, porque el perfil es el dato de partida de cualquier decisión de capacidad.
 
-### B74-C24 — Contenedores opcionales
+### B74-C14 — Contenedores opcionales
 
 Esta clase responde a una pregunta que se hace poco: ¿de verdad necesito un contenedor? La idea central es que los contenedores resuelven un problema real, el de entornos distintos, pero añaden una capa que hay que aprender, mantener y limpiar. La justificación del bloque lo dice con claridad: nada de despliegues obligatorios. Un contenedor debe ser una opción que se elige con razones.
 
@@ -258,7 +258,7 @@ Un ejemplo breve: un proyecto pequeño de Python con un archivo de bloqueo y un 
 
 Lo que cuesta es resistir la moda de contenedorizarlo todo. Conecta con Contenedores, con Entornos reproducibles y con Pruebas en hardware limitado, donde la capa extra puede ser un lujo que el equipo no se permite.
 
-### B74-C25 — Automatización CI multiplataforma
+### B74-C15 — Automatización CI multiplataforma
 
 La pregunta es cómo se comprueba que algo funciona en más de un sistema operativo sin probarlo a mano en cada uno. La idea central es la matriz de pruebas: se describe una vez el conjunto de comprobaciones y se ejecuta sobre varias combinaciones, por ejemplo tres sistemas y dos versiones del lenguaje, lo que da seis ejecuciones.
 
@@ -266,7 +266,7 @@ Un ejemplo breve: una función que construye rutas de archivos puede pasar todas
 
 Lo que cuesta es encontrar el equilibrio entre cobertura y tiempo. Conecta con Windows, macOS y Linux, con CI y con Cachés y artefactos, que ayudan a que tantas ejecuciones no resulten lentas ni caras.
 
-### B74-C26 — Cachés y artefactos
+### B74-C16 — Cachés y artefactos
 
 Responde a cómo evitar repetir trabajo que ya se hizo. Una caché guarda el resultado de un paso costoso para reutilizarlo cuando las entradas no han cambiado. Un artefacto es un producto de una construcción que se conserva para usarlo después, como un paquete listo o un informe de pruebas. La idea central es la clave de caché: si la clave cambia, la caché no vale.
 
@@ -274,7 +274,7 @@ Un ejemplo breve: instalar dependencias tarda minutos. Si el archivo de bloqueo 
 
 Lo que cuesta es la invalidación: una caché mal pensada devuelve resultados viejos y produce fallos que desaparecen al borrarla. Conecta con CI, con Dependencias bloqueadas, porque el archivo de bloqueo es la clave natural, y con Limpieza de recursos, ya que las cachés crecen sin parar.
 
-### B74-C27 — Logs, métricas y trazas
+### B74-C17 — Logs, métricas y trazas
 
 La pregunta es qué se anota de un sistema y cómo se anota para que sirva después. Esta clase baja al detalle de las tres señales presentadas en Observabilidad. Un registro es un mensaje con un instante y un nivel de gravedad. Una métrica es un número que se mide a lo largo del tiempo. Una traza sigue una petición a través de varias piezas. La idea central es que cada señal responde a una pregunta distinta y ninguna sustituye a las otras.
 
@@ -282,7 +282,7 @@ Un ejemplo breve: «el uno por ciento de las peticiones falla» es una métrica.
 
 Lo que cuesta es el volumen: registrar todo es caro y entierra lo importante. Conecta con Observabilidad, con Gestión de secretos y con Presupuesto y costos cloud, porque almacenar señales cuesta dinero.
 
-### B74-C28 — Copias y restauración probada
+### B74-C18 — Copias y restauración probada
 
 La pregunta es cómo sabes que tu copia sirve. La idea central cabe en una frase: una copia que nunca se ha restaurado no está comprobada. La clase estudia dos números que se fijan de antemano. El primero es el punto de recuperación: cuánto trabajo se acepta perder, que depende de cada cuánto se copia. El segundo es el tiempo de recuperación: cuánto se tarda en volver a funcionar, que depende del tamaño de los datos y de la velocidad de lectura.
 
@@ -290,7 +290,7 @@ Un ejemplo breve: una copia de 240 GB que se lee a 100 MB por segundo tarda unos
 
 Lo que cuesta es sacar tiempo para probar algo que «no hace falta». Conecta con Backups, con Gestión de secretos, porque las claves de las copias también hay que guardarlas, y con Limpieza de recursos.
 
-### B74-C29 — Gestión de secretos
+### B74-C19 — Gestión de secretos
 
 Responde a cómo se manejan contraseñas, claves y tokens sin que acaben donde no deben. Un secreto es cualquier dato que da acceso a algo. La idea central es que los secretos no se escriben en el código ni en el repositorio, ni se pegan en un mensaje, sino que viven en un almacén aparte y se entregan al programa solo en el momento de ejecutarse.
 
@@ -298,7 +298,7 @@ Un ejemplo breve: una clave escrita por descuido en un archivo del repositorio q
 
 Lo que cuesta es asumir que un secreto expuesto está comprometido aunque nadie lo haya usado todavía. En este programa, además, nunca se usan credenciales reales ni conexiones a operadores o bancos; los ejemplos usan valores ficticios. Conecta con CI, donde los secretos se inyectan, con Backups y con Logs, métricas y trazas.
 
-### B74-C30 — Presupuesto y costos cloud
+### B74-C20 — Presupuesto y costos cloud
 
 La pregunta es cuánto cuesta ejecutar algo y cómo se decide con ese dato. La nube cobra, en general, por uso: horas de cómputo, espacio guardado y datos transferidos. La idea central es que un costo se estima multiplicando una tarifa por una cantidad de uso, y que el uso depende de decisiones tuyas, como apagar lo que no se usa.
 
@@ -306,7 +306,7 @@ Un ejemplo breve, con una tarifa ficticia de 0,05 por hora: una máquina encendi
 
 Lo que cuesta es predecir el uso y acordarse de los costos que no se ven, como el almacenamiento olvidado. La clase recomienda fijar un tope de gasto y una alerta. Conecta con Recursos, con Escalado bajo demanda y con Limpieza de recursos.
 
-### B74-C31 — Escalado bajo demanda
+### B74-C21 — Escalado bajo demanda
 
 Responde a cómo se adapta la capacidad a una demanda que cambia. Escalar es ajustar los recursos a la carga: añadir piezas cuando hay más trabajo y quitarlas cuando hay menos. La idea central es que la capacidad necesaria se puede estimar con una relación simple: el número de peticiones simultáneas es la tasa de llegada por el tiempo que tarda cada una.
 
@@ -314,7 +314,7 @@ Un ejemplo breve: si llegan 120 peticiones por segundo y cada una tarda 0,25 seg
 
 Lo que cuesta es que escalar no arregla un cuello de botella que no se escala, como una base de datos única. Conecta con Perfiles CPU y RAM, con Presupuesto y costos cloud y con Observabilidad, que dice cuándo hay que escalar.
 
-### B74-C32 — Limpieza de recursos
+### B74-C22 — Limpieza de recursos
 
 La pregunta es qué se hace con lo que ya no se usa. Todo lo que se crea (máquinas, imágenes, volúmenes, cachés, copias antiguas) ocupa espacio y casi siempre cuesta, aunque nadie lo mire. La idea central es que los recursos tienen ciclo de vida, y que cada uno debe nacer con una etiqueta que diga para qué sirve, quién lo creó y cuándo caduca.
 
@@ -322,7 +322,7 @@ Un ejemplo breve: tras un mes de pruebas quedan veinte imágenes de contenedor, 
 
 Lo que cuesta es borrar con seguridad. Una limpieza demasiado ambiciosa se lleva por delante algo que sí se usaba. Conecta con Contenedores, Cachés y artefactos, Copias y restauración probada y Presupuesto y costos cloud, que suele ser el motivo económico de limpiar.
 
-### B74-C33 — Pruebas en hardware limitado
+### B74-C23 — Pruebas en hardware limitado
 
 La pregunta final del bloque es cómo comprobar que tu trabajo funciona en un equipo modesto. La idea central es que quien desarrolla en una máquina potente suele no darse cuenta de que su solución deja fuera a quien tiene menos. Probar en condiciones limitadas, con poca memoria, poco espacio y un procesador lento, revela problemas que de otro modo pasan inadvertidos.
 

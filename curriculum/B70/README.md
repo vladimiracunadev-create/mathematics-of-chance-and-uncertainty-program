@@ -110,30 +110,30 @@ Entre las dos fases hay un salto de enfoque. En la primera aprendes qué hay y q
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
 | [B70-C01 — Daño económico](B70-C01.md) | 📝 ficha (por desarrollar) | B66, B68 |
-| [B70-C03 — Riesgos familiares](B70-C03.md) | 📝 ficha (por desarrollar) | B66, B68 |
-| [B70-C05 — Estigma](B70-C05.md) | 📝 ficha (por desarrollar) | B66, B68 |
-| [B70-C07 — Prevención](B70-C07.md) | 📝 ficha (por desarrollar) | B66, B68 |
-| [B70-C09 — Derivación profesional](B70-C09.md) | 📝 ficha (por desarrollar) | B66, B68 |
-| [B70-C11 — Protección de menores](B70-C11.md) | 📝 ficha (por desarrollar) | B66, B68 |
-| [B70-C13 — Políticas públicas](B70-C13.md) | 📝 ficha (por desarrollar) | B66, B68 |
-| [B70-C15 — Investigación ética](B70-C15.md) | 📝 ficha (por desarrollar) | B66, B68 |
-| [B70-C17 — Medición de impacto](B70-C17.md) | 📝 ficha (por desarrollar) | B66, B68 |
-| [B70-C19 — Recursos de ayuda](B70-C19.md) | 📝 ficha (por desarrollar) | B66, B68 |
-| [B70-C21 — Distinción entre participación y trastorno](B70-C21.md) | 📝 ficha (por desarrollar) | B66, B68 |
-| [B70-C22 — Factores de riesgo y protección](B70-C22.md) | 📝 ficha (por desarrollar) | B66, B68 |
-| [B70-C23 — Consecuencias económicas familiares](B70-C23.md) | 📝 ficha (por desarrollar) | B66, B68 |
-| [B70-C24 — Estigma y barreras de ayuda](B70-C24.md) | 📝 ficha (por desarrollar) | B66, B68 |
-| [B70-C25 — Investigación epidemiológica y sus límites](B70-C25.md) | 📝 ficha (por desarrollar) | B66, B68 |
-| [B70-C26 — Indicadores poblacionales](B70-C26.md) | 📝 ficha (por desarrollar) | B66, B68 |
-| [B70-C27 — Protección de personas vulnerables](B70-C27.md) | 📝 ficha (por desarrollar) | B66, B68 |
-| [B70-C28 — Prevención primaria, secundaria y terciaria](B70-C28.md) | 📝 ficha (por desarrollar) | B66, B68 |
-| [B70-C29 — Política de autoexclusión](B70-C29.md) | 📝 ficha (por desarrollar) | B66, B68 |
-| [B70-C30 — Publicidad y exposición de menores](B70-C30.md) | 📝 ficha (por desarrollar) | B66, B68 |
-| [B70-C31 — Impactos laborales y sociales](B70-C31.md) | 📝 ficha (por desarrollar) | B66, B68 |
-| [B70-C32 — Recursos de ayuda por jurisdicción](B70-C32.md) | 📝 ficha (por desarrollar) | B66, B68 |
-| [B70-C33 — Evaluación de intervenciones](B70-C33.md) | 📝 ficha (por desarrollar) | B66, B68 |
-| [B70-C34 — Investigación con consentimiento](B70-C34.md) | 📝 ficha (por desarrollar) | B66, B68 |
-| [B70-C35 — Comunicación no estigmatizante](B70-C35.md) | 📝 ficha (por desarrollar) | B66, B68 |
+| [B70-C02 — Riesgos familiares](B70-C02.md) | 📝 ficha (por desarrollar) | B66, B68 |
+| [B70-C03 — Estigma](B70-C03.md) | 📝 ficha (por desarrollar) | B66, B68 |
+| [B70-C04 — Prevención](B70-C04.md) | 📝 ficha (por desarrollar) | B66, B68 |
+| [B70-C05 — Derivación profesional](B70-C05.md) | 📝 ficha (por desarrollar) | B66, B68 |
+| [B70-C06 — Protección de menores](B70-C06.md) | 📝 ficha (por desarrollar) | B66, B68 |
+| [B70-C07 — Políticas públicas](B70-C07.md) | 📝 ficha (por desarrollar) | B66, B68 |
+| [B70-C08 — Investigación ética](B70-C08.md) | 📝 ficha (por desarrollar) | B66, B68 |
+| [B70-C09 — Medición de impacto](B70-C09.md) | 📝 ficha (por desarrollar) | B66, B68 |
+| [B70-C10 — Recursos de ayuda](B70-C10.md) | 📝 ficha (por desarrollar) | B66, B68 |
+| [B70-C11 — Distinción entre participación y trastorno](B70-C11.md) | 📝 ficha (por desarrollar) | B66, B68 |
+| [B70-C12 — Factores de riesgo y protección](B70-C12.md) | 📝 ficha (por desarrollar) | B66, B68 |
+| [B70-C13 — Consecuencias económicas familiares](B70-C13.md) | 📝 ficha (por desarrollar) | B66, B68 |
+| [B70-C14 — Estigma y barreras de ayuda](B70-C14.md) | 📝 ficha (por desarrollar) | B66, B68 |
+| [B70-C15 — Investigación epidemiológica y sus límites](B70-C15.md) | 📝 ficha (por desarrollar) | B66, B68 |
+| [B70-C16 — Indicadores poblacionales](B70-C16.md) | 📝 ficha (por desarrollar) | B66, B68 |
+| [B70-C17 — Protección de personas vulnerables](B70-C17.md) | 📝 ficha (por desarrollar) | B66, B68 |
+| [B70-C18 — Prevención primaria, secundaria y terciaria](B70-C18.md) | 📝 ficha (por desarrollar) | B66, B68 |
+| [B70-C19 — Política de autoexclusión](B70-C19.md) | 📝 ficha (por desarrollar) | B66, B68 |
+| [B70-C20 — Publicidad y exposición de menores](B70-C20.md) | 📝 ficha (por desarrollar) | B66, B68 |
+| [B70-C21 — Impactos laborales y sociales](B70-C21.md) | 📝 ficha (por desarrollar) | B66, B68 |
+| [B70-C22 — Recursos de ayuda por jurisdicción](B70-C22.md) | 📝 ficha (por desarrollar) | B66, B68 |
+| [B70-C23 — Evaluación de intervenciones](B70-C23.md) | 📝 ficha (por desarrollar) | B66, B68 |
+| [B70-C24 — Investigación con consentimiento](B70-C24.md) | 📝 ficha (por desarrollar) | B66, B68 |
+| [B70-C25 — Comunicación no estigmatizante](B70-C25.md) | 📝 ficha (por desarrollar) | B66, B68 |
 <!-- clases:fin -->
 
 Las clases de este bloque son fichas de temario revisado y desarrollo pendiente. Todavía no están redactadas como lecciones completas. El estado de cada clase figura en la tabla de clases de la guía del bloque y el de todo el programa en el [estado del programa](../../docs/status.md); ninguna se considera completa sin revisión humana independiente. Esta guía te sirve para estudiar el tema mientras tanto y para saber qué esperar de cada ficha.
@@ -146,151 +146,151 @@ Cada sección siguiente explica qué pregunta responde la clase, su idea central
 
 La pregunta es: ¿qué pérdidas económicas puede producir el juego y cómo se describen sin dramatizar ni quitar importancia? La idea central es que el daño económico no es solo «haber perdido dinero». Importa la proporción respecto de los ingresos, el origen del dinero (ahorro, deuda o ingreso corriente) y el efecto sobre las necesidades básicas. Perder una suma pequeña de un presupuesto holgado no es lo mismo que perder esa misma suma cuando se destinaba al alquiler.
 
-Un ejemplo ficticio: dos hogares pierden la misma cantidad en un mes, pero para uno equivale al 2 % de lo que ingresa y para otro al 30 %. El número absoluto es igual y la consecuencia es muy distinta. Lo difícil de la clase es no reducir el daño a una cifra y, a la vez, no abandonar la medición. Conecta con la aritmética de porcentajes de [B01](../B01/README.md), con la medición de impacto (C17) y con las consecuencias económicas familiares (C23).
+Un ejemplo ficticio: dos hogares pierden la misma cantidad en un mes, pero para uno equivale al 2 % de lo que ingresa y para otro al 30 %. El número absoluto es igual y la consecuencia es muy distinta. Lo difícil de la clase es no reducir el daño a una cifra y, a la vez, no abandonar la medición. Conecta con la aritmética de porcentajes de [B01](../B01/README.md), con la medición de impacto (C09) y con las consecuencias económicas familiares (C13).
 
-### B70-C03 — Riesgos familiares
+### B70-C02 — Riesgos familiares
 
 La pregunta es: ¿cómo afecta el juego problemático a quienes viven con la persona que juega? La idea central es que el daño se reparte. Pueden aparecer tensiones de convivencia, ocultamiento, desconfianza, deudas compartidas y cambios en el cuidado de hijos o de personas mayores. Y esto vale tanto para quien juega como para quienes lo rodean, que también necesitan apoyo propio.
 
-Un caso ilustrativo y ficticio: una pareja deja de hablar de dinero porque cada conversación termina en discusión. Con el tiempo, uno de los dos asume solo las facturas. No hay culpables simples. Lo que cuesta es describir estas situaciones sin culpar a la familia ni a la persona. Conecta con el estigma (C05), con los recursos de ayuda (C19) y con las consecuencias económicas familiares (C23).
+Un caso ilustrativo y ficticio: una pareja deja de hablar de dinero porque cada conversación termina en discusión. Con el tiempo, uno de los dos asume solo las facturas. No hay culpables simples. Lo que cuesta es describir estas situaciones sin culpar a la familia ni a la persona. Conecta con el estigma (C03), con los recursos de ayuda (C10) y con las consecuencias económicas familiares (C13).
 
-### B70-C05 — Estigma
+### B70-C03 — Estigma
 
 La pregunta es: ¿por qué muchas personas no piden ayuda aunque la necesiten? Una de las respuestas es el estigma, es decir, la mala imagen social que se pega a una condición y a quien la tiene. Puede venir de otros, y entonces se llama estigma público, o de la propia persona, que se juzga con dureza, y entonces se llama autoestigma.
 
-Un ejemplo: alguien que cree que su problema es «falta de voluntad» tarda más en consultar, porque pedir ayuda le parece admitir una debilidad. Lo delicado es que las campañas bienintencionadas a veces refuerzan el estigma sin querer, por ejemplo al presentar el problema como un vicio moral. Conecta con las barreras de ayuda (C24) y con la comunicación no estigmatizante (C35).
+Un ejemplo: alguien que cree que su problema es «falta de voluntad» tarda más en consultar, porque pedir ayuda le parece admitir una debilidad. Lo delicado es que las campañas bienintencionadas a veces refuerzan el estigma sin querer, por ejemplo al presentar el problema como un vicio moral. Conecta con las barreras de ayuda (C14) y con la comunicación no estigmatizante (C25).
 
-### B70-C07 — Prevención
+### B70-C04 — Prevención
 
-La pregunta es: ¿qué se puede hacer antes de que aparezca un problema, o cuando apenas empieza? La idea central es que prevenir no es prohibir ni asustar. Es reducir factores de riesgo y fortalecer factores de protección, con acciones que se puedan evaluar. Existen tres niveles (primaria, secundaria y terciaria) que se estudian con detalle en C28.
+La pregunta es: ¿qué se puede hacer antes de que aparezca un problema, o cuando apenas empieza? La idea central es que prevenir no es prohibir ni asustar. Es reducir factores de riesgo y fortalecer factores de protección, con acciones que se puedan evaluar. Existen tres niveles (primaria, secundaria y terciaria) que se estudian con detalle en C18.
 
-Un ejemplo: ofrecer información clara sobre cómo funcionan las probabilidades y sobre dónde pedir ayuda es una acción preventiva suave. Lo que cuesta es que la información sola no siempre cambia la conducta, y por eso conviene medir si funciona. Conecta con la psicología del azar de B66, con la protección de menores (C11) y con la evaluación de intervenciones (C33).
+Un ejemplo: ofrecer información clara sobre cómo funcionan las probabilidades y sobre dónde pedir ayuda es una acción preventiva suave. Lo que cuesta es que la información sola no siempre cambia la conducta, y por eso conviene medir si funciona. Conecta con la psicología del azar de B66, con la protección de menores (C06) y con la evaluación de intervenciones (C23).
 
-### B70-C09 — Derivación profesional
+### B70-C05 — Derivación profesional
 
 La pregunta es: ¿cuándo y cómo se orienta a una persona hacia un servicio profesional? La idea central es que quien estudia o enseña este tema no diagnostica ni trata. Su papel es reconocer señales de alarma, escuchar sin juzgar y señalar el camino hacia la atención de salud o los servicios de ayuda.
 
-Un ejemplo: un estudiante comenta que no duerme por culpa de sus deudas de juego. La respuesta responsable no es dar un consejo clínico, sino escuchar, ofrecer información sobre servicios y animarle a consultar. Lo que cuesta es resistir la tentación de «arreglar» el caso uno mismo. Conecta con los recursos de ayuda (C19 y C32) y con la ética (C15).
+Un ejemplo: un estudiante comenta que no duerme por culpa de sus deudas de juego. La respuesta responsable no es dar un consejo clínico, sino escuchar, ofrecer información sobre servicios y animarle a consultar. Lo que cuesta es resistir la tentación de «arreglar» el caso uno mismo. Conecta con los recursos de ayuda (C10 y C22) y con la ética (C08).
 
-### B70-C11 — Protección de menores
+### B70-C06 — Protección de menores
 
 La pregunta es: ¿cómo se protege a niñas, niños y adolescentes de la exposición al juego y a sus riesgos? La idea central es que la minoría de edad exige cuidado especial por su desarrollo y su capacidad de decidir. Las medidas se organizan en torno al acceso, la publicidad, la educación y el papel de las familias.
 
-Un ejemplo: ciertos videojuegos incluyen mecánicas parecidas al azar con recompensas. Si ocurren en entornos con menores, plantean la pregunta de qué se considera juego y qué no. Lo difícil es que las fronteras entre entretenimiento y juego de azar no siempre están claras y varían según la jurisdicción. Conecta con la publicidad y la exposición de menores (C30), con el diseño responsable de B69 y con las políticas públicas (C13).
+Un ejemplo: ciertos videojuegos incluyen mecánicas parecidas al azar con recompensas. Si ocurren en entornos con menores, plantean la pregunta de qué se considera juego y qué no. Lo difícil es que las fronteras entre entretenimiento y juego de azar no siempre están claras y varían según la jurisdicción. Conecta con la publicidad y la exposición de menores (C20), con el diseño responsable de B69 y con las políticas públicas (C07).
 
-### B70-C13 — Políticas públicas
+### B70-C07 — Políticas públicas
 
 La pregunta es: ¿qué pueden hacer las autoridades para reducir el daño? La idea central es que las políticas se mueven entre tres objetivos que a veces chocan: proteger la salud, respetar la libertad de elegir y obtener ingresos públicos. Un análisis honesto reconoce esos conflictos.
 
-Ejemplos de herramientas, sin afirmar su eficacia: licencias, límites de acceso, normas de publicidad, programas de autoexclusión y financiación de servicios de ayuda. Lo que cuesta es que la eficacia de cada medida depende de cómo se implemente y de cómo se evalúe. Conecta con la autoexclusión (C29), la evaluación de intervenciones (C33) y los indicadores poblacionales (C26).
+Ejemplos de herramientas, sin afirmar su eficacia: licencias, límites de acceso, normas de publicidad, programas de autoexclusión y financiación de servicios de ayuda. Lo que cuesta es que la eficacia de cada medida depende de cómo se implemente y de cómo se evalúe. Conecta con la autoexclusión (C19), la evaluación de intervenciones (C23) y los indicadores poblacionales (C16).
 
-### B70-C15 — Investigación ética
+### B70-C08 — Investigación ética
 
 La pregunta es: ¿qué hace aceptable estudiar a personas que sufren o pueden sufrir daño? La idea central es que investigar exige respeto: consentimiento informado, privacidad, minimizar el riesgo y devolver beneficio. El conocimiento valioso no justifica cualquier método.
 
-Un ejemplo: una encuesta que pregunta por deudas debe garantizar que las respuestas no se puedan ligar a una persona identificable. Lo difícil es el equilibrio entre obtener datos útiles y no dañar a quien responde. Conecta con la investigación con consentimiento (C34), con la epidemiología (C25) y con la comunicación (C35).
+Un ejemplo: una encuesta que pregunta por deudas debe garantizar que las respuestas no se puedan ligar a una persona identificable. Lo difícil es el equilibrio entre obtener datos útiles y no dañar a quien responde. Conecta con la investigación con consentimiento (C24), con la epidemiología (C15) y con la comunicación (C25).
 
-### B70-C17 — Medición de impacto
+### B70-C09 — Medición de impacto
 
 La pregunta es: ¿cómo se sabe si el daño aumenta, si una medida funciona o si algo ha cambiado? La idea central es que medir exige definir primero qué se mide, con qué instrumento, en qué población y en qué periodo. Una cifra sin esas cuatro cosas no es un dato; es una frase.
 
-Un ejemplo: comparar la proporción de personas con riesgo antes y después de una campaña. Lo que cuesta es que otras cosas cambian a la vez, y atribuir el cambio a la campaña es un salto que hay que justificar. Conecta con la psicometría de B68, con los indicadores (C26) y con la evaluación (C33).
+Un ejemplo: comparar la proporción de personas con riesgo antes y después de una campaña. Lo que cuesta es que otras cosas cambian a la vez, y atribuir el cambio a la campaña es un salto que hay que justificar. Conecta con la psicometría de B68, con los indicadores (C16) y con la evaluación (C23).
 
-### B70-C19 — Recursos de ayuda
+### B70-C10 — Recursos de ayuda
 
 La pregunta es: ¿qué tipos de ayuda existen y cómo se encuentran de forma segura? La idea central es que hay varios niveles de apoyo: líneas de orientación, servicios de salud, grupos de apoyo mutuo, asesoría de deudas y herramientas de control. Cada uno responde a una necesidad distinta.
 
-Un ejemplo: una persona que solo quiere hablar de lo que le pasa necesita algo distinto de quien tiene una crisis de deudas. Lo difícil es que los servicios varían mucho según el país, y la información cambia. Por eso se enseña a buscar en fuentes oficiales y a comprobar la fecha. Conecta con la derivación (C09) y con los recursos por jurisdicción (C32).
+Un ejemplo: una persona que solo quiere hablar de lo que le pasa necesita algo distinto de quien tiene una crisis de deudas. Lo difícil es que los servicios varían mucho según el país, y la información cambia. Por eso se enseña a buscar en fuentes oficiales y a comprobar la fecha. Conecta con la derivación (C05) y con los recursos por jurisdicción (C22).
 
-### B70-C21 — Distinción entre participación y trastorno
+### B70-C11 — Distinción entre participación y trastorno
 
 La pregunta es: ¿dónde acaba el juego como actividad habitual y dónde empieza un problema de salud? La idea central es que se trata de un espectro, no de dos cajas. Mucha gente juega de forma ocasional y sin daño. Otra parte tiene conductas de riesgo. Una proporción menor presenta un cuadro que los manuales clínicos describen como trastorno, y que solo un profesional puede evaluar.
 
-Un ejemplo: gastar una cantidad pequeña y fija en una quiniela entre amigos no es lo mismo que jugar para recuperar pérdidas, ocultar el juego o tomar dinero prestado para seguir. Lo que cuesta es no usar la palabra «adicción» de forma suelta y recordar que esta clase no enseña a diagnosticar. Conecta con la psicometría (B68), con los factores de riesgo (C22) y con la derivación (C09).
+Un ejemplo: gastar una cantidad pequeña y fija en una quiniela entre amigos no es lo mismo que jugar para recuperar pérdidas, ocultar el juego o tomar dinero prestado para seguir. Lo que cuesta es no usar la palabra «adicción» de forma suelta y recordar que esta clase no enseña a diagnosticar. Conecta con la psicometría (B68), con los factores de riesgo (C12) y con la derivación (C05).
 
-### B70-C22 — Factores de riesgo y protección
+### B70-C12 — Factores de riesgo y protección
 
 La pregunta es: ¿qué aumenta y qué reduce la probabilidad de que el juego se vuelva un problema? Un factor de riesgo es una característica asociada a más probabilidad de un resultado adverso. Un factor de protección es una asociada a menos. La palabra clave es «asociada»: no significa causa.
 
-Un ejemplo: tener apoyo social estable suele figurar entre los factores de protección en la literatura general de salud, mientras que ciertas situaciones de estrés económico figuran entre los de riesgo. No hay un factor que decida por sí solo. Lo difícil es resistir la tentación de perfilar a personas: estos factores describen poblaciones, no predicen a individuos. Conecta con C21, con la prevención (C28) y con la ética (C15).
+Un ejemplo: tener apoyo social estable suele figurar entre los factores de protección en la literatura general de salud, mientras que ciertas situaciones de estrés económico figuran entre los de riesgo. No hay un factor que decida por sí solo. Lo difícil es resistir la tentación de perfilar a personas: estos factores describen poblaciones, no predicen a individuos. Conecta con C11, con la prevención (C18) y con la ética (C08).
 
-### B70-C23 — Consecuencias económicas familiares
+### B70-C13 — Consecuencias económicas familiares
 
 La pregunta es: ¿cómo se traduce el problema de juego en la economía de un hogar? La idea central es mirar flujos y compromisos: ingresos, gastos fijos, deudas y ahorro. El daño suele medirse con la parte del ingreso comprometida y con la presencia de deuda.
 
-Un ejemplo con cifras ficticias aparece en los ejemplos guiados: un hogar con ingresos de 2.400 y pérdidas de 720 al mes. Lo que cuesta es reconocer el coste oculto, como los intereses de las deudas o la pérdida de oportunidades. Esta clase es de información, no de asesoría financiera. Conecta con C01, con los riesgos familiares (C03) y con la medición (C17).
+Un ejemplo con cifras ficticias aparece en los ejemplos guiados: un hogar con ingresos de 2.400 y pérdidas de 720 al mes. Lo que cuesta es reconocer el coste oculto, como los intereses de las deudas o la pérdida de oportunidades. Esta clase es de información, no de asesoría financiera. Conecta con C01, con los riesgos familiares (C02) y con la medición (C09).
 
-### B70-C24 — Estigma y barreras de ayuda
+### B70-C14 — Estigma y barreras de ayuda
 
 La pregunta es: ¿qué impide que la ayuda llegue a quien la necesita? Las barreras pueden ser personales (vergüenza, negación), prácticas (coste, tiempo, distancia, desconocimiento) y del sistema (pocos servicios o poco coordinados). El estigma atraviesa las tres.
 
-Un ejemplo: un servicio gratuito existe, pero se anuncia con un lenguaje que culpa. Poca gente lo usa. Lo difícil es medir lo que no ocurre, es decir, las personas que nunca consultaron. Conecta con C05, con los recursos (C19 y C32) y con la comunicación no estigmatizante (C35).
+Un ejemplo: un servicio gratuito existe, pero se anuncia con un lenguaje que culpa. Poca gente lo usa. Lo difícil es medir lo que no ocurre, es decir, las personas que nunca consultaron. Conecta con C03, con los recursos (C10 y C22) y con la comunicación no estigmatizante (C25).
 
-### B70-C25 — Investigación epidemiológica y sus límites
+### B70-C15 — Investigación epidemiológica y sus límites
 
 La pregunta es: ¿cómo se estudia la frecuencia de un problema en una población y qué no puede decir ese estudio? La epidemiología describe cuánta gente tiene algo, dónde y cuándo, y busca asociaciones. Sus límites son la representatividad de la muestra, el instrumento de medida, los sesgos de respuesta y la confusión entre asociación y causa.
 
-Un ejemplo: una encuesta telefónica puede subestimar a quienes no atienden llamadas o prefieren no hablar de dinero. Lo que cuesta es leer un estudio sin quedarse solo con el titular. Conecta con el muestreo y la inferencia de bloques anteriores, con C26 y con la ética (C15 y C34).
+Un ejemplo: una encuesta telefónica puede subestimar a quienes no atienden llamadas o prefieren no hablar de dinero. Lo que cuesta es leer un estudio sin quedarse solo con el titular. Conecta con el muestreo y la inferencia de bloques anteriores, con C16 y con la ética (C08 y C24).
 
-### B70-C26 — Indicadores poblacionales
+### B70-C16 — Indicadores poblacionales
 
 La pregunta es: ¿qué números resumen la situación de una población y cómo se leen bien? Un indicador es una medida que sintetiza un fenómeno, como una prevalencia (proporción de personas con una característica en un momento) o una tasa por cien mil habitantes. Importa el denominador: ¿sobre quiénes se calcula?
 
-Un ejemplo, también en los ejemplos guiados: una cifra de casos que sube puede ser una tasa que no cambia si la población creció. Lo difícil es comparar poblaciones con estructuras distintas. Conecta con las tasas de B01, con C25 y con la evaluación (C33).
+Un ejemplo, también en los ejemplos guiados: una cifra de casos que sube puede ser una tasa que no cambia si la población creció. Lo difícil es comparar poblaciones con estructuras distintas. Conecta con las tasas de B01, con C15 y con la evaluación (C23).
 
-### B70-C27 — Protección de personas vulnerables
+### B70-C17 — Protección de personas vulnerables
 
 La pregunta es: ¿qué hace falta, además de la protección de menores, para cuidar a quienes están en una situación de mayor fragilidad? La vulnerabilidad no es una etiqueta fija: puede ser temporal o depender del contexto, como una crisis económica, un duelo, un problema de salud mental o el aislamiento.
 
-Un ejemplo: una persona recién desempleada puede ser más sensible a promesas de ganancia rápida. Lo que cuesta es proteger sin paternalismo excesivo y sin tratar a nadie como incapaz. Conecta con C11, con C22 y con las políticas públicas (C13).
+Un ejemplo: una persona recién desempleada puede ser más sensible a promesas de ganancia rápida. Lo que cuesta es proteger sin paternalismo excesivo y sin tratar a nadie como incapaz. Conecta con C06, con C12 y con las políticas públicas (C07).
 
-### B70-C28 — Prevención primaria, secundaria y terciaria
+### B70-C18 — Prevención primaria, secundaria y terciaria
 
 La pregunta es: ¿qué hace cada nivel de prevención y cómo se distinguen? La primaria actúa antes de que aparezca el problema, con educación y entornos más seguros. La secundaria busca detectar pronto y orientar. La terciaria acompaña la recuperación y reduce el daño ya producido y las recaídas.
 
-Un ejemplo: una charla escolar sobre probabilidad es primaria; un cuestionario breve de cribado con orientación es secundaria; un grupo de apoyo tras un tratamiento es terciaria. Lo difícil es no mezclar los niveles ni exigir a uno lo que corresponde a otro. Conecta con C07, con la derivación (C09) y con la segunda figura del bloque.
+Un ejemplo: una charla escolar sobre probabilidad es primaria; un cuestionario breve de cribado con orientación es secundaria; un grupo de apoyo tras un tratamiento es terciaria. Lo difícil es no mezclar los niveles ni exigir a uno lo que corresponde a otro. Conecta con C04, con la derivación (C05) y con la segunda figura del bloque.
 
-### B70-C29 — Política de autoexclusión
+### B70-C19 — Política de autoexclusión
 
 La pregunta es: ¿qué es la autoexclusión y qué se necesita para que funcione? Es una herramienta por la cual una persona pide voluntariamente quedar excluida de un operador o de un conjunto de ellos durante un periodo. La idea es dar a la persona un mecanismo de control propio.
 
-Un ejemplo: un registro único que cubra a varios operadores protege más que uno que obliga a inscribirse operador por operador, aunque esto depende de cómo se aplique. Lo que cuesta es evaluar si realmente se cumple y si cubre las vías de juego. Conecta con C13, C33 y con la privacidad de los datos (C15).
+Un ejemplo: un registro único que cubra a varios operadores protege más que uno que obliga a inscribirse operador por operador, aunque esto depende de cómo se aplique. Lo que cuesta es evaluar si realmente se cumple y si cubre las vías de juego. Conecta con C07, C23 y con la privacidad de los datos (C08).
 
-### B70-C30 — Publicidad y exposición de menores
+### B70-C20 — Publicidad y exposición de menores
 
 La pregunta es: ¿qué reglas y qué análisis hay sobre cuánto ven publicidad de juego las personas menores? La idea es que la exposición se puede describir: dónde aparece, a qué horas, con qué mensajes y qué público alcanza. Las normas varían mucho según el lugar y la fecha.
 
-Un ejemplo: medir qué fracción de anuncios aparece en canales con audiencia mayoritariamente joven. Lo difícil es separar exposición de efecto, porque ver un anuncio no implica jugar. Aquí no se enseña a diseñar mensajes que persuadan, sino a analizar y a evaluar. Conecta con C11, con la política (C13) y con el diseño de B69.
+Un ejemplo: medir qué fracción de anuncios aparece en canales con audiencia mayoritariamente joven. Lo difícil es separar exposición de efecto, porque ver un anuncio no implica jugar. Aquí no se enseña a diseñar mensajes que persuadan, sino a analizar y a evaluar. Conecta con C06, con la política (C07) y con el diseño de B69.
 
-### B70-C31 — Impactos laborales y sociales
+### B70-C21 — Impactos laborales y sociales
 
 La pregunta es: ¿cómo puede afectar el problema al trabajo y a las relaciones? Pueden aparecer ausencias, bajo rendimiento, conflictos, aislamiento o deudas que afectan a la situación laboral. En la comunidad, el daño se mide en servicios usados y en confianza social.
 
-Un ejemplo ficticio: una persona empieza a faltar por la mañana tras noches de juego. Lo que cuesta es no culpabilizar y pensar en apoyos, como programas de ayuda al empleado. Conecta con C03, con C05 y con C23.
+Un ejemplo ficticio: una persona empieza a faltar por la mañana tras noches de juego. Lo que cuesta es no culpabilizar y pensar en apoyos, como programas de ayuda al empleado. Conecta con C02, con C03 y con C13.
 
-### B70-C32 — Recursos de ayuda por jurisdicción
+### B70-C22 — Recursos de ayuda por jurisdicción
 
 La pregunta es: ¿cómo se encuentra ayuda confiable en un lugar concreto? La idea central es que los servicios, las líneas y las normas dependen del país y a veces de la región. Por eso la clase enseña un método: buscar en el sitio de la autoridad sanitaria, comprobar la fecha de actualización, distinguir servicios oficiales de comerciales y verificar que sean gratuitos y confidenciales antes de compartir datos.
 
-Un ejemplo: dos páginas ofrecen «ayuda». Una es de un ministerio de salud y otra de una empresa que vende servicios. El método ayuda a distinguirlas. Lo difícil es que un listado impreso envejece. Aquí no damos números de teléfono: consulta siempre la fuente oficial vigente. Conecta con C19 y con C09.
+Un ejemplo: dos páginas ofrecen «ayuda». Una es de un ministerio de salud y otra de una empresa que vende servicios. El método ayuda a distinguirlas. Lo difícil es que un listado impreso envejece. Aquí no damos números de teléfono: consulta siempre la fuente oficial vigente. Conecta con C10 y con C05.
 
-### B70-C33 — Evaluación de intervenciones
+### B70-C23 — Evaluación de intervenciones
 
 La pregunta es: ¿cómo se sabe si una medida de prevención o ayuda funciona? Hay que comparar lo ocurrido con lo que habría ocurrido sin la medida, lo que se llama contrafactual. Los diseños más sólidos usan grupos de comparación. Los antes y después sin comparación son frágiles.
 
-Un ejemplo, en los ejemplos guiados: un grupo que mejora tras una campaña, pero otro grupo sin campaña también mejora. La diferencia entre ambas mejoras es la estimación del efecto. Lo que cuesta es aceptar que a veces la evidencia dice «no se sabe». Conecta con C17, C25 y con el diseño experimental de bloques anteriores.
+Un ejemplo, en los ejemplos guiados: un grupo que mejora tras una campaña, pero otro grupo sin campaña también mejora. La diferencia entre ambas mejoras es la estimación del efecto. Lo que cuesta es aceptar que a veces la evidencia dice «no se sabe». Conecta con C09, C15 y con el diseño experimental de bloques anteriores.
 
-### B70-C34 — Investigación con consentimiento
+### B70-C24 — Investigación con consentimiento
 
 La pregunta es: ¿cómo se pide permiso de forma real para estudiar a personas? El consentimiento informado supone que la persona entiende el propósito, los riesgos y que puede retirarse sin penalización. Cuando hay menores o personas vulnerables, hay reglas adicionales.
 
-Un ejemplo: una hoja de información con lenguaje claro, que explica qué datos se recogen, quién los ve y cuánto se conservan. Lo difícil es que el consentimiento no sea un trámite vacío. Conecta con C15, con la protección de datos y con C25.
+Un ejemplo: una hoja de información con lenguaje claro, que explica qué datos se recogen, quién los ve y cuánto se conservan. Lo difícil es que el consentimiento no sea un trámite vacío. Conecta con C08, con la protección de datos y con C15.
 
-### B70-C35 — Comunicación no estigmatizante
+### B70-C25 — Comunicación no estigmatizante
 
 La pregunta es: ¿cómo hablar y escribir sobre este tema sin dañar? La idea es usar un lenguaje que ponga a la persona antes que la condición, evite el sensacionalismo, no atribuya culpa y facilite buscar ayuda. Es una práctica que se puede revisar con una lista de comprobación.
 
-Un ejemplo: «persona con problemas de juego» en lugar de una etiqueta que reduce a alguien a su conducta. Lo que cuesta es que el lenguaje cuidadoso sea claro y no vague. Aquí la comunicación informa y orienta; no persuade ni manipula. Conecta con C05, C24 y con todo el bloque.
+Un ejemplo: «persona con problemas de juego» en lugar de una etiqueta que reduce a alguien a su conducta. Lo que cuesta es que el lenguaje cuidadoso sea claro y no vague. Aquí la comunicación informa y orienta; no persuade ni manipula. Conecta con C03, C14 y con todo el bloque.
 
 ## Conceptos clave paso a paso
 
@@ -501,11 +501,11 @@ En lo cuantitativo, podrás calcular una proporción con su intervalo, una tasa 
 
 ## El hilo entre las clases
 
-Las clases forman una cadena con una lógica sencilla. Empiezas viendo el daño (C01, C03, C31) y entiendes que se reparte entre personas y capas. Luego ves por qué la ayuda no llega: el estigma y sus barreras (C05, C24). Eso lleva a la prevención y a la derivación (C07, C09, C28), que son las respuestas más cercanas. Las respuestas de la sociedad vienen después: protección de menores y vulnerables, políticas, autoexclusión y publicidad (C11, C13, C27, C29, C30).
+Las clases forman una cadena con una lógica sencilla. Empiezas viendo el daño (C01, C02, C21) y entiendes que se reparte entre personas y capas. Luego ves por qué la ayuda no llega: el estigma y sus barreras (C03, C14). Eso lleva a la prevención y a la derivación (C04, C05, C18), que son las respuestas más cercanas. Las respuestas de la sociedad vienen después: protección de menores y vulnerables, políticas, autoexclusión y publicidad (C06, C07, C17, C19, C20).
 
-Para saber si todo eso funciona se necesitan herramientas de medida: medición de impacto, epidemiología, indicadores y evaluación (C17, C25, C26, C33). Y para usarlas sin dañar se necesita ética y consentimiento (C15, C34). Finalmente, cómo contar lo aprendido importa: la comunicación no estigmatizante (C35) cierra el círculo porque devuelve el resultado a la sociedad con respeto.
+Para saber si todo eso funciona se necesitan herramientas de medida: medición de impacto, epidemiología, indicadores y evaluación (C09, C15, C16, C23). Y para usarlas sin dañar se necesita ética y consentimiento (C08, C24). Finalmente, cómo contar lo aprendido importa: la comunicación no estigmatizante (C25) cierra el círculo porque devuelve el resultado a la sociedad con respeto.
 
-Dos clases hacen de puente. La distinción entre participación y trastorno (C21) y los factores de riesgo y protección (C22) sirven de base conceptual a casi todas las demás. Los recursos de ayuda (C19, C32) son el punto práctico al que llegan muchas rutas.
+Dos clases hacen de puente. La distinción entre participación y trastorno (C11) y los factores de riesgo y protección (C12) sirven de base conceptual a casi todas las demás. Los recursos de ayuda (C10, C22) son el punto práctico al que llegan muchas rutas.
 
 Fuera del bloque, el hilo conecta con la psicología del azar de B66, con la psicometría de B68, con el diseño digital responsable de [B69](../B69/README.md) y con los bloques de ingeniería posteriores, donde lo aprendido aquí se convierte en criterios de diseño. Quien más gana con este bloque es quien construye sistemas, porque un sistema también tiene consecuencias sociales.
 
@@ -529,7 +529,7 @@ Límites del propio bloque. No sustituye a un profesional, no ofrece asesoría j
 
 ## Cómo estudiar el bloque
 
-Un plan razonable es avanzar en cuatro tandas. En la primera lee la guía entera sin prisa, sobre todo las secciones de conceptos clave, para tener el paisaje. En la segunda estudia la primera fase, las clases C01 a C19, con una pregunta por clase: «¿qué pregunta responde y qué no puede decir?». En la tercera trabaja la segunda fase, C21 a C35, que es más analítica, y repite a mano los seis ejemplos guiados. En la cuarta haz la autoevaluación sin mirar las respuestas.
+Un plan razonable es avanzar en cuatro tandas. En la primera lee la guía entera sin prisa, sobre todo las secciones de conceptos clave, para tener el paisaje. En la segunda estudia la primera fase, las clases C01 a C10, con una pregunta por clase: «¿qué pregunta responde y qué no puede decir?». En la tercera trabaja la segunda fase, C11 a C25, que es más analítica, y repite a mano los seis ejemplos guiados. En la cuarta haz la autoevaluación sin mirar las respuestas.
 
 Algunas técnicas ayudan. Escribe con tus palabras una definición de cada término del glosario. Cuando leas una cifra, anota siempre el denominador, la población y el instrumento. Practica reescribir frases con lenguaje no estigmatizante. Para cada política que estudies, completa una ficha de tres líneas: objetivo, mecanismo y cómo se evaluaría.
 

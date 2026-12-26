@@ -112,7 +112,7 @@ La primera figura es el mapa de las veinticinco clases, ordenadas como se estudi
 
 ![Mapa de las veinticinco clases del bloque en dos fases](../../assets/diagrams/B73/01-mapa-de-clases.svg)
 
-Fíjate en un detalle de numeración. En la primera fase los números de clase avanzan de dos en dos (C01, C03, C05 y así hasta C19), y en la segunda de uno en uno (C21 a C35). Es una herencia de cómo se numeró el programa. No indica dificultad: manda la secuencia de estudio que sigue el mapa y la tabla de clases.
+Las clases se numeran de forma consecutiva, de C01 a C25, en el mismo orden en que se estudian.
 
 La segunda figura es la pieza que más conviene tener en la cabeza. Muestra una transferencia de 120,00 entre dos cuentas sintéticas, A y B. En el centro está el bloque atómico, con los dos asientos que lo componen. A los lados están las cuentas con sus saldos antes y después. Debajo aparecen cuatro comprobaciones que rodean al bloque: el invariante, la idempotencia, la conciliación y la auditoría.
 
@@ -126,30 +126,30 @@ Lee la figura así. Los dos asientos (menos 120,00 en A y más 120,00 en B) suma
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
 | [B73-C01 — Ledger sintético](B73-C01.md) | 📝 ficha (por desarrollar) | B71, B72 |
-| [B73-C03 — Atomicidad](B73-C03.md) | 📝 ficha (por desarrollar) | B71, B72 |
-| [B73-C05 — Consistencia](B73-C05.md) | 📝 ficha (por desarrollar) | B71, B72 |
-| [B73-C07 — Aislamiento](B73-C07.md) | 📝 ficha (por desarrollar) | B71, B72 |
-| [B73-C09 — Durabilidad](B73-C09.md) | 📝 ficha (por desarrollar) | B71, B72 |
-| [B73-C11 — Conciliación](B73-C11.md) | 📝 ficha (por desarrollar) | B71, B72 |
-| [B73-C13 — Identificadores](B73-C13.md) | 📝 ficha (por desarrollar) | B71, B72 |
-| [B73-C15 — Reintentos](B73-C15.md) | 📝 ficha (por desarrollar) | B71, B72 |
-| [B73-C17 — Integridad](B73-C17.md) | 📝 ficha (por desarrollar) | B71, B72 |
-| [B73-C19 — Auditoría](B73-C19.md) | 📝 ficha (por desarrollar) | B71, B72 |
-| [B73-C21 — Partida doble y cuentas sintéticas](B73-C21.md) | 📝 ficha (por desarrollar) | B71, B72 |
-| [B73-C22 — Invariantes contables](B73-C22.md) | 📝 ficha (por desarrollar) | B71, B72 |
-| [B73-C23 — Transacciones ACID](B73-C23.md) | 📝 ficha (por desarrollar) | B71, B72 |
-| [B73-C24 — Niveles de aislamiento](B73-C24.md) | 📝 ficha (por desarrollar) | B71, B72 |
-| [B73-C25 — Condiciones de carrera y bloqueos](B73-C25.md) | 📝 ficha (por desarrollar) | B71, B72 |
-| [B73-C26 — Idempotencia y deduplicación](B73-C26.md) | 📝 ficha (por desarrollar) | B71, B72 |
-| [B73-C27 — Outbox e inbox](B73-C27.md) | 📝 ficha (por desarrollar) | B71, B72 |
-| [B73-C28 — Conciliación de tres fuentes](B73-C28.md) | 📝 ficha (por desarrollar) | B71, B72 |
-| [B73-C29 — Reversos y correcciones](B73-C29.md) | 📝 ficha (por desarrollar) | B71, B72 |
-| [B73-C30 — Registro inmutable lógico](B73-C30.md) | 📝 ficha (por desarrollar) | B71, B72 |
-| [B73-C31 — Auditoría de autorizaciones](B73-C31.md) | 📝 ficha (por desarrollar) | B71, B72 |
-| [B73-C32 — Pruebas de concurrencia](B73-C32.md) | 📝 ficha (por desarrollar) | B71, B72 |
-| [B73-C33 — Recuperación después de fallos](B73-C33.md) | 📝 ficha (por desarrollar) | B71, B72 |
-| [B73-C34 — Trazabilidad sin datos sensibles](B73-C34.md) | 📝 ficha (por desarrollar) | B71, B72 |
-| [B73-C35 — Protección de información financiera](B73-C35.md) | 📝 ficha (por desarrollar) | B71, B72 |
+| [B73-C02 — Atomicidad](B73-C02.md) | 📝 ficha (por desarrollar) | B71, B72 |
+| [B73-C03 — Consistencia](B73-C03.md) | 📝 ficha (por desarrollar) | B71, B72 |
+| [B73-C04 — Aislamiento](B73-C04.md) | 📝 ficha (por desarrollar) | B71, B72 |
+| [B73-C05 — Durabilidad](B73-C05.md) | 📝 ficha (por desarrollar) | B71, B72 |
+| [B73-C06 — Conciliación](B73-C06.md) | 📝 ficha (por desarrollar) | B71, B72 |
+| [B73-C07 — Identificadores](B73-C07.md) | 📝 ficha (por desarrollar) | B71, B72 |
+| [B73-C08 — Reintentos](B73-C08.md) | 📝 ficha (por desarrollar) | B71, B72 |
+| [B73-C09 — Integridad](B73-C09.md) | 📝 ficha (por desarrollar) | B71, B72 |
+| [B73-C10 — Auditoría](B73-C10.md) | 📝 ficha (por desarrollar) | B71, B72 |
+| [B73-C11 — Partida doble y cuentas sintéticas](B73-C11.md) | 📝 ficha (por desarrollar) | B71, B72 |
+| [B73-C12 — Invariantes contables](B73-C12.md) | 📝 ficha (por desarrollar) | B71, B72 |
+| [B73-C13 — Transacciones ACID](B73-C13.md) | 📝 ficha (por desarrollar) | B71, B72 |
+| [B73-C14 — Niveles de aislamiento](B73-C14.md) | 📝 ficha (por desarrollar) | B71, B72 |
+| [B73-C15 — Condiciones de carrera y bloqueos](B73-C15.md) | 📝 ficha (por desarrollar) | B71, B72 |
+| [B73-C16 — Idempotencia y deduplicación](B73-C16.md) | 📝 ficha (por desarrollar) | B71, B72 |
+| [B73-C17 — Outbox e inbox](B73-C17.md) | 📝 ficha (por desarrollar) | B71, B72 |
+| [B73-C18 — Conciliación de tres fuentes](B73-C18.md) | 📝 ficha (por desarrollar) | B71, B72 |
+| [B73-C19 — Reversos y correcciones](B73-C19.md) | 📝 ficha (por desarrollar) | B71, B72 |
+| [B73-C20 — Registro inmutable lógico](B73-C20.md) | 📝 ficha (por desarrollar) | B71, B72 |
+| [B73-C21 — Auditoría de autorizaciones](B73-C21.md) | 📝 ficha (por desarrollar) | B71, B72 |
+| [B73-C22 — Pruebas de concurrencia](B73-C22.md) | 📝 ficha (por desarrollar) | B71, B72 |
+| [B73-C23 — Recuperación después de fallos](B73-C23.md) | 📝 ficha (por desarrollar) | B71, B72 |
+| [B73-C24 — Trazabilidad sin datos sensibles](B73-C24.md) | 📝 ficha (por desarrollar) | B71, B72 |
+| [B73-C25 — Protección de información financiera](B73-C25.md) | 📝 ficha (por desarrollar) | B71, B72 |
 <!-- clases:fin -->
 
 ## Clase por clase
@@ -164,7 +164,7 @@ Un ejemplo breve. La cuenta A empieza con 500,00 y se anotan dos movimientos, me
 
 Lo que suele costar es aceptar que se guarda el historial y no solo el último valor. Esta clase conecta con Partida doble, Integridad y Auditoría, que se apoyan en que el registro sea de solo añadir.
 
-### B73-C03 — Atomicidad
+### B73-C02 — Atomicidad
 
 ¿Qué ocurre si el sistema se cae entre dos pasos que deben ir juntos? Atomicidad significa que un grupo de operaciones se trata como una sola: o se aplican todas o no se aplica ninguna. La palabra viene de «átomo», lo que no se divide. No hay estado intermedio visible ni definitivo.
 
@@ -172,7 +172,7 @@ Un ejemplo breve: mover 50,00 de A a B exige restar en A y sumar en B. Si el pro
 
 Lo que cuesta es imaginar los puntos de fallo: la luz, la red, un error de código. Conecta con Transacciones ACID, que la une a otras tres propiedades, y con Recuperación después de fallos, que explica cómo se logra por dentro.
 
-### B73-C05 — Consistencia
+### B73-C03 — Consistencia
 
 Aquí la pregunta es qué significa que los datos estén «bien». Consistencia quiere decir que una transacción lleva al sistema de un estado válido a otro estado válido. «Válido» lo definen reglas: ningún saldo negativo si no se permite, el total conservado, cada asiento con su pareja. Esas reglas se llaman invariantes o restricciones.
 
@@ -180,7 +180,7 @@ Un ejemplo breve: una cuenta con restricción de saldo no negativo. Si intentas 
 
 Lo que cuesta es entender que la consistencia de ACID depende de las reglas que tú declares: la base no adivina tu negocio. Conecta con Invariantes contables, que profundiza en esas reglas, e Integridad, que las protege frente a errores y manipulaciones.
 
-### B73-C07 — Aislamiento
+### B73-C04 — Aislamiento
 
 La pregunta es qué pasa cuando dos transacciones trabajan a la vez sobre los mismos datos. Aislamiento significa que cada una se comporta, en lo posible, como si estuviera sola. La idea intuitiva: dos cajeras atendiendo en paralelo no deben pisarse la misma anotación.
 
@@ -188,7 +188,7 @@ Un ejemplo breve: el saldo es 100,00 y dos retiradas de 80,00 llegan casi a la v
 
 Lo que cuesta es que el aislamiento total es caro y se relaja por grados. Conecta con Niveles de aislamiento, que ordena esos grados, y con Condiciones de carrera y bloqueos, que muestra los fallos concretos.
 
-### B73-C09 — Durabilidad
+### B73-C05 — Durabilidad
 
 ¿Qué garantiza que una transacción confirmada no se pierda si el sistema se apaga un segundo después? Durabilidad quiere decir que, una vez confirmada, la transacción sobrevive a fallos. Se consigue escribiendo en un registro permanente antes de decir «hecho» al cliente.
 
@@ -196,7 +196,7 @@ Un ejemplo breve: el cliente recibe «pago confirmado» y, tres segundos despué
 
 Lo que cuesta es aceptar que guardar de verdad es más lento que guardar «en memoria», y que existe un compromiso entre velocidad y seguridad. Conecta con Recuperación después de fallos, donde se vuelve a leer ese registro, y con Atomicidad, porque ambas se apoyan en el mismo mecanismo de registro previo.
 
-### B73-C11 — Conciliación
+### B73-C06 — Conciliación
 
 La pregunta es cómo sabemos que nuestro libro coincide con la realidad que otros ven. Conciliar es comparar dos listas de movimientos, la nuestra y la de un tercero, y explicar cada diferencia. No basta con que los totales cuadren: dos errores opuestos pueden compensarse y ocultarse.
 
@@ -204,7 +204,7 @@ Un ejemplo breve: nuestro libro tiene cuatro pagos y el extracto de otro sistema
 
 Lo que cuesta es distinguir diferencias de tiempo (todavía no llegó) de diferencias de error. Conecta con Identificadores, porque sin una clave común no se puede emparejar, y con Conciliación de tres fuentes y Reversos y correcciones, que la amplían.
 
-### B73-C13 — Identificadores
+### B73-C07 — Identificadores
 
 ¿Cómo reconocemos que dos registros hablan del mismo movimiento? Con un identificador único y estable. Un buen identificador no cambia, no se reutiliza y no revela datos personales. Puede ser un número de secuencia o un código aleatorio largo.
 
@@ -212,7 +212,7 @@ Un ejemplo breve: si dos pagos de 25,00 tienen la misma cuenta, el mismo importe
 
 Lo que cuesta es resistir la tentación de usar como identificador algo con significado, como un nombre o una fecha, que luego cambia o colisiona. Conecta con Reintentos e Idempotencia, que usan el identificador para detectar repeticiones, y con Conciliación, que lo usa para emparejar.
 
-### B73-C15 — Reintentos
+### B73-C08 — Reintentos
 
 La pregunta es qué hacer cuando no sabemos si una operación llegó a hacerse. Si envías un pago y la respuesta no vuelve, puede que se haya hecho o no. Reintentar sin cuidado puede duplicar el efecto; no reintentar puede perderlo.
 
@@ -220,7 +220,7 @@ Un ejemplo breve: un cliente envía «cobrar 25,00» tres veces porque la red va
 
 Lo que cuesta es asumir que «fallo de red» no significa «no se hizo». Conecta con Identificadores y con Idempotencia y deduplicación, que ofrecen la defensa técnica, y con Outbox e inbox.
 
-### B73-C17 — Integridad
+### B73-C09 — Integridad
 
 ¿Cómo evitamos que los datos se corrompan por error o por mala intención? Integridad es la propiedad de que los datos son exactos y no han sido alterados sin control. Se protege con restricciones en la base, con permisos y con sumas de comprobación.
 
@@ -228,7 +228,7 @@ Un ejemplo breve: una restricción que impide un monto igual a cero, otra que ex
 
 Lo que cuesta es que la integridad no es una sola técnica, sino varias capas. Conecta con Consistencia, con Registro inmutable lógico, que añade la cadena de huellas, y con Auditoría.
 
-### B73-C19 — Auditoría
+### B73-C10 — Auditoría
 
 La pregunta es cómo demostramos, después, qué pasó, quién lo hizo y con qué autorización. Auditar es poder reconstruir la historia a partir de registros fiables. Un buen rastro responde a cuatro cosas: qué se hizo, quién, cuándo y por qué.
 
@@ -236,7 +236,7 @@ Un ejemplo breve: un ajuste manual de 40,00 aparece en el libro. La auditoría d
 
 Lo que cuesta es registrar lo suficiente sin registrar de más: el rastro no debe llenarse de datos sensibles. Conecta con Auditoría de autorizaciones, con Trazabilidad sin datos sensibles y con Registro inmutable lógico.
 
-### B73-C21 — Partida doble y cuentas sintéticas
+### B73-C11 — Partida doble y cuentas sintéticas
 
 ¿Por qué cada movimiento se anota en dos sitios? La partida doble dice que todo movimiento tiene un origen y un destino, y que lo que sale de un lado entra en otro. Así, la suma de todos los asientos de una operación es cero, y el dinero no aparece ni desaparece: solo cambia de cuenta.
 
@@ -244,7 +244,7 @@ Un ejemplo breve: pagar 120,00 genera menos 120,00 en la cuenta que paga y más 
 
 Lo que cuesta es pensar en cuentas que no son personas, sino lugares donde el dinero está o de donde viene. Conecta con Ledger sintético, con Invariantes contables y con Conciliación.
 
-### B73-C22 — Invariantes contables
+### B73-C12 — Invariantes contables
 
 ¿Qué cosas deben ser verdad siempre, sin importar qué operación se haga? Un invariante es una propiedad que se conserva. En un libro con partida doble, el principal es que la suma de todos los asientos del sistema es cero, o que el total de saldos no cambia por una transferencia interna.
 
@@ -252,7 +252,7 @@ Un ejemplo breve: tras mil transferencias aleatorias, el total sigue siendo 800,
 
 Lo que cuesta es convertir una intuición («esto debe cuadrar») en una comprobación automática. Conecta con Consistencia, Pruebas de concurrencia y Conciliación.
 
-### B73-C23 — Transacciones ACID
+### B73-C13 — Transacciones ACID
 
 ¿Cómo se reúnen las cuatro propiedades en un solo mecanismo? ACID son las iniciales de atomicidad, consistencia, aislamiento y durabilidad. Una transacción es el bloque que las ofrece juntas: empieza, hace sus pasos y termina con una confirmación o una reversión.
 
@@ -260,7 +260,7 @@ Un ejemplo breve: la transferencia de A a B envuelta en una transacción. Si tod
 
 Lo que cuesta es saber qué garantiza ACID y qué no: no protege contra una regla de negocio mal escrita ni contra reintentos del cliente. Conecta con las cuatro clases de propiedades y con Niveles de aislamiento.
 
-### B73-C24 — Niveles de aislamiento
+### B73-C14 — Niveles de aislamiento
 
 ¿Cuánto aislamiento queremos y cuánto estamos dispuestos a pagar? Los niveles de aislamiento son grados que equilibran seguridad y rendimiento. Cada nivel permite o prohíbe ciertas anomalías: lecturas sucias, lecturas que cambian entre dos consultas, o filas que aparecen de repente.
 
@@ -268,7 +268,7 @@ Un ejemplo breve: en un nivel bajo, una transacción puede leer un saldo que otr
 
 Lo que cuesta es memorizar anomalías sin imaginarlas. Se trabajan con casos de dos transacciones intercaladas. Conecta con Aislamiento y con Condiciones de carrera y bloqueos.
 
-### B73-C25 — Condiciones de carrera y bloqueos
+### B73-C15 — Condiciones de carrera y bloqueos
 
 ¿Qué falla cuando el resultado depende de quién llega primero? Una condición de carrera ocurre cuando dos procesos acceden al mismo dato y el orden de sus pasos cambia el resultado. Un bloqueo es una forma de ordenar el acceso: mientras uno trabaja, el otro espera.
 
@@ -276,7 +276,7 @@ Un ejemplo breve: dos retiradas de 80,00 sobre un saldo de 100,00. Sin control, 
 
 Lo que cuesta es que los bloqueos mal usados provocan otro problema, el interbloqueo, en el que dos procesos se esperan mutuamente para siempre. Conecta con Aislamiento y con Pruebas de concurrencia.
 
-### B73-C26 — Idempotencia y deduplicación
+### B73-C16 — Idempotencia y deduplicación
 
 ¿Cómo hacemos que repetir una orden sea inofensivo? Una operación es idempotente si aplicarla una vez o varias da el mismo resultado final. La técnica habitual es una clave de idempotencia: el cliente adjunta un código único, y el servidor recuerda los códigos ya procesados. Deduplicar es descartar repeticiones.
 
@@ -284,7 +284,7 @@ Un ejemplo breve: tres envíos del pago con la clave k-001 producen un único co
 
 Lo que cuesta es decidir cuánto tiempo guardar las claves y qué hacer si la misma clave llega con otro importe. Conecta con Identificadores, Reintentos y Outbox e inbox.
 
-### B73-C27 — Outbox e inbox
+### B73-C17 — Outbox e inbox
 
 ¿Cómo se guarda un cambio y se avisa a otro sistema sin que uno de los dos pasos se pierda? El patrón outbox escribe el cambio y el mensaje de aviso en la misma transacción local; otro proceso envía luego los mensajes pendientes. El patrón inbox, en el receptor, anota los mensajes ya recibidos para no procesarlos dos veces.
 
@@ -292,7 +292,7 @@ Un ejemplo breve: se registra un pago y, en la misma transacción, una fila «av
 
 Lo que cuesta es aceptar que el aviso llegará «al menos una vez», no exactamente una, y que por eso el receptor debe ser idempotente. Conecta con Atomicidad, Idempotencia y Reintentos.
 
-### B73-C28 — Conciliación de tres fuentes
+### B73-C18 — Conciliación de tres fuentes
 
 ¿Qué cambia cuando comparamos tres listas y no dos? Con tres fuentes, por ejemplo nuestro libro, el de un procesador de pagos y el de un banco, aparecen patrones: una discrepancia puede venir de un solo lado y las otras dos coinciden, lo que ayuda a localizar el error.
 
@@ -300,7 +300,7 @@ Un ejemplo breve: el pago t2 vale 25,00 en dos fuentes y 24,00 en la tercera. Lo
 
 Lo que cuesta es clasificar sin concluir demasiado pronto. Conecta con Conciliación, Identificadores y Reversos y correcciones.
 
-### B73-C29 — Reversos y correcciones
+### B73-C19 — Reversos y correcciones
 
 ¿Cómo se arregla un error en un libro que no se debe borrar? Con un reverso: un nuevo asiento de signo contrario que anula el efecto del anterior, y, si procede, un asiento corregido. El historial muestra el error, el reverso y la corrección.
 
@@ -308,7 +308,7 @@ Un ejemplo breve: se anotó por error un pago de 120,00. Se añade un asiento de
 
 Lo que cuesta es resistir la tentación de editar o borrar la fila equivocada, que destruye el rastro. Conecta con Ledger sintético, Registro inmutable lógico y Auditoría.
 
-### B73-C30 — Registro inmutable lógico
+### B73-C20 — Registro inmutable lógico
 
 ¿Cómo hacemos que alterar el pasado sea detectable, aunque no sea imposible? «Inmutable lógico» significa que las reglas del sistema no permiten modificar filas antiguas, y que además se encadenan con huellas. Cada entrada guarda una huella (hash) que depende de la anterior; cambiar una rompe todas las siguientes.
 
@@ -316,7 +316,7 @@ Un ejemplo breve: tres entradas encadenadas; al cambiar 30,00 por 35,00 en la se
 
 Lo que cuesta es entender que esto detecta la manipulación, no la impide por sí solo. Conecta con Integridad, Auditoría y Reversos y correcciones.
 
-### B73-C31 — Auditoría de autorizaciones
+### B73-C21 — Auditoría de autorizaciones
 
 ¿Cómo sabemos que quien hizo una operación tenía derecho a hacerla? Se registra quién solicitó, quién aprobó, con qué rol y bajo qué política. Un principio clave es la separación de funciones: quien pide un ajuste no debería ser quien lo aprueba.
 
@@ -324,7 +324,7 @@ Un ejemplo breve: un ajuste de 40,00 aparece aprobado por la misma persona que l
 
 Lo que cuesta es diseñar el registro de modo que sea útil sin ser un archivo de datos personales. Conecta con Auditoría, Trazabilidad sin datos sensibles y Protección de información financiera.
 
-### B73-C32 — Pruebas de concurrencia
+### B73-C22 — Pruebas de concurrencia
 
 ¿Cómo se prueba algo que falla solo a veces? Con pruebas diseñadas para forzar intercalados, repetidas muchas veces y verificadas con invariantes. Una prueba de concurrencia lanza varias operaciones a la vez y, al final, comprueba que el total se conserva y que no hubo saldos imposibles.
 
@@ -332,7 +332,7 @@ Un ejemplo breve: lanzar cien transferencias entre tres cuentas desde varios hil
 
 Lo que cuesta es aceptar que pasar una vez no demuestra nada. Conecta con Invariantes contables, Condiciones de carrera y Niveles de aislamiento.
 
-### B73-C33 — Recuperación después de fallos
+### B73-C23 — Recuperación después de fallos
 
 ¿Qué hace el sistema al arrancar tras una caída? Recupera a partir del registro permanente: rehace lo confirmado que no llegó a los datos y deshace lo que quedó a medias. Después se ejecutan las comprobaciones de invariantes y la conciliación.
 
@@ -340,7 +340,7 @@ Un ejemplo breve: un corte ocurre con una transferencia a medias. Al reiniciar, 
 
 Lo que cuesta es probar la recuperación, porque no se practica a diario. Conecta con Durabilidad, Atomicidad y Pruebas de concurrencia.
 
-### B73-C34 — Trazabilidad sin datos sensibles
+### B73-C24 — Trazabilidad sin datos sensibles
 
 ¿Cómo seguimos la pista de una operación sin guardar datos que no debemos? Se usan identificadores opacos, sin significado personal, y se registran solo los datos necesarios. Se enmascaran o se omiten números completos y cualquier dato personal.
 
@@ -348,7 +348,7 @@ Un ejemplo breve: en lugar de anotar un nombre y un número de tarjeta, se anota
 
 Lo que cuesta es equilibrar utilidad y privacidad: demasiado poco dato no permite investigar. Conecta con Auditoría, Identificadores y Protección de información financiera.
 
-### B73-C35 — Protección de información financiera
+### B73-C25 — Protección de información financiera
 
 ¿Qué medidas protegen los datos de un sistema de dinero? Se estudian principios generales: mínimo privilegio, cifrado de datos en reposo y en tránsito, gestión de secretos fuera del código, copias de seguridad y separación entre datos de prueba y de producción. Los requisitos legales concretos varían según jurisdicción y deben consultarse en la fuente primaria.
 

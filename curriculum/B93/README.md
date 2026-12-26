@@ -110,7 +110,7 @@ La primera figura es un mapa de las veintisiete clases en el orden en que se est
 
 ![Mapa de las veintisiete clases del bloque en dos fases](../../assets/diagrams/B93/01-mapa-de-clases.svg)
 
-Fíjate en un detalle de numeración. Los identificadores del núcleo avanzan de dos en dos (C01, C03, C05 y así hasta C19), mientras que los de la profundización van de C21 a C37, de uno en uno. Es una herencia del programa y no indica dificultad. Lo que manda es la secuencia de estudio, que es la del mapa.
+Las clases se numeran de forma consecutiva, de C01 a C27, en el mismo orden en que se estudian.
 
 La segunda figura trata de la idea más importante de la auditoría, la **potencia**. Es un gráfico de barras con datos sintéticos. Muestra la probabilidad de detectar un sesgo muy pequeño, una frecuencia de unos de 0,51 en lugar de 0,50, con una muestra de mil, de diez mil y de cien mil bits. Con mil bits la prueba detecta el defecto una de cada diez veces, aproximadamente. Con diez mil, la mitad de las veces. Con cien mil, casi siempre. La línea punteada roja marca el nivel de significación de 0,05, que es la probabilidad de falsa alarma cuando el generador es perfecto.
 
@@ -124,32 +124,32 @@ La lección del gráfico es que un generador defectuoso puede aprobar si la mues
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
 | [B93-C01 — Frecuencias](B93-C01.md) | 📝 ficha (por desarrollar) | B23, B35, B92 |
-| [B93-C03 — Rachas](B93-C03.md) | 📝 ficha (por desarrollar) | B23, B35, B92 |
-| [B93-C05 — Autocorrelación](B93-C05.md) | 📝 ficha (por desarrollar) | B23, B35, B92 |
-| [B93-C07 — Chi cuadrado](B93-C07.md) | 📝 ficha (por desarrollar) | B23, B35, B92 |
-| [B93-C09 — Pruebas múltiples](B93-C09.md) | 📝 ficha (por desarrollar) | B23, B35, B92 |
-| [B93-C11 — Entropía](B93-C11.md) | 📝 ficha (por desarrollar) | B23, B35, B92 |
-| [B93-C13 — Reproducibilidad](B93-C13.md) | 📝 ficha (por desarrollar) | B23, B35, B92 |
-| [B93-C15 — RNG frente a CSPRNG](B93-C15.md) | 📝 ficha (por desarrollar) | B23, B35, B92 |
-| [B93-C17 — Certificación](B93-C17.md) | 📝 ficha (por desarrollar) | B23, B35, B92 |
-| [B93-C19 — Límites de inferencia](B93-C19.md) | 📝 ficha (por desarrollar) | B23, B35, B92 |
-| [B93-C21 — Uniformidad frente a independencia](B93-C21.md) | 📝 ficha (por desarrollar) | B23, B35, B92 |
-| [B93-C22 — Hipótesis nula de secuencias](B93-C22.md) | 📝 ficha (por desarrollar) | B23, B35, B92 |
-| [B93-C23 — Pruebas de frecuencia](B93-C23.md) | 📝 ficha (por desarrollar) | B23, B35, B92 |
-| [B93-C24 — Pruebas de rachas](B93-C24.md) | 📝 ficha (por desarrollar) | B23, B35, B92 |
-| [B93-C25 — Autocorrelación y espectro](B93-C25.md) | 📝 ficha (por desarrollar) | B23, B35, B92 |
-| [B93-C26 — Pruebas de bloques](B93-C26.md) | 📝 ficha (por desarrollar) | B23, B35, B92 |
-| [B93-C27 — Test chi cuadrado y tamaño esperado](B93-C27.md) | 📝 ficha (por desarrollar) | B23, B35, B92 |
-| [B93-C28 — Pruebas múltiples y FDR](B93-C28.md) | 📝 ficha (por desarrollar) | B23, B35, B92 |
-| [B93-C29 — Potencia ante sesgos conocidos](B93-C29.md) | 📝 ficha (por desarrollar) | B23, B35, B92 |
-| [B93-C30 — Estimación de entropía mínima](B93-C30.md) | 📝 ficha (por desarrollar) | B23, B35, B92 |
-| [B93-C31 — Fuentes físicas y pruebas de salud](B93-C31.md) | 📝 ficha (por desarrollar) | B23, B35, B92 |
-| [B93-C32 — NIST SP 800-90 y alcance](B93-C32.md) | 📝 ficha (por desarrollar) | B23, B35, B92 |
-| [B93-C33 — Suites estadísticas y límites](B93-C33.md) | 📝 ficha (por desarrollar) | B23, B35, B92 |
-| [B93-C34 — Muestras sintéticas con defectos](B93-C34.md) | 📝 ficha (por desarrollar) | B23, B35, B92 |
-| [B93-C35 — Reproducibilidad y semillas](B93-C35.md) | 📝 ficha (por desarrollar) | B23, B35, B92 |
-| [B93-C36 — Diferencia entre aprobar pruebas y ser impredecible](B93-C36.md) | 📝 ficha (por desarrollar) | B23, B35, B92 |
-| [B93-C37 — Informe de auditoría con incertidumbre](B93-C37.md) | 📝 ficha (por desarrollar) | B23, B35, B92 |
+| [B93-C02 — Rachas](B93-C02.md) | 📝 ficha (por desarrollar) | B23, B35, B92 |
+| [B93-C03 — Autocorrelación](B93-C03.md) | 📝 ficha (por desarrollar) | B23, B35, B92 |
+| [B93-C04 — Chi cuadrado](B93-C04.md) | 📝 ficha (por desarrollar) | B23, B35, B92 |
+| [B93-C05 — Pruebas múltiples](B93-C05.md) | 📝 ficha (por desarrollar) | B23, B35, B92 |
+| [B93-C06 — Entropía](B93-C06.md) | 📝 ficha (por desarrollar) | B23, B35, B92 |
+| [B93-C07 — Reproducibilidad](B93-C07.md) | 📝 ficha (por desarrollar) | B23, B35, B92 |
+| [B93-C08 — RNG frente a CSPRNG](B93-C08.md) | 📝 ficha (por desarrollar) | B23, B35, B92 |
+| [B93-C09 — Certificación](B93-C09.md) | 📝 ficha (por desarrollar) | B23, B35, B92 |
+| [B93-C10 — Límites de inferencia](B93-C10.md) | 📝 ficha (por desarrollar) | B23, B35, B92 |
+| [B93-C11 — Uniformidad frente a independencia](B93-C11.md) | 📝 ficha (por desarrollar) | B23, B35, B92 |
+| [B93-C12 — Hipótesis nula de secuencias](B93-C12.md) | 📝 ficha (por desarrollar) | B23, B35, B92 |
+| [B93-C13 — Pruebas de frecuencia](B93-C13.md) | 📝 ficha (por desarrollar) | B23, B35, B92 |
+| [B93-C14 — Pruebas de rachas](B93-C14.md) | 📝 ficha (por desarrollar) | B23, B35, B92 |
+| [B93-C15 — Autocorrelación y espectro](B93-C15.md) | 📝 ficha (por desarrollar) | B23, B35, B92 |
+| [B93-C16 — Pruebas de bloques](B93-C16.md) | 📝 ficha (por desarrollar) | B23, B35, B92 |
+| [B93-C17 — Test chi cuadrado y tamaño esperado](B93-C17.md) | 📝 ficha (por desarrollar) | B23, B35, B92 |
+| [B93-C18 — Pruebas múltiples y FDR](B93-C18.md) | 📝 ficha (por desarrollar) | B23, B35, B92 |
+| [B93-C19 — Potencia ante sesgos conocidos](B93-C19.md) | 📝 ficha (por desarrollar) | B23, B35, B92 |
+| [B93-C20 — Estimación de entropía mínima](B93-C20.md) | 📝 ficha (por desarrollar) | B23, B35, B92 |
+| [B93-C21 — Fuentes físicas y pruebas de salud](B93-C21.md) | 📝 ficha (por desarrollar) | B23, B35, B92 |
+| [B93-C22 — NIST SP 800-90 y alcance](B93-C22.md) | 📝 ficha (por desarrollar) | B23, B35, B92 |
+| [B93-C23 — Suites estadísticas y límites](B93-C23.md) | 📝 ficha (por desarrollar) | B23, B35, B92 |
+| [B93-C24 — Muestras sintéticas con defectos](B93-C24.md) | 📝 ficha (por desarrollar) | B23, B35, B92 |
+| [B93-C25 — Reproducibilidad y semillas](B93-C25.md) | 📝 ficha (por desarrollar) | B23, B35, B92 |
+| [B93-C26 — Diferencia entre aprobar pruebas y ser impredecible](B93-C26.md) | 📝 ficha (por desarrollar) | B23, B35, B92 |
+| [B93-C27 — Informe de auditoría con incertidumbre](B93-C27.md) | 📝 ficha (por desarrollar) | B23, B35, B92 |
 <!-- clases:fin -->
 
 ## Clase por clase
@@ -162,157 +162,157 @@ La pregunta de esta clase es la más simple de toda la auditoría: ¿aparece cad
 
 La clase enseña a contar, a calcular la frecuencia relativa y a medir cuánto se aleja de lo esperado en unidades de desviación típica. Lo que más cuesta es aceptar que una frecuencia perfecta, exactamente la mitad, también es sospechosa, porque el azar genuino fluctúa. La clase conecta con Chi cuadrado, que resume muchas frecuencias en un solo número, y con Pruebas de frecuencia, que la retoma con más detalle.
 
-### B93-C03 — Rachas
+### B93-C02 — Rachas
 
 Una **racha** es un tramo de símbolos iguales seguidos. La pregunta es si las rachas son demasiado largas, demasiado cortas o demasiado numerosas. Una moneda que alterna cara y cruz sin parar tiene frecuencias perfectas, pero casi ningún azar real se comporta así. Una secuencia que casi nunca cambia de símbolo tiene pocas rachas y también es sospechosa.
 
 La idea central es que el número de rachas de una secuencia aleatoria tiene un valor esperado y una dispersión que se pueden calcular. En una secuencia de cien bits con 42 unos y 58 ceros, se esperan unas 49,7 rachas. La clase enseña a contarlas y a comparar con ese valor. Lo difícil es la intuición humana: tendemos a creer que el azar «alterna más» de lo que realmente alterna. Conecta con Autocorrelación, que mide una dependencia parecida de otra manera, y con Pruebas de rachas.
 
-### B93-C05 — Autocorrelación
+### B93-C03 — Autocorrelación
 
 La pregunta es si un valor ayuda a adivinar el siguiente. La **autocorrelación** mide la relación entre una serie y ella misma desplazada cierto número de posiciones, llamado retardo. Si el retardo es uno, compara cada valor con el inmediatamente anterior. Un coeficiente cercano a cero indica que no hay relación lineal; uno cercano a uno indica que los valores consecutivos se parecen mucho.
 
 Un ejemplo breve: en una serie sintética de mil números uniformes, la autocorrelación con retardo uno fue de 0,007, muy por debajo del umbral aproximado de 0,062. En otra serie, donde cada valor repetía el anterior con probabilidad 0,3, salió 0,30. La clase explica de dónde sale ese umbral y por qué un solo retardo no basta. Lo que más cuesta es entender que la autocorrelación solo ve relaciones lineales. Conecta con Uniformidad frente a independencia y con Autocorrelación y espectro.
 
-### B93-C07 — Chi cuadrado
+### B93-C04 — Chi cuadrado
 
 El estadístico **chi cuadrado** resume en un solo número cuánto se alejan varias frecuencias observadas de las esperadas. Para cada categoría se calcula la diferencia entre lo observado y lo esperado, se eleva al cuadrado, se divide entre lo esperado y se suma todo. Si el resultado es grande, las frecuencias se separan demasiado de lo previsto.
 
 Con un dado de seis caras tirado 600 veces, y conteos observados 88, 109, 107, 94, 105 y 97, el estadístico vale 3,44. Con cinco grados de libertad, el valor crítico al nivel 0,05 es 11,07, así que no hay motivo de sospecha. La clase enseña qué son los grados de libertad y cómo leer el valor p. Cuesta recordar que chi cuadrado solo mira conteos y no el orden. Conecta con Frecuencias y con Test chi cuadrado y tamaño esperado.
 
-### B93-C09 — Pruebas múltiples
+### B93-C05 — Pruebas múltiples
 
 Si haces una prueba con nivel 0,05 a un generador perfecto, tienes un cinco por ciento de probabilidad de una falsa alarma. Si haces diez pruebas independientes, la probabilidad de al menos una falsa alarma sube a cerca del 40 por ciento. Esa es la idea central de la clase: **cuantas más preguntas haces, más probable es que alguna salga rara por puro azar.**
 
 La clase presenta las dos grandes respuestas. Una es controlar la probabilidad de cualquier error, con la corrección de Bonferroni. La otra es controlar la proporción esperada de falsos descubrimientos entre lo que se declara hallazgo. Lo difícil es resistir la tentación de mirar solo la prueba que «salió mal» y olvidar las demás. Conecta con Pruebas múltiples y FDR y con Suites estadísticas y límites.
 
-### B93-C11 — Entropía
+### B93-C06 — Entropía
 
 La **entropía** mide cuánta incertidumbre hay en una fuente. Se expresa en bits. Una moneda justa tiene un bit de entropía por lanzamiento. Una moneda que cae cara el 90 por ciento de las veces tiene unos 0,47 bits, porque casi siempre sabemos qué va a salir.
 
 La clase retoma la entropía de Shannon, ya vista en el bloque de información, y la lleva al terreno de la auditoría: ¿cuánta incertidumbre real aporta esta fuente por cada símbolo que entrega? La idea central es que la entropía es una propiedad de la fuente y no de una secuencia concreta. Eso cuesta, porque una secuencia aislada no «tiene» entropía. Conecta con Estimación de entropía mínima y con Fuentes físicas y pruebas de salud.
 
-### B93-C13 — Reproducibilidad
+### B93-C07 — Reproducibilidad
 
 Una auditoría que nadie puede repetir vale muy poco. La pregunta de esta clase es cómo dejar todo anotado para que otra persona obtenga exactamente los mismos números. La idea central es que los generadores de ordenador son determinísticos: dada la misma semilla, producen la misma secuencia. Con semilla 2024, el generador estándar de Python entrega los dados 4, 2, 6, 5, 3 al arrancar, y los entrega siempre.
 
 Eso es una virtud para el laboratorio, porque permite repetir experimentos, y un peligro para la seguridad, porque una semilla conocida revela todo. La clase enseña a registrar semilla, versión, parámetros y orden de las pruebas. Cuesta distinguir reproducibilidad de predictibilidad. Conecta con Reproducibilidad y semillas y con RNG frente a CSPRNG.
 
-### B93-C15 — RNG frente a CSPRNG
+### B93-C08 — RNG frente a CSPRNG
 
 Un **RNG** común, llamado a veces generador pseudoaleatorio, está pensado para simulaciones: es rápido y reparte bien los valores. Un **CSPRNG**, generador pseudoaleatorio criptográficamente seguro, está pensado además para resistir a un adversario que conoce el algoritmo y ve parte de la salida. La pregunta es qué exigimos en cada caso.
 
 La idea central es que para una simulación basta con buena estadística, pero para proteger una clave hace falta además que sea imposible, en la práctica, deducir el estado interno. Un generador pequeño con módulo 64, por ejemplo, repite todo su ciclo cada 64 valores: pasa pruebas simples y es inútil para seguridad. Cuesta separar «parece aleatorio» de «es impredecible». Conecta con Diferencia entre aprobar pruebas y ser impredecible y con el bloque de criptografía.
 
-### B93-C17 — Certificación
+### B93-C09 — Certificación
 
 Certificar significa que un tercero independiente verifica que un producto cumple una norma. La pregunta de la clase es qué dice y qué no dice un certificado sobre un generador de números aleatorios. La idea central es que una certificación acredita un **alcance concreto**: cierta versión, cierta configuración y ciertos requisitos, evaluados en cierta fecha.
 
 No garantiza que el producto sea seguro en cualquier uso, ni que siga siéndolo tras una actualización. La clase enseña a leer el alcance de un certificado y a preguntarse qué quedó fuera. Lo difícil es resistir la tentación de tratar un sello como una garantía total. Los detalles de cada esquema de certificación dependen de la jurisdicción y de la fecha, y deben verificarse en la fuente oficial. Conecta con NIST SP 800-90 y alcance y con el Informe de auditoría.
 
-### B93-C19 — Límites de inferencia
+### B93-C10 — Límites de inferencia
 
 La pregunta es qué se puede concluir y qué no a partir de una muestra finita. La idea central es que una muestra pequeña no permite detectar defectos pequeños, y que ninguna cantidad de datos permite demostrar que una secuencia es «verdaderamente aleatoria». Solo se puede decir que no se detectaron desviaciones de cierto tamaño con cierta potencia.
 
 La clase junta varios límites: el tamaño de la muestra, el número de pruebas, la elección previa de las pruebas y el hecho de que el defecto real puede estar donde nadie miró. Cuesta aceptar la frase «no encontré nada» como resultado legítimo y a la vez acotado. Conecta con Potencia ante sesgos conocidos y con Informe de auditoría con incertidumbre.
 
-### B93-C21 — Uniformidad frente a independencia
+### B93-C11 — Uniformidad frente a independencia
 
 Dos propiedades distintas se confunden a menudo. **Uniformidad** significa que todos los valores posibles aparecen con la misma frecuencia. **Independencia** significa que lo que salió antes no cambia las probabilidades de lo que sale después. Una secuencia puede tener una sin la otra.
 
 Ejemplo: la lista 0, 1, 2, 3, …, 9 repetida una y otra vez es perfectamente uniforme, pero cada valor está totalmente determinado por el anterior. Al revés, una secuencia independiente puede ser no uniforme, como una moneda cargada. La clase enseña qué pruebas miran cada propiedad. Lo difícil es recordar que aprobar una no dice nada de la otra. Conecta con Frecuencias, Rachas y Autocorrelación.
 
-### B93-C22 — Hipótesis nula de secuencias
+### B93-C12 — Hipótesis nula de secuencias
 
 Toda prueba necesita una hipótesis nula. En auditoría de azar, la hipótesis nula suele ser que los símbolos son independientes y están repartidos de forma uniforme. La pregunta es cómo escribirla con precisión, porque de ella depende el cálculo de cada valor p.
 
 La clase explica por qué la nula es un modelo ideal y no una afirmación sobre la realidad: un generador de ordenador nunca es exactamente aleatorio, porque es determinístico. Entonces, ¿qué contrastamos? Contrastamos si su salida se parece, en las propiedades examinadas, a la que daría la fuente ideal. Cuesta recordar que rechazar la nula no dice qué defecto concreto existe. Conecta con todas las pruebas del bloque y con el bloque de inferencia frecuentista.
 
-### B93-C23 — Pruebas de frecuencia
+### B93-C13 — Pruebas de frecuencia
 
 Esta clase desarrolla la prueba de frecuencia con rigor. Se suman los bits convirtiendo los ceros en menos uno y los unos en más uno. Si la fuente es ideal, la suma tiene media cero y desviación típica igual a la raíz de $n$. Se divide el valor absoluto de la suma entre esa raíz y se obtiene un número comparable con la distribución normal.
 
 Con diez mil bits y 5.100 unos, la suma es 200, el estadístico vale 2,0 y el valor p es 0,0455. Con 5.025 unos, el estadístico es 0,5 y el valor p, 0,617. La clase discute qué tamaño de muestra se necesita y por qué esta prueba no ve nada de lo que ocurre en el orden. Conecta con Frecuencias y con Pruebas de bloques.
 
-### B93-C24 — Pruebas de rachas
+### B93-C14 — Pruebas de rachas
 
 La clase formaliza la prueba de rachas. Se cuenta el número total de rachas y se compara con su valor esperado, que depende de cuántos unos y ceros hay. La fórmula de la media usa $n_1$, el número de unos, y $n_0$, el de ceros: $\mu = 2 n_1 n_0 / n + 1$.
 
 Con $n=100$, $n_1=42$ y $n_0=58$, la media es 49,72. Si se observan 52 rachas, la diferencia es pequeña frente a la dispersión y no hay motivo de alarma. La clase revisa también la variante que mide la racha más larga. Lo que cuesta es comprender que esta prueba tiene sentido solo si antes se comprobó que las frecuencias son razonables. Conecta con Rachas y con Hipótesis nula de secuencias.
 
-### B93-C25 — Autocorrelación y espectro
+### B93-C15 — Autocorrelación y espectro
 
 El **espectro** descompone una serie en ritmos de distinta frecuencia, igual que un prisma descompone la luz. Un generador con un patrón periódico escondido muestra un pico fuerte en el espectro, aunque sus frecuencias de unos y ceros sean perfectas. La pregunta de la clase es si hay periodicidades que la autocorrelación de un solo retardo no ve.
 
 La idea central es que autocorrelación y espectro cuentan la misma historia desde dos puntos de vista: una en el tiempo y otra en las frecuencias. Cuesta porque exige pensar en ondas. La clase se queda en lo conceptual y en la lectura de un gráfico, sin entrar en demostraciones largas. Conecta con Autocorrelación y con Muestras sintéticas con defectos.
 
-### B93-C26 — Pruebas de bloques
+### B93-C16 — Pruebas de bloques
 
 En lugar de mirar la secuencia entera, se corta en bloques y se miran las frecuencias dentro de cada bloque. Una secuencia puede tener la mitad de unos en total y, aun así, tener bloques enteros casi sin unos y otros llenos. La pregunta es si el reparto es parejo a escala local.
 
 La idea central es que algunos defectos solo se ven a cierta escala. Con bloques de cien bits, cada bloque debería tener unos cincuenta unos, con una dispersión de cinco. Si muchos bloques se alejan, la secuencia tiene «rachas de comportamiento». Cuesta elegir el tamaño del bloque, porque no hay uno universal. Conecta con Pruebas de frecuencia y con Chi cuadrado.
 
-### B93-C27 — Test chi cuadrado y tamaño esperado
+### B93-C17 — Test chi cuadrado y tamaño esperado
 
 La prueba chi cuadrado funciona bien solo si cada categoría tiene un conteo esperado suficiente. Una regla práctica muy usada es que cada conteo esperado sea al menos cinco. Con diez dígitos y mil datos, cada categoría espera cien, y no hay problema. Con 256 valores posibles de un byte y solo mil datos, cada categoría espera unos 3,9: la aproximación no es fiable.
 
 La clase explica por qué la regla existe, cómo agrupar categorías y cuántos datos hacen falta para que la prueba tenga sentido. Para 256 categorías, la regla pide al menos 1.280 datos. Cuesta aceptar que una prueba correcta en teoría puede ser engañosa en la práctica. Conecta con Chi cuadrado y con Límites de inferencia.
 
-### B93-C28 — Pruebas múltiples y FDR
+### B93-C18 — Pruebas múltiples y FDR
 
 La clase profundiza en cómo corregir la multiplicidad. Con diez valores p, la corrección de Bonferroni usa el umbral 0,05 dividido entre diez, es decir 0,005. El método de Holm es algo más potente y mantiene la misma garantía. El procedimiento de Benjamini y Hochberg controla la **tasa de falsos descubrimientos**, llamada FDR por sus siglas en inglés.
 
 Con los diez valores p del ejemplo guiado, Bonferroni declara un hallazgo y Benjamini-Hochberg declara cuatro. Ninguno es «el correcto»: responden preguntas distintas. Cuesta elegir antes de mirar los datos. Conecta con Pruebas múltiples y con Informe de auditoría con incertidumbre.
 
-### B93-C29 — Potencia ante sesgos conocidos
+### B93-C19 — Potencia ante sesgos conocidos
 
 La estrategia consiste en fabricar a propósito un generador con un defecto conocido y medir con qué frecuencia lo detecta la prueba. Si el sesgo es de un uno por ciento en la frecuencia de unos, la prueba de frecuencia con diez mil bits lo detecta alrededor de la mitad de las veces. Con mil bits, menos de una de cada diez. Con cien mil, casi siempre.
 
 La idea central es que la potencia convierte el «no encontré nada» en una afirmación útil: «habría encontrado defectos de este tamaño». Cuesta porque requiere simular. Conecta con Muestras sintéticas con defectos y con Límites de inferencia.
 
-### B93-C30 — Estimación de entropía mínima
+### B93-C20 — Estimación de entropía mínima
 
 La **entropía mínima** mide la incertidumbre del peor caso: se calcula con la probabilidad del símbolo más probable, como menos el logaritmo en base dos de esa probabilidad. Es la medida relevante cuando un adversario puede intentar adivinar el valor más probable.
 
 Con cuatro símbolos de probabilidades 0,4, 0,3, 0,2 y 0,1, la entropía de Shannon es 1,846 bits y la mínima es 1,322. Con una moneda con probabilidad 0,6 de cara, son 0,971 y 0,737. La clase explica cómo estimar la probabilidad máxima a partir de datos y por qué hay que ser conservador. Cuesta aceptar que estimar entropía es más difícil que estimar una media. Conecta con Entropía y con Fuentes físicas.
 
-### B93-C31 — Fuentes físicas y pruebas de salud
+### B93-C21 — Fuentes físicas y pruebas de salud
 
 Una fuente física de aleatoriedad aprovecha un fenómeno del mundo real, como el ruido eléctrico, para producir símbolos. La pregunta es cómo saber que sigue funcionando bien con el tiempo. Los componentes se desgastan, se averían o se ven afectados por el entorno.
 
 Las **pruebas de salud** son comprobaciones sencillas y continuas que vigilan la fuente mientras opera, por ejemplo detectando si se queda «pegada» en un valor o si su frecuencia se desvía. La clase estudia su lógica general, sin entrar en diseños de hardware. Cuesta distinguir prueba de salud, que vigila, de prueba de aleatoriedad, que evalúa. Conecta con Estimación de entropía mínima y con NIST SP 800-90.
 
-### B93-C32 — NIST SP 800-90 y alcance
+### B93-C22 — NIST SP 800-90 y alcance
 
 La serie de publicaciones NIST SP 800-90 trata de la generación de bits aleatorios para uso criptográfico. En términos generales, una parte cubre los generadores deterministas, otra las fuentes de entropía y otra la forma de combinarlos. La clase es una lectura guiada: qué problema resuelve cada parte, qué vocabulario introduce y cuál es su alcance.
 
 La idea central es que estas publicaciones definen **requisitos de diseño y evaluación**, no pruebas estadísticas mágicas. Cuesta leerlas sin perderse en la terminología. Los detalles concretos de versión y contenido deben consultarse en la fuente oficial, porque no se reproducen aquí. Conecta con Certificación y con Fuentes físicas y pruebas de salud.
 
-### B93-C33 — Suites estadísticas y límites
+### B93-C23 — Suites estadísticas y límites
 
 Una **suite** es un paquete de muchas pruebas que se aplican juntas. Existen suites conocidas, entre ellas la publicada por NIST con quince pruebas y otras de uso académico. La pregunta es qué da y qué no da usarlas.
 
 Dan comodidad y comparabilidad. No dan una prueba de impredecibilidad, y su uso masivo reintroduce el problema de las pruebas múltiples: con quince pruebas al nivel 0,01, la probabilidad de al menos una falsa alarma ronda el 14 por ciento. La clase enseña a leer el resultado agregado con cuidado. Cuesta no tratar «aprobó la suite» como «es seguro». Conecta con Pruebas múltiples y con Diferencia entre aprobar pruebas y ser impredecible.
 
-### B93-C34 — Muestras sintéticas con defectos
+### B93-C24 — Muestras sintéticas con defectos
 
 Esta clase es el taller de la auditoría. Se fabrican secuencias con defectos conocidos: un dígito que sale más de lo debido, un valor que se repite con cierta probabilidad, un ciclo corto. Luego se pasan las pruebas para ver cuáles detectan qué.
 
 Por ejemplo, en mil dígitos sintéticos donde el siete tiene un peso 1,5 veces mayor, el chi cuadrado salió 27,64 con valor p cercano a 0,001. En otra muestra sin defecto, salió 5,32 con valor p de 0,81. La idea central es que probar las pruebas es parte de auditar. Cuesta resistir el impulso de crear defectos tan obvios que cualquier prueba los vea. Conecta con Potencia y con Reproducibilidad y semillas.
 
-### B93-C35 — Reproducibilidad y semillas
+### B93-C25 — Reproducibilidad y semillas
 
 La clase profundiza en cómo se usan las semillas en una auditoría. Para generar datos de práctica conviene fijar una semilla y anotarla. Para evaluar un generador de seguridad, la semilla real nunca debe fijarse ni publicarse. La pregunta es cómo conciliar ambos usos.
 
 La respuesta es separar los entornos: semillas fijas en el laboratorio con datos sintéticos, y procedimientos de siembra seguros fuera de él. La clase discute qué anotar en el informe y qué nunca poner en un repositorio. Cuesta recordar que reproducir un experimento no es lo mismo que predecir un sistema real. Conecta con Reproducibilidad y con RNG frente a CSPRNG.
 
-### B93-C36 — Diferencia entre aprobar pruebas y ser impredecible
+### B93-C26 — Diferencia entre aprobar pruebas y ser impredecible
 
 Esta es la clase que cierra el argumento filosófico del bloque. Un generador puede aprobar todas las pruebas estadísticas y ser trivialmente predecible para quien conoce su algoritmo y su estado. El generador pequeño de módulo 64 recorre cada valor exactamente una vez por ciclo: su chi cuadrado es perfecto, y su impredecibilidad, nula.
 
 La idea central es que las pruebas estadísticas miden **parecido** con el azar ideal y la seguridad exige **resistencia** frente a un adversario. Son preguntas de naturaleza distinta. Cuesta porque nuestra intuición equipara «se ve aleatorio» con «es seguro». Conecta con RNG frente a CSPRNG y con Certificación.
 
-### B93-C37 — Informe de auditoría con incertidumbre
+### B93-C27 — Informe de auditoría con incertidumbre
 
 La clase final reúne todo en un documento. Un buen informe dice qué se auditó, con qué datos, con qué pruebas elegidas de antemano, con qué corrección por pruebas múltiples, qué resultados salieron, qué defectos habrían sido detectables y qué queda sin cubrir.
 

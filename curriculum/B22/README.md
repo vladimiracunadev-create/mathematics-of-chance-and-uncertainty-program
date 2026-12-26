@@ -99,7 +99,7 @@ flowchart TD
   CV --> OE[Observacional frente a experimental]
 ```
 
-La primera figura es un mapa de las veinticuatro clases en el orden en que se estudian. Cada fila se lee de izquierda a derecha. La fila superior, en ámbar, es el núcleo conceptual; las dos filas inferiores, en azul, son la profundización. Fíjate en que los identificadores de la primera fase avanzan de dos en dos (C01, C03, C05, hasta C19), mientras que los de la segunda avanzan de uno en uno (C21 a C34). Es una herencia de la numeración del programa y no indica dificultad: lo que manda es la secuencia de estudio.
+La primera figura es un mapa de las veinticuatro clases en el orden en que se estudian. Cada fila se lee de izquierda a derecha. La fila superior, en ámbar, es el núcleo conceptual; las dos filas inferiores, en azul, son la profundización. Las clases se numeran de forma consecutiva, de C01 a C24, en el mismo orden en que se estudian.
 
 ![Mapa de las veinticuatro clases del bloque de muestreo en dos fases](../../assets/diagrams/B22/01-mapa-de-clases.svg)
 
@@ -115,29 +115,29 @@ Cada flecha es un lugar donde algo puede salir mal. Entre la población y el mar
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
 | [B22-C01 — Población](B22-C01.md) | 📝 ficha (por desarrollar) | B16, B21 |
-| [B22-C03 — Muestra](B22-C03.md) | 📝 ficha (por desarrollar) | B16, B21 |
-| [B22-C05 — Sesgo de selección](B22-C05.md) | 📝 ficha (por desarrollar) | B16, B21 |
-| [B22-C07 — Muestreo aleatorio](B22-C07.md) | 📝 ficha (por desarrollar) | B16, B21 |
-| [B22-C09 — Estratos](B22-C09.md) | 📝 ficha (por desarrollar) | B16, B21 |
-| [B22-C11 — Conglomerados](B22-C11.md) | 📝 ficha (por desarrollar) | B16, B21 |
-| [B22-C13 — Tamaño muestral](B22-C13.md) | 📝 ficha (por desarrollar) | B16, B21 |
-| [B22-C15 — Error estándar](B22-C15.md) | 📝 ficha (por desarrollar) | B16, B21 |
-| [B22-C17 — Bootstrap](B22-C17.md) | 📝 ficha (por desarrollar) | B16, B21 |
-| [B22-C19 — Encuestas](B22-C19.md) | 📝 ficha (por desarrollar) | B16, B21 |
-| [B22-C21 — Marco muestral y cobertura](B22-C21.md) | 📝 ficha (por desarrollar) | B16, B21 |
-| [B22-C22 — Probabilidades de inclusión](B22-C22.md) | 📝 ficha (por desarrollar) | B16, B21 |
-| [B22-C23 — Muestreo sistemático](B22-C23.md) | 📝 ficha (por desarrollar) | B16, B21 |
-| [B22-C24 — Muestreo multietápico](B22-C24.md) | 📝 ficha (por desarrollar) | B16, B21 |
-| [B22-C25 — Ponderadores y estimadores de encuesta](B22-C25.md) | 📝 ficha (por desarrollar) | B16, B21 |
-| [B22-C26 — Efecto de diseño](B22-C26.md) | 📝 ficha (por desarrollar) | B16, B21 |
-| [B22-C27 — No respuesta](B22-C27.md) | 📝 ficha (por desarrollar) | B16, B21 |
-| [B22-C28 — Muestreo por conveniencia y límites](B22-C28.md) | 📝 ficha (por desarrollar) | B16, B21 |
-| [B22-C29 — Corrección por población finita](B22-C29.md) | 📝 ficha (por desarrollar) | B16, B21 |
-| [B22-C30 — Cálculo de precisión y tamaño](B22-C30.md) | 📝 ficha (por desarrollar) | B16, B21 |
-| [B22-C31 — Bootstrap por bloques](B22-C31.md) | 📝 ficha (por desarrollar) | B16, B21 |
-| [B22-C32 — Jackknife](B22-C32.md) | 📝 ficha (por desarrollar) | B16, B21 |
-| [B22-C33 — Muestreo de eventos raros](B22-C33.md) | 📝 ficha (por desarrollar) | B16, B21 |
-| [B22-C34 — Datos observacionales frente a experimentales](B22-C34.md) | 📝 ficha (por desarrollar) | B16, B21 |
+| [B22-C02 — Muestra](B22-C02.md) | 📝 ficha (por desarrollar) | B16, B21 |
+| [B22-C03 — Sesgo de selección](B22-C03.md) | 📝 ficha (por desarrollar) | B16, B21 |
+| [B22-C04 — Muestreo aleatorio](B22-C04.md) | 📝 ficha (por desarrollar) | B16, B21 |
+| [B22-C05 — Estratos](B22-C05.md) | 📝 ficha (por desarrollar) | B16, B21 |
+| [B22-C06 — Conglomerados](B22-C06.md) | 📝 ficha (por desarrollar) | B16, B21 |
+| [B22-C07 — Tamaño muestral](B22-C07.md) | 📝 ficha (por desarrollar) | B16, B21 |
+| [B22-C08 — Error estándar](B22-C08.md) | 📝 ficha (por desarrollar) | B16, B21 |
+| [B22-C09 — Bootstrap](B22-C09.md) | 📝 ficha (por desarrollar) | B16, B21 |
+| [B22-C10 — Encuestas](B22-C10.md) | 📝 ficha (por desarrollar) | B16, B21 |
+| [B22-C11 — Marco muestral y cobertura](B22-C11.md) | 📝 ficha (por desarrollar) | B16, B21 |
+| [B22-C12 — Probabilidades de inclusión](B22-C12.md) | 📝 ficha (por desarrollar) | B16, B21 |
+| [B22-C13 — Muestreo sistemático](B22-C13.md) | 📝 ficha (por desarrollar) | B16, B21 |
+| [B22-C14 — Muestreo multietápico](B22-C14.md) | 📝 ficha (por desarrollar) | B16, B21 |
+| [B22-C15 — Ponderadores y estimadores de encuesta](B22-C15.md) | 📝 ficha (por desarrollar) | B16, B21 |
+| [B22-C16 — Efecto de diseño](B22-C16.md) | 📝 ficha (por desarrollar) | B16, B21 |
+| [B22-C17 — No respuesta](B22-C17.md) | 📝 ficha (por desarrollar) | B16, B21 |
+| [B22-C18 — Muestreo por conveniencia y límites](B22-C18.md) | 📝 ficha (por desarrollar) | B16, B21 |
+| [B22-C19 — Corrección por población finita](B22-C19.md) | 📝 ficha (por desarrollar) | B16, B21 |
+| [B22-C20 — Cálculo de precisión y tamaño](B22-C20.md) | 📝 ficha (por desarrollar) | B16, B21 |
+| [B22-C21 — Bootstrap por bloques](B22-C21.md) | 📝 ficha (por desarrollar) | B16, B21 |
+| [B22-C22 — Jackknife](B22-C22.md) | 📝 ficha (por desarrollar) | B16, B21 |
+| [B22-C23 — Muestreo de eventos raros](B22-C23.md) | 📝 ficha (por desarrollar) | B16, B21 |
+| [B22-C24 — Datos observacionales frente a experimentales](B22-C24.md) | 📝 ficha (por desarrollar) | B16, B21 |
 <!-- clases:fin -->
 
 ## Clase por clase
@@ -150,139 +150,139 @@ La pregunta es sobre qué queremos hablar exactamente. Parece obvia y es la que 
 
 Un ejemplo breve: una cooperativa quiere saber cuánto tarda en llegar al trabajo la gente de un barrio. Si define la población como «quienes viven en el barrio», incluye a jubilados que no viajan. Si la define como «quienes trabajan fuera de casa», la pregunta cambia. Lo que más cuesta es aceptar que cambiar la población cambia la respuesta. Se conecta con Muestra, que es la parte que observamos, y con Marco y cobertura, donde la población definida en papel se encuentra con la lista real.
 
-### B22-C03 — Muestra
+### B22-C02 — Muestra
 
 La pregunta es qué parte observamos y qué le pedimos. Una muestra es un subconjunto de la población del que sí recogemos datos. La idea central es que la muestra existe para estimar, y por eso no vale cualquier subconjunto: vale uno cuyo parecido con la población podamos justificar. Aquí se distingue entre parámetro, el valor desconocido de la población, y estadístico o estimador, el valor calculado con la muestra.
 
 Un ejemplo breve: de 2.000 piezas producidas hoy, se miden 100. El porcentaje defectuoso entre esas 100 es el estadístico; el porcentaje defectuoso entre las 2.000 es el parámetro. Si se repitiera la elección de las 100, el estadístico cambiaría de una vez a otra, y esa variación es la protagonista del bloque. Lo que más cuesta es entender que el estadístico es una variable aleatoria, no un número fijo. Conecta con Sesgo de selección y con Error estándar.
 
-### B22-C05 — Sesgo de selección
+### B22-C03 — Sesgo de selección
 
 La pregunta es qué ocurre cuando algunas unidades tienen más posibilidades de entrar que otras sin que lo sepamos. El sesgo de selección es una distorsión sistemática producida por la forma de elegir o de quedarse con los datos. La idea central es que el sesgo no se arregla con más datos: una muestra enorme y sesgada es una respuesta enorme y equivocada. El tamaño reduce el error aleatorio, pero no el sistemático.
 
 Un ejemplo breve: una encuesta sobre hábitos de lectura se publica en la página de una librería. Responde quien ya lee mucho. El promedio de libros leídos al año saldrá alto, y subirá más cuantas más respuestas lleguen. Lo que más cuesta es detectar el sesgo cuando uno forma parte de él. Se conecta con Muestreo aleatorio, que es el antídoto de diseño, y con No respuesta y Conveniencia, donde el mismo problema reaparece con otros disfraces.
 
-### B22-C07 — Muestreo aleatorio
+### B22-C04 — Muestreo aleatorio
 
 La pregunta es cómo elegir para que el azar, y no nuestras preferencias, decida. En el muestreo aleatorio simple cada subconjunto del mismo tamaño tiene la misma probabilidad de ser la muestra. La idea central es que el azar controlado nos regala dos cosas: elimina el sesgo de selección del investigador y nos permite calcular cuánto puede variar la estimación. Aquí aparecen el muestreo con y sin reposición y la diferencia entre «elegir al azar» y «elegir sin criterio».
 
 Un ejemplo breve: de una lista numerada de 800 clientes, se sortean 40 números distintos con un generador de números aleatorios. Quien elige «a ojo» a los 40 que le parecen representativos no hace muestreo aleatorio, aunque se sienta imparcial. Lo que más cuesta es aceptar que «al azar» es un procedimiento, no una sensación. Conecta con Probabilidades de inclusión y con todos los diseños posteriores, que son variaciones de esta receta básica.
 
-### B22-C09 — Estratos
+### B22-C05 — Estratos
 
 La pregunta es cómo aprovechar que la población tiene grupos internamente parecidos pero distintos entre sí. Un estrato es un grupo de unidades que dividimos antes de muestrear; luego se toma una muestra aleatoria dentro de cada estrato. La idea central es que, si las diferencias entre grupos son grandes y dentro de cada grupo son pequeñas, estratificar reduce el error sin aumentar la muestra. Es como medir la altura de una multitud midiendo por separado a niños y adultos.
 
 Un ejemplo breve: en una fábrica con tres turnos de producción muy distintos, se toman 20 piezas de cada turno en proporción a su volumen. Así ningún turno queda sin representar por mala suerte. Lo que más cuesta es decidir cuántas unidades dar a cada estrato, con reparto proporcional o con otros criterios. Conecta con Error estándar, porque su fórmula cambia, y con Muestreo multietápico.
 
-### B22-C11 — Conglomerados
+### B22-C06 — Conglomerados
 
 La pregunta es qué hacer cuando es carísimo llegar a unidades sueltas pero fácil llegar a grupos enteros. Un conglomerado es un grupo natural de unidades, como un curso, una manzana o un hospital. Se eligen conglomerados al azar y se observan todos o algunos de sus miembros. La idea central es que se gana comodidad y se pierde precisión: los miembros de un mismo grupo se parecen entre sí, así que aportan menos información de la que parece.
 
 Un ejemplo breve: para encuestar a escolares, se sortean 10 colegios y se mide a todo su alumnado de un curso, en lugar de sortear 300 niños repartidos por la ciudad. Es mucho más barato, pero 300 niños de 10 colegios valen menos que 300 niños elegidos uno a uno. Lo que más cuesta es entender esa pérdida. Conecta con Efecto de diseño, que la mide, y con Muestreo multietápico, que combina conglomerados con selección interna.
 
-### B22-C13 — Tamaño muestral
+### B22-C07 — Tamaño muestral
 
 La pregunta es cuántas unidades necesitamos. La respuesta nunca es «un porcentaje de la población». Depende de cuánta precisión queremos, de cuán variable es lo que medimos y de la confianza que exigimos. La idea central es que la precisión mejora con la raíz cuadrada del tamaño: para reducir el error a la mitad hay que cuadruplicar la muestra. Es una ley de rendimientos decrecientes.
 
 Un ejemplo breve: para estimar una proporción con un margen de 3 puntos y un 95 % de confianza, en el caso más desfavorable hacen falta unas 1.068 unidades, y esa cifra casi no cambia entre un pueblo grande y un país entero. Lo que más cuesta es aceptar que el tamaño importa mucho más que la fracción muestreada. Conecta con Error estándar, de donde sale la fórmula, y con Cálculo de precisión y tamaño, que la afina.
 
-### B22-C15 — Error estándar
+### B22-C08 — Error estándar
 
 La pregunta es cuánto se movería nuestra estimación si repitiéramos el muestreo. El error estándar es la desviación típica del estimador a lo largo de todas las muestras posibles. La idea central es que una sola muestra nos da un solo número, pero el diseño nos dice cómo se distribuirían todos los números posibles. Para una media, el error estándar es la desviación típica de la población dividida entre la raíz cuadrada de n.
 
 Un ejemplo breve: con 10 mediciones cuya desviación típica es 4,72, el error estándar de la media es 4,72 entre la raíz de 10, es decir, 1,49. Lo que más cuesta es no confundirlo con la desviación típica de los datos: una describe a los individuos, la otra describe la fiabilidad del promedio. Conecta con Tamaño muestral, Bootstrap y con todo el bloque de inferencia que viene después.
 
-### B22-C17 — Bootstrap
+### B22-C09 — Bootstrap
 
 La pregunta es qué hacer cuando no tenemos una fórmula del error estándar. El bootstrap trata la muestra como si fuera la población y la remuestrea muchas veces con reposición. En cada remuestra se calcula el estadístico, y la dispersión de esos valores aproxima su error estándar. La idea central es sustituir la fórmula por la simulación, usando el ordenador para repetir el experimento que no podemos hacer en la vida real.
 
 Un ejemplo breve: con 10 datos, se generan 10.000 remuestras de tamaño 10 y se calcula la media de cada una. La desviación típica de esas 10.000 medias da un valor muy próximo a la fórmula clásica, y sirve igual para estadísticos sin fórmula sencilla, como la mediana. Lo que más cuesta es entender por qué funciona y cuándo no, por ejemplo con muestras muy pequeñas. Conecta con Jackknife y con Bootstrap por bloques.
 
-### B22-C19 — Encuestas
+### B22-C10 — Encuestas
 
 La pregunta es cómo se arma de punta a punta una encuesta de opinión o de hogares. Una encuesta es un procedimiento completo: definir población, construir el marco, diseñar la muestra, redactar el cuestionario, recoger respuestas, ponderar y reportar con su margen de error. La idea central es que cada paso añade una fuente de error posible y que el margen de error publicado solo cubre una de ellas, el azar del muestreo.
 
 Un ejemplo breve: una encuesta telefónica reporta un margen de 3 puntos. Ese margen no incluye a quienes no tienen teléfono ni a quienes no contestaron ni a quienes entendieron mal una pregunta. Lo que más cuesta es leer un resultado con esa humildad. Esta clase integra todas las anteriores y conecta con Marco y cobertura, Ponderadores y No respuesta.
 
-### B22-C21 — Marco muestral y cobertura
+### B22-C11 — Marco muestral y cobertura
 
 La pregunta es si la lista de donde sacamos la muestra coincide con la población que queremos. El marco muestral es esa lista, física o virtual: un padrón, un directorio, un mapa de manzanas. La cobertura mide cuánto de la población está realmente en el marco. La idea central es que si alguien no está en el marco, tiene probabilidad cero de ser elegido, y ninguna fórmula puede compensar a quien nunca pudo entrar.
 
 Un ejemplo breve: un directorio telefónico de líneas fijas deja fuera a quienes solo tienen móvil. Si ese grupo piensa distinto, la estimación queda desplazada. También hay problemas inversos: duplicados, que aumentan la probabilidad de algunos, y unidades fuera de la población, que desperdician muestra. Lo que más cuesta es descubrir qué falta en el marco, porque lo que falta no se ve. Conecta con Población y con Probabilidades de inclusión.
 
-### B22-C22 — Probabilidades de inclusión
+### B22-C12 — Probabilidades de inclusión
 
 La pregunta es con qué probabilidad cada unidad de la población podía quedar en la muestra. La probabilidad de inclusión de una unidad es la probabilidad de que aparezca en la muestra bajo el diseño usado. La idea central es que el muestreo con probabilidad conocida y no nula permite corregir cualquier desigualdad: una unidad con probabilidad baja «representa» a muchas otras y debe pesar más. Este es el corazón técnico del muestreo de encuestas.
 
 Un ejemplo breve: en un muestreo aleatorio simple de 50 entre 1.000, cada unidad tiene probabilidad 50 sobre 1.000, es decir, 0,05. Si un grupo se muestrea con probabilidad 0,5 y otro con 0,1, esas cifras fijan el peso de cada observación. Lo que más cuesta es el cambio de mentalidad: lo importante no es la muestra obtenida sino el mecanismo que la generó. Conecta con Ponderadores y con todos los diseños.
 
-### B22-C23 — Muestreo sistemático
+### B22-C13 — Muestreo sistemático
 
 La pregunta es cómo elegir con comodidad sin renunciar al azar. En el muestreo sistemático se elige un punto de arranque al azar y luego se toma cada k-ésima unidad de la lista. La idea central es que es un diseño sencillo de aplicar en el terreno y que reparte la muestra de manera uniforme sobre la lista. Funciona muy bien cuando la lista no tiene patrones ocultos.
 
 Un ejemplo breve: de una lista de 1.000 expedientes, se quiere una muestra de 50; el salto es k igual a 1.000 dividido entre 50, es decir, 20. Se sortea un arranque entre 1 y 20, digamos el 7, y se toman el 7, el 27, el 47 y así hasta completar los 50. El riesgo es la periodicidad: si la lista tiene un ciclo de 20, por ejemplo un turno que se repite, la muestra puede quedar sesgada. Lo que más cuesta es detectar ese ciclo. Conecta con Muestreo aleatorio y con Estratos.
 
-### B22-C24 — Muestreo multietápico
+### B22-C14 — Muestreo multietápico
 
 La pregunta es cómo combinar varios niveles de selección en un solo diseño. En un diseño multietápico se elige primero un tipo de unidad grande, por ejemplo comunas, luego unidades más pequeñas dentro de las elegidas, como manzanas, luego viviendas y, por fin, personas. La idea central es que cada etapa tiene su propia probabilidad, y la probabilidad final de una persona es el producto de las probabilidades de cada etapa.
 
 Un ejemplo breve: si una comuna entra con probabilidad 0,2, una manzana dentro de ella con 0,1 y una vivienda dentro de la manzana con 0,25, la probabilidad final de esa vivienda es 0,2 por 0,1 por 0,25, igual a 0,005. Lo que más cuesta es llevar la cuenta correcta de las probabilidades. Es la forma real de casi todas las encuestas nacionales. Conecta con Conglomerados, Estratos y Ponderadores.
 
-### B22-C25 — Ponderadores y estimadores de encuesta
+### B22-C15 — Ponderadores y estimadores de encuesta
 
 La pregunta es cómo estimar bien cuando las unidades no tuvieron igual probabilidad de entrar. El ponderador de una unidad es, en la versión básica, el inverso de su probabilidad de inclusión: cuántas unidades de la población representa. El estimador de Horvitz y Thompson suma los valores multiplicados por sus ponderadores. La idea central es que ponderar restablece el equilibrio que el diseño rompió a propósito.
 
 Un ejemplo breve: una unidad con probabilidad 0,1 pesa 10 y otra con probabilidad 0,5 pesa 2; la primera «habla» por diez unidades y la segunda por dos. Lo que más cuesta es aceptar que ponderar mal puede ser peor que no ponderar, y que los pesos muy desiguales encarecen la precisión. Conecta con Probabilidades de inclusión, No respuesta y Efecto de diseño.
 
-### B22-C26 — Efecto de diseño
+### B22-C16 — Efecto de diseño
 
 La pregunta es cuánto más cuesta, en precisión, un diseño complejo comparado con el aleatorio simple. El efecto de diseño es el cociente entre la varianza del estimador con el diseño real y la varianza que tendría con muestreo aleatorio simple del mismo tamaño. La idea central es que el tamaño efectivo de la muestra es el tamaño real dividido entre ese efecto. Un efecto de 2 equivale a haber perdido la mitad de la muestra.
 
 Un ejemplo breve: con conglomerados de 20 personas y una correlación interna de 0,05, el efecto es 1 más 19 por 0,05, es decir, 1,95. Una muestra de 1.000 personas vale como 513 elegidas una a una. Lo que más cuesta es estimar la correlación interna. Conecta con Conglomerados, Tamaño muestral y Cálculo de precisión.
 
-### B22-C27 — No respuesta
+### B22-C17 — No respuesta
 
 La pregunta es qué hacemos con quienes eligieron pero no respondieron. La no respuesta de unidad es no obtener nada de alguien seleccionado; la de ítem es omitir una pregunta. La idea central es que el problema no es tanto la falta de datos como que quien no responde suele diferir de quien sí: la ausencia tiene estructura. Por eso crece el riesgo de sesgo incluso con una muestra bien diseñada.
 
 Un ejemplo breve: responde el 60 % de la muestra y entre ellos el porcentaje que aprueba algo es 70 %. Si entre quienes no responden fuera 40 %, el verdadero valor sería 58 %, y la cifra publicada sobreestimaría en 12 puntos. Lo que más cuesta es que nunca vemos a los no respondientes. Conecta con Sesgo de selección, Ponderadores y Encuestas.
 
-### B22-C28 — Muestreo por conveniencia y límites
+### B22-C18 — Muestreo por conveniencia y límites
 
 La pregunta es qué se puede y qué no se puede decir con datos que llegaron fáciles. El muestreo por conveniencia toma a quien está a mano: voluntarios, usuarios de una aplicación, clientes de una tienda. La idea central es que sin un mecanismo de selección conocido no hay probabilidad de inclusión, y sin ella las fórmulas del bloque pierden su respaldo. No son inútiles, pero describen la muestra, no la población.
 
 Un ejemplo breve: una votación en redes sociales con miles de participantes no mide la opinión del país, mide la de quienes la vieron y quisieron votar. Lo que más cuesta es resistir el espejismo del número grande. Aun así hay usos legítimos, como explorar o probar un instrumento. Conecta con Sesgo de selección y con Datos observacionales frente a experimentales.
 
-### B22-C29 — Corrección por población finita
+### B22-C19 — Corrección por población finita
 
 La pregunta es qué cambia cuando la muestra es una parte apreciable de una población pequeña. La corrección por población finita multiplica la varianza por el factor uno menos n sobre N. La idea central es que, si ya miramos casi todo, hay poco que adivinar: con n igual a N el error desaparece. Si la fracción muestreada es pequeña, la corrección apenas importa.
 
 Un ejemplo breve: con N igual a 200 y n igual a 50, el factor es 0,75 y el error estándar se multiplica por 0,87. Con N igual a 5.000 y n igual a 1.068, el factor de error baja a 0,89. Lo que más cuesta es recordar cuándo usarla y cuándo ignorarla. Conecta con Error estándar, Tamaño muestral y Cálculo de precisión.
 
-### B22-C30 — Cálculo de precisión y tamaño
+### B22-C20 — Cálculo de precisión y tamaño
 
 La pregunta es cómo pasar de «quiero este margen de error» a «necesito esta muestra», y a la inversa. La clase reúne las fórmulas para medias y proporciones, ajusta por población finita, por efecto de diseño y por no respuesta esperada. La idea central es que el tamaño es una decisión con costes: se compara lo que cuesta cada unidad con lo que cuesta equivocarse.
 
 Un ejemplo breve: el tamaño base para un margen de 3 puntos y 95 % de confianza es 1.068. Si se espera un efecto de diseño de 1,95, hay que multiplicar por él y la muestra sube a unas 2.081. Si además responde solo el 60 %, hay que seleccionar más personas de las que se quiere entrevistar. Lo que más cuesta es no olvidar ninguno de los ajustes. Conecta con Tamaño muestral, Efecto de diseño y No respuesta.
 
-### B22-C31 — Bootstrap por bloques
+### B22-C21 — Bootstrap por bloques
 
 La pregunta es qué hacer con el bootstrap cuando los datos no son independientes. En una serie temporal, el valor de hoy se parece al de ayer. Remuestrear dato por dato destruye esa dependencia y subestima la incertidumbre. La idea central es remuestrear bloques de observaciones consecutivas para conservar la estructura local, y pegarlos después para armar una serie nueva.
 
 Un ejemplo breve: con una serie de 12 meses y bloques de 3, se sortean 4 bloques con reposición y se reconstruye una serie de 12 puntos. Se repite muchas veces. Lo que más cuesta es elegir el largo del bloque: demasiado corto pierde la dependencia, demasiado largo deja pocos bloques distintos. Conecta con Bootstrap y con los procesos estocásticos de [B26](../B26/README.md).
 
-### B22-C32 — Jackknife
+### B22-C22 — Jackknife
 
 La pregunta es cómo estimar el error y el sesgo de un estimador dejando fuera una unidad cada vez. El jackknife calcula el estadístico n veces, quitando cada vez una observación, y mide cuánto varían esos resultados. La idea central es que si quitar un dato cambia mucho el resultado, ese dato es muy influyente. Es el antecesor determinista del bootstrap.
 
 Un ejemplo breve: para la media de 10 datos, el jackknife da exactamente el mismo error estándar que la fórmula clásica, 1,49, porque la media es un estadístico muy regular. Con la mediana el resultado puede fallar, y esa es una lección en sí misma. Lo que más cuesta es recordar el factor n menos 1 sobre n. Conecta con Bootstrap y con Error estándar.
 
-### B22-C33 — Muestreo de eventos raros
+### B22-C23 — Muestreo de eventos raros
 
 La pregunta es qué hacer cuando lo que buscamos casi nunca ocurre. Si un evento tiene probabilidad de 0,2 % y tomamos 1.000 unidades, la probabilidad de no ver ninguno es cerca del 13 %. La idea central es que con eventos raros el muestreo simple desperdicia casi todo el esfuerzo. Se usan diseños que sobremuestrean donde el evento es más probable y corrigen después con ponderadores.
 
 Un ejemplo breve: para tener una probabilidad alta de observar al menos un evento raro hace falta una muestra grande, de unas 1.500 unidades para llegar al 95 % en el caso anterior. Lo que más cuesta es calibrar el sobremuestreo sin sesgar. Conecta con Probabilidades de inclusión, Ponderadores y los riesgos extremos de [B30](../B30/README.md).
 
-### B22-C34 — Datos observacionales frente a experimentales
+### B22-C24 — Datos observacionales frente a experimentales
 
 La pregunta es cuándo una comparación permite hablar de causas. En un estudio observacional miramos lo que ocurre sin intervenir; en uno experimental asignamos los tratamientos al azar. La idea central es que el azar en la asignación equilibra, en promedio, todo lo demás, observado o no, y eso es lo que permite leer la diferencia como efecto. Sin asignación aleatoria, las diferencias pueden venir de quién eligió qué.
 

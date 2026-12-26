@@ -113,7 +113,7 @@ La primera figura es un mapa visual de las veintisiete clases, ordenadas como se
 
 ![Mapa de las veintisiete clases del bloque en dos fases](../../assets/diagrams/B72/01-mapa-de-clases.svg)
 
-Un detalle de numeración. Las clases del núcleo avanzan de dos en dos (C01, C03, y así hasta C19), mientras que las de profundización van de C21 a C37 con un salto. Es una herencia de la numeración del programa y no indica dificultad. Lo que manda es la secuencia de estudio, que es la que sigue el mapa y la tabla de clases.
+Las clases se numeran de forma consecutiva, de C01 a C27, en el mismo orden en que se estudian.
 
 La segunda figura resume la idea que organiza todo el bloque: una tubería de datos. A la izquierda está la fuente, por ejemplo un archivo CSV. Los datos pasan por la ingesta, se guardan sin tocar en una zona cruda, se limpian y tipan en una zona curada y llegan a la consulta. Entre cada paso hay una puerta de calidad: una comprobación que detiene el avance si algo falla.
 
@@ -127,32 +127,32 @@ Debajo de la tubería la figura muestra cuatro prácticas que no pertenecen a un
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
 | [B72-C01 — CSV](B72-C01.md) | 📝 ficha (por desarrollar) | B21, B71 |
-| [B72-C03 — Parquet](B72-C03.md) | 📝 ficha (por desarrollar) | B21, B71 |
-| [B72-C05 — SQL](B72-C05.md) | 📝 ficha (por desarrollar) | B21, B71 |
-| [B72-C07 — DuckDB](B72-C07.md) | 📝 ficha (por desarrollar) | B21, B71 |
-| [B72-C09 — ETL](B72-C09.md) | 📝 ficha (por desarrollar) | B21, B71 |
-| [B72-C11 — Validación](B72-C11.md) | 📝 ficha (por desarrollar) | B21, B71 |
-| [B72-C13 — Linaje](B72-C13.md) | 📝 ficha (por desarrollar) | B21, B71 |
-| [B72-C15 — Versionado](B72-C15.md) | 📝 ficha (por desarrollar) | B21, B71 |
-| [B72-C17 — Catálogo](B72-C17.md) | 📝 ficha (por desarrollar) | B21, B71 |
-| [B72-C19 — Datos históricos](B72-C19.md) | 📝 ficha (por desarrollar) | B21, B71 |
-| [B72-C21 — Tipos y esquemas de datos](B72-C21.md) | 📝 ficha (por desarrollar) | B21, B71 |
-| [B72-C22 — Normalización relacional](B72-C22.md) | 📝 ficha (por desarrollar) | B21, B71 |
-| [B72-C23 — Claves e integridad referencial](B72-C23.md) | 📝 ficha (por desarrollar) | B21, B71 |
-| [B72-C24 — SQL analítico y ventanas](B72-C24.md) | 📝 ficha (por desarrollar) | B21, B71 |
-| [B72-C25 — Formatos columnares](B72-C25.md) | 📝 ficha (por desarrollar) | B21, B71 |
-| [B72-C26 — Ingesta por lotes](B72-C26.md) | 📝 ficha (por desarrollar) | B21, B71 |
-| [B72-C27 — Ingesta incremental](B72-C27.md) | 📝 ficha (por desarrollar) | B21, B71 |
-| [B72-C28 — Particionamiento y almacenamiento](B72-C28.md) | 📝 ficha (por desarrollar) | B21, B71 |
-| [B72-C29 — Contratos de datos](B72-C29.md) | 📝 ficha (por desarrollar) | B21, B71 |
-| [B72-C30 — Pruebas de calidad](B72-C30.md) | 📝 ficha (por desarrollar) | B21, B71 |
-| [B72-C31 — Datos faltantes y duplicados](B72-C31.md) | 📝 ficha (por desarrollar) | B21, B71 |
-| [B72-C32 — Linaje y metadatos](B72-C32.md) | 📝 ficha (por desarrollar) | B21, B71 |
-| [B72-C33 — Versionado de datasets](B72-C33.md) | 📝 ficha (por desarrollar) | B21, B71 |
-| [B72-C34 — Temporalidad bitemporal](B72-C34.md) | 📝 ficha (por desarrollar) | B21, B71 |
-| [B72-C35 — Licencias y minimización](B72-C35.md) | 📝 ficha (por desarrollar) | B21, B71 |
-| [B72-C36 — DuckDB y SQLite en bajo consumo](B72-C36.md) | 📝 ficha (por desarrollar) | B21, B71 |
-| [B72-C37 — Reproducción local y Colab](B72-C37.md) | 📝 ficha (por desarrollar) | B21, B71 |
+| [B72-C02 — Parquet](B72-C02.md) | 📝 ficha (por desarrollar) | B21, B71 |
+| [B72-C03 — SQL](B72-C03.md) | 📝 ficha (por desarrollar) | B21, B71 |
+| [B72-C04 — DuckDB](B72-C04.md) | 📝 ficha (por desarrollar) | B21, B71 |
+| [B72-C05 — ETL](B72-C05.md) | 📝 ficha (por desarrollar) | B21, B71 |
+| [B72-C06 — Validación](B72-C06.md) | 📝 ficha (por desarrollar) | B21, B71 |
+| [B72-C07 — Linaje](B72-C07.md) | 📝 ficha (por desarrollar) | B21, B71 |
+| [B72-C08 — Versionado](B72-C08.md) | 📝 ficha (por desarrollar) | B21, B71 |
+| [B72-C09 — Catálogo](B72-C09.md) | 📝 ficha (por desarrollar) | B21, B71 |
+| [B72-C10 — Datos históricos](B72-C10.md) | 📝 ficha (por desarrollar) | B21, B71 |
+| [B72-C11 — Tipos y esquemas de datos](B72-C11.md) | 📝 ficha (por desarrollar) | B21, B71 |
+| [B72-C12 — Normalización relacional](B72-C12.md) | 📝 ficha (por desarrollar) | B21, B71 |
+| [B72-C13 — Claves e integridad referencial](B72-C13.md) | 📝 ficha (por desarrollar) | B21, B71 |
+| [B72-C14 — SQL analítico y ventanas](B72-C14.md) | 📝 ficha (por desarrollar) | B21, B71 |
+| [B72-C15 — Formatos columnares](B72-C15.md) | 📝 ficha (por desarrollar) | B21, B71 |
+| [B72-C16 — Ingesta por lotes](B72-C16.md) | 📝 ficha (por desarrollar) | B21, B71 |
+| [B72-C17 — Ingesta incremental](B72-C17.md) | 📝 ficha (por desarrollar) | B21, B71 |
+| [B72-C18 — Particionamiento y almacenamiento](B72-C18.md) | 📝 ficha (por desarrollar) | B21, B71 |
+| [B72-C19 — Contratos de datos](B72-C19.md) | 📝 ficha (por desarrollar) | B21, B71 |
+| [B72-C20 — Pruebas de calidad](B72-C20.md) | 📝 ficha (por desarrollar) | B21, B71 |
+| [B72-C21 — Datos faltantes y duplicados](B72-C21.md) | 📝 ficha (por desarrollar) | B21, B71 |
+| [B72-C22 — Linaje y metadatos](B72-C22.md) | 📝 ficha (por desarrollar) | B21, B71 |
+| [B72-C23 — Versionado de datasets](B72-C23.md) | 📝 ficha (por desarrollar) | B21, B71 |
+| [B72-C24 — Temporalidad bitemporal](B72-C24.md) | 📝 ficha (por desarrollar) | B21, B71 |
+| [B72-C25 — Licencias y minimización](B72-C25.md) | 📝 ficha (por desarrollar) | B21, B71 |
+| [B72-C26 — DuckDB y SQLite en bajo consumo](B72-C26.md) | 📝 ficha (por desarrollar) | B21, B71 |
+| [B72-C27 — Reproducción local y Colab](B72-C27.md) | 📝 ficha (por desarrollar) | B21, B71 |
 <!-- clases:fin -->
 
 ## Clase por clase
@@ -167,7 +167,7 @@ Un ejemplo breve: en un CSV con separador punto y coma, el valor `12,50` es un n
 
 Lo que más cuesta es aceptar que leer un CSV es interpretar, no solo cargar. Hay que decidir el separador, la codificación, el formato de fechas y qué cuenta como dato ausente. La clase conecta con Tipos y esquemas de datos, que formaliza esas decisiones, y con ETL, que las convierte en un paso repetible.
 
-### B72-C03 — Parquet
+### B72-C02 — Parquet
 
 Esta clase pregunta por qué existen formatos distintos del CSV y qué se gana con ellos. Parquet es un formato abierto de archivo que guarda los datos por columnas en vez de por filas, con el tipo de cada columna anotado dentro del archivo y con compresión. Es un formato binario: no se abre con un editor de texto, pero a cambio es compacto y rápido.
 
@@ -175,7 +175,7 @@ La idea central se entiende con una biblioteca. Un CSV es como un archivo donde 
 
 Lo que cuesta es el cambio de hábito. Ya no se puede inspeccionar el archivo con un editor ni arreglarlo a mano; hace falta una herramienta que lo lea. A cambio, los tipos viajan con los datos. La clase se apoya en CSV como punto de partida y se prolonga en Formatos columnares, donde se explica con más detalle por qué guardar por columnas acelera ciertas consultas.
 
-### B72-C05 — SQL
+### B72-C03 — SQL
 
 La pregunta aquí es cómo se le pide a una tabla lo que uno quiere sin explicarle cómo obtenerlo. SQL es un lenguaje declarativo: describes el resultado deseado y el motor decide el camino. Sus piezas básicas son seleccionar columnas, filtrar filas, agrupar y resumir, y unir tablas.
 
@@ -183,7 +183,7 @@ Un ejemplo: «cuántos pedidos y qué monto total tiene cada cliente» se escrib
 
 Lo que más cuesta es pensar en conjuntos de filas y no en bucles. Quien viene de programar tiende a imaginar que recorre fila por fila, y eso lleva a consultas torpes. La clase conecta con DuckDB, donde se practica, y con Normalización relacional y SQL analítico, que la llevan más lejos.
 
-### B72-C07 — DuckDB
+### B72-C04 — DuckDB
 
 Esta clase responde a una duda práctica: ¿hace falta montar un servidor para consultar datos con SQL? La respuesta es que no. DuckDB es un motor de bases de datos analítico que funciona dentro de tu propio programa, sin servidor aparte, y puede consultar directamente archivos CSV y Parquet.
 
@@ -191,7 +191,7 @@ La idea central es que el motor viaja con el análisis. Instalas una biblioteca,
 
 Un ejemplo breve: contar las filas de un archivo Parquet con una sola línea de SQL, sin cargarlo antes en memoria entera. Lo que suele costar es distinguir para qué sirve cada motor, porque DuckDB no sustituye a una base de datos que atiende miles de operaciones de escritura por segundo. La clase conecta con SQL, de donde toma el lenguaje, y con DuckDB y SQLite en bajo consumo, donde se comparan ambos.
 
-### B72-C09 — ETL
+### B72-C05 — ETL
 
 La pregunta es cómo se convierte un archivo recibido en una tabla confiable de forma repetible. ETL son las siglas de extraer, transformar y cargar. Extraer es leer los datos de su origen. Transformar es limpiarlos, darles tipo y darles forma. Cargar es guardarlos en su destino. A veces se invierte el orden, cargando primero y transformando después, y entonces se habla de ELT.
 
@@ -199,7 +199,7 @@ La idea central es que el proceso debe ser un programa y no una serie de clics. 
 
 Ejemplo breve: un archivo diario de ventas se lee, se convierten las fechas al formato estándar, se descartan filas sin identificador y se guarda el resultado. Cada decisión queda escrita en código. Cuesta resistir la tentación del arreglo manual. La clase es el eje del bloque: conecta con Validación, Linaje, Versionado e Ingesta por lotes y por incrementos.
 
-### B72-C11 — Validación
+### B72-C06 — Validación
 
 Esta clase pregunta cómo sabemos que los datos están bien antes de usarlos. Validar es comprobar reglas explícitas: que una columna no tenga vacíos, que un porcentaje esté entre cero y cien, que un identificador no se repita, que una fecha no esté en el futuro.
 
@@ -207,7 +207,7 @@ La idea central es que una regla escrita vale más que una sospecha. Mientras la
 
 Ejemplo: en una tabla de lecturas de sensores, una regla de rango puede detectar el valor menos novecientos noventa y nueve que codifica «sin dato». Cuesta decidir qué hacer ante una violación: descartar, corregir o detener. La clase conecta con Pruebas de calidad, que sistematiza el enfoque, y con Contratos de datos, que dicen quién debe cumplir cada regla.
 
-### B72-C13 — Linaje
+### B72-C07 — Linaje
 
 La pregunta es de dónde viene un número y qué le pasó por el camino. El linaje, en inglés lineage, es el registro del origen de un dato y de las transformaciones que sufrió hasta llegar a donde está.
 
@@ -215,7 +215,7 @@ La idea central es poder responder «¿por qué esta cifra vale esto?». Sin lin
 
 Un ejemplo sencillo y muy humilde: guardar junto a cada archivo derivado el nombre del archivo de origen, la fecha de proceso y la versión del script. Eso ya es linaje. Lo que cuesta es la disciplina de registrarlo desde el principio, porque reconstruirlo después casi nunca es posible. La clase conecta con ETL, que genera los pasos que se registran, y con Linaje y metadatos, que lo amplía.
 
-### B72-C15 — Versionado
+### B72-C08 — Versionado
 
 Esta clase pregunta cómo evitar que un conjunto de datos cambie sin que nadie se entere. Versionar es dar un nombre o una huella verificable a cada estado de los datos y del código que los produce, de modo que se pueda volver a uno concreto.
 
@@ -223,7 +223,7 @@ La idea central es que «los datos de ayer» y «los datos de hoy» son cosas di
 
 Ejemplo breve: dos archivos que difieren en un solo número producen huellas totalmente diferentes, y eso permite detectar cambios silenciosos. Cuesta aceptar el espacio extra que ocupan las copias. La clase conecta con Versionado de datasets, que trata conjuntos grandes, y con Datos históricos, donde la versión se cruza con el tiempo.
 
-### B72-C17 — Catálogo
+### B72-C09 — Catálogo
 
 La pregunta es cómo encuentra otra persona, o tú mismo dentro de un año, los datos que existen y entiende qué son. Un catálogo de datos es un inventario descriptivo: para cada conjunto indica qué contiene, dónde está, quién es responsable, con qué licencia se puede usar y cuándo se actualizó.
 
@@ -231,7 +231,7 @@ La idea central es que un dato sin descripción es casi un dato perdido. Un arch
 
 Un ejemplo mínimo: una hoja con una fila por conjunto, con columnas de nombre, descripción, responsable, ubicación, licencia y fecha de última revisión. Lo que cuesta es mantenerlo vivo, porque un catálogo desactualizado engaña más que ayuda. La clase conecta con Linaje y metadatos, que alimentan el catálogo, y con Licencias y minimización, porque la licencia es uno de sus campos.
 
-### B72-C19 — Datos históricos
+### B72-C10 — Datos históricos
 
 Esta clase pregunta qué pasa cuando los datos cambian con el tiempo y queremos conservar el pasado. Un dato histórico es uno que no se sobrescribe: cuando algo cambia, se añade un registro nuevo y se conserva el anterior.
 
@@ -239,7 +239,7 @@ La idea central es distinguir entre «el valor actual» y «la historia del valo
 
 Un ejemplo: un precio que cambia tres veces en el año se guarda como tres filas con fecha de inicio y de fin. Lo que cuesta es que las consultas se complican, porque hay que elegir qué momento se quiere ver. La clase conecta con Versionado, que es el mismo problema visto desde el contenido, y con Temporalidad bitemporal, que lo refina añadiendo un segundo reloj.
 
-### B72-C21 — Tipos y esquemas de datos
+### B72-C11 — Tipos y esquemas de datos
 
 La pregunta es qué significa realmente cada columna y cómo se lo decimos al ordenador. Un tipo de dato indica la naturaleza de un valor: entero, número decimal, texto, fecha, booleano. Un esquema es la descripción completa de una tabla: sus columnas, sus tipos y sus restricciones.
 
@@ -247,7 +247,7 @@ La idea central es que el tipo protege. Si una columna es de tipo fecha, el valo
 
 Ejemplo: guardar dinero como número decimal binario puede introducir diferencias minúsculas al sumar muchos valores; por eso se suele usar enteros de centavos o tipos decimales exactos. Cuesta decidir el tipo adecuado ante datos desordenados. La clase se apoya en CSV y Parquet, que representan los tipos de forma muy distinta, y prepara a Contratos de datos.
 
-### B72-C22 — Normalización relacional
+### B72-C12 — Normalización relacional
 
 Esta clase pregunta cómo organizar los datos en varias tablas para no repetir información. Normalizar es dividir una tabla grande en tablas pequeñas, cada una sobre una sola cosa, y relacionarlas mediante identificadores.
 
@@ -255,7 +255,7 @@ La idea central es que cada hecho debe guardarse una sola vez. Imagina una tabla
 
 Un ejemplo con tres tablas: clientes, pedidos y productos, unidas por identificadores. Lo que cuesta es saber cuándo parar: normalizar en exceso complica las consultas, y en análisis a veces conviene una tabla ancha y repetida a propósito. La clase conecta con Claves e integridad referencial y con SQL, que une las tablas de nuevo.
 
-### B72-C23 — Claves e integridad referencial
+### B72-C13 — Claves e integridad referencial
 
 La pregunta es cómo garantizar que las relaciones entre tablas no se rompan. Una clave primaria es la columna, o conjunto de columnas, que identifica de forma única cada fila. Una clave foránea es una columna que apunta a la clave primaria de otra tabla. La integridad referencial es la regla que dice que esa flecha siempre debe llegar a algún sitio.
 
@@ -263,7 +263,7 @@ La idea central es que la base de datos puede vigilar por nosotros. Si intentas 
 
 Un ejemplo: al insertar un pedido con un cliente inexistente, el motor responde con un error de restricción. Cuesta elegir buenas claves: un identificador artificial es estable, mientras que uno natural, como un correo, puede cambiar. La clase conecta con Normalización relacional, de la que es compañera inseparable, y con Datos faltantes y duplicados.
 
-### B72-C24 — SQL analítico y ventanas
+### B72-C14 — SQL analítico y ventanas
 
 Esta clase pregunta cómo calcular acumulados, comparaciones con la fila anterior o posiciones dentro de un grupo sin perder el detalle de cada fila. Las funciones de ventana calculan un valor para cada fila mirando un conjunto de filas relacionadas, la ventana, pero sin colapsarlas como hace una agrupación.
 
@@ -271,7 +271,7 @@ La idea central es la diferencia entre agrupar y abrir una ventana. Agrupar resu
 
 Ejemplo: para cada cliente, mostrar cada pedido junto al total acumulado hasta esa fecha y el monto del pedido anterior. Lo difícil es la sintaxis y entender qué filas incluye cada ventana. La clase conecta con SQL, que es su base, y con Datos históricos, donde los acumulados y las comparaciones con el pasado son habituales.
 
-### B72-C25 — Formatos columnares
+### B72-C15 — Formatos columnares
 
 La pregunta es por qué guardar por columnas acelera tantas consultas analíticas y cuándo no conviene. Un formato columnar guarda juntos todos los valores de una misma columna. Como los valores contiguos se parecen entre sí, se comprimen muy bien, y una consulta que usa pocas columnas lee solo esas.
 
@@ -279,7 +279,7 @@ La idea central es leer menos. Si una tabla tiene diez columnas y tu consulta us
 
 Lo que cuesta es no generalizar: si necesitas leer filas completas de una en una, como en una aplicación que muestra una ficha, el formato por filas puede ser mejor. La clase profundiza lo visto en Parquet y se prolonga en Particionamiento y almacenamiento.
 
-### B72-C26 — Ingesta por lotes
+### B72-C16 — Ingesta por lotes
 
 Esta clase pregunta cómo traer datos periódicamente en bloques completos. La ingesta por lotes carga conjuntos de datos enteros a intervalos: cada noche, cada hora o cada semana. Es la forma más simple y más común de alimentar un sistema.
 
@@ -287,7 +287,7 @@ La idea central es que cada lote debe ser una unidad con identidad propia. Se sa
 
 Un ejemplo: un archivo diario de lecturas se carga en una tabla y se registra en una tabla de control. Cuesta diseñar el reintento: el error clásico es cargar un lote a medias y repetirlo sin limpiar. La clase conecta con ETL, que es su proceso base, y con Ingesta incremental, que resuelve el caso de volúmenes demasiado grandes para recargar todo.
 
-### B72-C27 — Ingesta incremental
+### B72-C17 — Ingesta incremental
 
 La pregunta es cómo traer solo lo nuevo en vez de volver a copiarlo todo. En una ingesta incremental el sistema recuerda hasta dónde llegó, con una marca de agua, y en la siguiente ejecución trae solo lo posterior a ella. Esa marca puede ser un identificador creciente o una fecha de modificación.
 
@@ -295,7 +295,7 @@ La idea central es ahorrar trabajo sin perder datos. Funciona bien cuando la fue
 
 Ejemplo comprobado: una fuente tiene diez registros. La primera carga trae los seis primeros. La segunda carga trae los tres siguientes, hasta el nueve. Una tercera ejecución sobre la misma fuente no trae nada nuevo. Cuesta el caso de los datos que llegan tarde. La clase conecta con Ingesta por lotes y con Datos históricos.
 
-### B72-C28 — Particionamiento y almacenamiento
+### B72-C18 — Particionamiento y almacenamiento
 
 Esta clase pregunta cómo repartir los datos en archivos y carpetas para que las consultas lean solo lo necesario. Particionar es dividir un conjunto grande según el valor de una columna, por ejemplo una carpeta por año y mes. Cuando una consulta filtra por esa columna, el motor ignora las demás carpetas.
 
@@ -303,7 +303,7 @@ La idea central es que la organización física afecta al coste. Una partición 
 
 Un ejemplo de cuentas: cinco años de datos diarios son mil ochocientas veinticinco carpetas si se particiona por día, algo excesivo para datos modestos. Por mes serían sesenta. Cuesta encontrar el punto medio. La clase conecta con Formatos columnares, porque ambas técnicas se combinan, y con Versionado de datasets.
 
-### B72-C29 — Contratos de datos
+### B72-C19 — Contratos de datos
 
 La pregunta es cómo ponemos por escrito lo que quien produce datos promete a quien los consume. Un contrato de datos es un acuerdo explícito sobre las columnas, sus tipos, su significado, su frecuencia de actualización y las reglas de calidad que se garantizan.
 
@@ -311,7 +311,7 @@ La idea central es que los cambios dejan de ser sorpresas. Si el productor decid
 
 Ejemplo: un contrato que dice que la columna de monto nunca es nula y siempre está en unidades de la moneda local. Lo difícil no es escribirlo, sino acordarlo entre personas y mantenerlo. La clase conecta con Tipos y esquemas, que forman su núcleo técnico, y con Pruebas de calidad, que lo vigilan automáticamente.
 
-### B72-C30 — Pruebas de calidad
+### B72-C20 — Pruebas de calidad
 
 Esta clase pregunta cómo se comprueba la calidad de los datos de forma automática y continua. Una prueba de calidad es una comprobación ejecutable sobre los datos: no hay duplicados en la clave, el porcentaje de nulos no supera un umbral, los totales de dos tablas coinciden.
 
@@ -319,7 +319,7 @@ La idea central es tratar los datos como se trata el código. Así como un progr
 
 Un ejemplo: contar filas totales, filas con valor y valores distintos de la clave, y comparar. Si hay seis filas pero solo cinco identificadores distintos, hay un duplicado. Cuesta elegir umbrales sensatos y evitar alertas que nadie lee. La clase conecta con Validación, que es su punto de partida, y con Datos faltantes y duplicados.
 
-### B72-C31 — Datos faltantes y duplicados
+### B72-C21 — Datos faltantes y duplicados
 
 La pregunta es qué hacemos con lo que falta y con lo que sobra. Un dato faltante es un valor ausente. Un duplicado es un registro que aparece más de una vez. Ambos distorsionan los resultados, a veces de forma sutil.
 
@@ -327,7 +327,7 @@ La idea central es que cada caso exige una decisión consciente y documentada. U
 
 Ejemplo comprobado: en seis lecturas con un duplicado, un vacío y un valor centinela de menos novecientos noventa y nueve, la media ingenua da un valor absurdo. Quitar el centinela y el vacío la corrige. Cuesta resistir el arreglo automático que esconde el problema. La clase conecta con Claves e integridad referencial y con Pruebas de calidad.
 
-### B72-C32 — Linaje y metadatos
+### B72-C22 — Linaje y metadatos
 
 Esta clase pregunta qué información sobre los datos conviene guardar además de los datos mismos. Los metadatos son datos sobre los datos: su origen, su fecha de creación, su esquema, su responsable, el script que los generó.
 
@@ -335,7 +335,7 @@ La idea central es ampliar el linaje de la clase inicial a todo el ciclo de vida
 
 Un ejemplo: guardar junto a cada resultado un pequeño archivo de texto con la huella de la entrada, la versión del programa y la fecha. Lo que cuesta es hacerlo automático, porque el registro manual se abandona. La clase conecta con Linaje y Catálogo, que consumen estos metadatos, y con Reproducción local y Colab.
 
-### B72-C33 — Versionado de datasets
+### B72-C23 — Versionado de datasets
 
 La pregunta es cómo versionar conjuntos de datos grandes, donde copiar todo cada vez sería inviable. Un dataset versionado tiene identificadores de versión, una lista de qué cambió y la posibilidad de recuperar cualquier estado anterior.
 
@@ -343,7 +343,7 @@ La idea central es separar el contenido de la referencia. En lugar de copiar los
 
 Ejemplo: una versión 1 con tres archivos y una versión 2 que reemplaza solo uno. La segunda versión reutiliza los otros dos. Cuesta decidir cuándo una modificación merece nueva versión. La clase profundiza el Versionado de la fase inicial y conecta con Particionamiento, porque los archivos de una partición son la unidad natural de cambio.
 
-### B72-C34 — Temporalidad bitemporal
+### B72-C24 — Temporalidad bitemporal
 
 Esta clase pregunta algo sutil: ¿a qué fecha nos referimos cuando hablamos de «cuándo»? Hay dos relojes. El tiempo de validez es cuándo el hecho fue cierto en el mundo. El tiempo de registro es cuándo lo supo el sistema. Un modelo bitemporal guarda ambos.
 
@@ -351,7 +351,7 @@ La idea central es poder responder dos preguntas distintas: «¿qué valía el p
 
 Ejemplo comprobado: un precio de 100 registrado en enero se corrige a 90 en marzo, con efecto retroactivo. Consultado con el conocimiento de febrero da 100; con el de abril da 90. Lo difícil es no confundir los dos relojes. La clase conecta con Datos históricos, de los que parte, y con Versionado.
 
-### B72-C35 — Licencias y minimización
+### B72-C25 — Licencias y minimización
 
 La pregunta es qué derecho tenemos a usar un dato y cuánto necesitamos realmente guardar. Una licencia dice qué usos permite un conjunto de datos: copiar, modificar, redistribuir, usar con fines comerciales. La minimización es el principio de recoger y conservar solo lo imprescindible para el propósito.
 
@@ -359,7 +359,7 @@ La idea central es que la utilidad técnica no da permiso. Que un archivo sea f�
 
 Un ejemplo de análisis: ante un conjunto con una columna de identificación personal que el estudio no necesita, la decisión correcta es no incorporarla. Cuesta que las licencias reales dependen de texto y jurisdicción, así que cada caso debe leerse en la fuente. La clase conecta con Catálogo, que registra la licencia, y con Linaje, que permite demostrar el origen.
 
-### B72-C36 — DuckDB y SQLite en bajo consumo
+### B72-C26 — DuckDB y SQLite en bajo consumo
 
 Esta clase pregunta cómo hacer análisis serio en un ordenador modesto. Tanto DuckDB como SQLite son motores que viven dentro de un programa y no necesitan servidor. SQLite está pensado para muchas escrituras pequeñas y fiables; DuckDB, para consultas analíticas sobre muchas filas.
 
@@ -367,7 +367,7 @@ La idea central es elegir la herramienta por el patrón de uso. Para guardar el 
 
 Un ejemplo de reflexión: un archivo de varios gigabytes puede consultarse sin cargarlo todo si el motor lee solo las columnas necesarias. Cuesta no sobredimensionar la solución. La clase conecta con DuckDB, de la fase inicial, y con Reproducción local y Colab.
 
-### B72-C37 — Reproducción local y Colab
+### B72-C27 — Reproducción local y Colab
 
 La pregunta final del bloque es cómo lograr que otra persona, en otra máquina, obtenga exactamente tus cifras. Reproducir es volver a ejecutar el proceso completo y llegar al mismo resultado. Colab es un entorno de cuadernos en la nube; un ordenador local es el otro extremo. Ambos se pueden usar, pero ninguno garantiza nada por sí solo.
 

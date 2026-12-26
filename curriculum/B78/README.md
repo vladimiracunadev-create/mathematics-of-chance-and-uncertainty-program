@@ -108,7 +108,7 @@ La segunda figura trata del tiempo. Muestra la validación con origen móvil, qu
 
 Fíjate en el aviso de la parte baja de la figura: barajar las filas al azar produce una fuga temporal. Es un error tan frecuente como silencioso. Al final del bloque, esta figura debería parecerte obvia.
 
-Una observación sobre la numeración de las clases. Las diez del núcleo avanzan de dos en dos (C01, C03, C05 y así hasta C19), mientras que las dieciocho de la profundización avanzan de una en una (C21 a C38). Es un detalle heredado de la forma en que se organizó el temario; no indica que falten clases ni que las impares estén vacías.
+Las clases se numeran de forma consecutiva, de C01 a C28, en el mismo orden en que se estudian.
 
 ## Las clases
 
@@ -116,33 +116,33 @@ Una observación sobre la numeración de las clases. Las diez del núcleo avanza
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
 | [B78-C01 — Redes neuronales](B78-C01.md) | 📝 ficha (por desarrollar) | B76, B77 |
-| [B78-C03 — Transformers](B78-C03.md) | 📝 ficha (por desarrollar) | B76, B77 |
-| [B78-C05 — Embeddings](B78-C05.md) | 📝 ficha (por desarrollar) | B76, B77 |
-| [B78-C07 — Series temporales](B78-C07.md) | 📝 ficha (por desarrollar) | B76, B77 |
-| [B78-C09 — AutoML](B78-C09.md) | 📝 ficha (por desarrollar) | B76, B77 |
-| [B78-C11 — Ensembles](B78-C11.md) | 📝 ficha (por desarrollar) | B76, B77 |
-| [B78-C13 — Transferencia](B78-C13.md) | 📝 ficha (por desarrollar) | B76, B77 |
-| [B78-C15 — Deriva](B78-C15.md) | 📝 ficha (por desarrollar) | B76, B77 |
-| [B78-C17 — Explicabilidad](B78-C17.md) | 📝 ficha (por desarrollar) | B76, B77 |
-| [B78-C19 — Costo computacional](B78-C19.md) | 📝 ficha (por desarrollar) | B76, B77 |
-| [B78-C21 — Perceptrón y redes multicapa](B78-C21.md) | 📝 ficha (por desarrollar) | B76, B77 |
-| [B78-C22 — Retropropagación y optimización](B78-C22.md) | 📝 ficha (por desarrollar) | B76, B77 |
-| [B78-C23 — Regularización en redes](B78-C23.md) | 📝 ficha (por desarrollar) | B76, B77 |
-| [B78-C24 — CNN y datos estructurados](B78-C24.md) | 📝 ficha (por desarrollar) | B76, B77 |
-| [B78-C25 — RNN y LSTM](B78-C25.md) | 📝 ficha (por desarrollar) | B76, B77 |
-| [B78-C26 — Atención y Transformers](B78-C26.md) | 📝 ficha (por desarrollar) | B76, B77 |
-| [B78-C27 — Embeddings y representación](B78-C27.md) | 📝 ficha (por desarrollar) | B76, B77 |
-| [B78-C28 — Modelos de series temporales](B78-C28.md) | 📝 ficha (por desarrollar) | B76, B77 |
-| [B78-C29 — ARIMA y baselines clásicos](B78-C29.md) | 📝 ficha (por desarrollar) | B76, B77 |
-| [B78-C30 — Estacionalidad y cambios de régimen](B78-C30.md) | 📝 ficha (por desarrollar) | B76, B77 |
-| [B78-C31 — Modelos probabilísticos de pronóstico](B78-C31.md) | 📝 ficha (por desarrollar) | B76, B77 |
-| [B78-C32 — Ensembles y stacking](B78-C32.md) | 📝 ficha (por desarrollar) | B76, B77 |
-| [B78-C33 — Transferencia y adaptación](B78-C33.md) | 📝 ficha (por desarrollar) | B76, B77 |
-| [B78-C34 — AutoML y selección honesta](B78-C34.md) | 📝 ficha (por desarrollar) | B76, B77 |
-| [B78-C35 — Incertidumbre epistémica y aleatoria](B78-C35.md) | 📝 ficha (por desarrollar) | B76, B77 |
-| [B78-C36 — Explicabilidad local y global](B78-C36.md) | 📝 ficha (por desarrollar) | B76, B77 |
-| [B78-C37 — Evaluación fuera de distribución](B78-C37.md) | 📝 ficha (por desarrollar) | B76, B77 |
-| [B78-C38 — Consumo computacional y reproducibilidad](B78-C38.md) | 📝 ficha (por desarrollar) | B76, B77 |
+| [B78-C02 — Transformers](B78-C02.md) | 📝 ficha (por desarrollar) | B76, B77 |
+| [B78-C03 — Embeddings](B78-C03.md) | 📝 ficha (por desarrollar) | B76, B77 |
+| [B78-C04 — Series temporales](B78-C04.md) | 📝 ficha (por desarrollar) | B76, B77 |
+| [B78-C05 — AutoML](B78-C05.md) | 📝 ficha (por desarrollar) | B76, B77 |
+| [B78-C06 — Ensembles](B78-C06.md) | 📝 ficha (por desarrollar) | B76, B77 |
+| [B78-C07 — Transferencia](B78-C07.md) | 📝 ficha (por desarrollar) | B76, B77 |
+| [B78-C08 — Deriva](B78-C08.md) | 📝 ficha (por desarrollar) | B76, B77 |
+| [B78-C09 — Explicabilidad](B78-C09.md) | 📝 ficha (por desarrollar) | B76, B77 |
+| [B78-C10 — Costo computacional](B78-C10.md) | 📝 ficha (por desarrollar) | B76, B77 |
+| [B78-C11 — Perceptrón y redes multicapa](B78-C11.md) | 📝 ficha (por desarrollar) | B76, B77 |
+| [B78-C12 — Retropropagación y optimización](B78-C12.md) | 📝 ficha (por desarrollar) | B76, B77 |
+| [B78-C13 — Regularización en redes](B78-C13.md) | 📝 ficha (por desarrollar) | B76, B77 |
+| [B78-C14 — CNN y datos estructurados](B78-C14.md) | 📝 ficha (por desarrollar) | B76, B77 |
+| [B78-C15 — RNN y LSTM](B78-C15.md) | 📝 ficha (por desarrollar) | B76, B77 |
+| [B78-C16 — Atención y Transformers](B78-C16.md) | 📝 ficha (por desarrollar) | B76, B77 |
+| [B78-C17 — Embeddings y representación](B78-C17.md) | 📝 ficha (por desarrollar) | B76, B77 |
+| [B78-C18 — Modelos de series temporales](B78-C18.md) | 📝 ficha (por desarrollar) | B76, B77 |
+| [B78-C19 — ARIMA y baselines clásicos](B78-C19.md) | 📝 ficha (por desarrollar) | B76, B77 |
+| [B78-C20 — Estacionalidad y cambios de régimen](B78-C20.md) | 📝 ficha (por desarrollar) | B76, B77 |
+| [B78-C21 — Modelos probabilísticos de pronóstico](B78-C21.md) | 📝 ficha (por desarrollar) | B76, B77 |
+| [B78-C22 — Ensembles y stacking](B78-C22.md) | 📝 ficha (por desarrollar) | B76, B77 |
+| [B78-C23 — Transferencia y adaptación](B78-C23.md) | 📝 ficha (por desarrollar) | B76, B77 |
+| [B78-C24 — AutoML y selección honesta](B78-C24.md) | 📝 ficha (por desarrollar) | B76, B77 |
+| [B78-C25 — Incertidumbre epistémica y aleatoria](B78-C25.md) | 📝 ficha (por desarrollar) | B76, B77 |
+| [B78-C26 — Explicabilidad local y global](B78-C26.md) | 📝 ficha (por desarrollar) | B76, B77 |
+| [B78-C27 — Evaluación fuera de distribución](B78-C27.md) | 📝 ficha (por desarrollar) | B76, B77 |
+| [B78-C28 — Consumo computacional y reproducibilidad](B78-C28.md) | 📝 ficha (por desarrollar) | B76, B77 |
 <!-- clases:fin -->
 
 ## Clase por clase
@@ -153,169 +153,169 @@ Cada ficha siguiente describe qué pregunta responde la clase, su idea central, 
 
 La pregunta de esta clase es sencilla: ¿cómo puede un montón de operaciones muy simples aprender una tarea complicada? La idea central es que una red neuronal es una cadena de capas. Cada capa toma números, los multiplica por pesos, los suma y pasa el resultado por una función no lineal. Una sola neurona hace poca cosa, pero muchas neuronas organizadas en capas pueden aproximar relaciones muy variadas entre entradas y salidas.
 
-Un ejemplo breve: para decidir si un correo ficticio es spam, la entrada puede ser una lista de números que cuentan palabras. La red las combina capa a capa y devuelve un número entre cero y uno, que se lee como probabilidad de spam. Lo que suele costar es la intuición de por qué hace falta la no linealidad. Sin ella, apilar capas equivale a una sola capa y no se gana expresividad. Otra dificultad es aceptar que la red es solo una función con muchos parámetros, no un cerebro. La clase conecta con B76, donde se entrenaban modelos más simples, y abre la puerta a C21, C22 y C23, que desmenuzan cómo se construye, se entrena y se frena una red.
+Un ejemplo breve: para decidir si un correo ficticio es spam, la entrada puede ser una lista de números que cuentan palabras. La red las combina capa a capa y devuelve un número entre cero y uno, que se lee como probabilidad de spam. Lo que suele costar es la intuición de por qué hace falta la no linealidad. Sin ella, apilar capas equivale a una sola capa y no se gana expresividad. Otra dificultad es aceptar que la red es solo una función con muchos parámetros, no un cerebro. La clase conecta con B76, donde se entrenaban modelos más simples, y abre la puerta a C11, C12 y C13, que desmenuzan cómo se construye, se entrena y se frena una red.
 
-### B78-C03 — Transformers
+### B78-C02 — Transformers
 
 ¿Cómo se procesa una secuencia, como una frase, sin leerla palabra por palabra en orden? Los Transformers responden con la atención: cada elemento de la secuencia mira a todos los demás y decide cuánto peso darle a cada uno. En lugar de arrastrar una memoria paso a paso, el modelo compara directamente todos los pares de posiciones.
 
-Piensa en la frase «el perro que vimos ayer ladraba». Para entender «ladraba», el modelo debe mirar «perro», aunque estén separadas por varias palabras. La atención reparte pesos que suman uno y mezcla la información según esos pesos. Lo que suele costar es el vocabulario: consultas, claves y valores suenan abstractos hasta que se ve un cálculo pequeño. También cuesta entender que la atención compara todos los pares y que su costo crece rápido con la longitud de la secuencia. La clase se conecta con C25 (RNN y LSTM, a quienes los Transformers sustituyeron en muchos usos), con C26 (la versión detallada) y con C19, donde se pone precio a ese cómputo.
+Piensa en la frase «el perro que vimos ayer ladraba». Para entender «ladraba», el modelo debe mirar «perro», aunque estén separadas por varias palabras. La atención reparte pesos que suman uno y mezcla la información según esos pesos. Lo que suele costar es el vocabulario: consultas, claves y valores suenan abstractos hasta que se ve un cálculo pequeño. También cuesta entender que la atención compara todos los pares y que su costo crece rápido con la longitud de la secuencia. La clase se conecta con C15 (RNN y LSTM, a quienes los Transformers sustituyeron en muchos usos), con C16 (la versión detallada) y con C10, donde se pone precio a ese cómputo.
 
-### B78-C05 — Embeddings
+### B78-C03 — Embeddings
 
 ¿Cómo se convierte algo que no es un número, como una palabra, un producto o un usuario, en números que un modelo pueda usar? Un embedding es la respuesta: un vector, es decir, una lista corta de números, que representa a ese objeto de modo que los objetos parecidos queden cerca entre sí.
 
-Imagina tres palabras con vectores de tres números: «rey», «reina» y «mesa». Si «rey» y «reina» tienen vectores parecidos y «mesa» uno distinto, medir el ángulo entre vectores revela esa cercanía. Lo que suele costar es entender que las dimensiones no tienen un significado legible y que la cercanía depende del modelo y de los datos con que se entrenó. Además, un embedding puede heredar los sesgos del texto del que aprendió. La clase se conecta con C03, porque los Transformers trabajan sobre embeddings, con C13 (la transferencia reutiliza representaciones) y con C27, que profundiza en cómo se aprenden y se usan.
+Imagina tres palabras con vectores de tres números: «rey», «reina» y «mesa». Si «rey» y «reina» tienen vectores parecidos y «mesa» uno distinto, medir el ángulo entre vectores revela esa cercanía. Lo que suele costar es entender que las dimensiones no tienen un significado legible y que la cercanía depende del modelo y de los datos con que se entrenó. Además, un embedding puede heredar los sesgos del texto del que aprendió. La clase se conecta con C02, porque los Transformers trabajan sobre embeddings, con C07 (la transferencia reutiliza representaciones) y con C17, que profundiza en cómo se aprenden y se usan.
 
-### B78-C07 — Series temporales
+### B78-C04 — Series temporales
 
 ¿Qué cambia cuando los datos vienen ordenados en el tiempo? Todo. Una serie temporal es una lista de valores medidos a intervalos regulares, como la demanda diaria de un producto o el consumo mensual de energía. Su idea central es que el valor de hoy suele depender de los de ayer, y eso obliga a modelar la dependencia en el tiempo y a validar sin mezclar pasado y futuro.
 
-Un ejemplo breve: si las ventas ficticias suben cada diciembre, un modelo que ignore la estacionalidad fallará siempre en esa época. Lo que suele costar es abandonar el hábito de barajar los datos y aceptar que menos datos útiles hay de lo que parece, porque los valores vecinos se parecen demasiado. La clase abre el trabajo de C28 a C31 y se conecta con la figura de validación con origen móvil, con C15 (cuando el mundo cambia, la serie deriva) y con B77, donde se aprendió a evaluar con honestidad.
+Un ejemplo breve: si las ventas ficticias suben cada diciembre, un modelo que ignore la estacionalidad fallará siempre en esa época. Lo que suele costar es abandonar el hábito de barajar los datos y aceptar que menos datos útiles hay de lo que parece, porque los valores vecinos se parecen demasiado. La clase abre el trabajo de C18 a C21 y se conecta con la figura de validación con origen móvil, con C08 (cuando el mundo cambia, la serie deriva) y con B77, donde se aprendió a evaluar con honestidad.
 
-### B78-C09 — AutoML
+### B78-C05 — AutoML
 
 ¿Puede una máquina elegir el modelo por ti? AutoML es el conjunto de herramientas que automatizan decisiones repetitivas: probar muchos modelos, ajustar sus hiperparámetros y encadenar pasos de preparación. Su idea central es tratar la búsqueda de un buen modelo como un problema de optimización más.
 
-Un ejemplo breve: una herramienta prueba cien combinaciones y se queda con la que mejor puntúa en validación. El peligro está justo ahí. Si pruebas cien veces y eliges la mejor, parte de su buen resultado es suerte, y ese número ya no sirve como estimación honesta. Lo que suele costar es entender que automatizar la búsqueda no automatiza el juicio sobre qué se evalúa ni cómo. La clase se conecta con C11 y C32 (los ensembles suelen ser parte de lo que AutoML produce), con C34, que trata la selección honesta, y con B77, cuya disciplina de evaluación es indispensable aquí.
+Un ejemplo breve: una herramienta prueba cien combinaciones y se queda con la que mejor puntúa en validación. El peligro está justo ahí. Si pruebas cien veces y eliges la mejor, parte de su buen resultado es suerte, y ese número ya no sirve como estimación honesta. Lo que suele costar es entender que automatizar la búsqueda no automatiza el juicio sobre qué se evalúa ni cómo. La clase se conecta con C06 y C22 (los ensembles suelen ser parte de lo que AutoML produce), con C24, que trata la selección honesta, y con B77, cuya disciplina de evaluación es indispensable aquí.
 
-### B78-C11 — Ensembles
+### B78-C06 — Ensembles
 
 ¿Por qué suele ser mejor consultar a varios modelos que a uno solo? Un ensemble combina las predicciones de varios modelos. La idea central es que, si los errores de los modelos no son idénticos, al promediarlos algunos errores se compensan con otros. Es la sabiduría de la multitud aplicada al aprendizaje automático.
 
-Un ejemplo breve: tres modelos predicen el mismo número y cada uno se equivoca en una dirección distinta; su promedio cae más cerca de la verdad que cada uno por separado. Lo que suele costar es captar que la ganancia depende de la diversidad: promediar tres copias del mismo modelo no aporta nada. Además, un ensemble es más caro de entrenar y de explicar. La clase se conecta con C32, que añade el stacking, con C09 y C34 (AutoML) y con C35, porque el desacuerdo entre modelos es una señal de incertidumbre.
+Un ejemplo breve: tres modelos predicen el mismo número y cada uno se equivoca en una dirección distinta; su promedio cae más cerca de la verdad que cada uno por separado. Lo que suele costar es captar que la ganancia depende de la diversidad: promediar tres copias del mismo modelo no aporta nada. Además, un ensemble es más caro de entrenar y de explicar. La clase se conecta con C22, que añade el stacking, con C05 y C24 (AutoML) y con C25, porque el desacuerdo entre modelos es una señal de incertidumbre.
 
-### B78-C13 — Transferencia
+### B78-C07 — Transferencia
 
 ¿Hace falta empezar desde cero cada vez? La transferencia responde que no. Se parte de un modelo ya entrenado en una tarea amplia y se adapta a una tarea nueva con pocos datos. La idea central es que lo aprendido, por ejemplo cómo reconocer bordes o cómo se estructura el lenguaje, es útil en muchos problemas.
 
-Un ejemplo breve: un modelo que aprendió a leer texto general se ajusta con unos cientos de ejemplos ficticios para clasificar reclamaciones. Lo que suele costar es saber cuándo la transferencia ayuda y cuándo estorba. Si la tarea nueva es muy distinta de la original, lo heredado puede perjudicar, y además se hereda cualquier sesgo del modelo de partida. La clase se conecta con C05 y C27 (representaciones), con C33 (la versión detallada) y con C37, porque comprobar que una transferencia funciona exige evaluar fuera de la distribución original.
+Un ejemplo breve: un modelo que aprendió a leer texto general se ajusta con unos cientos de ejemplos ficticios para clasificar reclamaciones. Lo que suele costar es saber cuándo la transferencia ayuda y cuándo estorba. Si la tarea nueva es muy distinta de la original, lo heredado puede perjudicar, y además se hereda cualquier sesgo del modelo de partida. La clase se conecta con C03 y C17 (representaciones), con C23 (la versión detallada) y con C27, porque comprobar que una transferencia funciona exige evaluar fuera de la distribución original.
 
-### B78-C15 — Deriva
+### B78-C08 — Deriva
 
 ¿Qué pasa cuando el mundo cambia después de entrenar el modelo? La deriva es la pérdida de validez de un modelo porque los datos nuevos ya no se parecen a los de entrenamiento. Su idea central es que un modelo aprende un instante del mundo, y el mundo sigue moviéndose.
 
-Un ejemplo breve: un modelo de demanda entrenado antes de que un competidor abriera tienda empieza a equivocarse después. Existen varios tipos de deriva: puede cambiar la distribución de las entradas, la relación entre entradas y salida o la frecuencia de las clases. Lo que suele costar es detectarla a tiempo, porque la métrica real de acierto suele llegar con retraso. La clase se conecta con C30 (los cambios de régimen en series), con C37 (evaluación fuera de distribución) y con C38, porque vigilar y reentrenar cuesta recursos.
+Un ejemplo breve: un modelo de demanda entrenado antes de que un competidor abriera tienda empieza a equivocarse después. Existen varios tipos de deriva: puede cambiar la distribución de las entradas, la relación entre entradas y salida o la frecuencia de las clases. Lo que suele costar es detectarla a tiempo, porque la métrica real de acierto suele llegar con retraso. La clase se conecta con C20 (los cambios de régimen en series), con C27 (evaluación fuera de distribución) y con C28, porque vigilar y reentrenar cuesta recursos.
 
-### B78-C17 — Explicabilidad
+### B78-C09 — Explicabilidad
 
 ¿Por qué el modelo dijo lo que dijo? La explicabilidad reúne métodos para entender, aunque sea de forma parcial, qué factores influyen en una predicción. Su idea central es que una explicación es una herramienta con límites, no una verdad absoluta sobre el interior del modelo.
 
-Un ejemplo breve: para un modelo ficticio de riesgo de abandono, se mide cuánto empeora el error al desordenar una variable a la vez; la que más lo empeora es la más usada. Lo que suele costar es distinguir entre explicar el modelo y explicar el mundo: que una variable pese mucho en el modelo no prueba que cause el resultado. La clase se conecta con C36, que distingue lo local de lo global, con C35 (la incertidumbre también debe comunicarse) y con B77, donde se aprendió a no sobreinterpretar métricas.
+Un ejemplo breve: para un modelo ficticio de riesgo de abandono, se mide cuánto empeora el error al desordenar una variable a la vez; la que más lo empeora es la más usada. Lo que suele costar es distinguir entre explicar el modelo y explicar el mundo: que una variable pese mucho en el modelo no prueba que cause el resultado. La clase se conecta con C26, que distingue lo local de lo global, con C25 (la incertidumbre también debe comunicarse) y con B77, donde se aprendió a no sobreinterpretar métricas.
 
-### B78-C19 — Costo computacional
+### B78-C10 — Costo computacional
 
 ¿Cuánto cuesta realmente un modelo? Esta clase pone números a algo que a menudo se oculta: el tiempo de entrenamiento, la memoria, la energía, el dinero y el esfuerzo de mantenimiento. Su idea central es que el rendimiento y el costo deben mirarse juntos, porque una mejora minúscula que cuesta cien veces más rara vez compensa.
 
-Un ejemplo breve: un modelo pequeño que acierta casi tanto como uno enorme puede ser la mejor elección si se usa millones de veces al día. Lo que suele costar es estimar bien, porque el costo de entrenar y el de usar el modelo son cosas distintas, y ambos dependen del hardware y de la implementación. La clase se conecta con C03 (la atención es cara), con C09 (AutoML multiplica el cómputo) y con C38, que añade la reproducibilidad.
+Un ejemplo breve: un modelo pequeño que acierta casi tanto como uno enorme puede ser la mejor elección si se usa millones de veces al día. Lo que suele costar es estimar bien, porque el costo de entrenar y el de usar el modelo son cosas distintas, y ambos dependen del hardware y de la implementación. La clase se conecta con C02 (la atención es cara), con C05 (AutoML multiplica el cómputo) y con C28, que añade la reproducibilidad.
 
-### B78-C21 — Perceptrón y redes multicapa
+### B78-C11 — Perceptrón y redes multicapa
 
 ¿Cuál es el ladrillo más pequeño de una red? El perceptrón: una neurona que suma sus entradas multiplicadas por pesos, añade un sesgo y decide. Su idea central es que una sola neurona traza una frontera recta, de modo que solo separa bien lo que se puede separar con una línea.
 
-El ejemplo clásico es la función «o exclusivo», que ninguna neurona sola resuelve y que dos capas sí. Apilar capas con no linealidades permite curvar la frontera. Lo que suele costar es ver por qué la no linealidad es imprescindible y cómo se cuentan los parámetros de una red: cada capa suma sus pesos y sus sesgos. La clase retoma C01 con más detalle y prepara C22, donde se explica cómo se ajustan esos pesos.
+El ejemplo clásico es la función «o exclusivo», que ninguna neurona sola resuelve y que dos capas sí. Apilar capas con no linealidades permite curvar la frontera. Lo que suele costar es ver por qué la no linealidad es imprescindible y cómo se cuentan los parámetros de una red: cada capa suma sus pesos y sus sesgos. La clase retoma C01 con más detalle y prepara C12, donde se explica cómo se ajustan esos pesos.
 
-### B78-C22 — Retropropagación y optimización
+### B78-C12 — Retropropagación y optimización
 
 ¿Cómo se sabe cuánto mover cada peso de una red con millones de ellos? La retropropagación usa la regla de la cadena para calcular, desde el error final hacia atrás, cuánto contribuye cada peso a ese error. La optimización usa esa información para dar pasos pequeños que reduzcan la pérdida.
 
-En la figura de la red diminuta se ve el mecanismo: el error de la salida se reparte entre los pesos y cada peso se corrige un poco. Lo que suele costar es la regla de la cadena y, sobre todo, la elección de la tasa de aprendizaje: si es muy grande, el modelo salta sin converger; si es muy pequeña, tarda una eternidad. La clase sigue a C21 y se conecta con C23, porque conviene frenar el ajuste antes de que memorice.
+En la figura de la red diminuta se ve el mecanismo: el error de la salida se reparte entre los pesos y cada peso se corrige un poco. Lo que suele costar es la regla de la cadena y, sobre todo, la elección de la tasa de aprendizaje: si es muy grande, el modelo salta sin converger; si es muy pequeña, tarda una eternidad. La clase sigue a C11 y se conecta con C13, porque conviene frenar el ajuste antes de que memorice.
 
-### B78-C23 — Regularización en redes
+### B78-C13 — Regularización en redes
 
 ¿Cómo se evita que una red memorice en lugar de aprender? Una red con muchos parámetros puede ajustar hasta el ruido del entrenamiento. La regularización agrupa las técnicas que lo impiden: penalizar pesos grandes, apagar neuronas al azar durante el entrenamiento, parar antes de tiempo o ampliar los datos.
 
-Un ejemplo breve: si la pérdida de entrenamiento baja sin parar mientras la de validación empieza a subir, el modelo ha comenzado a memorizar y conviene detenerse. Lo que suele costar es interpretar bien esas dos curvas y aceptar que un poco menos de ajuste en el entrenamiento suele dar más acierto fuera de él. La clase se conecta con C22, con B77 (la lógica de validar) y con C35, porque regularizar también cambia la incertidumbre del modelo.
+Un ejemplo breve: si la pérdida de entrenamiento baja sin parar mientras la de validación empieza a subir, el modelo ha comenzado a memorizar y conviene detenerse. Lo que suele costar es interpretar bien esas dos curvas y aceptar que un poco menos de ajuste en el entrenamiento suele dar más acierto fuera de él. La clase se conecta con C12, con B77 (la lógica de validar) y con C25, porque regularizar también cambia la incertidumbre del modelo.
 
-### B78-C24 — CNN y datos estructurados
+### B78-C14 — CNN y datos estructurados
 
 ¿Cómo aprovecha una red la estructura espacial de los datos, como los píxeles de una imagen? Una red convolucional desliza un filtro pequeño por toda la entrada y reutiliza los mismos pesos en cada posición. La idea central es que un patrón útil, como un borde, lo es en cualquier lugar de la imagen.
 
-Reutilizar pesos ahorra muchísimos parámetros. Un filtro de tres por tres sobre una imagen en gris, con ocho filtros, necesita solo ochenta parámetros, mientras que conectar cada píxel con cada salida de la misma forma exigiría millones. Lo que suele costar es visualizar qué hace un filtro y recordar que la idea sirve también para datos estructurados, como una rejilla de sensores. La clase se conecta con C21 y con C27, porque las capas convolucionales producen representaciones.
+Reutilizar pesos ahorra muchísimos parámetros. Un filtro de tres por tres sobre una imagen en gris, con ocho filtros, necesita solo ochenta parámetros, mientras que conectar cada píxel con cada salida de la misma forma exigiría millones. Lo que suele costar es visualizar qué hace un filtro y recordar que la idea sirve también para datos estructurados, como una rejilla de sensores. La clase se conecta con C11 y con C17, porque las capas convolucionales producen representaciones.
 
-### B78-C25 — RNN y LSTM
+### B78-C15 — RNN y LSTM
 
 ¿Cómo recuerda una red lo que vio antes? Una red recurrente procesa una secuencia paso a paso y arrastra un estado interno que resume lo leído hasta ahora. La LSTM añade compuertas que deciden qué conservar, qué olvidar y qué mostrar, para evitar que la memoria se desvanezca en secuencias largas.
 
-Un ejemplo breve: al predecir la siguiente palabra, la red mantiene un resumen de la frase hasta ese punto. Lo que suele costar es comprender el problema del gradiente que se desvanece, que dificulta aprender dependencias lejanas, y por qué las compuertas ayudan. La clase se conecta con C22, porque ahí se explica ese gradiente, con C26, donde la atención ofrece otra solución, y con C28, que aplica estas ideas a series.
+Un ejemplo breve: al predecir la siguiente palabra, la red mantiene un resumen de la frase hasta ese punto. Lo que suele costar es comprender el problema del gradiente que se desvanece, que dificulta aprender dependencias lejanas, y por qué las compuertas ayudan. La clase se conecta con C12, porque ahí se explica ese gradiente, con C16, donde la atención ofrece otra solución, y con C18, que aplica estas ideas a series.
 
-### B78-C26 — Atención y Transformers
+### B78-C16 — Atención y Transformers
 
 ¿Cómo se calcula exactamente la atención? Esta clase detalla el mecanismo con un ejemplo numérico. Cada posición produce una consulta, una clave y un valor. Se comparan consultas con claves mediante un producto escalar, se divide por la raíz de la dimensión, se pasa por softmax para obtener pesos que suman uno y se mezclan los valores con esos pesos.
 
-La figura mental es la de una búsqueda: la consulta pregunta, las claves responden «yo trato de esto» y los valores aportan el contenido. Un Transformer apila muchas capas de atención y añade información de posición, porque la atención por sí sola no sabe en qué orden aparecen las palabras. Lo que suele costar es el álgebra de matrices y la idea de varias cabezas de atención que miran cosas distintas. La clase profundiza en C03, usa las representaciones de C27 y cobra su peso en C19 por el costo cuadrático.
+La figura mental es la de una búsqueda: la consulta pregunta, las claves responden «yo trato de esto» y los valores aportan el contenido. Un Transformer apila muchas capas de atención y añade información de posición, porque la atención por sí sola no sabe en qué orden aparecen las palabras. Lo que suele costar es el álgebra de matrices y la idea de varias cabezas de atención que miran cosas distintas. La clase profundiza en C02, usa las representaciones de C17 y cobra su peso en C10 por el costo cuadrático.
 
-### B78-C27 — Embeddings y representación
+### B78-C17 — Embeddings y representación
 
 ¿Qué hace buena a una representación? Esta clase estudia cómo se aprenden los embeddings, cómo se mide la similitud entre ellos con el coseno y cómo se usan para buscar, agrupar o clasificar. La idea central es que una buena representación hace fácil la tarea que viene después.
 
-Un ejemplo breve: con vectores de tres números, «rey» y «reina» pueden tener un coseno cercano a uno y «rey» y «mesa» uno bajo. Lo que suele costar es resistir la tentación de leer significados en cada dimensión y recordar que las distancias dependen de cómo se entrenó el modelo. También es importante detectar sesgos que la representación hereda de los datos. La clase profundiza en C05 y alimenta a C33, porque la transferencia reutiliza representaciones.
+Un ejemplo breve: con vectores de tres números, «rey» y «reina» pueden tener un coseno cercano a uno y «rey» y «mesa» uno bajo. Lo que suele costar es resistir la tentación de leer significados en cada dimensión y recordar que las distancias dependen de cómo se entrenó el modelo. También es importante detectar sesgos que la representación hereda de los datos. La clase profundiza en C03 y alimenta a C23, porque la transferencia reutiliza representaciones.
 
-### B78-C28 — Modelos de series temporales
+### B78-C18 — Modelos de series temporales
 
 ¿Qué familias de modelos existen para pronosticar? Esta clase ordena el panorama: modelos clásicos basados en la dependencia con el pasado, modelos de aprendizaje automático con variables de rezagos y modelos profundos como las redes recurrentes y los Transformers. La idea central es que ningún enfoque gana siempre y que la comparación honesta empieza por una línea base.
 
-Un ejemplo breve: pronosticar la demanda de mañana con el valor de ayer o con el de hace una semana. Lo que suele costar es construir las variables de rezago sin filtrar información del futuro y elegir un horizonte de pronóstico razonable. La clase se conecta con C07, con C29 (los modelos clásicos que sirven de referencia) y con C25, que aporta las redes recurrentes.
+Un ejemplo breve: pronosticar la demanda de mañana con el valor de ayer o con el de hace una semana. Lo que suele costar es construir las variables de rezago sin filtrar información del futuro y elegir un horizonte de pronóstico razonable. La clase se conecta con C04, con C19 (los modelos clásicos que sirven de referencia) y con C15, que aporta las redes recurrentes.
 
-### B78-C29 — ARIMA y baselines clásicos
+### B78-C19 — ARIMA y baselines clásicos
 
 ¿Contra qué se compara un modelo de series temporales? Contra líneas base clásicas. Entre ellas están el pronóstico ingenuo, que repite el último valor, y el estacional ingenuo, que repite el valor del mismo momento del ciclo anterior. ARIMA es una familia de modelos que combina la dependencia con valores pasados, la diferenciación para quitar tendencias y la dependencia con errores pasados.
 
-Un ejemplo breve: si una serie con ciclo de cuatro pasos repite 10, 12, 14, 11, el pronóstico estacional ingenuo acierta casi perfectamente y gana a modelos sofisticados. Lo que suele costar es la notación de los órdenes y la idea de diferenciar. La clase se conecta con C28, con C30 y con C32, porque los baselines también entran en los ensembles.
+Un ejemplo breve: si una serie con ciclo de cuatro pasos repite 10, 12, 14, 11, el pronóstico estacional ingenuo acierta casi perfectamente y gana a modelos sofisticados. Lo que suele costar es la notación de los órdenes y la idea de diferenciar. La clase se conecta con C18, con C20 y con C22, porque los baselines también entran en los ensembles.
 
-### B78-C30 — Estacionalidad y cambios de régimen
+### B78-C20 — Estacionalidad y cambios de régimen
 
 ¿Qué hacer cuando la serie tiene ciclos y, de pronto, cambia de comportamiento? La estacionalidad es un patrón que se repite con período fijo, como la semana o el año. Un cambio de régimen es un salto estructural tras el cual la serie sigue otras reglas. La idea central es separar lo que se repite de lo que cambió para siempre.
 
-Un ejemplo breve: unas ventas ficticias que suben cada diciembre muestran estacionalidad; si además un cambio de precios las desplaza a un nivel nuevo, hay un cambio de régimen. Lo que suele costar es distinguir un atípico aislado de un cambio duradero. La clase se conecta con C15 (la deriva general), con C29 y con C31, porque la incertidumbre del pronóstico se agranda tras un cambio.
+Un ejemplo breve: unas ventas ficticias que suben cada diciembre muestran estacionalidad; si además un cambio de precios las desplaza a un nivel nuevo, hay un cambio de régimen. Lo que suele costar es distinguir un atípico aislado de un cambio duradero. La clase se conecta con C08 (la deriva general), con C19 y con C21, porque la incertidumbre del pronóstico se agranda tras un cambio.
 
-### B78-C31 — Modelos probabilísticos de pronóstico
+### B78-C21 — Modelos probabilísticos de pronóstico
 
 ¿Cómo se expresa que un pronóstico es incierto? En vez de dar un solo número, un pronóstico probabilístico da una distribución, o al menos intervalos y cuantiles. Se evalúa con medidas como la pérdida de cuantil y la cobertura de los intervalos, que dicen si los intervalos del noventa por ciento contienen de verdad al noventa por ciento de los casos.
 
-Un ejemplo breve: si un intervalo del ochenta por ciento contiene la realidad solo cinco veces de diez, está demasiado estrecho y es engañoso. Lo que suele costar es entender qué significa estar calibrado y por qué un solo número oculta información valiosa. La clase se conecta con C28 y C30, con C35, que distingue tipos de incertidumbre, y con C37, porque los intervalos suelen romperse fuera de la distribución.
+Un ejemplo breve: si un intervalo del ochenta por ciento contiene la realidad solo cinco veces de diez, está demasiado estrecho y es engañoso. Lo que suele costar es entender qué significa estar calibrado y por qué un solo número oculta información valiosa. La clase se conecta con C18 y C20, con C25, que distingue tipos de incertidumbre, y con C27, porque los intervalos suelen romperse fuera de la distribución.
 
-### B78-C32 — Ensembles y stacking
+### B78-C22 — Ensembles y stacking
 
 ¿Cómo se combinan modelos de forma más inteligente que un simple promedio? Esta clase trata el bagging, que promedia modelos entrenados con muestras distintas, el boosting, que entrena modelos en secuencia corrigiendo errores, y el stacking, donde un modelo final aprende a combinar las salidas de otros.
 
-Un ejemplo breve: dos modelos que se equivocan en direcciones opuestas dan, al promediarse, un error menor que cualquiera de los dos. El riesgo del stacking es la fuga: si el modelo final se entrena con predicciones que los modelos base hicieron sobre sus propios datos de entrenamiento, el resultado es optimista. Por eso se usan predicciones fuera de muestra. La clase profundiza en C11 y se conecta con C34 y con C38, porque un ensemble cuesta más de reproducir.
+Un ejemplo breve: dos modelos que se equivocan en direcciones opuestas dan, al promediarse, un error menor que cualquiera de los dos. El riesgo del stacking es la fuga: si el modelo final se entrena con predicciones que los modelos base hicieron sobre sus propios datos de entrenamiento, el resultado es optimista. Por eso se usan predicciones fuera de muestra. La clase profundiza en C06 y se conecta con C24 y con C28, porque un ensemble cuesta más de reproducir.
 
-### B78-C33 — Transferencia y adaptación
+### B78-C23 — Transferencia y adaptación
 
 ¿Cómo se adapta con cuidado un modelo preentrenado? Esta clase estudia el ajuste fino, que reentrena parte o todo el modelo con datos de la tarea nueva, y alternativas más ligeras que congelan casi todo y entrenan solo una cabeza pequeña. También trata la adaptación de dominio, cuando la tarea es la misma pero los datos cambian.
 
-Un ejemplo breve: congelar las capas que detectan bordes y reentrenar solo la capa final con pocas imágenes ficticias. Lo que suele costar es decidir cuánto reentrenar sin olvidar lo aprendido y comprobar con datos separados que el cambio realmente ayudó. La clase profundiza en C13, usa las ideas de C27 y se conecta con C37, que evalúa la robustez tras adaptar.
+Un ejemplo breve: congelar las capas que detectan bordes y reentrenar solo la capa final con pocas imágenes ficticias. Lo que suele costar es decidir cuánto reentrenar sin olvidar lo aprendido y comprobar con datos separados que el cambio realmente ayudó. La clase profundiza en C07, usa las ideas de C17 y se conecta con C27, que evalúa la robustez tras adaptar.
 
-### B78-C34 — AutoML y selección honesta
+### B78-C24 — AutoML y selección honesta
 
 ¿Cómo se usa AutoML sin engañarse? La clase se centra en la disciplina de evaluación. Si se prueban muchas configuraciones, el mejor resultado de validación está inflado por el azar de la selección. La idea central es reservar datos que nadie toque durante la búsqueda y mirarlos una sola vez, al final, o usar validación anidada.
 
-Un ejemplo breve: entre cien modelos que en realidad valen lo mismo, el que quedó primero parece bueno solo porque tuvo suerte en la validación. Lo que suele costar es aceptar que la propia búsqueda es una fuente de sobreajuste y registrar cuántas configuraciones se probaron. La clase profundiza en C09, usa lo aprendido en B77 y se conecta con C38, porque probar muchas veces cuesta cómputo.
+Un ejemplo breve: entre cien modelos que en realidad valen lo mismo, el que quedó primero parece bueno solo porque tuvo suerte en la validación. Lo que suele costar es aceptar que la propia búsqueda es una fuente de sobreajuste y registrar cuántas configuraciones se probaron. La clase profundiza en C05, usa lo aprendido en B77 y se conecta con C28, porque probar muchas veces cuesta cómputo.
 
-### B78-C35 — Incertidumbre epistémica y aleatoria
+### B78-C25 — Incertidumbre epistémica y aleatoria
 
 ¿De dónde viene la duda de un modelo? Hay dos fuentes. La incertidumbre aleatoria es el ruido inherente del fenómeno: aunque supieras todo del modelo, el resultado seguiría variando, como en el lanzamiento de un dado justo. La incertidumbre epistémica es la que nace de saber poco: pocos datos o un modelo mal especificado. Esta última se puede reducir con más información; la primera, no.
 
-Un ejemplo breve: pronosticar el siguiente número de un sorteo justo tiene incertidumbre aleatoria irreducible, y ningún modelo, por grande que sea, la elimina. Lo que suele costar es que, en la práctica, ambas se mezclan y no siempre se pueden separar con limpieza. La clase se conecta con C31, con C23 y con C37, porque fuera de la distribución la duda epistémica debería crecer.
+Un ejemplo breve: pronosticar el siguiente número de un sorteo justo tiene incertidumbre aleatoria irreducible, y ningún modelo, por grande que sea, la elimina. Lo que suele costar es que, en la práctica, ambas se mezclan y no siempre se pueden separar con limpieza. La clase se conecta con C21, con C13 y con C27, porque fuera de la distribución la duda epistémica debería crecer.
 
-### B78-C36 — Explicabilidad local y global
+### B78-C26 — Explicabilidad local y global
 
 ¿Se explica una predicción o el modelo entero? Una explicación local intenta decir por qué el modelo dio esta respuesta para este caso. Una explicación global resume qué variables importan en general y cómo influyen. Entre las herramientas están la importancia por permutación, los gráficos de dependencia parcial y las atribuciones por variable.
 
-Un ejemplo breve: una variable puede ser decisiva en un caso individual y casi irrelevante en promedio. Lo que suele costar es la tentación de leer causas donde solo hay correlaciones, y el hecho de que variables muy correlacionadas se reparten la importancia de forma engañosa. La clase profundiza en C17 y se conecta con C35 y con C37.
+Un ejemplo breve: una variable puede ser decisiva en un caso individual y casi irrelevante en promedio. Lo que suele costar es la tentación de leer causas donde solo hay correlaciones, y el hecho de que variables muy correlacionadas se reparten la importancia de forma engañosa. La clase profundiza en C09 y se conecta con C25 y con C27.
 
-### B78-C37 — Evaluación fuera de distribución
+### B78-C27 — Evaluación fuera de distribución
 
 ¿Qué pasa cuando el modelo ve algo distinto de lo que vio al entrenar? La evaluación fuera de distribución prueba el modelo con datos que difieren a propósito de los de entrenamiento: otra época, otra región, otro tipo de sensor. La idea central es que el acierto en datos parecidos no garantiza el acierto en datos distintos.
 
-Un ejemplo breve: un modelo entrenado con datos de verano se prueba con datos de invierno. Lo que suele costar es construir una prueba que sea distinta de verdad, sin ser absurda, y resistir la tentación de reportar solo la métrica favorable. La clase se conecta con C15, con C33 y con C31, porque los intervalos y la calibración se degradan en estas condiciones.
+Un ejemplo breve: un modelo entrenado con datos de verano se prueba con datos de invierno. Lo que suele costar es construir una prueba que sea distinta de verdad, sin ser absurda, y resistir la tentación de reportar solo la métrica favorable. La clase se conecta con C08, con C23 y con C21, porque los intervalos y la calibración se degradan en estas condiciones.
 
-### B78-C38 — Consumo computacional y reproducibilidad
+### B78-C28 — Consumo computacional y reproducibilidad
 
 ¿Se puede repetir lo que se hizo, y a qué precio? Esta clase cierra el bloque con el lado práctico. Medir el consumo de tiempo, de memoria y de energía, fijar semillas aleatorias, registrar versiones de librerías y datos, y documentar cada decisión son hábitos que permiten que otra persona obtenga el mismo resultado.
 
-Un ejemplo breve: dos ejecuciones con semillas distintas dan métricas algo diferentes; informar la media y la dispersión de varias ejecuciones es más honesto que reportar la mejor. Lo que suele costar es la disciplina, porque la reproducibilidad exacta puede depender del hardware. La clase cierra el círculo con C19, con C34 y con C32, y es el puente hacia B79 y B80.
+Un ejemplo breve: dos ejecuciones con semillas distintas dan métricas algo diferentes; informar la media y la dispersión de varias ejecuciones es más honesto que reportar la mejor. Lo que suele costar es la disciplina, porque la reproducibilidad exacta puede depender del hardware. La clase cierra el círculo con C10, con C24 y con C22, y es el puente hacia B79 y B80.
 
 ## Conceptos clave paso a paso
 
@@ -513,7 +513,7 @@ Todo el bloque gira alrededor de una secuencia de preguntas que se repiten. Prim
 
 Cuarto, ¿cuánto podemos fiarnos? Aquí entran la deriva, la incertidumbre, la evaluación fuera de distribución y la explicabilidad. Estas clases no añaden potencia: añaden prudencia. Y quinto, ¿cuánto cuesta y se puede repetir? El costo computacional y la reproducibilidad cierran el círculo y conectan con la práctica real.
 
-Hay hilos más finos. La retropropagación de C22 es lo que permite entrenar las redes de C21, C24 y C25. La atención de C26 reemplaza a la memoria recurrente de C25 y produce las representaciones de C27, que la transferencia de C33 reutiliza. Los baselines de C29 son el rival que cualquier modelo de C28 debe batir y los ingredientes más naturales de un ensemble de C32. La calibración de C31 se apoya en la distinción de C35 y se pone a prueba en C37. Por último, la selección honesta de C34 es la versión, aplicada a la automatización, de la disciplina que enseñó B77.
+Hay hilos más finos. La retropropagación de C12 es lo que permite entrenar las redes de C11, C14 y C15. La atención de C16 reemplaza a la memoria recurrente de C15 y produce las representaciones de C17, que la transferencia de C23 reutiliza. Los baselines de C19 son el rival que cualquier modelo de C18 debe batir y los ingredientes más naturales de un ensemble de C22. La calibración de C21 se apoya en la distinción de C25 y se pone a prueba en C27. Por último, la selección honesta de C24 es la versión, aplicada a la automatización, de la disciplina que enseñó B77.
 
 Si tuvieras que resumir el hilo en una sola frase, sería esta: cada técnica poderosa necesita una comparación honesta, una medida de su incertidumbre y una cuenta de su costo.
 

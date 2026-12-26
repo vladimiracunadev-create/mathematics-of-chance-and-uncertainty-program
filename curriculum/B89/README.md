@@ -122,26 +122,26 @@ La fase del núcleo conceptual construye las piezas y presenta los problemas. La
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
 | [B89-C01 — Feature maps](B89-C01.md) | 📝 ficha (por desarrollar) | B76, B86, B88 |
-| [B89-C03 — Circuitos variacionales](B89-C03.md) | 📝 ficha (por desarrollar) | B76, B86, B88 |
-| [B89-C05 — Quantum kernels](B89-C05.md) | 📝 ficha (por desarrollar) | B76, B86, B88 |
-| [B89-C07 — Entrenamiento híbrido](B89-C07.md) | 📝 ficha (por desarrollar) | B76, B86, B88 |
-| [B89-C09 — Barren plateaus](B89-C09.md) | 📝 ficha (por desarrollar) | B76, B86, B88 |
-| [B89-C11 — Ruido](B89-C11.md) | 📝 ficha (por desarrollar) | B76, B86, B88 |
-| [B89-C13 — Métricas](B89-C13.md) | 📝 ficha (por desarrollar) | B76, B86, B88 |
-| [B89-C15 — Datos pequeños](B89-C15.md) | 📝 ficha (por desarrollar) | B76, B86, B88 |
-| [B89-C17 — Baselines](B89-C17.md) | 📝 ficha (por desarrollar) | B76, B86, B88 |
-| [B89-C19 — Hipótesis falsables](B89-C19.md) | 📝 ficha (por desarrollar) | B76, B86, B88 |
-| [B89-C21 — Codificación de amplitud y ángulo](B89-C21.md) | 📝 ficha (por desarrollar) | B76, B86, B88 |
-| [B89-C22 — Medición y funciones de pérdida](B89-C22.md) | 📝 ficha (por desarrollar) | B76, B86, B88 |
-| [B89-C23 — Gradientes por parameter shift](B89-C23.md) | 📝 ficha (por desarrollar) | B76, B86, B88 |
-| [B89-C24 — Optimizadores híbridos](B89-C24.md) | 📝 ficha (por desarrollar) | B76, B86, B88 |
-| [B89-C25 — Ruido y estimación de métricas](B89-C25.md) | 📝 ficha (por desarrollar) | B76, B86, B88 |
-| [B89-C26 — Datos sintéticos de tamaño controlado](B89-C26.md) | 📝 ficha (por desarrollar) | B76, B86, B88 |
-| [B89-C27 — Comparación con kernels clásicos](B89-C27.md) | 📝 ficha (por desarrollar) | B76, B86, B88 |
-| [B89-C28 — Comparación con redes pequeñas](B89-C28.md) | 📝 ficha (por desarrollar) | B76, B86, B88 |
-| [B89-C29 — Generalización y tamaño de muestra](B89-C29.md) | 📝 ficha (por desarrollar) | B76, B86, B88 |
-| [B89-C30 — Costo de entrenamiento](B89-C30.md) | 📝 ficha (por desarrollar) | B76, B86, B88 |
-| [B89-C31 — Experimentos falsables y resultados nulos](B89-C31.md) | 📝 ficha (por desarrollar) | B76, B86, B88 |
+| [B89-C02 — Circuitos variacionales](B89-C02.md) | 📝 ficha (por desarrollar) | B76, B86, B88 |
+| [B89-C03 — Quantum kernels](B89-C03.md) | 📝 ficha (por desarrollar) | B76, B86, B88 |
+| [B89-C04 — Entrenamiento híbrido](B89-C04.md) | 📝 ficha (por desarrollar) | B76, B86, B88 |
+| [B89-C05 — Barren plateaus](B89-C05.md) | 📝 ficha (por desarrollar) | B76, B86, B88 |
+| [B89-C06 — Ruido](B89-C06.md) | 📝 ficha (por desarrollar) | B76, B86, B88 |
+| [B89-C07 — Métricas](B89-C07.md) | 📝 ficha (por desarrollar) | B76, B86, B88 |
+| [B89-C08 — Datos pequeños](B89-C08.md) | 📝 ficha (por desarrollar) | B76, B86, B88 |
+| [B89-C09 — Baselines](B89-C09.md) | 📝 ficha (por desarrollar) | B76, B86, B88 |
+| [B89-C10 — Hipótesis falsables](B89-C10.md) | 📝 ficha (por desarrollar) | B76, B86, B88 |
+| [B89-C11 — Codificación de amplitud y ángulo](B89-C11.md) | 📝 ficha (por desarrollar) | B76, B86, B88 |
+| [B89-C12 — Medición y funciones de pérdida](B89-C12.md) | 📝 ficha (por desarrollar) | B76, B86, B88 |
+| [B89-C13 — Gradientes por parameter shift](B89-C13.md) | 📝 ficha (por desarrollar) | B76, B86, B88 |
+| [B89-C14 — Optimizadores híbridos](B89-C14.md) | 📝 ficha (por desarrollar) | B76, B86, B88 |
+| [B89-C15 — Ruido y estimación de métricas](B89-C15.md) | 📝 ficha (por desarrollar) | B76, B86, B88 |
+| [B89-C16 — Datos sintéticos de tamaño controlado](B89-C16.md) | 📝 ficha (por desarrollar) | B76, B86, B88 |
+| [B89-C17 — Comparación con kernels clásicos](B89-C17.md) | 📝 ficha (por desarrollar) | B76, B86, B88 |
+| [B89-C18 — Comparación con redes pequeñas](B89-C18.md) | 📝 ficha (por desarrollar) | B76, B86, B88 |
+| [B89-C19 — Generalización y tamaño de muestra](B89-C19.md) | 📝 ficha (por desarrollar) | B76, B86, B88 |
+| [B89-C20 — Costo de entrenamiento](B89-C20.md) | 📝 ficha (por desarrollar) | B76, B86, B88 |
+| [B89-C21 — Experimentos falsables y resultados nulos](B89-C21.md) | 📝 ficha (por desarrollar) | B76, B86, B88 |
 <!-- clases:fin -->
 
 ## Clase por clase
@@ -156,7 +156,7 @@ Un ejemplo mínimo: con un solo qubit y un dato de un número, se aplica una rot
 
 Cuesta aceptar que la elección del mapa no es neutra. Dos mapas distintos dan modelos distintos con los mismos datos, y un mapa muy expresivo puede ser inútil en la práctica. Esta clase se apoya en B86 y prepara a las de circuitos variacionales, quantum kernels y codificación de amplitud y ángulo, que la detallan.
 
-### B89-C03 — Circuitos variacionales
+### B89-C02 — Circuitos variacionales
 
 La pregunta es cómo se construye la parte «aprendible» de un modelo cuántico. Un circuito variacional es una secuencia de puertas cuyos ángulos son parámetros que se ajustan, de manera parecida a como se ajustan los pesos de una red. Se le llama también ansatz, que en alemán quiere decir «planteamiento» y aquí designa la forma elegida del circuito.
 
@@ -164,7 +164,7 @@ Piensa en un circuito con una rotación de ángulo theta sobre un qubit. Variar 
 
 Lo que más cuesta es decidir la profundidad. Pocas capas limitan lo que el modelo puede representar, y muchas capas lo vuelven difícil de entrenar y más sensible al ruido. Esta clase se conecta hacia atrás con B88 y hacia adelante con entrenamiento híbrido, barren plateaus y gradientes por parameter shift.
 
-### B89-C05 — Quantum kernels
+### B89-C03 — Quantum kernels
 
 La pregunta es qué pasa si usamos el estado cuántico solo para medir parecidos entre datos. Un *kernel* es una función que da un número alto cuando dos datos se parecen y bajo cuando no. Un quantum kernel lo calcula como el solapamiento entre los dos estados que producen los datos al pasar por el feature map. Después se entrega esa matriz de parecidos a un método clásico, como una máquina de vectores soporte.
 
@@ -172,7 +172,7 @@ Un ejemplo: con un qubit y el mapa de rotación, el kernel entre x igual a 0,5 y
 
 Lo que cuesta es la tentación de pensar que el kernel cuántico es mejor por ser cuántico. Con pocos qubits o con mapas sencillos, un kernel clásico lo reproduce a muy bajo costo. La clase se conecta con comparación con kernels clásicos y con la idea de concentración de valores que aparece en el ejemplo cuatro.
 
-### B89-C07 — Entrenamiento híbrido
+### B89-C04 — Entrenamiento híbrido
 
 La pregunta es cómo se entrena un modelo cuando una parte vive en un dispositivo cuántico y otra en un ordenador normal. La respuesta es un bucle: el ordenador clásico elige parámetros, el circuito cuántico los usa y devuelve una estimación obtenida midiendo muchas veces, el ordenador calcula la pérdida y propone parámetros nuevos. Es el dibujo de la primera figura.
 
@@ -180,7 +180,7 @@ Un ejemplo corto: para ajustar un solo ángulo, el optimizador prueba theta, mid
 
 Lo difícil es que cada evaluación cuesta tiempo de dispositivo o de simulación, y que la señal llega con ruido. Eso cambia qué optimizadores sirven. La clase es el centro del bloque: se conecta con circuitos variacionales, con barren plateaus, con optimizadores híbridos y con costo de entrenamiento.
 
-### B89-C09 — Barren plateaus
+### B89-C05 — Barren plateaus
 
 La pregunta es por qué un modelo cuántico a veces simplemente no aprende, aunque esté bien planteado. Una meseta estéril, o *barren plateau*, es una región enorme del espacio de parámetros donde el gradiente es casi cero en todas partes. El optimizador no encuentra pendiente y vaga sin avanzar.
 
@@ -188,7 +188,7 @@ La idea central es que, en ciertos circuitos aleatorios y con ciertas pérdidas,
 
 Cuesta separar el fenómeno general de sus remedios parciales, como pérdidas locales, inicializaciones cuidadosas o circuitos menos aleatorios. Esta clase se conecta con circuitos variacionales y con ruido, porque este último también aplana el paisaje.
 
-### B89-C11 — Ruido
+### B89-C06 — Ruido
 
 La pregunta es qué le hace el entorno real a un cálculo que en el papel es perfecto. Los dispositivos cuánticos actuales son pequeños y cometen errores en cada puerta y en cada medición. A esa etapa se la llama a veces NISQ, siglas en inglés de «cuántica ruidosa de escala intermedia», término propuesto por John Preskill; su artículo está en las referencias.
 
@@ -196,7 +196,7 @@ El efecto más simple de entender es la atenuación. Si cada puerta conserva sol
 
 Lo difícil es distinguir ruido sistemático, que se puede caracterizar y mitigar, del ruido aleatorio, que solo se puede promediar con más repeticiones. La clase se conecta con barren plateaus, con métricas y con ruido y estimación de métricas.
 
-### B89-C13 — Métricas
+### B89-C07 — Métricas
 
 La pregunta es cómo se mide si un modelo funciona. Una métrica es una cifra que resume el rendimiento: exactitud, error cuadrático, área bajo una curva, entre otras. Cada una responde una pregunta distinta, y elegir mal la métrica puede esconder el problema real.
 
@@ -204,7 +204,7 @@ Un ejemplo: en un conjunto con 90 % de casos de una clase, un modelo que siempre
 
 Esta clase repasa lo visto en B76 y añade lo propio de lo cuántico: la métrica se estima con un número finito de disparos, así que tiene su propia incertidumbre. Se conecta con datos pequeños, con ruido y estimación de métricas y con las comparaciones con baselines.
 
-### B89-C15 — Datos pequeños
+### B89-C08 — Datos pequeños
 
 La pregunta es qué se puede concluir cuando hay pocos datos. Los experimentos cuánticos suelen usar decenas o pocos cientos de ejemplos, porque simular o ejecutar cada uno es caro. Con tan pocos datos, la incertidumbre de la métrica es grande.
 
@@ -212,7 +212,7 @@ Un ejemplo con números: un modelo acierta 32 de 40 casos de prueba, o sea 0,80.
 
 Lo que cuesta es resistir la tentación de llamar «mejora» a una diferencia de uno o dos aciertos. Esta clase se conecta con métricas, con baselines y con generalización y tamaño de muestra, donde se profundiza en cuántos datos se necesitan.
 
-### B89-C17 — Baselines
+### B89-C09 — Baselines
 
 La pregunta es contra qué se compara un modelo cuántico para saber si vale la pena. Una línea base, o *baseline*, es un método sencillo y bien ajustado que sirve de referencia: un modelo que siempre predice lo más frecuente, una regresión logística, un kernel clásico, una red pequeña.
 
@@ -220,7 +220,7 @@ La regla es que la línea base debe tener los mismos datos, la misma partición,
 
 Cuesta aceptarlo, porque el resultado más habitual es que la línea base sencilla iguale o supere al modelo cuántico en problemas pequeños. Eso no es un fracaso, es información. La clase se conecta con comparación con kernels clásicos, comparación con redes pequeñas y con hipótesis falsables.
 
-### B89-C19 — Hipótesis falsables
+### B89-C10 — Hipótesis falsables
 
 La pregunta es cómo se plantea una afirmación para que un experimento pueda desmentirla. Una hipótesis falsable dice de antemano qué resultado la contradiría. Decir «el modelo cuántico es mejor» no sirve; decir «con estos 200 datos sintéticos, el kernel cuántico supera a un kernel gaussiano en exactitud por más de dos puntos en al menos ocho de diez particiones» sí sirve.
 
@@ -228,7 +228,7 @@ Esa precisión obliga a decidir antes de mirar los datos qué métrica, qué umb
 
 Lo difícil es aceptar el resultado nulo, es decir, que no se observe diferencia. Esta clase conecta con todas las anteriores y desemboca en la clase final sobre experimentos falsables y resultados nulos.
 
-### B89-C21 — Codificación de amplitud y ángulo
+### B89-C11 — Codificación de amplitud y ángulo
 
 La pregunta es cómo se guardan los números de un dato en un estado cuántico y qué cuesta hacerlo. En la codificación por ángulo, cada número se convierte en el ángulo de una rotación sobre un qubit; con n números se usan n qubits. En la codificación por amplitud, los números se convierten en las amplitudes del estado, de modo que n qubits guardan 2 elevado a n números, es decir 8 con tres qubits y 1.024 con diez.
 
@@ -236,7 +236,7 @@ Parece una ganancia enorme, pero hay una letra pequeña. En general, preparar un
 
 Esta clase detalla los feature maps y se conecta con costo de entrenamiento: el costo de cargar el dato puede anular cualquier ventaja posterior.
 
-### B89-C22 — Medición y funciones de pérdida
+### B89-C12 — Medición y funciones de pérdida
 
 La pregunta es qué se mide al final de un circuito y cómo esa medición se convierte en una pérdida. Medir un observable, por ejemplo el valor esperado del operador Z, da un número entre menos uno y uno que sirve de salida del modelo. Una pérdida, como el error cuadrático, compara esa salida con la etiqueta.
 
@@ -244,7 +244,7 @@ Hay un matiz importante: el valor esperado no se obtiene de una sola medición, 
 
 Cuesta distinguir pérdidas globales, que miran todos los qubits a la vez, de pérdidas locales, que miran pocos. Las globales tienden a empeorar los barren plateaus. Esta clase se conecta con circuitos variacionales y con gradientes por parameter shift.
 
-### B89-C23 — Gradientes por parameter shift
+### B89-C13 — Gradientes por parameter shift
 
 La pregunta es cómo se calcula la pendiente de la pérdida respecto de un ángulo cuando solo podemos ejecutar el circuito. La regla del desplazamiento de parámetro, o *parameter shift*, dice que, para cierto tipo de puertas, la derivada se obtiene evaluando el circuito en dos ángulos desplazados y restando.
 
@@ -252,7 +252,7 @@ Con un qubit y una rotación, la salida es el coseno de theta. La regla da la de
 
 Lo que cuesta es el costo: cada parámetro necesita dos ejecuciones por gradiente, y cada ejecución es ruidosa. Esta clase se conecta con optimizadores híbridos y con costo de entrenamiento.
 
-### B89-C24 — Optimizadores híbridos
+### B89-C14 — Optimizadores híbridos
 
 La pregunta es qué algoritmo de optimización conviene cuando cada evaluación es cara y ruidosa. Hay optimizadores que usan gradientes, como el descenso de gradiente y sus variantes, y optimizadores que no los usan, como la búsqueda directa o los métodos que aproximan la pérdida con un modelo.
 
@@ -260,7 +260,7 @@ La idea central es que el ruido de disparos engaña a los métodos que confían 
 
 La clase cuesta porque no hay un ganador universal; depende del problema, del ruido y del presupuesto. Conecta con gradientes por parameter shift, con ruido y estimación de métricas y con costo de entrenamiento.
 
-### B89-C25 — Ruido y estimación de métricas
+### B89-C15 — Ruido y estimación de métricas
 
 La pregunta es cuánto error mete el ruido, tanto el de disparos como el del dispositivo, en las cifras que reportamos. Hay dos fuentes distintas. El ruido de disparos es estadístico y baja con la raíz del número de repeticiones. El ruido del dispositivo es un sesgo que no desaparece por repetir más.
 
@@ -268,7 +268,7 @@ Un ejemplo de simulación con 200 repeticiones: con 100 disparos, la desviación
 
 Lo difícil es no confundir ambos ruidos. Esta clase se conecta con ruido, con métricas y con datos pequeños, porque los intervalos de una métrica deben incluir toda la incertidumbre.
 
-### B89-C26 — Datos sintéticos de tamaño controlado
+### B89-C16 — Datos sintéticos de tamaño controlado
 
 La pregunta es cómo generar datos artificiales para probar un modelo con condiciones conocidas. Un conjunto sintético se fabrica con una regla que nosotros decidimos, de modo que sabemos cuál es la respuesta correcta y cuánto ruido hay.
 
@@ -276,7 +276,7 @@ La ventaja es el control: podemos variar el tamaño, la dificultad y la dimensi�
 
 Esta clase se conecta con datos pequeños, con generalización y con hipótesis falsables, porque un experimento sintético bien diseñado es un banco de pruebas honesto.
 
-### B89-C27 — Comparación con kernels clásicos
+### B89-C17 — Comparación con kernels clásicos
 
 La pregunta es si el quantum kernel hace algo que un kernel clásico no puede. La comparación se hace con los mismos datos, ajustando por igual los hiperparámetros de ambos, como el ancho en un kernel gaussiano.
 
@@ -284,7 +284,7 @@ Hay un fenómeno que ilustra el riesgo. Con un mapa de rotaciones independientes
 
 Esta clase conecta con quantum kernels y con baselines, y obliga a probar un kernel clásico bien ajustado antes de declarar nada.
 
-### B89-C28 — Comparación con redes pequeñas
+### B89-C18 — Comparación con redes pequeñas
 
 La pregunta es cómo se compara un circuito variacional con una red neuronal de tamaño parecido. «Tamaño parecido» puede significar mismo número de parámetros, mismo tiempo de cómputo o mismo número de evaluaciones, y cada criterio cuenta una historia distinta.
 
@@ -292,7 +292,7 @@ Un ejemplo: un circuito con 24 parámetros contra una red con 24 pesos. Si la re
 
 Esta clase cuesta porque hay que reportar varias versiones de la comparación. Se conecta con baselines, con costo de entrenamiento y con experimentos falsables.
 
-### B89-C29 — Generalización y tamaño de muestra
+### B89-C19 — Generalización y tamaño de muestra
 
 La pregunta es si lo aprendido con los datos de entrenamiento sirve con datos nuevos. Un modelo con muchos parámetros y pocos datos tiende a memorizar. La brecha entre el error de entrenamiento y el de prueba es la señal más directa de ese problema.
 
@@ -300,7 +300,7 @@ Un ejemplo: con 40 casos de prueba, una exactitud de 0,80 tiene un error estánd
 
 La clase conecta con datos pequeños, con métricas y con datos sintéticos de tamaño controlado, donde se ve cómo crece la confianza con la muestra.
 
-### B89-C30 — Costo de entrenamiento
+### B89-C20 — Costo de entrenamiento
 
 La pregunta es cuánto cuesta, de verdad, entrenar un modelo cuántico, y no solo cuánto tarda el circuito. Hay que sumar el costo de cargar los datos, el número de parámetros por dos ejecuciones del parameter shift, el número de disparos, las iteraciones del optimizador y las repeticiones para promediar el ruido.
 
@@ -308,7 +308,7 @@ Un cálculo de ejemplo: con 20 parámetros, 2 ejecuciones por parámetro, 1.000 
 
 Cuesta porque el costo real se expresa en varias monedas: tiempo, energía, dinero y esfuerzo humano. La clase se conecta con entrenamiento híbrido, optimizadores híbridos y codificación de amplitud.
 
-### B89-C31 — Experimentos falsables y resultados nulos
+### B89-C21 — Experimentos falsables y resultados nulos
 
 La pregunta final es cómo se cierra el método. Un experimento falsable se diseña para poder fallar, se registra antes de ejecutarlo y se informa completo, incluso si el resultado es que no hay diferencia. Un resultado nulo no es un error: es la respuesta que con más frecuencia da un buen experimento en este campo.
 

@@ -122,28 +122,28 @@ Fíjate en que el índice se prepara una vez, antes de que nadie busque. Despué
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
 | [B75-C01 — HTML](B75-C01.md) | 📝 ficha (por desarrollar) | B71 |
-| [B75-C03 — CSS](B75-C03.md) | 📝 ficha (por desarrollar) | B71 |
-| [B75-C05 — JavaScript](B75-C05.md) | 📝 ficha (por desarrollar) | B71 |
-| [B75-C07 — Accesibilidad](B75-C07.md) | 📝 ficha (por desarrollar) | B71 |
-| [B75-C09 — Diseño responsive](B75-C09.md) | 📝 ficha (por desarrollar) | B71 |
-| [B75-C11 — Búsqueda](B75-C11.md) | 📝 ficha (por desarrollar) | B71 |
-| [B75-C13 — Offline](B75-C13.md) | 📝 ficha (por desarrollar) | B71 |
-| [B75-C15 — Visualizaciones](B75-C15.md) | 📝 ficha (por desarrollar) | B71 |
-| [B75-C17 — Internacionalización](B75-C17.md) | 📝 ficha (por desarrollar) | B71 |
-| [B75-C19 — Evaluación de usabilidad](B75-C19.md) | 📝 ficha (por desarrollar) | B71 |
-| [B75-C21 — Arquitectura de información](B75-C21.md) | 📝 ficha (por desarrollar) | B71 |
-| [B75-C22 — Navegación curricular y prerrequisitos](B75-C22.md) | 📝 ficha (por desarrollar) | B71 |
-| [B75-C23 — Búsqueda local e índices](B75-C23.md) | 📝 ficha (por desarrollar) | B71 |
-| [B75-C24 — Markdown y fórmulas accesibles](B75-C24.md) | 📝 ficha (por desarrollar) | B71 |
-| [B75-C25 — SVG con textos alternativos](B75-C25.md) | 📝 ficha (por desarrollar) | B71 |
-| [B75-C26 — Contraste y modo oscuro](B75-C26.md) | 📝 ficha (por desarrollar) | B71 |
-| [B75-C27 — Diseño mobile-first](B75-C27.md) | 📝 ficha (por desarrollar) | B71 |
-| [B75-C28 — Teclado y lectores de pantalla](B75-C28.md) | 📝 ficha (por desarrollar) | B71 |
-| [B75-C29 — Impresión y PDF](B75-C29.md) | 📝 ficha (por desarrollar) | B71 |
-| [B75-C30 — Caché offline opcional](B75-C30.md) | 📝 ficha (por desarrollar) | B71 |
-| [B75-C31 — Enlaces estables](B75-C31.md) | 📝 ficha (por desarrollar) | B71 |
-| [B75-C32 — Indicadores de progreso veraces](B75-C32.md) | 📝 ficha (por desarrollar) | B71 |
-| [B75-C33 — Pruebas de usabilidad y accesibilidad](B75-C33.md) | 📝 ficha (por desarrollar) | B71 |
+| [B75-C02 — CSS](B75-C02.md) | 📝 ficha (por desarrollar) | B71 |
+| [B75-C03 — JavaScript](B75-C03.md) | 📝 ficha (por desarrollar) | B71 |
+| [B75-C04 — Accesibilidad](B75-C04.md) | 📝 ficha (por desarrollar) | B71 |
+| [B75-C05 — Diseño responsive](B75-C05.md) | 📝 ficha (por desarrollar) | B71 |
+| [B75-C06 — Búsqueda](B75-C06.md) | 📝 ficha (por desarrollar) | B71 |
+| [B75-C07 — Offline](B75-C07.md) | 📝 ficha (por desarrollar) | B71 |
+| [B75-C08 — Visualizaciones](B75-C08.md) | 📝 ficha (por desarrollar) | B71 |
+| [B75-C09 — Internacionalización](B75-C09.md) | 📝 ficha (por desarrollar) | B71 |
+| [B75-C10 — Evaluación de usabilidad](B75-C10.md) | 📝 ficha (por desarrollar) | B71 |
+| [B75-C11 — Arquitectura de información](B75-C11.md) | 📝 ficha (por desarrollar) | B71 |
+| [B75-C12 — Navegación curricular y prerrequisitos](B75-C12.md) | 📝 ficha (por desarrollar) | B71 |
+| [B75-C13 — Búsqueda local e índices](B75-C13.md) | 📝 ficha (por desarrollar) | B71 |
+| [B75-C14 — Markdown y fórmulas accesibles](B75-C14.md) | 📝 ficha (por desarrollar) | B71 |
+| [B75-C15 — SVG con textos alternativos](B75-C15.md) | 📝 ficha (por desarrollar) | B71 |
+| [B75-C16 — Contraste y modo oscuro](B75-C16.md) | 📝 ficha (por desarrollar) | B71 |
+| [B75-C17 — Diseño mobile-first](B75-C17.md) | 📝 ficha (por desarrollar) | B71 |
+| [B75-C18 — Teclado y lectores de pantalla](B75-C18.md) | 📝 ficha (por desarrollar) | B71 |
+| [B75-C19 — Impresión y PDF](B75-C19.md) | 📝 ficha (por desarrollar) | B71 |
+| [B75-C20 — Caché offline opcional](B75-C20.md) | 📝 ficha (por desarrollar) | B71 |
+| [B75-C21 — Enlaces estables](B75-C21.md) | 📝 ficha (por desarrollar) | B71 |
+| [B75-C22 — Indicadores de progreso veraces](B75-C22.md) | 📝 ficha (por desarrollar) | B71 |
+| [B75-C23 — Pruebas de usabilidad y accesibilidad](B75-C23.md) | 📝 ficha (por desarrollar) | B71 |
 <!-- clases:fin -->
 
 ## Clase por clase
@@ -158,7 +158,7 @@ Un ejemplo breve: una persona que usa un lector de pantalla puede saltar de tít
 
 Lo que más cuesta es resistir la tentación de elegir etiquetas por cómo se ven. El aspecto es tarea de CSS; el HTML responde a «qué es esto». La clase conecta con CSS, que viste esa estructura, con accesibilidad, que se apoya en el significado de las etiquetas, y con arquitectura de información, que decide cómo se agrupa el contenido.
 
-### B75-C03 — CSS
+### B75-C02 — CSS
 
 La pregunta es cómo se controla el aspecto sin tocar el contenido. CSS son las reglas que dicen qué tipo de letra, qué colores, qué márgenes y qué disposición tiene cada elemento. La idea central es la separación: el contenido vive en HTML y la apariencia en una hoja de estilos aparte. Así se puede cambiar el diseño entero sin reescribir un solo texto.
 
@@ -166,7 +166,7 @@ Un ejemplo: con una sola regla se puede subir el tamaño de letra de todo el por
 
 Lo que cuesta es entender la cascada, es decir, qué regla gana cuando dos se contradicen, y el modelo de caja, que explica cómo se suman contenido, relleno, borde y margen. Se conecta con responsive, que usa CSS para adaptar la disposición, con contraste y modo oscuro, y con impresión, porque una hoja de estilos puede cambiar el aspecto al imprimir.
 
-### B75-C05 — JavaScript
+### B75-C03 — JavaScript
 
 La pregunta es qué se gana cuando la página puede reaccionar a lo que haces. JavaScript es el lenguaje que permite que algo ocurra al pulsar un botón, escribir en un cuadro o desplazarse por el texto. La idea central es que debe ser una **mejora**, no un requisito para leer. Una página de estudio que se queda en blanco si el script falla es frágil.
 
@@ -174,7 +174,7 @@ Un ejemplo: un cuadro de búsqueda que filtra la lista de clases mientras escrib
 
 Cuesta distinguir qué merece un script y qué se resuelve mejor con HTML o CSS puros. Muchas cosas que se hacían con código, como desplegar un detalle, ya tienen una etiqueta nativa más accesible. La clase conecta con búsqueda, con offline, con visualizaciones y con el teclado, porque cada componente interactivo debe poder manejarse sin ratón.
 
-### B75-C07 — Accesibilidad
+### B75-C04 — Accesibilidad
 
 La pregunta es quién queda fuera de tu página y por qué. La accesibilidad es la cualidad de que personas con distintas capacidades puedan percibir, entender, navegar e interactuar con el contenido. La idea central son cuatro principios que aparecen en las pautas del W3C: que el contenido sea perceptible, operable, comprensible y robusto.
 
@@ -182,7 +182,7 @@ Un ejemplo: una imagen sin descripción es invisible para quien no la ve, y un v
 
 Lo que cuesta es que la accesibilidad no se «añade al final»: se diseña desde el principio. También cuesta aceptar que cumplir una lista no garantiza que la experiencia sea buena. Conecta con casi todas las demás clases del bloque, porque es la banda transversal de la primera figura.
 
-### B75-C09 — Diseño responsive
+### B75-C05 — Diseño responsive
 
 La pregunta es cómo hacer que una misma página sirva en un móvil, una tableta y un ordenador. Diseño responsive significa que la disposición se adapta al ancho disponible en lugar de fijar un tamaño único. La idea central es la flexibilidad: columnas que se apilan, imágenes que se reducen, texto que respeta un ancho de lectura cómodo.
 
@@ -190,7 +190,7 @@ Un ejemplo: una tabla de tres columnas puede mostrarse completa en una pantalla 
 
 Cuesta renunciar a controlar cada píxel y confiar en medidas relativas. Se conecta con mobile-first, que invierte el orden de diseño, con CSS, que es la herramienta, y con impresión, que es otro «tamaño de pantalla» más.
 
-### B75-C11 — Búsqueda
+### B75-C06 — Búsqueda
 
 La pregunta es cómo ayuda una interfaz a encontrar una clase entre cientos. Una búsqueda convierte lo que la persona escribe en una lista de resultados útiles. La idea central es que buscar no es solo «encontrar la palabra»: importan el orden de los resultados, el tratamiento de acentos y mayúsculas y qué se muestra cuando no hay nada.
 
@@ -198,7 +198,7 @@ Un ejemplo: quien escribe «fraccion» sin tilde espera encontrar «fracción».
 
 Cuesta imaginar las formas en que la gente escribe, con faltas, con sinónimos o con términos que el autor nunca usó. Conecta con búsqueda local e índices, que explica el mecanismo, con arquitectura de información y con internacionalización, porque cada idioma trata los acentos de forma distinta.
 
-### B75-C13 — Offline
+### B75-C07 — Offline
 
 La pregunta es qué ocurre cuando se corta la conexión. Offline significa que parte del contenido se puede leer sin red, porque el navegador lo guardó antes. La idea central es que estudiar no debería depender de tener buena señal en cada momento: en un tren o en una zona con cobertura débil, una página guardada sigue siendo útil.
 
@@ -206,7 +206,7 @@ Un ejemplo: tras visitar una clase, el navegador guarda su texto y sus figuras. 
 
 Cuesta porque guardar copias plantea otro problema: que la copia quede desactualizada. Hay que decidir cuándo se renueva y cómo se avisa. Se conecta con la clase de caché offline opcional, que desarrolla la técnica, y con enlaces estables, porque una copia guardada necesita direcciones que no cambien.
 
-### B75-C15 — Visualizaciones
+### B75-C08 — Visualizaciones
 
 La pregunta es cuándo un gráfico explica y cuándo confunde. Una visualización convierte datos o relaciones en una imagen que se puede leer de un vistazo. La idea central es que el gráfico debe responder a una pregunta concreta y que cada decisión, como el eje, el color o la escala, cambia lo que la persona entiende.
 
@@ -214,7 +214,7 @@ Un ejemplo: un gráfico de barras con el eje vertical cortado exagera las difere
 
 Cuesta acordarse de que el gráfico también debe ser accesible: no depender solo del color y acompañarse de una descripción en texto. Conecta con SVG con textos alternativos, con contraste y modo oscuro y con indicadores de progreso veraces, que son una visualización especialmente sensible a la honestidad.
 
-### B75-C17 — Internacionalización
+### B75-C09 — Internacionalización
 
 La pregunta es qué hay que preparar para que la interfaz funcione en otros idiomas y costumbres. Internacionalización es diseñar de modo que adaptar la página no obligue a rehacerla. La idea central es separar el texto del código, declarar el idioma de cada página y no suponer nada sobre formatos de fecha, número o dirección de lectura.
 
@@ -222,7 +222,7 @@ Un ejemplo: en español la coma separa los decimales y en inglés lo hace el pun
 
 Cuesta porque los textos cambian de longitud: lo que cabe en un botón en un idioma puede desbordar en otro. Se conecta con HTML, por la declaración del idioma, con búsqueda, por el trato de acentos, y con Markdown y fórmulas accesibles, donde la notación matemática también tiene variantes.
 
-### B75-C19 — Evaluación de usabilidad
+### B75-C10 — Evaluación de usabilidad
 
 La pregunta es cómo saber si la interfaz funciona de verdad, y no solo si a su autor le gusta. Evaluar usabilidad es observar a personas haciendo tareas reales y medir si lo logran, cuánto tardan y dónde se atascan. La idea central es que las opiniones del diseñador valen menos que la observación de uso.
 
@@ -230,7 +230,7 @@ Un ejemplo: pedir a alguien que encuentre una clase concreta y anotar cuántos i
 
 Cuesta la humildad de ver a alguien fallar con algo que uno creía claro, y resistir la tentación de explicarle cómo se usa. Conecta con pruebas de usabilidad y accesibilidad, que lo lleva a la práctica, y con arquitectura de información, cuyos fallos suelen aparecer ahí.
 
-### B75-C21 — Arquitectura de información
+### B75-C11 — Arquitectura de información
 
 La pregunta es cómo se organiza el contenido para que cada cosa esté donde se espera. Arquitectura de información es el diseño de las categorías, las etiquetas, las jerarquías y las rutas por las que alguien llega a lo que busca. La idea central es que organizar bien es decidir **qué agrupar, cómo llamarlo y en qué orden mostrarlo**.
 
@@ -238,7 +238,7 @@ Un ejemplo: un programa con cientos de clases puede agruparse en bloques, estos 
 
 Cuesta porque la gente piensa de forma distinta y los nombres que parecen obvios para quien escribe no lo son para quien llega. Se conecta con navegación curricular, que la aplica al currículo, con búsqueda, que es la otra vía de acceso, y con HTML, que expresa la jerarquía.
 
-### B75-C22 — Navegación curricular y prerrequisitos
+### B75-C12 — Navegación curricular y prerrequisitos
 
 La pregunta es cómo ayudar a alguien a saber por dónde seguir. En un currículo con dependencias, la navegación debe mostrar qué viene antes, qué viene después y qué se necesita saber. La idea central es que una clase nunca debe aparecer como un callejón sin salida: siempre hay un «anterior», un «siguiente» y un camino de vuelta al índice.
 
@@ -246,7 +246,7 @@ Un ejemplo: este bloque pide como prerrequisito [B71](../B71/README.md). Un enla
 
 Cuesta equilibrar orientación y libertad: demasiadas restricciones frustran a quien ya sabe, y ninguna desorienta a quien empieza. Conecta con arquitectura de información, con enlaces estables y con indicadores de progreso veraces.
 
-### B75-C23 — Búsqueda local e índices
+### B75-C13 — Búsqueda local e índices
 
 La pregunta es cómo buscar bien en una página que no tiene servidor. Una búsqueda local se ejecuta en el navegador de la persona, sobre un archivo de índice que viaja con la página. La idea central es el índice invertido: para cada palabra se guarda la lista de documentos donde aparece, de modo que una consulta se reduce a combinar listas.
 
@@ -254,7 +254,7 @@ Un ejemplo: con cuatro documentos ficticios, la palabra «formulario» apunta a 
 
 Cuesta el compromiso de tamaño: un índice más rico pesa más y tarda más en descargarse. También cuesta normalizar el texto, con minúsculas y sin tildes, igual en el índice y en la consulta. Conecta con búsqueda, con offline, porque el índice puede guardarse, y con internacionalización.
 
-### B75-C24 — Markdown y fórmulas accesibles
+### B75-C14 — Markdown y fórmulas accesibles
 
 La pregunta es cómo escribir contenido sencillo y mantenible sin perder accesibilidad. Markdown es una forma de escribir texto con marcas ligeras que luego se convierte en HTML. La idea central es que su sencillez es una ventaja, siempre que se use la estructura con sentido: títulos en orden, listas reales y tablas con encabezados.
 
@@ -262,7 +262,7 @@ Un ejemplo: una fórmula escrita como imagen no se puede leer en voz alta ni amp
 
 Cuesta que las fórmulas son una de las zonas más difíciles de la accesibilidad. No existe una solución perfecta para todos los casos, y conviene combinar la notación con una explicación verbal. Conecta con HTML, con SVG con textos alternativos y con internacionalización.
 
-### B75-C25 — SVG con textos alternativos
+### B75-C15 — SVG con textos alternativos
 
 La pregunta es cómo hacer que una imagen vectorial diga lo que muestra a quien no la ve. SVG es un formato de imagen escrito como texto, que se escala sin perder nitidez. La idea central es que puede llevar dentro un título y una descripción, y que además se acompaña de un texto alternativo en la página.
 
@@ -270,7 +270,7 @@ Un ejemplo: este bloque incluye dos figuras con título y descripción internos,
 
 Cuesta escribir una descripción que aporte lo esencial sin repetir cada detalle. Una buena descripción responde a «¿qué quería enseñar esta figura?». Conecta con visualizaciones, con accesibilidad y con contraste.
 
-### B75-C26 — Contraste y modo oscuro
+### B75-C16 — Contraste y modo oscuro
 
 La pregunta es cuándo un texto es lo bastante legible sobre su fondo. El contraste se mide con una razón entre las luminosidades relativas de dos colores. La idea central es que existen umbrales objetivos: las pautas del W3C piden, para texto normal, una razón de al menos 4,5 a 1 en su nivel AA. El modo oscuro es otra paleta que debe cumplir lo mismo.
 
@@ -278,7 +278,7 @@ Un ejemplo: gris medio sobre blanco puede parecer elegante y, sin embargo, queda
 
 Cuesta porque el modo oscuro no es «invertir colores»: los colores intensos vibran sobre fondos negros y el blanco puro puede cansar. Conecta con CSS, con visualizaciones y con pruebas de accesibilidad.
 
-### B75-C27 — Diseño mobile-first
+### B75-C17 — Diseño mobile-first
 
 La pregunta es por dónde empezar a diseñar. Mobile-first significa diseñar primero para la pantalla más pequeña y ampliar después. La idea central es que el móvil obliga a decidir qué es esencial: si cabe en una pantalla estrecha, cabrá en una grande.
 
@@ -286,7 +286,7 @@ Un ejemplo: en el móvil, un menú largo se reduce a lo imprescindible y el rest
 
 Cuesta porque muchos equipos diseñan en una pantalla grande y «encogen» después, y entonces el móvil queda como un pariente pobre. También hay que pensar en toques con el dedo, que son menos precisos que un puntero. Conecta con responsive, con teclado y con caché offline, porque en móvil la conexión es menos fiable.
 
-### B75-C28 — Teclado y lectores de pantalla
+### B75-C18 — Teclado y lectores de pantalla
 
 La pregunta es cómo se usa la página sin ratón o sin ver la pantalla. Mucha gente navega solo con el teclado, y quien usa un lector de pantalla escucha la página en voz sintética. La idea central es que todo lo que se puede hacer con un clic debe poder hacerse con el teclado, con un orden de foco lógico y con un indicador visible de dónde se está.
 
@@ -294,7 +294,7 @@ Un ejemplo: al pulsar la tecla de tabulación, el foco debe pasar por enlaces y 
 
 Cuesta porque los componentes inventados a mano, como un menú desplegable casero, suelen olvidar el teclado. Las etiquetas nativas ya lo traen resuelto. Conecta con HTML, JavaScript y pruebas de accesibilidad.
 
-### B75-C29 — Impresión y PDF
+### B75-C19 — Impresión y PDF
 
 La pregunta es qué pasa cuando alguien quiere llevarse la clase en papel. Imprimir o guardar como PDF es una forma legítima de estudiar. La idea central es que una hoja de estilos para impresión puede ocultar menús, mostrar las direcciones de los enlaces y evitar cortes feos en mitad de una figura.
 
@@ -302,7 +302,7 @@ Un ejemplo: al imprimir, no tiene sentido gastar tinta en barras de navegación.
 
 Cuesta que el PDF puede perder accesibilidad si no conserva su estructura. Un documento etiquetado es lectura posible; una foto del texto no. Conecta con CSS, con SVG y con accesibilidad.
 
-### B75-C30 — Caché offline opcional
+### B75-C20 — Caché offline opcional
 
 La pregunta es cómo guardar contenido para leerlo sin conexión sin imponerlo a nadie. Un service worker es un pequeño script que el navegador ejecuta aparte y que puede interceptar peticiones y servir copias guardadas. La idea central es la palabra «opcional»: la persona decide si activa el guardado, y la página funciona igual sin él.
 
@@ -310,7 +310,7 @@ Un ejemplo: una lista de seis archivos que pesan, en total, ciento ochenta kilob
 
 Cuesta definir una estrategia de renovación. Si guardas todo para siempre, la persona lee versiones viejas. Si no guardas nada, no hay ventaja. Conecta con offline, con enlaces estables y con indicadores de progreso.
 
-### B75-C31 — Enlaces estables
+### B75-C21 — Enlaces estables
 
 La pregunta es cómo evitar que un enlace deje de funcionar. Un enlace estable es una dirección que sigue apuntando a lo mismo con el paso del tiempo. La idea central es que las direcciones son una promesa: si alguien guarda o cita una clase, debe poder volver a ella.
 
@@ -318,7 +318,7 @@ Un ejemplo: si una clase cambia de nombre pero conserva su identificador, el enl
 
 Cuesta resistirse a reorganizar cuando una estructura mejor aparece. Hay que sopesar el valor de la mejora frente al coste de romper citas. Conecta con navegación curricular, con arquitectura de información y con caché offline.
 
-### B75-C32 — Indicadores de progreso veraces
+### B75-C22 — Indicadores de progreso veraces
 
 La pregunta es qué significa un porcentaje de avance y cuándo engaña. Un indicador de progreso resume cuánto se ha hecho. La idea central es la veracidad: debe medir lo que dice medir y no inflarse con cosas que no cuentan. Un programa donde ninguna clase está desarrollada no puede mostrar un «cien por cien» porque la página «se vea completa».
 
@@ -326,7 +326,7 @@ Un ejemplo: este bloque tiene veintitrés clases, ninguna desarrollada. Un indic
 
 Cuesta porque un número bonito motiva, y la tentación de redondear hacia arriba es constante. Cuesta además separar «temario revisado» de «clase desarrollada» y de «revisión humana independiente». Conecta con visualizaciones, por las barras de avance, y con navegación curricular.
 
-### B75-C33 — Pruebas de usabilidad y accesibilidad
+### B75-C23 — Pruebas de usabilidad y accesibilidad
 
 La pregunta es cómo comprobar, de manera ordenada, que la interfaz funciona para personas distintas. Estas pruebas combinan herramientas automáticas, que detectan fallos mecánicos como un contraste insuficiente o una imagen sin texto alternativo, con revisión manual y con sesiones con usuarios. La idea central es que ninguna de las tres basta por sí sola.
 

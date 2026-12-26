@@ -97,7 +97,7 @@ La primera figura es un mapa de las veinticuatro clases, ordenadas como se estud
 
 ![Mapa de las veinticuatro clases del bloque en dos fases](../../assets/diagrams/B99/01-mapa-de-clases.svg)
 
-Hay un detalle de numeración que conviene entender. Las clases del núcleo avanzan de dos en dos (C01, C03 y así hasta C19), mientras que las de profundización avanzan de uno en uno (C21 a C34). Es una herencia de la numeración del programa. No indica dificultad. Lo que manda es la secuencia de estudio, que es la del mapa y la de la tabla.
+Las clases se numeran de forma consecutiva, de C01 a C24, en el mismo orden en que se estudian.
 
 La segunda figura muestra el ciclo de trabajo del observatorio. Son seis pasos: buscar, registrar, clasificar, contrastar, revisar y publicar. Una flecha de corrección vuelve de la publicación al inicio, porque un observatorio nunca termina. Cada vuelta deja un registro con la fecha de consulta, el identificador, la versión, el estado del enlace, la afirmación asociada y la decisión de quien revisó.
 
@@ -111,29 +111,29 @@ En esa figura, el paso cinco tiene un color distinto a propósito. Es el único 
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
 | [B99-C01 — Búsqueda bibliográfica](B99-C01.md) | 📝 ficha (por desarrollar) | B72, B98 |
-| [B99-C03 — DOI](B99-C03.md) | 📝 ficha (por desarrollar) | B72, B98 |
-| [B99-C05 — Versiones](B99-C05.md) | 📝 ficha (por desarrollar) | B72, B98 |
-| [B99-C07 — Catálogo de países](B99-C07.md) | 📝 ficha (por desarrollar) | B72, B98 |
-| [B99-C09 — Historial normativo](B99-C09.md) | 📝 ficha (por desarrollar) | B72, B98 |
-| [B99-C11 — Seguimiento tecnológico](B99-C11.md) | 📝 ficha (por desarrollar) | B72, B98 |
-| [B99-C13 — Matriz de evidencia](B99-C13.md) | 📝 ficha (por desarrollar) | B72, B98 |
-| [B99-C15 — Actualización humana](B99-C15.md) | 📝 ficha (por desarrollar) | B72, B98 |
-| [B99-C17 — Alertas locales](B99-C17.md) | 📝 ficha (por desarrollar) | B72, B98 |
-| [B99-C19 — Publicación](B99-C19.md) | 📝 ficha (por desarrollar) | B72, B98 |
-| [B99-C21 — Estrategias de búsqueda bibliográfica](B99-C21.md) | 📝 ficha (por desarrollar) | B72, B98 |
-| [B99-C22 — Identificadores DOI y versiones](B99-C22.md) | 📝 ficha (por desarrollar) | B72, B98 |
-| [B99-C23 — Literatura gris y evaluación crítica](B99-C23.md) | 📝 ficha (por desarrollar) | B72, B98 |
-| [B99-C24 — Matriz de afirmaciones y evidencia](B99-C24.md) | 📝 ficha (por desarrollar) | B72, B98 |
-| [B99-C25 — Catálogos de países y operadores](B99-C25.md) | 📝 ficha (por desarrollar) | B72, B98 |
-| [B99-C26 — Seguimiento de legislación y vigencia](B99-C26.md) | 📝 ficha (por desarrollar) | B72, B98 |
-| [B99-C27 — Registro de cambios tecnológicos](B99-C27.md) | 📝 ficha (por desarrollar) | B72, B98 |
-| [B99-C28 — Alertas y deduplicación](B99-C28.md) | 📝 ficha (por desarrollar) | B72, B98 |
-| [B99-C29 — Clasificación de fuentes primarias](B99-C29.md) | 📝 ficha (por desarrollar) | B72, B98 |
-| [B99-C30 — Extracción de metadatos](B99-C30.md) | 📝 ficha (por desarrollar) | B72, B98 |
-| [B99-C31 — Revisión de enlaces](B99-C31.md) | 📝 ficha (por desarrollar) | B72, B98 |
-| [B99-C32 — Control de contradicciones](B99-C32.md) | 📝 ficha (por desarrollar) | B72, B98 |
-| [B99-C33 — Publicación de notas de investigación](B99-C33.md) | 📝 ficha (por desarrollar) | B72, B98 |
-| [B99-C34 — Gobernanza editorial y corrección pública](B99-C34.md) | 📝 ficha (por desarrollar) | B72, B98 |
+| [B99-C02 — DOI](B99-C02.md) | 📝 ficha (por desarrollar) | B72, B98 |
+| [B99-C03 — Versiones](B99-C03.md) | 📝 ficha (por desarrollar) | B72, B98 |
+| [B99-C04 — Catálogo de países](B99-C04.md) | 📝 ficha (por desarrollar) | B72, B98 |
+| [B99-C05 — Historial normativo](B99-C05.md) | 📝 ficha (por desarrollar) | B72, B98 |
+| [B99-C06 — Seguimiento tecnológico](B99-C06.md) | 📝 ficha (por desarrollar) | B72, B98 |
+| [B99-C07 — Matriz de evidencia](B99-C07.md) | 📝 ficha (por desarrollar) | B72, B98 |
+| [B99-C08 — Actualización humana](B99-C08.md) | 📝 ficha (por desarrollar) | B72, B98 |
+| [B99-C09 — Alertas locales](B99-C09.md) | 📝 ficha (por desarrollar) | B72, B98 |
+| [B99-C10 — Publicación](B99-C10.md) | 📝 ficha (por desarrollar) | B72, B98 |
+| [B99-C11 — Estrategias de búsqueda bibliográfica](B99-C11.md) | 📝 ficha (por desarrollar) | B72, B98 |
+| [B99-C12 — Identificadores DOI y versiones](B99-C12.md) | 📝 ficha (por desarrollar) | B72, B98 |
+| [B99-C13 — Literatura gris y evaluación crítica](B99-C13.md) | 📝 ficha (por desarrollar) | B72, B98 |
+| [B99-C14 — Matriz de afirmaciones y evidencia](B99-C14.md) | 📝 ficha (por desarrollar) | B72, B98 |
+| [B99-C15 — Catálogos de países y operadores](B99-C15.md) | 📝 ficha (por desarrollar) | B72, B98 |
+| [B99-C16 — Seguimiento de legislación y vigencia](B99-C16.md) | 📝 ficha (por desarrollar) | B72, B98 |
+| [B99-C17 — Registro de cambios tecnológicos](B99-C17.md) | 📝 ficha (por desarrollar) | B72, B98 |
+| [B99-C18 — Alertas y deduplicación](B99-C18.md) | 📝 ficha (por desarrollar) | B72, B98 |
+| [B99-C19 — Clasificación de fuentes primarias](B99-C19.md) | 📝 ficha (por desarrollar) | B72, B98 |
+| [B99-C20 — Extracción de metadatos](B99-C20.md) | 📝 ficha (por desarrollar) | B72, B98 |
+| [B99-C21 — Revisión de enlaces](B99-C21.md) | 📝 ficha (por desarrollar) | B72, B98 |
+| [B99-C22 — Control de contradicciones](B99-C22.md) | 📝 ficha (por desarrollar) | B72, B98 |
+| [B99-C23 — Publicación de notas de investigación](B99-C23.md) | 📝 ficha (por desarrollar) | B72, B98 |
+| [B99-C24 — Gobernanza editorial y corrección pública](B99-C24.md) | 📝 ficha (por desarrollar) | B72, B98 |
 <!-- clases:fin -->
 
 ## Clase por clase
@@ -146,17 +146,17 @@ La pregunta de esta clase es cómo encontrar lo que se ha publicado sobre un tem
 
 Un ejemplo breve: quien vigila publicidad de juegos en línea prueba primero una frase corta y obtiene miles de resultados, casi todos irrelevantes. Añade un término y un filtro de fechas, y baja a unos cientos. Esa mejora se mide con dos números, la precisión y la exhaustividad, que veremos en los ejemplos.
 
-Lo que más cuesta es resistirse a quedarse con los primeros resultados y olvidar anotar qué se buscó. Sin ese registro, nadie puede repetir la búsqueda. Esta clase conecta con la C21, que profundiza en las estrategias, y con la C03, que da identificadores a lo encontrado.
+Lo que más cuesta es resistirse a quedarse con los primeros resultados y olvidar anotar qué se buscó. Sin ese registro, nadie puede repetir la búsqueda. Esta clase conecta con la C11, que profundiza en las estrategias, y con la C02, que da identificadores a lo encontrado.
 
-### B99-C03 — DOI
+### B99-C02 — DOI
 
 Esta clase responde a cómo nombrar una obra de forma que nadie la confunda con otra. Un DOI, siglas de identificador de objeto digital, es una cadena que identifica de manera estable un documento. Tiene un prefijo que empieza por 10. y un sufijo elegido por quien lo registra, separados por una barra.
 
 Un ejemplo breve: la misma obra puede aparecer escrita como una dirección web que contiene el DOI, como «doi:» seguido del código o solo con el código. Las tres formas apuntan a lo mismo, y distinguir mayúsculas de minúsculas no tiene sentido, porque los DOI se comparan sin atender a ellas. Normalizarlos permite detectar duplicados.
 
-Lo que suele costar es entender que el DOI identifica, pero no garantiza que el contenido sea bueno ni que el enlace funcione hoy. Es un nombre, no un sello de calidad. La clase conecta con Versiones, porque a veces un DOI cubre una versión y otro DOI cubre la siguiente, y con la C22, que repasa sus casos difíciles.
+Lo que suele costar es entender que el DOI identifica, pero no garantiza que el contenido sea bueno ni que el enlace funcione hoy. Es un nombre, no un sello de calidad. La clase conecta con Versiones, porque a veces un DOI cubre una versión y otro DOI cubre la siguiente, y con la C12, que repasa sus casos difíciles.
 
-### B99-C05 — Versiones
+### B99-C03 — Versiones
 
 La pregunta aquí es qué texto exacto estás citando, cuando un trabajo existe en varias formas. Una obra puede circular como borrador previo a la revisión por pares, como versión aceptada y como versión publicada, y después puede recibir una corrección o una retractación. La idea central es que citar sin decir la versión es citar a medias.
 
@@ -164,39 +164,39 @@ Un ejemplo breve: un informe técnico ficticio aparece en marzo como borrador y 
 
 Cuesta aceptar que las versiones cambian sin avisar con claridad, y que algunos sitios sobrescriben el archivo anterior. Por eso se guarda la fecha en que se leyó. La clase conecta con DOI, que a veces distingue versiones, y con el control de contradicciones, donde dos cifras distintas pueden ser versiones y no desacuerdos reales.
 
-### B99-C07 — Catálogo de países
+### B99-C04 — Catálogo de países
 
 Esta clase pregunta cómo organizar la información cuando cada país tiene su propio marco, sus autoridades y su vocabulario. La idea central es construir un catálogo con campos fijos: país, autoridad competente, tipo de documento, idioma, fecha de consulta y estado de verificación. Un catálogo bien definido permite comparar sin mezclar peras con manzanas.
 
 Un ejemplo breve: dos países ficticios llaman de manera distinta a lo mismo. Uno habla de «licencia» y otro de «autorización». Si el catálogo guarda ambas palabras y una columna con el concepto común, la comparación es posible y se evita traducir mal.
 
-Lo difícil es resistir la tentación de rellenar celdas con lo que uno cree recordar. Ningún dato de un país se presume universal, y todo valor sin fuente se marca como pendiente. La clase conecta con el Historial normativo, que añade el eje del tiempo, y con la C25, que extiende el catálogo a los operadores.
+Lo difícil es resistir la tentación de rellenar celdas con lo que uno cree recordar. Ningún dato de un país se presume universal, y todo valor sin fuente se marca como pendiente. La clase conecta con el Historial normativo, que añade el eje del tiempo, y con la C15, que extiende el catálogo a los operadores.
 
-### B99-C09 — Historial normativo
+### B99-C05 — Historial normativo
 
 La pregunta es qué norma estaba vigente en una fecha concreta, y no solo qué dice la norma hoy. La idea central es tratar cada texto como una línea de versiones: una versión original, modificaciones, derogaciones y textos consolidados. Cada una tiene fecha de publicación y fecha de entrada en vigor, y no siempre coinciden.
 
 Un ejemplo breve: una norma ficticia tiene tres versiones, de 2019, 2021 y 2023. Para analizar un hecho ocurrido en mayo de 2022 corresponde la de 2021, porque la de 2023 todavía no existía. Elegir la versión por la fecha del hecho es la regla básica.
 
-Cuesta distinguir entre la fecha en que se aprobó un texto y la fecha desde la que se aplica. Cuesta también aceptar que esta clase no da asesoría jurídica: describe un método de registro. Conecta con la C26, que trabaja la vigencia con más detalle, y con el catálogo de países, de donde salen las autoridades que publican.
+Cuesta distinguir entre la fecha en que se aprobó un texto y la fecha desde la que se aplica. Cuesta también aceptar que esta clase no da asesoría jurídica: describe un método de registro. Conecta con la C16, que trabaja la vigencia con más detalle, y con el catálogo de países, de donde salen las autoridades que publican.
 
-### B99-C11 — Seguimiento tecnológico
+### B99-C06 — Seguimiento tecnológico
 
 Esta clase responde a cómo vigilar herramientas, formatos y servicios que cambian rápido. La idea central es llevar un registro de cambios con cuatro datos: qué cambió, cuándo, quién lo anunció y dónde está la fuente. Así se evita confiar en la memoria o en rumores de redes sociales.
 
 Un ejemplo breve: una biblioteca de software que usa el observatorio publica una versión nueva que cambia el formato de un archivo. Si el cambio se anota con fecha y con enlace a las notas oficiales, es posible saber desde cuándo los datos antiguos y los nuevos no son comparables.
 
-Lo difícil es separar los cambios que importan de los que son ruido. Una regla útil es preguntar qué decisión cambiaría si el cambio fuera cierto. La clase conecta con la C27, que formaliza el registro, y con las alertas, que avisan de novedades, pero no las juzgan.
+Lo difícil es separar los cambios que importan de los que son ruido. Una regla útil es preguntar qué decisión cambiaría si el cambio fuera cierto. La clase conecta con la C17, que formaliza el registro, y con las alertas, que avisan de novedades, pero no las juzgan.
 
-### B99-C13 — Matriz de evidencia
+### B99-C07 — Matriz de evidencia
 
 La pregunta es cómo saber qué respalda cada cosa que afirmas. La idea central es una tabla donde cada fila es una afirmación y las columnas indican la fuente, el tipo de fuente, la fecha, la fuerza de la evidencia y un estado de revisión. Con ella, cualquier lector puede seguir el rastro desde la frase hasta su apoyo.
 
 Un ejemplo breve: la afirmación «el sistema X redujo el tiempo de respuesta» queda enlazada a un informe técnico y a una medición propia. Si solo hay una fuente de baja fuerza, la matriz lo muestra de inmediato, y la afirmación se redacta con cautela o se retira.
 
-Cuesta mantenerla viva, porque una tabla sin disciplina se llena de filas huérfanas. La clase conecta con la C24, que la desarrolla, y con el control de contradicciones, que se apoya en comparar filas entre sí.
+Cuesta mantenerla viva, porque una tabla sin disciplina se llena de filas huérfanas. La clase conecta con la C14, que la desarrolla, y con el control de contradicciones, que se apoya en comparar filas entre sí.
 
-### B99-C15 — Actualización humana
+### B99-C08 — Actualización humana
 
 Esta clase pregunta qué debe hacer una persona y qué puede hacer una máquina. La idea central es que la automatización sirve para detectar y avisar, y la persona sirve para decidir. Cada actualización pasa por una revisión con nombre, fecha y motivo, y ninguna cifra cambia solo porque una fuente cambió.
 
@@ -204,23 +204,23 @@ Un ejemplo breve: un programa detecta que una página oficial modificó una cifr
 
 Lo que más cuesta es resistir la comodidad de aceptar lo que dice el programa. Es el principio del bloque: vigilancia trazable, no actualización automática sin pruebas. Conecta con Alertas locales, que alimentan la revisión, y con la gobernanza, que fija quién puede aprobar.
 
-### B99-C17 — Alertas locales
+### B99-C09 — Alertas locales
 
 La pregunta de esta clase es cómo enterarse de las novedades sin depender de servicios externos ni exponer datos. La idea central es montar alertas que corran en la propia máquina: una lista de fuentes, una comprobación periódica y un archivo de avisos. Todo se guarda localmente y no hay credenciales ni conexiones a operadores.
 
 Un ejemplo breve: cada semana un script revisa la fecha de modificación de diez páginas oficiales y apunta cuáles cambiaron. No decide si el cambio importa. Solo levanta la mano, y una persona lo mira el lunes.
 
-Cuesta calibrar la frecuencia. Demasiadas alertas cansan y se ignoran, y muy pocas dejan pasar novedades. Conecta con la C28, que enseña a deduplicar avisos repetidos, y con la actualización humana, que decide qué hacer con cada uno.
+Cuesta calibrar la frecuencia. Demasiadas alertas cansan y se ignoran, y muy pocas dejan pasar novedades. Conecta con la C18, que enseña a deduplicar avisos repetidos, y con la actualización humana, que decide qué hacer con cada uno.
 
-### B99-C19 — Publicación
+### B99-C10 — Publicación
 
 Esta clase responde a cómo comunicar lo hallado de forma útil y honesta. La idea central es que una nota de investigación debe decir qué se preguntó, qué se encontró, con qué fuentes, hasta qué fecha y con qué límites. Un lector debe poder distinguir lo comprobado de lo pendiente.
 
 Un ejemplo breve: una nota ficticia resume tres cambios normativos. Cada uno lleva fecha de consulta, enlace a la fuente primaria y un rótulo: «verificado» o «consulta en línea no verificada». Al final incluye una sección con lo que no se pudo confirmar.
 
-Lo difícil es resistirse a pulir tanto el relato que desaparezcan las dudas. Publicar es también fijar una versión. La clase conecta con la C33, que desarrolla la nota, y con la gobernanza editorial, que dice cómo se corrige después.
+Lo difícil es resistirse a pulir tanto el relato que desaparezcan las dudas. Publicar es también fijar una versión. La clase conecta con la C23, que desarrolla la nota, y con la gobernanza editorial, que dice cómo se corrige después.
 
-### B99-C21 — Estrategias de búsqueda bibliográfica
+### B99-C11 — Estrategias de búsqueda bibliográfica
 
 La pregunta es cómo mejorar una búsqueda de forma sistemática. La idea central es iterar: formular, ejecutar, medir y ajustar. Se usan operadores lógicos, términos controlados, sinónimos, truncamientos y la técnica de seguir las citas hacia atrás y hacia delante, desde una obra clave.
 
@@ -228,7 +228,7 @@ Un ejemplo breve: una primera consulta devuelve 120 resultados y solo 18 son rel
 
 Cuesta aceptar que no existe la búsqueda perfecta, solo la que se justifica. Hay que documentar cada versión de la consulta. La clase retoma la Búsqueda bibliográfica y conecta con la Literatura gris, donde las bases habituales no llegan.
 
-### B99-C22 — Identificadores DOI y versiones
+### B99-C12 — Identificadores DOI y versiones
 
 Esta clase profundiza en una pregunta práctica: qué hacer cuando los identificadores no encajan limpiamente. La idea central es que el DOI sirve como clave principal para deduplicar, pero hay casos con DOI distinto para versiones de una misma obra, y casos sin DOI, donde se usan otras claves como el título normalizado y el año.
 
@@ -236,7 +236,7 @@ Un ejemplo breve: siete registros de una búsqueda ficticia colapsan en cuatro o
 
 Lo que cuesta es decidir cuándo dos registros son «la misma obra» y cuándo son versiones distintas que deben conservarse. Conecta con Versiones y con la clase de extracción de metadatos, que obtiene los campos que alimentan estas comparaciones.
 
-### B99-C23 — Literatura gris y evaluación crítica
+### B99-C13 — Literatura gris y evaluación crítica
 
 La pregunta es qué hacer con documentos que no pasaron por una editorial científica: informes de organismos, documentos técnicos, tesis, presentaciones. La idea central es que son fuentes valiosas y a la vez menos controladas, así que se evalúan con criterios explícitos: autoría, fecha, método declarado, finalidad y posibles intereses.
 
@@ -244,23 +244,23 @@ Un ejemplo breve: el informe de una asociación ficticia afirma una cifra sin ex
 
 Cuesta no descartar la literatura gris por prejuicio ni aceptarla por comodidad. Conecta con la Clasificación de fuentes primarias y con la matriz de afirmaciones, donde esa fuerza de evidencia queda anotada.
 
-### B99-C24 — Matriz de afirmaciones y evidencia
+### B99-C14 — Matriz de afirmaciones y evidencia
 
 Esta clase construye en detalle la tabla central del observatorio. La pregunta es cómo medir cuánto respaldo tiene cada afirmación. La idea central es separar la afirmación de la evidencia y darle a cada evidencia un nivel simple, por ejemplo fuerte, moderada o débil, con criterios escritos.
 
 Un ejemplo breve: de diez afirmaciones, seis tienen una fuente primaria, tres solo una secundaria y una ninguna. La matriz permite ver de un vistazo que una de cada diez no tiene respaldo y debe retirarse o marcarse como pendiente.
 
-Lo difícil es no convertir los niveles en una nota mecánica: la fuerza depende del contexto y se razona. Conecta con la Matriz de evidencia de la C13 y con el control de contradicciones, que compara filas.
+Lo difícil es no convertir los niveles en una nota mecánica: la fuerza depende del contexto y se razona. Conecta con la Matriz de evidencia de la C07 y con el control de contradicciones, que compara filas.
 
-### B99-C25 — Catálogos de países y operadores
+### B99-C15 — Catálogos de países y operadores
 
 La pregunta es cómo describir de forma ordenada a quienes actúan dentro de un marco: autoridades, entidades y empresas. La idea central es ampliar el catálogo de países con una segunda tabla de operadores, ligada por una clave, con campos como nombre, estado declarado, fuente y fecha de consulta.
 
 Un ejemplo breve: un operador ficticio cambia de nombre comercial. Si el catálogo guarda una clave estable y una lista de nombres anteriores, el historial no se rompe. Todo dato personal queda fuera, y no hay conexión alguna con operadores: solo se registran datos públicos.
 
-Cuesta distinguir un nombre comercial de una entidad legal. Conecta con el catálogo de países de la C07 y con el seguimiento de legislación, porque los operadores existen dentro de normas que cambian.
+Cuesta distinguir un nombre comercial de una entidad legal. Conecta con el catálogo de países de la C04 y con el seguimiento de legislación, porque los operadores existen dentro de normas que cambian.
 
-### B99-C26 — Seguimiento de legislación y vigencia
+### B99-C16 — Seguimiento de legislación y vigencia
 
 Esta clase responde a cómo saber si una norma sigue aplicándose. La idea central es llevar, para cada texto, una línea de tiempo con fecha de publicación, de entrada en vigor, de modificación y de derogación, junto con la fecha en que alguien verificó el estado.
 
@@ -268,7 +268,7 @@ Un ejemplo breve: una norma ficticia fue verificada hace 339 días. Con un umbra
 
 Lo difícil es aceptar que la vigencia se comprueba, no se presume, y que un portal puede no estar al día. Conecta con el Historial normativo y con la publicación, que debe incluir la fecha de verificación.
 
-### B99-C27 — Registro de cambios tecnológicos
+### B99-C17 — Registro de cambios tecnológicos
 
 La pregunta es cómo documentar de forma útil la evolución de herramientas y formatos. La idea central es un registro ordenado en el tiempo, con una entrada por cambio, que indica el componente, la versión anterior y la nueva, el impacto esperado y la fuente.
 
@@ -276,7 +276,7 @@ Un ejemplo breve: una herramienta de análisis cambia la forma de redondear. Si 
 
 Cuesta tener constancia, porque anotar un cambio parece trabajo sin recompensa inmediata. La recompensa llega cuando algo falla y el registro permite encontrar la causa. Conecta con el Seguimiento tecnológico y con la gobernanza, donde se decide quién aprueba los cambios.
 
-### B99-C28 — Alertas y deduplicación
+### B99-C18 — Alertas y deduplicación
 
 Esta clase pregunta cómo evitar que la misma novedad llegue diez veces. La idea central es comparar avisos con una medida de similitud. Una muy usada es la de Jaccard, que divide el número de palabras compartidas entre el número de palabras distintas en total de los dos textos.
 
@@ -284,7 +284,7 @@ Un ejemplo breve: dos titulares ficticios comparten nueve palabras de un total d
 
 Cuesta elegir el umbral: muy bajo junta cosas distintas y muy alto deja duplicados. Conviene probar con ejemplos reales y ajustar. Conecta con las Alertas locales y con la identificación de DOI, que ofrece una clave más fiable cuando existe.
 
-### B99-C29 — Clasificación de fuentes primarias
+### B99-C19 — Clasificación de fuentes primarias
 
 La pregunta es qué distingue a una fuente primaria de una secundaria y por qué importa. La idea central es que la primaria es el documento original, como el texto de una norma, el artículo con los datos o el comunicado oficial, y la secundaria lo comenta o resume. Cuando hay duda, se sube hasta el original.
 
@@ -292,7 +292,7 @@ Un ejemplo breve: un blog afirma que una autoridad publicó una guía. El blog e
 
 Cuesta cuando el original no es accesible y solo queda la copia. Entonces se declara. La clase conecta con la Literatura gris y con el control de contradicciones, porque casi todas las contradicciones nacen de citar una secundaria deformada.
 
-### B99-C30 — Extracción de metadatos
+### B99-C20 — Extracción de metadatos
 
 Esta clase responde a cómo sacar los datos de descripción de una obra de forma ordenada: título, autores, año, revista, identificador, resumen y lengua. La idea central es definir un esquema fijo y validar cada registro contra él, sin inventar los campos que faltan.
 
@@ -300,7 +300,7 @@ Un ejemplo breve: de una lista de cien registros, doce no traen año. Se anota e
 
 Cuesta aceptar un campo vacío, porque parece un fallo. Es una información honesta. Conecta con DOI y versiones, que usan estos campos, y con Revisión de enlaces, que usa la dirección guardada.
 
-### B99-C31 — Revisión de enlaces
+### B99-C21 — Revisión de enlaces
 
 La pregunta es cuántos de los enlaces del observatorio siguen funcionando y cómo se mide. La idea central es revisar una muestra de forma periódica, registrar el resultado de cada comprobación y estimar la proporción de enlaces rotos con un margen de incertidumbre.
 
@@ -308,7 +308,7 @@ Un ejemplo breve: de una muestra de 50 enlaces, cuatro fallan, es decir un 8 %. 
 
 Cuesta distinguir un fallo temporal de un enlace muerto. Se repite la comprobación en días distintos antes de concluir. Conecta con la Extracción de metadatos y con la gobernanza, que decide qué hacer con un enlace perdido.
 
-### B99-C32 — Control de contradicciones
+### B99-C22 — Control de contradicciones
 
 Esta clase pregunta qué hacer cuando dos fuentes dicen cosas distintas. La idea central es no resolver el desacuerdo a ojo: primero se comprueba si hablan de lo mismo, en la misma fecha y con la misma versión. Muchas contradicciones desaparecen al hacerlo.
 
@@ -316,15 +316,15 @@ Un ejemplo breve: dos fuentes dan cifras distintas de un indicador. Al revisar, 
 
 Cuesta tolerar un desacuerdo sin cerrarlo a la fuerza. Un desacuerdo abierto, bien anotado, es mejor que una falsa unanimidad. Conecta con las Versiones, la Matriz y la Clasificación de fuentes primarias.
 
-### B99-C33 — Publicación de notas de investigación
+### B99-C23 — Publicación de notas de investigación
 
 La pregunta es cómo escribir una nota breve que otras personas puedan usar y verificar. La idea central es una estructura constante: pregunta, método de búsqueda, hallazgos, límites, fecha de corte y fuentes con su estado de verificación. Cada nota se publica como una versión fechada.
 
 Un ejemplo breve: una nota ficticia sobre una modificación normativa dedica un párrafo a lo comprobado en la fuente primaria y otro a lo que sigue pendiente. El lector sabe en qué punto apoyarse y en cuál esperar.
 
-Cuesta escribir con sencillez sin exagerar la certeza. Ningún titular debe prometer más de lo que la matriz sostiene. Conecta con la Publicación de la C19 y con la gobernanza editorial, que gestiona las correcciones.
+Cuesta escribir con sencillez sin exagerar la certeza. Ningún titular debe prometer más de lo que la matriz sostiene. Conecta con la Publicación de la C10 y con la gobernanza editorial, que gestiona las correcciones.
 
-### B99-C34 — Gobernanza editorial y corrección pública
+### B99-C24 — Gobernanza editorial y corrección pública
 
 La última clase responde a quién decide, cómo se corrige y cómo se rinde cuentas. La idea central es fijar por escrito los roles, el procedimiento de revisión, los criterios para retirar o corregir una nota y un registro público de correcciones.
 

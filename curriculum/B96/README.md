@@ -106,7 +106,7 @@ flowchart TD
   VI --> ME
 ```
 
-La primera figura es el mapa de las veintiséis clases en su orden de estudio. La fila superior recoge las diez clases de la fase conceptual; las filas de abajo, las dieciséis de profundización. Los colores distinguen las fases, y las flechas marcan el sentido de la lectura. Un detalle de numeración: en la fase conceptual los identificadores avanzan de dos en dos (C01, C03, C05 y así hasta C19) y en la segunda avanzan de uno en uno (C21 a C36). Es una herencia del temario. No indica dificultad. Manda la secuencia, no el número.
+La primera figura es el mapa de las veintiséis clases en su orden de estudio. La fila superior recoge las diez clases de la fase conceptual; las filas de abajo, las dieciséis de profundización. Los colores distinguen las fases, y las flechas marcan el sentido de la lectura. Las clases se numeran de forma consecutiva, de C01 a C26, en el mismo orden en que se estudian.
 
 ![Mapa de las veintiséis clases de B96 en dos fases](../../assets/diagrams/B96/01-mapa-de-clases.svg)
 
@@ -122,31 +122,31 @@ Lee los filtros en orden, de arriba abajo. El primero, la jerarquía, evita comp
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
 | [B96-C01 — Jerarquía normativa](B96-C01.md) | 📝 ficha (por desarrollar) | B05 |
-| [B96-C03 — Licencias](B96-C03.md) | 📝 ficha (por desarrollar) | B05 |
-| [B96-C05 — Jurisdicción](B96-C05.md) | 📝 ficha (por desarrollar) | B05 |
-| [B96-C07 — Impuestos](B96-C07.md) | 📝 ficha (por desarrollar) | B05 |
-| [B96-C09 — Protección del consumidor](B96-C09.md) | 📝 ficha (por desarrollar) | B05 |
-| [B96-C11 — Publicidad](B96-C11.md) | 📝 ficha (por desarrollar) | B05 |
-| [B96-C13 — Intermediarios](B96-C13.md) | 📝 ficha (por desarrollar) | B05 |
-| [B96-C15 — Protección de datos](B96-C15.md) | 📝 ficha (por desarrollar) | B05 |
-| [B96-C17 — Vigencia](B96-C17.md) | 📝 ficha (por desarrollar) | B05 |
-| [B96-C19 — Evidencia primaria](B96-C19.md) | 📝 ficha (por desarrollar) | B05 |
-| [B96-C21 — Constitución, leyes y reglamentos](B96-C21.md) | 📝 ficha (por desarrollar) | B05 |
-| [B96-C22 — Competencia administrativa y judicial](B96-C22.md) | 📝 ficha (por desarrollar) | B05 |
-| [B96-C23 — Jurisdicciones nacionales y subnacionales](B96-C23.md) | 📝 ficha (por desarrollar) | B05 |
-| [B96-C24 — Licencias y concesiones](B96-C24.md) | 📝 ficha (por desarrollar) | B05 |
-| [B96-C25 — Monopolios y modelos mixtos](B96-C25.md) | 📝 ficha (por desarrollar) | B05 |
-| [B96-C26 — Legalidad de operadores digitales](B96-C26.md) | 📝 ficha (por desarrollar) | B05 |
-| [B96-C27 — Publicidad y menores](B96-C27.md) | 📝 ficha (por desarrollar) | B05 |
-| [B96-C28 — Intermediarios y pagos](B96-C28.md) | 📝 ficha (por desarrollar) | B05 |
-| [B96-C29 — Prevención de lavado de activos](B96-C29.md) | 📝 ficha (por desarrollar) | B05 |
-| [B96-C30 — Fiscalidad y remisión a B102](B96-C30.md) | 📝 ficha (por desarrollar) | B05 |
-| [B96-C31 — Contratos y controversias](B96-C31.md) | 📝 ficha (por desarrollar) | B05 |
-| [B96-C32 — Regulación transfronteriza](B96-C32.md) | 📝 ficha (por desarrollar) | B05 |
-| [B96-C33 — Historia legislativa y versiones](B96-C33.md) | 📝 ficha (por desarrollar) | B05 |
-| [B96-C34 — Lectura de resoluciones y sentencias](B96-C34.md) | 📝 ficha (por desarrollar) | B05 |
-| [B96-C35 — Comparación jurídica y límites](B96-C35.md) | 📝 ficha (por desarrollar) | B05 |
-| [B96-C36 — Matriz de evidencia con fecha de consulta](B96-C36.md) | 📝 ficha (por desarrollar) | B05 |
+| [B96-C02 — Licencias](B96-C02.md) | 📝 ficha (por desarrollar) | B05 |
+| [B96-C03 — Jurisdicción](B96-C03.md) | 📝 ficha (por desarrollar) | B05 |
+| [B96-C04 — Impuestos](B96-C04.md) | 📝 ficha (por desarrollar) | B05 |
+| [B96-C05 — Protección del consumidor](B96-C05.md) | 📝 ficha (por desarrollar) | B05 |
+| [B96-C06 — Publicidad](B96-C06.md) | 📝 ficha (por desarrollar) | B05 |
+| [B96-C07 — Intermediarios](B96-C07.md) | 📝 ficha (por desarrollar) | B05 |
+| [B96-C08 — Protección de datos](B96-C08.md) | 📝 ficha (por desarrollar) | B05 |
+| [B96-C09 — Vigencia](B96-C09.md) | 📝 ficha (por desarrollar) | B05 |
+| [B96-C10 — Evidencia primaria](B96-C10.md) | 📝 ficha (por desarrollar) | B05 |
+| [B96-C11 — Constitución, leyes y reglamentos](B96-C11.md) | 📝 ficha (por desarrollar) | B05 |
+| [B96-C12 — Competencia administrativa y judicial](B96-C12.md) | 📝 ficha (por desarrollar) | B05 |
+| [B96-C13 — Jurisdicciones nacionales y subnacionales](B96-C13.md) | 📝 ficha (por desarrollar) | B05 |
+| [B96-C14 — Licencias y concesiones](B96-C14.md) | 📝 ficha (por desarrollar) | B05 |
+| [B96-C15 — Monopolios y modelos mixtos](B96-C15.md) | 📝 ficha (por desarrollar) | B05 |
+| [B96-C16 — Legalidad de operadores digitales](B96-C16.md) | 📝 ficha (por desarrollar) | B05 |
+| [B96-C17 — Publicidad y menores](B96-C17.md) | 📝 ficha (por desarrollar) | B05 |
+| [B96-C18 — Intermediarios y pagos](B96-C18.md) | 📝 ficha (por desarrollar) | B05 |
+| [B96-C19 — Prevención de lavado de activos](B96-C19.md) | 📝 ficha (por desarrollar) | B05 |
+| [B96-C20 — Fiscalidad y remisión a B102](B96-C20.md) | 📝 ficha (por desarrollar) | B05 |
+| [B96-C21 — Contratos y controversias](B96-C21.md) | 📝 ficha (por desarrollar) | B05 |
+| [B96-C22 — Regulación transfronteriza](B96-C22.md) | 📝 ficha (por desarrollar) | B05 |
+| [B96-C23 — Historia legislativa y versiones](B96-C23.md) | 📝 ficha (por desarrollar) | B05 |
+| [B96-C24 — Lectura de resoluciones y sentencias](B96-C24.md) | 📝 ficha (por desarrollar) | B05 |
+| [B96-C25 — Comparación jurídica y límites](B96-C25.md) | 📝 ficha (por desarrollar) | B05 |
+| [B96-C26 — Matriz de evidencia con fecha de consulta](B96-C26.md) | 📝 ficha (por desarrollar) | B05 |
 <!-- clases:fin -->
 
 Una advertencia de estado, para ser claros. Las veintiséis clases de este bloque son **fichas por desarrollar**. El temario está revisado, pero el contenido de cada clase aún no está escrito. El estado de cada clase figura en la tabla de clases de la guía del bloque y el de todo el programa en el [estado del programa](../../docs/status.md); ninguna se considera completa sin revisión humana independiente. Esta guía existe para que puedas estudiar el tema desde ya con el hilo claro, sin esperar a las clases.
@@ -157,157 +157,157 @@ Una advertencia de estado, para ser claros. Las veintiséis clases de este bloqu
 
 La pregunta de esta clase es: cuando dos normas dicen cosas distintas, ¿cuál gana? La idea central es que las normas no valen todas lo mismo. Forman una escala. En lo más alto suele estar la norma fundamental del Estado; debajo, las leyes aprobadas por el órgano legislativo; más abajo, los reglamentos del poder ejecutivo; y, al pie, las resoluciones y circulares de organismos concretos. Una regla inferior no puede contradecir a una superior.
 
-Un ejemplo ficticio. En el Estado Alfa, una ley fija que cierto sorteo necesita autorización previa. Un reglamento dice que basta un aviso. Si ambos regulan lo mismo, el reglamento choca con la ley y, por jerarquía, pierde. Lo que suele costar es que no todos los sistemas ordenan igual, y que hay normas de varios niveles territoriales. Esta clase abre la puerta a C21 y a casi todo lo que sigue.
+Un ejemplo ficticio. En el Estado Alfa, una ley fija que cierto sorteo necesita autorización previa. Un reglamento dice que basta un aviso. Si ambos regulan lo mismo, el reglamento choca con la ley y, por jerarquía, pierde. Lo que suele costar es que no todos los sistemas ordenan igual, y que hay normas de varios niveles territoriales. Esta clase abre la puerta a C11 y a casi todo lo que sigue.
 
-### B96-C03 — Licencias
+### B96-C02 — Licencias
 
 La pregunta es: ¿quién permite que una actividad exista y bajo qué condiciones? Una licencia es una autorización que concede una autoridad para ejercer una actividad que, sin ella, no estaría permitida. La idea central es que la licencia no es un simple trámite: fija requisitos, plazos, obligaciones y causas de retirada.
 
-Ejemplo ficticio. La Autoridad de Juegos de Alfa concede a una empresa una licencia por cinco años, con la obligación de informar cada trimestre. Quien analiza el caso debe distinguir qué actividad cubre, en qué territorio y hasta cuándo. Lo difícil es que el mismo nombre, «licencia», designa figuras distintas según el lugar. Conecta con C24, donde se contrasta con la concesión, y con C26, donde se aplica a operadores digitales.
+Ejemplo ficticio. La Autoridad de Juegos de Alfa concede a una empresa una licencia por cinco años, con la obligación de informar cada trimestre. Quien analiza el caso debe distinguir qué actividad cubre, en qué territorio y hasta cuándo. Lo difícil es que el mismo nombre, «licencia», designa figuras distintas según el lugar. Conecta con C14, donde se contrasta con la concesión, y con C16, donde se aplica a operadores digitales.
 
-### B96-C05 — Jurisdicción
+### B96-C03 — Jurisdicción
 
 La pregunta es: ¿qué ordenamiento y qué autoridades pueden ocuparse de este hecho? La jurisdicción es el ámbito dentro del cual un Estado o un tribunal puede aplicar sus normas y decidir. Intuitivamente, es el «mapa de quién manda dónde». La idea central es que los hechos digitales cruzan fronteras con facilidad, pero las normas no.
 
-Ejemplo ficticio. Una persona residente en Alfa usa un servicio alojado en Beta que pertenece a una empresa de Gamma. ¿Qué ley se aplica? Depende del criterio que se use: dónde está la persona, dónde está la empresa, dónde se dirige la oferta. Esto cuesta porque no hay una respuesta única y porque los criterios cambian según la materia. Enlaza con C22, C23 y C32.
+Ejemplo ficticio. Una persona residente en Alfa usa un servicio alojado en Beta que pertenece a una empresa de Gamma. ¿Qué ley se aplica? Depende del criterio que se use: dónde está la persona, dónde está la empresa, dónde se dirige la oferta. Esto cuesta porque no hay una respuesta única y porque los criterios cambian según la materia. Enlaza con C12, C13 y C22.
 
-### B96-C07 — Impuestos
+### B96-C04 — Impuestos
 
 La pregunta es: ¿qué carga económica impone el Estado a esta actividad y cómo se identifica en la fuente? Un impuesto es una prestación que el Estado exige por ley, sin contraprestación directa. La idea central de esta clase es aprender a reconocer los elementos de cualquier tributo: quién lo paga, sobre qué base, con qué tasa, cuándo y ante quién.
 
-Ejemplo ficticio. Una ley de Alfa grava con un porcentaje los ingresos netos de los operadores. Para analizarla no basta con la tasa. Hay que mirar qué se entiende por ingreso neto, qué se descuenta y desde cuándo rige. Lo que suele costar es confundir impuesto, tasa administrativa y contribución. Esta clase solo reconoce la figura; el cálculo y la fiscalidad internacional quedan para C30 y para B102.
+Ejemplo ficticio. Una ley de Alfa grava con un porcentaje los ingresos netos de los operadores. Para analizarla no basta con la tasa. Hay que mirar qué se entiende por ingreso neto, qué se descuenta y desde cuándo rige. Lo que suele costar es confundir impuesto, tasa administrativa y contribución. Esta clase solo reconoce la figura; el cálculo y la fiscalidad internacional quedan para C20 y para B102.
 
-### B96-C09 — Protección del consumidor
+### B96-C05 — Protección del consumidor
 
 La pregunta es: ¿qué derechos tiene quien contrata un servicio y cómo se hacen valer? La idea central es que el consumidor se considera la parte más débil en la relación, por lo que muchas normas lo protegen con información obligatoria, límites a cláusulas abusivas, derecho de reclamación y, a veces, plazos para desistir.
 
-Ejemplo ficticio. Una plataforma de Alfa cambia sus condiciones sin avisar y retiene un saldo. El análisis pregunta qué norma de consumo existe, a quién se aplica y qué autoridad recibe reclamaciones. Cuesta separar lo que dice el contrato de lo que la ley impone aunque el contrato diga otra cosa. Conecta con C11, C27 y C31.
+Ejemplo ficticio. Una plataforma de Alfa cambia sus condiciones sin avisar y retiene un saldo. El análisis pregunta qué norma de consumo existe, a quién se aplica y qué autoridad recibe reclamaciones. Cuesta separar lo que dice el contrato de lo que la ley impone aunque el contrato diga otra cosa. Conecta con C06, C17 y C21.
 
-### B96-C11 — Publicidad
+### B96-C06 — Publicidad
 
 La pregunta es: ¿qué se puede decir al público sobre un servicio y qué no? La publicidad es toda comunicación pensada para promover una oferta. La idea central es que las normas suelen exigir que sea veraz, identificable como publicidad y no engañosa, y a veces limitan horarios, canales o contenidos.
 
-Ejemplo ficticio. Un anuncio de Alfa promete «ganar seguro». El método no pregunta si el anuncio es atractivo, sino qué norma de publicidad aplica, qué dice sobre promesas de resultado y qué organismo vigila. Lo difícil es que las reglas varían según el medio y el público. Prepara el terreno para C27, sobre menores, y conecta con la clase de consumidor.
+Ejemplo ficticio. Un anuncio de Alfa promete «ganar seguro». El método no pregunta si el anuncio es atractivo, sino qué norma de publicidad aplica, qué dice sobre promesas de resultado y qué organismo vigila. Lo difícil es que las reglas varían según el medio y el público. Prepara el terreno para C17, sobre menores, y conecta con la clase de consumidor.
 
-### B96-C13 — Intermediarios
+### B96-C07 — Intermediarios
 
 La pregunta es: ¿qué papel jurídico tienen quienes están entre el servicio y la persona, como agentes, afiliados, plataformas o procesadores? La idea central es que un intermediario puede tener obligaciones propias, o ninguna, o una responsabilidad compartida con quien presta el servicio, y que esto depende de cómo la norma lo define.
 
-Ejemplo ficticio. Un sitio de Beta recomienda operadores a cambio de una comisión. Para el análisis importa si la ley de Alfa lo considera publicidad, mediación o un servicio autorizable. Cuesta porque los nombres se parecen y los regímenes no. Esta clase se profundiza en C28, donde aparecen los pagos.
+Ejemplo ficticio. Un sitio de Beta recomienda operadores a cambio de una comisión. Para el análisis importa si la ley de Alfa lo considera publicidad, mediación o un servicio autorizable. Cuesta porque los nombres se parecen y los regímenes no. Esta clase se profundiza en C18, donde aparecen los pagos.
 
-### B96-C15 — Protección de datos
+### B96-C08 — Protección de datos
 
 La pregunta es: ¿qué reglas gobiernan el tratamiento de información sobre personas? Los datos personales son los que identifican o hacen identificable a alguien. La idea central es que casi todos los regímenes exigen una base para tratarlos, finalidades claras, medidas de seguridad y derechos para el titular.
 
-Ejemplo ficticio. Un operador de Alfa conserva datos de usuarios durante años sin fijar una finalidad. El análisis mira qué ley aplica, qué autoridad supervisa y qué plazos de conservación se prevén. Lo que cuesta es que la protección de datos tiene alcance extraterritorial en algunos sistemas. Este programa trabaja solo con datos sintéticos; aquí aprendes el marco, no a manejar datos reales. Conecta con C32.
+Ejemplo ficticio. Un operador de Alfa conserva datos de usuarios durante años sin fijar una finalidad. El análisis mira qué ley aplica, qué autoridad supervisa y qué plazos de conservación se prevén. Lo que cuesta es que la protección de datos tiene alcance extraterritorial en algunos sistemas. Este programa trabaja solo con datos sintéticos; aquí aprendes el marco, no a manejar datos reales. Conecta con C22.
 
-### B96-C17 — Vigencia
+### B96-C09 — Vigencia
 
 La pregunta es: ¿esta norma estaba en vigor en la fecha que me interesa? La vigencia es el periodo durante el cual una norma produce efectos. La idea central es que toda norma tiene una fecha de entrada en vigor y puede tener una de salida, y que existen modificaciones, derogaciones y disposiciones transitorias.
 
-Ejemplo ficticio. La Ley de Alfa entró en vigor el 1 de enero de 2025 y fue sustituida el 30 de junio de 2026. Un hecho de marzo de 2025 se rige por la primera. Un hecho de agosto de 2026 se rige por la segunda. Lo difícil es el régimen transitorio, que a veces mantiene la norma vieja para casos anteriores. Alimenta C33 y la matriz de C36.
+Ejemplo ficticio. La Ley de Alfa entró en vigor el 1 de enero de 2025 y fue sustituida el 30 de junio de 2026. Un hecho de marzo de 2025 se rige por la primera. Un hecho de agosto de 2026 se rige por la segunda. Lo difícil es el régimen transitorio, que a veces mantiene la norma vieja para casos anteriores. Alimenta C23 y la matriz de C26.
 
-### B96-C19 — Evidencia primaria
+### B96-C10 — Evidencia primaria
 
 La pregunta es: ¿qué cuenta como prueba de que una norma existe y dice lo que afirmo? La evidencia primaria es el texto oficial publicado por la autoridad competente: el boletín, la gaceta o la base oficial. La idea central es que una cita de segunda mano es una pista, no una prueba.
 
-Ejemplo ficticio. Un artículo de prensa dice que Alfa prohibió cierta práctica. El analista busca el texto oficial, anota fecha y versión, y compara. Si no lo encuentra, escribe «consulta en línea no verificada». Cuesta resistir la tentación de aceptar el resumen. Esta clase es la base de C34, la lectura de resoluciones, y de la matriz final.
+Ejemplo ficticio. Un artículo de prensa dice que Alfa prohibió cierta práctica. El analista busca el texto oficial, anota fecha y versión, y compara. Si no lo encuentra, escribe «consulta en línea no verificada». Cuesta resistir la tentación de aceptar el resumen. Esta clase es la base de C24, la lectura de resoluciones, y de la matriz final.
 
-### B96-C21 — Constitución, leyes y reglamentos
+### B96-C11 — Constitución, leyes y reglamentos
 
 La pregunta es: ¿qué tipo de norma es este texto y qué fuerza tiene? Esta clase profundiza la jerarquía. La constitución organiza el poder y fija derechos; la ley desarrolla esos principios; el reglamento detalla cómo se aplica la ley. La idea central es identificar el rango de cada texto antes de comparar.
 
-Ejemplo ficticio. En Alfa, un decreto del gobierno regula un trámite que la ley deja abierto. Eso es un desarrollo normal. Si el decreto crea una obligación nueva que la ley no prevé, hay un problema de rango. Cuesta porque los nombres de las normas varían entre países: lo que aquí llamamos decreto allá puede tener fuerza de ley. Conecta con C01 y C22.
+Ejemplo ficticio. En Alfa, un decreto del gobierno regula un trámite que la ley deja abierto. Eso es un desarrollo normal. Si el decreto crea una obligación nueva que la ley no prevé, hay un problema de rango. Cuesta porque los nombres de las normas varían entre países: lo que aquí llamamos decreto allá puede tener fuerza de ley. Conecta con C01 y C12.
 
-### B96-C22 — Competencia administrativa y judicial
+### B96-C12 — Competencia administrativa y judicial
 
 La pregunta es: ¿quién decide, un organismo administrativo o un tribunal? Competencia es la facultad legal de una autoridad para actuar en un asunto. La idea central es que una autoridad solo puede hacer lo que su norma le permite, y que existen vías para impugnar sus decisiones.
 
-Ejemplo ficticio. La Autoridad de Juegos de Alfa multa a un operador. La empresa puede recurrir primero ante la propia administración y luego ante un tribunal. Un acto dictado por un organismo sin competencia puede ser anulado aunque su contenido fuera razonable. Lo difícil es seguir la cadena de recursos. Conecta con C05, C23 y C34.
+Ejemplo ficticio. La Autoridad de Juegos de Alfa multa a un operador. La empresa puede recurrir primero ante la propia administración y luego ante un tribunal. Un acto dictado por un organismo sin competencia puede ser anulado aunque su contenido fuera razonable. Lo difícil es seguir la cadena de recursos. Conecta con C03, C13 y C24.
 
-### B96-C23 — Jurisdicciones nacionales y subnacionales
+### B96-C13 — Jurisdicciones nacionales y subnacionales
 
 La pregunta es: ¿quién regula, el Estado central o las divisiones internas, como provincias, estados o municipios? La idea central es que en muchos países el poder se reparte. Una materia puede ser exclusiva del nivel nacional, del nivel regional o compartida.
 
-Ejemplo ficticio. En el Estado federal de Delta, la ley nacional fija un marco y cada provincia concede sus propias licencias. Comparar «Delta» sin especificar la provincia sería un error. Cuesta porque la distribución de competencias se define en la norma fundamental y cambia mucho de un país a otro. Enlaza con C05 y C24.
+Ejemplo ficticio. En el Estado federal de Delta, la ley nacional fija un marco y cada provincia concede sus propias licencias. Comparar «Delta» sin especificar la provincia sería un error. Cuesta porque la distribución de competencias se define en la norma fundamental y cambia mucho de un país a otro. Enlaza con C03 y C14.
 
-### B96-C24 — Licencias y concesiones
+### B96-C14 — Licencias y concesiones
 
 La pregunta es: ¿en qué se diferencia permitir una actividad de encargar a alguien un servicio que el Estado considera propio? La licencia autoriza a un particular a ejercer una actividad. La concesión traslada, por un tiempo y con condiciones, la gestión de un servicio o bien público a un tercero. La idea central es leer el instrumento y no el nombre.
 
-Ejemplo ficticio. Alfa convoca una concesión de diez años para operar un servicio con reglas de precio y de reversión al terminar. Un analista debe mirar duración, exclusividad, canon y causas de extinción. Cuesta porque algunos sistemas mezclan los términos. Conecta con C03 y C25.
+Ejemplo ficticio. Alfa convoca una concesión de diez años para operar un servicio con reglas de precio y de reversión al terminar. Un analista debe mirar duración, exclusividad, canon y causas de extinción. Cuesta porque algunos sistemas mezclan los términos. Conecta con C02 y C15.
 
-### B96-C25 — Monopolios y modelos mixtos
+### B96-C15 — Monopolios y modelos mixtos
 
 La pregunta es: ¿quién puede ofrecer el servicio: solo el Estado, solo privados, o ambos bajo reglas distintas? Un monopolio es un régimen en el que un único operador, público o privado, tiene el derecho exclusivo. Un modelo mixto combina operadores públicos y privados. La idea central es describir el modelo por su estructura, no por su etiqueta política.
 
-Ejemplo ficticio. En el Estado Gamma un organismo público opera el servicio y varios privados lo comercializan como agentes. Para describirlo hay que anotar quién fija las reglas, quién cobra y quién supervisa. Cuesta evitar juicios de valor. Conecta con C24 y C26.
+Ejemplo ficticio. En el Estado Gamma un organismo público opera el servicio y varios privados lo comercializan como agentes. Para describirlo hay que anotar quién fija las reglas, quién cobra y quién supervisa. Cuesta evitar juicios de valor. Conecta con C14 y C16.
 
-### B96-C26 — Legalidad de operadores digitales
+### B96-C16 — Legalidad de operadores digitales
 
 La pregunta es: ¿cómo se determina si un operador en línea es legal en un lugar? La idea central es que «legal» no es una propiedad del sitio web, sino una relación entre un operador, un territorio, una actividad y una fecha. Se comprueba con registros oficiales de licencias, no con la apariencia del sitio ni con sus propias afirmaciones.
 
-Ejemplo ficticio. Un sitio dice tener «licencia internacional». El método pregunta: ¿expedida por quién?, ¿para qué territorio?, ¿vigente en qué fecha?, ¿aparece en el registro oficial? Cuesta porque la autopromoción abunda. Este bloque no cataloga operadores ni recomienda ninguno. Conecta con C03, C05 y C36.
+Ejemplo ficticio. Un sitio dice tener «licencia internacional». El método pregunta: ¿expedida por quién?, ¿para qué territorio?, ¿vigente en qué fecha?, ¿aparece en el registro oficial? Cuesta porque la autopromoción abunda. Este bloque no cataloga operadores ni recomienda ninguno. Conecta con C02, C03 y C26.
 
-### B96-C27 — Publicidad y menores
+### B96-C17 — Publicidad y menores
 
 La pregunta es: ¿qué protección especial existe frente a la publicidad dirigida a personas menores de edad? La idea central es que muchos sistemas fijan límites estrictos o prohibiciones, definen la edad mínima aplicable y exigen controles de acceso.
 
-Ejemplo ficticio. Alfa prohíbe anuncios en espacios donde el público sea mayoritariamente menor. El análisis estudia cómo define la norma «dirigido a menores», qué edad fija y qué sanciones prevé. Lo que cuesta es que la edad mínima y los criterios varían entre lugares y deben verificarse en la fuente. Conecta con C11 y C09, y con la ética del programa: nada de promoción a menores.
+Ejemplo ficticio. Alfa prohíbe anuncios en espacios donde el público sea mayoritariamente menor. El análisis estudia cómo define la norma «dirigido a menores», qué edad fija y qué sanciones prevé. Lo que cuesta es que la edad mínima y los criterios varían entre lugares y deben verificarse en la fuente. Conecta con C06 y C05, y con la ética del programa: nada de promoción a menores.
 
-### B96-C28 — Intermediarios y pagos
+### B96-C18 — Intermediarios y pagos
 
 La pregunta es: ¿qué reglas rigen a quienes mueven el dinero y qué responsabilidad tienen? La idea central es que los procesadores de pago, bancos y monederos están sujetos a su propia regulación financiera, que puede restringir ciertos usos y exigir controles.
 
-Ejemplo ficticio. En Alfa, una norma financiera obliga a los procesadores a verificar la licencia de un operador antes de procesar pagos. El análisis mira qué institución emite la norma, a quién obliga y qué sanción prevé. Este programa no maneja transacciones ni conexiones reales: solo estudia el marco. Cuesta no confundir la regulación financiera con la del juego. Conecta con C13 y C29.
+Ejemplo ficticio. En Alfa, una norma financiera obliga a los procesadores a verificar la licencia de un operador antes de procesar pagos. El análisis mira qué institución emite la norma, a quién obliga y qué sanción prevé. Este programa no maneja transacciones ni conexiones reales: solo estudia el marco. Cuesta no confundir la regulación financiera con la del juego. Conecta con C07 y C19.
 
-### B96-C29 — Prevención de lavado de activos
+### B96-C19 — Prevención de lavado de activos
 
 La pregunta es: ¿qué obligaciones existen para evitar que se use una actividad para dar apariencia legal a dinero de origen ilícito? La idea central es que muchos sistemas imponen a ciertos sujetos deberes de identificación de clientes, conservación de registros y reporte de operaciones sospechosas.
 
-Ejemplo ficticio. Alfa designa a los operadores autorizados como «sujetos obligados». El análisis estudia qué deberes les impone, qué autoridad los supervisa y qué umbrales se fijan, que hay que leer en la fuente y fechar. Cuesta porque los umbrales cambian y no se deben dar de memoria. Conecta con C28 y C32.
+Ejemplo ficticio. Alfa designa a los operadores autorizados como «sujetos obligados». El análisis estudia qué deberes les impone, qué autoridad los supervisa y qué umbrales se fijan, que hay que leer en la fuente y fechar. Cuesta porque los umbrales cambian y no se deben dar de memoria. Conecta con C18 y C22.
 
-### B96-C30 — Fiscalidad y remisión a B102
+### B96-C20 — Fiscalidad y remisión a B102
 
 La pregunta es: ¿cuándo una cuestión es tributaria y adónde enviarla? Esta clase no calcula impuestos: enseña a clasificar la pregunta y a derivarla. La idea central es separar lo que pertenece al derecho comparado general de lo que exige el tratamiento especializado de B102.
 
-Ejemplo ficticio. Alguien pregunta si ciertos ingresos tributan en Alfa. El método responde: es tributaria, depende de residencia, tipo de ingreso y fecha, y se resuelve con la norma vigente y con un profesional, no con una regla general. Cuesta resistir la respuesta rápida. Conecta con C07 y con B102.
+Ejemplo ficticio. Alguien pregunta si ciertos ingresos tributan en Alfa. El método responde: es tributaria, depende de residencia, tipo de ingreso y fecha, y se resuelve con la norma vigente y con un profesional, no con una regla general. Cuesta resistir la respuesta rápida. Conecta con C04 y con B102.
 
-### B96-C31 — Contratos y controversias
+### B96-C21 — Contratos y controversias
 
 La pregunta es: ¿qué dicen los contratos de un servicio sobre la ley aplicable y cómo se resuelven los conflictos? La idea central es que los términos y condiciones suelen incluir cláusulas de ley aplicable, foro y arbitraje, pero esas cláusulas tienen límites cuando chocan con normas imperativas, como las de consumo.
 
-Ejemplo ficticio. Un contrato elige los tribunales de Beta. El consumidor reside en Alfa, cuya ley protege su derecho a litigar en casa. El análisis pregunta qué prevalece. Cuesta porque la respuesta depende de la norma y de la fecha. Conecta con C09, C22 y C32.
+Ejemplo ficticio. Un contrato elige los tribunales de Beta. El consumidor reside en Alfa, cuya ley protege su derecho a litigar en casa. El análisis pregunta qué prevalece. Cuesta porque la respuesta depende de la norma y de la fecha. Conecta con C05, C12 y C22.
 
-### B96-C32 — Regulación transfronteriza
+### B96-C22 — Regulación transfronteriza
 
 La pregunta es: ¿qué ocurre cuando un servicio, una persona y una empresa están en países distintos? La idea central es que existen criterios de conexión, como el domicilio, el lugar de prestación o el público al que se dirige la oferta, y que las autoridades pueden cooperar o chocar.
 
-Ejemplo ficticio. Un operador de Gamma ofrece servicios dirigidos al público de Alfa. Alfa considera que su ley aplica a lo que se dirige a su territorio. Gamma opina lo contrario. El análisis describe ambos criterios sin decidir cuál es mejor. Cuesta aceptar que no siempre hay una solución única. Conecta con C05, C15 y C35.
+Ejemplo ficticio. Un operador de Gamma ofrece servicios dirigidos al público de Alfa. Alfa considera que su ley aplica a lo que se dirige a su territorio. Gamma opina lo contrario. El análisis describe ambos criterios sin decidir cuál es mejor. Cuesta aceptar que no siempre hay una solución única. Conecta con C03, C08 y C25.
 
-### B96-C33 — Historia legislativa y versiones
+### B96-C23 — Historia legislativa y versiones
 
 La pregunta es: ¿cómo cambió una norma y qué versión corresponde a cada fecha? La historia legislativa recoge los proyectos, las modificaciones y las derogaciones. La idea central es que el texto «consolidado» de hoy no siempre sirve para analizar hechos del pasado.
 
-Ejemplo ficticio. Un artículo de la ley de Alfa fue modificado dos veces. Para un hecho de hace tres años hay que reconstruir la redacción de entonces. Cuesta porque algunas bases solo ofrecen la versión actual. Conecta con C17 y C34.
+Ejemplo ficticio. Un artículo de la ley de Alfa fue modificado dos veces. Para un hecho de hace tres años hay que reconstruir la redacción de entonces. Cuesta porque algunas bases solo ofrecen la versión actual. Conecta con C09 y C24.
 
-### B96-C34 — Lectura de resoluciones y sentencias
+### B96-C24 — Lectura de resoluciones y sentencias
 
 La pregunta es: ¿cómo se lee una decisión de una autoridad o de un tribunal sin sacar de ella más de lo que dice? La idea central es separar los hechos, las normas invocadas, el razonamiento y el fallo, y distinguir lo que se decide de lo que se dice de paso.
 
-Ejemplo ficticio. Un tribunal de Alfa anula una multa por falta de motivación. Quien lee debe ver que anula esa multa por ese defecto, no que declare legal o ilegal toda la actividad. Cuesta generalizar de más. Conecta con C19, C22 y C33.
+Ejemplo ficticio. Un tribunal de Alfa anula una multa por falta de motivación. Quien lee debe ver que anula esa multa por ese defecto, no que declare legal o ilegal toda la actividad. Cuesta generalizar de más. Conecta con C10, C12 y C23.
 
-### B96-C35 — Comparación jurídica y límites
+### B96-C25 — Comparación jurídica y límites
 
 La pregunta es: ¿qué se puede comparar con rigor y qué no? La idea central es que comparar exige una función común, es decir, un problema que ambos sistemas resuelven, y que los conceptos no siempre se traducen. Una palabra igual puede esconder una figura distinta.
 
-Ejemplo ficticio. Alfa y Beta hablan de «autorización», pero en Alfa es previa y en Beta es una comunicación posterior. Compararlas sin mirar la función induce a error. Cuesta aceptar los límites: a veces la mejor conclusión es «no comparable con esta fuente». Conecta con todo el bloque y prepara C36.
+Ejemplo ficticio. Alfa y Beta hablan de «autorización», pero en Alfa es previa y en Beta es una comunicación posterior. Compararlas sin mirar la función induce a error. Cuesta aceptar los límites: a veces la mejor conclusión es «no comparable con esta fuente». Conecta con todo el bloque y prepara C26.
 
-### B96-C36 — Matriz de evidencia con fecha de consulta
+### B96-C26 — Matriz de evidencia con fecha de consulta
 
 La pregunta es: ¿cómo dejo constancia ordenada de lo que sé, de dónde lo sé y de cuándo lo consulté? La matriz es una tabla con una fila por afirmación y columnas para territorio, norma, fuente primaria, fecha de la versión, fecha de consulta, estado de verificación y observaciones. La idea central es que ninguna afirmación entra sin su evidencia y su fecha.
 
-Ejemplo ficticio. Para tres territorios y cuatro temas se arman doce celdas. Se rellenan las que tienen fuente primaria y las demás quedan marcadas como «consulta en línea no verificada». Cuesta la disciplina de no rellenar por intuición. Conecta con C17, C19, C26 y C35 y es el entregable natural del bloque.
+Ejemplo ficticio. Para tres territorios y cuatro temas se arman doce celdas. Se rellenan las que tienen fuente primaria y las demás quedan marcadas como «consulta en línea no verificada». Cuesta la disciplina de no rellenar por intuición. Conecta con C09, C10, C16 y C25 y es el entregable natural del bloque.
 
 ## Conceptos clave paso a paso
 

@@ -123,32 +123,32 @@ Para recorrer el bloque con orden, la tabla de la sección siguiente se genera a
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
 | [B63-C01 — VaR](B63-C01.md) | 📝 ficha (por desarrollar) | B30, B34, B61 |
-| [B63-C03 — Expected shortfall](B63-C03.md) | 📝 ficha (por desarrollar) | B30, B34, B61 |
-| [B63-C05 — Correlaciones](B63-C05.md) | 📝 ficha (por desarrollar) | B30, B34, B61 |
-| [B63-C07 — Concentración](B63-C07.md) | 📝 ficha (por desarrollar) | B30, B34, B61 |
-| [B63-C09 — Riesgo operacional](B63-C09.md) | 📝 ficha (por desarrollar) | B30, B34, B61 |
-| [B63-C11 — Riesgo de modelo](B63-C11.md) | 📝 ficha (por desarrollar) | B30, B34, B61 |
-| [B63-C13 — Riesgo legal](B63-C13.md) | 📝 ficha (por desarrollar) | B30, B34, B61 |
-| [B63-C15 — Stress testing](B63-C15.md) | 📝 ficha (por desarrollar) | B30, B34, B61 |
-| [B63-C17 — Controles](B63-C17.md) | 📝 ficha (por desarrollar) | B30, B34, B61 |
-| [B63-C19 — Reportes](B63-C19.md) | 📝 ficha (por desarrollar) | B30, B34, B61 |
-| [B63-C21 — Taxonomía de riesgo](B63-C21.md) | 📝 ficha (por desarrollar) | B30, B34, B61 |
-| [B63-C22 — Apetito y tolerancia de riesgo](B63-C22.md) | 📝 ficha (por desarrollar) | B30, B34, B61 |
-| [B63-C23 — VaR histórico y paramétrico](B63-C23.md) | 📝 ficha (por desarrollar) | B30, B34, B61 |
-| [B63-C24 — Expected shortfall y coherencia](B63-C24.md) | 📝 ficha (por desarrollar) | B30, B34, B61 |
-| [B63-C25 — Correlaciones bajo estrés](B63-C25.md) | 📝 ficha (por desarrollar) | B30, B34, B61 |
-| [B63-C26 — Riesgo de liquidez](B63-C26.md) | 📝 ficha (por desarrollar) | B30, B34, B61 |
-| [B63-C27 — Riesgo de contraparte](B63-C27.md) | 📝 ficha (por desarrollar) | B30, B34, B61 |
-| [B63-C28 — Riesgo de fraude interno](B63-C28.md) | 📝 ficha (por desarrollar) | B30, B34, B61 |
-| [B63-C29 — Riesgo tecnológico y continuidad](B63-C29.md) | 📝 ficha (por desarrollar) | B30, B34, B61 |
-| [B63-C30 — Riesgo de modelo y validación independiente](B63-C30.md) | 📝 ficha (por desarrollar) | B30, B34, B61 |
-| [B63-C31 — Escenarios severos pero plausibles](B63-C31.md) | 📝 ficha (por desarrollar) | B30, B34, B61 |
-| [B63-C32 — Estrés inverso](B63-C32.md) | 📝 ficha (por desarrollar) | B30, B34, B61 |
-| [B63-C33 — Capital económico y reservas](B63-C33.md) | 📝 ficha (por desarrollar) | B30, B34, B61 |
-| [B63-C34 — Indicadores de riesgo y escalamiento](B63-C34.md) | 📝 ficha (por desarrollar) | B30, B34, B61 |
-| [B63-C35 — Gobernanza de cambios](B63-C35.md) | 📝 ficha (por desarrollar) | B30, B34, B61 |
-| [B63-C36 — Pruebas de sensibilidad y backtesting](B63-C36.md) | 📝 ficha (por desarrollar) | B30, B34, B61 |
-| [B63-C37 — Auditoría y límites de métricas](B63-C37.md) | 📝 ficha (por desarrollar) | B30, B34, B61 |
+| [B63-C02 — Expected shortfall](B63-C02.md) | 📝 ficha (por desarrollar) | B30, B34, B61 |
+| [B63-C03 — Correlaciones](B63-C03.md) | 📝 ficha (por desarrollar) | B30, B34, B61 |
+| [B63-C04 — Concentración](B63-C04.md) | 📝 ficha (por desarrollar) | B30, B34, B61 |
+| [B63-C05 — Riesgo operacional](B63-C05.md) | 📝 ficha (por desarrollar) | B30, B34, B61 |
+| [B63-C06 — Riesgo de modelo](B63-C06.md) | 📝 ficha (por desarrollar) | B30, B34, B61 |
+| [B63-C07 — Riesgo legal](B63-C07.md) | 📝 ficha (por desarrollar) | B30, B34, B61 |
+| [B63-C08 — Stress testing](B63-C08.md) | 📝 ficha (por desarrollar) | B30, B34, B61 |
+| [B63-C09 — Controles](B63-C09.md) | 📝 ficha (por desarrollar) | B30, B34, B61 |
+| [B63-C10 — Reportes](B63-C10.md) | 📝 ficha (por desarrollar) | B30, B34, B61 |
+| [B63-C11 — Taxonomía de riesgo](B63-C11.md) | 📝 ficha (por desarrollar) | B30, B34, B61 |
+| [B63-C12 — Apetito y tolerancia de riesgo](B63-C12.md) | 📝 ficha (por desarrollar) | B30, B34, B61 |
+| [B63-C13 — VaR histórico y paramétrico](B63-C13.md) | 📝 ficha (por desarrollar) | B30, B34, B61 |
+| [B63-C14 — Expected shortfall y coherencia](B63-C14.md) | 📝 ficha (por desarrollar) | B30, B34, B61 |
+| [B63-C15 — Correlaciones bajo estrés](B63-C15.md) | 📝 ficha (por desarrollar) | B30, B34, B61 |
+| [B63-C16 — Riesgo de liquidez](B63-C16.md) | 📝 ficha (por desarrollar) | B30, B34, B61 |
+| [B63-C17 — Riesgo de contraparte](B63-C17.md) | 📝 ficha (por desarrollar) | B30, B34, B61 |
+| [B63-C18 — Riesgo de fraude interno](B63-C18.md) | 📝 ficha (por desarrollar) | B30, B34, B61 |
+| [B63-C19 — Riesgo tecnológico y continuidad](B63-C19.md) | 📝 ficha (por desarrollar) | B30, B34, B61 |
+| [B63-C20 — Riesgo de modelo y validación independiente](B63-C20.md) | 📝 ficha (por desarrollar) | B30, B34, B61 |
+| [B63-C21 — Escenarios severos pero plausibles](B63-C21.md) | 📝 ficha (por desarrollar) | B30, B34, B61 |
+| [B63-C22 — Estrés inverso](B63-C22.md) | 📝 ficha (por desarrollar) | B30, B34, B61 |
+| [B63-C23 — Capital económico y reservas](B63-C23.md) | 📝 ficha (por desarrollar) | B30, B34, B61 |
+| [B63-C24 — Indicadores de riesgo y escalamiento](B63-C24.md) | 📝 ficha (por desarrollar) | B30, B34, B61 |
+| [B63-C25 — Gobernanza de cambios](B63-C25.md) | 📝 ficha (por desarrollar) | B30, B34, B61 |
+| [B63-C26 — Pruebas de sensibilidad y backtesting](B63-C26.md) | 📝 ficha (por desarrollar) | B30, B34, B61 |
+| [B63-C27 — Auditoría y límites de métricas](B63-C27.md) | 📝 ficha (por desarrollar) | B30, B34, B61 |
 <!-- clases:fin -->
 
 ## Clase por clase
@@ -161,215 +161,215 @@ La pregunta es sencilla: ¿cuánto podría perder la institución en un horizont
 
 La idea central es leerlo bien. No dice cuánto se pierde cuando se cruza el umbral. Y depende de tres elecciones: el nivel de confianza, el horizonte y el método de cálculo. Un ejemplo breve: con 250 días de datos, el 99 % deja en la cola unos dos días y medio, así que el cuantil se apoya en muy pocas observaciones.
 
-Cuesta aceptar que una cifra tan precisa en apariencia sea tan frágil. La clase conecta con B63-C03 (qué pasa dentro de la cola), con B63-C23 (los métodos) y con B63-C36 (cómo se comprueba que funciona).
+Cuesta aceptar que una cifra tan precisa en apariencia sea tan frágil. La clase conecta con B63-C02 (qué pasa dentro de la cola), con B63-C13 (los métodos) y con B63-C26 (cómo se comprueba que funciona).
 
-### B63-C03 — Expected shortfall
+### B63-C02 — Expected shortfall
 
 Si el VaR dice dónde empieza lo malo, esta clase pregunta: cuando efectivamente ocurre lo malo, ¿cuánto cuesta en promedio? El Expected Shortfall, también llamado pérdida esperada de cola, es ese promedio de las pérdidas que superan el umbral del VaR.
 
 La idea central es que el ES mira dentro de la cola y el VaR solo mira su borde. Un ejemplo corto: dos carteras pueden tener el mismo VaR y, sin embargo, una puede perder mucho más que la otra en los peores días. El VaR no lo distingue; el ES sí.
 
-Lo que suele costar es estimarlo, porque se calcula con las pocas observaciones extremas que hay. También cuesta aceptar que mejor medida no significa medida exacta. Conecta con B63-C01, con la coherencia de B63-C24 y con las pruebas de estrés de B63-C15, que exploran colas que los datos no muestran.
+Lo que suele costar es estimarlo, porque se calcula con las pocas observaciones extremas que hay. También cuesta aceptar que mejor medida no significa medida exacta. Conecta con B63-C01, con la coherencia de B63-C14 y con las pruebas de estrés de B63-C08, que exploran colas que los datos no muestran.
 
-### B63-C05 — Correlaciones
+### B63-C03 — Correlaciones
 
 La pregunta es cómo se combinan los riesgos de varias posiciones. La respuesta depende de cuánto se mueven juntas. Si dos activos no se mueven al mismo tiempo, parte de sus pérdidas se compensa; a eso se llama diversificación. Si se mueven al unísono, no hay compensación.
 
 La idea central es que el riesgo total no es la suma de los riesgos individuales, salvo que la correlación sea uno. Con dos posiciones cuyos riesgos diarios aislados son 72 mil y 80 mil, el riesgo conjunto con correlación 0,2 es unos 118 mil, bastante menor que 152 mil. Lo revisaremos en un ejemplo.
 
-Cuesta recordar que la correlación se estima con datos pasados y puede cambiar. Conecta con B63-C25 (correlaciones bajo estrés), con B63-C07 (concentración) y con el VaR paramétrico de B63-C23.
+Cuesta recordar que la correlación se estima con datos pasados y puede cambiar. Conecta con B63-C15 (correlaciones bajo estrés), con B63-C04 (concentración) y con el VaR paramétrico de B63-C13.
 
-### B63-C07 — Concentración
+### B63-C04 — Concentración
 
 Esta clase pregunta si la institución depende demasiado de pocas cosas: un cliente, un sector, una región, un proveedor o un emisor. La concentración es la otra cara de la diversificación. Aunque cada posición parezca segura, tener muchos huevos en una cesta crea un punto único de falla.
 
 La idea central es medir esa dependencia con números simples, como la participación de los mayores y un índice que suma los cuadrados de las participaciones, el índice de Herfindahl-Hirschman. Un ejemplo: cinco clientes con 40, 25, 15, 10 y 10 por ciento de la cartera dan un índice de 2.650, frente a 2.000 si todos pesaran igual.
 
-Lo difícil es ver las concentraciones escondidas, como dos sectores que dependen del mismo factor. Conecta con B63-C05, con los límites de B63-C22 y con el capital de B63-C33.
+Lo difícil es ver las concentraciones escondidas, como dos sectores que dependen del mismo factor. Conecta con B63-C03, con los límites de B63-C12 y con el capital de B63-C23.
 
-### B63-C09 — Riesgo operacional
+### B63-C05 — Riesgo operacional
 
 La pregunta es qué pierde una institución cuando fallan sus procesos, sus personas, sus sistemas o por hechos externos. No se trata de un movimiento del mercado, sino de una equivocación, un fraude, una caída informática o un desastre.
 
 La idea central es que estas pérdidas tienen forma propia: muchos incidentes pequeños y frecuentes, y pocos grandes y raros. Un ejemplo: errores de digitación que cuestan poco cada vez, frente a una interrupción prolongada de un sistema crítico.
 
-Cuesta porque los datos son escasos para lo grave y porque la causa suele ser humana y organizativa. Conecta con B63-C17 (controles), con B63-C28 (fraude interno), con B63-C29 (tecnología y continuidad) y con B63-C21 (taxonomía). Se estudian también las pérdidas casi evitadas, que son una fuente de aprendizaje barata.
+Cuesta porque los datos son escasos para lo grave y porque la causa suele ser humana y organizativa. Conecta con B63-C09 (controles), con B63-C18 (fraude interno), con B63-C19 (tecnología y continuidad) y con B63-C11 (taxonomía). Se estudian también las pérdidas casi evitadas, que son una fuente de aprendizaje barata.
 
-### B63-C11 — Riesgo de modelo
+### B63-C06 — Riesgo de modelo
 
 La pregunta es qué ocurre cuando el modelo con el que medimos el riesgo está equivocado, mal usado o mal entendido. El riesgo de modelo es el que nace de confiar en una representación imperfecta de la realidad.
 
 La idea central es que todo modelo simplifica, y la simplificación tiene un precio. Un ejemplo: un VaR paramétrico que supone una distribución normal y subestima las colas gruesas. El error no está en la aritmética, sino en el supuesto.
 
-Cuesta porque los modelos funcionan bien hasta que dejan de hacerlo, y suele ser en los momentos peores. Conecta con la validación independiente de B63-C30, con el backtesting de B63-C36 y con la auditoría de B63-C37.
+Cuesta porque los modelos funcionan bien hasta que dejan de hacerlo, y suele ser en los momentos peores. Conecta con la validación independiente de B63-C20, con el backtesting de B63-C26 y con la auditoría de B63-C27.
 
-### B63-C13 — Riesgo legal
+### B63-C07 — Riesgo legal
 
 La pregunta es qué pierde una institución por contratos defectuosos, incumplimientos normativos, litigios o cambios de regla. Es un riesgo que no se mide con una curva de mercado, sino con lectura cuidadosa de textos.
 
 La idea central es aprender cómo se lee una norma: quién está obligado, a qué, desde cuándo, con qué excepciones y con qué sanción. Un ejemplo de método: ante una obligación nueva, separar el texto de la ley, el reglamento que la desarrolla y la interpretación de la autoridad.
 
-Cuesta que la vigencia y la jurisdicción cambian el resultado, de modo que ninguna regla se presume universal. Esta clase no da asesoría jurídica. Conecta con B63-C09, con B63-C17 y con B63-C35.
+Cuesta que la vigencia y la jurisdicción cambian el resultado, de modo que ninguna regla se presume universal. Esta clase no da asesoría jurídica. Conecta con B63-C05, con B63-C09 y con B63-C25.
 
-### B63-C15 — Stress testing
+### B63-C08 — Stress testing
 
 La pregunta es qué le pasaría a la institución si ocurriera un golpe fuerte que los datos recientes no muestran. Una prueba de estrés aplica un escenario severo y calcula el efecto sobre pérdidas, liquidez o capital.
 
 La idea central es que complementa al VaR: el VaR usa la historia, el estrés imagina. Un ejemplo ficticio: una caída simultánea de varios precios y una subida del costo de financiarse, y se calcula la pérdida resultante.
 
-Cuesta elegir escenarios que sean duros sin ser absurdos, y evitar que el ejercicio sea una formalidad. Conecta con B63-C31 (escenarios), con B63-C32 (estrés inverso), con B63-C25 y con B63-C33.
+Cuesta elegir escenarios que sean duros sin ser absurdos, y evitar que el ejercicio sea una formalidad. Conecta con B63-C21 (escenarios), con B63-C22 (estrés inverso), con B63-C15 y con B63-C23.
 
-### B63-C17 — Controles
+### B63-C09 — Controles
 
 La pregunta es cómo se evita, se detecta o se corrige un fallo antes de que cause daño. Un control es una medida concreta: una doble firma, un límite automático, una conciliación diaria, una revisión independiente.
 
 La idea central es distinguir controles preventivos, detectivos y correctivos, y preguntar de cada uno si de verdad funciona. Un ejemplo: exigir dos aprobaciones para un pago grande es preventivo; revisar cada mañana las excepciones es detectivo.
 
-Cuesta porque un control que existe en papel puede no operar en la práctica. Conecta con B63-C09, B63-C28, B63-C35 y la auditoría de B63-C37. Una pregunta útil para cada control es: ¿qué evidencia dejaría si funcionara, y quién la mira? Si nadie la mira, probablemente no controla nada.
+Cuesta porque un control que existe en papel puede no operar en la práctica. Conecta con B63-C05, B63-C18, B63-C25 y la auditoría de B63-C27. Una pregunta útil para cada control es: ¿qué evidencia dejaría si funcionara, y quién la mira? Si nadie la mira, probablemente no controla nada.
 
-### B63-C19 — Reportes
+### B63-C10 — Reportes
 
 La pregunta es qué información debe llegar a quién, con qué frecuencia y con qué claridad para que se pueda decidir. Un reporte no es un volcado de cifras, es una herramienta de decisión.
 
 La idea central es que un buen reporte responde tres cosas: dónde estamos, frente a qué límite, y qué se propone hacer. Un ejemplo: un tablero que muestra el uso del límite de VaR como porcentaje, con una señal de color y una nota sobre la causa del cambio.
 
-Cuesta equilibrar detalle y claridad, y no esconder malas noticias bajo promedios. Conecta con B63-C34 (indicadores y escalamiento), con B63-C22 (apetito) y con B63-C37.
+Cuesta equilibrar detalle y claridad, y no esconder malas noticias bajo promedios. Conecta con B63-C24 (indicadores y escalamiento), con B63-C12 (apetito) y con B63-C27.
 
-### B63-C21 — Taxonomía de riesgo
+### B63-C11 — Taxonomía de riesgo
 
 La pregunta es cómo se ordenan y nombran los riesgos para que toda la organización hable el mismo idioma. Una taxonomía es una clasificación con jerarquía: riesgos de mercado, de crédito, de liquidez, operacionales, legales, de modelo y otros.
 
 La idea central es que sin nombres comunes no se pueden sumar, comparar ni asignar responsables. Un ejemplo: un incidente informático que causa una pérdida de mercado debe clasificarse con criterios claros para no contarlo dos veces ni dejarlo sin dueño.
 
-Cuesta que las categorías se solapan. Conecta con B63-C09, B63-C22 y con todos los temas que siguen, porque la taxonomía es el índice del resto.
+Cuesta que las categorías se solapan. Conecta con B63-C05, B63-C12 y con todos los temas que siguen, porque la taxonomía es el índice del resto.
 
-### B63-C22 — Apetito y tolerancia de riesgo
+### B63-C12 — Apetito y tolerancia de riesgo
 
 La pregunta es cuánto riesgo está dispuesta a aceptar la institución para cumplir sus objetivos. El apetito es una declaración general; la tolerancia es el margen concreto de desviación aceptable, y los límites son su traducción operativa.
 
 La idea central es que el apetito conecta la estrategia con los números. Un ejemplo: «no arriesgamos más de cierta fracción del capital en un mal año» se traduce después en límites por área.
 
-Cuesta redactarlo de forma medible y no como eslogan. Conecta con B34 (utilidad), B63-C34 (indicadores) y B63-C33 (capital). Un buen apetito suele combinar cifras, como un tope de pérdida, con criterios cualitativos, como no tolerar fallos de conducta. Piensa en un termostato: el apetito es la temperatura deseada y los límites son los márgenes que activan la calefacción o el aire.
+Cuesta redactarlo de forma medible y no como eslogan. Conecta con B34 (utilidad), B63-C24 (indicadores) y B63-C23 (capital). Un buen apetito suele combinar cifras, como un tope de pérdida, con criterios cualitativos, como no tolerar fallos de conducta. Piensa en un termostato: el apetito es la temperatura deseada y los límites son los márgenes que activan la calefacción o el aire.
 
-### B63-C23 — VaR histórico y paramétrico
+### B63-C13 — VaR histórico y paramétrico
 
 La pregunta es cómo se calcula el VaR. Hay dos grandes caminos. El histórico ordena las pérdidas pasadas y toma el cuantil. El paramétrico supone una forma de distribución, por lo común la normal, y calcula el cuantil con la media y la desviación.
 
 La idea central es que cada método hace trampa de manera distinta. El histórico no supone forma, pero depende de que el pasado reciente se parezca al futuro. El paramétrico es limpio y rápido, pero puede subestimar las colas.
 
-Un ejemplo: con veinte pérdidas ordenadas, el histórico al 90 % toma la segunda peor. Cuesta decidir cuántos datos usar. Conecta con B63-C01, B63-C11 y B63-C36.
+Un ejemplo: con veinte pérdidas ordenadas, el histórico al 90 % toma la segunda peor. Cuesta decidir cuántos datos usar. Conecta con B63-C01, B63-C06 y B63-C26.
 
-### B63-C24 — Expected shortfall y coherencia
+### B63-C14 — Expected shortfall y coherencia
 
 La pregunta es qué propiedades debería tener una buena medida de riesgo. Una medida coherente cumple cuatro: monotonía, invariancia por traslación, homogeneidad positiva y subaditividad. La subaditividad dice que el riesgo de juntar dos carteras no debe superar la suma de sus riesgos.
 
 La idea central es que el VaR puede violar la subaditividad y el ES no. Un ejemplo: dos préstamos independientes, cada uno con 4 % de probabilidad de impago, tienen VaR al 95 % nulo cada uno, pero el VaR de ambos juntos es positivo.
 
-Cuesta aceptar que una medida muy usada tenga defectos teóricos. Conecta con B63-C01, B63-C03 y B63-C37.
+Cuesta aceptar que una medida muy usada tenga defectos teóricos. Conecta con B63-C01, B63-C02 y B63-C27.
 
-### B63-C25 — Correlaciones bajo estrés
+### B63-C15 — Correlaciones bajo estrés
 
 La pregunta es qué ocurre con la diversificación en las crisis. La experiencia general muestra que, en momentos de tensión, muchos activos tienden a caer a la vez, de modo que las correlaciones estimadas en calma suelen subestimar el riesgo.
 
 La idea central es que la diversificación es más débil justo cuando más se necesita. Un ejemplo: con las dos posiciones de antes, pasar la correlación de 0,2 a 0,9 sube el VaR de unos 274 mil a unos 345 mil.
 
-Cuesta porque no se puede estimar bien con datos de calma. Conecta con B63-C05, B63-C15 y B63-C31. Una analogía útil es la de un barco con compartimentos estancos: la diversificación funciona mientras los compartimentos aguantan, pero una tormenta grande puede llenarlos todos a la vez. La analogía tiene un límite, porque en finanzas los compartimentos no están dibujados de antemano.
+Cuesta porque no se puede estimar bien con datos de calma. Conecta con B63-C03, B63-C08 y B63-C21. Una analogía útil es la de un barco con compartimentos estancos: la diversificación funciona mientras los compartimentos aguantan, pero una tormenta grande puede llenarlos todos a la vez. La analogía tiene un límite, porque en finanzas los compartimentos no están dibujados de antemano.
 
-### B63-C26 — Riesgo de liquidez
+### B63-C16 — Riesgo de liquidez
 
 La pregunta es si la institución podrá pagar lo que debe cuando se lo exijan, y si podrá vender sus activos sin hundir su precio. Hay dos caras: la liquidez de financiamiento, que es poder conseguir fondos, y la liquidez de mercado, que es poder vender sin descuento fuerte.
 
 La idea central es que una institución solvente puede quedarse sin caja. Un ejemplo: vender un activo de 10 con un descuento del 15 % en un mal momento deja 8,5 y no 10.
 
-Cuesta porque la liquidez desaparece cuando todos la buscan a la vez. Conecta con B63-C15, B63-C25 y B63-C33.
+Cuesta porque la liquidez desaparece cuando todos la buscan a la vez. Conecta con B63-C08, B63-C15 y B63-C23.
 
-### B63-C27 — Riesgo de contraparte
+### B63-C17 — Riesgo de contraparte
 
 La pregunta es qué pasa si la otra parte de un contrato no cumple. El riesgo de contraparte es el de pérdida por incumplimiento de quien nos debe algo o nos debe cumplir un acuerdo.
 
 La idea central es separar tres piezas: la exposición, la probabilidad de incumplimiento y la pérdida dada el incumplimiento. Un ejemplo ficticio: exposición de 30 millones, probabilidad del 2 % y pérdida del 60 % dan una pérdida esperada de 0,36 millones.
 
-Cuesta porque la exposición cambia con el mercado y las contrapartes están enlazadas. Conecta con B63-C07, B63-C25 y B63-C13.
+Cuesta porque la exposición cambia con el mercado y las contrapartes están enlazadas. Conecta con B63-C04, B63-C15 y B63-C07.
 
-### B63-C28 — Riesgo de fraude interno
+### B63-C18 — Riesgo de fraude interno
 
 La pregunta es cómo se protege una institución de quienes trabajan en ella. El fraude interno es el que cometen empleados o directivos, a veces con colusión.
 
 La idea central es que se previene con diseño, no con desconfianza personal: separación de funciones, doble control, rotación, registros que no se pueden borrar y canales de denuncia. Un ejemplo: quien aprueba un pago no debería ser quien lo registra.
 
-Cuesta equilibrar confianza y verificación, y recordar que se trata de diseñar procesos, no de acusar. Conecta con B63-C09, B63-C17 y B63-C37. Un detalle que suele sorprender es que los casos de fraude interno rara vez son sofisticados; casi siempre aprovechan un hueco simple de control, como una cuenta sin revisión o una aprobación que nadie mira. Por eso el trabajo consiste en buscar esos huecos.
+Cuesta equilibrar confianza y verificación, y recordar que se trata de diseñar procesos, no de acusar. Conecta con B63-C05, B63-C09 y B63-C27. Un detalle que suele sorprender es que los casos de fraude interno rara vez son sofisticados; casi siempre aprovechan un hueco simple de control, como una cuenta sin revisión o una aprobación que nadie mira. Por eso el trabajo consiste en buscar esos huecos.
 
-### B63-C29 — Riesgo tecnológico y continuidad
+### B63-C19 — Riesgo tecnológico y continuidad
 
 La pregunta es qué pasa cuando fallan los sistemas, los datos o los proveedores tecnológicos, y cuánto tarda la institución en volver a operar. Aquí aparecen la continuidad del negocio y la recuperación ante desastres.
 
 La idea central es fijar cuánto tiempo se tolera estar caído y cuántos datos se pueden perder. Un ejemplo: un servicio crítico con una caída de ocho horas frente a una tolerancia de dos.
 
-Cuesta porque las dependencias son largas y a veces invisibles. Conecta con B63-C09, B63-C17 y B63-C35. Aparecen dos medidas prácticas que conviene conocer por su sigla: el tiempo máximo de recuperación y la cantidad máxima de datos que se acepta perder. Una cosa es tener una copia de seguridad y otra haber comprobado que se puede restaurar a tiempo; solo la segunda cuenta como control.
+Cuesta porque las dependencias son largas y a veces invisibles. Conecta con B63-C05, B63-C09 y B63-C25. Aparecen dos medidas prácticas que conviene conocer por su sigla: el tiempo máximo de recuperación y la cantidad máxima de datos que se acepta perder. Una cosa es tener una copia de seguridad y otra haber comprobado que se puede restaurar a tiempo; solo la segunda cuenta como control.
 
-### B63-C30 — Riesgo de modelo y validación independiente
+### B63-C20 — Riesgo de modelo y validación independiente
 
 La pregunta es quién comprueba los modelos y cómo. La validación independiente es la revisión de un modelo por personas ajenas a quienes lo construyeron y lo usan.
 
 La idea central es examinar tres cosas: si el concepto es razonable, si los datos y el código hacen lo que dicen, y si los resultados se comportan bien frente a la realidad. Un ejemplo: reproducir el cálculo con otro código y comparar.
 
-Cuesta mantener la independencia real y evitar que se convierta en un trámite. Conecta con B63-C11, B63-C36, B63-C35 y B63-C37. Un validador también pregunta por los límites de uso: para qué decisión fue construido el modelo y para cuáles no debe emplearse. Un modelo bueno aplicado fuera de su terreno sigue siendo un riesgo.
+Cuesta mantener la independencia real y evitar que se convierta en un trámite. Conecta con B63-C06, B63-C26, B63-C25 y B63-C27. Un validador también pregunta por los límites de uso: para qué decisión fue construido el modelo y para cuáles no debe emplearse. Un modelo bueno aplicado fuera de su terreno sigue siendo un riesgo.
 
-### B63-C31 — Escenarios severos pero plausibles
+### B63-C21 — Escenarios severos pero plausibles
 
 La pregunta es cómo diseñar un escenario de estrés que sea serio sin ser fantasioso. «Severo pero plausible» es la fórmula que busca ese equilibrio.
 
 La idea central es combinar historia, juicio experto y coherencia económica. Un ejemplo: un escenario con caída de precios, alza de costos de financiamiento y cierre de un mercado, donde cada pieza se justifica por la otra.
 
-Cuesta porque lo plausible es subjetivo y porque los escenarios cómodos son tentadores. Conecta con B63-C15, B63-C32 y B63-C25. Un truco pedagógico es redactar el escenario como una historia con causa y efecto: qué pasa primero, qué lo agrava y qué lo frena. Si la historia no se sostiene, el escenario probablemente tampoco. Se estudian también los escenarios históricos y los hipotéticos, con sus ventajas y límites.
+Cuesta porque lo plausible es subjetivo y porque los escenarios cómodos son tentadores. Conecta con B63-C08, B63-C22 y B63-C15. Un truco pedagógico es redactar el escenario como una historia con causa y efecto: qué pasa primero, qué lo agrava y qué lo frena. Si la historia no se sostiene, el escenario probablemente tampoco. Se estudian también los escenarios históricos y los hipotéticos, con sus ventajas y límites.
 
-### B63-C32 — Estrés inverso
+### B63-C22 — Estrés inverso
 
 La pregunta se invierte: en vez de elegir el escenario y calcular el daño, se elige un daño inaceptable y se busca qué escenario lo causaría. Ese es el estrés inverso.
 
 La idea central es descubrir vulnerabilidades que no se habían imaginado. Un ejemplo: si el capital es de 50 y se quiere saber qué combinación de hechos lo agotaría, se parte de una pérdida de 50 y se razona hacia atrás.
 
-Cuesta porque exige imaginación disciplinada. Conecta con B63-C15, B63-C31 y B63-C33. El resultado no es una predicción, sino un mapa de fragilidades: indica qué cadena de hechos habría que vigilar y qué defensas faltan. Cuando la cadena sale demasiado fácil, es señal de que hay una debilidad seria que corregir.
+Cuesta porque exige imaginación disciplinada. Conecta con B63-C08, B63-C21 y B63-C23. El resultado no es una predicción, sino un mapa de fragilidades: indica qué cadena de hechos habría que vigilar y qué defensas faltan. Cuando la cadena sale demasiado fácil, es señal de que hay una debilidad seria que corregir.
 
-### B63-C33 — Capital económico y reservas
+### B63-C23 — Capital económico y reservas
 
 La pregunta es cuánto colchón necesita la institución para absorber pérdidas sin quebrar. El capital económico es la estimación interna de ese colchón, ligada a un nivel de confianza alto.
 
 La idea central es relacionar las medidas de riesgo con una cantidad de recursos propios. Las reservas cubren pérdidas esperadas; el capital cubre las inesperadas. Un ejemplo: si la pérdida esperada es 10 y el cuantil extremo es 60, el capital cubre la diferencia, 50.
 
-Cuesta porque depende de modelos y supuestos. Conecta con B63-C01, B63-C03, B63-C15 y B63-C22. Los números de este ejemplo son ficticios y sirven solo para ver la lógica. También se discute que el capital económico es una estimación interna, que no debe confundirse con el capital que exige una autoridad, cuyas reglas hay que consultar en la fuente primaria vigente.
+Cuesta porque depende de modelos y supuestos. Conecta con B63-C01, B63-C02, B63-C08 y B63-C12. Los números de este ejemplo son ficticios y sirven solo para ver la lógica. También se discute que el capital económico es una estimación interna, que no debe confundirse con el capital que exige una autoridad, cuyas reglas hay que consultar en la fuente primaria vigente.
 
-### B63-C34 — Indicadores de riesgo y escalamiento
+### B63-C24 — Indicadores de riesgo y escalamiento
 
 La pregunta es cómo saber a tiempo que algo se tuerce y a quién avisar. Un indicador de riesgo es una medida que anticipa o resume un problema; el escalamiento es el camino que sigue la alerta.
 
 La idea central es fijar umbrales con niveles: verde, ámbar y rojo, cada uno con una acción y un responsable. Un ejemplo: un límite usado al 80 % activa una revisión; al 100 % obliga a informar a un comité.
 
-Cuesta evitar el exceso de alertas y la fatiga. Conecta con B63-C19, B63-C22 y B63-C35. Un indicador adelantado avisa antes del daño, como el aumento de errores de conciliación; uno rezagado informa de lo ya ocurrido, como las pérdidas del trimestre. Un buen conjunto de indicadores mezcla ambos y deja claro quién responde cuando la luz se pone roja.
+Cuesta evitar el exceso de alertas y la fatiga. Conecta con B63-C10, B63-C12 y B63-C25. Un indicador adelantado avisa antes del daño, como el aumento de errores de conciliación; uno rezagado informa de lo ya ocurrido, como las pérdidas del trimestre. Un buen conjunto de indicadores mezcla ambos y deja claro quién responde cuando la luz se pone roja.
 
-### B63-C35 — Gobernanza de cambios
+### B63-C25 — Gobernanza de cambios
 
 La pregunta es cómo se modifican modelos, límites, procesos y sistemas sin introducir riesgos nuevos. La gobernanza de cambios define quién propone, quién evalúa, quién aprueba y cómo se deja constancia.
 
 La idea central es que un cambio también es un riesgo. Un ejemplo: modificar el periodo de datos de un modelo puede mover el VaR sin que el mundo haya cambiado, y debe pasar por revisión.
 
-Cuesta que los cambios urgentes tienden a saltarse el proceso. Conecta con B63-C11, B63-C30 y B63-C37. El proceso también debe prever los cambios de emergencia, con aprobación abreviada y revisión posterior, para que la urgencia no sirva de excusa. Cada cambio deja una huella que la auditoría puede seguir.
+Cuesta que los cambios urgentes tienden a saltarse el proceso. Conecta con B63-C06, B63-C20 y B63-C27. El proceso también debe prever los cambios de emergencia, con aprobación abreviada y revisión posterior, para que la urgencia no sirva de excusa. Cada cambio deja una huella que la auditoría puede seguir.
 
-### B63-C36 — Pruebas de sensibilidad y backtesting
+### B63-C26 — Pruebas de sensibilidad y backtesting
 
 La pregunta es cómo comprobar que las medidas son confiables. Las pruebas de sensibilidad cambian un supuesto a la vez y miran cuánto se mueve el resultado. El backtesting compara las pérdidas reales con las que el modelo predijo.
 
 La idea central es contar excepciones. Con un VaR al 99 % y 250 días se esperan 2,5 días con pérdida mayor. Ver cinco ocurre con una probabilidad de poco más del 10 %, de modo que no basta para condenar al modelo.
 
-Cuesta porque pocos datos dan poca potencia estadística. Conecta con B63-C01, B63-C23 y B63-C30.
+Cuesta porque pocos datos dan poca potencia estadística. Conecta con B63-C01, B63-C13 y B63-C20.
 
-### B63-C37 — Auditoría y límites de métricas
+### B63-C27 — Auditoría y límites de métricas
 
 La pregunta es cuánto se puede confiar en las propias métricas y quién lo comprueba. La auditoría es la revisión independiente de que los procesos existen, funcionan y se documentan.
 
 La idea central es reconocer que toda métrica tiene límites: se puede manipular, mal interpretar o dejar de medir lo importante. Es la ley de Goodhart en versión institucional: cuando una medida se vuelve objetivo, deja de ser buena medida.
 
-Un ejemplo: un área que reduce su VaR cambiando la composición justo antes del corte. Cuesta mantener la humildad frente a los números. Conecta con todo el bloque, en especial con B63-C11, B63-C17 y B63-C19.
+Un ejemplo: un área que reduce su VaR cambiando la composición justo antes del corte. Cuesta mantener la humildad frente a los números. Conecta con todo el bloque, en especial con B63-C06, B63-C09 y B63-C10.
 
 ## Conceptos clave paso a paso
 

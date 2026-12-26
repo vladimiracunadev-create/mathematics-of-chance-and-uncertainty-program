@@ -69,7 +69,7 @@ Por último, un acuerdo de lectura. Este bloque habla de regulación, derechos d
 
 ## Mapa del bloque
 
-El bloque reúne veintiséis clases en dos fases. La primera fase, núcleo conceptual, tiene diez clases con números impares (C01, C03 y así hasta C19). La segunda, profundización y transferencia, tiene dieciséis clases numeradas de C21 a C36. La numeración heredada del programa no indica dificultad. Lo que manda es la secuencia de estudio.
+El bloque reúne veintiséis clases en dos fases. La primera fase, núcleo conceptual, tiene diez clases (C01 a C10). La segunda, profundización y transferencia, tiene dieciséis clases (C11 a C26). Lo que manda es la secuencia de estudio.
 
 El diagrama siguiente muestra cómo se apoyan las ideas. Las flechas indican «ayuda a entender a». Se ve que el método (pregunta, hipótesis, diseño, prerregistro) y el cuidado de las personas (consentimiento, minimización, no daño) confluyen en la comunicación honesta de los resultados.
 
@@ -114,31 +114,31 @@ La segunda figura muestra por qué hacen falta esas puertas. Es una simulación 
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
 | [B98-C01 — Consentimiento](B98-C01.md) | 📝 ficha (por desarrollar) | B05 |
-| [B98-C03 — Minimización de datos](B98-C03.md) | 📝 ficha (por desarrollar) | B05 |
-| [B98-C05 — Licencias](B98-C05.md) | 📝 ficha (por desarrollar) | B05 |
-| [B98-C07 — Autoría](B98-C07.md) | 📝 ficha (por desarrollar) | B05 |
-| [B98-C09 — Conflictos](B98-C09.md) | 📝 ficha (por desarrollar) | B05 |
-| [B98-C11 — Revisión por pares](B98-C11.md) | 📝 ficha (por desarrollar) | B05 |
-| [B98-C13 — Sesgos](B98-C13.md) | 📝 ficha (por desarrollar) | B05 |
-| [B98-C15 — Investigación responsable](B98-C15.md) | 📝 ficha (por desarrollar) | B05 |
-| [B98-C17 — No daño](B98-C17.md) | 📝 ficha (por desarrollar) | B05 |
-| [B98-C19 — Transparencia](B98-C19.md) | 📝 ficha (por desarrollar) | B05 |
-| [B98-C21 — Pregunta investigable](B98-C21.md) | 📝 ficha (por desarrollar) | B05 |
-| [B98-C22 — Hipótesis y falsación](B98-C22.md) | 📝 ficha (por desarrollar) | B05 |
-| [B98-C23 — Diseño experimental y observacional](B98-C23.md) | 📝 ficha (por desarrollar) | B05 |
-| [B98-C24 — Prerregistro](B98-C24.md) | 📝 ficha (por desarrollar) | B05 |
-| [B98-C25 — Consentimiento y protección de datos](B98-C25.md) | 📝 ficha (por desarrollar) | B05 |
-| [B98-C26 — Minimización y anonimización](B98-C26.md) | 📝 ficha (por desarrollar) | B05 |
-| [B98-C27 — Licencias y atribución](B98-C27.md) | 📝 ficha (por desarrollar) | B05 |
-| [B98-C28 — Autoría y uso de IA](B98-C28.md) | 📝 ficha (por desarrollar) | B05 |
-| [B98-C29 — Conflictos de interés](B98-C29.md) | 📝 ficha (por desarrollar) | B05 |
-| [B98-C30 — Sesgo de publicación](B98-C30.md) | 📝 ficha (por desarrollar) | B05 |
-| [B98-C31 — Reproducibilidad y replicabilidad](B98-C31.md) | 📝 ficha (por desarrollar) | B05 |
-| [B98-C32 — Resultados nulos](B98-C32.md) | 📝 ficha (por desarrollar) | B05 |
-| [B98-C33 — Comunicación de incertidumbre](B98-C33.md) | 📝 ficha (por desarrollar) | B05 |
-| [B98-C34 — Investigación de poblaciones vulnerables](B98-C34.md) | 📝 ficha (por desarrollar) | B05 |
-| [B98-C35 — Divulgación responsable](B98-C35.md) | 📝 ficha (por desarrollar) | B05 |
-| [B98-C36 — Política de no daño](B98-C36.md) | 📝 ficha (por desarrollar) | B05 |
+| [B98-C02 — Minimización de datos](B98-C02.md) | 📝 ficha (por desarrollar) | B05 |
+| [B98-C03 — Licencias](B98-C03.md) | 📝 ficha (por desarrollar) | B05 |
+| [B98-C04 — Autoría](B98-C04.md) | 📝 ficha (por desarrollar) | B05 |
+| [B98-C05 — Conflictos](B98-C05.md) | 📝 ficha (por desarrollar) | B05 |
+| [B98-C06 — Revisión por pares](B98-C06.md) | 📝 ficha (por desarrollar) | B05 |
+| [B98-C07 — Sesgos](B98-C07.md) | 📝 ficha (por desarrollar) | B05 |
+| [B98-C08 — Investigación responsable](B98-C08.md) | 📝 ficha (por desarrollar) | B05 |
+| [B98-C09 — No daño](B98-C09.md) | 📝 ficha (por desarrollar) | B05 |
+| [B98-C10 — Transparencia](B98-C10.md) | 📝 ficha (por desarrollar) | B05 |
+| [B98-C11 — Pregunta investigable](B98-C11.md) | 📝 ficha (por desarrollar) | B05 |
+| [B98-C12 — Hipótesis y falsación](B98-C12.md) | 📝 ficha (por desarrollar) | B05 |
+| [B98-C13 — Diseño experimental y observacional](B98-C13.md) | 📝 ficha (por desarrollar) | B05 |
+| [B98-C14 — Prerregistro](B98-C14.md) | 📝 ficha (por desarrollar) | B05 |
+| [B98-C15 — Consentimiento y protección de datos](B98-C15.md) | 📝 ficha (por desarrollar) | B05 |
+| [B98-C16 — Minimización y anonimización](B98-C16.md) | 📝 ficha (por desarrollar) | B05 |
+| [B98-C17 — Licencias y atribución](B98-C17.md) | 📝 ficha (por desarrollar) | B05 |
+| [B98-C18 — Autoría y uso de IA](B98-C18.md) | 📝 ficha (por desarrollar) | B05 |
+| [B98-C19 — Conflictos de interés](B98-C19.md) | 📝 ficha (por desarrollar) | B05 |
+| [B98-C20 — Sesgo de publicación](B98-C20.md) | 📝 ficha (por desarrollar) | B05 |
+| [B98-C21 — Reproducibilidad y replicabilidad](B98-C21.md) | 📝 ficha (por desarrollar) | B05 |
+| [B98-C22 — Resultados nulos](B98-C22.md) | 📝 ficha (por desarrollar) | B05 |
+| [B98-C23 — Comunicación de incertidumbre](B98-C23.md) | 📝 ficha (por desarrollar) | B05 |
+| [B98-C24 — Investigación de poblaciones vulnerables](B98-C24.md) | 📝 ficha (por desarrollar) | B05 |
+| [B98-C25 — Divulgación responsable](B98-C25.md) | 📝 ficha (por desarrollar) | B05 |
+| [B98-C26 — Política de no daño](B98-C26.md) | 📝 ficha (por desarrollar) | B05 |
 <!-- clases:fin -->
 
 ## Clase por clase
@@ -149,157 +149,157 @@ Aquí se describe qué se estudia en cada clase. Cada descripción sigue el mism
 
 La pregunta de esta clase es cuándo tenemos permiso para usar a alguien como fuente de datos. La idea central es que el consentimiento válido es informado, libre y específico. Informado significa que la persona entiende qué se hará con sus datos. Libre significa que puede negarse sin castigo. Específico significa que el permiso vale para un fin concreto y no para cualquier uso futuro.
 
-Un ejemplo breve: una encuesta escolar que obliga a responder para poder salir al recreo no obtiene consentimiento libre, aunque todos firmen. La clase estudia también que consentir no es un acto único: se puede retirar, y quien investiga debe tener previsto qué ocurre entonces. Lo que más cuesta es distinguir un permiso real de una casilla marcada por inercia. Conecta con la clase C25, que lo conecta con la protección de datos, y con C34, donde el consentimiento se vuelve más delicado.
+Un ejemplo breve: una encuesta escolar que obliga a responder para poder salir al recreo no obtiene consentimiento libre, aunque todos firmen. La clase estudia también que consentir no es un acto único: se puede retirar, y quien investiga debe tener previsto qué ocurre entonces. Lo que más cuesta es distinguir un permiso real de una casilla marcada por inercia. Conecta con la clase C15, que lo conecta con la protección de datos, y con C24, donde el consentimiento se vuelve más delicado.
 
-### B98-C03 — Minimización de datos
+### B98-C02 — Minimización de datos
 
 La pregunta es cuántos datos hace falta recoger. La respuesta corta es: los mínimos necesarios para la pregunta. La idea central es que cada dato guardado es una responsabilidad. Un dato que no se recoge no puede filtrarse, perderse ni usarse mal.
 
-Un ejemplo breve: para estudiar cuánto tardan las personas en resolver un problema de lógica, el tiempo y la respuesta bastan. El nombre, el correo y la fecha de nacimiento exacta sobran. La clase enseña a hacer un inventario de variables y a justificar cada una frente a la pregunta. Cuesta porque la tentación habitual es recoger todo por si acaso. Esa actitud es cómoda hoy y peligrosa mañana. Prepara el terreno para C26, donde se estudia cómo anonimizar lo que sí se guarda, y se apoya en C01.
+Un ejemplo breve: para estudiar cuánto tardan las personas en resolver un problema de lógica, el tiempo y la respuesta bastan. El nombre, el correo y la fecha de nacimiento exacta sobran. La clase enseña a hacer un inventario de variables y a justificar cada una frente a la pregunta. Cuesta porque la tentación habitual es recoger todo por si acaso. Esa actitud es cómoda hoy y peligrosa mañana. Prepara el terreno para C16, donde se estudia cómo anonimizar lo que sí se guarda, y se apoya en C01.
 
-### B98-C05 — Licencias
+### B98-C03 — Licencias
 
 La pregunta es qué se puede hacer con una obra ajena y qué se puede permitir hacer con la propia. Una licencia es el permiso, con condiciones, que su autora o autor concede sobre una obra. La idea central es que sin licencia el valor por defecto suele ser «todos los derechos reservados», y que cada licencia abierta añade permisos concretos.
 
-Un ejemplo breve: una licencia que permite copiar y adaptar a cambio de citar a quien la creó e impide el uso comercial dice algo muy distinto de otra que lo permite todo. En este programa el código es MIT y el contenido original es CC BY-NC-SA 4.0. Lo que más cuesta es entender que «gratis» y «de uso libre» no son sinónimos. La clase se completa con C27, que añade la atribución, y se relaciona con C07.
+Un ejemplo breve: una licencia que permite copiar y adaptar a cambio de citar a quien la creó e impide el uso comercial dice algo muy distinto de otra que lo permite todo. En este programa el código es MIT y el contenido original es CC BY-NC-SA 4.0. Lo que más cuesta es entender que «gratis» y «de uso libre» no son sinónimos. La clase se completa con C17, que añade la atribución, y se relaciona con C04.
 
-### B98-C07 — Autoría
+### B98-C04 — Autoría
 
 La pregunta es quién firma un trabajo y por qué. La autoría no es un premio de cortesía: implica haber contribuido de forma sustancial y asumir la responsabilidad por lo escrito. La idea central es que firmar es responder. Quien aparece como autor responde de los errores, no solo de los méritos.
 
-Un ejemplo breve: quien consiguió la financiación pero no participó en el análisis ni en la redacción no cumple por sí solo el criterio, y se reconoce mejor como agradecimiento. La clase estudia tipos de contribución, el orden de firmas y el problema de las autorías de regalo o de las omitidas. Cuesta porque las normas varían entre disciplinas. Se conecta con C28, donde aparece el uso de IA, y con C09, porque quien firma debe declarar conflictos.
+Un ejemplo breve: quien consiguió la financiación pero no participó en el análisis ni en la redacción no cumple por sí solo el criterio, y se reconoce mejor como agradecimiento. La clase estudia tipos de contribución, el orden de firmas y el problema de las autorías de regalo o de las omitidas. Cuesta porque las normas varían entre disciplinas. Se conecta con C18, donde aparece el uso de IA, y con C05, porque quien firma debe declarar conflictos.
 
-### B98-C09 — Conflictos
+### B98-C05 — Conflictos
 
 La pregunta es qué hacer cuando un interés personal puede inclinar el juicio. Un conflicto de interés es una situación en la que algo, como dinero, amistad o prestigio, podría influir en cómo se investiga o se informa. La idea central es que el conflicto existe aunque nadie haya actuado mal. Por eso la respuesta no es negarlo, sino declararlo.
 
-Un ejemplo breve: quien evalúa un método de simulación y es socia de la empresa que lo vende debe decirlo, y el lector decidirá cuánto pesa. La clase estudia la diferencia entre conflicto real, aparente y potencial. Lo que más cuesta es aceptar que declarar un conflicto no es una confesión. Se continúa en C29 y se relaciona con C07 y con C11.
+Un ejemplo breve: quien evalúa un método de simulación y es socia de la empresa que lo vende debe decirlo, y el lector decidirá cuánto pesa. La clase estudia la diferencia entre conflicto real, aparente y potencial. Lo que más cuesta es aceptar que declarar un conflicto no es una confesión. Se continúa en C19 y se relaciona con C04 y con C06.
 
-### B98-C11 — Revisión por pares
+### B98-C06 — Revisión por pares
 
 La pregunta es cómo se controla la calidad de un trabajo antes y después de publicarlo. En la revisión por pares, otras personas expertas leen el trabajo con ojo crítico y recomiendan aceptarlo, corregirlo o rechazarlo. La idea central es que es un filtro útil pero imperfecto: detecta muchos errores y deja pasar otros.
 
-Un ejemplo breve: un revisor puede señalar que una conclusión no se sigue de los datos mostrados y pedir un análisis adicional. La clase estudia qué hace una buena reseña, qué se espera de quien recibe críticas y cuáles son los límites del sistema, como el trabajo no remunerado o los sesgos de quienes revisan. Cuesta aceptar la crítica sin sentirla como ataque. Conecta con C13, C30 y C31.
+Un ejemplo breve: un revisor puede señalar que una conclusión no se sigue de los datos mostrados y pedir un análisis adicional. La clase estudia qué hace una buena reseña, qué se espera de quien recibe críticas y cuáles son los límites del sistema, como el trabajo no remunerado o los sesgos de quienes revisan. Cuesta aceptar la crítica sin sentirla como ataque. Conecta con C07, C20 y C21.
 
-### B98-C13 — Sesgos
+### B98-C07 — Sesgos
 
 La pregunta es de qué maneras sistemáticas nos equivocamos al investigar. Un sesgo es una desviación que empuja los resultados en una dirección y no desaparece al repetir. La idea central es que conviene distinguir los sesgos del azar: el azar se promedia con más datos, el sesgo no.
 
-Un ejemplo breve: preguntar por la satisfacción con un curso solo a quienes lo terminaron deja fuera a quienes lo abandonaron, y el resultado sale demasiado optimista. La clase repasa sesgos de selección, de confirmación, de medición y de supervivencia. Lo que más cuesta es verlos en el propio trabajo. Prepara C30 y C31 y se apoya en lo que se vio en C11.
+Un ejemplo breve: preguntar por la satisfacción con un curso solo a quienes lo terminaron deja fuera a quienes lo abandonaron, y el resultado sale demasiado optimista. La clase repasa sesgos de selección, de confirmación, de medición y de supervivencia. Lo que más cuesta es verlos en el propio trabajo. Prepara C20 y C21 y se apoya en lo que se vio en C06.
 
-### B98-C15 — Investigación responsable
+### B98-C08 — Investigación responsable
 
 La pregunta es qué significa investigar con integridad. La idea central es un conjunto de compromisos: honestidad en los datos, rigor en los métodos, respeto por las personas y rendición de cuentas. Frente a estos compromisos están las malas prácticas, como inventar datos, falsificarlos o copiar sin citar.
 
-Un ejemplo breve: borrar discretamente los tres valores que estropean un gráfico es una forma de falsificación, aunque se haga con buena intención. La clase explica también las prácticas dudosas que no llegan a fraude, como probar muchos análisis y mostrar solo el que sale. Cuesta porque la frontera no siempre es nítida. Es la clase paraguas que ordena C01 a C19, y se explica mejor junto a C19.
+Un ejemplo breve: borrar discretamente los tres valores que estropean un gráfico es una forma de falsificación, aunque se haga con buena intención. La clase explica también las prácticas dudosas que no llegan a fraude, como probar muchos análisis y mostrar solo el que sale. Cuesta porque la frontera no siempre es nítida. Es la clase paraguas que ordena C01 a C10, y se explica mejor junto a C10.
 
-### B98-C17 — No daño
+### B98-C09 — No daño
 
 La pregunta es cómo evitar que una investigación perjudique a alguien. La idea central es el principio de no maleficencia: antes de buscar un beneficio, hay que descartar un daño evitable. El daño puede ser físico, pero también emocional, económico, reputacional o social.
 
-Un ejemplo breve: un estudio con datos sintéticos sobre hábitos de juego puede dañar si se presenta como una manera de ganar. La clase enseña a preguntarse a quién afecta cada decisión, quién carga con los riesgos y quién se lleva los beneficios, y a pesarlo antes de empezar. Lo que más cuesta es anticipar daños indirectos. Conecta con C34, C35 y C36, que lo desarrollan.
+Un ejemplo breve: un estudio con datos sintéticos sobre hábitos de juego puede dañar si se presenta como una manera de ganar. La clase enseña a preguntarse a quién afecta cada decisión, quién carga con los riesgos y quién se lleva los beneficios, y a pesarlo antes de empezar. Lo que más cuesta es anticipar daños indirectos. Conecta con C24, C25 y C26, que lo desarrollan.
 
-### B98-C19 — Transparencia
+### B98-C10 — Transparencia
 
 La pregunta es cuánto de su trabajo debe mostrar quien investiga. La idea central es que un resultado se puede evaluar solo si se conocen los datos, los métodos y las decisiones que lo produjeron. Transparencia no es publicar todo sin criterio, sino mostrar lo que otra persona necesita para juzgar y repetir el trabajo.
 
-Un ejemplo breve: decir «se simularon diez mil lanzamientos» es poco; decir además qué semilla aleatoria se usó, qué versión del programa y qué se hizo con los casos extraños permite repetirlo. Cuesta porque la transparencia da trabajo y expone los errores propios. Cierra el núcleo conceptual y alimenta C24, C31 y C32.
+Un ejemplo breve: decir «se simularon diez mil lanzamientos» es poco; decir además qué semilla aleatoria se usó, qué versión del programa y qué se hizo con los casos extraños permite repetirlo. Cuesta porque la transparencia da trabajo y expone los errores propios. Cierra el núcleo conceptual y alimenta C14, C21 y C22.
 
-### B98-C21 — Pregunta investigable
+### B98-C11 — Pregunta investigable
 
 La pregunta de esta clase es qué convierte una curiosidad en algo que se puede investigar. Una pregunta investigable es concreta, acotada y respondible con datos que se pueden obtener. La idea central es pasar de «¿el azar es justo?» a algo como «¿cuál es la frecuencia de cada resultado en diez mil lanzamientos simulados de un dado?».
 
-Un ejemplo breve: «¿es peligroso el juego?» es demasiado vaga; «¿cómo cambia el saldo esperado de un jugador ficticio a lo largo de cien rondas?» ya se puede simular. La clase enseña a delimitar población, variable y periodo. Lo que más cuesta es renunciar a preguntas grandes para empezar con una pequeña. Abre la secuencia metodológica y conecta con C22.
+Un ejemplo breve: «¿es peligroso el juego?» es demasiado vaga; «¿cómo cambia el saldo esperado de un jugador ficticio a lo largo de cien rondas?» ya se puede simular. La clase enseña a delimitar población, variable y periodo. Lo que más cuesta es renunciar a preguntas grandes para empezar con una pequeña. Abre la secuencia metodológica y conecta con C12.
 
-### B98-C22 — Hipótesis y falsación
+### B98-C12 — Hipótesis y falsación
 
 La pregunta es cómo se pone a prueba una idea. Una hipótesis es una afirmación que puede ser falsa; falsación es la posibilidad de refutarla con una observación. La idea central es que una afirmación vale científicamente si dice qué resultado la contradiría.
 
-Un ejemplo breve: «esta moneda está equilibrada» se refuta si en mil lanzamientos sale cara novecientas veces; «las cosas pasan por algo» no se refuta nunca y por eso no se puede investigar. La clase distingue hipótesis nula y alternativa y explica por qué no confirmar no es lo mismo que demostrar. Cuesta porque es contraintuitivo buscar el fallo de lo que creemos. Se basa en la lógica de B05 y sigue en C23.
+Un ejemplo breve: «esta moneda está equilibrada» se refuta si en mil lanzamientos sale cara novecientas veces; «las cosas pasan por algo» no se refuta nunca y por eso no se puede investigar. La clase distingue hipótesis nula y alternativa y explica por qué no confirmar no es lo mismo que demostrar. Cuesta porque es contraintuitivo buscar el fallo de lo que creemos. Se basa en la lógica de B05 y sigue en C13.
 
-### B98-C23 — Diseño experimental y observacional
+### B98-C13 — Diseño experimental y observacional
 
 La pregunta es qué estructura debe tener un estudio para poder sacar conclusiones. En un experimento, quien investiga asigna una condición, por ejemplo al azar. En un estudio observacional, observa lo que ya ocurre. La idea central es que solo la asignación aleatoria permite atribuir con fuerza una diferencia a la intervención.
 
-Un ejemplo breve: comparar a quienes eligen estudiar con música frente a quienes no mezcla el efecto de la música con las diferencias entre las personas; asignar la música al azar corta esa mezcla. La clase estudia grupos de control, asignación al azar y confusores. Cuesta porque muchas preguntas éticas impiden experimentar. Sigue a C22 y prepara C24.
+Un ejemplo breve: comparar a quienes eligen estudiar con música frente a quienes no mezcla el efecto de la música con las diferencias entre las personas; asignar la música al azar corta esa mezcla. La clase estudia grupos de control, asignación al azar y confusores. Cuesta porque muchas preguntas éticas impiden experimentar. Sigue a C12 y prepara C14.
 
-### B98-C24 — Prerregistro
+### B98-C14 — Prerregistro
 
 La pregunta es cómo evitar cambiar la pregunta después de ver las respuestas. Prerregistrar es dejar por escrito y con fecha, antes de analizar los datos, la hipótesis, el diseño y el plan de análisis. La idea central es que separa el análisis confirmatorio, planificado, del exploratorio, que busca patrones y debe presentarse como tal.
 
-Un ejemplo breve: si se planea comparar dos grupos con una sola prueba y después se ensayan veinte comparaciones, el prerregistro permite ver que diecinueve no estaban previstas. La clase explica qué incluir y por qué no impide explorar, solo obliga a decirlo. Cuesta porque exige decidir antes de saber. Se conecta con C19 y con C31.
+Un ejemplo breve: si se planea comparar dos grupos con una sola prueba y después se ensayan veinte comparaciones, el prerregistro permite ver que diecinueve no estaban previstas. La clase explica qué incluir y por qué no impide explorar, solo obliga a decirlo. Cuesta porque exige decidir antes de saber. Se conecta con C10 y con C21.
 
-### B98-C25 — Consentimiento y protección de datos
+### B98-C15 — Consentimiento y protección de datos
 
 La pregunta es cómo se combinan el permiso de las personas y el cuidado de sus datos. La idea central es que consentir no basta: además hay que proteger lo recogido con medidas como el acceso limitado, el almacenamiento seguro y la eliminación a tiempo. Los marcos legales de protección de datos varían según el país y la fecha, y deben consultarse en su texto vigente.
 
-Un ejemplo breve: aun con permiso, guardar una lista de nombres junto a las respuestas en una carpeta compartida abierta es un descuido grave. La clase estudia finalidad, plazo de conservación y derechos de acceso o retirada. Cuesta porque lo técnico y lo legal se mezclan. Retoma C01 y C03 y desemboca en C26.
+Un ejemplo breve: aun con permiso, guardar una lista de nombres junto a las respuestas en una carpeta compartida abierta es un descuido grave. La clase estudia finalidad, plazo de conservación y derechos de acceso o retirada. Cuesta porque lo técnico y lo legal se mezclan. Retoma C01 y C02 y desemboca en C16.
 
-### B98-C26 — Minimización y anonimización
+### B98-C16 — Minimización y anonimización
 
 La pregunta es cómo reducir y disfrazar los datos para que nadie pueda reconocer a una persona. Anonimizar es transformar los datos de modo que no se pueda identificar a nadie; seudonimizar es sustituir identificadores por códigos, pero con una clave que permitiría revertirlo. La idea central es que quitar el nombre no basta: la combinación de edad, código postal y sexo puede identificar a alguien.
 
-Un ejemplo breve: en una tabla pequeña, una sola mujer de cierta edad en un barrio la señala aunque no figure su nombre. La clase presenta ideas como el k-anonimato, que pide que cada combinación aparezca al menos k veces, y la generalización de valores. Cuesta porque anonimizar bien siempre pierde algo de información. Se apoya en C03 y C25.
+Un ejemplo breve: en una tabla pequeña, una sola mujer de cierta edad en un barrio la señala aunque no figure su nombre. La clase presenta ideas como el k-anonimato, que pide que cada combinación aparezca al menos k veces, y la generalización de valores. Cuesta porque anonimizar bien siempre pierde algo de información. Se apoya en C02 y C15.
 
-### B98-C27 — Licencias y atribución
+### B98-C17 — Licencias y atribución
 
 La pregunta es cómo reutilizar con respeto el trabajo ajeno. La atribución es reconocer a la autoría original según lo que pida la licencia, normalmente indicando quién, qué obra, qué licencia y si hubo cambios. La idea central es que citar y licenciar son cosas distintas: se cita para dar crédito académico, se atribuye para cumplir una condición de uso.
 
-Un ejemplo breve: usar un conjunto de datos público exige leer qué permite su licencia antes de combinarlo con otro y volver a publicarlo. La clase estudia la compatibilidad entre licencias, que no siempre es posible, y las obras de dominio público. Cuesta porque los detalles legales cambian por jurisdicción. Retoma C05 y se asocia con C28.
+Un ejemplo breve: usar un conjunto de datos público exige leer qué permite su licencia antes de combinarlo con otro y volver a publicarlo. La clase estudia la compatibilidad entre licencias, que no siempre es posible, y las obras de dominio público. Cuesta porque los detalles legales cambian por jurisdicción. Retoma C03 y se asocia con C18.
 
-### B98-C28 — Autoría y uso de IA
+### B98-C18 — Autoría y uso de IA
 
 La pregunta es qué papel puede tener una herramienta de inteligencia artificial en un trabajo firmado. La idea central es que una herramienta no puede responder de lo que produce, así que la responsabilidad queda en quien la usa. Por eso se declara su uso, se revisa cada afirmación y se verifica cada referencia.
 
-Un ejemplo breve: un asistente puede proponer una bibliografía con títulos plausibles pero inexistentes; quien firma debe comprobar que cada obra exista. La clase repasa qué declarar y qué no delegar, como las conclusiones o el juicio ético. Cuesta porque las normas de revistas e instituciones cambian con rapidez y deben consultarse. Retoma C07 y C19.
+Un ejemplo breve: un asistente puede proponer una bibliografía con títulos plausibles pero inexistentes; quien firma debe comprobar que cada obra exista. La clase repasa qué declarar y qué no delegar, como las conclusiones o el juicio ético. Cuesta porque las normas de revistas e instituciones cambian con rapidez y deben consultarse. Retoma C04 y C10.
 
-### B98-C29 — Conflictos de interés
+### B98-C19 — Conflictos de interés
 
 La pregunta es cómo gestionar los conflictos de forma sistemática, más allá de reconocerlos. La idea central es una secuencia: identificar, declarar, valorar y, si hace falta, apartarse. Hay conflictos financieros y no financieros, como la rivalidad académica o las convicciones personales.
 
-Un ejemplo breve: si una persona dirige un estudio y a la vez su familiar cobra por el producto evaluado, debe declararlo y valorar si otra persona debe hacer el análisis. La clase estudia la declaración formal y las medidas de mitigación, como el análisis por ciegas, es decir, sin saber a qué grupo pertenece cada dato. Cuesta porque el conflicto rara vez se percibe en uno mismo. Profundiza C09.
+Un ejemplo breve: si una persona dirige un estudio y a la vez su familiar cobra por el producto evaluado, debe declararlo y valorar si otra persona debe hacer el análisis. La clase estudia la declaración formal y las medidas de mitigación, como el análisis por ciegas, es decir, sin saber a qué grupo pertenece cada dato. Cuesta porque el conflicto rara vez se percibe en uno mismo. Profundiza C05.
 
-### B98-C30 — Sesgo de publicación
+### B98-C20 — Sesgo de publicación
 
 La pregunta es qué ocurre cuando solo se publica una parte de lo investigado. El sesgo de publicación aparece cuando los resultados llamativos o significativos se publican más que los demás. La idea central es que la literatura publicada entonces sobreestima los efectos, como muestra la segunda figura de esta guía.
 
-Un ejemplo breve: si veinte equipos prueban una idea inútil, por azar alguno obtendrá un resultado significativo y solo ese se publicará. La clase repasa el efecto cajón, los diagramas de embudo como herramienta de detección y los remedios, como los informes registrados. Cuesta porque lo que falta es invisible. Se basa en C11 y C13 y desemboca en C32.
+Un ejemplo breve: si veinte equipos prueban una idea inútil, por azar alguno obtendrá un resultado significativo y solo ese se publicará. La clase repasa el efecto cajón, los diagramas de embudo como herramienta de detección y los remedios, como los informes registrados. Cuesta porque lo que falta es invisible. Se basa en C06 y C07 y desemboca en C22.
 
-### B98-C31 — Reproducibilidad y replicabilidad
+### B98-C21 — Reproducibilidad y replicabilidad
 
 La pregunta es si un resultado se puede repetir. Reproducir es obtener el mismo resultado con los mismos datos y el mismo código; replicar es obtenerlo en un estudio nuevo, con datos nuevos. La idea central es que ambas verificaciones responden a preguntas distintas: la primera comprueba el procesamiento, la segunda comprueba la generalidad.
 
-Un ejemplo breve: una simulación que no registra la semilla aleatoria no se puede reproducir ni siquiera por quien la hizo. La clase estudia el control de versiones, los entornos y los datos abiertos, y por qué una réplica fallida no prueba fraude. Cuesta por el trabajo de documentar. Retoma C19, C24 y C30.
+Un ejemplo breve: una simulación que no registra la semilla aleatoria no se puede reproducir ni siquiera por quien la hizo. La clase estudia el control de versiones, los entornos y los datos abiertos, y por qué una réplica fallida no prueba fraude. Cuesta por el trabajo de documentar. Retoma C10, C14 y C20.
 
-### B98-C32 — Resultados nulos
+### B98-C22 — Resultados nulos
 
 La pregunta es qué valor tiene un estudio que no encontró nada. Un resultado nulo es aquel en el que no se detecta el efecto buscado. La idea central es que «no encontrar» es información cuando el estudio estaba bien diseñado, y que un nulo no prueba que no haya efecto.
 
-Un ejemplo breve: un estudio pequeño sin efecto detectable puede ser compatible tanto con ausencia de efecto como con uno modesto, y decirlo bien lo evita malinterpretar. La clase enseña a informar nulos con sus intervalos de incertidumbre y a distinguir potencia insuficiente de ausencia real. Cuesta porque culturalmente se premia lo positivo. Corrige lo visto en C30 y se enlaza con C33.
+Un ejemplo breve: un estudio pequeño sin efecto detectable puede ser compatible tanto con ausencia de efecto como con uno modesto, y decirlo bien lo evita malinterpretar. La clase enseña a informar nulos con sus intervalos de incertidumbre y a distinguir potencia insuficiente de ausencia real. Cuesta porque culturalmente se premia lo positivo. Corrige lo visto en C20 y se enlaza con C23.
 
-### B98-C33 — Comunicación de incertidumbre
+### B98-C23 — Comunicación de incertidumbre
 
 La pregunta es cómo contar lo que no se sabe sin confundir a nadie. La idea central es que una cifra sin su margen de error es solo media verdad. Hay que decidir si se expresa con intervalos, con frecuencias naturales o con escalas verbales, y comprobar que el público entiende lo que se quiso decir.
 
-Un ejemplo breve: decir «el efecto es de 58 %» suena firme; decir «entre 53 % y 63 %, con el método usado» muestra la precisión real. La clase estudia gráficos honestos y los riesgos de exagerar o de minimizar. Cuesta porque la gente tiende a pedir certezas. Aprovecha C32 y prepara C35.
+Un ejemplo breve: decir «el efecto es de 58 %» suena firme; decir «entre 53 % y 63 %, con el método usado» muestra la precisión real. La clase estudia gráficos honestos y los riesgos de exagerar o de minimizar. Cuesta porque la gente tiende a pedir certezas. Aprovecha C22 y prepara C25.
 
-### B98-C34 — Investigación de poblaciones vulnerables
+### B98-C24 — Investigación de poblaciones vulnerables
 
 La pregunta es qué cuidado adicional merecen las personas que pueden ser presionadas, explotadas o dañadas con más facilidad. Poblaciones vulnerables son, por ejemplo, la infancia, las personas con dificultades de decisión o quienes dependen de quien investiga. La idea central es que el consentimiento y el no daño se vuelven más exigentes.
 
-Un ejemplo breve: pedir a una persona en situación de adicción que participe a cambio de dinero puede restar libertad a su decisión. La clase estudia el permiso de representantes junto con el asentimiento de la persona, la revisión por un comité independiente y la inclusión justa, para no excluir ni explotar. Cuesta porque proteger no debe volverse silenciar. Retoma C01 y C17.
+Un ejemplo breve: pedir a una persona en situación de adicción que participe a cambio de dinero puede restar libertad a su decisión. La clase estudia el permiso de representantes junto con el asentimiento de la persona, la revisión por un comité independiente y la inclusión justa, para no excluir ni explotar. Cuesta porque proteger no debe volverse silenciar. Retoma C01 y C09.
 
-### B98-C35 — Divulgación responsable
+### B98-C25 — Divulgación responsable
 
 La pregunta es cómo contar un hallazgo al público sin hacer daño. Divulgar es traducir un resultado a quien no es especialista. La idea central es que el titular debe aguantar un examen: ¿lo que dice el titular dice lo mismo que los datos?
 
-Un ejemplo breve: una frase como «las rachas se pueden predecir» desinforma si el estudio solo mostró que ciertos patrones aparecen por casualidad. La clase estudia cómo no exagerar, cómo evitar facilitar usos dañinos y cuándo conviene retrasar o limitar la difusión de un detalle. Cuesta equilibrar claridad y exactitud. Retoma C33 y alimenta C36.
+Un ejemplo breve: una frase como «las rachas se pueden predecir» desinforma si el estudio solo mostró que ciertos patrones aparecen por casualidad. La clase estudia cómo no exagerar, cómo evitar facilitar usos dañinos y cuándo conviene retrasar o limitar la difusión de un detalle. Cuesta equilibrar claridad y exactitud. Retoma C23 y alimenta C26.
 
-### B98-C36 — Política de no daño
+### B98-C26 — Política de no daño
 
 La pregunta de cierre es cómo se convierte el no daño en un compromiso escrito y aplicable. Una política de no daño es un documento breve que define qué usos no se aceptan, qué cuidados se exigen y qué se hace ante un incidente. La idea central es que los buenos principios necesitan reglas concretas, responsables y un procedimiento de revisión.
 
-Un ejemplo breve: este programa declara que no es una plataforma de apuestas, que usa solo datos sintéticos y que no tiene conexión con operadores o bancos. La clase pide redactar una política propia para un proyecto imaginario. Cuesta la concreción: pasar de «seremos responsables» a reglas comprobables. Reúne C17, C34 y C35 y cierra el bloque.
+Un ejemplo breve: este programa declara que no es una plataforma de apuestas, que usa solo datos sintéticos y que no tiene conexión con operadores o bancos. La clase pide redactar una política propia para un proyecto imaginario. Cuesta la concreción: pasar de «seremos responsables» a reglas comprobables. Reúne C09, C24 y C25 y cierra el bloque.
 
 ## Conceptos clave paso a paso
 

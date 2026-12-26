@@ -106,7 +106,7 @@ La primera figura es un mapa visual del bloque. Las clases se agrupan en cuatro 
 
 ![Mapa del bloque en cuatro familias de clases que confluyen en la normalización](../../assets/diagrams/B56/01-mapa-del-bloque.svg)
 
-Fíjate en un detalle de la numeración. La primera clase es la C19 y las siguientes van de la C21 a la C38. Es una herencia de la numeración del programa, que se fue reorganizando. No indica dificultad: lo que manda es el orden de estudio que muestra el mapa y la tabla de clases.
+Las clases se numeran de forma consecutiva, de C03 a C01, en el mismo orden en que se estudian.
 
 La segunda figura es una escalera de niveles de dato. Sirve de columna vertebral del bloque porque responde a una pregunta que se repite en todos los deportes: ¿a qué nivel de detalle estamos guardando lo ocurrido? En el nivel más bajo está el resultado final. Encima, el resumen por periodos. Más arriba, la lista de eventos. En lo más alto, el seguimiento de posiciones en el tiempo. Cada escalón responde preguntas que el anterior no puede.
 
@@ -119,140 +119,140 @@ La escalera te enseña dos cosas. De un nivel alto siempre se puede bajar a uno 
 <!-- clases:inicio -->
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
-| [B56-C19 — Deportes olímpicos](B56-C19.md) | 📝 ficha (por desarrollar) | B21, B72 |
-| [B56-C21 — Modelo de eventos frente a resultados finales](B56-C21.md) | 📝 ficha (por desarrollar) | B21, B72 |
-| [B56-C22 — Fútbol: estructura temporal y reglas](B56-C22.md) | 📝 ficha (por desarrollar) | B21, B72 |
-| [B56-C23 — Baloncesto: posesiones y ritmo](B56-C23.md) | 📝 ficha (por desarrollar) | B21, B72 |
-| [B56-C24 — Tenis: puntos, juegos y sets](B56-C24.md) | 📝 ficha (por desarrollar) | B21, B72 |
-| [B56-C25 — Béisbol: entradas y estados](B56-C25.md) | 📝 ficha (por desarrollar) | B21, B72 |
-| [B56-C26 — Hockey y prórrogas](B56-C26.md) | 📝 ficha (por desarrollar) | B21, B72 |
-| [B56-C27 — Rugby y anotación](B56-C27.md) | 📝 ficha (por desarrollar) | B21, B72 |
-| [B56-C28 — Voleibol y rotaciones](B56-C28.md) | 📝 ficha (por desarrollar) | B21, B72 |
-| [B56-C29 — Cricket y formatos](B56-C29.md) | 📝 ficha (por desarrollar) | B21, B72 |
-| [B56-C30 — Automovilismo y abandonos](B56-C30.md) | 📝 ficha (por desarrollar) | B21, B72 |
-| [B56-C31 — Ciclismo y etapas](B56-C31.md) | 📝 ficha (por desarrollar) | B21, B72 |
-| [B56-C32 — Atletismo y marcas](B56-C32.md) | 📝 ficha (por desarrollar) | B21, B72 |
-| [B56-C33 — Natación y tiempos](B56-C33.md) | 📝 ficha (por desarrollar) | B21, B72 |
-| [B56-C34 — Combates y categorías](B56-C34.md) | 📝 ficha (por desarrollar) | B21, B72 |
-| [B56-C35 — Competiciones femeninas y sesgos de cobertura](B56-C35.md) | 📝 ficha (por desarrollar) | B21, B72 |
-| [B56-C36 — Lesiones y datos sensibles](B56-C36.md) | 📝 ficha (por desarrollar) | B21, B72 |
-| [B56-C37 — Fuentes oficiales y licencias](B56-C37.md) | 📝 ficha (por desarrollar) | B21, B72 |
-| [B56-C38 — Normalización entre temporadas y torneos](B56-C38.md) | 📝 ficha (por desarrollar) | B21, B72 |
+| [B56-C01 — Deportes olímpicos](B56-C01.md) | 📝 ficha (por desarrollar) | B21, B72 |
+| [B56-C02 — Modelo de eventos frente a resultados finales](B56-C02.md) | 📝 ficha (por desarrollar) | B21, B72 |
+| [B56-C03 — Fútbol: estructura temporal y reglas](B56-C03.md) | 📝 ficha (por desarrollar) | B21, B72 |
+| [B56-C04 — Baloncesto: posesiones y ritmo](B56-C04.md) | 📝 ficha (por desarrollar) | B21, B72 |
+| [B56-C05 — Tenis: puntos, juegos y sets](B56-C05.md) | 📝 ficha (por desarrollar) | B21, B72 |
+| [B56-C06 — Béisbol: entradas y estados](B56-C06.md) | 📝 ficha (por desarrollar) | B21, B72 |
+| [B56-C07 — Hockey y prórrogas](B56-C07.md) | 📝 ficha (por desarrollar) | B21, B72 |
+| [B56-C08 — Rugby y anotación](B56-C08.md) | 📝 ficha (por desarrollar) | B21, B72 |
+| [B56-C09 — Voleibol y rotaciones](B56-C09.md) | 📝 ficha (por desarrollar) | B21, B72 |
+| [B56-C10 — Cricket y formatos](B56-C10.md) | 📝 ficha (por desarrollar) | B21, B72 |
+| [B56-C11 — Automovilismo y abandonos](B56-C11.md) | 📝 ficha (por desarrollar) | B21, B72 |
+| [B56-C12 — Ciclismo y etapas](B56-C12.md) | 📝 ficha (por desarrollar) | B21, B72 |
+| [B56-C13 — Atletismo y marcas](B56-C13.md) | 📝 ficha (por desarrollar) | B21, B72 |
+| [B56-C14 — Natación y tiempos](B56-C14.md) | 📝 ficha (por desarrollar) | B21, B72 |
+| [B56-C15 — Combates y categorías](B56-C15.md) | 📝 ficha (por desarrollar) | B21, B72 |
+| [B56-C16 — Competiciones femeninas y sesgos de cobertura](B56-C16.md) | 📝 ficha (por desarrollar) | B21, B72 |
+| [B56-C17 — Lesiones y datos sensibles](B56-C17.md) | 📝 ficha (por desarrollar) | B21, B72 |
+| [B56-C18 — Fuentes oficiales y licencias](B56-C18.md) | 📝 ficha (por desarrollar) | B21, B72 |
+| [B56-C19 — Normalización entre temporadas y torneos](B56-C19.md) | 📝 ficha (por desarrollar) | B21, B72 |
 <!-- clases:fin -->
 
 ## Clase por clase
 
 Aquí se describe qué se estudia en cada clase. Cada descripción sigue el mismo guion: la pregunta que responde la clase, su idea central, un ejemplo breve, lo que suele costar y con qué otras clases se conecta. Todas las clases de este bloque son fichas por desarrollar. Lo que lees es el temario revisado, no una clase terminada.
 
-### B56-C19 — Deportes olímpicos
+### B56-C01 — Deportes olímpicos
 
 La pregunta de esta clase es qué tienen en común, y en qué se diferencian, las cientos de pruebas que reúne un gran evento multideportivo. La idea central es que los deportes olímpicos se agrupan por la forma de medir el éxito. Unos se miden con un cronómetro, otros con una distancia o una altura, otros con un marcador y otros con jueces que puntúan. Esa clasificación decide qué tipo de dato produce cada deporte y qué análisis tiene sentido.
 
 Un ejemplo breve: una prueba de velocidad en pista produce un tiempo, y gana el menor. Un salto produce una distancia, y gana la mayor. Una prueba con jurado produce una nota, que es una opinión organizada y no una medida física. Comparar un tiempo con una nota carece de sentido. Lo que más cuesta es resistir la tentación de poner todas las pruebas en un mismo ranking. El programa de pruebas cambia de una edición a otra, de modo que cualquier lista concreta debe verificarse con la fuente oficial vigente. La clase abre el bloque y se conecta con casi todas las demás.
 
-### B56-C21 — Modelo de eventos frente a resultados finales
+### B56-C02 — Modelo de eventos frente a resultados finales
 
 Esta clase responde a cómo guardamos un partido: solo con su marcador final o con la lista de todo lo que pasó. La idea central es la escalera de niveles que muestra la segunda figura. Un registro de eventos tiene filas del tipo «minuto, equipo, jugador, tipo de acción», y de él se deduce el resultado. Del resultado no se deduce el registro.
 
 Un ejemplo breve: un partido que acaba 2 a 1 pudo decidirse en el minuto 90 o en el minuto 5, y el marcador no lo dice. Con eventos puedes preguntar cuánto tiempo estuvo cada equipo por delante. Lo que suele costar es la ambigüedad de los eventos: un gol en propia puerta, un gol anulado o un partido suspendido. Hay que decidir de antemano cómo se registra cada caso. La clase prepara el terreno para todas las siguientes, que aplican el modelo a deportes concretos.
 
-### B56-C22 — Fútbol: estructura temporal y reglas
+### B56-C03 — Fútbol: estructura temporal y reglas
 
 La pregunta es cómo se organiza en el tiempo un partido de fútbol y qué consecuencias tiene para los datos. Un partido tiene dos tiempos y, en muchas competiciones, una prolongación y una tanda de penaltis cuando hace falta un vencedor. La idea central es que el reloj no es continuo: se añade tiempo, y por eso el minuto de un evento puede ser el 45 más dos o el 90 más cuatro.
 
 Un ejemplo breve: un gol en el tiempo añadido del primer tiempo se registra como minuto 45 más algo, y si se guarda como un número entero se confunde con otros goles. Una tanda de penaltis no suma al marcador del partido, aunque decida el avance. Lo que cuesta es separar «resultado del partido» de «resultado de la eliminatoria». La clase se apoya en el modelo de eventos y conecta con la de hockey y prórrogas, que plantea un problema parecido.
 
-### B56-C23 — Baloncesto: posesiones y ritmo
+### B56-C04 — Baloncesto: posesiones y ritmo
 
 Aquí se responde a por qué en baloncesto se cuentan posesiones y no solo puntos. Un equipo puede anotar más porque juega más rápido, no porque juegue mejor. La idea central es normalizar por posesión: dividir los puntos entre el número de veces que el equipo tuvo el balón. Así se compara la eficiencia con independencia del ritmo.
 
 Un ejemplo breve: dos equipos anotan cien puntos, pero uno los consigue en ochenta posesiones y otro en cien. El primero es más eficiente, aunque el marcador sea igual. Como las posesiones no se observan directamente, se estiman con una fórmula aproximada que usa tiros, rebotes ofensivos, pérdidas y tiros libres. Lo que cuesta es recordar que es una estimación con una convención, no una medida exacta. La clase conecta con la normalización final y con la clase de tenis, donde también se estudia cómo la unidad de juego cambia las comparaciones.
 
-### B56-C24 — Tenis: puntos, juegos y sets
+### B56-C05 — Tenis: puntos, juegos y sets
 
 La pregunta es cómo una ventaja pequeña en cada punto se convierte en una ventaja mayor en el partido. El tenis tiene una estructura anidada: los puntos forman juegos, los juegos forman sets y los sets forman el partido. La idea central es que cada nivel amplifica la diferencia de habilidad, y de ahí que el mejor jugador gane casi siempre aunque gane poco más de la mitad de los puntos.
 
 Un ejemplo breve: si quien saca gana el sesenta por ciento de sus puntos, gana alrededor del setenta y cuatro por ciento de sus juegos. Se calcula con una fórmula exacta y lo verás resuelto en los ejemplos guiados. Lo que suele costar es entender por qué los puntos no son independientes y ni siquiera tienen la misma probabilidad en todos los momentos. La clase conecta con probabilidad condicional y con la de voleibol, que también tiene estructura de puntos y sets.
 
-### B56-C25 — Béisbol: entradas y estados
+### B56-C06 — Béisbol: entradas y estados
 
 Responde a cómo se describe una situación de béisbol en un instante dado. El juego se divide en entradas, y en cada una hay un número limitado de eliminados y corredores en base. La idea central es el estado: la combinación de corredores y eliminados que resume la situación. Hay ocho configuraciones de bases y tres cifras posibles de eliminados, así que hay veinticuatro estados.
 
 Un ejemplo breve: «un corredor en tercera y un eliminado» es un estado. Se puede preguntar cuántas carreras se anotan, de media, desde cada estado hasta el final de la entrada. Con eso se ve cuánto vale una jugada. Lo que cuesta es pensar en estados y no en jugadas sueltas. La clase conecta con el modelo de eventos, porque cada evento cambia el estado, y con B57, donde los estados se usan en modelos más formales.
 
-### B56-C26 — Hockey y prórrogas
+### B56-C07 — Hockey y prórrogas
 
 La pregunta es qué hacer con los partidos que no terminan en el tiempo reglamentario. En el hockey, igual que en otros deportes, hay competiciones en las que el empate se rompe con una prolongación y, si hace falta, con otro método. La idea central es que el formato de desempate cambia el significado de «ganar» y de «puntuar», y que varía de una competición a otra.
 
 Un ejemplo breve: un partido que acaba empatado en el tiempo reglamentario y se decide después. Si cuentas goles a favor y en contra, ¿incluyes los de la prolongación? ¿Cuentas la victoria como completa? No hay una respuesta universal: depende de las reglas de la competición, y hay que mirar la normativa vigente. Lo que cuesta es no mezclar competiciones con reglas distintas en una misma tabla. Se conecta con fútbol, donde ocurre algo parecido, y con la clase de normalización.
 
-### B56-C27 — Rugby y anotación
+### B56-C08 — Rugby y anotación
 
 Aquí se estudia cómo un deporte con varias formas de anotar obliga a distinguir tipos de evento. En el rugby se puede anotar con un ensayo, con una transformación posterior, con un golpe de castigo y con otros métodos, y cada uno vale una cantidad distinta de puntos. La idea central es que el marcador es una suma ponderada de eventos de tipos distintos.
 
 Un ejemplo breve: tres ensayos, tres transformaciones y dos golpes de castigo suman veintisiete puntos con los valores habituales del rugby de quince jugadores. Dos equipos pueden tener el mismo marcador con composiciones muy distintas. Además, existen variantes del deporte con valores y reglas diferentes, y hay que verificar cuál se analiza. Lo que cuesta es guardar el tipo de evento y no solo los puntos. La clase conecta con el modelo de eventos y con la de cricket, donde también se mezclan varios modos de sumar.
 
-### B56-C28 — Voleibol y rotaciones
+### B56-C09 — Voleibol y rotaciones
 
 La pregunta es cómo se registra un deporte en el que los jugadores cambian de posición según una regla fija. En el voleibol los jugadores rotan en el campo cada vez que su equipo recupera el saque. La idea central es que la posición de un jugador en un momento es parte del dato, y que los puntos se ganan en cada jugada, con independencia de quién sacaba.
 
 Un ejemplo breve: las estadísticas de un jugador en la zona de ataque no significan lo mismo que las que consigue desde la zona de defensa. Si no se guarda la rotación, se pierde esa distinción. Lo que cuesta es llevar la cuenta de la rotación sin errores. Los sets se ganan al llegar a una cantidad de puntos con una ventaja mínima, y los detalles cambian con la categoría y el reglamento, así que se consultan en la fuente oficial. La clase se conecta con tenis, por la estructura de puntos y sets.
 
-### B56-C29 — Cricket y formatos
+### B56-C10 — Cricket y formatos
 
 Responde a cómo se comparan resultados cuando el mismo deporte se juega en formatos muy distintos. El cricket tiene partidos de varios días, de un día y de pocas horas, y la estructura de los datos cambia con cada formato. La idea central es que una estadística solo tiene sentido dentro de su formato, porque el ritmo y los incentivos son diferentes.
 
 Un ejemplo breve: un promedio de bateo en partidos largos no es comparable con uno de partidos cortos, porque en los segundos el bateador asume más riesgos para anotar rápido. La unidad básica, el lanzamiento, se agrupa en series de seis llamadas overs. Lo que cuesta es la cantidad de vocabulario propio. La clase conecta con rugby, por la variedad de modos de anotar, y con béisbol, por la estructura de turnos.
 
-### B56-C30 — Automovilismo y abandonos
+### B56-C11 — Automovilismo y abandonos
 
 La pregunta es qué hacer con los datos de quienes no terminan. En automovilismo es habitual que un piloto abandone por avería o accidente, y entonces su tiempo final no existe. La idea central es que ese dato ausente no es cero ni se puede ignorar: es un dato censurado, porque sabemos que habría llegado más lejos pero no cuánto.
 
 Un ejemplo breve: si calculas el tiempo medio por vuelta solo con los que terminan, retratas a los que no tuvieron problemas y no a toda la parrilla. Se introduce la idea de estado final, que puede ser «terminó», «abandonó» o «descalificado». Lo que cuesta es resistir la tentación de borrar las filas incompletas. La clase conecta con ciclismo, que tiene abandonos de etapa, y con la de lesiones, porque algunos abandonos son médicos y entonces el dato se vuelve sensible.
 
-### B56-C31 — Ciclismo y etapas
+### B56-C12 — Ciclismo y etapas
 
 Aquí se estudia cómo se acumulan los resultados de varias jornadas. En una carrera por etapas, la clasificación general suma los tiempos de cada etapa, y quien tiene el menor total va primero. La idea central es que hay dos objetos distintos: el resultado de cada etapa y la clasificación acumulada. Confundirlos produce errores.
 
 Un ejemplo breve: tres etapas de cuatro horas doce minutos treinta segundos, tres horas cincuenta y ocho minutos cuarenta y un segundos y cinco horas dos minutos nueve segundos suman trece horas, trece minutos y veinte segundos. Al sumar tiempos conviene pasarlos a segundos. Existen bonificaciones y penalizaciones que alteran la suma y varían según la carrera. Lo que cuesta es el manejo de formatos de hora y la gestión de quienes abandonan. La clase conecta con atletismo, por el cronómetro, y con automovilismo, por los abandonos.
 
-### B56-C32 — Atletismo y marcas
+### B56-C13 — Atletismo y marcas
 
 La pregunta es cómo se guarda y se compara una marca individual. Una marca puede ser un tiempo, donde menos es mejor, o una distancia o altura, donde más es mejor. La idea central es que el sentido de la mejora cambia según la prueba, y que cada marca viene con condiciones: viento, altitud, tipo de cronometraje y si es homologable.
 
 Un ejemplo breve: una marca lograda con viento muy a favor en una prueba de velocidad puede no ser válida como récord, aunque sea el tiempo más rápido que se haya visto. Los datos deben incluir esa condición. Lo que cuesta es tratar tiempos y distancias en la misma tabla sin invertir el criterio de orden. La clase conecta con natación, que también es de cronómetro, y con la normalización de marcas entre épocas.
 
-### B56-C33 — Natación y tiempos
+### B56-C14 — Natación y tiempos
 
 Responde a cómo se interpretan tiempos que difieren en centésimas. La natación se mide con una precisión muy fina, y las diferencias entre primero y segundo pueden ser mínimas. La idea central es que la precisión del instrumento marca cuánto significan esas diferencias, y que redondear o no redondear puede cambiar un empate.
 
 Un ejemplo breve: un tiempo de cincuenta segundos en cien metros equivale a una velocidad media de dos metros por segundo, y uno de cuarenta y siete segundos con cincuenta y ocho centésimas es algo más de dos coma cien. La diferencia es de dos segundos con cuarenta y dos centésimas. Lo que cuesta es mantener el mismo número de decimales al comparar. También se estudian las especialidades, las distancias y el tipo de piscina, que cambian el dato. La clase conecta con atletismo y con el redondeo que se vio en B01.
 
-### B56-C34 — Combates y categorías
+### B56-C15 — Combates y categorías
 
 La pregunta es cómo se estructuran los datos en deportes de combate. Aquí hay dos asuntos propios. El primero son las categorías de peso, que definen contra quién se compite. El segundo es la forma de decidir un combate, que puede ser por puntuación de jueces, por una finalización o por una decisión arbitral. La idea central es que el método de victoria es un dato tan importante como el ganador.
 
 Un ejemplo breve: dos deportistas con el mismo récord de victorias pueden haber ganado de formas muy distintas. Los combates se enfrentan además a una cuestión de muestra: cada deportista pelea pocas veces al año, de modo que sus estadísticas se apoyan en pocos datos. Lo que cuesta es no comparar entre categorías distintas. La clase conecta con la de competiciones femeninas, porque la cobertura de datos varía, y con la de lesiones.
 
-### B56-C35 — Competiciones femeninas y sesgos de cobertura
+### B56-C16 — Competiciones femeninas y sesgos de cobertura
 
 Esta clase responde a por qué hay menos datos de algunas competiciones y qué efecto tiene. Muchas competiciones femeninas han tenido menos cobertura, menos seguimiento y menos historial publicado. La idea central es que la ausencia de datos no es neutra: condiciona qué se puede analizar y puede llevar a conclusiones erróneas si se interpreta como ausencia de fenómeno.
 
 Un ejemplo breve: si un deporte tiene registros detallados de eventos para una competición y solo resultados finales para otra, no se pueden hacer los mismos análisis en ambas, y comparar sus estadísticas sin decirlo es engañoso. Se estudia cómo documentar la cobertura y cómo evitar extraer conclusiones sobre grupos a partir de datos desiguales. Lo que cuesta es la tentación de ignorar la diferencia. La clase conecta con fuentes oficiales y con normalización.
 
-### B56-C36 — Lesiones y datos sensibles
+### B56-C17 — Lesiones y datos sensibles
 
 La pregunta es cómo se trata la información sobre la salud de personas concretas. Un dato de lesión es un dato de salud y, en muchas jurisdicciones, recibe una protección especial. La idea central es que no todo dato que se puede obtener se puede usar, y que el análisis debe tener un propósito legítimo y respetar la privacidad.
 
 Un ejemplo breve: un análisis agregado de cuántas lesiones hay por cada mil horas de juego es útil y poco invasivo. Una tabla que vincula nombres con diagnósticos es otra cosa. Se estudian la anonimización, la agregación y los riesgos de reidentificar a alguien en un grupo pequeño. Las normas concretas dependen de la jurisdicción y de la fecha, y deben consultarse en su texto vigente. Lo que cuesta es el equilibrio entre utilidad y privacidad. La clase conecta con combates y automovilismo, donde las lesiones son un tema frecuente.
 
-### B56-C37 — Fuentes oficiales y licencias
+### B56-C18 — Fuentes oficiales y licencias
 
 Responde a dónde se obtienen datos deportivos y bajo qué condiciones se pueden usar. Las federaciones, las ligas y los organismos organizadores publican resultados, pero cada uno fija sus términos. La idea central es que tener acceso a un dato no equivale a tener permiso para reutilizarlo o redistribuirlo, y que la fuente oficial manda cuando hay contradicción.
 
 Un ejemplo breve: dos portales ofrecen resultados distintos del mismo partido. Se prefiere la fuente primaria y se anota la fecha de consulta. Se estudia cómo leer una licencia, qué es una cita razonable y cómo registrar la procedencia de cada dato. En este programa se trabaja con datos sintéticos o públicos autorizados. Lo que cuesta es leer los términos con atención. La clase conecta con todas las demás, porque todo análisis parte de una fuente, y con ingeniería de datos de B72.
 
-### B56-C38 — Normalización entre temporadas y torneos
+### B56-C19 — Normalización entre temporadas y torneos
 
 La pregunta es cómo comparar cifras que vienen de contextos distintos. Un jugador que anota mucho en una época de juego muy ofensivo no es necesariamente mejor que otro que anota menos en una época defensiva. La idea central es expresar cada cifra relativa a su contexto, por ejemplo con tasas por unidad de juego o con puntuaciones tipificadas, que miden cuántas desviaciones típicas se aleja un valor de la media de su grupo.
 

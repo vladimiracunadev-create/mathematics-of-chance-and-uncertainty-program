@@ -114,32 +114,32 @@ Las cinco cajas de arriba son las etapas: cargar los datos, construir el orácul
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
 | [B87-C01 — Grover](B87-C01.md) | 📝 ficha (por desarrollar) | B10, B86 |
-| [B87-C03 — Oráculos](B87-C03.md) | 📝 ficha (por desarrollar) | B10, B86 |
-| [B87-C05 — Amplificación de amplitud](B87-C05.md) | 📝 ficha (por desarrollar) | B10, B86 |
-| [B87-C07 — Estimación de amplitud](B87-C07.md) | 📝 ficha (por desarrollar) | B10, B86 |
-| [B87-C09 — QFT](B87-C09.md) | 📝 ficha (por desarrollar) | B10, B86 |
-| [B87-C11 — Estimación de fase](B87-C11.md) | 📝 ficha (por desarrollar) | B10, B86 |
-| [B87-C13 — Complejidad de consultas](B87-C13.md) | 📝 ficha (por desarrollar) | B10, B86 |
-| [B87-C15 — Costos de datos](B87-C15.md) | 📝 ficha (por desarrollar) | B10, B86 |
-| [B87-C17 — Simulación clásica](B87-C17.md) | 📝 ficha (por desarrollar) | B10, B86 |
-| [B87-C19 — Límites](B87-C19.md) | 📝 ficha (por desarrollar) | B10, B86 |
-| [B87-C21 — Oráculos y su costo de construcción](B87-C21.md) | 📝 ficha (por desarrollar) | B10, B86 |
-| [B87-C22 — Búsqueda no estructurada](B87-C22.md) | 📝 ficha (por desarrollar) | B10, B86 |
-| [B87-C23 — Derivación geométrica de Grover](B87-C23.md) | 📝 ficha (por desarrollar) | B10, B86 |
-| [B87-C24 — Probabilidad de éxito y número de iteraciones](B87-C24.md) | 📝 ficha (por desarrollar) | B10, B86 |
-| [B87-C25 — Estimación de amplitud y error](B87-C25.md) | 📝 ficha (por desarrollar) | B10, B86 |
-| [B87-C26 — Transformada cuántica de Fourier](B87-C26.md) | 📝 ficha (por desarrollar) | B10, B86 |
-| [B87-C27 — Algoritmo de Deutsch-Jozsa](B87-C27.md) | 📝 ficha (por desarrollar) | B10, B86 |
-| [B87-C28 — Algoritmo de Simon](B87-C28.md) | 📝 ficha (por desarrollar) | B10, B86 |
-| [B87-C29 — Shor como fundamento de riesgo criptográfico](B87-C29.md) | 📝 ficha (por desarrollar) | B10, B86 |
-| [B87-C30 — Complejidad clásica y cuántica](B87-C30.md) | 📝 ficha (por desarrollar) | B10, B86 |
-| [B87-C31 — Qubit lógico frente a físico](B87-C31.md) | 📝 ficha (por desarrollar) | B10, B86 |
-| [B87-C32 — Costo de preparación de datos](B87-C32.md) | 📝 ficha (por desarrollar) | B10, B86 |
-| [B87-C33 — Profundidad y conteo de puertas](B87-C33.md) | 📝 ficha (por desarrollar) | B10, B86 |
-| [B87-C34 — Simulación clásica y comparación](B87-C34.md) | 📝 ficha (por desarrollar) | B10, B86 |
-| [B87-C35 — Corrección de errores introductoria](B87-C35.md) | 📝 ficha (por desarrollar) | B10, B86 |
-| [B87-C36 — Ventaja teórica frente a práctica](B87-C36.md) | 📝 ficha (por desarrollar) | B10, B86 |
-| [B87-C37 — Límites de predicción de eventos independientes](B87-C37.md) | 📝 ficha (por desarrollar) | B10, B86 |
+| [B87-C02 — Oráculos](B87-C02.md) | 📝 ficha (por desarrollar) | B10, B86 |
+| [B87-C03 — Amplificación de amplitud](B87-C03.md) | 📝 ficha (por desarrollar) | B10, B86 |
+| [B87-C04 — Estimación de amplitud](B87-C04.md) | 📝 ficha (por desarrollar) | B10, B86 |
+| [B87-C05 — QFT](B87-C05.md) | 📝 ficha (por desarrollar) | B10, B86 |
+| [B87-C06 — Estimación de fase](B87-C06.md) | 📝 ficha (por desarrollar) | B10, B86 |
+| [B87-C07 — Complejidad de consultas](B87-C07.md) | 📝 ficha (por desarrollar) | B10, B86 |
+| [B87-C08 — Costos de datos](B87-C08.md) | 📝 ficha (por desarrollar) | B10, B86 |
+| [B87-C09 — Simulación clásica](B87-C09.md) | 📝 ficha (por desarrollar) | B10, B86 |
+| [B87-C10 — Límites](B87-C10.md) | 📝 ficha (por desarrollar) | B10, B86 |
+| [B87-C11 — Oráculos y su costo de construcción](B87-C11.md) | 📝 ficha (por desarrollar) | B10, B86 |
+| [B87-C12 — Búsqueda no estructurada](B87-C12.md) | 📝 ficha (por desarrollar) | B10, B86 |
+| [B87-C13 — Derivación geométrica de Grover](B87-C13.md) | 📝 ficha (por desarrollar) | B10, B86 |
+| [B87-C14 — Probabilidad de éxito y número de iteraciones](B87-C14.md) | 📝 ficha (por desarrollar) | B10, B86 |
+| [B87-C15 — Estimación de amplitud y error](B87-C15.md) | 📝 ficha (por desarrollar) | B10, B86 |
+| [B87-C16 — Transformada cuántica de Fourier](B87-C16.md) | 📝 ficha (por desarrollar) | B10, B86 |
+| [B87-C17 — Algoritmo de Deutsch-Jozsa](B87-C17.md) | 📝 ficha (por desarrollar) | B10, B86 |
+| [B87-C18 — Algoritmo de Simon](B87-C18.md) | 📝 ficha (por desarrollar) | B10, B86 |
+| [B87-C19 — Shor como fundamento de riesgo criptográfico](B87-C19.md) | 📝 ficha (por desarrollar) | B10, B86 |
+| [B87-C20 — Complejidad clásica y cuántica](B87-C20.md) | 📝 ficha (por desarrollar) | B10, B86 |
+| [B87-C21 — Qubit lógico frente a físico](B87-C21.md) | 📝 ficha (por desarrollar) | B10, B86 |
+| [B87-C22 — Costo de preparación de datos](B87-C22.md) | 📝 ficha (por desarrollar) | B10, B86 |
+| [B87-C23 — Profundidad y conteo de puertas](B87-C23.md) | 📝 ficha (por desarrollar) | B10, B86 |
+| [B87-C24 — Simulación clásica y comparación](B87-C24.md) | 📝 ficha (por desarrollar) | B10, B86 |
+| [B87-C25 — Corrección de errores introductoria](B87-C25.md) | 📝 ficha (por desarrollar) | B10, B86 |
+| [B87-C26 — Ventaja teórica frente a práctica](B87-C26.md) | 📝 ficha (por desarrollar) | B10, B86 |
+| [B87-C27 — Límites de predicción de eventos independientes](B87-C27.md) | 📝 ficha (por desarrollar) | B10, B86 |
 <!-- clases:fin -->
 
 ## Clase por clase
@@ -154,7 +154,7 @@ La idea central es amplificar poco a poco la amplitud del elemento correcto. Se 
 
 Un ejemplo breve: con ocho elementos y uno marcado, dos rondas llevan la probabilidad de acierto a 0,9453, según se comprueba con una simulación sencilla. Lo que más cuesta es entender que más rondas no son mejores: una tercera ronda baja la probabilidad a 0,3301. La clase conecta con Oráculos, que explica la caja que reconoce la solución, y con Derivación geométrica de Grover, que la reinterpreta como un giro.
 
-### B87-C03 — Oráculos
+### B87-C02 — Oráculos
 
 La pregunta es cómo le explicamos al computador cuál es la solución sin decirle dónde está. Un oráculo es un circuito que, al recibir un candidato, devuelve si cumple o no la condición. En Grover, además, lo hace de forma reversible: cambia el signo de la amplitud de los candidatos que sirven.
 
@@ -162,7 +162,7 @@ La idea central es que un oráculo es una caja negra solo en el modelo teórico.
 
 Un ejemplo: para buscar una clave que cumpla cierta verificación, el oráculo es el propio verificador convertido en circuito reversible. Si verificar cuesta mil puertas, cada consulta cuesta mil puertas. Lo que suele costar es aceptar que el oráculo es parte del problema y no un regalo. La clase se conecta con Grover, que lo necesita; con Costos de datos, que trata de otras partidas ocultas; y con Oráculos y su costo de construcción, que profundiza la contabilidad.
 
-### B87-C05 — Amplificación de amplitud
+### B87-C03 — Amplificación de amplitud
 
 Aquí la pregunta es si el truco de Grover sirve para algo más que buscar en una lista. Sí: sirve para mejorar cualquier procedimiento que acierte con cierta probabilidad. La amplificación de amplitud toma un algoritmo que produce una respuesta buena con probabilidad p y lo transforma en uno que acierta con probabilidad cercana a uno, tras un número de repeticiones del orden de uno dividido por la raíz de p.
 
@@ -170,7 +170,7 @@ La idea central es la misma rotación de Grover, pero con un punto de partida ar
 
 Un ejemplo: un procedimiento que acierta una de cada cien veces necesita, clásicamente, unas cien repeticiones esperadas; con amplificación, del orden de diez rondas. Lo difícil es recordar que cada ronda incluye ejecutar el procedimiento original y su inverso, así que no es gratis. Conecta con Grover como caso particular y con Estimación de amplitud, su hermana.
 
-### B87-C07 — Estimación de amplitud
+### B87-C04 — Estimación de amplitud
 
 La pregunta es cuánto vale una probabilidad que el circuito produce, sin tener que ejecutarlo miles de veces. Clásicamente se estima repitiendo y contando, y el error baja como uno sobre la raíz del número de repeticiones. La estimación de amplitud combina la amplificación con la estimación de fase y logra que el error baje como uno sobre el número de aplicaciones del circuito, lo que es una ganancia cuadrática.
 
@@ -178,7 +178,7 @@ La idea central es que el operador de Grover gira con un ángulo que depende de 
 
 Un ejemplo: para una probabilidad de 0,3 y doscientas cincuenta y seis aplicaciones del operador, la cota de error es de unos 0,0114; el muestreo clásico necesita unas 1.616 muestras para tener esa desviación típica. Lo que cuesta es la letra pequeña: las constantes, el ruido y la profundidad del circuito. Conecta con Amplificación de amplitud, con Estimación de fase y con Estimación de amplitud y error.
 
-### B87-C09 — QFT
+### B87-C05 — QFT
 
 La pregunta es cómo se hace una transformada de Fourier sobre las amplitudes de un estado. La transformada cuántica de Fourier, abreviada QFT por sus siglas en inglés, es la versión cuántica de la transformada discreta de Fourier clásica: cambia de la base de posiciones a la base de frecuencias.
 
@@ -186,7 +186,7 @@ La idea central es que se puede implementar con muy pocas puertas. Para n qubits
 
 Un ejemplo: la QFT sobre diez qubits necesita cincuenta y cinco puertas elementales, contando diez Hadamard y cuarenta y cinco de fase controlada, sin los intercambios finales. La clase cuesta porque exige pensar con fases complejas. Conecta con Estimación de fase, que la usa, y con Shor y Simon, que la aprovechan para detectar periodicidades.
 
-### B87-C11 — Estimación de fase
+### B87-C06 — Estimación de fase
 
 La pregunta es cómo medir el ángulo con el que una operación unitaria gira un estado propio. Toda unitaria tiene estados especiales que solo se multiplican por un número de módulo uno, e^{2πiφ}; el número φ, la fase, es lo que se quiere averiguar.
 
@@ -194,7 +194,7 @@ La idea central es usar un registro de t qubits como regla de medir. Se aplica l
 
 Un ejemplo: si φ vale exactamente 3/8 y se usan tres qubits, la medición devuelve 3 con probabilidad uno. Si φ vale 1/3, que no es una fracción binaria exacta, con tres qubits el resultado más probable es 3, con probabilidad 0,6878, y el vecino 2 aparece con 0,1749. Cuesta entender que la respuesta es una distribución y no un número único. Conecta con QFT, con Estimación de amplitud y con Shor.
 
-### B87-C13 — Complejidad de consultas
+### B87-C07 — Complejidad de consultas
 
 La pregunta es cómo comparar algoritmos cuando lo único que se cuenta es cuántas veces se llama a una caja negra. En este modelo, el costo de un algoritmo es el número de consultas al oráculo, y todo lo demás se considera gratis. Es un modelo limpio que permite demostrar cosas con rigor.
 
@@ -202,7 +202,7 @@ La idea central es que, en ese modelo, se pueden probar cotas inferiores: ningú
 
 Un ejemplo: buscar entre un millón de elementos requiere en promedio unas 500.000 consultas clásicas y unas 785 cuánticas, contando solo consultas. Lo que cuesta es recordar que es un modelo y que el mundo real tiene otros costos. Conecta con la notación asintótica de B10, con Grover y con Límites.
 
-### B87-C15 — Costos de datos
+### B87-C08 — Costos de datos
 
 La pregunta es qué pasa con los datos: para que un algoritmo cuántico trabaje sobre ellos hay que cargarlos en amplitudes. Esa carga puede costar tanto como el problema entero. Si preparar el estado inicial requiere leer los N datos, el ahorro de Grover se pierde, porque ya se gastaron N pasos antes de empezar.
 
@@ -210,7 +210,7 @@ La idea central es separar el costo de acceder a los datos del costo de procesar
 
 Un ejemplo: buscar un valor entre un millón de números ya guardados en una tabla. Si la tabla vive en memoria clásica, cargarla en un estado cuántico cuesta del orden de un millón de operaciones; las 785 rondas de Grover no mejoran el total. Cuesta mucho no olvidar esta partida. Conecta con Oráculos, con Costo de preparación de datos y con Ventaja teórica frente a práctica.
 
-### B87-C17 — Simulación clásica
+### B87-C09 — Simulación clásica
 
 La pregunta es si un computador clásico puede imitar un circuito cuántico. La respuesta es sí, con un costo que crece de forma exponencial con el número de qubits en el método directo, que guarda las 2 elevado a n amplitudes.
 
@@ -218,7 +218,7 @@ La idea central es que la simulación clásica sirve a la vez de laboratorio y d
 
 Un ejemplo de memoria: con 30 qubits y 16 bytes por amplitud compleja hacen falta 16 gibibytes; con 40 qubits, 16 tebibytes. Cuesta entender que existen simulaciones más astutas para circuitos con estructura, que no necesitan todas las amplitudes. Conecta con Simulación clásica y comparación, con Límites y con Ventaja teórica frente a práctica.
 
-### B87-C19 — Límites
+### B87-C10 — Límites
 
 La pregunta es qué no puede hacer un algoritmo cuántico. Es tan importante como saber qué puede. La clase estudia resultados negativos: para la búsqueda no estructurada, el orden de raíz de N consultas es óptimo; para problemas generales no existe una aceleración exponencial garantizada; y la computación cuántica no resuelve por sí sola los problemas difíciles de la complejidad clásica.
 
@@ -226,7 +226,7 @@ La idea central es que la ventaja cuántica es una excepción que se gana con es
 
 Un ejemplo: buscar una aguja en un pajar sin pistas ofrece a lo sumo el paso de N a raíz de N. Lo que cuesta es abandonar la idea popular de que lo cuántico «prueba todo a la vez». Conecta con Complejidad de consultas, con Complejidad clásica y cuántica, y con Límites de predicción de eventos independientes.
 
-### B87-C21 — Oráculos y su costo de construcción
+### B87-C11 — Oráculos y su costo de construcción
 
 La pregunta es cuánto cuesta realmente un oráculo cuando se implementa. Se estudia cómo convertir una comprobación clásica, como «¿esta cadena cumple la condición?», en un circuito reversible, y cuántos qubits auxiliares y puertas exige.
 
@@ -234,7 +234,7 @@ La idea central es que la reversibilidad obliga a conservar información. Un cá
 
 Un ejemplo: si el verificador clásico usa mil puertas, el oráculo reversible usa del orden de dos mil, y Grover con 785 consultas necesitaría del orden de un millón y medio de puertas. Cuesta aceptar que el oráculo domina el costo total. Conecta con Oráculos, con Profundidad y conteo de puertas y con Costo de preparación de datos.
 
-### B87-C22 — Búsqueda no estructurada
+### B87-C12 — Búsqueda no estructurada
 
 La pregunta es qué significa exactamente «sin estructura». Un problema de búsqueda no estructurada es aquel en que la única forma de saber si un candidato sirve es preguntar por él, sin pistas de orden, vecindad ni jerarquía.
 
@@ -242,7 +242,7 @@ La idea central es que la estructura es lo que ahorra pasos. Una lista ordenada 
 
 Un ejemplo: encontrar un nombre en una agenda ordenada alfabéticamente se hace en unas veinte consultas entre un millón de entradas, porque cada consulta descarta la mitad. Buscar el único teléfono que cumple una propiedad arbitraria sin índice exige mirar. Cuesta distinguir los problemas realmente sin estructura de los que parecen serlo. Conecta con Grover, con Límites y con Complejidad clásica y cuántica.
 
-### B87-C23 — Derivación geométrica de Grover
+### B87-C13 — Derivación geométrica de Grover
 
 La pregunta es por qué Grover funciona, y la respuesta es una imagen: un plano con dos ejes y un giro. Se agrupan todos los estados en dos montones, el marcado y el resto, y se muestra que el estado queda siempre dentro del plano que generan ambos.
 
@@ -250,7 +250,7 @@ La idea central es que las dos operaciones de cada ronda, el cambio de signo del
 
 Un ejemplo con dieciséis elementos: theta vale unos 14,48 grados, y tras tres rondas el ángulo es de unos 101,4 grados. Cuesta el vaivén entre álgebra y dibujo. Conecta con la primera figura del bloque, con Probabilidad de éxito y número de iteraciones y con Amplificación de amplitud.
 
-### B87-C24 — Probabilidad de éxito y número de iteraciones
+### B87-C14 — Probabilidad de éxito y número de iteraciones
 
 La pregunta es cuántas rondas conviene hacer y con qué probabilidad se acierta. Tras k rondas, la probabilidad de medir la solución es el seno al cuadrado de (2k más 1) veces theta. Se maximiza cuando (2k más 1) veces theta se acerca a noventa grados, lo que da k cercano a pi cuartos por la raíz de N.
 
@@ -258,7 +258,7 @@ La idea central es que el número de rondas es un parámetro que hay que acertar
 
 Un ejemplo: para N igual a un millón, k óptimo es 785 y la probabilidad es casi uno; con 1.570 rondas, el doble, la probabilidad cae prácticamente a cero. Con N igual a cuatro, una sola ronda da probabilidad exactamente uno. Cuesta aceptar que más esfuerzo empeora el resultado. Conecta con Derivación geométrica y con Estimación de amplitud y error.
 
-### B87-C25 — Estimación de amplitud y error
+### B87-C15 — Estimación de amplitud y error
 
 La pregunta es cuán precisa es la estimación de amplitud y cómo se relaciona el error con el número de aplicaciones. Con M aplicaciones del operador de Grover, el error de la probabilidad estimada se acota por dos pi veces la raíz de p(1 menos p) dividida entre M, más pi al cuadrado entre M al cuadrado.
 
@@ -266,7 +266,7 @@ La idea central es que el error baja como uno sobre M y no como uno sobre la ra�
 
 Un ejemplo: con p igual a 0,3, M igual a 1.024 da una cota de unos 0,0028, que exigiría unas 26.400 muestras clásicas para igualar la desviación típica. Cuesta recordar que son cotas teóricas con ruido ausente. Conecta con Estimación de amplitud, con Estimación de fase y con Ventaja teórica frente a práctica.
 
-### B87-C26 — Transformada cuántica de Fourier
+### B87-C16 — Transformada cuántica de Fourier
 
 La pregunta es cómo está construida por dentro la QFT y por qué es tan económica. Se estudia su circuito: una puerta de Hadamard por qubit y puertas de fase controlada cuyo ángulo se divide a la mitad en cada paso, además de unos intercambios finales que invierten el orden de los qubits.
 
@@ -274,7 +274,7 @@ La idea central es que la estructura recursiva de la transformada de Fourier se 
 
 Un ejemplo: para n igual a 4 hacen falta cuatro puertas Hadamard y seis de fase controlada; para n igual a 20, veinte y 190. Cuesta no confundir eficiencia del circuito con eficiencia del cálculo completo, ya que leer el resultado destruye casi toda la información. Conecta con QFT, con Estimación de fase y con Shor.
 
-### B87-C27 — Algoritmo de Deutsch-Jozsa
+### B87-C17 — Algoritmo de Deutsch-Jozsa
 
 La pregunta es si una función dada por oráculo es constante o está equilibrada, es decir, vale cero en la mitad de las entradas y uno en la otra mitad, sabiendo que es una de las dos cosas. Clásicamente, de forma determinista, en el peor caso hay que hacer 2 elevado a (n menos 1) más 1 consultas; para n igual a 10 son 513.
 
@@ -282,7 +282,7 @@ La idea central es que un computador cuántico lo decide con una sola consulta, 
 
 Un ejemplo: con diez bits, una consulta frente a 513. Cuesta ver que la comparación es con un algoritmo clásico determinista; si se admite un pequeño error, un algoritmo clásico aleatorio resuelve el problema con unas pocas consultas, y la ventaja se reduce muchísimo. Conecta con Simon, con Complejidad de consultas y con Ventaja teórica frente a práctica.
 
-### B87-C28 — Algoritmo de Simon
+### B87-C18 — Algoritmo de Simon
 
 La pregunta es cómo encontrar un patrón oculto en una función que cumple una promesa: existe una cadena secreta s tal que la función da el mismo valor en dos entradas exactamente cuando difieren en s. El algoritmo de Simon halla s con un número de consultas que crece de forma lineal en n, mientras que cualquier método clásico necesita un número que crece de forma exponencial, del orden de la raíz de 2 elevado a n.
 
@@ -290,7 +290,7 @@ La idea central es que cada ejecución entrega una ecuación lineal sobre bits q
 
 Un ejemplo: para n igual a 10, la raíz de 2 elevado a 10 es 32, un orden de magnitud clásico frente a unas diez ejecuciones cuánticas. Cuesta aceptar que no es un problema práctico. Conecta con QFT, Deutsch-Jozsa y Shor.
 
-### B87-C29 — Shor como fundamento de riesgo criptográfico
+### B87-C19 — Shor como fundamento de riesgo criptográfico
 
 La pregunta es por qué se habla tanto de este algoritmo. El algoritmo de Shor factoriza enteros y calcula logaritmos discretos en tiempo polinómico en un computador cuántico, y varios sistemas de cifrado de clave pública descansan en que esos problemas son difíciles para máquinas clásicas.
 
@@ -298,7 +298,7 @@ La idea central es que factorizar se reduce a encontrar el período de una funci
 
 El riesgo es una cuestión de planificación de largo plazo, no de alarma: depende de máquinas con corrección de errores que hoy no existen a la escala necesaria, y las fechas deben verificarse con fuentes oficiales. Se estudia el concepto, no cómo atacar sistema alguno. Conecta con Estimación de fase, con Qubit lógico frente a físico y con Corrección de errores.
 
-### B87-C30 — Complejidad clásica y cuántica
+### B87-C20 — Complejidad clásica y cuántica
 
 La pregunta es cómo se ubican los problemas cuánticos en el mapa de la complejidad de B10. Se introduce la clase de problemas que un computador cuántico resuelve en tiempo polinómico con error acotado, y se explica su relación probable, pero no demostrada, con las clases clásicas.
 
@@ -306,7 +306,7 @@ La idea central es que se desconoce si los computadores cuánticos resuelven en 
 
 Un ejemplo: Grover sirve para acelerar de forma cuadrática la búsqueda de soluciones en un problema NP, pero un tiempo exponencial dividido por una raíz sigue siendo exponencial. Con 2 elevado a 40 candidatos, Grover necesita del orden de 823.000 consultas en lugar de más de medio billón, una gran mejora práctica que no cambia la clase. Cuesta separar mejoras de constante de mejoras de clase. Conecta con B10, con Límites y con Ventaja teórica frente a práctica.
 
-### B87-C31 — Qubit lógico frente a físico
+### B87-C21 — Qubit lógico frente a físico
 
 La pregunta es cuántos qubits reales hacen falta para obtener uno fiable. Un qubit físico es el sistema que realmente se construye y sufre ruido; un qubit lógico es un qubit protegido, codificado en muchos físicos con redundancia.
 
@@ -314,7 +314,7 @@ La idea central es que la tasa de error de las puertas condiciona el tamaño de 
 
 Un ejemplo de lectura: un titular que dice «mil qubits» puede referirse a mil físicos, que quizá den solo un puñado de lógicos útiles. Cuesta la costumbre de comparar peras con manzanas. Conecta con Corrección de errores introductoria, con Profundidad y conteo de puertas y con Shor.
 
-### B87-C32 — Costo de preparación de datos
+### B87-C22 — Costo de preparación de datos
 
 La pregunta es cómo se convierte un vector de números clásicos en un estado cuántico. Se estudian los métodos de codificación por amplitudes, por ángulos y por base, y su costo en puertas.
 
@@ -322,7 +322,7 @@ La idea central es que cargar N números arbitrarios en amplitudes exige, en gen
 
 Un ejemplo: preparar una distribución uniforme sobre 2 elevado a n elementos cuesta solo n puertas Hadamard, pero preparar una distribución arbitraria de un millón de valores cuesta del orden de un millón de pasos. Cuesta ver que el truco de la carga barata solo vale para datos con forma conocida. Conecta con Costos de datos, con Oráculos y su costo de construcción y con Ventaja teórica frente a práctica.
 
-### B87-C33 — Profundidad y conteo de puertas
+### B87-C23 — Profundidad y conteo de puertas
 
 La pregunta es qué tamaño tiene un circuito y por qué eso importa. El conteo de puertas es el número total de operaciones; la profundidad es el número de capas que deben ejecutarse en secuencia, y es lo que limita el tiempo mientras los qubits conservan su estado.
 
@@ -330,7 +330,7 @@ La idea central es que cada puerta tiene una probabilidad de fallo. Si cada una 
 
 Un ejemplo con números ilustrativos: si cada puerta falla con probabilidad 0,001, un circuito de mil puertas sale bien con probabilidad cercana a 0,37, y uno de diez mil, prácticamente nunca. Cuesta recordar que el conteo depende del conjunto de puertas disponible en el hardware. Conecta con Oráculos y su costo, con Qubit lógico frente a físico y con Corrección de errores.
 
-### B87-C34 — Simulación clásica y comparación
+### B87-C24 — Simulación clásica y comparación
 
 La pregunta es cómo comparar con honestidad un resultado cuántico con su alternativa clásica. Se estudia qué línea base elegir, cómo medir tiempo y energía, y cuándo una simulación demuestra que no hay ventaja.
 
@@ -338,7 +338,7 @@ La idea central es que la comparación justa exige el mejor algoritmo clásico c
 
 Un ejemplo de análisis: se afirma que una máquina resolvió en minutos una tarea que un superordenador tardaría años. Las preguntas serían: ¿con qué algoritmo clásico?, ¿se optimizó?, ¿cuál era el criterio de acierto?, ¿se ha replicado? Cuesta la disciplina de no creer el titular. Conecta con Simulación clásica, con Ventaja teórica frente a práctica y con Límites.
 
-### B87-C35 — Corrección de errores introductoria
+### B87-C25 — Corrección de errores introductoria
 
 La pregunta es cómo se protege la información cuántica del ruido. La idea de partida, tomada de la clásica, es la redundancia: repetir un bit tres veces y votar. En lo cuántico no se puede copiar un estado desconocido, así que se codifica la información en estados entrelazados y se miden síndromes, que revelan el error sin revelar el dato.
 
@@ -346,7 +346,7 @@ La idea central es que existe un umbral: si el ruido por puerta es menor que cie
 
 Un ejemplo clásico para entender: con tres copias y error independiente de 0,1 por copia, el voto falla con probabilidad 3 por 0,1 al cuadrado por 0,9 más 0,1 al cubo, es decir, 0,028, mejor que 0,1. Cuesta el cambio de intuición respecto de la copia. Conecta con Qubit lógico frente a físico, con Profundidad y conteo de puertas y con Shor.
 
-### B87-C36 — Ventaja teórica frente a práctica
+### B87-C26 — Ventaja teórica frente a práctica
 
 La pregunta es cuándo una ventaja que existe en el papel se convierte en ventaja en la práctica. Hay tres filtros sucesivos: que exista un teorema sobre un modelo, que sobreviva a los costos de datos, oráculo y ruido, y que supere al mejor método clásico real en un problema que alguien necesite resolver.
 
@@ -354,7 +354,7 @@ La idea central es contabilizar toda la cadena de la segunda figura. Una gananci
 
 Un ejemplo: si un paso cuántico tarda mil veces más que uno clásico, Grover solo gana cuando raíz de N es menor que N dividido entre mil, es decir, para N mayores que un millón. Y eso sin contar la carga ni la corrección de errores. Cuesta evitar tanto el escepticismo reflejo como el entusiasmo ingenuo. Conecta con todo el bloque.
 
-### B87-C37 — Límites de predicción de eventos independientes
+### B87-C27 — Límites de predicción de eventos independientes
 
 La pregunta final es si algún algoritmo, cuántico o de inteligencia artificial, puede predecir un sorteo genuinamente aleatorio. La respuesta es no. Si los eventos son independientes y su distribución es uniforme, el historial no contiene información sobre el siguiente, y ninguna transformación de datos inexistentes crea información nueva.
 

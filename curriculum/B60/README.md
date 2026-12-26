@@ -107,7 +107,7 @@ La primera figura es el mapa de las veinticinco clases, en el orden en que se es
 
 ![Mapa de las veinticinco clases del bloque en dos fases](../../assets/diagrams/B60/01-mapa-de-clases.svg)
 
-Mira un detalle de la numeración. En el núcleo, los identificadores avanzan de dos en dos (C01, C03, C05 y así hasta C19), y en la profundización avanzan de uno en uno, de C21 a C35. Es una herencia de cómo se numeró el programa antes de reorganizarlo, y no indica dificultad. Lo que manda es la secuencia de estudio, que es la del mapa y la de la tabla de clases.
+Las clases se numeran de forma consecutiva, de C01 a C25, en el mismo orden en que se estudian.
 
 La segunda figura es un libro de órdenes sintético, el objeto central de la mecánica del bloque. Las barras verdes son compras pendientes, las rojas son ventas pendientes, y la altura indica cuántos contratos hay a cada precio. La distancia entre la mejor compra y la mejor venta es el spread, y el punto medio es lo que mucha gente lee como probabilidad.
 
@@ -121,30 +121,30 @@ En la figura, la mejor compra es 0,60 y la mejor venta es 0,64. Entre ambas hay 
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
 | [B60-C01 — Contratos de eventos](B60-C01.md) | 📝 ficha (por desarrollar) | B17, B34, B64 |
-| [B60-C03 — Probabilidades implícitas](B60-C03.md) | 📝 ficha (por desarrollar) | B17, B34, B64 |
-| [B60-C05 — Order book](B60-C05.md) | 📝 ficha (por desarrollar) | B17, B34, B64 |
-| [B60-C07 — Liquidez](B60-C07.md) | 📝 ficha (por desarrollar) | B17, B34, B64 |
-| [B60-C09 — Spread](B60-C09.md) | 📝 ficha (por desarrollar) | B17, B34, B64 |
-| [B60-C11 — Market makers](B60-C11.md) | 📝 ficha (por desarrollar) | B17, B34, B64 |
-| [B60-C13 — Agregación de información](B60-C13.md) | 📝 ficha (por desarrollar) | B17, B34, B64 |
-| [B60-C15 — Manipulación como riesgo](B60-C15.md) | 📝 ficha (por desarrollar) | B17, B34, B64 |
-| [B60-C17 — Resolución de eventos](B60-C17.md) | 📝 ficha (por desarrollar) | B17, B34, B64 |
-| [B60-C19 — Regulación](B60-C19.md) | 📝 ficha (por desarrollar) | B17, B34, B64 |
-| [B60-C21 — Eventos verificables y resolución](B60-C21.md) | 📝 ficha (por desarrollar) | B17, B34, B64 |
-| [B60-C22 — Contratos contingentes como modelo económico](B60-C22.md) | 📝 ficha (por desarrollar) | B17, B34, B64 |
-| [B60-C23 — Probabilidad implícita y límites](B60-C23.md) | 📝 ficha (por desarrollar) | B17, B34, B64 |
-| [B60-C24 — Libro de órdenes sintético](B60-C24.md) | 📝 ficha (por desarrollar) | B17, B34, B64 |
-| [B60-C25 — Spreads y liquidez](B60-C25.md) | 📝 ficha (por desarrollar) | B17, B34, B64 |
-| [B60-C26 — Mecanismos de puntuación](B60-C26.md) | 📝 ficha (por desarrollar) | B17, B34, B64 |
-| [B60-C27 — Market makers automatizados en simulación](B60-C27.md) | 📝 ficha (por desarrollar) | B17, B34, B64 |
-| [B60-C28 — Selección adversa e información desigual](B60-C28.md) | 📝 ficha (por desarrollar) | B17, B34, B64 |
-| [B60-C29 — Sesgos de participantes](B60-C29.md) | 📝 ficha (por desarrollar) | B17, B34, B64 |
-| [B60-C30 — Mercados incompletos](B60-C30.md) | 📝 ficha (por desarrollar) | B17, B34, B64 |
-| [B60-C31 — Calibración y precisión colectiva](B60-C31.md) | 📝 ficha (por desarrollar) | B17, B34, B64 |
-| [B60-C32 — Manipulación como riesgo de integridad](B60-C32.md) | 📝 ficha (por desarrollar) | B17, B34, B64 |
-| [B60-C33 — Resolución disputada](B60-C33.md) | 📝 ficha (por desarrollar) | B17, B34, B64 |
-| [B60-C34 — Jurisdicción y protección del consumidor](B60-C34.md) | 📝 ficha (por desarrollar) | B17, B34, B64 |
-| [B60-C35 — Comparación con encuestas y pronósticos expertos](B60-C35.md) | 📝 ficha (por desarrollar) | B17, B34, B64 |
+| [B60-C02 — Probabilidades implícitas](B60-C02.md) | 📝 ficha (por desarrollar) | B17, B34, B64 |
+| [B60-C03 — Order book](B60-C03.md) | 📝 ficha (por desarrollar) | B17, B34, B64 |
+| [B60-C04 — Liquidez](B60-C04.md) | 📝 ficha (por desarrollar) | B17, B34, B64 |
+| [B60-C05 — Spread](B60-C05.md) | 📝 ficha (por desarrollar) | B17, B34, B64 |
+| [B60-C06 — Market makers](B60-C06.md) | 📝 ficha (por desarrollar) | B17, B34, B64 |
+| [B60-C07 — Agregación de información](B60-C07.md) | 📝 ficha (por desarrollar) | B17, B34, B64 |
+| [B60-C08 — Manipulación como riesgo](B60-C08.md) | 📝 ficha (por desarrollar) | B17, B34, B64 |
+| [B60-C09 — Resolución de eventos](B60-C09.md) | 📝 ficha (por desarrollar) | B17, B34, B64 |
+| [B60-C10 — Regulación](B60-C10.md) | 📝 ficha (por desarrollar) | B17, B34, B64 |
+| [B60-C11 — Eventos verificables y resolución](B60-C11.md) | 📝 ficha (por desarrollar) | B17, B34, B64 |
+| [B60-C12 — Contratos contingentes como modelo económico](B60-C12.md) | 📝 ficha (por desarrollar) | B17, B34, B64 |
+| [B60-C13 — Probabilidad implícita y límites](B60-C13.md) | 📝 ficha (por desarrollar) | B17, B34, B64 |
+| [B60-C14 — Libro de órdenes sintético](B60-C14.md) | 📝 ficha (por desarrollar) | B17, B34, B64 |
+| [B60-C15 — Spreads y liquidez](B60-C15.md) | 📝 ficha (por desarrollar) | B17, B34, B64 |
+| [B60-C16 — Mecanismos de puntuación](B60-C16.md) | 📝 ficha (por desarrollar) | B17, B34, B64 |
+| [B60-C17 — Market makers automatizados en simulación](B60-C17.md) | 📝 ficha (por desarrollar) | B17, B34, B64 |
+| [B60-C18 — Selección adversa e información desigual](B60-C18.md) | 📝 ficha (por desarrollar) | B17, B34, B64 |
+| [B60-C19 — Sesgos de participantes](B60-C19.md) | 📝 ficha (por desarrollar) | B17, B34, B64 |
+| [B60-C20 — Mercados incompletos](B60-C20.md) | 📝 ficha (por desarrollar) | B17, B34, B64 |
+| [B60-C21 — Calibración y precisión colectiva](B60-C21.md) | 📝 ficha (por desarrollar) | B17, B34, B64 |
+| [B60-C22 — Manipulación como riesgo de integridad](B60-C22.md) | 📝 ficha (por desarrollar) | B17, B34, B64 |
+| [B60-C23 — Resolución disputada](B60-C23.md) | 📝 ficha (por desarrollar) | B17, B34, B64 |
+| [B60-C24 — Jurisdicción y protección del consumidor](B60-C24.md) | 📝 ficha (por desarrollar) | B17, B34, B64 |
+| [B60-C25 — Comparación con encuestas y pronósticos expertos](B60-C25.md) | 📝 ficha (por desarrollar) | B17, B34, B64 |
 <!-- clases:fin -->
 
 ## Clase por clase
@@ -157,145 +157,145 @@ La pregunta es qué se compra exactamente cuando se compra una apuesta sobre el 
 
 Un ejemplo breve. El contrato «la temperatura máxima de la ciudad ficticia X supera 30 grados el día 15, según la estación oficial Y» tiene tres decisiones escondidas: la medida, el día y la fuente. Cambiar cualquiera cambia el contrato. Lo que más cuesta es aceptar que la ambigüedad no es un detalle menor, sino la mayor fuente de problemas. Esta clase conecta con Resolución de eventos y con Eventos verificables, donde se refina la redacción, y con Probabilidades implícitas, que lee el precio del contrato.
 
-### B60-C03 — Probabilidades implícitas
+### B60-C02 — Probabilidades implícitas
 
 La pregunta es cómo pasar de un precio a una probabilidad. Si un contrato que paga 1 se negocia a 0,62, la lectura más simple dice que la probabilidad implícita es 0,62, es decir, 62 %. La idea es que, si una persona neutral al riesgo creyera una probabilidad p, pagaría hasta p por ese contrato, porque su valor esperado es p veces 1 más (1 − p) veces 0, que vale p.
 
 Un ejemplo: si compras a 0,62 y tu creencia es 0,75, tu ganancia esperada por contrato es 0,75 − 0,62 = 0,13 en promedio. Lo que cuesta es recordar que esa lectura depende de supuestos: neutralidad al riesgo, ausencia de comisiones y precio sin distorsiones. Conecta con Decisiones y utilidad (B34) y con Probabilidad implícita y límites, donde se corrige la lectura ingenua.
 
-### B60-C05 — Order book
+### B60-C03 — Order book
 
 La pregunta es dónde nace el precio. Un order book, o libro de órdenes, es la lista de compras y ventas pendientes. Cada compra pone un precio máximo y una cantidad; cada venta pone un precio mínimo y una cantidad. Cuando una compra alcanza a una venta se produce un cruce y el precio queda registrado.
 
 Un ejemplo: si el libro tiene compras a 0,60 y ventas a 0,64, nadie opera hasta que alguien acepte moverse. Si llega una compra a 0,64, se cruza con la venta. Lo que cuesta es entender las prioridades: normalmente se atiende primero el mejor precio y, a igual precio, quien llegó antes. Esta clase conecta con Liquidez y Spread, que describen qué tan lleno está el libro y qué tan ancho es el hueco, y con Libro de órdenes sintético, donde lo simularás.
 
-### B60-C07 — Liquidez
+### B60-C04 — Liquidez
 
 La pregunta es qué tan fácil es comprar o vender sin mover el precio. La liquidez es la facilidad para negociar una cantidad sin que el precio cambie mucho. Un mercado líquido tiene muchas órdenes cercanas al precio central; uno ilíquido tiene pocas y muy separadas.
 
 Piensa en vender un coche usado frente a vender dinero en una ventanilla: el segundo se hace al instante y sin negociar, el primero exige tiempo y concesiones. Un ejemplo con números ficticios: si el libro ofrece 100 contratos a 0,64 y 80 a 0,65, comprar 180 cuesta 64 + 52 = 116 en total, un promedio de 0,6444, ligeramente por encima del mejor precio. Lo que cuesta es que la liquidez no es un número único, sino varias medidas. Conecta con Spread, Market makers y Spreads y liquidez.
 
-### B60-C09 — Spread
+### B60-C05 — Spread
 
 La pregunta es qué significa la distancia entre lo que se paga y lo que se cobra. El spread es la diferencia entre la mejor venta y la mejor compra. En el libro de la segunda figura es 0,64 − 0,60 = 0,04. Es el costo de entrar y salir de inmediato: quien compra a 0,64 y vende de vuelta a 0,60 pierde 0,04 por contrato sin que el mundo haya cambiado.
 
 El spread no es un robo, es el pago por la inmediatez y por el riesgo que asume quien pone precios. Lo que cuesta es distinguir entre el spread cotizado, que se ve en el libro, y el costo efectivo, que depende de la cantidad que se negocia. Conecta con Liquidez, con Market makers, que lo fijan, y con Selección adversa, que explica por qué no puede ser cero.
 
-### B60-C11 — Market makers
+### B60-C06 — Market makers
 
 La pregunta es quién pone precios a ambos lados para que haya mercado. Un market maker es un participante, o un programa, que ofrece comprar y vender al mismo tiempo, y gana el spread cuando ambos lados se cruzan. Hace de puente entre quien llega a comprar y quien llega a vender en momentos distintos.
 
 Un ejemplo ficticio: ofrece comprar a 0,48 y vender a 0,52. Si le compran y le venden una cantidad parecida, gana 0,04 por par. Su riesgo es quedarse con muchos contratos de un solo lado justo antes de que el precio se mueva. Lo que cuesta es entender que no apuesta al resultado, sino al flujo. Conecta con Liquidez, Spread, Market makers automatizados y Selección adversa.
 
-### B60-C13 — Agregación de información
+### B60-C07 — Agregación de información
 
 La pregunta es por qué un precio podría saber más que cada participante. La idea es que cada persona sabe un trozo distinto y, al negociar, deja ese trozo reflejado en el precio. Quien cree que la probabilidad es más alta compra y empuja el precio hacia arriba; quien cree que es más baja vende y lo empuja hacia abajo.
 
 Un ejemplo: tres personas creen 0,55, 0,70 y 0,60. El promedio simple es 0,6167 y la mediana es 0,60. Un mercado no promedia así, pero puede aproximarse. Lo que cuesta es no dar por hecho que siempre funciona: exige participantes diversos, incentivos y poca influencia de unos pocos. Conecta con Calibración, Sesgos y Comparación con encuestas, que prueban si la agregación realmente ayuda.
 
-### B60-C15 — Manipulación como riesgo
+### B60-C08 — Manipulación como riesgo
 
 La pregunta es si alguien puede mover el precio no porque sepa algo, sino porque le conviene que se vea de cierta forma. Manipular es operar para distorsionar el precio o la percepción, con un fin distinto de expresar una creencia. El riesgo existe porque el precio puede influir en decisiones externas: noticias, ánimo, apuestas paralelas.
 
 Un ejemplo en un mercado muy poco líquido: unas pocas compras grandes bastan para llevar el precio de 0,40 a 0,60 sin que cambie ninguna información real. Lo que cuesta es separar manipulación de operación legítima de convicción alta. Conecta con Liquidez, porque un mercado delgado es más fácil de empujar, con Regulación y con Manipulación como riesgo de integridad, que la trata como problema de diseño.
 
-### B60-C17 — Resolución de eventos
+### B60-C09 — Resolución de eventos
 
 La pregunta es quién decide, y cómo, si el evento ocurrió. La resolución es el procedimiento que fija el pago final del contrato. Un buen diseño define de antemano la fuente, la fecha y el tratamiento de los casos raros: empates, retrasos, información que cambia después.
 
 Un ejemplo: «el equipo A gana el partido». ¿Qué pasa si se suspende, si se anula el resultado por una sanción posterior o si hay prórroga? Cada respuesta cambia el pago. Lo que cuesta es imaginar los casos difíciles antes de que ocurran. Conecta con Contratos de eventos, con Eventos verificables y resolución, con Resolución disputada y con Regulación, que fija quién puede operar mercados de este tipo.
 
-### B60-C19 — Regulación
+### B60-C10 — Regulación
 
 La pregunta es cómo saber qué marco legal se aplica a un mercado de este tipo. La regulación son las normas que dicen quién puede ofrecer, quién puede participar y con qué protecciones. Lo importante es que cambia entre jurisdicciones y con el tiempo, y que un mismo contrato puede tratarse como juego, como producto financiero o como algo distinto según el lugar.
 
 Esta clase no afirma qué está permitido en ningún sitio. Enseña un método: identificar la jurisdicción, buscar el texto vigente, leer las definiciones y separar lo que la norma dice de lo que se comenta sobre ella. Lo que cuesta es resistir las respuestas rápidas. Conecta con Jurisdicción y protección del consumidor, y con Manipulación como riesgo.
 
-### B60-C21 — Eventos verificables y resolución
+### B60-C11 — Eventos verificables y resolución
 
 La pregunta es qué hace que un evento sea apto para un contrato. Un evento verificable es uno cuyo desenlace puede comprobarse con una fuente pública, estable y aceptada. «Subirá la temperatura» no lo es; «la estación Y registrará más de 30 grados el día 15» sí.
 
 La clase profundiza en cómo se redactan criterios, cómo se escoge una fuente y cómo se prevén correcciones posteriores. Un ejercicio típico toma una frase vaga y la convierte en un contrato sin ambigüedad. Lo que cuesta es aceptar que un contrato claro suele sonar menos elegante. Conecta con Contratos de eventos y Resolución de eventos, de donde nace, y con Resolución disputada, donde se ve qué pasa cuando falla.
 
-### B60-C22 — Contratos contingentes como modelo económico
+### B60-C12 — Contratos contingentes como modelo económico
 
 La pregunta es cómo encajan estos contratos en una teoría más amplia. Un contrato contingente paga según el estado del mundo que ocurra. En economía se usan para representar cómo la gente reparte riesgo: se compra más protección en los estados que duelen más. Un contrato binario es el ladrillo más simple.
 
 Un ejemplo: si pago 0,30 por un contrato que paga 1 en caso de sequía, estoy comprando 1 unidad en el estado «sequía» por 0,30 hoy. Lo que cuesta es el salto de abstracción desde el contrato concreto a la idea de estados del mundo. Conecta con Decisiones y utilidad, con Mercados incompletos y con Probabilidad implícita y límites.
 
-### B60-C23 — Probabilidad implícita y límites
+### B60-C13 — Probabilidad implícita y límites
 
 La pregunta es cuándo no se puede leer el precio como probabilidad. Los límites son varios: aversión al riesgo, comisiones, el valor del dinero en el tiempo, el spread, el sesgo hacia ciertos resultados y la poca liquidez. Cada uno desplaza el precio respecto de la creencia verdadera.
 
 Un ejemplo con spread: si la compra es 0,60 y la venta 0,64, el precio medio es 0,62, pero la probabilidad implícita solo puede situarse en un rango, no en un punto. Lo que cuesta es pasar de «el precio es la probabilidad» a «el precio es una pista, con margen de error». Conecta con Probabilidades implícitas, de donde parte, y con Calibración, que mide qué tan buena es esa pista.
 
-### B60-C24 — Libro de órdenes sintético
+### B60-C14 — Libro de órdenes sintético
 
 La pregunta es cómo construir un libro de órdenes de laboratorio para estudiarlo. Se parte de órdenes inventadas, con precio y cantidad, y se programa la regla de cruce: la mejor compra se junta con la mejor venta mientras los precios lo permitan. Es un ejercicio de simulación, sin ningún mercado real.
 
 Un ejemplo con cifras ficticias: ventas de 100 a 0,64, 80 a 0,65, 120 a 0,67 y 200 a 0,70. Una compra de 250 recorre el libro: 100 a 0,64, 80 a 0,65 y 70 a 0,67, y cuesta 162,9 en total, un promedio de 0,6516. Lo que cuesta es respetar las prioridades y no dejar errores de redondeo. Conecta con Order book y con Spreads y liquidez.
 
-### B60-C25 — Spreads y liquidez
+### B60-C15 — Spreads y liquidez
 
 La pregunta es cómo medir juntos el costo de operar y la profundidad del libro. Se estudian medidas como el spread cotizado, el spread efectivo y el costo de ejecutar una cantidad dada. Se ve que un libro con spread pequeño pero poca profundidad puede ser más caro de lo que parece cuando la orden es grande.
 
 Un ejemplo: con el libro del ejemplo anterior, comprar 250 cuesta 2,9 más que si todo se hubiera ejecutado al mejor precio, que sería 160. Esa diferencia se llama deslizamiento. Lo que cuesta es pensar en cantidades y no solo en precios. Conecta con Liquidez, Spread y Market makers automatizados.
 
-### B60-C26 — Mecanismos de puntuación
+### B60-C16 — Mecanismos de puntuación
 
 La pregunta es cómo premiar a quien pronostica bien. Una regla de puntuación asigna una nota a cada pronóstico probabilístico una vez que se conoce el resultado. La más conocida, la puntuación de Brier, es el promedio de los cuadrados de la diferencia entre la probabilidad dada y el resultado, que vale 1 o 0. Una regla es propia cuando decir la verdad sobre tu creencia es la mejor estrategia.
 
 Un ejemplo: pronósticos 0,9, 0,6, 0,2 y 0,7 con resultados 1, 1, 0 y 0 dan un Brier de 0,175, mejor que el 0,25 de decir siempre 0,5. Lo que cuesta es entender por qué una regla impropia incentiva mentir. Conecta con Calibración y con Agregación de información.
 
-### B60-C27 — Market makers automatizados en simulación
+### B60-C17 — Market makers automatizados en simulación
 
 La pregunta es cómo un programa puede fijar precios sin necesidad de contrapartes. Un creador de mercado automático usa una fórmula que ofrece siempre un precio y lo mueve según lo que se compra. Una familia conocida usa una función de costo logarítmica con un parámetro de liquidez b: cuanto mayor es b, más cuesta mover el precio y más pierde el creador en el peor caso.
 
 Con b igual a 100 y dos resultados, el precio inicial es 0,5, la pérdida máxima es b por el logaritmo natural de 2, unos 69,31, y comprar 50 contratos del primer resultado cuesta 28,09 y lleva el precio a 0,6225. Lo que cuesta es leer la fórmula sin perder la intuición. Conecta con Market makers, Liquidez y Selección adversa.
 
-### B60-C28 — Selección adversa e información desigual
+### B60-C18 — Selección adversa e información desigual
 
 La pregunta es qué le pasa a quien pone precios cuando algunos clientes saben más que él. La selección adversa aparece cuando las contrapartes que más quieren operar son justamente las mejor informadas. Quien cotiza lo nota porque pierde dinero con ellas y gana poco con las demás.
 
 Un ejemplo ficticio: un creador cotiza compra 0,48 y venta 0,52 en un evento que cree de 50 %. Si una fracción π de clientes conoce el desenlace, su ganancia esperada por operación es (1 − π) por 0,02 menos π por 0,48. Con π igual a 0,10 queda negativa. Para no perder, debe ampliar el spread. Lo que cuesta es notar que el spread cubre información, no solo trabajo. Conecta con Spread y Teoría de juegos (B64).
 
-### B60-C29 — Sesgos de participantes
+### B60-C19 — Sesgos de participantes
 
 La pregunta es en qué se equivoca la gente de forma sistemática. Entre los sesgos que se estudian están la tendencia a sobrevalorar eventos poco probables, a subvalorar los muy probables, a creer lo que se desea y a seguir a la multitud. La literatura los discute y no todos aparecen con la misma fuerza en todos los mercados.
 
 Un ejemplo: si un evento con frecuencia real de 2 % se negocia con regularidad a 0,06, ese desfase puede deberse a un sesgo o a costos de operar; separar ambos requiere datos. Lo que cuesta es no explicar cualquier diferencia con «sesgo». Conecta con Decisiones y utilidad, con Calibración y con Agregación de información.
 
-### B60-C30 — Mercados incompletos
+### B60-C20 — Mercados incompletos
 
 La pregunta es qué ocurre cuando no existen contratos para todos los resultados que importan. Un mercado es incompleto si no es posible comprar protección en todos los estados del mundo. Sin contratos suficientes, la gente no puede expresar ni cubrir todas sus creencias y riesgos.
 
 Un ejemplo: existe un contrato sobre «lluvia el sábado» pero ninguno sobre «lluvia el sábado y suspensión del evento». Quien tiene ese riesgo concreto no puede cubrirlo exactamente. Lo que cuesta es ver que más contratos no siempre mejoran el mercado, porque dividen la liquidez. Conecta con Contratos contingentes como modelo económico y con Liquidez.
 
-### B60-C31 — Calibración y precisión colectiva
+### B60-C21 — Calibración y precisión colectiva
 
 La pregunta es cómo saber si las probabilidades de un mercado merecen confianza. Un pronosticador está calibrado si, entre los eventos a los que asigna 80 %, ocurren cerca del 80 %. La precisión colectiva compara el desempeño del mercado con alternativas, usando reglas de puntuación y tablas por tramos.
 
 Un ejemplo ficticio: de 40 eventos con precio cercano a 0,15 ocurren 6, o 15 %; de 30 con 0,50 ocurren 15, o 50 %; de 20 con 0,85 ocurren 16, o 80 %. El mercado parece bien calibrado en el centro y algo optimista arriba. Lo que cuesta es interpretar pocas observaciones. Conecta con Mecanismos de puntuación y con Comparación con encuestas.
 
-### B60-C32 — Manipulación como riesgo de integridad
+### B60-C22 — Manipulación como riesgo de integridad
 
 La pregunta es cómo proteger el mercado cuando alguien quiere torcerlo. Ya no se mira el caso aislado, sino el diseño: límites de posición, reglas sobre información privilegiada, vigilancia de patrones raros y transparencia de las órdenes. La integridad es la confianza en que el precio refleja creencias y no maniobras.
 
 Un ejemplo: si quien puede influir en el desenlace también puede apostar sobre él, nace un conflicto de interés evidente. El diseño debe prever esos casos. Lo que cuesta es equilibrar protección y libertad de participación. Conecta con Manipulación como riesgo, Regulación y Resolución disputada.
 
-### B60-C33 — Resolución disputada
+### B60-C23 — Resolución disputada
 
 La pregunta es qué hacer cuando dos personas leen el mismo hecho y discrepan sobre cómo pagar. Una disputa surge de redacciones ambiguas, fuentes que se contradicen o eventos que no encajan en el texto. Los diseños distinguen instancias: una resolución inicial, una posibilidad de objetar y una decisión final.
 
 Un ejemplo: el contrato dice «anuncio oficial» y el anuncio llega con un día de retraso. La clase estudia el texto, no ofrece veredictos. Lo que cuesta es aceptar que a veces no hay una respuesta única y que el costo de disputar también importa. Conecta con Resolución de eventos y con Eventos verificables.
 
-### B60-C34 — Jurisdicción y protección del consumidor
+### B60-C24 — Jurisdicción y protección del consumidor
 
 La pregunta es a quién se aplica qué norma y cómo se protege a quien participa. La jurisdicción es el territorio y la autoridad cuyas normas rigen una actividad. La protección del consumidor reúne reglas sobre información clara, edad mínima, límites y vías de reclamo. Lo que existe varía mucho de un lugar a otro.
 
 El método consiste en identificar dónde está quien ofrece, dónde está quien participa y qué texto vigente aplica, citando la fuente primaria. Lo que cuesta es no generalizar. Esta clase no da asesoría jurídica de ningún tipo. Conecta con Regulación y con Manipulación como riesgo de integridad.
 
-### B60-C35 — Comparación con encuestas y pronósticos expertos
+### B60-C25 — Comparación con encuestas y pronósticos expertos
 
 La pregunta es si un mercado predice mejor que otras formas de saber. Se compara con encuestas y con paneles de expertos usando las mismas reglas de puntuación sobre los mismos eventos. Cada método tiene fortalezas: la encuesta mide opinión declarada, el panel aporta criterio, el mercado incentiva a corregirse.
 

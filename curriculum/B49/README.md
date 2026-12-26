@@ -125,31 +125,31 @@ Los valores que ves en la figura no son decorativos: se calcularon con la funci�
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
 | [B49-C01 — Licencias](B49-C01.md) | 📝 ficha (por desarrollar) | B48, B71, B91 |
-| [B49-C03 — Identidad](B49-C03.md) | 📝 ficha (por desarrollar) | B48, B71, B91 |
-| [B49-C05 — Geolocalización](B49-C05.md) | 📝 ficha (por desarrollar) | B48, B71, B91 |
-| [B49-C07 — Transacciones](B49-C07.md) | 📝 ficha (por desarrollar) | B48, B71, B91 |
-| [B49-C09 — Sesiones](B49-C09.md) | 📝 ficha (por desarrollar) | B48, B71, B91 |
-| [B49-C11 — Registro de eventos](B49-C11.md) | 📝 ficha (por desarrollar) | B48, B71, B91 |
-| [B49-C13 — Criptografía](B49-C13.md) | 📝 ficha (por desarrollar) | B48, B71, B91 |
-| [B49-C15 — Versionado de juegos](B49-C15.md) | 📝 ficha (por desarrollar) | B48, B71, B91 |
-| [B49-C17 — Controles de acceso](B49-C17.md) | 📝 ficha (por desarrollar) | B48, B71, B91 |
-| [B49-C19 — Auditoría](B49-C19.md) | 📝 ficha (por desarrollar) | B48, B71, B91 |
-| [B49-C21 — Flujos de registro y verificación de identidad](B49-C21.md) | 📝 ficha (por desarrollar) | B48, B71, B91 |
-| [B49-C22 — Separación de dominios y servicios](B49-C22.md) | 📝 ficha (por desarrollar) | B48, B71, B91 |
-| [B49-C23 — Gestión de sesiones](B49-C23.md) | 📝 ficha (por desarrollar) | B48, B71, B91 |
-| [B49-C24 — Controles de jurisdicción](B49-C24.md) | 📝 ficha (por desarrollar) | B48, B71, B91 |
-| [B49-C25 — Ledger de pruebas y conciliación](B49-C25.md) | 📝 ficha (por desarrollar) | B48, B71, B91 |
-| [B49-C26 — Idempotencia de transacciones](B49-C26.md) | 📝 ficha (por desarrollar) | B48, B71, B91 |
-| [B49-C27 — Integridad de resultados y versiones](B49-C27.md) | 📝 ficha (por desarrollar) | B48, B71, B91 |
-| [B49-C28 — Auditoría de cambios de configuración](B49-C28.md) | 📝 ficha (por desarrollar) | B48, B71, B91 |
-| [B49-C29 — Seguridad de proveedores](B49-C29.md) | 📝 ficha (por desarrollar) | B48, B71, B91 |
-| [B49-C30 — Privacidad y retención de datos](B49-C30.md) | 📝 ficha (por desarrollar) | B48, B71, B91 |
-| [B49-C31 — Pruebas de carga](B49-C31.md) | 📝 ficha (por desarrollar) | B48, B71, B91 |
-| [B49-C32 — Gestión de incidentes](B49-C32.md) | 📝 ficha (por desarrollar) | B48, B71, B91 |
-| [B49-C33 — Autoexclusión y protección efectiva](B49-C33.md) | 📝 ficha (por desarrollar) | B48, B71, B91 |
-| [B49-C34 — Requisitos de accesibilidad](B49-C34.md) | 📝 ficha (por desarrollar) | B48, B71, B91 |
-| [B49-C35 — Certificación previa y posterior](B49-C35.md) | 📝 ficha (por desarrollar) | B48, B71, B91 |
-| [B49-C36 — Resiliencia frente a fallos de red](B49-C36.md) | 📝 ficha (por desarrollar) | B48, B71, B91 |
+| [B49-C02 — Identidad](B49-C02.md) | 📝 ficha (por desarrollar) | B48, B71, B91 |
+| [B49-C03 — Geolocalización](B49-C03.md) | 📝 ficha (por desarrollar) | B48, B71, B91 |
+| [B49-C04 — Transacciones](B49-C04.md) | 📝 ficha (por desarrollar) | B48, B71, B91 |
+| [B49-C05 — Sesiones](B49-C05.md) | 📝 ficha (por desarrollar) | B48, B71, B91 |
+| [B49-C06 — Registro de eventos](B49-C06.md) | 📝 ficha (por desarrollar) | B48, B71, B91 |
+| [B49-C07 — Criptografía](B49-C07.md) | 📝 ficha (por desarrollar) | B48, B71, B91 |
+| [B49-C08 — Versionado de juegos](B49-C08.md) | 📝 ficha (por desarrollar) | B48, B71, B91 |
+| [B49-C09 — Controles de acceso](B49-C09.md) | 📝 ficha (por desarrollar) | B48, B71, B91 |
+| [B49-C10 — Auditoría](B49-C10.md) | 📝 ficha (por desarrollar) | B48, B71, B91 |
+| [B49-C11 — Flujos de registro y verificación de identidad](B49-C11.md) | 📝 ficha (por desarrollar) | B48, B71, B91 |
+| [B49-C12 — Separación de dominios y servicios](B49-C12.md) | 📝 ficha (por desarrollar) | B48, B71, B91 |
+| [B49-C13 — Gestión de sesiones](B49-C13.md) | 📝 ficha (por desarrollar) | B48, B71, B91 |
+| [B49-C14 — Controles de jurisdicción](B49-C14.md) | 📝 ficha (por desarrollar) | B48, B71, B91 |
+| [B49-C15 — Ledger de pruebas y conciliación](B49-C15.md) | 📝 ficha (por desarrollar) | B48, B71, B91 |
+| [B49-C16 — Idempotencia de transacciones](B49-C16.md) | 📝 ficha (por desarrollar) | B48, B71, B91 |
+| [B49-C17 — Integridad de resultados y versiones](B49-C17.md) | 📝 ficha (por desarrollar) | B48, B71, B91 |
+| [B49-C18 — Auditoría de cambios de configuración](B49-C18.md) | 📝 ficha (por desarrollar) | B48, B71, B91 |
+| [B49-C19 — Seguridad de proveedores](B49-C19.md) | 📝 ficha (por desarrollar) | B48, B71, B91 |
+| [B49-C20 — Privacidad y retención de datos](B49-C20.md) | 📝 ficha (por desarrollar) | B48, B71, B91 |
+| [B49-C21 — Pruebas de carga](B49-C21.md) | 📝 ficha (por desarrollar) | B48, B71, B91 |
+| [B49-C22 — Gestión de incidentes](B49-C22.md) | 📝 ficha (por desarrollar) | B48, B71, B91 |
+| [B49-C23 — Autoexclusión y protección efectiva](B49-C23.md) | 📝 ficha (por desarrollar) | B48, B71, B91 |
+| [B49-C24 — Requisitos de accesibilidad](B49-C24.md) | 📝 ficha (por desarrollar) | B48, B71, B91 |
+| [B49-C25 — Certificación previa y posterior](B49-C25.md) | 📝 ficha (por desarrollar) | B48, B71, B91 |
+| [B49-C26 — Resiliencia frente a fallos de red](B49-C26.md) | 📝 ficha (por desarrollar) | B48, B71, B91 |
 <!-- clases:fin -->
 
 ## Clase por clase
@@ -162,207 +162,207 @@ La pregunta es qué significa que un servicio de juego «tenga licencia» y qué
 
 Un ejemplo de método: ante un documento de licencia ficticio, se anotan quién emite, quién recibe, qué actividades cubre, qué territorios, qué fecha de inicio y de fin, y qué condiciones impone. Si falta una de esas piezas, la licencia no responde a la pregunta que parecía responder.
 
-Lo que suele costar es abandonar la idea de que «licenciado» es un sello universal de calidad. No lo es: depende de la jurisdicción y del texto vigente. Esta clase conecta con Controles de jurisdicción (C24), con Certificación previa y posterior (C35) y con Auditoría (C19).
+Lo que suele costar es abandonar la idea de que «licenciado» es un sello universal de calidad. No lo es: depende de la jurisdicción y del texto vigente. Esta clase conecta con Controles de jurisdicción (C14), con Certificación previa y posterior (C25) y con Auditoría (C10).
 
-### B49-C03 — Identidad
+### B49-C02 — Identidad
 
 Esta clase responde a una duda básica: ¿quién está al otro lado de la pantalla? En un sistema digital no vemos a nadie, solo recibimos datos. La identidad es la relación entre una persona real y una cuenta en el sistema, y se construye con pruebas.
 
 La idea central distingue tres cosas que se mezclan. Identificar es afirmar quién eres. Autenticar es demostrarlo, por ejemplo con algo que sabes, algo que tienes o algo que eres. Autorizar es decidir qué puedes hacer una vez demostrado. Un ejemplo breve: tener una contraseña correcta autentica, pero no autoriza a ver el libro contable de otra cuenta.
 
-Cuesta aceptar que ninguna prueba es perfecta, y que cada una tiene un coste y una tasa de fallos. La clase se conecta con Flujos de registro y verificación (C21), Controles de acceso (C17), Autoexclusión (C33) y Privacidad y retención (C30).
+Cuesta aceptar que ninguna prueba es perfecta, y que cada una tiene un coste y una tasa de fallos. La clase se conecta con Flujos de registro y verificación (C11), Controles de acceso (C09), Autoexclusión (C23) y Privacidad y retención (C20).
 
-### B49-C05 — Geolocalización
+### B49-C03 — Geolocalización
 
 La pregunta es cómo sabe un sistema desde dónde se conecta una persona y por qué eso importa. Importa porque muchas reglas dependen del lugar: lo que se permite en un territorio puede estar prohibido en otro. La idea central es que la ubicación digital es una estimación, no un hecho.
 
 Un ejemplo breve: la dirección de red de un cliente sugiere una región, pero puede estar tras una red privada virtual o un intermediario. Otras señales, como la zona horaria del dispositivo o los datos de la red móvil, añaden evidencia pero también se pueden falsear. Por eso se habla de combinar señales y de medir confianza, no de certeza.
 
-Lo más difícil es aceptar un resultado probabilístico donde uno querría un sí o un no. La clase se enlaza con Licencias (C01), Controles de jurisdicción (C24) y Privacidad y retención (C30), porque ubicar a alguien también es tratar un dato personal.
+Lo más difícil es aceptar un resultado probabilístico donde uno querría un sí o un no. La clase se enlaza con Licencias (C01), Controles de jurisdicción (C14) y Privacidad y retención (C20), porque ubicar a alguien también es tratar un dato personal.
 
-### B49-C07 — Transacciones
+### B49-C04 — Transacciones
 
 Aquí se estudia cómo se mueve el saldo ficticio de forma fiable. Una transacción es un conjunto de cambios que deben ocurrir completos o no ocurrir. La idea central procede de las bases de datos: atomicidad, consistencia, aislamiento y durabilidad. En palabras simples, o se hace todo, o no se hace nada, y lo hecho queda guardado aunque se caiga el sistema.
 
 Un ejemplo breve: apostar una cantidad ficticia implica restar saldo, registrar el giro y, si hay premio, sumarlo. Si el sistema se cae entre el primer y el último paso, el saldo quedaría mal. Una transacción evita ese estado intermedio.
 
-Lo que más cuesta es imaginar los fallos a medias, porque en pruebas simples casi nunca ocurren. La clase prepara el terreno de Idempotencia (C26), Ledger y conciliación (C25) y Resiliencia frente a fallos de red (C36).
+Lo que más cuesta es imaginar los fallos a medias, porque en pruebas simples casi nunca ocurren. La clase prepara el terreno de Idempotencia (C16), Ledger y conciliación (C15) y Resiliencia frente a fallos de red (C26).
 
-### B49-C09 — Sesiones
+### B49-C05 — Sesiones
 
 La pregunta es cómo recuerda el sistema que eres tú entre un clic y el siguiente. Una sesión es un periodo de actividad ligado a una identidad, con un comienzo, un final y un identificador que viaja con cada petición. La idea central es que ese identificador funciona como una llave temporal: quien lo posee actúa como si fuera la persona.
 
 Un ejemplo breve: tras iniciar sesión, el servidor entrega una ficha larga y aleatoria. Si alguien la roba, puede hacerse pasar por el titular hasta que caduque. Por eso las sesiones caducan, se cierran en servidor y se renuevan.
 
-Lo difícil es el equilibrio entre comodidad y seguridad: una sesión larguísima es cómoda y peligrosa. La clase se enlaza con Gestión de sesiones (C23), Identidad (C03) y Autoexclusión (C33), porque un límite de tiempo también protege a quien juega.
+Lo difícil es el equilibrio entre comodidad y seguridad: una sesión larguísima es cómoda y peligrosa. La clase se enlaza con Gestión de sesiones (C13), Identidad (C02) y Autoexclusión (C23), porque un límite de tiempo también protege a quien juega.
 
-### B49-C11 — Registro de eventos
+### B49-C06 — Registro de eventos
 
 Esta clase responde a qué hay que anotar para poder reconstruir lo ocurrido. Un registro de eventos es una lista ordenada de hechos con fecha, actor, acción y resultado. La idea central es que un registro útil se escribe en el momento, solo se amplía y se puede revisar más tarde sin depender de la memoria de nadie.
 
 Un ejemplo breve: «sesión abierta», «depósito ficticio de 50», «giro con la versión 1.2», «sesión cerrada». Con esas cuatro líneas ya se puede reconstruir una jornada y detectar si falta alguna pieza. Sin ellas, cualquier disputa se resuelve por palabra contra palabra.
 
-Cuesta decidir qué anotar: demasiado poco impide investigar y demasiado choca con la privacidad. La clase conecta con Criptografía (C13), con Auditoría (C19), con Ledger y conciliación (C25) y con Privacidad y retención (C30).
+Cuesta decidir qué anotar: demasiado poco impide investigar y demasiado choca con la privacidad. La clase conecta con Criptografía (C07), con Auditoría (C10), con Ledger y conciliación (C15) y con Privacidad y retención (C20).
 
-### B49-C13 — Criptografía
+### B49-C07 — Criptografía
 
 La pregunta es qué herramientas matemáticas permiten proteger datos y detectar alteraciones. La criptografía ofrece, entre otras, cifrado para ocultar contenido, huellas para detectar cambios y firmas para atribuir autoría. La idea central es separar con cuidado lo que cada herramienta consigue: ocultar no es lo mismo que garantizar que no se alteró.
 
 Un ejemplo breve: una huella SHA-256 transforma cualquier texto en una cadena de longitud fija, de modo que un cambio mínimo en el texto produce una huella totalmente distinta. No sirve para esconder el texto, sino para comprobar que sigue igual.
 
-Lo más difícil es resistir la tentación de inventar mecanismos propios. La regla de oro es usar piezas estándar bien revisadas. La clase se apoya en B91 y alimenta Registro de eventos (C11), Integridad de resultados (C27) y Seguridad de proveedores (C29).
+Lo más difícil es resistir la tentación de inventar mecanismos propios. La regla de oro es usar piezas estándar bien revisadas. La clase se apoya en B91 y alimenta Registro de eventos (C06), Integridad de resultados (C17) y Seguridad de proveedores (C19).
 
-### B49-C15 — Versionado de juegos
+### B49-C08 — Versionado de juegos
 
 La pregunta es cómo se sabe exactamente qué versión de un juego produjo un resultado. Un juego digital se compone de código, tablas de pagos y parámetros. La idea central es que cada combinación publicada debe tener un identificador y una huella, de forma que se pueda demostrar qué estaba en marcha en cada momento.
 
 Un ejemplo breve: si un juego pasa de la versión 1.1 a la 1.2 y la tabla de pagos cambia, cada resultado registrado debe indicar con cuál se calculó. Si no, es imposible auditar un pago pasado.
 
-Cuesta mantener la disciplina de no tocar nada «rápido» en producción. La clase conecta con Integridad de resultados y versiones (C27), Auditoría de cambios de configuración (C28) y Certificación previa y posterior (C35).
+Cuesta mantener la disciplina de no tocar nada «rápido» en producción. La clase conecta con Integridad de resultados y versiones (C17), Auditoría de cambios de configuración (C18) y Certificación previa y posterior (C25).
 
-### B49-C17 — Controles de acceso
+### B49-C09 — Controles de acceso
 
 Esta clase estudia quién puede hacer qué dentro del sistema, incluido el personal interno. La idea central es el mínimo privilegio: cada persona o servicio recibe solo los permisos que necesita para su trabajo, y ninguno más. Un modelo habitual asigna permisos a funciones y funciones a personas.
 
 Un ejemplo breve: quien atiende consultas de clientes puede ver un resumen de una cuenta, pero no modificar el saldo. Quien despliega código no puede aprobar su propio cambio. Esa separación obliga a que un fraude necesite la colaboración de varias personas.
 
-Lo que más cuesta es mantener los permisos limpios con el tiempo, porque tienden a acumularse. La clase conecta con Identidad (C03), con Separación de dominios (C22) y con Auditoría de cambios de configuración (C28).
+Lo que más cuesta es mantener los permisos limpios con el tiempo, porque tienden a acumularse. La clase conecta con Identidad (C02), con Separación de dominios (C12) y con Auditoría de cambios de configuración (C18).
 
-### B49-C19 — Auditoría
+### B49-C10 — Auditoría
 
 La pregunta es cómo comprueba un tercero, con independencia, que el sistema cumple lo que declara. Auditar es contrastar evidencia con un criterio. La idea central es que una auditoría no confía en el relato del auditado, sino en pruebas que puede examinar: registros, configuraciones, muestras y reproducciones.
 
 Un ejemplo breve: el auditor toma una muestra de cien giros registrados, recalcula cada pago con la tabla de la versión indicada y compara con lo abonado. Si todo coincide, hay evidencia a favor. Si hay discrepancias, empieza la investigación.
 
-Cuesta aceptar que una auditoría solo cubre lo que se mira, y que su conclusión tiene alcance y fecha. La clase conecta con Registro de eventos (C11), con Ledger y conciliación (C25) y con Certificación previa y posterior (C35).
+Cuesta aceptar que una auditoría solo cubre lo que se mira, y que su conclusión tiene alcance y fecha. La clase conecta con Registro de eventos (C06), con Ledger y conciliación (C15) y con Certificación previa y posterior (C25).
 
-### B49-C21 — Flujos de registro y verificación de identidad
+### B49-C11 — Flujos de registro y verificación de identidad
 
 Aquí se baja al detalle de cómo alguien se da de alta y cómo se comprueba que es quien dice ser. El flujo tiene pasos: recopilar datos, verificar documentos, comprobar listas de exclusión y activar la cuenta. La idea central es que cada paso añade seguridad y fricción, y hay que equilibrarlos.
 
 Un ejemplo breve: pedir demasiados datos disuade a personas legítimas y acumula información sensible que luego hay que proteger. Pedir demasiado pocos facilita fraudes y cuentas duplicadas. Un buen diseño pide lo mínimo necesario y lo guarda el tiempo mínimo.
 
-Lo difícil es tratar los casos límite sin discriminar. Se conecta con Identidad (C03), Autoexclusión (C33) y Privacidad y retención (C30).
+Lo difícil es tratar los casos límite sin discriminar. Se conecta con Identidad (C02), Autoexclusión (C23) y Privacidad y retención (C20).
 
-### B49-C22 — Separación de dominios y servicios
+### B49-C12 — Separación de dominios y servicios
 
 La pregunta es por qué conviene dividir el sistema en partes con responsabilidades distintas. La idea central es limitar el daño: si un servicio falla o es comprometido, los demás siguen protegidos. Es el mismo principio que los compartimentos estancos de un barco.
 
 Un ejemplo breve: el servicio que genera resultados no necesita saber el nombre de nadie, y el que guarda datos personales no necesita conocer la lógica del juego. Cada uno solo ve lo que le toca, y se comunican por interfaces estrechas y vigiladas.
 
-Cuesta porque dividir añade complejidad y puntos de comunicación que también pueden fallar. La clase se apoya en B71 y se conecta con Controles de acceso (C17), Seguridad de proveedores (C29) y Resiliencia (C36).
+Cuesta porque dividir añade complejidad y puntos de comunicación que también pueden fallar. La clase se apoya en B71 y se conecta con Controles de acceso (C09), Seguridad de proveedores (C19) y Resiliencia (C26).
 
-### B49-C23 — Gestión de sesiones
+### B49-C13 — Gestión de sesiones
 
 Es la continuación práctica de la clase de Sesiones. Se estudia cómo se emite, se renueva, se revoca y se invalida un identificador de sesión. La idea central es que el servidor, y no el cliente, debe tener la última palabra sobre si una sesión sigue viva.
 
 Un ejemplo breve: si una persona cierra sesión en un dispositivo, el servidor debe invalidar la ficha, no limitarse a borrarla del navegador. Si se detecta un uso extraño, como dos ubicaciones muy distantes en pocos minutos, el sistema puede exigir autenticar de nuevo.
 
-Lo difícil es manejar casos de varios dispositivos y de redes inestables sin expulsar a quien no corresponde. Se conecta con Sesiones (C09), Identidad (C03) y Resiliencia (C36).
+Lo difícil es manejar casos de varios dispositivos y de redes inestables sin expulsar a quien no corresponde. Se conecta con Sesiones (C05), Identidad (C02) y Resiliencia (C26).
 
-### B49-C24 — Controles de jurisdicción
+### B49-C14 — Controles de jurisdicción
 
 Esta clase responde a cómo se aplica en el sistema una regla que depende del territorio. La idea central es traducir un texto normativo en una decisión técnica verificable: dada una señal de ubicación y una regla vigente, el sistema permite, restringe o bloquea, y deja constancia del motivo.
 
 Un ejemplo de método: se construye una tabla ficticia con territorios, estados permitidos y fecha de entrada en vigor, y el servicio la consulta en cada acceso. Cada decisión se registra con la versión de la tabla usada. Así, si la regla cambia, se sabe qué versión aplicaba en cada momento.
 
-Cuesta porque las normas cambian y se interpretan, y el código no debe adelantarse ni quedarse atrás. Se conecta con Licencias (C01), Geolocalización (C05) y Auditoría de cambios de configuración (C28).
+Cuesta porque las normas cambian y se interpretan, y el código no debe adelantarse ni quedarse atrás. Se conecta con Licencias (C01), Geolocalización (C03) y Auditoría de cambios de configuración (C18).
 
-### B49-C25 — Ledger de pruebas y conciliación
+### B49-C15 — Ledger de pruebas y conciliación
 
 La pregunta es cómo se llevan las cuentas de forma que se pueda demostrar que cuadran. Un libro mayor, o ledger, es un registro de apuntes donde cada movimiento se anota con su contrapartida y no se borra: se corrige con un apunte nuevo. La conciliación compara dos fuentes independientes y busca diferencias.
 
 Un ejemplo breve: el libro interno suma 90 y el informe de un proveedor externo suma 115. La diferencia de 25 no se «arregla» tocando una cifra, sino investigando de qué apunte procede. Puede ser un pago que no llegó o un duplicado.
 
-Lo difícil es resistirse a editar para que cuadre. Se conecta con Transacciones (C07), Idempotencia (C26) y Gestión de incidentes (C32).
+Lo difícil es resistirse a editar para que cuadre. Se conecta con Transacciones (C04), Idempotencia (C16) y Gestión de incidentes (C22).
 
-### B49-C26 — Idempotencia de transacciones
+### B49-C16 — Idempotencia de transacciones
 
 Esta clase responde a qué pasa si la misma orden llega dos veces. En redes reales los mensajes se repiten: un cliente reintenta porque no recibió respuesta, aunque el servidor ya hubiera actuado. Una operación es idempotente si repetirla produce el mismo efecto que hacerla una vez.
 
 Un ejemplo breve: un depósito ficticio de 50 sobre un saldo de 100 debe dejar 150, aunque la orden llegue dos veces. Para lograrlo, cada orden lleva una clave única y el servidor recuerda las que ya procesó.
 
-Cuesta porque exige pensar en el tiempo, el orden y la duración de las claves. Se conecta con Transacciones (C07), Ledger y conciliación (C25) y Resiliencia frente a fallos de red (C36).
+Cuesta porque exige pensar en el tiempo, el orden y la duración de las claves. Se conecta con Transacciones (C04), Ledger y conciliación (C15) y Resiliencia frente a fallos de red (C26).
 
-### B49-C27 — Integridad de resultados y versiones
+### B49-C17 — Integridad de resultados y versiones
 
 La pregunta es cómo se garantiza que un resultado no fue alterado y que corresponde a la versión correcta. La idea central es ligar cada resultado a su contexto con una huella: el resultado, la versión del juego, el momento y la huella del registro anterior van juntos.
 
 Un ejemplo breve: si el resultado de un giro se guarda con la huella de la versión y la huella del evento previo, cambiarlo después obliga a recalcular toda la cadena, y eso se nota. La integridad no impide el cambio, pero lo hace detectable.
 
-Lo difícil es distinguir integridad de equidad. Que un resultado no se alteró no demuestra que el generador fuera aleatorio. Se conecta con Criptografía (C13), Versionado (C15) y Certificación (C35).
+Lo difícil es distinguir integridad de equidad. Que un resultado no se alteró no demuestra que el generador fuera aleatorio. Se conecta con Criptografía (C07), Versionado (C08) y Certificación (C25).
 
-### B49-C28 — Auditoría de cambios de configuración
+### B49-C18 — Auditoría de cambios de configuración
 
 Esta clase estudia cómo se controla lo que cambia en el sistema sin tocar el código: parámetros, tablas, límites y reglas de territorio. La idea central es que una configuración es tan importante como el código, porque puede cambiar el comportamiento sin que nadie lo note.
 
 Un ejemplo breve: alguien modifica un límite de sesión de una hora a una semana. Si el cambio no queda registrado con autor, fecha, motivo y aprobación, será invisible hasta que algo falle. Un buen proceso exige revisión por otra persona y anotación automática.
 
-Cuesta porque los cambios de configuración parecen menores. Se conecta con Versionado de juegos (C15), Controles de acceso (C17) y Controles de jurisdicción (C24).
+Cuesta porque los cambios de configuración parecen menores. Se conecta con Versionado de juegos (C08), Controles de acceso (C09) y Controles de jurisdicción (C14).
 
-### B49-C29 — Seguridad de proveedores
+### B49-C19 — Seguridad de proveedores
 
 La pregunta es cómo se protege un sistema cuando parte de su funcionamiento depende de terceros: pagos, verificación de identidad, generadores, nube. La idea central es que la confianza en un proveedor se acota: se le da acceso solo a lo necesario y se vigila lo que devuelve.
 
 Un ejemplo breve: un servicio externo de verificación recibe solo los datos imprescindibles y su respuesta se valida antes de usarla. Si falla o miente, el sistema debe degradarse de forma segura, no abrirse de par en par.
 
-Cuesta porque no controlamos el interior del proveedor. Hay que apoyarse en contratos, pruebas y evidencia. Se conecta con Separación de dominios (C22), Criptografía (C13) y Gestión de incidentes (C32).
+Cuesta porque no controlamos el interior del proveedor. Hay que apoyarse en contratos, pruebas y evidencia. Se conecta con Separación de dominios (C12), Criptografía (C07) y Gestión de incidentes (C22).
 
-### B49-C30 — Privacidad y retención de datos
+### B49-C20 — Privacidad y retención de datos
 
 Esta clase responde a qué datos personales se guardan, por qué, durante cuánto tiempo y quién puede verlos. La idea central es la minimización: se recoge lo necesario y se conserva el tiempo necesario. Un dato que no existe no puede filtrarse.
 
 Un ejemplo breve: el registro de eventos puede identificar a la persona con un código interno en lugar de su nombre, y la tabla que enlaza el código con la persona se guarda aparte, con acceso restringido. Así los auditores ven los eventos sin ver quién es cada quien.
 
-Lo difícil es el choque entre conservar para auditar y borrar para proteger. Los plazos concretos dependen de la ley vigente y deben verificarse. Se conecta con Identidad (C03), Registro de eventos (C11) y Geolocalización (C05).
+Lo difícil es el choque entre conservar para auditar y borrar para proteger. Los plazos concretos dependen de la ley vigente y deben verificarse. Se conecta con Identidad (C02), Registro de eventos (C06) y Geolocalización (C03).
 
-### B49-C31 — Pruebas de carga
+### B49-C21 — Pruebas de carga
 
 La pregunta es cuánto tráfico aguanta el sistema antes de degradarse y qué ocurre cuando se supera. Una prueba de carga simula muchos usuarios ficticios a la vez y mide tiempos de respuesta y errores. La idea central es que el comportamiento bajo estrés es distinto del habitual.
 
 Un ejemplo breve: si llegan 40 peticiones por segundo y cada una tarda 0,25 segundos, hay en promedio 10 peticiones en curso a la vez. Este cálculo, la ley de Little, ayuda a dimensionar recursos antes de medir.
 
-Cuesta porque las pruebas deben parecerse a la realidad sin tocar datos reales. Se conecta con Resiliencia (C36), Gestión de incidentes (C32) y Transacciones (C07).
+Cuesta porque las pruebas deben parecerse a la realidad sin tocar datos reales. Se conecta con Resiliencia (C26), Gestión de incidentes (C22) y Transacciones (C04).
 
-### B49-C32 — Gestión de incidentes
+### B49-C22 — Gestión de incidentes
 
 Esta clase estudia qué se hace cuando algo sale mal: un fallo, una filtración, un pago duplicado. La idea central es que un incidente se gestiona con un proceso ensayado: detectar, contener, corregir, comunicar y aprender. La improvisación en medio de la crisis suele empeorar las cosas.
 
 Un ejemplo breve: se detecta que un lote de depósitos ficticios se aplicó dos veces. Se detiene el proceso, se identifican las cuentas afectadas con ayuda del libro mayor, se corrige con apuntes compensatorios y se escribe un informe de lo ocurrido sin buscar culpables.
 
-Cuesta porque exige honestidad sobre errores propios. Se conecta con Ledger y conciliación (C25), Registro de eventos (C11) y Seguridad de proveedores (C29).
+Cuesta porque exige honestidad sobre errores propios. Se conecta con Ledger y conciliación (C15), Registro de eventos (C06) y Seguridad de proveedores (C19).
 
-### B49-C33 — Autoexclusión y protección efectiva
+### B49-C23 — Autoexclusión y protección efectiva
 
 La pregunta es cómo se diseña un sistema para que las medidas de protección funcionen de verdad y no solo existan en un menú. La autoexclusión permite a una persona pedir que se le impida el acceso durante un periodo. La idea central es que la protección se mide por su efectividad: que no se pueda eludir con facilidad, que se respete en todos los canales y que se mantenga hasta que termine el periodo.
 
 Un ejemplo de análisis: si una persona se autoexcluye y puede abrir otra cuenta con otro correo en minutos, la medida es débil. Si el sistema cruza identidad verificada con la lista de exclusión, es más sólida. Esto no es consejo personal, sino criterio de diseño.
 
-Cuesta equilibrar eficacia y privacidad. Se conecta con Identidad (C03), Flujos de registro (C21) y Sesiones (C09).
+Cuesta equilibrar eficacia y privacidad. Se conecta con Identidad (C02), Flujos de registro (C11) y Sesiones (C05).
 
-### B49-C34 — Requisitos de accesibilidad
+### B49-C24 — Requisitos de accesibilidad
 
 Esta clase responde a cómo se garantiza que el sistema pueda usarlo cualquier persona, incluidas las que tienen discapacidades visuales, motoras, auditivas o cognitivas. La idea central es que la accesibilidad es una cualidad de diseño, no un adorno, y que se comprueba con criterios y pruebas.
 
 Un ejemplo breve: un aviso importante que solo se distingue por el color rojo no lo percibe quien no distingue colores. Hay que añadir texto, forma o sonido. Las pautas de accesibilidad web publicadas por el consorcio W3C son una referencia conocida; su versión vigente debe consultarse en la fuente.
 
-Cuesta porque se suele pensar tarde. Aquí importa especialmente: un mensaje de protección que alguien no puede leer no protege. Se conecta con Autoexclusión (C33) y Flujos de registro (C21).
+Cuesta porque se suele pensar tarde. Aquí importa especialmente: un mensaje de protección que alguien no puede leer no protege. Se conecta con Autoexclusión (C23) y Flujos de registro (C11).
 
-### B49-C35 — Certificación previa y posterior
+### B49-C25 — Certificación previa y posterior
 
 La pregunta es qué significa que un juego o un sistema esté «certificado» y en qué momento se comprueba. La certificación previa examina el sistema antes de salir al público. La posterior vigila que siga siendo el mismo mientras funciona. La idea central es que una certificación es una fotografía con fecha y alcance, y hay que mantenerla viva.
 
 Un ejemplo breve: un laboratorio examina la versión 1.2 de un juego. Si después se publica la 1.3 con cambios, el certificado de la 1.2 no cubre la nueva. La comprobación posterior consiste en verificar, con huellas, que lo que corre coincide con lo examinado.
 
-Cuesta porque se tiende a ver el certificado como un trofeo permanente. Se conecta con Versionado (C15), Integridad (C27) y Auditoría (C19).
+Cuesta porque se tiende a ver el certificado como un trofeo permanente. Se conecta con Versionado (C08), Integridad (C17) y Auditoría (C10).
 
-### B49-C36 — Resiliencia frente a fallos de red
+### B49-C26 — Resiliencia frente a fallos de red
 
 Esta clase responde a cómo sigue funcionando un sistema, o falla de forma segura, cuando la red se corta o se retrasa. La idea central es asumir que los fallos ocurrirán y diseñar para ellos: reintentos con espera creciente, tiempos máximos, copias y modos degradados.
 
 Un ejemplo breve: si un cliente reintenta tres veces con esperas de 1, 2 y 4 segundos, tarda 7 segundos en rendirse y evita saturar el servidor. Combinado con claves de idempotencia, los reintentos no duplican operaciones.
 
-Cuesta porque los fallos parciales son difíciles de imaginar y de reproducir. Se conecta con Idempotencia (C26), Pruebas de carga (C31) y Separación de dominios (C22).
+Cuesta porque los fallos parciales son difíciles de imaginar y de reproducir. Se conecta con Idempotencia (C16), Pruebas de carga (C21) y Separación de dominios (C12).
 
 ## Conceptos clave paso a paso
 

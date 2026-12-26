@@ -109,7 +109,7 @@ La segunda figura muestra el tema central del bloque en un caso pequeño. Se gen
 
 ![Error de entrenamiento y de prueba de tres modelos de complejidad creciente](../../assets/diagrams/B83/02-frontera-error-complejidad.svg)
 
-Fíjate en que los números de las clases del núcleo avanzan de dos en dos (C01, C03, C05 y así hasta C19), mientras que los de la profundización avanzan de uno en uno desde C21. Es un detalle de la numeración heredada del programa y no indica dificultad. Lo que manda es la secuencia de estudio, que es la de la tabla de clases.
+Las clases se numeran de forma consecutiva, de C01 a C26, en el mismo orden en que se estudian.
 
 ## Las clases
 
@@ -117,31 +117,31 @@ Fíjate en que los números de las clases del núcleo avanzan de dos en dos (C01
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
 | [B83-C01 — Árboles de expresión](B83-C01.md) | 📝 ficha (por desarrollar) | B03, B25, B76 |
-| [B83-C03 — Operadores](B83-C03.md) | 📝 ficha (por desarrollar) | B03, B25, B76 |
-| [B83-C05 — Restricciones dimensionales](B83-C05.md) | 📝 ficha (por desarrollar) | B03, B25, B76 |
-| [B83-C07 — Complejidad](B83-C07.md) | 📝 ficha (por desarrollar) | B03, B25, B76 |
-| [B83-C09 — Parsimony](B83-C09.md) | 📝 ficha (por desarrollar) | B03, B25, B76 |
-| [B83-C11 — Ruido](B83-C11.md) | 📝 ficha (por desarrollar) | B03, B25, B76 |
-| [B83-C13 — Validación](B83-C13.md) | 📝 ficha (por desarrollar) | B03, B25, B76 |
-| [B83-C15 — Extrapolación](B83-C15.md) | 📝 ficha (por desarrollar) | B03, B25, B76 |
-| [B83-C17 — Descubrimiento de leyes](B83-C17.md) | 📝 ficha (por desarrollar) | B03, B25, B76 |
-| [B83-C19 — Falsación](B83-C19.md) | 📝 ficha (por desarrollar) | B03, B25, B76 |
-| [B83-C21 — Espacios de expresiones](B83-C21.md) | 📝 ficha (por desarrollar) | B03, B25, B76 |
-| [B83-C22 — Gramáticas y operadores válidos](B83-C22.md) | 📝 ficha (por desarrollar) | B03, B25, B76 |
-| [B83-C23 — Complejidad de expresiones](B83-C23.md) | 📝 ficha (por desarrollar) | B03, B25, B76 |
-| [B83-C24 — Unidades y consistencia dimensional](B83-C24.md) | 📝 ficha (por desarrollar) | B03, B25, B76 |
-| [B83-C25 — Búsqueda evolutiva](B83-C25.md) | 📝 ficha (por desarrollar) | B03, B25, B76 |
-| [B83-C26 — Optimización de parámetros](B83-C26.md) | 📝 ficha (por desarrollar) | B03, B25, B76 |
-| [B83-C27 — Frontera error-complejidad](B83-C27.md) | 📝 ficha (por desarrollar) | B03, B25, B76 |
-| [B83-C28 — Ruido y errores de medición](B83-C28.md) | 📝 ficha (por desarrollar) | B03, B25, B76 |
-| [B83-C29 — Identificabilidad](B83-C29.md) | 📝 ficha (por desarrollar) | B03, B25, B76 |
-| [B83-C30 — Validación fuera de muestra](B83-C30.md) | 📝 ficha (por desarrollar) | B03, B25, B76 |
-| [B83-C31 — Extrapolación y fallos](B83-C31.md) | 📝 ficha (por desarrollar) | B03, B25, B76 |
-| [B83-C32 — Comparación con regresión clásica](B83-C32.md) | 📝 ficha (por desarrollar) | B03, B25, B76 |
-| [B83-C33 — Contraejemplos](B83-C33.md) | 📝 ficha (por desarrollar) | B03, B25, B76 |
-| [B83-C34 — Descubrimiento de relaciones en datos sintéticos](B83-C34.md) | 📝 ficha (por desarrollar) | B03, B25, B76 |
-| [B83-C35 — Pruebas formales de identidades](B83-C35.md) | 📝 ficha (por desarrollar) | B03, B25, B76 |
-| [B83-C36 — Resultados negativos](B83-C36.md) | 📝 ficha (por desarrollar) | B03, B25, B76 |
+| [B83-C02 — Operadores](B83-C02.md) | 📝 ficha (por desarrollar) | B03, B25, B76 |
+| [B83-C03 — Restricciones dimensionales](B83-C03.md) | 📝 ficha (por desarrollar) | B03, B25, B76 |
+| [B83-C04 — Complejidad](B83-C04.md) | 📝 ficha (por desarrollar) | B03, B25, B76 |
+| [B83-C05 — Parsimony](B83-C05.md) | 📝 ficha (por desarrollar) | B03, B25, B76 |
+| [B83-C06 — Ruido](B83-C06.md) | 📝 ficha (por desarrollar) | B03, B25, B76 |
+| [B83-C07 — Validación](B83-C07.md) | 📝 ficha (por desarrollar) | B03, B25, B76 |
+| [B83-C08 — Extrapolación](B83-C08.md) | 📝 ficha (por desarrollar) | B03, B25, B76 |
+| [B83-C09 — Descubrimiento de leyes](B83-C09.md) | 📝 ficha (por desarrollar) | B03, B25, B76 |
+| [B83-C10 — Falsación](B83-C10.md) | 📝 ficha (por desarrollar) | B03, B25, B76 |
+| [B83-C11 — Espacios de expresiones](B83-C11.md) | 📝 ficha (por desarrollar) | B03, B25, B76 |
+| [B83-C12 — Gramáticas y operadores válidos](B83-C12.md) | 📝 ficha (por desarrollar) | B03, B25, B76 |
+| [B83-C13 — Complejidad de expresiones](B83-C13.md) | 📝 ficha (por desarrollar) | B03, B25, B76 |
+| [B83-C14 — Unidades y consistencia dimensional](B83-C14.md) | 📝 ficha (por desarrollar) | B03, B25, B76 |
+| [B83-C15 — Búsqueda evolutiva](B83-C15.md) | 📝 ficha (por desarrollar) | B03, B25, B76 |
+| [B83-C16 — Optimización de parámetros](B83-C16.md) | 📝 ficha (por desarrollar) | B03, B25, B76 |
+| [B83-C17 — Frontera error-complejidad](B83-C17.md) | 📝 ficha (por desarrollar) | B03, B25, B76 |
+| [B83-C18 — Ruido y errores de medición](B83-C18.md) | 📝 ficha (por desarrollar) | B03, B25, B76 |
+| [B83-C19 — Identificabilidad](B83-C19.md) | 📝 ficha (por desarrollar) | B03, B25, B76 |
+| [B83-C20 — Validación fuera de muestra](B83-C20.md) | 📝 ficha (por desarrollar) | B03, B25, B76 |
+| [B83-C21 — Extrapolación y fallos](B83-C21.md) | 📝 ficha (por desarrollar) | B03, B25, B76 |
+| [B83-C22 — Comparación con regresión clásica](B83-C22.md) | 📝 ficha (por desarrollar) | B03, B25, B76 |
+| [B83-C23 — Contraejemplos](B83-C23.md) | 📝 ficha (por desarrollar) | B03, B25, B76 |
+| [B83-C24 — Descubrimiento de relaciones en datos sintéticos](B83-C24.md) | 📝 ficha (por desarrollar) | B03, B25, B76 |
+| [B83-C25 — Pruebas formales de identidades](B83-C25.md) | 📝 ficha (por desarrollar) | B03, B25, B76 |
+| [B83-C26 — Resultados negativos](B83-C26.md) | 📝 ficha (por desarrollar) | B03, B25, B76 |
 <!-- clases:fin -->
 
 ## Clase por clase
@@ -152,157 +152,157 @@ Cada descripción sigue un mismo guion: la pregunta que responde la clase, su id
 
 La pregunta es cómo representar una fórmula para que una máquina pueda manipularla. La respuesta es un árbol. Cada nodo interno es un operador, como la suma o el producto, y cada hoja es una variable o una constante. La expresión (x + 2) · x − 3 se convierte en un árbol de siete nodos cuya raíz es la resta. Para evaluarla se empieza por las hojas y se sube hacia la raíz, aplicando cada operador a los valores de sus hijos.
 
-El ejemplo concreto es el de la primera figura del bloque. Con x igual a 3, la suma da 5, el producto da 15 y la resta final da 12. Lo que suele costar es ver que una misma fórmula admite varios árboles equivalentes: x + 2 y 2 + x son árboles distintos que valen lo mismo. Esa multiplicidad será un problema real más adelante. Esta clase conecta de inmediato con operadores (C03) y con complejidad (C07), y es la base del espacio de expresiones.
+El ejemplo concreto es el de la primera figura del bloque. Con x igual a 3, la suma da 5, el producto da 15 y la resta final da 12. Lo que suele costar es ver que una misma fórmula admite varios árboles equivalentes: x + 2 y 2 + x son árboles distintos que valen lo mismo. Esa multiplicidad será un problema real más adelante. Esta clase conecta de inmediato con operadores (C02) y con complejidad (C04), y es la base del espacio de expresiones.
 
-### B83-C03 — Operadores
+### B83-C02 — Operadores
 
 Aquí se pregunta qué piezas permitimos en los nodos internos. Los operadores binarios, como suma, resta, producto y división, combinan dos hijos. Los unarios, como el seno, la exponencial, el logaritmo o la raíz cuadrada, actúan sobre uno solo. El conjunto de operadores elegido es una decisión de modelado: definir el menú de la búsqueda.
 
-El ejemplo concreto es la división. Dividir entre cero no está definido, y el logaritmo de un número negativo tampoco lo está en los reales. Por eso muchos programas usan versiones protegidas de estas operaciones, que devuelven un valor seguro cuando la entrada no es válida. La dificultad está en que esa protección puede esconder errores y producir fórmulas que parecen buenas por razones artificiales. La clase se conecta con las gramáticas (C22), que fijan qué combinaciones son legales, y con las restricciones dimensionales (C05).
+El ejemplo concreto es la división. Dividir entre cero no está definido, y el logaritmo de un número negativo tampoco lo está en los reales. Por eso muchos programas usan versiones protegidas de estas operaciones, que devuelven un valor seguro cuando la entrada no es válida. La dificultad está en que esa protección puede esconder errores y producir fórmulas que parecen buenas por razones artificiales. La clase se conecta con las gramáticas (C12), que fijan qué combinaciones son legales, y con las restricciones dimensionales (C03).
 
-### B83-C05 — Restricciones dimensionales
+### B83-C03 — Restricciones dimensionales
 
 La pregunta es qué fórmulas tienen sentido físico. Una cantidad tiene dimensiones: longitud, tiempo, masa. Solo se pueden sumar magnitudes de la misma dimensión, y el argumento de una exponencial o de un seno debe ser adimensional, es decir, sin unidades. Esto descarta muchísimas fórmulas antes de mirar un solo dato.
 
-El ejemplo concreto es el péndulo. El periodo en segundos depende de la longitud en metros y de la gravedad en metros por segundo al cuadrado. El cociente longitud entre gravedad tiene unidades de segundo al cuadrado, y su raíz da segundos. Una fórmula que multiplicara longitud por gravedad daría metros cuadrados por segundo al cuadrado, que no es un tiempo. Lo que suele costar es llevar la contabilidad de las unidades con disciplina. La clase conecta con C24, que la amplía a la consistencia de unidades en general.
+El ejemplo concreto es el péndulo. El periodo en segundos depende de la longitud en metros y de la gravedad en metros por segundo al cuadrado. El cociente longitud entre gravedad tiene unidades de segundo al cuadrado, y su raíz da segundos. Una fórmula que multiplicara longitud por gravedad daría metros cuadrados por segundo al cuadrado, que no es un tiempo. Lo que suele costar es llevar la contabilidad de las unidades con disciplina. La clase conecta con C14, que la amplía a la consistencia de unidades en general.
 
-### B83-C07 — Complejidad
+### B83-C04 — Complejidad
 
 Se pregunta cuánto «cuesta» una fórmula. Hay varias medidas: el número de nodos del árbol, su profundidad, el número de constantes libres o una combinación. La idea es que una fórmula más larga tiene más grados de libertad para ajustarse a casi cualquier cosa, incluido el ruido.
 
-El ejemplo concreto es el árbol de la primera figura, con siete nodos y cuatro niveles. Una expresión equivalente más corta tendría menos nodos. Lo difícil es que no existe una medida única y correcta. Contar nodos ignora que un seno es más «caro» conceptualmente que una suma. La clase prepara la parsimonia (C09) y se prolonga en C23, que trata la complejidad de expresiones con más detalle.
+El ejemplo concreto es el árbol de la primera figura, con siete nodos y cuatro niveles. Una expresión equivalente más corta tendría menos nodos. Lo difícil es que no existe una medida única y correcta. Contar nodos ignora que un seno es más «caro» conceptualmente que una suma. La clase prepara la parsimonia (C05) y se prolonga en C13, que trata la complejidad de expresiones con más detalle.
 
-### B83-C09 — Parsimony
+### B83-C05 — Parsimony
 
 Esta clase conserva el término inglés que usa la literatura. La pregunta es cuánto debemos preferir lo simple. El principio de parsimonia, cercano a la navaja de Ockham, dice que entre dos explicaciones que ajustan igual de bien debe preferirse la más simple. En regresión simbólica se traduce en penalizar el tamaño de la fórmula al evaluarla.
 
-El ejemplo concreto: si dos fórmulas tienen el mismo error y una usa tres nodos y la otra treinta, la corta es la candidata natural. Lo que cuesta es justificar el método. La parsimonia es una preferencia razonable, no una garantía de verdad, y la naturaleza no está obligada a ser simple. La clase conecta con complejidad (C07) y con la frontera error-complejidad (C27), donde la penalización se estudia como un compromiso explícito.
+El ejemplo concreto: si dos fórmulas tienen el mismo error y una usa tres nodos y la otra treinta, la corta es la candidata natural. Lo que cuesta es justificar el método. La parsimonia es una preferencia razonable, no una garantía de verdad, y la naturaleza no está obligada a ser simple. La clase conecta con complejidad (C04) y con la frontera error-complejidad (C17), donde la penalización se estudia como un compromiso explícito.
 
-### B83-C11 — Ruido
+### B83-C06 — Ruido
 
 La pregunta es qué pasa cuando los datos no son exactos. Toda medición real lleva un error, y a veces una parte de la variación es genuinamente aleatoria. El ruido es esa parte que ninguna fórmula determinista puede explicar. Un modelo que intente explicarla la memoriza, y deja de servir con datos nuevos.
 
-El ejemplo concreto procede de los ejemplos guiados: se parte de y = 2x² + 1 y se suma un error aleatorio de desviación típica 0,5. Con ese ruido, el mejor modelo posible sigue teniendo un error cercano a 0,25, que es la varianza del ruido. Lo difícil es reconocer ese suelo de error y no perseguirlo. La clase conecta con la validación (C13) y con C28, que distingue el ruido de la medición de otras fuentes de error.
+El ejemplo concreto procede de los ejemplos guiados: se parte de y = 2x² + 1 y se suma un error aleatorio de desviación típica 0,5. Con ese ruido, el mejor modelo posible sigue teniendo un error cercano a 0,25, que es la varianza del ruido. Lo difícil es reconocer ese suelo de error y no perseguirlo. La clase conecta con la validación (C07) y con C18, que distingue el ruido de la medición de otras fuentes de error.
 
-### B83-C13 — Validación
+### B83-C07 — Validación
 
 Aquí se pregunta cómo saber si una fórmula funciona de verdad. La respuesta es probarla con datos que no usó para ajustarse. Se separa el conjunto de datos en una parte de entrenamiento y otra de prueba. La fórmula se construye con la primera y se juzga con la segunda. Un error bajo en entrenamiento y alto en prueba delata sobreajuste.
 
-El ejemplo concreto es el de la segunda figura: el grado seis consigue 0,01 en entrenamiento, pero su error de prueba de 0,22 es más de veinte veces mayor. Lo que suele costar es la disciplina: no mirar los datos de prueba mientras se busca. Conecta con la validación fuera de muestra (C30) y con la extrapolación (C15), que es una forma más exigente de prueba.
+El ejemplo concreto es el de la segunda figura: el grado seis consigue 0,01 en entrenamiento, pero su error de prueba de 0,22 es más de veinte veces mayor. Lo que suele costar es la disciplina: no mirar los datos de prueba mientras se busca. Conecta con la validación fuera de muestra (C20) y con la extrapolación (C08), que es una forma más exigente de prueba.
 
-### B83-C15 — Extrapolación
+### B83-C08 — Extrapolación
 
 Se pregunta qué ocurre cuando usamos la fórmula fuera del rango donde se ajustó. Interpolar es predecir entre puntos conocidos. Extrapolar es predecir más allá de ellos. Las fórmulas flexibles pueden comportarse bien dentro del rango y disparatadamente fuera.
 
-El ejemplo concreto: los datos están entre menos dos y dos, y se predice en x igual a 4, donde la ley verdadera da 33. La parábola predice 35,09 y el polinomio de grado seis, 260,23. Lo que cuesta es aceptar que un buen error de prueba dentro del rango no garantiza nada fuera. La clase conecta con C31, que estudia los fallos de la extrapolación, y con la falsación (C19), porque predecir fuera del rango es una de las pruebas más duras.
+El ejemplo concreto: los datos están entre menos dos y dos, y se predice en x igual a 4, donde la ley verdadera da 33. La parábola predice 35,09 y el polinomio de grado seis, 260,23. Lo que cuesta es aceptar que un buen error de prueba dentro del rango no garantiza nada fuera. La clase conecta con C21, que estudia los fallos de la extrapolación, y con la falsación (C10), porque predecir fuera del rango es una de las pruebas más duras.
 
-### B83-C17 — Descubrimiento de leyes
+### B83-C09 — Descubrimiento de leyes
 
 La pregunta es qué distingue una ley de una fórmula que solo ajusta. Una ley se mantiene al cambiar las condiciones, tiene sentido en sus unidades, es simple y predice casos nuevos. El descubrimiento de leyes es el objetivo ambicioso de la regresión simbólica y también su mayor tentación.
 
-El ejemplo concreto es la tercera ley de Kepler, que se retoma en los ejemplos guiados. Con valores aproximados de semieje y periodo de cuatro planetas, una regresión en escala logarítmica da una pendiente de 1,4992, muy cercana a 3/2. Lo difícil es no confundir un ajuste con una ley: la ley exige además contraste y explicación. La clase conecta con la falsación (C19) y con los datos sintéticos (C34).
+El ejemplo concreto es la tercera ley de Kepler, que se retoma en los ejemplos guiados. Con valores aproximados de semieje y periodo de cuatro planetas, una regresión en escala logarítmica da una pendiente de 1,4992, muy cercana a 3/2. Lo difícil es no confundir un ajuste con una ley: la ley exige además contraste y explicación. La clase conecta con la falsación (C10) y con los datos sintéticos (C24).
 
-### B83-C19 — Falsación
+### B83-C10 — Falsación
 
 Se pregunta cómo intentar romper una fórmula antes de creérnosla. Una hipótesis científica es útil si corre el riesgo de ser refutada. Falsar significa diseñar pruebas en las que, si la fórmula es falsa, tenga muchas probabilidades de fallar: valores extremos, otras unidades, datos de otro laboratorio.
 
-El ejemplo concreto: la ley de Kepler predice que el cuadrado del periodo de Marte es 3,5396 con el semieje de 1,524, y el valor observado es 3,5382, una diferencia relativa de 0,04 %. Que no falle en esta prueba aumenta la confianza, aunque no la vuelve definitiva. Lo que cuesta es que buscar refutaciones va contra la tendencia natural a confirmar. La clase conecta con los contraejemplos (C33) y los resultados negativos (C36).
+El ejemplo concreto: la ley de Kepler predice que el cuadrado del periodo de Marte es 3,5396 con el semieje de 1,524, y el valor observado es 3,5382, una diferencia relativa de 0,04 %. Que no falle en esta prueba aumenta la confianza, aunque no la vuelve definitiva. Lo que cuesta es que buscar refutaciones va contra la tendencia natural a confirmar. La clase conecta con los contraejemplos (C23) y los resultados negativos (C26).
 
-### B83-C21 — Espacios de expresiones
+### B83-C11 — Espacios de expresiones
 
 La pregunta es cuántas fórmulas posibles hay. Si fijamos un menú de operadores y de hojas, el número de árboles con un tamaño dado se puede contar. Con los cuatro operadores aritméticos y las hojas x y 1, hay 16 expresiones con un operador, 256 con dos, 5.120 con tres y 114.688 con cuatro.
 
-El ejemplo concreto está en esas cifras: cada operador añadido multiplica el espacio por un factor grande, y con seis operadores ya hay más de sesenta y nueve millones. Esto se llama explosión combinatoria. Lo difícil es aceptar que no se puede recorrer todo el espacio y que hay que buscar con astucia. La clase conecta con la búsqueda evolutiva (C25) y con las gramáticas (C22).
+El ejemplo concreto está en esas cifras: cada operador añadido multiplica el espacio por un factor grande, y con seis operadores ya hay más de sesenta y nueve millones. Esto se llama explosión combinatoria. Lo difícil es aceptar que no se puede recorrer todo el espacio y que hay que buscar con astucia. La clase conecta con la búsqueda evolutiva (C15) y con las gramáticas (C12).
 
-### B83-C22 — Gramáticas y operadores válidos
+### B83-C12 — Gramáticas y operadores válidos
 
 Se pregunta cómo imponer reglas a qué árboles se permiten. Una gramática es un conjunto de reglas de formación: una expresión puede ser una variable, una constante, o dos expresiones unidas por un operador. Se pueden añadir restricciones: no anidar más de cierta profundidad, no aplicar el logaritmo a algo que puede ser negativo, o exigir coherencia de unidades.
 
-El ejemplo concreto: una gramática que solo permita el seno sobre argumentos adimensionales evita de entrada fórmulas absurdas y recorta el espacio. Lo que cuesta es equilibrar la libertad con la restricción, porque una gramática demasiado estrecha impide descubrir lo inesperado. La clase conecta con operadores (C03) y con el espacio de expresiones (C21).
+El ejemplo concreto: una gramática que solo permita el seno sobre argumentos adimensionales evita de entrada fórmulas absurdas y recorta el espacio. Lo que cuesta es equilibrar la libertad con la restricción, porque una gramática demasiado estrecha impide descubrir lo inesperado. La clase conecta con operadores (C02) y con el espacio de expresiones (C11).
 
-### B83-C23 — Complejidad de expresiones
+### B83-C13 — Complejidad de expresiones
 
-Esta clase profundiza en C07 y pregunta cómo medir bien el tamaño de una fórmula. Se comparan medidas: nodos, profundidad, número de constantes, coste de cada operador. Se estudia además que dos medidas pueden ordenar distinto las mismas fórmulas.
+Esta clase profundiza en C04 y pregunta cómo medir bien el tamaño de una fórmula. Se comparan medidas: nodos, profundidad, número de constantes, coste de cada operador. Se estudia además que dos medidas pueden ordenar distinto las mismas fórmulas.
 
-El ejemplo concreto: x multiplicada por x tiene tres nodos, mientras que x al cuadrado tiene tres también si se cuenta el exponente como hoja, pero dos si se considera la potencia como un operador unario. La elección afecta a qué fórmula se considera más simple. Lo que cuesta es decidir con criterio y reportar la medida usada. Conecta con parsimonia (C09) y con la frontera error-complejidad (C27).
+El ejemplo concreto: x multiplicada por x tiene tres nodos, mientras que x al cuadrado tiene tres también si se cuenta el exponente como hoja, pero dos si se considera la potencia como un operador unario. La elección afecta a qué fórmula se considera más simple. Lo que cuesta es decidir con criterio y reportar la medida usada. Conecta con parsimonia (C05) y con la frontera error-complejidad (C17).
 
-### B83-C24 — Unidades y consistencia dimensional
+### B83-C14 — Unidades y consistencia dimensional
 
 Aquí se pregunta cómo comprobar de forma sistemática que una fórmula respeta las unidades. Cada variable lleva un vector de exponentes de las dimensiones básicas. Sumar exige vectores iguales. Multiplicar suma los exponentes. Dividir los resta. Una función trascendente exige un argumento con todos los exponentes en cero.
 
-El ejemplo concreto es el péndulo de C05, con periodo 2π por la raíz de la longitud entre la gravedad, que da 2,0061 segundos para un metro. Con un cuarto de metro da 1,0030 segundos, la mitad, porque la raíz de un cuarto es un medio. Lo que cuesta es que los datos reales a veces vienen sin unidades claras. La clase amplía C05 y se conecta con la identificabilidad (C29).
+El ejemplo concreto es el péndulo de C03, con periodo 2π por la raíz de la longitud entre la gravedad, que da 2,0061 segundos para un metro. Con un cuarto de metro da 1,0030 segundos, la mitad, porque la raíz de un cuarto es un medio. Lo que cuesta es que los datos reales a veces vienen sin unidades claras. La clase amplía C03 y se conecta con la identificabilidad (C19).
 
-### B83-C25 — Búsqueda evolutiva
+### B83-C15 — Búsqueda evolutiva
 
 La pregunta es cómo recorrer un espacio demasiado grande para explorarlo entero. La búsqueda evolutiva, en su forma de programación genética, mantiene una población de árboles. Evalúa cada uno, se queda con los mejores, y genera nuevos mezclando partes de dos árboles, que se llama cruce, o cambiando un nodo al azar, que se llama mutación.
 
-El ejemplo concreto: se parte de cien árboles aleatorios, la mayoría malos. Tras muchas generaciones aparecen fórmulas mejores, aunque nada garantiza que se encuentre la óptima. Lo difícil es que la búsqueda es aleatoria: dos ejecuciones con semillas distintas dan resultados distintos, y hay que repetir y reportar la variación. Conecta con la optimización de parámetros (C26) y con el espacio de expresiones (C21).
+El ejemplo concreto: se parte de cien árboles aleatorios, la mayoría malos. Tras muchas generaciones aparecen fórmulas mejores, aunque nada garantiza que se encuentre la óptima. Lo difícil es que la búsqueda es aleatoria: dos ejecuciones con semillas distintas dan resultados distintos, y hay que repetir y reportar la variación. Conecta con la optimización de parámetros (C16) y con el espacio de expresiones (C11).
 
-### B83-C26 — Optimización de parámetros
+### B83-C16 — Optimización de parámetros
 
 Se pregunta cómo ajustar las constantes numéricas de una fórmula cuyo esqueleto ya está elegido. Dada la forma a·x² + b, hay que hallar a y b. Si la expresión es lineal en los parámetros, el ajuste se resuelve de forma exacta. Si no lo es, se usan métodos iterativos que parten de una suposición inicial y mejoran paso a paso.
 
-El ejemplo concreto es el segundo ejemplo guiado: el ajuste de la parábola da coeficientes 0,887, 0,128 y 2,106, que se acercan a los valores verdaderos 1, 0 y 2 sin igualarlos, porque hay ruido. Lo que cuesta es que los métodos iterativos pueden quedarse en un mínimo local. Conecta con la búsqueda evolutiva (C25) y con el ruido (C11).
+El ejemplo concreto es el segundo ejemplo guiado: el ajuste de la parábola da coeficientes 0,887, 0,128 y 2,106, que se acercan a los valores verdaderos 1, 0 y 2 sin igualarlos, porque hay ruido. Lo que cuesta es que los métodos iterativos pueden quedarse en un mínimo local. Conecta con la búsqueda evolutiva (C15) y con el ruido (C06).
 
-### B83-C27 — Frontera error-complejidad
+### B83-C17 — Frontera error-complejidad
 
 La pregunta es cómo presentar el compromiso entre precisión y simplicidad. En lugar de elegir una sola fórmula, se calcula un conjunto de candidatas que no pueden ser superadas a la vez en error y en complejidad. Ese conjunto se llama frontera de Pareto. Quien decide elige un punto de esa frontera.
 
-El ejemplo concreto: con la recta, la parábola y el grado seis, el error de prueba baja de 5,741 a 0,324 y a 0,215. El salto grande ocurre al pasar de dos a tres parámetros. El siguiente, de tres a siete, mejora poco y cuesta mucho, y una buena práctica es detenerse en el «codo». Lo que cuesta es decidir dónde está el codo. Conecta con parsimonia (C09) y con la identificabilidad (C29).
+El ejemplo concreto: con la recta, la parábola y el grado seis, el error de prueba baja de 5,741 a 0,324 y a 0,215. El salto grande ocurre al pasar de dos a tres parámetros. El siguiente, de tres a siete, mejora poco y cuesta mucho, y una buena práctica es detenerse en el «codo». Lo que cuesta es decidir dónde está el codo. Conecta con parsimonia (C05) y con la identificabilidad (C19).
 
-### B83-C28 — Ruido y errores de medición
+### B83-C18 — Ruido y errores de medición
 
 Esta clase pregunta de dónde viene el error. Se distinguen el ruido de medición, que afecta a lo que observamos, y el error de modelo, que viene de lo que la fórmula no recoge. También se distingue el error en la variable que predecimos del error en las variables de entrada, que suele ser más traicionero.
 
-El ejemplo concreto: si x se mide con error, la relación observada parece más débil de lo real, y la pendiente se subestima. Lo difícil es que los métodos habituales suponen que x es exacta. La clase profundiza en C11 y se conecta con la identificabilidad (C29) y con la validación (C30).
+El ejemplo concreto: si x se mide con error, la relación observada parece más débil de lo real, y la pendiente se subestima. Lo difícil es que los métodos habituales suponen que x es exacta. La clase profundiza en C06 y se conecta con la identificabilidad (C19) y con la validación (C20).
 
-### B83-C29 — Identificabilidad
+### B83-C19 — Identificabilidad
 
 La pregunta es si los datos determinan de forma única la fórmula. Dos expresiones pueden producir exactamente los mismos valores. Los parámetros pueden estar entrelazados: en la fórmula a · b · x, solo importa el producto a·b, así que con a igual a 2 y b igual a 3, o con a igual a 1 y b igual a 6, el resultado es idéntico.
 
-El ejemplo concreto: con x igual a 5, tanto 2·3·5 como 6·5 dan 30. Ningún dato, por abundante que sea, separará a de b. Lo que cuesta es detectar estas redundancias en fórmulas grandes. La clase se conecta con la complejidad (C23) y con la frontera error-complejidad (C27).
+El ejemplo concreto: con x igual a 5, tanto 2·3·5 como 6·5 dan 30. Ningún dato, por abundante que sea, separará a de b. Lo que cuesta es detectar estas redundancias en fórmulas grandes. La clase se conecta con la complejidad (C13) y con la frontera error-complejidad (C17).
 
-### B83-C30 — Validación fuera de muestra
+### B83-C20 — Validación fuera de muestra
 
-Aquí se profundiza en C13. Se pregunta cómo diseñar la partición de los datos para que la validación sea honesta. Se estudian las particiones aleatorias, las particiones por rango y la validación cruzada, que reparte los datos en varios bloques y rota cuál se reserva.
+Aquí se profundiza en C07. Se pregunta cómo diseñar la partición de los datos para que la validación sea honesta. Se estudian las particiones aleatorias, las particiones por rango y la validación cruzada, que reparte los datos en varios bloques y rota cuál se reserva.
 
-El ejemplo concreto: si los datos están ordenados en el tiempo, mezclarlos al azar filtra información del futuro hacia el pasado, y el error de prueba sale demasiado optimista. Hay que separar por orden temporal o por rango. Lo que cuesta es detectar esa fuga de información. La clase conecta con la extrapolación y fallos (C31) y con la comparación con la regresión clásica (C32).
+El ejemplo concreto: si los datos están ordenados en el tiempo, mezclarlos al azar filtra información del futuro hacia el pasado, y el error de prueba sale demasiado optimista. Hay que separar por orden temporal o por rango. Lo que cuesta es detectar esa fuga de información. La clase conecta con la extrapolación y fallos (C21) y con la comparación con la regresión clásica (C22).
 
-### B83-C31 — Extrapolación y fallos
+### B83-C21 — Extrapolación y fallos
 
 Esta clase estudia cómo y por qué fallan las fórmulas fuera de su rango. Los polinomios de grado alto oscilan, las exponenciales crecen sin freno, y las divisiones protegidas pueden producir saltos. Se estudia cómo detectar que un punto nuevo está lejos de los datos de ajuste.
 
-El ejemplo concreto es el del polinomio de grado seis, que predice 260,23 donde la ley da 33. Una alerta de rango habría avisado de que x igual a 4 queda fuera del intervalo de ajuste. Lo que cuesta es poner esas alertas en la práctica. Profundiza en C15 y se conecta con los contraejemplos (C33).
+El ejemplo concreto es el del polinomio de grado seis, que predice 260,23 donde la ley da 33. Una alerta de rango habría avisado de que x igual a 4 queda fuera del intervalo de ajuste. Lo que cuesta es poner esas alertas en la práctica. Profundiza en C08 y se conecta con los contraejemplos (C23).
 
-### B83-C32 — Comparación con regresión clásica
+### B83-C22 — Comparación con regresión clásica
 
 La pregunta es cuándo vale la pena usar regresión simbólica en lugar de una regresión lineal o polinómica. La comparación honesta usa la misma partición de datos, las mismas métricas y una línea base clásica bien ajustada. Se miden también la interpretabilidad y el coste de cálculo.
 
-El ejemplo concreto: sobre los datos de y = 2x² + 1, una regresión polinómica de grado dos recupera la forma verdadera con tres parámetros. Una búsqueda simbólica compleja no aporta mejora si el esqueleto correcto ya es conocido. Lo que cuesta es resistir la tentación de comparar contra una línea base mal ajustada. Se conecta con C30 y con los resultados negativos (C36).
+El ejemplo concreto: sobre los datos de y = 2x² + 1, una regresión polinómica de grado dos recupera la forma verdadera con tres parámetros. Una búsqueda simbólica compleja no aporta mejora si el esqueleto correcto ya es conocido. Lo que cuesta es resistir la tentación de comparar contra una línea base mal ajustada. Se conecta con C20 y con los resultados negativos (C26).
 
-### B83-C33 — Contraejemplos
+### B83-C23 — Contraejemplos
 
 Se pregunta cómo construir casos que rompan una fórmula candidata. Un contraejemplo es un dato donde la fórmula falla. Basta uno para refutar una ley universal, mientras que cientos de aciertos no la demuestran. Se estudia cómo buscar contraejemplos en los bordes del dominio, cerca de singularidades y en escalas extremas.
 
-El ejemplo concreto: una fórmula que ajusta bien entre 0 y 1 pero que contiene una división por x tiene un problema evidente en el origen. Un contraejemplo cerca de cero la deja al descubierto. Lo que cuesta es imaginar dónde puede fallar. Conecta con la falsación (C19) y con las pruebas formales (C35).
+El ejemplo concreto: una fórmula que ajusta bien entre 0 y 1 pero que contiene una división por x tiene un problema evidente en el origen. Un contraejemplo cerca de cero la deja al descubierto. Lo que cuesta es imaginar dónde puede fallar. Conecta con la falsación (C10) y con las pruebas formales (C25).
 
-### B83-C34 — Descubrimiento de relaciones en datos sintéticos
+### B83-C24 — Descubrimiento de relaciones en datos sintéticos
 
 La pregunta es cómo probar un método cuando conocemos la respuesta. Con datos sintéticos, uno mismo fija la ley verdadera, genera datos con ruido controlado y comprueba si el método la recupera. Es el banco de pruebas natural: el único lugar donde se sabe con seguridad cuál era la solución.
 
-El ejemplo concreto: se generan puntos a partir de y = 2x² + 1, se añade ruido, y se observa con qué nivel de ruido el método deja de encontrar la forma correcta. Lo difícil es no extraer conclusiones sobre datos reales a partir de problemas sintéticos demasiado fáciles. Es una simulación, no un resultado experimental. Conecta con descubrimiento de leyes (C17) y con las pruebas formales (C35).
+El ejemplo concreto: se generan puntos a partir de y = 2x² + 1, se añade ruido, y se observa con qué nivel de ruido el método deja de encontrar la forma correcta. Lo difícil es no extraer conclusiones sobre datos reales a partir de problemas sintéticos demasiado fáciles. Es una simulación, no un resultado experimental. Conecta con descubrimiento de leyes (C09) y con las pruebas formales (C25).
 
-### B83-C35 — Pruebas formales de identidades
+### B83-C25 — Pruebas formales de identidades
 
 Se pregunta cómo demostrar que dos expresiones son iguales para todos los valores y no solo en los datos. Verificar en cien puntos no es una prueba. Una identidad se demuestra por manipulación algebraica o por reglas de reescritura. Se estudia también la simplificación automática de expresiones.
 
-El ejemplo concreto: x multiplicada por x y x al cuadrado son idénticas, y eso se demuestra con la definición de potencia. En cambio, una fórmula que coincide con la ley en cincuenta puntos puede diferir en otros. Lo que cuesta es la rigurosidad de la prueba y reconocer los casos en que la simplificación automática cambia el dominio. Conecta con los contraejemplos (C33) y con la identificabilidad (C29).
+El ejemplo concreto: x multiplicada por x y x al cuadrado son idénticas, y eso se demuestra con la definición de potencia. En cambio, una fórmula que coincide con la ley en cincuenta puntos puede diferir en otros. Lo que cuesta es la rigurosidad de la prueba y reconocer los casos en que la simplificación automática cambia el dominio. Conecta con los contraejemplos (C23) y con la identificabilidad (C19).
 
-### B83-C36 — Resultados negativos
+### B83-C26 — Resultados negativos
 
 La última clase pregunta qué hacemos cuando no se encuentra nada. Un resultado negativo es una conclusión legítima: con estos datos, este menú de operadores y este presupuesto de búsqueda, no hay una fórmula que supere la línea base. Se estudia cómo documentarlo y por qué es valioso.
 
-El ejemplo concreto: se intenta ajustar una serie de números de un sorteo aleatorio. Cualquier fórmula que lo consiga solo ajusta lo ya ocurrido, y no predice el siguiente sorteo. El resultado correcto es «no hay estructura detectable». Lo que cuesta es publicar o registrar ese resultado sin sentirlo como fracaso. La clase cierra el bloque y conecta con la falsación (C19) y la comparación con la regresión clásica (C32).
+El ejemplo concreto: se intenta ajustar una serie de números de un sorteo aleatorio. Cualquier fórmula que lo consiga solo ajusta lo ya ocurrido, y no predice el siguiente sorteo. El resultado correcto es «no hay estructura detectable». Lo que cuesta es publicar o registrar ese resultado sin sentirlo como fracaso. La clase cierra el bloque y conecta con la falsación (C10) y la comparación con la regresión clásica (C22).
 
 ## Conceptos clave paso a paso
 

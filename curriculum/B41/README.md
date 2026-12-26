@@ -114,31 +114,31 @@ Esa caída explica por qué los premios altos son escasos y los bajos son abunda
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
 | [B41-C01 — Sorteos uniformes](B41-C01.md) | 📝 ficha (por desarrollar) | B13, B19 |
-| [B41-C03 — Extracción sin reemplazo](B41-C03.md) | 📝 ficha (por desarrollar) | B13, B19 |
-| [B41-C05 — Premios por niveles](B41-C05.md) | 📝 ficha (por desarrollar) | B13, B19 |
-| [B41-C07 — Pozo acumulado](B41-C07.md) | 📝 ficha (por desarrollar) | B13, B19 |
-| [B41-C09 — Premios compartidos](B41-C09.md) | 📝 ficha (por desarrollar) | B13, B19 |
-| [B41-C11 — Costo social](B41-C11.md) | 📝 ficha (por desarrollar) | B13, B19 |
-| [B41-C13 — Probabilidad exacta](B41-C13.md) | 📝 ficha (por desarrollar) | B13, B19 |
-| [B41-C15 — Reglas históricas](B41-C15.md) | 📝 ficha (por desarrollar) | B13, B19 |
-| [B41-C17 — Auditoría](B41-C17.md) | 📝 ficha (por desarrollar) | B13, B19 |
-| [B41-C19 — Transparencia](B41-C19.md) | 📝 ficha (por desarrollar) | B13, B19 |
-| [B41-C21 — Modalidades numéricas y de boletos](B41-C21.md) | 📝 ficha (por desarrollar) | B13, B19 |
-| [B41-C22 — Premios fijos y variables](B41-C22.md) | 📝 ficha (por desarrollar) | B13, B19 |
-| [B41-C23 — Probabilidad de cada categoría](B41-C23.md) | 📝 ficha (por desarrollar) | B13, B19 |
-| [B41-C24 — Distribución de premios compartidos](B41-C24.md) | 📝 ficha (por desarrollar) | B13, B19 |
-| [B41-C25 — Bolsas acumuladas y mecanismos de redistribución](B41-C25.md) | 📝 ficha (por desarrollar) | B13, B19 |
-| [B41-C26 — Sorteos adicionales y dependencia](B41-C26.md) | 📝 ficha (por desarrollar) | B13, B19 |
-| [B41-C27 — Reglas de elegibilidad y caducidad](B41-C27.md) | 📝 ficha (por desarrollar) | B13, B19 |
-| [B41-C28 — Costo administrativo y destino de fondos](B41-C28.md) | 📝 ficha (por desarrollar) | B13, B19 |
-| [B41-C29 — Diseño de sorteos físicos](B41-C29.md) | 📝 ficha (por desarrollar) | B13, B19 |
-| [B41-C30 — Diseño de sorteos digitales certificados](B41-C30.md) | 📝 ficha (por desarrollar) | B13, B19 |
-| [B41-C31 — Controles de venta y emisión](B41-C31.md) | 📝 ficha (por desarrollar) | B13, B19 |
-| [B41-C32 — Conciliación de boletos](B41-C32.md) | 📝 ficha (por desarrollar) | B13, B19 |
-| [B41-C33 — Publicación de probabilidades](B41-C33.md) | 📝 ficha (por desarrollar) | B13, B19 |
-| [B41-C34 — Auditoría de reglas históricas](B41-C34.md) | 📝 ficha (por desarrollar) | B13, B19 |
-| [B41-C35 — Evaluación de cambios de formato](B41-C35.md) | 📝 ficha (por desarrollar) | B13, B19 |
-| [B41-C36 — Impacto social y evaluación de equidad](B41-C36.md) | 📝 ficha (por desarrollar) | B13, B19 |
+| [B41-C02 — Extracción sin reemplazo](B41-C02.md) | 📝 ficha (por desarrollar) | B13, B19 |
+| [B41-C03 — Premios por niveles](B41-C03.md) | 📝 ficha (por desarrollar) | B13, B19 |
+| [B41-C04 — Pozo acumulado](B41-C04.md) | 📝 ficha (por desarrollar) | B13, B19 |
+| [B41-C05 — Premios compartidos](B41-C05.md) | 📝 ficha (por desarrollar) | B13, B19 |
+| [B41-C06 — Costo social](B41-C06.md) | 📝 ficha (por desarrollar) | B13, B19 |
+| [B41-C07 — Probabilidad exacta](B41-C07.md) | 📝 ficha (por desarrollar) | B13, B19 |
+| [B41-C08 — Reglas históricas](B41-C08.md) | 📝 ficha (por desarrollar) | B13, B19 |
+| [B41-C09 — Auditoría](B41-C09.md) | 📝 ficha (por desarrollar) | B13, B19 |
+| [B41-C10 — Transparencia](B41-C10.md) | 📝 ficha (por desarrollar) | B13, B19 |
+| [B41-C11 — Modalidades numéricas y de boletos](B41-C11.md) | 📝 ficha (por desarrollar) | B13, B19 |
+| [B41-C12 — Premios fijos y variables](B41-C12.md) | 📝 ficha (por desarrollar) | B13, B19 |
+| [B41-C13 — Probabilidad de cada categoría](B41-C13.md) | 📝 ficha (por desarrollar) | B13, B19 |
+| [B41-C14 — Distribución de premios compartidos](B41-C14.md) | 📝 ficha (por desarrollar) | B13, B19 |
+| [B41-C15 — Bolsas acumuladas y mecanismos de redistribución](B41-C15.md) | 📝 ficha (por desarrollar) | B13, B19 |
+| [B41-C16 — Sorteos adicionales y dependencia](B41-C16.md) | 📝 ficha (por desarrollar) | B13, B19 |
+| [B41-C17 — Reglas de elegibilidad y caducidad](B41-C17.md) | 📝 ficha (por desarrollar) | B13, B19 |
+| [B41-C18 — Costo administrativo y destino de fondos](B41-C18.md) | 📝 ficha (por desarrollar) | B13, B19 |
+| [B41-C19 — Diseño de sorteos físicos](B41-C19.md) | 📝 ficha (por desarrollar) | B13, B19 |
+| [B41-C20 — Diseño de sorteos digitales certificados](B41-C20.md) | 📝 ficha (por desarrollar) | B13, B19 |
+| [B41-C21 — Controles de venta y emisión](B41-C21.md) | 📝 ficha (por desarrollar) | B13, B19 |
+| [B41-C22 — Conciliación de boletos](B41-C22.md) | 📝 ficha (por desarrollar) | B13, B19 |
+| [B41-C23 — Publicación de probabilidades](B41-C23.md) | 📝 ficha (por desarrollar) | B13, B19 |
+| [B41-C24 — Auditoría de reglas históricas](B41-C24.md) | 📝 ficha (por desarrollar) | B13, B19 |
+| [B41-C25 — Evaluación de cambios de formato](B41-C25.md) | 📝 ficha (por desarrollar) | B13, B19 |
+| [B41-C26 — Impacto social y evaluación de equidad](B41-C26.md) | 📝 ficha (por desarrollar) | B13, B19 |
 <!-- clases:fin -->
 
 ## Clase por clase
@@ -149,103 +149,103 @@ Aquí se describe qué se estudia en cada clase: la pregunta que responde, la id
 
 La pregunta es qué significa que un sorteo sea justo en sentido matemático. La respuesta es la uniformidad: todos los resultados posibles tienen la misma probabilidad. Si un bombo contiene cuarenta y nueve bolas idénticas y se mezcla bien, cada bola tiene la misma opción de salir primero. La clase define el espacio muestral, es decir, el conjunto de todos los resultados, y explica por qué contar casos favorables sobre casos posibles basta cuando hay uniformidad. Un ejemplo breve: un dado honesto da probabilidad un sexto a cada cara. Lo que suele costar es distinguir «uniforme» de «parecido a lo que esperaba». Un resultado que a ti te parece raro, como los números del uno al seis, tiene exactamente la misma probabilidad que cualquier otro. Conecta con extracción sin reemplazo y con los sorteos físicos y digitales.
 
-### B41-C03 — Extracción sin reemplazo
+### B41-C02 — Extracción sin reemplazo
 
 Aquí la pregunta es qué cambia cuando una bola que sale no vuelve al bombo. La idea central es que los resultados dejan de ser independientes: cada extracción modifica lo que queda. En el formato ficticio de seis entre cuarenta y nueve, la primera bola tiene probabilidad seis cuarenta y nueveavos de ser una de las seis premiadas en tu boleto, y la siguiente tiene cinco entre cuarenta y ocho. Multiplicando estas fracciones se obtiene exactamente uno entre 13.983.816, y eso se comprobó con código. La clase también compara con la extracción con reemplazo, donde un número puede repetirse. Lo difícil es no confundir el orden con el conjunto: sacar 3, 7 y 9 es lo mismo que sacar 9, 3 y 7 si solo importa qué números salieron. Conecta con probabilidad exacta y con el bloque de combinatoria.
 
-### B41-C05 — Premios por niveles
+### B41-C03 — Premios por niveles
 
 La clase responde por qué una lotería no paga un solo premio. Un diseño con un único premio mayor sería casi imposible de ganar y poco atractivo. La idea central es repartir el fondo de premios en niveles según la cantidad de aciertos: pocos ganadores con premios grandes y muchos ganadores con premios pequeños. Un ejemplo ficticio: el nivel de seis aciertos recibe el cuarenta por ciento del fondo, y el de tres aciertos, el quince. Cada nivel se divide entre quienes lo alcanzan. Lo que suele costar es ver que el porcentaje asignado y el premio individual son cosas distintas: un nivel con mucho porcentaje puede dar un premio por persona pequeño si hay muchos ganadores. Conecta con probabilidad de cada categoría y con premios fijos y variables.
 
-### B41-C07 — Pozo acumulado
+### B41-C04 — Pozo acumulado
 
 La pregunta es qué pasa con el dinero de un nivel si nadie lo gana. En muchos diseños ese dinero se traslada al sorteo siguiente. A ese traslado se le llama pozo acumulado, o en inglés rollover. La idea central es que el pozo crece cuando no hay ganador y se reinicia cuando alguien acierta. Un ejemplo en el bloque: con cinco millones de boletos vendidos en el formato ficticio, la probabilidad de que nadie acierte los seis es de alrededor del setenta por ciento, así que acumular es lo normal. Lo que cuesta es percibir que un pozo grande no cambia la probabilidad de acertar. Solo cambia el premio potencial y, con él, el comportamiento de la gente. Conecta con premios compartidos y con bolsas acumuladas y redistribución.
 
-### B41-C09 — Premios compartidos
+### B41-C05 — Premios compartidos
 
 Responde a una pregunta incómoda: si varias personas aciertan, ¿qué le toca a cada una? En un diseño de reparto proporcional, el premio del nivel se divide entre todas. La idea central es que el número de ganadores de un nivel es una variable aleatoria, no un dato fijo. Si se venden catorce millones de boletos en el formato ficticio, el número esperado de ganadores del nivel máximo es cercano a uno, pero puede ser cero, uno, dos o más. Un ejemplo resuelto más abajo calcula el premio esperado por ganador. Lo que cuesta es entender que el premio mayor «anunciado» no es el que se cobra cuando se comparte. Conecta con la distribución de Poisson de B19 y con la clase de reparto de premios compartidos.
 
-### B41-C11 — Costo social
+### B41-C06 — Costo social
 
 La pregunta es qué cuesta una lotería a la sociedad más allá del precio del boleto. La idea central es separar el gasto monetario del impacto sobre las personas y sobre los hogares. La clase enseña a plantear la evaluación: quién gasta, cuánto gasta en proporción a su ingreso, qué beneficios públicos se financian y qué riesgos existen, como el juego problemático. Un ejemplo de análisis: dos políticas con el mismo ingreso para el Estado pueden tener efectos muy distintos según quién compre más boletos. Lo difícil es no mezclar hechos con valoraciones y no afirmar cifras reales sin fuente primaria. Conecta con costo administrativo, destino de fondos y evaluación de equidad.
 
-### B41-C13 — Probabilidad exacta
+### B41-C07 — Probabilidad exacta
 
 La pregunta es cómo se obtiene la probabilidad de cada categoría de premio sin aproximaciones. La respuesta es el conteo hipergeométrico: formas de acertar k números entre los seis premiados, multiplicadas por formas de fallar los restantes, divididas entre el total de combinaciones. En el formato ficticio, acertar exactamente tres números ocurre en 246.820 casos de 13.983.816, algo más del uno y medio por ciento. La clase insiste en trabajar con fracciones exactas y no con decimales redondeados. Lo que cuesta es no olvidar el término «fallar el resto» en el producto. Conecta con probabilidad por categoría y con publicación de probabilidades.
 
-### B41-C15 — Reglas históricas
+### B41-C08 — Reglas históricas
 
 Se pregunta cómo han cambiado las reglas de las loterías y cómo se estudia ese cambio sin inventar historia. La idea central es un método: para analizar una regla pasada hay que localizar el texto original, su fecha y su ámbito, y distinguir lo que dice la norma de lo que dicen los comentaristas. La clase no afirma fechas ni países concretos. Enseña a construir una línea de tiempo con fuentes citadas y a marcar lo no verificado. Un ejemplo de ejercicio: comparar dos versiones de un reglamento ficticio y listar qué cambió. Lo que cuesta es resistir la tentación de rellenar huecos con anécdotas. Conecta con auditoría de reglas históricas y con evaluación de cambios de formato.
 
-### B41-C17 — Auditoría
+### B41-C09 — Auditoría
 
 La pregunta es cómo se demuestra que un sorteo se hizo conforme a las reglas. Auditar es comprobar de forma independiente. La idea central es separar tres cosas: que el mecanismo sea correcto, que se haya aplicado como estaba escrito y que quede evidencia para quien revise después. Un ejemplo: si el reglamento dice que el equipo se verifica antes del sorteo, la auditoría busca el registro firmado de esa verificación. Lo que cuesta es entender que auditar no es sospechar, sino dejar rastro. Conecta con transparencia, con los controles de venta y con la auditoría de reglas históricas.
 
-### B41-C19 — Transparencia
+### B41-C10 — Transparencia
 
 La clase responde qué debe saber el público para confiar con razón. Transparencia significa publicar reglas, probabilidades, reparto de fondos y resultados en un formato comprensible. La idea central es que publicar no basta: hay que publicar de modo que una persona sin formación matemática entienda el orden de magnitud. Un ejemplo: decir «una probabilidad entre casi catorce millones» comunica mejor que un número con ocho ceros. Lo que cuesta es equilibrar claridad y exactitud, porque una simplificación puede inducir a error. Conecta con publicación de probabilidades y con impacto social.
 
-### B41-C21 — Modalidades numéricas y de boletos
+### B41-C11 — Modalidades numéricas y de boletos
 
 La pregunta es qué formas puede tomar un boleto y qué cambia en las matemáticas de cada una. Hay modalidades en las que se eligen números de un conjunto, otras en que se compra un boleto con un número impreso y se sortea el número completo, y otras de raspado. La idea central es que cada modalidad define su propio espacio de resultados. Un ejemplo: elegir tres dígitos con reemplazo da mil combinaciones, mientras que elegir seis de cuarenta y nueve sin reemplazo da casi catorce millones. Lo que cuesta es no trasladar a una modalidad lo aprendido en otra. Conecta con sorteos uniformes y con probabilidad de cada categoría.
 
-### B41-C22 — Premios fijos y variables
+### B41-C12 — Premios fijos y variables
 
 Se pregunta quién asume el riesgo del premio. En un premio fijo, la entidad se compromete a una cantidad, gane quien gane. En uno variable, el premio depende de lo recaudado y del número de ganadores. La idea central es que el riesgo se traslada: con premio fijo lo soporta quien opera; con premio variable lo soporta quien participa. Un ejemplo: si el nivel de tres aciertos paga una cantidad fija, la entidad debe tener reservas por si hay más ganadores de lo esperado. Lo que cuesta es calcular la variabilidad, no solo el promedio. Conecta con premios por niveles y con premios compartidos.
 
-### B41-C23 — Probabilidad de cada categoría
+### B41-C13 — Probabilidad de cada categoría
 
 Esta clase lleva la probabilidad exacta a una tabla completa: de cero a seis aciertos, con su cantidad de casos y su probabilidad. La pregunta es cómo verificar que la tabla cuadra. La respuesta es sumar todas las filas, que debe dar el total de combinaciones. En el ejemplo ficticio, 6.096.454 más 5.775.588 más 1.851.150 más 246.820 más 13.545 más 258 más 1 suma 13.983.816. Lo que cuesta es incluir las categorías especiales, como un número adicional, sin contar dos veces. Conecta con probabilidad exacta, con publicación de probabilidades y con sorteos adicionales.
 
-### B41-C24 — Distribución de premios compartidos
+### B41-C14 — Distribución de premios compartidos
 
 La pregunta es cómo se modela cuántas personas aciertan a la vez. Si los boletos se eligen al azar, el número de ganadores de un nivel sigue aproximadamente una distribución de Poisson, con media igual a boletos vendidos por probabilidad de acierto. La idea central es que el premio esperado por ganador es menor que el premio total, porque a veces se divide. Un ejemplo resuelto más abajo da, para catorce millones de boletos, un factor cercano a 0,63. Lo que cuesta es notar que los números elegidos por la gente no son uniformes, y eso rompe la hipótesis. Conecta con premios compartidos y con bolsas acumuladas.
 
-### B41-C25 — Bolsas acumuladas y mecanismos de redistribución
+### B41-C15 — Bolsas acumuladas y mecanismos de redistribución
 
 Se pregunta qué hacer con el dinero que se acumula y no se gana. Algunos diseños fijan un tope y redistribuyen el exceso a niveles inferiores, otros lo trasladan indefinidamente. La idea central es que el mecanismo de acumulación es una regla de diseño con efectos medibles sobre la dispersión de premios. Un ejemplo ficticio: un tope de acumulación que, al alcanzarse, reparte el sobrante entre el nivel de cinco y el de cuatro aciertos. Lo que cuesta es seguir el rastro del dinero entre sorteos sin perder fondos en el cálculo. Conecta con pozo acumulado y con destino de fondos.
 
-### B41-C26 — Sorteos adicionales y dependencia
+### B41-C16 — Sorteos adicionales y dependencia
 
 La pregunta es qué ocurre cuando un boleto participa en más de un sorteo, por ejemplo uno principal y otro complementario. La idea central es la dependencia: si ambos sorteos usan el mismo boleto, los sucesos no son independientes en la forma en que se defina el boleto, y las probabilidades conjuntas deben calcularse con cuidado. Un ejemplo: un número adicional extraído de las bolas restantes crea la categoría de cinco aciertos más el adicional, con 6 casos entre 13.983.816. Lo que cuesta es no multiplicar probabilidades sin comprobar independencia. Conecta con probabilidad por categoría y con distribuciones discretas.
 
-### B41-C27 — Reglas de elegibilidad y caducidad
+### B41-C17 — Reglas de elegibilidad y caducidad
 
 Se pregunta quién puede ganar y hasta cuándo puede cobrar. La elegibilidad define requisitos como edad, residencia o boleto válido. La caducidad fija un plazo para reclamar. La idea central es que estas reglas, aunque parecen administrativas, cambian el valor real del premio y la equidad del sistema. Un ejemplo de análisis: si los premios no reclamados vuelven al fondo, la regla de plazo afecta a cuánto se reparte. Lo que cuesta es no afirmar plazos reales: cada jurisdicción y cada fecha los fija. Conecta con destino de fondos y con auditoría.
 
-### B41-C28 — Costo administrativo y destino de fondos
+### B41-C18 — Costo administrativo y destino de fondos
 
 La pregunta es a dónde va cada unidad de dinero recaudada. La idea central es la descomposición: ventas igual a premios más costo administrativo más destino fijado por norma. Con un reparto ficticio del cincuenta por ciento a premios, un diez a operación y un cuarenta al destino social, cada boleto de una unidad devuelve en promedio cincuenta centésimas en premios. Estos porcentajes son inventados para el ejemplo. Lo que cuesta es leer las normas reales, porque la descomposición se expresa de formas diferentes y exige fuente primaria. Conecta con costo social y con transparencia.
 
-### B41-C29 — Diseño de sorteos físicos
+### B41-C19 — Diseño de sorteos físicos
 
 La clase pregunta cómo se diseña un sorteo con bolas, bombos o ruedas para que sea realmente uniforme. La idea central es que la uniformidad matemática es un ideal y la física real lo aproxima. Las bolas deben ser indistinguibles en peso y tamaño, el mezclado debe ser suficiente y el procedimiento debe ser público y verificable. Un ejemplo: pesar las bolas antes del sorteo y registrar el resultado. Lo que cuesta es no confundir una apariencia de azar con un mecanismo auditable. Conecta con sorteos uniformes y con auditoría.
 
-### B41-C30 — Diseño de sorteos digitales certificados
+### B41-C20 — Diseño de sorteos digitales certificados
 
 Se pregunta cómo se sortea con un generador de números aleatorios y cómo se certifica. La idea central es que un generador digital produce secuencias que deben ser impredecibles para quien juega y reproducibles para quien audita, dos exigencias que se concilian con una semilla bien gestionada y con registros. Un ejemplo: un sorteo con semilla registrada y comprometida antes de la venta. Lo que cuesta es distinguir un generador estadísticamente bueno de uno seguro. Conecta con sorteos físicos y con auditoría. Ninguna inteligencia artificial predice un sorteo genuinamente aleatorio.
 
-### B41-C31 — Controles de venta y emisión
+### B41-C21 — Controles de venta y emisión
 
 La pregunta es cómo se evita que se venda un boleto después del sorteo o que se emita uno falso. La idea central es el control de cierre: un instante a partir del cual no se aceptan ventas, y un registro con sello de tiempo de cada boleto emitido. Un ejemplo: cada boleto lleva un identificador único y se comprueba contra el registro central. Lo que cuesta es aceptar que el control debe ser anterior al sorteo y no posterior. Conecta con conciliación de boletos y con auditoría. Todo se estudia con datos sintéticos y sin conexión a sistemas reales.
 
-### B41-C32 — Conciliación de boletos
+### B41-C22 — Conciliación de boletos
 
 Aquí se pregunta cómo se comprueba que lo vendido, lo registrado y lo cobrado coinciden. La conciliación compara dos o más listas independientes y señala las diferencias. La idea central es que una diferencia no siempre es fraude: puede ser un error de captura o un retraso. Un ejemplo: si se registran diez millones de boletos vendidos y el fondo recibido corresponde a nueve millones novecientos noventa mil, hay diez mil boletos por explicar. Lo que cuesta es clasificar las diferencias y documentarlas. Conecta con controles de venta y con auditoría.
 
-### B41-C33 — Publicación de probabilidades
+### B41-C23 — Publicación de probabilidades
 
 La pregunta es qué probabilidades debe publicar una lotería y cómo. La idea central es que la información debe ser exacta, comparable y legible. Publicar para cada nivel la cantidad de combinaciones favorables y la probabilidad, en la forma «una entre N», es una práctica sensata. Un ejemplo: «una entre 13.983.816» para el nivel máximo del formato ficticio. Lo que cuesta es decidir qué simplificaciones son honestas. Conecta con probabilidad exacta, transparencia e impacto social.
 
-### B41-C34 — Auditoría de reglas históricas
+### B41-C24 — Auditoría de reglas históricas
 
 Se pregunta cómo se revisa si una regla pasada se cumplió y qué efecto tuvo. La idea central es reconstruir, con documentos primarios, qué decía la regla y qué datos hay de su aplicación. Un ejercicio: tomar un reglamento ficticio con su historial de versiones y comprobar que cada sorteo aplicó la versión vigente en su fecha. Lo que cuesta es la disciplina documental y no rellenar vacíos con memoria. Conecta con reglas históricas y con evaluación de cambios de formato.
 
-### B41-C35 — Evaluación de cambios de formato
+### B41-C25 — Evaluación de cambios de formato
 
 La pregunta es qué ocurre cuando se modifica el formato, por ejemplo al pasar de seis entre cuarenta y cinco a seis entre cuarenta y nueve. La idea central es comparar probabilidades, premios esperados y reparto antes y después. Con los números del bloque, el formato de cuarenta y nueve tiene 13.983.816 combinaciones y el de cuarenta y cinco tiene 8.145.060, es decir, el primero tiene unas 1,7 veces más combinaciones. Lo que cuesta es separar el efecto del formato del efecto del precio y del tamaño del premio. Conecta con probabilidad exacta y con reglas históricas.
 
-### B41-C36 — Impacto social y evaluación de equidad
+### B41-C26 — Impacto social y evaluación de equidad
 
 La clase pregunta quién gana y quién pierde con el diseño. La idea central es que una lotería puede ser matemáticamente correcta y aun así injusta en su efecto. La equidad se evalúa preguntando por la carga relativa sobre distintos grupos y por la calidad de la información que reciben. Un ejemplo de análisis: comparar el gasto como proporción del ingreso en hogares distintos con datos ficticios. Lo que cuesta es hacerlo sin moralizar y sin afirmar datos reales no verificados. Conecta con costo social, destino de fondos y transparencia, y cierra el bloque.
 

@@ -122,30 +122,30 @@ El mapa se lee de arriba abajo. Si hay un solo intento, es Bernoulli. Si cuentas
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
 | [B19-C01 — Bernoulli](B19-C01.md) | 📝 ficha (por desarrollar) | B18 |
-| [B19-C03 — Binomial](B19-C03.md) | 📝 ficha (por desarrollar) | B18 |
-| [B19-C05 — Geométrica](B19-C05.md) | 📝 ficha (por desarrollar) | B18 |
-| [B19-C07 — Binomial negativa](B19-C07.md) | 📝 ficha (por desarrollar) | B18 |
-| [B19-C09 — Hipergeométrica](B19-C09.md) | 📝 ficha (por desarrollar) | B18 |
-| [B19-C11 — Poisson](B19-C11.md) | 📝 ficha (por desarrollar) | B18 |
-| [B19-C13 — Multinomial](B19-C13.md) | 📝 ficha (por desarrollar) | B18 |
-| [B19-C15 — Uniforme discreta](B19-C15.md) | 📝 ficha (por desarrollar) | B18 |
-| [B19-C17 — Mezclas](B19-C17.md) | 📝 ficha (por desarrollar) | B18 |
-| [B19-C19 — Convoluciones](B19-C19.md) | 📝 ficha (por desarrollar) | B18 |
-| [B19-C21 — Indicadores y suma de Bernoulli](B19-C21.md) | 📝 ficha (por desarrollar) | B18 |
-| [B19-C22 — Binomial y ensayos heterogéneos](B19-C22.md) | 📝 ficha (por desarrollar) | B18 |
-| [B19-C23 — Poisson-binomial](B19-C23.md) | 📝 ficha (por desarrollar) | B18 |
-| [B19-C24 — Geométrica y ausencia de memoria](B19-C24.md) | 📝 ficha (por desarrollar) | B18 |
-| [B19-C25 — Hipergeométrica y poblaciones finitas](B19-C25.md) | 📝 ficha (por desarrollar) | B18 |
-| [B19-C26 — Hipergeométrica multivariante](B19-C26.md) | 📝 ficha (por desarrollar) | B18 |
-| [B19-C27 — Aproximaciones binomial-Poisson](B19-C27.md) | 📝 ficha (por desarrollar) | B18 |
-| [B19-C28 — Truncamiento y censura](B19-C28.md) | 📝 ficha (por desarrollar) | B18 |
-| [B19-C29 — Distribuciones con exceso de ceros](B19-C29.md) | 📝 ficha (por desarrollar) | B18 |
-| [B19-C30 — Distribución categórica](B19-C30.md) | 📝 ficha (por desarrollar) | B18 |
-| [B19-C31 — Distribución discreta empírica](B19-C31.md) | 📝 ficha (por desarrollar) | B18 |
-| [B19-C32 — Mezclas finitas](B19-C32.md) | 📝 ficha (por desarrollar) | B18 |
-| [B19-C33 — Distribución del número de aciertos](B19-C33.md) | 📝 ficha (por desarrollar) | B18 |
-| [B19-C34 — Cálculo exacto con recurrencias](B19-C34.md) | 📝 ficha (por desarrollar) | B18 |
-| [B19-C35 — Ajuste y comprobación de supuestos](B19-C35.md) | 📝 ficha (por desarrollar) | B18 |
+| [B19-C02 — Binomial](B19-C02.md) | 📝 ficha (por desarrollar) | B18 |
+| [B19-C03 — Geométrica](B19-C03.md) | 📝 ficha (por desarrollar) | B18 |
+| [B19-C04 — Binomial negativa](B19-C04.md) | 📝 ficha (por desarrollar) | B18 |
+| [B19-C05 — Hipergeométrica](B19-C05.md) | 📝 ficha (por desarrollar) | B18 |
+| [B19-C06 — Poisson](B19-C06.md) | 📝 ficha (por desarrollar) | B18 |
+| [B19-C07 — Multinomial](B19-C07.md) | 📝 ficha (por desarrollar) | B18 |
+| [B19-C08 — Uniforme discreta](B19-C08.md) | 📝 ficha (por desarrollar) | B18 |
+| [B19-C09 — Mezclas](B19-C09.md) | 📝 ficha (por desarrollar) | B18 |
+| [B19-C10 — Convoluciones](B19-C10.md) | 📝 ficha (por desarrollar) | B18 |
+| [B19-C11 — Indicadores y suma de Bernoulli](B19-C11.md) | 📝 ficha (por desarrollar) | B18 |
+| [B19-C12 — Binomial y ensayos heterogéneos](B19-C12.md) | 📝 ficha (por desarrollar) | B18 |
+| [B19-C13 — Poisson-binomial](B19-C13.md) | 📝 ficha (por desarrollar) | B18 |
+| [B19-C14 — Geométrica y ausencia de memoria](B19-C14.md) | 📝 ficha (por desarrollar) | B18 |
+| [B19-C15 — Hipergeométrica y poblaciones finitas](B19-C15.md) | 📝 ficha (por desarrollar) | B18 |
+| [B19-C16 — Hipergeométrica multivariante](B19-C16.md) | 📝 ficha (por desarrollar) | B18 |
+| [B19-C17 — Aproximaciones binomial-Poisson](B19-C17.md) | 📝 ficha (por desarrollar) | B18 |
+| [B19-C18 — Truncamiento y censura](B19-C18.md) | 📝 ficha (por desarrollar) | B18 |
+| [B19-C19 — Distribuciones con exceso de ceros](B19-C19.md) | 📝 ficha (por desarrollar) | B18 |
+| [B19-C20 — Distribución categórica](B19-C20.md) | 📝 ficha (por desarrollar) | B18 |
+| [B19-C21 — Distribución discreta empírica](B19-C21.md) | 📝 ficha (por desarrollar) | B18 |
+| [B19-C22 — Mezclas finitas](B19-C22.md) | 📝 ficha (por desarrollar) | B18 |
+| [B19-C23 — Distribución del número de aciertos](B19-C23.md) | 📝 ficha (por desarrollar) | B18 |
+| [B19-C24 — Cálculo exacto con recurrencias](B19-C24.md) | 📝 ficha (por desarrollar) | B18 |
+| [B19-C25 — Ajuste y comprobación de supuestos](B19-C25.md) | 📝 ficha (por desarrollar) | B18 |
 <!-- clases:fin -->
 
 ## Clase por clase
@@ -156,99 +156,99 @@ Cada descripción responde a la pregunta que plantea la clase, su idea central, 
 
 La pregunta es cómo se describe un único intento con dos resultados posibles. La idea central es la variable de Bernoulli: vale 1 si hay éxito y 0 si no, y el parámetro p es la probabilidad de éxito. Su media es p y su varianza es p(1−p). Un ejemplo es lanzar una moneda y llamar éxito a la cara. Con p = 0,5 la media es 0,5 y la varianza 0,25. Lo que más cuesta es aceptar que «éxito» es solo una etiqueta: puede ser que una pieza salga defectuosa. También cuesta ver que esta variable tan pequeña es el ladrillo con el que se construyen casi todas las demás. Conecta con la binomial, que suma Bernoullis, y con la suma de indicadores del final del bloque.
 
-### B19-C03 — Binomial
+### B19-C02 — Binomial
 
 La pregunta es cuántos éxitos se obtienen en n intentos. La idea central es que, si los intentos son independientes y todos tienen la misma probabilidad p, la probabilidad de exactamente k éxitos es $\binom{n}{k}p^k(1-p)^{n-k}$. El combinatorio cuenta de cuántas maneras se reparten los k éxitos entre los n intentos. Un ejemplo es diez piezas con probabilidad 0,3 de defecto cada una. La media es np y la varianza es np(1−p). Lo que cuesta es comprobar los dos supuestos, independencia y probabilidad constante, porque la fórmula funciona aunque no se cumplan y da un resultado equivocado. Conecta con Bernoulli, con la hipergeométrica y con la aproximación de Poisson.
 
-### B19-C05 — Geométrica
+### B19-C03 — Geométrica
 
 La pregunta es cuántos intentos hacen falta hasta el primer éxito. La idea central es que fallar k−1 veces seguidas y acertar a la k-ésima tiene probabilidad $(1-p)^{k-1}p$. La media es 1/p. Un ejemplo es tirar un dado hasta ver un seis: con p = 1/6 se esperan seis tiradas en promedio. Lo que cuesta es la convención, porque algunos textos cuentan los fallos y otros los intentos, y las fórmulas cambian en uno. También cuesta aceptar que la media sea 6 y que aun así sea corriente tardar más. Conecta con la binomial negativa, que generaliza a varios éxitos, y con la clase de ausencia de memoria.
 
-### B19-C07 — Binomial negativa
+### B19-C04 — Binomial negativa
 
 La pregunta es cuántos intentos hacen falta hasta conseguir r éxitos. La idea central es que el último intento debe ser un éxito y que, antes, deben repartirse r−1 éxitos entre los intentos anteriores. La probabilidad de necesitar exactamente t intentos es $\binom{t-1}{r-1}p^r(1-p)^{t-r}$. Un ejemplo es lanzar una moneda hasta tener tres caras: con p = 0,5, necesitar seis lanzamientos tiene probabilidad 0,156. Cuesta distinguirla de la binomial, porque ahora lo fijo es el número de éxitos y lo aleatorio es el número de intentos. Conecta con la geométrica, que es el caso r = 1, y con la binomial por la relación entre «contar éxitos» y «contar intentos».
 
-### B19-C09 — Hipergeométrica
+### B19-C05 — Hipergeométrica
 
 La pregunta es cuántos elementos de un tipo salen cuando se extrae una muestra sin devolverla de una población finita. La idea central es contar casos: elegir k del tipo buscado entre K, y n−k del resto entre N−K, dividido por todas las muestras posibles. Un ejemplo es un lote de 20 piezas con 4 defectuosas, del que se toman 5 al azar. Lo que cuesta es entender por qué ya no es binomial: cada extracción cambia la composición de lo que queda. Conecta con la binomial como límite cuando la población es muy grande, y con las clases de poblaciones finitas y de hipergeométrica multivariante.
 
-### B19-C11 — Poisson
+### B19-C06 — Poisson
 
 La pregunta es cuántos sucesos ocurren en un intervalo cuando llegan al azar y a un ritmo medio constante. La idea central es que, con tasa media λ (lambda), la probabilidad de observar k sucesos es $e^{-\lambda}\lambda^k/k!$. Un ejemplo son las llamadas a una centralita ficticia, con media de tres por minuto. La media y la varianza valen ambas λ, rasgo que se usa para sospechar de los datos. Lo que cuesta es entender la hipótesis implícita: sucesos independientes, sin agrupación, con tasa estable. Conecta con la binomial mediante la aproximación para sucesos raros y con el truncamiento y el exceso de ceros.
 
-### B19-C13 — Multinomial
+### B19-C07 — Multinomial
 
 La pregunta es cómo se reparten n intentos entre varias categorías, no solo dos. La idea central es una generalización natural de la binomial: la probabilidad de un reparto concreto $(n_1,\dots,n_m)$ es $\frac{n!}{n_1!\cdots n_m!}p_1^{n_1}\cdots p_m^{n_m}$. Un ejemplo es lanzar un dado seis veces y pedir que salga cada cara una vez, que ocurre con probabilidad 0,0154. Cuesta ver que las categorías no son independientes entre sí: si una sube, las demás deben bajar, porque el total es fijo. Conecta con la binomial como caso de dos categorías, con la categórica y con la hipergeométrica multivariante.
 
-### B19-C15 — Uniforme discreta
+### B19-C08 — Uniforme discreta
 
 La pregunta es cómo se modela una situación en la que todos los valores posibles son igual de probables. La idea central es que, con m valores, cada uno pesa 1/m. Un dado justo es el ejemplo de manual. La media es el punto medio de los valores extremos, y la varianza crece con el cuadrado del número de valores. Lo que cuesta es la tentación de usarla por defecto cuando no se sabe nada: decir «no sé» no equivale a decir «todos son igual de probables», y confundir ambas cosas lleva a modelos engañosos. Conecta con la distribución categórica y con los generadores de números aleatorios.
 
-### B19-C17 — Mezclas
+### B19-C09 — Mezclas
 
 La pregunta es qué distribución sigue una variable cuando la población está formada por subgrupos con comportamientos distintos. La idea central es la ley de la probabilidad total: se pondera cada subgrupo por su peso. Un ejemplo es una población donde el 70 % tiene probabilidad de éxito 0,2 y el 30 % tiene 0,8; la probabilidad global de éxito es 0,38. Lo que cuesta es notar que la mezcla no es una binomial con p = 0,38, aunque la media coincida. La mezcla es más dispersa porque guarda la heterogeneidad. Conecta con la clase de mezclas finitas, con el exceso de ceros y con el ajuste de supuestos.
 
-### B19-C19 — Convoluciones
+### B19-C10 — Convoluciones
 
 La pregunta es cómo se obtiene la distribución de una suma de variables independientes. La idea central es que la probabilidad de que la suma valga s se obtiene sumando todos los pares de valores que dan s. Un ejemplo es la suma de dos dados: hay un modo de sacar 2, seis modos de sacar 7 y un modo de sacar 12. Cuesta el cálculo, que se hace pesado a mano, y por eso se aprende a organizarlo con tablas y con código. Conecta con la binomial, que es la convolución de Bernoullis, con la suma de Poissons y con el cálculo exacto mediante recurrencias.
 
-### B19-C21 — Indicadores y suma de Bernoulli
+### B19-C11 — Indicadores y suma de Bernoulli
 
 La pregunta es cómo calcular la media de un conteo sin conocer toda su distribución. La idea central es escribir el conteo como suma de indicadores, variables que valen 1 o 0, y usar que la esperanza de una suma es la suma de las esperanzas, aunque los indicadores no sean independientes. Un ejemplo es el número esperado de coincidencias al repartir cartas numeradas. Lo que cuesta es distinguir lo que sí requiere independencia, como la varianza, de lo que no la requiere, como la media. Conecta con la binomial, con la hipergeométrica y con la Poisson-binomial.
 
-### B19-C22 — Binomial y ensayos heterogéneos
+### B19-C12 — Binomial y ensayos heterogéneos
 
 La pregunta es qué ocurre con el número de éxitos cuando cada intento tiene su propia probabilidad. La idea central es que la media sigue siendo la suma de las probabilidades, pero la varianza es menor que la de una binomial con la misma media, porque la variabilidad entre probabilidades «ayuda» a que el total se concentre. Un ejemplo son tres intentos con probabilidades 0,1, 0,5 y 0,9. Cuesta aceptar que usar la probabilidad media sobrestime la dispersión. Conecta con la clase de Poisson-binomial y con las mezclas.
 
-### B19-C23 — Poisson-binomial
+### B19-C13 — Poisson-binomial
 
 La pregunta es cuál es la distribución exacta de un número de éxitos con probabilidades distintas. La idea central es que se calcula con una recurrencia sencilla: se incorpora un intento a la vez y se actualizan las probabilidades de cada total. Con probabilidades 0,1, 0,5 y 0,9 resultan 0,045, 0,455, 0,455 y 0,045 para 0, 1, 2 y 3 éxitos. Cuesta el cálculo cuando n es grande, y por eso se estudian aproximaciones. Conecta con la binomial como caso particular, con la suma de indicadores y con la clase de recurrencias.
 
-### B19-C24 — Geométrica y ausencia de memoria
+### B19-C14 — Geométrica y ausencia de memoria
 
 La pregunta es si el pasado de una espera cambia lo que queda por esperar. La idea central es que la geométrica no tiene memoria: dado que llevas cuatro fallos, la probabilidad de esperar seis intentos más es la misma que al principio. Un ejemplo es el dado: haber tardado ya mucho en ver un seis no lo vuelve más probable. Cuesta porque choca con la intuición de la «ley de compensación». Conecta con la geométrica, con los procesos que se verán más adelante y con los errores de razonamiento ante secuencias aleatorias.
 
-### B19-C25 — Hipergeométrica y poblaciones finitas
+### B19-C15 — Hipergeométrica y poblaciones finitas
 
 La pregunta es cuándo el hecho de no devolver importa de verdad. La idea central es el factor de corrección: si la muestra es una fracción pequeña de la población, la hipergeométrica se parece a la binomial; si es una fracción grande, la varianza real es menor que la binomial. Un ejemplo es tomar 5 de 20 piezas frente a 5 de 20.000. Cuesta decidir cuándo se puede ignorar la diferencia. Conecta con la hipergeométrica, la binomial y la idea de muestreo con y sin reposición.
 
-### B19-C26 — Hipergeométrica multivariante
+### B19-C16 — Hipergeométrica multivariante
 
 La pregunta es cómo se reparten las categorías en una muestra sin reposición cuando hay más de dos tipos. La idea central es contar casos por categoría y dividir entre todas las muestras posibles. Un ejemplo es una urna con bolas de tres colores de la que se extraen varias a la vez. Cuesta el manejo de los combinatorios, que se multiplican. Conecta con la multinomial, que es su versión con reposición, y con la hipergeométrica simple.
 
-### B19-C27 — Aproximaciones binomial-Poisson
+### B19-C17 — Aproximaciones binomial-Poisson
 
 La pregunta es cuándo una binomial se puede sustituir por una Poisson. La idea central es que, con n grande y p pequeña, la binomial se parece a una Poisson con λ = np. Un ejemplo es 200 intentos con p = 0,01: la probabilidad exacta de 2 éxitos es 0,2720 y la aproximada, 0,2707. Cuesta cuantificar el error y decidir cuándo la aproximación es aceptable. Conecta con la binomial, con Poisson y con los bloques posteriores sobre límites.
 
-### B19-C28 — Truncamiento y censura
+### B19-C18 — Truncamiento y censura
 
 La pregunta es qué hacer cuando los datos observados no incluyen todo el rango. La idea central es distinguir dos casos: truncar es no ver ciertos valores, y censurar es ver que están en un tramo sin saber el valor exacto. Un ejemplo es registrar solo los días con al menos una llamada. Cuesta no confundir ambos casos y recordar que hay que renormalizar las probabilidades. Conecta con Poisson, con el exceso de ceros y con el ajuste de supuestos.
 
-### B19-C29 — Distribuciones con exceso de ceros
+### B19-C19 — Distribuciones con exceso de ceros
 
 La pregunta es qué pasa cuando hay muchos más ceros de los que el modelo clásico espera. La idea central es mezclar un componente que siempre da cero con otro que sigue una distribución habitual. Un ejemplo es una mezcla con 30 % de ceros «estructurales» y una Poisson de media 2: la probabilidad total de cero sube de 0,135 a 0,395. Cuesta distinguir los ceros estructurales de los casuales. Conecta con las mezclas, con Poisson y con el truncamiento.
 
-### B19-C30 — Distribución categórica
+### B19-C20 — Distribución categórica
 
 La pregunta es cómo se describe un único resultado con varias categorías. La idea central es una lista de probabilidades que suman uno, una por categoría. Es la generalización de Bernoulli a más de dos resultados. Un ejemplo es el color de una bola extraída de una urna con tres colores. Cuesta la notación, porque se puede describir con un vector. Conecta con la multinomial, con la uniforme discreta y con la distribución empírica.
 
-### B19-C31 — Distribución discreta empírica
+### B19-C21 — Distribución discreta empírica
 
 La pregunta es cómo se construye una distribución a partir de datos, sin suponer una fórmula. La idea central es asignar a cada valor su frecuencia relativa observada. Un ejemplo es registrar 50 tiradas de un dado y calcular la proporción de cada cara. Cuesta aceptar que, con pocos datos, la empírica es ruidosa y difiere de la teórica por puro azar. Conecta con la categórica, con el ajuste de supuestos y con la simulación.
 
-### B19-C32 — Mezclas finitas
+### B19-C22 — Mezclas finitas
 
 La pregunta es cómo se modela una población formada por un número pequeño de subgrupos conocidos. La idea central es combinar las distribuciones de cada subgrupo con sus pesos. La media global es la media ponderada, pero la varianza incluye un término extra que mide cuánto difieren los subgrupos. Un ejemplo es combinar dos distribuciones binomiales con parámetros distintos. Cuesta reconocer los subgrupos cuando no se observan directamente. Conecta con las mezclas, con la binomial heterogénea y con el ajuste.
 
-### B19-C33 — Distribución del número de aciertos
+### B19-C23 — Distribución del número de aciertos
 
 La pregunta es cómo se obtiene y se interpreta la distribución del total de aciertos en un conjunto de intentos, cuando no son todos iguales. La idea central es unir lo visto: suma de indicadores, convolución y recurrencia. Un ejemplo es un cuestionario de preguntas con distinta dificultad. Cuesta mantener ordenados los supuestos de independencia. Conecta con la Poisson-binomial, la convolución y las recurrencias.
 
-### B19-C34 — Cálculo exacto con recurrencias
+### B19-C24 — Cálculo exacto con recurrencias
 
 La pregunta es cómo calcular una distribución exacta sin fórmulas cerradas ni miles de sumas. La idea central es construir la distribución paso a paso, aprovechando que cada paso depende del anterior. Un ejemplo es calcular las probabilidades de la binomial con la relación entre términos consecutivos. Cuesta cuidar los errores numéricos cuando los números son muy pequeños. Conecta con la convolución, la Poisson-binomial y el uso de Python.
 
-### B19-C35 — Ajuste y comprobación de supuestos
+### B19-C25 — Ajuste y comprobación de supuestos
 
 La pregunta es cómo saber si un modelo discreto describe bien unos datos. La idea central es comparar las frecuencias observadas con las esperadas y mirar si la diferencia es compatible con el azar. Un ejemplo es contrastar si los conteos de llamadas por minuto se parecen a una Poisson. Cuesta resistir la tentación de forzar el modelo, y recordar que un buen ajuste no demuestra que el mecanismo sea el supuesto. Conecta con la distribución empírica, la dispersión de Poisson y los bloques de inferencia.
 

@@ -116,7 +116,7 @@ La segunda figura muestra el recorrido completo de un evento como una tubería d
 
 Léela de izquierda a derecha. En la fuente, el partido emite eventos y a veces los corrige. En el transporte, la red los retrasa, los pierde o los desordena. En la validación se descartan los duplicados y los mensajes mal formados. En el orden se decide qué hacer con lo que llegó fuera de turno. En las ventanas y el estado se acumulan los eventos para construir el estado del partido. Y en el consumo alguien usa ese estado, ya sea un panel, un modelo o un archivo de análisis. Las clases del bloque recorren esas seis etapas.
 
-Un último comentario sobre el mapa. Los números de las clases no son consecutivos: la primera fase usa números impares (C01, C03 y así hasta C19) y la segunda usa C21 a C34. Es un detalle de la numeración heredada del programa. Lo que manda es la secuencia de estudio que aparece en la tabla de clases, no el número del identificador.
+Las clases se numeran de forma consecutiva, de C01 a C24, en el mismo orden en que se estudian.
 
 ## Las clases
 
@@ -124,29 +124,29 @@ Un último comentario sobre el mapa. Los números de las clases no son consecuti
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
 | [B58-C01 — Flujos de eventos](B58-C01.md) | 📝 ficha (por desarrollar) | B26, B56, B72 |
-| [B58-C03 — Latencia](B58-C03.md) | 📝 ficha (por desarrollar) | B26, B56, B72 |
-| [B58-C05 — Orden temporal](B58-C05.md) | 📝 ficha (por desarrollar) | B26, B56, B72 |
-| [B58-C07 — Datos tardíos](B58-C07.md) | 📝 ficha (por desarrollar) | B26, B56, B72 |
-| [B58-C09 — Estado del partido](B58-C09.md) | 📝 ficha (por desarrollar) | B26, B56, B72 |
-| [B58-C11 — Ventanas](B58-C11.md) | 📝 ficha (por desarrollar) | B26, B56, B72 |
-| [B58-C13 — Deriva](B58-C13.md) | 📝 ficha (por desarrollar) | B26, B56, B72 |
-| [B58-C15 — Observabilidad](B58-C15.md) | 📝 ficha (por desarrollar) | B26, B56, B72 |
-| [B58-C17 — Integridad de feed](B58-C17.md) | 📝 ficha (por desarrollar) | B26, B56, B72 |
-| [B58-C19 — Validación sin futuro](B58-C19.md) | 📝 ficha (por desarrollar) | B26, B56, B72 |
-| [B58-C21 — Tiempo de evento y tiempo de procesamiento](B58-C21.md) | 📝 ficha (por desarrollar) | B26, B56, B72 |
-| [B58-C22 — Orden causal y relojes](B58-C22.md) | 📝 ficha (por desarrollar) | B26, B56, B72 |
-| [B58-C23 — Watermarks](B58-C23.md) | 📝 ficha (por desarrollar) | B26, B56, B72 |
-| [B58-C24 — Ventanas temporales](B58-C24.md) | 📝 ficha (por desarrollar) | B26, B56, B72 |
-| [B58-C25 — Eventos duplicados e idempotencia](B58-C25.md) | 📝 ficha (por desarrollar) | B26, B56, B72 |
-| [B58-C26 — Correcciones y retractaciones](B58-C26.md) | 📝 ficha (por desarrollar) | B26, B56, B72 |
-| [B58-C27 — Contratos de feeds](B58-C27.md) | 📝 ficha (por desarrollar) | B26, B56, B72 |
-| [B58-C28 — Simulación de latencia](B58-C28.md) | 📝 ficha (por desarrollar) | B26, B56, B72 |
-| [B58-C29 — Pérdida de eventos y recuperación](B58-C29.md) | 📝 ficha (por desarrollar) | B26, B56, B72 |
-| [B58-C30 — Consistencia de estado](B58-C30.md) | 📝 ficha (por desarrollar) | B26, B56, B72 |
-| [B58-C31 — Procesamiento por lotes frente a streaming](B58-C31.md) | 📝 ficha (por desarrollar) | B26, B56, B72 |
-| [B58-C32 — Evaluación sin información futura](B58-C32.md) | 📝 ficha (por desarrollar) | B26, B56, B72 |
-| [B58-C33 — Observabilidad y alertas](B58-C33.md) | 📝 ficha (por desarrollar) | B26, B56, B72 |
-| [B58-C34 — Protección de datos de participantes](B58-C34.md) | 📝 ficha (por desarrollar) | B26, B56, B72 |
+| [B58-C02 — Latencia](B58-C02.md) | 📝 ficha (por desarrollar) | B26, B56, B72 |
+| [B58-C03 — Orden temporal](B58-C03.md) | 📝 ficha (por desarrollar) | B26, B56, B72 |
+| [B58-C04 — Datos tardíos](B58-C04.md) | 📝 ficha (por desarrollar) | B26, B56, B72 |
+| [B58-C05 — Estado del partido](B58-C05.md) | 📝 ficha (por desarrollar) | B26, B56, B72 |
+| [B58-C06 — Ventanas](B58-C06.md) | 📝 ficha (por desarrollar) | B26, B56, B72 |
+| [B58-C07 — Deriva](B58-C07.md) | 📝 ficha (por desarrollar) | B26, B56, B72 |
+| [B58-C08 — Observabilidad](B58-C08.md) | 📝 ficha (por desarrollar) | B26, B56, B72 |
+| [B58-C09 — Integridad de feed](B58-C09.md) | 📝 ficha (por desarrollar) | B26, B56, B72 |
+| [B58-C10 — Validación sin futuro](B58-C10.md) | 📝 ficha (por desarrollar) | B26, B56, B72 |
+| [B58-C11 — Tiempo de evento y tiempo de procesamiento](B58-C11.md) | 📝 ficha (por desarrollar) | B26, B56, B72 |
+| [B58-C12 — Orden causal y relojes](B58-C12.md) | 📝 ficha (por desarrollar) | B26, B56, B72 |
+| [B58-C13 — Watermarks](B58-C13.md) | 📝 ficha (por desarrollar) | B26, B56, B72 |
+| [B58-C14 — Ventanas temporales](B58-C14.md) | 📝 ficha (por desarrollar) | B26, B56, B72 |
+| [B58-C15 — Eventos duplicados e idempotencia](B58-C15.md) | 📝 ficha (por desarrollar) | B26, B56, B72 |
+| [B58-C16 — Correcciones y retractaciones](B58-C16.md) | 📝 ficha (por desarrollar) | B26, B56, B72 |
+| [B58-C17 — Contratos de feeds](B58-C17.md) | 📝 ficha (por desarrollar) | B26, B56, B72 |
+| [B58-C18 — Simulación de latencia](B58-C18.md) | 📝 ficha (por desarrollar) | B26, B56, B72 |
+| [B58-C19 — Pérdida de eventos y recuperación](B58-C19.md) | 📝 ficha (por desarrollar) | B26, B56, B72 |
+| [B58-C20 — Consistencia de estado](B58-C20.md) | 📝 ficha (por desarrollar) | B26, B56, B72 |
+| [B58-C21 — Procesamiento por lotes frente a streaming](B58-C21.md) | 📝 ficha (por desarrollar) | B26, B56, B72 |
+| [B58-C22 — Evaluación sin información futura](B58-C22.md) | 📝 ficha (por desarrollar) | B26, B56, B72 |
+| [B58-C23 — Observabilidad y alertas](B58-C23.md) | 📝 ficha (por desarrollar) | B26, B56, B72 |
+| [B58-C24 — Protección de datos de participantes](B58-C24.md) | 📝 ficha (por desarrollar) | B26, B56, B72 |
 <!-- clases:fin -->
 
 ## Clase por clase
@@ -159,139 +159,139 @@ La pregunta es qué es exactamente un flujo de eventos y en qué se diferencia d
 
 Un ejemplo breve: el marcador de un partido se puede ver como el resultado de sumar todos los eventos de gol recibidos hasta ahora. Lo que suele costar es abandonar la costumbre de pensar en datos «completos». Aquí lo completo no existe hasta que el partido termina, y a veces ni siquiera entonces. La clase conecta con casi todas las demás, porque define el objeto de estudio, y con B26 por la idea de proceso que evoluciona.
 
-### B58-C03 — Latencia
+### B58-C02 — Latencia
 
 La pregunta es cuánto tarda un evento en llegar desde que ocurre hasta que lo puedes usar. La latencia es ese retraso. La idea central es que no es un número fijo, sino una distribución: unos eventos llegan muy rápido y otros mucho más tarde, y lo que importa suele ser la cola, es decir, los casos lentos.
 
 Un ejemplo: si el retraso típico es de 80 milisegundos pero uno de cada cien eventos tarda más de 300, el promedio engaña. Cuesta aceptar que el promedio no describe la experiencia real y que hay que mirar percentiles. La clase se conecta con la simulación de latencia, con los datos tardíos y con la observabilidad, porque medir la latencia es lo primero que se hace para vigilar un feed.
 
-### B58-C05 — Orden temporal
+### B58-C03 — Orden temporal
 
 La pregunta es en qué orden ocurrieron las cosas y en qué orden las vamos viendo. No siempre coinciden. La red puede entregar un evento posterior antes que uno anterior. La idea central es que el orden de llegada y el orden de ocurrencia son dos órdenes distintos, y que para analizar hay que decidir cuál se usa.
 
 Ejemplo: llega primero «gol, minuto 61» y después «tiro a puerta, minuto 60». Si se procesan en orden de llegada, parece que el gol fue antes. Lo difícil es que a simple vista todo parece correcto. La clase prepara el terreno para el tiempo de evento, los relojes y las marcas de agua, y se apoya en la clase de flujos.
 
-### B58-C07 — Datos tardíos
+### B58-C04 — Datos tardíos
 
 La pregunta es qué hacemos con un evento que llega después de que ya cerramos la cuenta de su periodo. Es un dato tardío: ocurrió a su hora, pero se retrasó. La idea central es que no existe una respuesta universal; hay que decidir hasta cuándo se espera y qué se hace con lo que llega después.
 
 Ejemplo: contamos las faltas del minuto 58 a las 59 y a las 60 ya publicamos el total, pero a las 75 llega una falta del minuto 58. ¿Se actualiza el total, se descarta o se guarda aparte? Lo que cuesta es que cada opción tiene un precio: esperar más da datos más completos pero más lentos. La clase conecta con latencia, con marcas de agua y con correcciones.
 
-### B58-C09 — Estado del partido
+### B58-C05 — Estado del partido
 
 La pregunta es cómo se resume en cada instante lo que sabemos del partido. El estado es la foto actual: marcador, minuto, tarjetas, quién tiene el balón. La idea central es que el estado se construye aplicando los eventos uno a uno, y por tanto depende del orden y de que no falte ninguno.
 
 Ejemplo: si se pierde el evento «expulsión», el estado dirá que hay once jugadores donde hay diez, y todo lo que se calcule después estará sesgado. Lo que cuesta es entender que un error pequeño al principio se arrastra hasta el final. La clase se relaciona con duplicados, con pérdidas de eventos y con consistencia de estado.
 
-### B58-C11 — Ventanas
+### B58-C06 — Ventanas
 
 La pregunta es cómo se resumen los eventos de un flujo infinito. Como no se puede esperar al final, se cortan en trozos de tiempo llamados ventanas. La idea central es que una ventana agrupa los eventos de un intervalo, por ejemplo cada minuto, y de cada grupo se calcula una cifra: un conteo, un promedio.
 
 Ejemplo: «remates por minuto» agrupa los remates en ventanas de un minuto. Lo que cuesta es decidir qué pasa en los bordes y qué reloj define a qué ventana pertenece un evento. La clase abre el camino a la clase de ventanas temporales y a la de marcas de agua.
 
-### B58-C13 — Deriva
+### B58-C07 — Deriva
 
 La pregunta es qué pasa cuando el comportamiento del flujo cambia con el tiempo. La deriva es ese cambio gradual o brusco: la forma de los datos, su frecuencia o su significado ya no son los de antes. La idea central es que algo que funcionaba puede dejar de funcionar sin que nada se rompa de forma visible.
 
 Ejemplo: el proveedor empieza a enviar el minuto en otro formato, o la frecuencia de eventos baja a la mitad porque cambió la cobertura. Cuesta porque el sistema sigue «funcionando» y los resultados se degradan en silencio. La clase se conecta con observabilidad y con contratos de feeds.
 
-### B58-C15 — Observabilidad
+### B58-C08 — Observabilidad
 
 La pregunta es cómo saber, desde fuera, qué está pasando dentro de un sistema que procesa eventos. Observabilidad es la capacidad de responder preguntas sobre el estado interno a partir de lo que el sistema deja ver: métricas, registros y trazas. La idea central es que hay que decidir de antemano qué se mide, porque después ya no se puede recuperar.
 
 Ejemplo: medir cuántos eventos entran por minuto, cuántos se rechazan y cuánto tardan. Cuesta distinguir entre «no hay datos porque no pasa nada» y «no hay datos porque algo falló». La clase conecta con deriva, con alertas y con integridad de feed.
 
-### B58-C17 — Integridad de feed
+### B58-C09 — Integridad de feed
 
 La pregunta es cómo comprobar que lo que recibimos es completo, coherente y no fue alterado. Un feed es el canal por el que llegan los eventos. La idea central es que se puede verificar con reglas simples: números de secuencia sin huecos, campos obligatorios presentes, valores dentro de rangos posibles.
 
 Ejemplo: si los números de secuencia llegan 1, 2, 3, 5, falta el 4. Lo que cuesta es decidir qué hacer ante una anomalía: esperar, pedir reenvío o seguir marcando el dato como dudoso. La clase conecta con contratos, con pérdidas de eventos y con consistencia.
 
-### B58-C19 — Validación sin futuro
+### B58-C10 — Validación sin futuro
 
 La pregunta es cómo evaluar un método sin hacer trampa con información que, en el momento real, aún no existía. La idea central es que en cada instante de la prueba solo se puede usar lo que ya había llegado, no lo que ocurrió después.
 
 Ejemplo: un modelo parece acertar mucho porque, sin darse cuenta, usó el resultado final del partido para decidir en el minuto 20. Cuesta porque la fuga de información es silenciosa: el código corre sin errores y el resultado es demasiado bueno para ser cierto. La clase conecta con evaluación sin información futura y con tiempo de evento frente a tiempo de procesamiento.
 
-### B58-C21 — Tiempo de evento y tiempo de procesamiento
+### B58-C11 — Tiempo de evento y tiempo de procesamiento
 
 La pregunta es cuál de los dos relojes debe mandar. El tiempo de evento es cuándo ocurrió el hecho. El tiempo de procesamiento es cuándo nuestro sistema lo trata. La idea central es que casi siempre el análisis serio se hace por tiempo de evento, porque es el que no depende de nuestra red ni de nuestras averías.
 
 Ejemplo: seis eventos que ocurrieron en el mismo minuto llegan repartidos en tres minutos distintos; por tiempo de procesamiento parecen tres periodos, por tiempo de evento son uno. Cuesta aceptar que el sistema no sabe cuándo está completo un periodo. La clase conecta con orden temporal, ventanas y marcas de agua.
 
-### B58-C22 — Orden causal y relojes
+### B58-C12 — Orden causal y relojes
 
 La pregunta es cómo ordenar eventos de fuentes distintas cuando sus relojes no coinciden. Dos relojes rara vez marcan exactamente lo mismo. La idea central es que a veces importa más el orden causal, quién pudo influir en quién, que la hora exacta.
 
 Ejemplo: el sensor de la portería y la cámara dicen cosas con tres segundos de diferencia de reloj; no podemos concluir quién fue primero solo por la hora. Cuesta porque la intuición dice que «la hora manda». La clase se apoya en tiempo de evento y se relaciona con integridad y consistencia.
 
-### B58-C23 — Watermarks
+### B58-C13 — Watermarks
 
 La pregunta es cómo decidir que ya esperamos suficiente por los eventos retrasados. Una marca de agua es una estimación de hasta qué instante del tiempo de evento ya deberíamos haber recibido todo. La idea central es que se calcula como el mayor tiempo de evento visto menos una tolerancia.
 
 Ejemplo: con tolerancia de 10 segundos y el evento más reciente en el segundo 70, la marca está en el 60; lo que llegue con tiempo anterior a 60 se considera tardío. Cuesta elegir la tolerancia: poca produce muchos descartes, mucha produce lentitud. La clase conecta con datos tardíos y ventanas temporales.
 
-### B58-C24 — Ventanas temporales
+### B58-C14 — Ventanas temporales
 
 La pregunta es qué tipos de ventana existen y cuál conviene. Hay ventanas fijas que no se solapan, ventanas deslizantes que se solapan y ventanas de sesión que se cierran tras un periodo de silencio. La idea central es que la forma de la ventana cambia la respuesta.
 
 Ejemplo: «remates en los últimos cinco minutos», recalculado cada minuto, es una ventana deslizante. Cuesta elegir el tamaño y el paso, y entender cuándo una ventana se considera cerrada. La clase profundiza en ventanas y se apoya en las marcas de agua.
 
-### B58-C25 — Eventos duplicados e idempotencia
+### B58-C15 — Eventos duplicados e idempotencia
 
 La pregunta es qué pasa si el mismo evento llega dos veces. La idempotencia es la propiedad de una operación que, aplicada varias veces, deja el mismo resultado que aplicada una sola. La idea central es identificar cada evento con una clave única y diseñar el procesamiento para que repetir no cambie nada.
 
 Ejemplo: con tres mensajes de gol iguales, un contador ingenuo suma tres y uno idempotente suma uno. Cuesta porque los duplicados son normales cuando hay reintentos. La clase conecta con pérdidas y recuperación, y con correcciones.
 
-### B58-C26 — Correcciones y retractaciones
+### B58-C16 — Correcciones y retractaciones
 
 La pregunta es cómo se trata un evento que la fuente reconoce como erróneo. Una corrección reemplaza un dato; una retractación lo anula. La idea central es que el historial no se borra: se registran las versiones, para poder reconstruir qué se sabía en cada momento.
 
 Ejemplo: un gol adjudicado se anula tras una revisión; hay que quitarlo del marcador sin perder la huella de que existió. Cuesta distinguir entre «el dato cambió» y «el hecho cambió». La clase conecta con estado del partido, validación sin futuro y consistencia.
 
-### B58-C27 — Contratos de feeds
+### B58-C17 — Contratos de feeds
 
 La pregunta es qué se acuerda con quien envía los datos. Un contrato de feed es la descripción escrita de qué campos hay, qué significan, en qué unidades vienen y qué garantías se ofrecen. La idea central es que sin contrato cada cambio es una sorpresa.
 
 Ejemplo: el contrato dice que el campo del minuto es un entero entre 0 y 130; si llega «45+2», se rechaza o se gestiona de forma explícita. Cuesta mantener el contrato al día. La clase conecta con integridad, deriva y protección de datos.
 
-### B58-C28 — Simulación de latencia
+### B58-C18 — Simulación de latencia
 
 La pregunta es cómo probar un sistema sin esperar a que ocurran los problemas reales. Se simulan retrasos con una distribución elegida y se observa qué le pasa al sistema. La idea central es que la simulación permite repetir, comparar y llegar a casos extremos que rara vez ocurren.
 
 Ejemplo: generar diez mil retrasos con una distribución de cola larga y contar cuántos superan 200 milisegundos. Cuesta que una simulación mal elegida da una falsa tranquilidad. La clase se apoya en latencia y conecta con B26 por el uso de distribuciones.
 
-### B58-C29 — Pérdida de eventos y recuperación
+### B58-C19 — Pérdida de eventos y recuperación
 
 La pregunta es qué hacer cuando se pierden eventos o cae una conexión. La idea central es detectar el hueco, pedir de nuevo lo que falta y reconstruir el estado sin duplicar ni saltarse nada.
 
 Ejemplo: tras una caída de treinta segundos, se reconecta y se pide lo que va desde el último número de secuencia recibido. Cuesta saber qué se perdió cuando no hay secuencia. La clase conecta con integridad de feed, con idempotencia y con consistencia de estado.
 
-### B58-C30 — Consistencia de estado
+### B58-C20 — Consistencia de estado
 
 La pregunta es cómo asegurar que dos copias del estado del partido digan lo mismo. La idea central es que, si se aplican los mismos eventos en el mismo orden con reglas deterministas, se obtiene el mismo estado, y que cuando eso falla hay que detectarlo.
 
 Ejemplo: dos servidores calculan el marcador y uno de ellos tiene un evento de menos; el marcador difiere hasta que se reconcilia. Cuesta porque la diferencia puede ser transitoria o permanente. La clase conecta con estado del partido, correcciones y recuperación.
 
-### B58-C31 — Procesamiento por lotes frente a streaming
+### B58-C21 — Procesamiento por lotes frente a streaming
 
 La pregunta es cuándo conviene procesar los datos de una vez al final y cuándo hacerlo a medida que llegan. El lote es más simple y suele ser más completo; el streaming es más rápido pero convive con la incertidumbre. La idea central es que son compromisos, no opuestos.
 
 Ejemplo: un informe posterior al partido se hace por lotes; un panel que se actualiza cada segundo requiere streaming. Cuesta porque las dos vías pueden dar cifras distintas para lo mismo. La clase conecta con datos tardíos y con evaluación.
 
-### B58-C32 — Evaluación sin información futura
+### B58-C22 — Evaluación sin información futura
 
 La pregunta es cómo diseñar una prueba que reproduzca fielmente lo que sabía el sistema en cada momento. La idea central es reconstruir el pasado «como se vio», con sus retrasos y correcciones, y no «como quedó», ya limpio.
 
 Ejemplo: si el dato del minuto 30 se corrigió en el minuto 50, en la prueba del minuto 40 hay que usar la versión sin corregir. Cuesta porque exige guardar versiones y tiempos de llegada. La clase profundiza en validación sin futuro y se apoya en correcciones.
 
-### B58-C33 — Observabilidad y alertas
+### B58-C23 — Observabilidad y alertas
 
 La pregunta es cuándo y cómo avisar de que algo va mal. Una alerta es un aviso automático cuando una métrica pasa un umbral. La idea central es que una buena alerta es útil, rara y accionable.
 
 Ejemplo: avisar si la latencia p95 supera el doble de lo habitual durante cinco minutos seguidos. Cuesta equilibrar: pocas alertas dejan problemas ocultos y demasiadas generan cansancio. La clase profundiza en observabilidad y conecta con deriva.
 
-### B58-C34 — Protección de datos de participantes
+### B58-C24 — Protección de datos de participantes
 
 La pregunta es cómo proteger a las personas cuyos datos viajan en el flujo. Jugadores, árbitros o espectadores pueden aparecer en los datos. La idea central es minimizar: recoger y conservar solo lo necesario, y tratar con cuidado lo que identifica.
 

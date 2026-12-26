@@ -126,32 +126,32 @@ Para recorrer el bloque, el orden propuesto sigue la secuencia del temario, no l
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
 | [B92-C01 — Hash](B92-C01.md) | 📝 ficha (por desarrollar) | B07, B16, B91 |
-| [B92-C03 — MAC](B92-C03.md) | 📝 ficha (por desarrollar) | B07, B16, B91 |
-| [B92-C05 — Firmas](B92-C05.md) | 📝 ficha (por desarrollar) | B07, B16, B91 |
-| [B92-C07 — Cifrado](B92-C07.md) | 📝 ficha (por desarrollar) | B07, B16, B91 |
-| [B92-C09 — CSPRNG](B92-C09.md) | 📝 ficha (por desarrollar) | B07, B16, B91 |
-| [B92-C11 — Semillas](B92-C11.md) | 📝 ficha (por desarrollar) | B07, B16, B91 |
-| [B92-C13 — Commit-reveal](B92-C13.md) | 📝 ficha (por desarrollar) | B07, B16, B91 |
-| [B92-C15 — Gestión de claves](B92-C15.md) | 📝 ficha (por desarrollar) | B07, B16, B91 |
-| [B92-C17 — Agilidad criptográfica](B92-C17.md) | 📝 ficha (por desarrollar) | B07, B16, B91 |
-| [B92-C19 — Poscuántica](B92-C19.md) | 📝 ficha (por desarrollar) | B07, B16, B91 |
-| [B92-C21 — Funciones hash y colisiones](B92-C21.md) | 📝 ficha (por desarrollar) | B07, B16, B91 |
-| [B92-C22 — MAC y autenticación](B92-C22.md) | 📝 ficha (por desarrollar) | B07, B16, B91 |
-| [B92-C23 — Cifrado simétrico autenticado](B92-C23.md) | 📝 ficha (por desarrollar) | B07, B16, B91 |
-| [B92-C24 — Criptografía asimétrica](B92-C24.md) | 📝 ficha (por desarrollar) | B07, B16, B91 |
-| [B92-C25 — Intercambio de claves](B92-C25.md) | 📝 ficha (por desarrollar) | B07, B16, B91 |
-| [B92-C26 — Firmas y verificación](B92-C26.md) | 📝 ficha (por desarrollar) | B07, B16, B91 |
-| [B92-C27 — Certificados y PKI](B92-C27.md) | 📝 ficha (por desarrollar) | B07, B16, B91 |
-| [B92-C28 — CSPRNG y fuentes de entropía](B92-C28.md) | 📝 ficha (por desarrollar) | B07, B16, B91 |
-| [B92-C29 — Semillas y no reutilización](B92-C29.md) | 📝 ficha (por desarrollar) | B07, B16, B91 |
-| [B92-C30 — Gestión de claves y rotación](B92-C30.md) | 📝 ficha (por desarrollar) | B07, B16, B91 |
-| [B92-C31 — Custodia y recuperación](B92-C31.md) | 📝 ficha (por desarrollar) | B07, B16, B91 |
-| [B92-C32 — Commit-reveal como evidencia limitada](B92-C32.md) | 📝 ficha (por desarrollar) | B07, B16, B91 |
-| [B92-C33 — Pruebas de integridad de registros](B92-C33.md) | 📝 ficha (por desarrollar) | B07, B16, B91 |
-| [B92-C34 — Criptografía poscuántica y estándares NIST](B92-C34.md) | 📝 ficha (por desarrollar) | B07, B16, B91 |
-| [B92-C35 — Migración híbrida y compatibilidad](B92-C35.md) | 📝 ficha (por desarrollar) | B07, B16, B91 |
-| [B92-C36 — Amenazas cuánticas y límites](B92-C36.md) | 📝 ficha (por desarrollar) | B07, B16, B91 |
-| [B92-C37 — Implementaciones y bibliotecas seguras](B92-C37.md) | 📝 ficha (por desarrollar) | B07, B16, B91 |
+| [B92-C02 — MAC](B92-C02.md) | 📝 ficha (por desarrollar) | B07, B16, B91 |
+| [B92-C03 — Firmas](B92-C03.md) | 📝 ficha (por desarrollar) | B07, B16, B91 |
+| [B92-C04 — Cifrado](B92-C04.md) | 📝 ficha (por desarrollar) | B07, B16, B91 |
+| [B92-C05 — CSPRNG](B92-C05.md) | 📝 ficha (por desarrollar) | B07, B16, B91 |
+| [B92-C06 — Semillas](B92-C06.md) | 📝 ficha (por desarrollar) | B07, B16, B91 |
+| [B92-C07 — Commit-reveal](B92-C07.md) | 📝 ficha (por desarrollar) | B07, B16, B91 |
+| [B92-C08 — Gestión de claves](B92-C08.md) | 📝 ficha (por desarrollar) | B07, B16, B91 |
+| [B92-C09 — Agilidad criptográfica](B92-C09.md) | 📝 ficha (por desarrollar) | B07, B16, B91 |
+| [B92-C10 — Poscuántica](B92-C10.md) | 📝 ficha (por desarrollar) | B07, B16, B91 |
+| [B92-C11 — Funciones hash y colisiones](B92-C11.md) | 📝 ficha (por desarrollar) | B07, B16, B91 |
+| [B92-C12 — MAC y autenticación](B92-C12.md) | 📝 ficha (por desarrollar) | B07, B16, B91 |
+| [B92-C13 — Cifrado simétrico autenticado](B92-C13.md) | 📝 ficha (por desarrollar) | B07, B16, B91 |
+| [B92-C14 — Criptografía asimétrica](B92-C14.md) | 📝 ficha (por desarrollar) | B07, B16, B91 |
+| [B92-C15 — Intercambio de claves](B92-C15.md) | 📝 ficha (por desarrollar) | B07, B16, B91 |
+| [B92-C16 — Firmas y verificación](B92-C16.md) | 📝 ficha (por desarrollar) | B07, B16, B91 |
+| [B92-C17 — Certificados y PKI](B92-C17.md) | 📝 ficha (por desarrollar) | B07, B16, B91 |
+| [B92-C18 — CSPRNG y fuentes de entropía](B92-C18.md) | 📝 ficha (por desarrollar) | B07, B16, B91 |
+| [B92-C19 — Semillas y no reutilización](B92-C19.md) | 📝 ficha (por desarrollar) | B07, B16, B91 |
+| [B92-C20 — Gestión de claves y rotación](B92-C20.md) | 📝 ficha (por desarrollar) | B07, B16, B91 |
+| [B92-C21 — Custodia y recuperación](B92-C21.md) | 📝 ficha (por desarrollar) | B07, B16, B91 |
+| [B92-C22 — Commit-reveal como evidencia limitada](B92-C22.md) | 📝 ficha (por desarrollar) | B07, B16, B91 |
+| [B92-C23 — Pruebas de integridad de registros](B92-C23.md) | 📝 ficha (por desarrollar) | B07, B16, B91 |
+| [B92-C24 — Criptografía poscuántica y estándares NIST](B92-C24.md) | 📝 ficha (por desarrollar) | B07, B16, B91 |
+| [B92-C25 — Migración híbrida y compatibilidad](B92-C25.md) | 📝 ficha (por desarrollar) | B07, B16, B91 |
+| [B92-C26 — Amenazas cuánticas y límites](B92-C26.md) | 📝 ficha (por desarrollar) | B07, B16, B91 |
+| [B92-C27 — Implementaciones y bibliotecas seguras](B92-C27.md) | 📝 ficha (por desarrollar) | B07, B16, B91 |
 <!-- clases:fin -->
 
 ## Clase por clase
@@ -162,107 +162,107 @@ Cada ficha siguiente describe lo que se **estudia** en la clase: la pregunta que
 
 La pregunta es cómo reducir un archivo de cualquier tamaño a una huella corta que cambie por completo si el archivo cambia un solo bit. Una función hash toma datos de longitud arbitraria y devuelve un resumen de longitud fija, por ejemplo 256 bits en el caso de SHA-256. La idea central son tres propiedades deseadas: es fácil de calcular, no se puede deshacer de forma práctica y es muy difícil encontrar dos entradas distintas con el mismo resumen. Un ejemplo breve: el hash de la palabra «hola» y el de «hola.» (con un punto) no se parecen en nada, aunque difieren en un carácter. Lo que suele costar es entender que el hash **no es cifrado**: no se «descifra» porque no guarda el mensaje, solo lo resume. Conecta con la clase de colisiones, con el MAC, con el compromiso con revelación y con los árboles de Merkle.
 
-### B92-C03 — MAC
+### B92-C02 — MAC
 
 La pregunta es cómo saber que un mensaje no fue alterado y que lo creó alguien que conoce una clave compartida. Un código de autenticación de mensajes (MAC, por *message authentication code*) combina el mensaje con una clave secreta para producir una etiqueta corta. Quien recibe el mensaje recalcula la etiqueta con la misma clave y la compara. Si coincide, el mensaje es íntegro y viene de alguien con la clave. Un ejemplo: dos servicios de una misma empresa comparten una clave y se envían órdenes con etiqueta; una orden alterada en tránsito no pasa la verificación. Lo que suele costar es ver por qué un hash simple concatenado con una clave no es un buen MAC y por qué se usa una construcción estudiada como HMAC. Conecta con hash, con cifrado autenticado y con gestión de claves.
 
-### B92-C05 — Firmas
+### B92-C03 — Firmas
 
 La pregunta es cómo demostrar a cualquiera, y no solo a quien comparte un secreto, que un mensaje lo produjo el titular de una clave. La firma digital usa un par de claves: una privada, que solo el titular conoce, y una pública, que se reparte. Se firma con la privada y se verifica con la pública. La idea central es la asimetría: verificar no da poder de firmar. Un ejemplo: un fabricante firma sus actualizaciones de software y cada equipo las verifica con la clave pública del fabricante antes de instalarlas. Lo que suele costar es distinguir firma de cifrado y entender que la firma prueba el uso de la clave, no la identidad de la persona. Conecta con criptografía asimétrica, con la verificación y con los certificados.
 
-### B92-C07 — Cifrado
+### B92-C04 — Cifrado
 
 La pregunta es cómo hacer que un mensaje sea ilegible para quien no tenga la clave. Cifrar convierte un texto claro en un texto cifrado mediante un algoritmo y una clave, y descifrar lo recupera. En el cifrado simétrico la misma clave sirve para ambas operaciones. La idea central es el principio de que el algoritmo es público y solo la clave es secreta. Un ejemplo: un archivo de notas cifrado con una clave de 256 bits es ilegible sin ella, aunque todo el mundo conozca el algoritmo. Lo que suele costar es entender que cifrar **no garantiza** que el mensaje no haya sido modificado, y por eso se prefiere el cifrado autenticado. Conecta con el MAC, con la clave y con la generación de números aleatorios.
 
-### B92-C09 — CSPRNG
+### B92-C05 — CSPRNG
 
 La pregunta es de dónde salen los números imprevisibles que necesitan las claves y los nonces. Un generador pseudoaleatorio criptográficamente seguro (CSPRNG) es un algoritmo que, alimentado con una semilla de buena calidad, produce una secuencia que nadie puede distinguir ni predecir sin conocer esa semilla. La idea central es que no basta con que los números «parezcan» aleatorios: tienen que ser impredecibles aunque se conozca el algoritmo y se hayan visto muchas salidas. Un ejemplo: el módulo `secrets` de Python obtiene los bytes del sistema operativo, mientras que `random` está pensado para simulaciones y no debe usarse para claves. Lo difícil suele ser la diferencia entre aleatorio estadístico y aleatorio criptográfico. Conecta con semillas, entropía y con la auditoría de B93.
 
-### B92-C11 — Semillas
+### B92-C06 — Semillas
 
 La pregunta es qué es una semilla, de dónde sale y qué pasa si es mala o se repite. La semilla es el valor inicial secreto que pone en marcha un generador pseudoaleatorio. Toda la impredecibilidad del generador cuelga de ella. La idea central es que una semilla con poca entropía, por ejemplo la hora del reloj, reduce el espacio de búsqueda a unas pocas posibilidades aunque el algoritmo sea excelente. Un ejemplo: dos programas que arrancan con la misma semilla fija producen exactamente la misma secuencia, lo cual es útil para reproducir un experimento científico y desastroso para generar claves. Lo que suele costar es separar el uso científico, donde se quiere reproducibilidad, del uso criptográfico, donde se quiere lo contrario. Conecta con CSPRNG y con la no reutilización.
 
-### B92-C13 — Commit-reveal
+### B92-C07 — Commit-reveal
 
 La pregunta es cómo comprometerse con un valor hoy sin revelarlo y poder demostrar mañana que no se cambió. El compromiso con revelación (commit-reveal) calcula un hash de un valor junto con un número secreto y publica solo el resultado; más tarde se revelan valor y número, y cualquiera comprueba la coincidencia. La idea central son dos propiedades: ocultación (el compromiso no delata el valor) y vinculación (no se puede abrir a otro valor). Un ejemplo: una organización publica el compromiso de un número semilla antes de un sorteo de prueba y lo revela después. Lo que suele costar es ver sus límites: no prueba que el valor fuera aleatorio. Conecta con hash, con integridad de registros y con la clase de evidencia limitada.
 
-### B92-C15 — Gestión de claves
+### B92-C08 — Gestión de claves
 
 La pregunta es cómo se crean, guardan, usan, rotan y destruyen las claves a lo largo de su vida. Un algoritmo excelente con una clave mal cuidada no protege nada. La idea central es el ciclo de vida de la clave: generación con un CSPRNG, almacenamiento protegido, uso limitado a un propósito, rotación periódica y destrucción segura. Un ejemplo: separar la clave que cifra los datos de la clave que protege a esa clave, de modo que cambiar la segunda no obligue a recifrar todo. Lo que suele costar es que la gestión es una tarea de organización y de procesos, no solo de matemáticas. Conecta con CSPRNG, con custodia y recuperación y con la rotación.
 
-### B92-C17 — Agilidad criptográfica
+### B92-C09 — Agilidad criptográfica
 
 La pregunta es cómo diseñar un sistema para poder cambiar de algoritmo sin rehacerlo entero. Los algoritmos se debilitan con el tiempo, por avances en el análisis o en la computación, y un sistema que los tiene incrustados en todas partes envejece mal. La idea central es separar el qué (necesito un hash, una firma) del cómo (qué algoritmo concreto) y etiquetar cada dato con el algoritmo que se usó. Un ejemplo: guardar junto a cada contraseña derivada el identificador del método empleado para poder migrar poco a poco. Lo que suele costar es el equilibrio: demasiada flexibilidad abre la puerta a configuraciones débiles. Conecta con migración híbrida, con poscuántica y con implementaciones seguras.
 
-### B92-C19 — Poscuántica
+### B92-C10 — Poscuántica
 
 La pregunta es qué cambia en la criptografía si algún día existen computadoras cuánticas lo bastante grandes. Algunos esquemas de clave pública basados en factorización o en logaritmos discretos serían vulnerables a algoritmos cuánticos conocidos, mientras que los esquemas simétricos y los hashes se verían afectados de forma mucho más suave. La idea central es que la criptografía poscuántica son algoritmos clásicos, que corren en computadoras normales, diseñados para resistir también a las cuánticas. Un ejemplo: un dato que debe seguir secreto durante veinte años exige empezar a pensar en esto hoy. Lo que suele costar es separar el riesgo real del titular alarmista. Conecta con los estándares del NIST y con la agilidad.
 
-### B92-C21 — Funciones hash y colisiones
+### B92-C11 — Funciones hash y colisiones
 
 La pregunta es qué tan difícil es de verdad encontrar dos entradas con el mismo hash y por qué la respuesta no es «2 elevado al número de bits». Una colisión es un par de entradas distintas con el mismo resumen. La idea central es la paradoja del cumpleaños: con N resultados posibles, bastan del orden de la raíz de N entradas para tener una probabilidad apreciable de colisión. Un ejemplo numérico: en un hash de 16 bits, con unos trescientos elementos ya hay casi una probabilidad de un medio de repetición. Lo que suele costar es la intuición, porque nuestra mente espera mucho más. Conecta con probabilidad clásica y con la elección de la longitud del hash.
 
-### B92-C22 — MAC y autenticación
+### B92-C12 — MAC y autenticación
 
 La pregunta es cómo usar los códigos de autenticación dentro de un protocolo sin abrir grietas. Esta clase baja a los detalles: qué se autentica exactamente, en qué orden se verifica, por qué la comparación de etiquetas debe hacerse en tiempo constante y por qué hay que incluir en lo autenticado el contexto (destino, versión, contador). La idea central es que una etiqueta válida para un mensaje no debe poder reutilizarse en otro lugar. Un ejemplo: una orden de transferencia con etiqueta válida que un tercero reenvía por segunda vez; sin un contador o un identificador único, el receptor la acepta dos veces. Lo que suele costar es ver los ataques de repetición como un fallo de diseño. Conecta con MAC y con cifrado autenticado.
 
-### B92-C23 — Cifrado simétrico autenticado
+### B92-C13 — Cifrado simétrico autenticado
 
 La pregunta es cómo conseguir confidencialidad e integridad a la vez, con una sola operación bien hecha. El cifrado autenticado con datos asociados (AEAD) cifra el mensaje y produce una etiqueta que cubre tanto el texto cifrado como unos datos adicionales que viajan en claro, como una cabecera. La idea central es que cifrar sin autenticar deja abierta la puerta a modificaciones, y que combinar a mano un cifrado y un MAC es fácil de hacer mal. Un ejemplo: un mensaje con su cabecera de enrutamiento autenticada pero no cifrada. Lo que suele costar es el nonce: repetirlo con la misma clave rompe las garantías. Conecta con semillas, no reutilización y bibliotecas seguras.
 
-### B92-C24 — Criptografía asimétrica
+### B92-C14 — Criptografía asimétrica
 
 La pregunta es cómo dos partes que nunca se han visto pueden proteger su comunicación sin compartir antes un secreto. La criptografía asimétrica usa pares de claves relacionadas matemáticamente: una pública y una privada. La idea central es la existencia de operaciones fáciles en un sentido y difíciles en el contrario, como multiplicar dos primos grandes frente a factorizar el producto. Un ejemplo de juguete, con números diminutos, permite seguir el cálculo a mano: con primos 61 y 53, el módulo es 3233. Lo que suele costar es entender que la versión de juguete no es segura y que las versiones reales usan tamaños y rellenos que no se improvisan. Conecta con teoría de números, firmas e intercambio de claves.
 
-### B92-C25 — Intercambio de claves
+### B92-C15 — Intercambio de claves
 
 La pregunta es cómo acordar un secreto común hablando por un canal que otros pueden escuchar. En el intercambio de claves tipo Diffie-Hellman, cada parte combina un número privado con un valor público acordado, publica el resultado y, al combinar el valor del otro con su privado, ambas llegan al mismo secreto. La idea central es la conmutatividad de las potencias módulo un primo. Un ejemplo con números pequeños (primo 23, base 5) deja ver que quien solo escucha los valores públicos no obtiene el secreto sin resolver un problema difícil. Lo que suele costar es la autenticación: sin saber con quién se habla, el intercambio no protege. Conecta con firmas, certificados y poscuántica.
 
-### B92-C26 — Firmas y verificación
+### B92-C16 — Firmas y verificación
 
 La pregunta es qué hay que comprobar exactamente al verificar una firma y qué se concluye si sale bien. Verificar es más que ejecutar una función: hay que saber qué datos cubrió la firma, con qué algoritmo y con qué clave pública, y de dónde viene esa clave. La idea central es que una firma válida prueba que alguien con la clave privada firmó esos bytes, nada más. Un ejemplo: una firma válida sobre un documento no dice cuándo se firmó, salvo que haya un sellado de tiempo. Lo que suele costar es la ambigüedad al firmar datos estructurados, donde dos representaciones distintas pueden parecer iguales. Conecta con firmas, certificados y registros de integridad.
 
-### B92-C27 — Certificados y PKI
+### B92-C17 — Certificados y PKI
 
 La pregunta es cómo sabemos que una clave pública pertenece a quien dice. Un certificado es un documento firmado por una autoridad que liga una clave pública a una identidad; una infraestructura de clave pública (PKI) organiza esas autoridades en cadenas de confianza. La idea central es que la confianza se traslada: confías en una autoridad raíz y, por la cadena de firmas, en el titular final. Un ejemplo es la comprobación que hace un navegador de la cadena de un sitio web. Lo que suele costar es la revocación y la caducidad: ¿qué pasa cuando una clave se compromete? Conecta con firmas, gestión de claves y custodia.
 
-### B92-C28 — CSPRNG y fuentes de entropía
+### B92-C18 — CSPRNG y fuentes de entropía
 
 La pregunta es de dónde obtiene un ordenador la incertidumbre inicial que necesita. La entropía es la medida de cuánta incertidumbre real hay en una fuente, y se mide en bits. Los sistemas operativos recogen eventos físicos imprevisibles y los mezclan en un reservorio que alimenta al generador. La idea central es que un generador seguro se alimenta una vez con buena entropía y luego produce todos los bytes que se quiera. Un ejemplo: un dispositivo recién arrancado, sin eventos acumulados, puede tener poca entropía al inicio. Lo que suele costar es distinguir entropía de longitud: una cadena larga puede tener poca entropía. Conecta con semillas, con probabilidad y con la auditoría de B93.
 
-### B92-C29 — Semillas y no reutilización
+### B92-C19 — Semillas y no reutilización
 
 La pregunta es qué valores no deben repetirse jamás y qué ocurre si se repiten. Hay números de un solo uso, como los nonces y los vectores iniciales, cuya repetición con la misma clave puede revelar información sobre los mensajes. La idea central es la distinción entre valores que deben ser secretos, valores que deben ser únicos y valores que solo deben ser distintos de un mensaje a otro. Un ejemplo: si se reutiliza el mismo flujo de bits para ocultar dos mensajes, la combinación de ambos textos cifrados equivale a la de los textos claros, y el secreto se pierde. Lo que suele costar es llevar la cuenta de lo usado. Conecta con cifrado autenticado y con CSPRNG.
 
-### B92-C30 — Gestión de claves y rotación
+### B92-C20 — Gestión de claves y rotación
 
 La pregunta es cada cuánto y cómo cambiar una clave sin interrumpir el servicio. La rotación limita el daño si una clave se filtra y reduce la cantidad de datos protegida por una misma clave. La idea central es planificar la transición: durante un tiempo conviven la clave vieja, solo para verificar o descifrar, y la nueva, para producir. Un ejemplo: firmar con la clave nueva y seguir aceptando firmas de la anterior durante un periodo de gracia. Lo que suele costar es el inventario: no se puede rotar lo que no se sabe que existe. Conecta con gestión de claves, certificados y agilidad criptográfica.
 
-### B92-C31 — Custodia y recuperación
+### B92-C21 — Custodia y recuperación
 
 La pregunta es cómo evitar que perder una clave signifique perder los datos, sin que eso cree una puerta trasera. La custodia reparte la responsabilidad de guardar claves entre personas o sistemas, y la recuperación define cómo restituirlas en una emergencia. La idea central es que hay una tensión entre disponibilidad y confidencialidad: más copias protegen contra la pérdida y aumentan la exposición. Un ejemplo es repartir un secreto en partes tales que hagan falta varias para reconstruirlo. Lo que suele costar es diseñar quién aprueba una recuperación y dejar rastro auditable. Conecta con gestión de claves, rotación y seguridad informática de B91.
 
-### B92-C32 — Commit-reveal como evidencia limitada
+### B92-C22 — Commit-reveal como evidencia limitada
 
 La pregunta es qué demuestra de verdad un compromiso con revelación y qué no. Demuestra que el valor revelado es el mismo que se fijó antes. No demuestra que el valor fuera aleatorio, que se eligiera sin conocer información ajena ni que quien debía revelar lo hiciera. La idea central es el problema de la abstención: quien pierde con su valor puede negarse a revelarlo. Un ejemplo: si dos partes se comprometen a números y el resultado depende de ambos, quien revela último puede decidir no hacerlo. Lo que suele costar es resistir la tentación de llamar «prueba» a lo que es solo evidencia parcial. Conecta con hash, con integridad de registros y con el análisis de amenazas.
 
-### B92-C33 — Pruebas de integridad de registros
+### B92-C23 — Pruebas de integridad de registros
 
 La pregunta es cómo demostrar que un registro forma parte de una lista, o que la lista no fue alterada, sin entregar la lista entera. El árbol de Merkle combina hashes de dos en dos hasta una raíz única, y una prueba de inclusión necesita solo un hash por nivel. La idea central es que cambiar un registro cambia la raíz, de modo que publicar la raíz fija el contenido completo. Un ejemplo con cuatro registros: para probar el primero se entregan dos hashes. Lo que suele costar es entender qué se prueba: integridad, no veracidad; un registro falso bien incluido sigue siendo falso. Conecta con hash, commit-reveal y firmas.
 
-### B92-C34 — Criptografía poscuántica y estándares NIST
+### B92-C24 — Criptografía poscuántica y estándares NIST
 
 La pregunta es qué esquemas se están estandarizando para resistir a computadoras cuánticas y qué hay que mirar al evaluarlos. El Instituto Nacional de Estándares y Tecnología de Estados Unidos (NIST) ha llevado un proceso público de evaluación de candidatos, y su documentación oficial es la fuente primaria para los nombres y estados actuales, que conviene consultar en línea porque cambian. La idea central es que los nuevos esquemas se basan en problemas matemáticos distintos de los clásicos y suelen tener claves o firmas más grandes. Un ejemplo de análisis: comparar tamaños y costes al pensar en dispositivos limitados. Lo que suele costar es la madurez: algoritmos jóvenes tienen menos años de revisión. Conecta con agilidad y migración.
 
-### B92-C35 — Migración híbrida y compatibilidad
+### B92-C25 — Migración híbrida y compatibilidad
 
 La pregunta es cómo pasar a algoritmos nuevos sin quedar expuestos si el nuevo resultara débil. Un esquema híbrido combina un algoritmo clásico y uno poscuántico, de modo que la seguridad se mantiene mientras al menos uno de ellos resista. La idea central es que migrar es un proceso con fases: inventariar, probar en paralelo, activar de forma gradual y retirar lo antiguo. Un ejemplo: un servicio que acepta ambas variantes durante un periodo y mide cuántos clientes ya usan la nueva. Lo que suele costar es la compatibilidad con sistemas viejos y el aumento de tamaño de los mensajes. Conecta con agilidad criptográfica, poscuántica y gestión de claves.
 
-### B92-C36 — Amenazas cuánticas y límites
+### B92-C26 — Amenazas cuánticas y límites
 
 La pregunta es qué puede y qué no puede hacer la computación cuántica sobre la criptografía. Hay resultados teóricos sólidos sobre la ventaja cuántica contra ciertos problemas de clave pública, y una ventaja mucho menor sobre la búsqueda en espacios de claves simétricas, que se compensa duplicando la longitud. La idea central es no confundir posibilidad teórica con capacidad actual: construir máquinas del tamaño necesario es un problema de ingeniería abierto. Un ejemplo de razonamiento: el riesgo de «guardar hoy y descifrar mañana» obliga a proteger ya los datos de larga vida. Lo que suele costar es el equilibrio entre alarma y complacencia. Además, ni la IA ni la computación cuántica predicen un generador genuinamente aleatorio. Conecta con poscuántica y con el análisis de riesgo.
 
-### B92-C37 — Implementaciones y bibliotecas seguras
+### B92-C27 — Implementaciones y bibliotecas seguras
 
 La pregunta es cómo usar la criptografía sin romperla por un detalle de programación. Los fallos habituales no están en los algoritmos sino en el uso: parámetros por defecto débiles, comparaciones que filtran información por el tiempo que tardan, mensajes de error demasiado explícitos o claves en el código fuente. La idea central es preferir bibliotecas mantenidas, con interfaces de alto nivel que impidan el uso incorrecto, y mantenerlas actualizadas. Un ejemplo: elegir una función de verificación que compara en tiempo constante en lugar de un simple igual. Lo que suele costar es resistir la tentación de optimizar o personalizar. Conecta con todas las clases anteriores y con la revisión de código de B91.
 

@@ -116,29 +116,29 @@ Con las dos figuras en la cabeza, el resto del bloque se organiza solo. Todo lo 
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
 | [B67-C01 — Prospect theory](B67-C01.md) | 📝 ficha (por desarrollar) | B34, B66 |
-| [B67-C03 — Encuadre](B67-C03.md) | 📝 ficha (por desarrollar) | B34, B66 |
-| [B67-C05 — Descuento temporal](B67-C05.md) | 📝 ficha (por desarrollar) | B34, B66 |
-| [B67-C07 — Preferencias](B67-C07.md) | 📝 ficha (por desarrollar) | B34, B66 |
-| [B67-C09 — Contabilidad mental](B67-C09.md) | 📝 ficha (por desarrollar) | B34, B66 |
-| [B67-C11 — Efecto dotación](B67-C11.md) | 📝 ficha (por desarrollar) | B34, B66 |
-| [B67-C13 — Incentivos](B67-C13.md) | 📝 ficha (por desarrollar) | B34, B66 |
-| [B67-C15 — Nudges](B67-C15.md) | 📝 ficha (por desarrollar) | B34, B66 |
-| [B67-C17 — Bienestar](B67-C17.md) | 📝 ficha (por desarrollar) | B34, B66 |
-| [B67-C19 — Experimentos éticos](B67-C19.md) | 📝 ficha (por desarrollar) | B34, B66 |
-| [B67-C21 — Utilidad esperada frente a prospect theory](B67-C21.md) | 📝 ficha (por desarrollar) | B34, B66 |
-| [B67-C22 — Ponderación de probabilidades](B67-C22.md) | 📝 ficha (por desarrollar) | B34, B66 |
-| [B67-C23 — Puntos de referencia](B67-C23.md) | 📝 ficha (por desarrollar) | B34, B66 |
-| [B67-C24 — Descuento hiperbólico](B67-C24.md) | 📝 ficha (por desarrollar) | B34, B66 |
-| [B67-C25 — Preferencias inconsistentes](B67-C25.md) | 📝 ficha (por desarrollar) | B34, B66 |
-| [B67-C26 — Contabilidad mental y presupuesto](B67-C26.md) | 📝 ficha (por desarrollar) | B34, B66 |
-| [B67-C27 — Aversión a ambigüedad](B67-C27.md) | 📝 ficha (por desarrollar) | B34, B66 |
-| [B67-C28 — Racionalidad limitada](B67-C28.md) | 📝 ficha (por desarrollar) | B34, B66 |
-| [B67-C29 — Experimentos de laboratorio y validez externa](B67-C29.md) | 📝 ficha (por desarrollar) | B34, B66 |
-| [B67-C30 — Sesgo de statu quo](B67-C30.md) | 📝 ficha (por desarrollar) | B34, B66 |
-| [B67-C31 — Incentivos y efectos no deseados](B67-C31.md) | 📝 ficha (por desarrollar) | B34, B66 |
-| [B67-C32 — Arquitectura de decisiones responsable](B67-C32.md) | 📝 ficha (por desarrollar) | B34, B66 |
-| [B67-C33 — Evaluación de bienestar](B67-C33.md) | 📝 ficha (por desarrollar) | B34, B66 |
-| [B67-C34 — Replicación y controversias](B67-C34.md) | 📝 ficha (por desarrollar) | B34, B66 |
+| [B67-C02 — Encuadre](B67-C02.md) | 📝 ficha (por desarrollar) | B34, B66 |
+| [B67-C03 — Descuento temporal](B67-C03.md) | 📝 ficha (por desarrollar) | B34, B66 |
+| [B67-C04 — Preferencias](B67-C04.md) | 📝 ficha (por desarrollar) | B34, B66 |
+| [B67-C05 — Contabilidad mental](B67-C05.md) | 📝 ficha (por desarrollar) | B34, B66 |
+| [B67-C06 — Efecto dotación](B67-C06.md) | 📝 ficha (por desarrollar) | B34, B66 |
+| [B67-C07 — Incentivos](B67-C07.md) | 📝 ficha (por desarrollar) | B34, B66 |
+| [B67-C08 — Nudges](B67-C08.md) | 📝 ficha (por desarrollar) | B34, B66 |
+| [B67-C09 — Bienestar](B67-C09.md) | 📝 ficha (por desarrollar) | B34, B66 |
+| [B67-C10 — Experimentos éticos](B67-C10.md) | 📝 ficha (por desarrollar) | B34, B66 |
+| [B67-C11 — Utilidad esperada frente a prospect theory](B67-C11.md) | 📝 ficha (por desarrollar) | B34, B66 |
+| [B67-C12 — Ponderación de probabilidades](B67-C12.md) | 📝 ficha (por desarrollar) | B34, B66 |
+| [B67-C13 — Puntos de referencia](B67-C13.md) | 📝 ficha (por desarrollar) | B34, B66 |
+| [B67-C14 — Descuento hiperbólico](B67-C14.md) | 📝 ficha (por desarrollar) | B34, B66 |
+| [B67-C15 — Preferencias inconsistentes](B67-C15.md) | 📝 ficha (por desarrollar) | B34, B66 |
+| [B67-C16 — Contabilidad mental y presupuesto](B67-C16.md) | 📝 ficha (por desarrollar) | B34, B66 |
+| [B67-C17 — Aversión a ambigüedad](B67-C17.md) | 📝 ficha (por desarrollar) | B34, B66 |
+| [B67-C18 — Racionalidad limitada](B67-C18.md) | 📝 ficha (por desarrollar) | B34, B66 |
+| [B67-C19 — Experimentos de laboratorio y validez externa](B67-C19.md) | 📝 ficha (por desarrollar) | B34, B66 |
+| [B67-C20 — Sesgo de statu quo](B67-C20.md) | 📝 ficha (por desarrollar) | B34, B66 |
+| [B67-C21 — Incentivos y efectos no deseados](B67-C21.md) | 📝 ficha (por desarrollar) | B34, B66 |
+| [B67-C22 — Arquitectura de decisiones responsable](B67-C22.md) | 📝 ficha (por desarrollar) | B34, B66 |
+| [B67-C23 — Evaluación de bienestar](B67-C23.md) | 📝 ficha (por desarrollar) | B34, B66 |
+| [B67-C24 — Replicación y controversias](B67-C24.md) | 📝 ficha (por desarrollar) | B34, B66 |
 <!-- clases:fin -->
 
 ## Clase por clase
@@ -153,7 +153,7 @@ Un ejemplo breve. Se ofrece una moneda justa: con cara ganas ciento cincuenta y 
 
 Lo que más cuesta es aceptar que no se trata de «irracionalidad» en sentido vulgar, sino de un modelo distinto con reglas propias. También cuesta distinguir la teoría de sus parámetros numéricos, que son estimaciones y no constantes universales. La clase conecta con Puntos de referencia, Ponderación de probabilidades y Utilidad esperada frente a prospect theory, que la desarrollan, y con el bloque B34, que aporta el modelo rival.
 
-### B67-C03 — Encuadre
+### B67-C02 — Encuadre
 
 La pregunta es qué ocurre cuando dos descripciones de lo mismo producen decisiones distintas. El encuadre es la forma en que se presenta una situación: como ganancia o como pérdida, como porcentaje de éxito o de fracaso, como «descuento» o como «recargo». Si las preferencias fueran perfectamente coherentes, la forma no debería cambiar la elección.
 
@@ -161,7 +161,7 @@ Un caso clásico de la literatura habla de un brote hipotético que amenaza a se
 
 Cuesta porque el efecto parece trivial hasta que uno lo descubre en sí mismo. También cuesta separar el encuadre honesto, que aclara, del que manipula. La clase conecta con Prospect theory, que explica por qué el marco de ganancia o pérdida importa, y con Arquitectura de decisiones responsable, donde se discute cómo presentar opciones sin engañar.
 
-### B67-C05 — Descuento temporal
+### B67-C03 — Descuento temporal
 
 La pregunta es cuánto vale hoy algo que se recibirá más adelante. Descontar es restar valor al futuro. Casi todas las personas prefieren recibir algo ahora antes que dentro de un año, y la tasa de descuento mide cuánto.
 
@@ -169,7 +169,7 @@ Un ejemplo sencillo. Si te da igual recibir cien hoy o ciento diez dentro de un 
 
 Lo que cuesta es separar paciencia de «impaciencia irracional». Descontar el futuro no es un defecto: hay riesgo, hay inflación, hay incertidumbre sobre estar vivo o disponible. La clase conecta con Descuento hiperbólico, que cambia la forma de la curva, y con Preferencias inconsistentes, donde esa forma produce arrepentimientos.
 
-### B67-C07 — Preferencias
+### B67-C04 — Preferencias
 
 La pregunta es qué son las preferencias y de dónde salen. En el modelo clásico se supone que cada persona tiene un orden estable y completo de opciones, y que la elección lo revela. La clase examina qué ocurre cuando ese supuesto se tensa: preferencias que dependen del contexto, que se construyen al elegir o que no coinciden con lo que luego se disfruta.
 
@@ -177,7 +177,7 @@ Un ejemplo breve: alguien dice que prefiere la fruta al pastel, pero en el mostr
 
 Cuesta aceptar que el modelo no se rompe por una sola incoherencia, sino por patrones repetidos. La clase conecta con Preferencias inconsistentes, que la profundiza, y con Evaluación de bienestar, que pregunta qué preferencia debería contar.
 
-### B67-C09 — Contabilidad mental
+### B67-C05 — Contabilidad mental
 
 La pregunta es cómo organizamos el dinero en la cabeza. La contabilidad mental describe la tendencia a separar el dinero en «cuentas» mentales, como ocio, ahorro o gastos fijos, y a tratar cada una con reglas propias aunque el dinero sea intercambiable.
 
@@ -185,7 +185,7 @@ Un ejemplo breve: alguien pierde una entrada de cien euros antes de un concierto
 
 Cuesta ver que estas cuentas a veces son útiles: ayudan a controlar el gasto. No son solo un error. La clase conecta con Contabilidad mental y presupuesto, que la lleva a las finanzas del hogar, y con Encuadre, porque la cuenta mental es una forma de marco.
 
-### B67-C11 — Efecto dotación
+### B67-C06 — Efecto dotación
 
 La pregunta es por qué algo vale más para quien lo tiene que para quien aún no lo tiene. El efecto dotación describe que la gente pide más por desprenderse de un objeto de lo que pagaría por conseguirlo.
 
@@ -193,7 +193,7 @@ Un ejemplo de laboratorio, descrito en la literatura clásica, usa tazas que se 
 
 Lo que cuesta es medir el efecto con rigor, porque depende de si la persona tiene experiencia en el mercado, de cómo se plantea el intercambio y de qué objeto se trate. Hay debate abierto sobre su tamaño. La clase conecta con Puntos de referencia y con Sesgo de statu quo.
 
-### B67-C13 — Incentivos
+### B67-C07 — Incentivos
 
 La pregunta es cómo cambia la conducta cuando se ofrece un premio o una sanción. Para el modelo clásico, más incentivo significa más esfuerzo en la dirección buscada. La clase estudia esa idea y sus matices: el tamaño del incentivo, su forma, su momento y lo que comunica.
 
@@ -201,7 +201,7 @@ Un ejemplo breve y ficticio: una escuela paga un pequeño premio por cada libro 
 
 Cuesta aceptar que un incentivo mide una cosa y se aplica a otra. Aquello que se premia es lo que se puede contar, no necesariamente lo que importa. La clase conecta con Incentivos y efectos no deseados, que la profundiza, y con Racionalidad limitada, porque las personas responden a lo que ven y entienden.
 
-### B67-C15 — Nudges
+### B67-C08 — Nudges
 
 La pregunta es si se puede orientar una decisión sin prohibir nada ni cambiar los premios. Un nudge, o empujón, es un cambio en la forma de presentar las opciones que orienta hacia una elección sin quitar libertad ni modificar de forma importante los incentivos económicos.
 
@@ -209,7 +209,7 @@ Un ejemplo habitual es el valor por defecto. Si una inscripción en un plan de a
 
 Lo que cuesta es distinguir un empujón legítimo de una trampa. La clase conecta con Sesgo de statu quo, que explica por qué funcionan los valores por defecto, y con Arquitectura de decisiones responsable, que fija criterios de transparencia y reversibilidad.
 
-### B67-C17 — Bienestar
+### B67-C09 — Bienestar
 
 La pregunta es cómo saber si una persona está mejor. Elegir algo no prueba que lo que se elige la haga más feliz o más sana. La clase presenta las ideas de bienestar como satisfacción de preferencias, como experiencia vivida y como oportunidades reales.
 
@@ -217,7 +217,7 @@ Un ejemplo breve: una persona elige cada día la opción más cómoda y, al cabo
 
 Cuesta porque cada concepto de bienestar lleva consigo una decisión de valores. No hay un termómetro neutral. La clase conecta con Nudges, que busca mejorar el bienestar sin imponerlo, y con Evaluación de bienestar, donde se discuten las medidas.
 
-### B67-C19 — Experimentos éticos
+### B67-C10 — Experimentos éticos
 
 La pregunta es cómo estudiar la conducta humana sin dañar ni engañar de forma injustificada. Los experimentos son la herramienta principal de la disciplina, y vienen con deberes: consentimiento informado, privacidad, riesgo mínimo, trato justo y, cuando hay engaño, una justificación fuerte y una explicación posterior.
 
@@ -225,7 +225,7 @@ Un ejemplo breve: probar dos versiones de un formulario con usuarios reales. Aun
 
 Cuesta porque las normas concretas dependen de la institución y del país, y deben consultarse en sus textos vigentes. La clase conecta con Experimentos de laboratorio y validez externa y con Replicación y controversias, que tratan de la calidad de la evidencia.
 
-### B67-C21 — Utilidad esperada frente a prospect theory
+### B67-C11 — Utilidad esperada frente a prospect theory
 
 La pregunta es qué tienen en común y en qué chocan los dos grandes modelos de decisión bajo riesgo. La utilidad esperada pondera la satisfacción de cada resultado por su probabilidad. La teoría prospectiva cambia tres piezas: mide cambios respecto de una referencia, tiene una curva distinta para pérdidas y ganancias, y deforma las probabilidades antes de pesarlas.
 
@@ -233,7 +233,7 @@ Un ejemplo breve: una persona rechaza la moneda de ganar ciento cincuenta o perd
 
 Cuesta no convertir la comparación en una disputa de bandos. Cada modelo sirve para ciertas preguntas, y el primero sigue siendo la referencia normativa. La clase conecta con B34 y con Prospect theory.
 
-### B67-C22 — Ponderación de probabilidades
+### B67-C12 — Ponderación de probabilidades
 
 La pregunta es cómo se sienten las probabilidades pequeñas y las grandes. La teoría propone una función de peso: el número que realmente pesa en la decisión no es la probabilidad $p$, sino otro valor $w(p)$, que tiende a inflar lo muy improbable y a restar a lo casi seguro.
 
@@ -241,7 +241,7 @@ Un ejemplo breve: con los parámetros ilustrativos que se usan en la literatura,
 
 Cuesta distinguir entre ponderar mal y percibir mal: la primera es sobre cómo se pesa una probabilidad dada; la segunda, sobre cómo se estima. La clase conecta con B66 y con Aversión a ambigüedad.
 
-### B67-C23 — Puntos de referencia
+### B67-C13 — Puntos de referencia
 
 La pregunta es respecto de qué se mide una ganancia o una pérdida. El punto de referencia puede ser el statu quo, una expectativa, una meta, lo que tiene el vecino o el precio que se pagó antes. Cambiar la referencia cambia la decisión sin cambiar el resultado.
 
@@ -249,7 +249,7 @@ Un ejemplo breve: dos personas terminan el año con el mismo sueldo final. Una e
 
 Cuesta porque la referencia casi nunca se observa; hay que inferirla del contexto o del diseño del experimento. La clase conecta con Efecto dotación, Encuadre y Sesgo de statu quo.
 
-### B67-C24 — Descuento hiperbólico
+### B67-C14 — Descuento hiperbólico
 
 La pregunta es por qué cambiamos de opinión sobre lo mismo cuando se acerca el momento. El descuento hiperbólico describe una paciencia que depende de la distancia: somos muy impacientes ante lo inmediato y bastante pacientes ante lo lejano.
 
@@ -257,7 +257,7 @@ Un ejemplo breve: con una tasa de descuento ilustrativa, hoy se prefiere cien a 
 
 Cuesta ver que ese cambio no necesita información nueva ni un error de cálculo. La clase conecta con Descuento temporal y con Preferencias inconsistentes, donde se discuten las ayudas de compromiso.
 
-### B67-C25 — Preferencias inconsistentes
+### B67-C15 — Preferencias inconsistentes
 
 La pregunta es qué hacer cuando la misma persona quiere cosas distintas en momentos distintos. Una preferencia es inconsistente en el tiempo si el plan que mejor parece hoy no es el que se querrá ejecutar mañana.
 
@@ -265,7 +265,7 @@ Un ejemplo breve: alguien decide ir al gimnasio por la mañana y, cuando suena l
 
 Cuesta distinguir entre incoherencia y cambio legítimo de gustos. La clase conecta con Descuento hiperbólico, Bienestar y Arquitectura de decisiones responsable, que discute cuándo es apropiado ayudar a cumplir un plan.
 
-### B67-C26 — Contabilidad mental y presupuesto
+### B67-C16 — Contabilidad mental y presupuesto
 
 La pregunta es cómo usan las familias los sobres, las categorías y los presupuestos, y qué consecuencias tiene. Mientras la clase de Contabilidad mental describe la idea general, esta la lleva al presupuesto: dinero «de bonificación» que se gasta con más ligereza, gastos fijos que se miran con lupa y ahorro que no se toca.
 
@@ -273,7 +273,7 @@ Un ejemplo breve: una persona recibe un pago extra inesperado y lo gasta en algo
 
 Cuesta saber cuándo la etiqueta ayuda, porque un presupuesto por categorías protege del gasto impulsivo. La clase conecta con Encuadre y con Racionalidad limitada, donde las reglas simples son una herramienta, no un fallo.
 
-### B67-C27 — Aversión a ambigüedad
+### B67-C17 — Aversión a ambigüedad
 
 La pregunta es si preferimos un riesgo conocido a uno desconocido. Hay riesgo cuando se conocen las probabilidades y ambigüedad cuando no se conocen. La aversión a la ambigüedad es la tendencia a evitar apuestas con probabilidades difusas.
 
@@ -281,7 +281,7 @@ Un ejemplo clásico es la urna de Ellsberg: treinta bolas rojas y sesenta que so
 
 Cuesta porque la ambigüedad se mezcla con la desconfianza hacia quien ofrece la apuesta. La clase conecta con B34 y con Ponderación de probabilidades.
 
-### B67-C28 — Racionalidad limitada
+### B67-C18 — Racionalidad limitada
 
 La pregunta es qué hace una mente con tiempo, atención y memoria finitos cuando debe decidir. La racionalidad limitada propone que no optimizamos sobre todo, sino que usamos reglas simples y buscamos una opción suficientemente buena.
 
@@ -289,7 +289,7 @@ Un ejemplo breve: al buscar piso, nadie compara todos los pisos de la ciudad. Se
 
 Cuesta separar las reglas simples que fallan de las que aciertan. La clase conecta con Nudges, porque el entorno puede facilitar o dificultar la regla, y con Incentivos.
 
-### B67-C29 — Experimentos de laboratorio y validez externa
+### B67-C19 — Experimentos de laboratorio y validez externa
 
 La pregunta es hasta qué punto lo que se observa en un laboratorio vale fuera de él. La validez interna dice si el experimento mide lo que quiere medir. La externa, si el resultado se mantiene con otras personas, otras cantidades de dinero en juego y otros contextos.
 
@@ -297,7 +297,7 @@ Un ejemplo breve: un estudio con estudiantes universitarios que deciden sobre ca
 
 Cuesta porque un resultado limpio parece más general de lo que es. La clase conecta con Experimentos éticos y con Replicación y controversias.
 
-### B67-C30 — Sesgo de statu quo
+### B67-C20 — Sesgo de statu quo
 
 La pregunta es por qué tendemos a quedarnos con lo que hay. El sesgo de statu quo es la preferencia por mantener la situación actual, aun cuando cambiar tendría ventajas claras. Se explica con aversión a las pérdidas, con costes de decidir y con inercia.
 
@@ -305,7 +305,7 @@ Un ejemplo breve: durante años alguien mantiene el mismo contrato de servicios,
 
 Cuesta distinguir inercia irracional de prudencia razonable. La clase conecta con Efecto dotación, Nudges y Arquitectura de decisiones responsable.
 
-### B67-C31 — Incentivos y efectos no deseados
+### B67-C21 — Incentivos y efectos no deseados
 
 La pregunta es qué sale mal cuando se diseñan premios y castigos con buena intención. Los efectos no deseados incluyen desplazar la motivación interna, premiar lo medible en lugar de lo importante y fomentar que la gente «juegue» con la métrica.
 
@@ -313,7 +313,7 @@ Un ejemplo de la literatura habla de una guardería que impuso una multa a quien
 
 Cuesta anticipar efectos de segundo orden. La clase conecta con Incentivos, Racionalidad limitada y Arquitectura de decisiones responsable.
 
-### B67-C32 — Arquitectura de decisiones responsable
+### B67-C22 — Arquitectura de decisiones responsable
 
 La pregunta es cómo diseñar el entorno en que otros deciden sin engañar ni abusar. La arquitectura de decisiones es el diseño de formularios, valores por defecto, orden de opciones e información. Responsable significa que el diseño es transparente, fácil de revertir y se evalúa por el bienestar de las personas afectadas.
 
@@ -321,7 +321,7 @@ Un ejemplo breve: un formulario de donación de órganos con una casilla marcada
 
 Cuesta porque no existe un diseño neutral: toda presentación influye. La clase conecta con Nudges, Bienestar y Evaluación de bienestar.
 
-### B67-C33 — Evaluación de bienestar
+### B67-C23 — Evaluación de bienestar
 
 La pregunta es cómo comprobar si una intervención mejora la vida de las personas y no solo cambia lo que hacen. Evaluar el bienestar exige elegir qué medir: satisfacción declarada, salud, ahorro a largo plazo, arrepentimiento posterior o autonomía.
 
@@ -329,7 +329,7 @@ Un ejemplo breve: un empujón aumenta la inscripción en un plan de ahorro. Medi
 
 Cuesta porque las medidas se contradicen a veces y porque los valores entran en juego. La clase conecta con Bienestar, Preferencias inconsistentes y Experimentos éticos.
 
-### B67-C34 — Replicación y controversias
+### B67-C24 — Replicación y controversias
 
 La pregunta es qué parte de lo que se ha publicado resiste una segunda mirada. La replicación repite un estudio con otros datos para ver si el resultado se mantiene. La disciplina ha vivido debates sobre tamaños de efecto, sesgo de publicación y prácticas de análisis.
 

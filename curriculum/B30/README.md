@@ -121,7 +121,7 @@ La segunda figura enseña las dos grandes maneras de quedarse con los datos extr
 
 En esa serie hay seis puntos sobre el umbral y doce máximos de bloque. Observa que a veces un bloque tiene su máximo por debajo del umbral, y que otras veces un solo bloque aporta dos excedencias. Cada método tira la información de una manera distinta. Los máximos por bloque descartan todo salvo un valor por bloque. Las excedencias descartan todo lo que no pasa del umbral, pero aprovechan todos los valores grandes, vengan del bloque que vengan.
 
-Un último detalle del mapa. Como en otros bloques, la numeración heredada del programa avanza de dos en dos en el núcleo (C01, C03 y así hasta C19) y de uno en uno en la profundización (C21 a C37). No es un orden de dificultad. Manda la secuencia de estudio, que es la que sigue el diagrama y la tabla de clases.
+Las clases se numeran de forma consecutiva, de C01 a C27, en el mismo orden en que se estudian.
 
 ## Las clases
 
@@ -129,32 +129,32 @@ Un último detalle del mapa. Como en otros bloques, la numeración heredada del 
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
 | [B30-C01 — Colas pesadas](B30-C01.md) | 📝 ficha (por desarrollar) | B20, B23, B26 |
-| [B30-C03 — Máximos](B30-C03.md) | 📝 ficha (por desarrollar) | B20, B23, B26 |
-| [B30-C05 — GEV](B30-C05.md) | 📝 ficha (por desarrollar) | B20, B23, B26 |
-| [B30-C07 — GPD](B30-C07.md) | 📝 ficha (por desarrollar) | B20, B23, B26 |
-| [B30-C09 — Excedencias](B30-C09.md) | 📝 ficha (por desarrollar) | B20, B23, B26 |
-| [B30-C11 — Cuantiles extremos](B30-C11.md) | 📝 ficha (por desarrollar) | B20, B23, B26 |
-| [B30-C13 — Dependencia de cola](B30-C13.md) | 📝 ficha (por desarrollar) | B20, B23, B26 |
-| [B30-C15 — Escenarios adversos](B30-C15.md) | 📝 ficha (por desarrollar) | B20, B23, B26 |
-| [B30-C17 — Eventos raros](B30-C17.md) | 📝 ficha (por desarrollar) | B20, B23, B26 |
-| [B30-C19 — Incertidumbre de parámetros](B30-C19.md) | 📝 ficha (por desarrollar) | B20, B23, B26 |
-| [B30-C21 — Colas subexponenciales](B30-C21.md) | 📝 ficha (por desarrollar) | B20, B23, B26 |
-| [B30-C22 — Regular variation](B30-C22.md) | 📝 ficha (por desarrollar) | B20, B23, B26 |
-| [B30-C23 — Índice de cola](B30-C23.md) | 📝 ficha (por desarrollar) | B20, B23, B26 |
-| [B30-C24 — Block maxima](B30-C24.md) | 📝 ficha (por desarrollar) | B20, B23, B26 |
-| [B30-C25 — Peaks over threshold](B30-C25.md) | 📝 ficha (por desarrollar) | B20, B23, B26 |
-| [B30-C26 — Selección de umbral](B30-C26.md) | 📝 ficha (por desarrollar) | B20, B23, B26 |
-| [B30-C27 — Estimación de parámetros extremos](B30-C27.md) | 📝 ficha (por desarrollar) | B20, B23, B26 |
-| [B30-C28 — Niveles de retorno](B30-C28.md) | 📝 ficha (por desarrollar) | B20, B23, B26 |
-| [B30-C29 — Intervalos para cuantiles extremos](B30-C29.md) | 📝 ficha (por desarrollar) | B20, B23, B26 |
-| [B30-C30 — Cópulas y dependencia extrema](B30-C30.md) | 📝 ficha (por desarrollar) | B20, B23, B26 |
-| [B30-C31 — Riesgo agregado de cola](B30-C31.md) | 📝 ficha (por desarrollar) | B20, B23, B26 |
-| [B30-C32 — Expected shortfall y limitaciones](B30-C32.md) | 📝 ficha (por desarrollar) | B20, B23, B26 |
-| [B30-C33 — Estrés inverso](B30-C33.md) | 📝 ficha (por desarrollar) | B20, B23, B26 |
-| [B30-C34 — Eventos compuestos](B30-C34.md) | 📝 ficha (por desarrollar) | B20, B23, B26 |
-| [B30-C35 — Modelos no estacionarios](B30-C35.md) | 📝 ficha (por desarrollar) | B20, B23, B26 |
-| [B30-C36 — Backtesting de extremos](B30-C36.md) | 📝 ficha (por desarrollar) | B20, B23, B26 |
-| [B30-C37 — Comunicación de incertidumbre de catástrofes](B30-C37.md) | 📝 ficha (por desarrollar) | B20, B23, B26 |
+| [B30-C02 — Máximos](B30-C02.md) | 📝 ficha (por desarrollar) | B20, B23, B26 |
+| [B30-C03 — GEV](B30-C03.md) | 📝 ficha (por desarrollar) | B20, B23, B26 |
+| [B30-C04 — GPD](B30-C04.md) | 📝 ficha (por desarrollar) | B20, B23, B26 |
+| [B30-C05 — Excedencias](B30-C05.md) | 📝 ficha (por desarrollar) | B20, B23, B26 |
+| [B30-C06 — Cuantiles extremos](B30-C06.md) | 📝 ficha (por desarrollar) | B20, B23, B26 |
+| [B30-C07 — Dependencia de cola](B30-C07.md) | 📝 ficha (por desarrollar) | B20, B23, B26 |
+| [B30-C08 — Escenarios adversos](B30-C08.md) | 📝 ficha (por desarrollar) | B20, B23, B26 |
+| [B30-C09 — Eventos raros](B30-C09.md) | 📝 ficha (por desarrollar) | B20, B23, B26 |
+| [B30-C10 — Incertidumbre de parámetros](B30-C10.md) | 📝 ficha (por desarrollar) | B20, B23, B26 |
+| [B30-C11 — Colas subexponenciales](B30-C11.md) | 📝 ficha (por desarrollar) | B20, B23, B26 |
+| [B30-C12 — Regular variation](B30-C12.md) | 📝 ficha (por desarrollar) | B20, B23, B26 |
+| [B30-C13 — Índice de cola](B30-C13.md) | 📝 ficha (por desarrollar) | B20, B23, B26 |
+| [B30-C14 — Block maxima](B30-C14.md) | 📝 ficha (por desarrollar) | B20, B23, B26 |
+| [B30-C15 — Peaks over threshold](B30-C15.md) | 📝 ficha (por desarrollar) | B20, B23, B26 |
+| [B30-C16 — Selección de umbral](B30-C16.md) | 📝 ficha (por desarrollar) | B20, B23, B26 |
+| [B30-C17 — Estimación de parámetros extremos](B30-C17.md) | 📝 ficha (por desarrollar) | B20, B23, B26 |
+| [B30-C18 — Niveles de retorno](B30-C18.md) | 📝 ficha (por desarrollar) | B20, B23, B26 |
+| [B30-C19 — Intervalos para cuantiles extremos](B30-C19.md) | 📝 ficha (por desarrollar) | B20, B23, B26 |
+| [B30-C20 — Cópulas y dependencia extrema](B30-C20.md) | 📝 ficha (por desarrollar) | B20, B23, B26 |
+| [B30-C21 — Riesgo agregado de cola](B30-C21.md) | 📝 ficha (por desarrollar) | B20, B23, B26 |
+| [B30-C22 — Expected shortfall y limitaciones](B30-C22.md) | 📝 ficha (por desarrollar) | B20, B23, B26 |
+| [B30-C23 — Estrés inverso](B30-C23.md) | 📝 ficha (por desarrollar) | B20, B23, B26 |
+| [B30-C24 — Eventos compuestos](B30-C24.md) | 📝 ficha (por desarrollar) | B20, B23, B26 |
+| [B30-C25 — Modelos no estacionarios](B30-C25.md) | 📝 ficha (por desarrollar) | B20, B23, B26 |
+| [B30-C26 — Backtesting de extremos](B30-C26.md) | 📝 ficha (por desarrollar) | B20, B23, B26 |
+| [B30-C27 — Comunicación de incertidumbre de catástrofes](B30-C27.md) | 📝 ficha (por desarrollar) | B20, B23, B26 |
 <!-- clases:fin -->
 
 ## Clase por clase
@@ -167,157 +167,157 @@ La pregunta es qué significa que una distribución tenga «cola pesada» y por 
 
 Un ejemplo breve: con una normal estándar, superar el valor 5 tiene una probabilidad de unas tres en diez millones. Con una Pareto de índice 2, superar 10 tiene probabilidad de un uno por ciento. Lo que más cuesta es aceptar que el promedio puede ser razonable mientras la cola es peligrosa. La clase conecta con Máximos, porque las colas pesadas gobiernan el tamaño de los máximos, y con Colas subexponenciales, que ofrece una definición más precisa.
 
-### B30-C03 — Máximos
+### B30-C02 — Máximos
 
 Aquí se pregunta cómo se comporta el mayor valor de una muestra cuando la muestra crece. Es una pregunta natural: el máximo es el dato más peligroso. La idea central es que el máximo de n observaciones crece con n, pero de una manera muy ordenada que depende de la cola. Con colas ligeras crece despacio, y con colas pesadas crece mucho más deprisa.
 
 Un ejemplo breve: el máximo de mil observaciones exponenciales con tasa uno ronda el valor 7,5, que es el logaritmo natural de mil más una constante pequeña. La clase explica por qué el máximo, a diferencia de la media, no se estabiliza en un número sino en una distribución. Cuesta aceptar que el mayor dato no se comporte como un promedio. Prepara el camino a la GEV y se conecta con Block maxima.
 
-### B30-C05 — GEV
+### B30-C03 — GEV
 
 La pregunta es qué distribución sigue el máximo de un bloque grande de datos. La respuesta, conocida como teorema de Fisher–Tippett–Gnedenko, es que bajo condiciones muy generales solo hay una familia posible: la distribución generalizada de valores extremos, abreviada GEV por sus siglas en inglés. Tiene tres parámetros: posición, escala y forma.
 
 El parámetro de forma, que se escribe con la letra griega xi, es el más importante. Si es positivo la cola es pesada, si es cero es ligera de tipo exponencial y si es negativo hay un tope máximo. Un ejemplo breve: con posición 50, escala 10 y forma cero, el nivel superado una vez cada cien bloques es cerca de 96. Lo difícil es entender que una sola familia reúne tres comportamientos muy distintos. Conecta con Block maxima, Niveles de retorno e Índice de cola.
 
-### B30-C07 — GPD
+### B30-C04 — GPD
 
 La pregunta es qué forma tienen los valores que superan un umbral alto. El teorema de Pickands, Balkema y de Haan responde que, para umbrales suficientemente altos y bajo condiciones generales, las excedencias siguen una distribución de Pareto generalizada, la GPD. Es la pareja natural de la GEV.
 
 La GPD tiene dos parámetros: una escala y una forma. La forma es la misma xi de la GEV, lo que une ambas teorías. Un ejemplo breve: si las excedencias de un umbral 100 siguen una GPD con escala 20 y forma 0,2, entonces la excedencia promedio es 25. Cuesta recordar que la GPD solo vale como aproximación para umbrales altos, no para cualquier dato. Conecta con Excedencias, Peaks over threshold y Selección de umbral.
 
-### B30-C09 — Excedencias
+### B30-C05 — Excedencias
 
 La pregunta es cómo se trabaja en la práctica con lo que sobrepasa un umbral. Una excedencia es la distancia entre un dato y el umbral, contada solo cuando el dato lo supera. La idea central es que, además de la cuantía de cada excedencia, hay que modelar con qué frecuencia ocurren.
 
 Un ejemplo breve: si de mil días solo cincuenta superan el umbral, la tasa de excedencia es del cinco por ciento, y esa cifra entra en todos los cálculos posteriores de cuantiles. La clase insiste en separar dos preguntas: cuántas veces se supera y por cuánto. Lo que suele costar es olvidar la primera parte. Conecta con GPD, con Cuantiles extremos y con Peaks over threshold.
 
-### B30-C11 — Cuantiles extremos
+### B30-C06 — Cuantiles extremos
 
 La pregunta es cómo se calcula un valor que se supera con probabilidad muy pequeña, por ejemplo una vez cada mil observaciones. Un cuantil es el valor bajo el cual queda una proporción dada de la distribución. Un cuantil extremo es uno cuya proporción está muy cerca de uno.
 
 La idea central es que se combina la tasa de excedencia con la GPD para extrapolar más allá del dato máximo observado. Un ejemplo breve: con umbral 100, tasa del cinco por ciento, escala 20 y forma 0,2, el cuantil del 99,9 por ciento es cercano a 219. Cuesta aceptar que el resultado cambia mucho si la forma cambia un poco. Conecta con Niveles de retorno, Intervalos para cuantiles extremos y Expected shortfall.
 
-### B30-C13 — Dependencia de cola
+### B30-C07 — Dependencia de cola
 
 La pregunta es si los extremos de dos variables tienden a llegar juntos. Dos variables pueden tener una correlación moderada en el centro y, aun así, desplomarse a la vez en los extremos. La dependencia de cola mide esa tendencia: la probabilidad de que una variable sea extrema sabiendo que la otra lo es.
 
 Un ejemplo breve: con una normal bivariante de correlación 0,7, la probabilidad condicional de superar el cuantil del 99 por ciento sabiendo que la otra lo superó es de alrededor de 0,27 en una simulación. Con un modelo t de tres grados de libertad y la misma correlación sube a cerca de 0,48. Lo que cuesta es que la correlación no basta para describir esto. Conecta con Cópulas y dependencia extrema y con Eventos compuestos.
 
-### B30-C15 — Escenarios adversos
+### B30-C08 — Escenarios adversos
 
 La pregunta es cómo imaginar de forma ordenada situaciones malas pero plausibles. Un escenario adverso es una combinación concreta de condiciones desfavorables, descrita con detalle suficiente para calcular su efecto. A diferencia de un cuantil, no sale de una distribución sino de una historia razonada.
 
 La idea central es que los escenarios complementan a los modelos: sirven donde los datos no alcanzan. Un ejemplo breve: en lugar de decir «el nivel del río superado una vez cada cien años», se describe una crecida con una duración, un caudal y un fallo simultáneo de una defensa, y se calcula el daño. Cuesta equilibrar la imaginación con el rigor. Conecta con Estrés inverso, Eventos compuestos y Comunicación de incertidumbre.
 
-### B30-C17 — Eventos raros
+### B30-C09 — Eventos raros
 
 La pregunta es cómo estudiar sucesos de probabilidad muy pequeña sin caer en la ingenuidad. La idea central es que un suceso raro en un periodo corto puede dejar de ser raro en un periodo largo. Una probabilidad de uno por ciento por año es un suceso del que cabe esperar uno por siglo en promedio, pero no uno exacto por siglo.
 
 Un ejemplo breve: la probabilidad de que ocurra al menos una vez en cien años un suceso con un uno por ciento anual es de aproximadamente 63 por ciento, no de cien por cien. Lo que suele costar es el pensamiento intuitivo de «ya tocaba» o «no volverá a pasar». La clase conecta con Niveles de retorno y con Modelos no estacionarios, que cuestionan que la probabilidad anual sea fija.
 
-### B30-C19 — Incertidumbre de parámetros
+### B30-C10 — Incertidumbre de parámetros
 
 La pregunta es cuánto se puede fiar uno de los parámetros estimados de una cola. Con pocos datos extremos, el parámetro de forma es muy impreciso, y como los cuantiles extremos dependen de él con fuerza, la imprecisión se amplifica.
 
 La idea central es que toda estimación extrema debe llevar su intervalo. Un ejemplo breve: con posición 50 y escala 10, el nivel de retorno a cien años pasa de 96 con forma cero a unos 125 con forma 0,2. Una diferencia pequeña en el parámetro se convierte en una diferencia grande en el resultado. Lo que cuesta es reportar un solo número con falsa seguridad. La clase conecta con Intervalos para cuantiles extremos y con Estimación de parámetros extremos.
 
-### B30-C21 — Colas subexponenciales
+### B30-C11 — Colas subexponenciales
 
 La pregunta es cómo definir con precisión la idea de cola pesada. Una distribución es subexponencial cuando la probabilidad de que la suma de varios valores supere un nivel alto es casi igual a la probabilidad de que uno solo de ellos lo supere. Dicho de forma coloquial: cuando ocurre algo enorme, suele deberse a un único gran salto y no a muchos pequeños.
 
 Un ejemplo breve: en una cola ligera, un total muy alto suele nacer de muchas contribuciones algo altas; en una subexponencial, nace de una contribución gigante. Cuesta aceptar que sumar muchos datos no diluya el riesgo. La clase conecta con Colas pesadas, Regular variation y Riesgo agregado de cola.
 
-### B30-C22 — Regular variation
+### B30-C12 — Regular variation
 
 La pregunta es qué familia concreta de colas pesadas es la más útil. La variación regular describe distribuciones cuya cola decae como una potencia, es decir, como uno dividido entre x elevado a un número positivo. La idea central es que, al multiplicar el umbral por un factor, la probabilidad de superarlo queda multiplicada por una cantidad que solo depende del factor.
 
 Un ejemplo breve: en una Pareto de índice 2, duplicar el umbral divide la probabilidad de superarlo por cuatro, sea cual sea el umbral de partida. Esa regularidad es lo que permite extrapolar. Lo que cuesta es el lenguaje técnico, que esconde una idea sencilla de escala. Conecta con Índice de cola y con Colas subexponenciales.
 
-### B30-C23 — Índice de cola
+### B30-C13 — Índice de cola
 
 La pregunta es cómo medir con un solo número lo pesada que es una cola. En la variación regular ese número es el índice de cola, que se suele escribir con la letra griega alfa. Cuanto menor es alfa, más pesada es la cola. Se relaciona con la forma de la GEV mediante alfa igual a uno dividido entre xi.
 
 Un ejemplo breve: en una simulación de veinte mil datos de una Pareto de índice 2, el estimador de Hill obtiene valores de forma cercanos a 0,5, que corresponden a un índice de cola cercano a 2. La clase explica también cuándo ese estimador engaña. Cuesta elegir cuántos datos altos usar. Conecta con Regular variation y Selección de umbral.
 
-### B30-C24 — Block maxima
+### B30-C14 — Block maxima
 
 La pregunta es cómo se aplica la teoría de la GEV a datos reales. El método de máximos por bloques divide la serie en bloques de igual tamaño, por ejemplo años, se queda con el máximo de cada uno y ajusta una GEV a esos máximos.
 
 La idea central es que el tamaño del bloque equilibra dos riesgos: bloques pequeños acercan poco a la teoría, bloques grandes dejan muy pocos máximos. Un ejemplo breve: con treinta años de datos diarios hay solo treinta máximos anuales, una muestra pequeña para estimar tres parámetros. Cuesta aceptar que se descarte tanto dato. Conecta con GEV, Niveles de retorno y Peaks over threshold.
 
-### B30-C25 — Peaks over threshold
+### B30-C15 — Peaks over threshold
 
 La pregunta es cómo se aplica la teoría de la GPD a datos reales. El método de excedencias sobre un umbral conserva todos los valores que lo superan, ajusta una GPD a las excedencias y modela aparte la frecuencia con que ocurren.
 
 La idea central es que aprovecha más información que los máximos por bloque, porque no pierde valores grandes que comparten bloque. Un ejemplo breve: en la serie del mapa, los bloques de las posiciones seis y siete aportan dos excedencias y una, y los de la figura quedarían reducidos a un solo máximo cada uno. El coste es que hay que elegir el umbral y que las excedencias agrupadas no son independientes. Conecta con Selección de umbral y con Estimación de parámetros.
 
-### B30-C26 — Selección de umbral
+### B30-C16 — Selección de umbral
 
 La pregunta es a partir de qué valor se puede considerar que la teoría ya funciona. Es un compromiso entre sesgo y varianza. Un umbral demasiado bajo mete datos que no son realmente extremos y el modelo queda sesgado. Un umbral demasiado alto deja muy pocos datos y la estimación se vuelve inestable.
 
 La idea central es mirar cómo cambian las estimaciones al variar el umbral y buscar una zona estable. Un ejemplo breve: en la simulación de Pareto, usar los cien, quinientos o dos mil valores más altos dio estimaciones de forma de 0,50, 0,49 y 0,50. Cuesta que no hay una regla única. Conecta con Excedencias, Índice de cola y Estimación de parámetros extremos.
 
-### B30-C27 — Estimación de parámetros extremos
+### B30-C17 — Estimación de parámetros extremos
 
 La pregunta es cómo se obtienen los parámetros de la GEV y de la GPD a partir de los datos. Se presentan los métodos de máxima verosimilitud, de momentos ponderados y los estimadores específicos de la cola, como el de Hill.
 
 La idea central es que ningún método es el mejor en todos los casos: con pocos datos y formas negativas la máxima verosimilitud puede ser inestable. Un ejemplo breve es ajustar una GEV a treinta máximos anuales y comprobar con diagnósticos gráficos si el ajuste es razonable. Cuesta interpretar esos diagnósticos con honestidad. Conecta con Incertidumbre de parámetros, Selección de umbral y Backtesting.
 
-### B30-C28 — Niveles de retorno
+### B30-C18 — Niveles de retorno
 
 La pregunta es cómo expresar un cuantil extremo en un lenguaje que entienda quien decide. El nivel de retorno de T años es el valor que se supera, en promedio, una vez cada T años. Equivale al cuantil de probabilidad uno menos uno dividido entre T.
 
 Un ejemplo breve: con posición 50, escala 10 y forma cero, los niveles de retorno a 10, 50, 100 y 1000 años son aproximadamente 72,5, 89,0, 96,0 y 119,1. Lo más difícil de la clase es la interpretación: «una vez cada cien años» no significa «cada cien años». Conecta con GEV, Eventos raros y Comunicación de incertidumbre.
 
-### B30-C29 — Intervalos para cuantiles extremos
+### B30-C19 — Intervalos para cuantiles extremos
 
 La pregunta es cómo poner un margen de error honesto a un cuantil extremo. Se estudian los intervalos por verosimilitud perfil, por método delta y por remuestreo.
 
 La idea central es que estos intervalos son asimétricos: el margen hacia arriba es mucho mayor que hacia abajo, porque el parámetro de forma puede ser algo mayor de lo estimado. Un ejemplo breve: a cien años, el nivel de retorno de 96 con forma cero sube a más de 108 con una forma de solo 0,1. Cuesta aceptar que un intervalo muy ancho sea el resultado correcto. Conecta con Incertidumbre de parámetros y con Comunicación de incertidumbre.
 
-### B30-C30 — Cópulas y dependencia extrema
+### B30-C20 — Cópulas y dependencia extrema
 
 La pregunta es cómo modelar la dependencia entre varias variables separándola de sus distribuciones individuales. Una cópula es una función que une distribuciones marginales en una distribución conjunta. Distintas cópulas dan distinta dependencia en las colas, aunque tengan la misma correlación.
 
 Un ejemplo breve: la cópula gaussiana no tiene dependencia de cola asintótica, mientras que la cópula t sí la tiene, y por eso en la simulación la segunda dio una probabilidad conjunta de extremos casi el doble. Cuesta ver que la elección de la cópula es una hipótesis sobre lo que no se observa. Conecta con Dependencia de cola y Riesgo agregado de cola.
 
-### B30-C31 — Riesgo agregado de cola
+### B30-C21 — Riesgo agregado de cola
 
 La pregunta es cómo se combina el riesgo de varias fuentes en un total. La idea central es que la cola de una suma depende de las colas de cada sumando y de su dependencia. Con colas pesadas, el total lo domina el mayor de los sumandos.
 
 Un ejemplo breve: si dos pérdidas tienen cola de Pareto del mismo índice, la probabilidad de que la suma pase un nivel alto es aproximadamente la suma de las probabilidades individuales. Cuesta aceptar que diversificar ayude menos con colas pesadas. Conecta con Colas subexponenciales, Cópulas y Expected shortfall.
 
-### B30-C32 — Expected shortfall y limitaciones
+### B30-C22 — Expected shortfall y limitaciones
 
 La pregunta es qué medida resume el riesgo de cola mejor que un solo cuantil. El valor en riesgo es un cuantil: dice dónde empieza la cola, pero no cuánto cuesta estar dentro. El expected shortfall es la pérdida media condicionada a pasar ese cuantil, y por eso dice algo sobre la profundidad de la cola.
 
 Un ejemplo breve: en una Pareto de índice 3, el cuantil del 99 por ciento es 4,64 y el expected shortfall es 6,96, exactamente una vez y media el cuantil. Las limitaciones también importan: es muy sensible a la cola estimada y es difícil de comprobar con datos. Conecta con Cuantiles extremos y Backtesting.
 
-### B30-C33 — Estrés inverso
+### B30-C23 — Estrés inverso
 
 La pregunta se da vuelta: en lugar de preguntar qué pasa si ocurre un escenario, se pregunta qué escenarios producirían un resultado inaceptable. El estrés inverso fija un daño límite y busca las condiciones que lo causan.
 
 La idea central es que revela vulnerabilidades que ningún escenario previsto habría examinado. Un ejemplo breve: en lugar de simular una caída del veinte por ciento, se pregunta qué combinación de caída, retraso y fallo agotaría una reserva dada. Cuesta fijar un criterio claro de «inaceptable». Conecta con Escenarios adversos y con Eventos compuestos.
 
-### B30-C34 — Eventos compuestos
+### B30-C24 — Eventos compuestos
 
 La pregunta es qué ocurre cuando varios factores, cada uno no extremo, se combinan en un resultado extremo. Una marea alta moderada y una lluvia moderada pueden producir una inundación grave si coinciden. Ese es un evento compuesto.
 
 La idea central es que el riesgo depende de la distribución conjunta y no de las marginales por separado. Un ejemplo breve: si dos factores son independientes y cada uno ocurre con probabilidad del uno por ciento, que coincidan tiene probabilidad de una entre diez mil; si están ligados, puede ser cientos de veces mayor. Cuesta modelar la dependencia con pocos datos. Conecta con Dependencia de cola y Cópulas.
 
-### B30-C35 — Modelos no estacionarios
+### B30-C25 — Modelos no estacionarios
 
 La pregunta es qué hacer cuando las reglas cambian con el tiempo. Un modelo estacionario supone parámetros fijos. Un modelo no estacionario deja que la posición, la escala o la forma dependan del tiempo o de otra variable, como una tendencia o un ciclo.
 
 La idea central es que el nivel de retorno deja de ser un único número y pasa a depender del año. Un ejemplo breve: si la posición sube cada año, un suceso que era de uno en cien puede pasar a ser de uno en cincuenta. Cuesta distinguir una tendencia real de una fluctuación. Conecta con Niveles de retorno y Backtesting.
 
-### B30-C36 — Backtesting de extremos
+### B30-C26 — Backtesting de extremos
 
 La pregunta es cómo comprobar si un modelo de riesgo extremo ha funcionado. El backtesting compara las predicciones con lo que realmente ocurrió: se cuenta cuántas veces las pérdidas superaron el cuantil anunciado y se compara con lo esperado.
 
 La idea central es que con sucesos raros la prueba tiene poca potencia. Un ejemplo breve: con un cuantil del 99 por ciento y 250 días, se esperan 2,5 superaciones; ver seis ocurre con probabilidad de un cuatro por ciento si el modelo es correcto. Cuesta aceptar que pocos datos no permitan veredictos firmes. Conecta con Expected shortfall y Estimación de parámetros.
 
-### B30-C37 — Comunicación de incertidumbre de catástrofes
+### B30-C27 — Comunicación de incertidumbre de catástrofes
 
 La pregunta es cómo explicar un riesgo extremo sin exagerar ni tranquilizar en falso. La idea central es que cada cifra debe ir acompañada de su incertidumbre, de sus supuestos y de una forma de leerla que no se preste a malentendidos.
 

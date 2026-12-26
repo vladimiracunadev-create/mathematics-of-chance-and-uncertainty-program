@@ -128,31 +128,31 @@ La lección de la figura es incómoda y valiosa. Mucha gente mira un gráfico de
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
 | [B53-C01 — Logit multinomial](B53-C01.md) | 📝 ficha (por desarrollar) | B24, B25, B51, B52 |
-| [B53-C03 — Plackett-Luce](B53-C03.md) | 📝 ficha (por desarrollar) | B24, B25, B51, B52 |
-| [B53-C05 — Ranking](B53-C05.md) | 📝 ficha (por desarrollar) | B24, B25, B51, B52 |
-| [B53-C07 — Calibración](B53-C07.md) | 📝 ficha (por desarrollar) | B24, B25, B51, B52 |
-| [B53-C09 — Variables latentes](B53-C09.md) | 📝 ficha (por desarrollar) | B24, B25, B51, B52 |
-| [B53-C11 — Incertidumbre](B53-C11.md) | 📝 ficha (por desarrollar) | B24, B25, B51, B52 |
-| [B53-C13 — Benter como caso](B53-C13.md) | 📝 ficha (por desarrollar) | B24, B25, B51, B52 |
-| [B53-C15 — Comparación con baseline](B53-C15.md) | 📝 ficha (por desarrollar) | B24, B25, B51, B52 |
-| [B53-C17 — Validación temporal](B53-C17.md) | 📝 ficha (por desarrollar) | B24, B25, B51, B52 |
-| [B53-C19 — Limitaciones](B53-C19.md) | 📝 ficha (por desarrollar) | B24, B25, B51, B52 |
-| [B53-C21 — Probabilidad de orden y ranking](B53-C21.md) | 📝 ficha (por desarrollar) | B24, B25, B51, B52 |
-| [B53-C22 — Modelo Bradley-Terry](B53-C22.md) | 📝 ficha (por desarrollar) | B24, B25, B51, B52 |
-| [B53-C23 — Modelos Plackett-Luce con empates](B53-C23.md) | 📝 ficha (por desarrollar) | B24, B25, B51, B52 |
-| [B53-C24 — Logit condicional](B53-C24.md) | 📝 ficha (por desarrollar) | B24, B25, B51, B52 |
-| [B53-C25 — Modelos multinomiales y efectos jerárquicos](B53-C25.md) | 📝 ficha (por desarrollar) | B24, B25, B51, B52 |
-| [B53-C26 — Efectos de pista y distancia](B53-C26.md) | 📝 ficha (por desarrollar) | B24, B25, B51, B52 |
-| [B53-C27 — Modelos de tiempo y supervivencia](B53-C27.md) | 📝 ficha (por desarrollar) | B24, B25, B51, B52 |
-| [B53-C28 — Datos censurados por abandono](B53-C28.md) | 📝 ficha (por desarrollar) | B24, B25, B51, B52 |
-| [B53-C29 — Interacciones caballo-jockey](B53-C29.md) | 📝 ficha (por desarrollar) | B24, B25, B51, B52 |
-| [B53-C30 — Validación por temporada](B53-C30.md) | 📝 ficha (por desarrollar) | B24, B25, B51, B52 |
-| [B53-C31 — Evaluación de probabilidades multiclase](B53-C31.md) | 📝 ficha (por desarrollar) | B24, B25, B51, B52 |
-| [B53-C32 — Calibración por subgrupos](B53-C32.md) | 📝 ficha (por desarrollar) | B24, B25, B51, B52 |
-| [B53-C33 — Baselines no informativos](B53-C33.md) | 📝 ficha (por desarrollar) | B24, B25, B51, B52 |
-| [B53-C34 — Estimación de incertidumbre](B53-C34.md) | 📝 ficha (por desarrollar) | B24, B25, B51, B52 |
-| [B53-C35 — Deriva entre hipódromos](B53-C35.md) | 📝 ficha (por desarrollar) | B24, B25, B51, B52 |
-| [B53-C36 — Sesgo de publicación y comparación científica](B53-C36.md) | 📝 ficha (por desarrollar) | B24, B25, B51, B52 |
+| [B53-C02 — Plackett-Luce](B53-C02.md) | 📝 ficha (por desarrollar) | B24, B25, B51, B52 |
+| [B53-C03 — Ranking](B53-C03.md) | 📝 ficha (por desarrollar) | B24, B25, B51, B52 |
+| [B53-C04 — Calibración](B53-C04.md) | 📝 ficha (por desarrollar) | B24, B25, B51, B52 |
+| [B53-C05 — Variables latentes](B53-C05.md) | 📝 ficha (por desarrollar) | B24, B25, B51, B52 |
+| [B53-C06 — Incertidumbre](B53-C06.md) | 📝 ficha (por desarrollar) | B24, B25, B51, B52 |
+| [B53-C07 — Benter como caso](B53-C07.md) | 📝 ficha (por desarrollar) | B24, B25, B51, B52 |
+| [B53-C08 — Comparación con baseline](B53-C08.md) | 📝 ficha (por desarrollar) | B24, B25, B51, B52 |
+| [B53-C09 — Validación temporal](B53-C09.md) | 📝 ficha (por desarrollar) | B24, B25, B51, B52 |
+| [B53-C10 — Limitaciones](B53-C10.md) | 📝 ficha (por desarrollar) | B24, B25, B51, B52 |
+| [B53-C11 — Probabilidad de orden y ranking](B53-C11.md) | 📝 ficha (por desarrollar) | B24, B25, B51, B52 |
+| [B53-C12 — Modelo Bradley-Terry](B53-C12.md) | 📝 ficha (por desarrollar) | B24, B25, B51, B52 |
+| [B53-C13 — Modelos Plackett-Luce con empates](B53-C13.md) | 📝 ficha (por desarrollar) | B24, B25, B51, B52 |
+| [B53-C14 — Logit condicional](B53-C14.md) | 📝 ficha (por desarrollar) | B24, B25, B51, B52 |
+| [B53-C15 — Modelos multinomiales y efectos jerárquicos](B53-C15.md) | 📝 ficha (por desarrollar) | B24, B25, B51, B52 |
+| [B53-C16 — Efectos de pista y distancia](B53-C16.md) | 📝 ficha (por desarrollar) | B24, B25, B51, B52 |
+| [B53-C17 — Modelos de tiempo y supervivencia](B53-C17.md) | 📝 ficha (por desarrollar) | B24, B25, B51, B52 |
+| [B53-C18 — Datos censurados por abandono](B53-C18.md) | 📝 ficha (por desarrollar) | B24, B25, B51, B52 |
+| [B53-C19 — Interacciones caballo-jockey](B53-C19.md) | 📝 ficha (por desarrollar) | B24, B25, B51, B52 |
+| [B53-C20 — Validación por temporada](B53-C20.md) | 📝 ficha (por desarrollar) | B24, B25, B51, B52 |
+| [B53-C21 — Evaluación de probabilidades multiclase](B53-C21.md) | 📝 ficha (por desarrollar) | B24, B25, B51, B52 |
+| [B53-C22 — Calibración por subgrupos](B53-C22.md) | 📝 ficha (por desarrollar) | B24, B25, B51, B52 |
+| [B53-C23 — Baselines no informativos](B53-C23.md) | 📝 ficha (por desarrollar) | B24, B25, B51, B52 |
+| [B53-C24 — Estimación de incertidumbre](B53-C24.md) | 📝 ficha (por desarrollar) | B24, B25, B51, B52 |
+| [B53-C25 — Deriva entre hipódromos](B53-C25.md) | 📝 ficha (por desarrollar) | B24, B25, B51, B52 |
+| [B53-C26 — Sesgo de publicación y comparación científica](B53-C26.md) | 📝 ficha (por desarrollar) | B24, B25, B51, B52 |
 <!-- clases:fin -->
 
 ## Clase por clase
@@ -165,151 +165,151 @@ La pregunta de esta clase es cómo repartir una probabilidad total entre varias 
 
 Un ejemplo breve: cinco caballos ficticios con puntuaciones 1,2, 0,8, 0,5, 0 y menos 0,5. La suma de las exponenciales es 8,8009 y el primer caballo recibe 37,7 por ciento. Lo que más cuesta es entender que solo importan las diferencias entre puntuaciones, no sus valores absolutos. Sumar tres a todas deja el reparto intacto. La clase conecta con Plackett-Luce, que extiende el reparto a órdenes completos, y con Logit condicional, que explica de dónde salen las puntuaciones.
 
-### B53-C03 — Plackett-Luce
+### B53-C02 — Plackett-Luce
 
 Esta clase responde a una pregunta natural: si el logit multinomial dice quién gana, ¿cómo se asigna probabilidad a todo el orden de llegada? La idea es elegir puesto a puesto. Primero se reparte el primer puesto entre todos. Luego se retira al ganador y se reparte el segundo entre los restantes con la misma fórmula, y así hasta el final. La probabilidad del orden es el producto de esos pasos.
 
 Con fuerzas 4, 3, 2 y 1, el orden A, B, C, D tiene probabilidad 0,1333 y el orden inverso 0,0095. Lo que cuesta es aceptar que un solo conjunto de fuerzas explique todos los órdenes a la vez. Es una enorme economía de parámetros, pero impone supuestos fuertes, que la clase de limitaciones retomará. Conecta con Ranking, con Probabilidad de orden y con Modelos Plackett-Luce con empates.
 
-### B53-C05 — Ranking
+### B53-C03 — Ranking
 
 La clase se pregunta qué es, matemáticamente, un ranking y cómo se compara un orden con otro. Un ranking es una permutación: una lista ordenada sin repeticiones. Se estudian maneras de medir cuánto se parecen dos permutaciones, por ejemplo contando los pares de elementos que aparecen en orden contrario en una y en otra.
 
 Un ejemplo breve: el orden A, B, C, D y el orden B, A, C, D se diferencian en un solo par, el de A y B, mientras que A, B, C, D y D, C, B, A difieren en los seis pares posibles. Lo que suele costar es distinguir entre acertar el ganador y acertar el orden entero, que son tareas de dificultad muy distinta. Se conecta con Plackett-Luce, que genera rankings aleatorios, y con Probabilidad de orden y ranking, que usa estas ideas para calcular probabilidades concretas.
 
-### B53-C07 — Calibración
+### B53-C04 — Calibración
 
 La pregunta es si las probabilidades de un modelo son honestas. Un modelo está calibrado si, entre todas las veces que dijo «treinta por ciento», el suceso ocurrió cerca del treinta por ciento de las veces. La calibración no dice si el modelo es útil para distinguir casos, solo si sus números significan lo que dicen.
 
 El método típico agrupa las predicciones en tramos y compara, tramo a tramo, la probabilidad media predicha con la frecuencia observada. Lo que cuesta es que cada tramo tiene pocos casos y el azar mueve mucho los porcentajes. La segunda figura del bloque lo muestra: con cuarenta casos, un tres sobre cuarenta no se distingue de un diez por ciento. La clase conecta con Evaluación de probabilidades multiclase, con Calibración por subgrupos y con Incertidumbre.
 
-### B53-C09 — Variables latentes
+### B53-C05 — Variables latentes
 
 Aquí se estudia lo que no se observa pero se supone que existe. La «habilidad» de un caballo no aparece en ningún registro; se infiere a partir de resultados. Una variable latente es una cantidad escondida que explica lo que sí vemos. La puntuación del logit multinomial es un ejemplo: es un número oculto del que se deriva la probabilidad.
 
 Un ejemplo breve: dos caballos que ganan el mismo número de carreras pueden tener habilidades distintas si uno corrió contra rivales mucho más fuertes. La habilidad latente intenta corregir ese contexto. Lo que cuesta es aceptar que la variable es una construcción del modelo, no una propiedad medida del animal. Conecta con Logit condicional, con Efectos jerárquicos y con la idea bayesiana de B24, porque estimar algo escondido exige hablar de incertidumbre.
 
-### B53-C11 — Incertidumbre
+### B53-C06 — Incertidumbre
 
 La clase pregunta cuánto no sabemos. Un modelo no devuelve solo un número, sino un número con un margen. Se distinguen dos fuentes. La incertidumbre aleatoria es el azar propio de la carrera, que ningún dato elimina. La incertidumbre epistémica viene de saber poco, por ejemplo de tener pocas carreras de un caballo, y puede reducirse con más datos.
 
 Un ejemplo breve: un caballo con tres carreras y otro con treinta pueden tener la misma habilidad estimada, pero la estimación del primero es mucho más vaga. Lo que cuesta es resistirse a reducir todo a un número único. Conecta con Estimación de incertidumbre, con Variables latentes y con la figura de calibración, donde las barras de error son una forma visible de esta idea.
 
-### B53-C13 — Benter como caso
+### B53-C07 — Benter como caso
 
 Esta clase usa un caso histórico conocido de la literatura como material de análisis, no como recomendación. Se trata de un trabajo publicado sobre cómo construir un modelo de logit multinomial a partir de muchas variables, combinarlo con otra fuente de información de probabilidades y evaluar si mejora. Los detalles concretos, las fechas y los resultados deben verificarse con la fuente primaria, porque no se reproducen aquí de memoria.
 
 Lo que se estudia son las preguntas del caso. ¿Qué datos se usaron? ¿Cómo se evaluó fuera de muestra? ¿Qué se comparó con qué? ¿Qué se puede y qué no se puede concluir de un informe de un solo autor? Lo que cuesta es separar los hechos del relato, y aprender a leer un caso con espíritu crítico. Conecta con Comparación con baseline y con Sesgo de publicación y comparación científica.
 
-### B53-C15 — Comparación con baseline
+### B53-C08 — Comparación con baseline
 
 La pregunta es respecto a qué se mide un modelo. Un baseline es un punto de referencia sencillo. Si un modelo sofisticado no supera a un baseline barato, la sofisticación no aporta nada. La idea central es que toda puntuación de un modelo solo tiene sentido al lado de la puntuación de otro.
 
 Ejemplo breve: en carreras de cuatro caballos, el baseline más tonto reparte un cuarto a cada uno y obtiene una pérdida logarítmica media de 1,3863. Un modelo que no baje de ahí no ha aprendido nada. Lo que cuesta es elegir un baseline justo, ni demasiado débil, que hace brillar al modelo, ni demasiado fuerte para el objetivo del estudio. Conecta con Baselines no informativos y con Validación temporal.
 
-### B53-C17 — Validación temporal
+### B53-C09 — Validación temporal
 
 Esta clase responde a por qué no se puede mezclar el pasado con el futuro. Un modelo que se evalúa con carreras que ya vio, o con carreras posteriores a las que usó para ajustarse, parece mejor de lo que es. La validación temporal respeta el orden del tiempo: se ajusta con lo anterior y se evalúa con lo posterior.
 
 Un ejemplo breve: si el modelo aprende de las carreras de enero a junio y se prueba en las de julio, la prueba imita el uso real. Si se mezclan al azar, una carrera de julio puede ayudar a predecir una de marzo, y eso es imposible en la vida real. Lo que cuesta es detectar las filtraciones sutiles de información. Conecta con Validación por temporada, con Deriva entre hipódromos y con Datos hípicos de B52.
 
-### B53-C19 — Limitaciones
+### B53-C10 — Limitaciones
 
 La clase pregunta qué no puede hacer un modelo. Aun con buenos datos, hay límites. La carrera es un suceso con mucho azar, los caballos cambian, las condiciones de pista varían y los datos reales llegan incompletos. Se estudia también que el supuesto de independencia entre alternativas, típico del logit, puede fallar si dos participantes son casi iguales.
 
 Ejemplo breve: si un caballo se retira y su cuota se reparte entre los demás en proporción, el modelo asume que cada uno gana lo mismo que le correspondía, y puede que no sea cierto. Lo que cuesta es aceptar que un modelo bueno sigue siendo un modelo. Conecta con casi todas las clases, y en particular con Sesgo de publicación y comparación científica.
 
-### B53-C21 — Probabilidad de orden y ranking
+### B53-C11 — Probabilidad de orden y ranking
 
 La pregunta de esta clase es cómo se obtienen probabilidades de eventos que dependen del orden: que A termine entre los dos primeros, que A llegue segundo, que B supere a C. La idea es sumar las probabilidades de todos los órdenes que cumplen la condición. Con cuatro caballos hay veinticuatro órdenes, y es fácil sumarlos.
 
 Con las fuerzas 4, 3, 2 y 1, la probabilidad de que A llegue segundo es 0,3159 y la de que esté entre los dos primeros es 0,7159. Lo que cuesta es que, al crecer el número de caballos, enumerar deja de ser viable y hay que simular. Conecta con Plackett-Luce, con Ranking y con Estimación de incertidumbre, porque la simulación tiene su propio error.
 
-### B53-C22 — Modelo Bradley-Terry
+### B53-C12 — Modelo Bradley-Terry
 
 Aquí se estudia el caso más simple: comparar de dos en dos. Cada participante tiene una fuerza positiva y la probabilidad de que uno supere a otro es su fuerza dividida entre la suma de las dos. Es el logit multinomial con solo dos opciones, y es la pieza con la que se construyen muchos sistemas de clasificación.
 
 Ejemplo breve: con fuerzas 1,5 y 0,5, la probabilidad de que el primero supere al segundo es 0,75. Lo que cuesta es pasar de comparaciones por pares a un orden total sin contradicciones: A supera a B y B supera a C no obliga a A a superar a C en cada carrera concreta, solo en probabilidad. Conecta con Plackett-Luce, del que es caso particular, y con Logit condicional.
 
-### B53-C23 — Modelos Plackett-Luce con empates
+### B53-C13 — Modelos Plackett-Luce con empates
 
 La clase se pregunta qué hacer cuando dos participantes terminan juntos. El modelo básico exige un orden estricto, pero las carreras pueden tener llegadas indistinguibles o dividirse una posición. Hay varias formas de ampliar el modelo, y cada una cambia las probabilidades.
 
 Un ejemplo breve: si A y B llegan juntos en primer lugar, ¿se cuenta como A, B, o como B, A, o como un evento distinto? La respuesta depende de una decisión de modelado que debe quedar escrita. Lo que cuesta es ver que ignorar el empate no es neutro, porque obliga a inventar un orden que no ocurrió. Conecta con Plackett-Luce, con Ranking y con la calidad de datos de B52.
 
-### B53-C24 — Logit condicional
+### B53-C14 — Logit condicional
 
 Esta clase responde cómo se conectan las puntuaciones con las características de cada participante. En el logit condicional, la puntuación es una combinación lineal de variables del participante: su edad, el peso asignado, la distancia hasta su salida. Los coeficientes son comunes a todos los caballos de la carrera, y la elección depende de las diferencias entre ellos.
 
 Ejemplo breve: si un coeficiente vale 0,4 para una variable que sube una unidad, las probabilidades relativas de ganar se multiplican por $e^{0,4}$, cerca de 1,49. Lo que cuesta es interpretar «relativas» y no confundirlas con un aumento de cuarenta puntos porcentuales. Conecta con Logit multinomial, con Variables latentes y con la regresión de B25.
 
-### B53-C25 — Modelos multinomiales y efectos jerárquicos
+### B53-C15 — Modelos multinomiales y efectos jerárquicos
 
 La pregunta es cómo tratar grupos que se parecen entre sí: caballos del mismo entrenador, carreras del mismo hipódromo. Un efecto jerárquico asume que los parámetros de cada grupo salen de una distribución común. Así, un grupo con pocos datos toma prestada información del conjunto, lo que se llama encogimiento.
 
 Un ejemplo breve: un entrenador con tres participantes no debería tener una estimación tan extrema como la de uno con trescientos. Lo que cuesta es entender que encoger no es ignorar, sino equilibrar. Conecta con la inferencia bayesiana de B24, con Variables latentes y con Efectos de pista y distancia.
 
-### B53-C26 — Efectos de pista y distancia
+### B53-C16 — Efectos de pista y distancia
 
 La clase pregunta si un caballo rinde igual en cualquier condición. La superficie, la distancia y el estado del terreno pueden favorecer a unos más que a otros. Se estudia cómo incluir estos efectos y cómo evitar inventar uno a partir de muy pocos casos.
 
 Ejemplo breve: un caballo que solo ha corrido dos veces en una distancia larga y ganó una no demuestra preferencia alguna. Lo que cuesta es distinguir una preferencia real de una coincidencia, y recordar que las condiciones de la pista cambian de un día a otro. Conecta con Efectos jerárquicos, con Interacciones caballo-jockey y con Hípica: estructura de B51.
 
-### B53-C27 — Modelos de tiempo y supervivencia
+### B53-C17 — Modelos de tiempo y supervivencia
 
 Se pregunta aquí si, en lugar de modelar el orden, conviene modelar el tiempo de llegada. Los modelos de supervivencia estudian cuánto tarda en ocurrir un suceso. Terminar una carrera puede verse como un suceso con su propio tiempo. Un tiempo menor significa llegar antes.
 
 Un ejemplo breve: dos caballos con tiempos medios casi iguales pueden tener distinto reparto de tiempos, y eso cambia la probabilidad de ganar. Lo que cuesta es que los tiempos dependen de la pista y de la distancia, y no son comparables sin ajustar. Conecta con Variables latentes, con Datos censurados por abandono y con Plackett-Luce, que puede verse como una consecuencia de ciertos modelos de tiempos.
 
-### B53-C28 — Datos censurados por abandono
+### B53-C18 — Datos censurados por abandono
 
 La clase pregunta qué hacer cuando un caballo no termina. Si abandona, su tiempo de llegada no existe, pero sabemos algo: que fue mayor que el momento del abandono, o que no llegó. Eso se llama censura. Descartar esos casos sesga el análisis, porque los abandonos no son un azar uniforme.
 
 Ejemplo breve: si de diez participantes dos no terminan y se calcula el tiempo medio solo con los ocho que sí terminaron, la media sale artificialmente buena. Lo que cuesta es decidir qué significa la censura en cada reglamento. Conecta con Modelos de tiempo y supervivencia y con los datos censurados de B52.
 
-### B53-C29 — Interacciones caballo-jockey
+### B53-C19 — Interacciones caballo-jockey
 
 La pregunta es si el efecto de un caballo y el de su jinete simplemente se suman o si se potencian. Una interacción es un efecto que solo aparece cuando se combinan dos factores. Es una idea general de la regresión que aquí tiene una aplicación concreta.
 
 Ejemplo breve: un jinete puede aportar una ventaja con un tipo de caballo y no con otro. Lo que cuesta es que cada pareja caballo-jinete tiene muy pocas carreras, así que cualquier interacción estimada es inestable y exige encogimiento. Conecta con Efectos jerárquicos, con Incertidumbre y con la prudencia causal de B25.
 
-### B53-C30 — Validación por temporada
+### B53-C20 — Validación por temporada
 
 Aquí se aplica la validación temporal a un calendario real. Las temporadas tienen su ritmo: cambian los caballos, los jinetes, las categorías y a veces los reglamentos. Evaluar por temporadas completas, ajustando con las anteriores y probando en la siguiente, imita mejor el uso futuro del modelo.
 
 Ejemplo breve: si el modelo se ajusta con tres temporadas y se prueba en la cuarta, el resultado muestra cómo se comportaría ante datos nuevos. Lo que cuesta es tener suficientes temporadas y no repetir tantas veces la prueba que, por casualidad, alguna salga bien. Conecta con Validación temporal, con Deriva entre hipódromos y con Sesgo de publicación.
 
-### B53-C31 — Evaluación de probabilidades multiclase
+### B53-C21 — Evaluación de probabilidades multiclase
 
 La pregunta es cómo se puntúa un pronóstico que reparte probabilidad entre más de dos opciones. Se estudian la pérdida logarítmica y la puntuación de Brier. Ambas son reglas propias: se maximizan cuando el modelo declara honestamente su mejor estimación.
 
 Ejemplo comprobado: en seis carreras ficticias de cuatro caballos, un modelo obtiene una pérdida logarítmica media de 1,1333 y una puntuación de Brier de 0,5992. El baseline uniforme obtiene 1,3863 y 0,75. Lo que cuesta es que acertar el ganador no basta: el modelo también debe haber dado probabilidades razonables al resto. Conecta con Calibración, con Baselines y con Comparación con baseline.
 
-### B53-C32 — Calibración por subgrupos
+### B53-C22 — Calibración por subgrupos
 
 La clase pregunta si el modelo está calibrado para todos por igual. Puede estar bien calibrado en general y fallar para los caballos jóvenes, para una distancia concreta o para un hipódromo. Se estudia cómo comprobarlo y los riesgos de revisar demasiados subgrupos.
 
 Ejemplo breve: si se examinan veinte subgrupos, es normal que uno parezca mal calibrado por pura casualidad. Lo que cuesta es equilibrar la exigencia de revisar con la tentación de ver señales donde solo hay ruido. Conecta con Calibración, con Estimación de incertidumbre y con Deriva entre hipódromos.
 
-### B53-C33 — Baselines no informativos
+### B53-C23 — Baselines no informativos
 
 Se pregunta aquí qué sería un modelo que no sabe nada. El baseline uniforme reparte la probabilidad por igual. Otro baseline usa solo la frecuencia histórica de cada posición de salida. Sirven para saber cuánto aporta cada ingrediente nuevo.
 
 Ejemplo breve: con ocho participantes, el baseline uniforme da una pérdida logarítmica de 2,0794, es decir, el logaritmo natural de ocho. Lo que cuesta es no confundir «no informativo» con «tonto»: algunos baselines simples son sorprendentemente difíciles de batir. Conecta con Comparación con baseline y con Evaluación multiclase.
 
-### B53-C34 — Estimación de incertidumbre
+### B53-C24 — Estimación de incertidumbre
 
 La clase responde cómo se pone un margen de error a una métrica de evaluación. Una técnica sencilla es el remuestreo, o bootstrap: se repite muchas veces el cálculo con muestras tomadas con reemplazo de los mismos datos, y se observa cuánto varía el resultado.
 
 Ejemplo comprobado: con doscientas carreras simuladas, la pérdida logarítmica media fue 1,7883 y el intervalo por remuestreo fue aproximadamente de 1,67 a 1,91. Lo que cuesta es entender que un intervalo no dice que el valor verdadero esté dentro con seguridad, sino que describe la variabilidad del método. Conecta con Incertidumbre, con Calibración por subgrupos y con la inferencia de B24.
 
-### B53-C35 — Deriva entre hipódromos
+### B53-C25 — Deriva entre hipódromos
 
 La pregunta es qué ocurre cuando el modelo se entrena en un lugar y se usa en otro, o cuando el lugar cambia con el tiempo. La deriva es el cambio en la distribución de los datos. Un modelo que aprendió en una pista puede perder calidad en otra con superficie, distancias o reglamentos distintos.
 
 Ejemplo breve: si el modelo se ajusta con datos de una pista de arena y se aplica en una de césped, sus coeficientes de superficie no se transfieren. Lo que cuesta es detectar la deriva a tiempo, antes de que dañe la calidad de las predicciones. Conecta con Validación temporal, con Datos hípicos de B52 y con Calibración por subgrupos.
 
-### B53-C36 — Sesgo de publicación y comparación científica
+### B53-C26 — Sesgo de publicación y comparación científica
 
 La última clase se pregunta cómo leer resultados ajenos. Se publican más los éxitos que los fracasos, y se prueban muchos modelos antes de presentar el mejor. Ese filtro hace que lo publicado parezca más prometedor que lo real. La comparación científica honesta pide protocolos fijados de antemano, datos compartidos y métricas acordadas.
 
