@@ -74,7 +74,7 @@ Portal modular y accesible; coordinador de agentes ejecutable; índice vectorial
 ## 🔜 Siguientes pasos
 
 1. Revisión humana independiente de las 5 clases piloto.
-2. Desarrollar B01-C11 y el resto de B01 por prerrequisitos.
+2. Desarrollar B01-C06 y el resto de B01 por prerrequisitos.
 3. Verificar las referencias R28 y R29 abriéndolas.
 4. Refactorizar el portal (carga por bloque, filtros, estado).
 5. Medir recursos y probar en más plataformas.

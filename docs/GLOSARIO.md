@@ -32,7 +32,7 @@ Términos esenciales, con su equivalente en inglés. El glosario extendido de la
 | Término | English | Qué significa aquí |
 |---|---|---|
 | Bloque | block | Un tema que agrupa varias clases (B01, B02, …); hay 108 |
-| Clase | lesson / class | Un documento de estudio con un objetivo propio; identificada como `B01-C05` |
+| Clase | lesson / class | Un documento de estudio con un objetivo propio; identificada como `B01-C03` |
 | Clase prevista | planned lesson | Una ficha del temario, aún sin escribir. Antes se llamaba «unidad» |
 | Clase desarrollada | developed lesson | Clase escrita que pasa el validador automático |
 | Clase revisada / aprobada | reviewed / approved | Revisada o aprobada por una persona; hoy ninguna |

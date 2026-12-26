@@ -121,28 +121,28 @@ Para leer el cuadro, empieza por la casilla de arriba a la derecha: elegir sin r
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
 | [B11-C01 — Regla aditiva](B11-C01.md) | ✅ desarrollada | B01, B06 |
-| [B11-C03 — Regla multiplicativa](B11-C03.md) | ✅ desarrollada | B01, B06 |
-| [B11-C05 — Factorial](B11-C05.md) | ✅ desarrollada | B01, B06 |
-| [B11-C07 — Permutaciones](B11-C07.md) | ✅ desarrollada | B01, B06 |
-| [B11-C09 — Variaciones](B11-C09.md) | ✅ desarrollada | B01, B06 |
-| [B11-C11 — Combinaciones](B11-C11.md) | ✅ desarrollada | B01, B06 |
-| [B11-C13 — Repeticiones](B11-C13.md) | ✅ desarrollada | B01, B06 |
-| [B11-C15 — Multiconjuntos](B11-C15.md) | ✅ desarrollada | B01, B06 |
-| [B11-C17 — Coeficientes binomiales](B11-C17.md) | ✅ desarrollada | B01, B06 |
-| [B11-C19 — Triángulo de Pascal](B11-C19.md) | ✅ desarrollada | B01, B06 |
-| [B11-C21 — Principio de biyección](B11-C21.md) | ✅ desarrollada | B01, B06 |
-| [B11-C22 — Orden con y sin reemplazo](B11-C22.md) | ✅ desarrollada | B01, B06 |
-| [B11-C23 — Selección sin orden](B11-C23.md) | ✅ desarrollada | B01, B06 |
-| [B11-C24 — Conteo de arreglos con elementos repetidos](B11-C24.md) | ✅ desarrollada | B01, B06 |
-| [B11-C25 — Coeficientes multinomiales](B11-C25.md) | ✅ desarrollada | B01, B06 |
-| [B11-C26 — Identidades de Pascal y Vandermonde](B11-C26.md) | ✅ desarrollada | B01, B06 |
-| [B11-C27 — Estrellas y barras](B11-C27.md) | ✅ desarrollada | B01, B06 |
-| [B11-C28 — Conteo por complemento](B11-C28.md) | ✅ desarrollada | B01, B06 |
-| [B11-C29 — Doble conteo](B11-C29.md) | ✅ desarrollada | B01, B06 |
-| [B11-C30 — Enumeración lexicográfica](B11-C30.md) | ✅ desarrollada | B01, B06 |
-| [B11-C31 — Muestreo uniforme de combinaciones](B11-C31.md) | ✅ desarrollada | B01, B06 |
-| [B11-C32 — Verificación de conteos pequeños](B11-C32.md) | ✅ desarrollada | B01, B06 |
-| [B11-C33 — Crecimiento de C(n,k) con k fijo y variable](B11-C33.md) | ✅ desarrollada | B01, B06 |
+| [B11-C02 — Regla multiplicativa](B11-C02.md) | ✅ desarrollada | B01, B06 |
+| [B11-C03 — Factorial](B11-C03.md) | ✅ desarrollada | B01, B06 |
+| [B11-C04 — Permutaciones](B11-C04.md) | ✅ desarrollada | B01, B06 |
+| [B11-C05 — Variaciones](B11-C05.md) | ✅ desarrollada | B01, B06 |
+| [B11-C06 — Combinaciones](B11-C06.md) | ✅ desarrollada | B01, B06 |
+| [B11-C07 — Repeticiones](B11-C07.md) | ✅ desarrollada | B01, B06 |
+| [B11-C08 — Multiconjuntos](B11-C08.md) | ✅ desarrollada | B01, B06 |
+| [B11-C09 — Coeficientes binomiales](B11-C09.md) | ✅ desarrollada | B01, B06 |
+| [B11-C10 — Triángulo de Pascal](B11-C10.md) | ✅ desarrollada | B01, B06 |
+| [B11-C11 — Principio de biyección](B11-C11.md) | ✅ desarrollada | B01, B06 |
+| [B11-C12 — Orden con y sin reemplazo](B11-C12.md) | ✅ desarrollada | B01, B06 |
+| [B11-C13 — Selección sin orden](B11-C13.md) | ✅ desarrollada | B01, B06 |
+| [B11-C14 — Conteo de arreglos con elementos repetidos](B11-C14.md) | ✅ desarrollada | B01, B06 |
+| [B11-C15 — Coeficientes multinomiales](B11-C15.md) | ✅ desarrollada | B01, B06 |
+| [B11-C16 — Identidades de Pascal y Vandermonde](B11-C16.md) | ✅ desarrollada | B01, B06 |
+| [B11-C17 — Estrellas y barras](B11-C17.md) | ✅ desarrollada | B01, B06 |
+| [B11-C18 — Conteo por complemento](B11-C18.md) | ✅ desarrollada | B01, B06 |
+| [B11-C19 — Doble conteo](B11-C19.md) | ✅ desarrollada | B01, B06 |
+| [B11-C20 — Enumeración lexicográfica](B11-C20.md) | ✅ desarrollada | B01, B06 |
+| [B11-C21 — Muestreo uniforme de combinaciones](B11-C21.md) | ✅ desarrollada | B01, B06 |
+| [B11-C22 — Verificación de conteos pequeños](B11-C22.md) | ✅ desarrollada | B01, B06 |
+| [B11-C23 — Crecimiento de C(n,k) con k fijo y variable](B11-C23.md) | ✅ desarrollada | B01, B06 |
 <!-- clases:fin -->
 
 ## Clase por clase
@@ -155,133 +155,133 @@ La pregunta de esta clase es cómo se cuenta cuando hay varias alternativas excl
 
 Un ejemplo breve: una biblioteca tiene 12 novelas y 8 libros de ciencia. Si eliges un solo libro, hay 20 opciones. Pero si algunos libros contaran como novela y como ciencia a la vez, esa suma contaría dos veces los repetidos. Lo que suele costar es justamente ese filo: comprobar que las alternativas de verdad son excluyentes. La clase enseña a dividir un problema en casos que no se pisan. Conecta con la clase de conteo por complemento, que es la regla aditiva escrita al revés, y con la regla multiplicativa, que gobierna las decisiones sucesivas.
 
-### B11-C03 — Regla multiplicativa
+### B11-C02 — Regla multiplicativa
 
 Aquí se responde a cómo se cuenta cuando hay decisiones una detrás de otra. Si para vestirte eliges una camisa entre 3 y un pantalón entre 4, el total de conjuntos distintos es 3 por 4, es decir, 12. La idea central es el árbol de decisiones: cada rama del primer paso se abre en tantas ramas como opciones tenga el segundo, y el total son las hojas del árbol. En lenguaje de conjuntos, es el tamaño de un producto cartesiano.
 
 Un ejemplo breve: una clave con dos letras, la primera entre 26 y la segunda entre 26, admite 26 por 26, es decir, 676 claves. Lo que más cuesta es advertir cuándo el número de opciones del segundo paso depende del primero. Si la segunda letra debe ser distinta de la primera, ya no son 26, sino 25. La regla sigue valiendo, pero hay que contar las opciones que quedan en cada paso. La clase conecta con casi todo el resto del bloque: el factorial, las permutaciones y las variaciones son aplicaciones directas de este principio.
 
-### B11-C05 — Factorial
+### B11-C03 — Factorial
 
 La pregunta es de cuántas maneras se pueden ordenar n objetos distintos en fila. Para el primer puesto hay n candidatos, para el segundo quedan n menos uno, y así hasta el último puesto, donde queda uno solo. El producto de todos esos números es el factorial de n, que se escribe `n!`. Por convenio, el factorial de cero vale uno, porque hay exactamente una manera de ordenar nada: la fila vacía.
 
 Un ejemplo breve: tres libros se pueden alinear en una estantería de 3 por 2 por 1, es decir, 6 maneras. Con diez libros son 3.628.800 maneras. La idea que más cuesta es la rapidez del crecimiento. Cada libro nuevo multiplica el total, y no lo suma, así que los números se disparan: con veinte libros ya son más de dos trillones, y con cincuenta y dos cartas de una baraja la cifra tiene sesenta y ocho dígitos. La clase conecta con las permutaciones, que son el uso inmediato del factorial, y con la clase de crecimiento, donde se compara la velocidad de distintas funciones.
 
-### B11-C07 — Permutaciones
+### B11-C04 — Permutaciones
 
 Aquí se estudia qué es ordenar todos los elementos de un grupo y cómo cambia el resultado cuando algunos elementos se parecen. Una permutación es una ordenación de todos los objetos del conjunto. Si los objetos son distintos, hay `n!` permutaciones. La clase también introduce las permutaciones circulares, donde girar la fila entera no genera un orden nuevo, y las que imponen condiciones, como que dos personas estén juntas o separadas.
 
 Un ejemplo breve: cuatro amigos se sientan en una fila, pero dos de ellos exigen estar uno al lado del otro. Se pegan en un bloque, se ordenan los tres elementos resultantes de 3 por 2 por 1 maneras y se multiplica por 2 por el orden interno del bloque: 12 en total. Lo que suele costar es decidir si las posiciones cuentan como distintas. En una mesa redonda sin cabecera, los giros se consideran el mismo arreglo. La clase conecta con el factorial, del que depende, y con los arreglos con elementos repetidos, donde el recuento baja porque ciertos objetos son indistinguibles.
 
-### B11-C09 — Variaciones
+### B11-C05 — Variaciones
 
 La pregunta ahora es de cuántas maneras se pueden elegir k objetos de entre n, cuando el orden importa y no se repite ninguno. Es la situación de un podio: oro, plata y bronce entre diez corredores. Para el primero hay 10 candidatos, para el segundo 9 y para el tercero 8, y el total es 10 por 9 por 8, es decir, 720. La fórmula general es `n!/(n−k)!`, que equivale a multiplicar k factores decrecientes empezando por n.
 
 Un ejemplo breve: con 26 letras y claves de cuatro letras todas distintas, hay 26 por 25 por 24 por 23, o sea 358.800 claves. Lo que más cuesta es reconocer que «variaciones» y «permutaciones» son la misma idea con distinto alcance: la permutación ordena todos, la variación ordena solo una parte. En algunos textos se llaman «permutaciones de n tomados de k en k», y conviene saberlo para leer otras fuentes. La clase conecta con las combinaciones, que se obtienen de las variaciones al olvidar el orden, y con el muestreo sin reemplazo.
 
-### B11-C11 — Combinaciones
+### B11-C06 — Combinaciones
 
 Aquí se responde a cuántos grupos de k elementos se pueden formar entre n cuando el orden no importa y no hay repetición. Un comité de tres personas elegido entre diez es un caso típico: da lo mismo en qué orden se nombren. La idea central es dividir. Las variaciones cuentan cada grupo tantas veces como órdenes tiene, que son `k!`, así que el número de combinaciones es `n!/(k!(n−k)!)`, que se escribe `C(n,k)`.
 
 Un ejemplo breve: las parejas posibles entre cuatro personas son 4 por 3 entre 2, es decir, 6. Entre diez personas, los comités de tres son 120. Lo que cuesta es la pregunta de arranque, la de saber cuándo el orden es irrelevante. Si los tres elegidos tienen cargos distintos, el orden sí importa y se vuelve a las variaciones. La clase conecta con los coeficientes binomiales, que son estos mismos números con otro nombre, y con la selección sin orden, que la amplía con más ejemplos y confusiones típicas.
 
-### B11-C13 — Repeticiones
+### B11-C07 — Repeticiones
 
 La pregunta es qué pasa cuando se puede elegir el mismo objeto más de una vez y el orden sigue importando. Es el caso de las claves de cuatro letras en las que cada letra puede repetirse. En cada puesto hay las mismas opciones, así que el total es `n^k`: con 26 letras y 4 puestos son 26 elevado a 4, que da 456.976 claves. Es la regla multiplicativa en su forma más limpia, porque las opciones no dependen de lo ya elegido.
 
 Un ejemplo breve: lanzar una moneda 10 veces y anotar la secuencia de caras y cruces da 2 elevado a 10, es decir, 1.024 secuencias. Lo que suele costar es distinguir esta situación de la de las variaciones sin repetición, porque ambas parecen elegir «k de n con orden». La diferencia está en si el objeto elegido vuelve a estar disponible. La clase conecta con el orden con y sin reemplazo y con los multiconjuntos, donde se mantiene la repetición pero se olvida el orden.
 
-### B11-C15 — Multiconjuntos
+### B11-C08 — Multiconjuntos
 
 Aquí se estudia cómo contar selecciones con repetición donde el orden no importa. Un multiconjunto es una colección en la que un elemento puede aparecer varias veces, y solo cuenta cuántas veces aparece cada uno. Si compras 4 helados entre 3 sabores, lo que importa es cuántos de cada sabor te llevas, no el orden en que los pides.
 
 Un ejemplo breve: con 3 sabores y 4 helados hay `C(3+4−1,4)`, que es `C(6,4)`, es decir, 15 selecciones posibles. Se puede comprobar listándolas con `itertools.combinations_with_replacement`. Lo que más cuesta es entender por qué la fórmula tiene ese «más k menos uno»: no es magia, es el truco de estrellas y barras que se verá más adelante. La clase conecta con ese truco, con las repeticiones, de las que se obtiene al olvidar el orden, y con las combinaciones, de las que se diferencia en que aquí un elemento puede elegirse varias veces.
 
-### B11-C17 — Coeficientes binomiales
+### B11-C09 — Coeficientes binomiales
 
 La pregunta es qué relación hay entre los números de combinaciones y el desarrollo de una potencia de un binomio. Al desarrollar `(a+b)^n`, el coeficiente que acompaña a `a^(n−k) b^k` es exactamente `C(n,k)`. La razón es de conteo: de los n factores `(a+b)`, hay que elegir en cuáles k se toma `b`, y hay `C(n,k)` maneras de hacerlo. Por eso a `C(n,k)` se le llama coeficiente binomial.
 
 Un ejemplo breve: `(a+b)^3` es `a^3 + 3a^2b + 3ab^2 + b^3`, y los coeficientes 1, 3, 3, 1 son `C(3,0)`, `C(3,1)`, `C(3,2)` y `C(3,3)`. Lo que cuesta es ver la relación entre un cálculo algebraico y un conteo. La clase también muestra propiedades útiles, como la simetría `C(n,k) = C(n,n−k)`, y que la suma de los coeficientes de una fila es `2^n`. Conecta con el triángulo de Pascal, que los dispone en una tabla, y con el álgebra de B02.
 
-### B11-C19 — Triángulo de Pascal
+### B11-C10 — Triángulo de Pascal
 
 Aquí se responde a cómo calcular los coeficientes binomiales sin fórmulas ni factoriales. El triángulo de Pascal es una tabla triangular: cada fila empieza y termina con uno, y cada número interior es la suma de los dos que tiene encima. La fila n contiene los coeficientes `C(n,0)`, `C(n,1)` y así hasta `C(n,n)`. La regla de formación equivale a la identidad `C(n,k) = C(n−1,k−1) + C(n−1,k)`.
 
 Un ejemplo breve: la fila 4 es 1, 4, 6, 4, 1, y la fila 5 sale sumando: 1, 5, 10, 10, 5, 1. Lo que suele costar es la numeración, porque la primera fila es la número cero. La clase muestra patrones que se pueden descubrir con un lápiz: la simetría, que cada fila suma una potencia de dos y que la diagonal siguiente a los bordes contiene los números naturales. Conecta con los coeficientes binomiales, que es lo que contiene, y con las identidades de Pascal y Vandermonde, que explican por qué funciona.
 
-### B11-C21 — Principio de biyección
+### B11-C11 — Principio de biyección
 
 La pregunta de esta clase es cómo contar algo difícil comparándolo con algo fácil. Una biyección es una correspondencia uno a uno entre dos conjuntos: a cada elemento del primero le toca exactamente uno del segundo, y viceversa. Si existe, los dos conjuntos tienen el mismo tamaño, aunque sus elementos sean de naturaleza muy distinta.
 
 Un ejemplo breve: los subconjuntos de un conjunto de 3 elementos se corresponden con las cadenas de tres bits, donde un 1 significa «el elemento está» y un 0 «no está». Hay 2 elevado a 3, es decir, 8 cadenas, y por tanto 8 subconjuntos. Lo que cuesta es diseñar la correspondencia y demostrar que no pierde ni duplica casos. La clase conecta con el doble conteo, otra técnica de demostración, y con las estrellas y barras, que es una biyección entre repartos y cadenas de símbolos.
 
-### B11-C22 — Orden con y sin reemplazo
+### B11-C12 — Orden con y sin reemplazo
 
 Aquí se pregunta qué ocurre al muestrear una población según si el elemento extraído vuelve o no a ella. Con reemplazo, cada extracción es una nueva decisión con las mismas opciones, y el número de secuencias de k extracciones entre n elementos es `n^k`. Sin reemplazo, cada extracción reduce las opciones, y el número de secuencias es `n!/(n−k)!`.
 
 Un ejemplo breve: sacar 3 bolas de una urna de 10 bolas numeradas y anotar el orden da 1.000 secuencias si la bola se devuelve y 720 si no se devuelve. Lo que suele costar es que el enunciado no siempre lo dice con claridad, y hay que leerlo con atención. La clase conecta con las repeticiones y las variaciones, a las que da un marco común, y anticipa las distribuciones binomial e hipergeométrica de bloques posteriores, que se distinguen justamente por esta pregunta.
 
-### B11-C23 — Selección sin orden
+### B11-C13 — Selección sin orden
 
 La pregunta es qué cambia cuando el resultado de una selección es un grupo y no una secuencia. Aquí se vuelve a las combinaciones y se practica con más variedad: comités con restricciones, manos de cartas, equipos con roles repartidos, selecciones de varias categorías a la vez. El método habitual es dividir la selección en partes independientes y multiplicar.
 
 Un ejemplo breve: un comité de 5 personas con exactamente 2 mujeres y 3 hombres, elegidas entre 4 mujeres y 6 hombres, se cuenta como `C(4,2)` por `C(6,3)`, es decir, 6 por 20, o sea 120. Lo que suele costar es combinar bien las dos reglas, la multiplicativa entre grupos y la de combinaciones dentro de cada grupo. Conecta con el conteo por complemento, útil cuando la condición es «al menos uno», y con las identidades de Pascal y Vandermonde, que cuentan lo mismo de otra forma.
 
-### B11-C24 — Conteo de arreglos con elementos repetidos
+### B11-C14 — Conteo de arreglos con elementos repetidos
 
 Aquí se responde a cuántas palabras distintas se pueden formar reordenando las letras de una palabra que tiene letras repetidas. Si todas las letras fueran distintas, serían `n!`. Pero intercambiar dos letras iguales no produce una palabra nueva, de modo que hay que dividir por los factoriales de las repeticiones.
 
 Un ejemplo breve: las letras de «AABBC» pueden ordenarse de 5! entre 2! por 2!, que es 30 maneras. Se puede comprobar generando las permutaciones con `itertools` y eliminando duplicados. Lo que cuesta es entender por qué se divide: cada ordenación aparece tantas veces como formas hay de permutar las letras iguales entre sí. La clase conecta con las permutaciones, de las que es una extensión natural, y con los coeficientes multinomiales, que son su forma general.
 
-### B11-C25 — Coeficientes multinomiales
+### B11-C15 — Coeficientes multinomiales
 
 La pregunta es cómo repartir n objetos distintos en grupos de tamaños fijos, y cómo se generaliza el binomio a más de dos términos. El coeficiente multinomial es `n!` dividido entre el producto de los factoriales de los tamaños de los grupos. Cuando hay dos grupos, es el coeficiente binomial de siempre.
 
 Un ejemplo breve: repartir 10 personas en un grupo de 5, otro de 3 y otro de 2 admite 10! entre 5! por 3! por 2!, es decir, 2.520 maneras. Lo que suele costar es distinguir si los grupos tienen nombre o son intercambiables. Si dos grupos son del mismo tamaño y no se distinguen, hay que dividir otra vez. La clase conecta con los arreglos con elementos repetidos, que son el mismo cálculo con otro enunciado, y con el desarrollo de `(a+b+c)^n`.
 
-### B11-C26 — Identidades de Pascal y Vandermonde
+### B11-C16 — Identidades de Pascal y Vandermonde
 
 Aquí se estudia por qué ciertas igualdades entre coeficientes binomiales son ciertas, y no solo cómo comprobarlas. La identidad de Pascal dice que `C(n,k)` es `C(n−1,k−1) + C(n−1,k)`. Se explica con un argumento de conteo: al formar un grupo de k entre n, o contiene a un elemento fijado, o no lo contiene, y esos dos casos no se solapan. La identidad de Vandermonde dice que la suma de `C(m,j)` por `C(n,k−j)` sobre todos los valores de j es `C(m+n,k)`.
 
 Un ejemplo breve: formar un grupo de 3 entre 5 hombres y 4 mujeres da 84 grupos, y también se obtiene sumando según cuántos hombres contenga el grupo. Lo que cuesta es pasar de una prueba algebraica a una prueba por conteo, que es más corta y más reveladora. La clase conecta con el triángulo de Pascal, del que explica la regla, y con el doble conteo, que es la técnica detrás de estas demostraciones.
 
-### B11-C27 — Estrellas y barras
+### B11-C17 — Estrellas y barras
 
 La pregunta es cuántas maneras hay de repartir n objetos idénticos entre k cajas. Se dibujan los objetos como estrellas y las separaciones entre cajas como barras. Un reparto es una fila de n estrellas y k menos uno barras, y basta elegir en cuáles de las `n+k−1` posiciones van las barras. El resultado es `C(n+k−1,k−1)`.
 
 Un ejemplo breve: repartir 10 monedas iguales entre 4 cajas admite `C(13,3)`, es decir, 286 maneras. Si cada caja debe tener al menos una moneda, se reparten primero cuatro monedas, una a cada caja, y se distribuyen las seis restantes: `C(9,3)`, es decir, 84. Lo que suele costar es adaptar el método cuando hay mínimos o máximos en cada caja. La clase conecta con los multiconjuntos, que cuentan lo mismo con otro disfraz, y con el principio de biyección, que justifica el dibujo.
 
-### B11-C28 — Conteo por complemento
+### B11-C18 — Conteo por complemento
 
 Aquí se responde a cómo contar «al menos uno» sin enumerar todos los casos. La idea es contar lo contrario y restarlo del total: el número de casos favorables es el total menos los casos desfavorables. Funciona cuando la condición opuesta es más sencilla de contar que la condición original.
 
 Un ejemplo breve: en un comité de 5 personas elegido entre 4 mujeres y 6 hombres, ¿cuántos tienen al menos una mujer? El total es `C(10,5)`, que vale 252, y los comités sin ninguna mujer son `C(6,5)`, que vale 6. La respuesta es 246, sin tener que sumar los casos con 1, 2, 3 o 4 mujeres. Lo que cuesta es definir bien el complemento: lo contrario de «al menos una» es «ninguna», y no «exactamente una». La clase conecta con la regla aditiva, de la que es una consecuencia directa, y con las probabilidades de bloques posteriores, donde la misma idea se llama probabilidad del suceso contrario.
 
-### B11-C29 — Doble conteo
+### B11-C19 — Doble conteo
 
 La pregunta es cómo obtener una igualdad contando la misma colección de dos maneras distintas. Si dos procedimientos correctos cuentan lo mismo, sus resultados deben coincidir. Esa coincidencia se convierte en una identidad, y muchas veces en una demostración sin álgebra.
 
 Un ejemplo breve: en una reunión de 6 personas, cada una saluda a las otras 5. Sumando los saludos desde el punto de vista de cada persona salen 30, pero cada apretón de manos se ha contado dos veces, uno por cada persona, así que hay 15 apretones, que es `C(6,2)`. Lo que cuesta es elegir qué cosa se cuenta y desde qué dos puntos de vista. La clase conecta con el principio de biyección, con las identidades de Pascal y Vandermonde y con la verificación de conteos pequeños, donde se contrasta un conteo con el otro.
 
-### B11-C30 — Enumeración lexicográfica
+### B11-C20 — Enumeración lexicográfica
 
 Aquí se estudia cómo listar todas las combinaciones de manera ordenada, sin saltarse ninguna y sin repetirla. El orden lexicográfico es el del diccionario: se compara la primera posición, y si coinciden, la siguiente. Con él, cada combinación ocupa un lugar único en la lista, y se puede pasar de una a la siguiente con un procedimiento mecánico.
 
 Un ejemplo breve: las combinaciones de 3 elementos entre 1 y 6 son 20, y la lista empieza por 123, 124, 125, 126 y 134. La combinación 2, 4, 5 ocupa el lugar 14. Lo que suele costar es el paso de «siguiente combinación», que consiste en avanzar la última posición que aún puede crecer y reiniciar las siguientes. La clase conecta con el muestreo uniforme, que necesita numerar las combinaciones, y con la verificación de conteos, que depende de listar los casos.
 
-### B11-C31 — Muestreo uniforme de combinaciones
+### B11-C21 — Muestreo uniforme de combinaciones
 
 La pregunta es cómo elegir un grupo al azar de modo que todos los grupos posibles tengan la misma probabilidad. Una idea ingenua es sortear un elemento tras otro, pero esa idea solo es correcta si se hace sin reemplazo y con cuidado. Otra es numerar las combinaciones, sortear un número y recuperar la combinación asociada.
 
 Un ejemplo breve: para elegir 3 estudiantes entre 6, hay 20 grupos posibles, y cada uno debe salir con probabilidad un veinteavo. Lo que cuesta es convencerse de que un procedimiento es de verdad uniforme, y no solo «parece razonable». La clase enseña a comprobarlo contando frecuencias en una simulación pequeña. Conecta con la enumeración lexicográfica, que da la numeración, y con el muestreo sin reemplazo de la clase de orden con y sin reemplazo. Se trabaja siempre con datos sintéticos y generadores pseudoaleatorios.
 
-### B11-C32 — Verificación de conteos pequeños
+### B11-C22 — Verificación de conteos pequeños
 
 Aquí se responde a cómo comprobar que un conteo es correcto antes de confiar en él. La técnica es sencilla: tomar una versión pequeña del problema, enumerar todos los casos con un programa o a mano y comparar con la fórmula. Si coinciden en varios tamaños, la confianza crece. Si no, algo está mal en el planteamiento.
 
 Un ejemplo breve: para contar cadenas de 8 bits sin dos unos seguidos se podría proponer una fórmula, pero generar las 256 cadenas y filtrarlas da la respuesta exacta, que es 55. Lo que suele costar es resistir la tentación de fiarse de una fórmula que «suena bien». La clase conecta con todas las anteriores, porque cada conteo del bloque se puede verificar así, y con el doble conteo, que ofrece un segundo método independiente.
 
-### B11-C33 — Crecimiento de C(n,k) con k fijo y variable
+### B11-C23 — Crecimiento de C(n,k) con k fijo y variable
 
 La pregunta final del bloque es qué tan deprisa crecen los coeficientes binomiales. Con k fijo, `C(n,k)` crece como un polinomio en n: para k igual a 2 es `n(n−1)/2`, que se multiplica por algo más de cuatro cada vez que n se duplica. Con n fijo y k variable, los valores suben hasta el centro y bajan de nuevo, con el máximo en torno a `k = n/2`.
 

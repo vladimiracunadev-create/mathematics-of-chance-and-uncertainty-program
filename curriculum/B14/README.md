@@ -118,31 +118,31 @@ La segunda figura es una matriz de incidencia, la forma más sencilla de ver un 
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
 | [B14-C01 — Problema histórico](B14-C01.md) | 📝 ficha (por desarrollar) | B13, B16 |
-| [B14-C03 — Reconstrucción de Stömmer](B14-C03.md) | 📝 ficha (por desarrollar) | B13, B16 |
-| [B14-C05 — Diferencia entre cobertura y predicción](B14-C05.md) | 📝 ficha (por desarrollar) | B13, B16 |
-| [B14-C07 — Universo reducido](B14-C07.md) | 📝 ficha (por desarrollar) | B13, B16 |
-| [B14-C09 — Garantías condicionales](B14-C09.md) | 📝 ficha (por desarrollar) | B13, B16 |
-| [B14-C11 — Cota de conteo](B14-C11.md) | 📝 ficha (por desarrollar) | B13, B16 |
-| [B14-C13 — Modelo de incidencia](B14-C13.md) | 📝 ficha (por desarrollar) | B13, B16 |
-| [B14-C15 — Instancias pequeñas](B14-C15.md) | 📝 ficha (por desarrollar) | B13, B16 |
-| [B14-C17 — Validación exacta](B14-C17.md) | 📝 ficha (por desarrollar) | B13, B16 |
-| [B14-C19 — Incertidumbre histórica](B14-C19.md) | 📝 ficha (por desarrollar) | B13, B16 |
-| [B14-C21 — Cronología documentada de Mandel](B14-C21.md) | 📝 ficha (por desarrollar) | B13, B16 |
-| [B14-C22 — Separación del método rumano y las compras exhaustivas](B14-C22.md) | 📝 ficha (por desarrollar) | B13, B16 |
-| [B14-C23 — Lectura crítica de la reconstrucción de Stömmer](B14-C23.md) | 📝 ficha (por desarrollar) | B13, B16 |
-| [B14-C24 — Interpretación de C(15,6,5)](B14-C24.md) | 📝 ficha (por desarrollar) | B13, B16 |
-| [B14-C25 — Hipótesis de inclusión de subconjuntos](B14-C25.md) | 📝 ficha (por desarrollar) | B13, B16 |
-| [B14-C26 — Cobertura condicional frente a incondicional](B14-C26.md) | 📝 ficha (por desarrollar) | B13, B16 |
-| [B14-C27 — Probabilidad de pertenecer a un universo reducido](B14-C27.md) | 📝 ficha (por desarrollar) | B13, B16 |
-| [B14-C28 — Garantías de aciertos parciales y límites](B14-C28.md) | 📝 ficha (por desarrollar) | B13, B16 |
-| [B14-C29 — Diferencia entre cubrir y acertar](B14-C29.md) | 📝 ficha (por desarrollar) | B13, B16 |
-| [B14-C30 — Comparación con diseños de cobertura clásicos](B14-C30.md) | 📝 ficha (por desarrollar) | B13, B16 |
-| [B14-C31 — Certificados para ejemplos didácticos pequeños](B14-C31.md) | 📝 ficha (por desarrollar) | B13, B16 |
-| [B14-C32 — Análisis del costo abstracto de cobertura](B14-C32.md) | 📝 ficha (por desarrollar) | B13, B16 |
-| [B14-C33 — Resultados incompatibles con las hipótesis](B14-C33.md) | 📝 ficha (por desarrollar) | B13, B16 |
-| [B14-C34 — Evidencia histórica primaria y secundaria](B14-C34.md) | 📝 ficha (por desarrollar) | B13, B16 |
-| [B14-C35 — Revisión de cambios de reglas y causalidad](B14-C35.md) | 📝 ficha (por desarrollar) | B13, B16 |
-| [B14-C36 — Reproducción científica sin apuestas reales](B14-C36.md) | 📝 ficha (por desarrollar) | B13, B16 |
+| [B14-C02 — Reconstrucción de Stömmer](B14-C02.md) | 📝 ficha (por desarrollar) | B13, B16 |
+| [B14-C03 — Diferencia entre cobertura y predicción](B14-C03.md) | 📝 ficha (por desarrollar) | B13, B16 |
+| [B14-C04 — Universo reducido](B14-C04.md) | 📝 ficha (por desarrollar) | B13, B16 |
+| [B14-C05 — Garantías condicionales](B14-C05.md) | 📝 ficha (por desarrollar) | B13, B16 |
+| [B14-C06 — Cota de conteo](B14-C06.md) | 📝 ficha (por desarrollar) | B13, B16 |
+| [B14-C07 — Modelo de incidencia](B14-C07.md) | 📝 ficha (por desarrollar) | B13, B16 |
+| [B14-C08 — Instancias pequeñas](B14-C08.md) | 📝 ficha (por desarrollar) | B13, B16 |
+| [B14-C09 — Validación exacta](B14-C09.md) | 📝 ficha (por desarrollar) | B13, B16 |
+| [B14-C10 — Incertidumbre histórica](B14-C10.md) | 📝 ficha (por desarrollar) | B13, B16 |
+| [B14-C11 — Cronología documentada de Mandel](B14-C11.md) | 📝 ficha (por desarrollar) | B13, B16 |
+| [B14-C12 — Separación del método rumano y las compras exhaustivas](B14-C12.md) | 📝 ficha (por desarrollar) | B13, B16 |
+| [B14-C13 — Lectura crítica de la reconstrucción de Stömmer](B14-C13.md) | 📝 ficha (por desarrollar) | B13, B16 |
+| [B14-C14 — Interpretación de C(15,6,5)](B14-C14.md) | 📝 ficha (por desarrollar) | B13, B16 |
+| [B14-C15 — Hipótesis de inclusión de subconjuntos](B14-C15.md) | 📝 ficha (por desarrollar) | B13, B16 |
+| [B14-C16 — Cobertura condicional frente a incondicional](B14-C16.md) | 📝 ficha (por desarrollar) | B13, B16 |
+| [B14-C17 — Probabilidad de pertenecer a un universo reducido](B14-C17.md) | 📝 ficha (por desarrollar) | B13, B16 |
+| [B14-C18 — Garantías de aciertos parciales y límites](B14-C18.md) | 📝 ficha (por desarrollar) | B13, B16 |
+| [B14-C19 — Diferencia entre cubrir y acertar](B14-C19.md) | 📝 ficha (por desarrollar) | B13, B16 |
+| [B14-C20 — Comparación con diseños de cobertura clásicos](B14-C20.md) | 📝 ficha (por desarrollar) | B13, B16 |
+| [B14-C21 — Certificados para ejemplos didácticos pequeños](B14-C21.md) | 📝 ficha (por desarrollar) | B13, B16 |
+| [B14-C22 — Análisis del costo abstracto de cobertura](B14-C22.md) | 📝 ficha (por desarrollar) | B13, B16 |
+| [B14-C23 — Resultados incompatibles con las hipótesis](B14-C23.md) | 📝 ficha (por desarrollar) | B13, B16 |
+| [B14-C24 — Evidencia histórica primaria y secundaria](B14-C24.md) | 📝 ficha (por desarrollar) | B13, B16 |
+| [B14-C25 — Revisión de cambios de reglas y causalidad](B14-C25.md) | 📝 ficha (por desarrollar) | B13, B16 |
+| [B14-C26 — Reproducción científica sin apuestas reales](B14-C26.md) | 📝 ficha (por desarrollar) | B13, B16 |
 <!-- clases:fin -->
 
 ## Clase por clase
@@ -157,7 +157,7 @@ Un ejemplo breve: con siete números y combinaciones de tres, siete bloques bast
 
 Lo que cuesta es resistir el relato heroico, donde un método brillante vence al azar. Se resuelve volviendo siempre al enunciado. Conecta con Reconstrucción de Stömmer, que formaliza el método, y con Incertidumbre histórica, que pregunta qué sabemos de verdad.
 
-### B14-C03 — Reconstrucción de Stömmer
+### B14-C02 — Reconstrucción de Stömmer
 
 Responde a cómo se puede reconstruir, con matemática actual, un método del que solo llegan descripciones indirectas. Una reconstrucción es una hipótesis: dice «el método pudo funcionar así» y propone un modelo. La idea central es que reconstruir no es lo mismo que probar que así ocurrió. Se atribuye a Stömmer una reconstrucción de este tipo, y la clase la trata como un objeto de estudio que debe leerse con las fuentes delante.
 
@@ -165,7 +165,7 @@ Un ejemplo breve: si un modelo dice que se usó un universo reducido y un diseñ
 
 Cuesta separar lo que dice la fuente de lo que añade quien la interpreta. Conecta con Problema histórico, antes, y con Lectura crítica de la reconstrucción de Stömmer, que vuelve sobre ella con más herramientas.
 
-### B14-C05 — Diferencia entre cobertura y predicción
+### B14-C03 — Diferencia entre cobertura y predicción
 
 La pregunta es qué afirma un diseño de cobertura y qué no afirma. Cobertura es un hecho sobre conjuntos: cada grupo de tamaño t está dentro de algún bloque. Predicción sería un hecho sobre el futuro: tal resultado saldrá. La idea central es que la primera es verificable con una tabla y la segunda es imposible en un sorteo aleatorio, de modo que confundirlas es el error más caro de todo el tema.
 
@@ -173,7 +173,7 @@ Un ejemplo breve: el diseño de siete bloques sobre siete números cubre las vei
 
 Cuesta porque el lenguaje cotidiano mezcla ambas ideas: «cubrir las posibilidades» suena a «tener la respuesta». Conecta con todo lo posterior. Es la brújula del bloque y reaparece en Diferencia entre cubrir y acertar.
 
-### B14-C07 — Universo reducido
+### B14-C04 — Universo reducido
 
 Responde a por qué se trabaja con un subconjunto de números en lugar de con todos. Un universo reducido es un subconjunto del universo completo que se fija antes del sorteo. La idea central es que reducir el universo abarata la cobertura, porque hay menos grupos que cubrir, pero a cambio la garantía solo vale si el sorteo cae en gran parte dentro de ese subconjunto.
 
@@ -181,7 +181,7 @@ Un ejemplo breve: en un universo de cuarenta y nueve números hay casi catorce m
 
 Lo que cuesta es entender que reducir no es gratis: se paga en probabilidad. Conecta con Garantías condicionales, que precisa la condición, y con Probabilidad de pertenecer a un universo reducido, que la calcula.
 
-### B14-C09 — Garantías condicionales
+### B14-C05 — Garantías condicionales
 
 La pregunta es cómo se enuncia correctamente lo que promete un diseño. Una garantía condicional tiene forma de implicación: si ocurre A, entonces ocurre B. Aquí A es «al menos t números del sorteo están en el universo reducido» y B es «algún bloque comparte al menos t números con el sorteo». La idea central es que la implicación es un teorema y la condición A es un suceso con su probabilidad.
 
@@ -189,7 +189,7 @@ Un ejemplo breve: tres bloques de cuatro números sobre un universo de seis cubr
 
 Cuesta leer «si» como «porque». Cuando A no se cumple, la garantía queda en silencio y no hay contradicción. Conecta con Universo reducido y con Cobertura condicional frente a incondicional.
 
-### B14-C11 — Cota de conteo
+### B14-C06 — Cota de conteo
 
 Responde a cuántos bloques hacen falta como mínimo, sin construir nada. La cota de conteo sale de dividir: hay C(v, t) grupos que cubrir y cada bloque de tamaño k cubre C(k, t) grupos, así que hacen falta al menos C(v, t) entre C(k, t) bloques, redondeado hacia arriba. La idea central es que contar da una cota inferior antes de intentar un diseño.
 
@@ -197,7 +197,7 @@ Un ejemplo breve: para v igual a quince, k igual a seis y t igual a cinco hay tr
 
 Cuesta recordar que una cota inferior no es una construcción: que no se pueda hacer con menos no significa que se pueda hacer con tantos. Conecta con Modelo de incidencia y con Análisis del costo abstracto de cobertura.
 
-### B14-C13 — Modelo de incidencia
+### B14-C07 — Modelo de incidencia
 
 La pregunta es cómo se representa un diseño para poder verificarlo con una máquina. Una matriz de incidencia tiene una fila por bloque y una columna por número, con un uno donde el número pertenece al bloque. La idea central es que un diseño es un objeto finito y comprobable, y que la cobertura se convierte en una condición sobre filas.
 
@@ -205,7 +205,7 @@ Un ejemplo breve: en la matriz de siete columnas y siete filas de la segunda fig
 
 Cuesta pasar del dibujo al código sin errores de índice. Conecta con Cota de conteo, antes, y con Instancias pequeñas y Validación exacta, después.
 
-### B14-C15 — Instancias pequeñas
+### B14-C08 — Instancias pequeñas
 
 Responde a por qué conviene empezar por casos que caben en una hoja. Una instancia pequeña es un diseño con pocos números, de modo que se puede comprobar a mano o con una búsqueda completa. La idea central es que los casos chicos enseñan el mecanismo sin la distracción del tamaño, y que sirven de banco de pruebas para cualquier afirmación general.
 
@@ -213,7 +213,7 @@ Un ejemplo breve: para seis números, bloques de cuatro y parejas por cubrir, do
 
 Lo que cuesta es no generalizar a la ligera: un patrón que funciona con siete números puede no existir con ocho. Conecta con Modelo de incidencia y con Validación exacta.
 
-### B14-C17 — Validación exacta
+### B14-C09 — Validación exacta
 
 La pregunta es cómo se asegura uno de que un diseño cubre de verdad. Validar de forma exacta es recorrer todos los grupos de tamaño t y comprobar que cada uno está en algún bloque, sin muestreos ni aproximaciones. La idea central es que la cobertura es una propiedad de todo o nada, y una validación parcial no prueba nada.
 
@@ -221,7 +221,7 @@ Un ejemplo breve: para el diseño de quince números, bloques de seis y grupos d
 
 Cuesta aceptar que un verificador también puede tener errores, por lo que se prueba con casos que deben fallar. Conecta con Instancias pequeñas y con Certificados para ejemplos didácticos pequeños.
 
-### B14-C19 — Incertidumbre histórica
+### B14-C10 — Incertidumbre histórica
 
 Responde a cuánto sabemos de verdad sobre lo ocurrido. La incertidumbre histórica es la distancia entre lo que se afirma y lo que está documentado. La idea central es que cada afirmación se clasifica como documentada, plausible o desconocida, y que una conclusión no puede ser más firme que su eslabón más débil.
 
@@ -229,7 +229,7 @@ Un ejemplo breve: «se compraron muchos boletos» es una afirmación vaga; «se 
 
 Cuesta dejar un hueco vacío en vez de rellenarlo con algo verosímil. Cierra el núcleo conceptual y abre Cronología documentada de Mandel, donde se aplica esa tabla a una cronología real.
 
-### B14-C21 — Cronología documentada de Mandel
+### B14-C11 — Cronología documentada de Mandel
 
 La pregunta es qué se puede afirmar con respaldo sobre una secuencia de hechos asociados a Mandel. Una cronología documentada ordena sucesos y cita, para cada uno, la fuente que lo apoya. La idea central es que el orden de los hechos importa porque la causalidad solo puede ir del pasado al futuro, y que una fecha sin fuente es un rumor.
 
@@ -237,7 +237,7 @@ Un ejemplo breve de método: se escribe cada hecho en una fila, se anota si la f
 
 Cuesta tolerar la incertidumbre, sobre todo cuando una versión es más atractiva. Conecta con Incertidumbre histórica y con Evidencia histórica primaria y secundaria.
 
-### B14-C22 — Separación del método rumano y las compras exhaustivas
+### B14-C12 — Separación del método rumano y las compras exhaustivas
 
 Responde a por qué no son lo mismo un método de cobertura y una compra de todas las combinaciones. La compra exhaustiva cubre todos los casos posibles, y por eso garantiza el acierto total, con un costo igual al número de combinaciones. Un diseño de cobertura cubre solo grupos pequeños, con muchos menos bloques, y por eso garantiza menos. La idea central es que son dos puntos distintos de un compromiso entre costo y garantía.
 
@@ -245,7 +245,7 @@ Un ejemplo breve: en una lotería de seis números elegidos entre cuarenta y nue
 
 Cuesta porque las historias populares funden ambos conceptos en uno. Conecta con Cronología de Mandel y con Costo abstracto de cobertura. El costo se mide en bloques, no en dinero.
 
-### B14-C23 — Lectura crítica de la reconstrucción de Stömmer
+### B14-C13 — Lectura crítica de la reconstrucción de Stömmer
 
 La pregunta es cómo se examina una reconstrucción como si fuera un artículo que hay que revisar. Una lectura crítica identifica supuestos, comprueba cuentas y busca resultados que contradirían el modelo. La idea central es una lista de verificación: ¿qué se supone?, ¿qué se calcula?, ¿qué se concluye?, ¿y qué no se puede concluir?
 
@@ -253,7 +253,7 @@ Un ejemplo breve: si una reconstrucción afirma que cierto diseño garantiza un 
 
 Cuesta no tomar una crítica como un ataque a la persona. Se critica el argumento, no al autor. Retoma Reconstrucción de Stömmer y prepara Interpretación de C(15,6,5).
 
-### B14-C24 — Interpretación de C(15,6,5)
+### B14-C14 — Interpretación de C(15,6,5)
 
 Responde a qué significa y qué implica concretamente ese diseño. C(15, 6, 5) es el número mínimo de combinaciones de seis números, tomadas entre quince, tales que cada grupo de cinco quede dentro de alguna. La idea central es leer sus tres parámetros: quince números, bloques de seis y grupos de cinco que se cubren.
 
@@ -261,7 +261,7 @@ Un ejemplo breve: hay tres mil tres grupos de cinco, cada bloque cubre seis, as�
 
 Cuesta recordar que entre la cota inferior y una construcción hay un intervalo de incertidumbre. Conecta con Cota de conteo y con Hipótesis de inclusión de subconjuntos.
 
-### B14-C25 — Hipótesis de inclusión de subconjuntos
+### B14-C15 — Hipótesis de inclusión de subconjuntos
 
 La pregunta es qué supuesto permite pasar de «cubro los grupos de cinco» a «acierto cinco números». La hipótesis es que el grupo de números acertados está contenido en el universo reducido. La idea central es que la inclusión de subconjuntos es el puente lógico: si el grupo de aciertos es un subconjunto de un bloque, hay al menos esa cantidad de coincidencias.
 
@@ -269,7 +269,7 @@ Un ejemplo breve: si el sorteo tiene seis números y cinco de ellos están en el
 
 Cuesta ver que la condición es sobre el sorteo, algo que nadie controla. Conecta con Garantías condicionales y con Cobertura condicional frente a incondicional.
 
-### B14-C26 — Cobertura condicional frente a incondicional
+### B14-C16 — Cobertura condicional frente a incondicional
 
 Responde a la diferencia entre una cobertura que vale solo bajo una hipótesis y una que vale siempre. Una cobertura incondicional es la de un diseño sobre todo el universo: ningún sorteo posible queda fuera. Una condicional solo vale si el sorteo cumple una condición, como caer dentro del universo reducido. La idea central es que ambas son promesas legítimas, pero con alcances muy distintos.
 
@@ -277,7 +277,7 @@ Un ejemplo breve: el diseño de siete bloques sobre siete números cubre sin con
 
 Cuesta aceptar que la incondicional sale cara y la condicional sale barata por una razón: la segunda deja sin cubrir muchos casos. Conecta con Universo reducido y con Probabilidad de pertenecer a un universo reducido.
 
-### B14-C27 — Probabilidad de pertenecer a un universo reducido
+### B14-C17 — Probabilidad de pertenecer a un universo reducido
 
 La pregunta es qué tan probable es que se cumpla la condición. Es un problema de B16 aplicado: se cuentan los sorteos con exactamente j números dentro del universo y se divide entre el total. La idea central es que el cálculo usa la distribución hipergeométrica, que cuenta elecciones sin reemplazo.
 
@@ -285,7 +285,7 @@ Un ejemplo breve con cifras comprobadas: elegir seis números entre cuarenta y n
 
 Cuesta intuir lo pequeña que es esa probabilidad. Conecta con Garantías de aciertos parciales y límites, donde se combina con el diseño, y con Diferencia entre cubrir y acertar.
 
-### B14-C28 — Garantías de aciertos parciales y límites
+### B14-C18 — Garantías de aciertos parciales y límites
 
 Responde a qué se garantiza cuando no se acierta todo. Un diseño con t menor que k garantiza al menos t coincidencias bajo su condición, y nada más. La idea central es que hay un compromiso: bajar t abarata mucho el diseño, pero también debilita la promesa.
 
@@ -293,7 +293,7 @@ Un ejemplo breve con quince números y bloques de seis: cubrir grupos de cinco e
 
 Cuesta leer «al menos t» como «exactamente t»: en la práctica puede haber más. Conecta con Cota de conteo y con Análisis del costo abstracto de cobertura.
 
-### B14-C29 — Diferencia entre cubrir y acertar
+### B14-C19 — Diferencia entre cubrir y acertar
 
 La pregunta es por qué un diseño perfecto no mejora la probabilidad de acertar el sorteo. Acertar es un suceso sobre el azar; cubrir es una propiedad del conjunto de bloques. La idea central es que cada combinación tiene la misma probabilidad de salir, así que el número de combinaciones elegidas multiplica las opciones de forma lineal y no cambia la probabilidad por combinación.
 
@@ -301,7 +301,7 @@ Un ejemplo breve: con trece millones novecientos ochenta y tres mil ochocientas 
 
 Cuesta aceptar que la estructura no añade probabilidad. Conecta con Diferencia entre cobertura y predicción, la primera versión de esta idea, y con Reproducción científica sin apuestas reales.
 
-### B14-C30 — Comparación con diseños de cobertura clásicos
+### B14-C20 — Comparación con diseños de cobertura clásicos
 
 Responde a cómo se sitúan estas construcciones respecto de los diseños que la combinatoria ya conoce. Hay diseños en los que cada grupo de tamaño t aparece exactamente una vez; son casos extremos de cobertura sin desperdicio. La idea central es que un diseño de cobertura generaliza esa idea permitiendo repeticiones.
 
@@ -309,7 +309,7 @@ Un ejemplo breve: el diseño de siete bloques de tres sobre siete números cubre
 
 Cuesta recordar que existir un diseño perfecto es una excepción. Conecta con Modelo de incidencia y con Certificados para ejemplos didácticos pequeños.
 
-### B14-C31 — Certificados para ejemplos didácticos pequeños
+### B14-C21 — Certificados para ejemplos didácticos pequeños
 
 La pregunta es qué evidencia basta para afirmar «este diseño cubre» o «no hay diseño con menos bloques». Un certificado es una prueba comprobable: una lista de bloques más un verificador para el primer caso, y una búsqueda exhaustiva documentada para el segundo. La idea central es que la afirmación negativa, «no existe», exige recorrer todas las posibilidades.
 
@@ -317,7 +317,7 @@ Un ejemplo breve: para el diseño de seis números con bloques de cuatro, la lis
 
 Cuesta distinguir un certificado de una demostración informal. Conecta con Validación exacta y con Reproducción científica sin apuestas reales.
 
-### B14-C32 — Análisis del costo abstracto de cobertura
+### B14-C22 — Análisis del costo abstracto de cobertura
 
 Responde a cómo se mide cuánto cuesta cubrir sin hablar de dinero. El costo abstracto es el número de bloques del diseño. La idea central es comparar diseños por ese número, junto con la promesa que ofrecen, para ver la relación entre costo y garantía como una curva y no como un precio.
 
@@ -325,7 +325,7 @@ Un ejemplo breve: en el universo de quince números, la cota de conteo es 501 pa
 
 Cuesta no traducir bloques en euros: el programa no maneja precios ni premios. Conecta con Cota de conteo y con Garantías de aciertos parciales y límites.
 
-### B14-C33 — Resultados incompatibles con las hipótesis
+### B14-C23 — Resultados incompatibles con las hipótesis
 
 La pregunta es qué hacer cuando lo observado contradice el modelo. Un resultado es incompatible con una hipótesis si, de ser cierta, habría sido imposible o muy improbable. La idea central es que un modelo serio dice de antemano qué lo refutaría, y que aceptar la refutación es parte del método.
 
@@ -333,7 +333,7 @@ Un ejemplo breve: si la hipótesis dice que bajo cierta condición hay al menos 
 
 Cuesta no rescatar el modelo con excusas añadidas. Conecta con Garantías condicionales y con Lectura crítica de la reconstrucción de Stömmer.
 
-### B14-C34 — Evidencia histórica primaria y secundaria
+### B14-C24 — Evidencia histórica primaria y secundaria
 
 Responde a cómo se pesa una fuente. Una fuente primaria es un testimonio o documento de la época y de primera mano; una secundaria interpreta o resume fuentes primarias. La idea central es que ninguna es infalible: la primaria puede ser parcial y la secundaria puede copiar errores.
 
@@ -341,7 +341,7 @@ Un ejemplo breve: una nota periodística que cita a un participante es secundari
 
 Cuesta aceptar que la repetición no es confirmación. Conecta con Cronología de Mandel y con Incertidumbre histórica.
 
-### B14-C35 — Revisión de cambios de reglas y causalidad
+### B14-C25 — Revisión de cambios de reglas y causalidad
 
 La pregunta es si un cambio de resultados se debe a un método o a un cambio de reglas. Las reglas de un juego pueden modificarse y con ellas cambia el espacio muestral. La idea central es que una correlación en el tiempo no demuestra causa: hace falta descartar explicaciones alternativas.
 
@@ -349,7 +349,7 @@ Un ejemplo breve: si el número de combinaciones posibles aumenta, la probabilid
 
 Cuesta porque la narración cronológica sugiere causa. Conecta con Cronología de Mandel y con Evidencia histórica primaria y secundaria.
 
-### B14-C36 — Reproducción científica sin apuestas reales
+### B14-C26 — Reproducción científica sin apuestas reales
 
 Responde a cómo se reproduce un resultado de este tema con integridad y sin riesgo. Reproducir significa que otra persona, con tus datos y tu código, obtiene el mismo resultado. La idea central es que todo se hace con instancias pequeñas, datos ficticios y simulaciones, sin transacciones ni conexión con operadores.
 

@@ -125,26 +125,26 @@ Lo que enseña la figura es la diferencia entre un orden total, donde dos elemen
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
 | [B06-C01 — Pertenencia](B06-C01.md) | ✅ desarrollada | B05 |
-| [B06-C03 — Subconjuntos](B06-C03.md) | ✅ desarrollada | B05 |
-| [B06-C05 — Unión](B06-C05.md) | ✅ desarrollada | B05 |
-| [B06-C07 — Intersección](B06-C07.md) | ✅ desarrollada | B05 |
-| [B06-C09 — Complemento](B06-C09.md) | ✅ desarrollada | B05 |
-| [B06-C11 — Producto cartesiano](B06-C11.md) | ✅ desarrollada | B05 |
-| [B06-C13 — Relaciones](B06-C13.md) | ✅ desarrollada | B05 |
-| [B06-C15 — Equivalencias](B06-C15.md) | ✅ desarrollada | B05 |
-| [B06-C17 — Órdenes](B06-C17.md) | ✅ desarrollada | B05 |
-| [B06-C19 — Cardinalidad](B06-C19.md) | ✅ desarrollada | B05 |
-| [B06-C21 — Familias indexadas de conjuntos](B06-C21.md) | ✅ desarrollada | B05 |
-| [B06-C22 — Particiones y clases de equivalencia](B06-C22.md) | ✅ desarrollada | B05 |
-| [B06-C23 — Álgebra de conjuntos](B06-C23.md) | ✅ desarrollada | B05 |
-| [B06-C24 — Diagramas de Venn y límites](B06-C24.md) | ✅ desarrollada | B05 |
-| [B06-C25 — Funciones inyectivas y sobreyectivas](B06-C25.md) | ✅ desarrollada | B05 |
-| [B06-C26 — Biyecciones](B06-C26.md) | ✅ desarrollada | B05 |
-| [B06-C27 — Conjuntos numerables](B06-C27.md) | ✅ desarrollada | B05 |
-| [B06-C28 — Conjunto potencia](B06-C28.md) | ✅ desarrollada | B05 |
-| [B06-C29 — Órdenes parciales y diagramas de Hasse](B06-C29.md) | ✅ desarrollada | B05 |
-| [B06-C30 — Conjuntos no numerables](B06-C30.md) | ✅ desarrollada | B05 |
-| [B06-C31 — Relaciones de incidencia](B06-C31.md) | ✅ desarrollada | B05 |
+| [B06-C02 — Subconjuntos](B06-C02.md) | ✅ desarrollada | B05 |
+| [B06-C03 — Unión](B06-C03.md) | ✅ desarrollada | B05 |
+| [B06-C04 — Intersección](B06-C04.md) | ✅ desarrollada | B05 |
+| [B06-C05 — Complemento](B06-C05.md) | ✅ desarrollada | B05 |
+| [B06-C06 — Producto cartesiano](B06-C06.md) | ✅ desarrollada | B05 |
+| [B06-C07 — Relaciones](B06-C07.md) | ✅ desarrollada | B05 |
+| [B06-C08 — Equivalencias](B06-C08.md) | ✅ desarrollada | B05 |
+| [B06-C09 — Órdenes](B06-C09.md) | ✅ desarrollada | B05 |
+| [B06-C10 — Cardinalidad](B06-C10.md) | ✅ desarrollada | B05 |
+| [B06-C11 — Familias indexadas de conjuntos](B06-C11.md) | ✅ desarrollada | B05 |
+| [B06-C12 — Particiones y clases de equivalencia](B06-C12.md) | ✅ desarrollada | B05 |
+| [B06-C13 — Álgebra de conjuntos](B06-C13.md) | ✅ desarrollada | B05 |
+| [B06-C14 — Diagramas de Venn y límites](B06-C14.md) | ✅ desarrollada | B05 |
+| [B06-C15 — Funciones inyectivas y sobreyectivas](B06-C15.md) | ✅ desarrollada | B05 |
+| [B06-C16 — Biyecciones](B06-C16.md) | ✅ desarrollada | B05 |
+| [B06-C17 — Conjuntos numerables](B06-C17.md) | ✅ desarrollada | B05 |
+| [B06-C18 — Conjunto potencia](B06-C18.md) | ✅ desarrollada | B05 |
+| [B06-C19 — Órdenes parciales y diagramas de Hasse](B06-C19.md) | ✅ desarrollada | B05 |
+| [B06-C20 — Conjuntos no numerables](B06-C20.md) | ✅ desarrollada | B05 |
+| [B06-C21 — Relaciones de incidencia](B06-C21.md) | ✅ desarrollada | B05 |
 <!-- clases:fin -->
 
 ## Clase por clase
@@ -155,83 +155,83 @@ Aquí se describe qué se estudia en cada clase. Cada descripción sigue el mism
 
 La pregunta de esta clase es cómo se dice, sin ambigüedad, que un objeto forma parte de una colección. La idea central es la relación de pertenencia: `x ∈ A` afirma que x es un elemento de A, y `x ∉ A` afirma lo contrario. Un conjunto queda definido por sus elementos y por nada más. No importa el orden en que se listen ni cuántas veces se repitan: `{1, 2, 2, 3}` y `{3, 1, 2}` son el mismo conjunto. Un ejemplo breve: el número 7 pertenece al conjunto de los números primos, pero el 9 no. Lo que más cuesta es distinguir un elemento de un conjunto que lo contiene: `2` y `{2}` son objetos distintos, y `{2}` pertenece a `{{2}, 3}` mientras que `2` no. También cuesta aceptar el conjunto vacío, que existe y no tiene elementos. La clase conecta con lógica de B05, porque «pertenecer» es el predicado básico, y prepara la siguiente, que habla de contención.
 
-### B06-C03 — Subconjuntos
+### B06-C02 — Subconjuntos
 
 Aquí la pregunta es cuándo una colección está dentro de otra. Se dice que A es subconjunto de B, y se escribe `A ⊆ B`, si todo elemento de A es también elemento de B. La idea central es que esta definición es una implicación: «si x está en A, entonces x está en B». Un ejemplo breve: los números pares entre 1 y 30 son un subconjunto de los números entre 1 y 30. Lo difícil es notar que el conjunto vacío es subconjunto de cualquier conjunto, porque no hay ningún elemento que pueda incumplir la condición, y que todo conjunto es subconjunto de sí mismo. Hay que distinguir también contención en sentido amplio (`⊆`) y propia (`⊂` o `⊊`, según el libro). Para probar que dos conjuntos son iguales se prueba la doble contención: `A ⊆ B` y `B ⊆ A`. Esa técnica, heredada de la lógica, se usará en todo el bloque. La clase conecta con pertenencia, con el conjunto potencia y con el álgebra de conjuntos.
 
-### B06-C05 — Unión
+### B06-C03 — Unión
 
 La pregunta de esta clase es cómo se reúnen dos colecciones en una sola. La unión `A ∪ B` contiene los elementos que están en A, en B o en ambos. La idea central es que la «o» matemática es inclusiva: se cumple también cuando valen las dos cosas. Un ejemplo breve: la unión de los múltiplos de 2 y de los múltiplos de 3 entre 1 y 30 tiene 20 elementos, y no 25, porque los cinco múltiplos de seis aparecen en ambos y solo cuentan una vez. Lo que suele costar es el conteo: sumar los tamaños sin descontar lo repetido es el error clásico. La clase conecta con la disyunción de B05, con la intersección, que da la corrección al contar, y con la clase de álgebra de conjuntos, donde la unión obedece leyes ordenadas.
 
-### B06-C07 — Intersección
+### B06-C04 — Intersección
 
 Esta clase responde a qué tienen en común dos colecciones. La intersección `A ∩ B` contiene los elementos que están a la vez en A y en B. La idea central es que corresponde a la conjunción «y»: pedir dos condiciones al mismo tiempo achica el conjunto. Un ejemplo breve: los números del 1 al 30 que son múltiplos de 2 y de 3 son los múltiplos de 6, que son cinco. Se dice que dos conjuntos son disjuntos cuando su intersección es vacía, y esa idea será crucial para sumar probabilidades de sucesos que no pueden ocurrir juntos. Lo que cuesta es confundir «y» con «o» al traducir una frase del lenguaje común, que a veces dice «y» queriendo decir «o». La clase conecta con la unión mediante la fórmula de inclusión y exclusión para dos conjuntos y con la futura regla de la suma en probabilidad.
 
-### B06-C09 — Complemento
+### B06-C05 — Complemento
 
 La pregunta de esta clase es qué queda fuera de un conjunto. El complemento de A, que se escribe `Aᶜ` o `A'` según el texto, contiene los elementos del universo que no están en A. La idea central es que el complemento depende del universo: el complemento de «los pares» es «los impares» si hablamos de enteros, pero sería otra cosa si habláramos de números reales. Un ejemplo breve: en el universo del 1 al 30, el complemento de los múltiplos de 2 son los 15 impares. También se estudia la diferencia `A \ B`, los elementos de A que no están en B. Lo que cuesta es olvidar fijar el universo y calcular un complemento sin referencia. La clase conecta con la negación lógica y con la regla del complemento en probabilidad: la probabilidad de que algo no ocurra se obtiene restando a uno la probabilidad de que ocurra.
 
-### B06-C11 — Producto cartesiano
+### B06-C06 — Producto cartesiano
 
 Esta clase pregunta cómo se forman parejas ordenadas con elementos de dos conjuntos. El producto cartesiano `A × B` es el conjunto de todos los pares `(a, b)` con a en A y b en B. La idea central es que el orden importa: `(1, 2)` y `(2, 1)` son pares distintos. Un ejemplo breve: si A tiene 3 elementos y B tiene 4, entonces `A × B` tiene 12 pares, porque por cada elección del primer elemento hay cuatro del segundo. La cuenta funciona como una tabla de doble entrada. Lo que cuesta es entender por qué un par ordenado no es lo mismo que un conjunto de dos elementos, y generalizar a tres o más factores. La clase conecta con los planos coordenados de B03, con las relaciones, que serán subconjuntos del producto, y con el principio multiplicativo del conteo en B11.
 
-### B06-C13 — Relaciones
+### B06-C07 — Relaciones
 
 La pregunta es cómo se formaliza una conexión entre elementos. Una relación de A en B es un subconjunto de `A × B`: la lista de los pares que cumplen la conexión. La idea central es que una relación no es una fórmula, sino la colección de pares emparentados. Un ejemplo breve: en `{1, 2, 3, 4}`, la relación «divide a» contiene los pares `(1,1)`, `(1,2)`, `(2,4)`, etc. Se estudian propiedades que una relación puede tener: reflexiva, simétrica, antisimétrica y transitiva. Lo que cuesta es leerlas con exactitud, porque cada una es una afirmación con cuantificadores. Por ejemplo, la simétrica dice que si `a R b` entonces `b R a`, y basta un par sin su recíproco para que falle. La clase conecta con las dos siguientes: según qué propiedades se combinen, aparecen las equivalencias o los órdenes.
 
-### B06-C15 — Equivalencias
+### B06-C08 — Equivalencias
 
 Esta clase responde cuándo dos objetos se pueden considerar «lo mismo» para un propósito. Una relación de equivalencia es reflexiva, simétrica y transitiva. La idea central es que estas tres propiedades obligan a que los elementos se reúnan en grupos separados, sin cabos sueltos. Un ejemplo breve: dos enteros son equivalentes si dejan el mismo resto al dividir entre 3; así, 1, 4, 7 y 10 caen en el mismo grupo. Lo que cuesta es comprobar la transitividad y no confundir una equivalencia con la igualdad: la igualdad es una equivalencia, pero hay muchas más. La clase conecta con la aritmética modular de B07 y se profundiza en la clase de particiones, que muestra el otro lado de la misma moneda.
 
-### B06-C17 — Órdenes
+### B06-C09 — Órdenes
 
 La pregunta de esta clase es cómo se formaliza «ir antes» o «ser menor». Una relación de orden es reflexiva, antisimétrica y transitiva. La idea central es que la antisimetría impide que dos elementos distintos se precedan mutuamente. Un ejemplo breve: el «menor o igual» entre números cumple las tres propiedades; el «divide a» entre enteros positivos también. Un orden es total si cualquier par de elementos se puede comparar. Lo que cuesta es aceptar que «divide a» no es total: ni 4 divide a 6 ni 6 divide a 4. También cuesta distinguir el orden amplio (menor o igual) del estricto (menor). La clase conecta con la recta numérica de B01 y se retoma, con dibujo incluido, en la clase de órdenes parciales y diagramas de Hasse.
 
-### B06-C19 — Cardinalidad
+### B06-C10 — Cardinalidad
 
 La pregunta de esta clase es cuántos elementos tiene un conjunto y cómo se comparan tamaños sin contar. En un conjunto finito, el cardinal `|A|` es el número de elementos. La idea central es que dos conjuntos tienen el mismo tamaño si se pueden emparejar uno a uno, sin sobras. Un ejemplo breve: en un salón con todas las sillas ocupadas, hay tantas personas como sillas aunque nadie haya contado. Lo que cuesta es que esta idea, tan natural en lo finito, se vuelve contraintuitiva en lo infinito, donde un conjunto puede emparejarse con una parte propia de sí mismo. La clase conecta con la inclusión y exclusión de la unión y la intersección, con el conteo de B11 y con las biyecciones, que son la herramienta técnica para emparejar.
 
-### B06-C21 — Familias indexadas de conjuntos
+### B06-C11 — Familias indexadas de conjuntos
 
 Esta clase responde a cómo manejar muchos conjuntos a la vez con una sola notación. Una familia indexada asigna a cada índice i de un conjunto de índices I un conjunto `Aᵢ`. La idea central es generalizar la unión y la intersección a cualquier cantidad de conjuntos: la unión reúne lo que está en alguno, la intersección lo que está en todos. Un ejemplo breve: sea `Aₙ` el conjunto de múltiplos de n entre 1 y 30, para n de 2 a 5. La unión de los cuatro tiene 22 elementos y su intersección es vacía, porque ningún número del 1 al 30 es múltiplo de 2, 3, 4 y 5 a la vez. Lo que cuesta es leer bien «algún» y «todos» en la notación con subíndices. La clase conecta con los cuantificadores de B05, con las particiones y con la futura teoría de la medida.
 
-### B06-C22 — Particiones y clases de equivalencia
+### B06-C12 — Particiones y clases de equivalencia
 
 La pregunta es cómo se corta un conjunto en trozos sin solapamientos ni huecos. Una partición es una familia de subconjuntos no vacíos, disjuntos dos a dos, cuya unión es el conjunto entero. La idea central es el teorema que une esta clase con la de equivalencias: toda equivalencia produce una partición, y toda partición produce una equivalencia. Los trozos de la partición son las clases de equivalencia. Un ejemplo breve: los restos módulo 3 parten los enteros en tres clases. Lo que cuesta es pasar con soltura de un punto de vista al otro y entender qué significa «elegir un representante» de una clase. La clase conecta con el conteo por casos de B11 y B12, y con la idea de que un suceso y su complemento forman una partición del espacio de resultados.
 
-### B06-C23 — Álgebra de conjuntos
+### B06-C13 — Álgebra de conjuntos
 
 Esta clase pregunta qué leyes cumplen las operaciones y cómo se usan para simplificar y demostrar. Se estudian la conmutatividad, la asociatividad, la distributividad de la unión sobre la intersección y viceversa, las leyes de identidad y las leyes de De Morgan, que dicen que el complemento de una unión es la intersección de los complementos, y a la inversa. Un ejemplo breve: en el universo del 1 al 30, los números que no son múltiplos de 2 ni de 3 son 10, tanto si se calcula el complemento de la unión como si se intersectan los dos complementos. Lo que cuesta es demostrar igualdades sin apoyarse únicamente en un dibujo. La clase conecta con la lógica proposicional de B05, donde las mismas leyes aparecen con las conectivas, y con el cálculo de probabilidades de sucesos compuestos.
 
-### B06-C24 — Diagramas de Venn y límites
+### B06-C14 — Diagramas de Venn y límites
 
 La pregunta es hasta dónde ayuda dibujar. Los diagramas de Venn muestran de golpe las regiones que resultan de superponer conjuntos. La idea central es que son una excelente herramienta de exploración, pero no una demostración. Con dos y tres conjuntos funcionan muy bien. Con cuatro, los círculos ya no alcanzan para dibujar todas las regiones posibles, y hay que recurrir a formas más complejas. Un ejemplo breve: tres círculos dejan ocho regiones, contando la de fuera. Lo que cuesta es resistirse a deducir una propiedad general a partir de un dibujo particular, donde los tamaños o las posiciones pueden sugerir algo falso. La clase conecta con el álgebra de conjuntos, que aporta la demostración que el dibujo no da, y con las tablas de contingencia de la estadística descriptiva.
 
-### B06-C25 — Funciones inyectivas y sobreyectivas
+### B06-C15 — Funciones inyectivas y sobreyectivas
 
 Esta clase responde cómo una función puede repartir sus entradas. Una función de A en B asigna a cada elemento de A exactamente un elemento de B. Es inyectiva si elementos distintos van a imágenes distintas, es decir, sin colisiones. Es sobreyectiva si todo elemento de B recibe alguna flecha, es decir, sin sobras. Un ejemplo breve: hay 360 funciones inyectivas de un conjunto de 4 elementos en uno de 6, y 36 funciones sobreyectivas de uno de 4 elementos en uno de 3. Lo que cuesta es retener cuál es cuál, y comprobar cada propiedad con un argumento y no con un par de ejemplos. La clase conecta con las funciones de B03, con el principio del palomar y con las biyecciones, que combinan las dos propiedades.
 
-### B06-C26 — Biyecciones
+### B06-C16 — Biyecciones
 
 La pregunta es cuándo dos conjuntos son, a efectos de tamaño, el mismo. Una biyección es una función inyectiva y sobreyectiva a la vez: empareja cada elemento con uno y solo uno del otro conjunto. La idea central es que una biyección tiene inversa, de modo que se puede ir y volver sin pérdida. Un ejemplo breve: la regla que envía cada entero n a `2n` si n no es negativo y a `−2n − 1` si es negativo es una biyección entre los enteros y los naturales. Lo que cuesta es construir biyecciones explícitas y comprobar que son ambas cosas. La clase conecta con la cardinalidad, porque «tener el mismo tamaño» se define con biyecciones, y con los conjuntos numerables, que son los que se pueden emparejar con los naturales.
 
-### B06-C27 — Conjuntos numerables
+### B06-C17 — Conjuntos numerables
 
 Esta clase se pregunta qué significa poder listar un conjunto infinito. Un conjunto es numerable si se puede emparejar con los números naturales, es decir, si sus elementos pueden ponerse en una lista infinita donde cada uno aparece en un lugar concreto. La idea central es que ser infinito no basta para ser «grande»: los enteros, los pares y las fracciones son numerables. Un ejemplo breve: la fórmula `(a + b)(a + b + 1)/2 + b` recorre en diagonal todas las parejas de naturales y asigna a cada una un lugar distinto de la lista. Lo que cuesta es aceptar que los enteros no son «el doble» que los naturales y que las fracciones no son «más» que los enteros. La clase conecta con las biyecciones, con la cardinalidad y con la siguiente de infinitos mayores.
 
-### B06-C28 — Conjunto potencia
+### B06-C18 — Conjunto potencia
 
 La pregunta es cuántos subconjuntos tiene un conjunto. El conjunto potencia de A es el conjunto formado por todos los subconjuntos de A, incluidos el vacío y el propio A. La idea central es que, si A tiene n elementos, el conjunto potencia tiene `2ⁿ`, porque cada elemento puede estar o no estar. Un ejemplo breve: un conjunto de 3 elementos tiene 8 subconjuntos, repartidos por tamaño como 1, 3, 3 y 1. Lo que cuesta es no olvidar el vacío y el conjunto completo, y distinguir pertenencia de contención al hablar de «subconjuntos de subconjuntos». La clase conecta con la combinatoria de B11, con los sucesos de un espacio de probabilidad, que forman justamente un conjunto potencia en el caso finito, y con el teorema de Cantor de la clase de no numerables.
 
-### B06-C29 — Órdenes parciales y diagramas de Hasse
+### B06-C19 — Órdenes parciales y diagramas de Hasse
 
 Esta clase responde cómo se dibuja un orden en el que no todo se compara. Un orden parcial es una relación reflexiva, antisimétrica y transitiva; el diagrama de Hasse lo representa con puntos y líneas, sin flechas ni líneas redundantes, de modo que «mayor» queda más arriba. La idea central es que basta con dibujar los pasos inmediatos, porque el resto se deduce por transitividad. Un ejemplo breve: en los divisores de 12, el diagrama tiene 6 nodos y 7 líneas, y el 4 y el 6 quedan sin comparar. Lo que cuesta es distinguir elemento maximal de elemento máximo, y minimal de mínimo. La clase conecta con la clase de órdenes, con la figura de este bloque y con la organización de tareas con dependencias.
 
-### B06-C30 — Conjuntos no numerables
+### B06-C20 — Conjuntos no numerables
 
 La pregunta es si existen infinitos que no se pueden listar. La respuesta es que sí. La idea central es el argumento diagonal de Cantor: dada cualquier lista de secuencias de ceros y unos, se construye una secuencia que difiere de la primera en el primer lugar, de la segunda en el segundo y así sucesivamente, de modo que no figura en la lista. Un ejemplo breve con cuatro filas de cuatro cifras muestra cómo se fabrica la secuencia nueva. De ahí se concluye que los números reales no son numerables. También se estudia el teorema de Cantor: el conjunto potencia de A siempre es estrictamente mayor que A. Lo que cuesta es la lógica del argumento, que no exhibe un número que falte sino que refuta la posibilidad de la lista. La clase conecta con el conjunto potencia y con la teoría de la medida del programa.
 
-### B06-C31 — Relaciones de incidencia
+### B06-C21 — Relaciones de incidencia
 
 Esta clase pregunta cómo se describe, con conjuntos, qué elemento pertenece o toca a qué otro. Una relación de incidencia conecta objetos de dos tipos, por ejemplo puntos y líneas, y dice cuál está en cuál. La idea central es que muchas estructuras combinatorias se describen con esa sola relación. Un ejemplo breve: el plano de Fano tiene 7 puntos y 7 líneas de tres puntos cada una; cada punto está en tres líneas y dos líneas cualesquiera comparten exactamente un punto, y las 21 incidencias se pueden organizar en una tabla de ceros y unos. Lo que cuesta es pasar de la lista de pares a la tabla, y razonar sobre propiedades globales mirando solo la incidencia. La clase conecta con los diseños combinatorios, con la cobertura combinatoria de B13 y con los grafos de B08.
 

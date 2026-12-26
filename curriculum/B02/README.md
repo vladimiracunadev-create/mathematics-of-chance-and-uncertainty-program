@@ -109,7 +109,7 @@ La primera figura es el mapa de las veintiuna clases, ordenadas como se estudian
 
 ![Mapa de las veintiuna clases del bloque en dos fases](../../assets/diagrams/B02/01-mapa-de-clases.svg)
 
-Hay un detalle de numeración que conviene aclarar. Los identificadores del núcleo avanzan de dos en dos (B02-C01, B02-C03, B02-C05 y así hasta B02-C19), mientras que los de la profundización avanzan de uno en uno (de B02-C21 a B02-C31). Es una herencia de cómo se numeró el programa al principio. No indica dificultad ni orden de estudio. Lo que manda es la secuencia, que es la que sigue el mapa y la tabla de clases.
+Hay un detalle de numeración que conviene aclarar. Los identificadores del núcleo avanzan de dos en dos (B02-C01, B02-C02, B02-C03 y así hasta B02-C10), mientras que los de la profundización avanzan de uno en uno (de B02-C11 a B02-C21). Es una herencia de cómo se numeró el programa al principio. No indica dificultad ni orden de estudio. Lo que manda es la secuencia, que es la que sigue el mapa y la tabla de clases.
 
 La segunda figura es una gráfica que resume el espíritu del bloque. Muestra la parábola de la expresión $x^2 - 5x + 6$. Los puntos rojos donde la curva toca el eje horizontal son las soluciones de la ecuación $x^2 - 5x + 6 = 0$, que son dos y tres. El punto verde es el vértice, el punto más bajo de la curva. El punto morado es el corte con el eje vertical, que vale seis porque es lo que da la expresión cuando $x$ vale cero.
 
@@ -123,26 +123,26 @@ Mira cómo lo mismo se dice de dos maneras. En el lenguaje algebraico, la ecuaci
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
 | [B02-C01 — Variables](B02-C01.md) | ✅ desarrollada | B01 |
-| [B02-C03 — Expresiones](B02-C03.md) | ✅ desarrollada | B01 |
-| [B02-C05 — Ecuaciones lineales](B02-C05.md) | ✅ desarrollada | B01 |
-| [B02-C07 — Sistemas lineales](B02-C07.md) | ✅ desarrollada | B01 |
-| [B02-C09 — Desigualdades](B02-C09.md) | ✅ desarrollada | B01 |
-| [B02-C11 — Polinomios](B02-C11.md) | ✅ desarrollada | B01 |
-| [B02-C13 — Factorización](B02-C13.md) | ✅ desarrollada | B01 |
-| [B02-C15 — Ecuaciones cuadráticas](B02-C15.md) | ✅ desarrollada | B01 |
-| [B02-C17 — Funciones](B02-C17.md) | ✅ desarrollada | B01 |
-| [B02-C19 — Gráficas](B02-C19.md) | ✅ desarrollada | B01 |
-| [B02-C21 — Expresiones equivalentes y propiedades](B02-C21.md) | ✅ desarrollada | B01 |
-| [B02-C22 — Identidades notables](B02-C22.md) | ✅ desarrollada | B01 |
-| [B02-C23 — Ecuaciones con fracciones](B02-C23.md) | ✅ desarrollada | B01 |
-| [B02-C24 — Sistemas incompatibles e indeterminados](B02-C24.md) | ✅ desarrollada | B01 |
-| [B02-C25 — Intervalos y valor absoluto](B02-C25.md) | ✅ desarrollada | B01 |
-| [B02-C26 — Inecuaciones racionales](B02-C26.md) | ✅ desarrollada | B01 |
-| [B02-C27 — Funciones por tramos](B02-C27.md) | ✅ desarrollada | B01 |
-| [B02-C28 — Exponenciales y logaritmos](B02-C28.md) | ✅ desarrollada | B01 |
-| [B02-C29 — Modelos de crecimiento y decrecimiento](B02-C29.md) | ✅ desarrollada | B01 |
-| [B02-C30 — Cambio de variable y despeje de fórmulas](B02-C30.md) | ✅ desarrollada | B01 |
-| [B02-C31 — Análisis dimensional de ecuaciones](B02-C31.md) | ✅ desarrollada | B01 |
+| [B02-C02 — Expresiones](B02-C02.md) | ✅ desarrollada | B01 |
+| [B02-C03 — Ecuaciones lineales](B02-C03.md) | ✅ desarrollada | B01 |
+| [B02-C04 — Sistemas lineales](B02-C04.md) | ✅ desarrollada | B01 |
+| [B02-C05 — Desigualdades](B02-C05.md) | ✅ desarrollada | B01 |
+| [B02-C06 — Polinomios](B02-C06.md) | ✅ desarrollada | B01 |
+| [B02-C07 — Factorización](B02-C07.md) | ✅ desarrollada | B01 |
+| [B02-C08 — Ecuaciones cuadráticas](B02-C08.md) | ✅ desarrollada | B01 |
+| [B02-C09 — Funciones](B02-C09.md) | ✅ desarrollada | B01 |
+| [B02-C10 — Gráficas](B02-C10.md) | ✅ desarrollada | B01 |
+| [B02-C11 — Expresiones equivalentes y propiedades](B02-C11.md) | ✅ desarrollada | B01 |
+| [B02-C12 — Identidades notables](B02-C12.md) | ✅ desarrollada | B01 |
+| [B02-C13 — Ecuaciones con fracciones](B02-C13.md) | ✅ desarrollada | B01 |
+| [B02-C14 — Sistemas incompatibles e indeterminados](B02-C14.md) | ✅ desarrollada | B01 |
+| [B02-C15 — Intervalos y valor absoluto](B02-C15.md) | ✅ desarrollada | B01 |
+| [B02-C16 — Inecuaciones racionales](B02-C16.md) | ✅ desarrollada | B01 |
+| [B02-C17 — Funciones por tramos](B02-C17.md) | ✅ desarrollada | B01 |
+| [B02-C18 — Exponenciales y logaritmos](B02-C18.md) | ✅ desarrollada | B01 |
+| [B02-C19 — Modelos de crecimiento y decrecimiento](B02-C19.md) | ✅ desarrollada | B01 |
+| [B02-C20 — Cambio de variable y despeje de fórmulas](B02-C20.md) | ✅ desarrollada | B01 |
+| [B02-C21 — Análisis dimensional de ecuaciones](B02-C21.md) | ✅ desarrollada | B01 |
 <!-- clases:fin -->
 
 ## Clase por clase
@@ -157,7 +157,7 @@ Un ejemplo breve: una entrada de cine cuesta ocho euros. Si compras $n$ entradas
 
 Lo que más cuesta es aceptar que una letra puede valer cualquier cosa y que dos letras distintas pueden valer lo mismo. También confunde que la misma letra, en dos lugares de un mismo problema, represente siempre lo mismo. Esta clase prepara a Expresiones y a Funciones, donde la variable pasa de ser un hueco a ser una entrada.
 
-### B02-C03 — Expresiones
+### B02-C02 — Expresiones
 
 Esta clase responde a cómo se combinan números y letras con las operaciones para formar frases matemáticas. Una expresión algebraica es una combinación de números, letras y operaciones, como $3(x+2)+x$. No afirma nada: no es verdadera ni falsa. Solo describe un cálculo que se podrá hacer cuando se conozca el valor de la letra.
 
@@ -165,7 +165,7 @@ Un ejemplo breve: la expresión $3(x+2)+x$ se simplifica repartiendo el tres, lo
 
 Lo que suele costar es distinguir un término de un factor, y sumar solo lo que se parece: $3x$ y $x$ se suman, pero $3x$ y $3$ no. También cuesta respetar el orden de las operaciones, que se estudió en B01. Esta clase alimenta casi todas las demás, en especial Ecuaciones lineales, Polinomios y Expresiones equivalentes.
 
-### B02-C05 — Ecuaciones lineales
+### B02-C03 — Ecuaciones lineales
 
 La pregunta es qué valor de la incógnita hace verdadera una igualdad en la que la incógnita aparece solo elevada a la primera potencia. Una ecuación lineal tiene la forma $ax + b = c$, con $a$ distinto de cero. La idea central es la balanza: una igualdad se conserva si haces exactamente lo mismo en los dos platillos. Despejar es deshacer, en orden inverso, lo que la ecuación le hizo a la incógnita.
 
@@ -173,7 +173,7 @@ Un ejemplo breve: $3x + 7 = 25$. Restas siete en los dos lados y queda $3x = 18$
 
 Lo que cuesta es el paso de «trasponer» términos sin entender qué se hace en realidad, y los errores de signo al restar. Conecta hacia atrás con Variables y Expresiones, y hacia delante con Sistemas lineales, Desigualdades y Ecuaciones con fracciones, que son variaciones de la misma idea.
 
-### B02-C07 — Sistemas lineales
+### B02-C04 — Sistemas lineales
 
 Aquí se pregunta qué hacer cuando hay dos incógnitas y dos condiciones a la vez. Un sistema lineal de dos ecuaciones con dos incógnitas pide un par de valores que cumpla las dos ecuaciones simultáneamente. La idea central es que cada ecuación sola deja infinitas posibilidades, pero dos ecuaciones a la vez suelen dejar una sola. Se resuelve por sustitución, por igualación o por reducción.
 
@@ -181,7 +181,7 @@ Un ejemplo breve: $2x + 3y = 12$ y $x - y = 1$. De la segunda, $x = y + 1$. Sust
 
 Cuesta elegir el método más cómodo y no perder un signo al restar ecuaciones completas. Geométricamente, cada ecuación es una recta y la solución es el punto donde se cruzan, una idea que enlaza con Gráficas. Y como no siempre se cruzan en un único punto, la clase prepara el terreno para Sistemas incompatibles e indeterminados.
 
-### B02-C09 — Desigualdades
+### B02-C05 — Desigualdades
 
 Esta clase responde a qué pasa cuando en lugar de «es igual a» tenemos «es mayor que» o «es menor que». Una desigualdad no tiene una solución, sino un conjunto de ellas. La idea central es que casi todas las reglas de las ecuaciones siguen valiendo, con una excepción importante: si multiplicas o divides los dos lados por un número negativo, el sentido de la desigualdad se invierte.
 
@@ -189,7 +189,7 @@ Un ejemplo breve: $-2x + 3 > 11$. Restas tres y queda $-2x > 8$. Al dividir entr
 
 Lo que cuesta es precisamente esa inversión, y entender que la respuesta es una región de la recta numérica y no un valor. Se apoya en la recta de B01 y se prolonga en Intervalos y valor absoluto y en Inecuaciones racionales.
 
-### B02-C11 — Polinomios
+### B02-C06 — Polinomios
 
 La pregunta es qué tipo de expresiones se obtienen al sumar potencias enteras de una variable multiplicadas por números. Un polinomio es una suma de términos de la forma $a x^n$ con $n$ un entero no negativo. Su grado es la mayor potencia que aparece. La idea central es que los polinomios se suman, se restan y se multiplican, y el resultado sigue siendo un polinomio.
 
@@ -197,7 +197,7 @@ Un ejemplo breve: multiplicar $(x+2)$ por $(x^2 - x + 3)$ da $x^3 + x^2 + x + 6$
 
 Lo que cuesta es multiplicar sin olvidar ningún término y ordenar los resultados. Esta clase es la base de Factorización y de Ecuaciones cuadráticas, que son su operación inversa y su caso más importante.
 
-### B02-C13 — Factorización
+### B02-C07 — Factorización
 
 Esta clase responde a cómo se descompone un polinomio en un producto de factores más sencillos. Es la operación inversa de multiplicar. La idea central es que un producto vale cero solo si algún factor vale cero. Por eso factorizar convierte una ecuación difícil en varias ecuaciones fáciles.
 
@@ -205,7 +205,7 @@ Un ejemplo breve: $x^2 + 7x + 12$. Buscamos dos números que sumen siete y multi
 
 Lo que cuesta es que no hay un camino único: a veces se extrae un factor común, a veces se reconoce una identidad notable, a veces se busca la pareja de números. Hay polinomios que no se pueden factorizar con números enteros, y eso también es información. Conecta con Identidades notables y es el puente natural hacia Ecuaciones cuadráticas.
 
-### B02-C15 — Ecuaciones cuadráticas
+### B02-C08 — Ecuaciones cuadráticas
 
 La pregunta es cómo se resuelve una ecuación donde la incógnita aparece al cuadrado. Una ecuación cuadrática tiene la forma $ax^2 + bx + c = 0$ con $a$ distinto de cero. Tiene tres rutas de solución: factorizar, completar el cuadrado o aplicar la fórmula general. La idea central es el discriminante, el número $b^2 - 4ac$, que decide cuántas soluciones reales hay: dos si es positivo, una si es cero, ninguna si es negativo.
 
@@ -213,7 +213,7 @@ Un ejemplo breve: $2x^2 + 3x - 2 = 0$. El discriminante es nueve más dieciséis
 
 Lo que cuesta es memorizar la fórmula sin entenderla, olvidar que hay dos soluciones o dar por buena una solución que no encaja en un problema real, como una longitud negativa. Se apoya en Factorización y se ve con claridad en Gráficas, donde la parábola corta el eje cero, una o dos veces.
 
-### B02-C17 — Funciones
+### B02-C09 — Funciones
 
 Esta clase responde a qué es una regla que asigna a cada entrada una única salida. Una función es una relación en la que cada valor de entrada produce exactamente un valor de salida. Se escribe $f(x)$ y se lee «efe de equis». La idea central es la de máquina: metes un número, aplicas la regla, sale otro número. Importan el dominio, que son las entradas permitidas, y el recorrido, que son las salidas posibles.
 
@@ -221,7 +221,7 @@ Un ejemplo breve: $f(x) = 2x + 1$. Si $x$ vale tres, $f(3)$ es siete. Con entrad
 
 Lo que cuesta es la notación $f(x)$, que parece un producto y no lo es, y la idea de que una función es la regla entera y no un solo valor. Parte de Variables y Expresiones, y se completa con Gráficas, Funciones por tramos y Exponenciales y logaritmos.
 
-### B02-C19 — Gráficas
+### B02-C10 — Gráficas
 
 La pregunta es cómo se dibuja una función y qué se puede leer en el dibujo. La gráfica de una función es el conjunto de puntos del plano cuyas coordenadas son una entrada y su salida. La idea central es que el dibujo convierte una regla en una forma que se ve de golpe: dónde sube, dónde baja, dónde corta los ejes y dónde alcanza un extremo.
 
@@ -229,7 +229,7 @@ Un ejemplo breve: la recta $y = 2x + 1$ corta el eje vertical en uno, porque ese
 
 Lo que cuesta es leer bien las escalas y no confundir la gráfica con la regla: un dibujo es una muestra finita, y la curva real continúa más allá. Se apoya en Funciones y en Ecuaciones cuadráticas, y retoma la figura de este bloque, donde la parábola se cruza con el eje en sus raíces.
 
-### B02-C21 — Expresiones equivalentes y propiedades
+### B02-C11 — Expresiones equivalentes y propiedades
 
 Aquí se responde a cuándo dos expresiones distintas dicen lo mismo. Dos expresiones son equivalentes si dan el mismo valor para todos los valores permitidos de sus letras. La idea central es que las propiedades de la suma y del producto (conmutativa, asociativa y distributiva) son las reglas legítimas para pasar de una escritura a otra sin cambiar el valor.
 
@@ -237,7 +237,7 @@ Un ejemplo breve: $2(x+3) - x$ y $x + 6$ son equivalentes. Con $x = 4$, la prime
 
 Lo que cuesta es distinguir «equivalente» de «parecido» y recordar que simplificar puede cambiar el conjunto de valores permitidos. Profundiza en lo visto en Expresiones y sirve de base a Identidades notables y a Cambio de variable y despeje.
 
-### B02-C22 — Identidades notables
+### B02-C12 — Identidades notables
 
 La pregunta es qué productos se repiten tanto que merece la pena aprenderlos de memoria con su razón. Una identidad es una igualdad que se cumple para todos los valores de las letras. Las notables son el cuadrado de una suma, el cuadrado de una diferencia y el producto de suma por diferencia. La idea central es que se pueden leer en los dos sentidos: para desarrollar y para factorizar.
 
@@ -245,7 +245,7 @@ Un ejemplo breve: $(a+b)^2 = a^2 + 2ab + b^2$. Con $a = 7$ y $b = 3$, el lado iz
 
 El error típico es olvidar el término central y escribir $(a+b)^2 = a^2 + b^2$. Esta clase une Polinomios con Factorización y deja lista la técnica de completar el cuadrado de Ecuaciones cuadráticas.
 
-### B02-C23 — Ecuaciones con fracciones
+### B02-C13 — Ecuaciones con fracciones
 
 Esta clase responde a cómo se resuelve una ecuación cuando la incógnita aparece en un numerador o en un denominador. La idea central es eliminar los denominadores multiplicando todo por un múltiplo común, lo que devuelve una ecuación sin fracciones que ya sabes resolver. Si la incógnita está en el denominador, hay que vigilar que no se anule.
 
@@ -253,7 +253,7 @@ Un ejemplo breve: $x/2 + x/3 = 10$. El múltiplo común de dos y tres es seis. M
 
 Lo que cuesta es multiplicar todos los términos, incluido el que no tiene fracción, y reconocer las soluciones falsas que a veces aparecen cuando se elimina un denominador con incógnita. Se apoya en las fracciones de B01 y en Ecuaciones lineales, y prepara Inecuaciones racionales.
 
-### B02-C24 — Sistemas incompatibles e indeterminados
+### B02-C14 — Sistemas incompatibles e indeterminados
 
 La pregunta es qué ocurre cuando un sistema no tiene una única solución. Hay tres casos posibles: una solución, ninguna o infinitas. Un sistema sin solución se llama incompatible; uno con infinitas, indeterminado. La idea central es geométrica: dos rectas se cruzan en un punto, son paralelas y no se tocan, o son la misma recta.
 
@@ -261,7 +261,7 @@ Un ejemplo breve: $x + y = 3$ junto con $2x + 2y = 8$. Si la segunda se divide e
 
 Lo que cuesta es no asumir que todo sistema tiene respuesta única. Aparece también al interpretar un resultado absurdo, como «cero es igual a cuatro», que no es un error de cálculo sino la señal de incompatibilidad. Amplía Sistemas lineales y vuelve a Gráficas.
 
-### B02-C25 — Intervalos y valor absoluto
+### B02-C15 — Intervalos y valor absoluto
 
 Esta clase responde a cómo se nombran y se leen los conjuntos de números que forman un tramo de la recta y cómo se mide la distancia entre dos números. Un intervalo describe todos los números entre dos extremos, con corchetes si el extremo se incluye y paréntesis si no. El valor absoluto de un número es su distancia al cero; $|x - 3|$ es la distancia de $x$ a tres.
 
@@ -269,7 +269,7 @@ Un ejemplo breve: $|x - 3| < 2$ significa que $x$ está a menos de dos unidades 
 
 Lo que cuesta es traducir entre la desigualdad, el intervalo y el dibujo en la recta, y recordar que $|x| = a$ puede tener dos soluciones. Retoma el valor absoluto visto en B01, se apoya en Desigualdades y es necesario para Inecuaciones racionales y Funciones por tramos.
 
-### B02-C26 — Inecuaciones racionales
+### B02-C16 — Inecuaciones racionales
 
 La pregunta es dónde es positivo, negativo o cero un cociente de expresiones. Una inecuación racional compara con cero una fracción cuyo numerador y denominador contienen la incógnita. La idea central es que el signo de la fracción solo puede cambiar en los puntos donde se anula el numerador o el denominador, así que se marcan esos puntos en la recta y se estudia el signo de cada tramo.
 
@@ -277,7 +277,7 @@ Un ejemplo breve: $(x-1)/(x+2) \ge 0$. Los puntos especiales son uno y menos dos
 
 Lo que cuesta es no multiplicar por el denominador sin conocer su signo y no olvidar los puntos prohibidos. Reúne Ecuaciones con fracciones, Desigualdades e Intervalos.
 
-### B02-C27 — Funciones por tramos
+### B02-C17 — Funciones por tramos
 
 Esta clase responde a qué hacer cuando una regla cambia según en qué zona esté la entrada. Una función por tramos usa una fórmula distinta en cada región de su dominio. La idea central es que hay que decidir primero en qué tramo cae la entrada y solo entonces aplicar la fórmula.
 
@@ -285,7 +285,7 @@ Un ejemplo breve con una tarifa ficticia: cinco euros fijos hasta diez unidades,
 
 Lo que cuesta es cuidar los extremos, es decir, a qué tramo pertenece el punto de cambio, y comprobar si la gráfica tiene o no un salto. Une Funciones, Gráficas y Valor absoluto, que en el fondo es una función por tramos.
 
-### B02-C28 — Exponenciales y logaritmos
+### B02-C18 — Exponenciales y logaritmos
 
 La pregunta es qué ocurre cuando la variable está en el exponente y cómo se deshace esa operación. Una función exponencial tiene la forma $a^x$: la variable está arriba, y el resultado se multiplica por la base cada vez que $x$ sube una unidad. Un logaritmo es la operación inversa: $\log_b(y)$ responde a «¿a qué exponente hay que elevar $b$ para obtener $y$?».
 
@@ -293,7 +293,7 @@ Un ejemplo breve: dos elevado a diez es 1.024, y por tanto el logaritmo en base 
 
 Lo que cuesta es entender que un logaritmo es un exponente, no un tipo de número nuevo, y manejar sus propiedades, que convierten productos en sumas. Retoma las potencias de B01, se apoya en Funciones y Gráficas y alimenta la clase siguiente.
 
-### B02-C29 — Modelos de crecimiento y decrecimiento
+### B02-C19 — Modelos de crecimiento y decrecimiento
 
 Esta clase responde a cómo se describe algo que crece o disminuye en una proporción constante en cada periodo. El modelo es $C(t) = C_0 \cdot r^t$, donde $C_0$ es la cantidad inicial, $r$ es el factor por periodo y $t$ es el número de periodos. Si $r$ es mayor que uno hay crecimiento; si está entre cero y uno, decrecimiento.
 
@@ -301,7 +301,7 @@ Un ejemplo breve: mil euros ficticios al cinco por ciento anual compuesto durant
 
 Lo que cuesta es confundir crecimiento lineal con exponencial y el porcentaje con el factor. Une Exponenciales y logaritmos con los porcentajes de B01.
 
-### B02-C30 — Cambio de variable y despeje de fórmulas
+### B02-C20 — Cambio de variable y despeje de fórmulas
 
 La pregunta es cómo se reescribe un problema para que sea más sencillo o para que quede la letra que interesa aislada. Despejar una fórmula es resolver una ecuación literal, es decir, con varias letras, para dejar una sola sola a un lado. Cambiar de variable es sustituir una expresión complicada por una letra nueva para ver una estructura conocida.
 
@@ -309,7 +309,7 @@ Un ejemplo breve: de $C = \frac{5}{9}(F - 32)$ se despeja $F = \frac{9}{5}C + 32
 
 Lo que cuesta es mantener a la vista qué letra se despeja y no olvidar deshacer el cambio al final. Consolida todo lo visto de Ecuaciones y de Expresiones equivalentes, y prepara el análisis dimensional.
 
-### B02-C31 — Análisis dimensional de ecuaciones
+### B02-C21 — Análisis dimensional de ecuaciones
 
 Esta clase responde a cómo se detecta un error en una ecuación mirando solo sus unidades. Toda magnitud física o económica tiene dimensiones, y las dos partes de una igualdad deben tener las mismas. Solo se pueden sumar cantidades de la misma clase. La idea central es que las unidades se multiplican y se dividen como si fueran letras.
 

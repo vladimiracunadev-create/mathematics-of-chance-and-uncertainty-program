@@ -121,29 +121,29 @@ Léelo así. Los siete números del círculo son los restos posibles al dividir 
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
 | [B07-C01 — Divisibilidad](B07-C01.md) | ✅ desarrollada | B05, B06 |
-| [B07-C03 — Primos](B07-C03.md) | ✅ desarrollada | B05, B06 |
-| [B07-C05 — MCD](B07-C05.md) | ✅ desarrollada | B05, B06 |
-| [B07-C07 — Congruencias](B07-C07.md) | ✅ desarrollada | B05, B06 |
-| [B07-C09 — Aritmética modular](B07-C09.md) | ✅ desarrollada | B05, B06 |
-| [B07-C11 — Euclides](B07-C11.md) | ✅ desarrollada | B05, B06 |
-| [B07-C13 — Euler](B07-C13.md) | ✅ desarrollada | B05, B06 |
-| [B07-C15 — Fermat](B07-C15.md) | ✅ desarrollada | B05, B06 |
-| [B07-C17 — Residuos](B07-C17.md) | ✅ desarrollada | B05, B06 |
-| [B07-C19 — Primalidad](B07-C19.md) | ✅ desarrollada | B05, B06 |
-| [B07-C21 — Teorema fundamental de la aritmética](B07-C21.md) | ✅ desarrollada | B05, B06 |
-| [B07-C22 — Algoritmo de Euclides extendido](B07-C22.md) | ✅ desarrollada | B05, B06 |
-| [B07-C23 — Identidad de Bézout](B07-C23.md) | ✅ desarrollada | B05, B06 |
-| [B07-C24 — Inversos modulares](B07-C24.md) | ✅ desarrollada | B05, B06 |
-| [B07-C25 — Teorema chino del resto](B07-C25.md) | ✅ desarrollada | B05, B06 |
-| [B07-C26 — Exponenciación modular](B07-C26.md) | ✅ desarrollada | B05, B06 |
-| [B07-C27 — Función totiente](B07-C27.md) | ✅ desarrollada | B05, B06 |
-| [B07-C28 — Pequeño teorema de Fermat y sus hipótesis](B07-C28.md) | ✅ desarrollada | B05, B06 |
-| [B07-C29 — Orden multiplicativo](B07-C29.md) | ✅ desarrollada | B05, B06 |
-| [B07-C30 — Residuos cuadráticos](B07-C30.md) | ✅ desarrollada | B05, B06 |
-| [B07-C31 — Pruebas probabilísticas de primalidad](B07-C31.md) | ✅ desarrollada | B05, B06 |
-| [B07-C32 — Criba de Eratóstenes](B07-C32.md) | ✅ desarrollada | B05, B06 |
-| [B07-C33 — Diferencia entre factorización y primalidad](B07-C33.md) | ✅ desarrollada | B05, B06 |
-| [B07-C34 — Aplicaciones criptográficas y supuestos](B07-C34.md) | ✅ desarrollada | B05, B06 |
+| [B07-C02 — Primos](B07-C02.md) | ✅ desarrollada | B05, B06 |
+| [B07-C03 — MCD](B07-C03.md) | ✅ desarrollada | B05, B06 |
+| [B07-C04 — Congruencias](B07-C04.md) | ✅ desarrollada | B05, B06 |
+| [B07-C05 — Aritmética modular](B07-C05.md) | ✅ desarrollada | B05, B06 |
+| [B07-C06 — Euclides](B07-C06.md) | ✅ desarrollada | B05, B06 |
+| [B07-C07 — Euler](B07-C07.md) | ✅ desarrollada | B05, B06 |
+| [B07-C08 — Fermat](B07-C08.md) | ✅ desarrollada | B05, B06 |
+| [B07-C09 — Residuos](B07-C09.md) | ✅ desarrollada | B05, B06 |
+| [B07-C10 — Primalidad](B07-C10.md) | ✅ desarrollada | B05, B06 |
+| [B07-C11 — Teorema fundamental de la aritmética](B07-C11.md) | ✅ desarrollada | B05, B06 |
+| [B07-C12 — Algoritmo de Euclides extendido](B07-C12.md) | ✅ desarrollada | B05, B06 |
+| [B07-C13 — Identidad de Bézout](B07-C13.md) | ✅ desarrollada | B05, B06 |
+| [B07-C14 — Inversos modulares](B07-C14.md) | ✅ desarrollada | B05, B06 |
+| [B07-C15 — Teorema chino del resto](B07-C15.md) | ✅ desarrollada | B05, B06 |
+| [B07-C16 — Exponenciación modular](B07-C16.md) | ✅ desarrollada | B05, B06 |
+| [B07-C17 — Función totiente](B07-C17.md) | ✅ desarrollada | B05, B06 |
+| [B07-C18 — Pequeño teorema de Fermat y sus hipótesis](B07-C18.md) | ✅ desarrollada | B05, B06 |
+| [B07-C19 — Orden multiplicativo](B07-C19.md) | ✅ desarrollada | B05, B06 |
+| [B07-C20 — Residuos cuadráticos](B07-C20.md) | ✅ desarrollada | B05, B06 |
+| [B07-C21 — Pruebas probabilísticas de primalidad](B07-C21.md) | ✅ desarrollada | B05, B06 |
+| [B07-C22 — Criba de Eratóstenes](B07-C22.md) | ✅ desarrollada | B05, B06 |
+| [B07-C23 — Diferencia entre factorización y primalidad](B07-C23.md) | ✅ desarrollada | B05, B06 |
+| [B07-C24 — Aplicaciones criptográficas y supuestos](B07-C24.md) | ✅ desarrollada | B05, B06 |
 <!-- clases:fin -->
 
 ## Clase por clase
@@ -158,7 +158,7 @@ La idea central es que la divisibilidad se comporta bien con la suma. Si `a` div
 
 Lo que más cuesta es no confundir «divide a» con «dividido entre». La primera es una afirmación que puede ser verdadera o falsa; la segunda es una operación que da un número. También cuesta aceptar que el cero entra en la historia. La clase conecta con Primos y MCD, que se construyen directamente sobre ella, y con Congruencias, que la reescriben con restos.
 
-### B07-C03 — Primos
+### B07-C02 — Primos
 
 La pregunta de esta clase es cuáles son los números que no se pueden romper en piezas más pequeñas. Un primo es un entero mayor que uno cuyos únicos divisores positivos son el uno y él mismo. Dos, tres, cinco, siete y once son primos; cuatro y nueve, no.
 
@@ -166,7 +166,7 @@ La idea central es que los primos son los átomos de la multiplicación. Todo en
 
 Suele costar aceptar que el uno no es primo, que el dos es el único primo par y que hay infinitos primos. La clase conecta con Divisibilidad, de donde sale, con la Criba de Eratóstenes, que los lista, y con Primalidad y Teorema fundamental, que los usan como piezas básicas.
 
-### B07-C05 — MCD
+### B07-C03 — MCD
 
 La pregunta es qué tienen en común dos números cuando se trata de repartir. El máximo común divisor de `a` y `b`, que se escribe mcd o `gcd`, es el mayor entero que divide a los dos. Es lo que usas, sin nombrarlo, cuando simplificas una fracción.
 
@@ -174,7 +174,7 @@ La idea central es que el mcd mide cuánto se parecen dos números como grupos d
 
 Lo que más cuesta es ver que hay varios caminos para calcularlo. Se puede comparar la lista de divisores, usar la descomposición en primos o aplicar la división sucesiva. El último es el más potente y es el tema de la clase siguiente de la cadena. Esta clase conecta con Divisibilidad, con Euclides y con el mínimo común múltiplo, que se obtiene dividiendo el producto entre el mcd.
 
-### B07-C07 — Congruencias
+### B07-C04 — Congruencias
 
 La pregunta es cómo hablar de restos sin hablar de cocientes. Decimos que `a` es congruente con `b` módulo `n`, y escribimos `a ≡ b (mod n)`, cuando `n` divide a la diferencia `a − b`. Dicho de otra manera, a y b dejan el mismo resto al dividirse entre `n`.
 
@@ -182,7 +182,7 @@ La idea central es que los enteros se agrupan en `n` clases según su resto. Un 
 
 Lo que cuesta es entender que `≡` no es un igual. Es una relación de equivalencia, con sus tres propiedades: reflexiva, simétrica y transitiva, que ya conoces del bloque de relaciones. La clase conecta con Divisibilidad, de la que es una reescritura, y con Aritmética modular, que estudia cómo operar con estas clases de restos.
 
-### B07-C09 — Aritmética modular
+### B07-C05 — Aritmética modular
 
 La pregunta es si se puede sumar, restar y multiplicar con restos sin volver a los números grandes. La respuesta es sí: si `a ≡ b` y `c ≡ d` módulo `n`, entonces `a + c ≡ b + d` y `a·c ≡ b·d`. Puedes reducir los números en cualquier momento del cálculo y el resultado final no cambia.
 
@@ -190,7 +190,7 @@ La idea central es que el conjunto de restos con la suma y el producto reducidos
 
 Lo que cuesta es la división. En el reloj no siempre se puede dividir, y qué significa «dividir» exige la noción de inverso, que se estudia más adelante. La clase conecta con Congruencias, de la que depende, con Residuos y con Inversos modulares, que completan el cuadro, y con Exponenciación modular.
 
-### B07-C11 — Euclides
+### B07-C06 — Euclides
 
 La pregunta es cómo calcular el máximo común divisor de dos números grandes sin factorizarlos. El algoritmo de Euclides es una receta de división sucesiva: se divide el mayor entre el menor, se reemplaza el mayor por el menor y el menor por el resto, y se repite hasta que el resto sea cero. El último resto no nulo es el mcd.
 
@@ -198,7 +198,7 @@ La idea central es que `gcd(a, b)` es igual a `gcd(b, a mod b)`, de modo que el 
 
 Lo que cuesta es convencerse de que funciona y de que es rápido. La clase explica por qué y cuenta pasos. Conecta con MCD, que es su objetivo, con Euclides extendido, que lo amplía para obtener coeficientes, y con Primalidad, donde se usa como filtro.
 
-### B07-C13 — Euler
+### B07-C07 — Euler
 
 La pregunta es cuántos números menores que `n` son coprimos con `n`. Esa cantidad se llama función totiente de Euler y se escribe con la letra griega fi, `φ(n)`. Es una manera de medir cuántos restos son «invertibles».
 
@@ -206,7 +206,7 @@ La idea central es que, para un primo `p`, la cantidad es `p − 1`, porque todo
 
 Lo que cuesta es ver que el teorema de Euler es una versión general del de Fermat, y que la función fi no es una fórmula mágica sino un conteo. La clase conecta con la Función totiente, que la desarrolla en detalle, con Fermat y con Orden multiplicativo.
 
-### B07-C15 — Fermat
+### B07-C08 — Fermat
 
 La pregunta es qué pasa cuando se eleva un número a la potencia «primo menos uno». El pequeño teorema de Fermat afirma que, si `p` es primo y `a` no es múltiplo de `p`, entonces `a` elevado a `p − 1` deja resto uno módulo `p`. Es un resultado sorprendente: potencias enormes caen siempre en el uno.
 
@@ -214,7 +214,7 @@ La idea central es que los restos no nulos módulo un primo se reordenan al mult
 
 Lo que cuesta es recordar las hipótesis: `p` primo y `a` no múltiplo de `p`. Sin ellas, la afirmación falla. La clase conecta con Euler, que la generaliza, con Exponenciación modular, que la aprovecha para reducir exponentes, y con Pruebas probabilísticas, que la usan como detector.
 
-### B07-C17 — Residuos
+### B07-C09 — Residuos
 
 La pregunta es qué restos pueden aparecer y cuáles quedan fuera cuando operamos módulo `n`. Un sistema completo de residuos es una lista de `n` enteros con restos distintos módulo `n`, de modo que cada entero cae exactamente en un representante. Un sistema reducido contiene solo los que son coprimos con `n`.
 
@@ -222,7 +222,7 @@ La idea central es que, al elegir representantes, podemos escoger los más cómo
 
 Lo que cuesta es aceptar que un resto es una clase y no un solo número. La clase conecta con Aritmética modular, de la que es el vocabulario, con Función totiente, que cuenta los restos invertibles, y con Residuos cuadráticos, que estudia cuáles restos son cuadrados.
 
-### B07-C19 — Primalidad
+### B07-C10 — Primalidad
 
 La pregunta es cómo decidir si un número es primo. El método más simple es la división de prueba: se intenta dividir entre todos los enteros hasta la raíz cuadrada. Funciona, pero se vuelve inviable para números de cientos de cifras.
 
@@ -230,7 +230,7 @@ La idea central es separar dos problemas. Decidir si un número es primo y encon
 
 Lo que cuesta es distinguir un criterio necesario de uno suficiente. Que un número pase una prueba no basta para llamarlo primo. La clase abre la línea que continúa con Pruebas probabilísticas y con Diferencia entre factorización y primalidad, y conecta con Primos y con la Criba de Eratóstenes.
 
-### B07-C21 — Teorema fundamental de la aritmética
+### B07-C11 — Teorema fundamental de la aritmética
 
 La pregunta es si la descomposición en primos es única. El teorema fundamental afirma que todo entero mayor que uno se escribe como producto de primos, y que esa escritura es única salvo el orden de los factores. Sesenta es dos por dos por tres por cinco, y no hay otra forma.
 
@@ -238,7 +238,7 @@ La idea central es que la unicidad no es evidente. Se apoya en un hecho clave: s
 
 Lo que cuesta es apreciar que la unicidad puede fallar en otros sistemas numéricos, aunque eso queda fuera del bloque. La clase conecta con Primos, que la sostienen, con MCD, que la usa de otra forma, y con Función totiente, cuya fórmula depende de la factorización.
 
-### B07-C22 — Algoritmo de Euclides extendido
+### B07-C12 — Algoritmo de Euclides extendido
 
 La pregunta es si, además del mcd, podemos obtener una receta que lo escriba a partir de los dos números originales. El algoritmo extendido recorre los pasos de Euclides hacia atrás y entrega dos enteros `x` e `y` tales que `a·x + b·y = gcd(a, b)`.
 
@@ -246,7 +246,7 @@ La idea central es llevar la cuenta, en cada división, de cómo se expresa el r
 
 Lo que cuesta es la contabilidad de los signos y no perder el hilo de los coeficientes. Conviene hacerlo en una tabla. La clase conecta con Euclides, que la precede, con Identidad de Bézout, que es su enunciado teórico, y con Inversos modulares, que es su aplicación principal.
 
-### B07-C23 — Identidad de Bézout
+### B07-C13 — Identidad de Bézout
 
 La pregunta es qué números se pueden fabricar sumando múltiplos de `a` y de `b`. La identidad de Bézout responde que los enteros de la forma `a·x + b·y` son exactamente los múltiplos del máximo común divisor. En particular, el mcd mismo se puede escribir así.
 
@@ -254,7 +254,7 @@ La idea central es que el mcd es el menor valor positivo que se puede construir 
 
 Lo que cuesta es distinguir existencia de cálculo. La identidad asegura que los coeficientes existen; el algoritmo extendido los encuentra. Además, hay infinitas parejas posibles, no una sola. La clase conecta con MCD, con Euclides extendido y con Inversos modulares, donde la identidad se vuelve herramienta.
 
-### B07-C24 — Inversos modulares
+### B07-C14 — Inversos modulares
 
 La pregunta es cómo «deshacer» una multiplicación en el reloj. El inverso de `a` módulo `n` es un entero `x` con `a·x ≡ 1 (mod n)`. Existe exactamente cuando `a` y `n` son coprimos, y entonces se calcula con el algoritmo extendido.
 
@@ -262,7 +262,7 @@ La idea central es que, si hay inverso, se puede dividir: para resolver `a·x �
 
 Lo que cuesta es entender por qué a veces no existe. Módulo doce, el seis no tiene inverso, porque comparte factores con doce. La clase conecta con Euclides extendido y Bézout, que lo producen, con Teorema chino del resto, que lo necesita, y con Aplicaciones criptográficas, donde aparece constantemente.
 
-### B07-C25 — Teorema chino del resto
+### B07-C15 — Teorema chino del resto
 
 La pregunta es cómo reconstruir un número a partir de sus restos respecto de varios módulos. El teorema afirma que, si los módulos son coprimos dos a dos, el sistema de congruencias tiene solución única módulo el producto de los módulos.
 
@@ -270,7 +270,7 @@ La idea central es que un número queda determinado por sus «sombras» en vario
 
 Lo que cuesta es la construcción de la solución, que usa inversos modulares, y recordar la condición de coprimalidad. Si los módulos comparten factores, puede no haber solución o haber varias. La clase conecta con Inversos modulares, con Aritmética modular y con Aplicaciones, donde sirve para repartir un cálculo grande en varios pequeños.
 
-### B07-C26 — Exponenciación modular
+### B07-C16 — Exponenciación modular
 
 La pregunta es cómo calcular `a` elevado a `k` módulo `n` cuando `k` es enorme. Elevar primero y reducir después es imposible, porque el número intermedio tiene demasiadas cifras. La exponenciación rápida reduce en cada paso y usa la escritura binaria del exponente.
 
@@ -278,7 +278,7 @@ La idea central es elevar al cuadrado repetidamente y multiplicar solo cuando el
 
 Lo que cuesta es llevar el seguimiento de los bits y no olvidar reducir en cada multiplicación. La clase conecta con Aritmética modular, con Fermat y Euler, que permiten acortar el exponente, y con Pruebas probabilísticas, que dependen de esta operación para ser prácticas.
 
-### B07-C27 — Función totiente
+### B07-C17 — Función totiente
 
 La pregunta es cómo calcular `φ(n)` sin contar uno por uno. La función cumple que `φ(p) = p − 1` para un primo, `φ(p^k) = p^k − p^(k−1)` para una potencia de primo, y es multiplicativa: `φ(m·n) = φ(m)·φ(n)` cuando `m` y `n` son coprimos.
 
@@ -286,7 +286,7 @@ La idea central es que, con la factorización de `n`, la función se obtiene mul
 
 Lo que cuesta es recordar que la multiplicatividad exige coprimalidad: `φ(4)` no es `φ(2)·φ(2)`. La clase conecta con Teorema fundamental, que da la factorización, con Euler, que le da sentido, y con Orden multiplicativo, donde `φ(n)` acota el ciclo.
 
-### B07-C28 — Pequeño teorema de Fermat y sus hipótesis
+### B07-C18 — Pequeño teorema de Fermat y sus hipótesis
 
 La pregunta es cuándo vale exactamente el teorema y qué ocurre cuando se violan sus condiciones. Si `p` es primo y no divide a `a`, entonces `a^(p−1) ≡ 1 (mod p)`. La clase trabaja con la forma equivalente `a^p ≡ a (mod p)`, válida incluso si `p` divide a `a`.
 
@@ -294,7 +294,7 @@ La idea central es separar el teorema de su recíproco. El teorema dice «primo 
 
 Lo que cuesta es aceptar que existen compuestos que imitan a los primos, y que dependen de la base elegida. La clase conecta con Fermat, que la introduce, con Pruebas probabilísticas, que parten de este límite, y con Primalidad.
 
-### B07-C29 — Orden multiplicativo
+### B07-C19 — Orden multiplicativo
 
 La pregunta es cuánto tarda una potencia en volver al uno. El orden de `a` módulo `n`, con `a` coprimo con `n`, es el menor entero positivo `k` tal que `a^k ≡ 1 (mod n)`. Los valores de `k` que sirven son exactamente los múltiplos del orden.
 
@@ -302,7 +302,7 @@ La idea central es que las potencias de `a` recorren un ciclo, y el largo del ci
 
 Lo que cuesta es distinguir entre «una potencia que da uno» y «la primera potencia que da uno». También cuesta ver que ciertos elementos recorren todos los restos invertibles; a esos se les llama raíces primitivas. La clase conecta con Euler y Fermat, que dan un exponente que siempre funciona, y con Residuos cuadráticos.
 
-### B07-C30 — Residuos cuadráticos
+### B07-C20 — Residuos cuadráticos
 
 La pregunta es qué restos son cuadrados perfectos módulo `n`. Un resto `a` es un residuo cuadrático módulo `p` si existe `x` con `x² ≡ a (mod p)`. Si no existe, se llama no residuo.
 
@@ -310,7 +310,7 @@ La idea central es que, para un primo impar, exactamente la mitad de los restos 
 
 Lo que cuesta es ver el patrón de simetría: si `x` es raíz, también lo es `−x`. La clase conecta con Orden multiplicativo, con Euler y con Aplicaciones, donde la dificultad de extraer raíces cuadradas modulares sirve de base a algunas construcciones.
 
-### B07-C31 — Pruebas probabilísticas de primalidad
+### B07-C21 — Pruebas probabilísticas de primalidad
 
 La pregunta es cómo decidir con rapidez si un número enorme es primo, aceptando un pequeño margen de error. Una prueba probabilística elige bases al azar y aplica un test que un primo siempre supera y que un compuesto suele fallar. La más conocida es la de Miller y Rabin.
 
@@ -318,7 +318,7 @@ La idea central es que cada base aporta evidencia independiente. Si un compuesto
 
 Lo que cuesta es interpretar la probabilidad: no es la probabilidad de que el número sea primo, sino la de que un compuesto sobreviva. La clase conecta con Fermat y sus hipótesis, con Exponenciación modular y con la futura aleatorización del programa.
 
-### B07-C32 — Criba de Eratóstenes
+### B07-C22 — Criba de Eratóstenes
 
 La pregunta es cómo listar todos los primos hasta un tope sin probar divisores uno por uno. La criba escribe los números desde dos hasta `N`, toma el primero sin tachar, tacha sus múltiplos y repite con el siguiente. Basta parar al llegar a la raíz de `N`.
 
@@ -326,7 +326,7 @@ La idea central es que cada compuesto cae por el menor de sus factores primos. U
 
 Lo que cuesta es traducirla a un programa eficiente y entender su consumo de memoria. La criba sirve para listar, no para decidir si un número gigante es primo. La clase conecta con Primos, que son su objeto, con Teorema fundamental y con la Diferencia entre factorización y primalidad.
 
-### B07-C33 — Diferencia entre factorización y primalidad
+### B07-C23 — Diferencia entre factorización y primalidad
 
 La pregunta es si saber que un número es compuesto equivale a saber de qué factores se compone. No. Existen pruebas que certifican que un número es compuesto sin entregar ningún divisor. Decidir y descomponer son problemas distintos y de dificultad práctica muy diferente.
 
@@ -334,7 +334,7 @@ La idea central es que la prueba de Fermat o la de Miller y Rabin pueden decir �
 
 Lo que cuesta es evitar afirmar más de lo que se sabe. Decir que la factorización es «difícil» es una afirmación sobre los algoritmos conocidos, no un teorema demostrado. La clase conecta con Primalidad, con Pruebas probabilísticas y con Aplicaciones criptográficas y supuestos.
 
-### B07-C34 — Aplicaciones criptográficas y supuestos
+### B07-C24 — Aplicaciones criptográficas y supuestos
 
 La pregunta es cómo se apoya la criptografía de clave pública en lo aprendido y qué se está suponiendo. Esquemas como RSA usan una potencia modular con un módulo que es producto de dos primos grandes, y su seguridad descansa en el supuesto de que factorizar ese producto es inviable para quien no conoce los primos.
 

@@ -52,7 +52,7 @@ Este es un espacio para aprender matemática, estadística y computación. Apren
 | Una fuente no respalda la frase | «Te lo inventaste» | «Abrí la fuente y no encuentro esa cifra. ¿En qué sección está?» |
 | Alguien dice haber «ganado con un método» | «Seguro es mentira» | «¿Qué evidencia hay? Recordemos el sesgo de supervivencia y separemos premios brutos de resultados netos» |
 | Alguien usó IA para redactar | «Eso lo hizo una máquina» | «¿Qué comprobaste tú y cómo?» |
-| Alguien empieza | «Eso es básico» | «La clase B01-C03 lo explica paso a paso» |
+| Alguien empieza | «Eso es básico» | «La clase B01-C02 lo explica paso a paso» |
 
 ## Aplicación
 

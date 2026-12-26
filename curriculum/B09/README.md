@@ -112,25 +112,25 @@ Lo que enseña el árbol es que escribir bien una recurrencia no basta. Hay que 
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
 | [B09-C01 — Sucesiones](B09-C01.md) | ✅ desarrollada | B05, B06 |
-| [B09-C03 — Recursión](B09-C03.md) | ✅ desarrollada | B05, B06 |
-| [B09-C05 — Fibonacci](B09-C05.md) | ✅ desarrollada | B05, B06 |
-| [B09-C07 — Recurrencias lineales](B09-C07.md) | ✅ desarrollada | B05, B06 |
-| [B09-C09 — Funciones generadoras](B09-C09.md) | ✅ desarrollada | B05, B06 |
-| [B09-C11 — Memoización](B09-C11.md) | ✅ desarrollada | B05, B06 |
-| [B09-C13 — Programación dinámica](B09-C13.md) | ✅ desarrollada | B05, B06 |
-| [B09-C15 — Invariantes](B09-C15.md) | ✅ desarrollada | B05, B06 |
-| [B09-C17 — Cotas](B09-C17.md) | ✅ desarrollada | B05, B06 |
-| [B09-C19 — Inducción fuerte](B09-C19.md) | ✅ desarrollada | B05, B06 |
-| [B09-C21 — Ecuaciones características](B09-C21.md) | ✅ desarrollada | B05, B06 |
-| [B09-C22 — Recurrencias no homogéneas](B09-C22.md) | ✅ desarrollada | B05, B06 |
-| [B09-C23 — Recurrencias de divide y vencerás](B09-C23.md) | ✅ desarrollada | B05, B06 |
-| [B09-C24 — Teorema maestro y límites](B09-C24.md) | ✅ desarrollada | B05, B06 |
-| [B09-C25 — Tabulación de estados](B09-C25.md) | ✅ desarrollada | B05, B06 |
-| [B09-C26 — Reconstrucción de soluciones](B09-C26.md) | ✅ desarrollada | B05, B06 |
-| [B09-C27 — Recurrencias matriciales](B09-C27.md) | ✅ desarrollada | B05, B06 |
-| [B09-C28 — Series generadoras ordinarias y exponenciales](B09-C28.md) | ✅ desarrollada | B05, B06 |
-| [B09-C29 — Convergencia de sucesiones recursivas](B09-C29.md) | ✅ desarrollada | B05, B06 |
-| [B09-C30 — Verificación de casos base](B09-C30.md) | ✅ desarrollada | B05, B06 |
+| [B09-C02 — Recursión](B09-C02.md) | ✅ desarrollada | B05, B06 |
+| [B09-C03 — Fibonacci](B09-C03.md) | ✅ desarrollada | B05, B06 |
+| [B09-C04 — Recurrencias lineales](B09-C04.md) | ✅ desarrollada | B05, B06 |
+| [B09-C05 — Funciones generadoras](B09-C05.md) | ✅ desarrollada | B05, B06 |
+| [B09-C06 — Memoización](B09-C06.md) | ✅ desarrollada | B05, B06 |
+| [B09-C07 — Programación dinámica](B09-C07.md) | ✅ desarrollada | B05, B06 |
+| [B09-C08 — Invariantes](B09-C08.md) | ✅ desarrollada | B05, B06 |
+| [B09-C09 — Cotas](B09-C09.md) | ✅ desarrollada | B05, B06 |
+| [B09-C10 — Inducción fuerte](B09-C10.md) | ✅ desarrollada | B05, B06 |
+| [B09-C11 — Ecuaciones características](B09-C11.md) | ✅ desarrollada | B05, B06 |
+| [B09-C12 — Recurrencias no homogéneas](B09-C12.md) | ✅ desarrollada | B05, B06 |
+| [B09-C13 — Recurrencias de divide y vencerás](B09-C13.md) | ✅ desarrollada | B05, B06 |
+| [B09-C14 — Teorema maestro y límites](B09-C14.md) | ✅ desarrollada | B05, B06 |
+| [B09-C15 — Tabulación de estados](B09-C15.md) | ✅ desarrollada | B05, B06 |
+| [B09-C16 — Reconstrucción de soluciones](B09-C16.md) | ✅ desarrollada | B05, B06 |
+| [B09-C17 — Recurrencias matriciales](B09-C17.md) | ✅ desarrollada | B05, B06 |
+| [B09-C18 — Series generadoras ordinarias y exponenciales](B09-C18.md) | ✅ desarrollada | B05, B06 |
+| [B09-C19 — Convergencia de sucesiones recursivas](B09-C19.md) | ✅ desarrollada | B05, B06 |
+| [B09-C20 — Verificación de casos base](B09-C20.md) | ✅ desarrollada | B05, B06 |
 <!-- clases:fin -->
 
 ## Clase por clase
@@ -145,7 +145,7 @@ Un ejemplo breve: la sucesión que empieza en 3 y suma 4 cada vez. La fórmula e
 
 Lo que más cuesta es el índice: empezar en cero o en uno cambia todas las fórmulas, y mezclar ambas convenciones produce errores de una unidad. Conecta con Recursión, que usa la recurrencia como programa, y con Convergencia de sucesiones recursivas, que pregunta adónde se acerca la lista.
 
-### B09-C03 — Recursión
+### B09-C02 — Recursión
 
 Aquí se responde a cómo se escribe un programa que se resuelve a sí mismo. Una función recursiva se llama con una versión más pequeña del mismo problema. Necesita dos piezas: un caso base, que se resuelve sin más llamadas, y un paso recursivo, que reduce el problema y se apoya en la respuesta de la llamada más pequeña. Es la misma estructura que la recurrencia matemática, vista como código.
 
@@ -153,7 +153,7 @@ Un ejemplo breve: el factorial de n se define como n por el factorial de n menos
 
 Cuesta tener fe en que la llamada interior «ya funciona». La clave es razonar por inducción: si la función es correcta para los problemas más pequeños, lo es para este. También cuesta ver la pila de llamadas y el riesgo de que no termine nunca. Conecta con Sucesiones, con Fibonacci y con Inducción fuerte, que es la forma de demostrar que una función recursiva es correcta.
 
-### B09-C05 — Fibonacci
+### B09-C03 — Fibonacci
 
 La pregunta es qué pasa cuando cada término depende de los dos anteriores. La sucesión de Fibonacci empieza en 0 y 1, y cada término es la suma de los dos que lo preceden: 0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55. Es el ejemplo estándar de recurrencia de orden dos, y sirve de laboratorio para casi todo lo que viene después.
 
@@ -161,7 +161,7 @@ Un ejemplo breve: el número de formas de subir una escalera de diez peldaños d
 
 Cuesta sobre todo ver que la versión recursiva ingenua hace un trabajo enorme: para el término veinticinco ejecuta 242.785 llamadas. Eso motiva la memoización. Conecta con Recurrencias lineales, con Matrices y con Funciones generadoras.
 
-### B09-C07 — Recurrencias lineales
+### B09-C04 — Recurrencias lineales
 
 Esta clase responde a cómo se estudian, en general, las recurrencias donde cada término es una combinación de los anteriores con coeficientes fijos. Se llaman lineales porque los términos anteriores aparecen sumados y multiplicados por constantes, sin elevarlos al cuadrado ni multiplicarlos entre sí. Se llaman homogéneas cuando no hay un término suelto añadido.
 
@@ -169,7 +169,7 @@ Un ejemplo breve: aₙ igual a 5 aₙ₋₁ menos 6 aₙ₋₂, con a₀ igual a
 
 Lo que más cuesta es aceptar que una fórmula con potencias, como tres a la n menos dos a la n, reproduce exactamente la secuencia. Conviene comprobarlo con los primeros valores. Conecta con Ecuaciones características, que da el método para hallar esa fórmula, y con Recurrencias no homogéneas, que añade un término suelto.
 
-### B09-C09 — Funciones generadoras
+### B09-C05 — Funciones generadoras
 
 La pregunta es cómo se puede guardar toda una sucesión dentro de un solo objeto algebraico. La función generadora de una sucesión es una serie de potencias cuyos coeficientes son los términos: a₀ más a₁ x más a₂ x² y así sucesivamente. Se trata la serie como una cuenta formal, sin preocuparse por si converge para algún valor concreto de x.
 
@@ -177,7 +177,7 @@ Un ejemplo breve: la serie con todos los coeficientes iguales a uno equivale a u
 
 Cuesta la idea de que x no es un número que se evalúa, sino un marcador de posición que lleva la cuenta del índice. También cuesta pasar de la fracción de vuelta a los coeficientes. Conecta con Recurrencias lineales y con Series generadoras ordinarias y exponenciales, que amplía la familia de series.
 
-### B09-C11 — Memoización
+### B09-C06 — Memoización
 
 Aquí se responde a cómo evitar que un programa recursivo repita la misma cuenta mil veces. La memoización consiste en guardar en una tabla el resultado de cada llamada la primera vez, y consultar la tabla antes de calcular. Si el valor ya está, se devuelve; si no, se calcula, se guarda y se devuelve.
 
@@ -185,7 +185,7 @@ Un ejemplo breve: con memoria, el término cincuenta de Fibonacci se obtiene con
 
 Lo que cuesta es decidir qué forma tiene la clave de la tabla, y notar que la memoización solo ayuda cuando los subproblemas se repiten de verdad. Además gasta memoria y puede agotar la pila de llamadas si la recursión es muy profunda. Conecta con Recursión, con Programación dinámica, que hace lo mismo de abajo arriba, y con Tabulación de estados.
 
-### B09-C13 — Programación dinámica
+### B09-C07 — Programación dinámica
 
 La pregunta es cómo resolver problemas de optimización o de conteo que se descomponen en subproblemas que se solapan. La programación dinámica tiene dos ingredientes: una subestructura, es decir, la respuesta global se compone de respuestas a problemas más pequeños; y un solapamiento, es decir, esos problemas más pequeños se repiten. Entonces se resuelve cada uno una vez, normalmente rellenando una tabla en un orden adecuado.
 
@@ -193,7 +193,7 @@ Un ejemplo breve: contar de cuántas maneras se pueden pagar cien unidades con m
 
 Cuesta definir bien el estado, que es lo mínimo que hay que recordar para seguir. Un estado mal elegido da una tabla enorme o una respuesta incorrecta. Conecta con Memoización, con Tabulación de estados y con Reconstrucción de soluciones.
 
-### B09-C15 — Invariantes
+### B09-C08 — Invariantes
 
 La pregunta es cómo se razona sobre un proceso que se repite sin tener que seguirlo paso a paso. Un invariante es una propiedad que se cumple antes de empezar y que cada paso conserva. Si se cumple al principio y nunca se rompe, se cumple al final, y de ella se puede extraer la conclusión que interesa.
 
@@ -201,7 +201,7 @@ Un ejemplo breve: en el algoritmo de Euclides, el máximo común divisor de la p
 
 Cuesta elegir el invariante, porque exige un poco de intuición: debe ser lo bastante fuerte para dar la conclusión y lo bastante débil para conservarse. Conecta con Inducción fuerte, que demuestra que se conserva, y con Verificación de casos base, que garantiza que se cumple al comenzar.
 
-### B09-C17 — Cotas
+### B09-C09 — Cotas
 
 La pregunta es cómo acotar el tamaño de un término cuando todavía no tenemos una fórmula exacta. Una cota superior asegura que el valor no pasa de cierto límite; una cota inferior asegura que no baja de otro. A menudo basta una cota para decidir si un algoritmo es viable o si una sucesión diverge.
 
@@ -209,7 +209,7 @@ Un ejemplo breve: los términos de Fibonacci cumplen que el término n es como m
 
 Cuesta elegir una cota que sea demostrable y a la vez útil, porque una cota demasiado holgada no dice nada. Conecta con Invariantes, con Teorema maestro y límites, y con Convergencia de sucesiones recursivas.
 
-### B09-C19 — Inducción fuerte
+### B09-C10 — Inducción fuerte
 
 La pregunta es qué hacer cuando, para demostrar el paso n, no basta conocer el paso anterior. En la inducción fuerte se supone que la propiedad vale para todos los valores menores que n, no solo para n menos uno, y con eso se demuestra para n. Es el esquema natural para recurrencias de orden mayor que uno y para funciones recursivas que se llaman con varios tamaños.
 
@@ -217,7 +217,7 @@ Un ejemplo breve: demostrar que todo entero mayor que uno es producto de primos.
 
 Cuesta entender que no es una técnica más potente en lo lógico, sino más cómoda: toda inducción fuerte puede reescribirse como ordinaria. También cuesta acordarse de que cada caso base necesario debe comprobarse. Conecta con Recursión, con Cotas y con Verificación de casos base.
 
-### B09-C21 — Ecuaciones características
+### B09-C11 — Ecuaciones características
 
 La pregunta es cómo se halla una fórmula cerrada para una recurrencia lineal homogénea con coeficientes constantes. La idea es probar soluciones de la forma r elevado a n. Al sustituir, la recurrencia se convierte en una ecuación polinómica en r, la ecuación característica. Sus raíces dicen qué potencias sirven, y la solución general es una combinación de ellas.
 
@@ -225,7 +225,7 @@ Un ejemplo breve: para aₙ igual a 5 aₙ₋₁ menos 6 aₙ₋₂, la ecuació
 
 Cuesta cuando hay raíces repetidas, que exigen añadir un factor n, y cuando son complejas. Conecta con Recurrencias lineales y con Recurrencias no homogéneas.
 
-### B09-C22 — Recurrencias no homogéneas
+### B09-C12 — Recurrencias no homogéneas
 
 La pregunta es qué cambia cuando a la recurrencia lineal se le suma un término que no depende de los anteriores. La solución se escribe como la suma de dos piezas: la solución general de la parte homogénea y una solución particular que absorbe el término suelto. Se busca la particular con un tanteo guiado por la forma del término.
 
@@ -233,7 +233,7 @@ Un ejemplo breve: aₙ igual a 2 aₙ₋₁ más 1, con a₀ igual a 0. Una solu
 
 Cuesta saber qué tanteo probar, y no olvidar que las constantes del caso base se calculan al final, con la solución completa y no solo con la homogénea. Conecta con Ecuaciones características y con Recurrencias de divide y vencerás.
 
-### B09-C23 — Recurrencias de divide y vencerás
+### B09-C13 — Recurrencias de divide y vencerás
 
 La pregunta es cuánto cuesta un algoritmo que parte el problema en trozos más pequeños, los resuelve y combina las respuestas. Su coste se describe con una recurrencia donde el tamaño se divide, como T de n igual a a veces T de n entre b más el coste de combinar.
 
@@ -241,7 +241,7 @@ Un ejemplo breve: la ordenación por mezcla parte la lista en dos mitades y las 
 
 Cuesta la aritmética cuando n no es potencia de la base, porque aparecen suelos y techos. Se resuelve estudiando primero las potencias exactas. Conecta con Teorema maestro y límites, con Cotas y con el bloque de Complejidad discreta.
 
-### B09-C24 — Teorema maestro y límites
+### B09-C14 — Teorema maestro y límites
 
 La pregunta es si existe una receta que resuelva de un golpe las recurrencias de divide y vencerás. El teorema maestro compara dos fuerzas: lo que cuesta combinar en cada nivel y cuánto crece el número de subproblemas. Según cuál domine, el coste total lo manda la raíz, las hojas o está equilibrado entre niveles.
 
@@ -249,7 +249,7 @@ Un ejemplo breve: con T de n igual a 3 T de n entre 2 más n, dominan las hojas 
 
 Cuesta recordar los casos y, sobre todo, sus límites: el teorema no cubre todas las recurrencias, por ejemplo cuando los trozos no son del mismo tamaño o la diferencia con el término de combinación es pequeña. Hay que saber detectar cuándo no se aplica. Conecta con Divide y vencerás y con Cotas.
 
-### B09-C25 — Tabulación de estados
+### B09-C15 — Tabulación de estados
 
 La pregunta es cómo se organiza una tabla de programación dinámica de forma que todo lo que se necesite ya esté calculado. Tabular es rellenar de abajo arriba, en un orden compatible con las dependencias. Se identifican los estados, las transiciones entre ellos y el orden en que se visitan.
 
@@ -257,7 +257,7 @@ Un ejemplo breve: la subsucesión común más larga de dos palabras. Para las ca
 
 Cuesta ver que el orden de rellenado es un recorrido por dependencias, y que a veces basta guardar solo la fila anterior para ahorrar memoria. Conecta con Programación dinámica, con Memoización y con Reconstrucción de soluciones.
 
-### B09-C26 — Reconstrucción de soluciones
+### B09-C16 — Reconstrucción de soluciones
 
 La pregunta es cómo pasar del valor óptimo a la solución concreta que lo logra. Una tabla suele decir cuánto vale lo mejor, pero no cuál es. Para recuperarla se guarda, en cada estado, qué decisión lo produjo, o se recorre la tabla hacia atrás repitiendo las comparaciones.
 
@@ -265,7 +265,7 @@ Un ejemplo breve: en la subsucesión común más larga de ABCBDAB y BDCABA, la t
 
 Cuesta decidir qué empates se rompen y cómo, y no confundir el valor con la solución. Conecta con Tabulación de estados y con Programación dinámica.
 
-### B09-C27 — Recurrencias matriciales
+### B09-C17 — Recurrencias matriciales
 
 La pregunta es cómo se acelera el cálculo de un término lejano. Una recurrencia lineal de orden k se puede escribir como el producto de una matriz por un vector de k términos. Pasar de un paso al siguiente es multiplicar por esa matriz, y llegar al paso n es multiplicar n veces, es decir, elevar la matriz a la n.
 
@@ -273,7 +273,7 @@ Un ejemplo breve: para Fibonacci, la matriz es de dos por dos, con filas 1 1 y 1
 
 Cuesta el paso de escribir la matriz sin equivocarse de orden, y entender que la rapidez viene de elevar al cuadrado y no de la matriz en sí. Conecta con Recurrencias lineales, con Fibonacci y con el bloque de Álgebra lineal.
 
-### B09-C28 — Series generadoras ordinarias y exponenciales
+### B09-C18 — Series generadoras ordinarias y exponenciales
 
 La pregunta es cuándo conviene una serie ordinaria y cuándo una exponencial. La ordinaria lleva el término aₙ junto a xⁿ y sirve para contar objetos sin etiquetas, como composiciones de un número. La exponencial lleva aₙ junto a xⁿ dividido entre n factorial y sirve para objetos etiquetados, donde el orden de las etiquetas importa.
 
@@ -281,7 +281,7 @@ Un ejemplo breve: los números de Catalan, 1, 1, 2, 5, 14, 42, 132, siguen una r
 
 Cuesta saber cuál elegir y leer las operaciones de series como operaciones de conteo: sumar series es unir casos, multiplicarlas es combinar partes. Conecta con Funciones generadoras y con el bloque de Conteo avanzado.
 
-### B09-C29 — Convergencia de sucesiones recursivas
+### B09-C19 — Convergencia de sucesiones recursivas
 
 La pregunta es adónde se acerca una sucesión definida por recurrencia, y si de verdad llega. Se estudia el punto fijo, un valor que la regla deja inalterado, y si los términos se acercan a él o se alejan. Es el análisis de estabilidad más sencillo.
 
@@ -289,7 +289,7 @@ Un ejemplo breve: aₙ igual a la mitad de aₙ₋₁ más 3, con a₀ igual a 0
 
 Cuesta distinguir una sucesión que converge de una que parece converger porque los primeros términos se parecen. Conecta con Cotas, con Sucesiones y con el bloque de Caos y dinámica.
 
-### B09-C30 — Verificación de casos base
+### B09-C20 — Verificación de casos base
 
 La pregunta es cómo estar seguros de que una recurrencia, una función recursiva o una inducción arrancan bien. Los casos base son la parte más pequeña y la que más errores esconde: uno que falta deja la definición incompleta, uno equivocado propaga el error a todo, y uno que se omite en una inducción fuerte puede invalidar la prueba.
 

@@ -33,7 +33,7 @@ Lee [AGENTS.md](AGENTS.md), la [metodología](docs/METODOLOGIA.md), el [estánda
 
 ## Reglas de contenido
 
-- Se amplía sin eliminar. Los identificadores (`B01-C05`) son estables y no se renumeran; los históricos se redirigen en [aliases](curriculum/aliases.json).
+- Se amplía sin eliminar. Los identificadores (`B01-C03`) son estables y no se renumeran; los históricos se redirigen en [aliases](curriculum/aliases.json).
 - Ninguna referencia sin comprobar que existe y que sostiene lo que se le atribuye. Sin DOI, páginas ni URLs inventados.
 - Los datos de ejemplo se rotulan como ficticios o sintéticos. Nada de dinero real, operadores reales ni recomendaciones de apuestas.
 - No se marca una ficha como «desarrollada» si no pasa el validador; nunca se marca «completa» sin revisión humana independiente.

@@ -114,35 +114,35 @@ Conviene aclarar qué muestra el dibujo y qué no. Es un esquema: la circunferen
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
 | [B13-C01 — Diseños de cobertura](B13-C01.md) | 📝 ficha (por desarrollar) | B08, B11 |
-| [B13-C03 — Bloques](B13-C03.md) | 📝 ficha (por desarrollar) | B08, B11 |
-| [B13-C05 — Cobertura t](B13-C05.md) | 📝 ficha (por desarrollar) | B08, B11 |
-| [B13-C07 — Cotas inferiores](B13-C07.md) | 📝 ficha (por desarrollar) | B08, B11 |
-| [B13-C09 — Cota de Schönheim](B13-C09.md) | 📝 ficha (por desarrollar) | B08, B11 |
-| [B13-C11 — Diseños balanceados](B13-C11.md) | 📝 ficha (por desarrollar) | B08, B11 |
-| [B13-C13 — Incidencia](B13-C13.md) | 📝 ficha (por desarrollar) | B08, B11 |
-| [B13-C15 — Verificación exhaustiva](B13-C15.md) | 📝 ficha (por desarrollar) | B08, B11 |
-| [B13-C17 — Cobertura condicional](B13-C17.md) | 📝 ficha (por desarrollar) | B08, B11 |
-| [B13-C19 — Contraejemplos](B13-C19.md) | 📝 ficha (por desarrollar) | B08, B11 |
-| [B13-C21 — Notación C(v,k,t) y cuantificadores](B13-C21.md) | 📝 ficha (por desarrollar) | B08, B11 |
-| [B13-C22 — Diferencia entre packing y covering](B13-C22.md) | 📝 ficha (por desarrollar) | B08, B11 |
-| [B13-C23 — Cotas de conteo y redondeo](B13-C23.md) | 📝 ficha (por desarrollar) | B08, B11 |
-| [B13-C24 — Recurrencia de Schönheim y ejemplos](B13-C24.md) | 📝 ficha (por desarrollar) | B08, B11 |
-| [B13-C25 — Cotas superiores constructivas](B13-C25.md) | 📝 ficha (por desarrollar) | B08, B11 |
-| [B13-C26 — Diseños de Steiner](B13-C26.md) | 📝 ficha (por desarrollar) | B08, B11 |
-| [B13-C27 — Diseños de bloques incompletos balanceados](B13-C27.md) | 📝 ficha (por desarrollar) | B08, B11 |
-| [B13-C28 — Complementos y dualidad de incidencia](B13-C28.md) | 📝 ficha (por desarrollar) | B08, B11 |
-| [B13-C29 — Cobertura de fuerza variable](B13-C29.md) | 📝 ficha (por desarrollar) | B08, B11 |
-| [B13-C30 — Reducción a set cover](B13-C30.md) | 📝 ficha (por desarrollar) | B08, B11 |
-| [B13-C31 — Construcción codiciosa sobre instancias sintéticas](B13-C31.md) | 📝 ficha (por desarrollar) | B08, B11 |
-| [B13-C32 — Búsqueda exacta para instancias pequeñas](B13-C32.md) | 📝 ficha (por desarrollar) | B08, B11 |
-| [B13-C33 — Eliminación de simetrías](B13-C33.md) | 📝 ficha (por desarrollar) | B08, B11 |
-| [B13-C34 — Certificado de cobertura y contraejemplo](B13-C34.md) | 📝 ficha (por desarrollar) | B08, B11 |
-| [B13-C35 — Verificación bitset](B13-C35.md) | 📝 ficha (por desarrollar) | B08, B11 |
-| [B13-C36 — Cobertura parcial y métricas](B13-C36.md) | 📝 ficha (por desarrollar) | B08, B11 |
-| [B13-C37 — Coste de almacenamiento y generación](B13-C37.md) | 📝 ficha (por desarrollar) | B08, B11 |
-| [B13-C38 — Diseños resilientes a fallos](B13-C38.md) | 📝 ficha (por desarrollar) | B08, B11 |
-| [B13-C39 — Comparación con tablas de cobertura publicadas](B13-C39.md) | 📝 ficha (por desarrollar) | B08, B11 |
-| [B13-C40 — Aplicación a pruebas de software y diseño experimental](B13-C40.md) | 📝 ficha (por desarrollar) | B08, B11 |
+| [B13-C02 — Bloques](B13-C02.md) | 📝 ficha (por desarrollar) | B08, B11 |
+| [B13-C03 — Cobertura t](B13-C03.md) | 📝 ficha (por desarrollar) | B08, B11 |
+| [B13-C04 — Cotas inferiores](B13-C04.md) | 📝 ficha (por desarrollar) | B08, B11 |
+| [B13-C05 — Cota de Schönheim](B13-C05.md) | 📝 ficha (por desarrollar) | B08, B11 |
+| [B13-C06 — Diseños balanceados](B13-C06.md) | 📝 ficha (por desarrollar) | B08, B11 |
+| [B13-C07 — Incidencia](B13-C07.md) | 📝 ficha (por desarrollar) | B08, B11 |
+| [B13-C08 — Verificación exhaustiva](B13-C08.md) | 📝 ficha (por desarrollar) | B08, B11 |
+| [B13-C09 — Cobertura condicional](B13-C09.md) | 📝 ficha (por desarrollar) | B08, B11 |
+| [B13-C10 — Contraejemplos](B13-C10.md) | 📝 ficha (por desarrollar) | B08, B11 |
+| [B13-C11 — Notación C(v,k,t) y cuantificadores](B13-C11.md) | 📝 ficha (por desarrollar) | B08, B11 |
+| [B13-C12 — Diferencia entre packing y covering](B13-C12.md) | 📝 ficha (por desarrollar) | B08, B11 |
+| [B13-C13 — Cotas de conteo y redondeo](B13-C13.md) | 📝 ficha (por desarrollar) | B08, B11 |
+| [B13-C14 — Recurrencia de Schönheim y ejemplos](B13-C14.md) | 📝 ficha (por desarrollar) | B08, B11 |
+| [B13-C15 — Cotas superiores constructivas](B13-C15.md) | 📝 ficha (por desarrollar) | B08, B11 |
+| [B13-C16 — Diseños de Steiner](B13-C16.md) | 📝 ficha (por desarrollar) | B08, B11 |
+| [B13-C17 — Diseños de bloques incompletos balanceados](B13-C17.md) | 📝 ficha (por desarrollar) | B08, B11 |
+| [B13-C18 — Complementos y dualidad de incidencia](B13-C18.md) | 📝 ficha (por desarrollar) | B08, B11 |
+| [B13-C19 — Cobertura de fuerza variable](B13-C19.md) | 📝 ficha (por desarrollar) | B08, B11 |
+| [B13-C20 — Reducción a set cover](B13-C20.md) | 📝 ficha (por desarrollar) | B08, B11 |
+| [B13-C21 — Construcción codiciosa sobre instancias sintéticas](B13-C21.md) | 📝 ficha (por desarrollar) | B08, B11 |
+| [B13-C22 — Búsqueda exacta para instancias pequeñas](B13-C22.md) | 📝 ficha (por desarrollar) | B08, B11 |
+| [B13-C23 — Eliminación de simetrías](B13-C23.md) | 📝 ficha (por desarrollar) | B08, B11 |
+| [B13-C24 — Certificado de cobertura y contraejemplo](B13-C24.md) | 📝 ficha (por desarrollar) | B08, B11 |
+| [B13-C25 — Verificación bitset](B13-C25.md) | 📝 ficha (por desarrollar) | B08, B11 |
+| [B13-C26 — Cobertura parcial y métricas](B13-C26.md) | 📝 ficha (por desarrollar) | B08, B11 |
+| [B13-C27 — Coste de almacenamiento y generación](B13-C27.md) | 📝 ficha (por desarrollar) | B08, B11 |
+| [B13-C28 — Diseños resilientes a fallos](B13-C28.md) | 📝 ficha (por desarrollar) | B08, B11 |
+| [B13-C29 — Comparación con tablas de cobertura publicadas](B13-C29.md) | 📝 ficha (por desarrollar) | B08, B11 |
+| [B13-C30 — Aplicación a pruebas de software y diseño experimental](B13-C30.md) | 📝 ficha (por desarrollar) | B08, B11 |
 <!-- clases:fin -->
 
 ## Clase por clase
@@ -155,175 +155,175 @@ La pregunta es qué significa, con precisión, que una colección de subconjunto
 
 Un ejemplo breve: con cuatro puntos, los bloques {1,2,3} y {1,2,4} no cubren todos los pares, porque el par {3,4} nunca aparece junto. Con tres bloques bien elegidos sí se consigue. Lo que suele costar es el matiz de «completo»: que dos puntos de un grupo estén en bloques distintos no cuenta. La clase abre la puerta al resto del bloque y conecta de inmediato con Bloques, que fija el vocabulario, y con Cobertura t, que generaliza el tamaño del grupo.
 
-### B13-C03 — Bloques
+### B13-C02 — Bloques
 
 Esta clase responde a qué es un bloque y qué propiedades tiene. Un bloque es un subconjunto de tamaño fijo. En el caso más sencillo todos los bloques miden lo mismo, pero también se verán familias de bloques con tamaños distintos. La idea central es separar el bloque como objeto de la lista de bloques, que puede tener repeticiones.
 
 Un ejemplo breve: en el plano de Fano el bloque {0,1,3} cubre tres pares, que son {0,1}, {0,3} y {1,3}. Un bloque de tamaño k cubre siempre el coeficiente binomial C(k, t) grupos de fuerza t, y ese número será la moneda con la que se hagan todas las cuentas del bloque. Cuesta un poco distinguir entre bloque repetido y bloque redundante. Se apoya en Diseños de cobertura y prepara el terreno para las cotas de conteo.
 
-### B13-C05 — Cobertura t
+### B13-C03 — Cobertura t
 
 La pregunta es cómo cambia el problema cuando se aumenta el tamaño del grupo que hay que cubrir. Cubrir pares es la fuerza dos. Cubrir ternas es la fuerza tres. Y así sucesivamente. La idea central es que subir la fuerza exige muchos más bloques, porque la cantidad de grupos crece muy rápido.
 
 Un ejemplo breve: entre siete puntos hay veintiún pares pero treinta y cinco ternas, y los bloques de tres puntos cubren un solo grupo de fuerza tres cada uno. Se necesitan, por tanto, al menos treinta y cinco bloques para cubrir todas las ternas con bloques de tamaño tres, es decir, todas las ternas posibles como bloques. Lo que más cuesta es no confundir la fuerza con el tamaño del bloque. Se conecta con Notación y con Cotas inferiores, y aclara por qué el caso t igual a dos es el más estudiado.
 
-### B13-C07 — Cotas inferiores
+### B13-C04 — Cotas inferiores
 
 Aquí se responde a una pregunta de sentido común: antes de buscar una cobertura, ¿cuántos bloques necesito como mínimo? Una cota inferior es una garantía de que ninguna cobertura puede tener menos bloques. La idea central es contar: si hay N grupos que cubrir y cada bloque cubre como máximo M, hacen falta al menos N dividido entre M bloques, redondeado hacia arriba.
 
 Un ejemplo breve: para cubrir los treinta y seis pares entre nueve puntos con bloques de cuatro, cada bloque cubre seis pares, así que hacen falta al menos seis bloques. La clase estudia por qué esa cota es débil, porque ignora que los bloques deben solaparse. Cuesta aceptar que una cota correcta pueda no ser alcanzable. Conecta con la cota de Schönheim, que la mejora, y con Contraejemplos, que muestran cuándo un valor no es posible.
 
-### B13-C09 — Cota de Schönheim
+### B13-C05 — Cota de Schönheim
 
 La pregunta es cómo mejorar la cota de conteo mirando a cada punto por separado. La idea central es un argumento por puntos: un punto cualquiera debe estar emparejado con todos los demás, y eso obliga a que esté en un número mínimo de bloques. Sumando esa exigencia sobre todos los puntos se obtiene una cota más fina.
 
 Un ejemplo breve: para cubrir pares entre siete puntos con bloques de tres, cada punto debe encontrarse con otros seis, y un bloque le da dos compañeros, de modo que debe aparecer en al menos tres bloques. Con siete puntos que aparecen tres veces cada uno, y bloques de tamaño tres, resultan al menos siete bloques. La dificultad está en redondear en el lugar correcto, dos veces. Se prolonga en Recurrencia de Schönheim y ejemplos, y explica por qué el plano de Fano es óptimo.
 
-### B13-C11 — Diseños balanceados
+### B13-C06 — Diseños balanceados
 
 Esta clase pregunta qué pasa cuando exigimos más que cobertura: que cada grupo aparezca el mismo número de veces. Un diseño balanceado reparte la cobertura de forma pareja, sin que unos grupos queden muy cubiertos y otros apenas. La idea central es que el equilibrio simplifica el análisis y permite fórmulas exactas.
 
 Un ejemplo breve: en el plano de Fano cada par aparece en exactamente un bloque, y cada punto está en exactamente tres bloques. Esa uniformidad es lo que lo hace tan manejable. Lo que suele costar es entender que balancear y cubrir son metas distintas: se puede cubrir sin equilibrio y equilibrar sin cubrir con el mínimo. La clase conecta con Diseños de Steiner y con Diseños de bloques incompletos balanceados, que son sus versiones formales.
 
-### B13-C13 — Incidencia
+### B13-C07 — Incidencia
 
 La pregunta es cómo se representa en una tabla qué punto está en qué bloque. La incidencia es esa relación de pertenencia. La idea central es que una matriz de unos y ceros, con una fila por punto y una columna por bloque, contiene toda la información del diseño y permite razonar con sumas de filas y columnas.
 
 Un ejemplo breve: en la matriz del plano de Fano cada fila tiene tres unos, porque cada punto está en tres bloques, y cada columna tiene tres unos, porque cada bloque tiene tres puntos. Contar de dos maneras el total de unos da la misma cifra, veintiuno, y esa doble cuenta es una herramienta constante. Cuesta ver que la tabla se puede leer por filas o por columnas. Se conecta con Complementos y dualidad, y con los grafos bipartitos de B08.
 
-### B13-C15 — Verificación exhaustiva
+### B13-C08 — Verificación exhaustiva
 
 Esta clase responde a cómo se comprueba que una lista de bloques realmente cubre. La verificación exhaustiva enumera todos los grupos de fuerza t y comprueba, uno por uno, que alguno de los bloques los contiene. La idea central es que la comprobación es mucho más fácil que la búsqueda: encontrar una cobertura es difícil, pero verificar una dada es un recorrido ordenado.
 
 Un ejemplo breve: para los siete bloques de Fano se enumeran los veintiún pares y se comprueba que cada uno está en algún bloque. Lo que cuesta es hacerlo con criterio, sin olvidar ningún grupo ni contar uno dos veces. La clase prepara los certificados y la verificación con bitset, y se conecta con Cobertura condicional, donde la comprobación se hace sobre un subconjunto de situaciones.
 
-### B13-C17 — Cobertura condicional
+### B13-C09 — Cobertura condicional
 
 La pregunta es qué garantiza una cobertura cuando solo nos interesan ciertos casos. Una cobertura condicional dice: si ocurre cierta situación, entonces algún bloque la contiene. La idea central es la implicación. No se promete nada fuera de la condición.
 
 Un ejemplo breve: con los siete bloques de Fano, si dos de tus siete puntos resultan «elegidos», entonces algún bloque contiene a ambos. Esa frase es cierta siempre. Pero no dice nada sobre si los dos puntos serán elegidos, ni con qué probabilidad. Lo que más cuesta es no convertir una garantía condicional en una promesa de resultado. La clase conecta con Contraejemplos, porque negar la condición muestra el límite, y con las aplicaciones a pruebas de software.
 
-### B13-C19 — Contraejemplos
+### B13-C10 — Contraejemplos
 
 Aquí se estudia cómo se refuta una afirmación de cobertura. Un contraejemplo es un grupo concreto que ningún bloque contiene. La idea central es que basta uno para demostrar que la cobertura falla, mientras que demostrar que funciona exige revisar todos.
 
 Un ejemplo breve: si a los siete bloques de Fano les quitas uno, aparecen exactamente tres pares sin cubrir, los tres pares del bloque eliminado, y cualquiera de ellos es un contraejemplo. La clase enseña a encontrarlos de forma sistemática y a leerlos como información útil, no como fracaso. Cuesta aceptar que la falta de un contraejemplo hallado a mano no prueba la cobertura. Se apoya en Verificación exhaustiva y desemboca en Certificado de cobertura y contraejemplo.
 
-### B13-C21 — Notación C(v,k,t) y cuantificadores
+### B13-C11 — Notación C(v,k,t) y cuantificadores
 
 La pregunta es cómo se escribe, sin ambigüedad, la frase «para todo grupo de t puntos existe un bloque que lo contiene». La notación C(v, k, t) es el número mínimo de bloques, y los cuantificadores son los símbolos lógicos «para todo» y «existe». La idea central es que el orden de los cuantificadores cambia el significado.
 
 Un ejemplo breve: «para todo par existe un bloque que lo contiene» es la cobertura. «Existe un bloque que contiene a todo par» sería una frase falsa, porque ningún bloque de tres puntos contiene los veintiún pares. Cuesta mucho el intercambio de cuantificadores, que es un error muy común. La clase fija el lenguaje que usarán las demás y se conecta con Diferencia entre packing y covering.
 
-### B13-C22 — Diferencia entre packing y covering
+### B13-C12 — Diferencia entre packing y covering
 
 Esta clase pregunta qué pasa si invertimos la exigencia. En una cobertura, cada grupo debe aparecer al menos una vez. En un empaquetamiento, o packing, cada grupo debe aparecer como máximo una vez. La idea central es que uno minimiza bloques con una condición de «al menos» y el otro maximiza bloques con una condición de «a lo sumo».
 
 Un ejemplo breve: con seis puntos y bloques de tres, un empaquetamiento de pares admite como mucho cuatro bloques sin repetir pares, comprobado por búsqueda exhaustiva. En cambio, cubrir los pares necesita seis. Cuando coinciden, el diseño es perfecto, como en Fano. Lo que cuesta es recordar cuál es cuál. La clase se conecta con Cotas superiores y con Diseños de Steiner, que son a la vez cobertura y empaquetamiento.
 
-### B13-C23 — Cotas de conteo y redondeo
+### B13-C13 — Cotas de conteo y redondeo
 
 La pregunta es cómo se redondea correctamente al contar. Las cotas de conteo producen fracciones, y el número de bloques es entero. La idea central es que el redondeo hacia arriba es obligatorio en las cotas inferiores, y que se puede aplicar en varias etapas para afinar el resultado.
 
 Un ejemplo breve: nueve puntos, bloques de tres, cubrir pares. Cada punto necesita ocho compañeros y cada bloque le da dos, así que aparece en cuatro bloques. Hacen falta nueve por cuatro, dividido entre tres, que da doce bloques. Cuesta decidir cuándo conviene redondear antes y cuándo después. La clase es un taller práctico de las cotas de las clases anteriores y prepara la recurrencia.
 
-### B13-C24 — Recurrencia de Schönheim y ejemplos
+### B13-C14 — Recurrencia de Schönheim y ejemplos
 
 Esta clase generaliza la cota de Schönheim a cualquier fuerza. Se define L(v, k, t) como el techo de v dividido entre k, multiplicado por L(v−1, k−1, t−1), y se empieza por L(v, k, 0) igual a uno. La idea central es que fijar un punto reduce el problema a uno más pequeño: los bloques que contienen al punto, sin el punto, cubren los grupos de fuerza t−1 de los demás.
 
 Un ejemplo breve: para v igual a ocho, k igual a cuatro y t igual a tres, la recurrencia da el techo de ocho cuartos por L(7, 3, 2), que es siete, y resulta catorce. Cuesta desplegar la recurrencia sin perder un redondeo. Se conecta con Cotas superiores constructivas, porque una cota inferior solo es útil cuando se compara con una construcción.
 
-### B13-C25 — Cotas superiores constructivas
+### B13-C15 — Cotas superiores constructivas
 
 La pregunta es cómo demostrar que cierto número de bloques es suficiente. Una cota superior se obtiene construyendo una cobertura explícita. La idea central es que construir es la otra mitad de determinar C(v, k, t): la cota inferior dice que no se puede con menos, y la construcción dice que con tantos sí se puede.
 
 Un ejemplo breve: los catorce planos del espacio afín de tres dimensiones sobre dos elementos cubren todas las ternas entre ocho puntos con bloques de cuatro, y catorce coincide con la cota de Schönheim, así que C(8, 4, 3) vale catorce. Lo difícil es que, en la mayoría de los casos, cota inferior y construcción no coinciden. Se conecta con Diseños de Steiner y con Construcción codiciosa.
 
-### B13-C26 — Diseños de Steiner
+### B13-C16 — Diseños de Steiner
 
 Esta clase pregunta cuándo una cobertura es tan buena que cada grupo queda cubierto exactamente una vez. Un diseño de Steiner de parámetros S(t, k, v) es una colección de bloques de tamaño k en v puntos tal que cada grupo de t puntos está en exactamente un bloque. La idea central es que son, a la vez, cobertura y empaquetamiento perfectos.
 
 Un ejemplo breve: el plano de Fano es un S(2, 3, 7) y el conjunto de planos del espacio de ocho puntos es un S(3, 4, 8). Cuesta comprender que no existen para todos los parámetros; hay condiciones de divisibilidad. Se conecta con Diseños de bloques incompletos balanceados, que relajan la exactitud, y con Cobertura de fuerza variable.
 
-### B13-C27 — Diseños de bloques incompletos balanceados
+### B13-C17 — Diseños de bloques incompletos balanceados
 
 La pregunta es qué ocurre si en vez de «exactamente una vez» pedimos «exactamente λ veces». Un diseño de bloques incompletos balanceado, que se abrevia BIBD, tiene v puntos, bloques de tamaño k, y cada par de puntos aparece en λ bloques. La idea central es que cinco números v, b, r, k y λ están ligados por dos igualdades de conteo.
 
 Un ejemplo breve: con v igual a nueve, k igual a tres y λ igual a uno hay doce bloques y cada punto está en cuatro; las igualdades se comprueban porque cuatro por dos es ocho, que es uno por ocho, y doce por tres es nueve por cuatro. Cuesta ver de dónde salen esas igualdades. Se conecta con Incidencia y con la historia de su uso en diseño experimental.
 
-### B13-C28 — Complementos y dualidad de incidencia
+### B13-C18 — Complementos y dualidad de incidencia
 
 Esta clase muestra dos maneras de transformar un diseño en otro. El complemento sustituye cada bloque por los puntos que no están en él. La dualidad intercambia el papel de puntos y bloques en la tabla de incidencia. La idea central es que una propiedad de un diseño se traduce en otra propiedad de su transformado.
 
 Un ejemplo breve: los complementos de los siete bloques del plano de Fano son siete bloques de cuatro puntos en los que cada par aparece exactamente dos veces. Eso da un diseño nuevo sin construir nada. Lo que cuesta es seguir la pista de los parámetros. Se conecta con Incidencia y con Diseños resilientes a fallos, porque ese diseño de cobertura doble tolera la pérdida de un bloque.
 
-### B13-C29 — Cobertura de fuerza variable
+### B13-C19 — Cobertura de fuerza variable
 
 La pregunta es qué hacer cuando no todos los grupos importan igual. Una cobertura de fuerza variable exige fuerza alta para ciertos subconjuntos de puntos y fuerza baja para el resto. La idea central es que se invierte más bloques donde el riesgo o el interés son mayores.
 
 Un ejemplo breve: si entre diez factores de un sistema, tres son críticos, se puede pedir cobertura de ternas entre esos tres y de pares entre los demás, en lugar de pares para todo, o ternas para todo, que sería carísimo. Cuesta definir con claridad qué subconjuntos reciben qué fuerza. La clase conecta con Cobertura parcial y con Aplicación a pruebas de software.
 
-### B13-C30 — Reducción a set cover
+### B13-C20 — Reducción a set cover
 
 Esta clase muestra que buscar una cobertura es un caso de un problema clásico: el recubrimiento de conjuntos, o set cover. Dado un universo de elementos y una colección de subconjuntos, se pide la menor colección que cubra todo el universo. La idea central es traducir: el universo son los grupos de t puntos, y cada bloque candidato es el subconjunto de grupos que contiene.
 
 Un ejemplo breve: para pares entre seis puntos con bloques de tres, el universo tiene quince elementos y hay veinte bloques candidatos, cada uno cubriendo tres elementos. Cuesta aceptar que, aunque el problema general es difícil en sentido computacional, las instancias pequeñas se resuelven bien. La clase abre el bloque algorítmico y alimenta tanto Construcción codiciosa como Búsqueda exacta.
 
-### B13-C31 — Construcción codiciosa sobre instancias sintéticas
+### B13-C21 — Construcción codiciosa sobre instancias sintéticas
 
 La pregunta es cómo obtener rápido una cobertura aceptable sin garantizar que sea mínima. El algoritmo codicioso elige en cada paso el bloque que cubre más grupos aún no cubiertos, y repite hasta terminar. La idea central es que ofrece resultados razonables con poco esfuerzo, y que nunca debe confundirse con un óptimo.
 
 Un ejemplo breve: para v igual a seis, k igual a tres y t igual a dos, nuestro programa codicioso obtiene siete bloques, mientras que el óptimo es seis. Cuesta admitir que el resultado depende del orden de desempate. Los datos son sintéticos, sin información real. La clase se conecta con Búsqueda exacta, que sirve de punto de comparación.
 
-### B13-C32 — Búsqueda exacta para instancias pequeñas
+### B13-C22 — Búsqueda exacta para instancias pequeñas
 
 Esta clase responde a cómo se prueba que no existe una cobertura con menos bloques. La búsqueda exacta recorre el espacio de posibilidades con retroceso: elige un grupo sin cubrir, prueba cada bloque que lo contiene y descarta ramas que ya no pueden llegar a la cantidad objetivo. La idea central es que la poda, es decir, abandonar ramas inútiles, hace posible lo que parecía imposible.
 
 Un ejemplo breve: nuestro código probó que con nueve puntos, bloques de cuatro y pares, siete bloques no alcanzan, tras visitar 26.694.004 nodos de búsqueda, y encontró una solución con ocho. Cuesta anticipar cuánto tarda una búsqueda. La clase se conecta con Eliminación de simetrías, que reduce el trabajo, y con Certificado de cobertura.
 
-### B13-C33 — Eliminación de simetrías
+### B13-C23 — Eliminación de simetrías
 
 La pregunta es cómo evitar repetir trabajo cuando muchas soluciones son la misma con puntos renombrados. Una simetría es un cambio de nombres de los puntos que deja intacto el problema. La idea central es explorar solo un representante por cada familia de soluciones equivalentes.
 
 Un ejemplo breve: el plano de Fano admite 168 cambios de nombre que lo dejan igual, y como hay 5.040 maneras de reordenar siete puntos, existen 30 versiones distintas del mismo plano sobre los mismos siete nombres, comprobado por código. Cuesta distinguir lo que es una simetría de lo que es solo una coincidencia. Se conecta con Búsqueda exacta y con Comparación con tablas publicadas, donde importa saber cuándo dos soluciones son esencialmente la misma.
 
-### B13-C34 — Certificado de cobertura y contraejemplo
+### B13-C24 — Certificado de cobertura y contraejemplo
 
 Esta clase pregunta qué documento permite a otra persona creer una afirmación sin repetir toda la búsqueda. Un certificado de cobertura es la lista de bloques junto con una comprobación que cualquiera puede ejecutar. Un certificado de imposibilidad es una prueba de que no existe cobertura con cierto número de bloques. La idea central es que la verificación debe ser mucho más barata que el descubrimiento.
 
 Un ejemplo breve: la lista de siete bloques del plano de Fano es un certificado completo de C(7, 3, 2) menor o igual que siete, y la cota de Schönheim certifica que no puede ser menor. Cuesta redactar el certificado de modo que sea comprobable por terceros. Se conecta con Verificación bitset y con Contraejemplos.
 
-### B13-C35 — Verificación bitset
+### B13-C25 — Verificación bitset
 
 La pregunta es cómo comprobar coberturas grandes con rapidez. Un bitset representa un conjunto de grupos como un número entero cuyos bits son unos o ceros. La idea central es que unir conjuntos equivale a la operación lógica «o» sobre enteros, que es muy rápida.
 
 Un ejemplo breve: los veintiún pares de siete puntos se numeran del cero al veinte, cada bloque produce una máscara con tres bits encendidos, y la unión de las siete máscaras debe ser 2.097.151, que es dos elevado a veintiuno menos uno. Cuesta pasar de la idea de conjunto a la de máscara. Se conecta con Certificados y con Coste de almacenamiento y generación.
 
-### B13-C36 — Cobertura parcial y métricas
+### B13-C26 — Cobertura parcial y métricas
 
 Esta clase pregunta qué hacer cuando no se puede cubrir todo. La cobertura parcial mide qué fracción de los grupos queda cubierta. La idea central es definir métricas honestas: porcentaje de grupos cubiertos, grupos sin cubrir, multiplicidad media y exceso respecto al mínimo.
 
 Un ejemplo breve: con cinco de los siete bloques de Fano se cubren quince de los veintiún pares, que es el 71,43 por ciento, y cada bloque añadido suma tres pares nuevos. Cuesta interpretar un porcentaje alto: cubrir el 99 por ciento no es lo mismo que cubrir todo. Se conecta con Construcción codiciosa y con Aplicación a pruebas de software.
 
-### B13-C37 — Coste de almacenamiento y generación
+### B13-C27 — Coste de almacenamiento y generación
 
 La pregunta es cuánto cuesta, en memoria y en tiempo, producir y guardar una cobertura. La idea central es que el número de grupos crece muy rápido con v y con t, de modo que el coste de listar el universo puede superar al de construir los bloques.
 
 Un ejemplo breve: entre 49 puntos hay 18.424 ternas, que caben en unos 2.304 bytes si cada una ocupa un bit, y hay 13.983.816 bloques candidatos de tamaño seis. La clase compara representaciones y estrategias de generación. Cuesta resistir la tentación de enumerarlo todo. Se conecta con Verificación bitset y con Comparación con tablas publicadas.
 
-### B13-C38 — Diseños resilientes a fallos
+### B13-C28 — Diseños resilientes a fallos
 
 Esta clase pregunta qué sucede si algunos bloques fallan o se pierden. Un diseño resiliente cubre cada grupo al menos dos veces, o más, de modo que la pérdida de un bloque no deja huecos. La idea central es pagar con bloques extra una garantía de robustez.
 
 Un ejemplo breve: las siete cenas de Fano, si una se cancela, dejan tres parejas sin cenar juntas. En cambio, los siete complementos, con cuatro personas cada uno, cubren cada pareja dos veces, y cancelar una cena no deja a nadie sin cubrir. Cuesta calcular cuánto cuesta ese seguro. Se conecta con Complementos y dualidad y con Diseños de bloques incompletos balanceados.
 
-### B13-C39 — Comparación con tablas de cobertura publicadas
+### B13-C29 — Comparación con tablas de cobertura publicadas
 
 La pregunta es cómo comparar un resultado propio con los mejores conocidos. Existen tablas públicas de coberturas que recogen los menores tamaños conocidos y, cuando se sabe, las cotas inferiores. La idea central es leer esas tablas con cuidado: un valor puede ser óptimo demostrado o simplemente la mejor construcción conocida hasta la fecha.
 
 Un ejemplo breve: si tu algoritmo codicioso obtiene diecinueve bloques y la tabla indica un valor menor, la diferencia mide lo que perdiste por usar un método rápido. Los valores concretos de las tablas deben consultarse en la fuente primaria y no se reproducen aquí. Cuesta distinguir entre óptimo y mejor conocido. Se conecta con Eliminación de simetrías y con Búsqueda exacta.
 
-### B13-C40 — Aplicación a pruebas de software y diseño experimental
+### B13-C30 — Aplicación a pruebas de software y diseño experimental
 
 La última clase pregunta para qué sirve todo esto fuera de las matemáticas. En pruebas de software, cada configuración se elige entre varios parámetros, y se busca que cada combinación de pocos parámetros aparezca en alguna prueba. En diseño experimental, los diseños balanceados organizan ensayos con pocos recursos. La idea central es que ejecutar todas las combinaciones es inviable, y cubrir las de pocos factores suele bastar para hallar muchos fallos.
 

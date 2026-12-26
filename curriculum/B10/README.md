@@ -111,30 +111,30 @@ Fíjate en un detalle de la numeración. Los identificadores de la primera fase 
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
 | [B10-C01 — Notación O](B10-C01.md) | ✅ desarrollada | B05, B09 |
-| [B10-C03 — Omega](B10-C03.md) | ✅ desarrollada | B05, B09 |
-| [B10-C05 — Theta](B10-C05.md) | ✅ desarrollada | B05, B09 |
-| [B10-C07 — P](B10-C07.md) | ✅ desarrollada | B05, B09 |
-| [B10-C09 — NP](B10-C09.md) | ✅ desarrollada | B05, B09 |
-| [B10-C11 — NP-completitud](B10-C11.md) | ✅ desarrollada | B05, B09 |
-| [B10-C13 — Reducciones](B10-C13.md) | ✅ desarrollada | B05, B09 |
-| [B10-C15 — Complejidad espacial](B10-C15.md) | ✅ desarrollada | B05, B09 |
-| [B10-C17 — Amortización](B10-C17.md) | ✅ desarrollada | B05, B09 |
-| [B10-C19 — Límites de cómputo](B10-C19.md) | ✅ desarrollada | B05, B09 |
-| [B10-C21 — Modelo RAM y modelo de Turing](B10-C21.md) | ✅ desarrollada | B05, B09 |
-| [B10-C22 — Complejidad de peor caso y promedio](B10-C22.md) | ✅ desarrollada | B05, B09 |
-| [B10-C23 — Complejidad parametrizada](B10-C23.md) | ✅ desarrollada | B05, B09 |
-| [B10-C24 — Problemas de decisión y optimización](B10-C24.md) | ✅ desarrollada | B05, B09 |
-| [B10-C25 — Certificados verificables](B10-C25.md) | ✅ desarrollada | B05, B09 |
-| [B10-C26 — Reducciones polinómicas](B10-C26.md) | ✅ desarrollada | B05, B09 |
-| [B10-C27 — Teorema de Cook-Levin](B10-C27.md) | ✅ desarrollada | B05, B09 |
-| [B10-C28 — NP-dureza](B10-C28.md) | ✅ desarrollada | B05, B09 |
-| [B10-C29 — Clases PSPACE y BPP](B10-C29.md) | ✅ desarrollada | B05, B09 |
-| [B10-C30 — Algoritmos de aproximación](B10-C30.md) | ✅ desarrollada | B05, B09 |
-| [B10-C31 — Costos de entrada y salida](B10-C31.md) | ✅ desarrollada | B05, B09 |
-| [B10-C32 — Complejidad de consultas](B10-C32.md) | ✅ desarrollada | B05, B09 |
-| [B10-C33 — Límites inferiores](B10-C33.md) | ✅ desarrollada | B05, B09 |
-| [B10-C34 — Decidibilidad e indecidibilidad](B10-C34.md) | ✅ desarrollada | B05, B09 |
-| [B10-C35 — Diferencia entre P versus NP y azar](B10-C35.md) | ✅ desarrollada | B05, B09 |
+| [B10-C02 — Omega](B10-C02.md) | ✅ desarrollada | B05, B09 |
+| [B10-C03 — Theta](B10-C03.md) | ✅ desarrollada | B05, B09 |
+| [B10-C04 — P](B10-C04.md) | ✅ desarrollada | B05, B09 |
+| [B10-C05 — NP](B10-C05.md) | ✅ desarrollada | B05, B09 |
+| [B10-C06 — NP-completitud](B10-C06.md) | ✅ desarrollada | B05, B09 |
+| [B10-C07 — Reducciones](B10-C07.md) | ✅ desarrollada | B05, B09 |
+| [B10-C08 — Complejidad espacial](B10-C08.md) | ✅ desarrollada | B05, B09 |
+| [B10-C09 — Amortización](B10-C09.md) | ✅ desarrollada | B05, B09 |
+| [B10-C10 — Límites de cómputo](B10-C10.md) | ✅ desarrollada | B05, B09 |
+| [B10-C11 — Modelo RAM y modelo de Turing](B10-C11.md) | ✅ desarrollada | B05, B09 |
+| [B10-C12 — Complejidad de peor caso y promedio](B10-C12.md) | ✅ desarrollada | B05, B09 |
+| [B10-C13 — Complejidad parametrizada](B10-C13.md) | ✅ desarrollada | B05, B09 |
+| [B10-C14 — Problemas de decisión y optimización](B10-C14.md) | ✅ desarrollada | B05, B09 |
+| [B10-C15 — Certificados verificables](B10-C15.md) | ✅ desarrollada | B05, B09 |
+| [B10-C16 — Reducciones polinómicas](B10-C16.md) | ✅ desarrollada | B05, B09 |
+| [B10-C17 — Teorema de Cook-Levin](B10-C17.md) | ✅ desarrollada | B05, B09 |
+| [B10-C18 — NP-dureza](B10-C18.md) | ✅ desarrollada | B05, B09 |
+| [B10-C19 — Clases PSPACE y BPP](B10-C19.md) | ✅ desarrollada | B05, B09 |
+| [B10-C20 — Algoritmos de aproximación](B10-C20.md) | ✅ desarrollada | B05, B09 |
+| [B10-C21 — Costos de entrada y salida](B10-C21.md) | ✅ desarrollada | B05, B09 |
+| [B10-C22 — Complejidad de consultas](B10-C22.md) | ✅ desarrollada | B05, B09 |
+| [B10-C23 — Límites inferiores](B10-C23.md) | ✅ desarrollada | B05, B09 |
+| [B10-C24 — Decidibilidad e indecidibilidad](B10-C24.md) | ✅ desarrollada | B05, B09 |
+| [B10-C25 — Diferencia entre P versus NP y azar](B10-C25.md) | ✅ desarrollada | B05, B09 |
 <!-- clases:fin -->
 
 ## Clase por clase
@@ -149,7 +149,7 @@ Un ejemplo breve: el coste de tres n al cuadrado más diez n más cinco es O de 
 
 Lo que más cuesta es entender que O es una cota superior, no una igualdad, y que «O de n al cuadrado» no dice «exactamente n al cuadrado». Conecta con Omega y Theta, que completan el cuadro, y con Peor caso y promedio, que decide qué coste se acota.
 
-### B10-C03 — Omega
+### B10-C02 — Omega
 
 Si la notación O responde «cuánto como máximo», la omega responde «cuánto como mínimo». La pregunta es qué cantidad de trabajo no se puede evitar. La idea es simétrica a la anterior: un coste es omega de g de n cuando, desde cierto tamaño, queda por encima de una constante multiplicada por g de n.
 
@@ -157,7 +157,7 @@ Un ejemplo breve: leer los n elementos de una lista para sumarlos cuesta al meno
 
 Lo que más cuesta es no mezclar «cota inferior del algoritmo» con «cota inferior del problema». Conecta con Notación O, con Theta y, más adelante, con Límites inferiores, donde se demuestran cotas para problemas enteros.
 
-### B10-C05 — Theta
+### B10-C03 — Theta
 
 La pregunta es cuándo podemos decir que conocemos el ritmo de crecimiento exacto de un coste. La idea es que theta de g de n significa a la vez O de g de n y omega de g de n: el coste queda atrapado entre dos múltiplos de la misma función. Es el modo de decir «crece como g de n, ni más rápido ni más despacio».
 
@@ -165,7 +165,7 @@ Un ejemplo breve: la suma de los primeros n números enteros, uno más dos más 
 
 Lo que más cuesta es el abuso del lenguaje: mucha gente escribe O cuando quiere decir theta. La clase insiste en usar cada símbolo para lo que dice. Conecta con las dos anteriores y con Peor caso y promedio.
 
-### B10-C07 — P
+### B10-C04 — P
 
 La pregunta es qué significa que un problema sea «tratable». La idea central es la clase P: los problemas de decisión, es decir, de respuesta sí o no, que un algoritmo resuelve en un número de pasos acotado por un polinomio del tamaño de la entrada. Es una definición pensada para ser robusta: no cambia al pasar de un modelo de máquina razonable a otro.
 
@@ -173,7 +173,7 @@ Un ejemplo breve: decidir si un número entero aparece en una lista ordenada de 
 
 Lo que más cuesta es aceptar que «polinómico» es una idealización útil, no una garantía de rapidez. Conecta con Notación O, con NP, que amplía la definición, y con Modelos RAM y Turing.
 
-### B10-C09 — NP
+### B10-C05 — NP
 
 La pregunta es qué pasa con los problemas cuya solución no sabemos encontrar rápido, pero sí comprobar rápido. La idea central es la clase NP: los problemas de decisión en los que, si la respuesta es sí, existe un certificado que un algoritmo verifica en tiempo polinómico. NP no significa «no polinómico»; viene de «no determinista polinómico».
 
@@ -181,7 +181,7 @@ Un ejemplo breve: dado un conjunto de números y una meta, decidir si algún sub
 
 Lo que más cuesta es el nombre, que engaña a casi todo el mundo. Conecta con P, porque P está dentro de NP, y con Certificados verificables.
 
-### B10-C11 — NP-completitud
+### B10-C06 — NP-completitud
 
 La pregunta es si, dentro de NP, hay problemas que concentran la dificultad de todos los demás. La respuesta es que sí: un problema es NP-completo si está en NP y todo otro problema de NP se reduce a él en tiempo polinómico. Resolver uno de ellos rápido resolvería todos rápido.
 
@@ -189,7 +189,7 @@ Un ejemplo breve: el problema de satisfacibilidad, que pregunta si una fórmula 
 
 Lo que más cuesta es la definición doble: pertenecer a NP y ser tan difícil como cualquiera. Falta una de las dos mitades y el problema ya no es NP-completo. Conecta con Reducciones, con Cook-Levin, que dio el primer ejemplo, y con NP-dureza.
 
-### B10-C13 — Reducciones
+### B10-C07 — Reducciones
 
 La pregunta es cómo comparar la dificultad de dos problemas distintos. La idea central es la reducción: transformar cada caso de un problema A en un caso de otro problema B, de modo que la respuesta de B nos dé la de A. Si sabemos resolver B, resolvemos A; si A es difícil, B tiene que serlo.
 
@@ -197,7 +197,7 @@ Un ejemplo breve: en un grafo, un conjunto de vértices sin aristas entre ellos 
 
 Lo que más cuesta es la dirección: para probar que B es difícil se reduce un problema difícil conocido a B, no al revés. Conecta con NP-completitud y con Reducciones polinómicas, que añaden el requisito de eficiencia.
 
-### B10-C15 — Complejidad espacial
+### B10-C08 — Complejidad espacial
 
 La pregunta es cuánta memoria usa un algoritmo, además de cuánto tarda. La idea central es contar las celdas de memoria de trabajo que se necesitan, sin incluir la entrada, y expresar ese número con las mismas notaciones asintóticas. Un algoritmo puede ser rápido y glotón, o lento y austero.
 
@@ -205,7 +205,7 @@ Un ejemplo breve: calcular los números de Fibonacci con la recursión ingenua e
 
 Lo que más cuesta es recordar que la pila de llamadas recursivas también es memoria. Conecta con PSPACE, con Amortización, porque los arreglos dinámicos gastan espacio extra, y con Costos de entrada y salida.
 
-### B10-C17 — Amortización
+### B10-C09 — Amortización
 
 La pregunta es cómo medir el coste de una operación que casi siempre es barata y a veces es muy cara. La idea central es repartir el coste total de una secuencia de operaciones entre todas ellas, y dar un coste medio por operación que vale para cualquier secuencia, sin hablar de probabilidades ni de azar.
 
@@ -213,7 +213,7 @@ Un ejemplo breve: un arreglo dinámico que duplica su capacidad cuando se llena.
 
 Lo que más cuesta es no confundir amortizado con promedio. El amortizado es una garantía sobre el peor caso de la secuencia entera. Conecta con Peor caso y promedio y con Complejidad espacial.
 
-### B10-C19 — Límites de cómputo
+### B10-C10 — Límites de cómputo
 
 La pregunta es qué cosas están fuera de alcance práctico aunque tengan algoritmo. La idea central es comparar el número de pasos con la capacidad física de cómputo: un algoritmo exponencial puede ser correcto y, aun así, inútil, porque no termina en un tiempo razonable ni con todos los ordenadores del mundo.
 
@@ -221,7 +221,7 @@ Un ejemplo breve: con un equipo que hace mil millones de pasos por segundo, el c
 
 Lo que más cuesta es la intuición: un ordenador diez veces más rápido casi no ayuda contra un coste exponencial. Conecta con Notación O, con NP-completitud y con Decidibilidad e indecidibilidad.
 
-### B10-C21 — Modelo RAM y modelo de Turing
+### B10-C11 — Modelo RAM y modelo de Turing
 
 La pregunta es sobre qué máquina contamos los pasos. La idea central es que hay dos modelos clásicos. La RAM se parece a un ordenador real: tiene memoria con direcciones y hace operaciones básicas en un paso. La máquina de Turing es más austera: una cinta, un cabezal y una tabla de reglas. Lo importante es que ambos se simulan mutuamente con una pérdida solo polinómica.
 
@@ -229,7 +229,7 @@ Un ejemplo breve: sumar dos números de mil cifras cuesta unos pocos miles de pa
 
 Lo que más cuesta es entender cuándo la hipótesis «una operación, un paso» es sana y cuándo engaña, por ejemplo con números gigantes. Conecta con P, con Decidibilidad e indecidibilidad y con Costos de entrada y salida.
 
-### B10-C22 — Complejidad de peor caso y promedio
+### B10-C12 — Complejidad de peor caso y promedio
 
 La pregunta es qué coste informar cuando el mismo algoritmo se comporta distinto según la entrada. La idea central es distinguir el peor caso, que acota cualquier entrada, y el caso promedio, que pondera las entradas según una distribución. El primero es una garantía; el segundo, una expectativa, que depende de un supuesto sobre los datos.
 
@@ -237,7 +237,7 @@ Un ejemplo breve: una ordenación rápida con pivote fijo puede tardar del orden
 
 Lo que más cuesta es ver que el promedio sin declarar la distribución no significa nada. Conecta con Notación O, Amortización y, ya en probabilidad, con las clases de variables aleatorias.
 
-### B10-C23 — Complejidad parametrizada
+### B10-C13 — Complejidad parametrizada
 
 La pregunta es qué hacer con un problema difícil cuando, en la práctica, una parte de la entrada es pequeña. La idea central es separar el tamaño total n de un parámetro k, y buscar algoritmos cuyo coste crezca como una función de k, aunque sea explosiva, multiplicada por un polinomio fijo de n.
 
@@ -245,7 +245,7 @@ Un ejemplo breve: buscar una cobertura de vértices con k vértices puede hacers
 
 Lo que más cuesta es elegir un parámetro natural. Conecta con NP-dureza y con Algoritmos de aproximación, que son otras vías para convivir con lo difícil.
 
-### B10-C24 — Problemas de decisión y optimización
+### B10-C14 — Problemas de decisión y optimización
 
 La pregunta es cómo pasar de «encuentra la mejor» a «¿existe una que cumpla?». La idea central es que cada problema de optimización tiene una versión de decisión con una cota: en vez de pedir la ruta más corta, se pregunta si existe una de longitud como mucho k. La teoría de clases se formula para decisión porque es más limpia.
 
@@ -253,7 +253,7 @@ Un ejemplo breve: en una mochila con valores y pesos, la decisión pregunta si s
 
 Lo que más cuesta es aceptar que la versión de decisión no pierde la esencia de la dificultad. Conecta con NP, Certificados verificables y Algoritmos de aproximación.
 
-### B10-C25 — Certificados verificables
+### B10-C15 — Certificados verificables
 
 La pregunta es qué hace que una respuesta se pueda comprobar rápido. La idea central es el certificado, también llamado testigo: una pieza de información corta, de tamaño polinómico, que acompaña a la respuesta «sí» y permite a un verificador eficiente convencerse de que es cierta.
 
@@ -261,7 +261,7 @@ Un ejemplo breve: para el problema de factorizar, el certificado es un divisor; 
 
 Lo que más cuesta es entender que el certificado se verifica, no se encuentra, y que no hay certificado sencillo para la respuesta «no» en muchos problemas. Conecta con NP, Reducciones polinómicas y Cook-Levin.
 
-### B10-C26 — Reducciones polinómicas
+### B10-C16 — Reducciones polinómicas
 
 La pregunta es qué condiciones debe cumplir una reducción para servir en la teoría de NP. La idea central es que la transformación del caso de A en caso de B debe calcularse en tiempo polinómico y conservar la respuesta: el caso de A es sí si y solo si el de B es sí. Así, un algoritmo polinómico para B daría uno para A.
 
@@ -269,7 +269,7 @@ Un ejemplo breve: pasar de conjunto independiente a cobertura de vértices exige
 
 Lo que más cuesta es probar las dos direcciones del «si y solo si». Conecta con Reducciones, NP-completitud y NP-dureza.
 
-### B10-C27 — Teorema de Cook-Levin
+### B10-C17 — Teorema de Cook-Levin
 
 La pregunta es cómo se empieza: para demostrar que un problema es NP-completo hace falta ya conocer otro. La idea central es el teorema de Cook-Levin, que establece que el problema de satisfacibilidad booleana, SAT, es NP-completo. Se atribuye a Stephen Cook y, de forma independiente, a Leonid Levin, en la primera mitad de los años setenta del siglo veinte; la fecha y las referencias exactas deben verificarse en las fuentes originales.
 
@@ -277,7 +277,7 @@ La idea de la prueba es codificar el cálculo de una máquina como una fórmula 
 
 Lo que más cuesta es seguir la construcción sin perderse en los detalles. Conecta con Modelo de Turing, Certificados y NP-completitud.
 
-### B10-C28 — NP-dureza
+### B10-C18 — NP-dureza
 
 La pregunta es cómo llamar a los problemas que son al menos tan difíciles como los NP-completos, pero que quizá ni siquiera estén en NP. La idea central es que un problema es NP-duro si todo problema de NP se reduce a él, sin exigir que él mismo pertenezca a NP. Los NP-completos son los NP-duros que además están en NP.
 
@@ -285,7 +285,7 @@ Un ejemplo breve: la versión de optimización del viajante, que pide la ruta m�
 
 Lo que más cuesta es distinguir «duro» de «completo». Conecta con NP-completitud, Problemas de decisión y optimización y Algoritmos de aproximación.
 
-### B10-C29 — Clases PSPACE y BPP
+### B10-C19 — Clases PSPACE y BPP
 
 La pregunta es qué hay más allá de P y NP al limitar otros recursos. PSPACE agrupa los problemas que se resuelven con memoria polinómica, sin importar cuánto tarden. BPP agrupa los que resuelve en tiempo polinómico un algoritmo con azar, que puede equivocarse con probabilidad pequeña y acotada.
 
@@ -293,7 +293,7 @@ Un ejemplo breve: repetir un algoritmo probabilístico con error de un tercio y 
 
 Lo que más cuesta es no imaginar que BPP «usa azar de verdad». Es un modelo de cálculo, no una afirmación sobre el mundo. Conecta con Complejidad espacial, P y la clase final sobre P versus NP y azar.
 
-### B10-C30 — Algoritmos de aproximación
+### B10-C20 — Algoritmos de aproximación
 
 La pregunta es qué hacer cuando un problema es NP-duro y necesitamos una solución. La idea central es aceptar una solución casi óptima con garantía demostrada: un algoritmo de aproximación entrega, en tiempo polinómico, una respuesta cuyo valor está a un factor conocido del óptimo.
 
@@ -301,7 +301,7 @@ Un ejemplo breve: para cobertura de vértices, tomar aristas sin vértices en co
 
 Lo que más cuesta es la diferencia entre una garantía del peor caso y el comportamiento típico. Conecta con NP-dureza, Complejidad parametrizada y Reducciones.
 
-### B10-C31 — Costos de entrada y salida
+### B10-C21 — Costos de entrada y salida
 
 La pregunta es qué pasa cuando mover datos cuesta más que calcular con ellos. La idea central es el modelo de memoria jerárquica: leer del disco o de la memoria lejana tarda mucho más que operar en el procesador, de modo que un buen algoritmo minimiza transferencias de bloques, no solo operaciones.
 
@@ -309,7 +309,7 @@ Un ejemplo breve: recorrer una matriz por filas o por columnas hace el mismo nú
 
 Lo que más cuesta es aceptar que la notación O oculta este factor. Conecta con Modelo RAM, Complejidad espacial y Complejidad de consultas.
 
-### B10-C32 — Complejidad de consultas
+### B10-C22 — Complejidad de consultas
 
 La pregunta es cuántas preguntas hay que hacer a los datos para conocer una respuesta. La idea central es contar solo las consultas a la entrada, es decir, las lecturas de un dato, y no el resto del cálculo. Es un modelo limpio que permite demostrar cotas inferiores muy precisas.
 
@@ -317,7 +317,7 @@ Un ejemplo breve: para saber si un valor está en una lista desordenada de n ele
 
 Lo que más cuesta es ver que el modelo mide información, no tiempo. Conecta con Límites inferiores y con Costos de entrada y salida.
 
-### B10-C33 — Límites inferiores
+### B10-C23 — Límites inferiores
 
 La pregunta es cuándo podemos afirmar que ningún algoritmo, ni inventado ni por inventar, hace algo mejor. La idea central es demostrar una cota omega para un problema, no para un algoritmo concreto, usando argumentos de información o de contradicción.
 
@@ -325,7 +325,7 @@ Un ejemplo breve: toda ordenación por comparaciones necesita distinguir las n f
 
 Lo que más cuesta es el salto lógico de «no conozco algo mejor» a «no existe algo mejor». Conecta con Omega, Complejidad de consultas y P versus NP, donde la falta de cotas inferiores fuertes es el corazón del misterio.
 
-### B10-C34 — Decidibilidad e indecidibilidad
+### B10-C24 — Decidibilidad e indecidibilidad
 
 La pregunta es si hay problemas que ningún algoritmo puede resolver aunque tenga tiempo y memoria ilimitados. La respuesta es sí. Un problema es decidible si existe un algoritmo que siempre termina y acierta. El problema de la parada, que pregunta si un programa dado termina con una entrada dada, es indecidible, resultado clásico que se atribuye a Alan Turing.
 
@@ -333,7 +333,7 @@ La idea de la prueba es una diagonalización: si existiera un decisor de la para
 
 Lo que más cuesta es entender que «indecidible» es una afirmación sobre todos los algoritmos y no una falta de ingenio. Conecta con Modelo de Turing, Límites de cómputo y con la frontera final de todo el mapa.
 
-### B10-C35 — Diferencia entre P versus NP y azar
+### B10-C25 — Diferencia entre P versus NP y azar
 
 La pregunta es una confusión muy extendida: si un problema es muy difícil de resolver, ¿es azaroso o impredecible? La idea central es que no. La dificultad computacional habla de cuántos recursos cuesta hallar una respuesta que existe y es única; el azar genuino habla de resultados que ningún cálculo previo determina. Son conceptos distintos.
 

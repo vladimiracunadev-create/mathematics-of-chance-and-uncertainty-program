@@ -78,7 +78,7 @@ Hay **tres niveles** y una sola palabra para la unidad de estudio: **clase**.
 |---|---|---:|
 | 📦 **Programa** | Todo el recorrido, de la aritmética a la investigación | 1 |
 | 🗂️ **Bloque** | Un tema (p. ej. B01 Aritmética, B16 Probabilidad clásica). Agrupa varias clases | **108** |
-| 📄 **Clase** | Un documento de estudio con un objetivo propio (p. ej. B01-C05 Decimales) | **2.743 previstas** |
+| 📄 **Clase** | Un documento de estudio con un objetivo propio (p. ej. B01-C03 Decimales) | **2.743 previstas** |
 
 - Cada clase **prevista** es hoy una *ficha*: título, lugar en la ruta y prerrequisitos. La clase solo se escribe completa (≥ 5.000 palabras, 3 diagramas, 5 ejercicios resueltos, fuentes) cuando se **desarrolla**.
 - Hoy hay **254 clases desarrolladas** (los bloques B01 a B11) y **2.489 fichas** pendientes. Ninguna está aún revisada por una persona.

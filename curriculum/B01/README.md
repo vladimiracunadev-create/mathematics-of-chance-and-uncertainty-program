@@ -113,25 +113,25 @@ En la recta, cada número es un punto. El menos tres medios queda entre el menos
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
 | [B01-C01 — Enteros](B01-C01.md) | ✅ desarrollada | Diagnóstico de entrada |
-| [B01-C03 — Fracciones](B01-C03.md) | ✅ desarrollada | Diagnóstico de entrada |
-| [B01-C05 — Decimales](B01-C05.md) | ✅ desarrollada | Diagnóstico de entrada |
-| [B01-C07 — Razones](B01-C07.md) | ✅ desarrollada | Diagnóstico de entrada |
-| [B01-C09 — Proporciones](B01-C09.md) | ✅ desarrollada | Diagnóstico de entrada |
-| [B01-C11 — Porcentajes](B01-C11.md) | ✅ desarrollada | Diagnóstico de entrada |
-| [B01-C13 — Potencias](B01-C13.md) | ✅ desarrollada | Diagnóstico de entrada |
-| [B01-C15 — Raíces](B01-C15.md) | ✅ desarrollada | Diagnóstico de entrada |
-| [B01-C17 — Orden de operaciones](B01-C17.md) | ✅ desarrollada | Diagnóstico de entrada |
-| [B01-C19 — Estimación](B01-C19.md) | ✅ desarrollada | Diagnóstico de entrada |
-| [B01-C21 — Recta numérica y orden](B01-C21.md) | ✅ desarrollada | Diagnóstico de entrada |
-| [B01-C22 — Signos y valor absoluto](B01-C22.md) | ✅ desarrollada | Diagnóstico de entrada |
-| [B01-C23 — Equivalencia de fracciones y simplificación](B01-C23.md) | ✅ desarrollada | Diagnóstico de entrada |
-| [B01-C24 — Conversión de unidades](B01-C24.md) | ✅ desarrollada | Diagnóstico de entrada |
-| [B01-C25 — Porcentajes sucesivos y puntos porcentuales](B01-C25.md) | ✅ desarrollada | Diagnóstico de entrada |
-| [B01-C26 — Notación científica](B01-C26.md) | ✅ desarrollada | Diagnóstico de entrada |
-| [B01-C27 — Redondeo y cifras significativas](B01-C27.md) | ✅ desarrollada | Diagnóstico de entrada |
-| [B01-C28 — Cálculo mental y control de plausibilidad](B01-C28.md) | ✅ desarrollada | Diagnóstico de entrada |
-| [B01-C29 — Tasas por unidad y escalas](B01-C29.md) | ✅ desarrollada | Diagnóstico de entrada |
-| [B01-C30 — Aritmética exacta frente a coma flotante](B01-C30.md) | ✅ desarrollada | Diagnóstico de entrada |
+| [B01-C02 — Fracciones](B01-C02.md) | ✅ desarrollada | Diagnóstico de entrada |
+| [B01-C03 — Decimales](B01-C03.md) | ✅ desarrollada | Diagnóstico de entrada |
+| [B01-C04 — Razones](B01-C04.md) | ✅ desarrollada | Diagnóstico de entrada |
+| [B01-C05 — Proporciones](B01-C05.md) | ✅ desarrollada | Diagnóstico de entrada |
+| [B01-C06 — Porcentajes](B01-C06.md) | ✅ desarrollada | Diagnóstico de entrada |
+| [B01-C07 — Potencias](B01-C07.md) | ✅ desarrollada | Diagnóstico de entrada |
+| [B01-C08 — Raíces](B01-C08.md) | ✅ desarrollada | Diagnóstico de entrada |
+| [B01-C09 — Orden de operaciones](B01-C09.md) | ✅ desarrollada | Diagnóstico de entrada |
+| [B01-C10 — Estimación](B01-C10.md) | ✅ desarrollada | Diagnóstico de entrada |
+| [B01-C11 — Recta numérica y orden](B01-C11.md) | ✅ desarrollada | Diagnóstico de entrada |
+| [B01-C12 — Signos y valor absoluto](B01-C12.md) | ✅ desarrollada | Diagnóstico de entrada |
+| [B01-C13 — Equivalencia de fracciones y simplificación](B01-C13.md) | ✅ desarrollada | Diagnóstico de entrada |
+| [B01-C14 — Conversión de unidades](B01-C14.md) | ✅ desarrollada | Diagnóstico de entrada |
+| [B01-C15 — Porcentajes sucesivos y puntos porcentuales](B01-C15.md) | ✅ desarrollada | Diagnóstico de entrada |
+| [B01-C16 — Notación científica](B01-C16.md) | ✅ desarrollada | Diagnóstico de entrada |
+| [B01-C17 — Redondeo y cifras significativas](B01-C17.md) | ✅ desarrollada | Diagnóstico de entrada |
+| [B01-C18 — Cálculo mental y control de plausibilidad](B01-C18.md) | ✅ desarrollada | Diagnóstico de entrada |
+| [B01-C19 — Tasas por unidad y escalas](B01-C19.md) | ✅ desarrollada | Diagnóstico de entrada |
+| [B01-C20 — Aritmética exacta frente a coma flotante](B01-C20.md) | ✅ desarrollada | Diagnóstico de entrada |
 <!-- clases:fin -->
 
 ## Clase por clase
@@ -146,39 +146,39 @@ Un ejemplo breve: al dividir menos diecisiete entre cinco, el cociente es menos 
 
 Lo que más cuesta es la regla de los signos, en especial cuando se memoriza sin entender. Menos por menos da más, pero conviene saber por qué. Esta clase está desarrollada y puedes leerla en [B01-C01](B01-C01.md). Conecta con Fracciones, porque el máximo común divisor permite simplificar, y con Recta numérica y Signos y valor absoluto, que la retoman desde otro ángulo.
 
-### B01-C03 — Fracciones
+### B01-C02 — Fracciones
 
 Aquí se responde a cómo se expresa una parte de algo o el resultado de repartir en partes iguales. Una fracción tiene dos lecturas que conviene tener claras. Puede ser una parte de la unidad, como tres cuartos de una pizza. Y puede ser un cociente, como tres dividido entre cuatro. Ambas lecturas dan el mismo número, y pasar de una a otra con naturalidad es uno de los objetivos.
 
 Un ejemplo breve: tres cuartos más cinco sextos. No se pueden sumar los numeradores sin más, porque los trozos son de distinto tamaño. Se busca un denominador común, doce, y queda nueve doceavos más diez doceavos, es decir, diecinueve doceavos. La clase trabaja la comparación de fracciones, las operaciones con ellas y los números mixtos, y enseña a comprobar los cálculos con el módulo de fracciones exactas de Python.
 
-El tropiezo clásico es sumar numeradores con numeradores y denominadores con denominadores. Se explica por qué falla. La clase está desarrollada y está en [B01-C03](B01-C03.md). Prepara el terreno para Decimales, Razones y Equivalencia de fracciones, y depende del máximo común divisor visto en Enteros.
+El tropiezo clásico es sumar numeradores con numeradores y denominadores con denominadores. Se explica por qué falla. La clase está desarrollada y está en [B01-C02](B01-C02.md). Prepara el terreno para Decimales, Razones y Equivalencia de fracciones, y depende del máximo común divisor visto en Enteros.
 
-### B01-C05 — Decimales
+### B01-C03 — Decimales
 
 La pregunta es cómo se escribe un número cuando no cae justo en un entero y queremos compararlo o calcularlo fácilmente. El sistema decimal da a cada cifra un valor según su lugar: décimas, centésimas, milésimas. La idea central es que 0,25 y la fracción un cuarto son el mismo número escrito de dos formas.
 
 Un ejemplo breve: la fracción un séptimo, al dividirse, da un decimal que nunca termina y repite un grupo de cifras. En cambio un cuarto termina en 0,25. La clase enseña a predecir cuál de los dos casos ocurrirá mirando el denominador, y a pasar de decimal a fracción tanto en el caso finito como en el periódico. También trata la suma, la resta, la multiplicación y la división de decimales.
 
-Lo que cuesta es comparar: 0,9 es mayor que 0,12 aunque tenga menos cifras. Otro tropiezo es colocar mal la coma al multiplicar. La clase está desarrollada: [B01-C05](B01-C05.md). Se apoya en Fracciones y alimenta Porcentajes, Redondeo y Aritmética exacta frente a coma flotante.
+Lo que cuesta es comparar: 0,9 es mayor que 0,12 aunque tenga menos cifras. Otro tropiezo es colocar mal la coma al multiplicar. La clase está desarrollada: [B01-C03](B01-C03.md). Se apoya en Fracciones y alimenta Porcentajes, Redondeo y Aritmética exacta frente a coma flotante.
 
-### B01-C07 — Razones
+### B01-C04 — Razones
 
 Esta clase responde a cómo se comparan dos cantidades. Hay dos formas de hacerlo. La comparación aditiva pregunta cuánto más, y la multiplicativa pregunta cuántas veces. La razón pertenece a la segunda familia y se escribe de tres maneras: con dos puntos, como fracción o con la expresión «por cada».
 
 Un ejemplo breve: en un grupo de quince personas hay nueve que estudian y seis que trabajan. La razón de quienes estudian respecto a quienes trabajan es nueve a seis, que simplificada es tres a dos. Es una razón parte-parte. La razón de quienes estudian respecto al total es nueve a quince, que es tres a cinco, una razón parte-total. Confundir ambos tipos es el error más frecuente.
 
-También se estudia cómo repartir una cantidad según una razón. La clase está desarrollada: [B01-C07](B01-C07.md). Conecta con Fracciones, porque una razón se manipula como fracción, y desemboca en Proporciones, Porcentajes y Tasas por unidad.
+También se estudia cómo repartir una cantidad según una razón. La clase está desarrollada: [B01-C04](B01-C04.md). Conecta con Fracciones, porque una razón se manipula como fracción, y desemboca en Proporciones, Porcentajes y Tasas por unidad.
 
-### B01-C09 — Proporciones
+### B01-C05 — Proporciones
 
 La pregunta es cuándo dos razones son iguales y qué podemos deducir de ello. Una proporción afirma que dos razones coinciden. La idea central es la proporcionalidad: si una cantidad se duplica y la otra también, la relación es directa; si una se duplica y la otra se reduce a la mitad, es inversa; y hay relaciones que no son proporcionales en absoluto.
 
 Un ejemplo breve: si seis operarios terminan una obra en ocho días, cuatro operarios necesitarán doce días, porque el producto de operarios por días se mantiene en cuarenta y ocho. Es una regla de tres inversa. La clase enseña a distinguir cuándo usar la directa y cuándo la inversa, y a comprobar el resultado por un segundo camino. Termina con un uso que importa mucho en este programa: pasar de una frecuencia observada en una muestra a una cantidad esperada en una población, dejando claro qué se supone.
 
-Lo que cuesta es aplicar una regla de tres sin preguntarse si la relación es realmente proporcional. La clase está desarrollada: [B01-C09](B01-C09.md). Sigue a Razones y abre Porcentajes, Tasas por unidad y escalas, y Conversión de unidades.
+Lo que cuesta es aplicar una regla de tres sin preguntarse si la relación es realmente proporcional. La clase está desarrollada: [B01-C05](B01-C05.md). Sigue a Razones y abre Porcentajes, Tasas por unidad y escalas, y Conversión de unidades.
 
-### B01-C11 — Porcentajes
+### B01-C06 — Porcentajes
 
 Responde a cómo se expresa una parte como si el total valiera cien. Un porcentaje es una fracción con denominador cien, y por eso se pueden usar todas las herramientas de fracciones y decimales. La idea central es que un porcentaje siempre es porcentaje de algo: sin saber de qué cantidad, la cifra no significa nada.
 
@@ -186,7 +186,7 @@ Un ejemplo breve: el quince por ciento de doscientos cuarenta son treinta y seis
 
 Lo que más cuesta es decidir cuál es la base de la comparación. Dos personas pueden decir cosas distintas con el mismo porcentaje si parten de bases diferentes. Conecta con Proporciones, con Decimales, y es la puerta de entrada a Porcentajes sucesivos y puntos porcentuales.
 
-### B01-C13 — Potencias
+### B01-C07 — Potencias
 
 La pregunta es cómo escribir de forma corta una multiplicación repetida y qué ocurre al combinarlas. Una potencia como dos elevado a diez significa multiplicar diez veces el número dos, y vale mil veinticuatro. La idea central es que las reglas de las potencias, como sumar exponentes al multiplicar, son consecuencia directa de contar factores.
 
@@ -194,7 +194,7 @@ Un ejemplo breve: dos elevado a menos tres vale un octavo, es decir, 0,125. Los 
 
 Cuesta distinguir el cuadrado de un negativo del negativo de un cuadrado, y creer que el exponente multiplica la base. Conecta con Enteros, abre Raíces y Notación científica y da forma al crecimiento que veremos en bloques posteriores.
 
-### B01-C15 — Raíces
+### B01-C08 — Raíces
 
 Responde a la operación inversa de la potencia: qué número, elevado a cierto exponente, da el valor que tengo. La raíz cuadrada de cien es diez porque diez al cuadrado es cien. La idea central es que la raíz también puede escribirse como potencia con exponente fraccionario, lo que unifica ambas ideas.
 
@@ -202,7 +202,7 @@ Un ejemplo breve: la raíz cúbica de veintisiete es tres. La raíz cuadrada de 
 
 Cuesta aceptar que haya números que no son fracciones y que, aun así, tienen un lugar en la recta. También se trabaja a estimar una raíz entre dos enteros consecutivos. Conecta con Potencias, Estimación y Aritmética exacta frente a coma flotante.
 
-### B01-C17 — Orden de operaciones
+### B01-C09 — Orden de operaciones
 
 La pregunta es cómo ponerse de acuerdo en el significado de una expresión escrita. Sin una convención, la expresión ocho menos dos por tres al cuadrado podría leerse de varias maneras. El acuerdo general es resolver primero los paréntesis, después las potencias y raíces, luego multiplicaciones y divisiones de izquierda a derecha, y por último sumas y restas.
 
@@ -210,7 +210,7 @@ Un ejemplo breve: ocho menos dos por tres al cuadrado da menos diez, porque prim
 
 Lo que cuesta es el criterio de «izquierda a derecha» en las operaciones del mismo nivel y las divisiones seguidas de paréntesis. Una expresión como cuarenta y ocho entre dos por nueve más tres puede leerse mal con facilidad, y la clase insiste en escribirla de forma que no deje dudas. Reúne lo visto en las clases anteriores y es imprescindible para leer fórmulas más adelante.
 
-### B01-C19 — Estimación
+### B01-C10 — Estimación
 
 Responde a qué hacer antes de calcular para saber si una respuesta es razonable. Estimar no es adivinar: es redondear con criterio para obtener un orden de magnitud. La idea central es que una estimación acota el resultado y detecta errores gruesos, como una coma desplazada.
 
@@ -218,7 +218,7 @@ Un ejemplo breve: para multiplicar 48 por 52 se puede pensar en cincuenta por ci
 
 Cuesta porque da la sensación de ser «hacer trampa» frente al cálculo exacto. Es lo contrario: quien estima sabe qué esperar. Cierra el núcleo conceptual y es el puente hacia Cálculo mental y Redondeo y cifras significativas.
 
-### B01-C21 — Recta numérica y orden
+### B01-C11 — Recta numérica y orden
 
 La pregunta es cómo ordenar números de tipos distintos sin convertirlos todos a lo mismo. La recta numérica coloca cada número en un punto, y la regla es sencilla: a la derecha está lo mayor y a la izquierda lo menor. Con ella se comparan enteros, fracciones y decimales en una sola imagen, como la figura del mapa del bloque.
 
@@ -226,7 +226,7 @@ Un ejemplo breve: ¿qué es mayor, siete octavos o cinco sextos? En decimales so
 
 Lo que cuesta es ordenar negativos: menos cinco es menor que menos dos, aunque «cinco» sea más grande que «dos». Conecta con Enteros, Fracciones y Decimales, y prepara Signos y valor absoluto.
 
-### B01-C22 — Signos y valor absoluto
+### B01-C12 — Signos y valor absoluto
 
 Responde a la diferencia entre «dónde está» un número y «a qué distancia está del cero». El valor absoluto de un número es esa distancia, así que nunca es negativo. El valor absoluto de menos siete y el de siete son ambos siete. La idea central es que el signo da la dirección y el valor absoluto da el tamaño.
 
@@ -234,7 +234,7 @@ Un ejemplo breve: la diferencia entre las temperaturas de tres y menos diez grad
 
 Cuesta creer que el valor absoluto «quite el signo» sin más: el valor absoluto de una expresión como tres menos diez es siete, no tres menos diez con los signos cambiados. Conecta con Recta numérica y orden y con Enteros, y es la base de la idea de error absoluto, que aparece al estimar y redondear.
 
-### B01-C23 — Equivalencia de fracciones y simplificación
+### B01-C13 — Equivalencia de fracciones y simplificación
 
 La pregunta es cuándo dos fracciones distintas representan el mismo número y cómo escribirlo de la forma más compacta. Dos fracciones son equivalentes si al multiplicar en cruz dan lo mismo. Simplificar significa dividir numerador y denominador por un mismo factor hasta que no se pueda más, y se hace de golpe dividiendo por el máximo común divisor.
 
@@ -242,7 +242,7 @@ Un ejemplo breve: ciento ochenta y seis entre doscientos cincuenta y dos parece 
 
 Lo que cuesta es simplificar términos sueltos de una suma, como tachar un tres en numerador y denominador cuando no es factor común. Retoma el trabajo de Fracciones y el máximo común divisor de Enteros, y es la herramienta que mantiene limpias las probabilidades que se calculen después.
 
-### B01-C24 — Conversión de unidades
+### B01-C14 — Conversión de unidades
 
 Responde a cómo pasar una medida de una unidad a otra sin perder su significado. La idea central es que un factor de conversión es una razón igual a uno: mil metros son un kilómetro, de modo que multiplicar por una cosa o por la otra no cambia la cantidad, solo su ropaje.
 
@@ -250,7 +250,7 @@ Un ejemplo breve: noventa kilómetros por hora equivalen a veinticinco metros po
 
 Cuesta saber si hay que multiplicar o dividir, y es habitual invertir el factor. La pista es mirar si el resultado debería ser un número mayor o menor. Depende de Proporciones y de Razones, y lleva directamente a Tasas por unidad y escalas y a Notación científica.
 
-### B01-C25 — Porcentajes sucesivos y puntos porcentuales
+### B01-C15 — Porcentajes sucesivos y puntos porcentuales
 
 La pregunta es qué pasa cuando varios cambios porcentuales se encadenan, y cómo no confundir un cambio relativo con una diferencia entre porcentajes. La idea central es que los porcentajes no se suman: se multiplican los factores. Subir un veinte por ciento equivale a multiplicar por 1,2, y bajar un veinte por ciento equivale a multiplicar por 0,8.
 
@@ -258,7 +258,7 @@ Un ejemplo breve: una cantidad de cien que sube un veinte por ciento y luego baj
 
 Lo que cuesta es detectar las frases engañosas que mezclan ambas ideas. Es una clase pensada para leer con ojo crítico titulares y cifras. Parte de Porcentajes y de Decimales, y se encontrará de nuevo cuando se hable de riesgos relativos y absolutos.
 
-### B01-C26 — Notación científica
+### B01-C16 — Notación científica
 
 Responde a cómo escribir números muy grandes o muy pequeños sin perderse entre ceros. Un número en notación científica se escribe como un número entre uno y diez multiplicado por una potencia de diez. Es la aplicación directa de las potencias, y permite ver el orden de magnitud a simple vista.
 
@@ -266,7 +266,7 @@ Un ejemplo breve: 0,000045 se escribe como 4,5 por diez a la menos cinco. Multip
 
 Cuesta recordar el signo del exponente: mover la coma a la derecha produce exponente negativo. Conecta con Potencias, con Estimación y con Redondeo, porque la parte «entre uno y diez» es la que lleva las cifras significativas. Es útil en especial para entender probabilidades diminutas.
 
-### B01-C27 — Redondeo y cifras significativas
+### B01-C17 — Redondeo y cifras significativas
 
 La pregunta es cuántas cifras de un resultado merecen ser creídas y cómo recortar las demás sin engañar. Redondear es sustituir un número por otro cercano con menos cifras. Las cifras significativas son las que aportan información sobre la precisión de la medida. La idea central es que un resultado no puede ser más preciso que los datos con los que se calculó.
 
@@ -274,7 +274,7 @@ Un ejemplo breve: pi vale 3,14159 con cinco decimales, y con dos queda en 3,14. 
 
 Cuesta redondear en pasos intermedios, porque el error se acumula. La regla práctica es redondear solo al final. Se apoya en Decimales y Notación científica, y desemboca en Aritmética exacta frente a coma flotante.
 
-### B01-C28 — Cálculo mental y control de plausibilidad
+### B01-C18 — Cálculo mental y control de plausibilidad
 
 Responde a cómo hacer cuentas razonables sin papel y, más aún, cómo saber si un resultado tiene sentido. La idea central es que el cálculo mental no es una exhibición de rapidez, sino un conjunto de atajos basados en propiedades: descomponer, compensar, redondear y volver.
 
@@ -282,7 +282,7 @@ Un ejemplo breve: para calcular el quince por ciento de doscientos cuarenta se t
 
 Lo que cuesta es hacerse el hábito de preguntarse «¿tiene sentido?» antes de dar una respuesta por buena. Reúne casi cuanto se vio antes y consolida Estimación. Es el tipo de reflejo que más protege frente a errores de copia, de unidad o de decimal en un modelo.
 
-### B01-C29 — Tasas por unidad y escalas
+### B01-C19 — Tasas por unidad y escalas
 
 La pregunta es cómo comparar cosas de distinto tamaño. Una tasa por unidad divide una cantidad entre otra para obtener «cuánto por cada uno»: euros por kilo, kilómetros por litro, casos por cada mil personas. Una escala es una razón fija entre un dibujo y la realidad, como uno a cincuenta mil en un mapa.
 
@@ -290,7 +290,7 @@ Un ejemplo breve: si un envase de cuatro cientos gramos cuesta tres euros con se
 
 Cuesta elegir la unidad adecuada para la tasa, porque «por mil habitantes» o «por cien mil» cambia la lectura. Se apoya en Razones, Proporciones y Conversión de unidades, y es la antesala de los conceptos de frecuencia y de tasa que aparecerán en estadística.
 
-### B01-C30 — Aritmética exacta frente a coma flotante
+### B01-C20 — Aritmética exacta frente a coma flotante
 
 Responde a por qué un ordenador puede dar un resultado distinto del que obtienes a mano. Los ordenadores guardan la mayoría de los decimales en binario con un número limitado de cifras, y muchos decimales sencillos, como 0,1, no tienen una representación binaria exacta. La idea central es que la computación es aproximada salvo que se usen herramientas exactas.
 

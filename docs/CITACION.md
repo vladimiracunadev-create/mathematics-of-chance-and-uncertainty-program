@@ -45,7 +45,7 @@ GitHub genera la cita automática desde [`CITATION.cff`](../CITATION.cff) con **
 
 ## 🧩 Citar una clase
 
-Cita la clase por su identificador estable y la versión del programa: `B01-C05 «Decimales», Mathematics of Chance and Uncertainty Program v0.1.0`. Indica su estado (por ejemplo, «desarrollada; revisión independiente pendiente»): una clase sin revisión no debe presentarse como autoridad.
+Cita la clase por su identificador estable y la versión del programa: `B01-C03 «Decimales», Mathematics of Chance and Uncertainty Program v0.1.0`. Indica su estado (por ejemplo, «desarrollada; revisión independiente pendiente»): una clase sin revisión no debe presentarse como autoridad.
 
 ## 📚 Citar las fuentes del programa
 

@@ -118,29 +118,29 @@ La segunda figura muestra una red de flujo diminuta, con una fuente $s$, un dest
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
 | [B08-C01 — Vértices](B08-C01.md) | ✅ desarrollada | B06 |
-| [B08-C03 — Aristas](B08-C03.md) | ✅ desarrollada | B06 |
-| [B08-C05 — Caminos](B08-C05.md) | ✅ desarrollada | B06 |
-| [B08-C07 — Conectividad](B08-C07.md) | ✅ desarrollada | B06 |
-| [B08-C09 — Árboles](B08-C09.md) | ✅ desarrollada | B06 |
-| [B08-C11 — Grafos bipartitos](B08-C11.md) | ✅ desarrollada | B06 |
-| [B08-C13 — Coloreo](B08-C13.md) | ✅ desarrollada | B06 |
-| [B08-C15 — Flujos](B08-C15.md) | ✅ desarrollada | B06 |
-| [B08-C17 — Emparejamiento](B08-C17.md) | ✅ desarrollada | B06 |
-| [B08-C19 — Hipergrafos](B08-C19.md) | ✅ desarrollada | B06 |
-| [B08-C21 — Grafos dirigidos y ponderados](B08-C21.md) | ✅ desarrollada | B06 |
-| [B08-C22 — Matrices de adyacencia e incidencia](B08-C22.md) | ✅ desarrollada | B06 |
-| [B08-C23 — BFS y DFS](B08-C23.md) | ✅ desarrollada | B06 |
-| [B08-C24 — Distancias y caminos mínimos](B08-C24.md) | ✅ desarrollada | B06 |
-| [B08-C25 — Árboles generadores](B08-C25.md) | ✅ desarrollada | B06 |
-| [B08-C26 — DAG y orden topológico](B08-C26.md) | ✅ desarrollada | B06 |
-| [B08-C27 — Ciclos eulerianos y hamiltonianos](B08-C27.md) | ✅ desarrollada | B06 |
-| [B08-C28 — Componentes fuertemente conexas](B08-C28.md) | ✅ desarrollada | B06 |
-| [B08-C29 — Cortes y conectividad](B08-C29.md) | ✅ desarrollada | B06 |
-| [B08-C30 — Teorema flujo máximo corte mínimo](B08-C30.md) | ✅ desarrollada | B06 |
-| [B08-C31 — Teorema de Hall](B08-C31.md) | ✅ desarrollada | B06 |
-| [B08-C32 — Grafos aleatorios](B08-C32.md) | ✅ desarrollada | B06 |
-| [B08-C33 — Redes de dependencias curriculares](B08-C33.md) | ✅ desarrollada | B06 |
-| [B08-C34 — Complejidad de coloreo](B08-C34.md) | ✅ desarrollada | B06 |
+| [B08-C02 — Aristas](B08-C02.md) | ✅ desarrollada | B06 |
+| [B08-C03 — Caminos](B08-C03.md) | ✅ desarrollada | B06 |
+| [B08-C04 — Conectividad](B08-C04.md) | ✅ desarrollada | B06 |
+| [B08-C05 — Árboles](B08-C05.md) | ✅ desarrollada | B06 |
+| [B08-C06 — Grafos bipartitos](B08-C06.md) | ✅ desarrollada | B06 |
+| [B08-C07 — Coloreo](B08-C07.md) | ✅ desarrollada | B06 |
+| [B08-C08 — Flujos](B08-C08.md) | ✅ desarrollada | B06 |
+| [B08-C09 — Emparejamiento](B08-C09.md) | ✅ desarrollada | B06 |
+| [B08-C10 — Hipergrafos](B08-C10.md) | ✅ desarrollada | B06 |
+| [B08-C11 — Grafos dirigidos y ponderados](B08-C11.md) | ✅ desarrollada | B06 |
+| [B08-C12 — Matrices de adyacencia e incidencia](B08-C12.md) | ✅ desarrollada | B06 |
+| [B08-C13 — BFS y DFS](B08-C13.md) | ✅ desarrollada | B06 |
+| [B08-C14 — Distancias y caminos mínimos](B08-C14.md) | ✅ desarrollada | B06 |
+| [B08-C15 — Árboles generadores](B08-C15.md) | ✅ desarrollada | B06 |
+| [B08-C16 — DAG y orden topológico](B08-C16.md) | ✅ desarrollada | B06 |
+| [B08-C17 — Ciclos eulerianos y hamiltonianos](B08-C17.md) | ✅ desarrollada | B06 |
+| [B08-C18 — Componentes fuertemente conexas](B08-C18.md) | ✅ desarrollada | B06 |
+| [B08-C19 — Cortes y conectividad](B08-C19.md) | ✅ desarrollada | B06 |
+| [B08-C20 — Teorema flujo máximo corte mínimo](B08-C20.md) | ✅ desarrollada | B06 |
+| [B08-C21 — Teorema de Hall](B08-C21.md) | ✅ desarrollada | B06 |
+| [B08-C22 — Grafos aleatorios](B08-C22.md) | ✅ desarrollada | B06 |
+| [B08-C23 — Redes de dependencias curriculares](B08-C23.md) | ✅ desarrollada | B06 |
+| [B08-C24 — Complejidad de coloreo](B08-C24.md) | ✅ desarrollada | B06 |
 <!-- clases:fin -->
 
 ## Clase por clase
@@ -153,139 +153,139 @@ La pregunta de esta clase es qué cosas de un problema conviene tratar como punt
 
 Un ejemplo breve: en un grupo de cinco amigos, cada uno es un vértice. El grado de un vértice es el número de aristas que lo tocan. La clase presenta el grado, los vértices aislados y el lema del apretón de manos, según el cual la suma de todos los grados es el doble del número de aristas. Lo que suele costar es aceptar que el dibujo no importa: lo único que cuenta es quién está unido con quién. Conecta con Aristas, que completa la definición, y con Matrices, donde los vértices pasan a ser filas y columnas.
 
-### B08-C03 — Aristas
+### B08-C02 — Aristas
 
 Aquí se responde a cómo se representa que dos cosas están relacionadas. Una arista une un par de vértices. La idea central es distinguir los tipos: arista simple, bucle que une un vértice consigo mismo, aristas paralelas que repiten el mismo par y aristas con dirección o con peso, que se retoman más adelante. En el grafo simple no hay bucles ni paralelas, y por eso todo se reduce a un conjunto de pares.
 
 Un ejemplo breve: con cuatro vértices, el máximo de aristas posible en un grafo simple es seis, porque hay seis pares distintos. En general con $n$ vértices hay $n(n-1)/2$ pares. Cuesta distinguir entre «grafo con pocas aristas», que se llama disperso, y «grafo con muchas», que se llama denso, porque la frontera depende del uso. Esta clase conecta con Vértices, con Caminos, que son sucesiones de aristas, y con la relación simétrica estudiada en B06.
 
-### B08-C05 — Caminos
+### B08-C03 — Caminos
 
 La pregunta es cómo se viaja por una red. Un camino es una sucesión de vértices en la que cada par consecutivo está unido por una arista. La idea central es separar tres nociones parecidas: el recorrido, que puede repetir todo; el camino propiamente dicho, que no repite vértices; y el ciclo, que vuelve al punto de partida. La longitud de un camino es el número de aristas que usa.
 
 Un ejemplo breve: en un grafo con vértices A, B, C y D unidos en fila, el camino de A a D tiene longitud tres. Si además se añade la arista entre A y D, aparece un ciclo de longitud cuatro. Lo que suele costar es la terminología, porque distintos textos usan «camino», «paseo» y «recorrido» con significados cambiados. Conviene fijar la definición al empezar. Conecta con Conectividad, que pregunta si siempre existe un camino, y con Distancias, que busca el más corto.
 
-### B08-C07 — Conectividad
+### B08-C04 — Conectividad
 
 Esta clase responde a si todos los vértices de una red pueden alcanzarse entre sí. Un grafo es conexo si entre cualquier par de vértices hay un camino. Si no lo es, se parte en componentes conexas, que son los trozos máximos que sí están conectados. La idea central es que cada grafo se descompone de forma única en componentes.
 
 Un ejemplo breve: una red de ocho ciudades puede estar en realidad formada por dos islas de cuatro, sin ninguna ruta entre ellas. Contar componentes es el primer diagnóstico que se hace a una red. La clase presenta también los puentes, aristas cuya eliminación rompe la conexión, y los vértices de corte. Lo que cuesta es pasar de «lo veo en el dibujo» a «lo demuestro»: aquí aparece la necesidad de un recorrido sistemático. Conecta con BFS y DFS, que calculan las componentes, y con Cortes y conectividad.
 
-### B08-C09 — Árboles
+### B08-C05 — Árboles
 
 La pregunta es cuál es la red conexa más económica. Un árbol es un grafo conexo sin ciclos. La idea central es que esas dos condiciones se refuerzan: un árbol con $n$ vértices tiene exactamente $n-1$ aristas, entre dos vértices cualesquiera hay un único camino, y quitar cualquier arista lo desconecta. Hay varias formas equivalentes de decir lo mismo y la clase enseña a pasar de una a otra.
 
 Un ejemplo breve: unir cinco pueblos con el menor número de carreteras exige cuatro carreteras y ningún circuito. Cuesta reconocer que «sin ciclos» y «conexo» no se pueden relajar a la vez. Un grafo sin ciclos pero desconectado se llama bosque. Los árboles son la base de muchas estructuras de datos y de la jerarquía de carpetas de un ordenador. Conectan con Árboles generadores, con DFS y con la numeración de árboles etiquetados que se verá en el conteo.
 
-### B08-C11 — Grafos bipartitos
+### B08-C06 — Grafos bipartitos
 
 Esta clase responde a cuándo se pueden repartir los vértices en dos equipos de modo que toda arista una un equipo con el otro. Un grafo así se llama bipartito. La idea central es que modela relaciones entre dos clases distintas de objetos: alumnos y asignaturas, trabajadores y tareas, compradores y vendedores. Nadie se une con alguien de su propio equipo.
 
 Un ejemplo breve: el grafo de un tablero de ajedrez, donde dos casillas contiguas se unen, es bipartito porque se pueden separar en blancas y negras. Hay un criterio muy limpio: un grafo es bipartito exactamente cuando no tiene ciclos de longitud impar. Lo que suele costar es la dirección «no tiene ciclos impares, luego es bipartito», que se demuestra coloreando con dos colores durante un recorrido. Conecta con Coloreo, pues un bipartito es un grafo de dos colores, y con Emparejamiento y el teorema de Hall.
 
-### B08-C13 — Coloreo
+### B08-C07 — Coloreo
 
 La pregunta es cuántos colores hacen falta para pintar los vértices de un grafo sin que dos vecinos tengan el mismo color. El menor número posible se llama número cromático. La idea central es que el coloreo sirve para representar conflictos: cada color es un horario, una frecuencia o una sala, y cada arista dice «estos dos no pueden coincidir».
 
 Un ejemplo breve: un ciclo de cinco vértices necesita tres colores, y un grafo completo de cuatro vértices necesita cuatro, porque todos son vecinos de todos. La clase presenta el método voraz, que pinta cada vértice con el primer color libre, y muestra que el resultado depende del orden en que se visiten los vértices. Lo que cuesta es entender que un coloreo bueno no se encuentra siempre con una receta simple. Conecta con Grafos bipartitos, con Complejidad de coloreo y con las redes de horarios.
 
-### B08-C15 — Flujos
+### B08-C08 — Flujos
 
 Esta clase responde a cuánto se puede enviar por una red cuando cada conexión tiene una capacidad limitada. Una red de flujo tiene una fuente, un sumidero y arcos con capacidad. Un flujo asigna a cada arco una cantidad que no supera su capacidad y que se conserva en los vértices intermedios: lo que entra es igual a lo que sale.
 
 Un ejemplo breve: en una red de tuberías con cuatro tramos, el cuello de botella limita el caudal total aunque otros tramos sean muy anchos. La idea central es el camino de aumento, que es un camino por el que todavía se puede empujar algo más. Lo que suele costar es la regla de conservación, que se olvida con facilidad, y el uso de arcos inversos para deshacer un envío. Conecta con Cortes, con el teorema de flujo máximo y corte mínimo y con Emparejamiento, que se resuelve como un flujo.
 
-### B08-C17 — Emparejamiento
+### B08-C09 — Emparejamiento
 
 La pregunta es cómo formar parejas, sin repetir a nadie, usando solo las relaciones permitidas. Un emparejamiento es un conjunto de aristas que no comparten vértices. La idea central es buscar uno de tamaño máximo, y en el caso de un grafo bipartito, uno que cubra a todo un lado: por ejemplo, que a cada trabajador le toque una tarea distinta.
 
 Un ejemplo breve: tres personas y tres tareas, donde cada persona acepta solo algunas tareas. Hay que decidir si existe un reparto completo. La clase introduce los caminos alternantes, que sirven para mejorar un emparejamiento paso a paso. Lo que cuesta es distinguir un emparejamiento «que no se puede ampliar» de uno «de tamaño máximo», porque no son lo mismo. Conecta con Grafos bipartitos, con Flujos y con el teorema de Hall, que da la condición exacta.
 
-### B08-C19 — Hipergrafos
+### B08-C10 — Hipergrafos
 
 Esta clase responde a qué hacer cuando una relación une a más de dos objetos a la vez. Un hipergrafo tiene vértices e hiperaristas, y cada hiperarista es un subconjunto de vértices de cualquier tamaño. La idea central es que el grafo ordinario es el caso en que todas las hiperaristas tienen tamaño dos.
 
 Un ejemplo breve: un comité formado por tres personas es una sola hiperarista de tamaño tres. Si se dibujara como un triángulo de aristas ordinarias, se perdería la información de que los tres actúan juntos. Los hipergrafos sirven para modelar equipos, reacciones químicas con varios reactivos y bases de datos con relaciones de varios campos. Lo que suele costar es el dibujo, que se vuelve confuso, y que muchas definiciones del grafo ordinario necesitan reescribirse. Conecta con Aristas, con Matrices de incidencia y con la teoría de conjuntos de B06.
 
-### B08-C21 — Grafos dirigidos y ponderados
+### B08-C11 — Grafos dirigidos y ponderados
 
 La pregunta es qué cambia cuando las conexiones tienen sentido o tienen coste. En un grafo dirigido cada arista, llamada arco, va de un vértice a otro y no al revés. En uno ponderado cada arista lleva un número, el peso, que puede ser una distancia, un tiempo o una capacidad. La idea central es que los dos añadidos son independientes y pueden combinarse.
 
 Un ejemplo breve: una calle de un solo sentido es un arco; si además se anota que mide ochocientos metros, el arco es ponderado. En un grafo dirigido hay que separar el grado de entrada del de salida. Lo que cuesta es que casi todas las definiciones anteriores se bifurcan: ya no hay un solo concepto de conexo. Conecta con Caminos mínimos, con DAG, con Componentes fuertemente conexas y con Flujos.
 
-### B08-C22 — Matrices de adyacencia e incidencia
+### B08-C12 — Matrices de adyacencia e incidencia
 
 Aquí se estudia cómo guardar un grafo en forma de tabla de números. La matriz de adyacencia tiene una fila y una columna por vértice y un uno donde hay arista. La matriz de incidencia tiene una fila por vértice y una columna por arista. La idea central es que el álgebra de matrices responde preguntas de grafos: la potencia $k$ de la matriz de adyacencia cuenta los recorridos de longitud $k$ entre cada par de vértices.
 
 Un ejemplo breve: la entrada de la matriz al cuadrado entre dos vértices dice por cuántos vecinos comunes se puede pasar. Lo que suele costar es decidir entre matriz y lista de vecinos: la matriz es cómoda pero gasta memoria cuando hay pocas aristas. La clase compara ambas representaciones. Conecta con el álgebra lineal de B04, con Hipergrafos y con BFS y DFS, que se programan sobre una lista de vecinos.
 
-### B08-C23 — BFS y DFS
+### B08-C13 — BFS y DFS
 
 La pregunta es cómo visitar todos los vértices alcanzables de forma ordenada. El recorrido en anchura, BFS, explora por capas: primero los vecinos del origen, luego los vecinos de esos vecinos. Se implementa con una cola. El recorrido en profundidad, DFS, se aventura todo lo que puede por un camino y retrocede al quedarse sin salida. Se implementa con una pila o con recursión.
 
 Un ejemplo breve: en BFS desde un vértice, la capa a la que llega cada vértice es su distancia en número de aristas. En DFS, el orden de entrada y salida de cada vértice revela ciclos y estructura. Lo que suele costar es recordar por qué una cola da capas y una pila da profundidad, y no mezclarlas. Conecta con Conectividad, Distancias, DAG y Componentes fuertemente conexas, que se apoyan en uno u otro.
 
-### B08-C24 — Distancias y caminos mínimos
+### B08-C14 — Distancias y caminos mínimos
 
 La pregunta es cuál es el camino más barato entre dos vértices. Con aristas sin peso basta BFS. Con pesos no negativos se usa el algoritmo de Dijkstra, que va fijando los vértices por orden de cercanía. Con pesos negativos aparece Bellman-Ford, más lento pero más general. La idea central es la propiedad de optimalidad: un trozo de un camino mínimo es también un camino mínimo.
 
 Un ejemplo breve: ir de una casa a una escuela por la ruta más corta no siempre es la de menos manzanas si algunas calles tienen más tráfico. Lo que cuesta es entender por qué Dijkstra falla con pesos negativos, pues su razonamiento supone que añadir una arista nunca acorta el trayecto. Conecta con BFS y DFS, con Grafos dirigidos y ponderados y con Árboles generadores, con los que se confunde a menudo.
 
-### B08-C25 — Árboles generadores
+### B08-C15 — Árboles generadores
 
 Esta clase responde a cómo conectar todos los vértices con el menor coste total. Un árbol generador de un grafo conexo es un subgrafo que contiene todos los vértices, es conexo y no tiene ciclos. Si el grafo es ponderado, interesa el de peso mínimo. Los algoritmos de Kruskal y de Prim lo construyen de forma voraz, y la propiedad del corte explica por qué funcionan.
 
 Un ejemplo breve: unir seis pueblos con cables de coste distinto exige cinco tramos, y elegirlos bien ahorra dinero. Lo que suele costar es confundirlo con el camino mínimo. El árbol generador mínimo minimiza el coste de toda la red, mientras que el camino mínimo minimiza el trayecto entre dos vértices concretos, y los resultados pueden diferir. Conecta con Árboles, con Distancias y con Cortes.
 
-### B08-C26 — DAG y orden topológico
+### B08-C16 — DAG y orden topológico
 
 La pregunta es cómo ordenar tareas que dependen unas de otras. Un DAG es un grafo dirigido sin ciclos. Un orden topológico lista los vértices de modo que cada arco apunte hacia delante. La idea central es que existe tal orden si y solo si no hay ciclos: si A espera a B y B espera a A, ninguna tarea puede empezar.
 
 Un ejemplo breve: para hacer un pastel hay que mezclar antes de hornear y hornear antes de decorar, y el orden es único; si dos pasos son independientes, hay varios órdenes válidos. El algoritmo de Kahn quita repetidamente vértices sin entradas. Lo que cuesta es aceptar que el orden no es único. Conecta con DFS, con Redes de dependencias curriculares y con los órdenes parciales de B06.
 
-### B08-C27 — Ciclos eulerianos y hamiltonianos
+### B08-C17 — Ciclos eulerianos y hamiltonianos
 
 Esta clase responde a si se puede recorrer una red pasando una sola vez por cada arista o una sola vez por cada vértice. Un ciclo euleriano usa cada arista exactamente una vez. Un ciclo hamiltoniano visita cada vértice exactamente una vez. La idea central es que el primero tiene una caracterización limpia y el segundo no.
 
 Un ejemplo breve: un grafo conexo tiene ciclo euleriano si y solo si todos sus vértices tienen grado par. Eso se comprueba contando, sin buscar nada. Para el hamiltoniano no se conoce un criterio simple y el problema es difícil. La historia de los puentes de Königsberg es el punto de partida clásico. Lo que cuesta es no confundir ambos conceptos, porque sus nombres suenan parecido. Conecta con Caminos, con Conectividad y con Complejidad de coloreo, por la dificultad computacional.
 
-### B08-C28 — Componentes fuertemente conexas
+### B08-C18 — Componentes fuertemente conexas
 
 La pregunta es qué partes de una red dirigida son mutuamente alcanzables. Dos vértices están en la misma componente fuertemente conexa si hay camino de uno al otro y también al revés. La idea central es que, si se contrae cada componente a un solo punto, el resultado es un DAG. Así, cualquier red dirigida es un DAG de bloques cíclicos.
 
 Un ejemplo breve: en un conjunto de páginas web con enlaces, las que se enlazan en círculo forman una componente, y entre componentes el recorrido va en un solo sentido. Los algoritmos de Kosaraju y de Tarjan la calculan con dos recorridos DFS o con uno ingenioso. Lo que cuesta es la lógica de los tiempos de salida del DFS. Conecta con DAG, con BFS y DFS y con Conectividad en el caso no dirigido.
 
-### B08-C29 — Cortes y conectividad
+### B08-C19 — Cortes y conectividad
 
 Esta clase responde a cuánto cuesta romper una red. Un corte es un conjunto de aristas o de vértices cuya eliminación desconecta el grafo. La conectividad es el menor número de elementos que hay que quitar para lograrlo. La idea central es medir la robustez: una red con conectividad dos soporta la caída de una conexión.
 
 Un ejemplo breve: en un anillo de seis nodos hay que quitar dos aristas para dividirlo; con una sola, sigue conexo. En un árbol, cualquier arista es un puente. Lo que cuesta es distinguir corte de aristas y corte de vértices, pues no coinciden. Conecta con Conectividad, con Flujos y con el teorema de flujo máximo y corte mínimo, que mide cortes con capacidades. También conecta con el teorema de Menger, que cuenta caminos disjuntos.
 
-### B08-C30 — Teorema flujo máximo corte mínimo
+### B08-C20 — Teorema flujo máximo corte mínimo
 
 La pregunta es cómo saber que un flujo ya no se puede mejorar. El teorema dice que el valor del flujo máximo es igual a la capacidad del corte mínimo. La idea central es una dualidad: un lado construye un flujo, el otro un corte, y cuando coinciden, ambos son óptimos y cada uno sirve de certificado del otro.
 
 Un ejemplo breve: en la red del diagrama del bloque, se logran quince unidades de flujo y existe un corte de capacidad quince; por tanto no hay nada mejor. El método de Ford-Fulkerson busca caminos de aumento hasta que no quedan, y el corte aparece al final como el conjunto de vértices alcanzables desde la fuente. Lo que cuesta es la noción de arco residual. Conecta con Flujos, Cortes y el teorema de Hall, que se deduce de él.
 
-### B08-C31 — Teorema de Hall
+### B08-C21 — Teorema de Hall
 
 Esta clase responde a cuándo todos los elementos de un lado de un grafo bipartito pueden emparejarse. El teorema de Hall dice que es posible exactamente cuando todo subconjunto de ese lado tiene al menos tantos vecinos como elementos. Es una condición necesaria que resulta ser también suficiente.
 
 Un ejemplo breve: si tres personas solo aceptan dos tareas entre todas, ese trío tiene dos vecinos y no puede emparejarse por completo. Para refutar basta señalar un subconjunto que viole la condición, y eso es un certificado de imposibilidad. Lo que cuesta es la demostración de la suficiencia, que usa inducción o caminos alternantes. Conecta con Emparejamiento, con Grafos bipartitos y con Flujos, porque admite una prueba por flujo máximo y corte mínimo.
 
-### B08-C32 — Grafos aleatorios
+### B08-C22 — Grafos aleatorios
 
 La pregunta es cómo es un grafo típico cuando las aristas aparecen por azar. En el modelo clásico de Erdős y Rényi, con $n$ vértices, cada una de las $n(n-1)/2$ aristas posibles se incluye con probabilidad $p$, de forma independiente. La idea central es que propiedades globales, como estar conectado, cambian de manera brusca al subir $p$.
 
 Un ejemplo breve: con diez vértices y $p = 0{,}3$, el número esperado de aristas es 13,5 y el grado esperado de cada vértice es 2,7. La clase une grafos con probabilidad y con simulación. Lo que cuesta es distinguir «esperado» de «típico» y no suponer que cada muestra se parece a la media. Conecta con Conectividad, con Caminos y con la probabilidad de B16 y las distribuciones que vendrán después.
 
-### B08-C33 — Redes de dependencias curriculares
+### B08-C23 — Redes de dependencias curriculares
 
 Esta clase responde a cómo usar un grafo para organizar un plan de estudios. Cada asignatura es un vértice y cada prerrequisito, un arco que va del requisito a la asignatura que lo necesita. La idea central es que un currículo coherente es un DAG: si hubiera un ciclo, nadie podría empezar.
 
 Un ejemplo breve: este mismo programa tiene bloques con prerrequisitos, y B08 depende de B06. Un orden topológico de la red da un recorrido posible; la longitud del camino más largo indica cuántos periodos mínimos hacen falta. La clase propone detectar ciclos, calcular rutas críticas y encontrar bloques que desbloquean muchos otros. Lo que cuesta es tratar un caso real con honestidad: la red solo describe lo que está declarado. Conecta con DAG, BFS y DFS y Caminos mínimos.
 
-### B08-C34 — Complejidad de coloreo
+### B08-C24 — Complejidad de coloreo
 
 La pregunta final es por qué colorear es difícil y qué se hace entonces. Decidir si un grafo se puede colorear con dos colores es fácil, porque equivale a ser bipartito. Con tres colores o más, el problema es NP-completo: no se conoce un algoritmo rápido para todos los grafos y, si existiera, resolvería muchos otros problemas difíciles a la vez.
 

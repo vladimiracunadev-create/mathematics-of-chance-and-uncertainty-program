@@ -72,7 +72,7 @@ Orden recomendado tras tocar documentos: `build_docs` → `build_catalogs` → `
 ## 📏 Convenciones
 
 - Python 3.10+, solo biblioteca estándar en el núcleo; semillas explícitas.
-- Identificadores estables (`B01-C05`); lo antiguo se redirige en `aliases.json`.
+- Identificadores estables (`B01-C03`); lo antiguo se redirige en `aliases.json`.
 - Una versión: `VERSION`, `package.json`, `pyproject.toml` y `CITATION.cff` deben coincidir (hay una prueba).
 - SVG: `viewBox`, `<title>`, `<desc>`, sin scripts, sin eventos, sin enlaces externos.
 - Mensajes de commit convencionales (`feat:`, `fix:`, `docs:`, `test:`, `chore:`).

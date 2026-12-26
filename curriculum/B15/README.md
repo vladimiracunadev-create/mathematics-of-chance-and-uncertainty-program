@@ -109,29 +109,29 @@ Observa también lo que el dibujo no muestra. Hay 27 tríos posibles de niveles 
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
 | [B15-C01 — Covering arrays](B15-C01.md) | 📝 ficha (por desarrollar) | B13 |
-| [B15-C03 — Pairwise](B15-C03.md) | 📝 ficha (por desarrollar) | B13 |
-| [B15-C05 — Interacciones t-way](B15-C05.md) | 📝 ficha (por desarrollar) | B13 |
-| [B15-C07 — Restricciones](B15-C07.md) | 📝 ficha (por desarrollar) | B13 |
-| [B15-C09 — Particiones de equivalencia](B15-C09.md) | 📝 ficha (por desarrollar) | B13 |
-| [B15-C11 — Casos límite](B15-C11.md) | 📝 ficha (por desarrollar) | B13 |
-| [B15-C13 — Cobertura medible](B15-C13.md) | 📝 ficha (por desarrollar) | B13 |
-| [B15-C15 — Regresión](B15-C15.md) | 📝 ficha (por desarrollar) | B13 |
-| [B15-C17 — Fallos múltiples](B15-C17.md) | 📝 ficha (por desarrollar) | B13 |
-| [B15-C19 — Métricas de calidad](B15-C19.md) | 📝 ficha (por desarrollar) | B13 |
-| [B15-C21 — Modelo de factores y niveles](B15-C21.md) | 📝 ficha (por desarrollar) | B13 |
-| [B15-C22 — Cobertura de pares frente a cobertura exhaustiva](B15-C22.md) | 📝 ficha (por desarrollar) | B13 |
-| [B15-C23 — Covering arrays mixtos](B15-C23.md) | 📝 ficha (por desarrollar) | B13 |
-| [B15-C24 — Restricciones lógicas de configuraciones](B15-C24.md) | 📝 ficha (por desarrollar) | B13 |
-| [B15-C25 — Generación incremental de casos](B15-C25.md) | 📝 ficha (por desarrollar) | B13 |
-| [B15-C26 — Interacciones de fuerza variable](B15-C26.md) | 📝 ficha (por desarrollar) | B13 |
-| [B15-C27 — Casos negativos e inválidos](B15-C27.md) | 📝 ficha (por desarrollar) | B13 |
-| [B15-C28 — Combinación con pruebas basadas en propiedades](B15-C28.md) | 📝 ficha (por desarrollar) | B13 |
-| [B15-C29 — Mutación de software](B15-C29.md) | 📝 ficha (por desarrollar) | B13 |
-| [B15-C30 — Cobertura de requisitos y trazabilidad](B15-C30.md) | 📝 ficha (por desarrollar) | B13 |
-| [B15-C31 — Diseño de experimentos frente a testing](B15-C31.md) | 📝 ficha (por desarrollar) | B13 |
-| [B15-C32 — Reporte de defectos y reproducibilidad](B15-C32.md) | 📝 ficha (por desarrollar) | B13 |
-| [B15-C33 — Costes de CI](B15-C33.md) | 📝 ficha (por desarrollar) | B13 |
-| [B15-C34 — Auditoría de cobertura NIST ACTS](B15-C34.md) | 📝 ficha (por desarrollar) | B13 |
+| [B15-C02 — Pairwise](B15-C02.md) | 📝 ficha (por desarrollar) | B13 |
+| [B15-C03 — Interacciones t-way](B15-C03.md) | 📝 ficha (por desarrollar) | B13 |
+| [B15-C04 — Restricciones](B15-C04.md) | 📝 ficha (por desarrollar) | B13 |
+| [B15-C05 — Particiones de equivalencia](B15-C05.md) | 📝 ficha (por desarrollar) | B13 |
+| [B15-C06 — Casos límite](B15-C06.md) | 📝 ficha (por desarrollar) | B13 |
+| [B15-C07 — Cobertura medible](B15-C07.md) | 📝 ficha (por desarrollar) | B13 |
+| [B15-C08 — Regresión](B15-C08.md) | 📝 ficha (por desarrollar) | B13 |
+| [B15-C09 — Fallos múltiples](B15-C09.md) | 📝 ficha (por desarrollar) | B13 |
+| [B15-C10 — Métricas de calidad](B15-C10.md) | 📝 ficha (por desarrollar) | B13 |
+| [B15-C11 — Modelo de factores y niveles](B15-C11.md) | 📝 ficha (por desarrollar) | B13 |
+| [B15-C12 — Cobertura de pares frente a cobertura exhaustiva](B15-C12.md) | 📝 ficha (por desarrollar) | B13 |
+| [B15-C13 — Covering arrays mixtos](B15-C13.md) | 📝 ficha (por desarrollar) | B13 |
+| [B15-C14 — Restricciones lógicas de configuraciones](B15-C14.md) | 📝 ficha (por desarrollar) | B13 |
+| [B15-C15 — Generación incremental de casos](B15-C15.md) | 📝 ficha (por desarrollar) | B13 |
+| [B15-C16 — Interacciones de fuerza variable](B15-C16.md) | 📝 ficha (por desarrollar) | B13 |
+| [B15-C17 — Casos negativos e inválidos](B15-C17.md) | 📝 ficha (por desarrollar) | B13 |
+| [B15-C18 — Combinación con pruebas basadas en propiedades](B15-C18.md) | 📝 ficha (por desarrollar) | B13 |
+| [B15-C19 — Mutación de software](B15-C19.md) | 📝 ficha (por desarrollar) | B13 |
+| [B15-C20 — Cobertura de requisitos y trazabilidad](B15-C20.md) | 📝 ficha (por desarrollar) | B13 |
+| [B15-C21 — Diseño de experimentos frente a testing](B15-C21.md) | 📝 ficha (por desarrollar) | B13 |
+| [B15-C22 — Reporte de defectos y reproducibilidad](B15-C22.md) | 📝 ficha (por desarrollar) | B13 |
+| [B15-C23 — Costes de CI](B15-C23.md) | 📝 ficha (por desarrollar) | B13 |
+| [B15-C24 — Auditoría de cobertura NIST ACTS](B15-C24.md) | 📝 ficha (por desarrollar) | B13 |
 <!-- clases:fin -->
 
 ## Clase por clase
@@ -144,139 +144,139 @@ La pregunta es cuál es la tabla más pequeña de pruebas que cubre todas las co
 
 Un ejemplo breve: tres factores de tres niveles caben en nueve filas que cubren todos los pares, frente a las 27 combinaciones completas. La clase define el arreglo, cuenta cuántas combinaciones hay que cubrir y explica por qué hay una cota inferior para las filas. Lo que más cuesta es distinguir un arreglo ortogonal, donde cada combinación aparece exactamente el mismo número de veces, de un arreglo de cobertura, donde basta con que aparezca una vez. Conecta con B13, de donde viene la definición, y con Pairwise, su caso más usado.
 
-### B15-C03 — Pairwise
+### B15-C02 — Pairwise
 
 Aquí se responde cuántas pruebas hacen falta si solo exigimos que cada pareja de niveles de dos factores distintos se pruebe junta al menos una vez. Es el covering array de fuerza dos. La idea central es una apuesta de ingeniería: muchos fallos de configuración dependen de uno o dos factores, así que cubrir todos los pares atrapa una parte grande de ellos con muy pocas pruebas.
 
 Un ejemplo: con 13 factores de tres niveles hay 1.594.323 combinaciones completas, pero hay solo 702 pares que cubrir y unas pocas decenas de pruebas bastan para lograrlo. La clase enseña a contar los pares, a generar un conjunto con un algoritmo voraz y a comprobar la cobertura. Cuesta aceptar que «todos los pares» no es «todo». Conecta con Interacciones t-way, que generaliza la idea, y con Cobertura de pares frente a cobertura exhaustiva, que la pone a prueba.
 
-### B15-C05 — Interacciones t-way
+### B15-C03 — Interacciones t-way
 
 La pregunta es qué pasa cuando el fallo necesita tres, cuatro o más factores a la vez. Una interacción t-way es una combinación de valores de t factores. La idea central es que el número de interacciones crece rápido con t, y el número de pruebas también, aunque mucho más despacio que la tabla completa.
 
 Un ejemplo: con 10 factores binarios hay 180 pares de valores por cubrir, 960 tríos y 3.360 cuartetos. La clase compara esos conteos con los tamaños de arreglo que se obtienen en la práctica y discute hasta qué fuerza compensa subir. Lo que cuesta es el cálculo de las cantidades, que mezcla combinaciones y potencias. Conecta con Pairwise, su caso particular, con Fallos múltiples, donde se discute cuántos factores intervienen de verdad en un defecto, y con Interacciones de fuerza variable.
 
-### B15-C07 — Restricciones
+### B15-C04 — Restricciones
 
 Esta clase responde qué hacer cuando algunas combinaciones no pueden existir. No se puede probar un navegador de escritorio en un teléfono, ni un pago con tarjeta caducada que a la vez esté vigente. Una restricción es una regla que prohíbe ciertas combinaciones de niveles.
 
 La idea central es que los arreglos clásicos suponen libertad total, y la realidad no la ofrece. Si se genera el arreglo sin mirar las reglas, salen pruebas imposibles. Un ejemplo breve: con sistema, navegador, dispositivo y red, si un sistema concreto solo funciona en móvil, se pierde un par que nunca podrá cubrirse, y el objetivo cambia a «cubrir todos los pares que sí son posibles». Cuesta porque una restricción mal escrita puede dejar la tabla sin solución. Conecta con Restricciones lógicas de configuraciones y con Generación incremental de casos.
 
-### B15-C09 — Particiones de equivalencia
+### B15-C05 — Particiones de equivalencia
 
 La pregunta es cómo elegir los niveles de un factor cuando el factor tiene muchísimos valores posibles, como una edad, un importe o un texto. Una partición de equivalencia agrupa los valores que el programa trata igual. Si dos valores caen en el mismo grupo, se espera que se comporten igual, y basta con probar uno de cada grupo.
 
 Un ejemplo: para una edad de alta entre 18 y 65 años hay tres grupos, menores de 18, entre 18 y 65, y mayores de 65. Con tres pruebas bien elegidas se cubren las tres conductas, en lugar de las decenas de edades. Lo que cuesta es decidir los grupos, porque dependen de lo que el programa realmente haga y no solo de lo que diga la especificación. Conecta con Casos límite, que refina la elección, y con Modelo de factores y niveles, donde las particiones se vuelven los niveles de un factor.
 
-### B15-C11 — Casos límite
+### B15-C06 — Casos límite
 
 Esta clase pregunta dónde se esconden los errores dentro de una partición. La respuesta práctica es en los bordes. Un caso límite es un valor situado justo en la frontera entre dos particiones, o justo a su lado. Los errores de «uno de más» y de comparaciones con menor o con menor-o-igual son tan comunes que merecen una técnica propia.
 
 Un ejemplo: para una edad válida entre 18 y 65 se prueban 17, 18, 65 y 66. Hay 48 edades válidas, de 18 a 65 ambas incluidas, y esos cuatro valores revelan si la frontera está bien puesta. Lo que cuesta es identificar las fronteras en entradas que no son números, como fechas o textos. Conecta con Particiones de equivalencia, que le da los bordes, y con Casos negativos e inválidos, porque los valores fuera de rango son casos límite del lado inválido.
 
-### B15-C13 — Cobertura medible
+### B15-C07 — Cobertura medible
 
 Aquí se responde cómo saber cuánto se ha probado. La cobertura medible convierte «creo que probamos bastante» en una cifra: la proporción de combinaciones requeridas que las pruebas realmente contienen. Si hay 27 pares por cubrir y las pruebas cubren 21, la cobertura de pares es 21/27, alrededor de 78 por ciento.
 
 La idea central es que medir exige primero definir qué se cuenta. No es lo mismo cobertura de pares de configuración que cobertura de líneas de código, y una cifra alta en una no dice nada de la otra. Lo que cuesta es resistir la tentación de perseguir el número en sí. Conecta con Métricas de calidad, que discute qué cifras importan, y con Auditoría de cobertura NIST ACTS, donde se usa una herramienta para calcular estas proporciones.
 
-### B15-C15 — Regresión
+### B15-C08 — Regresión
 
 La pregunta es qué hacer con las pruebas cuando el programa cambia. Una prueba de regresión comprueba que lo que antes funcionaba sigue funcionando después de una modificación. El peligro es que el conjunto de pruebas crezca hasta tardar horas, y entonces nadie lo ejecuta con frecuencia.
 
 La idea central es seleccionar y ordenar: ejecutar primero las pruebas que más probablemente detecten un problema de este cambio. Un ejemplo breve: si el cambio toca solo el módulo de pagos, tiene sentido volver a cubrir todos los pares de los factores de ese módulo y ejecutar una muestra del resto. Lo que cuesta es justificar lo que se omite. Conecta con Generación incremental de casos, que añade pruebas sin rehacer todo, y con Costes de CI, donde se mide lo que cuesta cada ejecución.
 
-### B15-C17 — Fallos múltiples
+### B15-C09 — Fallos múltiples
 
 Esta clase responde si un defecto basta con un factor, con dos o con muchos. Un fallo múltiple es el que solo se manifiesta cuando varios factores toman valores concretos a la vez. La clase estudia la idea de que la mayor parte de los defectos observados dependen de pocos factores, y discute con cuidado la evidencia y sus límites.
 
 Un ejemplo: un fallo que aparece solo con el sistema A, el navegador B y la red C es un fallo de tres factores. Un arreglo de fuerza dos podría no contener nunca ese trío. Lo que cuesta es que no se conoce de antemano qué fuerza hace falta. Conecta con Interacciones t-way, con Interacciones de fuerza variable y con Reporte de defectos y reproducibilidad, porque localizar qué combinación causó el fallo es parte del trabajo.
 
-### B15-C19 — Métricas de calidad
+### B15-C10 — Métricas de calidad
 
 La pregunta es cómo juzgar si un conjunto de pruebas es bueno. Una métrica de calidad es una cifra que resume alguna propiedad útil: tamaño del conjunto, proporción de combinaciones cubiertas, redundancia, tiempo de ejecución o defectos detectados por prueba. La idea central es que cada métrica responde una pregunta distinta y ninguna basta sola.
 
 Un ejemplo breve: dos conjuntos con la misma cobertura de pares, uno de 20 pruebas y otro de 26, no son equivalentes si cada prueba tarda lo mismo. Lo que cuesta es no confundir una buena métrica con una buena prueba, porque el número se puede inflar sin mejorar nada. Conecta con Cobertura medible, que es su base, con Mutación de software, que ofrece una medida de capacidad de detección, y con Costes de CI.
 
-### B15-C21 — Modelo de factores y niveles
+### B15-C11 — Modelo de factores y niveles
 
 Esta clase responde cómo traducir un sistema real a una tabla de factores y niveles. Es el paso que casi nadie ve y casi todo depende de él. Un buen modelo decide qué parámetros importan, cuántos niveles se toman de cada uno y cómo se agrupan los valores.
 
 Un ejemplo: un formulario con tipo de usuario, idioma, método de pago y tamaño de pantalla se modela con cuatro factores, y cada uno con sus niveles representativos. Si se olvida un factor, ninguna técnica de generación lo rescatará. Lo que cuesta es la tentación de poner demasiados niveles o de mezclar factores distintos en uno. Conecta con Particiones de equivalencia, que alimenta los niveles, y con Covering arrays mixtos, que recoge el hecho de que cada factor tiene su propio número de niveles.
 
-### B15-C22 — Cobertura de pares frente a cobertura exhaustiva
+### B15-C12 — Cobertura de pares frente a cobertura exhaustiva
 
 La pregunta es cuánto se pierde y cuánto se ahorra al pasar de probar todo a probar pares. La clase compara los dos extremos con números. Cobertura exhaustiva es probar todas las combinaciones. Cobertura de pares es la que ya conocemos.
 
 Un ejemplo: en 4 factores de dos y tres niveles (3, 3, 2 y 2) hay 36 combinaciones completas y 37 pares que cubrir, y un generador voraz los cubre con unas 9 pruebas. La clase calcula el ahorro y también lo que se deja sin ver, por ejemplo cuántos tríos quedan sin cubrir. Lo que cuesta es hablar con honestidad de lo que no se prueba. Conecta con Pairwise, con Fallos múltiples y con Métricas de calidad.
 
-### B15-C23 — Covering arrays mixtos
+### B15-C13 — Covering arrays mixtos
 
 Esta clase responde qué hacer cuando los factores no tienen el mismo número de niveles. Un arreglo mixto admite columnas con tamaños distintos: por ejemplo, un factor de tres niveles junto a otros de dos. La mayoría de los sistemas reales son así.
 
 La idea central es que el tamaño del arreglo lo dominan los dos factores con más niveles, porque el producto de sus niveles es una cota inferior para las filas. Un ejemplo: si dos factores tienen cinco y cuatro niveles, hacen falta al menos 20 filas para cubrir su par. Lo que cuesta es que las construcciones algebraicas elegantes suelen exigir niveles iguales, y en el caso mixto se recurre a algoritmos voraces o a búsqueda. Conecta con Covering arrays y con Modelo de factores y niveles.
 
-### B15-C24 — Restricciones lógicas de configuraciones
+### B15-C14 — Restricciones lógicas de configuraciones
 
 La pregunta es cómo escribir de forma precisa las reglas que prohíben combinaciones. Una restricción lógica es una fórmula sobre los factores, como «si el dispositivo es móvil, entonces el navegador no es de escritorio». Se combina con y, o, no e implicación.
 
 La idea central es que una buena restricción separa lo imposible de lo meramente raro. Si se declara imposible algo que sí puede ocurrir, se deja de probar una combinación que existe en el mundo real. Un ejemplo breve: una regla mal escrita puede eliminar todas las configuraciones con un nivel, y ese nivel queda sin probar. Lo que cuesta es detectar eso. Conecta con Restricciones, su versión introductoria, y con Casos negativos e inválidos, que tratan justamente las combinaciones que el sistema debe rechazar.
 
-### B15-C25 — Generación incremental de casos
+### B15-C15 — Generación incremental de casos
 
 Esta clase responde cómo ir construyendo el conjunto de pruebas poco a poco. En lugar de calcular un arreglo óptimo de una sola vez, un generador voraz añade en cada paso la prueba que cubre más combinaciones aún no cubiertas, y se detiene cuando ya no queda ninguna.
 
 La idea central es que el método es sencillo y suele dar resultados razonables, aunque no garantiza el mínimo. Un ejemplo: para cinco factores de tres niveles hay 90 pares por cubrir, y un generador voraz los cubre con alrededor de 13 pruebas. Lo que cuesta es entender por qué dos ejecuciones con semillas distintas dan tamaños distintos. Conecta con Regresión, porque permite añadir pruebas sin rehacer el conjunto, y con Costes de CI.
 
-### B15-C26 — Interacciones de fuerza variable
+### B15-C16 — Interacciones de fuerza variable
 
 La pregunta es si de verdad hace falta la misma fuerza para todos los factores. A veces unos pocos factores críticos merecen cobertura de tríos y el resto basta con pares. Un arreglo de fuerza variable mezcla ambos niveles de exigencia en la misma tabla.
 
 La idea central es gastar pruebas donde el riesgo es mayor. Un ejemplo: en un sistema de pagos, moneda, método de pago e importe se cubren de tres en tres, y los demás de dos en dos. Lo que cuesta es justificar qué factores se consideran críticos y no hacerlo por intuición. Conecta con Interacciones t-way, de donde parte, con Fallos múltiples, que informa del riesgo, y con Métricas de calidad.
 
-### B15-C27 — Casos negativos e inválidos
+### B15-C17 — Casos negativos e inválidos
 
 Esta clase responde qué pasa si el sistema recibe entradas que no debería aceptar. Un caso negativo comprueba que el programa rechaza o gestiona bien una entrada inválida, como un importe negativo, un campo vacío o un texto demasiado largo.
 
 La idea central es que cada entrada inválida debe probarse de forma aislada. Si se combinan dos valores inválidos en una misma prueba, el primer error puede enmascarar al segundo, y no se sabe si el sistema controla ambos. Un ejemplo breve: probar a la vez una edad negativa y un correo sin arroba solo revela uno de los dos rechazos. Lo que cuesta es renunciar a combinar valores inválidos. Conecta con Casos límite y con Restricciones lógicas.
 
-### B15-C28 — Combinación con pruebas basadas en propiedades
+### B15-C18 — Combinación con pruebas basadas en propiedades
 
 La pregunta es cómo unir un conjunto de configuraciones bien elegidas con una forma distinta de probar. Una prueba basada en propiedades no fija el resultado esperado de una entrada. Declara una propiedad general, por ejemplo «al ordenar una lista, el resultado tiene la misma longitud», y la comprueba con muchas entradas generadas al azar.
 
 La idea central es dividir el trabajo: el arreglo de cobertura decide las configuraciones y las propiedades deciden qué debe cumplirse en cada una. Un ejemplo: para cada fila de la tabla de configuraciones se comprueba que el resultado del programa es el mismo con dos implementaciones distintas. Lo que cuesta es formular buenas propiedades. Conecta con Particiones de equivalencia y con Mutación de software.
 
-### B15-C29 — Mutación de software
+### B15-C19 — Mutación de software
 
 Esta clase responde si nuestras pruebas son capaces de detectar errores. La mutación introduce a propósito pequeñas alteraciones en el código, llamadas mutantes, y comprueba si las pruebas fallan. Un mutante «muerto» es el que alguna prueba detecta. Un mutante «vivo» pasa inadvertido.
 
 La idea central es medir la calidad de las pruebas por su capacidad de matar mutantes. Un ejemplo con cifras inventadas: si se generan 24 mutantes y las pruebas matan 18, la puntuación de mutación es 18/24, es decir 75 por ciento. Lo que cuesta es que algunos mutantes son equivalentes al programa original y nunca pueden matarse. Conecta con Métricas de calidad y con Combinación con pruebas basadas en propiedades.
 
-### B15-C30 — Cobertura de requisitos y trazabilidad
+### B15-C20 — Cobertura de requisitos y trazabilidad
 
 La pregunta es si cada cosa que el sistema debe hacer tiene alguna prueba que la compruebe. La cobertura de requisitos mide la proporción de requisitos con al menos una prueba asociada. La trazabilidad es el registro que enlaza cada requisito con sus pruebas y viceversa.
 
 La idea central es que cubrir combinaciones no sustituye a cubrir requisitos. Un conjunto puede cubrir todos los pares y dejar sin probar una función entera, porque ningún factor la representaba. Un ejemplo breve: una tabla con 12 requisitos donde 10 tienen prueba muestra una cobertura de requisitos de 10/12. Lo que cuesta es mantener los enlaces actualizados. Conecta con Cobertura medible y con Reporte de defectos y reproducibilidad.
 
-### B15-C31 — Diseño de experimentos frente a testing
+### B15-C21 — Diseño de experimentos frente a testing
 
 Esta clase responde en qué se parece y en qué se diferencia un experimento científico de una prueba de software. Los arreglos ortogonales nacieron en el diseño de experimentos, donde se estudia el efecto de varios factores sobre una respuesta medida con ruido. En software, la respuesta suele ser determinista: pasa o falla.
 
 La idea central es que comparten estructura matemática, pero no objetivo. El experimento estima efectos y trabaja con variabilidad. La prueba busca fallos y suele ser repetible. Un ejemplo: un test que falla una vez de cada diez ejecuciones es una prueba inestable y se parece más a un experimento. Lo que cuesta es no mezclar los vocabularios. Conecta con Pairwise y con Covering arrays.
 
-### B15-C32 — Reporte de defectos y reproducibilidad
+### B15-C22 — Reporte de defectos y reproducibilidad
 
 La pregunta es cómo comunicar un fallo para que otra persona lo reproduzca. Un buen reporte indica la configuración exacta, los pasos, el resultado observado, el resultado esperado y la versión. La reproducibilidad es la capacidad de repetir el fallo con los mismos datos.
 
 La idea central es que el arreglo de cobertura ayuda a localizar la causa. Si falla la fila 7, se buscan los pares y tríos de esa fila que no aparecen en filas que pasan, y así se reduce el conjunto de sospechosos. Un ejemplo breve: si la fila 7 falla y el par de niveles X, Y solo aparece en esa fila, ese par es el primer sospechoso. Lo que cuesta es registrar los datos de entorno. Conecta con Fallos múltiples y con Cobertura de requisitos y trazabilidad.
 
-### B15-C33 — Costes de CI
+### B15-C23 — Costes de CI
 
 Esta clase responde cuánto cuesta ejecutar las pruebas y cómo decidir qué ejecutar. La integración continua, o CI, lanza las pruebas de forma automática ante cada cambio. Cada ejecución consume tiempo de máquina y espera de personas.
 
 La idea central es tratar el coste como parte del diseño. Un ejemplo con cifras inventadas: si la tabla completa tiene 1.000 pruebas de 30 segundos y la tabla de pares tiene 25, el tiempo pasa de unas 8 horas y 20 minutos a unos 12 minutos y medio. Lo que cuesta es decidir cuánto riesgo se acepta a cambio de ese ahorro. Conecta con Regresión y con Generación incremental de casos, y con Métricas de calidad.
 
-### B15-C34 — Auditoría de cobertura NIST ACTS
+### B15-C24 — Auditoría de cobertura NIST ACTS
 
 La pregunta final es cómo revisar de forma independiente un conjunto de pruebas existente. ACTS es una herramienta publicada por el NIST, el instituto de metrología de Estados Unidos, para generar arreglos de cobertura y comprobar la cobertura de un conjunto dado. La auditoría consiste en leer un conjunto de pruebas, calcular qué fracción de combinaciones t-way cubre y señalar las que faltan.
 

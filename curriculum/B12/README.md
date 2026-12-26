@@ -119,29 +119,29 @@ Fíjate en un detalle de la numeración. Los números de las clases del núcleo 
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
 | [B12-C01 — Inclusión-exclusión](B12-C01.md) | 📝 ficha (por desarrollar) | B09, B11 |
-| [B12-C03 — Principio del palomar](B12-C03.md) | 📝 ficha (por desarrollar) | B09, B11 |
-| [B12-C05 — Derangements](B12-C05.md) | 📝 ficha (por desarrollar) | B09, B11 |
-| [B12-C07 — Particiones](B12-C07.md) | 📝 ficha (por desarrollar) | B09, B11 |
-| [B12-C09 — Números de Stirling](B12-C09.md) | 📝 ficha (por desarrollar) | B09, B11 |
-| [B12-C11 — Catalan](B12-C11.md) | 📝 ficha (por desarrollar) | B09, B11 |
-| [B12-C13 — Polya](B12-C13.md) | 📝 ficha (por desarrollar) | B09, B11 |
-| [B12-C15 — Burnside](B12-C15.md) | 📝 ficha (por desarrollar) | B09, B11 |
-| [B12-C17 — Conteo de órbitas](B12-C17.md) | 📝 ficha (por desarrollar) | B09, B11 |
-| [B12-C19 — Funciones generadoras](B12-C19.md) | 📝 ficha (por desarrollar) | B09, B11 |
-| [B12-C21 — Inclusión-exclusión generalizada](B12-C21.md) | 📝 ficha (por desarrollar) | B09, B11 |
-| [B12-C22 — Identidades por doble conteo](B12-C22.md) | 📝 ficha (por desarrollar) | B09, B11 |
-| [B12-C23 — Funciones generadoras exponenciales](B12-C23.md) | 📝 ficha (por desarrollar) | B09, B11 |
-| [B12-C24 — Particiones restringidas](B12-C24.md) | 📝 ficha (por desarrollar) | B09, B11 |
-| [B12-C25 — Números de Bell](B12-C25.md) | 📝 ficha (por desarrollar) | B09, B11 |
-| [B12-C26 — Permutaciones con ciclos](B12-C26.md) | 📝 ficha (por desarrollar) | B09, B11 |
-| [B12-C27 — Caminos de Dyck](B12-C27.md) | 📝 ficha (por desarrollar) | B09, B11 |
-| [B12-C28 — Acciones de grupos](B12-C28.md) | 📝 ficha (por desarrollar) | B09, B11 |
-| [B12-C29 — Lema de Burnside con ejemplos](B12-C29.md) | 📝 ficha (por desarrollar) | B09, B11 |
-| [B12-C30 — Índice de ciclos](B12-C30.md) | 📝 ficha (por desarrollar) | B09, B11 |
-| [B12-C31 — Conteo de configuraciones equivalentes](B12-C31.md) | 📝 ficha (por desarrollar) | B09, B11 |
-| [B12-C32 — Conteo asintótico](B12-C32.md) | 📝 ficha (por desarrollar) | B09, B11 |
-| [B12-C33 — Método probabilístico introductorio](B12-C33.md) | 📝 ficha (por desarrollar) | B09, B11 |
-| [B12-C34 — Conteo exacto versus aproximado](B12-C34.md) | 📝 ficha (por desarrollar) | B09, B11 |
+| [B12-C02 — Principio del palomar](B12-C02.md) | 📝 ficha (por desarrollar) | B09, B11 |
+| [B12-C03 — Derangements](B12-C03.md) | 📝 ficha (por desarrollar) | B09, B11 |
+| [B12-C04 — Particiones](B12-C04.md) | 📝 ficha (por desarrollar) | B09, B11 |
+| [B12-C05 — Números de Stirling](B12-C05.md) | 📝 ficha (por desarrollar) | B09, B11 |
+| [B12-C06 — Catalan](B12-C06.md) | 📝 ficha (por desarrollar) | B09, B11 |
+| [B12-C07 — Polya](B12-C07.md) | 📝 ficha (por desarrollar) | B09, B11 |
+| [B12-C08 — Burnside](B12-C08.md) | 📝 ficha (por desarrollar) | B09, B11 |
+| [B12-C09 — Conteo de órbitas](B12-C09.md) | 📝 ficha (por desarrollar) | B09, B11 |
+| [B12-C10 — Funciones generadoras](B12-C10.md) | 📝 ficha (por desarrollar) | B09, B11 |
+| [B12-C11 — Inclusión-exclusión generalizada](B12-C11.md) | 📝 ficha (por desarrollar) | B09, B11 |
+| [B12-C12 — Identidades por doble conteo](B12-C12.md) | 📝 ficha (por desarrollar) | B09, B11 |
+| [B12-C13 — Funciones generadoras exponenciales](B12-C13.md) | 📝 ficha (por desarrollar) | B09, B11 |
+| [B12-C14 — Particiones restringidas](B12-C14.md) | 📝 ficha (por desarrollar) | B09, B11 |
+| [B12-C15 — Números de Bell](B12-C15.md) | 📝 ficha (por desarrollar) | B09, B11 |
+| [B12-C16 — Permutaciones con ciclos](B12-C16.md) | 📝 ficha (por desarrollar) | B09, B11 |
+| [B12-C17 — Caminos de Dyck](B12-C17.md) | 📝 ficha (por desarrollar) | B09, B11 |
+| [B12-C18 — Acciones de grupos](B12-C18.md) | 📝 ficha (por desarrollar) | B09, B11 |
+| [B12-C19 — Lema de Burnside con ejemplos](B12-C19.md) | 📝 ficha (por desarrollar) | B09, B11 |
+| [B12-C20 — Índice de ciclos](B12-C20.md) | 📝 ficha (por desarrollar) | B09, B11 |
+| [B12-C21 — Conteo de configuraciones equivalentes](B12-C21.md) | 📝 ficha (por desarrollar) | B09, B11 |
+| [B12-C22 — Conteo asintótico](B12-C22.md) | 📝 ficha (por desarrollar) | B09, B11 |
+| [B12-C23 — Método probabilístico introductorio](B12-C23.md) | 📝 ficha (por desarrollar) | B09, B11 |
+| [B12-C24 — Conteo exacto versus aproximado](B12-C24.md) | 📝 ficha (por desarrollar) | B09, B11 |
 <!-- clases:fin -->
 
 ## Clase por clase
@@ -156,7 +156,7 @@ Un ejemplo breve: en una clase de treinta personas, dieciocho practican natació
 
 Lo que suele costar es ver qué conjuntos conviene elegir y calcular bien las intersecciones. También cuesta recordar que los signos alternan. Se conecta con la regla de la suma y el conteo por complemento de [B11](../B11/README.md), y prepara a Derangements, a la versión generalizada de la clase C21 y al método probabilístico de la clase C33.
 
-### B12-C03 — Principio del palomar
+### B12-C02 — Principio del palomar
 
 La pregunta es qué se puede asegurar sin calcular nada. El principio dice que si repartes más objetos que cajas, alguna caja recibe al menos dos. Parece trivial, pero permite demostrar que algo existe sin construirlo y sin contar nada.
 
@@ -164,7 +164,7 @@ Un ejemplo breve: entre trece personas, al menos dos nacieron el mismo mes, porq
 
 Lo difícil no es el enunciado, sino decidir quiénes son las cajas y quiénes los objetos. Casi todo el trabajo está en esa elección. Se conecta con el conteo básico y con la clase de método probabilístico, donde también se asegura que algo existe sin exhibirlo. Es la clase más corta del núcleo, pero entrena una forma de pensar que se repite.
 
-### B12-C05 — Derangements
+### B12-C03 — Derangements
 
 Un derangement, o desordenamiento total, es una permutación en la que nadie queda en su sitio original. La pregunta es cuántas hay entre las n! permutaciones de n elementos. Un caso clásico: n personas dejan su sombrero a la entrada y los recogen al azar; ¿de cuántas maneras nadie recupera el suyo?
 
@@ -172,7 +172,7 @@ La idea central es aplicar la inclusión-exclusión a la propiedad «el elemento
 
 Cuesta aceptar que esa proporción casi no dependa de n. Se conecta con la clase C01, de la que es la primera aplicación seria, con las recurrencias de B09, porque los derangements cumplen una, y con el conteo de permutaciones según sus ciclos de la clase C26.
 
-### B12-C07 — Particiones
+### B12-C04 — Particiones
 
 Una partición de un entero n es una manera de escribirlo como suma de enteros positivos sin importar el orden. La pregunta es cuántas hay. Las particiones de 4 son cinco: 4, 3+1, 2+2, 2+1+1 y 1+1+1+1. El número de particiones de n se escribe p(n) y crece rápido: p(10) vale 42.
 
@@ -180,7 +180,7 @@ La idea central es que aquí, a diferencia de las composiciones, el orden de los
 
 Lo que cuesta es distinguir particiones de un entero (sumandos indistinguibles) de particiones de un conjunto (objetos distintos), que son cosas diferentes y se confunden a menudo. La segunda aparece en la clase siguiente. Se conecta con las funciones generadoras de C19 y con las particiones restringidas de C24.
 
-### B12-C09 — Números de Stirling
+### B12-C05 — Números de Stirling
 
 Los números de Stirling de segunda clase, S(n,k), cuentan de cuántas maneras se puede repartir un conjunto de n objetos distintos en k grupos no vacíos, sin importar el orden de los grupos. La pregunta es cómo calcularlos sin enumerar todos los repartos.
 
@@ -188,7 +188,7 @@ La idea central es una recurrencia: el objeto nuevo o forma un grupo propio, o s
 
 Cuesta distinguir estos números de los coeficientes binomiales y recordar que los grupos no están etiquetados. También hay números de Stirling de primera clase, que cuentan permutaciones por ciclos y se ven en la clase C26. Se conecta con las funciones sobreyectivas, con la inclusión-exclusión y con los números de Bell de C25.
 
-### B12-C11 — Catalan
+### B12-C06 — Catalan
 
 Los números de Catalan, 1, 1, 2, 5, 14, 42, 132, aparecen en problemas de apariencia muy distinta: paréntesis bien emparejados, árboles binarios, formas de triangular un polígono, caminos que no cruzan una diagonal. La pregunta es qué tienen en común y cómo se calculan.
 
@@ -196,7 +196,7 @@ La idea central es que todos esos problemas obedecen la misma recurrencia: el n�
 
 Un ejemplo breve: con tres pares de paréntesis hay cinco expresiones válidas, entre ellas «((()))» y «()()()». Lo que cuesta es reconocer un problema de Catalan disfrazado. El truco es preguntarse si hay una estructura que se parte en dos partes del mismo tipo. Se conecta con las recurrencias de B09 y con los caminos de Dyck de C27.
 
-### B12-C13 — Polya
+### B12-C07 — Polya
 
 La pregunta es cuántos objetos distintos hay cuando dos objetos que se obtienen uno del otro por una simetría se consideran el mismo. Colorear los vértices de un cuadrado es un ejemplo: si lo giras, la coloración cambia de lugar, pero el dibujo es esencialmente el mismo.
 
@@ -204,7 +204,7 @@ La idea central de la teoría de Pólya es contar los objetos «salvo simetría�
 
 Cuesta aceptar que dos cosas distintas en el papel cuenten como una. También cuesta decidir si las reflexiones se permiten o solo los giros. Esta clase es la puerta de entrada de la cadena de simetría: sigue Burnside en C15, las órbitas en C17 y las acciones de grupos en C28.
 
-### B12-C15 — Burnside
+### B12-C08 — Burnside
 
 El lema de Burnside, también llamado lema de Cauchy-Frobenius, responde a la pregunta de la clase anterior con una fórmula: el número de objetos distintos salvo simetría es la media, sobre todas las simetrías, del número de objetos que cada simetría deja fijos. No hace falta enumerar los objetos distintos; basta contar fijos.
 
@@ -212,7 +212,7 @@ Un ejemplo breve: collares de cuatro cuentas con dos colores. Las cuatro rotacio
 
 Lo difícil es calcular cuántas coloraciones deja fijas cada simetría. Se resuelve mirando los ciclos en que la simetría parte las posiciones: cada ciclo debe tener un solo color. Se conecta con las órbitas de C17 y con el índice de ciclos de C30.
 
-### B12-C17 — Conteo de órbitas
+### B12-C09 — Conteo de órbitas
 
 Una órbita es el conjunto de objetos que se obtienen unos de otros aplicando las simetrías. La pregunta es cómo contar órbitas en lugar de objetos. Contar órbitas es contar «cosas distintas salvo simetría», que es lo que se estudió en las clases anteriores desde otro ángulo.
 
@@ -220,7 +220,7 @@ La idea central es que el conjunto de todos los objetos se parte en órbitas, ig
 
 Cuesta ver que el tamaño de una órbita depende de cuántas simetrías dejan quieto al objeto. Esa relación, órbita por estabilizador, es la base de la prueba del lema. Se conecta con Burnside de C15, con las acciones de grupos de C28 y con el lema con ejemplos de C29.
 
-### B12-C19 — Funciones generadoras
+### B12-C10 — Funciones generadoras
 
 Una función generadora guarda una sucesión de números como los coeficientes de una expresión algebraica. La pregunta es cómo usar esa expresión para contar. La idea central es que multiplicar expresiones equivale a combinar opciones: cada factor describe lo que puede aportar un tipo de pieza, y el producto cuenta todas las combinaciones.
 
@@ -228,7 +228,7 @@ Un ejemplo breve: para pagar diez unidades con monedas de 1, 2 y 5 se multiplica
 
 Lo que cuesta es entender que x no es un número que se evalúe, sino una marca de posición. Se conecta con las recurrencias de B09, con las particiones de C07 y C24, con Catalan y con las funciones generadoras exponenciales de C23.
 
-### B12-C21 — Inclusión-exclusión generalizada
+### B12-C11 — Inclusión-exclusión generalizada
 
 La clase retoma la inclusión-exclusión y pregunta algo más fino: no cuántos elementos tienen al menos una propiedad, sino cuántos tienen exactamente k de ellas. La idea central es que se puede dar una fórmula con coeficientes binomiales que corrige los conteos de cada nivel.
 
@@ -236,7 +236,7 @@ Un ejemplo breve: de las cien personas de una encuesta ficticia, ¿cuántas leen
 
 Cuesta porque los signos y los coeficientes se enredan. Una buena manera de no perderse es comprobar la fórmula con tres conjuntos dibujados. Se conecta con C01 y con la inversión de Möbius, que aparece solo de forma introductoria. También prepara el conteo de funciones sobreyectivas de la clase C09.
 
-### B12-C22 — Identidades por doble conteo
+### B12-C12 — Identidades por doble conteo
 
 La pregunta es cómo demostrar que dos expresiones son iguales sin hacer álgebra. La idea central es contar el mismo conjunto de dos maneras distintas: si ambos conteos son correctos, sus resultados coinciden. Es un argumento combinatorio.
 
@@ -244,7 +244,7 @@ Un ejemplo breve: la suma de k por C(n,k) para k de 0 a n es igual a n por 2 ele
 
 Cuesta inventar la historia que hace evidente la identidad. Se aprende por práctica y por imitación de ejemplos. Se conecta con las identidades de Pascal y Vandermonde de [B11](../B11/README.md), con Catalan y con las identidades de Stirling.
 
-### B12-C23 — Funciones generadoras exponenciales
+### B12-C13 — Funciones generadoras exponenciales
 
 La pregunta es qué hacer cuando los objetos son distintos y el orden importa. Las funciones generadoras ordinarias cuentan bien objetos indistinguibles, pero para objetos etiquetados conviene dividir cada término entre un factorial. La idea central es que el producto de dos de estas funciones cuenta maneras de partir un conjunto etiquetado en dos partes.
 
@@ -252,7 +252,7 @@ Un ejemplo breve: el número de palabras de longitud n con letras distintas posi
 
 Cuesta recordar cuándo usar la ordinaria y cuándo la exponencial. La regla práctica: si importa quién es cada objeto, exponencial. Se conecta con C19, con Stirling, Bell y las permutaciones con ciclos.
 
-### B12-C24 — Particiones restringidas
+### B12-C14 — Particiones restringidas
 
 La pregunta es cuántas particiones de n existen cuando se impone una condición: sumandos distintos, sumandos impares, a lo sumo k sumandos o sumandos de tamaño acotado. La idea central es que ciertas condiciones, que parecen distintas, dan el mismo número.
 
@@ -260,7 +260,7 @@ Un ejemplo breve: las particiones de 10 con todos los sumandos distintos son die
 
 Cuesta ver la biyección y encontrar la función generadora correcta. Se conecta con C07, C19 y con los diagramas de Ferrers.
 
-### B12-C25 — Números de Bell
+### B12-C15 — Números de Bell
 
 El número de Bell B(n) cuenta todas las maneras de partir un conjunto de n objetos en grupos no vacíos, sin fijar cuántos grupos. La pregunta es cómo calcularlo. La idea central es sumar los números de Stirling de segunda clase para todos los valores posibles de k.
 
@@ -268,7 +268,7 @@ Los primeros valores son 1, 1, 2, 5, 15, 52, 203. Un ejemplo breve: con tres obj
 
 Cuesta distinguirlos de las particiones de enteros. También existe un triángulo, parecido al de Pascal, que permite calcularlos con sumas sencillas. Se conecta con C09 y con las funciones generadoras exponenciales de C23.
 
-### B12-C26 — Permutaciones con ciclos
+### B12-C16 — Permutaciones con ciclos
 
 Toda permutación se puede descomponer en ciclos: se parte de un elemento, se sigue adonde va, y así hasta volver al inicio. La pregunta es cuántas permutaciones de n elementos tienen exactamente k ciclos. La respuesta son los números de Stirling de primera clase.
 
@@ -276,7 +276,7 @@ Un ejemplo breve: de las veinticuatro permutaciones de cuatro elementos, seis ti
 
 Cuesta pasar de la notación de dos filas a la de ciclos y no confundir longitud de ciclo con número de ciclos. Se conecta con Derangements, que son las permutaciones sin ciclos de longitud uno, con C09 y con el índice de ciclos de C30.
 
-### B12-C27 — Caminos de Dyck
+### B12-C17 — Caminos de Dyck
 
 Un camino de Dyck de longitud 2n va de izquierda a derecha con pasos hacia arriba y hacia abajo, empieza y termina al nivel cero y nunca baja de él. La pregunta es cuántos hay. La respuesta es el número de Catalan de n: cinco para n igual a 3 y catorce para n igual a 4.
 
@@ -284,7 +284,7 @@ La idea central es el argumento de reflexión: los caminos que sí cruzan el niv
 
 Cuesta ver el emparejamiento. Se conecta con C11, con los paréntesis balanceados y con paseos aleatorios de bloques posteriores de probabilidad.
 
-### B12-C28 — Acciones de grupos
+### B12-C18 — Acciones de grupos
 
 La pregunta es qué es exactamente una «simetría» y cómo se describe con precisión. Un grupo es un conjunto de transformaciones que se pueden componer, deshacer y que incluyen la que no cambia nada. Una acción es la manera en que cada transformación mueve los objetos.
 
@@ -292,7 +292,7 @@ Un ejemplo breve: el grupo de las cuatro rotaciones de un cuadrado actúa sobre 
 
 Cuesta porque es abstracto. El truco es mantener a mano un ejemplo concreto, el cuadrado o el triángulo, y traducir cada definición a él. Se conecta con C13, C15, C17 y C29.
 
-### B12-C29 — Lema de Burnside con ejemplos
+### B12-C19 — Lema de Burnside con ejemplos
 
 Esta clase es práctica: aplica el lema a una galería de casos. Collares con rotaciones y con reflexiones, caras de un cubo coloreadas, tableros pequeños con giros. La pregunta es cómo organizar el cálculo para no equivocarse.
 
@@ -300,7 +300,7 @@ La idea central es hacer una tabla con una fila por simetría, anotar su estruct
 
 Cuesta olvidar alguna simetría o confundir giros con reflexiones. Se resuelve contando el tamaño del grupo antes de empezar. Se conecta con C15 y C30.
 
-### B12-C30 — Índice de ciclos
+### B12-C20 — Índice de ciclos
 
 El índice de ciclos es un polinomio que resume, para un grupo de simetrías, cómo parte cada una las posiciones en ciclos. La pregunta es cómo contar coloraciones con cualquier número de colores de una sola vez. La idea central es sustituir cada variable por el número de colores o por una variable de color.
 
@@ -308,7 +308,7 @@ Un ejemplo breve: el índice del grupo de rotaciones de un collar de cuatro cuen
 
 Cuesta construir el polinomio sin olvidar términos. Es la versión organizada del lema de Burnside. Se conecta con C13, C26 y C31.
 
-### B12-C31 — Conteo de configuraciones equivalentes
+### B12-C21 — Conteo de configuraciones equivalentes
 
 La clase junta todo lo de simetría y la lleva a casos variados: pulseras, caras de un dado con numeraciones distintas, grafos pequeños que se consideran iguales si uno es el otro con los vértices renombrados. La pregunta es cómo plantear cada caso: qué se cuenta, cuál es el grupo y cuál es la igualdad.
 
@@ -316,7 +316,7 @@ Un ejemplo breve: ¿cuántas maneras hay de numerar las caras de un cubo con los
 
 Cuesta decidir el grupo correcto. Se conecta con C15, C29 y C30, y es el punto de aplicación del bloque.
 
-### B12-C32 — Conteo asintótico
+### B12-C22 — Conteo asintótico
 
 La pregunta es cómo se comporta un conteo cuando n es grande. A veces importa más saber que algo crece como cuatro elevado a n que conocer el valor exacto. La idea central es comparar con una fórmula sencilla y decir que el cociente se acerca a uno.
 
@@ -324,7 +324,7 @@ Un ejemplo breve: n! se aproxima con la fórmula de Stirling, raíz de dos pi n 
 
 Cuesta la notación de órdenes de magnitud y entender qué promete y qué no una aproximación. Se conecta con C11, con las funciones generadoras y con C34.
 
-### B12-C33 — Método probabilístico introductorio
+### B12-C23 — Método probabilístico introductorio
 
 La pregunta es cómo demostrar que existe un objeto con cierta propiedad sin construirlo. La idea central es elegir un objeto al azar: si la probabilidad de que cumpla la propiedad es mayor que cero, entonces existe alguno.
 
@@ -332,7 +332,7 @@ Un ejemplo breve: en una colección de conjuntos ficticios, si el valor esperado
 
 Cuesta aceptar que una demostración con azar dé una certeza. Es solo un argumento de conteo: la probabilidad aquí es una proporción. Se conecta con C03, C01 y con los bloques de probabilidad.
 
-### B12-C34 — Conteo exacto versus aproximado
+### B12-C24 — Conteo exacto versus aproximado
 
 La clase cierra el bloque con una pregunta de ingeniería: ¿cuándo basta una aproximación y cuándo se necesita el valor exacto? La idea central es que lo exacto es indispensable en demostraciones y en verificaciones, y lo aproximado sirve para decidir si un cálculo es posible o cuánto tamaño tendrá.
 

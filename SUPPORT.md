@@ -55,7 +55,7 @@ flowchart TD
 
 | Incluye | Ejemplo |
 |---|---|
-| Dónde | `B01-C05`, sección «Conversión entre fracción y decimal» |
+| Dónde | `B01-C03`, sección «Conversión entre fracción y decimal» |
 | Qué esperabas | Que 1/7 diera un período de 6 cifras |
 | Qué ocurrió | El texto afirma otro período |
 | Cómo se reproduce | El comando exacto, tu sistema operativo y tu versión de Python |

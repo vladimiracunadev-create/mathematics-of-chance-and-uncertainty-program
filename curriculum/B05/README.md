@@ -119,27 +119,27 @@ El esquema toma la frase «si n es múltiplo de 4, entonces n es par». En la fi
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
 | [B05-C01 — Proposiciones](B05-C01.md) | ✅ desarrollada | B02 |
-| [B05-C03 — Cuantificadores](B05-C03.md) | ✅ desarrollada | B02 |
-| [B05-C05 — Implicación](B05-C05.md) | ✅ desarrollada | B02 |
-| [B05-C07 — Contraposición](B05-C07.md) | ✅ desarrollada | B02 |
-| [B05-C09 — Contradicción](B05-C09.md) | ✅ desarrollada | B02 |
-| [B05-C11 — Inducción](B05-C11.md) | ✅ desarrollada | B02 |
-| [B05-C13 — Contraejemplos](B05-C13.md) | ✅ desarrollada | B02 |
-| [B05-C15 — Invariantes](B05-C15.md) | ✅ desarrollada | B02 |
-| [B05-C17 — Axiomas](B05-C17.md) | ✅ desarrollada | B02 |
-| [B05-C19 — Demostraciones constructivas](B05-C19.md) | ✅ desarrollada | B02 |
-| [B05-C21 — Tablas de verdad](B05-C21.md) | ✅ desarrollada | B02 |
-| [B05-C22 — Equivalencias y leyes de De Morgan](B05-C22.md) | ✅ desarrollada | B02 |
-| [B05-C23 — Cuantificadores negados](B05-C23.md) | ✅ desarrollada | B02 |
-| [B05-C24 — Demostración directa](B05-C24.md) | ✅ desarrollada | B02 |
-| [B05-C25 — Existencia y unicidad](B05-C25.md) | ✅ desarrollada | B02 |
-| [B05-C26 — Inducción estructural](B05-C26.md) | ✅ desarrollada | B02 |
-| [B05-C27 — Demostración por casos](B05-C27.md) | ✅ desarrollada | B02 |
-| [B05-C28 — Principio del buen orden](B05-C28.md) | ✅ desarrollada | B02 |
-| [B05-C29 — Errores lógicos y circularidad](B05-C29.md) | ✅ desarrollada | B02 |
-| [B05-C30 — Conjetura frente a teorema](B05-C30.md) | ✅ desarrollada | B02 |
-| [B05-C31 — Demostraciones asistidas por computador](B05-C31.md) | ✅ desarrollada | B02 |
-| [B05-C32 — Lectura y crítica de una prueba](B05-C32.md) | ✅ desarrollada | B02 |
+| [B05-C02 — Cuantificadores](B05-C02.md) | ✅ desarrollada | B02 |
+| [B05-C03 — Implicación](B05-C03.md) | ✅ desarrollada | B02 |
+| [B05-C04 — Contraposición](B05-C04.md) | ✅ desarrollada | B02 |
+| [B05-C05 — Contradicción](B05-C05.md) | ✅ desarrollada | B02 |
+| [B05-C06 — Inducción](B05-C06.md) | ✅ desarrollada | B02 |
+| [B05-C07 — Contraejemplos](B05-C07.md) | ✅ desarrollada | B02 |
+| [B05-C08 — Invariantes](B05-C08.md) | ✅ desarrollada | B02 |
+| [B05-C09 — Axiomas](B05-C09.md) | ✅ desarrollada | B02 |
+| [B05-C10 — Demostraciones constructivas](B05-C10.md) | ✅ desarrollada | B02 |
+| [B05-C11 — Tablas de verdad](B05-C11.md) | ✅ desarrollada | B02 |
+| [B05-C12 — Equivalencias y leyes de De Morgan](B05-C12.md) | ✅ desarrollada | B02 |
+| [B05-C13 — Cuantificadores negados](B05-C13.md) | ✅ desarrollada | B02 |
+| [B05-C14 — Demostración directa](B05-C14.md) | ✅ desarrollada | B02 |
+| [B05-C15 — Existencia y unicidad](B05-C15.md) | ✅ desarrollada | B02 |
+| [B05-C16 — Inducción estructural](B05-C16.md) | ✅ desarrollada | B02 |
+| [B05-C17 — Demostración por casos](B05-C17.md) | ✅ desarrollada | B02 |
+| [B05-C18 — Principio del buen orden](B05-C18.md) | ✅ desarrollada | B02 |
+| [B05-C19 — Errores lógicos y circularidad](B05-C19.md) | ✅ desarrollada | B02 |
+| [B05-C20 — Conjetura frente a teorema](B05-C20.md) | ✅ desarrollada | B02 |
+| [B05-C21 — Demostraciones asistidas por computador](B05-C21.md) | ✅ desarrollada | B02 |
+| [B05-C22 — Lectura y crítica de una prueba](B05-C22.md) | ✅ desarrollada | B02 |
 <!-- clases:fin -->
 
 ## Clase por clase
@@ -154,7 +154,7 @@ La clase presenta los conectores básicos. La negación cambia el valor de verda
 
 Lo que suele costar es dejar el lenguaje cotidiano. «O» inclusivo contra exclusivo, o frases con ambigüedad, confunden al principio. Conecta con Tablas de verdad, que sistematizan el cálculo, y con Implicación, que añade el conector más delicado.
 
-### B05-C03 — Cuantificadores
+### B05-C02 — Cuantificadores
 
 Aquí se estudia cómo hablar de muchos objetos a la vez. Los dos cuantificadores son «para todo» y «existe». El primero afirma que una propiedad vale para cada elemento de un conjunto. El segundo afirma que hay al menos uno que la cumple. La frase «x es mayor que cinco» no era proposición, pero «existe un entero x mayor que cinco» sí lo es, y es verdadera. Y «para todo entero x, x es mayor que cinco» también lo es, pero es falsa.
 
@@ -162,7 +162,7 @@ Un ejemplo para sentir la diferencia: «todos los números primos son impares» 
 
 Lo que cuesta es el orden de los cuantificadores. «Para todo número hay otro mayor» no dice lo mismo que «hay un número mayor que todos». Con tres letras y dos cuantificadores se puede cambiar el sentido por completo. Conecta con Cuantificadores negados y con Contraejemplos.
 
-### B05-C05 — Implicación
+### B05-C03 — Implicación
 
 La implicación es el conector «si P, entonces Q», y es el más usado y el más malentendido. En lógica, afirma solo esto: no ocurre que P sea verdadera y Q falsa. Eso significa que cuando P es falsa la implicación se considera verdadera, sin decir nada sobre Q. A este comportamiento se le llama verdad por vacuidad, y parece raro hasta que se entiende que la implicación no habla de causas, solo de no tener ejemplos en contra.
 
@@ -170,7 +170,7 @@ Un ejemplo: «si n es múltiplo de 4, entonces n es par». Para n igual a 6, P e
 
 Cuesta mucho aceptar que una promesa con premisa falsa no se incumple. Conecta con Contraposición y Demostración directa, que son las dos primeras formas de probar una implicación.
 
-### B05-C07 — Contraposición
+### B05-C04 — Contraposición
 
 La pregunta de la clase es cómo probar una implicación cuando el camino directo es incómodo. La contrapositiva de «si P entonces Q» es «si no Q entonces no P», y es lógicamente equivalente: son verdaderas o falsas al mismo tiempo. Por eso, para probar la original, basta probar la contrapositiva. Es una estrategia de cambio de perspectiva, como entrar en una casa por la puerta trasera cuando la delantera está cerrada.
 
@@ -178,7 +178,7 @@ Un ejemplo clásico: demostrar que si el cuadrado de un entero es par, el entero
 
 El error típico es probar la recíproca creyendo que se probó la original. Otro, más sutil, es negar mal la conclusión. Conecta con Equivalencias y leyes de De Morgan, que explican cómo negar con seguridad, y con Contradicción, que usa una idea parecida.
 
-### B05-C09 — Contradicción
+### B05-C05 — Contradicción
 
 La demostración por contradicción, o por reducción al absurdo, hace algo audaz: supone que lo que queremos probar es falso y deduce de ahí algo imposible. Como una premisa razonable no puede llevar a un absurdo, la suposición inicial era errónea, y la afirmación es verdadera. El motor es el principio de que una proposición y su negación no pueden valer a la vez.
 
@@ -186,7 +186,7 @@ El ejemplo emblemático es la irracionalidad de la raíz de dos. Se supone que e
 
 Lo que cuesta es saber qué suponer y cuándo se ha llegado de verdad a una contradicción, no solo a algo incómodo. A veces una prueba por contradicción esconde una directa. Conecta con Contraposición, con Existencia y unicidad y con Errores lógicos.
 
-### B05-C11 — Inducción
+### B05-C06 — Inducción
 
 La inducción matemática responde a una pregunta muy concreta: cómo probar algo para infinitos números naturales con un número finito de pasos. Funciona como una fila de fichas de dominó. Si la primera cae (caso base) y cada ficha que cae derriba a la siguiente (paso inductivo), caen todas. No se comprueba cada caso; se prueba el mecanismo que los encadena.
 
@@ -194,7 +194,7 @@ Un ejemplo: la suma de los primeros n números enteros positivos es n por n más
 
 Lo que suele costar es comprender por qué el paso inductivo no es circular: no se supone lo que se quiere probar, sino que se supone el caso n para deducir el n más uno. Otro error es olvidar el caso base. Conecta con Principio del buen orden, con Inducción estructural y con Invariantes.
 
-### B05-C13 — Contraejemplos
+### B05-C07 — Contraejemplos
 
 Un contraejemplo es un caso concreto que refuta una afirmación universal. Su valor es enorme porque basta uno solo. Para derribar «para todo x se cumple P», hay que encontrar un x donde no se cumpla. La clase enseña a buscarlos con método: probar casos pequeños, casos extremos, casos con el cero o el uno, casos que rompen la simetría.
 
@@ -202,7 +202,7 @@ El ejemplo clásico es el polinomio n al cuadrado más n más cuarenta y uno. Da
 
 Lo que cuesta es resistirse a la idea de que muchos casos favorables equivalen a una prueba. Conecta con Cuantificadores negados, que explican por qué refutar un «para todo» es encontrar un «existe», y con Conjetura frente a teorema.
 
-### B05-C15 — Invariantes
+### B05-C08 — Invariantes
 
 Un invariante es una cantidad o propiedad que no cambia mientras un proceso avanza. Es una de las herramientas más elegantes para demostrar que algo es imposible o que un algoritmo es correcto. Si el invariante vale al inicio y cada paso lo conserva, vale siempre. Y si el objetivo exigiría romperlo, el objetivo es inalcanzable.
 
@@ -210,7 +210,7 @@ El ejemplo típico es el tablero de ajedrez al que se le quitan dos esquinas opu
 
 Lo difícil es descubrir cuál es el invariante, porque no viene dado. Conecta con Inducción, de la que es un primo cercano, y más adelante con la verificación de algoritmos, donde se llama invariante de bucle.
 
-### B05-C17 — Axiomas
+### B05-C09 — Axiomas
 
 Una demostración parte de algo, y ese algo no puede probarse con la misma demostración. Los axiomas son los puntos de partida que se aceptan sin prueba dentro de una teoría. La clase pregunta qué es un axioma, de dónde sale, qué hace falta pedirle y qué se puede hacer con él. También presenta las definiciones como acuerdos de lenguaje, distintos de los axiomas, que fijan el significado de los términos.
 
@@ -218,7 +218,7 @@ Un ejemplo histórico es el quinto postulado de Euclides, sobre rectas paralelas
 
 Lo que cuesta es aceptar que lo probado depende de lo aceptado. Conecta con Demostración directa, que arranca de axiomas y definiciones, y con Conjetura frente a teorema.
 
-### B05-C19 — Demostraciones constructivas
+### B05-C10 — Demostraciones constructivas
 
 Una prueba constructiva demuestra que algo existe construyéndolo, es decir, mostrando cómo obtenerlo. En contraste, una prueba no constructiva puede garantizar que existe sin decir cómo encontrarlo. La clase estudia la diferencia y por qué importa tanto en informática: un algoritmo es una construcción, y probar que existe una solución sin dar un método deja el problema práctico sin resolver.
 
@@ -226,7 +226,7 @@ Un ejemplo: probar que entre dos números racionales distintos hay otro racional
 
 Lo que cuesta es notar que no toda demostración de existencia ofrece un método. Conecta con Existencia y unicidad, con Contradicción, que suele producir pruebas no constructivas, y con Demostraciones asistidas por computador.
 
-### B05-C21 — Tablas de verdad
+### B05-C11 — Tablas de verdad
 
 Una tabla de verdad lista todas las combinaciones de valores de las proposiciones simples y calcula el valor de la proposición compuesta en cada una. Para dos proposiciones hay cuatro filas, para tres hay ocho y para n hay dos elevado a n. Es un método mecánico y completo: si dos expresiones dan la misma columna final, son equivalentes, y si una da siempre verdadero, es una tautología.
 
@@ -234,7 +234,7 @@ Un ejemplo breve: la tabla de «si P entonces Q» da verdadero, falso, verdadero
 
 Lo que cuesta es la explosión de filas cuando hay muchas letras y la tentación de llenar la tabla sin entender. Conecta con Proposiciones, que le da la materia, con Equivalencias y De Morgan, que la usa como juez, y con la clase de demostraciones asistidas por computador, donde el cálculo exhaustivo se automatiza.
 
-### B05-C22 — Equivalencias y leyes de De Morgan
+### B05-C12 — Equivalencias y leyes de De Morgan
 
 Dos proposiciones son equivalentes cuando tienen siempre el mismo valor de verdad. Las leyes de De Morgan son las equivalencias más útiles para negar. Dicen que negar una conjunción equivale a la disyunción de las negaciones, y que negar una disyunción equivale a la conjunción de las negaciones. En palabras: la negación de «A y B» es «no A o no B».
 
@@ -242,7 +242,7 @@ Un ejemplo cotidiano: «no es cierto que sea rico y famoso» significa «o no es
 
 Lo que cuesta es aplicar la ley con la mano y no con el instinto: el error común es negar cada parte pero dejar el conector. Conecta con Tablas de verdad, que la verifican, y con Cuantificadores negados, donde la misma idea cruza los cuantificadores.
 
-### B05-C23 — Cuantificadores negados
+### B05-C13 — Cuantificadores negados
 
 Aquí se aprende a negar frases con «para todo» y «existe». La regla es simétrica y fácil de decir. La negación de «para todo x, P» es «existe x tal que no P». La negación de «existe x tal que P» es «para todo x, no P». Cada cuantificador se voltea, y la negación pasa a la propiedad interior.
 
@@ -250,7 +250,7 @@ Un ejemplo: la negación de «todos los estudiantes aprobaron» es «existe al m
 
 Lo que cuesta es la tentación de negar con el opuesto exagerado, es decir, sustituir «todos» por «ninguno». Conecta con Contraejemplos, que son testigos de la negación de un universal, y con Errores lógicos, donde estos descuidos abundan.
 
-### B05-C24 — Demostración directa
+### B05-C14 — Demostración directa
 
 La demostración directa es el camino más natural: se parte de las hipótesis y de lo ya sabido, y se encadenan pasos justificados hasta llegar a la conclusión. Cada paso debe apoyarse en una definición, un axioma, un resultado anterior o una regla de razonamiento. La clase enseña a escribir pruebas con una estructura limpia: qué se supone, qué se quiere probar y por qué cada línea sigue de la anterior.
 
@@ -258,7 +258,7 @@ Un ejemplo: probar que la suma de dos enteros pares es par. Se escriben como 2a 
 
 Lo que cuesta es empezar: saber qué definiciones desplegar. Un buen consejo es traducir cada término a su definición antes de buscar una idea brillante. Conecta con Axiomas, con Implicación y con Demostración por casos.
 
-### B05-C25 — Existencia y unicidad
+### B05-C15 — Existencia y unicidad
 
 Muchos resultados dicen que hay una única solución. Eso son dos afirmaciones distintas y se prueban por separado. La existencia dice que al menos un objeto cumple la propiedad. La unicidad dice que a lo sumo uno la cumple. Un símbolo habitual para «existe un único» junta ambas ideas. La estrategia típica para la unicidad es suponer que hay dos objetos y demostrar que son iguales.
 
@@ -266,7 +266,7 @@ Un ejemplo: la ecuación 2x más 3 igual a 11 tiene una solución, x igual a 4, 
 
 Lo que cuesta es probar solo una de las dos mitades y creer que se probaron ambas. Conecta con Demostraciones constructivas, que dan la existencia con un método, y con Contradicción, que a veces se usa para la unicidad.
 
-### B05-C26 — Inducción estructural
+### B05-C16 — Inducción estructural
 
 La inducción estructural extiende la idea de la inducción a objetos definidos por construcción: listas, árboles, expresiones, fórmulas lógicas. Si un objeto se define con casos base y reglas que combinan objetos más pequeños, una propiedad se prueba para todos verificando los casos base y comprobando que cada regla de construcción la conserva.
 
@@ -274,7 +274,7 @@ Un ejemplo: las expresiones con paréntesis bien formadas se definen así: la ca
 
 Lo que cuesta es identificar bien la definición recursiva y no olvidar ninguna de sus reglas. Conecta con Inducción, de la que parte, y con la verificación de programas que manipulan estructuras de datos.
 
-### B05-C27 — Demostración por casos
+### B05-C17 — Demostración por casos
 
 A veces una afirmación se parte de manera natural en situaciones distintas. Se demuestra cada una por separado y se comprueba que no falta ninguna. La clase explica cómo elegir una partición exhaustiva y cuándo conviene: paridad, signo, resto al dividir entre un número, orden entre dos cantidades.
 
@@ -282,7 +282,7 @@ Un ejemplo con resultado comprobado: todo cuadrado deja resto cero o uno al divi
 
 Lo que cuesta es asegurar que los casos son completos. Olvidar uno invalida la prueba. Conecta con Demostración directa y con Tablas de verdad, que son una prueba por casos mecánica sobre combinaciones de valores.
 
-### B05-C28 — Principio del buen orden
+### B05-C18 — Principio del buen orden
 
 El principio del buen orden afirma que todo conjunto no vacío de números naturales tiene un elemento mínimo. Parece una obviedad, y a la vez es muy potente. Es equivalente a la inducción, y a menudo da pruebas más cómodas. Se usa en el argumento del mínimo contraejemplo: si una propiedad fallara para algún natural, habría un menor que falla, y se busca una contradicción con él.
 
@@ -290,7 +290,7 @@ Un ejemplo: probar que el algoritmo de Euclides termina. Los restos sucesivos fo
 
 Lo que cuesta es notar que el principio no vale para los reales positivos, donde no hay mínimo en un intervalo abierto. Conecta con Inducción, con Contradicción y con los algoritmos.
 
-### B05-C29 — Errores lógicos y circularidad
+### B05-C19 — Errores lógicos y circularidad
 
 Esta clase es un catálogo de maneras de equivocarse. Entre ellas están la afirmación del consecuente, que confunde la implicación con su recíproca; la negación del antecedente; la petición de principio, que supone lo que se quiere probar; la generalización apresurada; la división por cero escondida en una cuenta; y las pruebas por ejemplo que fingen ser generales.
 
@@ -298,7 +298,7 @@ Un ejemplo de circularidad: «este método es fiable porque siempre da buenos re
 
 Lo que cuesta es detectarlo cuando el error está disfrazado de pasos plausibles. Conecta con Implicación, con Contraejemplos y con Lectura y crítica de una prueba.
 
-### B05-C30 — Conjetura frente a teorema
+### B05-C20 — Conjetura frente a teorema
 
 Una conjetura es una afirmación que se cree cierta, pero no está demostrada. Un teorema es una afirmación demostrada. La clase se dedica a mantener esa frontera limpia. Una conjetura puede tener muchísimos casos a favor y seguir siendo conjetura, y puede ser falsa. Un teorema, aunque sea poco intuitivo, no es opinable mientras su prueba sea correcta.
 
@@ -306,7 +306,7 @@ Dos ejemplos conocidos de conjeturas abiertas: la de Goldbach, que dice que todo
 
 Lo que cuesta es resistir el deseo de que lo muy probable se dé por demostrado. Conecta con Contraejemplos, con Errores lógicos y con Demostraciones asistidas por computador.
 
-### B05-C31 — Demostraciones asistidas por computador
+### B05-C21 — Demostraciones asistidas por computador
 
 La computación se mete en las demostraciones de dos maneras. En una, el ordenador comprueba un número enorme de casos que una persona no podría revisar. En otra, un asistente de pruebas verifica que cada paso de una demostración formal sigue las reglas. Son cosas distintas: la primera plantea la pregunta de si confiamos en el programa, y la segunda baja esa confianza a un núcleo pequeño y revisable.
 
@@ -314,7 +314,7 @@ Un ejemplo conocido es el teorema de los cuatro colores, cuya prueba histórica 
 
 Lo que cuesta es entender que correr un programa no es probar nada si no se justifica que el programa es correcto. Conecta con Conjetura frente a teorema y con Lectura y crítica de una prueba.
 
-### B05-C32 — Lectura y crítica de una prueba
+### B05-C22 — Lectura y crítica de una prueba
 
 La clase final entrena la lectura activa. Leer una prueba no es seguirla con la vista; es comprobar cada paso, anotar qué se supone y qué se concluye, identificar la técnica y buscar los huecos. La pregunta guía es: ¿qué obligaría a esta prueba a fallar? Para responderla se cambian hipótesis, se prueban casos extremos y se intenta reescribir el argumento con otras palabras.
 
