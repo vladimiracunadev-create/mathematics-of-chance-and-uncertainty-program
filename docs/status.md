@@ -39,7 +39,7 @@ Nombre recomendado de repositorio: `mathematics-of-chance-and-uncertainty-progra
 
 Desarrolladas (estado «desarrollada; revisión independiente pendiente», validadas con `scripts/validate_lesson.py --run-code`): las 254 clases de los bloques B01 a B11.
 
-**Extensión:** 28 clases cumplen el estándar de 5.000 palabras, 3 SVG y 5 ejercicios. Otras 226 desarrolladas son versiones breves (aproximadamente 1.000 a 1.800 palabras, 2 SVG), listadas en `curriculum/pendientes-ampliacion.json`.
+**Extensión:** 43 clases cumplen el estándar de 5.000 palabras, 3 SVG y 5 ejercicios. Otras 211 desarrolladas son versiones breves (aproximadamente 1.000 a 1.800 palabras, 2 SVG), listadas en `curriculum/pendientes-ampliacion.json`.
 
 Limitaciones: ninguna está revisada ni aprobada por una persona; las referencias que no se abrieron están marcadas «consulta en línea no verificada»; el borrador fue redactado con asistencia de IA. Las 2.489 clases restantes siguen en estado «temario revisado; desarrollo pendiente». La meta de 13.715.000 palabras, 8.229 SVG y 13.715 ejercicios NO está cumplida (≈0,2 %). Siguiente: B01-C11 y el resto de B01 por orden de prerrequisitos. Guía: `docs/guia-redaccion-clase.md`.
 

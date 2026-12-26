@@ -29,7 +29,7 @@ Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). E
 
 ## Sin publicar (sigue en 0.1.0)
 
-- **Clases desarrolladas: los bloques B01 a B11** (254 clases; 28 cumplen el estándar de 5.000 palabras, 3 SVG y 5 ejercicios, y 226 son versiones breves por ampliar); sin revisión humana independiente.
+- **Clases desarrolladas: los bloques B01 a B11** (254 clases; 43 cumplen el estándar de 5.000 palabras, 3 SVG y 5 ejercicios, y 211 son versiones breves por ampliar); sin revisión humana independiente.
 - **Bloque B02 con sus 21 clases desarrolladas** (41 en total), con 2 SVG, ejercicios resueltos, laboratorio en Python y referencias cada una; sin revisión humana independiente.
 - **Bloque B01 con sus 20 clases desarrolladas**: 15 clases nuevas, cada una con 2 SVG, ejercicios resueltos, laboratorio en Python y referencias; sin revisión humana independiente.
 - **Estándar de clase**: al menos 5.000 palabras de prosa, 3 SVG y 5 ejercicios. 226 clases ya publicadas son versiones breves pendientes de ampliar.
