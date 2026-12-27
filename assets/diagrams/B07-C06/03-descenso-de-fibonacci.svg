@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Descenso de los valores en Euclides con 144 y 89</title>
+<desc>Barras con los valores sucesivos del algoritmo de Euclides para 144 y 89: 144, 89, 55, 34, 21, 13, 8, 5, 3, 2, 1, 0. Una línea discontinua muestra la cota que baja a la mitad cada dos pasos; las barras siempre quedan por debajo.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="21" text-anchor="middle" fill="#0f172a" font-weight="bold">El descenso más lento posible: Euclides con 144 y 89</text>
+<line x1="120" y1="440" x2="930" y2="440" stroke="#334155" stroke-width="2"/>
+<g fill="#3b82f6" stroke="#1e3a8a" stroke-width="1.5">
+<rect x="130" y="94" width="50" height="346"/>
+<rect x="196" y="226" width="50" height="214"/>
+<rect x="262" y="308" width="50" height="132"/>
+<rect x="328" y="358" width="50" height="82"/>
+<rect x="394" y="390" width="50" height="50"/>
+<rect x="460" y="409" width="50" height="31"/>
+<rect x="526" y="421" width="50" height="19"/>
+<rect x="592" y="428" width="50" height="12"/>
+<rect x="658" y="433" width="50" height="7"/>
+<rect x="724" y="435" width="50" height="5"/>
+<rect x="790" y="438" width="50" height="2"/>
+</g>
+<polyline points="155,94 221,196 287,267 353,318 419,354 485,379 551,397 617,410 683,418 749,425 815,429 881,432" fill="none" stroke="#dc2626" stroke-width="2.5" stroke-dasharray="8 6"/>
+<g fill="#dc2626">
+<circle cx="155" cy="94" r="4"/>
+<circle cx="287" cy="267" r="4"/>
+<circle cx="419" cy="354" r="4"/>
+<circle cx="551" cy="397" r="4"/>
+<circle cx="683" cy="418" r="4"/>
+<circle cx="815" cy="429" r="4"/>
+</g>
+<g font-size="14" fill="#0f172a" text-anchor="middle" font-weight="bold">
+<text x="155" y="464">144</text>
+<text x="221" y="464">89</text>
+<text x="287" y="464">55</text>
+<text x="353" y="464">34</text>
+<text x="419" y="464">21</text>
+<text x="485" y="464">13</text>
+<text x="551" y="464">8</text>
+<text x="617" y="464">5</text>
+<text x="683" y="464">3</text>
+<text x="749" y="464">2</text>
+<text x="815" y="464">1</text>
+<text x="881" y="464">0</text>
+</g>
+<g font-size="14" fill="#475569" text-anchor="middle">
+<text x="155" y="486">paso 0</text>
+<text x="221" y="486">1</text>
+<text x="287" y="486">2</text>
+<text x="353" y="486">3</text>
+<text x="419" y="486">4</text>
+<text x="485" y="486">5</text>
+<text x="551" y="486">6</text>
+<text x="617" y="486">7</text>
+<text x="683" y="486">8</text>
+<text x="749" y="486">9</text>
+<text x="815" y="486">10</text>
+<text x="881" y="486">11</text>
+</g>
+<text x="500" y="112" font-size="16" fill="#0f172a">Barras: valores sucesivos de Euclides con 144 y 89.</text>
+<text x="500" y="136" font-size="16" fill="#dc2626">Línea discontinua: 144 dividido entre 2 cada dos pasos.</text>
+<text x="40" y="524" font-size="16" fill="#0f172a">Las barras siempre quedan bajo la línea: dos pasos reducen el mayor a menos de la mitad.</text>
+<text x="40" y="548" font-size="16" fill="#0f172a">Con Fibonacci todos los cocientes valen 1, y el descenso es el más lento posible.</text>
+</svg>
