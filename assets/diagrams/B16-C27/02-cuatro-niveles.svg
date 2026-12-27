@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Imposible, probabilidad cero, probabilidad uno y seguro</title>
+<desc>Cuatro cajas en fila para un punto elegido al azar en el segmento de 0 a 1. Imposible: el punto está fuera del segmento, probabilidad 0 y lógicamente imposible. Probabilidad 0 pero posible: el punto es exactamente un medio. Probabilidad 1 pero no seguro: el punto es distinto de un medio. Seguro: el punto está en el segmento, probabilidad 1 y lógicamente cierto.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un punto al azar en [0, 1]: cuatro tipos de suceso</text>
+<g stroke="#334155" stroke-width="2">
+<rect x="30" y="100" width="215" height="290" fill="#fee2e2"/>
+<rect x="265" y="100" width="215" height="290" fill="#fef3c7"/>
+<rect x="500" y="100" width="215" height="290" fill="#fef3c7"/>
+<rect x="735" y="100" width="215" height="290" fill="#dcfce7"/>
+</g>
+<g font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">
+<text x="137" y="135">Imposible</text><text x="372" y="135">Casi imposible</text>
+<text x="607" y="135">Casi seguro</text><text x="842" y="135">Seguro</text>
+</g>
+<g font-size="16" text-anchor="middle" fill="#0f172a">
+<text x="137" y="175">«el punto queda</text><text x="137" y="197">fuera de [0, 1]»</text>
+<text x="372" y="175">«el punto es</text><text x="372" y="197">exactamente 1/2»</text>
+<text x="607" y="175">«el punto es</text><text x="607" y="197">distinto de 1/2»</text>
+<text x="842" y="175">«el punto queda</text><text x="842" y="197">dentro de [0, 1]»</text>
+</g>
+<g font-size="28" text-anchor="middle" fill="#dc2626" font-weight="bold">
+<text x="137" y="260">P = 0</text><text x="372" y="260">P = 0</text><text x="607" y="260">P = 1</text><text x="842" y="260">P = 1</text>
+</g>
+<g font-size="16" text-anchor="middle" fill="#0f172a">
+<text x="137" y="310">no puede ocurrir</text><text x="137" y="332">en ningún caso</text>
+<text x="372" y="310">puede ocurrir:</text><text x="372" y="332">algún punto sale</text>
+<text x="607" y="310">puede fallar:</text><text x="607" y="332">el 1/2 es posible</text>
+<text x="842" y="310">ocurre siempre,</text><text x="842" y="332">sin excepción</text>
+</g>
+<text x="137" y="425" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">lógica</text>
+<text x="842" y="425" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">lógica</text>
+<text x="490" y="425" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">solo probabilidad</text>
+<text x="500" y="475" font-size="18" text-anchor="middle" fill="#0f172a">Las dos cajas centrales son las que confunde la intuición.</text>
+<text x="500" y="510" font-size="16" text-anchor="middle" fill="#475569">En un espacio finito con pesos positivos, P = 0 e imposible coinciden, y P = 1 y seguro también.</text>
+</svg>

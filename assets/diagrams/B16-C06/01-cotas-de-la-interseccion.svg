@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cotas de la intersección cuando P(A) es 0,6 y P(B) es 0,7</title>
+<desc>Tres disposiciones de dos barras sobre un segmento de longitud 1, cuyos anchos son 0,6 para A y 0,7 para B. Cuando B está alineada con A, la intersección vale 0,6, que es el máximo. Cuando B se coloca al otro extremo, la intersección vale 0,3, que es el mínimo. Una disposición intermedia da 0,42, el producto 0,6 por 0,7.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">P(A) = 0,6 y P(B) = 0,7: ¿cuánto puede valer P(A ∩ B)?</text>
+<g stroke="#334155" stroke-width="1.5">
+<rect x="100" y="80" width="480" height="30" fill="#7dd3fc"/>
+<rect x="100" y="115" width="560" height="30" fill="#fdba74"/>
+<rect x="100" y="80" width="480" height="65" fill="none" stroke="#16a34a" stroke-width="4"/>
+<rect x="100" y="230" width="480" height="30" fill="#7dd3fc"/>
+<rect x="340" y="265" width="560" height="30" fill="#fdba74"/>
+<rect x="340" y="230" width="240" height="65" fill="none" stroke="#16a34a" stroke-width="4"/>
+<rect x="100" y="380" width="480" height="30" fill="#7dd3fc"/>
+<rect x="244" y="415" width="560" height="30" fill="#fdba74"/>
+<rect x="244" y="380" width="336" height="65" fill="none" stroke="#16a34a" stroke-width="4"/>
+</g>
+<g font-size="18" fill="#0f172a" font-weight="bold">
+<text x="110" y="102">A</text><text x="110" y="137">B</text>
+<text x="110" y="252">A</text><text x="350" y="287">B</text>
+<text x="110" y="402">A</text><text x="254" y="437">B</text>
+</g>
+<g font-size="18" fill="#0f172a">
+<text x="700" y="102" font-weight="bold">Máximo: 0,6</text>
+<text x="700" y="128" font-size="16">B contiene a A: A ⊆ B</text>
+<text x="100" y="322" font-weight="bold">Mínimo: 0,3</text>
+<text x="230" y="322" font-size="16">las barras solo comparten el tramo central</text>
+<text x="100" y="472" font-weight="bold">Intermedio: 0,42</text>
+<text x="270" y="472" font-size="16">es 0,6 · 0,7, el valor del caso independiente</text>
+</g>
+<g stroke="#334155" stroke-width="1.5">
+<line x1="100" y1="505" x2="900" y2="505"/>
+<line x1="100" y1="498" x2="100" y2="512"/>
+<line x1="500" y1="498" x2="500" y2="512"/>
+<line x1="900" y1="498" x2="900" y2="512"/>
+</g>
+<g font-size="16" fill="#475569" text-anchor="middle">
+<text x="100" y="532">0</text><text x="500" y="532">0,5</text><text x="900" y="532">1</text>
+</g>
+<text x="500" y="160" font-size="16" text-anchor="middle" fill="#16a34a">marco verde: A ∩ B</text>
+</svg>

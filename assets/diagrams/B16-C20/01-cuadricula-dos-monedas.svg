@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Tres eventos independientes por pares pero no mutuamente, con dos monedas</title>
+<desc>Cuadrícula de dos por dos con los cuatro resultados de dos monedas. El evento A es que la primera sea cara y ocupa la fila superior. El evento B es que la segunda sea cara y ocupa la columna izquierda. El evento C es que las dos coincidan y ocupa la diagonal. Cada pareja se cruza solo en cara-cara, con probabilidad 1/4, que es el producto de 1/2 por 1/2. Los tres a la vez también se cruzan solo en cara-cara, con probabilidad 1/4 y no 1/8.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Dos monedas, tres eventos, un solo cruce común</text>
+<text x="215" y="108" font-size="18" text-anchor="middle" fill="#0f172a">segunda: cara</text>
+<text x="435" y="108" font-size="18" text-anchor="middle" fill="#0f172a">segunda: cruz</text>
+<text x="100" y="205" font-size="18" text-anchor="end" fill="#0f172a">primera:</text>
+<text x="100" y="228" font-size="18" text-anchor="end" fill="#0f172a">cara</text>
+<text x="100" y="385" font-size="18" text-anchor="end" fill="#0f172a">primera:</text>
+<text x="100" y="408" font-size="18" text-anchor="end" fill="#0f172a">cruz</text>
+<rect x="110" y="120" width="210" height="150" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<rect x="330" y="120" width="210" height="150" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<rect x="110" y="280" width="210" height="150" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+<rect x="330" y="280" width="210" height="150" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+<rect x="116" y="126" width="198" height="138" fill="none" stroke="#f97316" stroke-width="5"/>
+<rect x="116" y="286" width="198" height="138" fill="none" stroke="#f97316" stroke-width="5"/>
+<line x1="125" y1="135" x2="305" y2="255" stroke="#16a34a" stroke-width="3" stroke-dasharray="10 6"/>
+<text x="215" y="205" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">CC</text>
+<text x="215" y="235" font-size="16" text-anchor="middle" fill="#0f172a">A, B y C</text>
+<text x="435" y="205" font-size="22" text-anchor="middle" fill="#0f172a">CX</text>
+<text x="435" y="235" font-size="16" text-anchor="middle" fill="#0f172a">solo A</text>
+<text x="215" y="365" font-size="22" text-anchor="middle" fill="#0f172a">XC</text>
+<text x="215" y="395" font-size="16" text-anchor="middle" fill="#0f172a">solo B</text>
+<text x="435" y="365" font-size="22" text-anchor="middle" fill="#0f172a">XX</text>
+<text x="435" y="395" font-size="16" text-anchor="middle" fill="#0f172a">solo C</text>
+<rect x="590" y="120" width="380" height="330" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1"/>
+<text x="610" y="152" font-size="18" fill="#0f172a" font-weight="bold">Eventos</text>
+<text x="610" y="180" font-size="16" fill="#0f172a">A: la primera es cara (fondo azul)</text>
+<text x="610" y="205" font-size="16" fill="#0f172a">B: la segunda es cara (marco naranja)</text>
+<text x="610" y="230" font-size="16" fill="#0f172a">C: las dos coinciden (línea verde)</text>
+<text x="610" y="268" font-size="18" fill="#0f172a" font-weight="bold">Comprobación</text>
+<text x="610" y="296" font-size="16" fill="#0f172a">P(A y B) = 1/4 = 1/2 por 1/2</text>
+<text x="610" y="321" font-size="16" fill="#0f172a">P(A y C) = 1/4 = 1/2 por 1/2</text>
+<text x="610" y="346" font-size="16" fill="#0f172a">P(B y C) = 1/4 = 1/2 por 1/2</text>
+<text x="610" y="381" font-size="16" fill="#dc2626" font-weight="bold">P(A, B y C) = 1/4</text>
+<text x="610" y="406" font-size="16" fill="#dc2626" font-weight="bold">pero 1/2 por 1/2 por 1/2 = 1/8</text>
+<text x="610" y="436" font-size="16" fill="#0f172a">Por pares sí; mutuamente no.</text>
+<text x="500" y="500" font-size="16" text-anchor="middle" fill="#475569">Dos de los eventos determinan el tercero: si ocurren A y B, C ocurre con certeza.</text>
+</svg>

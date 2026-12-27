@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cómo decidir entre cálculo exacto y simulación</title>
+<desc>Diagrama de decisión en tres preguntas. Si hay fórmula o recurrencia exacta, se calcula con fracciones. Si no, y se pueden enumerar todos los casos, se enumera y cuenta. Si no, y el suceso es raro, la simulación simple falla y hay que cambiar de método. Si no es raro, se simula y se declara el error de más y menos 1,96 errores estándar.</desc>
+<defs>
+<marker id="flecha" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse">
+<path d="M 0 0 L 12 6 L 0 12 z" fill="#334155"/>
+</marker>
+</defs>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">¿Exacto o simulado? Tres preguntas en orden</text>
+<g fill="#ffffff" stroke="#334155" stroke-width="2">
+<rect x="40" y="70" width="380" height="90"/>
+<rect x="40" y="200" width="380" height="90"/>
+<rect x="40" y="330" width="380" height="90"/>
+</g>
+<g fill="#dcfce7" stroke="#334155" stroke-width="2">
+<rect x="560" y="70" width="400" height="90"/>
+<rect x="560" y="200" width="400" height="90"/>
+</g>
+<rect x="560" y="330" width="400" height="90" fill="#fee2e2" stroke="#334155" stroke-width="2"/>
+<rect x="40" y="460" width="920" height="70" fill="#dbeafe" stroke="#334155" stroke-width="2"/>
+<g font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">
+<text x="230" y="108">1. ¿Hay fórmula o</text><text x="230" y="134">recurrencia exacta?</text>
+<text x="230" y="238">2. ¿Se pueden enumerar</text><text x="230" y="264">todos los casos?</text>
+<text x="230" y="368">3. ¿El suceso es raro?</text><text x="230" y="394">(p menor que 1/n)</text>
+</g>
+<g font-size="18" text-anchor="middle" fill="#0f172a">
+<text x="760" y="108">Sí: cálculo exacto</text><text x="760" y="134">con fracciones</text>
+<text x="760" y="238">Sí: enumerar y contar</text><text x="760" y="264">(hasta unos 10 millones)</text>
+<text x="760" y="368">Sí: la simulación simple falla;</text><text x="760" y="394">cambiar de método o de modelo</text>
+<text x="500" y="502">No a las tres: simular, repetir con otras semillas y declarar ± 1,96 EE</text>
+</g>
+<g stroke="#334155" stroke-width="3" fill="none">
+<line x1="420" y1="115" x2="556" y2="115" marker-end="url(#flecha)"/>
+<line x1="420" y1="245" x2="556" y2="245" marker-end="url(#flecha)"/>
+<line x1="420" y1="375" x2="556" y2="375" marker-end="url(#flecha)"/>
+<line x1="230" y1="160" x2="230" y2="196" marker-end="url(#flecha)"/>
+<line x1="230" y1="290" x2="230" y2="326" marker-end="url(#flecha)"/>
+<line x1="230" y1="420" x2="230" y2="456" marker-end="url(#flecha)"/>
+</g>
+<g font-size="16" fill="#334155">
+<text x="470" y="106" text-anchor="middle">sí</text><text x="470" y="236" text-anchor="middle">sí</text><text x="470" y="366" text-anchor="middle">sí</text>
+<text x="244" y="184">no</text><text x="244" y="314">no</text><text x="244" y="444">no</text>
+</g>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Probabilidad de cara tras k caras seguidas: siempre un medio</title>
+<desc>Seis barras de la misma altura, 0,5, para k de 1 a 6 caras seguidas al inicio de una sucesión de siete lanzamientos. Debajo de cada barra figuran los casos: 32 de 64, 16 de 32, 8 de 16, 4 de 8, 2 de 4 y 1 de 2.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La moneda no recuerda: tras k caras, la siguiente es cara con 1/2</text>
+<line x1="100" y1="400" x2="920" y2="400" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="90" x2="100" y2="400" stroke="#334155" stroke-width="2"/>
+<g font-size="16" fill="#475569" text-anchor="end">
+<text x="92" y="405">0</text><text x="92" y="250">0,5</text><text x="92" y="100">1</text>
+</g>
+<line x1="100" y1="245" x2="920" y2="245" stroke="#dc2626" stroke-width="2" stroke-dasharray="10 6"/>
+<g stroke="#334155" stroke-width="1.5" fill="#7dd3fc">
+<rect x="130" y="245" width="90" height="155"/>
+<rect x="260" y="245" width="90" height="155"/>
+<rect x="390" y="245" width="90" height="155"/>
+<rect x="520" y="245" width="90" height="155"/>
+<rect x="650" y="245" width="90" height="155"/>
+<rect x="780" y="245" width="90" height="155"/>
+</g>
+<g font-size="20" fill="#0f172a" text-anchor="middle" font-weight="bold">
+<text x="175" y="330">1/2</text><text x="305" y="330">1/2</text><text x="435" y="330">1/2</text><text x="565" y="330">1/2</text><text x="695" y="330">1/2</text><text x="825" y="330">1/2</text>
+</g>
+<g font-size="18" fill="#0f172a" text-anchor="middle">
+<text x="175" y="428">k = 1</text><text x="305" y="428">k = 2</text><text x="435" y="428">k = 3</text><text x="565" y="428">k = 4</text><text x="695" y="428">k = 5</text><text x="825" y="428">k = 6</text>
+</g>
+<g font-size="16" fill="#475569" text-anchor="middle">
+<text x="175" y="455">32 de 64</text><text x="305" y="455">16 de 32</text><text x="435" y="455">8 de 16</text><text x="565" y="455">4 de 8</text><text x="695" y="455">2 de 4</text><text x="825" y="455">1 de 2</text>
+</g>
+<text x="500" y="500" font-size="18" text-anchor="middle" fill="#0f172a">Se cuentan las sucesiones de 7 lanzamientos que empiezan con k caras y, entre ellas, las que siguen con cara.</text>
+<text x="500" y="530" font-size="16" text-anchor="middle" fill="#475569">Que cada barra mida lo mismo es la independencia de los lanzamientos, no un efecto de la racha.</text>
+</svg>

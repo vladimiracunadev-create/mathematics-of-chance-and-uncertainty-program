@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Árbol de dos extracciones con reemplazo de una urna con 5 bolas rojas y 3 azules</title>
+<desc>Árbol de probabilidades. En cada extracción la bola roja sale con probabilidad 5/8 y la azul con 3/8, porque la urna se restituye. Los cuatro resultados de dos extracciones son rojo-rojo con 25/64, rojo-azul con 15/64, azul-rojo con 15/64 y azul-azul con 9/64, que suman 1.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La urna se restituye: las ramas se repiten</text>
+<circle cx="80" cy="290" r="14" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="80" y="325" font-size="16" text-anchor="middle" fill="#0f172a">inicio</text>
+<line x1="94" y1="283" x2="326" y2="170" stroke="#334155" stroke-width="2"/>
+<line x1="94" y1="297" x2="326" y2="410" stroke="#334155" stroke-width="2"/>
+<text x="180" y="205" font-size="18" fill="#0f172a">5/8</text>
+<text x="180" y="395" font-size="18" fill="#0f172a">3/8</text>
+<circle cx="340" cy="165" r="22" fill="#fca5a5" stroke="#7f1d1d" stroke-width="2"/>
+<text x="340" y="172" font-size="20" text-anchor="middle" fill="#0f172a">R</text>
+<circle cx="340" cy="415" r="22" fill="#93c5fd" stroke="#1e3a8a" stroke-width="2"/>
+<text x="340" y="422" font-size="20" text-anchor="middle" fill="#0f172a">A</text>
+<line x1="360" y1="155" x2="586" y2="105" stroke="#334155" stroke-width="2"/>
+<line x1="360" y1="175" x2="586" y2="225" stroke="#334155" stroke-width="2"/>
+<line x1="360" y1="405" x2="586" y2="355" stroke="#334155" stroke-width="2"/>
+<line x1="360" y1="425" x2="586" y2="475" stroke="#334155" stroke-width="2"/>
+<text x="450" y="115" font-size="18" fill="#0f172a">5/8</text>
+<text x="450" y="205" font-size="18" fill="#0f172a">3/8</text>
+<text x="450" y="365" font-size="18" fill="#0f172a">5/8</text>
+<text x="450" y="455" font-size="18" fill="#0f172a">3/8</text>
+<circle cx="600" cy="100" r="22" fill="#fca5a5" stroke="#7f1d1d" stroke-width="2"/>
+<text x="600" y="107" font-size="20" text-anchor="middle" fill="#0f172a">R</text>
+<circle cx="600" cy="230" r="22" fill="#93c5fd" stroke="#1e3a8a" stroke-width="2"/>
+<text x="600" y="237" font-size="20" text-anchor="middle" fill="#0f172a">A</text>
+<circle cx="600" cy="350" r="22" fill="#fca5a5" stroke="#7f1d1d" stroke-width="2"/>
+<text x="600" y="357" font-size="20" text-anchor="middle" fill="#0f172a">R</text>
+<circle cx="600" cy="480" r="22" fill="#93c5fd" stroke="#1e3a8a" stroke-width="2"/>
+<text x="600" y="487" font-size="20" text-anchor="middle" fill="#0f172a">A</text>
+<text x="650" y="107" font-size="18" fill="#0f172a">RR: 5/8 por 5/8 = 25/64</text>
+<text x="650" y="237" font-size="18" fill="#0f172a">RA: 5/8 por 3/8 = 15/64</text>
+<text x="650" y="357" font-size="18" fill="#0f172a">AR: 3/8 por 5/8 = 15/64</text>
+<text x="650" y="487" font-size="18" fill="#0f172a">AA: 3/8 por 3/8 = 9/64</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#475569">Suma de las cuatro hojas: 25/64 + 15/64 + 15/64 + 9/64 = 64/64 = 1</text>
+</svg>

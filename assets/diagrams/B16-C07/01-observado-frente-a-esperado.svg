@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Casos observados y casos esperados bajo independencia en dos tablas de dos por dos</title>
+<desc>A la izquierda, los eventos primer dado par y suma par: las cuatro celdas observadas valen 9 y coinciden con las esperadas, de modo que son independientes. A la derecha, los eventos suma al menos 10 y primer dado seis: las celdas observadas valen 3, 3, 3 y 27 y las esperadas 1, 5, 5 y 25, de modo que no son independientes.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Independencia: lo observado coincide con lo esperado</text>
+<text x="275" y="85" font-size="20" text-anchor="middle" fill="#166534" font-weight="bold">Independientes</text>
+<text x="275" y="110" font-size="16" text-anchor="middle" fill="#0f172a">D: primer dado par · E: suma par</text>
+<text x="745" y="85" font-size="20" text-anchor="middle" fill="#991b1b" font-weight="bold">No independientes</text>
+<text x="745" y="110" font-size="16" text-anchor="middle" fill="#0f172a">A: suma ≥ 10 · F: primer dado seis</text>
+<g stroke="#334155" stroke-width="2">
+<rect x="95" y="190" width="170" height="110" fill="#bbf7d0"/>
+<rect x="265" y="190" width="170" height="110" fill="#bbf7d0"/>
+<rect x="95" y="300" width="170" height="110" fill="#bbf7d0"/>
+<rect x="265" y="300" width="170" height="110" fill="#bbf7d0"/>
+<rect x="565" y="190" width="170" height="110" fill="#fecaca"/>
+<rect x="735" y="190" width="170" height="110" fill="#fecaca"/>
+<rect x="565" y="300" width="170" height="110" fill="#fecaca"/>
+<rect x="735" y="300" width="170" height="110" fill="#fecaca"/>
+</g>
+<g font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold">
+<text x="180" y="170">E</text><text x="350" y="170">Eᶜ</text>
+<text x="650" y="170">F</text><text x="820" y="170">Fᶜ</text>
+</g>
+<g font-size="16" fill="#0f172a" text-anchor="end" font-weight="bold">
+<text x="85" y="250">D</text><text x="85" y="360">Dᶜ</text>
+<text x="555" y="250">A</text><text x="555" y="360">Aᶜ</text>
+</g>
+<g font-size="36" fill="#0f172a" text-anchor="middle" font-weight="bold">
+<text x="180" y="248">9</text><text x="350" y="248">9</text><text x="180" y="358">9</text><text x="350" y="358">9</text>
+<text x="650" y="248">3</text><text x="820" y="248">3</text><text x="650" y="358">3</text><text x="820" y="358">27</text>
+</g>
+<g font-size="16" fill="#334155" text-anchor="middle">
+<text x="180" y="278">esperado 9</text><text x="350" y="278">esperado 9</text><text x="180" y="388">esperado 9</text><text x="350" y="388">esperado 9</text>
+<text x="650" y="278">esperado 1</text><text x="820" y="278">esperado 5</text><text x="650" y="388">esperado 5</text><text x="820" y="388">esperado 25</text>
+</g>
+<text x="275" y="450" font-size="18" text-anchor="middle" fill="#0f172a">9 · 9 = 9 · 9</text>
+<text x="745" y="450" font-size="18" text-anchor="middle" fill="#0f172a">3 · 27 = 81 ≠ 3 · 3 = 9</text>
+<text x="500" y="500" font-size="18" text-anchor="middle" fill="#0f172a">Esperado = (total de la fila · total de la columna) / 36.</text>
+<text x="500" y="530" font-size="16" text-anchor="middle" fill="#475569">Si todas las celdas coinciden con lo esperado, los eventos son independientes.</text>
+</svg>

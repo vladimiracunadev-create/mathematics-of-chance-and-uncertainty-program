@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Inclusión y exclusión con tres eventos: divisibles por 2, 3 y 5 entre 1 y 100</title>
+<desc>Tres círculos que se solapan con los recuentos de cada zona para los números del 1 al 100: solo múltiplos de 2, 27; solo de 3, 14; solo de 5, 7; de 2 y 3 sin 5, 13; de 2 y 5 sin 3, 7; de 3 y 5 sin 2, 3; de los tres, 3. La unión tiene 74 números.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Tres eventos: se suma, se resta y se vuelve a sumar</text>
+<circle cx="390" cy="230" r="100" fill="#bae6fd" fill-opacity="0.75" stroke="#0f172a" stroke-width="2.5"/>
+<circle cx="510" cy="230" r="100" fill="#fed7aa" fill-opacity="0.75" stroke="#0f172a" stroke-width="2.5"/>
+<circle cx="450" cy="330" r="100" fill="#bbf7d0" fill-opacity="0.75" stroke="#0f172a" stroke-width="2.5"/>
+<g font-size="22" fill="#0f172a" text-anchor="middle" font-weight="bold">
+<text x="335" y="217">27</text>
+<text x="565" y="217">14</text>
+<text x="450" y="405">7</text>
+<text x="450" y="188">13</text>
+<text x="383" y="305">7</text>
+<text x="517" y="305">3</text>
+<text x="450" y="262">3</text>
+</g>
+<g font-size="18" fill="#0f172a" text-anchor="middle" font-weight="bold">
+<text x="300" y="130">÷ 2: 50</text>
+<text x="600" y="130">÷ 3: 33</text>
+<text x="450" y="460">÷ 5: 20</text>
+</g>
+<g font-size="18" fill="#0f172a">
+<text x="660" y="170" font-weight="bold">Paso 1: sumar los tres</text>
+<text x="660" y="196">50 + 33 + 20 = 103</text>
+<text x="660" y="240" font-weight="bold">Paso 2: restar los pares</text>
+<text x="660" y="266">16 + 10 + 6 = 32</text>
+<text x="660" y="310" font-weight="bold">Paso 3: sumar el triple</text>
+<text x="660" y="336">3</text>
+<text x="660" y="380" font-weight="bold">103 − 32 + 3 = 74</text>
+<text x="660" y="406">P = 74/100</text>
+</g>
+<text x="500" y="505" font-size="16" text-anchor="middle" fill="#475569">Los números de dentro son cuántos enteros del 1 al 100 caen exactamente en esa zona; suman 74.</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#475569">Los 26 enteros restantes no son múltiplos de 2, de 3 ni de 5.</text>
+</svg>

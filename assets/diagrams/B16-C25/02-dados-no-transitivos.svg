@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Dados no transitivos de Efron</title>
+<desc>Cuatro dados A, B, C y D colocados en un ciclo. A tiene caras 4,4,4,4,0,0; B tiene seis caras con 3; C tiene 6,6,2,2,2,2; D tiene 5,5,5,1,1,1. Cada dado vence al siguiente con probabilidad 2/3 y D vence a A con probabilidad 2/3, de modo que no hay un dado mejor que todos.</desc>
+<defs>
+<marker id="flecha" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse">
+<path d="M 0 0 L 12 6 L 0 12 z" fill="#dc2626"/>
+</marker>
+</defs>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cuatro dados en ciclo: «vence con probabilidad 2/3 a»</text>
+<g fill="#ffffff" stroke="#334155" stroke-width="2">
+<rect x="60" y="110" width="260" height="100"/>
+<rect x="560" y="110" width="260" height="100"/>
+<rect x="560" y="330" width="260" height="100"/>
+<rect x="60" y="330" width="260" height="100"/>
+</g>
+<g font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">
+<text x="190" y="148">Dado A</text><text x="690" y="148">Dado B</text>
+<text x="690" y="368">Dado C</text><text x="190" y="368">Dado D</text>
+</g>
+<g font-size="18" text-anchor="middle" fill="#0f172a">
+<text x="190" y="182">4, 4, 4, 4, 0, 0</text><text x="690" y="182">3, 3, 3, 3, 3, 3</text>
+<text x="690" y="402">6, 6, 2, 2, 2, 2</text><text x="190" y="402">5, 5, 5, 1, 1, 1</text>
+</g>
+<g stroke="#dc2626" stroke-width="4" fill="none">
+<line x1="320" y1="160" x2="556" y2="160" marker-end="url(#flecha)"/>
+<line x1="690" y1="210" x2="690" y2="326" marker-end="url(#flecha)"/>
+<line x1="560" y1="380" x2="324" y2="380" marker-end="url(#flecha)"/>
+<line x1="190" y1="330" x2="190" y2="214" marker-end="url(#flecha)"/>
+</g>
+<g font-size="22" fill="#dc2626" font-weight="bold">
+<text x="438" y="148" text-anchor="middle">2/3</text>
+<text x="708" y="276">2/3</text>
+<text x="438" y="368" text-anchor="middle">2/3</text>
+<text x="172" y="276" text-anchor="end">2/3</text>
+</g>
+<text x="440" y="262" font-size="18" text-anchor="middle" fill="#0f172a">A vence a B, B vence a C,</text>
+<text x="440" y="288" font-size="18" text-anchor="middle" fill="#0f172a">C vence a D y D vence a A</text>
+<text x="500" y="490" font-size="18" text-anchor="middle" fill="#0f172a">Medias de las caras: A 2,67 · B 3 · C 3,33 · D 3</text>
+<text x="500" y="525" font-size="16" text-anchor="middle" fill="#475569">La relación «vence con mayor probabilidad» no es transitiva: ningún dado es el mejor.</text>
+</svg>

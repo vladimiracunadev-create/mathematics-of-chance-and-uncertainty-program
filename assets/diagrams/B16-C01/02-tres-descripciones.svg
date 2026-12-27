@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Tres espacios muestrales para el mismo experimento</title>
+<desc>Tres cajas que describen el lanzamiento de dos dados: 36 pares ordenados, 21 pares sin orden y 11 sumas. Solo la primera descripción tiene resultados equiprobables.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un experimento, tres espacios muestrales</text>
+<text x="500" y="80" font-size="18" text-anchor="middle" fill="#475569">Experimento: lanzar dos dados honestos y distinguibles</text>
+<rect x="40" y="115" width="280" height="330" rx="10" fill="#dcfce7" stroke="#166534" stroke-width="2"/>
+<rect x="360" y="115" width="280" height="330" rx="10" fill="#fef9c3" stroke="#854d0e" stroke-width="2"/>
+<rect x="680" y="115" width="280" height="330" rx="10" fill="#fee2e2" stroke="#991b1b" stroke-width="2"/>
+<g font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">
+<text x="180" y="160">36 pares ordenados</text>
+<text x="500" y="160">21 pares sin orden</text>
+<text x="820" y="160">11 sumas</text>
+</g>
+<g font-size="18" text-anchor="middle" fill="#0f172a">
+<text x="180" y="205">(1,1), (1,2), ..., (6,6)</text>
+<text x="500" y="205">{1,1}, {1,2}, ..., {6,6}</text>
+<text x="820" y="205">2, 3, 4, ..., 12</text>
+<text x="180" y="270" font-weight="bold">¿Equiprobables? Sí</text>
+<text x="500" y="270" font-weight="bold">¿Equiprobables? No</text>
+<text x="820" y="270" font-weight="bold">¿Equiprobables? No</text>
+</g>
+<g font-size="16" text-anchor="middle" fill="#0f172a">
+<text x="180" y="315">Cada par vale 1/36.</text>
+<text x="180" y="345">El orden distingue</text>
+<text x="180" y="370">(2,5) de (5,2).</text>
+<text x="500" y="315">6 pares dobles valen 1/36.</text>
+<text x="500" y="345">15 pares mixtos valen 2/36,</text>
+<text x="500" y="370">porque esconden dos órdenes.</text>
+<text x="820" y="315">La suma 2 vale 1/36.</text>
+<text x="820" y="345">La suma 7 vale 6/36.</text>
+<text x="820" y="370">Cada suma esconde pares.</text>
+</g>
+<text x="180" y="420" font-size="16" text-anchor="middle" fill="#166534" font-weight="bold">Sirve para contar casos</text>
+<text x="500" y="420" font-size="16" text-anchor="middle" fill="#854d0e" font-weight="bold">Resume, pero deforma</text>
+<text x="820" y="420" font-size="16" text-anchor="middle" fill="#991b1b" font-weight="bold">Resume todavía más</text>
+<text x="500" y="500" font-size="18" text-anchor="middle" fill="#0f172a">Las tres descripciones son correctas. Solo una permite contar casos iguales.</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#475569">Elegir la granularidad adecuada es la primera decisión del modelo.</text>
+</svg>

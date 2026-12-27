@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Probabilidad de que alguna carta quede en su sitio</title>
+<desc>Gráfico de barras con la probabilidad de que una permutación al azar de n objetos deje al menos uno en su posición, para n de 3 a 7: 0,667, 0,625, 0,633, 0,632 y 0,632. Una línea punteada marca el valor 1 menos 1/e, aproximadamente 0,632.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Casi siempre alguna carta queda en su sitio, con n grande o pequeño</text>
+<line x1="120" y1="440" x2="900" y2="440" stroke="#334155" stroke-width="2"/>
+<line x1="120" y1="80" x2="120" y2="440" stroke="#334155" stroke-width="2"/>
+<g font-size="14" fill="#475569" text-anchor="end">
+<text x="110" y="445">0</text><text x="110" y="355">0,25</text><text x="110" y="265">0,50</text><text x="110" y="175">0,75</text><text x="110" y="85">1</text>
+</g>
+<g stroke="#334155" stroke-width="2" fill="#bae6fd">
+<rect x="170" y="200" width="100" height="240"/>
+<rect x="310" y="215" width="100" height="225"/>
+<rect x="450" y="212" width="100" height="228"/>
+<rect x="590" y="212.5" width="100" height="227.5"/>
+<rect x="730" y="212" width="100" height="228"/>
+</g>
+<g font-size="16" fill="#0f172a" text-anchor="middle">
+<text x="220" y="190">2/3</text><text x="360" y="205">5/8</text><text x="500" y="202">19/30</text><text x="640" y="202">91/144</text><text x="780" y="202">177/280</text>
+<text x="220" y="470" font-weight="bold">n = 3</text><text x="360" y="470" font-weight="bold">n = 4</text><text x="500" y="470" font-weight="bold">n = 5</text><text x="640" y="470" font-weight="bold">n = 6</text><text x="780" y="470" font-weight="bold">n = 7</text>
+<text x="220" y="492">4 de 6</text><text x="360" y="492">15 de 24</text><text x="500" y="492">76 de 120</text><text x="640" y="492">455 de 720</text><text x="780" y="492">3186 de 5040</text>
+</g>
+<line x1="120" y1="212" x2="900" y2="212" stroke="#dc2626" stroke-width="3" stroke-dasharray="10 6"/>
+<text x="900" y="105" font-size="16" text-anchor="end" fill="#b91c1c">línea punteada: 1 - 1/e, aproximadamente 0,632</text>
+<text x="500" y="530" font-size="16" text-anchor="middle" fill="#475569">Cada barra es la probabilidad calculada con inclusión y exclusión y comprobada contando todas las permutaciones.</text>
+</svg>

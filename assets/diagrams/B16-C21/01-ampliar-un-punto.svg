@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Ampliaciones sucesivas alrededor de un punto del segmento unidad</title>
+<desc>Cuatro filas. En la primera, un segmento de 0 a 1 con un tramo central de longitud 0,1 resaltado, de probabilidad 0,1. Cada fila siguiente amplía el tramo anterior y resalta su décima parte central: longitudes 0,01 y 0,001. La cuarta fila indica que el punto no tiene longitud y por tanto probabilidad cero.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un punto es el límite de tramos cada vez menores</text>
+<text x="500" y="62" font-size="16" text-anchor="middle" fill="#475569">Punto elegido al azar con distribución uniforme en el segmento de 0 a 1</text>
+<rect x="100" y="95" width="640" height="26" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<rect x="388" y="95" width="64" height="26" fill="#38bdf8" stroke="#0369a1" stroke-width="2"/>
+<text x="100" y="145" font-size="16" fill="#0f172a">0</text>
+<text x="740" y="145" font-size="16" text-anchor="end" fill="#0f172a">1</text>
+<text x="752" y="115" font-size="16" fill="#0f172a">longitud 0,1: P = 0,1</text>
+<line x1="388" y1="121" x2="100" y2="190" stroke="#94a3b8" stroke-width="1" stroke-dasharray="5 5"/>
+<line x1="452" y1="121" x2="740" y2="190" stroke="#94a3b8" stroke-width="1" stroke-dasharray="5 5"/>
+<rect x="100" y="190" width="640" height="26" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<rect x="388" y="190" width="64" height="26" fill="#38bdf8" stroke="#0369a1" stroke-width="2"/>
+<text x="752" y="210" font-size="16" fill="#0f172a">longitud 0,01: P = 0,01</text>
+<line x1="388" y1="216" x2="100" y2="285" stroke="#94a3b8" stroke-width="1" stroke-dasharray="5 5"/>
+<line x1="452" y1="216" x2="740" y2="285" stroke="#94a3b8" stroke-width="1" stroke-dasharray="5 5"/>
+<rect x="100" y="285" width="640" height="26" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<rect x="388" y="285" width="64" height="26" fill="#38bdf8" stroke="#0369a1" stroke-width="2"/>
+<text x="752" y="305" font-size="16" fill="#0f172a">longitud 0,001: P = 0,001</text>
+<line x1="388" y1="311" x2="100" y2="380" stroke="#94a3b8" stroke-width="1" stroke-dasharray="5 5"/>
+<line x1="452" y1="311" x2="740" y2="380" stroke="#94a3b8" stroke-width="1" stroke-dasharray="5 5"/>
+<rect x="100" y="380" width="640" height="26" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<line x1="420" y1="372" x2="420" y2="414" stroke="#dc2626" stroke-width="3"/>
+<text x="752" y="400" font-size="16" fill="#dc2626" font-weight="bold">el punto: P = 0</text>
+<text x="500" y="460" font-size="18" text-anchor="middle" fill="#0f172a">Cada fila amplía diez veces el tramo resaltado de la anterior.</text>
+<text x="500" y="490" font-size="18" text-anchor="middle" fill="#0f172a">La probabilidad del tramo se divide entre diez cada vez y tiende a cero.</text>
+<text x="500" y="525" font-size="16" text-anchor="middle" fill="#475569">Que el límite sea cero no impide que el punto elegido sea precisamente uno de los puntos del segmento.</text>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Tres funciones que no son probabilidades</title>
+<desc>Tabla con tres funciones sobre un espacio de cuatro resultados. La primera, tamaño dividido entre cinco, da 4/5 al espacio y falla la normalización. La segunda, el cuadrado de tamaño entre cuatro, da 1/16 y 1/16 a dos resultados y 1/4 a su unión y falla la aditividad. La tercera, tamaño menos uno dividido entre tres, da menos un tercio al vacío y falla la no negatividad.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cada función viola un axioma y se delata con un caso</text>
+<rect x="40" y="70" width="920" height="50" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="170" y="103" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Función Q(A)</text>
+<text x="500" y="103" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Caso que la delata</text>
+<text x="830" y="103" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Axioma violado</text>
+<rect x="40" y="120" width="920" height="120" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<rect x="40" y="240" width="920" height="120" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<rect x="40" y="360" width="920" height="120" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="170" y="190" font-size="20" text-anchor="middle" fill="#0f172a">|A| / 5</text>
+<text x="170" y="310" font-size="20" text-anchor="middle" fill="#0f172a">(|A| / 4) al cuadrado</text>
+<text x="170" y="430" font-size="20" text-anchor="middle" fill="#0f172a">(|A| - 1) / 3</text>
+<text x="500" y="180" font-size="16" text-anchor="middle" fill="#0f172a">Q(Ω) = 4/5, no 1</text>
+<text x="500" y="205" font-size="16" text-anchor="middle" fill="#475569">El espacio completo no pesa uno.</text>
+<text x="500" y="285" font-size="16" text-anchor="middle" fill="#0f172a">Q({1}) + Q({2}) = 1/16 + 1/16 = 1/8</text>
+<text x="500" y="310" font-size="16" text-anchor="middle" fill="#0f172a">pero Q({1, 2}) = 1/4</text>
+<text x="500" y="335" font-size="16" text-anchor="middle" fill="#475569">La unión no es la suma de las partes.</text>
+<text x="500" y="420" font-size="16" text-anchor="middle" fill="#0f172a">Q(∅) = -1/3</text>
+<text x="500" y="445" font-size="16" text-anchor="middle" fill="#475569">Un valor negativo no es una probabilidad.</text>
+<text x="830" y="195" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Axioma 2</text>
+<text x="830" y="315" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Axioma 3</text>
+<text x="830" y="435" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Axioma 1</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#475569">Espacio de cuatro resultados, Ω = {1, 2, 3, 4}; basta un solo caso para descartar una función.</text>
+</svg>

@@ -3,9 +3,9 @@
 
 # 📘 Bloque 16 — Probabilidad clásica
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 358 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 386 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-358-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-386-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -118,34 +118,34 @@ Las clases se numeran de forma consecutiva, de C01 a C28, en el mismo orden en q
 <!-- clases:inicio -->
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
-| [B16-C01 — Espacio muestral](B16-C01.md) | 📝 ficha (por desarrollar) | B06, B11 |
-| [B16-C02 — Eventos](B16-C02.md) | 📝 ficha (por desarrollar) | B06, B11 |
-| [B16-C03 — Equiprobabilidad](B16-C03.md) | 📝 ficha (por desarrollar) | B06, B11 |
-| [B16-C04 — Complemento](B16-C04.md) | 📝 ficha (por desarrollar) | B06, B11 |
-| [B16-C05 — Unión](B16-C05.md) | 📝 ficha (por desarrollar) | B06, B11 |
-| [B16-C06 — Intersección](B16-C06.md) | 📝 ficha (por desarrollar) | B06, B11 |
-| [B16-C07 — Independencia](B16-C07.md) | 📝 ficha (por desarrollar) | B06, B11 |
-| [B16-C08 — Exclusión mutua](B16-C08.md) | 📝 ficha (por desarrollar) | B06, B11 |
-| [B16-C09 — Probabilidad total](B16-C09.md) | 📝 ficha (por desarrollar) | B06, B11 |
-| [B16-C10 — Axiomas de Kolmogórov](B16-C10.md) | 📝 ficha (por desarrollar) | B06, B11 |
-| [B16-C11 — Eventos elementales y compuestos](B16-C11.md) | 📝 ficha (por desarrollar) | B06, B11 |
-| [B16-C12 — Álgebra de eventos](B16-C12.md) | 📝 ficha (por desarrollar) | B06, B11 |
-| [B16-C13 — Axioma de aditividad numerable](B16-C13.md) | 📝 ficha (por desarrollar) | B06, B11 |
-| [B16-C14 — Probabilidad de conjuntos disjuntos](B16-C14.md) | 📝 ficha (por desarrollar) | B06, B11 |
-| [B16-C15 — Regla de la suma generalizada](B16-C15.md) | 📝 ficha (por desarrollar) | B06, B11 |
-| [B16-C16 — Cotas de unión y Bonferroni](B16-C16.md) | 📝 ficha (por desarrollar) | B06, B11 |
-| [B16-C17 — Extracciones con reemplazo](B16-C17.md) | 📝 ficha (por desarrollar) | B06, B11 |
-| [B16-C18 — Extracciones sin reemplazo](B16-C18.md) | 📝 ficha (por desarrollar) | B06, B11 |
-| [B16-C19 — Muestreo uniforme y sesgo de selección](B16-C19.md) | 📝 ficha (por desarrollar) | B06, B11 |
-| [B16-C20 — Independencia por pares y mutua](B16-C20.md) | 📝 ficha (por desarrollar) | B06, B11 |
-| [B16-C21 — Eventos de probabilidad cero](B16-C21.md) | 📝 ficha (por desarrollar) | B06, B11 |
-| [B16-C22 — Frecuencia empírica frente a probabilidad teórica](B16-C22.md) | 📝 ficha (por desarrollar) | B06, B11 |
-| [B16-C23 — Probabilidad geométrica](B16-C23.md) | 📝 ficha (por desarrollar) | B06, B11 |
-| [B16-C24 — Espacios finitos y numerables](B16-C24.md) | 📝 ficha (por desarrollar) | B06, B11 |
-| [B16-C25 — Construcción de contraejemplos](B16-C25.md) | 📝 ficha (por desarrollar) | B06, B11 |
-| [B16-C26 — Azar físico y modelamiento](B16-C26.md) | 📝 ficha (por desarrollar) | B06, B11 |
-| [B16-C27 — Diferencia entre probabilidad y certeza lógica](B16-C27.md) | 📝 ficha (por desarrollar) | B06, B11 |
-| [B16-C28 — Representación mediante simulación y cálculo exacto](B16-C28.md) | 📝 ficha (por desarrollar) | B06, B11 |
+| [B16-C01 — Espacio muestral](B16-C01.md) | ✅ desarrollada | B06, B11 |
+| [B16-C02 — Eventos](B16-C02.md) | ✅ desarrollada | B06, B11 |
+| [B16-C03 — Equiprobabilidad](B16-C03.md) | ✅ desarrollada | B06, B11 |
+| [B16-C04 — Complemento](B16-C04.md) | ✅ desarrollada | B06, B11 |
+| [B16-C05 — Unión](B16-C05.md) | ✅ desarrollada | B06, B11 |
+| [B16-C06 — Intersección](B16-C06.md) | ✅ desarrollada | B06, B11 |
+| [B16-C07 — Independencia](B16-C07.md) | ✅ desarrollada | B06, B11 |
+| [B16-C08 — Exclusión mutua](B16-C08.md) | ✅ desarrollada | B06, B11 |
+| [B16-C09 — Probabilidad total](B16-C09.md) | ✅ desarrollada | B06, B11 |
+| [B16-C10 — Axiomas de Kolmogórov](B16-C10.md) | ✅ desarrollada | B06, B11 |
+| [B16-C11 — Eventos elementales y compuestos](B16-C11.md) | ✅ desarrollada | B06, B11 |
+| [B16-C12 — Álgebra de eventos](B16-C12.md) | ✅ desarrollada | B06, B11 |
+| [B16-C13 — Axioma de aditividad numerable](B16-C13.md) | ✅ desarrollada | B06, B11 |
+| [B16-C14 — Probabilidad de conjuntos disjuntos](B16-C14.md) | ✅ desarrollada | B06, B11 |
+| [B16-C15 — Regla de la suma generalizada](B16-C15.md) | ✅ desarrollada | B06, B11 |
+| [B16-C16 — Cotas de unión y Bonferroni](B16-C16.md) | ✅ desarrollada | B06, B11 |
+| [B16-C17 — Extracciones con reemplazo](B16-C17.md) | ✅ desarrollada | B06, B11 |
+| [B16-C18 — Extracciones sin reemplazo](B16-C18.md) | ✅ desarrollada | B06, B11 |
+| [B16-C19 — Muestreo uniforme y sesgo de selección](B16-C19.md) | ✅ desarrollada | B06, B11 |
+| [B16-C20 — Independencia por pares y mutua](B16-C20.md) | ✅ desarrollada | B06, B11 |
+| [B16-C21 — Eventos de probabilidad cero](B16-C21.md) | ✅ desarrollada | B06, B11 |
+| [B16-C22 — Frecuencia empírica frente a probabilidad teórica](B16-C22.md) | ✅ desarrollada | B06, B11 |
+| [B16-C23 — Probabilidad geométrica](B16-C23.md) | ✅ desarrollada | B06, B11 |
+| [B16-C24 — Espacios finitos y numerables](B16-C24.md) | ✅ desarrollada | B06, B11 |
+| [B16-C25 — Construcción de contraejemplos](B16-C25.md) | ✅ desarrollada | B06, B11 |
+| [B16-C26 — Azar físico y modelamiento](B16-C26.md) | ✅ desarrollada | B06, B11 |
+| [B16-C27 — Diferencia entre probabilidad y certeza lógica](B16-C27.md) | ✅ desarrollada | B06, B11 |
+| [B16-C28 — Representación mediante simulación y cálculo exacto](B16-C28.md) | ✅ desarrollada | B06, B11 |
 <!-- clases:fin -->
 
 ## Clase por clase

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Tablero de Galton simulado frente a la distribución binomial</title>
+<desc>Histograma de 10000 bolas simuladas en un tablero de 10 filas. Las barras azules son los conteos observados por casilla, 10, 97, 420, 1159, 2104, 2485, 2051, 1125, 452, 88 y 9. Los puntos rojos marcan los valores esperados de la binomial, 9,8; 97,7; 439,5; 1171,9; 2050,8; 2460,9 y simétricos.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">10 000 bolas, 10 filas: observado frente a esperado</text>
+<line x1="80" y1="430" x2="920" y2="430" stroke="#334155" stroke-width="2"/>
+<g fill="#38bdf8" stroke="#334155" stroke-width="1">
+<rect x="111" y="429" width="44" height="1"/>
+<rect x="177" y="420.3" width="44" height="9.7"/>
+<rect x="243" y="388" width="44" height="42"/>
+<rect x="309" y="314.1" width="44" height="115.9"/>
+<rect x="375" y="219.6" width="44" height="210.4"/>
+<rect x="441" y="181.5" width="44" height="248.5"/>
+<rect x="507" y="224.9" width="44" height="205.1"/>
+<rect x="573" y="317.5" width="44" height="112.5"/>
+<rect x="639" y="384.8" width="44" height="45.2"/>
+<rect x="705" y="421.2" width="44" height="8.8"/>
+<rect x="771" y="429" width="44" height="1"/>
+</g>
+<g fill="#dc2626">
+<circle cx="133" cy="429" r="6"/><circle cx="199" cy="420.2" r="6"/><circle cx="265" cy="386.1" r="6"/>
+<circle cx="331" cy="312.8" r="6"/><circle cx="397" cy="224.9" r="6"/><circle cx="463" cy="183.9" r="6"/>
+<circle cx="529" cy="224.9" r="6"/><circle cx="595" cy="312.8" r="6"/><circle cx="661" cy="386.1" r="6"/>
+<circle cx="727" cy="420.2" r="6"/><circle cx="793" cy="429" r="6"/>
+</g>
+<g font-size="16" text-anchor="middle" fill="#0f172a">
+<text x="133" y="454">0</text><text x="199" y="454">1</text><text x="265" y="454">2</text><text x="331" y="454">3</text>
+<text x="397" y="454">4</text><text x="463" y="454">5</text><text x="529" y="454">6</text><text x="595" y="454">7</text>
+<text x="661" y="454">8</text><text x="727" y="454">9</text><text x="793" y="454">10</text>
+</g>
+<g font-size="16" text-anchor="middle" fill="#0f172a">
+<text x="265" y="378">420</text><text x="331" y="304">1159</text><text x="397" y="210">2104</text>
+<text x="463" y="172">2485</text><text x="529" y="214">2051</text><text x="595" y="308">1125</text><text x="661" y="376">452</text>
+</g>
+<rect x="640" y="90" width="22" height="16" fill="#38bdf8" stroke="#334155"/>
+<text x="672" y="104" font-size="18" fill="#0f172a">observado</text>
+<circle cx="800" cy="98" r="6" fill="#dc2626"/>
+<text x="814" y="104" font-size="18" fill="#0f172a">esperado</text>
+<text x="500" y="486" font-size="18" text-anchor="middle" fill="#0f172a">casilla = número de desvíos a la derecha</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#475569">Ji-cuadrado 5,88 con 10 grados de libertad: el ajuste es compatible con el modelo binomial.</text>
+</svg>

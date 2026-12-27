@@ -3,9 +3,9 @@
 
 # 📘 Bloque 17 — Probabilidad condicional
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 358 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 386 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-358-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-386-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -129,28 +129,28 @@ Las dos figuras comparten una enseñanza: el número que importa depende de qué
 <!-- clases:inicio -->
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
-| [B17-C01 — Condicionamiento](B17-C01.md) | 📝 ficha (por desarrollar) | B16 |
-| [B17-C02 — Bayes](B17-C02.md) | 📝 ficha (por desarrollar) | B16 |
-| [B17-C03 — Tablas de contingencia](B17-C03.md) | 📝 ficha (por desarrollar) | B16 |
-| [B17-C04 — Árboles](B17-C04.md) | 📝 ficha (por desarrollar) | B16 |
-| [B17-C05 — Odds](B17-C05.md) | 📝 ficha (por desarrollar) | B16 |
-| [B17-C06 — Independencia condicional](B17-C06.md) | 📝 ficha (por desarrollar) | B16 |
-| [B17-C07 — Paradoja de Simpson](B17-C07.md) | 📝 ficha (por desarrollar) | B16 |
-| [B17-C08 — Monty Hall](B17-C08.md) | 📝 ficha (por desarrollar) | B16 |
-| [B17-C09 — Tasas base](B17-C09.md) | 📝 ficha (por desarrollar) | B16 |
-| [B17-C10 — Probabilidades posteriores](B17-C10.md) | 📝 ficha (por desarrollar) | B16 |
-| [B17-C11 — Regla de la multiplicación](B17-C11.md) | 📝 ficha (por desarrollar) | B16 |
-| [B17-C12 — Particiones y ley de probabilidad total](B17-C12.md) | 📝 ficha (por desarrollar) | B16 |
-| [B17-C13 — Bayes con tres o más hipótesis](B17-C13.md) | 📝 ficha (por desarrollar) | B16 |
-| [B17-C14 — Razones de verosimilitud](B17-C14.md) | 📝 ficha (por desarrollar) | B16 |
-| [B17-C15 — Odds previas y posteriores](B17-C15.md) | 📝 ficha (por desarrollar) | B16 |
-| [B17-C16 — Sensibilidad y especificidad](B17-C16.md) | 📝 ficha (por desarrollar) | B16 |
-| [B17-C17 — Pruebas diagnósticas y prevalencia](B17-C17.md) | 📝 ficha (por desarrollar) | B16 |
-| [B17-C18 — Dependencia por variable latente](B17-C18.md) | 📝 ficha (por desarrollar) | B16 |
-| [B17-C19 — Colisionadores y condicionamiento](B17-C19.md) | 📝 ficha (por desarrollar) | B16 |
-| [B17-C20 — Redes bayesianas elementales](B17-C20.md) | 📝 ficha (por desarrollar) | B16 |
-| [B17-C21 — Tablas de contingencia con datos faltantes](B17-C21.md) | 📝 ficha (por desarrollar) | B16 |
-| [B17-C22 — Falsos positivos en eventos raros](B17-C22.md) | 📝 ficha (por desarrollar) | B16 |
+| [B17-C01 — Condicionamiento](B17-C01.md) | ✅ desarrollada | B16 |
+| [B17-C02 — Bayes](B17-C02.md) | ✅ desarrollada | B16 |
+| [B17-C03 — Tablas de contingencia](B17-C03.md) | ✅ desarrollada | B16 |
+| [B17-C04 — Árboles](B17-C04.md) | ✅ desarrollada | B16 |
+| [B17-C05 — Odds](B17-C05.md) | ✅ desarrollada | B16 |
+| [B17-C06 — Independencia condicional](B17-C06.md) | ✅ desarrollada | B16 |
+| [B17-C07 — Paradoja de Simpson](B17-C07.md) | ✅ desarrollada | B16 |
+| [B17-C08 — Monty Hall](B17-C08.md) | ✅ desarrollada | B16 |
+| [B17-C09 — Tasas base](B17-C09.md) | ✅ desarrollada | B16 |
+| [B17-C10 — Probabilidades posteriores](B17-C10.md) | ✅ desarrollada | B16 |
+| [B17-C11 — Regla de la multiplicación](B17-C11.md) | ✅ desarrollada | B16 |
+| [B17-C12 — Particiones y ley de probabilidad total](B17-C12.md) | ✅ desarrollada | B16 |
+| [B17-C13 — Bayes con tres o más hipótesis](B17-C13.md) | ✅ desarrollada | B16 |
+| [B17-C14 — Razones de verosimilitud](B17-C14.md) | ✅ desarrollada | B16 |
+| [B17-C15 — Odds previas y posteriores](B17-C15.md) | ✅ desarrollada | B16 |
+| [B17-C16 — Sensibilidad y especificidad](B17-C16.md) | ✅ desarrollada | B16 |
+| [B17-C17 — Pruebas diagnósticas y prevalencia](B17-C17.md) | ✅ desarrollada | B16 |
+| [B17-C18 — Dependencia por variable latente](B17-C18.md) | ✅ desarrollada | B16 |
+| [B17-C19 — Colisionadores y condicionamiento](B17-C19.md) | ✅ desarrollada | B16 |
+| [B17-C20 — Redes bayesianas elementales](B17-C20.md) | ✅ desarrollada | B16 |
+| [B17-C21 — Tablas de contingencia con datos faltantes](B17-C21.md) | ✅ desarrollada | B16 |
+| [B17-C22 — Falsos positivos en eventos raros](B17-C22.md) | ✅ desarrollada | B16 |
 | [B17-C23 — Condicionamiento de eventos de probabilidad cero como límite](B17-C23.md) | 📝 ficha (por desarrollar) | B16 |
 | [B17-C24 — Calibración de probabilidades condicionadas](B17-C24.md) | 📝 ficha (por desarrollar) | B16 |
 <!-- clases:fin -->

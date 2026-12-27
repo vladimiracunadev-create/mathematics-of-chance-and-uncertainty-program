@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Operaciones entre eventos en diagramas de Venn</title>
+<desc>Cuatro paneles con dos círculos A y B dentro del espacio muestral. Se sombrean la unión, la intersección, el complemento de A y la diferencia entre A y B.</desc>
+<defs>
+<clipPath id="enB1"><circle cx="295" cy="180" r="60"/></clipPath>
+<clipPath id="enB2"><circle cx="775" cy="180" r="60"/></clipPath>
+</defs>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cuatro maneras de combinar eventos</text>
+<rect x="40" y="60" width="440" height="200" rx="8" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<circle cx="225" cy="180" r="60" fill="#7dd3fc"/>
+<circle cx="295" cy="180" r="60" fill="#7dd3fc"/>
+<circle cx="225" cy="180" r="60" fill="none" stroke="#0f172a" stroke-width="2"/>
+<circle cx="295" cy="180" r="60" fill="none" stroke="#0f172a" stroke-width="2"/>
+<text x="260" y="95" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Unión: A ∪ B</text>
+<text x="190" y="186" font-size="18" text-anchor="middle" fill="#0f172a">A</text>
+<text x="330" y="186" font-size="18" text-anchor="middle" fill="#0f172a">B</text>
+<text x="60" y="250" font-size="16" fill="#475569">ocurre A, ocurre B o ocurren ambos</text>
+<rect x="520" y="60" width="440" height="200" rx="8" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<circle cx="705" cy="180" r="60" fill="#ffffff"/>
+<circle cx="705" cy="180" r="60" fill="#fdba74" clip-path="url(#enB2)"/>
+<circle cx="705" cy="180" r="60" fill="none" stroke="#0f172a" stroke-width="2"/>
+<circle cx="775" cy="180" r="60" fill="none" stroke="#0f172a" stroke-width="2"/>
+<text x="740" y="95" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Intersección: A ∩ B</text>
+<text x="670" y="186" font-size="18" text-anchor="middle" fill="#0f172a">A</text>
+<text x="810" y="186" font-size="18" text-anchor="middle" fill="#0f172a">B</text>
+<text x="540" y="250" font-size="16" fill="#475569">ocurren A y B a la vez</text>
+<rect x="40" y="300" width="440" height="200" rx="8" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<circle cx="225" cy="420" r="60" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
+<circle cx="295" cy="420" r="60" fill="none" stroke="#0f172a" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="260" y="335" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Complemento: Aᶜ</text>
+<text x="195" y="426" font-size="18" text-anchor="middle" fill="#0f172a">A</text>
+<text x="330" y="426" font-size="18" text-anchor="middle" fill="#0f172a">B</text>
+<text x="60" y="490" font-size="16" fill="#475569">todo el espacio salvo A: no ocurre A</text>
+<rect x="520" y="300" width="440" height="200" rx="8" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<circle cx="705" cy="420" r="60" fill="#fca5a5"/>
+<circle cx="775" cy="420" r="60" fill="#ffffff"/>
+<circle cx="705" cy="420" r="60" fill="none" stroke="#0f172a" stroke-width="2"/>
+<circle cx="775" cy="420" r="60" fill="none" stroke="#0f172a" stroke-width="2"/>
+<text x="740" y="335" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Diferencia: A \ B</text>
+<text x="670" y="426" font-size="18" text-anchor="middle" fill="#0f172a">A</text>
+<text x="810" y="426" font-size="18" text-anchor="middle" fill="#0f172a">B</text>
+<text x="540" y="490" font-size="16" fill="#475569">ocurre A y no ocurre B</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#475569">Cada rectángulo es el espacio muestral completo; las zonas coloreadas son los eventos.</text>
+</svg>

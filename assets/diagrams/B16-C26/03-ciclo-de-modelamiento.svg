@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Ciclo de modelamiento del azar físico</title>
+<desc>Esquema en seis cajas. Un sistema físico lleva a una hipótesis de simetría e independencia, de ahí a un modelo con espacio muestral y probabilidades, y de ahí a una predicción de frecuencias esperadas. La predicción se compara con datos observados, y la comparación obliga a revisar la hipótesis, cerrando el ciclo.</desc>
+<defs>
+<marker id="punta" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse">
+<path d="M 0 0 L 12 6 L 0 12 z" fill="#334155"/>
+</marker>
+</defs>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Del objeto físico al modelo y de vuelta</text>
+<g fill="#ffffff" stroke="#334155" stroke-width="2">
+<rect x="40" y="80" width="200" height="110"/>
+<rect x="280" y="80" width="200" height="110"/>
+<rect x="520" y="80" width="200" height="110"/>
+<rect x="760" y="80" width="200" height="110"/>
+<rect x="760" y="260" width="200" height="110"/>
+<rect x="520" y="260" width="200" height="110"/>
+<rect x="760" y="430" width="200" height="90"/>
+</g>
+<g font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">
+<text x="140" y="118">Sistema físico</text><text x="380" y="118">Hipótesis</text>
+<text x="620" y="118">Modelo</text><text x="860" y="118">Predicción</text>
+<text x="860" y="298">Comparar</text><text x="620" y="298">Revisar</text>
+<text x="860" y="466">Datos observados</text>
+</g>
+<g font-size="16" text-anchor="middle" fill="#0f172a">
+<text x="140" y="148">moneda, dado,</text><text x="140" y="170">tablero, generador</text>
+<text x="380" y="148">simetría,</text><text x="380" y="170">independencia</text>
+<text x="620" y="148">espacio muestral</text><text x="620" y="170">y probabilidades</text>
+<text x="860" y="148">frecuencias</text><text x="860" y="170">esperadas</text>
+<text x="860" y="328">observado frente</text><text x="860" y="350">a esperado</text>
+<text x="620" y="328">¿se sostiene</text><text x="620" y="350">la hipótesis?</text>
+<text x="860" y="496">en esta clase, sintéticos</text>
+</g>
+<g stroke="#334155" stroke-width="3" fill="none">
+<line x1="240" y1="135" x2="276" y2="135" marker-end="url(#punta)"/>
+<line x1="480" y1="135" x2="516" y2="135" marker-end="url(#punta)"/>
+<line x1="720" y1="135" x2="756" y2="135" marker-end="url(#punta)"/>
+<line x1="860" y1="190" x2="860" y2="256" marker-end="url(#punta)"/>
+<line x1="860" y1="428" x2="860" y2="374" marker-end="url(#punta)"/>
+<line x1="760" y1="315" x2="724" y2="315" marker-end="url(#punta)"/>
+<line x1="570" y1="258" x2="430" y2="194" marker-end="url(#punta)"/>
+</g>
+<text x="40" y="440" font-size="18" fill="#0f172a">La física no entrega probabilidades:</text>
+<text x="40" y="466" font-size="18" fill="#0f172a">las entrega el modelo, y el modelo</text>
+<text x="40" y="492" font-size="18" fill="#0f172a">se revisa con datos.</text>
+</svg>

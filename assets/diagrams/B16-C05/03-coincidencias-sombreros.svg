@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Probabilidad de al menos un elemento en su sitio al permutar n elementos</title>
+<desc>Barras para n de 2 a 8 con la probabilidad de que una ordenación al azar deje al menos un elemento en su posición original: 0,5; 0,6667; 0,625; 0,6333; 0,6319; 0,6321 y 0,6321. Una línea marca el límite 1 menos 1 sobre e, aproximadamente 0,6321.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Al menos un elemento en su sitio</text>
+<line x1="100" y1="450" x2="920" y2="450" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="90" x2="100" y2="450" stroke="#334155" stroke-width="2"/>
+<g font-size="16" fill="#475569" text-anchor="end">
+<text x="92" y="455">0</text><text x="92" y="275">0,5</text><text x="92" y="95">1</text>
+</g>
+<line x1="100" y1="222" x2="920" y2="222" stroke="#dc2626" stroke-width="2" stroke-dasharray="10 6"/>
+<text x="640" y="150" font-size="16" fill="#dc2626">línea roja: límite 1 − 1/e ≈ 0,6321</text>
+<g stroke="#334155" stroke-width="1.5" fill="#7dd3fc">
+<rect x="125" y="270" width="80" height="180"/>
+<rect x="235" y="210" width="80" height="240"/>
+<rect x="345" y="225" width="80" height="225"/>
+<rect x="455" y="222" width="80" height="228"/>
+<rect x="565" y="223" width="80" height="227"/>
+<rect x="675" y="222" width="80" height="228"/>
+<rect x="785" y="222" width="80" height="228"/>
+</g>
+<g font-size="18" fill="#0f172a" text-anchor="middle">
+<text x="165" y="260">0,5</text><text x="275" y="200">0,667</text><text x="385" y="215">0,625</text><text x="495" y="262">0,633</text><text x="605" y="262">0,632</text><text x="715" y="262">0,632</text><text x="825" y="262">0,632</text>
+</g>
+<g font-size="18" fill="#0f172a" text-anchor="middle">
+<text x="165" y="478">2</text><text x="275" y="478">3</text><text x="385" y="478">4</text><text x="495" y="478">5</text><text x="605" y="478">6</text><text x="715" y="478">7</text><text x="825" y="478">8</text>
+</g>
+<text x="510" y="505" font-size="18" text-anchor="middle" fill="#0f172a">Número de elementos permutados</text>
+<text x="510" y="540" font-size="16" text-anchor="middle" fill="#475569">Cada barra se calculó listando todas las n! ordenaciones y contando las que dejan algún elemento fijo.</text>
+</svg>

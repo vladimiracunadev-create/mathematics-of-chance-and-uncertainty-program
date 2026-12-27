@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>La paradoja de la lotería: cada premisa probable, la conjunción imposible</title>
+<desc>Barras con la probabilidad de que los primeros k boletos de una lotería de 1000 boletos pierdan todos: 0,999 para k igual a 1; 0,99 para 10; 0,9 para 100; 0,5 para 500; 0,001 para 999 y 0 para 1000. Cada afirmación individual es muy probable pero su conjunción total tiene probabilidad cero.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Lotería de 1000 boletos: P(los k primeros pierden)</text>
+<line x1="100" y1="440" x2="920" y2="440" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="90" x2="100" y2="440" stroke="#334155" stroke-width="2"/>
+<text x="90" y="446" font-size="16" text-anchor="end" fill="#0f172a">0</text>
+<text x="90" y="96" font-size="16" text-anchor="end" fill="#0f172a">1</text>
+<g fill="#38bdf8" stroke="#334155" stroke-width="1">
+<rect x="130" y="91" width="90" height="349"/>
+<rect x="250" y="94.5" width="90" height="345.5"/>
+<rect x="370" y="125" width="90" height="315"/>
+<rect x="490" y="265" width="90" height="175"/>
+<rect x="610" y="439.6" width="90" height="0.4"/>
+<rect x="730" y="440" width="90" height="0"/>
+</g>
+<g font-size="18" text-anchor="middle" fill="#0f172a">
+<text x="175" y="82">0,999</text><text x="295" y="86">0,99</text><text x="415" y="117">0,9</text>
+<text x="535" y="257">0,5</text><text x="655" y="430">0,001</text><text x="775" y="430" fill="#dc2626" font-weight="bold">0</text>
+</g>
+<g font-size="18" text-anchor="middle" fill="#0f172a">
+<text x="175" y="468">k = 1</text><text x="295" y="468">10</text><text x="415" y="468">100</text>
+<text x="535" y="468">500</text><text x="655" y="468">999</text><text x="775" y="468">1000</text>
+</g>
+<text x="500" y="505" font-size="16" text-anchor="middle" fill="#475569">Cada «el boleto i pierde» tiene probabilidad 0,999; «todos pierden» es incompatible con que alguien gane.</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#475569">Muy probable en cada paso no implica seguro en conjunto.</text>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Del lenguaje corriente al lenguaje de conjuntos</title>
+<desc>Tabla de cinco filas con tres columnas: la frase en lenguaje corriente, la operación de conjuntos equivalente y un ejemplo con dos dados con su número de casos entre 36.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cada frase sobre eventos es una operación de conjuntos</text>
+<rect x="30" y="60" width="940" height="50" fill="#1e3a5f"/>
+<g font-size="18" fill="#ffffff" font-weight="bold">
+<text x="45" y="92">Lo que se dice</text>
+<text x="360" y="92">Conjuntos</text>
+<text x="520" y="92">Ejemplo con dos dados (36 casos)</text>
+</g>
+<g stroke="#334155" stroke-width="1.5">
+<rect x="30" y="110" width="940" height="80" fill="#e0f2fe"/>
+<rect x="30" y="190" width="940" height="80" fill="#ffffff"/>
+<rect x="30" y="270" width="940" height="80" fill="#e0f2fe"/>
+<rect x="30" y="350" width="940" height="80" fill="#ffffff"/>
+<rect x="30" y="430" width="940" height="80" fill="#e0f2fe"/>
+</g>
+<g font-size="18" fill="#0f172a">
+<text x="45" y="145">ocurre A o B</text>
+<text x="45" y="170" font-size="16" fill="#475569">(al menos uno de los dos)</text>
+<text x="360" y="157" font-weight="bold">A ∪ B</text>
+<text x="520" y="145">primero par o suma par:</text>
+<text x="520" y="170">27 casos, 3/4</text>
+<text x="45" y="225">ocurren A y B</text>
+<text x="45" y="250" font-size="16" fill="#475569">(los dos a la vez)</text>
+<text x="360" y="237" font-weight="bold">A ∩ B</text>
+<text x="520" y="225">primero par y suma par:</text>
+<text x="520" y="250">9 casos, 1/4</text>
+<text x="45" y="305">no ocurre A</text>
+<text x="45" y="330" font-size="16" fill="#475569">(todo lo demás)</text>
+<text x="360" y="317" font-weight="bold">Aᶜ</text>
+<text x="520" y="305">primero impar:</text>
+<text x="520" y="330">18 casos, 1/2</text>
+<text x="45" y="385">si ocurre A, ocurre B</text>
+<text x="45" y="410" font-size="16" fill="#475569">(A implica B)</text>
+<text x="360" y="397" font-weight="bold">A ⊆ B</text>
+<text x="520" y="385">doble implica suma par:</text>
+<text x="520" y="410">6 casos dentro de 18</text>
+<text x="45" y="465">A y B no pueden darse juntos</text>
+<text x="45" y="490" font-size="16" fill="#475569">(incompatibles)</text>
+<text x="360" y="477" font-weight="bold">A ∩ B = ∅</text>
+<text x="520" y="465">suma 7 y suma al menos 10:</text>
+<text x="520" y="490">0 casos en común</text>
+</g>
+<text x="500" y="540" font-size="16" text-anchor="middle" fill="#475569">Los recuentos salen del laboratorio de la clase: se pueden reproducir con el programa.</text>
+</svg>

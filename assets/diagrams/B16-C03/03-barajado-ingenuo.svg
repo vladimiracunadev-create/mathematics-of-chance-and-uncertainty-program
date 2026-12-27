@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Un barajado ingenuo de tres elementos no es equiprobable</title>
+<desc>Barras con el número de caminos, de un total de 27, que producen cada una de las seis ordenaciones de tres elementos con el barajado ingenuo: 4, 5, 5, 5, 4 y 4. Una línea discontinua marca 4,5, el valor que tendrían si el reparto fuera uniforme.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">27 caminos no se reparten por igual entre 6 ordenaciones</text>
+<line x1="110" y1="430" x2="900" y2="430" stroke="#334155" stroke-width="2"/>
+<line x1="110" y1="120" x2="110" y2="430" stroke="#334155" stroke-width="2"/>
+<g stroke="#334155" stroke-width="1.5">
+<rect x="140" y="230" width="90" height="200" fill="#fca5a5"/>
+<rect x="270" y="180" width="90" height="250" fill="#38bdf8"/>
+<rect x="400" y="180" width="90" height="250" fill="#38bdf8"/>
+<rect x="530" y="180" width="90" height="250" fill="#38bdf8"/>
+<rect x="660" y="230" width="90" height="200" fill="#fca5a5"/>
+<rect x="790" y="230" width="90" height="200" fill="#fca5a5"/>
+</g>
+<g font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">
+<text x="185" y="220">4</text><text x="315" y="170">5</text><text x="445" y="170">5</text><text x="575" y="170">5</text><text x="705" y="220">4</text><text x="835" y="220">4</text>
+</g>
+<g font-size="18" text-anchor="middle" fill="#0f172a">
+<text x="185" y="460">0 1 2</text><text x="315" y="460">0 2 1</text><text x="445" y="460">1 0 2</text><text x="575" y="460">1 2 0</text><text x="705" y="460">2 0 1</text><text x="835" y="460">2 1 0</text>
+</g>
+<line x1="110" y1="205" x2="900" y2="205" stroke="#dc2626" stroke-width="2.5" stroke-dasharray="10 6"/>
+<text x="905" y="200" font-size="16" fill="#dc2626">27/6</text>
+<text x="905" y="220" font-size="16" fill="#dc2626">= 4,5</text>
+<text x="500" y="495" font-size="18" text-anchor="middle" fill="#0f172a">Ordenación resultante del barajado ingenuo</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#475569">Cada camino es igual de probable, pero 27 no es múltiplo de 6: el reparto no puede ser uniforme.</text>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Probabilidad de algún falso positivo con veinte pruebas, con y sin corrección</title>
+<desc>Tres barras horizontales. Sin corregir, veinte pruebas independientes a nivel 0,05 tienen probabilidad 0,6415 de producir al menos un falso positivo. Con el nivel dividido entre veinte, la probabilidad baja a 0,0488. La cota de Bonferroni garantiza que nunca supera 0,05.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Veinte pruebas sintéticas con nivel 0,05</text>
+<text x="500" y="75" font-size="16" text-anchor="middle" fill="#475569">Probabilidad de que al menos una prueba dé una falsa alarma, suponiendo independencia</text>
+<text x="240" y="170" font-size="18" text-anchor="end" fill="#0f172a">Sin corregir</text>
+<rect x="260" y="140" width="550" height="46" fill="#fca5a5" stroke="#334155"/>
+<text x="822" y="172" font-size="18" fill="#0f172a">0,6415</text>
+<text x="240" y="270" font-size="18" text-anchor="end" fill="#0f172a">Nivel 0,05 / 20</text>
+<rect x="260" y="240" width="42" height="46" fill="#86efac" stroke="#334155"/>
+<text x="314" y="272" font-size="18" fill="#0f172a">0,0488</text>
+<text x="240" y="370" font-size="18" text-anchor="end" fill="#0f172a">Cota garantizada</text>
+<rect x="260" y="340" width="43" height="46" fill="#bae6fd" stroke="#334155"/>
+<text x="315" y="372" font-size="18" fill="#0f172a">0,05</text>
+<line x1="260" y1="120" x2="260" y2="410" stroke="#334155" stroke-width="2"/>
+<text x="500" y="460" font-size="16" text-anchor="middle" fill="#475569">La cota de la unión vale sin suponer independencia: 20 veces 0,0025 es 0,05.</text>
+<text x="500" y="488" font-size="16" text-anchor="middle" fill="#475569">Con independencia el valor real, 0,0488, queda apenas por debajo de la cota.</text>
+</svg>

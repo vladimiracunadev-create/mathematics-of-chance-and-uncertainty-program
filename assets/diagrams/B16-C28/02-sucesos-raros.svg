@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cuántas apariciones esperar de un suceso según su probabilidad</title>
+<desc>Barras horizontales en escala logarítmica con el número esperado de apariciones en 300000 repeticiones. La suma 7 de dos dados, con probabilidad 1/6, aparece unas 50000 veces. Cinco cartas del mismo palo, con probabilidad 0,00198, unas 594 veces. Una escalera real, con probabilidad 1,5 por 10 elevado a menos 6, unas 0,46 veces: en la simulación no apareció ninguna.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Apariciones esperadas en 300 000 repeticiones</text>
+<line x1="100" y1="420" x2="900" y2="420" stroke="#334155" stroke-width="2"/>
+<line x1="230" y1="90" x2="230" y2="420" stroke="#dc2626" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="238" y="112" font-size="16" fill="#dc2626">1 aparición esperada</text>
+<g stroke="#334155" stroke-width="1">
+<rect x="100" y="140" width="741" height="60" fill="#38bdf8"/>
+<rect x="100" y="230" width="491" height="60" fill="#38bdf8"/>
+<rect x="100" y="320" width="86" height="60" fill="#f59e0b"/>
+</g>
+<g font-size="18" fill="#0f172a">
+<text x="851" y="178">50 000</text>
+<text x="601" y="268">594</text>
+<text x="250" y="358">0,46: observadas 0</text>
+</g>
+<g font-size="16" fill="#0f172a" font-weight="bold">
+<text x="110" y="132">suma 7 de dos dados, p = 1/6</text>
+<text x="110" y="222">cinco cartas del mismo palo, p = 0,00198</text>
+<text x="110" y="312">escalera real, p = 1,5 × 10^(−6)</text>
+</g>
+<g font-size="16" text-anchor="middle" fill="#0f172a">
+<text x="100" y="446">0,1</text><text x="230" y="446">1</text><text x="360" y="446">10</text><text x="490" y="446">100</text>
+<text x="620" y="446">1000</text><text x="750" y="446">10 000</text><text x="880" y="446">100 000</text>
+</g>
+<text x="500" y="480" font-size="18" text-anchor="middle" fill="#0f172a">número esperado de apariciones (escala logarítmica)</text>
+<text x="500" y="514" font-size="16" text-anchor="middle" fill="#475569">Para ver un suceso de probabilidad p hacen falta del orden de 1/p repeticiones;</text>
+<text x="500" y="538" font-size="16" text-anchor="middle" fill="#475569">por debajo de ese umbral, la simulación simple no informa.</text>
+</svg>

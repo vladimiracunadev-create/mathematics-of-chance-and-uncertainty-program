@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Dado honesto frente a dado cargado con la cara 6 al doble de peso</title>
+<desc>Para cada cara del 1 al 6 se muestran tres barras: la probabilidad del dado honesto, 1/6 en todas, la probabilidad teórica del dado cargado, 1/7 para las caras 1 a 5 y 2/7 para la cara 6, y la frecuencia observada en una simulación de 6000 lanzamientos del dado cargado.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Equiprobable no es lo mismo que posible</text>
+<line x1="90" y1="450" x2="940" y2="450" stroke="#334155" stroke-width="2"/>
+<line x1="90" y1="120" x2="90" y2="450" stroke="#334155" stroke-width="2"/>
+<g font-size="16" fill="#475569" text-anchor="end">
+<text x="82" y="455">0</text>
+<text x="82" y="355">0,1</text>
+<text x="82" y="255">0,2</text>
+<text x="82" y="155">0,3</text>
+</g>
+<g stroke="#94a3b8" stroke-width="1" stroke-dasharray="4 4">
+<line x1="90" y1="350" x2="940" y2="350"/>
+<line x1="90" y1="250" x2="940" y2="250"/>
+<line x1="90" y1="150" x2="940" y2="150"/>
+</g>
+<g stroke="#334155" stroke-width="1.5">
+<rect x="115" y="283" width="32" height="167" fill="#94a3b8"/><rect x="149" y="307" width="32" height="143" fill="#38bdf8"/><rect x="183" y="310" width="32" height="140" fill="#fb923c"/>
+<rect x="255" y="283" width="32" height="167" fill="#94a3b8"/><rect x="289" y="307" width="32" height="143" fill="#38bdf8"/><rect x="323" y="309" width="32" height="141" fill="#fb923c"/>
+<rect x="395" y="283" width="32" height="167" fill="#94a3b8"/><rect x="429" y="307" width="32" height="143" fill="#38bdf8"/><rect x="463" y="306" width="32" height="144" fill="#fb923c"/>
+<rect x="535" y="283" width="32" height="167" fill="#94a3b8"/><rect x="569" y="307" width="32" height="143" fill="#38bdf8"/><rect x="603" y="306" width="32" height="144" fill="#fb923c"/>
+<rect x="675" y="283" width="32" height="167" fill="#94a3b8"/><rect x="709" y="307" width="32" height="143" fill="#38bdf8"/><rect x="743" y="304" width="32" height="146" fill="#fb923c"/>
+<rect x="815" y="283" width="32" height="167" fill="#94a3b8"/><rect x="849" y="164" width="32" height="286" fill="#38bdf8"/><rect x="883" y="164" width="32" height="286" fill="#fb923c"/>
+</g>
+<g font-size="18" text-anchor="middle" fill="#0f172a">
+<text x="165" y="478">cara 1</text><text x="305" y="478">cara 2</text><text x="445" y="478">cara 3</text><text x="585" y="478">cara 4</text><text x="725" y="478">cara 5</text><text x="865" y="478">cara 6</text>
+</g>
+<rect x="150" y="68" width="18" height="18" fill="#94a3b8" stroke="#334155"/>
+<text x="176" y="83" font-size="16" fill="#0f172a">honesto: 1/6</text>
+<rect x="340" y="68" width="18" height="18" fill="#38bdf8" stroke="#334155"/>
+<text x="366" y="83" font-size="16" fill="#0f172a">cargado, teórico: 1/7 y 2/7</text>
+<rect x="640" y="68" width="18" height="18" fill="#fb923c" stroke="#334155"/>
+<text x="666" y="83" font-size="16" fill="#0f172a">cargado, simulado (6000)</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#475569">Con seis caras posibles no se puede suponer 1/6 por cara: hay que justificar la simetría.</text>
+</svg>

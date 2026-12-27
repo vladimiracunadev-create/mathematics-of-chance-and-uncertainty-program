@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cuántos eventos tiene un espacio de resultados</title>
+<desc>A la izquierda, los ocho eventos de un espacio de tres resultados a, b y c organizados por tamaño: uno vacío, tres unitarios, tres de dos elementos y uno completo. A la derecha, una tabla del número de eventos 2 elevado a n para n igual a 3, 6, 10 y 36.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un espacio de n resultados tiene 2 elevado a n eventos</text>
+<text x="270" y="82" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Ω = {a, b, c}: ocho eventos</text>
+<rect x="40" y="100" width="460" height="64" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="270" y="140" font-size="18" text-anchor="middle" fill="#0f172a">tamaño 0 (1 evento): ∅</text>
+<rect x="40" y="164" width="460" height="64" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="270" y="204" font-size="18" text-anchor="middle" fill="#0f172a">tamaño 1 (3): {a}  {b}  {c}</text>
+<rect x="40" y="228" width="460" height="64" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="270" y="268" font-size="18" text-anchor="middle" fill="#0f172a">tamaño 2 (3): {a,b}  {a,c}  {b,c}</text>
+<rect x="40" y="292" width="460" height="64" fill="#d9f99d" stroke="#334155" stroke-width="2"/>
+<text x="270" y="332" font-size="18" text-anchor="middle" fill="#0f172a">tamaño 3 (1): {a,b,c} = Ω</text>
+<text x="270" y="395" font-size="16" text-anchor="middle" fill="#0f172a">1 + 3 + 3 + 1 = 8 = 2 · 2 · 2</text>
+<text x="270" y="420" font-size="16" text-anchor="middle" fill="#475569">Cada resultado se mete o no en el evento.</text>
+<text x="750" y="82" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Crecimiento</text>
+<rect x="560" y="100" width="380" height="50" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="640" y="132" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">n</text>
+<text x="820" y="132" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">eventos (2^n)</text>
+<rect x="560" y="150" width="380" height="50" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="640" y="182" font-size="18" text-anchor="middle" fill="#0f172a">3</text><text x="820" y="182" font-size="18" text-anchor="middle" fill="#0f172a">8</text>
+<rect x="560" y="200" width="380" height="50" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="640" y="232" font-size="18" text-anchor="middle" fill="#0f172a">6</text><text x="820" y="232" font-size="18" text-anchor="middle" fill="#0f172a">64</text>
+<rect x="560" y="250" width="380" height="50" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="640" y="282" font-size="18" text-anchor="middle" fill="#0f172a">10</text><text x="820" y="282" font-size="18" text-anchor="middle" fill="#0f172a">1 024</text>
+<rect x="560" y="300" width="380" height="50" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="640" y="332" font-size="18" text-anchor="middle" fill="#0f172a">36 (dos dados)</text><text x="820" y="332" font-size="18" text-anchor="middle" fill="#0f172a">68 719 476 736</text>
+<text x="750" y="395" font-size="16" text-anchor="middle" fill="#0f172a">No se listan los eventos: se calculan</text>
+<text x="750" y="420" font-size="16" text-anchor="middle" fill="#0f172a">con pesos y con reglas.</text>
+<rect x="40" y="450" width="900" height="80" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="490" y="482" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Eventos elementales: n. Eventos en total: 2^n.</text>
+<text x="490" y="512" font-size="16" text-anchor="middle" fill="#0f172a">La mayoría de los eventos son compuestos, y todos se arman con los elementales.</text>
+</svg>

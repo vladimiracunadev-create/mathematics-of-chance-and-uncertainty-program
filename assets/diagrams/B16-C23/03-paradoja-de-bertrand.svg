@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Tres maneras de elegir una cuerda al azar</title>
+<desc>Tres círculos con un triángulo equilátero inscrito. En el primero se fijan los extremos al azar sobre la circunferencia y la probabilidad de que la cuerda supere el lado es 1/3. En el segundo se elige la distancia al centro sobre un radio y la probabilidad es 1/2. En el tercero se elige el punto medio dentro del círculo y la probabilidad es 1/4.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La misma pregunta, tres modelos, tres respuestas</text>
+<g stroke="#334155" stroke-width="2" fill="#ffffff">
+<circle cx="170" cy="260" r="120"/>
+<circle cx="500" cy="260" r="120"/>
+<circle cx="830" cy="260" r="120"/>
+</g>
+<g stroke="#64748b" stroke-width="2" fill="none">
+<polygon points="170,140 273.9,320 66.1,320"/>
+<polygon points="500,140 603.9,320 396.1,320"/>
+<polygon points="830,140 933.9,320 726.1,320"/>
+</g>
+<path d="M 273.9 320 A 120 120 0 0 1 66.1 320" fill="none" stroke="#dc2626" stroke-width="8"/>
+<line x1="500" y1="260" x2="500" y2="200" stroke="#dc2626" stroke-width="8"/>
+<line x1="420.6" y1="170" x2="579.4" y2="170" stroke="#2563eb" stroke-width="3"/>
+<circle cx="830" cy="260" r="60" fill="#dc2626" fill-opacity="0.35" stroke="#dc2626" stroke-width="2" stroke-dasharray="6 5"/>
+<circle cx="170" cy="140" r="6" fill="#0f172a"/>
+<line x1="170" y1="140" x2="226.3" y2="366" stroke="#2563eb" stroke-width="3"/>
+<circle cx="226.3" cy="366" r="6" fill="#0f172a"/>
+<circle cx="500" cy="260" r="4" fill="#0f172a"/>
+<text x="170" y="95" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Extremos</text>
+<text x="500" y="95" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Distancia al centro</text>
+<text x="830" y="95" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Punto medio</text>
+<text x="170" y="430" font-size="16" text-anchor="middle" fill="#0f172a">Un extremo fijo, el otro al azar:</text>
+<text x="170" y="452" font-size="16" text-anchor="middle" fill="#0f172a">sirve el arco rojo, un tercio.</text>
+<text x="500" y="430" font-size="16" text-anchor="middle" fill="#0f172a">Distancia uniforme sobre un radio:</text>
+<text x="500" y="452" font-size="16" text-anchor="middle" fill="#0f172a">sirve la mitad interior del radio.</text>
+<text x="830" y="430" font-size="16" text-anchor="middle" fill="#0f172a">Punto medio uniforme en el disco:</text>
+<text x="830" y="452" font-size="16" text-anchor="middle" fill="#0f172a">sirve el disco de radio 1/2.</text>
+<text x="170" y="500" font-size="26" text-anchor="middle" fill="#dc2626" font-weight="bold">1/3</text>
+<text x="500" y="500" font-size="26" text-anchor="middle" fill="#dc2626" font-weight="bold">1/2</text>
+<text x="830" y="500" font-size="26" text-anchor="middle" fill="#dc2626" font-weight="bold">1/4</text>
+<text x="500" y="540" font-size="16" text-anchor="middle" fill="#475569">Pregunta: ¿la cuerda es más larga que el lado del triángulo inscrito?</text>
+</svg>

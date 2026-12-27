@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Probabilidad de que dos personas compartan cumpleaños según el tamaño del grupo</title>
+<desc>Barras para grupos de 10, 20, 23, 30, 40, 50 y 60 personas, con 365 fechas equiprobables: 0,117, 0,411, 0,507, 0,706, 0,891, 0,970 y 0,994. Con 23 personas se supera por primera vez la probabilidad de 0,5.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Al menos una coincidencia de cumpleaños</text>
+<line x1="100" y1="450" x2="920" y2="450" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="90" x2="100" y2="450" stroke="#334155" stroke-width="2"/>
+<g font-size="16" fill="#475569" text-anchor="end">
+<text x="92" y="455">0</text><text x="92" y="285">0,5</text><text x="92" y="115">1</text>
+</g>
+<line x1="100" y1="280" x2="920" y2="280" stroke="#dc2626" stroke-width="2" stroke-dasharray="10 6"/>
+<g stroke="#334155" stroke-width="1.5">
+<rect x="130" y="410" width="70" height="40" fill="#7dd3fc"/>
+<rect x="240" y="310" width="70" height="140" fill="#7dd3fc"/>
+<rect x="350" y="278" width="70" height="172" fill="#fdba74"/>
+<rect x="460" y="210" width="70" height="240" fill="#fdba74"/>
+<rect x="570" y="147" width="70" height="303" fill="#fdba74"/>
+<rect x="680" y="120" width="70" height="330" fill="#fdba74"/>
+<rect x="790" y="112" width="70" height="338" fill="#fdba74"/>
+</g>
+<g font-size="18" fill="#0f172a" text-anchor="middle">
+<text x="165" y="401">0,117</text><text x="275" y="301">0,411</text><text x="385" y="269" font-weight="bold">0,507</text><text x="495" y="201">0,706</text><text x="605" y="138">0,891</text><text x="715" y="111">0,970</text><text x="825" y="103">0,994</text>
+</g>
+<g font-size="18" fill="#0f172a" text-anchor="middle">
+<text x="165" y="478">10</text><text x="275" y="478">20</text><text x="385" y="478">23</text><text x="495" y="478">30</text><text x="605" y="478">40</text><text x="715" y="478">50</text><text x="825" y="478">60</text>
+</g>
+<text x="510" y="505" font-size="18" text-anchor="middle" fill="#0f172a">Personas en el grupo (365 fechas equiprobables, sin 29 de febrero)</text>
+<text x="510" y="540" font-size="16" text-anchor="middle" fill="#475569">Se calcula con el complemento: 1 menos la probabilidad de que todas las fechas sean distintas.</text>
+</svg>

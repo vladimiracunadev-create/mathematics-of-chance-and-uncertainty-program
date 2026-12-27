@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Eventos disjuntos frente a eventos con traslape</title>
+<desc>A la izquierda, dos círculos separados que representan suma 7 y suma 11 de dos dados, con 6 y 2 resultados sobre 36. A la derecha, dos círculos que se cruzan, suma 8 y dobles, con 4 resultados solo de la suma 8, 1 en común y 5 solo de dobles.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Sumar probabilidades funciona solo sin traslape</text>
+<line x1="500" y1="70" x2="500" y2="530" stroke="#94a3b8" stroke-width="2"/>
+<text x="250" y="90" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Disjuntos: A y B no comparten nada</text>
+<circle cx="150" cy="260" r="95" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<circle cx="360" cy="260" r="60" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="150" y="245" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">A: suma 7</text>
+<text x="150" y="275" font-size="16" text-anchor="middle" fill="#0f172a">6 de 36</text>
+<text x="360" y="245" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">B: suma 11</text>
+<text x="360" y="275" font-size="16" text-anchor="middle" fill="#0f172a">2 de 36</text>
+<rect x="50" y="395" width="400" height="110" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="250" y="428" font-size="18" text-anchor="middle" fill="#0f172a">P(A o B) = 6/36 + 2/36</text>
+<text x="250" y="458" font-size="18" text-anchor="middle" fill="#0f172a">= 8/36 = 2/9</text>
+<text x="250" y="488" font-size="16" text-anchor="middle" fill="#475569">La suma directa es exacta.</text>
+<text x="750" y="90" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Con traslape: hay que restar lo repetido</text>
+<circle cx="680" cy="260" r="110" fill="#bae6fd" fill-opacity="0.8" stroke="#334155" stroke-width="2"/>
+<circle cx="820" cy="260" r="110" fill="#fde68a" fill-opacity="0.8" stroke="#334155" stroke-width="2"/>
+<text x="640" y="130" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">C: suma 8</text>
+<text x="860" y="130" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">D: dobles</text>
+<text x="630" y="265" font-size="16" text-anchor="middle" fill="#0f172a">solo C: 4</text>
+<text x="750" y="258" font-size="16" text-anchor="middle" fill="#0f172a">ambos: 1</text>
+<text x="750" y="280" font-size="14" text-anchor="middle" fill="#0f172a">(4, 4)</text>
+<text x="870" y="265" font-size="16" text-anchor="middle" fill="#0f172a">solo D: 5</text>
+<rect x="520" y="395" width="460" height="110" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="750" y="428" font-size="18" text-anchor="middle" fill="#0f172a">P(C o D) = 5/36 + 6/36 - 1/36</text>
+<text x="750" y="458" font-size="18" text-anchor="middle" fill="#0f172a">= 10/36 = 5/18</text>
+<text x="750" y="488" font-size="16" text-anchor="middle" fill="#475569">Sin restar saldría 11/36, de más.</text>
+</svg>

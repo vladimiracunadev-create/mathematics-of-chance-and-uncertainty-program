@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Unión de dos eventos: suma, resta de la intersección</title>
+<desc>Dos círculos que se solapan dentro del rectángulo de los 36 pares de dos dados. El círculo A es la suma múltiplo de 3 con 12 casos y el círculo B es al menos un seis con 11 casos. La intersección tiene 3 casos, solo A tiene 9, solo B tiene 8 y fuera de la unión quedan 16. La unión tiene 20 casos.</desc>
+<defs>
+<clipPath id="inB"><circle cx="530" cy="240" r="130"/></clipPath>
+</defs>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">P(A ∪ B) = P(A) + P(B) − P(A ∩ B)</text>
+<rect x="60" y="60" width="680" height="360" rx="8" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="80" y="90" font-size="18" fill="#0f172a">Ω: 36 pares</text>
+<circle cx="400" cy="240" r="130" fill="#bae6fd"/>
+<circle cx="530" cy="240" r="130" fill="#fed7aa"/>
+<circle cx="400" cy="240" r="130" fill="#86efac" clip-path="url(#inB)"/>
+<circle cx="400" cy="240" r="130" fill="none" stroke="#0f172a" stroke-width="2.5"/>
+<circle cx="530" cy="240" r="130" fill="none" stroke="#0f172a" stroke-width="2.5"/>
+<text x="330" y="150" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">A</text>
+<text x="600" y="150" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">B</text>
+<text x="335" y="245" font-size="30" text-anchor="middle" fill="#0f172a" font-weight="bold">9</text>
+<text x="465" y="245" font-size="30" text-anchor="middle" fill="#0f172a" font-weight="bold">3</text>
+<text x="595" y="245" font-size="30" text-anchor="middle" fill="#0f172a" font-weight="bold">8</text>
+<text x="665" y="412" font-size="30" text-anchor="middle" fill="#0f172a" font-weight="bold">16</text>
+<text x="335" y="272" font-size="16" text-anchor="middle" fill="#0f172a">solo A</text>
+<text x="465" y="272" font-size="16" text-anchor="middle" fill="#0f172a">ambos</text>
+<text x="595" y="272" font-size="16" text-anchor="middle" fill="#0f172a">solo B</text>
+<text x="665" y="372" font-size="16" text-anchor="middle" fill="#0f172a">ninguno</text>
+<g font-size="18" fill="#0f172a">
+<text x="755" y="120" font-weight="bold">A: suma múltiplo de 3</text>
+<text x="755" y="146">12 casos</text>
+<text x="755" y="190" font-weight="bold">B: al menos un seis</text>
+<text x="755" y="216">11 casos</text>
+<text x="755" y="260" font-weight="bold">A ∩ B: 3 casos</text>
+<text x="755" y="286" font-size="16" fill="#475569">(3,6), (6,3), (6,6)</text>
+<text x="755" y="330" font-weight="bold">A ∪ B: 12 + 11 − 3 = 20</text>
+<text x="755" y="356">P = 20/36 = 5/9</text>
+</g>
+<text x="500" y="460" font-size="18" text-anchor="middle" fill="#0f172a">Si se suma 12 + 11 sin restar, los 3 casos de la zona verde se cuentan dos veces.</text>
+<text x="500" y="495" font-size="16" text-anchor="middle" fill="#475569">Los números dentro de cada zona son casos de los 36 pares ordenados equiprobables.</text>
+</svg>
