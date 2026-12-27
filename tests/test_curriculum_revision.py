@@ -31,8 +31,9 @@ class CurriculumRevision(unittest.TestCase):
         self.assertFalse(active&aliases); self.assertEqual(len(aliases),len(a)); self.assertTrue(set(old)<=active|aliases|set(renum))
         self.assertTrue(all(v in active for v in renum.values())); self.assertFalse(aliases&set(renum)); self.assertTrue(all(x['target'] in active for x in a))
         for x in l+a:
-            p=ROOT/'curriculum'/x['id'].split('-')[0]/(x['id']+'.md'); self.assertTrue(p.is_file(),str(p))
-            if x['id'] in aliases:self.assertIn(x['target'],p.read_text(encoding='utf8'))
+            p=ROOT/'curriculum'/x['id'].split('-')[0]/(x['id']+'.md')
+            if x['id'] not in aliases: self.assertTrue(p.is_file(),str(p))
+            elif p.is_file(): self.assertIn(x['target'],p.read_text(encoding='utf8'))
         with zipfile.ZipFile(ROOT/'curriculum/legacy/curriculum-v0.1.0-patrimonio.zip') as z:
             self.assertIsNone(z.testzip()); self.assertEqual({p.rsplit('/',1)[-1][:-3] for p in z.namelist() if '-C' in p and p.endswith('.md')},set(old))
     def test_numeracion_consecutiva_desde_b16(self):

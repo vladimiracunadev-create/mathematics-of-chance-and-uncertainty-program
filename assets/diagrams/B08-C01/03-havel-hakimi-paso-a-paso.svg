@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif" role="img">
+<title>Havel-Hakimi paso a paso sobre la lista 3, 3, 2, 2, 2</title>
+<desc>Cuatro filas de casillas muestran cómo se retira el mayor grado y se resta uno a los siguientes hasta llegar a ceros.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="22" text-anchor="middle" fill="#1f2937" font-weight="bold">Havel-Hakimi: retirar el mayor y restar uno a los siguientes</text>
+<text x="60" y="100" font-size="17" fill="#1f2937">Lista inicial (ya ordenada)</text>
+<rect x="60" y="110" width="60" height="50" rx="6" fill="#fde68a" stroke="#1f2937" stroke-width="2"/>
+<text x="90" y="143" font-size="22" text-anchor="middle" fill="#1f2937" font-weight="bold">3</text>
+<rect x="140" y="110" width="60" height="50" rx="6" fill="#dbeafe" stroke="#1f2937" stroke-width="2"/>
+<text x="170" y="143" font-size="22" text-anchor="middle" fill="#1f2937" font-weight="bold">3</text>
+<rect x="220" y="110" width="60" height="50" rx="6" fill="#dbeafe" stroke="#1f2937" stroke-width="2"/>
+<text x="250" y="143" font-size="22" text-anchor="middle" fill="#1f2937" font-weight="bold">2</text>
+<rect x="300" y="110" width="60" height="50" rx="6" fill="#dbeafe" stroke="#1f2937" stroke-width="2"/>
+<text x="330" y="143" font-size="22" text-anchor="middle" fill="#1f2937" font-weight="bold">2</text>
+<rect x="380" y="110" width="60" height="50" rx="6" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<text x="410" y="143" font-size="22" text-anchor="middle" fill="#1f2937" font-weight="bold">2</text>
+<text x="500" y="143" font-size="17" fill="#1f2937">el 3 amarillo se une con los tres azules</text>
+<text x="60" y="215" font-size="17" fill="#1f2937">Paso 1: quitar el 3, restar 1 a los tres siguientes y reordenar</text>
+<rect x="60" y="225" width="60" height="50" rx="6" fill="#fde68a" stroke="#1f2937" stroke-width="2"/>
+<text x="90" y="258" font-size="22" text-anchor="middle" fill="#1f2937" font-weight="bold">2</text>
+<rect x="140" y="225" width="60" height="50" rx="6" fill="#dbeafe" stroke="#1f2937" stroke-width="2"/>
+<text x="170" y="258" font-size="22" text-anchor="middle" fill="#1f2937" font-weight="bold">2</text>
+<rect x="220" y="225" width="60" height="50" rx="6" fill="#dbeafe" stroke="#1f2937" stroke-width="2"/>
+<text x="250" y="258" font-size="22" text-anchor="middle" fill="#1f2937" font-weight="bold">1</text>
+<rect x="300" y="225" width="60" height="50" rx="6" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<text x="330" y="258" font-size="22" text-anchor="middle" fill="#1f2937" font-weight="bold">1</text>
+<text x="500" y="258" font-size="17" fill="#1f2937">de 3, 2, 2, 2 sale 2, 1, 1, 2 y se reordena</text>
+<text x="60" y="330" font-size="17" fill="#1f2937">Paso 2: quitar el 2, restar 1 a los dos siguientes</text>
+<rect x="60" y="340" width="60" height="50" rx="6" fill="#fde68a" stroke="#1f2937" stroke-width="2"/>
+<text x="90" y="373" font-size="22" text-anchor="middle" fill="#1f2937" font-weight="bold">1</text>
+<rect x="140" y="340" width="60" height="50" rx="6" fill="#dbeafe" stroke="#1f2937" stroke-width="2"/>
+<text x="170" y="373" font-size="22" text-anchor="middle" fill="#1f2937" font-weight="bold">1</text>
+<rect x="220" y="340" width="60" height="50" rx="6" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<text x="250" y="373" font-size="22" text-anchor="middle" fill="#1f2937" font-weight="bold">0</text>
+<text x="500" y="373" font-size="17" fill="#1f2937">de 2, 1, 1 sale 1, 0, 1 y se reordena</text>
+<text x="60" y="445" font-size="17" fill="#1f2937">Paso 3: quitar el 1 y restar 1 al siguiente</text>
+<rect x="60" y="455" width="60" height="50" rx="6" fill="#bbf7d0" stroke="#1f2937" stroke-width="2"/>
+<text x="90" y="488" font-size="22" text-anchor="middle" fill="#1f2937" font-weight="bold">0</text>
+<rect x="140" y="455" width="60" height="50" rx="6" fill="#bbf7d0" stroke="#1f2937" stroke-width="2"/>
+<text x="170" y="488" font-size="22" text-anchor="middle" fill="#1f2937" font-weight="bold">0</text>
+<text x="500" y="488" font-size="18" fill="#166534" font-weight="bold">todo ceros: la lista es realizable</text>
+</svg>

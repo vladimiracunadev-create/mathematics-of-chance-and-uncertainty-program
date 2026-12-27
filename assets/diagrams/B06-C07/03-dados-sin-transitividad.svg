@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Tres dados con una relación de ganar que no es transitiva</title>
+<desc>Tres dados A, B y C forman un ciclo: A gana a B, B gana a C y C gana a A, cada uno con probabilidad 5/9.</desc>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b3402f"/></marker></defs>
+<rect x="0" y="0" width="1000" height="560" fill="#fbfcfe"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#1d2733" font-weight="bold">«Gana con más probabilidad» no es transitiva</text>
+<rect x="370" y="80" width="260" height="90" rx="10" fill="#e8f0fb" stroke="#2f5d9e" stroke-width="3"/>
+<text x="500" y="115" font-size="20" text-anchor="middle" fill="#2f5d9e" font-weight="bold">Dado A</text>
+<text x="500" y="148" font-size="18" text-anchor="middle" fill="#1d2733">2, 2, 4, 4, 9, 9</text>
+<rect x="120" y="375" width="260" height="90" rx="10" fill="#e6f4ea" stroke="#2e7d4f" stroke-width="3"/>
+<text x="250" y="410" font-size="20" text-anchor="middle" fill="#2e7d4f" font-weight="bold">Dado B</text>
+<text x="250" y="443" font-size="18" text-anchor="middle" fill="#1d2733">1, 1, 6, 6, 8, 8</text>
+<rect x="620" y="375" width="260" height="90" rx="10" fill="#fdf1dc" stroke="#b9770e" stroke-width="3"/>
+<text x="750" y="410" font-size="20" text-anchor="middle" fill="#b9770e" font-weight="bold">Dado C</text>
+<text x="750" y="443" font-size="18" text-anchor="middle" fill="#1d2733">3, 3, 5, 5, 7, 7</text>
+<line x1="430" y1="172" x2="310" y2="372" stroke="#b3402f" stroke-width="3" marker-end="url(#f)"/>
+<line x1="383" y1="420" x2="617" y2="420" stroke="#b3402f" stroke-width="3" marker-end="url(#f)"/>
+<line x1="690" y1="372" x2="570" y2="172" stroke="#b3402f" stroke-width="3" marker-end="url(#f)"/>
+<text x="345" y="270" font-size="16" text-anchor="end" fill="#b3402f" font-weight="bold">A gana a B: 5/9</text>
+<text x="500" y="400" font-size="16" text-anchor="middle" fill="#b3402f" font-weight="bold">B gana a C: 5/9</text>
+<text x="655" y="270" font-size="16" text-anchor="start" fill="#b3402f" font-weight="bold">C gana a A: 5/9</text>
+<text x="500" y="520" font-size="18" text-anchor="middle" fill="#1d2733">A supera a B, B supera a C y C supera a A: el ciclo rompe la transitividad</text>
+</svg>

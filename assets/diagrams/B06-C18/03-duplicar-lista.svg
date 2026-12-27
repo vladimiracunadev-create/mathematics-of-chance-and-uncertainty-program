@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Construir el conjunto potencia duplicando la lista</title>
+<desc>Cuatro filas muestran cómo la lista de subconjuntos de {a} se duplica al añadir b y de nuevo al añadir c, pasando de 1 a 2, 4 y 8 subconjuntos.</desc>
+<rect x="0" y="0" width="1000" height="560" fill="#fbfaf7"/>
+<text x="500" y="44" font-size="24" text-anchor="middle" fill="#1f2933" font-weight="bold">Cada elemento nuevo duplica la lista</text>
+<rect x="30" y="70" width="940" height="80" rx="8" fill="#e8f0fa" stroke="#1f5fa8" stroke-width="2"/>
+<rect x="30" y="170" width="940" height="80" rx="8" fill="#e8f0fa" stroke="#1f5fa8" stroke-width="2"/>
+<rect x="30" y="270" width="940" height="80" rx="8" fill="#e8f0fa" stroke="#1f5fa8" stroke-width="2"/>
+<rect x="30" y="370" width="940" height="80" rx="8" fill="#e8f0fa" stroke="#1f5fa8" stroke-width="2"/>
+<text x="50" y="118" font-size="17" fill="#1f2933" font-weight="bold">Sin elementos: 1</text>
+<text x="330" y="118" font-size="18" fill="#1f2933">{ }</text>
+<text x="50" y="218" font-size="17" fill="#1f2933" font-weight="bold">Con a: 2</text>
+<text x="330" y="218" font-size="18" fill="#1f2933">{ }</text>
+<text x="450" y="218" font-size="18" fill="#2b7a4b">{a}</text>
+<text x="50" y="318" font-size="17" fill="#1f2933" font-weight="bold">Con a y b: 4</text>
+<text x="330" y="318" font-size="18" fill="#1f2933">{ }</text>
+<text x="450" y="318" font-size="18" fill="#1f2933">{a}</text>
+<text x="570" y="318" font-size="18" fill="#2b7a4b">{b}</text>
+<text x="690" y="318" font-size="18" fill="#2b7a4b">{a,b}</text>
+<text x="50" y="418" font-size="17" fill="#1f2933" font-weight="bold">Con a, b y c: 8</text>
+<text x="250" y="418" font-size="17" fill="#1f2933">{ }</text>
+<text x="330" y="418" font-size="17" fill="#1f2933">{a}</text>
+<text x="410" y="418" font-size="17" fill="#1f2933">{b}</text>
+<text x="490" y="418" font-size="17" fill="#1f2933">{a,b}</text>
+<text x="590" y="418" font-size="17" fill="#2b7a4b">{c}</text>
+<text x="670" y="418" font-size="17" fill="#2b7a4b">{a,c}</text>
+<text x="770" y="418" font-size="17" fill="#2b7a4b">{b,c}</text>
+<text x="870" y="418" font-size="17" fill="#2b7a4b">{a,b,c}</text>
+<text x="500" y="490" font-size="18" text-anchor="middle" fill="#1f2933">En verde, las copias nuevas: los subconjuntos anteriores con el elemento añadido.</text>
+<text x="500" y="525" font-size="18" text-anchor="middle" fill="#1f2933">1, 2, 4, 8: cada paso suma tantos subconjuntos como había.</text>
+</svg>

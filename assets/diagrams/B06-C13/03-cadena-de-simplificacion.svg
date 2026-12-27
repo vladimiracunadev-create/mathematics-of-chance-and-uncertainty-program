@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Simplificar una regla de tres cláusulas con las leyes</title>
+<desc>Cinco expresiones sucesivas, de la regla original de tres cláusulas a la unión M o T, unidas por flechas que indican la ley aplicada en cada paso: factorizar, distributiva, complemento y neutro.</desc>
+<rect width="1000" height="560" fill="#fbfaf7"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#1f2933" font-weight="bold">Cada paso lleva su ley</text>
+<g fill="#e8f1fb" stroke="#1f6feb" stroke-width="2">
+<rect x="80" y="70" width="440" height="52" rx="8"/>
+<rect x="80" y="158" width="440" height="52" rx="8"/>
+<rect x="80" y="246" width="440" height="52" rx="8"/>
+<rect x="80" y="334" width="440" height="52" rx="8"/>
+</g>
+<rect x="80" y="422" width="440" height="52" rx="8" fill="#e6f4ea" stroke="#2e8b57" stroke-width="3"/>
+<g font-size="20" text-anchor="middle" fill="#1f2933">
+<text x="300" y="104">(M ∩ T) ∪ (M ∩ T′) ∪ (M′ ∩ T)</text>
+<text x="300" y="192">M ∪ (M′ ∩ T)</text>
+<text x="300" y="280">(M ∪ M′) ∩ (M ∪ T)</text>
+<text x="300" y="368">U ∩ (M ∪ T)</text>
+<text x="300" y="456" font-weight="bold">M ∪ T</text>
+</g>
+<g stroke="#52606d" stroke-width="3" fill="#52606d">
+<line x1="300" y1="122" x2="300" y2="150"/>
+<polygon points="300,158 293,146 307,146" stroke="none"/>
+<line x1="300" y1="210" x2="300" y2="238"/>
+<polygon points="300,246 293,234 307,234" stroke="none"/>
+<line x1="300" y1="298" x2="300" y2="326"/>
+<polygon points="300,334 293,322 307,322" stroke="none"/>
+<line x1="300" y1="386" x2="300" y2="414"/>
+<polygon points="300,422 293,410 307,410" stroke="none"/>
+</g>
+<g font-size="17" fill="#52606d">
+<text x="560" y="146">Factorizar: (M ∩ T) ∪ (M ∩ T′) = M</text>
+<text x="560" y="234">Distributiva de ∪ sobre ∩</text>
+<text x="560" y="322">Complemento: M ∪ M′ = U</text>
+<text x="560" y="410">Neutro: U ∩ X = X</text>
+</g>
+<text x="560" y="450" font-size="17" fill="#2e8b57" font-weight="bold">Resultado: tiene algún turno</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#52606d">′ indica complemento dentro de U. Las cinco expresiones seleccionan a las mismas personas.</text>
+</svg>
