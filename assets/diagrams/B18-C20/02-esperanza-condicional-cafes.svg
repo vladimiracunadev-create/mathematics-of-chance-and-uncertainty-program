@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Esperanza condicional de pasteles dado el número de cafés</title>
+<desc>Tres puntos muestran la probabilidad de pedir pastel dado que se piden 0, 1 o 2 cafés: 1/5, 4/9 y 2/3. Una línea horizontal marca el promedio general 0,45, que es el promedio de los tres puntos con los pesos 0,25, 0,45 y 0,30.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">E[Y | X = x]: la media de Y cambia con lo que se sabe de X</text>
+<line x1="100" y1="450" x2="560" y2="450" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="130" x2="100" y2="450" stroke="#334155" stroke-width="2"/>
+<g font-size="17" text-anchor="middle" fill="#334155">
+<text x="180" y="478">X = 0</text><text x="330" y="478">X = 1</text><text x="480" y="478">X = 2</text>
+</g>
+<g font-size="17" text-anchor="end" fill="#334155">
+<text x="90" y="456">0</text><text x="90" y="296">0,5</text><text x="90" y="136">1</text>
+</g>
+<line x1="100" y1="306" x2="560" y2="306" stroke="#b45309" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="560" y="296" font-size="17" text-anchor="end" fill="#b45309" font-weight="bold">E[Y] = 0,45</text>
+<polyline points="180,386 330,308 480,237" fill="none" stroke="#0369a1" stroke-width="3"/>
+<circle cx="180" cy="386" r="12" fill="#0369a1"/><circle cx="330" cy="308" r="12" fill="#0369a1"/><circle cx="480" cy="237" r="12" fill="#0369a1"/>
+<g font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">
+<text x="180" y="418">1/5</text><text x="330" y="350">4/9</text><text x="480" y="205">2/3</text>
+</g>
+<g font-size="16" text-anchor="middle" fill="#475569">
+<text x="180" y="505">peso 0,25</text><text x="330" y="505">peso 0,45</text><text x="480" y="505">peso 0,30</text>
+</g>
+<rect x="595" y="130" width="365" height="320" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<g font-size="17" fill="#0f172a">
+<text x="777" y="164" text-anchor="middle" font-weight="bold">Cada punto es una fila renormalizada</text>
+<text x="615" y="204">X = 0: 0,05 / 0,25 = 1/5</text>
+<text x="615" y="234">X = 1: 0,20 / 0,45 = 4/9</text>
+<text x="615" y="264">X = 2: 0,20 / 0,30 = 2/3</text>
+<text x="777" y="312" text-anchor="middle" font-weight="bold">Ley de la esperanza total</text>
+<text x="615" y="342">0,25 · 1/5 + 0,45 · 4/9 + 0,30 · 2/3</text>
+<text x="615" y="372">= 0,05 + 0,20 + 0,20 = 0,45</text>
+<text x="615" y="408">que coincide con E[Y] = 0,45.</text>
+</g>
+</svg>

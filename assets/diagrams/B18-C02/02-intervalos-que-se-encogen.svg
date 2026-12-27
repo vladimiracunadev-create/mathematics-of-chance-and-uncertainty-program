@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Intervalos que se encogen hacia un punto</title>
+<desc>Cuatro barras horizontales cuya longitud representa la anchura h de un intervalo que empieza en tres minutos, con h igual a 1, 0,1, 0,001 y 0,000001, y la probabilidad correspondiente 1/10, 1/100, 1/10000 y 1/10000000. La probabilidad se encoge en la misma proporción que la anchura y tiende a cero.</desc>
+<rect width="1000" height="560" fill="#f7f9fc"/>
+<text x="500" y="36" font-size="22" font-weight="bold" text-anchor="middle" fill="#1f2a44">P(3 ≤ T ≤ 3 + h) se encoge con la anchura h</text>
+<text x="40" y="92" font-size="16" font-weight="bold" fill="#1f2a44">anchura h</text>
+<text x="330" y="92" font-size="16" font-weight="bold" fill="#1f2a44">longitud del intervalo (escala visual, no proporcional)</text>
+<text x="800" y="92" font-size="16" font-weight="bold" fill="#1f2a44">probabilidad</text>
+<line x1="30" y1="104" x2="970" y2="104" stroke="#1f2a44" stroke-width="1.5"/>
+<text x="40" y="162" font-size="18" fill="#222">1</text>
+<rect x="330" y="140" width="400" height="30" fill="#e67e22"/>
+<text x="800" y="162" font-size="18" fill="#222">1/10</text>
+<text x="40" y="242" font-size="18" fill="#222">1/10</text>
+<rect x="330" y="220" width="200" height="30" fill="#e67e22"/>
+<text x="800" y="242" font-size="18" fill="#222">1/100</text>
+<text x="40" y="322" font-size="18" fill="#222">1/1000</text>
+<rect x="330" y="300" width="60" height="30" fill="#e67e22"/>
+<text x="800" y="322" font-size="18" fill="#222">1/10 000</text>
+<text x="40" y="402" font-size="18" fill="#222">1/1 000 000</text>
+<rect x="330" y="380" width="8" height="30" fill="#e67e22"/>
+<text x="800" y="402" font-size="18" fill="#222">1/10 000 000</text>
+<line x1="30" y1="440" x2="970" y2="440" stroke="#1f2a44" stroke-width="1.5"/>
+<text x="500" y="480" font-size="16" text-anchor="middle" fill="#1f2a44">Cada fila divide la anchura por un factor y la probabilidad por el mismo factor.</text>
+<text x="500" y="508" font-size="16" text-anchor="middle" fill="#1f2a44">En el límite h → 0 queda un punto, con probabilidad 0.</text>
+<text x="500" y="536" font-size="14" text-anchor="middle" fill="#444">Valores exactos calculados con fracciones en el laboratorio de la clase.</text>
+</svg>

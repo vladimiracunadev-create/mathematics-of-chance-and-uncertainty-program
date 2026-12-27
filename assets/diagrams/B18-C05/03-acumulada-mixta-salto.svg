@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Acumulada de una variable mixta con un salto en el tope</title>
+<desc>Gráfica de la acumulada de Y igual al mínimo entre un tiempo uniforme de cero a diez minutos y un tope de ocho minutos. Sube en línea recta de 0 a 0,8 entre 0 y 8, y da un salto vertical de 0,8 a 1 en y igual a 8, que equivale a la masa 1/5 concentrada en el tope. Después vale 1.</desc>
+<rect width="1000" height="560" fill="#f7f9fc"/>
+<text x="500" y="34" font-size="22" font-weight="bold" text-anchor="middle" fill="#1f2a44">Variable mixta: Y = mínimo(T, 8) con T uniforme en [0, 10]</text>
+<line x1="80" y1="440" x2="640" y2="440" stroke="#1f2a44" stroke-width="2"/>
+<line x1="80" y1="440" x2="80" y2="90" stroke="#1f2a44" stroke-width="2"/>
+<line x1="80" y1="440" x2="480" y2="160" stroke="#1f6feb" stroke-width="4"/>
+<line x1="480" y1="160" x2="480" y2="90" stroke="#e67e22" stroke-width="5"/>
+<line x1="480" y1="90" x2="620" y2="90" stroke="#1f6feb" stroke-width="4"/>
+<line x1="80" y1="90" x2="480" y2="90" stroke="#9aa5b8" stroke-width="1.5" stroke-dasharray="5 4"/>
+<circle cx="480" cy="160" r="6" fill="#f7f9fc" stroke="#1f6feb" stroke-width="3"/>
+<circle cx="480" cy="90" r="6" fill="#1f6feb"/>
+<g font-size="16" text-anchor="middle" fill="#1f2a44"><text x="80" y="466">0</text><text x="280" y="466">4</text><text x="480" y="466">8</text><text x="580" y="466">10</text></g>
+<g font-size="16" text-anchor="end" fill="#1f2a44"><text x="72" y="446">0</text><text x="72" y="166">0,8</text><text x="72" y="96">1</text></g>
+
+<text x="360" y="504" font-size="14" text-anchor="middle" fill="#444">y (minutos)</text>
+<rect x="680" y="100" width="290" height="300" rx="10" fill="#ffffff" stroke="#1f2a44" stroke-width="2"/>
+<text x="825" y="134" font-size="16" font-weight="bold" text-anchor="middle" fill="#1f2a44">Cómo leerla</text>
+<text x="700" y="170" font-size="16" fill="#222">Tramo recto, de 0 a 8:</text>
+<text x="700" y="194" font-size="16" fill="#222">F(y) = y/10, parte continua.</text>
+<text x="700" y="238" font-size="16" fill="#b45f06" font-weight="bold">Salto en y = 8:</text>
+<text x="700" y="262" font-size="16" fill="#222">de 0,8 a 1, mide 1/5.</text>
+<text x="700" y="286" font-size="16" fill="#222">Es P(Y = 8) = P(T ≥ 8).</text>
+<text x="700" y="330" font-size="16" fill="#222">Círculo relleno: F(8) = 1</text>
+<text x="700" y="354" font-size="16" fill="#222">(la acumulada incluye el</text>
+<text x="700" y="378" font-size="16" fill="#222">valor en el punto).</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#1f2a44">Un salto delata masa en un punto; un tramo inclinado delata densidad.</text>
+</svg>

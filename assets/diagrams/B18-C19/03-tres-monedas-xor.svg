@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Tres variables con marginales por parejas uniformes pero no independientes</title>
+<desc>Tabla con cuatro filas de las variables A, B y C, donde C es el o exclusivo de A y B y cada fila tiene probabilidad 1/4. A la derecha, las tres marginales por parejas son tablas de dos por dos con 1/4 en cada casilla. Aun así, la combinación 1, 1, 1 tiene probabilidad 0 y el producto de marginales sería 1/8.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Marginalizar una variable más oculta una dependencia</text>
+<text x="240" y="86" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">Conjunta de A, B y C</text>
+<rect x="60" y="100" width="360" height="50" fill="#cbd5e1" stroke="#334155" stroke-width="2"/>
+<g font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">
+<text x="120" y="132">A</text><text x="200" y="132">B</text><text x="280" y="132">C = A xor B</text><text x="385" y="132">P</text>
+</g>
+<g fill="#bae6fd" stroke="#334155" stroke-width="2">
+<rect x="60" y="150" width="360" height="50"/><rect x="60" y="200" width="360" height="50"/><rect x="60" y="250" width="360" height="50"/><rect x="60" y="300" width="360" height="50"/>
+</g>
+<g font-size="19" text-anchor="middle" fill="#0f172a">
+<text x="120" y="182">0</text><text x="200" y="182">0</text><text x="280" y="182">0</text><text x="385" y="182">1/4</text>
+<text x="120" y="232">0</text><text x="200" y="232">1</text><text x="280" y="232">1</text><text x="385" y="232">1/4</text>
+<text x="120" y="282">1</text><text x="200" y="282">0</text><text x="280" y="282">1</text><text x="385" y="282">1/4</text>
+<text x="120" y="332">1</text><text x="200" y="332">1</text><text x="280" y="332">0</text><text x="385" y="332">1/4</text>
+</g>
+<text x="240" y="385" font-size="17" text-anchor="middle" fill="#475569">Las otras cuatro filas tienen probabilidad 0</text>
+<g font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">
+<text x="540" y="126">Marginal A, B</text><text x="715" y="126">Marginal A, C</text><text x="890" y="126">Marginal B, C</text>
+</g>
+<g fill="#fde68a" stroke="#334155" stroke-width="2">
+<rect x="490" y="140" width="50" height="60"/><rect x="540" y="140" width="50" height="60"/><rect x="490" y="200" width="50" height="60"/><rect x="540" y="200" width="50" height="60"/>
+<rect x="665" y="140" width="50" height="60"/><rect x="715" y="140" width="50" height="60"/><rect x="665" y="200" width="50" height="60"/><rect x="715" y="200" width="50" height="60"/>
+<rect x="840" y="140" width="50" height="60"/><rect x="890" y="140" width="50" height="60"/><rect x="840" y="200" width="50" height="60"/><rect x="890" y="200" width="50" height="60"/>
+</g>
+<g font-size="17" text-anchor="middle" fill="#0f172a">
+<text x="515" y="176">1/4</text><text x="565" y="176">1/4</text><text x="515" y="236">1/4</text><text x="565" y="236">1/4</text>
+<text x="690" y="176">1/4</text><text x="740" y="176">1/4</text><text x="690" y="236">1/4</text><text x="740" y="236">1/4</text>
+<text x="865" y="176">1/4</text><text x="915" y="176">1/4</text><text x="865" y="236">1/4</text><text x="915" y="236">1/4</text>
+</g>
+<text x="715" y="300" font-size="18" text-anchor="middle" fill="#0f172a">Cada pareja parece independiente: 1/4 = 1/2 por 1/2.</text>
+<rect x="60" y="415" width="880" height="120" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="452" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">Juntas no lo son: P(A = 1, B = 1, C = 1) = 0.</text>
+<text x="500" y="484" font-size="18" text-anchor="middle" fill="#0f172a">El producto de las tres marginales individuales daría 1/2 por 1/2 por 1/2 = 1/8.</text>
+<text x="500" y="514" font-size="17" text-anchor="middle" fill="#0f172a">Con A y B se conoce C con certeza, algo que ninguna marginal de dos variables muestra.</text>
+</svg>

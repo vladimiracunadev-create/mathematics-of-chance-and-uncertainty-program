@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Densidad conjunta f(x, y) = x + y sobre el cuadrado unidad</title>
+<desc>Cuadrado unidad dividido en dieciséis cuadrículas de lado un cuarto. En cada una se muestra el valor de la densidad en su centro, de 0,25 a 1,75, con más intensidad donde es mayor. El cuadrado inferior izquierdo de lado un medio marca el suceso X menor que 0,5 e Y menor que 0,5, cuya probabilidad es 1/8.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Densidad conjunta f(x, y) = x + y en el cuadrado unidad</text>
+<g fill="#ea580c" stroke="#334155" stroke-width="1">
+<rect x="100" y="110" width="90" height="90" fill-opacity="0.57"/><rect x="190" y="110" width="90" height="90" fill-opacity="0.68"/><rect x="280" y="110" width="90" height="90" fill-opacity="0.79"/><rect x="370" y="110" width="90" height="90" fill-opacity="0.90"/>
+<rect x="100" y="200" width="90" height="90" fill-opacity="0.45"/><rect x="190" y="200" width="90" height="90" fill-opacity="0.57"/><rect x="280" y="200" width="90" height="90" fill-opacity="0.68"/><rect x="370" y="200" width="90" height="90" fill-opacity="0.79"/>
+<rect x="100" y="290" width="90" height="90" fill-opacity="0.34"/><rect x="190" y="290" width="90" height="90" fill-opacity="0.45"/><rect x="280" y="290" width="90" height="90" fill-opacity="0.57"/><rect x="370" y="290" width="90" height="90" fill-opacity="0.68"/>
+<rect x="100" y="380" width="90" height="90" fill-opacity="0.23"/><rect x="190" y="380" width="90" height="90" fill-opacity="0.34"/><rect x="280" y="380" width="90" height="90" fill-opacity="0.45"/><rect x="370" y="380" width="90" height="90" fill-opacity="0.57"/>
+</g>
+<g font-size="17" text-anchor="middle" fill="#0f172a">
+<text x="145" y="161">1,00</text><text x="235" y="161">1,25</text><text x="325" y="161">1,50</text><text x="415" y="161">1,75</text>
+<text x="145" y="251">0,75</text><text x="235" y="251">1,00</text><text x="325" y="251">1,25</text><text x="415" y="251">1,50</text>
+<text x="145" y="341">0,50</text><text x="235" y="341">0,75</text><text x="325" y="341">1,00</text><text x="415" y="341">1,25</text>
+<text x="145" y="431">0,25</text><text x="235" y="431">0,50</text><text x="325" y="431">0,75</text><text x="415" y="431">1,00</text>
+</g>
+<rect x="100" y="290" width="180" height="180" fill="none" stroke="#0369a1" stroke-width="6"/>
+<g font-size="17" text-anchor="middle" fill="#334155">
+<text x="100" y="494">0</text><text x="280" y="494">0,5</text><text x="460" y="494">1</text>
+<text x="470" y="474" text-anchor="start">0</text><text x="470" y="294" text-anchor="start">0,5</text><text x="470" y="119" text-anchor="start">1</text>
+<text x="280" y="522">x</text>
+<text x="520" y="294" text-anchor="start">y</text>
+</g>
+<rect x="580" y="110" width="380" height="360" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<g font-size="18" fill="#0f172a" text-anchor="middle">
+<text x="770" y="148" font-weight="bold">Las probabilidades son volúmenes</text>
+<text x="770" y="190" font-size="17">Volumen bajo toda la superficie: 1</text>
+<text x="770" y="236" font-size="17">Cuadrado azul, X y Y menores que 0,5:</text>
+<text x="770" y="264" font-size="17" font-weight="bold">P = 1/8 = 0,125</text>
+<text x="770" y="310" font-size="17">La densidad no es probabilidad:</text>
+<text x="770" y="336" font-size="17">puede valer más de 1, como 1,75.</text>
+<text x="770" y="382" font-size="17">X e Y no son independientes:</text>
+<text x="770" y="408" font-size="17">f no es un producto g(x) por h(y).</text>
+<text x="770" y="448" font-size="17">Cov(X, Y) = -1/144, unos -0,0069</text>
+</g>
+</svg>

@@ -3,9 +3,9 @@
 
 # 📘 Bloque 18 — Variables aleatorias
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 410 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 437 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-410-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-437-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -134,29 +134,29 @@ Las clases se numeran de forma consecutiva, de C01 a C27, en el mismo orden en q
 | [B18-C02 — Variables continuas](B18-C02.md) | ✅ desarrollada | B03, B16 |
 | [B18-C03 — PMF](B18-C03.md) | ✅ desarrollada | B03, B16 |
 | [B18-C04 — PDF](B18-C04.md) | ✅ desarrollada | B03, B16 |
-| [B18-C05 — CDF](B18-C05.md) | 📝 ficha (por desarrollar) | B03, B16 |
-| [B18-C06 — Esperanza](B18-C06.md) | 📝 ficha (por desarrollar) | B03, B16 |
-| [B18-C07 — Varianza](B18-C07.md) | 📝 ficha (por desarrollar) | B03, B16 |
+| [B18-C05 — CDF](B18-C05.md) | ✅ desarrollada | B03, B16 |
+| [B18-C06 — Esperanza](B18-C06.md) | ✅ desarrollada | B03, B16 |
+| [B18-C07 — Varianza](B18-C07.md) | ✅ desarrollada | B03, B16 |
 | [B18-C08 — Covarianza](B18-C08.md) | ✅ desarrollada | B03, B16 |
 | [B18-C09 — Momentos](B18-C09.md) | ✅ desarrollada | B03, B16 |
 | [B18-C10 — Transformaciones](B18-C10.md) | ✅ desarrollada | B03, B16 |
-| [B18-C11 — Soporte y distribución de una variable](B18-C11.md) | 📝 ficha (por desarrollar) | B03, B16 |
-| [B18-C12 — Funciones de distribución por tramos](B18-C12.md) | 📝 ficha (por desarrollar) | B03, B16 |
-| [B18-C13 — Cuantiles y función inversa](B18-C13.md) | 📝 ficha (por desarrollar) | B03, B16 |
-| [B18-C14 — Esperanza de funciones de variables](B18-C14.md) | 📝 ficha (por desarrollar) | B03, B16 |
+| [B18-C11 — Soporte y distribución de una variable](B18-C11.md) | ✅ desarrollada | B03, B16 |
+| [B18-C12 — Funciones de distribución por tramos](B18-C12.md) | ✅ desarrollada | B03, B16 |
+| [B18-C13 — Cuantiles y función inversa](B18-C13.md) | ✅ desarrollada | B03, B16 |
+| [B18-C14 — Esperanza de funciones de variables](B18-C14.md) | ✅ desarrollada | B03, B16 |
 | [B18-C15 — Linealidad de la esperanza](B18-C15.md) | ✅ desarrollada | B03, B16 |
 | [B18-C16 — Desigualdad de Jensen](B18-C16.md) | ✅ desarrollada | B03, B16 |
-| [B18-C17 — Varianza de sumas](B18-C17.md) | 📝 ficha (por desarrollar) | B03, B16 |
-| [B18-C18 — Distribuciones conjuntas](B18-C18.md) | 📝 ficha (por desarrollar) | B03, B16 |
-| [B18-C19 — Marginalización](B18-C19.md) | 📝 ficha (por desarrollar) | B03, B16 |
-| [B18-C20 — Distribuciones condicionales](B18-C20.md) | 📝 ficha (por desarrollar) | B03, B16 |
-| [B18-C21 — Correlación frente a independencia](B18-C21.md) | 📝 ficha (por desarrollar) | B03, B16 |
-| [B18-C22 — Cambio de variables discreto y continuo](B18-C22.md) | 📝 ficha (por desarrollar) | B03, B16 |
-| [B18-C23 — Función generadora de momentos](B18-C23.md) | 📝 ficha (por desarrollar) | B03, B16 |
-| [B18-C24 — Función característica](B18-C24.md) | 📝 ficha (por desarrollar) | B03, B16 |
-| [B18-C25 — Covarianza de vectores aleatorios](B18-C25.md) | 📝 ficha (por desarrollar) | B03, B16 |
-| [B18-C26 — Esperanza infinita y contraejemplos](B18-C26.md) | 📝 ficha (por desarrollar) | B03, B16 |
-| [B18-C27 — Momentos inexistentes](B18-C27.md) | 📝 ficha (por desarrollar) | B03, B16 |
+| [B18-C17 — Varianza de sumas](B18-C17.md) | ✅ desarrollada | B03, B16 |
+| [B18-C18 — Distribuciones conjuntas](B18-C18.md) | ✅ desarrollada | B03, B16 |
+| [B18-C19 — Marginalización](B18-C19.md) | ✅ desarrollada | B03, B16 |
+| [B18-C20 — Distribuciones condicionales](B18-C20.md) | ✅ desarrollada | B03, B16 |
+| [B18-C21 — Correlación frente a independencia](B18-C21.md) | ✅ desarrollada | B03, B16 |
+| [B18-C22 — Cambio de variables discreto y continuo](B18-C22.md) | ✅ desarrollada | B03, B16 |
+| [B18-C23 — Función generadora de momentos](B18-C23.md) | ✅ desarrollada | B03, B16 |
+| [B18-C24 — Función característica](B18-C24.md) | ✅ desarrollada | B03, B16 |
+| [B18-C25 — Covarianza de vectores aleatorios](B18-C25.md) | ✅ desarrollada | B03, B16 |
+| [B18-C26 — Esperanza infinita y contraejemplos](B18-C26.md) | ✅ desarrollada | B03, B16 |
+| [B18-C27 — Momentos inexistentes](B18-C27.md) | ✅ desarrollada | B03, B16 |
 <!-- clases:fin -->
 
 ## Clase por clase

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Elipse de una desviación típica para dos variables con covarianza 3</title>
+<desc>Elipse inclinada centrada en el origen para el vector con matriz de covarianzas con filas (4, 3) y (3, 9). El rectángulo punteado marca más y menos una desviación típica de cada variable, 2 en horizontal y 3 en vertical. El eje largo de la elipse apunta hacia arriba y a la derecha porque la covarianza es positiva.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La covarianza inclina la nube: Σ con filas (4, 3) y (3, 9)</text>
+<line x1="60" y1="300" x2="540" y2="300" stroke="#334155" stroke-width="2"/>
+<line x1="300" y1="70" x2="300" y2="540" stroke="#334155" stroke-width="2"/>
+<rect x="200" y="150" width="200" height="300" fill="none" stroke="#64748b" stroke-width="2" stroke-dasharray="8 6"/>
+<ellipse cx="300" cy="300" rx="161" ry="81" fill="#bfdbfe" fill-opacity="0.7" stroke="#0369a1" stroke-width="4" transform="rotate(-64.9 300 300)"/>
+<line x1="300" y1="300" x2="368" y2="153" stroke="#b45309" stroke-width="3" transform="rotate(0 300 300)"/>
+<circle cx="300" cy="300" r="6" fill="#0f172a"/>
+<g font-size="15" fill="#334155" text-anchor="middle">
+<text x="200" y="320">−2</text>
+<text x="400" y="320">2</text>
+<text x="528" y="320">x₁</text>
+<text x="318" y="144" text-anchor="start">3</text>
+<text x="282" y="468" text-anchor="end">−3</text>
+<text x="320" y="84" text-anchor="start">x₂</text>
+</g>
+<text x="412" y="160" font-size="16" fill="#b45309" font-weight="bold" text-anchor="start">eje largo</text>
+<rect x="580" y="110" width="390" height="340" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<g font-size="17" fill="#0f172a">
+<text x="600" y="142" font-weight="bold">Σ = filas (4, 3) y (3, 9)</text>
+<text x="600" y="174">Var(X₁) = 4: desviación 2.</text>
+<text x="600" y="200">Var(X₂) = 9: desviación 3.</text>
+<text x="600" y="226">Cov(X₁, X₂) = 3: correlación 0,5.</text>
+<text x="600" y="262" font-weight="bold">Valores propios de Σ</text>
+<text x="600" y="288">10,4051 y 2,5949: la nube es</text>
+<text x="600" y="312">larga en una dirección y estrecha</text>
+<text x="600" y="336">en la perpendicular.</text>
+<text x="600" y="372" fill="#b45309" font-weight="bold">Si X₁ sube, X₂ tiende a subir.</text>
+<text x="600" y="400">El rectángulo contiene la elipse:</text>
+<text x="600" y="424">sus lados son ±σ de cada variable.</text>
+</g>
+</svg>

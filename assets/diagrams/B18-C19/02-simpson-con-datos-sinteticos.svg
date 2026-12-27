@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Paradoja de Simpson con datos sintéticos</title>
+<desc>Barras de tasa de éxito de dos tratamientos, A y B, en casos fáciles (A 90 por ciento, B 85), casos difíciles (A 60, B 50) y en el total (A 66, B 78). A gana en cada grupo y B gana al marginalizar sobre los grupos.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Al sumar sobre el grupo, el orden se invierte</text>
+<line x1="300" y1="70" x2="300" y2="420" stroke="#334155" stroke-width="2"/>
+<g font-size="19" text-anchor="end" fill="#0f172a" font-weight="bold">
+<text x="280" y="118">Casos fáciles</text><text x="280" y="238">Casos difíciles</text><text x="280" y="358">Total</text>
+</g>
+<g font-size="16" text-anchor="end" fill="#475569">
+<text x="280" y="142">A: 90 de 100</text><text x="280" y="164">B: 340 de 400</text>
+<text x="280" y="262">A: 240 de 400</text><text x="280" y="284">B: 50 de 100</text>
+<text x="280" y="382">A: 330 de 500</text><text x="280" y="404">B: 390 de 500</text>
+</g>
+<g stroke="#334155" stroke-width="1">
+<rect x="300" y="85" width="450" height="36" fill="#7dd3fc"/><rect x="300" y="127" width="425" height="36" fill="#fdba74"/>
+<rect x="300" y="205" width="300" height="36" fill="#7dd3fc"/><rect x="300" y="247" width="250" height="36" fill="#fdba74"/>
+<rect x="300" y="325" width="330" height="36" fill="#7dd3fc"/><rect x="300" y="367" width="390" height="36" fill="#fdba74"/>
+</g>
+<g font-size="19" fill="#0f172a" font-weight="bold">
+<text x="312" y="110">A</text><text x="312" y="152">B</text><text x="312" y="230">A</text><text x="312" y="272">B</text><text x="312" y="350">A</text><text x="312" y="392">B</text>
+<text x="762" y="110">90 %</text><text x="737" y="152">85 %</text>
+<text x="612" y="230">60 %</text><text x="562" y="272">50 %</text>
+<text x="642" y="350">66 %</text><text x="702" y="392">78 %</text>
+</g>
+<rect x="60" y="440" width="880" height="100" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="500" y="475" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">A gana en cada grupo, pero B gana en el total.</text>
+<text x="500" y="505" font-size="17" text-anchor="middle" fill="#0f172a">B recibió 400 casos fáciles y A solo 100: la marginal mezcla grupos de distinto peso.</text>
+</svg>

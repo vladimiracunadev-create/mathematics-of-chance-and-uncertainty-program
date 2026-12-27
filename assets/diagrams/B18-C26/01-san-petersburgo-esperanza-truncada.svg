@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Juego de San Petersburgo: cada término de la esperanza vale 1 y la esperanza truncada crece sin tope</title>
+<desc>Diez columnas, una por cada posible lanzamiento k en que sale la primera cara. El premio es 2 elevado a k y la probabilidad es 1 entre 2 elevado a k, de modo que cada término vale 1. La esperanza truncada en k lanzamientos vale exactamente k, y la altura de las columnas crece uno a uno sin llegar a ningún tope.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Esperanza truncada del juego: cada lanzamiento suma 1</text>
+<line x1="70" y1="430" x2="960" y2="430" stroke="#334155" stroke-width="2"/>
+<line x1="70" y1="80" x2="70" y2="430" stroke="#334155" stroke-width="2"/>
+<g fill="#0369a1" opacity="0.85">
+<rect x="90" y="398" width="68" height="32"/>
+<rect x="178" y="366" width="68" height="64"/>
+<rect x="266" y="334" width="68" height="96"/>
+<rect x="354" y="302" width="68" height="128"/>
+<rect x="442" y="270" width="68" height="160"/>
+<rect x="530" y="238" width="68" height="192"/>
+<rect x="618" y="206" width="68" height="224"/>
+<rect x="706" y="174" width="68" height="256"/>
+<rect x="794" y="142" width="68" height="288"/>
+<rect x="882" y="110" width="68" height="320"/>
+</g>
+<g fill="#b45309">
+<rect x="90" y="398" width="68" height="32"/>
+<rect x="178" y="366" width="68" height="32"/>
+<rect x="266" y="334" width="68" height="32"/>
+<rect x="354" y="302" width="68" height="32"/>
+<rect x="442" y="270" width="68" height="32"/>
+<rect x="530" y="238" width="68" height="32"/>
+<rect x="618" y="206" width="68" height="32"/>
+<rect x="706" y="174" width="68" height="32"/>
+<rect x="794" y="142" width="68" height="32"/>
+<rect x="882" y="110" width="68" height="32"/>
+</g>
+<g font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">
+<text x="124" y="390">1</text>
+<text x="212" y="358">2</text>
+<text x="300" y="326">3</text>
+<text x="388" y="294">4</text>
+<text x="476" y="262">5</text>
+<text x="564" y="230">6</text>
+<text x="652" y="198">7</text>
+<text x="740" y="166">8</text>
+<text x="828" y="134">9</text>
+<text x="916" y="102">10</text>
+</g>
+<g font-size="16" fill="#334155" text-anchor="middle">
+<text x="124" y="454">k = 1</text>
+<text x="212" y="454">k = 2</text>
+<text x="300" y="454">k = 3</text>
+<text x="388" y="454">k = 4</text>
+<text x="476" y="454">k = 5</text>
+<text x="564" y="454">k = 6</text>
+<text x="652" y="454">k = 7</text>
+<text x="740" y="454">k = 8</text>
+<text x="828" y="454">k = 9</text>
+<text x="916" y="454">k = 10</text>
+<text x="124" y="476">premio 2</text>
+<text x="212" y="476">premio 4</text>
+<text x="300" y="476">premio 8</text>
+<text x="388" y="476">premio 16</text>
+<text x="476" y="476">premio 32</text>
+<text x="564" y="476">premio 64</text>
+<text x="652" y="476">premio 128</text>
+<text x="740" y="476">premio 256</text>
+<text x="828" y="476">premio 512</text>
+<text x="916" y="476">premio 1024</text>
+<text x="124" y="498">prob. 1/2</text>
+<text x="212" y="498">prob. 1/4</text>
+<text x="300" y="498">prob. 1/8</text>
+<text x="388" y="498">prob. 1/16</text>
+<text x="476" y="498">prob. 1/32</text>
+<text x="564" y="498">prob. 1/64</text>
+<text x="652" y="498">prob. 1/128</text>
+<text x="740" y="498">prob. 1/256</text>
+<text x="828" y="498">prob. 1/512</text>
+<text x="916" y="498">prob. 1/1024</text>
+</g>
+<rect x="100" y="76" width="360" height="104" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<g font-size="16" fill="#0f172a">
+<text x="116" y="102" font-weight="bold">Altura = esperanza truncada en k</text>
+<text x="116" y="128">Tramo naranja: el término k vale</text>
+<text x="116" y="150">2^k · (1/2^k) = 1 en cada columna.</text>
+<text x="116" y="172" fill="#b45309" font-weight="bold">La suma crece sin tope.</text>
+</g>
+<text x="515" y="535" font-size="16" fill="#334155" text-anchor="middle">Pocos premios son grandes: con probabilidad 7/8 el premio es de 8 o menos.</text>
+</svg>

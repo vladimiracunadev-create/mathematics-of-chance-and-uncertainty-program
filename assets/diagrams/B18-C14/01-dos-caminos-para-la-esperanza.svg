@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Dos caminos para calcular la esperanza del cuadrado de un dado</title>
+<desc>Camino largo: construir la distribución de Y igual a X al cuadrado y promediarla. Camino corto: promediar x al cuadrado con las masas de X. Ambos dan noventa y uno sextos, aproximadamente 15,1667.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">E[X²] de un dado: dos caminos, un mismo número</text>
+<text x="500" y="82" font-size="18" text-anchor="middle" fill="#b91c1c" font-weight="bold">Camino largo</text>
+<rect x="40" y="100" width="260" height="110" rx="10" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="170" y="135" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">PMF de X</text>
+<text x="170" y="165" font-size="16" text-anchor="middle" fill="#0f172a">1, 2, 3, 4, 5, 6</text>
+<text x="170" y="190" font-size="16" text-anchor="middle" fill="#0f172a">masa 1/6 cada uno</text>
+<rect x="370" y="100" width="260" height="110" rx="10" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="500" y="135" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">PMF de Y = X²</text>
+<text x="500" y="165" font-size="16" text-anchor="middle" fill="#0f172a">1, 4, 9, 16, 25, 36</text>
+<text x="500" y="190" font-size="16" text-anchor="middle" fill="#0f172a">masa 1/6 cada uno</text>
+<rect x="700" y="100" width="260" height="110" rx="10" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="830" y="135" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Promediar Y</text>
+<text x="830" y="165" font-size="16" text-anchor="middle" fill="#0f172a">suma de y · masa</text>
+<text x="830" y="190" font-size="16" text-anchor="middle" fill="#0f172a">= 91/6</text>
+<line x1="300" y1="155" x2="368" y2="155" stroke="#0f172a" stroke-width="3"/>
+<polygon points="368,155 356,148 356,162" fill="#0f172a"/>
+<line x1="630" y1="155" x2="698" y2="155" stroke="#0f172a" stroke-width="3"/>
+<polygon points="698,155 686,148 686,162" fill="#0f172a"/>
+<text x="500" y="285" font-size="18" text-anchor="middle" fill="#15803d" font-weight="bold">Camino corto (regla de la esperanza de una función)</text>
+<rect x="40" y="305" width="260" height="110" rx="10" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="170" y="340" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">PMF de X</text>
+<text x="170" y="370" font-size="16" text-anchor="middle" fill="#0f172a">1, 2, 3, 4, 5, 6</text>
+<text x="170" y="395" font-size="16" text-anchor="middle" fill="#0f172a">masa 1/6 cada uno</text>
+<rect x="520" y="305" width="440" height="110" rx="10" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="740" y="340" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Suma de g(x) · p(x), con g(x) = x²</text>
+<text x="740" y="370" font-size="16" text-anchor="middle" fill="#0f172a">(1 + 4 + 9 + 16 + 25 + 36) / 6</text>
+<text x="740" y="395" font-size="16" text-anchor="middle" fill="#0f172a">= 91/6 ≈ 15,1667</text>
+<line x1="300" y1="360" x2="518" y2="360" stroke="#0f172a" stroke-width="3"/>
+<polygon points="518,360 506,353 506,367" fill="#0f172a"/>
+<text x="500" y="480" font-size="16" text-anchor="middle" fill="#0f172a">Atajo: no hace falta construir la distribución de Y; se pesa g(x) con las masas de X.</text>
+<text x="500" y="510" font-size="16" text-anchor="middle" fill="#b91c1c">Cuidado: g(E[X]) = (7/2)² = 12,25, que no es E[g(X)].</text>
+</svg>

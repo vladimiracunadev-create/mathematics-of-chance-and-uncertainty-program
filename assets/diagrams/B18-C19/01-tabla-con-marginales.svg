@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Tabla conjunta de turno e incidencia con sus marginales en los márgenes</title>
+<desc>Tabla de tres filas, turno de mañana, tarde y noche, y tres columnas, incidencia ninguna, leve y grave. En los márgenes están las sumas de cada fila, 0,4, 0,4 y 0,2, y de cada columna, 0,6, 0,275 y 0,125, que son las distribuciones marginales. La suma total es 1.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Marginalizar es sumar hacia los márgenes</text>
+<g font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">
+<text x="315" y="115">Ninguna</text><text x="445" y="115">Leve</text><text x="575" y="115">Grave</text><text x="705" y="115" fill="#b45309">Suma</text>
+</g>
+<g font-size="19" text-anchor="end" fill="#0f172a" font-weight="bold">
+<text x="240" y="175">Mañana</text><text x="240" y="245">Tarde</text><text x="240" y="315">Noche</text><text x="240" y="375" fill="#b45309">Suma</text>
+</g>
+<g fill="#bae6fd" stroke="#334155" stroke-width="2">
+<rect x="250" y="130" width="130" height="70"/><rect x="380" y="130" width="130" height="70"/><rect x="510" y="130" width="130" height="70"/>
+<rect x="250" y="200" width="130" height="70"/><rect x="380" y="200" width="130" height="70"/><rect x="510" y="200" width="130" height="70"/>
+<rect x="250" y="270" width="130" height="70"/><rect x="380" y="270" width="130" height="70"/><rect x="510" y="270" width="130" height="70"/>
+</g>
+<g fill="#fde68a" stroke="#334155" stroke-width="2">
+<rect x="640" y="130" width="130" height="70"/><rect x="640" y="200" width="130" height="70"/><rect x="640" y="270" width="130" height="70"/>
+<rect x="250" y="340" width="130" height="60"/><rect x="380" y="340" width="130" height="60"/><rect x="510" y="340" width="130" height="60"/>
+</g>
+<rect x="640" y="340" width="130" height="60" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<g font-size="21" text-anchor="middle" fill="#0f172a">
+<text x="315" y="173">0,300</text><text x="445" y="173">0,075</text><text x="575" y="173">0,025</text>
+<text x="315" y="243">0,200</text><text x="445" y="243">0,150</text><text x="575" y="243">0,050</text>
+<text x="315" y="313">0,100</text><text x="445" y="313">0,050</text><text x="575" y="313">0,050</text>
+</g>
+<g font-size="21" text-anchor="middle" fill="#0f172a" font-weight="bold">
+<text x="705" y="173">0,400</text><text x="705" y="243">0,400</text><text x="705" y="313">0,200</text>
+<text x="315" y="378">0,600</text><text x="445" y="378">0,275</text><text x="575" y="378">0,125</text><text x="705" y="378">1</text>
+</g>
+<text x="855" y="173" font-size="17" fill="#0f172a">marginal</text>
+<text x="855" y="195" font-size="17" fill="#0f172a">del turno</text>
+<text x="500" y="428" font-size="17" text-anchor="middle" fill="#0f172a">marginal de la incidencia (fila de abajo)</text>
+<rect x="60" y="445" width="880" height="95" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="478" font-size="18" text-anchor="middle" fill="#0f172a">P(Y = leve) = 0,075 + 0,150 + 0,050 = 0,275: se suma sobre todos los turnos.</text>
+<text x="500" y="508" font-size="18" text-anchor="middle" fill="#0f172a">La tabla de 9 números se reduce a 3 + 3; la relación entre turno e incidencia se pierde.</text>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Normalizar una función de masa dividiendo por la suma</title>
+<desc>A la izquierda, pesos sin normalizar 1, 2, 3, 4 y 5 que suman 15. A la derecha, las masas normalizadas 1/15, 2/15, 3/15, 4/15 y 5/15 que suman 1. En el centro, una flecha con la operación dividir entre 15.</desc>
+<rect width="1000" height="560" fill="#f7f9fc"/>
+<text x="500" y="36" font-size="22" font-weight="bold" text-anchor="middle" fill="#1f2a44">De pesos a probabilidades: c = 1/15</text>
+<text x="200" y="90" font-size="16" font-weight="bold" text-anchor="middle" fill="#1f2a44">Pesos w(x) = x (suman 15)</text>
+<line x1="40" y1="420" x2="370" y2="420" stroke="#1f2a44" stroke-width="2"/>
+<g fill="#9aa5b8"><rect x="60" y="360" width="40" height="60"/><rect x="120" y="300" width="40" height="120"/><rect x="180" y="240" width="40" height="180"/><rect x="240" y="180" width="40" height="240"/><rect x="300" y="120" width="40" height="300"/></g>
+<g font-size="16" text-anchor="middle" fill="#1f2a44"><text x="80" y="446">1</text><text x="140" y="446">2</text><text x="200" y="446">3</text><text x="260" y="446">4</text><text x="320" y="446">5</text></g>
+<g font-size="16" font-weight="bold" text-anchor="middle" fill="#1f2a44"><text x="80" y="352">1</text><text x="140" y="292">2</text><text x="200" y="232">3</text><text x="260" y="172">4</text><text x="320" y="112">5</text></g>
+<text x="200" y="476" font-size="16" text-anchor="middle" fill="#b00020">suma = 15, no es 1</text>
+<line x1="400" y1="270" x2="600" y2="270" stroke="#b45f06" stroke-width="4"/>
+<polygon points="600,258 626,270 600,282" fill="#b45f06"/>
+<text x="500" y="244" font-size="18" font-weight="bold" text-anchor="middle" fill="#b45f06">dividir entre 15</text>
+<text x="500" y="308" font-size="14" text-anchor="middle" fill="#444">p(x) = w(x) / suma de pesos</text>
+<text x="800" y="90" font-size="16" font-weight="bold" text-anchor="middle" fill="#1f2a44">Masas p(x) = x/15 (suman 1)</text>
+<line x1="640" y1="420" x2="970" y2="420" stroke="#1f2a44" stroke-width="2"/>
+<g fill="#1f6feb"><rect x="660" y="360" width="40" height="60"/><rect x="720" y="300" width="40" height="120"/><rect x="780" y="240" width="40" height="180"/><rect x="840" y="180" width="40" height="240"/><rect x="900" y="120" width="40" height="300"/></g>
+<g font-size="16" text-anchor="middle" fill="#1f2a44"><text x="680" y="446">1</text><text x="740" y="446">2</text><text x="800" y="446">3</text><text x="860" y="446">4</text><text x="920" y="446">5</text></g>
+<g font-size="16" font-weight="bold" text-anchor="middle" fill="#1f2a44"><text x="680" y="352">1/15</text><text x="740" y="292">2/15</text><text x="800" y="232">1/5</text><text x="860" y="172">4/15</text><text x="920" y="112">1/3</text></g>
+<text x="800" y="476" font-size="16" text-anchor="middle" fill="#2e8b57" font-weight="bold">suma = 15/15 = 1</text>
+<text x="500" y="525" font-size="16" text-anchor="middle" fill="#1f2a44">La forma de la distribución no cambia: solo cambia la escala para que el total sea uno.</text>
+</svg>

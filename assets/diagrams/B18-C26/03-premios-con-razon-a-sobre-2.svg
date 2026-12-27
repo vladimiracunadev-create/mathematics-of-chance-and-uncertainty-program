@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Esperanza y segundo momento según el crecimiento del premio, con razón de la serie</title>
+<desc>Tabla para premios a elevado a k con probabilidad 1 entre 2 elevado a k. Para a igual a 2, la razón de la serie de la esperanza es 1 y la esperanza es infinita. Para a igual a 1,5, la esperanza vale 3 pero el segundo momento diverge, con razón 9/8. Para a igual a 1,2, la esperanza vale 1,5 y el segundo momento vale 2,5714, con razón 0,72.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Premio a^k con probabilidad 1/2^k: cuándo hay esperanza y varianza</text>
+<g fill="#e2e8f0" stroke="#334155" stroke-width="2">
+<rect x="30" y="70" width="170" height="60"/>
+<rect x="200" y="70" width="270" height="60"/>
+<rect x="470" y="70" width="270" height="60"/>
+<rect x="740" y="70" width="230" height="60"/>
+</g>
+<g font-size="17" fill="#0f172a" font-weight="bold" text-anchor="middle">
+<text x="115" y="106">Premio</text>
+<text x="335" y="94">Esperanza</text>
+<text x="335" y="116">razón a/2</text>
+<text x="605" y="94">Segundo momento</text>
+<text x="605" y="116">razón a²/2</text>
+<text x="855" y="106">Conclusión</text>
+</g>
+<g stroke="#334155" stroke-width="2">
+<rect x="30" y="130" width="170" height="110" fill="#ffffff"/>
+<rect x="30" y="240" width="170" height="110" fill="#ffffff"/>
+<rect x="30" y="350" width="170" height="110" fill="#ffffff"/>
+<rect x="200" y="130" width="270" height="110" fill="#fee2e2"/>
+<rect x="200" y="240" width="270" height="110" fill="#dcfce7"/>
+<rect x="200" y="350" width="270" height="110" fill="#dcfce7"/>
+<rect x="470" y="130" width="270" height="110" fill="#fee2e2"/>
+<rect x="470" y="240" width="270" height="110" fill="#fee2e2"/>
+<rect x="470" y="350" width="270" height="110" fill="#dcfce7"/>
+<rect x="740" y="130" width="230" height="110" fill="#ffffff"/>
+<rect x="740" y="240" width="230" height="110" fill="#ffffff"/>
+<rect x="740" y="350" width="230" height="110" fill="#ffffff"/>
+</g>
+<g font-size="20" fill="#0f172a" text-anchor="middle" font-weight="bold">
+<text x="115" y="192">2^k</text>
+<text x="115" y="302">1,5^k</text>
+<text x="115" y="412">1,2^k</text>
+</g>
+<g font-size="16" fill="#0f172a" text-anchor="middle">
+<text x="335" y="174">razón 1: cada término vale 1</text>
+<text x="335" y="200">infinita</text>
+<text x="335" y="284">razón 0,75</text>
+<text x="335" y="310">E[X] = 3</text>
+<text x="335" y="394">razón 0,6</text>
+<text x="335" y="420">E[X] = 1,5</text>
+<text x="605" y="174">razón 2</text>
+<text x="605" y="200">infinito</text>
+<text x="605" y="284">razón 9/8 = 1,125</text>
+<text x="605" y="310">diverge</text>
+<text x="605" y="394">razón 0,72</text>
+<text x="605" y="420">E[X²] = 2,5714</text>
+<text x="855" y="170">sin esperanza</text>
+<text x="855" y="196">ni varianza</text>
+<text x="855" y="280">esperanza finita</text>
+<text x="855" y="306">varianza infinita</text>
+<text x="855" y="390">esperanza y</text>
+<text x="855" y="416">varianza finitas</text>
+</g>
+<text x="500" y="500" font-size="17" fill="#334155" text-anchor="middle">Una serie geométrica converge si su razón es menor que 1 y diverge si es 1 o más.</text>
+<text x="500" y="528" font-size="16" fill="#334155" text-anchor="middle">Verde: la serie converge. Rojo: la serie diverge.</text>
+</svg>

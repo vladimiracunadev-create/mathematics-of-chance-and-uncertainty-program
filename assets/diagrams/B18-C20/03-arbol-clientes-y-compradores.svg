@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Conjunta construida por etapas: clientes y compradores</title>
+<desc>Árbol de dos etapas. Primero el número de clientes X vale 1, 2 o 3 con probabilidades 0,2, 0,5 y 0,3. Después, dado X, el número de compradores Y es binomial con probabilidad 0,4. Las nueve hojas dan las probabilidades conjuntas, que suman 1.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Conjunta = marginal de X por condicional de Y dado X</text>
+<g stroke="#64748b" stroke-width="2" fill="none">
+<line x1="80" y1="280" x2="300" y2="122"/><line x1="80" y1="280" x2="300" y2="235"/><line x1="80" y1="280" x2="300" y2="392"/>
+<line x1="300" y1="122" x2="620" y2="100"/><line x1="300" y1="122" x2="620" y2="145"/>
+<line x1="300" y1="235" x2="620" y2="190"/><line x1="300" y1="235" x2="620" y2="235"/><line x1="300" y1="235" x2="620" y2="280"/>
+<line x1="300" y1="392" x2="620" y2="325"/><line x1="300" y1="392" x2="620" y2="370"/><line x1="300" y1="392" x2="620" y2="415"/><line x1="300" y1="392" x2="620" y2="460"/>
+</g>
+<circle cx="80" cy="280" r="9" fill="#334155"/>
+<g fill="#bae6fd" stroke="#334155" stroke-width="2">
+<circle cx="300" cy="122" r="27"/><circle cx="300" cy="235" r="27"/><circle cx="300" cy="392" r="27"/>
+</g>
+<g fill="#0f172a">
+<circle cx="620" cy="100" r="6"/><circle cx="620" cy="145" r="6"/><circle cx="620" cy="190" r="6"/><circle cx="620" cy="235" r="6"/><circle cx="620" cy="280" r="6"/>
+<circle cx="620" cy="325" r="6"/><circle cx="620" cy="370" r="6"/><circle cx="620" cy="415" r="6"/><circle cx="620" cy="460" r="6"/>
+</g>
+<g font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">
+<text x="300" y="128">X = 1</text><text x="300" y="241">X = 2</text><text x="300" y="398">X = 3</text>
+</g>
+<g font-size="17" text-anchor="middle" fill="#b45309" font-weight="bold">
+<text x="165" y="187">0,2</text><text x="165" y="266">0,5</text><text x="165" y="352">0,3</text>
+</g>
+<g font-size="17" fill="#0f172a">
+<text x="640" y="106">Y = 0: 0,2 · 0,6 = 0,12</text>
+<text x="640" y="151">Y = 1: 0,2 · 0,4 = 0,08</text>
+<text x="640" y="196">Y = 0: 0,5 · 0,36 = 0,18</text>
+<text x="640" y="241">Y = 1: 0,5 · 0,48 = 0,24</text>
+<text x="640" y="286">Y = 2: 0,5 · 0,16 = 0,08</text>
+<text x="640" y="331">Y = 0: 0,3 · 0,216 = 0,0648</text>
+<text x="640" y="376">Y = 1: 0,3 · 0,432 = 0,1296</text>
+<text x="640" y="421">Y = 2: 0,3 · 0,288 = 0,0864</text>
+<text x="640" y="466">Y = 3: 0,3 · 0,064 = 0,0192</text>
+</g>
+<rect x="60" y="490" width="880" height="58" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="500" y="516" font-size="17" text-anchor="middle" fill="#0f172a">Las nueve hojas suman 1. Marginal de Y: 0,3648 · 0,4496 · 0,1664 · 0,0192.</text>
+<text x="500" y="538" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">E[Y] = 0,84 = E[X] por 0,4 = 2,1 por 0,4</text>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>La covarianza depende de las unidades y la correlación no</title>
+<desc>Dos tarjetas con los mismos datos sintéticos de estatura y peso. Con la estatura en centímetros la covarianza vale 31,41 y con la estatura en metros vale 0,3141, pero la correlación es 0,5444 en ambos casos.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Mismos datos, distintas unidades</text>
+<rect x="50" y="90" width="340" height="260" rx="10" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="220" y="125" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Estatura en cm, peso en kg</text>
+<text x="220" y="185" font-size="16" text-anchor="middle" fill="#0f172a">covarianza</text>
+<text x="220" y="225" font-size="28" text-anchor="middle" fill="#0f172a" font-weight="bold">31,410</text>
+<text x="220" y="280" font-size="16" text-anchor="middle" fill="#0f172a">correlación</text>
+<text x="220" y="320" font-size="28" text-anchor="middle" fill="#0f172a" font-weight="bold">0,5444</text>
+<rect x="610" y="90" width="340" height="260" rx="10" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="780" y="125" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Estatura en m, peso en kg</text>
+<text x="780" y="185" font-size="16" text-anchor="middle" fill="#0f172a">covarianza</text>
+<text x="780" y="225" font-size="28" text-anchor="middle" fill="#0f172a" font-weight="bold">0,31410</text>
+<text x="780" y="280" font-size="16" text-anchor="middle" fill="#0f172a">correlación</text>
+<text x="780" y="320" font-size="28" text-anchor="middle" fill="#0f172a" font-weight="bold">0,5444</text>
+<line x1="395" y1="225" x2="605" y2="225" stroke="#b91c1c" stroke-width="4"/>
+<polygon points="605,225 590,216 590,234" fill="#b91c1c"/>
+<text x="500" y="205" font-size="18" text-anchor="middle" fill="#b91c1c" font-weight="bold">se divide entre 100</text>
+<line x1="395" y1="320" x2="605" y2="320" stroke="#15803d" stroke-width="4"/>
+<polygon points="605,320 590,311 590,329" fill="#15803d"/>
+<text x="500" y="308" font-size="18" text-anchor="middle" fill="#15803d" font-weight="bold">no cambia</text>
+<rect x="150" y="395" width="700" height="125" rx="10" fill="#ffffff" stroke="#475569" stroke-width="2"/>
+<text x="500" y="430" font-size="16" text-anchor="middle" fill="#0f172a">La covarianza lleva las unidades del producto (cm · kg) y se reescala con ellas.</text>
+<text x="500" y="460" font-size="16" text-anchor="middle" fill="#0f172a">La correlación divide entre las dos desviaciones típicas y queda sin unidades,</text>
+<text x="500" y="490" font-size="16" text-anchor="middle" fill="#0f172a">siempre entre −1 y 1. Datos sintéticos generados con semilla fija.</text>
+</svg>

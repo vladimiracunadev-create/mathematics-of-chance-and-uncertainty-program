@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Matriz de covarianzas del vector formado por dos dados y su suma</title>
+<desc>Matriz de tres por tres para el vector (D1, D2, S) con S igual a D1 más D2. La diagonal contiene las varianzas 35/12, 35/12 y 35/6. Fuera de la diagonal, la covarianza entre los dos dados es 0 y la de cada dado con la suma es 35/12. La matriz es simétrica y su determinante vale 0.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Σ del vector (D1, D2, S) con S = D1 + D2</text>
+<g font-size="18" fill="#0f172a" font-weight="bold" text-anchor="middle">
+<text x="300" y="100">D1</text>
+<text x="430" y="100">D2</text>
+<text x="560" y="100">S</text>
+<text x="160" y="170">D1</text>
+<text x="160" y="270">D2</text>
+<text x="160" y="370">S</text>
+</g>
+<g stroke="#334155" stroke-width="2">
+<rect x="235" y="120" width="130" height="100" fill="#dbeafe"/>
+<rect x="365" y="120" width="130" height="100" fill="#ffffff"/>
+<rect x="495" y="120" width="130" height="100" fill="#ffffff"/>
+<rect x="235" y="220" width="130" height="100" fill="#ffffff"/>
+<rect x="365" y="220" width="130" height="100" fill="#dbeafe"/>
+<rect x="495" y="220" width="130" height="100" fill="#ffffff"/>
+<rect x="235" y="320" width="130" height="100" fill="#ffffff"/>
+<rect x="365" y="320" width="130" height="100" fill="#ffffff"/>
+<rect x="495" y="320" width="130" height="100" fill="#dbeafe"/>
+</g>
+<g font-size="22" fill="#0f172a" text-anchor="middle" font-weight="bold">
+<text x="300" y="178">35/12</text>
+<text x="430" y="178">0</text>
+<text x="560" y="178">35/12</text>
+<text x="300" y="278">0</text>
+<text x="430" y="278">35/12</text>
+<text x="560" y="278">35/12</text>
+<text x="300" y="378">35/12</text>
+<text x="430" y="378">35/12</text>
+<text x="560" y="378">35/6</text>
+</g>
+<g font-size="15" fill="#334155" text-anchor="middle">
+<text x="300" y="202">Var(D1)</text>
+<text x="430" y="202">Cov(D1, D2)</text>
+<text x="560" y="202">Cov(D1, S)</text>
+<text x="300" y="302">Cov(D2, D1)</text>
+<text x="430" y="302">Var(D2)</text>
+<text x="560" y="302">Cov(D2, S)</text>
+<text x="300" y="402">Cov(S, D1)</text>
+<text x="430" y="402">Cov(S, D2)</text>
+<text x="560" y="402">Var(S)</text>
+</g>
+<rect x="660" y="120" width="310" height="300" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<g font-size="17" fill="#0f172a">
+<text x="680" y="150" font-weight="bold">Qué se lee</text>
+<text x="680" y="182">Diagonal: las tres varianzas.</text>
+<text x="680" y="210">Simétrica: Cov(X, Y) = Cov(Y, X).</text>
+<text x="680" y="238">D1 y D2 son independientes:</text>
+<text x="680" y="262">su covarianza es 0.</text>
+<text x="680" y="292">La fila de S es la suma de las</text>
+<text x="680" y="316">filas de D1 y D2, porque</text>
+<text x="680" y="340">S = D1 + D2 exactamente.</text>
+<text x="680" y="378" fill="#b45309" font-weight="bold">Por eso el determinante es 0.</text>
+<text x="680" y="402" fill="#b45309" font-weight="bold">La matriz es singular.</text>
+</g>
+<text x="430" y="470" font-size="17" fill="#334155" text-anchor="middle">Vector de esperanzas: (7/2, 7/2, 7)</text>
+<text x="430" y="500" font-size="17" fill="#334155" text-anchor="middle">Las celdas azules son las varianzas.</text>
+</svg>

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>La función característica de un dado en t igual a 1 es el centro de gravedad de seis puntos de la circunferencia unidad</title>
+<desc>Plano complejo con la circunferencia de radio 1. Seis puntos e elevado a i por k, para k de 1 a 6, cada uno con peso un sexto. Su promedio, que es la función característica del dado en t igual a 1, vale aproximadamente menos 0,0459 menos 0,0172 i y queda muy cerca del origen, con módulo 0,0491.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">φ(1) de un dado: un promedio de puntos sobre el círculo</text>
+<line x1="60" y1="300" x2="540" y2="300" stroke="#94a3b8" stroke-width="2"/>
+<line x1="300" y1="70" x2="300" y2="540" stroke="#94a3b8" stroke-width="2"/>
+<circle cx="300" cy="300" r="200" fill="#ffffff" stroke="#334155" stroke-width="3"/>
+<g stroke="#0369a1" stroke-width="2" stroke-dasharray="6 5">
+<line x1="300" y1="300" x2="408" y2="132"/>
+<line x1="300" y1="300" x2="217" y2="118"/>
+<line x1="300" y1="300" x2="102" y2="272"/>
+<line x1="300" y1="300" x2="169" y2="451"/>
+<line x1="300" y1="300" x2="357" y2="492"/>
+<line x1="300" y1="300" x2="492" y2="356"/>
+</g>
+<g fill="#0369a1">
+<circle cx="408" cy="132" r="9"/>
+<circle cx="217" cy="118" r="9"/>
+<circle cx="102" cy="272" r="9"/>
+<circle cx="169" cy="451" r="9"/>
+<circle cx="357" cy="492" r="9"/>
+<circle cx="492" cy="356" r="9"/>
+</g>
+<g font-size="17" fill="#0f172a" font-weight="bold">
+<text x="424" y="130">k = 1</text>
+<text x="200" y="104" text-anchor="middle">k = 2</text>
+<text x="92" y="250" text-anchor="middle">k = 3</text>
+<text x="150" y="480" text-anchor="middle">k = 4</text>
+<text x="376" y="520">k = 5</text>
+<text x="446" y="388">k = 6</text>
+</g>
+<circle cx="291" cy="303" r="8" fill="#b45309"/>
+<line x1="291" y1="303" x2="230" y2="340" stroke="#b45309" stroke-width="2"/>
+<text x="226" y="360" font-size="17" fill="#b45309" font-weight="bold" text-anchor="end">φ(1)</text>
+<text x="530" y="294" font-size="14" fill="#334155" text-anchor="end">parte real</text>
+<text x="308" y="84" font-size="14" fill="#334155">parte imaginaria</text>
+<rect x="580" y="110" width="390" height="340" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<g font-size="17" fill="#0f172a">
+<text x="600" y="145" font-weight="bold">φ(t) = E[e^(itX)]</text>
+<text x="600" y="178">Cada valor k del dado se convierte</text>
+<text x="600" y="204">en un punto e^(ik) del círculo,</text>
+<text x="600" y="230">con peso 1/6.</text>
+<text x="600" y="270">El promedio de los seis puntos es</text>
+<text x="600" y="296">φ(1) = −0,0459 − 0,0172 i</text>
+<text x="600" y="322">con módulo 0,0491.</text>
+<text x="600" y="362" font-weight="bold">Siempre existe</text>
+<text x="600" y="388">porque cada punto tiene módulo 1,</text>
+<text x="600" y="414" fill="#b45309" font-weight="bold">y un promedio nunca sale del círculo.</text>
+</g>
+</svg>

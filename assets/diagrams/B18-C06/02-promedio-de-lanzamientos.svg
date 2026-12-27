@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Promedio de n lanzamientos de un dado frente a la esperanza 3,5</title>
+<desc>Cuatro puntos con el promedio observado en una simulación con semilla fija: 3,8 con n igual a 10, 3,79 con n igual a 100, 3,4756 con n igual a 10000 y 3,4992 con n igual a 100000, sobre una escala horizontal logarítmica. Una línea horizontal marca la esperanza 3,5 y una banda sombreada la zona entre 3,3 y 3,7.</desc>
+<rect width="1000" height="560" fill="#f7f9fc"/>
+<text x="500" y="34" font-size="22" font-weight="bold" text-anchor="middle" fill="#1f2a44">El promedio se acerca a E[X] = 3,5, sin garantía en cada paso</text>
+<rect x="120" y="170" width="780" height="140" fill="#e6f5ea"/>
+<line x1="100" y1="400" x2="920" y2="400" stroke="#1f2a44" stroke-width="2"/>
+<line x1="120" y1="400" x2="120" y2="90" stroke="#1f2a44" stroke-width="2"/>
+<line x1="120" y1="240" x2="900" y2="240" stroke="#2e8b57" stroke-width="3" stroke-dasharray="8 5"/>
+<polyline points="250,135 440,139 710,249 900,240" fill="none" stroke="#9aa5b8" stroke-width="2"/>
+<g fill="#1f6feb"><circle cx="250" cy="135" r="9"/><circle cx="440" cy="139" r="9"/><circle cx="710" cy="249" r="9"/><circle cx="900" cy="240" r="9"/></g>
+<g font-size="16" text-anchor="middle" fill="#1f2a44">
+<text x="250" y="428">n = 10</text><text x="440" y="428">n = 100</text><text x="710" y="428">n = 10 000</text><text x="900" y="428">n = 100 000</text>
+</g>
+<g font-size="16" font-weight="bold" text-anchor="middle" fill="#1f2a44">
+<text x="250" y="116">3,8</text><text x="440" y="120">3,79</text><text x="710" y="280">3,4756</text><text x="940" y="246">3,4992</text>
+</g>
+<g font-size="14" text-anchor="end" fill="#1f2a44"><text x="112" y="316">3,3</text><text x="112" y="246">3,5</text><text x="112" y="176">3,7</text></g>
+<text x="500" y="466" font-size="14" text-anchor="middle" fill="#444">número de lanzamientos (escala logarítmica); cada punto es el promedio acumulado de una misma ejecución</text>
+<text x="500" y="508" font-size="16" text-anchor="middle" fill="#1f2a44">Los dos primeros promedios se alejan 0,3; el último, apenas 0,0008.</text>
+<text x="500" y="534" font-size="14" text-anchor="middle" fill="#444">Es una sola semilla: otra ejecución daría otros puntos, con la misma tendencia.</text>
+</svg>

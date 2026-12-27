@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Qué momentos existen según el índice de cola alfa de una distribución con cola tipo potencia</title>
+<desc>Para una variable con probabilidad de superar x igual a x elevado a menos alfa, el momento de orden k existe solo si alfa es mayor que k. Cuatro filas, para k de 1 a 4, muestran en rojo los valores de alfa en que el momento no existe y en verde los valores en que sí. Marcas en alfa igual a 0,5, 1, 1,5 y 3 señalan ejemplos.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Con cola P(X &gt; x) = x^(−α): el momento de orden k existe si α &gt; k</text>
+<g stroke="#334155" stroke-width="2">
+<rect x="100" y="90" width="200" height="60" fill="#fee2e2"/>
+<rect x="300" y="90" width="600" height="60" fill="#dcfce7"/>
+<rect x="100" y="190" width="400" height="60" fill="#fee2e2"/>
+<rect x="500" y="190" width="400" height="60" fill="#dcfce7"/>
+<rect x="100" y="290" width="600" height="60" fill="#fee2e2"/>
+<rect x="700" y="290" width="200" height="60" fill="#dcfce7"/>
+<rect x="100" y="390" width="800" height="60" fill="#fee2e2"/>
+</g>
+<g font-size="17" fill="#0f172a" font-weight="bold">
+<text x="110" y="84">k = 1: la esperanza</text>
+<text x="110" y="184">k = 2: el segundo momento y la varianza</text>
+<text x="110" y="284">k = 3: el tercer momento</text>
+<text x="110" y="384">k = 4: el cuarto momento</text>
+</g>
+<g font-size="16" fill="#0f172a" text-anchor="middle">
+<text x="200" y="127">no existe</text>
+<text x="600" y="127">existe</text>
+<text x="300" y="227">no existe</text>
+<text x="700" y="227">existe</text>
+<text x="400" y="327">no existe</text>
+<text x="800" y="327">existe</text>
+<text x="500" y="427">no existe en todo este tramo (α ≤ 4)</text>
+</g>
+<line x1="100" y1="470" x2="900" y2="470" stroke="#334155" stroke-width="2"/>
+<g stroke="#334155" stroke-width="2">
+<line x1="100" y1="464" x2="100" y2="476"/>
+<line x1="300" y1="464" x2="300" y2="476"/>
+<line x1="500" y1="464" x2="500" y2="476"/>
+<line x1="700" y1="464" x2="700" y2="476"/>
+<line x1="900" y1="464" x2="900" y2="476"/>
+</g>
+<g font-size="16" fill="#334155" text-anchor="middle">
+<text x="100" y="498">0</text>
+<text x="300" y="498">1</text>
+<text x="500" y="498">2</text>
+<text x="700" y="498">3</text>
+<text x="900" y="498">4</text>
+</g>
+<g fill="#b45309">
+<polygon points="192,453 208,453 200,468"/>
+<polygon points="292,453 308,453 300,468"/>
+<polygon points="392,453 408,453 400,468"/>
+<polygon points="692,453 708,453 700,468"/>
+</g>
+<g font-size="15" fill="#b45309" font-weight="bold" text-anchor="middle">
+<text x="200" y="522">Pareto α = 0,5</text>
+<text x="400" y="522">Pareto α = 1,5</text>
+<text x="700" y="522">Pareto α = 3</text>
+<text x="300" y="544">Cauchy (α = 1)</text>
+</g>
+</svg>

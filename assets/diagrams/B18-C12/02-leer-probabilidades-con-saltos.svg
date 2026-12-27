@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cómo leer probabilidades de una acumulada con salto</title>
+<desc>Cuatro filas que traducen un suceso en una diferencia de valores de la acumulada, usando el valor en el punto o el límite por la izquierda: P(X menor o igual que 1) es tres cuartos, P(X menor que 1) es un cuarto, P(X igual a 1) es un medio, y P(0,5 menor que X menor o igual que 1,5) es tres cuartos.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">El sentido de la desigualdad decide si cuenta el salto</text>
+<rect x="40" y="80" width="920" height="46" fill="#e2e8f0"/>
+<text x="180" y="110" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Suceso</text>
+<text x="500" y="110" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Se lee en la acumulada como</text>
+<text x="840" y="110" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Valor</text>
+<rect x="40" y="140" width="920" height="70" rx="6" fill="#bae6fd"/>
+<text x="180" y="182" font-size="18" text-anchor="middle" fill="#0f172a">X ≤ 1</text>
+<text x="500" y="182" font-size="18" text-anchor="middle" fill="#0f172a">F(1), con el salto incluido</text>
+<text x="840" y="182" font-size="18" text-anchor="middle" fill="#0f172a">3/4</text>
+<rect x="40" y="222" width="920" height="70" rx="6" fill="#fde68a"/>
+<text x="180" y="264" font-size="18" text-anchor="middle" fill="#0f172a">X &lt; 1</text>
+<text x="500" y="264" font-size="18" text-anchor="middle" fill="#0f172a">F(1⁻), el límite por la izquierda</text>
+<text x="840" y="264" font-size="18" text-anchor="middle" fill="#0f172a">1/4</text>
+<rect x="40" y="304" width="920" height="70" rx="6" fill="#fecaca"/>
+<text x="180" y="346" font-size="18" text-anchor="middle" fill="#0f172a">X = 1</text>
+<text x="500" y="346" font-size="18" text-anchor="middle" fill="#0f172a">F(1) − F(1⁻), el tamaño del salto</text>
+<text x="840" y="346" font-size="18" text-anchor="middle" fill="#0f172a">1/2</text>
+<rect x="40" y="386" width="920" height="70" rx="6" fill="#bbf7d0"/>
+<text x="180" y="428" font-size="18" text-anchor="middle" fill="#0f172a">0,5 &lt; X ≤ 1,5</text>
+<text x="500" y="428" font-size="18" text-anchor="middle" fill="#0f172a">F(1,5) − F(0,5)</text>
+<text x="840" y="428" font-size="18" text-anchor="middle" fill="#0f172a">7/8 − 1/8 = 3/4</text>
+<text x="500" y="500" font-size="16" text-anchor="middle" fill="#334155">Con una acumulada continua, F(1⁻) = F(1) y las dos primeras filas darían el mismo número.</text>
+<text x="500" y="526" font-size="16" text-anchor="middle" fill="#334155">Con un salto, la diferencia entre «menor» y «menor o igual» es justamente la masa puntual.</text>
+</svg>

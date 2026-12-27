@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Acumulada por tramos con un salto en x igual a uno</title>
+<desc>La acumulada vale cero hasta el origen, crece con pendiente un cuarto hasta un cuarto en x igual a uno, salta a tres cuartos con un punto lleno en tres cuartos y un punto vacío en un cuarto, y luego crece con pendiente un cuarto hasta llegar a uno en x igual a dos.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Una acumulada con dos tramos suaves y un salto</text>
+<line x1="80" y1="450" x2="900" y2="450" stroke="#475569" stroke-width="2"/>
+<line x1="150" y1="100" x2="150" y2="470" stroke="#475569" stroke-width="2"/>
+<line x1="150" y1="110" x2="900" y2="110" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="6 6"/>
+<line x1="80" y1="450" x2="150" y2="450" stroke="#2563eb" stroke-width="4"/>
+<line x1="150" y1="450" x2="450" y2="365" stroke="#2563eb" stroke-width="4"/>
+<line x1="450" y1="365" x2="450" y2="195" stroke="#b91c1c" stroke-width="3" stroke-dasharray="8 6"/>
+<line x1="450" y1="195" x2="750" y2="110" stroke="#2563eb" stroke-width="4"/>
+<line x1="750" y1="110" x2="900" y2="110" stroke="#2563eb" stroke-width="4"/>
+<circle cx="450" cy="365" r="8" fill="#f8fafc" stroke="#2563eb" stroke-width="3"/>
+<circle cx="450" cy="195" r="8" fill="#2563eb"/>
+<text x="140" y="456" font-size="16" text-anchor="end" fill="#0f172a">0</text>
+<text x="140" y="116" font-size="16" text-anchor="end" fill="#0f172a">1</text>
+<text x="140" y="200" font-size="16" text-anchor="end" fill="#0f172a">3/4</text>
+<text x="140" y="370" font-size="16" text-anchor="end" fill="#0f172a">1/4</text>
+<text x="450" y="478" font-size="16" text-anchor="middle" fill="#0f172a">1</text>
+<text x="750" y="478" font-size="16" text-anchor="middle" fill="#0f172a">2</text>
+<text x="150" y="478" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<text x="475" y="290" font-size="16" fill="#b91c1c" font-weight="bold">salto de 1/2:</text>
+<text x="475" y="314" font-size="16" fill="#b91c1c">P(X = 1) = 1/2</text>
+<text x="190" y="240" font-size="16" fill="#0f172a">densidad 1/4</text>
+<text x="190" y="264" font-size="16" fill="#0f172a">en (0, 1)</text>
+<text x="640" y="210" font-size="16" fill="#0f172a">densidad 1/4 en (1, 2)</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#334155">Punto lleno: el valor de F en x = 1 es 3/4. Punto vacío: el límite por la izquierda es 1/4.</text>
+</svg>

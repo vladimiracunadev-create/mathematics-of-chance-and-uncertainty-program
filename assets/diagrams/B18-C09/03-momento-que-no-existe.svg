@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Un primer momento que no existe: las sumas parciales no se estabilizan</title>
+<desc>Para la distribución con masa uno entre k por k más uno en cada entero positivo k, la masa acumulada se acerca a uno, pero las sumas parciales de la esperanza crecen sin límite: 2,0199 con diez términos, 6,4865 con mil y 11,0902 con cien mil.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La masa se completa, la esperanza no se estabiliza</text>
+<text x="500" y="75" font-size="16" text-anchor="middle" fill="#334155">P(X = k) = 1 / (k(k + 1)) para k = 1, 2, 3, …</text>
+<line x1="90" y1="440" x2="930" y2="440" stroke="#475569" stroke-width="2"/>
+<rect x="150" y="379" width="140" height="61" fill="#2563eb"/>
+<rect x="430" y="245" width="140" height="195" fill="#2563eb"/>
+<rect x="710" y="107" width="140" height="333" fill="#2563eb"/>
+<text x="220" y="370" font-size="16" text-anchor="middle" fill="#0f172a">2,0199</text>
+<text x="500" y="236" font-size="16" text-anchor="middle" fill="#0f172a">6,4865</text>
+<text x="780" y="98" font-size="16" text-anchor="middle" fill="#0f172a">11,0902</text>
+<text x="220" y="468" font-size="16" text-anchor="middle" fill="#0f172a">10 términos</text>
+<text x="500" y="468" font-size="16" text-anchor="middle" fill="#0f172a">1 000 términos</text>
+<text x="780" y="468" font-size="16" text-anchor="middle" fill="#0f172a">100 000 términos</text>
+<text x="220" y="495" font-size="16" text-anchor="middle" fill="#475569">masa 0,909091</text>
+<text x="500" y="495" font-size="16" text-anchor="middle" fill="#475569">masa 0,999001</text>
+<text x="780" y="495" font-size="16" text-anchor="middle" fill="#475569">masa 0,999990</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#334155">Cada barra es la suma parcial de k · P(X = k); crece como el logaritmo de N y no tiene límite.</text>
+</svg>

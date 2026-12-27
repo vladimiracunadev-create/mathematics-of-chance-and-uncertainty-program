@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Acumulada de un tiempo de espera ficticio con masa en cero</title>
+<desc>El tiempo de espera vale cero con probabilidad 0,4 y en otro caso sigue una exponencial de media uno. La acumulada vale cero para valores negativos, salta a 0,4 en cero y crece de forma continua hacia uno; en w igual a uno vale 0,7793.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Tiempo de espera: a veces cero, a veces exponencial</text>
+<line x1="80" y1="450" x2="920" y2="450" stroke="#475569" stroke-width="2"/>
+<line x1="150" y1="100" x2="150" y2="470" stroke="#475569" stroke-width="2"/>
+<line x1="150" y1="110" x2="920" y2="110" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="6 6"/>
+<line x1="80" y1="450" x2="150" y2="450" stroke="#2563eb" stroke-width="4"/>
+<line x1="150" y1="450" x2="150" y2="314" stroke="#b91c1c" stroke-width="3" stroke-dasharray="8 6"/>
+<polyline points="150,314 250,234 350,185 450,156 550,138 750,120 850,116" fill="none" stroke="#2563eb" stroke-width="4"/>
+<circle cx="150" cy="450" r="8" fill="#f8fafc" stroke="#2563eb" stroke-width="3"/>
+<circle cx="150" cy="314" r="8" fill="#2563eb"/>
+<text x="140" y="456" font-size="16" text-anchor="end" fill="#0f172a">0</text>
+<text x="140" y="116" font-size="16" text-anchor="end" fill="#0f172a">1</text>
+<text x="140" y="320" font-size="16" text-anchor="end" fill="#0f172a">0,4</text>
+<text x="350" y="478" font-size="16" text-anchor="middle" fill="#0f172a">1</text>
+<text x="550" y="478" font-size="16" text-anchor="middle" fill="#0f172a">2</text>
+<text x="750" y="478" font-size="16" text-anchor="middle" fill="#0f172a">3</text>
+<text x="170" y="400" font-size="16" fill="#b91c1c" font-weight="bold">salto de 0,4 en w = 0</text>
+<text x="170" y="424" font-size="16" fill="#b91c1c">(sin cola, no espera)</text>
+<circle cx="350" cy="185" r="6" fill="#16a34a"/>
+<text x="370" y="225" font-size="16" fill="#0f172a">F(1) = 0,7793</text>
+<text x="570" y="300" font-size="16" fill="#0f172a">P(W &gt; 2) = 0,0812</text>
+<text x="570" y="326" font-size="16" fill="#0f172a">Media 0,6; mediana 0,1823</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#334155">Datos ficticios. La mediana cae justo después del salto porque este ya acumula 0,4.</text>
+</svg>

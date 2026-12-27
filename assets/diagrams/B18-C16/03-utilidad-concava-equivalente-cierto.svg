@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Utilidad cóncava y equivalente cierto de una apuesta ficticia</title>
+<desc>Gráfica de la utilidad raíz cuadrada del ingreso entre 0 y 100. Un ingreso que vale 0 o 100 con igual probabilidad tiene promedio 50 y utilidad promedio 5, que corresponde a un ingreso seguro de 25.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Utilidad cóncava: ingreso 0 o 100 frente a un ingreso seguro</text>
+<line x1="100" y1="480" x2="900" y2="480" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="70" x2="100" y2="480" stroke="#334155" stroke-width="2"/>
+<text x="100" y="505" font-size="16" text-anchor="middle" fill="#334155">0</text>
+<text x="500" y="505" font-size="16" text-anchor="middle" fill="#334155">50</text>
+<text x="700" y="505" font-size="16" text-anchor="middle" fill="#334155">75</text>
+<text x="900" y="505" font-size="16" text-anchor="middle" fill="#334155">100</text>
+<text x="300" y="505" font-size="17" text-anchor="middle" fill="#b45309" font-weight="bold">25</text>
+<text x="88" y="286" font-size="16" text-anchor="end" fill="#334155">5</text>
+<text x="88" y="86" font-size="16" text-anchor="end" fill="#334155">10</text>
+<polyline points="100,480 140,391 180,354 220,325 260,301 300,280 340,261 380,243 420,227 460,212 500,197 540,183 580,170 620,158 660,145 700,134 740,122 780,111 820,101 860,90 900,80" fill="none" stroke="#0369a1" stroke-width="4"/>
+<line x1="100" y1="480" x2="900" y2="80" stroke="#64748b" stroke-width="3" stroke-dasharray="10 6"/>
+<line x1="100" y1="280" x2="300" y2="280" stroke="#b45309" stroke-width="3"/>
+<line x1="300" y1="280" x2="300" y2="480" stroke="#b45309" stroke-width="3" stroke-dasharray="6 5"/>
+<line x1="500" y1="480" x2="500" y2="280" stroke="#64748b" stroke-width="2" stroke-dasharray="4 4"/>
+<circle cx="500" cy="280" r="8" fill="#64748b"/>
+<circle cx="500" cy="197" r="8" fill="#0369a1"/>
+<circle cx="300" cy="280" r="9" fill="#b45309"/>
+<circle cx="100" cy="480" r="7" fill="#334155"/>
+<circle cx="900" cy="80" r="7" fill="#334155"/>
+<text x="480" y="180" font-size="17" text-anchor="end" fill="#0369a1" font-weight="bold">u(50) = 7,07</text>
+<text x="520" y="302" font-size="17" fill="#475569" font-weight="bold">E[u] = 5 (punto medio de la cuerda)</text>
+<text x="120" y="268" font-size="17" fill="#b45309" font-weight="bold">u = 5</text>
+<rect x="580" y="340" width="320" height="120" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="740" y="372" font-size="17" text-anchor="middle" fill="#0f172a">Promedio del ingreso: 50</text>
+<text x="740" y="402" font-size="17" text-anchor="middle" fill="#0f172a">Promedio de la utilidad: 5</text>
+<text x="740" y="432" font-size="17" text-anchor="middle" fill="#b45309" font-weight="bold">Ingreso seguro equivalente: 25</text>
+<text x="500" y="545" font-size="17" text-anchor="middle" fill="#0f172a">Como u es cóncava, E[u(X)] queda por debajo de u(E[X]): 5 frente a 7,07.</text>
+</svg>

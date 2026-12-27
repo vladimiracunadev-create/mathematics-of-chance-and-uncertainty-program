@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Desigualdad de Chebyshev frente a la probabilidad exacta en la suma de dos dados</title>
+<desc>Barras agrupadas para k igual a 1,5, 2 y 3 desviaciones típicas. La probabilidad exacta de alejarse de 7 al menos k sigma vale 0,1667, 0,0556 y 0, mientras que la cota de Chebyshev 1 sobre k al cuadrado vale 0,4444, 0,25 y 0,1111. La cota nunca queda por debajo de la probabilidad exacta.</desc>
+<rect width="1000" height="560" fill="#f7f9fc"/>
+<text x="500" y="34" font-size="22" font-weight="bold" text-anchor="middle" fill="#1f2a44">La cota 1/k² es válida, pero holgada</text>
+<line x1="100" y1="440" x2="900" y2="440" stroke="#1f2a44" stroke-width="2"/>
+<line x1="100" y1="440" x2="100" y2="100" stroke="#1f2a44" stroke-width="2"/>
+<g font-size="14" text-anchor="end" fill="#1f2a44"><text x="92" y="446">0</text><text x="92" y="306">0,25</text><text x="92" y="194">0,45</text></g>
+<g fill="#1f6feb"><rect x="170" y="347" width="80" height="93"/><rect x="450" y="409" width="80" height="31"/><rect x="730" y="438" width="80" height="2"/></g>
+<g fill="#e67e22"><rect x="260" y="191" width="80" height="249"/><rect x="540" y="300" width="80" height="140"/><rect x="820" y="378" width="80" height="62"/></g>
+<g font-size="16" font-weight="bold" text-anchor="middle" fill="#1f2a44">
+<text x="210" y="338">0,1667</text><text x="300" y="182">0,4444</text><text x="490" y="400">0,0556</text><text x="580" y="291">0,25</text><text x="770" y="428">0</text><text x="860" y="369">0,1111</text>
+</g>
+<g font-size="16" text-anchor="middle" fill="#1f2a44"><text x="255" y="468">k = 1,5</text><text x="535" y="468">k = 2</text><text x="815" y="468">k = 3</text></g>
+<rect x="620" y="96" width="300" height="70" rx="8" fill="#ffffff" stroke="#1f2a44" stroke-width="1.5"/>
+<rect x="636" y="112" width="18" height="18" fill="#1f6feb"/><text x="662" y="127" font-size="14" fill="#1f2a44">probabilidad exacta</text>
+<rect x="636" y="138" width="18" height="18" fill="#e67e22"/><text x="662" y="153" font-size="14" fill="#1f2a44">cota de Chebyshev 1/k²</text>
+<text x="500" y="506" font-size="16" text-anchor="middle" fill="#1f2a44">P(|X − 7| ≥ kσ) ≤ 1/k², con σ ≈ 2,415. Sirve para cualquier variable con varianza finita.</text>
+<text x="500" y="532" font-size="14" text-anchor="middle" fill="#444">Esa generalidad se paga con holgura: en este caso concreto la cota es entre 2 y 3 veces mayor, o infinitamente mayor.</text>
+</svg>

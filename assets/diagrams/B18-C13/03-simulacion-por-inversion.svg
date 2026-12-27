@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Simulación por inversión: aplicar el cuantil a una uniforme</title>
+<desc>Una uniforme U entre cero y uno pasa por el cuantil Q de p igual a raíz de p y produce una variable con densidad dos x. Abajo se comparan cuatro cuantiles simulados con los teóricos: 0,4999 contra 0,5000, 0,7068 contra 0,7071, 0,8655 contra 0,8660 y 0,9485 contra 0,9487.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">U uniforme, X = Q(U): la distribución sale del cuantil</text>
+<rect x="60" y="80" width="230" height="110" rx="10" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="175" y="118" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">1. Sortear U</text>
+<text x="175" y="148" font-size="16" text-anchor="middle" fill="#0f172a">uniforme en (0, 1)</text>
+<text x="175" y="172" font-size="16" text-anchor="middle" fill="#0f172a">200 000 veces</text>
+<rect x="385" y="80" width="230" height="110" rx="10" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="500" y="118" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">2. Aplicar Q</text>
+<text x="500" y="148" font-size="16" text-anchor="middle" fill="#0f172a">Q(p) = raíz de p,</text>
+<text x="500" y="172" font-size="16" text-anchor="middle" fill="#0f172a">inversa de F(x) = x²</text>
+<rect x="710" y="80" width="230" height="110" rx="10" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="825" y="118" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">3. Obtener X</text>
+<text x="825" y="148" font-size="16" text-anchor="middle" fill="#0f172a">densidad 2x en (0, 1),</text>
+<text x="825" y="172" font-size="16" text-anchor="middle" fill="#0f172a">acumulada x²</text>
+<line x1="290" y1="135" x2="383" y2="135" stroke="#0f172a" stroke-width="3"/>
+<polygon points="383,135 371,128 371,142" fill="#0f172a"/>
+<line x1="615" y1="135" x2="708" y2="135" stroke="#0f172a" stroke-width="3"/>
+<polygon points="708,135 696,128 696,142" fill="#0f172a"/>
+<line x1="80" y1="470" x2="920" y2="470" stroke="#475569" stroke-width="2"/>
+<rect x="110" y="270" width="45" height="200" fill="#2563eb"/>
+<rect x="160" y="270" width="45" height="200" fill="#f59e0b"/>
+<rect x="320" y="329" width="45" height="141" fill="#2563eb"/>
+<rect x="370" y="329" width="45" height="141" fill="#f59e0b"/>
+<rect x="530" y="297" width="45" height="173" fill="#2563eb"/>
+<rect x="580" y="297" width="45" height="173" fill="#f59e0b"/>
+<rect x="740" y="281" width="45" height="189" fill="#2563eb"/>
+<rect x="790" y="281" width="45" height="189" fill="#f59e0b"/>
+<text x="132" y="262" font-size="16" text-anchor="middle" fill="#0f172a">0,4999</text>
+<text x="182" y="244" font-size="16" text-anchor="middle" fill="#0f172a">0,5000</text>
+<text x="342" y="321" font-size="16" text-anchor="middle" fill="#0f172a">0,7068</text>
+<text x="392" y="303" font-size="16" text-anchor="middle" fill="#0f172a">0,7071</text>
+<text x="552" y="289" font-size="16" text-anchor="middle" fill="#0f172a">0,8655</text>
+<text x="602" y="271" font-size="16" text-anchor="middle" fill="#0f172a">0,8660</text>
+<text x="762" y="273" font-size="16" text-anchor="middle" fill="#0f172a">0,9485</text>
+<text x="812" y="255" font-size="16" text-anchor="middle" fill="#0f172a">0,9487</text>
+<text x="157" y="495" font-size="16" text-anchor="middle" fill="#0f172a">p = 0,25</text>
+<text x="367" y="495" font-size="16" text-anchor="middle" fill="#0f172a">p = 0,50</text>
+<text x="577" y="495" font-size="16" text-anchor="middle" fill="#0f172a">p = 0,75</text>
+<text x="787" y="495" font-size="16" text-anchor="middle" fill="#0f172a">p = 0,90</text>
+<rect x="300" y="520" width="16" height="16" fill="#2563eb"/>
+<text x="322" y="534" font-size="16" fill="#0f172a">simulado</text>
+<rect x="450" y="520" width="16" height="16" fill="#f59e0b"/>
+<text x="472" y="534" font-size="16" fill="#0f172a">teórico</text>
+</svg>

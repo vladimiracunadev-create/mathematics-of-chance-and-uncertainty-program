@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Esperanzas de funciones que existen y una que no existe</title>
+<desc>Con densidad dos x en el intervalo de cero a uno, E de X al cuadrado vale 1/2, E de raíz de X vale 4/5 y E de uno entre X vale 2. En cambio la integral de dos entre x desde epsilon hasta uno crece sin límite: 9,2103 para epsilon 0,01; 18,4207 para 0,0001; y 27,6310 para 0,000001. Por eso E de uno entre X al cuadrado no existe.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Con densidad 2x: unas esperanzas existen y otra no</text>
+<rect x="40" y="80" width="420" height="400" rx="10" fill="#ffffff" stroke="#475569" stroke-width="2"/>
+<text x="250" y="115" font-size="18" text-anchor="middle" fill="#15803d" font-weight="bold">Existen (integral finita)</text>
+<text x="70" y="170" font-size="16" fill="#0f172a">E[X²] = ∫ x² · 2x dx = 1/2</text>
+<text x="70" y="210" font-size="16" fill="#0f172a">E[√X] = ∫ √x · 2x dx = 4/5</text>
+<text x="70" y="250" font-size="16" fill="#0f172a">E[1/X] = ∫ (1/x) · 2x dx = 2</text>
+<text x="70" y="310" font-size="16" fill="#334155">La última es notable: 1/X se dispara</text>
+<text x="70" y="336" font-size="16" fill="#334155">cerca de cero, pero la densidad 2x</text>
+<text x="70" y="362" font-size="16" fill="#334155">se anula allí y compensa el exceso.</text>
+<text x="70" y="420" font-size="16" fill="#0f172a">Simulado con 200 000 datos:</text>
+<text x="70" y="446" font-size="16" fill="#0f172a">0,5006 ; 0,8003 ; 2,0028</text>
+<text x="740" y="115" font-size="18" text-anchor="middle" fill="#b91c1c" font-weight="bold">No existe: E[1/X²]</text>
+<text x="740" y="145" font-size="16" text-anchor="middle" fill="#0f172a">integral de 2/x entre ε y 1</text>
+<line x1="500" y1="440" x2="960" y2="440" stroke="#475569" stroke-width="2"/>
+<rect x="540" y="357" width="80" height="83" fill="#2563eb"/>
+<rect x="670" y="274" width="80" height="166" fill="#2563eb"/>
+<rect x="800" y="191" width="80" height="249" fill="#2563eb"/>
+<text x="580" y="349" font-size="16" text-anchor="middle" fill="#0f172a">9,2103</text>
+<text x="710" y="266" font-size="16" text-anchor="middle" fill="#0f172a">18,4207</text>
+<text x="840" y="183" font-size="16" text-anchor="middle" fill="#0f172a">27,6310</text>
+<text x="580" y="466" font-size="16" text-anchor="middle" fill="#0f172a">ε = 0,01</text>
+<text x="710" y="466" font-size="16" text-anchor="middle" fill="#0f172a">ε = 0,0001</text>
+<text x="840" y="466" font-size="16" text-anchor="middle" fill="#0f172a">ε = 0,000001</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#334155">Cada vez que ε se divide por cien, la integral suma 9,21: crece como el logaritmo de 1/ε, sin tope.</text>
+</svg>

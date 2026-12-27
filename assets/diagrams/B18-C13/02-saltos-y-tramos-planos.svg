@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cuantiles cuando la acumulada tiene un tramo plano o un salto</title>
+<desc>A la izquierda, la acumulada de una mezcla de dos uniformes, plana en un medio entre uno y dos: el cuantil de orden un medio es el menor valor, uno, y cualquier probabilidad apenas mayor lo lleva a dos. A la derecha, la acumulada de un tiempo de espera con salto de 0,4 en cero: todas las probabilidades hasta 0,4 tienen cuantil cero.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La inversa necesita una definición cuando F no es estricta ni continua</text>
+<text x="260" y="85" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Tramo plano</text>
+<line x1="60" y1="430" x2="460" y2="430" stroke="#475569" stroke-width="2"/>
+<line x1="60" y1="120" x2="60" y2="430" stroke="#475569" stroke-width="2"/>
+<polyline points="60,430 160,275 160,275 260,275 360,120 460,120" fill="none" stroke="#2563eb" stroke-width="4"/>
+<line x1="60" y1="275" x2="160" y2="275" stroke="#b91c1c" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="50" y="436" font-size="16" text-anchor="end" fill="#0f172a">0</text>
+<text x="50" y="126" font-size="16" text-anchor="end" fill="#0f172a">1</text>
+<text x="50" y="280" font-size="16" text-anchor="end" fill="#b91c1c">1/2</text>
+<text x="160" y="455" font-size="16" text-anchor="middle" fill="#0f172a">1</text>
+<text x="260" y="455" font-size="16" text-anchor="middle" fill="#0f172a">2</text>
+<text x="360" y="455" font-size="16" text-anchor="middle" fill="#0f172a">3</text>
+<circle cx="160" cy="275" r="7" fill="#b91c1c"/>
+<text x="260" y="260" font-size="16" text-anchor="middle" fill="#b91c1c">F = 1/2 en [1, 2)</text>
+<text x="260" y="500" font-size="16" text-anchor="middle" fill="#0f172a">Q(1/2) = 1 (el menor x con F ≥ 1/2)</text>
+<text x="260" y="524" font-size="16" text-anchor="middle" fill="#0f172a">Q(p) ≥ 2 apenas p supera 1/2</text>
+<text x="740" y="85" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Salto</text>
+<line x1="540" y1="430" x2="940" y2="430" stroke="#475569" stroke-width="2"/>
+<line x1="560" y1="120" x2="560" y2="430" stroke="#475569" stroke-width="2"/>
+<line x1="540" y1="430" x2="560" y2="430" stroke="#2563eb" stroke-width="4"/>
+<line x1="560" y1="430" x2="560" y2="306" stroke="#b91c1c" stroke-width="3" stroke-dasharray="8 6"/>
+<polyline points="560,306 660,248 760,208 860,184 940,170" fill="none" stroke="#2563eb" stroke-width="4"/>
+<circle cx="560" cy="430" r="7" fill="#f8fafc" stroke="#2563eb" stroke-width="3"/>
+<circle cx="560" cy="306" r="7" fill="#2563eb"/>
+<text x="550" y="436" font-size="16" text-anchor="end" fill="#0f172a">0</text>
+<text x="550" y="312" font-size="16" text-anchor="end" fill="#b91c1c">0,4</text>
+<text x="550" y="126" font-size="16" text-anchor="end" fill="#0f172a">1</text>
+<text x="600" y="380" font-size="16" fill="#b91c1c">salto de 0,4 en 0</text>
+<text x="740" y="500" font-size="16" text-anchor="middle" fill="#0f172a">Q(p) = 0 para todo p ≤ 0,4</text>
+<text x="740" y="524" font-size="16" text-anchor="middle" fill="#0f172a">Q(0,5) = 0,1823 ; Q(0,9) = 1,7918</text>
+</svg>

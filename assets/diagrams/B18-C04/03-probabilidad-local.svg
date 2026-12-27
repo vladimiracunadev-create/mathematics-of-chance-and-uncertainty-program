@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Probabilidad de un intervalo corto: densidad por anchura</title>
+<desc>Ampliación de la densidad 2x cerca de x igual a un medio. Un rectángulo de altura f(1/2) y anchura h aproxima el trapecio exacto. Una tabla muestra que el cociente entre la probabilidad exacta y f(1/2)·h vale 1,1, 1,01 y 1,001 para h igual a 1/10, 1/100 y 1/1000.</desc>
+<rect width="1000" height="560" fill="#f7f9fc"/>
+<text x="500" y="36" font-size="22" font-weight="bold" text-anchor="middle" fill="#1f2a44">P(1/2 ≤ X ≤ 1/2 + h) ≈ f(1/2) · h</text>
+<line x1="60" y1="440" x2="500" y2="440" stroke="#1f2a44" stroke-width="2"/>
+<polygon points="100,440 400,440 400,150 100,330" fill="#e67e22" fill-opacity="0.35"/>
+<rect x="100" y="330" width="300" height="110" fill="#1f6feb" fill-opacity="0.35" stroke="#1f6feb" stroke-width="3"/>
+<line x1="100" y1="330" x2="400" y2="150" stroke="#b45f06" stroke-width="3"/>
+<g font-size="16" text-anchor="middle" fill="#1f2a44"><text x="100" y="466">1/2</text><text x="400" y="466">1/2 + h</text></g>
+<text x="250" y="500" font-size="14" text-anchor="middle" fill="#444">anchura h</text>
+<text x="250" y="400" font-size="16" font-weight="bold" text-anchor="middle" fill="#1f2a44">f(1/2) · h</text>
+<text x="330" y="244" font-size="14" text-anchor="middle" fill="#b45f06" font-weight="bold">pequeña cuña</text>
+<text x="330" y="262" font-size="14" text-anchor="middle" fill="#b45f06" font-weight="bold">que sobra</text>
+<rect x="540" y="90" width="420" height="300" rx="10" fill="#ffffff" stroke="#1f2a44" stroke-width="2"/>
+<text x="750" y="124" font-size="16" font-weight="bold" text-anchor="middle" fill="#1f2a44">Exacta frente a aproximada</text>
+<g font-size="16" fill="#1f2a44" font-weight="bold"><text x="560" y="162">h</text><text x="640" y="162">exacta</text><text x="760" y="162">f(1/2)·h</text><text x="900" y="162" text-anchor="middle">cociente</text></g>
+<g font-size="16" fill="#222">
+<text x="560" y="204">1/10</text><text x="640" y="204">11/100</text><text x="760" y="204">1/10</text><text x="900" y="204" text-anchor="middle">1,1</text>
+<text x="560" y="246">1/100</text><text x="640" y="246">101/10000</text><text x="760" y="246">1/100</text><text x="900" y="246" text-anchor="middle">1,01</text>
+<text x="560" y="288">1/1000</text><text x="640" y="288">1001/10⁶</text><text x="760" y="288">1/1000</text><text x="900" y="288" text-anchor="middle">1,001</text>
+</g>
+<text x="750" y="344" font-size="16" text-anchor="middle" fill="#1f2a44">El cociente tiende a 1 cuando h → 0.</text>
+<text x="750" y="372" font-size="14" text-anchor="middle" fill="#444">Por eso f(x) se lee como probabilidad por unidad de longitud.</text>
+</svg>

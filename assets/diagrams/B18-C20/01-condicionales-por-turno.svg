@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Distribución de la incidencia dado el turno, comparada con la marginal</title>
+<desc>Cuatro grupos de tres barras: la distribución de la incidencia ninguna, leve y grave condicionada a la mañana (3/4, 3/16, 1/16), a la tarde (1/2, 3/8, 1/8), a la noche (1/2, 1/4, 1/4) y la marginal sin condicionar (3/5, 11/40, 1/8).</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cada fila renormalizada es una distribución distinta</text>
+<g stroke="#334155" stroke-width="1">
+<rect x="250" y="58" width="22" height="22" fill="#7dd3fc"/><rect x="420" y="58" width="22" height="22" fill="#fde047"/><rect x="560" y="58" width="22" height="22" fill="#f87171"/>
+</g>
+<g font-size="18" fill="#0f172a">
+<text x="280" y="76">Ninguna</text><text x="450" y="76">Leve</text><text x="590" y="76">Grave</text>
+</g>
+<line x1="60" y1="420" x2="950" y2="420" stroke="#334155" stroke-width="2"/>
+<g stroke="#334155" stroke-width="1">
+<rect x="90" y="195" width="50" height="225" fill="#7dd3fc"/><rect x="150" y="364" width="50" height="56" fill="#fde047"/><rect x="210" y="401" width="50" height="19" fill="#f87171"/>
+<rect x="310" y="270" width="50" height="150" fill="#7dd3fc"/><rect x="370" y="308" width="50" height="112" fill="#fde047"/><rect x="430" y="383" width="50" height="37" fill="#f87171"/>
+<rect x="530" y="270" width="50" height="150" fill="#7dd3fc"/><rect x="590" y="345" width="50" height="75" fill="#fde047"/><rect x="650" y="345" width="50" height="75" fill="#f87171"/>
+<rect x="750" y="240" width="50" height="180" fill="#7dd3fc" stroke-dasharray="5 3"/><rect x="810" y="338" width="50" height="82" fill="#fde047" stroke-dasharray="5 3"/><rect x="870" y="383" width="50" height="37" fill="#f87171" stroke-dasharray="5 3"/>
+</g>
+<g font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">
+<text x="115" y="188">3/4</text><text x="175" y="357">3/16</text><text x="235" y="394">1/16</text>
+<text x="335" y="263">1/2</text><text x="395" y="301">3/8</text><text x="455" y="376">1/8</text>
+<text x="555" y="263">1/2</text><text x="615" y="338">1/4</text><text x="675" y="338">1/4</text>
+<text x="775" y="233">3/5</text><text x="835" y="331">11/40</text><text x="895" y="376">1/8</text>
+</g>
+<g font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">
+<text x="175" y="450">Dado mañana</text><text x="395" y="450">Dado tarde</text><text x="615" y="450">Dado noche</text><text x="835" y="450">Marginal</text>
+</g>
+<text x="500" y="500" font-size="18" text-anchor="middle" fill="#0f172a">Condicionar al turno de noche duplica la probabilidad de una incidencia grave: de 1/8 a 1/4.</text>
+<text x="500" y="530" font-size="17" text-anchor="middle" fill="#475569">Cada grupo suma 1; la marginal es el promedio de las tres condicionales con los pesos 2/5, 2/5 y 1/5.</text>
+</svg>

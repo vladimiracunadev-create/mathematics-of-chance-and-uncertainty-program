@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Masa del primer seis y su cola infinita</title>
+<desc>Barras decrecientes con la probabilidad de que el primer seis llegue en el lanzamiento k, de k igual a 1 a 10, que acumulan 0,8385, y una flecha hacia la derecha que indica la cola de los valores mayores que 10 con masa restante 0,1615. Una tabla pequeña da la cola (5/6)^n para n igual a 5, 10, 20 y 50.</desc>
+<rect width="1000" height="560" fill="#f7f9fc"/>
+<text x="500" y="36" font-size="22" font-weight="bold" text-anchor="middle" fill="#1f2a44">p(k) = (5/6)^(k−1) · (1/6): un soporte infinito</text>
+<line x1="60" y1="400" x2="660" y2="400" stroke="#1f2a44" stroke-width="2"/>
+<g fill="#1f6feb">
+<rect x="75" y="233" width="36" height="167"/><rect x="123" y="261" width="36" height="139"/><rect x="171" y="284" width="36" height="116"/><rect x="219" y="303" width="36" height="97"/><rect x="267" y="319" width="36" height="81"/><rect x="315" y="333" width="36" height="67"/><rect x="363" y="344" width="36" height="56"/><rect x="411" y="353" width="36" height="47"/><rect x="459" y="361" width="36" height="39"/><rect x="507" y="368" width="36" height="32"/>
+</g>
+<g fill="#e67e22"><rect x="555" y="373" width="20" height="27"/><rect x="585" y="378" width="20" height="22"/><rect x="615" y="382" width="20" height="18"/></g>
+<g font-size="16" text-anchor="middle" fill="#1f2a44">
+<text x="93" y="426">1</text><text x="141" y="426">2</text><text x="189" y="426">3</text><text x="237" y="426">4</text><text x="285" y="426">5</text><text x="333" y="426">6</text><text x="381" y="426">7</text><text x="429" y="426">8</text><text x="477" y="426">9</text><text x="525" y="426">10</text><text x="595" y="426">11, 12, …</text>
+</g>
+<text x="93" y="222" font-size="16" font-weight="bold" text-anchor="middle" fill="#1f2a44">0,167</text>
+<text x="525" y="358" font-size="14" text-anchor="middle" fill="#1f2a44">0,032</text>
+<text x="360" y="462" font-size="14" text-anchor="middle" fill="#444">k = lanzamiento en que sale el primer seis</text>
+<rect x="60" y="100" width="480" height="70" rx="8" fill="#e8f1fd" stroke="#1f6feb" stroke-width="2"/>
+<text x="300" y="130" font-size="16" font-weight="bold" text-anchor="middle" fill="#1f2a44">k de 1 a 10: masa acumulada 0,8385</text>
+<text x="300" y="156" font-size="14" text-anchor="middle" fill="#444">barras azules</text>
+<rect x="555" y="100" width="105" height="70" rx="8" fill="#fff4e0" stroke="#b45f06" stroke-width="2"/>
+<text x="607" y="130" font-size="16" font-weight="bold" text-anchor="middle" fill="#b45f06">cola</text>
+<text x="607" y="156" font-size="16" text-anchor="middle" fill="#222">0,1615</text>
+<rect x="700" y="100" width="270" height="260" rx="10" fill="#ffffff" stroke="#1f2a44" stroke-width="2"/>
+<text x="835" y="132" font-size="16" font-weight="bold" text-anchor="middle" fill="#1f2a44">Cola P(K &gt; n) = (5/6)^n</text>
+<g font-size="16" fill="#222">
+<text x="730" y="172">n = 5</text><text x="930" y="172" text-anchor="end">0,4019</text>
+<text x="730" y="212">n = 10</text><text x="930" y="212" text-anchor="end">0,1615</text>
+<text x="730" y="252">n = 20</text><text x="930" y="252" text-anchor="end">0,0261</text>
+<text x="730" y="292">n = 50</text><text x="930" y="292" text-anchor="end">0,00011</text>
+</g>
+<text x="835" y="332" font-size="14" text-anchor="middle" fill="#444">la cola se vacía, pero nunca llega a cero</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#1f2a44">Infinitos valores, suma total uno: 0,8385 + 0,1615 = 1 ya con los diez primeros y la cola.</text>
+</svg>

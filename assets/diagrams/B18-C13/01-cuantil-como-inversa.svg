@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>El cuantil como inversa de una acumulada continua y creciente</title>
+<desc>Acumulada F de x igual a x al cuadrado en el intervalo de cero a uno. Se entra por el eje vertical con una probabilidad p y se lee en el eje horizontal el cuantil. Para p igual a un cuarto el cuantil es 0,5, para p igual a un medio es 0,7071 y para p igual a tres cuartos es 0,8660.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Del eje vertical al horizontal: Q(p) = raíz de p</text>
+<line x1="150" y1="450" x2="800" y2="450" stroke="#475569" stroke-width="2"/>
+<line x1="150" y1="100" x2="150" y2="450" stroke="#475569" stroke-width="2"/>
+<line x1="150" y1="110" x2="750" y2="110" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="6 6"/>
+<polyline points="150,450 225,445 300,429 375,403 450,365 525,320 574,280 600,259 669,195 750,110" fill="none" stroke="#2563eb" stroke-width="4"/>
+<line x1="150" y1="365" x2="450" y2="365" stroke="#b91c1c" stroke-width="2" stroke-dasharray="7 5"/>
+<line x1="450" y1="365" x2="450" y2="450" stroke="#b91c1c" stroke-width="2" stroke-dasharray="7 5"/>
+<line x1="150" y1="280" x2="574" y2="280" stroke="#16a34a" stroke-width="2" stroke-dasharray="7 5"/>
+<line x1="574" y1="280" x2="574" y2="450" stroke="#16a34a" stroke-width="2" stroke-dasharray="7 5"/>
+<line x1="150" y1="195" x2="669" y2="195" stroke="#d97706" stroke-width="2" stroke-dasharray="7 5"/>
+<line x1="669" y1="195" x2="669" y2="450" stroke="#d97706" stroke-width="2" stroke-dasharray="7 5"/>
+<circle cx="450" cy="365" r="7" fill="#b91c1c"/>
+<circle cx="574" cy="280" r="7" fill="#16a34a"/>
+<circle cx="669" cy="195" r="7" fill="#d97706"/>
+<text x="140" y="456" font-size="16" text-anchor="end" fill="#0f172a">0</text>
+<text x="140" y="116" font-size="16" text-anchor="end" fill="#0f172a">1</text>
+<text x="140" y="370" font-size="16" text-anchor="end" fill="#b91c1c">1/4</text>
+<text x="140" y="285" font-size="16" text-anchor="end" fill="#16a34a">1/2</text>
+<text x="140" y="200" font-size="16" text-anchor="end" fill="#d97706">3/4</text>
+<text x="450" y="478" font-size="16" text-anchor="middle" fill="#b91c1c">0,5000</text>
+<text x="574" y="500" font-size="16" text-anchor="middle" fill="#16a34a">0,7071</text>
+<text x="669" y="478" font-size="16" text-anchor="middle" fill="#d97706">0,8660</text>
+<text x="750" y="478" font-size="16" text-anchor="middle" fill="#0f172a">1</text>
+<text x="840" y="200" font-size="16" fill="#0f172a">Primer cuartil</text>
+<text x="840" y="224" font-size="16" fill="#b91c1c">Q(1/4) = 0,5000</text>
+<text x="840" y="270" font-size="16" fill="#0f172a">Mediana</text>
+<text x="840" y="294" font-size="16" fill="#16a34a">Q(1/2) = 0,7071</text>
+<text x="840" y="340" font-size="16" fill="#0f172a">Tercer cuartil</text>
+<text x="840" y="364" font-size="16" fill="#d97706">Q(3/4) = 0,8660</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#334155">Aquí F es continua y estrictamente creciente, por eso Q es la inversa usual de F.</text>
+</svg>

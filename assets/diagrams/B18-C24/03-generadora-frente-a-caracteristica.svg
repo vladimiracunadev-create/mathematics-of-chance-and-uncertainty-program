@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Comparación entre la función generadora de momentos y la función característica en cinco distribuciones</title>
+<desc>Tabla con cinco filas: Bernoulli, normal estándar, exponencial de parámetro 2, lognormal y Cauchy. La columna de la generadora muestra que existe en todo t para Bernoulli y normal, solo para t menor que 2 en la exponencial, y no existe fuera de cero en lognormal y Cauchy. La columna de la característica muestra que existe siempre, con su fórmula cuando es sencilla.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La característica existe siempre; la generadora, no</text>
+<g fill="#e2e8f0" stroke="#334155" stroke-width="2">
+<rect x="30" y="64" width="200" height="50"/>
+<rect x="230" y="64" width="380" height="50"/>
+<rect x="610" y="64" width="360" height="50"/>
+</g>
+<g font-size="18" fill="#0f172a" font-weight="bold" text-anchor="middle">
+<text x="130" y="96">Distribución</text>
+<text x="420" y="96">M(t) = E[e^(tX)]</text>
+<text x="790" y="96">φ(t) = E[e^(itX)]</text>
+</g>
+<g stroke="#334155" stroke-width="2">
+<rect x="30" y="114" width="200" height="74" fill="#ffffff"/>
+<rect x="30" y="188" width="200" height="74" fill="#ffffff"/>
+<rect x="30" y="262" width="200" height="74" fill="#ffffff"/>
+<rect x="30" y="336" width="200" height="74" fill="#ffffff"/>
+<rect x="30" y="410" width="200" height="74" fill="#ffffff"/>
+<rect x="230" y="114" width="380" height="74" fill="#dcfce7"/>
+<rect x="230" y="188" width="380" height="74" fill="#dcfce7"/>
+<rect x="230" y="262" width="380" height="74" fill="#fef9c3"/>
+<rect x="230" y="336" width="380" height="74" fill="#fee2e2"/>
+<rect x="230" y="410" width="380" height="74" fill="#fee2e2"/>
+<rect x="610" y="114" width="360" height="74" fill="#dcfce7"/>
+<rect x="610" y="188" width="360" height="74" fill="#dcfce7"/>
+<rect x="610" y="262" width="360" height="74" fill="#dcfce7"/>
+<rect x="610" y="336" width="360" height="74" fill="#dcfce7"/>
+<rect x="610" y="410" width="360" height="74" fill="#dcfce7"/>
+</g>
+<g font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">
+<text x="130" y="157">Bernoulli (p)</text>
+<text x="130" y="231">Normal estándar</text>
+<text x="130" y="305">Exponencial (2)</text>
+<text x="130" y="379">Lognormal</text>
+<text x="130" y="453">Cauchy</text>
+</g>
+<g font-size="16" fill="#0f172a" text-anchor="middle">
+<text x="420" y="146">1 − p + p·eᵗ</text>
+<text x="420" y="170">existe para todo t</text>
+<text x="420" y="220">e^(t²/2)</text>
+<text x="420" y="244">existe para todo t</text>
+<text x="420" y="294">2 / (2 − t)</text>
+<text x="420" y="318">existe solo para t &lt; 2</text>
+<text x="420" y="368">infinita para todo t &gt; 0</text>
+<text x="420" y="392">aunque todos los momentos existen</text>
+<text x="420" y="442">infinita para todo t ≠ 0</text>
+<text x="420" y="466">y la esperanza no existe</text>
+<text x="790" y="146">1 − p + p·e^(it)</text>
+<text x="790" y="170">existe para todo t</text>
+<text x="790" y="220">e^(−t²/2)</text>
+<text x="790" y="244">existe para todo t</text>
+<text x="790" y="294">2 / (2 − it)</text>
+<text x="790" y="318">existe para todo t</text>
+<text x="790" y="368">existe para todo t</text>
+<text x="790" y="392">sin fórmula elemental</text>
+<text x="790" y="442">e^(−|t|)</text>
+<text x="790" y="466">existe para todo t</text>
+</g>
+<text x="500" y="524" font-size="16" text-anchor="middle" fill="#334155">Verde: existe. Amarillo: existe solo en parte. Rojo: no sirve alrededor de cero.</text>
+</svg>

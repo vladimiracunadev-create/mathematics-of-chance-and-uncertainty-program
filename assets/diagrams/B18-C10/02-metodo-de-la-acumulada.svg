@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>El método de la acumulada para transformar una variable continua</title>
+<desc>Cuatro pasos para hallar la densidad de Y igual a X al cuadrado cuando X es uniforme entre cero y uno: escribir la acumulada de Y como probabilidad sobre X, despejar X con cuidado de la monotonía, sustituir la acumulada de X y derivar.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Densidad de Y = X² con X uniforme en (0, 1), paso a paso</text>
+<rect x="30" y="100" width="215" height="230" rx="10" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="137" y="132" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">1. Acumulada</text>
+<text x="137" y="170" font-size="16" text-anchor="middle" fill="#0f172a">Escribir</text>
+<text x="137" y="196" font-size="16" text-anchor="middle" fill="#0f172a">F_Y(y) = P(Y ≤ y)</text>
+<text x="137" y="222" font-size="16" text-anchor="middle" fill="#0f172a">= P(X² ≤ y)</text>
+<rect x="268" y="100" width="215" height="230" rx="10" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="375" y="132" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">2. Despejar</text>
+<text x="375" y="170" font-size="16" text-anchor="middle" fill="#0f172a">Como X está en (0,1)</text>
+<text x="375" y="196" font-size="16" text-anchor="middle" fill="#0f172a">y la función crece,</text>
+<text x="375" y="222" font-size="16" text-anchor="middle" fill="#0f172a">X² ≤ y equivale a</text>
+<text x="375" y="248" font-size="16" text-anchor="middle" fill="#0f172a">X ≤ √y</text>
+<rect x="506" y="100" width="215" height="230" rx="10" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="613" y="132" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">3. Sustituir</text>
+<text x="613" y="170" font-size="16" text-anchor="middle" fill="#0f172a">F_X(t) = t en (0,1)</text>
+<text x="613" y="196" font-size="16" text-anchor="middle" fill="#0f172a">así que</text>
+<text x="613" y="222" font-size="16" text-anchor="middle" fill="#0f172a">F_Y(y) = √y</text>
+<text x="613" y="248" font-size="16" text-anchor="middle" fill="#0f172a">para 0 &lt; y &lt; 1</text>
+<rect x="744" y="100" width="226" height="230" rx="10" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="857" y="132" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">4. Derivar</text>
+<text x="857" y="170" font-size="16" text-anchor="middle" fill="#0f172a">f_Y(y) = F_Y'(y)</text>
+<text x="857" y="196" font-size="16" text-anchor="middle" fill="#0f172a">= 1 / (2√y)</text>
+<text x="857" y="222" font-size="16" text-anchor="middle" fill="#0f172a">para 0 &lt; y &lt; 1</text>
+<line x1="245" y1="215" x2="266" y2="215" stroke="#0f172a" stroke-width="3"/>
+<line x1="483" y1="215" x2="504" y2="215" stroke="#0f172a" stroke-width="3"/>
+<line x1="721" y1="215" x2="742" y2="215" stroke="#0f172a" stroke-width="3"/>
+<rect x="100" y="370" width="800" height="150" rx="10" fill="#ffffff" stroke="#475569" stroke-width="2"/>
+<text x="500" y="405" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Comprobación con 200 000 simulaciones</text>
+<text x="500" y="438" font-size="16" text-anchor="middle" fill="#0f172a">P(Y ≤ 0,25) empírica 0,5004 y teórica 0,5000</text>
+<text x="500" y="466" font-size="16" text-anchor="middle" fill="#0f172a">La densidad crece sin límite cerca de cero: es válida porque su área total es 1.</text>
+<text x="500" y="494" font-size="16" text-anchor="middle" fill="#0f172a">Una densidad no es una probabilidad y puede superar uno.</text>
+</svg>

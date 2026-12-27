@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Varianza de la suma de dos dados según su relación</title>
+<desc>Barras horizontales con la varianza de X más Y para cuatro relaciones entre dos dados honestos: Y igual a X da 35/3, independientes y la relación de repetir o invertir dan 35/6, e Y igual a 7 menos X da cero.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Dos dados honestos, cuatro relaciones, cuatro varianzas de la suma</text>
+<line x1="330" y1="70" x2="330" y2="410" stroke="#334155" stroke-width="2"/>
+<text x="315" y="105" font-size="18" text-anchor="end" fill="#0f172a" font-weight="bold">Y = X</text>
+<text x="315" y="128" font-size="16" text-anchor="end" fill="#475569">Cov = +35/12</text>
+<text x="315" y="195" font-size="18" text-anchor="end" fill="#0f172a" font-weight="bold">Independientes</text>
+<text x="315" y="218" font-size="16" text-anchor="end" fill="#475569">Cov = 0</text>
+<text x="315" y="285" font-size="18" text-anchor="end" fill="#0f172a" font-weight="bold">Repite o invierte</text>
+<text x="315" y="308" font-size="16" text-anchor="end" fill="#475569">Cov = 0</text>
+<text x="315" y="375" font-size="18" text-anchor="end" fill="#0f172a" font-weight="bold">Y = 7 - X</text>
+<text x="315" y="398" font-size="16" text-anchor="end" fill="#475569">Cov = -35/12</text>
+<rect x="330" y="80" width="560" height="56" fill="#fb923c" stroke="#334155" stroke-width="1"/>
+<rect x="330" y="170" width="280" height="56" fill="#7dd3fc" stroke="#334155" stroke-width="1"/>
+<rect x="330" y="260" width="280" height="56" fill="#7dd3fc" stroke="#334155" stroke-width="1"/>
+<rect x="330" y="350" width="6" height="56" fill="#86efac" stroke="#334155" stroke-width="1"/>
+<text x="345" y="115" font-size="19" fill="#0f172a" font-weight="bold">Var(X+Y) = 35/3, unos 11,67</text>
+<text x="345" y="205" font-size="19" fill="#0f172a" font-weight="bold">Var(X+Y) = 35/6, unos 5,83</text>
+<text x="345" y="295" font-size="19" fill="#0f172a" font-weight="bold">Var(X+Y) = 35/6, unos 5,83</text>
+<text x="350" y="385" font-size="19" fill="#0f172a" font-weight="bold">Var(X+Y) = 0: la suma siempre es 7</text>
+<rect x="40" y="440" width="920" height="100" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="500" y="475" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Var(X+Y) = Var(X) + Var(Y) + 2 Cov(X,Y), con Var(X) = Var(Y) = 35/12</text>
+<text x="500" y="508" font-size="17" text-anchor="middle" fill="#0f172a">El promedio de la suma es 7 en los cuatro casos; la dispersión la decide el término cruzado.</text>
+</svg>
