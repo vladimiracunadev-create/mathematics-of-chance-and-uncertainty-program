@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif" role="img">
+<title>Puente detectado con tiempos de entrada y valor low</title>
+<desc>Árbol de búsqueda en profundidad de las seis oficinas con el tiempo de entrada y el valor low de cada vértice; la arista BD es un puente porque low de D es mayor que la entrada de B.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="22" fill="#1f2933" text-anchor="middle" font-weight="bold">Un puente: la rama de D no vuelve a ningún vértice anterior</text>
+<path d="M100,165 Q460,25 820,165" fill="none" stroke="#b91c1c" stroke-width="3" stroke-dasharray="10 7"/>
+<text x="460" y="78" font-size="16" fill="#b91c1c" text-anchor="middle">arista de retroceso C - A</text>
+<line x1="135" y1="200" x2="245" y2="200" stroke="#1f2933" stroke-width="3"/>
+<line x1="315" y1="200" x2="425" y2="200" stroke="#1f2933" stroke-width="3"/>
+<line x1="495" y1="200" x2="605" y2="200" stroke="#1f2933" stroke-width="3"/>
+<line x1="675" y1="200" x2="785" y2="200" stroke="#1f2933" stroke-width="3"/>
+<line x1="280" y1="235" x2="280" y2="385" stroke="#b45309" stroke-width="8"/>
+<text x="310" y="318" font-size="18" fill="#b45309" text-anchor="start" font-weight="bold">puente BD</text>
+<circle cx="100" cy="200" r="35" fill="#ffffff" stroke="#1d4ed8" stroke-width="3"/><text x="100" y="207" font-size="20" fill="#1f2933" text-anchor="middle" font-weight="bold">A</text>
+<circle cx="280" cy="200" r="35" fill="#ffffff" stroke="#1d4ed8" stroke-width="3"/><text x="280" y="207" font-size="20" fill="#1f2933" text-anchor="middle" font-weight="bold">B</text>
+<circle cx="460" cy="200" r="35" fill="#ffffff" stroke="#1d4ed8" stroke-width="3"/><text x="460" y="207" font-size="20" fill="#1f2933" text-anchor="middle" font-weight="bold">E</text>
+<circle cx="640" cy="200" r="35" fill="#ffffff" stroke="#1d4ed8" stroke-width="3"/><text x="640" y="207" font-size="20" fill="#1f2933" text-anchor="middle" font-weight="bold">F</text>
+<circle cx="820" cy="200" r="35" fill="#ffffff" stroke="#1d4ed8" stroke-width="3"/><text x="820" y="207" font-size="20" fill="#1f2933" text-anchor="middle" font-weight="bold">C</text>
+<circle cx="280" cy="420" r="35" fill="#fde68a" stroke="#b45309" stroke-width="4"/><text x="280" y="427" font-size="20" fill="#1f2933" text-anchor="middle" font-weight="bold">D</text>
+<text x="100" y="262" font-size="16" fill="#1f2933" text-anchor="middle">entrada 1</text>
+<text x="100" y="284" font-size="16" fill="#15803d" text-anchor="middle">low 1</text>
+<text x="250" y="300" font-size="16" fill="#1f2933" text-anchor="end">entrada 2</text>
+<text x="250" y="322" font-size="16" fill="#15803d" text-anchor="end">low 1</text>
+<text x="460" y="262" font-size="16" fill="#1f2933" text-anchor="middle">entrada 4</text>
+<text x="460" y="284" font-size="16" fill="#15803d" text-anchor="middle">low 1</text>
+<text x="640" y="262" font-size="16" fill="#1f2933" text-anchor="middle">entrada 5</text>
+<text x="640" y="284" font-size="16" fill="#15803d" text-anchor="middle">low 1</text>
+<text x="820" y="262" font-size="16" fill="#1f2933" text-anchor="middle">entrada 6</text>
+<text x="820" y="284" font-size="16" fill="#15803d" text-anchor="middle">low 1</text>
+<text x="280" y="482" font-size="16" fill="#1f2933" text-anchor="middle">entrada 3, low 3</text>
+<text x="520" y="410" font-size="16" fill="#1f2933" text-anchor="start">Regla: la arista padre-hijo es puente</text>
+<text x="520" y="434" font-size="16" fill="#1f2933" text-anchor="start">si low(hijo) &gt; entrada(padre).</text>
+<text x="520" y="468" font-size="16" fill="#1f2933" text-anchor="start">D: 3 &gt; 2, es puente.</text>
+<text x="520" y="492" font-size="16" fill="#1f2933" text-anchor="start">E: 1 &gt; 2 es falso, no lo es.</text>
+</svg>

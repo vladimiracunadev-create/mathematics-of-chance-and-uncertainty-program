@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Calendario de cinco periodos con dos cursos como máximo</title>
+<desc>Cinco columnas, una por periodo, con los nueve cursos de la academia ficticia repartidos de modo que ningún curso aparece antes que sus requisitos y nunca hay más de dos por periodo. Los cursos de la ruta crítica van en verde.</desc>
+<rect x="0" y="0" width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#1f2933" font-weight="bold">Nueve cursos, dos por periodo, cinco periodos</text>
+<rect x="40" y="70" width="920" height="450" rx="10" fill="#ffffff" stroke="#9aa5b1" stroke-width="2"/>
+<text x="150" y="112" font-size="18" text-anchor="middle" fill="#1f2933" font-weight="bold">Periodo 1</text>
+<text x="330" y="112" font-size="18" text-anchor="middle" fill="#1f2933" font-weight="bold">Periodo 2</text>
+<text x="510" y="112" font-size="18" text-anchor="middle" fill="#1f2933" font-weight="bold">Periodo 3</text>
+<text x="690" y="112" font-size="18" text-anchor="middle" fill="#1f2933" font-weight="bold">Periodo 4</text>
+<text x="870" y="112" font-size="18" text-anchor="middle" fill="#1f2933" font-weight="bold">Periodo 5</text>
+<rect x="70" y="140" width="160" height="60" rx="8" fill="#e3f4ea" stroke="#2e7d4f" stroke-width="3"/>
+<rect x="70" y="220" width="160" height="60" rx="8" fill="#e3f4ea" stroke="#2e7d4f" stroke-width="3"/>
+<rect x="250" y="140" width="160" height="60" rx="8" fill="#e3f4ea" stroke="#2e7d4f" stroke-width="3"/>
+<rect x="250" y="220" width="160" height="60" rx="8" fill="#e3f4ea" stroke="#2e7d4f" stroke-width="3"/>
+<rect x="430" y="140" width="160" height="60" rx="8" fill="#e3f4ea" stroke="#2e7d4f" stroke-width="3"/>
+<rect x="430" y="220" width="160" height="60" rx="8" fill="#dbe9ff" stroke="#1f6feb" stroke-width="3"/>
+<rect x="610" y="140" width="160" height="60" rx="8" fill="#e3f4ea" stroke="#2e7d4f" stroke-width="3"/>
+<rect x="610" y="220" width="160" height="60" rx="8" fill="#dbe9ff" stroke="#1f6feb" stroke-width="3"/>
+<rect x="790" y="140" width="160" height="60" rx="8" fill="#e3f4ea" stroke="#2e7d4f" stroke-width="3"/>
+<text x="150" y="177" font-size="18" text-anchor="middle" fill="#1f2933" font-weight="bold">Aritmética</text>
+<text x="150" y="257" font-size="18" text-anchor="middle" fill="#1f2933" font-weight="bold">Lógica</text>
+<text x="330" y="177" font-size="18" text-anchor="middle" fill="#1f2933" font-weight="bold">Álgebra</text>
+<text x="330" y="257" font-size="18" text-anchor="middle" fill="#1f2933" font-weight="bold">Conjuntos</text>
+<text x="510" y="177" font-size="18" text-anchor="middle" fill="#1f2933" font-weight="bold">Conteo</text>
+<text x="510" y="257" font-size="18" text-anchor="middle" fill="#1f2933" font-weight="bold">Programación</text>
+<text x="690" y="177" font-size="18" text-anchor="middle" fill="#1f2933" font-weight="bold">Probabilidad</text>
+<text x="690" y="257" font-size="18" text-anchor="middle" fill="#1f2933" font-weight="bold">Grafos</text>
+<text x="870" y="177" font-size="18" text-anchor="middle" fill="#1f2933" font-weight="bold">Estadística</text>
+<rect x="100" y="330" width="28" height="22" fill="#e3f4ea" stroke="#2e7d4f" stroke-width="3"/>
+<text x="140" y="348" font-size="16" text-anchor="start" fill="#1f2933">En alguna ruta crítica (Aritmética o Lógica, hasta Estadística)</text>
+<rect x="100" y="370" width="28" height="22" fill="#dbe9ff" stroke="#1f6feb" stroke-width="3"/>
+<text x="140" y="388" font-size="16" text-anchor="start" fill="#1f2933">Cursos con holgura: Programación y Grafos</text>
+<text x="500" y="430" font-size="16" text-anchor="middle" fill="#1f2933">Cota por ruta crítica: 5 periodos.</text>
+<text x="500" y="456" font-size="16" text-anchor="middle" fill="#1f2933">Cota por carga: 9 cursos entre 2 por periodo, redondeado hacia arriba: 5.</text>
+<text x="500" y="490" font-size="16" text-anchor="middle" fill="#2e7d4f" font-weight="bold">Las dos cotas coinciden y el calendario las alcanza</text>
+</svg>

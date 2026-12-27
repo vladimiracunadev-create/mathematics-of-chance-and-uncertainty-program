@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Kosaraju: orden de salida y segundo recorrido</title>
+<desc>Primera fila: los ocho vértices en el orden en que terminan en el primer recorrido, D, F, E, C, B, A, H, G. Segunda fila: el orden de lectura inverso y las tres componentes que recoge el segundo recorrido sobre el grafo invertido.</desc>
+<rect x="0" y="0" width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#1f2933" font-weight="bold">Dos recorridos, tres componentes</text>
+<rect x="40" y="80" width="920" height="200" rx="10" fill="#ffffff" stroke="#9aa5b1" stroke-width="2"/>
+<text x="500" y="112" font-size="18" text-anchor="middle" fill="#1f2933" font-weight="bold">Paso 1: orden en que terminan los vértices (de izquierda a derecha)</text>
+<rect x="70" y="140" width="90" height="70" rx="8" fill="#dbe9ff" stroke="#1f6feb" stroke-width="3"/>
+<rect x="170" y="140" width="90" height="70" rx="8" fill="#dbe9ff" stroke="#1f6feb" stroke-width="3"/>
+<rect x="270" y="140" width="90" height="70" rx="8" fill="#dbe9ff" stroke="#1f6feb" stroke-width="3"/>
+<rect x="370" y="140" width="90" height="70" rx="8" fill="#dbe9ff" stroke="#1f6feb" stroke-width="3"/>
+<rect x="470" y="140" width="90" height="70" rx="8" fill="#dbe9ff" stroke="#1f6feb" stroke-width="3"/>
+<rect x="570" y="140" width="90" height="70" rx="8" fill="#dbe9ff" stroke="#1f6feb" stroke-width="3"/>
+<rect x="670" y="140" width="90" height="70" rx="8" fill="#fff4d6" stroke="#b7791f" stroke-width="3"/>
+<rect x="770" y="140" width="90" height="70" rx="8" fill="#fff4d6" stroke="#b7791f" stroke-width="3"/>
+<text x="115" y="184" font-size="24" text-anchor="middle" fill="#1f2933" font-weight="bold">D</text>
+<text x="215" y="184" font-size="24" text-anchor="middle" fill="#1f2933" font-weight="bold">F</text>
+<text x="315" y="184" font-size="24" text-anchor="middle" fill="#1f2933" font-weight="bold">E</text>
+<text x="415" y="184" font-size="24" text-anchor="middle" fill="#1f2933" font-weight="bold">C</text>
+<text x="515" y="184" font-size="24" text-anchor="middle" fill="#1f2933" font-weight="bold">B</text>
+<text x="615" y="184" font-size="24" text-anchor="middle" fill="#1f2933" font-weight="bold">A</text>
+<text x="715" y="184" font-size="24" text-anchor="middle" fill="#1f2933" font-weight="bold">H</text>
+<text x="815" y="184" font-size="24" text-anchor="middle" fill="#1f2933" font-weight="bold">G</text>
+<text x="115" y="238" font-size="16" text-anchor="middle" fill="#1f2933">1.º</text>
+<text x="815" y="238" font-size="16" text-anchor="middle" fill="#1f2933">8.º</text>
+<text x="890" y="184" font-size="16" text-anchor="start" fill="#b42318">último</text>
+<rect x="40" y="310" width="920" height="220" rx="10" fill="#ffffff" stroke="#9aa5b1" stroke-width="2"/>
+<text x="500" y="342" font-size="18" text-anchor="middle" fill="#1f2933" font-weight="bold">Paso 2: se lee al revés y se recorre el grafo con flechas invertidas</text>
+<rect x="70" y="370" width="190" height="70" rx="8" fill="#fff4d6" stroke="#b7791f" stroke-width="3"/>
+<rect x="290" y="370" width="270" height="70" rx="8" fill="#dbe9ff" stroke="#1f6feb" stroke-width="3"/>
+<rect x="590" y="370" width="270" height="70" rx="8" fill="#e3f4ea" stroke="#2e7d4f" stroke-width="3"/>
+<text x="165" y="414" font-size="20" text-anchor="middle" fill="#1f2933" font-weight="bold">G → {G, H}</text>
+<text x="425" y="414" font-size="20" text-anchor="middle" fill="#1f2933" font-weight="bold">A → {A, B, C}</text>
+<text x="725" y="414" font-size="20" text-anchor="middle" fill="#1f2933" font-weight="bold">E → {D, E, F}</text>
+<text x="165" y="476" font-size="16" text-anchor="middle" fill="#1f2933">componente GH</text>
+<text x="425" y="476" font-size="16" text-anchor="middle" fill="#1f2933">componente ABC</text>
+<text x="725" y="476" font-size="16" text-anchor="middle" fill="#1f2933">componente DEF</text>
+<text x="500" y="512" font-size="16" text-anchor="middle" fill="#1f2933">Cada vértice ya asignado se ignora: el recorrido no se escapa de su componente</text>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif" role="img">
+<title>Borrar y contraer una arista para contar coloreos del triángulo</title>
+<desc>El triángulo con k colores se cuenta como el camino de tres vértices menos la arista con sus extremos fundidos: k(k-1)(k-2) = k(k-1)^2 - k(k-1).</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="22" text-anchor="middle" fill="#1f2937" font-weight="bold">Contar coloreos con k colores: borrar y contraer una arista</text>
+<text x="170" y="110" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="bold">G: triángulo</text>
+<text x="500" y="110" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="bold">G - e: camino</text>
+<text x="830" y="110" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="bold">G / e: una arista</text>
+<line x1="170" y1="190" x2="100" y2="330" stroke="#1f2937" stroke-width="3"/>
+<line x1="170" y1="190" x2="240" y2="330" stroke="#1f2937" stroke-width="3"/>
+<line x1="100" y1="330" x2="240" y2="330" stroke="#b91c1c" stroke-width="5"/>
+<circle cx="170" cy="190" r="24" fill="#dbeafe" stroke="#1f2937" stroke-width="2"/>
+<text x="170" y="196" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="bold">a</text>
+<circle cx="100" cy="330" r="24" fill="#fde68a" stroke="#1f2937" stroke-width="2"/>
+<text x="100" y="336" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="bold">b</text>
+<circle cx="240" cy="330" r="24" fill="#fde68a" stroke="#1f2937" stroke-width="2"/>
+<text x="240" y="336" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="bold">c</text>
+<text x="170" y="375" font-size="16" text-anchor="middle" fill="#b91c1c" font-weight="bold">e = bc</text>
+<text x="335" y="280" font-size="44" text-anchor="middle" fill="#1f2937" font-weight="bold">=</text>
+<line x1="500" y1="190" x2="430" y2="330" stroke="#1f2937" stroke-width="3"/>
+<line x1="500" y1="190" x2="570" y2="330" stroke="#1f2937" stroke-width="3"/>
+<circle cx="500" cy="190" r="24" fill="#dbeafe" stroke="#1f2937" stroke-width="2"/>
+<text x="500" y="196" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="bold">a</text>
+<circle cx="430" cy="330" r="24" fill="#fde68a" stroke="#1f2937" stroke-width="2"/>
+<text x="430" y="336" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="bold">b</text>
+<circle cx="570" cy="330" r="24" fill="#fde68a" stroke="#1f2937" stroke-width="2"/>
+<text x="570" y="336" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="bold">c</text>
+<text x="500" y="375" font-size="16" text-anchor="middle" fill="#1f2937">b y c pueden coincidir</text>
+<text x="665" y="280" font-size="44" text-anchor="middle" fill="#1f2937" font-weight="bold">-</text>
+<line x1="830" y1="214" x2="830" y2="306" stroke="#1f2937" stroke-width="3"/>
+<circle cx="830" cy="190" r="24" fill="#dbeafe" stroke="#1f2937" stroke-width="2"/>
+<text x="830" y="196" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="bold">a</text>
+<circle cx="830" cy="330" r="26" fill="#fde68a" stroke="#1f2937" stroke-width="2"/>
+<text x="830" y="336" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="bold">bc</text>
+<text x="830" y="375" font-size="16" text-anchor="middle" fill="#1f2937">b y c fundidos en uno</text>
+<text x="170" y="430" font-size="18" text-anchor="middle" fill="#1f2937">k(k-1)(k-2)</text>
+<text x="500" y="430" font-size="18" text-anchor="middle" fill="#1f2937">k(k-1)(k-1)</text>
+<text x="830" y="430" font-size="18" text-anchor="middle" fill="#1f2937">k(k-1)</text>
+<text x="500" y="490" font-size="18" text-anchor="middle" fill="#1f2937">Coloreos del triángulo = coloreos del camino - coloreos donde b y c coinciden</text>
+<text x="500" y="520" font-size="18" text-anchor="middle" fill="#1f2937">k(k-1)(k-1) - k(k-1) = k(k-1)(k-2), que con k = 3 vale 6</text>
+</svg>

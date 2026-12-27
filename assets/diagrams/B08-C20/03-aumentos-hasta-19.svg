@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cuatro aumentos hasta el flujo 19</title>
+<desc>Una barra horizontal dividida en cuatro tramos de 4, 6, 4 y 5 unidades, uno por cada camino de aumento de la red de la escuela, comparada con la capacidad 19 del corte formado por los arcos s-a y b-d.</desc>
+<rect x="0" y="0" width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#1f2933" font-weight="bold">El flujo crece por aumentos y se detiene en el corte</text>
+<rect x="40" y="80" width="920" height="440" rx="10" fill="#ffffff" stroke="#9aa5b1" stroke-width="2"/>
+<rect x="120" y="190" width="160" height="80" fill="#dbe9ff" stroke="#1f6feb" stroke-width="3"/>
+<rect x="280" y="190" width="240" height="80" fill="#e3f4ea" stroke="#2e7d4f" stroke-width="3"/>
+<rect x="520" y="190" width="160" height="80" fill="#fff4d6" stroke="#b7791f" stroke-width="3"/>
+<rect x="680" y="190" width="200" height="80" fill="#fdecea" stroke="#b42318" stroke-width="3"/>
+<text x="200" y="238" font-size="22" text-anchor="middle" fill="#1f2933" font-weight="bold">4</text>
+<text x="400" y="238" font-size="22" text-anchor="middle" fill="#1f2933" font-weight="bold">6</text>
+<text x="600" y="238" font-size="22" text-anchor="middle" fill="#1f2933" font-weight="bold">4</text>
+<text x="780" y="238" font-size="22" text-anchor="middle" fill="#1f2933" font-weight="bold">5</text>
+<text x="200" y="165" font-size="16" text-anchor="middle" fill="#1f2933">s-a-c-t</text>
+<text x="400" y="165" font-size="16" text-anchor="middle" fill="#1f2933">s-a-d-t</text>
+<text x="600" y="165" font-size="16" text-anchor="middle" fill="#1f2933">s-b-d-t</text>
+<text x="780" y="165" font-size="16" text-anchor="middle" fill="#1f2933">s-b-d-c-t</text>
+<text x="200" y="300" font-size="16" text-anchor="middle" fill="#1f2933">total 4</text>
+<text x="400" y="300" font-size="16" text-anchor="middle" fill="#1f2933">total 10</text>
+<text x="600" y="300" font-size="16" text-anchor="middle" fill="#1f2933">total 14</text>
+<text x="780" y="300" font-size="16" text-anchor="middle" fill="#1f2933">total 19</text>
+<line x1="120" y1="340" x2="880" y2="340" stroke="#b42318" stroke-width="4"/>
+<line x1="120" y1="326" x2="120" y2="354" stroke="#b42318" stroke-width="4"/>
+<line x1="880" y1="326" x2="880" y2="354" stroke="#b42318" stroke-width="4"/>
+<text x="500" y="384" font-size="18" text-anchor="middle" fill="#b42318" font-weight="bold">Capacidad del corte: s-a (10) + b-d (9) = 19</text>
+<text x="500" y="430" font-size="16" text-anchor="middle" fill="#1f2933">Tras el cuarto aumento ya no hay camino de s a t en la red residual</text>
+<text x="500" y="460" font-size="16" text-anchor="middle" fill="#1f2933">Los vértices alcanzables desde s son s y b: ese es el conjunto S del corte</text>
+<text x="500" y="494" font-size="16" text-anchor="middle" fill="#2e7d4f" font-weight="bold">Flujo 19 y corte 19: certificado de optimalidad</text>
+</svg>

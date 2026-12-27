@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif" role="img">
+<title>Kruskal en una tabla</title>
+<desc>Las siete zanjas de la escuela ordenadas por coste; cada fila indica los grupos de edificios tras examinarla y si se acepta o se descarta; el total acumulado llega a 17 con cuatro zanjas aceptadas.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="22" fill="#1f2933" text-anchor="middle" font-weight="bold">Kruskal: examinar por coste y descartar lo que cierra un ciclo</text>
+<text x="100" y="100" font-size="17" fill="#1f2933" text-anchor="middle" font-weight="bold">Zanja</text>
+<text x="190" y="100" font-size="17" fill="#1f2933" text-anchor="middle" font-weight="bold">Coste</text>
+<text x="300" y="100" font-size="17" fill="#1f2933" text-anchor="start" font-weight="bold">Grupos tras examinarla</text>
+<text x="660" y="100" font-size="17" fill="#1f2933" text-anchor="start" font-weight="bold">Decisión</text>
+<text x="900" y="100" font-size="17" fill="#1f2933" text-anchor="middle" font-weight="bold">Total</text>
+<rect x="40" y="115" width="920" height="52" fill="#fde68a" stroke="#b45309" stroke-width="2"/>
+<text x="100" y="148" font-size="19" fill="#1f2933" text-anchor="middle" font-weight="bold">BC</text>
+<text x="190" y="148" font-size="19" fill="#1f2933" text-anchor="middle">2</text>
+<text x="300" y="148" font-size="18" fill="#1f2933" text-anchor="start">{B,C}  {A}  {D}  {E}</text>
+<text x="660" y="148" font-size="18" fill="#1f2933" text-anchor="start">acepta</text>
+<text x="900" y="148" font-size="19" fill="#1f2933" text-anchor="middle">2</text>
+<rect x="40" y="167" width="920" height="52" fill="#fde68a" stroke="#b45309" stroke-width="2"/>
+<text x="100" y="200" font-size="19" fill="#1f2933" text-anchor="middle" font-weight="bold">AB</text>
+<text x="190" y="200" font-size="19" fill="#1f2933" text-anchor="middle">3</text>
+<text x="300" y="200" font-size="18" fill="#1f2933" text-anchor="start">{A,B,C}  {D}  {E}</text>
+<text x="660" y="200" font-size="18" fill="#1f2933" text-anchor="start">acepta</text>
+<text x="900" y="200" font-size="19" fill="#1f2933" text-anchor="middle">5</text>
+<rect x="40" y="219" width="920" height="52" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+<text x="100" y="252" font-size="19" fill="#1f2933" text-anchor="middle" font-weight="bold">AC</text>
+<text x="190" y="252" font-size="19" fill="#1f2933" text-anchor="middle">4</text>
+<text x="300" y="252" font-size="18" fill="#1f2933" text-anchor="start">{A,B,C}  {D}  {E}</text>
+<text x="660" y="252" font-size="18" fill="#1f2933" text-anchor="start">descarta: ya unidos</text>
+<text x="900" y="252" font-size="19" fill="#1f2933" text-anchor="middle">5</text>
+<rect x="40" y="271" width="920" height="52" fill="#fde68a" stroke="#b45309" stroke-width="2"/>
+<text x="100" y="304" font-size="19" fill="#1f2933" text-anchor="middle" font-weight="bold">BD</text>
+<text x="190" y="304" font-size="19" fill="#1f2933" text-anchor="middle">5</text>
+<text x="300" y="304" font-size="18" fill="#1f2933" text-anchor="start">{A,B,C,D}  {E}</text>
+<text x="660" y="304" font-size="18" fill="#1f2933" text-anchor="start">acepta</text>
+<text x="900" y="304" font-size="19" fill="#1f2933" text-anchor="middle">10</text>
+<rect x="40" y="323" width="920" height="52" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+<text x="100" y="356" font-size="19" fill="#1f2933" text-anchor="middle" font-weight="bold">CD</text>
+<text x="190" y="356" font-size="19" fill="#1f2933" text-anchor="middle">6</text>
+<text x="300" y="356" font-size="18" fill="#1f2933" text-anchor="start">{A,B,C,D}  {E}</text>
+<text x="660" y="356" font-size="18" fill="#1f2933" text-anchor="start">descarta: ya unidos</text>
+<text x="900" y="356" font-size="19" fill="#1f2933" text-anchor="middle">10</text>
+<rect x="40" y="375" width="920" height="52" fill="#fde68a" stroke="#b45309" stroke-width="2"/>
+<text x="100" y="408" font-size="19" fill="#1f2933" text-anchor="middle" font-weight="bold">CE</text>
+<text x="190" y="408" font-size="19" fill="#1f2933" text-anchor="middle">7</text>
+<text x="300" y="408" font-size="18" fill="#1f2933" text-anchor="start">{A,B,C,D,E}</text>
+<text x="660" y="408" font-size="18" fill="#1f2933" text-anchor="start">acepta</text>
+<text x="900" y="408" font-size="19" fill="#1f2933" text-anchor="middle">17</text>
+<rect x="40" y="427" width="920" height="52" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="100" y="460" font-size="19" fill="#1f2933" text-anchor="middle" font-weight="bold">DE</text>
+<text x="190" y="460" font-size="19" fill="#1f2933" text-anchor="middle">8</text>
+<text x="300" y="460" font-size="18" fill="#1f2933" text-anchor="start">un solo grupo</text>
+<text x="660" y="460" font-size="18" fill="#1f2933" text-anchor="start">no se examina</text>
+<text x="900" y="460" font-size="19" fill="#1f2933" text-anchor="middle">17</text>
+<text x="500" y="520" font-size="17" fill="#1f2933" text-anchor="middle">Con 4 zanjas aceptadas (n - 1) el árbol está completo y Kruskal se detiene.</text>
+</svg>
