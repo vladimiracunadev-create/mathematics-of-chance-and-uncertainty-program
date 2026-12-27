@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Factor de corrección de población finita según el tamaño de la muestra</title>
+<desc>El factor (N menos n) sobre (N menos 1) multiplica la varianza binomial. Para una población de 20 baja en línea recta desde 1 hasta 0 cuando la muestra llega a 20. Para una población de 100 baja solo hasta 0,808, y para una de 1000 hasta 0,981. Con n igual a 5 los valores son 0,7895, 0,9596 y 0,9960.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Cuánto reduce la varianza no devolver</text>
+<line x1="90" y1="460" x2="910" y2="460" stroke="#334155" stroke-width="2"/>
+<line x1="90" y1="100" x2="90" y2="460" stroke="#334155" stroke-width="2"/>
+<text x="80" y="126" font-size="16" text-anchor="end" fill="#0f172a">1</text>
+<text x="80" y="296" font-size="16" text-anchor="end" fill="#0f172a">0,5</text>
+<text x="80" y="466" font-size="16" text-anchor="end" fill="#0f172a">0</text>
+<line x1="90" y1="290" x2="910" y2="290" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="6 6"/>
+<line x1="110" y1="120" x2="870" y2="460" stroke="#ea580c" stroke-width="4"/>
+<line x1="110" y1="120" x2="870" y2="185.3" stroke="#2563eb" stroke-width="4"/>
+<line x1="110" y1="120" x2="870" y2="126.5" stroke="#16a34a" stroke-width="4"/>
+<line x1="270" y1="100" x2="270" y2="460" stroke="#94a3b8" stroke-width="2" stroke-dasharray="4 6"/>
+<circle cx="270" cy="191.6" r="8" fill="#ea580c"/>
+<circle cx="270" cy="133.7" r="8" fill="#2563eb"/>
+<circle cx="270" cy="121.4" r="8" fill="#16a34a"/>
+<text x="110" y="488" font-size="16" text-anchor="middle" fill="#0f172a">1</text>
+<text x="270" y="488" font-size="16" text-anchor="middle" fill="#0f172a">5</text>
+<text x="470" y="488" font-size="16" text-anchor="middle" fill="#0f172a">10</text>
+<text x="670" y="488" font-size="16" text-anchor="middle" fill="#0f172a">15</text>
+<text x="870" y="488" font-size="16" text-anchor="middle" fill="#0f172a">20</text>
+<text x="500" y="525" font-size="16" text-anchor="middle" fill="#475569">tamaño de la muestra n</text>
+<text x="120" y="300" font-size="16" fill="#c2410c">N = 20: 0,7895 con n = 5</text>
+<text x="290" y="160" font-size="16" fill="#1d4ed8">N = 100: 0,9596</text>
+<text x="290" y="110" font-size="16" fill="#15803d">N = 1000: 0,9960</text>
+<text x="780" y="440" font-size="16" text-anchor="end" fill="#c2410c">N = 20, n = 20: factor 0</text>
+<text x="870" y="172" font-size="16" text-anchor="end" fill="#1d4ed8">0,808 en n = 20</text>
+<text x="870" y="144" font-size="16" text-anchor="end" fill="#15803d">0,981 en n = 20</text>
+</svg>

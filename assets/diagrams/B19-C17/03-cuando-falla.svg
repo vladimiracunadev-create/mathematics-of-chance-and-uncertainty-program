@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cuando la probabilidad no es pequeña la Poisson no sirve</title>
+<desc>Probabilidades de k de 0 a 20 para la binomial de 20 intentos con p igual a 0,5 (azul), con un pico de 0,1762 en k=10, y para la Poisson de media 10 (naranja), con un pico bajo de 0,1251 en k=9 y 10 y colas más pesadas. Las varianzas son 5 y 10 y la distancia de variación total es 0,1665.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Con p = 0,5 la Poisson es demasiado ancha</text>
+<line x1="90" y1="460" x2="910" y2="460" stroke="#334155" stroke-width="2"/>
+<line x1="90" y1="120" x2="90" y2="460" stroke="#334155" stroke-width="2"/>
+<text x="80" y="466" font-size="16" text-anchor="end" fill="#0f172a">0</text>
+<text x="80" y="300" font-size="16" text-anchor="end" fill="#0f172a">0,1</text>
+<text x="80" y="140" font-size="16" text-anchor="end" fill="#0f172a">0,2</text>
+<line x1="90" y1="300" x2="910" y2="300" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="6 6"/>
+<line x1="90" y1="140" x2="910" y2="140" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="6 6"/>
+<polyline points="110,460 148,460 186,459.7 224,458.2 262,452.6 300,436.3 338,400.8 376,341.8 414,267.8 452,203.7 490,178.1 528,203.7 566,267.8 604,341.8 642,400.8 680,436.3 718,452.6 756,458.2 794,459.7 832,460 870,460" fill="none" stroke="#2563eb" stroke-width="4"/>
+<polyline points="110,460 148,459.2 186,456.3 224,447.8 262,429.8 300,399.5 338,359 376,315.8 414,279.8 452,259.8 490,259.8 528,278.1 566,308.3 604,343.4 642,376.6 680,404.5 718,425.3 756,439.5 794,448.6 832,454.1 870,457" fill="none" stroke="#ea580c" stroke-width="4"/>
+<text x="110" y="488" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<text x="262" y="488" font-size="16" text-anchor="middle" fill="#0f172a">4</text>
+<text x="414" y="488" font-size="16" text-anchor="middle" fill="#0f172a">8</text>
+<text x="566" y="488" font-size="16" text-anchor="middle" fill="#0f172a">12</text>
+<text x="718" y="488" font-size="16" text-anchor="middle" fill="#0f172a">16</text>
+<text x="870" y="488" font-size="16" text-anchor="middle" fill="#0f172a">20</text>
+<text x="500" y="525" font-size="16" text-anchor="middle" fill="#475569">número k de éxitos</text>
+<rect x="660" y="130" width="22" height="6" fill="#2563eb"/>
+<text x="692" y="138" font-size="16" fill="#0f172a">binomial (20; 0,5), varianza 5</text>
+<rect x="660" y="160" width="22" height="6" fill="#ea580c"/>
+<text x="692" y="168" font-size="16" fill="#0f172a">Poisson de media 10, varianza 10</text>
+<text x="660" y="204" font-size="16" fill="#475569">distancia total: 0,1665</text>
+<text x="660" y="228" font-size="16" fill="#475569">pico binomial: 0,1762</text>
+<text x="660" y="252" font-size="16" fill="#475569">pico Poisson: 0,1251</text>
+</svg>

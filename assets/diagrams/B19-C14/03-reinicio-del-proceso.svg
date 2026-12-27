@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>El proceso se reinicia después de cada fallo</title>
+<desc>Esquema de una secuencia de intentos. Los primeros cuatro intentos fallidos aparecen en gris. A partir del quinto, la espera restante es otra geométrica con el mismo parámetro, igual que una espera nueva que empezara en cero.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Tras cuatro fallos, la espera vuelve a empezar</text>
+<text x="500" y="100" font-size="18" text-anchor="middle" fill="#475569">Historia real de la espera</text>
+<rect x="60" y="120" width="100" height="70" fill="#e2e8f0" stroke="#64748b" stroke-width="2"/>
+<rect x="170" y="120" width="100" height="70" fill="#e2e8f0" stroke="#64748b" stroke-width="2"/>
+<rect x="280" y="120" width="100" height="70" fill="#e2e8f0" stroke="#64748b" stroke-width="2"/>
+<rect x="390" y="120" width="100" height="70" fill="#e2e8f0" stroke="#64748b" stroke-width="2"/>
+<rect x="500" y="120" width="100" height="70" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<rect x="610" y="120" width="100" height="70" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<rect x="720" y="120" width="100" height="70" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<rect x="830" y="120" width="110" height="70" fill="#bbf7d0" stroke="#16a34a" stroke-width="2"/>
+<text x="110" y="162" font-size="18" text-anchor="middle" fill="#0f172a">fallo 1</text>
+<text x="220" y="162" font-size="18" text-anchor="middle" fill="#0f172a">fallo 2</text>
+<text x="330" y="162" font-size="18" text-anchor="middle" fill="#0f172a">fallo 3</text>
+<text x="440" y="162" font-size="18" text-anchor="middle" fill="#0f172a">fallo 4</text>
+<text x="550" y="162" font-size="18" text-anchor="middle" fill="#0f172a">fallo 5</text>
+<text x="660" y="162" font-size="18" text-anchor="middle" fill="#0f172a">fallo 6</text>
+<text x="770" y="162" font-size="18" text-anchor="middle" fill="#0f172a">fallo 7</text>
+<text x="885" y="162" font-size="18" text-anchor="middle" fill="#0f172a">éxito</text>
+<line x1="60" y1="215" x2="490" y2="215" stroke="#64748b" stroke-width="3"/>
+<text x="275" y="245" font-size="18" text-anchor="middle" fill="#334155">pasado: 4 intentos ya gastados</text>
+<line x1="500" y1="215" x2="940" y2="215" stroke="#2563eb" stroke-width="3"/>
+<text x="720" y="245" font-size="18" text-anchor="middle" fill="#1d4ed8">espera restante: 4 pasos más</text>
+<text x="500" y="320" font-size="18" text-anchor="middle" fill="#475569">Espera nueva, comenzada desde cero</text>
+<rect x="500" y="340" width="100" height="70" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<rect x="610" y="340" width="100" height="70" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<rect x="720" y="340" width="100" height="70" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<rect x="830" y="340" width="110" height="70" fill="#bbf7d0" stroke="#16a34a" stroke-width="2"/>
+<text x="550" y="382" font-size="18" text-anchor="middle" fill="#0f172a">fallo 1</text>
+<text x="660" y="382" font-size="18" text-anchor="middle" fill="#0f172a">fallo 2</text>
+<text x="770" y="382" font-size="18" text-anchor="middle" fill="#0f172a">fallo 3</text>
+<text x="885" y="382" font-size="18" text-anchor="middle" fill="#0f172a">éxito</text>
+<text x="500" y="480" font-size="20" text-anchor="middle" font-weight="bold" fill="#0f172a">Ambas esperas siguen la misma ley: Geom(p)</text>
+<text x="500" y="515" font-size="18" text-anchor="middle" fill="#475569">Los intentos son independientes, así que el pasado no deja huella</text>
+</svg>

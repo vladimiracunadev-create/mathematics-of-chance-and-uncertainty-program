@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Probabilidad de seguir esperando: P(T mayor que k) con p = 1/6</title>
+<desc>Curva decreciente de la probabilidad de que los primeros k intentos fallen. Cruza 0,5 entre k igual a 3 y k igual a 4, de modo que la mediana es 4. Baja de 0,1 en k igual a 13.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Cuánto dura la espera: P(T &gt; k) = (5/6)^k</text>
+<line x1="100" y1="470" x2="900" y2="470" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="90" x2="100" y2="470" stroke="#334155" stroke-width="2"/>
+<polyline points="100,90.0 138,153.3 176,206.1 214,250.1 252,286.7 290,317.3 328,342.7 366,363.9 404,381.6 442,396.4 480,408.6 518,418.9 556,427.4 594,434.5 632,440.4 670,445.3 708,449.4 746,452.9 784,455.7 822,458.1 860,460.1" fill="none" stroke="#2563eb" stroke-width="3"/>
+<circle cx="100" cy="90.0" r="5" fill="#2563eb"/>
+<circle cx="138" cy="153.3" r="5" fill="#2563eb"/>
+<circle cx="176" cy="206.1" r="5" fill="#2563eb"/>
+<circle cx="214" cy="250.1" r="5" fill="#2563eb"/>
+<circle cx="252" cy="286.7" r="5" fill="#2563eb"/>
+<circle cx="290" cy="317.3" r="5" fill="#2563eb"/>
+<circle cx="328" cy="342.7" r="5" fill="#2563eb"/>
+<circle cx="366" cy="363.9" r="5" fill="#2563eb"/>
+<circle cx="404" cy="381.6" r="5" fill="#2563eb"/>
+<circle cx="442" cy="396.4" r="5" fill="#2563eb"/>
+<circle cx="480" cy="408.6" r="5" fill="#2563eb"/>
+<circle cx="518" cy="418.9" r="5" fill="#2563eb"/>
+<circle cx="556" cy="427.4" r="5" fill="#2563eb"/>
+<circle cx="594" cy="434.5" r="5" fill="#2563eb"/>
+<circle cx="632" cy="440.4" r="5" fill="#2563eb"/>
+<circle cx="670" cy="445.3" r="5" fill="#2563eb"/>
+<circle cx="708" cy="449.4" r="5" fill="#2563eb"/>
+<circle cx="746" cy="452.9" r="5" fill="#2563eb"/>
+<circle cx="784" cy="455.7" r="5" fill="#2563eb"/>
+<circle cx="822" cy="458.1" r="5" fill="#2563eb"/>
+<circle cx="860" cy="460.1" r="5" fill="#2563eb"/>
+<text x="100" y="496" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<text x="290" y="496" font-size="16" text-anchor="middle" fill="#0f172a">5</text>
+<text x="480" y="496" font-size="16" text-anchor="middle" fill="#0f172a">10</text>
+<text x="670" y="496" font-size="16" text-anchor="middle" fill="#0f172a">15</text>
+<text x="860" y="496" font-size="16" text-anchor="middle" fill="#0f172a">20</text>
+<line x1="100" y1="280.0" x2="900" y2="280.0" stroke="#dc2626" stroke-width="1" stroke-dasharray="6 6"/>
+<text x="880" y="272.0" font-size="16" text-anchor="end" fill="#dc2626">0,5: mediana en k = 4 (0,518 acumulado)</text>
+<line x1="100" y1="432.0" x2="900" y2="432.0" stroke="#16a34a" stroke-width="1" stroke-dasharray="6 6"/>
+<text x="110" y="458" font-size="16" fill="#16a34a">0,1: se pasa en k = 13 (acumulado 0,9065)</text>
+<text x="90" y="95" font-size="16" text-anchor="end" fill="#0f172a">1</text><text x="90" y="475" font-size="16" text-anchor="end" fill="#0f172a">0</text>
+<text x="500" y="530" font-size="16" text-anchor="middle" fill="#475569">k = intentos ya fallidos</text>
+</svg>

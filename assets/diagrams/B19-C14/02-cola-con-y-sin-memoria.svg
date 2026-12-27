@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cola de la geométrica frente a la de una urna sin reposición</title>
+<desc>Tres curvas de probabilidad de seguir esperando después de n intentos más. La curva gris es la cola de la geométrica con p=1/6 desde el inicio. Los círculos azules, la cola dado que ya hubo 4 fallos, coinciden con la gris. La curva naranja, una urna de seis bolas con una roja, cae a cero en cuatro pasos tras dos extracciones fallidas.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Probabilidad de seguir esperando n pasos más</text>
+<line x1="90" y1="460" x2="910" y2="460" stroke="#334155" stroke-width="2"/>
+<line x1="90" y1="100" x2="90" y2="460" stroke="#334155" stroke-width="2"/>
+<text x="80" y="126" font-size="16" text-anchor="end" fill="#0f172a">1</text>
+<text x="80" y="466" font-size="16" text-anchor="end" fill="#0f172a">0</text>
+<text x="80" y="296" font-size="16" text-anchor="end" fill="#0f172a">0,5</text>
+<line x1="90" y1="290" x2="910" y2="290" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="6 6"/>
+<polyline points="110,120 170,176.7 230,223.9 290,263.2 350,296 410,323.4 470,346.1 530,365.1 590,380.9 650,394.1 710,405.1 770,414.2 830,421.9" fill="none" stroke="#94a3b8" stroke-width="4"/>
+<circle cx="110" cy="120" r="9" fill="#2563eb" fill-opacity="0.55"/>
+<circle cx="170" cy="176.7" r="9" fill="#2563eb" fill-opacity="0.55"/>
+<circle cx="230" cy="223.9" r="9" fill="#2563eb" fill-opacity="0.55"/>
+<circle cx="290" cy="263.2" r="9" fill="#2563eb" fill-opacity="0.55"/>
+<circle cx="350" cy="296" r="9" fill="#2563eb" fill-opacity="0.55"/>
+<circle cx="410" cy="323.4" r="9" fill="#2563eb" fill-opacity="0.55"/>
+<circle cx="470" cy="346.1" r="9" fill="#2563eb" fill-opacity="0.55"/>
+<circle cx="530" cy="365.1" r="9" fill="#2563eb" fill-opacity="0.55"/>
+<circle cx="590" cy="380.9" r="9" fill="#2563eb" fill-opacity="0.55"/>
+<circle cx="650" cy="394.1" r="9" fill="#2563eb" fill-opacity="0.55"/>
+<circle cx="710" cy="405.1" r="9" fill="#2563eb" fill-opacity="0.55"/>
+<circle cx="770" cy="414.2" r="9" fill="#2563eb" fill-opacity="0.55"/>
+<circle cx="830" cy="421.9" r="9" fill="#2563eb" fill-opacity="0.55"/>
+<polyline points="110,120 170,205 230,290 290,375 350,460" fill="none" stroke="#ea580c" stroke-width="4"/>
+<circle cx="110" cy="120" r="7" fill="#ea580c"/>
+<circle cx="170" cy="205" r="7" fill="#ea580c"/>
+<circle cx="230" cy="290" r="7" fill="#ea580c"/>
+<circle cx="290" cy="375" r="7" fill="#ea580c"/>
+<circle cx="350" cy="460" r="7" fill="#ea580c"/>
+<text x="110" y="488" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<text x="230" y="488" font-size="16" text-anchor="middle" fill="#0f172a">2</text>
+<text x="350" y="488" font-size="16" text-anchor="middle" fill="#0f172a">4</text>
+<text x="470" y="488" font-size="16" text-anchor="middle" fill="#0f172a">6</text>
+<text x="590" y="488" font-size="16" text-anchor="middle" fill="#0f172a">8</text>
+<text x="710" y="488" font-size="16" text-anchor="middle" fill="#0f172a">10</text>
+<text x="830" y="488" font-size="16" text-anchor="middle" fill="#0f172a">12</text>
+<text x="500" y="525" font-size="16" text-anchor="middle" fill="#475569">pasos adicionales n</text>
+<rect x="520" y="110" width="22" height="6" fill="#94a3b8"/>
+<text x="552" y="118" font-size="16" fill="#0f172a">cola desde el inicio, (5/6) elevado a n</text>
+<circle cx="531" cy="143" r="9" fill="#2563eb" fill-opacity="0.55"/>
+<text x="552" y="148" font-size="16" fill="#0f172a">cola tras 4 fallos: misma curva</text>
+<rect x="520" y="168" width="22" height="6" fill="#ea580c"/>
+<text x="552" y="176" font-size="16" fill="#0f172a">urna de seis bolas tras 2 fallos</text>
+<text x="552" y="214" font-size="16" fill="#475569">La urna sabe cuánto queda: tiene memoria</text>
+</svg>

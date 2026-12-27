@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Recurrencia que incorpora una pregunta a la vez</title>
+<desc>Cuatro filas de cajas con la distribución del número de aciertos tras 0, 1, 2 y 3 preguntas de probabilidades de acierto 0,1, 0,5 y 0,9. Las flechas verticales representan que la pregunta nueva falla y las diagonales que acierta. La última fila es 0,045, 0,455, 0,455 y 0,045.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="26" text-anchor="middle" font-weight="bold" fill="#0f172a">Se incorpora una pregunta cada vez</text>
+<text x="360" y="84" font-size="18" text-anchor="middle" fill="#475569">k = 0</text>
+<text x="510" y="84" font-size="18" text-anchor="middle" fill="#475569">k = 1</text>
+<text x="660" y="84" font-size="18" text-anchor="middle" fill="#475569">k = 2</text>
+<text x="810" y="84" font-size="18" text-anchor="middle" fill="#475569">k = 3</text>
+<g stroke="#94a3b8" stroke-width="2" fill="none">
+<line x1="360" y1="140" x2="360" y2="190"/>
+<line x1="360" y1="140" x2="510" y2="190"/>
+<line x1="360" y1="240" x2="360" y2="290"/>
+<line x1="360" y1="240" x2="510" y2="290"/>
+<line x1="510" y1="240" x2="510" y2="290"/>
+<line x1="510" y1="240" x2="660" y2="290"/>
+<line x1="360" y1="340" x2="360" y2="390"/>
+<line x1="360" y1="340" x2="510" y2="390"/>
+<line x1="510" y1="340" x2="510" y2="390"/>
+<line x1="510" y1="340" x2="660" y2="390"/>
+<line x1="660" y1="340" x2="660" y2="390"/>
+<line x1="660" y1="340" x2="810" y2="390"/>
+</g>
+<text x="270" y="122" font-size="18" text-anchor="end" fill="#0f172a">sin preguntas</text>
+<text x="270" y="222" font-size="18" text-anchor="end" fill="#0f172a">tras p = 0,1</text>
+<text x="270" y="322" font-size="18" text-anchor="end" fill="#0f172a">tras p = 0,5</text>
+<text x="270" y="422" font-size="18" text-anchor="end" fill="#0f172a">tras p = 0,9</text>
+<g fill="#dbeafe" stroke="#2563eb" stroke-width="2">
+<rect x="300" y="90" width="120" height="50" rx="6"/>
+<rect x="300" y="190" width="120" height="50" rx="6"/>
+<rect x="450" y="190" width="120" height="50" rx="6"/>
+<rect x="300" y="290" width="120" height="50" rx="6"/>
+<rect x="450" y="290" width="120" height="50" rx="6"/>
+<rect x="600" y="290" width="120" height="50" rx="6"/>
+<rect x="300" y="390" width="120" height="50" rx="6" fill="#bfdbfe"/>
+<rect x="450" y="390" width="120" height="50" rx="6" fill="#bfdbfe"/>
+<rect x="600" y="390" width="120" height="50" rx="6" fill="#bfdbfe"/>
+<rect x="750" y="390" width="120" height="50" rx="6" fill="#bfdbfe"/>
+</g>
+<g font-size="22" text-anchor="middle" font-weight="bold" fill="#0f172a">
+<text x="360" y="123">1</text>
+<text x="360" y="223">0,9</text>
+<text x="510" y="223">0,1</text>
+<text x="360" y="323">0,45</text>
+<text x="510" y="323">0,5</text>
+<text x="660" y="323">0,05</text>
+<text x="360" y="423">0,045</text>
+<text x="510" y="423">0,455</text>
+<text x="660" y="423">0,455</text>
+<text x="810" y="423">0,045</text>
+</g>
+<text x="500" y="485" font-size="20" text-anchor="middle" fill="#0f172a">Flecha vertical: la pregunta nueva falla y se multiplica por 1 − p.</text>
+<text x="500" y="515" font-size="20" text-anchor="middle" fill="#0f172a">Flecha diagonal: la pregunta nueva acierta y se multiplica por p. Cada caja suma lo que le llega.</text>
+</svg>

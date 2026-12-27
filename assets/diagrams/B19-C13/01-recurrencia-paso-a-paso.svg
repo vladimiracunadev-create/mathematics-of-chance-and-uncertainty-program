@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Recurrencia de la Poisson-binomial para tres ensayos</title>
+<desc>Retícula de cuatro filas. Se parte de probabilidad 1 con cero éxitos. Tras el ensayo con p igual a 0,1 quedan 0,9 y 0,1. Tras el ensayo con p igual a 0,5 quedan 0,45, 0,5 y 0,05. Tras el ensayo con p igual a 0,9 quedan 0,045, 0,455, 0,455 y 0,045. Cada flecha vertical es un fracaso y cada flecha diagonal un éxito.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Se añade un ensayo cada vez: fracaso baja, éxito avanza</text>
+<g font-size="16" fill="#475569" text-anchor="middle">
+<text x="190" y="82">0 éxitos</text><text x="340" y="82">1 éxito</text><text x="490" y="82">2 éxitos</text><text x="640" y="82">3 éxitos</text>
+</g>
+<g stroke="#334155" stroke-width="2" fill="none">
+<line x1="190" y1="125" x2="190" y2="235"/><line x1="190" y1="125" x2="340" y2="235"/>
+<line x1="190" y1="235" x2="190" y2="345"/><line x1="190" y1="235" x2="340" y2="345"/>
+<line x1="340" y1="235" x2="340" y2="345"/><line x1="340" y1="235" x2="490" y2="345"/>
+<line x1="190" y1="345" x2="190" y2="455"/><line x1="190" y1="345" x2="340" y2="455"/>
+<line x1="340" y1="345" x2="340" y2="455"/><line x1="340" y1="345" x2="490" y2="455"/>
+<line x1="490" y1="345" x2="490" y2="455"/><line x1="490" y1="345" x2="640" y2="455"/>
+</g>
+<g stroke="#2563eb" stroke-width="2" fill="#dbeafe">
+<rect x="150" y="105" width="80" height="40" rx="6"/>
+<rect x="150" y="215" width="80" height="40" rx="6"/><rect x="300" y="215" width="80" height="40" rx="6"/>
+<rect x="150" y="325" width="80" height="40" rx="6"/><rect x="300" y="325" width="80" height="40" rx="6"/><rect x="450" y="325" width="80" height="40" rx="6"/>
+</g>
+<g stroke="#dc2626" stroke-width="2" fill="#fee2e2">
+<rect x="150" y="435" width="80" height="40" rx="6"/><rect x="300" y="435" width="80" height="40" rx="6"/><rect x="450" y="435" width="80" height="40" rx="6"/><rect x="600" y="435" width="80" height="40" rx="6"/>
+</g>
+<g font-size="20" text-anchor="middle" fill="#0f172a">
+<text x="190" y="132">1</text>
+<text x="190" y="242">0,9</text><text x="340" y="242">0,1</text>
+<text x="190" y="352">0,45</text><text x="340" y="352">0,5</text><text x="490" y="352">0,05</text>
+<text x="190" y="462">0,045</text><text x="340" y="462">0,455</text><text x="490" y="462">0,455</text><text x="640" y="462">0,045</text>
+</g>
+<g font-size="18" fill="#0f172a">
+<text x="720" y="132">Inicio</text>
+<text x="720" y="242">Ensayo 1: p = 0,1</text>
+<text x="720" y="352">Ensayo 2: p = 0,5</text>
+<text x="720" y="462">Ensayo 3: p = 0,9</text>
+</g>
+<text x="500" y="520" font-size="17" text-anchor="middle" fill="#0f172a">Cada casilla nueva = (casilla de arriba) × (1 − p) + (casilla de arriba a la izquierda) × p</text>
+<text x="500" y="545" font-size="16" text-anchor="middle" fill="#475569">Línea vertical: el ensayo fracasa. Línea diagonal: el ensayo tiene éxito.</text>
+</svg>

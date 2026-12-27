@@ -3,9 +3,9 @@
 
 # 📘 Bloque 20 — Distribuciones continuas
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 437 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 462 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-437-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-462-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -130,32 +130,32 @@ A la izquierda se ven dos densidades de aspecto parecido: una normal y una Cauch
 <!-- clases:inicio -->
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
-| [B20-C01 — Uniforme](B20-C01.md) | 📝 ficha (por desarrollar) | B18 |
-| [B20-C02 — Normal](B20-C02.md) | 📝 ficha (por desarrollar) | B18 |
-| [B20-C03 — Exponencial](B20-C03.md) | 📝 ficha (por desarrollar) | B18 |
-| [B20-C04 — Gamma](B20-C04.md) | 📝 ficha (por desarrollar) | B18 |
-| [B20-C05 — Beta](B20-C05.md) | 📝 ficha (por desarrollar) | B18 |
-| [B20-C06 — Lognormal](B20-C06.md) | 📝 ficha (por desarrollar) | B18 |
-| [B20-C07 — Weibull](B20-C07.md) | 📝 ficha (por desarrollar) | B18 |
-| [B20-C08 — Pareto](B20-C08.md) | 📝 ficha (por desarrollar) | B18 |
-| [B20-C09 — Student](B20-C09.md) | 📝 ficha (por desarrollar) | B18 |
-| [B20-C10 — Chi cuadrado](B20-C10.md) | 📝 ficha (por desarrollar) | B18 |
-| [B20-C11 — Cambio de escala y localización](B20-C11.md) | 📝 ficha (por desarrollar) | B18 |
+| [B20-C01 — Uniforme](B20-C01.md) | ✅ desarrollada | B18 |
+| [B20-C02 — Normal](B20-C02.md) | ✅ desarrollada | B18 |
+| [B20-C03 — Exponencial](B20-C03.md) | ✅ desarrollada | B18 |
+| [B20-C04 — Gamma](B20-C04.md) | ✅ desarrollada | B18 |
+| [B20-C05 — Beta](B20-C05.md) | ✅ desarrollada | B18 |
+| [B20-C06 — Lognormal](B20-C06.md) | ✅ desarrollada | B18 |
+| [B20-C07 — Weibull](B20-C07.md) | ✅ desarrollada | B18 |
+| [B20-C08 — Pareto](B20-C08.md) | ✅ desarrollada | B18 |
+| [B20-C09 — Student](B20-C09.md) | ✅ desarrollada | B18 |
+| [B20-C10 — Chi cuadrado](B20-C10.md) | ✅ desarrollada | B18 |
+| [B20-C11 — Cambio de escala y localización](B20-C11.md) | ✅ desarrollada | B18 |
 | [B20-C12 — Transformación de densidades con Jacobiano](B20-C12.md) | 📝 ficha (por desarrollar) | B18 |
 | [B20-C13 — Logaritmos de densidad](B20-C13.md) | 📝 ficha (por desarrollar) | B18 |
 | [B20-C14 — Normal multivariante](B20-C14.md) | 📝 ficha (por desarrollar) | B18 |
-| [B20-C15 — Distribución F](B20-C15.md) | 📝 ficha (por desarrollar) | B18 |
-| [B20-C16 — Distribución Cauchy](B20-C16.md) | 📝 ficha (por desarrollar) | B18 |
-| [B20-C17 — Distribución logística](B20-C17.md) | 📝 ficha (por desarrollar) | B18 |
-| [B20-C18 — Distribución triangular](B20-C18.md) | 📝 ficha (por desarrollar) | B18 |
-| [B20-C19 — Distribuciones truncadas](B20-C19.md) | 📝 ficha (por desarrollar) | B18 |
-| [B20-C20 — Mezclas gaussianas](B20-C20.md) | 📝 ficha (por desarrollar) | B18 |
-| [B20-C21 — Modelos de supervivencia y hazard](B20-C21.md) | 📝 ficha (por desarrollar) | B18 |
-| [B20-C22 — Cuantiles y percentiles extremos](B20-C22.md) | 📝 ficha (por desarrollar) | B18 |
-| [B20-C23 — Métodos de ajuste por máxima verosimilitud](B20-C23.md) | 📝 ficha (por desarrollar) | B18 |
-| [B20-C24 — Comparación de familias con gráficos Q-Q](B20-C24.md) | 📝 ficha (por desarrollar) | B18 |
-| [B20-C25 — Momentos y colas pesadas](B20-C25.md) | 📝 ficha (por desarrollar) | B18 |
-| [B20-C26 — Simulación por transformación inversa](B20-C26.md) | 📝 ficha (por desarrollar) | B18 |
+| [B20-C15 — Distribución F](B20-C15.md) | ✅ desarrollada | B18 |
+| [B20-C16 — Distribución Cauchy](B20-C16.md) | ✅ desarrollada | B18 |
+| [B20-C17 — Distribución logística](B20-C17.md) | ✅ desarrollada | B18 |
+| [B20-C18 — Distribución triangular](B20-C18.md) | ✅ desarrollada | B18 |
+| [B20-C19 — Distribuciones truncadas](B20-C19.md) | ✅ desarrollada | B18 |
+| [B20-C20 — Mezclas gaussianas](B20-C20.md) | ✅ desarrollada | B18 |
+| [B20-C21 — Modelos de supervivencia y hazard](B20-C21.md) | ✅ desarrollada | B18 |
+| [B20-C22 — Cuantiles y percentiles extremos](B20-C22.md) | ✅ desarrollada | B18 |
+| [B20-C23 — Métodos de ajuste por máxima verosimilitud](B20-C23.md) | ✅ desarrollada | B18 |
+| [B20-C24 — Comparación de familias con gráficos Q-Q](B20-C24.md) | ✅ desarrollada | B18 |
+| [B20-C25 — Momentos y colas pesadas](B20-C25.md) | ✅ desarrollada | B18 |
+| [B20-C26 — Simulación por transformación inversa](B20-C26.md) | ✅ desarrollada | B18 |
 <!-- clases:fin -->
 
 ## Clase por clase

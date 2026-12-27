@@ -3,9 +3,9 @@
 
 # 📘 Bloque 19 — Distribuciones discretas
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 437 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 462 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-437-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-462-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -126,26 +126,26 @@ El mapa se lee de arriba abajo. Si hay un solo intento, es Bernoulli. Si cuentas
 | [B19-C03 — Geométrica](B19-C03.md) | ✅ desarrollada | B18 |
 | [B19-C04 — Binomial negativa](B19-C04.md) | ✅ desarrollada | B18 |
 | [B19-C05 — Hipergeométrica](B19-C05.md) | ✅ desarrollada | B18 |
-| [B19-C06 — Poisson](B19-C06.md) | 📝 ficha (por desarrollar) | B18 |
-| [B19-C07 — Multinomial](B19-C07.md) | 📝 ficha (por desarrollar) | B18 |
+| [B19-C06 — Poisson](B19-C06.md) | ✅ desarrollada | B18 |
+| [B19-C07 — Multinomial](B19-C07.md) | ✅ desarrollada | B18 |
 | [B19-C08 — Uniforme discreta](B19-C08.md) | ✅ desarrollada | B18 |
 | [B19-C09 — Mezclas](B19-C09.md) | ✅ desarrollada | B18 |
 | [B19-C10 — Convoluciones](B19-C10.md) | ✅ desarrollada | B18 |
 | [B19-C11 — Indicadores y suma de Bernoulli](B19-C11.md) | ✅ desarrollada | B18 |
-| [B19-C12 — Binomial y ensayos heterogéneos](B19-C12.md) | 📝 ficha (por desarrollar) | B18 |
-| [B19-C13 — Poisson-binomial](B19-C13.md) | 📝 ficha (por desarrollar) | B18 |
+| [B19-C12 — Binomial y ensayos heterogéneos](B19-C12.md) | ✅ desarrollada | B18 |
+| [B19-C13 — Poisson-binomial](B19-C13.md) | ✅ desarrollada | B18 |
 | [B19-C14 — Geométrica y ausencia de memoria](B19-C14.md) | ✅ desarrollada | B18 |
 | [B19-C15 — Hipergeométrica y poblaciones finitas](B19-C15.md) | ✅ desarrollada | B18 |
-| [B19-C16 — Hipergeométrica multivariante](B19-C16.md) | 📝 ficha (por desarrollar) | B18 |
-| [B19-C17 — Aproximaciones binomial-Poisson](B19-C17.md) | 📝 ficha (por desarrollar) | B18 |
-| [B19-C18 — Truncamiento y censura](B19-C18.md) | 📝 ficha (por desarrollar) | B18 |
-| [B19-C19 — Distribuciones con exceso de ceros](B19-C19.md) | 📝 ficha (por desarrollar) | B18 |
-| [B19-C20 — Distribución categórica](B19-C20.md) | 📝 ficha (por desarrollar) | B18 |
-| [B19-C21 — Distribución discreta empírica](B19-C21.md) | 📝 ficha (por desarrollar) | B18 |
-| [B19-C22 — Mezclas finitas](B19-C22.md) | 📝 ficha (por desarrollar) | B18 |
-| [B19-C23 — Distribución del número de aciertos](B19-C23.md) | 📝 ficha (por desarrollar) | B18 |
-| [B19-C24 — Cálculo exacto con recurrencias](B19-C24.md) | 📝 ficha (por desarrollar) | B18 |
-| [B19-C25 — Ajuste y comprobación de supuestos](B19-C25.md) | 📝 ficha (por desarrollar) | B18 |
+| [B19-C16 — Hipergeométrica multivariante](B19-C16.md) | ✅ desarrollada | B18 |
+| [B19-C17 — Aproximaciones binomial-Poisson](B19-C17.md) | ✅ desarrollada | B18 |
+| [B19-C18 — Truncamiento y censura](B19-C18.md) | ✅ desarrollada | B18 |
+| [B19-C19 — Distribuciones con exceso de ceros](B19-C19.md) | ✅ desarrollada | B18 |
+| [B19-C20 — Distribución categórica](B19-C20.md) | ✅ desarrollada | B18 |
+| [B19-C21 — Distribución discreta empírica](B19-C21.md) | ✅ desarrollada | B18 |
+| [B19-C22 — Mezclas finitas](B19-C22.md) | ✅ desarrollada | B18 |
+| [B19-C23 — Distribución del número de aciertos](B19-C23.md) | ✅ desarrollada | B18 |
+| [B19-C24 — Cálculo exacto con recurrencias](B19-C24.md) | ✅ desarrollada | B18 |
+| [B19-C25 — Ajuste y comprobación de supuestos](B19-C25.md) | ✅ desarrollada | B18 |
 <!-- clases:fin -->
 
 ## Clase por clase

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cómo se cuentan las muestras: 20 piezas, 4 defectuosas, muestra de 5</title>
+<desc>A la izquierda, veinte círculos de los cuales cuatro son oscuros (defectuosas). A la derecha, una tabla de casos favorables: 4368 muestras sin defectuosas, 7280 con una, 3360 con dos, 480 con tres y 16 con cuatro, que suman 15504, el total de muestras posibles.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Contar muestras: C(4, k) · C(16, 5 − k) entre C(20, 5)</text>
+<text x="230" y="95" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">La urna: 20 piezas</text>
+<circle cx="110" cy="135" r="20" fill="#334155" stroke="#334155" stroke-width="2"/>
+<circle cx="165" cy="135" r="20" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<circle cx="220" cy="135" r="20" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<circle cx="275" cy="135" r="20" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<circle cx="330" cy="135" r="20" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<circle cx="110" cy="195" r="20" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<circle cx="165" cy="195" r="20" fill="#334155" stroke="#334155" stroke-width="2"/>
+<circle cx="220" cy="195" r="20" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<circle cx="275" cy="195" r="20" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<circle cx="330" cy="195" r="20" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<circle cx="110" cy="255" r="20" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<circle cx="165" cy="255" r="20" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<circle cx="220" cy="255" r="20" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<circle cx="275" cy="255" r="20" fill="#334155" stroke="#334155" stroke-width="2"/>
+<circle cx="330" cy="255" r="20" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<circle cx="110" cy="315" r="20" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<circle cx="165" cy="315" r="20" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<circle cx="220" cy="315" r="20" fill="#334155" stroke="#334155" stroke-width="2"/>
+<circle cx="275" cy="315" r="20" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<circle cx="330" cy="315" r="20" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="230" y="395" font-size="16" text-anchor="middle" fill="#0f172a">círculos oscuros: 4 defectuosas</text>
+<text x="230" y="420" font-size="16" text-anchor="middle" fill="#0f172a">círculos claros: 16 buenas</text>
+<text x="230" y="460" font-size="16" text-anchor="middle" fill="#475569">Se eligen 5 piezas a la vez, sin orden.</text>
+<text x="640" y="95" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">Muestras con k defectuosas</text>
+<text x="410" y="150" font-size="16" fill="#0f172a">k = 0</text>
+<rect x="470" y="130" width="180.0" height="30" fill="#38bdf8" stroke="#334155" stroke-width="1"/>
+<text x="658.0" y="151" font-size="16" fill="#0f172a">4.368</text>
+<text x="410" y="210" font-size="16" fill="#0f172a">k = 1</text>
+<rect x="470" y="190" width="300.0" height="30" fill="#38bdf8" stroke="#334155" stroke-width="1"/>
+<text x="778.0" y="211" font-size="16" fill="#0f172a">7.280</text>
+<text x="410" y="270" font-size="16" fill="#0f172a">k = 2</text>
+<rect x="470" y="250" width="138.5" height="30" fill="#38bdf8" stroke="#334155" stroke-width="1"/>
+<text x="616.5" y="271" font-size="16" fill="#0f172a">3.360</text>
+<text x="410" y="330" font-size="16" fill="#0f172a">k = 3</text>
+<rect x="470" y="310" width="19.8" height="30" fill="#38bdf8" stroke="#334155" stroke-width="1"/>
+<text x="497.8" y="331" font-size="16" fill="#0f172a">480</text>
+<text x="410" y="390" font-size="16" fill="#0f172a">k = 4</text>
+<rect x="470" y="370" width="3.0" height="30" fill="#38bdf8" stroke="#334155" stroke-width="1"/>
+<text x="481.0" y="391" font-size="16" fill="#0f172a">16</text>
+<text x="640" y="450" font-size="16" text-anchor="middle" fill="#0f172a">4.368 + 7.280 + 3.360 + 480 + 16 = 15.504 = C(20, 5)</text>
+<text x="640" y="480" font-size="16" text-anchor="middle" fill="#0f172a">Ejemplo: k = 1 → 4 · C(16, 4) = 4 · 1.820 = 7.280</text>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Qué exige independencia: la varianza sí, la media no</title>
+<desc>Dos columnas. A la izquierda, la media de una suma de indicadores es la suma de sus medias siempre. A la derecha, la varianza es la suma de las varianzas más el doble de las covarianzas. Debajo, barras horizontales del ejemplo de cinco cartas: sin dependencia la varianza sería 0,8 y con la covarianza positiva de los pares es 0,8 más 0,2, igual a 1.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Media: sin condiciones. Varianza: hay que mirar las covarianzas</text>
+<rect x="50" y="75" width="420" height="150" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="260" y="108" font-size="20" text-anchor="middle" font-weight="bold" fill="#0f172a">Media</text>
+<text x="260" y="145" font-size="18" text-anchor="middle" fill="#0f172a">E[I1 + ... + In] = p1 + ... + pn</text>
+<text x="260" y="178" font-size="18" text-anchor="middle" fill="#0f172a">vale siempre, con o sin</text>
+<text x="260" y="203" font-size="18" text-anchor="middle" fill="#0f172a">independencia</text>
+<rect x="530" y="75" width="420" height="150" rx="8" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<text x="740" y="108" font-size="20" text-anchor="middle" font-weight="bold" fill="#0f172a">Varianza</text>
+<text x="740" y="145" font-size="18" text-anchor="middle" fill="#0f172a">Var(suma) = suma de Var(Ij)</text>
+<text x="740" y="172" font-size="18" text-anchor="middle" fill="#0f172a">+ 2 · suma de Cov(Ij, Ik)</text>
+<text x="740" y="203" font-size="18" text-anchor="middle" fill="#0f172a">si Cov = 0 queda solo el primer término</text>
+<text x="500" y="275" font-size="20" text-anchor="middle" font-weight="bold" fill="#0f172a">Cinco cartas: varianza de las coincidencias</text>
+<text x="150" y="335" font-size="18" text-anchor="end" fill="#0f172a">si fueran</text>
+<text x="150" y="358" font-size="18" text-anchor="end" fill="#0f172a">independientes</text>
+<rect x="170" y="315" width="512" height="55" fill="#94a3b8"/>
+<text x="426" y="350" font-size="20" text-anchor="middle" fill="#0f172a">0,8</text>
+<text x="150" y="435" font-size="18" text-anchor="end" fill="#0f172a">realidad</text>
+<text x="150" y="458" font-size="18" text-anchor="end" fill="#0f172a">(barajado)</text>
+<rect x="170" y="415" width="512" height="55" fill="#94a3b8"/>
+<rect x="682" y="415" width="128" height="55" fill="#dc2626"/>
+<text x="426" y="450" font-size="20" text-anchor="middle" fill="#0f172a">0,8</text>
+<text x="746" y="450" font-size="20" text-anchor="middle" fill="#ffffff">+ 0,2</text>
+<text x="830" y="450" font-size="20" fill="#0f172a">= 1</text>
+<text x="500" y="525" font-size="16" text-anchor="middle" fill="#475569">20 pares ordenados de cartas, cada uno con covarianza 1/100, aportan 20/100 = 0,2.</text>
+</svg>

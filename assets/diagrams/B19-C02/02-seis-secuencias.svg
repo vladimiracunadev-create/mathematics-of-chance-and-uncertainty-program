@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Las seis maneras de repartir dos éxitos en cuatro ensayos</title>
+<desc>Seis filas de cuatro círculos. Los círculos rellenos son éxitos y los vacíos son fracasos. Cada fila tiene la misma probabilidad p al cuadrado por uno menos p al cuadrado. Con p igual a 0,3 cada fila vale 0,0441 y las seis suman 0,2646.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Por qué aparece el número combinatorio</text>
+
+<text x="230" y="95" font-size="16" text-anchor="middle" fill="#475569">E1</text>
+<text x="280" y="95" font-size="16" text-anchor="middle" fill="#475569">E2</text>
+<text x="330" y="95" font-size="16" text-anchor="middle" fill="#475569">E3</text>
+<text x="380" y="95" font-size="16" text-anchor="middle" fill="#475569">E4</text>
+<text x="60" y="136" font-size="16" fill="#0f172a">Secuencia 1</text>
+<circle cx="230" cy="130" r="18" fill="#2563eb" stroke="#334155" stroke-width="1"/>
+<circle cx="280" cy="130" r="18" fill="#2563eb" stroke="#334155" stroke-width="1"/>
+<circle cx="330" cy="130" r="18" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<circle cx="380" cy="130" r="18" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="440" y="136" font-size="16" fill="#0f172a">p·p·(1−p)·(1−p) = 0,0441</text>
+<text x="60" y="198" font-size="16" fill="#0f172a">Secuencia 2</text>
+<circle cx="230" cy="192" r="18" fill="#2563eb" stroke="#334155" stroke-width="1"/>
+<circle cx="280" cy="192" r="18" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<circle cx="330" cy="192" r="18" fill="#2563eb" stroke="#334155" stroke-width="1"/>
+<circle cx="380" cy="192" r="18" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="440" y="198" font-size="16" fill="#0f172a">p·p·(1−p)·(1−p) = 0,0441</text>
+<text x="60" y="260" font-size="16" fill="#0f172a">Secuencia 3</text>
+<circle cx="230" cy="254" r="18" fill="#2563eb" stroke="#334155" stroke-width="1"/>
+<circle cx="280" cy="254" r="18" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<circle cx="330" cy="254" r="18" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<circle cx="380" cy="254" r="18" fill="#2563eb" stroke="#334155" stroke-width="1"/>
+<text x="440" y="260" font-size="16" fill="#0f172a">p·p·(1−p)·(1−p) = 0,0441</text>
+<text x="60" y="322" font-size="16" fill="#0f172a">Secuencia 4</text>
+<circle cx="230" cy="316" r="18" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<circle cx="280" cy="316" r="18" fill="#2563eb" stroke="#334155" stroke-width="1"/>
+<circle cx="330" cy="316" r="18" fill="#2563eb" stroke="#334155" stroke-width="1"/>
+<circle cx="380" cy="316" r="18" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="440" y="322" font-size="16" fill="#0f172a">p·p·(1−p)·(1−p) = 0,0441</text>
+<text x="60" y="384" font-size="16" fill="#0f172a">Secuencia 5</text>
+<circle cx="230" cy="378" r="18" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<circle cx="280" cy="378" r="18" fill="#2563eb" stroke="#334155" stroke-width="1"/>
+<circle cx="330" cy="378" r="18" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<circle cx="380" cy="378" r="18" fill="#2563eb" stroke="#334155" stroke-width="1"/>
+<text x="440" y="384" font-size="16" fill="#0f172a">p·p·(1−p)·(1−p) = 0,0441</text>
+<text x="60" y="446" font-size="16" fill="#0f172a">Secuencia 6</text>
+<circle cx="230" cy="440" r="18" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<circle cx="280" cy="440" r="18" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<circle cx="330" cy="440" r="18" fill="#2563eb" stroke="#334155" stroke-width="1"/>
+<circle cx="380" cy="440" r="18" fill="#2563eb" stroke="#334155" stroke-width="1"/>
+<text x="440" y="446" font-size="16" fill="#0f172a">p·p·(1−p)·(1−p) = 0,0441</text>
+<rect x="700" y="130" width="260" height="320" rx="10" fill="#ffffff" stroke="#334155" stroke-width="1"/>
+<text x="720" y="165" font-size="16" fill="#0f172a">Relleno = éxito</text>
+<text x="720" y="197" font-size="16" fill="#0f172a">Vacío = fracaso</text>
+<text x="720" y="229" font-size="16" fill="#0f172a">Cada secuencia con dos</text>
+<text x="720" y="261" font-size="16" fill="#0f172a">éxitos y dos fracasos</text>
+<text x="720" y="293" font-size="16" fill="#0f172a">tiene la misma</text>
+<text x="720" y="325" font-size="16" fill="#0f172a">probabilidad.</text>
+<text x="720" y="357" font-size="16" fill="#0f172a" font-weight="bold">Hay C(4, 2) = 6.</text>
+<text x="720" y="389" font-size="16" fill="#0f172a" font-weight="bold">P(X = 2) =</text>
+<text x="720" y="421" font-size="16" fill="#0f172a" font-weight="bold">6 × 0,0441 = 0,2646</text>
+<text x="500" y="525" font-size="16" text-anchor="middle" fill="#475569">Con p = 0,3 y n = 4. El combinatorio cuenta las secuencias; el producto da la probabilidad de cada una.</text>
+</svg>

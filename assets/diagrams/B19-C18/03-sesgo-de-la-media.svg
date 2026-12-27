@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Sesgo de la media ingenua según el tipo de recorte</title>
+<desc>Para una Poisson de media real 2, la media de lo registrado depende del recorte. Si se truncan los días sin llamadas, la media registrada sube a 2,313. Si se censura en 4, baja a 1,925. Si se truncan los conteos mayores que 3, baja a 1,579. La línea gris marca la media real 2.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">La media registrada se aparta de la real</text>
+<line x1="90" y1="470" x2="920" y2="470" stroke="#334155" stroke-width="2"/>
+<line x1="90" y1="110" x2="90" y2="470" stroke="#334155" stroke-width="2"/>
+<text x="80" y="476" font-size="16" text-anchor="end" fill="#0f172a">0</text>
+<text x="80" y="326" font-size="16" text-anchor="end" fill="#0f172a">1</text>
+<text x="80" y="176" font-size="16" text-anchor="end" fill="#0f172a">2</text>
+<line x1="90" y1="170" x2="920" y2="170" stroke="#64748b" stroke-width="3" stroke-dasharray="10 6"/>
+<text x="900" y="158" font-size="16" text-anchor="end" fill="#475569">media real = 2</text>
+<rect x="150" y="123.1" width="160" height="346.9" fill="#2563eb"/>
+<rect x="400" y="181.2" width="160" height="288.8" fill="#ea580c"/>
+<rect x="650" y="233.2" width="160" height="236.8" fill="#7c3aed"/>
+<text x="230" y="160" font-size="22" text-anchor="middle" font-weight="bold" fill="#ffffff">2,313</text>
+<text x="480" y="218" font-size="22" text-anchor="middle" font-weight="bold" fill="#ffffff">1,925</text>
+<text x="730" y="270" font-size="22" text-anchor="middle" font-weight="bold" fill="#ffffff">1,579</text>
+<text x="230" y="505" font-size="16" text-anchor="middle" fill="#0f172a">trunca el cero</text>
+<text x="480" y="505" font-size="16" text-anchor="middle" fill="#0f172a">censura en 4</text>
+<text x="730" y="505" font-size="16" text-anchor="middle" fill="#0f172a">trunca arriba de 3</text>
+<text x="230" y="534" font-size="16" text-anchor="middle" fill="#475569">sobrestima</text>
+<text x="480" y="534" font-size="16" text-anchor="middle" fill="#475569">subestima poco</text>
+<text x="730" y="534" font-size="16" text-anchor="middle" fill="#475569">subestima mucho</text>
+</svg>

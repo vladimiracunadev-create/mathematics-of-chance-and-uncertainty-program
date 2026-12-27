@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Dependencia negativa entre categorías de una multinomial</title>
+<desc>Recta decreciente que muestra el valor esperado de N2 dado N1 igual a k, para k de 0 a 10, con n igual a 10 y probabilidades 0,5, 0,3 y 0,2. Va de 6 cuando k es 0 hasta 0 cuando k es 10. Una línea horizontal marca la media sin condicionar, 3.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Si una categoría se llena, las otras se vacían</text>
+<line x1="100" y1="470" x2="880" y2="470" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="100" x2="100" y2="470" stroke="#334155" stroke-width="2"/>
+<polyline points="100,140.0 170,173.0 240,206.0 310,239.0 380,272.0 450,305.0 520,338.0 590,371.0 660,404.0 730,437.0 800,470.0" fill="none" stroke="#2563eb" stroke-width="3"/>
+<circle cx="100" cy="140.0" r="6" fill="#2563eb"/>
+<circle cx="170" cy="173.0" r="6" fill="#2563eb"/>
+<circle cx="240" cy="206.0" r="6" fill="#2563eb"/>
+<circle cx="310" cy="239.0" r="6" fill="#2563eb"/>
+<circle cx="380" cy="272.0" r="6" fill="#2563eb"/>
+<circle cx="450" cy="305.0" r="6" fill="#2563eb"/>
+<circle cx="520" cy="338.0" r="6" fill="#2563eb"/>
+<circle cx="590" cy="371.0" r="6" fill="#2563eb"/>
+<circle cx="660" cy="404.0" r="6" fill="#2563eb"/>
+<circle cx="730" cy="437.0" r="6" fill="#2563eb"/>
+<circle cx="800" cy="470.0" r="6" fill="#2563eb"/>
+<text x="100" y="496" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<text x="240" y="496" font-size="16" text-anchor="middle" fill="#0f172a">2</text>
+<text x="380" y="496" font-size="16" text-anchor="middle" fill="#0f172a">4</text>
+<text x="520" y="496" font-size="16" text-anchor="middle" fill="#0f172a">6</text>
+<text x="660" y="496" font-size="16" text-anchor="middle" fill="#0f172a">8</text>
+<text x="800" y="496" font-size="16" text-anchor="middle" fill="#0f172a">10</text>
+<line x1="100" y1="305" x2="880" y2="305" stroke="#dc2626" stroke-width="2" stroke-dasharray="7 6"/>
+<text x="870" y="295" font-size="16" text-anchor="end" fill="#dc2626">media sin condicionar: n p2 = 3</text>
+<text x="90" y="475" font-size="16" text-anchor="end" fill="#0f172a">0</text>
+<text x="90" y="365" font-size="16" text-anchor="end" fill="#0f172a">2</text>
+<text x="90" y="255" font-size="16" text-anchor="end" fill="#0f172a">4</text>
+<text x="90" y="145" font-size="16" text-anchor="end" fill="#0f172a">6</text>
+<text x="490" y="530" font-size="16" text-anchor="middle" fill="#475569">k = respuestas de la categoría 1 (N1). Eje vertical: valor esperado de N2 dado N1 = k, igual a (10 − k) · 0,6.</text>
+<text x="560" y="180" font-size="16" fill="#0f172a">Covarianza: Cov(N1, N2) = −n p1 p2 = −1,5</text>
+<text x="560" y="206" font-size="16" fill="#0f172a">Correlación ≈ −0,65</text>
+</svg>
