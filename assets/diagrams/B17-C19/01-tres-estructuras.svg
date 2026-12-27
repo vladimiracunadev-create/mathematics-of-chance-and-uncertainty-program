@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Tres estructuras de tres variables: cadena, bifurcación y colisionador</title>
+<desc>Tres paneles con grafos de tres nodos X, Z e Y. En la cadena X lleva a Z y Z lleva a Y; en la bifurcación Z lleva a X y a Y; en el colisionador X e Y llevan a Z. Se indica si X e Y son independientes sin condicionar y al condicionar a Z: la cadena y la bifurcación se vuelven independientes al condicionar a Z, el colisionador se vuelve dependiente.</desc>
+<defs>
+<marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker>
+</defs>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="34" font-size="22" font-weight="bold" text-anchor="middle" fill="#0f172a">Tres formas de conectar tres variables</text>
+<rect x="15" y="55" width="310" height="480" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+<rect x="345" y="55" width="310" height="480" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+<rect x="675" y="55" width="310" height="480" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="170" y="92" font-size="20" font-weight="bold" text-anchor="middle" fill="#0f172a">Cadena</text>
+<text x="170" y="118" font-size="16" text-anchor="middle" fill="#334155">X → Z → Y</text>
+<text x="500" y="92" font-size="20" font-weight="bold" text-anchor="middle" fill="#0f172a">Bifurcación</text>
+<text x="500" y="118" font-size="16" text-anchor="middle" fill="#334155">X ← Z → Y</text>
+<text x="830" y="92" font-size="20" font-weight="bold" text-anchor="middle" fill="#0f172a">Colisionador</text>
+<text x="830" y="118" font-size="16" text-anchor="middle" fill="#334155">X → Z ← Y</text>
+<!-- cadena -->
+<circle cx="60" cy="290" r="32" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<circle cx="170" cy="290" r="32" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<circle cx="280" cy="290" r="32" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="60" y="298" font-size="22" text-anchor="middle" fill="#0f172a">X</text>
+<text x="170" y="298" font-size="22" text-anchor="middle" fill="#0f172a">Z</text>
+<text x="280" y="298" font-size="22" text-anchor="middle" fill="#0f172a">Y</text>
+<line x1="94" y1="290" x2="134" y2="290" stroke="#334155" stroke-width="2.5" marker-end="url(#f)"/>
+<line x1="204" y1="290" x2="244" y2="290" stroke="#334155" stroke-width="2.5" marker-end="url(#f)"/>
+<!-- bifurcación -->
+<circle cx="500" cy="215" r="32" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<circle cx="420" cy="355" r="32" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<circle cx="580" cy="355" r="32" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="500" y="223" font-size="22" text-anchor="middle" fill="#0f172a">Z</text>
+<text x="420" y="363" font-size="22" text-anchor="middle" fill="#0f172a">X</text>
+<text x="580" y="363" font-size="22" text-anchor="middle" fill="#0f172a">Y</text>
+<line x1="483" y1="244" x2="437" y2="324" stroke="#334155" stroke-width="2.5" marker-end="url(#f)"/>
+<line x1="517" y1="244" x2="563" y2="324" stroke="#334155" stroke-width="2.5" marker-end="url(#f)"/>
+<!-- colisionador -->
+<circle cx="750" cy="215" r="32" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<circle cx="910" cy="215" r="32" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<circle cx="830" cy="355" r="32" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="750" y="223" font-size="22" text-anchor="middle" fill="#0f172a">X</text>
+<text x="910" y="223" font-size="22" text-anchor="middle" fill="#0f172a">Y</text>
+<text x="830" y="363" font-size="22" text-anchor="middle" fill="#0f172a">Z</text>
+<line x1="767" y1="244" x2="813" y2="324" stroke="#334155" stroke-width="2.5" marker-end="url(#f)"/>
+<line x1="893" y1="244" x2="847" y2="324" stroke="#334155" stroke-width="2.5" marker-end="url(#f)"/>
+<!-- textos -->
+<text x="170" y="430" font-size="16" text-anchor="middle" fill="#0f172a">Sin condicionar: X e Y</text>
+<text x="170" y="452" font-size="16" text-anchor="middle" fill="#0f172a">asociadas (pasa el efecto).</text>
+<text x="170" y="488" font-size="16" font-weight="bold" text-anchor="middle" fill="#b91c1c">Dado Z: independientes.</text>
+<text x="170" y="510" font-size="16" text-anchor="middle" fill="#0f172a">Z bloquea el camino.</text>
+<text x="500" y="430" font-size="16" text-anchor="middle" fill="#0f172a">Sin condicionar: X e Y</text>
+<text x="500" y="452" font-size="16" text-anchor="middle" fill="#0f172a">asociadas (causa común).</text>
+<text x="500" y="488" font-size="16" font-weight="bold" text-anchor="middle" fill="#b91c1c">Dado Z: independientes.</text>
+<text x="500" y="510" font-size="16" text-anchor="middle" fill="#0f172a">Z explica la asociación.</text>
+<text x="830" y="430" font-size="16" text-anchor="middle" fill="#0f172a">Sin condicionar: X e Y</text>
+<text x="830" y="452" font-size="16" text-anchor="middle" fill="#0f172a">independientes.</text>
+<text x="830" y="488" font-size="16" font-weight="bold" text-anchor="middle" fill="#b91c1c">Dado Z: dependientes.</text>
+<text x="830" y="510" font-size="16" text-anchor="middle" fill="#0f172a">Condicionar abre el camino.</text>
+</svg>

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Anatomía de una tabla de contingencia de dos por dos</title>
+<desc>Tabla con 400 estudiantes ficticios: con grupo de estudio, 120 aprueban y 40 suspenden; sin grupo, 120 aprueban y 120 suspenden. Los totales de fila son 160 y 240, los de columna 240 y 160. Se señalan celdas, marginales y el total general.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Una tabla de contingencia y sus partes</text>
+<text x="400" y="100" font-size="18" text-anchor="middle" fill="#334155">resultado</text>
+<g stroke="#334155" stroke-width="1.5">
+<rect x="200" y="115" width="140" height="60" fill="#e2e8f0"/>
+<rect x="340" y="115" width="140" height="60" fill="#e2e8f0"/>
+<rect x="480" y="115" width="140" height="60" fill="#cbd5e1"/>
+<rect x="60" y="175" width="140" height="80" fill="#e2e8f0"/>
+<rect x="60" y="255" width="140" height="80" fill="#e2e8f0"/>
+<rect x="60" y="335" width="140" height="60" fill="#cbd5e1"/>
+<rect x="200" y="175" width="140" height="80" fill="#38bdf8"/>
+<rect x="340" y="175" width="140" height="80" fill="#bae6fd"/>
+<rect x="480" y="175" width="140" height="80" fill="#cbd5e1"/>
+<rect x="200" y="255" width="140" height="80" fill="#bae6fd"/>
+<rect x="340" y="255" width="140" height="80" fill="#bae6fd"/>
+<rect x="480" y="255" width="140" height="80" fill="#cbd5e1"/>
+<rect x="200" y="335" width="140" height="60" fill="#cbd5e1"/>
+<rect x="340" y="335" width="140" height="60" fill="#cbd5e1"/>
+<rect x="480" y="335" width="140" height="60" fill="#94a3b8"/>
+</g>
+<g font-size="18" text-anchor="middle" fill="#0f172a">
+<text x="270" y="152">aprueba</text>
+<text x="410" y="152">suspende</text>
+<text x="550" y="152">total</text>
+<text x="130" y="221">con grupo</text>
+<text x="130" y="301">sin grupo</text>
+<text x="130" y="371">total</text>
+<text x="270" y="224" font-weight="bold">120</text>
+<text x="410" y="224" font-weight="bold">40</text>
+<text x="550" y="224" font-weight="bold">160</text>
+<text x="270" y="304" font-weight="bold">120</text>
+<text x="410" y="304" font-weight="bold">120</text>
+<text x="550" y="304" font-weight="bold">240</text>
+<text x="270" y="371" font-weight="bold">240</text>
+<text x="410" y="371" font-weight="bold">160</text>
+<text x="550" y="371" font-weight="bold">400</text>
+</g>
+<text x="30" y="260" font-size="18" fill="#334155" transform="rotate(-90 30 260)" text-anchor="middle">grupo de estudio</text>
+<line x1="640" y1="215" x2="700" y2="215" stroke="#334155" stroke-width="1.5"/>
+<text x="710" y="212" font-size="16" fill="#0f172a">Celda: casos que cumplen</text>
+<text x="710" y="232" font-size="16" fill="#0f172a">las dos características.</text>
+<line x1="640" y1="285" x2="700" y2="285" stroke="#334155" stroke-width="1.5"/>
+<text x="710" y="282" font-size="16" fill="#0f172a">Marginal: total de una fila</text>
+<text x="710" y="302" font-size="16" fill="#0f172a">o de una columna.</text>
+<line x1="640" y1="365" x2="700" y2="365" stroke="#334155" stroke-width="1.5"/>
+<text x="710" y="362" font-size="16" fill="#0f172a">Total general: tamaño de</text>
+<text x="710" y="382" font-size="16" fill="#0f172a">la muestra, n = 400.</text>
+<rect x="60" y="430" width="880" height="100" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="500" y="462" font-size="18" text-anchor="middle" fill="#0f172a">Conjunta: P(con grupo y aprueba) = 120 / 400 = 3/10 (celda entre n)</text>
+<text x="500" y="490" font-size="18" text-anchor="middle" fill="#0f172a">Marginal: P(aprueba) = 240 / 400 = 3/5 (total de columna entre n)</text>
+<text x="500" y="518" font-size="18" text-anchor="middle" fill="#0f172a">Condicional: P(aprueba | con grupo) = 120 / 160 = 3/4 (celda entre total de fila)</text>
+</svg>

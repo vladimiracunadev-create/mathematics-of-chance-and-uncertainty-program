@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Red bayesiana de la lluvia, el aspersor y el césped mojado</title>
+<desc>Grafo dirigido con cuatro nodos binarios: lluvia R, aspersor S, césped mojado G y césped del vecino N. Flechas de R a S, de R a N, de R a G y de S a G. Junto a cada nodo aparece su tabla de probabilidad condicionada: P(R)=0,20; P(S|R) vale 0,01 con lluvia y 0,40 sin lluvia; P(N|R) vale 0,90 con lluvia y 0,10 sin ella; P(G|S,R) vale 0,99, 0,90, 0,80 y 0,00.</desc>
+<defs>
+<marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker>
+</defs>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="34" font-size="22" font-weight="bold" text-anchor="middle" fill="#0f172a">Una red bayesiana de cuatro variables</text>
+<line x1="468" y1="140" x2="262" y2="270" stroke="#334155" stroke-width="2.5" marker-end="url(#f)"/>
+<line x1="532" y1="140" x2="738" y2="270" stroke="#334155" stroke-width="2.5" marker-end="url(#f)"/>
+<line x1="507" y1="157" x2="553" y2="418" stroke="#334155" stroke-width="2.5" marker-end="url(#f)"/>
+<line x1="264" y1="307" x2="526" y2="438" stroke="#334155" stroke-width="2.5" marker-end="url(#f)"/>
+<circle cx="500" cy="120" r="38" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<circle cx="230" cy="290" r="38" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<circle cx="770" cy="290" r="38" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<circle cx="560" cy="455" r="38" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="500" y="129" font-size="26" text-anchor="middle" fill="#0f172a">R</text>
+<text x="230" y="299" font-size="26" text-anchor="middle" fill="#0f172a">S</text>
+<text x="770" y="299" font-size="26" text-anchor="middle" fill="#0f172a">N</text>
+<text x="560" y="464" font-size="26" text-anchor="middle" fill="#0f172a">G</text>
+<rect x="590" y="82" width="300" height="64" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="604" y="106" font-size="16" font-weight="bold" fill="#0f172a">R: llueve</text>
+<text x="604" y="130" font-size="16" fill="#0f172a">P(R = 1) = 0,20</text>
+<rect x="40" y="335" width="290" height="84" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="54" y="359" font-size="16" font-weight="bold" fill="#0f172a">S: el aspersor está activo</text>
+<text x="54" y="383" font-size="16" fill="#0f172a">P(S = 1 | R = 1) = 0,01</text>
+<text x="54" y="407" font-size="16" fill="#0f172a">P(S = 1 | R = 0) = 0,40</text>
+<rect x="680" y="335" width="290" height="84" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="694" y="359" font-size="16" font-weight="bold" fill="#0f172a">N: césped del vecino mojado</text>
+<text x="694" y="383" font-size="16" fill="#0f172a">P(N = 1 | R = 1) = 0,90</text>
+<text x="694" y="407" font-size="16" fill="#0f172a">P(N = 1 | R = 0) = 0,10</text>
+<rect x="40" y="430" width="400" height="124" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="54" y="452" font-size="16" font-weight="bold" fill="#0f172a">G: nuestro césped está mojado</text>
+<text x="54" y="474" font-size="16" fill="#0f172a">P(G = 1 | S = 1, R = 1) = 0,99</text>
+<text x="54" y="496" font-size="16" fill="#0f172a">P(G = 1 | S = 1, R = 0) = 0,90</text>
+<text x="54" y="518" font-size="16" fill="#0f172a">P(G = 1 | S = 0, R = 1) = 0,80</text>
+<text x="54" y="540" font-size="16" fill="#0f172a">P(G = 1 | S = 0, R = 0) = 0,00</text>
+<text x="800" y="500" font-size="16" text-anchor="middle" fill="#334155">9 parámetros en total</text>
+<text x="800" y="524" font-size="16" text-anchor="middle" fill="#334155">frente a 15 de la tabla conjunta</text>
+</svg>

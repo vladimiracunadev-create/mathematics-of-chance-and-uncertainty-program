@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Incompatibles, independientes y condicionalmente independientes</title>
+<desc>Tres cajas con las definiciones. Incompatibles: la intersección es vacía, P de A y B vale cero. Independientes: P de A dado B es igual a P de A. Condicionalmente independientes dado C: P de A dado B y C es igual a P de A dado C. Una nota recuerda que incompatibles con probabilidad positiva son siempre dependientes y que la independencia condicional ni implica ni se deduce de la independencia.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Tres ideas distintas que suelen confundirse</text>
+<rect x="30" y="70" width="300" height="360" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<rect x="30" y="70" width="300" height="50" fill="#fbbf24" stroke="#334155" stroke-width="1.5"/>
+<text x="180" y="103" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Incompatibles</text>
+<text x="180" y="160" font-size="16" text-anchor="middle" fill="#0f172a">No pueden ocurrir a la vez:</text>
+<text x="180" y="205" font-size="20" text-anchor="middle" fill="#0f172a">P(A y B) = 0</text>
+<text x="180" y="255" font-size="16" text-anchor="middle" fill="#334155">Ejemplo: en un dado,</text>
+<text x="180" y="278" font-size="16" text-anchor="middle" fill="#334155">«sale 1» y «sale 2».</text>
+<text x="180" y="325" font-size="16" text-anchor="middle" fill="#334155">Saber A elimina B por</text>
+<text x="180" y="348" font-size="16" text-anchor="middle" fill="#334155">completo: son muy</text>
+<text x="180" y="371" font-size="16" text-anchor="middle" fill="#334155">dependientes.</text>
+<rect x="350" y="70" width="300" height="360" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<rect x="350" y="70" width="300" height="50" fill="#38bdf8" stroke="#334155" stroke-width="1.5"/>
+<text x="500" y="103" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Independientes</text>
+<text x="500" y="160" font-size="16" text-anchor="middle" fill="#0f172a">Saber B no cambia A:</text>
+<text x="500" y="205" font-size="20" text-anchor="middle" fill="#0f172a">P(A | B) = P(A)</text>
+<text x="500" y="255" font-size="16" text-anchor="middle" fill="#334155">Equivale a</text>
+<text x="500" y="280" font-size="18" text-anchor="middle" fill="#0f172a">P(A y B) = P(A) P(B)</text>
+<text x="500" y="325" font-size="16" text-anchor="middle" fill="#334155">Ejemplo: dos dados</text>
+<text x="500" y="348" font-size="16" text-anchor="middle" fill="#334155">lanzados por separado.</text>
+<rect x="670" y="70" width="300" height="360" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<rect x="670" y="70" width="300" height="50" fill="#34d399" stroke="#334155" stroke-width="1.5"/>
+<text x="820" y="103" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">Condicionalmente indep.</text>
+<text x="820" y="160" font-size="16" text-anchor="middle" fill="#0f172a">Sabiendo C, B no cambia A:</text>
+<text x="820" y="205" font-size="20" text-anchor="middle" fill="#0f172a">P(A | B y C) = P(A | C)</text>
+<text x="820" y="255" font-size="16" text-anchor="middle" fill="#334155">Equivale a</text>
+<text x="820" y="280" font-size="17" text-anchor="middle" fill="#0f172a">P(A y B | C) = P(A | C) P(B | C)</text>
+<text x="820" y="325" font-size="16" text-anchor="middle" fill="#334155">Ejemplo: dos pruebas</text>
+<text x="820" y="348" font-size="16" text-anchor="middle" fill="#334155">dada la condición.</text>
+<rect x="30" y="450" width="940" height="90" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="500" y="483" font-size="17" text-anchor="middle" fill="#0f172a">Ninguna de las tres implica a las otras: hay independientes que dejan de serlo al condicionar,</text>
+<text x="500" y="510" font-size="17" text-anchor="middle" fill="#0f172a">dependientes que se vuelven independientes al condicionar, e incompatibles que siempre dependen.</text>
+</svg>

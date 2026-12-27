@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Árbol de dos extracciones de una baraja de 52 cartas buscando dos ases</title>
+<desc>Árbol de dos niveles. La primera carta es as con probabilidad 4/52. Dado que la primera fue as, la segunda lo es con probabilidad 3/51. El producto 4/52 por 3/51 es 12/2652, que simplificado es 1/221.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Dos ases seguidos: se multiplica y la segunda probabilidad se condiciona</text>
+<rect x="30" y="245" width="150" height="56" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="105" y="280" font-size="19" text-anchor="middle" fill="#0f172a">52 cartas</text>
+<line x1="180" y1="260" x2="330" y2="150" stroke="#334155" stroke-width="2"/>
+<line x1="180" y1="290" x2="330" y2="400" stroke="#334155" stroke-width="2"/>
+<text x="235" y="195" font-size="18" fill="#0f172a">4/52</text>
+<text x="235" y="372" font-size="18" fill="#0f172a">48/52</text>
+<rect x="330" y="115" width="190" height="70" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="425" y="146" font-size="19" text-anchor="middle" fill="#0f172a">1.ª es as</text>
+<text x="425" y="170" font-size="16" text-anchor="middle" fill="#0f172a">quedan 51: 3 ases</text>
+<rect x="330" y="370" width="190" height="70" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="425" y="401" font-size="19" text-anchor="middle" fill="#0f172a">1.ª no es as</text>
+<text x="425" y="425" font-size="16" text-anchor="middle" fill="#0f172a">quedan 51: 4 ases</text>
+<line x1="520" y1="135" x2="650" y2="85" stroke="#334155" stroke-width="2"/>
+<line x1="520" y1="165" x2="650" y2="215" stroke="#334155" stroke-width="2"/>
+<text x="560" y="95" font-size="18" fill="#0f172a">3/51</text>
+<text x="545" y="222" font-size="18" fill="#0f172a">48/51</text>
+<rect x="650" y="55" width="320" height="60" fill="#bbf7d0" stroke="#334155" stroke-width="3"/>
+<text x="810" y="92" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">2.ª es as: 4/52 × 3/51 = 1/221</text>
+<rect x="650" y="190" width="320" height="60" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="810" y="227" font-size="19" text-anchor="middle" fill="#0f172a">2.ª no es as: 4/52 × 48/51</text>
+<text x="500" y="495" font-size="19" text-anchor="middle" fill="#0f172a">12 / 2 652 = 1 / 221 ≈ 0,0045</text>
+<text x="500" y="525" font-size="17" text-anchor="middle" fill="#475569">Con reposición sería (4/52)² = 1/169: la segunda no cambia porque no se quitó la primera.</text>
+</svg>

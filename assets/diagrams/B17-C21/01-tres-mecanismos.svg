@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Tres mecanismos de datos faltantes: MCAR, MAR y MNAR</title>
+<desc>Tres paneles con grafos que relacionan el canal C, la satisfacción S y el indicador de respuesta R. En MCAR, R no recibe flechas. En MAR, el canal C influye en R. En MNAR, la satisfacción S influye en R, de modo que la respuesta depende del valor que podría faltar.</desc>
+<defs>
+<marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker>
+</defs>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="34" font-size="22" font-weight="bold" text-anchor="middle" fill="#0f172a">De qué depende que un dato falte</text>
+<rect x="15" y="55" width="310" height="490" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+<rect x="345" y="55" width="310" height="490" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+<rect x="675" y="55" width="310" height="490" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="170" y="92" font-size="20" font-weight="bold" text-anchor="middle" fill="#0f172a">MCAR</text>
+<text x="170" y="118" font-size="16" text-anchor="middle" fill="#334155">faltan al azar, sin causa</text>
+<text x="500" y="92" font-size="20" font-weight="bold" text-anchor="middle" fill="#0f172a">MAR</text>
+<text x="500" y="118" font-size="16" text-anchor="middle" fill="#334155">depende de lo observado</text>
+<text x="830" y="92" font-size="20" font-weight="bold" text-anchor="middle" fill="#0f172a">MNAR</text>
+<text x="830" y="118" font-size="16" text-anchor="middle" fill="#334155">depende de lo que falta</text>
+<!-- MCAR -->
+<circle cx="90" cy="230" r="32" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<circle cx="250" cy="230" r="32" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<circle cx="170" cy="360" r="32" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="90" y="238" font-size="22" text-anchor="middle" fill="#0f172a">C</text>
+<text x="250" y="238" font-size="22" text-anchor="middle" fill="#0f172a">S</text>
+<text x="170" y="368" font-size="22" text-anchor="middle" fill="#0f172a">R</text>
+<line x1="124" y1="230" x2="214" y2="230" stroke="#334155" stroke-width="2.5" marker-end="url(#f)"/>
+<!-- MAR -->
+<circle cx="420" cy="230" r="32" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<circle cx="580" cy="230" r="32" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<circle cx="500" cy="360" r="32" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="420" y="238" font-size="22" text-anchor="middle" fill="#0f172a">C</text>
+<text x="580" y="238" font-size="22" text-anchor="middle" fill="#0f172a">S</text>
+<text x="500" y="368" font-size="22" text-anchor="middle" fill="#0f172a">R</text>
+<line x1="454" y1="230" x2="544" y2="230" stroke="#334155" stroke-width="2.5" marker-end="url(#f)"/>
+<line x1="437" y1="258" x2="483" y2="334" stroke="#334155" stroke-width="2.5" marker-end="url(#f)"/>
+<!-- MNAR -->
+<circle cx="750" cy="230" r="32" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<circle cx="910" cy="230" r="32" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<circle cx="830" cy="360" r="32" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="750" y="238" font-size="22" text-anchor="middle" fill="#0f172a">C</text>
+<text x="910" y="238" font-size="22" text-anchor="middle" fill="#0f172a">S</text>
+<text x="830" y="368" font-size="22" text-anchor="middle" fill="#0f172a">R</text>
+<line x1="784" y1="230" x2="874" y2="230" stroke="#334155" stroke-width="2.5" marker-end="url(#f)"/>
+<line x1="893" y1="258" x2="847" y2="334" stroke="#334155" stroke-width="2.5" marker-end="url(#f)"/>
+<text x="170" y="430" font-size="16" text-anchor="middle" fill="#0f172a">R no recibe flechas.</text>
+<text x="170" y="452" font-size="16" text-anchor="middle" fill="#0f172a">Los que responden son</text>
+<text x="170" y="474" font-size="16" text-anchor="middle" fill="#0f172a">una muestra al azar.</text>
+<text x="170" y="510" font-size="16" font-weight="bold" text-anchor="middle" fill="#15803d">Sin sesgo.</text>
+<text x="500" y="430" font-size="16" text-anchor="middle" fill="#0f172a">R depende del canal C,</text>
+<text x="500" y="452" font-size="16" text-anchor="middle" fill="#0f172a">que sí se observa.</text>
+<text x="500" y="474" font-size="16" text-anchor="middle" fill="#0f172a">Se corrige dentro de cada canal.</text>
+<text x="500" y="510" font-size="16" font-weight="bold" text-anchor="middle" fill="#b45309">Sesgo corregible.</text>
+<text x="830" y="430" font-size="16" text-anchor="middle" fill="#0f172a">R depende de S, el valor</text>
+<text x="830" y="452" font-size="16" text-anchor="middle" fill="#0f172a">que puede faltar. Los datos</text>
+<text x="830" y="474" font-size="16" text-anchor="middle" fill="#0f172a">no revelan esa relación.</text>
+<text x="830" y="510" font-size="16" font-weight="bold" text-anchor="middle" fill="#b91c1c">Sesgo no corregible solo.</text>
+</svg>

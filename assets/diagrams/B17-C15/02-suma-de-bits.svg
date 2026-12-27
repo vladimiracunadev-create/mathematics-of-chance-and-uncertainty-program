@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Suma de pesos de evidencia en bits</title>
+<desc>Eje horizontal en bits de menos 8 a más 4. Las odds previas 1 a 99 están en menos 6,63 bits. Cada positivo suma 4,17 bits: el primero lleva a menos 2,46 bits y el segundo a 1,71 bits. El cero corresponde a odds 1 a 1 y probabilidad 50 por ciento.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">En escala logarítmica la evidencia se suma</text>
+<rect x="100" y="250" width="560" height="40" fill="#fecaca"/>
+<rect x="660" y="250" width="280" height="40" fill="#bbf7d0"/>
+<line x1="100" y1="270" x2="940" y2="270" stroke="#334155" stroke-width="3"/>
+<line x1="660" y1="235" x2="660" y2="305" stroke="#0f172a" stroke-width="3"/>
+<text x="100" y="330" font-size="16" text-anchor="middle" fill="#0f172a">−8</text>
+<text x="240" y="330" font-size="16" text-anchor="middle" fill="#0f172a">−6</text>
+<text x="380" y="330" font-size="16" text-anchor="middle" fill="#0f172a">−4</text>
+<text x="520" y="330" font-size="16" text-anchor="middle" fill="#0f172a">−2</text>
+<text x="660" y="330" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<text x="800" y="330" font-size="16" text-anchor="middle" fill="#0f172a">2</text>
+<text x="940" y="330" font-size="16" text-anchor="middle" fill="#0f172a">4 bits</text>
+<text x="660" y="360" font-size="16" text-anchor="middle" fill="#0f172a">odds 1:1, p = 50 %</text>
+<circle cx="196" cy="270" r="9" fill="#dc2626"/>
+<circle cx="488" cy="270" r="9" fill="#2563eb"/>
+<circle cx="780" cy="270" r="9" fill="#16a34a"/>
+<text x="196" y="205" font-size="18" text-anchor="middle" fill="#0f172a">previa</text>
+<text x="196" y="228" font-size="16" text-anchor="middle" fill="#0f172a">−6,63 bits (1 %)</text>
+<text x="488" y="205" font-size="18" text-anchor="middle" fill="#0f172a">1 positivo</text>
+<text x="488" y="228" font-size="16" text-anchor="middle" fill="#0f172a">−2,46 bits (15,4 %)</text>
+<text x="780" y="205" font-size="18" text-anchor="middle" fill="#0f172a">2 positivos</text>
+<text x="780" y="228" font-size="16" text-anchor="middle" fill="#0f172a">+1,71 bits (76,6 %)</text>
+<path d="M 196 160 Q 342 110 488 160" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="342" y="120" font-size="18" text-anchor="middle" fill="#0f172a">+4,17</text>
+<path d="M 488 160 Q 634 110 780 160" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="634" y="120" font-size="18" text-anchor="middle" fill="#0f172a">+4,17</text>
+<rect x="30" y="410" width="940" height="110" rx="10" fill="#e2e8f0" stroke="#334155"/>
+<text x="50" y="445" font-size="18" fill="#0f172a">bits posteriores = bits previos + suma de los pesos de cada pista.</text>
+<text x="50" y="478" font-size="18" fill="#0f172a">El orden de los sumandos no cambia el total, y un peso negativo resta.</text>
+<text x="50" y="507" font-size="16" fill="#0f172a">Zona roja: odds en contra de la hipótesis. Zona verde: odds a favor.</text>
+</svg>

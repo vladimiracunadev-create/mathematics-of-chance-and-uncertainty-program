@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Dos maneras de aproximar el evento X igual a Y en el cuadrado unidad</title>
+<desc>Dos cuadrados unidad. A la izquierda, la banda de puntos con diferencia absoluta entre Y y X menor que épsilon, de ancho constante a lo largo de la diagonal. A la derecha, la banda de puntos con cociente Y sobre X entre 1 menos épsilon y 1 más épsilon, en forma de cuña que se ensancha al aumentar X. En el límite ambas bandas colapsan en la misma diagonal, pero el valor esperado de X condicionado vale 1/2 en el primer caso y 2/3 en el segundo.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="34" font-size="22" font-weight="bold" text-anchor="middle" fill="#0f172a">Una misma diagonal, dos formas de acercarse a ella</text>
+<text x="230" y="76" font-size="17" font-weight="bold" text-anchor="middle" fill="#0f172a">Banda |Y − X| &lt; ε</text>
+<text x="230" y="98" font-size="16" text-anchor="middle" fill="#334155">ancho constante</text>
+<text x="730" y="76" font-size="17" font-weight="bold" text-anchor="middle" fill="#0f172a">Banda |Y/X − 1| &lt; ε</text>
+<text x="730" y="98" font-size="16" text-anchor="middle" fill="#334155">ancho proporcional a X</text>
+<rect x="80" y="110" width="300" height="300" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<polygon points="80,410 104,410 380,134 380,110 356,110 80,386" fill="#38bdf8" stroke="#0369a1" stroke-width="1.5"/>
+<line x1="80" y1="410" x2="380" y2="110" stroke="#b91c1c" stroke-width="2" stroke-dasharray="6 5"/>
+<rect x="580" y="110" width="300" height="300" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<polygon points="580,410 880,170 880,110 830,110" fill="#fb923c" stroke="#c2410c" stroke-width="1.5"/>
+<line x1="580" y1="410" x2="880" y2="110" stroke="#b91c1c" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="80" y="432" font-size="16" fill="#334155">0</text>
+<text x="372" y="432" font-size="16" fill="#334155">1</text>
+<text x="580" y="432" font-size="16" fill="#334155">0</text>
+<text x="872" y="432" font-size="16" fill="#334155">1</text>
+<text x="230" y="456" font-size="16" text-anchor="middle" fill="#334155">X (horizontal), Y (vertical)</text>
+<text x="730" y="456" font-size="16" text-anchor="middle" fill="#334155">X (horizontal), Y (vertical)</text>
+<text x="230" y="494" font-size="18" font-weight="bold" text-anchor="middle" fill="#0f172a">E[X | banda] tiende a 1/2</text>
+<text x="730" y="494" font-size="18" font-weight="bold" text-anchor="middle" fill="#0f172a">E[X | banda] tiende a 2/3</text>
+<text x="500" y="530" font-size="16" text-anchor="middle" fill="#b91c1c">La línea roja es la misma: condicionar a un evento de probabilidad cero exige decir cómo se aproxima.</text>
+</svg>

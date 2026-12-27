@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Árbol de dos extracciones sin reposición de una urna con 4 rojas y 6 azules</title>
+<desc>Árbol de dos etapas. Primera extracción: roja con 4/10, azul con 6/10. Segunda extracción tras roja: roja 3/9, azul 6/9. Tras azul: roja 4/9, azul 5/9. Los cuatro caminos tienen probabilidades 2/15, 4/15, 4/15 y 1/3, que suman 1.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Multiplicar a lo largo del camino</text>
+<circle cx="80" cy="290" r="16" fill="#e2e8f0" stroke="#334155" stroke-width="1.5"/>
+<text x="80" y="330" font-size="16" text-anchor="middle" fill="#334155">inicio</text>
+<line x1="96" y1="282" x2="380" y2="170" stroke="#334155" stroke-width="2"/>
+<line x1="96" y1="298" x2="380" y2="410" stroke="#334155" stroke-width="2"/>
+<text x="210" y="205" font-size="18" fill="#0f172a" text-anchor="middle">4/10</text>
+<text x="210" y="395" font-size="18" fill="#0f172a" text-anchor="middle">6/10</text>
+<rect x="380" y="145" width="120" height="50" fill="#fca5a5" stroke="#334155" stroke-width="1.5"/>
+<text x="440" y="177" font-size="18" text-anchor="middle" fill="#0f172a">1.ª roja</text>
+<rect x="380" y="385" width="120" height="50" fill="#93c5fd" stroke="#334155" stroke-width="1.5"/>
+<text x="440" y="417" font-size="18" text-anchor="middle" fill="#0f172a">1.ª azul</text>
+<line x1="500" y1="160" x2="640" y2="110" stroke="#334155" stroke-width="2"/>
+<line x1="500" y1="180" x2="640" y2="230" stroke="#334155" stroke-width="2"/>
+<line x1="500" y1="400" x2="640" y2="350" stroke="#334155" stroke-width="2"/>
+<line x1="500" y1="420" x2="640" y2="470" stroke="#334155" stroke-width="2"/>
+<text x="545" y="118" font-size="18" fill="#0f172a" text-anchor="middle">3/9</text>
+<text x="545" y="225" font-size="18" fill="#0f172a" text-anchor="middle">6/9</text>
+<text x="545" y="358" font-size="18" fill="#0f172a" text-anchor="middle">4/9</text>
+<text x="545" y="470" font-size="18" fill="#0f172a" text-anchor="middle">5/9</text>
+<rect x="640" y="85" width="120" height="50" fill="#fca5a5" stroke="#334155" stroke-width="1.5"/>
+<text x="700" y="117" font-size="18" text-anchor="middle" fill="#0f172a">2.ª roja</text>
+<rect x="640" y="205" width="120" height="50" fill="#93c5fd" stroke="#334155" stroke-width="1.5"/>
+<text x="700" y="237" font-size="18" text-anchor="middle" fill="#0f172a">2.ª azul</text>
+<rect x="640" y="325" width="120" height="50" fill="#fca5a5" stroke="#334155" stroke-width="1.5"/>
+<text x="700" y="357" font-size="18" text-anchor="middle" fill="#0f172a">2.ª roja</text>
+<rect x="640" y="445" width="120" height="50" fill="#93c5fd" stroke="#334155" stroke-width="1.5"/>
+<text x="700" y="477" font-size="18" text-anchor="middle" fill="#0f172a">2.ª azul</text>
+<text x="780" y="117" font-size="18" fill="#0f172a">RR: 4/10 · 3/9 = 2/15</text>
+<text x="780" y="237" font-size="18" fill="#0f172a">RA: 4/10 · 6/9 = 4/15</text>
+<text x="780" y="357" font-size="18" fill="#0f172a">AR: 6/10 · 4/9 = 4/15</text>
+<text x="780" y="477" font-size="18" fill="#0f172a">AA: 6/10 · 5/9 = 1/3</text>
+<text x="500" y="540" font-size="16" text-anchor="middle" fill="#334155">Las cuatro hojas suman 2/15 + 4/15 + 4/15 + 5/15 = 1</text>
+</svg>

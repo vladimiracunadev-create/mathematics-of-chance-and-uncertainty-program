@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Punto uniforme en la esfera: densidad a lo largo del ecuador y del meridiano</title>
+<desc>Gráfico de densidades para la posición a lo largo de un semicírculo máximo, con ángulo entre menos 90 y 90 grados. Condicionando a una banda estrecha alrededor del ecuador la densidad es constante, 1 sobre pi. Condicionando a una banda estrecha alrededor de un meridiano la densidad es un medio por el coseno del ángulo. La probabilidad de estar a menos de 30 grados del centro vale 1/3 en el primer caso y 1/2 en el segundo.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="34" font-size="22" font-weight="bold" text-anchor="middle" fill="#0f172a">Dos círculos máximos, dos distribuciones condicionadas</text>
+<line x1="110" y1="430" x2="890" y2="430" stroke="#334155" stroke-width="1.5"/>
+<line x1="500" y1="100" x2="500" y2="430" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="374" y1="100" x2="374" y2="430" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="6 6"/>
+<line x1="626" y1="100" x2="626" y2="430" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="6 6"/>
+<polygon points="374,430 374,239 626,239 626,430" fill="#bae6fd" fill-opacity="0.6"/>
+<line x1="122" y1="239" x2="878" y2="239" stroke="#0369a1" stroke-width="3.5"/>
+<polyline points="122,430 185,352 248,280 311,218 374,170 437,140 500,130 563,140 626,170 689,218 752,280 815,352 878,430" fill="none" stroke="#c2410c" stroke-width="3.5"/>
+<text x="122" y="454" font-size="16" text-anchor="middle" fill="#334155">−90°</text>
+<text x="374" y="454" font-size="16" text-anchor="middle" fill="#334155">−30°</text>
+<text x="500" y="454" font-size="16" text-anchor="middle" fill="#334155">0°</text>
+<text x="626" y="454" font-size="16" text-anchor="middle" fill="#334155">30°</text>
+<text x="878" y="454" font-size="16" text-anchor="middle" fill="#334155">90°</text>
+<text x="500" y="480" font-size="16" text-anchor="middle" fill="#334155">ángulo a lo largo del semicírculo máximo</text>
+<text x="500" y="330" font-size="16" text-anchor="middle" fill="#0369a1" font-weight="bold">ecuador: densidad</text>
+<text x="500" y="352" font-size="16" text-anchor="middle" fill="#0369a1" font-weight="bold">constante 1/π</text>
+<text x="640" y="150" font-size="16" fill="#c2410c" font-weight="bold">meridiano: densidad (1/2) cos θ</text>
+<text x="500" y="518" font-size="16" text-anchor="middle" fill="#0f172a">P(|ángulo| &lt; 30°): 1/3 con el ecuador y 1/2 con el meridiano.</text>
+<text x="500" y="70" font-size="16" text-anchor="middle" fill="#334155">Punto uniforme en la esfera, condicionado a una banda de ancho ε que se hace tender a cero</text>
+</svg>

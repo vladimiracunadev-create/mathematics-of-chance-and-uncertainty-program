@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Diagrama de fiabilidad de un pronosticador sobreconfiado y de uno subconfiado</title>
+<desc>Gráfico con el pronóstico en el eje horizontal y la frecuencia observada en el vertical, ambos de 0 a 1, con la diagonal de calibración perfecta. El pronosticador sobreconfiado queda por encima de la diagonal con pronósticos bajos, por ejemplo dice 0,05 y observa 0,131, y por debajo con pronósticos altos, dice 0,80 y observa 0,698. El pronosticador subconfiado hace lo contrario: dice 0,20 y observa 0,052, dice 0,60 y observa 0,707.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="34" font-size="22" font-weight="bold" text-anchor="middle" fill="#0f172a">Lo que se dice frente a lo que ocurre</text>
+<rect x="110" y="70" width="400" height="400" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<line x1="110" y1="470" x2="510" y2="70" stroke="#64748b" stroke-width="2" stroke-dasharray="8 6"/>
+<polyline points="130,417.6 150,371.2 170,350 190,329.2 210,313.6 230,310.4 250,288 270,281.2 290,276.8 310,266 330,256.4 350,267.2 370,252 390,240.8 410,202 430,190.8" fill="none" stroke="#c2410c" stroke-width="3"/>
+<polyline points="170,456.8 190,449.2 210,432.4 230,408.8 250,378.8 270,342 290,303.2 310,268 330,244 350,187.2" fill="none" stroke="#0369a1" stroke-width="3"/>
+<circle cx="130" cy="417.6" r="5" fill="#c2410c"/><circle cx="190" cy="329.2" r="5" fill="#c2410c"/><circle cx="310" cy="266" r="5" fill="#c2410c"/><circle cx="430" cy="190.8" r="5" fill="#c2410c"/>
+<circle cx="190" cy="449.2" r="5" fill="#0369a1"/><circle cx="270" cy="342" r="5" fill="#0369a1"/><circle cx="350" cy="187.2" r="5" fill="#0369a1"/>
+<text x="110" y="494" font-size="16" text-anchor="middle" fill="#334155">0</text>
+<text x="310" y="494" font-size="16" text-anchor="middle" fill="#334155">0,5</text>
+<text x="510" y="494" font-size="16" text-anchor="middle" fill="#334155">1</text>
+<text x="310" y="518" font-size="16" text-anchor="middle" fill="#334155">pronóstico emitido</text>
+<text x="98" y="476" font-size="16" text-anchor="end" fill="#334155">0</text>
+<text x="98" y="276" font-size="16" text-anchor="end" fill="#334155">0,5</text>
+<text x="98" y="76" font-size="16" text-anchor="end" fill="#334155">1</text>
+<text x="40" y="270" font-size="16" text-anchor="middle" fill="#334155" transform="rotate(-90 40 270)">frecuencia observada</text>
+<text x="560" y="110" font-size="17" font-weight="bold" fill="#64748b">Línea discontinua: calibración perfecta</text>
+<text x="560" y="150" font-size="17" font-weight="bold" fill="#c2410c">Sobreconfiado (naranja)</text>
+<text x="560" y="174" font-size="16" fill="#0f172a">dice 0,05 y observa 0,131;</text>
+<text x="560" y="196" font-size="16" fill="#0f172a">dice 0,50 y observa 0,510;</text>
+<text x="560" y="218" font-size="16" fill="#0f172a">dice 0,80 y observa 0,698.</text>
+<text x="560" y="242" font-size="16" fill="#0f172a">Sus extremos exageran.</text>
+<text x="560" y="300" font-size="17" font-weight="bold" fill="#0369a1">Subconfiado (azul)</text>
+<text x="560" y="324" font-size="16" fill="#0f172a">dice 0,20 y observa 0,052;</text>
+<text x="560" y="346" font-size="16" fill="#0f172a">dice 0,50 y observa 0,505;</text>
+<text x="560" y="368" font-size="16" fill="#0f172a">dice 0,60 y observa 0,707.</text>
+<text x="560" y="392" font-size="16" fill="#0f172a">Sus extremos se quedan cortos.</text>
+<text x="560" y="450" font-size="16" fill="#334155">Datos sintéticos: 20 000 días, semilla 24.</text>
+</svg>

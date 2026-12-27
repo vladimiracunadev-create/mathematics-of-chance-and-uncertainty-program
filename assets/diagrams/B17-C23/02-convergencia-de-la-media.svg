@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Valor esperado de X condicionado a cada banda al reducir épsilon</title>
+<desc>Gráfico de dos series para épsilon igual a 0,1, 0,01 y 0,001. Con la banda de ancho constante, el valor esperado de X vale 0,5000 en los tres casos. Con la banda de cociente vale 0,6522, 0,6650 y 0,6665 y se acerca a 2/3. Las dos series no convergen al mismo valor.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="34" font-size="22" font-weight="bold" text-anchor="middle" fill="#0f172a">Al estrechar la banda, cada descripción converge a su propio límite</text>
+<line x1="150" y1="90" x2="150" y2="450" stroke="#334155" stroke-width="1.5"/>
+<line x1="150" y1="450" x2="900" y2="450" stroke="#334155" stroke-width="1.5"/>
+<line x1="150" y1="380" x2="900" y2="380" stroke="#38bdf8" stroke-width="2" stroke-dasharray="8 6"/>
+<line x1="150" y1="147" x2="900" y2="147" stroke="#fb923c" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="140" y="386" font-size="16" text-anchor="end" fill="#0f172a">0,5</text>
+<text x="140" y="153" font-size="16" text-anchor="end" fill="#0f172a">2/3</text>
+<text x="140" y="456" font-size="16" text-anchor="end" fill="#0f172a">0,45</text>
+<polyline points="250,380 500,380 750,380" fill="none" stroke="#0369a1" stroke-width="3"/>
+<polyline points="250,167 500,149 750,147" fill="none" stroke="#c2410c" stroke-width="3"/>
+<circle cx="250" cy="380" r="6" fill="#0369a1"/><circle cx="500" cy="380" r="6" fill="#0369a1"/><circle cx="750" cy="380" r="6" fill="#0369a1"/>
+<circle cx="250" cy="167" r="6" fill="#c2410c"/><circle cx="500" cy="149" r="6" fill="#c2410c"/><circle cx="750" cy="147" r="6" fill="#c2410c"/>
+<text x="250" y="470" font-size="16" text-anchor="middle" fill="#334155">ε = 0,1</text>
+<text x="500" y="470" font-size="16" text-anchor="middle" fill="#334155">ε = 0,01</text>
+<text x="750" y="470" font-size="16" text-anchor="middle" fill="#334155">ε = 0,001</text>
+<text x="250" y="204" font-size="16" text-anchor="middle" fill="#0f172a">0,6522</text>
+<text x="500" y="186" font-size="16" text-anchor="middle" fill="#0f172a">0,6650</text>
+<text x="750" y="186" font-size="16" text-anchor="middle" fill="#0f172a">0,6665</text>
+<text x="500" y="410" font-size="16" text-anchor="middle" fill="#0f172a">0,5000 en las tres bandas</text>
+<text x="880" y="270" font-size="16" text-anchor="end" fill="#c2410c" font-weight="bold">banda de cociente |Y/X − 1| &lt; ε</text>
+<text x="880" y="336" font-size="16" text-anchor="end" fill="#0369a1" font-weight="bold">banda de diferencia |Y − X| &lt; ε</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#334155">E[X | banda] calculado por integración numérica sobre el cuadrado unidad (datos sintéticos).</text>
+</svg>

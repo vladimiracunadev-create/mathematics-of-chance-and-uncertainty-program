@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Probabilidad de lluvia según la evidencia observada</title>
+<desc>Cinco barras horizontales con la probabilidad de que haya llovido. Sin evidencia vale 0,200. Sabiendo que el césped está mojado sube a 0,358. Si además el aspersor estaba activo baja a 0,007. Si el aspersor estaba apagado vale 1,000. Si el césped del vecino también está mojado vale 0,834.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="22" font-weight="bold" text-anchor="middle" fill="#0f172a">Cómo cambia P(llueve) al añadir evidencia</text>
+<line x1="420" y1="75" x2="420" y2="465" stroke="#334155" stroke-width="1.5"/>
+<line x1="920" y1="75" x2="920" y2="465" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="670" y1="75" x2="670" y2="465" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="6 6"/>
+<text x="420" y="490" font-size="16" text-anchor="middle" fill="#334155">0</text>
+<text x="670" y="490" font-size="16" text-anchor="middle" fill="#334155">0,5</text>
+<text x="920" y="490" font-size="16" text-anchor="middle" fill="#334155">1</text>
+<text x="405" y="124" font-size="16" text-anchor="end" fill="#0f172a">P(R) sin evidencia</text>
+<rect x="420" y="100" width="100" height="40" fill="#94a3b8" stroke="#334155"/>
+<text x="532" y="126" font-size="16" fill="#0f172a">0,200</text>
+<text x="405" y="204" font-size="16" text-anchor="end" fill="#0f172a">P(R | G = 1)</text>
+<rect x="420" y="180" width="179" height="40" fill="#38bdf8" stroke="#334155"/>
+<text x="611" y="206" font-size="16" fill="#0f172a">0,358</text>
+<text x="405" y="284" font-size="16" text-anchor="end" fill="#0f172a">P(R | G = 1, S = 1)</text>
+<rect x="420" y="260" width="4" height="40" fill="#34d399" stroke="#334155"/>
+<text x="436" y="286" font-size="16" fill="#0f172a">0,007</text>
+<text x="405" y="364" font-size="16" text-anchor="end" fill="#0f172a">P(R | G = 1, S = 0)</text>
+<rect x="420" y="340" width="500" height="40" fill="#fbbf24" stroke="#334155"/>
+<text x="880" y="366" font-size="16" text-anchor="end" fill="#0f172a">1,000</text>
+<text x="405" y="444" font-size="16" text-anchor="end" fill="#0f172a">P(R | G = 1, N = 1)</text>
+<rect x="420" y="420" width="417" height="40" fill="#f472b6" stroke="#334155"/>
+<text x="849" y="446" font-size="16" fill="#0f172a">0,834</text>
+<text x="500" y="530" font-size="16" text-anchor="middle" fill="#334155">El aspersor explica el césped mojado y deja casi sin papel a la lluvia.</text>
+</svg>

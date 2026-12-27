@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Parámetros de la tabla conjunta frente a los de una red con pocos padres</title>
+<desc>Barras horizontales en escala logarítmica. Para 10 variables binarias la tabla conjunta necesita 1 023 parámetros y una red con a lo sumo tres padres por nodo como máximo 63. Para 20 variables, 1 048 575 frente a 143. Para 30 variables, 1 073 741 823 frente a 223.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="22" font-weight="bold" text-anchor="middle" fill="#0f172a">Cuántos números hay que especificar (escala logarítmica)</text>
+<line x1="300" y1="70" x2="300" y2="470" stroke="#334155" stroke-width="1.5"/>
+<line x1="465" y1="70" x2="465" y2="470" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="6 6"/>
+<line x1="630" y1="70" x2="630" y2="470" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="6 6"/>
+<line x1="795" y1="70" x2="795" y2="470" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="6 6"/>
+<text x="300" y="496" font-size="16" text-anchor="middle" fill="#334155">1</text>
+<text x="465" y="496" font-size="16" text-anchor="middle" fill="#334155">1 000</text>
+<text x="630" y="496" font-size="16" text-anchor="middle" fill="#334155">1 000 000</text>
+<text x="795" y="496" font-size="16" text-anchor="middle" fill="#334155">mil millones</text>
+<text x="285" y="104" font-size="16" text-anchor="end" fill="#0f172a">n = 10, conjunta</text>
+<rect x="300" y="84" width="166" height="30" fill="#f97316" stroke="#334155"/>
+<text x="478" y="105" font-size="16" fill="#0f172a">1 023</text>
+<text x="285" y="144" font-size="16" text-anchor="end" fill="#0f172a">n = 10, red</text>
+<rect x="300" y="124" width="99" height="30" fill="#38bdf8" stroke="#334155"/>
+<text x="411" y="145" font-size="16" fill="#0f172a">63</text>
+<text x="285" y="214" font-size="16" text-anchor="end" fill="#0f172a">n = 20, conjunta</text>
+<rect x="300" y="194" width="332" height="30" fill="#f97316" stroke="#334155"/>
+<text x="644" y="215" font-size="16" fill="#0f172a">1 048 575</text>
+<text x="285" y="254" font-size="16" text-anchor="end" fill="#0f172a">n = 20, red</text>
+<rect x="300" y="234" width="119" height="30" fill="#38bdf8" stroke="#334155"/>
+<text x="431" y="255" font-size="16" fill="#0f172a">143</text>
+<text x="285" y="324" font-size="16" text-anchor="end" fill="#0f172a">n = 30, conjunta</text>
+<rect x="300" y="304" width="497" height="30" fill="#f97316" stroke="#334155"/>
+<text x="809" y="325" font-size="16" fill="#0f172a">1 073 741 823</text>
+<text x="285" y="364" font-size="16" text-anchor="end" fill="#0f172a">n = 30, red</text>
+<rect x="300" y="344" width="129" height="30" fill="#38bdf8" stroke="#334155"/>
+<text x="441" y="365" font-size="16" fill="#0f172a">223</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#334155">Naranja: tabla conjunta. Azul: red con a lo sumo tres padres por variable (cota).</text>
+</svg>

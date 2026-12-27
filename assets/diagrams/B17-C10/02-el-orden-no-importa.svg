@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Dos órdenes distintos de los mismos datos llegan a la misma posterior</title>
+<desc>Dos filas de ocho lanzamientos con siete caras y una cruz en distinto orden. Ambas filas terminan en la misma posterior: justa 0,4832, cara 0,516, cruz 0,0007. Debajo, la explicación de que la posterior es proporcional a la previa por el producto de las verosimilitudes de todos los datos.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Mismos datos, distinto orden, misma conclusión</text>
+<text x="40" y="100" font-size="18" fill="#0f172a" font-weight="bold">Orden 1</text>
+<text x="40" y="240" font-size="18" fill="#0f172a" font-weight="bold">Orden 2</text>
+<rect x="40" y="115" width="62" height="56" fill="#bae6fd" stroke="#334155" stroke-width="2"/><text x="71" y="152" font-size="22" text-anchor="middle" fill="#0f172a">C</text>
+<rect x="112" y="115" width="62" height="56" fill="#bae6fd" stroke="#334155" stroke-width="2"/><text x="143" y="152" font-size="22" text-anchor="middle" fill="#0f172a">C</text>
+<rect x="184" y="115" width="62" height="56" fill="#bae6fd" stroke="#334155" stroke-width="2"/><text x="215" y="152" font-size="22" text-anchor="middle" fill="#0f172a">C</text>
+<rect x="256" y="115" width="62" height="56" fill="#fecaca" stroke="#334155" stroke-width="2"/><text x="287" y="152" font-size="22" text-anchor="middle" fill="#0f172a">X</text>
+<rect x="328" y="115" width="62" height="56" fill="#bae6fd" stroke="#334155" stroke-width="2"/><text x="359" y="152" font-size="22" text-anchor="middle" fill="#0f172a">C</text>
+<rect x="400" y="115" width="62" height="56" fill="#bae6fd" stroke="#334155" stroke-width="2"/><text x="431" y="152" font-size="22" text-anchor="middle" fill="#0f172a">C</text>
+<rect x="472" y="115" width="62" height="56" fill="#bae6fd" stroke="#334155" stroke-width="2"/><text x="503" y="152" font-size="22" text-anchor="middle" fill="#0f172a">C</text>
+<rect x="544" y="115" width="62" height="56" fill="#bae6fd" stroke="#334155" stroke-width="2"/><text x="575" y="152" font-size="22" text-anchor="middle" fill="#0f172a">C</text>
+<rect x="650" y="110" width="310" height="66" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="805" y="136" font-size="17" text-anchor="middle" fill="#0f172a">justa 0,4832 · cara 0,516</text>
+<text x="805" y="160" font-size="17" text-anchor="middle" fill="#0f172a">cruz 0,0007</text>
+<rect x="40" y="255" width="62" height="56" fill="#fecaca" stroke="#334155" stroke-width="2"/><text x="71" y="292" font-size="22" text-anchor="middle" fill="#0f172a">X</text>
+<rect x="112" y="255" width="62" height="56" fill="#bae6fd" stroke="#334155" stroke-width="2"/><text x="143" y="292" font-size="22" text-anchor="middle" fill="#0f172a">C</text>
+<rect x="184" y="255" width="62" height="56" fill="#bae6fd" stroke="#334155" stroke-width="2"/><text x="215" y="292" font-size="22" text-anchor="middle" fill="#0f172a">C</text>
+<rect x="256" y="255" width="62" height="56" fill="#bae6fd" stroke="#334155" stroke-width="2"/><text x="287" y="292" font-size="22" text-anchor="middle" fill="#0f172a">C</text>
+<rect x="328" y="255" width="62" height="56" fill="#bae6fd" stroke="#334155" stroke-width="2"/><text x="359" y="292" font-size="22" text-anchor="middle" fill="#0f172a">C</text>
+<rect x="400" y="255" width="62" height="56" fill="#bae6fd" stroke="#334155" stroke-width="2"/><text x="431" y="292" font-size="22" text-anchor="middle" fill="#0f172a">C</text>
+<rect x="472" y="255" width="62" height="56" fill="#bae6fd" stroke="#334155" stroke-width="2"/><text x="503" y="292" font-size="22" text-anchor="middle" fill="#0f172a">C</text>
+<rect x="544" y="255" width="62" height="56" fill="#bae6fd" stroke="#334155" stroke-width="2"/><text x="575" y="292" font-size="22" text-anchor="middle" fill="#0f172a">C</text>
+<rect x="650" y="250" width="310" height="66" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="805" y="276" font-size="17" text-anchor="middle" fill="#0f172a">justa 0,4832 · cara 0,516</text>
+<text x="805" y="300" font-size="17" text-anchor="middle" fill="#0f172a">cruz 0,0007</text>
+<text x="620" y="152" font-size="26" text-anchor="middle" fill="#334155">→</text>
+<text x="620" y="292" font-size="26" text-anchor="middle" fill="#334155">→</text>
+<rect x="40" y="360" width="920" height="165" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="500" y="396" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">Por qué: el producto no distingue órdenes</text>
+<text x="500" y="430" font-size="18" text-anchor="middle" fill="#0f172a">Posterior ∝ previa × v(dato 1) × v(dato 2) × … × v(dato 8)</text>
+<text x="500" y="462" font-size="18" text-anchor="middle" fill="#0f172a">Multiplicar es conmutativo: cambiar el orden de los factores no cambia el producto.</text>
+<text x="500" y="494" font-size="18" text-anchor="middle" fill="#0f172a">Vale si los lanzamientos son independientes dado el sesgo de la moneda.</text>
+</svg>

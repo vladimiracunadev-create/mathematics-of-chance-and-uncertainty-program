@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Partición correcta frente a trozos que se solapan o que no cubren todo</title>
+<desc>Tres barras horizontales de longitud total 1. La primera con pesos 0,5, 0,3 y 0,2 suma 1 y es una partición. La segunda con pesos 0,6, 0,3 y 0,2 suma 1,1 y se solapa. La tercera con pesos 0,4 y 0,3 suma 0,7 y deja un hueco de 0,3.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Tres reparticiones: solo una es partición</text>
+<text x="500" y="64" font-size="17" text-anchor="middle" fill="#475569">La línea vertical discontinua marca el total 1 (ancho 800 unidades)</text>
+<text x="80" y="115" font-size="19" fill="#0f172a" font-weight="bold">Válida: 0,5 + 0,3 + 0,2 = 1</text>
+<rect x="80" y="125" width="400" height="60" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<rect x="480" y="125" width="240" height="60" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<rect x="720" y="125" width="160" height="60" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="280" y="163" font-size="18" text-anchor="middle" fill="#0f172a">0,5</text>
+<text x="600" y="163" font-size="18" text-anchor="middle" fill="#0f172a">0,3</text>
+<text x="800" y="163" font-size="18" text-anchor="middle" fill="#0f172a">0,2</text>
+<text x="80" y="245" font-size="19" fill="#0f172a" font-weight="bold">Se solapa: 0,6 + 0,3 + 0,2 = 1,1</text>
+<rect x="80" y="255" width="480" height="60" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<rect x="560" y="255" width="240" height="60" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<rect x="800" y="255" width="160" height="60" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="320" y="293" font-size="18" text-anchor="middle" fill="#0f172a">0,6</text>
+<text x="680" y="293" font-size="18" text-anchor="middle" fill="#0f172a">0,3</text>
+<text x="880" y="293" font-size="18" text-anchor="middle" fill="#0f172a">0,2</text>
+<text x="920" y="345" font-size="16" text-anchor="middle" fill="#b91c1c">sobra 0,1</text>
+<text x="80" y="385" font-size="19" fill="#0f172a" font-weight="bold">Con hueco: 0,4 + 0,3 = 0,7</text>
+<rect x="80" y="395" width="320" height="60" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<rect x="400" y="395" width="240" height="60" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<rect x="640" y="395" width="240" height="60" fill="#ffffff" stroke="#b91c1c" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="240" y="433" font-size="18" text-anchor="middle" fill="#0f172a">0,4</text>
+<text x="520" y="433" font-size="18" text-anchor="middle" fill="#0f172a">0,3</text>
+<text x="760" y="433" font-size="18" text-anchor="middle" fill="#b91c1c">falta 0,3</text>
+<line x1="880" y1="100" x2="880" y2="470" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="500" y="515" font-size="18" text-anchor="middle" fill="#0f172a">Una partición exige trozos disjuntos que suman exactamente 1.</text>
+</svg>

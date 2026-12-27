@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Una causa común oculta crea dependencia entre dos observaciones</title>
+<desc>Esquema con la temperatura como variable latente que influye en los helados vendidos y en los baños en el mar. Sin conocer la temperatura, la probabilidad conjunta de ambos es 23,6 por ciento frente a 15,0 por ciento si fueran independientes. Conocida la temperatura, la dependencia desaparece.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Helados y baños: una causa que no se ve</text>
+<rect x="150" y="80" width="300" height="80" rx="12" fill="#fde68a" stroke="#334155" stroke-width="2" stroke-dasharray="8 5"/>
+<text x="300" y="115" font-size="20" text-anchor="middle" font-weight="bold" fill="#0f172a">Temperatura (latente)</text>
+<text x="300" y="143" font-size="16" text-anchor="middle" fill="#0f172a">calor 40 % · templado 60 %</text>
+<rect x="40" y="300" width="230" height="80" rx="12" fill="#38bdf8" stroke="#334155" stroke-width="2"/>
+<text x="155" y="335" font-size="20" text-anchor="middle" font-weight="bold" fill="#0f172a">Helados</text>
+<text x="155" y="362" font-size="16" text-anchor="middle" fill="#0f172a">80 % con calor · 20 % templado</text>
+<rect x="330" y="300" width="230" height="80" rx="12" fill="#38bdf8" stroke="#334155" stroke-width="2"/>
+<text x="445" y="335" font-size="20" text-anchor="middle" font-weight="bold" fill="#0f172a">Baños en el mar</text>
+<text x="445" y="362" font-size="16" text-anchor="middle" fill="#0f172a">70 % con calor · 10 % templado</text>
+<line x1="250" y1="162" x2="170" y2="296" stroke="#0f172a" stroke-width="3"/>
+<polygon points="170,296 164,282 178,288" fill="#0f172a"/>
+<line x1="350" y1="162" x2="430" y2="296" stroke="#0f172a" stroke-width="3"/>
+<polygon points="430,296 422,288 436,282" fill="#0f172a"/>
+<line x1="275" y1="340" x2="325" y2="340" stroke="#dc2626" stroke-width="3" stroke-dasharray="6 4"/>
+<text x="300" y="285" font-size="16" text-anchor="middle" fill="#dc2626">asociación aparente</text>
+<rect x="610" y="80" width="350" height="190" rx="12" fill="#e2e8f0" stroke="#334155"/>
+<text x="630" y="112" font-size="18" font-weight="bold" fill="#0f172a">Sin mirar la temperatura</text>
+<text x="630" y="142" font-size="16" fill="#0f172a">P(helado) = 44 %    P(baño) = 34 %</text>
+<text x="630" y="170" font-size="16" fill="#0f172a">P(ambos) = 23,6 %</text>
+<text x="630" y="198" font-size="16" fill="#0f172a">Si fueran independientes: 15,0 %</text>
+<text x="630" y="230" font-size="18" fill="#0f172a">Cociente: 1,58 → dependientes</text>
+<rect x="610" y="290" width="350" height="190" rx="12" fill="#bbf7d0" stroke="#334155"/>
+<text x="630" y="322" font-size="18" font-weight="bold" fill="#0f172a">Conocida la temperatura</text>
+<text x="630" y="352" font-size="16" fill="#0f172a">Con calor: 0,8 × 0,7 = 56 %</text>
+<text x="630" y="380" font-size="16" fill="#0f172a">Templado: 0,2 × 0,1 = 2 %</text>
+<text x="630" y="412" font-size="18" fill="#0f172a">Cada par se factoriza:</text>
+<text x="630" y="440" font-size="18" fill="#0f172a">independientes dada Z</text>
+<text x="500" y="520" font-size="18" text-anchor="middle" fill="#0f172a">La dependencia viene de la causa común, no de que unos influyan en otros.</text>
+</svg>

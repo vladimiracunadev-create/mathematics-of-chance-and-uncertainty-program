@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Causa común: dos pruebas dependientes hasta que se conoce la condición</title>
+<desc>Dos paneles. Sin saber si la persona tiene la condición, un primer positivo cambia la probabilidad del segundo de 5,85 por ciento a 18,1 por ciento: las pruebas parecen relacionadas. Sabiendo la condición, el primer resultado no cambia la probabilidad del segundo, que vale 90 por ciento si la tiene y 5 por ciento si no.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Una causa común crea una relación que desaparece al conocerla</text>
+<rect x="30" y="65" width="445" height="470" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="252" y="98" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Sin saber la condición</text>
+<ellipse cx="252" cy="175" rx="85" ry="32" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="252" y="181" font-size="18" text-anchor="middle" fill="#64748b">condición ?</text>
+<rect x="75" y="300" width="130" height="55" fill="#bae6fd" stroke="#334155" stroke-width="1.5"/>
+<text x="140" y="333" font-size="18" text-anchor="middle" fill="#0f172a">prueba 1</text>
+<rect x="300" y="300" width="130" height="55" fill="#bae6fd" stroke="#334155" stroke-width="1.5"/>
+<text x="365" y="333" font-size="18" text-anchor="middle" fill="#0f172a">prueba 2</text>
+<line x1="205" y1="327" x2="298" y2="327" stroke="#dc2626" stroke-width="3"/>
+<text x="252" y="318" font-size="16" text-anchor="middle" fill="#dc2626">relacionadas</text>
+<text x="252" y="405" font-size="16" text-anchor="middle" fill="#0f172a">P(prueba 2 positiva) = 5,85 %</text>
+<text x="252" y="432" font-size="16" text-anchor="middle" fill="#0f172a">P(2 positiva | 1 positiva) = 18,1 %</text>
+<text x="252" y="470" font-size="16" text-anchor="middle" fill="#334155">Un positivo es pista de la condición</text>
+<text x="252" y="494" font-size="16" text-anchor="middle" fill="#334155">y, por tanto, del otro positivo.</text>
+<rect x="525" y="65" width="445" height="470" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="747" y="98" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Sabiendo la condición</text>
+<ellipse cx="747" cy="175" rx="85" ry="32" fill="#fde68a" stroke="#334155" stroke-width="1.5"/>
+<text x="747" y="181" font-size="18" text-anchor="middle" fill="#0f172a">condición fijada</text>
+<rect x="570" y="300" width="130" height="55" fill="#bae6fd" stroke="#334155" stroke-width="1.5"/>
+<text x="635" y="333" font-size="18" text-anchor="middle" fill="#0f172a">prueba 1</text>
+<rect x="795" y="300" width="130" height="55" fill="#bae6fd" stroke="#334155" stroke-width="1.5"/>
+<text x="860" y="333" font-size="18" text-anchor="middle" fill="#0f172a">prueba 2</text>
+<line x1="710" y1="203" x2="650" y2="298" stroke="#334155" stroke-width="2.5"/>
+<line x1="784" y1="203" x2="850" y2="298" stroke="#334155" stroke-width="2.5"/>
+<text x="747" y="333" font-size="16" text-anchor="middle" fill="#16a34a">sin enlace</text>
+<text x="747" y="405" font-size="16" text-anchor="middle" fill="#0f172a">Si la tiene: P(2 positiva | 1 positiva) = 90 %</text>
+<text x="747" y="432" font-size="16" text-anchor="middle" fill="#0f172a">Si no la tiene: lo mismo, 5 %, con o sin el 1.º</text>
+<text x="747" y="470" font-size="16" text-anchor="middle" fill="#334155">Fijada la causa, cada prueba tiene su</text>
+<text x="747" y="494" font-size="16" text-anchor="middle" fill="#334155">propio azar y no informa de la otra.</text>
+</svg>

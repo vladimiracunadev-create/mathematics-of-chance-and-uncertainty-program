@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Efecto Berkson: probabilidad de la afección A en distintos grupos</title>
+<desc>Cuatro barras horizontales con la probabilidad de la afección A. En la población general vale 0,10 y es la misma si se conoce la afección B. Entre los hospitalizados sube a 0,35. Entre los hospitalizados que tienen B vuelve a 0,10 y entre los hospitalizados que no tienen B sube a 0,625.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="22" font-weight="bold" text-anchor="middle" fill="#0f172a">Dos afecciones independientes y un ingreso hospitalario</text>
+<line x1="380" y1="80" x2="380" y2="440" stroke="#334155" stroke-width="1.5"/>
+<line x1="940" y1="80" x2="940" y2="440" stroke="#cbd5e1" stroke-width="1"/>
+<text x="380" y="466" font-size="16" text-anchor="middle" fill="#334155">0</text>
+<text x="660" y="466" font-size="16" text-anchor="middle" fill="#334155">0,5</text>
+<text x="940" y="466" font-size="16" text-anchor="middle" fill="#334155">1</text>
+<line x1="660" y1="80" x2="660" y2="440" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="6 6"/>
+<text x="365" y="130" font-size="16" text-anchor="end" fill="#0f172a">P(A), población general</text>
+<rect x="380" y="105" width="56" height="42" fill="#94a3b8" stroke="#334155"/>
+<text x="448" y="133" font-size="16" fill="#0f172a">0,100</text>
+<text x="365" y="210" font-size="16" text-anchor="end" fill="#0f172a">P(A | hospitalizado)</text>
+<rect x="380" y="185" width="196" height="42" fill="#38bdf8" stroke="#334155"/>
+<text x="588" y="213" font-size="16" fill="#0f172a">0,350</text>
+<text x="365" y="290" font-size="16" text-anchor="end" fill="#0f172a">P(A | hospitalizado, con B)</text>
+<rect x="380" y="265" width="56" height="42" fill="#34d399" stroke="#334155"/>
+<text x="448" y="293" font-size="16" fill="#0f172a">0,100</text>
+<text x="365" y="370" font-size="16" text-anchor="end" fill="#0f172a">P(A | hospitalizado, sin B)</text>
+<rect x="380" y="345" width="350" height="42" fill="#fbbf24" stroke="#334155"/>
+<text x="742" y="373" font-size="16" fill="#0f172a">0,625</text>
+<text x="500" y="508" font-size="16" text-anchor="middle" fill="#334155">Entre hospitalizados, no tener B hace más probable tener A: B «explica» el ingreso.</text>
+</svg>

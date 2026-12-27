@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cribado en dos etapas sobre cien mil personas con prevalencia del 2 por ciento</title>
+<desc>Tres barras apiladas. Población: 2000 con la condición y 98000 sin ella. Tras la primera prueba hay 21500 positivos, de ellos 1900 verdaderos y 19600 falsos, con valor predictivo de 8,8 por ciento. Tras la segunda hay 1906 positivos, 1710 verdaderos y 196 falsos, con valor predictivo de 89,7 por ciento.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Dos pruebas en serie concentran los casos verdaderos</text>
+<text x="40" y="95" font-size="18" font-weight="bold" fill="#0f172a">Población: 100 000</text>
+<rect x="40" y="105" width="920" height="46" fill="#94a3b8" stroke="#334155" stroke-width="2"/>
+<rect x="40" y="105" width="18" height="46" fill="#dc2626" stroke="#334155"/>
+<text x="70" y="136" font-size="16" fill="#0f172a">2 000 con la condición (rojo, 2 %)</text>
+<text x="960" y="136" font-size="16" text-anchor="end" fill="#0f172a">98 000 sin ella (gris)</text>
+<text x="40" y="215" font-size="18" font-weight="bold" fill="#0f172a">Tras la prueba 1 (sens. 0,95, esp. 0,80): 21 500 positivos</text>
+<rect x="40" y="225" width="920" height="46" fill="#94a3b8" stroke="#334155" stroke-width="2"/>
+<rect x="40" y="225" width="81" height="46" fill="#dc2626" stroke="#334155"/>
+<text x="130" y="256" font-size="16" fill="#0f172a">1 900 verdaderos (8,8 %)</text>
+<text x="960" y="256" font-size="16" text-anchor="end" fill="#0f172a">19 600 falsos positivos</text>
+<text x="40" y="335" font-size="18" font-weight="bold" fill="#0f172a">Tras la prueba 2 (sens. 0,90, esp. 0,99): 1 906 positivos</text>
+<rect x="40" y="345" width="920" height="46" fill="#94a3b8" stroke="#334155" stroke-width="2"/>
+<rect x="40" y="345" width="825" height="46" fill="#dc2626" stroke="#334155"/>
+<text x="60" y="376" font-size="16" fill="#ffffff">1 710 verdaderos (89,7 %)</text>
+<text x="960" y="376" font-size="16" text-anchor="end" fill="#0f172a">196</text>
+<text x="500" y="440" font-size="18" text-anchor="middle" fill="#0f172a">Sensibilidad global: 0,95 × 0,90 = 0,855. Falsos positivos finales: 196 de 98 000.</text>
+<rect x="30" y="465" width="940" height="75" rx="10" fill="#e2e8f0" stroke="#334155"/>
+<text x="50" y="497" font-size="18" fill="#0f172a">La segunda prueba solo se aplica a los positivos de la primera; la combinación funciona</text>
+<text x="50" y="526" font-size="18" fill="#0f172a">si los errores de las dos pruebas son independientes dada la situación real.</text>
+</svg>

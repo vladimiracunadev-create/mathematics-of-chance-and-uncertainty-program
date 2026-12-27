@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cadena de tres corazones seguidos sin reposición</title>
+<desc>Tres cajas encadenadas: primera carta corazón con 13/52, segunda con 12/51 y tercera con 11/50. El producto es 11/850, aproximadamente 0,0129. Debajo se muestra cómo disminuyen los corazones y las cartas restantes en cada paso.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Tres corazones seguidos: una cadena de condicionales</text>
+<rect x="30" y="80" width="260" height="130" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="160" y="115" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">1.ª carta</text>
+<text x="160" y="150" font-size="18" text-anchor="middle" fill="#0f172a">P(C₁) = 13/52</text>
+<text x="160" y="180" font-size="16" text-anchor="middle" fill="#475569">13 corazones de 52</text>
+<rect x="370" y="80" width="260" height="130" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="500" y="115" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">2.ª carta</text>
+<text x="500" y="150" font-size="18" text-anchor="middle" fill="#0f172a">P(C₂ | C₁) = 12/51</text>
+<text x="500" y="180" font-size="16" text-anchor="middle" fill="#475569">12 corazones de 51</text>
+<rect x="710" y="80" width="260" height="130" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="840" y="115" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">3.ª carta</text>
+<text x="840" y="150" font-size="18" text-anchor="middle" fill="#0f172a">P(C₃ | C₁C₂) = 11/50</text>
+<text x="840" y="180" font-size="16" text-anchor="middle" fill="#475569">11 corazones de 50</text>
+<text x="330" y="150" font-size="30" text-anchor="middle" fill="#334155">×</text>
+<text x="670" y="150" font-size="30" text-anchor="middle" fill="#334155">×</text>
+<rect x="30" y="270" width="940" height="110" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="500" y="310" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">P(C₁ ∩ C₂ ∩ C₃) = 13/52 × 12/51 × 11/50 = 11/850 ≈ 0,0129</text>
+<text x="500" y="350" font-size="18" text-anchor="middle" fill="#0f172a">Mismo valor que C(13,3) / C(52,3): combinaciones de tres corazones entre todas las de tres cartas.</text>
+<text x="500" y="425" font-size="18" text-anchor="middle" fill="#0f172a">Cada paso quita una carta del mazo y, si salió corazón, también un corazón:</text>
+<text x="500" y="455" font-size="18" text-anchor="middle" fill="#0f172a">numerador y denominador bajan de uno en uno.</text>
+<text x="500" y="505" font-size="17" text-anchor="middle" fill="#475569">Si el segundo factor fuera 13/52, se habría supuesto reposición o independencia sin justificarlo.</text>
+</svg>

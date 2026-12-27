@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Puntuación de Brier de cuatro pronosticadores y su descomposición</title>
+<desc>Cuatro barras horizontales con la puntuación de Brier, menor es mejor: calibrado 0,1784, subconfiado 0,1899, sobreconfiado 0,1914 y climatología 0,2050. Una línea marca la incertidumbre del problema, 0,2048. Cada barra indica su término de fiabilidad REL y su término de resolución RES. La puntuación es REL menos RES más la incertidumbre.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="34" font-size="22" font-weight="bold" text-anchor="middle" fill="#0f172a">Puntuación de Brier: menos es mejor</text>
+<line x1="260" y1="75" x2="260" y2="440" stroke="#334155" stroke-width="1.5"/>
+<line x1="669.6" y1="75" x2="669.6" y2="440" stroke="#b91c1c" stroke-width="2.5" stroke-dasharray="8 6"/>
+<text x="669" y="466" font-size="16" text-anchor="middle" fill="#b91c1c">UNC = 0,2048</text>
+<text x="260" y="466" font-size="16" text-anchor="middle" fill="#334155">0</text>
+<text x="250" y="124" font-size="16" text-anchor="end" fill="#0f172a">calibrado</text>
+<rect x="260" y="98" width="357" height="38" fill="#34d399" stroke="#334155"/>
+<text x="607" y="124" font-size="16" text-anchor="end" fill="#0f172a">0,1784</text>
+<text x="700" y="124" font-size="15" fill="#334155">REL 0,0002 · RES 0,0266</text>
+<text x="250" y="214" font-size="16" text-anchor="end" fill="#0f172a">subconfiado</text>
+<rect x="260" y="188" width="380" height="38" fill="#38bdf8" stroke="#334155"/>
+<text x="630" y="214" font-size="16" text-anchor="end" fill="#0f172a">0,1899</text>
+<text x="725" y="214" font-size="15" fill="#334155">REL 0,0114 · RES 0,0263</text>
+<text x="250" y="304" font-size="16" text-anchor="end" fill="#0f172a">sobreconfiado</text>
+<rect x="260" y="278" width="383" height="38" fill="#fb923c" stroke="#334155"/>
+<text x="633" y="304" font-size="16" text-anchor="end" fill="#0f172a">0,1914</text>
+<text x="728" y="304" font-size="15" fill="#334155">REL 0,0120 · RES 0,0254</text>
+<text x="250" y="394" font-size="16" text-anchor="end" fill="#0f172a">climatología</text>
+<rect x="260" y="368" width="410" height="38" fill="#cbd5e1" stroke="#334155"/>
+<text x="682" y="394" font-size="16" fill="#0f172a">0,2050</text>
+<text x="755" y="394" font-size="15" fill="#334155">REL 0,0002 · RES 0,0000</text>
+<text x="500" y="510" font-size="16" text-anchor="middle" fill="#334155">Brier = REL − RES + UNC. Bajar REL (calibrar) y subir RES (discriminar) mejora la puntuación.</text>
+<text x="500" y="534" font-size="16" text-anchor="middle" fill="#334155">Escala: 2 000 píxeles por unidad. Datos sintéticos, 20 000 días.</text>
+</svg>

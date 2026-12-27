@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Falsos positivos coincidentes por una muestra difícil</title>
+<desc>De 1000 muestras sin la condición, la prueba A da 50 falsos positivos y la prueba B otros 50. Con una causa común, 30 coinciden en ambas; si fueran independientes coincidirían unas 2,5. Una de cada doce muestras es difícil y en ellas cada prueba falla con probabilidad 0,6.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">1000 muestras sin la condición</text>
+<text x="40" y="100" font-size="18" fill="#0f172a">Muestras normales (917): sin falsos positivos</text>
+<rect x="40" y="115" width="917" height="40" fill="#e2e8f0" stroke="#334155"/>
+<text x="40" y="195" font-size="18" fill="#0f172a">Muestras difíciles (83): cada prueba falla con probabilidad 0,6</text>
+<rect x="40" y="210" width="83" height="40" fill="#fde68a" stroke="#334155"/>
+<text x="135" y="238" font-size="16" fill="#0f172a">una de cada doce muestras</text>
+<text x="40" y="310" font-size="18" fill="#0f172a">Falsos positivos de la prueba A</text>
+<rect x="40" y="322" width="50" height="30" fill="#38bdf8" stroke="#334155"/>
+<text x="100" y="344" font-size="16" fill="#0f172a">50</text>
+<text x="40" y="385" font-size="18" fill="#0f172a">Falsos positivos de la prueba B</text>
+<rect x="40" y="397" width="50" height="30" fill="#38bdf8" stroke="#334155"/>
+<text x="100" y="419" font-size="16" fill="#0f172a">50</text>
+<text x="400" y="310" font-size="18" fill="#0f172a">Coinciden en A y B (causa común)</text>
+<rect x="400" y="322" width="30" height="30" fill="#dc2626" stroke="#334155"/>
+<text x="440" y="344" font-size="16" fill="#0f172a">30</text>
+<text x="400" y="385" font-size="18" fill="#0f172a">Coincidirían si fueran independientes</text>
+<rect x="400" y="397" width="2.5" height="30" fill="#16a34a" stroke="#334155"/>
+<text x="440" y="419" font-size="16" fill="#0f172a">2,5</text>
+<rect x="30" y="455" width="940" height="85" rx="10" fill="#e2e8f0" stroke="#334155"/>
+<text x="50" y="487" font-size="18" fill="#0f172a">Las coincidencias son doce veces más frecuentes que con independencia (30 frente a 2,5).</text>
+<text x="50" y="517" font-size="18" fill="#0f172a">Por eso la razón conjunta es 27 y no 324, y un doble positivo vale mucho menos de lo supuesto.</text>
+</svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Efecto del umbral de la alarma sobre la sensibilidad, el valor predictivo y las falsas alarmas</title>
+<desc>Cinco umbrales de una puntuación gaussiana, con piezas sanas N(0,1), defectuosas N(3,1) y prevalencia de 1 por mil. Con umbral 2,0 la sensibilidad es 0,841 y el valor predictivo 0,036 con 2 273 falsas alarmas por cada 100 000 piezas. Con umbral 4,0 la sensibilidad es 0,159 y el valor predictivo 0,834 con 3 falsas alarmas.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="34" font-size="22" font-weight="bold" text-anchor="middle" fill="#0f172a">Subir el umbral: menos falsas alarmas, pero también menos detecciones</text>
+<text x="300" y="76" font-size="16" font-weight="bold" text-anchor="middle" fill="#0f172a">Valor predictivo positivo</text>
+<text x="700" y="76" font-size="16" font-weight="bold" text-anchor="middle" fill="#0f172a">Sensibilidad</text>
+<text x="905" y="76" font-size="16" font-weight="bold" text-anchor="middle" fill="#0f172a">Falsas</text>
+<text x="905" y="94" font-size="16" text-anchor="middle" fill="#334155">por 100 000</text>
+<line x1="170" y1="100" x2="170" y2="470" stroke="#334155" stroke-width="1.5"/>
+<line x1="500" y1="100" x2="500" y2="470" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="590" y1="100" x2="590" y2="470" stroke="#334155" stroke-width="1.5"/>
+<line x1="840" y1="100" x2="840" y2="470" stroke="#cbd5e1" stroke-width="1"/>
+<text x="170" y="494" font-size="16" text-anchor="middle" fill="#334155">0</text>
+<text x="500" y="494" font-size="16" text-anchor="middle" fill="#334155">1</text>
+<text x="590" y="494" font-size="16" text-anchor="middle" fill="#334155">0</text>
+<text x="840" y="494" font-size="16" text-anchor="middle" fill="#334155">1</text>
+<text x="150" y="146" font-size="17" text-anchor="end" fill="#0f172a">umbral 2,0</text>
+<rect x="170" y="126" width="12" height="30" fill="#f87171" stroke="#334155"/>
+<text x="194" y="147" font-size="16" fill="#0f172a">0,036</text>
+<rect x="590" y="126" width="210" height="30" fill="#38bdf8" stroke="#334155"/>
+<text x="808" y="147" font-size="16" fill="#0f172a">0,841</text>
+<text x="905" y="147" font-size="17" text-anchor="middle" fill="#0f172a">2 273</text>
+<text x="150" y="226" font-size="17" text-anchor="end" fill="#0f172a">umbral 2,5</text>
+<rect x="170" y="206" width="33" height="30" fill="#fb923c" stroke="#334155"/>
+<text x="215" y="227" font-size="16" fill="#0f172a">0,100</text>
+<rect x="590" y="206" width="173" height="30" fill="#38bdf8" stroke="#334155"/>
+<text x="771" y="227" font-size="16" fill="#0f172a">0,692</text>
+<text x="905" y="227" font-size="17" text-anchor="middle" fill="#0f172a">620</text>
+<text x="150" y="306" font-size="17" text-anchor="end" fill="#0f172a">umbral 3,0</text>
+<rect x="170" y="286" width="89" height="30" fill="#fbbf24" stroke="#334155"/>
+<text x="271" y="307" font-size="16" fill="#0f172a">0,271</text>
+<rect x="590" y="286" width="125" height="30" fill="#38bdf8" stroke="#334155"/>
+<text x="723" y="307" font-size="16" fill="#0f172a">0,500</text>
+<text x="905" y="307" font-size="17" text-anchor="middle" fill="#0f172a">135</text>
+<text x="150" y="386" font-size="17" text-anchor="end" fill="#0f172a">umbral 3,5</text>
+<rect x="170" y="366" width="188" height="30" fill="#a3e635" stroke="#334155"/>
+<text x="370" y="387" font-size="16" fill="#0f172a">0,570</text>
+<rect x="590" y="366" width="77" height="30" fill="#38bdf8" stroke="#334155"/>
+<text x="675" y="387" font-size="16" fill="#0f172a">0,309</text>
+<text x="905" y="387" font-size="17" text-anchor="middle" fill="#0f172a">23</text>
+<text x="150" y="446" font-size="17" text-anchor="end" fill="#0f172a">umbral 4,0</text>
+<rect x="170" y="426" width="275" height="30" fill="#34d399" stroke="#334155"/>
+<text x="457" y="447" font-size="16" fill="#0f172a">0,834</text>
+<rect x="590" y="426" width="40" height="30" fill="#38bdf8" stroke="#334155"/>
+<text x="642" y="447" font-size="16" fill="#0f172a">0,159</text>
+<text x="905" y="447" font-size="17" text-anchor="middle" fill="#0f172a">3</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#334155">Sanas ~ N(0,1), defectuosas ~ N(3,1), prevalencia 1 por mil. Datos sintéticos.</text>
+</svg>

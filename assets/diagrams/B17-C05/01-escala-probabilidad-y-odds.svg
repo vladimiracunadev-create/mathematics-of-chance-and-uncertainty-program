@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Dos escalas para lo mismo: probabilidad y odds</title>
+<desc>Dos rectas paralelas. La de arriba va de 0 a 1 en probabilidad, con marcas en 0,1, 0,2, 0,5, 0,75 y 0,9. La de abajo muestra los odds correspondientes: 1 a 9, 1 a 4, 1 a 1, 3 a 1 y 9 a 1. Líneas de unión conectan cada probabilidad con su odds; la recta de odds muestra solo la correspondencia y no está a escala, porque los odds crecen sin límite cuando la probabilidad se acerca a 1.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La misma incertidumbre, dos formas de contarla</text>
+<text x="60" y="110" font-size="18" fill="#0f172a" font-weight="bold">Probabilidad p</text>
+<line x1="100" y1="170" x2="900" y2="170" stroke="#334155" stroke-width="3"/>
+<g stroke="#334155" stroke-width="2">
+<line x1="100" y1="160" x2="100" y2="180"/>
+<line x1="180" y1="160" x2="180" y2="180"/>
+<line x1="260" y1="160" x2="260" y2="180"/>
+<line x1="500" y1="160" x2="500" y2="180"/>
+<line x1="700" y1="160" x2="700" y2="180"/>
+<line x1="820" y1="160" x2="820" y2="180"/>
+<line x1="900" y1="160" x2="900" y2="180"/>
+</g>
+<g font-size="16" text-anchor="middle" fill="#0f172a">
+<text x="100" y="205">0</text>
+<text x="180" y="205">0,1</text>
+<text x="260" y="205">0,2</text>
+<text x="500" y="205">0,5</text>
+<text x="700" y="205">0,75</text>
+<text x="820" y="205">0,9</text>
+<text x="900" y="205">1</text>
+</g>
+<text x="60" y="330" font-size="18" fill="#0f172a" font-weight="bold">Odds a favor</text>
+<line x1="100" y1="390" x2="900" y2="390" stroke="#334155" stroke-width="3"/>
+<g stroke="#334155" stroke-width="2">
+<line x1="180" y1="380" x2="180" y2="400"/>
+<line x1="260" y1="380" x2="260" y2="400"/>
+<line x1="500" y1="380" x2="500" y2="400"/>
+<line x1="700" y1="380" x2="700" y2="400"/>
+<line x1="820" y1="380" x2="820" y2="400"/>
+</g>
+<g font-size="16" text-anchor="middle" fill="#0f172a">
+<text x="180" y="425">1 a 9</text>
+<text x="260" y="425">1 a 4</text>
+<text x="500" y="425">1 a 1</text>
+<text x="700" y="425">3 a 1</text>
+<text x="820" y="425">9 a 1</text>
+</g>
+<g stroke="#38bdf8" stroke-width="2" stroke-dasharray="6 5">
+<line x1="180" y1="215" x2="180" y2="375"/>
+<line x1="260" y1="215" x2="260" y2="375"/>
+<line x1="500" y1="215" x2="500" y2="375"/>
+<line x1="700" y1="215" x2="700" y2="375"/>
+<line x1="820" y1="215" x2="820" y2="375"/>
+</g>
+<text x="100" y="425" font-size="16" fill="#334155" text-anchor="middle">0</text>
+<text x="930" y="395" font-size="16" fill="#334155" text-anchor="middle">∞</text>
+<text x="500" y="485" font-size="16" text-anchor="middle" fill="#334155">Fórmulas: odds = p / (1 − p) y p = odds / (1 + odds).</text>
+<text x="500" y="515" font-size="16" text-anchor="middle" fill="#334155">Cerca de 0 las dos escalas casi coinciden; cerca de 1 los odds se disparan.</text>
+</svg>

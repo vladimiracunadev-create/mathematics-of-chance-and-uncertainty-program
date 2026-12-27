@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Calibrado en conjunto pero no dentro de cada subgrupo</title>
+<desc>Cuatro barras horizontales. El pronóstico único vale 0,40. La frecuencia observada en todo el conjunto vale 0,40, de modo que parece calibrado. En el subgrupo A la frecuencia es 0,20 y en el subgrupo B es 0,60, de modo que dentro de cada subgrupo el pronóstico es incorrecto. La puntuación de Brier es 0,24 con un solo pronóstico y 0,20 con un pronóstico por subgrupo.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="34" font-size="22" font-weight="bold" text-anchor="middle" fill="#0f172a">Un pronóstico único: bien en promedio, mal en cada grupo</text>
+<line x1="300" y1="75" x2="300" y2="400" stroke="#334155" stroke-width="1.5"/>
+<line x1="540" y1="75" x2="540" y2="400" stroke="#b91c1c" stroke-width="2.5" stroke-dasharray="8 6"/>
+<line x1="900" y1="75" x2="900" y2="400" stroke="#cbd5e1" stroke-width="1"/>
+<text x="300" y="426" font-size="16" text-anchor="middle" fill="#334155">0</text>
+<text x="540" y="426" font-size="16" text-anchor="middle" fill="#b91c1c">0,40</text>
+<text x="900" y="426" font-size="16" text-anchor="middle" fill="#334155">1</text>
+<text x="285" y="124" font-size="16" text-anchor="end" fill="#0f172a">pronóstico emitido</text>
+<rect x="300" y="98" width="240" height="38" fill="#94a3b8" stroke="#334155"/>
+<text x="552" y="124" font-size="16" fill="#0f172a">0,40</text>
+<text x="285" y="184" font-size="16" text-anchor="end" fill="#0f172a">frecuencia, todos</text>
+<rect x="300" y="158" width="240" height="38" fill="#34d399" stroke="#334155"/>
+<text x="552" y="184" font-size="16" fill="#0f172a">0,40</text>
+<text x="285" y="244" font-size="16" text-anchor="end" fill="#0f172a">frecuencia, grupo A</text>
+<rect x="300" y="218" width="120" height="38" fill="#38bdf8" stroke="#334155"/>
+<text x="432" y="244" font-size="16" fill="#0f172a">0,20</text>
+<text x="285" y="304" font-size="16" text-anchor="end" fill="#0f172a">frecuencia, grupo B</text>
+<rect x="300" y="278" width="360" height="38" fill="#fb923c" stroke="#334155"/>
+<text x="672" y="304" font-size="16" fill="#0f172a">0,60</text>
+<text x="500" y="470" font-size="17" text-anchor="middle" fill="#0f172a">Brier con el pronóstico único: 0,24. Brier con un pronóstico por grupo: 0,20.</text>
+<text x="500" y="500" font-size="16" text-anchor="middle" fill="#334155">Estar calibrado en promedio no basta: la calibración también se pide dentro de cada subgrupo.</text>
+</svg>
