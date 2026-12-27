@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cuerdas y cruces para contar regiones</title>
+<desc>Con cuatro puntos hay seis cuerdas y un cruce interior: regiones = 1 + 6 + 1 = 8. La regla general es 1 + C(n,2) + C(n,4).</desc>
+<rect width="1000" height="560" fill="#fbfbfd"/>
+<text x="500" y="48" font-size="24" text-anchor="middle" fill="#1f2937" font-weight="bold">Regiones = 1 + cuerdas + cruces interiores</text>
+<circle cx="290" cy="300" r="190" fill="#e8f1fd" stroke="#1f6feb" stroke-width="3"/>
+<line x1="424" y1="166" x2="156" y2="166" stroke="#4b5563" stroke-width="2.5"/>
+<line x1="156" y1="166" x2="156" y2="434" stroke="#4b5563" stroke-width="2.5"/>
+<line x1="156" y1="434" x2="424" y2="434" stroke="#4b5563" stroke-width="2.5"/>
+<line x1="424" y1="434" x2="424" y2="166" stroke="#4b5563" stroke-width="2.5"/>
+<line x1="424" y1="166" x2="156" y2="434" stroke="#e67e22" stroke-width="2.5"/>
+<line x1="156" y1="166" x2="424" y2="434" stroke="#e67e22" stroke-width="2.5"/>
+<circle cx="290" cy="300" r="9" fill="#e67e22"/>
+<circle cx="424" cy="166" r="9" fill="#1f2937"/>
+<circle cx="156" cy="166" r="9" fill="#1f2937"/>
+<circle cx="156" cy="434" r="9" fill="#1f2937"/>
+<circle cx="424" cy="434" r="9" fill="#1f2937"/>
+<text x="448" y="150" font-size="18" fill="#1f2937">A</text>
+<text x="118" y="150" font-size="18" fill="#1f2937">B</text>
+<text x="118" y="460" font-size="18" fill="#1f2937">C</text>
+<text x="448" y="460" font-size="18" fill="#1f2937">D</text>
+<rect x="560" y="120" width="380" height="330" rx="12" fill="#ffffff" stroke="#6b7280" stroke-width="2"/>
+<text x="750" y="165" font-size="20" text-anchor="middle" fill="#1f2937" font-weight="bold">Recuento con 4 puntos</text>
+<text x="750" y="215" font-size="19" text-anchor="middle" fill="#1f2937">Región inicial: 1</text>
+<text x="750" y="255" font-size="19" text-anchor="middle" fill="#1f2937">Cuerdas: 6, una región cada una</text>
+<text x="750" y="295" font-size="19" text-anchor="middle" fill="#1f2937">Cruce interior (naranja): 1</text>
+<text x="750" y="335" font-size="19" text-anchor="middle" fill="#1f2937">Total: 1 + 6 + 1 = 8</text>
+<text x="750" y="395" font-size="17" text-anchor="middle" fill="#1f2937">Cada cruce sale de 4 puntos:</text>
+<text x="750" y="425" font-size="17" text-anchor="middle" fill="#1f2937">C(4,4) = 1 cruce</text>
+<text x="500" y="520" font-size="18" text-anchor="middle" fill="#1f2937">Con n puntos: 1 + C(n,2) + C(n,4). Con 6 puntos son 31, no 32.</text>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>El número de Euclides con la lista 2, 3, 5, 7, 11, 13</title>
+<desc>El producto de la lista más uno deja resto 1 al dividirse entre cada primo de la lista, y sus factores 59 y 509 son primos nuevos.</desc>
+<rect x="0" y="0" width="1000" height="560" fill="#fbfcfe"/>
+<text x="500" y="42" font-size="22" text-anchor="middle" fill="#1d2733" font-weight="bold">Una lista «completa» de primos siempre deja un primo fuera</text>
+<g font-size="19" text-anchor="middle" fill="#1d2733">
+<rect x="60" y="80" width="130" height="90" rx="10" fill="#e7f0fb" stroke="#1f5fa8" stroke-width="2"/><text x="125" y="112" font-weight="bold">p = 2</text><text x="125" y="145">resto 1</text>
+<rect x="206" y="80" width="130" height="90" rx="10" fill="#e7f0fb" stroke="#1f5fa8" stroke-width="2"/><text x="271" y="112" font-weight="bold">p = 3</text><text x="271" y="145">resto 1</text>
+<rect x="352" y="80" width="130" height="90" rx="10" fill="#e7f0fb" stroke="#1f5fa8" stroke-width="2"/><text x="417" y="112" font-weight="bold">p = 5</text><text x="417" y="145">resto 1</text>
+<rect x="498" y="80" width="130" height="90" rx="10" fill="#e7f0fb" stroke="#1f5fa8" stroke-width="2"/><text x="563" y="112" font-weight="bold">p = 7</text><text x="563" y="145">resto 1</text>
+<rect x="644" y="80" width="130" height="90" rx="10" fill="#e7f0fb" stroke="#1f5fa8" stroke-width="2"/><text x="709" y="112" font-weight="bold">p = 11</text><text x="709" y="145">resto 1</text>
+<rect x="790" y="80" width="130" height="90" rx="10" fill="#e7f0fb" stroke="#1f5fa8" stroke-width="2"/><text x="855" y="112" font-weight="bold">p = 13</text><text x="855" y="145">resto 1</text>
+</g>
+<g stroke="#43505f" stroke-width="2.5" fill="none">
+<path d="M125 172 L125 215 L500 215"/><path d="M271 172 L271 215"/><path d="M417 172 L417 215"/><path d="M563 172 L563 215"/><path d="M709 172 L709 215"/><path d="M855 172 L855 215 L500 215"/>
+<path d="M500 215 L500 240"/>
+</g>
+<rect x="250" y="240" width="500" height="80" rx="10" fill="#fdf3dd" stroke="#9a6a00" stroke-width="2"/>
+<text x="500" y="274" font-size="20" text-anchor="middle" fill="#1d2733" font-weight="bold">N = 2·3·5·7·11·13 + 1 = 30031</text>
+<text x="500" y="303" font-size="18" text-anchor="middle" fill="#1d2733">Ningún primo de la lista divide a N.</text>
+<path d="M500 322 L500 360" stroke="#43505f" stroke-width="2.5" fill="none"/>
+<rect x="210" y="360" width="580" height="80" rx="10" fill="#e6f4ea" stroke="#2e7d4f" stroke-width="2"/>
+<text x="500" y="394" font-size="20" text-anchor="middle" fill="#1d2733" font-weight="bold">30031 = 59 · 509</text>
+<text x="500" y="423" font-size="18" text-anchor="middle" fill="#1d2733">Dos primos nuevos: la lista no estaba completa.</text>
+<text x="500" y="482" font-size="17" text-anchor="middle" fill="#1d2733">N no tiene por qué ser primo: lo que se garantiza es que sus factores primos son nuevos.</text>
+<text x="500" y="512" font-size="17" text-anchor="middle" fill="#1d2733">Con otra lista, como {2, 3, 5, 7}, N = 211 sí es primo.</text>
+</svg>

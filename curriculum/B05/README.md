@@ -105,7 +105,7 @@ La primera figura es un mapa visual de las veintidós clases, ordenadas tal como
 
 ![Mapa de las veintidós clases del bloque en dos fases](../../assets/diagrams/B05/01-mapa-de-clases.svg)
 
-Fíjate en un detalle del mapa. Los identificadores del núcleo avanzan de dos en dos (C01, C03 y así hasta C19), mientras que los de la profundización avanzan de uno en uno (C21 a C32). Es un rasgo de la numeración heredada del programa y no indica dificultad. Lo que manda es la secuencia de estudio, que es la que sigue el mapa y la tabla de clases. Verás, además, que algunas clases del núcleo, como la de contraposición, usan sin avisar ideas que la fase de profundización formaliza después, por ejemplo las equivalencias. No es un descuido: primero se practica con intuición y luego se pone nombre y método a lo que ya se hacía.
+Fíjate en un detalle del mapa. Las clases se numeran de forma consecutiva, de C01 hasta la última, y el número indica el orden de estudio, no la dificultad. Lo que manda es la secuencia de estudio, que es la que sigue el mapa y la tabla de clases. Verás, además, que algunas clases del núcleo, como la de contraposición, usan sin avisar ideas que la fase de profundización formaliza después, por ejemplo las equivalencias. No es un descuido: primero se practica con intuición y luego se pone nombre y método a lo que ya se hacía.
 
 La segunda figura es el esquema de una implicación y sus tres parientes: la contrapositiva, la recíproca y la inversa. Es la imagen que más conviene tener en la cabeza, porque resume el error de razonamiento más extendido y la técnica de prueba más útil del bloque.
 

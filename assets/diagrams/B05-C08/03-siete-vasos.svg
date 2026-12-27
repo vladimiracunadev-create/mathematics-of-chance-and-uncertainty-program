@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Siete vasos: la paridad de los vasos boca abajo</title>
+<desc>Los valores de k, número de vasos boca abajo, de 0 a 7: solo los pares son alcanzables desde k igual a 0 volteando dos vasos cada vez.</desc>
+<defs><marker id="v" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#43505f"/></marker></defs>
+<rect x="0" y="0" width="1000" height="560" fill="#fbfcfe"/>
+<text x="500" y="42" font-size="22" text-anchor="middle" fill="#1d2733" font-weight="bold">k = número de vasos boca abajo; cada turno cambia k en 2, 0 o −2</text>
+<g font-size="26" text-anchor="middle" fill="#1d2733" font-weight="bold">
+<rect x="60" y="130" width="90" height="90" rx="12" fill="#e6f4ea" stroke="#2e7d4f" stroke-width="3"/><text x="105" y="187">0</text>
+<rect x="172" y="130" width="90" height="90" rx="12" fill="#fbe9e7" stroke="#b3402f" stroke-width="3"/><text x="217" y="187">1</text>
+<rect x="284" y="130" width="90" height="90" rx="12" fill="#e6f4ea" stroke="#2e7d4f" stroke-width="3"/><text x="329" y="187">2</text>
+<rect x="396" y="130" width="90" height="90" rx="12" fill="#fbe9e7" stroke="#b3402f" stroke-width="3"/><text x="441" y="187">3</text>
+<rect x="508" y="130" width="90" height="90" rx="12" fill="#e6f4ea" stroke="#2e7d4f" stroke-width="3"/><text x="553" y="187">4</text>
+<rect x="620" y="130" width="90" height="90" rx="12" fill="#fbe9e7" stroke="#b3402f" stroke-width="3"/><text x="665" y="187">5</text>
+<rect x="732" y="130" width="90" height="90" rx="12" fill="#e6f4ea" stroke="#2e7d4f" stroke-width="3"/><text x="777" y="187">6</text>
+<rect x="844" y="130" width="90" height="90" rx="12" fill="#fbe9e7" stroke="#b3402f" stroke-width="3"/><text x="889" y="187">7</text>
+</g>
+<g fill="none" stroke="#43505f" stroke-width="2.5" marker-end="url(#v)" marker-start="url(#v)">
+<path d="M105 120 Q217 70 329 120"/><path d="M329 120 Q441 70 553 120"/><path d="M553 120 Q665 70 777 120"/>
+</g>
+<text x="105" y="255" font-size="17" text-anchor="middle" fill="#2e7d4f" font-weight="bold">inicio</text>
+<text x="889" y="255" font-size="17" text-anchor="middle" fill="#b3402f" font-weight="bold">objetivo</text>
+<text x="500" y="320" font-size="19" text-anchor="middle" fill="#2e7d4f" font-weight="bold">Verde: valores pares, alcanzables (con las flechas de 2 en 2).</text>
+<text x="500" y="355" font-size="19" text-anchor="middle" fill="#b3402f" font-weight="bold">Rojo: valores impares, inalcanzables desde k = 0.</text>
+<text x="500" y="415" font-size="17" text-anchor="middle" fill="#1d2733">Dos vasos arriba: k sube 2. Dos abajo: baja 2. Uno de cada: no cambia.</text>
+<text x="500" y="445" font-size="17" text-anchor="middle" fill="#1d2733">La paridad de k se conserva, y 7 es impar mientras que 0 es par.</text>
+</svg>

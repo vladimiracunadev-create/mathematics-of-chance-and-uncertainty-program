@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>La contrapositiva en acción: decidir si 97 es primo</title>
+<desc>Los divisores primos 2, 3, 5 y 7 dejan restos distintos de cero al dividir 97; el 11 ya no hace falta porque su cuadrado supera a 97.</desc>
+<rect x="0" y="0" width="1000" height="560" fill="#fbfcfe"/>
+<text x="500" y="42" font-size="22" text-anchor="middle" fill="#1d2733" font-weight="bold">Si n fuese compuesto, tendría un divisor primo p con p² ≤ n</text>
+<text x="500" y="82" font-size="18" text-anchor="middle" fill="#1d2733">Para n = 97 solo hay que probar los primos con p² ≤ 97, es decir, 2, 3, 5 y 7.</text>
+<g font-size="20" text-anchor="middle" fill="#1d2733">
+<rect x="70" y="120" width="170" height="130" rx="10" fill="#e6f4ea" stroke="#2e7d4f" stroke-width="2"/>
+<text x="155" y="158" font-weight="bold">p = 2</text><text x="155" y="192">p² = 4 ≤ 97</text><text x="155" y="226">resto 1</text>
+<rect x="260" y="120" width="170" height="130" rx="10" fill="#e6f4ea" stroke="#2e7d4f" stroke-width="2"/>
+<text x="345" y="158" font-weight="bold">p = 3</text><text x="345" y="192">p² = 9 ≤ 97</text><text x="345" y="226">resto 1</text>
+<rect x="450" y="120" width="170" height="130" rx="10" fill="#e6f4ea" stroke="#2e7d4f" stroke-width="2"/>
+<text x="535" y="158" font-weight="bold">p = 5</text><text x="535" y="192">p² = 25 ≤ 97</text><text x="535" y="226">resto 2</text>
+<rect x="640" y="120" width="170" height="130" rx="10" fill="#e6f4ea" stroke="#2e7d4f" stroke-width="2"/>
+<text x="725" y="158" font-weight="bold">p = 7</text><text x="725" y="192">p² = 49 ≤ 97</text><text x="725" y="226">resto 6</text>
+<rect x="830" y="120" width="110" height="130" rx="10" fill="#eef0f3" stroke="#8a94a1" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="885" y="158" fill="#5b6470" font-weight="bold">p = 11</text><text x="885" y="192" fill="#5b6470" font-size="17">121 &gt; 97</text><text x="885" y="226" fill="#5b6470" font-size="17">no se prueba</text>
+</g>
+<line x1="70" y1="300" x2="940" y2="300" stroke="#43505f" stroke-width="2.5"/>
+<g font-size="17" text-anchor="middle" fill="#1d2733">
+<text x="155" y="335">0</text><text x="345" y="335">3</text><text x="535" y="335">6</text><text x="725" y="335">9</text><text x="915" y="335">12</text>
+</g>
+<g stroke="#43505f" stroke-width="2"><line x1="155" y1="292" x2="155" y2="308"/><line x1="345" y1="292" x2="345" y2="308"/><line x1="535" y1="292" x2="535" y2="308"/><line x1="725" y1="292" x2="725" y2="308"/><line x1="915" y1="292" x2="915" y2="308"/></g>
+<line x1="779" y1="270" x2="779" y2="300" stroke="#b3402f" stroke-width="3"/>
+<text x="779" y="278" font-size="17" text-anchor="middle" fill="#b3402f" font-weight="bold">√97 ≈ 9,85</text>
+<text x="500" y="395" font-size="18" text-anchor="middle" fill="#1d2733">Ningún resto es 0, luego 97 no tiene divisores primos hasta √97: 97 es primo.</text>
+<text x="500" y="435" font-size="18" text-anchor="middle" fill="#1d2733">Contrapositiva: «sin divisor primo ≤ √n» implica «n es primo».</text>
+<text x="500" y="475" font-size="18" text-anchor="middle" fill="#1d2733">Cuatro divisiones bastan, en lugar de probar todos los candidatos hasta 96.</text>
+</svg>

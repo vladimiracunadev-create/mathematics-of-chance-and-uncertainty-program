@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Coste de enumerar todos los coloreados</title>
+<desc>Con dos colores y k números hay 2 elevado a k coloreados. A diez millones de comprobaciones por segundo, 20 números tardan 0,1 s; 30, unos 107 s; 40, más de 30 horas; 60, miles de años.</desc>
+<rect width="1000" height="560" fill="#fbfbfd"/>
+<text x="500" y="48" font-size="24" text-anchor="middle" fill="#1f2937" font-weight="bold">Cada número más duplica el trabajo de enumerar</text>
+<text x="500" y="82" font-size="17" text-anchor="middle" fill="#1f2937">Máquina hipotética: diez millones de comprobaciones por segundo</text>
+<rect x="60" y="120" width="130" height="320" rx="10" fill="#ffffff" stroke="#6b7280" stroke-width="2"/>
+<text x="125" y="160" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="bold">k = 9</text>
+<text x="125" y="200" font-size="16" text-anchor="middle" fill="#1f2937">512 casos</text>
+<text x="125" y="240" font-size="16" text-anchor="middle" fill="#1f2937">menos de</text>
+<text x="125" y="262" font-size="16" text-anchor="middle" fill="#1f2937">un segundo</text>
+<rect x="205" y="120" width="130" height="320" rx="10" fill="#e9f7ee" stroke="#2e8b57" stroke-width="2"/>
+<text x="270" y="160" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="bold">k = 20</text>
+<text x="270" y="200" font-size="16" text-anchor="middle" fill="#1f2937">1 048 576</text>
+<text x="270" y="240" font-size="16" text-anchor="middle" fill="#1f2937">0,1 s</text>
+<rect x="350" y="120" width="130" height="320" rx="10" fill="#e8f1fd" stroke="#1f6feb" stroke-width="2"/>
+<text x="415" y="160" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="bold">k = 30</text>
+<text x="415" y="200" font-size="16" text-anchor="middle" fill="#1f2937">1,07·10^9</text>
+<text x="415" y="240" font-size="16" text-anchor="middle" fill="#1f2937">107 s</text>
+<rect x="495" y="120" width="130" height="320" rx="10" fill="#fef3e2" stroke="#e67e22" stroke-width="2"/>
+<text x="560" y="160" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="bold">k = 40</text>
+<text x="560" y="200" font-size="16" text-anchor="middle" fill="#1f2937">1,10·10^12</text>
+<text x="560" y="240" font-size="16" text-anchor="middle" fill="#1f2937">30,5 horas</text>
+<rect x="640" y="120" width="130" height="320" rx="10" fill="#fdecec" stroke="#c0392b" stroke-width="2"/>
+<text x="705" y="160" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="bold">k = 60</text>
+<text x="705" y="200" font-size="16" text-anchor="middle" fill="#1f2937">1,15·10^18</text>
+<text x="705" y="240" font-size="16" text-anchor="middle" fill="#1f2937">3 650 años</text>
+<text x="705" y="262" font-size="16" text-anchor="middle" fill="#1f2937">aprox.</text>
+<rect x="800" y="120" width="150" height="320" rx="10" fill="#ffffff" stroke="#6b7280" stroke-width="2"/>
+<text x="875" y="165" font-size="17" text-anchor="middle" fill="#1f2937" font-weight="bold">Qué hacer</text>
+<text x="875" y="205" font-size="15" text-anchor="middle" fill="#1f2937">Podar por</text>
+<text x="875" y="227" font-size="15" text-anchor="middle" fill="#1f2937">simetría</text>
+<text x="875" y="259" font-size="15" text-anchor="middle" fill="#1f2937">Dividir en</text>
+<text x="875" y="281" font-size="15" text-anchor="middle" fill="#1f2937">subproblemas</text>
+<text x="875" y="313" font-size="15" text-anchor="middle" fill="#1f2937">Emitir un</text>
+<text x="875" y="335" font-size="15" text-anchor="middle" fill="#1f2937">certificado</text>
+<text x="500" y="495" font-size="18" text-anchor="middle" fill="#1f2937">Toda poda debe justificarse como parte de la demostración.</text>
+</svg>

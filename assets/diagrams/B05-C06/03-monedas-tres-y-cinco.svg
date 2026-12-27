@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Inducción fuerte con monedas de 3 y de 5</title>
+<desc>Tres casos base, 8, 9 y 10, y tres cadenas que suman una moneda de 3 en cada paso hasta cubrir todos los importes desde 8.</desc>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#43505f"/></marker></defs>
+<rect x="0" y="0" width="1000" height="560" fill="#fbfcfe"/>
+<text x="500" y="42" font-size="22" text-anchor="middle" fill="#1d2733" font-weight="bold">Tres bases y un paso: de k − 2 a k + 1 añadiendo una moneda de 3</text>
+<g font-size="18" text-anchor="middle" fill="#1d2733">
+<rect x="60" y="85" width="170" height="70" rx="10" fill="#e7f0fb" stroke="#1f5fa8" stroke-width="2"/><text x="145" y="127">8 = 3 + 5</text>
+<rect x="290" y="85" width="170" height="70" rx="10" fill="#e6f4ea" stroke="#2e7d4f" stroke-width="2"/><text x="375" y="127">11 = 8 + 3</text>
+<rect x="520" y="85" width="170" height="70" rx="10" fill="#e6f4ea" stroke="#2e7d4f" stroke-width="2"/><text x="605" y="127">14 = 11 + 3</text>
+<rect x="750" y="85" width="170" height="70" rx="10" fill="#e6f4ea" stroke="#2e7d4f" stroke-width="2"/><text x="835" y="127">17 = 14 + 3</text>
+
+<rect x="60" y="195" width="170" height="70" rx="10" fill="#e7f0fb" stroke="#1f5fa8" stroke-width="2"/><text x="145" y="237">9 = 3 + 3 + 3</text>
+<rect x="290" y="195" width="170" height="70" rx="10" fill="#e6f4ea" stroke="#2e7d4f" stroke-width="2"/><text x="375" y="237">12 = 9 + 3</text>
+<rect x="520" y="195" width="170" height="70" rx="10" fill="#e6f4ea" stroke="#2e7d4f" stroke-width="2"/><text x="605" y="237">15 = 12 + 3</text>
+<rect x="750" y="195" width="170" height="70" rx="10" fill="#e6f4ea" stroke="#2e7d4f" stroke-width="2"/><text x="835" y="237">18 = 15 + 3</text>
+
+<rect x="60" y="305" width="170" height="70" rx="10" fill="#e7f0fb" stroke="#1f5fa8" stroke-width="2"/><text x="145" y="347">10 = 5 + 5</text>
+<rect x="290" y="305" width="170" height="70" rx="10" fill="#e6f4ea" stroke="#2e7d4f" stroke-width="2"/><text x="375" y="347">13 = 10 + 3</text>
+<rect x="520" y="305" width="170" height="70" rx="10" fill="#e6f4ea" stroke="#2e7d4f" stroke-width="2"/><text x="605" y="347">16 = 13 + 3</text>
+<rect x="750" y="305" width="170" height="70" rx="10" fill="#e6f4ea" stroke="#2e7d4f" stroke-width="2"/><text x="835" y="347">19 = 16 + 3</text>
+</g>
+<g stroke="#43505f" stroke-width="2.5" marker-end="url(#f)">
+<line x1="232" y1="120" x2="286" y2="120"/><line x1="462" y1="120" x2="516" y2="120"/><line x1="692" y1="120" x2="746" y2="120"/>
+<line x1="232" y1="230" x2="286" y2="230"/><line x1="462" y1="230" x2="516" y2="230"/><line x1="692" y1="230" x2="746" y2="230"/>
+<line x1="232" y1="340" x2="286" y2="340"/><line x1="462" y1="340" x2="516" y2="340"/><line x1="692" y1="340" x2="746" y2="340"/>
+</g>
+<text x="145" y="415" font-size="17" text-anchor="middle" fill="#1f5fa8" font-weight="bold">casos base</text>
+<text x="600" y="415" font-size="17" text-anchor="middle" fill="#2e7d4f" font-weight="bold">pasos: cada importe usa uno tres lugares atrás</text>
+<text x="500" y="468" font-size="17" text-anchor="middle" fill="#1d2733">Las tres filas cubren los restos 2, 0 y 1 al dividir entre 3.</text>
+<text x="500" y="500" font-size="17" text-anchor="middle" fill="#1d2733">El paso retrocede tres lugares, así que hacen falta tres bases.</text>
+</svg>

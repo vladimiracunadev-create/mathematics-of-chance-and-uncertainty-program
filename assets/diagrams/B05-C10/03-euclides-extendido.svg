@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" role="img" font-family="sans-serif">
+<title>Una construcción que entrega el testigo: Euclides extendido</title>
+<desc>Con las divisiones sucesivas de 240 entre 46 se obtiene el máximo común divisor 2 y, sustituyendo hacia atrás, los coeficientes 47 y -9 que cumplen 47 por 46 menos 9 por 240 igual a 2.</desc>
+<rect x="0" y="0" width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="23" text-anchor="middle" fill="#0f172a" font-weight="bold">Euclides extendido: de las divisiones al testigo</text>
+<rect x="50" y="85" width="380" height="330" rx="10" fill="#dbeafe" stroke="#334155" stroke-width="2"/>
+<text x="240" y="120" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">1. Divisiones sucesivas</text>
+<text x="85" y="170" font-size="18" fill="#0f172a">240 = 5·46 + 10</text>
+<text x="85" y="218" font-size="18" fill="#0f172a">46 = 4·10 + 6</text>
+<text x="85" y="266" font-size="18" fill="#0f172a">10 = 1·6 + 4</text>
+<text x="85" y="314" font-size="18" fill="#0f172a">6 = 1·4 + 2</text>
+<text x="85" y="362" font-size="18" fill="#0f172a">4 = 2·2 + 0</text>
+<text x="240" y="396" font-size="16" text-anchor="middle" fill="#0f172a">el último resto no nulo, 2, es el mcd</text>
+<line x1="440" y1="250" x2="500" y2="250" stroke="#334155" stroke-width="3"/>
+<polygon points="500,240 520,250 500,260" fill="#334155"/>
+<rect x="530" y="85" width="430" height="330" rx="10" fill="#dcfce7" stroke="#334155" stroke-width="2"/>
+<text x="745" y="120" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">2. Sustituir hacia atrás</text>
+<text x="555" y="170" font-size="18" fill="#0f172a">2 = 6 − 1·4</text>
+<text x="555" y="218" font-size="18" fill="#0f172a">  = 6 − (10 − 6) = 2·6 − 10</text>
+<text x="555" y="266" font-size="18" fill="#0f172a">  = 2(46 − 4·10) − 10</text>
+<text x="555" y="314" font-size="18" fill="#0f172a">  = 2·46 − 9·10</text>
+<text x="555" y="362" font-size="18" fill="#0f172a">  = 2·46 − 9(240 − 5·46)</text>
+<text x="555" y="396" font-size="18" fill="#0f172a" font-weight="bold">  = 47·46 − 9·240</text>
+<rect x="150" y="445" width="700" height="80" rx="10" fill="#fef9c3" stroke="#334155" stroke-width="2"/>
+<text x="500" y="478" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Verificación del testigo: x = 47, y = −9</text>
+<text x="500" y="508" font-size="18" text-anchor="middle" fill="#0f172a">47·46 = 2162 ; 9·240 = 2160 ; 2162 − 2160 = 2</text>
+</svg>
