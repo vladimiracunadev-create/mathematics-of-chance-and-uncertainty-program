@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="Arial, Helvetica, sans-serif">
+<title>Subproblemas por nivel con tres y con cuatro llamadas</title>
+<desc>Barras en escala logarítmica del número de subproblemas en cada nivel del árbol cuando cada llamada genera tres o cuatro hijas, como en Karatsuba frente a la multiplicación escolar.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" fill="#14213d" text-anchor="middle" font-weight="bold">Subproblemas por nivel: tres llamadas frente a cuatro</text>
+<text x="500" y="68" font-size="16" fill="#5b6472" text-anchor="middle">Altura de cada barra proporcional al número de cifras (escala logarítmica)</text>
+<rect x="110" y="410.0" width="52" height="30.0" fill="#1f6feb"/>
+<text x="136" y="402.0" font-size="16" fill="#14213d" text-anchor="middle">1</text>
+<rect x="168" y="410.0" width="52" height="30.0" fill="#b42318"/>
+<text x="194" y="402.0" font-size="16" fill="#14213d" text-anchor="middle">1</text>
+<text x="165" y="466" font-size="16" fill="#14213d" text-anchor="middle">nivel 0</text>
+<rect x="250" y="369.4" width="52" height="70.6" fill="#1f6feb"/>
+<text x="276" y="361.4" font-size="16" fill="#14213d" text-anchor="middle">3</text>
+<rect x="308" y="358.8" width="52" height="81.2" fill="#b42318"/>
+<text x="334" y="350.8" font-size="16" fill="#14213d" text-anchor="middle">4</text>
+<text x="305" y="466" font-size="16" fill="#14213d" text-anchor="middle">nivel 1</text>
+<rect x="390" y="328.9" width="52" height="111.1" fill="#1f6feb"/>
+<text x="416" y="320.9" font-size="16" fill="#14213d" text-anchor="middle">9</text>
+<rect x="448" y="307.6" width="52" height="132.4" fill="#b42318"/>
+<text x="474" y="299.6" font-size="16" fill="#14213d" text-anchor="middle">16</text>
+<text x="445" y="466" font-size="16" fill="#14213d" text-anchor="middle">nivel 2</text>
+<rect x="530" y="288.3" width="52" height="151.7" fill="#1f6feb"/>
+<text x="556" y="280.3" font-size="16" fill="#14213d" text-anchor="middle">27</text>
+<rect x="588" y="256.5" width="52" height="183.5" fill="#b42318"/>
+<text x="614" y="248.5" font-size="16" fill="#14213d" text-anchor="middle">64</text>
+<text x="585" y="466" font-size="16" fill="#14213d" text-anchor="middle">nivel 3</text>
+<rect x="670" y="247.8" width="52" height="192.2" fill="#1f6feb"/>
+<text x="696" y="239.8" font-size="16" fill="#14213d" text-anchor="middle">81</text>
+<rect x="728" y="205.3" width="52" height="234.7" fill="#b42318"/>
+<text x="754" y="197.3" font-size="16" fill="#14213d" text-anchor="middle">256</text>
+<text x="725" y="466" font-size="16" fill="#14213d" text-anchor="middle">nivel 4</text>
+<rect x="810" y="207.2" width="52" height="232.8" fill="#1f6feb"/>
+<text x="836" y="199.2" font-size="16" fill="#14213d" text-anchor="middle">243</text>
+<rect x="868" y="154.1" width="52" height="285.9" fill="#b42318"/>
+<text x="894" y="146.1" font-size="16" fill="#14213d" text-anchor="middle">1024</text>
+<text x="865" y="466" font-size="16" fill="#14213d" text-anchor="middle">nivel 5</text>
+<line x1="90" y1="440" x2="940" y2="440" stroke="#14213d" stroke-width="2"/>
+<rect x="170" y="492" width="22" height="18" fill="#1f6feb"/>
+<text x="200" y="507" font-size="16" fill="#14213d">3 llamadas</text>
+<rect x="340" y="492" width="22" height="18" fill="#b42318"/>
+<text x="370" y="507" font-size="16" fill="#14213d">4 llamadas</text>
+<text x="530" y="507" font-size="16" fill="#14213d">En el nivel 10: 59.049 frente a 1.048.576</text>
+</svg>

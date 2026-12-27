@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Asignación que satisface la fórmula de la entrada 0110</title>
+<desc>Tabla por instantes con las variables verdaderas: estado, posición del cabezal y regla elegida, para la computación que acepta la entrada 0110 adivinando el inicio del par de unos.</desc>
+<rect x="0" y="0" width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Lo que lee el solucionador: una computación entera como valores</text>
+<text x="500" y="66" font-size="16" text-anchor="middle" fill="#334155">Variables verdaderas para la entrada 0110, con T = 4 pasos</text>
+<rect x="40" y="90" width="920" height="44" fill="#1e3a8a"/>
+<text x="60" y="118" font-size="16" fill="#ffffff" font-weight="bold">Instante t</text>
+<text x="190" y="118" font-size="16" fill="#ffffff" font-weight="bold">Estado Q</text>
+<text x="310" y="118" font-size="16" fill="#ffffff" font-weight="bold">Cabezal H</text>
+<text x="440" y="118" font-size="16" fill="#ffffff" font-weight="bold">Regla elegida D</text>
+<text x="720" y="118" font-size="16" fill="#ffffff" font-weight="bold">Qué ocurre</text>
+<rect x="40" y="134" width="920" height="56" fill="#e0e7ff" stroke="#334155" stroke-width="1"/>
+<text x="60" y="168" font-size="16" fill="#0f172a">0</text>
+<text x="190" y="168" font-size="16" fill="#0f172a">q0</text>
+<text x="310" y="168" font-size="16" fill="#0f172a">celda 0</text>
+<text x="440" y="168" font-size="16" fill="#0f172a">regla 0: q0, lee 0, avanza</text>
+<text x="720" y="168" font-size="16" fill="#0f172a">el 0 no empieza par</text>
+<rect x="40" y="190" width="920" height="56" fill="#f1f5f9" stroke="#334155" stroke-width="1"/>
+<text x="60" y="224" font-size="16" fill="#0f172a">1</text>
+<text x="190" y="224" font-size="16" fill="#0f172a">q0</text>
+<text x="310" y="224" font-size="16" fill="#0f172a">celda 1</text>
+<text x="440" y="224" font-size="16" fill="#0f172a">regla 2: q0 a q1, lee 1</text>
+<text x="720" y="224" font-size="16" fill="#b91c1c" font-weight="bold">adivina: aquí empieza</text>
+<rect x="40" y="246" width="920" height="56" fill="#e0e7ff" stroke="#334155" stroke-width="1"/>
+<text x="60" y="280" font-size="16" fill="#0f172a">2</text>
+<text x="190" y="280" font-size="16" fill="#0f172a">q1</text>
+<text x="310" y="280" font-size="16" fill="#0f172a">celda 2</text>
+<text x="440" y="280" font-size="16" fill="#0f172a">regla 3: q1 a qa, lee 1</text>
+<text x="720" y="280" font-size="16" fill="#0f172a">segundo uno: acepta</text>
+<rect x="40" y="302" width="920" height="56" fill="#f1f5f9" stroke="#334155" stroke-width="1"/>
+<text x="60" y="336" font-size="16" fill="#0f172a">3</text>
+<text x="190" y="336" font-size="16" fill="#0f172a">qa</text>
+<text x="310" y="336" font-size="16" fill="#0f172a">celda 3</text>
+<text x="440" y="336" font-size="16" fill="#0f172a">regla 4: qa, lee 0, quieta</text>
+<text x="720" y="336" font-size="16" fill="#0f172a">espera sin cambiar</text>
+<rect x="40" y="358" width="920" height="56" fill="#e0e7ff" stroke="#334155" stroke-width="1"/>
+<text x="60" y="392" font-size="16" fill="#0f172a">4</text>
+<text x="190" y="392" font-size="16" fill="#0f172a">qa</text>
+<text x="310" y="392" font-size="16" fill="#0f172a">celda 3</text>
+<text x="440" y="392" font-size="16" fill="#0f172a">sin regla (último instante)</text>
+<text x="720" y="392" font-size="16" fill="#15803d" font-weight="bold">Q(4, qa) verdadera</text>
+<rect x="40" y="440" width="920" height="90" rx="8" fill="#fef9c3" stroke="#334155" stroke-width="1.5"/>
+<text x="500" y="474" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Cinta en todos los instantes: 0, 1, 1, 0 y blanco</text>
+<text x="500" y="502" font-size="15" text-anchor="middle" fill="#0f172a">Las cláusulas de marco copian cada celda de un instante al siguiente, salvo bajo el cabezal</text>
+</svg>

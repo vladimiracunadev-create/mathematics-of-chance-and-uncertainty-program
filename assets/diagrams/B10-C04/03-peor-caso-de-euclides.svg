@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Euclides en su peor caso frente a la división por tentativa</title>
+<desc>Para números de 10 a 50 bits, las barras azules muestran los pasos de Euclides con dos números de Fibonacci consecutivos, que crecen casi en línea recta con los bits; los números rojos son las divisiones de la tentativa, que se multiplican por unas 32 cada diez bits.</desc>
+<rect x="0" y="0" width="1000" height="560" fill="#fbfaf7"/>
+<text x="500" y="48" font-size="24" text-anchor="middle" fill="#1f2937" font-weight="bold">Lineal en los bits frente a exponencial en los bits</text>
+<line x1="100" y1="420" x2="920" y2="420" stroke="#374151" stroke-width="2"/>
+<rect x="130" y="361" width="70" height="59" fill="#93c5fd" stroke="#1f2937"/>
+<text x="165" y="353" font-size="17" text-anchor="middle" fill="#1f2937">14</text>
+<text x="165" y="446" font-size="17" text-anchor="middle" fill="#1f2937">10 bits</text>
+<text x="165" y="474" font-size="16" text-anchor="middle" fill="#c0392b">≈32</text>
+<rect x="290" y="302" width="70" height="118" fill="#93c5fd" stroke="#1f2937"/>
+<text x="325" y="294" font-size="17" text-anchor="middle" fill="#1f2937">28</text>
+<text x="325" y="446" font-size="17" text-anchor="middle" fill="#1f2937">20 bits</text>
+<text x="325" y="474" font-size="16" text-anchor="middle" fill="#c0392b">≈1.024</text>
+<rect x="450" y="244" width="70" height="176" fill="#93c5fd" stroke="#1f2937"/>
+<text x="485" y="236" font-size="17" text-anchor="middle" fill="#1f2937">42</text>
+<text x="485" y="446" font-size="17" text-anchor="middle" fill="#1f2937">30 bits</text>
+<text x="485" y="474" font-size="16" text-anchor="middle" fill="#c0392b">≈32.768</text>
+<rect x="610" y="185" width="70" height="235" fill="#93c5fd" stroke="#1f2937"/>
+<text x="645" y="177" font-size="17" text-anchor="middle" fill="#1f2937">56</text>
+<text x="645" y="446" font-size="17" text-anchor="middle" fill="#1f2937">40 bits</text>
+<text x="645" y="474" font-size="16" text-anchor="middle" fill="#c0392b">≈1.048.576</text>
+<rect x="770" y="122" width="70" height="298" fill="#93c5fd" stroke="#1f2937"/>
+<text x="805" y="114" font-size="17" text-anchor="middle" fill="#1f2937">71</text>
+<text x="805" y="446" font-size="17" text-anchor="middle" fill="#1f2937">50 bits</text>
+<text x="805" y="474" font-size="16" text-anchor="middle" fill="#c0392b">≈33.554.432</text>
+<text x="100" y="92" font-size="17" text-anchor="start" fill="#1d4ed8">azul: pasos de Euclides con dos Fibonacci consecutivos</text>
+<text x="100" y="118" font-size="17" text-anchor="start" fill="#c0392b">rojo: divisiones de la tentativa en un primo del mismo tamaño</text>
+<text x="500" y="525" font-size="16" text-anchor="middle" fill="#4b5563">Lo que cuenta es el número de bits, no el valor del número.</text>
+</svg>

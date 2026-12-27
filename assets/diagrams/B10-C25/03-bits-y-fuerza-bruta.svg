@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="Arial, Helvetica, sans-serif">
+<title>Tiempo de fuerza bruta según los bits de la clave</title>
+<desc>Barras en escala logarítmica con el tiempo para recorrer todas las claves de 40, 56, 64, 80 y 128 bits a mil millones de claves por segundo. Cada bit duplica el tiempo.</desc>
+<rect x="0" y="0" width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="22" text-anchor="middle" font-weight="bold" fill="#1b2533">Cada bit duplica el esfuerzo de búsqueda</text>
+<line x1="110" y1="400" x2="940" y2="400" stroke="#5b6678" stroke-width="2.5"/>
+<line x1="110" y1="90" x2="110" y2="400" stroke="#5b6678" stroke-width="2.5"/>
+<text x="96" y="405" font-size="14" text-anchor="end" fill="#1b2533">10^0</text>
+<text x="96" y="305" font-size="14" text-anchor="end" fill="#1b2533">10^10</text>
+<line x1="110" y1="300" x2="940" y2="300" stroke="#d5dbe5" stroke-width="1"/>
+<text x="96" y="205" font-size="14" text-anchor="end" fill="#1b2533">10^20</text>
+<line x1="110" y1="200" x2="940" y2="200" stroke="#d5dbe5" stroke-width="1"/>
+<text x="96" y="105" font-size="14" text-anchor="end" fill="#1b2533">10^30</text>
+<line x1="110" y1="100" x2="940" y2="100" stroke="#d5dbe5" stroke-width="1"/>
+<rect x="150" y="369.6" width="90" height="30.4" fill="#1f6feb"/>
+<text x="195" y="359.6" font-size="14" text-anchor="middle" fill="#1b2533">18 minutos</text>
+<text x="195" y="428" font-size="15" text-anchor="middle" font-weight="bold" fill="#1b2533">40 bits</text>
+<rect x="310" y="321.4" width="90" height="78.6" fill="#2e8b57"/>
+<text x="355" y="311.4" font-size="14" text-anchor="middle" fill="#1b2533">2,3 años</text>
+<text x="355" y="428" font-size="15" text-anchor="middle" font-weight="bold" fill="#1b2533">56 bits</text>
+<rect x="470" y="297.3" width="90" height="102.7" fill="#e67e22"/>
+<text x="515" y="287.3" font-size="14" text-anchor="middle" fill="#1b2533">585 años</text>
+<text x="515" y="428" font-size="15" text-anchor="middle" font-weight="bold" fill="#1b2533">64 bits</text>
+<rect x="630" y="249.2" width="90" height="150.8" fill="#8e44ad"/>
+<text x="675" y="239.2" font-size="14" text-anchor="middle" fill="#1b2533">38 millones de años</text>
+<text x="675" y="428" font-size="15" text-anchor="middle" font-weight="bold" fill="#1b2533">80 bits</text>
+<rect x="790" y="104.7" width="90" height="295.3" fill="#c0392b"/>
+<text x="835" y="94.7" font-size="14" text-anchor="middle" fill="#1b2533">10^22 años</text>
+<text x="835" y="428" font-size="15" text-anchor="middle" font-weight="bold" fill="#1b2533">128 bits</text>
+<text x="40" y="250" font-size="15" text-anchor="middle" fill="#1b2533" transform="rotate(-90 40 250)">Segundos (escala logarítmica)</text>
+<text x="525" y="480" font-size="15" text-anchor="middle" fill="#1b2533">Supuesto: mil millones de claves por segundo y recorrido completo</text>
+<text x="525" y="510" font-size="15" text-anchor="middle" fill="#1b2533">Si el generador de claves es defectuoso, los bits nominales no protegen</text>
+</svg>

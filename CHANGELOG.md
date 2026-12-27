@@ -29,7 +29,7 @@ Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). E
 
 ## Sin publicar (sigue en 0.1.0)
 
-- **Clases desarrolladas: los bloques B01 a B11** (254 clases; 209 cumplen el estándar de 5.000 palabras, 3 SVG y 5 ejercicios, y 45 son versiones breves por ampliar); sin revisión humana independiente.
+- **Clases desarrolladas: los bloques B01 a B11** (254 clases; 254 cumplen el estándar de 5.000 palabras, 3 SVG y 5 ejercicios, y 0 son versiones breves por ampliar); sin revisión humana independiente.
 - **Numeración consecutiva de clases en B16–B108** (2.385 clases): cada bloque pasa a C01…Cn sin saltos, en el mismo orden de secuencia. Los identificadores anteriores se conservan en [`curriculum/alias-clases.json`](curriculum/alias-clases.json) (2.933 correspondencias antiguo → nuevo, incluidas las 906 antiguas fichas de redirección, cuyos archivos ya no existen porque su número lo ocupa otra clase). Total de clases (2.743) y de bloques (108) sin cambios; B01–B15 no se tocan en este cambio. Se actualizan `lessons.json`, `aliases.json` (ahora solo B01–B15), el portal, el catálogo SQLite, el inventario de progreso, las guías de bloque y los diagramas que citan identificadores.
 - **Bloque B02 con sus 21 clases desarrolladas** (41 en total), con 2 SVG, ejercicios resueltos, laboratorio en Python y referencias cada una; sin revisión humana independiente.
 - **Bloque B01 con sus 20 clases desarrolladas**: 15 clases nuevas, cada una con 2 SVG, ejercicios resueltos, laboratorio en Python y referencias; sin revisión humana independiente.

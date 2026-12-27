@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Tabla de rutas R(f, c) para una cuadrícula de 4 por 4</title>
+<desc>Cuadrícula con las rutas hasta cada casilla: la primera fila y la primera columna valen 1 y cada casilla interior es la suma de la de arriba y la de la izquierda; R(3,3) = 20 = 10 + 10.</desc>
+<rect x="0" y="0" width="1000" height="560" fill="#fbfaf7"/>
+<text x="500" y="44" font-size="24" text-anchor="middle" fill="#1f2937" font-weight="bold">Cada casilla se calcula una sola vez</text>
+<g font-size="16" fill="#4b5563" text-anchor="middle">
+<text x="135" y="92">c = 0</text>
+<text x="205" y="92">1</text>
+<text x="275" y="92">2</text>
+<text x="345" y="92">3</text>
+<text x="415" y="92">4</text>
+</g>
+<g font-size="16" fill="#4b5563" text-anchor="end">
+<text x="92" y="141">f = 0</text>
+<text x="92" y="211">1</text>
+<text x="92" y="281">2</text>
+<text x="92" y="351">3</text>
+<text x="92" y="421">4</text>
+</g>
+<g stroke="#1f2937" stroke-width="1.5">
+<rect x="100" y="100" width="70" height="70" fill="#dcfce7"/>
+<rect x="170" y="100" width="70" height="70" fill="#dcfce7"/>
+<rect x="240" y="100" width="70" height="70" fill="#dcfce7"/>
+<rect x="310" y="100" width="70" height="70" fill="#dcfce7"/>
+<rect x="380" y="100" width="70" height="70" fill="#dcfce7"/>
+<rect x="100" y="170" width="70" height="70" fill="#dcfce7"/>
+<rect x="170" y="170" width="70" height="70" fill="#dbeafe"/>
+<rect x="240" y="170" width="70" height="70" fill="#dbeafe"/>
+<rect x="310" y="170" width="70" height="70" fill="#dbeafe"/>
+<rect x="380" y="170" width="70" height="70" fill="#dbeafe"/>
+<rect x="100" y="240" width="70" height="70" fill="#dcfce7"/>
+<rect x="170" y="240" width="70" height="70" fill="#dbeafe"/>
+<rect x="240" y="240" width="70" height="70" fill="#dbeafe"/>
+<rect x="310" y="240" width="70" height="70" fill="#fef08a"/>
+<rect x="380" y="240" width="70" height="70" fill="#dbeafe"/>
+<rect x="100" y="310" width="70" height="70" fill="#dcfce7"/>
+<rect x="170" y="310" width="70" height="70" fill="#dbeafe"/>
+<rect x="240" y="310" width="70" height="70" fill="#fef08a"/>
+<rect x="310" y="310" width="70" height="70" fill="#fde7cf"/>
+<rect x="380" y="310" width="70" height="70" fill="#dbeafe"/>
+<rect x="100" y="380" width="70" height="70" fill="#dcfce7"/>
+<rect x="170" y="380" width="70" height="70" fill="#dbeafe"/>
+<rect x="240" y="380" width="70" height="70" fill="#dbeafe"/>
+<rect x="310" y="380" width="70" height="70" fill="#dbeafe"/>
+<rect x="380" y="380" width="70" height="70" fill="#dbeafe"/>
+</g>
+<g font-size="22" fill="#1f2937" text-anchor="middle">
+<text x="135" y="143">1</text><text x="205" y="143">1</text><text x="275" y="143">1</text><text x="345" y="143">1</text><text x="415" y="143">1</text>
+<text x="135" y="213">1</text><text x="205" y="213">2</text><text x="275" y="213">3</text><text x="345" y="213">4</text><text x="415" y="213">5</text>
+<text x="135" y="283">1</text><text x="205" y="283">3</text><text x="275" y="283">6</text><text x="345" y="283">10</text><text x="415" y="283">15</text>
+<text x="135" y="353">1</text><text x="205" y="353">4</text><text x="275" y="353">10</text><text x="345" y="353">20</text><text x="415" y="353">35</text>
+<text x="135" y="423">1</text><text x="205" y="423">5</text><text x="275" y="423">15</text><text x="345" y="423">35</text><text x="415" y="423">70</text>
+</g>
+<g font-size="17" fill="#1f2937">
+<text x="520" y="150">Verde: casos base, 9 casillas.</text>
+<text x="520" y="185">Azul: se calculan una vez, 16 casillas.</text>
+<text x="520" y="220">Naranja: R(3, 3) = 20.</text>
+<text x="520" y="255">Amarillo: de ahí sale, 20 = 10 + 10.</text>
+<text x="520" y="310">Sin tabla, calcular R(4, 4) = 70</text>
+<text x="520" y="335">exige 139 llamadas.</text>
+<text x="520" y="375">Con tabla, 33 llamadas: 16 cálculos,</text>
+<text x="520" y="400">8 casos base y 9 consultas ya resueltas.</text>
+</g>
+</svg>

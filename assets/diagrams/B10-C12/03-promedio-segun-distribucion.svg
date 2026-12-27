@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>El promedio de la búsqueda lineal depende de la distribución</title>
+<desc>Gráfico de líneas para una lista de 9 elementos: el promedio de comparaciones baja de 9 a 5 al aumentar la probabilidad p de que el valor esté presente, entre el peor caso de 9 y el mejor caso de 1.</desc>
+<rect x="0" y="0" width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Mismo algoritmo, distinto promedio</text>
+<text x="500" y="64" font-size="16" text-anchor="middle" fill="#334155">Lista de 9 elementos, valor presente en posición uniforme con probabilidad p</text>
+<line x1="120" y1="450" x2="880" y2="450" stroke="#334155" stroke-width="2"/>
+<line x1="120" y1="100" x2="120" y2="450" stroke="#334155" stroke-width="2"/>
+<text x="120" y="478" font-size="15" text-anchor="middle" fill="#0f172a">0</text>
+<text x="310" y="478" font-size="15" text-anchor="middle" fill="#0f172a">0,25</text>
+<text x="500" y="478" font-size="15" text-anchor="middle" fill="#0f172a">0,5</text>
+<text x="690" y="478" font-size="15" text-anchor="middle" fill="#0f172a">0,75</text>
+<text x="880" y="478" font-size="15" text-anchor="middle" fill="#0f172a">1</text>
+<text x="500" y="508" font-size="16" text-anchor="middle" fill="#0f172a">Probabilidad p de que el valor esté en la lista</text>
+<text x="104" y="144" font-size="15" text-anchor="end" fill="#0f172a">9</text>
+<text x="104" y="280" font-size="15" text-anchor="end" fill="#0f172a">5</text>
+<text x="104" y="420" font-size="15" text-anchor="end" fill="#0f172a">1</text>
+<line x1="120" y1="144" x2="880" y2="144" stroke="#b91c1c" stroke-width="1.5" stroke-dasharray="8 6"/>
+<text x="140" y="128" font-size="15" fill="#b91c1c">Peor caso: 9 comparaciones</text>
+<line x1="120" y1="416" x2="880" y2="416" stroke="#15803d" stroke-width="1.5" stroke-dasharray="8 6"/>
+<text x="140" y="404" font-size="15" fill="#15803d">Mejor caso: 1 comparación</text>
+<line x1="120" y1="144" x2="880" y2="280" stroke="#1d4ed8" stroke-width="3"/>
+<circle cx="120" cy="144" r="6" fill="#1d4ed8"/>
+<circle cx="880" cy="280" r="6" fill="#1d4ed8"/>
+<circle cx="728" cy="253" r="7" fill="#f59e0b" stroke="#334155" stroke-width="1.5"/>
+<text x="716" y="232" font-size="16" text-anchor="end" fill="#0f172a" font-weight="bold">p = 0,8: promedio 5,8</text>
+<text x="400" y="330" font-size="16" fill="#1d4ed8" font-weight="bold">Promedio = 9 − 4p</text>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Bits que se ganan al acelerar la máquina</title>
+<desc>Barras horizontales: multiplicar la velocidad por mil, un millón, mil millones o un billón de millones solo añade 10, 20, 30 o 50 bits al tamaño de búsqueda exhaustiva alcanzable.</desc>
+<rect x="0" y="0" width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Acelerar la máquina apenas mueve el exponente</text>
+<text x="500" y="72" font-size="16" text-anchor="middle" fill="#334155">Bits adicionales de una búsqueda 2^n que cabe en el mismo tiempo</text>
+<line x1="300" y1="100" x2="300" y2="400" stroke="#334155" stroke-width="2"/>
+<text x="40" y="150" font-size="17" fill="#0f172a">Velocidad x 1 000</text>
+<rect x="300" y="125" width="120" height="40" fill="#93c5fd" stroke="#334155" stroke-width="1.5"/>
+<text x="435" y="152" font-size="17" fill="#0f172a">+10 bits</text>
+<text x="40" y="230" font-size="17" fill="#0f172a">Velocidad x 10^6</text>
+<rect x="300" y="205" width="239" height="40" fill="#60a5fa" stroke="#334155" stroke-width="1.5"/>
+<text x="554" y="232" font-size="17" fill="#0f172a">+19,9 bits</text>
+<text x="40" y="310" font-size="17" fill="#0f172a">Velocidad x 10^9</text>
+<rect x="300" y="285" width="359" height="40" fill="#3b82f6" stroke="#334155" stroke-width="1.5"/>
+<text x="674" y="312" font-size="17" fill="#0f172a">+29,9 bits</text>
+<text x="40" y="390" font-size="17" fill="#0f172a">Velocidad x 10^15</text>
+<rect x="300" y="365" width="598" height="40" fill="#1d4ed8" stroke="#334155" stroke-width="1.5"/>
+<text x="860" y="392" font-size="17" text-anchor="end" fill="#ffffff">+49,8 bits</text>
+<rect x="40" y="440" width="920" height="80" rx="8" fill="#fef9c3" stroke="#334155" stroke-width="1.5"/>
+<text x="500" y="474" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Regla: ganancia en bits = logaritmo en base 2 del factor de velocidad</text>
+<text x="500" y="502" font-size="16" text-anchor="middle" fill="#0f172a">Una clave de 128 bits sigue lejos incluso con 50 bits de ayuda</text>
+</svg>

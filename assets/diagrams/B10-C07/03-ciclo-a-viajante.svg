@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Del ciclo hamiltoniano al viajante</title>
+<desc>A la izquierda un grafo de cuatro vértices con cinco aristas y un ciclo hamiltoniano 1-2-3-4; a la derecha el mismo conjunto de vértices con todas las aristas, de peso 1 las originales y de peso 2 la que faltaba; el viajante con presupuesto 4 acepta exactamente cuando hay ciclo.</desc>
+<rect x="0" y="0" width="1000" height="560" fill="#fbfaf7"/>
+<text x="500" y="48" font-size="24" text-anchor="middle" fill="#1f2937" font-weight="bold">Un ciclo se convierte en un recorrido de coste n</text>
+<text x="230" y="105" font-size="18" text-anchor="middle" fill="#1d4ed8">grafo G (cinco aristas)</text>
+<line x1="120" y1="170" x2="340" y2="170" stroke="#1f2937" stroke-width="3"/>
+<line x1="340" y1="170" x2="340" y2="390" stroke="#1f2937" stroke-width="3"/>
+<line x1="340" y1="390" x2="120" y2="390" stroke="#1f2937" stroke-width="3"/>
+<line x1="120" y1="390" x2="120" y2="170" stroke="#1f2937" stroke-width="3"/>
+<line x1="120" y1="170" x2="340" y2="390" stroke="#1f2937" stroke-width="3"/>
+<circle cx="120" cy="170" r="22" fill="#dbeafe" stroke="#1f2937" stroke-width="2"/>
+<circle cx="340" cy="170" r="22" fill="#dbeafe" stroke="#1f2937" stroke-width="2"/>
+<circle cx="340" cy="390" r="22" fill="#dbeafe" stroke="#1f2937" stroke-width="2"/>
+<circle cx="120" cy="390" r="22" fill="#dbeafe" stroke="#1f2937" stroke-width="2"/>
+<text x="120" y="177" font-size="18" text-anchor="middle" fill="#1f2937">1</text>
+<text x="340" y="177" font-size="18" text-anchor="middle" fill="#1f2937">2</text>
+<text x="340" y="397" font-size="18" text-anchor="middle" fill="#1f2937">3</text>
+<text x="120" y="397" font-size="18" text-anchor="middle" fill="#1f2937">4</text>
+<text x="500" y="285" font-size="40" text-anchor="middle" fill="#374151">→</text>
+<text x="500" y="320" font-size="16" text-anchor="middle" fill="#374151">f</text>
+<text x="770" y="105" font-size="18" text-anchor="middle" fill="#1d4ed8">grafo completo con pesos</text>
+<line x1="660" y1="170" x2="880" y2="170" stroke="#1f2937" stroke-width="3"/>
+<line x1="880" y1="170" x2="880" y2="390" stroke="#1f2937" stroke-width="3"/>
+<line x1="880" y1="390" x2="660" y2="390" stroke="#1f2937" stroke-width="3"/>
+<line x1="660" y1="390" x2="660" y2="170" stroke="#1f2937" stroke-width="3"/>
+<line x1="660" y1="170" x2="880" y2="390" stroke="#1f2937" stroke-width="3"/>
+<line x1="880" y1="170" x2="660" y2="390" stroke="#c0392b" stroke-width="3" stroke-dasharray="9 7"/>
+<circle cx="660" cy="170" r="22" fill="#dbeafe" stroke="#1f2937" stroke-width="2"/>
+<circle cx="880" cy="170" r="22" fill="#dbeafe" stroke="#1f2937" stroke-width="2"/>
+<circle cx="880" cy="390" r="22" fill="#dbeafe" stroke="#1f2937" stroke-width="2"/>
+<circle cx="660" cy="390" r="22" fill="#dbeafe" stroke="#1f2937" stroke-width="2"/>
+<text x="660" y="177" font-size="18" text-anchor="middle" fill="#1f2937">1</text>
+<text x="880" y="177" font-size="18" text-anchor="middle" fill="#1f2937">2</text>
+<text x="880" y="397" font-size="18" text-anchor="middle" fill="#1f2937">3</text>
+<text x="660" y="397" font-size="18" text-anchor="middle" fill="#1f2937">4</text>
+<text x="770" y="150" font-size="17" text-anchor="middle" fill="#1f2937">peso 1</text>
+<text x="760" y="352" font-size="17" text-anchor="middle" fill="#c0392b">peso 2</text>
+<text x="500" y="460" font-size="18" text-anchor="middle" fill="#1f2937">Aristas de G: peso 1. Pares sin arista: peso 2. Presupuesto K = n = 4.</text>
+<text x="500" y="495" font-size="17" text-anchor="middle" fill="#1f2937">Un recorrido de coste 4 solo puede usar aristas de peso 1: es un ciclo hamiltoniano.</text>
+<text x="500" y="530" font-size="16" text-anchor="middle" fill="#4b5563">Aquí 1-2-3-4-1 cuesta 4 y la respuesta es sí en los dos problemas.</text>
+</svg>

@@ -114,8 +114,8 @@ Entra a cualquier bloque con un clic. Dentro de cada uno encontrarás las barras
 | [B06](curriculum/B06/README.md) | [Conjuntos y relaciones](curriculum/B06/README.md) | 21 | ✅ 21 de 21 | 📘 guía de estudio + [autoevaluación](curriculum/B06/AUTOEVALUACION.md) |
 | [B07](curriculum/B07/README.md) | [Teoría de números](curriculum/B07/README.md) | 24 | ✅ 24 de 24 | 📘 guía de estudio + [autoevaluación](curriculum/B07/AUTOEVALUACION.md) |
 | [B08](curriculum/B08/README.md) | [Grafos](curriculum/B08/README.md) | 24 | ✅ 24 de 24 | 📘 guía de estudio + [autoevaluación](curriculum/B08/AUTOEVALUACION.md) |
-| [B09](curriculum/B09/README.md) | [Recurrencias](curriculum/B09/README.md) | 20 | 🔸 20 de 20 (20 por ampliar) | 📘 guía de estudio + [autoevaluación](curriculum/B09/AUTOEVALUACION.md) |
-| [B10](curriculum/B10/README.md) | [Complejidad discreta](curriculum/B10/README.md) | 25 | 🔸 25 de 25 (25 por ampliar) | 📘 guía de estudio + [autoevaluación](curriculum/B10/AUTOEVALUACION.md) |
+| [B09](curriculum/B09/README.md) | [Recurrencias](curriculum/B09/README.md) | 20 | ✅ 20 de 20 | 📘 guía de estudio + [autoevaluación](curriculum/B09/AUTOEVALUACION.md) |
+| [B10](curriculum/B10/README.md) | [Complejidad discreta](curriculum/B10/README.md) | 25 | ✅ 25 de 25 | 📘 guía de estudio + [autoevaluación](curriculum/B10/AUTOEVALUACION.md) |
 | [B11](curriculum/B11/README.md) | [Conteo básico](curriculum/B11/README.md) | 23 | ✅ 23 de 23 | 📘 guía de estudio + [autoevaluación](curriculum/B11/AUTOEVALUACION.md) |
 | [B12](curriculum/B12/README.md) | [Conteo avanzado](curriculum/B12/README.md) | 24 | ⬜ pendiente | 📘 guía de estudio + [autoevaluación](curriculum/B12/AUTOEVALUACION.md) |
 | [B13](curriculum/B13/README.md) | [Cobertura combinatoria](curriculum/B13/README.md) | 30 | ⬜ pendiente | 📘 guía de estudio + [autoevaluación](curriculum/B13/AUTOEVALUACION.md) |

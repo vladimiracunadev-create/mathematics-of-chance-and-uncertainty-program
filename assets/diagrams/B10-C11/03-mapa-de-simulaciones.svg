@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Mapa de simulaciones entre modelos de cómputo</title>
+<desc>Cuatro modelos: Turing de una cinta, Turing de varias cintas, RAM con coste logarítmico y RAM con coste uniforme, unidos por flechas numeradas que indican el sobrecoste de cada simulación.</desc>
+<rect x="0" y="0" width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Quién simula a quién y a qué precio</text>
+<rect x="60" y="90" width="300" height="100" rx="8" fill="#dbeafe" stroke="#334155" stroke-width="1.5"/>
+<text x="210" y="134" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Turing de una cinta</text>
+<text x="210" y="162" font-size="15" text-anchor="middle" fill="#0f172a">paso local y austero</text>
+<rect x="640" y="90" width="300" height="100" rx="8" fill="#dbeafe" stroke="#334155" stroke-width="1.5"/>
+<text x="790" y="134" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Turing de varias cintas</text>
+<text x="790" y="162" font-size="15" text-anchor="middle" fill="#0f172a">más cómodo de programar</text>
+<rect x="60" y="320" width="300" height="100" rx="8" fill="#dcfce7" stroke="#334155" stroke-width="1.5"/>
+<text x="210" y="364" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">RAM con coste logarítmico</text>
+<text x="210" y="392" font-size="15" text-anchor="middle" fill="#0f172a">se cobran los bits</text>
+<rect x="640" y="320" width="300" height="100" rx="8" fill="#fee2e2" stroke="#334155" stroke-width="1.5"/>
+<text x="790" y="364" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">RAM con coste uniforme</text>
+<text x="790" y="392" font-size="15" text-anchor="middle" fill="#0f172a">cada instrucción vale 1</text>
+<line x1="640" y1="140" x2="372" y2="140" stroke="#334155" stroke-width="2"/>
+<polygon points="360,140 372,134 372,146" fill="#334155"/>
+<circle cx="500" cy="140" r="14" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<text x="500" y="146" font-size="15" text-anchor="middle" fill="#0f172a" font-weight="bold">1</text>
+<line x1="270" y1="320" x2="270" y2="202" stroke="#334155" stroke-width="2"/>
+<polygon points="270,190 264,202 276,202" fill="#334155"/>
+<circle cx="270" cy="255" r="14" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<text x="270" y="261" font-size="15" text-anchor="middle" fill="#0f172a" font-weight="bold">2</text>
+<line x1="150" y1="190" x2="150" y2="308" stroke="#334155" stroke-width="2"/>
+<polygon points="150,320 144,308 156,308" fill="#334155"/>
+<circle cx="150" cy="255" r="14" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<text x="150" y="261" font-size="15" text-anchor="middle" fill="#0f172a" font-weight="bold">3</text>
+<line x1="640" y1="370" x2="372" y2="370" stroke="#b91c1c" stroke-width="2" stroke-dasharray="8 6"/>
+<polygon points="360,370 372,364 372,376" fill="#b91c1c"/>
+<circle cx="500" cy="370" r="14" fill="#ffffff" stroke="#b91c1c" stroke-width="1.5"/>
+<text x="500" y="376" font-size="15" text-anchor="middle" fill="#0f172a" font-weight="bold">4</text>
+<text x="60" y="462" font-size="15" fill="#0f172a">1: una máquina de varias cintas se simula en una sola con coste del orden de t al cuadrado</text>
+<text x="60" y="486" font-size="15" fill="#0f172a">2: la RAM logarítmica se simula en Turing con un sobrecoste polinómico en t</text>
+<text x="60" y="510" font-size="15" fill="#0f172a">3: la RAM simula a Turing con unas pocas instrucciones por paso</text>
+<text x="60" y="534" font-size="15" fill="#b91c1c">4 (discontinua): con números sin límite de tamaño, la simulación puede ser exponencial</text>
+</svg>

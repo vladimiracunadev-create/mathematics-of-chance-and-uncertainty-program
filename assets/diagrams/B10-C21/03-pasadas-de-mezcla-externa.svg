@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="Arial, Helvetica, sans-serif">
+<title>Pasadas de la ordenación por mezcla externa</title>
+<desc>Tres etapas con datos de un millón de registros: cien tramos ordenados, después dos tramos y por último uno solo, con el coste en transferencias de cada pasada.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5b6678"/></marker></defs>
+<rect x="0" y="0" width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="22" text-anchor="middle" font-weight="bold" fill="#1b2533">Ordenar un millón de registros con una mesa pequeña</text>
+<rect x="60" y="120" width="240" height="190" rx="14" fill="#e3efff" stroke="#1f6feb" stroke-width="2.5"/>
+<text x="180" y="155" font-size="18" text-anchor="middle" font-weight="bold" fill="#1b2533">Etapa 1</text>
+<text x="180" y="185" font-size="15" text-anchor="middle" fill="#1b2533">Formar 100 tramos</text>
+<text x="180" y="210" font-size="15" text-anchor="middle" fill="#1b2533">de 10 000 elementos</text>
+<text x="180" y="250" font-size="16" text-anchor="middle" font-weight="bold" fill="#1b2533">20 000 viajes</text>
+<text x="180" y="278" font-size="15" text-anchor="middle" fill="#1b2533">leer y escribir todo</text>
+<rect x="380" y="120" width="240" height="190" rx="14" fill="#fff4e0" stroke="#e67e22" stroke-width="2.5"/>
+<text x="500" y="155" font-size="18" text-anchor="middle" font-weight="bold" fill="#1b2533">Etapa 2</text>
+<text x="500" y="185" font-size="15" text-anchor="middle" fill="#1b2533">Unir solo 2 tramos</text>
+<text x="500" y="210" font-size="15" text-anchor="middle" fill="#1b2533">quedan 99 tramos</text>
+<text x="500" y="250" font-size="16" text-anchor="middle" font-weight="bold" fill="#1b2533">400 viajes</text>
+<text x="500" y="278" font-size="15" text-anchor="middle" fill="#1b2533">solo 200 bloques</text>
+<rect x="700" y="120" width="240" height="190" rx="14" fill="#e6f5ec" stroke="#2e8b57" stroke-width="2.5"/>
+<text x="820" y="155" font-size="18" text-anchor="middle" font-weight="bold" fill="#1b2533">Etapa 3</text>
+<text x="820" y="185" font-size="15" text-anchor="middle" fill="#1b2533">Unir los 99 tramos</text>
+<text x="820" y="210" font-size="15" text-anchor="middle" fill="#1b2533">resulta un solo tramo</text>
+<text x="820" y="250" font-size="16" text-anchor="middle" font-weight="bold" fill="#1b2533">20 000 viajes</text>
+<text x="820" y="278" font-size="15" text-anchor="middle" fill="#1b2533">leer y escribir todo</text>
+<line x1="300" y1="215" x2="378" y2="215" stroke="#5b6678" stroke-width="2.5" marker-end="url(#a)"/>
+<line x1="620" y1="215" x2="698" y2="215" stroke="#5b6678" stroke-width="2.5" marker-end="url(#a)"/>
+<text x="500" y="390" font-size="18" text-anchor="middle" font-weight="bold" fill="#1b2533">Total: 20 000 + 400 + 20 000 = 40 400 transferencias</text>
+<text x="500" y="430" font-size="15" text-anchor="middle" fill="#1b2533">Con dos pasadas completas de mezcla serían 60 000 transferencias</text>
+<text x="500" y="480" font-size="15" text-anchor="middle" fill="#1b2533">Mesa de 100 bloques: una para la salida y 99 para entradas</text>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Partir una cláusula de cinco literales en tres cláusulas de tres</title>
+<desc>Una cláusula con cinco literales se sustituye por una cadena de tres cláusulas con tres literales cada una, enlazadas por dos variables nuevas z1 y z2; la fórmula nueva es satisfacible exactamente cuando lo era la original.</desc>
+<rect x="0" y="0" width="1000" height="560" fill="#fbfaf7"/>
+<text x="500" y="48" font-size="24" text-anchor="middle" fill="#1f2937" font-weight="bold">De una cláusula larga a una cadena de cláusulas de tres</text>
+<rect x="150" y="90" width="700" height="70" rx="10" fill="#dbeafe" stroke="#1f2937" stroke-width="1.5"/>
+<text x="500" y="133" font-size="22" text-anchor="middle" fill="#1f2937">(a ∨ b ∨ c ∨ d ∨ e)</text>
+<line x1="500" y1="160" x2="500" y2="215" stroke="#374151" stroke-width="2"/>
+<polygon points="500,225 493,211 507,211" fill="#374151"/>
+<text x="520" y="200" font-size="17" text-anchor="start" fill="#1f2937">se reemplaza por</text>
+<rect x="60" y="240" width="270" height="70" rx="10" fill="#dcfce7" stroke="#1f2937" stroke-width="1.5"/>
+<text x="195" y="283" font-size="20" text-anchor="middle" fill="#1f2937">(a ∨ b ∨ z1)</text>
+<rect x="365" y="240" width="270" height="70" rx="10" fill="#dcfce7" stroke="#1f2937" stroke-width="1.5"/>
+<text x="500" y="283" font-size="20" text-anchor="middle" fill="#1f2937">(¬z1 ∨ c ∨ z2)</text>
+<rect x="670" y="240" width="270" height="70" rx="10" fill="#dcfce7" stroke="#1f2937" stroke-width="1.5"/>
+<text x="805" y="283" font-size="20" text-anchor="middle" fill="#1f2937">(¬z2 ∨ d ∨ e)</text>
+<line x1="330" y1="275" x2="365" y2="275" stroke="#c0392b" stroke-width="2.5"/>
+<line x1="635" y1="275" x2="670" y2="275" stroke="#c0392b" stroke-width="2.5"/>
+<text x="500" y="352" font-size="18" text-anchor="middle" fill="#c0392b">z1 y z2 enlazan las piezas como eslabones de una cadena</text>
+<text x="80" y="410" font-size="16" text-anchor="start" fill="#1f2937">Si algún literal original es verdadero, hay z1 y z2 que cumplen todas las piezas.</text>
+<text x="80" y="445" font-size="16" text-anchor="start" fill="#1f2937">Si todos son falsos, z1 y z2 quedan forzadas a verdadero y la última pieza falla.</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#4b5563">Una cláusula con k literales produce k - 2 cláusulas de tres y k - 3 variables nuevas.</text>
+</svg>

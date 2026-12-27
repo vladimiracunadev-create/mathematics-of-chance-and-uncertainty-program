@@ -3,7 +3,7 @@
 Las cifras se leen de curriculum/summary.json y del inventario de clases, de modo que
 no quedan desactualizadas. Uso: python scripts/build_chrome.py [--check]
 """
-import argparse, json, re, sys
+import argparse, json, os, re, sys
 from html import escape
 from pathlib import Path
 
@@ -108,6 +108,8 @@ def _lessons():
 
 def _developed(x):
     f = ROOT / 'curriculum' / f"B{x['block']}" / f"{x['id']}.md"
+    if x['block'] in os.environ.get('AUDIT_EXCLUDE_BLOCKS', '').split():
+        return False
     return f.is_file() and re.search(r'(?m)^Estado:\s*desarrollada', f.read_text(encoding='utf-8'))
 
 

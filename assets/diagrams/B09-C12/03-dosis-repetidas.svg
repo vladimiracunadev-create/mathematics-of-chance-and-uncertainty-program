@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="Arial, Helvetica, sans-serif">
+<title>Dosis repetidas: el resto se acumula hasta un equilibrio</title>
+<desc>Barras apiladas de la cantidad acumulada tras cada dosis de 100 cuando cada intervalo se conserva la mitad; el total se acerca a 200.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" fill="#14213d" text-anchor="middle" font-weight="bold">Dosis de 100 con la mitad conservada: x(n) = x(n-1)/2 + 100</text>
+<line x1="100" y1="450" x2="830" y2="450" stroke="#14213d" stroke-width="2"/>
+<line x1="100" y1="150.0" x2="830" y2="150.0" stroke="#b42318" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="840" y="155.0" font-size="16" fill="#b42318">equilibrio: 200</text>
+<rect x="110" y="450.0" width="60" height="0.0" fill="#b25e00"/>
+<rect x="110" y="300.0" width="60" height="150.0" fill="#1f6feb"/>
+<text x="140" y="322.0" font-size="15" fill="#ffffff" text-anchor="middle">100</text>
+<text x="140" y="474" font-size="15" fill="#5b6472" text-anchor="middle">n = 1</text>
+<rect x="200" y="375.0" width="60" height="75.0" fill="#b25e00"/>
+<rect x="200" y="225.0" width="60" height="150.0" fill="#1f6feb"/>
+<text x="230" y="247.0" font-size="15" fill="#ffffff" text-anchor="middle">150</text>
+<text x="230" y="474" font-size="15" fill="#5b6472" text-anchor="middle">n = 2</text>
+<rect x="290" y="337.5" width="60" height="112.5" fill="#b25e00"/>
+<rect x="290" y="187.5" width="60" height="150.0" fill="#1f6feb"/>
+<text x="320" y="209.5" font-size="15" fill="#ffffff" text-anchor="middle">175</text>
+<text x="320" y="474" font-size="15" fill="#5b6472" text-anchor="middle">n = 3</text>
+<rect x="380" y="318.8" width="60" height="131.2" fill="#b25e00"/>
+<rect x="380" y="168.8" width="60" height="150.0" fill="#1f6feb"/>
+<text x="410" y="190.8" font-size="15" fill="#ffffff" text-anchor="middle">187,5</text>
+<text x="410" y="474" font-size="15" fill="#5b6472" text-anchor="middle">n = 4</text>
+<rect x="470" y="309.4" width="60" height="140.6" fill="#b25e00"/>
+<rect x="470" y="159.4" width="60" height="150.0" fill="#1f6feb"/>
+<text x="500" y="181.4" font-size="15" fill="#ffffff" text-anchor="middle">193,8</text>
+<text x="500" y="474" font-size="15" fill="#5b6472" text-anchor="middle">n = 5</text>
+<rect x="560" y="304.7" width="60" height="145.3" fill="#b25e00"/>
+<rect x="560" y="154.7" width="60" height="150.0" fill="#1f6feb"/>
+<text x="590" y="176.7" font-size="15" fill="#ffffff" text-anchor="middle">196,9</text>
+<text x="590" y="474" font-size="15" fill="#5b6472" text-anchor="middle">n = 6</text>
+<rect x="650" y="302.3" width="60" height="147.7" fill="#b25e00"/>
+<rect x="650" y="152.3" width="60" height="150.0" fill="#1f6feb"/>
+<text x="680" y="174.3" font-size="15" fill="#ffffff" text-anchor="middle">198,4</text>
+<text x="680" y="474" font-size="15" fill="#5b6472" text-anchor="middle">n = 7</text>
+<rect x="740" y="301.2" width="60" height="148.8" fill="#b25e00"/>
+<rect x="740" y="151.2" width="60" height="150.0" fill="#1f6feb"/>
+<text x="770" y="173.2" font-size="15" fill="#ffffff" text-anchor="middle">199,2</text>
+<text x="770" y="474" font-size="15" fill="#5b6472" text-anchor="middle">n = 8</text>
+<rect x="250" y="500" width="22" height="18" fill="#1f6feb"/>
+<text x="280" y="515" font-size="16" fill="#14213d">dosis nueva (100)</text>
+<rect x="520" y="500" width="22" height="18" fill="#b25e00"/>
+<text x="550" y="515" font-size="16" fill="#14213d">resto de lo anterior (mitad)</text>
+</svg>

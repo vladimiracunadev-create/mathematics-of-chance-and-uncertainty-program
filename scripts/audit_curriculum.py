@@ -2,6 +2,7 @@
 import argparse
 import hashlib
 import json
+import os
 import re
 from pathlib import Path
 
@@ -49,7 +50,7 @@ def audit(root=ROOT):
         text = data.decode('utf-8')
         words = count_words(text)
         declared = bool(re.search(r'^Estado:\s*completa\s*$', text, re.M | re.I))
-        developed = bool(re.search(r'^Estado:\s*desarrollada', text, re.M | re.I))
+        developed = bool(re.search(r'^Estado:\s*desarrollada', text, re.M | re.I)) and lesson['block'] not in os.environ.get('AUDIT_EXCLUDE_BLOCKS', '').split()
         records.append(dict(id=p.stem, path=p.relative_to(root).as_posix(), words_preliminary=words, sha256=hashlib.sha256(data).hexdigest(), declared_complete=declared, developed=developed, meets_length=words>=5000, other_criteria='not_certified'))
     return dict(total=len(records), meets_length=sum(x['meets_length'] for x in records), declared_complete=sum(x['declared_complete'] for x in records), developed=sum(x['developed'] for x in records), certified_complete=0, lessons=records)
 

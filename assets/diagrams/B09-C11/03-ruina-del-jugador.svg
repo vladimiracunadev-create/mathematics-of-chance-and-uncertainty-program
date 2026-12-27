@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="Arial, Helvetica, sans-serif">
+<title>Ruina del jugador: probabilidad de llegar a 10</title>
+<desc>Probabilidad de llegar a la casilla 10 antes que a la 0 según la casilla de partida, con pasos justos y con pasos desfavorables, resuelta con la raíz característica.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" fill="#14213d" text-anchor="middle" font-weight="bold">Probabilidad de llegar a 10 antes que a 0</text>
+<line x1="120" y1="450.0" x2="640" y2="450.0" stroke="#d0d7de"/>
+<text x="108" y="455.0" font-size="15" fill="#5b6472" text-anchor="end">0</text>
+<line x1="120" y1="360.0" x2="640" y2="360.0" stroke="#d0d7de"/>
+<text x="108" y="365.0" font-size="15" fill="#5b6472" text-anchor="end">0,25</text>
+<line x1="120" y1="270.0" x2="640" y2="270.0" stroke="#d0d7de"/>
+<text x="108" y="275.0" font-size="15" fill="#5b6472" text-anchor="end">0,5</text>
+<line x1="120" y1="180.0" x2="640" y2="180.0" stroke="#d0d7de"/>
+<text x="108" y="185.0" font-size="15" fill="#5b6472" text-anchor="end">0,75</text>
+<line x1="120" y1="90.0" x2="640" y2="90.0" stroke="#d0d7de"/>
+<text x="108" y="95.0" font-size="15" fill="#5b6472" text-anchor="end">1</text>
+<text x="120.0" y="476" font-size="15" fill="#5b6472" text-anchor="middle">0</text>
+<text x="224.0" y="476" font-size="15" fill="#5b6472" text-anchor="middle">2</text>
+<text x="328.0" y="476" font-size="15" fill="#5b6472" text-anchor="middle">4</text>
+<text x="432.0" y="476" font-size="15" fill="#5b6472" text-anchor="middle">6</text>
+<text x="536.0" y="476" font-size="15" fill="#5b6472" text-anchor="middle">8</text>
+<text x="640.0" y="476" font-size="15" fill="#5b6472" text-anchor="middle">10</text>
+<text x="380.0" y="502" font-size="16" fill="#14213d" text-anchor="middle">casilla de partida i</text>
+<polyline points="120.0,450.0 172.0,414.0 224.0,378.0 276.0,342.0 328.0,306.0 380.0,270.0 432.0,234.0 484.0,198.0 536.0,162.0 588.0,126.0 640.0,90.0" fill="none" stroke="#1f6feb" stroke-width="3"/>
+<circle cx="120.0" cy="450.0" r="4.5" fill="#1f6feb"/>
+<circle cx="172.0" cy="414.0" r="4.5" fill="#1f6feb"/>
+<circle cx="224.0" cy="378.0" r="4.5" fill="#1f6feb"/>
+<circle cx="276.0" cy="342.0" r="4.5" fill="#1f6feb"/>
+<circle cx="328.0" cy="306.0" r="4.5" fill="#1f6feb"/>
+<circle cx="380.0" cy="270.0" r="4.5" fill="#1f6feb"/>
+<circle cx="432.0" cy="234.0" r="4.5" fill="#1f6feb"/>
+<circle cx="484.0" cy="198.0" r="4.5" fill="#1f6feb"/>
+<circle cx="536.0" cy="162.0" r="4.5" fill="#1f6feb"/>
+<circle cx="588.0" cy="126.0" r="4.5" fill="#1f6feb"/>
+<circle cx="640.0" cy="90.0" r="4.5" fill="#1f6feb"/>
+<polyline points="120.0,450.0 172.0,437.6 224.0,422.4 276.0,403.8 328.0,381.1 380.0,353.4 432.0,319.5 484.0,278.1 536.0,227.5 588.0,165.6 640.0,90.0" fill="none" stroke="#b42318" stroke-width="3"/>
+<circle cx="120.0" cy="450.0" r="4.5" fill="#b42318"/>
+<circle cx="172.0" cy="437.6" r="4.5" fill="#b42318"/>
+<circle cx="224.0" cy="422.4" r="4.5" fill="#b42318"/>
+<circle cx="276.0" cy="403.8" r="4.5" fill="#b42318"/>
+<circle cx="328.0" cy="381.1" r="4.5" fill="#b42318"/>
+<circle cx="380.0" cy="353.4" r="4.5" fill="#b42318"/>
+<circle cx="432.0" cy="319.5" r="4.5" fill="#b42318"/>
+<circle cx="484.0" cy="278.1" r="4.5" fill="#b42318"/>
+<circle cx="536.0" cy="227.5" r="4.5" fill="#b42318"/>
+<circle cx="588.0" cy="165.6" r="4.5" fill="#b42318"/>
+<circle cx="640.0" cy="90.0" r="4.5" fill="#b42318"/>
+<rect x="680" y="110" width="290" height="330" rx="10" fill="#ffffff" stroke="#5b6472" stroke-width="1.5"/>
+<line x1="700" y1="145" x2="740" y2="145" stroke="#1f6feb" stroke-width="3"/>
+<text x="750" y="151" font-size="16" fill="#14213d">pasos justos</text>
+<text x="700" y="178" font-size="16" fill="#14213d">raíz doble 1: p_i = i/10</text>
+<line x1="700" y1="220" x2="740" y2="220" stroke="#b42318" stroke-width="3"/>
+<text x="750" y="226" font-size="16" fill="#14213d">sube con prob. 0,45</text>
+<text x="700" y="253" font-size="16" fill="#14213d">raíces 1 y 11/9 (=0,55/0,45)</text>
+<text x="700" y="296" font-size="16" fill="#14213d" font-weight="bold">Desde i = 5:</text>
+<text x="700" y="324" font-size="16" fill="#14213d">justo: 0,5</text>
+<text x="700" y="352" font-size="16" fill="#14213d">desfavorable: 0,268</text>
+<text x="700" y="392" font-size="16" fill="#5b6472">Un sesgo pequeño por paso</text>
+<text x="700" y="416" font-size="16" fill="#5b6472">pesa mucho en el conjunto.</text>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Jerarquía de clases parametrizadas</title>
+<desc>Rectángulos anidados: FPT dentro de W[1], dentro de W[2], dentro de XP, con un ejemplo en cada anillo, y a la derecha un recuadro para problemas que ya son NP-completos con un parámetro fijo.</desc>
+<rect x="0" y="0" width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Jerarquía parametrizada: cuanto más adentro, más tratable</text>
+<rect x="40" y="60" width="620" height="440" rx="10" fill="#fef3c7" stroke="#334155" stroke-width="1.5"/>
+<text x="60" y="90" font-size="16" fill="#0f172a" font-weight="bold">XP: tiempo n elevado a f(k)</text>
+<rect x="70" y="105" width="560" height="380" rx="10" fill="#fed7aa" stroke="#334155" stroke-width="1.5"/>
+<text x="90" y="135" font-size="16" fill="#0f172a" font-weight="bold">W[2]: conjunto dominante</text>
+<rect x="100" y="150" width="500" height="320" rx="10" fill="#fecaca" stroke="#334155" stroke-width="1.5"/>
+<text x="120" y="180" font-size="16" fill="#0f172a" font-weight="bold">W[1]: clique y conjunto independiente</text>
+<rect x="130" y="195" width="440" height="260" rx="10" fill="#bbf7d0" stroke="#334155" stroke-width="1.5"/>
+<text x="350" y="240" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">FPT: tiempo f(k) por n^c</text>
+<text x="350" y="275" font-size="16" text-anchor="middle" fill="#0f172a">Cubierta de vértices</text>
+<text x="350" y="302" font-size="16" text-anchor="middle" fill="#0f172a">Árbol de búsqueda: 2^k hojas</text>
+<text x="350" y="329" font-size="16" text-anchor="middle" fill="#0f172a">Núcleo con k² aristas</text>
+<text x="350" y="356" font-size="16" text-anchor="middle" fill="#0f172a">Parámetro: anchura de árbol</text>
+<text x="350" y="420" font-size="15" text-anchor="middle" fill="#0f172a">Se espera que FPT sea menor que W[1]</text>
+<rect x="700" y="195" width="260" height="260" rx="10" fill="#e2e8f0" stroke="#334155" stroke-width="1.5"/>
+<text x="830" y="232" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Fuera de XP</text>
+<text x="830" y="262" font-size="15" text-anchor="middle" fill="#0f172a">(salvo que P sea NP)</text>
+<text x="830" y="305" font-size="15" text-anchor="middle" fill="#0f172a">Coloración con k colores:</text>
+<text x="830" y="330" font-size="15" text-anchor="middle" fill="#0f172a">NP-completa con k = 3</text>
+<text x="830" y="372" font-size="15" text-anchor="middle" fill="#0f172a">El parámetro no ayuda</text>
+<text x="830" y="397" font-size="15" text-anchor="middle" fill="#0f172a">si el caso fijo ya es duro</text>
+<text x="500" y="535" font-size="15" text-anchor="middle" fill="#0f172a">FPT está contenida en W[1], en W[2] y en XP; que sean distintas es una hipótesis, no un teorema</text>
+</svg>
