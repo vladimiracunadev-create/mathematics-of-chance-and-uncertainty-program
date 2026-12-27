@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>El producto de la matriz de incidencia por su traspuesta</title>
+<desc>La matriz N por su traspuesta de un diseño de siete puntos con r igual a 3 y lambda igual a 1 tiene 3 en la diagonal y 1 fuera de ella. Se escribe como 2 por la identidad más la matriz de unos, y su determinante vale 2 a la sexta por 9, que es 576, distinto de cero. Por eso el rango es v y el número de bloques es al menos v.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" font-weight="bold" text-anchor="middle" fill="#0f172a">Por qué hay al menos tantos bloques como puntos</text>
+<text x="260" y="86" font-size="18" font-weight="bold" text-anchor="middle" fill="#1d4ed8">N · N traspuesta (esquina 5 × 5 de la de 7 × 7)</text>
+<rect x="110" y="110" width="300" height="300" fill="#ffffff" stroke="#475569" stroke-width="2"/>
+<rect x="110" y="110" width="60" height="60" fill="#fdba74"/>
+<rect x="170" y="170" width="60" height="60" fill="#fdba74"/>
+<rect x="230" y="230" width="60" height="60" fill="#fdba74"/>
+<rect x="290" y="290" width="60" height="60" fill="#fdba74"/>
+<rect x="350" y="350" width="60" height="60" fill="#fdba74"/>
+<line x1="170" y1="110" x2="170" y2="410" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="230" y1="110" x2="230" y2="410" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="290" y1="110" x2="290" y2="410" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="350" y1="110" x2="350" y2="410" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="110" y1="170" x2="410" y2="170" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="110" y1="230" x2="410" y2="230" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="110" y1="290" x2="410" y2="290" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="110" y1="350" x2="410" y2="350" stroke="#cbd5e1" stroke-width="1"/>
+<text x="140" y="148" font-size="22" font-weight="bold" text-anchor="middle" fill="#0f172a">3</text>
+<text x="200" y="208" font-size="22" font-weight="bold" text-anchor="middle" fill="#0f172a">3</text>
+<text x="260" y="268" font-size="22" font-weight="bold" text-anchor="middle" fill="#0f172a">3</text>
+<text x="320" y="328" font-size="22" font-weight="bold" text-anchor="middle" fill="#0f172a">3</text>
+<text x="380" y="388" font-size="22" font-weight="bold" text-anchor="middle" fill="#0f172a">3</text>
+<text x="200" y="148" font-size="20" text-anchor="middle" fill="#334155">1</text>
+<text x="260" y="148" font-size="20" text-anchor="middle" fill="#334155">1</text>
+<text x="320" y="148" font-size="20" text-anchor="middle" fill="#334155">1</text>
+<text x="380" y="148" font-size="20" text-anchor="middle" fill="#334155">1</text>
+<text x="140" y="208" font-size="20" text-anchor="middle" fill="#334155">1</text>
+<text x="260" y="208" font-size="20" text-anchor="middle" fill="#334155">1</text>
+<text x="320" y="208" font-size="20" text-anchor="middle" fill="#334155">1</text>
+<text x="380" y="208" font-size="20" text-anchor="middle" fill="#334155">1</text>
+<text x="140" y="268" font-size="20" text-anchor="middle" fill="#334155">1</text>
+<text x="200" y="268" font-size="20" text-anchor="middle" fill="#334155">1</text>
+<text x="320" y="268" font-size="20" text-anchor="middle" fill="#334155">1</text>
+<text x="380" y="268" font-size="20" text-anchor="middle" fill="#334155">1</text>
+<text x="140" y="328" font-size="20" text-anchor="middle" fill="#334155">1</text>
+<text x="200" y="328" font-size="20" text-anchor="middle" fill="#334155">1</text>
+<text x="260" y="328" font-size="20" text-anchor="middle" fill="#334155">1</text>
+<text x="380" y="328" font-size="20" text-anchor="middle" fill="#334155">1</text>
+<text x="140" y="388" font-size="20" text-anchor="middle" fill="#334155">1</text>
+<text x="200" y="388" font-size="20" text-anchor="middle" fill="#334155">1</text>
+<text x="260" y="388" font-size="20" text-anchor="middle" fill="#334155">1</text>
+<text x="320" y="388" font-size="20" text-anchor="middle" fill="#334155">1</text>
+<text x="260" y="450" font-size="17" text-anchor="middle" fill="#334155">Diagonal: r = 3. Fuera de la diagonal: λ = 1.</text>
+<rect x="500" y="100" width="450" height="360" rx="12" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="725" y="136" font-size="19" font-weight="bold" text-anchor="middle" fill="#0f172a">La cadena de razonamiento</text>
+<text x="725" y="176" font-size="17" text-anchor="middle" fill="#0f172a">1. N·N^T = (r − λ)·I + λ·J</text>
+<text x="725" y="206" font-size="16" text-anchor="middle" fill="#334155">I es la identidad y J la matriz de unos.</text>
+<text x="725" y="246" font-size="17" text-anchor="middle" fill="#0f172a">2. det = (r − λ)^(v−1) · (r + λ(v−1))</text>
+<text x="725" y="276" font-size="16" text-anchor="middle" fill="#334155">Aquí: 2^6 · 9 = 576, no es cero.</text>
+<text x="725" y="316" font-size="17" text-anchor="middle" fill="#0f172a">3. N·N^T es invertible, de rango v</text>
+<text x="725" y="346" font-size="16" text-anchor="middle" fill="#334155">El rango de N es v, y N tiene b columnas.</text>
+<text x="725" y="386" font-size="17" font-weight="bold" text-anchor="middle" fill="#b45309">4. Entonces b ≥ v</text>
+<text x="725" y="416" font-size="16" text-anchor="middle" fill="#334155">Desigualdad de Fisher.</text>
+<text x="500" y="520" font-size="17" text-anchor="middle" fill="#334155">Con r mayor que λ, o sea con k menor que v, el determinante es positivo y la conclusión vale.</text>
+</svg>

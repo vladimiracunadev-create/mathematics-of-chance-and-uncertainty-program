@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Cota fraccionaria, voraz y exacto en seis instancias</title>
+<desc>Para seis instancias v, k, t se muestran la cota fraccionaria N dividido por c en azul y el resultado del algoritmo voraz en naranja, con una escala de 25 píxeles por bloque. Los valores son 5 y 7 para 6,3,2; 7 y 7 para 7,3,2; 9,33 y 11 para 8,3,2; 12 y 14 para 9,3,2; 15 y 18 para 10,3,2; 14 y 14 para 8,4,3. El exacto, calculado en las tres primeras instancias, es 6, 7 y 11.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" font-weight="bold" text-anchor="middle" fill="#0f172a">Tres números por instancia: N/c, voraz y exacto</text>
+<line x1="230" y1="70" x2="230" y2="470" stroke="#475569" stroke-width="2"/>
+<text x="220" y="112" font-size="17" text-anchor="end" fill="#0f172a">(6, 3, 2)</text>
+<rect x="230" y="84" width="125" height="20" fill="#93c5fd" stroke="#1d4ed8" stroke-width="1.5"/>
+<rect x="230" y="108" width="175" height="20" fill="#fb923c" stroke="#b45309" stroke-width="1.5"/>
+<text x="680" y="112" font-size="17" fill="#0f172a">N/c 5 · voraz 7 · exacto 6</text>
+<text x="220" y="186" font-size="17" text-anchor="end" fill="#0f172a">(7, 3, 2)</text>
+<rect x="230" y="158" width="175" height="20" fill="#93c5fd" stroke="#1d4ed8" stroke-width="1.5"/>
+<rect x="230" y="182" width="175" height="20" fill="#fb923c" stroke="#b45309" stroke-width="1.5"/>
+<text x="680" y="186" font-size="17" fill="#0f172a">N/c 7 · voraz 7 · exacto 7</text>
+<text x="220" y="260" font-size="17" text-anchor="end" fill="#0f172a">(8, 3, 2)</text>
+<rect x="230" y="232" width="233" height="20" fill="#93c5fd" stroke="#1d4ed8" stroke-width="1.5"/>
+<rect x="230" y="256" width="275" height="20" fill="#fb923c" stroke="#b45309" stroke-width="1.5"/>
+<text x="560" y="260" font-size="17" fill="#0f172a">N/c 9,33 · voraz 11 · exacto 11</text>
+<text x="220" y="334" font-size="17" text-anchor="end" fill="#0f172a">(9, 3, 2)</text>
+<rect x="230" y="306" width="300" height="20" fill="#93c5fd" stroke="#1d4ed8" stroke-width="1.5"/>
+<rect x="230" y="330" width="350" height="20" fill="#fb923c" stroke="#b45309" stroke-width="1.5"/>
+<text x="680" y="334" font-size="17" fill="#0f172a">N/c 12 · voraz 14</text>
+<text x="220" y="408" font-size="17" text-anchor="end" fill="#0f172a">(10, 3, 2)</text>
+<rect x="230" y="380" width="375" height="20" fill="#93c5fd" stroke="#1d4ed8" stroke-width="1.5"/>
+<rect x="230" y="404" width="450" height="20" fill="#fb923c" stroke="#b45309" stroke-width="1.5"/>
+<text x="700" y="408" font-size="17" fill="#0f172a">N/c 15 · voraz 18</text>
+<text x="220" y="482" font-size="17" text-anchor="end" fill="#0f172a">(8, 4, 3)</text>
+<rect x="230" y="454" width="350" height="20" fill="#93c5fd" stroke="#1d4ed8" stroke-width="1.5"/>
+<rect x="230" y="478" width="350" height="20" fill="#fb923c" stroke="#b45309" stroke-width="1.5"/>
+<text x="680" y="482" font-size="17" fill="#0f172a">N/c 14 · voraz 14</text>
+<text x="500" y="522" font-size="17" text-anchor="middle" fill="#334155">Azul: cota fraccionaria N/c. Naranja: voraz. Escala: 25 píxeles por bloque.</text>
+<text x="500" y="546" font-size="17" text-anchor="middle" fill="#334155">El valor exacto solo se calculó en las tres primeras instancias.</text>
+</svg>

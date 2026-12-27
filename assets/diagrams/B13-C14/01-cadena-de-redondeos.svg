@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Cadena de redondeos de Schönheim para siete puntos, bloques de cuatro y ternas</title>
+<desc>Tres cajas encadenadas de izquierda a derecha. L(5,2,1) vale 3, L(6,3,2) vale 6 y L(7,4,3) vale 11. Cada paso multiplica por v entre k y redondea hacia arriba. A la derecha, el valor exacto 12 supera a la cota.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" font-weight="bold" text-anchor="middle" fill="#0f172a">La recurrencia se despliega desde la fuerza uno</text>
+<rect x="40" y="130" width="200" height="130" rx="12" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+<text x="140" y="165" font-size="20" font-weight="bold" text-anchor="middle" fill="#0f172a">(5, 2, 1)</text>
+<text x="140" y="198" font-size="16" text-anchor="middle" fill="#334155">cada punto en un bloque</text>
+<text x="140" y="238" font-size="22" font-weight="bold" text-anchor="middle" fill="#1d4ed8">L = 3</text>
+<rect x="300" y="130" width="200" height="130" rx="12" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="400" y="165" font-size="20" font-weight="bold" text-anchor="middle" fill="#0f172a">(6, 3, 2)</text>
+<text x="400" y="198" font-size="16" text-anchor="middle" fill="#334155">cada pareja en un bloque</text>
+<text x="400" y="238" font-size="22" font-weight="bold" text-anchor="middle" fill="#15803d">L = 6</text>
+<rect x="560" y="130" width="200" height="130" rx="12" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="660" y="165" font-size="20" font-weight="bold" text-anchor="middle" fill="#0f172a">(7, 4, 3)</text>
+<text x="660" y="198" font-size="16" text-anchor="middle" fill="#334155">cada terna en un bloque</text>
+<text x="660" y="238" font-size="22" font-weight="bold" text-anchor="middle" fill="#b45309">L = 11</text>
+<line x1="240" y1="195" x2="296" y2="195" stroke="#475569" stroke-width="3"/>
+<polygon points="296,187 310,195 296,203" fill="#475569"/>
+<line x1="500" y1="195" x2="556" y2="195" stroke="#475569" stroke-width="3"/>
+<polygon points="556,187 570,195 556,203" fill="#475569"/>
+<text x="270" y="300" font-size="16" text-anchor="middle" fill="#0f172a">techo(6/3 · 3)</text>
+<text x="530" y="300" font-size="16" text-anchor="middle" fill="#0f172a">techo(7/4 · 6)</text>
+<text x="270" y="324" font-size="16" text-anchor="middle" fill="#334155">= 6</text>
+<text x="530" y="324" font-size="16" text-anchor="middle" fill="#334155">= techo(10,5) = 11</text>
+<rect x="810" y="130" width="150" height="130" rx="12" fill="#fecaca" stroke="#b91c1c" stroke-width="2"/>
+<text x="885" y="165" font-size="18" font-weight="bold" text-anchor="middle" fill="#0f172a">Valor exacto</text>
+<text x="885" y="198" font-size="16" text-anchor="middle" fill="#334155">búsqueda total</text>
+<text x="885" y="238" font-size="22" font-weight="bold" text-anchor="middle" fill="#b91c1c">C = 12</text>
+<text x="500" y="400" font-size="18" text-anchor="middle" fill="#0f172a">Cada flecha dice: si un punto está en r bloques, quitarle ese punto a sus bloques</text>
+<text x="500" y="428" font-size="18" text-anchor="middle" fill="#0f172a">deja una cobertura de una fuerza menos, y r no puede bajar del valor anterior.</text>
+<text x="500" y="474" font-size="17" text-anchor="middle" fill="#334155">La cota 11 no se alcanza en este caso: la recurrencia es una cota inferior, no una fórmula.</text>
+</svg>

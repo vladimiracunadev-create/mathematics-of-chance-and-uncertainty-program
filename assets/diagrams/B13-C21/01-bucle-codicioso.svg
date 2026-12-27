@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>El bucle del algoritmo codicioso de cobertura</title>
+<desc>Cuatro cajas en cadena: lista de grupos sin cubrir, puntuar cada bloque candidato, elegir el de mayor ganancia con desempate fijo y marcar sus grupos como cubiertos; una flecha de retorno repite el ciclo hasta que no quede ningún grupo sin cubrir.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="48" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un paso del algoritmo codicioso, repetido hasta cubrir todo</text>
+<rect x="45" y="110" width="190" height="150" rx="10" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="140" y="140" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">1. Pendientes</text>
+<text x="140" y="175" font-size="15" text-anchor="middle" fill="#0f172a">Grupos de t puntos</text>
+<text x="140" y="200" font-size="15" text-anchor="middle" fill="#0f172a">que ningún bloque</text>
+<text x="140" y="225" font-size="15" text-anchor="middle" fill="#0f172a">elegido contiene</text>
+<rect x="285" y="110" width="190" height="150" rx="10" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="380" y="140" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">2. Puntuar</text>
+<text x="380" y="175" font-size="15" text-anchor="middle" fill="#0f172a">Para cada bloque</text>
+<text x="380" y="200" font-size="15" text-anchor="middle" fill="#0f172a">candidato, contar</text>
+<text x="380" y="225" font-size="15" text-anchor="middle" fill="#0f172a">sus grupos nuevos</text>
+<rect x="525" y="110" width="190" height="150" rx="10" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="620" y="140" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">3. Elegir</text>
+<text x="620" y="175" font-size="15" text-anchor="middle" fill="#0f172a">Tomar el bloque de</text>
+<text x="620" y="200" font-size="15" text-anchor="middle" fill="#0f172a">mayor ganancia; en</text>
+<text x="620" y="225" font-size="15" text-anchor="middle" fill="#0f172a">empate, regla fija</text>
+<rect x="765" y="110" width="190" height="150" rx="10" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="860" y="140" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">4. Tachar</text>
+<text x="860" y="175" font-size="15" text-anchor="middle" fill="#0f172a">Sacar de la lista</text>
+<text x="860" y="200" font-size="15" text-anchor="middle" fill="#0f172a">los grupos del</text>
+<text x="860" y="225" font-size="15" text-anchor="middle" fill="#0f172a">bloque elegido</text>
+<line x1="235" y1="185" x2="283" y2="185" stroke="#0f172a" stroke-width="3"/>
+<polygon points="283,185 272,179 272,191" fill="#0f172a"/>
+<line x1="475" y1="185" x2="523" y2="185" stroke="#0f172a" stroke-width="3"/>
+<polygon points="523,185 512,179 512,191" fill="#0f172a"/>
+<line x1="715" y1="185" x2="763" y2="185" stroke="#0f172a" stroke-width="3"/>
+<polygon points="763,185 752,179 752,191" fill="#0f172a"/>
+<polyline points="860,260 860,330 140,330 140,262" fill="none" stroke="#0f172a" stroke-width="3" stroke-dasharray="10 6"/>
+<polygon points="140,262 134,274 146,274" fill="#0f172a"/>
+<text x="500" y="318" font-size="16" text-anchor="middle" fill="#0f172a">Repetir mientras queden grupos pendientes</text>
+<rect x="150" y="375" width="700" height="105" rx="10" fill="#ffffff" stroke="#475569" stroke-width="2"/>
+<text x="500" y="408" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Parada y resultado</text>
+<text x="500" y="436" font-size="15" text-anchor="middle" fill="#0f172a">Cuando la lista de pendientes queda vacía, los bloques</text>
+<text x="500" y="460" font-size="15" text-anchor="middle" fill="#0f172a">anotados cubren todo. Su número es una cota superior de C(v,k,t).</text>
+<text x="500" y="525" font-size="15" text-anchor="middle" fill="#475569">Cada paso es local: nunca se reconsidera un bloque ya elegido.</text>
+</svg>

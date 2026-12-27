@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Tabla comparativa propia con cota, codicioso, mínimo exacto y estado de ocho instancias</title>
+<desc>Ocho filas con cota de Schönheim, resultado del codicioso, mínimo exacto cuando la búsqueda lo cerró y estado. 5,3,2: 4, 4, 4. 6,3,2: 6, 7, 6. 7,3,2: 7, 7, 7. 7,4,2: 4, 5, 5. 8,4,2: 6, 6, 6. 9,4,2: 7, 8, sin cerrar. 9,3,2: 12, 14, 12. 10,4,3: 30, 38, sin cerrar.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Mi tabla: cada celda sale de un programa que puedo repetir</text>
+<rect x="40" y="55" width="920" height="44" fill="#e2e8f0" stroke="#334155"/>
+<text x="130" y="83" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">(v, k, t)</text>
+<text x="290" y="83" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Cota</text>
+<text x="420" y="83" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Codicioso</text>
+<text x="560" y="83" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Exacto</text>
+<text x="780" y="83" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Estado</text>
+<rect x="40" y="99" width="920" height="46" fill="#bbf7d0" stroke="#334155"/>
+<text x="130" y="128" font-size="16" text-anchor="middle" fill="#0f172a">(5, 3, 2)</text>
+<text x="290" y="128" font-size="16" text-anchor="middle" fill="#0f172a">4</text>
+<text x="420" y="128" font-size="16" text-anchor="middle" fill="#0f172a">4</text>
+<text x="560" y="128" font-size="16" text-anchor="middle" fill="#0f172a">4</text>
+<text x="780" y="128" font-size="15" text-anchor="middle" fill="#0f172a">óptimo comprobado</text>
+<rect x="40" y="145" width="920" height="46" fill="#bbf7d0" stroke="#334155"/>
+<text x="130" y="174" font-size="16" text-anchor="middle" fill="#0f172a">(6, 3, 2)</text>
+<text x="290" y="174" font-size="16" text-anchor="middle" fill="#0f172a">6</text>
+<text x="420" y="174" font-size="16" text-anchor="middle" fill="#0f172a">7</text>
+<text x="560" y="174" font-size="16" text-anchor="middle" fill="#0f172a">6</text>
+<text x="780" y="174" font-size="15" text-anchor="middle" fill="#0f172a">óptimo comprobado</text>
+<rect x="40" y="191" width="920" height="46" fill="#bbf7d0" stroke="#334155"/>
+<text x="130" y="220" font-size="16" text-anchor="middle" fill="#0f172a">(7, 3, 2)</text>
+<text x="290" y="220" font-size="16" text-anchor="middle" fill="#0f172a">7</text>
+<text x="420" y="220" font-size="16" text-anchor="middle" fill="#0f172a">7</text>
+<text x="560" y="220" font-size="16" text-anchor="middle" fill="#0f172a">7</text>
+<text x="780" y="220" font-size="15" text-anchor="middle" fill="#0f172a">óptimo comprobado</text>
+<rect x="40" y="237" width="920" height="46" fill="#bbf7d0" stroke="#334155"/>
+<text x="130" y="266" font-size="16" text-anchor="middle" fill="#0f172a">(7, 4, 2)</text>
+<text x="290" y="266" font-size="16" text-anchor="middle" fill="#0f172a">4</text>
+<text x="420" y="266" font-size="16" text-anchor="middle" fill="#0f172a">5</text>
+<text x="560" y="266" font-size="16" text-anchor="middle" fill="#0f172a">5</text>
+<text x="780" y="266" font-size="15" text-anchor="middle" fill="#0f172a">óptimo comprobado</text>
+<rect x="40" y="283" width="920" height="46" fill="#bbf7d0" stroke="#334155"/>
+<text x="130" y="312" font-size="16" text-anchor="middle" fill="#0f172a">(8, 4, 2)</text>
+<text x="290" y="312" font-size="16" text-anchor="middle" fill="#0f172a">6</text>
+<text x="420" y="312" font-size="16" text-anchor="middle" fill="#0f172a">6</text>
+<text x="560" y="312" font-size="16" text-anchor="middle" fill="#0f172a">6</text>
+<text x="780" y="312" font-size="15" text-anchor="middle" fill="#0f172a">óptimo comprobado</text>
+<rect x="40" y="329" width="920" height="46" fill="#fde68a" stroke="#334155"/>
+<text x="130" y="358" font-size="16" text-anchor="middle" fill="#0f172a">(9, 4, 2)</text>
+<text x="290" y="358" font-size="16" text-anchor="middle" fill="#0f172a">7</text>
+<text x="420" y="358" font-size="16" text-anchor="middle" fill="#0f172a">8</text>
+<text x="560" y="358" font-size="16" text-anchor="middle" fill="#0f172a">—</text>
+<text x="780" y="358" font-size="15" text-anchor="middle" fill="#0f172a">entre 7 y 8, sin cerrar</text>
+<rect x="40" y="375" width="920" height="46" fill="#bbf7d0" stroke="#334155"/>
+<text x="130" y="404" font-size="16" text-anchor="middle" fill="#0f172a">(9, 3, 2)</text>
+<text x="290" y="404" font-size="16" text-anchor="middle" fill="#0f172a">12</text>
+<text x="420" y="404" font-size="16" text-anchor="middle" fill="#0f172a">14</text>
+<text x="560" y="404" font-size="16" text-anchor="middle" fill="#0f172a">12</text>
+<text x="780" y="404" font-size="15" text-anchor="middle" fill="#0f172a">óptimo comprobado</text>
+<rect x="40" y="421" width="920" height="46" fill="#fde68a" stroke="#334155"/>
+<text x="130" y="450" font-size="16" text-anchor="middle" fill="#0f172a">(10, 4, 3)</text>
+<text x="290" y="450" font-size="16" text-anchor="middle" fill="#0f172a">30</text>
+<text x="420" y="450" font-size="16" text-anchor="middle" fill="#0f172a">38</text>
+<text x="560" y="450" font-size="16" text-anchor="middle" fill="#0f172a">—</text>
+<text x="780" y="450" font-size="15" text-anchor="middle" fill="#0f172a">entre 30 y 38, sin cerrar</text>
+<text x="500" y="502" font-size="15" text-anchor="middle" fill="#0f172a">Una celda vacía no es un cero ni un fracaso: es una pregunta que la búsqueda no cerró.</text>
+<text x="500" y="528" font-size="14" text-anchor="middle" fill="#475569">Ninguna cifra procede de una tabla ajena; todas se calculan en el laboratorio de la clase.</text>
+</svg>

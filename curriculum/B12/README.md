@@ -3,9 +3,9 @@
 
 # 📘 Bloque 12 — Conteo avanzado
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 254 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 358 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-254-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-358-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -118,30 +118,30 @@ Fíjate en un detalle de la numeración. Las clases se numeran de forma consecut
 <!-- clases:inicio -->
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
-| [B12-C01 — Inclusión-exclusión](B12-C01.md) | 📝 ficha (por desarrollar) | B09, B11 |
-| [B12-C02 — Principio del palomar](B12-C02.md) | 📝 ficha (por desarrollar) | B09, B11 |
-| [B12-C03 — Derangements](B12-C03.md) | 📝 ficha (por desarrollar) | B09, B11 |
-| [B12-C04 — Particiones](B12-C04.md) | 📝 ficha (por desarrollar) | B09, B11 |
-| [B12-C05 — Números de Stirling](B12-C05.md) | 📝 ficha (por desarrollar) | B09, B11 |
-| [B12-C06 — Catalan](B12-C06.md) | 📝 ficha (por desarrollar) | B09, B11 |
-| [B12-C07 — Polya](B12-C07.md) | 📝 ficha (por desarrollar) | B09, B11 |
-| [B12-C08 — Burnside](B12-C08.md) | 📝 ficha (por desarrollar) | B09, B11 |
-| [B12-C09 — Conteo de órbitas](B12-C09.md) | 📝 ficha (por desarrollar) | B09, B11 |
-| [B12-C10 — Funciones generadoras](B12-C10.md) | 📝 ficha (por desarrollar) | B09, B11 |
-| [B12-C11 — Inclusión-exclusión generalizada](B12-C11.md) | 📝 ficha (por desarrollar) | B09, B11 |
-| [B12-C12 — Identidades por doble conteo](B12-C12.md) | 📝 ficha (por desarrollar) | B09, B11 |
-| [B12-C13 — Funciones generadoras exponenciales](B12-C13.md) | 📝 ficha (por desarrollar) | B09, B11 |
-| [B12-C14 — Particiones restringidas](B12-C14.md) | 📝 ficha (por desarrollar) | B09, B11 |
-| [B12-C15 — Números de Bell](B12-C15.md) | 📝 ficha (por desarrollar) | B09, B11 |
-| [B12-C16 — Permutaciones con ciclos](B12-C16.md) | 📝 ficha (por desarrollar) | B09, B11 |
-| [B12-C17 — Caminos de Dyck](B12-C17.md) | 📝 ficha (por desarrollar) | B09, B11 |
-| [B12-C18 — Acciones de grupos](B12-C18.md) | 📝 ficha (por desarrollar) | B09, B11 |
-| [B12-C19 — Lema de Burnside con ejemplos](B12-C19.md) | 📝 ficha (por desarrollar) | B09, B11 |
-| [B12-C20 — Índice de ciclos](B12-C20.md) | 📝 ficha (por desarrollar) | B09, B11 |
-| [B12-C21 — Conteo de configuraciones equivalentes](B12-C21.md) | 📝 ficha (por desarrollar) | B09, B11 |
-| [B12-C22 — Conteo asintótico](B12-C22.md) | 📝 ficha (por desarrollar) | B09, B11 |
-| [B12-C23 — Método probabilístico introductorio](B12-C23.md) | 📝 ficha (por desarrollar) | B09, B11 |
-| [B12-C24 — Conteo exacto versus aproximado](B12-C24.md) | 📝 ficha (por desarrollar) | B09, B11 |
+| [B12-C01 — Inclusión-exclusión](B12-C01.md) | ✅ desarrollada | B09, B11 |
+| [B12-C02 — Principio del palomar](B12-C02.md) | ✅ desarrollada | B09, B11 |
+| [B12-C03 — Derangements](B12-C03.md) | ✅ desarrollada | B09, B11 |
+| [B12-C04 — Particiones](B12-C04.md) | ✅ desarrollada | B09, B11 |
+| [B12-C05 — Números de Stirling](B12-C05.md) | ✅ desarrollada | B09, B11 |
+| [B12-C06 — Catalan](B12-C06.md) | ✅ desarrollada | B09, B11 |
+| [B12-C07 — Polya](B12-C07.md) | ✅ desarrollada | B09, B11 |
+| [B12-C08 — Burnside](B12-C08.md) | ✅ desarrollada | B09, B11 |
+| [B12-C09 — Conteo de órbitas](B12-C09.md) | ✅ desarrollada | B09, B11 |
+| [B12-C10 — Funciones generadoras](B12-C10.md) | ✅ desarrollada | B09, B11 |
+| [B12-C11 — Inclusión-exclusión generalizada](B12-C11.md) | ✅ desarrollada | B09, B11 |
+| [B12-C12 — Identidades por doble conteo](B12-C12.md) | ✅ desarrollada | B09, B11 |
+| [B12-C13 — Funciones generadoras exponenciales](B12-C13.md) | ✅ desarrollada | B09, B11 |
+| [B12-C14 — Particiones restringidas](B12-C14.md) | ✅ desarrollada | B09, B11 |
+| [B12-C15 — Números de Bell](B12-C15.md) | ✅ desarrollada | B09, B11 |
+| [B12-C16 — Permutaciones con ciclos](B12-C16.md) | ✅ desarrollada | B09, B11 |
+| [B12-C17 — Caminos de Dyck](B12-C17.md) | ✅ desarrollada | B09, B11 |
+| [B12-C18 — Acciones de grupos](B12-C18.md) | ✅ desarrollada | B09, B11 |
+| [B12-C19 — Lema de Burnside con ejemplos](B12-C19.md) | ✅ desarrollada | B09, B11 |
+| [B12-C20 — Índice de ciclos](B12-C20.md) | ✅ desarrollada | B09, B11 |
+| [B12-C21 — Conteo de configuraciones equivalentes](B12-C21.md) | ✅ desarrollada | B09, B11 |
+| [B12-C22 — Conteo asintótico](B12-C22.md) | ✅ desarrollada | B09, B11 |
+| [B12-C23 — Método probabilístico introductorio](B12-C23.md) | ✅ desarrollada | B09, B11 |
+| [B12-C24 — Conteo exacto versus aproximado](B12-C24.md) | ✅ desarrollada | B09, B11 |
 <!-- clases:fin -->
 
 ## Clase por clase

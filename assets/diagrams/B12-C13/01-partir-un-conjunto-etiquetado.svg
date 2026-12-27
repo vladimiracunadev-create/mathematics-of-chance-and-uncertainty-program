@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Las ocho maneras de repartir tres objetos etiquetados en dos partes</title>
+<desc>Cuatro columnas según cuántos objetos van a la primera parte: ninguno, uno, dos o tres. Hay 1, 3, 3 y 1 repartos de los objetos 1, 2 y 3 entre una primera y una segunda parte, que suman ocho, es decir, dos elevado a tres.</desc>
+<rect x="0" y="0" width="1000" height="560" fill="#fbfaf7"/>
+<text x="500" y="44" font-size="24" text-anchor="middle" fill="#1f2937" font-weight="bold">Repartir {1, 2, 3} entre una primera y una segunda parte</text>
+<text x="130" y="100" font-size="17" text-anchor="middle" fill="#1f2937" font-weight="bold">0 en la primera</text>
+<text x="375" y="100" font-size="17" text-anchor="middle" fill="#1f2937" font-weight="bold">1 en la primera</text>
+<text x="625" y="100" font-size="17" text-anchor="middle" fill="#1f2937" font-weight="bold">2 en la primera</text>
+<text x="870" y="100" font-size="17" text-anchor="middle" fill="#1f2937" font-weight="bold">3 en la primera</text>
+<rect x="30" y="120" width="200" height="52" rx="8" fill="#dcfce7" stroke="#1f2937" stroke-width="1.5"/>
+<text x="130" y="153" font-size="18" text-anchor="middle" fill="#1f2937">{ } | {1,2,3}</text>
+<rect x="275" y="120" width="200" height="52" rx="8" fill="#dbeafe" stroke="#1f2937" stroke-width="1.5"/>
+<text x="375" y="153" font-size="18" text-anchor="middle" fill="#1f2937">{1} | {2,3}</text>
+<rect x="275" y="186" width="200" height="52" rx="8" fill="#dbeafe" stroke="#1f2937" stroke-width="1.5"/>
+<text x="375" y="219" font-size="18" text-anchor="middle" fill="#1f2937">{2} | {1,3}</text>
+<rect x="275" y="252" width="200" height="52" rx="8" fill="#dbeafe" stroke="#1f2937" stroke-width="1.5"/>
+<text x="375" y="285" font-size="18" text-anchor="middle" fill="#1f2937">{3} | {1,2}</text>
+<rect x="525" y="120" width="200" height="52" rx="8" fill="#fde7cf" stroke="#1f2937" stroke-width="1.5"/>
+<text x="625" y="153" font-size="18" text-anchor="middle" fill="#1f2937">{1,2} | {3}</text>
+<rect x="525" y="186" width="200" height="52" rx="8" fill="#fde7cf" stroke="#1f2937" stroke-width="1.5"/>
+<text x="625" y="219" font-size="18" text-anchor="middle" fill="#1f2937">{1,3} | {2}</text>
+<rect x="525" y="252" width="200" height="52" rx="8" fill="#fde7cf" stroke="#1f2937" stroke-width="1.5"/>
+<text x="625" y="285" font-size="18" text-anchor="middle" fill="#1f2937">{2,3} | {1}</text>
+<rect x="770" y="120" width="200" height="52" rx="8" fill="#e9d5ff" stroke="#1f2937" stroke-width="1.5"/>
+<text x="870" y="153" font-size="18" text-anchor="middle" fill="#1f2937">{1,2,3} | { }</text>
+<text x="130" y="350" font-size="20" text-anchor="middle" fill="#1f2937" font-weight="bold">1 reparto</text>
+<text x="375" y="350" font-size="20" text-anchor="middle" fill="#1f2937" font-weight="bold">3 repartos</text>
+<text x="625" y="350" font-size="20" text-anchor="middle" fill="#1f2937" font-weight="bold">3 repartos</text>
+<text x="870" y="350" font-size="20" text-anchor="middle" fill="#1f2937" font-weight="bold">1 reparto</text>
+<text x="500" y="410" font-size="18" text-anchor="middle" fill="#1f2937">1 + 3 + 3 + 1 = 8 = 2³ repartos, que son C(3,0) + C(3,1) + C(3,2) + C(3,3).</text>
+<text x="500" y="450" font-size="17" text-anchor="middle" fill="#1f2937">Cada parte puede tener una estructura propia: a₀·b₃, a₁·b₂, a₂·b₁ y a₃·b₀.</text>
+<text x="500" y="490" font-size="17" text-anchor="middle" fill="#1f2937">Por eso c₃ = Σ C(3,k) · aₖ · b₃₋ₖ, y por eso el producto de las funciones</text>
+<text x="500" y="518" font-size="17" text-anchor="middle" fill="#1f2937">exponenciales cuenta las maneras de partir un conjunto etiquetado en dos partes.</text>
+</svg>

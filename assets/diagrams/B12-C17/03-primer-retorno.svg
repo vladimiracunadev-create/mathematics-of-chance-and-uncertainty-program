@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Los cinco caminos de Dyck con tres pares, agrupados por su primer retorno</title>
+<desc>Cada camino se clasifica según el paso en que vuelve por primera vez a la altura cero; la suma de los productos de Catalan da cinco.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="21" text-anchor="middle" fill="#0f172a" font-weight="bold">Cinco caminos de Dyck con n = 3, agrupados por su primer retorno</text>
+<rect x="20" y="80" width="300" height="290" rx="8" fill="#dbeafe" stroke="#334155" stroke-width="1.5"/>
+<rect x="350" y="80" width="300" height="290" rx="8" fill="#fef3c7" stroke="#334155" stroke-width="1.5"/>
+<rect x="680" y="80" width="300" height="290" rx="8" fill="#dcfce7" stroke="#334155" stroke-width="1.5"/>
+<line x1="40" y1="230" x2="160" y2="230" stroke="#94a3b8" stroke-width="1"/>
+<line x1="180" y1="230" x2="300" y2="230" stroke="#94a3b8" stroke-width="1"/>
+<line x1="440" y1="230" x2="560" y2="230" stroke="#94a3b8" stroke-width="1"/>
+<line x1="700" y1="230" x2="820" y2="230" stroke="#94a3b8" stroke-width="1"/>
+<line x1="840" y1="230" x2="960" y2="230" stroke="#94a3b8" stroke-width="1"/>
+<polyline points="40,230 60,206 80,182 100,158 120,182 140,206 160,230" fill="none" stroke="#1d4ed8" stroke-width="3"/>
+<polyline points="180,230 200,206 220,182 240,206 260,182 280,206 300,230" fill="none" stroke="#1d4ed8" stroke-width="3"/>
+<polyline points="440,230 460,206 480,182 500,206 520,230 540,206 560,230" fill="none" stroke="#b45309" stroke-width="3"/>
+<polyline points="700,230 720,206 740,230 760,206 780,182 800,206 820,230" fill="none" stroke="#15803d" stroke-width="3"/>
+<polyline points="840,230 860,206 880,230 900,206 920,230 940,206 960,230" fill="none" stroke="#15803d" stroke-width="3"/>
+<text x="100" y="270" font-size="18" text-anchor="middle" fill="#0f172a">UUUDDD</text>
+<text x="240" y="270" font-size="18" text-anchor="middle" fill="#0f172a">UUDUDD</text>
+<text x="500" y="270" font-size="18" text-anchor="middle" fill="#0f172a">UUDDUD</text>
+<text x="760" y="270" font-size="18" text-anchor="middle" fill="#0f172a">UDUUDD</text>
+<text x="900" y="270" font-size="18" text-anchor="middle" fill="#0f172a">UDUDUD</text>
+<text x="170" y="315" font-size="16" text-anchor="middle" fill="#0f172a">Primer retorno en el paso 6</text>
+<text x="170" y="345" font-size="16" text-anchor="middle" fill="#0f172a">C2 · C0 = 2 · 1 = 2</text>
+<text x="500" y="315" font-size="16" text-anchor="middle" fill="#0f172a">Primer retorno en el paso 4</text>
+<text x="500" y="345" font-size="16" text-anchor="middle" fill="#0f172a">C1 · C1 = 1 · 1 = 1</text>
+<text x="830" y="315" font-size="16" text-anchor="middle" fill="#0f172a">Primer retorno en el paso 2</text>
+<text x="830" y="345" font-size="16" text-anchor="middle" fill="#0f172a">C0 · C2 = 1 · 2 = 2</text>
+<text x="500" y="430" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Total: 2 + 1 + 2 = 5 = C3</text>
+<text x="500" y="475" font-size="16" text-anchor="middle" fill="#334155">Recurrencia: C(n+1) = suma de C(k) · C(n−k), con k desde 0 hasta n</text>
+</svg>

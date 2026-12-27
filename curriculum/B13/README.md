@@ -3,9 +3,9 @@
 
 # 📘 Bloque 13 — Cobertura combinatoria
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 254 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 358 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-254-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-358-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -113,36 +113,36 @@ Conviene aclarar qué muestra el dibujo y qué no. Es un esquema: la circunferen
 <!-- clases:inicio -->
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
-| [B13-C01 — Diseños de cobertura](B13-C01.md) | 📝 ficha (por desarrollar) | B08, B11 |
-| [B13-C02 — Bloques](B13-C02.md) | 📝 ficha (por desarrollar) | B08, B11 |
-| [B13-C03 — Cobertura t](B13-C03.md) | 📝 ficha (por desarrollar) | B08, B11 |
-| [B13-C04 — Cotas inferiores](B13-C04.md) | 📝 ficha (por desarrollar) | B08, B11 |
-| [B13-C05 — Cota de Schönheim](B13-C05.md) | 📝 ficha (por desarrollar) | B08, B11 |
-| [B13-C06 — Diseños balanceados](B13-C06.md) | 📝 ficha (por desarrollar) | B08, B11 |
-| [B13-C07 — Incidencia](B13-C07.md) | 📝 ficha (por desarrollar) | B08, B11 |
-| [B13-C08 — Verificación exhaustiva](B13-C08.md) | 📝 ficha (por desarrollar) | B08, B11 |
-| [B13-C09 — Cobertura condicional](B13-C09.md) | 📝 ficha (por desarrollar) | B08, B11 |
-| [B13-C10 — Contraejemplos](B13-C10.md) | 📝 ficha (por desarrollar) | B08, B11 |
-| [B13-C11 — Notación C(v,k,t) y cuantificadores](B13-C11.md) | 📝 ficha (por desarrollar) | B08, B11 |
-| [B13-C12 — Diferencia entre packing y covering](B13-C12.md) | 📝 ficha (por desarrollar) | B08, B11 |
-| [B13-C13 — Cotas de conteo y redondeo](B13-C13.md) | 📝 ficha (por desarrollar) | B08, B11 |
-| [B13-C14 — Recurrencia de Schönheim y ejemplos](B13-C14.md) | 📝 ficha (por desarrollar) | B08, B11 |
-| [B13-C15 — Cotas superiores constructivas](B13-C15.md) | 📝 ficha (por desarrollar) | B08, B11 |
-| [B13-C16 — Diseños de Steiner](B13-C16.md) | 📝 ficha (por desarrollar) | B08, B11 |
-| [B13-C17 — Diseños de bloques incompletos balanceados](B13-C17.md) | 📝 ficha (por desarrollar) | B08, B11 |
-| [B13-C18 — Complementos y dualidad de incidencia](B13-C18.md) | 📝 ficha (por desarrollar) | B08, B11 |
-| [B13-C19 — Cobertura de fuerza variable](B13-C19.md) | 📝 ficha (por desarrollar) | B08, B11 |
-| [B13-C20 — Reducción a set cover](B13-C20.md) | 📝 ficha (por desarrollar) | B08, B11 |
-| [B13-C21 — Construcción codiciosa sobre instancias sintéticas](B13-C21.md) | 📝 ficha (por desarrollar) | B08, B11 |
-| [B13-C22 — Búsqueda exacta para instancias pequeñas](B13-C22.md) | 📝 ficha (por desarrollar) | B08, B11 |
-| [B13-C23 — Eliminación de simetrías](B13-C23.md) | 📝 ficha (por desarrollar) | B08, B11 |
-| [B13-C24 — Certificado de cobertura y contraejemplo](B13-C24.md) | 📝 ficha (por desarrollar) | B08, B11 |
-| [B13-C25 — Verificación bitset](B13-C25.md) | 📝 ficha (por desarrollar) | B08, B11 |
-| [B13-C26 — Cobertura parcial y métricas](B13-C26.md) | 📝 ficha (por desarrollar) | B08, B11 |
-| [B13-C27 — Coste de almacenamiento y generación](B13-C27.md) | 📝 ficha (por desarrollar) | B08, B11 |
-| [B13-C28 — Diseños resilientes a fallos](B13-C28.md) | 📝 ficha (por desarrollar) | B08, B11 |
-| [B13-C29 — Comparación con tablas de cobertura publicadas](B13-C29.md) | 📝 ficha (por desarrollar) | B08, B11 |
-| [B13-C30 — Aplicación a pruebas de software y diseño experimental](B13-C30.md) | 📝 ficha (por desarrollar) | B08, B11 |
+| [B13-C01 — Diseños de cobertura](B13-C01.md) | ✅ desarrollada | B08, B11 |
+| [B13-C02 — Bloques](B13-C02.md) | ✅ desarrollada | B08, B11 |
+| [B13-C03 — Cobertura t](B13-C03.md) | ✅ desarrollada | B08, B11 |
+| [B13-C04 — Cotas inferiores](B13-C04.md) | ✅ desarrollada | B08, B11 |
+| [B13-C05 — Cota de Schönheim](B13-C05.md) | ✅ desarrollada | B08, B11 |
+| [B13-C06 — Diseños balanceados](B13-C06.md) | ✅ desarrollada | B08, B11 |
+| [B13-C07 — Incidencia](B13-C07.md) | ✅ desarrollada | B08, B11 |
+| [B13-C08 — Verificación exhaustiva](B13-C08.md) | ✅ desarrollada | B08, B11 |
+| [B13-C09 — Cobertura condicional](B13-C09.md) | ✅ desarrollada | B08, B11 |
+| [B13-C10 — Contraejemplos](B13-C10.md) | ✅ desarrollada | B08, B11 |
+| [B13-C11 — Notación C(v,k,t) y cuantificadores](B13-C11.md) | ✅ desarrollada | B08, B11 |
+| [B13-C12 — Diferencia entre packing y covering](B13-C12.md) | ✅ desarrollada | B08, B11 |
+| [B13-C13 — Cotas de conteo y redondeo](B13-C13.md) | ✅ desarrollada | B08, B11 |
+| [B13-C14 — Recurrencia de Schönheim y ejemplos](B13-C14.md) | ✅ desarrollada | B08, B11 |
+| [B13-C15 — Cotas superiores constructivas](B13-C15.md) | ✅ desarrollada | B08, B11 |
+| [B13-C16 — Diseños de Steiner](B13-C16.md) | ✅ desarrollada | B08, B11 |
+| [B13-C17 — Diseños de bloques incompletos balanceados](B13-C17.md) | ✅ desarrollada | B08, B11 |
+| [B13-C18 — Complementos y dualidad de incidencia](B13-C18.md) | ✅ desarrollada | B08, B11 |
+| [B13-C19 — Cobertura de fuerza variable](B13-C19.md) | ✅ desarrollada | B08, B11 |
+| [B13-C20 — Reducción a set cover](B13-C20.md) | ✅ desarrollada | B08, B11 |
+| [B13-C21 — Construcción codiciosa sobre instancias sintéticas](B13-C21.md) | ✅ desarrollada | B08, B11 |
+| [B13-C22 — Búsqueda exacta para instancias pequeñas](B13-C22.md) | ✅ desarrollada | B08, B11 |
+| [B13-C23 — Eliminación de simetrías](B13-C23.md) | ✅ desarrollada | B08, B11 |
+| [B13-C24 — Certificado de cobertura y contraejemplo](B13-C24.md) | ✅ desarrollada | B08, B11 |
+| [B13-C25 — Verificación bitset](B13-C25.md) | ✅ desarrollada | B08, B11 |
+| [B13-C26 — Cobertura parcial y métricas](B13-C26.md) | ✅ desarrollada | B08, B11 |
+| [B13-C27 — Coste de almacenamiento y generación](B13-C27.md) | ✅ desarrollada | B08, B11 |
+| [B13-C28 — Diseños resilientes a fallos](B13-C28.md) | ✅ desarrollada | B08, B11 |
+| [B13-C29 — Comparación con tablas de cobertura publicadas](B13-C29.md) | ✅ desarrollada | B08, B11 |
+| [B13-C30 — Aplicación a pruebas de software y diseño experimental](B13-C30.md) | ✅ desarrollada | B08, B11 |
 <!-- clases:fin -->
 
 ## Clase por clase

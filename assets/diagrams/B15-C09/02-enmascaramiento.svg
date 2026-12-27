@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Enmascaramiento de un fallo de tres factores</title>
+<desc>Un caso con Mac, Chrome y pt dispara primero el fallo de dos factores, aborta, y nunca llega a la comprobación del fallo de tres factores.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<defs><marker id="p" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker></defs>
+<text x="500" y="44" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Un fallo que oculta a otro: el caso 7 de la suite</text>
+<rect x="40" y="150" width="200" height="110" rx="8" fill="#dbeafe" stroke="#1e3a8a" stroke-width="1.5"/>
+<text x="140" y="185" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Caso 7</text>
+<text x="140" y="212" font-size="16" text-anchor="middle" fill="#0f172a">Mac, Chrome, Wifi,</text>
+<text x="140" y="236" font-size="16" text-anchor="middle" fill="#0f172a">pt, Transf</text>
+<line x1="240" y1="205" x2="300" y2="205" stroke="#475569" stroke-width="2.5" marker-end="url(#p)"/>
+<rect x="305" y="150" width="210" height="110" rx="8" fill="#fef3c7" stroke="#92400e" stroke-width="1.5"/>
+<text x="410" y="185" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Comprobación A</text>
+<text x="410" y="212" font-size="16" text-anchor="middle" fill="#0f172a">¿Mac y pt a la vez?</text>
+<text x="410" y="236" font-size="16" text-anchor="middle" fill="#0f172a">Sí: falla F2</text>
+<line x1="410" y1="260" x2="410" y2="340" stroke="#475569" stroke-width="2.5" marker-end="url(#p)"/>
+<rect x="290" y="345" width="240" height="90" rx="8" fill="#fecaca" stroke="#991b1b" stroke-width="1.5"/>
+<text x="410" y="380" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">El programa aborta</text>
+<text x="410" y="408" font-size="16" text-anchor="middle" fill="#0f172a">Se informa solo F2</text>
+<line x1="515" y1="205" x2="610" y2="205" stroke="#94a3b8" stroke-width="2.5" stroke-dasharray="8 6"/>
+<text x="562" y="190" font-size="15" text-anchor="middle" fill="#64748b">no llega</text>
+<rect x="615" y="150" width="215" height="110" rx="8" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="722" y="185" font-size="17" text-anchor="middle" fill="#475569" font-weight="bold">Comprobación B</text>
+<text x="722" y="212" font-size="16" text-anchor="middle" fill="#475569">¿Mac, Chrome y pt?</text>
+<text x="722" y="236" font-size="16" text-anchor="middle" fill="#475569">Nunca se ejecuta</text>
+<text x="500" y="490" font-size="17" text-anchor="middle" fill="#0f172a">F3 existe y el caso 7 contiene su combinación, pero no se observa.</text>
+<text x="500" y="520" font-size="17" text-anchor="middle" fill="#0f172a">Solo reaparece cuando F2 se corrige y el caso se vuelve a ejecutar.</text>
+</svg>

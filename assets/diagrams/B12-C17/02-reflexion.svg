@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Principio de reflexión para contar caminos malos</title>
+<desc>Un camino que toca la altura menos uno se transforma reflejando su primer tramo; el camino reflejado empieza en menos dos y termina en cero.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="21" text-anchor="middle" fill="#0f172a" font-weight="bold">Reflexión: cada camino malo corresponde a un camino que empieza en −2</text>
+<line x1="100" y1="300" x2="900" y2="300" stroke="#94a3b8" stroke-width="2"/>
+<line x1="100" y1="350" x2="900" y2="350" stroke="#dc2626" stroke-width="2" stroke-dasharray="10 6"/>
+<text x="75" y="306" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<text x="70" y="356" font-size="16" text-anchor="middle" fill="#b91c1c">−1</text>
+<text x="70" y="406" font-size="16" text-anchor="middle" fill="#0f172a">−2</text>
+<text x="70" y="456" font-size="16" text-anchor="middle" fill="#0f172a">−3</text>
+<text x="920" y="356" font-size="16" text-anchor="start" fill="#b91c1c">y = −1</text>
+<polyline points="100,300 200,250 300,300 400,350 500,300 600,250 700,300 800,250 900,300" fill="none" stroke="#2563eb" stroke-width="4"/>
+<circle cx="100" cy="300" r="7" fill="#2563eb"/>
+<circle cx="100" cy="400" r="7" fill="#ea580c"/>
+<polyline points="100,400 200,450 300,400 400,350" fill="none" stroke="#ea580c" stroke-width="4" stroke-dasharray="9 6"/>
+<circle cx="400" cy="350" r="8" fill="#dc2626"/>
+<circle cx="900" cy="300" r="7" fill="#16a34a"/>
+<text x="430" y="392" font-size="16" text-anchor="start" fill="#7f1d1d">primer contacto con −1</text>
+<text x="100" y="222" font-size="16" text-anchor="start" fill="#1d4ed8">Camino malo: U D D U U D U D</text>
+<text x="100" y="530" font-size="16" text-anchor="start" fill="#9a3412">Reflejo del tramo inicial: D D U U ... (empieza en −2)</text>
+<text x="600" y="150" font-size="16" text-anchor="start" fill="#0f172a">Malos: C(8,5) = 56</text>
+<text x="600" y="180" font-size="16" text-anchor="start" fill="#0f172a">Buenos: 70 − 56 = 14</text>
+</svg>

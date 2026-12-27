@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Cota de conteo y mínimo exacto en cuatro demandas</title>
+<desc>Barras horizontales a escala de 40 píxeles por bloque. Para las parejas de ocho puntos la cota de conteo es 5 y el mínimo exacto 6. Para las ternas de cinco puntos la cota es 3 y el mínimo 4. Para parejas más ternas de los puntos 0 a 4 el mínimo es 8. Para parejas más ternas de los puntos 0 a 3 el mínimo es 6, el mismo que para las parejas solas.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" font-weight="bold" text-anchor="middle" fill="#0f172a">Número mínimo de bloques de cuatro puntos</text>
+<line x1="330" y1="80" x2="330" y2="470" stroke="#475569" stroke-width="2"/>
+<text x="320" y="146" font-size="17" text-anchor="end" fill="#0f172a">Parejas de 8</text>
+<rect x="330" y="120" width="200" height="30" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="540" y="142" font-size="17" fill="#1d4ed8">cota 5</text>
+<rect x="330" y="156" width="240" height="30" fill="#fb923c" stroke="#b45309" stroke-width="1.5"/>
+<text x="580" y="178" font-size="17" fill="#b45309">exacto 6</text>
+<text x="320" y="262" font-size="17" text-anchor="end" fill="#0f172a">Ternas de 5</text>
+<rect x="330" y="236" width="120" height="30" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="460" y="258" font-size="17" fill="#1d4ed8">cota 3</text>
+<rect x="330" y="272" width="160" height="30" fill="#fb923c" stroke="#b45309" stroke-width="1.5"/>
+<text x="500" y="294" font-size="17" fill="#b45309">exacto 4</text>
+<text x="320" y="352" font-size="17" text-anchor="end" fill="#0f172a">Parejas + ternas {0..4}</text>
+<rect x="330" y="336" width="320" height="30" fill="#fb923c" stroke="#b45309" stroke-width="1.5"/>
+<text x="660" y="358" font-size="17" fill="#b45309">exacto 8</text>
+<text x="320" y="432" font-size="17" text-anchor="end" fill="#0f172a">Parejas + ternas {0..3}</text>
+<rect x="330" y="416" width="240" height="30" fill="#fb923c" stroke="#b45309" stroke-width="1.5"/>
+<text x="580" y="438" font-size="17" fill="#b45309">exacto 6</text>
+<text x="500" y="505" font-size="17" text-anchor="middle" fill="#334155">Azul: cota de conteo. Naranja: valor exacto por búsqueda. Escala: 40 píxeles por bloque.</text>
+<text x="500" y="531" font-size="17" text-anchor="middle" fill="#334155">Las ternas de {0..3} caben en un solo bloque que ya estaba en la solución de las parejas.</text>
+</svg>

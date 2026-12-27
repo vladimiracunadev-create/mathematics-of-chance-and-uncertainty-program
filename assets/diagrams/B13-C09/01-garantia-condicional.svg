@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Garantía condicional: condición, consecuencia y probabilidad aparte</title>
+<desc>Una caja de condición lleva por una flecha a una caja de consecuencia; debajo, en otro color, la probabilidad de la condición, que se calcula con la distribución hipergeométrica.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="22" text-anchor="middle" font-weight="bold" fill="#0f172a">Implicación demostrada y probabilidad calculada: dos objetos distintos</text>
+<g stroke="#334155" stroke-width="2">
+<rect x="50" y="110" width="360" height="150" rx="12" fill="#dbeafe"/>
+<rect x="590" y="110" width="360" height="150" rx="12" fill="#dcfce7"/>
+<rect x="150" y="340" width="700" height="130" rx="12" fill="#fef3c7"/>
+</g>
+<g font-size="20" text-anchor="middle" font-weight="bold" fill="#0f172a">
+<text x="230" y="150">Condición</text><text x="770" y="150">Consecuencia</text>
+<text x="500" y="378">Probabilidad de la condición</text>
+</g>
+<g font-size="18" text-anchor="middle" fill="#0f172a">
+<text x="230" y="190">al menos 2 defectuosas</text>
+<text x="230" y="218">entre las 7 piezas elegidas</text>
+<text x="770" y="190">algún banco de tres</text>
+<text x="770" y="218">reúne a dos defectuosas</text>
+<text x="500" y="414">49 piezas, 6 defectuosas, 7 elegidas al azar</text>
+<text x="500" y="444">P(al menos 2) = 0,199 (hipergeométrica)</text>
+</g>
+<line x1="412" y1="185" x2="570" y2="185" stroke="#0f172a" stroke-width="4"/>
+<polygon points="590,185 570,173 570,197" fill="#0f172a"/>
+<text x="500" y="165" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">implica</text>
+<text x="500" y="288" font-size="17" text-anchor="middle" fill="#334155">Se demuestra: vale siempre que se cumple la condición</text>
+<text x="500" y="316" font-size="17" text-anchor="middle" fill="#b91c1c">Fuera de la condición, la lista no promete nada</text>
+<text x="500" y="505" font-size="17" text-anchor="middle" fill="#334155">La probabilidad depende de cómo se eligen las piezas, no de cómo se reparten los bancos</text>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Traza del algoritmo voraz en el caso 6, 3, 2</title>
+<desc>Siete pasos del algoritmo voraz para cubrir las 15 parejas de 6 puntos con ternas. Los cuatro primeros bloques, 012, 034, 135 y 245, cubren 3 parejas nuevas cada uno y llegan a 12. Los tres siguientes, 014, 015 y 023, cubren solo una pareja nueva cada uno. El total es 7 bloques, mientras que el mínimo exacto es 6.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" font-weight="bold" text-anchor="middle" fill="#0f172a">El voraz elige bien al principio y paga al final</text>
+<text x="150" y="96" font-size="17" font-weight="bold" text-anchor="middle" fill="#0f172a">Paso y bloque</text>
+<text x="500" y="96" font-size="17" font-weight="bold" text-anchor="middle" fill="#0f172a">Parejas nuevas (60 px por pareja)</text>
+<text x="860" y="96" font-size="17" font-weight="bold" text-anchor="middle" fill="#0f172a">Acumulado</text>
+<text x="150" y="146" font-size="18" text-anchor="middle" fill="#0f172a">1: {0,1,2}</text>
+<rect x="320" y="124" width="180" height="32" fill="#60a5fa" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="860" y="146" font-size="18" text-anchor="middle" fill="#0f172a">3</text>
+<text x="150" y="196" font-size="18" text-anchor="middle" fill="#0f172a">2: {0,3,4}</text>
+<rect x="320" y="174" width="180" height="32" fill="#60a5fa" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="860" y="196" font-size="18" text-anchor="middle" fill="#0f172a">6</text>
+<text x="150" y="246" font-size="18" text-anchor="middle" fill="#0f172a">3: {1,3,5}</text>
+<rect x="320" y="224" width="180" height="32" fill="#60a5fa" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="860" y="246" font-size="18" text-anchor="middle" fill="#0f172a">9</text>
+<text x="150" y="296" font-size="18" text-anchor="middle" fill="#0f172a">4: {2,4,5}</text>
+<rect x="320" y="274" width="180" height="32" fill="#60a5fa" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="860" y="296" font-size="18" text-anchor="middle" fill="#0f172a">12</text>
+<text x="150" y="346" font-size="18" text-anchor="middle" fill="#0f172a">5: {0,1,4}</text>
+<rect x="320" y="324" width="60" height="32" fill="#fb923c" stroke="#b45309" stroke-width="1.5"/>
+<text x="860" y="346" font-size="18" text-anchor="middle" fill="#0f172a">13</text>
+<text x="150" y="396" font-size="18" text-anchor="middle" fill="#0f172a">6: {0,1,5}</text>
+<rect x="320" y="374" width="60" height="32" fill="#fb923c" stroke="#b45309" stroke-width="1.5"/>
+<text x="860" y="396" font-size="18" text-anchor="middle" fill="#0f172a">14</text>
+<text x="150" y="446" font-size="18" text-anchor="middle" fill="#0f172a">7: {0,2,3}</text>
+<rect x="320" y="424" width="60" height="32" fill="#fb923c" stroke="#b45309" stroke-width="1.5"/>
+<text x="860" y="446" font-size="18" text-anchor="middle" fill="#0f172a">15</text>
+<text x="500" y="494" font-size="17" text-anchor="middle" fill="#334155">Tras cuatro bloques quedan {0,5}, {1,4} y {2,3} sin cubrir.</text>
+<text x="500" y="520" font-size="17" text-anchor="middle" fill="#334155">Ningún bloque contiene a dos de ellas, así que cada una exige el suyo.</text>
+<text x="500" y="546" font-size="17" text-anchor="middle" fill="#334155">Total: 7 bloques frente al mínimo exacto de 6.</text>
+</svg>

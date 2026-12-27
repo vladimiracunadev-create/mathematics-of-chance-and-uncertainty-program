@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Un caso combinado enmascara fallos; tres casos aislados los separan</title>
+<desc>A la izquierda, una prueba con tres valores inválidos solo muestra el rechazo de la edad. A la derecha, tres pruebas, cada una con un único valor inválido, muestran un rechazo por campo.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Un valor inválido por prueba</text>
+<text x="260" y="90" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Caso combinado (1 prueba)</text>
+<rect x="60" y="110" width="400" height="50" rx="8" fill="#fee2e2" stroke="#334155" stroke-width="1.5"/>
+<text x="260" y="141" font-size="15" text-anchor="middle" fill="#0f172a">edad=-1, correo sin @, importe=-5</text>
+<line x1="260" y1="160" x2="260" y2="200" stroke="#475569" stroke-width="2"/>
+<rect x="60" y="200" width="400" height="56" rx="8" fill="#fef3c7" stroke="#334155" stroke-width="1.5"/>
+<text x="260" y="233" font-size="16" text-anchor="middle" fill="#0f172a">1.º comprueba edad: RECHAZA</text>
+<line x1="260" y1="256" x2="260" y2="290" stroke="#475569" stroke-width="2"/>
+<rect x="60" y="290" width="400" height="48" rx="8" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="260" y="320" font-size="15" text-anchor="middle" fill="#334155">correo: no se llega a comprobar</text>
+<rect x="60" y="350" width="400" height="48" rx="8" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="260" y="380" font-size="15" text-anchor="middle" fill="#334155">importe: no se llega a comprobar</text>
+<text x="260" y="440" font-size="16" text-anchor="middle" fill="#991b1b" font-weight="bold">Una sola señal para tres controles</text>
+<text x="740" y="90" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Casos aislados (3 pruebas)</text>
+<rect x="540" y="110" width="190" height="56" rx="8" fill="#dbeafe" stroke="#334155" stroke-width="1.5"/>
+<text x="635" y="143" font-size="15" text-anchor="middle" fill="#0f172a">edad=-1</text>
+<rect x="780" y="110" width="180" height="56" rx="8" fill="#dcfce7" stroke="#334155" stroke-width="1.5"/>
+<text x="870" y="143" font-size="15" text-anchor="middle" fill="#0f172a">rechaza edad</text>
+<line x1="730" y1="138" x2="780" y2="138" stroke="#475569" stroke-width="2"/>
+<rect x="540" y="200" width="190" height="56" rx="8" fill="#dbeafe" stroke="#334155" stroke-width="1.5"/>
+<text x="635" y="233" font-size="15" text-anchor="middle" fill="#0f172a">correo sin @</text>
+<rect x="780" y="200" width="180" height="56" rx="8" fill="#dcfce7" stroke="#334155" stroke-width="1.5"/>
+<text x="870" y="233" font-size="15" text-anchor="middle" fill="#0f172a">rechaza correo</text>
+<line x1="730" y1="228" x2="780" y2="228" stroke="#475569" stroke-width="2"/>
+<rect x="540" y="290" width="190" height="56" rx="8" fill="#dbeafe" stroke="#334155" stroke-width="1.5"/>
+<text x="635" y="323" font-size="15" text-anchor="middle" fill="#0f172a">importe=-5</text>
+<rect x="780" y="290" width="180" height="56" rx="8" fill="#dcfce7" stroke="#334155" stroke-width="1.5"/>
+<text x="870" y="323" font-size="15" text-anchor="middle" fill="#0f172a">rechaza importe</text>
+<line x1="730" y1="318" x2="780" y2="318" stroke="#475569" stroke-width="2"/>
+<text x="750" y="440" font-size="16" text-anchor="middle" fill="#166534" font-weight="bold">Cada control deja su propia señal</text>
+<text x="500" y="510" font-size="15" text-anchor="middle" fill="#334155">Los demás campos llevan valores válidos de referencia en cada prueba aislada.</text>
+</svg>

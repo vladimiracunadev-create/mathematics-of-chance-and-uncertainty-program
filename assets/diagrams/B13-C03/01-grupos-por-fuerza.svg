@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cuántos grupos de cada fuerza hay entre ocho puntos</title>
+<desc>Ocho barras con 8, 28, 56, 70, 56, 28, 8 y 1 grupos para las fuerzas de 1 a 8; la lista es simétrica salvo el último valor.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="22" text-anchor="middle" font-weight="bold" fill="#0f172a">Grupos de fuerza t entre 8 puntos: C(8, t)</text>
+<line x1="90" y1="450" x2="930" y2="450" stroke="#475569" stroke-width="2"/>
+<g stroke="#e2e8f0" stroke-width="1">
+<line x1="90" y1="338" x2="930" y2="338"/>
+<line x1="90" y1="226" x2="930" y2="226"/>
+<line x1="90" y1="170" x2="930" y2="170"/>
+</g>
+<g font-size="15" fill="#334155" text-anchor="end">
+<text x="82" y="455">0</text><text x="82" y="343">28</text><text x="82" y="231">56</text><text x="82" y="175">70</text>
+</g>
+<g fill="#60a5fa" stroke="#1e3a8a" stroke-width="1.5">
+<rect x="115" y="418" width="70" height="32"/>
+<rect x="215" y="338" width="70" height="112"/>
+<rect x="315" y="226" width="70" height="224"/>
+<rect x="415" y="170" width="70" height="280" fill="#fbbf24"/>
+<rect x="515" y="226" width="70" height="224"/>
+<rect x="615" y="338" width="70" height="112"/>
+<rect x="715" y="418" width="70" height="32"/>
+<rect x="815" y="446" width="70" height="4"/>
+</g>
+<g font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">
+<text x="150" y="410">8</text><text x="250" y="330">28</text><text x="350" y="218">56</text><text x="450" y="162">70</text>
+<text x="550" y="218">56</text><text x="650" y="330">28</text><text x="750" y="410">8</text><text x="850" y="438">1</text>
+</g>
+<g font-size="17" text-anchor="middle" fill="#0f172a">
+<text x="150" y="480">t = 1</text><text x="250" y="480">t = 2</text><text x="350" y="480">t = 3</text><text x="450" y="480">t = 4</text>
+<text x="550" y="480">t = 5</text><text x="650" y="480">t = 6</text><text x="750" y="480">t = 7</text><text x="850" y="480">t = 8</text>
+</g>
+<text x="500" y="525" font-size="16" text-anchor="middle" fill="#334155">Simetría por complementos: C(8, t) = C(8, 8 − t). La cobertura, en cambio, no es simétrica.</text>
+</svg>

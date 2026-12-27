@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cuatro respuestas a la pregunta cuántos</title>
+<desc>Cuatro cajas comparan el conteo exacto, las cotas, la asintótica y la simulación según qué entregan, cuánto cuestan y qué garantía ofrecen, con el ejemplo de los desordenamientos de 20 objetos.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="21" text-anchor="middle" fill="#0f172a" font-weight="bold">Cuatro respuestas a la pregunta «cuántos»</text>
+<rect x="30" y="70" width="222" height="400" fill="#dbeafe" stroke="#334155" stroke-width="2"/>
+<rect x="271" y="70" width="222" height="400" fill="#dcfce7" stroke="#334155" stroke-width="2"/>
+<rect x="512" y="70" width="222" height="400" fill="#fef9c3" stroke="#334155" stroke-width="2"/>
+<rect x="753" y="70" width="222" height="400" fill="#fee2e2" stroke="#334155" stroke-width="2"/>
+<g font-size="18" font-weight="bold" fill="#0f172a" text-anchor="middle">
+<text x="141" y="102">Exacto</text>
+<text x="382" y="102">Cotas</text>
+<text x="623" y="102">Asintótica</text>
+<text x="864" y="102">Simulación</text>
+</g>
+<g font-size="15" fill="#0f172a" text-anchor="middle">
+<text x="141" y="140">Entrega un entero</text>
+<text x="141" y="166">sin error alguno.</text>
+<text x="141" y="210">Cuesta: recurrencia,</text>
+<text x="141" y="234">fórmula o enumeración.</text>
+<text x="141" y="278">Garantía: total.</text>
+<text x="382" y="140">Entrega un intervalo</text>
+<text x="382" y="166">con extremos seguros.</text>
+<text x="382" y="210">Cuesta: una desigualdad</text>
+<text x="382" y="234">demostrada.</text>
+<text x="382" y="278">Garantía: el valor</text>
+<text x="382" y="302">está dentro.</text>
+<text x="623" y="140">Entrega una fórmula</text>
+<text x="623" y="166">con cociente que</text>
+<text x="623" y="190">tiende a 1.</text>
+<text x="623" y="234">Cuesta: un teorema.</text>
+<text x="623" y="278">Garantía: solo en</text>
+<text x="623" y="302">el límite.</text>
+<text x="864" y="140">Entrega una fracción</text>
+<text x="864" y="166">con error estándar.</text>
+<text x="864" y="210">Cuesta: tiempo, y el</text>
+<text x="864" y="234">error baja como 1/√N.</text>
+<text x="864" y="278">Garantía: estadística,</text>
+<text x="864" y="302">no absoluta.</text>
+</g>
+<g font-size="15" fill="#334155" text-anchor="middle" font-weight="bold">
+<text x="141" y="372">D(20) =</text>
+<text x="141" y="396">895 014 631 192 902 121</text>
+<text x="382" y="372">D(n)/n! entre dos</text>
+<text x="382" y="396">sumas parciales</text>
+<text x="623" y="372">D(n)/n! → 1/e</text>
+<text x="623" y="396">error &lt; 1/(n+1)!</text>
+<text x="864" y="372">n = 10, N = 20 000:</text>
+<text x="864" y="396">0,3695 ± 0,0034</text>
+</g>
+<text x="141" y="440" font-size="14" text-anchor="middle" fill="#334155">ejemplo: desordenamientos</text>
+<text x="500" y="508" font-size="16" text-anchor="middle" fill="#0f172a">Elegir bien exige saber qué garantía hace falta antes de elegir la herramienta.</text>
+<text x="500" y="536" font-size="14" text-anchor="middle" fill="#334155">Cifras de la columna Exacto y de Simulación: salida del laboratorio de la clase.</text>
+</svg>

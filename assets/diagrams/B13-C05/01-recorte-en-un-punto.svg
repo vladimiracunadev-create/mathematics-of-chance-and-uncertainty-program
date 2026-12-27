@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Recorte en el punto 0 del plano de Fano</title>
+<desc>A la izquierda los tres bloques que contienen al punto 0; a la derecha, tras quitarlo, tres pares disjuntos que cubren los seis puntos restantes.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="22" text-anchor="middle" font-weight="bold" fill="#0f172a">Lema del recorte: los bloques por un punto, sin ese punto</text>
+<text x="250" y="86" font-size="19" text-anchor="middle" font-weight="bold" fill="#0f172a">Bloques que contienen al 0</text>
+<text x="760" y="86" font-size="19" text-anchor="middle" font-weight="bold" fill="#0f172a">Bloques recortados</text>
+<g stroke="#334155" stroke-width="1.5">
+<polygon points="110,320 330,140 330,210" fill="#bfdbfe"/>
+<polygon points="110,320 330,280 330,350" fill="#bbf7d0"/>
+<polygon points="110,320 330,420 330,490" fill="#fde68a"/>
+</g>
+<g fill="#ffffff" stroke="#334155" stroke-width="2">
+<circle cx="110" cy="320" r="18"/>
+<circle cx="330" cy="140" r="18"/><circle cx="330" cy="210" r="18"/>
+<circle cx="330" cy="280" r="18"/><circle cx="330" cy="350" r="18"/>
+<circle cx="330" cy="420" r="18"/><circle cx="330" cy="490" r="18"/>
+</g>
+<g font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">
+<text x="110" y="326">0</text>
+<text x="330" y="146">1</text><text x="330" y="216">3</text>
+<text x="330" y="286">4</text><text x="330" y="356">5</text>
+<text x="330" y="426">2</text><text x="330" y="496">6</text>
+</g>
+<g font-size="16" fill="#334155">
+<text x="365" y="180">{0, 1, 3}</text>
+<text x="365" y="320">{0, 4, 5}</text>
+<text x="365" y="460">{0, 2, 6}</text>
+</g>
+<line x1="490" y1="320" x2="570" y2="320" stroke="#b91c1c" stroke-width="3"/>
+<polygon points="570,320 552,310 552,330" fill="#b91c1c"/>
+<text x="530" y="300" font-size="16" text-anchor="middle" fill="#b91c1c">quitar 0</text>
+<g stroke="#334155" stroke-width="5">
+<line x1="700" y1="140" x2="700" y2="210" stroke="#2563eb"/>
+<line x1="700" y1="280" x2="700" y2="350" stroke="#16a34a"/>
+<line x1="700" y1="420" x2="700" y2="490" stroke="#d97706"/>
+</g>
+<g fill="#ffffff" stroke="#334155" stroke-width="2">
+<circle cx="700" cy="140" r="18"/><circle cx="700" cy="210" r="18"/>
+<circle cx="700" cy="280" r="18"/><circle cx="700" cy="350" r="18"/>
+<circle cx="700" cy="420" r="18"/><circle cx="700" cy="490" r="18"/>
+</g>
+<g font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">
+<text x="700" y="146">1</text><text x="700" y="216">3</text>
+<text x="700" y="286">4</text><text x="700" y="356">5</text>
+<text x="700" y="426">2</text><text x="700" y="496">6</text>
+</g>
+<g font-size="16" fill="#334155">
+<text x="735" y="180">{1, 3}</text>
+<text x="735" y="320">{4, 5}</text>
+<text x="735" y="460">{2, 6}</text>
+</g>
+<text x="880" y="300" font-size="16" text-anchor="middle" fill="#166534">Tres pares</text>
+<text x="880" y="324" font-size="16" text-anchor="middle" fill="#166534">cubren los 6</text>
+<text x="880" y="348" font-size="16" text-anchor="middle" fill="#166534">puntos restantes</text>
+</svg>

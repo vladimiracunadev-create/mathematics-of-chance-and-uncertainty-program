@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Diccionario de funciones generadoras exponenciales</title>
+<desc>Tabla de siete filas que empareja un tipo de objeto etiquetado con su sucesión y su función generadora exponencial: conjuntos con e a la x, permutaciones con uno sobre uno menos x, ciclos con menos logaritmo de uno menos x, desordenamientos, palabras ternarias, sobreyecciones sobre tres elementos y particiones de conjunto.</desc>
+<rect x="0" y="0" width="1000" height="560" fill="#fbfaf7"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#1f2937" font-weight="bold">Objetos etiquetados y su función generadora exponencial</text>
+<text x="170" y="84" font-size="17" text-anchor="middle" fill="#1f2937" font-weight="bold">Objeto</text>
+<text x="470" y="84" font-size="17" text-anchor="middle" fill="#1f2937" font-weight="bold">Cantidad para n = 0, 1, 2, …</text>
+<text x="815" y="84" font-size="17" text-anchor="middle" fill="#1f2937" font-weight="bold">Función exponencial</text>
+<rect x="30" y="98" width="940" height="52" fill="#dcfce7" stroke="#1f2937"/>
+<text x="170" y="131" font-size="18" text-anchor="middle" fill="#1f2937">Conjuntos</text>
+<text x="470" y="131" font-size="18" text-anchor="middle" fill="#1f2937">1, 1, 1, 1, 1, …</text>
+<text x="815" y="131" font-size="20" text-anchor="middle" fill="#1f2937">eˣ</text>
+<rect x="30" y="150" width="940" height="52" fill="#dbeafe" stroke="#1f2937"/>
+<text x="170" y="183" font-size="18" text-anchor="middle" fill="#1f2937">Permutaciones</text>
+<text x="470" y="183" font-size="18" text-anchor="middle" fill="#1f2937">1, 1, 2, 6, 24, 120, …</text>
+<text x="815" y="183" font-size="20" text-anchor="middle" fill="#1f2937">1 / (1 − x)</text>
+<rect x="30" y="202" width="940" height="52" fill="#fde7cf" stroke="#1f2937"/>
+<text x="170" y="235" font-size="18" text-anchor="middle" fill="#1f2937">Ciclos únicos</text>
+<text x="470" y="235" font-size="18" text-anchor="middle" fill="#1f2937">0, 1, 1, 2, 6, 24, …</text>
+<text x="815" y="235" font-size="20" text-anchor="middle" fill="#1f2937">−ln(1 − x)</text>
+<rect x="30" y="254" width="940" height="52" fill="#e9d5ff" stroke="#1f2937"/>
+<text x="170" y="287" font-size="18" text-anchor="middle" fill="#1f2937">Desordenamientos</text>
+<text x="470" y="287" font-size="18" text-anchor="middle" fill="#1f2937">1, 0, 1, 2, 9, 44, 265, …</text>
+<text x="815" y="287" font-size="20" text-anchor="middle" fill="#1f2937">e⁻ˣ / (1 − x)</text>
+<rect x="30" y="306" width="940" height="52" fill="#dcfce7" stroke="#1f2937"/>
+<text x="170" y="339" font-size="18" text-anchor="middle" fill="#1f2937">Palabras de 3 letras</text>
+<text x="470" y="339" font-size="18" text-anchor="middle" fill="#1f2937">1, 3, 9, 27, 81, …</text>
+<text x="815" y="339" font-size="20" text-anchor="middle" fill="#1f2937">e³ˣ</text>
+<rect x="30" y="358" width="940" height="52" fill="#dbeafe" stroke="#1f2937"/>
+<text x="170" y="391" font-size="18" text-anchor="middle" fill="#1f2937">Sobreyecciones a 3</text>
+<text x="470" y="391" font-size="18" text-anchor="middle" fill="#1f2937">0, 0, 0, 6, 36, 150, …</text>
+<text x="815" y="391" font-size="20" text-anchor="middle" fill="#1f2937">(eˣ − 1)³</text>
+<rect x="30" y="410" width="940" height="52" fill="#fde7cf" stroke="#1f2937"/>
+<text x="170" y="443" font-size="18" text-anchor="middle" fill="#1f2937">Particiones de conjunto</text>
+<text x="470" y="443" font-size="18" text-anchor="middle" fill="#1f2937">1, 1, 2, 5, 15, 52, …</text>
+<text x="815" y="443" font-size="20" text-anchor="middle" fill="#1f2937">exp(eˣ − 1)</text>
+<text x="500" y="500" font-size="16" text-anchor="middle" fill="#1f2937">La cantidad de la fila n es n! por el coeficiente de xⁿ en la función de la derecha.</text>
+<text x="500" y="528" font-size="15" text-anchor="middle" fill="#4b5563">Si importa quién es cada objeto, se usa la función exponencial.</text>
+</svg>

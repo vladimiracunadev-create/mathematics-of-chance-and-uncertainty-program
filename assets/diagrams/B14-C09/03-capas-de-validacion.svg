@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Capas de la validación exacta</title>
+<desc>La entrada pasa por la validación de formato, después por dos verificadores independientes, por la comparación de sus veredictos y por las baterías de pruebas, y termina en un informe con lo que no certifica.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Capas de la validación exacta</text>
+<rect x="60" y="80" width="240" height="80" rx="10" fill="#e0f2fe" stroke="#075985" stroke-width="2"/>
+<text x="180" y="113" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">1. Entrada</text>
+<text x="180" y="138" font-size="15" text-anchor="middle" fill="#0f172a">tamaño, repetidos, rango</text>
+<line x1="300" y1="120" x2="380" y2="120" stroke="#475569" stroke-width="2"/>
+<rect x="380" y="60" width="240" height="70" rx="10" fill="#fef9c3" stroke="#854d0e" stroke-width="2"/>
+<text x="500" y="90" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">2a. Por marcas</text>
+<text x="500" y="113" font-size="15" text-anchor="middle" fill="#0f172a">bloque por bloque</text>
+<rect x="380" y="150" width="240" height="70" rx="10" fill="#fef9c3" stroke="#854d0e" stroke-width="2"/>
+<text x="500" y="180" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">2b. Por máscaras</text>
+<text x="500" y="203" font-size="15" text-anchor="middle" fill="#0f172a">grupo por grupo</text>
+<line x1="620" y1="95" x2="700" y2="120" stroke="#475569" stroke-width="2"/>
+<line x1="620" y1="185" x2="700" y2="150" stroke="#475569" stroke-width="2"/>
+<rect x="700" y="80" width="240" height="80" rx="10" fill="#dcfce7" stroke="#166534" stroke-width="2"/>
+<text x="820" y="113" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">3. Comparación</text>
+<text x="820" y="138" font-size="15" text-anchor="middle" fill="#0f172a">los veredictos coinciden</text>
+<line x1="820" y1="160" x2="820" y2="270" stroke="#475569" stroke-width="2"/>
+<rect x="60" y="270" width="880" height="110" rx="10" fill="#ffffff" stroke="#475569" stroke-width="2"/>
+<text x="500" y="302" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">4. Pruebas del propio verificador</text>
+<text x="500" y="332" font-size="16" text-anchor="middle" fill="#0f172a">Positivas: Fano y S(3,4,8) cubren.  Negativas: sin un bloque faltan 3 y 4 grupos.</text>
+<text x="500" y="358" font-size="16" text-anchor="middle" fill="#0f172a">Mutación: 88 y 90 de 100 detectadas.  Metamórfica: renombrar no cambia el veredicto.</text>
+<line x1="500" y1="380" x2="500" y2="420" stroke="#475569" stroke-width="2"/>
+<rect x="60" y="420" width="880" height="100" rx="10" fill="#fecaca" stroke="#991b1b" stroke-width="2"/>
+<text x="500" y="452" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">5. Informe</text>
+<text x="500" y="482" font-size="16" text-anchor="middle" fill="#0f172a">Parámetros, método, resultado, controles y entorno. Declara lo que no certifica:</text>
+<text x="500" y="506" font-size="16" text-anchor="middle" fill="#0f172a">minimalidad, probabilidad de acertar y significado de los números</text>
+</svg>

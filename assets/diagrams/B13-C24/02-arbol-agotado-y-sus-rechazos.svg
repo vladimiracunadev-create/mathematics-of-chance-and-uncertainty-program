@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Qué comprueba el verificador de un árbol agotado y qué rechaza</title>
+<desc>Arriba, las tres comprobaciones que hace el verificador en cada nodo: que el grupo elegido esté pendiente, que haya una rama por cada bloque que lo contiene y que cada hoja sea una poda cierta. Abajo, tres rechazos observados: falta una rama, una poda inventada con 12 pendientes y 4 bloques, y el caso de seis bloques, donde hay cobertura y no existe certificado de imposibilidad.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Certificado de imposibilidad: (6,3,2) con 5 bloques</text>
+<text x="500" y="82" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">El verificador acepta si, en cada nodo...</text>
+<rect x="35" y="105" width="290" height="140" rx="10" fill="#bbf7d0" stroke="#166534" stroke-width="2"/>
+<text x="180" y="138" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Grupo elegido</text>
+<text x="180" y="172" font-size="15" text-anchor="middle" fill="#0f172a">El grupo g sigue sin</text>
+<text x="180" y="196" font-size="15" text-anchor="middle" fill="#0f172a">estar cubierto por los</text>
+<text x="180" y="220" font-size="15" text-anchor="middle" fill="#0f172a">bloques del camino</text>
+<rect x="355" y="105" width="290" height="140" rx="10" fill="#bbf7d0" stroke="#166534" stroke-width="2"/>
+<text x="500" y="138" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Ramas completas</text>
+<text x="500" y="172" font-size="15" text-anchor="middle" fill="#0f172a">Hay una rama por cada</text>
+<text x="500" y="196" font-size="15" text-anchor="middle" fill="#0f172a">bloque que contiene a g,</text>
+<text x="500" y="220" font-size="15" text-anchor="middle" fill="#0f172a">ni una más ni una menos</text>
+<rect x="675" y="105" width="290" height="140" rx="10" fill="#bbf7d0" stroke="#166534" stroke-width="2"/>
+<text x="820" y="138" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Hojas ciertas</text>
+<text x="820" y="172" font-size="15" text-anchor="middle" fill="#0f172a">Toda poda cumple que</text>
+<text x="820" y="196" font-size="15" text-anchor="middle" fill="#0f172a">pendientes supera a</text>
+<text x="820" y="220" font-size="15" text-anchor="middle" fill="#0f172a">bloques restantes × 3</text>
+<text x="500" y="297" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Y rechaza, con un mensaje concreto, estos casos</text>
+<rect x="35" y="320" width="290" height="140" rx="10" fill="#fecaca" stroke="#7f1d1d" stroke-width="2"/>
+<text x="180" y="352" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Falta una rama</text>
+<text x="180" y="384" font-size="15" text-anchor="middle" fill="#0f172a">Se borra la rama 0,1,2</text>
+<text x="180" y="408" font-size="15" text-anchor="middle" fill="#0f172a">bajo el grupo (0, 1):</text>
+<text x="180" y="432" font-size="15" text-anchor="middle" fill="#7f1d1d" font-weight="bold">faltan o sobran ramas</text>
+<rect x="355" y="320" width="290" height="140" rx="10" fill="#fecaca" stroke="#7f1d1d" stroke-width="2"/>
+<text x="500" y="352" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Poda inventada</text>
+<text x="500" y="384" font-size="15" text-anchor="middle" fill="#0f172a">Se declara podada una</text>
+<text x="500" y="408" font-size="15" text-anchor="middle" fill="#0f172a">rama con 12 pendientes:</text>
+<text x="500" y="432" font-size="15" text-anchor="middle" fill="#7f1d1d" font-weight="bold">12 no supera 4 por 3</text>
+<rect x="675" y="320" width="290" height="140" rx="10" fill="#fecaca" stroke="#7f1d1d" stroke-width="2"/>
+<text x="820" y="352" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Presupuesto 6</text>
+<text x="820" y="384" font-size="15" text-anchor="middle" fill="#0f172a">Sí existe una cobertura:</text>
+<text x="820" y="408" font-size="15" text-anchor="middle" fill="#0f172a">el generador no puede</text>
+<text x="820" y="432" font-size="15" text-anchor="middle" fill="#7f1d1d" font-weight="bold">emitir certificado</text>
+<text x="500" y="500" font-size="15" text-anchor="middle" fill="#475569">El certificado íntegro tiene 53 nodos y 1604 caracteres; el verificador revisa los 53.</text>
+</svg>

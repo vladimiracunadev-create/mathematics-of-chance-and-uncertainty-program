@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Probabilidad de ver un fallo inestable según las repeticiones</title>
+<desc>Para una prueba que falla con probabilidad 0,1 en cada ejecución, la probabilidad de ver al menos un fallo es 0,1 con 1 repetición, 0,41 con 5, 0,651 con 10, 0,878 con 20 y 0,958 con 30.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Repetir una prueba inestable: 1 - 0,9 elevado a n</text>
+<line x1="120" y1="90" x2="120" y2="430" stroke="#475569" stroke-width="2"/>
+<line x1="120" y1="430" x2="900" y2="430" stroke="#475569" stroke-width="2"/>
+<text x="108" y="435" font-size="14" text-anchor="end" fill="#334155">0</text>
+<text x="108" y="262" font-size="14" text-anchor="end" fill="#334155">0,5</text>
+<text x="108" y="100" font-size="14" text-anchor="end" fill="#334155">1</text>
+<line x1="115" y1="260" x2="900" y2="260" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="4 4"/>
+<line x1="115" y1="95" x2="900" y2="95" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="120" y="456" font-size="14" text-anchor="middle" fill="#334155">0</text>
+<text x="250" y="456" font-size="14" text-anchor="middle" fill="#334155">5</text>
+<text x="380" y="456" font-size="14" text-anchor="middle" fill="#334155">10</text>
+<text x="640" y="456" font-size="14" text-anchor="middle" fill="#334155">20</text>
+<text x="900" y="456" font-size="14" text-anchor="middle" fill="#334155">30</text>
+<polyline points="146,396 250,291 380,209 640,132 900,104" fill="none" stroke="#2563eb" stroke-width="3"/>
+<circle cx="146" cy="396" r="6" fill="#2563eb"/>
+<circle cx="250" cy="291" r="6" fill="#2563eb"/>
+<circle cx="380" cy="209" r="6" fill="#2563eb"/>
+<circle cx="640" cy="132" r="6" fill="#2563eb"/>
+<circle cx="900" cy="104" r="6" fill="#2563eb"/>
+<text x="165" y="388" font-size="14" fill="#0f172a">0,1</text>
+<text x="270" y="300" font-size="14" fill="#0f172a">0,41</text>
+<text x="400" y="228" font-size="14" fill="#0f172a">0,651</text>
+<text x="650" y="160" font-size="14" fill="#0f172a">0,878</text>
+<text x="850" y="136" font-size="14" fill="#0f172a">0,958</text>
+<text x="510" y="490" font-size="15" text-anchor="middle" fill="#0f172a">Número de ejecuciones n</text>
+<text x="500" y="520" font-size="14" text-anchor="middle" fill="#334155">Un fallo del 10 % por ejecución exige muchas repeticiones para dejarse ver con confianza.</text>
+</svg>

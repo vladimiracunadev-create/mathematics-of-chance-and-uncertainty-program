@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Seis pasos para construir un modelo de factores y niveles</title>
+<desc>Seis recuadros numerados en orden de serpiente: listar parámetros, dividir en clases, elegir representantes, añadir inválidas, contar y comparar, y revisión externa.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<defs><marker id="m" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker></defs>
+<text x="500" y="44" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Cómo se construye el modelo, paso a paso</text>
+<rect x="40" y="90" width="280" height="130" rx="10" fill="#dbeafe" stroke="#1e3a8a" stroke-width="1.5"/>
+<text x="60" y="122" font-size="17" fill="#0f172a" font-weight="bold">1. Listar parámetros</text>
+<text x="60" y="155" font-size="16" fill="#0f172a">Todo lo que cambia el</text>
+<text x="60" y="180" font-size="16" fill="#0f172a">comportamiento y se puede</text>
+<text x="60" y="205" font-size="16" fill="#0f172a">controlar o elegir.</text>
+<rect x="360" y="90" width="280" height="130" rx="10" fill="#dbeafe" stroke="#1e3a8a" stroke-width="1.5"/>
+<text x="380" y="122" font-size="17" fill="#0f172a" font-weight="bold">2. Dividir en clases</text>
+<text x="380" y="155" font-size="16" fill="#0f172a">Los valores que el</text>
+<text x="380" y="180" font-size="16" fill="#0f172a">programa trata igual</text>
+<text x="380" y="205" font-size="16" fill="#0f172a">forman un nivel.</text>
+<rect x="680" y="90" width="280" height="130" rx="10" fill="#dbeafe" stroke="#1e3a8a" stroke-width="1.5"/>
+<text x="700" y="122" font-size="17" fill="#0f172a" font-weight="bold">3. Elegir representantes</text>
+<text x="700" y="155" font-size="16" fill="#0f172a">Un valor por clase y</text>
+<text x="700" y="180" font-size="16" fill="#0f172a">los valores vecinos de</text>
+<text x="700" y="205" font-size="16" fill="#0f172a">cada frontera.</text>
+<rect x="680" y="320" width="280" height="130" rx="10" fill="#fef3c7" stroke="#92400e" stroke-width="1.5"/>
+<text x="700" y="352" font-size="17" fill="#0f172a" font-weight="bold">4. Añadir las inválidas</text>
+<text x="700" y="385" font-size="16" fill="#0f172a">Cada valor que debe ser</text>
+<text x="700" y="410" font-size="16" fill="#0f172a">rechazado es un nivel</text>
+<text x="700" y="435" font-size="16" fill="#0f172a">propio.</text>
+<rect x="360" y="320" width="280" height="130" rx="10" fill="#fef3c7" stroke="#92400e" stroke-width="1.5"/>
+<text x="380" y="352" font-size="17" fill="#0f172a" font-weight="bold">5. Contar y comparar</text>
+<text x="380" y="385" font-size="16" fill="#0f172a">Producto de niveles y</text>
+<text x="380" y="410" font-size="16" fill="#0f172a">número de pares</text>
+<text x="380" y="435" font-size="16" fill="#0f172a">posibles.</text>
+<rect x="40" y="320" width="280" height="130" rx="10" fill="#dcfce7" stroke="#166534" stroke-width="1.5"/>
+<text x="60" y="352" font-size="17" fill="#0f172a" font-weight="bold">6. Revisión externa</text>
+<text x="60" y="385" font-size="16" fill="#0f172a">¿Falta un factor o un</text>
+<text x="60" y="410" font-size="16" fill="#0f172a">nivel que importa? Otra</text>
+<text x="60" y="435" font-size="16" fill="#0f172a">persona lo comprueba.</text>
+<line x1="322" y1="155" x2="355" y2="155" stroke="#475569" stroke-width="2.5" marker-end="url(#m)"/>
+<line x1="642" y1="155" x2="675" y2="155" stroke="#475569" stroke-width="2.5" marker-end="url(#m)"/>
+<line x1="820" y1="222" x2="820" y2="315" stroke="#475569" stroke-width="2.5" marker-end="url(#m)"/>
+<line x1="678" y1="385" x2="645" y2="385" stroke="#475569" stroke-width="2.5" marker-end="url(#m)"/>
+<line x1="358" y1="385" x2="325" y2="385" stroke="#475569" stroke-width="2.5" marker-end="url(#m)"/>
+<text x="500" y="505" font-size="17" text-anchor="middle" fill="#0f172a">Si el paso 6 encuentra una carencia, se vuelve al paso 1 o al 2.</text>
+</svg>

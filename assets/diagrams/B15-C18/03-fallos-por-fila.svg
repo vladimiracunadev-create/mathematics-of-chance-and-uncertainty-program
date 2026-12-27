@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Entradas fallidas por fila con la implementación con defecto</title>
+<desc>De 50 entradas por fila, la implementación con defecto falla 2 en la fila 4, 9 en la fila 5 y 50 en la fila 8; las demás filas no muestran fallo. Total 61 de 450.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Dónde se ve el defecto: 61 fallos en 450 entradas</text>
+<line x1="110" y1="440" x2="940" y2="440" stroke="#475569" stroke-width="2"/>
+<line x1="110" y1="90" x2="110" y2="440" stroke="#475569" stroke-width="2"/>
+<text x="95" y="445" font-size="14" text-anchor="end" fill="#334155">0</text>
+<text x="95" y="270" font-size="14" text-anchor="end" fill="#334155">25</text>
+<text x="95" y="100" font-size="14" text-anchor="end" fill="#334155">50</text>
+<line x1="105" y1="270" x2="940" y2="270" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="4 4"/>
+<line x1="105" y1="97" x2="940" y2="97" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="4 4"/>
+<rect x="135" y="437" width="60" height="3" fill="#94a3b8"/>
+<rect x="225" y="437" width="60" height="3" fill="#94a3b8"/>
+<rect x="315" y="437" width="60" height="3" fill="#94a3b8"/>
+<rect x="405" y="426" width="60" height="14" fill="#f59e0b" stroke="#334155" stroke-width="1"/>
+<rect x="495" y="388" width="60" height="52" fill="#f59e0b" stroke="#334155" stroke-width="1"/>
+<rect x="585" y="437" width="60" height="3" fill="#94a3b8"/>
+<rect x="675" y="437" width="60" height="3" fill="#94a3b8"/>
+<rect x="765" y="97" width="60" height="343" fill="#ef4444" stroke="#334155" stroke-width="1"/>
+<rect x="855" y="437" width="60" height="3" fill="#94a3b8"/>
+<text x="435" y="418" font-size="15" text-anchor="middle" fill="#0f172a" font-weight="bold">2</text>
+<text x="525" y="380" font-size="15" text-anchor="middle" fill="#0f172a" font-weight="bold">9</text>
+<text x="795" y="88" font-size="15" text-anchor="middle" fill="#0f172a" font-weight="bold">50</text>
+<text x="165" y="465" font-size="14" text-anchor="middle" fill="#334155">F1</text>
+<text x="255" y="465" font-size="14" text-anchor="middle" fill="#334155">F2</text>
+<text x="345" y="465" font-size="14" text-anchor="middle" fill="#334155">F3</text>
+<text x="435" y="465" font-size="14" text-anchor="middle" fill="#334155">F4</text>
+<text x="525" y="465" font-size="14" text-anchor="middle" fill="#334155">F5</text>
+<text x="615" y="465" font-size="14" text-anchor="middle" fill="#334155">F6</text>
+<text x="705" y="465" font-size="14" text-anchor="middle" fill="#334155">F7</text>
+<text x="795" y="465" font-size="14" text-anchor="middle" fill="#334155">F8</text>
+<text x="885" y="465" font-size="14" text-anchor="middle" fill="#334155">F9</text>
+<text x="500" y="505" font-size="15" text-anchor="middle" fill="#334155">F8 usa rango 5: con valores muy repetidos, el defecto de eliminar duplicados salta siempre.</text>
+</svg>

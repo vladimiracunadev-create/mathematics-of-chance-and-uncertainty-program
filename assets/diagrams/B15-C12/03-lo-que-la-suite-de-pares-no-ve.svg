@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Tres factores binarios: casos dentro y fuera de la suite de pares</title>
+<desc>Las ocho configuraciones de tres factores binarios; cuatro forman la suite de pares y cuatro quedan fuera, de modo que la mitad de los fallos de tres factores no se ve.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Ocho configuraciones, cuatro casos de pares</text>
+<text x="60" y="95" font-size="17" fill="#0f172a" font-weight="bold">Dentro de la suite: cada pareja de factores toma sus 4 combinaciones</text>
+<rect x="60" y="115" width="190" height="80" rx="8" fill="#bbf7d0" stroke="#166534" stroke-width="1.5"/>
+<text x="155" y="168" font-size="30" text-anchor="middle" fill="#0f172a" font-weight="bold">0 0 0</text>
+<rect x="290" y="115" width="190" height="80" rx="8" fill="#bbf7d0" stroke="#166534" stroke-width="1.5"/>
+<text x="385" y="168" font-size="30" text-anchor="middle" fill="#0f172a" font-weight="bold">0 1 1</text>
+<rect x="520" y="115" width="190" height="80" rx="8" fill="#bbf7d0" stroke="#166534" stroke-width="1.5"/>
+<text x="615" y="168" font-size="30" text-anchor="middle" fill="#0f172a" font-weight="bold">1 0 1</text>
+<rect x="750" y="115" width="190" height="80" rx="8" fill="#bbf7d0" stroke="#166534" stroke-width="1.5"/>
+<text x="845" y="168" font-size="30" text-anchor="middle" fill="#0f172a" font-weight="bold">1 1 0</text>
+<text x="60" y="260" font-size="17" fill="#0f172a" font-weight="bold">Fuera de la suite: configuraciones que un fallo de tres factores puede ocultar</text>
+<rect x="60" y="280" width="190" height="80" rx="8" fill="#fecaca" stroke="#991b1b" stroke-width="1.5"/>
+<text x="155" y="333" font-size="30" text-anchor="middle" fill="#0f172a" font-weight="bold">0 0 1</text>
+<rect x="290" y="280" width="190" height="80" rx="8" fill="#fecaca" stroke="#991b1b" stroke-width="1.5"/>
+<text x="385" y="333" font-size="30" text-anchor="middle" fill="#0f172a" font-weight="bold">0 1 0</text>
+<rect x="520" y="280" width="190" height="80" rx="8" fill="#fecaca" stroke="#991b1b" stroke-width="1.5"/>
+<text x="615" y="333" font-size="30" text-anchor="middle" fill="#0f172a" font-weight="bold">1 0 0</text>
+<rect x="750" y="280" width="190" height="80" rx="8" fill="#fecaca" stroke="#991b1b" stroke-width="1.5"/>
+<text x="845" y="333" font-size="30" text-anchor="middle" fill="#0f172a" font-weight="bold">1 1 1</text>
+<text x="60" y="415" font-size="17" fill="#0f172a">Un fallo de dos factores aparece en dos configuraciones, una de ellas siempre dentro.</text>
+<text x="60" y="450" font-size="17" fill="#0f172a">Un fallo de tres factores aparece en una sola configuración: 4 de 8 quedan sin ver.</text>
+<text x="60" y="495" font-size="17" fill="#0f172a">Exhaustiva: 8 casos y no se escapa ninguno. Pares: 4 casos y se escapa la mitad.</text>
+</svg>

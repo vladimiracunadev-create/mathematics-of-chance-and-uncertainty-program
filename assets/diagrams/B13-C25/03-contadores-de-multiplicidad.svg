@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Dos acumuladores de bits para medir cuántas veces se cubre cada grupo</title>
+<desc>Regla de actualización: dos se actualiza con dos o (uno y máscara), y después uno se actualiza con uno o máscara. Tres resultados: los siete bloques de Fano cubren 21 pares y ninguno dos veces, así que son perfectos; los siete complementos cubren 21 pares y los 21 al menos dos veces; los 14 planos de ocho puntos cubren 56 ternas sin repetir ninguna.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Dos números cuentan «una vez» y «al menos dos»</text>
+<rect x="150" y="65" width="700" height="100" rx="10" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="500" y="98" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Para cada bloque, con su máscara m, en este orden:</text>
+<text x="500" y="128" font-size="18" text-anchor="middle" fill="#0f172a">dos  =  dos  o  (uno  y  m)</text>
+<text x="500" y="154" font-size="18" text-anchor="middle" fill="#0f172a">uno  =  uno  o  m</text>
+<rect x="35" y="195" width="290" height="260" rx="10" fill="#bbf7d0" stroke="#166534" stroke-width="2"/>
+<text x="180" y="230" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Plano de Fano</text>
+<text x="180" y="268" font-size="15" text-anchor="middle" fill="#0f172a">7 bloques de 3 puntos</text>
+<text x="180" y="300" font-size="15" text-anchor="middle" fill="#0f172a">uno: 21 pares</text>
+<text x="180" y="326" font-size="15" text-anchor="middle" fill="#0f172a">dos: 0 pares</text>
+<text x="180" y="368" font-size="16" text-anchor="middle" fill="#166534" font-weight="bold">Diseño perfecto</text>
+<text x="180" y="394" font-size="15" text-anchor="middle" fill="#0f172a">cada par, una vez</text>
+<rect x="355" y="195" width="290" height="260" rx="10" fill="#bae6fd" stroke="#1e3a8a" stroke-width="2"/>
+<text x="500" y="230" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Complementos de Fano</text>
+<text x="500" y="268" font-size="15" text-anchor="middle" fill="#0f172a">7 bloques de 4 puntos</text>
+<text x="500" y="300" font-size="15" text-anchor="middle" fill="#0f172a">uno: 21 pares</text>
+<text x="500" y="326" font-size="15" text-anchor="middle" fill="#0f172a">dos: 21 pares</text>
+<text x="500" y="368" font-size="16" text-anchor="middle" fill="#1e3a8a" font-weight="bold">Cobertura doble</text>
+<text x="500" y="394" font-size="15" text-anchor="middle" fill="#0f172a">sobrevive a perder uno</text>
+<rect x="675" y="195" width="290" height="260" rx="10" fill="#bbf7d0" stroke="#166534" stroke-width="2"/>
+<text x="820" y="230" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">14 planos de 8 puntos</text>
+<text x="820" y="268" font-size="15" text-anchor="middle" fill="#0f172a">14 bloques de 4 puntos</text>
+<text x="820" y="300" font-size="15" text-anchor="middle" fill="#0f172a">uno: 56 ternas</text>
+<text x="820" y="326" font-size="15" text-anchor="middle" fill="#0f172a">dos: 0 ternas</text>
+<text x="820" y="368" font-size="16" text-anchor="middle" fill="#166534" font-weight="bold">Diseño perfecto</text>
+<text x="820" y="394" font-size="15" text-anchor="middle" fill="#0f172a">cada terna, una vez</text>
+<text x="500" y="500" font-size="16" text-anchor="middle" fill="#0f172a">Cubierto = uno; cubierto exactamente una vez = uno sin dos.</text>
+<text x="500" y="530" font-size="15" text-anchor="middle" fill="#475569">Los tres resultados salen del programa del laboratorio, con una operación lógica por bloque.</text>
+</svg>

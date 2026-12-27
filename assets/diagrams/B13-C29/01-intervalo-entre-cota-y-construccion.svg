@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Intervalo entre la cota inferior y la mejor construcción propia en cuatro instancias</title>
+<desc>Para cada instancia se dibuja el intervalo del número de bloques que queda entre la cota de Schönheim y la mejor lista propia. Seis, tres, dos: de 6 a 6, óptimo comprobado. Siete, cuatro, dos: cota 4 y óptimo comprobado 5. Nueve, cuatro, dos: de 7 a 8, sin cerrar. Diez, cuatro, tres: de 30 a 38, sin cerrar.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Qué se sabe: del suelo de la cota al techo de la lista</text>
+<line x1="220" y1="440" x2="940" y2="440" stroke="#334155" stroke-width="2"/>
+<line x1="220" y1="440" x2="220" y2="70" stroke="#334155" stroke-width="1"/>
+<line x1="400" y1="440" x2="400" y2="70" stroke="#e2e8f0"/>
+<line x1="580" y1="440" x2="580" y2="70" stroke="#e2e8f0"/>
+<line x1="760" y1="440" x2="760" y2="70" stroke="#e2e8f0"/>
+<line x1="940" y1="440" x2="940" y2="70" stroke="#e2e8f0"/>
+<text x="220" y="465" font-size="14" text-anchor="middle" fill="#0f172a">0</text>
+<text x="400" y="465" font-size="14" text-anchor="middle" fill="#0f172a">10</text>
+<text x="580" y="465" font-size="14" text-anchor="middle" fill="#0f172a">20</text>
+<text x="760" y="465" font-size="14" text-anchor="middle" fill="#0f172a">30</text>
+<text x="940" y="465" font-size="14" text-anchor="middle" fill="#0f172a">40</text>
+<text x="580" y="490" font-size="16" text-anchor="middle" fill="#0f172a">Número de bloques</text>
+<text x="30" y="125" font-size="16" fill="#0f172a">(6, 3, 2)</text>
+<circle cx="340" cy="120" r="9" fill="#15803d"/>
+<text x="360" y="108" font-size="14" fill="#15803d">6 = 6: óptimo comprobado</text>
+<text x="30" y="245" font-size="16" fill="#0f172a">(7, 4, 2)</text>
+<rect x="292" y="232" width="18" height="24" fill="#15803d"/>
+<text x="330" y="226" font-size="14" fill="#15803d">cota 4, óptimo comprobado 5</text>
+<text x="30" y="335" font-size="16" fill="#0f172a">(9, 4, 2)</text>
+<rect x="346" y="322" width="18" height="24" fill="#f59e0b"/>
+<text x="384" y="316" font-size="14" fill="#92400e">entre 7 y 8, sin cerrar</text>
+<text x="30" y="425" font-size="16" fill="#0f172a">(10, 4, 3)</text>
+<rect x="760" y="412" width="144" height="24" fill="#f59e0b"/>
+<text x="760" y="404" font-size="14" fill="#92400e">entre 30 y 38, sin cerrar</text>
+<text x="500" y="525" font-size="15" text-anchor="middle" fill="#0f172a">Verde: el intervalo se cerró con una búsqueda exacta. Naranja: el valor verdadero está dentro, sin saber dónde.</text>
+<text x="500" y="548" font-size="14" text-anchor="middle" fill="#475569">Resultados de la cota de Schönheim, del codicioso y de la búsqueda exacta del laboratorio de la clase.</text>
+</svg>

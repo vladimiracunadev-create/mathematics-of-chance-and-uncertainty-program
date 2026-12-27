@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>División del trabajo entre el arreglo de configuraciones y las propiedades</title>
+<desc>Nueve filas de configuración alimentan un generador aleatorio con semilla fija que produce 50 listas por fila; cada lista se comprueba con tres propiedades: longitud, permutación y orden.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">El arreglo elige dónde; las propiedades dicen qué</text>
+<text x="170" y="86" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">9 filas (clave, forma, rango)</text>
+<rect x="50" y="100" width="240" height="340" rx="8" fill="#fef3c7" stroke="#334155" stroke-width="1.5"/>
+<text x="70" y="130" font-size="14" fill="#0f172a">F1  ninguna · corta · 5</text>
+<text x="70" y="160" font-size="14" fill="#0f172a">F2  ninguna · larga · 50</text>
+<text x="70" y="190" font-size="14" fill="#0f172a">F3  ninguna · vacía · 1000</text>
+<text x="70" y="220" font-size="14" fill="#0f172a">F4  abs · corta · 50</text>
+<text x="70" y="250" font-size="14" fill="#0f172a">F5  abs · larga · 1000</text>
+<text x="70" y="280" font-size="14" fill="#0f172a">F6  abs · vacía · 5</text>
+<text x="70" y="310" font-size="14" fill="#0f172a">F7  negativa · corta · 1000</text>
+<text x="70" y="340" font-size="14" fill="#0f172a">F8  negativa · larga · 5</text>
+<text x="70" y="370" font-size="14" fill="#0f172a">F9  negativa · vacía · 50</text>
+<text x="170" y="415" font-size="14" text-anchor="middle" fill="#334155">cada par de niveles aparece</text>
+<text x="170" y="433" font-size="14" text-anchor="middle" fill="#334155">en alguna fila</text>
+<line x1="290" y1="270" x2="370" y2="270" stroke="#475569" stroke-width="2"/>
+<rect x="370" y="190" width="240" height="160" rx="10" fill="#dbeafe" stroke="#334155" stroke-width="1.5"/>
+<text x="490" y="230" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Generador aleatorio</text>
+<text x="490" y="262" font-size="15" text-anchor="middle" fill="#0f172a">semilla fija 2026</text>
+<text x="490" y="290" font-size="15" text-anchor="middle" fill="#0f172a">50 listas por fila</text>
+<text x="490" y="318" font-size="15" text-anchor="middle" fill="#0f172a">450 entradas en total</text>
+<line x1="610" y1="270" x2="690" y2="270" stroke="#475569" stroke-width="2"/>
+<text x="830" y="86" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">3 propiedades</text>
+<rect x="690" y="110" width="260" height="90" rx="8" fill="#dcfce7" stroke="#334155" stroke-width="1.5"/>
+<text x="820" y="148" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Longitud</text>
+<text x="820" y="176" font-size="14" text-anchor="middle" fill="#0f172a">salida y entrada miden igual</text>
+<rect x="690" y="225" width="260" height="90" rx="8" fill="#dcfce7" stroke="#334155" stroke-width="1.5"/>
+<text x="820" y="263" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Permutación</text>
+<text x="820" y="291" font-size="14" text-anchor="middle" fill="#0f172a">mismos elementos reordenados</text>
+<rect x="690" y="340" width="260" height="90" rx="8" fill="#dcfce7" stroke="#334155" stroke-width="1.5"/>
+<text x="820" y="378" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Orden</text>
+<text x="820" y="406" font-size="14" text-anchor="middle" fill="#0f172a">cada par consecutivo en orden</text>
+<text x="500" y="500" font-size="15" text-anchor="middle" fill="#334155">Una entrada falla si incumple al menos una de las tres propiedades.</text>
+</svg>

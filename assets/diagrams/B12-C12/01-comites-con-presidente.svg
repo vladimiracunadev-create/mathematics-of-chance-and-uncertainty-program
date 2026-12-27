@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Comités con presidente: doce pares contados por filas y por columnas</title>
+<desc>Tabla con los siete comités no vacíos de tres personas A, B y C en las filas y las tres personas en las columnas. Un círculo marca cada pareja comité y presidente posible. Los totales por fila son 1, 1, 1, 2, 2, 2 y 3; los totales por columna son 4, 4 y 4; ambos suman doce.</desc>
+<rect x="0" y="0" width="1000" height="560" fill="#fbfaf7"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#1f2937" font-weight="bold">Comité y presidente: los mismos 12 pares, contados de dos maneras</text>
+<text x="330" y="92" font-size="16" text-anchor="end" fill="#4b5563">Comité</text>
+<text x="440" y="92" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="bold">A</text>
+<text x="540" y="92" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="bold">B</text>
+<text x="640" y="92" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="bold">C</text>
+<text x="760" y="92" font-size="16" text-anchor="middle" fill="#4b5563">Total fila</text>
+<rect x="150" y="112" width="700" height="44" fill="#dcfce7" stroke="#1f2937"/>
+<text x="330" y="141" font-size="18" text-anchor="end" fill="#1f2937">{A}</text>
+<circle cx="440" cy="134" r="13" fill="#1f2937"/>
+<text x="760" y="141" font-size="18" text-anchor="middle" fill="#1f2937">1</text>
+<rect x="150" y="156" width="700" height="44" fill="#dcfce7" stroke="#1f2937"/>
+<text x="330" y="185" font-size="18" text-anchor="end" fill="#1f2937">{B}</text>
+<circle cx="540" cy="178" r="13" fill="#1f2937"/>
+<text x="760" y="185" font-size="18" text-anchor="middle" fill="#1f2937">1</text>
+<rect x="150" y="200" width="700" height="44" fill="#dcfce7" stroke="#1f2937"/>
+<text x="330" y="229" font-size="18" text-anchor="end" fill="#1f2937">{C}</text>
+<circle cx="640" cy="222" r="13" fill="#1f2937"/>
+<text x="760" y="229" font-size="18" text-anchor="middle" fill="#1f2937">1</text>
+<rect x="150" y="244" width="700" height="44" fill="#dbeafe" stroke="#1f2937"/>
+<text x="330" y="273" font-size="18" text-anchor="end" fill="#1f2937">{A, B}</text>
+<circle cx="440" cy="266" r="13" fill="#1f2937"/>
+<circle cx="540" cy="266" r="13" fill="#1f2937"/>
+<text x="760" y="273" font-size="18" text-anchor="middle" fill="#1f2937">2</text>
+<rect x="150" y="288" width="700" height="44" fill="#dbeafe" stroke="#1f2937"/>
+<text x="330" y="317" font-size="18" text-anchor="end" fill="#1f2937">{A, C}</text>
+<circle cx="440" cy="310" r="13" fill="#1f2937"/>
+<circle cx="640" cy="310" r="13" fill="#1f2937"/>
+<text x="760" y="317" font-size="18" text-anchor="middle" fill="#1f2937">2</text>
+<rect x="150" y="332" width="700" height="44" fill="#dbeafe" stroke="#1f2937"/>
+<text x="330" y="361" font-size="18" text-anchor="end" fill="#1f2937">{B, C}</text>
+<circle cx="540" cy="354" r="13" fill="#1f2937"/>
+<circle cx="640" cy="354" r="13" fill="#1f2937"/>
+<text x="760" y="361" font-size="18" text-anchor="middle" fill="#1f2937">2</text>
+<rect x="150" y="376" width="700" height="44" fill="#fde7cf" stroke="#1f2937"/>
+<text x="330" y="405" font-size="18" text-anchor="end" fill="#1f2937">{A, B, C}</text>
+<circle cx="440" cy="398" r="13" fill="#1f2937"/>
+<circle cx="540" cy="398" r="13" fill="#1f2937"/>
+<circle cx="640" cy="398" r="13" fill="#1f2937"/>
+<text x="760" y="405" font-size="18" text-anchor="middle" fill="#1f2937">3</text>
+<text x="330" y="452" font-size="16" text-anchor="end" fill="#4b5563">Total columna</text>
+<text x="440" y="452" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="bold">4</text>
+<text x="540" y="452" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="bold">4</text>
+<text x="640" y="452" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="bold">4</text>
+<text x="500" y="494" font-size="17" text-anchor="middle" fill="#1f2937">Por filas: 1 + 1 + 1 + 2 + 2 + 2 + 3 = 12. Por columnas: 4 + 4 + 4 = 12.</text>
+<text x="500" y="524" font-size="17" text-anchor="middle" fill="#1f2937">En general: suma de k·C(n,k) = n·2^(n−1); aquí n = 3 y 3 · 4 = 12.</text>
+</svg>

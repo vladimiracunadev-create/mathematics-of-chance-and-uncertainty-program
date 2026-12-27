@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Recursión de Schönheim para quince números, bloques de seis y grupos de cinco</title>
+<desc>Cinco pasos con redondeo hacia arriba: L(11,2,1)=6, L(12,3,2)=24, L(13,4,3)=78, L(14,5,4)=219 y L(15,6,5)=548.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La recursión sube un nivel cada vez y redondea</text>
+<rect x="30" y="100" width="170" height="130" rx="8" fill="#e0f2fe" stroke="#075985" stroke-width="1.5"/>
+<text x="115" y="132" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">L(11, 2, 1)</text>
+<text x="115" y="162" font-size="15" text-anchor="middle" fill="#0f172a">11/2 = 5,5</text>
+<text x="115" y="200" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">6</text>
+<rect x="225" y="100" width="170" height="130" rx="8" fill="#e0f2fe" stroke="#075985" stroke-width="1.5"/>
+<text x="310" y="132" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">L(12, 3, 2)</text>
+<text x="310" y="162" font-size="15" text-anchor="middle" fill="#0f172a">12/3 · 6 = 24</text>
+<text x="310" y="200" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">24</text>
+<rect x="420" y="100" width="170" height="130" rx="8" fill="#e0f2fe" stroke="#075985" stroke-width="1.5"/>
+<text x="505" y="132" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">L(13, 4, 3)</text>
+<text x="505" y="162" font-size="15" text-anchor="middle" fill="#0f172a">13/4 · 24 = 78</text>
+<text x="505" y="200" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">78</text>
+<rect x="615" y="100" width="170" height="130" rx="8" fill="#fef9c3" stroke="#854d0e" stroke-width="1.5"/>
+<text x="700" y="132" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">L(14, 5, 4)</text>
+<text x="700" y="162" font-size="15" text-anchor="middle" fill="#0f172a">14/5 · 78 = 218,4</text>
+<text x="700" y="200" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">219</text>
+<rect x="810" y="100" width="160" height="130" rx="8" fill="#dcfce7" stroke="#166534" stroke-width="2"/>
+<text x="890" y="132" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">L(15, 6, 5)</text>
+<text x="890" y="162" font-size="15" text-anchor="middle" fill="#0f172a">15/6 · 219 = 547,5</text>
+<text x="890" y="200" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">548</text>
+<line x1="200" y1="165" x2="225" y2="165" stroke="#334155" stroke-width="3"/>
+<line x1="395" y1="165" x2="420" y2="165" stroke="#334155" stroke-width="3"/>
+<line x1="590" y1="165" x2="615" y2="165" stroke="#334155" stroke-width="3"/>
+<line x1="785" y1="165" x2="810" y2="165" stroke="#334155" stroke-width="3"/>
+<rect x="60" y="290" width="880" height="190" rx="10" fill="#ffffff" stroke="#475569" stroke-width="1.5"/>
+<text x="500" y="325" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Por qué se puede subir un nivel</text>
+<text x="90" y="365" font-size="16" fill="#0f172a">Los bloques que contienen a un número x, sin x, forman un diseño con</text>
+<text x="90" y="392" font-size="16" fill="#0f172a">v menos 1 números, bloques de k menos 1 y grupos de t menos 1.</text>
+<text x="90" y="427" font-size="16" fill="#0f172a">Cada número está en al menos L(v-1, k-1, t-1) bloques; se suma y se divide entre k.</text>
+<text x="90" y="460" font-size="16" fill="#0f172a">El techo en cada nivel es lo que hace a la cota mejor que la de conteo (501).</text>
+<text x="500" y="525" font-size="16" text-anchor="middle" fill="#475569">Los redondeos de 218,4 a 219 y de 547,5 a 548 son los que suben la cota</text>
+</svg>

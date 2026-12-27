@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Filas necesarias: prueba exhaustiva frente a arreglo de cobertura</title>
+<desc>Barras horizontales para tres casos. Con tres factores de dos niveles y t igual a 2 se pasa de 8 a 4 filas. Con cuatro factores de tres niveles, de 81 a 9 filas para t igual a 2 y de 81 a 33 filas para t igual a 3.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cuántas filas hay que ejecutar</text>
+<text x="230" y="150" font-size="18" text-anchor="end" fill="#0f172a">2 × 2 × 2, t = 2</text>
+<rect x="250" y="120" width="59" height="36" fill="#94a3b8" stroke="#334155" stroke-width="1"/>
+<text x="321" y="146" font-size="18" fill="#0f172a">8</text>
+<rect x="250" y="165" width="30" height="36" fill="#38bdf8" stroke="#334155" stroke-width="1"/>
+<text x="292" y="191" font-size="18" fill="#0f172a">4</text>
+<text x="230" y="300" font-size="18" text-anchor="end" fill="#0f172a">3⁴, t = 2</text>
+<rect x="250" y="270" width="600" height="36" fill="#94a3b8" stroke="#334155" stroke-width="1"/>
+<text x="862" y="296" font-size="18" fill="#0f172a">81</text>
+<rect x="250" y="315" width="67" height="36" fill="#38bdf8" stroke="#334155" stroke-width="1"/>
+<text x="329" y="341" font-size="18" fill="#0f172a">9</text>
+<text x="230" y="450" font-size="18" text-anchor="end" fill="#0f172a">3⁴, t = 3</text>
+<rect x="250" y="420" width="600" height="36" fill="#94a3b8" stroke="#334155" stroke-width="1"/>
+<text x="862" y="446" font-size="18" fill="#0f172a">81</text>
+<rect x="250" y="465" width="244" height="36" fill="#38bdf8" stroke="#334155" stroke-width="1"/>
+<text x="506" y="491" font-size="18" fill="#0f172a">33</text>
+<rect x="640" y="75" width="18" height="18" fill="#94a3b8" stroke="#334155" stroke-width="1"/>
+<text x="668" y="90" font-size="16" fill="#0f172a">exhaustivo</text>
+<rect x="780" y="75" width="18" height="18" fill="#38bdf8" stroke="#334155" stroke-width="1"/>
+<text x="808" y="90" font-size="16" fill="#0f172a">cobertura</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#475569">Subir t de 2 a 3 casi cuadruplica el arreglo voraz: de 9 a 33 filas.</text>
+</svg>

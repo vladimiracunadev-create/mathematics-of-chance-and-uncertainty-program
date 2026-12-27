@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Dos sustituciones en el índice de ciclos del cuadrado</title>
+<desc>Sustituir cada variable por el número de colores cuenta las coloraciones distintas; sustituir cada variable por uno más t elevado al largo del ciclo reparte las clases según el número de vértices oscuros.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<rect x="230" y="55" width="540" height="60" rx="8" fill="#dbeafe" stroke="#334155" stroke-width="2"/>
+<text x="500" y="92" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Z = (x1^4 + 2 x1^2 x2 + 3 x2^2 + 2 x4) / 8</text>
+<line x1="400" y1="118" x2="260" y2="170" stroke="#475569" stroke-width="2"/>
+<line x1="600" y1="118" x2="740" y2="170" stroke="#475569" stroke-width="2"/>
+<rect x="40" y="172" width="420" height="60" rx="8" fill="#fef3c7" stroke="#334155" stroke-width="2"/>
+<text x="250" y="207" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Cada x_i se sustituye por 3</text>
+<rect x="540" y="172" width="420" height="60" rx="8" fill="#dcfce7" stroke="#334155" stroke-width="2"/>
+<text x="750" y="207" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Cada x_i se sustituye por 1 + t^i</text>
+<text x="250" y="290" font-size="16" text-anchor="middle" fill="#0f172a">81 + 2 · 27 + 3 · 9 + 2 · 3</text>
+<text x="250" y="325" font-size="16" text-anchor="middle" fill="#0f172a">= 81 + 54 + 27 + 6 = 168</text>
+<text x="250" y="375" font-size="20" text-anchor="middle" fill="#b45309" font-weight="bold">168 / 8 = 21 azulejos</text>
+<text x="250" y="415" font-size="16" text-anchor="middle" fill="#334155">de 3 colores, salvo giros y espejos</text>
+<line x1="600" y1="470" x2="940" y2="470" stroke="#475569" stroke-width="2"/>
+<rect x="620" y="430" width="40" height="40" fill="#86efac" stroke="#334155"/>
+<rect x="680" y="430" width="40" height="40" fill="#86efac" stroke="#334155"/>
+<rect x="740" y="390" width="40" height="80" fill="#86efac" stroke="#334155"/>
+<rect x="800" y="430" width="40" height="40" fill="#86efac" stroke="#334155"/>
+<rect x="860" y="430" width="40" height="40" fill="#86efac" stroke="#334155"/>
+<text x="640" y="422" font-size="16" text-anchor="middle" fill="#0f172a">1</text>
+<text x="700" y="422" font-size="16" text-anchor="middle" fill="#0f172a">1</text>
+<text x="760" y="382" font-size="16" text-anchor="middle" fill="#0f172a">2</text>
+<text x="820" y="422" font-size="16" text-anchor="middle" fill="#0f172a">1</text>
+<text x="880" y="422" font-size="16" text-anchor="middle" fill="#0f172a">1</text>
+<text x="640" y="495" font-size="16" text-anchor="middle" fill="#334155">t^0</text>
+<text x="700" y="495" font-size="16" text-anchor="middle" fill="#334155">t^1</text>
+<text x="760" y="495" font-size="16" text-anchor="middle" fill="#334155">t^2</text>
+<text x="820" y="495" font-size="16" text-anchor="middle" fill="#334155">t^3</text>
+<text x="880" y="495" font-size="16" text-anchor="middle" fill="#334155">t^4</text>
+<text x="770" y="275" font-size="16" text-anchor="middle" fill="#0f172a">El coeficiente de t^m cuenta las clases</text>
+<text x="770" y="305" font-size="16" text-anchor="middle" fill="#0f172a">con m vértices oscuros (2 colores):</text>
+<text x="770" y="345" font-size="18" text-anchor="middle" fill="#15803d" font-weight="bold">1 + t + 2t^2 + t^3 + t^4</text>
+<text x="770" y="535" font-size="16" text-anchor="middle" fill="#334155">Suma de coeficientes: 6 clases</text>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Ciclo de la prueba de mutación</title>
+<desc>Del programa original se generan mutantes con pequeños cambios; las pruebas se ejecutan contra cada mutante; si alguna falla el mutante está muerto, y si todas pasan está vivo; la puntuación es muertos entre mutantes no equivalentes.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Ciclo de mutación: de los cambios a la puntuación</text>
+<rect x="40" y="120" width="190" height="90" rx="10" fill="#fef3c7" stroke="#334155" stroke-width="1.5"/>
+<text x="135" y="160" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Programa</text>
+<text x="135" y="186" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">original</text>
+<line x1="230" y1="165" x2="290" y2="165" stroke="#475569" stroke-width="2"/>
+<rect x="290" y="120" width="210" height="90" rx="10" fill="#dbeafe" stroke="#334155" stroke-width="1.5"/>
+<text x="395" y="156" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Mutantes</text>
+<text x="395" y="182" font-size="14" text-anchor="middle" fill="#0f172a">un cambio pequeño cada uno</text>
+<line x1="500" y1="165" x2="560" y2="165" stroke="#475569" stroke-width="2"/>
+<rect x="560" y="120" width="200" height="90" rx="10" fill="#dbeafe" stroke="#334155" stroke-width="1.5"/>
+<text x="660" y="156" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Ejecutar pruebas</text>
+<text x="660" y="182" font-size="14" text-anchor="middle" fill="#0f172a">contra cada mutante</text>
+<line x1="760" y1="165" x2="800" y2="165" stroke="#475569" stroke-width="2"/>
+<line x1="800" y1="165" x2="800" y2="260" stroke="#475569" stroke-width="2"/>
+<line x1="800" y1="260" x2="200" y2="260" stroke="#475569" stroke-width="2" stroke-dasharray="6 4"/>
+<line x1="200" y1="260" x2="200" y2="300" stroke="#475569" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="500" y="250" font-size="14" text-anchor="middle" fill="#334155">para cada mutante, resultado:</text>
+<rect x="60" y="300" width="300" height="110" rx="10" fill="#dcfce7" stroke="#334155" stroke-width="1.5"/>
+<text x="210" y="340" font-size="17" text-anchor="middle" fill="#166534" font-weight="bold">Muerto</text>
+<text x="210" y="370" font-size="14" text-anchor="middle" fill="#0f172a">alguna prueba falla:</text>
+<text x="210" y="392" font-size="14" text-anchor="middle" fill="#0f172a">el cambio fue detectado</text>
+<rect x="400" y="300" width="300" height="110" rx="10" fill="#fee2e2" stroke="#334155" stroke-width="1.5"/>
+<text x="550" y="340" font-size="17" text-anchor="middle" fill="#991b1b" font-weight="bold">Vivo</text>
+<text x="550" y="370" font-size="14" text-anchor="middle" fill="#0f172a">todas pasan: hay un hueco</text>
+<text x="550" y="392" font-size="14" text-anchor="middle" fill="#0f172a">en las pruebas o es equivalente</text>
+<rect x="740" y="300" width="220" height="110" rx="10" fill="#e2e8f0" stroke="#334155" stroke-width="1.5"/>
+<text x="850" y="340" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Puntuación</text>
+<text x="850" y="370" font-size="14" text-anchor="middle" fill="#0f172a">muertos entre</text>
+<text x="850" y="392" font-size="14" text-anchor="middle" fill="#0f172a">mutantes no equivalentes</text>
+<text x="500" y="480" font-size="15" text-anchor="middle" fill="#334155">Un mutante vivo no es un defecto del programa: es una pregunta sobre las pruebas.</text>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>El dual de un diseño se obtiene transponiendo la matriz de incidencia</title>
+<desc>A la izquierda los siete bloques del plano de Fano como conjuntos de puntos. A la derecha el dual: cada punto original pasa a ser un bloque formado por los bloques que lo contienen. Al transponer la matriz de incidencia los puntos y los bloques intercambian sus papeles, y el dual del plano de Fano es otro plano de Fano.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" font-weight="bold" text-anchor="middle" fill="#0f172a">Dualidad: puntos y bloques intercambian papeles</text>
+<rect x="50" y="70" width="380" height="370" rx="12" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="240" y="106" font-size="19" font-weight="bold" text-anchor="middle" fill="#1d4ed8">Diseño original: bloques</text>
+<text x="240" y="160" font-size="19" text-anchor="middle" fill="#0f172a">B0 = {0, 1, 3}</text>
+<text x="240" y="200" font-size="19" text-anchor="middle" fill="#0f172a">B1 = {1, 2, 4}</text>
+<text x="240" y="240" font-size="19" text-anchor="middle" fill="#0f172a">B2 = {2, 3, 5}</text>
+<text x="240" y="280" font-size="19" text-anchor="middle" fill="#0f172a">B3 = {3, 4, 6}</text>
+<text x="240" y="320" font-size="19" text-anchor="middle" fill="#0f172a">B4 = {0, 4, 5}</text>
+<text x="240" y="360" font-size="19" text-anchor="middle" fill="#0f172a">B5 = {1, 5, 6}</text>
+<text x="240" y="400" font-size="19" text-anchor="middle" fill="#0f172a">B6 = {0, 2, 6}</text>
+<line x1="450" y1="255" x2="550" y2="255" stroke="#b45309" stroke-width="4"/>
+<polygon points="550,243 574,255 550,267" fill="#b45309"/>
+<text x="500" y="228" font-size="17" text-anchor="middle" fill="#b45309">transponer N</text>
+<rect x="570" y="70" width="380" height="370" rx="12" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="760" y="106" font-size="19" font-weight="bold" text-anchor="middle" fill="#15803d">Dual: un bloque por punto</text>
+<text x="760" y="160" font-size="19" text-anchor="middle" fill="#0f172a">P0 = {B0, B4, B6}</text>
+<text x="760" y="200" font-size="19" text-anchor="middle" fill="#0f172a">P1 = {B0, B1, B5}</text>
+<text x="760" y="240" font-size="19" text-anchor="middle" fill="#0f172a">P2 = {B1, B2, B6}</text>
+<text x="760" y="280" font-size="19" text-anchor="middle" fill="#0f172a">P3 = {B0, B2, B3}</text>
+<text x="760" y="320" font-size="19" text-anchor="middle" fill="#0f172a">P4 = {B1, B3, B4}</text>
+<text x="760" y="360" font-size="19" text-anchor="middle" fill="#0f172a">P5 = {B2, B4, B5}</text>
+<text x="760" y="400" font-size="19" text-anchor="middle" fill="#0f172a">P6 = {B3, B5, B6}</text>
+<text x="500" y="486" font-size="17" text-anchor="middle" fill="#334155">Dos bloques cualesquiera comparten un punto, por eso cada pareja de bloques está en un solo bloque del dual.</text>
+<text x="500" y="516" font-size="17" text-anchor="middle" fill="#334155">El dual de Fano tiene siete puntos, siete bloques de tres y λ = 1: es otro plano de Fano.</text>
+</svg>

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Un paso de la búsqueda exhaustiva con poda</title>
+<desc>Se elige el grupo sin cubrir con menos bloques candidatos, se abre una rama por cada candidato y se descartan las ramas cuya capacidad restante no permite mejorar el mejor diseño conocido.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un paso de la búsqueda con poda</text>
+<rect x="250" y="64" width="500" height="70" rx="10" fill="#e0f2fe" stroke="#075985" stroke-width="2"/>
+<text x="500" y="94" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Estado: algunos grupos sin cubrir</text>
+<text x="500" y="119" font-size="16" text-anchor="middle" fill="#0f172a">Se elige el grupo con menos bloques candidatos</text>
+<line x1="500" y1="134" x2="150" y2="210" stroke="#475569" stroke-width="2"/>
+<line x1="500" y1="134" x2="370" y2="210" stroke="#475569" stroke-width="2"/>
+<line x1="500" y1="134" x2="630" y2="210" stroke="#475569" stroke-width="2"/>
+<line x1="500" y1="134" x2="850" y2="210" stroke="#475569" stroke-width="2"/>
+<rect x="50" y="210" width="200" height="64" rx="8" fill="#ffffff" stroke="#475569" stroke-width="1.5"/>
+<text x="150" y="238" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Bloque A</text>
+<text x="150" y="260" font-size="15" text-anchor="middle" fill="#0f172a">cubre 4 pendientes</text>
+<rect x="270" y="210" width="200" height="64" rx="8" fill="#ffffff" stroke="#475569" stroke-width="1.5"/>
+<text x="370" y="238" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Bloque B</text>
+<text x="370" y="260" font-size="15" text-anchor="middle" fill="#0f172a">cubre 2 pendientes</text>
+<rect x="530" y="210" width="200" height="64" rx="8" fill="#ffffff" stroke="#475569" stroke-width="1.5"/>
+<text x="630" y="238" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Bloque C</text>
+<text x="630" y="260" font-size="15" text-anchor="middle" fill="#0f172a">cubre 3 pendientes</text>
+<rect x="750" y="210" width="200" height="64" rx="8" fill="#ffffff" stroke="#475569" stroke-width="1.5"/>
+<text x="850" y="238" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Bloque D</text>
+<text x="850" y="260" font-size="15" text-anchor="middle" fill="#0f172a">cubre 1 pendiente</text>
+<line x1="150" y1="274" x2="150" y2="330" stroke="#166534" stroke-width="3"/>
+<line x1="630" y1="274" x2="630" y2="330" stroke="#166534" stroke-width="3"/>
+<line x1="370" y1="274" x2="370" y2="330" stroke="#991b1b" stroke-width="3"/>
+<line x1="850" y1="274" x2="850" y2="330" stroke="#991b1b" stroke-width="3"/>
+<rect x="50" y="330" width="200" height="90" rx="8" fill="#dcfce7" stroke="#166534" stroke-width="2"/>
+<text x="150" y="360" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Se explora</text>
+<text x="150" y="385" font-size="15" text-anchor="middle" fill="#0f172a">puede mejorar el</text>
+<text x="150" y="405" font-size="15" text-anchor="middle" fill="#0f172a">mejor diseño</text>
+<rect x="270" y="330" width="200" height="90" rx="8" fill="#fecaca" stroke="#991b1b" stroke-width="2"/>
+<text x="370" y="360" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Se poda</text>
+<text x="370" y="385" font-size="15" text-anchor="middle" fill="#0f172a">la capacidad restante</text>
+<text x="370" y="405" font-size="15" text-anchor="middle" fill="#0f172a">no alcanza</text>
+<rect x="530" y="330" width="200" height="90" rx="8" fill="#dcfce7" stroke="#166534" stroke-width="2"/>
+<text x="630" y="360" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Se explora</text>
+<text x="630" y="385" font-size="15" text-anchor="middle" fill="#0f172a">puede mejorar el</text>
+<text x="630" y="405" font-size="15" text-anchor="middle" fill="#0f172a">mejor diseño</text>
+<rect x="750" y="330" width="200" height="90" rx="8" fill="#fecaca" stroke="#991b1b" stroke-width="2"/>
+<text x="850" y="360" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Se poda</text>
+<text x="850" y="385" font-size="15" text-anchor="middle" fill="#0f172a">la capacidad restante</text>
+<text x="850" y="405" font-size="15" text-anchor="middle" fill="#0f172a">no alcanza</text>
+<rect x="50" y="450" width="900" height="70" rx="8" fill="#ffffff" stroke="#475569" stroke-width="1.5"/>
+<text x="500" y="480" font-size="16" text-anchor="middle" fill="#0f172a">Regla de poda: bloques elegidos + techo(grupos pendientes / grupos por bloque)</text>
+<text x="500" y="505" font-size="16" text-anchor="middle" fill="#0f172a">debe ser menor que el mejor diseño conocido; si no, la rama no mejora</text>
+</svg>

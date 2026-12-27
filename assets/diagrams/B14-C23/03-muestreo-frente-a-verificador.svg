@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Muestreo aleatorio frente a verificación exacta de un diseño defectuoso</title>
+<desc>Dos recuadros: el muestreo de 200000 sorteos sintéticos con 1653 casos de la condición no detecta ninguna violación; el verificador exacto halla un grupo de cinco sin cubrir, que haría fallar 34 de los 13983816 sorteos.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="46" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un defecto raro se ve con la lupa, no con la red</text>
+<text x="500" y="76" font-size="16" text-anchor="middle" fill="#475569">Diseño de 726 bloques al que se le quitó el bloque (1, 2, 3, 4, 5, 6)</text>
+<rect x="40" y="105" width="440" height="300" rx="10" fill="#fef3c7" stroke="#92400e" stroke-width="2"/>
+<text x="60" y="142" font-size="20" fill="#0f172a" font-weight="bold">Muestreo aleatorio</text>
+<text x="60" y="186" font-size="17" fill="#0f172a">200.000 sorteos sintéticos</text>
+<text x="60" y="220" font-size="17" fill="#0f172a">1.653 cumplen la condición</text>
+<text x="60" y="254" font-size="17" fill="#0f172a">0 violaciones detectadas</text>
+<text x="60" y="300" font-size="17" fill="#0f172a">Violaciones esperadas: 0,486</text>
+<text x="60" y="334" font-size="17" fill="#0f172a">Prob. de no verlas: 61,5 %</text>
+<text x="60" y="380" font-size="17" fill="#92400e" font-weight="bold">Veredicto: no concluyente</text>
+<rect x="520" y="105" width="440" height="300" rx="10" fill="#dcfce7" stroke="#166534" stroke-width="2"/>
+<text x="540" y="142" font-size="20" fill="#0f172a" font-weight="bold">Verificador exacto</text>
+<text x="540" y="186" font-size="17" fill="#0f172a">Recorre los 3.003 grupos de cinco</text>
+<text x="540" y="220" font-size="17" fill="#0f172a">1 grupo sin cubrir:</text>
+<text x="540" y="254" font-size="17" fill="#0f172a">(2, 3, 4, 5, 6)</text>
+<text x="540" y="300" font-size="17" fill="#0f172a">34 sorteos de 13.983.816 fallarían</text>
+<text x="540" y="334" font-size="17" fill="#0f172a">(17 entre 6.991.908)</text>
+<text x="540" y="380" font-size="17" fill="#166534" font-weight="bold">Veredicto: defecto probado</text>
+<text x="500" y="445" font-size="17" text-anchor="middle" fill="#0f172a">Para ver el defecto al azar harían falta unos 1,2 millones de sorteos</text>
+<text x="500" y="475" font-size="17" text-anchor="middle" fill="#0f172a">(con 95 % de probabilidad de verlo al menos una vez)</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#475569">Lo que se puede verificar de forma exhaustiva no debe refutarse con una muestra</text>
+</svg>

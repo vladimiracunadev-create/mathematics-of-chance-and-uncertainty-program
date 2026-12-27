@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Generar y descartar frente a generar con restricciones</title>
+<desc>La suite ingenua genera 18 casos, descarta 10 inválidos y cubre 47 de 89 pares factibles; la suite con restricciones genera 17 casos válidos y cubre los 89.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Dos maneras de obtener casos válidos</text>
+<text x="60" y="90" font-size="18" fill="#0f172a" font-weight="bold">Método ingenuo: generar sin restricciones y descartar</text>
+<rect x="60" y="105" width="240" height="50" fill="#bbf7d0" stroke="#166534" stroke-width="1.5"/>
+<rect x="300" y="105" width="300" height="50" fill="#fecaca" stroke="#991b1b" stroke-width="1.5"/>
+<text x="180" y="137" font-size="17" text-anchor="middle" fill="#0f172a">8 válidos</text>
+<text x="450" y="137" font-size="17" text-anchor="middle" fill="#0f172a">10 descartados</text>
+<text x="615" y="137" font-size="17" fill="#0f172a">18 generados</text>
+<text x="60" y="190" font-size="16" fill="#0f172a">Pares factibles cubiertos: 47 de 89 (52,8 %)</text>
+<rect x="60" y="200" width="317" height="26" fill="#3b82f6"/>
+<rect x="377" y="200" width="283" height="26" fill="#e2e8f0" stroke="#64748b" stroke-width="1"/>
+<text x="60" y="290" font-size="18" fill="#0f172a" font-weight="bold">Método con restricciones: solo candidatas válidas</text>
+<rect x="60" y="305" width="510" height="50" fill="#bbf7d0" stroke="#166534" stroke-width="1.5"/>
+<text x="315" y="337" font-size="17" text-anchor="middle" fill="#0f172a">17 válidos</text>
+<text x="585" y="337" font-size="17" fill="#0f172a">17 generados</text>
+<text x="60" y="390" font-size="16" fill="#0f172a">Pares factibles cubiertos: 89 de 89 (100 %)</text>
+<rect x="60" y="400" width="600" height="26" fill="#3b82f6"/>
+<text x="60" y="480" font-size="17" fill="#0f172a">La suite ingenua desperdicia 10 de 18 casos y deja 42 pares factibles sin cubrir.</text>
+<text x="60" y="515" font-size="17" fill="#0f172a">Descartar después no repara la cobertura: hay que elegir bien desde el principio.</text>
+</svg>

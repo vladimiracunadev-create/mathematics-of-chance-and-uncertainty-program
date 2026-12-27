@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif" role="img">
+<title>Recurrencia de Catalan con tres pares de paréntesis</title>
+<desc>Los cinco paréntesis bien emparejados con tres pares se clasifican según cuántos pares k encierra la primera pareja: k=0 da 2 expresiones, k=1 da 1 y k=2 da 2. Por eso C3 = C0·C2 + C1·C1 + C2·C0 = 2 + 1 + 2 = 5.</desc>
+<rect x="0" y="0" width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#1f2937" font-weight="bold">Forma ( A ) B: la primera pareja encierra k pares</text>
+<rect x="40" y="90" width="300" height="100" rx="8" fill="#dbeafe" stroke="#475569" stroke-width="1.5"/>
+<text x="190" y="128" font-size="20" text-anchor="middle" fill="#1f2937" font-weight="bold">k = 0</text>
+<text x="190" y="162" font-size="18" text-anchor="middle" fill="#1f2937">C0 · C2 = 1 · 2 = 2</text>
+<rect x="400" y="100" width="170" height="80" rx="8" fill="#ffffff" stroke="#475569" stroke-width="1.5"/>
+<text x="485" y="150" font-size="26" text-anchor="middle" fill="#1f2937">()()()</text>
+<rect x="600" y="100" width="170" height="80" rx="8" fill="#ffffff" stroke="#475569" stroke-width="1.5"/>
+<text x="685" y="150" font-size="26" text-anchor="middle" fill="#1f2937">()(())</text>
+<text x="880" y="150" font-size="18" text-anchor="middle" fill="#1f2937">A vacío, B con 2</text>
+<rect x="40" y="215" width="300" height="100" rx="8" fill="#fde68a" stroke="#475569" stroke-width="1.5"/>
+<text x="190" y="253" font-size="20" text-anchor="middle" fill="#1f2937" font-weight="bold">k = 1</text>
+<text x="190" y="287" font-size="18" text-anchor="middle" fill="#1f2937">C1 · C1 = 1 · 1 = 1</text>
+<rect x="400" y="225" width="170" height="80" rx="8" fill="#ffffff" stroke="#475569" stroke-width="1.5"/>
+<text x="485" y="275" font-size="26" text-anchor="middle" fill="#1f2937">(())()</text>
+<text x="880" y="275" font-size="18" text-anchor="middle" fill="#1f2937">A con 1, B con 1</text>
+<rect x="40" y="340" width="300" height="100" rx="8" fill="#d1fae5" stroke="#475569" stroke-width="1.5"/>
+<text x="190" y="378" font-size="20" text-anchor="middle" fill="#1f2937" font-weight="bold">k = 2</text>
+<text x="190" y="412" font-size="18" text-anchor="middle" fill="#1f2937">C2 · C0 = 2 · 1 = 2</text>
+<rect x="400" y="350" width="170" height="80" rx="8" fill="#ffffff" stroke="#475569" stroke-width="1.5"/>
+<text x="485" y="400" font-size="26" text-anchor="middle" fill="#1f2937">((()))</text>
+<rect x="600" y="350" width="170" height="80" rx="8" fill="#ffffff" stroke="#475569" stroke-width="1.5"/>
+<text x="685" y="400" font-size="26" text-anchor="middle" fill="#1f2937">(()())</text>
+<text x="880" y="400" font-size="18" text-anchor="middle" fill="#1f2937">A con 2, B vacío</text>
+<rect x="150" y="470" width="700" height="70" rx="8" fill="#ffffff" stroke="#475569" stroke-width="1.5"/>
+<text x="500" y="500" font-size="20" text-anchor="middle" fill="#1f2937" font-weight="bold">C3 = C0·C2 + C1·C1 + C2·C0 = 2 + 1 + 2 = 5</text>
+<text x="500" y="526" font-size="16" text-anchor="middle" fill="#1f2937">En general: C(n) = suma de C(k) · C(n − 1 − k) para k de 0 a n − 1</text>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Nodos de búsqueda sin y con eliminación de simetrías, en escala logarítmica</title>
+<desc>Para cuatro pares instancia y presupuesto se comparan los nodos sin simetría y con puntos vírgenes: (6,3,2) con 5 bloques, 53 y 9; (7,4,2) con 4, 1011 y 69; (8,4,2) con 5, 2266 y 54; (8,3,2) con 10, 160447 y 4848. En todos los casos la respuesta es que no hay cobertura.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Lo que ahorra no explorar ramas equivalentes</text>
+<rect x="200" y="62" width="18" height="18" fill="#94a3b8" stroke="#334155"/>
+<text x="226" y="77" font-size="15" fill="#0f172a">Sin simetría</text>
+<rect x="400" y="62" width="18" height="18" fill="#34d399" stroke="#065f46"/>
+<text x="426" y="77" font-size="15" fill="#0f172a">Con puntos vírgenes</text>
+<line x1="200" y1="100" x2="200" y2="490" stroke="#475569" stroke-width="2"/>
+<line x1="300" y1="100" x2="300" y2="490" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="6 6"/>
+<line x1="400" y1="100" x2="400" y2="490" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="6 6"/>
+<line x1="500" y1="100" x2="500" y2="490" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="6 6"/>
+<line x1="600" y1="100" x2="600" y2="490" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="6 6"/>
+<line x1="700" y1="100" x2="700" y2="490" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="6 6"/>
+<text x="200" y="512" font-size="14" text-anchor="middle" fill="#475569">1</text>
+<text x="300" y="512" font-size="14" text-anchor="middle" fill="#475569">10</text>
+<text x="400" y="512" font-size="14" text-anchor="middle" fill="#475569">100</text>
+<text x="500" y="512" font-size="14" text-anchor="middle" fill="#475569">1 000</text>
+<text x="600" y="512" font-size="14" text-anchor="middle" fill="#475569">10 000</text>
+<text x="700" y="512" font-size="14" text-anchor="middle" fill="#475569">100 000</text>
+<text x="30" y="148" font-size="15" fill="#0f172a" font-weight="bold">(6,3,2), b = 5</text>
+<rect x="200" y="120" width="172" height="26" fill="#94a3b8"/>
+<rect x="200" y="150" width="95" height="26" fill="#34d399"/>
+<text x="384" y="139" font-size="14" fill="#0f172a">53</text>
+<text x="307" y="169" font-size="14" fill="#0f172a">9</text>
+<text x="860" y="155" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">÷ 5,9</text>
+<text x="30" y="248" font-size="15" fill="#0f172a" font-weight="bold">(7,4,2), b = 4</text>
+<rect x="200" y="220" width="300" height="26" fill="#94a3b8"/>
+<rect x="200" y="250" width="184" height="26" fill="#34d399"/>
+<text x="512" y="239" font-size="14" fill="#0f172a">1 011</text>
+<text x="396" y="269" font-size="14" fill="#0f172a">69</text>
+<text x="860" y="255" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">÷ 14,7</text>
+<text x="30" y="348" font-size="15" fill="#0f172a" font-weight="bold">(8,4,2), b = 5</text>
+<rect x="200" y="320" width="336" height="26" fill="#94a3b8"/>
+<rect x="200" y="350" width="173" height="26" fill="#34d399"/>
+<text x="548" y="339" font-size="14" fill="#0f172a">2 266</text>
+<text x="385" y="369" font-size="14" fill="#0f172a">54</text>
+<text x="860" y="355" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">÷ 42,0</text>
+<text x="30" y="448" font-size="15" fill="#0f172a" font-weight="bold">(8,3,2), b = 10</text>
+<rect x="200" y="420" width="521" height="26" fill="#94a3b8"/>
+<rect x="200" y="450" width="369" height="26" fill="#34d399"/>
+<text x="733" y="439" font-size="14" fill="#0f172a">160 447</text>
+<text x="581" y="469" font-size="14" fill="#0f172a">4 848</text>
+<text x="860" y="455" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">÷ 33,1</text>
+<text x="500" y="540" font-size="15" text-anchor="middle" fill="#475569">b es el presupuesto de bloques. Escala logarítmica. En los cuatro casos la respuesta es no.</text>
+</svg>

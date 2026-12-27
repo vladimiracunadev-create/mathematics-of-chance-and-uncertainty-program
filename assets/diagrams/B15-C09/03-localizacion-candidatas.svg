@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Localización de combinaciones candidatas</title>
+<desc>Las combinaciones presentes en casos que fallan, menos las presentes en casos que pasan, dejan 2 candidatas de un factor y 47 de dos factores.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<defs><marker id="q" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker></defs>
+<text x="500" y="44" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">De 15 resultados a una lista de sospechosas</text>
+<rect x="40" y="110" width="250" height="110" rx="8" fill="#fecaca" stroke="#991b1b" stroke-width="1.5"/>
+<text x="165" y="150" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">6 casos fallan</text>
+<text x="165" y="180" font-size="16" text-anchor="middle" fill="#0f172a">Se anotan todas sus</text>
+<text x="165" y="202" font-size="16" text-anchor="middle" fill="#0f172a">combinaciones</text>
+<text x="325" y="175" font-size="30" text-anchor="middle" fill="#0f172a" font-weight="bold">−</text>
+<rect x="360" y="110" width="250" height="110" rx="8" fill="#bbf7d0" stroke="#166534" stroke-width="1.5"/>
+<text x="485" y="150" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">9 casos pasan</text>
+<text x="485" y="180" font-size="16" text-anchor="middle" fill="#0f172a">Se descartan sus</text>
+<text x="485" y="202" font-size="16" text-anchor="middle" fill="#0f172a">combinaciones</text>
+<line x1="610" y1="165" x2="670" y2="165" stroke="#475569" stroke-width="2.5" marker-end="url(#q)"/>
+<rect x="675" y="110" width="285" height="110" rx="8" fill="#fef3c7" stroke="#92400e" stroke-width="1.5"/>
+<text x="817" y="150" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Candidatas</text>
+<text x="817" y="180" font-size="16" text-anchor="middle" fill="#0f172a">2 de un factor</text>
+<text x="817" y="202" font-size="16" text-anchor="middle" fill="#0f172a">47 de dos factores</text>
+<rect x="40" y="280" width="920" height="64" rx="8" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<text x="60" y="318" font-size="17" fill="#0f172a">Pago = Cupon: causa real, el fallo F1 de un factor.</text>
+<rect x="40" y="360" width="920" height="64" rx="8" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<text x="60" y="398" font-size="17" fill="#0f172a">SO = Mac: sospechosa falsa; los tres casos con Mac fallan por causas distintas.</text>
+<text x="500" y="480" font-size="17" text-anchor="middle" fill="#0f172a">Con pocos casos la resta deja ambigüedad: hay que añadir casos que separen</text>
+<text x="500" y="508" font-size="17" text-anchor="middle" fill="#0f172a">a las sospechosas, cambiando un solo factor a la vez.</text>
+</svg>

@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif" role="img">
+<title>Tabla de particiones con sumandos acotados</title>
+<desc>Tabla q(n,k) del número de particiones de n con todos los sumandos menores o iguales que k, para n y k de 1 a 7. La diagonal contiene p(n): 1, 2, 3, 5, 7, 11 y 15. La recurrencia es q(n,k) = q(n,k-1) + q(n-k,k).</desc>
+<rect x="0" y="0" width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="22" text-anchor="middle" fill="#1f2937" font-weight="bold">q(n, k): particiones de n con sumandos de tamaño a lo sumo k</text>
+<rect x="220" y="130" width="595" height="336" fill="#ffffff" stroke="#475569" stroke-width="1.5"/>
+<rect x="220" y="130" width="85" height="48" fill="#fde68a"/>
+<rect x="305" y="178" width="85" height="48" fill="#fde68a"/>
+<rect x="390" y="226" width="85" height="48" fill="#fde68a"/>
+<rect x="475" y="274" width="85" height="48" fill="#fde68a"/>
+<rect x="560" y="322" width="85" height="48" fill="#fde68a"/>
+<rect x="645" y="370" width="85" height="48" fill="#fde68a"/>
+<rect x="730" y="418" width="85" height="48" fill="#fde68a"/>
+<rect x="475" y="418" width="85" height="48" fill="#bbf7d0" stroke="#475569" stroke-width="3"/>
+<line x1="305" y1="130" x2="305" y2="466" stroke="#94a3b8" stroke-width="1"/>
+<line x1="390" y1="130" x2="390" y2="466" stroke="#94a3b8" stroke-width="1"/>
+<line x1="475" y1="130" x2="475" y2="466" stroke="#94a3b8" stroke-width="1"/>
+<line x1="560" y1="130" x2="560" y2="466" stroke="#94a3b8" stroke-width="1"/>
+<line x1="645" y1="130" x2="645" y2="466" stroke="#94a3b8" stroke-width="1"/>
+<line x1="730" y1="130" x2="730" y2="466" stroke="#94a3b8" stroke-width="1"/>
+<line x1="220" y1="178" x2="815" y2="178" stroke="#94a3b8" stroke-width="1"/>
+<line x1="220" y1="226" x2="815" y2="226" stroke="#94a3b8" stroke-width="1"/>
+<line x1="220" y1="274" x2="815" y2="274" stroke="#94a3b8" stroke-width="1"/>
+<line x1="220" y1="322" x2="815" y2="322" stroke="#94a3b8" stroke-width="1"/>
+<line x1="220" y1="370" x2="815" y2="370" stroke="#94a3b8" stroke-width="1"/>
+<line x1="220" y1="418" x2="815" y2="418" stroke="#94a3b8" stroke-width="1"/>
+<text x="262" y="118" font-size="18" text-anchor="middle" fill="#1f2937">k = 1</text>
+<text x="347" y="118" font-size="18" text-anchor="middle" fill="#1f2937">k = 2</text>
+<text x="432" y="118" font-size="18" text-anchor="middle" fill="#1f2937">k = 3</text>
+<text x="517" y="118" font-size="18" text-anchor="middle" fill="#1f2937">k = 4</text>
+<text x="602" y="118" font-size="18" text-anchor="middle" fill="#1f2937">k = 5</text>
+<text x="687" y="118" font-size="18" text-anchor="middle" fill="#1f2937">k = 6</text>
+<text x="772" y="118" font-size="18" text-anchor="middle" fill="#1f2937">k = 7</text>
+<text x="170" y="162" font-size="18" text-anchor="middle" fill="#1f2937">n = 1</text>
+<text x="170" y="210" font-size="18" text-anchor="middle" fill="#1f2937">n = 2</text>
+<text x="170" y="258" font-size="18" text-anchor="middle" fill="#1f2937">n = 3</text>
+<text x="170" y="306" font-size="18" text-anchor="middle" fill="#1f2937">n = 4</text>
+<text x="170" y="354" font-size="18" text-anchor="middle" fill="#1f2937">n = 5</text>
+<text x="170" y="402" font-size="18" text-anchor="middle" fill="#1f2937">n = 6</text>
+<text x="170" y="450" font-size="18" text-anchor="middle" fill="#1f2937">n = 7</text>
+<text x="262" y="161" font-size="22" text-anchor="middle" fill="#1f2937">1</text>
+<text x="347" y="161" font-size="22" text-anchor="middle" fill="#1f2937">1</text>
+<text x="432" y="161" font-size="22" text-anchor="middle" fill="#1f2937">1</text>
+<text x="517" y="161" font-size="22" text-anchor="middle" fill="#1f2937">1</text>
+<text x="602" y="161" font-size="22" text-anchor="middle" fill="#1f2937">1</text>
+<text x="687" y="161" font-size="22" text-anchor="middle" fill="#1f2937">1</text>
+<text x="772" y="161" font-size="22" text-anchor="middle" fill="#1f2937">1</text>
+<text x="262" y="209" font-size="22" text-anchor="middle" fill="#1f2937">1</text>
+<text x="347" y="209" font-size="22" text-anchor="middle" fill="#1f2937">2</text>
+<text x="432" y="209" font-size="22" text-anchor="middle" fill="#1f2937">2</text>
+<text x="517" y="209" font-size="22" text-anchor="middle" fill="#1f2937">2</text>
+<text x="602" y="209" font-size="22" text-anchor="middle" fill="#1f2937">2</text>
+<text x="687" y="209" font-size="22" text-anchor="middle" fill="#1f2937">2</text>
+<text x="772" y="209" font-size="22" text-anchor="middle" fill="#1f2937">2</text>
+<text x="262" y="257" font-size="22" text-anchor="middle" fill="#1f2937">1</text>
+<text x="347" y="257" font-size="22" text-anchor="middle" fill="#1f2937">2</text>
+<text x="432" y="257" font-size="22" text-anchor="middle" fill="#1f2937">3</text>
+<text x="517" y="257" font-size="22" text-anchor="middle" fill="#1f2937">3</text>
+<text x="602" y="257" font-size="22" text-anchor="middle" fill="#1f2937">3</text>
+<text x="687" y="257" font-size="22" text-anchor="middle" fill="#1f2937">3</text>
+<text x="772" y="257" font-size="22" text-anchor="middle" fill="#1f2937">3</text>
+<text x="262" y="305" font-size="22" text-anchor="middle" fill="#1f2937">1</text>
+<text x="347" y="305" font-size="22" text-anchor="middle" fill="#1f2937">3</text>
+<text x="432" y="305" font-size="22" text-anchor="middle" fill="#1f2937">4</text>
+<text x="517" y="305" font-size="22" text-anchor="middle" fill="#1f2937">5</text>
+<text x="602" y="305" font-size="22" text-anchor="middle" fill="#1f2937">5</text>
+<text x="687" y="305" font-size="22" text-anchor="middle" fill="#1f2937">5</text>
+<text x="772" y="305" font-size="22" text-anchor="middle" fill="#1f2937">5</text>
+<text x="262" y="353" font-size="22" text-anchor="middle" fill="#1f2937">1</text>
+<text x="347" y="353" font-size="22" text-anchor="middle" fill="#1f2937">3</text>
+<text x="432" y="353" font-size="22" text-anchor="middle" fill="#1f2937">5</text>
+<text x="517" y="353" font-size="22" text-anchor="middle" fill="#1f2937">6</text>
+<text x="602" y="353" font-size="22" text-anchor="middle" fill="#1f2937">7</text>
+<text x="687" y="353" font-size="22" text-anchor="middle" fill="#1f2937">7</text>
+<text x="772" y="353" font-size="22" text-anchor="middle" fill="#1f2937">7</text>
+<text x="262" y="401" font-size="22" text-anchor="middle" fill="#1f2937">1</text>
+<text x="347" y="401" font-size="22" text-anchor="middle" fill="#1f2937">4</text>
+<text x="432" y="401" font-size="22" text-anchor="middle" fill="#1f2937">7</text>
+<text x="517" y="401" font-size="22" text-anchor="middle" fill="#1f2937">9</text>
+<text x="602" y="401" font-size="22" text-anchor="middle" fill="#1f2937">10</text>
+<text x="687" y="401" font-size="22" text-anchor="middle" fill="#1f2937">11</text>
+<text x="772" y="401" font-size="22" text-anchor="middle" fill="#1f2937">11</text>
+<text x="262" y="449" font-size="22" text-anchor="middle" fill="#1f2937">1</text>
+<text x="347" y="449" font-size="22" text-anchor="middle" fill="#1f2937">4</text>
+<text x="432" y="449" font-size="22" text-anchor="middle" fill="#1f2937">8</text>
+<text x="517" y="449" font-size="22" text-anchor="middle" fill="#1f2937" font-weight="bold">11</text>
+<text x="602" y="449" font-size="22" text-anchor="middle" fill="#1f2937">13</text>
+<text x="687" y="449" font-size="22" text-anchor="middle" fill="#1f2937">14</text>
+<text x="772" y="449" font-size="22" text-anchor="middle" fill="#1f2937">15</text>
+<text x="500" y="500" font-size="18" text-anchor="middle" fill="#1f2937">q(n, k) = q(n, k − 1) + q(n − k, k): sin sumandos k, o con al menos uno</text>
+<text x="500" y="530" font-size="18" text-anchor="middle" fill="#1f2937">Ejemplo verde: q(7, 4) = q(7, 3) + q(3, 4) = 8 + 3 = 11. Amarillo: p(n)</text>
+</svg>

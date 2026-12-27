@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Demostración de la garantía escalonada en un sorteo concreto</title>
+<desc>Sorteo (1, 3, 4, 8) con U igual a los números del 1 al 6: tres números dentro de U forman un grupo de tres, la cobertura lo ubica en el bloque (1, 2, 3, 4) y la coincidencia es al menos 3; el número 8, fuera de U, no interviene.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Tres pasos para ubicar un bloque cercano</text>
+<rect x="40" y="70" width="560" height="64" rx="8" fill="#e0f2fe" stroke="#075985" stroke-width="1.5"/>
+<text x="60" y="108" font-size="18" fill="#0f172a">1. Sorteo D = (1, 3, 4, 8), U = {1, ..., 6}</text>
+<line x1="320" y1="134" x2="320" y2="168" stroke="#334155" stroke-width="3"/>
+<polygon points="310,166 330,166 320,182" fill="#334155"/>
+<rect x="40" y="184" width="560" height="64" rx="8" fill="#e0f2fe" stroke="#075985" stroke-width="1.5"/>
+<text x="60" y="222" font-size="18" fill="#0f172a">2. Parte dentro de U: 1, 3, 4 (j = 3 = t)</text>
+<line x1="320" y1="248" x2="320" y2="282" stroke="#334155" stroke-width="3"/>
+<polygon points="310,280 330,280 320,296" fill="#334155"/>
+<rect x="40" y="298" width="560" height="64" rx="8" fill="#fef9c3" stroke="#854d0e" stroke-width="1.5"/>
+<text x="60" y="336" font-size="18" fill="#0f172a">3. Grupo G = {1, 3, 4}: cubierto por el diseño</text>
+<line x1="320" y1="362" x2="320" y2="396" stroke="#334155" stroke-width="3"/>
+<polygon points="310,394 330,394 320,410" fill="#334155"/>
+<rect x="40" y="412" width="560" height="64" rx="8" fill="#dcfce7" stroke="#166534" stroke-width="2"/>
+<text x="60" y="450" font-size="18" fill="#0f172a" font-weight="bold">4. Bloque (1, 2, 3, 4): coincidencia al menos 3</text>
+<rect x="650" y="70" width="310" height="200" rx="8" fill="#ffffff" stroke="#475569" stroke-width="1.5"/>
+<text x="805" y="100" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Qué se usa</text>
+<text x="670" y="135" font-size="16" fill="#0f172a">Paso 2: definición de j</text>
+<text x="670" y="165" font-size="16" fill="#0f172a">Paso 3: j al menos t, hay</text>
+<text x="670" y="190" font-size="16" fill="#0f172a">un grupo de t dentro de D</text>
+<text x="670" y="220" font-size="16" fill="#0f172a">Paso 4: propiedad de</text>
+<text x="670" y="245" font-size="16" fill="#0f172a">cobertura del diseño</text>
+<rect x="650" y="300" width="310" height="176" rx="8" fill="#fee2e2" stroke="#991b1b" stroke-width="1.5"/>
+<text x="805" y="332" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Lo que no interviene</text>
+<text x="670" y="368" font-size="16" fill="#0f172a">El número 8 está fuera</text>
+<text x="670" y="393" font-size="16" fill="#0f172a">de U: no aparece en</text>
+<text x="670" y="418" font-size="16" fill="#0f172a">ningún paso ni cambia</text>
+<text x="670" y="443" font-size="16" fill="#0f172a">la garantía</text>
+<text x="500" y="525" font-size="16" text-anchor="middle" fill="#475569">Si j fuera menor que t, se completa D en U hasta un grupo de t</text>
+</svg>

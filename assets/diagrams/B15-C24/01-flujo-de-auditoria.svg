@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Flujo de una auditoría de cobertura combinatoria</title>
+<desc>Cinco pasos: describir el modelo de entrada, listar las combinaciones requeridas, leer el conjunto de pruebas, calcular las combinaciones cubiertas y comunicar las faltantes con una propuesta de reparación.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Cinco pasos de una auditoría de cobertura</text>
+<rect x="40" y="110" width="160" height="160" rx="10" fill="#dbeafe" stroke="#334155" stroke-width="1.5"/>
+<text x="120" y="146" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">1. Modelo</text>
+<text x="120" y="180" font-size="14" text-anchor="middle" fill="#0f172a">factores y niveles</text>
+<text x="120" y="204" font-size="14" text-anchor="middle" fill="#0f172a">restricciones</text>
+<text x="120" y="228" font-size="14" text-anchor="middle" fill="#0f172a">fuerza t</text>
+<line x1="200" y1="190" x2="230" y2="190" stroke="#475569" stroke-width="2"/>
+<rect x="230" y="110" width="160" height="160" rx="10" fill="#dbeafe" stroke="#334155" stroke-width="1.5"/>
+<text x="310" y="146" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">2. Requeridas</text>
+<text x="310" y="180" font-size="14" text-anchor="middle" fill="#0f172a">todas las</text>
+<text x="310" y="204" font-size="14" text-anchor="middle" fill="#0f172a">combinaciones de</text>
+<text x="310" y="228" font-size="14" text-anchor="middle" fill="#0f172a">t factores: 54</text>
+<line x1="390" y1="190" x2="420" y2="190" stroke="#475569" stroke-width="2"/>
+<rect x="420" y="110" width="160" height="160" rx="10" fill="#fef3c7" stroke="#334155" stroke-width="1.5"/>
+<text x="500" y="146" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">3. Conjunto</text>
+<text x="500" y="180" font-size="14" text-anchor="middle" fill="#0f172a">filas del equipo,</text>
+<text x="500" y="204" font-size="14" text-anchor="middle" fill="#0f172a">sin tocarlas:</text>
+<text x="500" y="228" font-size="14" text-anchor="middle" fill="#0f172a">8 filas</text>
+<line x1="580" y1="190" x2="610" y2="190" stroke="#475569" stroke-width="2"/>
+<rect x="610" y="110" width="160" height="160" rx="10" fill="#fef3c7" stroke="#334155" stroke-width="1.5"/>
+<text x="690" y="146" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">4. Cubiertas</text>
+<text x="690" y="180" font-size="14" text-anchor="middle" fill="#0f172a">las que aparecen</text>
+<text x="690" y="204" font-size="14" text-anchor="middle" fill="#0f172a">en alguna fila:</text>
+<text x="690" y="228" font-size="14" text-anchor="middle" fill="#0f172a">48 de 54</text>
+<line x1="770" y1="190" x2="800" y2="190" stroke="#475569" stroke-width="2"/>
+<rect x="800" y="110" width="160" height="160" rx="10" fill="#fee2e2" stroke="#334155" stroke-width="1.5"/>
+<text x="880" y="146" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">5. Informe</text>
+<text x="880" y="180" font-size="14" text-anchor="middle" fill="#0f172a">6 faltantes</text>
+<text x="880" y="204" font-size="14" text-anchor="middle" fill="#0f172a">listadas una</text>
+<text x="880" y="228" font-size="14" text-anchor="middle" fill="#0f172a">por una</text>
+<text x="500" y="340" font-size="17" text-anchor="middle" fill="#0f172a">El auditor no corrige el conjunto: mide, lista y propone.</text>
+<text x="500" y="378" font-size="15" text-anchor="middle" fill="#334155">El paso 1 es el más delicado: si el modelo está mal descrito, todo lo demás se mide mal.</text>
+<text x="500" y="410" font-size="15" text-anchor="middle" fill="#334155">Un modelo dice qué parejas existen; el conjunto solo dice cuáles se probaron.</text>
+<text x="500" y="470" font-size="15" text-anchor="middle" fill="#334155">Las cifras de la figura son las del laboratorio: cuatro factores de tres niveles.</text>
+</svg>

@@ -3,9 +3,9 @@
 
 # 📘 Bloque 15 — Pruebas combinatorias
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 254 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 358 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-254-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-358-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -108,30 +108,30 @@ Observa también lo que el dibujo no muestra. Hay 27 tríos posibles de niveles 
 <!-- clases:inicio -->
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
-| [B15-C01 — Covering arrays](B15-C01.md) | 📝 ficha (por desarrollar) | B13 |
-| [B15-C02 — Pairwise](B15-C02.md) | 📝 ficha (por desarrollar) | B13 |
-| [B15-C03 — Interacciones t-way](B15-C03.md) | 📝 ficha (por desarrollar) | B13 |
-| [B15-C04 — Restricciones](B15-C04.md) | 📝 ficha (por desarrollar) | B13 |
-| [B15-C05 — Particiones de equivalencia](B15-C05.md) | 📝 ficha (por desarrollar) | B13 |
-| [B15-C06 — Casos límite](B15-C06.md) | 📝 ficha (por desarrollar) | B13 |
-| [B15-C07 — Cobertura medible](B15-C07.md) | 📝 ficha (por desarrollar) | B13 |
-| [B15-C08 — Regresión](B15-C08.md) | 📝 ficha (por desarrollar) | B13 |
-| [B15-C09 — Fallos múltiples](B15-C09.md) | 📝 ficha (por desarrollar) | B13 |
-| [B15-C10 — Métricas de calidad](B15-C10.md) | 📝 ficha (por desarrollar) | B13 |
-| [B15-C11 — Modelo de factores y niveles](B15-C11.md) | 📝 ficha (por desarrollar) | B13 |
-| [B15-C12 — Cobertura de pares frente a cobertura exhaustiva](B15-C12.md) | 📝 ficha (por desarrollar) | B13 |
-| [B15-C13 — Covering arrays mixtos](B15-C13.md) | 📝 ficha (por desarrollar) | B13 |
-| [B15-C14 — Restricciones lógicas de configuraciones](B15-C14.md) | 📝 ficha (por desarrollar) | B13 |
-| [B15-C15 — Generación incremental de casos](B15-C15.md) | 📝 ficha (por desarrollar) | B13 |
-| [B15-C16 — Interacciones de fuerza variable](B15-C16.md) | 📝 ficha (por desarrollar) | B13 |
-| [B15-C17 — Casos negativos e inválidos](B15-C17.md) | 📝 ficha (por desarrollar) | B13 |
-| [B15-C18 — Combinación con pruebas basadas en propiedades](B15-C18.md) | 📝 ficha (por desarrollar) | B13 |
-| [B15-C19 — Mutación de software](B15-C19.md) | 📝 ficha (por desarrollar) | B13 |
-| [B15-C20 — Cobertura de requisitos y trazabilidad](B15-C20.md) | 📝 ficha (por desarrollar) | B13 |
-| [B15-C21 — Diseño de experimentos frente a testing](B15-C21.md) | 📝 ficha (por desarrollar) | B13 |
-| [B15-C22 — Reporte de defectos y reproducibilidad](B15-C22.md) | 📝 ficha (por desarrollar) | B13 |
-| [B15-C23 — Costes de CI](B15-C23.md) | 📝 ficha (por desarrollar) | B13 |
-| [B15-C24 — Auditoría de cobertura NIST ACTS](B15-C24.md) | 📝 ficha (por desarrollar) | B13 |
+| [B15-C01 — Covering arrays](B15-C01.md) | ✅ desarrollada | B13 |
+| [B15-C02 — Pairwise](B15-C02.md) | ✅ desarrollada | B13 |
+| [B15-C03 — Interacciones t-way](B15-C03.md) | ✅ desarrollada | B13 |
+| [B15-C04 — Restricciones](B15-C04.md) | ✅ desarrollada | B13 |
+| [B15-C05 — Particiones de equivalencia](B15-C05.md) | ✅ desarrollada | B13 |
+| [B15-C06 — Casos límite](B15-C06.md) | ✅ desarrollada | B13 |
+| [B15-C07 — Cobertura medible](B15-C07.md) | ✅ desarrollada | B13 |
+| [B15-C08 — Regresión](B15-C08.md) | ✅ desarrollada | B13 |
+| [B15-C09 — Fallos múltiples](B15-C09.md) | ✅ desarrollada | B13 |
+| [B15-C10 — Métricas de calidad](B15-C10.md) | ✅ desarrollada | B13 |
+| [B15-C11 — Modelo de factores y niveles](B15-C11.md) | ✅ desarrollada | B13 |
+| [B15-C12 — Cobertura de pares frente a cobertura exhaustiva](B15-C12.md) | ✅ desarrollada | B13 |
+| [B15-C13 — Covering arrays mixtos](B15-C13.md) | ✅ desarrollada | B13 |
+| [B15-C14 — Restricciones lógicas de configuraciones](B15-C14.md) | ✅ desarrollada | B13 |
+| [B15-C15 — Generación incremental de casos](B15-C15.md) | ✅ desarrollada | B13 |
+| [B15-C16 — Interacciones de fuerza variable](B15-C16.md) | ✅ desarrollada | B13 |
+| [B15-C17 — Casos negativos e inválidos](B15-C17.md) | ✅ desarrollada | B13 |
+| [B15-C18 — Combinación con pruebas basadas en propiedades](B15-C18.md) | ✅ desarrollada | B13 |
+| [B15-C19 — Mutación de software](B15-C19.md) | ✅ desarrollada | B13 |
+| [B15-C20 — Cobertura de requisitos y trazabilidad](B15-C20.md) | ✅ desarrollada | B13 |
+| [B15-C21 — Diseño de experimentos frente a testing](B15-C21.md) | ✅ desarrollada | B13 |
+| [B15-C22 — Reporte de defectos y reproducibilidad](B15-C22.md) | ✅ desarrollada | B13 |
+| [B15-C23 — Costes de CI](B15-C23.md) | ✅ desarrollada | B13 |
+| [B15-C24 — Auditoría de cobertura NIST ACTS](B15-C24.md) | ✅ desarrollada | B13 |
 <!-- clases:fin -->
 
 ## Clase por clase

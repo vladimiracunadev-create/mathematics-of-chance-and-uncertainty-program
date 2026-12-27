@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Árbol de búsqueda con poda para seis puntos, bloques de tres y cinco bloques</title>
+<desc>La raíz tiene 15 pares pendientes y cinco bloques disponibles. Se ramifica sobre el par 0,1, contenido en cuatro bloques. La primera rama, el bloque 0,1,2, deja 12 pendientes. Sus hijos 0,1,3 y 0,2,3 dejan 10 pendientes con 3 bloques, que cubren como mucho 9, y se podan; los hijos 0,3,4 y 0,3,5 dejan 9 y siguen.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<rect x="300" y="30" width="400" height="70" rx="10" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="500" y="58" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Raíz: 15 pendientes, 5 bloques</text>
+<text x="500" y="84" font-size="15" text-anchor="middle" fill="#0f172a">Se ramifica sobre el par {0,1}</text>
+<rect x="35" y="170" width="190" height="80" rx="10" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="130" y="198" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">{0,1,2}</text>
+<text x="130" y="226" font-size="15" text-anchor="middle" fill="#0f172a">12 pend, 4 restan</text>
+<rect x="280" y="170" width="190" height="80" rx="10" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="375" y="198" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">{0,1,3}</text>
+<text x="375" y="226" font-size="15" text-anchor="middle" fill="#475569">12 pend, 4 restan</text>
+<rect x="530" y="170" width="190" height="80" rx="10" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="625" y="198" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">{0,1,4}</text>
+<text x="625" y="226" font-size="15" text-anchor="middle" fill="#475569">12 pend, 4 restan</text>
+<rect x="775" y="170" width="190" height="80" rx="10" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="870" y="198" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">{0,1,5}</text>
+<text x="870" y="226" font-size="15" text-anchor="middle" fill="#475569">12 pend, 4 restan</text>
+<line x1="440" y1="100" x2="130" y2="170" stroke="#334155" stroke-width="2"/>
+<line x1="470" y1="100" x2="375" y2="170" stroke="#334155" stroke-width="2"/>
+<line x1="530" y1="100" x2="625" y2="170" stroke="#334155" stroke-width="2"/>
+<line x1="560" y1="100" x2="870" y2="170" stroke="#334155" stroke-width="2"/>
+<rect x="35" y="330" width="190" height="95" rx="10" fill="#fecaca" stroke="#7f1d1d" stroke-width="2"/>
+<text x="130" y="358" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">+ {0,1,3}</text>
+<text x="130" y="384" font-size="15" text-anchor="middle" fill="#0f172a">10 pend, 3 restan</text>
+<text x="130" y="408" font-size="15" text-anchor="middle" fill="#7f1d1d" font-weight="bold">10 &gt; 9: poda</text>
+<rect x="280" y="330" width="190" height="95" rx="10" fill="#fecaca" stroke="#7f1d1d" stroke-width="2"/>
+<text x="375" y="358" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">+ {0,2,3}</text>
+<text x="375" y="384" font-size="15" text-anchor="middle" fill="#0f172a">10 pend, 3 restan</text>
+<text x="375" y="408" font-size="15" text-anchor="middle" fill="#7f1d1d" font-weight="bold">10 &gt; 9: poda</text>
+<rect x="530" y="330" width="190" height="95" rx="10" fill="#bbf7d0" stroke="#166534" stroke-width="2"/>
+<text x="625" y="358" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">+ {0,3,4}</text>
+<text x="625" y="384" font-size="15" text-anchor="middle" fill="#0f172a">9 pend, 3 restan</text>
+<text x="625" y="408" font-size="15" text-anchor="middle" fill="#166534" font-weight="bold">9 ≤ 9: sigue</text>
+<rect x="775" y="330" width="190" height="95" rx="10" fill="#bbf7d0" stroke="#166534" stroke-width="2"/>
+<text x="870" y="358" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">+ {0,3,5}</text>
+<text x="870" y="384" font-size="15" text-anchor="middle" fill="#0f172a">9 pend, 3 restan</text>
+<text x="870" y="408" font-size="15" text-anchor="middle" fill="#166534" font-weight="bold">9 ≤ 9: sigue</text>
+<line x1="110" y1="250" x2="110" y2="330" stroke="#334155" stroke-width="2"/>
+<line x1="150" y1="250" x2="375" y2="330" stroke="#334155" stroke-width="2"/>
+<line x1="190" y1="250" x2="625" y2="330" stroke="#334155" stroke-width="2"/>
+<line x1="215" y1="250" x2="870" y2="330" stroke="#334155" stroke-width="2"/>
+<text x="500" y="468" font-size="16" text-anchor="middle" fill="#0f172a">Tres bloques cubren como mucho 3 por 3 = 9 pares: con 10 pendientes ya no hay remedio.</text>
+<text x="500" y="500" font-size="15" text-anchor="middle" fill="#475569">Segundo nivel: bloques que contienen el primer par pendiente, {0,3}. Las otras ramas se exploran igual.</text>
+<text x="500" y="530" font-size="15" text-anchor="middle" fill="#475569">Cada rama podada ahorra explorar todo el subárbol que colgaría de ella.</text>
+</svg>

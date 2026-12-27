@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Escalera de la recurrencia de Schönheim para v = 8, k = 4, t = 3</title>
+<desc>Tres peldaños: fuerza uno con cota 3, fuerza dos con cota 7 y fuerza tres con cota 14, cada uno obtenido del anterior multiplicando por v y dividiendo entre k con techo.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="22" text-anchor="middle" font-weight="bold" fill="#0f172a">L(8, 4, 3): se calcula desde abajo</text>
+<g stroke="#334155" stroke-width="2">
+<rect x="60" y="360" width="260" height="130" fill="#dbeafe"/>
+<rect x="380" y="260" width="260" height="230" fill="#bfdbfe"/>
+<rect x="700" y="160" width="260" height="330" fill="#93c5fd"/>
+</g>
+<g font-size="20" text-anchor="middle" font-weight="bold" fill="#0f172a">
+<text x="190" y="392">(6, 2, 1)</text><text x="510" y="292">(7, 3, 2)</text><text x="830" y="192">(8, 4, 3)</text>
+</g>
+<g font-size="52" text-anchor="middle" font-weight="bold" fill="#0f172a">
+<text x="190" y="455">3</text><text x="510" y="400">7</text><text x="830" y="350">14</text>
+</g>
+<g font-size="16" text-anchor="middle" fill="#0f172a">
+<text x="190" y="480">⌈6 / 2⌉</text>
+<text x="510" y="440">⌈7 · 3 / 3⌉</text>
+<text x="830" y="400">⌈8 · 7 / 4⌉</text>
+</g>
+<g stroke="#b91c1c" stroke-width="3" fill="none">
+<line x1="190" y1="355" x2="190" y2="300"/>
+<line x1="190" y1="300" x2="370" y2="300"/>
+<line x1="510" y1="255" x2="510" y2="200"/>
+<line x1="510" y1="200" x2="690" y2="200"/>
+</g>
+<polygon points="380,300 362,290 362,310" fill="#b91c1c"/>
+<polygon points="700,200 682,190 682,210" fill="#b91c1c"/>
+<text x="130" y="140" font-size="17" fill="#334155">Cada punto necesita 3 bloques</text>
+<text x="130" y="166" font-size="17" fill="#334155">de dos para ver a los otros 6</text>
+<text x="130" y="220" font-size="17" fill="#b91c1c">× v / k, redondeando hacia arriba</text>
+</svg>

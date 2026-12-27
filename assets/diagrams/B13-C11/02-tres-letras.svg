@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Las tres letras de C(v,k,t)</title>
+<desc>Tres tarjetas explican v como número de puntos, k como tamaño de bloque y t como tamaño del grupo que se quiere cubrir, con el ejemplo C(7,3,2) igual a 7 y su cota de conteo. Debajo, una escala muestra que subir t exige más bloques.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" font-weight="bold" text-anchor="middle" fill="#0f172a">C(v, k, t): cada letra responde una pregunta distinta</text>
+<rect x="50" y="80" width="270" height="200" rx="12" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+<text x="185" y="130" font-size="40" font-weight="bold" text-anchor="middle" fill="#1d4ed8">v</text>
+<text x="185" y="170" font-size="18" text-anchor="middle" fill="#0f172a">¿Cuántos puntos hay?</text>
+<text x="185" y="200" font-size="16" text-anchor="middle" fill="#334155">El universo completo</text>
+<text x="185" y="245" font-size="18" font-weight="bold" text-anchor="middle" fill="#0f172a">Ejemplo: v = 7</text>
+<rect x="365" y="80" width="270" height="200" rx="12" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="500" y="130" font-size="40" font-weight="bold" text-anchor="middle" fill="#15803d">k</text>
+<text x="500" y="170" font-size="16" text-anchor="middle" fill="#0f172a">¿Cuántos puntos tiene un bloque?</text>
+<text x="500" y="200" font-size="16" text-anchor="middle" fill="#334155">Lo que se puede elegir</text>
+<text x="500" y="245" font-size="18" font-weight="bold" text-anchor="middle" fill="#0f172a">Ejemplo: k = 3</text>
+<rect x="680" y="80" width="270" height="200" rx="12" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="815" y="130" font-size="40" font-weight="bold" text-anchor="middle" fill="#b45309">t</text>
+<text x="815" y="170" font-size="18" text-anchor="middle" fill="#0f172a">¿Qué grupos hay que cubrir?</text>
+<text x="815" y="200" font-size="16" text-anchor="middle" fill="#334155">Lo que se exige</text>
+<text x="815" y="245" font-size="18" font-weight="bold" text-anchor="middle" fill="#0f172a">Ejemplo: t = 2</text>
+<text x="500" y="335" font-size="20" font-weight="bold" text-anchor="middle" fill="#0f172a">C(7, 3, 2) = 7 bloques, y la cuenta lo confirma: 21 pares / 3 por bloque = 7</text>
+<text x="500" y="375" font-size="18" text-anchor="middle" fill="#334155">Orden de lectura: primero el universo, después la herramienta y por último la exigencia.</text>
+<rect x="50" y="410" width="900" height="120" rx="12" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="500" y="442" font-size="18" font-weight="bold" text-anchor="middle" fill="#0f172a">Con v = 7 y k = 4, subir la exigencia t encarece la cobertura</text>
+<text x="170" y="490" font-size="18" text-anchor="middle" fill="#0f172a">t = 1: 2 bloques</text>
+<text x="500" y="490" font-size="18" text-anchor="middle" fill="#0f172a">t = 2: 5 bloques</text>
+<text x="830" y="490" font-size="18" text-anchor="middle" fill="#0f172a">t = 3: 12 bloques</text>
+<line x1="270" y1="485" x2="390" y2="485" stroke="#64748b" stroke-width="3"/>
+<line x1="610" y1="485" x2="720" y2="485" stroke="#64748b" stroke-width="3"/>
+</svg>

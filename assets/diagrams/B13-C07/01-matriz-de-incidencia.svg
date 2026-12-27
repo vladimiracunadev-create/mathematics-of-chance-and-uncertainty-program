@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Matriz de incidencia del plano de Fano</title>
+<desc>Matriz de siete filas, una por punto, y siete columnas, una por bloque, con unos donde el punto pertenece al bloque; todas las sumas valen 3.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="34" font-size="22" text-anchor="middle" font-weight="bold" fill="#0f172a">Incidencia: una fila por punto, una columna por bloque</text>
+<g stroke="#334155" stroke-width="1.2">
+<rect x="250" y="140" width="50" height="50" fill="#60a5fa"/><rect x="450" y="140" width="50" height="50" fill="#60a5fa"/><rect x="550" y="140" width="50" height="50" fill="#60a5fa"/>
+<rect x="250" y="190" width="50" height="50" fill="#60a5fa"/><rect x="300" y="190" width="50" height="50" fill="#60a5fa"/><rect x="500" y="190" width="50" height="50" fill="#60a5fa"/>
+<rect x="300" y="240" width="50" height="50" fill="#60a5fa"/><rect x="350" y="240" width="50" height="50" fill="#60a5fa"/><rect x="550" y="240" width="50" height="50" fill="#60a5fa"/>
+<rect x="250" y="290" width="50" height="50" fill="#60a5fa"/><rect x="350" y="290" width="50" height="50" fill="#60a5fa"/><rect x="400" y="290" width="50" height="50" fill="#60a5fa"/>
+<rect x="300" y="340" width="50" height="50" fill="#60a5fa"/><rect x="400" y="340" width="50" height="50" fill="#60a5fa"/><rect x="450" y="340" width="50" height="50" fill="#60a5fa"/>
+<rect x="350" y="390" width="50" height="50" fill="#60a5fa"/><rect x="450" y="390" width="50" height="50" fill="#60a5fa"/><rect x="500" y="390" width="50" height="50" fill="#60a5fa"/>
+<rect x="400" y="440" width="50" height="50" fill="#60a5fa"/><rect x="500" y="440" width="50" height="50" fill="#60a5fa"/><rect x="550" y="440" width="50" height="50" fill="#60a5fa"/>
+</g>
+<g stroke="#94a3b8" stroke-width="1">
+<line x1="250" y1="140" x2="600" y2="140"/><line x1="250" y1="190" x2="600" y2="190"/><line x1="250" y1="240" x2="600" y2="240"/><line x1="250" y1="290" x2="600" y2="290"/>
+<line x1="250" y1="340" x2="600" y2="340"/><line x1="250" y1="390" x2="600" y2="390"/><line x1="250" y1="440" x2="600" y2="440"/><line x1="250" y1="490" x2="600" y2="490"/>
+<line x1="250" y1="140" x2="250" y2="490"/><line x1="300" y1="140" x2="300" y2="490"/><line x1="350" y1="140" x2="350" y2="490"/><line x1="400" y1="140" x2="400" y2="490"/>
+<line x1="450" y1="140" x2="450" y2="490"/><line x1="500" y1="140" x2="500" y2="490"/><line x1="550" y1="140" x2="550" y2="490"/><line x1="600" y1="140" x2="600" y2="490"/>
+</g>
+<g font-size="17" text-anchor="middle" font-weight="bold" fill="#0f172a">
+<text x="275" y="128">B1</text><text x="325" y="128">B2</text><text x="375" y="128">B3</text><text x="425" y="128">B4</text><text x="475" y="128">B5</text><text x="525" y="128">B6</text><text x="575" y="128">B7</text>
+</g>
+<g font-size="17" text-anchor="end" font-weight="bold" fill="#0f172a">
+<text x="238" y="172">punto 0</text><text x="238" y="222">punto 1</text><text x="238" y="272">punto 2</text><text x="238" y="322">punto 3</text>
+<text x="238" y="372">punto 4</text><text x="238" y="422">punto 5</text><text x="238" y="472">punto 6</text>
+</g>
+<g font-size="18" text-anchor="middle" font-weight="bold" fill="#b91c1c">
+<text x="630" y="172">3</text><text x="630" y="222">3</text><text x="630" y="272">3</text><text x="630" y="322">3</text><text x="630" y="372">3</text><text x="630" y="422">3</text><text x="630" y="472">3</text>
+</g>
+<g font-size="18" text-anchor="middle" font-weight="bold" fill="#166534">
+<text x="275" y="518">3</text><text x="325" y="518">3</text><text x="375" y="518">3</text><text x="425" y="518">3</text><text x="475" y="518">3</text><text x="525" y="518">3</text><text x="575" y="518">3</text>
+</g>
+<g font-size="17" fill="#0f172a">
+<text x="670" y="190">Suma por fila: grado</text>
+<text x="670" y="216" fill="#b91c1c">r = 3 en cada punto</text>
+<text x="670" y="270">Suma por columna: tamaño</text>
+<text x="670" y="296" fill="#166534">k = 3 en cada bloque</text>
+<text x="670" y="350">Unos en total, de dos maneras:</text>
+<text x="670" y="376">7 · 3 = 7 · 3 = 21</text>
+</g>
+</svg>

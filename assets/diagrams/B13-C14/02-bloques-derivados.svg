@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Bloques derivados al quitar un punto</title>
+<desc>Al quitar el punto 6 de los bloques que lo contienen, cada bloque de cuatro puntos se convierte en una terna sobre los puntos 0 a 5, y cada terna del universo que contiene al 6 se convierte en una pareja. Los bloques derivados forman una cobertura de parejas de seis puntos con ternas.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" font-weight="bold" text-anchor="middle" fill="#0f172a">Quitar un punto baja en uno el tamaño y la fuerza</text>
+<text x="230" y="95" font-size="19" font-weight="bold" text-anchor="middle" fill="#1d4ed8">Antes: universo de 7 puntos</text>
+<text x="770" y="95" font-size="19" font-weight="bold" text-anchor="middle" fill="#15803d">Después: universo de 6 puntos</text>
+<rect x="60" y="120" width="340" height="60" rx="10" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+<text x="230" y="157" font-size="19" text-anchor="middle" fill="#0f172a">Bloque B = {0, 2, 3, 6}</text>
+<rect x="600" y="120" width="340" height="60" rx="10" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="770" y="157" font-size="19" text-anchor="middle" fill="#0f172a">Bloque derivado = {0, 2, 3}</text>
+<line x1="400" y1="150" x2="590" y2="150" stroke="#475569" stroke-width="3"/>
+<polygon points="590,142 604,150 590,158" fill="#475569"/>
+<text x="495" y="136" font-size="16" text-anchor="middle" fill="#0f172a">quitar el 6</text>
+<rect x="60" y="230" width="340" height="60" rx="10" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+<text x="230" y="267" font-size="19" text-anchor="middle" fill="#0f172a">Terna T = {1, 4, 6} a cubrir</text>
+<rect x="600" y="230" width="340" height="60" rx="10" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="770" y="267" font-size="19" text-anchor="middle" fill="#0f172a">Pareja {1, 4} a cubrir</text>
+<line x1="400" y1="260" x2="590" y2="260" stroke="#475569" stroke-width="3"/>
+<polygon points="590,252 604,260 590,268" fill="#475569"/>
+<text x="495" y="246" font-size="16" text-anchor="middle" fill="#0f172a">quitar el 6</text>
+<text x="500" y="350" font-size="18" text-anchor="middle" fill="#0f172a">Si T está dentro de B, entonces la pareja está dentro del bloque derivado.</text>
+<text x="500" y="380" font-size="18" text-anchor="middle" fill="#0f172a">Si cada terna con el 6 está en algún bloque, cada pareja de los seis puntos está en algún derivado.</text>
+<rect x="150" y="420" width="700" height="100" rx="12" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="500" y="456" font-size="19" font-weight="bold" text-anchor="middle" fill="#0f172a">Consecuencia sobre el grado del punto 6</text>
+<text x="500" y="486" font-size="17" text-anchor="middle" fill="#334155">Los derivados cubren parejas de 6 puntos con ternas, así que son al menos C(6,3,2) = 6.</text>
+<text x="500" y="508" font-size="17" text-anchor="middle" fill="#334155">El punto 6 está, por tanto, en al menos 6 bloques.</text>
+</svg>

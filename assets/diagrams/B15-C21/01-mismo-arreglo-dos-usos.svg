@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>El mismo arreglo de nueve filas en un experimento y en una prueba de software</title>
+<desc>Un arreglo de nueve filas con tres factores se usa de dos maneras: en el experimento cada fila produce una medida con ruido y se estiman efectos medios por nivel; en la prueba cada fila produce aprobado o fallo y se busca la causa del fallo.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Una misma tabla, dos preguntas distintas</text>
+<rect x="40" y="90" width="230" height="360" rx="8" fill="#fef3c7" stroke="#334155" stroke-width="1.5"/>
+<text x="155" y="120" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Arreglo de 9 filas</text>
+<text x="60" y="152" font-size="14" fill="#0f172a">1:  0 0 0</text>
+<text x="60" y="182" font-size="14" fill="#0f172a">2:  0 1 1</text>
+<text x="60" y="212" font-size="14" fill="#0f172a">3:  0 2 2</text>
+<text x="60" y="242" font-size="14" fill="#0f172a">4:  1 0 1</text>
+<text x="60" y="272" font-size="14" fill="#0f172a">5:  1 1 2</text>
+<text x="60" y="302" font-size="14" fill="#0f172a">6:  1 2 0</text>
+<text x="60" y="332" font-size="14" fill="#0f172a">7:  2 0 2</text>
+<text x="60" y="362" font-size="14" fill="#0f172a">8:  2 1 0</text>
+<text x="60" y="392" font-size="14" fill="#0f172a">9:  2 2 1</text>
+<text x="155" y="430" font-size="13" text-anchor="middle" fill="#334155">tres factores, niveles 0, 1 y 2</text>
+<line x1="270" y1="270" x2="340" y2="190" stroke="#475569" stroke-width="2"/>
+<line x1="270" y1="270" x2="340" y2="350" stroke="#475569" stroke-width="2"/>
+<rect x="340" y="110" width="620" height="170" rx="10" fill="#dbeafe" stroke="#334155" stroke-width="1.5"/>
+<text x="650" y="142" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Experimento</text>
+<text x="650" y="174" font-size="15" text-anchor="middle" fill="#0f172a">Cada fila da una medida con ruido</text>
+<text x="650" y="200" font-size="15" text-anchor="middle" fill="#0f172a">Se estiman efectos medios por nivel</text>
+<text x="650" y="226" font-size="15" text-anchor="middle" fill="#0f172a">Se repite para reducir la incertidumbre</text>
+<text x="650" y="256" font-size="14" text-anchor="middle" fill="#334155">Resultado: una estimación con margen de error</text>
+<rect x="340" y="300" width="620" height="170" rx="10" fill="#dcfce7" stroke="#334155" stroke-width="1.5"/>
+<text x="650" y="332" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Prueba de software</text>
+<text x="650" y="364" font-size="15" text-anchor="middle" fill="#0f172a">Cada fila da aprobado o fallo</text>
+<text x="650" y="390" font-size="15" text-anchor="middle" fill="#0f172a">Se buscan filas que fallan</text>
+<text x="650" y="416" font-size="15" text-anchor="middle" fill="#0f172a">Se repite solo si el fallo es inestable</text>
+<text x="650" y="446" font-size="14" text-anchor="middle" fill="#334155">Resultado: una causa sospechosa, no una estimación</text>
+<text x="500" y="520" font-size="15" text-anchor="middle" fill="#334155">La estructura matemática es compartida; el objetivo y la lectura de los datos no.</text>
+</svg>

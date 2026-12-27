@@ -4,7 +4,7 @@
 
 ![Portada del programa: bloques, clases previstas, clases desarrolladas y laboratorios](assets/diagramas/portada.svg)
 
-## **108 bloques · 2.743 clases previstas · 254 ya escritas**
+## **108 bloques · 2.743 clases previstas · 358 ya escritas**
 
 **Programa de Aprendizaje e Investigación en Matemática del Azar, la Incertidumbre y la Computación Inteligente.**
 Combinatoria, probabilidad, estadística, simulación, optimización, historia, regulación, inteligencia artificial, computación cuántica, seguridad y patrimonio — con las loterías, los casinos, la hípica y los deportes como **objetos de estudio**, no de apuesta.
@@ -16,7 +16,7 @@ Combinatoria, probabilidad, estadística, simulación, optimización, historia, 
 [![Versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=for-the-badge)](CHANGELOG.md)
 [![Bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=for-the-badge)](curriculum/README.md)
 [![Clases previstas](https://img.shields.io/badge/clases%20previstas-2.743-1f6feb?style=for-the-badge)](curriculum/README.md)
-[![Desarrolladas](https://img.shields.io/badge/desarrolladas-254-2e8b57?style=for-the-badge)](docs/status.md)
+[![Desarrolladas](https://img.shields.io/badge/desarrolladas-358-2e8b57?style=for-the-badge)](docs/status.md)
 [![Laboratorios](https://img.shields.io/badge/laboratorios-20-e67e22?style=for-the-badge)](laboratories/README.md)
 [![Idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=for-the-badge)](README.md)
 [![Código](https://img.shields.io/badge/código-MIT-3fb950?style=for-the-badge)](LICENSE)
@@ -52,7 +52,7 @@ Combinatoria, probabilidad, estadística, simulación, optimización, historia, 
 > **Esto es un programa de aprendizaje e investigación.** No permite apostar, no predice sorteos genuinamente aleatorios, no es asesoría financiera ni jurídica y no se conecta a operadores, bancos ni exchanges. Lee el [aviso](DISCLAIMER.md).
 
 > [!NOTE]
-> **Estado honesto:** el temario está completo (108 bloques, 2.743 clases previstas), pero **solo 254 clases están desarrolladas** (los bloques B01 a B11) y ninguna está aún revisada por una persona experta. Cada ficha muestra su estado. Véase el [estado del programa](docs/status.md).
+> **Estado honesto:** el temario está completo (108 bloques, 2.743 clases previstas), pero **solo 358 clases están desarrolladas** (los bloques B01 a B15) y ninguna está aún revisada por una persona experta. Cada ficha muestra su estado. Véase el [estado del programa](docs/status.md).
 
 ## 👋 ¿Primera vez aquí?
 
@@ -81,7 +81,7 @@ Hay **tres niveles** y una sola palabra para la unidad de estudio: **clase**.
 | 📄 **Clase** | Un documento de estudio con un objetivo propio (p. ej. B01-C03 Decimales) | **2.743 previstas** |
 
 - Cada clase **prevista** es hoy una *ficha*: título, lugar en la ruta y prerrequisitos. La clase solo se escribe completa (≥ 5.000 palabras, 3 diagramas, 5 ejercicios resueltos, fuentes) cuando se **desarrolla**.
-- Hoy hay **254 clases desarrolladas** (los bloques B01 a B11) y **2.489 fichas** pendientes. Ninguna está aún revisada por una persona.
+- Hoy hay **358 clases desarrolladas** (los bloques B01 a B15) y **2.385 fichas** pendientes. Ninguna está aún revisada por una persona.
 - **No es lo mismo** «2.743 clases previstas» que «2.743 clases escritas». Antes algunos documentos las llamaban «unidades»: es lo mismo que una clase prevista.
 - Cada bloque tiene un **número distinto de clases**, según su tema: va de 14 (B100) a 43 (B104). Ejemplos: B01 Aritmética, 20; B03 Funciones y cálculo, 28; B13 Cobertura combinatoria, 30; B16 Probabilidad clásica, 28; B41 Loterías: diseño, 26; B104 Inversiones, 43. Lista completa: [Clases por bloque](docs/CLASES-POR-BLOQUE.md).
 
@@ -89,7 +89,7 @@ Hay **tres niveles** y una sola palabra para la unidad de estudio: **clase**.
 flowchart TD
     P["📦 Programa<br/>1"] --> B["🗂️ Bloques<br/>108"]
     B --> C["📄 Clases previstas<br/>2.743"]
-    C --> D["✅ Desarrolladas<br/>254"]
+    C --> D["✅ Desarrolladas<br/>358"]
     D --> R["🔎 Revisadas por una persona<br/>0"]
 ```
 
@@ -117,10 +117,10 @@ Entra a cualquier bloque con un clic. Dentro de cada uno encontrarás las barras
 | [B09](curriculum/B09/README.md) | [Recurrencias](curriculum/B09/README.md) | 20 | ✅ 20 de 20 | 📘 guía de estudio + [autoevaluación](curriculum/B09/AUTOEVALUACION.md) |
 | [B10](curriculum/B10/README.md) | [Complejidad discreta](curriculum/B10/README.md) | 25 | ✅ 25 de 25 | 📘 guía de estudio + [autoevaluación](curriculum/B10/AUTOEVALUACION.md) |
 | [B11](curriculum/B11/README.md) | [Conteo básico](curriculum/B11/README.md) | 23 | ✅ 23 de 23 | 📘 guía de estudio + [autoevaluación](curriculum/B11/AUTOEVALUACION.md) |
-| [B12](curriculum/B12/README.md) | [Conteo avanzado](curriculum/B12/README.md) | 24 | ⬜ pendiente | 📘 guía de estudio + [autoevaluación](curriculum/B12/AUTOEVALUACION.md) |
-| [B13](curriculum/B13/README.md) | [Cobertura combinatoria](curriculum/B13/README.md) | 30 | ⬜ pendiente | 📘 guía de estudio + [autoevaluación](curriculum/B13/AUTOEVALUACION.md) |
-| [B14](curriculum/B14/README.md) | [Condensación combinatoria](curriculum/B14/README.md) | 26 | ⬜ pendiente | 📘 guía de estudio + [autoevaluación](curriculum/B14/AUTOEVALUACION.md) |
-| [B15](curriculum/B15/README.md) | [Pruebas combinatorias](curriculum/B15/README.md) | 24 | ⬜ pendiente | 📘 guía de estudio + [autoevaluación](curriculum/B15/AUTOEVALUACION.md) |
+| [B12](curriculum/B12/README.md) | [Conteo avanzado](curriculum/B12/README.md) | 24 | ✅ 24 de 24 | 📘 guía de estudio + [autoevaluación](curriculum/B12/AUTOEVALUACION.md) |
+| [B13](curriculum/B13/README.md) | [Cobertura combinatoria](curriculum/B13/README.md) | 30 | ✅ 30 de 30 | 📘 guía de estudio + [autoevaluación](curriculum/B13/AUTOEVALUACION.md) |
+| [B14](curriculum/B14/README.md) | [Condensación combinatoria](curriculum/B14/README.md) | 26 | ✅ 26 de 26 | 📘 guía de estudio + [autoevaluación](curriculum/B14/AUTOEVALUACION.md) |
+| [B15](curriculum/B15/README.md) | [Pruebas combinatorias](curriculum/B15/README.md) | 24 | ✅ 24 de 24 | 📘 guía de estudio + [autoevaluación](curriculum/B15/AUTOEVALUACION.md) |
 | [B16](curriculum/B16/README.md) | [Probabilidad clásica](curriculum/B16/README.md) | 28 | ⬜ pendiente | 📘 guía de estudio + [autoevaluación](curriculum/B16/AUTOEVALUACION.md) |
 | [B17](curriculum/B17/README.md) | [Probabilidad condicional](curriculum/B17/README.md) | 24 | ⬜ pendiente | 📘 guía de estudio + [autoevaluación](curriculum/B17/AUTOEVALUACION.md) |
 | [B18](curriculum/B18/README.md) | [Variables aleatorias](curriculum/B18/README.md) | 27 | ⬜ pendiente | 📘 guía de estudio + [autoevaluación](curriculum/B18/AUTOEVALUACION.md) |

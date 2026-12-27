@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Tres propiedades de una ordenación con ejemplos de salida correcta e incorrecta</title>
+<desc>Para la entrada 3, 1, 3, 2 se muestra una salida correcta 3, 3, 2, 1 y tres salidas incorrectas que violan respectivamente longitud, permutación y orden.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Una propiedad no conoce la respuesta, pero detecta salidas malas</text>
+<text x="500" y="90" font-size="18" text-anchor="middle" fill="#0f172a">Entrada: [3, 1, 3, 2], orden descendente</text>
+<rect x="60" y="120" width="880" height="70" rx="8" fill="#dcfce7" stroke="#334155" stroke-width="1.5"/>
+<text x="90" y="162" font-size="17" fill="#0f172a">Salida [3, 3, 2, 1]</text>
+<text x="450" y="162" font-size="17" fill="#166534" font-weight="bold">cumple las tres propiedades</text>
+<rect x="60" y="210" width="880" height="70" rx="8" fill="#fee2e2" stroke="#334155" stroke-width="1.5"/>
+<text x="90" y="252" font-size="17" fill="#0f172a">Salida [3, 2, 1]</text>
+<text x="450" y="252" font-size="17" fill="#991b1b" font-weight="bold">viola longitud: 3 en lugar de 4</text>
+<rect x="60" y="300" width="880" height="70" rx="8" fill="#fee2e2" stroke="#334155" stroke-width="1.5"/>
+<text x="90" y="342" font-size="17" fill="#0f172a">Salida [3, 3, 2, 0]</text>
+<text x="450" y="342" font-size="17" fill="#991b1b" font-weight="bold">viola permutación: aparece un 0</text>
+<rect x="60" y="390" width="880" height="70" rx="8" fill="#fee2e2" stroke="#334155" stroke-width="1.5"/>
+<text x="90" y="432" font-size="17" fill="#0f172a">Salida [3, 1, 2, 3]</text>
+<text x="450" y="432" font-size="17" fill="#991b1b" font-weight="bold">viola orden: 1 va antes que 2</text>
+<text x="500" y="505" font-size="15" text-anchor="middle" fill="#334155">Las tres propiedades juntas determinan la salida correcta de forma única para este caso.</text>
+</svg>

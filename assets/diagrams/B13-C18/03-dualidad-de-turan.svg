@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Coincidencia de los números de cobertura y de Turán</title>
+<desc>Tabla con cuatro filas. Para cada terna v, k, t se da el número de cobertura C de v, k, t y el número de Turán T de v, v menos t, v menos k, calculados por búsqueda exhaustiva. Coinciden en las cuatro filas: 4 y 4, 6 y 6, 6 y 6, y 3 y 3.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" font-weight="bold" text-anchor="middle" fill="#0f172a">Cubrir parejas equivale a evitar conjuntos sin arista</text>
+<rect x="60" y="80" width="880" height="56" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="180" y="116" font-size="18" font-weight="bold" text-anchor="middle" fill="#0f172a">(v, k, t)</text>
+<text x="400" y="116" font-size="18" font-weight="bold" text-anchor="middle" fill="#0f172a">C(v, k, t)</text>
+<text x="640" y="116" font-size="18" font-weight="bold" text-anchor="middle" fill="#0f172a">T(v, v−t, v−k)</text>
+<text x="860" y="116" font-size="18" font-weight="bold" text-anchor="middle" fill="#0f172a">¿Iguales?</text>
+<rect x="60" y="136" width="880" height="56" fill="#ffffff" stroke="#94a3b8" stroke-width="1"/>
+<text x="180" y="172" font-size="18" text-anchor="middle" fill="#0f172a">(5, 3, 2)</text>
+<text x="400" y="172" font-size="18" text-anchor="middle" fill="#0f172a">4</text>
+<text x="640" y="172" font-size="18" text-anchor="middle" fill="#0f172a">T(5, 3, 2) = 4</text>
+<text x="860" y="172" font-size="18" text-anchor="middle" fill="#15803d">sí</text>
+<rect x="60" y="192" width="880" height="56" fill="#ffffff" stroke="#94a3b8" stroke-width="1"/>
+<text x="180" y="228" font-size="18" text-anchor="middle" fill="#0f172a">(6, 3, 2)</text>
+<text x="400" y="228" font-size="18" text-anchor="middle" fill="#0f172a">6</text>
+<text x="640" y="228" font-size="18" text-anchor="middle" fill="#0f172a">T(6, 4, 3) = 6</text>
+<text x="860" y="228" font-size="18" text-anchor="middle" fill="#15803d">sí</text>
+<rect x="60" y="248" width="880" height="56" fill="#ffffff" stroke="#94a3b8" stroke-width="1"/>
+<text x="180" y="284" font-size="18" text-anchor="middle" fill="#0f172a">(6, 4, 3)</text>
+<text x="400" y="284" font-size="18" text-anchor="middle" fill="#0f172a">6</text>
+<text x="640" y="284" font-size="18" text-anchor="middle" fill="#0f172a">T(6, 3, 2) = 6</text>
+<text x="860" y="284" font-size="18" text-anchor="middle" fill="#15803d">sí</text>
+<rect x="60" y="304" width="880" height="56" fill="#ffffff" stroke="#94a3b8" stroke-width="1"/>
+<text x="180" y="340" font-size="18" text-anchor="middle" fill="#0f172a">(6, 4, 2)</text>
+<text x="400" y="340" font-size="18" text-anchor="middle" fill="#0f172a">3</text>
+<text x="640" y="340" font-size="18" text-anchor="middle" fill="#0f172a">T(6, 4, 2) = 3</text>
+<text x="860" y="340" font-size="18" text-anchor="middle" fill="#15803d">sí</text>
+<rect x="60" y="390" width="880" height="110" rx="12" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+<text x="500" y="426" font-size="18" text-anchor="middle" fill="#0f172a">Un bloque B cubre al conjunto S exactamente cuando el complemento de B</text>
+<text x="500" y="454" font-size="18" text-anchor="middle" fill="#0f172a">está contenido en el complemento de S. Complementar traduce una</text>
+<text x="500" y="482" font-size="18" text-anchor="middle" fill="#0f172a">cobertura en un problema de Turán con los mismos bloques.</text>
+<text x="500" y="535" font-size="17" text-anchor="middle" fill="#334155">Valores calculados por búsqueda exhaustiva en el laboratorio de esta clase.</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Qué puede hacer un sistema con una entrada inválida</title>
+<desc>Una entrada inválida llega al sistema y puede ser rechazada con un mensaje claro, ser normalizada de forma documentada, o producir un defecto como aceptarla o fallar sin control.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Tres destinos de una entrada inválida</text>
+<rect x="60" y="230" width="220" height="80" rx="10" fill="#fef3c7" stroke="#334155" stroke-width="1.5"/>
+<text x="170" y="266" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Entrada</text>
+<text x="170" y="290" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">inválida</text>
+<line x1="280" y1="270" x2="400" y2="130" stroke="#475569" stroke-width="2"/>
+<line x1="280" y1="270" x2="400" y2="270" stroke="#475569" stroke-width="2"/>
+<line x1="280" y1="270" x2="400" y2="410" stroke="#475569" stroke-width="2"/>
+<rect x="400" y="90" width="330" height="80" rx="10" fill="#dcfce7" stroke="#334155" stroke-width="1.5"/>
+<text x="565" y="124" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Rechazo claro</text>
+<text x="565" y="150" font-size="15" text-anchor="middle" fill="#0f172a">mensaje y estado sin cambios</text>
+<rect x="400" y="230" width="330" height="80" rx="10" fill="#dcfce7" stroke="#334155" stroke-width="1.5"/>
+<text x="565" y="264" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Normalización documentada</text>
+<text x="565" y="290" font-size="15" text-anchor="middle" fill="#0f172a">por ejemplo, quitar espacios</text>
+<rect x="400" y="370" width="330" height="80" rx="10" fill="#fee2e2" stroke="#334155" stroke-width="1.5"/>
+<text x="565" y="404" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Defecto</text>
+<text x="565" y="430" font-size="15" text-anchor="middle" fill="#0f172a">se acepta o se cae sin control</text>
+<text x="860" y="130" font-size="15" text-anchor="middle" fill="#166534">Pasa la prueba</text>
+<text x="860" y="270" font-size="15" text-anchor="middle" fill="#166534">Pasa si está especificado</text>
+<text x="860" y="410" font-size="15" text-anchor="middle" fill="#991b1b">La prueba falla</text>
+<text x="500" y="510" font-size="15" text-anchor="middle" fill="#334155">El oráculo de un caso negativo es la conducta pactada, no un valor numérico.</text>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Resultado de las pruebas de mutación</title>
+<desc>Sobre el diseño de 726 bloques, quitar un bloque rompe la cobertura en 88 de 100 casos y cambiar un número la rompe en 90 de 100; el resto son mutaciones absorbidas por la redundancia.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Pruebas de mutación sobre el diseño de 726 bloques</text>
+<text x="100" y="130" font-size="18" fill="#0f172a" font-weight="bold">Quitar un bloque (100 casos)</text>
+<rect x="100" y="150" width="704" height="50" fill="#fca5a5" stroke="#991b1b" stroke-width="2"/>
+<rect x="804" y="150" width="96" height="50" fill="#e2e8f0" stroke="#475569" stroke-width="2"/>
+<text x="452" y="182" font-size="18" text-anchor="middle" fill="#0f172a">88 rompen la cobertura</text>
+<text x="852" y="182" font-size="18" text-anchor="middle" fill="#0f172a">12</text>
+<text x="100" y="270" font-size="18" fill="#0f172a" font-weight="bold">Cambiar un número de un bloque (100 casos)</text>
+<rect x="100" y="290" width="720" height="50" fill="#fca5a5" stroke="#991b1b" stroke-width="2"/>
+<rect x="820" y="290" width="80" height="50" fill="#e2e8f0" stroke="#475569" stroke-width="2"/>
+<text x="460" y="322" font-size="18" text-anchor="middle" fill="#0f172a">90 rompen la cobertura</text>
+<text x="860" y="322" font-size="18" text-anchor="middle" fill="#0f172a">10</text>
+<rect x="100" y="390" width="22" height="22" fill="#fca5a5" stroke="#991b1b" stroke-width="2"/>
+<text x="135" y="408" font-size="16" fill="#0f172a">Defecto detectado: el verificador informa de grupos sin cubrir</text>
+<rect x="100" y="430" width="22" height="22" fill="#e2e8f0" stroke="#475569" stroke-width="2"/>
+<text x="135" y="448" font-size="16" fill="#0f172a">Mutación absorbida: otros bloques cubrían esos grupos</text>
+<text x="500" y="510" font-size="16" text-anchor="middle" fill="#475569">Máximo de grupos perdidos al quitar un bloque: 5</text>
+</svg>

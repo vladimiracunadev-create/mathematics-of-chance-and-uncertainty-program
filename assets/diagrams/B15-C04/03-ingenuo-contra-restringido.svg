@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Generar sin restricciones y descartar, frente a generar respetándolas</title>
+<desc>Dos barras de filas. El camino ingenuo produce 12 filas, de las que 8 son inválidas y 4 válidas, y al descartarlas faltan 23 de las 46 parejas cubribles. El camino con restricciones produce 13 filas, todas válidas, sin parejas faltantes.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Descartar filas inválidas deja huecos</text>
+<text x="500" y="115" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Ingenuo: generar sin reglas y tirar lo inválido</text>
+<rect x="200" y="135" width="120" height="60" fill="#86efac" stroke="#334155" stroke-width="2"/>
+<rect x="320" y="135" width="240" height="60" fill="#fca5a5" stroke="#334155" stroke-width="2"/>
+<text x="260" y="172" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">4 válidas</text>
+<text x="440" y="172" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">8 inválidas</text>
+<text x="590" y="172" font-size="18" fill="#0f172a">12 filas</text>
+<text x="500" y="250" font-size="16" text-anchor="middle" fill="#0f172a">Al descartar las 8 inválidas faltan 23 de las 46 parejas cubribles.</text>
+<text x="500" y="325" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Con restricciones: elegir solo entre filas válidas</text>
+<rect x="200" y="345" width="390" height="60" fill="#86efac" stroke="#334155" stroke-width="2"/>
+<text x="395" y="382" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">13 válidas</text>
+<text x="620" y="382" font-size="18" fill="#0f172a">13 filas</text>
+<text x="500" y="460" font-size="16" text-anchor="middle" fill="#0f172a">Las 46 parejas cubribles quedan cubiertas con filas que sí se pueden ejecutar.</text>
+<text x="500" y="505" font-size="16" text-anchor="middle" fill="#475569">Escala: 30 píxeles por fila en ambas barras.</text>
+</svg>

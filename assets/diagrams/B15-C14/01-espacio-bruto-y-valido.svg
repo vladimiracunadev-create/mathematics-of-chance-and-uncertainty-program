@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Espacio bruto y espacio válido de un modelo con restricciones</title>
+<desc>De 288 configuraciones solo 80 cumplen las cuatro restricciones; de 101 pares de valores, 89 pueden aparecer y 12 son imposibles.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Las restricciones recortan el espacio de pruebas</text>
+<text x="60" y="100" font-size="18" fill="#0f172a" font-weight="bold">Configuraciones</text>
+<rect x="60" y="115" width="167" height="56" fill="#bbf7d0" stroke="#166534" stroke-width="1.5"/>
+<rect x="227" y="115" width="433" height="56" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/>
+<text x="143" y="150" font-size="17" text-anchor="middle" fill="#0f172a">80 válidas</text>
+<text x="443" y="150" font-size="17" text-anchor="middle" fill="#0f172a">208 inválidas</text>
+<text x="675" y="150" font-size="17" fill="#0f172a">288 en total</text>
+<text x="60" y="235" font-size="18" fill="#0f172a" font-weight="bold">Pares de valores de dos factores</text>
+<rect x="60" y="250" width="529" height="56" fill="#bbf7d0" stroke="#166534" stroke-width="1.5"/>
+<rect x="589" y="250" width="71" height="56" fill="#fecaca" stroke="#991b1b" stroke-width="1.5"/>
+<text x="324" y="285" font-size="17" text-anchor="middle" fill="#0f172a">89 factibles</text>
+<text x="624" y="285" font-size="17" text-anchor="middle" fill="#0f172a">12</text>
+<text x="675" y="285" font-size="17" fill="#0f172a">101 en total</text>
+<text x="60" y="375" font-size="17" fill="#0f172a">208 de 288 configuraciones, el 72,2 %, violan alguna restricción.</text>
+<text x="60" y="410" font-size="17" fill="#0f172a">12 de 101 pares no pueden aparecer en ningún caso válido: son imposibles.</text>
+<text x="60" y="445" font-size="17" fill="#0f172a">La cobertura se mide sobre los 89 pares factibles, no sobre los 101.</text>
+<text x="60" y="480" font-size="17" fill="#0f172a">Exigir los 12 imposibles haría la cobertura inalcanzable por construcción.</text>
+</svg>

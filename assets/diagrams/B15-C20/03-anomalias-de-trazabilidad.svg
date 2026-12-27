@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cuatro tipos de anomalía en una matriz de trazabilidad</title>
+<desc>Requisito sin prueba (3 casos: R09, R11, R12), prueba huérfana (2 casos: T11 y T12), enlace roto (1 caso: T11 a R99) y requisito con varias pruebas (3 casos: R03, R05, R10), con qué hacer en cada caso.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Qué buscar al revisar la matriz</text>
+<rect x="40" y="80" width="430" height="190" rx="10" fill="#fee2e2" stroke="#334155" stroke-width="1.5"/>
+<text x="60" y="114" font-size="18" fill="#991b1b" font-weight="bold">Requisito sin prueba: 3</text>
+<text x="60" y="146" font-size="15" fill="#0f172a">R09, R11 y R12.</text>
+<text x="60" y="176" font-size="15" fill="#0f172a">Decidir: escribir la prueba o</text>
+<text x="60" y="198" font-size="15" fill="#0f172a">registrar por qué no se prueba</text>
+<text x="60" y="220" font-size="15" fill="#0f172a">y quién acepta ese riesgo.</text>
+<rect x="530" y="80" width="430" height="190" rx="10" fill="#fef3c7" stroke="#334155" stroke-width="1.5"/>
+<text x="550" y="114" font-size="18" fill="#92400e" font-weight="bold">Prueba huérfana: 2</text>
+<text x="550" y="146" font-size="15" fill="#0f172a">T11 y T12.</text>
+<text x="550" y="176" font-size="15" fill="#0f172a">Decidir: enlazarla a un requisito</text>
+<text x="550" y="198" font-size="15" fill="#0f172a">real, o retirarla si ya no</text>
+<text x="550" y="220" font-size="15" fill="#0f172a">protege nada.</text>
+<rect x="40" y="300" width="430" height="190" rx="10" fill="#fef3c7" stroke="#334155" stroke-width="1.5"/>
+<text x="60" y="334" font-size="18" fill="#92400e" font-weight="bold">Enlace roto: 1</text>
+<text x="60" y="366" font-size="15" fill="#0f172a">T11 apunta a R99, que no existe.</text>
+<text x="60" y="396" font-size="15" fill="#0f172a">Suele indicar un requisito</text>
+<text x="60" y="418" font-size="15" fill="#0f172a">renombrado o retirado sin</text>
+<text x="60" y="440" font-size="15" fill="#0f172a">actualizar las pruebas.</text>
+<rect x="530" y="300" width="430" height="190" rx="10" fill="#dcfce7" stroke="#334155" stroke-width="1.5"/>
+<text x="550" y="334" font-size="18" fill="#166534" font-weight="bold">Varias pruebas por requisito: 3</text>
+<text x="550" y="366" font-size="15" fill="#0f172a">R03, R05 y R10.</text>
+<text x="550" y="396" font-size="15" fill="#0f172a">No es una anomalía por sí solo:</text>
+<text x="550" y="418" font-size="15" fill="#0f172a">revisar si son redundantes o</text>
+<text x="550" y="440" font-size="15" fill="#0f172a">comprueban aspectos distintos.</text>
+</svg>

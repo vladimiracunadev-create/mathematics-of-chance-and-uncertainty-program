@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Guardar las máscaras o recalcularlas en cada paso del codicioso</title>
+<desc>Dos estrategias para el codicioso en diez puntos, bloques de cuatro y ternas, que usa 38 bloques y 210 candidatos. Guardando: 210 máscaras construidas y 25 200 bits en memoria. Sin guardar: 7 980 máscaras construidas, 210 por cada uno de los 38 pasos, y una sola máscara viva a la vez. Ambas dan los mismos 38 bloques.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Memoria o trabajo: el mismo resultado, dos precios</text>
+<rect x="40" y="70" width="430" height="360" rx="12" fill="#dbeafe" stroke="#1e3a8a" stroke-width="2"/>
+<text x="255" y="108" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Guardar las máscaras</text>
+<text x="255" y="150" font-size="16" text-anchor="middle" fill="#0f172a">Se construyen una vez</text>
+<text x="255" y="200" font-size="40" text-anchor="middle" fill="#1e3a8a" font-weight="bold">210</text>
+<text x="255" y="228" font-size="16" text-anchor="middle" fill="#0f172a">máscaras construidas</text>
+<text x="255" y="290" font-size="40" text-anchor="middle" fill="#1e3a8a" font-weight="bold">25 200</text>
+<text x="255" y="318" font-size="16" text-anchor="middle" fill="#0f172a">bits guardados a la vez</text>
+<text x="255" y="370" font-size="15" text-anchor="middle" fill="#0f172a">210 candidatos × 120 ternas</text>
+<text x="255" y="400" font-size="15" text-anchor="middle" fill="#0f172a">Cada paso solo lee y compara</text>
+<rect x="530" y="70" width="430" height="360" rx="12" fill="#fef3c7" stroke="#92400e" stroke-width="2"/>
+<text x="745" y="108" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Recalcular en cada paso</text>
+<text x="745" y="150" font-size="16" text-anchor="middle" fill="#0f172a">Se construyen y se descartan</text>
+<text x="745" y="200" font-size="40" text-anchor="middle" fill="#92400e" font-weight="bold">7 980</text>
+<text x="745" y="228" font-size="16" text-anchor="middle" fill="#0f172a">máscaras construidas</text>
+<text x="745" y="290" font-size="40" text-anchor="middle" fill="#92400e" font-weight="bold">1</text>
+<text x="745" y="318" font-size="16" text-anchor="middle" fill="#0f172a">máscara viva a la vez</text>
+<text x="745" y="370" font-size="15" text-anchor="middle" fill="#0f172a">210 candidatos × 38 pasos</text>
+<text x="745" y="400" font-size="15" text-anchor="middle" fill="#0f172a">Cada paso reconstruye todo</text>
+<rect x="150" y="455" width="700" height="80" rx="10" fill="#ffffff" stroke="#475569" stroke-width="2"/>
+<text x="500" y="487" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Ambas estrategias devuelven los mismos 38 bloques</text>
+<text x="500" y="516" font-size="15" text-anchor="middle" fill="#0f172a">Cambia el reparto entre memoria y trabajo, no la respuesta. 7 980 = 38 × 210.</text>
+</svg>

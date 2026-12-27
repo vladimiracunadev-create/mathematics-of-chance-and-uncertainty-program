@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Un camino de Dyck con cuatro subidas y cuatro bajadas</title>
+<desc>Camino de ocho pasos que sube o baja una unidad por paso, empieza y termina en altura cero y nunca entra en la zona de alturas negativas.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="21" text-anchor="middle" fill="#0f172a" font-weight="bold">Un camino de Dyck de 8 pasos: nunca baja de la altura 0</text>
+<text x="500" y="72" font-size="16" text-anchor="middle" fill="#334155">Palabra del camino: U U D U D D U D (U sube una unidad, D baja una unidad)</text>
+<rect x="100" y="420" width="800" height="90" fill="#fee2e2"/>
+<text x="500" y="475" font-size="16" text-anchor="middle" fill="#7f1d1d">Zona prohibida: altura menor que 0</text>
+<line x1="100" y1="280" x2="900" y2="280" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="100" y1="350" x2="900" y2="350" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="100" y1="420" x2="900" y2="420" stroke="#475569" stroke-width="2"/>
+<line x1="200" y1="200" x2="200" y2="420" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="300" y1="200" x2="300" y2="420" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="400" y1="200" x2="400" y2="420" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="500" y1="200" x2="500" y2="420" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="600" y1="200" x2="600" y2="420" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="700" y1="200" x2="700" y2="420" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="800" y1="200" x2="800" y2="420" stroke="#e2e8f0" stroke-width="1"/>
+<text x="75" y="426" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<text x="75" y="356" font-size="16" text-anchor="middle" fill="#0f172a">1</text>
+<text x="75" y="286" font-size="16" text-anchor="middle" fill="#0f172a">2</text>
+<polyline points="100,420 200,350 300,280 400,350 500,280 600,350 700,420 800,350 900,420" fill="none" stroke="#2563eb" stroke-width="4"/>
+<circle cx="100" cy="420" r="7" fill="#16a34a"/>
+<circle cx="200" cy="350" r="6" fill="#2563eb"/>
+<circle cx="300" cy="280" r="6" fill="#2563eb"/>
+<circle cx="400" cy="350" r="6" fill="#2563eb"/>
+<circle cx="500" cy="280" r="6" fill="#2563eb"/>
+<circle cx="600" cy="350" r="6" fill="#2563eb"/>
+<circle cx="700" cy="420" r="6" fill="#d97706"/>
+<circle cx="800" cy="350" r="6" fill="#2563eb"/>
+<circle cx="900" cy="420" r="7" fill="#16a34a"/>
+<text x="150" y="150" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">U</text>
+<text x="250" y="150" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">U</text>
+<text x="350" y="150" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">D</text>
+<text x="450" y="150" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">U</text>
+<text x="550" y="150" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">D</text>
+<text x="650" y="150" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">D</text>
+<text x="750" y="150" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">U</text>
+<text x="850" y="150" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">D</text>
+<text x="700" y="395" font-size="16" text-anchor="middle" fill="#92400e">toca 0 sin cruzar</text>
+<text x="100" y="545" font-size="16" text-anchor="start" fill="#334155">Inicio y final en altura 0 (puntos verdes). Pasos del 1 al 8.</text>
+</svg>

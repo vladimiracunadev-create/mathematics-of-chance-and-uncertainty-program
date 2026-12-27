@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>La fila 5 falla y sus tres parejas son sospechosas</title>
+<desc>De las nueve filas del arreglo solo la fila 5, con niveles 1, 1 y 2, falla. Sus tres parejas de factores aparecen una sola vez en todo el arreglo, de modo que las tres quedan como sospechosas.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Una fila que falla deja tres parejas bajo sospecha</text>
+<text x="170" y="82" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Fila: factor 0, 1, 2</text>
+<rect x="60" y="96" width="220" height="34" fill="#dcfce7" stroke="#334155" stroke-width="1"/>
+<text x="80" y="119" font-size="15" fill="#0f172a">1:  0  0  0   pasa</text>
+<rect x="60" y="130" width="220" height="34" fill="#dcfce7" stroke="#334155" stroke-width="1"/>
+<text x="80" y="153" font-size="15" fill="#0f172a">2:  0  1  1   pasa</text>
+<rect x="60" y="164" width="220" height="34" fill="#dcfce7" stroke="#334155" stroke-width="1"/>
+<text x="80" y="187" font-size="15" fill="#0f172a">3:  0  2  2   pasa</text>
+<rect x="60" y="198" width="220" height="34" fill="#dcfce7" stroke="#334155" stroke-width="1"/>
+<text x="80" y="221" font-size="15" fill="#0f172a">4:  1  0  1   pasa</text>
+<rect x="60" y="232" width="220" height="34" fill="#fecaca" stroke="#b91c1c" stroke-width="2.5"/>
+<text x="80" y="255" font-size="15" fill="#7f1d1d" font-weight="bold">5:  1  1  2   FALLA</text>
+<rect x="60" y="266" width="220" height="34" fill="#dcfce7" stroke="#334155" stroke-width="1"/>
+<text x="80" y="289" font-size="15" fill="#0f172a">6:  1  2  0   pasa</text>
+<rect x="60" y="300" width="220" height="34" fill="#dcfce7" stroke="#334155" stroke-width="1"/>
+<text x="80" y="323" font-size="15" fill="#0f172a">7:  2  0  2   pasa</text>
+<rect x="60" y="334" width="220" height="34" fill="#dcfce7" stroke="#334155" stroke-width="1"/>
+<text x="80" y="357" font-size="15" fill="#0f172a">8:  2  1  0   pasa</text>
+<rect x="60" y="368" width="220" height="34" fill="#dcfce7" stroke="#334155" stroke-width="1"/>
+<text x="80" y="391" font-size="15" fill="#0f172a">9:  2  2  1   pasa</text>
+<line x1="280" y1="249" x2="400" y2="160" stroke="#b91c1c" stroke-width="2"/>
+<line x1="280" y1="249" x2="400" y2="260" stroke="#b91c1c" stroke-width="2"/>
+<line x1="280" y1="249" x2="400" y2="360" stroke="#b91c1c" stroke-width="2"/>
+<rect x="400" y="120" width="540" height="80" rx="8" fill="#fef3c7" stroke="#334155" stroke-width="1.5"/>
+<text x="420" y="152" font-size="16" fill="#0f172a" font-weight="bold">Pareja A: factor 0 = 1 y factor 1 = 1</text>
+<text x="420" y="178" font-size="14" fill="#0f172a">Solo aparece en la fila 5</text>
+<rect x="400" y="220" width="540" height="80" rx="8" fill="#fef3c7" stroke="#334155" stroke-width="1.5"/>
+<text x="420" y="252" font-size="16" fill="#0f172a" font-weight="bold">Pareja B: factor 0 = 1 y factor 2 = 2</text>
+<text x="420" y="278" font-size="14" fill="#0f172a">Solo aparece en la fila 5</text>
+<rect x="400" y="320" width="540" height="80" rx="8" fill="#fef3c7" stroke="#334155" stroke-width="1.5"/>
+<text x="420" y="352" font-size="16" fill="#0f172a" font-weight="bold">Pareja C: factor 1 = 1 y factor 2 = 2</text>
+<text x="420" y="378" font-size="14" fill="#0f172a">Solo aparece en la fila 5</text>
+<text x="500" y="450" font-size="16" text-anchor="middle" fill="#0f172a">En un arreglo donde cada pareja aparece una vez, un fallo no separa a sus parejas.</text>
+<text x="500" y="480" font-size="15" text-anchor="middle" fill="#334155">Hacen falta pruebas adicionales para decidir cuál es la causa.</text>
+</svg>

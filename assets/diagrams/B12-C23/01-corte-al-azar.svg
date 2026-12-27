@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Un corte al azar de un pentágono: la esperanza es la mitad de las aristas</title>
+<desc>Un pentágono con vértices de dos colores; las aristas cuyos extremos tienen colores distintos están cortadas. Como cada arista se corta con probabilidad un medio, el corte medio es 2,5 y existe un corte de al menos tres aristas.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="21" text-anchor="middle" fill="#0f172a" font-weight="bold">Un corte al azar: cada arista se corta con probabilidad 1/2</text>
+<line x1="330" y1="150" x2="473" y2="254" stroke="#dc2626" stroke-width="5"/>
+<line x1="473" y1="254" x2="418" y2="421" stroke="#dc2626" stroke-width="5"/>
+<line x1="418" y1="421" x2="242" y2="421" stroke="#dc2626" stroke-width="5"/>
+<line x1="242" y1="421" x2="187" y2="254" stroke="#94a3b8" stroke-width="3" stroke-dasharray="8 6"/>
+<line x1="187" y1="254" x2="330" y2="150" stroke="#dc2626" stroke-width="5"/>
+<circle cx="330" cy="150" r="22" fill="#bfdbfe" stroke="#334155" stroke-width="3"/>
+<circle cx="473" cy="254" r="22" fill="#fed7aa" stroke="#334155" stroke-width="3"/>
+<circle cx="418" cy="421" r="22" fill="#bfdbfe" stroke="#334155" stroke-width="3"/>
+<circle cx="242" cy="421" r="22" fill="#fed7aa" stroke="#334155" stroke-width="3"/>
+<circle cx="187" cy="254" r="22" fill="#fed7aa" stroke="#334155" stroke-width="3"/>
+<text x="330" y="157" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">A</text>
+<text x="473" y="261" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">B</text>
+<text x="418" y="428" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">A</text>
+<text x="242" y="428" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">B</text>
+<text x="187" y="261" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">B</text>
+<text x="600" y="130" font-size="18" text-anchor="start" fill="#0f172a" font-weight="bold">Cómo se lee el dibujo</text>
+<text x="600" y="165" font-size="16" text-anchor="start" fill="#334155">Cada vértice recibe A o B con una moneda.</text>
+<text x="600" y="195" font-size="16" text-anchor="start" fill="#dc2626">Línea roja gruesa: arista cortada (colores distintos).</text>
+<text x="600" y="225" font-size="16" text-anchor="start" fill="#64748b">Línea gris discontinua: arista no cortada.</text>
+<text x="600" y="285" font-size="18" text-anchor="start" fill="#0f172a" font-weight="bold">El argumento</text>
+<text x="600" y="320" font-size="16" text-anchor="start" fill="#334155">5 aristas, cada una cortada con prob. 1/2.</text>
+<text x="600" y="350" font-size="16" text-anchor="start" fill="#334155">Esperanza del corte = 5 × 1/2 = 2,5.</text>
+<text x="600" y="380" font-size="16" text-anchor="start" fill="#334155">Si la media es 2,5, algún corte vale 3 o más.</text>
+<text x="600" y="410" font-size="16" text-anchor="start" fill="#0f172a" font-weight="bold">Aquí: 4 aristas cortadas.</text>
+<text x="600" y="470" font-size="16" text-anchor="start" fill="#334155">En K6: media 7,5 y corte máximo 9.</text>
+</svg>

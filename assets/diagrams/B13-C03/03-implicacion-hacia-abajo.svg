@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Una cobertura de fuerza t también cubre las fuerzas menores</title>
+<desc>Cuatro cajas con los mínimos para siete puntos y bloques de cuatro: 2, 5, 12 y 35 para las fuerzas 1 a 4; las flechas van de la fuerza mayor a la menor.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="22" text-anchor="middle" font-weight="bold" fill="#0f172a">v = 7, k = 4: lo fuerte cubre lo débil, no al revés</text>
+<g stroke="#334155" stroke-width="2">
+<rect x="50" y="150" width="180" height="200" rx="10" fill="#dbeafe"/>
+<rect x="280" y="150" width="180" height="200" rx="10" fill="#bfdbfe"/>
+<rect x="510" y="150" width="180" height="200" rx="10" fill="#93c5fd"/>
+<rect x="740" y="150" width="180" height="200" rx="10" fill="#60a5fa"/>
+</g>
+<g font-size="20" text-anchor="middle" font-weight="bold" fill="#0f172a">
+<text x="140" y="190">t = 1</text><text x="370" y="190">t = 2</text><text x="600" y="190">t = 3</text><text x="830" y="190">t = 4</text>
+</g>
+<g font-size="54" text-anchor="middle" font-weight="bold" fill="#0f172a">
+<text x="140" y="275">2</text><text x="370" y="275">5</text><text x="600" y="275">12</text><text x="830" y="275">35</text>
+</g>
+<g font-size="17" text-anchor="middle" fill="#0f172a">
+<text x="140" y="315">bloques</text><text x="370" y="315">bloques</text><text x="600" y="315">bloques</text><text x="830" y="315">bloques</text>
+</g>
+<g stroke="#b91c1c" stroke-width="3" fill="none">
+<line x1="738" y1="400" x2="232" y2="400"/>
+</g>
+<polygon points="232,400 252,390 252,410" fill="#b91c1c"/>
+<text x="485" y="385" font-size="18" text-anchor="middle" fill="#b91c1c">Una cobertura de fuerza t cubre también la fuerza t − 1</text>
+<text x="485" y="440" font-size="17" text-anchor="middle" fill="#334155">Por eso los mínimos no decrecen al subir t: 2 ≤ 5 ≤ 12 ≤ 35</text>
+<text x="485" y="480" font-size="17" text-anchor="middle" fill="#334155">El camino inverso no existe: Fano cubre pares, pero no ternas</text>
+<text x="830" y="125" font-size="16" text-anchor="middle" fill="#334155">= C(7, 4)</text>
+</svg>

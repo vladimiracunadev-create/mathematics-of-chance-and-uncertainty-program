@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cuatro métricas de una lista de bloques y sus valores en tres casos</title>
+<desc>Tabla con tres listas, los siete bloques de Fano, cinco bloques de Fano y los siete complementos de Fano, y cuatro métricas: porcentaje cubierto, pares sin cubrir, multiplicidad media y eficiencia. Fano da 100, 0, 1,0 y 100. Cinco bloques dan 71,43, 6, 0,714 y 100. Los complementos dan 100, 0, 2,0 y 50.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cuatro números para describir una lista</text>
+<rect x="40" y="65" width="920" height="60" fill="#e2e8f0" stroke="#334155"/>
+<text x="150" y="102" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Lista</text>
+<text x="400" y="95" font-size="15" text-anchor="middle" fill="#0f172a" font-weight="bold">Cubierto</text>
+<text x="400" y="115" font-size="14" text-anchor="middle" fill="#475569">pares cubiertos / total</text>
+<text x="600" y="95" font-size="15" text-anchor="middle" fill="#0f172a" font-weight="bold">Sin cubrir</text>
+<text x="600" y="115" font-size="14" text-anchor="middle" fill="#475569">contraejemplos</text>
+<text x="780" y="95" font-size="15" text-anchor="middle" fill="#0f172a" font-weight="bold">Multiplicidad</text>
+<text x="780" y="115" font-size="14" text-anchor="middle" fill="#475569">incidencias / total</text>
+<text x="910" y="95" font-size="15" text-anchor="middle" fill="#0f172a" font-weight="bold">Eficiencia</text>
+<text x="910" y="115" font-size="14" text-anchor="middle" fill="#475569">cubiertos / incid.</text>
+<rect x="40" y="125" width="920" height="80" fill="#bbf7d0" stroke="#334155"/>
+<text x="150" y="172" font-size="16" text-anchor="middle" fill="#0f172a">Fano, 7 bloques</text>
+<text x="400" y="172" font-size="18" text-anchor="middle" fill="#0f172a">100 %</text>
+<text x="600" y="172" font-size="18" text-anchor="middle" fill="#0f172a">0</text>
+<text x="780" y="172" font-size="18" text-anchor="middle" fill="#0f172a">1,0</text>
+<text x="910" y="172" font-size="18" text-anchor="middle" fill="#0f172a">100 %</text>
+<rect x="40" y="205" width="920" height="80" fill="#fde68a" stroke="#334155"/>
+<text x="150" y="252" font-size="16" text-anchor="middle" fill="#0f172a">Fano, 5 bloques</text>
+<text x="400" y="252" font-size="18" text-anchor="middle" fill="#0f172a">71,43 %</text>
+<text x="600" y="252" font-size="18" text-anchor="middle" fill="#0f172a">6</text>
+<text x="780" y="252" font-size="18" text-anchor="middle" fill="#0f172a">0,714</text>
+<text x="910" y="252" font-size="18" text-anchor="middle" fill="#0f172a">100 %</text>
+<rect x="40" y="285" width="920" height="80" fill="#bae6fd" stroke="#334155"/>
+<text x="150" y="332" font-size="16" text-anchor="middle" fill="#0f172a">Complementos, 7</text>
+<text x="400" y="332" font-size="18" text-anchor="middle" fill="#0f172a">100 %</text>
+<text x="600" y="332" font-size="18" text-anchor="middle" fill="#0f172a">0</text>
+<text x="780" y="332" font-size="18" text-anchor="middle" fill="#0f172a">2,0</text>
+<text x="910" y="332" font-size="18" text-anchor="middle" fill="#0f172a">50 %</text>
+<rect x="40" y="395" width="920" height="120" rx="10" fill="#ffffff" stroke="#475569" stroke-width="2"/>
+<text x="500" y="428" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Cómo leerlas juntas</text>
+<text x="500" y="456" font-size="15" text-anchor="middle" fill="#0f172a">Cubierto y sin cubrir dicen si falta algo. Multiplicidad y eficiencia dicen cuánto se repite.</text>
+<text x="500" y="482" font-size="15" text-anchor="middle" fill="#0f172a">Cinco bloques de Fano no repiten nada, pero dejan seis pares fuera.</text>
+<text x="500" y="506" font-size="15" text-anchor="middle" fill="#0f172a">Los complementos cubren todo, pero con la mitad de las incidencias repetidas.</text>
+</svg>

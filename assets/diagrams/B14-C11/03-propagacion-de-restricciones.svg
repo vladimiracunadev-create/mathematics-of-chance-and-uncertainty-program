@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Propagación de restricciones y conflicto con una fuente nueva</title>
+<desc>Escala de meses 0 a 8. La nota de prensa D debía ser posterior al sorteo C, que no empieza antes del mes 5, así que D no puede ocurrir antes del mes 6. Una fuente que la fecha en el mes 4 produce un conflicto.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="44" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Una fecha imposible se detecta empujando restricciones</text>
+<line x1="120" y1="400" x2="840" y2="400" stroke="#475569" stroke-width="2"/>
+<text x="120" y="430" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<text x="300" y="430" font-size="16" text-anchor="middle" fill="#0f172a">2</text>
+<text x="480" y="430" font-size="16" text-anchor="middle" fill="#0f172a">4</text>
+<text x="570" y="430" font-size="16" text-anchor="middle" fill="#0f172a">5</text>
+<text x="660" y="430" font-size="16" text-anchor="middle" fill="#0f172a">6</text>
+<text x="750" y="430" font-size="16" text-anchor="middle" fill="#0f172a">7</text>
+<text x="840" y="430" font-size="16" text-anchor="middle" fill="#0f172a">8</text>
+<rect x="570" y="100" width="270" height="44" fill="#fde68a" stroke="#334155" stroke-width="1.5"/>
+<text x="580" y="129" font-size="16" fill="#0f172a">C: mínimo 5, máximo 8</text>
+<rect x="480" y="190" width="270" height="44" fill="#fecaca" stroke="#334155" stroke-width="1.5"/>
+<text x="490" y="219" font-size="16" fill="#0f172a">D según fuentes: 4 a 7</text>
+<rect x="660" y="260" width="90" height="44" fill="#bbf7d0" stroke="#334155" stroke-width="1.5"/>
+<text x="760" y="289" font-size="16" fill="#0f172a">D: 6 a 7</text>
+<circle cx="480" cy="352" r="12" fill="#b91c1c" stroke="#334155" stroke-width="1.5"/>
+<text x="170" y="358" font-size="16" fill="#0f172a">Fuente nueva: D en el mes 4</text>
+<line x1="480" y1="340" x2="480" y2="238" stroke="#b91c1c" stroke-width="2"/>
+<text x="500" y="486" font-size="17" text-anchor="middle" fill="#0f172a">El mes 4 queda fuera de 6 a 7: la fuente nueva y el orden causal no caben juntos.</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#0f172a">Alguna de las dos cosas está mal fechada o mal entendida.</text>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Seis bloques cubren las parejas de ocho puntos</title>
+<desc>Los ocho puntos se agrupan en cuatro pares: A con 0 y 1, B con 2 y 3, C con 4 y 5, D con 6 y 7. Cada bloque de cuatro puntos es la unión de dos grupos, y las seis uniones posibles AB, AC, AD, BC, BD y CD cubren todas las parejas, porque dos puntos están en el mismo grupo o en grupos distintos y en ambos casos hay un bloque que contiene los dos grupos.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" font-weight="bold" text-anchor="middle" fill="#0f172a">Cuatro grupos, seis uniones: cubren todas las parejas</text>
+<rect x="70" y="90" width="170" height="90" rx="12" fill="#fed7aa" stroke="#b45309" stroke-width="2"/>
+<rect x="290" y="90" width="170" height="90" rx="12" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="2"/>
+<rect x="540" y="90" width="170" height="90" rx="12" fill="#bbf7d0" stroke="#15803d" stroke-width="2"/>
+<rect x="760" y="90" width="170" height="90" rx="12" fill="#fecaca" stroke="#b91c1c" stroke-width="2"/>
+<text x="155" y="125" font-size="20" font-weight="bold" text-anchor="middle" fill="#0f172a">Grupo A</text>
+<text x="155" y="157" font-size="19" text-anchor="middle" fill="#0f172a">{0, 1}</text>
+<text x="375" y="125" font-size="20" font-weight="bold" text-anchor="middle" fill="#0f172a">Grupo B</text>
+<text x="375" y="157" font-size="19" text-anchor="middle" fill="#0f172a">{2, 3}</text>
+<text x="625" y="125" font-size="20" font-weight="bold" text-anchor="middle" fill="#0f172a">Grupo C</text>
+<text x="625" y="157" font-size="19" text-anchor="middle" fill="#0f172a">{4, 5}</text>
+<text x="845" y="125" font-size="20" font-weight="bold" text-anchor="middle" fill="#0f172a">Grupo D</text>
+<text x="845" y="157" font-size="19" text-anchor="middle" fill="#0f172a">{6, 7}</text>
+<rect x="70" y="240" width="860" height="170" rx="12" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="500" y="276" font-size="19" font-weight="bold" text-anchor="middle" fill="#0f172a">Los seis bloques, uno por cada pareja de grupos</text>
+<text x="300" y="320" font-size="19" text-anchor="middle" fill="#0f172a">A + B = {0, 1, 2, 3}</text>
+<text x="700" y="320" font-size="19" text-anchor="middle" fill="#0f172a">A + C = {0, 1, 4, 5}</text>
+<text x="300" y="356" font-size="19" text-anchor="middle" fill="#0f172a">A + D = {0, 1, 6, 7}</text>
+<text x="700" y="356" font-size="19" text-anchor="middle" fill="#0f172a">B + C = {2, 3, 4, 5}</text>
+<text x="300" y="392" font-size="19" text-anchor="middle" fill="#0f172a">B + D = {2, 3, 6, 7}</text>
+<text x="700" y="392" font-size="19" text-anchor="middle" fill="#0f172a">C + D = {4, 5, 6, 7}</text>
+<text x="500" y="455" font-size="17" text-anchor="middle" fill="#334155">Dos puntos de grupos distintos X e Y están juntos en el bloque X + Y.</text>
+<text x="500" y="483" font-size="17" text-anchor="middle" fill="#334155">Dos puntos del mismo grupo están juntos en cualquier bloque que lo contenga.</text>
+<text x="500" y="520" font-size="17" text-anchor="middle" fill="#334155">Es la misma familia que encontró la búsqueda exacta del laboratorio.</text>
+</svg>

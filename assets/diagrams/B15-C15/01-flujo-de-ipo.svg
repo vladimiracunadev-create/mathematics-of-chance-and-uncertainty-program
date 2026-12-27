@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Flujo del procedimiento de orden de parámetros</title>
+<desc>Se parte de los dos primeros factores completos; para cada factor nuevo hay crecimiento horizontal y, si faltan pares, crecimiento vertical; el ciclo se repite hasta agotar los factores.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<defs><marker id="f" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker></defs>
+<text x="500" y="38" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Construir la suite factor a factor</text>
+<rect x="60" y="80" width="360" height="80" rx="10" fill="#dbeafe" stroke="#1e3a8a" stroke-width="1.5"/>
+<text x="240" y="115" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">1. Punto de partida</text>
+<text x="240" y="141" font-size="16" text-anchor="middle" fill="#0f172a">Todos los casos de dos factores</text>
+<rect x="60" y="205" width="360" height="100" rx="10" fill="#bbf7d0" stroke="#166534" stroke-width="1.5"/>
+<text x="240" y="238" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">2. Crecimiento horizontal</text>
+<text x="240" y="264" font-size="16" text-anchor="middle" fill="#0f172a">Se añade la columna nueva y,</text>
+<text x="240" y="287" font-size="16" text-anchor="middle" fill="#0f172a">en cada fila, el valor más útil</text>
+<rect x="60" y="350" width="360" height="100" rx="10" fill="#fef3c7" stroke="#92400e" stroke-width="1.5"/>
+<text x="240" y="383" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">3. Crecimiento vertical</text>
+<text x="240" y="409" font-size="16" text-anchor="middle" fill="#0f172a">Se añaden filas para los pares</text>
+<text x="240" y="432" font-size="16" text-anchor="middle" fill="#0f172a">que siguen sin cubrir</text>
+<line x1="240" y1="162" x2="240" y2="200" stroke="#475569" stroke-width="2.5" marker-end="url(#f)"/>
+<line x1="240" y1="307" x2="240" y2="345" stroke="#475569" stroke-width="2.5" marker-end="url(#f)"/>
+<rect x="560" y="350" width="360" height="100" rx="10" fill="#e2e8f0" stroke="#475569" stroke-width="1.5"/>
+<text x="740" y="383" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">4. ¿Quedan factores?</text>
+<text x="740" y="409" font-size="16" text-anchor="middle" fill="#0f172a">Si sí, se repite desde el paso 2</text>
+<text x="740" y="432" font-size="16" text-anchor="middle" fill="#0f172a">con el factor siguiente</text>
+<line x1="420" y1="400" x2="555" y2="400" stroke="#475569" stroke-width="2.5" marker-end="url(#f)"/>
+<line x1="740" y1="345" x2="740" y2="255" stroke="#475569" stroke-width="2.5"/>
+<line x1="740" y1="255" x2="425" y2="255" stroke="#475569" stroke-width="2.5" marker-end="url(#f)"/>
+<text x="600" y="243" font-size="16" fill="#334155">repetir</text>
+<text x="500" y="500" font-size="17" text-anchor="middle" fill="#0f172a">Cada paso conserva las filas anteriores y solo añade columnas y, si hace falta, filas.</text>
+<text x="500" y="530" font-size="17" text-anchor="middle" fill="#0f172a">Por eso la suite puede ampliarse sin rehacerse.</text>
+</svg>

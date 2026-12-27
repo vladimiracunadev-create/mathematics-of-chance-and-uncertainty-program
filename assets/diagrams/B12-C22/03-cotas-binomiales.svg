@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cotas elementales para los coeficientes binomiales en escala logarítmica</title>
+<desc>Para tres coeficientes binomiales se muestra su valor exacto entre la cota inferior n sobre k elevado a k y la cota superior e por n sobre k elevado a k, comparados por su logaritmo decimal.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="21" text-anchor="middle" fill="#0f172a" font-weight="bold">(n/k)^k ≤ C(n,k) ≤ (e n / k)^k, en escala logarítmica</text>
+<text x="500" y="62" font-size="16" text-anchor="middle" fill="#334155">Longitud de cada barra = log10 del valor</text>
+<line x1="300" y1="80" x2="300" y2="495" stroke="#475569" stroke-width="2"/>
+<g font-size="16" text-anchor="end" fill="#0f172a">
+<text x="290" y="115">C(100,10) · cota inferior</text>
+<text x="290" y="161">C(100,10) · exacto</text>
+<text x="290" y="207">C(100,10) · cota superior</text>
+<text x="290" y="253">C(100,50) · cota inferior</text>
+<text x="290" y="299">C(100,50) · exacto</text>
+<text x="290" y="345">C(100,50) · cota superior</text>
+<text x="290" y="391">C(1000,10) · cota inferior</text>
+<text x="290" y="437">C(1000,10) · exacto</text>
+<text x="290" y="483">C(1000,10) · cota superior</text>
+</g>
+<rect x="300" y="95" width="110" height="28" fill="#bfdbfe" stroke="#334155"/>
+<rect x="300" y="141" width="146" height="28" fill="#bbf7d0" stroke="#334155"/>
+<rect x="300" y="187" width="158" height="28" fill="#fecaca" stroke="#334155"/>
+<rect x="300" y="233" width="166" height="28" fill="#bfdbfe" stroke="#334155"/>
+<rect x="300" y="279" width="319" height="28" fill="#bbf7d0" stroke="#334155"/>
+<rect x="300" y="325" width="405" height="28" fill="#fecaca" stroke="#334155"/>
+<rect x="300" y="371" width="220" height="28" fill="#bfdbfe" stroke="#334155"/>
+<rect x="300" y="417" width="258" height="28" fill="#bbf7d0" stroke="#334155"/>
+<rect x="300" y="463" width="268" height="28" fill="#fecaca" stroke="#334155"/>
+<g font-size="16" text-anchor="start" fill="#0f172a">
+<text x="420" y="115">10^10,0</text>
+<text x="456" y="161">10^13,2</text>
+<text x="468" y="207">10^14,3</text>
+<text x="476" y="253">10^15,1</text>
+<text x="629" y="299">10^29,0</text>
+<text x="715" y="345">10^36,8</text>
+<text x="530" y="391">10^20,0</text>
+<text x="568" y="437">10^23,4</text>
+<text x="578" y="483">10^24,3</text>
+</g>
+<text x="500" y="527" font-size="16" text-anchor="middle" fill="#334155">Las cotas dan el orden de magnitud con poco esfuerzo, pero pueden errar por muchos órdenes.</text>
+</svg>

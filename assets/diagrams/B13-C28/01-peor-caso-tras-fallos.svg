@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Pares sin cubrir en el peor caso al fallar de cero a tres bloques</title>
+<desc>Líneas para tres listas sobre siete puntos. Fano con siete bloques de tres puntos pierde 0, 3, 6 y 9 pares con 0, 1, 2 y 3 fallos. Fano duplicado con catorce bloques pierde 0, 0, 3 y 3. Los siete complementos de cuatro puntos pierden 0, 0, 1 y 3.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">El peor caso tras f fallos, revisando todos los casos</text>
+<line x1="150" y1="440" x2="920" y2="440" stroke="#334155" stroke-width="2"/>
+<line x1="150" y1="100" x2="150" y2="440" stroke="#334155" stroke-width="2"/>
+<line x1="150" y1="230" x2="920" y2="230" stroke="#cbd5e1"/>
+<text x="140" y="446" font-size="14" text-anchor="end" fill="#0f172a">0</text>
+<text x="140" y="336" font-size="14" text-anchor="end" fill="#0f172a">3</text>
+<text x="140" y="236" font-size="14" text-anchor="end" fill="#0f172a">6</text>
+<text x="140" y="131" font-size="14" text-anchor="end" fill="#0f172a">9</text>
+<text x="150" y="470" font-size="14" text-anchor="middle" fill="#0f172a">0</text>
+<text x="400" y="470" font-size="14" text-anchor="middle" fill="#0f172a">1</text>
+<text x="650" y="470" font-size="14" text-anchor="middle" fill="#0f172a">2</text>
+<text x="900" y="470" font-size="14" text-anchor="middle" fill="#0f172a">3</text>
+<text x="525" y="495" font-size="16" text-anchor="middle" fill="#0f172a">Bloques que fallan</text>
+<text x="60" y="90" font-size="14" fill="#0f172a">Pares sin cubrir</text>
+<polyline points="150,440 400,335 650,230 900,125" fill="none" stroke="#dc2626" stroke-width="3"/>
+<polyline points="150,440 400,440 650,335 900,335" fill="none" stroke="#1d4ed8" stroke-width="3"/>
+<polyline points="150,437 400,437 650,405 900,332" fill="none" stroke="#15803d" stroke-width="3" stroke-dasharray="8 5"/>
+<circle cx="400" cy="335" r="5" fill="#dc2626"/>
+<circle cx="650" cy="230" r="5" fill="#dc2626"/>
+<circle cx="900" cy="125" r="5" fill="#dc2626"/>
+<circle cx="650" cy="335" r="5" fill="#1d4ed8"/>
+<circle cx="900" cy="335" r="5" fill="#1d4ed8"/>
+<circle cx="650" cy="405" r="5" fill="#15803d"/>
+<rect x="190" y="105" width="360" height="92" rx="8" fill="#ffffff" stroke="#475569"/>
+<line x1="202" y1="125" x2="242" y2="125" stroke="#dc2626" stroke-width="3"/>
+<text x="252" y="130" font-size="15" fill="#0f172a">Fano: 7 bloques de 3</text>
+<line x1="202" y1="150" x2="242" y2="150" stroke="#1d4ed8" stroke-width="3"/>
+<text x="252" y="155" font-size="15" fill="#0f172a">Fano duplicado: 14 bloques de 3</text>
+<line x1="202" y1="175" x2="242" y2="175" stroke="#15803d" stroke-width="3" stroke-dasharray="8 5"/>
+<text x="252" y="180" font-size="15" fill="#0f172a">Complementos: 7 bloques de 4</text>
+<text x="500" y="535" font-size="15" text-anchor="middle" fill="#475569">Con dos fallos, los complementos pierden un par y el Fano duplicado, tres. Con tres, ambos pierden tres.</text>
+</svg>

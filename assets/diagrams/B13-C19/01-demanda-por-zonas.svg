@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Una demanda con dos fuerzas sobre ocho puntos</title>
+<desc>Ocho puntos numerados del 0 al 7 en una fila. Todas las parejas de los ocho puntos deben quedar cubiertas, fuerza 2. Además, todas las ternas formadas con los puntos 0 a 4 deben quedar cubiertas, fuerza 3. La zona de fuerza 3 está resaltada en naranja y contiene diez ternas; la de fuerza 2 abarca los ocho puntos y contiene veintiocho parejas.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" font-weight="bold" text-anchor="middle" fill="#0f172a">Fuerza variable: exigir más donde importa más</text>
+<rect x="50" y="80" width="900" height="170" rx="16" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+<rect x="70" y="100" width="560" height="130" rx="14" fill="#fed7aa" stroke="#b45309" stroke-width="2"/>
+<circle cx="120" cy="165" r="30" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
+<circle cx="230" cy="165" r="30" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
+<circle cx="340" cy="165" r="30" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
+<circle cx="450" cy="165" r="30" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
+<circle cx="560" cy="165" r="30" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
+<circle cx="680" cy="165" r="30" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
+<circle cx="790" cy="165" r="30" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
+<circle cx="900" cy="165" r="30" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
+<text x="120" y="173" font-size="22" font-weight="bold" text-anchor="middle" fill="#0f172a">0</text>
+<text x="230" y="173" font-size="22" font-weight="bold" text-anchor="middle" fill="#0f172a">1</text>
+<text x="340" y="173" font-size="22" font-weight="bold" text-anchor="middle" fill="#0f172a">2</text>
+<text x="450" y="173" font-size="22" font-weight="bold" text-anchor="middle" fill="#0f172a">3</text>
+<text x="560" y="173" font-size="22" font-weight="bold" text-anchor="middle" fill="#0f172a">4</text>
+<text x="680" y="173" font-size="22" font-weight="bold" text-anchor="middle" fill="#0f172a">5</text>
+<text x="790" y="173" font-size="22" font-weight="bold" text-anchor="middle" fill="#0f172a">6</text>
+<text x="900" y="173" font-size="22" font-weight="bold" text-anchor="middle" fill="#0f172a">7</text>
+<text x="350" y="224" font-size="17" text-anchor="middle" fill="#b45309">zona de fuerza 3</text>
+<text x="790" y="224" font-size="17" text-anchor="middle" fill="#1d4ed8">solo fuerza 2</text>
+<rect x="70" y="290" width="400" height="200" rx="12" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="270" y="326" font-size="19" font-weight="bold" text-anchor="middle" fill="#1d4ed8">Demanda de fuerza 2</text>
+<text x="270" y="366" font-size="17" text-anchor="middle" fill="#0f172a">las 28 parejas de los 8 puntos</text>
+<text x="270" y="396" font-size="17" text-anchor="middle" fill="#334155">un bloque de 4 puntos</text>
+<text x="270" y="422" font-size="17" text-anchor="middle" fill="#334155">cubre a lo sumo 6 parejas</text>
+<text x="270" y="460" font-size="17" text-anchor="middle" fill="#334155">mínimo exacto: 6 bloques</text>
+<rect x="530" y="290" width="400" height="200" rx="12" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="730" y="326" font-size="19" font-weight="bold" text-anchor="middle" fill="#b45309">Demanda de fuerza 3</text>
+<text x="730" y="366" font-size="17" text-anchor="middle" fill="#0f172a">las 10 ternas de {0, 1, 2, 3, 4}</text>
+<text x="730" y="396" font-size="17" text-anchor="middle" fill="#334155">un bloque de 4 puntos</text>
+<text x="730" y="422" font-size="17" text-anchor="middle" fill="#334155">cubre a lo sumo 4 ternas</text>
+<text x="730" y="460" font-size="17" text-anchor="middle" fill="#334155">mínimo exacto: 4 bloques</text>
+<text x="500" y="525" font-size="17" text-anchor="middle" fill="#334155">Las dos demandas a la vez no se resuelven con 6 + 4 bloques sin más: el mínimo conjunto es 8.</text>
+</svg>

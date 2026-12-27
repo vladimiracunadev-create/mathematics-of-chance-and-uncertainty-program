@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Tipos de ciclos de los ocho movimientos del cuadrado</title>
+<desc>Los ocho movimientos del cuadrado se agrupan en cuatro tipos de ciclos sobre sus vértices: cuatro ciclos de largo uno, dos ciclos de largo dos con dos fijos, dos ciclos de largo dos y un ciclo de largo cuatro. De ahí sale el índice de ciclos.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="21" text-anchor="middle" fill="#0f172a" font-weight="bold">Índice de ciclos del cuadrado: cuatro tipos para ocho movimientos</text>
+<text x="130" y="85" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Identidad</text>
+<text x="370" y="85" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Reflexión diagonal</text>
+<text x="610" y="85" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Giro 180° o espejo de lado</text>
+<text x="850" y="85" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Giro 90° o 270°</text>
+<line x1="325" y1="195" x2="415" y2="195" stroke="#dc2626" stroke-width="4"/>
+<line x1="610" y1="150" x2="610" y2="240" stroke="#2563eb" stroke-width="4"/>
+<line x1="565" y1="195" x2="655" y2="195" stroke="#2563eb" stroke-width="4"/>
+<line x1="850" y1="150" x2="895" y2="195" stroke="#16a34a" stroke-width="4"/>
+<line x1="895" y1="195" x2="850" y2="240" stroke="#16a34a" stroke-width="4"/>
+<line x1="850" y1="240" x2="805" y2="195" stroke="#16a34a" stroke-width="4"/>
+<line x1="805" y1="195" x2="850" y2="150" stroke="#16a34a" stroke-width="4"/>
+<circle cx="130" cy="150" r="16" fill="#fca5a5" stroke="#334155" stroke-width="2"/>
+<circle cx="175" cy="195" r="16" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<circle cx="130" cy="240" r="16" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<circle cx="85" cy="195" r="16" fill="#bfdbfe" stroke="#334155" stroke-width="2"/>
+<circle cx="370" cy="150" r="16" fill="#fca5a5" stroke="#334155" stroke-width="2"/>
+<circle cx="415" cy="195" r="16" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<circle cx="370" cy="240" r="16" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<circle cx="325" cy="195" r="16" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<circle cx="610" cy="150" r="16" fill="#bfdbfe" stroke="#334155" stroke-width="2"/>
+<circle cx="655" cy="195" r="16" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<circle cx="610" cy="240" r="16" fill="#bfdbfe" stroke="#334155" stroke-width="2"/>
+<circle cx="565" cy="195" r="16" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<circle cx="850" cy="150" r="16" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<circle cx="895" cy="195" r="16" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<circle cx="850" cy="240" r="16" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<circle cx="805" cy="195" r="16" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="130" y="300" font-size="16" text-anchor="middle" fill="#334155">4 ciclos de largo 1</text>
+<text x="370" y="300" font-size="16" text-anchor="middle" fill="#334155">2 fijos y 1 ciclo de largo 2</text>
+<text x="610" y="300" font-size="16" text-anchor="middle" fill="#334155">2 ciclos de largo 2</text>
+<text x="850" y="300" font-size="16" text-anchor="middle" fill="#334155">1 ciclo de largo 4</text>
+<text x="130" y="335" font-size="20" text-anchor="middle" fill="#1d4ed8" font-weight="bold">x1^4</text>
+<text x="370" y="335" font-size="20" text-anchor="middle" fill="#1d4ed8" font-weight="bold">x1^2 · x2</text>
+<text x="610" y="335" font-size="20" text-anchor="middle" fill="#1d4ed8" font-weight="bold">x2^2</text>
+<text x="850" y="335" font-size="20" text-anchor="middle" fill="#1d4ed8" font-weight="bold">x4</text>
+<text x="130" y="370" font-size="16" text-anchor="middle" fill="#0f172a">1 movimiento</text>
+<text x="370" y="370" font-size="16" text-anchor="middle" fill="#0f172a">2 movimientos</text>
+<text x="610" y="370" font-size="16" text-anchor="middle" fill="#0f172a">3 movimientos</text>
+<text x="850" y="370" font-size="16" text-anchor="middle" fill="#0f172a">2 movimientos</text>
+<text x="500" y="440" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Z(D4) = (x1^4 + 2 x1^2 x2 + 3 x2^2 + 2 x4) / 8</text>
+<text x="500" y="480" font-size="16" text-anchor="middle" fill="#334155">Una línea une los vértices de un mismo ciclo; los vértices sin línea son puntos fijos.</text>
+<text x="500" y="515" font-size="16" text-anchor="middle" fill="#334155">Cada ciclo se pinta de un solo color: de ahí sale k elevado al número de ciclos.</text>
+</svg>

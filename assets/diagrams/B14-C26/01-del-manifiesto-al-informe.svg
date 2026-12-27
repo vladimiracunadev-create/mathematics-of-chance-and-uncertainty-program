@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Del manifiesto al informe de una simulación reproducible</title>
+<desc>Cuatro cajas encadenadas: manifiesto con versión, semilla y parámetros; ejecución con generador portable; resultado y comparación con la teoría; huella SHA-256 del manifiesto con el resultado. Una segunda persona repite la ejecución y compara las huellas.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<defs>
+<marker id="flecha" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+<path d="M0,0 L10,4 L0,8 z" fill="#475569"/>
+</marker>
+</defs>
+<text x="500" y="46" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Una simulación que otro puede repetir</text>
+<text x="500" y="76" font-size="16" text-anchor="middle" fill="#475569">Todo lo necesario para repetirla cabe en el manifiesto</text>
+<rect x="30" y="130" width="205" height="150" rx="10" fill="#bfdbfe" stroke="#1e3a8a" stroke-width="2"/>
+<text x="132" y="165" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">1. Manifiesto</text>
+<text x="132" y="197" font-size="16" text-anchor="middle" fill="#0f172a">versión del código</text>
+<text x="132" y="221" font-size="16" text-anchor="middle" fill="#0f172a">generador y semilla</text>
+<text x="132" y="245" font-size="16" text-anchor="middle" fill="#0f172a">parámetros y N</text>
+<rect x="283" y="130" width="205" height="150" rx="10" fill="#fde68a" stroke="#92400e" stroke-width="2"/>
+<text x="385" y="165" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">2. Ejecución</text>
+<text x="385" y="197" font-size="16" text-anchor="middle" fill="#0f172a">generador portable</text>
+<text x="385" y="221" font-size="16" text-anchor="middle" fill="#0f172a">sin reloj ni azar</text>
+<text x="385" y="245" font-size="16" text-anchor="middle" fill="#0f172a">del sistema</text>
+<rect x="536" y="130" width="205" height="150" rx="10" fill="#bbf7d0" stroke="#166534" stroke-width="2"/>
+<text x="638" y="165" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">3. Resultado</text>
+<text x="638" y="197" font-size="16" text-anchor="middle" fill="#0f172a">cuenta observada</text>
+<text x="638" y="221" font-size="16" text-anchor="middle" fill="#0f172a">frente a la teórica</text>
+<text x="638" y="245" font-size="16" text-anchor="middle" fill="#0f172a">con su error típico</text>
+<rect x="789" y="130" width="181" height="150" rx="10" fill="#fecaca" stroke="#991b1b" stroke-width="2"/>
+<text x="880" y="165" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">4. Huella</text>
+<text x="880" y="197" font-size="16" text-anchor="middle" fill="#0f172a">SHA-256 del</text>
+<text x="880" y="221" font-size="16" text-anchor="middle" fill="#0f172a">manifiesto con</text>
+<text x="880" y="245" font-size="16" text-anchor="middle" fill="#0f172a">el resultado</text>
+<line x1="235" y1="205" x2="281" y2="205" stroke="#475569" stroke-width="2.5" marker-end="url(#flecha)"/>
+<line x1="488" y1="205" x2="534" y2="205" stroke="#475569" stroke-width="2.5" marker-end="url(#flecha)"/>
+<line x1="741" y1="205" x2="787" y2="205" stroke="#475569" stroke-width="2.5" marker-end="url(#flecha)"/>
+<rect x="30" y="350" width="940" height="150" rx="10" fill="#f1f5f9" stroke="#475569" stroke-width="2"/>
+<text x="500" y="386" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Repetición por otra persona</text>
+<text x="500" y="420" font-size="16" text-anchor="middle" fill="#0f172a">Mismo manifiesto, misma ejecución: la cuenta y la huella deben coincidir exactamente.</text>
+<text x="500" y="448" font-size="16" text-anchor="middle" fill="#0f172a">Otra semilla: la cuenta cambia, pero cae dentro del margen del error típico.</text>
+<text x="500" y="476" font-size="16" text-anchor="middle" fill="#0f172a">Si la cuenta exacta no coincide con el mismo manifiesto, algo se omitió.</text>
+</svg>

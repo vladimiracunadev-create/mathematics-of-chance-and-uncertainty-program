@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>El verificador detecta un bloque ausente en el plano de Fano</title>
+<desc>A la izquierda, seis bloques conservados y el séptimo tachado; a la derecha, un triángulo con los números 1, 3 y 7 cuyas tres parejas quedan sin cubrir.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="44" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Quitar un bloque deja tres parejas sin cubrir</text>
+<rect x="60" y="90" width="340" height="360" rx="10" fill="#e2e8f0" stroke="#334155" stroke-width="1.5"/>
+<text x="230" y="125" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Bloques</text>
+<text x="230" y="170" font-size="17" text-anchor="middle" fill="#0f172a">{1, 2, 4}</text>
+<text x="230" y="205" font-size="17" text-anchor="middle" fill="#0f172a">{2, 3, 5}</text>
+<text x="230" y="240" font-size="17" text-anchor="middle" fill="#0f172a">{3, 4, 6}</text>
+<text x="230" y="275" font-size="17" text-anchor="middle" fill="#0f172a">{4, 5, 7}</text>
+<text x="230" y="310" font-size="17" text-anchor="middle" fill="#0f172a">{5, 6, 1}</text>
+<text x="230" y="345" font-size="17" text-anchor="middle" fill="#0f172a">{6, 7, 2}</text>
+<text x="230" y="395" font-size="17" text-anchor="middle" fill="#b91c1c">{7, 1, 3} quitado</text>
+<line x1="150" y1="390" x2="310" y2="390" stroke="#b91c1c" stroke-width="2"/>
+<line x1="400" y1="270" x2="560" y2="270" stroke="#475569" stroke-width="3"/>
+<text x="480" y="250" font-size="16" text-anchor="middle" fill="#0f172a">verificador</text>
+<line x1="760" y1="150" x2="620" y2="390" stroke="#b91c1c" stroke-width="3" stroke-dasharray="10 8"/>
+<line x1="760" y1="150" x2="900" y2="390" stroke="#b91c1c" stroke-width="3" stroke-dasharray="10 8"/>
+<line x1="620" y1="390" x2="900" y2="390" stroke="#b91c1c" stroke-width="3" stroke-dasharray="10 8"/>
+<circle cx="760" cy="150" r="24" fill="#fde68a" stroke="#334155" stroke-width="1.5"/>
+<circle cx="620" cy="390" r="24" fill="#fde68a" stroke="#334155" stroke-width="1.5"/>
+<circle cx="900" cy="390" r="24" fill="#fde68a" stroke="#334155" stroke-width="1.5"/>
+<text x="760" y="157" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">7</text>
+<text x="620" y="397" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">1</text>
+<text x="900" y="397" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">3</text>
+<text x="730" y="480" font-size="16" text-anchor="middle" fill="#0f172a">Sin cubrir: (1, 3), (1, 7) y (3, 7).</text>
+<text x="500" y="525" font-size="16" text-anchor="middle" fill="#0f172a">Un solo grupo sin cubrir basta para refutar la afirmación de cobertura.</text>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Elegir cuatro de ocho objetos según cuántos son de la mitad izquierda</title>
+<desc>Ocho objetos repartidos en dos mitades de cuatro. Las barras muestran cuántas elecciones de cuatro objetos toman k de la izquierda y cuatro menos k de la derecha, para k de cero a cuatro: 1, 16, 36, 16 y 1, que suman 70, igual que el coeficiente binomial de ocho sobre cuatro.</desc>
+<rect x="0" y="0" width="1000" height="560" fill="#fbfaf7"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#1f2937" font-weight="bold">C(4,0)² + C(4,1)² + … + C(4,4)² = C(8,4)</text>
+<rect x="120" y="66" width="340" height="60" rx="8" fill="#dcfce7" stroke="#1f2937" stroke-width="1.5"/>
+<circle cx="180" cy="96" r="14" fill="#4b5563"/>
+<circle cx="250" cy="96" r="14" fill="#4b5563"/>
+<circle cx="320" cy="96" r="14" fill="#4b5563"/>
+<circle cx="390" cy="96" r="14" fill="#4b5563"/>
+<rect x="540" y="66" width="340" height="60" rx="8" fill="#dbeafe" stroke="#1f2937" stroke-width="1.5"/>
+<circle cx="600" cy="96" r="14" fill="#4b5563"/>
+<circle cx="670" cy="96" r="14" fill="#4b5563"/>
+<circle cx="740" cy="96" r="14" fill="#4b5563"/>
+<circle cx="810" cy="96" r="14" fill="#4b5563"/>
+<text x="290" y="150" font-size="16" text-anchor="middle" fill="#1f2937">Mitad izquierda: 4 objetos</text>
+<text x="710" y="150" font-size="16" text-anchor="middle" fill="#1f2937">Mitad derecha: 4 objetos</text>
+<line x1="70" y1="430" x2="940" y2="430" stroke="#4b5563" stroke-width="2"/>
+<rect x="120" y="406" width="100" height="24" fill="#dcfce7" stroke="#1f2937" stroke-width="1.5"/>
+<text x="170" y="396" font-size="22" text-anchor="middle" fill="#1f2937" font-weight="bold">1</text>
+<rect x="290" y="297" width="100" height="133" fill="#dbeafe" stroke="#1f2937" stroke-width="1.5"/>
+<text x="340" y="287" font-size="22" text-anchor="middle" fill="#1f2937" font-weight="bold">16</text>
+<rect x="460" y="210" width="100" height="220" fill="#fde7cf" stroke="#1f2937" stroke-width="1.5"/>
+<text x="510" y="200" font-size="22" text-anchor="middle" fill="#1f2937" font-weight="bold">36</text>
+<rect x="630" y="297" width="100" height="133" fill="#dbeafe" stroke="#1f2937" stroke-width="1.5"/>
+<text x="680" y="287" font-size="22" text-anchor="middle" fill="#1f2937" font-weight="bold">16</text>
+<rect x="800" y="406" width="100" height="24" fill="#dcfce7" stroke="#1f2937" stroke-width="1.5"/>
+<text x="850" y="396" font-size="22" text-anchor="middle" fill="#1f2937" font-weight="bold">1</text>
+<text x="170" y="458" font-size="17" text-anchor="middle" fill="#1f2937" font-weight="bold">k = 0</text>
+<text x="340" y="458" font-size="17" text-anchor="middle" fill="#1f2937" font-weight="bold">k = 1</text>
+<text x="510" y="458" font-size="17" text-anchor="middle" fill="#1f2937" font-weight="bold">k = 2</text>
+<text x="680" y="458" font-size="17" text-anchor="middle" fill="#1f2937" font-weight="bold">k = 3</text>
+<text x="850" y="458" font-size="17" text-anchor="middle" fill="#1f2937" font-weight="bold">k = 4</text>
+<text x="170" y="482" font-size="16" text-anchor="middle" fill="#4b5563">1 · 1</text>
+<text x="340" y="482" font-size="16" text-anchor="middle" fill="#4b5563">4 · 4</text>
+<text x="510" y="482" font-size="16" text-anchor="middle" fill="#4b5563">6 · 6</text>
+<text x="680" y="482" font-size="16" text-anchor="middle" fill="#4b5563">4 · 4</text>
+<text x="850" y="482" font-size="16" text-anchor="middle" fill="#4b5563">1 · 1</text>
+<text x="500" y="520" font-size="17" text-anchor="middle" fill="#1f2937">k de la izquierda y 4 − k de la derecha: C(4,k) · C(4,4−k) = C(4,k)². Total: 70.</text>
+<text x="500" y="546" font-size="15" text-anchor="middle" fill="#4b5563">Cada barra agrupa las elecciones con el mismo número de objetos de la izquierda.</text>
+</svg>

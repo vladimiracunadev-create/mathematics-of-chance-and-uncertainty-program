@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Hueco y exceso con ocho puntos y bloques de tres</title>
+<desc>Con ocho puntos hay 28 pares. Un empaquetamiento de 8 bloques usa 24 pares y deja 4 de hueco. Una cobertura de 11 bloques hace 33 usos de pares: 28 distintos más 5 de exceso. Cada 20 píxeles representan un uso de un par.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" font-weight="bold" text-anchor="middle" fill="#0f172a">Contabilidad de pares con v = 8 y k = 3</text>
+<text x="500" y="76" font-size="17" text-anchor="middle" fill="#334155">Cada 20 píxeles de largo representan un uso de un par. Hay 28 pares distintos.</text>
+<text x="40" y="136" font-size="18" font-weight="bold" fill="#1d4ed8">Empaquetamiento de 8 bloques</text>
+<rect x="40" y="150" width="480" height="40" fill="#93c5fd" stroke="#1d4ed8" stroke-width="2"/>
+<text x="280" y="177" font-size="18" text-anchor="middle" fill="#0f172a">24 usos, cada uno de un par distinto</text>
+<rect x="520" y="150" width="80" height="40" fill="#e2e8f0" stroke="#64748b" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="560" y="177" font-size="18" text-anchor="middle" fill="#334155">4 libres</text>
+<text x="620" y="177" font-size="17" fill="#0f172a">= 28 − 3·8</text>
+<text x="40" y="266" font-size="18" font-weight="bold" fill="#15803d">Cobertura de 11 bloques</text>
+<rect x="40" y="280" width="560" height="40" fill="#86efac" stroke="#15803d" stroke-width="2"/>
+<text x="320" y="307" font-size="18" text-anchor="middle" fill="#0f172a">28 pares cubiertos al menos una vez</text>
+<rect x="600" y="280" width="100" height="40" fill="#fdba74" stroke="#c2410c" stroke-width="2"/>
+<text x="650" y="307" font-size="18" text-anchor="middle" fill="#0f172a">5 de más</text>
+<text x="720" y="307" font-size="17" fill="#0f172a">= 3·11 − 28</text>
+<text x="40" y="468" font-size="17" fill="#334155">Los 28 pares caben exactamente en la línea de 560 píxeles.</text>
+<text x="40" y="496" font-size="17" fill="#334155">El hueco es lo que le sobra al empaquetamiento; el exceso es lo que le sobra a la cobertura.</text>
+<text x="40" y="524" font-size="17" fill="#334155">Solo si ambos valen cero hay un sistema de Steiner, y para v = 8 y k = 3 no existe.</text>
+</svg>

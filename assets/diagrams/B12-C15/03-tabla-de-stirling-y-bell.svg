@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Tabla de números de Stirling de segunda clase y sumas por filas que dan los números de Bell</title>
+<desc>Tabla con n de 1 a 6 en filas y k de 1 a 6 en columnas. La fila n igual a 4 está resaltada: 1, 7, 6, 1, con suma 15. Las sumas por filas son 1, 2, 5, 15, 52 y 203.</desc>
+<rect x="0" y="0" width="1000" height="560" fill="#fbfaf7"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#1f2937" font-weight="bold">Stirling de segunda clase S(n, k) y su suma B(n)</text>
+<rect x="60" y="270" width="880" height="48" fill="#fde7cf" stroke="#1f2937" stroke-width="2"/>
+<text x="110" y="100" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="bold">n \ k</text>
+<text x="260" y="100" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="bold">1</text>
+<text x="360" y="100" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="bold">2</text>
+<text x="460" y="100" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="bold">3</text>
+<text x="560" y="100" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="bold">4</text>
+<text x="660" y="100" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="bold">5</text>
+<text x="760" y="100" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="bold">6</text>
+<text x="880" y="100" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="bold">B(n)</text>
+<line x1="60" y1="116" x2="940" y2="116" stroke="#1f2937" stroke-width="1.5"/>
+<text x="110" y="156" font-size="19" text-anchor="middle" fill="#1f2937">1</text><text x="260" y="156" font-size="19" text-anchor="middle" fill="#1f2937">1</text><text x="880" y="156" font-size="19" text-anchor="middle" fill="#1f2937" font-weight="bold">1</text>
+<text x="110" y="208" font-size="19" text-anchor="middle" fill="#1f2937">2</text><text x="260" y="208" font-size="19" text-anchor="middle" fill="#1f2937">1</text><text x="360" y="208" font-size="19" text-anchor="middle" fill="#1f2937">1</text><text x="880" y="208" font-size="19" text-anchor="middle" fill="#1f2937" font-weight="bold">2</text>
+<text x="110" y="260" font-size="19" text-anchor="middle" fill="#1f2937">3</text><text x="260" y="260" font-size="19" text-anchor="middle" fill="#1f2937">1</text><text x="360" y="260" font-size="19" text-anchor="middle" fill="#1f2937">3</text><text x="460" y="260" font-size="19" text-anchor="middle" fill="#1f2937">1</text><text x="880" y="260" font-size="19" text-anchor="middle" fill="#1f2937" font-weight="bold">5</text>
+<text x="110" y="302" font-size="19" text-anchor="middle" fill="#1f2937" font-weight="bold">4</text><text x="260" y="302" font-size="19" text-anchor="middle" fill="#1f2937" font-weight="bold">1</text><text x="360" y="302" font-size="19" text-anchor="middle" fill="#1f2937" font-weight="bold">7</text><text x="460" y="302" font-size="19" text-anchor="middle" fill="#1f2937" font-weight="bold">6</text><text x="560" y="302" font-size="19" text-anchor="middle" fill="#1f2937" font-weight="bold">1</text><text x="880" y="302" font-size="19" text-anchor="middle" fill="#1f2937" font-weight="bold">15</text>
+<text x="110" y="354" font-size="19" text-anchor="middle" fill="#1f2937">5</text><text x="260" y="354" font-size="19" text-anchor="middle" fill="#1f2937">1</text><text x="360" y="354" font-size="19" text-anchor="middle" fill="#1f2937">15</text><text x="460" y="354" font-size="19" text-anchor="middle" fill="#1f2937">25</text><text x="560" y="354" font-size="19" text-anchor="middle" fill="#1f2937">10</text><text x="660" y="354" font-size="19" text-anchor="middle" fill="#1f2937">1</text><text x="880" y="354" font-size="19" text-anchor="middle" fill="#1f2937" font-weight="bold">52</text>
+<text x="110" y="406" font-size="19" text-anchor="middle" fill="#1f2937">6</text><text x="260" y="406" font-size="19" text-anchor="middle" fill="#1f2937">1</text><text x="360" y="406" font-size="19" text-anchor="middle" fill="#1f2937">31</text><text x="460" y="406" font-size="19" text-anchor="middle" fill="#1f2937">90</text><text x="560" y="406" font-size="19" text-anchor="middle" fill="#1f2937">65</text><text x="660" y="406" font-size="19" text-anchor="middle" fill="#1f2937">15</text><text x="760" y="406" font-size="19" text-anchor="middle" fill="#1f2937">1</text><text x="880" y="406" font-size="19" text-anchor="middle" fill="#1f2937" font-weight="bold">203</text>
+<line x1="60" y1="426" x2="940" y2="426" stroke="#1f2937" stroke-width="1.5"/>
+<text x="500" y="466" font-size="17" text-anchor="middle" fill="#1f2937">Regla: S(n, k) = k · S(n−1, k) + S(n−1, k−1). Ejemplo: S(6, 3) = 3 · 25 + 15 = 90.</text>
+<text x="500" y="496" font-size="17" text-anchor="middle" fill="#1f2937">La fila n = 4 (resaltada) reproduce la figura anterior: 1 + 7 + 6 + 1 = 15.</text>
+<text x="500" y="526" font-size="15" text-anchor="middle" fill="#4b5563">Las casillas vacías valen cero: no hay particiones de n elementos en más de n bloques.</text>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Casillas que prohíben una implicación y una equivalencia</title>
+<desc>Dos tablas de cuatro casillas según P y Q sean verdaderas o falsas: la implicación prohíbe una casilla y la equivalencia prohíbe dos.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Qué prohíbe cada tipo de restricción</text>
+<text x="130" y="95" font-size="18" fill="#0f172a" font-weight="bold">Implicación: P implica Q</text>
+<text x="130" y="120" font-size="15" fill="#334155">Ejemplo: Edge implica Windows</text>
+<text x="195" y="162" font-size="15" text-anchor="middle" fill="#0f172a">Q verdadera</text>
+<text x="335" y="162" font-size="15" text-anchor="middle" fill="#0f172a">Q falsa</text>
+<text x="20" y="230" font-size="15" fill="#0f172a">P verdadera</text>
+<text x="20" y="330" font-size="15" fill="#0f172a">P falsa</text>
+<rect x="130" y="175" width="130" height="100" fill="#bbf7d0" stroke="#166534" stroke-width="1.5"/>
+<rect x="270" y="175" width="130" height="100" fill="#fecaca" stroke="#991b1b" stroke-width="1.5"/>
+<rect x="130" y="285" width="130" height="100" fill="#bbf7d0" stroke="#166534" stroke-width="1.5"/>
+<rect x="270" y="285" width="130" height="100" fill="#bbf7d0" stroke="#166534" stroke-width="1.5"/>
+<text x="195" y="232" font-size="16" text-anchor="middle" fill="#0f172a">válida</text>
+<text x="335" y="232" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">prohibida</text>
+<text x="195" y="342" font-size="16" text-anchor="middle" fill="#0f172a">válida</text>
+<text x="335" y="342" font-size="16" text-anchor="middle" fill="#0f172a">válida</text>
+<text x="610" y="95" font-size="18" fill="#0f172a" font-weight="bold">Equivalencia: P si y solo si Q</text>
+<text x="610" y="120" font-size="15" fill="#334155">Ejemplo: offline si y solo si sin red</text>
+<text x="675" y="162" font-size="15" text-anchor="middle" fill="#0f172a">Q verdadera</text>
+<text x="815" y="162" font-size="15" text-anchor="middle" fill="#0f172a">Q falsa</text>
+<text x="500" y="230" font-size="15" fill="#0f172a">P verdadera</text>
+<text x="500" y="330" font-size="15" fill="#0f172a">P falsa</text>
+<rect x="610" y="175" width="130" height="100" fill="#bbf7d0" stroke="#166534" stroke-width="1.5"/>
+<rect x="750" y="175" width="130" height="100" fill="#fecaca" stroke="#991b1b" stroke-width="1.5"/>
+<rect x="610" y="285" width="130" height="100" fill="#fecaca" stroke="#991b1b" stroke-width="1.5"/>
+<rect x="750" y="285" width="130" height="100" fill="#bbf7d0" stroke="#166534" stroke-width="1.5"/>
+<text x="675" y="232" font-size="16" text-anchor="middle" fill="#0f172a">válida</text>
+<text x="815" y="232" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">prohibida</text>
+<text x="675" y="342" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">prohibida</text>
+<text x="815" y="342" font-size="16" text-anchor="middle" fill="#0f172a">válida</text>
+<text x="500" y="440" font-size="17" text-anchor="middle" fill="#0f172a">Una implicación prohíbe una de las cuatro casillas; una equivalencia, dos.</text>
+<text x="500" y="475" font-size="17" text-anchor="middle" fill="#0f172a">Cada restricción del modelo se traduce en combinaciones prohibidas.</text>
+<text x="500" y="510" font-size="17" text-anchor="middle" fill="#0f172a">El generador debe conocerlas antes de elegir los casos.</text>
+</svg>
