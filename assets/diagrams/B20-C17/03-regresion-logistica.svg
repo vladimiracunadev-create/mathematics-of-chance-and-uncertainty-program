@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Curva logística de una regresión con intercepto menos 1 y pendiente 2</title>
+<desc>Curva en S de la probabilidad de éxito frente a la variable x entre menos 2 y 2. Pasa por 0,5 en x igual a 0,5, vale 0,27 en x igual a 0 y 0,73 en x igual a 1. A la derecha, tres cajas explican el modelo de log-momios lineales, el factor 7,39 por unidad y el ajuste a datos sintéticos.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="21" text-anchor="middle" fill="#0f172a" font-weight="bold">Regresión logística: la probabilidad es una S, el log de los momios una recta</text>
+<line x1="100" y1="460" x2="600" y2="460" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="140" x2="100" y2="460" stroke="#334155" stroke-width="2"/>
+<line x1="95" y1="300" x2="600" y2="300" stroke="#94a3b8" stroke-width="1" stroke-dasharray="6 6"/>
+<text x="90" y="466" font-size="16" text-anchor="end" fill="#0f172a">0</text>
+<text x="90" y="306" font-size="16" text-anchor="end" fill="#0f172a">0,5</text>
+<text x="90" y="146" font-size="16" text-anchor="end" fill="#0f172a">1</text>
+<text x="100" y="484" font-size="16" text-anchor="middle" fill="#0f172a">-2</text>
+<text x="225" y="484" font-size="16" text-anchor="middle" fill="#0f172a">-1</text>
+<text x="350" y="484" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<text x="475" y="484" font-size="16" text-anchor="middle" fill="#0f172a">1</text>
+<text x="600" y="484" font-size="16" text-anchor="middle" fill="#0f172a">2</text>
+<text x="350" y="520" font-size="17" text-anchor="middle" fill="#0f172a">Variable x</text>
+<text x="350" y="120" font-size="17" text-anchor="middle" fill="#0f172a">P(y = 1 | x) = 1 / (1 + e^(1 - 2x))</text>
+<path d="M100,458 L116,457 L131,456 L147,455 L162,454 L178,453 L194,451 L209,448 L225,445 L241,441 L256,436 L272,429 L288,422 L303,413 L319,402 L334,389 L350,374 L366,357 L381,339 L397,320 L412,300 L428,280 L444,261 L459,243 L475,226 L491,211 L506,198 L522,187 L538,178 L553,171 L569,164 L584,159 L600,155" fill="none" stroke="#2563eb" stroke-width="4"/>
+<line x1="412" y1="300" x2="412" y2="460" stroke="#16a34a" stroke-width="2" stroke-dasharray="6 6"/>
+<circle cx="412" cy="300" r="8" fill="#16a34a"/>
+<text x="425" y="440" font-size="16" fill="#16a34a" font-weight="bold">x = 0,5: mitad y mitad</text>
+<circle cx="350" cy="374" r="7" fill="#92400e"/>
+<text x="335" y="366" font-size="16" text-anchor="end" fill="#92400e">x = 0: 0,27</text>
+<circle cx="475" cy="226" r="7" fill="#92400e"/>
+<text x="496" y="262" font-size="16" fill="#92400e">x = 1: 0,73</text>
+<rect x="640" y="100" width="330" height="110" fill="#dbeafe" stroke="#1e3a8a" stroke-width="2"/>
+<text x="805" y="130" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Modelo</text>
+<text x="805" y="160" font-size="16" text-anchor="middle" fill="#0f172a">log de los momios = a + b x</text>
+<text x="805" y="186" font-size="16" text-anchor="middle" fill="#0f172a">con a = -1 y b = 2</text>
+<rect x="640" y="230" width="330" height="110" fill="#fde68a" stroke="#92400e" stroke-width="2"/>
+<text x="805" y="260" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Lectura de la pendiente</text>
+<text x="805" y="290" font-size="16" text-anchor="middle" fill="#0f172a">cada unidad de x multiplica</text>
+<text x="805" y="316" font-size="16" text-anchor="middle" fill="#0f172a">los momios por e^2 = 7,39</text>
+<rect x="640" y="360" width="330" height="110" fill="#dcfce7" stroke="#166534" stroke-width="2"/>
+<text x="805" y="390" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Datos sintéticos, n = 2000</text>
+<text x="805" y="420" font-size="16" text-anchor="middle" fill="#0f172a">Newton recupera a = -0,973</text>
+<text x="805" y="446" font-size="16" text-anchor="middle" fill="#0f172a">y b = 2,030</text>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Tasa de riesgo de la Weibull con escala 1000 y formas 0,5, 1, 2 y 3</title>
+<desc>Cuatro curvas de la tasa de riesgo en función del tiempo, de 0 a 2000 horas. Con forma 0,5 el riesgo decrece. Con forma 1 es constante en 0,001 por hora. Con forma 2 crece en línea recta. Con forma 3 crece cada vez más rápido, hasta 0,012 a las 2000 horas.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La forma k decide si el componente rejuvenece, no envejece o se desgasta</text>
+<line x1="100" y1="460" x2="920" y2="460" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="460" x2="100" y2="100" stroke="#334155" stroke-width="2"/>
+<polyline fill="none" stroke="#9d174d" stroke-width="3" points="116,390 140,416 180,429 220,434 260,438 300,440 340,442 380,443 420,444 460,445 500,446 540,447 580,447 620,448 660,448 700,449 740,449 780,449 820,450 860,450 900,450"/>
+<polyline fill="none" stroke="#0369a1" stroke-width="3" points="116,432 900,432"/>
+<polyline fill="none" stroke="#b45309" stroke-width="3" points="116,458 140,454 180,449 220,443 260,438 300,432 340,426 380,421 420,415 460,410 500,404 540,398 580,393 620,387 660,382 700,376 740,370 780,365 820,359 860,354 900,348"/>
+<polyline fill="none" stroke="#15803d" stroke-width="3" points="116,460 140,459 180,457 220,452 260,447 300,439 340,430 380,419 420,406 460,392 500,376 540,358 580,339 620,318 660,295 700,271 740,245 780,217 820,188 860,157 900,124"/>
+<g font-size="16" fill="#0f172a" text-anchor="middle">
+<text x="100" y="486">0</text>
+<text x="300" y="486">500</text>
+<text x="500" y="486">1000</text>
+<text x="700" y="486">1500</text>
+<text x="900" y="486">2000</text>
+</g>
+<g font-size="16" fill="#0f172a" text-anchor="end">
+<text x="88" y="465">0</text>
+<text x="88" y="437">0,001</text>
+<text x="88" y="381">0,003</text>
+<text x="88" y="325">0,005</text>
+<text x="88" y="213">0,009</text>
+<text x="88" y="129">0,012</text>
+</g>
+<rect x="130" y="100" width="330" height="170" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<line x1="145" y1="135" x2="185" y2="135" stroke="#9d174d" stroke-width="4"/>
+<text x="195" y="141" font-size="16" fill="#0f172a">k = 0,5: riesgo decreciente</text>
+<line x1="145" y1="170" x2="185" y2="170" stroke="#0369a1" stroke-width="4"/>
+<text x="195" y="176" font-size="16" fill="#0f172a">k = 1: constante (exponencial)</text>
+<line x1="145" y1="205" x2="185" y2="205" stroke="#b45309" stroke-width="4"/>
+<text x="195" y="211" font-size="16" fill="#0f172a">k = 2: crece en línea recta</text>
+<line x1="145" y1="240" x2="185" y2="240" stroke="#15803d" stroke-width="4"/>
+<text x="195" y="246" font-size="16" fill="#0f172a">k = 3: crece cada vez más</text>
+<text x="500" y="525" font-size="16" text-anchor="middle" fill="#475569">Riesgo por hora; escala 1000 horas en las cuatro curvas.</text>
+</svg>

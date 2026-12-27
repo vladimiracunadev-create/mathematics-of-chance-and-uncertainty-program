@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>La media muestral de una Pareto según alfa y tamaño de muestra</title>
+<desc>Tres paneles con barras: media muestral con cien, diez mil y un millón de datos. Con alfa igual a 3 las barras se acercan a la media teórica 1,5. Con alfa igual a 1,5 suben despacio hacia 3. Con alfa igual a 0,8 crecen sin llegar a ningún valor, porque la media no existe.</desc>
+<rect width="1000" height="560" fill="#f7f4ec"/>
+<text x="500" y="38" font-size="22" text-anchor="middle" font-weight="bold" fill="#2b2b2b">Promediar más datos no siempre estabiliza el promedio</text>
+<rect x="40" y="80" width="280" height="340" fill="#ffffff" stroke="#999999"/>
+<rect x="360" y="80" width="280" height="340" fill="#ffffff" stroke="#999999"/>
+<rect x="680" y="80" width="280" height="340" fill="#ffffff" stroke="#999999"/>
+<text x="180" y="108" font-size="16" text-anchor="middle" font-weight="bold" fill="#222222">alfa = 3 (escala 0 a 2)</text>
+<text x="500" y="108" font-size="16" text-anchor="middle" font-weight="bold" fill="#222222">alfa = 1,5 (escala 0 a 4)</text>
+<text x="820" y="108" font-size="16" text-anchor="middle" font-weight="bold" fill="#222222">alfa = 0,8 (escala 0 a 300)</text>
+<rect x="70" y="203.5" width="50" height="186.5" fill="#0b4f6c"/>
+<rect x="140" y="198.5" width="50" height="191.5" fill="#0b4f6c"/>
+<rect x="210" y="198.2" width="50" height="191.8" fill="#0b4f6c"/>
+<line x1="50" y1="198.2" x2="310" y2="198.2" stroke="#c0392b" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="305" y="190" font-size="14" text-anchor="end" fill="#c0392b">media teórica 1,5</text>
+<rect x="390" y="196.9" width="50" height="193.1" fill="#8a2e6e"/>
+<rect x="460" y="153" width="50" height="237" fill="#8a2e6e"/>
+<rect x="530" y="141.6" width="50" height="248.4" fill="#8a2e6e"/>
+<line x1="370" y1="156.3" x2="630" y2="156.3" stroke="#c0392b" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="560" y="70" font-size="14" text-anchor="middle" fill="#c0392b">media teórica 3</text>
+<rect x="710" y="363.3" width="50" height="26.7" fill="#3a7d22"/>
+<rect x="780" y="350.7" width="50" height="39.3" fill="#3a7d22"/>
+<rect x="850" y="119" width="50" height="271" fill="#3a7d22"/>
+<text x="95" y="228" font-size="14" text-anchor="middle" fill="#ffffff">1,458</text>
+<text x="165" y="228" font-size="14" text-anchor="middle" fill="#ffffff">1,498</text>
+<text x="235" y="228" font-size="14" text-anchor="middle" fill="#ffffff">1,501</text>
+<text x="415" y="226" font-size="14" text-anchor="middle" fill="#ffffff">2,479</text>
+<text x="485" y="190" font-size="14" text-anchor="middle" fill="#ffffff">3,043</text>
+<text x="555" y="190" font-size="14" text-anchor="middle" fill="#ffffff">3,187</text>
+<text x="735" y="356" font-size="14" text-anchor="middle" fill="#222222">26,9</text>
+<text x="805" y="344" font-size="14" text-anchor="middle" fill="#222222">39,5</text>
+<text x="875" y="145" font-size="14" text-anchor="middle" fill="#ffffff">272,7</text>
+<text x="95" y="412" font-size="14" text-anchor="middle" fill="#222222">n = 100</text>
+<text x="165" y="412" font-size="14" text-anchor="middle" fill="#222222">n = 10^4</text>
+<text x="235" y="412" font-size="14" text-anchor="middle" fill="#222222">n = 10^6</text>
+<text x="415" y="412" font-size="14" text-anchor="middle" fill="#222222">n = 100</text>
+<text x="485" y="412" font-size="14" text-anchor="middle" fill="#222222">n = 10^4</text>
+<text x="555" y="412" font-size="14" text-anchor="middle" fill="#222222">n = 10^6</text>
+<text x="735" y="412" font-size="14" text-anchor="middle" fill="#222222">n = 100</text>
+<text x="805" y="412" font-size="14" text-anchor="middle" fill="#222222">n = 10^4</text>
+<text x="875" y="412" font-size="14" text-anchor="middle" fill="#222222">n = 10^6</text>
+<text x="500" y="454" font-size="16" text-anchor="middle" fill="#222222">Con alfa = 3 la media converge deprisa. Con alfa = 1,5 converge, pero con una lentitud desesperante.</text>
+<text x="500" y="480" font-size="16" text-anchor="middle" fill="#222222">Con alfa = 0,8 no hay nada a lo que converger: la media sigue creciendo con la muestra.</text>
+<text x="500" y="516" font-size="14" text-anchor="middle" fill="#555555">Una sola simulación con semilla fija; otra semilla daría otros valores, con la misma pauta. Datos sintéticos.</text>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Densidades gamma con tasa 1 y formas 1, 2, 3 y 5</title>
+<desc>Cuatro curvas gamma con la misma tasa. Con forma 1 es la exponencial, que parte de la altura 1 y decae. Con formas 2, 3 y 5 la curva parte de cero, sube hasta un máximo en forma menos uno y decae con una cola derecha cada vez más simétrica.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La forma k decide cómo arranca la curva y dónde está su cima</text>
+<line x1="100" y1="460" x2="920" y2="460" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="460" x2="100" y2="80" stroke="#334155" stroke-width="2"/>
+<polyline fill="none" stroke="#9d174d" stroke-width="3" points="100,80 117,164 133,230 167,320 200,375 233,409 267,429 300,441 333,449 367,453 400,456 433,457 467,458 500,459 533,459 567,460 900,460"/>
+<polyline fill="none" stroke="#0369a1" stroke-width="3" points="100,460 133,345 167,320 200,333 233,357 267,382 300,403 333,420 367,432 400,441 433,447 467,451 500,454 533,456 567,458 600,458 633,459 667,459 700,460 900,460"/>
+<polyline fill="none" stroke="#b45309" stroke-width="3" points="100,460 133,431 167,390 200,365 233,357 267,363 300,375 333,390 367,404 400,417 433,428 467,437 500,443 533,448 567,452 600,454 633,456 667,457 700,458 733,459 767,459 800,459 833,460 900,460"/>
+<polyline fill="none" stroke="#15803d" stroke-width="3" points="100,460 133,459 167,454 200,442 233,426 267,409 300,396 333,388 367,386 400,388 433,393 467,401 500,409 533,418 567,425 600,432 633,438 667,443 700,447 733,450 767,453 800,455 833,456 867,457 900,458"/>
+<g font-size="16" fill="#0f172a" text-anchor="middle">
+<text x="100" y="486">0</text>
+<text x="300" y="486">3</text>
+<text x="500" y="486">6</text>
+<text x="700" y="486">9</text>
+<text x="900" y="486">12</text>
+</g>
+<g font-size="16" fill="#0f172a" text-anchor="end">
+<text x="88" y="465">0</text>
+<text x="88" y="85">1</text>
+</g>
+<rect x="590" y="90" width="330" height="190" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<line x1="605" y1="125" x2="645" y2="125" stroke="#9d174d" stroke-width="4"/>
+<text x="655" y="131" font-size="16" fill="#0f172a">k = 1: exponencial, moda 0</text>
+<line x1="605" y1="165" x2="645" y2="165" stroke="#0369a1" stroke-width="4"/>
+<text x="655" y="171" font-size="16" fill="#0f172a">k = 2: moda 1</text>
+<line x1="605" y1="205" x2="645" y2="205" stroke="#b45309" stroke-width="4"/>
+<text x="655" y="211" font-size="16" fill="#0f172a">k = 3: moda 2</text>
+<line x1="605" y1="245" x2="645" y2="245" stroke="#15803d" stroke-width="4"/>
+<text x="655" y="251" font-size="16" fill="#0f172a">k = 5: moda 4</text>
+<text x="500" y="525" font-size="16" text-anchor="middle" fill="#475569">Con tasa 1, la media es k y la varianza también es k; cada curva tiene área 1.</text>
+</svg>

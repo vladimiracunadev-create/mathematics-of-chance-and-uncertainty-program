@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Sesgo del estimador de máxima verosimilitud con cinco datos</title>
+<desc>A la izquierda, tres barras para la tasa exponencial: valor verdadero 0,5, media simulada 0,6274 y valor teórico 0,625. A la derecha, tres barras para la varianza normal: valor verdadero 4, media simulada 3,1739 y valor teórico 3,2. Con cinco datos, la tasa se sobreestima y la varianza se subestima.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Máxima verosimilitud puede tener sesgo con muestras pequeñas</text>
+<text x="270" y="85" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Tasa exponencial, n = 5</text>
+<line x1="70" y1="420" x2="480" y2="420" stroke="#334155" stroke-width="2"/>
+<rect x="90" y="241" width="90" height="179" fill="#93c5fd" stroke="#334155" stroke-width="1.5"/>
+<rect x="200" y="196" width="90" height="224" fill="#b45309" stroke="#334155" stroke-width="1.5"/>
+<rect x="310" y="197" width="90" height="223" fill="#fde68a" stroke="#334155" stroke-width="1.5"/>
+<text x="135" y="233" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">0,5</text>
+<text x="245" y="188" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">0,6274</text>
+<text x="355" y="189" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">0,625</text>
+<text x="135" y="448" font-size="16" text-anchor="middle" fill="#0f172a">verdadero</text>
+<text x="245" y="448" font-size="16" text-anchor="middle" fill="#0f172a">simulado</text>
+<text x="355" y="448" font-size="16" text-anchor="middle" fill="#0f172a">teórico</text>
+<text x="770" y="85" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Varianza normal, n = 5</text>
+<line x1="540" y1="420" x2="950" y2="420" stroke="#334155" stroke-width="2"/>
+<rect x="560" y="198" width="90" height="222" fill="#93c5fd" stroke="#334155" stroke-width="1.5"/>
+<rect x="670" y="244" width="90" height="176" fill="#b45309" stroke="#334155" stroke-width="1.5"/>
+<rect x="780" y="242" width="90" height="178" fill="#fde68a" stroke="#334155" stroke-width="1.5"/>
+<text x="605" y="190" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">4</text>
+<text x="715" y="236" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">3,1739</text>
+<text x="825" y="234" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">3,2</text>
+<text x="605" y="448" font-size="16" text-anchor="middle" fill="#0f172a">verdadero</text>
+<text x="715" y="448" font-size="16" text-anchor="middle" fill="#0f172a">simulado</text>
+<text x="825" y="448" font-size="16" text-anchor="middle" fill="#0f172a">teórico</text>
+<text x="500" y="490" font-size="16" text-anchor="middle" fill="#475569">Promedio de 20 000 muestras de cinco datos; el valor teórico es 0,5·n/(n−1) y 4·(n−1)/n</text>
+<text x="500" y="525" font-size="16" text-anchor="middle" fill="#475569">El sesgo se reduce al crecer n, pero con pocos datos no es despreciable</text>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Probabilidad de superar x en escala log-log: Pareto frente a exponencial</title>
+<desc>Gráfico con ambos ejes en escala logarítmica. Las Pareto con alfa uno, dos y tres son rectas de pendiente menos alfa. Una exponencial desplazada cae en picado y toca el fondo del gráfico poco después de x igual a veinte. A la derecha, dos cifras de ejemplo.</desc>
+<rect width="1000" height="560" fill="#f7f4ec"/>
+<text x="500" y="38" font-size="22" text-anchor="middle" font-weight="bold" fill="#2b2b2b">En escala log-log, la cola de Pareto es una recta</text>
+<rect x="90" y="90" width="520" height="380" fill="#ffffff" stroke="#999999"/>
+<line x1="263.3" y1="90" x2="263.3" y2="470" stroke="#e3e3e3"/>
+<line x1="436.7" y1="90" x2="436.7" y2="470" stroke="#e3e3e3"/>
+<line x1="90" y1="216.7" x2="610" y2="216.7" stroke="#e3e3e3"/>
+<line x1="90" y1="343.3" x2="610" y2="343.3" stroke="#e3e3e3"/>
+<text x="90" y="494" font-size="14" text-anchor="middle" fill="#444444">1</text>
+<text x="263.3" y="494" font-size="14" text-anchor="middle" fill="#444444">10</text>
+<text x="436.7" y="494" font-size="14" text-anchor="middle" fill="#444444">100</text>
+<text x="610" y="494" font-size="14" text-anchor="middle" fill="#444444">1000</text>
+<text x="84" y="95" font-size="14" text-anchor="end" fill="#444444">1</text>
+<text x="84" y="221" font-size="14" text-anchor="end" fill="#444444">10^-3</text>
+<text x="84" y="348" font-size="14" text-anchor="end" fill="#444444">10^-6</text>
+<text x="84" y="475" font-size="14" text-anchor="end" fill="#444444">10^-9</text>
+<text x="350" y="522" font-size="15" text-anchor="middle" fill="#2b2b2b">umbral x (mínimo igual a 1)</text>
+<text x="40" y="280" font-size="15" text-anchor="middle" fill="#2b2b2b" transform="rotate(-90 40 280)">probabilidad de superar x</text>
+<line x1="90" y1="90" x2="610" y2="216.7" stroke="#8a2e6e" stroke-width="3"/>
+<line x1="90" y1="90" x2="610" y2="343.3" stroke="#0b4f6c" stroke-width="3"/>
+<line x1="90" y1="90" x2="610" y2="470" stroke="#3a7d22" stroke-width="3"/>
+<polyline fill="none" stroke="#c0392b" stroke-width="3" stroke-dasharray="8 5" points="90.0,90.0 107.3,94.7 124.7,100.7 142.0,108.2 159.3,117.7 176.7,129.6 194.0,144.7 211.3,163.6 228.7,187.4 246.0,217.3 263.3,255.0 280.7,302.5 298.0,362.3 315.3,437.5 332.7,470.0"/>
+<text x="540" y="140" font-size="15" text-anchor="end" fill="#8a2e6e" font-weight="bold">alfa = 1</text>
+<text x="540" y="228" font-size="15" text-anchor="end" fill="#0b4f6c" font-weight="bold">alfa = 2</text>
+<text x="540" y="320" font-size="15" text-anchor="end" fill="#3a7d22" font-weight="bold">alfa = 3</text>
+<text x="338" y="440" font-size="15" fill="#c0392b" font-weight="bold">1 + exponencial</text>
+<rect x="640" y="90" width="320" height="380" rx="10" fill="#ffffff" stroke="#999999"/>
+<text x="800" y="124" font-size="17" text-anchor="middle" font-weight="bold" fill="#2b2b2b">Cómo leerlo</text>
+<text x="660" y="160" font-size="15" fill="#222222">Pareto con alfa = 2:</text>
+<text x="660" y="186" font-size="15" fill="#222222">P(X &gt; 10) = 0,01</text>
+<text x="660" y="212" font-size="15" fill="#222222">P(X &gt; 100) = 0,0001</text>
+<text x="660" y="246" font-size="15" fill="#222222">Subir el umbral 10 veces</text>
+<text x="660" y="270" font-size="15" fill="#222222">solo divide la cola entre 100.</text>
+<text x="660" y="304" font-size="15" fill="#222222">Exponencial 1 + Exp(1):</text>
+<text x="660" y="330" font-size="15" fill="#222222">P(X &gt; 10) = 0,00012</text>
+<text x="660" y="356" font-size="15" fill="#222222">P(X &gt; 100) = 1,0e-43</text>
+<text x="660" y="392" font-size="15" fill="#222222">La pendiente de la recta es</text>
+<text x="660" y="416" font-size="15" fill="#222222">menos alfa: mide el peso</text>
+<text x="660" y="440" font-size="15" fill="#222222">de la cola.</text>
+<text x="500" y="548" font-size="14" text-anchor="middle" fill="#555555">Cifras calculadas con el laboratorio de la clase. Datos sintéticos.</text>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Densidades de Weibull con escala 1000 y formas 1, 2 y 3</title>
+<desc>Tres densidades entre 0 y 2500 horas. Con forma 1 es la exponencial, que decae desde 0,001. Con forma 2 sube hasta un máximo cerca de 707 horas y decae. Con forma 3 el máximo está cerca de 874 horas y la curva es casi simétrica.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La misma escala con tres formas: de la exponencial a la casi campana</text>
+<line x1="100" y1="460" x2="920" y2="460" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="460" x2="100" y2="90" stroke="#334155" stroke-width="2"/>
+<polyline fill="none" stroke="#0369a1" stroke-width="3" points="100,160 132,189 164,214 196,238 228,259 260,278 292,295 324,311 356,325 388,338 420,350 452,360 484,370 516,378 548,386 580,393 612,399 644,405 676,410 708,415 740,419 772,423 804,427 836,430 868,433 900,435"/>
+<polyline fill="none" stroke="#b45309" stroke-width="3" points="100,460 132,401 164,345 196,295 228,255 260,226 292,209 324,203 356,207 388,220 420,239 452,263 484,289 516,316 548,342 580,365 612,386 644,403 676,418 708,429 740,438 772,445 804,450 836,453 868,455 900,457"/>
+<polyline fill="none" stroke="#15803d" stroke-width="3" points="100,460 132,451 164,424 196,381 228,325 260,261 292,199 324,147 356,115 388,108 420,129 452,172 484,230 516,291 548,347 580,391 612,422 644,441 676,451 708,457 740,459 772,460 804,460 836,460 868,460 900,460"/>
+<g font-size="16" fill="#0f172a" text-anchor="middle">
+<text x="100" y="486">0</text>
+<text x="260" y="486">500</text>
+<text x="420" y="486">1000</text>
+<text x="580" y="486">1500</text>
+<text x="740" y="486">2000</text>
+<text x="900" y="486">2500</text>
+</g>
+<rect x="640" y="90" width="290" height="150" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<line x1="655" y1="125" x2="695" y2="125" stroke="#0369a1" stroke-width="4"/>
+<text x="705" y="131" font-size="16" fill="#0f172a">k = 1: media 1000</text>
+<line x1="655" y1="165" x2="695" y2="165" stroke="#b45309" stroke-width="4"/>
+<text x="705" y="171" font-size="16" fill="#0f172a">k = 2: media 886</text>
+<line x1="655" y1="205" x2="695" y2="205" stroke="#15803d" stroke-width="4"/>
+<text x="705" y="211" font-size="16" fill="#0f172a">k = 3: media 893</text>
+<text x="500" y="525" font-size="16" text-anchor="middle" fill="#475569">Horas hasta el fallo de un componente ficticio; cada curva tiene área 1.</text>
+</svg>

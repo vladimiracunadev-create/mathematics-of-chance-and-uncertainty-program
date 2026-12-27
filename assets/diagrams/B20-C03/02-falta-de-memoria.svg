@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>La falta de memoria de la exponencial</title>
+<desc>Dos paneles con la misma curva de supervivencia exponencial de tasa 2. A la izquierda, la curva desde el instante cero con las alturas 0,3679, 0,1353 y 0,0498 en las horas 0,5, 1 y 1,5. A la derecha, la misma curva reiniciada tras haber esperado una hora, donde el valor tras media hora más vuelve a ser 0,3679.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Haber esperado una hora no cambia lo que falta</text>
+<text x="300" y="82" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Desde el inicio: P(X &gt; x)</text>
+<line x1="80" y1="440" x2="540" y2="440" stroke="#334155" stroke-width="2"/>
+<line x1="80" y1="440" x2="80" y2="120" stroke="#334155" stroke-width="2"/>
+<polyline fill="none" stroke="#0369a1" stroke-width="3" points="80,140 99,206 118,258 136,298 155,330 174,354 192,373 211,388 230,399 249,408 268,415 286,421 305,425 324,428 342,431 361,433 380,435 399,436 418,437 436,437 455,438 474,438 492,439 511,439 530,439"/>
+<circle cx="155" cy="330" r="6" fill="#b45309"/>
+<circle cx="230" cy="399" r="6" fill="#b45309"/>
+<circle cx="305" cy="425" r="6" fill="#b45309"/>
+<line x1="230" y1="440" x2="230" y2="399" stroke="#b45309" stroke-width="2" stroke-dasharray="5 4"/>
+<line x1="305" y1="440" x2="305" y2="425" stroke="#b45309" stroke-width="2" stroke-dasharray="5 4"/>
+<g font-size="16" fill="#0f172a" text-anchor="middle">
+<text x="80" y="464">0</text>
+<text x="155" y="464">0,5</text>
+<text x="230" y="464">1</text>
+<text x="305" y="464">1,5</text>
+<text x="530" y="464">3</text>
+</g>
+<text x="165" y="320" font-size="16" fill="#0f172a">0,3679</text>
+<text x="240" y="385" font-size="16" fill="#0f172a">0,1353</text>
+<text x="315" y="418" font-size="16" fill="#0f172a">0,0498</text>
+<text x="300" y="500" font-size="16" text-anchor="middle" fill="#0f172a">0,0498 / 0,1353 = 0,3679</text>
+<text x="770" y="82" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Sabiendo que X &gt; 1: P(X &gt; 1 + t | X &gt; 1)</text>
+<line x1="560" y1="440" x2="980" y2="440" stroke="#334155" stroke-width="2"/>
+<line x1="560" y1="440" x2="560" y2="120" stroke="#334155" stroke-width="2"/>
+<polyline fill="none" stroke="#0369a1" stroke-width="3" points="560,140 576,206 592,258 609,298 625,330 641,354 658,373 674,388 690,399 706,408 722,415 739,421 755,425 771,428 788,431 804,433 820,435 836,436 852,437 869,437 885,438 901,438 918,439 934,439 950,439"/>
+<circle cx="625" cy="330" r="6" fill="#b45309"/>
+<line x1="625" y1="440" x2="625" y2="330" stroke="#b45309" stroke-width="2" stroke-dasharray="5 4"/>
+<g font-size="16" fill="#0f172a" text-anchor="middle">
+<text x="560" y="464">0</text>
+<text x="625" y="464">0,5</text>
+<text x="950" y="464">3</text>
+</g>
+<text x="635" y="320" font-size="16" fill="#0f172a">0,3679</text>
+<text x="770" y="500" font-size="16" text-anchor="middle" fill="#0f172a">t: tiempo adicional a partir de la hora 1</text>
+<text x="770" y="200" font-size="16" text-anchor="middle" fill="#0f172a">Misma curva: el reloj se reinicia.</text>
+</svg>

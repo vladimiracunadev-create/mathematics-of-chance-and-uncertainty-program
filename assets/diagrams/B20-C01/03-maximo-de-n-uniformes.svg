@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Función acumulada del máximo de n uniformes</title>
+<desc>Cuatro curvas sobre el intervalo de 0 a 1 que muestran la probabilidad de que el máximo de n uniformes no supere x. Para n igual a 1 es la diagonal; para n igual a 2, 5 y 20 la curva se pega cada vez más al eje horizontal y sube casi en vertical cerca de 1.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">El máximo de n uniformes se arrima a 1: P(M ≤ x) = x elevado a n</text>
+<line x1="100" y1="480" x2="620" y2="480" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="480" x2="100" y2="70" stroke="#334155" stroke-width="2"/>
+<text x="84" y="485" font-size="16" text-anchor="end" fill="#0f172a">0</text>
+<text x="84" y="285" font-size="16" text-anchor="end" fill="#0f172a">0,5</text>
+<text x="84" y="85" font-size="16" text-anchor="end" fill="#0f172a">1</text>
+<text x="100" y="508" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<text x="350" y="508" font-size="16" text-anchor="middle" fill="#0f172a">0,5</text>
+<text x="600" y="508" font-size="16" text-anchor="middle" fill="#0f172a">1</text>
+<polyline fill="none" stroke="#475569" stroke-width="3" points="100,480 125,460 150,440 175,420 200,400 225,380 250,360 275,340 300,320 325,300 350,280 375,260 400,240 425,220 450,200 475,180 500,160 525,140 550,120 575,100 600,80"/>
+<polyline fill="none" stroke="#0369a1" stroke-width="3" points="100,480 125,479 150,476 175,471 200,464 225,455 250,444 275,431 300,416 325,399 350,380 375,359 400,336 425,311 450,284 475,255 500,223 525,191 550,156 575,119 600,80"/>
+<polyline fill="none" stroke="#b45309" stroke-width="3" points="100,480 125,479 150,479 175,479 200,479 225,479 250,479 275,477 300,475 325,472 350,467 375,459 400,448 425,433 450,412 475,385 500,348 525,302 550,243 575,170 600,80"/>
+<polyline fill="none" stroke="#9d174d" stroke-width="3" points="100,480 125,480 150,480 175,480 200,479 225,479 250,479 275,479 300,479 325,479 350,479 375,479 400,479 425,479 450,479 475,478 500,475 525,464 550,431 575,336 600,80"/>
+<rect x="680" y="110" width="290" height="250" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="825" y="145" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Número de uniformes</text>
+<line x1="700" y1="185" x2="750" y2="185" stroke="#475569" stroke-width="4"/>
+<text x="765" y="191" font-size="16" fill="#0f172a">n = 1 (diagonal)</text>
+<line x1="700" y1="225" x2="750" y2="225" stroke="#0369a1" stroke-width="4"/>
+<text x="765" y="231" font-size="16" fill="#0f172a">n = 2</text>
+<line x1="700" y1="265" x2="750" y2="265" stroke="#b45309" stroke-width="4"/>
+<text x="765" y="271" font-size="16" fill="#0f172a">n = 5</text>
+<line x1="700" y1="305" x2="750" y2="305" stroke="#9d174d" stroke-width="4"/>
+<text x="765" y="311" font-size="16" fill="#0f172a">n = 20</text>
+<text x="825" y="400" font-size="16" text-anchor="middle" fill="#0f172a">Con n = 5, P(M ≤ 0,9) = 0,59049.</text>
+<text x="825" y="430" font-size="16" text-anchor="middle" fill="#0f172a">Con n = 20, esa misma</text>
+<text x="825" y="455" font-size="16" text-anchor="middle" fill="#0f172a">probabilidad cae a 0,1216.</text>
+</svg>

@@ -3,9 +3,9 @@
 
 # 📘 Bloque 21 — Estadística descriptiva
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 462 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 488 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-462-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-488-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -120,22 +120,22 @@ Ningún dato cambió entre los dos paneles. Cambió solo el marco, y con él la 
 | [B21-C03 — Moda](B21-C03.md) | ✅ desarrollada | B18 |
 | [B21-C04 — Cuantiles](B21-C04.md) | ✅ desarrollada | B18 |
 | [B21-C05 — Rango](B21-C05.md) | ✅ desarrollada | B18 |
-| [B21-C06 — Desviación](B21-C06.md) | 📝 ficha (por desarrollar) | B18 |
+| [B21-C06 — Desviación](B21-C06.md) | ✅ desarrollada | B18 |
 | [B21-C07 — Asimetría](B21-C07.md) | ✅ desarrollada | B18 |
 | [B21-C08 — Curtosis](B21-C08.md) | ✅ desarrollada | B18 |
 | [B21-C09 — Histogramas](B21-C09.md) | ✅ desarrollada | B18 |
 | [B21-C10 — Valores atípicos](B21-C10.md) | ✅ desarrollada | B18 |
-| [B21-C11 — Escalas de medición](B21-C11.md) | 📝 ficha (por desarrollar) | B18 |
-| [B21-C12 — Tablas de frecuencia acumulada](B21-C12.md) | 📝 ficha (por desarrollar) | B18 |
+| [B21-C11 — Escalas de medición](B21-C11.md) | ✅ desarrollada | B18 |
+| [B21-C12 — Tablas de frecuencia acumulada](B21-C12.md) | ✅ desarrollada | B18 |
 | [B21-C13 — Media ponderada y geométrica](B21-C13.md) | ✅ desarrollada | B18 |
 | [B21-C14 — Varianza muestral frente a poblacional](B21-C14.md) | ✅ desarrollada | B18 |
-| [B21-C15 — IQR y desviación absoluta mediana](B21-C15.md) | 📝 ficha (por desarrollar) | B18 |
-| [B21-C16 — Diagramas de caja](B21-C16.md) | 📝 ficha (por desarrollar) | B18 |
-| [B21-C17 — ECDF](B21-C17.md) | 📝 ficha (por desarrollar) | B18 |
-| [B21-C18 — Gráficos de dispersión](B21-C18.md) | 📝 ficha (por desarrollar) | B18 |
-| [B21-C19 — Asociación lineal y no lineal](B21-C19.md) | 📝 ficha (por desarrollar) | B18 |
-| [B21-C20 — Estadística por subgrupos](B21-C20.md) | 📝 ficha (por desarrollar) | B18 |
-| [B21-C21 — Datos faltantes y calidad descriptiva](B21-C21.md) | 📝 ficha (por desarrollar) | B18 |
+| [B21-C15 — IQR y desviación absoluta mediana](B21-C15.md) | ✅ desarrollada | B18 |
+| [B21-C16 — Diagramas de caja](B21-C16.md) | ✅ desarrollada | B18 |
+| [B21-C17 — ECDF](B21-C17.md) | ✅ desarrollada | B18 |
+| [B21-C18 — Gráficos de dispersión](B21-C18.md) | ✅ desarrollada | B18 |
+| [B21-C19 — Asociación lineal y no lineal](B21-C19.md) | ✅ desarrollada | B18 |
+| [B21-C20 — Estadística por subgrupos](B21-C20.md) | ✅ desarrollada | B18 |
+| [B21-C21 — Datos faltantes y calidad descriptiva](B21-C21.md) | ✅ desarrollada | B18 |
 | [B21-C22 — Visualizaciones engañosas y ejes truncados](B21-C22.md) | 📝 ficha (por desarrollar) | B18 |
 <!-- clases:fin -->
 

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Correlación del gráfico Q-Q normal: ruido de datos normales frente a señal de datos exponenciales</title>
+<desc>Eje horizontal de 0,80 a 1,00. Para datos normales con 10, 20, 50 y 200 puntos se muestra un segmento entre el percentil 5 y la mediana de la correlación del gráfico Q-Q. Sobre el mismo eje, dos rombos marcan la mediana de la correlación de datos exponenciales con 20 y 200 puntos, que cae a la izquierda de todo el ruido normal correspondiente.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Con pocos datos, el ruido normal se parece a una desviación</text>
+<line x1="100" y1="430" x2="900" y2="430" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="100" x2="100" y2="430" stroke="#cbd5e1" stroke-width="1.5"/>
+<line x1="500" y1="100" x2="500" y2="430" stroke="#cbd5e1" stroke-width="1.5"/>
+<line x1="700" y1="100" x2="700" y2="430" stroke="#cbd5e1" stroke-width="1.5"/>
+<line x1="900" y1="100" x2="900" y2="430" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="100" y="458" font-size="16" text-anchor="middle" fill="#0f172a">0,80</text>
+<text x="300" y="458" font-size="16" text-anchor="middle" fill="#0f172a">0,85</text>
+<text x="500" y="458" font-size="16" text-anchor="middle" fill="#0f172a">0,90</text>
+<text x="700" y="458" font-size="16" text-anchor="middle" fill="#0f172a">0,95</text>
+<text x="900" y="458" font-size="16" text-anchor="middle" fill="#0f172a">1,00</text>
+<text x="500" y="488" font-size="16" text-anchor="middle" fill="#475569">correlación entre cuantiles teóricos y datos ordenados</text>
+<text x="85" y="140" font-size="18" text-anchor="end" fill="#0f172a" font-weight="bold">n = 10</text>
+<line x1="571" y1="135" x2="776" y2="135" stroke="#1d4ed8" stroke-width="6"/>
+<circle cx="776" cy="135" r="9" fill="#1d4ed8"/>
+<text x="85" y="205" font-size="18" text-anchor="end" fill="#0f172a" font-weight="bold">n = 20</text>
+<line x1="702" y1="200" x2="822" y2="200" stroke="#1d4ed8" stroke-width="6"/>
+<circle cx="822" cy="200" r="9" fill="#1d4ed8"/>
+<text x="85" y="270" font-size="18" text-anchor="end" fill="#0f172a" font-weight="bold">n = 50</text>
+<line x1="801" y1="265" x2="859" y2="265" stroke="#1d4ed8" stroke-width="6"/>
+<circle cx="859" cy="265" r="9" fill="#1d4ed8"/>
+<text x="85" y="335" font-size="18" text-anchor="end" fill="#0f172a" font-weight="bold">n = 200</text>
+<line x1="873" y1="330" x2="888" y2="330" stroke="#1d4ed8" stroke-width="6"/>
+<circle cx="888" cy="330" r="9" fill="#1d4ed8"/>
+<polygon points="576,385 592,400 576,415 560,400" fill="#b45309"/>
+<polygon points="523,385 539,400 523,415 507,400" fill="#b45309"/>
+<text x="95" y="406" font-size="14" text-anchor="end" fill="#b45309" font-weight="bold">exponencial</text>
+<text x="595" y="378" font-size="16" fill="#b45309" font-weight="bold">n = 20: 0,919</text>
+<text x="345" y="406" font-size="16" fill="#b45309" font-weight="bold">n = 200: 0,906</text>
+<text x="120" y="110" font-size="16" fill="#0f172a">Datos normales: de la barra izquierda (percentil 5) al punto (mediana)</text>
+<text x="500" y="525" font-size="16" text-anchor="middle" fill="#475569">Con n = 200 las situaciones se separan; con n = 20, una de cada veinte exponenciales llega a 0,970 y parece normal</text>
+</svg>

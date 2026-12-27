@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Mapa de relaciones entre F, S, f, h y H</title>
+<desc>Cinco cajas conectadas por flechas: la acumulada F, la supervivencia S, la densidad f, el riesgo acumulado H y el riesgo h. Cada flecha lleva la fórmula que pasa de una función a la otra, y una caja inferior indica el cociente h igual a f dividido entre S.</desc>
+<defs>
+<marker id="p" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#334155"/></marker>
+</defs>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cinco descripciones de la misma ley</text>
+<rect x="50" y="100" width="220" height="100" rx="10" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+<text x="160" y="140" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">F(t)</text>
+<text x="160" y="172" font-size="16" text-anchor="middle" fill="#0f172a">P(T ≤ t)</text>
+<rect x="390" y="100" width="220" height="100" rx="10" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="500" y="140" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">S(t)</text>
+<text x="500" y="172" font-size="16" text-anchor="middle" fill="#0f172a">P(T &gt; t)</text>
+<rect x="730" y="100" width="220" height="100" rx="10" fill="#dcfce7" stroke="#334155" stroke-width="2"/>
+<text x="840" y="140" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">f(t)</text>
+<text x="840" y="172" font-size="16" text-anchor="middle" fill="#0f172a">densidad</text>
+<line x1="270" y1="150" x2="388" y2="150" stroke="#334155" stroke-width="2.5" marker-end="url(#p)"/>
+<text x="330" y="132" font-size="16" text-anchor="middle" fill="#0f172a">1 − F</text>
+<line x1="610" y1="150" x2="728" y2="150" stroke="#334155" stroke-width="2.5" marker-end="url(#p)"/>
+<text x="670" y="132" font-size="16" text-anchor="middle" fill="#0f172a">−S′</text>
+<rect x="390" y="340" width="220" height="100" rx="10" fill="#fee2e2" stroke="#334155" stroke-width="2"/>
+<text x="500" y="380" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">H(t)</text>
+<text x="500" y="412" font-size="16" text-anchor="middle" fill="#0f172a">riesgo acumulado</text>
+<rect x="50" y="340" width="220" height="100" rx="10" fill="#ede9fe" stroke="#334155" stroke-width="2"/>
+<text x="160" y="380" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">h(t)</text>
+<text x="160" y="412" font-size="16" text-anchor="middle" fill="#0f172a">riesgo instantáneo</text>
+<rect x="730" y="340" width="220" height="100" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="840" y="380" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">h = f / S</text>
+<text x="840" y="412" font-size="16" text-anchor="middle" fill="#0f172a">cociente directo</text>
+<line x1="500" y1="200" x2="500" y2="338" stroke="#334155" stroke-width="2.5" marker-end="url(#p)"/>
+<text x="515" y="275" font-size="16" fill="#0f172a">H = −ln S</text>
+<line x1="388" y1="390" x2="272" y2="390" stroke="#334155" stroke-width="2.5" marker-end="url(#p)"/>
+<text x="330" y="372" font-size="16" text-anchor="middle" fill="#0f172a">H′</text>
+<line x1="840" y1="200" x2="840" y2="338" stroke="#334155" stroke-width="2.5" marker-end="url(#p)"/>
+<text x="855" y="275" font-size="16" fill="#0f172a">÷ S(t)</text>
+<text x="500" y="495" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Camino de vuelta: S(t) = exp(−H(t)) y H(t) = integral de h entre 0 y t</text>
+<text x="500" y="527" font-size="16" text-anchor="middle" fill="#475569">Conocida una de las cinco, las otras cuatro quedan determinadas</text>
+</svg>

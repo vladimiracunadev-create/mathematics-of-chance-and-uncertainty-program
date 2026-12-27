@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>El producto de densidades se desploma y la suma de logaritmos no</title>
+<desc>Gráfico del logaritmo decimal del producto de n factores iguales a 0,2 en función de n, de 0 a 1000. Es una recta que baja hasta menos 699. Una horizontal en menos 307,65 marca el menor número normal que representa un ordenador de doble precisión; la recta la cruza con n igual a 441. Dos puntos marcan el producto de densidades normales simuladas con 100 y con 1000 datos.</desc>
+<rect width="1000" height="560" fill="#f7f4ec"/>
+<text x="500" y="38" font-size="22" text-anchor="middle" font-weight="bold" fill="#2b2b2b">Multiplicar densidades agota los números del ordenador</text>
+<rect x="80" y="90" width="540" height="380" fill="#ffffff" stroke="#999999"/>
+<rect x="80" y="257" width="540" height="213" fill="#f4c7c3" fill-opacity="0.45"/>
+<line x1="80" y1="257" x2="620" y2="257" stroke="#c0392b" stroke-width="2" stroke-dasharray="7 5"/>
+<line x1="80" y1="90" x2="620" y2="469.5" stroke="#0b4f6c" stroke-width="3"/>
+<line x1="318" y1="257" x2="318" y2="470" stroke="#c0392b" stroke-width="2" stroke-dasharray="3 3"/>
+<circle cx="134" cy="118.7" r="6" fill="#8a2e6e"/>
+<circle cx="620" cy="421.2" r="6" fill="#8a2e6e"/>
+<text x="144" y="112" font-size="14" fill="#8a2e6e" font-weight="bold">100 datos: 10^-52,8</text>
+<text x="612" y="410" font-size="14" text-anchor="end" fill="#8a2e6e" font-weight="bold">1000 datos: 10^-610</text>
+<text x="326" y="246" font-size="14" fill="#c0392b" font-weight="bold">n = 441</text>
+<text x="480" y="282" font-size="14" text-anchor="middle" fill="#c0392b">el ordenador ya no distingue esto de cero</text>
+<text x="90" y="249" font-size="14" fill="#c0392b">límite: 10^-307,65</text>
+<text x="500" y="160" font-size="15" text-anchor="middle" fill="#0b4f6c" font-weight="bold">0,2 elevado a n</text>
+<text x="80" y="494" font-size="14" text-anchor="middle" fill="#444444">0</text>
+<text x="350" y="494" font-size="14" text-anchor="middle" fill="#444444">500</text>
+<text x="620" y="494" font-size="14" text-anchor="middle" fill="#444444">1000</text>
+<text x="350" y="520" font-size="15" text-anchor="middle" fill="#2b2b2b">número de datos n</text>
+<text x="40" y="280" font-size="15" text-anchor="middle" fill="#2b2b2b" transform="rotate(-90 40 280)">logaritmo decimal del producto</text>
+<rect x="650" y="90" width="310" height="380" rx="10" fill="#ffffff" stroke="#999999"/>
+<text x="805" y="122" font-size="17" text-anchor="middle" font-weight="bold" fill="#2b2b2b">Lo que se guarda</text>
+<text x="670" y="156" font-size="15" fill="#222222">Producto de 1000 factores</text>
+<text x="670" y="180" font-size="15" fill="#222222">0,2: se almacena como 0,0.</text>
+<text x="670" y="218" font-size="15" fill="#222222">Suma de sus logaritmos:</text>
+<text x="670" y="242" font-size="15" fill="#222222">1000 por ln 0,2 = -1609,44.</text>
+<text x="670" y="280" font-size="15" fill="#222222">Densidades normales de 1000</text>
+<text x="670" y="304" font-size="15" fill="#222222">datos sintéticos: el producto</text>
+<text x="670" y="328" font-size="15" fill="#222222">sale 0,0; la suma de</text>
+<text x="670" y="352" font-size="15" fill="#222222">logaritmos, -1404,887.</text>
+<text x="670" y="394" font-size="15" fill="#222222">El primer n con 0,2^n igual a</text>
+<text x="670" y="418" font-size="15" fill="#222222">cero exacto es 463.</text>
+<text x="500" y="548" font-size="14" text-anchor="middle" fill="#555555">Cifras del laboratorio de la clase. Datos sintéticos.</text>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cuatro formas de la distribución beta sobre el intervalo de 0 a 1</title>
+<desc>Cuatro paneles. Beta con parámetros 0,5 y 0,5 tiene forma de U y se dispara en los extremos. Beta con parámetros 1 y 1 es la uniforme, una recta horizontal. Beta con parámetros 2 y 5 es asimétrica con la moda en 0,2. Beta con parámetros 5 y 5 es una campana simétrica centrada en 0,5.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="34" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Los dos parámetros moldean la densidad entre 0 y 1</text>
+<text x="250" y="76" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">a = 0,5 y b = 0,5: forma de U</text>
+<line x1="60" y1="260" x2="440" y2="260" stroke="#334155" stroke-width="2"/>
+<line x1="60" y1="260" x2="60" y2="90" stroke="#334155" stroke-width="2"/>
+<polyline fill="none" stroke="#9d174d" stroke-width="3" points="64,90 79,161 98,188 117,199 136,206 155,210 174,213 193,215 212,216 231,216 250,217 269,216 288,216 307,215 326,213 345,210 364,206 383,199 402,188 421,161 436,90"/>
+<text x="250" y="150" font-size="14" text-anchor="middle" fill="#475569">la curva sale del recuadro en 0 y en 1</text>
+<text x="720" y="76" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">a = 1 y b = 1: uniforme</text>
+<line x1="540" y1="260" x2="920" y2="260" stroke="#334155" stroke-width="2"/>
+<line x1="540" y1="260" x2="540" y2="90" stroke="#334155" stroke-width="2"/>
+<polyline fill="none" stroke="#0369a1" stroke-width="3" points="540,192 920,192"/>
+<text x="730" y="180" font-size="14" text-anchor="middle" fill="#475569">densidad igual a 1</text>
+<text x="250" y="326" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">a = 2 y b = 5: asimétrica a la derecha</text>
+<line x1="60" y1="510" x2="440" y2="510" stroke="#334155" stroke-width="2"/>
+<line x1="60" y1="510" x2="60" y2="340" stroke="#334155" stroke-width="2"/>
+<polyline fill="none" stroke="#b45309" stroke-width="3" points="64,490 79,427 98,376 117,350 136,343 155,349 174,363 193,383 212,404 231,426 250,446 269,464 288,479 307,490 326,498 345,504 364,507 383,509 402,510 421,510 436,510"/>
+<text x="330" y="400" font-size="14" text-anchor="start" fill="#475569">moda 0,2 y media 0,2857</text>
+<text x="720" y="326" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">a = 5 y b = 5: campana simétrica</text>
+<line x1="540" y1="510" x2="920" y2="510" stroke="#334155" stroke-width="2"/>
+<line x1="540" y1="510" x2="540" y2="340" stroke="#334155" stroke-width="2"/>
+<polyline fill="none" stroke="#15803d" stroke-width="3" points="544,510 559,510 578,507 597,499 616,482 635,457 654,427 673,395 692,368 711,349 730,343 749,349 768,368 787,395 806,427 825,457 844,482 863,499 882,507 901,510 916,510"/>
+<g font-size="14" fill="#0f172a" text-anchor="middle">
+<text x="60" y="280">0</text>
+<text x="440" y="280">1</text>
+<text x="540" y="280">0</text>
+<text x="920" y="280">1</text>
+<text x="60" y="530">0</text>
+<text x="440" y="530">1</text>
+<text x="540" y="530">0</text>
+<text x="920" y="530">1</text>
+</g>
+</svg>

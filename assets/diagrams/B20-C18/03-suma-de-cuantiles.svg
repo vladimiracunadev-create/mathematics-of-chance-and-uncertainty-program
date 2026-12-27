@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cuantil del total de un proyecto frente a la suma de los cuantiles de sus tareas</title>
+<desc>Barras agrupadas para cuatro niveles de probabilidad. Para 0,5 el total vale 22,04 días y la suma de cuantiles 21,46. Para 0,8 vale 25,78 frente a 27,90. Para 0,9 vale 27,75 frente a 31,15. Para 0,95 vale 29,31 frente a 33,45. Sumar los cuantiles altos sobreestima el cuantil del total.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Sumar percentiles de las tareas no da el percentil del proyecto</text>
+<line x1="90" y1="460" x2="940" y2="460" stroke="#334155" stroke-width="2"/>
+<line x1="90" y1="100" x2="90" y2="460" stroke="#334155" stroke-width="2"/>
+<text x="80" y="466" font-size="16" text-anchor="end" fill="#0f172a">15</text>
+<text x="80" y="296" font-size="16" text-anchor="end" fill="#0f172a">25</text>
+<text x="80" y="126" font-size="16" text-anchor="end" fill="#0f172a">35</text>
+<line x1="85" y1="290" x2="940" y2="290" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="6 6"/>
+<line x1="85" y1="120" x2="940" y2="120" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="6 6"/>
+<rect x="130" y="340" width="70" height="120" fill="#60a5fa" stroke="#1e3a8a" stroke-width="2"/>
+<rect x="210" y="350" width="70" height="110" fill="#fbbf24" stroke="#92400e" stroke-width="2"/>
+<rect x="340" y="277" width="70" height="183" fill="#60a5fa" stroke="#1e3a8a" stroke-width="2"/>
+<rect x="420" y="241" width="70" height="219" fill="#fbbf24" stroke="#92400e" stroke-width="2"/>
+<rect x="550" y="243" width="70" height="217" fill="#60a5fa" stroke="#1e3a8a" stroke-width="2"/>
+<rect x="630" y="185" width="70" height="275" fill="#fbbf24" stroke="#92400e" stroke-width="2"/>
+<rect x="760" y="217" width="70" height="243" fill="#60a5fa" stroke="#1e3a8a" stroke-width="2"/>
+<rect x="840" y="146" width="70" height="314" fill="#fbbf24" stroke="#92400e" stroke-width="2"/>
+<text x="165" y="330" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">22,04</text>
+<text x="245" y="340" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">21,46</text>
+<text x="375" y="267" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">25,78</text>
+<text x="455" y="231" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">27,90</text>
+<text x="585" y="233" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">27,75</text>
+<text x="665" y="175" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">31,15</text>
+<text x="795" y="207" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">29,31</text>
+<text x="875" y="136" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">33,45</text>
+<text x="205" y="488" font-size="18" text-anchor="middle" fill="#0f172a">nivel 0,50</text>
+<text x="415" y="488" font-size="18" text-anchor="middle" fill="#0f172a">nivel 0,80</text>
+<text x="625" y="488" font-size="18" text-anchor="middle" fill="#0f172a">nivel 0,90</text>
+<text x="835" y="488" font-size="18" text-anchor="middle" fill="#0f172a">nivel 0,95</text>
+<rect x="150" y="62" width="30" height="20" fill="#60a5fa" stroke="#1e3a8a" stroke-width="2"/>
+<text x="190" y="79" font-size="17" fill="#0f172a">cuantil del total simulado</text>
+<rect x="500" y="62" width="30" height="20" fill="#fbbf24" stroke="#92400e" stroke-width="2"/>
+<text x="540" y="79" font-size="17" fill="#0f172a">suma de cuantiles de las tareas</text>
+<text x="500" y="535" font-size="17" text-anchor="middle" fill="#0f172a">Días; tres tareas triangulares independientes, 200 000 simulaciones.</text>
+</svg>

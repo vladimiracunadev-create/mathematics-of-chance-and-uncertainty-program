@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Esperas exponenciales y conteo de Poisson sobre una línea de tiempo</title>
+<desc>Línea de tiempo de una hora con cinco llamadas ilustrativas. Las separaciones entre llamadas consecutivas son las esperas, que siguen una exponencial. El número de llamadas dentro de la hora, que aquí es cuatro, sigue una distribución de Poisson. Debajo, la tabla de los valores exactos de Poisson para media 2.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Esperas exponenciales y conteos de Poisson son la misma historia</text>
+<rect x="100" y="160" width="700" height="60" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+<line x1="60" y1="190" x2="940" y2="190" stroke="#334155" stroke-width="2"/>
+<g font-size="16" fill="#0f172a" text-anchor="middle">
+<text x="100" y="250">0</text>
+<text x="800" y="250">1 hora</text>
+<text x="184" y="148">llamada 1</text>
+<text x="387" y="148">llamada 2</text>
+<text x="485" y="148">llamada 3</text>
+<text x="751" y="148">llamada 4</text>
+<text x="940" y="148">llamada 5</text>
+</g>
+<circle cx="184" cy="190" r="9" fill="#b45309"/>
+<circle cx="387" cy="190" r="9" fill="#b45309"/>
+<circle cx="485" cy="190" r="9" fill="#b45309"/>
+<circle cx="751" cy="190" r="9" fill="#b45309"/>
+<circle cx="940" cy="190" r="9" fill="#9d174d"/>
+<g font-size="16" fill="#0f172a" text-anchor="middle">
+<text x="142" y="288">T1</text>
+<text x="285" y="288">T2</text>
+<text x="436" y="288">T3</text>
+<text x="618" y="288">T4</text>
+<text x="845" y="288">T5</text>
+</g>
+<text x="500" y="325" font-size="18" text-anchor="middle" fill="#0f172a">Cada espera T es exponencial de tasa 2 y las esperas son independientes.</text>
+<text x="450" y="355" font-size="18" text-anchor="middle" fill="#0f172a">En la hora caben 4 llamadas (la quinta cae fuera): el conteo es Poisson de media 2.</text>
+<rect x="150" y="390" width="700" height="130" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="420" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Conteo N de llamadas en una hora, media 2</text>
+<g font-size="16" fill="#0f172a" text-anchor="middle">
+<text x="240" y="455">N = 0</text>
+<text x="340" y="455">N = 1</text>
+<text x="440" y="455">N = 2</text>
+<text x="540" y="455">N = 3</text>
+<text x="640" y="455">N = 4</text>
+<text x="760" y="455">N de 5 o más</text>
+<text x="240" y="490">0,1353</text>
+<text x="340" y="490">0,2707</text>
+<text x="440" y="490">0,2707</text>
+<text x="540" y="490">0,1804</text>
+<text x="640" y="490">0,0902</text>
+<text x="760" y="490">0,0527</text>
+</g>
+<text x="500" y="540" font-size="14" text-anchor="middle" fill="#475569">Las cinco llamadas son un dibujo ilustrativo, no un resultado de simulación.</text>
+</svg>

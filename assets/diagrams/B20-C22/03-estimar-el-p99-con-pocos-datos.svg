@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Estimación del percentil 99 con 100 y con 1000 datos</title>
+<desc>Eje horizontal de 5 a 13. Una línea vertical marca el percentil 99 verdadero, 9,21. Para 100 datos, la media de las estimaciones es 8,36 con desviación 1,58. Para 1000 datos, la media es 9,10 con desviación 0,62. El intervalo de media más y menos una desviación es mucho más estrecho con 1000 datos.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">El percentil 99 se estima mal con pocos datos</text>
+<line x1="100" y1="400" x2="900" y2="400" stroke="#334155" stroke-width="2"/>
+<text x="100" y="428" font-size="16" text-anchor="middle" fill="#0f172a">5</text>
+<text x="300" y="428" font-size="16" text-anchor="middle" fill="#0f172a">7</text>
+<text x="500" y="428" font-size="16" text-anchor="middle" fill="#0f172a">9</text>
+<text x="700" y="428" font-size="16" text-anchor="middle" fill="#0f172a">11</text>
+<text x="900" y="428" font-size="16" text-anchor="middle" fill="#0f172a">13</text>
+<line x1="521" y1="90" x2="521" y2="400" stroke="#b91c1c" stroke-width="3" stroke-dasharray="8 6"/>
+<text x="535" y="110" font-size="16" fill="#b91c1c" font-weight="bold">verdadero: 9,21</text>
+<text x="100" y="175" font-size="18" fill="#0f172a" font-weight="bold">100 datos por muestra</text>
+<line x1="279" y1="215" x2="594" y2="215" stroke="#1d4ed8" stroke-width="5"/>
+<line x1="279" y1="203" x2="279" y2="227" stroke="#1d4ed8" stroke-width="4"/>
+<line x1="594" y1="203" x2="594" y2="227" stroke="#1d4ed8" stroke-width="4"/>
+<circle cx="436" cy="215" r="9" fill="#1d4ed8"/>
+<text x="436" y="252" font-size="16" text-anchor="middle" fill="#0f172a">media 8,36 · desviación 1,58</text>
+<text x="100" y="305" font-size="18" fill="#0f172a" font-weight="bold">1000 datos por muestra</text>
+<line x1="448" y1="340" x2="572" y2="340" stroke="#b45309" stroke-width="5"/>
+<line x1="448" y1="328" x2="448" y2="352" stroke="#b45309" stroke-width="4"/>
+<line x1="572" y1="328" x2="572" y2="352" stroke="#b45309" stroke-width="4"/>
+<circle cx="510" cy="340" r="9" fill="#b45309"/>
+<text x="720" y="346" font-size="16" fill="#0f172a">media 9,10 · desviación 0,62</text>
+<text x="500" y="470" font-size="16" text-anchor="middle" fill="#475569">Segmento: media menos y más una desviación de 2000 estimaciones simuladas</text>
+<text x="500" y="505" font-size="16" text-anchor="middle" fill="#475569">Con 100 datos, en 37,9 % de las muestras ningún dato supera el percentil 99 verdadero</text>
+</svg>

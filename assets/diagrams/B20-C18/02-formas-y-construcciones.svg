@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cuatro formas de la triangular y cómo se construyen con uniformes</title>
+<desc>Cuatro paneles con triángulos sobre el intervalo de cero a uno. El primero es simétrico con moda 0,5 y se obtiene promediando dos uniformes. El segundo tiene moda 0,2 y el tercero moda 0,8. El cuarto es un triángulo rectángulo decreciente con moda 0 que se obtiene tomando el mínimo de dos uniformes.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La moda mueve el vértice; los extremos fijan el soporte</text>
+<rect x="30" y="80" width="220" height="330" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<rect x="270" y="80" width="220" height="330" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<rect x="510" y="80" width="220" height="330" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<rect x="750" y="80" width="220" height="330" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<polygon points="50,360 140,140 230,360" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="4"/>
+<polygon points="290,360 326,140 470,360" fill="#fde68a" stroke="#92400e" stroke-width="4"/>
+<polygon points="530,360 674,140 710,360" fill="#bbf7d0" stroke="#166534" stroke-width="4"/>
+<polygon points="770,360 770,140 950,360" fill="#fecaca" stroke="#7f1d1d" stroke-width="4"/>
+<line x1="50" y1="360" x2="230" y2="360" stroke="#334155" stroke-width="2"/>
+<line x1="290" y1="360" x2="470" y2="360" stroke="#334155" stroke-width="2"/>
+<line x1="530" y1="360" x2="710" y2="360" stroke="#334155" stroke-width="2"/>
+<line x1="770" y1="360" x2="950" y2="360" stroke="#334155" stroke-width="2"/>
+<text x="50" y="384" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<text x="230" y="384" font-size="16" text-anchor="middle" fill="#0f172a">1</text>
+<text x="290" y="384" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<text x="470" y="384" font-size="16" text-anchor="middle" fill="#0f172a">1</text>
+<text x="530" y="384" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<text x="710" y="384" font-size="16" text-anchor="middle" fill="#0f172a">1</text>
+<text x="770" y="384" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<text x="950" y="384" font-size="16" text-anchor="middle" fill="#0f172a">1</text>
+<text x="140" y="110" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">moda 0,5</text>
+<text x="380" y="110" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">moda 0,2</text>
+<text x="620" y="110" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">moda 0,8</text>
+<text x="860" y="110" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">moda 0</text>
+<text x="140" y="440" font-size="16" text-anchor="middle" fill="#0f172a">simétrica</text>
+<text x="380" y="440" font-size="16" text-anchor="middle" fill="#0f172a">cola a la derecha</text>
+<text x="620" y="440" font-size="16" text-anchor="middle" fill="#0f172a">cola a la izquierda</text>
+<text x="860" y="440" font-size="16" text-anchor="middle" fill="#0f172a">rectángulo</text>
+<text x="140" y="478" font-size="16" text-anchor="middle" fill="#1d4ed8" font-weight="bold">(U1 + U2) / 2</text>
+<text x="860" y="478" font-size="16" text-anchor="middle" fill="#7f1d1d" font-weight="bold">mín(U1, U2)</text>
+<text x="380" y="478" font-size="16" text-anchor="middle" fill="#92400e" font-weight="bold">caso general</text>
+<text x="620" y="478" font-size="16" text-anchor="middle" fill="#166534" font-weight="bold">caso general</text>
+<text x="500" y="525" font-size="17" text-anchor="middle" fill="#0f172a">En un intervalo de longitud 1 el vértice siempre mide 2, para que el área sea 1.</text>
+</svg>

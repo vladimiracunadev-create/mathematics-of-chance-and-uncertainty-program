@@ -3,9 +3,9 @@
 
 # 📘 Bloque 23 — Inferencia frecuentista
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 462 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 488 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-462-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-488-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -116,21 +116,21 @@ La curva oscura de la izquierda es el mundo en el que no pasa nada. La curva ver
 <!-- clases:inicio -->
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
-| [B23-C01 — Estimadores](B23-C01.md) | 📝 ficha (por desarrollar) | B18, B22, B27 |
+| [B23-C01 — Estimadores](B23-C01.md) | ✅ desarrollada | B18, B22, B27 |
 | [B23-C02 — Sesgo](B23-C02.md) | 📝 ficha (por desarrollar) | B18, B22, B27 |
 | [B23-C03 — Consistencia](B23-C03.md) | 📝 ficha (por desarrollar) | B18, B22, B27 |
 | [B23-C04 — Intervalos](B23-C04.md) | 📝 ficha (por desarrollar) | B18, B22, B27 |
 | [B23-C05 — Hipótesis nula](B23-C05.md) | 📝 ficha (por desarrollar) | B18, B22, B27 |
 | [B23-C06 — Valor p](B23-C06.md) | 📝 ficha (por desarrollar) | B18, B22, B27 |
 | [B23-C07 — Potencia](B23-C07.md) | 📝 ficha (por desarrollar) | B18, B22, B27 |
-| [B23-C08 — Errores I y II](B23-C08.md) | 📝 ficha (por desarrollar) | B18, B22, B27 |
+| [B23-C08 — Errores I y II](B23-C08.md) | ✅ desarrollada | B18, B22, B27 |
 | [B23-C09 — Comparaciones múltiples](B23-C09.md) | 📝 ficha (por desarrollar) | B18, B22, B27 |
 | [B23-C10 — Tamaño de efecto](B23-C10.md) | 📝 ficha (por desarrollar) | B18, B22, B27 |
 | [B23-C11 — Máxima verosimilitud](B23-C11.md) | 📝 ficha (por desarrollar) | B18, B22, B27 |
 | [B23-C12 — Método de momentos](B23-C12.md) | 📝 ficha (por desarrollar) | B18, B22, B27 |
 | [B23-C13 — Información de Fisher](B23-C13.md) | 📝 ficha (por desarrollar) | B18, B22, B27 |
 | [B23-C14 — Cota de Cramér-Rao](B23-C14.md) | 📝 ficha (por desarrollar) | B18, B22, B27 |
-| [B23-C15 — Propiedades de estimadores](B23-C15.md) | 📝 ficha (por desarrollar) | B18, B22, B27 |
+| [B23-C15 — Propiedades de estimadores](B23-C15.md) | ✅ desarrollada | B18, B22, B27 |
 | [B23-C16 — Intervalos exactos y asintóticos](B23-C16.md) | 📝 ficha (por desarrollar) | B18, B22, B27 |
 | [B23-C17 — Pruebas z y t](B23-C17.md) | 📝 ficha (por desarrollar) | B18, B22, B27 |
 | [B23-C18 — Pruebas chi-cuadrado](B23-C18.md) | 📝 ficha (por desarrollar) | B18, B22, B27 |

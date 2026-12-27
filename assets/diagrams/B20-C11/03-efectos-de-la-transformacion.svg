@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Qué le pasa a cada cantidad cuando Y = aX + b</title>
+<desc>Tabla visual con seis cantidades: media, desviación típica, varianza, densidad, cuantiles y asimetría. Para cada una se indica la fórmula de Y en función de X, con la distinción entre pendiente positiva y negativa en el caso de los cuantiles y de la asimetría.</desc>
+<rect width="1000" height="560" fill="#f7f4ec"/>
+<text x="500" y="38" font-size="22" text-anchor="middle" font-weight="bold" fill="#2b2b2b">Tabla de efectos de Y = aX + b</text>
+<rect x="60" y="70" width="300" height="44" fill="#e8e1d0" stroke="#999999"/>
+<rect x="360" y="70" width="580" height="44" fill="#e8e1d0" stroke="#999999"/>
+<text x="210" y="98" font-size="17" text-anchor="middle" font-weight="bold" fill="#222222">Cantidad</text>
+<text x="650" y="98" font-size="17" text-anchor="middle" font-weight="bold" fill="#222222">Qué le ocurre a la de Y</text>
+<rect x="60" y="114" width="300" height="56" fill="#ffffff" stroke="#999999"/>
+<rect x="360" y="114" width="580" height="56" fill="#ffffff" stroke="#999999"/>
+<text x="80" y="148" font-size="16" fill="#222222">Media</text>
+<text x="380" y="148" font-size="16" fill="#222222">E[Y] = a E[X] + b: se mueve como la variable</text>
+<rect x="60" y="170" width="300" height="56" fill="#ffffff" stroke="#999999"/>
+<rect x="360" y="170" width="580" height="56" fill="#ffffff" stroke="#999999"/>
+<text x="80" y="204" font-size="16" fill="#222222">Desviación típica</text>
+<text x="380" y="204" font-size="16" fill="#222222">se multiplica por |a|; b no influye</text>
+<rect x="60" y="226" width="300" height="56" fill="#ffffff" stroke="#999999"/>
+<rect x="360" y="226" width="580" height="56" fill="#ffffff" stroke="#999999"/>
+<text x="80" y="260" font-size="16" fill="#222222">Varianza</text>
+<text x="380" y="260" font-size="16" fill="#222222">se multiplica por a al cuadrado</text>
+<rect x="60" y="282" width="300" height="56" fill="#fde8b0" stroke="#8a6d2e"/>
+<rect x="360" y="282" width="580" height="56" fill="#fde8b0" stroke="#8a6d2e"/>
+<text x="80" y="316" font-size="16" font-weight="bold" fill="#222222">Densidad</text>
+<text x="380" y="316" font-size="16" font-weight="bold" fill="#222222">f_Y(y) = f_X((y - b)/a) / |a|</text>
+<rect x="60" y="338" width="300" height="56" fill="#ffffff" stroke="#999999"/>
+<rect x="360" y="338" width="580" height="56" fill="#ffffff" stroke="#999999"/>
+<text x="80" y="372" font-size="16" fill="#222222">Cuantil de nivel p</text>
+<text x="380" y="372" font-size="16" fill="#222222">a q + b si a es positivo; el de nivel 1 - p si a es negativo</text>
+<rect x="60" y="394" width="300" height="56" fill="#ffffff" stroke="#999999"/>
+<rect x="360" y="394" width="580" height="56" fill="#ffffff" stroke="#999999"/>
+<text x="80" y="428" font-size="16" fill="#222222">Asimetría</text>
+<text x="380" y="428" font-size="16" fill="#222222">igual si a es positivo; cambia de signo si a es negativo</text>
+<text x="500" y="486" font-size="15" text-anchor="middle" fill="#222222">En el laboratorio: la exponencial tuvo asimetría 2,001 y su reflejo, -2,001.</text>
+<text x="500" y="512" font-size="15" text-anchor="middle" fill="#222222">La transformación lineal no cambia la familia de una normal ni de una uniforme; una no lineal, como X al cuadrado, sí.</text>
+</svg>

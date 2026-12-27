@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Estandarización del tiempo de montaje ficticio</title>
+<desc>Campana normal con dos escalas horizontales alineadas. Arriba, el tiempo en minutos con media 50 y desviación 4; abajo, el valor estandarizado z. El área entre 45 y 56 minutos, que corresponde a z entre menos 1,25 y 1,5, está sombreada y vale 0,8275.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Estandarizar: restar la media y dividir entre la desviación</text>
+<polygon fill="#fde68a" stroke="none" points="362,420 362,317 390,284 417,251 445,222 472,203 500,196 527,203 555,222 582,251 610,284 637,317 665,347 665,420"/>
+<polyline fill="none" stroke="#0f172a" stroke-width="3" points="115,419 142,418 170,417 197,414 225,410 252,402 280,389 307,371 335,347 362,317 390,284 417,251 445,222 472,203 500,196 527,203 555,222 582,251 610,284 637,317 665,347 692,371 720,389 747,402 775,410 802,414 830,417 857,418 885,419"/>
+<line x1="90" y1="420" x2="910" y2="420" stroke="#334155" stroke-width="2"/>
+<text x="500" y="320" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">0,8275</text>
+<g font-size="16" fill="#0f172a" text-anchor="middle">
+<line x1="362" y1="420" x2="362" y2="430" stroke="#334155" stroke-width="2"/>
+<line x1="500" y1="420" x2="500" y2="430" stroke="#334155" stroke-width="2"/>
+<line x1="665" y1="420" x2="665" y2="430" stroke="#334155" stroke-width="2"/>
+<text x="362" y="452">45</text>
+<text x="500" y="452">50</text>
+<text x="665" y="452">56</text>
+<text x="362" y="500">-1,25</text>
+<text x="500" y="500">0</text>
+<text x="665" y="500">1,5</text>
+</g>
+<text x="130" y="452" font-size="16" fill="#475569">x, en minutos</text>
+<text x="130" y="500" font-size="16" fill="#475569">z = (x - 50) / 4</text>
+<line x1="362" y1="456" x2="362" y2="484" stroke="#b45309" stroke-width="2" stroke-dasharray="5 4"/>
+<line x1="500" y1="456" x2="500" y2="484" stroke="#b45309" stroke-width="2" stroke-dasharray="5 4"/>
+<line x1="665" y1="456" x2="665" y2="484" stroke="#b45309" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#0f172a">P(45 &lt; X &lt; 56) = Φ(1,5) - Φ(-1,25): una sola tabla sirve para todas las normales.</text>
+<text x="780" y="130" font-size="16" text-anchor="start" fill="#0f172a">Caso ficticio: media 50,</text>
+<text x="780" y="154" font-size="16" text-anchor="start" fill="#0f172a">desviación típica 4.</text>
+</svg>

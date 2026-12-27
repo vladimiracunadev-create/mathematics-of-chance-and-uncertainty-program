@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Lognormal y normal con la misma media y la misma desviación</title>
+<desc>Dos densidades sobre el intervalo de 0 a 12 con media 3,08 y desviación 1,64. La lognormal es asimétrica y deja cola a la derecha. La normal es simétrica y se apaga antes. La probabilidad de superar 10 es 0,00459 para la lognormal y 0,0000125 para la normal, una razón de 368.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Misma media y misma desviación, colas muy distintas</text>
+<line x1="100" y1="460" x2="920" y2="460" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="460" x2="100" y2="100" stroke="#334155" stroke-width="2"/>
+<polyline fill="none" stroke="#0369a1" stroke-width="3" points="100,435 133,418 167,395 200,368 233,343 267,323 300,314 333,319 367,335 400,360 433,386 467,411 500,430 533,443 567,452 600,456 633,458 667,459 700,460 900,460"/>
+<polyline fill="none" stroke="#b45309" stroke-width="3" points="100,460 117,460 133,457 150,437 167,395 183,345 200,303 217,274 233,262 250,262 267,271 283,286 300,303 317,322 333,340 350,356 367,371 383,384 400,396 417,406 433,414 450,422 467,428 483,433 500,437 517,441 533,444 550,446 567,449 583,450 600,452 617,453 633,454 650,455 667,456 683,456 700,457 717,457 733,458 750,458 767,458 783,459 800,459 817,459 833,459 850,459 867,459 883,459 900,460"/>
+<g font-size="16" fill="#0f172a" text-anchor="middle">
+<text x="100" y="486">0</text>
+<text x="300" y="486">3</text>
+<text x="500" y="486">6</text>
+<text x="700" y="486">9</text>
+<text x="900" y="486">12</text>
+</g>
+<line x1="700" y1="470" x2="700" y2="400" stroke="#9d174d" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="700" y="392" font-size="16" text-anchor="middle" fill="#9d174d">x = 10 queda aquí</text>
+<rect x="560" y="100" width="360" height="190" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<line x1="575" y1="135" x2="615" y2="135" stroke="#b45309" stroke-width="4"/>
+<text x="625" y="141" font-size="16" fill="#0f172a">lognormal</text>
+<line x1="575" y1="170" x2="615" y2="170" stroke="#0369a1" stroke-width="4"/>
+<text x="625" y="176" font-size="16" fill="#0f172a">normal (media 3,08; desviación 1,64)</text>
+<text x="575" y="212" font-size="16" fill="#0f172a">P(X &gt; 10), lognormal: 0,00459</text>
+<text x="575" y="238" font-size="16" fill="#0f172a">P(X &gt; 10), normal: 0,0000125</text>
+<text x="575" y="270" font-size="16" fill="#9d174d" font-weight="bold">Razón: unas 368 veces más</text>
+<text x="500" y="525" font-size="16" text-anchor="middle" fill="#475569">Dos curvas con los mismos dos primeros momentos pueden diferir muchísimo en la cola.</text>
+</svg>

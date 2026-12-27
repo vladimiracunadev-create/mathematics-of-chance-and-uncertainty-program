@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Suma de tres esperas exponenciales: gamma de forma 3 y tasa 2</title>
+<desc>Arriba, tres cajas consecutivas E1, E2 y E3, cada una una espera exponencial de tasa 2, cuya suma es la espera total. Abajo, la densidad gamma de forma 3 y tasa 2, con la moda en 1, la media en 1,5 y el área bajo 1 sombreada con valor 0,3233.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Tres esperas seguidas forman una gamma de forma 3</text>
+<rect x="100" y="60" width="240" height="50" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<rect x="340" y="60" width="240" height="50" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<rect x="580" y="60" width="240" height="50" fill="#fbcfe8" stroke="#334155" stroke-width="2"/>
+<text x="220" y="92" font-size="18" text-anchor="middle" fill="#0f172a">E1: Exp(2)</text>
+<text x="460" y="92" font-size="18" text-anchor="middle" fill="#0f172a">E2: Exp(2)</text>
+<text x="700" y="92" font-size="18" text-anchor="middle" fill="#0f172a">E3: Exp(2)</text>
+<text x="880" y="92" font-size="18" text-anchor="start" fill="#0f172a">= S</text>
+<polygon fill="#fde68a" stroke="none" points="100,460 100,460 125,433 150,375 175,311 200,254 225,209 250,179 275,162 300,157 300,460"/>
+<polyline fill="none" stroke="#0f172a" stroke-width="3" points="100,460 125,433 150,375 175,311 200,254 225,209 250,179 275,162 300,157 325,161 350,173 375,189 400,209 425,231 450,253 475,275 500,296 525,316 550,334 575,351 600,366 625,379 650,391 675,401 700,410 725,418 750,424 775,430 800,435 825,439 850,443 875,446 900,448"/>
+<line x1="100" y1="460" x2="920" y2="460" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="460" x2="100" y2="140" stroke="#334155" stroke-width="2"/>
+<line x1="400" y1="460" x2="400" y2="209" stroke="#b45309" stroke-width="2" stroke-dasharray="6 5"/>
+<line x1="300" y1="460" x2="300" y2="157" stroke="#9d174d" stroke-width="2" stroke-dasharray="6 5"/>
+<g font-size="16" fill="#0f172a" text-anchor="middle">
+<text x="100" y="486">0</text>
+<text x="300" y="486">1</text>
+<text x="500" y="486">2</text>
+<text x="700" y="486">3</text>
+<text x="900" y="486">4</text>
+</g>
+<text x="205" y="400" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">0,3233</text>
+<text x="300" y="145" font-size="16" text-anchor="middle" fill="#9d174d">moda = 1</text>
+<text x="480" y="195" font-size="16" text-anchor="start" fill="#b45309">media = 1,5</text>
+<text x="640" y="260" font-size="16" text-anchor="start" fill="#0f172a">varianza = 3 / 4 = 0,75</text>
+<text x="640" y="285" font-size="16" text-anchor="start" fill="#0f172a">P(S &gt; 2) = 0,2381</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#475569">S en horas. Cada curva de la clase tiene área 1; la sombreada es P(S &lt; 1).</text>
+</svg>

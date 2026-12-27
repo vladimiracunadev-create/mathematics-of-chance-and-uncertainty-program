@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Densidad logística frente a la normal de igual varianza, y su función de distribución sigmoide</title>
+<desc>A la izquierda, la densidad de la logística estándar, en azul, con pico 0,25, junto a la densidad de una normal con la misma varianza, en rojo, con pico 0,22 y colas más delgadas. A la derecha, la función de distribución de la logística, una curva en forma de S que pasa por 0,5 en el origen y por 0,75 en 1,10.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La logística: campana de colas algo más gruesas y acumulada en S</text>
+<text x="265" y="100" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Densidad</text>
+<text x="745" y="100" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Función de distribución</text>
+<line x1="60" y1="460" x2="470" y2="460" stroke="#334155" stroke-width="2"/>
+<line x1="265" y1="130" x2="265" y2="465" stroke="#94a3b8" stroke-width="1" stroke-dasharray="6 6"/>
+<text x="60" y="484" font-size="16" text-anchor="middle" fill="#0f172a">-6</text>
+<text x="162" y="484" font-size="16" text-anchor="middle" fill="#0f172a">-3</text>
+<text x="265" y="484" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<text x="367" y="484" font-size="16" text-anchor="middle" fill="#0f172a">3</text>
+<text x="470" y="484" font-size="16" text-anchor="middle" fill="#0f172a">6</text>
+<path d="M60,457 L71,456 L83,454 L94,452 L106,449 L117,444 L128,438 L140,430 L151,419 L162,404 L174,385 L185,361 L197,331 L208,296 L219,257 L231,218 L242,184 L254,161 L265,152 L276,161 L288,184 L299,218 L311,257 L322,296 L333,331 L345,361 L356,385 L368,404 L379,419 L390,430 L402,438 L413,444 L424,449 L436,452 L447,454 L459,456 L470,457" fill="none" stroke="#2563eb" stroke-width="4"/>
+<path d="M60,459 L71,458 L83,456 L94,454 L106,450 L117,444 L128,436 L140,425 L151,410 L162,391 L174,368 L185,342 L197,313 L208,283 L219,254 L231,228 L242,207 L254,194 L265,189 L276,194 L288,207 L299,228 L311,254 L322,283 L333,313 L345,342 L356,368 L368,391 L379,410 L390,425 L402,436 L413,444 L424,450 L436,454 L447,456 L459,458 L470,459" fill="none" stroke="#dc2626" stroke-width="4" stroke-dasharray="10 6"/>
+<text x="300" y="140" font-size="16" fill="#2563eb" font-weight="bold">logística: pico 0,25</text>
+<text x="300" y="168" font-size="16" fill="#dc2626" font-weight="bold">normal: pico 0,22</text>
+<text x="265" y="520" font-size="16" text-anchor="middle" fill="#475569">Ambas con media 0 y varianza 3,29</text>
+<line x1="540" y1="460" x2="950" y2="460" stroke="#334155" stroke-width="2"/>
+<line x1="540" y1="140" x2="540" y2="460" stroke="#334155" stroke-width="2"/>
+<line x1="540" y1="300" x2="950" y2="300" stroke="#94a3b8" stroke-width="1" stroke-dasharray="6 6"/>
+<text x="530" y="466" font-size="16" text-anchor="end" fill="#0f172a">0</text>
+<text x="530" y="306" font-size="16" text-anchor="end" fill="#0f172a">0,5</text>
+<text x="530" y="146" font-size="16" text-anchor="end" fill="#0f172a">1</text>
+<text x="745" y="484" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<text x="643" y="484" font-size="16" text-anchor="middle" fill="#0f172a">-3</text>
+<text x="847" y="484" font-size="16" text-anchor="middle" fill="#0f172a">3</text>
+<path d="M540,459 L551,459 L563,458 L574,458 L586,457 L597,456 L608,454 L620,452 L631,449 L642,445 L654,439 L665,432 L677,422 L688,409 L699,393 L711,374 L722,351 L734,326 L745,300 L756,274 L768,249 L779,226 L791,207 L802,191 L813,178 L825,168 L836,161 L848,155 L859,151 L870,148 L882,146 L893,144 L904,143 L916,142 L927,142 L939,141 L950,141" fill="none" stroke="#16a34a" stroke-width="4"/>
+<circle cx="783" cy="220" r="7" fill="#92400e"/>
+<text x="800" y="246" font-size="16" fill="#92400e">cuartil 3: 1,10</text>
+<circle cx="820" cy="172" r="7" fill="#92400e"/>
+<text x="836" y="205" font-size="16" fill="#92400e">cuantil 0,9: 2,20</text>
+<text x="745" y="520" font-size="16" text-anchor="middle" fill="#475569">F(x) = 1 / (1 + e^(-x))</text>
+</svg>

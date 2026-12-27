@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Efecto de reutilizar U: dependencia y variables antitéticas</title>
+<desc>A la izquierda, dos barras de correlación entre una exponencial y una Weibull: 0,9579 cuando se generan con el mismo U y menos 0,0169 cuando se generan con U independientes. A la derecha, dos barras de desviación típica de la media de mil valores exponenciales: 0,0618 con muestreo simple y 0,0384 con variables antitéticas.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un mismo U fabrica dependencia; U y 1 − U reducen variación</text>
+<text x="270" y="85" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Correlación entre dos variables</text>
+<line x1="70" y1="420" x2="480" y2="420" stroke="#334155" stroke-width="2"/>
+<rect x="120" y="140" width="130" height="280" fill="#b45309" stroke="#334155" stroke-width="1.5"/>
+<rect x="300" y="420" width="130" height="5" fill="#1d4ed8" stroke="#334155" stroke-width="1.5"/>
+<text x="185" y="130" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">0,9579</text>
+<text x="365" y="400" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">−0,0169</text>
+<text x="185" y="452" font-size="16" text-anchor="middle" fill="#0f172a">mismo U</text>
+<text x="365" y="452" font-size="16" text-anchor="middle" fill="#0f172a">U independientes</text>
+<text x="770" y="85" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Desviación de la media de 1000 valores</text>
+<line x1="540" y1="420" x2="950" y2="420" stroke="#334155" stroke-width="2"/>
+<rect x="590" y="143" width="130" height="277" fill="#93c5fd" stroke="#334155" stroke-width="1.5"/>
+<rect x="770" y="248" width="130" height="172" fill="#15803d" stroke="#334155" stroke-width="1.5"/>
+<text x="655" y="133" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">0,0618</text>
+<text x="835" y="238" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">0,0384</text>
+<text x="655" y="448" font-size="16" text-anchor="middle" fill="#0f172a">U independientes</text>
+<text x="835" y="448" font-size="16" text-anchor="middle" fill="#0f172a">pares U y 1 − U</text>
+<text x="500" y="490" font-size="16" text-anchor="middle" fill="#475569">Izquierda: exponencial de tasa 0,5 y Weibull (2; 10) con 20 000 valores. Derecha: 1000 evaluaciones de cada método</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#475569">Reutilizar U es una herramienta (acoplar, reducir variación) o un error, según se haga a propósito o por descuido</text>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Construcción de un gráfico Q-Q normal con cinco datos</title>
+<desc>A la izquierda, cinco puntos formados por el cuantil normal teórico en el eje horizontal y el dato ordenado en el eje vertical, con la recta de ajuste de pendiente 1,709 y ordenada 4,96. A la derecha, los cuatro pasos de la construcción: ordenar, calcular las posiciones, buscar los cuantiles normales y dibujar.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un Q-Q enfrenta cuantiles de los datos con cuantiles de un modelo</text>
+<line x1="90" y1="440" x2="560" y2="440" stroke="#334155" stroke-width="2"/>
+<line x1="325" y1="440" x2="325" y2="100" stroke="#334155" stroke-width="2"/>
+<line x1="90" y1="428" x2="560" y2="127" stroke="#b45309" stroke-width="3" stroke-dasharray="8 6"/>
+<circle cx="137" cy="391" r="8" fill="#1d4ed8"/>
+<circle cx="248" cy="325" r="8" fill="#1d4ed8"/>
+<circle cx="325" cy="286" r="8" fill="#1d4ed8"/>
+<circle cx="402" cy="242" r="8" fill="#1d4ed8"/>
+<circle cx="513" cy="143" r="8" fill="#1d4ed8"/>
+<text x="137" y="466" font-size="16" text-anchor="middle" fill="#0f172a">−1,28</text>
+<text x="248" y="466" font-size="16" text-anchor="middle" fill="#0f172a">−0,52</text>
+<text x="325" y="466" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<text x="402" y="466" font-size="16" text-anchor="middle" fill="#0f172a">0,52</text>
+<text x="513" y="466" font-size="16" text-anchor="middle" fill="#0f172a">1,28</text>
+<text x="325" y="497" font-size="16" text-anchor="middle" fill="#475569">cuantil normal teórico</text>
+<text x="118" y="396" font-size="16" fill="#0f172a" text-anchor="end">2,9</text>
+<text x="232" y="330" font-size="16" fill="#0f172a" text-anchor="end">4,1</text>
+<text x="345" y="297" font-size="16" fill="#0f172a">4,8</text>
+<text x="415" y="262" font-size="16" fill="#0f172a">5,6</text>
+<text x="525" y="170" font-size="16" fill="#0f172a">7,4</text>
+<text x="345" y="125" font-size="16" fill="#475569">dato ordenado</text>
+<text x="400" y="400" font-size="16" fill="#b45309" font-weight="bold">recta: 4,96 + 1,709 z</text>
+<rect x="600" y="100" width="350" height="76" rx="8" fill="#e0f2fe" stroke="#334155" stroke-width="1.5"/>
+<text x="615" y="128" font-size="16" fill="#0f172a" font-weight="bold">1. Ordenar los datos</text>
+<text x="615" y="154" font-size="16" fill="#0f172a">2,9 · 4,1 · 4,8 · 5,6 · 7,4</text>
+<rect x="600" y="190" width="350" height="76" rx="8" fill="#fde68a" stroke="#334155" stroke-width="1.5"/>
+<text x="615" y="218" font-size="16" fill="#0f172a" font-weight="bold">2. Posiciones (i − 0,5) / n</text>
+<text x="615" y="244" font-size="16" fill="#0f172a">0,1 · 0,3 · 0,5 · 0,7 · 0,9</text>
+<rect x="600" y="280" width="350" height="76" rx="8" fill="#dcfce7" stroke="#334155" stroke-width="1.5"/>
+<text x="615" y="308" font-size="16" fill="#0f172a" font-weight="bold">3. Cuantiles del modelo</text>
+<text x="615" y="334" font-size="16" fill="#0f172a">−1,28 · −0,52 · 0 · 0,52 · 1,28</text>
+<rect x="600" y="370" width="350" height="76" rx="8" fill="#ede9fe" stroke="#334155" stroke-width="1.5"/>
+<text x="615" y="398" font-size="16" fill="#0f172a" font-weight="bold">4. Dibujar y trazar la recta</text>
+<text x="615" y="424" font-size="16" fill="#0f172a">pendiente = escala, ordenada = posición</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#475569">Si los datos siguen el modelo, los puntos caen sobre una recta cuya pendiente y ordenada estiman la escala y la posición</text>
+</svg>

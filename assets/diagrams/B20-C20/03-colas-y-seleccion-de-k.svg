@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Colas pesadas de una mezcla de escalas y selección del número de componentes con BIC</title>
+<desc>A la izquierda, una escala logarítmica con la razón entre la probabilidad de la cola de una mezcla de normales con la misma media y distinta escala y la de una normal de igual varianza: 0,96 a dos desviaciones, 6,68 a tres y 116,26 a cuatro. A la derecha, barras del criterio BIC para uno, dos y tres componentes: 31218,2, 28928,2 y 28953,8; el menor es el de dos componentes.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="23" text-anchor="middle" fill="#0f172a" font-weight="bold">Mezclar escalas engorda las colas; el BIC ayuda a elegir cuántas componentes</text>
+<text x="250" y="90" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Razón de colas: mezcla frente a normal</text>
+<line x1="92" y1="120" x2="92" y2="420" stroke="#7c3aed" stroke-width="3" stroke-dasharray="8 6"/>
+<text x="100" y="116" font-size="15" fill="#7c3aed" font-weight="bold">razón 1</text>
+<line x1="60" y1="440" x2="440" y2="440" stroke="#334155" stroke-width="2"/>
+<text x="92" y="466" font-size="16" text-anchor="middle" fill="#0f172a">1</text>
+<text x="250" y="466" font-size="16" text-anchor="middle" fill="#0f172a">10</text>
+<text x="408" y="466" font-size="16" text-anchor="middle" fill="#0f172a">100</text>
+<text x="250" y="500" font-size="16" text-anchor="middle" fill="#475569">veces (escala logarítmica)</text>
+<text x="30" y="205" font-size="17" fill="#0f172a" font-weight="bold">2 d.t.</text>
+<text x="30" y="285" font-size="17" fill="#0f172a" font-weight="bold">3 d.t.</text>
+<text x="30" y="365" font-size="17" fill="#0f172a" font-weight="bold">4 d.t.</text>
+<line x1="92" y1="200" x2="89" y2="200" stroke="#dc2626" stroke-width="10"/>
+<circle cx="89" cy="200" r="9" fill="#dc2626"/>
+<text x="110" y="198" font-size="16" fill="#0f172a">0,96</text>
+<line x1="92" y1="280" x2="222" y2="280" stroke="#2563eb" stroke-width="10"/>
+<circle cx="222" cy="280" r="9" fill="#2563eb"/>
+<text x="240" y="278" font-size="16" fill="#0f172a">6,68</text>
+<line x1="92" y1="360" x2="419" y2="360" stroke="#2563eb" stroke-width="10"/>
+<circle cx="419" cy="360" r="9" fill="#2563eb"/>
+<text x="300" y="340" font-size="16" fill="#0f172a">116,26</text>
+<text x="250" y="150" font-size="15" text-anchor="middle" fill="#475569">90 % N(0,1) + 10 % N(0,9)</text>
+<text x="750" y="90" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">BIC según el número de componentes</text>
+<line x1="560" y1="440" x2="940" y2="440" stroke="#334155" stroke-width="2"/>
+<rect x="560" y="150" width="349" height="60" fill="#fca5a5" stroke="#7f1d1d" stroke-width="2"/>
+<rect x="560" y="250" width="101" height="60" fill="#86efac" stroke="#166534" stroke-width="2"/>
+<rect x="560" y="350" width="104" height="60" fill="#fde68a" stroke="#92400e" stroke-width="2"/>
+<text x="550" y="188" font-size="17" text-anchor="end" fill="#0f172a" font-weight="bold">k = 1</text>
+<text x="550" y="288" font-size="17" text-anchor="end" fill="#0f172a" font-weight="bold">k = 2</text>
+<text x="550" y="388" font-size="17" text-anchor="end" fill="#0f172a" font-weight="bold">k = 3</text>
+<text x="700" y="188" font-size="17" fill="#0f172a">31218,2</text>
+<text x="680" y="288" font-size="17" fill="#166534" font-weight="bold">28928,2: el menor</text>
+<text x="685" y="388" font-size="17" fill="#0f172a">28953,8</text>
+<text x="560" y="466" font-size="15" fill="#0f172a">28000</text>
+<text x="940" y="466" font-size="15" text-anchor="end" fill="#0f172a">31500</text>
+<text x="750" y="500" font-size="16" text-anchor="middle" fill="#475569">Barras medidas desde 28000; menor es mejor</text>
+</svg>
