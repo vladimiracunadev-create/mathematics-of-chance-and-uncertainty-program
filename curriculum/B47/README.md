@@ -3,9 +3,9 @@
 
 # 📘 Bloque 47 — Juegos de cartas
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 1052 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 1069 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-1052-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-1069-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -128,26 +128,26 @@ Antes de seguir, conviene fijar un vocabulario mínimo que usaremos sin parar. U
 <!-- clases:inicio -->
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
-| [B47-C01 — Barajas](B47-C01.md) | 📝 ficha (por desarrollar) | B17, B19, B64 |
+| [B47-C01 — Barajas](B47-C01.md) | ✅ desarrollada | B17, B19, B64 |
 | [B47-C02 — Muestreo sin reemplazo](B47-C02.md) | 📝 ficha (por desarrollar) | B17, B19, B64 |
 | [B47-C03 — Blackjack](B47-C03.md) | 📝 ficha (por desarrollar) | B17, B19, B64 |
 | [B47-C04 — Baccarat](B47-C04.md) | 📝 ficha (por desarrollar) | B17, B19, B64 |
 | [B47-C05 — Póker](B47-C05.md) | 📝 ficha (por desarrollar) | B17, B19, B64 |
 | [B47-C06 — Información imperfecta](B47-C06.md) | 📝 ficha (por desarrollar) | B17, B19, B64 |
-| [B47-C07 — Equilibrios](B47-C07.md) | 📝 ficha (por desarrollar) | B17, B19, B64 |
+| [B47-C07 — Equilibrios](B47-C07.md) | ✅ desarrollada | B17, B19, B64 |
 | [B47-C08 — Reglas de mesa](B47-C08.md) | 📝 ficha (por desarrollar) | B17, B19, B64 |
 | [B47-C09 — Auditoría de barajas](B47-C09.md) | 📝 ficha (por desarrollar) | B17, B19, B64 |
 | [B47-C10 — Simulación educativa](B47-C10.md) | 📝 ficha (por desarrollar) | B17, B19, B64 |
 | [B47-C11 — Distribución de manos de cinco cartas](B47-C11.md) | 📝 ficha (por desarrollar) | B17, B19, B64 |
 | [B47-C12 — Combinatoria de barajas múltiples](B47-C12.md) | 📝 ficha (por desarrollar) | B17, B19, B64 |
-| [B47-C13 — Dependencia entre extracciones](B47-C13.md) | 📝 ficha (por desarrollar) | B17, B19, B64 |
-| [B47-C14 — Probabilidad condicional y actualización de estados](B47-C14.md) | 📝 ficha (por desarrollar) | B17, B19, B64 |
+| [B47-C13 — Dependencia entre extracciones](B47-C13.md) | ✅ desarrollada | B17, B19, B64 |
+| [B47-C14 — Probabilidad condicional y actualización de estados](B47-C14.md) | ✅ desarrollada | B17, B19, B64 |
 | [B47-C15 — Blackjack como proceso finito abstracto](B47-C15.md) | 📝 ficha (por desarrollar) | B17, B19, B64 |
 | [B47-C16 — Baccarat y variantes reglamentarias](B47-C16.md) | 📝 ficha (por desarrollar) | B17, B19, B64 |
 | [B47-C17 — Póker como juego de información imperfecta](B47-C17.md) | 📝 ficha (por desarrollar) | B17, B19, B64 |
 | [B47-C18 — Equidad y distribución de resultados](B47-C18.md) | 📝 ficha (por desarrollar) | B17, B19, B64 |
 | [B47-C19 — Mezcla de barajas y uniformidad](B47-C19.md) | 📝 ficha (por desarrollar) | B17, B19, B64 |
-| [B47-C20 — Pruebas de integridad de mezclado](B47-C20.md) | 📝 ficha (por desarrollar) | B17, B19, B64 |
+| [B47-C20 — Pruebas de integridad de mezclado](B47-C20.md) | ✅ desarrollada | B17, B19, B64 |
 | [B47-C21 — Auditoría de reglas de pagos](B47-C21.md) | 📝 ficha (por desarrollar) | B17, B19, B64 |
 | [B47-C22 — Teoría de decisiones sin dinero real](B47-C22.md) | 📝 ficha (por desarrollar) | B17, B19, B64 |
 | [B47-C23 — Sesgos cognitivos en cartas](B47-C23.md) | 📝 ficha (por desarrollar) | B17, B19, B64 |

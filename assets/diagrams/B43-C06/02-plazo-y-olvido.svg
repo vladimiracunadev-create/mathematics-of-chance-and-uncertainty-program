@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>El plazo de reclamo y la probabilidad de no revisar nunca</title>
+<desc>Arriba, una línea de tiempo con el sorteo en el día cero y el vencimiento a 365 días, con la regla de pasar al lunes si cae en fin de semana. Abajo, barras con la probabilidad de no revisar el resultado en todo el plazo según la frecuencia de revisión diaria.</desc>
+<rect width="1000" height="560" fill="#f6f3ea"/>
+<text x="500" y="44" font-size="24" text-anchor="middle" font-weight="bold" fill="#2b2b2b">Un plazo es una fecha de calendario, y el olvido es una probabilidad</text>
+<line x1="80" y1="140" x2="920" y2="140" stroke="#444" stroke-width="3"/>
+<circle cx="80" cy="140" r="9" fill="#c9730a"/>
+<circle cx="840" cy="140" r="9" fill="#b5392a"/>
+<circle cx="880" cy="140" r="9" fill="#6b4fb0"/>
+<text x="80" y="108" font-size="16" text-anchor="middle" font-weight="bold" fill="#5a2f00">Sorteo (día 0)</text>
+<text x="80" y="176" font-size="15" text-anchor="middle" fill="#333">sábado 1 mar 2025</text>
+<text x="820" y="108" font-size="16" text-anchor="middle" font-weight="bold" fill="#7a1d12">Día 365</text>
+<text x="800" y="176" font-size="15" text-anchor="middle" fill="#333">domingo 1 mar 2026</text>
+<text x="905" y="108" font-size="16" text-anchor="middle" font-weight="bold" fill="#3a2670">Vence</text>
+<text x="905" y="198" font-size="15" text-anchor="middle" fill="#333">lunes 2 mar 2026</text>
+<text x="500" y="236" font-size="16" text-anchor="middle" fill="#333">Regla ficticia: si el último día cae en fin de semana, pasa al lunes (366 días en este caso)</text>
+<line x1="60" y1="262" x2="940" y2="262" stroke="#999" stroke-width="1"/>
+<text x="500" y="298" font-size="19" text-anchor="middle" font-weight="bold" fill="#2b2b2b">P(no revisar nunca) con revisión diaria de probabilidad q</text>
+<line x1="150" y1="320" x2="150" y2="500" stroke="#444" stroke-width="2"/>
+<line x1="150" y1="500" x2="940" y2="500" stroke="#444" stroke-width="2"/>
+<text x="140" y="508" font-size="14" text-anchor="end" fill="#333">0</text>
+<text x="140" y="328" font-size="14" text-anchor="end" fill="#333">0,8</text>
+<rect x="170" y="352" width="60" height="148" fill="#2a7fa5"/>
+<text x="200" y="344" font-size="14" text-anchor="middle" fill="#333">0,7812</text>
+<rect x="240" y="390" width="60" height="110" fill="#4b8a2c"/>
+<text x="270" y="382" font-size="14" text-anchor="middle" fill="#333">0,6103</text>
+<rect x="310" y="430" width="60" height="70" fill="#c9730a"/>
+<text x="340" y="422" font-size="14" text-anchor="middle" fill="#333">0,3674</text>
+<text x="270" y="526" font-size="16" text-anchor="middle" fill="#333">q = 1/365</text>
+<rect x="430" y="432" width="60" height="68" fill="#2a7fa5"/>
+<text x="460" y="424" font-size="14" text-anchor="middle" fill="#333">0,3658</text>
+<rect x="500" y="474" width="60" height="26" fill="#4b8a2c"/>
+<text x="530" y="466" font-size="14" text-anchor="middle" fill="#333">0,1338</text>
+<rect x="570" y="496" width="60" height="4" fill="#c9730a"/>
+<text x="600" y="488" font-size="14" text-anchor="middle" fill="#333">0,0169</text>
+<text x="530" y="526" font-size="16" text-anchor="middle" fill="#333">q = 1/90</text>
+<rect x="690" y="491" width="60" height="9" fill="#2a7fa5"/>
+<text x="720" y="483" font-size="14" text-anchor="middle" fill="#333">0,0473</text>
+<rect x="760" y="499" width="60" height="1" fill="#4b8a2c"/>
+<text x="790" y="491" font-size="14" text-anchor="middle" fill="#333">0,0022</text>
+<text x="755" y="526" font-size="16" text-anchor="middle" fill="#333">q = 1/30</text>
+<text x="880" y="400" font-size="15" text-anchor="start" fill="#2a7fa5">■ 90 días</text>
+<text x="880" y="424" font-size="15" text-anchor="start" fill="#4b8a2c">■ 180 días</text>
+<text x="880" y="448" font-size="15" text-anchor="start" fill="#c9730a">■ 365 días</text>
+</svg>

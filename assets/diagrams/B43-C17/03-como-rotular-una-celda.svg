@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cómo decidir el estado de una celda de la matriz</title>
+<desc>Árbol de decisión de tres preguntas. Si hay fuente primaria con fecha, la celda se marca verificada. Si no la hay y el dato es un detalle fiscal, se marca remitido a B102. Si no la hay y no es fiscal, se marca por verificar. Una rama aparte indica que un número usado solo para ejercitar un cálculo se rotula ilustrativo.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Tres preguntas deciden el estado de cada celda</text>
+<rect x="340" y="70" width="320" height="70" rx="12" fill="#e0e7ff" stroke="#3730a3" stroke-width="3"/>
+<text x="500" y="100" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">¿Hay fuente primaria</text>
+<text x="500" y="124" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">leída y con fecha?</text>
+<rect x="60" y="230" width="260" height="90" rx="12" fill="#bbf7d0" stroke="#14532d" stroke-width="3"/>
+<text x="190" y="268" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">verificado</text>
+<text x="190" y="296" font-size="16" text-anchor="middle" fill="#0f172a">valor, fuente y fecha</text>
+<line x1="380" y1="140" x2="190" y2="228" stroke="#334155" stroke-width="3"/>
+<text x="250" y="175" font-size="18" fill="#14532d" font-weight="bold">Sí</text>
+<rect x="540" y="200" width="300" height="70" rx="12" fill="#e0e7ff" stroke="#3730a3" stroke-width="3"/>
+<text x="690" y="230" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">¿Es un detalle fiscal</text>
+<text x="690" y="254" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">de un premio?</text>
+<line x1="620" y1="140" x2="690" y2="198" stroke="#334155" stroke-width="3"/>
+<text x="680" y="170" font-size="18" fill="#b91c1c" font-weight="bold">No</text>
+<rect x="400" y="370" width="260" height="90" rx="12" fill="#e2e8f0" stroke="#334155" stroke-width="3"/>
+<text x="530" y="408" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">remitido a B102</text>
+<text x="530" y="436" font-size="16" text-anchor="middle" fill="#0f172a">sin cifra en esta celda</text>
+<line x1="640" y1="270" x2="560" y2="368" stroke="#334155" stroke-width="3"/>
+<text x="580" y="316" font-size="18" fill="#14532d" font-weight="bold">Sí</text>
+<rect x="730" y="370" width="240" height="90" rx="12" fill="#fecaca" stroke="#7f1d1d" stroke-width="3"/>
+<text x="850" y="408" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">por verificar</text>
+<text x="850" y="436" font-size="16" text-anchor="middle" fill="#0f172a">sin cifra; se consultará</text>
+<line x1="760" y1="270" x2="830" y2="368" stroke="#334155" stroke-width="3"/>
+<text x="820" y="316" font-size="18" fill="#b91c1c" font-weight="bold">No</text>
+<rect x="60" y="400" width="290" height="110" rx="12" fill="#fde68a" stroke="#78350f" stroke-width="3"/>
+<text x="205" y="436" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">ilustrativo</text>
+<text x="205" y="464" font-size="16" text-anchor="middle" fill="#0f172a">cifra inventada solo para</text>
+<text x="205" y="488" font-size="16" text-anchor="middle" fill="#0f172a">ejercitar el cálculo</text>
+<text x="500" y="536" font-size="16" text-anchor="middle" fill="#334155">Una celda nunca lleva una cifra sin su estado ni un estado sin motivo</text>
+</svg>
