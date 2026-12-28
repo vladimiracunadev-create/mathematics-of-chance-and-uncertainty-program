@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Principio de reflexión de la caminata aleatoria</title>
+<desc>Una trayectoria de once puntos que sube hasta tocar un nivel horizontal en el instante 5 y luego baja a cero. Después del primer contacto se dibuja en trazo discontinuo la trayectoria reflejada respecto del nivel, que termina por encima de él. Cada trayectoria que toca el nivel y termina por debajo se empareja con una reflejada que termina por encima.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Reflejar lo que ocurre después del primer contacto</text>
+<line x1="100" y1="330" x2="930" y2="330" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="70" x2="100" y2="400" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="210" x2="930" y2="210" stroke="#b45309" stroke-width="2" stroke-dasharray="10 6"/>
+<text x="940" y="216" font-size="16" fill="#b45309" font-weight="bold">nivel a</text>
+<text x="940" y="336" font-size="16" fill="#0f172a">0</text>
+<polyline points="100,330 180,290 260,330 340,290 420,250 500,210" fill="none" stroke="#0f172a" stroke-width="4"/>
+<polyline points="500,210 580,250 660,290 740,250 820,290 900,330" fill="none" stroke="#1d4ed8" stroke-width="4"/>
+<polyline points="500,210 580,170 660,130 740,170 820,130 900,90" fill="none" stroke="#b91c1c" stroke-width="4" stroke-dasharray="12 8"/>
+<circle cx="500" cy="210" r="9" fill="#b45309"/>
+<circle cx="900" cy="330" r="7" fill="#1d4ed8"/>
+<circle cx="900" cy="90" r="7" fill="#b91c1c"/>
+<text x="500" y="440" font-size="16" text-anchor="middle" fill="#b45309" font-weight="bold">primer contacto con a</text>
+<text x="930" y="360" font-size="16" text-anchor="end" fill="#1d4ed8">original: termina debajo</text>
+<text x="930" y="75" font-size="16" text-anchor="end" fill="#b91c1c">reflejada: termina encima</text>
+<text x="500" y="486" font-size="16" text-anchor="middle" fill="#0f172a">Las trayectorias que tocan a y terminan abajo se corresponden una a una con las que terminan arriba.</text>
+<text x="500" y="514" font-size="16" text-anchor="middle" fill="#0f172a">Por eso P(el máximo llega a a) = P(S_n mayor que a) + P(S_n mayor o igual que a).</text>
+</svg>

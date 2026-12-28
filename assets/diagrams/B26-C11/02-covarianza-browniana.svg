@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Covarianza del movimiento browniano y probabilidad conjunta de dos signos positivos</title>
+<desc>A la izquierda, la matriz de covarianza mínimo de s y t para los instantes 1, 2 y 4: filas 1 1 1, 1 2 2 y 1 2 4. A la derecha, tres barras con la probabilidad de que B1 y B2 sean positivos: 0,25 si fueran independientes, 0,375 el valor exacto y 0,3747 la simulación.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="35" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La covarianza fija la ley conjunta de un proceso gaussiano</text>
+<text x="280" y="95" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Covarianza mín(s, t)</text>
+<g font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">
+<text x="160" y="140">B₁</text>
+<text x="280" y="140">B₂</text>
+<text x="400" y="140">B₄</text>
+</g>
+<g font-size="18" text-anchor="end" fill="#0f172a" font-weight="bold">
+<text x="90" y="200">B₁</text>
+<text x="90" y="280">B₂</text>
+<text x="90" y="360">B₄</text>
+</g>
+<g stroke="#334155" stroke-width="2">
+<rect x="100" y="150" width="120" height="80" fill="#bae6fd"/>
+<rect x="220" y="150" width="120" height="80" fill="#bae6fd"/>
+<rect x="340" y="150" width="120" height="80" fill="#bae6fd"/>
+<rect x="100" y="230" width="120" height="80" fill="#bae6fd"/>
+<rect x="220" y="230" width="120" height="80" fill="#7dd3fc"/>
+<rect x="340" y="230" width="120" height="80" fill="#7dd3fc"/>
+<rect x="100" y="310" width="120" height="80" fill="#bae6fd"/>
+<rect x="220" y="310" width="120" height="80" fill="#7dd3fc"/>
+<rect x="340" y="310" width="120" height="80" fill="#38bdf8"/>
+</g>
+<g font-size="26" text-anchor="middle" fill="#0f172a" font-weight="bold">
+<text x="160" y="200">1</text>
+<text x="280" y="200">1</text>
+<text x="400" y="200">1</text>
+<text x="160" y="280">1</text>
+<text x="280" y="280">2</text>
+<text x="400" y="280">2</text>
+<text x="160" y="360">1</text>
+<text x="280" y="360">2</text>
+<text x="400" y="360">4</text>
+</g>
+<text x="760" y="95" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">P(B₁ &gt; 0 y B₂ &gt; 0)</text>
+<g fill="#94a3b8" stroke="#334155" stroke-width="1">
+<rect x="540" y="150" width="200" height="45"/>
+</g>
+<g fill="#38bdf8" stroke="#0369a1" stroke-width="1">
+<rect x="540" y="240" width="300" height="45"/>
+<rect x="540" y="330" width="300" height="45"/>
+</g>
+<g font-size="16" fill="#0f172a">
+<text x="540" y="142">Si fueran independientes: 0,25</text>
+<text x="540" y="232">Valor exacto 3/8: 0,375</text>
+<text x="540" y="322">Simulación de 200.000 muestras: 0,3747</text>
+</g>
+<text x="500" y="445" font-size="18" text-anchor="middle" fill="#0f172a">Covarianza positiva entre B₁ y B₂: los dos signos coinciden más que por azar.</text>
+<text x="500" y="478" font-size="18" text-anchor="middle" fill="#0f172a">La matriz y las medias determinan la ley de (B₁, B₂, B₄) completa.</text>
+<text x="500" y="511" font-size="16" text-anchor="middle" fill="#475569">Los cálculos exacto y simulado salen del laboratorio de la clase.</text>
+</svg>

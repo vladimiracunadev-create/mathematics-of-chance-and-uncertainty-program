@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Tres sumas de W por incremento de W y el papel de la variación cuadrática</title>
+<desc>Diagrama con tres columnas: suma por la izquierda, por el punto medio y por la derecha de W multiplicado por el incremento de W. La izquierda tiene media 0 y es la integral de Ito, el punto medio da W al cuadrado partido por 2, la derecha suma la variación cuadrática y tiene media T. Se citan los valores de una traza con 1000 pasos.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Dónde se evalúa W decide el resultado: la diferencia es la variación cuadrática</text>
+<rect x="30" y="70" width="300" height="400" fill="#dbeafe" stroke="#0369a1" stroke-width="3"/>
+<rect x="350" y="70" width="300" height="400" fill="#dcfce7" stroke="#15803d" stroke-width="3"/>
+<rect x="670" y="70" width="300" height="400" fill="#fef3c7" stroke="#b45309" stroke-width="3"/>
+<text x="180" y="105" font-size="20" text-anchor="middle" fill="#1e3a8a" font-weight="bold">Extremo izquierdo</text>
+<text x="500" y="105" font-size="20" text-anchor="middle" fill="#14532d" font-weight="bold">Punto medio</text>
+<text x="820" y="105" font-size="20" text-anchor="middle" fill="#78350f" font-weight="bold">Extremo derecho</text>
+<text x="180" y="150" font-size="18" text-anchor="middle" fill="#0f172a">se usa W en t(k)</text>
+<text x="500" y="150" font-size="18" text-anchor="middle" fill="#0f172a">se usa el promedio</text>
+<text x="820" y="150" font-size="18" text-anchor="middle" fill="#0f172a">se usa W en t(k+1)</text>
+<text x="180" y="200" font-size="18" text-anchor="middle" fill="#0f172a">Valor de la traza:</text>
+<text x="180" y="232" font-size="22" text-anchor="middle" fill="#1e3a8a" font-weight="bold">-0,4948</text>
+<text x="500" y="200" font-size="18" text-anchor="middle" fill="#0f172a">Valor de la traza:</text>
+<text x="500" y="232" font-size="22" text-anchor="middle" fill="#14532d" font-weight="bold">0,0085</text>
+<text x="820" y="200" font-size="18" text-anchor="middle" fill="#0f172a">Valor de la traza:</text>
+<text x="820" y="232" font-size="22" text-anchor="middle" fill="#78350f" font-weight="bold">0,5118</text>
+<text x="180" y="290" font-size="18" text-anchor="middle" fill="#0f172a">Media sobre 2000 trazas:</text>
+<text x="180" y="322" font-size="22" text-anchor="middle" fill="#1e3a8a" font-weight="bold">-0,028</text>
+<text x="500" y="290" font-size="18" text-anchor="middle" fill="#0f172a">Se parece a W(T) al cuadrado</text>
+<text x="500" y="322" font-size="18" text-anchor="middle" fill="#14532d">dividido por 2: 0,0085</text>
+<text x="820" y="290" font-size="18" text-anchor="middle" fill="#0f172a">Media sobre 2000 trazas:</text>
+<text x="820" y="322" font-size="22" text-anchor="middle" fill="#78350f" font-weight="bold">0,972</text>
+<text x="180" y="385" font-size="17" text-anchor="middle" fill="#0f172a">Martingala: media 0.</text>
+<text x="180" y="410" font-size="17" text-anchor="middle" fill="#0f172a">Es la integral de Ito.</text>
+<text x="500" y="385" font-size="17" text-anchor="middle" fill="#0f172a">Sigue la regla del cálculo</text>
+<text x="500" y="410" font-size="17" text-anchor="middle" fill="#0f172a">ordinario (Stratonovich).</text>
+<text x="820" y="385" font-size="17" text-anchor="middle" fill="#0f172a">Izquierda más variación</text>
+<text x="820" y="410" font-size="17" text-anchor="middle" fill="#0f172a">cuadrática: media cerca de T.</text>
+<line x1="330" y1="270" x2="350" y2="270" stroke="#334155" stroke-width="3"/>
+<line x1="650" y1="270" x2="670" y2="270" stroke="#334155" stroke-width="3"/>
+<text x="500" y="505" font-size="18" text-anchor="middle" fill="#0f172a">derecha - izquierda = suma de los incrementos al cuadrado = 1,0067 en la traza.</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#334155">Datos de una traza con n = 1000 pasos en [0, 1] y de 2000 trazas con n = 200.</text>
+</svg>

@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Esquemas numéricos: varianza estacionaria de Euler y errores fuertes de Euler y Milstein</title>
+<desc>A la izquierda, la varianza estacionaria del esquema de Euler para el proceso de Ornstein-Uhlenbeck con pasos 0,1, 0,5 y 1: 0,2306, 0,3413 y 0,8533, frente al valor verdadero 0,2133 que el esquema exacto reproduce. A la derecha, errores fuertes del esquema de Euler, 0,0766, 0,0393 y 0,0194, y del esquema de Milstein, 0,0116, 0,0035 y 0,0010 con 4, 16 y 64 pasos.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Discretizar tiene un costo: sesgo en Euler y una corrección que lo reduce</text>
+<rect x="30" y="70" width="450" height="440" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<text x="255" y="88" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Varianza estacionaria con Euler</text>
+<line x1="50" y1="440" x2="460" y2="440" stroke="#334155" stroke-width="2"/>
+<line x1="50" y1="355" x2="460" y2="355" stroke="#b91c1c" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="205" y="522" font-size="14" fill="#b91c1c">Verdadera y esquema exacto: 0,2133</text>
+<g fill="#fcd34d" stroke="#b45309" stroke-width="2">
+<rect x="90" y="348" width="70" height="92"/>
+<rect x="200" y="303" width="70" height="137"/>
+<rect x="310" y="99" width="70" height="341"/>
+</g>
+<g font-size="14" font-weight="bold" fill="#0f172a" text-anchor="middle">
+<text x="125" y="340" dy="-20">0,2306</text>
+<text x="235" y="295" dy="-8">0,3413</text>
+<text x="345" y="92" dy="26">0,8533</text>
+</g>
+<g font-size="14" fill="#475569" text-anchor="middle">
+<text x="125" y="462">h = 0,1</text>
+<text x="235" y="462">h = 0,5</text>
+<text x="345" y="462">h = 1</text>
+</g>
+<text x="255" y="490" font-size="14" text-anchor="middle" fill="#334155">Con h = 1,5 el esquema explota: |X| ≈ 19.702 tras 40 pasos.</text>
+<rect x="520" y="70" width="450" height="440" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<text x="745" y="98" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Error fuerte (escala logarítmica)</text>
+<g stroke="#e2e8f0" stroke-width="1">
+<line x1="540" y1="110" x2="950" y2="110"/>
+<line x1="540" y1="275" x2="950" y2="275"/>
+<line x1="540" y1="440" x2="950" y2="440"/>
+</g>
+<g font-size="13" fill="#475569" text-anchor="end">
+<text x="560" y="105" dx="30">0,1</text>
+<text x="560" y="270" dx="30">0,01</text>
+<text x="560" y="435" dx="30">0,001</text>
+</g>
+<polyline points="620,129 740,177 860,228" fill="none" stroke="#b45309" stroke-width="4"/>
+<polyline points="620,264 740,350 860,440" fill="none" stroke="#15803d" stroke-width="4"/>
+<g stroke-width="3" fill="#ffffff">
+<circle cx="620" cy="129" r="7" stroke="#b45309"/>
+<circle cx="740" cy="177" r="7" stroke="#b45309"/>
+<circle cx="860" cy="228" r="7" stroke="#b45309"/>
+<circle cx="620" cy="264" r="7" stroke="#15803d"/>
+<circle cx="740" cy="350" r="7" stroke="#15803d"/>
+<circle cx="860" cy="440" r="7" stroke="#15803d"/>
+</g>
+<g font-size="13" font-weight="bold" fill="#0f172a">
+<text x="632" y="124">0,0766</text>
+<text x="752" y="172">0,0393</text>
+<text x="872" y="223">0,0194</text>
+<text x="632" y="259">0,0116</text>
+<text x="752" y="345">0,0035</text>
+<text x="872" y="435">0,0010</text>
+</g>
+<g font-size="14" fill="#475569" text-anchor="middle">
+<text x="620" y="462">n = 4</text>
+<text x="740" y="462">n = 16</text>
+<text x="860" y="462">n = 64</text>
+</g>
+<line x1="560" y1="485" x2="600" y2="485" stroke="#b45309" stroke-width="4"/>
+<text x="610" y="490" font-size="14" fill="#334155">Euler</text>
+<line x1="700" y1="485" x2="740" y2="485" stroke="#15803d" stroke-width="4"/>
+<text x="750" y="490" font-size="14" fill="#334155">Milstein</text>
+</svg>

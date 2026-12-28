@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Clasificación de funciones del paseo aleatorio en martingalas, submartingalas y supermartingalas</title>
+<desc>Tres columnas: submartingalas, martingalas y supermartingalas. Bajo el paseo simétrico, S al cuadrado y el valor absoluto de S son submartingalas, S es martingala y menos el valor absoluto de S es supermartingala. Con probabilidad 2/5 de subir, S es supermartingala y la potencia 3/2 de S es martingala. S al cubo no es ninguna de las tres.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Lo que promedia el futuro condicional respecto del presente</text>
+<rect x="30" y="60" width="300" height="360" fill="#dcfce7" stroke="#15803d" stroke-width="3"/>
+<rect x="350" y="60" width="300" height="360" fill="#dbeafe" stroke="#0369a1" stroke-width="3"/>
+<rect x="670" y="60" width="300" height="360" fill="#fee2e2" stroke="#b91c1c" stroke-width="3"/>
+<text x="180" y="95" font-size="20" text-anchor="middle" fill="#14532d" font-weight="bold">Submartingala</text>
+<text x="180" y="122" font-size="16" text-anchor="middle" fill="#14532d">E[X(n+1) | pasado] ≥ X(n)</text>
+<text x="500" y="95" font-size="20" text-anchor="middle" fill="#1e3a8a" font-weight="bold">Martingala</text>
+<text x="500" y="122" font-size="16" text-anchor="middle" fill="#1e3a8a">E[X(n+1) | pasado] = X(n)</text>
+<text x="820" y="95" font-size="20" text-anchor="middle" fill="#7f1d1d" font-weight="bold">Supermartingala</text>
+<text x="820" y="122" font-size="16" text-anchor="middle" fill="#7f1d1d">E[X(n+1) | pasado] ≤ X(n)</text>
+<g fill="#ffffff" stroke-width="2">
+<rect x="50" y="150" width="260" height="50" stroke="#15803d"/>
+<rect x="50" y="215" width="260" height="50" stroke="#15803d"/>
+<rect x="370" y="150" width="260" height="50" stroke="#0369a1"/>
+<rect x="370" y="215" width="260" height="70" stroke="#0369a1"/>
+<rect x="690" y="150" width="260" height="50" stroke="#b91c1c"/>
+<rect x="690" y="215" width="260" height="50" stroke="#b91c1c"/>
+</g>
+<g font-size="17" text-anchor="middle" fill="#0f172a">
+<text x="180" y="181">S(n) al cuadrado, p = 1/2</text>
+<text x="180" y="246">|S(n)|, p = 1/2</text>
+<text x="500" y="181">S(n), p = 1/2</text>
+<text x="500" y="246">(3/2) elevado a S(n),</text>
+<text x="500" y="270">con p = 2/5 de subir</text>
+<text x="820" y="181">−|S(n)|, p = 1/2</text>
+<text x="820" y="246">S(n), con p = 2/5</text>
+</g>
+<text x="180" y="305" font-size="16" text-anchor="middle" fill="#14532d">Convexa de martingala:</text>
+<text x="180" y="327" font-size="16" text-anchor="middle" fill="#14532d">sube en promedio (Jensen)</text>
+<text x="500" y="320" font-size="16" text-anchor="middle" fill="#1e3a8a">Ni sube ni baja en promedio</text>
+<text x="820" y="305" font-size="16" text-anchor="middle" fill="#7f1d1d">Cóncava de martingala o</text>
+<text x="820" y="327" font-size="16" text-anchor="middle" fill="#7f1d1d">juego desfavorable</text>
+<rect x="250" y="440" width="500" height="60" fill="#fef3c7" stroke="#b45309" stroke-width="3"/>
+<text x="500" y="466" font-size="18" text-anchor="middle" fill="#78350f" font-weight="bold">S(n) al cubo: ninguna de las tres</text>
+<text x="500" y="490" font-size="16" text-anchor="middle" fill="#78350f">sube desde s &gt; 0 y baja desde s &lt; 0</text>
+<text x="500" y="540" font-size="15" text-anchor="middle" fill="#334155">Veredictos tomados de la prueba exacta del laboratorio, estados −6 a 6.</text>
+</svg>

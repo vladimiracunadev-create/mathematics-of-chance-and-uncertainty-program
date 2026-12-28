@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cadena de cuatro estados con dos estados transitorios y dos recurrentes</title>
+<desc>Grafo con los estados 1 y 2, transitorios, que pueden salir hacia el estado 3, y los estados 3 y 4, recurrentes, que forman una clase cerrada de la que no se sale. Cada estado transitorio vuelve a sí mismo con probabilidad 3/4.</desc>
+<defs>
+<marker id="flecha" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#334155"/></marker>
+</defs>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="35" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Quien puede escapar es transitorio; quien no puede, recurrente</text>
+<rect x="40" y="110" width="430" height="290" rx="14" fill="#ffedd5" stroke="#c2410c" stroke-width="3" stroke-dasharray="10 6"/>
+<rect x="530" y="110" width="430" height="290" rx="14" fill="#dcfce7" stroke="#15803d" stroke-width="3" stroke-dasharray="10 6"/>
+<text x="255" y="140" font-size="18" text-anchor="middle" fill="#9a3412" font-weight="bold">Transitorios: f = 3/4</text>
+<text x="745" y="140" font-size="18" text-anchor="middle" fill="#166534" font-weight="bold">Recurrentes: f = 1 (clase cerrada)</text>
+<g fill="#ffffff" stroke="#c2410c" stroke-width="3">
+<circle cx="130" cy="290" r="46"/>
+<circle cx="380" cy="290" r="46"/>
+</g>
+<g fill="#ffffff" stroke="#15803d" stroke-width="3">
+<circle cx="640" cy="290" r="46"/>
+<circle cx="860" cy="290" r="46"/>
+</g>
+<g font-size="26" text-anchor="middle" fill="#0f172a" font-weight="bold">
+<text x="130" y="299">1</text>
+<text x="380" y="299">2</text>
+<text x="640" y="299">3</text>
+<text x="860" y="299">4</text>
+</g>
+<g fill="none" stroke="#334155" stroke-width="3" marker-end="url(#flecha)">
+<line x1="176" y1="272" x2="334" y2="272"/>
+<line x1="334" y1="308" x2="176" y2="308"/>
+<line x1="426" y1="290" x2="594" y2="290"/>
+<line x1="686" y1="272" x2="814" y2="272"/>
+<line x1="814" y1="308" x2="686" y2="308"/>
+<path d="M105,248 C60,170 200,170 155,248"/>
+<path d="M355,248 C310,170 450,170 405,248"/>
+<path d="M835,248 C790,170 930,170 885,248"/>
+</g>
+<g font-size="18" text-anchor="middle" fill="#b45309" font-weight="bold">
+<text x="255" y="262">1/2</text>
+<text x="255" y="338">1/4</text>
+<text x="510" y="280">1/4</text>
+<text x="750" y="262">1</text>
+<text x="750" y="338">1/2</text>
+<text x="130" y="185">1/2</text>
+<text x="380" y="185">1/2</text>
+<text x="860" y="185">1/2</text>
+</g>
+<text x="500" y="440" font-size="18" text-anchor="middle" fill="#0f172a">Desde 2 se puede pasar a 3, pero desde 3 y 4 nunca se regresa a 1 ni a 2.</text>
+<text x="500" y="472" font-size="18" text-anchor="middle" fill="#0f172a">Por eso 1 y 2 se visitan un número finito de veces, y 3 y 4, infinitas veces.</text>
+<text x="500" y="508" font-size="16" text-anchor="middle" fill="#475569">Las probabilidades de la cadena son sintéticas y sirven solo para estudiar.</text>
+</svg>

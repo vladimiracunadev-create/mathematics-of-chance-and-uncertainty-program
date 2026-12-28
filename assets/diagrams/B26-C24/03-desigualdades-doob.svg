@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Desigualdades de Doob frente a los valores exactos para el paseo de 12 pasos</title>
+<desc>A la izquierda, dos pares de barras: la probabilidad exacta de que el máximo del paseo llegue a 3 (0,3877) o a 4 (0,2668) frente a la cota de Doob (0,4512 y 0,3384). A la derecha, el segundo momento del máximo del valor absoluto, 18,21, frente a la cota 4 por E de S al cuadrado, que vale 48.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Doob acota el máximo con lo que pasa solo al final</text>
+<text x="265" y="80" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Desigualdad maximal, n = 12</text>
+<line x1="60" y1="440" x2="480" y2="440" stroke="#334155" stroke-width="2"/>
+<line x1="60" y1="440" x2="60" y2="110" stroke="#334155" stroke-width="2"/>
+<g font-size="14" fill="#475569" text-anchor="end">
+<text x="52" y="445">0</text>
+<text x="52" y="345">0,25</text>
+<text x="52" y="245">0,5</text>
+</g>
+<g stroke="#e2e8f0" stroke-width="1">
+<line x1="60" y1="340" x2="480" y2="340"/>
+<line x1="60" y1="240" x2="480" y2="240"/>
+</g>
+<rect x="90" y="285" width="70" height="155" fill="#93c5fd" stroke="#0369a1" stroke-width="2"/>
+<rect x="165" y="260" width="70" height="180" fill="#fcd34d" stroke="#b45309" stroke-width="2"/>
+<rect x="300" y="333" width="70" height="107" fill="#93c5fd" stroke="#0369a1" stroke-width="2"/>
+<rect x="375" y="305" width="70" height="135" fill="#fcd34d" stroke="#b45309" stroke-width="2"/>
+<g font-size="15" text-anchor="middle" fill="#0f172a" font-weight="bold">
+<text x="125" y="277">0,3877</text>
+<text x="200" y="252">0,4512</text>
+<text x="335" y="325">0,2668</text>
+<text x="410" y="297">0,3384</text>
+</g>
+<g font-size="15" text-anchor="middle" fill="#475569">
+<text x="162" y="465">a = 3</text>
+<text x="372" y="465">a = 4</text>
+</g>
+<rect x="560" y="110" width="400" height="330" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<text x="760" y="142" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Desigualdad en L2</text>
+<rect x="620" y="175" width="109" height="30" fill="#93c5fd" stroke="#0369a1" stroke-width="2"/>
+<rect x="620" y="225" width="288" height="30" fill="#fcd34d" stroke="#b45309" stroke-width="2"/>
+<text x="740" y="196" font-size="15" fill="#0f172a" font-weight="bold">18,21</text>
+<text x="780" y="246" font-size="15" fill="#0f172a" font-weight="bold">48</text>
+<text x="760" y="285" font-size="16" text-anchor="middle" fill="#334155">Arriba: E[(máx |S(k)|)^2] exacto</text>
+<text x="760" y="310" font-size="16" text-anchor="middle" fill="#334155">Abajo: cota 4 E[S(12)^2] = 4 · 12</text>
+<text x="760" y="352" font-size="16" text-anchor="middle" fill="#334155">La cota es válida pero holgada:</text>
+<text x="760" y="376" font-size="16" text-anchor="middle" fill="#334155">garantiza sin simular, aunque</text>
+<text x="760" y="400" font-size="16" text-anchor="middle" fill="#334155">no es ajustada.</text>
+<rect x="90" y="500" width="22" height="16" fill="#93c5fd" stroke="#0369a1" stroke-width="2"/>
+<text x="122" y="514" font-size="15" fill="#334155">Valor exacto</text>
+<rect x="260" y="500" width="22" height="16" fill="#fcd34d" stroke="#b45309" stroke-width="2"/>
+<text x="292" y="514" font-size="15" fill="#334155">Cota de Doob</text>
+<text x="700" y="514" font-size="15" text-anchor="middle" fill="#334155">Enumeración exacta de las 4096 trayectorias.</text>
+</svg>

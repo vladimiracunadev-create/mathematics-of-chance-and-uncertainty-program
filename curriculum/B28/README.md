@@ -3,9 +3,9 @@
 
 # 📘 Bloque 28 — Caos y dinámica
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 620 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 649 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-620-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-649-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -122,20 +122,20 @@ Las clases se numeran de forma consecutiva, de C01 a C25, en el mismo orden en q
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
 | [B28-C01 — Mapas iterados](B28-C01.md) | ✅ desarrollada | B03, B04 |
-| [B28-C02 — Mapa logístico](B28-C02.md) | 📝 ficha (por desarrollar) | B03, B04 |
-| [B28-C03 — Puntos fijos](B28-C03.md) | 📝 ficha (por desarrollar) | B03, B04 |
-| [B28-C04 — Bifurcaciones](B28-C04.md) | 📝 ficha (por desarrollar) | B03, B04 |
-| [B28-C05 — Lyapunov](B28-C05.md) | 📝 ficha (por desarrollar) | B03, B04 |
+| [B28-C02 — Mapa logístico](B28-C02.md) | ✅ desarrollada | B03, B04 |
+| [B28-C03 — Puntos fijos](B28-C03.md) | ✅ desarrollada | B03, B04 |
+| [B28-C04 — Bifurcaciones](B28-C04.md) | ✅ desarrollada | B03, B04 |
+| [B28-C05 — Lyapunov](B28-C05.md) | ✅ desarrollada | B03, B04 |
 | [B28-C06 — Atractores](B28-C06.md) | 📝 ficha (por desarrollar) | B03, B04 |
 | [B28-C07 — Sensibilidad inicial](B28-C07.md) | 📝 ficha (por desarrollar) | B03, B04 |
-| [B28-C08 — Lorenz](B28-C08.md) | 📝 ficha (por desarrollar) | B03, B04 |
+| [B28-C08 — Lorenz](B28-C08.md) | ✅ desarrollada | B03, B04 |
 | [B28-C09 — Fractales](B28-C09.md) | 📝 ficha (por desarrollar) | B03, B04 |
 | [B28-C10 — Caos frente a azar](B28-C10.md) | 📝 ficha (por desarrollar) | B03, B04 |
 | [B28-C11 — Sistemas discretos y continuos](B28-C11.md) | 📝 ficha (por desarrollar) | B03, B04 |
 | [B28-C12 — Estabilidad lineal](B28-C12.md) | 📝 ficha (por desarrollar) | B03, B04 |
 | [B28-C13 — Retratos de fase](B28-C13.md) | 📝 ficha (por desarrollar) | B03, B04 |
 | [B28-C14 — Sistemas no lineales](B28-C14.md) | 📝 ficha (por desarrollar) | B03, B04 |
-| [B28-C15 — Bifurcación de duplicación de periodo](B28-C15.md) | 📝 ficha (por desarrollar) | B03, B04 |
+| [B28-C15 — Bifurcación de duplicación de periodo](B28-C15.md) | ✅ desarrollada | B03, B04 |
 | [B28-C16 — Exponente de Lyapunov numérico](B28-C16.md) | 📝 ficha (por desarrollar) | B03, B04 |
 | [B28-C17 — Horizonte de predicción](B28-C17.md) | 📝 ficha (por desarrollar) | B03, B04 |
 | [B28-C18 — Atractores extraños](B28-C18.md) | 📝 ficha (por desarrollar) | B03, B04 |

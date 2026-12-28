@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Predicción gaussiana en t=1 dados valores observados en t=0 y t=2</title>
+<desc>Tres paneles con un proceso gaussiano de correlación exponencial. Puntos naranjas son valores observados; el punto azul con barra es la media condicional en t=1 y una desviación a cada lado. Con X(0)=1 la media es 0,3679 y la desviación 0,9299. Con X(0)=1 y X(2)=-1 la media es 0 y la desviación 0,8727. Con X(0)=X(2)=1 la media es 0,6481 y la desviación 0,8727.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Condicionar un vector normal da otro vector normal</text>
+<text x="200" y="85" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">X(0)=1</text>
+<line x1="60" y1="260" x2="340" y2="260" stroke="#334155" stroke-width="2"/>
+<line x1="60" y1="100" x2="60" y2="420" stroke="#334155" stroke-width="2"/>
+<text x="70" y="445" font-size="14" text-anchor="middle" fill="#334155">t = 0</text>
+<text x="200" y="445" font-size="14" text-anchor="middle" fill="#334155">t = 1</text>
+<text x="330" y="445" font-size="14" text-anchor="middle" fill="#334155">t = 2</text>
+<circle cx="70" cy="180.0" r="9" fill="#b45309"/>
+<line x1="200" y1="156.2" x2="200" y2="305.0" stroke="#1d4ed8" stroke-width="5"/>
+<circle cx="200" cy="230.6" r="8" fill="#1d4ed8"/>
+<text x="200" y="480" font-size="16" text-anchor="middle" fill="#0f172a">media 0,3679 · desviación 0,9299</text>
+<text x="520" y="85" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">X(0)=1 y X(2)=-1</text>
+<line x1="380" y1="260" x2="660" y2="260" stroke="#334155" stroke-width="2"/>
+<line x1="380" y1="100" x2="380" y2="420" stroke="#334155" stroke-width="2"/>
+<text x="390" y="445" font-size="14" text-anchor="middle" fill="#334155">t = 0</text>
+<text x="520" y="445" font-size="14" text-anchor="middle" fill="#334155">t = 1</text>
+<text x="650" y="445" font-size="14" text-anchor="middle" fill="#334155">t = 2</text>
+<circle cx="390" cy="180.0" r="9" fill="#b45309"/>
+<circle cx="650" cy="340.0" r="9" fill="#b45309"/>
+<line x1="520" y1="190.2" x2="520" y2="329.8" stroke="#1d4ed8" stroke-width="5"/>
+<circle cx="520" cy="260.0" r="8" fill="#1d4ed8"/>
+<text x="520" y="480" font-size="16" text-anchor="middle" fill="#0f172a">media 0,0 · desviación 0,8727</text>
+<text x="840" y="85" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">X(0)=1 y X(2)=1</text>
+<line x1="700" y1="260" x2="980" y2="260" stroke="#334155" stroke-width="2"/>
+<line x1="700" y1="100" x2="700" y2="420" stroke="#334155" stroke-width="2"/>
+<text x="710" y="445" font-size="14" text-anchor="middle" fill="#334155">t = 0</text>
+<text x="840" y="445" font-size="14" text-anchor="middle" fill="#334155">t = 1</text>
+<text x="970" y="445" font-size="14" text-anchor="middle" fill="#334155">t = 2</text>
+<circle cx="710" cy="180.0" r="9" fill="#b45309"/>
+<circle cx="970" cy="180.0" r="9" fill="#b45309"/>
+<line x1="840" y1="138.3" x2="840" y2="278.0" stroke="#1d4ed8" stroke-width="5"/>
+<circle cx="840" cy="208.2" r="8" fill="#1d4ed8"/>
+<text x="840" y="480" font-size="16" text-anchor="middle" fill="#0f172a">media 0,6481 · desviación 0,8727</text>
+<text x="500" y="525" font-size="16" text-anchor="middle" fill="#334155">Naranja: valores observados. Azul: media y una desviación típica de X(1) dado lo observado (correlación exp(-|h|)).</text>
+</svg>

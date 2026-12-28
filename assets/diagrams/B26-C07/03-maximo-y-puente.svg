@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Probabilidad de que el máximo browniano supere 1 con y sin corrección de puente</title>
+<desc>Tres barras. La probabilidad teórica 2 por 1 menos Phi de 1 vale 0,3173. Mirar solo los puntos de una rejilla de cien pasos da 0,2935, que subestima porque la trayectoria puede cruzar el nivel entre dos puntos. Corregir con el puente browniano entre puntos da 0,3207, cercano al valor teórico.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Mirar solo la rejilla se pierde los cruces intermedios</text>
+<line x1="100" y1="430" x2="940" y2="430" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="100" x2="100" y2="430" stroke="#334155" stroke-width="2"/>
+<line x1="95" y1="430" x2="105" y2="430" stroke="#334155" stroke-width="2"/>
+<line x1="95" y1="280" x2="105" y2="280" stroke="#334155" stroke-width="2"/>
+<line x1="95" y1="130" x2="105" y2="130" stroke="#334155" stroke-width="2"/>
+<text x="88" y="435" font-size="14" text-anchor="end" fill="#475569">0</text>
+<text x="88" y="285" font-size="14" text-anchor="end" fill="#475569">0,2</text>
+<text x="88" y="135" font-size="14" text-anchor="end" fill="#475569">0,4</text>
+<rect x="190" y="192" width="150" height="238" fill="#1d4ed8"/>
+<rect x="430" y="210" width="150" height="220" fill="#f59e0b"/>
+<rect x="670" y="189.5" width="150" height="240.5" fill="#15803d"/>
+<text x="265" y="182" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">0,3173</text>
+<text x="505" y="200" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">0,2935</text>
+<text x="745" y="180" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">0,3207</text>
+<text x="265" y="460" font-size="16" text-anchor="middle" fill="#0f172a">teórica: 2 por (1 - Phi(1))</text>
+<text x="505" y="460" font-size="16" text-anchor="middle" fill="#0f172a">solo la rejilla (100 pasos)</text>
+<text x="745" y="460" font-size="16" text-anchor="middle" fill="#0f172a">rejilla con puente</text>
+<text x="500" y="508" font-size="16" text-anchor="middle" fill="#0f172a">6.000 trayectorias con semilla fija; el error típico de cada barra es de unas 0,006.</text>
+<text x="500" y="534" font-size="16" text-anchor="middle" fill="#0f172a">El puente simula el máximo exacto entre dos puntos conocidos de la trayectoria.</text>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cadena absorbente de cinco estados: la ruina del jugador con moneda justa</title>
+<desc>Cinco círculos en fila representan los saldos 0, 1, 2, 3 y 4. Los extremos 0 y 4 son estados absorbentes dibujados en rojo y verde. Los saldos 1, 2 y 3 son transitorios y de cada uno salen dos flechas con probabilidad un medio hacia los vecinos.</desc>
+<defs><marker id="f" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Saldo ficticio de 0 a 4: los extremos atrapan la cadena</text>
+<circle cx="110" cy="230" r="55" fill="#fecaca" stroke="#b91c1c" stroke-width="4"/>
+<text x="110" y="238" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">0</text>
+<circle cx="305" cy="230" r="55" fill="#dbeafe" stroke="#1d4ed8" stroke-width="3"/>
+<text x="305" y="238" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">1</text>
+<circle cx="500" cy="230" r="55" fill="#dbeafe" stroke="#1d4ed8" stroke-width="3"/>
+<text x="500" y="238" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">2</text>
+<circle cx="695" cy="230" r="55" fill="#dbeafe" stroke="#1d4ed8" stroke-width="3"/>
+<text x="695" y="238" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">3</text>
+<circle cx="890" cy="230" r="55" fill="#bbf7d0" stroke="#15803d" stroke-width="4"/>
+<text x="890" y="238" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">4</text>
+<path d="M250,212 L168,212" stroke="#334155" stroke-width="3" fill="none" marker-end="url(#f)"/>
+<path d="M360,212 L442,212" stroke="#334155" stroke-width="3" fill="none" marker-end="url(#f)"/>
+<path d="M442,250 L360,250" stroke="#334155" stroke-width="3" fill="none" marker-end="url(#f)"/>
+<path d="M555,212 L637,212" stroke="#334155" stroke-width="3" fill="none" marker-end="url(#f)"/>
+<path d="M637,250 L555,250" stroke="#334155" stroke-width="3" fill="none" marker-end="url(#f)"/>
+<path d="M750,212 L832,212" stroke="#334155" stroke-width="3" fill="none" marker-end="url(#f)"/>
+<text x="209" y="200" font-size="16" text-anchor="middle" fill="#0f172a">1/2</text>
+<text x="401" y="200" font-size="16" text-anchor="middle" fill="#0f172a">1/2</text>
+<text x="401" y="275" font-size="16" text-anchor="middle" fill="#0f172a">1/2</text>
+<text x="596" y="200" font-size="16" text-anchor="middle" fill="#0f172a">1/2</text>
+<text x="596" y="275" font-size="16" text-anchor="middle" fill="#0f172a">1/2</text>
+<text x="791" y="200" font-size="16" text-anchor="middle" fill="#0f172a">1/2</text>
+<text x="110" y="320" font-size="18" text-anchor="middle" fill="#b91c1c" font-weight="bold">absorbente</text>
+<text x="890" y="320" font-size="18" text-anchor="middle" fill="#15803d" font-weight="bold">absorbente</text>
+<text x="500" y="320" font-size="18" text-anchor="middle" fill="#1d4ed8" font-weight="bold">estados transitorios: 1, 2 y 3</text>
+<rect x="150" y="365" width="700" height="130" rx="12" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="500" y="400" font-size="18" text-anchor="middle" fill="#0f172a">En 0 y en 4 la cadena se queda para siempre (probabilidad 1 de repetirse).</text>
+<text x="500" y="435" font-size="18" text-anchor="middle" fill="#0f172a">Desde 1, 2 o 3 baja o sube una unidad con probabilidad 1/2 cada una.</text>
+<text x="500" y="470" font-size="18" text-anchor="middle" fill="#0f172a">Todo es un ejercicio ficticio sobre un saldo de fichas, no una estrategia.</text>
+</svg>

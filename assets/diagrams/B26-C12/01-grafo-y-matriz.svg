@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cadena de tres estados: grafo de transiciones y su matriz</title>
+<desc>Grafo de una cadena con estados Bajo, Medio y Alto, con probabilidades de transición un medio, un cuarto y cero, y su matriz de transición de tres por tres, donde cada fila suma uno.</desc>
+<defs>
+<marker id="flecha" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#334155"/></marker>
+</defs>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="35" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un grafo de flechas y una tabla cuentan lo mismo</text>
+<g fill="#e0f2fe" stroke="#0369a1" stroke-width="3">
+<circle cx="130" cy="300" r="52"/>
+<circle cx="340" cy="300" r="52"/>
+<circle cx="550" cy="300" r="52"/>
+</g>
+<g font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">
+<text x="130" y="307">Bajo</text>
+<text x="340" y="307">Medio</text>
+<text x="550" y="307">Alto</text>
+</g>
+<g fill="none" stroke="#334155" stroke-width="3" marker-end="url(#flecha)">
+<line x1="182" y1="278" x2="286" y2="278"/>
+<line x1="288" y1="322" x2="184" y2="322"/>
+<line x1="392" y1="278" x2="496" y2="278"/>
+<line x1="498" y1="322" x2="394" y2="322"/>
+<path d="M105,252 C60,160 200,160 155,252"/>
+<path d="M315,252 C270,160 410,160 365,252"/>
+<path d="M525,252 C480,160 620,160 575,252"/>
+</g>
+<g font-size="18" text-anchor="middle" fill="#b45309" font-weight="bold">
+<text x="235" y="266">1/2</text>
+<text x="235" y="352">1/4</text>
+<text x="445" y="266">1/4</text>
+<text x="445" y="352">1/2</text>
+<text x="130" y="175">1/2</text>
+<text x="340" y="175">1/2</text>
+<text x="550" y="175">1/2</text>
+</g>
+<text x="340" y="440" font-size="16" text-anchor="middle" fill="#475569">Flecha de i a j con etiqueta p: probabilidad de pasar de i a j en un paso.</text>
+<text x="800" y="120" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Matriz de transición</text>
+<g font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">
+<text x="720" y="165">Bajo</text>
+<text x="800" y="165">Medio</text>
+<text x="880" y="165">Alto</text>
+</g>
+<g font-size="16" text-anchor="end" fill="#0f172a" font-weight="bold">
+<text x="675" y="215">Bajo</text>
+<text x="675" y="275">Medio</text>
+<text x="675" y="335">Alto</text>
+</g>
+<g stroke="#334155" stroke-width="2">
+<rect x="680" y="180" width="80" height="60" fill="#7dd3fc"/>
+<rect x="760" y="180" width="80" height="60" fill="#7dd3fc"/>
+<rect x="840" y="180" width="80" height="60" fill="#ffffff"/>
+<rect x="680" y="240" width="80" height="60" fill="#bae6fd"/>
+<rect x="760" y="240" width="80" height="60" fill="#7dd3fc"/>
+<rect x="840" y="240" width="80" height="60" fill="#bae6fd"/>
+<rect x="680" y="300" width="80" height="60" fill="#ffffff"/>
+<rect x="760" y="300" width="80" height="60" fill="#7dd3fc"/>
+<rect x="840" y="300" width="80" height="60" fill="#7dd3fc"/>
+</g>
+<g font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">
+<text x="720" y="218">1/2</text>
+<text x="800" y="218">1/2</text>
+<text x="880" y="218" fill="#94a3b8">0</text>
+<text x="720" y="278">1/4</text>
+<text x="800" y="278">1/2</text>
+<text x="880" y="278">1/4</text>
+<text x="720" y="338" fill="#94a3b8">0</text>
+<text x="800" y="338">1/2</text>
+<text x="880" y="338">1/2</text>
+</g>
+<text x="800" y="395" font-size="16" text-anchor="middle" fill="#0f172a">Fila = estado de partida. Columna = estado de llegada.</text>
+<text x="500" y="490" font-size="18" text-anchor="middle" fill="#0f172a">Cada fila suma 1: desde cualquier estado hay que ir a alguna parte.</text>
+<text x="500" y="523" font-size="16" text-anchor="middle" fill="#475569">Los niveles Bajo, Medio y Alto son un inventario ficticio de ejemplo.</text>
+</svg>

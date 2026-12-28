@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>La corrección de Ito y la diferencia entre las interpretaciones de Ito y de Stratonovich</title>
+<desc>A la izquierda, tres barras con la esperanza del logaritmo del browniano geométrico con mu 0,1 y sigma 0,5: la cifra ingenua 0,1000, la fórmula de Ito menos 0,0250 y la simulación menos 0,0239. A la derecha, la esperanza del valor final de dX igual a sigma X dW en las interpretaciones de Ito, 0,9994 frente a 1, y de Stratonovich, 1,1326 frente a 1,1331.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">El término de segundo orden cambia el resultado, y la interpretación importa</text>
+<rect x="30" y="70" width="450" height="440" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<text x="255" y="100" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">E[ln S(T)] del browniano geométrico</text>
+<line x1="50" y1="300" x2="460" y2="300" stroke="#334155" stroke-width="2"/>
+<rect x="90" y="180" width="70" height="120" fill="#fca5a5" stroke="#b91c1c" stroke-width="2"/>
+<rect x="205" y="300" width="70" height="30" fill="#93c5fd" stroke="#0369a1" stroke-width="2"/>
+<rect x="320" y="300" width="70" height="29" fill="#86efac" stroke="#15803d" stroke-width="2"/>
+<g font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">
+<text x="125" y="170">0,1000</text>
+<text x="240" y="355">-0,0250</text>
+<text x="355" y="354">-0,0239</text>
+</g>
+<g font-size="14" text-anchor="middle" fill="#334155">
+<text x="125" y="322">Ingenua: μ T</text>
+<text x="240" y="385">Ito: (μ − σ²/2) T</text>
+<text x="355" y="385">Simulación</text>
+<text x="255" y="430">Con μ = 0,1 y σ = 0,5 el término</text>
+<text x="255" y="452">σ²/2 = 0,125 supera a μ: el</text>
+<text x="255" y="474">logaritmo baja en promedio</text>
+<text x="255" y="496">aunque E[S(T)] suba a 1,105.</text>
+</g>
+<rect x="520" y="70" width="450" height="440" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<text x="745" y="100" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">E[X(T)] para dX = σ X dW, σ = 0,5</text>
+<line x1="540" y1="440" x2="950" y2="440" stroke="#334155" stroke-width="2"/>
+<rect x="580" y="190" width="70" height="250" fill="#93c5fd" stroke="#0369a1" stroke-width="2"/>
+<rect x="670" y="190" width="70" height="250" fill="#bfdbfe" stroke="#0369a1" stroke-width="2" stroke-dasharray="6 4"/>
+<rect x="780" y="157" width="70" height="283" fill="#fcd34d" stroke="#b45309" stroke-width="2"/>
+<rect x="860" y="157" width="70" height="283" fill="#fef3c7" stroke="#b45309" stroke-width="2" stroke-dasharray="6 4"/>
+<g font-size="15" text-anchor="middle" fill="#0f172a" font-weight="bold">
+<text x="615" y="180">0,9994</text>
+<text x="705" y="180">1</text>
+<text x="815" y="147">1,1326</text>
+<text x="895" y="147">1,1331</text>
+</g>
+<g font-size="14" text-anchor="middle" fill="#334155">
+<text x="660" y="465">Ito</text>
+<text x="855" y="465">Stratonovich</text>
+<text x="745" y="490">Barra llena: simulación. Punteada: teoría.</text>
+</g>
+<text x="745" y="125" font-size="14" text-anchor="middle" fill="#334155">La misma ecuación, dos significados</text>
+</svg>

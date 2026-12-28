@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Variación cuadrática y total: función suave frente a trayectoria browniana</title>
+<desc>Gráfico en escala logarítmica con cuatro curvas medidas sobre particiones de 16, 64, 256 y 1024 intervalos en [0, 1]. La variación cuadrática del browniano se mantiene cerca de 1, la de la función seno cae como 1 dividido por n, la variación total del browniano crece y la del seno se queda en 4.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="34" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Al afinar la partición, solo el browniano conserva su variación cuadrática</text>
+<rect x="90" y="70" width="620" height="400" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<g stroke="#e2e8f0" stroke-width="1">
+<line x1="90" y1="90" x2="710" y2="90"/>
+<line x1="90" y1="177" x2="710" y2="177"/>
+<line x1="90" y1="265" x2="710" y2="265"/>
+<line x1="90" y1="352" x2="710" y2="352"/>
+<line x1="90" y1="440" x2="710" y2="440"/>
+</g>
+<g font-size="14" fill="#475569" text-anchor="end">
+<text x="82" y="95">100</text>
+<text x="82" y="182">10</text>
+<text x="82" y="270">1</text>
+<text x="82" y="357">0,1</text>
+<text x="82" y="445">0,01</text>
+</g>
+<g font-size="14" fill="#475569" text-anchor="middle">
+<text x="160" y="492">n = 16</text>
+<text x="310" y="492">n = 64</text>
+<text x="460" y="492">n = 256</text>
+<text x="610" y="492">n = 1024</text>
+</g>
+<text x="400" y="520" font-size="16" text-anchor="middle" fill="#334155">Número de intervalos de la partición de [0, 1] (escala vertical logarítmica)</text>
+<polyline points="160,225 310,192 460,168 610,141" fill="none" stroke="#b45309" stroke-width="4"/>
+<polyline points="160,212 310,212 460,212 610,212" fill="none" stroke="#7c3aed" stroke-width="4"/>
+<polyline points="160,265 310,265 460,265 610,265" fill="none" stroke="#0369a1" stroke-width="4"/>
+<polyline points="160,258 310,310 460,362 610,415" fill="none" stroke="#15803d" stroke-width="4"/>
+<g stroke-width="3" fill="#ffffff">
+<circle cx="160" cy="225" r="7" stroke="#b45309"/>
+<circle cx="310" cy="192" r="7" stroke="#b45309"/>
+<circle cx="460" cy="168" r="7" stroke="#b45309"/>
+<circle cx="610" cy="141" r="7" stroke="#b45309"/>
+<circle cx="160" cy="212" r="7" stroke="#7c3aed"/>
+<circle cx="310" cy="212" r="7" stroke="#7c3aed"/>
+<circle cx="460" cy="212" r="7" stroke="#7c3aed"/>
+<circle cx="610" cy="212" r="7" stroke="#7c3aed"/>
+<circle cx="160" cy="265" r="7" stroke="#0369a1"/>
+<circle cx="310" cy="265" r="7" stroke="#0369a1"/>
+<circle cx="460" cy="265" r="7" stroke="#0369a1"/>
+<circle cx="610" cy="265" r="7" stroke="#0369a1"/>
+<circle cx="160" cy="258" r="7" stroke="#15803d"/>
+<circle cx="310" cy="310" r="7" stroke="#15803d"/>
+<circle cx="460" cy="362" r="7" stroke="#15803d"/>
+<circle cx="610" cy="415" r="7" stroke="#15803d"/>
+</g>
+<rect x="730" y="100" width="250" height="330" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<text x="855" y="130" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Lectura de curvas</text>
+<line x1="745" y1="165" x2="785" y2="165" stroke="#b45309" stroke-width="4"/>
+<text x="795" y="170" font-size="15" fill="#334155">Browniano: variación</text>
+<text x="795" y="188" font-size="15" fill="#334155">total, crece sin tope</text>
+<line x1="745" y1="232" x2="785" y2="232" stroke="#7c3aed" stroke-width="4"/>
+<text x="795" y="237" font-size="15" fill="#334155">Seno: variación total</text>
+<text x="795" y="255" font-size="15" fill="#334155">estable en 4</text>
+<line x1="745" y1="299" x2="785" y2="299" stroke="#0369a1" stroke-width="4"/>
+<text x="795" y="304" font-size="15" fill="#334155">Browniano: variación</text>
+<text x="795" y="322" font-size="15" fill="#334155">cuadrática, cerca de 1</text>
+<line x1="745" y1="366" x2="785" y2="366" stroke="#15803d" stroke-width="4"/>
+<text x="795" y="371" font-size="15" fill="#334155">Seno: variación</text>
+<text x="795" y="389" font-size="15" fill="#334155">cuadrática, tiende a 0</text>
+<text x="500" y="548" font-size="15" text-anchor="middle" fill="#334155">Valores del laboratorio: una traza simulada por punto y el seno exacto.</text>
+</svg>

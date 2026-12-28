@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Intensidad por tramos: 2 por hora y luego 6 por hora</title>
+<desc>Gráfico de la función de intensidad con valor 2 durante la primera hora y 6 durante la segunda. El área bajo cada tramo, 2 y 6, es el número esperado de llegadas en esa hora; el área total es 8.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">El área bajo la intensidad es el número esperado de llegadas</text>
+<line x1="100" y1="450" x2="900" y2="450" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="90" x2="100" y2="450" stroke="#334155" stroke-width="2"/>
+<rect x="100" y="330" width="350" height="120" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="3"/>
+<rect x="450" y="90" width="350" height="360" fill="#fde68a" stroke="#b45309" stroke-width="3"/>
+<g fill="#475569" font-size="14" text-anchor="end">
+<text x="90" y="455">0</text><text x="90" y="335">2</text><text x="90" y="215">4</text><text x="90" y="95">6</text>
+</g>
+<g fill="#334155" font-size="14" text-anchor="middle">
+<text x="100" y="475">0</text><text x="450" y="475">1 hora</text><text x="800" y="475">2 horas</text>
+</g>
+<text x="275" y="395" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">tasa 2, área 2</text>
+<text x="625" y="280" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">tasa 6, área 6</text>
+<text x="500" y="520" font-size="18" text-anchor="middle" fill="#0f172a">Número esperado en las dos horas: 2 + 6 = 8, y el conteo es Poisson de media 8</text>
+<text x="500" y="545" font-size="16" text-anchor="middle" fill="#334155">Horas separadas: conteos independientes, pero con medias distintas (incrementos no estacionarios)</text>
+</svg>

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Paseo simétrico como martingala: el promedio de los dos hijos es el valor del padre</title>
+<desc>Retícula de un paseo aleatorio simétrico de cero a tres pasos. En cada nodo el paseo sube o baja una unidad con probabilidad un medio. Se resalta el nodo con valor 2 en el paso 2, cuyos hijos valen 3 y 1, con promedio 2.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="35" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Paseo simétrico: cada nodo es el promedio de sus hijos</text>
+<text x="90" y="80" font-size="16" text-anchor="middle" fill="#475569">n = 0</text>
+<text x="250" y="80" font-size="16" text-anchor="middle" fill="#475569">n = 1</text>
+<text x="410" y="80" font-size="16" text-anchor="middle" fill="#475569">n = 2</text>
+<text x="570" y="80" font-size="16" text-anchor="middle" fill="#475569">n = 3</text>
+<g stroke="#94a3b8" stroke-width="2">
+<line x1="90" y1="320" x2="250" y2="255"/>
+<line x1="90" y1="320" x2="250" y2="385"/>
+<line x1="250" y1="255" x2="410" y2="190"/>
+<line x1="250" y1="255" x2="410" y2="320"/>
+<line x1="250" y1="385" x2="410" y2="320"/>
+<line x1="250" y1="385" x2="410" y2="450"/>
+<line x1="410" y1="320" x2="570" y2="255"/>
+<line x1="410" y1="320" x2="570" y2="385"/>
+<line x1="410" y1="450" x2="570" y2="385"/>
+<line x1="410" y1="450" x2="570" y2="515"/>
+</g>
+<g stroke="#f59e0b" stroke-width="5">
+<line x1="410" y1="190" x2="570" y2="125"/>
+<line x1="410" y1="190" x2="570" y2="255"/>
+</g>
+<g fill="#e0f2fe" stroke="#0369a1" stroke-width="2">
+<circle cx="90" cy="320" r="24"/>
+<circle cx="250" cy="255" r="24"/>
+<circle cx="250" cy="385" r="24"/>
+<circle cx="410" cy="320" r="24"/>
+<circle cx="410" cy="450" r="24"/>
+<circle cx="570" cy="125" r="24"/>
+<circle cx="570" cy="255" r="24"/>
+<circle cx="570" cy="385" r="24"/>
+<circle cx="570" cy="515" r="24"/>
+</g>
+<circle cx="410" cy="190" r="26" fill="#fde68a" stroke="#b45309" stroke-width="4"/>
+<g font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">
+<text x="90" y="326">0</text>
+<text x="250" y="261">1</text>
+<text x="250" y="391">-1</text>
+<text x="410" y="196">2</text>
+<text x="410" y="326">0</text>
+<text x="410" y="456">-2</text>
+<text x="570" y="131">3</text>
+<text x="570" y="261">1</text>
+<text x="570" y="391">-1</text>
+<text x="570" y="521">-3</text>
+</g>
+<rect x="660" y="110" width="320" height="310" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="676" y="142" font-size="18" fill="#0f172a" font-weight="bold">Regla de la martingala</text>
+<text x="676" y="176" font-size="16" fill="#0f172a">Nodo resaltado: S₂ = 2</text>
+<text x="676" y="206" font-size="16" fill="#0f172a">Sube a 3 con prob. 1/2</text>
+<text x="676" y="236" font-size="16" fill="#0f172a">Baja a 1 con prob. 1/2</text>
+<text x="676" y="276" font-size="18" fill="#b45309" font-weight="bold">Promedio: (3 + 1) / 2 = 2</text>
+<text x="676" y="316" font-size="16" fill="#0f172a">El promedio de lo que viene</text>
+<text x="676" y="340" font-size="16" fill="#0f172a">coincide con el valor actual.</text>
+<text x="676" y="376" font-size="16" fill="#0f172a">Lo mismo ocurre en cada</text>
+<text x="676" y="400" font-size="16" fill="#0f172a">nodo de la retícula.</text>
+</svg>

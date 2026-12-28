@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Descomposición de Doob del valor absoluto del paseo: martingala más compensador creciente</title>
+<desc>Barras para n igual a 2, 4, 6, 8 y 10 con los valores exactos de la esperanza del valor absoluto del paseo: 1, 3/2, 15/8, 35/16 y 315/128. Cada barra coincide con la suma de las probabilidades de que el paseo valga cero en los instantes anteriores, que es el compensador creciente.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">|S(n)| = martingala + compensador que solo crece</text>
+<line x1="90" y1="440" x2="640" y2="440" stroke="#334155" stroke-width="2"/>
+<line x1="90" y1="440" x2="90" y2="110" stroke="#334155" stroke-width="2"/>
+<g font-size="14" fill="#475569" text-anchor="end">
+<text x="82" y="445">0</text>
+<text x="82" y="345">1</text>
+<text x="82" y="245">2</text>
+<text x="82" y="145">3</text>
+</g>
+<g stroke="#e2e8f0" stroke-width="1">
+<line x1="90" y1="340" x2="640" y2="340"/>
+<line x1="90" y1="240" x2="640" y2="240"/>
+<line x1="90" y1="140" x2="640" y2="140"/>
+</g>
+<g fill="#93c5fd" stroke="#0369a1" stroke-width="2">
+<rect x="120" y="340" width="70" height="100"/>
+<rect x="225" y="290" width="70" height="150"/>
+<rect x="330" y="253" width="70" height="187"/>
+<rect x="435" y="221" width="70" height="219"/>
+<rect x="540" y="194" width="70" height="246"/>
+</g>
+<g font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">
+<text x="155" y="330">1</text>
+<text x="260" y="280">3/2</text>
+<text x="365" y="243">15/8</text>
+<text x="470" y="211">35/16</text>
+<text x="575" y="184">315/128</text>
+</g>
+<g font-size="15" text-anchor="middle" fill="#475569">
+<text x="155" y="465">n = 2</text>
+<text x="260" y="465">n = 4</text>
+<text x="365" y="465">n = 6</text>
+<text x="470" y="465">n = 8</text>
+<text x="575" y="465">n = 10</text>
+</g>
+<text x="365" y="500" font-size="16" text-anchor="middle" fill="#334155">E|S(n)|, cálculo exacto por enumeración</text>
+<rect x="680" y="110" width="290" height="340" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<text x="825" y="142" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Idea de la descomposición</text>
+<text x="825" y="180" font-size="16" text-anchor="middle" fill="#334155">Desde s distinto de 0,</text>
+<text x="825" y="202" font-size="16" text-anchor="middle" fill="#334155">|S| sube o baja 1 con</text>
+<text x="825" y="224" font-size="16" text-anchor="middle" fill="#334155">igual probabilidad: no</text>
+<text x="825" y="246" font-size="16" text-anchor="middle" fill="#334155">hay tendencia.</text>
+<text x="825" y="288" font-size="16" text-anchor="middle" fill="#334155">Desde s = 0, |S| sube a</text>
+<text x="825" y="310" font-size="16" text-anchor="middle" fill="#334155">1 con seguridad: ahí</text>
+<text x="825" y="332" font-size="16" text-anchor="middle" fill="#334155">aparece la tendencia.</text>
+<text x="825" y="374" font-size="16" text-anchor="middle" fill="#b45309" font-weight="bold">Compensador:</text>
+<text x="825" y="398" font-size="16" text-anchor="middle" fill="#b45309">suma de P(S(k) = 0)</text>
+<text x="825" y="422" font-size="16" text-anchor="middle" fill="#b45309">para k menor que n</text>
+<text x="500" y="540" font-size="15" text-anchor="middle" fill="#334155">En todos los n probados, E|S(n)| coincide exactamente con el compensador.</text>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Número de visitas a un estado transitorio con probabilidad de retorno 3/4</title>
+<desc>Ocho barras con la probabilidad de visitar el estado exactamente k veces, para k de 1 a 8, con la fórmula 3/4 elevado a k menos 1 por 1/4. Los valores son 0,2500, 0,1875, 0,1406, 0,1055, 0,0791, 0,0593, 0,0445 y 0,0334. El promedio es 4 visitas.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="35" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un estado transitorio se visita un número finito de veces</text>
+<line x1="60" y1="450" x2="940" y2="450" stroke="#334155" stroke-width="2"/>
+<g fill="#fb923c" stroke="#9a3412" stroke-width="1">
+<rect x="90" y="200" width="70" height="250"/>
+<rect x="200" y="262.5" width="70" height="187.5"/>
+<rect x="310" y="309.4" width="70" height="140.6"/>
+<rect x="420" y="344.5" width="70" height="105.5"/>
+<rect x="530" y="370.9" width="70" height="79.1"/>
+<rect x="640" y="390.7" width="70" height="59.3"/>
+<rect x="750" y="405.5" width="70" height="44.5"/>
+<rect x="860" y="416.6" width="70" height="33.4"/>
+</g>
+<g font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">
+<text x="125" y="192">0,2500</text>
+<text x="235" y="254">0,1875</text>
+<text x="345" y="301">0,1406</text>
+<text x="455" y="336">0,1055</text>
+<text x="565" y="363">0,0791</text>
+<text x="675" y="383">0,0593</text>
+<text x="785" y="397">0,0445</text>
+<text x="895" y="408">0,0334</text>
+</g>
+<g font-size="16" text-anchor="middle" fill="#0f172a">
+<text x="125" y="475">k = 1</text>
+<text x="235" y="475">k = 2</text>
+<text x="345" y="475">k = 3</text>
+<text x="455" y="475">k = 4</text>
+<text x="565" y="475">k = 5</text>
+<text x="675" y="475">k = 6</text>
+<text x="785" y="475">k = 7</text>
+<text x="895" y="475">k = 8</text>
+</g>
+<text x="500" y="100" font-size="18" text-anchor="middle" fill="#0f172a">P(exactamente k visitas) = (3/4)^(k−1) · (1/4)</text>
+<text x="500" y="130" font-size="18" text-anchor="middle" fill="#9a3412" font-weight="bold">Número medio de visitas: 1 / (1 − 3/4) = 4</text>
+<text x="500" y="515" font-size="16" text-anchor="middle" fill="#475569">En un estado recurrente, f = 1 y esta cola nunca termina: las visitas son infinitas con probabilidad 1.</text>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Contar y esperar: la escalera N(t) y los tiempos de llegada</title>
+<desc>Arriba, una escalera de conteo N(t) que sube una unidad en cada llegada S1, S2, S3 y S4. Abajo, una recta del tiempo con las mismas llegadas y las esperas X1, X2, X3 y X4 entre ellas. La igualdad S3 menor o igual que t equivale a N(t) mayor o igual que 3.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Dos relojes para el mismo proceso: el que cuenta y el que espera</text>
+<line x1="90" y1="300" x2="930" y2="300" stroke="#334155" stroke-width="2"/>
+<line x1="90" y1="80" x2="90" y2="300" stroke="#334155" stroke-width="2"/>
+<polyline fill="none" stroke="#1d4ed8" stroke-width="4" points="90,300 220,300 220,255 400,255 400,210 520,210 520,165 760,165 760,120 920,120"/>
+<text x="75" y="305" font-size="14" text-anchor="end" fill="#475569">0</text>
+<text x="75" y="260" font-size="14" text-anchor="end" fill="#475569">1</text>
+<text x="75" y="215" font-size="14" text-anchor="end" fill="#475569">2</text>
+<text x="75" y="170" font-size="14" text-anchor="end" fill="#475569">3</text>
+<text x="75" y="125" font-size="14" text-anchor="end" fill="#475569">4</text>
+<text x="500" y="75" font-size="16" text-anchor="middle" fill="#1d4ed8" font-weight="bold">N(t): cuántas llegadas hasta el instante t</text>
+<line x1="220" y1="300" x2="220" y2="330" stroke="#334155" stroke-width="2"/>
+<line x1="400" y1="300" x2="400" y2="330" stroke="#334155" stroke-width="2"/>
+<line x1="520" y1="300" x2="520" y2="330" stroke="#334155" stroke-width="2"/>
+<line x1="760" y1="300" x2="760" y2="330" stroke="#334155" stroke-width="2"/>
+<line x1="90" y1="400" x2="930" y2="400" stroke="#334155" stroke-width="3"/>
+<circle cx="220" cy="400" r="9" fill="#b45309"/>
+<circle cx="400" cy="400" r="9" fill="#b45309"/>
+<circle cx="520" cy="400" r="9" fill="#b45309"/>
+<circle cx="760" cy="400" r="9" fill="#b45309"/>
+<text x="220" y="435" font-size="18" text-anchor="middle" fill="#0f172a">S1</text>
+<text x="400" y="435" font-size="18" text-anchor="middle" fill="#0f172a">S2</text>
+<text x="520" y="435" font-size="18" text-anchor="middle" fill="#0f172a">S3</text>
+<text x="760" y="435" font-size="18" text-anchor="middle" fill="#0f172a">S4</text>
+<text x="155" y="378" font-size="18" text-anchor="middle" fill="#15803d">X1</text>
+<text x="310" y="378" font-size="18" text-anchor="middle" fill="#15803d">X2</text>
+<text x="460" y="378" font-size="18" text-anchor="middle" fill="#15803d">X3</text>
+<text x="640" y="378" font-size="18" text-anchor="middle" fill="#15803d">X4</text>
+<text x="500" y="485" font-size="18" text-anchor="middle" fill="#0f172a">Sn = X1 + ... + Xn, y además: Sn es menor o igual que t exactamente cuando N(t) es al menos n</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#334155">En un proceso de Poisson las esperas X1, X2, ... son exponenciales independientes con la misma tasa</text>
+</svg>

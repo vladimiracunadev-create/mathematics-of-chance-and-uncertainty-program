@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Salida de una banda y primera llegada a +1</title>
+<desc>Arriba, un paseo simétrico entre las barreras menos 3 y 7 sale por 7 con probabilidad 3/10 y por menos 3 con 7/10, con espera media 21 pasos. Abajo, barras con la probabilidad de haber llegado a +1 antes del paso n: 0,7539 para n 10, 0,9204 para n 100 y 0,9748 para n 1000.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="35" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Dos formas de esperar: con barreras y sin ellas</text>
+<line x1="100" y1="130" x2="900" y2="130" stroke="#334155" stroke-width="4"/>
+<circle cx="100" cy="130" r="12" fill="#dc2626" stroke="#991b1b" stroke-width="2"/>
+<circle cx="340" cy="130" r="12" fill="#0369a1" stroke="#0c4a6e" stroke-width="2"/>
+<circle cx="900" cy="130" r="12" fill="#16a34a" stroke="#166534" stroke-width="2"/>
+<text x="100" y="100" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">−3</text>
+<text x="340" y="100" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">0 (inicio)</text>
+<text x="900" y="100" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">7</text>
+<text x="100" y="175" font-size="18" fill="#991b1b">P = 7/10</text>
+<text x="900" y="175" font-size="18" text-anchor="end" fill="#166534">P = 3/10</text>
+<text x="500" y="215" font-size="18" text-anchor="middle" fill="#0f172a">E[T] = 3 × 7 = 21 pasos. E[S_T] = −3·(7/10) + 7·(3/10) = 0.</text>
+<line x1="60" y1="250" x2="940" y2="250" stroke="#cbd5e1" stroke-width="2"/>
+<text x="500" y="278" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Sin barrera inferior: P(T ≤ n) para la primera vez en +1</text>
+<text x="500" y="302" font-size="16" text-anchor="middle" fill="#475569">E[mín(T, 100)] = 15,00 y E[mín(T, 2500)] = 78,80: la espera media crece sin tope.</text>
+<line x1="100" y1="520" x2="900" y2="520" stroke="#334155" stroke-width="2"/>
+<g fill="#38bdf8" stroke="#0369a1" stroke-width="1">
+<rect x="180" y="377" width="140" height="143"/>
+<rect x="430" y="345" width="140" height="175"/>
+<rect x="680" y="335" width="140" height="185"/>
+</g>
+<g font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">
+<text x="250" y="368">0,7539</text>
+<text x="500" y="336">0,9204</text>
+<text x="750" y="326">0,9748</text>
+</g>
+<g font-size="16" text-anchor="middle" fill="#0f172a">
+<text x="250" y="544">n = 10</text>
+<text x="500" y="544">n = 100</text>
+<text x="750" y="544">n = 1000</text>
+</g>
+</svg>

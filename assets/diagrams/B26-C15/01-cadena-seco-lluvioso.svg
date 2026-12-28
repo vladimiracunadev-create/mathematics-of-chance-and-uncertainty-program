@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cadena de dos estados Seco y Lluvioso con su distribución estacionaria</title>
+<desc>Dos círculos, Seco y Lluvioso, unidos por flechas con las probabilidades de transición 0,8 de seco a seco, 0,2 de seco a lluvioso, 0,4 de lluvioso a seco y 0,6 de lluvioso a lluvioso. Debajo, una barra dividida en dos tercios y un tercio muestra la distribución estacionaria.</desc>
+<defs><marker id="f" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Una cadena de dos estados y su reparto de largo plazo</text>
+<circle cx="260" cy="190" r="75" fill="#dbeafe" stroke="#1d4ed8" stroke-width="3"/>
+<text x="260" y="196" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Seco</text>
+<circle cx="740" cy="190" r="75" fill="#fde68a" stroke="#b45309" stroke-width="3"/>
+<text x="740" y="196" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Lluvioso</text>
+<path d="M335,165 C440,115 560,115 665,165" fill="none" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<text x="500" y="108" font-size="18" text-anchor="middle" fill="#0f172a">seco a lluvioso: 0,2</text>
+<path d="M665,220 C560,270 440,270 335,220" fill="none" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<text x="500" y="285" font-size="18" text-anchor="middle" fill="#0f172a">lluvioso a seco: 0,4</text>
+<path d="M215,132 C170,60 250,60 235,118" fill="none" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<text x="160" y="80" font-size="16" text-anchor="middle" fill="#0f172a">0,8</text>
+<path d="M705,128 C690,60 770,60 765,128" fill="none" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<text x="840" y="80" font-size="16" text-anchor="middle" fill="#0f172a">0,6</text>
+<text x="500" y="350" font-size="20" text-anchor="middle" fill="#0f172a">Distribución estacionaria: la barra no cambia al aplicar un paso</text>
+<rect x="150" y="375" width="467" height="70" fill="#1d4ed8"/>
+<rect x="617" y="375" width="233" height="70" fill="#b45309"/>
+<text x="383" y="418" font-size="20" text-anchor="middle" fill="#ffffff" font-weight="bold">Seco: 2/3</text>
+<text x="733" y="418" font-size="20" text-anchor="middle" fill="#ffffff" font-weight="bold">Lluvioso: 1/3</text>
+<text x="500" y="490" font-size="16" text-anchor="middle" fill="#334155">Equilibrio entre flujos: 2/3 por 0,2 = 1/3 por 0,4 = 2/15 de los días cambian en cada sentido</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#334155">Datos sintéticos; la cadena es un ejercicio ficticio</text>
+</svg>

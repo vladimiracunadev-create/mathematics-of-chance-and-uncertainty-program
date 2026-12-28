@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>La masa que se escapa: valor detenido con el tiempo de parada de la primera llegada a más 1</title>
+<desc>Para n igual a 4, 8 y 12 se muestran dos barras: la contribución positiva de las trayectorias que ya llegaron a más 1, con probabilidades 5/8, 93/128 y 793/1024, y la contribución negativa de las que aún no llegan, con los mismos valores en negativo. Su suma es cero en cada caso, pero la parte negativa deja de existir en el límite.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Lo que gana el que llegó se compensa con lo que pierde el que espera</text>
+<line x1="80" y1="290" x2="640" y2="290" stroke="#334155" stroke-width="2"/>
+<line x1="80" y1="80" x2="80" y2="500" stroke="#334155" stroke-width="2"/>
+<g font-size="14" fill="#475569" text-anchor="end">
+<text x="72" y="95">+1</text>
+<text x="72" y="295">0</text>
+<text x="72" y="495">−1</text>
+</g>
+<g fill="#86efac" stroke="#15803d" stroke-width="2">
+<rect x="120" y="165" width="70" height="125"/>
+<rect x="320" y="145" width="70" height="145"/>
+<rect x="520" y="135" width="70" height="155"/>
+</g>
+<g fill="#fca5a5" stroke="#b91c1c" stroke-width="2">
+<rect x="195" y="290" width="70" height="125"/>
+<rect x="395" y="290" width="70" height="145"/>
+<rect x="595" y="290" width="70" height="155"/>
+</g>
+<g font-size="15" text-anchor="middle" fill="#0f172a" font-weight="bold">
+<text x="155" y="157">5/8</text>
+<text x="355" y="137">93/128</text>
+<text x="555" y="127">793/1024</text>
+<text x="230" y="435">−5/8</text>
+<text x="430" y="455">−93/128</text>
+<text x="630" y="465">−793/1024</text>
+</g>
+<g font-size="16" text-anchor="middle" fill="#334155">
+<text x="192" y="525">n = 4</text>
+<text x="392" y="525">n = 8</text>
+<text x="592" y="525">n = 12</text>
+</g>
+<rect x="690" y="110" width="290" height="360" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<text x="835" y="142" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Cómo leerlo</text>
+<rect x="705" y="162" width="22" height="16" fill="#86efac" stroke="#15803d" stroke-width="2"/>
+<text x="737" y="176" font-size="15" fill="#334155">Ya llegó: aporta +1 por</text>
+<text x="737" y="194" font-size="15" fill="#334155">trayectoria</text>
+<rect x="705" y="214" width="22" height="16" fill="#fca5a5" stroke="#b91c1c" stroke-width="2"/>
+<text x="737" y="228" font-size="15" fill="#334155">Aún no llegó: aporta su</text>
+<text x="737" y="246" font-size="15" fill="#334155">saldo, negativo en media</text>
+<text x="835" y="296" font-size="16" text-anchor="middle" fill="#334155">En cada n finito la suma</text>
+<text x="835" y="320" font-size="16" text-anchor="middle" fill="#334155">de ambas barras es 0.</text>
+<text x="835" y="362" font-size="16" text-anchor="middle" fill="#b45309">Al hacer n crecer, la</text>
+<text x="835" y="386" font-size="16" text-anchor="middle" fill="#b45309">barra roja se desplaza a</text>
+<text x="835" y="410" font-size="16" text-anchor="middle" fill="#b45309">saldos cada vez más</text>
+<text x="835" y="434" font-size="16" text-anchor="middle" fill="#b45309">negativos y menos probables.</text>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Llegadas, tiempos entre llegadas y escalera del conteo</title>
+<desc>Esquema con una recta del tiempo en la que se marcan cinco llegadas. Debajo, la función de conteo N(t) como escalera que sube una unidad en cada llegada. Los tiempos entre llegadas T1 a T5 se indican con llaves. Se resume que los T son independientes con ley exponencial y que el conteo en un tramo es Poisson.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Dos descripciones del mismo proceso: tiempos y conteos</text>
+<line x1="80" y1="150" x2="940" y2="150" stroke="#334155" stroke-width="3"/>
+<circle cx="80" cy="150" r="7" fill="#334155"/>
+<circle cx="230" cy="150" r="8" fill="#b45309"/>
+<circle cx="340" cy="150" r="8" fill="#b45309"/>
+<circle cx="560" cy="150" r="8" fill="#b45309"/>
+<circle cx="640" cy="150" r="8" fill="#b45309"/>
+<circle cx="860" cy="150" r="8" fill="#b45309"/>
+<text x="80" y="120" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<text x="230" y="120" font-size="16" text-anchor="middle" fill="#b45309">S1</text>
+<text x="340" y="120" font-size="16" text-anchor="middle" fill="#b45309">S2</text>
+<text x="560" y="120" font-size="16" text-anchor="middle" fill="#b45309">S3</text>
+<text x="640" y="120" font-size="16" text-anchor="middle" fill="#b45309">S4</text>
+<text x="860" y="120" font-size="16" text-anchor="middle" fill="#b45309">S5</text>
+<text x="155" y="186" font-size="16" text-anchor="middle" fill="#1d4ed8">T1</text>
+<text x="285" y="186" font-size="16" text-anchor="middle" fill="#1d4ed8">T2</text>
+<text x="450" y="186" font-size="16" text-anchor="middle" fill="#1d4ed8">T3</text>
+<text x="600" y="186" font-size="16" text-anchor="middle" fill="#1d4ed8">T4</text>
+<text x="750" y="186" font-size="16" text-anchor="middle" fill="#1d4ed8">T5</text>
+<line x1="80" y1="198" x2="900" y2="198" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="80" y1="470" x2="940" y2="470" stroke="#334155" stroke-width="2"/>
+<line x1="80" y1="250" x2="80" y2="470" stroke="#334155" stroke-width="2"/>
+<text x="68" y="475" font-size="14" text-anchor="end" fill="#475569">0</text>
+<text x="68" y="425" font-size="14" text-anchor="end" fill="#475569">1</text>
+<text x="68" y="375" font-size="14" text-anchor="end" fill="#475569">2</text>
+<text x="68" y="325" font-size="14" text-anchor="end" fill="#475569">3</text>
+<text x="68" y="275" font-size="14" text-anchor="end" fill="#475569">4</text>
+<polyline points="80,470 230,470 230,420 340,420 340,370 560,370 560,320 640,320 640,270 860,270 860,220 930,220" fill="none" stroke="#b45309" stroke-width="4"/>
+<text x="500" y="250" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">N(t): cuenta de llegadas hasta t</text>
+<text x="500" y="510" font-size="16" text-anchor="middle" fill="#0f172a">Los T son independientes y exponenciales de tasa lambda; los S son sus sumas acumuladas.</text>
+<text x="500" y="536" font-size="16" text-anchor="middle" fill="#0f172a">N(t) - N(s) es Poisson de media lambda por (t - s) y no mira lo ocurrido antes de s.</text>
+</svg>

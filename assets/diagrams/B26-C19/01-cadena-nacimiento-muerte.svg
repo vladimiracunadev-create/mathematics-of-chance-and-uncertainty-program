@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Proceso de nacimiento y muerte: tasas de subida y de bajada y corte de balance</title>
+<desc>Cinco estados 0 a 4 en fila. Entre cada par de vecinos hay una flecha de subida con tasa lambda igual a 2 y una de bajada con tasa mu igual a 3. Una línea discontinua corta entre los estados 2 y 3 e indica que el flujo hacia arriba lambda por pi de 2 iguala al flujo hacia abajo mu por pi de 3.</desc>
+<defs><marker id="f" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Solo se sube o se baja un escalón: llegadas arriba, servicios abajo</text>
+<circle cx="110" cy="230" r="50" fill="#dbeafe" stroke="#1d4ed8" stroke-width="3"/><text x="110" y="238" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">0</text>
+<circle cx="305" cy="230" r="50" fill="#dbeafe" stroke="#1d4ed8" stroke-width="3"/><text x="305" y="238" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">1</text>
+<circle cx="500" cy="230" r="50" fill="#dbeafe" stroke="#1d4ed8" stroke-width="3"/><text x="500" y="238" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">2</text>
+<circle cx="695" cy="230" r="50" fill="#dbeafe" stroke="#1d4ed8" stroke-width="3"/><text x="695" y="238" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">3</text>
+<circle cx="890" cy="230" r="50" fill="#dbeafe" stroke="#1d4ed8" stroke-width="3"/><text x="890" y="238" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">4</text>
+<path d="M165,212 L250,212" stroke="#15803d" stroke-width="3" fill="none" marker-end="url(#f)"/>
+<path d="M250,250 L165,250" stroke="#b91c1c" stroke-width="3" fill="none" marker-end="url(#f)"/>
+<path d="M360,212 L445,212" stroke="#15803d" stroke-width="3" fill="none" marker-end="url(#f)"/>
+<path d="M445,250 L360,250" stroke="#b91c1c" stroke-width="3" fill="none" marker-end="url(#f)"/>
+<path d="M555,212 L640,212" stroke="#15803d" stroke-width="3" fill="none" marker-end="url(#f)"/>
+<path d="M640,250 L555,250" stroke="#b91c1c" stroke-width="3" fill="none" marker-end="url(#f)"/>
+<path d="M750,212 L835,212" stroke="#15803d" stroke-width="3" fill="none" marker-end="url(#f)"/>
+<path d="M835,250 L750,250" stroke="#b91c1c" stroke-width="3" fill="none" marker-end="url(#f)"/>
+<g font-size="16" text-anchor="middle" fill="#0f172a">
+<text x="207" y="200">2</text><text x="207" y="275">3</text><text x="402" y="200">2</text><text x="402" y="275">3</text><text x="597" y="200">2</text><text x="597" y="275">3</text><text x="792" y="200">2</text><text x="792" y="275">3</text>
+</g>
+<line x1="597" y1="140" x2="597" y2="320" stroke="#64748b" stroke-width="3" stroke-dasharray="8 6"/>
+<text x="597" y="130" font-size="16" text-anchor="middle" fill="#475569">corte</text>
+<rect x="120" y="355" width="760" height="150" rx="12" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="500" y="392" font-size="18" text-anchor="middle" fill="#0f172a">Flecha verde: nacimiento o llegada, tasa 2. Flecha roja: muerte o servicio, tasa 3.</text>
+<text x="500" y="428" font-size="18" text-anchor="middle" fill="#0f172a">En equilibrio, lo que cruza el corte hacia arriba iguala lo que cruza hacia abajo:</text>
+<text x="500" y="462" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">2 por P(estado 2) = 3 por P(estado 3)</text>
+<text x="500" y="492" font-size="16" text-anchor="middle" fill="#334155">Ejemplo ficticio de una caja con clientes; no es un sistema real</text>
+</svg>

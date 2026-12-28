@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>La variación cuadrática se concentra: varianza 2 por T al cuadrado entre n</title>
+<desc>Gráfico en escala logarítmica de la varianza de la variación cuadrática del browniano en [0, 1] para particiones de 4, 16, 64, 256, 1024 y 4096 intervalos. Los puntos medidos sobre 400 trazas siguen de cerca la recta teórica 2 dividido por n.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La incertidumbre de la variación cuadrática se apaga como 2/n</text>
+<rect x="100" y="70" width="620" height="400" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<g stroke="#e2e8f0" stroke-width="1">
+<line x1="100" y1="120" x2="720" y2="120"/>
+<line x1="100" y1="190" x2="720" y2="190"/>
+<line x1="100" y1="260" x2="720" y2="260"/>
+<line x1="100" y1="330" x2="720" y2="330"/>
+<line x1="100" y1="400" x2="720" y2="400"/>
+</g>
+<g font-size="14" fill="#475569" text-anchor="end">
+<text x="92" y="125">1</text>
+<text x="92" y="195">0,1</text>
+<text x="92" y="265">0,01</text>
+<text x="92" y="335">0,001</text>
+<text x="92" y="405">0,0001</text>
+</g>
+<g font-size="14" fill="#475569" text-anchor="middle">
+<text x="150" y="492">4</text>
+<text x="250" y="492">16</text>
+<text x="350" y="492">64</text>
+<text x="450" y="492">256</text>
+<text x="550" y="492">1024</text>
+<text x="650" y="492">4096</text>
+</g>
+<text x="410" y="522" font-size="16" text-anchor="middle" fill="#334155">Número de intervalos n de la partición de [0, 1]</text>
+<polyline points="150,181 250,223 350,265 450,308 550,350 650,392" fill="none" stroke="#94a3b8" stroke-width="3" stroke-dasharray="10 6"/>
+<polyline points="150,182 250,219 350,266 450,305 550,348 650,389" fill="none" stroke="#0369a1" stroke-width="4"/>
+<g fill="#ffffff" stroke="#0369a1" stroke-width="3">
+<circle cx="150" cy="182" r="7"/>
+<circle cx="250" cy="219" r="7"/>
+<circle cx="350" cy="266" r="7"/>
+<circle cx="450" cy="305" r="7"/>
+<circle cx="550" cy="348" r="7"/>
+<circle cx="650" cy="389" r="7"/>
+</g>
+<rect x="740" y="100" width="240" height="330" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<text x="860" y="132" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Cómo leerlo</text>
+<line x1="752" y1="165" x2="792" y2="165" stroke="#94a3b8" stroke-width="3" stroke-dasharray="10 6"/>
+<text x="802" y="170" font-size="15" fill="#334155">Teoría: 2/n</text>
+<line x1="752" y1="205" x2="792" y2="205" stroke="#0369a1" stroke-width="4"/>
+<text x="802" y="210" font-size="15" fill="#334155">400 trazas simuladas</text>
+<text x="860" y="260" font-size="15" text-anchor="middle" fill="#334155">Cada vez que n se</text>
+<text x="860" y="282" font-size="15" text-anchor="middle" fill="#334155">multiplica por 4, la</text>
+<text x="860" y="304" font-size="15" text-anchor="middle" fill="#334155">varianza se divide</text>
+<text x="860" y="326" font-size="15" text-anchor="middle" fill="#334155">por 4. La media se</text>
+<text x="860" y="348" font-size="15" text-anchor="middle" fill="#334155">queda en T = 1.</text>
+<text x="860" y="395" font-size="15" text-anchor="middle" fill="#334155">Con n = 4096: 0,00054</text>
+<text x="500" y="548" font-size="15" text-anchor="middle" fill="#334155">Valores del laboratorio con semilla fija; el error de muestreo explica las pequeñas diferencias.</text>
+</svg>

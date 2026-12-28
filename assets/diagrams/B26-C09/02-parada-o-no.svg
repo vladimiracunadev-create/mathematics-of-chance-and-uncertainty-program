@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Reglas que son tiempo de parada y reglas que no lo son</title>
+<desc>Dos columnas. A la izquierda dos reglas que sí son tiempos de parada: primera vez en +2 y primera vez con valor absoluto 3. A la derecha tres reglas que no lo son: un paso antes de +2, último paso en cero hasta el instante 8 e instante del máximo. Resultado comprobado con las 256 trayectorias de ocho pasos.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="35" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">¿Se puede decidir sin mirar el futuro?</text>
+<rect x="40" y="65" width="440" height="45" rx="8" fill="#16a34a"/>
+<text x="260" y="96" font-size="20" text-anchor="middle" fill="#ffffff" font-weight="bold">Sí es tiempo de parada</text>
+<rect x="520" y="65" width="440" height="45" rx="8" fill="#dc2626"/>
+<text x="740" y="96" font-size="20" text-anchor="middle" fill="#ffffff" font-weight="bold">No es tiempo de parada</text>
+<g fill="#dcfce7" stroke="#166534" stroke-width="2">
+<rect x="40" y="130" width="440" height="100" rx="8"/>
+<rect x="40" y="245" width="440" height="100" rx="8"/>
+</g>
+<g fill="#fee2e2" stroke="#991b1b" stroke-width="2">
+<rect x="520" y="130" width="440" height="100" rx="8"/>
+<rect x="520" y="245" width="440" height="100" rx="8"/>
+<rect x="520" y="360" width="440" height="100" rx="8"/>
+</g>
+<g font-size="18" fill="#0f172a" font-weight="bold">
+<text x="60" y="165">Primera vez en +2</text>
+<text x="60" y="280">Primera vez con |S| = 3</text>
+<text x="540" y="165">Un paso antes de +2</text>
+<text x="540" y="280">Último paso en 0 hasta n = 8</text>
+<text x="540" y="395">Instante del máximo</text>
+</g>
+<g font-size="16" fill="#0f172a">
+<text x="60" y="198">El suceso {T = n} depende</text>
+<text x="60" y="220">solo de los primeros n pasos.</text>
+<text x="60" y="313">Al ver el paso n ya se sabe</text>
+<text x="60" y="335">si la regla se cumple.</text>
+<text x="540" y="198">Exige saber hoy que mañana</text>
+<text x="540" y="220">llegará a +2.</text>
+<text x="540" y="313">Exige conocer el resto del</text>
+<text x="540" y="335">recorrido hasta el paso 8.</text>
+<text x="540" y="428">Exige comparar con valores</text>
+<text x="540" y="450">que todavía no han ocurrido.</text>
+</g>
+<text x="500" y="520" font-size="18" text-anchor="middle" fill="#0f172a">Comprobado con las 256 trayectorias de 8 pasos del laboratorio.</text>
+</svg>

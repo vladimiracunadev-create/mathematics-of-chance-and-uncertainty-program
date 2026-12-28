@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Primera llegada a +2: la decisión usa solo el pasado</title>
+<desc>Una trayectoria de un paseo simétrico de ocho pasos que toca por primera vez el nivel +2 en el paso 6. A la izquierda del instante 6 se sombrea el pasado, ya conocido. A la derecha se sombrea el futuro, que todavía no se ha visto.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="35" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un tiempo de parada se decide con lo ya visto</text>
+<rect x="60" y="100" width="650" height="380" fill="#dbeafe"/>
+<rect x="710" y="100" width="230" height="380" fill="#e5e7eb"/>
+<text x="385" y="135" font-size="18" text-anchor="middle" fill="#1e3a8a" font-weight="bold">Pasado: ya observado en n = 6</text>
+<text x="825" y="135" font-size="18" text-anchor="middle" fill="#374151" font-weight="bold">Futuro</text>
+<text x="825" y="160" font-size="16" text-anchor="middle" fill="#374151">aún no visto</text>
+<line x1="60" y1="340" x2="940" y2="340" stroke="#334155" stroke-width="2"/>
+<line x1="60" y1="230" x2="940" y2="230" stroke="#b45309" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="70" y="220" font-size="16" fill="#b45309">nivel +2</text>
+<text x="70" y="362" font-size="16" fill="#334155">saldo 0</text>
+<polyline points="80,340 185,285 290,340 395,395 500,340 605,285 710,230 815,285 920,230" fill="none" stroke="#0369a1" stroke-width="4"/>
+<g fill="#ffffff" stroke="#0369a1" stroke-width="3">
+<circle cx="80" cy="340" r="7"/>
+<circle cx="185" cy="285" r="7"/>
+<circle cx="290" cy="340" r="7"/>
+<circle cx="395" cy="395" r="7"/>
+<circle cx="500" cy="340" r="7"/>
+<circle cx="605" cy="285" r="7"/>
+<circle cx="815" cy="285" r="7"/>
+<circle cx="920" cy="230" r="7"/>
+</g>
+<circle cx="710" cy="230" r="11" fill="#f59e0b" stroke="#b45309" stroke-width="3"/>
+<line x1="710" y1="100" x2="710" y2="480" stroke="#b45309" stroke-width="3"/>
+<text x="700" y="190" font-size="20" text-anchor="end" fill="#b45309" font-weight="bold">T = 6</text>
+<g font-size="14" text-anchor="middle" fill="#334155">
+<text x="80" y="505">0</text>
+<text x="185" y="505">1</text>
+<text x="290" y="505">2</text>
+<text x="395" y="505">3</text>
+<text x="500" y="505">4</text>
+<text x="605" y="505">5</text>
+<text x="710" y="505">6</text>
+<text x="815" y="505">7</text>
+<text x="920" y="505">8</text>
+</g>
+<text x="500" y="540" font-size="18" text-anchor="middle" fill="#0f172a">Al llegar a +2 ya se sabe que T = 6, sin mirar nada posterior.</text>
+</svg>

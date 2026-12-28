@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Filtrado y suavizado de la probabilidad del modo 1 en cinco instantes</title>
+<desc>Dos curvas sobre los instantes 1 a 5: el filtrado, que usa solo las observaciones hasta cada instante, y el suavizado, que usa todas las observaciones. Los valores del filtrado son 0,1176, 0,2745, 0,7879, 0,8741 y 0,2044; los del suavizado son 0,1255, 0,3918, 0,8463, 0,8261 y 0,2044. Coinciden en el último instante.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">El suavizado corrige el filtrado con lo que se observa después</text>
+<rect x="90" y="90" width="620" height="380" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<g stroke="#e2e8f0" stroke-width="1">
+<line x1="90" y1="100" x2="710" y2="100"/>
+<line x1="90" y1="270" x2="710" y2="270"/>
+<line x1="90" y1="440" x2="710" y2="440"/>
+</g>
+<g font-size="14" fill="#475569" text-anchor="end">
+<text x="82" y="105">1</text>
+<text x="82" y="275">0,5</text>
+<text x="82" y="445">0</text>
+</g>
+<g font-size="14" fill="#475569" text-anchor="middle">
+<text x="170" y="492">t = 1 (obs 0)</text>
+<text x="290" y="492">t = 2 (obs 1)</text>
+<text x="410" y="492">t = 3 (obs 2)</text>
+<text x="530" y="492">t = 4 (obs 2)</text>
+<text x="650" y="492">t = 5 (obs 0)</text>
+</g>
+<polyline points="170,400 290,347 410,172 530,143 650,371" fill="none" stroke="#0369a1" stroke-width="4"/>
+<polyline points="170,397 290,307 410,152 530,159 650,371" fill="none" stroke="#b45309" stroke-width="4" stroke-dasharray="3 6"/>
+<g stroke-width="3" fill="#ffffff">
+<circle cx="170" cy="400" r="7" stroke="#0369a1"/>
+<circle cx="290" cy="347" r="7" stroke="#0369a1"/>
+<circle cx="410" cy="172" r="7" stroke="#0369a1"/>
+<circle cx="530" cy="143" r="7" stroke="#0369a1"/>
+<circle cx="650" cy="371" r="7" stroke="#0369a1"/>
+<circle cx="170" cy="397" r="7" stroke="#b45309"/>
+<circle cx="290" cy="307" r="7" stroke="#b45309"/>
+<circle cx="410" cy="152" r="7" stroke="#b45309"/>
+<circle cx="530" cy="159" r="7" stroke="#b45309"/>
+<circle cx="650" cy="371" r="7" stroke="#b45309"/>
+</g>
+<rect x="730" y="110" width="250" height="340" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<text x="855" y="140" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Lectura</text>
+<line x1="745" y1="170" x2="785" y2="170" stroke="#0369a1" stroke-width="4"/>
+<text x="795" y="175" font-size="14" fill="#334155">Filtrado: pasado</text>
+<line x1="745" y1="205" x2="785" y2="205" stroke="#b45309" stroke-width="4" stroke-dasharray="3 6"/>
+<text x="795" y="210" font-size="14" fill="#334155">Suavizado: todo</text>
+<text x="855" y="255" font-size="15" text-anchor="middle" fill="#334155">En t = 2 el suavizado sube</text>
+<text x="855" y="277" font-size="15" text-anchor="middle" fill="#334155">de 0,27 a 0,39: los dos</text>
+<text x="855" y="299" font-size="15" text-anchor="middle" fill="#334155">símbolos 2 siguientes</text>
+<text x="855" y="321" font-size="15" text-anchor="middle" fill="#334155">apuntan al modo 1.</text>
+<text x="855" y="361" font-size="15" text-anchor="middle" fill="#334155">En t = 4 baja de 0,87</text>
+<text x="855" y="383" font-size="15" text-anchor="middle" fill="#334155">a 0,83 por el 0 final.</text>
+<text x="855" y="423" font-size="15" text-anchor="middle" fill="#334155">En t = 5 coinciden.</text>
+<text x="500" y="535" font-size="15" text-anchor="middle" fill="#334155">Probabilidades exactas calculadas con fracciones y verificadas por fuerza bruta.</text>
+</svg>

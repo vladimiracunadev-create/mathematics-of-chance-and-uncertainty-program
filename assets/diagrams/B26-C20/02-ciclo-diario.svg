@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Intensidad con ciclo diario y su acumulado por bloques de 6 horas</title>
+<desc>Curva sinusoidal de la intensidad 5 más 4 por seno de 2 pi t entre 24, entre 1 y 9 llegadas por hora, durante 24 horas. Cuatro bloques de seis horas con áreas 45,28; 45,28; 14,72 y 14,72, que suman 120.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Un día con picos: la media de cada bloque es una integral</text>
+<line x1="100" y1="480" x2="900" y2="480" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="90" x2="100" y2="480" stroke="#334155" stroke-width="2"/>
+<g stroke="#94a3b8" stroke-width="1" stroke-dasharray="6 6"><line x1="300" y1="100" x2="300" y2="480"/><line x1="500" y1="100" x2="500" y2="480"/><line x1="700" y1="100" x2="700" y2="480"/></g>
+<polyline fill="none" stroke="#1d4ed8" stroke-width="4" points="100.0,290.0 108.3,280.1 116.7,270.2 125.0,260.3 133.3,250.7 141.7,241.1 150.0,231.8 158.3,222.8 166.7,214.0 175.0,205.6 183.3,197.5 191.7,189.8 200.0,182.5 208.3,175.7 216.7,169.4 225.0,163.6 233.3,158.4 241.7,153.7 250.0,149.6 258.3,146.1 266.7,143.2 275.0,140.9 283.3,139.3 291.7,138.3 300.0,138.0 308.3,138.3 316.7,139.3 325.0,140.9 333.3,143.2 341.7,146.1 350.0,149.6 358.3,153.7 366.7,158.4 375.0,163.6 383.3,169.4 391.7,175.7 400.0,182.5 408.3,189.8 416.7,197.5 425.0,205.6 433.3,214.0 441.7,222.8 450.0,231.8 458.3,241.1 466.7,250.7 475.0,260.3 483.3,270.2 491.7,280.1 500.0,290.0 508.3,299.9 516.7,309.8 525.0,319.7 533.3,329.3 541.7,338.9 550.0,348.2 558.3,357.2 566.7,366.0 575.0,374.4 583.3,382.5 591.7,390.2 600.0,397.5 608.3,404.3 616.7,410.6 625.0,416.4 633.3,421.6 641.7,426.3 650.0,430.4 658.3,433.9 666.7,436.8 675.0,439.1 683.3,440.7 691.7,441.7 700.0,442.0 708.3,441.7 716.7,440.7 725.0,439.1 733.3,436.8 741.7,433.9 750.0,430.4 758.3,426.3 766.7,421.6 775.0,416.4 783.3,410.6 791.7,404.3 800.0,397.5 808.3,390.2 816.7,382.5 825.0,374.4 833.3,366.0 841.7,357.2 850.0,348.2 858.3,338.9 866.7,329.3 875.0,319.7 883.3,309.8 891.7,299.9 900.0,290.0"/>
+<g fill="#475569" font-size="14" text-anchor="end"><text x="90" y="485">0</text><text x="90" y="295">5</text><text x="90" y="105">10</text></g>
+<g fill="#334155" font-size="14" text-anchor="middle"><text x="100" y="505">0 h</text><text x="300" y="505">6 h</text><text x="500" y="505">12 h</text><text x="700" y="505">18 h</text><text x="900" y="505">24 h</text></g>
+<g font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">
+<text x="200" y="440">45,28</text><text x="400" y="440">45,28</text><text x="600" y="440">14,72</text><text x="800" y="440">14,72</text>
+</g>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#334155">Llegadas esperadas por bloque; suma 120 en 24 horas, igual a 5 por 24 porque el seno se compensa</text>
+</svg>

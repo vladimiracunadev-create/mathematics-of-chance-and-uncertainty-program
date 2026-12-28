@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Funciones de autocorrelación válidas y una que no puede serlo</title>
+<desc>Dos curvas de autocorrelación válidas en función del retardo h entre 0 y 3: la exponencial exp(-h) y la gaussiana exp(-h al cuadrado entre 2). Dos puntos rojos marcan la propuesta imposible con correlación 0,9 en el retardo 1 y menos 0,9 en el retardo 2, que no es semidefinida positiva.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">No toda función es una covarianza</text>
+<line x1="100" y1="290" x2="900" y2="290" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="100" x2="100" y2="480" stroke="#334155" stroke-width="2"/>
+<g fill="#475569" font-size="14" text-anchor="end"><text x="90" y="105">1</text><text x="90" y="295">0</text><text x="90" y="485">-1</text></g>
+<g fill="#334155" font-size="14" text-anchor="middle"><text x="100" y="312">0</text><text x="367" y="312">1</text><text x="633" y="312">2</text><text x="900" y="312">3</text></g>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#0f172a">retardo h (eje horizontal) y autocorrelación (eje vertical)</text>
+<polyline fill="none" stroke="#1d4ed8" stroke-width="4" points="100.0,100.0 113.3,109.3 126.7,118.1 140.0,126.5 153.3,134.4 166.7,142.0 180.0,149.2 193.3,156.1 206.7,162.6 220.0,168.9 233.3,174.8 246.7,180.4 260.0,185.7 273.3,190.8 286.7,195.6 300.0,200.3 313.3,204.6 326.7,208.8 340.0,212.8 353.3,216.5 366.7,220.1 380.0,223.5 393.3,226.8 406.7,229.8 420.0,232.8 433.3,235.6 446.7,238.2 460.0,240.7 473.3,243.1 486.7,245.4 500.0,247.6 513.3,249.7 526.7,251.6 540.0,253.5 553.3,255.3 566.7,257.0 580.0,258.6 593.3,260.1 606.7,261.6 620.0,263.0 633.3,264.3 646.7,265.5 660.0,266.7 673.3,267.9 686.7,268.9 700.0,270.0 713.3,271.0 726.7,271.9 740.0,272.8 753.3,273.6 766.7,274.4 780.0,275.2 793.3,275.9 806.7,276.6 820.0,277.2 833.3,277.9 846.7,278.4 860.0,279.0 873.3,279.5 886.7,280.1 900.0,280.5"/>
+<polyline fill="none" stroke="#15803d" stroke-width="4" points="100.0,100.0 113.3,100.2 126.7,100.9 140.0,102.1 153.3,103.8 166.7,105.8 180.0,108.4 193.3,111.3 206.7,114.6 220.0,118.3 233.3,122.3 246.7,126.7 260.0,131.3 273.3,136.2 286.7,141.3 300.0,146.6 313.3,152.0 326.7,157.6 340.0,163.3 353.3,169.0 366.7,174.8 380.0,180.5 393.3,186.2 406.7,191.9 420.0,197.5 433.3,203.0 446.7,208.4 460.0,213.6 473.3,218.7 486.7,223.6 500.0,228.3 513.3,232.8 526.7,237.2 540.0,241.3 553.3,245.2 566.7,248.9 580.0,252.4 593.3,255.7 606.7,258.7 620.0,261.6 633.3,264.3 646.7,266.8 660.0,269.1 673.3,271.2 686.7,273.1 700.0,274.9 713.3,276.5 726.7,278.0 740.0,279.3 753.3,280.6 766.7,281.7 780.0,282.6 793.3,283.5 806.7,284.3 820.0,285.0 833.3,285.7 846.7,286.2 860.0,286.7 873.3,287.2 886.7,287.6 900.0,287.9"/>
+<circle cx="367" cy="119.0" r="9" fill="#b91c1c"/>
+<circle cx="633" cy="461.0" r="9" fill="#b91c1c"/>
+<text x="385" y="113.0" font-size="16" fill="#b91c1c">0,9</text>
+<text x="651" y="466.0" font-size="16" fill="#b91c1c">-0,9</text>
+<rect x="560" y="360" width="22" height="22" fill="#1d4ed8"/><text x="592" y="378" font-size="16" fill="#0f172a">exponencial: válida</text>
+<rect x="560" y="392" width="22" height="22" fill="#15803d"/><text x="592" y="410" font-size="16" fill="#0f172a">gaussiana: válida</text>
+<circle cx="571" cy="435" r="9" fill="#b91c1c"/><text x="592" y="441" font-size="16" fill="#0f172a">0,9 en h=1 y -0,9 en h=2: imposible</text>
+</svg>

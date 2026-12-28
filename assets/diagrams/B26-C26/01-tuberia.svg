@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Tubería de simulación: de la semilla a la estimación con su error</title>
+<desc>Cinco etapas conectadas por flechas: semilla y generador, números uniformes, transformación a la ley deseada, construcción de la trayectoria y estimación con error estándar. Cada etapa lleva un resultado numérico del laboratorio, por ejemplo la media 0,4994 de una exponencial de parámetro 2 y la varianza 1,0017 de W en el instante 1.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Simular es una cadena de pasos, y cada paso se puede comprobar</text>
+<g stroke-width="3">
+<rect x="20" y="90" width="170" height="200" fill="#dbeafe" stroke="#0369a1"/>
+<rect x="210" y="90" width="170" height="200" fill="#dcfce7" stroke="#15803d"/>
+<rect x="400" y="90" width="170" height="200" fill="#fef3c7" stroke="#b45309"/>
+<rect x="590" y="90" width="170" height="200" fill="#fce7f3" stroke="#be185d"/>
+<rect x="780" y="90" width="200" height="200" fill="#ede9fe" stroke="#6d28d9"/>
+</g>
+<g fill="#334155">
+<polygon points="190,185 210,190 190,195"/>
+<polygon points="380,185 400,190 380,195"/>
+<polygon points="570,185 590,190 570,195"/>
+<polygon points="760,185 780,190 760,195"/>
+</g>
+<g font-size="18" text-anchor="middle" font-weight="bold">
+<text x="105" y="122" fill="#1e3a8a">1. Semilla</text>
+<text x="295" y="122" fill="#14532d">2. Uniformes</text>
+<text x="485" y="122" fill="#78350f">3. Transformar</text>
+<text x="675" y="122" fill="#831843">4. Trayectoria</text>
+<text x="880" y="122" fill="#4c1d95">5. Estimar</text>
+</g>
+<g font-size="15" text-anchor="middle" fill="#0f172a">
+<text x="105" y="158">Un número fija</text>
+<text x="105" y="180">toda la sucesión</text>
+<text x="105" y="202">pseudoaleatoria</text>
+<text x="295" y="158">U entre 0 y 1,</text>
+<text x="295" y="180">independientes y</text>
+<text x="295" y="202">parejas</text>
+<text x="485" y="158">Inversa de la F:</text>
+<text x="485" y="180">-ln(1-U)/λ da</text>
+<text x="485" y="202">una exponencial</text>
+<text x="675" y="158">Se acumulan los</text>
+<text x="675" y="180">incrementos</text>
+<text x="675" y="202">independientes</text>
+<text x="880" y="158">Promedio sobre N</text>
+<text x="880" y="180">trayectorias y</text>
+<text x="880" y="202">error estándar</text>
+</g>
+<g font-size="15" text-anchor="middle" fill="#334155" font-weight="bold">
+<text x="105" y="250">misma semilla:</text>
+<text x="105" y="272">mismos números</text>
+<text x="295" y="250">F(0,5) = 0,6334</text>
+<text x="295" y="272">frente a 0,6321</text>
+<text x="485" y="250">media 0,4994</text>
+<text x="485" y="272">teórica 0,5</text>
+<text x="675" y="250">Var(W en 1) =</text>
+<text x="675" y="272">1,0017</text>
+<text x="880" y="250">N = 1.000.000:</text>
+<text x="880" y="272">error estándar 0,00059</text>
+</g>
+<rect x="60" y="340" width="880" height="150" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<text x="500" y="372" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Controles que conviene hacer en cada etapa</text>
+<g font-size="16" fill="#334155">
+<text x="90" y="404">• Semilla: guardarla y repetir la corrida para reproducir cualquier cifra del informe.</text>
+<text x="90" y="430">• Transformación: comparar media, varianza y función de distribución con la teoría.</text>
+<text x="90" y="456">• Trayectoria: comprobar covarianzas, propiedades de martingala o la ley de un estado final.</text>
+<text x="90" y="482">• Estimación: informar siempre el error estándar y no solo el valor.</text>
+</g>
+<text x="500" y="530" font-size="15" text-anchor="middle" fill="#334155">Una simulación estima; no demuestra, y no predice ningún sorteo real.</text>
+</svg>

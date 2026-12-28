@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Visitas esperadas al origen del paseo aleatorio con probabilidad 0,6 y con 0,5</title>
+<desc>Dos paneles. Con probabilidad de subir 0,6 la suma de visitas esperadas al origen se detiene en 5: 3,256 con 10 términos, 4,979 con 100, 5,0 con 1000 y 5,0 con 10000. Con 0,5 la suma crece sin detenerse: 3,7, 11,326, 35,696 y 112,842.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="35" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Visitas esperadas al origen: se acota o se dispara</text>
+<text x="270" y="85" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Sube con prob. 0,6: transitorio</text>
+<text x="270" y="110" font-size="16" text-anchor="middle" fill="#475569">f = 0,8; visitas esperadas 1/(1 − 0,8) = 5</text>
+<text x="730" y="85" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Sube con prob. 0,5: recurrente</text>
+<text x="730" y="110" font-size="16" text-anchor="middle" fill="#475569">f = 1; la suma crece como la raíz de N</text>
+<line x1="50" y1="450" x2="490" y2="450" stroke="#334155" stroke-width="2"/>
+<line x1="510" y1="450" x2="950" y2="450" stroke="#334155" stroke-width="2"/>
+<line x1="50" y1="150" x2="490" y2="150" stroke="#b45309" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="60" y="142" font-size="14" fill="#b45309" font-weight="bold">límite 5</text>
+<g fill="#38bdf8" stroke="#0369a1" stroke-width="1">
+<rect x="80" y="254.6" width="70" height="195.4"/>
+<rect x="170" y="151.3" width="70" height="298.7"/>
+<rect x="260" y="150" width="70" height="300"/>
+<rect x="350" y="150" width="70" height="300"/>
+</g>
+<g fill="#fb923c" stroke="#9a3412" stroke-width="1">
+<rect x="540" y="440.4" width="70" height="9.6"/>
+<rect x="630" y="420.6" width="70" height="29.4"/>
+<rect x="720" y="357.2" width="70" height="92.8"/>
+<rect x="810" y="156.6" width="70" height="293.4"/>
+</g>
+<g font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">
+<text x="115" y="246">3,256</text>
+<text x="205" y="143">4,979</text>
+<text x="295" y="180" fill="#0f172a">5,000</text>
+<text x="385" y="180" fill="#0f172a">5,000</text>
+<text x="575" y="432">3,7</text>
+<text x="665" y="412">11,326</text>
+<text x="755" y="349">35,696</text>
+<text x="845" y="148">112,842</text>
+</g>
+<g font-size="16" text-anchor="middle" fill="#0f172a">
+<text x="115" y="475">10</text>
+<text x="205" y="475">100</text>
+<text x="295" y="475">1000</text>
+<text x="385" y="475">10000</text>
+<text x="575" y="475">10</text>
+<text x="665" y="475">100</text>
+<text x="755" y="475">1000</text>
+<text x="845" y="475">10000</text>
+</g>
+<text x="500" y="515" font-size="16" text-anchor="middle" fill="#0f172a">Suma de las probabilidades de estar en el origen en los pasos 0, 2, 4, ... , 2N. Eje inferior: N.</text>
+</svg>
