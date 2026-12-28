@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Viento a lo largo del eje de un óvalo: favor, contra y curvas</title>
+<desc>Óvalo con una flecha de viento que sopla de izquierda a derecha. La recta inferior se corre con el viento a favor, la superior con el viento en contra y en las curvas el viento pasa de a favor a en contra. A la derecha, la fórmula del tiempo de una vuelta.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">El viento ayuda en un tramo y cuesta en el opuesto</text>
+<rect x="100" y="150" width="440" height="280" rx="140" fill="#dcfce7" stroke="#16a34a" stroke-width="3"/>
+<rect x="140" y="190" width="360" height="200" rx="100" fill="#f8fafc" stroke="#334155" stroke-width="4"/>
+<line x1="60" y1="470" x2="580" y2="470" stroke="#2563eb" stroke-width="6"/>
+<polygon points="580,470 562,460 562,480" fill="#2563eb"/>
+<text x="320" y="508" font-size="18" text-anchor="middle" fill="#2563eb" font-weight="bold">Viento con velocidad w</text>
+<text x="320" y="170" font-size="16" text-anchor="middle" fill="#dc2626" font-weight="bold">Recta de fondo: viento en contra</text>
+<text x="320" y="425" font-size="16" text-anchor="middle" fill="#16a34a" font-weight="bold">Recta de llegada: viento a favor</text>
+<text x="320" y="285" font-size="16" text-anchor="middle" fill="#0f172a">Las curvas pasan de a favor</text>
+<text x="320" y="310" font-size="16" text-anchor="middle" fill="#0f172a">a en contra a medida que giran</text>
+<path d="M 380 405 L 470 405" stroke="#16a34a" stroke-width="4" fill="none"/>
+<polygon points="470,405 456,398 456,412" fill="#16a34a"/>
+<path d="M 270 176 L 180 176" stroke="#dc2626" stroke-width="4" fill="none"/>
+<polygon points="180,176 194,169 194,183" fill="#dc2626"/>
+<rect x="610" y="110" width="370" height="400" rx="12" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="795" y="146" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Modelo didáctico</text>
+<text x="630" y="184" font-size="16" fill="#0f172a">Velocidad sobre el suelo:</text>
+<text x="630" y="210" font-size="16" fill="#0f172a">V + u cos(φ), con u = k × w.</text>
+<text x="630" y="246" font-size="16" fill="#0f172a">Tiempo de una vuelta:</text>
+<text x="630" y="272" font-size="16" fill="#0f172a">L/(V+u) + L/(V−u)</text>
+<text x="630" y="298" font-size="16" fill="#0f172a">+ 2πR / √(V² − u²)</text>
+<text x="630" y="336" font-size="16" fill="#16a34a" font-weight="bold">Sin viento: (2L + 2πR) / V.</text>
+<text x="630" y="372" font-size="16" fill="#0f172a">Con viento el tiempo sube:</text>
+<text x="630" y="398" font-size="16" fill="#0f172a">lo que se pierde en contra</text>
+<text x="630" y="424" font-size="16" fill="#0f172a">supera lo que se gana a favor.</text>
+<text x="630" y="460" font-size="16" fill="#0f172a">k = fracción del viento que se</text>
+<text x="630" y="486" font-size="16" fill="#0f172a">traduce en velocidad del caballo.</text>
+</svg>

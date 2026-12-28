@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Confusión entre jinete y calidad del caballo</title>
+<desc>Diagrama de tres nodos. La calidad del caballo influye en la victoria. El jinete influye en la victoria con un efecto pequeño. Además los mejores jinetes reciben mejores caballos, de modo que el jinete y la calidad quedan asociados y la tasa de victorias del jinete mezcla ambos efectos.</desc>
+<defs><marker id="f" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#334155"/></marker></defs>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Dos caminos desde el jinete hasta la victoria</text>
+<rect x="60" y="230" width="240" height="80" rx="10" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="180" y="278" font-size="22" text-anchor="middle" fill="#0f172a">Jinete</text>
+<rect x="380" y="90" width="240" height="80" rx="10" fill="#a5b4fc" stroke="#334155" stroke-width="2"/>
+<text x="500" y="138" font-size="20" text-anchor="middle" fill="#0f172a">Calidad del caballo</text>
+<rect x="700" y="230" width="240" height="80" rx="10" fill="#86efac" stroke="#334155" stroke-width="2"/>
+<text x="820" y="278" font-size="22" text-anchor="middle" fill="#0f172a">Victoria</text>
+<line x1="270" y1="232" x2="385" y2="165" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<line x1="615" y1="165" x2="730" y2="232" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<line x1="300" y1="270" x2="696" y2="270" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<text x="250" y="180" font-size="16" text-anchor="middle" fill="#0f172a">reciben mejores</text>
+<text x="250" y="200" font-size="16" text-anchor="middle" fill="#0f172a">caballos</text>
+<text x="755" y="180" font-size="16" text-anchor="middle" fill="#0f172a">efecto grande</text>
+<text x="500" y="256" font-size="16" text-anchor="middle" fill="#0f172a">efecto directo, pequeño</text>
+<rect x="60" y="390" width="880" height="120" rx="10" fill="#ffffff" stroke="#334155"/>
+<text x="500" y="428" font-size="18" text-anchor="middle" fill="#0f172a">El porcentaje de victorias del jinete suma los dos caminos.</text>
+<text x="500" y="458" font-size="18" text-anchor="middle" fill="#0f172a">Para estimar solo el efecto directo hay que comparar a igual calidad de caballo.</text>
+<text x="500" y="488" font-size="16" text-anchor="middle" fill="#475569">Esquema de la simulación del laboratorio; la fuerza de cada flecha es ficticia.</text>
+</svg>

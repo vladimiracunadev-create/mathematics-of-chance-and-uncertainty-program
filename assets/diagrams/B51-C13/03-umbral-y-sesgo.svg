@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Un umbral, un error de medida y un sesgo del observador</title>
+<desc>Eje de humedad de 10 a 40 con un umbral en 25 entre firme y buena. La pista verdadera vale 23 y se etiqueta firme. Con un observador que añade 4 puntos se lee 27 y se etiqueta buena. La banda de error de 6 puntos alrededor de cada lectura cruza el umbral.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Un cambio de etiqueta no prueba un cambio de pista</text>
+<rect x="100" y="100" width="400" height="300" fill="#fef3c7"/>
+<rect x="500" y="100" width="400" height="300" fill="#dcfce7"/>
+<text x="300" y="135" font-size="18" text-anchor="middle" fill="#0f172a">firme</text>
+<text x="700" y="135" font-size="18" text-anchor="middle" fill="#0f172a">buena</text>
+<line x1="500" y1="100" x2="500" y2="400" stroke="#334155" stroke-width="3" stroke-dasharray="8 6"/>
+<text x="500" y="90" font-size="16" text-anchor="middle" fill="#0f172a">umbral 25</text>
+<line x1="100" y1="440" x2="900" y2="440" stroke="#334155" stroke-width="2"/>
+<text x="100" y="470" font-size="16" text-anchor="middle" fill="#0f172a">10</text>
+<text x="300" y="470" font-size="16" text-anchor="middle" fill="#0f172a">17,5</text>
+<text x="500" y="470" font-size="16" text-anchor="middle" fill="#0f172a">25</text>
+<text x="700" y="470" font-size="16" text-anchor="middle" fill="#0f172a">32,5</text>
+<text x="900" y="470" font-size="16" text-anchor="middle" fill="#0f172a">40</text>
+<rect x="287" y="180" width="320" height="26" fill="#38bdf8" stroke="#334155"/>
+<circle cx="447" cy="193" r="9" fill="#0f172a"/>
+<text x="277" y="198" font-size="16" text-anchor="end" fill="#0f172a">lectura 23</text>
+<rect x="393" y="290" width="320" height="26" fill="#f59e0b" stroke="#334155"/>
+<circle cx="553" cy="303" r="9" fill="#0f172a"/>
+<text x="383" y="308" font-size="16" text-anchor="end" fill="#0f172a">lectura 27</text>
+<text x="500" y="505" font-size="18" text-anchor="middle" fill="#0f172a">Barras: lectura más o menos 6 puntos de error.</text>
+<text x="500" y="535" font-size="18" text-anchor="middle" fill="#0f172a">Con un sesgo de +4 cambia la etiqueta del 12,6 % de las pistas.</text>
+</svg>

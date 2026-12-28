@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Probabilidad de ganar del mejor y del peor caballo según cuánto se compensa</title>
+<desc>Dos líneas para c igual a 0, 0,5, 1, 1,5 y 2. El mejor caballo baja de 0,342 a 0,019 y el peor sube de 0,023 a 0,292. Con c igual a 1 los dos valen casi 0,125, el reparto igual de ocho caballos. Debajo, la entropía en bits: 2,547, 2,872, 3,000, 2,891 y 2,620.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Compensar demasiado también desequilibra</text>
+<text x="500" y="66" font-size="16" text-anchor="middle" fill="#475569">Probabilidad de ganar en 40.000 carreras simuladas; c = proporción de la diferencia que se compensa</text>
+<line x1="100" y1="100" x2="100" y2="470" stroke="#334155" stroke-width="3"/>
+<line x1="100" y1="470" x2="920" y2="470" stroke="#334155" stroke-width="3"/>
+<line x1="100" y1="345" x2="920" y2="345" stroke="#16a34a" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="924" y="351" font-size="16" fill="#16a34a">0,125</text>
+<polyline points="150,128 330,242 510,343 690,414 870,451" fill="none" stroke="#2563eb" stroke-width="4"/>
+<polyline points="150,447 330,410 510,347 690,266 870,178" fill="none" stroke="#dc2626" stroke-width="4"/>
+<circle cx="150" cy="128" r="7" fill="#2563eb"/>
+<circle cx="330" cy="242" r="7" fill="#2563eb"/>
+<circle cx="510" cy="343" r="7" fill="#2563eb"/>
+<circle cx="690" cy="414" r="7" fill="#2563eb"/>
+<circle cx="870" cy="451" r="7" fill="#2563eb"/>
+<circle cx="150" cy="447" r="7" fill="#dc2626"/>
+<circle cx="330" cy="410" r="7" fill="#dc2626"/>
+<circle cx="510" cy="347" r="7" fill="#dc2626"/>
+<circle cx="690" cy="266" r="7" fill="#dc2626"/>
+<circle cx="870" cy="178" r="7" fill="#dc2626"/>
+<text x="180" y="124" font-size="16" fill="#2563eb" font-weight="bold">0,342</text>
+<text x="360" y="238" font-size="16" fill="#2563eb" font-weight="bold">0,228</text>
+<text x="540" y="330" font-size="16" fill="#2563eb" font-weight="bold">0,127</text>
+<text x="720" y="410" font-size="16" fill="#2563eb" font-weight="bold">0,056</text>
+<text x="780" y="440" font-size="16" fill="#2563eb" font-weight="bold">0,019</text>
+<text x="180" y="440" font-size="16" fill="#dc2626" font-weight="bold">0,023</text>
+<text x="360" y="404" font-size="16" fill="#dc2626" font-weight="bold">0,060</text>
+<text x="540" y="372" font-size="16" fill="#dc2626" font-weight="bold">0,123</text>
+<text x="720" y="262" font-size="16" fill="#dc2626" font-weight="bold">0,204</text>
+<text x="790" y="174" font-size="16" fill="#dc2626" font-weight="bold">0,292</text>
+<text x="150" y="494" font-size="16" text-anchor="middle" fill="#0f172a">c = 0</text>
+<text x="330" y="494" font-size="16" text-anchor="middle" fill="#0f172a">c = 0,5</text>
+<text x="510" y="494" font-size="16" text-anchor="middle" fill="#0f172a">c = 1</text>
+<text x="690" y="494" font-size="16" text-anchor="middle" fill="#0f172a">c = 1,5</text>
+<text x="870" y="494" font-size="16" text-anchor="middle" fill="#0f172a">c = 2</text>
+<text x="150" y="520" font-size="16" text-anchor="middle" fill="#475569">2,547</text>
+<text x="330" y="520" font-size="16" text-anchor="middle" fill="#475569">2,872</text>
+<text x="510" y="520" font-size="16" text-anchor="middle" fill="#475569">3,000</text>
+<text x="690" y="520" font-size="16" text-anchor="middle" fill="#475569">2,891</text>
+<text x="870" y="520" font-size="16" text-anchor="middle" fill="#475569">2,620</text>
+<text x="60" y="520" font-size="16" text-anchor="middle" fill="#475569">bits</text>
+<text x="560" y="130" font-size="16" fill="#2563eb" font-weight="bold">azul: mejor caballo</text>
+<text x="560" y="154" font-size="16" fill="#dc2626" font-weight="bold">rojo: peor caballo</text>
+</svg>

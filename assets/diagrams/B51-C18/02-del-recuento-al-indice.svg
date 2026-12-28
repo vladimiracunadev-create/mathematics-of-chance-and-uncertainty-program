@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Del recuento bruto al índice estacional</title>
+<desc>Tres pasos encadenados: contar reuniones por mes, dividir por los días del mes para obtener una tasa y dividir la tasa mensual por la tasa global del año para obtener el índice estacional. Debajo, un ejemplo numérico con marzo: 12 reuniones, 31 días, tasa 0,387 e índice 1,59.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="44" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Tres pasos para comparar meses de distinta longitud</text>
+<rect x="40" y="90" width="260" height="150" rx="10" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="170" y="125" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">1. Recuento</text>
+<text x="170" y="160" font-size="15" text-anchor="middle" fill="#0f172a">Reuniones del mes</text>
+<text x="170" y="185" font-size="15" text-anchor="middle" fill="#0f172a">Depende de cuántos</text>
+<text x="170" y="210" font-size="15" text-anchor="middle" fill="#0f172a">días tiene el mes</text>
+<rect x="370" y="90" width="260" height="150" rx="10" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="500" y="125" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">2. Tasa por día</text>
+<text x="500" y="160" font-size="15" text-anchor="middle" fill="#0f172a">Reuniones divididas</text>
+<text x="500" y="185" font-size="15" text-anchor="middle" fill="#0f172a">entre días del mes</text>
+<text x="500" y="210" font-size="15" text-anchor="middle" fill="#0f172a">(reuniones por día)</text>
+<rect x="700" y="90" width="260" height="150" rx="10" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="830" y="125" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">3. Índice</text>
+<text x="830" y="160" font-size="15" text-anchor="middle" fill="#0f172a">Tasa del mes dividida</text>
+<text x="830" y="185" font-size="15" text-anchor="middle" fill="#0f172a">entre la tasa global:</text>
+<text x="830" y="210" font-size="15" text-anchor="middle" fill="#0f172a">1 = nivel medio</text>
+<line x1="300" y1="165" x2="366" y2="165" stroke="#0f172a" stroke-width="3"/>
+<polygon points="368,165 356,159 356,171" fill="#0f172a"/>
+<line x1="630" y1="165" x2="696" y2="165" stroke="#0f172a" stroke-width="3"/>
+<polygon points="698,165 686,159 686,171" fill="#0f172a"/>
+<rect x="100" y="290" width="800" height="200" rx="10" fill="#ffffff" stroke="#475569" stroke-width="2"/>
+<text x="500" y="325" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Ejemplo con marzo del calendario sintético</text>
+<text x="500" y="362" font-size="16" text-anchor="middle" fill="#0f172a">Recuento: 12 reuniones en 31 días</text>
+<text x="500" y="395" font-size="16" text-anchor="middle" fill="#0f172a">Tasa del mes: 12 / 31 = 0,387 reuniones por día</text>
+<text x="500" y="428" font-size="16" text-anchor="middle" fill="#0f172a">Tasa global: 89 / 365 = 0,244 reuniones por día</text>
+<text x="500" y="461" font-size="16" text-anchor="middle" fill="#0f172a">Índice de marzo: 0,387 / 0,244 = 1,59 (un 59 % por encima de la media)</text>
+<text x="500" y="525" font-size="15" text-anchor="middle" fill="#475569">El índice quita el efecto de la longitud del mes, no el del azar de un solo año.</text>
+</svg>

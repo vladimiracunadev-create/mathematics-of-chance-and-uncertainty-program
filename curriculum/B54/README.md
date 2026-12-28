@@ -3,9 +3,9 @@
 
 # 📘 Bloque 54 — Mercados hípicos
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 1225 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 1247 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-1225-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-1247-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -122,26 +122,26 @@ Si quisieras reducir el bloque a una sola línea, sería esta: un fondo común c
 |---|---|---|
 | [B54-C01 — Parimutuel](B54-C01.md) | ✅ desarrollada | B51, B61 |
 | [B54-C02 — Pools](B54-C02.md) | ✅ desarrollada | B51, B61 |
-| [B54-C03 — Liquidez](B54-C03.md) | 📝 ficha (por desarrollar) | B51, B61 |
-| [B54-C04 — Concentración](B54-C04.md) | 📝 ficha (por desarrollar) | B51, B61 |
-| [B54-C05 — Información pública](B54-C05.md) | 📝 ficha (por desarrollar) | B51, B61 |
-| [B54-C06 — Eficiencia](B54-C06.md) | 📝 ficha (por desarrollar) | B51, B61 |
+| [B54-C03 — Liquidez](B54-C03.md) | ✅ desarrollada | B51, B61 |
+| [B54-C04 — Concentración](B54-C04.md) | ✅ desarrollada | B51, B61 |
+| [B54-C05 — Información pública](B54-C05.md) | ✅ desarrollada | B51, B61 |
+| [B54-C06 — Eficiencia](B54-C06.md) | ✅ desarrollada | B51, B61 |
 | [B54-C07 — Comisiones](B54-C07.md) | ✅ desarrollada | B51, B61 |
 | [B54-C08 — Riesgos de mercado](B54-C08.md) | ✅ desarrollada | B51, B61 |
 | [B54-C09 — Reglas comparadas](B54-C09.md) | ✅ desarrollada | B51, B61 |
-| [B54-C10 — Integridad deportiva](B54-C10.md) | 📝 ficha (por desarrollar) | B51, B61 |
-| [B54-C11 — Estructura de pools y liquidación](B54-C11.md) | 📝 ficha (por desarrollar) | B51, B61 |
+| [B54-C10 — Integridad deportiva](B54-C10.md) | ✅ desarrollada | B51, B61 |
+| [B54-C11 — Estructura de pools y liquidación](B54-C11.md) | ✅ desarrollada | B51, B61 |
 | [B54-C12 — Deducciones y normativa](B54-C12.md) | ✅ desarrollada | B51, B61 |
 | [B54-C13 — Premios compartidos en fondos comunes](B54-C13.md) | ✅ desarrollada | B51, B61 |
-| [B54-C14 — Información agregada y temporalidad](B54-C14.md) | 📝 ficha (por desarrollar) | B51, B61 |
-| [B54-C15 — Diferencias entre parimutuel y cuotas fijas](B54-C15.md) | 📝 ficha (por desarrollar) | B51, B61 |
-| [B54-C16 — Impacto de retiros y anulaciones](B54-C16.md) | 📝 ficha (por desarrollar) | B51, B61 |
+| [B54-C14 — Información agregada y temporalidad](B54-C14.md) | ✅ desarrollada | B51, B61 |
+| [B54-C15 — Diferencias entre parimutuel y cuotas fijas](B54-C15.md) | ✅ desarrollada | B51, B61 |
+| [B54-C16 — Impacto de retiros y anulaciones](B54-C16.md) | ✅ desarrollada | B51, B61 |
 | [B54-C17 — Riesgo de concentración](B54-C17.md) | ✅ desarrollada | B51, B61 |
 | [B54-C18 — Eficiencia informacional como hipótesis](B54-C18.md) | ✅ desarrollada | B51, B61 |
-| [B54-C19 — Liquidez y cambios de estimaciones](B54-C19.md) | 📝 ficha (por desarrollar) | B51, B61 |
-| [B54-C20 — Auditoría de transparencia](B54-C20.md) | 📝 ficha (por desarrollar) | B51, B61 |
-| [B54-C21 — Bienestar y ética de la industria](B54-C21.md) | 📝 ficha (por desarrollar) | B51, B61 |
-| [B54-C22 — Comparación de mercados históricos](B54-C22.md) | 📝 ficha (por desarrollar) | B51, B61 |
+| [B54-C19 — Liquidez y cambios de estimaciones](B54-C19.md) | ✅ desarrollada | B51, B61 |
+| [B54-C20 — Auditoría de transparencia](B54-C20.md) | ✅ desarrollada | B51, B61 |
+| [B54-C21 — Bienestar y ética de la industria](B54-C21.md) | ✅ desarrollada | B51, B61 |
+| [B54-C22 — Comparación de mercados históricos](B54-C22.md) | ✅ desarrollada | B51, B61 |
 <!-- clases:fin -->
 
 ## Clase por clase

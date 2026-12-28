@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Paradoja de Simpson con dos entrenadores ficticios</title>
+<desc>El entrenador X tiene mejor tasa de victorias que el Y en césped (0,30 frente a 0,25) y en arena (0,45 frente a 0,4375), pero peor tasa total (0,325 frente a 0,40), porque X compite sobre todo en césped, donde las tasas son bajas, e Y sobre todo en arena.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Mejor en cada pista y peor en el total</text>
+<line x1="80" y1="440" x2="920" y2="440" stroke="#334155" stroke-width="2"/>
+<line x1="80" y1="130" x2="80" y2="440" stroke="#334155" stroke-width="2"/>
+<g font-size="15" fill="#0f172a" text-anchor="end">
+<text x="72" y="445">0</text><text x="72" y="320">0,25</text><text x="72" y="195">0,50</text>
+</g>
+<rect x="130" y="290" width="80" height="150" fill="#1d4ed8" stroke="#334155"/>
+<rect x="220" y="315" width="80" height="125" fill="#ea580c" stroke="#334155"/>
+<rect x="400" y="215" width="80" height="225" fill="#1d4ed8" stroke="#334155"/>
+<rect x="490" y="221" width="80" height="219" fill="#ea580c" stroke="#334155"/>
+<rect x="670" y="278" width="80" height="162" fill="#1d4ed8" stroke="#334155"/>
+<rect x="760" y="240" width="80" height="200" fill="#ea580c" stroke="#334155"/>
+<g font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">
+<text x="170" y="278">0,300</text><text x="260" y="303">0,250</text><text x="440" y="203">0,450</text><text x="530" y="209">0,438</text>
+<text x="710" y="266">0,325</text><text x="800" y="228">0,400</text>
+</g>
+<g font-size="16" text-anchor="middle" fill="#0f172a">
+<text x="215" y="468">Césped</text><text x="485" y="468">Arena</text><text x="755" y="468">Total</text>
+<text x="215" y="490" font-size="15" fill="#475569">X: 30 de 100; Y: 5 de 20</text>
+<text x="485" y="490" font-size="15" fill="#475569">X: 9 de 20; Y: 35 de 80</text>
+<text x="755" y="490" font-size="15" fill="#475569">X: 39 de 120; Y: 40 de 100</text>
+</g>
+<rect x="640" y="85" width="14" height="14" fill="#1d4ed8"/><text x="662" y="98" font-size="16" fill="#0f172a">Entrenador X</text>
+<rect x="800" y="85" width="14" height="14" fill="#ea580c"/><text x="822" y="98" font-size="16" fill="#0f172a">Entrenador Y</text>
+<text x="500" y="535" font-size="15" text-anchor="middle" fill="#475569">Datos ficticios. La mezcla de pistas distinta explica la inversión.</text>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Resolución del cronómetro: tiempos reales distintos con el mismo registro</title>
+<desc>Eje de tiempo de 70,85 a 71,25 segundos dividido en cuadros de 0,1 segundos. El caballo A llega en 70,97 y el B en 71,04, ambos se registran como 71,0 aunque difieren en 0,07 segundos. El C llega en 71,06, solo 0,02 después de B, y se registra como 71,1.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">El registro solo distingue cuadros de 0,1 segundos</text>
+<rect x="100" y="150" width="200" height="200" fill="#e0f2fe" stroke="#334155"/>
+<rect x="300" y="150" width="200" height="200" fill="#bbf7d0" stroke="#334155"/>
+<rect x="500" y="150" width="200" height="200" fill="#fde68a" stroke="#334155"/>
+<rect x="700" y="150" width="200" height="200" fill="#e0f2fe" stroke="#334155"/>
+<text x="200" y="130" font-size="18" text-anchor="middle" fill="#0f172a">registro 70,9</text>
+<text x="400" y="130" font-size="18" text-anchor="middle" fill="#0f172a">registro 71,0</text>
+<text x="600" y="130" font-size="18" text-anchor="middle" fill="#0f172a">registro 71,1</text>
+<text x="800" y="130" font-size="18" text-anchor="middle" fill="#0f172a">registro 71,2</text>
+<line x1="340" y1="190" x2="340" y2="350" stroke="#1d4ed8" stroke-width="4"/>
+<text x="340" y="180" font-size="20" text-anchor="middle" fill="#1d4ed8" font-weight="bold">A</text>
+<line x1="480" y1="190" x2="480" y2="350" stroke="#b91c1c" stroke-width="4"/>
+<text x="480" y="180" font-size="20" text-anchor="middle" fill="#b91c1c" font-weight="bold">B</text>
+<line x1="520" y1="190" x2="520" y2="350" stroke="#15803d" stroke-width="4"/>
+<text x="520" y="180" font-size="20" text-anchor="middle" fill="#15803d" font-weight="bold">C</text>
+<line x1="100" y1="350" x2="900" y2="350" stroke="#334155" stroke-width="2"/>
+<text x="340" y="380" font-size="16" text-anchor="middle" fill="#0f172a">70,97</text>
+<text x="450" y="380" font-size="16" text-anchor="middle" fill="#0f172a">71,04</text>
+<text x="550" y="380" font-size="16" text-anchor="middle" fill="#0f172a">71,06</text>
+<text x="500" y="440" font-size="18" text-anchor="middle" fill="#0f172a">A y B difieren en 0,07 s y quedan empatados en el registro.</text>
+<text x="500" y="470" font-size="18" text-anchor="middle" fill="#0f172a">B y C difieren en 0,02 s y quedan separados por un cuadro entero.</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#475569">Tiempos ficticios en segundos; el registro redondea al múltiplo de 0,1 más cercano.</text>
+</svg>
