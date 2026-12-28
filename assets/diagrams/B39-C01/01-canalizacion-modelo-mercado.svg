@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Canalización de un modelo de carreras y su comparación con el mercado</title>
+<desc>Diagrama de dos filas. La fila superior va de los datos de carreras a los rasgos, al logit multinomial y a la probabilidad del modelo. La fila inferior va de las cuotas a la probabilidad del mercado, a la combinación de ambas y a la prueba fuera de muestra.</desc>
+<defs><marker id="f" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Del dato a la prueba: dos fuentes de probabilidad</text>
+<text x="500" y="85" font-size="17" text-anchor="middle" fill="#334155">Todo es sintético; la figura describe un método, no un resultado real</text>
+<rect x="30" y="120" width="200" height="100" rx="8" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+<text x="130" y="158" font-size="16" text-anchor="middle" fill="#0f172a">Datos de carreras</text>
+<text x="130" y="182" font-size="16" text-anchor="middle" fill="#0f172a">(sintéticos, con</text>
+<text x="130" y="204" font-size="16" text-anchor="middle" fill="#0f172a">ganador conocido)</text>
+<rect x="280" y="120" width="200" height="100" rx="8" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+<text x="380" y="158" font-size="16" text-anchor="middle" fill="#0f172a">Rasgos observables</text>
+<text x="380" y="182" font-size="16" text-anchor="middle" fill="#0f172a">de cada caballo:</text>
+<text x="380" y="204" font-size="16" text-anchor="middle" fill="#0f172a">x1 y x2</text>
+<rect x="530" y="120" width="230" height="100" rx="8" fill="#dcfce7" stroke="#334155" stroke-width="2"/>
+<text x="645" y="158" font-size="16" text-anchor="middle" fill="#0f172a">Logit multinomial:</text>
+<text x="645" y="182" font-size="16" text-anchor="middle" fill="#0f172a">puntuación y</text>
+<text x="645" y="204" font-size="16" text-anchor="middle" fill="#0f172a">normalización</text>
+<rect x="810" y="120" width="160" height="100" rx="8" fill="#fef9c3" stroke="#334155" stroke-width="2"/>
+<text x="890" y="162" font-size="16" text-anchor="middle" fill="#0f172a">Probabilidad</text>
+<text x="890" y="186" font-size="16" text-anchor="middle" fill="#0f172a">del modelo</text>
+<rect x="30" y="340" width="200" height="100" rx="8" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+<text x="130" y="378" font-size="16" text-anchor="middle" fill="#0f172a">Cuotas decimales</text>
+<text x="130" y="402" font-size="16" text-anchor="middle" fill="#0f172a">de cada caballo</text>
+<text x="130" y="424" font-size="16" text-anchor="middle" fill="#0f172a">(precio)</text>
+<rect x="280" y="340" width="200" height="100" rx="8" fill="#dcfce7" stroke="#334155" stroke-width="2"/>
+<text x="380" y="378" font-size="16" text-anchor="middle" fill="#0f172a">Inversa de la cuota</text>
+<text x="380" y="402" font-size="16" text-anchor="middle" fill="#0f172a">y retirada del</text>
+<text x="380" y="424" font-size="16" text-anchor="middle" fill="#0f172a">margen</text>
+<rect x="530" y="340" width="230" height="100" rx="8" fill="#dcfce7" stroke="#334155" stroke-width="2"/>
+<text x="645" y="378" font-size="16" text-anchor="middle" fill="#0f172a">Combinación</text>
+<text x="645" y="402" font-size="16" text-anchor="middle" fill="#0f172a">log-lineal con pesos</text>
+<text x="645" y="424" font-size="16" text-anchor="middle" fill="#0f172a">de validación</text>
+<rect x="810" y="340" width="160" height="100" rx="8" fill="#fee2e2" stroke="#334155" stroke-width="2"/>
+<text x="890" y="378" font-size="16" text-anchor="middle" fill="#0f172a">Prueba con</text>
+<text x="890" y="402" font-size="16" text-anchor="middle" fill="#0f172a">carreras no</text>
+<text x="890" y="424" font-size="16" text-anchor="middle" fill="#0f172a">vistas</text>
+<line x1="230" y1="170" x2="276" y2="170" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<line x1="480" y1="170" x2="526" y2="170" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<line x1="760" y1="170" x2="806" y2="170" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<line x1="230" y1="390" x2="276" y2="390" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<line x1="480" y1="390" x2="526" y2="390" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<line x1="760" y1="390" x2="806" y2="390" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<path d="M890,222 L890,280 L645,280 L645,336" fill="none" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<text x="770" y="268" font-size="15" text-anchor="middle" fill="#334155">entra a la combinación</text>
+<text x="500" y="500" font-size="17" text-anchor="middle" fill="#0f172a">La pregunta no es si el modelo acierta, sino si añade información al precio.</text>
+<text x="500" y="528" font-size="17" text-anchor="middle" fill="#334155">Los pesos se eligen con datos de validación y se juzgan con datos de prueba.</text>
+</svg>

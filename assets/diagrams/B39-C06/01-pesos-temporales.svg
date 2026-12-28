@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Peso de un partido según su antigüedad para cuatro valores de xi</title>
+<desc>Curvas de peso en función de la antigüedad del partido, de 0 a 6 temporadas. Con xi igual a 0 el peso es siempre 1. Con xi 0,25 baja a 0,223 a las seis temporadas. Con 0,5 baja a 0,050. Con 1,0 baja a 0,002.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cuánto pesa un partido según lo viejo que sea</text>
+<line x1="120" y1="460" x2="880" y2="460" stroke="#0f172a" stroke-width="2"/>
+<line x1="120" y1="100" x2="120" y2="460" stroke="#0f172a" stroke-width="2"/>
+<text x="110" y="465" font-size="15" text-anchor="end" fill="#0f172a">0</text>
+<line x1="116" y1="280" x2="880" y2="280" stroke="#cbd5e1"/>
+<text x="110" y="285" font-size="15" text-anchor="end" fill="#0f172a">0,5</text>
+<line x1="116" y1="100" x2="880" y2="100" stroke="#cbd5e1"/>
+<text x="110" y="105" font-size="15" text-anchor="end" fill="#0f172a">1</text>
+<text x="120" y="485" font-size="15" text-anchor="middle" fill="#0f172a">0</text>
+<text x="247" y="485" font-size="15" text-anchor="middle" fill="#0f172a">1</text>
+<text x="373" y="485" font-size="15" text-anchor="middle" fill="#0f172a">2</text>
+<text x="500" y="485" font-size="15" text-anchor="middle" fill="#0f172a">3</text>
+<text x="627" y="485" font-size="15" text-anchor="middle" fill="#0f172a">4</text>
+<text x="753" y="485" font-size="15" text-anchor="middle" fill="#0f172a">5</text>
+<text x="880" y="485" font-size="15" text-anchor="middle" fill="#0f172a">6</text>
+<text x="500" y="515" font-size="16" text-anchor="middle" fill="#0f172a">Antigüedad del partido (temporadas)</text>
+<text x="50" y="280" font-size="16" text-anchor="middle" fill="#0f172a" transform="rotate(-90 50 280)">Peso</text>
+<polyline points="120,100 880,100" fill="none" stroke="#1e3a8a" stroke-width="3"/>
+<polyline points="120,100 247,179.6 373,241.6 500,290 627,327.5 753,356.9 880,379.7" fill="none" stroke="#14532d" stroke-width="3"/>
+<polyline points="120,100 247,241.6 373,327.5 500,379.7 627,411.3 753,430.4 880,442.1" fill="none" stroke="#713f12" stroke-width="3"/>
+<polyline points="120,100 247,327.5 373,411.3 500,442.1 627,453.4 753,457.6 880,459.1" fill="none" stroke="#7f1d1d" stroke-width="3"/>
+<rect x="640" y="110" width="320" height="140" rx="8" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<line x1="656" y1="136" x2="696" y2="136" stroke="#1e3a8a" stroke-width="4"/>
+<text x="706" y="142" font-size="16" fill="#0f172a">xi = 0 (todo pesa igual)</text>
+<line x1="656" y1="167" x2="696" y2="167" stroke="#14532d" stroke-width="4"/>
+<text x="706" y="173" font-size="16" fill="#0f172a">xi = 0,25</text>
+<line x1="656" y1="198" x2="696" y2="198" stroke="#713f12" stroke-width="4"/>
+<text x="706" y="204" font-size="16" fill="#0f172a">xi = 0,5</text>
+<line x1="656" y1="229" x2="696" y2="229" stroke="#7f1d1d" stroke-width="4"/>
+<text x="706" y="235" font-size="16" fill="#0f172a">xi = 1,0</text>
+<text x="500" y="545" font-size="15" text-anchor="middle" fill="#334155">Peso = exp(-xi por antigüedad). A mayor xi, menos partidos cuentan de verdad.</text>
+</svg>

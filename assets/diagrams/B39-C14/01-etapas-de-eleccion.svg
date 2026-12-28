@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>El orden de llegada como una sucesión de elecciones</title>
+<desc>Tres paneles con barras. En la etapa uno compiten cinco caballos con probabilidades de ganar 0,40; 0,24; 0,16; 0,12 y 0,08. Si ganó el caballo 0, en la etapa dos compiten los otros cuatro con probabilidades 0,400; 0,267; 0,200 y 0,133. Si además quedó segundo el caballo 1, en la etapa tres compiten tres con 0,444; 0,333 y 0,222. Abajo, el producto 0,4 por 0,4 por 0,444 da 0,0711.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cada puesto se elige entre los que aún no han llegado</text>
+<text x="500" y="70" font-size="16" text-anchor="middle" fill="#334155">Fuerzas sintéticas 5,0 - 3,0 - 2,0 - 1,5 - 1,0; la probabilidad es la fuerza dividida entre la suma de los que quedan</text>
+<rect x="30" y="95" width="300" height="320" rx="10" fill="#ffffff" stroke="#475569" stroke-width="2"/>
+<text x="180" y="125" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Etapa 1: compiten los 5</text>
+<text x="180" y="147" font-size="14" text-anchor="middle" fill="#334155">Suma de fuerzas: 12,5</text>
+<text x="48" y="188" font-size="15" fill="#0f172a">Caballo 0</text>
+<rect x="125" y="171" width="132" height="24" fill="#2563eb"/>
+<text x="265" y="189" font-size="15" fill="#0f172a">0,400</text>
+<text x="48" y="238" font-size="15" fill="#0f172a">Caballo 1</text>
+<rect x="125" y="221" width="79" height="24" fill="#2563eb"/>
+<text x="212" y="239" font-size="15" fill="#0f172a">0,240</text>
+<text x="48" y="288" font-size="15" fill="#0f172a">Caballo 2</text>
+<rect x="125" y="271" width="53" height="24" fill="#2563eb"/>
+<text x="186" y="289" font-size="15" fill="#0f172a">0,160</text>
+<text x="48" y="338" font-size="15" fill="#0f172a">Caballo 3</text>
+<rect x="125" y="321" width="40" height="24" fill="#2563eb"/>
+<text x="173" y="339" font-size="15" fill="#0f172a">0,120</text>
+<text x="48" y="388" font-size="15" fill="#0f172a">Caballo 4</text>
+<rect x="125" y="371" width="26" height="24" fill="#2563eb"/>
+<text x="159" y="389" font-size="15" fill="#0f172a">0,080</text>
+<rect x="350" y="95" width="300" height="320" rx="10" fill="#ffffff" stroke="#475569" stroke-width="2"/>
+<text x="500" y="125" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Etapa 2: ganó el caballo 0</text>
+<text x="500" y="147" font-size="14" text-anchor="middle" fill="#334155">Quedan 4; suma de fuerzas: 7,5</text>
+<text x="368" y="188" font-size="15" fill="#0f172a">Caballo 1</text>
+<rect x="445" y="171" width="132" height="24" fill="#ea580c"/>
+<text x="585" y="189" font-size="15" fill="#0f172a">0,400</text>
+<text x="368" y="238" font-size="15" fill="#0f172a">Caballo 2</text>
+<rect x="445" y="221" width="88" height="24" fill="#ea580c"/>
+<text x="541" y="239" font-size="15" fill="#0f172a">0,267</text>
+<text x="368" y="288" font-size="15" fill="#0f172a">Caballo 3</text>
+<rect x="445" y="271" width="66" height="24" fill="#ea580c"/>
+<text x="519" y="289" font-size="15" fill="#0f172a">0,200</text>
+<text x="368" y="338" font-size="15" fill="#0f172a">Caballo 4</text>
+<rect x="445" y="321" width="44" height="24" fill="#ea580c"/>
+<text x="497" y="339" font-size="15" fill="#0f172a">0,133</text>
+<rect x="670" y="95" width="300" height="320" rx="10" fill="#ffffff" stroke="#475569" stroke-width="2"/>
+<text x="820" y="125" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Etapa 3: 0 primero, 1 segundo</text>
+<text x="820" y="147" font-size="14" text-anchor="middle" fill="#334155">Quedan 3; suma de fuerzas: 4,5</text>
+<text x="688" y="188" font-size="15" fill="#0f172a">Caballo 2</text>
+<rect x="765" y="171" width="147" height="24" fill="#16a34a"/>
+<text x="920" y="189" font-size="15" fill="#0f172a">0,444</text>
+<text x="688" y="238" font-size="15" fill="#0f172a">Caballo 3</text>
+<rect x="765" y="221" width="110" height="24" fill="#16a34a"/>
+<text x="883" y="239" font-size="15" fill="#0f172a">0,333</text>
+<text x="688" y="288" font-size="15" fill="#0f172a">Caballo 4</text>
+<rect x="765" y="271" width="73" height="24" fill="#16a34a"/>
+<text x="846" y="289" font-size="15" fill="#0f172a">0,222</text>
+<rect x="130" y="445" width="740" height="85" rx="10" fill="#fef3c7" stroke="#475569" stroke-width="2"/>
+<text x="500" y="478" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Probabilidad del orden 0, 1, 2 en los tres primeros puestos</text>
+<text x="500" y="510" font-size="17" text-anchor="middle" fill="#0f172a">0,400 × 0,400 × 0,444 = 0,0711</text>
+</svg>

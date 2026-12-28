@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Embudo de multiplicidad: modelos sin información que parecen buenos</title>
+<desc>De 200 modelos sin información real, 80 muestran ventaja media positiva sobre el mercado en 300 eventos, 4 superan z igual a 1,96 y el mejor llega a z igual a 2,66. En 300 eventos nuevos, los 4 seleccionados tienen ventaja media de menos 0,00069, y el promedio de los 200 es de menos 0,00098.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Probar muchos modelos fabrica ganadores aparentes</text>
+<rect x="60" y="70" width="880" height="80" rx="10" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+<text x="500" y="105" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">200 modelos sin información real</text>
+<text x="500" y="135" font-size="18" text-anchor="middle" fill="#0f172a">ruido pequeño alrededor del precio del mercado</text>
+<line x1="500" y1="150" x2="500" y2="180" stroke="#334155" stroke-width="2"/>
+<rect x="160" y="180" width="680" height="80" rx="10" fill="#fef3c7" stroke="#334155" stroke-width="2"/>
+<text x="500" y="215" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">80 muestran ventaja media positiva en 300 eventos</text>
+<text x="500" y="245" font-size="18" text-anchor="middle" fill="#0f172a">cerca del 40 % por puro azar de muestreo</text>
+<line x1="500" y1="260" x2="500" y2="290" stroke="#334155" stroke-width="2"/>
+<rect x="260" y="290" width="480" height="80" rx="10" fill="#fee2e2" stroke="#334155" stroke-width="2"/>
+<text x="500" y="325" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">4 superan z = 1,96; el mejor llega a 2,66</text>
+<text x="500" y="355" font-size="18" text-anchor="middle" fill="#0f172a">el umbral de «significativo» se cumple por azar</text>
+<line x1="500" y1="370" x2="500" y2="400" stroke="#334155" stroke-width="2"/>
+<rect x="260" y="400" width="480" height="80" rx="10" fill="#dcfce7" stroke="#334155" stroke-width="2"/>
+<text x="500" y="435" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">En 300 eventos nuevos: ventaja de -0,00069</text>
+<text x="500" y="465" font-size="18" text-anchor="middle" fill="#0f172a">la ventaja desaparece al verificar fuera de muestra</text>
+<text x="500" y="515" font-size="16" text-anchor="middle" fill="#475569">Con 200 pruebas se esperan unos 5 «significativos» al 2,5 % por un lado; aparecieron 4.</text>
+<text x="500" y="540" font-size="16" text-anchor="middle" fill="#475569">Simulación sintética con semillas fijas.</text>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Tres niveles de validación: sobre lo mismo, con reserva y prospectiva</title>
+<desc>Tres filas sobre un eje de tiempo. En la primera, el modelo se ajusta y se mide sobre el mismo bloque de datos. En la segunda, se ajusta con un bloque anterior y se mide en un bloque posterior reservado. En la tercera, el modelo se congela y se registran pronósticos antes de que ocurran los resultados.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cuanto más tarde se mide, más exigente es la prueba</text>
+<line x1="60" y1="500" x2="940" y2="500" stroke="#334155" stroke-width="2"/>
+<text x="60" y="525" font-size="16" fill="#475569">pasado</text>
+<text x="940" y="525" font-size="16" text-anchor="end" fill="#475569">futuro</text>
+<text x="500" y="525" font-size="16" text-anchor="middle" fill="#475569">hoy: se congela el modelo</text>
+<line x1="640" y1="110" x2="640" y2="500" stroke="#64748b" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="60" y="118" font-size="18" fill="#0f172a" font-weight="bold">A. Sobre los mismos datos</text>
+<rect x="60" y="130" width="580" height="60" fill="#38bdf8" stroke="#334155"/>
+<text x="350" y="167" font-size="18" text-anchor="middle" fill="#0f172a">ajustar y medir aquí</text>
+<text x="790" y="167" font-size="16" text-anchor="middle" fill="#475569">el futuro no se usa</text>
+<text x="60" y="258" font-size="18" fill="#0f172a" font-weight="bold">B. Con datos reservados</text>
+<rect x="60" y="270" width="400" height="60" fill="#38bdf8" stroke="#334155"/>
+<text x="260" y="307" font-size="18" text-anchor="middle" fill="#0f172a">ajustar</text>
+<rect x="460" y="270" width="180" height="60" fill="#f59e0b" stroke="#334155"/>
+<text x="550" y="307" font-size="18" text-anchor="middle" fill="#0f172a">reserva</text>
+<text x="790" y="307" font-size="16" text-anchor="middle" fill="#475569">el futuro no se usa</text>
+<text x="60" y="398" font-size="18" fill="#0f172a" font-weight="bold">C. Prospectiva</text>
+<rect x="60" y="410" width="580" height="60" fill="#38bdf8" stroke="#334155"/>
+<text x="350" y="447" font-size="18" text-anchor="middle" fill="#0f172a">ajustar y reservar, luego congelar</text>
+<rect x="640" y="410" width="300" height="60" fill="#22c55e" stroke="#334155"/>
+<text x="790" y="447" font-size="18" text-anchor="middle" fill="#0f172a">pronósticos registrados antes</text>
+<text x="500" y="85" font-size="16" text-anchor="middle" fill="#475569">Azul: datos de ajuste. Naranja: reserva. Verde: partidos que aún no ocurrieron.</text>
+</svg>

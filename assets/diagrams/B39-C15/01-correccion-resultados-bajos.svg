@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>La corrección de Dixon y Coles sobre los cuatro marcadores bajos</title>
+<desc>Cuadrícula de dos por dos con los marcadores 0-0, 1-0, 0-1 y 1-1 para medias de goles 1,5 y 1,1 y parámetro rho igual a menos 0,1. Cada casilla muestra el factor de corrección y la probabilidad antes y después: 0-0 sube de 0,0743 a 0,0865; 1-0 baja de 0,1114 a 0,0992; 0-1 baja de 0,0817 a 0,0694; 1-1 sube de 0,1226 a 0,1348. Los demás marcadores no cambian.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La corrección toca solo cuatro marcadores</text>
+<text x="500" y="70" font-size="16" text-anchor="middle" fill="#334155">Medias sintéticas 1,5 (local) y 1,1 (visitante); rho = -0,1</text>
+<text x="395" y="112" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Visitante 0 goles</text>
+<text x="640" y="112" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Visitante 1 gol</text>
+<text x="255" y="212" font-size="16" text-anchor="end" fill="#0f172a" font-weight="bold">Local 0 goles</text>
+<text x="255" y="372" font-size="16" text-anchor="end" fill="#0f172a" font-weight="bold">Local 1 gol</text>
+<rect x="270" y="125" width="250" height="150" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="395" y="155" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">0-0: factor 1,165</text>
+<text x="395" y="190" font-size="16" text-anchor="middle" fill="#0f172a">Independiente: 0,0743</text>
+<text x="395" y="220" font-size="16" text-anchor="middle" fill="#0f172a">Corregido: 0,0865</text>
+<text x="395" y="252" font-size="16" text-anchor="middle" fill="#166534" font-weight="bold">Sube</text>
+<rect x="520" y="125" width="250" height="150" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="645" y="155" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">0-1: factor 0,850</text>
+<text x="645" y="190" font-size="16" text-anchor="middle" fill="#0f172a">Independiente: 0,0817</text>
+<text x="645" y="220" font-size="16" text-anchor="middle" fill="#0f172a">Corregido: 0,0694</text>
+<text x="645" y="252" font-size="16" text-anchor="middle" fill="#991b1b" font-weight="bold">Baja</text>
+<rect x="270" y="275" width="250" height="150" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="395" y="305" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">1-0: factor 0,890</text>
+<text x="395" y="340" font-size="16" text-anchor="middle" fill="#0f172a">Independiente: 0,1114</text>
+<text x="395" y="370" font-size="16" text-anchor="middle" fill="#0f172a">Corregido: 0,0992</text>
+<text x="395" y="402" font-size="16" text-anchor="middle" fill="#991b1b" font-weight="bold">Baja</text>
+<rect x="520" y="275" width="250" height="150" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="645" y="305" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">1-1: factor 1,100</text>
+<text x="645" y="340" font-size="16" text-anchor="middle" fill="#0f172a">Independiente: 0,1226</text>
+<text x="645" y="370" font-size="16" text-anchor="middle" fill="#0f172a">Corregido: 0,1348</text>
+<text x="645" y="402" font-size="16" text-anchor="middle" fill="#166534" font-weight="bold">Sube</text>
+<text x="500" y="470" font-size="16" text-anchor="middle" fill="#0f172a">Lo que suben 0-0 y 1-1 es lo que bajan 0-1 y 1-0: la masa total no cambia</text>
+<text x="500" y="500" font-size="16" text-anchor="middle" fill="#475569">Todos los demás marcadores (2-0, 2-1, 0-2...) tienen factor 1 y quedan igual</text>
+</svg>

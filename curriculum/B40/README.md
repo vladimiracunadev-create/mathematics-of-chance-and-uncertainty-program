@@ -3,9 +3,9 @@
 
 # 📘 Bloque 40 — Métodos históricos y fracasos
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 953 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 976 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-953-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-976-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -132,7 +132,7 @@ La segunda figura es la columna de evidencia. Es un embudo: se prueban mil siste
 | [B40-C15 — Estrategias con sesgo retrospectivo](B40-C15.md) | ✅ desarrollada | B26, B34, B37 |
 | [B40-C16 — Prueba de independencia de rondas](B40-C16.md) | ✅ desarrollada | B26, B34, B37 |
 | [B40-C17 — Ilusión de patrones en secuencias](B40-C17.md) | ✅ desarrollada | B26, B34, B37 |
-| [B40-C18 — Sesgo de selección de sistemas ganadores](B40-C18.md) | 📝 ficha (por desarrollar) | B26, B34, B37 |
+| [B40-C18 — Sesgo de selección de sistemas ganadores](B40-C18.md) | ✅ desarrollada | B26, B34, B37 |
 | [B40-C19 — Falacias de extrapolación](B40-C19.md) | ✅ desarrollada | B26, B34, B37 |
 | [B40-C20 — Pruebas múltiples de estrategias](B40-C20.md) | ✅ desarrollada | B26, B34, B37 |
 | [B40-C21 — Publicaciones comerciales sin evidencia](B40-C21.md) | ✅ desarrollada | B26, B34, B37 |

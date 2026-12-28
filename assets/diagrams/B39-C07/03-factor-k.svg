@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>El factor K en un mundo estable y en uno que deriva</title>
+<desc>Dos grupos de barras para K igual a 4, 10, 20, 40 y 80. A la izquierda, error medio de la estimación en un mundo estable: crece de 16,9 a 109,2 con K. A la derecha, log-loss en un mundo con deriva: mínimo 0,3863 en K igual a 20 y sube a ambos lados.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Elegir K es elegir cuánta memoria tiene el sistema</text>
+<text x="260" y="85" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Mundo estable: error medio (puntos)</text>
+<text x="740" y="85" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Mundo con deriva: log-loss</text>
+<line x1="60" y1="440" x2="470" y2="440" stroke="#334155" stroke-width="2"/>
+<line x1="540" y1="440" x2="950" y2="440" stroke="#334155" stroke-width="2"/>
+<rect x="75" y="387" width="50" height="53" fill="#38bdf8" stroke="#334155" stroke-width="1"/>
+<rect x="155" y="351" width="50" height="89" fill="#38bdf8" stroke="#334155" stroke-width="1"/>
+<rect x="235" y="297" width="50" height="143" fill="#38bdf8" stroke="#334155" stroke-width="1"/>
+<rect x="315" y="209" width="50" height="231" fill="#38bdf8" stroke="#334155" stroke-width="1"/>
+<rect x="395" y="97" width="50" height="343" fill="#38bdf8" stroke="#334155" stroke-width="1"/>
+<text x="100" y="378" font-size="16" text-anchor="middle" fill="#0f172a">16,9</text>
+<text x="180" y="342" font-size="16" text-anchor="middle" fill="#0f172a">28,5</text>
+<text x="260" y="288" font-size="16" text-anchor="middle" fill="#0f172a">45,5</text>
+<text x="340" y="200" font-size="16" text-anchor="middle" fill="#0f172a">73,6</text>
+<text x="420" y="130" font-size="16" text-anchor="middle" fill="#0f172a">109,2</text>
+<rect x="555" y="322" width="50" height="118" fill="#f59e0b" stroke="#334155" stroke-width="1"/>
+<rect x="635" y="359" width="50" height="81" fill="#f59e0b" stroke="#334155" stroke-width="1"/>
+<rect x="715" y="372" width="50" height="68" fill="#16a34a" stroke="#334155" stroke-width="1"/>
+<rect x="795" y="369" width="50" height="71" fill="#f59e0b" stroke="#334155" stroke-width="1"/>
+<rect x="875" y="334" width="50" height="106" fill="#f59e0b" stroke="#334155" stroke-width="1"/>
+<text x="580" y="314" font-size="16" text-anchor="middle" fill="#0f172a">0,406</text>
+<text x="660" y="351" font-size="16" text-anchor="middle" fill="#0f172a">0,392</text>
+<text x="740" y="364" font-size="16" text-anchor="middle" fill="#0f172a">0,386</text>
+<text x="820" y="361" font-size="16" text-anchor="middle" fill="#0f172a">0,388</text>
+<text x="900" y="326" font-size="16" text-anchor="middle" fill="#0f172a">0,401</text>
+<text x="100" y="466" font-size="18" text-anchor="middle" fill="#0f172a">4</text>
+<text x="180" y="466" font-size="18" text-anchor="middle" fill="#0f172a">10</text>
+<text x="260" y="466" font-size="18" text-anchor="middle" fill="#0f172a">20</text>
+<text x="340" y="466" font-size="18" text-anchor="middle" fill="#0f172a">40</text>
+<text x="420" y="466" font-size="18" text-anchor="middle" fill="#0f172a">80</text>
+<text x="580" y="466" font-size="18" text-anchor="middle" fill="#0f172a">4</text>
+<text x="660" y="466" font-size="18" text-anchor="middle" fill="#0f172a">10</text>
+<text x="740" y="466" font-size="18" text-anchor="middle" fill="#0f172a">20</text>
+<text x="820" y="466" font-size="18" text-anchor="middle" fill="#0f172a">40</text>
+<text x="900" y="466" font-size="18" text-anchor="middle" fill="#0f172a">80</text>
+<text x="260" y="495" font-size="16" text-anchor="middle" fill="#475569">K bajo gana si la fuerza no cambia</text>
+<text x="740" y="495" font-size="16" text-anchor="middle" fill="#475569">K medio gana si la fuerza deriva</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#475569">Altura de las barras derechas medida desde 0,36 para que se vea el mínimo; simulación sintética con semilla fija.</text>
+</svg>

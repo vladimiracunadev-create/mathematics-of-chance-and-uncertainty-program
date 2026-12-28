@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Dos modelos, dos criterios, dos ganadores</title>
+<desc>En cinco carreras el ganador real es siempre el participante 0. El modelo A le da 0,40 en todas. El modelo B le da 0,70 en cuatro y 0,04 en una. Con el criterio cuadrático de Brier gana B: 0,4358 frente a 0,4800. Con la pérdida logarítmica gana A: 0,9163 frente a 0,9291.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">«Mejor» depende de la regla con la que se mide</text>
+<text x="500" y="75" font-size="18" text-anchor="middle" fill="#0f172a">Probabilidad que cada modelo dio al ganador real en cinco carreras</text>
+<line x1="90" y1="330" x2="530" y2="330" stroke="#334155" stroke-width="2"/>
+<line x1="90" y1="110" x2="90" y2="330" stroke="#334155" stroke-width="2"/>
+<rect x="110" y="242" width="30" height="88" fill="#94a3b8" stroke="#334155" stroke-width="1"/>
+<rect x="145" y="176" width="30" height="154" fill="#16a34a" stroke="#334155" stroke-width="1"/>
+<rect x="200" y="242" width="30" height="88" fill="#94a3b8" stroke="#334155" stroke-width="1"/>
+<rect x="235" y="176" width="30" height="154" fill="#16a34a" stroke="#334155" stroke-width="1"/>
+<rect x="290" y="242" width="30" height="88" fill="#94a3b8" stroke="#334155" stroke-width="1"/>
+<rect x="325" y="176" width="30" height="154" fill="#16a34a" stroke="#334155" stroke-width="1"/>
+<rect x="380" y="242" width="30" height="88" fill="#94a3b8" stroke="#334155" stroke-width="1"/>
+<rect x="415" y="176" width="30" height="154" fill="#16a34a" stroke="#334155" stroke-width="1"/>
+<rect x="470" y="242" width="30" height="88" fill="#94a3b8" stroke="#334155" stroke-width="1"/>
+<rect x="505" y="321" width="20" height="9" fill="#dc2626" stroke="#334155" stroke-width="1"/>
+<text x="143" y="352" font-size="16" text-anchor="middle" fill="#0f172a">C1</text>
+<text x="233" y="352" font-size="16" text-anchor="middle" fill="#0f172a">C2</text>
+<text x="323" y="352" font-size="16" text-anchor="middle" fill="#0f172a">C3</text>
+<text x="413" y="352" font-size="16" text-anchor="middle" fill="#0f172a">C4</text>
+<text x="503" y="352" font-size="16" text-anchor="middle" fill="#0f172a">C5</text>
+<text x="80" y="336" font-size="16" text-anchor="end" fill="#0f172a">0</text>
+<text x="80" y="116" font-size="16" text-anchor="end" fill="#0f172a">1</text>
+<rect x="110" y="375" width="18" height="18" fill="#94a3b8" stroke="#334155" stroke-width="1"/>
+<text x="136" y="390" font-size="16" fill="#0f172a">Modelo A: 0,40 siempre</text>
+<rect x="320" y="375" width="18" height="18" fill="#16a34a" stroke="#334155" stroke-width="1"/>
+<text x="346" y="390" font-size="16" fill="#0f172a">Modelo B: 0,70 (y 0,04 en C5)</text>
+<rect x="590" y="110" width="370" height="260" rx="10" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+<text x="775" y="145" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Puntuación media (menor es mejor)</text>
+<text x="775" y="185" font-size="18" text-anchor="middle" fill="#0f172a">Brier: A 0,4800 · B 0,4358</text>
+<text x="775" y="213" font-size="18" text-anchor="middle" fill="#166534" font-weight="bold">gana B</text>
+<text x="775" y="253" font-size="18" text-anchor="middle" fill="#0f172a">Pérdida logarítmica:</text>
+<text x="775" y="278" font-size="18" text-anchor="middle" fill="#0f172a">A 0,9163 · B 0,9291</text>
+<text x="775" y="306" font-size="18" text-anchor="middle" fill="#166534" font-weight="bold">gana A</text>
+<text x="775" y="345" font-size="16" text-anchor="middle" fill="#475569">La pérdida logarítmica castiga el 0,04.</text>
+<text x="500" y="440" font-size="18" text-anchor="middle" fill="#0f172a">El criterio se elige antes de ver los resultados, no después.</text>
+<text x="500" y="475" font-size="16" text-anchor="middle" fill="#475569">Ejemplo sintético de cinco carreras de cuatro participantes; el ganador real es siempre el participante 0.</text>
+</svg>

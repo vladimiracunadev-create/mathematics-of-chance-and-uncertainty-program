@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Actualización de Elo: 1600 contra 1500 con K igual a 20</title>
+<desc>Tres columnas muestran qué ocurre con los ratings de A (1600) y B (1500) tras una victoria de A, un empate y una derrota de A. El cambio es 7,2 puntos si gana A, menos 2,8 si empatan y menos 12,8 si pierde, siempre con signo contrario para B.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La corrección es proporcional a la sorpresa</text>
+<text x="500" y="75" font-size="18" text-anchor="middle" fill="#334155">Esperado de A = 0,640. Cambio de A = 20 por (resultado menos 0,640).</text>
+<rect x="40" y="110" width="290" height="330" rx="10" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+<rect x="355" y="110" width="290" height="330" rx="10" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+<rect x="670" y="110" width="290" height="330" rx="10" fill="#fee2e2" stroke="#334155" stroke-width="2"/>
+<text x="185" y="148" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Gana A</text>
+<text x="500" y="148" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Empatan</text>
+<text x="815" y="148" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Gana B</text>
+<text x="185" y="200" font-size="18" text-anchor="middle" fill="#0f172a">resultado de A: 1</text>
+<text x="500" y="200" font-size="18" text-anchor="middle" fill="#0f172a">resultado de A: 0,5</text>
+<text x="815" y="200" font-size="18" text-anchor="middle" fill="#0f172a">resultado de A: 0</text>
+<text x="185" y="250" font-size="18" text-anchor="middle" fill="#0f172a">sorpresa: +0,360</text>
+<text x="500" y="250" font-size="18" text-anchor="middle" fill="#0f172a">sorpresa: -0,140</text>
+<text x="815" y="250" font-size="18" text-anchor="middle" fill="#0f172a">sorpresa: -0,640</text>
+<text x="185" y="310" font-size="20" text-anchor="middle" fill="#166534">A: 1607,2 (+7,2)</text>
+<text x="500" y="310" font-size="20" text-anchor="middle" fill="#0f172a">A: 1597,2 (-2,8)</text>
+<text x="815" y="310" font-size="20" text-anchor="middle" fill="#991b1b">A: 1587,2 (-12,8)</text>
+<text x="185" y="360" font-size="20" text-anchor="middle" fill="#991b1b">B: 1492,8 (-7,2)</text>
+<text x="500" y="360" font-size="20" text-anchor="middle" fill="#0f172a">B: 1502,8 (+2,8)</text>
+<text x="815" y="360" font-size="20" text-anchor="middle" fill="#166534">B: 1512,8 (+12,8)</text>
+<text x="185" y="410" font-size="16" text-anchor="middle" fill="#475569">lo esperado: sube poco</text>
+<text x="500" y="410" font-size="16" text-anchor="middle" fill="#475569">el favorito cede un poco</text>
+<text x="815" y="410" font-size="16" text-anchor="middle" fill="#475569">la sorpresa: baja mucho</text>
+<text x="500" y="490" font-size="18" text-anchor="middle" fill="#0f172a">Lo que gana uno lo pierde el otro: la suma de ratings no cambia.</text>
+<text x="500" y="525" font-size="16" text-anchor="middle" fill="#475569">Cifras calculadas con el laboratorio de la clase.</text>
+</svg>

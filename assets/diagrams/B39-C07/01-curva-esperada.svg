@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Probabilidad esperada de Elo según la diferencia de rating</title>
+<desc>Curva logística que lleva la diferencia de rating, de menos 800 a 800 puntos, a la probabilidad esperada de victoria. Con diferencia cero vale 0,5; con 100 puntos vale 0,640; con 200, 0,760; con 400, 0,909.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">De la diferencia de rating a la probabilidad esperada</text>
+<line x1="120" y1="460" x2="920" y2="460" stroke="#334155" stroke-width="2"/>
+<line x1="120" y1="100" x2="120" y2="460" stroke="#334155" stroke-width="2"/>
+<line x1="120" y1="280" x2="920" y2="280" stroke="#94a3b8" stroke-width="1" stroke-dasharray="6 6"/>
+<line x1="520" y1="100" x2="520" y2="460" stroke="#94a3b8" stroke-width="1" stroke-dasharray="6 6"/>
+<polyline points="120,456.4 145,455.3 170,453.7 195,451.7 220,449.0 245,445.4 270,440.8 295,434.9 320,427.3 345,417.6 370,405.6 395,391.0 420,373.5 445,353.2 470,330.4 495,305.7 520,280.0 545,254.3 570,229.6 595,206.8 620,186.5 645,169.0 670,154.4 695,142.4 720,132.7 745,125.1 770,119.2 795,114.6 820,111.0 845,108.3 870,106.3 895,104.7 920,103.6" fill="none" stroke="#0284c7" stroke-width="4"/>
+<circle cx="520" cy="280" r="7" fill="#0f172a"/>
+<circle cx="570" cy="229.6" r="7" fill="#dc2626"/>
+<circle cx="620" cy="186.5" r="7" fill="#dc2626"/>
+<circle cx="720" cy="132.7" r="7" fill="#dc2626"/>
+<circle cx="470" cy="330.4" r="7" fill="#dc2626"/>
+<text x="108" y="466" font-size="16" text-anchor="end" fill="#0f172a">0</text>
+<text x="108" y="286" font-size="16" text-anchor="end" fill="#0f172a">0,5</text>
+<text x="108" y="108" font-size="16" text-anchor="end" fill="#0f172a">1</text>
+<text x="120" y="488" font-size="16" text-anchor="middle" fill="#0f172a">-800</text>
+<text x="320" y="488" font-size="16" text-anchor="middle" fill="#0f172a">-400</text>
+<text x="520" y="488" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<text x="720" y="488" font-size="16" text-anchor="middle" fill="#0f172a">400</text>
+<text x="920" y="488" font-size="16" text-anchor="middle" fill="#0f172a">800</text>
+<text x="520" y="516" font-size="18" text-anchor="middle" fill="#0f172a">diferencia de rating (A menos B)</text>
+<text x="545" y="300" font-size="16" fill="#0f172a">0,500</text>
+<text x="585" y="244" font-size="16" fill="#991b1b">100: 0,640</text>
+<text x="635" y="200" font-size="16" fill="#991b1b">200: 0,760</text>
+<text x="735" y="150" font-size="16" fill="#991b1b">400: 0,909</text>
+<text x="240" y="340" font-size="16" fill="#991b1b">-100: 0,360</text>
+<text x="200" y="545" font-size="16" fill="#475569">La curva es simétrica: lo que gana A en probabilidad lo pierde B.</text>
+</svg>

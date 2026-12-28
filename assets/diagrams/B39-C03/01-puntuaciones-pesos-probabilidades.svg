@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>De puntuaciones a probabilidades en el logit multinomial</title>
+<desc>Tres paneles con cuatro barras horizontales cada uno, para los caballos A, B, C y D. El primer panel muestra las puntuaciones 1,2, 0,8, 0,5 y 0. El segundo muestra sus exponenciales 3,320, 2,226, 1,649 y 1,000. El tercero muestra las probabilidades 0,405, 0,272, 0,201 y 0,122, que suman uno.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Exponenciar y dividir: así se obtiene la probabilidad</text>
+<text x="170" y="95" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">1. Puntuación s</text>
+<text x="500" y="95" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">2. Peso e^s</text>
+<text x="830" y="95" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">3. Probabilidad</text>
+<text x="40" y="172" font-size="17" fill="#0f172a">A</text>
+<text x="40" y="252" font-size="17" fill="#0f172a">B</text>
+<text x="40" y="332" font-size="17" fill="#0f172a">C</text>
+<text x="40" y="412" font-size="17" fill="#0f172a">D</text>
+<rect x="65" y="145" width="168" height="40" fill="#60a5fa" stroke="#1e3a8a"/>
+<text x="241" y="172" font-size="16" fill="#0f172a">1,2</text>
+<rect x="65" y="225" width="112" height="40" fill="#60a5fa" stroke="#1e3a8a"/>
+<text x="185" y="252" font-size="16" fill="#0f172a">0,8</text>
+<rect x="65" y="305" width="70" height="40" fill="#60a5fa" stroke="#1e3a8a"/>
+<text x="143" y="332" font-size="16" fill="#0f172a">0,5</text>
+<rect x="65" y="385" width="3" height="40" fill="#60a5fa" stroke="#1e3a8a"/>
+<text x="76" y="412" font-size="16" fill="#0f172a">0</text>
+<text x="370" y="172" font-size="17" fill="#0f172a">A</text>
+<text x="370" y="252" font-size="17" fill="#0f172a">B</text>
+<text x="370" y="332" font-size="17" fill="#0f172a">C</text>
+<text x="370" y="412" font-size="17" fill="#0f172a">D</text>
+<rect x="395" y="145" width="232" height="40" fill="#4ade80" stroke="#14532d"/>
+<text x="635" y="172" font-size="16" fill="#0f172a">3,320</text>
+<rect x="395" y="225" width="156" height="40" fill="#4ade80" stroke="#14532d"/>
+<text x="559" y="252" font-size="16" fill="#0f172a">2,226</text>
+<rect x="395" y="305" width="115" height="40" fill="#4ade80" stroke="#14532d"/>
+<text x="518" y="332" font-size="16" fill="#0f172a">1,649</text>
+<rect x="395" y="385" width="70" height="40" fill="#4ade80" stroke="#14532d"/>
+<text x="473" y="412" font-size="16" fill="#0f172a">1,000</text>
+<text x="700" y="172" font-size="17" fill="#0f172a">A</text>
+<text x="700" y="252" font-size="17" fill="#0f172a">B</text>
+<text x="700" y="332" font-size="17" fill="#0f172a">C</text>
+<text x="700" y="412" font-size="17" fill="#0f172a">D</text>
+<rect x="725" y="145" width="203" height="40" fill="#facc15" stroke="#713f12"/>
+<text x="936" y="172" font-size="16" fill="#0f172a">0,405</text>
+<rect x="725" y="225" width="136" height="40" fill="#facc15" stroke="#713f12"/>
+<text x="869" y="252" font-size="16" fill="#0f172a">0,272</text>
+<rect x="725" y="305" width="101" height="40" fill="#facc15" stroke="#713f12"/>
+<text x="834" y="332" font-size="16" fill="#0f172a">0,201</text>
+<rect x="725" y="385" width="61" height="40" fill="#facc15" stroke="#713f12"/>
+<text x="794" y="412" font-size="16" fill="#0f172a">0,122</text>
+<text x="500" y="485" font-size="17" text-anchor="middle" fill="#0f172a">Suma de los pesos = 8,194; cada probabilidad es su peso dividido entre 8,194.</text>
+<text x="500" y="515" font-size="16" text-anchor="middle" fill="#334155">Sumar la misma cantidad a las cuatro puntuaciones no cambia las probabilidades.</text>
+</svg>

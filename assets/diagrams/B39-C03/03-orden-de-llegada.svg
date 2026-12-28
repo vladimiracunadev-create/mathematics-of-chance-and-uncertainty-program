@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Probabilidad del orden de llegada A, B, C, D como producto de cuatro factores</title>
+<desc>Cuatro cajas encadenadas con flechas. El primer factor es la probabilidad de que A sea primero, 0,4052. El segundo es la de que B sea segundo habiendo salido A, 0,4566. El tercero es la de que C sea tercero entre C y D, 0,6225. El cuarto es 1. El producto es 0,1152.</desc>
+<defs><marker id="f" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un orden de llegada se descompone en elecciones sucesivas</text>
+<rect x="30" y="100" width="200" height="190" rx="8" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+<text x="130" y="135" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Primero: A</text>
+<text x="130" y="170" font-size="15" text-anchor="middle" fill="#0f172a">Compiten A, B, C, D</text>
+<text x="130" y="200" font-size="15" text-anchor="middle" fill="#0f172a">0,4052 / 1</text>
+<text x="130" y="250" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">0,4052</text>
+<rect x="280" y="100" width="200" height="190" rx="8" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+<text x="380" y="135" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Segundo: B</text>
+<text x="380" y="170" font-size="15" text-anchor="middle" fill="#0f172a">Compiten B, C, D</text>
+<text x="380" y="200" font-size="15" text-anchor="middle" fill="#0f172a">0,2716 / 0,5948</text>
+<text x="380" y="250" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">0,4566</text>
+<rect x="530" y="100" width="200" height="190" rx="8" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+<text x="630" y="135" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Tercero: C</text>
+<text x="630" y="170" font-size="15" text-anchor="middle" fill="#0f172a">Compiten C y D</text>
+<text x="630" y="200" font-size="15" text-anchor="middle" fill="#0f172a">0,2012 / 0,3232</text>
+<text x="630" y="250" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">0,6225</text>
+<rect x="780" y="100" width="190" height="190" rx="8" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+<text x="875" y="135" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Cuarto: D</text>
+<text x="875" y="170" font-size="15" text-anchor="middle" fill="#0f172a">Solo queda D</text>
+<text x="875" y="200" font-size="15" text-anchor="middle" fill="#0f172a">0,1220 / 0,1220</text>
+<text x="875" y="250" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">1</text>
+<line x1="232" y1="195" x2="276" y2="195" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<line x1="482" y1="195" x2="526" y2="195" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<line x1="732" y1="195" x2="776" y2="195" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<rect x="230" y="340" width="540" height="90" rx="8" fill="#fef9c3" stroke="#713f12" stroke-width="2"/>
+<text x="500" y="378" font-size="19" text-anchor="middle" fill="#0f172a">0,4052 × 0,4566 × 0,6225 × 1 = 0,1152</text>
+<text x="500" y="410" font-size="16" text-anchor="middle" fill="#0f172a">Probabilidad del orden A, B, C, D con las puntuaciones del ejemplo</text>
+<text x="500" y="480" font-size="16" text-anchor="middle" fill="#334155">El orden inverso D, C, B, A tiene probabilidad 0,0112: unas diez veces menor.</text>
+<text x="500" y="510" font-size="16" text-anchor="middle" fill="#334155">En cada paso se vuelve a aplicar el logit solo a los caballos que aún no han llegado.</text>
+</svg>

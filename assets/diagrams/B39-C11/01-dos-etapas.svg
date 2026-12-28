@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Esquema de dos etapas: modelo fundamental y combinación con el precio público</title>
+<desc>Primera etapa: variables de cada participante entran a un logit condicional ajustado en un primer conjunto de carreras y producen probabilidades del modelo. Segunda etapa: esas probabilidades se combinan con las del público mediante dos pesos alfa y beta ajustados en un segundo conjunto. Evaluación en un tercer conjunto no usado antes.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Dos etapas, tres conjuntos de carreras</text>
+<rect x="30" y="80" width="250" height="110" rx="10" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+<text x="155" y="115" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Variables</text>
+<text x="155" y="143" font-size="16" text-anchor="middle" fill="#0f172a">forma, clase, distancia…</text>
+<text x="155" y="168" font-size="16" text-anchor="middle" fill="#475569">por participante y carrera</text>
+<line x1="280" y1="135" x2="340" y2="135" stroke="#334155" stroke-width="3"/>
+<rect x="340" y="80" width="270" height="110" rx="10" fill="#dcfce7" stroke="#334155" stroke-width="2"/>
+<text x="475" y="112" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Etapa 1: logit condicional</text>
+<text x="475" y="140" font-size="16" text-anchor="middle" fill="#0f172a">una puntuación por participante,</text>
+<text x="475" y="164" font-size="16" text-anchor="middle" fill="#0f172a">convertida con exponencial</text>
+<line x1="610" y1="135" x2="670" y2="135" stroke="#334155" stroke-width="3"/>
+<rect x="670" y="80" width="300" height="110" rx="10" fill="#dcfce7" stroke="#334155" stroke-width="2"/>
+<text x="820" y="112" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Probabilidades del modelo</text>
+<text x="820" y="140" font-size="16" text-anchor="middle" fill="#0f172a">suman 1 en cada carrera</text>
+<text x="820" y="164" font-size="16" text-anchor="middle" fill="#475569">ajustado con el conjunto 1</text>
+<rect x="30" y="250" width="250" height="110" rx="10" fill="#fef3c7" stroke="#334155" stroke-width="2"/>
+<text x="155" y="285" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Precio del público</text>
+<text x="155" y="313" font-size="16" text-anchor="middle" fill="#0f172a">cuotas normalizadas</text>
+<text x="155" y="338" font-size="16" text-anchor="middle" fill="#475569">sin margen, anteriores al cierre</text>
+<line x1="820" y1="190" x2="820" y2="250" stroke="#334155" stroke-width="3"/>
+<line x1="280" y1="305" x2="340" y2="305" stroke="#334155" stroke-width="3"/>
+<rect x="340" y="250" width="630" height="110" rx="10" fill="#fee2e2" stroke="#334155" stroke-width="2"/>
+<text x="655" y="285" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Etapa 2: combinación log-lineal</text>
+<text x="655" y="313" font-size="16" text-anchor="middle" fill="#0f172a">alfa por log de la prob. del modelo más beta por log de la prob. del público</text>
+<text x="655" y="338" font-size="16" text-anchor="middle" fill="#475569">se renormaliza; alfa y beta se ajustan con el conjunto 2</text>
+<line x1="655" y1="360" x2="655" y2="400" stroke="#334155" stroke-width="3"/>
+<rect x="240" y="400" width="830" height="80" rx="10" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+<text x="655" y="435" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Evaluación en el conjunto 3, que nadie ha usado</text>
+<text x="655" y="462" font-size="16" text-anchor="middle" fill="#0f172a">log-verosimilitud por carrera: modelo, público y combinada</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#475569">Esquema general; el artículo original debe consultarse para sus detalles reales.</text>
+</svg>

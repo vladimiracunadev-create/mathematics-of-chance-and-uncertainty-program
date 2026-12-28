@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Puntuación esperada en función de la diferencia de puntos Elo</title>
+<desc>Curva logística que va de 0 a 1 cuando la diferencia de rating va de menos 800 a más 800 puntos. Puntos marcados: diferencia 0 da 0,5000; 100 da 0,6401; 200 da 0,7597; 400 da 0,9091; 800 da 0,9901.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La escala de 400 puntos: de la diferencia a la puntuación esperada</text>
+<text x="500" y="68" font-size="16" text-anchor="middle" fill="#334155">E = 1 / (1 + 10 elevado a menos d/400), con d = rating propio menos rating rival</text>
+<line x1="100" y1="440" x2="900" y2="440" stroke="#0f172a" stroke-width="2"/>
+<line x1="500" y1="105" x2="500" y2="440" stroke="#0f172a" stroke-width="2"/>
+<line x1="100" y1="275" x2="900" y2="275" stroke="#94a3b8" stroke-width="1" stroke-dasharray="6 6"/>
+<text x="92" y="445" font-size="14" text-anchor="end" fill="#0f172a">0</text>
+<text x="92" y="280" font-size="14" text-anchor="end" fill="#0f172a">0,5</text>
+<text x="92" y="118" font-size="14" text-anchor="end" fill="#0f172a">1</text>
+<text x="100" y="466" font-size="14" text-anchor="middle" fill="#0f172a">-800</text>
+<text x="300" y="466" font-size="14" text-anchor="middle" fill="#0f172a">-400</text>
+<text x="500" y="466" font-size="14" text-anchor="middle" fill="#0f172a">0</text>
+<text x="700" y="466" font-size="14" text-anchor="middle" fill="#0f172a">+400</text>
+<text x="900" y="466" font-size="14" text-anchor="middle" fill="#0f172a">+800</text>
+<polyline fill="none" stroke="#2563eb" stroke-width="4" points="100,436.7 125,435.7 150,434.2 175,432.4 200,429.9 225,426.6 250,422.4 275,417.0 300,410.0 325,401.2 350,390.2 375,376.7 400,360.7 425,342.1 450,321.2 475,298.6 500,275.0 525,251.4 550,228.8 575,207.9 600,189.3 625,173.3 650,159.8 675,148.8 700,140.0 725,133.0 750,127.6 775,123.4 800,120.1 825,117.6 850,115.8 875,114.3 900,113.3"/>
+<circle cx="500" cy="275" r="7" fill="#ea580c"/>
+<circle cx="550" cy="228.8" r="7" fill="#ea580c"/>
+<circle cx="600" cy="189.3" r="7" fill="#ea580c"/>
+<circle cx="700" cy="140" r="7" fill="#ea580c"/>
+<circle cx="900" cy="113.3" r="7" fill="#ea580c"/>
+<text x="470" y="262" font-size="15" text-anchor="end" fill="#0f172a" font-weight="bold">d = 0: 0,5000</text>
+<text x="565" y="262" font-size="15" text-anchor="start" fill="#0f172a" font-weight="bold">d = 100: 0,6401</text>
+<text x="618" y="224" font-size="15" text-anchor="start" fill="#0f172a" font-weight="bold">d = 200: 0,7597</text>
+<text x="715" y="175" font-size="15" text-anchor="start" fill="#0f172a" font-weight="bold">d = 400: 0,9091</text>
+<text x="880" y="150" font-size="15" text-anchor="end" fill="#0f172a" font-weight="bold">d = 800: 0,9901</text>
+<text x="500" y="505" font-size="16" text-anchor="middle" fill="#0f172a">Diferencia de rating d, en puntos</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#475569">Ganar es como máximo seguro para quien tiene muchos más puntos, pero nunca exactamente seguro</text>
+</svg>

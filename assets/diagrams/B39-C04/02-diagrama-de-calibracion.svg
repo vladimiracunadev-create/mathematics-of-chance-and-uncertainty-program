@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Diagrama de calibración de los modelos A y B</title>
+<desc>Plano con la probabilidad pronosticada en el eje horizontal y la frecuencia observada en el vertical, ambos de 0 a 0,65. La diagonal marca la calibración perfecta. Los cinco puntos del modelo A quedan cerca de la diagonal, con el último en 0,478 y 0,421. Los del modelo B se alejan, sobre todo el último, en 0,608 y 0,354.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Calibración: lo que se dijo frente a lo que ocurrió</text>
+<line x1="100" y1="500" x2="500" y2="500" stroke="#0f172a" stroke-width="2"/>
+<line x1="100" y1="500" x2="100" y2="100" stroke="#0f172a" stroke-width="2"/>
+<line x1="100" y1="500" x2="500" y2="100" stroke="#94a3b8" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="100" y="525" font-size="15" text-anchor="middle" fill="#0f172a">0</text>
+<text x="223" y="525" font-size="15" text-anchor="middle" fill="#0f172a">0,2</text>
+<text x="346" y="525" font-size="15" text-anchor="middle" fill="#0f172a">0,4</text>
+<text x="469" y="525" font-size="15" text-anchor="middle" fill="#0f172a">0,6</text>
+<text x="90" y="377" font-size="15" text-anchor="end" fill="#0f172a">0,2</text>
+<text x="90" y="254" font-size="15" text-anchor="end" fill="#0f172a">0,4</text>
+<text x="90" y="131" font-size="15" text-anchor="end" fill="#0f172a">0,6</text>
+<text x="300" y="548" font-size="16" text-anchor="middle" fill="#0f172a">Probabilidad pronosticada</text>
+<text x="50" y="300" font-size="16" text-anchor="middle" fill="#0f172a" transform="rotate(-90 50 300)">Frecuencia observada</text>
+<polyline points="116.6,475.4 144.3,453.2 187.4,408.3 262.5,352.3 394.2,240.9" fill="none" stroke="#1e3a8a" stroke-width="2"/>
+<circle cx="116.6" cy="475.4" r="7" fill="#3b82f6" stroke="#1e3a8a"/>
+<circle cx="144.3" cy="453.2" r="7" fill="#3b82f6" stroke="#1e3a8a"/>
+<circle cx="187.4" cy="408.3" r="7" fill="#3b82f6" stroke="#1e3a8a"/>
+<circle cx="262.5" cy="352.3" r="7" fill="#3b82f6" stroke="#1e3a8a"/>
+<circle cx="394.2" cy="240.9" r="7" fill="#3b82f6" stroke="#1e3a8a"/>
+<polyline points="108,464.3 144.9,420 188,397.8 264.9,366.5 474.2,282.1" fill="none" stroke="#7c2d12" stroke-width="2"/>
+<circle cx="108" cy="464.3" r="7" fill="#fb923c" stroke="#7c2d12"/>
+<circle cx="144.9" cy="420" r="7" fill="#fb923c" stroke="#7c2d12"/>
+<circle cx="188" cy="397.8" r="7" fill="#fb923c" stroke="#7c2d12"/>
+<circle cx="264.9" cy="366.5" r="7" fill="#fb923c" stroke="#7c2d12"/>
+<circle cx="474.2" cy="282.1" r="7" fill="#fb923c" stroke="#7c2d12"/>
+<rect x="580" y="110" width="360" height="270" rx="8" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<circle cx="610" cy="145" r="7" fill="#3b82f6" stroke="#1e3a8a"/>
+<text x="630" y="151" font-size="17" fill="#0f172a">Modelo A</text>
+<circle cx="610" cy="185" r="7" fill="#fb923c" stroke="#7c2d12"/>
+<text x="630" y="191" font-size="17" fill="#0f172a">Modelo B (sobreconfiado)</text>
+<line x1="600" y1="225" x2="622" y2="225" stroke="#94a3b8" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="630" y="231" font-size="17" fill="#0f172a">Calibración perfecta</text>
+<text x="600" y="275" font-size="16" fill="#0f172a">Último tramo de A: 0,478 dicho,</text>
+<text x="600" y="299" font-size="16" fill="#0f172a">0,421 ocurrido.</text>
+<text x="600" y="333" font-size="16" fill="#0f172a">Último tramo de B: 0,608 dicho,</text>
+<text x="600" y="357" font-size="16" fill="#0f172a">0,354 ocurrido.</text>
+<text x="760" y="425" font-size="16" text-anchor="middle" fill="#334155">Un punto bajo la diagonal significa</text>
+<text x="760" y="449" font-size="16" text-anchor="middle" fill="#334155">que se prometió más de lo que ocurrió.</text>
+</svg>
