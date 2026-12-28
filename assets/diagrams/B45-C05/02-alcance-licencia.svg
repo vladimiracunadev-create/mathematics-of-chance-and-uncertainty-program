@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" role="img" aria-labelledby="t2 d2">
+  <title id="t2">Alcance de una licencia: juego, territorio y periodo</title>
+  <desc id="d2">Una cuadrícula de dos juegos por once años en un territorio. La licencia A cubre diez celdas de la lotería nacional entre 2030 y 2039; la autorización B cubre una sola celda del sorteo de evento en 2030.</desc>
+  <rect width="1000" height="560" fill="#f7f8fb"/>
+  <text x="500" y="40" font-family="Arial, sans-serif" font-size="24" font-weight="bold" text-anchor="middle" fill="#1d2433">Qué celdas cubre cada documento (territorio X)</text>
+  <g font-family="Arial, sans-serif" font-size="16" fill="#1d2433">
+    <text x="30" y="150" font-weight="bold">Lotería nacional</text>
+    <text x="30" y="230" font-weight="bold">Sorteo de evento</text>
+    <text x="30" y="310" font-weight="bold">Otro juego</text>
+    <!-- columnas de años 2030..2040: 11 columnas de 70 px desde x=230 -->
+    <text x="265" y="105" text-anchor="middle">2030</text>
+    <text x="335" y="105" text-anchor="middle">2031</text>
+    <text x="405" y="105" text-anchor="middle">2032</text>
+    <text x="475" y="105" text-anchor="middle">2033</text>
+    <text x="545" y="105" text-anchor="middle">2034</text>
+    <text x="615" y="105" text-anchor="middle">2035</text>
+    <text x="685" y="105" text-anchor="middle">2036</text>
+    <text x="755" y="105" text-anchor="middle">2037</text>
+    <text x="825" y="105" text-anchor="middle">2038</text>
+    <text x="895" y="105" text-anchor="middle">2039</text>
+    <text x="965" y="105" text-anchor="middle">2040</text>
+  </g>
+  <g stroke="#9aa3b5" stroke-width="1.5">
+    <rect x="230" y="120" width="70" height="60" fill="#c9bcff"/><rect x="300" y="120" width="70" height="60" fill="#c9bcff"/><rect x="370" y="120" width="70" height="60" fill="#c9bcff"/><rect x="440" y="120" width="70" height="60" fill="#c9bcff"/><rect x="510" y="120" width="70" height="60" fill="#c9bcff"/><rect x="580" y="120" width="70" height="60" fill="#c9bcff"/><rect x="650" y="120" width="70" height="60" fill="#c9bcff"/><rect x="720" y="120" width="70" height="60" fill="#c9bcff"/><rect x="790" y="120" width="70" height="60" fill="#c9bcff"/><rect x="860" y="120" width="70" height="60" fill="#c9bcff"/><rect x="930" y="120" width="70" height="60" fill="#ffffff"/>
+    <rect x="230" y="200" width="70" height="60" fill="#a6e3be"/><rect x="300" y="200" width="70" height="60" fill="#ffffff"/><rect x="370" y="200" width="70" height="60" fill="#ffffff"/><rect x="440" y="200" width="70" height="60" fill="#ffffff"/><rect x="510" y="200" width="70" height="60" fill="#ffffff"/><rect x="580" y="200" width="70" height="60" fill="#ffffff"/><rect x="650" y="200" width="70" height="60" fill="#ffffff"/><rect x="720" y="200" width="70" height="60" fill="#ffffff"/><rect x="790" y="200" width="70" height="60" fill="#ffffff"/><rect x="860" y="200" width="70" height="60" fill="#ffffff"/><rect x="930" y="200" width="70" height="60" fill="#ffffff"/>
+    <rect x="230" y="280" width="770" height="60" fill="#ffffff"/>
+  </g>
+  <g font-family="Arial, sans-serif" font-size="17" fill="#1d2433">
+    <rect x="30" y="385" width="26" height="26" fill="#c9bcff" stroke="#9aa3b5"/>
+    <text x="68" y="405">Licencia A: lotería nacional, 2030 a 2039 (10 celdas)</text>
+    <rect x="30" y="425" width="26" height="26" fill="#a6e3be" stroke="#9aa3b5"/>
+    <text x="68" y="445">Autorización B: sorteo de evento, solo 2030 (1 celda)</text>
+    <rect x="30" y="465" width="26" height="26" fill="#ffffff" stroke="#9aa3b5"/>
+    <text x="68" y="485">Celda blanca: ningún documento la cubre; no se puede inferir permiso</text>
+    <text x="500" y="535" font-size="15" text-anchor="middle" fill="#555d70">Operadores y fechas ficticios. En otro territorio habría otra cuadrícula entera.</text>
+  </g>
+</svg>
