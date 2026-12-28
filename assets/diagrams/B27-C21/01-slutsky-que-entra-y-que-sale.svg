@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Teorema de Slutsky: qué entra y qué sale</title>
+<desc>Esquema con dos entradas: una sucesión X_n que converge en distribución a X y una sucesión Y_n que converge en probabilidad a una constante c. De ellas salen tres conclusiones: la suma converge en distribución a X más c, el producto a c por X y el cociente a X entre c cuando c no es cero.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Slutsky: una entrada con forma, otra que se vuelve número</text>
+<rect x="40" y="90" width="330" height="130" rx="12" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+<text x="205" y="128" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Entrada 1</text>
+<text x="205" y="162" font-size="18" text-anchor="middle" fill="#0f172a">X_n converge en distribución a X</text>
+<text x="205" y="192" font-size="16" text-anchor="middle" fill="#475569">(tiene forma: una campana, por ejemplo)</text>
+<rect x="40" y="290" width="330" height="130" rx="12" fill="#dcfce7" stroke="#334155" stroke-width="2"/>
+<text x="205" y="328" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Entrada 2</text>
+<text x="205" y="362" font-size="18" text-anchor="middle" fill="#0f172a">Y_n converge en probabilidad a c</text>
+<text x="205" y="392" font-size="16" text-anchor="middle" fill="#475569">(c es una constante, no una variable)</text>
+<line x1="370" y1="155" x2="470" y2="155" stroke="#334155" stroke-width="3"/>
+<line x1="370" y1="355" x2="470" y2="355" stroke="#334155" stroke-width="3"/>
+<line x1="470" y1="155" x2="470" y2="355" stroke="#334155" stroke-width="3"/>
+<line x1="470" y1="255" x2="560" y2="255" stroke="#334155" stroke-width="3"/>
+<polygon points="560,243 586,255 560,267" fill="#334155"/>
+<rect x="590" y="90" width="370" height="100" rx="12" fill="#fef3c7" stroke="#334155" stroke-width="2"/>
+<text x="775" y="128" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Suma</text>
+<text x="775" y="162" font-size="18" text-anchor="middle" fill="#0f172a">X_n + Y_n  converge en dist. a  X + c</text>
+<rect x="590" y="205" width="370" height="100" rx="12" fill="#fef3c7" stroke="#334155" stroke-width="2"/>
+<text x="775" y="243" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Producto</text>
+<text x="775" y="277" font-size="18" text-anchor="middle" fill="#0f172a">X_n · Y_n  converge en dist. a  c · X</text>
+<rect x="590" y="320" width="370" height="100" rx="12" fill="#fef3c7" stroke="#334155" stroke-width="2"/>
+<text x="775" y="358" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Cociente (si c es distinto de 0)</text>
+<text x="775" y="392" font-size="18" text-anchor="middle" fill="#0f172a">X_n / Y_n  converge en dist. a  X / c</text>
+<rect x="40" y="450" width="920" height="80" rx="12" fill="#fee2e2" stroke="#334155" stroke-width="2"/>
+<text x="500" y="485" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Sin la constante, el teorema falla</text>
+<text x="500" y="513" font-size="16" text-anchor="middle" fill="#0f172a">Si Y_n solo converge en distribución a una variable, la pareja puede depender de cómo estén ligadas X_n e Y_n.</text>
+</svg>

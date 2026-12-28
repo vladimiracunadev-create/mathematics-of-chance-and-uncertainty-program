@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cotas de tipo Markov para sesenta o más caras en cien lanzamientos</title>
+<desc>Gráfico de barras horizontales sobre una escala de 0 a 1. La probabilidad exacta de sacar 60 o más caras en 100 lanzamientos de una moneda justa es 0,0284. Las cotas obtenidas con Markov sobre S, Markov sobre S al cuadrado y Markov sobre la exponencial de t por S valen 0,8333, 0,7014 y 0,1335. Todas las cotas son mayores que el valor exacto.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Markov con distintas funciones: cada elección ajusta más</text>
+<text x="500" y="70" font-size="16" text-anchor="middle" fill="#0f172a">Suceso: 60 o más caras en 100 lanzamientos de una moneda justa</text>
+<line x1="300" y1="100" x2="300" y2="430" stroke="#334155" stroke-width="2"/>
+<line x1="300" y1="430" x2="900" y2="430" stroke="#334155" stroke-width="2"/>
+<text x="300" y="456" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<text x="450" y="456" font-size="16" text-anchor="middle" fill="#0f172a">0,25</text>
+<text x="600" y="456" font-size="16" text-anchor="middle" fill="#0f172a">0,5</text>
+<text x="750" y="456" font-size="16" text-anchor="middle" fill="#0f172a">0,75</text>
+<text x="900" y="456" font-size="16" text-anchor="middle" fill="#0f172a">1</text>
+<line x1="450" y1="100" x2="450" y2="430" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="600" y1="100" x2="600" y2="430" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="750" y1="100" x2="750" y2="430" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="900" y1="100" x2="900" y2="430" stroke="#cbd5e1" stroke-width="1"/>
+<rect x="300" y="110" width="500" height="50" fill="#dc2626"/>
+<text x="290" y="141" font-size="16" text-anchor="end" fill="#0f172a">Markov sobre S</text>
+<text x="812" y="141" font-size="16" fill="#0f172a">0,8333</text>
+<rect x="300" y="190" width="421" height="50" fill="#ea580c"/>
+<text x="290" y="221" font-size="16" text-anchor="end" fill="#0f172a">Markov sobre S²</text>
+<text x="733" y="221" font-size="16" fill="#0f172a">0,7014</text>
+<rect x="300" y="270" width="80" height="50" fill="#d97706"/>
+<text x="290" y="301" font-size="16" text-anchor="end" fill="#0f172a">Markov sobre e^(tS)</text>
+<text x="392" y="301" font-size="16" fill="#0f172a">0,1335</text>
+<rect x="300" y="350" width="17" height="50" fill="#16a34a"/>
+<text x="290" y="381" font-size="16" text-anchor="end" fill="#0f172a">Valor exacto</text>
+<text x="329" y="381" font-size="16" fill="#0f172a">0,0284</text>
+<text x="500" y="500" font-size="16" text-anchor="middle" fill="#0f172a">Todas son cotas correctas; ninguna es una estimación de la probabilidad.</text>
+</svg>

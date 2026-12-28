@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>La distancia a la normal multiplicada por raíz de n se estabiliza</title>
+<desc>Líneas con raíz de n por la distancia de Kolmogorov para n igual a 10, 40, 160 y 640. Binomial con p igual a 0,1: de 0,747 a 0,841. Binomial con p igual a 0,5: de 0,389 a 0,399. Suma de exponenciales: 0,133 constante. Las tres series se estabilizan, lo que indica un error del orden de uno entre raíz de n.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Error de la aproximación normal: orden 1/√n</text>
+<line x1="120" y1="470" x2="900" y2="470" stroke="#334155" stroke-width="2"/>
+<line x1="120" y1="100" x2="120" y2="470" stroke="#334155" stroke-width="2"/>
+<line x1="115" y1="470" x2="125" y2="470" stroke="#334155" stroke-width="2"/>
+<text x="108" y="476" font-size="14" text-anchor="end" fill="#0f172a">0</text>
+<line x1="115" y1="270" x2="125" y2="270" stroke="#334155" stroke-width="2"/>
+<text x="108" y="276" font-size="14" text-anchor="end" fill="#0f172a">0,5</text>
+<line x1="115" y1="150" x2="125" y2="150" stroke="#334155" stroke-width="2"/>
+<text x="108" y="156" font-size="14" text-anchor="end" fill="#0f172a">0,8</text>
+<text x="60" y="400" font-size="14" fill="#475569" transform="rotate(-90 60 400)">raíz(n) × distancia</text>
+<text x="200" y="500" font-size="16" text-anchor="middle" fill="#0f172a">n = 10</text>
+<text x="400" y="500" font-size="16" text-anchor="middle" fill="#0f172a">n = 40</text>
+<text x="600" y="500" font-size="16" text-anchor="middle" fill="#0f172a">n = 160</text>
+<text x="800" y="500" font-size="16" text-anchor="middle" fill="#0f172a">n = 640</text>
+<polyline points="200,171 400,144 600,136 800,134" fill="none" stroke="#f97316" stroke-width="4"/>
+<circle cx="200" cy="171" r="6" fill="#f97316"/><circle cx="400" cy="144" r="6" fill="#f97316"/><circle cx="600" cy="136" r="6" fill="#f97316"/><circle cx="800" cy="134" r="6" fill="#f97316"/>
+<text x="200" y="158" font-size="15" text-anchor="middle" fill="#0f172a">0,747</text>
+<text x="800" y="120" font-size="15" text-anchor="middle" fill="#0f172a">0,841</text>
+<polyline points="200,314 400,311 600,311 800,310" fill="none" stroke="#38bdf8" stroke-width="4"/>
+<circle cx="200" cy="314" r="6" fill="#38bdf8"/><circle cx="400" cy="311" r="6" fill="#38bdf8"/><circle cx="600" cy="311" r="6" fill="#38bdf8"/><circle cx="800" cy="310" r="6" fill="#38bdf8"/>
+<text x="200" y="340" font-size="15" text-anchor="middle" fill="#0f172a">0,389</text>
+<text x="800" y="296" font-size="15" text-anchor="middle" fill="#0f172a">0,399</text>
+<polyline points="200,417 400,417 600,417 800,417" fill="none" stroke="#22c55e" stroke-width="4"/>
+<circle cx="200" cy="417" r="6" fill="#22c55e"/><circle cx="400" cy="417" r="6" fill="#22c55e"/><circle cx="600" cy="417" r="6" fill="#22c55e"/><circle cx="800" cy="417" r="6" fill="#22c55e"/>
+<text x="500" y="443" font-size="15" text-anchor="middle" fill="#0f172a">0,133 en los cuatro valores de n</text>
+<rect x="560" y="205" width="18" height="18" fill="#f97316"/>
+<text x="586" y="220" font-size="16" fill="#0f172a">binomial, p = 0,1</text>
+<rect x="560" y="233" width="18" height="18" fill="#38bdf8"/>
+<text x="586" y="248" font-size="16" fill="#0f172a">binomial, p = 0,5</text>
+<rect x="560" y="177" width="18" height="18" fill="#22c55e"/>
+<text x="586" y="192" font-size="16" fill="#0f172a">suma de exponenciales</text>
+<text x="500" y="540" font-size="16" text-anchor="middle" fill="#475569">Si la curva fuera plana en cada serie, el error es exactamente de orden 1/√n.</text>
+</svg>

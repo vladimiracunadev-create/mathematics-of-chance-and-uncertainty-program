@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cuando Hoeffding no ve la varianza</title>
+<desc>Dos paneles. Arriba, barras horizontales para la probabilidad de que la suma de 50 dados supere su esperanza en 25 o más: exacta 0,0211, normal 0,0192, Cantelli 0,1892 y Hoeffding 0,3679. Abajo, un caso de moneda con probabilidad 0,01 y 1000 lanzamientos, donde la probabilidad exacta de desviarse 0,02 hacia arriba es 2,06 por 10 a la menos 7 y la cota de Hoeffding vale 0,4493.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Hoeffding solo mira el rango, no la varianza</text>
+<text x="500" y="70" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Panel 1: 50 dados, P(suma − 175 ≥ 25)</text>
+<line x1="300" y1="90" x2="300" y2="300" stroke="#334155" stroke-width="2"/>
+<line x1="300" y1="300" x2="900" y2="300" stroke="#334155" stroke-width="2"/>
+<text x="300" y="324" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<text x="450" y="324" font-size="16" text-anchor="middle" fill="#0f172a">0,1</text>
+<text x="600" y="324" font-size="16" text-anchor="middle" fill="#0f172a">0,2</text>
+<text x="750" y="324" font-size="16" text-anchor="middle" fill="#0f172a">0,3</text>
+<text x="900" y="324" font-size="16" text-anchor="middle" fill="#0f172a">0,4</text>
+<rect x="300" y="95" width="32" height="38" fill="#16a34a"/>
+<text x="290" y="120" font-size="16" text-anchor="end" fill="#0f172a">Exacta</text>
+<text x="344" y="120" font-size="16" fill="#0f172a">0,0211</text>
+<rect x="300" y="143" width="29" height="38" fill="#2563eb"/>
+<text x="290" y="168" font-size="16" text-anchor="end" fill="#0f172a">Normal</text>
+<text x="341" y="168" font-size="16" fill="#0f172a">0,0192</text>
+<rect x="300" y="191" width="284" height="38" fill="#ea580c"/>
+<text x="290" y="216" font-size="16" text-anchor="end" fill="#0f172a">Cantelli</text>
+<text x="596" y="216" font-size="16" fill="#0f172a">0,1892</text>
+<rect x="300" y="239" width="552" height="38" fill="#dc2626"/>
+<text x="290" y="264" font-size="16" text-anchor="end" fill="#0f172a">Hoeffding</text>
+<text x="864" y="264" font-size="16" fill="#0f172a">0,3679</text>
+<rect x="40" y="350" width="920" height="170" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="382" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Panel 2: moneda con p = 0,01, 1000 lanzamientos, P(promedio − p ≥ 0,02)</text>
+<text x="500" y="420" font-size="16" text-anchor="middle" fill="#0f172a">Probabilidad exacta: 2,06 × 10^-7. Cota de Hoeffding: 0,4493.</text>
+<text x="500" y="450" font-size="16" text-anchor="middle" fill="#0f172a">La variable de Bernoulli con p = 0,01 tiene varianza 0,0099, unas 25 veces menor que el máximo 1/4,</text>
+<text x="500" y="476" font-size="16" text-anchor="middle" fill="#0f172a">pero Hoeffding solo usa que el valor está entre 0 y 1, así que no se beneficia de esa varianza pequeña.</text>
+<text x="500" y="504" font-size="16" text-anchor="middle" fill="#0f172a">Existen cotas, como la de Bernstein, que sí usan la varianza.</text>
+</svg>

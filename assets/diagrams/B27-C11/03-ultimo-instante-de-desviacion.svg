@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Último instante en que el promedio de un dado se aleja más de 0,1 de 3,5</title>
+<desc>Tres barras horizontales para 200 trayectorias de 5000 tiradas de un dado. La mediana del último n con desviación mayor que 0,1 es 357, el percentil 95 es 1568 y el máximo es 3056. Todas las trayectorias dejan de salirse, pero cada una en un instante distinto.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cada trayectoria se queda, pero a su ritmo</text>
+<text x="500" y="75" font-size="16" text-anchor="middle" fill="#475569">Último n con |promedio − 3,5| &gt; 0,1 en 200 trayectorias de 5000 tiradas</text>
+<line x1="230" y1="130" x2="230" y2="440" stroke="#334155" stroke-width="2"/>
+<line x1="230" y1="440" x2="880" y2="440" stroke="#334155" stroke-width="2"/>
+<text x="220" y="196" font-size="16" text-anchor="end" fill="#0f172a">mediana</text>
+<rect x="230" y="170" width="70" height="40" fill="#38bdf8"/>
+<text x="312" y="197" font-size="16" fill="#0f172a">357</text>
+<text x="220" y="286" font-size="16" text-anchor="end" fill="#0f172a">percentil 95</text>
+<rect x="230" y="260" width="308" height="40" fill="#22c55e"/>
+<text x="550" y="287" font-size="16" fill="#0f172a">1568</text>
+<text x="220" y="376" font-size="16" text-anchor="end" fill="#0f172a">máximo</text>
+<rect x="230" y="350" width="600" height="40" fill="#f97316"/>
+<text x="842" y="377" font-size="16" fill="#0f172a">3056</text>
+<text x="230" y="465" font-size="14" text-anchor="middle" fill="#0f172a">0</text>
+<text x="530" y="465" font-size="14" text-anchor="middle" fill="#0f172a">1500</text>
+<text x="830" y="465" font-size="14" text-anchor="middle" fill="#0f172a">3000</text>
+<text x="500" y="510" font-size="16" text-anchor="middle" fill="#475569">Casi seguro: ninguna trayectoria sigue saliéndose para siempre,</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#475569">pero el instante en que deja de hacerlo es aleatorio y no está acotado de antemano.</text>
+</svg>

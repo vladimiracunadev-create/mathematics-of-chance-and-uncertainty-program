@@ -3,9 +3,9 @@
 
 # 📘 Bloque 29 — Medida y ergodicidad
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 649 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 675 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-649-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-675-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -116,16 +116,16 @@ En el panel izquierdo, el arco rojo es el evento que nos interesa: que el punto 
 <!-- clases:inicio -->
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
-| [B29-C01 — Sigma-álgebras](B29-C01.md) | 📝 ficha (por desarrollar) | B03, B06, B18, B27 |
-| [B29-C02 — Medidas](B29-C02.md) | 📝 ficha (por desarrollar) | B03, B06, B18, B27 |
-| [B29-C03 — Medida de probabilidad](B29-C03.md) | 📝 ficha (por desarrollar) | B03, B06, B18, B27 |
+| [B29-C01 — Sigma-álgebras](B29-C01.md) | ✅ desarrollada | B03, B06, B18, B27 |
+| [B29-C02 — Medidas](B29-C02.md) | ✅ desarrollada | B03, B06, B18, B27 |
+| [B29-C03 — Medida de probabilidad](B29-C03.md) | ✅ desarrollada | B03, B06, B18, B27 |
 | [B29-C04 — Integración](B29-C04.md) | 📝 ficha (por desarrollar) | B03, B06, B18, B27 |
 | [B29-C05 — Esperanza condicional](B29-C05.md) | 📝 ficha (por desarrollar) | B03, B06, B18, B27 |
 | [B29-C06 — Convergencia dominada](B29-C06.md) | 📝 ficha (por desarrollar) | B03, B06, B18, B27 |
 | [B29-C07 — Medida invariante](B29-C07.md) | 📝 ficha (por desarrollar) | B03, B06, B18, B27 |
-| [B29-C08 — Ergodicidad](B29-C08.md) | 📝 ficha (por desarrollar) | B03, B06, B18, B27 |
-| [B29-C09 — Teorema de Birkhoff](B29-C09.md) | 📝 ficha (por desarrollar) | B03, B06, B18, B27 |
-| [B29-C10 — No ergodicidad](B29-C10.md) | 📝 ficha (por desarrollar) | B03, B06, B18, B27 |
+| [B29-C08 — Ergodicidad](B29-C08.md) | ✅ desarrollada | B03, B06, B18, B27 |
+| [B29-C09 — Teorema de Birkhoff](B29-C09.md) | ✅ desarrollada | B03, B06, B18, B27 |
+| [B29-C10 — No ergodicidad](B29-C10.md) | ✅ desarrollada | B03, B06, B18, B27 |
 | [B29-C11 — Álgebras y sigma-álgebras generadas](B29-C11.md) | 📝 ficha (por desarrollar) | B03, B06, B18, B27 |
 | [B29-C12 — Conjuntos medibles de Borel](B29-C12.md) | 📝 ficha (por desarrollar) | B03, B06, B18, B27 |
 | [B29-C13 — Medidas exteriores](B29-C13.md) | 📝 ficha (por desarrollar) | B03, B06, B18, B27 |

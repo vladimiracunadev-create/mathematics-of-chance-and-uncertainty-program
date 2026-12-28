@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Error máximo de la aproximación normal según n, con y sin corrección</title>
+<desc>Gráfica logarítmica del error máximo entre la distribución binomial y la normal para n igual a 10, 40, 160 y 640. Con p igual a 0,5 sin corrección baja de 0,123 a 0,0158; con corrección baja de 0,0027 a 0,0000425. Con p igual a 0,1 sin corrección baja de 0,236 a 0,0332; con corrección baja de 0,0496 a 0,0070.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cuánto se equivoca la normal al aproximar una binomial</text>
+<line x1="100" y1="460" x2="700" y2="460" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="460" x2="100" y2="110" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="390" x2="700" y2="390" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="100" y1="320" x2="700" y2="320" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="100" y1="250" x2="700" y2="250" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="100" y1="180" x2="700" y2="180" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="100" y1="110" x2="700" y2="110" stroke="#cbd5e1" stroke-width="1"/>
+<text x="92" y="466" font-size="16" text-anchor="end" fill="#0f172a">0,00001</text>
+<text x="92" y="396" font-size="16" text-anchor="end" fill="#0f172a">0,0001</text>
+<text x="92" y="326" font-size="16" text-anchor="end" fill="#0f172a">0,001</text>
+<text x="92" y="256" font-size="16" text-anchor="end" fill="#0f172a">0,01</text>
+<text x="92" y="186" font-size="16" text-anchor="end" fill="#0f172a">0,1</text>
+<text x="92" y="116" font-size="16" text-anchor="end" fill="#0f172a">1</text>
+<text x="100" y="488" font-size="16" text-anchor="middle" fill="#0f172a">10</text>
+<text x="300" y="488" font-size="16" text-anchor="middle" fill="#0f172a">40</text>
+<text x="500" y="488" font-size="16" text-anchor="middle" fill="#0f172a">160</text>
+<text x="700" y="488" font-size="16" text-anchor="middle" fill="#0f172a">640</text>
+<text x="400" y="520" font-size="16" text-anchor="middle" fill="#475569">número de ensayos n (escala logarítmica)</text>
+<polyline points="100,174 300,194 500,215 700,236" fill="none" stroke="#dc2626" stroke-width="4"/>
+<polyline points="100,290 300,332 500,374 700,416" fill="none" stroke="#16a34a" stroke-width="4"/>
+<polyline points="100,154 300,172 500,193 700,214" fill="none" stroke="#d97706" stroke-width="4" stroke-dasharray="10 6"/>
+<polyline points="100,201 300,220 500,240 700,261" fill="none" stroke="#1d4ed8" stroke-width="4" stroke-dasharray="10 6"/>
+<circle cx="100" cy="174" r="6" fill="#dc2626"/>
+<circle cx="300" cy="194" r="6" fill="#dc2626"/>
+<circle cx="500" cy="215" r="6" fill="#dc2626"/>
+<circle cx="700" cy="236" r="6" fill="#dc2626"/>
+<circle cx="100" cy="290" r="6" fill="#16a34a"/>
+<circle cx="300" cy="332" r="6" fill="#16a34a"/>
+<circle cx="500" cy="374" r="6" fill="#16a34a"/>
+<circle cx="700" cy="416" r="6" fill="#16a34a"/>
+<circle cx="100" cy="154" r="6" fill="#d97706"/>
+<circle cx="300" cy="172" r="6" fill="#d97706"/>
+<circle cx="500" cy="193" r="6" fill="#d97706"/>
+<circle cx="700" cy="214" r="6" fill="#d97706"/>
+<circle cx="100" cy="201" r="6" fill="#1d4ed8"/>
+<circle cx="300" cy="220" r="6" fill="#1d4ed8"/>
+<circle cx="500" cy="240" r="6" fill="#1d4ed8"/>
+<circle cx="700" cy="261" r="6" fill="#1d4ed8"/>
+<rect x="730" y="130" width="250" height="260" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<line x1="745" y1="165" x2="785" y2="165" stroke="#dc2626" stroke-width="4"/>
+<text x="795" y="171" font-size="16" fill="#0f172a">p = 0,5 sin corrección</text>
+<line x1="745" y1="205" x2="785" y2="205" stroke="#16a34a" stroke-width="4"/>
+<text x="795" y="211" font-size="16" fill="#0f172a">p = 0,5 con corrección</text>
+<line x1="745" y1="245" x2="785" y2="245" stroke="#d97706" stroke-width="4" stroke-dasharray="10 6"/>
+<text x="795" y="251" font-size="16" fill="#0f172a">p = 0,1 sin corrección</text>
+<line x1="745" y1="285" x2="785" y2="285" stroke="#1d4ed8" stroke-width="4" stroke-dasharray="10 6"/>
+<text x="795" y="291" font-size="16" fill="#0f172a">p = 0,1 con corrección</text>
+<text x="855" y="330" font-size="16" text-anchor="middle" fill="#475569">Con p = 0,5 la corrección</text>
+<text x="855" y="352" font-size="16" text-anchor="middle" fill="#475569">baja el error como 1/n;</text>
+<text x="855" y="374" font-size="16" text-anchor="middle" fill="#475569">con p = 0,1, como 1/raíz n.</text>
+</svg>

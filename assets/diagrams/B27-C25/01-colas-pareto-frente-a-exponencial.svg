@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cola pesada de Pareto frente a cola ligera exponencial</title>
+<desc>Gráfico con ambos ejes en escala logarítmica de la probabilidad de superar x. La Pareto de índice 1,5 es una recta de pendiente menos 1,5: llega a 0,001 en x igual a 100 y a 0,0000316 en x igual a 1000. La exponencial de media 3 cae mucho más rápido: es 0,0357 en x igual a 10 y menor que 1e-14 en x igual a 100.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Una cola pesada decae como potencia, no como exponencial</text>
+<line x1="120" y1="110" x2="120" y2="450" stroke="#334155" stroke-width="2"/>
+<line x1="120" y1="450" x2="870" y2="450" stroke="#334155" stroke-width="2"/>
+<line x1="120" y1="110" x2="870" y2="110" stroke="#e2e8f0" stroke-width="1"/>
+<text x="112" y="115" font-size="16" text-anchor="end" fill="#0f172a">1e0</text>
+<line x1="120" y1="195" x2="870" y2="195" stroke="#e2e8f0" stroke-width="1"/>
+<text x="112" y="200" font-size="16" text-anchor="end" fill="#0f172a">1e-2</text>
+<line x1="120" y1="280" x2="870" y2="280" stroke="#e2e8f0" stroke-width="1"/>
+<text x="112" y="285" font-size="16" text-anchor="end" fill="#0f172a">1e-4</text>
+<line x1="120" y1="365" x2="870" y2="365" stroke="#e2e8f0" stroke-width="1"/>
+<text x="112" y="370" font-size="16" text-anchor="end" fill="#0f172a">1e-6</text>
+<line x1="120" y1="450" x2="870" y2="450" stroke="#e2e8f0" stroke-width="1"/>
+<text x="112" y="455" font-size="16" text-anchor="end" fill="#0f172a">1e-8</text>
+<text x="120" y="476" font-size="16" text-anchor="middle" fill="#0f172a">1</text>
+<text x="370" y="476" font-size="16" text-anchor="middle" fill="#0f172a">10</text>
+<text x="620" y="476" font-size="16" text-anchor="middle" fill="#0f172a">100</text>
+<text x="870" y="476" font-size="16" text-anchor="middle" fill="#0f172a">1000</text>
+<line x1="120" y1="110" x2="870" y2="301" stroke="#ea580c" stroke-width="4"/>
+<polyline points="120,116 195,122 295,141 370,172 445,233 521,356 555,448" fill="none" stroke="#2563eb" stroke-width="4"/>
+<circle cx="620" cy="238" r="6" fill="#ea580c"/>
+<text x="600" y="150" font-size="18" fill="#ea580c" font-weight="bold">Pareto, índice 1,5</text>
+<text x="600" y="174" font-size="16" fill="#0f172a">P(X &gt; 100) = 0,001</text>
+<text x="600" y="196" font-size="16" fill="#0f172a">P(X &gt; 1000) = 0,0000316</text>
+<text x="140" y="330" font-size="18" fill="#2563eb" font-weight="bold">Exponencial, media 3</text>
+<text x="140" y="354" font-size="16" fill="#0f172a">P(X &gt; 10) = 0,0357</text>
+<text x="140" y="376" font-size="16" fill="#0f172a">P(X &gt; 100) menor que 1e-14</text>
+<text x="500" y="505" font-size="16" text-anchor="middle" fill="#0f172a">x (escala logarítmica)</text>
+<text x="500" y="540" font-size="16" text-anchor="middle" fill="#475569">Eje vertical: probabilidad de superar x, en escala logarítmica. La exponencial sale del gráfico cerca de x = 55.</text>
+</svg>

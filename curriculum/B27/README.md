@@ -3,9 +3,9 @@
 
 # 📘 Bloque 27 — Teoremas límite
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 649 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 675 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-649-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-675-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -141,8 +141,8 @@ La lección de esta figura es doble. Primero, una cota que dice «a lo sumo 0,83
 | [B27-C22 — Teorema de mapeo continuo](B27-C22.md) | ✅ desarrollada | B18 |
 | [B27-C23 — Convergencia de estimadores](B27-C23.md) | ✅ desarrollada | B18 |
 | [B27-C24 — Concentración para variables acotadas](B27-C24.md) | ✅ desarrollada | B18 |
-| [B27-C25 — Contraejemplos con varianza infinita](B27-C25.md) | 📝 ficha (por desarrollar) | B18 |
-| [B27-C26 — Tasas de convergencia y Berry-Esseen](B27-C26.md) | 📝 ficha (por desarrollar) | B18 |
+| [B27-C25 — Contraejemplos con varianza infinita](B27-C25.md) | ✅ desarrollada | B18 |
+| [B27-C26 — Tasas de convergencia y Berry-Esseen](B27-C26.md) | ✅ desarrollada | B18 |
 <!-- clases:fin -->
 
 ## Clase por clase

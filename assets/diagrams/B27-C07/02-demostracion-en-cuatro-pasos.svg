@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Demostración de la desigualdad de Hoeffding en cuatro pasos</title>
+<desc>Cuatro cajas encadenadas por flechas. Primera, Markov sobre la exponencial de s por la suma centrada. Segunda, independencia: la esperanza del producto es el producto de las esperanzas. Tercera, lema de Hoeffding: cada factor es como mucho exp de s al cuadrado por el rango al cuadrado entre ocho. Cuarta, optimizar s y obtener exp de menos dos t al cuadrado entre la suma de los rangos al cuadrado.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La demostración de Hoeffding en cuatro pasos</text>
+<rect x="30" y="80" width="450" height="190" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="255" y="112" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">1. Markov sobre exp(s·(S − E[S]))</text>
+<text x="255" y="148" font-size="16" text-anchor="middle" fill="#0f172a">Para s &gt; 0 el suceso S − E[S] ≥ t es</text>
+<text x="255" y="174" font-size="16" text-anchor="middle" fill="#0f172a">el mismo que exp(s(S − E[S])) ≥ exp(st).</text>
+<text x="255" y="210" font-size="16" text-anchor="middle" fill="#0f172a">P ≤ e^(−st) · E[ exp(s(S − E[S])) ]</text>
+<text x="255" y="246" font-size="16" text-anchor="middle" fill="#0f172a">(es el método de Chernoff)</text>
+<rect x="520" y="80" width="450" height="190" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="745" y="112" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">2. Independencia</text>
+<text x="745" y="148" font-size="16" text-anchor="middle" fill="#0f172a">La exponencial de una suma es un producto</text>
+<text x="745" y="174" font-size="16" text-anchor="middle" fill="#0f172a">y la esperanza del producto de variables</text>
+<text x="745" y="200" font-size="16" text-anchor="middle" fill="#0f172a">independientes es el producto de esperanzas:</text>
+<text x="745" y="236" font-size="16" text-anchor="middle" fill="#0f172a">E[ … ] = producto de E[ exp(s(X_i − E[X_i])) ]</text>
+<rect x="30" y="320" width="450" height="190" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="255" y="352" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">3. Lema de Hoeffding</text>
+<text x="255" y="388" font-size="16" text-anchor="middle" fill="#0f172a">Si X_i está en [a_i, b_i] y c_i = b_i − a_i:</text>
+<text x="255" y="424" font-size="16" text-anchor="middle" fill="#0f172a">E[ exp(s(X_i − E[X_i])) ] ≤ exp(s² c_i² / 8)</text>
+<text x="255" y="460" font-size="16" text-anchor="middle" fill="#0f172a">Solo usa que la variable está acotada</text>
+<text x="255" y="486" font-size="16" text-anchor="middle" fill="#0f172a">y que su esperanza es la que es.</text>
+<rect x="520" y="320" width="450" height="190" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="745" y="352" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">4. Optimizar s</text>
+<text x="745" y="388" font-size="16" text-anchor="middle" fill="#0f172a">P ≤ exp(−s t + s² Σ c_i² / 8)</text>
+<text x="745" y="418" font-size="16" text-anchor="middle" fill="#0f172a">El mínimo está en s = 4t / Σ c_i²</text>
+<text x="745" y="454" font-size="16" text-anchor="middle" fill="#0f172a">P(S − E[S] ≥ t) ≤ exp(−2 t² / Σ c_i²)</text>
+<text x="745" y="488" font-size="16" text-anchor="middle" fill="#0f172a">Para el promedio: exp(−2 n ε² / c²)</text>
+<line x1="480" y1="175" x2="518" y2="175" stroke="#334155" stroke-width="3" marker-end="url(#m)"/>
+<line x1="745" y1="272" x2="745" y2="298" stroke="#334155" stroke-width="3"/>
+<line x1="745" y1="298" x2="255" y2="298" stroke="#334155" stroke-width="3"/>
+<line x1="255" y1="298" x2="255" y2="318" stroke="#334155" stroke-width="3" marker-end="url(#m)"/>
+<line x1="480" y1="415" x2="518" y2="415" stroke="#334155" stroke-width="3" marker-end="url(#m)"/>
+</svg>

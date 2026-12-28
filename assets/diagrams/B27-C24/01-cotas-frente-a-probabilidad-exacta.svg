@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cotas de concentración frente a la probabilidad exacta</title>
+<desc>Dos paneles de barras. Con p igual a 0,5, n igual a 100 y desviación 0,1, la probabilidad exacta es 0,0284, Hoeffding da 0,1353, Bernstein 0,1534 y Chebyshev 0,25. Con p igual a 0,01, n igual a 1000 y desviación 0,01, la exacta es 0,0033, Hoeffding da 0,8187, que no informa, Bernstein 0,0226 y Chebyshev 0,099.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Todas las cotas son ciertas; no todas son útiles</text>
+<text x="40" y="85" font-size="20" fill="#0f172a" font-weight="bold">Moneda justa: p = 0,5, n = 100, desviación 0,1</text>
+<rect x="170" y="105" width="16" height="30" fill="#16a34a" stroke="#334155" stroke-width="1"/>
+<text x="160" y="126" font-size="16" text-anchor="end" fill="#0f172a">exacta</text>
+<text x="194" y="126" font-size="16" fill="#0f172a">0,0284</text>
+<rect x="170" y="145" width="76" height="30" fill="#2563eb" stroke="#334155" stroke-width="1"/>
+<text x="160" y="166" font-size="16" text-anchor="end" fill="#0f172a">Hoeffding</text>
+<text x="254" y="166" font-size="16" fill="#0f172a">0,1353</text>
+<rect x="170" y="185" width="86" height="30" fill="#7c3aed" stroke="#334155" stroke-width="1"/>
+<text x="160" y="206" font-size="16" text-anchor="end" fill="#0f172a">Bernstein</text>
+<text x="264" y="206" font-size="16" fill="#0f172a">0,1534</text>
+<rect x="170" y="225" width="140" height="30" fill="#ea580c" stroke="#334155" stroke-width="1"/>
+<text x="160" y="246" font-size="16" text-anchor="end" fill="#0f172a">Chebyshev</text>
+<text x="318" y="246" font-size="16" fill="#0f172a">0,25</text>
+<text x="40" y="300" font-size="20" fill="#0f172a" font-weight="bold">Suceso raro: p = 0,01, n = 1000, desviación 0,01</text>
+<rect x="170" y="320" width="2" height="30" fill="#16a34a" stroke="#334155" stroke-width="1"/>
+<text x="160" y="341" font-size="16" text-anchor="end" fill="#0f172a">exacta</text>
+<text x="180" y="341" font-size="16" fill="#0f172a">0,0033</text>
+<rect x="170" y="360" width="458" height="30" fill="#2563eb" stroke="#334155" stroke-width="1"/>
+<text x="160" y="381" font-size="16" text-anchor="end" fill="#0f172a">Hoeffding</text>
+<text x="636" y="381" font-size="16" fill="#0f172a">0,8187 (no informa)</text>
+<rect x="170" y="400" width="13" height="30" fill="#7c3aed" stroke="#334155" stroke-width="1"/>
+<text x="160" y="421" font-size="16" text-anchor="end" fill="#0f172a">Bernstein</text>
+<text x="191" y="421" font-size="16" fill="#0f172a">0,0226</text>
+<rect x="170" y="440" width="55" height="30" fill="#ea580c" stroke="#334155" stroke-width="1"/>
+<text x="160" y="461" font-size="16" text-anchor="end" fill="#0f172a">Chebyshev</text>
+<text x="233" y="461" font-size="16" fill="#0f172a">0,099</text>
+<text x="500" y="525" font-size="16" text-anchor="middle" fill="#475569">Barra proporcional a la probabilidad (1 = 560 píxeles). Cola superior de la media; exacta con la binomial.</text>
+</svg>

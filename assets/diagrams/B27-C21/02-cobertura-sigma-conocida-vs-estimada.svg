@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cobertura con la desviación conocida y con la estimada</title>
+<desc>Gráfico de líneas con cuatro tamaños de muestra, 10, 30, 100 y 400, para datos exponenciales. La cobertura con sigma conocida queda cerca de 0,95 en todos los casos; con sigma sustituida por la desviación muestral parte de 0,872 con n igual a 10 y sube a 0,946 con n igual a 400.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Sustituir sigma por s cuesta cobertura, pero el costo se agota</text>
+<line x1="120" y1="460" x2="920" y2="460" stroke="#334155" stroke-width="2"/>
+<line x1="120" y1="120" x2="120" y2="460" stroke="#334155" stroke-width="2"/>
+<line x1="120" y1="151" x2="920" y2="151" stroke="#94a3b8" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="112" y="157" font-size="16" text-anchor="end" fill="#0f172a">0,95</text>
+<text x="112" y="126" font-size="16" text-anchor="end" fill="#0f172a">0,96</text>
+<text x="112" y="466" font-size="16" text-anchor="end" fill="#0f172a">0,85</text>
+<text x="112" y="296" font-size="16" text-anchor="end" fill="#0f172a">0,905</text>
+<polyline points="200,130 400,143 600,149 800,155" fill="none" stroke="#2563eb" stroke-width="3"/>
+<polyline points="200,391 400,259 600,178 800,163" fill="none" stroke="#ea580c" stroke-width="3"/>
+<circle cx="200" cy="130" r="6" fill="#2563eb"/>
+<circle cx="400" cy="143" r="6" fill="#2563eb"/>
+<circle cx="600" cy="149" r="6" fill="#2563eb"/>
+<circle cx="800" cy="155" r="6" fill="#2563eb"/>
+<circle cx="200" cy="391" r="6" fill="#ea580c"/>
+<circle cx="400" cy="259" r="6" fill="#ea580c"/>
+<circle cx="600" cy="178" r="6" fill="#ea580c"/>
+<circle cx="800" cy="163" r="6" fill="#ea580c"/>
+<text x="228" y="398" font-size="16" fill="#0f172a">0,872</text>
+<text x="428" y="266" font-size="16" fill="#0f172a">0,915</text>
+<text x="628" y="196" font-size="16" fill="#0f172a">0,941</text>
+<text x="828" y="190" font-size="16" fill="#0f172a">0,946</text>
+<text x="200" y="486" font-size="16" text-anchor="middle" fill="#0f172a">n = 10</text>
+<text x="400" y="486" font-size="16" text-anchor="middle" fill="#0f172a">n = 30</text>
+<text x="600" y="486" font-size="16" text-anchor="middle" fill="#0f172a">n = 100</text>
+<text x="800" y="486" font-size="16" text-anchor="middle" fill="#0f172a">n = 400</text>
+<line x1="560" y1="300" x2="600" y2="300" stroke="#2563eb" stroke-width="3"/>
+<text x="610" y="306" font-size="16" fill="#0f172a">sigma conocida</text>
+<line x1="560" y1="335" x2="600" y2="335" stroke="#ea580c" stroke-width="3"/>
+<text x="610" y="341" font-size="16" fill="#0f172a">s en lugar de sigma</text>
+<text x="500" y="525" font-size="16" text-anchor="middle" fill="#475569">Datos exponenciales de media 1; 20 000 repeticiones por tamaño; la línea discontinua marca 0,95.</text>
+</svg>

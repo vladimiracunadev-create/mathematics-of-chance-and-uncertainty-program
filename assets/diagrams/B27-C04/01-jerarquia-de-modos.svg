@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Jerarquía de los cuatro modos de convergencia</title>
+<desc>Diagrama con cuatro cajas. Arriba a la izquierda, convergencia casi segura, y arriba a la derecha, convergencia en L p. Ambas tienen una flecha hacia la caja central inferior, convergencia en probabilidad, que a su vez tiene una flecha hacia convergencia en distribución. Etiquetas junto a las flechas indican el contraejemplo del sentido contrario.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<defs><marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Qué modo de convergencia implica a cuál</text>
+<rect x="60" y="70" width="320" height="100" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="220" y="108" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Casi segura</text>
+<text x="220" y="140" font-size="16" text-anchor="middle" fill="#0f172a">P(X_n → X) = 1</text>
+<rect x="620" y="70" width="320" height="100" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="780" y="108" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">En L^p (p ≥ 1)</text>
+<text x="780" y="140" font-size="16" text-anchor="middle" fill="#0f172a">E|X_n − X|^p → 0</text>
+<rect x="340" y="270" width="320" height="100" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="500" y="308" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">En probabilidad</text>
+<text x="500" y="340" font-size="16" text-anchor="middle" fill="#0f172a">P(|X_n − X| &gt; ε) → 0</text>
+<rect x="340" y="450" width="320" height="90" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="500" y="486" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">En distribución</text>
+<text x="500" y="518" font-size="16" text-anchor="middle" fill="#0f172a">F_n(x) → F(x) donde F es continua</text>
+<line x1="260" y1="172" x2="400" y2="266" stroke="#334155" stroke-width="3" marker-end="url(#k)"/>
+<line x1="740" y1="172" x2="600" y2="266" stroke="#334155" stroke-width="3" marker-end="url(#k)"/>
+<line x1="500" y1="372" x2="500" y2="446" stroke="#334155" stroke-width="3" marker-end="url(#k)"/>
+<text x="40" y="230" font-size="16" fill="#0f172a">No al revés: máquina</text>
+<text x="40" y="252" font-size="16" fill="#0f172a">de escribir (clase 2)</text>
+<text x="700" y="230" font-size="16" fill="#0f172a">No al revés: n por el indicador</text>
+<text x="700" y="252" font-size="16" fill="#0f172a">de [0, 1/n] (falla en L^1)</text>
+<text x="520" y="400" font-size="16" fill="#0f172a">No al revés: X_n = −X</text>
+<text x="520" y="424" font-size="16" fill="#0f172a">salvo si el límite es constante</text>
+</svg>

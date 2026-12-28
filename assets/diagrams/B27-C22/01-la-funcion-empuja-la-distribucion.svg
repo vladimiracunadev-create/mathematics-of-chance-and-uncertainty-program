@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>El mapeo continuo: la función empuja la distribución límite</title>
+<desc>Esquema en dos filas. Arriba, la sucesión X_n converge en distribución a una variable X con forma de campana. Una flecha vertical rotulada g, continua en casi todo punto del límite, lleva a la fila de abajo, donde g de X_n converge en distribución a g de X. Con g igual a x al cuadrado la campana se transforma en una curva decreciente que parte de un valor alto en cero.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Si X_n tiende a X y g es continua, g(X_n) tiende a g(X)</text>
+<rect x="60" y="70" width="400" height="190" rx="12" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+<text x="260" y="100" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">X_n converge en distribución a X</text>
+<line x1="90" y1="235" x2="430" y2="235" stroke="#334155" stroke-width="2"/>
+<path d="M100 233 C150 231 180 215 210 160 C230 125 245 118 260 118 C275 118 290 125 310 160 C340 215 370 231 420 233" fill="#bfdbfe" stroke="#2563eb" stroke-width="3"/>
+<text x="260" y="256" font-size="16" text-anchor="middle" fill="#0f172a">normal estándar</text>
+<rect x="540" y="70" width="400" height="190" rx="12" fill="#fef3c7" stroke="#334155" stroke-width="2"/>
+<text x="740" y="100" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Datos: Z_n, estandarizado</text>
+<text x="740" y="150" font-size="16" text-anchor="middle" fill="#0f172a">Ejemplo: Z_n es la binomial(n, 1/2)</text>
+<text x="740" y="178" font-size="16" text-anchor="middle" fill="#0f172a">menos su media y dividida entre</text>
+<text x="740" y="206" font-size="16" text-anchor="middle" fill="#0f172a">su desviación típica.</text>
+<line x1="260" y1="270" x2="260" y2="320" stroke="#334155" stroke-width="3"/>
+<polygon points="248,318 260,344 272,318" fill="#334155"/>
+<text x="285" y="305" font-size="20" fill="#0f172a" font-weight="bold">g(x) = x al cuadrado</text>
+<text x="285" y="330" font-size="16" fill="#475569">continua en todo punto</text>
+<rect x="60" y="350" width="400" height="190" rx="12" fill="#dcfce7" stroke="#334155" stroke-width="2"/>
+<text x="260" y="380" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">g(X_n) converge en dist. a g(X)</text>
+<line x1="90" y1="515" x2="430" y2="515" stroke="#334155" stroke-width="2"/>
+<path d="M100 410 C130 470 180 500 260 508 C340 512 390 513 420 514" fill="none" stroke="#16a34a" stroke-width="3"/>
+<text x="455" text-anchor="end" y="450" font-size="16" fill="#0f172a">ji cuadrada, 1 grado</text>
+<rect x="540" y="350" width="400" height="190" rx="12" fill="#fee2e2" stroke="#334155" stroke-width="2"/>
+<text x="740" y="380" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Lo que se comprueba</text>
+<text x="740" y="425" font-size="16" text-anchor="middle" fill="#0f172a">P(Z_n al cuadrado &gt; 3,841), n = 1600:</text>
+<text x="740" y="455" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">0,0482</text>
+<text x="740" y="485" font-size="16" text-anchor="middle" fill="#0f172a">frente al límite 0,05</text>
+<text x="740" y="515" font-size="16" text-anchor="middle" fill="#475569">(cálculo exacto con la binomial)</text>
+</svg>

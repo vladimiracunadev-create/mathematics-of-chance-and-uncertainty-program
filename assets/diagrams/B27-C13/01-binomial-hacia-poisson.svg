@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>La binomial con media 3 se acerca a la Poisson: distancia y cota</title>
+<desc>Barras horizontales con menos el logaritmo decimal de la distancia de variación total entre la binomial de parámetros n y 3 sobre n y la Poisson de media 3, y de la cota 9 sobre n. Para n igual a 10: distancia 0,0864 y cota 0,9. Para n igual a 30: 0,0262 y 0,3. Para n igual a 100: 0,0076 y 0,09. Para n igual a 1000: 0,00075 y 0,009. Una barra más larga significa un valor más pequeño.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Binomial(n, 3/n) → Poisson(3): cuánto falta</text>
+<text x="500" y="66" font-size="16" text-anchor="middle" fill="#475569">Longitud de la barra = ceros decimales del valor (más larga, más cerca)</text>
+<text x="40" y="125" font-size="18" fill="#0f172a" font-weight="bold">n = 10</text>
+<rect x="200" y="100" width="159" height="26" fill="#38bdf8"/>
+<text x="369" y="119" font-size="15" fill="#0f172a">distancia 0,0864</text>
+<rect x="200" y="130" width="8" height="26" fill="#94a3b8"/>
+<text x="218" y="149" font-size="15" fill="#0f172a">cota 0,9</text>
+<text x="40" y="225" font-size="18" fill="#0f172a" font-weight="bold">n = 30</text>
+<rect x="200" y="200" width="237" height="26" fill="#38bdf8"/>
+<text x="447" y="219" font-size="15" fill="#0f172a">distancia 0,0262</text>
+<rect x="200" y="230" width="78" height="26" fill="#94a3b8"/>
+<text x="288" y="249" font-size="15" fill="#0f172a">cota 0,3</text>
+<text x="40" y="325" font-size="18" fill="#0f172a" font-weight="bold">n = 100</text>
+<rect x="200" y="300" width="318" height="26" fill="#38bdf8"/>
+<text x="528" y="319" font-size="15" fill="#0f172a">distancia 0,0076</text>
+<rect x="200" y="330" width="158" height="26" fill="#94a3b8"/>
+<text x="368" y="349" font-size="15" fill="#0f172a">cota 0,09</text>
+<text x="40" y="425" font-size="18" fill="#0f172a" font-weight="bold">n = 1000</text>
+<rect x="200" y="400" width="468" height="26" fill="#38bdf8"/>
+<text x="678" y="419" font-size="15" fill="#0f172a">distancia 0,00075</text>
+<rect x="200" y="430" width="308" height="26" fill="#94a3b8"/>
+<text x="518" y="449" font-size="15" fill="#0f172a">cota 0,009</text>
+<rect x="640" y="85" width="18" height="18" fill="#38bdf8"/>
+<text x="666" y="100" font-size="15" fill="#0f172a">distancia exacta</text>
+<rect x="640" y="110" width="18" height="18" fill="#94a3b8"/>
+<text x="666" y="125" font-size="15" fill="#0f172a">cota de Le Cam, 9/n</text>
+<text x="500" y="510" font-size="16" text-anchor="middle" fill="#475569">La distancia real es unas doce veces menor que la cota y decrece como 1/n.</text>
+</svg>

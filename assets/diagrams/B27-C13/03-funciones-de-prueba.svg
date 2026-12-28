@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Convergencia en distribución vista con la función de distribución y con una función de prueba</title>
+<desc>Dos filas de puntos para la suma tipificada de n lanzamientos de moneda con n igual a 10, 100, 1000 y 10000. En la fila superior, la función de distribución en 1 vale 0,8281, 0,8644, 0,8365 y 0,8438, y el límite normal es 0,8413; los valores oscilan por la retícula. En la fila inferior, la esperanza del coseno vale 0,6014, 0,6060, 0,6065 y 0,6065, y el límite es 0,6065; converge sin oscilar.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Dos formas de medir la misma convergencia</text>
+<text x="40" y="115" font-size="18" fill="#0f172a" font-weight="bold">F_n(1) = P(Z_n ≤ 1)</text>
+<line x1="200" y1="190" x2="900" y2="190" stroke="#334155" stroke-width="2"/>
+<line x1="498" y1="140" x2="498" y2="240" stroke="#c2410c" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="498" y="132" font-size="15" text-anchor="middle" fill="#c2410c">límite 0,8413</text>
+<circle cx="313" cy="190" r="9" fill="#38bdf8"/>
+<text x="313" y="225" font-size="15" text-anchor="middle" fill="#0f172a">n=10</text>
+<text x="313" y="170" font-size="14" text-anchor="middle" fill="#0f172a">0,8281</text>
+<circle cx="822" cy="190" r="9" fill="#38bdf8"/>
+<text x="822" y="225" font-size="15" text-anchor="middle" fill="#0f172a">n=100</text>
+<text x="822" y="170" font-size="14" text-anchor="middle" fill="#0f172a">0,8644</text>
+<circle cx="431" cy="190" r="9" fill="#38bdf8"/>
+<text x="431" y="225" font-size="15" text-anchor="middle" fill="#0f172a">n=1000</text>
+<text x="431" y="170" font-size="14" text-anchor="middle" fill="#0f172a">0,8365</text>
+<circle cx="533" cy="190" r="9" fill="#38bdf8"/>
+<text x="548" y="225" font-size="15" text-anchor="middle" fill="#0f172a">n=10000</text>
+<text x="560" y="170" font-size="14" text-anchor="start" fill="#0f172a">0,8438</text>
+<text x="200" y="262" font-size="14" text-anchor="middle" fill="#475569">0,82</text>
+<text x="900" y="262" font-size="14" text-anchor="middle" fill="#475569">0,87</text>
+<text x="40" y="335" font-size="18" fill="#0f172a" font-weight="bold">E[cos Z_n]</text>
+<line x1="200" y1="410" x2="900" y2="410" stroke="#334155" stroke-width="2"/>
+<line x1="853" y1="360" x2="853" y2="460" stroke="#c2410c" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="853" y="352" font-size="15" text-anchor="middle" fill="#c2410c">límite 0,6065</text>
+<circle cx="340" cy="410" r="9" fill="#22c55e"/>
+<text x="340" y="445" font-size="15" text-anchor="middle" fill="#0f172a">n=10</text>
+<text x="340" y="390" font-size="14" text-anchor="middle" fill="#0f172a">0,6014</text>
+<circle cx="800" cy="410" r="9" fill="#22c55e"/>
+<text x="780" y="445" font-size="15" text-anchor="middle" fill="#0f172a">n=100</text>
+<text x="780" y="390" font-size="14" text-anchor="middle" fill="#0f172a">0,6060</text>
+<circle cx="850" cy="410" r="9" fill="#22c55e"/>
+<text x="900" y="445" font-size="15" text-anchor="middle" fill="#0f172a">n=1000 y 10000</text>
+<text x="905" y="390" font-size="14" text-anchor="middle" fill="#0f172a">0,6065</text>
+<text x="200" y="482" font-size="14" text-anchor="middle" fill="#475569">0,600</text>
+<text x="900" y="482" font-size="14" text-anchor="middle" fill="#475569">0,607</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#475569">La función de distribución oscila por los saltos de la binomial; una función suave converge sin oscilar.</text>
+</svg>

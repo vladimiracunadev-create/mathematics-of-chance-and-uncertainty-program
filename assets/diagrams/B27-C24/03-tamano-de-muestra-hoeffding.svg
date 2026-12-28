@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Tamaño de muestra de Hoeffding y probabilidad real de fallo</title>
+<desc>Tres casos de error epsilon y riesgo delta. Con epsilon 0,05 y delta 0,05 se piden 738 observaciones; con epsilon 0,05 y delta 0,01, 1060; con epsilon 0,02 y delta 0,05, 4612. Con una moneda justa, la probabilidad exacta de fallar es 0,0072, 0,0012 y 0,0064, siempre menor que el riesgo prometido.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cuántos datos pide Hoeffding y qué riesgo corre uno de verdad</text>
+<text x="40" y="122" font-size="18" fill="#0f172a" font-weight="bold">error 0,05, riesgo 0,05</text>
+<rect x="40" y="134" width="83" height="34" fill="#60a5fa" stroke="#334155" stroke-width="1"/>
+<text x="133" y="157" font-size="18" fill="#0f172a">n = 738</text>
+<text x="700" y="157" font-size="16" fill="#0f172a">fallo exacto (p = 0,5): 0,0072</text>
+<text x="700" y="122" font-size="16" fill="#475569">riesgo prometido: 0,05</text>
+<text x="40" y="252" font-size="18" fill="#0f172a" font-weight="bold">error 0,05, riesgo 0,01</text>
+<rect x="40" y="264" width="120" height="34" fill="#60a5fa" stroke="#334155" stroke-width="1"/>
+<text x="170" y="287" font-size="18" fill="#0f172a">n = 1060</text>
+<text x="700" y="287" font-size="16" fill="#0f172a">fallo exacto (p = 0,5): 0,0012</text>
+<text x="700" y="252" font-size="16" fill="#475569">riesgo prometido: 0,01</text>
+<text x="40" y="382" font-size="18" fill="#0f172a" font-weight="bold">error 0,02, riesgo 0,05</text>
+<rect x="40" y="394" width="520" height="34" fill="#60a5fa" stroke="#334155" stroke-width="1"/>
+<text x="570" y="417" font-size="18" fill="#0f172a">n = 4612</text>
+<text x="700" y="417" font-size="16" fill="#0f172a">fallo exacto (p = 0,5): 0,0064</text>
+<text x="700" y="382" font-size="16" fill="#475569">riesgo prometido: 0,05</text>
+<text x="500" y="525" font-size="16" text-anchor="middle" fill="#475569">n = ln(2 / riesgo) / (2 por error al cuadrado). Barra proporcional a n.</text>
+</svg>

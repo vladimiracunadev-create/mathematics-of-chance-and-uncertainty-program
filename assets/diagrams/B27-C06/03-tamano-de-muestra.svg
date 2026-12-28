@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Tamaños de muestra para margen 0,05 y riesgo 0,05 con una moneda justa</title>
+<desc>Tres barras horizontales. Chebyshev garantiza 2000 lanzamientos. La aproximación normal sugiere 385. El cálculo exacto con la binomial indica que a partir de 401 lanzamientos el riesgo ya es menor o igual que 0,05. La barra de Chebyshev es unas cinco veces más larga que las otras dos.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cuántos lanzamientos hacen falta según cada método</text>
+<text x="500" y="68" font-size="16" text-anchor="middle" fill="#0f172a">Margen 0,05 y riesgo 0,05 para estimar la probabilidad de cara de una moneda justa</text>
+<line x1="280" y1="100" x2="280" y2="400" stroke="#334155" stroke-width="2"/>
+<line x1="280" y1="400" x2="920" y2="400" stroke="#334155" stroke-width="2"/>
+<text x="280" y="426" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<text x="440" y="426" font-size="16" text-anchor="middle" fill="#0f172a">500</text>
+<text x="600" y="426" font-size="16" text-anchor="middle" fill="#0f172a">1000</text>
+<text x="760" y="426" font-size="16" text-anchor="middle" fill="#0f172a">1500</text>
+<text x="920" y="426" font-size="16" text-anchor="middle" fill="#0f172a">2000</text>
+<line x1="440" y1="100" x2="440" y2="400" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="600" y1="100" x2="600" y2="400" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="760" y1="100" x2="760" y2="400" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="920" y1="100" x2="920" y2="400" stroke="#cbd5e1" stroke-width="1"/>
+<rect x="280" y="120" width="640" height="60" fill="#dc2626"/>
+<text x="270" y="157" font-size="16" text-anchor="end" fill="#0f172a">Chebyshev (garantía)</text>
+<text x="860" y="157" font-size="18" text-anchor="end" fill="#ffffff" font-weight="bold">2000</text>
+<rect x="280" y="215" width="123" height="60" fill="#16a34a"/>
+<text x="270" y="252" font-size="16" text-anchor="end" fill="#0f172a">Aproximación normal</text>
+<text x="415" y="252" font-size="18" fill="#0f172a" font-weight="bold">385</text>
+<rect x="280" y="310" width="128" height="60" fill="#2563eb"/>
+<text x="270" y="347" font-size="16" text-anchor="end" fill="#0f172a">Cálculo exacto (binomial)</text>
+<text x="420" y="347" font-size="18" fill="#0f172a" font-weight="bold">401</text>
+<text x="500" y="470" font-size="16" text-anchor="middle" fill="#0f172a">Chebyshev vale para cualquier distribución con esa varianza;</text>
+<text x="500" y="496" font-size="16" text-anchor="middle" fill="#0f172a">los otros dos usan que los datos son lanzamientos de moneda.</text>
+<text x="500" y="526" font-size="16" text-anchor="middle" fill="#0f172a">«Exacto»: primer n tal que los 40 tamaños siguientes cumplen riesgo ≤ 0,05.</text>
+</svg>

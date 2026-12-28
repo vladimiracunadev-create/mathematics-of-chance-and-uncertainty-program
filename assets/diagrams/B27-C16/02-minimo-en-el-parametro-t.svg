@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>La cota de Chernoff se obtiene minimizando sobre el parámetro t</title>
+<desc>Gráfica del logaritmo de la cota exponencial menos t por 70 más 100 por el logaritmo de uno medio más e a la t medios, para t entre 0 y 2. Vale 0 en t igual a 0, baja hasta un mínimo de menos 8,228 en t igual a 0,8473 y vuelve a subir. El mínimo corresponde a una cota de 2,7 por 10 a la menos 4.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cada t da una cota válida; la mejor es el mínimo</text>
+<line x1="100" y1="520" x2="100" y2="100" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="240" x2="620" y2="240" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="240" x2="620" y2="240" stroke="#dc2626" stroke-width="2" stroke-dasharray="8 6"/>
+<polyline points="100,240 150,345 200,420 250,467 300,486 312,487 350,480 400,450 450,398 500,328 550,240 600,139" fill="none" stroke="#1d4ed8" stroke-width="4"/>
+<circle cx="312" cy="487" r="8" fill="#16a34a"/>
+<line x1="312" y1="487" x2="312" y2="240" stroke="#16a34a" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="100" y="268" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<text x="350" y="268" font-size="16" text-anchor="middle" fill="#0f172a">1</text>
+<text x="600" y="268" font-size="16" text-anchor="middle" fill="#0f172a">2</text>
+<text x="312" y="268" font-size="16" text-anchor="middle" fill="#16a34a">0,8473</text>
+<text x="360" y="215" font-size="16" fill="#dc2626">cota igual a 1 (no informa)</text>
+<text x="330" y="512" font-size="16" fill="#16a34a">mínimo: logaritmo de la cota = menos 8,228</text>
+<text x="360" y="100" font-size="16" fill="#1d4ed8">con t grande la cota empeora</text>
+<rect x="660" y="120" width="310" height="330" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="815" y="154" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Receta de Chernoff</text>
+<text x="815" y="192" font-size="16" text-anchor="middle" fill="#0f172a">1. Aplicar Markov a e^(tS)</text>
+<text x="815" y="222" font-size="16" text-anchor="middle" fill="#0f172a">2. Usar independencia:</text>
+<text x="815" y="248" font-size="16" text-anchor="middle" fill="#0f172a">el producto de n factores</text>
+<text x="815" y="284" font-size="16" text-anchor="middle" fill="#0f172a">3. Derivar y anular</text>
+<text x="815" y="314" font-size="16" text-anchor="middle" fill="#0f172a">4. Sustituir t*:</text>
+<text x="815" y="340" font-size="16" text-anchor="middle" fill="#0f172a">sale exp(menos n por KL)</text>
+<text x="815" y="384" font-size="16" text-anchor="middle" fill="#475569">Con k = 70: cota 2,7 por 10</text>
+<text x="815" y="410" font-size="16" text-anchor="middle" fill="#475569">a la menos 4; exacto 3,9 por</text>
+<text x="815" y="436" font-size="16" text-anchor="middle" fill="#475569">10 a la menos 5.</text>
+</svg>

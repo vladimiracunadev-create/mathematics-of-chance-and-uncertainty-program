@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>La idea de la desigualdad de Markov: una función escalón debajo de la identidad</title>
+<desc>Gráfico con la recta y igual a x, para x mayor o igual que cero, y una función escalón que vale cero hasta el valor a y vale a desde allí. El escalón queda siempre por debajo o sobre la recta, de modo que a por el indicador de que X sea al menos a es menor o igual que X. Tomando esperanzas se obtiene a por P(X mayor o igual que a) menor o igual que E de X.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Una función escalón que nunca supera a x</text>
+<line x1="100" y1="470" x2="900" y2="470" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="80" x2="100" y2="470" stroke="#334155" stroke-width="2"/>
+<polygon points="100,470 500,470 500,280" fill="#bae6fd" opacity="0.8"/>
+<polygon points="500,280 900,90 900,280" fill="#fde68a" opacity="0.8"/>
+<line x1="100" y1="470" x2="900" y2="90" stroke="#2563eb" stroke-width="4"/>
+<polyline points="100,470 500,470 500,280 900,280" fill="none" stroke="#dc2626" stroke-width="4"/>
+<line x1="500" y1="470" x2="500" y2="486" stroke="#334155" stroke-width="2"/>
+<text x="500" y="510" font-size="18" text-anchor="middle" fill="#0f172a">a</text>
+<text x="100" y="496" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<text x="900" y="496" font-size="16" text-anchor="middle" fill="#0f172a">x</text>
+<text x="88" y="286" font-size="18" text-anchor="end" fill="#0f172a">a</text>
+<text x="88" y="476" font-size="16" text-anchor="end" fill="#0f172a">0</text>
+<line x1="100" y1="280" x2="500" y2="280" stroke="#94a3b8" stroke-width="1" stroke-dasharray="6 6"/>
+<rect x="130" y="100" width="330" height="96" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<line x1="145" y1="126" x2="185" y2="126" stroke="#2563eb" stroke-width="4"/>
+<text x="195" y="132" font-size="16" fill="#0f172a">la recta y = x</text>
+<line x1="145" y1="160" x2="185" y2="160" stroke="#dc2626" stroke-width="4"/>
+<text x="195" y="166" font-size="16" fill="#0f172a">a por el indicador de x ≥ a</text>
+<text x="230" y="430" font-size="16" text-anchor="middle" fill="#0f172a">x &lt; a: el escalón vale 0</text>
+<text x="700" y="340" font-size="16" text-anchor="middle" fill="#0f172a">x ≥ a: el escalón vale a</text>
+<text x="700" y="364" font-size="16" text-anchor="middle" fill="#0f172a">y la recta vale x, que es ≥ a</text>
+<text x="500" y="540" font-size="16" text-anchor="middle" fill="#0f172a">Tomando esperanzas: a · P(X ≥ a) ≤ E[X], es decir, P(X ≥ a) ≤ E[X] / a</text>
+</svg>

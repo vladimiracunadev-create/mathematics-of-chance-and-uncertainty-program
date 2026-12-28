@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cómo se reparte la varianza total entre ocho sumandos en tres casos</title>
+<desc>Tres filas de ocho barras que muestran la parte de la varianza total que aporta cada sumando. Sumandos idénticos: 12,5 por ciento cada uno. Sumandos de más o menos i: el último aporta 31,4 por ciento. Sumandos de peso 2 a la menos i: el primero aporta 75 por ciento.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Ningún sumando debe dominar la varianza total</text>
+<text x="20" y="100" font-size="18" fill="#0f172a" font-weight="bold">Idénticos</text>
+<text x="20" y="124" font-size="16" fill="#475569">mayor parte: 12,5 %</text>
+<line x1="200" y1="170" x2="900" y2="170" stroke="#334155" stroke-width="2"/>
+<rect x="215" y="150" width="50" height="20" fill="#16a34a"/>
+<rect x="285" y="150" width="50" height="20" fill="#16a34a"/>
+<rect x="355" y="150" width="50" height="20" fill="#16a34a"/>
+<rect x="425" y="150" width="50" height="20" fill="#16a34a"/>
+<rect x="495" y="150" width="50" height="20" fill="#16a34a"/>
+<rect x="565" y="150" width="50" height="20" fill="#16a34a"/>
+<rect x="635" y="150" width="50" height="20" fill="#16a34a"/>
+<rect x="705" y="150" width="50" height="20" fill="#16a34a"/>
+<text x="240" y="142" font-size="16" text-anchor="middle" fill="#0f172a">12,5</text>
+<text x="730" y="142" font-size="16" text-anchor="middle" fill="#0f172a">12,5</text>
+<text x="20" y="290" font-size="18" fill="#0f172a" font-weight="bold">Pesos i</text>
+<text x="20" y="314" font-size="16" fill="#475569">mayor parte: 31,4 %</text>
+<line x1="200" y1="360" x2="900" y2="360" stroke="#334155" stroke-width="2"/>
+<rect x="215" y="359" width="50" height="1" fill="#d97706"/>
+<rect x="285" y="357" width="50" height="3" fill="#d97706"/>
+<rect x="355" y="353" width="50" height="7" fill="#d97706"/>
+<rect x="425" y="347" width="50" height="13" fill="#d97706"/>
+<rect x="495" y="340" width="50" height="20" fill="#d97706"/>
+<rect x="565" y="332" width="50" height="28" fill="#d97706"/>
+<rect x="635" y="322" width="50" height="38" fill="#d97706"/>
+<rect x="705" y="310" width="50" height="50" fill="#d97706"/>
+<text x="240" y="350" font-size="16" text-anchor="middle" fill="#0f172a">0,5</text>
+<text x="730" y="302" font-size="16" text-anchor="middle" fill="#0f172a">31,4</text>
+<text x="20" y="440" font-size="18" fill="#0f172a" font-weight="bold">Pesos 2^(-i)</text>
+<text x="20" y="464" font-size="16" fill="#475569">mayor parte: 75 %</text>
+<line x1="200" y1="520" x2="900" y2="520" stroke="#334155" stroke-width="2"/>
+<rect x="215" y="400" width="50" height="120" fill="#dc2626"/>
+<rect x="285" y="490" width="50" height="30" fill="#dc2626"/>
+<rect x="355" y="512" width="50" height="8" fill="#dc2626"/>
+<rect x="425" y="518" width="50" height="2" fill="#dc2626"/>
+<text x="240" y="392" font-size="16" text-anchor="middle" fill="#0f172a">75,0</text>
+<text x="310" y="482" font-size="16" text-anchor="middle" fill="#0f172a">18,8</text>
+<text x="380" y="504" font-size="16" text-anchor="middle" fill="#0f172a">4,7</text>
+<text x="240" y="544" font-size="16" text-anchor="middle" fill="#475569">sumando 1</text>
+<text x="730" y="544" font-size="16" text-anchor="middle" fill="#475569">sumando 8</text>
+<text x="240" y="196" font-size="16" text-anchor="middle" fill="#475569">1</text>
+<text x="730" y="196" font-size="16" text-anchor="middle" fill="#475569">8</text>
+<text x="272" y="386" font-size="16" text-anchor="middle" fill="#475569">1</text>
+<text x="730" y="386" font-size="16" text-anchor="middle" fill="#475569">8</text>
+<text x="620" y="440" font-size="16" fill="#0f172a">Aquí el TCL falla: la suma es</text>
+<text x="620" y="464" font-size="16" fill="#0f172a">uniforme, no normal.</text>
+</svg>

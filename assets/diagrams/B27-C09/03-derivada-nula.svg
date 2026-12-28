@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cuando la derivada es cero el método delta cambia de escala</title>
+<desc>A la izquierda una parábola con su vértice en la media y la tangente horizontal. A la derecha un cuadro con los resultados de la simulación para n igual a 100: el promedio de n por la media muestral al cuadrado vale 0,995 y la probabilidad de superar 3,841 vale 0,0496, como una chi cuadrada con un grado de libertad.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Si g′(μ) = 0, hay que mirar el término de segundo orden</text>
+<line x1="60" y1="470" x2="480" y2="470" stroke="#334155" stroke-width="2"/>
+<line x1="270" y1="110" x2="270" y2="470" stroke="#334155" stroke-width="2"/>
+<path d="M90 130 Q270 710 450 130" fill="none" stroke="#0f172a" stroke-width="3"/>
+<line x1="170" y1="420" x2="370" y2="420" stroke="#f97316" stroke-width="3"/>
+<circle cx="270" cy="420" r="6" fill="#f97316"/>
+<text x="270" y="500" font-size="16" text-anchor="middle" fill="#0f172a">g(x) = x², media μ = 0</text>
+<text x="378" y="408" font-size="16" fill="#c2410c">tangente horizontal</text>
+<text x="100" y="105" font-size="16" fill="#0f172a">y = x²</text>
+<rect x="520" y="110" width="450" height="190" rx="10" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="745" y="145" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Qué pasa con la normal</text>
+<text x="745" y="180" font-size="16" text-anchor="middle" fill="#0f172a">√n · (g(X̄) − g(μ)) tiende a 0:</text>
+<text x="745" y="203" font-size="16" text-anchor="middle" fill="#0f172a">la escala √n ya no es la adecuada.</text>
+<text x="745" y="240" font-size="16" text-anchor="middle" fill="#0f172a">n · (g(X̄) − g(μ)) tiende a</text>
+<text x="745" y="263" font-size="16" text-anchor="middle" fill="#0f172a">(g″(μ) σ² / 2) · χ² con 1 grado de libertad.</text>
+<rect x="520" y="320" width="450" height="180" rx="10" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="745" y="355" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Simulación, n = 100, 20 000 réplicas</text>
+<text x="745" y="392" font-size="16" text-anchor="middle" fill="#0f172a">Media de n · X̄²: 0,995 (teoría 1)</text>
+<text x="745" y="424" font-size="16" text-anchor="middle" fill="#0f172a">P(n · X̄² &gt; 3,841): 0,0496</text>
+<text x="745" y="456" font-size="16" text-anchor="middle" fill="#0f172a">Teoría de la chi cuadrada: 0,05</text>
+<text x="745" y="485" font-size="14" text-anchor="middle" fill="#475569">Datos normales de media 0 y varianza 1.</text>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Distancia de Kolmogorov entre la binomial estandarizada y la normal</title>
+<desc>Gráfico con ambos ejes logarítmicos. Para p igual a 0,5 la distancia exacta es 0,12305 con n igual a 10, 0,03979 con 100, 0,01261 con 1000 y 0,00399 con 10000. Para p igual a 0,1 es 0,2361, 0,08316, 0,0266 y 0,00842. Las dos bajan con pendiente menos un medio. La cota de Berry-Esseen con constante 0,5 para p igual a 0,5 queda un poco por encima: 0,15811, 0,05, 0,01581 y 0,005.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La distancia a la normal baja como uno sobre raíz de n</text>
+<line x1="120" y1="100" x2="120" y2="450" stroke="#334155" stroke-width="2"/>
+<line x1="120" y1="450" x2="900" y2="450" stroke="#334155" stroke-width="2"/>
+<line x1="120" y1="114" x2="900" y2="114" stroke="#e2e8f0" stroke-width="1"/>
+<text x="112" y="119" font-size="16" text-anchor="end" fill="#0f172a">0,3</text>
+<line x1="120" y1="191" x2="900" y2="191" stroke="#e2e8f0" stroke-width="1"/>
+<text x="112" y="196" font-size="16" text-anchor="end" fill="#0f172a">0,1</text>
+<line x1="120" y1="276" x2="900" y2="276" stroke="#e2e8f0" stroke-width="1"/>
+<text x="112" y="281" font-size="16" text-anchor="end" fill="#0f172a">0,03</text>
+<line x1="120" y1="353" x2="900" y2="353" stroke="#e2e8f0" stroke-width="1"/>
+<text x="112" y="358" font-size="16" text-anchor="end" fill="#0f172a">0,01</text>
+<line x1="120" y1="438" x2="900" y2="438" stroke="#e2e8f0" stroke-width="1"/>
+<text x="112" y="443" font-size="16" text-anchor="end" fill="#0f172a">0,003</text>
+<text x="150" y="476" font-size="16" text-anchor="middle" fill="#0f172a">n = 10</text>
+<text x="380" y="476" font-size="16" text-anchor="middle" fill="#0f172a">n = 100</text>
+<text x="610" y="476" font-size="16" text-anchor="middle" fill="#0f172a">n = 1000</text>
+<text x="840" y="476" font-size="16" text-anchor="middle" fill="#0f172a">n = 10000</text>
+<polyline points="150,176 380,256 610,337 840,417" fill="none" stroke="#2563eb" stroke-width="3"/>
+<circle cx="150" cy="176" r="5" fill="#2563eb"/>
+<circle cx="380" cy="256" r="5" fill="#2563eb"/>
+<circle cx="610" cy="337" r="5" fill="#2563eb"/>
+<circle cx="840" cy="417" r="5" fill="#2563eb"/>
+<polyline points="150,131 380,204 610,284 840,365" fill="none" stroke="#ea580c" stroke-width="3"/>
+<circle cx="150" cy="131" r="5" fill="#ea580c"/>
+<circle cx="380" cy="204" r="5" fill="#ea580c"/>
+<circle cx="610" cy="284" r="5" fill="#ea580c"/>
+<circle cx="840" cy="365" r="5" fill="#ea580c"/>
+<polyline points="150,159 380,240 610,321 840,402" fill="none" stroke="#16a34a" stroke-width="3" stroke-dasharray="8 5"/>
+<circle cx="150" cy="159" r="5" fill="#16a34a"/>
+<circle cx="380" cy="240" r="5" fill="#16a34a"/>
+<circle cx="610" cy="321" r="5" fill="#16a34a"/>
+<circle cx="840" cy="402" r="5" fill="#16a34a"/>
+<line x1="560" y1="100" x2="600" y2="100" stroke="#2563eb" stroke-width="3"/>
+<text x="610" y="106" font-size="16" fill="#0f172a">p = 0,5, exacta</text>
+<line x1="560" y1="128" x2="600" y2="128" stroke="#ea580c" stroke-width="3"/>
+<text x="610" y="134" font-size="16" fill="#0f172a">p = 0,1, exacta</text>
+<line x1="560" y1="156" x2="600" y2="156" stroke="#16a34a" stroke-width="3" stroke-dasharray="8 5"/>
+<text x="610" y="162" font-size="16" fill="#0f172a">cota Berry-Esseen (p = 0,5)</text>
+<text x="500" y="525" font-size="16" text-anchor="middle" fill="#475569">Cálculo exacto con la binomial; ejes logarítmicos; la cota usa la constante 0,5.</text>
+</svg>

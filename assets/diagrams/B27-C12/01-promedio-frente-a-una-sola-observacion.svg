@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Promedio de n monedas frente a una sola observación: probabilidad de alejarse más de 0,05</title>
+<desc>Barras horizontales con menos el logaritmo decimal de la probabilidad de alejarse más de 0,05 de la media. Para n igual a 100: exacta 0,57, Chebyshev 0, una sola observación 0,05. Para n igual a 1000: exacta 2,86, Chebyshev 1, una sola observación 0,05. Para n igual a 10000: exacta 22,90, Chebyshev 2, una sola observación 0,05. Barra más larga significa probabilidad más pequeña.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">El promedio converge en probabilidad; una observación no</text>
+<text x="500" y="66" font-size="16" text-anchor="middle" fill="#475569">Longitud de la barra = ceros decimales de la probabilidad de alejarse más de 0,05</text>
+<text x="40" y="112" font-size="18" fill="#0f172a" font-weight="bold">n = 100</text>
+<rect x="260" y="95" width="14" height="22" fill="#38bdf8"/>
+<text x="284" y="112" font-size="15" fill="#0f172a">exacta 0,2713</text>
+<rect x="260" y="122" width="1" height="22" fill="#94a3b8"/>
+<text x="272" y="139" font-size="15" fill="#0f172a">Chebyshev: la cota vale 1, no informa</text>
+<rect x="260" y="149" width="2" height="22" fill="#f97316"/>
+<text x="272" y="166" font-size="15" fill="#0f172a">una sola observación: 0,9</text>
+<text x="40" y="262" font-size="18" fill="#0f172a" font-weight="bold">n = 1000</text>
+<rect x="260" y="245" width="72" height="22" fill="#38bdf8"/>
+<text x="342" y="262" font-size="15" fill="#0f172a">exacta 1,39·10⁻³</text>
+<rect x="260" y="272" width="25" height="22" fill="#94a3b8"/>
+<text x="295" y="289" font-size="15" fill="#0f172a">Chebyshev 0,1</text>
+<rect x="260" y="299" width="2" height="22" fill="#f97316"/>
+<text x="272" y="316" font-size="15" fill="#0f172a">una sola observación: 0,9</text>
+<text x="40" y="412" font-size="18" fill="#0f172a" font-weight="bold">n = 10000</text>
+<rect x="260" y="395" width="572" height="22" fill="#38bdf8"/>
+<text x="842" y="412" font-size="15" fill="#0f172a">exacta 1,27·10⁻²³</text>
+<rect x="260" y="422" width="50" height="22" fill="#94a3b8"/>
+<text x="320" y="439" font-size="15" fill="#0f172a">Chebyshev 0,01</text>
+<rect x="260" y="449" width="2" height="22" fill="#f97316"/>
+<text x="272" y="466" font-size="15" fill="#0f172a">una sola observación: 0,9</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#475569">La observación aislada nunca mejora; el promedio se concentra cada vez más.</text>
+</svg>

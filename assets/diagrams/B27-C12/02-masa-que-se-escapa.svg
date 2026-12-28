@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Masa que se escapa: converge en probabilidad pero la esperanza no baja</title>
+<desc>Tres paneles para X_n igual a n con probabilidad uno entre n y cero en otro caso, con n igual a 10, 100 y 1000. En cada panel una barra alta en cero con masa 0,9, 0,99 y 0,999 y una barra diminuta en n con masa 0,1, 0,01 y 0,001. La esperanza vale 1 en los tres casos y el segundo momento vale 10, 100 y 1000.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La probabilidad de estar lejos tiende a 0, pero lejos cada vez más</text>
+<rect x="30" y="80" width="300" height="360" rx="10" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="180" y="112" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">n = 10</text>
+<line x1="60" y1="380" x2="300" y2="380" stroke="#334155" stroke-width="2"/>
+<rect x="75" y="150" width="30" height="230" fill="#38bdf8"/>
+<text x="90" y="400" font-size="15" text-anchor="middle" fill="#0f172a">0</text>
+<text x="130" y="140" font-size="15" fill="#0f172a">masa 0,9</text>
+<rect x="265" y="347" width="14" height="33" fill="#f97316"/>
+<text x="272" y="400" font-size="15" text-anchor="middle" fill="#0f172a">10</text>
+<text x="272" y="338" font-size="15" text-anchor="middle" fill="#0f172a">0,1</text>
+<text x="180" y="425" font-size="15" text-anchor="middle" fill="#0f172a">E[X] = 1 · E[X²] = 10</text>
+<rect x="350" y="80" width="300" height="360" rx="10" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="500" y="112" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">n = 100</text>
+<line x1="380" y1="380" x2="620" y2="380" stroke="#334155" stroke-width="2"/>
+<rect x="395" y="150" width="30" height="230" fill="#38bdf8"/>
+<text x="410" y="400" font-size="15" text-anchor="middle" fill="#0f172a">0</text>
+<text x="450" y="140" font-size="15" fill="#0f172a">masa 0,99</text>
+<rect x="585" y="373" width="14" height="7" fill="#f97316"/>
+<text x="592" y="400" font-size="15" text-anchor="middle" fill="#0f172a">100</text>
+<text x="592" y="364" font-size="15" text-anchor="middle" fill="#0f172a">0,01</text>
+<text x="500" y="425" font-size="15" text-anchor="middle" fill="#0f172a">E[X] = 1 · E[X²] = 100</text>
+<rect x="670" y="80" width="300" height="360" rx="10" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="820" y="112" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">n = 1000</text>
+<line x1="700" y1="380" x2="940" y2="380" stroke="#334155" stroke-width="2"/>
+<rect x="715" y="150" width="30" height="230" fill="#38bdf8"/>
+<text x="730" y="400" font-size="15" text-anchor="middle" fill="#0f172a">0</text>
+<text x="770" y="140" font-size="15" fill="#0f172a">masa 0,999</text>
+<rect x="905" y="378" width="14" height="2" fill="#f97316"/>
+<text x="912" y="400" font-size="15" text-anchor="middle" fill="#0f172a">1000</text>
+<text x="912" y="368" font-size="15" text-anchor="middle" fill="#0f172a">0,001</text>
+<text x="820" y="425" font-size="15" text-anchor="middle" fill="#0f172a">E[X] = 1 · E[X²] = 1000</text>
+<text x="500" y="485" font-size="16" text-anchor="middle" fill="#475569">X_n tiende a 0 en probabilidad, porque la masa lejana (naranja) se anula.</text>
+<text x="500" y="512" font-size="16" text-anchor="middle" fill="#475569">Pero la esperanza no baja: la masa que queda está cada vez más lejos.</text>
+</svg>

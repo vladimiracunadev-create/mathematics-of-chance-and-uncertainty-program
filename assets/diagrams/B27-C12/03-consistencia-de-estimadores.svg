@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Consistencia de dos estimadores: la varianza muestral y el cociente de medias</title>
+<desc>Barras con la probabilidad de que el estimador se aleje más del umbral de su valor objetivo. Varianza muestral con datos normales estándar, umbral 0,2: 0,6615 con n igual a 10, 0,1555 con 100 y 0 con 1000. Cociente de medias exponenciales de 3 y 2, umbral 0,1: 0,8742, 0,6468 y 0,1403. Ambas bajan con n.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Estimadores consistentes: el error grande se vuelve raro</text>
+<line x1="120" y1="470" x2="900" y2="470" stroke="#334155" stroke-width="2"/>
+<line x1="120" y1="130" x2="120" y2="470" stroke="#334155" stroke-width="2"/>
+<line x1="115" y1="470" x2="125" y2="470" stroke="#334155" stroke-width="2"/>
+<text x="108" y="476" font-size="14" text-anchor="end" fill="#0f172a">0</text>
+<line x1="115" y1="320" x2="125" y2="320" stroke="#334155" stroke-width="2"/>
+<text x="108" y="326" font-size="14" text-anchor="end" fill="#0f172a">0,5</text>
+<line x1="115" y1="170" x2="125" y2="170" stroke="#334155" stroke-width="2"/>
+<text x="108" y="176" font-size="14" text-anchor="end" fill="#0f172a">1</text>
+<rect x="170" y="272" width="80" height="198" fill="#22c55e"/>
+<text x="210" y="262" font-size="15" text-anchor="middle" fill="#0f172a">0,6615</text>
+<rect x="260" y="208" width="80" height="262" fill="#f97316"/>
+<text x="300" y="198" font-size="15" text-anchor="middle" fill="#0f172a">0,8742</text>
+<text x="255" y="500" font-size="16" text-anchor="middle" fill="#0f172a">n = 10</text>
+<rect x="420" y="423" width="80" height="47" fill="#22c55e"/>
+<text x="460" y="413" font-size="15" text-anchor="middle" fill="#0f172a">0,1555</text>
+<rect x="510" y="276" width="80" height="194" fill="#f97316"/>
+<text x="550" y="266" font-size="15" text-anchor="middle" fill="#0f172a">0,6468</text>
+<text x="505" y="500" font-size="16" text-anchor="middle" fill="#0f172a">n = 100</text>
+<rect x="670" y="468" width="80" height="2" fill="#22c55e"/>
+<text x="710" y="458" font-size="15" text-anchor="middle" fill="#0f172a">0,0000</text>
+<rect x="760" y="428" width="80" height="42" fill="#f97316"/>
+<text x="800" y="418" font-size="15" text-anchor="middle" fill="#0f172a">0,1403</text>
+<text x="755" y="500" font-size="16" text-anchor="middle" fill="#0f172a">n = 1000</text>
+<rect x="260" y="75" width="18" height="18" fill="#22c55e"/>
+<text x="286" y="90" font-size="16" fill="#0f172a">varianza muestral, |s² − 1| &gt; 0,2</text>
+<rect x="600" y="75" width="18" height="18" fill="#f97316"/>
+<text x="626" y="90" font-size="16" fill="#0f172a">cociente, |R − 1,5| &gt; 0,1</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#475569">Cada barra es la fracción de réplicas simuladas que cae fuera del umbral.</text>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Probabilidad exacta de que no ocurra ningún suceso entre 2 y N</title>
+<desc>Barras agrupadas para N igual a 10, 100, 1000 y 100000. En azul la probabilidad de silencio con probabilidades 1/n al cuadrado, que baja de 0,55 a 0,5 y se estabiliza. En rojo con probabilidades 1/n, que vale 1/N y tiende a cero.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Probabilidad de que no ocurra ningún A_n entre 2 y N</text>
+<line x1="100" y1="470" x2="900" y2="470" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="470" x2="100" y2="80" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="270" x2="900" y2="270" stroke="#94a3b8" stroke-width="1" stroke-dasharray="6 6"/>
+<text x="92" y="476" font-size="16" text-anchor="end" fill="#0f172a">0</text>
+<text x="92" y="276" font-size="16" text-anchor="end" fill="#0f172a">0,5</text>
+<text x="92" y="86" font-size="16" text-anchor="end" fill="#0f172a">1</text>
+<rect x="130" y="250" width="70" height="220" fill="#1d4ed8"/>
+<rect x="205" y="430" width="70" height="40" fill="#dc2626"/>
+<rect x="330" y="268" width="70" height="202" fill="#1d4ed8"/>
+<rect x="405" y="466" width="70" height="4" fill="#dc2626"/>
+<rect x="530" y="270" width="70" height="200" fill="#1d4ed8"/>
+<rect x="605" y="469" width="70" height="1" fill="#dc2626"/>
+<rect x="730" y="270" width="70" height="200" fill="#1d4ed8"/>
+<rect x="805" y="469" width="70" height="1" fill="#dc2626"/>
+<text x="165" y="240" font-size="16" text-anchor="middle" fill="#0f172a">0,55</text>
+<text x="240" y="420" font-size="16" text-anchor="middle" fill="#0f172a">0,1</text>
+<text x="365" y="258" font-size="16" text-anchor="middle" fill="#0f172a">0,505</text>
+<text x="440" y="456" font-size="16" text-anchor="middle" fill="#0f172a">0,01</text>
+<text x="565" y="258" font-size="16" text-anchor="middle" fill="#0f172a">0,5005</text>
+<text x="640" y="456" font-size="16" text-anchor="middle" fill="#0f172a">0,001</text>
+<text x="765" y="258" font-size="16" text-anchor="middle" fill="#0f172a">0,500005</text>
+<text x="840" y="456" font-size="16" text-anchor="middle" fill="#0f172a">0,00001</text>
+<text x="202" y="500" font-size="18" text-anchor="middle" fill="#0f172a">N = 10</text>
+<text x="402" y="500" font-size="18" text-anchor="middle" fill="#0f172a">N = 100</text>
+<text x="602" y="500" font-size="18" text-anchor="middle" fill="#0f172a">N = 1000</text>
+<text x="802" y="500" font-size="18" text-anchor="middle" fill="#0f172a">N = 100000</text>
+<rect x="520" y="90" width="400" height="90" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<rect x="535" y="108" width="20" height="20" fill="#1d4ed8"/>
+<text x="565" y="124" font-size="16" fill="#0f172a">1/n al cuadrado: (N+1)/(2N), tiende a 1/2</text>
+<rect x="535" y="142" width="20" height="20" fill="#dc2626"/>
+<text x="565" y="158" font-size="16" fill="#0f172a">1/n: vale 1/N, tiende a 0</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#475569">Con suma finita queda una probabilidad positiva de silencio total; con suma infinita, ninguna.</text>
+</svg>

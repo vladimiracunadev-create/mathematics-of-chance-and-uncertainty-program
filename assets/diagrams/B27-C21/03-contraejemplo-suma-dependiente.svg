@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Por qué la constante importa: suma de dos normales según su dependencia</title>
+<desc>Dos paneles. A la izquierda, X y Y independientes, ambas normales estándar: la suma es una campana ancha de varianza 2. A la derecha, Y igual a menos X: cada una es una normal estándar, pero la suma vale siempre cero y toda la masa está en un punto. Las distribuciones marginales son las mismas y la suma es distinta.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Mismas marginales, sumas distintas</text>
+<rect x="40" y="75" width="440" height="430" rx="12" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<rect x="520" y="75" width="440" height="430" rx="12" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="260" y="110" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">X e Y independientes</text>
+<text x="740" y="110" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Y = menos X</text>
+<line x1="70" y1="400" x2="450" y2="400" stroke="#334155" stroke-width="2"/>
+<line x1="550" y1="400" x2="930" y2="400" stroke="#334155" stroke-width="2"/>
+<path d="M90 398 C150 396 190 380 220 300 C240 245 250 215 260 210 C270 215 280 245 300 300 C330 380 370 396 430 398" fill="#bfdbfe" stroke="#2563eb" stroke-width="3"/>
+<line x1="740" y1="400" x2="740" y2="170" stroke="#ea580c" stroke-width="6"/>
+<circle cx="740" cy="170" r="7" fill="#ea580c"/>
+<line x1="260" y1="400" x2="260" y2="410" stroke="#334155" stroke-width="2"/>
+<line x1="740" y1="400" x2="740" y2="410" stroke="#334155" stroke-width="2"/>
+<text x="260" y="432" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<text x="740" y="432" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<text x="260" y="460" font-size="18" text-anchor="middle" fill="#0f172a">X + Y: normal, varianza 2</text>
+<text x="740" y="460" font-size="18" text-anchor="middle" fill="#0f172a">X + Y = 0 siempre, varianza 0</text>
+<text x="260" y="487" font-size="16" text-anchor="middle" fill="#475569">simulado: 1,9721</text>
+<text x="740" y="487" font-size="16" text-anchor="middle" fill="#475569">simulado: 0,0000</text>
+<text x="260" y="145" font-size="16" text-anchor="middle" fill="#475569">cada una es normal estándar</text>
+<text x="740" y="145" font-size="16" text-anchor="middle" fill="#475569">cada una es normal estándar</text>
+</svg>

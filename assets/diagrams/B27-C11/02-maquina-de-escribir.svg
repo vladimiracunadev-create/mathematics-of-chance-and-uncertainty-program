@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>La sucesión máquina de escribir: converge en probabilidad pero no casi seguramente</title>
+<desc>Cuatro filas de intervalos diádicos del intervalo unitario. En el nivel 0 hay un intervalo, en el nivel 1 hay dos, en el nivel 2 cuatro y en el nivel 3 ocho. Para el punto U igual a 0,7712 se resalta en cada nivel el intervalo que lo contiene, que corresponde a los índices n igual a 1, 3, 7 y 14. En cada nivel exactamente un índice vale 1 para ese punto, y eso ocurre infinitas veces.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cada nivel golpea una vez: X_n(U) = 1 infinitas veces</text>
+<text x="40" y="125" font-size="16" fill="#0f172a">nivel 0</text>
+<rect x="120" y="100" width="780" height="40" fill="#f97316" stroke="#334155" stroke-width="2"/>
+<text x="510" y="127" font-size="15" text-anchor="middle" fill="#0f172a">n = 1 (golpe)</text>
+<text x="40" y="205" font-size="16" fill="#0f172a">nivel 1</text>
+<rect x="120" y="180" width="390" height="40" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<rect x="510" y="180" width="390" height="40" fill="#f97316" stroke="#334155" stroke-width="2"/>
+<text x="315" y="207" font-size="15" text-anchor="middle" fill="#0f172a">n = 2</text>
+<text x="705" y="207" font-size="15" text-anchor="middle" fill="#0f172a">n = 3 (golpe)</text>
+<text x="40" y="285" font-size="16" fill="#0f172a">nivel 2</text>
+<rect x="120" y="260" width="195" height="40" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<rect x="315" y="260" width="195" height="40" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<rect x="510" y="260" width="195" height="40" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<rect x="705" y="260" width="195" height="40" fill="#f97316" stroke="#334155" stroke-width="2"/>
+<text x="217" y="287" font-size="15" text-anchor="middle" fill="#0f172a">n = 4</text>
+<text x="412" y="287" font-size="15" text-anchor="middle" fill="#0f172a">n = 5</text>
+<text x="607" y="287" font-size="15" text-anchor="middle" fill="#0f172a">n = 6</text>
+<text x="802" y="287" font-size="15" text-anchor="middle" fill="#0f172a">n = 7 (golpe)</text>
+<text x="40" y="365" font-size="16" fill="#0f172a">nivel 3</text>
+<rect x="120" y="340" width="97.5" height="40" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<rect x="217.5" y="340" width="97.5" height="40" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<rect x="315" y="340" width="97.5" height="40" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<rect x="412.5" y="340" width="97.5" height="40" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<rect x="510" y="340" width="97.5" height="40" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<rect x="607.5" y="340" width="97.5" height="40" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<rect x="705" y="340" width="97.5" height="40" fill="#f97316" stroke="#334155" stroke-width="2"/>
+<rect x="802.5" y="340" width="97.5" height="40" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="168" y="367" font-size="14" text-anchor="middle" fill="#0f172a">8</text>
+<text x="266" y="367" font-size="14" text-anchor="middle" fill="#0f172a">9</text>
+<text x="363" y="367" font-size="14" text-anchor="middle" fill="#0f172a">10</text>
+<text x="461" y="367" font-size="14" text-anchor="middle" fill="#0f172a">11</text>
+<text x="558" y="367" font-size="14" text-anchor="middle" fill="#0f172a">12</text>
+<text x="656" y="367" font-size="14" text-anchor="middle" fill="#0f172a">13</text>
+<text x="753" y="367" font-size="14" text-anchor="middle" fill="#0f172a">14 ★</text>
+<text x="851" y="367" font-size="14" text-anchor="middle" fill="#0f172a">15</text>
+<line x1="717" y1="85" x2="717" y2="395" stroke="#0f172a" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="717" y="418" font-size="16" text-anchor="middle" fill="#0f172a">U = 0,7712</text>
+<text x="500" y="460" font-size="16" text-anchor="middle" fill="#0f172a">La probabilidad de que X_n valga 1 baja a la mitad en cada nivel: tiende a 0 en probabilidad.</text>
+<text x="500" y="488" font-size="16" text-anchor="middle" fill="#0f172a">Pero para cada U hay un golpe en cada nivel (n = 1, 3, 7, 14, 28, 56…): X_n(U) no converge.</text>
+<text x="500" y="526" font-size="15" text-anchor="middle" fill="#475569">Naranja: el intervalo que contiene a U. ★ marca el golpe del nivel 3.</text>
+</svg>

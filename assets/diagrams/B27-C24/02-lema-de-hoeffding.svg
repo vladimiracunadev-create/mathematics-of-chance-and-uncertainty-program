@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Lema de Hoeffding: el logaritmo de la función generadora queda bajo una parábola</title>
+<desc>Gráfico del logaritmo de la esperanza de e elevado a lambda por X menos p, para una variable de Bernoulli, con lambda de 0 a 8. La curva de la cota es lambda al cuadrado entre 8. Las curvas para p igual a 0,5 y p igual a 0,1 quedan por debajo; con lambda igual a 8 valen 3,307 y 4,9 frente a 8.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La función generadora centrada cabe bajo una parábola</text>
+<line x1="120" y1="460" x2="640" y2="460" stroke="#334155" stroke-width="2"/>
+<line x1="120" y1="120" x2="120" y2="460" stroke="#334155" stroke-width="2"/>
+<line x1="120" y1="460" x2="640" y2="460" stroke="#e2e8f0" stroke-width="1"/>
+<text x="112" y="465" font-size="16" text-anchor="end" fill="#0f172a">0</text>
+<line x1="120" y1="380" x2="640" y2="380" stroke="#e2e8f0" stroke-width="1"/>
+<text x="112" y="385" font-size="16" text-anchor="end" fill="#0f172a">2</text>
+<line x1="120" y1="300" x2="640" y2="300" stroke="#e2e8f0" stroke-width="1"/>
+<text x="112" y="305" font-size="16" text-anchor="end" fill="#0f172a">4</text>
+<line x1="120" y1="220" x2="640" y2="220" stroke="#e2e8f0" stroke-width="1"/>
+<text x="112" y="225" font-size="16" text-anchor="end" fill="#0f172a">6</text>
+<line x1="120" y1="140" x2="640" y2="140" stroke="#e2e8f0" stroke-width="1"/>
+<text x="112" y="145" font-size="16" text-anchor="end" fill="#0f172a">8</text>
+<text x="120" y="486" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<text x="245" y="486" font-size="16" text-anchor="middle" fill="#0f172a">2</text>
+<text x="370" y="486" font-size="16" text-anchor="middle" fill="#0f172a">4</text>
+<text x="495" y="486" font-size="16" text-anchor="middle" fill="#0f172a">6</text>
+<text x="620" y="486" font-size="16" text-anchor="middle" fill="#0f172a">8</text>
+<polyline points="120,460 182,455 245,440 308,415 370,380 432,335 495,280 558,215 620,140" fill="none" stroke="#0f172a" stroke-width="3" stroke-dasharray="8 5"/>
+<polyline points="120,460 182,458 245,448 308,429 370,402 432,370 495,335 558,300 620,264" fill="none" stroke="#ea580c" stroke-width="3"/>
+<polyline points="120,460 182,455 245,443 308,426 370,407 432,387 495,368 558,348 620,328" fill="none" stroke="#2563eb" stroke-width="3"/>
+<text x="380" y="505" font-size="16" text-anchor="middle" fill="#0f172a">lambda</text>
+<rect x="670" y="120" width="300" height="230" rx="12" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<line x1="690" y1="155" x2="730" y2="155" stroke="#0f172a" stroke-width="3" stroke-dasharray="8 5"/>
+<text x="740" y="161" font-size="16" fill="#0f172a">cota: lambda^2 / 8</text>
+<line x1="690" y1="195" x2="730" y2="195" stroke="#2563eb" stroke-width="3"/>
+<text x="740" y="201" font-size="16" fill="#0f172a">Bernoulli p = 0,5</text>
+<line x1="690" y1="235" x2="730" y2="235" stroke="#ea580c" stroke-width="3"/>
+<text x="740" y="241" font-size="16" fill="#0f172a">Bernoulli p = 0,1</text>
+<text x="690" y="283" font-size="16" fill="#475569">Con lambda = 8:</text>
+<text x="690" y="307" font-size="16" fill="#475569">cota 8; p = 0,5 vale 3,307;</text>
+<text x="690" y="331" font-size="16" fill="#475569">p = 0,1 vale 4,900.</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#475569">Eje vertical: logaritmo natural de E exp(lambda (X - p)); X en [0, 1].</text>
+</svg>

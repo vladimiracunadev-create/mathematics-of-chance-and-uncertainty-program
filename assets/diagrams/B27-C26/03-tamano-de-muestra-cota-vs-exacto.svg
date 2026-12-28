@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Tamaño de muestra para distancia 0,01 según la cota y según el cálculo exacto</title>
+<desc>Para llegar a una distancia de Kolmogorov de 0,01 con una moneda justa, la cota de Berry-Esseen con constante 0,5 pide 2500 datos y el cálculo exacto basta con 1592. Para sumas de exponenciales, la cota pide 14576 datos y el cálculo exacto basta con 177: la cota es unas 82 veces más exigente.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Una cota universal pide más datos de los que hacen falta</text>
+<text x="40" y="110" font-size="20" fill="#0f172a" font-weight="bold">Moneda justa (p = 0,5)</text>
+<rect x="230" y="125" width="100" height="32" fill="#94a3b8" stroke="#334155" stroke-width="1"/>
+<text x="220" y="147" font-size="16" text-anchor="end" fill="#0f172a">según la cota</text>
+<text x="340" y="147" font-size="16" fill="#0f172a">n = 2500</text>
+<rect x="230" y="167" width="64" height="32" fill="#2563eb" stroke="#334155" stroke-width="1"/>
+<text x="220" y="189" font-size="16" text-anchor="end" fill="#0f172a">cálculo exacto</text>
+<text x="304" y="189" font-size="16" fill="#0f172a">n = 1592</text>
+<text x="40" y="330" font-size="20" fill="#0f172a" font-weight="bold">Sumas de exponenciales</text>
+<rect x="230" y="345" width="583" height="32" fill="#94a3b8" stroke="#334155" stroke-width="1"/>
+<text x="220" y="367" font-size="16" text-anchor="end" fill="#0f172a">según la cota</text>
+<text x="823" y="367" font-size="16" fill="#0f172a">n = 14576</text>
+<rect x="230" y="387" width="7" height="32" fill="#2563eb" stroke="#334155" stroke-width="1"/>
+<text x="220" y="409" font-size="16" text-anchor="end" fill="#0f172a">cálculo exacto</text>
+<text x="247" y="409" font-size="16" fill="#0f172a">n = 177</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#475569">Barras proporcionales a n (1 dato = 0,04 píxeles). Distancia de Kolmogorov objetivo: 0,01.</text>
+</svg>

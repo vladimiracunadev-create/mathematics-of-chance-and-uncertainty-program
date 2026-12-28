@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Supuestos de la ley de los grandes números y qué ocurre si falla cada uno</title>
+<desc>Tabla de cuatro filas. Esperanza finita: sin ella, la media muestral de Cauchy sigue teniendo la misma distribución que una observación y supera 1 en valor absoluto con probabilidad 0,5. Varianza de la media tendiendo a cero: con correlación 0,2 entre todas las variables, la varianza de la media tiende a 0,05. Varianzas que no crecen demasiado: con varianza igual a i, la suma de varianzas dividida por n al cuadrado tiende a 0,5. Independencia: copias idénticas no se promedian.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cada supuesto tiene un contraejemplo cuando falta</text>
+<rect x="40" y="70" width="920" height="46" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="130" y="100" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Supuesto</text>
+<text x="500" y="100" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Si falta</text>
+<text x="830" y="100" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Cifra de la clase</text>
+<rect x="40" y="116" width="920" height="96" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="130" y="152" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Esperanza finita</text>
+<text x="130" y="176" font-size="16" text-anchor="middle" fill="#475569">E|X| finita</text>
+<text x="500" y="152" font-size="16" text-anchor="middle" fill="#0f172a">Cauchy: la media de n datos tiene la</text>
+<text x="500" y="176" font-size="16" text-anchor="middle" fill="#0f172a">misma distribución que un solo dato</text>
+<text x="830" y="164" font-size="16" text-anchor="middle" fill="#dc2626">P(|media| &gt; 1) cerca de 0,49</text>
+<rect x="40" y="212" width="920" height="96" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+<text x="130" y="248" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Dependencia débil</text>
+<text x="130" y="272" font-size="16" text-anchor="middle" fill="#475569">Var(media) tiende a 0</text>
+<text x="500" y="248" font-size="16" text-anchor="middle" fill="#0f172a">Correlación común 0,2 entre todas las</text>
+<text x="500" y="272" font-size="16" text-anchor="middle" fill="#0f172a">variables: el ruido no se promedia</text>
+<text x="830" y="260" font-size="16" text-anchor="middle" fill="#dc2626">Var(media) tiende a 0,05</text>
+<rect x="40" y="308" width="920" height="96" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="130" y="344" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Varianzas controladas</text>
+<text x="150" y="368" font-size="16" text-anchor="middle" fill="#475569">suma de Var / n al cuadrado</text>
+<text x="500" y="344" font-size="16" text-anchor="middle" fill="#0f172a">Variables no idénticas con Var(X_i) = i:</text>
+<text x="500" y="368" font-size="16" text-anchor="middle" fill="#0f172a">Chebyshev ya no da cota que decrezca</text>
+<text x="830" y="356" font-size="16" text-anchor="middle" fill="#dc2626">cociente tiende a 0,5</text>
+<rect x="40" y="404" width="920" height="96" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+<text x="130" y="440" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Independencia total</text>
+<text x="130" y="464" font-size="16" text-anchor="middle" fill="#475569">ninguna copia de otra</text>
+<text x="500" y="440" font-size="16" text-anchor="middle" fill="#0f172a">Todas las variables son una misma moneda:</text>
+<text x="500" y="464" font-size="16" text-anchor="middle" fill="#0f172a">el promedio vale 0 o 1, nunca 0,5</text>
+<text x="830" y="452" font-size="16" text-anchor="middle" fill="#dc2626">|media - 0,5| = 0,5 siempre</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#475569">Una ley sin sus supuestos es una frase vacía; con ellos, es un teorema.</text>
+</svg>

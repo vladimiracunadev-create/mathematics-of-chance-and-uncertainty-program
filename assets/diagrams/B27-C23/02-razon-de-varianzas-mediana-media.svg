@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Razón de varianzas de la mediana y la media según la distribución</title>
+<desc>Dos barras con la razón entre la varianza de la mediana y la de la media con n igual a 201. Para datos normales vale 1,5852, cerca del límite pi medios igual a 1,5708, así que la media es mejor. Para datos de Laplace vale 0,5386, cerca del límite 0,5, así que la mediana es mejor. Una línea marca la razón 1.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Ningún estimador gana siempre: depende de la distribución</text>
+<line x1="120" y1="460" x2="900" y2="460" stroke="#334155" stroke-width="2"/>
+<line x1="120" y1="110" x2="120" y2="460" stroke="#334155" stroke-width="2"/>
+<line x1="120" y1="271" x2="900" y2="271" stroke="#94a3b8" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="112" y="277" font-size="16" text-anchor="end" fill="#0f172a">1</text>
+<text x="112" y="466" font-size="16" text-anchor="end" fill="#0f172a">0</text>
+<text x="112" y="183" font-size="16" text-anchor="end" fill="#0f172a">1,5</text>
+<rect x="220" y="161" width="180" height="299" fill="#60a5fa" stroke="#334155" stroke-width="2"/>
+<rect x="560" y="358" width="180" height="102" fill="#fb923c" stroke="#334155" stroke-width="2"/>
+<line x1="210" y1="161" x2="410" y2="161" stroke="#0f172a" stroke-width="3" stroke-dasharray="3 3"/>
+<line x1="550" y1="366" x2="750" y2="366" stroke="#0f172a" stroke-width="3" stroke-dasharray="3 3"/>
+<text x="310" y="150" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">1,5852</text>
+<text x="650" y="345" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">0,5386</text>
+<text x="310" y="490" font-size="18" text-anchor="middle" fill="#0f172a">Normal</text>
+<text x="650" y="490" font-size="18" text-anchor="middle" fill="#0f172a">Laplace</text>
+<text x="310" y="300" font-size="16" text-anchor="middle" fill="#0f172a">gana la media</text>
+<text x="650" y="410" font-size="16" text-anchor="middle" fill="#0f172a">gana la mediana</text>
+<text x="520" y="150" font-size="16" fill="#475569">punteado: límites 1,5708 y 0,5</text>
+<text x="500" y="525" font-size="16" text-anchor="middle" fill="#475569">Razón var(mediana) / var(media), n = 201, 1500 repeticiones. Razón menor que 1 favorece a la mediana.</text>
+</svg>

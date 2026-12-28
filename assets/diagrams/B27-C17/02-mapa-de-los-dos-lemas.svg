@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Mapa de los dos lemas de Borel-Cantelli</title>
+<desc>Esquema de decisión. Si la suma de las probabilidades es finita, la probabilidad de que ocurran infinitos sucesos es 0 sin más hipótesis. Si la suma es infinita y los sucesos son independientes, esa probabilidad es 1. Si la suma es infinita pero no hay independencia, no se puede concluir, como muestra el caso en que todos los sucesos son el mismo.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Qué dice cada lema y qué exige</text>
+<rect x="340" y="70" width="320" height="70" rx="10" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="500" y="102" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Sucesos A_1, A_2, A_3, ...</text>
+<text x="500" y="126" font-size="16" text-anchor="middle" fill="#0f172a">¿Cuánto vale la suma de P(A_n)?</text>
+<line x1="420" y1="140" x2="230" y2="215" stroke="#334155" stroke-width="3"/>
+<line x1="580" y1="140" x2="770" y2="215" stroke="#334155" stroke-width="3"/>
+<text x="285" y="170" font-size="16" text-anchor="end" fill="#0f172a">suma finita</text>
+<text x="715" y="170" font-size="16" fill="#0f172a">suma infinita</text>
+<rect x="60" y="215" width="340" height="120" rx="10" fill="#dbeafe" stroke="#1d4ed8" stroke-width="3"/>
+<text x="230" y="248" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Primer lema</text>
+<text x="230" y="278" font-size="16" text-anchor="middle" fill="#0f172a">P(A_n infinitas veces) = 0</text>
+<text x="230" y="304" font-size="16" text-anchor="middle" fill="#0f172a">No exige independencia</text>
+<text x="230" y="324" font-size="16" text-anchor="middle" fill="#0f172a">Basta la cota de la unión</text>
+<line x1="770" y1="215" x2="770" y2="245" stroke="#334155" stroke-width="3"/>
+<text x="780" y="236" font-size="16" fill="#0f172a">¿independientes?</text>
+<rect x="560" y="260" width="200" height="110" rx="10" fill="#fee2e2" stroke="#dc2626" stroke-width="3"/>
+<text x="660" y="292" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Segundo lema</text>
+<text x="660" y="320" font-size="16" text-anchor="middle" fill="#0f172a">Sí: P(infinitas) = 1</text>
+<text x="660" y="346" font-size="16" text-anchor="middle" fill="#0f172a">La independencia es</text>
+<text x="660" y="364" font-size="16" text-anchor="middle" fill="#0f172a">indispensable</text>
+<rect x="790" y="260" width="180" height="110" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="3"/>
+<text x="880" y="292" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Sin independencia</text>
+<text x="880" y="320" font-size="16" text-anchor="middle" fill="#0f172a">No hay conclusión</text>
+<text x="880" y="346" font-size="16" text-anchor="middle" fill="#0f172a">general</text>
+<line x1="770" y1="245" x2="660" y2="260" stroke="#334155" stroke-width="3"/>
+<line x1="770" y1="245" x2="880" y2="260" stroke="#334155" stroke-width="3"/>
+<rect x="60" y="410" width="880" height="120" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="442" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Contraejemplo del caso sin independencia</text>
+<text x="500" y="474" font-size="16" text-anchor="middle" fill="#0f172a">Si A_n = A para todo n y P(A) = 1/2, la suma de probabilidades es infinita,</text>
+<text x="500" y="500" font-size="16" text-anchor="middle" fill="#0f172a">pero ocurren infinitos A_n solo cuando ocurre A: probabilidad 1/2, no 1 (simulación: 0,503).</text>
+</svg>

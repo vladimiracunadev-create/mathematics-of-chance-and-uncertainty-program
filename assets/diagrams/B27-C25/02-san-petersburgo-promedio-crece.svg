@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>San Petersburgo: el promedio crece con el logaritmo de n</title>
+<desc>Con esperanza infinita, la mediana del promedio de n pagos de San Petersburgo no se estabiliza: vale 7,72 con n igual a 100, 11,63 con n igual a 1000 y 15,48 con n igual a 10000, crece alrededor de 3,9 unidades cada vez que n se multiplica por diez, igual que el logaritmo en base 2 de n más una constante.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Sin esperanza finita, el promedio no se asienta</text>
+<line x1="120" y1="110" x2="120" y2="460" stroke="#334155" stroke-width="2"/>
+<line x1="120" y1="460" x2="900" y2="460" stroke="#334155" stroke-width="2"/>
+<line x1="120" y1="460" x2="900" y2="460" stroke="#e2e8f0" stroke-width="1"/>
+<text x="112" y="465" font-size="16" text-anchor="end" fill="#0f172a">0</text>
+<line x1="120" y1="375" x2="900" y2="375" stroke="#e2e8f0" stroke-width="1"/>
+<text x="112" y="380" font-size="16" text-anchor="end" fill="#0f172a">5</text>
+<line x1="120" y1="290" x2="900" y2="290" stroke="#e2e8f0" stroke-width="1"/>
+<text x="112" y="295" font-size="16" text-anchor="end" fill="#0f172a">10</text>
+<line x1="120" y1="205" x2="900" y2="205" stroke="#e2e8f0" stroke-width="1"/>
+<text x="112" y="210" font-size="16" text-anchor="end" fill="#0f172a">15</text>
+<line x1="120" y1="120" x2="900" y2="120" stroke="#e2e8f0" stroke-width="1"/>
+<text x="112" y="125" font-size="16" text-anchor="end" fill="#0f172a">20</text>
+<polyline points="200,329 450,262 700,197" fill="none" stroke="#ea580c" stroke-width="3"/>
+<polyline points="200,347 450,291 700,234" fill="none" stroke="#2563eb" stroke-width="3" stroke-dasharray="8 5"/>
+<circle cx="200" cy="329" r="6" fill="#ea580c"/>
+<text x="212" y="319" font-size="16" fill="#0f172a">7,72</text>
+<circle cx="450" cy="262" r="6" fill="#ea580c"/>
+<text x="462" y="252" font-size="16" fill="#0f172a">11,63</text>
+<circle cx="700" cy="197" r="6" fill="#ea580c"/>
+<text x="712" y="187" font-size="16" fill="#0f172a">15,48</text>
+<circle cx="200" cy="347" r="5" fill="#2563eb"/>
+<text x="212" y="371" font-size="16" fill="#0f172a">6,64</text>
+<circle cx="450" cy="291" r="5" fill="#2563eb"/>
+<text x="462" y="315" font-size="16" fill="#0f172a">9,97</text>
+<circle cx="700" cy="234" r="5" fill="#2563eb"/>
+<text x="712" y="258" font-size="16" fill="#0f172a">13,29</text>
+<text x="200" y="486" font-size="16" text-anchor="middle" fill="#0f172a">n = 100</text>
+<text x="450" y="486" font-size="16" text-anchor="middle" fill="#0f172a">n = 1000</text>
+<text x="700" y="486" font-size="16" text-anchor="middle" fill="#0f172a">n = 10000</text>
+<line x1="150" y1="150" x2="190" y2="150" stroke="#ea580c" stroke-width="3"/>
+<text x="200" y="156" font-size="16" fill="#0f172a">mediana del promedio simulado</text>
+<line x1="150" y1="185" x2="190" y2="185" stroke="#2563eb" stroke-width="3" stroke-dasharray="8 5"/>
+<text x="200" y="191" font-size="16" fill="#0f172a">logaritmo en base 2 de n</text>
+<text x="500" y="525" font-size="16" text-anchor="middle" fill="#475569">Mediana de 31 repeticiones por tamaño; pago X = 2^K con P(K = k) = 2^(-k).</text>
+</svg>
