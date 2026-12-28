@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Presupuesto de incertidumbre de una medición de anchura de casilla</title>
+<desc>Barras horizontales con los componentes de la incertidumbre de una medición ficticia, en milímetros: repetibilidad de la media 0,0037; resolución del calibre 0,0029; calibración del certificado 0,0100; incertidumbre combinada 0,0110; incertidumbre expandida con k igual a 2, 0,0221.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Presupuesto de incertidumbre (valores de ejemplo, en mm)</text>
+<text x="500" y="64" font-size="16" text-anchor="middle" fill="#475569">Los componentes independientes se combinan en cuadratura, no se suman</text>
+<g font-size="16" fill="#0f172a" text-anchor="end">
+<text x="330" y="124">repetibilidad de la media u_A</text>
+<text x="330" y="194">resolución del calibre u_res</text>
+<text x="330" y="264">calibración (certificado) u_cal</text>
+<text x="330" y="354">combinada u_c (en cuadratura)</text>
+<text x="330" y="424">expandida U = 2 · u_c</text>
+</g>
+<rect x="350" y="100" width="94" height="34" fill="#6366f1"/>
+<rect x="350" y="170" width="73" height="34" fill="#6366f1"/>
+<rect x="350" y="240" width="253" height="34" fill="#6366f1"/>
+<rect x="350" y="330" width="279" height="34" fill="#0ea5e9"/>
+<rect x="350" y="400" width="560" height="34" fill="#16a34a"/>
+<g font-size="16" font-weight="bold" fill="#0f172a">
+<text x="454" y="124">0,0037</text>
+<text x="433" y="194">0,0029</text>
+<text x="613" y="264">0,0100</text>
+<text x="639" y="354">0,0110</text>
+<text x="780" y="424" fill="#ffffff">0,0221</text>
+</g>
+<line x1="350" y1="85" x2="350" y2="445" stroke="#334155" stroke-width="2"/>
+<line x1="350" y1="298" x2="900" y2="298" stroke="#94a3b8" stroke-width="2" stroke-dasharray="6 5"/>
+<rect x="100" y="470" width="800" height="70" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="500" y="500" font-size="17" text-anchor="middle" fill="#0f172a">Domina el componente mayor: la calibración. Repetir más lecturas</text>
+<text x="500" y="524" font-size="17" text-anchor="middle" fill="#0f172a">reduce u_A, pero no mejora el certificado del instrumento.</text>
+</svg>

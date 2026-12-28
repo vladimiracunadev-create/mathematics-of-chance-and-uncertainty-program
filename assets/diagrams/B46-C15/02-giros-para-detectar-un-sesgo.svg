@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Giros necesarios para detectar una casilla sesgada</title>
+<desc>Barras horizontales con el número de giros que hacen falta, con potencia del 80 por ciento, para detectar una casilla cuya probabilidad es mayor que 1/37 en 50, 25, 10 y 2,78 por ciento. Para una casilla con nivel 0,05: 1.282; 4.837; 29.066 y 368.565. Si se vigilan las 37 casillas con nivel 0,05/37: 2.575; 9.885; 60.113 y 766.982. La longitud de la barra es proporcional al logaritmo.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cuántos giros hacen falta para ver un sesgo (potencia 80 %)</text>
+<text x="500" y="64" font-size="16" text-anchor="middle" fill="#475569">Longitud de la barra proporcional al logaritmo del número de giros</text>
+<g font-size="16" fill="#0f172a" text-anchor="end" font-weight="bold">
+<text x="240" y="118">sesgo +50 %</text>
+<text x="240" y="208">sesgo +25 %</text>
+<text x="240" y="298">sesgo +10 %</text>
+<text x="240" y="388">sesgo +2,78 %</text>
+</g>
+<rect x="260" y="90" width="166" height="32" fill="#6366f1"/>
+<rect x="260" y="126" width="212" height="32" fill="#f59e0b"/>
+<rect x="260" y="180" width="253" height="32" fill="#6366f1"/>
+<rect x="260" y="216" width="299" height="32" fill="#f59e0b"/>
+<rect x="260" y="270" width="369" height="32" fill="#6366f1"/>
+<rect x="260" y="306" width="417" height="32" fill="#f59e0b"/>
+<rect x="260" y="360" width="535" height="32" fill="#6366f1"/>
+<rect x="260" y="396" width="583" height="32" fill="#f59e0b"/>
+<g font-size="16" fill="#0f172a" font-weight="bold">
+<text x="436" y="112">1.282</text>
+<text x="482" y="148">2.575</text>
+<text x="523" y="202">4.837</text>
+<text x="569" y="238">9.885</text>
+<text x="639" y="292">29.066</text>
+<text x="687" y="328">60.113</text>
+<text x="805" y="382">368.565</text>
+<text x="853" y="418">766.982</text>
+</g>
+<line x1="260" y1="80" x2="260" y2="440" stroke="#334155" stroke-width="2"/>
+<rect x="180" y="460" width="22" height="22" fill="#6366f1"/>
+<text x="210" y="478" font-size="16" fill="#0f172a">una casilla elegida de antemano (nivel 0,05)</text>
+<rect x="180" y="492" width="22" height="22" fill="#f59e0b"/>
+<text x="210" y="510" font-size="16" fill="#0f172a">cualquiera de las 37 (nivel 0,05 dividido entre 37)</text>
+<text x="500" y="545" font-size="16" fill="#475569" text-anchor="middle">Mirar todas las casillas y quedarse con la más extrema obliga a duplicar o más los giros</text>
+</svg>

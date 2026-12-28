@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Espacio fino de 37 casillas y espacio grueso de tres colores</title>
+<desc>A la izquierda, el espacio fino con 37 resultados equiprobables de 1/37 cada uno y 2 elevado a 37 sucesos. A la derecha, el espacio grueso con tres resultados, rojo y negro de 18/37 y verde de 1/37, y solo 8 sucesos. Una flecha indica que cada casilla se asigna a su color.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Mismo giro, dos descripciones</text>
+<rect x="40" y="80" width="400" height="400" fill="#ffffff" stroke="#334155" stroke-width="3"/>
+<text x="240" y="115" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Espacio fino</text>
+<text x="240" y="145" font-size="18" text-anchor="middle" fill="#0f172a">37 resultados: 0, 1, ..., 36</text>
+<text x="240" y="195" font-size="18" text-anchor="middle" fill="#0f172a">Cada uno con probabilidad 1/37</text>
+<text x="240" y="245" font-size="18" text-anchor="middle" fill="#0f172a">Sucesos posibles: 2^37</text>
+<text x="240" y="271" font-size="18" text-anchor="middle" fill="#0f172a">= 137.438.953.472</text>
+<text x="240" y="330" font-size="18" text-anchor="middle" fill="#0f172a">Distingue el 17 del 29, aunque</text>
+<text x="240" y="356" font-size="18" text-anchor="middle" fill="#0f172a">ambos sean negro e impar</text>
+<text x="240" y="430" font-size="16" text-anchor="middle" fill="#475569">Sirve para cualquier apuesta del tapete</text>
+<line x1="450" y1="280" x2="550" y2="280" stroke="#334155" stroke-width="4"/>
+<polygon points="550,266 578,280 550,294" fill="#334155"/>
+<text x="500" y="262" font-size="16" text-anchor="middle" fill="#475569">color</text>
+<rect x="590" y="80" width="370" height="400" fill="#ffffff" stroke="#334155" stroke-width="3"/>
+<text x="775" y="115" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Espacio grueso</text>
+<text x="775" y="145" font-size="18" text-anchor="middle" fill="#0f172a">3 resultados: R, N, V</text>
+<rect x="640" y="175" width="270" height="44" fill="#dc2626"/>
+<text x="775" y="205" font-size="18" text-anchor="middle" fill="#ffffff">Rojo: 18/37</text>
+<rect x="640" y="235" width="270" height="44" fill="#1e293b"/>
+<text x="775" y="265" font-size="18" text-anchor="middle" fill="#ffffff">Negro: 18/37</text>
+<rect x="640" y="295" width="40" height="44" fill="#16a34a"/>
+<text x="700" y="325" font-size="18" fill="#0f172a">Verde: 1/37</text>
+<text x="775" y="385" font-size="18" text-anchor="middle" fill="#0f172a">Sucesos posibles: 2^3 = 8</text>
+<text x="775" y="430" font-size="16" text-anchor="middle" fill="#475569">Basta para apuestas de color,</text>
+<text x="775" y="454" font-size="16" text-anchor="middle" fill="#475569">pero no para un pleno</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#475569">Al agrupar se pierde información: del color no se puede recuperar el número.</text>
+</svg>

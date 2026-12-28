@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Giros necesarios para detectar un sesgo cuando hay anotaciones al azar</title>
+<desc>Columnas con el número de giros necesarios para detectar un sesgo real de 25 por ciento en una casilla, con potencia 80 por ciento, según la proporción e de anotaciones hechas al azar: e=0, 4.837 giros; 0,02, 5.030; 0,05, 5.343; 0,10, 5.934; 0,20, 7.462. Los factores son 1,00; 1,04; 1,10; 1,23 y 1,54.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">El error aleatorio de anotación diluye un sesgo real</text>
+<text x="500" y="64" font-size="16" text-anchor="middle" fill="#475569">Giros necesarios para ver un sesgo de +25 % en una casilla (potencia 80 %, nivel 0,05)</text>
+<line x1="90" y1="430" x2="930" y2="430" stroke="#334155" stroke-width="2"/>
+<rect x="130" y="236" width="110" height="194" fill="#16a34a"/>
+<rect x="300" y="228" width="110" height="202" fill="#65a30d"/>
+<rect x="470" y="215" width="110" height="215" fill="#ca8a04"/>
+<rect x="640" y="191" width="110" height="239" fill="#ea580c"/>
+<rect x="810" y="130" width="110" height="300" fill="#dc2626"/>
+<g font-size="18" font-weight="bold" fill="#ffffff" text-anchor="middle">
+<text x="185" y="340">4.837</text>
+<text x="355" y="340">5.030</text>
+<text x="525" y="340">5.343</text>
+<text x="695" y="340">5.934</text>
+<text x="865" y="340">7.462</text>
+</g>
+<g font-size="17" font-weight="bold" fill="#0f172a" text-anchor="middle">
+<text x="185" y="226">×1,00</text>
+<text x="355" y="218">×1,04</text>
+<text x="525" y="205">×1,10</text>
+<text x="695" y="181">×1,23</text>
+<text x="865" y="120">×1,54</text>
+</g>
+<g font-size="16" fill="#0f172a" text-anchor="middle">
+<text x="185" y="456">e = 0</text>
+<text x="355" y="456">e = 0,02</text>
+<text x="525" y="456">e = 0,05</text>
+<text x="695" y="456">e = 0,10</text>
+<text x="865" y="456">e = 0,20</text>
+<text x="525" y="480" fill="#475569">proporción de giros anotados con una casilla al azar</text>
+</g>
+<rect x="100" y="495" width="800" height="50" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="500" y="526" font-size="17" text-anchor="middle" fill="#0f172a">Sesgo observado = (1 − e) × sesgo real: el error al azar resta potencia, no inventa hallazgos.</text>
+</svg>

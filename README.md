@@ -4,7 +4,7 @@
 
 ![Portada del programa: bloques, clases previstas, clases desarrolladas y laboratorios](assets/diagramas/portada.svg)
 
-## **108 bloques · 2.743 clases previstas · 1103 ya escritas**
+## **108 bloques · 2.743 clases previstas · 1126 ya escritas**
 
 **Programa de Aprendizaje e Investigación en Matemática del Azar, la Incertidumbre y la Computación Inteligente.**
 Combinatoria, probabilidad, estadística, simulación, optimización, historia, regulación, inteligencia artificial, computación cuántica, seguridad y patrimonio — con las loterías, los casinos, la hípica y los deportes como **objetos de estudio**, no de apuesta.
@@ -16,7 +16,7 @@ Combinatoria, probabilidad, estadística, simulación, optimización, historia, 
 [![Versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=for-the-badge)](CHANGELOG.md)
 [![Bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=for-the-badge)](curriculum/README.md)
 [![Clases previstas](https://img.shields.io/badge/clases%20previstas-2.743-1f6feb?style=for-the-badge)](curriculum/README.md)
-[![Desarrolladas](https://img.shields.io/badge/desarrolladas-1103-2e8b57?style=for-the-badge)](docs/status.md)
+[![Desarrolladas](https://img.shields.io/badge/desarrolladas-1126-2e8b57?style=for-the-badge)](docs/status.md)
 [![Laboratorios](https://img.shields.io/badge/laboratorios-20-e67e22?style=for-the-badge)](laboratories/README.md)
 [![Idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=for-the-badge)](README.md)
 [![Código](https://img.shields.io/badge/código-MIT-3fb950?style=for-the-badge)](LICENSE)
@@ -52,7 +52,7 @@ Combinatoria, probabilidad, estadística, simulación, optimización, historia, 
 > **Esto es un programa de aprendizaje e investigación.** No permite apostar, no predice sorteos genuinamente aleatorios, no es asesoría financiera ni jurídica y no se conecta a operadores, bancos ni exchanges. Lee el [aviso](DISCLAIMER.md).
 
 > [!NOTE]
-> **Estado honesto:** el temario está completo (108 bloques, 2.743 clases previstas), pero **solo 1103 clases están desarrolladas** (los bloques B01 a B45) y ninguna está aún revisada por una persona experta. Cada ficha muestra su estado. Véase el [estado del programa](docs/status.md).
+> **Estado honesto:** el temario está completo (108 bloques, 2.743 clases previstas), pero **solo 1126 clases están desarrolladas** (los bloques B01 a B46) y ninguna está aún revisada por una persona experta. Cada ficha muestra su estado. Véase el [estado del programa](docs/status.md).
 
 ## 👋 ¿Primera vez aquí?
 
@@ -81,7 +81,7 @@ Hay **tres niveles** y una sola palabra para la unidad de estudio: **clase**.
 | 📄 **Clase** | Un documento de estudio con un objetivo propio (p. ej. B01-C03 Decimales) | **2.743 previstas** |
 
 - Cada clase **prevista** es hoy una *ficha*: título, lugar en la ruta y prerrequisitos. La clase solo se escribe completa (≥ 5.000 palabras, 3 diagramas, 5 ejercicios resueltos, fuentes) cuando se **desarrolla**.
-- Hoy hay **1103 clases desarrolladas** (los bloques B01 a B45) y **1.640 fichas** pendientes. Ninguna está aún revisada por una persona.
+- Hoy hay **1126 clases desarrolladas** (los bloques B01 a B46) y **1.617 fichas** pendientes. Ninguna está aún revisada por una persona.
 - **No es lo mismo** «2.743 clases previstas» que «2.743 clases escritas». Antes algunos documentos las llamaban «unidades»: es lo mismo que una clase prevista.
 - Cada bloque tiene un **número distinto de clases**, según su tema: va de 14 (B100) a 43 (B104). Ejemplos: B01 Aritmética, 20; B03 Funciones y cálculo, 28; B13 Cobertura combinatoria, 30; B16 Probabilidad clásica, 28; B41 Loterías: diseño, 26; B104 Inversiones, 43. Lista completa: [Clases por bloque](docs/CLASES-POR-BLOQUE.md).
 
@@ -89,7 +89,7 @@ Hay **tres niveles** y una sola palabra para la unidad de estudio: **clase**.
 flowchart TD
     P["📦 Programa<br/>1"] --> B["🗂️ Bloques<br/>108"]
     B --> C["📄 Clases previstas<br/>2.743"]
-    C --> D["✅ Desarrolladas<br/>1103"]
+    C --> D["✅ Desarrolladas<br/>1126"]
     D --> R["🔎 Revisadas por una persona<br/>0"]
 ```
 
@@ -151,7 +151,7 @@ Entra a cualquier bloque con un clic. Dentro de cada uno encontrarás las barras
 | [B43](curriculum/B43/README.md) | [Loterías de América](curriculum/B43/README.md) | 17 | ✅ 17 de 17 | 📘 guía de estudio + [autoevaluación](curriculum/B43/AUTOEVALUACION.md) |
 | [B44](curriculum/B44/README.md) | [Loterías de Europa](curriculum/B44/README.md) | 18 | ✅ 18 de 18 | 📘 guía de estudio + [autoevaluación](curriculum/B44/AUTOEVALUACION.md) |
 | [B45](curriculum/B45/README.md) | [Loterías de Asia y Oceanía](curriculum/B45/README.md) | 16 | ✅ 16 de 16 | 📘 guía de estudio + [autoevaluación](curriculum/B45/AUTOEVALUACION.md) |
-| [B46](curriculum/B46/README.md) | [Casinos y ruleta](curriculum/B46/README.md) | 23 | ⬜ pendiente | 📘 guía de estudio + [autoevaluación](curriculum/B46/AUTOEVALUACION.md) |
+| [B46](curriculum/B46/README.md) | [Casinos y ruleta](curriculum/B46/README.md) | 23 | ✅ 23 de 23 | 📘 guía de estudio + [autoevaluación](curriculum/B46/AUTOEVALUACION.md) |
 | [B47](curriculum/B47/README.md) | [Juegos de cartas](curriculum/B47/README.md) | 25 | ⬜ pendiente | 📘 guía de estudio + [autoevaluación](curriculum/B47/AUTOEVALUACION.md) |
 | [B48](curriculum/B48/README.md) | [Máquinas y juegos electrónicos](curriculum/B48/README.md) | 26 | ⬜ pendiente | 📘 guía de estudio + [autoevaluación](curriculum/B48/AUTOEVALUACION.md) |
 | [B49](curriculum/B49/README.md) | [Casinos digitales](curriculum/B49/README.md) | 26 | ⬜ pendiente | 📘 guía de estudio + [autoevaluación](curriculum/B49/AUTOEVALUACION.md) |

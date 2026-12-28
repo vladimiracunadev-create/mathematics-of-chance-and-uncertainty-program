@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>La estimación mejora con el número de réplicas</title>
+<desc>Tres puntos con barras de error alrededor de la probabilidad exacta de 18,76 por ciento de terminar con ganancia. Con 100 réplicas la estimación es 22,00 por ciento con error típico 4,14. Con 1.000 es 19,60 con 1,26. Con 10.000 es 18,83 con 0,39.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Estimar la probabilidad de terminar con ganancia</text>
+<text x="500" y="66" font-size="16" text-anchor="middle" fill="#475569">Cada punto es una estimación con ± 1 error típico; la línea es el valor exacto</text>
+<line x1="120" y1="440" x2="900" y2="440" stroke="#334155" stroke-width="2"/>
+<line x1="120" y1="100" x2="120" y2="440" stroke="#334155" stroke-width="2"/>
+<line x1="120" y1="327" x2="900" y2="327" stroke="#991b1b" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="900" y="316" font-size="16" text-anchor="end" fill="#991b1b" font-weight="bold">exacto 18,76 %</text>
+<text x="112" y="446" font-size="16" text-anchor="end" fill="#475569">10 %</text>
+<text x="112" y="306" font-size="16" text-anchor="end" fill="#475569">20 %</text>
+<text x="112" y="166" font-size="16" text-anchor="end" fill="#475569">30 %</text>
+<line x1="270" y1="224" x2="270" y2="340" stroke="#0f172a" stroke-width="3"/>
+<line x1="258" y1="224" x2="282" y2="224" stroke="#0f172a" stroke-width="3"/>
+<line x1="258" y1="340" x2="282" y2="340" stroke="#0f172a" stroke-width="3"/>
+<circle cx="270" cy="282" r="9" fill="#38bdf8" stroke="#334155" stroke-width="2"/>
+<text x="270" y="480" font-size="16" text-anchor="middle" fill="#0f172a">100 réplicas</text>
+<text x="270" y="504" font-size="16" text-anchor="middle" fill="#475569">22,00 % ± 4,14</text>
+<line x1="510" y1="297" x2="510" y2="333" stroke="#0f172a" stroke-width="3"/>
+<line x1="498" y1="297" x2="522" y2="297" stroke="#0f172a" stroke-width="3"/>
+<line x1="498" y1="333" x2="522" y2="333" stroke="#0f172a" stroke-width="3"/>
+<circle cx="510" cy="315" r="9" fill="#38bdf8" stroke="#334155" stroke-width="2"/>
+<text x="510" y="480" font-size="16" text-anchor="middle" fill="#0f172a">1.000 réplicas</text>
+<text x="510" y="504" font-size="16" text-anchor="middle" fill="#475569">19,60 % ± 1,26</text>
+<line x1="750" y1="320" x2="750" y2="331" stroke="#0f172a" stroke-width="3"/>
+<line x1="738" y1="320" x2="762" y2="320" stroke="#0f172a" stroke-width="3"/>
+<line x1="738" y1="331" x2="762" y2="331" stroke="#0f172a" stroke-width="3"/>
+<circle cx="750" cy="326" r="9" fill="#38bdf8" stroke="#334155" stroke-width="2"/>
+<text x="750" y="480" font-size="16" text-anchor="middle" fill="#0f172a">10.000 réplicas</text>
+<text x="750" y="504" font-size="16" text-anchor="middle" fill="#475569">18,83 % ± 0,39</text>
+<text x="500" y="540" font-size="16" text-anchor="middle" fill="#0f172a">El error típico cae como 1 sobre la raíz del número de réplicas</text>
+</svg>

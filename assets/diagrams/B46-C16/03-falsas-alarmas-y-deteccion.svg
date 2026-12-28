@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Falsas alarmas y detección según cómo se mire el registro</title>
+<desc>Barras horizontales de simulación. En una rueda ideal, falsa alarma: chi cuadrado global 0,052; elegir en la primera mitad y probar en la segunda 0,050; alguna casilla fuera de más o menos 1,96 desviaciones 0,829; elegir la mayor y probarla en los mismos datos 0,888. Con un sesgo de 25 por ciento en la casilla 17, detección: chi cuadrado global 0,202; casilla 17 elegida antes 0,783.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cómo se mire el registro cambia todo</text>
+<text x="500" y="64" font-size="16" text-anchor="middle" fill="#475569">Simulaciones con 3.700 giros por registro; longitud de la barra = proporción de registros</text>
+<text x="40" y="104" font-size="18" fill="#0f172a" font-weight="bold">Rueda ideal: proporción de falsas alarmas</text>
+<g font-size="16" fill="#0f172a" text-anchor="end">
+<text x="395" y="140">χ² global</text>
+<text x="395" y="184">elegir en la 1.ª mitad, probar en la 2.ª</text>
+<text x="395" y="228">alguna casilla fuera de ±1,96 sd</text>
+<text x="395" y="272">mayor casilla, en los mismos datos</text>
+</g>
+<rect x="410" y="118" width="29" height="30" fill="#16a34a"/>
+<rect x="410" y="162" width="28" height="30" fill="#16a34a"/>
+<rect x="410" y="206" width="464" height="30" fill="#dc2626"/>
+<rect x="410" y="250" width="497" height="30" fill="#dc2626"/>
+<g font-size="16" font-weight="bold" fill="#0f172a">
+<text x="447" y="140">0,052</text>
+<text x="446" y="184">0,050</text>
+<text x="800" y="228" fill="#ffffff">0,829</text>
+<text x="833" y="272" fill="#ffffff">0,888</text>
+</g>
+<text x="40" y="332" font-size="18" fill="#0f172a" font-weight="bold">Casilla 17 con +25 %: proporción de detecciones</text>
+<g font-size="16" fill="#0f172a" text-anchor="end">
+<text x="395" y="368">χ² global</text>
+<text x="395" y="412">casilla 17 elegida antes de mirar</text>
+</g>
+<rect x="410" y="346" width="113" height="30" fill="#2563eb"/>
+<rect x="410" y="390" width="438" height="30" fill="#2563eb"/>
+<g font-size="16" font-weight="bold" fill="#0f172a">
+<text x="531" y="368">0,202</text>
+<text x="756" y="412" fill="#ffffff">0,783</text>
+</g>
+<line x1="410" y1="105" x2="410" y2="430" stroke="#334155" stroke-width="2"/>
+<rect x="100" y="455" width="800" height="85" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="500" y="485" font-size="17" text-anchor="middle" fill="#0f172a">Elegir la casilla después de ver los datos casi garantiza una falsa alarma.</text>
+<text x="500" y="509" font-size="17" text-anchor="middle" fill="#0f172a">Elegirla antes, o confirmarla con datos nuevos, mantiene el 5 % prometido</text>
+<text x="500" y="531" font-size="17" text-anchor="middle" fill="#0f172a">y además detecta mucho más que la prueba global.</text>
+</svg>

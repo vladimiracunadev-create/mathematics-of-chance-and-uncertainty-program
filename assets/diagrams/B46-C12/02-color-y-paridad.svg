@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Color y paridad no son independientes dentro de una misma tirada</title>
+<desc>Tabla de dos por dos con las casillas numeradas: rojo e impar 10, rojo y par 8, negro e impar 8, negro y par 10. Debajo, barras con la probabilidad de rojo en general, 0,486, de rojo sabiendo que sale impar, 0,556, y de rojo sabiendo que sale par, 0,444.</desc>
+<rect width="1000" height="560" fill="#f4f7fb"/>
+<text x="500" y="38" font-size="24" font-weight="bold" text-anchor="middle" fill="#1f2a44">Dos categorías de una misma tirada pueden depender una de otra</text>
+<text x="500" y="64" font-size="15" text-anchor="middle" fill="#555">Casillas de la rueda europea, contadas con el programa de la clase</text>
+<text x="190" y="116" font-size="16" font-weight="bold" text-anchor="middle" fill="#1f2a44">Impar</text>
+<text x="350" y="116" font-size="16" font-weight="bold" text-anchor="middle" fill="#1f2a44">Par</text>
+<text x="86" y="176" font-size="16" font-weight="bold" text-anchor="middle" fill="#b3261e">Rojo</text>
+<text x="86" y="276" font-size="16" font-weight="bold" text-anchor="middle" fill="#2b2b2b">Negro</text>
+<rect x="120" y="126" width="140" height="90" rx="6" fill="#f6c9c5" stroke="#b3261e" stroke-width="2"/>
+<text x="190" y="170" font-size="26" font-weight="bold" text-anchor="middle" fill="#1f2a44">10</text>
+<text x="190" y="198" font-size="15" text-anchor="middle" fill="#333">casillas</text>
+<rect x="280" y="126" width="140" height="90" rx="6" fill="#fbe3e0" stroke="#b3261e" stroke-width="2"/>
+<text x="350" y="170" font-size="26" font-weight="bold" text-anchor="middle" fill="#1f2a44">8</text>
+<text x="350" y="198" font-size="15" text-anchor="middle" fill="#333">casillas</text>
+<rect x="120" y="226" width="140" height="90" rx="6" fill="#e6e6e6" stroke="#2b2b2b" stroke-width="2"/>
+<text x="190" y="270" font-size="26" font-weight="bold" text-anchor="middle" fill="#1f2a44">8</text>
+<text x="190" y="298" font-size="15" text-anchor="middle" fill="#333">casillas</text>
+<rect x="280" y="226" width="140" height="90" rx="6" fill="#cfcfcf" stroke="#2b2b2b" stroke-width="2"/>
+<text x="350" y="270" font-size="26" font-weight="bold" text-anchor="middle" fill="#1f2a44">10</text>
+<text x="350" y="298" font-size="15" text-anchor="middle" fill="#333">casillas</text>
+<text x="270" y="346" font-size="15" text-anchor="middle" fill="#333">Más el cero: 10 + 8 + 8 + 10 + 1 = 37</text>
+<rect x="470" y="110" width="490" height="230" rx="10" fill="#ffffff" stroke="#1f6feb"/>
+<text x="715" y="140" font-size="17" font-weight="bold" text-anchor="middle" fill="#1f2a44">Si fueran independientes</text>
+<text x="490" y="172" font-size="16" fill="#222">Entre las 36 casillas numeradas habría</text>
+<text x="490" y="196" font-size="16" fill="#222">9, 9, 9 y 9 en cada celda, porque 18 por 18</text>
+<text x="490" y="220" font-size="16" fill="#222">dividido entre 36 vale 9.</text>
+<text x="490" y="258" font-size="16" fill="#222">Hay 10, 8, 8 y 10: un desvío de una casilla</text>
+<text x="490" y="282" font-size="16" fill="#222">que aparece por cómo se colorearon los</text>
+<text x="490" y="306" font-size="16" fill="#222">números, no por ninguna dinámica del giro.</text>
+<text x="100" y="392" font-size="17" font-weight="bold" fill="#1f2a44">Probabilidad de rojo en la misma tirada</text>
+<rect x="320" y="408" width="316" height="28" rx="4" fill="#b3261e"/>
+<text x="100" y="428" font-size="16" fill="#222">En general</text>
+<text x="650" y="428" font-size="16" font-weight="bold" fill="#1f2a44">18/37 = 0,486</text>
+<rect x="320" y="446" width="361" height="28" rx="4" fill="#d9622b"/>
+<text x="100" y="466" font-size="16" fill="#222">Sabiendo que sale impar</text>
+<text x="695" y="466" font-size="16" font-weight="bold" fill="#1f2a44">10/18 = 0,556</text>
+<rect x="320" y="484" width="289" height="28" rx="4" fill="#6aa84f"/>
+<text x="100" y="504" font-size="16" fill="#222">Sabiendo que sale par</text>
+<text x="623" y="504" font-size="16" font-weight="bold" fill="#1f2a44">8/18 = 0,444</text>
+<text x="500" y="540" font-size="15" text-anchor="middle" fill="#555">Esa dependencia describe cómo se reparten las casillas en una tirada; no dice nada sobre la tirada siguiente.</text>
+</svg>

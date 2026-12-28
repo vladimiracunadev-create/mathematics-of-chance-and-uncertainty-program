@@ -3,9 +3,9 @@
 
 # 📘 Bloque 48 — Máquinas y juegos electrónicos
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 1103 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 1126 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-1103-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-1126-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -124,29 +124,29 @@ Las clases se numeran de forma consecutiva, de C01 a C26, en el mismo orden en q
 | [B48-C01 — RNG](B48-C01.md) | ✅ desarrollada | B18, B20 |
 | [B48-C02 — Tablas de premios](B48-C02.md) | ✅ desarrollada | B18, B20 |
 | [B48-C03 — RTP](B48-C03.md) | ✅ desarrollada | B18, B20 |
-| [B48-C04 — Volatilidad](B48-C04.md) | 📝 ficha (por desarrollar) | B18, B20 |
-| [B48-C05 — Frecuencia de pago](B48-C05.md) | 📝 ficha (por desarrollar) | B18, B20 |
-| [B48-C06 — Eventos bonus](B48-C06.md) | 📝 ficha (por desarrollar) | B18, B20 |
+| [B48-C04 — Volatilidad](B48-C04.md) | ✅ desarrollada | B18, B20 |
+| [B48-C05 — Frecuencia de pago](B48-C05.md) | ✅ desarrollada | B18, B20 |
+| [B48-C06 — Eventos bonus](B48-C06.md) | ✅ desarrollada | B18, B20 |
 | [B48-C07 — Diseño de interfaces](B48-C07.md) | 📝 ficha (por desarrollar) | B18, B20 |
 | [B48-C08 — Certificación](B48-C08.md) | ✅ desarrollada | B18, B20 |
 | [B48-C09 — Pruebas estadísticas](B48-C09.md) | ✅ desarrollada | B18, B20 |
 | [B48-C10 — Transparencia](B48-C10.md) | ✅ desarrollada | B18, B20 |
-| [B48-C11 — Máquinas de estados y resultados](B48-C11.md) | 📝 ficha (por desarrollar) | B18, B20 |
-| [B48-C12 — Distribuciones de premios discretas](B48-C12.md) | 📝 ficha (por desarrollar) | B18, B20 |
-| [B48-C13 — Volatilidad y frecuencia de resultados](B48-C13.md) | 📝 ficha (por desarrollar) | B18, B20 |
+| [B48-C11 — Máquinas de estados y resultados](B48-C11.md) | ✅ desarrollada | B18, B20 |
+| [B48-C12 — Distribuciones de premios discretas](B48-C12.md) | ✅ desarrollada | B18, B20 |
+| [B48-C13 — Volatilidad y frecuencia de resultados](B48-C13.md) | ✅ desarrollada | B18, B20 |
 | [B48-C14 — Retorno teórico versus observado](B48-C14.md) | ✅ desarrollada | B18, B20 |
 | [B48-C15 — Intervalos para RTP observado](B48-C15.md) | ✅ desarrollada | B18, B20 |
 | [B48-C16 — Eventos raros y jackpots](B48-C16.md) | ✅ desarrollada | B18, B20 |
-| [B48-C17 — Premios acumulados y obligaciones](B48-C17.md) | 📝 ficha (por desarrollar) | B18, B20 |
-| [B48-C18 — Separación de lógica de juego y presentación](B48-C18.md) | 📝 ficha (por desarrollar) | B18, B20 |
-| [B48-C19 — RNG físico y criptográfico](B48-C19.md) | 📝 ficha (por desarrollar) | B18, B20 |
-| [B48-C20 — Versionado de tablas de premios](B48-C20.md) | 📝 ficha (por desarrollar) | B18, B20 |
+| [B48-C17 — Premios acumulados y obligaciones](B48-C17.md) | ✅ desarrollada | B18, B20 |
+| [B48-C18 — Separación de lógica de juego y presentación](B48-C18.md) | ✅ desarrollada | B18, B20 |
+| [B48-C19 — RNG físico y criptográfico](B48-C19.md) | ✅ desarrollada | B18, B20 |
+| [B48-C20 — Versionado de tablas de premios](B48-C20.md) | ✅ desarrollada | B18, B20 |
 | [B48-C21 — Pruebas de conformidad](B48-C21.md) | ✅ desarrollada | B18, B20 |
 | [B48-C22 — Auditoría de eventos y registros](B48-C22.md) | ✅ desarrollada | B18, B20 |
 | [B48-C23 — Interfaces y percepción de casi acierto](B48-C23.md) | ✅ desarrollada | B18, B20 |
-| [B48-C24 — Accesibilidad y protección de menores](B48-C24.md) | 📝 ficha (por desarrollar) | B18, B20 |
-| [B48-C25 — Verificación independiente de cambios](B48-C25.md) | 📝 ficha (por desarrollar) | B18, B20 |
-| [B48-C26 — Impacto de diseño sobre bienestar](B48-C26.md) | 📝 ficha (por desarrollar) | B18, B20 |
+| [B48-C24 — Accesibilidad y protección de menores](B48-C24.md) | ✅ desarrollada | B18, B20 |
+| [B48-C25 — Verificación independiente de cambios](B48-C25.md) | ✅ desarrollada | B18, B20 |
+| [B48-C26 — Impacto de diseño sobre bienestar](B48-C26.md) | ✅ desarrollada | B18, B20 |
 <!-- clases:fin -->
 
 ## Clase por clase

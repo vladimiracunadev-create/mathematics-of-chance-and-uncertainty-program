@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Decisión de conformidad con banda de guarda</title>
+<desc>Recta de medidas en milímetros. La zona de tolerancia va de 29,95 a 30,05. La zona de aceptación con banda de guarda va de 29,972 a 30,028. La lectura media es 30,040 y su intervalo de incertidumbre va de 30,018 a 30,062, que cruza el límite superior de tolerancia. El valor verdadero, 30,024, solo se conoce en la simulación.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Una lectura dentro de tolerancia no basta para aceptar</text>
+<text x="500" y="64" font-size="16" text-anchor="middle" fill="#475569">Anchura de una casilla en mm (valores de ejemplo); tolerancia ±0,050 sobre 30,000</text>
+<rect x="140" y="150" width="600" height="60" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<rect x="272" y="150" width="336" height="60" fill="#4ade80" stroke="#334155" stroke-width="2"/>
+<text x="440" y="188" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">aceptación con banda de guarda</text>
+<text x="190" y="136" font-size="16" fill="#0f172a">zona de tolerancia 29,950 a 30,050</text>
+<line x1="440" y1="212" x2="440" y2="226" stroke="#0f172a" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="434" y="246" font-size="16" text-anchor="end" fill="#0f172a">nominal 30,000</text>
+<line x1="548" y1="300" x2="812" y2="300" stroke="#dc2626" stroke-width="5"/>
+<line x1="548" y1="286" x2="548" y2="314" stroke="#dc2626" stroke-width="5"/>
+<line x1="812" y1="286" x2="812" y2="314" stroke="#dc2626" stroke-width="5"/>
+<circle cx="680" cy="300" r="9" fill="#dc2626"/>
+<text x="680" y="352" font-size="16" text-anchor="middle" fill="#0f172a">lectura media 30,040</text>
+<text x="680" y="376" font-size="16" text-anchor="middle" fill="#0f172a">intervalo 30,018 a 30,062</text>
+<line x1="740" y1="150" x2="740" y2="325" stroke="#b91c1c" stroke-width="3"/>
+<text x="746" y="240" font-size="16" fill="#b91c1c">límite superior</text>
+<text x="746" y="262" font-size="16" fill="#b91c1c">30,050</text>
+<polygon points="504,212 496,228 512,228" fill="#7c3aed"/>
+<line x1="504" y1="228" x2="504" y2="452" stroke="#7c3aed" stroke-width="3" stroke-dasharray="5 4"/>
+<text x="504" y="470" font-size="16" text-anchor="middle" fill="#7c3aed">valor verdadero 30,024 (solo se sabe en la simulación)</text>
+<g font-size="16" fill="#475569" text-anchor="middle">
+<text x="140" y="116">29,95</text>
+<text x="740" y="116">30,05</text>
+</g>
+<rect x="100" y="490" width="800" height="55" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="500" y="523" font-size="17" text-anchor="middle" fill="#0f172a">El intervalo cruza el límite: con esta lectura no se puede declarar conforme.</text>
+</svg>

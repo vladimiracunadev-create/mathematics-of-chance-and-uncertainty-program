@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Descomposición de la varianza de dos apuestas hechas en el mismo giro</title>
+<desc>Tres filas que aplican Var(X+Y) = Var(X) + Var(Y) + 2 Cov(X,Y). Rojo y pleno 17: 0,9993 + 34,0804 − 1,8934 = 33,1863. Negro y pleno 17: 0,9993 + 34,0804 + 1,9985 = 37,0782. Rojo y negro: 0,9993 + 0,9993 − 1,8934 = 0,1052.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Var(X+Y) = Var(X) + Var(Y) + 2·Cov(X,Y)</text>
+<text x="500" y="68" font-size="16" text-anchor="middle" fill="#475569">Dos apuestas de una ficha sobre el mismo giro de la ruleta europea (el 17 es negro)</text>
+<g font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold">
+<text x="130" y="116">Var X</text>
+<text x="330" y="116">Var Y</text>
+<text x="530" y="116">2·Cov</text>
+<text x="760" y="116">Var (X+Y)</text>
+</g>
+<g font-size="17" fill="#0f172a" text-anchor="middle">
+<rect x="50" y="130" width="160" height="70" fill="#dbeafe" stroke="#334155" stroke-width="2"/>
+<rect x="250" y="130" width="160" height="70" fill="#dbeafe" stroke="#334155" stroke-width="2"/>
+<rect x="450" y="130" width="160" height="70" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<rect x="650" y="130" width="220" height="70" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="130" y="160">0,9993</text><text x="130" y="184" font-size="15">rojo</text>
+<text x="330" y="160">34,0804</text><text x="330" y="184" font-size="15">pleno 17</text>
+<text x="530" y="160">−1,8934</text><text x="530" y="184" font-size="15">cov negativa</text>
+<text x="760" y="170" font-weight="bold">33,1863</text>
+<rect x="50" y="240" width="160" height="70" fill="#dbeafe" stroke="#334155" stroke-width="2"/>
+<rect x="250" y="240" width="160" height="70" fill="#dbeafe" stroke="#334155" stroke-width="2"/>
+<rect x="450" y="240" width="160" height="70" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<rect x="650" y="240" width="220" height="70" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="130" y="270">0,9993</text><text x="130" y="294" font-size="15">negro</text>
+<text x="330" y="270">34,0804</text><text x="330" y="294" font-size="15">pleno 17</text>
+<text x="530" y="270">+1,9985</text><text x="530" y="294" font-size="15">cov positiva</text>
+<text x="760" y="280" font-weight="bold">37,0782</text>
+<rect x="50" y="350" width="160" height="70" fill="#dbeafe" stroke="#334155" stroke-width="2"/>
+<rect x="250" y="350" width="160" height="70" fill="#dbeafe" stroke="#334155" stroke-width="2"/>
+<rect x="450" y="350" width="160" height="70" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<rect x="650" y="350" width="220" height="70" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="130" y="380">0,9993</text><text x="130" y="404" font-size="15">rojo</text>
+<text x="330" y="380">0,9993</text><text x="330" y="404" font-size="15">negro</text>
+<text x="530" y="380">−1,8934</text><text x="530" y="404" font-size="15">cov negativa</text>
+<text x="760" y="390" font-weight="bold">0,1052</text>
+</g>
+<g font-size="22" fill="#0f172a" text-anchor="middle">
+<text x="230" y="176">+</text><text x="430" y="176">+</text><text x="630" y="176">=</text>
+<text x="230" y="286">+</text><text x="430" y="286">+</text><text x="630" y="286">=</text>
+<text x="230" y="396">+</text><text x="430" y="396">+</text><text x="630" y="396">=</text>
+</g>
+<rect x="100" y="455" width="800" height="80" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="500" y="486" font-size="17" text-anchor="middle" fill="#0f172a">Cuando una apuesta compensa a la otra (rojo y negro casi se anulan) la covarianza</text>
+<text x="500" y="512" font-size="17" text-anchor="middle" fill="#0f172a">es negativa y la varianza total cae; cuando se solapan (negro y pleno 17) sube.</text>
+</svg>

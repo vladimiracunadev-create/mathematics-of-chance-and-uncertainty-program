@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Rueda mecánica y rueda digital: de dónde viene el azar y qué se audita</title>
+<desc>Dos columnas comparan una rueda mecánica y una digital. Para cada una se indica la fuente del azar, qué puede fallar y qué se revisa: nivel, desgaste e inspección en la mecánica; semilla, algoritmo, mapeo a casillas, registro y pruebas estadísticas en la digital.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Dos formas de producir un número entre 0 y 36</text>
+<rect x="40" y="62" width="430" height="56" rx="8" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="255" y="97" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Rueda mecánica</text>
+<rect x="530" y="62" width="430" height="56" rx="8" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="745" y="97" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Rueda digital</text>
+<text x="255" y="156" font-size="16" text-anchor="middle" fill="#475569" font-weight="bold">Fuente del azar</text>
+<rect x="40" y="166" width="430" height="64" rx="8" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="255" y="194" font-size="16" text-anchor="middle" fill="#0f172a">Bola y rueda: dinámica física</text>
+<text x="255" y="216" font-size="16" text-anchor="middle" fill="#0f172a">con sensibilidad a las condiciones iniciales</text>
+<text x="745" y="156" font-size="16" text-anchor="middle" fill="#475569" font-weight="bold">Fuente del azar</text>
+<rect x="530" y="166" width="430" height="64" rx="8" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="745" y="194" font-size="16" text-anchor="middle" fill="#0f172a">Algoritmo determinista (generador)</text>
+<text x="745" y="216" font-size="16" text-anchor="middle" fill="#0f172a">que parte de una semilla</text>
+<text x="255" y="262" font-size="16" text-anchor="middle" fill="#475569" font-weight="bold">Qué puede fallar</text>
+<rect x="40" y="272" width="430" height="84" rx="8" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="255" y="300" font-size="16" text-anchor="middle" fill="#0f172a">Desnivel, desgaste, holgura de casillas</text>
+<text x="255" y="322" font-size="16" text-anchor="middle" fill="#0f172a">Un sesgo físico pequeño y persistente</text>
+<text x="255" y="344" font-size="16" text-anchor="middle" fill="#0f172a">que cambia algunas probabilidades</text>
+<text x="745" y="262" font-size="16" text-anchor="middle" fill="#475569" font-weight="bold">Qué puede fallar</text>
+<rect x="530" y="272" width="430" height="84" rx="8" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="745" y="300" font-size="16" text-anchor="middle" fill="#0f172a">Periodo corto, sesgo de módulo,</text>
+<text x="745" y="322" font-size="16" text-anchor="middle" fill="#0f172a">dependencia entre giros, semilla</text>
+<text x="745" y="344" font-size="16" text-anchor="middle" fill="#0f172a">predecible o código mal escrito</text>
+<text x="255" y="388" font-size="16" text-anchor="middle" fill="#475569" font-weight="bold">Qué se revisa</text>
+<rect x="40" y="398" width="430" height="84" rx="8" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="255" y="426" font-size="16" text-anchor="middle" fill="#0f172a">Nivelación, inspección de la rueda</text>
+<text x="255" y="448" font-size="16" text-anchor="middle" fill="#0f172a">y conteos de resultados con su margen</text>
+<text x="255" y="470" font-size="16" text-anchor="middle" fill="#0f172a">de error</text>
+<text x="745" y="388" font-size="16" text-anchor="middle" fill="#475569" font-weight="bold">Qué se revisa</text>
+<rect x="530" y="398" width="430" height="84" rx="8" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="745" y="426" font-size="16" text-anchor="middle" fill="#0f172a">Código y proceso, mapeo a casillas,</text>
+<text x="745" y="448" font-size="16" text-anchor="middle" fill="#0f172a">registro de giros y pruebas</text>
+<text x="745" y="470" font-size="16" text-anchor="middle" fill="#0f172a">estadísticas de uniformidad e independencia</text>
+<text x="500" y="520" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Ninguna de las dos se puede predecir ni se vuelve «amañada» por ser digital</text>
+</svg>

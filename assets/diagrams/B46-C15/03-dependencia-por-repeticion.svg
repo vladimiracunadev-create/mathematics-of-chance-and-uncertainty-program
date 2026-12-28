@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Un modelo hipotético de dependencia por repetición</title>
+<desc>A la izquierda, el esquema del modelo: tras cada giro, con probabilidad a se repite la casilla anterior y con probabilidad 1 menos a se sortea de nuevo entre las 37 casillas. A la derecha, una tabla con tres valores de a: 0, 0,02 y 0,10; la probabilidad de repetir es 0,0270, 0,0465 y 0,1243; la varianza del neto total tras mil giros a un número es 34.080, 35.470 y 41.645, es decir, 1,00, 1,04 y 1,22 veces la del caso independiente. La esperanza sin condicionar sigue siendo menos 1/37.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Dependencia hipotética: repetir la casilla anterior</text>
+<rect x="40" y="80" width="300" height="70" rx="10" fill="#dbeafe" stroke="#334155" stroke-width="2"/>
+<text x="190" y="122" font-size="18" text-anchor="middle" fill="#0f172a">casilla del giro anterior</text>
+<line x1="110" y1="150" x2="110" y2="230" stroke="#334155" stroke-width="3"/>
+<line x1="270" y1="150" x2="270" y2="230" stroke="#334155" stroke-width="3"/>
+<polygon points="110,236 102,222 118,222" fill="#334155"/>
+<polygon points="270,236 262,222 278,222" fill="#334155"/>
+<text x="100" y="196" font-size="16" fill="#0f172a" text-anchor="end">prob. a</text>
+<text x="280" y="196" font-size="16" fill="#0f172a">prob. 1 − a</text>
+<rect x="30" y="240" width="170" height="90" rx="10" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="115" y="278" font-size="17" text-anchor="middle" fill="#0f172a">se repite</text>
+<text x="115" y="304" font-size="17" text-anchor="middle" fill="#0f172a">la casilla</text>
+<rect x="215" y="240" width="170" height="90" rx="10" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="300" y="272" font-size="17" text-anchor="middle" fill="#0f172a">nuevo sorteo</text>
+<text x="300" y="298" font-size="17" text-anchor="middle" fill="#0f172a">uniforme entre</text>
+<text x="300" y="320" font-size="17" text-anchor="middle" fill="#0f172a">las 37</text>
+<rect x="30" y="360" width="355" height="120" rx="10" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="207" y="392" font-size="16" text-anchor="middle" fill="#0f172a">Cada giro, por separado, sigue siendo</text>
+<text x="207" y="416" font-size="16" text-anchor="middle" fill="#0f172a">uniforme: cada casilla vale 1/37.</text>
+<text x="207" y="446" font-size="16" text-anchor="middle" fill="#0f172a">Lo que cambia es la relación</text>
+<text x="207" y="470" font-size="16" text-anchor="middle" fill="#0f172a">entre giros consecutivos.</text>
+<rect x="430" y="80" width="540" height="50" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<g font-size="16" font-weight="bold" fill="#0f172a" text-anchor="middle">
+<text x="475" y="111">a</text>
+<text x="590" y="111">P(repetir)</text>
+<text x="745" y="111">Var, 1000 giros</text>
+<text x="905" y="111">cociente</text>
+</g>
+<rect x="430" y="130" width="540" height="60" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<rect x="430" y="190" width="540" height="60" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<rect x="430" y="250" width="540" height="60" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<g font-size="18" fill="#0f172a" text-anchor="middle">
+<text x="475" y="168">0,00</text><text x="590" y="168">0,0270</text><text x="745" y="168">34.080</text><text x="905" y="168">1,00</text>
+<text x="475" y="228">0,02</text><text x="590" y="228">0,0465</text><text x="745" y="228">35.470</text><text x="905" y="228">1,04</text>
+<text x="475" y="288">0,10</text><text x="590" y="288">0,1243</text><text x="745" y="288">41.645</text><text x="905" y="288">1,22</text>
+</g>
+<rect x="430" y="340" width="540" height="140" rx="10" fill="#fecaca" stroke="#b91c1c" stroke-width="2"/>
+<text x="700" y="374" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Con a = 0 el modelo es el de giros independientes</text>
+<text x="700" y="404" font-size="16" text-anchor="middle" fill="#0f172a">La esperanza de apostar siempre al mismo número no cambia:</text>
+<text x="700" y="428" font-size="16" text-anchor="middle" fill="#0f172a">sigue siendo −1/37 en las tres filas, porque la linealidad</text>
+<text x="700" y="452" font-size="16" text-anchor="middle" fill="#0f172a">no exige independencia. Solo cambia la dispersión.</text>
+<text x="500" y="525" font-size="16" text-anchor="middle" fill="#475569">Modelo de trabajo, no una afirmación sobre ninguna rueda real</text>
+</svg>

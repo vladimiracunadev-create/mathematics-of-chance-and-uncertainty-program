@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Probabilidad de detectar casillas defectuosas midiendo solo algunas</title>
+<desc>Tres curvas de la probabilidad de detectar al menos una casilla fuera de tolerancia en una rueda de 37 casillas, según cuántas casillas se midan, cuando hay una, tres o seis casillas defectuosas. Con tres defectuosas, medir 20 casillas detecta con probabilidad 0,912.</desc>
+<rect width="1000" height="560" fill="#f4f7fb"/>
+<text x="500" y="38" font-size="24" font-weight="bold" text-anchor="middle" fill="#1f2a44">Medir solo algunas casillas: cuánto se detecta</text>
+<text x="500" y="64" font-size="15" text-anchor="middle" fill="#555">Rueda de 37 casillas; las medidas se eligen al azar y las medidas son exactas</text>
+<line x1="100" y1="100" x2="100" y2="460" stroke="#444" stroke-width="2"/>
+<line x1="100" y1="460" x2="900" y2="460" stroke="#444" stroke-width="2"/>
+<line x1="100" y1="388" x2="900" y2="388" stroke="#d0d7e2"/>
+<line x1="100" y1="316" x2="900" y2="316" stroke="#d0d7e2"/>
+<line x1="100" y1="244" x2="900" y2="244" stroke="#d0d7e2"/>
+<line x1="100" y1="172" x2="900" y2="172" stroke="#d0d7e2"/>
+<line x1="100" y1="100" x2="900" y2="100" stroke="#d0d7e2"/>
+<text x="90" y="465" font-size="14" text-anchor="end" fill="#333">0</text>
+<text x="90" y="393" font-size="14" text-anchor="end" fill="#333">0,2</text>
+<text x="90" y="321" font-size="14" text-anchor="end" fill="#333">0,4</text>
+<text x="90" y="249" font-size="14" text-anchor="end" fill="#333">0,6</text>
+<text x="90" y="177" font-size="14" text-anchor="end" fill="#333">0,8</text>
+<text x="90" y="105" font-size="14" text-anchor="end" fill="#333">1</text>
+<text x="100" y="484" font-size="14" text-anchor="middle" fill="#333">0</text>
+<text x="316" y="484" font-size="14" text-anchor="middle" fill="#333">10</text>
+<text x="532" y="484" font-size="14" text-anchor="middle" fill="#333">20</text>
+<text x="748" y="484" font-size="14" text-anchor="middle" fill="#333">30</text>
+<text x="900" y="484" font-size="14" text-anchor="middle" fill="#333">37</text>
+<text x="500" y="512" font-size="15" text-anchor="middle" fill="#333">Número de casillas medidas</text>
+<polyline points="100.0,460.0 143.2,440.5 186.5,421.1 229.7,401.6 273.0,382.2 316.2,362.7 359.5,343.2 402.7,323.8 445.9,304.3 489.2,284.9 532.4,265.4 575.7,245.9 618.9,226.5 662.2,207.0 705.4,187.6 748.6,168.1 791.9,148.6 835.1,129.2 878.4,109.7 900.0,100.0" fill="none" stroke="#1f6feb" stroke-width="3"/>
+<polyline points="100.0,460.0 143.2,403.2 186.5,352.8 229.7,308.3 273.0,269.3 316.2,235.5 359.5,206.6 402.7,182.1 445.9,161.6 489.2,144.9 532.4,131.5 575.7,121.1 618.9,113.3 662.2,107.6 705.4,103.9 748.6,101.6 791.9,100.5 835.1,100.0 900.0,100.0" fill="none" stroke="#2e8b57" stroke-width="3"/>
+<polyline points="100.0,460.0 143.2,351.4 186.5,271.5 229.7,214.0 273.0,173.6 316.2,145.8 359.5,127.4 402.7,115.6 445.9,108.4 489.2,104.2 532.4,101.9 575.7,100.8 618.9,100.3 662.2,100.1 900.0,100.0" fill="none" stroke="#b3261e" stroke-width="3"/>
+<circle cx="532.4" cy="131.5" r="6" fill="#2e8b57"/>
+<text x="548" y="152" font-size="15" font-weight="bold" fill="#2e8b57">3 defectuosas, 20 medidas: 0,912</text>
+<text x="640" y="262" font-size="15" font-weight="bold" fill="#1f6feb">1 defectuosa: crece en línea recta</text>
+<text x="640" y="284" font-size="15" fill="#1f6feb">hasta medir las 37</text>
+<text x="190" y="228" font-size="15" font-weight="bold" fill="#b3261e">6 defectuosas</text>
+<text x="330" y="312" font-size="15" font-weight="bold" fill="#2e8b57">3 defectuosas</text>
+<rect x="100" y="525" width="800" height="28" rx="6" fill="#ffffff" stroke="#1f6feb"/>
+<text x="500" y="544" font-size="15" text-anchor="middle" fill="#1f2a44">Con una sola casilla defectuosa, la única garantía de hallarla es medir todas las casillas.</text>
+</svg>
