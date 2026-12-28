@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cómo cambian dos probabilidades con el número de barajas</title>
+<desc>Dos paneles de líneas: a la izquierda la probabilidad de que las dos primeras cartas tengan el mismo rango sube de 0,0588 con una baraja a 0,0747 con ocho, acercándose a 1/13 igual a 0,0769; a la derecha la probabilidad de exactamente dos ases en cinco cartas sube de 0,0399 con una baraja a 0,0462 con dieciséis, acercándose a 0,0465 de la binomial.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Más barajas acercan el reparto a un proceso sin memoria</text>
+<text x="270" y="100" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Dos primeras cartas del mismo rango</text>
+<line x1="60" y1="410" x2="480" y2="410" stroke="#334155" stroke-width="2"/><line x1="60" y1="410" x2="60" y2="130" stroke="#334155" stroke-width="2"/>
+<line x1="60" y1="177" x2="480" y2="177" stroke="#dc2626" stroke-width="3" stroke-dasharray="8 6"/><text x="475" y="169" font-size="16" text-anchor="end" fill="#dc2626">límite 1/13 = 0,0769</text>
+<polyline points="110,333.7 190,254.0 270,215.0 350,202.0 430,195.9" fill="none" stroke="#2563eb" stroke-width="4"/>
+<circle cx="110" cy="333.7" r="6" fill="#1e3a8a"/><text x="110" y="436" font-size="16" text-anchor="middle" fill="#0f172a">1</text><text x="110" y="362" font-size="16" text-anchor="middle" fill="#1e3a8a" font-weight="bold">0,0588</text>
+<circle cx="190" cy="254.0" r="6" fill="#1e3a8a"/><text x="190" y="436" font-size="16" text-anchor="middle" fill="#0f172a">2</text><text x="190" y="282" font-size="16" text-anchor="middle" fill="#1e3a8a" font-weight="bold">0,0680</text>
+<circle cx="270" cy="215.0" r="6" fill="#1e3a8a"/><text x="270" y="436" font-size="16" text-anchor="middle" fill="#0f172a">4</text><text x="270" y="243" font-size="16" text-anchor="middle" fill="#1e3a8a" font-weight="bold">0,0725</text>
+<circle cx="350" cy="202.0" r="6" fill="#1e3a8a"/><text x="350" y="436" font-size="16" text-anchor="middle" fill="#0f172a">6</text><text x="350" y="230" font-size="16" text-anchor="middle" fill="#1e3a8a" font-weight="bold">0,0740</text>
+<circle cx="430" cy="195.9" r="6" fill="#1e3a8a"/><text x="430" y="436" font-size="16" text-anchor="middle" fill="#0f172a">8</text><text x="430" y="224" font-size="16" text-anchor="middle" fill="#1e3a8a" font-weight="bold">0,0747</text>
+<text x="270" y="462" font-size="16" text-anchor="middle" fill="#334155">número de barajas</text>
+<text x="740" y="100" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Exactamente 2 ases en 5 cartas</text>
+<line x1="530" y1="410" x2="950" y2="410" stroke="#334155" stroke-width="2"/><line x1="530" y1="410" x2="530" y2="130" stroke="#334155" stroke-width="2"/>
+<line x1="530" y1="188" x2="950" y2="188" stroke="#dc2626" stroke-width="3" stroke-dasharray="8 6"/><text x="945" y="180" font-size="16" text-anchor="end" fill="#dc2626">binomial: 0,0465</text>
+<polyline points="580,359.8 660,267.0 740,225.9 820,206.4 900,197.1" fill="none" stroke="#2563eb" stroke-width="4"/>
+<circle cx="580" cy="359.8" r="6" fill="#1e3a8a"/><text x="580" y="436" font-size="16" text-anchor="middle" fill="#0f172a">1</text><text x="580" y="388" font-size="16" text-anchor="middle" fill="#1e3a8a" font-weight="bold">0,0399</text>
+<circle cx="660" cy="267.0" r="6" fill="#1e3a8a"/><text x="660" y="436" font-size="16" text-anchor="middle" fill="#0f172a">2</text><text x="660" y="295" font-size="16" text-anchor="middle" fill="#1e3a8a" font-weight="bold">0,0435</text>
+<circle cx="740" cy="225.9" r="6" fill="#1e3a8a"/><text x="740" y="436" font-size="16" text-anchor="middle" fill="#0f172a">4</text><text x="740" y="254" font-size="16" text-anchor="middle" fill="#1e3a8a" font-weight="bold">0,0451</text>
+<circle cx="820" cy="206.4" r="6" fill="#1e3a8a"/><text x="820" y="436" font-size="16" text-anchor="middle" fill="#0f172a">8</text><text x="820" y="234" font-size="16" text-anchor="middle" fill="#1e3a8a" font-weight="bold">0,0458</text>
+<circle cx="900" cy="197.1" r="6" fill="#1e3a8a"/><text x="900" y="436" font-size="16" text-anchor="middle" fill="#0f172a">16</text><text x="900" y="225" font-size="16" text-anchor="middle" fill="#1e3a8a" font-weight="bold">0,0462</text>
+<text x="740" y="462" font-size="16" text-anchor="middle" fill="#334155">número de barajas</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#334155">Un resultado calculado con una baraja no vale sin recalcular para ocho; solo converge en el límite</text>
+</svg>

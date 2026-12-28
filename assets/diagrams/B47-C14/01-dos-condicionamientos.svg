@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Dos informaciones distintas sobre una mano de dos cartas</title>
+<desc>Comparación de dos espacios muestrales reducidos. Saber que la mano tiene al menos un as deja 198 manos de las 1326, de las que 6 tienen dos ases: probabilidad 1/33. Saber que tiene el as de picas deja 51 manos, de las que 3 tienen dos ases: probabilidad 1/17.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Las 1326 manos de dos cartas y dos maneras de reducirlas</text>
+<rect x="40" y="70" width="920" height="70" rx="8" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="500" y="100" font-size="18" text-anchor="middle" fill="#0f172a">Espacio completo: 1326 manos. Dos ases: 6 manos, probabilidad 1/221</text>
+<text x="500" y="126" font-size="16" text-anchor="middle" fill="#475569">Cada mano de dos cartas es igual de probable que cualquier otra</text>
+<line x1="270" y1="140" x2="270" y2="190" stroke="#334155" stroke-width="2"/>
+<line x1="730" y1="140" x2="730" y2="190" stroke="#334155" stroke-width="2"/>
+<text x="270" y="170" font-size="16" fill="#1d4ed8" font-weight="bold" dx="12">«al menos un as»</text>
+<text x="730" y="170" font-size="16" fill="#1d4ed8" font-weight="bold" dx="12">«tiene el as de picas»</text>
+<rect x="60" y="190" width="420" height="250" rx="8" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="270" y="228" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">198 manos posibles</text>
+<text x="270" y="262" font-size="16" text-anchor="middle" fill="#0f172a">6 con dos ases + 192 con un solo as</text>
+<rect x="140" y="290" width="260" height="60" rx="6" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="270" y="326" font-size="18" text-anchor="middle" fill="#0f172a">dos ases: 6 manos</text>
+<text x="270" y="390" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">6/198 = 1/33 ≈ 0,0303</text>
+<text x="270" y="422" font-size="16" text-anchor="middle" fill="#475569">condicionado a un suceso amplio</text>
+<rect x="540" y="190" width="400" height="250" rx="8" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="740" y="228" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">51 manos posibles</text>
+<text x="740" y="262" font-size="16" text-anchor="middle" fill="#0f172a">3 con otro as + 48 con otra carta</text>
+<rect x="610" y="290" width="260" height="60" rx="6" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="740" y="326" font-size="18" text-anchor="middle" fill="#0f172a">dos ases: 3 manos</text>
+<text x="740" y="390" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">3/51 = 1/17 ≈ 0,0588</text>
+<text x="740" y="422" font-size="16" text-anchor="middle" fill="#475569">condicionado a una carta concreta</text>
+<text x="500" y="500" font-size="18" text-anchor="middle" fill="#0f172a">La diferencia entre 1/33 y 1/17 viene de qué se sabe exactamente, no de cuánto se sabe.</text>
+<text x="500" y="530" font-size="16" text-anchor="middle" fill="#475569">Mismas cartas, mismo mazo: cambia solo la información recibida.</text>
+</svg>

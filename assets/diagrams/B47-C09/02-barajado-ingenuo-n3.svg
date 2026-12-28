@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>El barajado ingenuo de tres cartas no es uniforme</title>
+<desc>Gráfico de barras con los seis órdenes posibles de tres cartas y cuántos de los 27 caminos del barajado ingenuo llevan a cada uno: tres órdenes reciben 4 caminos y otros tres reciben 5. Una línea marca el valor uniforme, 4,5.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">27 caminos no se reparten por igual entre 6 órdenes</text>
+<rect x="120" y="70" width="800" height="380" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<g stroke="#cbd5e1" stroke-width="1"><line x1="120" y1="165" x2="920" y2="165"/><line x1="120" y1="260" x2="920" y2="260"/><line x1="120" y1="355" x2="920" y2="355"/></g>
+<g font-size="16" fill="#0f172a" text-anchor="end"><text x="108" y="455">0</text><text x="108" y="360">2</text><text x="108" y="265">4</text><text x="108" y="170">6</text><text x="108" y="75">8</text></g>
+<g stroke="#334155" stroke-width="2">
+<rect x="150" y="260" width="100" height="190" fill="#bae6fd"/>
+<rect x="270" y="212" width="100" height="238" fill="#fde68a"/>
+<rect x="390" y="212" width="100" height="238" fill="#fde68a"/>
+<rect x="510" y="212" width="100" height="238" fill="#fde68a"/>
+<rect x="630" y="260" width="100" height="190" fill="#bae6fd"/>
+<rect x="750" y="260" width="100" height="190" fill="#bae6fd"/>
+</g>
+<line x1="120" y1="236" x2="920" y2="236" stroke="#dc2626" stroke-width="3" stroke-dasharray="10 6"/>
+<g font-size="20" fill="#0f172a" text-anchor="middle" font-weight="bold">
+<text x="200" y="250">4</text><text x="320" y="202">5</text><text x="440" y="202">5</text><text x="560" y="202">5</text><text x="680" y="250">4</text><text x="800" y="250">4</text>
+</g>
+<g font-size="18" fill="#0f172a" text-anchor="middle">
+<text x="200" y="478">012</text><text x="320" y="478">021</text><text x="440" y="478">102</text><text x="560" y="478">120</text><text x="680" y="478">201</text><text x="800" y="478">210</text>
+</g>
+<text x="870" y="228" font-size="16" fill="#dc2626" text-anchor="end">uniforme = 4,5</text>
+<text x="500" y="515" font-size="16" text-anchor="middle" fill="#475569">Orden en que quedan las cartas 0, 1 y 2. Distancia en variación total respecto de lo uniforme: 1/18.</text>
+<text x="500" y="542" font-size="14" text-anchor="middle" fill="#475569">Recuento exacto de las 27 sucesiones de intercambios; datos sintéticos.</text>
+</svg>

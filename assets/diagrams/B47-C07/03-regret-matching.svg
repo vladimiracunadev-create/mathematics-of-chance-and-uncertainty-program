@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Explotabilidad de la estrategia promedio durante el aprendizaje</title>
+<desc>Gráfico de barras con cuatro valores de explotabilidad medidos tras 10, 100, 1000 y 3000 iteraciones de regret matching: 0,2382, 0,0371, 0,0118 y 0,0061. Descienden hacia cero.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La explotabilidad cae al repetir el aprendizaje</text>
+<rect x="120" y="70" width="800" height="380" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<g stroke="#cbd5e1" stroke-width="1">
+<line x1="120" y1="165" x2="920" y2="165"/><line x1="120" y1="260" x2="920" y2="260"/><line x1="120" y1="355" x2="920" y2="355"/>
+</g>
+<g font-size="16" fill="#0f172a" text-anchor="end">
+<text x="108" y="455">0</text><text x="108" y="360">0,06</text><text x="108" y="265">0,12</text><text x="108" y="170">0,18</text><text x="108" y="75">0,24</text>
+</g>
+<rect x="190" y="73" width="120" height="377" fill="#dc2626" stroke="#334155" stroke-width="2"/>
+<rect x="400" y="391" width="120" height="59" fill="#f59e0b" stroke="#334155" stroke-width="2"/>
+<rect x="610" y="431" width="120" height="19" fill="#2563eb" stroke="#334155" stroke-width="2"/>
+<rect x="800" y="440" width="100" height="10" fill="#16a34a" stroke="#334155" stroke-width="2"/>
+<g font-size="18" fill="#0f172a" text-anchor="middle" font-weight="bold">
+<text x="250" y="64">0,2382</text><text x="460" y="381">0,0371</text><text x="670" y="421">0,0118</text><text x="850" y="430">0,0061</text>
+</g>
+<g font-size="16" fill="#0f172a" text-anchor="middle">
+<text x="250" y="475">10 iteraciones</text><text x="460" y="475">100</text><text x="670" y="475">1000</text><text x="850" y="475">3000</text>
+</g>
+<text x="520" y="510" font-size="18" text-anchor="middle" fill="#0f172a">Iteraciones de regret matching (estrategias promedio)</text>
+<text x="40" y="270" font-size="16" text-anchor="middle" fill="#0f172a" transform="rotate(-90 40 270)">Explotabilidad (fichas)</text>
+<text x="500" y="545" font-size="14" text-anchor="middle" fill="#475569">Cero significa equilibrio exacto; valor de referencia del juego: -1/18 para el jugador 1.</text>
+</svg>

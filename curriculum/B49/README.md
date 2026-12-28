@@ -3,9 +3,9 @@
 
 # 📘 Bloque 49 — Casinos digitales
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 1126 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 1151 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-1126-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-1151-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -124,27 +124,27 @@ Los valores que ves en la figura no son decorativos: se calcularon con la funci�
 <!-- clases:inicio -->
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
-| [B49-C01 — Licencias](B49-C01.md) | 📝 ficha (por desarrollar) | B48, B71, B91 |
-| [B49-C02 — Identidad](B49-C02.md) | 📝 ficha (por desarrollar) | B48, B71, B91 |
-| [B49-C03 — Geolocalización](B49-C03.md) | 📝 ficha (por desarrollar) | B48, B71, B91 |
+| [B49-C01 — Licencias](B49-C01.md) | ✅ desarrollada | B48, B71, B91 |
+| [B49-C02 — Identidad](B49-C02.md) | ✅ desarrollada | B48, B71, B91 |
+| [B49-C03 — Geolocalización](B49-C03.md) | ✅ desarrollada | B48, B71, B91 |
 | [B49-C04 — Transacciones](B49-C04.md) | 📝 ficha (por desarrollar) | B48, B71, B91 |
 | [B49-C05 — Sesiones](B49-C05.md) | 📝 ficha (por desarrollar) | B48, B71, B91 |
 | [B49-C06 — Registro de eventos](B49-C06.md) | 📝 ficha (por desarrollar) | B48, B71, B91 |
 | [B49-C07 — Criptografía](B49-C07.md) | 📝 ficha (por desarrollar) | B48, B71, B91 |
-| [B49-C08 — Versionado de juegos](B49-C08.md) | 📝 ficha (por desarrollar) | B48, B71, B91 |
-| [B49-C09 — Controles de acceso](B49-C09.md) | 📝 ficha (por desarrollar) | B48, B71, B91 |
-| [B49-C10 — Auditoría](B49-C10.md) | 📝 ficha (por desarrollar) | B48, B71, B91 |
+| [B49-C08 — Versionado de juegos](B49-C08.md) | ✅ desarrollada | B48, B71, B91 |
+| [B49-C09 — Controles de acceso](B49-C09.md) | ✅ desarrollada | B48, B71, B91 |
+| [B49-C10 — Auditoría](B49-C10.md) | ✅ desarrollada | B48, B71, B91 |
 | [B49-C11 — Flujos de registro y verificación de identidad](B49-C11.md) | 📝 ficha (por desarrollar) | B48, B71, B91 |
 | [B49-C12 — Separación de dominios y servicios](B49-C12.md) | 📝 ficha (por desarrollar) | B48, B71, B91 |
 | [B49-C13 — Gestión de sesiones](B49-C13.md) | 📝 ficha (por desarrollar) | B48, B71, B91 |
-| [B49-C14 — Controles de jurisdicción](B49-C14.md) | 📝 ficha (por desarrollar) | B48, B71, B91 |
-| [B49-C15 — Ledger de pruebas y conciliación](B49-C15.md) | 📝 ficha (por desarrollar) | B48, B71, B91 |
-| [B49-C16 — Idempotencia de transacciones](B49-C16.md) | 📝 ficha (por desarrollar) | B48, B71, B91 |
+| [B49-C14 — Controles de jurisdicción](B49-C14.md) | ✅ desarrollada | B48, B71, B91 |
+| [B49-C15 — Ledger de pruebas y conciliación](B49-C15.md) | ✅ desarrollada | B48, B71, B91 |
+| [B49-C16 — Idempotencia de transacciones](B49-C16.md) | ✅ desarrollada | B48, B71, B91 |
 | [B49-C17 — Integridad de resultados y versiones](B49-C17.md) | 📝 ficha (por desarrollar) | B48, B71, B91 |
 | [B49-C18 — Auditoría de cambios de configuración](B49-C18.md) | 📝 ficha (por desarrollar) | B48, B71, B91 |
 | [B49-C19 — Seguridad de proveedores](B49-C19.md) | 📝 ficha (por desarrollar) | B48, B71, B91 |
-| [B49-C20 — Privacidad y retención de datos](B49-C20.md) | 📝 ficha (por desarrollar) | B48, B71, B91 |
-| [B49-C21 — Pruebas de carga](B49-C21.md) | 📝 ficha (por desarrollar) | B48, B71, B91 |
+| [B49-C20 — Privacidad y retención de datos](B49-C20.md) | ✅ desarrollada | B48, B71, B91 |
+| [B49-C21 — Pruebas de carga](B49-C21.md) | ✅ desarrollada | B48, B71, B91 |
 | [B49-C22 — Gestión de incidentes](B49-C22.md) | 📝 ficha (por desarrollar) | B48, B71, B91 |
 | [B49-C23 — Autoexclusión y protección efectiva](B49-C23.md) | 📝 ficha (por desarrollar) | B48, B71, B91 |
 | [B49-C24 — Requisitos de accesibilidad](B49-C24.md) | 📝 ficha (por desarrollar) | B48, B71, B91 |

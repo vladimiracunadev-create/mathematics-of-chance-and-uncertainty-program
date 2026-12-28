@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>La mano del crupier como proceso finito con dos estados finales</title>
+<desc>Diagrama de flujo. Se parte de una mano vacía, se roba una carta, se calcula el total contando el as como 11 si cabe. Si el total es 16 o menos se vuelve a robar. Si está entre 17 y 21 el proceso termina plantado. Si supera 21 termina pasado.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Una regla fija convierte la mano en un proceso que siempre termina</text>
+<rect x="30" y="230" width="150" height="80" rx="10" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="105" y="266" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Mano vacía</text>
+<text x="105" y="292" font-size="16" text-anchor="middle" fill="#0f172a">total 0</text>
+<rect x="240" y="230" width="170" height="80" rx="10" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="325" y="266" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Roba una</text>
+<text x="325" y="292" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">carta</text>
+<rect x="470" y="215" width="210" height="110" rx="10" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="575" y="252" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Calcula el total</text>
+<text x="575" y="278" font-size="16" text-anchor="middle" fill="#0f172a">as = 11 si no pasa de 21</text>
+<text x="575" y="302" font-size="16" text-anchor="middle" fill="#0f172a">si no, as = 1</text>
+<rect x="780" y="110" width="200" height="90" rx="10" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="880" y="146" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Se planta</text>
+<text x="880" y="174" font-size="16" text-anchor="middle" fill="#0f172a">total 17, 18, 19,</text>
+<text x="880" y="194" font-size="16" text-anchor="middle" fill="#0f172a">20 o 21</text>
+<rect x="780" y="340" width="200" height="90" rx="10" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="880" y="376" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Se pasa</text>
+<text x="880" y="404" font-size="16" text-anchor="middle" fill="#0f172a">total mayor</text>
+<text x="880" y="424" font-size="16" text-anchor="middle" fill="#0f172a">que 21</text>
+<line x1="180" y1="270" x2="240" y2="270" stroke="#334155" stroke-width="2"/>
+<line x1="410" y1="270" x2="470" y2="270" stroke="#334155" stroke-width="2"/>
+<line x1="680" y1="235" x2="780" y2="165" stroke="#334155" stroke-width="2"/>
+<line x1="680" y1="305" x2="780" y2="385" stroke="#334155" stroke-width="2"/>
+<text x="690" y="185" font-size="16" fill="#166534" font-weight="bold">17 a 21</text>
+<text x="690" y="372" font-size="16" fill="#991b1b" font-weight="bold">más de 21</text>
+<polyline points="575,325 575,470 325,470 325,310" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="450" y="460" font-size="16" text-anchor="middle" fill="#1d4ed8" font-weight="bold">16 o menos: roba otra</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#475569">Con la baraja finita, cada paso cambia las probabilidades de la carta siguiente.</text>
+</svg>

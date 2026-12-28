@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Error observado y error típico teórico al estimar la probabilidad de una pareja exacta</title>
+<desc>Barras agrupadas para 100, 1000, 10000 y 100000 manos. El error típico teórico baja de 0,0494 a 0,0016. El error observado en la corrida con semilla 12345 vale 0,0074, 0,0144, 0,0015 y 0,0011.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">El error baja como la raíz del número de manos</text>
+<rect x="120" y="70" width="800" height="380" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<g stroke="#cbd5e1" stroke-width="1"><line x1="120" y1="165" x2="920" y2="165"/><line x1="120" y1="260" x2="920" y2="260"/><line x1="120" y1="355" x2="920" y2="355"/></g>
+<g font-size="16" fill="#0f172a" text-anchor="end"><text x="108" y="455">0</text><text x="108" y="360">0,0125</text><text x="108" y="265">0,025</text><text x="108" y="170">0,0375</text><text x="108" y="75">0,05</text></g>
+<g stroke="#334155" stroke-width="2">
+<rect x="150" y="75" width="80" height="375" fill="#bae6fd"/><rect x="240" y="394" width="80" height="56" fill="#f59e0b"/>
+<rect x="350" y="331" width="80" height="119" fill="#bae6fd"/><rect x="440" y="340" width="80" height="110" fill="#f59e0b"/>
+<rect x="550" y="412" width="80" height="38" fill="#bae6fd"/><rect x="640" y="438" width="80" height="12" fill="#f59e0b"/>
+<rect x="750" y="438" width="60" height="12" fill="#bae6fd"/><rect x="820" y="442" width="60" height="8" fill="#f59e0b"/>
+</g>
+<g font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold">
+<text x="190" y="68">0,0494</text><text x="280" y="388">0,0074</text><text x="390" y="325">0,0156</text><text x="480" y="334">0,0144</text><text x="590" y="406">0,0049</text><text x="680" y="432">0,0015</text><text x="780" y="432">0,0016</text><text x="850" y="436">0,0011</text>
+</g>
+<g font-size="16" fill="#0f172a" text-anchor="middle"><text x="235" y="475">n = 100</text><text x="435" y="475">n = 1000</text><text x="635" y="475">n = 10000</text><text x="815" y="475">n = 100000</text></g>
+<rect x="640" y="85" width="22" height="22" fill="#bae6fd" stroke="#334155" stroke-width="2"/><text x="672" y="103" font-size="16" fill="#0f172a">Error típico teórico</text>
+<rect x="640" y="118" width="22" height="22" fill="#f59e0b" stroke="#334155" stroke-width="2"/><text x="672" y="136" font-size="16" fill="#0f172a">Error observado (semilla 12345)</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#475569">Una sola corrida puede quedar por encima o por debajo del error típico; en n = 1000 casi lo iguala.</text>
+<text x="500" y="545" font-size="14" text-anchor="middle" fill="#475569">Valor exacto de la probabilidad: 352/833 = 0,4226.</text>
+</svg>

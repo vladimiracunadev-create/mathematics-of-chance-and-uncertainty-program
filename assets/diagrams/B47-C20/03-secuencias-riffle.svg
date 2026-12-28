@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Secuencias ascendentes según el número de mezclados en riffle</title>
+<desc>Gráfico de barras: el número medio de secuencias ascendentes de una baraja de 52 cartas tras 1, 2, 3, 5, 7 y 10 mezclados riffle simulados, que sube de 2 a 26,23 y se acerca al valor 26,5 de una ordenación uniforme.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Secuencias ascendentes medias tras k mezclados riffle</text>
+<text x="500" y="78" font-size="16" text-anchor="middle" fill="#475569">Simulación de 2.000 barajas por barra; baraja de 52 cartas</text>
+<line x1="100" y1="440" x2="920" y2="440" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="110" x2="100" y2="440" stroke="#334155" stroke-width="2"/>
+<line x1="95" y1="440" x2="920" y2="440" stroke="#cbd5e1" stroke-width="1"/>
+<text x="85" y="445" font-size="16" text-anchor="end" fill="#334155">0</text>
+<line x1="95" y1="340" x2="920" y2="340" stroke="#cbd5e1" stroke-width="1"/>
+<text x="85" y="345" font-size="16" text-anchor="end" fill="#334155">10</text>
+<line x1="95" y1="240" x2="920" y2="240" stroke="#cbd5e1" stroke-width="1"/>
+<text x="85" y="245" font-size="16" text-anchor="end" fill="#334155">20</text>
+<line x1="95" y1="140" x2="920" y2="140" stroke="#cbd5e1" stroke-width="1"/>
+<text x="85" y="145" font-size="16" text-anchor="end" fill="#334155">30</text>
+<rect x="140" y="420.0" width="90" height="20.0" fill="#34d399" stroke="#334155" stroke-width="2"/>
+<text x="185" y="410.0" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">2,0</text>
+<text x="185" y="468" font-size="18" text-anchor="middle" fill="#0f172a">k = 1</text>
+<rect x="265" y="400.0" width="90" height="40.0" fill="#34d399" stroke="#334155" stroke-width="2"/>
+<text x="310" y="390.0" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">4,0</text>
+<text x="310" y="468" font-size="18" text-anchor="middle" fill="#0f172a">k = 2</text>
+<rect x="390" y="360.5" width="90" height="79.5" fill="#34d399" stroke="#334155" stroke-width="2"/>
+<text x="435" y="350.5" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">7,95</text>
+<text x="435" y="468" font-size="18" text-anchor="middle" fill="#0f172a">k = 3</text>
+<rect x="515" y="243.8" width="90" height="196.2" fill="#34d399" stroke="#334155" stroke-width="2"/>
+<text x="560" y="233.8" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">19,62</text>
+<text x="560" y="468" font-size="18" text-anchor="middle" fill="#0f172a">k = 5</text>
+<rect x="640" y="192.1" width="90" height="247.9" fill="#34d399" stroke="#334155" stroke-width="2"/>
+<text x="685" y="182.1" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">24,79</text>
+<text x="685" y="468" font-size="18" text-anchor="middle" fill="#0f172a">k = 7</text>
+<rect x="765" y="177.7" width="90" height="262.3" fill="#34d399" stroke="#334155" stroke-width="2"/>
+<text x="810" y="167.7" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">26,23</text>
+<text x="810" y="468" font-size="18" text-anchor="middle" fill="#0f172a">k = 10</text>
+<line x1="100" y1="175" x2="920" y2="175" stroke="#dc2626" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="440" y="140" font-size="16" fill="#dc2626">valor de una ordenación uniforme: 26,5</text>
+<text x="500" y="505" font-size="16" text-anchor="middle" fill="#334155">Pocos mezclados dejan la baraja con pocas secuencias largas: un detector de mezclado insuficiente</text>
+<text x="500" y="530" font-size="16" text-anchor="middle" fill="#334155">Tras 1 mezclado hay 2 secuencias; tras 2, hay 4; la subida es exponencial al principio</text>
+</svg>

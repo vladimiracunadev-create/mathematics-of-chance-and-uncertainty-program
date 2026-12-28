@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Árbol de dos extracciones: sin reemplazo y con reemplazo</title>
+<desc>Dos árboles de probabilidad para sacar dos ases seguidos. Sin reemplazo la segunda probabilidad es tres entre cincuenta y uno y el producto es uno entre doscientos veintiuno. Con reemplazo la segunda probabilidad vuelve a ser cuatro entre cincuenta y dos y el producto es uno entre ciento sesenta y nueve.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="bold">Dos ases seguidos: lo que cambia es el segundo factor</text>
+<text x="250" y="90" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Sin reemplazo</text>
+<text x="750" y="90" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Con reemplazo</text>
+<line x1="500" y1="70" x2="500" y2="540" stroke="#94a3b8" stroke-width="2"/>
+<rect x="30" y="200" width="130" height="60" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="95" y="236" font-size="18" text-anchor="middle" fill="#0f172a">Mazo de 52</text>
+<line x1="160" y1="230" x2="250" y2="170" stroke="#334155" stroke-width="2"/>
+<text x="170" y="185" font-size="16" fill="#0f172a">as: 4/52</text>
+<rect x="250" y="140" width="110" height="60" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="305" y="166" font-size="16" text-anchor="middle" fill="#0f172a">Quedan 51</text>
+<text x="305" y="188" font-size="16" text-anchor="middle" fill="#0f172a">3 ases</text>
+<line x1="360" y1="170" x2="410" y2="170" stroke="#334155" stroke-width="2"/>
+<rect x="410" y="140" width="80" height="60" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="450" y="166" font-size="16" text-anchor="middle" fill="#0f172a">as: 3/51</text>
+<text x="450" y="188" font-size="16" text-anchor="middle" fill="#0f172a">= 1/221</text>
+<text x="250" y="320" font-size="18" fill="#0f172a">4/52 por 3/51 = 12/2652</text>
+<text x="250" y="348" font-size="18" fill="#0f172a">= 1/221, cerca de 0,45 %</text>
+<rect x="530" y="200" width="130" height="60" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="595" y="236" font-size="18" text-anchor="middle" fill="#0f172a">Mazo de 52</text>
+<line x1="660" y1="230" x2="750" y2="170" stroke="#334155" stroke-width="2"/>
+<text x="670" y="185" font-size="16" fill="#0f172a">as: 4/52</text>
+<rect x="750" y="140" width="110" height="60" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="805" y="166" font-size="16" text-anchor="middle" fill="#0f172a">Se devuelve</text>
+<text x="805" y="188" font-size="16" text-anchor="middle" fill="#0f172a">quedan 52</text>
+<line x1="860" y1="170" x2="900" y2="170" stroke="#334155" stroke-width="2"/>
+<rect x="900" y="140" width="90" height="60" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="945" y="166" font-size="16" text-anchor="middle" fill="#0f172a">as: 4/52</text>
+<text x="945" y="188" font-size="16" text-anchor="middle" fill="#0f172a">= 1/169</text>
+<text x="750" y="320" font-size="18" fill="#0f172a">4/52 por 4/52 = 16/2704</text>
+<text x="750" y="348" font-size="18" fill="#0f172a">= 1/169, cerca de 0,59 %</text>
+<rect x="60" y="400" width="880" height="110" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="436" font-size="19" text-anchor="middle" fill="#0f172a">Sin reemplazo, la primera carta sacada deja de estar disponible: el segundo as</text>
+<text x="500" y="464" font-size="19" text-anchor="middle" fill="#0f172a">es más difícil porque ya hay un as menos y una carta menos en el mazo.</text>
+<text x="500" y="492" font-size="19" text-anchor="middle" fill="#0f172a">Las dos extracciones del lado izquierdo son dependientes.</text>
+</svg>

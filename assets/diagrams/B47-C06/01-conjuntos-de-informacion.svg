@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Conjuntos de información del jugador 1 en un juego de tres cartas</title>
+<desc>Tres óvalos, uno por cada carta que puede tener el jugador 1: J, Q o K. Dentro de cada óvalo hay dos cajas, una por cada carta posible del rival. El jugador 1 no puede distinguir entre las dos cajas de su óvalo.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="bold">Lo que el jugador 1 sabe y lo que no sabe</text>
+<text x="500" y="72" font-size="18" text-anchor="middle" fill="#0f172a">Mazo de tres cartas J, Q, K; cada jugador recibe una; fichas sin valor</text>
+<rect x="330" y="95" width="340" height="50" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="500" y="128" font-size="20" text-anchor="middle" fill="#0f172a">Reparto al azar: 6 posibles</text>
+<line x1="420" y1="145" x2="165" y2="210" stroke="#334155" stroke-width="2"/>
+<line x1="500" y1="145" x2="500" y2="210" stroke="#334155" stroke-width="2"/>
+<line x1="580" y1="145" x2="835" y2="210" stroke="#334155" stroke-width="2"/>
+<ellipse cx="165" cy="300" rx="145" ry="85" fill="#bae6fd" stroke="#334155" stroke-width="2" stroke-dasharray="8 5"/>
+<ellipse cx="500" cy="300" rx="145" ry="85" fill="#bae6fd" stroke="#334155" stroke-width="2" stroke-dasharray="8 5"/>
+<ellipse cx="835" cy="300" rx="145" ry="85" fill="#bae6fd" stroke="#334155" stroke-width="2" stroke-dasharray="8 5"/>
+<text x="165" y="235" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Veo J</text>
+<text x="500" y="235" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Veo Q</text>
+<text x="835" y="235" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Veo K</text>
+<rect x="55" y="260" width="100" height="70" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<rect x="175" y="260" width="100" height="70" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="105" y="290" font-size="16" text-anchor="middle" fill="#0f172a">rival Q</text><text x="105" y="314" font-size="16" text-anchor="middle" fill="#0f172a">(J, Q)</text>
+<text x="225" y="290" font-size="16" text-anchor="middle" fill="#0f172a">rival K</text><text x="225" y="314" font-size="16" text-anchor="middle" fill="#0f172a">(J, K)</text>
+<rect x="390" y="260" width="100" height="70" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<rect x="510" y="260" width="100" height="70" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="440" y="290" font-size="16" text-anchor="middle" fill="#0f172a">rival J</text><text x="440" y="314" font-size="16" text-anchor="middle" fill="#0f172a">(Q, J)</text>
+<text x="560" y="290" font-size="16" text-anchor="middle" fill="#0f172a">rival K</text><text x="560" y="314" font-size="16" text-anchor="middle" fill="#0f172a">(Q, K)</text>
+<rect x="725" y="260" width="100" height="70" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<rect x="845" y="260" width="100" height="70" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="775" y="290" font-size="16" text-anchor="middle" fill="#0f172a">rival J</text><text x="775" y="314" font-size="16" text-anchor="middle" fill="#0f172a">(K, J)</text>
+<text x="895" y="290" font-size="16" text-anchor="middle" fill="#0f172a">rival Q</text><text x="895" y="314" font-size="16" text-anchor="middle" fill="#0f172a">(K, Q)</text>
+<rect x="60" y="415" width="880" height="115" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="450" font-size="19" text-anchor="middle" fill="#0f172a">Cada óvalo es un conjunto de información: dos «mundos» posibles que el jugador 1</text>
+<text x="500" y="478" font-size="19" text-anchor="middle" fill="#0f172a">no distingue. En total, 24 nodos de decisión se agrupan en 12 conjuntos de</text>
+<text x="500" y="506" font-size="19" text-anchor="middle" fill="#0f172a">información de dos nodos cada uno (6 por jugador).</text>
+</svg>

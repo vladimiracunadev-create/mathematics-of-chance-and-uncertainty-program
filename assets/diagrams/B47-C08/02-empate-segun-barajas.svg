@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Probabilidad de empate de rango según el número de barajas</title>
+<desc>Gráfico de barras con la probabilidad de que dos cartas tengan el mismo rango: 0,0588 con una baraja, 0,0680 con dos, 0,0725 con cuatro, 0,0740 con seis, 0,0747 con ocho y 0,0769 con infinitas.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Más barajas, más empates de rango</text>
+<rect x="120" y="70" width="800" height="380" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<g stroke="#cbd5e1" stroke-width="1">
+<line x1="120" y1="165" x2="920" y2="165"/><line x1="120" y1="260" x2="920" y2="260"/><line x1="120" y1="355" x2="920" y2="355"/>
+</g>
+<g font-size="16" fill="#0f172a" text-anchor="end">
+<text x="108" y="455">0</text><text x="108" y="360">0,02</text><text x="108" y="265">0,04</text><text x="108" y="170">0,06</text><text x="108" y="75">0,08</text>
+</g>
+<g stroke="#334155" stroke-width="2">
+<rect x="150" y="171" width="90" height="279" fill="#bae6fd"/>
+<rect x="260" y="127" width="90" height="323" fill="#bae6fd"/>
+<rect x="370" y="106" width="90" height="344" fill="#bae6fd"/>
+<rect x="480" y="98" width="90" height="352" fill="#bae6fd"/>
+<rect x="590" y="95" width="90" height="355" fill="#bae6fd"/>
+<rect x="760" y="85" width="130" height="365" fill="#fde68a" stroke-dasharray="8 6"/>
+</g>
+<g font-size="18" fill="#0f172a" text-anchor="middle" font-weight="bold">
+<text x="195" y="161">0,0588</text><text x="305" y="117">0,0680</text><text x="415" y="96">0,0725</text><text x="525" y="88">0,0740</text><text x="635" y="85">0,0747</text><text x="825" y="62">0,0769</text>
+</g>
+<g font-size="16" fill="#0f172a" text-anchor="middle">
+<text x="195" y="475">1</text><text x="305" y="475">2</text><text x="415" y="475">4</text><text x="525" y="475">6</text><text x="635" y="475">8</text><text x="825" y="475">infinitas (1/13)</text>
+</g>
+<text x="520" y="510" font-size="18" text-anchor="middle" fill="#0f172a">Número de barajas en el zapato</text>
+<text x="40" y="270" font-size="16" text-anchor="middle" fill="#0f172a" transform="rotate(-90 40 270)">Probabilidad de empate</text>
+<text x="500" y="545" font-size="14" text-anchor="middle" fill="#475569">Fórmula exacta: (4d - 1) / (52d - 1) para d barajas.</text>
+</svg>

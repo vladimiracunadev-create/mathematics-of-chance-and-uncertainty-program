@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Un simulador con el modelo equivocado frente al cálculo exacto</title>
+<desc>Gráfico de puntos: el valor exacto de una pareja sin reposición es 0,4226, mientras la simulación con reposición da 0,4623, coincidente con el exacto del modelo con reposición 0,4622 y a 25 errores típicos del valor correcto.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Una simulación puede ser exacta para el modelo equivocado</text>
+<text x="500" y="70" font-size="16" text-anchor="middle" fill="#475569">Probabilidad de exactamente una pareja con 5 cartas, 100.000 manos simuladas</text>
+<line x1="150" y1="360" x2="900" y2="360" stroke="#334155" stroke-width="2"/>
+<line x1="150" y1="355" x2="150" y2="365" stroke="#334155" stroke-width="2"/><text x="150" y="388" font-size="16" text-anchor="middle" fill="#334155">0,40</text>
+<line x1="337" y1="355" x2="337" y2="365" stroke="#334155" stroke-width="2"/><text x="337" y="388" font-size="16" text-anchor="middle" fill="#334155">0,42</text>
+<line x1="525" y1="355" x2="525" y2="365" stroke="#334155" stroke-width="2"/><text x="525" y="388" font-size="16" text-anchor="middle" fill="#334155">0,44</text>
+<line x1="712" y1="355" x2="712" y2="365" stroke="#334155" stroke-width="2"/><text x="712" y="388" font-size="16" text-anchor="middle" fill="#334155">0,46</text>
+<line x1="900" y1="355" x2="900" y2="365" stroke="#334155" stroke-width="2"/><text x="900" y="388" font-size="16" text-anchor="middle" fill="#334155">0,48</text>
+<circle cx="362" cy="270" r="14" fill="#16a34a" stroke="#14532d" stroke-width="3"/>
+<text x="362" y="215" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Exacto sin reposición</text><text x="362" y="240" font-size="18" text-anchor="middle" fill="#0f172a">0,4226</text>
+<circle cx="733" cy="270" r="14" fill="#fbbf24" stroke="#78350f" stroke-width="3"/>
+<circle cx="734" cy="270" r="6" fill="#dc2626"/>
+<text x="733" y="215" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Simulación con reposición</text><text x="733" y="240" font-size="18" text-anchor="middle" fill="#0f172a">0,4623 (exacto de ese modelo: 0,4622)</text>
+<line x1="378" y1="310" x2="717" y2="310" stroke="#334155" stroke-width="3"/>
+<text x="547" y="300" font-size="18" text-anchor="middle" fill="#7f1d1d" font-weight="bold">diferencia 0,040 = 25 errores típicos</text>
+<text x="500" y="450" font-size="16" text-anchor="middle" fill="#334155">La simulación concuerda con su propio modelo y discrepa del correcto: hay que simular lo que se quiere calcular</text>
+<text x="500" y="478" font-size="16" text-anchor="middle" fill="#334155">Un contraste con el cálculo exacto detecta el error; sin él, la simulación habría parecido razonable</text>
+</svg>

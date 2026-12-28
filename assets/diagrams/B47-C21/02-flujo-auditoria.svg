@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Flujo de una auditoría de reglas de pagos</title>
+<desc>Seis pasos en dos columnas: declarar la tabla, comprobar que las categorías forman una partición, calcular de forma exacta, contrastar con simulación, medir la sensibilidad y redactar el informe.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Seis pasos para auditar una tabla de pagos</text>
+<rect x="40" y="90" width="440" height="110" rx="10" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="60" y="128" font-size="20" fill="#0f172a" font-weight="bold">1. Tabla declarada</text>
+<text x="60" y="158" font-size="16" fill="#0f172a">Categorías, pagos y convención: ganancia</text>
+<text x="60" y="182" font-size="16" fill="#0f172a">o pago total</text>
+<rect x="40" y="230" width="440" height="110" rx="10" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="60" y="268" font-size="20" fill="#0f172a" font-weight="bold">2. Partición</text>
+<text x="60" y="298" font-size="16" fill="#0f172a">Cada mano en una sola categoría;</text>
+<text x="60" y="322" font-size="16" fill="#0f172a">suman todas las manos</text>
+<rect x="40" y="370" width="440" height="110" rx="10" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="60" y="408" font-size="20" fill="#0f172a" font-weight="bold">3. Cálculo exacto</text>
+<text x="60" y="438" font-size="16" fill="#0f172a">Probabilidades, ganancia esperada y</text>
+<text x="60" y="462" font-size="16" fill="#0f172a">varianza con fracciones</text>
+<rect x="520" y="90" width="440" height="110" rx="10" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="540" y="128" font-size="20" fill="#0f172a" font-weight="bold">4. Contraste</text>
+<text x="540" y="158" font-size="16" fill="#0f172a">Simulación con semilla; diferencia</text>
+<text x="540" y="182" font-size="16" fill="#0f172a">en errores típicos</text>
+<rect x="520" y="230" width="440" height="110" rx="10" fill="#ddd6fe" stroke="#334155" stroke-width="2"/>
+<text x="540" y="268" font-size="20" fill="#0f172a" font-weight="bold">5. Sensibilidad</text>
+<text x="540" y="298" font-size="16" fill="#0f172a">Cuánto mueve el retorno cada</text>
+<text x="540" y="322" font-size="16" fill="#0f172a">pago y cada convención</text>
+<rect x="520" y="370" width="440" height="110" rx="10" fill="#fbcfe8" stroke="#334155" stroke-width="2"/>
+<text x="540" y="408" font-size="20" fill="#0f172a" font-weight="bold">6. Informe</text>
+<text x="540" y="438" font-size="16" fill="#0f172a">Qué se verificó, con qué reglas</text>
+<text x="540" y="462" font-size="16" fill="#0f172a">y qué no se consultó</text>
+<line x1="260" y1="200" x2="260" y2="230" stroke="#334155" stroke-width="3"/>
+<line x1="260" y1="340" x2="260" y2="370" stroke="#334155" stroke-width="3"/>
+<line x1="740" y1="200" x2="740" y2="230" stroke="#334155" stroke-width="3"/>
+<line x1="740" y1="340" x2="740" y2="370" stroke="#334155" stroke-width="3"/>
+<polyline points="480,425 500,425 500,145 520,145" fill="none" stroke="#64748b" stroke-width="3" stroke-dasharray="6 6"/>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#334155">Todo con datos sintéticos y fichas ficticias: sin operadores, sin dinero real, sin recomendaciones de juego.</text>
+</svg>

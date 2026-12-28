@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Flujo de una auditoría de baraja en tres etapas</title>
+<desc>Tres cajas encadenadas: integridad del material, que cuenta cartas y compara sumas; calidad del barajado, que aplica varias pruebas estadísticas; e informe, que declara qué se comprobó y qué no.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Auditar una baraja: material, barajado e informe</text>
+<g stroke="#334155" stroke-width="2">
+<rect x="30" y="90" width="290" height="330" rx="10" fill="#bae6fd"/>
+<rect x="355" y="90" width="290" height="330" rx="10" fill="#fde68a"/>
+<rect x="680" y="90" width="290" height="330" rx="10" fill="#bbf7d0"/>
+<line x1="320" y1="255" x2="355" y2="255"/><line x1="645" y1="255" x2="680" y2="255"/>
+</g>
+<g font-size="20" fill="#0f172a" text-anchor="middle" font-weight="bold">
+<text x="175" y="130">1. Integridad</text><text x="500" y="130">2. Barajado</text><text x="825" y="130">3. Informe</text>
+</g>
+<g font-size="17" fill="#0f172a" text-anchor="middle">
+<text x="175" y="180">¿Hay 52 cartas?</text><text x="175" y="215">¿Ninguna repetida?</text><text x="175" y="250">¿Coinciden las sumas</text><text x="175" y="275">de índices y cuadrados?</text><text x="175" y="325">Detecta cartas que</text><text x="175" y="350">faltan, sobran o se</text><text x="175" y="375">sustituyen.</text>
+<text x="500" y="180">Posición de una carta</text><text x="500" y="215">Pares adyacentes</text><text x="500" y="250">Prueba chi-cuadrado</text><text x="500" y="285">Varias pruebas a la vez</text><text x="500" y="335">Una prueba sola puede</text><text x="500" y="360">dejar pasar un defecto.</text>
+<text x="825" y="180">Qué se midió</text><text x="825" y="215">Con cuántas muestras</text><text x="825" y="250">Qué no se pudo medir</text><text x="825" y="285">Valor p y su límite</text><text x="825" y="335">Ausencia de prueba no es</text><text x="825" y="360">prueba de ausencia.</text>
+</g>
+<text x="500" y="480" font-size="16" text-anchor="middle" fill="#475569">Una auditoría concluye «no se detectó defecto con estas pruebas», nunca «el barajado es perfecto».</text>
+<text x="500" y="520" font-size="14" text-anchor="middle" fill="#475569">Cartas y repartos sintéticos; sin dinero real ni operadores.</text>
+</svg>

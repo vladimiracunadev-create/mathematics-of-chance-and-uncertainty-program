@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Probabilidad de roja tras k rojas seguidas en un mazo sin reposición</title>
+<desc>Gráfico de líneas: la probabilidad de que la siguiente carta sea roja tras k rojas seguidas en un mazo de 52 cartas baja de 0,5 con k igual a 0 hasta 0,381 con k igual a 10, frente a la línea constante de 0,5 que se tendría con reposición.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Tras k rojas seguidas, la roja siguiente es menos probable</text>
+<text x="500" y="70" font-size="16" text-anchor="middle" fill="#475569">Mazo de 26 rojas y 26 negras sin reposición: (26 - k) / (52 - k)</text>
+<line x1="100" y1="450" x2="920" y2="450" stroke="#334155" stroke-width="2"/><line x1="100" y1="450" x2="100" y2="110" stroke="#334155" stroke-width="2"/>
+<line x1="95" y1="450" x2="920" y2="450" stroke="#e2e8f0" stroke-width="1"/><text x="88" y="455" font-size="16" text-anchor="end" fill="#334155">0,30</text>
+<line x1="95" y1="384" x2="920" y2="384" stroke="#e2e8f0" stroke-width="1"/><text x="88" y="389" font-size="16" text-anchor="end" fill="#334155">0,35</text>
+<line x1="95" y1="318" x2="920" y2="318" stroke="#e2e8f0" stroke-width="1"/><text x="88" y="323" font-size="16" text-anchor="end" fill="#334155">0,40</text>
+<line x1="95" y1="252" x2="920" y2="252" stroke="#e2e8f0" stroke-width="1"/><text x="88" y="257" font-size="16" text-anchor="end" fill="#334155">0,45</text>
+<line x1="95" y1="186" x2="920" y2="186" stroke="#e2e8f0" stroke-width="1"/><text x="88" y="191" font-size="16" text-anchor="end" fill="#334155">0,50</text>
+<line x1="95" y1="120" x2="920" y2="120" stroke="#e2e8f0" stroke-width="1"/><text x="88" y="125" font-size="16" text-anchor="end" fill="#334155">0,55</text>
+<line x1="100" y1="186" x2="920" y2="186" stroke="#2563eb" stroke-width="3" stroke-dasharray="8 6"/><text x="920" y="178" font-size="16" text-anchor="end" fill="#2563eb">con reposición: 0,5</text>
+<polyline points="130,186.0 200,198.9 270,212.4 340,226.4 410,241.0 480,256.2 550,272.1 620,288.7 690,306.0 760,324.1 830,343.1" fill="none" stroke="#dc2626" stroke-width="4"/>
+<circle cx="130" cy="186.0" r="5" fill="#dc2626"/>
+<text x="130" y="476" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<text x="130" y="214" font-size="16" text-anchor="middle" fill="#7f1d1d" font-weight="bold">0,500</text>
+<circle cx="200" cy="198.9" r="5" fill="#dc2626"/>
+<text x="200" y="476" font-size="16" text-anchor="middle" fill="#0f172a">1</text>
+<text x="200" y="227" font-size="16" text-anchor="middle" fill="#7f1d1d" font-weight="bold">0,490</text>
+<circle cx="270" cy="212.4" r="5" fill="#dc2626"/>
+<text x="270" y="476" font-size="16" text-anchor="middle" fill="#0f172a">2</text>
+<circle cx="340" cy="226.4" r="5" fill="#dc2626"/>
+<text x="340" y="476" font-size="16" text-anchor="middle" fill="#0f172a">3</text>
+<text x="340" y="254" font-size="16" text-anchor="middle" fill="#7f1d1d" font-weight="bold">0,469</text>
+<circle cx="410" cy="241.0" r="5" fill="#dc2626"/>
+<text x="410" y="476" font-size="16" text-anchor="middle" fill="#0f172a">4</text>
+<circle cx="480" cy="256.2" r="5" fill="#dc2626"/>
+<text x="480" y="476" font-size="16" text-anchor="middle" fill="#0f172a">5</text>
+<text x="480" y="284" font-size="16" text-anchor="middle" fill="#7f1d1d" font-weight="bold">0,447</text>
+<circle cx="550" cy="272.1" r="5" fill="#dc2626"/>
+<text x="550" y="476" font-size="16" text-anchor="middle" fill="#0f172a">6</text>
+<circle cx="620" cy="288.7" r="5" fill="#dc2626"/>
+<text x="620" y="476" font-size="16" text-anchor="middle" fill="#0f172a">7</text>
+<circle cx="690" cy="306.0" r="5" fill="#dc2626"/>
+<text x="690" y="476" font-size="16" text-anchor="middle" fill="#0f172a">8</text>
+<text x="690" y="334" font-size="16" text-anchor="middle" fill="#7f1d1d" font-weight="bold">0,409</text>
+<circle cx="760" cy="324.1" r="5" fill="#dc2626"/>
+<text x="760" y="476" font-size="16" text-anchor="middle" fill="#0f172a">9</text>
+<circle cx="830" cy="343.1" r="5" fill="#dc2626"/>
+<text x="830" y="476" font-size="16" text-anchor="middle" fill="#0f172a">10</text>
+<text x="830" y="371" font-size="16" text-anchor="middle" fill="#7f1d1d" font-weight="bold">0,381</text>
+<text x="500" y="505" font-size="16" text-anchor="middle" fill="#334155">k = número de cartas rojas seguidas ya vistas</text>
+</svg>

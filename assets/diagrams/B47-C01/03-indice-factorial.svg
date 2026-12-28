@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Índice de una ordenación mediante el código de Lehmer</title>
+<desc>Ejemplo con cuatro cartas A, B, C, D ordenadas como C, A, D, B. Para cada posición se cuenta cuántas cartas a su derecha son menores y se multiplica por el factorial correspondiente; la suma da el índice 13.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="44" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="bold">De un orden a un número: C, A, D, B tiene el índice 13</text>
+<text x="80" y="125" font-size="18" fill="#0f172a" font-weight="bold">Posición</text>
+<text x="80" y="205" font-size="18" fill="#0f172a" font-weight="bold">Carta</text>
+<text x="80" y="285" font-size="18" fill="#0f172a" font-weight="bold">Menores a su derecha</text>
+<text x="80" y="365" font-size="18" fill="#0f172a" font-weight="bold">Factorial</text>
+<text x="80" y="445" font-size="18" fill="#0f172a" font-weight="bold">Aporte</text>
+<g fill="#ffffff" stroke="#334155" stroke-width="2">
+<rect x="400" y="95" width="120" height="50"/><rect x="530" y="95" width="120" height="50"/><rect x="660" y="95" width="120" height="50"/><rect x="790" y="95" width="120" height="50"/>
+<rect x="400" y="175" width="120" height="50" fill="#bae6fd"/><rect x="530" y="175" width="120" height="50" fill="#bae6fd"/><rect x="660" y="175" width="120" height="50" fill="#bae6fd"/><rect x="790" y="175" width="120" height="50" fill="#bae6fd"/>
+<rect x="400" y="255" width="120" height="50"/><rect x="530" y="255" width="120" height="50"/><rect x="660" y="255" width="120" height="50"/><rect x="790" y="255" width="120" height="50"/>
+<rect x="400" y="335" width="120" height="50"/><rect x="530" y="335" width="120" height="50"/><rect x="660" y="335" width="120" height="50"/><rect x="790" y="335" width="120" height="50"/>
+<rect x="400" y="415" width="120" height="50" fill="#fde68a"/><rect x="530" y="415" width="120" height="50" fill="#fde68a"/><rect x="660" y="415" width="120" height="50" fill="#fde68a"/><rect x="790" y="415" width="120" height="50" fill="#fde68a"/>
+</g>
+<g font-size="22" text-anchor="middle" fill="#0f172a">
+<text x="460" y="129">1</text><text x="590" y="129">2</text><text x="720" y="129">3</text><text x="850" y="129">4</text>
+<text x="460" y="209">C</text><text x="590" y="209">A</text><text x="720" y="209">D</text><text x="850" y="209">B</text>
+<text x="460" y="289">2</text><text x="590" y="289">0</text><text x="720" y="289">1</text><text x="850" y="289">0</text>
+<text x="460" y="369">3! = 6</text><text x="590" y="369">2! = 2</text><text x="720" y="369">1! = 1</text><text x="850" y="369">0! = 1</text>
+<text x="460" y="449">12</text><text x="590" y="449">0</text><text x="720" y="449">1</text><text x="850" y="449">0</text>
+</g>
+<text x="500" y="508" font-size="20" text-anchor="middle" fill="#0f172a">12 + 0 + 1 + 0 = 13: es la posición 13 de las 24 (se cuenta desde 0).</text>
+<text x="500" y="538" font-size="18" text-anchor="middle" fill="#475569">Con 52 cartas el mismo método da un número entre 0 y 52! menos 1.</text>
+</svg>

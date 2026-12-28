@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Una regla de mesa como parámetro de un modelo</title>
+<desc>Diagrama de flujo: cinco parámetros de reglamento (número de barajas, orden de rangos, regla de empate, pago y carta quemada) alimentan un modelo exacto, que produce una distribución de resultados y un valor esperado por ficha ficticia.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">El reglamento es un conjunto de parámetros del modelo</text>
+<g stroke="#334155" stroke-width="2" fill="#bae6fd">
+<rect x="40" y="80" width="260" height="55" rx="8"/><rect x="40" y="155" width="260" height="55" rx="8"/><rect x="40" y="230" width="260" height="55" rx="8"/><rect x="40" y="305" width="260" height="55" rx="8"/><rect x="40" y="380" width="260" height="55" rx="8"/>
+</g>
+<g font-size="18" fill="#0f172a" text-anchor="middle">
+<text x="170" y="114">Número de barajas</text><text x="170" y="189">Orden de los rangos</text><text x="170" y="264">Regla de empate</text><text x="170" y="339">Pago de la victoria</text><text x="170" y="414">Cartas quemadas</text>
+</g>
+<g stroke="#334155" stroke-width="2" fill="none">
+<line x1="300" y1="107" x2="400" y2="240"/><line x1="300" y1="182" x2="400" y2="250"/><line x1="300" y1="257" x2="400" y2="258"/><line x1="300" y1="332" x2="400" y2="268"/><line x1="300" y1="407" x2="400" y2="278"/>
+<line x1="600" y1="258" x2="680" y2="258"/>
+<line x1="840" y1="170" x2="840" y2="200"/><line x1="840" y1="330" x2="840" y2="360"/>
+</g>
+<rect x="400" y="200" width="200" height="120" rx="10" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="500" y="250" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Modelo exacto</text>
+<text x="500" y="278" font-size="16" text-anchor="middle" fill="#0f172a">fracciones y recuentos</text>
+<rect x="680" y="110" width="320" height="60" rx="8" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="840" y="147" font-size="18" text-anchor="middle" fill="#0f172a">Distribución de resultados</text>
+<rect x="680" y="200" width="320" height="130" rx="8" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="840" y="245" font-size="18" text-anchor="middle" fill="#0f172a">Valor esperado</text>
+<text x="840" y="275" font-size="18" text-anchor="middle" fill="#0f172a">por ficha ficticia</text>
+<text x="840" y="305" font-size="16" text-anchor="middle" fill="#475569">(cero si el reglamento es simétrico)</text>
+<rect x="680" y="360" width="320" height="60" rx="8" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="840" y="397" font-size="18" text-anchor="middle" fill="#0f172a">Pago que haría justo el juego</text>
+<text x="500" y="500" font-size="16" text-anchor="middle" fill="#475569">Cambiar un solo parámetro cambia el resultado sin tocar las cartas.</text>
+<text x="500" y="530" font-size="14" text-anchor="middle" fill="#475569">Todas las cantidades son fichas ficticias; el modelo no es un servicio de juego.</text>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Valor esperado de A con tres reglas de empate y seis barajas</title>
+<desc>Tres barras horizontales con el valor esperado por ficha ficticia del jugador A con seis barajas: cero si el empate se devuelve, menos 0,0740 si el empate lo gana B, y cero si se desempata con dos cartas nuevas.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Tres reglas de empate, tres valores esperados (6 barajas)</text>
+<line x1="600" y1="80" x2="600" y2="430" stroke="#334155" stroke-width="3"/>
+<g font-size="16" fill="#0f172a" text-anchor="middle">
+<text x="600" y="455">0</text><text x="440" y="455">-0,04</text><text x="280" y="455">-0,08</text><text x="760" y="455">0,04</text>
+</g>
+<g stroke="#cbd5e1" stroke-width="1"><line x1="440" y1="80" x2="440" y2="430"/><line x1="280" y1="80" x2="280" y2="430"/><line x1="760" y1="80" x2="760" y2="430"/></g>
+<rect x="596" y="110" width="8" height="60" fill="#2563eb" stroke="#334155" stroke-width="2"/>
+<rect x="304" y="215" width="296" height="60" fill="#dc2626" stroke="#334155" stroke-width="2"/>
+<rect x="596" y="320" width="8" height="60" fill="#16a34a" stroke="#334155" stroke-width="2"/>
+<g font-size="18" fill="#0f172a" font-weight="bold">
+<text x="620" y="147">0 (el empate se devuelve)</text>
+<text x="40" y="252" text-anchor="start">-0,0740</text>
+<text x="620" y="357">0 (desempate con dos cartas)</text>
+</g>
+<g font-size="18" fill="#0f172a">
+<text x="40" y="135">Regla A: tablas</text>
+<text x="40" y="285">Regla B: empate a favor de B</text>
+<text x="40" y="345">Regla C: desempate</text>
+</g>
+<text x="500" y="500" font-size="16" text-anchor="middle" fill="#475569">Una asimetría pequeña en el empate (23 de 311) basta para que el valor esperado deje de ser cero.</text>
+<text x="500" y="530" font-size="14" text-anchor="middle" fill="#475569">Valores exactos: 0, -23/311 y 0, en fichas ficticias por ficha apostada.</text>
+</svg>

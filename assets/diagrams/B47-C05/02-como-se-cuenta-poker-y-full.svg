@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cómo se cuentan el póker y el full con el principio de multiplicación</title>
+<desc>Dos cadenas de cajas. Para el póker: trece rangos por cuarenta y ocho quintas cartas dan seiscientas veinticuatro manos. Para el full: trece rangos del trío, cuatro formas de elegir los palos, doce rangos de la pareja y seis formas de elegir sus palos dan tres mil setecientas cuarenta y cuatro manos.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="bold">Contar es multiplicar decisiones, una por una</text>
+<text x="500" y="90" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Póker: cuatro cartas iguales y una más</text>
+<rect x="100" y="110" width="220" height="90" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="210" y="148" font-size="18" text-anchor="middle" fill="#0f172a">Rango de las cuatro</text>
+<text x="210" y="178" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">13 formas</text>
+<text x="370" y="162" font-size="30" text-anchor="middle" fill="#0f172a">×</text>
+<rect x="420" y="110" width="220" height="90" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="530" y="148" font-size="18" text-anchor="middle" fill="#0f172a">Quinta carta</text>
+<text x="530" y="178" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">48 formas</text>
+<text x="690" y="162" font-size="30" text-anchor="middle" fill="#0f172a">=</text>
+<rect x="730" y="110" width="170" height="90" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="815" y="165" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="bold">624</text>
+<text x="500" y="260" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Full: tres de un rango y dos de otro</text>
+<rect x="30" y="280" width="170" height="100" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="115" y="318" font-size="16" text-anchor="middle" fill="#0f172a">Rango del trío</text>
+<text x="115" y="352" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">13</text>
+<text x="222" y="338" font-size="26" text-anchor="middle" fill="#0f172a">×</text>
+<rect x="245" y="280" width="170" height="100" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="330" y="318" font-size="16" text-anchor="middle" fill="#0f172a">Palos del trío</text>
+<text x="330" y="352" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">4</text>
+<text x="437" y="338" font-size="26" text-anchor="middle" fill="#0f172a">×</text>
+<rect x="460" y="280" width="170" height="100" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="545" y="318" font-size="16" text-anchor="middle" fill="#0f172a">Rango de la pareja</text>
+<text x="545" y="352" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">12</text>
+<text x="652" y="338" font-size="26" text-anchor="middle" fill="#0f172a">×</text>
+<rect x="675" y="280" width="170" height="100" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="760" y="318" font-size="16" text-anchor="middle" fill="#0f172a">Palos de la pareja</text>
+<text x="760" y="352" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">6</text>
+<text x="867" y="338" font-size="26" text-anchor="middle" fill="#0f172a">=</text>
+<rect x="885" y="280" width="100" height="100" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="935" y="338" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">3.744</text>
+<rect x="60" y="420" width="880" height="110" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="456" font-size="19" text-anchor="middle" fill="#0f172a">Cada caja es una decisión cuyo número de opciones no depende de las demás.</text>
+<text x="500" y="486" font-size="19" text-anchor="middle" fill="#0f172a">Elegir primero el rango y luego los palos evita contar dos veces la misma mano.</text>
+<text x="500" y="516" font-size="19" text-anchor="middle" fill="#0f172a">Se comprueba sumando: las nueve categorías dan exactamente 2.598.960.</text>
+</svg>
