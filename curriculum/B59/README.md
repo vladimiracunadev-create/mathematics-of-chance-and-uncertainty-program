@@ -3,9 +3,9 @@
 
 # 📘 Bloque 59 — eSports y virtuales
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 1341 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 1360 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-1341-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-1360-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -122,27 +122,27 @@ La lectura de la figura es esta. En la competición humana el resultado nace de 
 <!-- clases:inicio -->
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
-| [B59-C01 — Reglas competitivas](B59-C01.md) | 📝 ficha (por desarrollar) | B48, B56 |
-| [B59-C02 — Mapas](B59-C02.md) | 📝 ficha (por desarrollar) | B48, B56 |
-| [B59-C03 — Equipos](B59-C03.md) | 📝 ficha (por desarrollar) | B48, B56 |
+| [B59-C01 — Reglas competitivas](B59-C01.md) | ✅ desarrollada | B48, B56 |
+| [B59-C02 — Mapas](B59-C02.md) | ✅ desarrollada | B48, B56 |
+| [B59-C03 — Equipos](B59-C03.md) | ✅ desarrollada | B48, B56 |
 | [B59-C04 — Parche de juego](B59-C04.md) | 📝 ficha (por desarrollar) | B48, B56 |
 | [B59-C05 — Datos sintéticos](B59-C05.md) | 📝 ficha (por desarrollar) | B48, B56 |
 | [B59-C06 — Simulación](B59-C06.md) | 📝 ficha (por desarrollar) | B48, B56 |
-| [B59-C07 — RNG virtual](B59-C07.md) | 📝 ficha (por desarrollar) | B48, B56 |
-| [B59-C08 — Sesgos](B59-C08.md) | 📝 ficha (por desarrollar) | B48, B56 |
-| [B59-C09 — Integridad competitiva](B59-C09.md) | 📝 ficha (por desarrollar) | B48, B56 |
-| [B59-C10 — Comparación de dominios](B59-C10.md) | 📝 ficha (por desarrollar) | B48, B56 |
+| [B59-C07 — RNG virtual](B59-C07.md) | ✅ desarrollada | B48, B56 |
+| [B59-C08 — Sesgos](B59-C08.md) | ✅ desarrollada | B48, B56 |
+| [B59-C09 — Integridad competitiva](B59-C09.md) | ✅ desarrollada | B48, B56 |
+| [B59-C10 — Comparación de dominios](B59-C10.md) | ✅ desarrollada | B48, B56 |
 | [B59-C11 — Tipos de eSports y reglas](B59-C11.md) | 📝 ficha (por desarrollar) | B48, B56 |
 | [B59-C12 — Cambios de parches y deriva](B59-C12.md) | 📝 ficha (por desarrollar) | B48, B56 |
-| [B59-C13 — Mapas y selección de equipos](B59-C13.md) | 📝 ficha (por desarrollar) | B48, B56 |
-| [B59-C14 — Datos de eventos y telemetría](B59-C14.md) | 📝 ficha (por desarrollar) | B48, B56 |
-| [B59-C15 — Integridad competitiva y antitrampas defensiva](B59-C15.md) | 📝 ficha (por desarrollar) | B48, B56 |
+| [B59-C13 — Mapas y selección de equipos](B59-C13.md) | ✅ desarrollada | B48, B56 |
+| [B59-C14 — Datos de eventos y telemetría](B59-C14.md) | ✅ desarrollada | B48, B56 |
+| [B59-C15 — Integridad competitiva y antitrampas defensiva](B59-C15.md) | ✅ desarrollada | B48, B56 |
 | [B59-C16 — Privacidad de jugadores](B59-C16.md) | 📝 ficha (por desarrollar) | B48, B56 |
 | [B59-C17 — Simulaciones de deportes virtuales](B59-C17.md) | 📝 ficha (por desarrollar) | B48, B56 |
 | [B59-C18 — Diferencia entre física simulada y RNG](B59-C18.md) | 📝 ficha (por desarrollar) | B48, B56 |
-| [B59-C19 — Pruebas de distribución de resultados](B59-C19.md) | 📝 ficha (por desarrollar) | B48, B56 |
-| [B59-C20 — Comparabilidad entre versiones](B59-C20.md) | 📝 ficha (por desarrollar) | B48, B56 |
-| [B59-C21 — Protección de menores](B59-C21.md) | 📝 ficha (por desarrollar) | B48, B56 |
+| [B59-C19 — Pruebas de distribución de resultados](B59-C19.md) | ✅ desarrollada | B48, B56 |
+| [B59-C20 — Comparabilidad entre versiones](B59-C20.md) | ✅ desarrollada | B48, B56 |
+| [B59-C21 — Protección de menores](B59-C21.md) | ✅ desarrollada | B48, B56 |
 | [B59-C22 — Licencias de datos y propiedad intelectual](B59-C22.md) | 📝 ficha (por desarrollar) | B48, B56 |
 | [B59-C23 — Sesgos de representación](B59-C23.md) | 📝 ficha (por desarrollar) | B48, B56 |
 | [B59-C24 — Auditoría de competiciones](B59-C24.md) | 📝 ficha (por desarrollar) | B48, B56 |

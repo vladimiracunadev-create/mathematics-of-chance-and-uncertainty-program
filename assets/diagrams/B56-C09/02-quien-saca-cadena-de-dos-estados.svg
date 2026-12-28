@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Quién saca la jugada siguiente: cadena de dos estados</title>
+<desc>Dos estados, saca A y saca B. Desde saca A se repite con probabilidad 0,45 y se pasa a saca B con 0,55. Desde saca B se pasa a saca A con 0,61 y se repite con 0,39. A largo plazo A saca en 0,5259 de las jugadas.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Quien gana la jugada es quien saca la siguiente</text>
+<circle cx="250" cy="280" r="100" fill="#bae6fd" stroke="#334155" stroke-width="3"/>
+<text x="250" y="272" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="bold">Saca A</text>
+<text x="250" y="304" font-size="18" text-anchor="middle" fill="#0f172a">0,5259 a largo plazo</text>
+<circle cx="750" cy="280" r="100" fill="#fde68a" stroke="#334155" stroke-width="3"/>
+<text x="750" y="272" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="bold">Saca B</text>
+<text x="750" y="304" font-size="18" text-anchor="middle" fill="#0f172a">0,4741 a largo plazo</text>
+<path d="M 200 190 C 130 90 370 90 300 190" fill="none" stroke="#334155" stroke-width="3"/>
+<polygon points="288,176 306,194 282,198" fill="#334155"/>
+<text x="250" y="105" font-size="18" text-anchor="middle" fill="#0f172a">A gana y sigue sacando: 0,45</text>
+<path d="M 700 190 C 630 90 870 90 800 190" fill="none" stroke="#334155" stroke-width="3"/>
+<polygon points="788,176 806,194 782,198" fill="#334155"/>
+<text x="750" y="105" font-size="18" text-anchor="middle" fill="#0f172a">B gana y sigue sacando: 0,39</text>
+<line x1="345" y1="245" x2="650" y2="245" stroke="#334155" stroke-width="3"/>
+<polygon points="650,235 672,245 650,255" fill="#334155"/>
+<text x="500" y="230" font-size="18" text-anchor="middle" fill="#0f172a">B gana la jugada: 0,55</text>
+<line x1="655" y1="320" x2="352" y2="320" stroke="#334155" stroke-width="3"/>
+<polygon points="352,310 330,320 352,330" fill="#334155"/>
+<text x="500" y="355" font-size="18" text-anchor="middle" fill="#0f172a">A gana la jugada: 0,61</text>
+<text x="500" y="440" font-size="18" text-anchor="middle" fill="#0f172a">Si saca A, A gana con 0,45; si saca B, A gana con 0,61.</text>
+<text x="500" y="472" font-size="18" text-anchor="middle" fill="#0f172a">La fracción de saques de A coincide con su probabilidad de ganar una jugada: 0,5259.</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#475569">Modelo sintético: cifras para practicar, no medidas de ningún equipo.</text>
+</svg>

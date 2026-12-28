@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Error de la media ingenua y de la media ponderada</title>
+<desc>Dos barras horizontales sobre una línea de cero. La media ingenua de goles tiene un error medio de más 0,211 goles por partido en mil temporadas sintéticas, mientras que la media ponderada por nivel tiene un error medio de menos 0,002, con una desviación mayor de 0,177 frente a 0,131.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="44" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Mil temporadas: cuánto se equivoca cada forma de promediar</text>
+<text x="500" y="74" font-size="16" text-anchor="middle" fill="#334155">Error = media estimada menos media real, en goles por partido</text>
+<line x1="500" y1="110" x2="500" y2="420" stroke="#0f172a" stroke-width="3"/>
+<text x="500" y="448" font-size="16" text-anchor="middle" fill="#0f172a">cero (sin sesgo)</text>
+<line x1="500" y1="470" x2="500" y2="470" stroke="#0f172a"/>
+<rect x="500" y="150" width="400" height="90" fill="#f87171" stroke="#0f172a" stroke-width="2"/>
+<text x="480" y="188" font-size="18" text-anchor="end" fill="#0f172a" font-weight="bold">Media ingenua</text>
+<text x="480" y="212" font-size="15" text-anchor="end" fill="#334155">solo partidos con registro</text>
+<text x="700" y="202" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">+0,211</text>
+<rect x="497" y="300" width="6" height="90" fill="#16a34a" stroke="#0f172a" stroke-width="2"/>
+<text x="480" y="338" font-size="18" text-anchor="end" fill="#0f172a" font-weight="bold">Media ponderada</text>
+<text x="480" y="362" font-size="15" text-anchor="end" fill="#334155">por partidos reales de cada nivel</text>
+<text x="640" y="350" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">-0,002</text>
+<text x="780" y="332" font-size="15" text-anchor="start" fill="#334155">desviación entre</text>
+<text x="780" y="352" font-size="15" text-anchor="start" fill="#334155">temporadas: 0,177</text>
+<text x="780" y="262" font-size="15" text-anchor="start" fill="#334155">desviación entre</text>
+<text x="780" y="282" font-size="15" text-anchor="start" fill="#334155">temporadas: 0,131</text>
+<text x="500" y="500" font-size="16" text-anchor="middle" fill="#0f172a">La ponderación quita el sesgo, pero paga con más variabilidad.</text>
+<text x="500" y="528" font-size="15" text-anchor="middle" fill="#334155">Datos sintéticos; la cobertura media de las mil temporadas fue 0,550.</text>
+</svg>

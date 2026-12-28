@@ -3,9 +3,9 @@
 
 # 📘 Bloque 57 — Modelos deportivos
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 1341 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 1360 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-1341-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-1360-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -135,7 +135,7 @@ Las dos figuras comparten un mensaje: primero se describe la incertidumbre con u
 | [B57-C11 — Modelos de conteo independientes](B57-C11.md) | ✅ desarrollada | B24, B25, B56, B77 |
 | [B57-C12 — Poisson bivariante](B57-C12.md) | ✅ desarrollada | B24, B25, B56, B77 |
 | [B57-C13 — Corrección Dixon-Coles y supuestos](B57-C13.md) | ✅ desarrollada | B24, B25, B56, B77 |
-| [B57-C14 — Modelos de goles esperados](B57-C14.md) | 📝 ficha (por desarrollar) | B24, B25, B56, B77 |
+| [B57-C14 — Modelos de goles esperados](B57-C14.md) | ✅ desarrollada | B24, B25, B56, B77 |
 | [B57-C15 — Ratings dinámicos y ventaja local](B57-C15.md) | ✅ desarrollada | B24, B25, B56, B77 |
 | [B57-C16 — Modelos jerárquicos por liga](B57-C16.md) | ✅ desarrollada | B24, B25, B56, B77 |
 | [B57-C17 — Estados de partido y covariables](B57-C17.md) | ✅ desarrollada | B24, B25, B56, B77 |

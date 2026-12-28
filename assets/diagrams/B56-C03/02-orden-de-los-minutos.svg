@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Orden incorrecto y correcto de eventos con tiempo añadido</title>
+<desc>Dos columnas con los mismos seis eventos. A la izquierda el orden por suma de minuto base y añadido sin periodo, que coloca 45+2 después de 46. A la derecha el orden por periodo, minuto base y minuto añadido, que lo coloca entre 45 y 46.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">El minuto 45+2 es anterior al 46, aunque 47 sea mayor</text>
+<text x="270" y="100" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Suma sin periodo (incorrecto)</text>
+<rect x="120" y="120" width="300" height="55" fill="#fecaca" stroke="#334155" stroke-width="2"/><text x="270" y="155" font-size="20" text-anchor="middle" fill="#0f172a">44</text>
+<rect x="120" y="175" width="300" height="55" fill="#fecaca" stroke="#334155" stroke-width="2"/><text x="270" y="210" font-size="20" text-anchor="middle" fill="#0f172a">45</text>
+<rect x="120" y="230" width="300" height="55" fill="#fecaca" stroke="#334155" stroke-width="2"/><text x="270" y="265" font-size="20" text-anchor="middle" fill="#0f172a">46</text>
+<rect x="120" y="285" width="300" height="55" fill="#ef4444" stroke="#334155" stroke-width="2"/><text x="270" y="320" font-size="20" text-anchor="middle" fill="#ffffff" font-weight="bold">45+2 (valor 47)</text>
+<rect x="120" y="340" width="300" height="55" fill="#fecaca" stroke="#334155" stroke-width="2"/><text x="270" y="375" font-size="20" text-anchor="middle" fill="#0f172a">90</text>
+<rect x="120" y="395" width="300" height="55" fill="#fecaca" stroke="#334155" stroke-width="2"/><text x="270" y="430" font-size="20" text-anchor="middle" fill="#0f172a">90+1</text>
+<text x="730" y="100" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Periodo, base, añadido (correcto)</text>
+<rect x="580" y="120" width="300" height="55" fill="#bbf7d0" stroke="#334155" stroke-width="2"/><text x="730" y="155" font-size="20" text-anchor="middle" fill="#0f172a">44</text>
+<rect x="580" y="175" width="300" height="55" fill="#bbf7d0" stroke="#334155" stroke-width="2"/><text x="730" y="210" font-size="20" text-anchor="middle" fill="#0f172a">45</text>
+<rect x="580" y="230" width="300" height="55" fill="#22c55e" stroke="#334155" stroke-width="2"/><text x="730" y="265" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">45+2 (1.ª parte)</text>
+<rect x="580" y="285" width="300" height="55" fill="#bbf7d0" stroke="#334155" stroke-width="2"/><text x="730" y="320" font-size="20" text-anchor="middle" fill="#0f172a">46 (2.ª parte)</text>
+<rect x="580" y="340" width="300" height="55" fill="#bbf7d0" stroke="#334155" stroke-width="2"/><text x="730" y="375" font-size="20" text-anchor="middle" fill="#0f172a">90</text>
+<rect x="580" y="395" width="300" height="55" fill="#bbf7d0" stroke="#334155" stroke-width="2"/><text x="730" y="430" font-size="20" text-anchor="middle" fill="#0f172a">90+1</text>
+<text x="500" y="500" font-size="16" text-anchor="middle" fill="#475569">Un evento del tiempo añadido pertenece al periodo en que ocurre, no al siguiente.</text>
+</svg>

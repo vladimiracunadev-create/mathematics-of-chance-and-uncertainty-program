@@ -3,9 +3,9 @@
 
 # 📘 Bloque 60 — Mercados de predicción
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 1341 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 1360 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-1341-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-1360-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -120,27 +120,27 @@ En la figura, la mejor compra es 0,60 y la mejor venta es 0,64. Entre ambas hay 
 <!-- clases:inicio -->
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
-| [B60-C01 — Contratos de eventos](B60-C01.md) | 📝 ficha (por desarrollar) | B17, B34, B64 |
-| [B60-C02 — Probabilidades implícitas](B60-C02.md) | 📝 ficha (por desarrollar) | B17, B34, B64 |
-| [B60-C03 — Order book](B60-C03.md) | 📝 ficha (por desarrollar) | B17, B34, B64 |
+| [B60-C01 — Contratos de eventos](B60-C01.md) | ✅ desarrollada | B17, B34, B64 |
+| [B60-C02 — Probabilidades implícitas](B60-C02.md) | ✅ desarrollada | B17, B34, B64 |
+| [B60-C03 — Order book](B60-C03.md) | ✅ desarrollada | B17, B34, B64 |
 | [B60-C04 — Liquidez](B60-C04.md) | 📝 ficha (por desarrollar) | B17, B34, B64 |
 | [B60-C05 — Spread](B60-C05.md) | 📝 ficha (por desarrollar) | B17, B34, B64 |
 | [B60-C06 — Market makers](B60-C06.md) | 📝 ficha (por desarrollar) | B17, B34, B64 |
 | [B60-C07 — Agregación de información](B60-C07.md) | 📝 ficha (por desarrollar) | B17, B34, B64 |
-| [B60-C08 — Manipulación como riesgo](B60-C08.md) | 📝 ficha (por desarrollar) | B17, B34, B64 |
-| [B60-C09 — Resolución de eventos](B60-C09.md) | 📝 ficha (por desarrollar) | B17, B34, B64 |
+| [B60-C08 — Manipulación como riesgo](B60-C08.md) | ✅ desarrollada | B17, B34, B64 |
+| [B60-C09 — Resolución de eventos](B60-C09.md) | ✅ desarrollada | B17, B34, B64 |
 | [B60-C10 — Regulación](B60-C10.md) | 📝 ficha (por desarrollar) | B17, B34, B64 |
 | [B60-C11 — Eventos verificables y resolución](B60-C11.md) | 📝 ficha (por desarrollar) | B17, B34, B64 |
 | [B60-C12 — Contratos contingentes como modelo económico](B60-C12.md) | 📝 ficha (por desarrollar) | B17, B34, B64 |
 | [B60-C13 — Probabilidad implícita y límites](B60-C13.md) | 📝 ficha (por desarrollar) | B17, B34, B64 |
-| [B60-C14 — Libro de órdenes sintético](B60-C14.md) | 📝 ficha (por desarrollar) | B17, B34, B64 |
-| [B60-C15 — Spreads y liquidez](B60-C15.md) | 📝 ficha (por desarrollar) | B17, B34, B64 |
+| [B60-C14 — Libro de órdenes sintético](B60-C14.md) | ✅ desarrollada | B17, B34, B64 |
+| [B60-C15 — Spreads y liquidez](B60-C15.md) | ✅ desarrollada | B17, B34, B64 |
 | [B60-C16 — Mecanismos de puntuación](B60-C16.md) | 📝 ficha (por desarrollar) | B17, B34, B64 |
 | [B60-C17 — Market makers automatizados en simulación](B60-C17.md) | 📝 ficha (por desarrollar) | B17, B34, B64 |
 | [B60-C18 — Selección adversa e información desigual](B60-C18.md) | 📝 ficha (por desarrollar) | B17, B34, B64 |
 | [B60-C19 — Sesgos de participantes](B60-C19.md) | 📝 ficha (por desarrollar) | B17, B34, B64 |
-| [B60-C20 — Mercados incompletos](B60-C20.md) | 📝 ficha (por desarrollar) | B17, B34, B64 |
-| [B60-C21 — Calibración y precisión colectiva](B60-C21.md) | 📝 ficha (por desarrollar) | B17, B34, B64 |
+| [B60-C20 — Mercados incompletos](B60-C20.md) | ✅ desarrollada | B17, B34, B64 |
+| [B60-C21 — Calibración y precisión colectiva](B60-C21.md) | ✅ desarrollada | B17, B34, B64 |
 | [B60-C22 — Manipulación como riesgo de integridad](B60-C22.md) | 📝 ficha (por desarrollar) | B17, B34, B64 |
 | [B60-C23 — Resolución disputada](B60-C23.md) | 📝 ficha (por desarrollar) | B17, B34, B64 |
 | [B60-C24 — Jurisdicción y protección del consumidor](B60-C24.md) | 📝 ficha (por desarrollar) | B17, B34, B64 |

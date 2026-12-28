@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Del tiempo reglamentario al desempate</title>
+<desc>Diagrama de flujo con las tres vías de resolución de un partido de hockey en el modelo sintético: tiempo reglamentario con probabilidad 0,8325 de tener ganador, prórroga que resuelve 0,1038 y definición por lanzamientos que resuelve 0,0637.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Tres vías para terminar un partido</text>
+<rect x="40" y="200" width="230" height="140" rx="12" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="155" y="235" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Tiempo reglamentario</text>
+<text x="155" y="265" font-size="16" text-anchor="middle" fill="#0f172a">tres periodos</text>
+<text x="155" y="290" font-size="16" text-anchor="middle" fill="#0f172a">goles de ambos equipos</text>
+<text x="155" y="315" font-size="16" text-anchor="middle" fill="#0f172a">hay ganador o empate</text>
+<line x1="270" y1="270" x2="340" y2="270" stroke="#334155" stroke-width="3"/>
+<polygon points="340,262 356,270 340,278" fill="#334155"/>
+<text x="310" y="255" font-size="16" text-anchor="middle" fill="#0f172a">0,1675</text>
+<rect x="360" y="200" width="250" height="140" rx="12" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="485" y="235" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Prórroga</text>
+<text x="485" y="265" font-size="16" text-anchor="middle" fill="#0f172a">muerte súbita, 5 minutos</text>
+<text x="485" y="290" font-size="16" text-anchor="middle" fill="#0f172a">gol: termina el partido</text>
+<text x="485" y="315" font-size="16" text-anchor="middle" fill="#0f172a">sin gol: pasa al desempate</text>
+<line x1="610" y1="270" x2="680" y2="270" stroke="#334155" stroke-width="3"/>
+<polygon points="680,262 696,270 680,278" fill="#334155"/>
+<text x="650" y="255" font-size="16" text-anchor="middle" fill="#0f172a">0,0637</text>
+<rect x="700" y="200" width="260" height="140" rx="12" fill="#fbcfe8" stroke="#334155" stroke-width="2"/>
+<text x="830" y="235" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Lanzamientos</text>
+<text x="830" y="265" font-size="16" text-anchor="middle" fill="#0f172a">definición uno contra uno</text>
+<text x="830" y="290" font-size="16" text-anchor="middle" fill="#0f172a">siempre hay ganador</text>
+<text x="830" y="315" font-size="16" text-anchor="middle" fill="#0f172a">se anota 1 gol al ganador</text>
+<line x1="155" y1="340" x2="155" y2="410" stroke="#334155" stroke-width="3"/>
+<polygon points="147,410 155,426 163,410" fill="#334155"/>
+<rect x="40" y="430" width="230" height="90" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="155" y="465" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Termina: 0,8325</text>
+<text x="155" y="492" font-size="16" text-anchor="middle" fill="#0f172a">hubo ganador sin desempate</text>
+<line x1="485" y1="340" x2="485" y2="410" stroke="#334155" stroke-width="3"/>
+<polygon points="477,410 485,426 493,410" fill="#334155"/>
+<rect x="360" y="430" width="250" height="90" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="485" y="465" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Termina: 0,1038</text>
+<text x="485" y="492" font-size="16" text-anchor="middle" fill="#0f172a">decide un gol en prórroga</text>
+<line x1="830" y1="340" x2="830" y2="410" stroke="#334155" stroke-width="3"/>
+<polygon points="822,410 830,426 838,410" fill="#334155"/>
+<rect x="700" y="430" width="260" height="90" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="830" y="465" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Termina: 0,0637</text>
+<text x="830" y="492" font-size="16" text-anchor="middle" fill="#0f172a">decide la definición</text>
+<text x="500" y="110" font-size="16" text-anchor="middle" fill="#475569">Cada cifra es la probabilidad sobre todos los partidos: de llegar a esa etapa (flecha) o de terminar en ella.</text>
+<text x="500" y="140" font-size="16" text-anchor="middle" fill="#475569">Modelo sintético con tasas de 3,1 y 2,7 goles por partido; no son datos de ninguna liga.</text>
+</svg>
