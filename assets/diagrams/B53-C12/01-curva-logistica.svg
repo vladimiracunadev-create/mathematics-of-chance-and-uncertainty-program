@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Probabilidad de vencer en el modelo Bradley-Terry según la diferencia de fuerzas</title>
+<desc>Curva logística con la diferencia de fuerzas de menos 4 a 4 en el eje horizontal y la probabilidad de que el primero venza en el eje vertical. Pasa por 0,5 cuando la diferencia es cero. Dos puntos marcados: diferencia 0,4 con probabilidad 0,5987 y diferencia 2,4 con probabilidad 0,9168.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Una diferencia de fuerzas se vuelve una probabilidad</text>
+<text x="500" y="68" font-size="16" text-anchor="middle" fill="#475569">P(i vence a j) = 1 / (1 + e elevado a menos la diferencia)</text>
+<g stroke="#cbd5e1" stroke-width="1"><line x1="120" y1="110" x2="880" y2="110"/><line x1="120" y1="202.5" x2="880" y2="202.5"/><line x1="120" y1="295" x2="880" y2="295"/><line x1="120" y1="387.5" x2="880" y2="387.5"/><line x1="120" y1="480" x2="880" y2="480"/></g>
+<line x1="500" y1="110" x2="500" y2="480" stroke="#94a3b8" stroke-width="2" stroke-dasharray="6 6"/>
+<g font-size="16" text-anchor="end" fill="#0f172a"><text x="108" y="116">1,0</text><text x="108" y="208">0,75</text><text x="108" y="301">0,5</text><text x="108" y="393">0,25</text><text x="108" y="486">0</text></g>
+<g font-size="16" text-anchor="middle" fill="#0f172a"><text x="120" y="504">-4</text><text x="310" y="504">-2</text><text x="500" y="504">0</text><text x="690" y="504">2</text><text x="880" y="504">4</text></g>
+<polyline points="120,473 167,469 215,462 262,452 310,436 357,412 405,380 452,340 500,295 547,250 595,209 642,177 690,154 737,138 785,127 832,121 880,117" fill="none" stroke="#1d4ed8" stroke-width="4"/>
+<circle cx="500" cy="295" r="8" fill="#334155"/>
+<text x="520" y="322" font-size="16" fill="#0f172a">diferencia 0: 0,5</text>
+<circle cx="538" cy="259" r="9" fill="#a16207" stroke="#334155" stroke-width="2"/>
+<text x="400" y="240" font-size="16" fill="#a16207" font-weight="bold">0,4: 0,5987</text>
+<circle cx="728" cy="141" r="9" fill="#b91c1c" stroke="#334155" stroke-width="2"/>
+<text x="560" y="160" font-size="16" fill="#b91c1c" font-weight="bold">2,4: 0,9168</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#475569">diferencia de fuerzas en la escala logarítmica, fuerza de i menos fuerza de j</text>
+</svg>

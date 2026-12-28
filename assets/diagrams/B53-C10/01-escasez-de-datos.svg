@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>La pérdida del modelo según las salidas por caballo en el ajuste</title>
+<desc>Gráfico de puntos unidos por una línea. Con 10 salidas por caballo la pérdida del modelo es 1,7554; con 20, 1,6886; con 40, 1,6266; con 80, 1,5777; con 160, 1,5727; con 320, 1,5447. Dos líneas horizontales marcan el baseline uniforme, 2,0794, y el oráculo, 1,5406.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Pocos datos por caballo, estimaciones pobres</text>
+<text x="500" y="68" font-size="16" text-anchor="middle" fill="#475569">Pérdida en 600 carreras de prueba según cuántas salidas por caballo hubo en el ajuste</text>
+<g stroke="#cbd5e1" stroke-width="1"><line x1="180" y1="120" x2="950" y2="120"/><line x1="180" y1="240" x2="950" y2="240"/><line x1="180" y1="360" x2="950" y2="360"/><line x1="180" y1="480" x2="950" y2="480"/></g>
+<g font-size="16" text-anchor="end" fill="#0f172a"><text x="170" y="126">2,1</text><text x="170" y="246">1,9</text><text x="170" y="366">1,7</text><text x="170" y="486">1,5</text></g>
+<line x1="180" y1="132" x2="950" y2="132" stroke="#b91c1c" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="560" y="152" font-size="16" fill="#b91c1c" font-weight="bold">baseline uniforme: 2,0794</text>
+<line x1="180" y1="456" x2="950" y2="456" stroke="#1d4ed8" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="260" y="476" font-size="16" fill="#1d4ed8" font-weight="bold">oráculo: 1,5406</text>
+<polyline points="220,327 360,367 500,404 640,433 780,436 920,453" fill="none" stroke="#334155" stroke-width="3"/>
+<g fill="#15803d" stroke="#334155" stroke-width="2"><circle cx="220" cy="327" r="9"/><circle cx="360" cy="367" r="9"/><circle cx="500" cy="404" r="9"/><circle cx="640" cy="433" r="9"/><circle cx="780" cy="436" r="9"/><circle cx="920" cy="453" r="9"/></g>
+<g font-size="16" text-anchor="middle" fill="#0f172a"><text x="220" y="304">1,7554</text><text x="360" y="344">1,6886</text><text x="500" y="381">1,6266</text><text x="640" y="410">1,5777</text></g>
+<g font-size="16" text-anchor="middle" fill="#0f172a"><text x="220" y="508">10</text><text x="360" y="508">20</text><text x="500" y="508">40</text><text x="640" y="508">80</text><text x="780" y="508">160</text><text x="920" y="508">320</text></g>
+<text x="570" y="538" font-size="16" text-anchor="middle" fill="#475569">salidas por caballo en el ajuste</text>
+</svg>

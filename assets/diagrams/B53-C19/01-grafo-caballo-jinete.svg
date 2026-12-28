@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Grafo caballo-jinete: dos cuadras cerradas y con un solo cruce</title>
+<desc>Dos paneles. A la izquierda, dos cuadras sin ningún jinete en común forman dos componentes separadas, y los efectos de caballo y jinete de una cuadra no se pueden comparar con los de la otra. A la derecha, un único cruce entre el caballo 0 y el jinete 5 une las dos cuadras en una sola componente.</desc>
+<rect width="1000" height="560" fill="#fbfaf5"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" font-weight="bold" fill="#2b2b2b">Para separar caballo y jinete hace falta que los jinetes cambien de caballo</text>
+<rect x="30" y="64" width="450" height="470" rx="12" fill="#fff" stroke="#8aa" stroke-width="2"/>
+<rect x="520" y="64" width="450" height="470" rx="12" fill="#fff" stroke="#8aa" stroke-width="2"/>
+<text x="255" y="98" font-size="19" text-anchor="middle" font-weight="bold" fill="#222">Cuadras cerradas: 2 componentes</text>
+<text x="745" y="98" font-size="19" text-anchor="middle" font-weight="bold" fill="#222">Con un solo cruce: 1 componente</text>
+<rect x="60" y="130" width="390" height="130" rx="10" fill="#dbe7ef" stroke="#2a6f97" stroke-width="2"/>
+<text x="255" y="164" font-size="17" text-anchor="middle" fill="#222">Cuadra 1</text>
+<text x="255" y="192" font-size="16" text-anchor="middle" fill="#222">Caballos 0 a 5</text>
+<text x="255" y="218" font-size="16" text-anchor="middle" fill="#222">Jinetes 0 a 2</text>
+<text x="255" y="244" font-size="15" text-anchor="middle" fill="#555">Todos los pares dentro de la cuadra</text>
+<rect x="60" y="300" width="390" height="130" rx="10" fill="#f6e7cf" stroke="#e09f3e" stroke-width="2"/>
+<text x="255" y="334" font-size="17" text-anchor="middle" fill="#222">Cuadra 2</text>
+<text x="255" y="362" font-size="16" text-anchor="middle" fill="#222">Caballos 6 a 11</text>
+<text x="255" y="388" font-size="16" text-anchor="middle" fill="#222">Jinetes 3 a 5</text>
+<text x="255" y="414" font-size="15" text-anchor="middle" fill="#555">Todos los pares dentro de la cuadra</text>
+<text x="255" y="285" font-size="22" text-anchor="middle" fill="#c0392b" font-weight="bold">sin ningún enlace</text>
+<text x="255" y="480" font-size="15" text-anchor="middle" fill="#222">Un jinete bueno en la cuadra 1 y uno malo</text>
+<text x="255" y="502" font-size="15" text-anchor="middle" fill="#222">en la 2 no se distinguen de caballos buenos y malos.</text>
+<rect x="550" y="130" width="390" height="130" rx="10" fill="#dbe7ef" stroke="#2a6f97" stroke-width="2"/>
+<text x="745" y="164" font-size="17" text-anchor="middle" fill="#222">Cuadra 1</text>
+<text x="745" y="192" font-size="16" text-anchor="middle" fill="#222">Caballos 0 a 5</text>
+<text x="745" y="218" font-size="16" text-anchor="middle" fill="#222">Jinetes 0 a 2</text>
+<rect x="550" y="300" width="390" height="130" rx="10" fill="#f6e7cf" stroke="#e09f3e" stroke-width="2"/>
+<text x="745" y="334" font-size="17" text-anchor="middle" fill="#222">Cuadra 2</text>
+<text x="745" y="362" font-size="16" text-anchor="middle" fill="#222">Caballos 6 a 11</text>
+<text x="745" y="388" font-size="16" text-anchor="middle" fill="#222">Jinetes 3 a 5</text>
+<line x1="640" y1="260" x2="640" y2="300" stroke="#c0392b" stroke-width="5"/>
+<text x="660" y="287" font-size="16" fill="#c0392b" font-weight="bold">caballo 0 monta el jinete 5</text>
+<text x="745" y="480" font-size="15" text-anchor="middle" fill="#222">Un solo cruce conecta el grafo, pero la comparación</text>
+<text x="745" y="502" font-size="15" text-anchor="middle" fill="#222">entre cuadras depende de esa única pareja.</text>
+</svg>

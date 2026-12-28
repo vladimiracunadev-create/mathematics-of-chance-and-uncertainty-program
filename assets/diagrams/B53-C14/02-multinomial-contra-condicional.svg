@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Logit multinomial clásico frente a logit condicional</title>
+<desc>Dos paneles comparan los modelos. A la izquierda, el logit multinomial clásico usa una característica de quien elige y un coeficiente distinto por alternativa. A la derecha, el logit condicional usa características de cada alternativa y un único coeficiente común, de modo que admite carreras con campos de distinto tamaño.</desc>
+<rect width="1000" height="560" fill="#fbfaf5"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" font-weight="bold" fill="#2b2b2b">Dos formas de repartir la probabilidad entre opciones</text>
+<rect x="30" y="64" width="450" height="470" rx="12" fill="#fff" stroke="#8aa" stroke-width="2"/>
+<rect x="520" y="64" width="450" height="470" rx="12" fill="#fff" stroke="#8aa" stroke-width="2"/>
+<text x="255" y="100" font-size="20" text-anchor="middle" font-weight="bold" fill="#2a6f97">Multinomial clásico</text>
+<text x="745" y="100" font-size="20" text-anchor="middle" font-weight="bold" fill="#6a994e">Condicional</text>
+<text x="255" y="134" font-size="16" text-anchor="middle" fill="#333">La variable describe a quien elige</text>
+<text x="745" y="134" font-size="16" text-anchor="middle" fill="#333">La variable describe a cada opción</text>
+<rect x="60" y="154" width="390" height="70" fill="#dbe7ef" stroke="#8aa"/>
+<text x="255" y="184" font-size="16" text-anchor="middle" fill="#222">Puntaje de la opción j = a_j + b_j · x</text>
+<text x="255" y="209" font-size="16" text-anchor="middle" fill="#222">x es una sola cifra por elección</text>
+<rect x="550" y="154" width="390" height="70" fill="#e3efd9" stroke="#8a8"/>
+<text x="745" y="184" font-size="16" text-anchor="middle" fill="#222">Puntaje de la opción j = b · x_j</text>
+<text x="745" y="209" font-size="16" text-anchor="middle" fill="#222">x_j cambia con cada opción</text>
+<text x="255" y="262" font-size="17" text-anchor="middle" font-weight="bold" fill="#222">Parámetros</text>
+<text x="255" y="288" font-size="16" text-anchor="middle" fill="#333">Uno por opción: crecen con el número</text>
+<text x="255" y="310" font-size="16" text-anchor="middle" fill="#333">de opciones.</text>
+<text x="745" y="262" font-size="17" text-anchor="middle" font-weight="bold" fill="#222">Parámetros</text>
+<text x="745" y="288" font-size="16" text-anchor="middle" fill="#333">Uno por variable: no dependen del</text>
+<text x="745" y="310" font-size="16" text-anchor="middle" fill="#333">número de opciones.</text>
+<text x="255" y="350" font-size="17" text-anchor="middle" font-weight="bold" fill="#222">Conjunto de opciones</text>
+<text x="255" y="376" font-size="16" text-anchor="middle" fill="#333">Fijo: las mismas opciones siempre.</text>
+<text x="255" y="398" font-size="16" text-anchor="middle" fill="#333">Un cliente elige entre tres marcas.</text>
+<text x="745" y="350" font-size="17" text-anchor="middle" font-weight="bold" fill="#222">Conjunto de opciones</text>
+<text x="745" y="376" font-size="16" text-anchor="middle" fill="#333">Variable: cada carrera trae su campo.</text>
+<text x="745" y="398" font-size="16" text-anchor="middle" fill="#333">Seis, siete o diez corredores.</text>
+<text x="255" y="438" font-size="17" text-anchor="middle" font-weight="bold" fill="#222">Caso hípico</text>
+<text x="255" y="464" font-size="16" text-anchor="middle" fill="#333">Poco natural: los caballos de una</text>
+<text x="255" y="486" font-size="16" text-anchor="middle" fill="#333">carrera no son los de la siguiente.</text>
+<text x="745" y="438" font-size="17" text-anchor="middle" font-weight="bold" fill="#222">Caso hípico</text>
+<text x="745" y="464" font-size="16" text-anchor="middle" fill="#333">Natural: forma, carga y puerta se</text>
+<text x="745" y="486" font-size="16" text-anchor="middle" fill="#333">miden para cada participante.</text>
+<text x="500" y="548" font-size="15" text-anchor="middle" fill="#555">Los dos comparten el mismo reparto exponencial normalizado; solo cambia qué entra en el puntaje.</text>
+</svg>

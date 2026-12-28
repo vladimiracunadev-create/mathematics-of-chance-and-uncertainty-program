@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Logit condicional: del puntaje de cada caballo a su probabilidad de ganar</title>
+<desc>Tabla con cuatro caballos ficticios. Cada fila muestra la forma y la carga, el puntaje 0,9 por forma menos 0,35 por carga, su exponencial y la probabilidad resultante al dividir entre la suma 5,39. Las probabilidades son 45,6, 20,5, 26,3 y 7,5 por ciento.</desc>
+<rect width="1000" height="560" fill="#fbfaf5"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" font-weight="bold" fill="#2b2b2b">Cada caballo recibe un puntaje y el reparto sale de dividir</text>
+<text x="500" y="74" font-size="16" text-anchor="middle" fill="#555">Coeficientes comunes: 0,9 por unidad de forma y -0,35 por unidad de carga. Datos ficticios.</text>
+<rect x="40" y="100" width="920" height="44" fill="#dbe7ef" stroke="#8aa"/>
+<text x="90" y="128" font-size="16" text-anchor="middle" font-weight="bold" fill="#222">Caballo</text>
+<text x="190" y="128" font-size="16" text-anchor="middle" font-weight="bold" fill="#222">Forma</text>
+<text x="280" y="128" font-size="16" text-anchor="middle" font-weight="bold" fill="#222">Carga</text>
+<text x="380" y="128" font-size="16" text-anchor="middle" font-weight="bold" fill="#222">Puntaje</text>
+<text x="480" y="128" font-size="16" text-anchor="middle" font-weight="bold" fill="#222">Exponencial</text>
+<text x="720" y="128" font-size="16" text-anchor="middle" font-weight="bold" fill="#222">Probabilidad de ganar</text>
+<rect x="40" y="144" width="920" height="66" fill="#fff" stroke="#ccc"/>
+<text x="90" y="184" font-size="18" text-anchor="middle" fill="#222">A</text>
+<text x="190" y="184" font-size="18" text-anchor="middle" fill="#222">1,0</text>
+<text x="280" y="184" font-size="18" text-anchor="middle" fill="#222">0,0</text>
+<text x="380" y="184" font-size="18" text-anchor="middle" fill="#222">0,90</text>
+<text x="480" y="184" font-size="18" text-anchor="middle" fill="#222">2,460</text>
+<rect x="560" y="160" width="365" height="34" fill="#2a6f97"/>
+<text x="740" y="184" font-size="18" text-anchor="middle" font-weight="bold" fill="#fff">45,6 %</text>
+<rect x="40" y="210" width="920" height="66" fill="#fff" stroke="#ccc"/>
+<text x="90" y="250" font-size="18" text-anchor="middle" fill="#222">B</text>
+<text x="190" y="250" font-size="18" text-anchor="middle" fill="#222">0,5</text>
+<text x="280" y="250" font-size="18" text-anchor="middle" fill="#222">1,0</text>
+<text x="380" y="250" font-size="18" text-anchor="middle" fill="#222">0,10</text>
+<text x="480" y="250" font-size="18" text-anchor="middle" fill="#222">1,105</text>
+<rect x="560" y="226" width="164" height="34" fill="#e09f3e"/>
+<text x="642" y="250" font-size="18" text-anchor="middle" font-weight="bold" fill="#fff">20,5 %</text>
+<rect x="40" y="276" width="920" height="66" fill="#fff" stroke="#ccc"/>
+<text x="90" y="316" font-size="18" text-anchor="middle" fill="#222">C</text>
+<text x="190" y="316" font-size="18" text-anchor="middle" fill="#222">0,0</text>
+<text x="280" y="316" font-size="18" text-anchor="middle" fill="#222">-1,0</text>
+<text x="380" y="316" font-size="18" text-anchor="middle" fill="#222">0,35</text>
+<text x="480" y="316" font-size="18" text-anchor="middle" fill="#222">1,419</text>
+<rect x="560" y="292" width="211" height="34" fill="#6a994e"/>
+<text x="665" y="316" font-size="18" text-anchor="middle" font-weight="bold" fill="#fff">26,3 %</text>
+<rect x="40" y="342" width="920" height="66" fill="#fff" stroke="#ccc"/>
+<text x="90" y="382" font-size="18" text-anchor="middle" fill="#222">D</text>
+<text x="190" y="382" font-size="18" text-anchor="middle" fill="#222">-1,0</text>
+<text x="280" y="382" font-size="18" text-anchor="middle" fill="#222">0,0</text>
+<text x="380" y="382" font-size="18" text-anchor="middle" fill="#222">-0,90</text>
+<text x="480" y="382" font-size="18" text-anchor="middle" fill="#222">0,407</text>
+<rect x="560" y="358" width="60" height="34" fill="#9d4edd"/>
+<text x="680" y="382" font-size="18" text-anchor="start" font-weight="bold" fill="#222">7,5 %</text>
+<rect x="40" y="430" width="920" height="100" rx="10" fill="#fff" stroke="#999"/>
+<text x="500" y="462" font-size="17" text-anchor="middle" fill="#222">Suma de exponenciales = 2,460 + 1,105 + 1,419 + 0,407 = 5,391</text>
+<text x="500" y="490" font-size="17" text-anchor="middle" fill="#222">Probabilidad de A = 2,460 / 5,391 = 0,456; las cuatro probabilidades suman 1.</text>
+<text x="500" y="516" font-size="15" text-anchor="middle" fill="#555">El exponencial garantiza valores positivos; dividir entre la suma garantiza que el reparto sume 1.</text>
+</svg>

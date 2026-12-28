@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Dos resultados de simulación: información del tiempo y razón que cambia con el campo</title>
+<desc>A la izquierda, la desviación del estimador del logaritmo de la razón de tasas A y D en 300 repeticiones de 60 carreras: 0,1806 con tiempos y 0,2362 con solo el orden. A la derecha, la razón entre las probabilidades de dos caballos con tiempos no exponenciales vale 0,953 con dos caballos y 2,548 al añadir un tercero.</desc>
+<rect width="1000" height="560" fill="#fbfaf5"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" font-weight="bold" fill="#2b2b2b">El tiempo informa más que el orden, y la razón fija es una hipótesis</text>
+<rect x="30" y="64" width="450" height="470" rx="12" fill="#fff" stroke="#8aa" stroke-width="2"/>
+<rect x="520" y="64" width="450" height="470" rx="12" fill="#fff" stroke="#8aa" stroke-width="2"/>
+<text x="255" y="100" font-size="18" text-anchor="middle" font-weight="bold" fill="#222">Incertidumbre de la estimación</text>
+<text x="255" y="124" font-size="15" text-anchor="middle" fill="#555">Desviación de log(tasa A / tasa D), 60 carreras</text>
+<line x1="90" y1="420" x2="450" y2="420" stroke="#555" stroke-width="2"/>
+<rect x="130" y="224" width="110" height="196" fill="#2a6f97"/>
+<text x="185" y="214" font-size="18" text-anchor="middle" font-weight="bold" fill="#222">0,1806</text>
+<rect x="290" y="163.6" width="110" height="256.4" fill="#e09f3e"/>
+<text x="345" y="153" font-size="18" text-anchor="middle" font-weight="bold" fill="#222">0,2362</text>
+<text x="185" y="446" font-size="16" text-anchor="middle" fill="#222">Con tiempos</text>
+<text x="345" y="446" font-size="16" text-anchor="middle" fill="#222">Solo el orden</text>
+<text x="255" y="490" font-size="15" text-anchor="middle" fill="#555">Varianza 1,71 veces mayor con solo el orden.</text>
+<text x="745" y="100" font-size="18" text-anchor="middle" font-weight="bold" fill="#222">Razón P(X) / P(Y)</text>
+<text x="745" y="124" font-size="15" text-anchor="middle" fill="#555">Tiempos no exponenciales, 100 000 carreras</text>
+<line x1="580" y1="420" x2="940" y2="420" stroke="#555" stroke-width="2"/>
+<rect x="620" y="324.7" width="110" height="95.3" fill="#2a6f97"/>
+<text x="675" y="314" font-size="18" text-anchor="middle" font-weight="bold" fill="#222">0,953</text>
+<rect x="780" y="165.2" width="110" height="254.8" fill="#c0392b"/>
+<text x="835" y="155" font-size="18" text-anchor="middle" font-weight="bold" fill="#222">2,548</text>
+<text x="675" y="446" font-size="16" text-anchor="middle" fill="#222">Campo X, Y</text>
+<text x="835" y="446" font-size="16" text-anchor="middle" fill="#222">Campo X, Y, Z</text>
+<text x="745" y="490" font-size="15" text-anchor="middle" fill="#555">En Plackett-Luce las dos razones serían iguales.</text>
+<text x="500" y="548" font-size="14" text-anchor="middle" fill="#555">Datos sintéticos. Las alturas de las barras son proporcionales a los valores, desde cero.</text>
+</svg>

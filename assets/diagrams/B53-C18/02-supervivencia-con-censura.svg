@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Supervivencia verdadera, de Kaplan-Meier y calculada ignorando a los retirados</title>
+<desc>Tres curvas con 2000 caballos sintéticos, un tercio retirados. En t igual a 0,5, 1 y 2 la supervivencia verdadera vale 0,6065, 0,3679 y 0,1353. Kaplan-Meier da 0,5949, 0,3819 y 0,1439, muy cerca. Ignorar a los retirados da 0,4595, 0,2357 y 0,0543, muy por debajo.</desc>
+<rect width="1000" height="560" fill="#fbfaf5"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" font-weight="bold" fill="#2b2b2b">Kaplan-Meier recupera la curva; ignorar a los retirados la hunde</text>
+<text x="500" y="68" font-size="16" text-anchor="middle" fill="#555">Probabilidad de no haber llegado aún; 2000 caballos sintéticos, un tercio retirados</text>
+<line x1="100" y1="110" x2="100" y2="420" stroke="#555" stroke-width="2"/>
+<line x1="100" y1="420" x2="820" y2="420" stroke="#555" stroke-width="2"/>
+<text x="90" y="136" font-size="15" text-anchor="end" fill="#555">1</text>
+<text x="90" y="280" font-size="15" text-anchor="end" fill="#555">0,5</text>
+<text x="90" y="426" font-size="15" text-anchor="end" fill="#555">0</text>
+<text x="100" y="446" font-size="15" text-anchor="middle" fill="#555">0</text>
+<text x="275" y="446" font-size="15" text-anchor="middle" fill="#555">0,5</text>
+<text x="450" y="446" font-size="15" text-anchor="middle" fill="#555">1</text>
+<text x="800" y="446" font-size="15" text-anchor="middle" fill="#555">2</text>
+<text x="460" y="472" font-size="16" text-anchor="middle" fill="#222">Tiempo</text>
+<polyline points="100,130 275,244.1 450,313.3 800,380.8" fill="none" stroke="#222" stroke-width="4"/>
+<polyline points="100,130 275,247.5 450,309.2 800,378.3" fill="none" stroke="#2a6f97" stroke-width="4" stroke-dasharray="10 6"/>
+<polyline points="100,130 275,286.7 450,351.6 800,404.3" fill="none" stroke="#c0392b" stroke-width="4"/>
+<circle cx="275" cy="244.1" r="6" fill="#222"/>
+<circle cx="450" cy="313.3" r="6" fill="#222"/>
+<circle cx="800" cy="380.8" r="6" fill="#222"/>
+<circle cx="275" cy="286.7" r="6" fill="#c0392b"/>
+<circle cx="450" cy="351.6" r="6" fill="#c0392b"/>
+<circle cx="800" cy="404.3" r="6" fill="#c0392b"/>
+<line x1="840" y1="150" x2="880" y2="150" stroke="#222" stroke-width="4"/>
+<text x="890" y="156" font-size="15" fill="#222">Verdadera</text>
+<line x1="840" y1="190" x2="880" y2="190" stroke="#2a6f97" stroke-width="4" stroke-dasharray="10 6"/>
+<text x="890" y="196" font-size="15" fill="#222">Kaplan-Meier</text>
+<line x1="840" y1="230" x2="880" y2="230" stroke="#c0392b" stroke-width="4"/>
+<text x="890" y="236" font-size="15" fill="#222">Ignorando</text>
+<text x="890" y="254" font-size="15" fill="#222">retirados</text>
+<text x="500" y="512" font-size="16" text-anchor="middle" fill="#222">En t = 1: verdadera 0,3679, Kaplan-Meier 0,3819, ignorando retirados 0,2357.</text>
+<text x="500" y="538" font-size="15" text-anchor="middle" fill="#555">Los puntos marcan los tiempos 0,5, 1 y 2 evaluados en el laboratorio; las curvas unen esos valores.</text>
+</svg>

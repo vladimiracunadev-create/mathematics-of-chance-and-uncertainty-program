@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Ganancia de log-verosimilitud sobre la línea base uniforme en el conjunto de evaluación</title>
+<desc>Tres barras horizontales: el modelo fundamental gana 0,248 por carrera sobre la uniforme, la referencia pública sola 0,361 y la combinación de ambas 0,378. La línea base uniforme vale menos 2,079.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cuánto mejora cada modelo a la línea base uniforme</text>
+<text x="500" y="68" font-size="16" text-anchor="middle" fill="#475569">Ganancia de log-verosimilitud por carrera en 2000 carreras de evaluación (uniforme = −2,079)</text>
+<line x1="250" y1="95" x2="250" y2="400" stroke="#334155" stroke-width="3"/>
+<text x="240" y="170" font-size="18" text-anchor="end" fill="#0f172a" font-weight="bold">Fundamental</text>
+<rect x="250" y="140" width="372" height="50" fill="#7dd3fc" stroke="#334155" stroke-width="2"/>
+<text x="634" y="172" font-size="18" fill="#0f172a" font-weight="bold">+0,248 (R² 0,119)</text>
+<text x="240" y="260" font-size="18" text-anchor="end" fill="#0f172a" font-weight="bold">Referencia</text>
+<rect x="250" y="230" width="541" height="50" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="803" y="262" font-size="18" fill="#0f172a" font-weight="bold">+0,361 (0,174)</text>
+<text x="240" y="350" font-size="18" text-anchor="end" fill="#0f172a" font-weight="bold">Combinado</text>
+<rect x="250" y="320" width="567" height="50" fill="#86efac" stroke="#334155" stroke-width="2"/>
+<text x="829" y="352" font-size="18" fill="#0f172a" font-weight="bold">+0,378 (0,182)</text>
+<rect x="60" y="420" width="880" height="120" fill="#fef3c7" stroke="#334155" stroke-width="2"/>
+<text x="500" y="450" font-size="16" text-anchor="middle" fill="#0f172a">Combinar mejora a la referencia sola en 0,017 por carrera, un 1,7 % más de probabilidad</text>
+<text x="500" y="476" font-size="16" text-anchor="middle" fill="#0f172a">asignada a cada resultado observado. Es una mejora real pero pequeña.</text>
+<text x="500" y="502" font-size="16" text-anchor="middle" fill="#0f172a">La referencia ya contenía casi toda la información: aquí está construida para ello.</text>
+<text x="500" y="526" font-size="16" text-anchor="middle" fill="#475569">Entre paréntesis, la medida de tipo R² de McFadden: uno menos el cociente de log-verosimilitudes.</text>
+</svg>

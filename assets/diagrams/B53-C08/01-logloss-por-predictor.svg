@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Pérdida logarítmica media de cinco predictores sobre 400 carreras sintéticas</title>
+<desc>Gráfico de barras horizontales con la pérdida logarítmica media de cinco predictores: uniforme 2,0794, forma 2,4894, forma atenuada 1,9837, modelo 1,8933 y probabilidad verdadera 1,6637. Una línea vertical marca el valor del baseline uniforme, ln 8.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Menos es mejor: la pérdida logarítmica frente al baseline</text>
+<text x="500" y="75" font-size="16" text-anchor="middle" fill="#475569">400 carreras sintéticas de 8 caballos; el azar uniforme da ln 8 = 2,0794</text>
+<line x1="250" y1="110" x2="250" y2="470" stroke="#334155" stroke-width="2"/>
+<line x1="770" y1="100" x2="770" y2="470" stroke="#b91c1c" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="770" y="495" font-size="16" text-anchor="middle" fill="#b91c1c" font-weight="bold">baseline uniforme</text>
+<text x="240" y="152" font-size="16" text-anchor="end" fill="#0f172a">uniforme</text>
+<rect x="250" y="130" width="520" height="44" fill="#cbd5e1" stroke="#334155" stroke-width="2"/>
+<text x="780" y="159" font-size="16" fill="#0f172a">2,0794</text>
+<text x="240" y="222" font-size="16" text-anchor="end" fill="#0f172a">forma</text>
+<rect x="250" y="200" width="622" height="44" fill="#fca5a5" stroke="#334155" stroke-width="2"/>
+<text x="882" y="229" font-size="16" fill="#0f172a">2,4894</text>
+<text x="240" y="292" font-size="16" text-anchor="end" fill="#0f172a">forma atenuada</text>
+<rect x="250" y="270" width="496" height="44" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="756" y="299" font-size="16" fill="#0f172a">1,9837</text>
+<text x="240" y="362" font-size="16" text-anchor="end" fill="#0f172a">modelo</text>
+<rect x="250" y="340" width="473" height="44" fill="#86efac" stroke="#334155" stroke-width="2"/>
+<text x="733" y="369" font-size="16" fill="#0f172a">1,8933</text>
+<text x="240" y="432" font-size="16" text-anchor="end" fill="#0f172a">verdadera</text>
+<rect x="250" y="410" width="416" height="44" fill="#93c5fd" stroke="#334155" stroke-width="2"/>
+<text x="676" y="439" font-size="16" fill="#0f172a">1,6637</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#475569">La forma sin atenuar queda peor que no saber nada; la verdadera es el techo inalcanzable.</text>
+</svg>

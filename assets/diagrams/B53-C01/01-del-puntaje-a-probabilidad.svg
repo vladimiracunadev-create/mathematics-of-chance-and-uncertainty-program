@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Del puntaje a la probabilidad en el logit multinomial</title>
+<desc>Tabla de seis corredores ficticios con su puntaje, su exponencial como barra azul y su probabilidad como barra verde. Las barras verdes suman uno.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Tres pasos: puntaje, exponencial, reparto</text>
+<text x="60" y="95" font-size="16" fill="#475569" font-weight="bold">Corredor</text>
+<text x="170" y="95" font-size="16" fill="#475569" font-weight="bold">Puntaje s</text>
+<text x="300" y="95" font-size="16" fill="#475569" font-weight="bold">Paso 1: e elevado a s</text>
+<text x="640" y="95" font-size="16" fill="#475569" font-weight="bold">Paso 2: dividir entre 9,233</text>
+<line x1="40" y1="108" x2="960" y2="108" stroke="#334155" stroke-width="2"/>
+<text x="60" y="150" font-size="18" fill="#0f172a">A</text>
+<text x="170" y="150" font-size="18" fill="#0f172a">1,2</text>
+<rect x="300" y="128" width="299" height="30" fill="#7dd3fc" stroke="#334155"/>
+<text x="610" y="150" font-size="16" fill="#0f172a">3,320</text>
+<rect x="700" y="128" width="108" height="30" fill="#86efac" stroke="#334155"/>
+<text x="820" y="150" font-size="16" fill="#0f172a">0,360</text>
+<text x="60" y="210" font-size="18" fill="#0f172a">B</text>
+<text x="170" y="210" font-size="18" fill="#0f172a">0,8</text>
+<rect x="300" y="188" width="200" height="30" fill="#7dd3fc" stroke="#334155"/>
+<text x="511" y="210" font-size="16" fill="#0f172a">2,226</text>
+<rect x="700" y="188" width="72" height="30" fill="#86efac" stroke="#334155"/>
+<text x="784" y="210" font-size="16" fill="#0f172a">0,241</text>
+<text x="60" y="270" font-size="18" fill="#0f172a">C</text>
+<text x="170" y="270" font-size="18" fill="#0f172a">0,5</text>
+<rect x="300" y="248" width="148" height="30" fill="#7dd3fc" stroke="#334155"/>
+<text x="459" y="270" font-size="16" fill="#0f172a">1,649</text>
+<rect x="700" y="248" width="54" height="30" fill="#86efac" stroke="#334155"/>
+<text x="766" y="270" font-size="16" fill="#0f172a">0,179</text>
+<text x="60" y="330" font-size="18" fill="#0f172a">D</text>
+<text x="170" y="330" font-size="18" fill="#0f172a">0,0</text>
+<rect x="300" y="308" width="90" height="30" fill="#7dd3fc" stroke="#334155"/>
+<text x="401" y="330" font-size="16" fill="#0f172a">1,000</text>
+<rect x="700" y="308" width="32" height="30" fill="#86efac" stroke="#334155"/>
+<text x="744" y="330" font-size="16" fill="#0f172a">0,108</text>
+<text x="60" y="390" font-size="18" fill="#0f172a">E</text>
+<text x="170" y="390" font-size="18" fill="#0f172a">−0,4</text>
+<rect x="300" y="368" width="60" height="30" fill="#7dd3fc" stroke="#334155"/>
+<text x="371" y="390" font-size="16" fill="#0f172a">0,670</text>
+<rect x="700" y="368" width="22" height="30" fill="#86efac" stroke="#334155"/>
+<text x="734" y="390" font-size="16" fill="#0f172a">0,073</text>
+<text x="60" y="450" font-size="18" fill="#0f172a">F</text>
+<text x="170" y="450" font-size="18" fill="#0f172a">−1,0</text>
+<rect x="300" y="428" width="33" height="30" fill="#7dd3fc" stroke="#334155"/>
+<text x="344" y="450" font-size="16" fill="#0f172a">0,368</text>
+<rect x="700" y="428" width="12" height="30" fill="#86efac" stroke="#334155"/>
+<text x="724" y="450" font-size="16" fill="#0f172a">0,040</text>
+<line x1="40" y1="478" x2="960" y2="478" stroke="#334155" stroke-width="2"/>
+<text x="60" y="510" font-size="18" fill="#0f172a" font-weight="bold">Suma de las barras azules: 9,233. Suma de las verdes: 1.</text>
+<text x="60" y="538" font-size="16" fill="#475569">Todas las probabilidades son positivas aunque algún puntaje sea negativo. Datos ficticios.</text>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Distancia de Kendall y desplazamiento entre un orden previsto y uno observado</title>
+<desc>Dos columnas con cinco corredores. A la izquierda el orden previsto A, B, C, D, E y a la derecha el observado B, A, C, E, D. Las líneas que se cruzan son los dos pares en desacuerdo. El desplazamiento total es 4.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Contar pares en desacuerdo entre dos órdenes</text>
+<text x="220" y="90" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Orden previsto</text>
+<text x="780" y="90" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Orden observado</text>
+<line x1="320" y1="150" x2="680" y2="190" stroke="#dc2626" stroke-width="4"/>
+<line x1="320" y1="190" x2="680" y2="150" stroke="#dc2626" stroke-width="4"/>
+<line x1="320" y1="230" x2="680" y2="230" stroke="#64748b" stroke-width="3"/>
+<line x1="320" y1="270" x2="680" y2="310" stroke="#dc2626" stroke-width="4"/>
+<line x1="320" y1="310" x2="680" y2="270" stroke="#dc2626" stroke-width="4"/>
+<rect x="120" y="125" width="200" height="50" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<rect x="120" y="165" width="200" height="50" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<rect x="120" y="205" width="200" height="50" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<rect x="120" y="245" width="200" height="50" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<rect x="120" y="285" width="200" height="50" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="220" y="157" font-size="18" text-anchor="middle" fill="#0f172a">1.º  A</text>
+<text x="220" y="197" font-size="18" text-anchor="middle" fill="#0f172a">2.º  B</text>
+<text x="220" y="237" font-size="18" text-anchor="middle" fill="#0f172a">3.º  C</text>
+<text x="220" y="277" font-size="18" text-anchor="middle" fill="#0f172a">4.º  D</text>
+<text x="220" y="317" font-size="18" text-anchor="middle" fill="#0f172a">5.º  E</text>
+<rect x="680" y="125" width="200" height="50" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<rect x="680" y="165" width="200" height="50" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<rect x="680" y="205" width="200" height="50" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<rect x="680" y="245" width="200" height="50" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<rect x="680" y="285" width="200" height="50" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="780" y="157" font-size="18" text-anchor="middle" fill="#0f172a">1.º  B</text>
+<text x="780" y="197" font-size="18" text-anchor="middle" fill="#0f172a">2.º  A</text>
+<text x="780" y="237" font-size="18" text-anchor="middle" fill="#0f172a">3.º  C</text>
+<text x="780" y="277" font-size="18" text-anchor="middle" fill="#0f172a">4.º  E</text>
+<text x="780" y="317" font-size="18" text-anchor="middle" fill="#0f172a">5.º  D</text>
+<rect x="60" y="370" width="880" height="150" fill="#fef3c7" stroke="#334155" stroke-width="2"/>
+<text x="500" y="404" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Líneas rojas cruzadas: pares (A, B) y (D, E). Distancia de Kendall = 2 de 10 pares.</text>
+<text x="500" y="436" font-size="16" text-anchor="middle" fill="#0f172a">Tau de Kendall = 1 − 2 × 2 / 10 = 0,6. Desplazamiento total (footrule): 1 + 1 + 0 + 1 + 1 = 4.</text>
+<text x="500" y="468" font-size="16" text-anchor="middle" fill="#0f172a">Un par en desacuerdo cuenta lo mismo en la cabeza que en la cola del orden.</text>
+<text x="500" y="496" font-size="16" text-anchor="middle" fill="#0f172a">Por eso a veces se usan versiones ponderadas que dan más peso a los primeros puestos.</text>
+</svg>

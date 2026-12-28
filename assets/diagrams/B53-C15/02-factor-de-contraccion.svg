@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Factor de contracción según la información disponible de cada caballo</title>
+<desc>Gráfico de barras. Con varianza previa 0,36, el factor de contracción vale 0,78 cuando la varianza de la estimación propia es 0,1, 0,59 con 0,25, 0,42 con 0,5, 0,26 con 1 y 0,15 con 2. Cuanto menos información trae un caballo, más se acerca su estimación a la media del grupo.</desc>
+<rect width="1000" height="560" fill="#fbfaf5"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" font-weight="bold" fill="#2b2b2b">Menos información propia, más peso del grupo</text>
+<text x="500" y="68" font-size="16" text-anchor="middle" fill="#555">Factor B = 0,36 / (0,36 + varianza de la estimación propia); varianza previa de 0,36 (desviación 0,6)</text>
+<line x1="130" y1="430" x2="900" y2="430" stroke="#555" stroke-width="2"/>
+<line x1="130" y1="110" x2="130" y2="430" stroke="#555" stroke-width="2"/>
+<text x="120" y="436" font-size="15" text-anchor="end" fill="#555">0</text>
+<text x="120" y="274" font-size="15" text-anchor="end" fill="#555">0,5</text>
+<text x="120" y="118" font-size="15" text-anchor="end" fill="#555">1</text>
+<line x1="130" y1="270" x2="900" y2="270" stroke="#ddd" stroke-width="1"/>
+<rect x="170" y="180" width="100" height="250" fill="#2a6f97"/>
+<text x="220" y="170" font-size="18" text-anchor="middle" font-weight="bold" fill="#222">0,78</text>
+<rect x="320" y="241" width="100" height="189" fill="#2a6f97"/>
+<text x="370" y="231" font-size="18" text-anchor="middle" font-weight="bold" fill="#222">0,59</text>
+<rect x="470" y="296" width="100" height="134" fill="#2a6f97"/>
+<text x="520" y="286" font-size="18" text-anchor="middle" font-weight="bold" fill="#222">0,42</text>
+<rect x="620" y="345" width="100" height="85" fill="#2a6f97"/>
+<text x="670" y="335" font-size="18" text-anchor="middle" font-weight="bold" fill="#222">0,26</text>
+<rect x="770" y="381" width="100" height="49" fill="#2a6f97"/>
+<text x="820" y="371" font-size="18" text-anchor="middle" font-weight="bold" fill="#222">0,15</text>
+<text x="220" y="456" font-size="16" text-anchor="middle" fill="#222">0,10</text>
+<text x="370" y="456" font-size="16" text-anchor="middle" fill="#222">0,25</text>
+<text x="520" y="456" font-size="16" text-anchor="middle" fill="#222">0,50</text>
+<text x="670" y="456" font-size="16" text-anchor="middle" fill="#222">1,00</text>
+<text x="820" y="456" font-size="16" text-anchor="middle" fill="#222">2,00</text>
+<text x="500" y="486" font-size="17" text-anchor="middle" fill="#222">Varianza de la estimación propia del caballo (más carreras la reducen)</text>
+<text x="500" y="520" font-size="15" text-anchor="middle" fill="#555">Estimación agrupada = B por la estimación propia; el resto del peso va a la media del grupo.</text>
+</svg>

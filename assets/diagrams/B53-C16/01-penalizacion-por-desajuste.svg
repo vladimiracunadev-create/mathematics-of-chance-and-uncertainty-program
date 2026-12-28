@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Factor que multiplica la probabilidad según el desajuste de distancia</title>
+<desc>Curva del factor exponencial de menos 0,25 por el cuadrado del desajuste dividido entre 400 metros. Vale 1 sin desajuste, 0,78 con 400 metros, 0,37 con 800 metros y 0,11 con 1200 metros de diferencia entre la distancia de la carrera y la preferida del caballo.</desc>
+<rect width="1000" height="560" fill="#fbfaf5"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" font-weight="bold" fill="#2b2b2b">Correr lejos de la distancia preferida resta probabilidad</text>
+<text x="500" y="68" font-size="16" text-anchor="middle" fill="#555">Factor = e elevado a -0,25 por (desajuste en metros / 400) al cuadrado, frente a un caballo idéntico en su distancia ideal</text>
+<line x1="120" y1="420" x2="900" y2="420" stroke="#555" stroke-width="2"/>
+<line x1="120" y1="110" x2="120" y2="420" stroke="#555" stroke-width="2"/>
+<text x="110" y="126" font-size="15" text-anchor="end" fill="#555">1,0</text>
+<text x="110" y="276" font-size="15" text-anchor="end" fill="#555">0,5</text>
+<text x="110" y="426" font-size="15" text-anchor="end" fill="#555">0</text>
+<line x1="120" y1="270" x2="880" y2="270" stroke="#ddd" stroke-width="1"/>
+<polyline points="120,120 246.7,138.2 373.3,186.4 500,249.1 626.7,309.6 753.3,357.1 880,388.4" fill="none" stroke="#2a6f97" stroke-width="4"/>
+<circle cx="120" cy="120" r="8" fill="#2a6f97"/>
+<circle cx="373.3" cy="186.4" r="8" fill="#2a6f97"/>
+<circle cx="626.7" cy="309.6" r="8" fill="#2a6f97"/>
+<circle cx="880" cy="388.4" r="8" fill="#2a6f97"/>
+<text x="150" y="108" font-size="17" fill="#222">0 m: factor 1,00</text>
+<text x="400" y="176" font-size="17" fill="#222">400 m: 0,78</text>
+<text x="650" y="300" font-size="17" fill="#222">800 m: 0,37</text>
+<text x="880" y="372" font-size="17" text-anchor="end" fill="#222">1200 m: 0,11</text>
+<text x="120" y="446" font-size="15" text-anchor="middle" fill="#555">0</text>
+<text x="373" y="446" font-size="15" text-anchor="middle" fill="#555">400</text>
+<text x="627" y="446" font-size="15" text-anchor="middle" fill="#555">800</text>
+<text x="880" y="446" font-size="15" text-anchor="middle" fill="#555">1200</text>
+<text x="500" y="478" font-size="17" text-anchor="middle" fill="#222">Diferencia entre la distancia de la carrera y la preferida por el caballo (metros)</text>
+<text x="500" y="520" font-size="15" text-anchor="middle" fill="#555">Forma cuadrática: pequeños desajustes casi no cuestan; los grandes cuestan mucho. Datos y coeficiente sintéticos.</text>
+</svg>

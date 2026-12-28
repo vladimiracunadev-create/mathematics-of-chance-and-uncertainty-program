@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Error de estimación según cómo se traten los empates</title>
+<desc>Cinco barras con el error cuadrático medio de las fuerzas estimadas, promedio de ocho repeticiones de 300 carreras. Romper por número de caballo: 0,0877 con sesgo de 0,097 en el caballo 0 y menos 0,097 en el 5. Romper al azar: 0,0637. Descartar carreras con empate: 0,1075. Verosimilitud con empates: 0,0707. Referencia sin empates: 0,0563.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cómo se trata el empate cambia la estimación</text>
+<text x="500" y="68" font-size="16" text-anchor="middle" fill="#475569">Error medio de las fuerzas, 8 repeticiones de 300 carreras con seis caballos; menos es mejor</text>
+<line x1="100" y1="440" x2="940" y2="440" stroke="#334155" stroke-width="2"/>
+<rect x="130" y="177" width="120" height="263" fill="#fca5a5" stroke="#334155" stroke-width="2"/>
+<rect x="300" y="249" width="120" height="191" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<rect x="470" y="118" width="120" height="322" fill="#fca5a5" stroke="#334155" stroke-width="2"/>
+<rect x="640" y="228" width="120" height="212" fill="#93c5fd" stroke="#334155" stroke-width="2"/>
+<rect x="810" y="271" width="120" height="169" fill="#86efac" stroke="#334155" stroke-width="2"/>
+<g font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold"><text x="190" y="168">0,0877</text><text x="360" y="240">0,0637</text><text x="530" y="109">0,1075</text><text x="700" y="219">0,0707</text><text x="870" y="262">0,0563</text></g>
+<g font-size="16" text-anchor="middle" fill="#0f172a"><text x="190" y="466">por número</text><text x="360" y="466">al azar</text><text x="530" y="466">descartar</text><text x="700" y="466">con empates</text><text x="870" y="466">sin empates</text></g>
+<g font-size="14" text-anchor="middle" fill="#475569"><text x="190" y="490">sesgo +0,097 / -0,097</text><text x="360" y="490">+0,033 / -0,033</text><text x="530" y="490">+0,044 / -0,030</text><text x="700" y="490">+0,039 / -0,029</text><text x="870" y="490">-0,007 / +0,006</text></g>
+<text x="500" y="520" font-size="14" text-anchor="middle" fill="#475569">Sesgo en las fuerzas del caballo 0 y del caballo 5, cuyas fuerzas verdaderas son 0,2 y -0,2.</text>
+</svg>

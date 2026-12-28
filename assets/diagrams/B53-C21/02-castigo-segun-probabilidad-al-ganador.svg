@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Castigo de dos reglas según la probabilidad dada al ganador</title>
+<desc>Dos curvas en función de la probabilidad p que el pronóstico asignó al participante ganador, para un campo de ocho. La pérdida logarítmica, -ln p, crece sin límite cuando p tiende a cero. El puntaje de Brier, con el resto de la probabilidad repartida por igual, queda acotado por 8/7.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cuánto castiga cada regla un error del pronóstico</text>
+<text x="500" y="70" font-size="16" text-anchor="middle" fill="#475569">Campo de ocho; el eje horizontal es la probabilidad dada a quien terminó ganando</text>
+<line x1="100" y1="480" x2="900" y2="480" stroke="#475569" stroke-width="2"/>
+<line x1="100" y1="80" x2="100" y2="480" stroke="#475569" stroke-width="2"/>
+<line x1="96" y1="180" x2="900" y2="180" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="6 6"/>
+<line x1="96" y1="280" x2="900" y2="280" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="6 6"/>
+<line x1="96" y1="380" x2="900" y2="380" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="6 6"/>
+<text x="90" y="186" font-size="14" text-anchor="end" fill="#475569">3</text>
+<text x="90" y="286" font-size="14" text-anchor="end" fill="#475569">2</text>
+<text x="90" y="386" font-size="14" text-anchor="end" fill="#475569">1</text>
+<text x="90" y="486" font-size="14" text-anchor="end" fill="#475569">0</text>
+<text x="100" y="505" font-size="14" text-anchor="middle" fill="#475569">0</text>
+<text x="300" y="505" font-size="14" text-anchor="middle" fill="#475569">0,25</text>
+<text x="500" y="505" font-size="14" text-anchor="middle" fill="#475569">0,50</text>
+<text x="700" y="505" font-size="14" text-anchor="middle" fill="#475569">0,75</text>
+<text x="900" y="505" font-size="14" text-anchor="middle" fill="#475569">1</text>
+<polyline fill="none" stroke="#dc2626" stroke-width="3" points="116,89 132,158 148,199 164,227 180,250 196,268 212,283 228,297 244,309 260,319 276,329 292,337 308,345 324,353 340,360 356,366 372,372 388,378 404,383 420,388 436,393 452,398 468,402 484,407 500,411 516,415 532,418 548,422 564,426 580,429 596,432 612,435 628,438 644,441 660,444 676,447 692,450 708,453 724,455 740,458 756,460 772,463 788,465 804,467 820,469 836,472 852,474 868,476 884,478 900,480"/>
+<polyline fill="none" stroke="#2563eb" stroke-width="3" points="116,370 132,375 148,379 164,383 180,387 196,391 212,395 228,399 244,403 260,407 276,410 292,414 308,417 324,421 340,424 356,427 372,430 388,433 404,436 420,439 436,442 452,444 468,447 484,449 500,451 516,454 532,456 548,458 564,460 580,462 596,463 612,465 628,467 644,468 660,470 676,471 692,472 708,473 724,474 740,475 756,476 772,477 788,478 804,478 820,479 836,479 852,480 868,480 884,480 900,480"/>
+<rect x="520" y="110" width="360" height="110" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<line x1="540" y1="140" x2="580" y2="140" stroke="#dc2626" stroke-width="4"/>
+<text x="595" y="146" font-size="16" fill="#0f172a">Pérdida logarítmica, -ln p</text>
+<line x1="540" y1="180" x2="580" y2="180" stroke="#2563eb" stroke-width="4"/>
+<text x="595" y="186" font-size="16" fill="#0f172a">Brier con resto repartido (8/7)(1-p)²</text>
+<text x="200" y="130" font-size="16" fill="#991b1b">Sube sin tope cuando p tiende a 0</text>
+<text x="120" y="350" font-size="16" fill="#1e3a8a">El Brier nunca pasa de 1,14</text>
+</svg>

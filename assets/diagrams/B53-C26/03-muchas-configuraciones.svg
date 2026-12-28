@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Probabilidad de un hallazgo falso al probar muchas configuraciones</title>
+<desc>Barras con la probabilidad de que la mejor de K configuraciones sin mejora real supere z igual a 1,96: K igual a 1, 0,023; 5, 0,117; 20, 0,397; 50, 0,717. Debajo, el umbral de Bonferroni correspondiente: 1,96; 2,58; 3,02 y 3,29.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Probar muchas configuraciones y quedarse con la mejor</text>
+<text x="500" y="70" font-size="16" text-anchor="middle" fill="#475569">Todas las configuraciones sin mejora real, evaluadas en la misma prueba</text>
+<line x1="130" y1="400" x2="880" y2="400" stroke="#475569" stroke-width="2"/>
+<line x1="130" y1="110" x2="130" y2="400" stroke="#475569" stroke-width="2"/>
+<line x1="126" y1="255" x2="880" y2="255" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="6 6"/>
+<line x1="126" y1="110" x2="880" y2="110" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="6 6"/>
+<text x="120" y="406" font-size="14" text-anchor="end" fill="#475569">0</text>
+<text x="120" y="261" font-size="14" text-anchor="end" fill="#475569">0,4</text>
+<text x="120" y="116" font-size="14" text-anchor="end" fill="#475569">0,8</text>
+<rect x="190" y="392" width="110" height="8" fill="#16a34a" stroke="#14532d" stroke-width="1"/>
+<rect x="360" y="358" width="110" height="42" fill="#f59e0b" stroke="#78350f" stroke-width="1"/>
+<rect x="530" y="256" width="110" height="144" fill="#ea580c" stroke="#7c2d12" stroke-width="1"/>
+<rect x="700" y="140" width="110" height="260" fill="#dc2626" stroke="#7f1d1d" stroke-width="1"/>
+<text x="245" y="382" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">0,023</text>
+<text x="415" y="348" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">0,117</text>
+<text x="585" y="246" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">0,397</text>
+<text x="755" y="130" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">0,717</text>
+<text x="245" y="428" font-size="16" text-anchor="middle" fill="#0f172a">1 configuración</text>
+<text x="415" y="428" font-size="16" text-anchor="middle" fill="#0f172a">5</text>
+<text x="585" y="428" font-size="16" text-anchor="middle" fill="#0f172a">20</text>
+<text x="755" y="428" font-size="16" text-anchor="middle" fill="#0f172a">50</text>
+<text x="245" y="456" font-size="16" text-anchor="middle" fill="#475569">umbral 1,96</text>
+<text x="415" y="456" font-size="16" text-anchor="middle" fill="#475569">umbral 2,58</text>
+<text x="585" y="456" font-size="16" text-anchor="middle" fill="#475569">umbral 3,02</text>
+<text x="755" y="456" font-size="16" text-anchor="middle" fill="#475569">umbral 3,29</text>
+<text x="500" y="500" font-size="16" text-anchor="middle" fill="#9a3412">Con 50 intentos, siete de cada diez veces la «mejor» parece un hallazgo, sin que exista.</text>
+<text x="500" y="528" font-size="16" text-anchor="middle" fill="#475569">Umbral: valor de |z| de Bonferroni que mantiene en 0,05 el riesgo total de falso hallazgo.</text>
+</svg>

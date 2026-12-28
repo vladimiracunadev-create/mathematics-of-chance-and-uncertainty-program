@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Carreras de entrenamiento por distancia y superficie</title>
+<desc>Tabla de cuatro distancias por dos superficies con el número de carreras sintéticas de entrenamiento en cada celda: 1200 m, 134 en arena y 156 en césped; 1600 m, 143 y 157; 2000 m, 152 y 161; 2400 m, 132 y 165. Cada celda tiene en promedio unas 150 carreras, pero un caballo concreto solo aparece unas 12 veces por celda.</desc>
+<rect width="1000" height="560" fill="#fbfaf5"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" font-weight="bold" fill="#2b2b2b">Las carreras se reparten en ocho celdas</text>
+<text x="500" y="68" font-size="16" text-anchor="middle" fill="#555">Carreras de entrenamiento sintéticas (1200 en total) por distancia y superficie</text>
+<rect x="150" y="100" width="170" height="50" fill="#dbe7ef" stroke="#8aa"/>
+<rect x="320" y="100" width="190" height="50" fill="#dbe7ef" stroke="#8aa"/>
+<rect x="510" y="100" width="190" height="50" fill="#dbe7ef" stroke="#8aa"/>
+<text x="235" y="132" font-size="17" text-anchor="middle" font-weight="bold" fill="#222">Distancia</text>
+<text x="415" y="132" font-size="17" text-anchor="middle" font-weight="bold" fill="#222">Arena</text>
+<text x="605" y="132" font-size="17" text-anchor="middle" font-weight="bold" fill="#222">Césped</text>
+<rect x="150" y="150" width="170" height="56" fill="#fff" stroke="#8aa"/>
+<rect x="320" y="150" width="190" height="56" fill="#cfe3d2" stroke="#8aa"/>
+<rect x="510" y="150" width="190" height="56" fill="#cfe3d2" stroke="#8aa"/>
+<text x="235" y="185" font-size="18" text-anchor="middle" fill="#222">1200 m</text>
+<text x="415" y="185" font-size="18" text-anchor="middle" fill="#222">134</text>
+<text x="605" y="185" font-size="18" text-anchor="middle" fill="#222">156</text>
+<rect x="150" y="206" width="170" height="56" fill="#fff" stroke="#8aa"/>
+<rect x="320" y="206" width="190" height="56" fill="#cfe3d2" stroke="#8aa"/>
+<rect x="510" y="206" width="190" height="56" fill="#cfe3d2" stroke="#8aa"/>
+<text x="235" y="241" font-size="18" text-anchor="middle" fill="#222">1600 m</text>
+<text x="415" y="241" font-size="18" text-anchor="middle" fill="#222">143</text>
+<text x="605" y="241" font-size="18" text-anchor="middle" fill="#222">157</text>
+<rect x="150" y="262" width="170" height="56" fill="#fff" stroke="#8aa"/>
+<rect x="320" y="262" width="190" height="56" fill="#cfe3d2" stroke="#8aa"/>
+<rect x="510" y="262" width="190" height="56" fill="#cfe3d2" stroke="#8aa"/>
+<text x="235" y="297" font-size="18" text-anchor="middle" fill="#222">2000 m</text>
+<text x="415" y="297" font-size="18" text-anchor="middle" fill="#222">152</text>
+<text x="605" y="297" font-size="18" text-anchor="middle" fill="#222">161</text>
+<rect x="150" y="318" width="170" height="56" fill="#fff" stroke="#8aa"/>
+<rect x="320" y="318" width="190" height="56" fill="#cfe3d2" stroke="#8aa"/>
+<rect x="510" y="318" width="190" height="56" fill="#cfe3d2" stroke="#8aa"/>
+<text x="235" y="353" font-size="18" text-anchor="middle" fill="#222">2400 m</text>
+<text x="415" y="353" font-size="18" text-anchor="middle" fill="#222">132</text>
+<text x="605" y="353" font-size="18" text-anchor="middle" fill="#222">165</text>
+<rect x="730" y="100" width="240" height="274" rx="10" fill="#fff" stroke="#999"/>
+<text x="850" y="134" font-size="16" text-anchor="middle" font-weight="bold" fill="#222">Por caballo y celda</text>
+<text x="850" y="166" font-size="15" text-anchor="middle" fill="#222">1200 carreras por 8</text>
+<text x="850" y="188" font-size="15" text-anchor="middle" fill="#222">corredores = 9600 salidas.</text>
+<text x="850" y="220" font-size="15" text-anchor="middle" fill="#222">Entre 100 caballos son 96</text>
+<text x="850" y="242" font-size="15" text-anchor="middle" fill="#222">por caballo y, repartidas</text>
+<text x="850" y="264" font-size="15" text-anchor="middle" fill="#222">en 8 celdas, unas 12</text>
+<text x="850" y="286" font-size="15" text-anchor="middle" fill="#222">por caballo y celda.</text>
+<text x="850" y="326" font-size="15" text-anchor="middle" fill="#555">Poco para estimar solo.</text>
+<text x="500" y="420" font-size="17" text-anchor="middle" fill="#222">Cada celda tiene cientos de carreras, pero cada caballo aparece pocas veces en cada una.</text>
+<text x="500" y="452" font-size="17" text-anchor="middle" fill="#222">Un efecto propio por caballo y celda tendría 800 parámetros con solo 9600 salidas.</text>
+<text x="500" y="500" font-size="15" text-anchor="middle" fill="#555">Por eso el modelo resume la afinidad en una o dos cifras por caballo en lugar de una por celda.</text>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Elegir la ventana de entrenamiento con validación y no con la prueba</title>
+<desc>Gráfico de puntos para ventanas de 1, 2, 4 y 8 meses. En cada fila hay un punto azul con la pérdida de validación y uno naranja con la pérdida de prueba. La validación elige la ventana de 8 meses, con prueba 1,9978. Mirando la prueba habría salido la de 4 meses, con 1,9874.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Elegir sin mirar la prueba cuesta unas milésimas</text>
+<text x="500" y="70" font-size="16" text-anchor="middle" fill="#475569">Pérdida logarítmica según la ventana de entrenamiento; menos es mejor</text>
+<g stroke="#cbd5e1" stroke-width="1"><line x1="350" y1="95" x2="350" y2="440"/><line x1="600" y1="95" x2="600" y2="440"/><line x1="850" y1="95" x2="850" y2="440"/></g>
+<g font-size="16" text-anchor="middle" fill="#0f172a"><text x="350" y="465">1,95</text><text x="600" y="465">2,00</text><text x="850" y="465">2,05</text></g>
+<g font-size="16" text-anchor="end" fill="#0f172a"><text x="270" y="145">ventana 1 mes</text><text x="270" y="235">ventana 2 meses</text><text x="270" y="325">ventana 4 meses</text><text x="270" y="415">ventana 8 meses</text></g>
+<g stroke="#64748b" stroke-width="3"><line x1="694" y1="140" x2="860" y2="140"/><line x1="495" y1="230" x2="735" y2="230"/><line x1="443" y1="320" x2="537" y2="320"/><line x1="333" y1="410" x2="589" y2="410"/></g>
+<g fill="#1d4ed8"><circle cx="694" cy="140" r="9"/><circle cx="495" cy="230" r="9"/><circle cx="443" cy="320" r="9"/><circle cx="333" cy="410" r="9"/></g>
+<g fill="#ea580c"><circle cx="860" cy="140" r="9"/><circle cx="735" cy="230" r="9"/><circle cx="537" cy="320" r="9"/><circle cx="589" cy="410" r="9"/></g>
+<text x="620" y="416" font-size="16" fill="#1d4ed8" font-weight="bold">elegida por la validación</text>
+<text x="565" y="326" font-size="16" fill="#ea580c" font-weight="bold">mejor en prueba, solo se ve después</text>
+<circle cx="640" cy="515" r="9" fill="#ea580c"/>
+<text x="656" y="521" font-size="16" fill="#0f172a">prueba, meses 8 a 11</text>
+<circle cx="340" cy="515" r="9" fill="#1d4ed8"/>
+<text x="356" y="521" font-size="16" fill="#0f172a">validación, meses 4 a 7</text>
+</svg>

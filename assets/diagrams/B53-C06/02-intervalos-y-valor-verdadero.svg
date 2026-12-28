@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Dos intervalos del 90 por ciento para un coeficiente que no contienen el valor verdadero</title>
+<desc>Recta numérica de 0 a 1. La estimación es 0,492. El intervalo de Wald va de 0,249 a 0,735 y el de bootstrap de 0,301 a 0,723. El valor verdadero, 0,8, queda fuera de ambos.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un intervalo del 90 % falla una de cada diez veces</text>
+<line x1="100" y1="400" x2="900" y2="400" stroke="#334155" stroke-width="3"/>
+<line x1="100" y1="390" x2="100" y2="410" stroke="#334155" stroke-width="3"/>
+<line x1="300" y1="390" x2="300" y2="410" stroke="#334155" stroke-width="3"/>
+<line x1="500" y1="390" x2="500" y2="410" stroke="#334155" stroke-width="3"/>
+<line x1="700" y1="390" x2="700" y2="410" stroke="#334155" stroke-width="3"/>
+<line x1="900" y1="390" x2="900" y2="410" stroke="#334155" stroke-width="3"/>
+<text x="100" y="435" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<text x="300" y="435" font-size="16" text-anchor="middle" fill="#0f172a">0,25</text>
+<text x="500" y="435" font-size="16" text-anchor="middle" fill="#0f172a">0,5</text>
+<text x="700" y="435" font-size="16" text-anchor="middle" fill="#0f172a">0,75</text>
+<text x="900" y="435" font-size="16" text-anchor="middle" fill="#0f172a">1</text>
+<text x="500" y="462" font-size="16" text-anchor="middle" fill="#475569">Valor del coeficiente</text>
+<text x="40" y="155" font-size="18" fill="#0f172a" font-weight="bold">Wald</text>
+<line x1="299" y1="150" x2="688" y2="150" stroke="#2563eb" stroke-width="8"/>
+<text x="299" y="125" font-size="16" text-anchor="middle" fill="#0f172a">0,249</text>
+<text x="688" y="125" font-size="16" text-anchor="middle" fill="#0f172a">0,735</text>
+<text x="40" y="255" font-size="18" fill="#0f172a" font-weight="bold">Bootstrap</text>
+<line x1="341" y1="250" x2="678" y2="250" stroke="#16a34a" stroke-width="8"/>
+<text x="341" y="225" font-size="16" text-anchor="middle" fill="#0f172a">0,301</text>
+<text x="678" y="225" font-size="16" text-anchor="middle" fill="#0f172a">0,723</text>
+<circle cx="494" cy="400" r="9" fill="#2563eb" stroke="#334155" stroke-width="2"/>
+<text x="494" y="372" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Estimación 0,492</text>
+<line x1="740" y1="110" x2="740" y2="400" stroke="#dc2626" stroke-width="3" stroke-dasharray="8 5"/>
+<text x="750" y="300" font-size="16" fill="#dc2626" font-weight="bold">Valor verdadero 0,8</text>
+<text x="750" y="324" font-size="16" fill="#dc2626">(fuera de ambos)</text>
+<rect x="60" y="480" width="880" height="65" fill="#fef3c7" stroke="#334155" stroke-width="2"/>
+<text x="500" y="508" font-size="16" text-anchor="middle" fill="#0f172a">En 300 repeticiones, el intervalo de Wald contuvo al valor verdadero el 89 % de las veces.</text>
+<text x="500" y="531" font-size="16" text-anchor="middle" fill="#0f172a">Esta muestra cayó en el 11 % restante: el método funciona, y este caso es uno de los fallos esperados.</text>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Supervivencia y riesgo de una exponencial y de una Weibull de forma 3</title>
+<desc>Dos paneles. A la izquierda, la función de supervivencia: la exponencial de tasa 2 baja de forma continua y la Weibull de forma 3 se mantiene alta y cae de golpe. A la derecha, el riesgo: constante en 2 para la exponencial y creciente de 0,375 a 13,5 entre 0,25 y 1,5 para la Weibull.</desc>
+<rect width="1000" height="560" fill="#fbfaf5"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" font-weight="bold" fill="#2b2b2b">Dos maneras de llegar: riesgo constante o riesgo creciente</text>
+<text x="270" y="100" font-size="18" text-anchor="middle" font-weight="bold" fill="#222">Supervivencia: P(aún no ha llegado)</text>
+<line x1="70" y1="130" x2="70" y2="400" stroke="#555" stroke-width="2"/>
+<line x1="70" y1="400" x2="480" y2="400" stroke="#555" stroke-width="2"/>
+<text x="60" y="136" font-size="15" text-anchor="end" fill="#555">1</text>
+<text x="60" y="270" font-size="15" text-anchor="end" fill="#555">0,5</text>
+<text x="60" y="406" font-size="15" text-anchor="end" fill="#555">0</text>
+<polyline points="70.0,130.0 136.7,236.2 203.3,300.7 270.0,339.8 336.7,363.5 403.3,377.8 470.0,386.6" fill="none" stroke="#2a6f97" stroke-width="4"/>
+<polyline points="70.0,130.0 136.7,138.3 203.3,189.7 270.0,283.9 336.7,363.5 403.3,394.6 470.0,399.7" fill="none" stroke="#c0392b" stroke-width="4"/>
+<text x="70" y="424" font-size="15" text-anchor="middle" fill="#555">0</text>
+<text x="270" y="424" font-size="15" text-anchor="middle" fill="#555">0,75</text>
+<text x="470" y="424" font-size="15" text-anchor="middle" fill="#555">1,5</text>
+<text x="270" y="448" font-size="16" text-anchor="middle" fill="#222">Tiempo</text>
+<text x="760" y="100" font-size="18" text-anchor="middle" font-weight="bold" fill="#222">Riesgo: tasa instantánea de llegada</text>
+<line x1="560" y1="130" x2="560" y2="400" stroke="#555" stroke-width="2"/>
+<line x1="560" y1="400" x2="970" y2="400" stroke="#555" stroke-width="2"/>
+<text x="550" y="406" font-size="15" text-anchor="end" fill="#555">0</text>
+<text x="550" y="364" font-size="15" text-anchor="end" fill="#555">2</text>
+<text x="550" y="140" font-size="15" text-anchor="end" fill="#555">15</text>
+<polyline points="560.0,364.0 626.7,364.0 693.3,364.0 760.0,364.0 826.7,364.0 893.3,364.0 960.0,364.0" fill="none" stroke="#2a6f97" stroke-width="4"/>
+<polyline points="560.0,400.0 626.7,393.2 693.3,373.0 760.0,339.2 826.7,292.0 893.3,231.2 960.0,157.0" fill="none" stroke="#c0392b" stroke-width="4"/>
+<text x="560" y="424" font-size="15" text-anchor="middle" fill="#555">0</text>
+<text x="760" y="424" font-size="15" text-anchor="middle" fill="#555">0,75</text>
+<text x="960" y="424" font-size="15" text-anchor="middle" fill="#555">1,5</text>
+<text x="760" y="448" font-size="16" text-anchor="middle" fill="#222">Tiempo</text>
+<line x1="250" y1="486" x2="290" y2="486" stroke="#2a6f97" stroke-width="4"/>
+<text x="300" y="492" font-size="16" fill="#222">Exponencial, tasa 2 (riesgo constante)</text>
+<line x1="250" y1="518" x2="290" y2="518" stroke="#c0392b" stroke-width="4"/>
+<text x="300" y="524" font-size="16" fill="#222">Weibull de forma 3 (riesgo creciente, tasa 2)</text>
+</svg>

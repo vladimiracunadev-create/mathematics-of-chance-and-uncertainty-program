@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Log-verosimilitud por carrera fuera de la muestra en una escala numérica</title>
+<desc>Recta numérica de menos 10,8 a menos 9,3. De izquierda a derecha: sin modelo menos 10,605; máxima verosimilitud menos 9,846; prior fuerte menos 9,783; prior moderado menos 9,659; habilidades verdaderas menos 9,465.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Qué tan bien explica cada ajuste carreras nuevas</text>
+<text x="500" y="68" font-size="16" text-anchor="middle" fill="#475569">Log-verosimilitud por carrera en 400 carreras de prueba (a la derecha es mejor)</text>
+<line x1="100" y1="280" x2="900" y2="280" stroke="#334155" stroke-width="4"/>
+<line x1="100" y1="270" x2="100" y2="290" stroke="#334155" stroke-width="3"/>
+<line x1="900" y1="270" x2="900" y2="290" stroke="#334155" stroke-width="3"/>
+<text x="100" y="315" font-size="16" text-anchor="middle" fill="#0f172a">−10,8</text>
+<text x="900" y="315" font-size="16" text-anchor="middle" fill="#0f172a">−9,3</text>
+<circle cx="204" cy="280" r="11" fill="#9ca3af" stroke="#334155" stroke-width="2"/>
+<text x="204" y="245" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Sin modelo</text>
+<text x="204" y="225" font-size="16" text-anchor="middle" fill="#0f172a">−10,605</text>
+<circle cx="609" cy="280" r="11" fill="#f87171" stroke="#334155" stroke-width="2"/>
+<text x="560" y="245" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Sin prior</text>
+<text x="560" y="225" font-size="16" text-anchor="middle" fill="#0f172a">−9,846</text>
+<circle cx="643" cy="280" r="11" fill="#fbbf24" stroke="#334155" stroke-width="2"/>
+<text x="650" y="350" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Prior fuerte</text>
+<text x="650" y="372" font-size="16" text-anchor="middle" fill="#0f172a">−9,783</text>
+<circle cx="709" cy="280" r="11" fill="#4ade80" stroke="#334155" stroke-width="2"/>
+<text x="740" y="245" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Prior moderado</text>
+<text x="740" y="225" font-size="16" text-anchor="middle" fill="#0f172a">−9,659</text>
+<circle cx="812" cy="280" r="11" fill="#38bdf8" stroke="#334155" stroke-width="2"/>
+<text x="835" y="350" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Habilidades verdaderas</text>
+<text x="835" y="372" font-size="16" text-anchor="middle" fill="#0f172a">−9,465</text>
+<rect x="60" y="410" width="880" height="125" fill="#fef3c7" stroke="#334155" stroke-width="2"/>
+<text x="500" y="442" font-size="16" text-anchor="middle" fill="#0f172a">Entre no usar modelo y conocer las habilidades hay 1,14 unidades por carrera.</text>
+<text x="500" y="468" font-size="16" text-anchor="middle" fill="#0f172a">Estimar sin prior recupera el 67 % de ese trayecto; con el prior moderado, el 83 %.</text>
+<text x="500" y="494" font-size="16" text-anchor="middle" fill="#0f172a">Un prior demasiado fuerte (λ = 8) encoge de más y vuelve a perder terreno.</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#475569">Lo que falta hasta −9,465 es el precio de estimar con pocos datos.</text>
+</svg>

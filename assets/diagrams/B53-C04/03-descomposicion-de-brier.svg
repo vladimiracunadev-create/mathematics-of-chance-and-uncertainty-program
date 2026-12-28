@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Descomposición de la puntuación de Brier en incertidumbre, resolución y fiabilidad</title>
+<desc>Cascada horizontal: una barra de incertidumbre de 0,1094, una resta de resolución de 0,0102 y una suma de fiabilidad de 0,0031, que dan una puntuación de Brier aproximada de 0,1023.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Brier = fiabilidad − resolución + incertidumbre</text>
+<text x="40" y="115" font-size="18" fill="#0f172a" font-weight="bold">Incertidumbre</text>
+<text x="40" y="140" font-size="16" fill="#475569">de los datos</text>
+<rect x="250" y="95" width="547" height="50" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="810" y="127" font-size="18" fill="#0f172a" font-weight="bold">0,1094</text>
+<text x="40" y="210" font-size="18" fill="#0f172a" font-weight="bold">− Resolución</text>
+<text x="40" y="235" font-size="16" fill="#475569">lo que el modelo separa</text>
+<rect x="746" y="190" width="51" height="50" fill="#86efac" stroke="#334155" stroke-width="2"/>
+<text x="450" y="222" font-size="18" fill="#0f172a">0,0102 (resta, mejora)</text>
+<text x="40" y="305" font-size="18" fill="#0f172a" font-weight="bold">+ Fiabilidad</text>
+<text x="40" y="330" font-size="16" fill="#475569">la descalibración</text>
+<rect x="746" y="285" width="15" height="50" fill="#fca5a5" stroke="#334155" stroke-width="2"/>
+<text x="450" y="317" font-size="18" fill="#0f172a">0,0031 (suma, empeora)</text>
+<text x="40" y="400" font-size="18" fill="#0f172a" font-weight="bold">= Brier</text>
+<text x="40" y="425" font-size="16" fill="#475569">aproximado</text>
+<rect x="250" y="380" width="512" height="50" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="775" y="412" font-size="18" fill="#0f172a" font-weight="bold">0,1023</text>
+<rect x="60" y="460" width="880" height="80" fill="#fef3c7" stroke="#334155" stroke-width="2"/>
+<text x="500" y="492" font-size="16" text-anchor="middle" fill="#0f172a">Modelo con exceso de confianza. El valor exacto es 0,1018: la diferencia viene de agrupar en intervalos.</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#0f172a">Recalibrar solo ataca el término de fiabilidad. La resolución depende de cuánto separa el modelo.</text>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Sesgo de los estimadores según cómo se trate a los retirados</title>
+<desc>Dos paneles. A la izquierda, la tasa estimada con tiempos exponenciales: verdadera 1,0, ignorando retirados 1,483, tratando el retiro como llegada 1,470 y con máxima verosimilitud censurada 0,989. A la derecha, el logaritmo de la razón de tasas de A y D: verdadero 1,386, con retiro como censura 1,432 y con retirado como último 0,284.</desc>
+<rect width="1000" height="560" fill="#fbfaf5"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" font-weight="bold" fill="#2b2b2b">Tratar mal a los retirados cambia la respuesta, a veces por mucho</text>
+<rect x="30" y="64" width="450" height="470" rx="12" fill="#fff" stroke="#8aa" stroke-width="2"/>
+<rect x="520" y="64" width="450" height="470" rx="12" fill="#fff" stroke="#8aa" stroke-width="2"/>
+<text x="255" y="96" font-size="18" text-anchor="middle" font-weight="bold" fill="#222">Tasa de un caballo (verdadera 1,0)</text>
+<line x1="60" y1="420" x2="450" y2="420" stroke="#555" stroke-width="2"/>
+<rect x="70" y="270" width="70" height="150" fill="#222"/>
+<text x="105" y="260" font-size="16" text-anchor="middle" font-weight="bold" fill="#222">1,000</text>
+<rect x="160" y="197.5" width="70" height="222.5" fill="#c0392b"/>
+<text x="195" y="187" font-size="16" text-anchor="middle" font-weight="bold" fill="#222">1,483</text>
+<rect x="250" y="199.5" width="70" height="220.5" fill="#e09f3e"/>
+<text x="285" y="189" font-size="16" text-anchor="middle" font-weight="bold" fill="#222">1,470</text>
+<rect x="340" y="271.6" width="70" height="148.4" fill="#2a6f97"/>
+<text x="375" y="261" font-size="16" text-anchor="middle" font-weight="bold" fill="#222">0,989</text>
+<text x="105" y="442" font-size="14" text-anchor="middle" fill="#222">Real</text>
+<text x="195" y="442" font-size="14" text-anchor="middle" fill="#222">Solo quienes</text>
+<text x="195" y="460" font-size="14" text-anchor="middle" fill="#222">llegan</text>
+<text x="285" y="442" font-size="14" text-anchor="middle" fill="#222">Retiro como</text>
+<text x="285" y="460" font-size="14" text-anchor="middle" fill="#222">llegada</text>
+<text x="375" y="442" font-size="14" text-anchor="middle" fill="#222">Con censura</text>
+<text x="745" y="96" font-size="18" text-anchor="middle" font-weight="bold" fill="#222">log (tasa A / tasa D)</text>
+<line x1="550" y1="420" x2="940" y2="420" stroke="#555" stroke-width="2"/>
+<rect x="590" y="253.6" width="80" height="166.4" fill="#222"/>
+<text x="630" y="243" font-size="16" text-anchor="middle" font-weight="bold" fill="#222">1,386</text>
+<rect x="690" y="248.1" width="80" height="171.9" fill="#2a6f97"/>
+<text x="730" y="237" font-size="16" text-anchor="middle" font-weight="bold" fill="#222">1,432</text>
+<rect x="790" y="385.9" width="80" height="34.1" fill="#c0392b"/>
+<text x="830" y="375" font-size="16" text-anchor="middle" font-weight="bold" fill="#222">0,284</text>
+<text x="630" y="442" font-size="14" text-anchor="middle" fill="#222">Real</text>
+<text x="730" y="442" font-size="14" text-anchor="middle" fill="#222">Retiro como</text>
+<text x="730" y="460" font-size="14" text-anchor="middle" fill="#222">censura</text>
+<text x="830" y="442" font-size="14" text-anchor="middle" fill="#222">Retirado como</text>
+<text x="830" y="460" font-size="14" text-anchor="middle" fill="#222">último</text>
+<text x="255" y="500" font-size="14" text-anchor="middle" fill="#555">2000 caballos, un tercio retirados al azar</text>
+<text x="745" y="500" font-size="14" text-anchor="middle" fill="#555">4000 carreras, A se retira el 42 % de las veces</text>
+<text x="500" y="550" font-size="14" text-anchor="middle" fill="#555">Datos sintéticos; las barras parten de cero con escalas distintas en cada panel.</text>
+</svg>

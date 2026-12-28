@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Estructura de un modelo con habilidad latente</title>
+<desc>Diagrama de cuatro cajas conectadas por flechas: las variables observadas y la habilidad latente que no se observa alimentan el puntaje de cada corredor en una carrera, al que se suma el ruido del día, y de ahí sale el orden de llegada observado.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Lo que se ve, lo que no se ve y cómo se conectan</text>
+<rect x="40" y="90" width="260" height="120" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="170" y="125" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Variables observadas</text>
+<text x="170" y="152" font-size="16" text-anchor="middle" fill="#0f172a">calificación previa, carga,</text>
+<text x="170" y="176" font-size="16" text-anchor="middle" fill="#0f172a">edad, distancia habitual</text>
+<rect x="40" y="290" width="260" height="120" fill="#fde68a" stroke="#334155" stroke-width="2" stroke-dasharray="8 5"/>
+<text x="170" y="325" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Efecto propio del caballo</text>
+<text x="170" y="352" font-size="16" text-anchor="middle" fill="#0f172a">lo que las variables no</text>
+<text x="170" y="376" font-size="16" text-anchor="middle" fill="#0f172a">explican (latente)</text>
+<rect x="380" y="190" width="240" height="130" fill="#fef3c7" stroke="#334155" stroke-width="2" stroke-dasharray="8 5"/>
+<text x="500" y="225" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Habilidad latente θ</text>
+<text x="500" y="252" font-size="16" text-anchor="middle" fill="#0f172a">θ = β · x + u</text>
+<text x="500" y="276" font-size="16" text-anchor="middle" fill="#0f172a">nunca se mide directamente</text>
+<text x="500" y="300" font-size="16" text-anchor="middle" fill="#0f172a">se estima</text>
+<rect x="700" y="190" width="260" height="130" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="830" y="225" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Puntaje del día</text>
+<text x="830" y="252" font-size="16" text-anchor="middle" fill="#0f172a">habilidad + ruido de Gumbel</text>
+<text x="830" y="276" font-size="16" text-anchor="middle" fill="#0f172a">el ruido cambia en cada</text>
+<text x="830" y="300" font-size="16" text-anchor="middle" fill="#0f172a">carrera</text>
+<rect x="700" y="400" width="260" height="90" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="830" y="436" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Orden de llegada</text>
+<text x="830" y="464" font-size="16" text-anchor="middle" fill="#0f172a">lo único que se observa</text>
+<line x1="300" y1="150" x2="380" y2="230" stroke="#334155" stroke-width="3"/>
+<polygon points="380,230 366,228 372,218" fill="#334155"/>
+<line x1="300" y1="350" x2="380" y2="280" stroke="#334155" stroke-width="3"/>
+<polygon points="380,280 366,284 372,294" fill="#334155"/>
+<line x1="620" y1="255" x2="700" y2="255" stroke="#334155" stroke-width="3"/>
+<polygon points="700,255 686,249 686,261" fill="#334155"/>
+<line x1="830" y1="320" x2="830" y2="400" stroke="#334155" stroke-width="3"/>
+<polygon points="830,400 824,386 836,386" fill="#334155"/>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#475569">Las cajas con borde discontinuo no se observan. El modelo las infiere a partir de muchos órdenes de llegada.</text>
+<text x="500" y="545" font-size="16" text-anchor="middle" fill="#475569">Datos ficticios con fines didácticos.</text>
+</svg>

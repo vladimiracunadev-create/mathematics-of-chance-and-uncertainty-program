@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Pérdida mes a mes con solo pasado y con pasado más futuro</title>
+<desc>Gráfico de puntos por mes, del 2 al 9. Para cada mes hay dos puntos unidos por un segmento: la pérdida entrenando solo con meses anteriores, en naranja, y entrenando con meses anteriores y posteriores, en azul. El punto azul queda siempre a la izquierda o igual, es decir, con menos pérdida. Los valores van de 1,836 a 2,187.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Ver el futuro hace parecer mejor al modelo</text>
+<text x="500" y="70" font-size="16" text-anchor="middle" fill="#475569">Pérdida logarítmica por mes de prueba; menos es mejor</text>
+<g stroke="#cbd5e1" stroke-width="1"><line x1="300" y1="90" x2="300" y2="455"/><line x1="450" y1="90" x2="450" y2="455"/><line x1="600" y1="90" x2="600" y2="455"/><line x1="750" y1="90" x2="750" y2="455"/><line x1="900" y1="90" x2="900" y2="455"/></g>
+<g font-size="16" text-anchor="middle" fill="#0f172a"><text x="300" y="480">1,80</text><text x="450" y="480">1,90</text><text x="600" y="480">2,00</text><text x="750" y="480">2,10</text><text x="900" y="480">2,20</text></g>
+<g font-size="16" text-anchor="end" fill="#0f172a"><text x="250" y="130">mes 2</text><text x="250" y="175">mes 3</text><text x="250" y="220">mes 4</text><text x="250" y="265">mes 5</text><text x="250" y="310">mes 6</text><text x="250" y="355">mes 7</text><text x="250" y="400">mes 8</text><text x="250" y="445">mes 9</text></g>
+<g stroke="#64748b" stroke-width="3">
+<line x1="472" y1="125" x2="473" y2="125"/><line x1="357" y1="170" x2="465" y2="170"/><line x1="543" y1="215" x2="568" y2="215"/><line x1="484" y1="260" x2="505" y2="260"/><line x1="386" y1="305" x2="463" y2="305"/><line x1="550" y1="350" x2="738" y2="350"/><line x1="697" y1="395" x2="880" y2="395"/><line x1="354" y1="440" x2="438" y2="440"/>
+</g>
+<g fill="#1d4ed8"><circle cx="472" cy="125" r="8"/><circle cx="357" cy="170" r="8"/><circle cx="543" cy="215" r="8"/><circle cx="484" cy="260" r="8"/><circle cx="386" cy="305" r="8"/><circle cx="550" cy="350" r="8"/><circle cx="697" cy="395" r="8"/><circle cx="354" cy="440" r="8"/></g>
+<g fill="#ea580c"><circle cx="473" cy="125" r="8"/><circle cx="465" cy="170" r="8"/><circle cx="568" cy="215" r="8"/><circle cx="505" cy="260" r="8"/><circle cx="463" cy="305" r="8"/><circle cx="738" cy="350" r="8"/><circle cx="880" cy="395" r="8"/><circle cx="438" cy="440" r="8"/></g>
+<circle cx="640" cy="515" r="8" fill="#ea580c"/>
+<text x="656" y="521" font-size="16" fill="#0f172a">solo meses anteriores</text>
+<circle cx="340" cy="515" r="8" fill="#1d4ed8"/>
+<text x="356" y="521" font-size="16" fill="#0f172a">meses anteriores y posteriores</text>
+</svg>

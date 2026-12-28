@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Esquema de dos etapas con tres conjuntos de carreras separados</title>
+<desc>Tres columnas. El conjunto A ajusta el modelo fundamental. El conjunto B ajusta los pesos que combinan el modelo fundamental con las probabilidades de referencia públicas. El conjunto C, que nunca se usó para ajustar, evalúa el resultado final.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Dos etapas, tres conjuntos, ninguna mezcla</text>
+<rect x="30" y="80" width="290" height="330" fill="#dbeafe" stroke="#334155" stroke-width="2"/>
+<text x="175" y="112" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Conjunto A: 600 carreras</text>
+<text x="175" y="150" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Etapa 1</text>
+<text x="175" y="182" font-size="16" text-anchor="middle" fill="#0f172a">Se ajusta el modelo</text>
+<text x="175" y="206" font-size="16" text-anchor="middle" fill="#0f172a">fundamental: logit con</text>
+<text x="175" y="230" font-size="16" text-anchor="middle" fill="#0f172a">las variables observadas.</text>
+<text x="175" y="272" font-size="16" text-anchor="middle" fill="#0f172a">Resultado: coeficientes</text>
+<text x="175" y="296" font-size="16" text-anchor="middle" fill="#0f172a">0,82 y −0,25.</text>
+<text x="175" y="345" font-size="16" text-anchor="middle" fill="#475569">Sin referencia pública.</text>
+<rect x="355" y="80" width="290" height="330" fill="#fef3c7" stroke="#334155" stroke-width="2"/>
+<text x="500" y="112" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Conjunto B: 600 carreras</text>
+<text x="500" y="150" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Etapa 2</text>
+<text x="500" y="182" font-size="16" text-anchor="middle" fill="#0f172a">Se combinan en escala</text>
+<text x="500" y="206" font-size="16" text-anchor="middle" fill="#0f172a">logarítmica el modelo</text>
+<text x="500" y="230" font-size="16" text-anchor="middle" fill="#0f172a">fundamental y la referencia.</text>
+<text x="500" y="272" font-size="16" text-anchor="middle" fill="#0f172a">Resultado: dos pesos,</text>
+<text x="500" y="296" font-size="16" text-anchor="middle" fill="#0f172a">0,37 y 0,68.</text>
+<text x="500" y="345" font-size="16" text-anchor="middle" fill="#475569">El modelo fundamental no cambia.</text>
+<rect x="680" y="80" width="290" height="330" fill="#dcfce7" stroke="#334155" stroke-width="2"/>
+<text x="825" y="112" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Conjunto C: 2000 carreras</text>
+<text x="825" y="150" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Evaluación</text>
+<text x="825" y="182" font-size="16" text-anchor="middle" fill="#0f172a">Se mide la log-verosimilitud</text>
+<text x="825" y="206" font-size="16" text-anchor="middle" fill="#0f172a">de cada modelo, sin tocar</text>
+<text x="825" y="230" font-size="16" text-anchor="middle" fill="#0f172a">ningún parámetro.</text>
+<text x="825" y="272" font-size="16" text-anchor="middle" fill="#0f172a">Resultado: combinado</text>
+<text x="825" y="296" font-size="16" text-anchor="middle" fill="#0f172a">−1,701 por carrera.</text>
+<text x="825" y="345" font-size="16" text-anchor="middle" fill="#475569">Se mira una sola vez.</text>
+<polygon points="320,245 340,245 340,235 355,245 340,255 340,245" fill="#334155"/>
+<polygon points="645,245 665,245 665,235 680,245 665,255 665,245" fill="#334155"/>
+<rect x="30" y="440" width="940" height="95" fill="#fee2e2" stroke="#334155" stroke-width="2"/>
+<text x="500" y="472" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Mezclar los conjuntos haría que el resultado pareciera mejor de lo que es</text>
+<text x="500" y="500" font-size="16" text-anchor="middle" fill="#0f172a">Cada etapa que ajusta parámetros necesita datos que la etapa siguiente no use para juzgarla.</text>
+<text x="500" y="524" font-size="16" text-anchor="middle" fill="#475569">Datos sintéticos. La referencia pública también es sintética.</text>
+</svg>

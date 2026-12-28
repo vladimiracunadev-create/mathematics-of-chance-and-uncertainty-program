@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Ajustar con el orden completo reduce el error frente a usar solo al ganador</title>
+<desc>Dos barras horizontales con el error cuadrático medio de la estimación de un coeficiente en cuarenta repeticiones de ciento cincuenta carreras de ocho corredores: 0,104 usando solo al ganador y 0,043 usando el orden completo.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Más información por carrera, menos error</text>
+<text x="500" y="76" font-size="16" text-anchor="middle" fill="#475569">Error cuadrático medio al estimar un coeficiente verdadero de 0,8 (40 repeticiones de 150 carreras sintéticas)</text>
+<text x="40" y="160" font-size="18" fill="#0f172a" font-weight="bold">Solo el ganador</text>
+<text x="40" y="186" font-size="16" fill="#475569">1 elección por carrera</text>
+<rect x="280" y="130" width="624" height="70" fill="#fca5a5" stroke="#334155" stroke-width="2"/>
+<text x="892" y="174" font-size="22" text-anchor="end" fill="#0f172a" font-weight="bold">0,104</text>
+<text x="40" y="280" font-size="18" fill="#0f172a" font-weight="bold">Orden completo</text>
+<text x="40" y="306" font-size="16" fill="#475569">7 elecciones por carrera</text>
+<rect x="280" y="250" width="258" height="70" fill="#86efac" stroke="#334155" stroke-width="2"/>
+<text x="526" y="294" font-size="22" text-anchor="end" fill="#0f172a" font-weight="bold">0,043</text>
+<rect x="40" y="370" width="920" height="150" fill="#fef3c7" stroke="#334155" stroke-width="2"/>
+<text x="500" y="406" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">El error con el orden completo es 2,4 veces menor</text>
+<text x="500" y="438" font-size="16" text-anchor="middle" fill="#0f172a">Cada puesto aporta una elección entre los que quedan, y todas comparten los mismos coeficientes.</text>
+<text x="500" y="466" font-size="16" text-anchor="middle" fill="#0f172a">La ganancia depende de que el modelo sea correcto: si no lo es, esas elecciones extra</text>
+<text x="500" y="494" font-size="16" text-anchor="middle" fill="#0f172a">pueden aportar sesgo en lugar de precisión.</text>
+</svg>

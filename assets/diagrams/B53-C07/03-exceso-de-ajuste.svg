@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Exceso de ajuste con pocas carreras y muchas variables irrelevantes</title>
+<desc>Cuatro barras de ganancia sobre la uniforme. Con 12 variables y 40 carreras: 0,464 dentro de la muestra y 0,121 fuera. Con solo las 2 variables reales: 0,346 dentro y 0,243 fuera.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Con 40 carreras, más variables no es mejor</text>
+<text x="500" y="68" font-size="16" text-anchor="middle" fill="#475569">Ganancia de log-verosimilitud por carrera sobre la uniforme, 40 carreras de ajuste</text>
+<text x="40" y="132" font-size="18" fill="#0f172a" font-weight="bold">12 variables (10 sin efecto)</text>
+<text x="40" y="175" font-size="16" fill="#0f172a">Dentro de la muestra</text>
+<rect x="300" y="150" width="464" height="40" fill="#93c5fd" stroke="#334155" stroke-width="2"/>
+<text x="776" y="178" font-size="18" fill="#0f172a" font-weight="bold">+0,464</text>
+<text x="40" y="225" font-size="16" fill="#0f172a">Fuera de la muestra</text>
+<rect x="300" y="200" width="121" height="40" fill="#fca5a5" stroke="#334155" stroke-width="2"/>
+<text x="433" y="228" font-size="18" fill="#0f172a" font-weight="bold">+0,121</text>
+<text x="40" y="312" font-size="18" fill="#0f172a" font-weight="bold">Solo las 2 variables reales</text>
+<text x="40" y="355" font-size="16" fill="#0f172a">Dentro de la muestra</text>
+<rect x="300" y="330" width="346" height="40" fill="#93c5fd" stroke="#334155" stroke-width="2"/>
+<text x="658" y="358" font-size="18" fill="#0f172a" font-weight="bold">+0,346</text>
+<text x="40" y="405" font-size="16" fill="#0f172a">Fuera de la muestra</text>
+<rect x="300" y="380" width="243" height="40" fill="#86efac" stroke="#334155" stroke-width="2"/>
+<text x="555" y="408" font-size="18" fill="#0f172a" font-weight="bold">+0,243</text>
+<rect x="60" y="445" width="880" height="95" fill="#fef3c7" stroke="#334155" stroke-width="2"/>
+<text x="500" y="475" font-size="16" text-anchor="middle" fill="#0f172a">El modelo grande parece el mejor dentro de la muestra y es el peor fuera de ella.</text>
+<text x="500" y="501" font-size="16" text-anchor="middle" fill="#0f172a">La distancia entre ambas barras es el exceso de ajuste: 0,343 con 12 variables y 0,103 con 2.</text>
+<text x="500" y="525" font-size="16" text-anchor="middle" fill="#475569">Solo el resultado fuera de la muestra indica si el modelo sirve.</text>
+</svg>

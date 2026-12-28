@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Remuestreo por carreras para construir un intervalo</title>
+<desc>Esquema en cuatro pasos. Primero, las diferencias de pérdida por carrera de una muestra de 1000 carreras. Segundo, remuestreos con reposición de 1000 carreras enteras. Tercero, la media de cada remuestreo. Cuarto, los percentiles 2,5 y 97,5 de esas medias forman el intervalo.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Remuestrear carreras enteras, no participantes sueltos</text>
+<text x="500" y="70" font-size="16" text-anchor="middle" fill="#475569">La unidad del bootstrap es la carrera, porque es la unidad que se sortea</text>
+<rect x="40" y="110" width="200" height="200" rx="10" fill="#dbeafe" stroke="#1e3a8a" stroke-width="2"/>
+<text x="140" y="145" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">1. Muestra</text>
+<text x="140" y="180" font-size="16" text-anchor="middle" fill="#0f172a">1000 carreras</text>
+<text x="140" y="208" font-size="16" text-anchor="middle" fill="#0f172a">una diferencia de</text>
+<text x="140" y="232" font-size="16" text-anchor="middle" fill="#0f172a">pérdida por carrera</text>
+<text x="140" y="270" font-size="16" text-anchor="middle" fill="#475569">media 0,0083</text>
+<rect x="280" y="110" width="200" height="200" rx="10" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+<text x="380" y="145" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">2. Remuestrear</text>
+<text x="380" y="180" font-size="16" text-anchor="middle" fill="#0f172a">sacar 1000 carreras</text>
+<text x="380" y="208" font-size="16" text-anchor="middle" fill="#0f172a">con reposición</text>
+<text x="380" y="236" font-size="16" text-anchor="middle" fill="#0f172a">y repetir muchas veces</text>
+<text x="380" y="270" font-size="16" text-anchor="middle" fill="#475569">500 en el laboratorio</text>
+<rect x="520" y="110" width="200" height="200" rx="10" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+<text x="620" y="145" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">3. Medias</text>
+<text x="620" y="180" font-size="16" text-anchor="middle" fill="#0f172a">calcular la media</text>
+<text x="620" y="208" font-size="16" text-anchor="middle" fill="#0f172a">de cada remuestreo</text>
+<text x="620" y="236" font-size="16" text-anchor="middle" fill="#0f172a">y ordenarlas</text>
+<text x="620" y="270" font-size="16" text-anchor="middle" fill="#475569">forman una nube</text>
+<rect x="760" y="110" width="200" height="200" rx="10" fill="#dcfce7" stroke="#14532d" stroke-width="2"/>
+<text x="860" y="145" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">4. Intervalo</text>
+<text x="860" y="180" font-size="16" text-anchor="middle" fill="#0f172a">percentiles 2,5 y 97,5</text>
+<text x="860" y="208" font-size="16" text-anchor="middle" fill="#0f172a">de las medias</text>
+<text x="860" y="250" font-size="16" text-anchor="middle" fill="#166534" font-weight="bold">(-0,0025; 0,0196)</text>
+<line x1="240" y1="210" x2="280" y2="210" stroke="#334155" stroke-width="4"/>
+<polygon points="280,210 268,203 268,217" fill="#334155"/>
+<line x1="480" y1="210" x2="520" y2="210" stroke="#334155" stroke-width="4"/>
+<polygon points="520,210 508,203 508,217" fill="#334155"/>
+<line x1="720" y1="210" x2="760" y2="210" stroke="#334155" stroke-width="4"/>
+<polygon points="760,210 748,203 748,217" fill="#334155"/>
+<rect x="40" y="350" width="920" height="170" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="500" y="386" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Por qué por carreras</text>
+<text x="500" y="420" font-size="16" text-anchor="middle" fill="#0f172a">Los ocho o doce participantes de una carrera suman exactamente un ganador: no son independientes.</text>
+<text x="500" y="450" font-size="16" text-anchor="middle" fill="#0f172a">Al remuestrear la carrera entera se conserva esa dependencia, sea positiva o negativa.</text>
+<text x="500" y="480" font-size="16" text-anchor="middle" fill="#475569">En la celda de favoritos del laboratorio, el error pasa de 0,0093 (binomial) a 0,0081 (por carreras).</text>
+</svg>

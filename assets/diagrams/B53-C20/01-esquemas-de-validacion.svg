@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Validación aleatoria frente a validación hacia adelante por temporadas</title>
+<desc>Arriba, la validación aleatoria reparte trozos de prueba en las seis temporadas y entrena con trozos de todas, incluso posteriores. Abajo, la validación hacia adelante entrena con las temporadas anteriores a la de prueba en cuatro pasos, de la temporada 3 a la 6, y nunca usa temporadas posteriores.</desc>
+<rect width="1000" height="560" fill="#fbfaf5"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" font-weight="bold" fill="#2b2b2b">Probar hacia adelante respeta el orden en que ocurre el tiempo</text>
+<text x="140" y="94" font-size="16" text-anchor="end" fill="#222">Temporada</text>
+<text x="215" y="94" font-size="16" text-anchor="middle" fill="#222">1</text>
+<text x="335" y="94" font-size="16" text-anchor="middle" fill="#222">2</text>
+<text x="455" y="94" font-size="16" text-anchor="middle" fill="#222">3</text>
+<text x="575" y="94" font-size="16" text-anchor="middle" fill="#222">4</text>
+<text x="695" y="94" font-size="16" text-anchor="middle" fill="#222">5</text>
+<text x="815" y="94" font-size="16" text-anchor="middle" fill="#222">6</text>
+<text x="140" y="148" font-size="16" text-anchor="end" fill="#222">Aleatoria</text>
+<rect x="160" y="114" width="110" height="46" fill="#2a6f97"/>
+<rect x="280" y="114" width="110" height="46" fill="#2a6f97"/>
+<rect x="400" y="114" width="110" height="46" fill="#2a6f97"/>
+<rect x="520" y="114" width="110" height="46" fill="#2a6f97"/>
+<rect x="640" y="114" width="110" height="46" fill="#2a6f97"/>
+<rect x="760" y="114" width="110" height="46" fill="#2a6f97"/>
+<rect x="190" y="114" width="22" height="46" fill="#e09f3e"/>
+<rect x="310" y="114" width="22" height="46" fill="#e09f3e"/>
+<rect x="430" y="114" width="22" height="46" fill="#e09f3e"/>
+<rect x="550" y="114" width="22" height="46" fill="#e09f3e"/>
+<rect x="670" y="114" width="22" height="46" fill="#e09f3e"/>
+<rect x="790" y="114" width="22" height="46" fill="#e09f3e"/>
+<text x="140" y="212" font-size="16" text-anchor="end" fill="#222">Adelante, 3</text>
+<rect x="160" y="178" width="230" height="46" fill="#2a6f97"/>
+<rect x="400" y="178" width="110" height="46" fill="#e09f3e"/>
+<rect x="520" y="178" width="350" height="46" fill="#d9d9d9"/>
+<text x="140" y="276" font-size="16" text-anchor="end" fill="#222">Adelante, 4</text>
+<rect x="160" y="242" width="350" height="46" fill="#2a6f97"/>
+<rect x="520" y="242" width="110" height="46" fill="#e09f3e"/>
+<rect x="640" y="242" width="230" height="46" fill="#d9d9d9"/>
+<text x="140" y="340" font-size="16" text-anchor="end" fill="#222">Adelante, 5</text>
+<rect x="160" y="306" width="470" height="46" fill="#2a6f97"/>
+<rect x="640" y="306" width="110" height="46" fill="#e09f3e"/>
+<rect x="760" y="306" width="110" height="46" fill="#d9d9d9"/>
+<text x="140" y="404" font-size="16" text-anchor="end" fill="#222">Adelante, 6</text>
+<rect x="160" y="370" width="590" height="46" fill="#2a6f97"/>
+<rect x="760" y="370" width="110" height="46" fill="#e09f3e"/>
+<rect x="190" y="450" width="26" height="20" fill="#2a6f97"/>
+<text x="226" y="467" font-size="16" fill="#222">Entrenamiento</text>
+<rect x="400" y="450" width="26" height="20" fill="#e09f3e"/>
+<text x="436" y="467" font-size="16" fill="#222">Prueba</text>
+<rect x="580" y="450" width="26" height="20" fill="#d9d9d9"/>
+<text x="616" y="467" font-size="16" fill="#222">Futuro no usado</text>
+<text x="500" y="508" font-size="16" text-anchor="middle" fill="#222">En la validación aleatoria se entrena con temporadas posteriores a las probadas.</text>
+<text x="500" y="536" font-size="15" text-anchor="middle" fill="#555">En la validación hacia adelante, nada de lo que ocurre después de la prueba entra al ajuste.</text>
+</svg>

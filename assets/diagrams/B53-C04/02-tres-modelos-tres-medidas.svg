@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Tres modelos evaluados con tres medidas de calidad de las probabilidades</title>
+<desc>Tabla con tres modelos sintéticos: calibrado, con exceso de confianza y con defecto de confianza. Para cada uno se dan la puntuación de Brier, la log-pérdida por carrera y el error de calibración esperado, con barras para este último.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">El mismo orden, tres calidades de probabilidad</text>
+<text x="40" y="100" font-size="16" fill="#475569" font-weight="bold">Modelo</text>
+<text x="260" y="100" font-size="16" fill="#475569" font-weight="bold">Brier</text>
+<text x="380" y="100" font-size="16" fill="#475569" font-weight="bold">Log-pérdida</text>
+<text x="560" y="100" font-size="16" fill="#475569" font-weight="bold">Error de calibración esperado</text>
+<line x1="30" y1="112" x2="970" y2="112" stroke="#334155" stroke-width="2"/>
+<rect x="30" y="125" width="940" height="80" fill="#dcfce7" stroke="#334155"/>
+<text x="40" y="172" font-size="18" fill="#0f172a" font-weight="bold">Calibrado</text>
+<text x="260" y="172" font-size="18" fill="#0f172a">0,0986</text>
+<text x="380" y="172" font-size="18" fill="#0f172a">1,7853</text>
+<rect x="560" y="148" width="20" height="34" fill="#16a34a" stroke="#334155"/>
+<text x="595" y="172" font-size="18" fill="#0f172a" font-weight="bold">0,0027</text>
+<rect x="30" y="215" width="940" height="80" fill="#fee2e2" stroke="#334155"/>
+<text x="40" y="262" font-size="18" fill="#0f172a" font-weight="bold">Exceso de confianza</text>
+<text x="260" y="262" font-size="18" fill="#0f172a">0,1018</text>
+<text x="380" y="262" font-size="18" fill="#0f172a">1,8657</text>
+<rect x="560" y="238" width="270" height="34" fill="#dc2626" stroke="#334155"/>
+<text x="845" y="262" font-size="18" fill="#0f172a" font-weight="bold">0,0365</text>
+<rect x="30" y="305" width="940" height="80" fill="#fef9c3" stroke="#334155"/>
+<text x="40" y="352" font-size="18" fill="#0f172a" font-weight="bold">Defecto de confianza</text>
+<text x="260" y="352" font-size="18" fill="#0f172a">0,1014</text>
+<text x="380" y="352" font-size="18" fill="#0f172a">1,8520</text>
+<rect x="560" y="328" width="274" height="34" fill="#ca8a04" stroke="#334155"/>
+<text x="849" y="352" font-size="18" fill="#0f172a" font-weight="bold">0,0370</text>
+<text x="500" y="428" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Menor es mejor en las tres medidas</text>
+<text x="500" y="458" font-size="16" text-anchor="middle" fill="#0f172a">Los tres modelos ordenan igual a los corredores: solo difiere cuán tajantes son sus probabilidades.</text>
+<text x="500" y="486" font-size="16" text-anchor="middle" fill="#0f172a">La diferencia de Brier parece pequeña, pero equivale a tener el modelo correcto o uno mal ajustado.</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#475569">Conjunto de prueba de 3000 carreras sintéticas de ocho corredores, 24 000 pares corredor-resultado.</text>
+</svg>
