@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Problema directo y problema inverso</title>
+<desc>Dos recuadros, causa y efecto observado, unidos por dos flechas. La flecha superior, de la causa al efecto, es el problema directo que resuelve la probabilidad clásica. La flecha inferior, del efecto a la causa, es el problema inverso que estudian Bayes y Laplace y que necesita una distribución previa.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#334155"/></marker></defs>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Dos preguntas que se parecen y no son lo mismo</text>
+<rect x="60" y="180" width="260" height="200" fill="#dcfce7" stroke="#334155" stroke-width="2"/>
+<text x="190" y="225" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Causa</text>
+<text x="190" y="265" font-size="18" text-anchor="middle" fill="#0f172a">proporción p de bolas</text>
+<text x="190" y="290" font-size="18" text-anchor="middle" fill="#0f172a">blancas en la urna</text>
+<text x="190" y="335" font-size="16" text-anchor="middle" fill="#475569">no se observa</text>
+<rect x="680" y="180" width="260" height="200" fill="#fef3c7" stroke="#334155" stroke-width="2"/>
+<text x="810" y="225" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Efecto</text>
+<text x="810" y="265" font-size="18" text-anchor="middle" fill="#0f172a">s blancas en n</text>
+<text x="810" y="290" font-size="18" text-anchor="middle" fill="#0f172a">extracciones</text>
+<text x="810" y="335" font-size="16" text-anchor="middle" fill="#475569">se observa</text>
+<line x1="330" y1="230" x2="670" y2="230" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<text x="500" y="205" font-size="18" text-anchor="middle" fill="#0f172a">Directo: P(efecto | causa)</text>
+<text x="500" y="255" font-size="16" text-anchor="middle" fill="#475569">Bernoulli, De Moivre</text>
+<line x1="670" y1="330" x2="330" y2="330" stroke="#dc2626" stroke-width="3" marker-end="url(#f)"/>
+<text x="500" y="315" font-size="18" text-anchor="middle" fill="#0f172a">Inverso: P(causa | efecto)</text>
+<text x="500" y="355" font-size="16" text-anchor="middle" fill="#475569">Bayes, Laplace</text>
+<text x="500" y="440" font-size="18" text-anchor="middle" fill="#0f172a">El paso inverso exige decidir qué se creía de la causa antes de observar</text>
+<text x="500" y="500" font-size="16" text-anchor="middle" fill="#475569">Con casos igual de verosímiles a priori, P(causa | efecto) es proporcional a P(efecto | causa).</text>
+</svg>

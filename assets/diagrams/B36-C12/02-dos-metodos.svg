@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Dos métodos para el problema de los puntos</title>
+<desc>Dos columnas. A la izquierda el método de las secuencias completadas, asociado a Fermat: completar, enumerar, cortar en el primer ganador y contar; 27 secuencias para faltantes 1, 2, 2 y 1.594.323 para tres jugadores a cinco. A la derecha el método de la recurrencia, asociado a Pascal: bordes, promedio y llenado; 18 estados y 216 estados. Al centro, el resultado común 17/27, 5/27 y 5/27.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Dos caminos al mismo reparto</text>
+<rect x="30" y="70" width="400" height="400" rx="12" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+<text x="230" y="105" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Secuencias completadas</text>
+<text x="230" y="130" font-size="16" text-anchor="middle" fill="#475569">(asociado a Fermat)</text>
+<text x="60" y="180" font-size="18" fill="#0f172a">1. Completar a+b+c−2 partidas</text>
+<text x="60" y="220" font-size="18" fill="#0f172a">2. Listar las 3^n secuencias</text>
+<text x="60" y="260" font-size="18" fill="#0f172a">3. Cortar en el primer ganador</text>
+<text x="60" y="300" font-size="18" fill="#0f172a">4. Contar por jugador</text>
+<text x="60" y="360" font-size="18" fill="#0f172a">Costo para (1,2,2): 27 secuencias</text>
+<text x="60" y="395" font-size="18" fill="#0f172a">Costo a cinco cada uno:</text>
+<text x="60" y="425" font-size="18" fill="#0f172a">1.594.323 secuencias</text>
+<rect x="570" y="70" width="400" height="400" rx="12" fill="#fef3c7" stroke="#334155" stroke-width="2"/>
+<text x="770" y="105" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Recurrencia de valores</text>
+<text x="770" y="130" font-size="16" text-anchor="middle" fill="#475569">(asociado a Pascal)</text>
+<text x="600" y="180" font-size="18" fill="#0f172a">1. Bordes: quien llega a 0 gana</text>
+<text x="600" y="220" font-size="18" fill="#0f172a">2. Promediar los estados siguientes</text>
+<text x="600" y="260" font-size="18" fill="#0f172a">3. Llenar desde los bordes</text>
+<text x="600" y="300" font-size="18" fill="#0f172a">4. Leer el estado inicial</text>
+<text x="600" y="360" font-size="18" fill="#0f172a">Costo para (1,2,2): 18 estados</text>
+<text x="600" y="395" font-size="18" fill="#0f172a">Costo a cinco cada uno:</text>
+<text x="600" y="425" font-size="18" fill="#0f172a">216 estados</text>
+<rect x="445" y="190" width="110" height="170" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="225" font-size="16" text-anchor="middle" fill="#0f172a">Resultado</text>
+<text x="500" y="255" font-size="18" text-anchor="middle" fill="#0f172a">A 17/27</text>
+<text x="500" y="285" font-size="18" text-anchor="middle" fill="#0f172a">B 5/27</text>
+<text x="500" y="315" font-size="18" text-anchor="middle" fill="#0f172a">C 5/27</text>
+<text x="500" y="345" font-size="16" text-anchor="middle" fill="#475569">común</text>
+<line x1="430" y1="275" x2="445" y2="275" stroke="#334155" stroke-width="3"/>
+<line x1="555" y1="275" x2="570" y2="275" stroke="#334155" stroke-width="3"/>
+<text x="500" y="515" font-size="18" text-anchor="middle" fill="#475569">Con tres jugadores el orden importa; la recurrencia lo respeta sola</text>
+</svg>

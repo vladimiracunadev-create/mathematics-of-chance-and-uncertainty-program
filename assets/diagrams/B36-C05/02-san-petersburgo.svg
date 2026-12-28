@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>El juego de San Petersburgo: cada término aporta 1</title>
+<desc>Tabla gráfica de las primeras ocho rondas. Si la primera cara sale en la tirada k, el pago es 2 elevado a k y la probabilidad es 1/2 elevado a k. Los pagos son 2, 4, 8, 16, 32, 64, 128 y 256, las probabilidades 1/2, 1/4, 1/8, 1/16, 1/32, 1/64, 1/128 y 1/256, y cada producto vale 1, de modo que la esperanza truncada a N rondas es N.</desc>
+<style>
+.c{fill:#ffffff;stroke:#334155;stroke-width:2}
+.h{fill:#dbeafe;stroke:#334155;stroke-width:2}
+.g{fill:#dcfce7;stroke:#166534;stroke-width:2}
+.t{font-size:20px;text-anchor:middle;fill:#0f172a}
+.b{font-size:18px;fill:#0f172a;font-weight:bold}
+.s{font-size:16px;fill:#334155}
+</style>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cada ronda suma 1 a la esperanza, y nunca se acaban</text>
+<rect x="30" y="80" width="190" height="60" class="h"/><text x="125" y="118" class="t">Primera cara en k</text>
+<rect x="30" y="140" width="190" height="60" class="h"/><text x="125" y="178" class="t">Pago 2^k</text>
+<rect x="30" y="200" width="190" height="60" class="h"/><text x="125" y="238" class="t">Probabilidad 2^-k</text>
+<rect x="30" y="260" width="190" height="60" class="g"/><text x="125" y="298" class="t">Producto</text>
+<rect x="220" y="80" width="90" height="60" class="c"/><text x="265" y="118" class="t">1</text>
+<rect x="310" y="80" width="90" height="60" class="c"/><text x="355" y="118" class="t">2</text>
+<rect x="400" y="80" width="90" height="60" class="c"/><text x="445" y="118" class="t">3</text>
+<rect x="490" y="80" width="90" height="60" class="c"/><text x="535" y="118" class="t">4</text>
+<rect x="580" y="80" width="90" height="60" class="c"/><text x="625" y="118" class="t">5</text>
+<rect x="670" y="80" width="90" height="60" class="c"/><text x="715" y="118" class="t">6</text>
+<rect x="760" y="80" width="90" height="60" class="c"/><text x="805" y="118" class="t">7</text>
+<rect x="850" y="80" width="90" height="60" class="c"/><text x="895" y="118" class="t">8</text>
+<rect x="220" y="140" width="90" height="60" class="c"/><text x="265" y="178" class="t">2</text>
+<rect x="310" y="140" width="90" height="60" class="c"/><text x="355" y="178" class="t">4</text>
+<rect x="400" y="140" width="90" height="60" class="c"/><text x="445" y="178" class="t">8</text>
+<rect x="490" y="140" width="90" height="60" class="c"/><text x="535" y="178" class="t">16</text>
+<rect x="580" y="140" width="90" height="60" class="c"/><text x="625" y="178" class="t">32</text>
+<rect x="670" y="140" width="90" height="60" class="c"/><text x="715" y="178" class="t">64</text>
+<rect x="760" y="140" width="90" height="60" class="c"/><text x="805" y="178" class="t">128</text>
+<rect x="850" y="140" width="90" height="60" class="c"/><text x="895" y="178" class="t">256</text>
+<rect x="220" y="200" width="90" height="60" class="c"/><text x="265" y="238" class="t">1/2</text>
+<rect x="310" y="200" width="90" height="60" class="c"/><text x="355" y="238" class="t">1/4</text>
+<rect x="400" y="200" width="90" height="60" class="c"/><text x="445" y="238" class="t">1/8</text>
+<rect x="490" y="200" width="90" height="60" class="c"/><text x="535" y="238" class="t">1/16</text>
+<rect x="580" y="200" width="90" height="60" class="c"/><text x="625" y="238" class="t">1/32</text>
+<rect x="670" y="200" width="90" height="60" class="c"/><text x="715" y="238" class="t">1/64</text>
+<rect x="760" y="200" width="90" height="60" class="c"/><text x="805" y="238" class="t">1/128</text>
+<rect x="850" y="200" width="90" height="60" class="c"/><text x="895" y="238" class="t">1/256</text>
+<rect x="220" y="260" width="90" height="60" class="g"/><text x="265" y="298" class="t">1</text>
+<rect x="310" y="260" width="90" height="60" class="g"/><text x="355" y="298" class="t">1</text>
+<rect x="400" y="260" width="90" height="60" class="g"/><text x="445" y="298" class="t">1</text>
+<rect x="490" y="260" width="90" height="60" class="g"/><text x="535" y="298" class="t">1</text>
+<rect x="580" y="260" width="90" height="60" class="g"/><text x="625" y="298" class="t">1</text>
+<rect x="670" y="260" width="90" height="60" class="g"/><text x="715" y="298" class="t">1</text>
+<rect x="760" y="260" width="90" height="60" class="g"/><text x="805" y="298" class="t">1</text>
+<rect x="850" y="260" width="90" height="60" class="g"/><text x="895" y="298" class="t">1</text>
+<text x="30" y="372" class="b">Esperanza truncada a N rondas: N (10, 20 y 40 en el laboratorio).</text>
+<text x="30" y="402" class="b">Con un pago máximo de 2^20 la esperanza es 21.</text>
+<text x="30" y="442" class="s">Promedios simulados con semilla fija: 4,40 con 100 partidas, 25,12 con 10.000 y 57,67 con 1.000.000.</text>
+<text x="30" y="468" class="s">El promedio crece, pero muy despacio, como el logaritmo del número de partidas.</text>
+<text x="30" y="508" class="s">Un pago alto es muy raro: la esperanza ilimitada se alimenta de sucesos que casi nunca se observan.</text>
+</svg>

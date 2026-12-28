@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>La mesa de Bayes: una probabilidad desconocida que se infiere de los resultados</title>
+<desc>Esquema de una mesa rectangular con una recta vertical en una posición desconocida p, sorteada de forma uniforme entre 0 y 1. Se lanzan diez bolas; siete caen a la izquierda de la recta y tres a la derecha. Debajo, el esquema del razonamiento: el prior es uniforme, la verosimilitud es binomial y la posterior es una distribución beta de parámetros 8 y 4.</desc>
+<style>
+.t{font-size:18px;fill:#0f172a}
+.s{font-size:16px;fill:#334155}
+.h{font-size:20px;fill:#0f172a;font-weight:bold}
+</style>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La mesa de Bayes: de lo observado a lo desconocido</text>
+<rect x="100" y="70" width="800" height="230" fill="#bbf7d0" stroke="#166534" stroke-width="4"/>
+<line x1="660" y1="70" x2="660" y2="300" stroke="#dc2626" stroke-width="4"/>
+<text x="660" y="324" font-size="17" text-anchor="middle" fill="#dc2626">recta en p (desconocida, uniforme entre 0 y 1)</text>
+<circle cx="180" cy="120" r="12" fill="#1e3a8a"/>
+<circle cx="260" cy="230" r="12" fill="#1e3a8a"/>
+<circle cx="330" cy="150" r="12" fill="#1e3a8a"/>
+<circle cx="410" cy="260" r="12" fill="#1e3a8a"/>
+<circle cx="470" cy="100" r="12" fill="#1e3a8a"/>
+<circle cx="540" cy="200" r="12" fill="#1e3a8a"/>
+<circle cx="610" cy="130" r="12" fill="#1e3a8a"/>
+<circle cx="720" cy="170" r="12" fill="#f59e0b"/>
+<circle cx="790" cy="250" r="12" fill="#f59e0b"/>
+<circle cx="850" cy="110" r="12" fill="#f59e0b"/>
+<text x="380" y="62" font-size="17" text-anchor="middle" fill="#0f172a">7 bolas a la izquierda</text>
+<text x="780" y="62" font-size="17" text-anchor="middle" fill="#0f172a">3 a la derecha</text>
+<rect x="60" y="360" width="250" height="110" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="185" y="392" class="h" text-anchor="middle">Prior</text>
+<text x="185" y="420" class="s" text-anchor="middle">p uniforme: todas las</text>
+<text x="185" y="444" class="s" text-anchor="middle">posiciones igual de creíbles</text>
+<rect x="375" y="360" width="250" height="110" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="392" class="h" text-anchor="middle">Verosimilitud</text>
+<text x="500" y="420" class="s" text-anchor="middle">dado p, 7 de 10 tiene</text>
+<text x="500" y="444" class="s" text-anchor="middle">prob. C(10,7) p^7 (1-p)^3</text>
+<rect x="690" y="360" width="250" height="110" fill="#fef3c7" stroke="#92400e" stroke-width="2"/>
+<text x="815" y="392" class="h" text-anchor="middle">Posterior</text>
+<text x="815" y="420" class="s" text-anchor="middle">densidad proporcional a</text>
+<text x="815" y="444" class="s" text-anchor="middle">p^7 (1-p)^3: beta(8, 4)</text>
+<text x="500" y="510" class="s" text-anchor="middle">Versión simplificada y con datos ficticios: no reproduce el texto original de Bayes.</text>
+<text x="343" y="420" class="h" text-anchor="middle">×</text>
+<text x="658" y="420" class="h" text-anchor="middle">=</text>
+</svg>

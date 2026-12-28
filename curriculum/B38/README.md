@@ -3,9 +3,9 @@
 
 # 📘 Bloque 38 — Matemáticos de casinos
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 883 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 905 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-883-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-905-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -116,28 +116,28 @@ Léela así. El eje horizontal indica qué fracción del capital se arriesga en 
 <!-- clases:inicio -->
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
-| [B38-C01 — Thorp](B38-C01.md) | 📝 ficha (por desarrollar) | B16, B36, B64 |
-| [B38-C02 — Shannon](B38-C02.md) | 📝 ficha (por desarrollar) | B16, B36, B64 |
-| [B38-C03 — Von Neumann](B38-C03.md) | 📝 ficha (por desarrollar) | B16, B36, B64 |
-| [B38-C04 — Morgenstern](B38-C04.md) | 📝 ficha (por desarrollar) | B16, B36, B64 |
-| [B38-C05 — Kelly](B38-C05.md) | 📝 ficha (por desarrollar) | B16, B36, B64 |
-| [B38-C06 — Shackleford](B38-C06.md) | 📝 ficha (por desarrollar) | B16, B36, B64 |
-| [B38-C07 — Jacobson](B38-C07.md) | 📝 ficha (por desarrollar) | B16, B36, B64 |
-| [B38-C08 — Teoría del blackjack](B38-C08.md) | 📝 ficha (por desarrollar) | B16, B36, B64 |
-| [B38-C09 — Computadores históricos](B38-C09.md) | 📝 ficha (por desarrollar) | B16, B36, B64 |
-| [B38-C10 — Reacción de operadores](B38-C10.md) | 📝 ficha (por desarrollar) | B16, B36, B64 |
-| [B38-C11 — Historia de la matemática del blackjack](B38-C11.md) | 📝 ficha (por desarrollar) | B16, B36, B64 |
-| [B38-C12 — Thorp y el uso histórico de computadores](B38-C12.md) | 📝 ficha (por desarrollar) | B16, B36, B64 |
-| [B38-C13 — Shannon y la física de la ruleta](B38-C13.md) | 📝 ficha (por desarrollar) | B16, B36, B64 |
-| [B38-C14 — Limitaciones de dispositivos históricos](B38-C14.md) | 📝 ficha (por desarrollar) | B16, B36, B64 |
-| [B38-C15 — Julian Braun y simulaciones de cartas](B38-C15.md) | 📝 ficha (por desarrollar) | B16, B36, B64 |
-| [B38-C16 — Historia del análisis matemático de póker](B38-C16.md) | 📝 ficha (por desarrollar) | B16, B36, B64 |
-| [B38-C17 — Diseñadores de pagos y volatilidad](B38-C17.md) | 📝 ficha (por desarrollar) | B16, B36, B64 |
-| [B38-C18 — Laboratorios de ensayo de casinos](B38-C18.md) | 📝 ficha (por desarrollar) | B16, B36, B64 |
-| [B38-C19 — Restricciones jurídicas de dispositivos](B38-C19.md) | 📝 ficha (por desarrollar) | B16, B36, B64 |
-| [B38-C20 — Investigaciones que no demostraron ventajas](B38-C20.md) | 📝 ficha (por desarrollar) | B16, B36, B64 |
-| [B38-C21 — Revisión de fuentes biográficas y publicaciones](B38-C21.md) | 📝 ficha (por desarrollar) | B16, B36, B64 |
-| [B38-C22 — Transferencia de teoría de juegos a ciencia y economía](B38-C22.md) | 📝 ficha (por desarrollar) | B16, B36, B64 |
+| [B38-C01 — Thorp](B38-C01.md) | ✅ desarrollada | B16, B36, B64 |
+| [B38-C02 — Shannon](B38-C02.md) | ✅ desarrollada | B16, B36, B64 |
+| [B38-C03 — Von Neumann](B38-C03.md) | ✅ desarrollada | B16, B36, B64 |
+| [B38-C04 — Morgenstern](B38-C04.md) | ✅ desarrollada | B16, B36, B64 |
+| [B38-C05 — Kelly](B38-C05.md) | ✅ desarrollada | B16, B36, B64 |
+| [B38-C06 — Shackleford](B38-C06.md) | ✅ desarrollada | B16, B36, B64 |
+| [B38-C07 — Jacobson](B38-C07.md) | ✅ desarrollada | B16, B36, B64 |
+| [B38-C08 — Teoría del blackjack](B38-C08.md) | ✅ desarrollada | B16, B36, B64 |
+| [B38-C09 — Computadores históricos](B38-C09.md) | ✅ desarrollada | B16, B36, B64 |
+| [B38-C10 — Reacción de operadores](B38-C10.md) | ✅ desarrollada | B16, B36, B64 |
+| [B38-C11 — Historia de la matemática del blackjack](B38-C11.md) | ✅ desarrollada | B16, B36, B64 |
+| [B38-C12 — Thorp y el uso histórico de computadores](B38-C12.md) | ✅ desarrollada | B16, B36, B64 |
+| [B38-C13 — Shannon y la física de la ruleta](B38-C13.md) | ✅ desarrollada | B16, B36, B64 |
+| [B38-C14 — Limitaciones de dispositivos históricos](B38-C14.md) | ✅ desarrollada | B16, B36, B64 |
+| [B38-C15 — Julian Braun y simulaciones de cartas](B38-C15.md) | ✅ desarrollada | B16, B36, B64 |
+| [B38-C16 — Historia del análisis matemático de póker](B38-C16.md) | ✅ desarrollada | B16, B36, B64 |
+| [B38-C17 — Diseñadores de pagos y volatilidad](B38-C17.md) | ✅ desarrollada | B16, B36, B64 |
+| [B38-C18 — Laboratorios de ensayo de casinos](B38-C18.md) | ✅ desarrollada | B16, B36, B64 |
+| [B38-C19 — Restricciones jurídicas de dispositivos](B38-C19.md) | ✅ desarrollada | B16, B36, B64 |
+| [B38-C20 — Investigaciones que no demostraron ventajas](B38-C20.md) | ✅ desarrollada | B16, B36, B64 |
+| [B38-C21 — Revisión de fuentes biográficas y publicaciones](B38-C21.md) | ✅ desarrollada | B16, B36, B64 |
+| [B38-C22 — Transferencia de teoría de juegos a ciencia y economía](B38-C22.md) | ✅ desarrollada | B16, B36, B64 |
 <!-- clases:fin -->
 
 ## Clase por clase

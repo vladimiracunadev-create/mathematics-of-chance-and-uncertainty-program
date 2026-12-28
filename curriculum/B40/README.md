@@ -3,9 +3,9 @@
 
 # 📘 Bloque 40 — Métodos históricos y fracasos
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 883 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 905 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-883-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-905-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -115,13 +115,13 @@ La segunda figura es la columna de evidencia. Es un embudo: se prueban mil siste
 <!-- clases:inicio -->
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
-| [B40-C01 — Martingala](B40-C01.md) | 📝 ficha (por desarrollar) | B26, B34, B37 |
+| [B40-C01 — Martingala](B40-C01.md) | ✅ desarrollada | B26, B34, B37 |
 | [B40-C02 — Fibonacci](B40-C02.md) | 📝 ficha (por desarrollar) | B26, B34, B37 |
 | [B40-C03 — D Alembert](B40-C03.md) | 📝 ficha (por desarrollar) | B26, B34, B37 |
 | [B40-C04 — Labouchère](B40-C04.md) | 📝 ficha (por desarrollar) | B26, B34, B37 |
 | [B40-C05 — Sesgo de supervivencia](B40-C05.md) | 📝 ficha (por desarrollar) | B26, B34, B37 |
 | [B40-C06 — Publicación selectiva](B40-C06.md) | 📝 ficha (por desarrollar) | B26, B34, B37 |
-| [B40-C07 — Falacia del jugador](B40-C07.md) | 📝 ficha (por desarrollar) | B26, B34, B37 |
+| [B40-C07 — Falacia del jugador](B40-C07.md) | ✅ desarrollada | B26, B34, B37 |
 | [B40-C08 — Resultados nulos](B40-C08.md) | 📝 ficha (por desarrollar) | B26, B34, B37 |
 | [B40-C09 — Replicación](B40-C09.md) | 📝 ficha (por desarrollar) | B26, B34, B37 |
 | [B40-C10 — Conflictos de interés](B40-C10.md) | 📝 ficha (por desarrollar) | B26, B34, B37 |

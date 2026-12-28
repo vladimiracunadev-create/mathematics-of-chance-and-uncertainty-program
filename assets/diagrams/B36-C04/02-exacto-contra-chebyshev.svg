@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Probabilidad exacta frente a la garantía de Chebyshev</title>
+<desc>Barras agrupadas para una moneda justa y tolerancia 0,05. Con 10 lanzamientos la probabilidad exacta de que la frecuencia quede dentro de la tolerancia es 0,2461 y la garantía de Chebyshev es 0. Con 100 es 0,7287 y la garantía es 0. Con 1000 es 0,9986 y la garantía es 0,9.</desc>
+<style>
+.k{font-size:16px;fill:#334155}
+.t{font-size:18px;text-anchor:middle;fill:#0f172a}
+</style>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Lo que ocurre y lo que se puede garantizar</text>
+<text x="500" y="64" font-size="16" text-anchor="middle" fill="#334155">Frecuencia de caras a menos de 0,05 de 1/2</text>
+<line x1="120" y1="470" x2="900" y2="470" stroke="#334155" stroke-width="2"/>
+<line x1="120" y1="90" x2="120" y2="470" stroke="#334155" stroke-width="2"/>
+<text x="110" y="476" class="k" text-anchor="end">0</text>
+<text x="110" y="280" class="k" text-anchor="end">0,5</text>
+<text x="110" y="96" class="k" text-anchor="end">1</text>
+<line x1="120" y1="280" x2="900" y2="280" stroke="#94a3b8" stroke-width="1" stroke-dasharray="6 6"/>
+<rect x="180" y="376" width="70" height="94" fill="#2563eb"/>
+<rect x="255" y="469" width="70" height="1" fill="#94a3b8"/>
+<text x="215" y="366" class="t">0,2461</text><text x="290" y="458" class="t">0</text>
+<text x="252" y="500" class="t">n = 10</text>
+<rect x="440" y="193" width="70" height="277" fill="#2563eb"/>
+<rect x="515" y="469" width="70" height="1" fill="#94a3b8"/>
+<text x="475" y="183" class="t">0,7287</text><text x="550" y="458" class="t">0</text>
+<text x="512" y="500" class="t">n = 100</text>
+<rect x="700" y="90" width="70" height="380" fill="#2563eb"/>
+<rect x="775" y="128" width="70" height="342" fill="#94a3b8"/>
+<text x="735" y="80" class="t">0,9986</text><text x="810" y="118" class="t">0,9</text>
+<text x="772" y="500" class="t">n = 1000</text>
+<rect x="150" y="520" width="22" height="22" fill="#2563eb"/><text x="180" y="538" class="k">Probabilidad exacta (binomial)</text>
+<rect x="520" y="520" width="22" height="22" fill="#94a3b8"/><text x="550" y="538" class="k">Garantía de Chebyshev (cota inferior)</text>
+</svg>

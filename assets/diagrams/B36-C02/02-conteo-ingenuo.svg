@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Las secuencias reales no son equiprobables</title>
+<desc>Diez barras horizontales, una por cada secuencia que se jugaría de verdad cuando a A le faltan 2 victorias y a B 3. La longitud de cada barra es su probabilidad: AA vale 1/4; ABA, BAA y BBB valen 1/8; las otras seis valen 1/16. Una línea punteada marca 1/10, lo que valdría cada una si fueran equiprobables. Las seis verdes suman 11/16 y las cuatro grises 5/16.</desc>
+<style>
+.g{fill:#4ade80;stroke:#166534;stroke-width:2}
+.r{fill:#94a3b8;stroke:#475569;stroke-width:2}
+.n{font-size:18px;text-anchor:end;fill:#0f172a;font-family:monospace;font-weight:bold}
+.v{font-size:16px;fill:#0f172a}
+.s{font-size:16px;fill:#334155}
+</style>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Diez secuencias reales, diez pesos distintos</text>
+<text x="500" y="64" font-size="16" text-anchor="middle" fill="#334155">Probabilidad de cada partida que se jugaría de verdad (longitud de la barra)</text>
+<text x="150" y="105" class="n">AA</text><rect x="170" y="88" width="400" height="22" class="g"/><text x="580" y="105" class="v">1/4</text>
+<text x="150" y="142" class="n">ABA</text><rect x="170" y="125" width="200" height="22" class="g"/><text x="380" y="142" class="v">1/8</text>
+<text x="150" y="179" class="n">BAA</text><rect x="170" y="162" width="200" height="22" class="g"/><text x="380" y="179" class="v">1/8</text>
+<text x="150" y="216" class="n">ABBA</text><rect x="170" y="199" width="100" height="22" class="g"/><text x="280" y="216" class="v">1/16</text>
+<text x="150" y="253" class="n">BABA</text><rect x="170" y="236" width="100" height="22" class="g"/><text x="280" y="253" class="v">1/16</text>
+<text x="150" y="290" class="n">BBAA</text><rect x="170" y="273" width="100" height="22" class="g"/><text x="280" y="290" class="v">1/16</text>
+<text x="150" y="327" class="n">BBB</text><rect x="170" y="310" width="200" height="22" class="r"/><text x="380" y="327" class="v">1/8</text>
+<text x="150" y="364" class="n">ABBB</text><rect x="170" y="347" width="100" height="22" class="r"/><text x="280" y="364" class="v">1/16</text>
+<text x="150" y="401" class="n">BABB</text><rect x="170" y="384" width="100" height="22" class="r"/><text x="280" y="401" class="v">1/16</text>
+<text x="150" y="438" class="n">BBAB</text><rect x="170" y="421" width="100" height="22" class="r"/><text x="280" y="438" class="v">1/16</text>
+<line x1="330" y1="80" x2="330" y2="450" stroke="#dc2626" stroke-width="3" stroke-dasharray="8 6"/>
+<text x="620" y="180" class="s">Línea roja: 1/10, el peso de cada</text>
+<text x="620" y="202" class="s">secuencia si fueran equiprobables.</text>
+<text x="620" y="242" class="s">Verdes: 1/4+1/8+1/8+3/16 = 11/16.</text>
+<text x="620" y="282" class="s">Grises: 1/8 + 3/16 = 5/16.</text>
+<text x="620" y="322" class="s">Como equiprobables darían 6/10 = 3/5,</text>
+<text x="620" y="344" class="s">en vez de 11/16 (error de 0,0875).</text>
+<text x="170" y="480" class="s">Una partida real pesa 1/2 por cada partida jugada: pesa 2 elevado</text>
+<text x="170" y="502" class="s">a menos su longitud, y por eso las que se detienen antes pesan más.</text>
+<text x="170" y="526" class="s">Con cuatro partidas ficticias, las dieciséis secuencias pesan 1/16 cada una.</text>
+</svg>

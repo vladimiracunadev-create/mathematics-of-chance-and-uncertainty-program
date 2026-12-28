@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Utilidad logarítmica y apuesta justa de más o menos 50</title>
+<desc>Curva del logaritmo de la riqueza entre 40 y 160. Una cuerda une los puntos de riqueza 50 y 150. En riqueza 100 la curva está por encima de la cuerda: el logaritmo de 100 vale 4,6052 y el promedio de los logaritmos de 50 y 150 vale 4,4613. La riqueza cierta con esa misma utilidad es 86,60.</desc>
+<style>
+.k{font-size:16px;fill:#334155}
+.s{font-size:17px;fill:#0f172a}
+</style>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Una apuesta justa baja la utilidad esperada</text>
+<line x1="100" y1="470" x2="900" y2="470" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="90" x2="100" y2="470" stroke="#334155" stroke-width="2"/>
+<text x="100" y="496" class="k" text-anchor="middle">40</text>
+<text x="167" y="496" class="k" text-anchor="middle">50</text>
+<text x="500" y="496" class="k" text-anchor="middle">100</text>
+<text x="833" y="496" class="k" text-anchor="middle">150</text>
+<text x="900" y="496" class="k" text-anchor="middle">160</text>
+<text x="500" y="522" class="s" text-anchor="middle">Riqueza w</text>
+<text x="90" y="100" class="k" text-anchor="end">u(w)</text>
+<polyline fill="none" stroke="#2563eb" stroke-width="4" points="100,447 133,418 167,391 200,367 233,345 267,324 300,306 333,288 367,272 400,257 433,242 467,228 500,215 533,203 567,191 600,180 633,169 667,159 700,149 733,139 767,130 800,121 833,113 867,104 900,96"/>
+<line x1="167" y1="391" x2="833" y2="113" stroke="#dc2626" stroke-width="3"/>
+<circle cx="167" cy="391" r="7" fill="#dc2626"/>
+<circle cx="833" cy="113" r="7" fill="#dc2626"/>
+<circle cx="500" cy="215" r="7" fill="#2563eb"/>
+<circle cx="500" cy="252" r="7" fill="#dc2626"/>
+<line x1="500" y1="215" x2="500" y2="252" stroke="#0f172a" stroke-width="2" stroke-dasharray="5 4"/>
+<line x1="411" y1="252" x2="500" y2="252" stroke="#0f172a" stroke-width="2" stroke-dasharray="5 4"/>
+<line x1="411" y1="252" x2="411" y2="470" stroke="#0f172a" stroke-width="2" stroke-dasharray="5 4"/>
+<circle cx="411" cy="470" r="7" fill="#fbbf24" stroke="#92400e" stroke-width="2"/>
+<text x="411" y="450" class="s" text-anchor="middle">86,60</text>
+<text x="540" y="370" class="s" style="fill:#2563eb">Curva (azul), w = 100: ln 100 = 4,6052</text>
+<text x="540" y="398" class="s" style="fill:#dc2626">Cuerda (roja), w = 100: (ln 50 + ln 150) / 2 = 4,4613</text>
+<text x="190" y="170" class="s">La cuerda queda bajo la curva:</text>
+<text x="190" y="194" class="s">la utilidad es cóncava.</text>
+<text x="190" y="218" class="s">Equivalente cierto: 86,60.</text>
+<text x="190" y="242" class="s">Prima de riesgo: 13,40.</text>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cadena de Markov de dos estados: vocal y consonante</title>
+<desc>Dos círculos, vocal y consonante, con flechas de transición. De vocal a vocal 1/5, de vocal a consonante 4/5, de consonante a vocal 3/5 y de consonante a consonante 2/5. Una nota indica que la distribución estacionaria es 3/7 para vocal y 4/7 para consonante.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#334155"/></marker></defs>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Una cadena de dos estados (datos ficticios)</text>
+<circle cx="250" cy="300" r="80" fill="#dcfce7" stroke="#334155" stroke-width="2"/>
+<text x="250" y="296" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">V</text>
+<text x="250" y="324" font-size="16" text-anchor="middle" fill="#0f172a">vocal</text>
+<circle cx="750" cy="300" r="80" fill="#fef3c7" stroke="#334155" stroke-width="2"/>
+<text x="750" y="296" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">C</text>
+<text x="750" y="324" font-size="16" text-anchor="middle" fill="#0f172a">consonante</text>
+<path d="M215 232 C190 130 310 130 285 232" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#f)"/>
+<text x="250" y="140" font-size="18" text-anchor="middle" fill="#0f172a">1/5</text>
+<path d="M715 232 C690 130 810 130 785 232" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#f)"/>
+<text x="750" y="140" font-size="18" text-anchor="middle" fill="#0f172a">2/5</text>
+<path d="M322 262 Q500 170 678 262" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#f)"/>
+<text x="500" y="205" font-size="18" text-anchor="middle" fill="#0f172a">4/5</text>
+<path d="M678 340 Q500 430 322 340" fill="none" stroke="#dc2626" stroke-width="2.5" marker-end="url(#f)"/>
+<text x="500" y="425" font-size="18" text-anchor="middle" fill="#0f172a">3/5</text>
+<text x="500" y="490" font-size="18" text-anchor="middle" fill="#0f172a">A la larga: 3/7 de vocales y 4/7 de consonantes (distribución estacionaria)</text>
+<text x="500" y="525" font-size="16" text-anchor="middle" fill="#475569">Cada flecha lleva la probabilidad de pasar de un estado al siguiente; las que salen de un estado suman 1.</text>
+</svg>

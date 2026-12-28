@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Varianza de la frecuencia: cadena frente a ensayos independientes</title>
+<desc>Barras con n veces la varianza de la frecuencia de vocales en 400 pasos: 0,2449 si los ensayos fueran independientes con la misma frecuencia, 0,105 según la fórmula para la cadena y 0,1037 en la simulación con 1500 repeticiones. La dependencia negativa reduce la variabilidad.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La dependencia cambia la variabilidad</text>
+<text x="500" y="70" font-size="16" text-anchor="middle" fill="#475569">n × varianza de la frecuencia de vocales, con n = 400</text>
+<line x1="150" y1="440" x2="900" y2="440" stroke="#334155" stroke-width="2"/>
+<rect x="190" y="195" width="140" height="245" fill="#94a3b8" stroke="#334155"/>
+<text x="260" y="185" font-size="18" text-anchor="middle" fill="#0f172a">0,2449</text>
+<text x="260" y="468" font-size="16" text-anchor="middle" fill="#0f172a">independientes</text>
+<rect x="430" y="335" width="140" height="105" fill="#38bdf8" stroke="#334155"/>
+<text x="500" y="325" font-size="18" text-anchor="middle" fill="#0f172a">0,1050</text>
+<text x="500" y="468" font-size="16" text-anchor="middle" fill="#0f172a">cadena (fórmula)</text>
+<rect x="670" y="336.3" width="140" height="103.7" fill="#22c55e" stroke="#334155"/>
+<text x="740" y="326" font-size="18" text-anchor="middle" fill="#0f172a">0,1037</text>
+<text x="740" y="468" font-size="16" text-anchor="middle" fill="#0f172a">cadena (simulación)</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#475569">Con λ negativo, vocal y consonante alternan y la frecuencia fluctúa menos que con ensayos independientes.</text>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cuadrícula de valores V(a,b) por recurrencia</title>
+<desc>Tabla con filas a de 0 a 2 (victorias que le faltan a Ana) y columnas b de 0 a 3 (las que le faltan a Berta). Fila a igual a 0: valor 1. Columna b igual a 0: valor 0. Interior: V(1,1)=1/2, V(1,2)=3/4, V(1,3)=7/8, V(2,1)=1/4, V(2,2)=1/2 y V(2,3)=11/16, cada uno promedio de la celda de arriba y la de la izquierda.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">V(a,b) = promedio de la celda de arriba y la de la izquierda</text>
+<text x="130" y="145" font-size="18" text-anchor="middle" fill="#475569">le falta</text>
+<text x="130" y="168" font-size="18" text-anchor="middle" fill="#475569">a Ana: a</text>
+<text x="590" y="85" font-size="18" text-anchor="middle" fill="#475569">le faltan a Berta: b</text>
+<text x="310" y="125" font-size="20" text-anchor="middle" fill="#0f172a">b = 0</text>
+<text x="470" y="125" font-size="20" text-anchor="middle" fill="#0f172a">b = 1</text>
+<text x="630" y="125" font-size="20" text-anchor="middle" fill="#0f172a">b = 2</text>
+<text x="790" y="125" font-size="20" text-anchor="middle" fill="#0f172a">b = 3</text>
+<text x="215" y="205" font-size="20" text-anchor="end" fill="#0f172a">a = 0</text>
+<text x="215" y="315" font-size="20" text-anchor="end" fill="#0f172a">a = 1</text>
+<text x="215" y="425" font-size="20" text-anchor="end" fill="#0f172a">a = 2</text>
+<rect x="230" y="150" width="160" height="90" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<rect x="390" y="150" width="160" height="90" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<rect x="550" y="150" width="160" height="90" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<rect x="710" y="150" width="160" height="90" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<rect x="230" y="260" width="160" height="90" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<rect x="390" y="260" width="160" height="90" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+<rect x="550" y="260" width="160" height="90" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+<rect x="710" y="260" width="160" height="90" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+<rect x="230" y="370" width="160" height="90" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<rect x="390" y="370" width="160" height="90" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+<rect x="550" y="370" width="160" height="90" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+<rect x="710" y="370" width="160" height="90" fill="#fef3c7" stroke="#334155" stroke-width="3"/>
+<text x="310" y="205" font-size="22" text-anchor="middle" fill="#475569">sin uso</text>
+<text x="470" y="205" font-size="30" text-anchor="middle" fill="#0f172a">1</text>
+<text x="630" y="205" font-size="30" text-anchor="middle" fill="#0f172a">1</text>
+<text x="790" y="205" font-size="30" text-anchor="middle" fill="#0f172a">1</text>
+<text x="310" y="315" font-size="30" text-anchor="middle" fill="#0f172a">0</text>
+<text x="470" y="315" font-size="30" text-anchor="middle" fill="#0f172a">1/2</text>
+<text x="630" y="315" font-size="30" text-anchor="middle" fill="#0f172a">3/4</text>
+<text x="790" y="315" font-size="30" text-anchor="middle" fill="#0f172a">7/8</text>
+<text x="310" y="425" font-size="30" text-anchor="middle" fill="#0f172a">0</text>
+<text x="470" y="425" font-size="30" text-anchor="middle" fill="#0f172a">1/4</text>
+<text x="630" y="425" font-size="30" text-anchor="middle" fill="#0f172a">1/2</text>
+<text x="790" y="425" font-size="30" text-anchor="middle" fill="#0f172a">11/16</text>
+<text x="500" y="500" font-size="18" text-anchor="middle" fill="#0f172a">Verde: Ana ya ganó (a = 0). Rojo: Ana ya perdió (b = 0). Amarillo: el caso de estudio.</text>
+<text x="500" y="528" font-size="18" text-anchor="middle" fill="#475569">Ejemplo: V(2,3) = (V(1,3) + V(2,2)) / 2 = (7/8 + 1/2) / 2 = 11/16</text>
+</svg>

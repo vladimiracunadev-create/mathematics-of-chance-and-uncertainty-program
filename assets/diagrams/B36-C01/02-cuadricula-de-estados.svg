@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cuadrícula de estados del problema de los puntos</title>
+<desc>Tabla de las fracciones del bote que corresponden a A según cuántas victorias le faltan a A (filas, de 0 a 4) y a B (columnas, de 0 a 4). Cada casilla interior es el promedio de la casilla de arriba y la de la izquierda. La casilla de A necesita 2 y B necesita 3 vale 11/16 y se resalta.</desc>
+<style>
+.c{fill:#ffffff;stroke:#334155;stroke-width:2}
+.u{fill:#dcfce7;stroke:#334155;stroke-width:2}
+.z{fill:#fee2e2;stroke:#334155;stroke-width:2}
+.h{fill:#fde68a;stroke:#b45309;stroke-width:4}
+.t{font-size:22px;text-anchor:middle;fill:#0f172a}
+.s{font-size:16px;fill:#334155}
+</style>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cada estado vale el promedio de sus dos futuros</text>
+<text x="595" y="82" font-size="18" text-anchor="middle" fill="#0f172a">Victorias que le faltan a B</text>
+<text x="40" y="270" font-size="18" fill="#0f172a">Faltan a A</text>
+<text x="335" y="112" class="t">0</text><text x="465" y="112" class="t">1</text><text x="595" y="112" class="t">2</text><text x="725" y="112" class="t">3</text><text x="855" y="112" class="t">4</text>
+<text x="225" y="175" class="t">0</text><text x="225" y="245" class="t">1</text><text x="225" y="315" class="t">2</text><text x="225" y="385" class="t">3</text><text x="225" y="455" class="t">4</text>
+<rect x="270" y="130" width="130" height="70" class="c"/><text x="335" y="175" class="t">–</text>
+<rect x="400" y="130" width="130" height="70" class="u"/><text x="465" y="175" class="t">1</text>
+<rect x="530" y="130" width="130" height="70" class="u"/><text x="595" y="175" class="t">1</text>
+<rect x="660" y="130" width="130" height="70" class="u"/><text x="725" y="175" class="t">1</text>
+<rect x="790" y="130" width="130" height="70" class="u"/><text x="855" y="175" class="t">1</text>
+<rect x="270" y="200" width="130" height="70" class="z"/><text x="335" y="245" class="t">0</text>
+<rect x="400" y="200" width="130" height="70" class="c"/><text x="465" y="245" class="t">1/2</text>
+<rect x="530" y="200" width="130" height="70" class="c"/><text x="595" y="245" class="t">3/4</text>
+<rect x="660" y="200" width="130" height="70" class="c"/><text x="725" y="245" class="t">7/8</text>
+<rect x="790" y="200" width="130" height="70" class="c"/><text x="855" y="245" class="t">15/16</text>
+<rect x="270" y="270" width="130" height="70" class="z"/><text x="335" y="315" class="t">0</text>
+<rect x="400" y="270" width="130" height="70" class="c"/><text x="465" y="315" class="t">1/4</text>
+<rect x="530" y="270" width="130" height="70" class="c"/><text x="595" y="315" class="t">1/2</text>
+<rect x="660" y="270" width="130" height="70" class="h"/><text x="725" y="315" class="t" font-weight="bold">11/16</text>
+<rect x="790" y="270" width="130" height="70" class="c"/><text x="855" y="315" class="t">13/16</text>
+<rect x="270" y="340" width="130" height="70" class="z"/><text x="335" y="385" class="t">0</text>
+<rect x="400" y="340" width="130" height="70" class="c"/><text x="465" y="385" class="t">1/8</text>
+<rect x="530" y="340" width="130" height="70" class="c"/><text x="595" y="385" class="t">5/16</text>
+<rect x="660" y="340" width="130" height="70" class="c"/><text x="725" y="385" class="t">1/2</text>
+<rect x="790" y="340" width="130" height="70" class="c"/><text x="855" y="385" class="t">21/32</text>
+<rect x="270" y="410" width="130" height="70" class="z"/><text x="335" y="455" class="t">0</text>
+<rect x="400" y="410" width="130" height="70" class="c"/><text x="465" y="455" class="t">1/16</text>
+<rect x="530" y="410" width="130" height="70" class="c"/><text x="595" y="455" class="t">3/16</text>
+<rect x="660" y="410" width="130" height="70" class="c"/><text x="725" y="455" class="t">11/32</text>
+<rect x="790" y="410" width="130" height="70" class="c"/><text x="855" y="455" class="t">1/2</text>
+<text x="40" y="300" class="s">(fracción del</text>
+<text x="40" y="322" class="s">bote para A)</text>
+<text x="270" y="512" class="s">Borde verde: A ya ganó (vale 1). Borde rojo: B ya ganó (vale 0).</text>
+<text x="270" y="538" class="s">Casilla resaltada: (7/8 + 1/2) / 2 = 11/16 (casillas de arriba y de la izquierda).</text>
+</svg>

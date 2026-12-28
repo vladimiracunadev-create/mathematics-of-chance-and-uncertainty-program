@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Probabilidad de que p supere un medio: efecto de los datos y del a priori</title>
+<desc>Panel izquierdo: con a priori uniforme y frecuencia 0,52, la probabilidad a posteriori de que p sea mayor que un medio es 0,6546 con 100 ensayos, 0,8142 con 500 y 0,8969 con 1000. Panel derecho: con 52 éxitos en 100 ensayos, un a priori uniforme da 0,6546, uno concentrado Beta(5,5) da 0,6491 y uno más concentrado Beta(20,20) da 0,6327.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Datos y creencia previa</text>
+<text x="250" y="78" font-size="18" text-anchor="middle" fill="#0f172a">Más datos, misma frecuencia 0,52</text>
+<text x="750" y="78" font-size="18" text-anchor="middle" fill="#0f172a">Mismos datos, distinto a priori</text>
+<line x1="60" y1="420" x2="460" y2="420" stroke="#334155" stroke-width="2"/>
+<line x1="540" y1="420" x2="940" y2="420" stroke="#334155" stroke-width="2"/>
+<rect x="90" y="223.6" width="80" height="196.4" fill="#38bdf8" stroke="#334155"/>
+<text x="130" y="213" font-size="16" text-anchor="middle" fill="#0f172a">0,6546</text>
+<text x="130" y="445" font-size="16" text-anchor="middle" fill="#0f172a">n = 100</text>
+<rect x="210" y="175.7" width="80" height="244.3" fill="#38bdf8" stroke="#334155"/>
+<text x="250" y="165" font-size="16" text-anchor="middle" fill="#0f172a">0,8142</text>
+<text x="250" y="445" font-size="16" text-anchor="middle" fill="#0f172a">n = 500</text>
+<rect x="330" y="150.9" width="80" height="269.1" fill="#22c55e" stroke="#334155"/>
+<text x="370" y="140" font-size="16" text-anchor="middle" fill="#0f172a">0,8969</text>
+<text x="370" y="445" font-size="16" text-anchor="middle" fill="#0f172a">n = 1000</text>
+<rect x="570" y="223.6" width="80" height="196.4" fill="#fbbf24" stroke="#334155"/>
+<text x="610" y="213" font-size="16" text-anchor="middle" fill="#0f172a">0,6546</text>
+<text x="610" y="445" font-size="16" text-anchor="middle" fill="#0f172a">Beta(1,1)</text>
+<rect x="690" y="225.3" width="80" height="194.7" fill="#fbbf24" stroke="#334155"/>
+<text x="730" y="215" font-size="16" text-anchor="middle" fill="#0f172a">0,6491</text>
+<text x="730" y="445" font-size="16" text-anchor="middle" fill="#0f172a">Beta(5,5)</text>
+<rect x="810" y="230.2" width="80" height="189.8" fill="#fbbf24" stroke="#334155"/>
+<text x="850" y="220" font-size="16" text-anchor="middle" fill="#0f172a">0,6327</text>
+<text x="850" y="445" font-size="16" text-anchor="middle" fill="#0f172a">Beta(20,20)</text>
+<text x="500" y="510" font-size="16" text-anchor="middle" fill="#475569">Altura: probabilidad de que p supere 1/2. Los datos mueven mucho; el a priori, poco, si hay datos.</text>
+</svg>

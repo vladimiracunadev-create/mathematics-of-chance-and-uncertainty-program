@@ -3,9 +3,9 @@
 
 # 📘 Bloque 39 — Investigadores de deportes e hípica
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 883 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 905 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-883-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-905-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -122,29 +122,29 @@ Léela de arriba abajo. En la franja superior hay un eje de tiempo con tres tram
 <!-- clases:inicio -->
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
-| [B39-C01 — Benter](B39-C01.md) | 📝 ficha (por desarrollar) | B25, B36 |
-| [B39-C02 — Woods](B39-C02.md) | 📝 ficha (por desarrollar) | B25, B36 |
-| [B39-C03 — Bolton](B39-C03.md) | 📝 ficha (por desarrollar) | B25, B36 |
-| [B39-C04 — Chapman](B39-C04.md) | 📝 ficha (por desarrollar) | B25, B36 |
-| [B39-C05 — Dixon](B39-C05.md) | 📝 ficha (por desarrollar) | B25, B36 |
+| [B39-C01 — Benter](B39-C01.md) | ✅ desarrollada | B25, B36 |
+| [B39-C02 — Woods](B39-C02.md) | ✅ desarrollada | B25, B36 |
+| [B39-C03 — Bolton](B39-C03.md) | ✅ desarrollada | B25, B36 |
+| [B39-C04 — Chapman](B39-C04.md) | ✅ desarrollada | B25, B36 |
+| [B39-C05 — Dixon](B39-C05.md) | ✅ desarrollada | B25, B36 |
 | [B39-C06 — Coles](B39-C06.md) | 📝 ficha (por desarrollar) | B25, B36 |
-| [B39-C07 — Elo](B39-C07.md) | 📝 ficha (por desarrollar) | B25, B36 |
-| [B39-C08 — Glickman](B39-C08.md) | 📝 ficha (por desarrollar) | B25, B36 |
-| [B39-C09 — Ziemba](B39-C09.md) | 📝 ficha (por desarrollar) | B25, B36 |
-| [B39-C10 — Mercados eficientes](B39-C10.md) | 📝 ficha (por desarrollar) | B25, B36 |
+| [B39-C07 — Elo](B39-C07.md) | ✅ desarrollada | B25, B36 |
+| [B39-C08 — Glickman](B39-C08.md) | ✅ desarrollada | B25, B36 |
+| [B39-C09 — Ziemba](B39-C09.md) | ✅ desarrollada | B25, B36 |
+| [B39-C10 — Mercados eficientes](B39-C10.md) | ✅ desarrollada | B25, B36 |
 | [B39-C11 — Benter y su publicación original](B39-C11.md) | 📝 ficha (por desarrollar) | B25, B36 |
 | [B39-C12 — Bolton y Chapman: comparación de modelos](B39-C12.md) | 📝 ficha (por desarrollar) | B25, B36 |
-| [B39-C13 — Woods y límites de evidencia pública](B39-C13.md) | 📝 ficha (por desarrollar) | B25, B36 |
-| [B39-C14 — Modelos de rango y orden](B39-C14.md) | 📝 ficha (por desarrollar) | B25, B36 |
-| [B39-C15 — Dixon-Coles y corrección de resultados bajos](B39-C15.md) | 📝 ficha (por desarrollar) | B25, B36 |
-| [B39-C16 — Elo como sistema de rating](B39-C16.md) | 📝 ficha (por desarrollar) | B25, B36 |
+| [B39-C13 — Woods y límites de evidencia pública](B39-C13.md) | ✅ desarrollada | B25, B36 |
+| [B39-C14 — Modelos de rango y orden](B39-C14.md) | ✅ desarrollada | B25, B36 |
+| [B39-C15 — Dixon-Coles y corrección de resultados bajos](B39-C15.md) | ✅ desarrollada | B25, B36 |
+| [B39-C16 — Elo como sistema de rating](B39-C16.md) | ✅ desarrollada | B25, B36 |
 | [B39-C17 — Glicko y estimación de incertidumbre](B39-C17.md) | 📝 ficha (por desarrollar) | B25, B36 |
 | [B39-C18 — Ziemba y finanzas de mercados](B39-C18.md) | 📝 ficha (por desarrollar) | B25, B36 |
-| [B39-C19 — Investigadores de predicción deportiva contemporánea](B39-C19.md) | 📝 ficha (por desarrollar) | B25, B36 |
-| [B39-C20 — Historia de bases de datos deportivas](B39-C20.md) | 📝 ficha (por desarrollar) | B25, B36 |
-| [B39-C21 — Estudios de eficiencia y resultados contradictorios](B39-C21.md) | 📝 ficha (por desarrollar) | B25, B36 |
-| [B39-C22 — Validación retrospectiva frente a prospectiva](B39-C22.md) | 📝 ficha (por desarrollar) | B25, B36 |
-| [B39-C23 — Transferencia a clasificación y pronósticos no comerciales](B39-C23.md) | 📝 ficha (por desarrollar) | B25, B36 |
+| [B39-C19 — Investigadores de predicción deportiva contemporánea](B39-C19.md) | ✅ desarrollada | B25, B36 |
+| [B39-C20 — Historia de bases de datos deportivas](B39-C20.md) | ✅ desarrollada | B25, B36 |
+| [B39-C21 — Estudios de eficiencia y resultados contradictorios](B39-C21.md) | ✅ desarrollada | B25, B36 |
+| [B39-C22 — Validación retrospectiva frente a prospectiva](B39-C22.md) | ✅ desarrollada | B25, B36 |
+| [B39-C23 — Transferencia a clasificación y pronósticos no comerciales](B39-C23.md) | ✅ desarrollada | B25, B36 |
 <!-- clases:fin -->
 
 ## Clase por clase

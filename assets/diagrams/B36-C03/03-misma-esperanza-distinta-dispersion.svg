@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Tres juegos con la misma esperanza y distinta dispersión</title>
+<desc>Tres filas sobre una recta de 0 a 10. Un pago seguro de 5 tiene varianza 0. Un pago de 3 o de 7, cada uno con probabilidad un medio, tiene varianza 4. Un pago de 0 o de 10, cada uno con probabilidad un medio, tiene varianza 25. En los tres casos la esperanza es 5.</desc>
+<style>
+.e{stroke:#334155;stroke-width:3}
+.k{font-size:16px;text-anchor:middle;fill:#334155}
+.s{font-size:18px;fill:#0f172a}
+</style>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La esperanza sola no distingue estos tres juegos</text>
+<line x1="100" y1="500" x2="900" y2="500" class="e"/>
+<line x1="100" y1="490" x2="100" y2="510" class="e"/><text x="100" y="532" class="k">0</text>
+<line x1="500" y1="490" x2="500" y2="510" class="e"/><text x="500" y="532" class="k">5</text>
+<line x1="900" y1="490" x2="900" y2="510" class="e"/><text x="900" y="532" class="k">10</text>
+<line x1="500" y1="80" x2="500" y2="490" stroke="#dc2626" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="100" y="95" class="s" font-weight="bold">Juego 1: pago seguro de 5</text>
+<rect x="480" y="105" width="40" height="80" fill="#93c5fd" stroke="#1e40af" stroke-width="2"/>
+<text x="560" y="150" class="s">probabilidad 1; varianza 0</text>
+<text x="100" y="225" class="s" font-weight="bold">Juego 2: 3 o 7 con probabilidad 1/2 cada uno</text>
+<rect x="320" y="245" width="40" height="40" fill="#86efac" stroke="#166534" stroke-width="2"/>
+<rect x="640" y="245" width="40" height="40" fill="#86efac" stroke="#166534" stroke-width="2"/>
+<text x="560" y="330" class="s">varianza 4</text>
+<text x="100" y="365" class="s" font-weight="bold">Juego 3: 0 o 10 con probabilidad 1/2 cada uno</text>
+<rect x="80" y="385" width="40" height="40" fill="#fca5a5" stroke="#991b1b" stroke-width="2"/>
+<rect x="880" y="385" width="40" height="40" fill="#fca5a5" stroke="#991b1b" stroke-width="2"/>
+<text x="560" y="450" class="s">varianza 25</text>
+<text x="500" y="470" class="k">La línea roja marca la esperanza común: 5.</text>
+</svg>

@@ -3,9 +3,9 @@
 
 # 📘 Bloque 37 — Matemáticos de loterías
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 883 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 905 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-883-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-905-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -125,28 +125,28 @@ Fíjate en la estructura del mapa. Arriba hay tres raíces: contar, probar y sab
 | [B37-C02 — Voltaire](B37-C02.md) | ✅ desarrollada | B14, B16, B36 |
 | [B37-C03 — Mandel](B37-C03.md) | ✅ desarrollada | B14, B16, B36 |
 | [B37-C04 — Klincewicz](B37-C04.md) | ✅ desarrollada | B14, B16, B36 |
-| [B37-C05 — Selbee](B37-C05.md) | 📝 ficha (por desarrollar) | B14, B16, B36 |
-| [B37-C06 — Harvey](B37-C06.md) | 📝 ficha (por desarrollar) | B14, B16, B36 |
-| [B37-C07 — Ginther](B37-C07.md) | 📝 ficha (por desarrollar) | B14, B16, B36 |
+| [B37-C05 — Selbee](B37-C05.md) | ✅ desarrollada | B14, B16, B36 |
+| [B37-C06 — Harvey](B37-C06.md) | ✅ desarrollada | B14, B16, B36 |
+| [B37-C07 — Ginther](B37-C07.md) | ✅ desarrollada | B14, B16, B36 |
 | [B37-C08 — Srivastava](B37-C08.md) | ✅ desarrollada | B14, B16, B36 |
 | [B37-C09 — Rook TX](B37-C09.md) | ✅ desarrollada | B14, B16, B36 |
 | [B37-C10 — Métodos no confirmados](B37-C10.md) | ✅ desarrollada | B14, B16, B36 |
-| [B37-C11 — Lotería francesa de 1729 y contexto fiscal](B37-C11.md) | 📝 ficha (por desarrollar) | B14, B16, B36 |
-| [B37-C12 — Archivo de casos Mandel por jurisdicción](B37-C12.md) | 📝 ficha (por desarrollar) | B14, B16, B36 |
-| [B37-C13 — Irlanda 1992 y causalidad del cambio de formato](B37-C13.md) | 📝 ficha (por desarrollar) | B14, B16, B36 |
+| [B37-C11 — Lotería francesa de 1729 y contexto fiscal](B37-C11.md) | ✅ desarrollada | B14, B16, B36 |
+| [B37-C12 — Archivo de casos Mandel por jurisdicción](B37-C12.md) | ✅ desarrollada | B14, B16, B36 |
+| [B37-C13 — Irlanda 1992 y causalidad del cambio de formato](B37-C13.md) | ✅ desarrollada | B14, B16, B36 |
 | [B37-C14 — Cash WinFall e informe del inspector general](B37-C14.md) | ✅ desarrollada | B14, B16, B36 |
 | [B37-C15 — Diferencia entre premios y ganancias netas en los Selbee](B37-C15.md) | ✅ desarrollada | B14, B16, B36 |
 | [B37-C16 — MIT y metodología documentada](B37-C16.md) | ✅ desarrollada | B14, B16, B36 |
 | [B37-C17 — Joan Ginther y ausencia de prueba del método](B37-C17.md) | ✅ desarrollada | B14, B16, B36 |
-| [B37-C18 — Mohan Srivastava y divulgación responsable](B37-C18.md) | 📝 ficha (por desarrollar) | B14, B16, B36 |
-| [B37-C19 — Texas 2023 y documentación oficial](B37-C19.md) | 📝 ficha (por desarrollar) | B14, B16, B36 |
-| [B37-C20 — Casos de grupos sin rentabilidad](B37-C20.md) | 📝 ficha (por desarrollar) | B14, B16, B36 |
+| [B37-C18 — Mohan Srivastava y divulgación responsable](B37-C18.md) | ✅ desarrollada | B14, B16, B36 |
+| [B37-C19 — Texas 2023 y documentación oficial](B37-C19.md) | ✅ desarrollada | B14, B16, B36 |
+| [B37-C20 — Casos de grupos sin rentabilidad](B37-C20.md) | ✅ desarrollada | B14, B16, B36 |
 | [B37-C21 — Auditoría de cifras monetarias históricas](B37-C21.md) | ✅ desarrollada | B14, B16, B36 |
 | [B37-C22 — Selección de ganadores y sesgo de supervivencia](B37-C22.md) | ✅ desarrollada | B14, B16, B36 |
 | [B37-C23 — Comparación de evidencia entre investigadores](B37-C23.md) | ✅ desarrollada | B14, B16, B36 |
 | [B37-C24 — Controles regulatorios posteriores](B37-C24.md) | ✅ desarrollada | B14, B16, B36 |
 | [B37-C25 — Reconstrucción matemática bajo hipótesis](B37-C25.md) | ✅ desarrollada | B14, B16, B36 |
-| [B37-C26 — Matriz de fuentes primarias por caso](B37-C26.md) | 📝 ficha (por desarrollar) | B14, B16, B36 |
+| [B37-C26 — Matriz de fuentes primarias por caso](B37-C26.md) | ✅ desarrollada | B14, B16, B36 |
 <!-- clases:fin -->
 
 ## Clase por clase

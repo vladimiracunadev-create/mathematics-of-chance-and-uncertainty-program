@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cuando la normal falla: binomial muy asimétrica</title>
+<desc>Barras con la probabilidad de k éxitos en 100 ensayos con probabilidad 0,02, para k de 0 a 7, y una curva normal con la misma media y varianza. La normal subestima el cero y el uno y sobrestima el tres y el cuatro, y su cola derecha es demasiado corta. La probabilidad exacta de 4 o menos es 0,9492 y la normal da 0,9259.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Con p pequeño la campana ya no sirve</text>
+<text x="500" y="70" font-size="16" text-anchor="middle" fill="#475569">100 ensayos, probabilidad 0,02 de éxito en cada uno</text>
+<line x1="120" y1="440" x2="900" y2="440" stroke="#334155" stroke-width="2"/>
+<rect x="150" y="294.1" width="60" height="145.9" fill="#7dd3fc" stroke="#334155"/>
+<rect x="240" y="142.2" width="60" height="297.8" fill="#7dd3fc" stroke="#334155"/>
+<rect x="330" y="139.3" width="60" height="300.7" fill="#7dd3fc" stroke="#334155"/>
+<rect x="420" y="239.5" width="60" height="200.5" fill="#7dd3fc" stroke="#334155"/>
+<rect x="510" y="340.8" width="60" height="99.2" fill="#7dd3fc" stroke="#334155"/>
+<rect x="600" y="401.2" width="60" height="38.8" fill="#7dd3fc" stroke="#334155"/>
+<rect x="690" y="427.5" width="60" height="12.5" fill="#7dd3fc" stroke="#334155"/>
+<rect x="780" y="436.6" width="60" height="3.4" fill="#7dd3fc" stroke="#334155"/>
+<polyline points="180,327 270,197.1 360,126.5 450,197.1 540,327 630,408.4 720,434.7 810,439.4" fill="none" stroke="#dc2626" stroke-width="3"/>
+<text x="180" y="468" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<text x="270" y="468" font-size="16" text-anchor="middle" fill="#0f172a">1</text>
+<text x="360" y="468" font-size="16" text-anchor="middle" fill="#0f172a">2</text>
+<text x="450" y="468" font-size="16" text-anchor="middle" fill="#0f172a">3</text>
+<text x="540" y="468" font-size="16" text-anchor="middle" fill="#0f172a">4</text>
+<text x="630" y="468" font-size="16" text-anchor="middle" fill="#0f172a">5</text>
+<text x="720" y="468" font-size="16" text-anchor="middle" fill="#0f172a">6</text>
+<text x="810" y="468" font-size="16" text-anchor="middle" fill="#0f172a">7</text>
+<text x="180" y="284" font-size="16" text-anchor="middle" fill="#0f172a">0,133</text>
+<text x="700" y="140" font-size="16" fill="#0f172a">Barras: probabilidad exacta</text>
+<text x="700" y="165" font-size="16" fill="#dc2626">Línea: aproximación normal</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#475569">P(k ≤ 4): exacta 0,9492; normal con corrección 0,9259. La asimetría pide otra aproximación.</text>
+</svg>

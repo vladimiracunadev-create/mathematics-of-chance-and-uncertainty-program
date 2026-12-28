@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Frecuencias naturales de una prueba con condición rara</title>
+<desc>Árbol de 10000 personas ficticias. 100 tienen la condición y 9900 no. De las 100, 90 dan positivo y 10 negativo. De las 9900, 891 dan positivo y 9009 negativo. Hay 981 positivos en total y solo 90 tienen la condición: 90 de 981, es decir, 10 de 109, cerca de 0,0917. Los tamaños de las cajas no están a escala.</desc>
+<style>
+.b{fill:#ffffff;stroke:#334155;stroke-width:2}
+.p{fill:#fecaca;stroke:#991b1b;stroke-width:2}
+.n{fill:#e2e8f0;stroke:#475569;stroke-width:2}
+.t{font-size:20px;text-anchor:middle;fill:#0f172a}
+.s{font-size:17px;text-anchor:middle;fill:#334155}
+</style>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Lo raro pesa: casi todos los positivos son falsos</text>
+<rect x="380" y="55" width="240" height="60" class="b"/><text x="500" y="82" class="t">10.000 personas</text><text x="500" y="106" class="s">prevalencia 1/100</text>
+<line x1="450" y1="115" x2="270" y2="170" stroke="#334155" stroke-width="2"/>
+<line x1="550" y1="115" x2="730" y2="170" stroke="#334155" stroke-width="2"/>
+<rect x="150" y="170" width="240" height="60" class="b"/><text x="270" y="197" class="t">100 con la condición</text><text x="270" y="221" class="s">sensibilidad 9/10</text>
+<rect x="610" y="170" width="240" height="60" class="b"/><text x="730" y="197" class="t">9.900 sin ella</text><text x="730" y="221" class="s">falsos positivos 9/100</text>
+<line x1="230" y1="230" x2="150" y2="290" stroke="#334155" stroke-width="2"/>
+<line x1="310" y1="230" x2="390" y2="290" stroke="#334155" stroke-width="2"/>
+<line x1="690" y1="230" x2="610" y2="290" stroke="#334155" stroke-width="2"/>
+<line x1="770" y1="230" x2="850" y2="290" stroke="#334155" stroke-width="2"/>
+<rect x="50" y="290" width="200" height="70" class="p"/><text x="150" y="320" class="t">90 positivos</text><text x="150" y="346" class="s">con la condición</text>
+<rect x="290" y="290" width="200" height="70" class="n"/><text x="390" y="320" class="t">10 negativos</text><text x="390" y="346" class="s">con la condición</text>
+<rect x="510" y="290" width="200" height="70" class="p"/><text x="610" y="320" class="t">891 positivos</text><text x="610" y="346" class="s">sin la condición</text>
+<rect x="750" y="290" width="200" height="70" class="n"/><text x="850" y="320" class="t">9.009 negativos</text><text x="850" y="346" class="s">sin la condición</text>
+<rect x="130" y="400" width="740" height="70" fill="#fef3c7" stroke="#92400e" stroke-width="2"/>
+<text x="500" y="430" class="t">Positivos: 90 + 891 = 981. Con la condición: 90.</text>
+<text x="500" y="456" class="t">P(condición | positivo) = 90 / 981 = 10 / 109, cerca de 0,0917</text>
+<text x="500" y="510" class="s">Las cajas no están a escala. Datos sintéticos de un ejercicio de modelado, no de una prueba real.</text>
+</svg>

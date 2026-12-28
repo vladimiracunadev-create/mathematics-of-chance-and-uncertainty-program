@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Principio de equivalencia actuarial</title>
+<desc>Dos cajas unidas por un signo igual. A la izquierda, lo que paga el asegurado: prima anual por renta anticipada, 6,59 por 12,563. A la derecha, lo que paga el asegurador: suma asegurada por probabilidades y descuentos, 82,77. Debajo, los ingredientes: tabla de supervivencia y factor de descuento.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="46" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Dos valores actuales esperados que se igualan</text>
+<rect x="40" y="90" width="400" height="230" rx="10" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="240" y="125" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Paga el asegurado</text>
+<text x="240" y="165" font-size="15" text-anchor="middle" fill="#0f172a">Prima anual P mientras viva,</text>
+<text x="240" y="190" font-size="15" text-anchor="middle" fill="#0f172a">hasta veinte pagos</text>
+<text x="240" y="235" font-size="17" text-anchor="middle" fill="#0f172a">P x renta anticipada</text>
+<text x="240" y="265" font-size="17" text-anchor="middle" fill="#0f172a">6,59 x 12,563</text>
+<text x="240" y="300" font-size="15" text-anchor="middle" fill="#0f172a">al 5 %, tabla sintética</text>
+<text x="500" y="220" font-size="48" text-anchor="middle" fill="#0f172a" font-weight="bold">=</text>
+<rect x="560" y="90" width="400" height="230" rx="10" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="760" y="125" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Paga el asegurador</text>
+<text x="760" y="165" font-size="15" text-anchor="middle" fill="#0f172a">1000 al final del año de la</text>
+<text x="760" y="190" font-size="15" text-anchor="middle" fill="#0f172a">muerte, si ocurre en veinte años</text>
+<text x="760" y="235" font-size="17" text-anchor="middle" fill="#0f172a">suma de 1000 x v^(k+1) x P(muerte en k)</text>
+<text x="760" y="265" font-size="17" text-anchor="middle" fill="#0f172a">= 82,77</text>
+<text x="760" y="300" font-size="15" text-anchor="middle" fill="#0f172a">al 5 %, tabla sintética</text>
+<rect x="40" y="370" width="420" height="120" rx="10" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="250" y="405" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Ingrediente 1: tabla</text>
+<text x="250" y="435" font-size="15" text-anchor="middle" fill="#0f172a">Probabilidades de vivir o morir</text>
+<text x="250" y="460" font-size="15" text-anchor="middle" fill="#0f172a">en cada año del plazo</text>
+<rect x="540" y="370" width="420" height="120" rx="10" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="750" y="405" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Ingrediente 2: descuento</text>
+<text x="750" y="435" font-size="15" text-anchor="middle" fill="#0f172a">v = 1 / (1 + i) elevado al año</text>
+<text x="750" y="460" font-size="15" text-anchor="middle" fill="#0f172a">en que se espera cada pago</text>
+<text x="500" y="530" font-size="15" text-anchor="middle" fill="#475569">La equivalencia iguala valores esperados: no mide la dispersión</text>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Densidad posterior tras 7 éxitos en 10 ensayos con prior uniforme</title>
+<desc>Curva de la densidad beta de parámetros 8 y 4 entre p igual a 0 y 1, con su máximo en 0,7, y la recta horizontal del prior uniforme. El área sombreada a la derecha de p igual a 0,5 vale 227/256, aproximadamente 0,8867. El intervalo central del 90 por ciento va de 0,436 a 0,864.</desc>
+<style>
+.k{font-size:16px;fill:#334155}
+.s{font-size:17px;fill:#0f172a}
+</style>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Tras 7 de 10, lo creíble se concentra alrededor de 0,7</text>
+<polygon points="500,317 520,285 540,253 560,220 580,189 600,162 620,141 640,126 660,121 680,127 700,143 720,170 740,207 760,251 780,300 800,350 820,395 840,432 860,456 880,468 900,470 500,470" fill="#fde68a" stroke="none"/>
+<line x1="100" y1="470" x2="900" y2="470" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="90" x2="100" y2="470" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="351" x2="900" y2="351" stroke="#64748b" stroke-width="3" stroke-dasharray="8 6"/>
+<polyline fill="none" stroke="#2563eb" stroke-width="4" points="100,470 120,470 140,470 160,470 180,470 200,470 220,470 240,470 260,469 280,468 300,466 320,463 340,458 360,452 380,442 400,430 420,415 440,395 460,373 480,346 500,317 520,285 540,253 560,220 580,189 600,162 620,141 640,126 660,121 680,127 700,143 720,170 740,207 760,251 780,300 800,350 820,395 840,432 860,456 880,468 900,470"/>
+<line x1="500" y1="90" x2="500" y2="470" stroke="#dc2626" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="100" y="496" class="k" text-anchor="middle">0</text>
+<text x="300" y="496" class="k" text-anchor="middle">0,25</text>
+<text x="500" y="496" class="k" text-anchor="middle">0,5</text>
+<text x="700" y="496" class="k" text-anchor="middle">0,75</text>
+<text x="900" y="496" class="k" text-anchor="middle">1</text>
+<text x="500" y="522" class="s" text-anchor="middle">Probabilidad desconocida p</text>
+<text x="120" y="340" class="s" fill="#64748b" style="fill:#475569">Prior uniforme (densidad 1)</text>
+<text x="540" y="100" class="s" style="fill:#1e40af">Posterior beta(8, 4): máximo en 0,7</text>
+<text x="530" y="420" class="s">Área sombreada, p &gt; 0,5:</text>
+<text x="530" y="444" class="s">227/256, cerca de 0,8867</text>
+<text x="120" y="130" class="s">Intervalo central del 90 %:</text>
+<text x="120" y="154" class="s">de 0,436 a 0,864</text>
+<text x="120" y="188" class="s">Media posterior: 2/3</text>
+</svg>
