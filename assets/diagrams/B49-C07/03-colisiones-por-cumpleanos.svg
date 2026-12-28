@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Mensajes necesarios hasta la primera colisión según los bits de la huella</title>
+<desc>Escala logarítmica. Con 16 bits la primera colisión apareció tras 246 mensajes y la referencia teórica es 321. Con 24 bits, tras 5859 y la referencia es 5134. Con 32 bits, tras 17257 y la referencia es 82137. Cada bit de huella multiplica el trabajo por la raíz de dos.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Colisiones: la raíz del tamaño, no el tamaño</text>
+<line x1="300" y1="80" x2="300" y2="400" stroke="#334155" stroke-width="2"/>
+<text x="290" y="130" font-size="18" text-anchor="end" fill="#0f172a">16 bits</text>
+<rect x="300" y="100" width="311" height="26" fill="#fb923c" stroke="#334155"/>
+<text x="625" y="120" font-size="16" fill="#0f172a">246 observados</text>
+<rect x="300" y="130" width="326" height="26" fill="#cbd5e1" stroke="#334155"/>
+<text x="640" y="150" font-size="16" fill="#0f172a">321 referencia</text>
+<text x="290" y="250" font-size="18" text-anchor="end" fill="#0f172a">24 bits</text>
+<rect x="300" y="220" width="490" height="26" fill="#fb923c" stroke="#334155"/>
+<text x="805" y="240" font-size="16" fill="#0f172a">5.859 observados</text>
+<rect x="300" y="250" width="482" height="26" fill="#cbd5e1" stroke="#334155"/>
+<text x="797" y="270" font-size="16" fill="#0f172a">5.134 referencia</text>
+<text x="290" y="370" font-size="18" text-anchor="end" fill="#0f172a">32 bits</text>
+<rect x="300" y="340" width="551" height="26" fill="#fb923c" stroke="#334155"/>
+<text x="860" y="360" font-size="16" fill="#0f172a">17.257 obs.</text>
+<rect x="300" y="370" width="639" height="26" fill="#cbd5e1" stroke="#334155"/>
+<text x="900" y="390" font-size="16" text-anchor="end" fill="#0f172a">82.137 referencia</text>
+<text x="500" y="445" font-size="16" text-anchor="middle" fill="#0f172a">Longitud de barra proporcional al logaritmo decimal del número de mensajes.</text>
+<text x="500" y="480" font-size="16" text-anchor="middle" fill="#475569">Cada ejecución es una sola muestra: la de 32 bits cayó antes de la referencia por azar.</text>
+</svg>

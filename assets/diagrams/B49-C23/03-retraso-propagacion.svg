@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Retraso de propagación y probabilidad de una sesión no deseada</title>
+<desc>Tres barras con la probabilidad de que una cuenta con 0,2 sesiones por hora abra al menos una sesión antes de que el bloqueo llegue: 0,33 por ciento con un minuto de retraso, 18,13 por ciento con una hora y 99,18 por ciento con veinticuatro horas.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un bloqueo que tarda un día llega tarde</text>
+<text x="500" y="70" font-size="16" text-anchor="middle" fill="#334155">Probabilidad de abrir al menos una sesión durante el retraso, con 0,2 sesiones por hora</text>
+<line x1="250" y1="110" x2="250" y2="440" stroke="#334155" stroke-width="2"/>
+<text x="235" y="168" font-size="19" text-anchor="end" fill="#0f172a" font-weight="bold">1 minuto</text>
+<rect x="250" y="120" width="3.0" height="70" fill="#16a34a"/>
+<text x="263.0" y="164" font-size="20" fill="#0f172a" font-weight="bold">0,3 %</text>
+<text x="235" y="273" font-size="19" text-anchor="end" fill="#0f172a" font-weight="bold">1 hora</text>
+<rect x="250" y="225" width="117.8" height="70" fill="#f59e0b"/>
+<text x="377.8" y="269" font-size="20" fill="#0f172a" font-weight="bold">18,1 %</text>
+<text x="235" y="378" font-size="19" text-anchor="end" fill="#0f172a" font-weight="bold">24 horas</text>
+<rect x="250" y="330" width="644.7" height="70" fill="#dc2626"/>
+<text x="700.0" y="374" font-size="20" fill="#ffffff" font-weight="bold">99,2 %</text>
+<text x="500" y="500" font-size="17" text-anchor="middle" fill="#0f172a">P = 1 − exp(−0,2 × horas): crece rápido y satura cerca de 1.</text>
+<text x="500" y="530" font-size="15" text-anchor="middle" fill="#334155">Por eso la propagación se mide en minutos y se comprueba con pruebas periódicas.</text></svg>

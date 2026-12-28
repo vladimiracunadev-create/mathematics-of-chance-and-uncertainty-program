@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cadena de cuatro eventos ficticios enlazados por huellas</title>
+<desc>Cuatro cajas en fila, una por evento: sesión abierta, depósito ficticio, giro y sesión cerrada. Cada caja muestra los primeros dieciséis caracteres de su huella SHA-256, que se calcula con la huella de la caja anterior y el contenido del evento. La última huella, 69270a5d833e06a2, se guarda aparte como ancla.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cada huella depende de todo lo anterior</text>
+<rect x="20" y="100" width="215" height="200" rx="8" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="127" y="130" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Evento 1</text>
+<text x="127" y="160" font-size="16" text-anchor="middle" fill="#0f172a">sesión abierta</text>
+<text x="127" y="210" font-size="14" text-anchor="middle" fill="#475569">huella</text>
+<text x="127" y="234" font-size="14" text-anchor="middle" fill="#0f172a">c591fba0fd6c1ba6</text>
+<text x="127" y="276" font-size="14" text-anchor="middle" fill="#475569">previa: ceros</text>
+<rect x="265" y="100" width="215" height="200" rx="8" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="372" y="130" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Evento 2</text>
+<text x="372" y="160" font-size="16" text-anchor="middle" fill="#0f172a">depósito ficticio 50</text>
+<text x="372" y="210" font-size="14" text-anchor="middle" fill="#475569">huella</text>
+<text x="372" y="234" font-size="14" text-anchor="middle" fill="#0f172a">cc3548ef8aaf659b</text>
+<text x="372" y="276" font-size="14" text-anchor="middle" fill="#475569">previa: evento 1</text>
+<rect x="510" y="100" width="215" height="200" rx="8" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="617" y="130" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Evento 3</text>
+<text x="617" y="160" font-size="16" text-anchor="middle" fill="#0f172a">giro, versión 1.2</text>
+<text x="617" y="210" font-size="14" text-anchor="middle" fill="#475569">huella</text>
+<text x="617" y="234" font-size="14" text-anchor="middle" fill="#0f172a">cc4213b7442a30df</text>
+<text x="617" y="276" font-size="14" text-anchor="middle" fill="#475569">previa: evento 2</text>
+<rect x="755" y="100" width="225" height="200" rx="8" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="867" y="130" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Evento 4</text>
+<text x="867" y="160" font-size="16" text-anchor="middle" fill="#0f172a">sesión cerrada</text>
+<text x="867" y="210" font-size="14" text-anchor="middle" fill="#475569">huella</text>
+<text x="867" y="234" font-size="14" text-anchor="middle" fill="#0f172a">69270a5d833e06a2</text>
+<text x="867" y="276" font-size="14" text-anchor="middle" fill="#475569">previa: evento 3</text>
+<line x1="235" y1="200" x2="265" y2="200" stroke="#334155" stroke-width="3"/>
+<polygon points="265,200 255,194 255,206" fill="#334155"/>
+<line x1="480" y1="200" x2="510" y2="200" stroke="#334155" stroke-width="3"/>
+<polygon points="510,200 500,194 500,206" fill="#334155"/>
+<line x1="725" y1="200" x2="755" y2="200" stroke="#334155" stroke-width="3"/>
+<polygon points="755,200 745,194 745,206" fill="#334155"/>
+<line x1="867" y1="300" x2="867" y2="380" stroke="#dc2626" stroke-width="3" stroke-dasharray="8 6"/>
+<rect x="680" y="380" width="300" height="80" rx="8" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="830" y="412" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Ancla guardada aparte</text>
+<text x="830" y="440" font-size="16" text-anchor="middle" fill="#0f172a">69270a5d833e06a2</text>
+<text x="330" y="420" font-size="16" text-anchor="middle" fill="#0f172a">Si cambia el evento 2,</text>
+<text x="330" y="446" font-size="16" text-anchor="middle" fill="#0f172a">cambian las huellas 2, 3 y 4.</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#475569">Los primeros 16 de 64 caracteres de cada huella SHA-256, calculados en el laboratorio.</text>
+</svg>

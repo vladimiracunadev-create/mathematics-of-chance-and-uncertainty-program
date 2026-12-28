@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Retraso de detección de un error de pago con vigilancia acumulada</title>
+<desc>Veinte barras ordenadas con las rondas que tardó la vigilancia acumulada en dar la alarma tras un error de configuración que sube el retorno de 0,93 a 0,97. El retraso medio es 19.325 rondas, la mediana 16.940 y el máximo 65.587. Una línea marca las 36.451 rondas que necesita un contraste de muestra fija.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">¿Cuántas rondas pasan hasta que salta la alarma?</text>
+<text x="500" y="68" font-size="16" text-anchor="middle" fill="#334155">20 repeticiones simuladas, ordenadas de menor a mayor retraso</text>
+<line x1="70" y1="440" x2="960" y2="440" stroke="#334155" stroke-width="2"/>
+<rect x="80" y="417.4" width="34" height="22.6" fill="#0369a1"/>
+<rect x="124" y="409.3" width="34" height="30.7" fill="#0369a1"/>
+<rect x="168" y="405.4" width="34" height="34.6" fill="#0369a1"/>
+<rect x="212" y="398.0" width="34" height="42.0" fill="#0369a1"/>
+<rect x="256" y="396.9" width="34" height="43.1" fill="#0369a1"/>
+<rect x="300" y="388.2" width="34" height="51.8" fill="#0369a1"/>
+<rect x="344" y="382.4" width="34" height="57.6" fill="#0369a1"/>
+<rect x="388" y="380.4" width="34" height="59.6" fill="#0369a1"/>
+<rect x="432" y="368.0" width="34" height="72.0" fill="#0369a1"/>
+<rect x="476" y="367.7" width="34" height="72.3" fill="#0369a1"/>
+<rect x="520" y="367.1" width="34" height="72.9" fill="#0369a1"/>
+<rect x="564" y="362.3" width="34" height="77.7" fill="#0369a1"/>
+<rect x="608" y="359.0" width="34" height="81.0" fill="#0369a1"/>
+<rect x="652" y="345.7" width="34" height="94.3" fill="#0369a1"/>
+<rect x="696" y="342.8" width="34" height="97.2" fill="#0369a1"/>
+<rect x="740" y="335.5" width="34" height="104.5" fill="#0369a1"/>
+<rect x="784" y="325.9" width="34" height="114.1" fill="#0369a1"/>
+<rect x="828" y="321.2" width="34" height="118.8" fill="#0369a1"/>
+<rect x="872" y="311.3" width="34" height="128.7" fill="#0369a1"/>
+<rect x="916" y="158.9" width="34" height="281.1" fill="#dc2626"/>
+<line x1="70" y1="283.8" x2="960" y2="283.8" stroke="#b45309" stroke-width="3" stroke-dasharray="10 6"/>
+<text x="75" y="275.8" font-size="16" fill="#92400e" font-weight="bold">Muestra fija: 36.451 rondas</text>
+<text x="75" y="110" font-size="16" fill="#dc2626">Barra roja: 65.587 rondas (un caso lento)</text>
+<line x1="70" y1="357.2" x2="960" y2="357.2" stroke="#16a34a" stroke-width="3"/>
+<text x="75" y="349.2" font-size="16" fill="#14532d" font-weight="bold">Media 19.325 · mediana 16.940</text>
+<text x="500" y="480" font-size="17" text-anchor="middle" fill="#0f172a">Eje vertical: rondas desde el inicio del error hasta la alarma (cero abajo)</text>
+<text x="500" y="520" font-size="15" text-anchor="middle" fill="#334155">El precio de detectar antes es aceptar alguna falsa alarma: 1 en 20 recorridos sin error.</text>
+</svg>

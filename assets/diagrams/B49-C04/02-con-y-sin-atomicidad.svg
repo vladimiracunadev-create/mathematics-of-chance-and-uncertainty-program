@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Saldos antes y después de una caída a medias, con y sin transacción</title>
+<desc>Tres paneles. Saldo inicial: ana 100 y casa 500, total 600. Sin atomicidad tras la caída: ana 70 y casa 500, total 570, treinta unidades desaparecen. Con atomicidad tras la caída: ana 100 y casa 500, total 600. Una transferencia sin fallo termina en ana 70 y casa 530, total 600.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Una caída entre dos pasos: quién conserva el total</text>
+<rect x="30" y="80" width="300" height="330" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="180" y="112" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Inicio</text>
+<text x="180" y="140" font-size="16" text-anchor="middle" fill="#475569">total 600</text>
+<rect x="60" y="318" width="100" height="42" fill="#93c5fd" stroke="#334155"/>
+<text x="110" y="346" font-size="18" text-anchor="middle" fill="#0f172a">100</text>
+<text x="110" y="385" font-size="16" text-anchor="middle" fill="#0f172a">ana</text>
+<rect x="200" y="150" width="100" height="210" fill="#93c5fd" stroke="#334155"/>
+<text x="250" y="260" font-size="18" text-anchor="middle" fill="#0f172a">500</text>
+<text x="250" y="385" font-size="16" text-anchor="middle" fill="#0f172a">casa</text>
+<rect x="350" y="80" width="300" height="330" rx="10" fill="#fee2e2" stroke="#334155" stroke-width="2"/>
+<text x="500" y="112" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Sin atomicidad</text>
+<text x="500" y="140" font-size="16" text-anchor="middle" fill="#b91c1c" font-weight="bold">total 570: faltan 30</text>
+<rect x="380" y="331" width="100" height="29" fill="#fca5a5" stroke="#334155"/>
+<text x="430" y="352" font-size="16" text-anchor="middle" fill="#0f172a">70</text>
+<text x="430" y="385" font-size="16" text-anchor="middle" fill="#0f172a">ana</text>
+<rect x="520" y="150" width="100" height="210" fill="#fca5a5" stroke="#334155"/>
+<text x="570" y="260" font-size="18" text-anchor="middle" fill="#0f172a">500</text>
+<text x="570" y="385" font-size="16" text-anchor="middle" fill="#0f172a">casa</text>
+<rect x="670" y="80" width="300" height="330" rx="10" fill="#dcfce7" stroke="#334155" stroke-width="2"/>
+<text x="820" y="112" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Con atomicidad</text>
+<text x="820" y="140" font-size="16" text-anchor="middle" fill="#0f172a">total 600: se revierte</text>
+<rect x="700" y="318" width="100" height="42" fill="#86efac" stroke="#334155"/>
+<text x="750" y="346" font-size="18" text-anchor="middle" fill="#0f172a">100</text>
+<text x="750" y="385" font-size="16" text-anchor="middle" fill="#0f172a">ana</text>
+<rect x="840" y="150" width="100" height="210" fill="#86efac" stroke="#334155"/>
+<text x="890" y="260" font-size="18" text-anchor="middle" fill="#0f172a">500</text>
+<text x="890" y="385" font-size="16" text-anchor="middle" fill="#0f172a">casa</text>
+<text x="500" y="460" font-size="16" text-anchor="middle" fill="#0f172a">Sin fallo, la transferencia con transacción termina en ana 70 y casa 530: el total sigue en 600.</text>
+<text x="500" y="500" font-size="16" text-anchor="middle" fill="#475569">Saldos ficticios en unidades de laboratorio.</text>
+</svg>

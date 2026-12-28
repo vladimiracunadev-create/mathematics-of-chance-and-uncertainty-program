@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Carrera entre dos peticiones con la misma clave</title>
+<desc>Dos líneas de tiempo. Arriba, comprobar y luego actuar: A y B comprueban que la clave está libre antes de que ninguna escriba, las dos aplican y el saldo queda en 200. Abajo, reserva atómica: A reserva la clave y aplica, B encuentra la clave reservada y no aplica, y el saldo queda en 100.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Comprobar y luego actuar no basta</text>
+<text x="500" y="80" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Comprobar y luego actuar (dos pasos separados)</text>
+<rect x="40" y="100" width="210" height="70" rx="8" fill="#bae6fd" stroke="#334155" stroke-width="2"/><text x="145" y="130" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">1. A comprueba</text><text x="145" y="154" font-size="16" text-anchor="middle" fill="#0f172a">clave libre</text>
+<rect x="270" y="100" width="210" height="70" rx="8" fill="#bae6fd" stroke="#334155" stroke-width="2"/><text x="375" y="130" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">2. B comprueba</text><text x="375" y="154" font-size="16" text-anchor="middle" fill="#0f172a">clave libre</text>
+<rect x="500" y="100" width="210" height="70" rx="8" fill="#fde68a" stroke="#334155" stroke-width="2"/><text x="605" y="130" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">3. A aplica</text><text x="605" y="154" font-size="16" text-anchor="middle" fill="#0f172a">saldo 100</text>
+<rect x="730" y="100" width="230" height="70" rx="8" fill="#fecaca" stroke="#334155" stroke-width="2"/><text x="845" y="130" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">4. B aplica</text><text x="845" y="154" font-size="16" text-anchor="middle" fill="#0f172a">saldo 200: duplicado</text>
+<line x1="250" y1="135" x2="270" y2="135" stroke="#334155" stroke-width="3"/>
+<line x1="480" y1="135" x2="500" y2="135" stroke="#334155" stroke-width="3"/>
+<line x1="710" y1="135" x2="730" y2="135" stroke="#334155" stroke-width="3"/>
+<text x="500" y="215" font-size="16" text-anchor="middle" fill="#0f172a">Entre comprobar y escribir hay un hueco por el que pasa la segunda petición</text>
+<line x1="40" y1="250" x2="960" y2="250" stroke="#94a3b8" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="500" y="295" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Reserva atómica (un solo paso indivisible)</text>
+<rect x="40" y="320" width="270" height="80" rx="8" fill="#bae6fd" stroke="#334155" stroke-width="2"/><text x="175" y="352" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">1. A reserva la clave</text><text x="175" y="378" font-size="16" text-anchor="middle" fill="#0f172a">lo consigue</text>
+<rect x="365" y="320" width="270" height="80" rx="8" fill="#bae6fd" stroke="#334155" stroke-width="2"/><text x="500" y="352" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">2. B intenta reservar</text><text x="500" y="378" font-size="16" text-anchor="middle" fill="#0f172a">la clave ya existe</text>
+<rect x="690" y="320" width="270" height="80" rx="8" fill="#bbf7d0" stroke="#334155" stroke-width="2"/><text x="825" y="352" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">3. Solo A aplica</text><text x="825" y="378" font-size="16" text-anchor="middle" fill="#0f172a">saldo 100: correcto</text>
+<line x1="310" y1="360" x2="365" y2="360" stroke="#334155" stroke-width="3"/>
+<line x1="635" y1="360" x2="690" y2="360" stroke="#334155" stroke-width="3"/>
+<text x="500" y="450" font-size="16" text-anchor="middle" fill="#0f172a">La base de datos garantiza que solo una reserva con esa clave prospera,</text>
+<text x="500" y="476" font-size="16" text-anchor="middle" fill="#0f172a">por ejemplo con una restricción de unicidad</text>
+</svg>

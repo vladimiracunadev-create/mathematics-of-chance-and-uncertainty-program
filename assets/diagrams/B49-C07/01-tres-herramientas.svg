@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Tres herramientas criptográficas y lo que cada una consigue</title>
+<desc>Tres columnas. Cifrado: oculta el contenido pero no garantiza que no se alteró. Huella con o sin clave: detecta cambios pero no oculta el contenido. Firma: atribuye autoría a quien tiene la clave privada. Cada columna indica una prueba del laboratorio.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Ocultar, detectar cambios y atribuir son cosas distintas</text>
+<rect x="25" y="80" width="300" height="400" rx="10" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="175" y="118" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Cifrado</text>
+<text x="175" y="160" font-size="16" text-anchor="middle" fill="#0f172a">Consigue: ocultar</text>
+<text x="175" y="184" font-size="16" text-anchor="middle" fill="#0f172a">el contenido</text>
+<text x="175" y="232" font-size="16" text-anchor="middle" fill="#b91c1c">No garantiza: que</text>
+<text x="175" y="256" font-size="16" text-anchor="middle" fill="#b91c1c">no se alteró</text>
+<text x="175" y="320" font-size="16" text-anchor="middle" fill="#475569">Laboratorio:</text>
+<text x="175" y="346" font-size="16" text-anchor="middle" fill="#0f172a">el cifrado de juguete</text>
+<text x="175" y="372" font-size="16" text-anchor="middle" fill="#0f172a">se manipula y descifra</text>
+<text x="175" y="398" font-size="16" text-anchor="middle" fill="#0f172a">monto=9950</text>
+<rect x="350" y="80" width="300" height="400" rx="10" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="500" y="118" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Huella y HMAC</text>
+<text x="500" y="160" font-size="16" text-anchor="middle" fill="#0f172a">Consigue: detectar</text>
+<text x="500" y="184" font-size="16" text-anchor="middle" fill="#0f172a">cualquier cambio</text>
+<text x="500" y="232" font-size="16" text-anchor="middle" fill="#b91c1c">No consigue: ocultar</text>
+<text x="500" y="256" font-size="16" text-anchor="middle" fill="#b91c1c">el contenido</text>
+<text x="500" y="320" font-size="16" text-anchor="middle" fill="#475569">Laboratorio:</text>
+<text x="500" y="346" font-size="16" text-anchor="middle" fill="#0f172a">el HMAC rechaza el</text>
+<text x="500" y="372" font-size="16" text-anchor="middle" fill="#0f172a">mensaje manipulado</text>
+<rect x="675" y="80" width="300" height="400" rx="10" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="825" y="118" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Firma digital</text>
+<text x="825" y="160" font-size="16" text-anchor="middle" fill="#0f172a">Consigue: atribuir</text>
+<text x="825" y="184" font-size="16" text-anchor="middle" fill="#0f172a">autoría a quien</text>
+<text x="825" y="208" font-size="16" text-anchor="middle" fill="#0f172a">tiene la clave privada</text>
+<text x="825" y="256" font-size="16" text-anchor="middle" fill="#b91c1c">No consigue: ocultar</text>
+<text x="825" y="280" font-size="16" text-anchor="middle" fill="#b91c1c">ni proteger la clave</text>
+<text x="825" y="344" font-size="16" text-anchor="middle" fill="#475569">Se describe, sin</text>
+<text x="825" y="370" font-size="16" text-anchor="middle" fill="#475569">implementarla, porque</text>
+<text x="825" y="396" font-size="16" text-anchor="middle" fill="#475569">excede la biblioteca estándar</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#475569">Elegir mal la herramienta da una falsa sensación de seguridad.</text>
+</svg>

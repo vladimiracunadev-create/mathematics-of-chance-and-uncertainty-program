@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Certificación previa y control posterior de un juego</title>
+<desc>Esquema en dos bandas. Arriba, la certificación previa: construir, someter al laboratorio, recibir el informe y fijar la huella de la versión certificada. Abajo, el control posterior: desplegar verificando la huella, vigilar el comportamiento, y ante un cambio clasificarlo y volver a la banda superior si afecta al azar o a los pagos.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Antes de salir y mientras se opera</text>
+<rect x="20" y="60" width="960" height="200" rx="12" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+<text x="40" y="90" font-size="19" fill="#0f172a" font-weight="bold">Certificación previa</text>
+<rect x="40" y="110" width="200" height="120" rx="8" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="140" y="140" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">1. Construir</text>
+<text x="140" y="168" font-size="15" text-anchor="middle" fill="#0f172a">Versión con modelo</text>
+<text x="140" y="190" font-size="15" text-anchor="middle" fill="#0f172a">matemático y código</text>
+<text x="140" y="212" font-size="15" text-anchor="middle" fill="#0f172a">identificados</text>
+<rect x="270" y="110" width="200" height="120" rx="8" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="370" y="140" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">2. Someter</text>
+<text x="370" y="168" font-size="15" text-anchor="middle" fill="#0f172a">El laboratorio prueba</text>
+<text x="370" y="190" font-size="15" text-anchor="middle" fill="#0f172a">el azar, los pagos y</text>
+<text x="370" y="212" font-size="15" text-anchor="middle" fill="#0f172a">los controles</text>
+<rect x="500" y="110" width="200" height="120" rx="8" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="600" y="140" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">3. Informe</text>
+<text x="600" y="168" font-size="15" text-anchor="middle" fill="#0f172a">Resultado con alcance</text>
+<text x="600" y="190" font-size="15" text-anchor="middle" fill="#0f172a">y condiciones de la</text>
+<text x="600" y="212" font-size="15" text-anchor="middle" fill="#0f172a">versión probada</text>
+<rect x="730" y="110" width="230" height="120" rx="8" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="845" y="140" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">4. Fijar la huella</text>
+<text x="845" y="168" font-size="15" text-anchor="middle" fill="#0f172a">Manifiesto de huellas</text>
+<text x="845" y="190" font-size="15" text-anchor="middle" fill="#0f172a">de la versión certificada</text>
+<text x="845" y="212" font-size="15" text-anchor="middle" fill="#0f172a">guardado aparte</text>
+<line x1="240" y1="170" x2="268" y2="170" stroke="#334155" stroke-width="3"/>
+<line x1="470" y1="170" x2="498" y2="170" stroke="#334155" stroke-width="3"/>
+<line x1="700" y1="170" x2="728" y2="170" stroke="#334155" stroke-width="3"/>
+<rect x="20" y="300" width="960" height="200" rx="12" fill="#fef3c7" stroke="#334155" stroke-width="2"/>
+<text x="40" y="330" font-size="19" fill="#0f172a" font-weight="bold">Control posterior</text>
+<rect x="40" y="350" width="200" height="120" rx="8" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="140" y="380" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">5. Desplegar</text>
+<text x="140" y="408" font-size="15" text-anchor="middle" fill="#0f172a">Se comparan las</text>
+<text x="140" y="430" font-size="15" text-anchor="middle" fill="#0f172a">huellas con las</text>
+<text x="140" y="452" font-size="15" text-anchor="middle" fill="#0f172a">certificadas</text>
+<rect x="270" y="350" width="200" height="120" rx="8" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="370" y="380" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">6. Vigilar</text>
+<text x="370" y="408" font-size="15" text-anchor="middle" fill="#0f172a">Retorno y azar en</text>
+<text x="370" y="430" font-size="15" text-anchor="middle" fill="#0f172a">producción frente a</text>
+<text x="370" y="452" font-size="15" text-anchor="middle" fill="#0f172a">lo certificado</text>
+<rect x="500" y="350" width="200" height="120" rx="8" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="600" y="380" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">7. Cambio</text>
+<text x="600" y="408" font-size="15" text-anchor="middle" fill="#0f172a">Se clasifica por su</text>
+<text x="600" y="430" font-size="15" text-anchor="middle" fill="#0f172a">efecto en el azar, los</text>
+<text x="600" y="452" font-size="15" text-anchor="middle" fill="#0f172a">pagos o la interfaz</text>
+<rect x="730" y="350" width="230" height="120" rx="8" fill="#fecaca" stroke="#b91c1c" stroke-width="2"/>
+<text x="845" y="380" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">8. Recertificar</text>
+<text x="845" y="408" font-size="15" text-anchor="middle" fill="#0f172a">Si toca azar o pagos,</text>
+<text x="845" y="430" font-size="15" text-anchor="middle" fill="#0f172a">se vuelve a la banda</text>
+<text x="845" y="452" font-size="15" text-anchor="middle" fill="#0f172a">superior</text>
+<line x1="240" y1="410" x2="268" y2="410" stroke="#334155" stroke-width="3"/>
+<line x1="470" y1="410" x2="498" y2="410" stroke="#334155" stroke-width="3"/>
+<line x1="700" y1="410" x2="728" y2="410" stroke="#334155" stroke-width="3"/>
+<line x1="845" y1="350" x2="845" y2="262" stroke="#b91c1c" stroke-width="3" stroke-dasharray="8 5"/>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#0f172a">La certificación es una foto de una versión; el control posterior protege que siga siendo esa versión.</text>
+</svg>

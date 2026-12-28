@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Un reintento con y sin clave de idempotencia</title>
+<desc>Dos diagramas de secuencia lado a lado entre un cliente y un servicio. En ambos, la primera respuesta se pierde y el cliente reintenta. Sin clave, el servicio aplica el depósito dos veces y el saldo es 2000. Con clave, el segundo envío devuelve el resultado guardado y el saldo es 1000.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La misma petición enviada dos veces</text>
+<text x="250" y="80" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Sin clave</text>
+<text x="750" y="80" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Con clave k-1</text>
+<line x1="500" y1="95" x2="500" y2="540" stroke="#94a3b8" stroke-width="2" stroke-dasharray="8 6"/>
+<rect x="40" y="95" width="130" height="40" fill="#bae6fd" stroke="#334155" stroke-width="2"/><text x="105" y="122" font-size="16" text-anchor="middle" fill="#0f172a">Cliente</text>
+<rect x="330" y="95" width="130" height="40" fill="#bae6fd" stroke="#334155" stroke-width="2"/><text x="395" y="122" font-size="16" text-anchor="middle" fill="#0f172a">Servicio</text>
+<line x1="105" y1="135" x2="105" y2="520" stroke="#334155" stroke-width="2"/>
+<line x1="395" y1="135" x2="395" y2="520" stroke="#334155" stroke-width="2"/>
+<line x1="105" y1="185" x2="395" y2="185" stroke="#334155" stroke-width="3"/>
+<polygon points="395,185 382,178 382,192" fill="#334155"/>
+<text x="250" y="175" font-size="16" text-anchor="middle" fill="#0f172a">depositar 1000</text>
+<rect x="335" y="200" width="120" height="34" fill="#fde68a" stroke="#334155" stroke-width="2"/><text x="395" y="223" font-size="16" text-anchor="middle" fill="#0f172a">aplica: 1000</text>
+<line x1="395" y1="260" x2="250" y2="260" stroke="#b91c1c" stroke-width="3" stroke-dasharray="8 6"/>
+<text x="250" y="285" font-size="16" text-anchor="middle" fill="#b91c1c" font-weight="bold">respuesta perdida</text>
+<line x1="105" y1="330" x2="395" y2="330" stroke="#334155" stroke-width="3"/>
+<polygon points="395,330 382,323 382,337" fill="#334155"/>
+<text x="250" y="320" font-size="16" text-anchor="middle" fill="#0f172a">reintento: igual</text>
+<rect x="335" y="345" width="120" height="34" fill="#fecaca" stroke="#334155" stroke-width="2"/><text x="395" y="368" font-size="16" text-anchor="middle" fill="#0f172a">aplica: 2000</text>
+<text x="250" y="440" font-size="18" text-anchor="middle" fill="#b91c1c" font-weight="bold">Saldo 2000: duplicado</text>
+<rect x="540" y="95" width="130" height="40" fill="#bae6fd" stroke="#334155" stroke-width="2"/><text x="605" y="122" font-size="16" text-anchor="middle" fill="#0f172a">Cliente</text>
+<rect x="830" y="95" width="130" height="40" fill="#bae6fd" stroke="#334155" stroke-width="2"/><text x="895" y="122" font-size="16" text-anchor="middle" fill="#0f172a">Servicio</text>
+<line x1="605" y1="135" x2="605" y2="520" stroke="#334155" stroke-width="2"/>
+<line x1="895" y1="135" x2="895" y2="520" stroke="#334155" stroke-width="2"/>
+<line x1="605" y1="185" x2="895" y2="185" stroke="#334155" stroke-width="3"/>
+<polygon points="895,185 882,178 882,192" fill="#334155"/>
+<text x="750" y="175" font-size="16" text-anchor="middle" fill="#0f172a">depositar 1000 · k-1</text>
+<rect x="835" y="200" width="120" height="34" fill="#fde68a" stroke="#334155" stroke-width="2"/><text x="895" y="223" font-size="16" text-anchor="middle" fill="#0f172a">aplica y guarda</text>
+<line x1="895" y1="260" x2="750" y2="260" stroke="#b91c1c" stroke-width="3" stroke-dasharray="8 6"/>
+<text x="750" y="285" font-size="16" text-anchor="middle" fill="#b91c1c" font-weight="bold">respuesta perdida</text>
+<line x1="605" y1="330" x2="895" y2="330" stroke="#334155" stroke-width="3"/>
+<polygon points="895,330 882,323 882,337" fill="#334155"/>
+<text x="750" y="320" font-size="16" text-anchor="middle" fill="#0f172a">reintento · k-1</text>
+<rect x="790" y="345" width="180" height="34" fill="#bbf7d0" stroke="#334155" stroke-width="2"/><text x="880" y="368" font-size="16" text-anchor="middle" fill="#0f172a">ya vista: no aplica</text>
+<line x1="895" y1="405" x2="605" y2="405" stroke="#15803d" stroke-width="3"/>
+<polygon points="605,405 618,398 618,412" fill="#15803d"/>
+<text x="750" y="395" font-size="16" text-anchor="middle" fill="#0f172a">devuelve lo guardado</text>
+<text x="750" y="440" font-size="18" text-anchor="middle" fill="#15803d" font-weight="bold">Saldo 1000: correcto</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#0f172a">Mismo envío, mismo efecto</text>
+</svg>

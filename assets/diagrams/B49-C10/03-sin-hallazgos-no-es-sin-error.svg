@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Una muestra sin hallazgos no prueba ausencia de error</title>
+<desc>Un registro de 1000 giros contiene 8 discrepancias reales. Una muestra de 100 no halló ninguna. A la derecha, tres barras con la cota superior de la tasa de error al 95 por ciento de confianza cuando no se halla nada: 5,82 por ciento con 50 giros, 2,95 por ciento con 100 y 0,99 por ciento con 300.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Cero hallazgos en la muestra no significa cero errores</text>
+<rect x="30" y="70" width="440" height="140" rx="10" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+<text x="250" y="102" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Población: 1000 giros</text>
+<text x="250" y="132" font-size="16" text-anchor="middle" fill="#0f172a">8 discrepancias reales, en los</text>
+<text x="250" y="156" font-size="16" text-anchor="middle" fill="#0f172a">giros 261, 367, 637, 707,</text>
+<text x="250" y="180" font-size="16" text-anchor="middle" fill="#0f172a">759, 814, 861 y 965</text>
+<rect x="30" y="240" width="440" height="110" rx="10" fill="#fef9c3" stroke="#a16207" stroke-width="2"/>
+<text x="250" y="272" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Muestra aleatoria de 100</text>
+<text x="250" y="302" font-size="16" text-anchor="middle" fill="#0f172a">recalculada pago por pago</text>
+<text x="250" y="328" font-size="16" text-anchor="middle" fill="#0f172a">discrepancias halladas: 0</text>
+<rect x="30" y="380" width="440" height="150" rx="10" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+<text x="250" y="412" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Por qué pudo ocurrir</text>
+<text x="250" y="442" font-size="15" text-anchor="middle" fill="#0f172a">La probabilidad exacta de detectar</text>
+<text x="250" y="464" font-size="15" text-anchor="middle" fill="#0f172a">al menos una era 0,5709: casi</text>
+<text x="250" y="486" font-size="15" text-anchor="middle" fill="#0f172a">una de cada dos auditorías así</text>
+<text x="250" y="508" font-size="15" text-anchor="middle" fill="#0f172a">habría fallado en ver algo.</text>
+<text x="740" y="82" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Cota superior de la tasa de error</text>
+<text x="740" y="104" font-size="15" text-anchor="middle" fill="#334155">si la muestra no halla nada (confianza del 95 %)</text>
+<line x1="540" y1="130" x2="540" y2="440" stroke="#334155" stroke-width="2"/>
+<line x1="540" y1="440" x2="970" y2="440" stroke="#334155" stroke-width="2"/>
+<rect x="570" y="140" width="90" height="300" fill="#dc2626"/>
+<text x="615" y="130" font-size="15" text-anchor="middle" fill="#0f172a">5,82 %</text>
+<rect x="690" y="289" width="90" height="151" fill="#ea580c"/>
+<text x="735" y="279" font-size="15" text-anchor="middle" fill="#0f172a">2,95 %</text>
+<rect x="810" y="389" width="90" height="51" fill="#15803d"/>
+<text x="855" y="379" font-size="15" text-anchor="middle" fill="#0f172a">0,99 %</text>
+<text x="615" y="466" font-size="16" text-anchor="middle" fill="#0f172a">n = 50</text>
+<text x="735" y="466" font-size="16" text-anchor="middle" fill="#0f172a">n = 100</text>
+<text x="855" y="466" font-size="16" text-anchor="middle" fill="#0f172a">n = 300</text>
+<text x="755" y="500" font-size="15" text-anchor="middle" fill="#0f172a">Una muestra mayor estrecha la cota,</text>
+<text x="755" y="522" font-size="15" text-anchor="middle" fill="#0f172a">pero nunca la lleva a cero.</text>
+</svg>

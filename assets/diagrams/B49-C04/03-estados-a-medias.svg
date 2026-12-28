@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Estados a medias esperados por millón de operaciones sin atomicidad</title>
+<desc>Cuatro barras horizontales con el número esperado de estados a medias por millón de operaciones. Dos pasos con probabilidad de fallo 0,01 por paso: 9900. Tres pasos con 0,01: 19701. Cinco pasos con 0,001: 3990. Tres pasos con 0,0001: 200.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Más pasos y más fallos, más estados a medias</text>
+<line x1="300" y1="90" x2="300" y2="400" stroke="#334155" stroke-width="2"/>
+<text x="290" y="140" font-size="16" text-anchor="end" fill="#0f172a">2 pasos, p = 0,01</text>
+<rect x="300" y="115" width="301" height="40" fill="#fdba74" stroke="#334155"/>
+<text x="615" y="142" font-size="16" fill="#0f172a">9.900</text>
+<text x="290" y="210" font-size="16" text-anchor="end" fill="#0f172a">3 pasos, p = 0,01</text>
+<rect x="300" y="185" width="600" height="40" fill="#f87171" stroke="#334155"/>
+<text x="890" y="212" font-size="16" text-anchor="end" fill="#0f172a">19.701</text>
+<text x="290" y="280" font-size="16" text-anchor="end" fill="#0f172a">5 pasos, p = 0,001</text>
+<rect x="300" y="255" width="122" height="40" fill="#fde68a" stroke="#334155"/>
+<text x="436" y="282" font-size="16" fill="#0f172a">3.990</text>
+<text x="290" y="350" font-size="16" text-anchor="end" fill="#0f172a">3 pasos, p = 0,0001</text>
+<rect x="300" y="325" width="6" height="40" fill="#86efac" stroke="#334155"/>
+<text x="320" y="352" font-size="16" fill="#0f172a">200</text>
+<text x="500" y="440" font-size="16" text-anchor="middle" fill="#0f172a">Con atomicidad el valor esperado es cero: o se aplica todo o se revierte.</text>
+<text x="500" y="480" font-size="16" text-anchor="middle" fill="#475569">Estimaciones con probabilidades inventadas; cada paso falla de forma independiente.</text>
+</svg>

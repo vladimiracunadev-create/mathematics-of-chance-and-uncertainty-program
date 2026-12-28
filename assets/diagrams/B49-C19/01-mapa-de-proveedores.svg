@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Mapa de proveedores y permisos concedidos</title>
+<desc>Un sistema central rodeado por tres proveedores ficticios. Geolocalización e identidad tienen exactamente los permisos que necesitan. El proveedor de pagos tiene además dos permisos que no necesita, reembolsar y exportar clientes, marcados en rojo como exceso.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cada proveedor, con solo lo que necesita</text>
+<rect x="380" y="220" width="240" height="120" rx="12" fill="#fef3c7" stroke="#334155" stroke-width="3"/>
+<text x="500" y="268" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Sistema propio</text>
+<text x="500" y="298" font-size="16" text-anchor="middle" fill="#0f172a">decide, registra y</text>
+<text x="500" y="320" font-size="16" text-anchor="middle" fill="#0f172a">concilia</text>
+<rect x="30" y="80" width="300" height="150" rx="10" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="180" y="112" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">geo-norte</text>
+<text x="180" y="142" font-size="16" text-anchor="middle" fill="#0f172a">necesita: leer ubicación</text>
+<text x="180" y="168" font-size="16" text-anchor="middle" fill="#0f172a">tiene: leer ubicación</text>
+<rect x="60" y="188" width="240" height="30" rx="6" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="180" y="209" font-size="16" text-anchor="middle" fill="#0f172a">sin exceso</text>
+<rect x="670" y="80" width="300" height="150" rx="10" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="820" y="112" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">id-valle</text>
+<text x="820" y="142" font-size="16" text-anchor="middle" fill="#0f172a">necesita: verificar documento</text>
+<text x="820" y="168" font-size="16" text-anchor="middle" fill="#0f172a">tiene: verificar documento</text>
+<rect x="700" y="188" width="240" height="30" rx="6" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="820" y="209" font-size="16" text-anchor="middle" fill="#0f172a">sin exceso</text>
+<rect x="250" y="380" width="500" height="160" rx="10" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="500" y="412" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">pagos-sur</text>
+<text x="500" y="440" font-size="16" text-anchor="middle" fill="#0f172a">necesita: crear cobro, leer estado</text>
+<text x="500" y="466" font-size="16" text-anchor="middle" fill="#0f172a">tiene además: reembolsar, exportar clientes</text>
+<rect x="290" y="486" width="420" height="40" rx="6" fill="#fecaca" stroke="#b91c1c" stroke-width="3"/>
+<text x="500" y="512" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">exceso: 2 permisos que hay que retirar</text>
+<line x1="330" y1="155" x2="380" y2="250" stroke="#334155" stroke-width="3"/>
+<line x1="670" y1="155" x2="620" y2="250" stroke="#334155" stroke-width="3"/>
+<line x1="500" y1="380" x2="500" y2="340" stroke="#334155" stroke-width="3"/>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Ocho casos sintéticos y la decisión de cada uno</title>
+<desc>Tabla de ocho casos de prueba con las señales de red, declarada y de dispositivo, y la decisión resultante con su motivo: tres permitir, tres revisar o denegar por regla y dos denegar por falta o desconocimiento de región. Los colores distinguen permitir, revisar y denegar.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Ocho casos sintéticos y lo que decide el motor</text>
+<rect x="30" y="60" width="940" height="44" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="60" y="89" font-size="16" fill="#0f172a" font-weight="bold">Caso</text>
+<text x="140" y="89" font-size="16" fill="#0f172a" font-weight="bold">Red</text>
+<text x="250" y="89" font-size="16" fill="#0f172a" font-weight="bold">Declarada</text>
+<text x="390" y="89" font-size="16" fill="#0f172a" font-weight="bold">Dispositivo</text>
+<text x="530" y="89" font-size="16" fill="#0f172a" font-weight="bold">Decisión</text>
+<text x="650" y="89" font-size="16" fill="#0f172a" font-weight="bold">Motivo</text>
+<rect x="30" y="104" width="940" height="48" fill="#bbf7d0" stroke="#334155" stroke-width="1"/>
+<text x="60" y="135" font-size="16" fill="#0f172a">c1</text><text x="140" y="135" font-size="16" fill="#0f172a">Norte</text><text x="250" y="135" font-size="16" fill="#0f172a">Norte</text><text x="390" y="135" font-size="16" fill="#0f172a">Norte</text><text x="530" y="135" font-size="16" fill="#0f172a" font-weight="bold">permitir</text><text x="650" y="135" font-size="16" fill="#0f172a">señales coherentes</text>
+<rect x="30" y="152" width="940" height="48" fill="#bbf7d0" stroke="#334155" stroke-width="1"/>
+<text x="60" y="183" font-size="16" fill="#0f172a">c2</text><text x="140" y="183" font-size="16" fill="#0f172a">Norte</text><text x="250" y="183" font-size="16" fill="#0f172a">Norte</text><text x="390" y="183" font-size="16" fill="#0f172a">sin dato</text><text x="530" y="183" font-size="16" fill="#0f172a" font-weight="bold">permitir</text><text x="650" y="183" font-size="16" fill="#0f172a">señales coherentes</text>
+<rect x="30" y="200" width="940" height="48" fill="#fecaca" stroke="#334155" stroke-width="1"/>
+<text x="60" y="231" font-size="16" fill="#0f172a">c3</text><text x="140" y="231" font-size="16" fill="#0f172a">Isla</text><text x="250" y="231" font-size="16" fill="#0f172a">Norte</text><text x="390" y="231" font-size="16" fill="#0f172a">sin dato</text><text x="530" y="231" font-size="16" fill="#0f172a" font-weight="bold">denegar</text><text x="650" y="231" font-size="16" fill="#0f172a">la red cae en región prohibida</text>
+<rect x="30" y="248" width="940" height="48" fill="#fde68a" stroke="#334155" stroke-width="1"/>
+<text x="60" y="279" font-size="16" fill="#0f172a">c4</text><text x="140" y="279" font-size="16" fill="#0f172a">Norte</text><text x="250" y="279" font-size="16" fill="#0f172a">Costa</text><text x="390" y="279" font-size="16" fill="#0f172a">sin dato</text><text x="530" y="279" font-size="16" fill="#0f172a" font-weight="bold">revisar</text><text x="650" y="279" font-size="16" fill="#0f172a">las señales no coinciden</text>
+<rect x="30" y="296" width="940" height="48" fill="#fde68a" stroke="#334155" stroke-width="1"/>
+<text x="60" y="327" font-size="16" fill="#0f172a">c5</text><text x="140" y="327" font-size="16" fill="#0f172a">Valle</text><text x="250" y="327" font-size="16" fill="#0f172a">Valle</text><text x="390" y="327" font-size="16" fill="#0f172a">sin dato</text><text x="530" y="327" font-size="16" fill="#0f172a" font-weight="bold">revisar</text><text x="650" y="327" font-size="16" fill="#0f172a">restringida sin dispositivo</text>
+<rect x="30" y="344" width="940" height="48" fill="#bbf7d0" stroke="#334155" stroke-width="1"/>
+<text x="60" y="375" font-size="16" fill="#0f172a">c6</text><text x="140" y="375" font-size="16" fill="#0f172a">Valle</text><text x="250" y="375" font-size="16" fill="#0f172a">Valle</text><text x="390" y="375" font-size="16" fill="#0f172a">Valle</text><text x="530" y="375" font-size="16" fill="#0f172a" font-weight="bold">permitir</text><text x="650" y="375" font-size="16" fill="#0f172a">señales coherentes</text>
+<rect x="30" y="392" width="940" height="48" fill="#fecaca" stroke="#334155" stroke-width="1"/>
+<text x="60" y="423" font-size="16" fill="#0f172a">c7</text><text x="140" y="423" font-size="16" fill="#0f172a">sin dato</text><text x="250" y="423" font-size="16" fill="#0f172a">sin dato</text><text x="390" y="423" font-size="16" fill="#0f172a">sin dato</text><text x="530" y="423" font-size="16" fill="#0f172a" font-weight="bold">denegar</text><text x="650" y="423" font-size="16" fill="#0f172a">sin señales</text>
+<rect x="30" y="440" width="940" height="48" fill="#fecaca" stroke="#334155" stroke-width="1"/>
+<text x="60" y="471" font-size="16" fill="#0f172a">c8</text><text x="140" y="471" font-size="16" fill="#0f172a">Bosque</text><text x="250" y="471" font-size="16" fill="#0f172a">Bosque</text><text x="390" y="471" font-size="16" fill="#0f172a">sin dato</text><text x="530" y="471" font-size="16" fill="#0f172a" font-weight="bold">denegar</text><text x="650" y="471" font-size="16" fill="#0f172a">región desconocida</text>
+<text x="500" y="525" font-size="16" text-anchor="middle" fill="#0f172a">Verde: permitir · Ámbar: revisar · Rojo: denegar. Lo que no se conoce no se permite.</text>
+</svg>

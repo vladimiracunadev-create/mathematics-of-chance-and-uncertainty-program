@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Dos sesiones ficticias frente a los límites de inactividad y absoluto</title>
+<desc>Línea de tiempo de cero a ocho horas y algo más. La sesión de ana tiene actividad hasta 3300 segundos y cae por inactividad en 4201 segundos. La sesión de luis tiene actividad cada diez minutos, supera el límite absoluto de 28800 segundos y cae en 29400 segundos, unas 8,17 horas.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Dos límites distintos: quedarse quieto y durar demasiado</text>
+<line x1="100" y1="400" x2="920" y2="400" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="390" x2="100" y2="410" stroke="#334155" stroke-width="2"/>
+<line x1="292" y1="390" x2="292" y2="410" stroke="#334155" stroke-width="2"/>
+<line x1="484" y1="390" x2="484" y2="410" stroke="#334155" stroke-width="2"/>
+<line x1="676" y1="390" x2="676" y2="410" stroke="#334155" stroke-width="2"/>
+<line x1="868" y1="390" x2="868" y2="410" stroke="#334155" stroke-width="2"/>
+<text x="100" y="436" font-size="16" text-anchor="middle" fill="#0f172a">0 h</text>
+<text x="292" y="436" font-size="16" text-anchor="middle" fill="#0f172a">2 h</text>
+<text x="484" y="436" font-size="16" text-anchor="middle" fill="#0f172a">4 h</text>
+<text x="676" y="436" font-size="16" text-anchor="middle" fill="#0f172a">6 h</text>
+<text x="868" y="436" font-size="16" text-anchor="middle" fill="#0f172a">8 h</text>
+<text x="90" y="170" font-size="16" text-anchor="end" fill="#0f172a">ana</text>
+<rect x="100" y="145" width="88" height="40" fill="#86efac" stroke="#334155" stroke-width="2"/>
+<rect x="188" y="145" width="24" height="40" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="232" y="170" font-size="16" fill="#0f172a">cae a 4201 s por inactividad</text>
+<text x="90" y="290" font-size="16" text-anchor="end" fill="#0f172a">luis</text>
+<rect x="100" y="265" width="768" height="40" fill="#86efac" stroke="#334155" stroke-width="2"/>
+<rect x="868" y="265" width="16" height="40" fill="#fca5a5" stroke="#334155" stroke-width="2"/>
+<text x="480" y="290" font-size="16" text-anchor="middle" fill="#0f172a">activa cada 10 minutos</text>
+<line x1="868" y1="100" x2="868" y2="390" stroke="#dc2626" stroke-width="3" stroke-dasharray="8 6"/>
+<text x="868" y="92" font-size="16" text-anchor="middle" fill="#b91c1c" font-weight="bold">límite absoluto 8 h</text>
+<text x="880" y="340" font-size="16" text-anchor="middle" fill="#b91c1c">cae a 29400 s</text>
+<rect x="100" y="470" width="18" height="18" fill="#86efac" stroke="#334155"/>
+<text x="126" y="485" font-size="16" fill="#0f172a">sesión válida</text>
+<rect x="290" y="470" width="18" height="18" fill="#fde68a" stroke="#334155"/>
+<text x="316" y="485" font-size="16" fill="#0f172a">plazo de inactividad sin uso (900 s)</text>
+<rect x="640" y="470" width="18" height="18" fill="#fca5a5" stroke="#334155"/>
+<text x="666" y="485" font-size="16" fill="#0f172a">pasado el límite absoluto</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Disponibilidad en serie y riesgo de incidente con muchos proveedores</title>
+<desc>A la izquierda, horas de caída al año de un servicio que depende en serie de tres proveedores: 69,93 horas, y 52,55 con geolocalización redundante. A la derecha, probabilidad de que al menos un proveedor sufra un incidente en el año si cada uno lo sufre con probabilidad 0,02: 0,0588 con 3, 0,1492 con 8 y 0,3324 con 20.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Depender de muchos tiene un precio que se calcula</text>
+<text x="250" y="85" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Horas de caída al año</text>
+<line x1="70" y1="110" x2="70" y2="440" stroke="#334155" stroke-width="2"/>
+<line x1="70" y1="440" x2="440" y2="440" stroke="#334155" stroke-width="2"/>
+<text x="62" y="445" font-size="14" text-anchor="end" fill="#0f172a">0</text>
+<rect x="110" y="152" width="120" height="288" fill="#dc2626"/><text x="170" y="142" font-size="16" text-anchor="middle" fill="#0f172a">69,93</text>
+<text x="170" y="466" font-size="16" text-anchor="middle" fill="#0f172a">Tres en serie</text>
+<rect x="280" y="224" width="120" height="216" fill="#2563eb"/><text x="340" y="214" font-size="16" text-anchor="middle" fill="#0f172a">52,55</text>
+<text x="340" y="466" font-size="16" text-anchor="middle" fill="#0f172a">Geolocalización doble</text>
+<line x1="500" y1="90" x2="500" y2="500" stroke="#94a3b8" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="750" y="85" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Al menos un incidente en el año</text>
+<line x1="560" y1="110" x2="560" y2="440" stroke="#334155" stroke-width="2"/>
+<line x1="560" y1="440" x2="950" y2="440" stroke="#334155" stroke-width="2"/>
+<text x="552" y="445" font-size="14" text-anchor="end" fill="#0f172a">0</text>
+<text x="552" y="125" font-size="14" text-anchor="end" fill="#0f172a">0,4</text>
+<line x1="555" y1="120" x2="565" y2="120" stroke="#334155" stroke-width="2"/>
+<rect x="600" y="393" width="90" height="47" fill="#2563eb"/><text x="645" y="383" font-size="16" text-anchor="middle" fill="#0f172a">0,0588</text><text x="645" y="466" font-size="16" text-anchor="middle" fill="#0f172a">3 proveedores</text>
+<rect x="710" y="321" width="90" height="119" fill="#d97706"/><text x="755" y="311" font-size="16" text-anchor="middle" fill="#0f172a">0,1492</text><text x="755" y="466" font-size="16" text-anchor="middle" fill="#0f172a">8</text>
+<rect x="820" y="174" width="90" height="266" fill="#dc2626"/><text x="865" y="164" font-size="16" text-anchor="middle" fill="#0f172a">0,3324</text><text x="865" y="466" font-size="16" text-anchor="middle" fill="#0f172a">20</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#0f172a">Cada proveedor añadido suma superficie de riesgo; la redundancia reduce caídas, no incidentes de seguridad</text>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Compromiso entre falso permiso y falsa denegación</title>
+<desc>Gráfico de barras con tres políticas de decisión sobre tres señales independientes. Para cada una se muestran la probabilidad de permitir a quien está en región prohibida y la de denegar a quien está en región permitida. Exigir que todas coincidan da 0,001 y 0,1426; la mayoría da 0,028 y 0,00725; basta una da 0,271 y 0,000125.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Dos errores que se compensan entre sí</text>
+<text x="500" y="66" font-size="16" text-anchor="middle" fill="#0f172a">Tres señales independientes; error de cada una: 0,10 al permitir y 0,05 al denegar</text>
+<line x1="100" y1="440" x2="940" y2="440" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="110" x2="100" y2="440" stroke="#334155" stroke-width="2"/>
+<text x="92" y="445" font-size="14" text-anchor="end" fill="#0f172a">0</text>
+<line x1="95" y1="140" x2="105" y2="140" stroke="#334155" stroke-width="2"/>
+<text x="92" y="145" font-size="14" text-anchor="end" fill="#0f172a">0,27</text>
+<rect x="150" y="438" width="70" height="2" fill="#dc2626"/>
+<text x="185" y="428" font-size="16" text-anchor="middle" fill="#0f172a">0,001</text>
+<rect x="240" y="283" width="70" height="157" fill="#2563eb"/>
+<text x="275" y="273" font-size="16" text-anchor="middle" fill="#0f172a">0,1426</text>
+<text x="230" y="470" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Todas coinciden</text>
+<rect x="430" y="409" width="70" height="31" fill="#dc2626"/>
+<text x="465" y="399" font-size="16" text-anchor="middle" fill="#0f172a">0,028</text>
+<rect x="520" y="432" width="70" height="8" fill="#2563eb"/>
+<text x="555" y="422" font-size="16" text-anchor="middle" fill="#0f172a">0,00725</text>
+<text x="510" y="470" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Mayoría (2 de 3)</text>
+<rect x="710" y="140" width="70" height="300" fill="#dc2626"/>
+<text x="745" y="130" font-size="16" text-anchor="middle" fill="#0f172a">0,271</text>
+<rect x="800" y="438" width="70" height="2" fill="#2563eb"/>
+<text x="835" y="428" font-size="16" text-anchor="middle" fill="#0f172a">0,000125</text>
+<text x="790" y="470" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Basta una señal</text>
+<rect x="250" y="500" width="22" height="22" fill="#dc2626"/>
+<text x="282" y="518" font-size="16" fill="#0f172a">Falso permiso (región prohibida)</text>
+<rect x="590" y="500" width="22" height="22" fill="#2563eb"/>
+<text x="622" y="518" font-size="16" fill="#0f172a">Falsa denegación (región permitida)</text>
+</svg>

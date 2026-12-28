@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>De varias señales débiles a una estimación de ubicación</title>
+<desc>Tres señales, dirección de red, zona horaria del dispositivo y posición del dispositivo, entran en un bloque que las combina con una creencia previa y produce una probabilidad de estar dentro del territorio. De ella sale una de tres acciones: permitir, pedir más pruebas o negar.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La ubicación digital es una estimación con grado de confianza</text>
+<rect x="30" y="100" width="250" height="80" rx="8" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="155" y="136" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Dirección de red</text>
+<text x="155" y="162" font-size="16" text-anchor="middle" fill="#0f172a">puede estar tras un intermediario</text>
+<rect x="30" y="220" width="250" height="80" rx="8" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="155" y="256" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Zona horaria</text>
+<text x="155" y="282" font-size="16" text-anchor="middle" fill="#0f172a">se puede cambiar a mano</text>
+<rect x="30" y="340" width="250" height="80" rx="8" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="155" y="376" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Posición del dispositivo</text>
+<text x="155" y="402" font-size="16" text-anchor="middle" fill="#0f172a">puede falsearse</text>
+<line x1="280" y1="140" x2="380" y2="250" stroke="#475569" stroke-width="2"/>
+<line x1="280" y1="260" x2="380" y2="260" stroke="#475569" stroke-width="2"/>
+<line x1="280" y1="380" x2="380" y2="270" stroke="#475569" stroke-width="2"/>
+<rect x="380" y="190" width="240" height="140" rx="10" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="500" y="232" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Combinar señales</text>
+<text x="500" y="262" font-size="16" text-anchor="middle" fill="#0f172a">creencia previa más</text>
+<text x="500" y="286" font-size="16" text-anchor="middle" fill="#0f172a">fiabilidad de cada señal</text>
+<text x="500" y="310" font-size="16" text-anchor="middle" fill="#0f172a">(teorema de Bayes)</text>
+<line x1="620" y1="260" x2="700" y2="260" stroke="#475569" stroke-width="2"/>
+<polygon points="700,260 688,253 688,267" fill="#475569"/>
+<rect x="700" y="100" width="270" height="80" rx="8" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="835" y="146" font-size="18" text-anchor="middle" fill="#0f172a">probabilidad alta: permitir</text>
+<rect x="700" y="220" width="270" height="80" rx="8" fill="#fef08a" stroke="#334155" stroke-width="2"/>
+<text x="835" y="266" font-size="18" text-anchor="middle" fill="#0f172a">zona gris: pedir más pruebas</text>
+<rect x="700" y="340" width="270" height="80" rx="8" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="835" y="386" font-size="18" text-anchor="middle" fill="#0f172a">probabilidad baja: negar</text>
+<text x="500" y="500" font-size="16" text-anchor="middle" fill="#475569">Ninguna señal es un hecho; juntas dan evidencia graduada, no certeza.</text>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Poder de una prueba de uniformidad y falsas alarmas al hacer muchas pruebas</title>
+<desc>Panel izquierdo: con 20 mil dígitos, una prueba al 5 por ciento rechaza un generador justo en 14 de 200 repeticiones y uno sesgado en 189 de 200. Panel derecho: la probabilidad de alguna falsa alarma al hacer k pruebas al 1 por ciento sube de 1,0 a 63,4 por ciento con k igual a 100, y con corrección de Bonferroni se mantiene en 1,0 por ciento.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Detectar sesgos y no inventarlos</text>
+<rect x="30" y="60" width="450" height="450" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="255" y="92" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Rechazos al 5 % en 200 repeticiones</text>
+<rect x="90" y="419.0" width="110" height="21.0" fill="#16a34a"/>
+<text x="145" y="409.0" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">7,0 %</text>
+<text x="145" y="464" font-size="15" text-anchor="middle" fill="#0f172a">14 de 200</text>
+<rect x="280" y="156.5" width="110" height="283.5" fill="#dc2626"/>
+<text x="335" y="146.5" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">94,5 %</text>
+<text x="335" y="464" font-size="15" text-anchor="middle" fill="#0f172a">189 de 200</text>
+<text x="185" y="486" font-size="15" text-anchor="middle" fill="#0f172a">justo</text>
+<text x="375" y="486" font-size="15" text-anchor="middle" fill="#0f172a">sesgado</text>
+<line x1="50" y1="440" x2="460" y2="440" stroke="#334155" stroke-width="2"/>
+<rect x="520" y="60" width="450" height="450" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="745" y="92" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Alguna falsa alarma con k pruebas al 1 %</text>
+<rect x="560" y="437.0" width="40" height="3.0" fill="#f59e0b"/>
+<rect x="604" y="437.0" width="30" height="3.0" fill="#0369a1"/>
+<text x="580" y="429.0" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">1,0</text>
+<text x="597" y="464" font-size="15" text-anchor="middle" fill="#0f172a">k = 1</text>
+<rect x="660" y="425.3" width="40" height="14.7" fill="#f59e0b"/>
+<rect x="704" y="437.0" width="30" height="3.0" fill="#0369a1"/>
+<text x="680" y="417.3" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">4,9</text>
+<text x="697" y="464" font-size="15" text-anchor="middle" fill="#0f172a">k = 5</text>
+<rect x="760" y="385.4" width="40" height="54.6" fill="#f59e0b"/>
+<rect x="804" y="437.0" width="30" height="3.0" fill="#0369a1"/>
+<text x="780" y="377.4" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">18,2</text>
+<text x="797" y="464" font-size="15" text-anchor="middle" fill="#0f172a">k = 20</text>
+<rect x="860" y="249.8" width="40" height="190.2" fill="#f59e0b"/>
+<rect x="904" y="437.0" width="30" height="3.0" fill="#0369a1"/>
+<text x="880" y="241.8" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">63,4</text>
+<text x="897" y="464" font-size="15" text-anchor="middle" fill="#0f172a">k = 100</text>
+<line x1="540" y1="440" x2="950" y2="440" stroke="#334155" stroke-width="2"/>
+<rect x="560" y="470" width="16" height="16" fill="#f59e0b"/><text x="584" y="484" font-size="15" fill="#0f172a">Sin corregir</text>
+<rect x="720" y="470" width="16" height="16" fill="#0369a1"/><text x="744" y="484" font-size="15" fill="#0f172a">Con Bonferroni (1,0 %)</text>
+<text x="500" y="540" font-size="15" text-anchor="middle" fill="#334155">Una batería de muchas pruebas obliga a decidir antes cómo se controlan las falsas alarmas.</text></svg>

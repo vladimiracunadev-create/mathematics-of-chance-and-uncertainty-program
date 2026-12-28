@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Dos costos de la separación: interfaz ancha y cadena de dependencias</title>
+<desc>A la izquierda, el alcance de la puerta de entrada si se compromete: 40 con una interfaz estrecha hacia identidad y 80 con una interfaz ancha. A la derecha, la disponibilidad de una cadena de servicios al 99,9 por ciento cada uno: 99,9 por ciento con uno, 99,7 por ciento con tres y 99,4 por ciento con seis, equivalentes a unas 8,8, 26,3 y 52,4 horas de indisponibilidad al año.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="260" y="40" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Una interfaz ancha deshace la separación</text>
+<text x="260" y="64" font-size="15" text-anchor="middle" fill="#334155">Alcance de la puerta si se compromete</text>
+<rect x="100" y="260" width="110" height="160" fill="#15803d"/><text x="155" y="250" font-size="16" text-anchor="middle" fill="#0f172a">40</text>
+<rect x="310" y="100" width="110" height="320" fill="#dc2626"/><text x="365" y="90" font-size="16" text-anchor="middle" fill="#0f172a">80</text>
+<line x1="60" y1="420" x2="460" y2="420" stroke="#334155" stroke-width="2"/>
+<text x="155" y="446" font-size="15" text-anchor="middle" fill="#0f172a">estrecha</text>
+<text x="365" y="446" font-size="15" text-anchor="middle" fill="#0f172a">ancha</text>
+<text x="260" y="476" font-size="15" text-anchor="middle" fill="#0f172a">Estrecha: solo pregunta «¿verificada?».</text>
+<text x="260" y="500" font-size="15" text-anchor="middle" fill="#0f172a">Ancha: puede leer datos personales.</text>
+<line x1="500" y1="70" x2="500" y2="520" stroke="#94a3b8" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="750" y="40" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Más eslabones, menos disponibilidad</text>
+<text x="750" y="64" font-size="15" text-anchor="middle" fill="#334155">Cada servicio al 99,9 %; la operación necesita a todos</text>
+<rect x="560" y="260" width="100" height="160" fill="#15803d"/><text x="610" y="250" font-size="16" text-anchor="middle" fill="#0f172a">99,9 %</text>
+<rect x="690" y="200" width="100" height="220" fill="#ea580c"/><text x="740" y="190" font-size="16" text-anchor="middle" fill="#0f172a">99,7 %</text>
+<rect x="820" y="130" width="100" height="290" fill="#dc2626"/><text x="870" y="120" font-size="16" text-anchor="middle" fill="#0f172a">99,4 %</text>
+<line x1="540" y1="420" x2="950" y2="420" stroke="#334155" stroke-width="2"/>
+<text x="610" y="446" font-size="15" text-anchor="middle" fill="#0f172a">1 servicio</text>
+<text x="740" y="446" font-size="15" text-anchor="middle" fill="#0f172a">3 servicios</text>
+<text x="870" y="446" font-size="15" text-anchor="middle" fill="#0f172a">6 servicios</text>
+<text x="750" y="476" font-size="15" text-anchor="middle" fill="#0f172a">Unas 8,8, 26,3 y 52,4 horas al año sin servicio.</text>
+<text x="750" y="500" font-size="15" text-anchor="middle" fill="#0f172a">La altura de las barras es ilustrativa, no a escala.</text>
+</svg>

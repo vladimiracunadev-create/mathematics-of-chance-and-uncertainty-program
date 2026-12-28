@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Recorrido de una solicitud de cambio de configuración</title>
+<desc>Cinco pasos en cadena: solicitud, clasificación de riesgo, aprobaciones de personas distintas del autor, ventana horaria para riesgo alto y aplicación con registro de huellas antes y después. Cualquier incumplimiento desvía la solicitud a rechazada, y también queda registrada.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un cambio pasa por controles antes de existir</text>
+<rect x="20" y="110" width="170" height="110" rx="8" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="105" y="148" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">1. Solicitud</text>
+<text x="105" y="176" font-size="16" text-anchor="middle" fill="#0f172a">autor, campo y</text>
+<text x="105" y="198" font-size="16" text-anchor="middle" fill="#0f172a">valor nuevo</text>
+<rect x="215" y="110" width="170" height="110" rx="8" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="300" y="148" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">2. Riesgo</text>
+<text x="300" y="176" font-size="16" text-anchor="middle" fill="#0f172a">bajo, medio o alto</text>
+<text x="300" y="198" font-size="16" text-anchor="middle" fill="#0f172a">según el campo</text>
+<rect x="410" y="110" width="190" height="110" rx="8" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="505" y="148" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">3. Aprobación</text>
+<text x="505" y="176" font-size="16" text-anchor="middle" fill="#0f172a">1 persona distinta</text>
+<text x="505" y="198" font-size="16" text-anchor="middle" fill="#0f172a">(2 si riesgo alto)</text>
+<rect x="625" y="110" width="170" height="110" rx="8" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="710" y="148" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">4. Ventana</text>
+<text x="710" y="176" font-size="16" text-anchor="middle" fill="#0f172a">riesgo alto solo</text>
+<text x="710" y="198" font-size="16" text-anchor="middle" fill="#0f172a">entre 2 y 4 horas</text>
+<rect x="820" y="110" width="160" height="110" rx="8" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="900" y="148" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">5. Aplicar</text>
+<text x="900" y="176" font-size="16" text-anchor="middle" fill="#0f172a">cambia la</text>
+<text x="900" y="198" font-size="16" text-anchor="middle" fill="#0f172a">configuración</text>
+<line x1="190" y1="165" x2="215" y2="165" stroke="#334155" stroke-width="3"/>
+<line x1="385" y1="165" x2="410" y2="165" stroke="#334155" stroke-width="3"/>
+<line x1="600" y1="165" x2="625" y2="165" stroke="#334155" stroke-width="3"/>
+<line x1="795" y1="165" x2="820" y2="165" stroke="#334155" stroke-width="3"/>
+<line x1="505" y1="220" x2="505" y2="290" stroke="#b91c1c" stroke-width="3" stroke-dasharray="8 6"/>
+<line x1="710" y1="220" x2="710" y2="270" stroke="#b91c1c" stroke-width="3" stroke-dasharray="8 6"/>
+<line x1="710" y1="270" x2="560" y2="270" stroke="#b91c1c" stroke-width="3" stroke-dasharray="8 6"/>
+<line x1="560" y1="270" x2="560" y2="290" stroke="#b91c1c" stroke-width="3" stroke-dasharray="8 6"/>
+<rect x="320" y="290" width="360" height="70" rx="8" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="500" y="320" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Rechazado, con su motivo</text>
+<text x="500" y="344" font-size="16" text-anchor="middle" fill="#0f172a">la configuración no cambia</text>
+<line x1="900" y1="220" x2="900" y2="400" stroke="#334155" stroke-width="3"/>
+<line x1="500" y1="360" x2="500" y2="400" stroke="#334155" stroke-width="3"/>
+<rect x="120" y="400" width="760" height="120" rx="10" fill="#e9d5ff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="436" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Registro de solo añadir, encadenado por huellas</text>
+<text x="500" y="466" font-size="16" text-anchor="middle" fill="#0f172a">autor, campo, riesgo, estado, motivo, huella de la configuración antes y después</text>
+<text x="500" y="494" font-size="16" text-anchor="middle" fill="#0f172a">Se anotan tanto los cambios aplicados como los rechazados</text>
+<line x1="880" y1="400" x2="900" y2="400" stroke="#334155" stroke-width="3"/>
+</svg>

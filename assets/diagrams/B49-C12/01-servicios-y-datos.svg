@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Siete servicios con sus datos y sus llamadas autorizadas</title>
+<desc>Una puerta de entrada llama a identidad, sesiones, billetera y motor de juego. Motor, billetera e identidad solo anexan al registro. Auditoría lee el registro. Cada servicio guarda una sola clase de datos con su valor de exposición: datos personales 40, saldos 30, reglas 15, sesiones 10, registros 5.</desc>
+<defs><marker id="f" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="#334155"/></marker></defs>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="34" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Cada servicio guarda una clase de datos</text>
+<rect x="380" y="56" width="240" height="62" rx="10" fill="#ffe8cc" stroke="#d9480f" stroke-width="2"/>
+<text x="500" y="84" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Puerta de entrada</text>
+<text x="500" y="106" font-size="14" text-anchor="middle" fill="#0f172a">sin datos propios</text>
+<line x1="440" y1="118" x2="140" y2="198" stroke="#334155" stroke-width="2" marker-end="url(#f)"/>
+<line x1="470" y1="118" x2="380" y2="198" stroke="#334155" stroke-width="2" marker-end="url(#f)"/>
+<line x1="530" y1="118" x2="620" y2="198" stroke="#334155" stroke-width="2" marker-end="url(#f)"/>
+<line x1="560" y1="118" x2="860" y2="198" stroke="#334155" stroke-width="2" marker-end="url(#f)"/>
+<rect x="30" y="200" width="220" height="104" rx="10" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="140" y="230" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Identidad</text>
+<text x="140" y="258" font-size="15" text-anchor="middle" fill="#0f172a">datos personales</text>
+<text x="140" y="282" font-size="15" text-anchor="middle" fill="#0f172a">valor 40</text>
+<rect x="270" y="200" width="220" height="104" rx="10" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="380" y="230" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Sesiones</text>
+<text x="380" y="258" font-size="15" text-anchor="middle" fill="#0f172a">fichas de sesión</text>
+<text x="380" y="282" font-size="15" text-anchor="middle" fill="#0f172a">valor 10</text>
+<rect x="510" y="200" width="220" height="104" rx="10" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="620" y="230" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Billetera</text>
+<text x="620" y="258" font-size="15" text-anchor="middle" fill="#0f172a">saldos ficticios</text>
+<text x="620" y="282" font-size="15" text-anchor="middle" fill="#0f172a">valor 30</text>
+<rect x="750" y="200" width="220" height="104" rx="10" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="860" y="230" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Motor de juego</text>
+<text x="860" y="258" font-size="15" text-anchor="middle" fill="#0f172a">reglas y tablas</text>
+<text x="860" y="282" font-size="15" text-anchor="middle" fill="#0f172a">valor 15</text>
+<line x1="140" y1="304" x2="400" y2="400" stroke="#334155" stroke-width="2" marker-end="url(#f)"/>
+<line x1="620" y1="304" x2="540" y2="400" stroke="#334155" stroke-width="2" marker-end="url(#f)"/>
+<line x1="860" y1="304" x2="600" y2="400" stroke="#334155" stroke-width="2" marker-end="url(#f)"/>
+<text x="260" y="378" font-size="14" fill="#334155">solo anexan</text>
+<rect x="380" y="402" width="260" height="104" rx="10" fill="#ede9fe" stroke="#6d28d9" stroke-width="2"/>
+<text x="510" y="432" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Registro de eventos</text>
+<text x="510" y="460" font-size="15" text-anchor="middle" fill="#0f172a">solo de anexar</text>
+<text x="510" y="484" font-size="15" text-anchor="middle" fill="#0f172a">valor 5</text>
+<rect x="760" y="402" width="210" height="104" rx="10" fill="#fef9c3" stroke="#a16207" stroke-width="2"/>
+<text x="865" y="432" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Auditoría</text>
+<text x="865" y="460" font-size="15" text-anchor="middle" fill="#0f172a">lectura del registro</text>
+<text x="865" y="484" font-size="15" text-anchor="middle" fill="#0f172a">sin escribir</text>
+<line x1="760" y1="454" x2="645" y2="454" stroke="#a16207" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#f)"/>
+<text x="20" y="470" font-size="15" fill="#0f172a">Continua: llamada autorizada.</text>
+<text x="20" y="494" font-size="15" fill="#0f172a">Discontinua: lectura.</text>
+</svg>

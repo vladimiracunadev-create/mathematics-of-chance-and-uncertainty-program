@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Probabilidad posterior de estar dentro según las señales observadas</title>
+<desc>Seis barras horizontales con la probabilidad de estar dentro del territorio. Solo la dirección de red dice dentro: 0,9771. Con zona horaria también: 0,9897. Con las tres señales: 0,9995. Con la zona horaria discrepando: 0,9929. Con la posición discrepando: 0,6694. Con las tres diciendo fuera: 0,0020. Dos líneas marcan los umbrales 0,5 y 0,99.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Una sola señal que discrepa baja mucho la confianza</text>
+<line x1="320" y1="80" x2="320" y2="450" stroke="#334155" stroke-width="2"/>
+<line x1="600" y1="75" x2="600" y2="455" stroke="#2563eb" stroke-width="2" stroke-dasharray="8 6"/>
+<line x1="874" y1="75" x2="874" y2="455" stroke="#dc2626" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="600" y="472" font-size="16" text-anchor="middle" fill="#2563eb">umbral 0,5</text>
+<text x="874" y="472" font-size="16" text-anchor="middle" fill="#dc2626">umbral 0,99</text>
+<text x="310" y="112" font-size="16" text-anchor="end" fill="#0f172a">red</text>
+<rect x="320" y="90" width="547" height="36" fill="#93c5fd" stroke="#334155"/>
+<text x="890" y="114" font-size="16" fill="#0f172a">0,9771</text>
+<text x="310" y="170" font-size="16" text-anchor="end" fill="#0f172a">red, zona</text>
+<rect x="320" y="148" width="554" height="36" fill="#93c5fd" stroke="#334155"/>
+<text x="890" y="172" font-size="16" fill="#0f172a">0,9897</text>
+<text x="310" y="228" font-size="16" text-anchor="end" fill="#0f172a">red, zona, posición</text>
+<rect x="320" y="206" width="560" height="36" fill="#86efac" stroke="#334155"/>
+<text x="893" y="230" font-size="16" fill="#0f172a">0,9995</text>
+<text x="310" y="286" font-size="16" text-anchor="end" fill="#0f172a">zona discrepa</text>
+<rect x="320" y="264" width="556" height="36" fill="#93c5fd" stroke="#334155"/>
+<text x="893" y="288" font-size="16" fill="#0f172a">0,9929</text>
+<text x="310" y="344" font-size="16" text-anchor="end" fill="#0f172a">posición discrepa</text>
+<rect x="320" y="322" width="375" height="36" fill="#fde68a" stroke="#334155"/>
+<text x="710" y="346" font-size="16" fill="#0f172a">0,6694</text>
+<text x="310" y="402" font-size="16" text-anchor="end" fill="#0f172a">las tres dicen fuera</text>
+<rect x="320" y="380" width="2" height="36" fill="#fca5a5" stroke="#334155"/>
+<text x="335" y="404" font-size="16" fill="#0f172a">0,0020</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#475569">Valores calculados con fiabilidades inventadas y señales supuestas independientes.</text>
+</svg>

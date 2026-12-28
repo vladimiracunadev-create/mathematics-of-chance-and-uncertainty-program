@@ -3,9 +3,9 @@
 
 # 📘 Bloque 52 — Datos hípicos
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 1177 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 1203 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-1177-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-1203-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -118,28 +118,28 @@ Las clases se numeran de forma consecutiva, de C01 a C24, en el mismo orden en q
 <!-- clases:inicio -->
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
-| [B52-C01 — Identificadores](B52-C01.md) | 📝 ficha (por desarrollar) | B21, B51, B72 |
-| [B52-C02 — Historial](B52-C02.md) | 📝 ficha (por desarrollar) | B21, B51, B72 |
-| [B52-C03 — Variables temporales](B52-C03.md) | 📝 ficha (por desarrollar) | B21, B51, B72 |
-| [B52-C04 — Ausentes](B52-C04.md) | 📝 ficha (por desarrollar) | B21, B51, B72 |
+| [B52-C01 — Identificadores](B52-C01.md) | ✅ desarrollada | B21, B51, B72 |
+| [B52-C02 — Historial](B52-C02.md) | ✅ desarrollada | B21, B51, B72 |
+| [B52-C03 — Variables temporales](B52-C03.md) | ✅ desarrollada | B21, B51, B72 |
+| [B52-C04 — Ausentes](B52-C04.md) | ✅ desarrollada | B21, B51, B72 |
 | [B52-C05 — Datos censurados](B52-C05.md) | 📝 ficha (por desarrollar) | B21, B51, B72 |
 | [B52-C06 — Calidad](B52-C06.md) | 📝 ficha (por desarrollar) | B21, B51, B72 |
-| [B52-C07 — Deriva](B52-C07.md) | 📝 ficha (por desarrollar) | B21, B51, B72 |
-| [B52-C08 — Sesgo de selección](B52-C08.md) | 📝 ficha (por desarrollar) | B21, B51, B72 |
-| [B52-C09 — Licencias](B52-C09.md) | 📝 ficha (por desarrollar) | B21, B51, B72 |
+| [B52-C07 — Deriva](B52-C07.md) | ✅ desarrollada | B21, B51, B72 |
+| [B52-C08 — Sesgo de selección](B52-C08.md) | ✅ desarrollada | B21, B51, B72 |
+| [B52-C09 — Licencias](B52-C09.md) | ✅ desarrollada | B21, B51, B72 |
 | [B52-C10 — Datasets sintéticos](B52-C10.md) | 📝 ficha (por desarrollar) | B21, B51, B72 |
 | [B52-C11 — Modelo relacional caballo-carrera-participante](B52-C11.md) | 📝 ficha (por desarrollar) | B21, B51, B72 |
 | [B52-C12 — Deduplicación de identidades](B52-C12.md) | 📝 ficha (por desarrollar) | B21, B51, B72 |
-| [B52-C13 — Cambios de nombre y trazabilidad](B52-C13.md) | 📝 ficha (por desarrollar) | B21, B51, B72 |
-| [B52-C14 — Normalización de superficies y distancias](B52-C14.md) | 📝 ficha (por desarrollar) | B21, B51, B72 |
-| [B52-C15 — Tiempos y unidades](B52-C15.md) | 📝 ficha (por desarrollar) | B21, B51, B72 |
+| [B52-C13 — Cambios de nombre y trazabilidad](B52-C13.md) | ✅ desarrollada | B21, B51, B72 |
+| [B52-C14 — Normalización de superficies y distancias](B52-C14.md) | ✅ desarrollada | B21, B51, B72 |
+| [B52-C15 — Tiempos y unidades](B52-C15.md) | ✅ desarrollada | B21, B51, B72 |
 | [B52-C16 — Fecha de disponibilidad de cada variable](B52-C16.md) | 📝 ficha (por desarrollar) | B21, B51, B72 |
 | [B52-C17 — Datos faltantes no aleatorios](B52-C17.md) | 📝 ficha (por desarrollar) | B21, B51, B72 |
 | [B52-C18 — Resultados anulados y revisiones](B52-C18.md) | 📝 ficha (por desarrollar) | B21, B51, B72 |
-| [B52-C19 — Separación temporal entrenamiento-prueba](B52-C19.md) | 📝 ficha (por desarrollar) | B21, B51, B72 |
-| [B52-C20 — Variables derivadas sin fuga](B52-C20.md) | 📝 ficha (por desarrollar) | B21, B51, B72 |
-| [B52-C21 — Calidad y contratos de datos](B52-C21.md) | 📝 ficha (por desarrollar) | B21, B51, B72 |
-| [B52-C22 — Linaje de fuentes y versiones](B52-C22.md) | 📝 ficha (por desarrollar) | B21, B51, B72 |
+| [B52-C19 — Separación temporal entrenamiento-prueba](B52-C19.md) | ✅ desarrollada | B21, B51, B72 |
+| [B52-C20 — Variables derivadas sin fuga](B52-C20.md) | ✅ desarrollada | B21, B51, B72 |
+| [B52-C21 — Calidad y contratos de datos](B52-C21.md) | ✅ desarrollada | B21, B51, B72 |
+| [B52-C22 — Linaje de fuentes y versiones](B52-C22.md) | ✅ desarrollada | B21, B51, B72 |
 | [B52-C23 — Licencias y protección de datos](B52-C23.md) | 📝 ficha (por desarrollar) | B21, B51, B72 |
 | [B52-C24 — Conjuntos sintéticos de referencia](B52-C24.md) | 📝 ficha (por desarrollar) | B21, B51, B72 |
 <!-- clases:fin -->

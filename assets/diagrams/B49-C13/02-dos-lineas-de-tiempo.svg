@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Caducidad por inactividad y caducidad absoluta en dos sesiones</title>
+<desc>Dos líneas de tiempo en minutos. Ana inicia sesión en 0, hace peticiones en 5 y 18, y su petición en 40 se deniega por inactividad porque pasaron 22 minutos. Beto hace una petición cada 10 minutos hasta 480, y su petición en 490 se deniega por caducidad absoluta aunque estaba activo.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Dos reglas de tiempo con efectos distintos</text>
+<text x="500" y="62" font-size="15" text-anchor="middle" fill="#334155">Inactividad máxima de 15 minutos y duración absoluta máxima de 480 minutos</text>
+<text x="40" y="130" font-size="18" fill="#0f172a" font-weight="bold">Ana: se detiene por inactividad</text>
+<line x1="60" y1="190" x2="940" y2="190" stroke="#334155" stroke-width="2"/>
+<line x1="60" y1="182" x2="60" y2="198" stroke="#334155" stroke-width="2"/>
+<line x1="500" y1="182" x2="500" y2="198" stroke="#334155" stroke-width="2"/>
+<line x1="940" y1="182" x2="940" y2="198" stroke="#334155" stroke-width="2"/>
+<text x="60" y="222" font-size="14" text-anchor="middle" fill="#0f172a">0</text>
+<text x="500" y="222" font-size="14" text-anchor="middle" fill="#0f172a">240</text>
+<text x="940" y="222" font-size="14" text-anchor="middle" fill="#0f172a">480 min</text>
+<circle cx="60" cy="190" r="9" fill="#15803d"/>
+<circle cx="70" cy="190" r="9" fill="#15803d"/>
+<circle cx="93" cy="190" r="9" fill="#15803d"/>
+<circle cx="133" cy="190" r="10" fill="#dc2626"/>
+<text x="40" y="160" font-size="15" text-anchor="start" fill="#15803d">0, 5 y 18: permitidas</text>
+<text x="230" y="160" font-size="15" text-anchor="start" fill="#b91c1c">40: denegada (22 min sin actividad)</text>
+<text x="40" y="300" font-size="18" fill="#0f172a" font-weight="bold">Beto: se detiene por caducidad absoluta</text>
+<line x1="60" y1="360" x2="940" y2="360" stroke="#334155" stroke-width="2"/>
+<line x1="60" y1="352" x2="60" y2="368" stroke="#334155" stroke-width="2"/>
+<line x1="500" y1="352" x2="500" y2="368" stroke="#334155" stroke-width="2"/>
+<line x1="940" y1="352" x2="940" y2="368" stroke="#334155" stroke-width="2"/>
+<text x="60" y="392" font-size="14" text-anchor="middle" fill="#0f172a">0</text>
+<text x="500" y="392" font-size="14" text-anchor="middle" fill="#0f172a">240</text>
+<text x="940" y="392" font-size="14" text-anchor="middle" fill="#0f172a">480 min</text>
+<line x1="80" y1="360" x2="940" y2="360" stroke="#15803d" stroke-width="8" stroke-linecap="round"/>
+<text x="500" y="332" font-size="15" text-anchor="middle" fill="#15803d">48 peticiones, una cada 10 minutos: todas permitidas</text>
+<circle cx="960" cy="360" r="10" fill="#dc2626"/>
+<text x="780" y="430" font-size="15" text-anchor="middle" fill="#b91c1c">490: denegada por caducidad absoluta</text>
+<line x1="960" y1="372" x2="960" y2="410" stroke="#b91c1c" stroke-width="2"/>
+<rect x="40" y="460" width="920" height="80" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="492" font-size="16" text-anchor="middle" fill="#0f172a">La inactividad protege a quien se va y deja el equipo abierto. La caducidad absoluta limita</text>
+<text x="500" y="518" font-size="16" text-anchor="middle" fill="#0f172a">cuánto vale una ficha robada, aunque quien la use mantenga actividad constante.</text>
+</svg>

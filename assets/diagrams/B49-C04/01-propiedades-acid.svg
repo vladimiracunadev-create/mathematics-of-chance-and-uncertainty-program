@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Las cuatro propiedades de una transacción: atomicidad, consistencia, aislamiento y durabilidad</title>
+<desc>Cuatro tarjetas en fila. Atomicidad: todo o nada. Consistencia: se cumplen las reglas antes y después. Aislamiento: lo no confirmado no se ve desde fuera. Durabilidad: lo confirmado se conserva ante caídas. Cada tarjeta indica la demostración del laboratorio.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cuatro garantías de una transacción</text>
+<rect x="25" y="80" width="225" height="380" rx="10" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="137" y="120" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Atomicidad</text>
+<text x="137" y="170" font-size="16" text-anchor="middle" fill="#0f172a">Todo o nada:</text>
+<text x="137" y="196" font-size="16" text-anchor="middle" fill="#0f172a">los pasos se aplican</text>
+<text x="137" y="222" font-size="16" text-anchor="middle" fill="#0f172a">completos o ninguno</text>
+<text x="137" y="300" font-size="16" text-anchor="middle" fill="#475569">Laboratorio:</text>
+<text x="137" y="326" font-size="16" text-anchor="middle" fill="#0f172a">con caída a medias,</text>
+<text x="137" y="352" font-size="16" text-anchor="middle" fill="#0f172a">el total sigue en 600</text>
+<rect x="265" y="80" width="225" height="380" rx="10" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="377" y="120" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Consistencia</text>
+<text x="377" y="170" font-size="16" text-anchor="middle" fill="#0f172a">Las reglas se cumplen</text>
+<text x="377" y="196" font-size="16" text-anchor="middle" fill="#0f172a">antes y después,</text>
+<text x="377" y="222" font-size="16" text-anchor="middle" fill="#0f172a">nunca un saldo negativo</text>
+<text x="377" y="300" font-size="16" text-anchor="middle" fill="#475569">Laboratorio:</text>
+<text x="377" y="326" font-size="16" text-anchor="middle" fill="#0f172a">mover 500 con saldo</text>
+<text x="377" y="352" font-size="16" text-anchor="middle" fill="#0f172a">70 es rechazado</text>
+<rect x="505" y="80" width="225" height="380" rx="10" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="617" y="120" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Aislamiento</text>
+<text x="617" y="170" font-size="16" text-anchor="middle" fill="#0f172a">Lo que no se ha</text>
+<text x="617" y="196" font-size="16" text-anchor="middle" fill="#0f172a">confirmado no se ve</text>
+<text x="617" y="222" font-size="16" text-anchor="middle" fill="#0f172a">desde otra conexión</text>
+<text x="617" y="300" font-size="16" text-anchor="middle" fill="#475569">Laboratorio:</text>
+<text x="617" y="326" font-size="16" text-anchor="middle" fill="#0f172a">B ve 100 y luego 70,</text>
+<text x="617" y="352" font-size="16" text-anchor="middle" fill="#0f172a">tras confirmar A</text>
+<rect x="745" y="80" width="230" height="380" rx="10" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="860" y="120" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Durabilidad</text>
+<text x="860" y="170" font-size="16" text-anchor="middle" fill="#0f172a">Lo confirmado se</text>
+<text x="860" y="196" font-size="16" text-anchor="middle" fill="#0f172a">conserva aunque</text>
+<text x="860" y="222" font-size="16" text-anchor="middle" fill="#0f172a">el sistema se caiga</text>
+<text x="860" y="300" font-size="16" text-anchor="middle" fill="#475569">Se apoya en registros</text>
+<text x="860" y="326" font-size="16" text-anchor="middle" fill="#475569">escritos antes de</text>
+<text x="860" y="352" font-size="16" text-anchor="middle" fill="#475569">confirmar</text>
+<text x="500" y="510" font-size="16" text-anchor="middle" fill="#475569">Juntas evitan que un fallo a medias deje saldos que nadie puede explicar.</text>
+</svg>

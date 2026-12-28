@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Qué detecta la cadena de huellas con y sin ancla externa</title>
+<desc>Tabla de cuatro manipulaciones por dos condiciones. Alterar un dato y borrar un evento intermedio se detectan siempre. Truncar el final y reescribir toda la cadena no se detectan sin ancla externa y sí se detectan con ella.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La cadena sola no basta: hace falta un ancla fuera de ella</text>
+<rect x="40" y="90" width="360" height="60" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="220" y="127" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Manipulación</text>
+<rect x="400" y="90" width="270" height="60" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="535" y="127" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Sin ancla externa</text>
+<rect x="670" y="90" width="290" height="60" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="815" y="127" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Con ancla externa</text>
+<rect x="40" y="150" width="360" height="80" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="220" y="197" font-size="16" text-anchor="middle" fill="#0f172a">Alterar un dato de un evento</text>
+<rect x="400" y="150" width="270" height="80" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="535" y="197" font-size="16" text-anchor="middle" fill="#0f172a">detectada (índice 1)</text>
+<rect x="670" y="150" width="290" height="80" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="815" y="197" font-size="16" text-anchor="middle" fill="#0f172a">detectada</text>
+<rect x="40" y="230" width="360" height="80" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="220" y="277" font-size="16" text-anchor="middle" fill="#0f172a">Borrar un evento intermedio</text>
+<rect x="400" y="230" width="270" height="80" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="535" y="277" font-size="16" text-anchor="middle" fill="#0f172a">detectada (índice 1)</text>
+<rect x="670" y="230" width="290" height="80" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="815" y="277" font-size="16" text-anchor="middle" fill="#0f172a">detectada</text>
+<rect x="40" y="310" width="360" height="80" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="220" y="357" font-size="16" text-anchor="middle" fill="#0f172a">Truncar el final del registro</text>
+<rect x="400" y="310" width="270" height="80" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="535" y="357" font-size="16" text-anchor="middle" fill="#0f172a">NO detectada</text>
+<rect x="670" y="310" width="290" height="80" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="815" y="357" font-size="16" text-anchor="middle" fill="#0f172a">detectada (la huella final difiere)</text>
+<rect x="40" y="390" width="360" height="80" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="220" y="437" font-size="16" text-anchor="middle" fill="#0f172a">Recalcular toda la cadena</text>
+<rect x="400" y="390" width="270" height="80" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="535" y="437" font-size="16" text-anchor="middle" fill="#0f172a">NO detectada</text>
+<rect x="670" y="390" width="290" height="80" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="815" y="437" font-size="16" text-anchor="middle" fill="#0f172a">detectada (la huella final difiere)</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#475569">El ancla es la huella final guardada en un lugar que el atacante no controla.</text>
+</svg>
