@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Embudo de alertas de una simulación de integridad</title>
+<desc>Embudo con cuatro recuadros: 50.000 carreras simuladas de las que 100 están manipuladas; 610 alertas con umbral 3; 64 alertas reales y 546 falsas. Debajo, el valor predictivo positivo de 0,1049 y las 36 manipulaciones no detectadas.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Más de nueve de cada diez alertas son falsas</text>
+<text x="500" y="68" font-size="16" text-anchor="middle" fill="#475569">Datos sintéticos, umbral z = 3, ocho caballos por carrera</text>
+
+<rect x="100" y="90" width="800" height="80" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="500" y="125" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">50.000 carreras simuladas</text>
+<text x="500" y="152" font-size="16" text-anchor="middle" fill="#0f172a">100 de ellas manipuladas: tasa base de 0,2 %</text>
+
+<polygon points="450,178 550,178 500,200" fill="#0f172a"/>
+
+<rect x="250" y="208" width="500" height="80" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="500" y="243" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">610 alertas</text>
+<text x="500" y="270" font-size="16" text-anchor="middle" fill="#0f172a">el detector marca estas carreras para revisión</text>
+
+<polygon points="340,296 400,296 370,318" fill="#0f172a"/>
+<polygon points="590,296 650,296 620,318" fill="#0f172a"/>
+
+<rect x="250" y="326" width="240" height="100" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="370" y="364" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">64 reales</text>
+<text x="370" y="394" font-size="16" text-anchor="middle" fill="#0f172a">manipulación simulada</text>
+
+<rect x="500" y="326" width="250" height="100" fill="#fca5a5" stroke="#334155" stroke-width="2"/>
+<text x="625" y="364" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">546 falsas</text>
+<text x="625" y="394" font-size="16" text-anchor="middle" fill="#0f172a">carreras normales marcadas</text>
+
+<text x="500" y="470" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Valor predictivo positivo: 64 / 610 = 0,1049</text>
+<text x="500" y="500" font-size="16" text-anchor="middle" fill="#0f172a">Además, 36 de las 100 manipulaciones simuladas no fueron detectadas</text>
+<text x="500" y="528" font-size="16" text-anchor="middle" fill="#475569">Una alerta es un motivo para revisar el contexto, no una prueba</text>
+</svg>

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cadena de seis pasos de liquidación de un fondo</title>
+<desc>Seis recuadros numerados que muestran el orden de liquidación con los números del reglamento alfa y un favorito con el 85 por ciento del dinero: devoluciones, deducción, reparto entre ganadores, pago exacto, redondeo y pago mínimo con complemento.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Seis pasos, seis puntos donde los reglamentos pueden diferir</text>
+<text x="500" y="70" font-size="16" text-anchor="middle" fill="#475569">Ejemplo con el reglamento alfa: fondo de 100.000 con el favorito en 85.000</text>
+
+<rect x="40" y="100" width="270" height="160" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="175" y="135" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">1. Devoluciones</text>
+<text x="175" y="170" font-size="16" text-anchor="middle" fill="#0f172a">Se devuelve el dinero</text>
+<text x="175" y="192" font-size="16" text-anchor="middle" fill="#0f172a">de los retirados</text>
+<text x="175" y="228" font-size="16" text-anchor="middle" fill="#0f172a">Fondo vivo: 100.000</text>
+
+<rect x="365" y="100" width="270" height="160" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="500" y="135" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">2. Deducción</text>
+<text x="500" y="170" font-size="16" text-anchor="middle" fill="#0f172a">Se retira un porcentaje</text>
+<text x="500" y="192" font-size="16" text-anchor="middle" fill="#0f172a">del fondo vivo</text>
+<text x="500" y="228" font-size="16" text-anchor="middle" fill="#0f172a">15 % retirado, neto 85.000</text>
+
+<rect x="690" y="100" width="270" height="160" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="825" y="135" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">3. Reparto</text>
+<text x="825" y="170" font-size="16" text-anchor="middle" fill="#0f172a">Se decide qué parte del</text>
+<text x="825" y="192" font-size="16" text-anchor="middle" fill="#0f172a">neto toca a cada ganador</text>
+<text x="825" y="228" font-size="16" text-anchor="middle" fill="#0f172a">Un ganador: 85.000</text>
+
+<rect x="40" y="320" width="270" height="160" fill="#fbcfe8" stroke="#334155" stroke-width="2"/>
+<text x="175" y="355" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">4. Pago exacto</text>
+<text x="175" y="390" font-size="16" text-anchor="middle" fill="#0f172a">Reparto dividido entre</text>
+<text x="175" y="412" font-size="16" text-anchor="middle" fill="#0f172a">el dinero del ganador</text>
+<text x="175" y="448" font-size="16" text-anchor="middle" fill="#0f172a">85.000 / 85.000 = 1,00</text>
+
+<rect x="365" y="320" width="270" height="160" fill="#ddd6fe" stroke="#334155" stroke-width="2"/>
+<text x="500" y="355" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">5. Redondeo</text>
+<text x="500" y="390" font-size="16" text-anchor="middle" fill="#0f172a">Se trunca al paso y el</text>
+<text x="500" y="412" font-size="16" text-anchor="middle" fill="#0f172a">resto queda en el fondo</text>
+<text x="500" y="448" font-size="16" text-anchor="middle" fill="#0f172a">Paso 0,10: queda 1,00</text>
+
+<rect x="690" y="320" width="270" height="160" fill="#fed7aa" stroke="#334155" stroke-width="2"/>
+<text x="825" y="355" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">6. Pago mínimo</text>
+<text x="825" y="390" font-size="16" text-anchor="middle" fill="#0f172a">Si el pago es menor, el</text>
+<text x="825" y="412" font-size="16" text-anchor="middle" fill="#0f172a">organizador completa</text>
+<text x="825" y="448" font-size="16" text-anchor="middle" fill="#0f172a">Mínimo 1,05: completa 4.250</text>
+
+<line x1="310" y1="180" x2="355" y2="180" stroke="#0f172a" stroke-width="3"/>
+<polygon points="365,180 352,173 352,187" fill="#0f172a"/>
+<line x1="635" y1="180" x2="680" y2="180" stroke="#0f172a" stroke-width="3"/>
+<polygon points="690,180 677,173 677,187" fill="#0f172a"/>
+<polyline points="825,260 825,290 175,290 175,310" fill="none" stroke="#0f172a" stroke-width="3"/>
+<polygon points="175,320 168,307 182,307" fill="#0f172a"/>
+<line x1="310" y1="400" x2="355" y2="400" stroke="#0f172a" stroke-width="3"/>
+<polygon points="365,400 352,393 352,407" fill="#0f172a"/>
+<line x1="635" y1="400" x2="680" y2="400" stroke="#0f172a" stroke-width="3"/>
+<polygon points="690,400 677,393 677,407" fill="#0f172a"/>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#0f172a">El orden importa: el redondeo va antes del mínimo y cambia el complemento</text>
+</svg>

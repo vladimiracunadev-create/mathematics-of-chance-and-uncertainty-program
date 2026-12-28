@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Probabilidad de terminar por encima de lo apostado según el número de apuestas</title>
+<desc>Barras con la probabilidad exacta de que el resultado neto sea positivo tras N apuestas de una unidad, cada una con probabilidad de ganar 0,20 y dividendo 4,10. Con 10 apuestas es 0,3222, con 50 es 0,1861, con 200 es 0,0690 y con 1000 es 0,0004.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cuantas más apuestas, menos probable es ir por encima</text>
+<line x1="100" y1="440" x2="900" y2="440" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="90" x2="100" y2="440" stroke="#334155" stroke-width="2"/>
+<text x="90" y="446" font-size="16" text-anchor="end" fill="#475569">0</text>
+<text x="90" y="266" font-size="16" text-anchor="end" fill="#475569">0,2</text>
+<text x="90" y="96" font-size="16" text-anchor="end" fill="#475569">0,4</text>
+<line x1="100" y1="270" x2="900" y2="270" stroke="#cbd5e1" stroke-dasharray="6 6"/>
+<rect x="150" y="215" width="120" height="225" fill="#38bdf8" stroke="#334155"/>
+<rect x="330" y="310" width="120" height="130" fill="#38bdf8" stroke="#334155"/>
+<rect x="510" y="392" width="120" height="48" fill="#38bdf8" stroke="#334155"/>
+<rect x="690" y="438" width="120" height="2" fill="#38bdf8" stroke="#334155"/>
+<text x="210" y="205" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">0,3222</text>
+<text x="390" y="300" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">0,1861</text>
+<text x="570" y="382" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">0,0690</text>
+<text x="750" y="426" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">0,0004</text>
+<text x="210" y="468" font-size="18" text-anchor="middle" fill="#0f172a">10 apuestas</text>
+<text x="390" y="468" font-size="18" text-anchor="middle" fill="#0f172a">50 apuestas</text>
+<text x="570" y="468" font-size="18" text-anchor="middle" fill="#0f172a">200 apuestas</text>
+<text x="750" y="468" font-size="18" text-anchor="middle" fill="#0f172a">1.000 apuestas</text>
+<text x="500" y="508" font-size="16" text-anchor="middle" fill="#475569">Cada apuesta es de 1 unidad con probabilidad de ganar 0,20, dividendo 4,10 y deducción ficticia del 18 %.</text>
+<text x="500" y="532" font-size="16" text-anchor="middle" fill="#475569">Cálculo binomial exacto. El resultado esperado por unidad apostada es siempre -0,18.</text>
+</svg>

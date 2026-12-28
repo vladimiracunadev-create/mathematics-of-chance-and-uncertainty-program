@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Valor predictivo positivo según la tasa base de manipulación</title>
+<desc>Tres barras para el mismo detector con umbral 3: con tasa base de 2 por ciento el valor predictivo es 0,5449; con 0,2 por ciento es 0,1052; con 0,02 por ciento es 0,0116.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un mismo detector, tres tasas base de manipulación</text>
+<text x="500" y="68" font-size="16" text-anchor="middle" fill="#475569">Sensibilidad 0,6306 y falsas alarmas de 0,01075 por carrera en los tres casos</text>
+<line x1="100" y1="440" x2="900" y2="440" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="140" x2="900" y2="140" stroke="#cbd5e1" stroke-width="1"/>
+<text x="90" y="145" font-size="14" text-anchor="end" fill="#475569">1,0</text>
+<text x="90" y="445" font-size="14" text-anchor="end" fill="#475569">0</text>
+
+<rect x="170" y="276.5" width="170" height="163.5" fill="#4ade80" stroke="#334155" stroke-width="2"/>
+<text x="255" y="266" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">0,5449</text>
+<text x="255" y="470" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Tasa base 2 %</text>
+
+<rect x="415" y="408.4" width="170" height="31.6" fill="#fbbf24" stroke="#334155" stroke-width="2"/>
+<text x="500" y="398" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">0,1052</text>
+<text x="500" y="470" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Tasa base 0,2 %</text>
+
+<rect x="660" y="436.5" width="170" height="3.5" fill="#f87171" stroke="#334155" stroke-width="2"/>
+<text x="745" y="426" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">0,0116</text>
+<text x="745" y="470" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Tasa base 0,02 %</text>
+
+<text x="500" y="515" font-size="16" text-anchor="middle" fill="#0f172a">VPP = b s / (b s + (1 - b) f): cuanto más rara la manipulación, menos fiable la alerta</text>
+</svg>

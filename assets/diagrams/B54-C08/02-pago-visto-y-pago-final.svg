@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Razón entre el pago final y el pago visto en una simulación</title>
+<desc>Cuatro barras con la razón pago final sobre pago visto: percentil 5 igual a 0,7186, mediana 0,9986, media 1,0188 y percentil 95 igual a 1,3892. Una línea horizontal marca la razón uno, es decir, que el pago no cambie.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">El pago visto es el centro de una nube, no un valor fijo</text>
+<text x="500" y="72" font-size="16" text-anchor="middle" fill="#475569">Razón pago final / pago visto, 20.000 escenarios simulados con supuestos ficticios</text>
+<line x1="100" y1="440" x2="940" y2="440" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="100" x2="100" y2="440" stroke="#334155" stroke-width="2"/>
+
+<rect x="150" y="282" width="130" height="158" fill="#fca5a5" stroke="#334155" stroke-width="2"/>
+<text x="215" y="272" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">0,7186</text>
+<text x="215" y="470" font-size="16" text-anchor="middle" fill="#0f172a">Percentil 5</text>
+
+<rect x="340" y="220" width="130" height="220" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="405" y="210" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">0,9986</text>
+<text x="405" y="470" font-size="16" text-anchor="middle" fill="#0f172a">Mediana</text>
+
+<rect x="530" y="216" width="130" height="224" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="595" y="206" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">1,0188</text>
+<text x="595" y="470" font-size="16" text-anchor="middle" fill="#0f172a">Media</text>
+
+<rect x="720" y="134" width="130" height="306" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="785" y="124" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">1,3892</text>
+<text x="785" y="470" font-size="16" text-anchor="middle" fill="#0f172a">Percentil 95</text>
+
+<line x1="100" y1="220" x2="940" y2="220" stroke="#dc2626" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="858" y="212" font-size="16" text-anchor="start" fill="#dc2626">sin cambio</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#0f172a">En el 50,28 % de los escenarios el pago final fue menor que el visto</text>
+</svg>

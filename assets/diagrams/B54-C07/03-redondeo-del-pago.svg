@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Redondeo del pago a favor del fondo</title>
+<desc>Recta numérica con los múltiplos de 0,10 entre 4,50 y 4,80. El pago exacto 4,6111 se trunca a 4,60 y la diferencia de 0,0111 por unidad se queda en el fondo. Debajo, un recuadro explica que el resto promedio es la mitad del paso.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">El pago se trunca y el resto se queda en el fondo</text>
+<line x1="100" y1="220" x2="900" y2="220" stroke="#334155" stroke-width="3"/>
+<line x1="100" y1="205" x2="100" y2="235" stroke="#334155" stroke-width="3"/>
+<line x1="300" y1="205" x2="300" y2="235" stroke="#334155" stroke-width="3"/>
+<line x1="500" y1="205" x2="500" y2="235" stroke="#334155" stroke-width="3"/>
+<line x1="700" y1="205" x2="700" y2="235" stroke="#334155" stroke-width="3"/>
+<line x1="900" y1="205" x2="900" y2="235" stroke="#334155" stroke-width="3"/>
+<text x="100" y="265" font-size="18" text-anchor="middle" fill="#0f172a">4,50</text>
+<text x="300" y="265" font-size="18" text-anchor="middle" fill="#0f172a">4,60</text>
+<text x="500" y="265" font-size="18" text-anchor="middle" fill="#0f172a">4,70</text>
+<text x="700" y="265" font-size="18" text-anchor="middle" fill="#0f172a">4,80</text>
+<text x="900" y="265" font-size="18" text-anchor="middle" fill="#0f172a">4,90</text>
+<rect x="300" y="195" width="22" height="50" fill="#fbbf24" stroke="#334155" stroke-width="1" opacity="0.8"/>
+<circle cx="322" cy="220" r="9" fill="#dc2626" stroke="#0f172a" stroke-width="2"/>
+<text x="322" y="170" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Pago exacto 4,6111</text>
+<line x1="322" y1="178" x2="322" y2="205" stroke="#0f172a" stroke-width="2"/>
+<text x="300" y="305" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Pago publicado 4,60</text>
+<text x="500" y="340" font-size="16" text-anchor="middle" fill="#0f172a">Resto de 0,0111 por unidad: se queda en el fondo (zona amarilla)</text>
+
+<rect x="100" y="380" width="800" height="140" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+<text x="500" y="412" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Con un paso de 0,10 el resto puede ser cualquiera entre 0 y 0,10</text>
+<text x="500" y="445" font-size="16" text-anchor="middle" fill="#0f172a">Si el resto cae con igual probabilidad en cualquier punto, su promedio es la mitad del paso: 0,05</text>
+<text x="500" y="475" font-size="16" text-anchor="middle" fill="#0f172a">Simulación del laboratorio: pérdida media de 0,0501 por unidad</text>
+<text x="500" y="505" font-size="16" text-anchor="middle" fill="#0f172a">Pesa más en proporción cuando el pago es pequeño</text>
+</svg>
