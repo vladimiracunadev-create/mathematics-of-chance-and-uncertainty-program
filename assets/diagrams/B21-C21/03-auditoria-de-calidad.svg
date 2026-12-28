@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Siete pasos de auditoría de calidad antes de resumir una tabla</title>
+<desc>Diagrama de siete cajas numeradas que recorren una tabla sintética de 202 filas: contar, detectar códigos como 999, valores imposibles, unidades mezcladas, duplicados y faltantes, y documentar las decisiones. Una caja final muestra el efecto de limpiar: la media de edad pasa de 60,1 a 50,0 y la de talla de 168,82 a 170,48 centímetros.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Antes de resumir, auditar la tabla</text>
+<text x="500" y="68" font-size="16" text-anchor="middle" fill="#475569">Ejemplo con una tabla sintética de 202 filas, edad y talla en centímetros</text>
+<g fill="#e0f2fe" stroke="#0369a1" stroke-width="2">
+<rect x="40" y="96" width="210" height="150" rx="10"/><rect x="280" y="96" width="210" height="150" rx="10"/><rect x="520" y="96" width="210" height="150" rx="10"/><rect x="760" y="96" width="210" height="150" rx="10"/>
+<rect x="40" y="296" width="210" height="150" rx="10"/><rect x="280" y="296" width="210" height="150" rx="10"/>
+</g>
+<rect x="520" y="296" width="210" height="150" rx="10" fill="#dcfce7" stroke="#166534" stroke-width="2"/>
+<rect x="760" y="296" width="210" height="150" rx="10" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<g fill="#475569" stroke="none">
+<polygon points="252,171 276,171 268,163"/><polygon points="252,171 276,171 268,179"/>
+<polygon points="492,171 516,171 508,163"/><polygon points="492,171 516,171 508,179"/>
+<polygon points="732,171 756,171 748,163"/><polygon points="732,171 756,171 748,179"/>
+<polygon points="252,371 276,371 268,363"/><polygon points="252,371 276,371 268,379"/>
+<polygon points="492,371 516,371 508,363"/><polygon points="492,371 516,371 508,379"/>
+</g>
+<g font-size="19" font-weight="bold" fill="#0f172a">
+<text x="56" y="126">1. Contar</text><text x="296" y="126">2. Códigos 999</text><text x="536" y="126">3. Imposibles</text><text x="776" y="126">4. Unidades</text>
+<text x="56" y="326">5. Duplicados</text><text x="296" y="326">6. Faltantes</text><text x="536" y="326">7. Documentar</text><text x="776" y="326">Efecto de limpiar</text>
+</g>
+<g font-size="16" fill="#334155">
+<text x="56" y="156">Filas: 202.</text><text x="56" y="180">Columnas: id, edad,</text><text x="56" y="204">talla en cm.</text>
+<text x="296" y="156">999 en edad: 2 filas.</text><text x="296" y="180">Un 999 no es una</text><text x="296" y="204">edad: es un código.</text>
+<text x="536" y="156">Edad menor que 0 o</text><text x="536" y="180">mayor que 120: 2</text><text x="536" y="204">filas (−3 y 250).</text>
+<text x="776" y="156">Tallas menores de 3:</text><text x="776" y="180">2 filas, en metros</text><text x="776" y="204">y no en centímetros.</text>
+<text x="56" y="356">Filas idénticas a</text><text x="56" y="380">otra: 2. Se cuentan</text><text x="56" y="404">una sola vez.</text>
+<text x="296" y="356">Talla sin dato: 1.</text><text x="296" y="380">Anotar cuántos y</text><text x="296" y="404">en qué filas.</text>
+<text x="536" y="356">Qué se encontró, qué</text><text x="536" y="380">se decidió y cuántas</text><text x="536" y="404">filas cambiaron.</text>
+<text x="776" y="356">Edad media: 60,1</text><text x="776" y="380">pasa a 50,0.</text><text x="776" y="404">Talla media: 168,82</text><text x="776" y="428">pasa a 170,48 cm.</text>
+</g>
+<rect x="60" y="474" width="880" height="62" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="500" y="500" font-size="17" text-anchor="middle" fill="#0f172a">Ninguna de estas comprobaciones exige una teoría: basta mirar la tabla con paciencia.</text>
+<text x="500" y="524" font-size="17" text-anchor="middle" fill="#0f172a">Lo que se decide al limpiar se anota, porque cambia las cifras que se publican.</text>
+</svg>

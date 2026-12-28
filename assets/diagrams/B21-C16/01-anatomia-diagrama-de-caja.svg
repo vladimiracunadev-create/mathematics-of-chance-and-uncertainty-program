@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Anatomía de un diagrama de caja con quince tiempos de reparto</title>
+<desc>Diagrama de caja horizontal de quince tiempos del turno de noche: mínimo 20, primer cuartil 22,5, mediana 25, tercer cuartil 29, bigote superior 34, valla superior 38,75 y dos puntos fuera de la valla en 45 y 70. El rango intercuartílico es 6,5.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Turno de noche: quince tiempos de reparto (minutos)</text>
+<line x1="80" y1="420" x2="900" y2="420" stroke="#334155" stroke-width="2"/>
+<g stroke="#334155" stroke-width="2">
+<line x1="148" y1="414" x2="148" y2="426"/><line x1="285" y1="414" x2="285" y2="426"/><line x1="422" y1="414" x2="422" y2="426"/>
+<line x1="558" y1="414" x2="558" y2="426"/><line x1="695" y1="414" x2="695" y2="426"/><line x1="832" y1="414" x2="832" y2="426"/>
+</g>
+<g font-size="16" fill="#334155" text-anchor="middle">
+<text x="148" y="448">20</text><text x="285" y="448">30</text><text x="422" y="448">40</text><text x="558" y="448">50</text><text x="695" y="448">60</text><text x="832" y="448">70</text>
+</g>
+<line x1="148" y1="300" x2="340" y2="300" stroke="#0f172a" stroke-width="3"/>
+<line x1="148" y1="285" x2="148" y2="315" stroke="#0f172a" stroke-width="3"/>
+<line x1="340" y1="285" x2="340" y2="315" stroke="#0f172a" stroke-width="3"/>
+<rect x="183" y="262" width="88" height="76" fill="#bae6fd" stroke="#0369a1" stroke-width="3"/>
+<line x1="217" y1="262" x2="217" y2="338" stroke="#c2410c" stroke-width="5"/>
+<line x1="405" y1="250" x2="405" y2="350" stroke="#dc2626" stroke-width="3" stroke-dasharray="8 6"/>
+<circle cx="490" cy="300" r="9" fill="#fff" stroke="#dc2626" stroke-width="3"/>
+<circle cx="832" cy="300" r="9" fill="#fff" stroke="#dc2626" stroke-width="3"/>
+<g stroke="#64748b" stroke-width="2">
+<line x1="183" y1="206" x2="183" y2="262"/><line x1="217" y1="166" x2="217" y2="262"/><line x1="271" y1="206" x2="271" y2="262"/>
+<line x1="148" y1="316" x2="148" y2="368"/><line x1="340" y1="316" x2="340" y2="368"/><line x1="405" y1="352" x2="405" y2="388"/>
+</g>
+<g font-size="18" fill="#0f172a" font-weight="bold">
+<text x="176" y="212" text-anchor="end">Q1 = 22,5</text>
+<text x="217" y="158" text-anchor="middle" fill="#c2410c">mediana = 25</text>
+<text x="278" y="212" text-anchor="start">Q3 = 29</text>
+<text x="148" y="392" text-anchor="middle">bigote = 20</text>
+<text x="340" y="392" text-anchor="middle">bigote = 34</text>
+<text x="490" y="270" text-anchor="middle" fill="#b91c1c">45</text>
+<text x="832" y="270" text-anchor="middle" fill="#b91c1c">70</text>
+</g>
+<text x="405" y="470" font-size="18" text-anchor="middle" fill="#b91c1c" font-weight="bold">valla = 38,75</text>
+<text x="660" y="212" font-size="18" text-anchor="middle" fill="#b91c1c">puntos fuera de la valla</text>
+<text x="500" y="518" font-size="18" text-anchor="middle" fill="#0f172a">IQR = 29 − 22,5 = 6,5 · valla superior = Q3 + 1,5 · IQR = 29 + 9,75 = 38,75</text>
+<text x="500" y="546" font-size="16" text-anchor="middle" fill="#475569">La valla inferior, 12,75, queda fuera de la escala dibujada y ningún dato la cruza.</text>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Círculos con radio proporcional al valor frente a círculos con área proporcional al valor</title>
+<desc>Dos paneles con tres círculos para los valores 1, 2 y 4. A la izquierda, el radio es proporcional al valor, con radios 20, 40 y 80, de modo que las áreas están en proporción 1 a 4 a 16. A la derecha, el área es proporcional al valor, con radios 20, 28 y 40, y las áreas están en proporción 1 a 2 a 4, como los datos.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Dibujar un valor con un círculo exige elegir bien qué crece</text>
+<text x="265" y="92" font-size="18" text-anchor="middle" fill="#9a3412" font-weight="bold">Radio proporcional al valor</text>
+<text x="735" y="92" font-size="18" text-anchor="middle" fill="#166534" font-weight="bold">Área proporcional al valor</text>
+<rect x="40" y="110" width="450" height="220" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<rect x="510" y="110" width="450" height="220" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<g fill="#fdba74" stroke="#ea580c" stroke-width="2">
+<circle cx="90" cy="250" r="20"/><circle cx="190" cy="250" r="40"/><circle cx="360" cy="230" r="80"/>
+</g>
+<g fill="#86efac" stroke="#16a34a" stroke-width="2">
+<circle cx="580" cy="250" r="20"/><circle cx="700" cy="250" r="28.3"/><circle cx="850" cy="250" r="40"/>
+</g>
+<g font-size="18" font-weight="bold" fill="#0f172a" text-anchor="middle">
+<text x="90" y="300">1</text><text x="190" y="314">2</text><text x="360" y="326">4</text>
+<text x="580" y="300">1</text><text x="700" y="300">2</text><text x="850" y="314">4</text>
+</g>
+<g font-size="17" fill="#334155" text-anchor="middle">
+<text x="265" y="364">Radios: 20, 40, 80</text><text x="735" y="364">Radios: 20, 28, 40</text>
+<text x="265" y="392">Áreas relativas: 1, 4, 16</text><text x="735" y="392">Áreas relativas: 1, 2, 4</text>
+<text x="265" y="420">El cuarto valor parece 16 veces el primero</text><text x="735" y="420">El área sigue a los datos: 4 veces el primero</text>
+</g>
+<rect x="60" y="448" width="880" height="86" rx="10" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="500" y="472" font-size="17" text-anchor="middle" fill="#0f172a">Si un dibujo se agranda en dos dimensiones, el ojo compara áreas:</text>
+<text x="500" y="496" font-size="17" text-anchor="middle" fill="#0f172a">al duplicar el radio, el área se cuadruplica. Con esferas o cajas en</text>
+<text x="500" y="520" font-size="17" text-anchor="middle" fill="#0f172a">perspectiva, el volumen se multiplica por 8. Las barras evitan el problema.</text>
+</svg>

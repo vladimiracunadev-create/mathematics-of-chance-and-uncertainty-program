@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Dos conjuntos con el mismo resumen de cinco números y distinta forma</title>
+<desc>Arriba un diagrama de caja con mínimo 0, primer cuartil 2,5, mediana 5, tercer cuartil 7,5 y máximo 10. Debajo, dos diagramas de puntos con ese mismo resumen. El conjunto uniforme tiene los valores 0 a 10. El conjunto bimodal tiene dos grupos, uno alrededor de 2 y 3 y otro alrededor de 7 y 8, con un hueco en el centro.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un solo diagrama de caja, dos conjuntos distintos</text>
+<line x1="100" y1="110" x2="900" y2="110" stroke="#0f172a" stroke-width="3"/>
+<line x1="100" y1="95" x2="100" y2="125" stroke="#0f172a" stroke-width="3"/><line x1="900" y1="95" x2="900" y2="125" stroke="#0f172a" stroke-width="3"/>
+<rect x="300" y="78" width="400" height="64" fill="#bae6fd" stroke="#0369a1" stroke-width="3"/>
+<line x1="500" y1="78" x2="500" y2="142" stroke="#c2410c" stroke-width="5"/>
+<text x="500" y="170" font-size="18" text-anchor="middle" fill="#0f172a">0 · 2,5 · 5 · 7,5 · 10</text>
+<text x="40" y="262" font-size="18" fill="#0f172a" font-weight="bold">Uniforme</text>
+<line x1="100" y1="290" x2="900" y2="290" stroke="#334155" stroke-width="2"/>
+<g fill="#38bdf8" stroke="#0369a1" stroke-width="2">
+<circle cx="100" cy="276" r="11"/><circle cx="180" cy="276" r="11"/><circle cx="260" cy="276" r="11"/><circle cx="340" cy="276" r="11"/>
+<circle cx="420" cy="276" r="11"/><circle cx="500" cy="276" r="11"/><circle cx="580" cy="276" r="11"/><circle cx="660" cy="276" r="11"/>
+<circle cx="740" cy="276" r="11"/><circle cx="820" cy="276" r="11"/><circle cx="900" cy="276" r="11"/>
+</g>
+<text x="40" y="402" font-size="18" fill="#0f172a" font-weight="bold">Bimodal</text>
+<line x1="100" y1="430" x2="900" y2="430" stroke="#334155" stroke-width="2"/>
+<g fill="#fb923c" stroke="#9a3412" stroke-width="2">
+<circle cx="100" cy="416" r="11"/>
+<circle cx="260" cy="416" r="11"/><circle cx="260" cy="392" r="11"/>
+<circle cx="340" cy="416" r="11"/><circle cx="340" cy="392" r="11"/>
+<circle cx="500" cy="416" r="11"/>
+<circle cx="660" cy="416" r="11"/><circle cx="660" cy="392" r="11"/>
+<circle cx="740" cy="416" r="11"/><circle cx="740" cy="392" r="11"/>
+<circle cx="900" cy="416" r="11"/>
+</g>
+<g font-size="16" fill="#334155" text-anchor="middle">
+<text x="100" y="326">0</text><text x="260" y="326">2</text><text x="420" y="326">4</text><text x="580" y="326">6</text><text x="740" y="326">8</text><text x="900" y="326">10</text>
+<text x="100" y="466">0</text><text x="260" y="466">2</text><text x="420" y="466">4</text><text x="580" y="466">6</text><text x="740" y="466">8</text><text x="900" y="466">10</text>
+</g>
+<text x="500" y="508" font-size="18" text-anchor="middle" fill="#0f172a">Desviaciones estándar: 3,32 el uniforme y 3,19 el bimodal; el gráfico de caja no distingue ninguno.</text>
+<text x="500" y="536" font-size="16" text-anchor="middle" fill="#475569">El hueco entre 4 y 6 del conjunto bimodal queda dentro de la caja y no se ve.</text>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Promedio de la varianza con divisor n y con divisor n menos 1</title>
+<desc>Barras para tamaños de muestra 2, 3, 5, 10 y 30. El promedio de la varianza con divisor n, como fracción de la varianza poblacional, es 0,5, 0,667, 0,8, 0,9 y 0,967. Con divisor n menos 1 es siempre 1.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Promedio del estimador, como fracción de σ²</text>
+<line x1="120" y1="470" x2="900" y2="470" stroke="#334155" stroke-width="2"/>
+<line x1="120" y1="100" x2="120" y2="470" stroke="#334155" stroke-width="2"/>
+<line x1="120" y1="130" x2="900" y2="130" stroke="#16a34a" stroke-width="3" stroke-dasharray="10 6"/>
+<g font-size="16" fill="#334155" text-anchor="end">
+<text x="108" y="476">0</text><text x="108" y="300">0,5</text><text x="108" y="136">1</text>
+</g>
+<g fill="#fb923c" stroke="#9a3412" stroke-width="2">
+<rect x="170" y="300" width="90" height="170"/>
+<rect x="320" y="243" width="90" height="227"/>
+<rect x="470" y="198" width="90" height="272"/>
+<rect x="620" y="164" width="90" height="306"/>
+<rect x="770" y="141" width="90" height="329"/>
+</g>
+<g font-size="18" fill="#0f172a" text-anchor="middle" font-weight="bold">
+<text x="215" y="290">0,50</text><text x="365" y="233">0,67</text><text x="515" y="188">0,80</text><text x="665" y="154">0,90</text><text x="815" y="122">0,97</text>
+</g>
+<g font-size="18" fill="#334155" text-anchor="middle">
+<text x="215" y="500">n = 2</text><text x="365" y="500">n = 3</text><text x="515" y="500">n = 5</text><text x="665" y="500">n = 10</text><text x="815" y="500">n = 30</text>
+</g>
+<text x="500" y="76" font-size="18" text-anchor="middle" fill="#166534" font-weight="bold">Línea verde: divisor n − 1, siempre 1 (insesgado)</text>
+<text x="500" y="536" font-size="16" text-anchor="middle" fill="#475569">Barras naranja: divisor n, con factor (n − 1)/n. El sesgo importa con pocos datos y casi desaparece con muchos.</text>
+</svg>

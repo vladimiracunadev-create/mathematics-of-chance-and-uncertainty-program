@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Enmascaramiento: dos valores extremos esconden al criterio z</title>
+<desc>Trece datos entre 10 y 65. Los valores 60 y 65 son extremos. La banda de la media más o menos tres desviaciones va de menos 35,1 a 76,6 y contiene todos los datos, de modo que el criterio z no marca nada. Las vallas de Tukey, 7,5 y 19,5, dejan fuera el 60 y el 65.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Dos extremos inflan la desviación y se esconden entre sí</text>
+<g fill="#38bdf8" stroke="#0369a1" stroke-width="1.5">
+<circle cx="200" cy="255" r="6"/><circle cx="210" cy="255" r="6"/>
+<circle cx="220" cy="255" r="6"/><circle cx="220" cy="242" r="6"/>
+<circle cx="230" cy="255" r="6"/><circle cx="230" cy="242" r="6"/>
+<circle cx="240" cy="255" r="6"/><circle cx="240" cy="242" r="6"/>
+<circle cx="250" cy="255" r="6"/><circle cx="250" cy="242" r="6"/>
+<circle cx="260" cy="255" r="6"/>
+</g>
+<g fill="#fb923c" stroke="#9a3412" stroke-width="1.5">
+<circle cx="700" cy="255" r="8"/>
+<circle cx="750" cy="255" r="8"/>
+</g>
+<text x="700" y="222" font-size="18" text-anchor="middle" fill="#9a3412" font-weight="bold">60</text>
+<text x="750" y="222" font-size="18" text-anchor="middle" fill="#9a3412" font-weight="bold">65</text>
+<line x1="100" y1="275" x2="900" y2="275" stroke="#334155" stroke-width="2"/>
+<g font-size="16" fill="#334155" text-anchor="middle">
+<text x="100" y="300">0</text><text x="200" y="300">10</text><text x="300" y="300">20</text><text x="400" y="300">30</text>
+<text x="500" y="300">40</text><text x="600" y="300">50</text><text x="700" y="300">60</text><text x="800" y="300">70</text>
+</g>
+<rect x="100" y="335" width="766" height="38" fill="#fde68a" stroke="#92400e" stroke-width="1.5"/>
+<text x="483" y="360" font-size="18" text-anchor="middle" fill="#0f172a">media ± 3 desviaciones: de -35,1 a 76,6 (se corta en 0)</text>
+<rect x="175" y="395" width="120" height="38" fill="#bbf7d0" stroke="#166534" stroke-width="1.5"/>
+<text x="305" y="420" font-size="18" text-anchor="start" fill="#0f172a">vallas de Tukey: de 7,5 a 19,5</text>
+<text x="500" y="470" font-size="18" text-anchor="middle" fill="#0f172a">El 65 tiene z = 2,38: queda dentro de la banda y el criterio z no marca nada.</text>
+<text x="500" y="500" font-size="18" text-anchor="middle" fill="#0f172a">Tukey y el z modificado marcan el 60 y el 65.</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#475569">Media 20,77 y desviación 18,62 con los trece datos.</text>
+</svg>

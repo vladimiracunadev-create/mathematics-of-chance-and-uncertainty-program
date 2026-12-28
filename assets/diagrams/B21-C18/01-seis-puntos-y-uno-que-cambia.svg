@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Seis parejas de datos y el efecto de cambiar un solo punto</title>
+<desc>Dos diagramas de dispersión con las mismas cinco primeras parejas. A la izquierda, la sexta pareja es (6, 9) y la nube sube con una correlación de 0,90 y una recta de pendiente 1,14. A la derecha, la sexta pareja es (6, 1) y la correlación es cero, con una recta horizontal.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un solo punto puede cambiar la historia de la nube</text>
+<text x="270" y="100" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Última pareja (6, 9): r = 0,90</text>
+<text x="730" y="100" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Última pareja (6, 1): r = 0</text>
+<rect x="70" y="130" width="400" height="300" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<rect x="530" y="130" width="400" height="300" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<g stroke="#e2e8f0" stroke-width="1">
+<line x1="70" y1="370" x2="470" y2="370"/><line x1="70" y1="310" x2="470" y2="310"/><line x1="70" y1="250" x2="470" y2="250"/><line x1="70" y1="190" x2="470" y2="190"/>
+<line x1="530" y1="370" x2="930" y2="370"/><line x1="530" y1="310" x2="930" y2="310"/><line x1="530" y1="250" x2="930" y2="250"/><line x1="530" y1="190" x2="930" y2="190"/>
+</g>
+<g font-size="16" fill="#334155" text-anchor="end">
+<text x="62" y="436">0</text><text x="62" y="376">2</text><text x="62" y="316">4</text><text x="62" y="256">6</text><text x="62" y="196">8</text><text x="62" y="136">10</text>
+<text x="522" y="436">0</text><text x="522" y="376">2</text><text x="522" y="316">4</text><text x="522" y="256">6</text><text x="522" y="196">8</text><text x="522" y="136">10</text>
+</g>
+<g font-size="16" fill="#334155" text-anchor="middle">
+<text x="127" y="454">1</text><text x="184" y="454">2</text><text x="241" y="454">3</text><text x="298" y="454">4</text><text x="355" y="454">5</text><text x="412" y="454">6</text>
+<text x="587" y="454">1</text><text x="644" y="454">2</text><text x="701" y="454">3</text><text x="758" y="454">4</text><text x="815" y="454">5</text><text x="872" y="454">6</text>
+</g>
+<line x1="70" y1="400" x2="441" y2="177" stroke="#fb923c" stroke-width="3" stroke-dasharray="10 6"/>
+<line x1="530" y1="320" x2="930" y2="320" stroke="#fb923c" stroke-width="3" stroke-dasharray="10 6"/>
+<g fill="#0ea5e9" stroke="#075985" stroke-width="2">
+<circle cx="127" cy="370" r="8"/><circle cx="184" cy="310" r="8"/><circle cx="241" cy="280" r="8"/><circle cx="298" cy="310" r="8"/><circle cx="355" cy="250" r="8"/><circle cx="412" cy="160" r="8"/>
+<circle cx="587" cy="370" r="8"/><circle cx="644" cy="310" r="8"/><circle cx="701" cy="280" r="8"/><circle cx="758" cy="310" r="8"/><circle cx="815" cy="250" r="8"/>
+</g>
+<circle cx="872" cy="400" r="10" fill="#f43f5e" stroke="#9f1239" stroke-width="3"/>
+<text x="270" y="482" font-size="16" text-anchor="middle" fill="#334155">Recta de mínimos cuadrados: y = 1,00 + 1,14 x</text>
+<text x="730" y="482" font-size="16" text-anchor="middle" fill="#334155">Recta de mínimos cuadrados: horizontal, y = 3,67</text>
+<text x="500" y="526" font-size="17" text-anchor="middle" fill="#0f172a">Eje horizontal: la variable x. Eje vertical: la variable y. Punto rojo: el que se cambió.</text>
+</svg>

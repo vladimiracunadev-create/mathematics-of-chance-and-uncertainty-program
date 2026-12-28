@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Funciones de distribución empíricas de los turnos de mañana y tarde</title>
+<desc>Dos escaleras con quince datos cada una. La del turno de mañana, azul, queda casi siempre por encima de la del turno de tarde, naranja, porque tiene más pedidos rápidos. La mayor distancia vertical entre ellas es 0,4, en t igual a 33 minutos, donde la mañana vale 0,8 y la tarde 0,4. Hacia el final, el pedido de 52 minutos de la mañana hace que la tarde llegue antes a 1.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Tiempos de reparto: mañana frente a tarde (15 pedidos cada una)</text>
+<line x1="100" y1="480" x2="920" y2="480" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="90" x2="100" y2="480" stroke="#334155" stroke-width="2"/>
+<g stroke="#cbd5e1" stroke-width="1">
+<line x1="100" y1="290" x2="900" y2="290"/><line x1="100" y1="100" x2="900" y2="100"/>
+</g>
+<g font-size="16" fill="#334155" text-anchor="end">
+<text x="90" y="486">0</text><text x="90" y="296">0,5</text><text x="90" y="106">1</text>
+</g>
+<g font-size="16" fill="#334155" text-anchor="middle">
+<text x="100" y="506">20</text><text x="214" y="506">25</text><text x="329" y="506">30</text><text x="443" y="506">35</text>
+<text x="557" y="506">40</text><text x="671" y="506">45</text><text x="786" y="506">50</text><text x="900" y="506">55</text>
+</g>
+<path d="M100,480 H145.7 V454.7 H191.4 V429.3 H214.3 V404.0 H237.1 V378.7 H260.0 V353.3 H282.9 V302.7 H305.7 V277.3 H328.6 V252.0 H351.4 V226.7 H374.3 V201.3 H397.1 V176.0 H442.9 V150.7 H465.7 V125.3 H831.4 V100.0 H900.0" fill="none" stroke="#0369a1" stroke-width="4"/>
+<path d="M100,480 H214.3 V454.7 H260.0 V429.3 H305.7 V404.0 H328.6 V378.7 H351.4 V353.3 H397.1 V328.0 H420.0 V302.7 H442.9 V277.3 H465.7 V252.0 H511.4 V226.7 H557.1 V201.3 H580.0 V176.0 H625.7 V150.7 H671.4 V125.3 H717.1 V100.0 H900.0" fill="none" stroke="#c2410c" stroke-width="4" stroke-dasharray="14 6"/>
+<line x1="410" y1="180" x2="410" y2="326" stroke="#0f172a" stroke-width="3"/>
+<polygon points="410,174 403,190 417,190" fill="#0f172a"/>
+<polygon points="410,332 403,316 417,316" fill="#0f172a"/>
+<text x="458" y="304" font-size="18" fill="#0f172a" font-weight="bold" text-anchor="start">distancia máxima</text>
+<text x="458" y="328" font-size="18" fill="#0f172a" font-weight="bold" text-anchor="start">D = 0,4 en t = 33</text>
+<g font-size="18" font-weight="bold">
+<text x="560" y="384" fill="#0369a1">Mañana: azul continuo</text>
+<text x="560" y="412" fill="#c2410c">Tarde: naranja discontinuo</text>
+</g>
+<text x="560" y="446" font-size="16" fill="#0f172a">A los 35 minutos, la mañana ya entregó el 86,7 %</text>
+<text x="560" y="468" font-size="16" fill="#0f172a">de sus pedidos y la tarde solo el 53,3 %.</text>
+<text x="500" y="540" font-size="16" text-anchor="middle" fill="#475569">Las curvas se cruzan en la cola: el pedido de 52 minutos de la mañana retrasa su llegada a 1.</text>
+</svg>

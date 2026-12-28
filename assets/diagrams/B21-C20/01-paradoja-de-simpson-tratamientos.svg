@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Paradoja de Simpson con dos tratamientos ficticios</title>
+<desc>Tres gráficos de barras con eje desde cero. En el total, el tratamiento B tiene mayor tasa de éxito, 82,6 por ciento, que el A, 78,0. En los casos leves, A gana con 93,1 frente a 86,7. En los casos graves, A también gana con 73,0 frente a 68,8. A trató a 263 casos graves y 87 leves; B trató a 80 graves y 270 leves.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">B gana en el total, A gana en cada tipo de caso</text>
+<g fill="#ffffff" stroke="#94a3b8" stroke-width="2">
+<rect x="40" y="110" width="290" height="260"/><rect x="355" y="110" width="290" height="260"/><rect x="670" y="110" width="290" height="260"/>
+</g>
+<g stroke="#e2e8f0" stroke-width="1">
+<line x1="40" y1="162" x2="330" y2="162"/><line x1="40" y1="214" x2="330" y2="214"/><line x1="40" y1="266" x2="330" y2="266"/><line x1="40" y1="318" x2="330" y2="318"/>
+<line x1="355" y1="162" x2="645" y2="162"/><line x1="355" y1="214" x2="645" y2="214"/><line x1="355" y1="266" x2="645" y2="266"/><line x1="355" y1="318" x2="645" y2="318"/>
+<line x1="670" y1="162" x2="960" y2="162"/><line x1="670" y1="214" x2="960" y2="214"/><line x1="670" y1="266" x2="960" y2="266"/><line x1="670" y1="318" x2="960" y2="318"/>
+</g>
+<g font-size="20" font-weight="bold" fill="#0f172a" text-anchor="middle">
+<text x="185" y="96">Todos los casos</text><text x="500" y="96">Casos leves</text><text x="815" y="96">Casos graves</text>
+</g>
+<g fill="#38bdf8" stroke="#0369a1" stroke-width="2">
+<rect x="90" y="167" width="80" height="203"/><rect x="405" y="128" width="80" height="242"/><rect x="720" y="180" width="80" height="190"/>
+</g>
+<g fill="#fb923c" stroke="#9a3412" stroke-width="2">
+<rect x="200" y="155" width="80" height="215"/><rect x="515" y="144" width="80" height="226"/><rect x="830" y="191" width="80" height="179"/>
+</g>
+<g font-size="18" font-weight="bold" fill="#0f172a" text-anchor="middle">
+<text x="130" y="158">78,0 %</text><text x="240" y="146">82,6 %</text>
+<text x="500" y="124">93,1 %</text><text x="555" y="135">86,7 %</text>
+<text x="760" y="171">73,0 %</text><text x="870" y="182">68,8 %</text>
+</g>
+<g font-size="18" fill="#0f172a" text-anchor="middle">
+<text x="130" y="396">A</text><text x="240" y="396">B</text><text x="445" y="396">A</text><text x="555" y="396">B</text><text x="760" y="396">A</text><text x="870" y="396">B</text>
+</g>
+<g font-size="16" fill="#334155" text-anchor="middle">
+<text x="130" y="420">273 de 350</text><text x="240" y="420">289 de 350</text>
+<text x="445" y="420">81 de 87</text><text x="555" y="420">234 de 270</text>
+<text x="760" y="420">192 de 263</text><text x="870" y="420">55 de 80</text>
+</g>
+<g font-size="15" fill="#64748b" text-anchor="end">
+<text x="36" y="374">0</text><text x="36" y="322">20</text><text x="36" y="270">40</text><text x="36" y="218">60</text><text x="36" y="166">80</text><text x="36" y="114">100</text>
+</g>
+<rect x="60" y="448" width="880" height="78" rx="10" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="500" y="480" font-size="18" text-anchor="middle" fill="#0f172a">A atendió a 263 casos graves de 350 (75 %); B, a 80 de 350 (23 %).</text>
+<text x="500" y="508" font-size="18" text-anchor="middle" fill="#0f172a">Los graves tienen menos éxito con cualquier tratamiento, y eso arrastra el total de A.</text>
+</svg>

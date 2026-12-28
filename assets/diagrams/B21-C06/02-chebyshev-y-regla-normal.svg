@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Fracción de datos a menos de k desviaciones típicas de la media</title>
+<desc>Barras agrupadas para k igual a 2 y k igual a 3. Para k igual a 2: cota de Chebyshev 0,75, exponencial simulada 0,949 y normal 0,954. Para k igual a 3: cota 0,889, exponencial 0,983 y normal 0,997. La cota de Chebyshev vale para cualquier distribución con varianza finita y queda siempre por debajo.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="44" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Chebyshev garantiza un mínimo; la normal lo supera con holgura</text>
+<rect x="250" y="76" width="22" height="22" fill="#9ca3af" stroke="#374151" stroke-width="2"/>
+<text x="282" y="94" font-size="16" fill="#0f172a">cota de Chebyshev</text>
+<rect x="470" y="76" width="22" height="22" fill="#fb923c" stroke="#c2410c" stroke-width="2"/>
+<text x="502" y="94" font-size="16" fill="#0f172a">exponencial simulada</text>
+<rect x="730" y="76" width="22" height="22" fill="#60a5fa" stroke="#1d4ed8" stroke-width="2"/>
+<text x="762" y="94" font-size="16" fill="#0f172a">normal</text>
+<line x1="80" y1="470" x2="920" y2="470" stroke="#334155" stroke-width="2"/>
+<line x1="80" y1="170" x2="920" y2="170" stroke="#cbd5e1" stroke-width="1"/>
+<text x="70" y="176" font-size="16" text-anchor="end" fill="#334155">1</text>
+<text x="70" y="476" font-size="16" text-anchor="end" fill="#334155">0</text>
+<rect x="150" y="245" width="90" height="225" fill="#9ca3af" stroke="#374151" stroke-width="2"/>
+<rect x="250" y="185.3" width="90" height="284.7" fill="#fb923c" stroke="#c2410c" stroke-width="2"/>
+<rect x="350" y="183.7" width="90" height="286.3" fill="#60a5fa" stroke="#1d4ed8" stroke-width="2"/>
+<rect x="560" y="203.3" width="90" height="266.7" fill="#9ca3af" stroke="#374151" stroke-width="2"/>
+<rect x="660" y="175.3" width="90" height="294.7" fill="#fb923c" stroke="#c2410c" stroke-width="2"/>
+<rect x="760" y="171" width="90" height="299" fill="#60a5fa" stroke="#1d4ed8" stroke-width="2"/>
+<text x="195" y="236" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">0,750</text>
+<text x="295" y="176" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">0,949</text>
+<text x="395" y="156" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">0,954</text>
+<text x="605" y="194" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">0,889</text>
+<text x="705" y="166" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">0,983</text>
+<text x="805" y="150" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">0,997</text>
+<text x="295" y="504" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">k = 2</text>
+<text x="705" y="504" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">k = 3</text>
+<text x="500" y="536" font-size="16" text-anchor="middle" fill="#334155">fracción de datos con |x − media| menor que k desviaciones típicas</text>
+</svg>

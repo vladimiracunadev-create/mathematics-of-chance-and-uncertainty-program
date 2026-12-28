@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Punto de ruptura de la desviación estándar, el IQR y el MAD</title>
+<desc>Barras horizontales para veinte datos de 1 a 20 a los que se añaden k valores de 1000. Con 0 por ciento de contaminación: IQR 9,5, MAD 5 y desviación 5,9. Con 20 por ciento: 12, 6 y 404. Con 26 por ciento: 502,5, 7 y 441,9. Con 33 por ciento: 991,75, 10 y 474,5. Con 50 por ciento: 989,25, 490 y 501,1.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Veinte datos de 1 a 20 más k valores de 1000</text>
+<g font-size="16" fill="#0f172a" font-weight="bold">
+<rect x="230" y="50" width="22" height="16" fill="#38bdf8" stroke="#0369a1"/><text x="258" y="64">IQR</text>
+<rect x="330" y="50" width="22" height="16" fill="#fb923c" stroke="#9a3412"/><text x="358" y="64">MAD</text>
+<rect x="440" y="50" width="22" height="16" fill="#a78bfa" stroke="#5b21b6"/><text x="468" y="64">desviación estándar</text>
+</g>
+<line x1="230" y1="80" x2="230" y2="520" stroke="#334155" stroke-width="2"/>
+<g font-size="18" fill="#0f172a" font-weight="bold" text-anchor="end">
+<text x="214" y="124">0 % (k = 0)</text><text x="214" y="212">20 % (k = 5)</text><text x="214" y="300">26 % (k = 7)</text>
+<text x="214" y="388">33 % (k = 10)</text><text x="214" y="476">50 % (k = 20)</text>
+</g>
+<g stroke-width="1.5">
+<rect x="231" y="92" width="6" height="22" fill="#38bdf8" stroke="#0369a1"/>
+<rect x="231" y="116" width="3" height="22" fill="#fb923c" stroke="#9a3412"/>
+<rect x="231" y="140" width="4" height="22" fill="#a78bfa" stroke="#5b21b6"/>
+<rect x="231" y="180" width="8" height="22" fill="#38bdf8" stroke="#0369a1"/>
+<rect x="231" y="204" width="4" height="22" fill="#fb923c" stroke="#9a3412"/>
+<rect x="231" y="228" width="263" height="22" fill="#a78bfa" stroke="#5b21b6"/>
+<rect x="231" y="268" width="327" height="22" fill="#38bdf8" stroke="#0369a1"/>
+<rect x="231" y="292" width="5" height="22" fill="#fb923c" stroke="#9a3412"/>
+<rect x="231" y="316" width="287" height="22" fill="#a78bfa" stroke="#5b21b6"/>
+<rect x="231" y="356" width="644" height="22" fill="#38bdf8" stroke="#0369a1"/>
+<rect x="231" y="380" width="7" height="22" fill="#fb923c" stroke="#9a3412"/>
+<rect x="231" y="404" width="308" height="22" fill="#a78bfa" stroke="#5b21b6"/>
+<rect x="231" y="444" width="643" height="22" fill="#38bdf8" stroke="#0369a1"/>
+<rect x="231" y="468" width="319" height="22" fill="#fb923c" stroke="#9a3412"/>
+<rect x="231" y="492" width="326" height="22" fill="#a78bfa" stroke="#5b21b6"/>
+</g>
+<g font-size="16" fill="#0f172a">
+<text x="246" y="109">9,5</text><text x="244" y="133">5</text><text x="245" y="157">5,9</text>
+<text x="250" y="197">12</text><text x="246" y="221">6</text><text x="504" y="245">404</text>
+<text x="568" y="285">502,5</text><text x="246" y="309">7</text><text x="528" y="333">441,9</text>
+<text x="885" y="373">991,75</text><text x="248" y="397">10</text><text x="549" y="421">474,5</text>
+<text x="885" y="461">989,25</text><text x="560" y="485">490</text><text x="567" y="509">501,1</text>
+</g>
+<text x="500" y="546" font-size="16" text-anchor="middle" fill="#475569">Con más del 25 % de valores raros el IQR se rompe; el MAD aguanta hasta el 50 %.</text>
+</svg>

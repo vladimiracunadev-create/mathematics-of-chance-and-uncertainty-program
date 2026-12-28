@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Media estimada con distintos mecanismos de datos faltantes, en 400 repeticiones</title>
+<desc>Gráfico de barras con eje desde cero. La verdad es una media de 1553. Con faltantes al azar la estimación promedio es 1554. Con faltantes que dependen de un grupo observado, la media ingenua es 1419 y la corregida por grupos es 1556. Con faltantes que dependen del propio ingreso, la media estimada es 1082. Las barras finas indican una desviación estándar entre repeticiones.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cuánto se desvía la media según por qué faltan los datos</text>
+<text x="500" y="68" font-size="16" text-anchor="middle" fill="#475569">Promedio de la media estimada en 400 repeticiones, muestras de 1000 personas</text>
+<rect x="60" y="100" width="880" height="270" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<line x1="60" y1="132.5" x2="940" y2="132.5" stroke="#0f172a" stroke-width="2" stroke-dasharray="10 6"/>
+<text x="930" y="124" font-size="16" text-anchor="end" fill="#0f172a">Verdad: 1553</text>
+<g stroke-width="2">
+<rect x="100" y="132.5" width="110" height="237.5" fill="#94a3b8" stroke="#475569"/>
+<rect x="260" y="132.3" width="110" height="237.7" fill="#38bdf8" stroke="#0369a1"/>
+<rect x="420" y="153" width="110" height="217" fill="#fbbf24" stroke="#92400e"/>
+<rect x="580" y="132.1" width="110" height="237.9" fill="#4ade80" stroke="#166534"/>
+<rect x="740" y="204.6" width="110" height="165.4" fill="#fb923c" stroke="#9a3412"/>
+</g>
+<g stroke="#0f172a" stroke-width="2">
+<line x1="315" y1="126" x2="315" y2="139"/><line x1="475" y1="147" x2="475" y2="159"/><line x1="635" y1="125" x2="635" y2="139"/><line x1="795" y1="199" x2="795" y2="210"/>
+</g>
+<g font-size="20" font-weight="bold" fill="#0f172a" text-anchor="middle">
+<text x="155" y="168">1553</text><text x="315" y="168" fill="#0f172a">1554</text><text x="475" y="188">1419</text><text x="635" y="168">1556</text><text x="795" y="240">1082</text>
+</g>
+<g font-size="17" font-weight="bold" fill="#0f172a" text-anchor="middle">
+<text x="155" y="398">Verdad</text><text x="315" y="398">Al azar</text><text x="475" y="398">Por grupo,</text><text x="635" y="398">Por grupo,</text><text x="795" y="398">Por el propio</text>
+</g>
+<g font-size="17" fill="#334155" text-anchor="middle">
+<text x="155" y="420">población</text><text x="315" y="420">(MCAR)</text><text x="475" y="420">media ingenua</text><text x="635" y="420">media corregida</text><text x="795" y="420">ingreso (MNAR)</text>
+</g>
+<g font-size="16" fill="#0f172a" text-anchor="middle">
+<text x="315" y="450">sesgo +1</text><text x="475" y="450">sesgo −135</text><text x="635" y="450">sesgo +3</text><text x="795" y="450">sesgo −472</text>
+</g>
+<rect x="60" y="474" width="880" height="62" rx="10" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="500" y="500" font-size="17" text-anchor="middle" fill="#0f172a">Si la causa de la falta se observa (el grupo), se puede corregir. Si depende del propio valor,</text>
+<text x="500" y="524" font-size="17" text-anchor="middle" fill="#0f172a">los datos observados no bastan: hay que suponer cómo falta, y esa suposición no se comprueba.</text>
+</svg>

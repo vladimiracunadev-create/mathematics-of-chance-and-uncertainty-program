@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Variabilidad de tres estimadores de la escala con muestras de 50 datos</title>
+<desc>Dos paneles de barras con la desviación entre muestras de cada estimador. Con datos normales: desviación estándar 0,100, IQR escalado 0,158 y MAD escalado 0,159. Con 10 por ciento de datos multiplicados por 10: desviación estándar 1,13, IQR escalado 0,190 y MAD escalado 0,195.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">¿Cuánto cambia cada estimador de una muestra a otra?</text>
+<text x="500" y="66" font-size="16" text-anchor="middle" fill="#475569">Desviación del estimador entre 2000 muestras de 50 datos (más baja = más estable)</text>
+<line x1="60" y1="470" x2="940" y2="470" stroke="#334155" stroke-width="2"/>
+<text x="260" y="104" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Datos normales</text>
+<text x="740" y="104" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">10 % de datos × 10</text>
+<g stroke-width="2">
+<rect x="100" y="441" width="90" height="29" fill="#a78bfa" stroke="#5b21b6"/>
+<rect x="215" y="424" width="90" height="46" fill="#38bdf8" stroke="#0369a1"/>
+<rect x="330" y="424" width="90" height="46" fill="#fb923c" stroke="#9a3412"/>
+<rect x="580" y="140" width="90" height="330" fill="#a78bfa" stroke="#5b21b6"/>
+<rect x="695" y="414" width="90" height="56" fill="#38bdf8" stroke="#0369a1"/>
+<rect x="810" y="413" width="90" height="57" fill="#fb923c" stroke="#9a3412"/>
+</g>
+<g font-size="18" fill="#0f172a" text-anchor="middle" font-weight="bold">
+<text x="145" y="432">0,100</text><text x="260" y="415">0,158</text><text x="375" y="415">0,159</text>
+<text x="625" y="131">1,13</text><text x="740" y="405">0,190</text><text x="855" y="404">0,195</text>
+</g>
+<g font-size="16" fill="#334155" text-anchor="middle">
+<text x="145" y="496">desv. estándar</text><text x="260" y="496">IQR / 1,349</text><text x="375" y="496">1,4826 · MAD</text>
+<text x="625" y="496">desv. estándar</text><text x="740" y="496">IQR / 1,349</text><text x="855" y="496">1,4826 · MAD</text>
+</g>
+<text x="500" y="536" font-size="16" text-anchor="middle" fill="#475569">Con datos limpios la desviación estándar es más estable; con contaminación se descontrola.</text>
+</svg>
