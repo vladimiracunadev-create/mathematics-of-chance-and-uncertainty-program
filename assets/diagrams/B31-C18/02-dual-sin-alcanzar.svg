@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Función dual que se acerca al óptimo sin alcanzarlo</title>
+<desc>Gráfico de g(lambda) igual a menos uno sobre cuatro lambda para el problema de minimizar x con x al cuadrado menor o igual que cero. La curva crece hacia cero cuando lambda aumenta pero nunca lo alcanza, de modo que el supremo 0 no se alcanza con ningún multiplicador finito.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Sin Slater, el mejor multiplicador puede estar en el infinito</text>
+<line x1="120" y1="470" x2="940" y2="470" stroke="#475569" stroke-width="2"/>
+<line x1="120" y1="70" x2="120" y2="490" stroke="#475569" stroke-width="2"/>
+<g font-size="14" fill="#475569" text-anchor="middle">
+<text x="120" y="494">0</text><text x="520" y="494">5</text><text x="920" y="494">10</text><text x="540" y="520">λ (multiplicador)</text>
+</g>
+<g font-size="14" fill="#475569" text-anchor="end"><text x="108" y="125">0</text><text x="108" y="295">−0,5</text><text x="108" y="465">−1</text></g>
+<line x1="120" y1="120" x2="940" y2="120" stroke="#dc2626" stroke-width="3" stroke-dasharray="9 6"/>
+<text x="940" y="108" font-size="16" text-anchor="end" fill="#b91c1c" font-weight="bold">valor primal p* = 0</text>
+<polyline points="140,460 160,290 200,205 280,162 520,137 920,128" fill="none" stroke="#1e40af" stroke-width="4"/>
+<g fill="#1e40af" stroke="#0f172a" stroke-width="1.5"><circle cx="140" cy="460" r="6"/><circle cx="160" cy="290" r="6"/><circle cx="200" cy="205" r="6"/><circle cx="280" cy="162" r="6"/><circle cx="520" cy="137" r="6"/><circle cx="920" cy="128" r="6"/></g>
+<g font-size="15" fill="#0f172a">
+<text x="150" y="448">g(0,25) = −1</text>
+<text x="175" y="285">g(0,5) = −0,5</text>
+<text x="215" y="215">g(1) = −0,25</text>
+<text x="290" y="190">g(2) = −0,125</text>
+<text x="530" y="170">g(5) = −0,05</text>
+<text x="860" y="165" text-anchor="end">g(10) = −0,025</text>
+</g>
+<rect x="400" y="250" width="500" height="150" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1"/>
+<text x="420" y="282" font-size="17" fill="#0f172a" font-weight="bold">g(λ) = −1 / (4λ)</text>
+<text x="420" y="312" font-size="15" fill="#0f172a">Para todo λ finito, g(λ) es menor que 0.</text>
+<text x="420" y="338" font-size="15" fill="#0f172a">El supremo vale 0, igual que p*, pero</text>
+<text x="420" y="364" font-size="15" fill="#0f172a">ningún λ lo alcanza: se escapa al infinito.</text>
+<text x="420" y="390" font-size="15" fill="#475569">Brecha 0, pero sin multiplicador óptimo.</text>
+</svg>

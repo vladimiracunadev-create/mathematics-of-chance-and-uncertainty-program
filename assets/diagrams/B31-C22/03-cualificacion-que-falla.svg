@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Dos circunferencias tangentes: el caso en que fallan los multiplicadores</title>
+<desc>Dos circunferencias de radio 1 con centros en (1, 0) y (-1, 0) que solo se tocan en el origen. En ese punto los gradientes de las dos restricciones son horizontales y opuestos, mientras que el gradiente del objetivo f = y es vertical y no se puede escribir como combinación de ellos.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un óptimo sin multiplicadores</text>
+<circle cx="370" cy="300" r="100" fill="none" stroke="#2563eb" stroke-width="4"/>
+<circle cx="170" cy="300" r="100" fill="none" stroke="#7c3aed" stroke-width="4"/>
+<line x1="60" y1="300" x2="480" y2="300" stroke="#94a3b8" stroke-width="1.5"/>
+<line x1="270" y1="130" x2="270" y2="470" stroke="#94a3b8" stroke-width="1.5"/>
+<circle cx="270" cy="300" r="9" fill="#16a34a"/>
+<line x1="270" y1="300" x2="270" y2="215" stroke="#0f172a" stroke-width="4"/>
+<polygon points="270,205 260,225 280,225" fill="#0f172a"/>
+<line x1="270" y1="300" x2="222" y2="300" stroke="#2563eb" stroke-width="4"/>
+<polygon points="212,300 232,290 232,310" fill="#2563eb"/>
+<line x1="270" y1="300" x2="318" y2="300" stroke="#7c3aed" stroke-width="4"/>
+<polygon points="328,300 308,290 308,310" fill="#7c3aed"/>
+<text x="280" y="200" font-size="16" fill="#0f172a" font-weight="bold">∇f = (0, 1)</text>
+<text x="100" y="335" font-size="16" fill="#2563eb">∇h1 = (-2, 0)</text>
+<text x="330" y="335" font-size="16" fill="#7c3aed">∇h2 = (2, 0)</text>
+<text x="170" y="430" font-size="16" fill="#7c3aed">h2 = 0</text>
+<text x="370" y="430" font-size="16" fill="#2563eb">h1 = 0</text>
+<text x="280" y="288" font-size="16" fill="#16a34a" font-weight="bold">(0, 0)</text>
+<rect x="540" y="90" width="440" height="430" rx="12" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="760" y="125" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Qué ocurre aquí</text>
+<text x="560" y="165" font-size="16" fill="#0f172a">El único punto factible es (0, 0),</text>
+<text x="560" y="190" font-size="16" fill="#0f172a">así que es el mínimo de f = y.</text>
+<text x="560" y="235" font-size="16" fill="#0f172a">Toda combinación c1·∇h1 + c2·∇h2</text>
+<text x="560" y="260" font-size="16" fill="#0f172a">tiene segunda componente 0, de modo</text>
+<text x="560" y="285" font-size="16" fill="#0f172a">que nunca iguala a (0, 1).</text>
+<text x="560" y="330" font-size="16" fill="#dc2626" font-weight="bold">No existen multiplicadores de Lagrange.</text>
+<text x="560" y="375" font-size="16" fill="#0f172a">Causa: los gradientes de las</text>
+<text x="560" y="400" font-size="16" fill="#0f172a">restricciones son linealmente</text>
+<text x="560" y="425" font-size="16" fill="#0f172a">dependientes en el punto.</text>
+<text x="560" y="470" font-size="16" fill="#475569">La cualificación de restricciones pide</text>
+<text x="560" y="495" font-size="16" fill="#475569">que eso no ocurra en el óptimo.</text>
+</svg>

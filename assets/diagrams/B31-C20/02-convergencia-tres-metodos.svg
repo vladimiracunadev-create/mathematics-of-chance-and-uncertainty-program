@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Error en el valor de la función frente a las iteraciones para tres métodos</title>
+<desc>Gráfico semilogarítmico de f menos f estrella en las iteraciones 0 a 7 para el descenso de gradiente, Newton y BFGS sobre una función suave convexa de dos variables. Newton baja de 6,6 a 8e-12 en cinco pasos, BFGS a 1,5e-05 en siete y el gradiente a 4,9e-04.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Newton, BFGS y gradiente sobre la misma función</text>
+<line x1="100" y1="50" x2="100" y2="480" stroke="#475569" stroke-width="2"/>
+<line x1="100" y1="480" x2="860" y2="480" stroke="#475569" stroke-width="2"/>
+<g stroke="#e2e8f0" stroke-width="1"><line x1="100" y1="90" x2="860" y2="90"/><line x1="100" y1="150" x2="860" y2="150"/><line x1="100" y1="210" x2="860" y2="210"/><line x1="100" y1="270" x2="860" y2="270"/><line x1="100" y1="330" x2="860" y2="330"/><line x1="100" y1="390" x2="860" y2="390"/><line x1="100" y1="450" x2="860" y2="450"/></g>
+<g font-size="14" fill="#475569" text-anchor="end"><text x="92" y="95">1</text><text x="92" y="155">1e-2</text><text x="92" y="215">1e-4</text><text x="92" y="275">1e-6</text><text x="92" y="335">1e-8</text><text x="92" y="395">1e-10</text><text x="92" y="455">1e-12</text></g>
+<g font-size="14" fill="#475569" text-anchor="middle"><text x="140" y="502">0</text><text x="240" y="502">1</text><text x="340" y="502">2</text><text x="440" y="502">3</text><text x="540" y="502">4</text><text x="640" y="502">5</text><text x="740" y="502">6</text><text x="840" y="502">7</text><text x="490" y="528">iteración k</text></g>
+<polyline points="140,65 240,87 340,118 440,130 540,150 640,150 740,171 840,189" fill="none" stroke="#b45309" stroke-width="3"/>
+<polyline points="140,65 240,88 340,114 440,160 540,248 640,423" fill="none" stroke="#16a34a" stroke-width="3"/>
+<polyline points="140,65 240,87 340,92 440,105 540,142 640,174 740,209 840,235" fill="none" stroke="#1e40af" stroke-width="3"/>
+<g fill="#b45309"><circle cx="140" cy="65" r="5"/><circle cx="240" cy="87" r="5"/><circle cx="340" cy="118" r="5"/><circle cx="440" cy="130" r="5"/><circle cx="540" cy="150" r="5"/><circle cx="640" cy="150" r="5"/><circle cx="740" cy="171" r="5"/><circle cx="840" cy="189" r="5"/></g>
+<g fill="#16a34a"><circle cx="240" cy="88" r="5"/><circle cx="340" cy="114" r="5"/><circle cx="440" cy="160" r="5"/><circle cx="540" cy="248" r="5"/><circle cx="640" cy="423" r="5"/></g>
+<g fill="#1e40af"><circle cx="240" cy="87" r="5"/><circle cx="340" cy="92" r="5"/><circle cx="440" cy="105" r="5"/><circle cx="540" cy="142" r="5"/><circle cx="640" cy="174" r="5"/><circle cx="740" cy="209" r="5"/><circle cx="840" cy="235" r="5"/></g>
+<text x="660" y="415" font-size="15" fill="#14532d" font-weight="bold">Newton: 8e-12 en k = 5</text>
+<rect x="125" y="330" width="210" height="100" rx="8" fill="#ffffff" stroke="#94a3b8"/>
+<line x1="140" y1="355" x2="170" y2="355" stroke="#b45309" stroke-width="3"/><text x="180" y="360" font-size="15" fill="#0f172a">gradiente (retroceso)</text>
+<line x1="140" y1="380" x2="170" y2="380" stroke="#16a34a" stroke-width="3"/><text x="180" y="385" font-size="15" fill="#0f172a">Newton</text>
+<line x1="140" y1="405" x2="170" y2="405" stroke="#1e40af" stroke-width="3"/><text x="180" y="410" font-size="15" fill="#0f172a">BFGS</text>
+<text x="868" y="300" font-size="14" fill="#475569">Función:</text>
+<text x="868" y="320" font-size="14" fill="#475569">tres</text>
+<text x="868" y="340" font-size="14" fill="#475569">exponenciales,</text>
+<text x="868" y="360" font-size="14" fill="#475569">2 variables</text>
+</svg>

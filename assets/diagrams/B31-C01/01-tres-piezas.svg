@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Las tres piezas de un problema de optimización</title>
+<desc>Tres cajas: variables de decisión, función objetivo y restricciones, unidas por flechas hacia la decisión óptima. Debajo, el ejemplo de ajustar una recta a seis puntos sintéticos.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un problema de optimización tiene tres piezas</text>
+<rect x="40" y="90" width="270" height="170" rx="10" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="175" y="125" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">1. Variables</text>
+<text x="175" y="160" font-size="16" text-anchor="middle" fill="#0f172a">Lo que podemos mover:</text>
+<text x="175" y="190" font-size="16" text-anchor="middle" fill="#0f172a">el vector x = (x1, x2, ...)</text>
+<text x="175" y="220" font-size="16" text-anchor="middle" fill="#0f172a">Son las decisiones.</text>
+<rect x="365" y="90" width="270" height="170" rx="10" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="500" y="125" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">2. Objetivo f(x)</text>
+<text x="500" y="160" font-size="16" text-anchor="middle" fill="#0f172a">Un número que resume</text>
+<text x="500" y="190" font-size="16" text-anchor="middle" fill="#0f172a">qué tan buena es la decisión</text>
+<text x="500" y="220" font-size="16" text-anchor="middle" fill="#0f172a">y que queremos minimizar.</text>
+<rect x="690" y="90" width="270" height="170" rx="10" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="825" y="125" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">3. Restricciones</text>
+<text x="825" y="160" font-size="16" text-anchor="middle" fill="#0f172a">Lo que no se puede violar:</text>
+<text x="825" y="190" font-size="16" text-anchor="middle" fill="#0f172a">g(x) &lt;= 0 y h(x) = 0</text>
+<text x="825" y="220" font-size="16" text-anchor="middle" fill="#0f172a">Definen las decisiones posibles.</text>
+<line x1="175" y1="262" x2="175" y2="320" stroke="#334155" stroke-width="3"/>
+<line x1="500" y1="262" x2="500" y2="320" stroke="#334155" stroke-width="3"/>
+<line x1="825" y1="262" x2="825" y2="320" stroke="#334155" stroke-width="3"/>
+<line x1="175" y1="320" x2="825" y2="320" stroke="#334155" stroke-width="3"/>
+<line x1="500" y1="320" x2="500" y2="350" stroke="#334155" stroke-width="3"/>
+<polygon points="490,348 510,348 500,368" fill="#334155"/>
+<rect x="300" y="370" width="400" height="60" rx="10" fill="#e9d5ff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="408" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Decisión óptima x* y valor f(x*)</text>
+<text x="500" y="470" font-size="16" text-anchor="middle" fill="#0f172a">Ejemplo: variables a y b de la recta y = a + b x; objetivo: suma de errores al cuadrado;</text>
+<text x="500" y="498" font-size="16" text-anchor="middle" fill="#0f172a">sin restricciones. Resultado con seis puntos sintéticos: a = -0,8867, b = 1,6486.</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#475569">Cambiar cualquiera de las tres piezas cambia el problema, no solo el método.</text>
+</svg>

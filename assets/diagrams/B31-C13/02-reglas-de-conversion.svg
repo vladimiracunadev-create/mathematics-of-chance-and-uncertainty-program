@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cuatro reglas para llevar un programa lineal a forma estándar</title>
+<desc>Cuatro tarjetas: un máximo se convierte en mínimo cambiando el signo de c; una desigualdad menor o igual lleva una holgura sumada; una desigualdad mayor o igual lleva un exceso restado; una variable libre se escribe como diferencia de dos variables no negativas.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cuatro reglas de conversión</text>
+<rect x="40" y="70" width="450" height="200" rx="12" fill="#dbeafe" stroke="#1d4ed8" stroke-width="3"/>
+<text x="60" y="104" font-size="20" fill="#1e3a8a" font-weight="bold">1. Máximo a mínimo</text>
+<text x="60" y="140" font-size="18" fill="#0f172a">max c·x  equivale a  min (-c)·x</text>
+<text x="60" y="176" font-size="16" fill="#0f172a">El valor óptimo cambia de signo:</text>
+<text x="60" y="198" font-size="16" fill="#0f172a">el máximo es menos el mínimo.</text>
+<text x="60" y="244" font-size="16" fill="#15803d" font-weight="bold">Ejemplo: máx 11 se lee como mín -11</text>
+<rect x="510" y="70" width="450" height="200" rx="12" fill="#fee2e2" stroke="#b91c1c" stroke-width="3"/>
+<text x="530" y="104" font-size="20" fill="#7f1d1d" font-weight="bold">2. Menor o igual: holgura</text>
+<text x="530" y="140" font-size="18" fill="#0f172a">a·x ≤ b  pasa a  a·x + s = b, s ≥ 0</text>
+<text x="530" y="176" font-size="16" fill="#0f172a">La holgura mide lo que sobra</text>
+<text x="530" y="198" font-size="16" fill="#0f172a">del recurso.</text>
+<text x="530" y="244" font-size="16" fill="#15803d" font-weight="bold">Ejemplo: x + y + s1 = 4</text>
+<rect x="40" y="290" width="450" height="200" rx="12" fill="#fef3c7" stroke="#b45309" stroke-width="3"/>
+<text x="60" y="324" font-size="20" fill="#78350f" font-weight="bold">3. Mayor o igual: exceso</text>
+<text x="60" y="360" font-size="18" fill="#0f172a">a·x ≥ b  pasa a  a·x - s = b, s ≥ 0</text>
+<text x="60" y="396" font-size="16" fill="#0f172a">El exceso mide lo que se pasa</text>
+<text x="60" y="418" font-size="16" fill="#0f172a">del mínimo exigido.</text>
+<text x="60" y="464" font-size="16" fill="#15803d" font-weight="bold">Ejemplo: x + 2y - s1 = 4</text>
+<rect x="510" y="290" width="450" height="200" rx="12" fill="#dcfce7" stroke="#15803d" stroke-width="3"/>
+<text x="530" y="324" font-size="20" fill="#14532d" font-weight="bold">4. Variable libre: dos partes</text>
+<text x="530" y="360" font-size="18" fill="#0f172a">z libre  se escribe  z = z⁺ - z⁻</text>
+<text x="530" y="396" font-size="16" fill="#0f172a">con z⁺ ≥ 0 y z⁻ ≥ 0: toda</text>
+<text x="530" y="418" font-size="16" fill="#0f172a">cantidad real es una diferencia.</text>
+<text x="530" y="464" font-size="16" fill="#15803d" font-weight="bold">Ejemplo: -3 = 0 - 3</text>
+<text x="500" y="525" font-size="16" text-anchor="middle" fill="#0f172a">Tras aplicar las reglas todas las filas son igualdades y todas las variables, no negativas.</text>
+</svg>

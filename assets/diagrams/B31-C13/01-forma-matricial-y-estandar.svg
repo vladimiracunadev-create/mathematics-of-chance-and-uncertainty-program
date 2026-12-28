@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Del programa lineal en desigualdades a la forma estándar con holguras</title>
+<desc>A la izquierda, la forma canónica con la matriz A de 3 por 2 de filas (1, 1), (1, 3) y (1, 0), el vector b = (4, 7, 3) y el vector de costes c = (-3, -2). A la derecha, la forma estándar donde a A se le añade una matriz identidad de 3 por 3 que corresponde a las variables de holgura s1, s2 y s3, con costes cero.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="34" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Una desigualdad, una holgura: A x ≤ b pasa a [A | I] (x, s) = b</text>
+<text x="190" y="85" font-size="20" text-anchor="middle" fill="#1e3a8a" font-weight="bold">Forma canónica (mínimo)</text>
+<text x="190" y="112" font-size="16" text-anchor="middle" fill="#0f172a">min c·x con A x ≤ b, x ≥ 0</text>
+<rect x="60" y="140" width="110" height="150" fill="#dbeafe" stroke="#1d4ed8" stroke-width="3"/>
+<text x="115" y="132" font-size="18" text-anchor="middle" fill="#1e3a8a" font-weight="bold">A</text>
+<text x="85" y="185" font-size="20" text-anchor="middle" fill="#0f172a">1</text><text x="145" y="185" font-size="20" text-anchor="middle" fill="#0f172a">1</text>
+<text x="85" y="230" font-size="20" text-anchor="middle" fill="#0f172a">1</text><text x="145" y="230" font-size="20" text-anchor="middle" fill="#0f172a">3</text>
+<text x="85" y="275" font-size="20" text-anchor="middle" fill="#0f172a">1</text><text x="145" y="275" font-size="20" text-anchor="middle" fill="#0f172a">0</text>
+<text x="190" y="220" font-size="22" text-anchor="middle" fill="#0f172a">x</text>
+<rect x="205" y="155" width="45" height="120" fill="#fef3c7" stroke="#b45309" stroke-width="3"/>
+<text x="228" y="132" font-size="18" text-anchor="middle" fill="#78350f" font-weight="bold">x</text>
+<text x="228" y="205" font-size="20" text-anchor="middle" fill="#0f172a">x</text><text x="228" y="245" font-size="20" text-anchor="middle" fill="#0f172a">y</text>
+<text x="272" y="220" font-size="22" text-anchor="middle" fill="#0f172a">≤</text>
+<rect x="295" y="140" width="50" height="150" fill="#dcfce7" stroke="#15803d" stroke-width="3"/>
+<text x="320" y="132" font-size="18" text-anchor="middle" fill="#14532d" font-weight="bold">b</text>
+<text x="320" y="185" font-size="20" text-anchor="middle" fill="#0f172a">4</text>
+<text x="320" y="230" font-size="20" text-anchor="middle" fill="#0f172a">7</text>
+<text x="320" y="275" font-size="20" text-anchor="middle" fill="#0f172a">3</text>
+<text x="190" y="340" font-size="16" text-anchor="middle" fill="#0f172a">costes c = (-3, -2): maximizar</text>
+<text x="190" y="362" font-size="16" text-anchor="middle" fill="#0f172a">3x + 2y es minimizar -3x - 2y</text>
+<path d="M370,215 L420,215" stroke="#475569" stroke-width="4"/>
+<polygon points="420,205 440,215 420,225" fill="#475569"/>
+<text x="405" y="195" font-size="16" text-anchor="middle" fill="#0f172a">+ holguras</text>
+<text x="715" y="85" font-size="20" text-anchor="middle" fill="#1e3a8a" font-weight="bold">Forma estándar</text>
+<text x="715" y="112" font-size="16" text-anchor="middle" fill="#0f172a">min c·x con A x + s = b, x, s ≥ 0</text>
+<rect x="470" y="140" width="110" height="150" fill="#dbeafe" stroke="#1d4ed8" stroke-width="3"/>
+<rect x="580" y="140" width="165" height="150" fill="#fecaca" stroke="#b91c1c" stroke-width="3"/>
+<text x="525" y="132" font-size="18" text-anchor="middle" fill="#1e3a8a" font-weight="bold">A</text>
+<text x="662" y="132" font-size="18" text-anchor="middle" fill="#7f1d1d" font-weight="bold">I (holguras)</text>
+<text x="495" y="185" font-size="20" text-anchor="middle" fill="#0f172a">1</text><text x="555" y="185" font-size="20" text-anchor="middle" fill="#0f172a">1</text>
+<text x="495" y="230" font-size="20" text-anchor="middle" fill="#0f172a">1</text><text x="555" y="230" font-size="20" text-anchor="middle" fill="#0f172a">3</text>
+<text x="495" y="275" font-size="20" text-anchor="middle" fill="#0f172a">1</text><text x="555" y="275" font-size="20" text-anchor="middle" fill="#0f172a">0</text>
+<text x="607" y="185" font-size="20" text-anchor="middle" fill="#0f172a">1</text><text x="662" y="185" font-size="20" text-anchor="middle" fill="#0f172a">0</text><text x="717" y="185" font-size="20" text-anchor="middle" fill="#0f172a">0</text>
+<text x="607" y="230" font-size="20" text-anchor="middle" fill="#0f172a">0</text><text x="662" y="230" font-size="20" text-anchor="middle" fill="#0f172a">1</text><text x="717" y="230" font-size="20" text-anchor="middle" fill="#0f172a">0</text>
+<text x="607" y="275" font-size="20" text-anchor="middle" fill="#0f172a">0</text><text x="662" y="275" font-size="20" text-anchor="middle" fill="#0f172a">0</text><text x="717" y="275" font-size="20" text-anchor="middle" fill="#0f172a">1</text>
+<text x="607" y="312" font-size="16" text-anchor="middle" fill="#7f1d1d">s1</text>
+<text x="662" y="312" font-size="16" text-anchor="middle" fill="#7f1d1d">s2</text>
+<text x="717" y="312" font-size="16" text-anchor="middle" fill="#7f1d1d">s3</text>
+<text x="525" y="312" font-size="16" text-anchor="middle" fill="#1e3a8a">x  y</text>
+<text x="715" y="360" font-size="16" text-anchor="middle" fill="#0f172a">costes (-3, -2, 0, 0, 0): las holguras no cuestan</text>
+<rect x="60" y="400" width="880" height="125" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="80" y="430" font-size="18" fill="#0f172a" font-weight="bold">Qué dice cada holgura</text>
+<text x="80" y="460" font-size="16" fill="#0f172a">s1 = 4 - x - y: horas de máquina que sobran. s2 = 7 - x - 3y: horas de ensamblado que sobran.</text>
+<text x="80" y="486" font-size="16" fill="#0f172a">s3 = 3 - x: material de A que sobra. En el óptimo (3, 1): s1 = 0, s2 = 1 y s3 = 0.</text>
+<text x="80" y="512" font-size="16" fill="#0f172a">Una holgura en cero significa restricción activa; una holgura positiva, restricción con margen.</text>
+</svg>

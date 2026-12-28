@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cuadro de los cinco casos de la clase</title>
+<desc>Tabla con cinco problemas: minimizar x al cuadrado con x mayor o igual que 1, minimizar x con x al cuadrado menor o igual que 0, minimizar e elevado a menos x con x al cuadrado sobre y menor o igual que 0, un problema lineal sin interior estricto y minimizar x1 más x2 sobre un disco. Se indica si hay punto de Slater, los valores p y d, la brecha y si el dual se alcanza.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cinco problemas, tres comportamientos</text>
+<rect x="30" y="60" width="940" height="46" fill="#e2e8f0" stroke="#64748b" stroke-width="1"/>
+<g font-size="16" fill="#0f172a" font-weight="bold">
+<text x="45" y="90">Problema</text><text x="440" y="90">Slater</text><text x="600" y="90">p*</text><text x="675" y="90">d*</text><text x="745" y="90">brecha</text><text x="830" y="90">¿dual alcanzado?</text>
+</g>
+<g font-size="15" fill="#0f172a">
+<rect x="30" y="106" width="940" height="70" fill="#dcfce7" stroke="#64748b" stroke-width="1"/>
+<text x="45" y="148">1. minimizar x², x ≥ 1</text><text x="440" y="148">sí</text><text x="600" y="148">1</text><text x="675" y="148">1</text><text x="745" y="148">0</text><text x="830" y="148">sí, λ = 2</text>
+<rect x="30" y="176" width="940" height="70" fill="#fef3c7" stroke="#64748b" stroke-width="1"/>
+<text x="45" y="218">2. minimizar x, x² ≤ 0</text><text x="440" y="218">no</text><text x="600" y="218">0</text><text x="675" y="218">0</text><text x="745" y="218">0</text><text x="830" y="218">no, λ → ∞</text>
+<rect x="30" y="246" width="940" height="70" fill="#fecaca" stroke="#64748b" stroke-width="1"/>
+<text x="45" y="288">3. minimizar e^(−x), x²/y ≤ 0</text><text x="440" y="288">no</text><text x="600" y="288">1</text><text x="675" y="288">0</text><text x="745" y="288">1</text><text x="830" y="288">no</text>
+<rect x="30" y="316" width="940" height="70" fill="#dcfce7" stroke="#64748b" stroke-width="1"/>
+<text x="45" y="358">4. minimizar x, −x ≤ 0, x ≤ 0</text><text x="440" y="358">no, pero lineal</text><text x="600" y="358">0</text><text x="675" y="358">0</text><text x="745" y="358">0</text><text x="830" y="358">sí, λ = (1, 0)</text>
+<rect x="30" y="386" width="940" height="70" fill="#dcfce7" stroke="#64748b" stroke-width="1"/>
+<text x="45" y="428">5. minimizar x1 + x2, x1² + x2² ≤ 2</text><text x="440" y="428">sí</text><text x="600" y="428">−2</text><text x="675" y="428">−2</text><text x="745" y="428">0</text><text x="830" y="428">sí, λ = 1/2</text>
+</g>
+<text x="500" y="495" font-size="16" text-anchor="middle" fill="#0f172a">Verde: dualidad fuerte con dual alcanzado. Amarillo: brecha 0 pero dual no alcanzado.</text>
+<text x="500" y="522" font-size="16" text-anchor="middle" fill="#0f172a">Rojo: brecha positiva. Que falle Slater no basta para que haya brecha, pero la permite.</text>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Iteraciones del descenso de gradiente según el paso fijo</title>
+<desc>Barras horizontales con el número de iteraciones para pasos fijos de 0,01, 0,05, 0,1, 0,1818, 0,19, 0,2 y 0,21 en la cuadrática con kappa igual a 10. El mejor paso es 2/11 con 71 iteraciones. Con 0,2 no converge y con 0,21 diverge.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Existe un paso óptimo y un paso que ya no sirve</text>
+<g font-size="16" fill="#0f172a" text-anchor="end">
+<text x="200" y="100">α = 0,01</text><text x="200" y="165">α = 0,05</text><text x="200" y="230">α = 0,1 (1/L)</text><text x="200" y="295" font-weight="bold">α = 2/11 ≈ 0,1818</text><text x="200" y="360">α = 0,19</text><text x="200" y="425">α = 0,2 (2/L)</text><text x="200" y="490">α = 0,21</text>
+</g>
+<rect x="220" y="75" width="550" height="36" fill="#38bdf8" stroke="#334155"/>
+<text x="780" y="100" font-size="16" fill="#0f172a">1375</text>
+<rect x="220" y="140" width="108" height="36" fill="#38bdf8" stroke="#334155"/>
+<text x="338" y="165" font-size="16" fill="#0f172a">270</text>
+<rect x="220" y="205" width="53" height="36" fill="#38bdf8" stroke="#334155"/>
+<text x="283" y="230" font-size="16" fill="#0f172a">132</text>
+<rect x="220" y="270" width="28" height="36" fill="#16a34a" stroke="#14532d" stroke-width="2"/>
+<text x="258" y="295" font-size="16" fill="#14532d" font-weight="bold">71 (mínimo)</text>
+<rect x="220" y="335" width="53" height="36" fill="#38bdf8" stroke="#334155"/>
+<text x="283" y="360" font-size="16" fill="#0f172a">132</text>
+<rect x="220" y="400" width="500" height="36" fill="#fecaca" stroke="#b91c1c" stroke-dasharray="6 4"/>
+<text x="235" y="425" font-size="16" fill="#7f1d1d">no baja de 1e-6 en 20000 iteraciones</text>
+<rect x="220" y="465" width="500" height="36" fill="#fca5a5" stroke="#b91c1c" stroke-dasharray="6 4"/>
+<text x="235" y="490" font-size="16" fill="#7f1d1d">diverge (factor 1,1 por paso)</text>
+<text x="500" y="535" font-size="15" text-anchor="middle" fill="#475569">Factor de contracción por iteración: máx(|1 − α|, |1 − 10α|). Barras en escala: 0,4 px por iteración.</text>
+</svg>

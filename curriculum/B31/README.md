@@ -3,9 +3,9 @@
 
 # 📘 Bloque 31 — Optimización clásica
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 754 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 780 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-754-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-780-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -123,28 +123,28 @@ Fíjate en la flecha morada. Es el gradiente del objetivo en el óptimo, un vect
 | [B31-C02 — Restricciones](B31-C02.md) | ✅ desarrollada | B03, B04 |
 | [B31-C03 — Factibilidad](B31-C03.md) | ✅ desarrollada | B03, B04 |
 | [B31-C04 — Óptimo local](B31-C04.md) | ✅ desarrollada | B03, B04 |
-| [B31-C05 — Convexidad](B31-C05.md) | 📝 ficha (por desarrollar) | B03, B04 |
-| [B31-C06 — Programación lineal](B31-C06.md) | 📝 ficha (por desarrollar) | B03, B04 |
-| [B31-C07 — Dualidad](B31-C07.md) | 📝 ficha (por desarrollar) | B03, B04 |
+| [B31-C05 — Convexidad](B31-C05.md) | ✅ desarrollada | B03, B04 |
+| [B31-C06 — Programación lineal](B31-C06.md) | ✅ desarrollada | B03, B04 |
+| [B31-C07 — Dualidad](B31-C07.md) | ✅ desarrollada | B03, B04 |
 | [B31-C08 — KKT](B31-C08.md) | ✅ desarrollada | B03, B04 |
 | [B31-C09 — Gradiente](B31-C09.md) | ✅ desarrollada | B03, B04 |
 | [B31-C10 — Sensibilidad](B31-C10.md) | ✅ desarrollada | B03, B04 |
-| [B31-C11 — Conjuntos convexos](B31-C11.md) | 📝 ficha (por desarrollar) | B03, B04 |
-| [B31-C12 — Funciones convexas y subgradientes](B31-C12.md) | 📝 ficha (por desarrollar) | B03, B04 |
-| [B31-C13 — Formulación matricial de LP](B31-C13.md) | 📝 ficha (por desarrollar) | B03, B04 |
-| [B31-C14 — Método simplex conceptual](B31-C14.md) | 📝 ficha (por desarrollar) | B03, B04 |
+| [B31-C11 — Conjuntos convexos](B31-C11.md) | ✅ desarrollada | B03, B04 |
+| [B31-C12 — Funciones convexas y subgradientes](B31-C12.md) | ✅ desarrollada | B03, B04 |
+| [B31-C13 — Formulación matricial de LP](B31-C13.md) | ✅ desarrollada | B03, B04 |
+| [B31-C14 — Método simplex conceptual](B31-C14.md) | ✅ desarrollada | B03, B04 |
 | [B31-C15 — Puntos interiores](B31-C15.md) | ✅ desarrollada | B03, B04 |
 | [B31-C16 — Dualidad débil y fuerte](B31-C16.md) | ✅ desarrollada | B03, B04 |
 | [B31-C17 — Holgura complementaria](B31-C17.md) | ✅ desarrollada | B03, B04 |
 | [B31-C18 — Condiciones de Slater](B31-C18.md) | ✅ desarrollada | B03, B04 |
-| [B31-C19 — Descenso de gradiente y búsqueda de paso](B31-C19.md) | 📝 ficha (por desarrollar) | B03, B04 |
-| [B31-C20 — Newton y quasi-Newton](B31-C20.md) | 📝 ficha (por desarrollar) | B03, B04 |
+| [B31-C19 — Descenso de gradiente y búsqueda de paso](B31-C19.md) | ✅ desarrollada | B03, B04 |
+| [B31-C20 — Newton y quasi-Newton](B31-C20.md) | ✅ desarrollada | B03, B04 |
 | [B31-C21 — Optimización no diferenciable](B31-C21.md) | ✅ desarrollada | B03, B04 |
 | [B31-C22 — Restricciones de igualdad](B31-C22.md) | ✅ desarrollada | B03, B04 |
 | [B31-C23 — Optimización multiobjetivo y Pareto](B31-C23.md) | ✅ desarrollada | B03, B04 |
 | [B31-C24 — Estabilidad de soluciones](B31-C24.md) | ✅ desarrollada | B03, B04 |
-| [B31-C25 — Certificados numéricos](B31-C25.md) | 📝 ficha (por desarrollar) | B03, B04 |
-| [B31-C26 — Escalado y condicionamiento](B31-C26.md) | 📝 ficha (por desarrollar) | B03, B04 |
+| [B31-C25 — Certificados numéricos](B31-C25.md) | ✅ desarrollada | B03, B04 |
+| [B31-C26 — Escalado y condicionamiento](B31-C26.md) | ✅ desarrollada | B03, B04 |
 <!-- clases:fin -->
 
 

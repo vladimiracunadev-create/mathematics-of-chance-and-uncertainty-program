@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Tres puntos con gradiente cero: mínimo, máximo y silla</title>
+<desc>Tres paneles con curvas de nivel. A la izquierda, círculos concéntricos de f = x² + y², con un mínimo. En el centro, círculos concéntricos de f = -x² - y², con un máximo. A la derecha, hipérbolas de f = x² - y², con un punto de silla. En los tres el gradiente vale cero en el origen.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="34" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Gradiente cero no basta para saber qué punto es</text>
+<rect x="20" y="60" width="300" height="380" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<rect x="350" y="60" width="300" height="380" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<rect x="680" y="60" width="300" height="380" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<circle cx="170" cy="250" r="30" fill="none" stroke="#1d4ed8" stroke-width="2"/>
+<circle cx="170" cy="250" r="65" fill="none" stroke="#1d4ed8" stroke-width="2"/>
+<circle cx="170" cy="250" r="100" fill="none" stroke="#1d4ed8" stroke-width="2"/>
+<circle cx="170" cy="250" r="7" fill="#15803d"/>
+<text x="170" y="100" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Mínimo</text>
+<text x="170" y="130" font-size="16" text-anchor="middle" fill="#0f172a">f = x² + y²</text>
+<circle cx="500" cy="250" r="30" fill="none" stroke="#b45309" stroke-width="2"/>
+<circle cx="500" cy="250" r="65" fill="none" stroke="#b45309" stroke-width="2"/>
+<circle cx="500" cy="250" r="100" fill="none" stroke="#b45309" stroke-width="2"/>
+<circle cx="500" cy="250" r="7" fill="#b91c1c"/>
+<text x="500" y="100" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Máximo</text>
+<text x="500" y="130" font-size="16" text-anchor="middle" fill="#0f172a">f = -x² - y²</text>
+<polyline points="902,190 887,210 875,230 870,250 875,270 887,290 902,310" fill="none" stroke="#7c3aed" stroke-width="2"/>
+<polyline points="758,190 773,210 785,230 790,250 785,270 773,290 758,310" fill="none" stroke="#7c3aed" stroke-width="2"/>
+<polyline points="770,178 790,193 810,205 830,210 850,205 870,193 890,178" fill="none" stroke="#7c3aed" stroke-width="2" stroke-dasharray="6.4"/>
+<polyline points="770,322 790,307 810,295 830,290 850,295 870,307 890,322" fill="none" stroke="#7c3aed" stroke-width="2" stroke-dasharray="6.4"/>
+<line x1="740" y1="250" x2="920" y2="250" stroke="#94a3b8" stroke-width="1"/>
+<line x1="830" y1="160" x2="830" y2="340" stroke="#94a3b8" stroke-width="1"/>
+<circle cx="830" cy="250" r="7" fill="#0f172a"/>
+<text x="830" y="100" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Silla</text>
+<text x="830" y="130" font-size="16" text-anchor="middle" fill="#0f172a">f = x² - y²</text>
+<text x="170" y="400" font-size="16" text-anchor="middle" fill="#0f172a">en cualquier dirección</text>
+<text x="170" y="422" font-size="16" text-anchor="middle" fill="#0f172a">sube al alejarse</text>
+<text x="500" y="400" font-size="16" text-anchor="middle" fill="#0f172a">en cualquier dirección</text>
+<text x="500" y="422" font-size="16" text-anchor="middle" fill="#0f172a">desciende al alejarse</text>
+<text x="830" y="400" font-size="16" text-anchor="middle" fill="#0f172a">sube en x y baja en y</text>
+<text x="830" y="422" font-size="16" text-anchor="middle" fill="#0f172a">(líneas llenas: f = 1)</text>
+<text x="170" y="470" font-size="16" text-anchor="middle" fill="#0f172a">fxx = 2, fyy = 2, det = 4 &gt; 0</text>
+<text x="500" y="470" font-size="16" text-anchor="middle" fill="#0f172a">fxx = -2, fyy = -2, det = 4 &gt; 0</text>
+<text x="830" y="470" font-size="16" text-anchor="middle" fill="#0f172a">fxx = 2, fyy = -2, det = -4 &lt; 0</text>
+<text x="500" y="525" font-size="16" text-anchor="middle" fill="#0f172a">El signo de la curvatura, no el gradiente, distingue los tres casos.</text>
+</svg>

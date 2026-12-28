@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Región posible triangular y óptimo en la frontera</title>
+<desc>Triángulo de decisiones posibles limitado por x mayor o igual que cero, y mayor o igual que cero y x más y menor o igual que cuatro. El óptimo sin restricciones, el punto 3, 2, queda fuera. El óptimo con restricciones, 2,5 y 1,5, queda sobre la recta x más y igual a cuatro, donde un círculo de nivel toca la región.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La restricción empuja el óptimo hasta la frontera</text>
+<polygon points="100,480 420,480 100,160" fill="#bbf7d0" stroke="#166534" stroke-width="3"/>
+<line x1="100" y1="500" x2="620" y2="500" stroke="#334155" stroke-width="2"/>
+<line x1="80" y1="500" x2="80" y2="120" stroke="#334155" stroke-width="2"/>
+<text x="610" y="525" font-size="16" fill="#0f172a">x</text>
+<text x="50" y="130" font-size="16" fill="#0f172a">y</text>
+<circle cx="340" cy="320" r="120" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/>
+<circle cx="340" cy="320" r="57" fill="#fde68a" fill-opacity="0.6" stroke="#334155" stroke-width="2"/>
+<circle cx="340" cy="320" r="7" fill="#2563eb"/>
+<text x="352" y="312" font-size="16" fill="#0f172a">(3, 2) fuera</text>
+<circle cx="300" cy="360" r="8" fill="#dc2626"/>
+<text x="150" y="395" font-size="16" fill="#0f172a">óptimo (2,5; 1,5)</text>
+<text x="190" y="215" font-size="16" fill="#166534" transform="rotate(-45 190 215)">x + y = 4</text>
+<text x="130" y="440" font-size="16" fill="#166534">región posible</text>
+<text x="660" y="120" font-size="18" fill="#0f172a" font-weight="bold">Lectura</text>
+<text x="660" y="155" font-size="16" fill="#0f172a">El mejor punto sin restricciones</text>
+<text x="660" y="180" font-size="16" fill="#0f172a">es (3, 2), con f = 0, pero suma 5.</text>
+<text x="660" y="220" font-size="16" fill="#0f172a">No cumple x + y &lt;= 4, así que</text>
+<text x="660" y="245" font-size="16" fill="#0f172a">no es una decisión posible.</text>
+<text x="660" y="285" font-size="16" fill="#0f172a">El círculo de nivel más pequeño</text>
+<text x="660" y="310" font-size="16" fill="#0f172a">que toca la región lo hace en</text>
+<text x="660" y="335" font-size="16" fill="#0f172a">(2,5; 1,5), con f = 0,5.</text>
+<text x="660" y="375" font-size="16" fill="#0f172a">Ahí solo una restricción está</text>
+<text x="660" y="400" font-size="16" fill="#0f172a">activa: x + y = 4.</text>
+<text x="660" y="450" font-size="16" fill="#475569">Círculos de f = (x-3)^2 + (y-2)^2</text>
+</svg>

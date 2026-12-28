@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Conjunto factible con y sin punto de Slater</title>
+<desc>A la izquierda, la restricción x mayor o igual que 1 deja una semirrecta con interior; el punto x igual a 2 tiene holgura estricta. A la derecha, la restricción x al cuadrado menor o igual que 0 deja un único punto, el origen, sin interior.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Hay que poder moverse un poco sin tocar la frontera</text>
+<rect x="30" y="70" width="450" height="440" rx="12" fill="#ffffff" stroke="#94a3b8" stroke-width="1"/>
+<rect x="520" y="70" width="450" height="440" rx="12" fill="#ffffff" stroke="#94a3b8" stroke-width="1"/>
+<text x="255" y="105" font-size="18" text-anchor="middle" fill="#15803d" font-weight="bold">Minimizar x², con 1 − x ≤ 0</text>
+<line x1="70" y1="300" x2="440" y2="300" stroke="#475569" stroke-width="2"/>
+<g font-size="14" fill="#475569" text-anchor="middle"><text x="110" y="330">0</text><text x="190" y="330">1</text><text x="270" y="330">2</text><text x="350" y="330">3</text></g>
+<g stroke="#475569" stroke-width="2"><line x1="110" y1="292" x2="110" y2="308"/><line x1="190" y1="292" x2="190" y2="308"/><line x1="270" y1="292" x2="270" y2="308"/><line x1="350" y1="292" x2="350" y2="308"/></g>
+<line x1="190" y1="300" x2="440" y2="300" stroke="#16a34a" stroke-width="8"/>
+<polygon points="446,300 430,291 430,309" fill="#16a34a"/>
+<circle cx="190" cy="300" r="9" fill="#ffffff" stroke="#14532d" stroke-width="3"/>
+<circle cx="270" cy="300" r="10" fill="#16a34a" stroke="#14532d" stroke-width="2"/>
+<text x="270" y="255" font-size="16" text-anchor="middle" fill="#14532d" font-weight="bold">x = 2: punto de Slater</text>
+<text x="270" y="278" font-size="15" text-anchor="middle" fill="#14532d">1 − 2 = −1 &lt; 0</text>
+<text x="190" y="395" font-size="15" text-anchor="middle" fill="#0f172a">frontera x = 1</text>
+<text x="255" y="445" font-size="16" text-anchor="middle" fill="#0f172a">Hay interior estricto.</text>
+<text x="255" y="470" font-size="16" text-anchor="middle" fill="#0f172a">Dualidad fuerte: p* = d* = 1.</text>
+<text x="745" y="105" font-size="18" text-anchor="middle" fill="#b91c1c" font-weight="bold">Minimizar x, con x² ≤ 0</text>
+<line x1="560" y1="420" x2="930" y2="420" stroke="#475569" stroke-width="2"/>
+<line x1="745" y1="150" x2="745" y2="435" stroke="#475569" stroke-width="2"/>
+<path d="M625,160 Q745,680 865,160" fill="none" stroke="#1e40af" stroke-width="3"/>
+<text x="880" y="170" font-size="15" fill="#1e40af">x²</text>
+<circle cx="745" cy="420" r="11" fill="#dc2626" stroke="#7f1d1d" stroke-width="2"/>
+<text x="765" y="400" font-size="16" fill="#7f1d1d" font-weight="bold">único punto factible: x = 0</text>
+<text x="745" y="455" font-size="14" text-anchor="middle" fill="#475569">no existe x con x² &lt; 0</text>
+<text x="745" y="150" font-size="15" text-anchor="middle" fill="#475569">las dos curvas se tocan solo en el origen</text>
+<text x="745" y="485" font-size="16" text-anchor="middle" fill="#0f172a">Sin interior estricto: Slater falla.</text>
+</svg>

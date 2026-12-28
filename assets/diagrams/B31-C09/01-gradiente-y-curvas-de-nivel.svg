@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>El gradiente es perpendicular a la curva de nivel</title>
+<desc>Elipses concéntricas que son las curvas de nivel de f(x, y) = x² + 3y². En el punto (1, 1) el gradiente (2, 6) apunta hacia arriba y a la derecha, perpendicular a la tangente de la elipse; en sentido contrario, la flecha verde indica la dirección de mayor descenso.</desc>
+<defs>
+<marker id="r" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#b91c1c"/></marker>
+<marker id="g" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#15803d"/></marker>
+</defs>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="34" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">f(x, y) = x² + 3y²: curvas de nivel y gradiente</text>
+<line x1="80" y1="300" x2="720" y2="300" stroke="#94a3b8" stroke-width="1.5"/>
+<line x1="400" y1="500" x2="400" y2="70" stroke="#94a3b8" stroke-width="1.5"/>
+<ellipse cx="400" cy="300" rx="100" ry="58" fill="none" stroke="#b45309" stroke-width="2" stroke-dasharray="6.4"/>
+<ellipse cx="400" cy="300" rx="200" ry="115" fill="none" stroke="#b45309" stroke-width="3"/>
+<ellipse cx="400" cy="300" rx="300" ry="173" fill="none" stroke="#b45309" stroke-width="2" stroke-dasharray="6.4"/>
+<text x="470" y="250" font-size="16" fill="#b45309">f = 1</text>
+<text x="560" y="372" font-size="16" fill="#b45309" font-weight="bold">f = 4</text>
+<text x="615" y="440" font-size="16" fill="#b45309">f = 9</text>
+<line x1="440" y1="180" x2="560" y2="220" stroke="#1d4ed8" stroke-width="3"/>
+<text x="580" y="226" font-size="16" fill="#1d4ed8">tangente (-3, 1)</text>
+<line x1="500" y1="200" x2="540" y2="80" stroke="#b91c1c" stroke-width="5" marker-end="url(#r)"/>
+<line x1="500" y1="200" x2="460" y2="320" stroke="#15803d" stroke-width="5" marker-end="url(#g)"/>
+<circle cx="500" cy="200" r="8" fill="#0f172a"/>
+<text x="512" y="196" font-size="16" fill="#0f172a" font-weight="bold">(1, 1)</text>
+<text x="548" y="92" font-size="16" fill="#b91c1c" font-weight="bold">∇f = (2, 6)</text>
+<text x="300" y="342" font-size="16" fill="#15803d" font-weight="bold">-∇f = (-2, -6)</text>
+<circle cx="400" cy="300" r="6" fill="#0f172a"/>
+<text x="406" y="322" font-size="16" fill="#0f172a">mínimo (0, 0)</text>
+<text x="745" y="120" font-size="18" fill="#0f172a" font-weight="bold">Qué muestra</text>
+<text x="745" y="152" font-size="16" fill="#0f172a">Rojo: la dirección en que</text>
+<text x="745" y="174" font-size="16" fill="#0f172a">f crece más deprisa.</text>
+<text x="745" y="208" font-size="16" fill="#0f172a">Verde: la dirección en que</text>
+<text x="745" y="230" font-size="16" fill="#0f172a">f baja más deprisa.</text>
+<text x="745" y="274" font-size="16" fill="#0f172a">Azul: la curva de nivel,</text>
+<text x="745" y="296" font-size="16" fill="#0f172a">sobre la cual f no cambia.</text>
+<text x="745" y="340" font-size="16" fill="#0f172a">Producto escalar</text>
+<text x="745" y="362" font-size="16" fill="#0f172a">(2, 6) · (-3, 1) = 0:</text>
+<text x="745" y="384" font-size="16" fill="#0f172a">son perpendiculares.</text>
+<text x="745" y="428" font-size="16" fill="#0f172a">|∇f| = 6,32 es la</text>
+<text x="745" y="450" font-size="16" fill="#0f172a">pendiente máxima.</text>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Un plan factible y un precio dual con el mismo valor demuestran el óptimo</title>
+<desc>Región factible de maximizar 3x + 2y con x + y menor o igual que 4, x + 3y menor o igual que 7 y x menor o igual que 3. El óptimo está en el vértice (3, 1) con valor 11. A la derecha, el certificado: plan (3, 1) y precios (2, 0, 1) con el mismo valor 11 y brecha cero.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">El certificado se comprueba sin repetir la búsqueda</text>
+<line x1="80" y1="470" x2="520" y2="470" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="90" x2="100" y2="500" stroke="#334155" stroke-width="2"/>
+<polygon points="100,470 370,470 370,380 325,335 100,260" fill="#bfdbfe" fill-opacity="0.6" stroke="#2563eb" stroke-width="3"/>
+<line x1="190" y1="178" x2="430" y2="470" stroke="#dc2626" stroke-width="3" stroke-dasharray="8 5"/>
+<circle cx="370" cy="380" r="10" fill="#16a34a"/>
+<text x="385" y="372" font-size="18" fill="#16a34a" font-weight="bold">(3, 1)</text>
+<text x="200" y="165" font-size="16" fill="#dc2626">3x + 2y = 11</text>
+<text x="215" y="440" font-size="16" fill="#0f172a">región factible</text>
+<text x="330" y="318" font-size="16" fill="#475569">(2,5; 1,5)</text>
+<text x="515" y="490" font-size="16" fill="#475569">x</text>
+<text x="108" y="108" font-size="16" fill="#475569">y</text>
+<rect x="560" y="90" width="420" height="420" rx="12" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="770" y="125" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Certificado de optimalidad</text>
+<text x="580" y="165" font-size="16" fill="#0f172a">Plan: x = (3, 1)</text>
+<text x="580" y="190" font-size="16" fill="#0f172a">cumple todas las restricciones;</text>
+<text x="580" y="215" font-size="16" fill="#0f172a" font-weight="bold">valor 3·3 + 2·1 = 11.</text>
+<text x="580" y="260" font-size="16" fill="#0f172a">Precios: y = (2, 0, 1)</text>
+<text x="580" y="285" font-size="16" fill="#0f172a">cumplen A^T y ≥ c con y ≥ 0:</text>
+<text x="580" y="310" font-size="16" fill="#0f172a">2 + 0 + 1 = 3 ≥ 3  y  2 + 0 ≥ 2.</text>
+<text x="580" y="335" font-size="16" fill="#0f172a" font-weight="bold">Valor 4·2 + 7·0 + 3·1 = 11.</text>
+<text x="580" y="380" font-size="16" fill="#0f172a">Ningún plan puede pasar de b·y,</text>
+<text x="580" y="405" font-size="16" fill="#0f172a">y este plan ya llega a esa cifra:</text>
+<text x="580" y="430" font-size="16" fill="#16a34a" font-weight="bold">brecha 0, óptimo demostrado.</text>
+<text x="580" y="475" font-size="16" fill="#475569">Basta multiplicar y sumar.</text>
+</svg>

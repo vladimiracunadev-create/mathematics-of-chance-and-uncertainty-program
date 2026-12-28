@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cuencas de atracción del descenso de gradiente</title>
+<desc>Eje horizontal de puntos de partida entre menos 2 y 2. A la izquierda del máximo local en 0,17 el descenso termina en el mínimo global; a la derecha termina en el mínimo local. Se marcan cinco inicios con su destino.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">El punto de partida decide a qué mínimo se llega</text>
+<rect x="100" y="150" width="325" height="80" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<rect x="425" y="150" width="275" height="80" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="262" y="198" font-size="18" text-anchor="middle" fill="#0f172a">termina en x = -1,30</text>
+<text x="562" y="198" font-size="18" text-anchor="middle" fill="#0f172a">termina en x = 1,13</text>
+<line x1="425" y1="130" x2="425" y2="250" stroke="#dc2626" stroke-width="4"/>
+<text x="425" y="120" font-size="16" text-anchor="middle" fill="#dc2626">frontera: x = 0,17</text>
+<line x1="100" y1="290" x2="700" y2="290" stroke="#334155" stroke-width="2"/>
+<text x="100" y="315" font-size="16" text-anchor="middle" fill="#0f172a">-2</text>
+<text x="250" y="315" font-size="16" text-anchor="middle" fill="#0f172a">-1</text>
+<text x="400" y="315" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<text x="550" y="315" font-size="16" text-anchor="middle" fill="#0f172a">1</text>
+<text x="700" y="315" font-size="16" text-anchor="middle" fill="#0f172a">2</text>
+<circle cx="100" cy="290" r="8" fill="#16a34a"/>
+<circle cx="325" cy="290" r="8" fill="#16a34a"/>
+<circle cx="430" cy="290" r="8" fill="#f59e0b"/>
+<circle cx="475" cy="290" r="8" fill="#f59e0b"/>
+<circle cx="700" cy="290" r="8" fill="#f59e0b"/>
+<text x="500" y="350" font-size="16" text-anchor="middle" fill="#0f172a">Inicios probados: -2 y -0,5 llegan al mínimo global; 0,2, 0,5 y 2 llegan al local.</text>
+<text x="500" y="400" font-size="16" text-anchor="middle" fill="#0f172a">El inicio 0,2 está a solo 0,03 a la derecha de la frontera y ya termina en el mínimo peor.</text>
+<text x="500" y="450" font-size="16" text-anchor="middle" fill="#475569">Un algoritmo local no distingue el mínimo local del global: solo sigue la pendiente.</text>
+<text x="500" y="495" font-size="16" text-anchor="middle" fill="#475569">Por eso se prueban varios inicios y se compara el valor final.</text>
+</svg>

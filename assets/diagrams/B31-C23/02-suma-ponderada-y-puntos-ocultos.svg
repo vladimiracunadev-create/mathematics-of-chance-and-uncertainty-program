@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Suma ponderada: qué opción gana según el peso y un punto eficiente que nunca gana</title>
+<desc>A la izquierda, tres opciones P (1, 10), Q (10, 1) y R (6, 6); R no está dominada pero queda por encima del segmento que une P y Q, de modo que ninguna suma ponderada la elige. A la derecha, una barra de pesos de 0 a 1 que muestra qué opción A a F gana en cada tramo.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La suma ponderada solo alcanza el borde convexo</text>
+<line x1="70" y1="470" x2="470" y2="470" stroke="#334155" stroke-width="2"/>
+<line x1="70" y1="120" x2="70" y2="470" stroke="#334155" stroke-width="2"/>
+<line x1="105" y1="170" x2="420" y2="440" stroke="#2563eb" stroke-width="3" stroke-dasharray="8 5"/>
+<circle cx="105" cy="170" r="9" fill="#16a34a"/>
+<circle cx="420" cy="440" r="9" fill="#16a34a"/>
+<circle cx="280" cy="290" r="9" fill="#dc2626"/>
+<text x="115" y="160" font-size="18" fill="#0f172a" font-weight="bold">P (1; 10)</text>
+<text x="330" y="425" font-size="18" fill="#0f172a" font-weight="bold">Q (10; 1)</text>
+<text x="292" y="285" font-size="18" fill="#dc2626" font-weight="bold">R (6; 6)</text>
+<text x="165" y="360" font-size="16" fill="#2563eb">con w = 0,5: P y Q valen 5,5</text>
+<text x="165" y="385" font-size="16" fill="#2563eb">y R vale 6,0 (peor)</text>
+<text x="400" y="490" font-size="16" fill="#475569">coste 1</text>
+<text x="78" y="138" font-size="16" fill="#475569">coste 2</text>
+<text x="740" y="100" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Opciones A a F: ganadora por peso w</text>
+<text x="740" y="124" font-size="16" text-anchor="middle" fill="#475569">(w multiplica al coste 1; 1 - w al coste 2)</text>
+<rect x="520" y="160" width="110" height="80" fill="#bfdbfe" stroke="#334155" stroke-width="2"/>
+<rect x="630" y="160" width="154" height="80" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<rect x="784" y="160" width="66" height="80" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<rect x="850" y="160" width="110" height="80" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="575" y="208" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">F</text>
+<text x="707" y="208" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">D</text>
+<text x="817" y="208" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">B</text>
+<text x="905" y="208" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">A</text>
+<text x="520" y="268" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<text x="630" y="268" font-size="16" text-anchor="middle" fill="#0f172a">0,25</text>
+<text x="784" y="268" font-size="16" text-anchor="middle" fill="#0f172a">0,6</text>
+<text x="850" y="268" font-size="16" text-anchor="middle" fill="#0f172a">0,75</text>
+<text x="960" y="268" font-size="16" text-anchor="middle" fill="#0f172a">1</text>
+<text x="520" y="330" font-size="16" fill="#0f172a">Cada opción del frente gana en un tramo de pesos.</text>
+<text x="520" y="360" font-size="16" fill="#0f172a">Los cambios ocurren cuando dos sumas empatan:</text>
+<text x="520" y="390" font-size="16" fill="#0f172a">F y D empatan en w = 0,25 (2 + 6w = 3 + 2w).</text>
+<text x="520" y="430" font-size="16" fill="#475569">C y E nunca ganan: están dominadas.</text>
+<text x="520" y="460" font-size="16" fill="#dc2626">R sí es eficiente, pero queda sin peso.</text>
+</svg>

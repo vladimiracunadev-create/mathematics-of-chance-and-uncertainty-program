@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Hipervolumen del frente y método de la restricción epsilon</title>
+<desc>Región sombreada en escalera que representa el hipervolumen de las opciones A, B, D y F respecto del punto de referencia (10, 10), con área 46. A la derecha, una tabla del método de la restricción epsilon y el valor del hipervolumen sin la opción B, que es 40.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Dos formas de resumir y elegir sobre el frente</text>
+<line x1="80" y1="480" x2="600" y2="480" stroke="#334155" stroke-width="2"/>
+<line x1="80" y1="70" x2="80" y2="480" stroke="#334155" stroke-width="2"/>
+<polygon points="180,120 230,120 230,240 330,240 330,360 480,360 480,400 580,400 580,80 180,80" fill="#bfdbfe" fill-opacity="0.7" stroke="#2563eb" stroke-width="2"/>
+<circle cx="580" cy="80" r="8" fill="#0f172a"/>
+<text x="470" y="72" font-size="16" fill="#0f172a">referencia (10; 10)</text>
+<circle cx="180" cy="120" r="8" fill="#16a34a"/>
+<circle cx="230" cy="240" r="8" fill="#16a34a"/>
+<circle cx="330" cy="360" r="8" fill="#16a34a"/>
+<circle cx="480" cy="400" r="8" fill="#16a34a"/>
+<text x="152" y="112" font-size="18" fill="#0f172a" font-weight="bold">A</text>
+<text x="205" y="262" font-size="18" fill="#0f172a" font-weight="bold">B</text>
+<text x="305" y="382" font-size="18" fill="#0f172a" font-weight="bold">D</text>
+<text x="455" y="428" font-size="18" fill="#0f172a" font-weight="bold">F</text>
+<line x1="390" y1="80" x2="390" y2="480" stroke="#dc2626" stroke-width="2.5" stroke-dasharray="7 5"/>
+<text x="396" y="500" font-size="16" fill="#dc2626">límite coste 1 ≤ 6</text>
+<text x="400" y="300" font-size="16" fill="#0f172a">sombreado = 46</text>
+<text x="585" y="500" font-size="16" fill="#475569">coste 1</text>
+<text x="88" y="98" font-size="16" fill="#475569">coste 2</text>
+<rect x="640" y="90" width="340" height="420" rx="12" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="810" y="125" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Restricción epsilon</text>
+<text x="660" y="155" font-size="16" fill="#0f172a">Minimizar coste 2 con coste 1 ≤ ε:</text>
+<text x="660" y="190" font-size="16" fill="#0f172a">ε = 2 elige A   |   ε = 3 y 4 elige B</text>
+<text x="660" y="220" font-size="16" fill="#0f172a">ε = 5, 6 y 7 elige D   |   ε = 8 elige F</text>
+<text x="660" y="262" font-size="16" fill="#475569">Con ε = 6 (línea roja) gana D.</text>
+<text x="810" y="310" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Hipervolumen</text>
+<text x="660" y="345" font-size="16" fill="#0f172a">Área dominada por el frente:</text>
+<text x="660" y="372" font-size="16" fill="#0f172a">8 + 21 + 15 + 2 = 46.</text>
+<text x="660" y="410" font-size="16" fill="#0f172a">Sin B el área baja a 40:</text>
+<text x="660" y="437" font-size="16" fill="#0f172a">B aporta 6 unidades de área.</text>
+<text x="660" y="480" font-size="16" fill="#475569">Mayor área = frente más útil.</text>
+</svg>

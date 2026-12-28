@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Penalización cuadrática frente a método de los multiplicadores</title>
+<desc>Dos grupos de barras que estiman el multiplicador exacto lambda igual a 1. A la izquierda, la penalización con rho 1, 10, 100 y 1000 da 0,5; 0,909; 0,990 y 0,999. A la derecha, el método de los multiplicadores con rho igual a 2 da 0,667; 0,889; 0,963; 0,988; 0,996 y 0,999 en seis iteraciones.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Dos formas de acercarse al multiplicador exacto (1)</text>
+<text x="250" y="85" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Penalización: rho crece</text>
+<text x="745" y="85" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Multiplicadores: rho = 2 fijo</text>
+<line x1="60" y1="450" x2="470" y2="450" stroke="#334155" stroke-width="2"/>
+<line x1="520" y1="450" x2="970" y2="450" stroke="#334155" stroke-width="2"/>
+<line x1="60" y1="150" x2="470" y2="150" stroke="#16a34a" stroke-width="2" stroke-dasharray="8 5"/>
+<line x1="520" y1="150" x2="970" y2="150" stroke="#16a34a" stroke-width="2" stroke-dasharray="8 5"/>
+<text x="475" y="140" font-size="16" fill="#16a34a">λ = 1</text>
+<rect x="80" y="300" width="70" height="150" fill="#93c5fd" stroke="#334155" stroke-width="2"/>
+<rect x="170" y="177" width="70" height="273" fill="#93c5fd" stroke="#334155" stroke-width="2"/>
+<rect x="260" y="153" width="70" height="297" fill="#93c5fd" stroke="#334155" stroke-width="2"/>
+<rect x="350" y="150" width="70" height="300" fill="#93c5fd" stroke="#334155" stroke-width="2"/>
+<text x="115" y="290" font-size="16" text-anchor="middle" fill="#0f172a">0,500</text>
+<text x="205" y="167" font-size="16" text-anchor="middle" fill="#0f172a">0,909</text>
+<text x="295" y="272" font-size="16" text-anchor="middle" fill="#0f172a">0,990</text>
+<text x="385" y="272" font-size="16" text-anchor="middle" fill="#0f172a">0,999</text>
+<text x="115" y="475" font-size="16" text-anchor="middle" fill="#0f172a">1</text>
+<text x="205" y="475" font-size="16" text-anchor="middle" fill="#0f172a">10</text>
+<text x="295" y="475" font-size="16" text-anchor="middle" fill="#0f172a">100</text>
+<text x="385" y="475" font-size="16" text-anchor="middle" fill="#0f172a">1000</text>
+<rect x="530" y="250" width="55" height="200" fill="#fcd34d" stroke="#334155" stroke-width="2"/>
+<rect x="595" y="183" width="55" height="267" fill="#fcd34d" stroke="#334155" stroke-width="2"/>
+<rect x="660" y="161" width="55" height="289" fill="#fcd34d" stroke="#334155" stroke-width="2"/>
+<rect x="725" y="154" width="55" height="296" fill="#fcd34d" stroke="#334155" stroke-width="2"/>
+<rect x="790" y="151" width="55" height="299" fill="#fcd34d" stroke="#334155" stroke-width="2"/>
+<rect x="855" y="150" width="55" height="300" fill="#fcd34d" stroke="#334155" stroke-width="2"/>
+<text x="557" y="240" font-size="16" text-anchor="middle" fill="#0f172a">0,667</text>
+<text x="622" y="206" font-size="16" text-anchor="middle" fill="#0f172a">0,889</text>
+<text x="687" y="230" font-size="16" text-anchor="middle" fill="#0f172a">0,963</text>
+<text x="752" y="230" font-size="16" text-anchor="middle" fill="#0f172a">0,988</text>
+<text x="817" y="230" font-size="16" text-anchor="middle" fill="#0f172a">0,996</text>
+<text x="882" y="230" font-size="16" text-anchor="middle" fill="#0f172a">0,999</text>
+<text x="557" y="475" font-size="16" text-anchor="middle" fill="#0f172a">k=1</text>
+<text x="622" y="475" font-size="16" text-anchor="middle" fill="#0f172a">2</text>
+<text x="687" y="475" font-size="16" text-anchor="middle" fill="#0f172a">3</text>
+<text x="752" y="475" font-size="16" text-anchor="middle" fill="#0f172a">4</text>
+<text x="817" y="475" font-size="16" text-anchor="middle" fill="#0f172a">5</text>
+<text x="882" y="475" font-size="16" text-anchor="middle" fill="#0f172a">6</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#475569">Con penalización pura hace falta rho enorme; con multiplicadores, rho moderado basta.</text>
+</svg>

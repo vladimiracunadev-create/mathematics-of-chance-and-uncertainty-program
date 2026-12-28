@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Tres desenlaces posibles del símplex</title>
+<desc>Tres paneles. A la izquierda, una región acotada con óptimo en un vértice. En el centro, la región no acotada definida por x - y menor o igual que 1, con x, y no negativos, donde el objetivo x + y crece sin límite. A la derecha, un vértice degenerado en (2, 2) donde se cortan tres rectas: x = 2, y = 2 y x + y = 4.</desc>
+<defs>
+<marker id="f" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#b91c1c"/></marker>
+</defs>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="34" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Óptimo, no acotado y degenerado</text>
+<rect x="20" y="60" width="300" height="380" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<rect x="350" y="60" width="300" height="380" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<rect x="680" y="60" width="300" height="380" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="170" y="100" font-size="20" text-anchor="middle" fill="#1e3a8a" font-weight="bold">Con óptimo</text>
+<polygon points="50,400 230,400 230,340 200,310 50,270" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="3"/>
+<circle cx="230" cy="340" r="9" fill="#b91c1c"/>
+<text x="170" y="150" font-size="16" text-anchor="middle" fill="#0f172a">región acotada:</text>
+<text x="170" y="172" font-size="16" text-anchor="middle" fill="#0f172a">el óptimo existe</text>
+<text x="170" y="194" font-size="16" text-anchor="middle" fill="#0f172a">en un vértice</text>
+<text x="170" y="426" font-size="16" text-anchor="middle" fill="#0f172a">ningún coste reducido &gt; 0</text>
+<text x="500" y="100" font-size="20" text-anchor="middle" fill="#78350f" font-weight="bold">No acotado</text>
+<polygon points="380,400 440,400 638,202 638,120 380,120" fill="#fde68a" stroke="none"/>
+<line x1="380" y1="400" x2="620" y2="400" stroke="#475569" stroke-width="2"/>
+<line x1="380" y1="400" x2="380" y2="120" stroke="#475569" stroke-width="2"/>
+<line x1="440" y1="400" x2="638" y2="202" stroke="#b45309" stroke-width="3"/>
+<line x1="500" y1="250" x2="580" y2="170" stroke="#b91c1c" stroke-width="5" marker-end="url(#f)"/>
+<text x="470" y="385" font-size="16" fill="#78350f">x - y ≤ 1</text>
+<text x="395" y="150" font-size="16" fill="#0f172a">la región sigue</text>
+<text x="395" y="172" font-size="16" fill="#0f172a">hacia arriba</text>
+<text x="500" y="426" font-size="16" text-anchor="middle" fill="#0f172a">x + y crece sin tope</text>
+<text x="830" y="100" font-size="20" text-anchor="middle" fill="#14532d" font-weight="bold">Degenerado</text>
+<polygon points="710,400 850,400 850,260 710,260" fill="#dcfce7" stroke="#15803d" stroke-width="3"/>
+<line x1="850" y1="230" x2="850" y2="425" stroke="#b45309" stroke-width="2" stroke-dasharray="6.4"/>
+<line x1="695" y1="260" x2="950" y2="260" stroke="#b45309" stroke-width="2" stroke-dasharray="6.4"/>
+<line x1="745" y1="155" x2="955" y2="365" stroke="#7c3aed" stroke-width="2" stroke-dasharray="6.4"/>
+<circle cx="850" cy="260" r="9" fill="#b91c1c"/>
+<text x="705" y="140" font-size="16" fill="#0f172a">tres rectas por (2, 2):</text>
+<text x="830" y="426" font-size="16" text-anchor="middle" fill="#0f172a">una variable básica vale 0</text>
+<text x="500" y="485" font-size="16" text-anchor="middle" fill="#0f172a">El símplex distingue los tres casos mirando solo los costes reducidos y los cocientes.</text>
+<text x="500" y="513" font-size="16" text-anchor="middle" fill="#0f172a">Si ningún coste reducido es positivo, es óptimo; si la columna entrante no tiene entradas positivas, no está acotado.</text>
+</svg>

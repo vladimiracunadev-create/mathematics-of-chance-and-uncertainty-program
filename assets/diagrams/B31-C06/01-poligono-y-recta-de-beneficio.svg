@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Región posible de la panadería y rectas de igual beneficio</title>
+<desc>Pentágono posible con vértices en 0,0; 7,0; 7,2; 4,8 y 0,12. Dos rectas de nivel del beneficio 40 x más 30 y: una con valor 240 y otra con valor 400 que toca la región solo en el vértice 4,8, el óptimo.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">El máximo se alcanza en un vértice</text>
+<line x1="100" y1="500" x2="600" y2="500" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="500" x2="100" y2="90" stroke="#334155" stroke-width="2"/>
+<text x="590" y="525" font-size="16" fill="#0f172a">x (tandas de pan)</text>
+<text x="110" y="100" font-size="16" fill="#0f172a">y (tandas de bollos)</text>
+<polygon points="100,500 310,500 310,440 220,260 100,140" fill="#bbf7d0" stroke="#166534" stroke-width="3"/>
+<line x1="100" y1="260" x2="280" y2="500" stroke="#2563eb" stroke-width="3" stroke-dasharray="9 6"/>
+<line x1="100" y1="100" x2="400" y2="500" stroke="#dc2626" stroke-width="4"/>
+<circle cx="100" cy="500" r="7" fill="#166534"/>
+<circle cx="310" cy="500" r="7" fill="#166534"/>
+<circle cx="310" cy="440" r="7" fill="#166534"/>
+<circle cx="220" cy="260" r="10" fill="#dc2626"/>
+<circle cx="100" cy="140" r="7" fill="#166534"/>
+<text x="112" y="490" font-size="16" fill="#0f172a">(0, 0): 0</text>
+<text x="320" y="520" font-size="16" fill="#0f172a">(7, 0): 280</text>
+<text x="325" y="445" font-size="16" fill="#0f172a">(7, 2): 340</text>
+<text x="235" y="255" font-size="16" fill="#0f172a">(4, 8): 400  óptimo</text>
+<text x="112" y="135" font-size="16" fill="#0f172a">(0, 12): 360</text>
+<text x="125" y="465" font-size="16" fill="#2563eb">beneficio 240</text>
+<text x="350" y="400" font-size="16" fill="#dc2626">beneficio 400</text>
+<text x="640" y="130" font-size="18" fill="#0f172a" font-weight="bold">Lectura</text>
+<text x="640" y="165" font-size="16" fill="#0f172a">Las rectas 40x + 30y = c son</text>
+<text x="640" y="190" font-size="16" fill="#0f172a">paralelas. Se empuja la recta</text>
+<text x="640" y="215" font-size="16" fill="#0f172a">hacia arriba y a la derecha</text>
+<text x="640" y="240" font-size="16" fill="#0f172a">mientras toque la región.</text>
+<text x="640" y="285" font-size="16" fill="#0f172a">La última posición toca solo</text>
+<text x="640" y="310" font-size="16" fill="#0f172a">el vértice (4, 8): ahí están</text>
+<text x="640" y="335" font-size="16" fill="#0f172a">activas horno y harina.</text>
+<text x="640" y="380" font-size="16" fill="#0f172a">La demanda x &lt;= 7 no está</text>
+<text x="640" y="405" font-size="16" fill="#0f172a">activa en el óptimo.</text>
+</svg>

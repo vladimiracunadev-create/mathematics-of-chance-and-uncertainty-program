@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Tabla de vértices con sus restricciones activas y su beneficio</title>
+<desc>Tabla con los cinco vértices del conjunto posible, las dos restricciones activas en cada uno y el valor del beneficio 40 x más 30 y. El vértice 4,8 tiene el mayor beneficio, 400, y está resaltado.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cinco vértices, cinco candidatos, un óptimo</text>
+<rect x="60" y="80" width="880" height="55" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="170" y="115" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Vértice</text>
+<text x="500" y="115" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Restricciones activas</text>
+<text x="850" y="115" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Beneficio</text>
+<rect x="60" y="135" width="880" height="60" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="170" y="172" font-size="18" text-anchor="middle" fill="#0f172a">(0, 0)</text>
+<text x="500" y="172" font-size="18" text-anchor="middle" fill="#0f172a">x &gt;= 0 e y &gt;= 0</text>
+<text x="850" y="172" font-size="18" text-anchor="middle" fill="#0f172a">0</text>
+<rect x="60" y="195" width="880" height="60" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="170" y="232" font-size="18" text-anchor="middle" fill="#0f172a">(7, 0)</text>
+<text x="500" y="232" font-size="18" text-anchor="middle" fill="#0f172a">y &gt;= 0 y demanda x &lt;= 7</text>
+<text x="850" y="232" font-size="18" text-anchor="middle" fill="#0f172a">280</text>
+<rect x="60" y="255" width="880" height="60" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="170" y="292" font-size="18" text-anchor="middle" fill="#0f172a">(7, 2)</text>
+<text x="500" y="292" font-size="18" text-anchor="middle" fill="#0f172a">demanda x &lt;= 7 y harina 2x + y &lt;= 16</text>
+<text x="850" y="292" font-size="18" text-anchor="middle" fill="#0f172a">340</text>
+<rect x="60" y="315" width="880" height="60" fill="#fde68a" stroke="#334155" stroke-width="3"/>
+<text x="170" y="352" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">(4, 8)</text>
+<text x="500" y="352" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">harina 2x + y &lt;= 16 y horno x + y &lt;= 12</text>
+<text x="850" y="352" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">400  (máximo)</text>
+<rect x="60" y="375" width="880" height="60" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="170" y="412" font-size="18" text-anchor="middle" fill="#0f172a">(0, 12)</text>
+<text x="500" y="412" font-size="18" text-anchor="middle" fill="#0f172a">horno x + y &lt;= 12 y x &gt;= 0</text>
+<text x="850" y="412" font-size="18" text-anchor="middle" fill="#0f172a">360</text>
+<text x="500" y="480" font-size="16" text-anchor="middle" fill="#0f172a">Con 5 restricciones y 2 variables hay 10 pares de bordes; 9 se cortan y solo 5 puntos son posibles.</text>
+<text x="500" y="510" font-size="16" text-anchor="middle" fill="#475569">Enumerar vértices funciona en problemas pequeños; el símplex recorre solo algunos.</text>
+</svg>

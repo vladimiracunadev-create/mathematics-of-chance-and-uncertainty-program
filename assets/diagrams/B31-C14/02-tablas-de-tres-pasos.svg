@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Los tres pasos del símplex con su base, su punto y sus costes reducidos</title>
+<desc>Tres tarjetas. Paso 0: base s1, s2, s3; punto (0, 0); valor 0; costes reducidos de x e y son 3 y 2; entra x y sale s3 con cociente 3. Paso 1: base s1, s2, x; punto (3, 0); valor 9; coste reducido de y es 2 y el de s3 es -3; entra y y sale s1 con cociente 1. Paso 2: base y, s2, x; punto (3, 1); valor 11; costes reducidos de s1 y s3 son -2 y -1, ninguno positivo, y el método se detiene.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="34" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Tres tablas, un criterio de entrada y uno de salida</text>
+<rect x="20" y="60" width="310" height="400" rx="12" fill="#dbeafe" stroke="#1d4ed8" stroke-width="3"/>
+<text x="175" y="92" font-size="20" text-anchor="middle" fill="#1e3a8a" font-weight="bold">Paso 0</text>
+<text x="40" y="130" font-size="16" fill="#0f172a">base: s1, s2, s3</text>
+<text x="40" y="158" font-size="16" fill="#0f172a">punto: (0, 0)  valor 0</text>
+<text x="40" y="196" font-size="16" fill="#0f172a">costes reducidos:</text>
+<text x="40" y="222" font-size="16" fill="#14532d" font-weight="bold">x: 3   y: 2   (positivos)</text>
+<text x="40" y="262" font-size="16" fill="#0f172a">entra x (el mayor)</text>
+<text x="40" y="296" font-size="16" fill="#0f172a">cocientes b / columna:</text>
+<text x="40" y="322" font-size="16" fill="#0f172a">s1: 4/1 = 4</text>
+<text x="40" y="348" font-size="16" fill="#0f172a">s2: 7/1 = 7</text>
+<text x="40" y="374" font-size="16" fill="#7f1d1d" font-weight="bold">s3: 3/1 = 3  (mínimo)</text>
+<text x="40" y="414" font-size="16" fill="#0f172a">sale s3</text>
+<rect x="345" y="60" width="310" height="400" rx="12" fill="#fef3c7" stroke="#b45309" stroke-width="3"/>
+<text x="500" y="92" font-size="20" text-anchor="middle" fill="#78350f" font-weight="bold">Paso 1</text>
+<text x="365" y="130" font-size="16" fill="#0f172a">base: s1, s2, x</text>
+<text x="365" y="158" font-size="16" fill="#0f172a">punto: (3, 0)  valor 9</text>
+<text x="365" y="196" font-size="16" fill="#0f172a">costes reducidos:</text>
+<text x="365" y="222" font-size="16" fill="#14532d" font-weight="bold">y: 2   s3: -3</text>
+<text x="365" y="262" font-size="16" fill="#0f172a">entra y (único positivo)</text>
+<text x="365" y="296" font-size="16" fill="#0f172a">cocientes b / columna:</text>
+<text x="365" y="322" font-size="16" fill="#7f1d1d" font-weight="bold">s1: 1/1 = 1  (mínimo)</text>
+<text x="365" y="348" font-size="16" fill="#0f172a">s2: 4/3 ≈ 1,33</text>
+<text x="365" y="414" font-size="16" fill="#0f172a">sale s1</text>
+<rect x="670" y="60" width="310" height="400" rx="12" fill="#dcfce7" stroke="#15803d" stroke-width="3"/>
+<text x="825" y="92" font-size="20" text-anchor="middle" fill="#14532d" font-weight="bold">Paso 2</text>
+<text x="690" y="130" font-size="16" fill="#0f172a">base: y, s2, x</text>
+<text x="690" y="158" font-size="16" fill="#0f172a">punto: (3, 1)  valor 11</text>
+<text x="690" y="196" font-size="16" fill="#0f172a">costes reducidos:</text>
+<text x="690" y="222" font-size="16" fill="#14532d" font-weight="bold">s1: -2   s3: -1</text>
+<text x="690" y="262" font-size="16" fill="#0f172a">Ninguno es positivo:</text>
+<text x="690" y="288" font-size="16" fill="#0f172a">ninguna arista mejora.</text>
+<text x="690" y="336" font-size="16" fill="#7f1d1d" font-weight="bold">Se detiene: es el óptimo.</text>
+<text x="690" y="386" font-size="16" fill="#0f172a">Los números 2 y 1 son</text>
+<text x="690" y="412" font-size="16" fill="#0f172a">los precios sombra.</text>
+<text x="500" y="500" font-size="16" text-anchor="middle" fill="#0f172a">Regla de entrada: una variable con coste reducido positivo (aquí, la mayor).</text>
+<text x="500" y="526" font-size="16" text-anchor="middle" fill="#0f172a">Regla de salida: el cociente mínimo entre el lado derecho y la columna entrante, solo con entradas positivas.</text>
+</svg>

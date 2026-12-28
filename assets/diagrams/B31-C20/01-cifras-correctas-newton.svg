@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cifras correctas por iteración en el método de Newton para la raíz de 2</title>
+<desc>Barras con el número de cifras decimales correctas, menos el logaritmo decimal del error, en las iteraciones 0 a 4 del método de Newton para x al cuadrado menos 2 igual a cero desde x igual a 1: 0,38; 1,07; 2,61; 5,67; 11,80. Casi se duplican en cada paso.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Newton casi duplica las cifras correctas en cada paso</text>
+<g stroke="#e2e8f0" stroke-width="1"><line x1="200" y1="70" x2="200" y2="450"/><line x1="320" y1="70" x2="320" y2="450"/><line x1="440" y1="70" x2="440" y2="450"/><line x1="560" y1="70" x2="560" y2="450"/><line x1="680" y1="70" x2="680" y2="450"/><line x1="800" y1="70" x2="800" y2="450"/><line x1="920" y1="70" x2="920" y2="450"/></g>
+<g font-size="14" fill="#475569" text-anchor="middle"><text x="200" y="472">0</text><text x="320" y="472">2</text><text x="440" y="472">4</text><text x="560" y="472">6</text><text x="680" y="472">8</text><text x="800" y="472">10</text><text x="920" y="472">12</text><text x="560" y="498">cifras correctas = −log10(error)</text></g>
+<g font-size="16" fill="#0f172a" text-anchor="end"><text x="185" y="112">k = 0</text><text x="185" y="186">k = 1</text><text x="185" y="260">k = 2</text><text x="185" y="334">k = 3</text><text x="185" y="408">k = 4</text></g>
+<rect x="200" y="85" width="23" height="40" fill="#38bdf8" stroke="#334155"/><text x="235" y="111" font-size="15" fill="#0f172a">0,38  (x = 1; error 4,1e-01)</text>
+<rect x="200" y="159" width="64" height="40" fill="#38bdf8" stroke="#334155"/><text x="276" y="185" font-size="15" fill="#0f172a">1,07  (x = 1,5; error 8,6e-02)</text>
+<rect x="200" y="233" width="157" height="40" fill="#38bdf8" stroke="#334155"/><text x="369" y="259" font-size="15" fill="#0f172a">2,61  (error 2,5e-03)</text>
+<rect x="200" y="307" width="340" height="40" fill="#38bdf8" stroke="#334155"/><text x="552" y="333" font-size="15" fill="#0f172a">5,67  (error 2,1e-06)</text>
+<rect x="200" y="381" width="708" height="40" fill="#16a34a" stroke="#14532d"/><text x="760" y="407" font-size="15" fill="#ffffff" font-weight="bold">11,80  (error 1,6e-12)</text>
+<text x="500" y="535" font-size="15" text-anchor="middle" fill="#475569">Cada error es aproximadamente el cuadrado del anterior dividido entre 2x: e(k+1) = e(k)² / (2 x(k)).</text>
+</svg>

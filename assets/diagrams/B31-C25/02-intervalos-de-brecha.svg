@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>La brecha de dualidad acota cuánto puede mejorar aún el objetivo</title>
+<desc>Arriba, un programa lineal de maximizar: un plan factible de valor 10,5 y un precio dual de valor 12 encierran el óptimo, que vale 11, en un intervalo de longitud 1,5. Abajo, un problema cuadrático de minimizar en tres etapas: los intervalos son 1,5 a 2,32; 1,875 a 2,08 y 2 a 2, con brechas 0,82, 0,205 y 0.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Una cota por cada lado encierra el óptimo</text>
+<text x="40" y="90" font-size="18" fill="#0f172a" font-weight="bold">Programa lineal (maximizar): óptimo entre 10,5 y 12</text>
+<line x1="100" y1="170" x2="900" y2="170" stroke="#334155" stroke-width="2"/>
+<rect x="300" y="150" width="600" height="40" fill="#bfdbfe" fill-opacity="0.7" stroke="#2563eb" stroke-width="2"/>
+<circle cx="300" cy="170" r="9" fill="#16a34a"/>
+<circle cx="900" cy="170" r="9" fill="#dc2626"/>
+<circle cx="500" cy="170" r="9" fill="#0f172a"/>
+<text x="300" y="215" font-size="16" text-anchor="middle" fill="#16a34a" font-weight="bold">c·x = 10,5 (plan)</text>
+<text x="500" y="135" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">óptimo real 11</text>
+<text x="900" y="215" font-size="16" text-anchor="middle" fill="#dc2626" font-weight="bold">b·y = 12 (precios)</text>
+<text x="100" y="240" font-size="16" fill="#475569">10</text>
+<text x="880" y="240" font-size="16" fill="#475569">12</text>
+<text x="40" y="290" font-size="18" fill="#0f172a" font-weight="bold">Cuadrático (minimizar): tres etapas, la brecha se cierra</text>
+<line x1="100" y1="340" x2="900" y2="340" stroke="#94a3b8" stroke-width="1.5"/>
+<rect x="100" y="320" width="656" height="24" fill="#fde68a" stroke="#334155" stroke-width="1.5"/>
+<rect x="400" y="360" width="164" height="24" fill="#fde68a" stroke="#334155" stroke-width="1.5"/>
+<rect x="497" y="400" width="6" height="24" fill="#16a34a" stroke="#334155" stroke-width="1.5"/>
+<text x="770" y="338" font-size="16" fill="#0f172a">[1,5; 2,32] brecha 0,82</text>
+<text x="580" y="378" font-size="16" fill="#0f172a">[1,875; 2,08] brecha 0,205</text>
+<text x="520" y="418" font-size="16" fill="#0f172a">[2; 2] brecha 0</text>
+<text x="100" y="460" font-size="16" fill="#475569">1,5</text>
+<text x="880" y="460" font-size="16" fill="#475569">2,5</text>
+<text x="500" y="500" font-size="16" text-anchor="middle" fill="#0f172a">La brecha es una garantía: cuánto como máximo puede mejorar todavía el valor.</text>
+<text x="500" y="528" font-size="16" text-anchor="middle" fill="#475569">Con brecha cero, la solución está certificada.</text>
+</svg>

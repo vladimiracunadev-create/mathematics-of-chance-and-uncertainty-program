@@ -3,9 +3,9 @@
 
 # 📘 Bloque 33 — Simulación
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 754 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 780 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-754-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-780-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -114,27 +114,27 @@ Mira el gráfico con calma. Entre el primer punto y el segundo hay un factor cie
 | [B33-C01 — Monte Carlo](B33-C01.md) | ✅ desarrollada | B19, B20, B27, B108 |
 | [B33-C02 — Semillas](B33-C02.md) | ✅ desarrollada | B19, B20, B27, B108 |
 | [B33-C03 — Muestreo inverso](B33-C03.md) | ✅ desarrollada | B19, B20, B27, B108 |
-| [B33-C04 — Rechazo](B33-C04.md) | 📝 ficha (por desarrollar) | B19, B20, B27, B108 |
-| [B33-C05 — Variables antitéticas](B33-C05.md) | 📝 ficha (por desarrollar) | B19, B20, B27, B108 |
-| [B33-C06 — Estratificación](B33-C06.md) | 📝 ficha (por desarrollar) | B19, B20, B27, B108 |
-| [B33-C07 — Importance sampling](B33-C07.md) | 📝 ficha (por desarrollar) | B19, B20, B27, B108 |
+| [B33-C04 — Rechazo](B33-C04.md) | ✅ desarrollada | B19, B20, B27, B108 |
+| [B33-C05 — Variables antitéticas](B33-C05.md) | ✅ desarrollada | B19, B20, B27, B108 |
+| [B33-C06 — Estratificación](B33-C06.md) | ✅ desarrollada | B19, B20, B27, B108 |
+| [B33-C07 — Importance sampling](B33-C07.md) | ✅ desarrollada | B19, B20, B27, B108 |
 | [B33-C08 — Quasi Monte Carlo](B33-C08.md) | ✅ desarrollada | B19, B20, B27, B108 |
 | [B33-C09 — Intervalos](B33-C09.md) | ✅ desarrollada | B19, B20, B27, B108 |
-| [B33-C10 — Validación](B33-C10.md) | 📝 ficha (por desarrollar) | B19, B20, B27, B108 |
-| [B33-C11 — PRNG para simulación y seguridad](B33-C11.md) | 📝 ficha (por desarrollar) | B19, B20, B27, B108 |
-| [B33-C12 — Replicaciones independientes](B33-C12.md) | 📝 ficha (por desarrollar) | B19, B20, B27, B108 |
-| [B33-C13 — Error Monte Carlo](B33-C13.md) | 📝 ficha (por desarrollar) | B19, B20, B27, B108 |
-| [B33-C14 — Control de varianza por variables de control](B33-C14.md) | 📝 ficha (por desarrollar) | B19, B20, B27, B108 |
-| [B33-C15 — Muestreo por hipercubo latino](B33-C15.md) | 📝 ficha (por desarrollar) | B19, B20, B27, B108 |
-| [B33-C16 — Simulación de eventos discretos](B33-C16.md) | 📝 ficha (por desarrollar) | B19, B20, B27, B108 |
-| [B33-C17 — Muestreo de distribuciones multivariadas](B33-C17.md) | 📝 ficha (por desarrollar) | B19, B20, B27, B108 |
-| [B33-C18 — Estimación de eventos raros](B33-C18.md) | 📝 ficha (por desarrollar) | B19, B20, B27, B108 |
-| [B33-C19 — Importance sampling y pesos degenerados](B33-C19.md) | 📝 ficha (por desarrollar) | B19, B20, B27, B108 |
+| [B33-C10 — Validación](B33-C10.md) | ✅ desarrollada | B19, B20, B27, B108 |
+| [B33-C11 — PRNG para simulación y seguridad](B33-C11.md) | ✅ desarrollada | B19, B20, B27, B108 |
+| [B33-C12 — Replicaciones independientes](B33-C12.md) | ✅ desarrollada | B19, B20, B27, B108 |
+| [B33-C13 — Error Monte Carlo](B33-C13.md) | ✅ desarrollada | B19, B20, B27, B108 |
+| [B33-C14 — Control de varianza por variables de control](B33-C14.md) | ✅ desarrollada | B19, B20, B27, B108 |
+| [B33-C15 — Muestreo por hipercubo latino](B33-C15.md) | ✅ desarrollada | B19, B20, B27, B108 |
+| [B33-C16 — Simulación de eventos discretos](B33-C16.md) | ✅ desarrollada | B19, B20, B27, B108 |
+| [B33-C17 — Muestreo de distribuciones multivariadas](B33-C17.md) | ✅ desarrollada | B19, B20, B27, B108 |
+| [B33-C18 — Estimación de eventos raros](B33-C18.md) | ✅ desarrollada | B19, B20, B27, B108 |
+| [B33-C19 — Importance sampling y pesos degenerados](B33-C19.md) | ✅ desarrollada | B19, B20, B27, B108 |
 | [B33-C20 — Intervalos de confianza de simulación](B33-C20.md) | 📝 ficha (por desarrollar) | B19, B20, B27, B108 |
-| [B33-C21 — Diseño de escenarios](B33-C21.md) | 📝 ficha (por desarrollar) | B19, B20, B27, B108 |
-| [B33-C22 — Verificación contra soluciones exactas](B33-C22.md) | 📝 ficha (por desarrollar) | B19, B20, B27, B108 |
-| [B33-C23 — Semillas y flujos paralelos](B33-C23.md) | 📝 ficha (por desarrollar) | B19, B20, B27, B108 |
-| [B33-C24 — Sensibilidad global](B33-C24.md) | 📝 ficha (por desarrollar) | B19, B20, B27, B108 |
+| [B33-C21 — Diseño de escenarios](B33-C21.md) | ✅ desarrollada | B19, B20, B27, B108 |
+| [B33-C22 — Verificación contra soluciones exactas](B33-C22.md) | ✅ desarrollada | B19, B20, B27, B108 |
+| [B33-C23 — Semillas y flujos paralelos](B33-C23.md) | ✅ desarrollada | B19, B20, B27, B108 |
+| [B33-C24 — Sensibilidad global](B33-C24.md) | ✅ desarrollada | B19, B20, B27, B108 |
 | [B33-C25 — Comparación de implementaciones](B33-C25.md) | 📝 ficha (por desarrollar) | B19, B20, B27, B108 |
 | [B33-C26 — Presupuesto computacional](B33-C26.md) | 📝 ficha (por desarrollar) | B19, B20, B27, B108 |
 <!-- clases:fin -->

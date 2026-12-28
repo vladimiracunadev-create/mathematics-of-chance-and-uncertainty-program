@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Rangos de validez de los precios sombra</title>
+<desc>Tres rectas numéricas, una por cada límite del programa lineal. Para b1 el precio 2 vale entre 3 y 13/3, con valor base 4. Para b2 el precio 0 vale desde 6 hacia arriba, con valor base 7. Para b3 el precio 1 vale entre 5/2 y 4, con valor base 3.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="34" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cada precio sombra vale solo dentro de un margen</text>
+<line x1="100" y1="470" x2="900" y2="470" stroke="#475569" stroke-width="2"/>
+<text x="100" y="500" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<text x="280" y="500" font-size="16" text-anchor="middle" fill="#0f172a">2</text>
+<text x="460" y="500" font-size="16" text-anchor="middle" fill="#0f172a">4</text>
+<text x="640" y="500" font-size="16" text-anchor="middle" fill="#0f172a">6</text>
+<text x="820" y="500" font-size="16" text-anchor="middle" fill="#0f172a">8</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#0f172a">valor del límite correspondiente</text>
+<text x="100" y="95" font-size="18" fill="#7f1d1d" font-weight="bold">b1 (x + y ≤ b1): precio 2</text>
+<rect x="370" y="110" width="120" height="34" fill="#fecaca" stroke="#b91c1c" stroke-width="3"/>
+<circle cx="460" cy="127" r="8" fill="#0f172a"/>
+<text x="100" y="132" font-size="16" fill="#0f172a">válido de 3 a 13/3;</text>
+<text x="100" y="154" font-size="16" fill="#0f172a">base en 4</text>
+<line x1="370" y1="144" x2="370" y2="470" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="4.4"/>
+<line x1="490" y1="144" x2="490" y2="470" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="4.4"/>
+<text x="100" y="235" font-size="18" fill="#1e3a8a" font-weight="bold">b2 (x + 3y ≤ b2): precio 0</text>
+<rect x="640" y="250" width="260" height="34" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="3"/>
+<circle cx="730" cy="267" r="8" fill="#0f172a"/>
+<text x="100" y="272" font-size="16" fill="#0f172a">válido desde 6 hacia arriba;</text>
+<text x="100" y="294" font-size="16" fill="#0f172a">base en 7</text>
+<line x1="640" y1="284" x2="640" y2="470" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="4.4"/>
+<text x="100" y="375" font-size="18" fill="#14532d" font-weight="bold">b3 (x ≤ b3): precio 1</text>
+<rect x="325" y="390" width="135" height="34" fill="#bbf7d0" stroke="#15803d" stroke-width="3"/>
+<circle cx="370" cy="407" r="8" fill="#0f172a"/>
+<text x="100" y="412" font-size="16" fill="#0f172a">válido de 5/2 a 4;</text>
+<text x="100" y="434" font-size="16" fill="#0f172a">base en 3</text>
+<line x1="325" y1="424" x2="325" y2="470" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="4.4"/>
+<text x="665" y="372" font-size="16" fill="#0f172a">Círculo negro: valor base.</text>
+<text x="665" y="344" font-size="16" fill="#0f172a">Fuera del rectángulo el precio cambia.</text>
+</svg>

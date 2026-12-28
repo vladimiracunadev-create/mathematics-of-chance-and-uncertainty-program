@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Un conjunto convexo y uno que no lo es</title>
+<desc>A la izquierda, una elipse con un segmento entre dos de sus puntos que queda dentro. A la derecha, la unión de dos discos separados con un segmento entre dos puntos cuyo punto medio cae fuera del conjunto.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Conjunto convexo: el segmento nunca sale</text>
+<ellipse cx="250" cy="260" rx="170" ry="110" fill="#bbf7d0" stroke="#166534" stroke-width="3"/>
+<circle cx="150" cy="300" r="8" fill="#0f172a"/>
+<circle cx="340" cy="210" r="8" fill="#0f172a"/>
+<line x1="150" y1="300" x2="340" y2="210" stroke="#0f172a" stroke-width="4"/>
+<text x="250" y="420" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Convexo</text>
+<text x="250" y="450" font-size="16" text-anchor="middle" fill="#0f172a">Todo segmento entre dos</text>
+<text x="250" y="475" font-size="16" text-anchor="middle" fill="#0f172a">puntos queda dentro.</text>
+<circle cx="720" cy="260" r="60" fill="#fecaca" stroke="#991b1b" stroke-width="3"/>
+<circle cx="920" cy="260" r="60" fill="#fecaca" stroke="#991b1b" stroke-width="3"/>
+<circle cx="680" cy="260" r="8" fill="#0f172a"/>
+<circle cx="900" cy="260" r="8" fill="#0f172a"/>
+<line x1="680" y1="260" x2="900" y2="260" stroke="#0f172a" stroke-width="4"/>
+<circle cx="790" cy="260" r="9" fill="#2563eb"/>
+<text x="790" y="230" font-size="16" text-anchor="middle" fill="#2563eb">punto medio</text>
+<text x="790" y="290" font-size="16" text-anchor="middle" fill="#2563eb">fuera</text>
+<text x="780" y="420" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">No convexo</text>
+<text x="780" y="450" font-size="16" text-anchor="middle" fill="#0f172a">Unión de dos discos: hay un</text>
+<text x="780" y="475" font-size="16" text-anchor="middle" fill="#0f172a">segmento con tramo exterior.</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#475569">Intersecciones de convexos son convexas; uniones, en general, no.</text>
+</svg>

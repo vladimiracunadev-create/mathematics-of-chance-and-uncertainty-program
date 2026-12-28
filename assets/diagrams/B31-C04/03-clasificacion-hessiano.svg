@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Clasificación de un punto crítico por los autovalores del hessiano</title>
+<desc>Cuatro tarjetas: dos autovalores positivos dan un mínimo local; dos negativos dan un máximo local; uno positivo y uno negativo dan un punto de silla; un autovalor cero no permite concluir con el criterio de segundo orden.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Con gradiente cero, el hessiano decide casi siempre</text>
+<rect x="30" y="80" width="225" height="400" rx="10" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="142" y="115" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Mínimo local</text>
+<text x="142" y="145" font-size="16" text-anchor="middle" fill="#0f172a">autovalores &gt; 0</text>
+<ellipse cx="142" cy="230" rx="80" ry="55" fill="none" stroke="#334155" stroke-width="2"/>
+<ellipse cx="142" cy="230" rx="50" ry="34" fill="none" stroke="#334155" stroke-width="2"/>
+<ellipse cx="142" cy="230" rx="22" ry="15" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="142" y="330" font-size="16" text-anchor="middle" fill="#0f172a">curva hacia arriba</text>
+<text x="142" y="355" font-size="16" text-anchor="middle" fill="#0f172a">en toda dirección</text>
+<text x="142" y="400" font-size="16" text-anchor="middle" fill="#0f172a">ejemplo: x^2 + y^2</text>
+<text x="142" y="425" font-size="16" text-anchor="middle" fill="#0f172a">autovalores 2 y 2</text>
+<rect x="270" y="80" width="225" height="400" rx="10" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="382" y="115" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Máximo local</text>
+<text x="382" y="145" font-size="16" text-anchor="middle" fill="#0f172a">autovalores &lt; 0</text>
+<ellipse cx="382" cy="230" rx="80" ry="55" fill="none" stroke="#334155" stroke-width="2"/>
+<ellipse cx="382" cy="230" rx="50" ry="34" fill="none" stroke="#334155" stroke-width="2"/>
+<ellipse cx="382" cy="230" rx="22" ry="15" fill="#fca5a5" stroke="#334155" stroke-width="2"/>
+<text x="382" y="330" font-size="16" text-anchor="middle" fill="#0f172a">curva hacia abajo</text>
+<text x="382" y="355" font-size="16" text-anchor="middle" fill="#0f172a">en toda dirección</text>
+<text x="382" y="400" font-size="16" text-anchor="middle" fill="#0f172a">ejemplo: -(x^2 + y^2)</text>
+<text x="382" y="425" font-size="16" text-anchor="middle" fill="#0f172a">autovalores -2 y -2</text>
+<rect x="510" y="80" width="225" height="400" rx="10" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="622" y="115" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Punto de silla</text>
+<text x="622" y="145" font-size="16" text-anchor="middle" fill="#0f172a">signos mixtos</text>
+<line x1="545" y1="195" x2="700" y2="265" stroke="#334155" stroke-width="3"/>
+<line x1="545" y1="265" x2="700" y2="195" stroke="#334155" stroke-width="3"/>
+<circle cx="622" cy="230" r="7" fill="#1d4ed8"/>
+<text x="622" y="330" font-size="16" text-anchor="middle" fill="#0f172a">sube en una dirección</text>
+<text x="622" y="355" font-size="16" text-anchor="middle" fill="#0f172a">y baja en otra</text>
+<text x="622" y="400" font-size="16" text-anchor="middle" fill="#0f172a">ejemplo: x^2 - y^2</text>
+<text x="622" y="425" font-size="16" text-anchor="middle" fill="#0f172a">autovalores -2 y 2</text>
+<rect x="750" y="80" width="225" height="400" rx="10" fill="#fef9c3" stroke="#334155" stroke-width="2"/>
+<text x="862" y="115" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">No concluyente</text>
+<text x="862" y="145" font-size="16" text-anchor="middle" fill="#0f172a">algún autovalor = 0</text>
+<line x1="780" y1="230" x2="945" y2="230" stroke="#334155" stroke-width="3" stroke-dasharray="10 8"/>
+<text x="862" y="330" font-size="16" text-anchor="middle" fill="#0f172a">hay que mirar términos</text>
+<text x="862" y="355" font-size="16" text-anchor="middle" fill="#0f172a">de orden superior</text>
+<text x="862" y="400" font-size="16" text-anchor="middle" fill="#0f172a">x^4 (mínimo) y x^3 (no)</text>
+<text x="862" y="425" font-size="16" text-anchor="middle" fill="#0f172a">tienen f'' = 0 en cero</text>
+<text x="500" y="525" font-size="16" text-anchor="middle" fill="#475569">Todo esto es local: ninguna tarjeta dice si el punto es el mejor de todos.</text>
+</svg>

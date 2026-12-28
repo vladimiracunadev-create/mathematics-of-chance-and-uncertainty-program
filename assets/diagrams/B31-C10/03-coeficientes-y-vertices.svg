@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Qué vértice es óptimo según el coeficiente c1</title>
+<desc>Región factible de cinco vértices del programa lineal con objetivo c1 x + 2y. Según el valor del coeficiente c1, el óptimo está en el vértice (0, 7/3) si c1 es menor que 2/3, en (5/2, 3/2) si c1 está entre 2/3 y 2, y en (3, 1) si c1 es mayor que 2. En los valores límite hay empate entre dos vértices.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="34" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Si cambia un coeficiente del objetivo, puede cambiar el vértice</text>
+<polygon points="120,450 570,450 570,300 495,225 120,100" fill="#dbeafe" stroke="#1d4ed8" stroke-width="3"/>
+<line x1="120" y1="450" x2="620" y2="450" stroke="#475569" stroke-width="2"/>
+<line x1="120" y1="450" x2="120" y2="70" stroke="#475569" stroke-width="2"/>
+<circle cx="120" cy="450" r="7" fill="#475569"/>
+<circle cx="570" cy="450" r="7" fill="#475569"/>
+<circle cx="570" cy="300" r="10" fill="#15803d"/>
+<circle cx="495" cy="225" r="10" fill="#b45309"/>
+<circle cx="120" cy="100" r="10" fill="#7c3aed"/>
+<text x="130" y="470" font-size="16" fill="#0f172a">(0, 0)</text>
+<text x="545" y="472" font-size="16" fill="#0f172a">(3, 0)</text>
+<text x="585" y="305" font-size="16" fill="#14532d" font-weight="bold">(3, 1)</text>
+<text x="510" y="215" font-size="16" fill="#78350f" font-weight="bold">(5/2, 3/2)</text>
+<text x="135" y="95" font-size="16" fill="#5b21b6" font-weight="bold">(0, 7/3)</text>
+<text x="660" y="120" font-size="20" fill="#0f172a" font-weight="bold">Objetivo c1·x + 2y</text>
+<rect x="660" y="140" width="22" height="22" fill="#7c3aed"/>
+<text x="692" y="158" font-size="16" fill="#0f172a">c1 &lt; 2/3: óptimo (0, 7/3)</text>
+<rect x="660" y="190" width="22" height="22" fill="#b45309"/>
+<text x="692" y="208" font-size="16" fill="#0f172a">2/3 &lt; c1 &lt; 2: óptimo (5/2, 3/2)</text>
+<rect x="660" y="240" width="22" height="22" fill="#15803d"/>
+<text x="692" y="258" font-size="16" fill="#0f172a">c1 &gt; 2: óptimo (3, 1)</text>
+<text x="660" y="318" font-size="16" fill="#0f172a">c1 = 2/3: empate entre</text>
+<text x="660" y="340" font-size="16" fill="#0f172a">(5/2, 3/2) y (0, 7/3).</text>
+<text x="660" y="372" font-size="16" fill="#0f172a">c1 = 2: empate entre</text>
+<text x="660" y="394" font-size="16" fill="#0f172a">(3, 1) y (5/2, 3/2).</text>
+<text x="660" y="440" font-size="16" fill="#0f172a">El punto cambia a saltos</text>
+<text x="660" y="462" font-size="16" fill="#0f172a">aunque c1 cambie poco.</text>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Función dual de minimizar x al cuadrado con x mayor o igual que 1</title>
+<desc>Parábola g(lambda) igual a lambda menos lambda al cuadrado sobre cuatro, con máximo 1 en lambda igual a 2. Una recta horizontal marca el valor primal óptimo 1. La parábola nunca la supera.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La función dual es una cota inferior que se apoya en el óptimo</text>
+<line x1="120" y1="470" x2="940" y2="470" stroke="#475569" stroke-width="2"/>
+<line x1="120" y1="70" x2="120" y2="470" stroke="#475569" stroke-width="2"/>
+<g font-size="14" fill="#475569" text-anchor="middle">
+<text x="120" y="494">0</text><text x="320" y="494">1</text><text x="520" y="494">2</text><text x="720" y="494">3</text><text x="920" y="494">4</text><text x="540" y="520">λ (multiplicador)</text>
+</g>
+<g font-size="14" fill="#475569" text-anchor="end"><text x="108" y="475">0</text><text x="108" y="125">1</text></g>
+<line x1="120" y1="120" x2="940" y2="120" stroke="#dc2626" stroke-width="3" stroke-dasharray="9 6"/>
+<text x="940" y="108" font-size="16" text-anchor="end" fill="#b91c1c" font-weight="bold">valor primal óptimo p* = 1</text>
+<path d="M120,470 Q520,-230 920,470" fill="none" stroke="#1e40af" stroke-width="4"/>
+<g fill="#1e40af" stroke="#0f172a" stroke-width="1.5">
+<circle cx="120" cy="470" r="7"/><circle cx="320" cy="207" r="7"/><circle cx="720" cy="207" r="7"/><circle cx="920" cy="470" r="7"/>
+</g>
+<circle cx="520" cy="120" r="10" fill="#16a34a" stroke="#14532d" stroke-width="2"/>
+<g font-size="15" fill="#0f172a">
+<text x="135" y="455">g(0) = 0</text>
+<text x="170" y="200">g(1) = 0,75</text>
+<text x="735" y="200">g(3) = 0,75</text>
+<text x="800" y="455" text-anchor="middle">g(4) = 0</text>
+</g>
+<text x="520" y="95" font-size="16" text-anchor="middle" fill="#14532d" font-weight="bold">máximo: g(2) = 1, brecha 0</text>
+<text x="500" y="545" font-size="15" text-anchor="middle" fill="#475569">g(λ) = λ − λ²/4. Para todo λ ≥ 0 se cumple g(λ) ≤ 1; la igualdad se alcanza solo en λ = 2.</text>
+</svg>

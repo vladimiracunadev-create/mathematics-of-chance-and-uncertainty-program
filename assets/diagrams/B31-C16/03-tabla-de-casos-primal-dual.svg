@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Casos posibles para un programa lineal y su dual</title>
+<desc>Tabla de tres por tres. Filas: primal con óptimo finito, no acotado o infactible. Columnas: dual con óptimo finito, no acotado o infactible. Solo son posibles tres combinaciones: ambos con óptimo igual, primal no acotado con dual infactible, dual no acotado con primal infactible, y ambos infactibles.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Qué parejas primal y dual pueden darse en un programa lineal</text>
+<text x="640" y="105" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Estado del dual</text>
+<text x="70" y="330" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold" transform="rotate(-90 70 330)">Estado del primal</text>
+<g font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold">
+<text x="420" y="150">óptimo finito</text><text x="640" y="150">no acotado</text><text x="860" y="150">infactible</text>
+</g>
+<g font-size="16" fill="#0f172a" text-anchor="end" font-weight="bold">
+<text x="290" y="225">óptimo finito</text><text x="290" y="345">no acotado</text><text x="290" y="465">infactible</text>
+</g>
+<rect x="310" y="170" width="220" height="100" fill="#bbf7d0" stroke="#15803d" stroke-width="2"/>
+<text x="420" y="212" font-size="15" text-anchor="middle" fill="#0f172a">posible</text>
+<text x="420" y="238" font-size="15" text-anchor="middle" fill="#0f172a">valores iguales</text>
+<rect x="530" y="170" width="220" height="100" fill="#e2e8f0" stroke="#64748b" stroke-width="2"/>
+<text x="640" y="225" font-size="15" text-anchor="middle" fill="#475569">imposible</text>
+<rect x="750" y="170" width="220" height="100" fill="#e2e8f0" stroke="#64748b" stroke-width="2"/>
+<text x="860" y="225" font-size="15" text-anchor="middle" fill="#475569">imposible</text>
+<rect x="310" y="290" width="220" height="100" fill="#e2e8f0" stroke="#64748b" stroke-width="2"/>
+<text x="420" y="345" font-size="15" text-anchor="middle" fill="#475569">imposible</text>
+<rect x="530" y="290" width="220" height="100" fill="#e2e8f0" stroke="#64748b" stroke-width="2"/>
+<text x="640" y="345" font-size="15" text-anchor="middle" fill="#475569">imposible</text>
+<rect x="750" y="290" width="220" height="100" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="860" y="332" font-size="15" text-anchor="middle" fill="#0f172a">posible</text>
+<text x="860" y="358" font-size="15" text-anchor="middle" fill="#0f172a">el primal sube sin tope</text>
+<rect x="310" y="410" width="220" height="100" fill="#e2e8f0" stroke="#64748b" stroke-width="2"/>
+<text x="420" y="465" font-size="15" text-anchor="middle" fill="#475569">imposible</text>
+<rect x="530" y="410" width="220" height="100" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="640" y="452" font-size="15" text-anchor="middle" fill="#0f172a">posible</text>
+<text x="640" y="478" font-size="15" text-anchor="middle" fill="#0f172a">el dual baja sin tope</text>
+<rect x="750" y="410" width="220" height="100" fill="#fecaca" stroke="#b91c1c" stroke-width="2"/>
+<text x="860" y="452" font-size="15" text-anchor="middle" fill="#0f172a">posible</text>
+<text x="860" y="478" font-size="15" text-anchor="middle" fill="#0f172a">ambos sin soluciones</text>
+</svg>

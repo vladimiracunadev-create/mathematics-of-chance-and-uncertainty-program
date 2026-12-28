@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Fase I: minimizar la mayor violación</title>
+<desc>Diagrama de flujo de cuatro pasos. Se plantea el problema auxiliar de minimizar t con g de x menor o igual que t. Si el mínimo t es menor o igual que cero hay una decisión posible. Si es mayor que cero no la hay y la cifra mide cuánto falta.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Fase I: convertir «¿hay solución?» en un problema de optimización</text>
+<rect x="40" y="100" width="400" height="110" rx="10" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="240" y="140" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">1. Sistema original</text>
+<text x="240" y="170" font-size="16" text-anchor="middle" fill="#0f172a">g_i(x) &lt;= 0, i = 1..m</text>
+<text x="240" y="195" font-size="16" text-anchor="middle" fill="#0f172a">¿existe x que las cumpla todas?</text>
+<rect x="560" y="100" width="400" height="110" rx="10" fill="#fef9c3" stroke="#334155" stroke-width="2"/>
+<text x="760" y="140" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">2. Problema auxiliar</text>
+<text x="760" y="170" font-size="16" text-anchor="middle" fill="#0f172a">minimizar t sujeto a g_i(x) &lt;= t</text>
+<text x="760" y="195" font-size="16" text-anchor="middle" fill="#0f172a">t = la mayor violación</text>
+<line x1="440" y1="155" x2="555" y2="155" stroke="#334155" stroke-width="3"/>
+<polygon points="555,145 575,155 555,165" fill="#334155"/>
+<line x1="760" y1="212" x2="760" y2="270" stroke="#334155" stroke-width="3"/>
+<polygon points="750,268 760,288 770,268" fill="#334155"/>
+<rect x="560" y="290" width="400" height="90" rx="10" fill="#e9d5ff" stroke="#334155" stroke-width="2"/>
+<text x="760" y="327" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">3. Resolver y mirar t*</text>
+<text x="760" y="357" font-size="16" text-anchor="middle" fill="#0f172a">Siempre tiene una solución trivial</text>
+<line x1="560" y1="335" x2="500" y2="335" stroke="#334155" stroke-width="3"/>
+<line x1="500" y1="335" x2="500" y2="420" stroke="#334155" stroke-width="3"/>
+<rect x="40" y="420" width="400" height="100" rx="10" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="240" y="455" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">t* &lt;= 0: sí hay solución</text>
+<text x="240" y="485" font-size="16" text-anchor="middle" fill="#0f172a">Sistema A: t* = -1,5 en (2,5; 2)</text>
+<text x="240" y="508" font-size="16" text-anchor="middle" fill="#0f172a">el punto tiene holgura 1,5</text>
+<rect x="560" y="420" width="400" height="100" rx="10" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="760" y="455" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">t* &gt; 0: no hay solución</text>
+<text x="760" y="485" font-size="16" text-anchor="middle" fill="#0f172a">Sistema B: t* = 1/3 aproximado</text>
+<text x="760" y="508" font-size="16" text-anchor="middle" fill="#0f172a">a falta de 1/3 para cumplirlo</text>
+<line x1="500" y1="420" x2="440" y2="450" stroke="#334155" stroke-width="3"/>
+<line x1="500" y1="420" x2="560" y2="450" stroke="#334155" stroke-width="3"/>
+</svg>

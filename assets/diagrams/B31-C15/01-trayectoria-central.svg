@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Trayectoria central dentro de la región factible</title>
+<desc>Región factible de un programa lineal con vértices (0,0), (3,0), (3,1), (1,3) y (0,3). Los puntos centrales para t igual a 1, 10, 100 y 1000 se acercan al vértice óptimo (3,1) por el interior de la región.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La trayectoria central entra por el interior</text>
+<polygon points="80,480 560,480 560,350 240,90 80,90" fill="#dbeafe" stroke="#1e40af" stroke-width="3"/>
+<line x1="80" y1="500" x2="620" y2="500" stroke="#475569" stroke-width="1"/>
+<text x="80" y="522" font-size="14" text-anchor="middle" fill="#475569">0</text>
+<text x="560" y="522" font-size="14" text-anchor="middle" fill="#475569">3</text>
+<text x="620" y="522" font-size="14" text-anchor="middle" fill="#475569">x1</text>
+<text x="60" y="95" font-size="14" text-anchor="end" fill="#475569">3</text>
+<text x="60" y="485" font-size="14" text-anchor="end" fill="#475569">0</text>
+<text x="60" y="70" font-size="14" text-anchor="end" fill="#475569">x2</text>
+<polyline points="240,350 418,332 544,349 558,350 560,350" fill="none" stroke="#b45309" stroke-width="3" stroke-dasharray="8 5"/>
+<circle cx="240" cy="350" r="8" fill="#ffffff" stroke="#b45309" stroke-width="3"/>
+<circle cx="418" cy="332" r="8" fill="#f59e0b" stroke="#78350f" stroke-width="2"/>
+<circle cx="544" cy="349" r="8" fill="#f59e0b" stroke="#78350f" stroke-width="2"/>
+<circle cx="560" cy="350" r="9" fill="#dc2626" stroke="#7f1d1d" stroke-width="2"/>
+<text x="240" y="385" font-size="15" text-anchor="middle" fill="#0f172a">inicio (1, 1)</text>
+<text x="418" y="305" font-size="15" text-anchor="middle" fill="#0f172a">t = 1</text>
+<text x="500" y="395" font-size="15" text-anchor="middle" fill="#0f172a">t = 10</text>
+<text x="660" y="330" font-size="15" fill="#7f1d1d" font-weight="bold">vértice (3, 1)</text>
+<text x="660" y="352" font-size="15" fill="#7f1d1d">objetivo 7</text>
+<line x1="545" y1="360" x2="500" y2="383" stroke="#475569" stroke-width="1"/>
+<line x1="150" y1="130" x2="240" y2="200" stroke="#7c3aed" stroke-width="3"/>
+<text x="150" y="122" font-size="15" fill="#6d28d9">el objetivo 2x1 + x2 crece hacia aquí</text>
+<polygon points="244,203 226,198 234,188" fill="#7c3aed"/>
+<rect x="640" y="90" width="330" height="170" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1"/>
+<text x="655" y="118" font-size="16" fill="#0f172a" font-weight="bold">Puntos centrales x*(t)</text>
+<text x="655" y="148" font-size="15" fill="#0f172a">t = 1: (2,116; 1,138)</text>
+<text x="655" y="174" font-size="15" fill="#0f172a">t = 10: (2,899; 1,006)</text>
+<text x="655" y="200" font-size="15" fill="#0f172a">t = 100: (2,990; 1,000)</text>
+<text x="655" y="226" font-size="15" fill="#0f172a">t = 1000: (2,999; 1,000)</text>
+<text x="655" y="250" font-size="14" fill="#475569">Ninguno toca la frontera.</text>
+<text x="500" y="548" font-size="15" text-anchor="middle" fill="#475569">Cada punto se obtiene con unos 6 pasos de Newton desde el anterior.</text>
+</svg>

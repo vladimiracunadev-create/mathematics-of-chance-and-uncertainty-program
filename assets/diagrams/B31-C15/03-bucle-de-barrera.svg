@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Bucle del método de barrera</title>
+<desc>Diagrama de flujo: se parte de un punto estrictamente factible, se centra con Newton para un valor de t, se comprueba si m dividido entre t es menor que la tolerancia y, si no, se multiplica t por mu y se repite.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Dos bucles anidados: Newton dentro, t fuera</text>
+<rect x="60" y="100" width="260" height="110" rx="12" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="190" y="140" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">1. Punto de inicio</text>
+<text x="190" y="168" font-size="15" text-anchor="middle" fill="#0f172a">x estrictamente factible</text>
+<text x="190" y="190" font-size="15" text-anchor="middle" fill="#0f172a">t = 1, tolerancia ε</text>
+<rect x="370" y="100" width="260" height="110" rx="12" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="500" y="140" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">2. Centrar</text>
+<text x="500" y="168" font-size="15" text-anchor="middle" fill="#0f172a">Newton con retroceso sobre</text>
+<text x="500" y="190" font-size="15" text-anchor="middle" fill="#0f172a">t·c·x menos suma de log(holguras)</text>
+<rect x="680" y="100" width="260" height="110" rx="12" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="810" y="140" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">3. Comprobar</text>
+<text x="810" y="168" font-size="15" text-anchor="middle" fill="#0f172a">¿m / t menor que ε?</text>
+<text x="810" y="190" font-size="15" text-anchor="middle" fill="#0f172a">Si sí, se acaba</text>
+<line x1="320" y1="155" x2="368" y2="155" stroke="#475569" stroke-width="3"/>
+<line x1="630" y1="155" x2="678" y2="155" stroke="#475569" stroke-width="3"/>
+<polygon points="678,155 666,148 666,162" fill="#475569"/>
+<polygon points="368,155 356,148 356,162" fill="#475569"/>
+<rect x="680" y="300" width="260" height="110" rx="12" fill="#fce7f3" stroke="#be185d" stroke-width="2"/>
+<text x="810" y="340" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">4. Aumentar t</text>
+<text x="810" y="368" font-size="15" text-anchor="middle" fill="#0f172a">t pasa a ser μ·t, con μ = 10</text>
+<text x="810" y="390" font-size="15" text-anchor="middle" fill="#0f172a">y se parte del último centro</text>
+<line x1="810" y1="210" x2="810" y2="298" stroke="#475569" stroke-width="3"/>
+<polygon points="810,298 803,286 817,286" fill="#475569"/>
+<text x="822" y="258" font-size="15" fill="#475569">no</text>
+<polyline points="680,355 500,355 500,214" fill="none" stroke="#475569" stroke-width="3"/>
+<polygon points="500,212 493,224 507,224" fill="#475569"/>
+<rect x="60" y="300" width="560" height="190" rx="12" fill="#ffffff" stroke="#94a3b8" stroke-width="1"/>
+<text x="80" y="332" font-size="16" fill="#0f172a" font-weight="bold">Lo que muestra el laboratorio</text>
+<text x="80" y="362" font-size="15" fill="#0f172a">7 valores de t, de 1 a 1e6: unos 6 pasos de Newton cada uno</text>
+<text x="80" y="388" font-size="15" fill="#0f172a">41 pasos de Newton en total para una brecha menor que 1e-5</text>
+<text x="80" y="414" font-size="15" fill="#0f172a">En cada centro, la brecha vale exactamente m / t</text>
+<text x="80" y="440" font-size="15" fill="#0f172a">El camino nunca pasa por un vértice intermedio</text>
+<text x="80" y="466" font-size="15" fill="#475569">Un simplex recorre aristas; la barrera cruza el interior.</text>
+</svg>

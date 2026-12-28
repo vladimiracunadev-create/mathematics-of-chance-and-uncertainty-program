@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Iteraciones de tres métodos y coste por iteración</title>
+<desc>Barras logarítmicas con las iteraciones hasta gradiente menor que 1e-8. En la función de tres exponenciales: gradiente 5000 sin terminar, Newton 6, BFGS 12. En Rosenbrock: gradiente 19435, Newton 21, BFGS 35. A la derecha se resume el coste por iteración: orden n para el gradiente, n al cuadrado para BFGS y n al cubo para Newton.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Menos iteraciones no siempre es menos trabajo</text>
+<g stroke="#e2e8f0" stroke-width="1"><line x1="140" y1="70" x2="140" y2="440"/><line x1="260" y1="70" x2="260" y2="440"/><line x1="380" y1="70" x2="380" y2="440"/><line x1="500" y1="70" x2="500" y2="440"/><line x1="620" y1="70" x2="620" y2="440"/><line x1="740" y1="70" x2="740" y2="440"/></g>
+<g font-size="14" fill="#475569" text-anchor="middle"><text x="140" y="462">1</text><text x="260" y="462">10</text><text x="380" y="462">100</text><text x="500" y="462">1000</text><text x="620" y="462">1e4</text><text x="740" y="462">1e5</text><text x="440" y="488">iteraciones (escala logarítmica)</text></g>
+<text x="40" y="104" font-size="16" fill="#0f172a" font-weight="bold">Tres exponenciales</text>
+<g font-size="15" fill="#0f172a" text-anchor="end"><text x="128" y="135">gradiente</text><text x="128" y="169">Newton</text><text x="128" y="203">BFGS</text></g>
+<rect x="140" y="115" width="444" height="26" fill="#b45309" stroke="#334155"/><text x="594" y="134" font-size="15" fill="#0f172a">5000, sin llegar a la tolerancia</text>
+<rect x="140" y="149" width="93" height="26" fill="#16a34a" stroke="#334155"/><text x="243" y="168" font-size="15" fill="#0f172a">6</text>
+<rect x="140" y="183" width="130" height="26" fill="#1e40af" stroke="#334155"/><text x="280" y="202" font-size="15" fill="#0f172a">12</text>
+<text x="40" y="270" font-size="16" fill="#0f172a" font-weight="bold">Rosenbrock</text>
+<g font-size="15" fill="#0f172a" text-anchor="end"><text x="128" y="301">gradiente</text><text x="128" y="335">Newton</text><text x="128" y="369">BFGS</text></g>
+<rect x="140" y="281" width="515" height="26" fill="#b45309" stroke="#334155"/><text x="665" y="300" font-size="15" fill="#0f172a">19435</text>
+<rect x="140" y="315" width="158" height="26" fill="#16a34a" stroke="#334155"/><text x="308" y="334" font-size="15" fill="#0f172a">21</text>
+<rect x="140" y="349" width="185" height="26" fill="#1e40af" stroke="#334155"/><text x="335" y="368" font-size="15" fill="#0f172a">35</text>
+<rect x="720" y="260" width="250" height="215" rx="10" fill="#ffffff" stroke="#94a3b8"/>
+<text x="735" y="288" font-size="16" fill="#0f172a" font-weight="bold">Coste por iteración</text>
+<text x="735" y="318" font-size="15" fill="#0f172a">gradiente: del orden de n</text>
+<text x="735" y="344" font-size="15" fill="#0f172a">BFGS: del orden de n²</text>
+<text x="735" y="370" font-size="15" fill="#0f172a">Newton: del orden de n³</text>
+<text x="735" y="402" font-size="14" fill="#475569">n es el número de variables.</text>
+<text x="735" y="424" font-size="14" fill="#475569">Con n = 2 apenas se nota;</text>
+<text x="735" y="446" font-size="14" fill="#475569">con n grande, decide.</text>
+</svg>

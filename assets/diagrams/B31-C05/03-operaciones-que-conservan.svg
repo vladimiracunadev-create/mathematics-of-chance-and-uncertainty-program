@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Operaciones que conservan la convexidad y operaciones que no</title>
+<desc>Dos columnas. A la izquierda, operaciones que conservan la convexidad: suma, múltiplo positivo, máximo, composición con una función afín, intersección de conjuntos. A la derecha, operaciones que pueden destruirla: resta, múltiplo negativo, mínimo, unión de conjuntos, producto.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cómo construir convexas sin comprobar la definición</text>
+<rect x="40" y="70" width="440" height="430" rx="12" fill="#bbf7d0" stroke="#166534" stroke-width="3"/>
+<text x="260" y="108" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Conservan la convexidad</text>
+<text x="70" y="160" font-size="17" fill="#0f172a">Suma: f + g, con f y g convexas</text>
+<text x="70" y="210" font-size="17" fill="#0f172a">Múltiplo positivo: c f, con c &gt;= 0</text>
+<text x="70" y="260" font-size="17" fill="#0f172a">Máximo: max(f, g)</text>
+<text x="70" y="310" font-size="17" fill="#0f172a">Composición afín: f(Ax + b)</text>
+<text x="70" y="360" font-size="17" fill="#0f172a">Intersección de conjuntos convexos</text>
+<text x="70" y="410" font-size="17" fill="#0f172a">Ejemplo: |x| + x^2 es convexa</text>
+<text x="70" y="450" font-size="16" fill="#475569">(suma de dos convexas)</text>
+<rect x="520" y="70" width="440" height="430" rx="12" fill="#fecaca" stroke="#991b1b" stroke-width="3"/>
+<text x="740" y="108" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Pueden destruirla</text>
+<text x="550" y="160" font-size="17" fill="#0f172a">Resta: f - g (x^2 - 4x^2 = -3x^2)</text>
+<text x="550" y="210" font-size="17" fill="#0f172a">Múltiplo negativo: -f</text>
+<text x="550" y="260" font-size="17" fill="#0f172a">Mínimo: min(f, g)</text>
+<text x="550" y="310" font-size="17" fill="#0f172a">Unión de conjuntos convexos</text>
+<text x="550" y="360" font-size="17" fill="#0f172a">Producto: x por x por x = x^3</text>
+<text x="550" y="410" font-size="17" fill="#0f172a">Ejemplo: -x^2 es cóncava, no convexa</text>
+<text x="550" y="450" font-size="16" fill="#475569">(a veces sale convexa, pero no está garantizado)</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#475569">Si una función se arma solo con las operaciones de la izquierda, es convexa.</text>
+</svg>

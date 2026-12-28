@@ -3,9 +3,9 @@
 
 # 📘 Bloque 34 — Decisiones y utilidad
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 754 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 780 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-754-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-780-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -127,25 +127,25 @@ Esta tabla la genera automáticamente el proyecto a partir de la lista oficial d
 <!-- clases:inicio -->
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
-| [B34-C01 — Pérdidas](B34-C01.md) | 📝 ficha (por desarrollar) | B18, B24, B31 |
-| [B34-C02 — Utilidad esperada](B34-C02.md) | 📝 ficha (por desarrollar) | B18, B24, B31 |
-| [B34-C03 — Aversión al riesgo](B34-C03.md) | 📝 ficha (por desarrollar) | B18, B24, B31 |
+| [B34-C01 — Pérdidas](B34-C01.md) | ✅ desarrollada | B18, B24, B31 |
+| [B34-C02 — Utilidad esperada](B34-C02.md) | ✅ desarrollada | B18, B24, B31 |
+| [B34-C03 — Aversión al riesgo](B34-C03.md) | ✅ desarrollada | B18, B24, B31 |
 | [B34-C04 — Criterio minimax](B34-C04.md) | 📝 ficha (por desarrollar) | B18, B24, B31 |
 | [B34-C05 — Regret](B34-C05.md) | 📝 ficha (por desarrollar) | B18, B24, B31 |
 | [B34-C06 — Decisión bayesiana](B34-C06.md) | 📝 ficha (por desarrollar) | B18, B24, B31 |
-| [B34-C07 — Valor de información](B34-C07.md) | 📝 ficha (por desarrollar) | B18, B24, B31 |
-| [B34-C08 — Frontera eficiente](B34-C08.md) | 📝 ficha (por desarrollar) | B18, B24, B31 |
+| [B34-C07 — Valor de información](B34-C07.md) | ✅ desarrollada | B18, B24, B31 |
+| [B34-C08 — Frontera eficiente](B34-C08.md) | ✅ desarrollada | B18, B24, B31 |
 | [B34-C09 — Robustez](B34-C09.md) | 📝 ficha (por desarrollar) | B18, B24, B31 |
 | [B34-C10 — Riesgo de ruina](B34-C10.md) | 📝 ficha (por desarrollar) | B18, B24, B31 |
 | [B34-C11 — Matrices de decisión](B34-C11.md) | 📝 ficha (por desarrollar) | B18, B24, B31 |
 | [B34-C12 — Funciones de pérdida asimétricas](B34-C12.md) | 📝 ficha (por desarrollar) | B18, B24, B31 |
-| [B34-C13 — Utilidad logarítmica y límites](B34-C13.md) | 📝 ficha (por desarrollar) | B18, B24, B31 |
+| [B34-C13 — Utilidad logarítmica y límites](B34-C13.md) | ✅ desarrollada | B18, B24, B31 |
 | [B34-C14 — Dominancia estocástica](B34-C14.md) | 📝 ficha (por desarrollar) | B18, B24, B31 |
 | [B34-C15 — Equivalente cierto](B34-C15.md) | 📝 ficha (por desarrollar) | B18, B24, B31 |
 | [B34-C16 — Decisiones secuenciales](B34-C16.md) | 📝 ficha (por desarrollar) | B18, B24, B31 |
 | [B34-C17 — Valor esperado de información perfecta](B34-C17.md) | 📝 ficha (por desarrollar) | B18, B24, B31 |
 | [B34-C18 — Ambigüedad y probabilidades imprecisas](B34-C18.md) | 📝 ficha (por desarrollar) | B18, B24, B31 |
-| [B34-C19 — Optimización robusta por escenarios](B34-C19.md) | 📝 ficha (por desarrollar) | B18, B24, B31 |
+| [B34-C19 — Optimización robusta por escenarios](B34-C19.md) | ✅ desarrollada | B18, B24, B31 |
 | [B34-C20 — Arrepentimiento máximo](B34-C20.md) | 📝 ficha (por desarrollar) | B18, B24, B31 |
 | [B34-C21 — Riesgo de cola y utilidad](B34-C21.md) | 📝 ficha (por desarrollar) | B18, B24, B31 |
 | [B34-C22 — Criterio de Kelly como objeto matemático y límites](B34-C22.md) | 📝 ficha (por desarrollar) | B18, B24, B31 |

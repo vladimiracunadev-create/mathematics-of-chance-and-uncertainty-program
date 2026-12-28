@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Dominancia y frente de Pareto de seis opciones con dos costes</title>
+<desc>Diagrama de dispersión con el coste 1 en el eje horizontal y el coste 2 en el vertical. Las opciones A, B, D y F forman el frente de Pareto, unidas por una escalera. C queda dominada por B y E por D; se muestran los rectángulos de dominancia.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Dos costes a minimizar: nadie domina a las opciones del frente</text>
+<line x1="80" y1="480" x2="600" y2="480" stroke="#334155" stroke-width="2"/>
+<line x1="80" y1="70" x2="80" y2="480" stroke="#334155" stroke-width="2"/>
+<rect x="230" y="80" width="350" height="160" fill="#fecaca" fill-opacity="0.45" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="6 5"/>
+<rect x="330" y="80" width="250" height="280" fill="#fed7aa" fill-opacity="0.35" stroke="#ea580c" stroke-width="1.5" stroke-dasharray="6 5"/>
+<polyline points="180,120 230,120 230,240 330,240 330,360 480,360 480,400" fill="none" stroke="#16a34a" stroke-width="4"/>
+<circle cx="180" cy="120" r="9" fill="#16a34a"/>
+<circle cx="230" cy="240" r="9" fill="#16a34a"/>
+<circle cx="330" cy="360" r="9" fill="#16a34a"/>
+<circle cx="480" cy="400" r="9" fill="#16a34a"/>
+<circle cx="280" cy="200" r="9" fill="#dc2626"/>
+<circle cx="430" cy="320" r="9" fill="#dc2626"/>
+<text x="150" y="112" font-size="18" fill="#0f172a" font-weight="bold">A (2; 9)</text>
+<text x="185" y="262" font-size="18" fill="#0f172a" font-weight="bold">B (3; 6)</text>
+<text x="290" y="392" font-size="18" fill="#0f172a" font-weight="bold">D (5; 3)</text>
+<text x="440" y="432" font-size="18" fill="#0f172a" font-weight="bold">F (8; 2)</text>
+<text x="245" y="195" font-size="18" fill="#dc2626" font-weight="bold">C</text>
+<text x="395" y="315" font-size="18" fill="#dc2626" font-weight="bold">E</text>
+<text x="585" y="500" font-size="16" fill="#475569">coste 1</text>
+<text x="88" y="90" font-size="16" fill="#475569">coste 2</text>
+<text x="400" y="104" font-size="16" fill="#dc2626">lo que B domina</text>
+<text x="450" y="186" font-size="16" fill="#ea580c">lo que D domina</text>
+<rect x="640" y="90" width="340" height="420" rx="12" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="810" y="125" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Cómo leerlo</text>
+<text x="660" y="165" font-size="16" fill="#0f172a">B domina a C: cuesta menos en</text>
+<text x="660" y="190" font-size="16" fill="#0f172a">los dos (3 contra 4 y 6 contra 7).</text>
+<text x="660" y="235" font-size="16" fill="#0f172a">D domina a E: 5 contra 7 y</text>
+<text x="660" y="260" font-size="16" fill="#0f172a">3 contra 4.</text>
+<text x="660" y="305" font-size="16" fill="#0f172a">A, B, D y F no se dominan:</text>
+<text x="660" y="330" font-size="16" fill="#0f172a">mejorar uno de sus costes</text>
+<text x="660" y="355" font-size="16" fill="#0f172a">obliga a empeorar el otro.</text>
+<text x="660" y="400" font-size="16" fill="#16a34a" font-weight="bold">Frente de Pareto = {A, B, D, F}</text>
+<text x="660" y="445" font-size="16" fill="#475569">El frente no dice cuál elegir:</text>
+<text x="660" y="470" font-size="16" fill="#475569">solo descarta lo claramente peor.</text>
+</svg>

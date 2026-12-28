@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Sistema B sin decisiones posibles y su certificado</title>
+<desc>Dos regiones que no se tocan: el triángulo bajo la recta x más y igual a 2 y la franja x mayor o igual que 3. A la derecha, la suma de las tres desigualdades da cero menor o igual que menos uno, una contradicción que sirve de certificado.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cuando no hay decisión posible, se puede demostrar</text>
+<line x1="100" y1="500" x2="600" y2="500" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="500" x2="100" y2="80" stroke="#334155" stroke-width="2"/>
+<polygon points="100,500 240,500 100,360" fill="#bae6fd" stroke="#1d4ed8" stroke-width="3"/>
+<rect x="310" y="90" width="280" height="410" fill="#fed7aa" stroke="#c2410c" stroke-width="3"/>
+<line x1="240" y1="500" x2="100" y2="360" stroke="#1d4ed8" stroke-width="3"/>
+<text x="115" y="335" font-size="16" fill="#1d4ed8">x + y &lt;= 2</text>
+<text x="355" y="130" font-size="16" fill="#9a3412">x &gt;= 3</text>
+<text x="355" y="160" font-size="16" fill="#9a3412">(región naranja)</text>
+<text x="260" y="470" font-size="16" fill="#0f172a">hueco</text>
+<line x1="245" y1="455" x2="305" y2="455" stroke="#0f172a" stroke-width="2"/>
+<text x="640" y="110" font-size="18" fill="#0f172a" font-weight="bold">Certificado de infeasibilidad</text>
+<text x="640" y="150" font-size="16" fill="#0f172a">  x + y &lt;= 2</text>
+<text x="640" y="180" font-size="16" fill="#0f172a">- x     &lt;= -3</text>
+<text x="640" y="210" font-size="16" fill="#0f172a">    - y &lt;= 0</text>
+<line x1="640" y1="222" x2="860" y2="222" stroke="#0f172a" stroke-width="2"/>
+<text x="640" y="250" font-size="16" fill="#0f172a">  0 &lt;= -1   (imposible)</text>
+<text x="640" y="310" font-size="16" fill="#0f172a">Los multiplicadores (1, 1, 1) son</text>
+<text x="640" y="335" font-size="16" fill="#0f172a">no negativos, las columnas suman</text>
+<text x="640" y="360" font-size="16" fill="#0f172a">cero y el lado derecho suma -1.</text>
+<text x="640" y="415" font-size="16" fill="#0f172a">Cualquiera puede revisar esa suma:</text>
+<text x="640" y="440" font-size="16" fill="#0f172a">es una prueba corta de que no hay</text>
+<text x="640" y="465" font-size="16" fill="#0f172a">ninguna solución.</text>
+</svg>

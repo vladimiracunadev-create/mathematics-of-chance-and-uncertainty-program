@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Un conjunto convexo y dos que no lo son</title>
+<desc>Tres paneles. A la izquierda, un disco: el segmento entre dos de sus puntos queda dentro. En el centro, un anillo: el segmento entre dos puntos del anillo pasa por el hueco y sale del conjunto. A la derecha, la unión de dos discos separados: el segmento entre un punto de cada disco cruza el espacio vacío.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="34" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Convexo: todo segmento entre dos puntos queda dentro</text>
+<rect x="20" y="60" width="300" height="380" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<rect x="350" y="60" width="300" height="380" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<rect x="680" y="60" width="300" height="380" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<circle cx="170" cy="250" r="100" fill="#bbf7d0" stroke="#15803d" stroke-width="3"/>
+<line x1="100" y1="290" x2="240" y2="210" stroke="#0f172a" stroke-width="4"/>
+<circle cx="100" cy="290" r="7" fill="#0f172a"/>
+<circle cx="240" cy="210" r="7" fill="#0f172a"/>
+<text x="170" y="100" font-size="20" text-anchor="middle" fill="#14532d" font-weight="bold">Convexo</text>
+<text x="170" y="400" font-size="16" text-anchor="middle" fill="#0f172a">el segmento queda</text>
+<text x="170" y="422" font-size="16" text-anchor="middle" fill="#0f172a">dentro del disco</text>
+<path d="M400,250 a100,100 0 1,0 200,0 a100,100 0 1,0 -200,0 Z M460,250 a40,40 0 1,0 80,0 a40,40 0 1,0 -80,0 Z" fill="#fecaca" stroke="#b91c1c" stroke-width="3" fill-rule="evenodd"/>
+<line x1="415" y1="250" x2="585" y2="250" stroke="#0f172a" stroke-width="4"/>
+<line x1="460" y1="250" x2="540" y2="250" stroke="#b91c1c" stroke-width="6"/>
+<circle cx="415" cy="250" r="7" fill="#0f172a"/>
+<circle cx="585" cy="250" r="7" fill="#0f172a"/>
+<text x="500" y="100" font-size="20" text-anchor="middle" fill="#7f1d1d" font-weight="bold">No convexo: anillo</text>
+<text x="500" y="400" font-size="16" text-anchor="middle" fill="#0f172a">el tramo rojo cae</text>
+<text x="500" y="422" font-size="16" text-anchor="middle" fill="#0f172a">en el hueco</text>
+<circle cx="770" cy="250" r="50" fill="#fecaca" stroke="#b91c1c" stroke-width="3"/>
+<circle cx="890" cy="250" r="50" fill="#fecaca" stroke="#b91c1c" stroke-width="3"/>
+<line x1="775" y1="250" x2="885" y2="250" stroke="#0f172a" stroke-width="4"/>
+<line x1="820" y1="250" x2="840" y2="250" stroke="#b91c1c" stroke-width="6"/>
+<circle cx="775" cy="250" r="7" fill="#0f172a"/>
+<circle cx="885" cy="250" r="7" fill="#0f172a"/>
+<text x="830" y="100" font-size="20" text-anchor="middle" fill="#7f1d1d" font-weight="bold">No convexo: dos discos</text>
+<text x="830" y="400" font-size="16" text-anchor="middle" fill="#0f172a">el tramo rojo cae</text>
+<text x="830" y="422" font-size="16" text-anchor="middle" fill="#0f172a">entre los discos</text>
+<text x="500" y="490" font-size="18" text-anchor="middle" fill="#0f172a">Basta un solo par de puntos con segmento fuera del conjunto para que deje de ser convexo.</text>
+<text x="500" y="525" font-size="16" text-anchor="middle" fill="#0f172a">Para probar que es convexo hay que cubrir todos los pares, no unos cuantos.</text>
+</svg>

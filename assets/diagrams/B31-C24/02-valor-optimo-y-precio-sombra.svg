@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Valor óptimo en función del lado derecho: lineal a trozos y cóncavo</title>
+<desc>Gráfica del valor máximo de x + 2y con x + y menor o igual que b, x menor o igual que 3 y y menor o igual que 3, para b entre 2 y 7. Los valores son 4, 6, 7, 8, 9 y 9. Las pendientes, que son los precios sombra, son 2, 1, 1, 1 y 0.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">El precio sombra es la pendiente del valor óptimo</text>
+<line x1="80" y1="470" x2="560" y2="470" stroke="#334155" stroke-width="2"/>
+<line x1="80" y1="100" x2="80" y2="470" stroke="#334155" stroke-width="2"/>
+<polyline points="100,420 180,320 260,270 340,220 420,170 500,170" fill="none" stroke="#2563eb" stroke-width="4"/>
+<circle cx="100" cy="420" r="8" fill="#0f172a"/>
+<circle cx="180" cy="320" r="8" fill="#0f172a"/>
+<circle cx="260" cy="270" r="8" fill="#0f172a"/>
+<circle cx="340" cy="220" r="8" fill="#0f172a"/>
+<circle cx="420" cy="170" r="8" fill="#0f172a"/>
+<circle cx="500" cy="170" r="8" fill="#0f172a"/>
+<text x="100" y="496" font-size="16" text-anchor="middle" fill="#475569">b = 2</text>
+<text x="180" y="496" font-size="16" text-anchor="middle" fill="#475569">3</text>
+<text x="260" y="496" font-size="16" text-anchor="middle" fill="#475569">4</text>
+<text x="340" y="496" font-size="16" text-anchor="middle" fill="#475569">5</text>
+<text x="420" y="496" font-size="16" text-anchor="middle" fill="#475569">6</text>
+<text x="500" y="496" font-size="16" text-anchor="middle" fill="#475569">7</text>
+<text x="60" y="425" font-size="16" text-anchor="end" fill="#0f172a">4</text>
+<text x="60" y="325" font-size="16" text-anchor="end" fill="#0f172a">6</text>
+<text x="60" y="275" font-size="16" text-anchor="end" fill="#0f172a">7</text>
+<text x="60" y="225" font-size="16" text-anchor="end" fill="#0f172a">8</text>
+<text x="60" y="175" font-size="16" text-anchor="end" fill="#0f172a">9</text>
+<text x="105" y="360" font-size="16" fill="#dc2626" font-weight="bold">pendiente 2</text>
+<text x="215" y="278" font-size="16" fill="#16a34a" font-weight="bold">pendiente 1</text>
+<text x="440" y="150" font-size="16" fill="#7c3aed" font-weight="bold">pendiente 0</text>
+<text x="565" y="490" font-size="16" fill="#475569">b</text>
+<text x="88" y="118" font-size="16" fill="#475569">valor</text>
+<rect x="610" y="90" width="370" height="410" rx="12" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="795" y="125" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Lectura</text>
+<text x="630" y="165" font-size="16" fill="#0f172a">Cada tramo tiene su vértice óptimo:</text>
+<text x="630" y="195" font-size="16" fill="#0f172a">(0, 2), (0, 3), (1, 3), (2, 3), (3, 3).</text>
+<text x="630" y="240" font-size="16" fill="#0f172a">Dentro de un tramo, un cambio</text>
+<text x="630" y="265" font-size="16" fill="#0f172a">pequeño de b mueve el valor en</text>
+<text x="630" y="290" font-size="16" fill="#0f172a">proporción a la pendiente.</text>
+<text x="630" y="335" font-size="16" fill="#0f172a">En los quiebros (b = 3 y b = 6) la</text>
+<text x="630" y="360" font-size="16" fill="#0f172a">pendiente cambia y el precio sombra</text>
+<text x="630" y="385" font-size="16" fill="#0f172a">deja de ser único.</text>
+<text x="630" y="430" font-size="16" fill="#475569">Pasada la cota b = 6, la restricción</text>
+<text x="630" y="455" font-size="16" fill="#475569">x + y ≤ b ya no actúa: precio 0.</text>
+</svg>
