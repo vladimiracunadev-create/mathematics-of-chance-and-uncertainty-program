@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Verificar y cobrar son dos operaciones distintas</title>
+<desc>Diagrama de flujo con un boleto que pasa primero por la verificación de cuatro controles y después por el cobro, que comprueba aciertos, categoría y plazo. Cada etapa tiene sus propias salidas.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Dos preguntas, dos operaciones</text>
+<rect x="30" y="230" width="130" height="80" rx="10" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="95" y="265" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Boleto</text>
+<text x="95" y="290" font-size="15" text-anchor="middle" fill="#0f172a">documento</text>
+<line x1="160" y1="270" x2="205" y2="270" stroke="#334155" stroke-width="3"/>
+<polygon points="205,262 220,270 205,278" fill="#334155"/>
+<rect x="220" y="90" width="330" height="380" rx="14" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="385" y="125" font-size="20" text-anchor="middle" fill="#0c4a6e" font-weight="bold">1. Verificar</text>
+<text x="385" y="150" font-size="15" text-anchor="middle" fill="#0c4a6e">¿es auténtico y está bien formado?</text>
+<rect x="245" y="170" width="280" height="50" rx="8" fill="#ffffff" stroke="#0369a1" stroke-width="1.5"/>
+<text x="385" y="201" font-size="16" text-anchor="middle" fill="#0f172a">Serie y dígito verificador</text>
+<rect x="245" y="235" width="280" height="50" rx="8" fill="#ffffff" stroke="#0369a1" stroke-width="1.5"/>
+<text x="385" y="266" font-size="16" text-anchor="middle" fill="#0f172a">Sorteo publicado existe</text>
+<rect x="245" y="300" width="280" height="50" rx="8" fill="#ffffff" stroke="#0369a1" stroke-width="1.5"/>
+<text x="385" y="331" font-size="16" text-anchor="middle" fill="#0f172a">Jugada con formato válido</text>
+<rect x="245" y="365" width="280" height="50" rx="8" fill="#ffffff" stroke="#0369a1" stroke-width="1.5"/>
+<text x="385" y="396" font-size="16" text-anchor="middle" fill="#0f172a">Código de seguridad coincide</text>
+<text x="385" y="448" font-size="15" text-anchor="middle" fill="#0c4a6e">Salida: auténtico o rechazado</text>
+<line x1="550" y1="270" x2="595" y2="270" stroke="#334155" stroke-width="3"/>
+<polygon points="595,262 610,270 595,278" fill="#334155"/>
+<rect x="610" y="90" width="360" height="380" rx="14" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="790" y="125" font-size="20" text-anchor="middle" fill="#14532d" font-weight="bold">2. Cobrar</text>
+<text x="790" y="150" font-size="15" text-anchor="middle" fill="#14532d">¿corresponde pagar según el reglamento?</text>
+<rect x="635" y="170" width="310" height="50" rx="8" fill="#ffffff" stroke="#15803d" stroke-width="1.5"/>
+<text x="790" y="201" font-size="16" text-anchor="middle" fill="#0f172a">Contar aciertos con el sorteo</text>
+<rect x="635" y="235" width="310" height="50" rx="8" fill="#ffffff" stroke="#15803d" stroke-width="1.5"/>
+<text x="790" y="266" font-size="16" text-anchor="middle" fill="#0f172a">Ubicar la categoría de premio</text>
+<rect x="635" y="300" width="310" height="50" rx="8" fill="#ffffff" stroke="#15803d" stroke-width="1.5"/>
+<text x="790" y="331" font-size="16" text-anchor="middle" fill="#0f172a">Comprobar el plazo de cobro</text>
+<rect x="635" y="365" width="310" height="50" rx="8" fill="#ffffff" stroke="#15803d" stroke-width="1.5"/>
+<text x="790" y="396" font-size="16" text-anchor="middle" fill="#0f172a">Condiciones del reglamento</text>
+<text x="790" y="448" font-size="15" text-anchor="middle" fill="#14532d">Salida: sin premio, vencido o pagable</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#475569">Un boleto auténtico puede no tener premio; uno premiado puede estar vencido.</text>
+</svg>

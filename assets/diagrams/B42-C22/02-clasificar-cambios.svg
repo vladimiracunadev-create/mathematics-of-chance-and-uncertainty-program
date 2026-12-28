@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Árbol de decisión para clasificar un cambio entre versiones</title>
+<desc>Árbol con tres preguntas: si el texto normalizado es igual, si cambian cantidades o negaciones, y si hay un cambio de alcance sin cantidades. Las salidas son igual, fondo, forma o revisión humana.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Clasificar un cambio en tres preguntas</text>
+<rect x="340" y="62" width="320" height="64" rx="10" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="500" y="90" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Dos textos del mismo artículo</text>
+<text x="500" y="112" font-size="15" text-anchor="middle" fill="#0f172a">se normalizan: minúsculas, sin tildes</text>
+<line x1="500" y1="126" x2="500" y2="160" stroke="#334155" stroke-width="3"/>
+<rect x="320" y="160" width="360" height="56" rx="10" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="500" y="194" font-size="17" text-anchor="middle" fill="#0f172a">¿Las palabras son idénticas?</text>
+<line x1="320" y1="188" x2="155" y2="188" stroke="#334155" stroke-width="3"/>
+<line x1="155" y1="188" x2="155" y2="250" stroke="#334155" stroke-width="3"/>
+<text x="255" y="178" font-size="16" fill="#0f172a">sí</text>
+<rect x="40" y="250" width="230" height="60" rx="10" fill="#e2e8f0" stroke="#64748b" stroke-width="2"/>
+<text x="155" y="287" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">igual</text>
+<line x1="500" y1="216" x2="500" y2="260" stroke="#334155" stroke-width="3"/>
+<text x="515" y="244" font-size="16" fill="#0f172a">no</text>
+<rect x="290" y="260" width="420" height="56" rx="10" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="500" y="294" font-size="17" text-anchor="middle" fill="#0f172a">¿Cambian cantidades o negaciones?</text>
+<line x1="710" y1="288" x2="810" y2="288" stroke="#334155" stroke-width="3"/>
+<line x1="810" y1="288" x2="810" y2="350" stroke="#334155" stroke-width="3"/>
+<text x="750" y="278" font-size="16" fill="#0f172a">sí</text>
+<rect x="680" y="350" width="260" height="60" rx="10" fill="#fecaca" stroke="#b91c1c" stroke-width="2"/>
+<text x="810" y="387" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">fondo</text>
+<line x1="500" y1="316" x2="500" y2="350" stroke="#334155" stroke-width="3"/>
+<text x="515" y="338" font-size="16" fill="#0f172a">no</text>
+<rect x="340" y="350" width="320" height="60" rx="10" fill="#bae6fd" stroke="#0369a1" stroke-width="2"/>
+<text x="500" y="387" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">forma (provisional)</text>
+<line x1="500" y1="410" x2="500" y2="440" stroke="#334155" stroke-width="3"/>
+<rect x="150" y="440" width="700" height="64" rx="10" fill="#ffffff" stroke="#b45309" stroke-width="2" stroke-dasharray="8 5"/>
+<text x="500" y="468" font-size="16" text-anchor="middle" fill="#0f172a">Revisión humana: ¿se amplió o se redujo el alcance sin tocar un número?</text>
+<text x="500" y="490" font-size="16" text-anchor="middle" fill="#0f172a">Ejemplo: añadir «y en el boletín» o cambiar «podrá» por «deberá».</text>
+<text x="500" y="540" font-size="16" text-anchor="middle" fill="#475569">El algoritmo propone; la persona decide.</text>
+</svg>

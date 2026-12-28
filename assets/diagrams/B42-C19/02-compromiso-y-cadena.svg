@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Compromiso previo de la semilla y cadena de actas</title>
+<desc>Arriba, el compromiso previo: se publica el resumen de la semilla, se hace el sorteo y luego se revela la semilla para que cualquiera recalcule el resultado. Abajo, una cadena de cinco actas donde cada resumen incluye el anterior. Al alterar el acta 2 cambian los resúmenes de las posiciones 2, 3 y 4, y las actas 0 y 1 quedan intactas.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="34" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Dos mecanismos para que nadie cambie el resultado en silencio</text>
+<rect x="30" y="56" width="270" height="86" rx="10" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="165" y="86" font-size="16" text-anchor="middle" fill="#0c4a6e" font-weight="bold">1. Antes del sorteo</text>
+<text x="165" y="110" font-size="15" text-anchor="middle" fill="#0f172a">Se publica el resumen</text>
+<text x="165" y="130" font-size="15" text-anchor="middle" fill="#0f172a">06c447a1… de la semilla</text>
+<path d="M300 99 L350 99" stroke="#475569" stroke-width="3"/>
+<polygon points="350,99 336,92 336,106" fill="#475569"/>
+<rect x="350" y="56" width="300" height="86" rx="10" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="500" y="86" font-size="16" text-anchor="middle" fill="#14532d" font-weight="bold">2. Sorteo</text>
+<text x="500" y="110" font-size="15" text-anchor="middle" fill="#0f172a">Los números salen de la semilla</text>
+<text x="500" y="130" font-size="15" text-anchor="middle" fill="#0f172a">(ejemplo: 6, 9, 11, 13, 22, 26)</text>
+<path d="M650 99 L700 99" stroke="#475569" stroke-width="3"/>
+<polygon points="700,99 686,92 686,106" fill="#475569"/>
+<rect x="700" y="56" width="270" height="86" rx="10" fill="#ffedd5" stroke="#b45309" stroke-width="2"/>
+<text x="835" y="86" font-size="16" text-anchor="middle" fill="#7c2d12" font-weight="bold">3. Revelación</text>
+<text x="835" y="110" font-size="15" text-anchor="middle" fill="#0f172a">Cualquiera recalcula el hash</text>
+<text x="835" y="130" font-size="15" text-anchor="middle" fill="#0f172a">y el sorteo con la semilla</text>
+<text x="500" y="186" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Cadena de actas: cada resumen incluye el anterior</text>
+<rect x="30" y="206" width="170" height="96" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<rect x="222" y="206" width="170" height="96" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<rect x="414" y="206" width="170" height="96" rx="8" fill="#fee2e2" stroke="#b91c1c" stroke-width="3"/>
+<rect x="606" y="206" width="170" height="96" rx="8" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+<rect x="798" y="206" width="172" height="96" rx="8" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+<g font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">
+<text x="115" y="234">Acta 0</text><text x="307" y="234">Acta 1</text><text x="499" y="234">Acta 2 alterada</text><text x="691" y="234">Acta 3</text><text x="884" y="234">Acta 4</text>
+</g>
+<g font-size="15" text-anchor="middle" fill="#0f172a">
+<text x="115" y="262">023622f3</text><text x="307" y="262">8f09cd18</text><text x="499" y="262">63af26e2</text><text x="691" y="262">c93c60f1</text><text x="884" y="262">f7b7500f</text>
+</g>
+<g font-size="14" text-anchor="middle" fill="#475569">
+<text x="115" y="288">sin cambios</text><text x="307" y="288">sin cambios</text><text x="499" y="288">era 1f2257bb</text><text x="691" y="288">era 65efa0ee</text><text x="884" y="288">era 084c04c0</text>
+</g>
+<path d="M200 254 L222 254 M392 254 L414 254 M584 254 L606 254 M776 254 L798 254" stroke="#475569" stroke-width="3"/>
+<rect x="30" y="336" width="940" height="196" rx="12" fill="#fef9c3" stroke="#a16207" stroke-width="2"/>
+<text x="500" y="368" font-size="17" text-anchor="middle" fill="#713f12" font-weight="bold">Lo que prueba cada mecanismo, y lo que no</text>
+<text x="500" y="400" font-size="15" text-anchor="middle" fill="#0f172a">El compromiso prueba que la semilla no cambió después de publicarse el resumen.</text>
+<text x="500" y="424" font-size="15" text-anchor="middle" fill="#0f172a">La cadena prueba que ningún acta se modificó sin que cambie todo lo que sigue.</text>
+<text x="500" y="458" font-size="15" text-anchor="middle" fill="#0f172a">Ninguno prueba que la semilla se haya elegido al azar ni que el sorteo sea justo.</text>
+<text x="500" y="482" font-size="15" text-anchor="middle" fill="#0f172a">Eso se estudia con auditorías de frecuencias y con el diseño del procedimiento.</text>
+<text x="500" y="514" font-size="14" text-anchor="middle" fill="#475569">Los resúmenes son de un ejemplo ficticio con semillas inventadas.</text>
+</svg>

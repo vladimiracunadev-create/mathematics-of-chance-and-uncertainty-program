@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Estadístico de frecuencias por época frente a la mezcla de épocas</title>
+<desc>Gráfico de barras del estadístico ji-cuadrado con la corrección por sorteo sin reemplazo. Época A: 41,03 con 29 grados de libertad, p igual a 0,068. Época B: 44,58 con 35 grados, p igual a 0,128. Época C: 48,89 con 35 grados, p igual a 0,060. Las tres quedan bajo el valor crítico al 5 por ciento. Mezclando las épocas como si fueran todas de 36 números, el estadístico es 112,92, muy por encima del valor crítico de 49,80, aunque no hay ningún sesgo.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="34" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Mezclar épocas crea una alarma que no existe</text>
+<line x1="60" y1="420" x2="960" y2="420" stroke="#334155" stroke-width="2"/>
+<rect x="130" y="317.4" width="120" height="102.6" fill="#0369a1"/>
+<rect x="350" y="308.5" width="120" height="111.5" fill="#15803d"/>
+<rect x="570" y="297.8" width="120" height="122.2" fill="#b45309"/>
+<rect x="790" y="137.7" width="120" height="282.3" fill="#dc2626"/>
+<line x1="115" y1="313.6" x2="265" y2="313.6" stroke="#0f172a" stroke-width="3" stroke-dasharray="8 5"/>
+<line x1="335" y1="295.5" x2="485" y2="295.5" stroke="#0f172a" stroke-width="3" stroke-dasharray="8 5"/>
+<line x1="555" y1="295.5" x2="705" y2="295.5" stroke="#0f172a" stroke-width="3" stroke-dasharray="8 5"/>
+<line x1="775" y1="295.5" x2="925" y2="295.5" stroke="#0f172a" stroke-width="3" stroke-dasharray="8 5"/>
+<g font-size="18" text-anchor="middle" fill="#ffffff" font-weight="bold">
+<text x="190" y="400">41,03</text>
+<text x="410" y="400">44,58</text>
+<text x="630" y="400">48,89</text>
+<text x="850" y="400">112,92</text>
+</g>
+<g font-size="15" text-anchor="middle" fill="#0f172a">
+<text x="190" y="446" font-weight="bold">Época A</text>
+<text x="410" y="446" font-weight="bold">Época B</text>
+<text x="630" y="446" font-weight="bold">Época C</text>
+<text x="850" y="446" font-weight="bold">Mezcla</text>
+<text x="190" y="468">29 g.l. · p = 0,068</text>
+<text x="410" y="468">35 g.l. · p = 0,128</text>
+<text x="630" y="468">35 g.l. · p = 0,060</text>
+<text x="850" y="468">35 g.l. · p = 6·10⁻¹⁰</text>
+</g>
+<text x="190" y="304" font-size="14" text-anchor="middle" fill="#0f172a">crítico 42,56</text>
+<text x="410" y="286" font-size="14" text-anchor="middle" fill="#0f172a">crítico 49,80</text>
+<text x="630" y="286" font-size="14" text-anchor="middle" fill="#0f172a">crítico 49,80</text>
+<text x="772" y="286" font-size="14" text-anchor="end" fill="#0f172a">crítico 49,80</text>
+<text x="80" y="84" font-size="15" fill="#0f172a">Línea discontinua: valor crítico al 5 %</text>
+<rect x="30" y="486" width="940" height="60" rx="12" fill="#fef9c3" stroke="#a16207" stroke-width="2"/>
+<text x="500" y="512" font-size="15" text-anchor="middle" fill="#0f172a">Los números mayores que 30 no existen en la época A, así que la mezcla parece un sesgo enorme.</text>
+<text x="500" y="534" font-size="15" text-anchor="middle" fill="#0f172a">No lo es: las tres épocas son justas por construcción. El defecto está en el análisis.</text>
+</svg>

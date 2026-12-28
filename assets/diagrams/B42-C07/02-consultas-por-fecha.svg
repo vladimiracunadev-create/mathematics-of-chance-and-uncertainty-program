@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Cuatro consultas por fecha sobre el historial ficticio</title>
+<desc>Tabla de cuatro consultas: 5 de mayo de 2005 devuelve la versión original; 1 de julio de 2008 devuelve la modificación 1; 15 de enero de 2016 no devuelve ninguna versión; 1 de enero de 2024 devuelve la modificación 2.</desc>
+<rect width="1000" height="560" fill="#f7f7f2"/>
+<text x="500" y="38" font-size="24" font-weight="bold" text-anchor="middle" fill="#2b2b2b">¿Qué versión rige en esta fecha?</text>
+<text x="500" y="64" font-size="15" text-anchor="middle" fill="#555">Debe haber exactamente una; cero indica hueco y dos o más indican solape</text>
+
+<rect x="40" y="95" width="300" height="48" fill="#34495e"/>
+<text x="190" y="127" font-size="17" font-weight="bold" text-anchor="middle" fill="#fff">Fecha consultada</text>
+<rect x="340" y="95" width="280" height="48" fill="#34495e"/>
+<text x="480" y="127" font-size="17" font-weight="bold" text-anchor="middle" fill="#fff">Versiones que rigen</text>
+<rect x="620" y="95" width="340" height="48" fill="#34495e"/>
+<text x="790" y="127" font-size="17" font-weight="bold" text-anchor="middle" fill="#fff">Lectura</text>
+
+<rect x="40" y="143" width="300" height="70" fill="#fff" stroke="#999"/>
+<text x="190" y="185" font-size="17" text-anchor="middle" fill="#333">5 de mayo de 2005</text>
+<rect x="340" y="143" width="280" height="70" fill="#dff0d8" stroke="#999"/>
+<text x="480" y="185" font-size="17" font-weight="bold" text-anchor="middle" fill="#1d5a1d">original</text>
+<rect x="620" y="143" width="340" height="70" fill="#fff" stroke="#999"/>
+<text x="790" y="185" font-size="15" text-anchor="middle" fill="#333">una versión: correcto</text>
+
+<rect x="40" y="213" width="300" height="70" fill="#fff" stroke="#999"/>
+<text x="190" y="255" font-size="17" text-anchor="middle" fill="#333">1 de julio de 2008</text>
+<rect x="340" y="213" width="280" height="70" fill="#dff0d8" stroke="#999"/>
+<text x="480" y="255" font-size="17" font-weight="bold" text-anchor="middle" fill="#1d5a1d">modif. 1</text>
+<rect x="620" y="213" width="340" height="70" fill="#fff" stroke="#999"/>
+<text x="790" y="248" font-size="15" text-anchor="middle" fill="#333">primer día de la versión:</text>
+<text x="790" y="270" font-size="15" text-anchor="middle" fill="#333">el extremo está incluido</text>
+
+<rect x="40" y="283" width="300" height="70" fill="#fff" stroke="#999"/>
+<text x="190" y="325" font-size="17" text-anchor="middle" fill="#333">15 de enero de 2016</text>
+<rect x="340" y="283" width="280" height="70" fill="#f8d7da" stroke="#c0392b" stroke-width="3"/>
+<text x="480" y="325" font-size="17" font-weight="bold" text-anchor="middle" fill="#7a1f1f">ninguna</text>
+<rect x="620" y="283" width="340" height="70" fill="#fff" stroke="#999"/>
+<text x="790" y="318" font-size="15" text-anchor="middle" fill="#7a1f1f">hueco: no se inventa</text>
+<text x="790" y="340" font-size="15" text-anchor="middle" fill="#7a1f1f">una respuesta</text>
+
+<rect x="40" y="353" width="300" height="70" fill="#fff" stroke="#999"/>
+<text x="190" y="395" font-size="17" text-anchor="middle" fill="#333">1 de enero de 2024</text>
+<rect x="340" y="353" width="280" height="70" fill="#dff0d8" stroke="#999"/>
+<text x="480" y="395" font-size="17" font-weight="bold" text-anchor="middle" fill="#1d5a1d">modif. 2</text>
+<rect x="620" y="353" width="340" height="70" fill="#fff" stroke="#999"/>
+<text x="790" y="395" font-size="15" text-anchor="middle" fill="#333">versión vigente a esa fecha</text>
+
+<rect x="40" y="445" width="920" height="90" rx="10" fill="#fff" stroke="#34495e" stroke-width="2"/>
+<text x="500" y="478" font-size="16" font-weight="bold" text-anchor="middle" fill="#1f2a44">Tres explicaciones posibles de un hueco</text>
+<text x="500" y="506" font-size="15" text-anchor="middle" fill="#333">historial incompleto · periodo realmente sin norma · fechas mal registradas</text>
+<text x="500" y="528" font-size="14" text-anchor="middle" fill="#555">Cada una se resuelve con un documento distinto</text>
+</svg>

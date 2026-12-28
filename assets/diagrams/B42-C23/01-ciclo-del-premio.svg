@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Ciclo de un premio hasta cobrarse o quedar sin cobrar</title>
+<desc>Flujo con un sorteo que genera premios, un plazo de reclamo que separa premios pagados de premios no cobrados, y un destino de lo no cobrado que fija la norma y debe verificarse en el texto vigente.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un premio no cobrado también tiene destino</text>
+<rect x="30" y="215" width="170" height="90" rx="12" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="115" y="253" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Sorteo</text>
+<text x="115" y="278" font-size="16" text-anchor="middle" fill="#0f172a">genera premios</text>
+<line x1="200" y1="260" x2="250" y2="260" stroke="#334155" stroke-width="3"/>
+<polygon points="250,252 266,260 250,268" fill="#334155"/>
+<rect x="266" y="190" width="200" height="140" rx="12" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="366" y="228" font-size="18" text-anchor="middle" fill="#0c4a6e" font-weight="bold">Plazo de reclamo</text>
+<text x="366" y="256" font-size="16" text-anchor="middle" fill="#0f172a">cada titular decide</text>
+<text x="366" y="280" font-size="16" text-anchor="middle" fill="#0f172a">si reclama y cuándo</text>
+<text x="366" y="308" font-size="16" text-anchor="middle" fill="#0c4a6e">el valor sale del texto</text>
+<line x1="466" y1="225" x2="560" y2="150" stroke="#15803d" stroke-width="3"/>
+<polygon points="552,140 570,144 560,160" fill="#15803d"/>
+<line x1="466" y1="295" x2="560" y2="370" stroke="#b91c1c" stroke-width="3"/>
+<polygon points="552,380 570,376 560,360" fill="#b91c1c"/>
+<rect x="570" y="105" width="190" height="90" rx="12" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="665" y="143" font-size="18" text-anchor="middle" fill="#14532d" font-weight="bold">Cobrado</text>
+<text x="665" y="170" font-size="16" text-anchor="middle" fill="#0f172a">se paga al titular</text>
+<rect x="570" y="325" width="190" height="90" rx="12" fill="#fecaca" stroke="#b91c1c" stroke-width="2"/>
+<text x="665" y="363" font-size="18" text-anchor="middle" fill="#7f1d1d" font-weight="bold">No cobrado</text>
+<text x="665" y="390" font-size="16" text-anchor="middle" fill="#0f172a">el plazo se agota</text>
+<line x1="760" y1="370" x2="800" y2="370" stroke="#334155" stroke-width="3"/>
+<polygon points="800,362 816,370 800,378" fill="#334155"/>
+<rect x="816" y="305" width="160" height="130" rx="12" fill="#ffffff" stroke="#b45309" stroke-width="2" stroke-dasharray="8 5"/>
+<text x="896" y="338" font-size="18" text-anchor="middle" fill="#78350f" font-weight="bold">Destino</text>
+<text x="896" y="366" font-size="16" text-anchor="middle" fill="#0f172a">lo fija la norma</text>
+<text x="896" y="390" font-size="16" text-anchor="middle" fill="#0f172a">verificar texto</text>
+<text x="896" y="414" font-size="16" text-anchor="middle" fill="#0f172a">y vigencia</text>
+<text x="500" y="500" font-size="16" text-anchor="middle" fill="#475569">Cobrado + no cobrado = total de premios del sorteo: la identidad contable cierra siempre.</text>
+<text x="500" y="526" font-size="16" text-anchor="middle" fill="#475569">Todas las cifras de la clase son ficticias.</text>
+</svg>

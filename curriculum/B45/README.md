@@ -3,9 +3,9 @@
 
 # 📘 Bloque 45 — Loterías de Asia y Oceanía
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 1025 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 1052 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-1025-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-1052-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -115,19 +115,19 @@ Fíjate en que la figura no afirma que un país reparta así. Es un molde. Cada 
 <!-- clases:inicio -->
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
-| [B45-C01 — Australia: diferencias estatales](B45-C01.md) | 📝 ficha (por desarrollar) | B41, B96 |
-| [B45-C02 — Nueva Zelanda y regulación](B45-C02.md) | 📝 ficha (por desarrollar) | B41, B96 |
-| [B45-C03 — Japón: estructuras de lotería](B45-C03.md) | 📝 ficha (por desarrollar) | B41, B96 |
+| [B45-C01 — Australia: diferencias estatales](B45-C01.md) | ✅ desarrollada | B41, B96 |
+| [B45-C02 — Nueva Zelanda y regulación](B45-C02.md) | ✅ desarrollada | B41, B96 |
+| [B45-C03 — Japón: estructuras de lotería](B45-C03.md) | ✅ desarrollada | B41, B96 |
 | [B45-C04 — Corea del Sur: operadores y marco público](B45-C04.md) | 📝 ficha (por desarrollar) | B41, B96 |
-| [B45-C05 — Singapur y licencias](B45-C05.md) | 📝 ficha (por desarrollar) | B41, B96 |
-| [B45-C06 — Hong Kong como región administrativa](B45-C06.md) | 📝 ficha (por desarrollar) | B41, B96 |
-| [B45-C07 — India y diversidad estatal](B45-C07.md) | 📝 ficha (por desarrollar) | B41, B96 |
+| [B45-C05 — Singapur y licencias](B45-C05.md) | ✅ desarrollada | B41, B96 |
+| [B45-C06 — Hong Kong como región administrativa](B45-C06.md) | ✅ desarrollada | B41, B96 |
+| [B45-C07 — India y diversidad estatal](B45-C07.md) | ✅ desarrollada | B41, B96 |
 | [B45-C08 — Filipinas y loterías públicas](B45-C08.md) | 📝 ficha (por desarrollar) | B41, B96 |
-| [B45-C09 — China continental y loterías autorizadas](B45-C09.md) | 📝 ficha (por desarrollar) | B41, B96 |
-| [B45-C10 — Taiwán y particularidades regulatorias](B45-C10.md) | 📝 ficha (por desarrollar) | B41, B96 |
+| [B45-C09 — China continental y loterías autorizadas](B45-C09.md) | ✅ desarrollada | B41, B96 |
+| [B45-C10 — Taiwán y particularidades regulatorias](B45-C10.md) | ✅ desarrollada | B41, B96 |
 | [B45-C11 — Tailandia y Vietnam](B45-C11.md) | 📝 ficha (por desarrollar) | B41, B96 |
 | [B45-C12 — Indonesia y restricciones](B45-C12.md) | 📝 ficha (por desarrollar) | B41, B96 |
-| [B45-C13 — Pacífico insular y disponibilidad de fuentes](B45-C13.md) | 📝 ficha (por desarrollar) | B41, B96 |
+| [B45-C13 — Pacífico insular y disponibilidad de fuentes](B45-C13.md) | ✅ desarrollada | B41, B96 |
 | [B45-C14 — Comparación de controles digitales](B45-C14.md) | 📝 ficha (por desarrollar) | B41, B96 |
 | [B45-C15 — Evidencia de reformas por jurisdicción](B45-C15.md) | 📝 ficha (por desarrollar) | B41, B96 |
 | [B45-C16 — Puente documental hacia África y Oriente Medio en B107](B45-C16.md) | 📝 ficha (por desarrollar) | B41, B96 |

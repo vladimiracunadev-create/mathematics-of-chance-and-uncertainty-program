@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Cálculo del dígito verificador de una serie ficticia</title>
+<desc>Tabla con ocho dígitos de la serie 48201735, los pesos alternados 3 y 1, los productos y su suma 50, de donde el dígito verificador resulta 0. Debajo, dos tarjetas resumen qué errores detecta el método.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Dígito verificador con pesos 3 y 1 (serie ficticia)</text>
+<text x="60" y="110" font-size="16" fill="#475569">Dígito</text>
+<text x="60" y="170" font-size="16" fill="#475569">Peso</text>
+<text x="60" y="230" font-size="16" fill="#475569">Producto</text>
+<g font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">
+<rect x="150" y="80" width="80" height="45" fill="#bae6fd" stroke="#334155" stroke-width="2"/><text x="190" y="111">4</text>
+<rect x="240" y="80" width="80" height="45" fill="#bae6fd" stroke="#334155" stroke-width="2"/><text x="280" y="111">8</text>
+<rect x="330" y="80" width="80" height="45" fill="#bae6fd" stroke="#334155" stroke-width="2"/><text x="370" y="111">2</text>
+<rect x="420" y="80" width="80" height="45" fill="#bae6fd" stroke="#334155" stroke-width="2"/><text x="460" y="111">0</text>
+<rect x="510" y="80" width="80" height="45" fill="#bae6fd" stroke="#334155" stroke-width="2"/><text x="550" y="111">1</text>
+<rect x="600" y="80" width="80" height="45" fill="#bae6fd" stroke="#334155" stroke-width="2"/><text x="640" y="111">7</text>
+<rect x="690" y="80" width="80" height="45" fill="#bae6fd" stroke="#334155" stroke-width="2"/><text x="730" y="111">3</text>
+<rect x="780" y="80" width="80" height="45" fill="#bae6fd" stroke="#334155" stroke-width="2"/><text x="820" y="111">5</text>
+</g>
+<g font-size="22" text-anchor="middle" fill="#0f172a">
+<rect x="150" y="140" width="80" height="45" fill="#ffffff" stroke="#334155" stroke-width="2"/><text x="190" y="171">3</text>
+<rect x="240" y="140" width="80" height="45" fill="#ffffff" stroke="#334155" stroke-width="2"/><text x="280" y="171">1</text>
+<rect x="330" y="140" width="80" height="45" fill="#ffffff" stroke="#334155" stroke-width="2"/><text x="370" y="171">3</text>
+<rect x="420" y="140" width="80" height="45" fill="#ffffff" stroke="#334155" stroke-width="2"/><text x="460" y="171">1</text>
+<rect x="510" y="140" width="80" height="45" fill="#ffffff" stroke="#334155" stroke-width="2"/><text x="550" y="171">3</text>
+<rect x="600" y="140" width="80" height="45" fill="#ffffff" stroke="#334155" stroke-width="2"/><text x="640" y="171">1</text>
+<rect x="690" y="140" width="80" height="45" fill="#ffffff" stroke="#334155" stroke-width="2"/><text x="730" y="171">3</text>
+<rect x="780" y="140" width="80" height="45" fill="#ffffff" stroke="#334155" stroke-width="2"/><text x="820" y="171">1</text>
+</g>
+<g font-size="22" text-anchor="middle" fill="#0f172a">
+<rect x="150" y="200" width="80" height="45" fill="#fde68a" stroke="#334155" stroke-width="2"/><text x="190" y="231">12</text>
+<rect x="240" y="200" width="80" height="45" fill="#fde68a" stroke="#334155" stroke-width="2"/><text x="280" y="231">8</text>
+<rect x="330" y="200" width="80" height="45" fill="#fde68a" stroke="#334155" stroke-width="2"/><text x="370" y="231">6</text>
+<rect x="420" y="200" width="80" height="45" fill="#fde68a" stroke="#334155" stroke-width="2"/><text x="460" y="231">0</text>
+<rect x="510" y="200" width="80" height="45" fill="#fde68a" stroke="#334155" stroke-width="2"/><text x="550" y="231">3</text>
+<rect x="600" y="200" width="80" height="45" fill="#fde68a" stroke="#334155" stroke-width="2"/><text x="640" y="231">7</text>
+<rect x="690" y="200" width="80" height="45" fill="#fde68a" stroke="#334155" stroke-width="2"/><text x="730" y="231">9</text>
+<rect x="780" y="200" width="80" height="45" fill="#fde68a" stroke="#334155" stroke-width="2"/><text x="820" y="231">5</text>
+</g>
+<text x="500" y="295" font-size="20" text-anchor="middle" fill="#0f172a">Suma = 12 + 8 + 6 + 0 + 3 + 7 + 9 + 5 = 50. Resto al dividir por 10 = 0.</text>
+<text x="500" y="325" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Dígito verificador = (10 − 0) mod 10 = 0. Serie completa: 482017350.</text>
+<rect x="60" y="360" width="410" height="150" rx="12" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="265" y="395" font-size="18" text-anchor="middle" fill="#14532d" font-weight="bold">Lo que detecta siempre</text>
+<text x="265" y="428" font-size="16" text-anchor="middle" fill="#0f172a">Cambiar un solo dígito: 81 de 81</text>
+<text x="265" y="455" font-size="16" text-anchor="middle" fill="#0f172a">casos posibles, ninguno pasa.</text>
+<text x="265" y="490" font-size="16" text-anchor="middle" fill="#0f172a">Es un error de tipeo común.</text>
+<rect x="530" y="360" width="410" height="150" rx="12" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+<text x="735" y="395" font-size="18" text-anchor="middle" fill="#7f1d1d" font-weight="bold">Lo que se le escapa</text>
+<text x="735" y="428" font-size="16" text-anchor="middle" fill="#0f172a">Intercambiar dos dígitos vecinos</text>
+<text x="735" y="455" font-size="16" text-anchor="middle" fill="#0f172a">que difieren en 5: 10 de 90.</text>
+<text x="735" y="490" font-size="16" text-anchor="middle" fill="#0f172a">Y cualquier falsificación hecha a propósito.</text>
+</svg>

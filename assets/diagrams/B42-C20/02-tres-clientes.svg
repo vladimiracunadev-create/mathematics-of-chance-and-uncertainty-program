@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Tres maneras de pedir 30 recursos a un servidor ficticio con límite de tasa</title>
+<desc>Dos paneles. A la izquierda, solicitudes rechazadas con código 429: el cliente apurado tiene 25, el que espera 2 segundos entre solicitudes tiene 0 y el que retrocede tras cada rechazo tiene 20. A la derecha, el tiempo total: 3 segundos, 60 segundos y 78 segundos. El servidor rechaza si recibe más de 5 solicitudes en 10 segundos.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Ir más rápido no siempre llega antes ni respeta al servidor</text>
+<text x="255" y="84" font-size="17" text-anchor="middle" fill="#7f1d1d" font-weight="bold">Solicitudes rechazadas (429)</text>
+<text x="745" y="84" font-size="17" text-anchor="middle" fill="#0c4a6e" font-weight="bold">Tiempo total (segundos)</text>
+<g font-size="16" fill="#0f172a" font-weight="bold">
+<text x="40" y="150">Apurado</text><text x="40" y="240">Retardo 2 s</text><text x="40" y="330">Retroceso</text>
+<text x="530" y="150">Apurado</text><text x="530" y="240">Retardo 2 s</text><text x="530" y="330">Retroceso</text>
+</g>
+<rect x="160" y="120" width="250" height="40" fill="#dc2626"/>
+<rect x="160" y="210" width="2" height="40" fill="#15803d"/>
+<rect x="160" y="300" width="200" height="40" fill="#f87171"/>
+<text x="402" y="147" font-size="16" text-anchor="end" fill="#ffffff" font-weight="bold">25</text>
+<text x="172" y="237" font-size="16" fill="#0f172a" font-weight="bold">0</text>
+<text x="352" y="327" font-size="16" text-anchor="end" fill="#0f172a" font-weight="bold">20</text>
+<rect x="650" y="120" width="12" height="40" fill="#0369a1"/>
+<rect x="650" y="210" width="240" height="40" fill="#38bdf8"/>
+<rect x="650" y="300" width="312" height="40" fill="#0369a1"/>
+<text x="672" y="147" font-size="16" fill="#0f172a" font-weight="bold">3 s</text>
+<text x="882" y="237" font-size="16" text-anchor="end" fill="#0f172a" font-weight="bold">60 s</text>
+<text x="954" y="327" font-size="16" text-anchor="end" fill="#ffffff" font-weight="bold">78 s</text>
+<g font-size="15" fill="#475569" text-anchor="middle">
+<text x="255" y="376">Atendidas: 5, 30 y 30</text>
+<text x="745" y="376">Cada cliente pide 30 recursos</text>
+</g>
+<rect x="30" y="404" width="940" height="136" rx="12" fill="#fef9c3" stroke="#a16207" stroke-width="2"/>
+<text x="500" y="436" font-size="17" text-anchor="middle" fill="#713f12" font-weight="bold">Regla del servidor ficticio: máximo 5 solicitudes cada 10 segundos</text>
+<text x="500" y="466" font-size="15" text-anchor="middle" fill="#0f172a">El apurado consigue 5 de 30 recursos en 3 segundos y pierde el resto.</text>
+<text x="500" y="490" font-size="15" text-anchor="middle" fill="#0f172a">El que respeta el retardo de 2 s consigue los 30 sin ningún rechazo, en 60 segundos.</text>
+<text x="500" y="514" font-size="15" text-anchor="middle" fill="#0f172a">El que solo retrocede tras cada rechazo consigue los 30, pero tarda más y molesta más.</text>
+</svg>

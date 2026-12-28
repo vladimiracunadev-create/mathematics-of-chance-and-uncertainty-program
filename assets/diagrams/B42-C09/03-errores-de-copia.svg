@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Probabilidad de error de transcripción y límites de la revisión interna</title>
+<desc>A la izquierda, tres barras con la probabilidad de que una copia manual de 851 dígitos tenga al menos un error según la tasa de error por dígito: 57,32 por ciento con 0,1 por ciento, 98,60 con 0,5 y 99,98 con 1. A la derecha, un resumen de lo que detecta la revisión interna.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Copiar a mano 851 dígitos casi siempre introduce errores</text>
+<line x1="80" y1="440" x2="500" y2="440" stroke="#334155" stroke-width="2"/>
+<line x1="80" y1="100" x2="80" y2="440" stroke="#334155" stroke-width="2"/>
+<text x="70" y="445" font-size="14" text-anchor="end" fill="#475569">0 %</text>
+<text x="70" y="275" font-size="14" text-anchor="end" fill="#475569">50 %</text>
+<text x="70" y="110" font-size="14" text-anchor="end" fill="#475569">100 %</text>
+<rect x="110" y="245" width="90" height="195" fill="#fbbf24" stroke="#92400e" stroke-width="2"/>
+<rect x="230" y="105" width="90" height="335" fill="#f87171" stroke="#991b1b" stroke-width="2"/>
+<rect x="350" y="100" width="90" height="340" fill="#dc2626" stroke="#7f1d1d" stroke-width="2"/>
+<text x="155" y="235" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">57,32 %</text>
+<text x="275" y="95" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">98,60 %</text>
+<text x="395" y="90" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">99,98 %</text>
+<text x="155" y="468" font-size="15" text-anchor="middle" fill="#0f172a">0,1 % por dígito</text>
+<text x="275" y="468" font-size="15" text-anchor="middle" fill="#0f172a">0,5 % por dígito</text>
+<text x="395" y="468" font-size="15" text-anchor="middle" fill="#0f172a">1 % por dígito</text>
+<text x="290" y="505" font-size="16" text-anchor="middle" fill="#475569">Probabilidad de al menos un error</text>
+<rect x="540" y="90" width="420" height="120" rx="12" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="750" y="122" font-size="17" text-anchor="middle" fill="#14532d" font-weight="bold">Errores de estructura</text>
+<text x="750" y="150" font-size="15" text-anchor="middle" fill="#0f172a">Identificador o fecha fuera de secuencia,</text>
+<text x="750" y="172" font-size="15" text-anchor="middle" fill="#0f172a">número repetido o fuera de rango.</text>
+<text x="750" y="196" font-size="15" text-anchor="middle" fill="#14532d">La revisión interna los marca</text>
+<rect x="540" y="230" width="420" height="120" rx="12" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+<text x="750" y="262" font-size="17" text-anchor="middle" fill="#7f1d1d" font-weight="bold">Errores de valor plausible</text>
+<text x="750" y="290" font-size="15" text-anchor="middle" fill="#0f172a">Un número cambia por otro válido:</text>
+<text x="750" y="312" font-size="15" text-anchor="middle" fill="#0f172a">S110 pasó de 2 a 1 sin alarma.</text>
+<text x="750" y="336" font-size="15" text-anchor="middle" fill="#7f1d1d">0 filas marcadas de 1 alterada</text>
+<rect x="540" y="370" width="420" height="120" rx="12" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="750" y="402" font-size="17" text-anchor="middle" fill="#0c4a6e" font-weight="bold">Contra la fuente primaria</text>
+<text x="750" y="430" font-size="15" text-anchor="middle" fill="#0f172a">Comparar fila a fila o por resumen</text>
+<text x="750" y="452" font-size="15" text-anchor="middle" fill="#0f172a">encuentra ambas clases de error.</text>
+<text x="750" y="476" font-size="15" text-anchor="middle" fill="#0c4a6e">Por eso se guarda la fuente</text>
+</svg>

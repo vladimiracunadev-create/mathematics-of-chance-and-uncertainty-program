@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Casos de borde en la verificación de edad mínima</title>
+<desc>Dos líneas de tiempo cerca del dieciocho cumpleaños. La primera es de una persona nacida el 29 de febrero de 2012, donde dos reglas posibles dan fechas de habilitación distintas. La segunda es de una persona nacida el 15 de junio de 2012, donde la fecha es única.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">El día del cumpleaños decide, y la regla debe estar escrita</text>
+<text x="40" y="90" font-size="18" fill="#0c4a6e" font-weight="bold">Nacimiento el 29 de febrero de 2012 (el 2030 no es bisiesto)</text>
+<line x1="80" y1="190" x2="920" y2="190" stroke="#334155" stroke-width="3"/>
+<line x1="260" y1="170" x2="260" y2="210" stroke="#334155" stroke-width="3"/>
+<line x1="740" y1="170" x2="740" y2="210" stroke="#334155" stroke-width="3"/>
+<text x="260" y="238" font-size="16" text-anchor="middle" fill="#0f172a">2030-02-28</text>
+<text x="740" y="238" font-size="16" text-anchor="middle" fill="#0f172a">2030-03-01</text>
+<rect x="80" y="150" width="180" height="26" fill="#fecaca"/>
+<text x="170" y="169" font-size="15" text-anchor="middle" fill="#0f172a">menor de edad</text>
+<rect x="260" y="105" width="660" height="34" rx="6" fill="#bbf7d0" stroke="#15803d"/>
+<text x="590" y="128" font-size="16" text-anchor="middle" fill="#0f172a">regla «28 de febrero»: puede participar desde aquí</text>
+<rect x="740" y="146" width="180" height="32" rx="6" fill="#bae6fd" stroke="#0369a1"/>
+<text x="830" y="168" font-size="15" text-anchor="middle" fill="#0f172a">regla «1 de marzo»</text>
+<text x="500" y="270" font-size="16" text-anchor="middle" fill="#7f1d1d">El 28 de febrero de 2030: con una regla es adulta y con la otra todavía no.</text>
+<text x="40" y="340" font-size="18" fill="#0c4a6e" font-weight="bold">Nacimiento el 15 de junio de 2012</text>
+<line x1="80" y1="430" x2="920" y2="430" stroke="#334155" stroke-width="3"/>
+<line x1="500" y1="410" x2="500" y2="450" stroke="#334155" stroke-width="3"/>
+<text x="500" y="478" font-size="16" text-anchor="middle" fill="#0f172a">2030-06-15</text>
+<rect x="80" y="390" width="420" height="26" fill="#fecaca"/>
+<text x="290" y="409" font-size="15" text-anchor="middle" fill="#0f172a">menor de edad hasta el 2030-06-14</text>
+<rect x="500" y="375" width="420" height="34" rx="6" fill="#bbf7d0" stroke="#15803d"/>
+<text x="710" y="398" font-size="16" text-anchor="middle" fill="#0f172a">puede participar desde el cumpleaños</text>
+<text x="500" y="520" font-size="15" text-anchor="middle" fill="#475569">Fechas sintéticas. El criterio real para esos casos se verifica en el texto vigente.</text>
+</svg>

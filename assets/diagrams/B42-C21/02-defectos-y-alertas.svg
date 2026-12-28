@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Alertas que produce cada defecto inyectado en la serie</title>
+<desc>Gráfico de barras horizontales. Siete defectos inyectados producen 11 alertas en total: sorteo faltante 1, fila duplicada 3, número fuera de rango 1, época mal rotulada 1, número repetido 1, complementario ausente 1 y fechas intercambiadas 3. Un octavo defecto, un número válido cambiado por otro válido, produce 0 alertas.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Un defecto puede dar una alerta, varias o ninguna</text>
+<g font-size="15" fill="#0f172a">
+<text x="20" y="100">1. Sorteo faltante</text>
+<text x="20" y="146">2. Fila duplicada</text>
+<text x="20" y="192">3. Número fuera del rango de la época</text>
+<text x="20" y="238">4. Época mal rotulada</text>
+<text x="20" y="284">5. Número repetido en la fila</text>
+<text x="20" y="330">6. Complementario ausente (época C)</text>
+<text x="20" y="376">7. Dos fechas intercambiadas</text>
+<text x="20" y="422" font-weight="bold">8. Un número válido cambiado por otro</text>
+</g>
+<rect x="400" y="80" width="150" height="30" fill="#38bdf8" stroke="#0369a1" stroke-width="2"/>
+<rect x="400" y="126" width="450" height="30" fill="#0369a1" stroke="#0c4a6e" stroke-width="2"/>
+<rect x="400" y="172" width="150" height="30" fill="#38bdf8" stroke="#0369a1" stroke-width="2"/>
+<rect x="400" y="218" width="150" height="30" fill="#38bdf8" stroke="#0369a1" stroke-width="2"/>
+<rect x="400" y="264" width="150" height="30" fill="#38bdf8" stroke="#0369a1" stroke-width="2"/>
+<rect x="400" y="310" width="150" height="30" fill="#38bdf8" stroke="#0369a1" stroke-width="2"/>
+<rect x="400" y="356" width="450" height="30" fill="#0369a1" stroke="#0c4a6e" stroke-width="2"/>
+<rect x="400" y="402" width="4" height="30" fill="#b91c1c"/>
+<g font-size="15" fill="#0f172a" font-weight="bold">
+<text x="562" y="101">1 alerta</text>
+<text x="842" y="147" text-anchor="end" fill="#ffffff">3 alertas</text>
+<text x="562" y="193">1 alerta</text>
+<text x="562" y="239">1 alerta</text>
+<text x="562" y="285">1 alerta</text>
+<text x="562" y="331">1 alerta</text>
+<text x="842" y="377" text-anchor="end" fill="#ffffff">3 alertas</text>
+<text x="416" y="423" fill="#b91c1c">0 alertas: pasa todas las reglas</text>
+</g>
+<rect x="30" y="452" width="940" height="88" rx="12" fill="#fef9c3" stroke="#a16207" stroke-width="2"/>
+<text x="500" y="482" font-size="16" text-anchor="middle" fill="#713f12" font-weight="bold">7 defectos, 11 alertas: las alertas no se cuentan como defectos</text>
+<text x="500" y="508" font-size="15" text-anchor="middle" fill="#0f172a">El octavo defecto es válido en estructura y no se ve sin compararlo con la fuente primaria.</text>
+<text x="500" y="528" font-size="14" text-anchor="middle" fill="#475569">Serie sintética de 313 sorteos con semilla fija; los defectos son inyectados a propósito.</text>
+</svg>

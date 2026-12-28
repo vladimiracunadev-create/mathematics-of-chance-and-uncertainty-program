@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Ficha de procedencia de un archivo de resultados ficticio</title>
+<desc>Tarjeta con cinco campos de procedencia (fuente, fecha de captura, formato, número de filas y resumen criptográfico) con los valores del laboratorio, y a su derecha la comparación de los resúmenes de la copia primaria y de la copia con errores, que difieren por completo.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La ficha de procedencia: cinco campos que hacen repetible un dato</text>
+<rect x="40" y="80" width="540" height="430" rx="14" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<rect x="40" y="80" width="540" height="50" rx="14" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="310" y="113" font-size="20" text-anchor="middle" fill="#0c4a6e" font-weight="bold">Ficha del archivo (valores ficticios)</text>
+<text x="60" y="170" font-size="16" fill="#475569">1. Fuente</text>
+<text x="230" y="170" font-size="16" fill="#0f172a">registro-ficticio-oficial</text>
+<line x1="55" y1="188" x2="565" y2="188" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="60" y="226" font-size="16" fill="#475569">2. Captura</text>
+<text x="230" y="226" font-size="16" fill="#0f172a">2030-12-01</text>
+<line x1="55" y1="244" x2="565" y2="244" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="60" y="282" font-size="16" fill="#475569">3. Formato</text>
+<text x="230" y="282" font-size="16" fill="#0f172a">csv, UTF-8, separador coma</text>
+<line x1="55" y1="300" x2="565" y2="300" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="60" y="338" font-size="16" fill="#475569">4. Filas</text>
+<text x="230" y="338" font-size="16" fill="#0f172a">40 sorteos</text>
+<line x1="55" y1="356" x2="565" y2="356" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="60" y="394" font-size="16" fill="#475569">5. Resumen</text>
+<text x="230" y="394" font-size="16" fill="#0f172a">sha256: 25e7485cdcee8dee…</text>
+<text x="60" y="450" font-size="15" fill="#475569">Sin estos cinco campos, otra persona no puede</text>
+<text x="60" y="474" font-size="15" fill="#475569">repetir el análisis ni saber si trabaja con lo mismo.</text>
+<rect x="620" y="80" width="340" height="200" rx="12" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="790" y="115" font-size="18" text-anchor="middle" fill="#14532d" font-weight="bold">Copia descargada</text>
+<text x="790" y="150" font-size="16" text-anchor="middle" fill="#0f172a">resumen 25e7485cdcee8dee</text>
+<text x="790" y="185" font-size="15" text-anchor="middle" fill="#0f172a">Misma copia, mismo resumen:</text>
+<text x="790" y="210" font-size="15" text-anchor="middle" fill="#0f172a">el análisis se puede repetir.</text>
+<text x="790" y="250" font-size="15" text-anchor="middle" fill="#14532d" font-weight="bold">Coincide</text>
+<rect x="620" y="310" width="340" height="200" rx="12" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+<text x="790" y="345" font-size="18" text-anchor="middle" fill="#7f1d1d" font-weight="bold">Copia con 5 filas alteradas</text>
+<text x="790" y="380" font-size="16" text-anchor="middle" fill="#0f172a">resumen f9526421acf1c4f5</text>
+<text x="790" y="415" font-size="15" text-anchor="middle" fill="#0f172a">Un solo carácter distinto basta</text>
+<text x="790" y="440" font-size="15" text-anchor="middle" fill="#0f172a">para cambiar el resumen entero.</text>
+<text x="790" y="480" font-size="15" text-anchor="middle" fill="#7f1d1d" font-weight="bold">No coincide</text>
+</svg>

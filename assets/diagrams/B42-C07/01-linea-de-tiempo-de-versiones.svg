@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Línea de tiempo de tres versiones de una norma ficticia</title>
+<desc>Tres barras sucesivas: la versión original de 2001 a 2008, la modificación 1 de 2008 a 2015 y la modificación 2 desde febrero de 2016. Entre las dos últimas hay una franja rayada, un hueco de 31 días en enero de 2016.</desc>
+<rect width="1000" height="560" fill="#f6f6f0"/>
+<text x="500" y="38" font-size="24" font-weight="bold" text-anchor="middle" fill="#2b2b2b">Tres versiones y un hueco de 31 días</text>
+<text x="500" y="64" font-size="15" text-anchor="middle" fill="#555">Norma ficticia; cada barra es el intervalo de vigencia de una versión</text>
+
+<line x1="40" y1="250" x2="960" y2="250" stroke="#333" stroke-width="2"/>
+<rect x="60" y="190" width="300" height="60" fill="#2e86c1"/>
+<text x="210" y="228" font-size="18" font-weight="bold" text-anchor="middle" fill="#fff">original</text>
+<rect x="360" y="190" width="300" height="60" fill="#e67e22"/>
+<text x="510" y="228" font-size="18" font-weight="bold" text-anchor="middle" fill="#fff">modif. 1</text>
+<rect x="660" y="190" width="40" height="60" fill="#f8d7da" stroke="#c0392b" stroke-width="2" stroke-dasharray="5 3"/>
+<rect x="700" y="190" width="240" height="60" fill="#3a8a3a"/>
+<text x="820" y="228" font-size="18" font-weight="bold" text-anchor="middle" fill="#fff">modif. 2 →</text>
+
+<line x1="60" y1="250" x2="60" y2="275" stroke="#333" stroke-width="2"/>
+<text x="60" y="298" font-size="15" text-anchor="middle" fill="#333">1 mar 2001</text>
+<line x1="360" y1="250" x2="360" y2="275" stroke="#333" stroke-width="2"/>
+<text x="360" y="298" font-size="15" text-anchor="middle" fill="#333">1 jul 2008</text>
+<line x1="660" y1="250" x2="660" y2="275" stroke="#333" stroke-width="2"/>
+<text x="650" y="322" font-size="15" text-anchor="middle" fill="#333">31 dic 2015</text>
+<line x1="700" y1="250" x2="700" y2="275" stroke="#333" stroke-width="2"/>
+<text x="720" y="298" font-size="15" text-anchor="middle" fill="#333">1 feb 2016</text>
+
+<text x="210" y="165" font-size="15" text-anchor="middle" fill="#333">1 mar 2001 – 30 jun 2008</text>
+<text x="510" y="165" font-size="15" text-anchor="middle" fill="#333">1 jul 2008 – 31 dic 2015</text>
+<path d="M680,185 L680,130" stroke="#c0392b" stroke-width="2.5" fill="none"/>
+<text x="680" y="118" font-size="16" font-weight="bold" text-anchor="middle" fill="#7a1f1f">hueco: 1 al 31 de enero de 2016</text>
+<text x="820" y="165" font-size="15" text-anchor="middle" fill="#333">sigue vigente</text>
+
+<rect x="60" y="355" width="880" height="170" rx="12" fill="#fff" stroke="#34495e" stroke-width="2"/>
+<text x="500" y="388" font-size="17" font-weight="bold" text-anchor="middle" fill="#1f2a44">Auditoría de pares consecutivos</text>
+<text x="500" y="420" font-size="16" text-anchor="middle" fill="#333">original → modif. 1: continuo (30 jun + 1 día = 1 jul)</text>
+<text x="500" y="448" font-size="16" text-anchor="middle" fill="#333">modif. 1 → modif. 2: hueco de 31 días</text>
+<text x="500" y="480" font-size="15" text-anchor="middle" fill="#555">El barrido de todos los días entre 2001 y 2024 confirma 31 días sin versión y 0 con dos</text>
+<text x="500" y="506" font-size="15" text-anchor="middle" fill="#555">Causa del hueco: por verificar con las normas que dictaron la modif. 2</text>
+</svg>

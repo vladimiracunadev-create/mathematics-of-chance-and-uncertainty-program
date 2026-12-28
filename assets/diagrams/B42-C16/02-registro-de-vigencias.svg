@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Registro de formatos con fechas de vigencia: correcto y con defectos</title>
+<desc>Dos líneas de tiempo. La de arriba muestra un registro correcto de tres formatos ficticios, K1 de 2030 a mediados de 2032, K2 de mediados de 2032 a fin de 2035 y K3 desde 2036 sin fecha de fin, sin huecos ni solapes. La de abajo muestra el mismo registro con un hueco de 14 días entre K1 y K2 y un solape entre K2 y K3.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Cada día debe pertenecer a un solo formato</text>
+<text x="40" y="82" font-size="17" fill="#14532d" font-weight="bold">Registro correcto</text>
+<rect x="40" y="96" width="270" height="70" rx="8" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<rect x="310" y="96" width="400" height="70" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<rect x="710" y="96" width="250" height="70" rx="8" fill="#ffedd5" stroke="#b45309" stroke-width="2"/>
+<text x="175" y="126" font-size="17" text-anchor="middle" fill="#0c4a6e" font-weight="bold">K1</text>
+<text x="175" y="150" font-size="15" text-anchor="middle" fill="#0f172a">2030-01-01 a 2032-06-30</text>
+<text x="510" y="126" font-size="17" text-anchor="middle" fill="#14532d" font-weight="bold">K2</text>
+<text x="510" y="150" font-size="15" text-anchor="middle" fill="#0f172a">2032-07-01 a 2035-12-31</text>
+<text x="835" y="126" font-size="17" text-anchor="middle" fill="#7c2d12" font-weight="bold">K3</text>
+<text x="835" y="150" font-size="15" text-anchor="middle" fill="#0f172a">2036-01-01 en adelante</text>
+<text x="40" y="196" font-size="15" fill="#14532d">Revisión: sin huecos, sin solapes y solo la última época queda abierta.</text>
+<line x1="40" y1="222" x2="960" y2="222" stroke="#94a3b8" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="40" y="262" font-size="17" fill="#7f1d1d" font-weight="bold">Registro con defectos</text>
+<rect x="40" y="276" width="270" height="70" rx="8" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<rect x="340" y="276" width="330" height="70" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<rect x="620" y="356" width="340" height="70" rx="8" fill="#ffedd5" stroke="#b45309" stroke-width="2"/>
+<text x="175" y="306" font-size="17" text-anchor="middle" fill="#0c4a6e" font-weight="bold">K1</text>
+<text x="175" y="330" font-size="15" text-anchor="middle" fill="#0f172a">2030-01-01 a 2032-06-30</text>
+<text x="505" y="306" font-size="17" text-anchor="middle" fill="#14532d" font-weight="bold">K2</text>
+<text x="505" y="330" font-size="15" text-anchor="middle" fill="#0f172a">2032-07-15 a 2035-12-31</text>
+<text x="790" y="386" font-size="17" text-anchor="middle" fill="#7c2d12" font-weight="bold">K3</text>
+<text x="790" y="410" font-size="15" text-anchor="middle" fill="#0f172a">2035-12-01 en adelante</text>
+<rect x="310" y="276" width="30" height="70" fill="#fecaca" stroke="#b91c1c" stroke-width="2"/>
+<text x="325" y="372" font-size="15" text-anchor="middle" fill="#7f1d1d" font-weight="bold">hueco</text>
+<text x="325" y="392" font-size="15" text-anchor="middle" fill="#7f1d1d">14 días</text>
+<rect x="620" y="276" width="50" height="70" fill="#fecaca" stroke="#b91c1c" stroke-width="2"/>
+<text x="645" y="268" font-size="15" text-anchor="middle" fill="#7f1d1d" font-weight="bold">solape</text>
+<rect x="40" y="450" width="920" height="90" rx="12" fill="#fef9c3" stroke="#a16207" stroke-width="2"/>
+<text x="500" y="480" font-size="16" text-anchor="middle" fill="#713f12" font-weight="bold">Un sorteo en un hueco no tiene formato; uno en un solape tiene dos</text>
+<text x="500" y="508" font-size="15" text-anchor="middle" fill="#0f172a">El validador del laboratorio informa «hueco de 14 días entre K1 y K2»</text>
+<text x="500" y="530" font-size="15" text-anchor="middle" fill="#0f172a">y «solape entre K2 y K3». Las fechas del dibujo son ficticias.</text>
+</svg>
