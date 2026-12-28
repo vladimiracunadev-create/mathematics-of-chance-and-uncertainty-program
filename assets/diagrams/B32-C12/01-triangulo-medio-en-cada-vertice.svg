@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>El triángulo: la relajación pone un medio en cada vértice</title>
+<desc>Un triángulo con tres vértices, cada uno con valor un medio en la solución de la relajación. A la derecha, la comparación: conjunto independiente máximo, 1,5 en la relajación y 1 con enteros; cobertura de vértices mínima, 1,5 en la relajación y 2 con enteros.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un triángulo que la relajación no entiende</text>
+<line x1="230" y1="130" x2="100" y2="420" stroke="#334155" stroke-width="5"/>
+<line x1="230" y1="130" x2="360" y2="420" stroke="#334155" stroke-width="5"/>
+<line x1="100" y1="420" x2="360" y2="420" stroke="#334155" stroke-width="5"/>
+<circle cx="230" cy="130" r="42" fill="#fde68a" stroke="#d97706" stroke-width="4"/>
+<text x="230" y="138" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">1/2</text>
+<circle cx="100" cy="420" r="42" fill="#fde68a" stroke="#d97706" stroke-width="4"/>
+<text x="100" y="428" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">1/2</text>
+<circle cx="360" cy="420" r="42" fill="#fde68a" stroke="#d97706" stroke-width="4"/>
+<text x="360" y="428" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">1/2</text>
+<text x="230" y="500" font-size="17" text-anchor="middle" fill="#475569">cada arista pide: suma de sus extremos &lt;= 1</text>
+<rect x="500" y="90" width="460" height="190" rx="12" fill="#e0f2fe" stroke="#0284c7" stroke-width="3"/>
+<text x="730" y="128" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Conjunto independiente máximo</text>
+<text x="730" y="170" font-size="18" text-anchor="middle" fill="#0f172a">relajación: 1/2 + 1/2 + 1/2 = 1,5</text>
+<text x="730" y="203" font-size="18" text-anchor="middle" fill="#0f172a">con enteros: solo un vértice, valor 1</text>
+<text x="730" y="248" font-size="18" text-anchor="middle" fill="#b91c1c" font-weight="bold">brecha: 1,5 frente a 1</text>
+<rect x="500" y="310" width="460" height="190" rx="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="3"/>
+<text x="730" y="348" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Cobertura de vértices mínima</text>
+<text x="730" y="390" font-size="18" text-anchor="middle" fill="#0f172a">relajación: 1/2 + 1/2 + 1/2 = 1,5</text>
+<text x="730" y="423" font-size="18" text-anchor="middle" fill="#0f172a">con enteros: dos vértices, valor 2</text>
+<text x="730" y="468" font-size="18" text-anchor="middle" fill="#b91c1c" font-weight="bold">brecha: 1,5 frente a 2</text>
+</svg>

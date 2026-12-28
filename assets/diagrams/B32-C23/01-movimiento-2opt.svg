@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Un movimiento 2-opt quita un cruce</title>
+<desc>Dos paneles con cuatro ciudades a, b, c y d en las esquinas de un rectángulo. A la izquierda, las aristas de a a b y de c a d se cruzan en diagonal. A la derecha, tras invertir el tramo entre ellas, las aristas son de a a c y de b a d, paralelas y más cortas, sin cruce.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un movimiento 2-opt cambia dos aristas por otras dos</text>
+<text x="500" y="66" font-size="16" text-anchor="middle" fill="#475569">Se invierte el tramo del recorrido que queda entre las dos aristas</text>
+<rect x="40" y="90" width="430" height="360" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<rect x="530" y="90" width="430" height="360" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="255" y="122" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Antes: dos aristas que se cruzan</text>
+<text x="745" y="122" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Después: sin cruce</text>
+<line x1="140" y1="190" x2="370" y2="370" stroke="#dc2626" stroke-width="4"/>
+<line x1="370" y1="190" x2="140" y2="370" stroke="#dc2626" stroke-width="4"/>
+<path d="M 140 190 Q 70 280 140 370" fill="none" stroke="#64748b" stroke-width="3" stroke-dasharray="8 6"/>
+<path d="M 370 190 Q 440 280 370 370" fill="none" stroke="#64748b" stroke-width="3" stroke-dasharray="8 6"/>
+<g fill="#bbf7d0" stroke="#334155" stroke-width="2"><circle cx="140" cy="190" r="16"/><circle cx="370" cy="370" r="16"/><circle cx="370" cy="190" r="16"/><circle cx="140" cy="370" r="16"/></g>
+<g font-size="18" text-anchor="middle" fill="#0f172a"><text x="140" y="196">a</text><text x="370" y="376">b</text><text x="370" y="196">c</text><text x="140" y="376">d</text></g>
+<line x1="630" y1="190" x2="860" y2="190" stroke="#16a34a" stroke-width="4"/>
+<line x1="860" y1="370" x2="630" y2="370" stroke="#16a34a" stroke-width="4"/>
+<path d="M 630 190 Q 560 280 630 370" fill="none" stroke="#64748b" stroke-width="3" stroke-dasharray="8 6"/>
+<path d="M 860 190 Q 930 280 860 370" fill="none" stroke="#64748b" stroke-width="3" stroke-dasharray="8 6"/>
+<g fill="#bbf7d0" stroke="#334155" stroke-width="2"><circle cx="630" cy="190" r="16"/><circle cx="860" cy="370" r="16"/><circle cx="860" cy="190" r="16"/><circle cx="630" cy="370" r="16"/></g>
+<g font-size="18" text-anchor="middle" fill="#0f172a"><text x="630" y="196">a</text><text x="860" y="376">b</text><text x="860" y="196">c</text><text x="630" y="376">d</text></g>
+<text x="255" y="428" font-size="16" text-anchor="middle" fill="#475569">Aristas a-b y c-d: longitud total mayor</text>
+<text x="745" y="428" font-size="16" text-anchor="middle" fill="#475569">Aristas a-c y b-d: longitud total menor</text>
+<text x="500" y="486" font-size="18" text-anchor="middle" fill="#0f172a">Las líneas punteadas son el resto del recorrido, que no cambia de sentido en las ciudades de los extremos</text>
+<text x="500" y="518" font-size="16" text-anchor="middle" fill="#475569">Con n ciudades hay n(n-3)/2 pares de aristas no adyacentes: ese es el tamaño del vecindario</text>
+</svg>

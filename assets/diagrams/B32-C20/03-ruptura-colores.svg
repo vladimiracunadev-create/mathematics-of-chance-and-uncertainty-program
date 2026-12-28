@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Efecto de romper la simetría de colores en la búsqueda</title>
+<desc>Barras con los nodos de una búsqueda exhaustiva de colorear con tres colores. En el mapa de siete regiones: 39 nodos sin ruptura y 7 con ruptura. En 100 grafos aleatorios de 12 nodos y 22 aristas: 880,0 de media y 3648 en el peor caso sin ruptura, frente a 147,7 y 609 con ruptura.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Romper la simetría de colores recorta el árbol de búsqueda</text>
+<text x="500" y="62" font-size="16" text-anchor="middle" fill="#475569">Búsqueda exhaustiva, tres colores. Escala: 0,12 píxeles por nodo</text>
+<line x1="330" y1="90" x2="330" y2="440" stroke="#334155" stroke-width="2"/>
+<text x="315" y="145" font-size="18" text-anchor="end" fill="#0f172a">mapa de 7 regiones</text>
+<rect x="330" y="105" width="5" height="38" fill="#f87171" stroke="#334155"/>
+<text x="345" y="131" font-size="16" fill="#0f172a">sin ruptura 39</text>
+<rect x="330" y="151" width="4" height="38" fill="#34d399" stroke="#334155"/>
+<text x="344" y="177" font-size="16" fill="#0f172a">con ruptura 7</text>
+<text x="315" y="260" font-size="18" text-anchor="end" fill="#0f172a">media de 100 grafos</text>
+<rect x="330" y="220" width="106" height="38" fill="#f87171" stroke="#334155"/>
+<text x="446" y="246" font-size="16" fill="#0f172a">sin ruptura 880,0</text>
+<rect x="330" y="266" width="18" height="38" fill="#34d399" stroke="#334155"/>
+<text x="358" y="292" font-size="16" fill="#0f172a">con ruptura 147,7</text>
+<text x="315" y="375" font-size="18" text-anchor="end" fill="#0f172a">peor de 100 grafos</text>
+<rect x="330" y="335" width="438" height="38" fill="#f87171" stroke="#334155"/>
+<text x="778" y="361" font-size="16" fill="#0f172a">sin ruptura 3648</text>
+<rect x="330" y="381" width="73" height="38" fill="#34d399" stroke="#334155"/>
+<text x="413" y="407" font-size="16" fill="#0f172a">con ruptura 609</text>
+<rect x="60" y="460" width="880" height="75" rx="8" fill="#ffffff" stroke="#334155"/>
+<text x="500" y="492" font-size="18" text-anchor="middle" fill="#0f172a">Regla: la variable i solo estrena un color si es el siguiente a los ya usados.</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#475569">Las dos búsquedas dan la misma respuesta en los 100 grafos; la segunda explora menos.</text>
+</svg>

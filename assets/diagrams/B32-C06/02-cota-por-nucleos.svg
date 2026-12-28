@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cota inferior por núcleos que coincide con el coste óptimo</title>
+<desc>Una barra horizontal dividida en cuatro tramos de pesos 1, 2, 1 y 1, que suman 5, uno por cada núcleo insatisfacible hallado. Una línea marca el coste del mejor plan conocido, también 5. Debajo, la lista de los cuatro núcleos con las cláusulas blandas que los forman.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="34" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cuatro núcleos suman una cota de 5</text>
+<text x="500" y="62" font-size="16" text-anchor="middle" fill="#475569">Cada núcleo obliga a violar al menos una de sus cláusulas; se resta el peso mínimo y se repite</text>
+<rect x="100" y="100" width="100" height="60" fill="#0369a1" stroke="#0f172a" stroke-width="2"/>
+<rect x="200" y="100" width="200" height="60" fill="#16a34a" stroke="#0f172a" stroke-width="2"/>
+<rect x="400" y="100" width="100" height="60" fill="#f59e0b" stroke="#0f172a" stroke-width="2"/>
+<rect x="500" y="100" width="100" height="60" fill="#9d174d" stroke="#0f172a" stroke-width="2"/>
+<g font-size="16" text-anchor="middle" fill="#ffffff" font-weight="bold">
+<text x="150" y="137">1</text><text x="300" y="137">2</text><text x="450" y="137" fill="#0f172a">1</text><text x="550" y="137">1</text>
+</g>
+<line x1="600" y1="85" x2="600" y2="175" stroke="#dc2626" stroke-width="4" stroke-dasharray="8 5"/>
+<text x="610" y="82" font-size="16" fill="#dc2626" font-weight="bold">Cota 5 = coste del mejor plan</text>
+<g font-size="14" text-anchor="middle" fill="#334155">
+<text x="100" y="190">0</text><text x="200" y="190">1</text><text x="300" y="190">2</text><text x="400" y="190">3</text><text x="500" y="190">4</text><text x="600" y="190">5</text>
+</g>
+<g font-size="16" fill="#0f172a">
+<rect x="60" y="225" width="22" height="22" fill="#0369a1"/><text x="95" y="242" font-weight="bold">Núcleo 1, peso 1:</text><text x="270" y="242">no x3, no x4, no x5</text>
+<text x="95" y="264" font-size="14" fill="#475569">Si nadie de 3, 4 y 5 trabaja, solo 1 y 2 podrían, y no pueden coincidir.</text>
+<rect x="60" y="285" width="22" height="22" fill="#16a34a"/><text x="95" y="302" font-weight="bold">Núcleo 2, peso 2:</text><text x="270" y="302">no x3, no x5, x3 o x5</text>
+<text x="95" y="324" font-size="14" fill="#475569">Las tres preferencias se contradicen entre sí, incluso sin reglas duras.</text>
+<rect x="60" y="345" width="22" height="22" fill="#f59e0b"/><text x="95" y="362" font-weight="bold">Núcleo 3, peso 1:</text><text x="270" y="362">no x1, no x2, no x3, no x5</text>
+<text x="95" y="384" font-size="14" fill="#475569">Solo la persona 4 podría trabajar, y hacen falta al menos 2.</text>
+<rect x="60" y="405" width="22" height="22" fill="#9d174d"/><text x="95" y="422" font-weight="bold">Núcleo 4, peso 1:</text><text x="270" y="422">no x1, no x2, no x5, no x4 o x2</text>
+<text x="95" y="444" font-size="14" fill="#475569">Si 1, 2 y 5 no trabajan, deben trabajar 3 y 4, y 4 exige que trabaje 2.</text>
+</g>
+<text x="500" y="480" font-size="16" text-anchor="middle" fill="#0f172a">Como cuesta al menos 5 y existe un plan de coste 5, ese plan es óptimo.</text>
+<text x="500" y="508" font-size="16" text-anchor="middle" fill="#475569">Es el mismo patrón de «cota y solución coinciden» de las clases anteriores.</text>
+</svg>

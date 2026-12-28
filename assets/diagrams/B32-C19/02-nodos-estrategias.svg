@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Nodos visitados por tres estrategias de búsqueda</title>
+<desc>Barras con los nodos medios y los nodos del peor caso en 100 grafos aleatorios de 12 nodos y 25 aristas con tres colores: retroceso simple 367,9 de media y 2001 en el peor caso; comprobación hacia delante 146,0 y 813; comprobación hacia delante con la variable de menor dominio primero 37,7 y 285.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Propagar y elegir bien la variable reduce la búsqueda</text>
+<text x="500" y="64" font-size="16" text-anchor="middle" fill="#475569">100 grafos de 12 nodos y 25 aristas, 3 colores. Escala: 0,25 píxeles por nodo</text>
+<line x1="330" y1="95" x2="330" y2="430" stroke="#334155" stroke-width="2"/>
+<text x="315" y="140" font-size="18" text-anchor="end" fill="#0f172a">retroceso simple</text>
+<text x="315" y="188" font-size="16" text-anchor="end" fill="#475569">peor caso</text>
+<rect x="330" y="110" width="92" height="38" fill="#38bdf8" stroke="#334155"/>
+<text x="432" y="136" font-size="16" fill="#0f172a">media 367,9</text>
+<rect x="330" y="158" width="500" height="30" fill="#f59e0b" stroke="#334155"/>
+<text x="840" y="180" font-size="16" fill="#0f172a">2001</text>
+<text x="315" y="245" font-size="18" text-anchor="end" fill="#0f172a">comprobación hacia delante</text>
+<text x="315" y="293" font-size="16" text-anchor="end" fill="#475569">peor caso</text>
+<rect x="330" y="215" width="36" height="38" fill="#38bdf8" stroke="#334155"/>
+<text x="376" y="241" font-size="16" fill="#0f172a">media 146,0</text>
+<rect x="330" y="263" width="203" height="30" fill="#f59e0b" stroke="#334155"/>
+<text x="543" y="285" font-size="16" fill="#0f172a">813</text>
+<text x="315" y="350" font-size="18" text-anchor="end" fill="#0f172a">hacia delante y MRV</text>
+<text x="315" y="398" font-size="16" text-anchor="end" fill="#475569">peor caso</text>
+<rect x="330" y="320" width="9" height="38" fill="#38bdf8" stroke="#334155"/>
+<text x="349" y="346" font-size="16" fill="#0f172a">media 37,7</text>
+<rect x="330" y="368" width="71" height="30" fill="#f59e0b" stroke="#334155"/>
+<text x="411" y="390" font-size="16" fill="#0f172a">285</text>
+<rect x="60" y="440" width="880" height="85" rx="8" fill="#ffffff" stroke="#334155"/>
+<text x="500" y="474" font-size="18" text-anchor="middle" fill="#0f172a">Un nodo es cada valor asignado a una variable durante la búsqueda.</text>
+<text x="500" y="504" font-size="16" text-anchor="middle" fill="#475569">Las tres estrategias llegan a las mismas respuestas; solo cambia el trabajo.</text>
+</svg>

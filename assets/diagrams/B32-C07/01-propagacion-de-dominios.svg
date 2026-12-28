@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Propagación de restricciones sobre los dominios de tres variables</title>
+<desc>Tres filas, una por variable A, B y C, con seis celdas cada una para los valores 1 a 6. Las celdas verdes son los valores que sobreviven a la propagación: A en 1, 2 y 3; B en 2, 3 y 4; C en 3, 4 y 5. Las celdas rojas con una cruz se descartan. Debajo se indican las restricciones y las cuatro soluciones reales, en las que A vale 3 y C vale 3 no aparecen.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="34" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La propagación recorta dominios antes de buscar</text>
+<g font-size="16" text-anchor="middle" fill="#475569"><text x="285" y="86">1</text><text x="385" y="86">2</text><text x="485" y="86">3</text><text x="585" y="86">4</text><text x="685" y="86">5</text><text x="785" y="86">6</text></g>
+<g font-size="20" text-anchor="end" fill="#0f172a" font-weight="bold"><text x="225" y="147">A</text><text x="225" y="237">B</text><text x="225" y="327">C</text></g>
+<g stroke="#334155" stroke-width="2">
+<rect x="240" y="100" width="90" height="70" fill="#bbf7d0"/><rect x="340" y="100" width="90" height="70" fill="#bbf7d0"/><rect x="440" y="100" width="90" height="70" fill="#bbf7d0"/>
+<rect x="540" y="100" width="90" height="70" fill="#fecaca"/><rect x="640" y="100" width="90" height="70" fill="#fecaca"/><rect x="740" y="100" width="90" height="70" fill="#fecaca"/>
+<rect x="240" y="190" width="90" height="70" fill="#fecaca"/><rect x="340" y="190" width="90" height="70" fill="#bbf7d0"/><rect x="440" y="190" width="90" height="70" fill="#bbf7d0"/>
+<rect x="540" y="190" width="90" height="70" fill="#bbf7d0"/><rect x="640" y="190" width="90" height="70" fill="#fecaca"/><rect x="740" y="190" width="90" height="70" fill="#fecaca"/>
+<rect x="240" y="280" width="90" height="70" fill="#fecaca"/><rect x="340" y="280" width="90" height="70" fill="#fecaca"/><rect x="440" y="280" width="90" height="70" fill="#bbf7d0"/>
+<rect x="540" y="280" width="90" height="70" fill="#bbf7d0"/><rect x="640" y="280" width="90" height="70" fill="#bbf7d0"/><rect x="740" y="280" width="90" height="70" fill="#fecaca"/>
+</g>
+<g font-size="24" text-anchor="middle" fill="#dc2626" font-weight="bold">
+<text x="585" y="147">×</text><text x="685" y="147">×</text><text x="785" y="147">×</text>
+<text x="285" y="237">×</text><text x="685" y="237">×</text><text x="785" y="237">×</text>
+<text x="285" y="327">×</text><text x="385" y="327">×</text><text x="785" y="327">×</text>
+</g>
+<g font-size="20" text-anchor="middle" fill="#0f172a">
+<text x="285" y="145">1</text><text x="385" y="145">2</text><text x="485" y="145">3</text>
+<text x="385" y="235">2</text><text x="485" y="235">3</text><text x="585" y="235">4</text>
+<text x="485" y="325">3</text><text x="585" y="325">4</text><text x="685" y="325">5</text>
+</g>
+<rect x="60" y="375" width="400" height="120" rx="10" fill="#fef3c7" stroke="#92400e" stroke-width="2"/>
+<text x="260" y="402" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Restricciones</text>
+<text x="260" y="430" font-size="16" text-anchor="middle" fill="#0f172a">A menor que B, B menor que C</text>
+<text x="260" y="456" font-size="16" text-anchor="middle" fill="#0f172a">A más C vale 6</text>
+<text x="260" y="482" font-size="16" text-anchor="middle" fill="#0f172a">A distinto de B</text>
+<rect x="500" y="375" width="440" height="120" rx="10" fill="#bae6fd" stroke="#0369a1" stroke-width="2"/>
+<text x="720" y="402" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Soluciones reales (A, B, C)</text>
+<text x="720" y="430" font-size="16" text-anchor="middle" fill="#0f172a">(1, 2, 5)  (1, 3, 5)  (1, 4, 5)  (2, 3, 4)</text>
+<text x="720" y="458" font-size="16" text-anchor="middle" fill="#0f172a">A = 3 y C = 3 sobreviven pero no</text>
+<text x="720" y="482" font-size="16" text-anchor="middle" fill="#0f172a">pertenecen a ninguna solución</text>
+<text x="500" y="525" font-size="16" text-anchor="middle" fill="#475569">La propagación es barata pero incompleta: reduce el espacio, y la búsqueda hace el resto.</text>
+</svg>

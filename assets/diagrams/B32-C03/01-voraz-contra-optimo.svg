@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Mochila de capacidad 26: la solución voraz deja 4 unidades vacías</title>
+<desc>Dos barras horizontales de capacidad 26. La barra superior, el óptimo, contiene los objetos d de peso 11, g de peso 4 y h de peso 11, con valor 52. La barra inferior, el voraz por razón, contiene g de peso 4, e de peso 7 y h de peso 11, con valor 45 y un hueco de 4 unidades sin usar. Una tercera línea indica la cota continua 52,64.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Capacidad 26: óptimo contra voraz por razón</text>
+<text x="500" y="66" font-size="16" text-anchor="middle" fill="#475569">Cada unidad de peso mide 30 píxeles; el contorno negro es la mochila entera</text>
+<text x="110" y="120" font-size="20" fill="#0f172a" font-weight="bold">Óptimo: valor 52</text>
+<rect x="110" y="135" width="780" height="80" fill="#ffffff" stroke="#0f172a" stroke-width="3"/>
+<rect x="110" y="135" width="330" height="80" fill="#bbf7d0" stroke="#14532d" stroke-width="2"/>
+<rect x="440" y="135" width="120" height="80" fill="#fde68a" stroke="#92400e" stroke-width="2"/>
+<rect x="560" y="135" width="330" height="80" fill="#bae6fd" stroke="#0369a1" stroke-width="2"/>
+<text x="275" y="170" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">d: peso 11</text>
+<text x="275" y="196" font-size="16" text-anchor="middle" fill="#0f172a">valor 21</text>
+<text x="500" y="170" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">g: 4</text>
+<text x="500" y="196" font-size="16" text-anchor="middle" fill="#0f172a">valor 9</text>
+<text x="725" y="170" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">h: peso 11</text>
+<text x="725" y="196" font-size="16" text-anchor="middle" fill="#0f172a">valor 22</text>
+<text x="110" y="290" font-size="20" fill="#0f172a" font-weight="bold">Voraz por razón valor/peso: valor 45</text>
+<rect x="110" y="305" width="780" height="80" fill="#ffffff" stroke="#0f172a" stroke-width="3"/>
+<rect x="110" y="305" width="120" height="80" fill="#fde68a" stroke="#92400e" stroke-width="2"/>
+<rect x="230" y="305" width="210" height="80" fill="#fbcfe8" stroke="#9d174d" stroke-width="2"/>
+<rect x="440" y="305" width="330" height="80" fill="#bae6fd" stroke="#0369a1" stroke-width="2"/>
+<rect x="770" y="305" width="120" height="80" fill="#fecaca" stroke="#dc2626" stroke-width="2" stroke-dasharray="8 5"/>
+<text x="170" y="340" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">g: 4</text>
+<text x="170" y="366" font-size="16" text-anchor="middle" fill="#0f172a">valor 9</text>
+<text x="335" y="340" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">e: peso 7</text>
+<text x="335" y="366" font-size="16" text-anchor="middle" fill="#0f172a">valor 14</text>
+<text x="605" y="340" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">h: peso 11</text>
+<text x="605" y="366" font-size="16" text-anchor="middle" fill="#0f172a">valor 22</text>
+<text x="830" y="340" font-size="18" text-anchor="middle" fill="#dc2626" font-weight="bold">vacío: 4</text>
+<text x="830" y="366" font-size="16" text-anchor="middle" fill="#0f172a">no cabe d</text>
+<text x="500" y="440" font-size="18" text-anchor="middle" fill="#92400e" font-weight="bold">Cota continua (Dantzig): 579/11, unos 52,64</text>
+<text x="500" y="474" font-size="16" text-anchor="middle" fill="#0f172a">El hueco de 4 unidades no admite ningún objeto restante, pues el más ligero pesa 9.</text>
+<text x="500" y="502" font-size="16" text-anchor="middle" fill="#0f172a">Cambiar e por d exige liberar 4 unidades, y el voraz nunca revisa sus elecciones.</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#475569">Brecha del voraz: 52 menos 45, es decir 7 unidades de valor.</text>
+</svg>

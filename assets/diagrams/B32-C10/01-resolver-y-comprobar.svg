@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Quien resuelve y quien comprueba</title>
+<desc>Esquema con dos cajas unidas por un sobre llamado certificado. A la izquierda, quien resuelve hace un trabajo largo: para 20 objetos podría mirar hasta 1.048.576 subconjuntos. A la derecha, quien comprueba hace un trabajo corto: 20 pasos. El verificador responde acepta o rechaza.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un certificado cambia buscar por comprobar</text>
+<rect x="40" y="110" width="300" height="230" rx="12" fill="#fef3c7" stroke="#d97706" stroke-width="3"/>
+<text x="190" y="150" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Quien resuelve</text>
+<text x="190" y="190" font-size="17" text-anchor="middle" fill="#0f172a">Busca con heurísticas,</text>
+<text x="190" y="215" font-size="17" text-anchor="middle" fill="#0f172a">cotas y ramificación</text>
+<text x="190" y="260" font-size="17" text-anchor="middle" fill="#0f172a">n = 20 objetos:</text>
+<text x="190" y="285" font-size="17" text-anchor="middle" fill="#b91c1c" font-weight="bold">hasta 1.048.576 casos</text>
+<text x="190" y="320" font-size="16" text-anchor="middle" fill="#475569">trabajo largo</text>
+<rect x="400" y="190" width="200" height="90" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="3"/>
+<text x="500" y="228" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Certificado</text>
+<text x="500" y="255" font-size="16" text-anchor="middle" fill="#0f172a">prueba corta</text>
+<line x1="340" y1="235" x2="400" y2="235" stroke="#334155" stroke-width="3"/>
+<polygon points="400,235 388,228 388,242" fill="#334155"/>
+<line x1="600" y1="235" x2="660" y2="235" stroke="#334155" stroke-width="3"/>
+<polygon points="660,235 648,228 648,242" fill="#334155"/>
+<rect x="660" y="110" width="300" height="230" rx="12" fill="#dcfce7" stroke="#16a34a" stroke-width="3"/>
+<text x="810" y="150" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Quien comprueba</text>
+<text x="810" y="190" font-size="17" text-anchor="middle" fill="#0f172a">Aplica una regla fija</text>
+<text x="810" y="215" font-size="17" text-anchor="middle" fill="#0f172a">sin repetir la búsqueda</text>
+<text x="810" y="260" font-size="17" text-anchor="middle" fill="#0f172a">n = 20 objetos:</text>
+<text x="810" y="285" font-size="17" text-anchor="middle" fill="#047857" font-weight="bold">20 pasos</text>
+<text x="810" y="320" font-size="16" text-anchor="middle" fill="#475569">trabajo corto</text>
+<rect x="660" y="380" width="140" height="50" rx="8" fill="#bbf7d0" stroke="#16a34a" stroke-width="2"/>
+<text x="730" y="412" font-size="18" text-anchor="middle" fill="#0f172a">acepta</text>
+<rect x="820" y="380" width="140" height="50" rx="8" fill="#fecaca" stroke="#dc2626" stroke-width="2"/>
+<text x="890" y="412" font-size="18" text-anchor="middle" fill="#0f172a">rechaza</text>
+<line x1="780" y1="340" x2="730" y2="380" stroke="#334155" stroke-width="2"/>
+<line x1="840" y1="340" x2="890" y2="380" stroke="#334155" stroke-width="2"/>
+<text x="500" y="480" font-size="18" text-anchor="middle" fill="#0f172a">No hace falta confiar en quien resolvió: basta confiar en la regla de comprobación.</text>
+<text x="500" y="515" font-size="16" text-anchor="middle" fill="#475569">Los certificados de «sí» suelen ser cortos; los de «no» pueden ser mucho más largos.</text>
+</svg>

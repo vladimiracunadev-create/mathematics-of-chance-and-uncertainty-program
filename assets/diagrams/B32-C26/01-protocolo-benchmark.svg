@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Protocolo de un benchmark reproducible en seis pasos</title>
+<desc>Seis cajas conectadas por flechas, en dos filas de tres: familia de instancias declarada con semillas, presupuesto medido en operaciones, ejecución con una semilla por instancia y método, registro con huellas de datos y resultados, informe con mediana, percentil 90, peor caso y comparación apareada, y conclusión acotada a la familia medida.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un benchmark es un protocolo que otra persona puede repetir</text>
+<text x="500" y="66" font-size="16" text-anchor="middle" fill="#475569">Seis pasos, cada uno con un registro que se puede comprobar</text>
+<g stroke="#334155" stroke-width="2">
+<rect x="40" y="110" width="270" height="170" rx="10" fill="#ffffff"/>
+<rect x="365" y="110" width="270" height="170" rx="10" fill="#ffffff"/>
+<rect x="690" y="110" width="270" height="170" rx="10" fill="#ffffff"/>
+<rect x="40" y="340" width="270" height="170" rx="10" fill="#ffffff"/>
+<rect x="365" y="340" width="270" height="170" rx="10" fill="#ffffff"/>
+<rect x="690" y="340" width="270" height="170" rx="10" fill="#fef3c7"/>
+</g>
+<g stroke="#334155" stroke-width="3" fill="none"><line x1="310" y1="195" x2="365" y2="195"/><line x1="635" y1="195" x2="690" y2="195"/><line x1="310" y1="425" x2="365" y2="425"/><line x1="635" y1="425" x2="690" y2="425"/><path d="M 825 280 L 825 310 L 175 310 L 175 340"/></g>
+<g font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">
+<text x="175" y="146">1. Instancias</text><text x="500" y="146">2. Presupuesto</text><text x="825" y="146">3. Ejecución</text>
+<text x="175" y="376">4. Registro</text><text x="500" y="376">5. Informe</text><text x="825" y="376">6. Conclusión</text>
+</g>
+<g font-size="16" text-anchor="middle" fill="#475569">
+<text x="175" y="184">Familia declarada:</text><text x="175" y="208">tamaño, generador y</text><text x="175" y="232">una semilla por instancia</text><text x="175" y="256">(2600 a 2649)</text>
+<text x="500" y="184">Trabajo medido en</text><text x="500" y="208">operaciones, no en</text><text x="500" y="232">segundos: 15.000, 55.150</text><text x="500" y="256">y 540.650 en la clase</text>
+<text x="825" y="184">Una corriente aleatoria</text><text x="825" y="208">por instancia y método,</text><text x="825" y="232">sin compartir estado</text><text x="825" y="256">entre métodos</text>
+<text x="175" y="414">Huella de las instancias</text><text x="175" y="438">y de los resultados:</text><text x="175" y="462">dos ejecuciones desde</text><text x="175" y="486">cero dan la misma</text>
+<text x="500" y="414">Mediana, percentil 90 y</text><text x="500" y="438">peor caso; comparación</text><text x="500" y="462">apareada con intervalo</text><text x="500" y="486">bootstrap</text>
+<text x="825" y="414">Se afirma solo lo medido:</text><text x="825" y="438">esa familia, ese tamaño,</text><text x="825" y="462">ese presupuesto y esa</text><text x="825" y="486">cota de referencia</text>
+</g>
+</svg>

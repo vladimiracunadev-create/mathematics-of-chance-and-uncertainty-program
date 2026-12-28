@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Dos certificados que se encuentran en 120</title>
+<desc>A la izquierda el certificado inferior: la mochila con los objetos 2 y 3, peso 10 y valor 120. A la derecha el certificado superior: el multiplicador 35 sobre 3 da la cota 365 sobre 3, es decir 121,67, que se redondea a 121 y, al ser todos los valores múltiplos de 10, a 120. Abajo: 120 igual a 120, óptimo demostrado.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Solución más multiplicador: la prueba de optimalidad</text>
+<rect x="50" y="90" width="410" height="270" rx="12" fill="#e0f2fe" stroke="#0284c7" stroke-width="3"/>
+<text x="255" y="130" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Certificado inferior</text>
+<text x="255" y="170" font-size="17" text-anchor="middle" fill="#0f172a">Una mochila: objetos 2 y 3</text>
+<text x="255" y="205" font-size="17" text-anchor="middle" fill="#0f172a">peso 4 + 6 = 10, no pasa de 10</text>
+<text x="255" y="240" font-size="17" text-anchor="middle" fill="#0f172a">valor 50 + 70 = 120</text>
+<text x="255" y="290" font-size="18" text-anchor="middle" fill="#0284c7" font-weight="bold">el óptimo vale al menos 120</text>
+<text x="255" y="330" font-size="16" text-anchor="middle" fill="#475569">se comprueba sumando</text>
+<rect x="540" y="90" width="410" height="270" rx="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="3"/>
+<text x="745" y="130" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Certificado superior</text>
+<text x="745" y="170" font-size="17" text-anchor="middle" fill="#0f172a">Un precio: lambda = 35 sobre 3</text>
+<text x="745" y="205" font-size="17" text-anchor="middle" fill="#0f172a">L = 365 sobre 3, es decir 121,67</text>
+<text x="745" y="240" font-size="17" text-anchor="middle" fill="#0f172a">entero: 121; múltiplo de 10: 120</text>
+<text x="745" y="290" font-size="18" text-anchor="middle" fill="#7c3aed" font-weight="bold">el óptimo vale como mucho 120</text>
+<text x="745" y="330" font-size="16" text-anchor="middle" fill="#475569">se comprueba evaluando L</text>
+<line x1="255" y1="360" x2="440" y2="430" stroke="#334155" stroke-width="3"/>
+<line x1="745" y1="360" x2="560" y2="430" stroke="#334155" stroke-width="3"/>
+<rect x="340" y="430" width="320" height="70" rx="12" fill="#bbf7d0" stroke="#16a34a" stroke-width="3"/>
+<text x="500" y="462" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">120 = 120</text>
+<text x="500" y="488" font-size="17" text-anchor="middle" fill="#0f172a">óptimo demostrado</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#475569">Si los dos números no coinciden, no hay prueba: solo un intervalo.</text>
+</svg>

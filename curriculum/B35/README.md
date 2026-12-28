@@ -3,9 +3,9 @@
 
 # 📘 Bloque 35 — Información y problemas inversos
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 780 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 807 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-780-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-807-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -118,28 +118,28 @@ Las clases se numeran de forma consecutiva, de C01 a C26, en el mismo orden en q
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
 | [B35-C01 — Entropía](B35-C01.md) | ✅ desarrollada | B04, B18, B25 |
-| [B35-C02 — Entropía cruzada](B35-C02.md) | 📝 ficha (por desarrollar) | B04, B18, B25 |
-| [B35-C03 — KL](B35-C03.md) | 📝 ficha (por desarrollar) | B04, B18, B25 |
-| [B35-C04 — Información mutua](B35-C04.md) | 📝 ficha (por desarrollar) | B04, B18, B25 |
-| [B35-C05 — Codificación](B35-C05.md) | 📝 ficha (por desarrollar) | B04, B18, B25 |
-| [B35-C06 — Identificabilidad](B35-C06.md) | 📝 ficha (por desarrollar) | B04, B18, B25 |
-| [B35-C07 — Problemas mal condicionados](B35-C07.md) | 📝 ficha (por desarrollar) | B04, B18, B25 |
-| [B35-C08 — Regularización inversa](B35-C08.md) | 📝 ficha (por desarrollar) | B04, B18, B25 |
-| [B35-C09 — Complejidad descriptiva](B35-C09.md) | 📝 ficha (por desarrollar) | B04, B18, B25 |
-| [B35-C10 — Límites predictivos](B35-C10.md) | 📝 ficha (por desarrollar) | B04, B18, B25 |
-| [B35-C11 — Entropía condicional](B35-C11.md) | 📝 ficha (por desarrollar) | B04, B18, B25 |
-| [B35-C12 — Regla de cadena de información](B35-C12.md) | 📝 ficha (por desarrollar) | B04, B18, B25 |
-| [B35-C13 — Desigualdad de procesamiento de datos](B35-C13.md) | 📝 ficha (por desarrollar) | B04, B18, B25 |
+| [B35-C02 — Entropía cruzada](B35-C02.md) | ✅ desarrollada | B04, B18, B25 |
+| [B35-C03 — KL](B35-C03.md) | ✅ desarrollada | B04, B18, B25 |
+| [B35-C04 — Información mutua](B35-C04.md) | ✅ desarrollada | B04, B18, B25 |
+| [B35-C05 — Codificación](B35-C05.md) | ✅ desarrollada | B04, B18, B25 |
+| [B35-C06 — Identificabilidad](B35-C06.md) | ✅ desarrollada | B04, B18, B25 |
+| [B35-C07 — Problemas mal condicionados](B35-C07.md) | ✅ desarrollada | B04, B18, B25 |
+| [B35-C08 — Regularización inversa](B35-C08.md) | ✅ desarrollada | B04, B18, B25 |
+| [B35-C09 — Complejidad descriptiva](B35-C09.md) | ✅ desarrollada | B04, B18, B25 |
+| [B35-C10 — Límites predictivos](B35-C10.md) | ✅ desarrollada | B04, B18, B25 |
+| [B35-C11 — Entropía condicional](B35-C11.md) | ✅ desarrollada | B04, B18, B25 |
+| [B35-C12 — Regla de cadena de información](B35-C12.md) | ✅ desarrollada | B04, B18, B25 |
+| [B35-C13 — Desigualdad de procesamiento de datos](B35-C13.md) | ✅ desarrollada | B04, B18, B25 |
 | [B35-C14 — Entropía diferencial](B35-C14.md) | 📝 ficha (por desarrollar) | B04, B18, B25 |
-| [B35-C15 — Divergencia Jensen-Shannon](B35-C15.md) | 📝 ficha (por desarrollar) | B04, B18, B25 |
-| [B35-C16 — Compresión y redundancia](B35-C16.md) | 📝 ficha (por desarrollar) | B04, B18, B25 |
-| [B35-C17 — Canales ruidosos](B35-C17.md) | 📝 ficha (por desarrollar) | B04, B18, B25 |
-| [B35-C18 — Capacidad de canal](B35-C18.md) | 📝 ficha (por desarrollar) | B04, B18, B25 |
-| [B35-C19 — Información de Fisher y estimación](B35-C19.md) | 📝 ficha (por desarrollar) | B04, B18, B25 |
-| [B35-C20 — Identificabilidad estructural y práctica](B35-C20.md) | 📝 ficha (por desarrollar) | B04, B18, B25 |
-| [B35-C21 — Regularización de Tikhonov](B35-C21.md) | 📝 ficha (por desarrollar) | B04, B18, B25 |
-| [B35-C22 — Problemas inversos bayesianos](B35-C22.md) | 📝 ficha (por desarrollar) | B04, B18, B25 |
-| [B35-C23 — Incertidumbre de observación](B35-C23.md) | 📝 ficha (por desarrollar) | B04, B18, B25 |
+| [B35-C15 — Divergencia Jensen-Shannon](B35-C15.md) | ✅ desarrollada | B04, B18, B25 |
+| [B35-C16 — Compresión y redundancia](B35-C16.md) | ✅ desarrollada | B04, B18, B25 |
+| [B35-C17 — Canales ruidosos](B35-C17.md) | ✅ desarrollada | B04, B18, B25 |
+| [B35-C18 — Capacidad de canal](B35-C18.md) | ✅ desarrollada | B04, B18, B25 |
+| [B35-C19 — Información de Fisher y estimación](B35-C19.md) | ✅ desarrollada | B04, B18, B25 |
+| [B35-C20 — Identificabilidad estructural y práctica](B35-C20.md) | ✅ desarrollada | B04, B18, B25 |
+| [B35-C21 — Regularización de Tikhonov](B35-C21.md) | ✅ desarrollada | B04, B18, B25 |
+| [B35-C22 — Problemas inversos bayesianos](B35-C22.md) | ✅ desarrollada | B04, B18, B25 |
+| [B35-C23 — Incertidumbre de observación](B35-C23.md) | ✅ desarrollada | B04, B18, B25 |
 | [B35-C24 — No identificabilidad en series aleatorias](B35-C24.md) | 📝 ficha (por desarrollar) | B04, B18, B25 |
 | [B35-C25 — Límites de inferencia desde salidas](B35-C25.md) | 📝 ficha (por desarrollar) | B04, B18, B25 |
 | [B35-C26 — Entropía frente a complejidad algorítmica](B35-C26.md) | 📝 ficha (por desarrollar) | B04, B18, B25 |

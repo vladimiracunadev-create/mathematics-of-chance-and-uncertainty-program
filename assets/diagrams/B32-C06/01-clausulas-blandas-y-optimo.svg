@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Las siete cláusulas blandas y cuáles cumple el plan óptimo</title>
+<desc>Siete barras horizontales, una por cláusula blanda, con su peso. Las cláusulas no x1, no x3, no x5 y no x4 o x2 se cumplen en el plan óptimo, en que trabajan las personas 2 y 4, y suman 16. Las cláusulas no x2, no x4 y x3 o x5 se violan, con pesos 2, 1 y 2, y suman el coste 5. Un recuadro resume las reglas duras.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="34" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Plan óptimo: trabajan las personas 2 y 4</text>
+<text x="40" y="76" font-size="16" fill="#475569">Cláusula blanda y su peso (verde: se cumple; rojo: se viola)</text>
+<g font-size="16" fill="#0f172a" text-anchor="end">
+<text x="210" y="118">no x1</text><text x="210" y="168">no x2</text><text x="210" y="218">no x3</text><text x="210" y="268">no x4</text><text x="210" y="318">no x5</text><text x="210" y="368">no x4 o x2</text><text x="210" y="418">x3 o x5</text>
+</g>
+<rect x="220" y="96" width="90" height="30" fill="#16a34a"/>
+<rect x="220" y="146" width="60" height="30" fill="#dc2626"/>
+<rect x="220" y="196" width="120" height="30" fill="#16a34a"/>
+<rect x="220" y="246" width="30" height="30" fill="#dc2626"/>
+<rect x="220" y="296" width="150" height="30" fill="#16a34a"/>
+<rect x="220" y="346" width="120" height="30" fill="#16a34a"/>
+<rect x="220" y="396" width="60" height="30" fill="#dc2626"/>
+<g font-size="16" fill="#0f172a">
+<text x="320" y="118">peso 3, se cumple</text>
+<text x="290" y="168">peso 2, se viola</text>
+<text x="350" y="218">peso 4, se cumple</text>
+<text x="260" y="268">peso 1, se viola</text>
+<text x="380" y="318">peso 5, se cumple</text>
+<text x="350" y="368">peso 4, se cumple</text>
+<text x="290" y="418">peso 2, se viola</text>
+</g>
+<rect x="590" y="96" width="370" height="200" rx="10" fill="#fef3c7" stroke="#92400e" stroke-width="2"/>
+<text x="775" y="126" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Reglas duras (obligatorias)</text>
+<text x="775" y="160" font-size="16" text-anchor="middle" fill="#0f172a">Trabajan al menos 2 de las 5 personas</text>
+<text x="775" y="188" font-size="16" text-anchor="middle" fill="#0f172a">Trabajan a lo sumo 3 de las 5</text>
+<text x="775" y="216" font-size="16" text-anchor="middle" fill="#0f172a">Las personas 1 y 2 no coinciden</text>
+<text x="775" y="254" font-size="16" text-anchor="middle" fill="#475569">11 cláusulas duras en total</text>
+<rect x="590" y="320" width="370" height="106" rx="10" fill="#bae6fd" stroke="#0369a1" stroke-width="2"/>
+<text x="775" y="352" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Balance</text>
+<text x="775" y="382" font-size="16" text-anchor="middle" fill="#0f172a">Peso total de las blandas: 21</text>
+<text x="775" y="408" font-size="16" text-anchor="middle" fill="#0f172a">Cumplido: 16. Coste (violado): 5</text>
+<text x="500" y="480" font-size="16" text-anchor="middle" fill="#0f172a">Ningún otro plan permitido por las reglas duras tiene un coste menor que 5.</text>
+<text x="500" y="508" font-size="16" text-anchor="middle" fill="#475569">Con 5 personas hay 32 asignaciones; el programa del laboratorio las revisa todas.</text>
+</svg>

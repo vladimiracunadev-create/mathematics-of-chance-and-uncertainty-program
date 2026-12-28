@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Árbol de búsqueda de DPLL sobre una fórmula insatisfacible</title>
+<desc>La fórmula tiene las cláusulas x1 o x2, x1 o no x2, no x1 o x3 y no x1 o no x3. La raíz decide x1 verdadero y la propagación unitaria produce x3 verdadero y luego una cláusula vacía. La otra rama decide x1 falso y la propagación produce x2 verdadero y luego una cláusula vacía. Ambas ramas terminan en conflicto, de modo que la fórmula es insatisfacible tras tres nodos.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="34" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">DPLL demuestra que no hay modelo</text>
+<rect x="300" y="60" width="400" height="110" rx="10" fill="#bae6fd" stroke="#0369a1" stroke-width="2"/>
+<text x="500" y="88" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Nodo 1: fórmula completa</text>
+<text x="500" y="114" font-size="16" text-anchor="middle" fill="#0f172a">(x1 ∨ x2) (x1 ∨ ¬x2) (¬x1 ∨ x3) (¬x1 ∨ ¬x3)</text>
+<text x="500" y="140" font-size="16" text-anchor="middle" fill="#0f172a">No hay cláusulas de un literal: se decide</text>
+<text x="500" y="160" font-size="16" text-anchor="middle" fill="#0f172a">la variable x1, la que más aparece</text>
+<line x1="420" y1="170" x2="250" y2="240" stroke="#64748b" stroke-width="3"/>
+<line x1="580" y1="170" x2="750" y2="240" stroke="#64748b" stroke-width="3"/>
+<text x="310" y="212" font-size="18" fill="#0f172a" font-weight="bold">x1 = verdadero</text>
+<text x="620" y="212" font-size="18" fill="#0f172a" font-weight="bold">x1 = falso</text>
+<rect x="60" y="240" width="380" height="150" rx="10" fill="#fde68a" stroke="#92400e" stroke-width="2"/>
+<text x="250" y="268" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Nodo 2: quedan (x3) y (¬x3)</text>
+<text x="250" y="296" font-size="16" text-anchor="middle" fill="#0f172a">Las dos primeras cláusulas ya se cumplen.</text>
+<text x="250" y="322" font-size="16" text-anchor="middle" fill="#0f172a">Propagación unitaria: x3 = verdadero.</text>
+<text x="250" y="348" font-size="16" text-anchor="middle" fill="#0f172a">Entonces (¬x3) pierde su único literal:</text>
+<text x="250" y="374" font-size="16" text-anchor="middle" fill="#0f172a">cláusula vacía</text>
+<rect x="560" y="240" width="380" height="150" rx="10" fill="#fde68a" stroke="#92400e" stroke-width="2"/>
+<text x="750" y="268" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Nodo 3: quedan (x2) y (¬x2)</text>
+<text x="750" y="296" font-size="16" text-anchor="middle" fill="#0f172a">Las dos últimas cláusulas ya se cumplen.</text>
+<text x="750" y="322" font-size="16" text-anchor="middle" fill="#0f172a">Propagación unitaria: x2 = verdadero.</text>
+<text x="750" y="348" font-size="16" text-anchor="middle" fill="#0f172a">Entonces (¬x2) pierde su único literal:</text>
+<text x="750" y="374" font-size="16" text-anchor="middle" fill="#0f172a">cláusula vacía</text>
+<rect x="150" y="430" width="200" height="50" rx="10" fill="#fecaca" stroke="#dc2626" stroke-width="2"/>
+<text x="250" y="462" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Conflicto</text>
+<rect x="650" y="430" width="200" height="50" rx="10" fill="#fecaca" stroke="#dc2626" stroke-width="2"/>
+<text x="750" y="462" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Conflicto</text>
+<line x1="250" y1="390" x2="250" y2="430" stroke="#dc2626" stroke-width="3"/>
+<line x1="750" y1="390" x2="750" y2="430" stroke="#dc2626" stroke-width="3"/>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#0f172a">Las dos ramas fallan: no existe ninguna asignación que cumpla las cuatro cláusulas.</text>
+<text x="500" y="545" font-size="16" text-anchor="middle" fill="#475569">Tres nodos bastan; la tabla de verdad habría revisado las ocho asignaciones.</text>
+</svg>

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>El voraz en una instancia de seis elementos</title>
+<desc>Seis elementos numerados del 1 al 6 y tres conjuntos: S1 con 1, 2 y 3; S2 con 4, 5 y 6; S3 con 1, 2, 4 y 5. El voraz elige primero S3 por cubrir cuatro elementos nuevos y luego necesita S1 y S2, en total tres conjuntos. El óptimo usa solo S1 y S2.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Seis elementos: el voraz usa tres conjuntos, el óptimo dos</text>
+<text x="500" y="66" font-size="16" text-anchor="middle" fill="#475569">Cada paso toma el conjunto que cubre más elementos nuevos</text>
+<text x="70" y="124" font-size="18" fill="#0f172a" font-weight="bold">Elementos</text>
+<g font-size="22" text-anchor="middle" fill="#0f172a">
+<rect x="230" y="96" width="70" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/><text x="265" y="128">1</text>
+<rect x="320" y="96" width="70" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/><text x="355" y="128">2</text>
+<rect x="410" y="96" width="70" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/><text x="445" y="128">3</text>
+<rect x="500" y="96" width="70" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/><text x="535" y="128">4</text>
+<rect x="590" y="96" width="70" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/><text x="625" y="128">5</text>
+<rect x="680" y="96" width="70" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/><text x="715" y="128">6</text>
+</g>
+<text x="70" y="204" font-size="18" fill="#0f172a" font-weight="bold">Paso 1</text>
+<text x="70" y="228" font-size="16" fill="#475569">elige S3</text>
+<g font-size="22" text-anchor="middle" fill="#0f172a">
+<rect x="230" y="176" width="70" height="46" fill="#bbf7d0" stroke="#334155" stroke-width="2"/><text x="265" y="208">1</text>
+<rect x="320" y="176" width="70" height="46" fill="#bbf7d0" stroke="#334155" stroke-width="2"/><text x="355" y="208">2</text>
+<rect x="410" y="176" width="70" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/><text x="445" y="208">3</text>
+<rect x="500" y="176" width="70" height="46" fill="#bbf7d0" stroke="#334155" stroke-width="2"/><text x="535" y="208">4</text>
+<rect x="590" y="176" width="70" height="46" fill="#bbf7d0" stroke="#334155" stroke-width="2"/><text x="625" y="208">5</text>
+<rect x="680" y="176" width="70" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/><text x="715" y="208">6</text>
+</g>
+<text x="780" y="208" font-size="16" fill="#0f172a">cubre 4 nuevos</text>
+<text x="70" y="284" font-size="18" fill="#0f172a" font-weight="bold">Paso 2</text>
+<text x="70" y="308" font-size="16" fill="#475569">elige S1</text>
+<g font-size="22" text-anchor="middle" fill="#0f172a">
+<rect x="230" y="256" width="70" height="46" fill="#bbf7d0" stroke="#334155" stroke-width="2"/><text x="265" y="288">1</text>
+<rect x="320" y="256" width="70" height="46" fill="#bbf7d0" stroke="#334155" stroke-width="2"/><text x="355" y="288">2</text>
+<rect x="410" y="256" width="70" height="46" fill="#bbf7d0" stroke="#334155" stroke-width="2"/><text x="445" y="288">3</text>
+<rect x="500" y="256" width="70" height="46" fill="#bbf7d0" stroke="#334155" stroke-width="2"/><text x="535" y="288">4</text>
+<rect x="590" y="256" width="70" height="46" fill="#bbf7d0" stroke="#334155" stroke-width="2"/><text x="625" y="288">5</text>
+<rect x="680" y="256" width="70" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/><text x="715" y="288">6</text>
+</g>
+<text x="780" y="288" font-size="16" fill="#0f172a">cubre 1 nuevo</text>
+<text x="70" y="364" font-size="18" fill="#0f172a" font-weight="bold">Paso 3</text>
+<text x="70" y="388" font-size="16" fill="#475569">elige S2</text>
+<g font-size="22" text-anchor="middle" fill="#0f172a">
+<rect x="230" y="336" width="70" height="46" fill="#bbf7d0" stroke="#334155" stroke-width="2"/><text x="265" y="368">1</text>
+<rect x="320" y="336" width="70" height="46" fill="#bbf7d0" stroke="#334155" stroke-width="2"/><text x="355" y="368">2</text>
+<rect x="410" y="336" width="70" height="46" fill="#bbf7d0" stroke="#334155" stroke-width="2"/><text x="445" y="368">3</text>
+<rect x="500" y="336" width="70" height="46" fill="#bbf7d0" stroke="#334155" stroke-width="2"/><text x="535" y="368">4</text>
+<rect x="590" y="336" width="70" height="46" fill="#bbf7d0" stroke="#334155" stroke-width="2"/><text x="625" y="368">5</text>
+<rect x="680" y="336" width="70" height="46" fill="#bbf7d0" stroke="#334155" stroke-width="2"/><text x="715" y="368">6</text>
+</g>
+<text x="780" y="368" font-size="16" fill="#0f172a">cubre 1 nuevo</text>
+<rect x="70" y="426" width="860" height="102" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="500" y="460" font-size="18" text-anchor="middle" fill="#0f172a">S1 = {1, 2, 3}   S2 = {4, 5, 6}   S3 = {1, 2, 4, 5}</text>
+<text x="500" y="490" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Voraz: S3, S1, S2 = 3 conjuntos.  Óptimo: S1 y S2 = 2 conjuntos.</text>
+<text x="500" y="516" font-size="16" text-anchor="middle" fill="#475569">La mejor jugada local no siempre pertenece a la mejor solución global</text>
+</svg>

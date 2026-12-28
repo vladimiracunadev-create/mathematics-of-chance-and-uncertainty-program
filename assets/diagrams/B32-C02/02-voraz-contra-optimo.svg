@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>El algoritmo voraz usa cuatro sensores y el óptimo usa tres</title>
+<desc>A la izquierda, los cuatro pasos del voraz: A cubre cinco zonas nuevas, C cubre cuatro, D cubre dos y E cubre una, con la lista de zonas que cubre cada paso. A la derecha, el recubrimiento óptimo B, D y E, con las zonas que aporta cada sensor. Una barra inferior compara los tamaños 4 y 3.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Elegir lo más grande primero no es siempre lo mejor</text>
+<text x="260" y="82" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Voraz: 4 sensores</text>
+<rect x="40" y="100" width="440" height="64" rx="8" fill="#fde68a" stroke="#92400e" stroke-width="2"/>
+<text x="60" y="128" font-size="16" fill="#0f172a" font-weight="bold">Paso 1: A, 5 zonas nuevas</text>
+<text x="60" y="152" font-size="16" fill="#0f172a">zonas 1, 2, 3, 4, 5</text>
+<rect x="40" y="176" width="440" height="64" rx="8" fill="#fde68a" stroke="#92400e" stroke-width="2"/>
+<text x="60" y="204" font-size="16" fill="#0f172a" font-weight="bold">Paso 2: C, 4 zonas nuevas</text>
+<text x="60" y="228" font-size="16" fill="#0f172a">zonas 7, 8, 9, 10</text>
+<rect x="40" y="252" width="440" height="64" rx="8" fill="#fde68a" stroke="#92400e" stroke-width="2"/>
+<text x="60" y="280" font-size="16" fill="#0f172a" font-weight="bold">Paso 3: D, 2 zonas nuevas</text>
+<text x="60" y="304" font-size="16" fill="#0f172a">zonas 6, 11</text>
+<rect x="40" y="328" width="440" height="64" rx="8" fill="#fde68a" stroke="#92400e" stroke-width="2"/>
+<text x="60" y="356" font-size="16" fill="#0f172a" font-weight="bold">Paso 4: E, 1 zona nueva</text>
+<text x="60" y="380" font-size="16" fill="#0f172a">zona 12</text>
+<text x="740" y="82" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Óptimo: 3 sensores</text>
+<rect x="520" y="100" width="440" height="64" rx="8" fill="#bbf7d0" stroke="#14532d" stroke-width="2"/>
+<text x="540" y="128" font-size="16" fill="#0f172a" font-weight="bold">Sensor B</text>
+<text x="540" y="152" font-size="16" fill="#0f172a">zonas 4, 5, 6, 7, 8</text>
+<rect x="520" y="176" width="440" height="64" rx="8" fill="#bbf7d0" stroke="#14532d" stroke-width="2"/>
+<text x="540" y="204" font-size="16" fill="#0f172a" font-weight="bold">Sensor D</text>
+<text x="540" y="228" font-size="16" fill="#0f172a">zonas 1, 6, 9, 11</text>
+<rect x="520" y="252" width="440" height="64" rx="8" fill="#bbf7d0" stroke="#14532d" stroke-width="2"/>
+<text x="540" y="280" font-size="16" fill="#0f172a" font-weight="bold">Sensor E</text>
+<text x="540" y="304" font-size="16" fill="#0f172a">zonas 2, 3, 10, 12</text>
+<text x="740" y="360" font-size="16" text-anchor="middle" fill="#0f172a">Ningún sensor del óptimo cubre</text>
+<text x="740" y="384" font-size="16" text-anchor="middle" fill="#0f172a">más de cinco zonas, y aun así bastan tres.</text>
+<rect x="40" y="430" width="440" height="30" fill="#f59e0b"/>
+<rect x="520" y="430" width="330" height="30" fill="#16a34a"/>
+<text x="60" y="451" font-size="16" fill="#0f172a" font-weight="bold">tamaño 4</text>
+<text x="540" y="451" font-size="16" fill="#0f172a" font-weight="bold">tamaño 3</text>
+<text x="500" y="505" font-size="16" text-anchor="middle" fill="#0f172a">Razón entre voraz y óptimo en este caso: 4 entre 3, unos 1,33.</text>
+<text x="500" y="530" font-size="16" text-anchor="middle" fill="#475569">La garantía general del voraz es H(n), mucho mayor que 1,33 en el peor caso.</text>
+</svg>

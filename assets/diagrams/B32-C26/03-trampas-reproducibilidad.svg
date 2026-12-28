@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cuatro trampas que rompen la reproducibilidad</title>
+<desc>Cuatro tarjetas. Corriente aleatoria compartida: las instancias cambian de huella 497552bafeb1 a 283aee51408f si otro método consume números antes. Orden de un conjunto de cadenas: con seis ciudades empatadas, la elección cambia entre ejecuciones con distinta semilla de hash. Tiempos en segundos: cinco repeticiones dan cinco tiempos distintos mientras las operaciones son siempre 850. Parámetros ajustados con los mismos datos de la evaluación.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cuatro maneras de que el mismo experimento dé otra cosa</text>
+<g stroke="#334155" stroke-width="2">
+<rect x="40" y="90" width="440" height="200" rx="10" fill="#ffffff"/><rect x="520" y="90" width="440" height="200" rx="10" fill="#ffffff"/>
+<rect x="40" y="320" width="440" height="200" rx="10" fill="#ffffff"/><rect x="520" y="320" width="440" height="200" rx="10" fill="#ffffff"/>
+</g>
+<g font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">
+<text x="260" y="124">Corriente compartida</text><text x="740" y="124">Orden de un conjunto</text>
+<text x="260" y="354">Segundos en vez de operaciones</text><text x="740" y="354">Ajustar con los datos del informe</text>
+</g>
+<g font-size="16" text-anchor="middle" fill="#475569">
+<text x="260" y="160">Si otro método consume números</text><text x="260" y="184">antes de generar las instancias,</text><text x="260" y="208">los datos cambian de huella:</text>
+<text x="260" y="238" fill="#991b1b">497552bafeb1  frente a  283aee51408f</text><text x="260" y="266">Solución: una semilla por instancia</text>
+<text x="740" y="160">Con seis ciudades empatadas, el</text><text x="740" y="184">orden de iteración de un conjunto</text><text x="740" y="208">de cadenas cambia con la semilla</text>
+<text x="740" y="232">de hash y la elección también.</text><text x="740" y="266">Solución: desempatar con sorted</text>
+<text x="260" y="390">Cinco repeticiones dan cinco</text><text x="260" y="414">tiempos distintos; las operaciones</text><text x="260" y="438">son siempre 850.</text>
+<text x="260" y="482">Solución: presupuesto en operaciones</text><text x="260" y="504">y, si se mide tiempo, declarar la máquina</text>
+<text x="740" y="390">Elegir parámetros mirando las mismas</text><text x="740" y="414">instancias con que luego se presume el</text><text x="740" y="438">resultado hace parecer mejor al método.</text>
+<text x="740" y="482">Solución: separar instancias de ajuste</text><text x="740" y="504">e instancias de evaluación</text>
+</g>
+</svg>

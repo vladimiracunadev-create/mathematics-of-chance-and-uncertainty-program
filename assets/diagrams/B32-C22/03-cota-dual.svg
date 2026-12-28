@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>La cadena de desigualdades del método primal-dual</title>
+<desc>Una recta con cuatro marcas ordenadas: la cota dual, el óptimo, el coste primal-dual y f veces la cota dual. La cota dual es menor o igual que el óptimo, que es menor o igual que el coste del método, que es menor o igual que f veces la cota. Debajo, tres pasos del método: subir el dual de un elemento, agotar un conjunto, tomarlo.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Una cota inferior que se construye al mismo tiempo que la solución</text>
+<text x="500" y="66" font-size="16" text-anchor="middle" fill="#475569">Para todo coste de conjuntos: cota dual ≤ óptimo ≤ coste del método ≤ f · cota dual</text>
+<line x1="80" y1="180" x2="920" y2="180" stroke="#334155" stroke-width="3"/>
+<circle cx="170" cy="180" r="12" fill="#93c5fd" stroke="#334155" stroke-width="2"/>
+<circle cx="400" cy="180" r="12" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<circle cx="640" cy="180" r="12" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<circle cx="860" cy="180" r="12" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<g font-size="18" text-anchor="middle" fill="#0f172a">
+<text x="170" y="136">cota dual</text><text x="400" y="136">óptimo</text><text x="640" y="136">coste del método</text><text x="860" y="136">f · cota dual</text>
+</g>
+<g font-size="16" text-anchor="middle" fill="#475569">
+<text x="170" y="226">suma de los duales</text><text x="400" y="226">desconocido en general</text><text x="640" y="226">se calcula</text><text x="860" y="226">garantía de factor f</text>
+</g>
+<rect x="60" y="280" width="270" height="200" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="195" y="312" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">1. Subir el dual</text>
+<text x="195" y="346" font-size="16" text-anchor="middle" fill="#475569">Toma un elemento sin cubrir</text>
+<text x="195" y="372" font-size="16" text-anchor="middle" fill="#475569">y sube su precio y hasta que</text>
+<text x="195" y="398" font-size="16" text-anchor="middle" fill="#475569">algún conjunto que lo contiene</text>
+<text x="195" y="424" font-size="16" text-anchor="middle" fill="#475569">agote su coste</text>
+<rect x="365" y="280" width="270" height="200" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="312" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">2. Agotar y tomar</text>
+<text x="500" y="346" font-size="16" text-anchor="middle" fill="#475569">Los conjuntos con holgura</text>
+<text x="500" y="372" font-size="16" text-anchor="middle" fill="#475569">cero entran en la solución</text>
+<text x="500" y="398" font-size="16" text-anchor="middle" fill="#475569">y cubren todos sus</text>
+<text x="500" y="424" font-size="16" text-anchor="middle" fill="#475569">elementos</text>
+<rect x="670" y="280" width="270" height="200" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="805" y="312" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">3. Repetir</text>
+<text x="805" y="346" font-size="16" text-anchor="middle" fill="#475569">Hasta cubrir todo. Cada</text>
+<text x="805" y="372" font-size="16" text-anchor="middle" fill="#475569">elemento paga a lo sumo f</text>
+<text x="805" y="398" font-size="16" text-anchor="middle" fill="#475569">veces, una por cada conjunto</text>
+<text x="805" y="424" font-size="16" text-anchor="middle" fill="#475569">que lo contiene</text>
+<text x="500" y="524" font-size="16" text-anchor="middle" fill="#475569">f es la frecuencia máxima: el mayor número de conjuntos que contienen un mismo elemento</text>
+</svg>

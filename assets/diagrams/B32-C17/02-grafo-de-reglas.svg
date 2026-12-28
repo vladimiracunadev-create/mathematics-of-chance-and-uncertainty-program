@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Grafo de reglas entre ocho proyectos</title>
+<desc>Ocho proyectos ficticios con sus reglas: Riego exige Bomba, Bomba exige Panel, Torre y Radio son incompatibles, de Sensores, Drones y Archivo se puede elegir a lo sumo dos, y Sensores junto con Radio exige Drones. El óptimo elige Riego, Panel, Bomba y Archivo con valor 117 y coste 88 sobre un presupuesto de 90.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Ocho proyectos y sus reglas lógicas</text>
+<text x="500" y="64" font-size="16" text-anchor="middle" fill="#475569">Presupuesto 90. Los proyectos del óptimo (valor 117, coste 88) están en verde</text>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<line x1="130" y1="202" x2="130" y2="266" stroke="#2563eb" stroke-width="3" marker-end="url(#f)"/>
+<text x="150" y="240" font-size="16" fill="#1d4ed8">exige</text>
+<line x1="130" y1="332" x2="130" y2="396" stroke="#2563eb" stroke-width="3" marker-end="url(#f)"/>
+<text x="150" y="370" font-size="16" fill="#1d4ed8">exige</text>
+<line x1="500" y1="202" x2="500" y2="268" stroke="#b91c1c" stroke-width="3" stroke-dasharray="8 6"/>
+<text x="520" y="240" font-size="16" fill="#b91c1c">incompatibles</text>
+<rect x="760" y="110" width="200" height="390" rx="14" fill="none" stroke="#b45309" stroke-width="2" stroke-dasharray="10 6"/>
+<text x="860" y="100" font-size="16" text-anchor="middle" fill="#92400e">a lo sumo dos de estos tres</text>
+<line x1="590" y1="300" x2="768" y2="300" stroke="#2563eb" stroke-width="3" marker-end="url(#f)"/>
+<text x="680" y="288" font-size="16" text-anchor="middle" fill="#1d4ed8">con Sensores</text>
+<text x="680" y="324" font-size="16" text-anchor="middle" fill="#1d4ed8">exige Drones</text>
+<rect x="40" y="138" width="180" height="64" rx="10" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="130" y="177" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Riego</text>
+<rect x="40" y="268" width="180" height="64" rx="10" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="130" y="307" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Bomba</text>
+<rect x="40" y="398" width="180" height="64" rx="10" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="130" y="437" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Panel</text>
+<rect x="410" y="138" width="180" height="64" rx="10" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="500" y="177" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Torre</text>
+<rect x="410" y="268" width="180" height="64" rx="10" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="500" y="307" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Radio</text>
+<rect x="770" y="138" width="180" height="64" rx="10" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="860" y="177" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Sensores</text>
+<rect x="770" y="268" width="180" height="64" rx="10" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="860" y="307" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Drones</text>
+<rect x="770" y="398" width="180" height="64" rx="10" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="860" y="437" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Archivo</text>
+<rect x="300" y="450" width="360" height="70" rx="8" fill="#ffffff" stroke="#334155"/>
+<text x="480" y="480" font-size="16" text-anchor="middle" fill="#0f172a">Sin Sensores y Radio, sube a 118.</text>
+<text x="480" y="506" font-size="16" text-anchor="middle" fill="#475569">Las otras cuatro reglas no cambian el óptimo.</text>
+</svg>

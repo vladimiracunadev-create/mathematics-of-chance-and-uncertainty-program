@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Brecha media según el presupuesto de evaluaciones para dos métodos</title>
+<desc>Barras agrupadas por presupuesto. Con 150 evaluaciones, 2-opt con reinicios 1,93 por ciento y recocido 7,20. Con 400, 0,66 y 1,21. Con 1200, 0,00 y 0,70. Con 4800, 0,00 y 0,00. El método que gana depende del presupuesto, y con mucho presupuesto ambos coinciden.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Con presupuesto pequeño gana la búsqueda local con reinicios</text>
+<text x="500" y="66" font-size="16" text-anchor="middle" fill="#475569">Brecha media sobre 30 instancias de 12 ciudades, en tanto por ciento del óptimo</text>
+<line x1="120" y1="100" x2="120" y2="440" stroke="#334155" stroke-width="2"/>
+<line x1="120" y1="440" x2="920" y2="440" stroke="#334155" stroke-width="2"/>
+<g font-size="16" fill="#475569" text-anchor="end"><text x="108" y="446">0</text><text x="108" y="360">4</text><text x="108" y="275">8</text><text x="108" y="190">12</text></g>
+<g stroke="#cbd5e1" stroke-width="1"><line x1="120" y1="355" x2="920" y2="355"/><line x1="120" y1="270" x2="920" y2="270"/><line x1="120" y1="185" x2="920" y2="185"/></g>
+<g stroke="#334155" stroke-width="2">
+<rect x="170" y="399" width="60" height="41" fill="#93c5fd"/><rect x="234" y="287" width="60" height="153" fill="#fecaca"/>
+<rect x="370" y="426" width="60" height="14" fill="#93c5fd"/><rect x="434" y="414" width="60" height="26" fill="#fecaca"/>
+<rect x="570" y="438" width="60" height="2" fill="#93c5fd"/><rect x="634" y="425" width="60" height="15" fill="#fecaca"/>
+<rect x="770" y="438" width="60" height="2" fill="#93c5fd"/><rect x="834" y="438" width="60" height="2" fill="#fecaca"/>
+</g>
+<g font-size="16" text-anchor="middle" fill="#0f172a">
+<text x="200" y="391">1,93</text><text x="264" y="279">7,20</text>
+<text x="400" y="418">0,66</text><text x="464" y="406">1,21</text>
+<text x="600" y="430">0,00</text><text x="664" y="417">0,70</text>
+<text x="800" y="430">0,00</text><text x="864" y="430">0,00</text>
+</g>
+<g font-size="18" text-anchor="middle" fill="#0f172a">
+<text x="232" y="470">150 evaluaciones</text><text x="432" y="470">400</text><text x="632" y="470">1.200</text><text x="832" y="470">4.800</text>
+</g>
+<rect x="650" y="90" width="26" height="20" fill="#93c5fd" stroke="#334155"/><text x="684" y="107" font-size="16" fill="#0f172a">2-opt con reinicios</text>
+<rect x="650" y="118" width="26" height="20" fill="#fecaca" stroke="#334155"/><text x="684" y="135" font-size="16" fill="#0f172a">recocido simulado</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#475569">Las 12 ciudades admiten unos 20 millones de recorridos distintos: 4.800 evaluaciones exploran una fracción diminuta</text>
+</svg>

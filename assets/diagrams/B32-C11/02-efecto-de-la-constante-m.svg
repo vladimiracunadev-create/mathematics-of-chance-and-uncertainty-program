@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Efecto de la constante M en un problema de coste fijo</title>
+<desc>Barras horizontales para un problema de dos plantas con demanda 100. La relajación con M igual a 1000 vale 129,2. La relajación con M ajustada a la capacidad vale 232. El óptimo entero es 260. Con M insuficiente el modelo devuelve 280, que es incorrecto.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Una M holgada debilita la cota; una M corta falsea el óptimo</text>
+<text x="500" y="70" font-size="16" text-anchor="middle" fill="#475569">Dos plantas, demanda 100, se minimiza el coste. Escala: 1,9 píxeles por unidad.</text>
+<line x1="330" y1="100" x2="330" y2="460" stroke="#334155" stroke-width="2"/>
+<text x="310" y="160" font-size="17" text-anchor="end" fill="#0f172a">cota con M = 1000</text>
+<rect x="330" y="130" width="245" height="44" fill="#f87171" stroke="#334155"/>
+<text x="585" y="160" font-size="18" fill="#0f172a">129,2</text>
+<text x="310" y="240" font-size="17" text-anchor="end" fill="#0f172a">cota con M ajustada</text>
+<rect x="330" y="210" width="441" height="44" fill="#38bdf8" stroke="#334155"/>
+<text x="781" y="240" font-size="18" fill="#0f172a">232</text>
+<text x="310" y="320" font-size="17" text-anchor="end" fill="#0f172a">óptimo entero</text>
+<rect x="330" y="290" width="494" height="44" fill="#34d399" stroke="#334155"/>
+<text x="834" y="320" font-size="18" fill="#0f172a">260</text>
+<text x="310" y="400" font-size="17" text-anchor="end" fill="#0f172a">modelo con M corta</text>
+<rect x="330" y="370" width="532" height="44" fill="#fbbf24" stroke="#b91c1c" stroke-width="3"/>
+<text x="872" y="400" font-size="18" fill="#b91c1c" font-weight="bold">280 (falso)</text>
+<text x="500" y="490" font-size="18" text-anchor="middle" fill="#0f172a">Ajustar M acerca la cota al óptimo; acortarla de más cambia la respuesta.</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#475569">Para minimizar, la cota queda por debajo del óptimo: 129,2 es válida pero floja.</text>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Una familia de instancias donde la regla por razón falla cada vez más</title>
+<desc>Dos mochilas con capacidad C. A la izquierda la regla por razón mete el objeto pequeño de valor 2 y peso 1 y ya no cabe el grande. A la derecha el óptimo lleva solo el objeto grande de valor C y peso C.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cuando la razón engaña</text>
+<text x="500" y="75" font-size="16" text-anchor="middle" fill="#475569">Dos objetos: A pesa 1 y vale 2; B pesa C y vale C. Capacidad C.</text>
+<text x="250" y="130" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Regla por razón</text>
+<rect x="60" y="160" width="380" height="90" fill="#ffffff" stroke="#334155" stroke-width="3"/>
+<rect x="60" y="160" width="30" height="90" fill="#f59e0b" stroke="#334155"/>
+<text x="75" y="212" font-size="18" text-anchor="middle" fill="#0f172a">A</text>
+<text x="265" y="212" font-size="18" text-anchor="middle" fill="#475569">hueco libre</text>
+<text x="250" y="285" font-size="18" text-anchor="middle" fill="#0f172a">A tiene razón 2, B tiene razón 1</text>
+<text x="250" y="315" font-size="18" text-anchor="middle" fill="#0f172a">Entra A, y B ya no cabe</text>
+<text x="250" y="355" font-size="20" text-anchor="middle" fill="#b91c1c" font-weight="bold">Valor obtenido: 2</text>
+<text x="750" y="130" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Óptimo</text>
+<rect x="560" y="160" width="380" height="90" fill="#ffffff" stroke="#334155" stroke-width="3"/>
+<rect x="560" y="160" width="380" height="90" fill="#34d399" stroke="#334155"/>
+<text x="750" y="212" font-size="18" text-anchor="middle" fill="#0f172a">B ocupa toda la capacidad</text>
+<text x="750" y="285" font-size="18" text-anchor="middle" fill="#0f172a">Se deja fuera A, que parecía mejor</text>
+<text x="750" y="315" font-size="18" text-anchor="middle" fill="#0f172a">Peso C, exactamente la capacidad</text>
+<text x="750" y="355" font-size="20" text-anchor="middle" fill="#047857" font-weight="bold">Valor obtenido: C</text>
+<rect x="120" y="400" width="760" height="110" fill="#eef2ff" stroke="#6366f1" stroke-width="2"/>
+<text x="500" y="440" font-size="18" text-anchor="middle" fill="#0f172a">El cociente entre lo obtenido y el óptimo es 2 dividido por C.</text>
+<text x="500" y="470" font-size="18" text-anchor="middle" fill="#0f172a">Con C = 10, 100 y 1000 el voraz da 2 y el óptimo da 10, 100 y 1000.</text>
+<text x="500" y="497" font-size="16" text-anchor="middle" fill="#475569">La pérdida no está acotada: crece sin límite con C.</text>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>El precio de la robustez con incertidumbre de presupuesto</title>
+<desc>Gráfico de puntos. Para gamma 1, 2, 3 y 5, la pérdida media de valor nominal es 1,41, 2,12, 2,50 y 3,35 por ciento, y la mejora media del valor de peor caso es 1,50, 3,19, 4,83 y 7,54 por ciento. Ambas cantidades crecen con gamma, y la mejora crece más rápido que la pérdida.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Proteger el peor caso cuesta valor nominal, y compensa</text>
+<text x="500" y="66" font-size="16" text-anchor="middle" fill="#475569">Promedio de 50 mochilas de 10 objetos; gamma es cuántos objetos pueden perder su desviación máxima</text>
+<line x1="120" y1="450" x2="900" y2="450" stroke="#334155" stroke-width="2"/><line x1="120" y1="100" x2="120" y2="450" stroke="#334155" stroke-width="2"/>
+<g stroke="#cbd5e1" stroke-width="1"><line x1="120" y1="360" x2="900" y2="360"/><line x1="120" y1="270" x2="900" y2="270"/><line x1="120" y1="180" x2="900" y2="180"/></g>
+<g font-size="16" fill="#475569" text-anchor="end"><text x="108" y="456">0</text><text x="108" y="366">2</text><text x="108" y="276">4</text><text x="108" y="186">6</text></g>
+<g font-size="16" fill="#475569" text-anchor="middle"><text x="220" y="476">gamma = 1</text><text x="420" y="476">gamma = 2</text><text x="620" y="476">gamma = 3</text><text x="820" y="476">gamma = 5</text></g>
+<g stroke="#334155" stroke-width="2">
+<rect x="170" y="387" width="40" height="63" fill="#fecaca"/><rect x="214" y="383" width="40" height="67" fill="#bbf7d0"/>
+<rect x="370" y="355" width="40" height="95" fill="#fecaca"/><rect x="414" y="307" width="40" height="143" fill="#bbf7d0"/>
+<rect x="570" y="338" width="40" height="112" fill="#fecaca"/><rect x="614" y="233" width="40" height="217" fill="#bbf7d0"/>
+<rect x="770" y="299" width="40" height="151" fill="#fecaca"/><rect x="814" y="111" width="40" height="339" fill="#bbf7d0"/>
+</g>
+<g font-size="16" text-anchor="middle" fill="#0f172a">
+<text x="190" y="379">1,41</text><text x="234" y="375">1,50</text>
+<text x="390" y="347">2,12</text><text x="434" y="299">3,19</text>
+<text x="590" y="330">2,50</text><text x="634" y="225">4,83</text>
+<text x="790" y="291">3,35</text><text x="834" y="103">7,54</text>
+</g>
+<rect x="150" y="110" width="26" height="20" fill="#fecaca" stroke="#334155"/><text x="184" y="127" font-size="16" fill="#0f172a">pérdida de valor nominal (%)</text>
+<rect x="150" y="138" width="26" height="20" fill="#bbf7d0" stroke="#334155"/><text x="184" y="155" font-size="16" fill="#0f172a">mejora del valor de peor caso (%)</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#475569">La mejora se mide con el modelo de incertidumbre que se asumió; no es una garantía sobre escenarios que el modelo no contempla</text>
+</svg>

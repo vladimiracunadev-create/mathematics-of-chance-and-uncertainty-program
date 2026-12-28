@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>El óptimo atrapado entre una solución y una cota</title>
+<desc>Una recta con tres marcas para la mochila de cinco objetos: la solución voraz de valor 110, el óptimo de valor 120 y la cota de Dantzig de 121,667. La brecha certificada es 9,59 por ciento y la brecha real es 8,33 por ciento, que cabe dentro de la certificada. El óptimo no se conoce al usar solo las cotas, pero queda garantizado entre 110 y 121,667.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Maximizar: la solución es cota inferior y la relajación es cota superior</text>
+<text x="500" y="66" font-size="16" text-anchor="middle" fill="#475569">Mochila de cinco objetos de la clase de programación dinámica; valores en la recta</text>
+<line x1="80" y1="220" x2="920" y2="220" stroke="#334155" stroke-width="3"/>
+<circle cx="200" cy="220" r="13" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<circle cx="749" cy="220" r="13" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<circle cx="840" cy="220" r="13" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<g font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">
+<text x="200" y="176">110</text><text x="749" y="176">120</text><text x="860" y="150">121,667</text>
+</g>
+<g font-size="16" text-anchor="middle" fill="#475569">
+<text x="200" y="262">solución voraz</text><text x="200" y="284">(cota inferior)</text>
+<text x="749" y="262">óptimo exacto</text><text x="749" y="284">(no se conoce</text><text x="749" y="306">solo con cotas)</text>
+<text x="880" y="262">cota de Dantzig</text><text x="880" y="284">(cota superior)</text>
+</g>
+<line x1="200" y1="340" x2="840" y2="340" stroke="#b45309" stroke-width="4"/>
+<line x1="200" y1="328" x2="200" y2="352" stroke="#b45309" stroke-width="4"/><line x1="840" y1="328" x2="840" y2="352" stroke="#b45309" stroke-width="4"/>
+<text x="520" y="378" font-size="18" text-anchor="middle" fill="#92400e" font-weight="bold">brecha certificada: (121,667 - 110) / 121,667 = 9,59 %</text>
+<line x1="200" y1="410" x2="749" y2="410" stroke="#16a34a" stroke-width="4"/>
+<line x1="200" y1="398" x2="200" y2="422" stroke="#16a34a" stroke-width="4"/><line x1="749" y1="398" x2="749" y2="422" stroke="#16a34a" stroke-width="4"/>
+<text x="475" y="448" font-size="18" text-anchor="middle" fill="#166534" font-weight="bold">brecha real: (120 - 110) / 120 = 8,33 %</text>
+<text x="500" y="506" font-size="16" text-anchor="middle" fill="#475569">La brecha certificada siempre contiene a la real: es lo que se puede afirmar sin conocer el óptimo</text>
+</svg>

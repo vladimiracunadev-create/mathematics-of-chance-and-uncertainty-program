@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Instancia de dos objetos donde el voraz por razón obtiene casi nada</title>
+<desc>Dos objetos: uno pequeño de peso 1 y valor 2 con razón 2, y uno grande de peso W y valor W con razón 1, con capacidad W. El voraz por razón toma el pequeño y el grande ya no cabe, con valor 2. El óptimo toma el grande, con valor W. Tres barras comparan los resultados para W igual a 10, 100 y 1000, y un recuadro explica la corrección que toma el mejor de dos candidatos.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Una razón alta puede ser una trampa</text>
+<rect x="40" y="80" width="430" height="150" rx="10" fill="#fde68a" stroke="#92400e" stroke-width="2"/>
+<text x="255" y="112" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Objeto pequeño</text>
+<text x="255" y="142" font-size="16" text-anchor="middle" fill="#0f172a">peso 1, valor 2, razón 2</text>
+<text x="255" y="172" font-size="16" text-anchor="middle" fill="#0f172a">El voraz lo toma primero</text>
+<text x="255" y="202" font-size="16" text-anchor="middle" fill="#0f172a">y deja libres W menos 1 unidades</text>
+<rect x="530" y="80" width="430" height="150" rx="10" fill="#bbf7d0" stroke="#14532d" stroke-width="2"/>
+<text x="745" y="112" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Objeto grande</text>
+<text x="745" y="142" font-size="16" text-anchor="middle" fill="#0f172a">peso W, valor W, razón 1</text>
+<text x="745" y="172" font-size="16" text-anchor="middle" fill="#0f172a">Ocupa toda la mochila</text>
+<text x="745" y="202" font-size="16" text-anchor="middle" fill="#0f172a">y por eso ya no cabe tras el pequeño</text>
+<text x="100" y="283" font-size="16" fill="#0f172a" font-weight="bold">Valor del voraz frente al óptimo</text>
+<text x="130" y="333" font-size="16" text-anchor="end" fill="#0f172a">W = 10</text>
+<rect x="140" y="313" width="64" height="28" fill="#f59e0b"/>
+<rect x="140" y="313" width="640" height="28" fill="none" stroke="#14532d" stroke-width="2"/>
+<text x="795" y="333" font-size="16" fill="#0f172a">voraz 2 de 10: cociente 0,2</text>
+<text x="130" y="383" font-size="16" text-anchor="end" fill="#0f172a">W = 100</text>
+<rect x="140" y="363" width="6.4" height="28" fill="#f59e0b"/>
+<rect x="140" y="363" width="640" height="28" fill="none" stroke="#14532d" stroke-width="2"/>
+<text x="795" y="383" font-size="16" fill="#0f172a">voraz 2 de 100: 0,02</text>
+<text x="130" y="433" font-size="16" text-anchor="end" fill="#0f172a">W = 1000</text>
+<rect x="140" y="413" width="0.64" height="28" fill="#f59e0b"/>
+<rect x="140" y="413" width="640" height="28" fill="none" stroke="#14532d" stroke-width="2"/>
+<text x="795" y="433" font-size="16" fill="#0f172a">voraz 2 de 1000: 0,002</text>
+<text x="500" y="482" font-size="16" text-anchor="middle" fill="#0f172a">Corrección: devolver el mejor entre el voraz y el objeto individual de mayor valor</text>
+<text x="500" y="508" font-size="16" text-anchor="middle" fill="#0f172a">garantiza al menos la mitad del óptimo, aunque el voraz solo sea muy malo.</text>
+<text x="500" y="540" font-size="16" text-anchor="middle" fill="#475569">Contorno verde: valor óptimo W; relleno naranja: valor del voraz (escala proporcional).</text>
+</svg>

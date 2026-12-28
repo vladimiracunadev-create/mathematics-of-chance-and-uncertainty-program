@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Árbol de ramificación y acotación de la mochila de cinco objetos</title>
+<desc>Árbol de diez nodos. La raíz tiene cota 121,667. Se ramifica en incluir el objeto 2 o excluirlo; excluirlo da cota 118,333 y se poda. Incluir 2 e incluir 1 lleva a un nodo con cota 121,667 y a una hoja de valor 110. Incluir 2 y excluir 1 tiene cota 120 y se ramifica en incluir el 3, con valor 120 y poda, o excluirlo, con cota 100 y poda. El óptimo es 120 con diez nodos visitados de 63 posibles.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="34" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Diez nodos visitados de 63: la cota poda el resto</text>
+<g stroke="#334155" stroke-width="2" fill="none">
+<line x1="500" y1="128" x2="330" y2="162"/><line x1="500" y1="128" x2="780" y2="162"/>
+<line x1="330" y1="218" x2="190" y2="252"/><line x1="330" y1="218" x2="470" y2="252"/>
+<line x1="190" y1="308" x2="190" y2="342"/>
+<line x1="470" y1="308" x2="370" y2="342"/><line x1="470" y1="308" x2="600" y2="342"/>
+<line x1="190" y1="398" x2="190" y2="432"/>
+</g>
+<g font-size="14" fill="#475569" text-anchor="middle">
+<text x="380" y="134">incluir 2</text><text x="660" y="136">excluir 2</text>
+<text x="240" y="230">incluir 1</text><text x="420" y="230">excluir 1</text>
+<text x="168" y="326" text-anchor="end">excluir 3</text>
+<text x="372" y="324">incluir 3</text><text x="565" y="326">excluir 3</text>
+</g>
+<g stroke="#334155" stroke-width="2">
+<rect x="400" y="72" width="200" height="56" rx="8" fill="#ffffff"/>
+<rect x="230" y="162" width="200" height="56" rx="8" fill="#ffffff"/>
+<rect x="680" y="162" width="200" height="56" rx="8" fill="#fecaca"/>
+<rect x="90" y="252" width="200" height="56" rx="8" fill="#ffffff"/>
+<rect x="370" y="252" width="200" height="56" rx="8" fill="#ffffff"/>
+<rect x="90" y="342" width="200" height="56" rx="8" fill="#ffffff"/>
+<rect x="270" y="342" width="200" height="56" rx="8" fill="#fecaca"/>
+<rect x="500" y="342" width="200" height="56" rx="8" fill="#fecaca"/>
+<rect x="90" y="432" width="200" height="56" rx="8" fill="#e2e8f0"/>
+</g>
+<g font-size="16" text-anchor="middle" fill="#0f172a">
+<text x="500" y="96">1. raíz</text><text x="500" y="118" font-size="14">cota 121,667</text>
+<text x="330" y="186">2. incluir 2</text><text x="330" y="208" font-size="14">cota 121,667</text>
+<text x="780" y="186">10. excluir 2: PODA</text><text x="780" y="208" font-size="14">cota 118,333 menor que 120</text>
+<text x="190" y="276">3. incluir 2 y 1</text><text x="190" y="298" font-size="14">valor 110, cota 121,667</text>
+<text x="470" y="276">7. incluir 2, excluir 1</text><text x="470" y="298" font-size="14">cota 120,000</text>
+<text x="190" y="366">4 y 5. excluir 3 y 4</text><text x="190" y="388" font-size="14">cota 120,000</text>
+<text x="370" y="366">8. incluir 3: PODA</text><text x="370" y="388" font-size="14">valor 120: nuevo mejor</text>
+<text x="600" y="366">9. excluir 3: PODA</text><text x="600" y="388" font-size="14">cota 100 menor que 120</text>
+<text x="190" y="456">6. hoja</text><text x="190" y="478" font-size="14">valor 110</text>
+</g>
+<text x="500" y="526" font-size="16" text-anchor="middle" fill="#475569">Rosado: ramas descartadas por la cota. El mejor valor conocido empieza en 110 (voraz) y sube a 120 en el nodo 8</text>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cobertura y empaquetamiento como problemas en espejo</title>
+<desc>Dos columnas. Izquierda: cobertura, minimizar subconjuntos que cubren todos los elementos; una cota inferior viene de elementos que no comparten subconjunto. Derecha: empaquetamiento de conjuntos, maximizar subconjuntos disjuntos; una cota superior viene de que cada elemento admite un solo subconjunto. En la instancia de la clase, los elementos 1 y 10 dan cota 2 y el óptimo es 2; los conjuntos E, F y G dan empaquetamiento 3.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cubrir y empaquetar: dos caras de la misma tabla</text>
+<rect x="40" y="70" width="440" height="430" rx="10" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<rect x="520" y="70" width="440" height="430" rx="10" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="260" y="110" font-size="22" text-anchor="middle" fill="#0c4a6e" font-weight="bold">Cobertura (cubrir)</text>
+<text x="740" y="110" font-size="22" text-anchor="middle" fill="#78350f" font-weight="bold">Empaquetamiento (no solapar)</text>
+<text x="260" y="150" font-size="18" text-anchor="middle" fill="#0f172a">Todo elemento, al menos un subconjunto</text>
+<text x="740" y="150" font-size="18" text-anchor="middle" fill="#0f172a">Todo elemento, como máximo uno</text>
+<text x="260" y="190" font-size="18" text-anchor="middle" fill="#0f172a">Se minimiza el número de subconjuntos</text>
+<text x="740" y="190" font-size="18" text-anchor="middle" fill="#0f172a">Se maximiza el número de subconjuntos</text>
+<text x="260" y="240" font-size="18" text-anchor="middle" fill="#0c4a6e" font-weight="bold">Cota inferior</text>
+<text x="740" y="240" font-size="18" text-anchor="middle" fill="#78350f" font-weight="bold">Cota superior</text>
+<text x="260" y="270" font-size="16" text-anchor="middle" fill="#0f172a">Elementos que no comparten subconjunto:</text>
+<text x="260" y="296" font-size="16" text-anchor="middle" fill="#0f172a">cada uno exige un subconjunto distinto</text>
+<text x="740" y="270" font-size="16" text-anchor="middle" fill="#0f172a">Cada elemento solo admite un subconjunto:</text>
+<text x="740" y="296" font-size="16" text-anchor="middle" fill="#0f172a">la suma de tamaños no supera el universo</text>
+<text x="260" y="345" font-size="18" text-anchor="middle" fill="#0c4a6e" font-weight="bold">En la instancia de la clase</text>
+<text x="260" y="375" font-size="16" text-anchor="middle" fill="#0f172a">Los elementos 1 y 10 nunca comparten</text>
+<text x="260" y="401" font-size="16" text-anchor="middle" fill="#0f172a">subconjunto: hacen falta al menos 2.</text>
+<text x="260" y="437" font-size="16" text-anchor="middle" fill="#0f172a">A y B cubren los diez: el óptimo es 2.</text>
+<text x="740" y="345" font-size="18" text-anchor="middle" fill="#78350f" font-weight="bold">En la instancia de la clase</text>
+<text x="740" y="375" font-size="16" text-anchor="middle" fill="#0f172a">E, F y G son disjuntos entre sí y</text>
+<text x="740" y="401" font-size="16" text-anchor="middle" fill="#0f172a">tapan los diez elementos: 3 piezas.</text>
+<text x="740" y="437" font-size="16" text-anchor="middle" fill="#0f172a">El voraz por tamaño elige G y D: 2 piezas.</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#475569">Cuando una cota y una solución coinciden, el problema queda resuelto con certificado.</text>
+</svg>

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cambio de monedas con 1, 3 y 4: voraz frente a programación dinámica</title>
+<desc>Dos filas de siete celdas para los importes de 0 a 6. La programación dinámica da 0, 1, 2, 1, 1, 2 y 2 monedas; la regla voraz da 0, 1, 2, 1, 1, 2 y 3. Solo difieren en el importe 6, donde el voraz usa 4, 1 y 1 y el óptimo 3 y 3.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Monedas de 1, 3 y 4: el voraz falla en el importe 6</text>
+<text x="500" y="66" font-size="16" text-anchor="middle" fill="#475569">Mínimo de monedas para cada importe</text>
+<text x="285" y="118" font-size="18" text-anchor="middle" fill="#475569">0</text>
+<text x="355" y="118" font-size="18" text-anchor="middle" fill="#475569">1</text>
+<text x="425" y="118" font-size="18" text-anchor="middle" fill="#475569">2</text>
+<text x="495" y="118" font-size="18" text-anchor="middle" fill="#475569">3</text>
+<text x="565" y="118" font-size="18" text-anchor="middle" fill="#475569">4</text>
+<text x="635" y="118" font-size="18" text-anchor="middle" fill="#475569">5</text>
+<text x="705" y="118" font-size="18" text-anchor="middle" fill="#475569">6</text>
+<text x="230" y="118" font-size="16" text-anchor="end" fill="#475569">importe</text>
+<text x="230" y="185" font-size="18" text-anchor="end" fill="#0f172a">DP</text>
+<rect x="250" y="140" width="70" height="64" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="285" y="182" font-size="22" text-anchor="middle" fill="#0f172a">0</text>
+<rect x="320" y="140" width="70" height="64" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="355" y="182" font-size="22" text-anchor="middle" fill="#0f172a">1</text>
+<rect x="390" y="140" width="70" height="64" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="425" y="182" font-size="22" text-anchor="middle" fill="#0f172a">2</text>
+<rect x="460" y="140" width="70" height="64" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="495" y="182" font-size="22" text-anchor="middle" fill="#0f172a">1</text>
+<rect x="530" y="140" width="70" height="64" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="565" y="182" font-size="22" text-anchor="middle" fill="#0f172a">1</text>
+<rect x="600" y="140" width="70" height="64" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="635" y="182" font-size="22" text-anchor="middle" fill="#0f172a">2</text>
+<rect x="670" y="140" width="70" height="64" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="705" y="182" font-size="22" text-anchor="middle" fill="#0f172a">2</text>
+<text x="230" y="265" font-size="18" text-anchor="end" fill="#0f172a">voraz</text>
+<rect x="250" y="220" width="70" height="64" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="285" y="262" font-size="22" text-anchor="middle" fill="#0f172a">0</text>
+<rect x="320" y="220" width="70" height="64" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="355" y="262" font-size="22" text-anchor="middle" fill="#0f172a">1</text>
+<rect x="390" y="220" width="70" height="64" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="425" y="262" font-size="22" text-anchor="middle" fill="#0f172a">2</text>
+<rect x="460" y="220" width="70" height="64" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="495" y="262" font-size="22" text-anchor="middle" fill="#0f172a">1</text>
+<rect x="530" y="220" width="70" height="64" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="565" y="262" font-size="22" text-anchor="middle" fill="#0f172a">1</text>
+<rect x="600" y="220" width="70" height="64" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="635" y="262" font-size="22" text-anchor="middle" fill="#0f172a">2</text>
+<rect x="670" y="220" width="70" height="64" fill="#f87171" stroke="#334155" stroke-width="2"/>
+<text x="705" y="262" font-size="22" text-anchor="middle" fill="#0f172a">3</text>
+<rect x="60" y="320" width="880" height="190" rx="8" fill="#ffffff" stroke="#334155"/>
+<text x="500" y="355" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Por qué la tabla acierta</text>
+<text x="500" y="388" font-size="18" text-anchor="middle" fill="#0f172a">Importe 6: la tabla prueba las tres monedas y toma el mejor subproblema.</text>
+<text x="500" y="418" font-size="16" text-anchor="middle" fill="#0f172a">Con 1: 1 + mínimo(5) = 3. Con 3: 1 + mínimo(3) = 2. Con 4: 1 + mínimo(2) = 3.</text>
+<text x="500" y="448" font-size="16" text-anchor="middle" fill="#0f172a">El mínimo es 2, con las monedas 3 y 3.</text>
+<text x="500" y="486" font-size="16" text-anchor="middle" fill="#475569">El voraz toma la moneda 4 y se queda con 1 + 1; nunca reconsidera esa elección.</text>
+</svg>

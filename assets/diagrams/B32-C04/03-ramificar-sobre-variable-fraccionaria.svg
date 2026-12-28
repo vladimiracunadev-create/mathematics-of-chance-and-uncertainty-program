@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Ramificación sobre una variable fraccionaria en un programa entero de dos variables</title>
+<desc>Árbol de cinco nodos. La raíz resuelve la relajación lineal y obtiene x igual a 3 e y igual a 1,5 con valor 21. Se ramifica en y menor o igual que 1 e y mayor o igual que 2. La rama y mayor o igual que 2 tiene valor 18 y se poda porque ya se conoce una solución de 20. La rama y menor o igual que 1 da x igual a 10 tercios; se ramifica en x menor o igual que 3, que da 19, y x mayor o igual que 4, que da 20, el óptimo.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Dividir el espacio alrededor de lo fraccionario</text>
+<g stroke="#64748b" stroke-width="2">
+<line x1="500" y1="152" x2="270" y2="222"/><line x1="500" y1="152" x2="770" y2="222"/>
+<line x1="270" y1="318" x2="170" y2="388"/><line x1="270" y1="318" x2="400" y2="388"/>
+</g>
+<rect x="380" y="60" width="240" height="92" rx="10" fill="#bae6fd" stroke="#0369a1" stroke-width="2"/>
+<g font-size="16" text-anchor="middle" fill="#0f172a">
+<text x="500" y="88" font-weight="bold">Raíz: relajación lineal</text>
+<text x="500" y="114">x = 3, y = 1,5</text>
+<text x="500" y="138">valor 21 (cota superior)</text>
+<text x="360" y="198" fill="#0f172a" font-weight="bold">y ≤ 1</text>
+<text x="660" y="198" fill="#0f172a" font-weight="bold">y ≥ 2</text>
+</g>
+<rect x="140" y="222" width="260" height="96" rx="10" fill="#bae6fd" stroke="#0369a1" stroke-width="2"/>
+<g font-size="16" text-anchor="middle" fill="#0f172a">
+<text x="270" y="250" font-weight="bold">Relajación con y ≤ 1</text>
+<text x="270" y="276">x = 10/3, y = 1</text>
+<text x="270" y="300">valor 62/3, unos 20,67</text>
+<text x="195" y="364" font-weight="bold">x ≤ 3</text>
+<text x="395" y="364" font-weight="bold">x ≥ 4</text>
+</g>
+<rect x="630" y="222" width="280" height="96" rx="10" fill="#fecaca" stroke="#dc2626" stroke-width="2"/>
+<g font-size="16" text-anchor="middle" fill="#0f172a">
+<text x="770" y="250" font-weight="bold">Relajación con y ≥ 2</text>
+<text x="770" y="276">x = 2, y = 2, valor 18</text>
+<text x="770" y="300">podado: 18 no supera 20</text>
+</g>
+<rect x="40" y="388" width="260" height="96" rx="10" fill="#fde68a" stroke="#92400e" stroke-width="2"/>
+<g font-size="16" text-anchor="middle" fill="#0f172a">
+<text x="170" y="416" font-weight="bold">x ≤ 3 e y ≤ 1</text>
+<text x="170" y="442">x = 3, y = 1, valor 19</text>
+<text x="170" y="466">entero: primer mejor</text>
+</g>
+<rect x="290" y="388" width="260" height="96" rx="10" fill="#bbf7d0" stroke="#14532d" stroke-width="2"/>
+<g font-size="16" text-anchor="middle" fill="#0f172a">
+<text x="420" y="416" font-weight="bold">x ≥ 4 e y ≤ 1</text>
+<text x="420" y="442">x = 4, y = 0, valor 20</text>
+<text x="420" y="466">entero: nuevo mejor, óptimo</text>
+</g>
+<g font-size="16" fill="#0f172a">
+<text x="620" y="400" font-weight="bold">Orden de visita</text>
+<text x="620" y="426">1 raíz, 2 rama y ≤ 1, 3 rama x ≤ 3,</text>
+<text x="620" y="450">4 rama x ≥ 4, 5 rama y ≥ 2</text>
+<text x="620" y="476">Cinco subproblemas lineales en total.</text>
+</g>
+<text x="500" y="525" font-size="16" text-anchor="middle" fill="#475569">Una rama se poda si su cota no puede superar la mejor solución entera ya conocida.</text>
+</svg>

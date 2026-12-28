@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Brecha media de cada método de búsqueda local frente al óptimo</title>
+<desc>Barras horizontales. Viajante con 8 ciudades: vecino más cercano 8,62 por ciento, con 2-opt 0,88 por ciento. Mochila de 25 objetos: volteo 13,795 por ciento, volteo con intercambio 3,071 por ciento, intercambio con diez reinicios 0,737 por ciento.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Ampliar el vecindario y reiniciar reducen la brecha</text>
+<text x="500" y="66" font-size="16" text-anchor="middle" fill="#475569">Brecha media respecto del óptimo exacto, en tanto por ciento, sobre 100 instancias sintéticas por fila</text>
+<line x1="330" y1="100" x2="330" y2="470" stroke="#334155" stroke-width="2"/>
+<g stroke="#cbd5e1" stroke-width="1"><line x1="540" y1="100" x2="540" y2="470"/><line x1="750" y1="100" x2="750" y2="470"/><line x1="960" y1="100" x2="960" y2="470"/></g>
+<g font-size="16" fill="#475569" text-anchor="middle"><text x="330" y="494">0</text><text x="540" y="494">5</text><text x="750" y="494">10</text><text x="960" y="494">15</text></g>
+<g font-size="16" fill="#0f172a" text-anchor="end">
+<text x="318" y="130">Viajante: vecino más cercano</text>
+<text x="318" y="202">Viajante: con 2-opt</text>
+<text x="318" y="274">Mochila: volteo</text>
+<text x="318" y="346">Mochila: volteo + intercambio</text>
+<text x="318" y="418">Mochila: intercambio, 10 reinicios</text>
+</g>
+<g stroke="#334155" stroke-width="2">
+<rect x="331" y="108" width="362" height="34" fill="#fecaca"/>
+<rect x="331" y="180" width="37" height="34" fill="#bbf7d0"/>
+<rect x="331" y="252" width="579" height="34" fill="#fecaca"/>
+<rect x="331" y="324" width="129" height="34" fill="#fde68a"/>
+<rect x="331" y="396" width="31" height="34" fill="#bbf7d0"/>
+</g>
+<g font-size="16" fill="#0f172a">
+<text x="702" y="132">8,62</text>
+<text x="378" y="204">0,88</text>
+<text x="800" y="274" font-weight="bold">13,795</text>
+<text x="470" y="348">3,071</text>
+<text x="372" y="420">0,737</text>
+</g>
+<text x="500" y="526" font-size="16" text-anchor="middle" fill="#475569">Cada cifra describe una familia con semilla fija: no se extrapola a otros tamaños ni a otros datos</text>
+</svg>

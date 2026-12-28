@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Búsqueda DPLL sobre una fórmula de cuatro cláusulas</title>
+<desc>Árbol de búsqueda para la fórmula (x1 o x2), (no x1 o x3), (no x2 o no x3), (x1 o no x3). Se decide x1 verdadera; la propagación unitaria fuerza x3 verdadera y x2 falsa y llega a una fórmula vacía: modelo x1, no x2, x3. La rama x1 falsa no hace falta explorarla, aunque también lleva a un modelo.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Una decisión y dos propagaciones bastan</text>
+<rect x="250" y="70" width="500" height="70" rx="10" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="500" y="100" font-size="18" text-anchor="middle" fill="#0f172a">Fórmula: (x1 o x2) y (no x1 o x3)</text>
+<text x="500" y="126" font-size="18" text-anchor="middle" fill="#0f172a">y (no x2 o no x3) y (x1 o no x3)</text>
+<line x1="400" y1="140" x2="250" y2="205" stroke="#334155" stroke-width="3"/>
+<line x1="600" y1="140" x2="750" y2="205" stroke="#334155" stroke-width="3" stroke-dasharray="8 6"/>
+<text x="300" y="172" font-size="16" text-anchor="end" fill="#0f172a">decidir x1 verdadera</text>
+<text x="860" y="165" font-size="16" text-anchor="end" fill="#0f172a">x1 falsa</text>
+<rect x="60" y="205" width="380" height="70" rx="10" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="250" y="235" font-size="18" text-anchor="middle" fill="#0f172a">Quedan (x3) y (no x2 o no x3)</text>
+<text x="250" y="260" font-size="16" text-anchor="middle" fill="#475569">las otras dos cláusulas ya están satisfechas</text>
+<line x1="250" y1="275" x2="250" y2="325" stroke="#334155" stroke-width="3"/>
+<text x="270" y="305" font-size="16" fill="#1d4ed8">cláusula unitaria: x3 verdadera</text>
+<rect x="60" y="325" width="380" height="60" rx="10" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="250" y="361" font-size="18" text-anchor="middle" fill="#0f172a">Queda (no x2)</text>
+<line x1="250" y1="385" x2="250" y2="425" stroke="#334155" stroke-width="3"/>
+<text x="270" y="410" font-size="16" fill="#1d4ed8">unitaria: x2 falsa</text>
+<rect x="60" y="425" width="380" height="75" rx="10" fill="#bbf7d0" stroke="#15803d" stroke-width="2"/>
+<text x="250" y="458" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Fórmula vacía: satisfacible</text>
+<text x="250" y="484" font-size="16" text-anchor="middle" fill="#0f172a">modelo x1 = 1, x2 = 0, x3 = 1</text>
+<rect x="560" y="205" width="380" height="140" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="750" y="240" font-size="18" text-anchor="middle" fill="#0f172a">Rama no explorada</text>
+<text x="750" y="268" font-size="16" text-anchor="middle" fill="#475569">El solucionador ya tiene un modelo</text>
+<text x="750" y="292" font-size="16" text-anchor="middle" fill="#475569">y se detiene. Esta rama también</text>
+<text x="750" y="316" font-size="16" text-anchor="middle" fill="#475569">termina en un modelo: 0, 1, 0.</text>
+<text x="750" y="430" font-size="18" text-anchor="middle" fill="#0f172a">En total la fórmula tiene 2 modelos</text>
+<text x="750" y="458" font-size="16" text-anchor="middle" fill="#475569">de los 8 posibles</text>
+</svg>

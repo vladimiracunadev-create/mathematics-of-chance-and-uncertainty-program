@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Probabilidad de aceptar un empeoramiento en el recocido simulado</title>
+<desc>Tabla de cuatro filas y cuatro columnas con la probabilidad exp(-delta/T). Con T 0,5: 0,135; menos de 0,001; menos de 0,001; menos de 0,001. Con T 2: 0,607; 0,135; 0,007; menos de 0,001. Con T 10: 0,905; 0,670; 0,368; 0,135. Con T 40: 0,975; 0,905; 0,779; 0,607. Delta es el empeoramiento en 1, 4, 10 y 20 unidades.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">A temperatura alta casi todo se acepta; a temperatura baja, casi nada</text>
+<text x="500" y="66" font-size="16" text-anchor="middle" fill="#475569">Probabilidad de aceptar un movimiento que empeora la solución en delta unidades: exp(-delta / T)</text>
+<text x="540" y="108" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Empeoramiento delta</text>
+<g font-size="18" text-anchor="middle" fill="#0f172a">
+<text x="340" y="146">1</text><text x="480" y="146">4</text><text x="620" y="146">10</text><text x="760" y="146">20</text>
+</g>
+<g font-size="18" text-anchor="end" fill="#0f172a" font-weight="bold">
+<text x="250" y="206">T = 0,5</text><text x="250" y="296">T = 2</text><text x="250" y="386">T = 10</text><text x="250" y="476">T = 40</text>
+</g>
+<g stroke="#334155" stroke-width="2">
+<rect x="270" y="165" width="140" height="62" fill="#fecaca"/><rect x="410" y="165" width="140" height="62" fill="#fee2e2"/><rect x="550" y="165" width="140" height="62" fill="#fee2e2"/><rect x="690" y="165" width="140" height="62" fill="#fee2e2"/>
+<rect x="270" y="255" width="140" height="62" fill="#fde68a"/><rect x="410" y="255" width="140" height="62" fill="#fecaca"/><rect x="550" y="255" width="140" height="62" fill="#fee2e2"/><rect x="690" y="255" width="140" height="62" fill="#fee2e2"/>
+<rect x="270" y="345" width="140" height="62" fill="#bbf7d0"/><rect x="410" y="345" width="140" height="62" fill="#d9f99d"/><rect x="550" y="345" width="140" height="62" fill="#fde68a"/><rect x="690" y="345" width="140" height="62" fill="#fecaca"/>
+<rect x="270" y="435" width="140" height="62" fill="#86efac"/><rect x="410" y="435" width="140" height="62" fill="#bbf7d0"/><rect x="550" y="435" width="140" height="62" fill="#d9f99d"/><rect x="690" y="435" width="140" height="62" fill="#fde68a"/>
+</g>
+<g font-size="20" text-anchor="middle" fill="#0f172a">
+<text x="340" y="204">0,135</text><text x="480" y="204">&lt; 0,001</text><text x="620" y="204">&lt; 0,001</text><text x="760" y="204">&lt; 0,001</text>
+<text x="340" y="294">0,607</text><text x="480" y="294">0,135</text><text x="620" y="294">0,007</text><text x="760" y="294">&lt; 0,001</text>
+<text x="340" y="384">0,905</text><text x="480" y="384">0,670</text><text x="620" y="384">0,368</text><text x="760" y="384">0,135</text>
+<text x="340" y="474">0,975</text><text x="480" y="474">0,905</text><text x="620" y="474">0,779</text><text x="760" y="474">0,607</text>
+</g>
+<text x="500" y="530" font-size="16" text-anchor="middle" fill="#475569">El enfriamiento recorre estas filas de abajo arriba: de explorar casi sin filtro a comportarse como una búsqueda local</text>
+</svg>

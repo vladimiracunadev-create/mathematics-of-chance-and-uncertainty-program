@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Valor medio y valor en crisis de cuatro criterios, fuera de la muestra de escenarios</title>
+<desc>Dos paneles de barras sobre 100 instancias. Valor medio con escenarios nuevos: nominal 146,5, esperado 144,4, maximin 142,8, arrepentimiento 143,5. Valor en crisis: nominal 106,3, esperado 107,1, maximin 112,1, arrepentimiento 104,8. El criterio esperado valía 148,7 dentro de la muestra y 144,4 fuera. Los ejes no empiezan en cero.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Lo que gana el maximin en crisis lo paga en valor medio</text>
+<text x="500" y="66" font-size="16" text-anchor="middle" fill="#475569">Promedio sobre 100 instancias de 10 objetos, evaluado con 200 escenarios nuevos; los ejes no empiezan en cero</text>
+<text x="270" y="106" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Valor medio fuera de la muestra</text>
+<text x="740" y="106" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Valor en crisis</text>
+<line x1="60" y1="420" x2="480" y2="420" stroke="#334155" stroke-width="2"/><line x1="530" y1="420" x2="950" y2="420" stroke="#334155" stroke-width="2"/>
+<g stroke="#334155" stroke-width="2">
+<rect x="80" y="156" width="70" height="264" fill="#bbf7d0"/><rect x="170" y="211" width="70" height="209" fill="#fde68a"/>
+<rect x="260" y="252" width="70" height="168" fill="#fecaca"/><rect x="350" y="234" width="70" height="186" fill="#e2e8f0"/>
+<rect x="550" y="307" width="70" height="113" fill="#bbf7d0"/><rect x="640" y="286" width="70" height="134" fill="#fde68a"/>
+<rect x="730" y="156" width="70" height="264" fill="#bfdbfe"/><rect x="820" y="346" width="70" height="74" fill="#e2e8f0"/>
+</g>
+<g font-size="18" text-anchor="middle" fill="#0f172a">
+<text x="115" y="148">146,5</text><text x="205" y="203">144,4</text><text x="295" y="244">142,8</text><text x="385" y="226">143,5</text>
+<text x="585" y="299">106,3</text><text x="675" y="278">107,1</text><text x="765" y="148">112,1</text><text x="855" y="338">104,8</text>
+</g>
+<g font-size="16" text-anchor="middle" fill="#475569">
+<text x="115" y="446">nominal</text><text x="205" y="446">esperado</text><text x="295" y="446">maximin</text><text x="385" y="446">arrepent.</text>
+<text x="585" y="446">nominal</text><text x="675" y="446">esperado</text><text x="765" y="446">maximin</text><text x="855" y="446">arrepent.</text>
+</g>
+<rect x="60" y="474" width="890" height="60" rx="10" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="505" y="500" font-size="16" text-anchor="middle" fill="#0f172a">El criterio del valor esperado con 5 escenarios valía 148,7 dentro de la muestra y 144,4 fuera:</text>
+<text x="505" y="522" font-size="16" text-anchor="middle" fill="#0f172a">optimizar sobre pocos escenarios sobreestima lo que se conseguirá con otros nuevos</text>
+</svg>

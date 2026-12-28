@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Reglas lógicas y sus desigualdades con variables binarias</title>
+<desc>Tabla de seis reglas y su traducción: como mucho uno de tres, exactamente uno de tres, si A entonces B, A y B incompatibles, si A entonces B o C, y el producto de dos binarias con tres desigualdades.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Seis plantillas que cubren casi todo</text>
+<rect x="40" y="70" width="920" height="46" fill="#1e3a8a"/>
+<text x="260" y="101" font-size="19" text-anchor="middle" fill="#ffffff" font-weight="bold">La regla, en palabras</text>
+<text x="720" y="101" font-size="19" text-anchor="middle" fill="#ffffff" font-weight="bold">La desigualdad con variables 0 o 1</text>
+<rect x="40" y="116" width="920" height="64" fill="#e0f2fe"/>
+<text x="60" y="155" font-size="18" fill="#0f172a">Como mucho uno de A, B y C</text>
+<text x="500" y="155" font-size="18" fill="#0f172a">xA + xB + xC &lt;= 1</text>
+<rect x="40" y="180" width="920" height="64" fill="#f1f5f9"/>
+<text x="60" y="219" font-size="18" fill="#0f172a">Exactamente uno de A, B y C</text>
+<text x="500" y="219" font-size="18" fill="#0f172a">xA + xB + xC = 1</text>
+<rect x="40" y="244" width="920" height="64" fill="#e0f2fe"/>
+<text x="60" y="283" font-size="18" fill="#0f172a">Si elijo A, entonces elijo B</text>
+<text x="500" y="283" font-size="18" fill="#0f172a">xA &lt;= xB</text>
+<rect x="40" y="308" width="920" height="64" fill="#f1f5f9"/>
+<text x="60" y="347" font-size="18" fill="#0f172a">A y B son incompatibles</text>
+<text x="500" y="347" font-size="18" fill="#0f172a">xA + xB &lt;= 1</text>
+<rect x="40" y="372" width="920" height="64" fill="#e0f2fe"/>
+<text x="60" y="411" font-size="18" fill="#0f172a">Si elijo A, entonces elijo B o C</text>
+<text x="500" y="411" font-size="18" fill="#0f172a">xA &lt;= xB + xC</text>
+<rect x="40" y="436" width="920" height="64" fill="#f1f5f9"/>
+<text x="60" y="475" font-size="18" fill="#0f172a">z vale 1 solo si A y B valen 1</text>
+<text x="500" y="475" font-size="17" fill="#0f172a">z &lt;= xA, z &lt;= xB, z &gt;= xA + xB - 1</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#475569">Cada traducción se comprueba recorriendo todas las asignaciones de 0 y 1.</text>
+</svg>

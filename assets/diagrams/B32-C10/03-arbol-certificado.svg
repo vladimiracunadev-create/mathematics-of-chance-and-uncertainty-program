@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Árbol de tres nodos como certificado de optimalidad</title>
+<desc>Un árbol con una raíz y dos hojas. La raíz tiene cota 121, mayor que 120, y no se cierra. Se ramifica según el objeto 3. Con el objeto 3 dentro, la cota es 120 y la hoja se cierra. Con el objeto 3 fuera, la cota es 120 y la hoja también se cierra. Los tres nodos prueban que ninguna mochila vale más de 120.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Tres nodos bastan para demostrar el 120</text>
+<rect x="340" y="85" width="320" height="110" rx="12" fill="#fef3c7" stroke="#d97706" stroke-width="3"/>
+<text x="500" y="120" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Raíz: nada fijado</text>
+<text x="500" y="150" font-size="17" text-anchor="middle" fill="#0f172a">cota fraccionaria entera 121</text>
+<text x="500" y="177" font-size="17" text-anchor="middle" fill="#b91c1c">121 &gt; 120: no se puede cerrar</text>
+<line x1="420" y1="195" x2="240" y2="280" stroke="#334155" stroke-width="3"/>
+<line x1="580" y1="195" x2="760" y2="280" stroke="#334155" stroke-width="3"/>
+<text x="290" y="228" font-size="17" text-anchor="middle" fill="#0f172a">objeto 3 dentro</text>
+<text x="710" y="228" font-size="17" text-anchor="middle" fill="#0f172a">objeto 3 fuera</text>
+<rect x="60" y="280" width="360" height="150" rx="12" fill="#dcfce7" stroke="#16a34a" stroke-width="3"/>
+<text x="240" y="315" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">Hoja izquierda</text>
+<text x="240" y="347" font-size="17" text-anchor="middle" fill="#0f172a">ocupa 6, aporta 70, quedan 4</text>
+<text x="240" y="374" font-size="17" text-anchor="middle" fill="#0f172a">entra el objeto 2: valor 120</text>
+<text x="240" y="408" font-size="17" text-anchor="middle" fill="#047857" font-weight="bold">cota 120 &lt;= 120: cerrada</text>
+<rect x="580" y="280" width="360" height="150" rx="12" fill="#dcfce7" stroke="#16a34a" stroke-width="3"/>
+<text x="760" y="315" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">Hoja derecha</text>
+<text x="760" y="347" font-size="17" text-anchor="middle" fill="#0f172a">objetos 2 y 1: peso 9, valor 110</text>
+<text x="760" y="374" font-size="17" text-anchor="middle" fill="#0f172a">un tercio del objeto 4: más 10</text>
+<text x="760" y="408" font-size="17" text-anchor="middle" fill="#047857" font-weight="bold">cota 120 &lt;= 120: cerrada</text>
+<text x="500" y="480" font-size="18" text-anchor="middle" fill="#0f172a">Quien comprueba recalcula cada cota y revisa que las dos ramas cubran todo.</text>
+<text x="500" y="510" font-size="16" text-anchor="middle" fill="#475569">Con una cota de 119 la misma prueba sería rechazada: las hojas valen 120.</text>
+</svg>

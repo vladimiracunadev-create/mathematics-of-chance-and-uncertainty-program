@@ -1,0 +1,159 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Tabla de programación dinámica de la mochila</title>
+<desc>Tabla de seis filas, una por cada objeto añadido, y once columnas, una por capacidad de 0 a 10. La última celda vale 120, el óptimo. Las celdas marcadas son el camino de reconstrucción, que elige los objetos 2 y 3.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La mochila se resuelve rellenando una tabla de 66 celdas</text>
+<text x="500" y="62" font-size="16" text-anchor="middle" fill="#475569">Cada celda: mejor valor con los primeros i objetos y capacidad c. Valores 60, 50, 70, 30, 20; pesos 5, 4, 6, 3, 2</text>
+<text x="278" y="98" font-size="16" text-anchor="middle" fill="#475569">c=0</text>
+<text x="334" y="98" font-size="16" text-anchor="middle" fill="#475569">c=1</text>
+<text x="390" y="98" font-size="16" text-anchor="middle" fill="#475569">c=2</text>
+<text x="446" y="98" font-size="16" text-anchor="middle" fill="#475569">c=3</text>
+<text x="502" y="98" font-size="16" text-anchor="middle" fill="#475569">c=4</text>
+<text x="558" y="98" font-size="16" text-anchor="middle" fill="#475569">c=5</text>
+<text x="614" y="98" font-size="16" text-anchor="middle" fill="#475569">c=6</text>
+<text x="670" y="98" font-size="16" text-anchor="middle" fill="#475569">c=7</text>
+<text x="726" y="98" font-size="16" text-anchor="middle" fill="#475569">c=8</text>
+<text x="782" y="98" font-size="16" text-anchor="middle" fill="#475569">c=9</text>
+<text x="838" y="98" font-size="16" text-anchor="middle" fill="#475569">c=10</text>
+<text x="240" y="140" font-size="16" text-anchor="end" fill="#475569">ningún objeto</text>
+<rect x="250" y="110" width="56" height="50" fill="#bbf7d0" stroke="#334155"/>
+<text x="278" y="141" font-size="18" text-anchor="middle" fill="#0f172a">0</text>
+<rect x="306" y="110" width="56" height="50" fill="#ffffff" stroke="#334155"/>
+<text x="334" y="141" font-size="18" text-anchor="middle" fill="#0f172a">0</text>
+<rect x="362" y="110" width="56" height="50" fill="#ffffff" stroke="#334155"/>
+<text x="390" y="141" font-size="18" text-anchor="middle" fill="#0f172a">0</text>
+<rect x="418" y="110" width="56" height="50" fill="#ffffff" stroke="#334155"/>
+<text x="446" y="141" font-size="18" text-anchor="middle" fill="#0f172a">0</text>
+<rect x="474" y="110" width="56" height="50" fill="#ffffff" stroke="#334155"/>
+<text x="502" y="141" font-size="18" text-anchor="middle" fill="#0f172a">0</text>
+<rect x="530" y="110" width="56" height="50" fill="#ffffff" stroke="#334155"/>
+<text x="558" y="141" font-size="18" text-anchor="middle" fill="#0f172a">0</text>
+<rect x="586" y="110" width="56" height="50" fill="#ffffff" stroke="#334155"/>
+<text x="614" y="141" font-size="18" text-anchor="middle" fill="#0f172a">0</text>
+<rect x="642" y="110" width="56" height="50" fill="#ffffff" stroke="#334155"/>
+<text x="670" y="141" font-size="18" text-anchor="middle" fill="#0f172a">0</text>
+<rect x="698" y="110" width="56" height="50" fill="#ffffff" stroke="#334155"/>
+<text x="726" y="141" font-size="18" text-anchor="middle" fill="#0f172a">0</text>
+<rect x="754" y="110" width="56" height="50" fill="#ffffff" stroke="#334155"/>
+<text x="782" y="141" font-size="18" text-anchor="middle" fill="#0f172a">0</text>
+<rect x="810" y="110" width="56" height="50" fill="#ffffff" stroke="#334155"/>
+<text x="838" y="141" font-size="18" text-anchor="middle" fill="#0f172a">0</text>
+<text x="240" y="190" font-size="16" text-anchor="end" fill="#475569">+ objeto 1 (60, peso 5)</text>
+<rect x="250" y="160" width="56" height="50" fill="#bbf7d0" stroke="#334155"/>
+<text x="278" y="191" font-size="18" text-anchor="middle" fill="#0f172a">0</text>
+<rect x="306" y="160" width="56" height="50" fill="#ffffff" stroke="#334155"/>
+<text x="334" y="191" font-size="18" text-anchor="middle" fill="#0f172a">0</text>
+<rect x="362" y="160" width="56" height="50" fill="#ffffff" stroke="#334155"/>
+<text x="390" y="191" font-size="18" text-anchor="middle" fill="#0f172a">0</text>
+<rect x="418" y="160" width="56" height="50" fill="#ffffff" stroke="#334155"/>
+<text x="446" y="191" font-size="18" text-anchor="middle" fill="#0f172a">0</text>
+<rect x="474" y="160" width="56" height="50" fill="#ffffff" stroke="#334155"/>
+<text x="502" y="191" font-size="18" text-anchor="middle" fill="#0f172a">0</text>
+<rect x="530" y="160" width="56" height="50" fill="#ffffff" stroke="#334155"/>
+<text x="558" y="191" font-size="18" text-anchor="middle" fill="#0f172a">60</text>
+<rect x="586" y="160" width="56" height="50" fill="#ffffff" stroke="#334155"/>
+<text x="614" y="191" font-size="18" text-anchor="middle" fill="#0f172a">60</text>
+<rect x="642" y="160" width="56" height="50" fill="#ffffff" stroke="#334155"/>
+<text x="670" y="191" font-size="18" text-anchor="middle" fill="#0f172a">60</text>
+<rect x="698" y="160" width="56" height="50" fill="#ffffff" stroke="#334155"/>
+<text x="726" y="191" font-size="18" text-anchor="middle" fill="#0f172a">60</text>
+<rect x="754" y="160" width="56" height="50" fill="#ffffff" stroke="#334155"/>
+<text x="782" y="191" font-size="18" text-anchor="middle" fill="#0f172a">60</text>
+<rect x="810" y="160" width="56" height="50" fill="#ffffff" stroke="#334155"/>
+<text x="838" y="191" font-size="18" text-anchor="middle" fill="#0f172a">60</text>
+<text x="240" y="240" font-size="16" text-anchor="end" fill="#475569">+ objeto 2 (50, peso 4)</text>
+<rect x="250" y="210" width="56" height="50" fill="#ffffff" stroke="#334155"/>
+<text x="278" y="241" font-size="18" text-anchor="middle" fill="#0f172a">0</text>
+<rect x="306" y="210" width="56" height="50" fill="#ffffff" stroke="#334155"/>
+<text x="334" y="241" font-size="18" text-anchor="middle" fill="#0f172a">0</text>
+<rect x="362" y="210" width="56" height="50" fill="#ffffff" stroke="#334155"/>
+<text x="390" y="241" font-size="18" text-anchor="middle" fill="#0f172a">0</text>
+<rect x="418" y="210" width="56" height="50" fill="#ffffff" stroke="#334155"/>
+<text x="446" y="241" font-size="18" text-anchor="middle" fill="#0f172a">0</text>
+<rect x="474" y="210" width="56" height="50" fill="#bbf7d0" stroke="#334155"/>
+<text x="502" y="241" font-size="18" text-anchor="middle" fill="#0f172a">50</text>
+<rect x="530" y="210" width="56" height="50" fill="#ffffff" stroke="#334155"/>
+<text x="558" y="241" font-size="18" text-anchor="middle" fill="#0f172a">60</text>
+<rect x="586" y="210" width="56" height="50" fill="#ffffff" stroke="#334155"/>
+<text x="614" y="241" font-size="18" text-anchor="middle" fill="#0f172a">60</text>
+<rect x="642" y="210" width="56" height="50" fill="#ffffff" stroke="#334155"/>
+<text x="670" y="241" font-size="18" text-anchor="middle" fill="#0f172a">60</text>
+<rect x="698" y="210" width="56" height="50" fill="#ffffff" stroke="#334155"/>
+<text x="726" y="241" font-size="18" text-anchor="middle" fill="#0f172a">60</text>
+<rect x="754" y="210" width="56" height="50" fill="#ffffff" stroke="#334155"/>
+<text x="782" y="241" font-size="18" text-anchor="middle" fill="#0f172a">110</text>
+<rect x="810" y="210" width="56" height="50" fill="#ffffff" stroke="#334155"/>
+<text x="838" y="241" font-size="18" text-anchor="middle" fill="#0f172a">110</text>
+<text x="240" y="290" font-size="16" text-anchor="end" fill="#475569">+ objeto 3 (70, peso 6)</text>
+<rect x="250" y="260" width="56" height="50" fill="#ffffff" stroke="#334155"/>
+<text x="278" y="291" font-size="18" text-anchor="middle" fill="#0f172a">0</text>
+<rect x="306" y="260" width="56" height="50" fill="#ffffff" stroke="#334155"/>
+<text x="334" y="291" font-size="18" text-anchor="middle" fill="#0f172a">0</text>
+<rect x="362" y="260" width="56" height="50" fill="#ffffff" stroke="#334155"/>
+<text x="390" y="291" font-size="18" text-anchor="middle" fill="#0f172a">0</text>
+<rect x="418" y="260" width="56" height="50" fill="#ffffff" stroke="#334155"/>
+<text x="446" y="291" font-size="18" text-anchor="middle" fill="#0f172a">0</text>
+<rect x="474" y="260" width="56" height="50" fill="#ffffff" stroke="#334155"/>
+<text x="502" y="291" font-size="18" text-anchor="middle" fill="#0f172a">50</text>
+<rect x="530" y="260" width="56" height="50" fill="#ffffff" stroke="#334155"/>
+<text x="558" y="291" font-size="18" text-anchor="middle" fill="#0f172a">60</text>
+<rect x="586" y="260" width="56" height="50" fill="#ffffff" stroke="#334155"/>
+<text x="614" y="291" font-size="18" text-anchor="middle" fill="#0f172a">70</text>
+<rect x="642" y="260" width="56" height="50" fill="#ffffff" stroke="#334155"/>
+<text x="670" y="291" font-size="18" text-anchor="middle" fill="#0f172a">70</text>
+<rect x="698" y="260" width="56" height="50" fill="#ffffff" stroke="#334155"/>
+<text x="726" y="291" font-size="18" text-anchor="middle" fill="#0f172a">70</text>
+<rect x="754" y="260" width="56" height="50" fill="#ffffff" stroke="#334155"/>
+<text x="782" y="291" font-size="18" text-anchor="middle" fill="#0f172a">110</text>
+<rect x="810" y="260" width="56" height="50" fill="#bbf7d0" stroke="#334155"/>
+<text x="838" y="291" font-size="18" text-anchor="middle" fill="#0f172a">120</text>
+<text x="240" y="340" font-size="16" text-anchor="end" fill="#475569">+ objeto 4 (30, peso 3)</text>
+<rect x="250" y="310" width="56" height="50" fill="#ffffff" stroke="#334155"/>
+<text x="278" y="341" font-size="18" text-anchor="middle" fill="#0f172a">0</text>
+<rect x="306" y="310" width="56" height="50" fill="#ffffff" stroke="#334155"/>
+<text x="334" y="341" font-size="18" text-anchor="middle" fill="#0f172a">0</text>
+<rect x="362" y="310" width="56" height="50" fill="#ffffff" stroke="#334155"/>
+<text x="390" y="341" font-size="18" text-anchor="middle" fill="#0f172a">0</text>
+<rect x="418" y="310" width="56" height="50" fill="#ffffff" stroke="#334155"/>
+<text x="446" y="341" font-size="18" text-anchor="middle" fill="#0f172a">30</text>
+<rect x="474" y="310" width="56" height="50" fill="#ffffff" stroke="#334155"/>
+<text x="502" y="341" font-size="18" text-anchor="middle" fill="#0f172a">50</text>
+<rect x="530" y="310" width="56" height="50" fill="#ffffff" stroke="#334155"/>
+<text x="558" y="341" font-size="18" text-anchor="middle" fill="#0f172a">60</text>
+<rect x="586" y="310" width="56" height="50" fill="#ffffff" stroke="#334155"/>
+<text x="614" y="341" font-size="18" text-anchor="middle" fill="#0f172a">70</text>
+<rect x="642" y="310" width="56" height="50" fill="#ffffff" stroke="#334155"/>
+<text x="670" y="341" font-size="18" text-anchor="middle" fill="#0f172a">80</text>
+<rect x="698" y="310" width="56" height="50" fill="#ffffff" stroke="#334155"/>
+<text x="726" y="341" font-size="18" text-anchor="middle" fill="#0f172a">90</text>
+<rect x="754" y="310" width="56" height="50" fill="#ffffff" stroke="#334155"/>
+<text x="782" y="341" font-size="18" text-anchor="middle" fill="#0f172a">110</text>
+<rect x="810" y="310" width="56" height="50" fill="#bbf7d0" stroke="#334155"/>
+<text x="838" y="341" font-size="18" text-anchor="middle" fill="#0f172a">120</text>
+<text x="240" y="390" font-size="16" text-anchor="end" fill="#475569">+ objeto 5 (20, peso 2)</text>
+<rect x="250" y="360" width="56" height="50" fill="#ffffff" stroke="#334155"/>
+<text x="278" y="391" font-size="18" text-anchor="middle" fill="#0f172a">0</text>
+<rect x="306" y="360" width="56" height="50" fill="#ffffff" stroke="#334155"/>
+<text x="334" y="391" font-size="18" text-anchor="middle" fill="#0f172a">0</text>
+<rect x="362" y="360" width="56" height="50" fill="#ffffff" stroke="#334155"/>
+<text x="390" y="391" font-size="18" text-anchor="middle" fill="#0f172a">20</text>
+<rect x="418" y="360" width="56" height="50" fill="#ffffff" stroke="#334155"/>
+<text x="446" y="391" font-size="18" text-anchor="middle" fill="#0f172a">30</text>
+<rect x="474" y="360" width="56" height="50" fill="#ffffff" stroke="#334155"/>
+<text x="502" y="391" font-size="18" text-anchor="middle" fill="#0f172a">50</text>
+<rect x="530" y="360" width="56" height="50" fill="#ffffff" stroke="#334155"/>
+<text x="558" y="391" font-size="18" text-anchor="middle" fill="#0f172a">60</text>
+<rect x="586" y="360" width="56" height="50" fill="#ffffff" stroke="#334155"/>
+<text x="614" y="391" font-size="18" text-anchor="middle" fill="#0f172a">70</text>
+<rect x="642" y="360" width="56" height="50" fill="#ffffff" stroke="#334155"/>
+<text x="670" y="391" font-size="18" text-anchor="middle" fill="#0f172a">80</text>
+<rect x="698" y="360" width="56" height="50" fill="#ffffff" stroke="#334155"/>
+<text x="726" y="391" font-size="18" text-anchor="middle" fill="#0f172a">90</text>
+<rect x="754" y="360" width="56" height="50" fill="#ffffff" stroke="#334155"/>
+<text x="782" y="391" font-size="18" text-anchor="middle" fill="#0f172a">110</text>
+<rect x="810" y="360" width="56" height="50" fill="#34d399" stroke="#334155"/>
+<text x="838" y="391" font-size="18" text-anchor="middle" fill="#0f172a">120</text>
+<rect x="60" y="445" width="880" height="85" rx="8" fill="#ffffff" stroke="#334155"/>
+<text x="500" y="477" font-size="18" text-anchor="middle" fill="#0f172a">Celda = mayor entre no llevar el objeto (la de arriba) y llevarlo (su valor más la de arriba a la izquierda).</text>
+<text x="500" y="507" font-size="16" text-anchor="middle" fill="#475569">Celdas verdes: reconstrucción del óptimo 120, con los objetos 2 y 3. Sin repetir ningún subproblema.</text>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Familia adversa: el voraz crece como el logaritmo, el óptimo se queda en dos</title>
+<desc>Barras para k de 2 a 7. El número de conjuntos del voraz vale 2, 3, 4, 5, 6 y 7. El óptimo vale siempre 2. Los elementos de la instancia son 12, 28, 60, 124, 252 y 508.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La brecha del voraz crece despacio, pero no se acota por una constante</text>
+<text x="500" y="66" font-size="16" text-anchor="middle" fill="#475569">Conjuntos elegidos según el parámetro k de la familia adversa</text>
+<line x1="120" y1="470" x2="900" y2="470" stroke="#334155" stroke-width="2"/>
+<line x1="120" y1="110" x2="120" y2="470" stroke="#334155" stroke-width="2"/>
+<g font-size="16" fill="#475569" text-anchor="end">
+<text x="108" y="476">0</text><text x="108" y="404">2</text><text x="108" y="332">4</text><text x="108" y="260">6</text><text x="108" y="188">8</text>
+</g>
+<g stroke="#cbd5e1" stroke-width="1"><line x1="120" y1="398" x2="900" y2="398"/><line x1="120" y1="326" x2="900" y2="326"/><line x1="120" y1="254" x2="900" y2="254"/><line x1="120" y1="182" x2="900" y2="182"/></g>
+<g stroke="#334155" stroke-width="2">
+<rect x="150" y="398" width="50" height="72" fill="#bbf7d0"/><rect x="204" y="398" width="50" height="72" fill="#93c5fd"/>
+<rect x="290" y="362" width="50" height="108" fill="#bbf7d0"/><rect x="344" y="398" width="50" height="72" fill="#93c5fd"/>
+<rect x="430" y="326" width="50" height="144" fill="#bbf7d0"/><rect x="484" y="398" width="50" height="72" fill="#93c5fd"/>
+<rect x="570" y="290" width="50" height="180" fill="#bbf7d0"/><rect x="624" y="398" width="50" height="72" fill="#93c5fd"/>
+<rect x="710" y="254" width="50" height="216" fill="#bbf7d0"/><rect x="764" y="398" width="50" height="72" fill="#93c5fd"/>
+<rect x="850" y="218" width="40" height="252" fill="#bbf7d0"/>
+</g>
+<g font-size="18" text-anchor="middle" fill="#0f172a">
+<text x="175" y="390">2</text><text x="229" y="390">2</text>
+<text x="315" y="354">3</text><text x="369" y="390">2</text>
+<text x="455" y="318">4</text><text x="509" y="390">2</text>
+<text x="595" y="282">5</text><text x="649" y="390">2</text>
+<text x="735" y="246">6</text><text x="789" y="390">2</text>
+<text x="870" y="210">7</text>
+</g>
+<g font-size="16" text-anchor="middle" fill="#475569">
+<text x="202" y="496">k=2</text><text x="342" y="496">k=3</text><text x="482" y="496">k=4</text><text x="622" y="496">k=5</text><text x="762" y="496">k=6</text><text x="872" y="496">k=7</text>
+<text x="202" y="518">12 elem.</text><text x="342" y="518">28 elem.</text><text x="482" y="518">60 elem.</text><text x="622" y="518">124 elem.</text><text x="762" y="518">252 elem.</text><text x="872" y="518">508 elem.</text>
+</g>
+<rect x="640" y="90" width="26" height="20" fill="#bbf7d0" stroke="#334155"/><text x="674" y="107" font-size="16" fill="#0f172a">voraz</text>
+<rect x="750" y="90" width="26" height="20" fill="#93c5fd" stroke="#334155"/><text x="784" y="107" font-size="16" fill="#0f172a">óptimo</text>
+<text x="500" y="546" font-size="16" text-anchor="middle" fill="#475569">Con k = 7 el voraz usa 7 conjuntos y el óptimo 2; la cota teórica es H de 508, cerca de 6,8</text>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>La trampa de la mochila: un óptimo local que ningún intercambio uno a uno abandona</title>
+<desc>Tres objetos con pesos 6, 5 y 5 y valores 7, 5 y 5, capacidad 10. La selección con solo el objeto 1 vale 7 y pesa 6. Añadir un objeto excede la capacidad, y cambiar el objeto 1 por otro baja el valor a 5. La selección con los objetos 2 y 3 vale 10 y pesa 10, y solo se alcanza sacando uno y metiendo dos.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un óptimo local de la mochila: capacidad 10</text>
+<text x="500" y="66" font-size="16" text-anchor="middle" fill="#475569">Objeto 1: peso 6, valor 7. Objetos 2 y 3: peso 5, valor 5 cada uno</text>
+<rect x="60" y="130" width="250" height="150" rx="10" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="185" y="170" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Punto de partida</text>
+<text x="185" y="206" font-size="18" text-anchor="middle" fill="#0f172a">{objeto 1}</text>
+<text x="185" y="236" font-size="18" text-anchor="middle" fill="#0f172a">valor 7, peso 6</text>
+<text x="185" y="262" font-size="16" text-anchor="middle" fill="#475569">óptimo local</text>
+<rect x="390" y="100" width="250" height="80" rx="10" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="515" y="134" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Voltear: añadir el 2</text>
+<text x="515" y="162" font-size="16" text-anchor="middle" fill="#0f172a">peso 11, excede 10</text>
+<rect x="390" y="230" width="250" height="80" rx="10" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="515" y="266" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Cambiar el 1 por el 2</text>
+<text x="515" y="294" font-size="16" text-anchor="middle" fill="#0f172a">valor 5, peor que 7</text>
+<rect x="720" y="130" width="230" height="150" rx="10" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="835" y="170" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Óptimo global</text>
+<text x="835" y="206" font-size="18" text-anchor="middle" fill="#0f172a">{objetos 2 y 3}</text>
+<text x="835" y="236" font-size="18" text-anchor="middle" fill="#0f172a">valor 10, peso 10</text>
+<line x1="310" y1="160" x2="390" y2="140" stroke="#334155" stroke-width="3"/>
+<line x1="310" y1="240" x2="390" y2="270" stroke="#334155" stroke-width="3"/>
+<line x1="310" y1="205" x2="720" y2="205" stroke="#16a34a" stroke-width="4" stroke-dasharray="10 6"/>
+<text x="680" y="198" font-size="16" text-anchor="end" fill="#166534">sacar uno y meter dos</text>
+<rect x="60" y="350" width="890" height="150" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="505" y="388" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Lo que enseña la trampa</text>
+<text x="505" y="422" font-size="16" text-anchor="middle" fill="#475569">Un óptimo local lo es respecto de un vecindario concreto, no de manera absoluta.</text>
+<text x="505" y="450" font-size="16" text-anchor="middle" fill="#475569">Al ampliar el vecindario desaparece esta trampa, pero la búsqueda cuesta más</text>
+<text x="505" y="478" font-size="16" text-anchor="middle" fill="#475569">y siempre queda algún tamaño de instancia con trampas nuevas.</text>
+</svg>

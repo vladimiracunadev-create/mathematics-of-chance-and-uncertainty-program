@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Red de transporte con tres almacenes y cuatro tiendas</title>
+<desc>Grafo bipartito. A la izquierda los almacenes con oferta 20, 30 y 25; a la derecha las tiendas con demanda 10, 25, 15 y 25. Las aristas con flujo en el plan óptimo llevan la cantidad enviada: 20, 10, 15, 5, 5 y 20. El coste total es 585.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Plan óptimo de transporte: coste 585</text>
+<text x="500" y="66" font-size="16" text-anchor="middle" fill="#475569">Cada arista con flujo muestra unidades enviadas; entre paréntesis, coste por unidad</text>
+<line x1="270" y1="150" x2="730" y2="210" stroke="#2563eb" stroke-width="7"/>
+<line x1="270" y1="280" x2="730" y2="120" stroke="#2563eb" stroke-width="4"/>
+<line x1="270" y1="280" x2="730" y2="320" stroke="#2563eb" stroke-width="5"/>
+<line x1="270" y1="280" x2="730" y2="430" stroke="#2563eb" stroke-width="3"/>
+<line x1="270" y1="410" x2="730" y2="210" stroke="#2563eb" stroke-width="3"/>
+<line x1="270" y1="410" x2="730" y2="430" stroke="#2563eb" stroke-width="7"/>
+<rect x="411" y="161" width="104" height="26" rx="5" fill="#ffffff" stroke="#93c5fd"/>
+<text x="463" y="180" font-size="16" text-anchor="middle" fill="#0f172a">20 (6)</text>
+<rect x="411" y="199" width="104" height="26" rx="5" fill="#ffffff" stroke="#93c5fd"/>
+<text x="463" y="218" font-size="16" text-anchor="middle" fill="#0f172a">10 (9)</text>
+<rect x="356" y="278" width="104" height="26" rx="5" fill="#ffffff" stroke="#93c5fd"/>
+<text x="408" y="297" font-size="16" text-anchor="middle" fill="#0f172a">15 (13)</text>
+<rect x="411" y="329" width="104" height="26" rx="5" fill="#ffffff" stroke="#93c5fd"/>
+<text x="496" y="348" font-size="16" text-anchor="middle" fill="#0f172a">5 (7)</text>
+<rect x="356" y="336" width="104" height="26" rx="5" fill="#ffffff" stroke="#93c5fd"/>
+<text x="380" y="355" font-size="16" text-anchor="middle" fill="#0f172a">5 (9)</text>
+<rect x="466" y="407" width="104" height="26" rx="5" fill="#ffffff" stroke="#93c5fd"/>
+<text x="518" y="426" font-size="16" text-anchor="middle" fill="#0f172a">20 (5)</text>
+<rect x="90" y="120" width="180" height="60" rx="10" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="180" y="146" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Almacén 1</text>
+<text x="180" y="170" font-size="16" text-anchor="middle" fill="#0f172a">oferta 20</text>
+<rect x="90" y="250" width="180" height="60" rx="10" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="180" y="276" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Almacén 2</text>
+<text x="180" y="300" font-size="16" text-anchor="middle" fill="#0f172a">oferta 30</text>
+<rect x="90" y="380" width="180" height="60" rx="10" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="180" y="406" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Almacén 3</text>
+<text x="180" y="430" font-size="16" text-anchor="middle" fill="#0f172a">oferta 25</text>
+<rect x="730" y="90" width="180" height="60" rx="10" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="820" y="116" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Tienda 1</text>
+<text x="820" y="140" font-size="16" text-anchor="middle" fill="#0f172a">demanda 10</text>
+<rect x="730" y="180" width="180" height="60" rx="10" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="820" y="206" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Tienda 2</text>
+<text x="820" y="230" font-size="16" text-anchor="middle" fill="#0f172a">demanda 25</text>
+<rect x="730" y="290" width="180" height="60" rx="10" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="820" y="316" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Tienda 3</text>
+<text x="820" y="340" font-size="16" text-anchor="middle" fill="#0f172a">demanda 15</text>
+<rect x="730" y="400" width="180" height="60" rx="10" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="820" y="426" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Tienda 4</text>
+<text x="820" y="450" font-size="16" text-anchor="middle" fill="#0f172a">demanda 25</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#475569">Oferta total 75 = demanda total 75; seis de las doce aristas posibles llevan flujo.</text>
+</svg>

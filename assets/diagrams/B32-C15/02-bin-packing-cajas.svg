@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Empaquetar ocho objetos en cajas de capacidad 100</title>
+<desc>Tres reparticiones de los mismos ocho objetos de tamaños 37, 27, 59, 41, 27, 34, 22 y 47. First Fit y First Fit Decreasing usan cuatro cajas; una repartición óptima usa tres, con cargas 100, 96 y 98.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Las mismas piezas, cuatro cajas o tres</text>
+<text x="500" y="68" font-size="16" text-anchor="middle" fill="#475569">Esquema no a escala: cada número es el tamaño de una pieza; capacidad 100; suma total 294</text>
+<line x1="60" y1="130" x2="940" y2="130" stroke="#b91c1c" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="940" y="122" font-size="16" text-anchor="end" fill="#b91c1c">capacidad 100</text>
+<text x="60" y="95" font-size="18" fill="#0f172a" font-weight="bold">First Fit: 4 cajas</text>
+<rect x="60" y="185" width="70" height="55" fill="#bae6fd" stroke="#334155"/>
+<text x="95" y="217" font-size="16" text-anchor="middle" fill="#0f172a">37</text>
+<rect x="60" y="240" width="70" height="55" fill="#fde68a" stroke="#334155"/>
+<text x="95" y="272" font-size="16" text-anchor="middle" fill="#0f172a">27</text>
+<rect x="60" y="295" width="70" height="55" fill="#fde68a" stroke="#334155"/>
+<text x="95" y="327" font-size="16" text-anchor="middle" fill="#0f172a">27</text>
+<text x="95" y="372" font-size="16" text-anchor="middle" fill="#475569">carga 91</text>
+<rect x="150" y="130" width="70" height="140" fill="#bbf7d0" stroke="#334155"/>
+<text x="185" y="205" font-size="16" text-anchor="middle" fill="#0f172a">59</text>
+<rect x="150" y="270" width="70" height="80" fill="#fecaca" stroke="#334155"/>
+<text x="185" y="315" font-size="16" text-anchor="middle" fill="#0f172a">41</text>
+<text x="185" y="372" font-size="16" text-anchor="middle" fill="#475569">carga 100</text>
+<rect x="240" y="217" width="70" height="80" fill="#e9d5ff" stroke="#334155"/>
+<text x="275" y="262" font-size="16" text-anchor="middle" fill="#0f172a">34</text>
+<rect x="240" y="297" width="70" height="53" fill="#fed7aa" stroke="#334155"/>
+<text x="275" y="329" font-size="16" text-anchor="middle" fill="#0f172a">22</text>
+<text x="275" y="372" font-size="16" text-anchor="middle" fill="#475569">carga 56</text>
+<rect x="330" y="237" width="70" height="113" fill="#ddd6fe" stroke="#334155"/>
+<text x="365" y="300" font-size="16" text-anchor="middle" fill="#0f172a">47</text>
+<text x="365" y="372" font-size="16" text-anchor="middle" fill="#475569">carga 47</text>
+<text x="500" y="95" font-size="18" fill="#0f172a" font-weight="bold">Óptimo: 3 cajas</text>
+<rect x="500" y="130" width="70" height="140" fill="#bbf7d0" stroke="#334155"/>
+<text x="535" y="205" font-size="16" text-anchor="middle" fill="#0f172a">59</text>
+<rect x="500" y="270" width="70" height="80" fill="#fecaca" stroke="#334155"/>
+<text x="535" y="315" font-size="16" text-anchor="middle" fill="#0f172a">41</text>
+<text x="535" y="372" font-size="16" text-anchor="middle" fill="#475569">carga 100</text>
+<rect x="590" y="154" width="70" height="106" fill="#ddd6fe" stroke="#334155"/>
+<text x="625" y="212" font-size="16" text-anchor="middle" fill="#0f172a">47</text>
+<rect x="590" y="260" width="70" height="60" fill="#fde68a" stroke="#334155"/>
+<text x="625" y="295" font-size="16" text-anchor="middle" fill="#0f172a">27</text>
+<rect x="590" y="320" width="70" height="30" fill="#fed7aa" stroke="#334155"/>
+<text x="625" y="341" font-size="16" text-anchor="middle" fill="#0f172a">22</text>
+<text x="625" y="372" font-size="16" text-anchor="middle" fill="#475569">carga 96</text>
+<rect x="680" y="132" width="70" height="86" fill="#bae6fd" stroke="#334155"/>
+<text x="715" y="182" font-size="16" text-anchor="middle" fill="#0f172a">37</text>
+<rect x="680" y="218" width="70" height="78" fill="#e9d5ff" stroke="#334155"/>
+<text x="715" y="262" font-size="16" text-anchor="middle" fill="#0f172a">34</text>
+<rect x="680" y="296" width="70" height="54" fill="#fde68a" stroke="#334155"/>
+<text x="715" y="328" font-size="16" text-anchor="middle" fill="#0f172a">27</text>
+<text x="715" y="372" font-size="16" text-anchor="middle" fill="#475569">carga 98</text>
+<rect x="60" y="410" width="880" height="110" rx="8" fill="#ffffff" stroke="#334155"/>
+<text x="500" y="445" font-size="18" text-anchor="middle" fill="#0f172a">Cota inferior: la suma 294 dividida entre 100 pide al menos 3 cajas.</text>
+<text x="500" y="475" font-size="18" text-anchor="middle" fill="#0f172a">First Fit y First Fit Decreasing usan 4: una caja más que la cota.</text>
+<text x="500" y="505" font-size="16" text-anchor="middle" fill="#475569">Cuando la cota se alcanza, la solución queda certificada como óptima.</text>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Una familia de coberturas en la que la regla voraz pierde</title>
+<desc>Veintiocho elementos en dos filas de catorce. Los bloques verticales b1, b2 y b3 cubren 4, 8 y 16 elementos; las dos filas completas T y B cubren todo con solo dos subconjuntos. La regla voraz elige b3, b2 y b1, es decir, tres; el óptimo es dos.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Dos filas, tres bloques: el voraz elige tres, el óptimo dos</text>
+<text x="500" y="72" font-size="16" text-anchor="middle" fill="#475569">28 elementos; cada cuadrito es un elemento a cubrir</text>
+<rect x="150" y="110" width="100" height="90" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<rect x="250" y="110" width="200" height="90" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<rect x="450" y="110" width="400" height="90" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<rect x="150" y="200" width="100" height="90" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<rect x="250" y="200" width="200" height="90" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<rect x="450" y="200" width="400" height="90" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="200" y="250" font-size="18" text-anchor="middle" fill="#0f172a">b1</text>
+<text x="350" y="250" font-size="18" text-anchor="middle" fill="#0f172a">b2</text>
+<text x="650" y="250" font-size="18" text-anchor="middle" fill="#0f172a">b3</text>
+<text x="130" y="160" font-size="18" text-anchor="end" fill="#0f172a">fila T</text>
+<text x="130" y="250" font-size="18" text-anchor="end" fill="#0f172a">fila B</text>
+<text x="200" y="325" font-size="16" text-anchor="middle" fill="#475569">4 elementos</text>
+<text x="350" y="325" font-size="16" text-anchor="middle" fill="#475569">8 elementos</text>
+<text x="650" y="325" font-size="16" text-anchor="middle" fill="#475569">16 elementos</text>
+<rect x="60" y="355" width="880" height="75" rx="8" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+<text x="500" y="385" font-size="18" text-anchor="middle" fill="#0f172a">Voraz: b3 (16 nuevos), luego b2 (8 nuevos), luego b1 (4 nuevos)</text>
+<text x="500" y="414" font-size="18" text-anchor="middle" fill="#7f1d1d" font-weight="bold">Resultado: 3 subconjuntos</text>
+<rect x="60" y="445" width="880" height="75" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="500" y="475" font-size="18" text-anchor="middle" fill="#0f172a">Óptimo: la fila T completa y la fila B completa (14 elementos cada una)</text>
+<text x="500" y="504" font-size="18" text-anchor="middle" fill="#14532d" font-weight="bold">Resultado: 2 subconjuntos</text>
+</svg>
