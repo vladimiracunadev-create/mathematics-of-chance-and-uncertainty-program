@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cociente entre el VaR de la suma y la suma de los VaR</title>
+<desc>Cociente VaR de la suma de dos riesgos independientes dividido entre la suma de sus VaR. Normales: 0,707. Pareto de índice 2: 0,800 al 99 por ciento y 0,704 al 99,9. Pareto de índice 0,8: 1,231 y 1,272. Por encima de 1 el VaR no es subaditivo: diversificar parece aumentar el riesgo.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">VaR(S) / (VaR(X₁) + VaR(X₂)) con dos riesgos independientes</text>
+<rect x="100" y="70" width="840" height="400" fill="#ffffff" stroke="#cbd5e1"/>
+<g stroke="#e2e8f0" stroke-width="1">
+<line x1="100" y1="95" x2="940" y2="95"/><line x1="100" y1="345" x2="940" y2="345"/><line x1="100" y1="420" x2="940" y2="420"/>
+</g>
+<g font-size="16" fill="#475569" text-anchor="end">
+<text x="92" y="476">0</text><text x="92" y="426">0,2</text><text x="92" y="351">0,5</text><text x="92" y="226">1,0</text><text x="92" y="101">1,5</text>
+</g>
+<line x1="100" y1="220" x2="940" y2="220" stroke="#b91c1c" stroke-width="3" stroke-dasharray="10 6"/>
+<text x="112" y="208" font-size="16" fill="#b91c1c" font-weight="bold">1 = frontera de la subaditividad</text>
+<g>
+<rect x="140" y="293.2" width="100" height="176.8" fill="#16a34a"/>
+<rect x="300" y="270" width="100" height="200" fill="#2563eb"/><rect x="420" y="294" width="100" height="176" fill="#2563eb"/>
+<rect x="600" y="162.2" width="100" height="307.8" fill="#dc2626"/><rect x="720" y="152" width="100" height="318" fill="#dc2626"/>
+</g>
+<g font-size="18" fill="#0f172a" font-weight="bold" text-anchor="middle">
+<text x="190" y="284">0,707</text>
+<text x="350" y="261">0,800</text><text x="470" y="285">0,704</text>
+<text x="650" y="153">1,231</text><text x="770" y="143">1,272</text>
+</g>
+<g font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">
+<text x="190" y="496">Normales</text><text x="410" y="496">Pareto α = 2</text><text x="710" y="496">Pareto α = 0,8</text>
+</g>
+<g font-size="16" fill="#475569" text-anchor="middle">
+<text x="350" y="516">p = 99 %</text><text x="470" y="516">p = 99,9 %</text><text x="650" y="516">p = 99 %</text><text x="770" y="516">p = 99,9 %</text>
+</g>
+<text x="500" y="548" font-size="16" text-anchor="middle" fill="#475569">Con cola muy pesada (media infinita) el VaR de la suma supera a la suma de los VaR.</text>
+</svg>

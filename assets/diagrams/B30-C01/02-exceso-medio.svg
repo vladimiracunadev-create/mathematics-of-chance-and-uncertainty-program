@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Exceso medio sobre un umbral según el tipo de cola</title>
+<desc>Gráfico del exceso medio E(X-u | X>u) en función del umbral u. La normal baja hacia cero, la exponencial se mantiene en uno y la Pareto con índice 2,5 sube en línea recta con pendiente dos tercios.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cuánto se pasa un dato que ya superó el umbral</text>
+<rect x="100" y="60" width="800" height="420" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="420" x2="900" y2="420" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="100" y1="360" x2="900" y2="360" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="100" y1="300" x2="900" y2="300" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="100" y1="240" x2="900" y2="240" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="100" y1="180" x2="900" y2="180" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="100" y1="120" x2="900" y2="120" stroke="#cbd5e1" stroke-width="1"/>
+<text x="92" y="486" font-size="16" text-anchor="end" fill="#0f172a">0</text>
+<text x="92" y="426" font-size="16" text-anchor="end" fill="#0f172a">1</text>
+<text x="92" y="366" font-size="16" text-anchor="end" fill="#0f172a">2</text>
+<text x="92" y="306" font-size="16" text-anchor="end" fill="#0f172a">3</text>
+<text x="92" y="246" font-size="16" text-anchor="end" fill="#0f172a">4</text>
+<text x="92" y="186" font-size="16" text-anchor="end" fill="#0f172a">5</text>
+<text x="92" y="126" font-size="16" text-anchor="end" fill="#0f172a">6</text>
+<text x="100" y="505" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<text x="260" y="505" font-size="16" text-anchor="middle" fill="#0f172a">2</text>
+<text x="420" y="505" font-size="16" text-anchor="middle" fill="#0f172a">4</text>
+<text x="580" y="505" font-size="16" text-anchor="middle" fill="#0f172a">6</text>
+<text x="740" y="505" font-size="16" text-anchor="middle" fill="#0f172a">8</text>
+<text x="900" y="505" font-size="16" text-anchor="middle" fill="#0f172a">10</text>
+<text x="500" y="535" font-size="18" text-anchor="middle" fill="#0f172a">umbral u</text>
+<text x="30" y="270" font-size="18" text-anchor="middle" fill="#0f172a" transform="rotate(-90 30 270)">exceso medio e(u)</text>
+<polyline fill="none" stroke="#1d4ed8" stroke-width="4" points="100,432 180,448 260,458 340,463 420,466 500,469 580,470 740,473 900,474"/>
+<line x1="100" y1="420" x2="900" y2="420" stroke="#15803d" stroke-width="4"/>
+<line x1="180" y1="440" x2="900" y2="80" stroke="#b91c1c" stroke-width="4"/>
+<text x="560" y="458" font-size="18" fill="#1d4ed8" font-weight="bold">Normal: el exceso se encoge</text>
+<text x="560" y="408" font-size="18" fill="#15803d" font-weight="bold">Exponencial: constante, sin memoria</text>
+<text x="330" y="270" font-size="18" fill="#b91c1c" font-weight="bold">Pareto (índice 2,5): el exceso crece con u</text>
+<text x="330" y="294" font-size="16" fill="#0f172a">cada umbral más alto promete un exceso mayor</text>
+</svg>

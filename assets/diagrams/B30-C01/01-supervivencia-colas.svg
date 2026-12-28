@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Funciones de supervivencia de cuatro colas en escala logarítmica</title>
+<desc>Gráfico del opuesto del logaritmo decimal de la probabilidad de superar x, para x entre 0 y 20. La normal cae casi en vertical, la exponencial baja en línea recta y la lognormal y la Pareto con índice 2 bajan muy despacio, de modo que sus colas son pesadas.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cuatro colas, cuatro velocidades de caída</text>
+<rect x="100" y="80" width="800" height="400" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="180" x2="900" y2="180" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="100" y1="280" x2="900" y2="280" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="100" y1="380" x2="900" y2="380" stroke="#cbd5e1" stroke-width="1"/>
+<text x="92" y="86" font-size="16" text-anchor="end" fill="#0f172a">1</text>
+<text x="92" y="186" font-size="16" text-anchor="end" fill="#0f172a">10⁻³</text>
+<text x="92" y="286" font-size="16" text-anchor="end" fill="#0f172a">10⁻⁶</text>
+<text x="92" y="386" font-size="16" text-anchor="end" fill="#0f172a">10⁻⁹</text>
+<text x="92" y="486" font-size="16" text-anchor="end" fill="#0f172a">10⁻¹²</text>
+<text x="100" y="505" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<text x="300" y="505" font-size="16" text-anchor="middle" fill="#0f172a">5</text>
+<text x="500" y="505" font-size="16" text-anchor="middle" fill="#0f172a">10</text>
+<text x="700" y="505" font-size="16" text-anchor="middle" fill="#0f172a">15</text>
+<text x="900" y="505" font-size="16" text-anchor="middle" fill="#0f172a">20</text>
+<text x="500" y="535" font-size="18" text-anchor="middle" fill="#0f172a">umbral x (eje horizontal)</text>
+<text x="30" y="285" font-size="18" text-anchor="middle" fill="#0f172a" transform="rotate(-90 30 285)">P(X &gt; x)</text>
+<polyline fill="none" stroke="#1d4ed8" stroke-width="4" points="100,90 120,97 140,107 160,119 180,135 200,154 220,176 240,201 260,230 280,262 300,298 320,337 340,380 360,427 380,476 400,480"/>
+<polyline fill="none" stroke="#15803d" stroke-width="4" points="100,80 120,87 140,94 160,102 180,109 200,116 220,123 240,131 260,138 280,145 300,152 320,160 340,167 360,174 380,181 400,189 420,196 440,203 460,210 480,218 500,225 520,232 540,239 560,246 580,254 600,261 620,268 640,275 660,283 680,290 700,297 720,304 740,312 760,319 780,326 800,333 820,341 840,348 860,355 880,362 900,370"/>
+<polyline fill="none" stroke="#b45309" stroke-width="4" stroke-dasharray="10 6" points="120,84 140,90 160,96 180,100 200,105 220,109 240,113 260,116 280,119 300,122 320,125 340,128 360,130 380,133 400,135 420,138 440,140 460,142 480,144 500,146 520,148 540,149 560,151 580,153 600,155 620,156 640,158 660,159 680,161 700,162 720,164 740,165 760,167 780,168 800,169 820,171 840,172 860,173 880,174 900,175"/>
+<polyline fill="none" stroke="#b91c1c" stroke-width="4" points="140,80 160,92 180,100 200,107 220,112 240,116 260,120 280,124 300,127 320,129 340,132 360,134 380,136 400,138 420,140 440,142 460,144 480,145 500,147 520,148 540,149 560,151 580,152 600,153 620,154 640,155 660,156 680,157 700,158 720,159 740,160 760,161 780,162 800,163 820,164 840,164 860,165 880,166 900,167"/>
+<text x="420" y="468" font-size="18" fill="#1d4ed8" font-weight="bold">Normal: desaparece cerca de x = 7</text>
+<text x="640" y="345" font-size="18" fill="#15803d" font-weight="bold">Exponencial: recta</text>
+<text x="620" y="200" font-size="18" fill="#b45309" font-weight="bold">Lognormal</text>
+<text x="520" y="124" font-size="18" fill="#b91c1c" font-weight="bold">Pareto con índice 2: cola pesada</text>
+</svg>

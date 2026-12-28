@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cuantiles extremos de una GPD según la forma</title>
+<desc>Nivel que se supera con probabilidad 0,01, 0,001, 0,0001 y 0,00001 para un umbral 100, escala 20 y tasa de excedencia del 5 por ciento, con formas 0, 0,1, 0,2 y 0,3. Con forma 0,3 el nivel de una vez cada cien mil llega a 891,6, frente a 270,3 con forma cero.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cuanto más extremo el cuantil, más pesa la forma</text>
+<rect x="100" y="80" width="800" height="400" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="380" x2="900" y2="380" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="100" y1="280" x2="900" y2="280" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="100" y1="180" x2="900" y2="180" stroke="#cbd5e1" stroke-width="1"/>
+<text x="92" y="486" font-size="16" text-anchor="end" fill="#0f172a">100</text>
+<text x="92" y="386" font-size="16" text-anchor="end" fill="#0f172a">300</text>
+<text x="92" y="286" font-size="16" text-anchor="end" fill="#0f172a">500</text>
+<text x="92" y="186" font-size="16" text-anchor="end" fill="#0f172a">700</text>
+<text x="92" y="86" font-size="16" text-anchor="end" fill="#0f172a">900</text>
+<text x="100" y="505" font-size="16" text-anchor="middle" fill="#0f172a">0,99</text>
+<text x="367" y="505" font-size="16" text-anchor="middle" fill="#0f172a">0,999</text>
+<text x="633" y="505" font-size="16" text-anchor="middle" fill="#0f172a">0,9999</text>
+<text x="900" y="505" font-size="16" text-anchor="middle" fill="#0f172a">0,99999</text>
+<text x="500" y="535" font-size="18" text-anchor="middle" fill="#0f172a">orden del cuantil p (cada paso es diez veces más raro)</text>
+<text x="30" y="280" font-size="18" text-anchor="middle" fill="#0f172a" transform="rotate(-90 30 280)">nivel</text>
+<polyline fill="none" stroke="#15803d" stroke-width="4" points="100,464 233,452 367,441 500,429 633,418 767,406 900,395"/>
+<polyline fill="none" stroke="#1d4ed8" stroke-width="4" points="100,463 233,448 367,432 500,414 633,394 767,371 900,346"/>
+<polyline fill="none" stroke="#b45309" stroke-width="4" points="100,461 233,443 367,421 500,392 633,357 767,312 900,255"/>
+<polyline fill="none" stroke="#b91c1c" stroke-width="4" points="100,459 233,437 367,406 500,361 633,298 767,210 900,84"/>
+<rect x="130" y="100" width="28" height="6" fill="#b91c1c"/>
+<text x="170" y="108" font-size="18" fill="#b91c1c" font-weight="bold">ξ = 0,3: 891,6 en p = 0,99999</text>
+<rect x="130" y="130" width="28" height="6" fill="#b45309"/>
+<text x="170" y="138" font-size="18" fill="#b45309" font-weight="bold">ξ = 0,2: 549,3</text>
+<rect x="130" y="160" width="28" height="6" fill="#1d4ed8"/>
+<text x="170" y="168" font-size="18" fill="#1d4ed8" font-weight="bold">ξ = 0,1: 368,7</text>
+<rect x="130" y="190" width="28" height="6" fill="#15803d"/>
+<text x="170" y="198" font-size="18" fill="#15803d" font-weight="bold">ξ = 0: 270,3</text>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Gráfico de estabilidad del parámetro de forma</title>
+<desc>Estimación de la forma xi para umbrales de 1 a 15 en una muestra sintética, con barras de más y menos un error típico aproximado. La línea horizontal marca el valor verdadero 1/3. Con umbrales bajos las estimaciones se alejan por sesgo; con umbrales altos las barras se ensanchan.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Estabilidad de la forma al subir el umbral</text>
+<rect x="100" y="80" width="800" height="400" fill="#ffffff" stroke="#cbd5e1"/>
+<g stroke="#e2e8f0" stroke-width="1">
+<line x1="100" y1="133.3" x2="900" y2="133.3"/><line x1="100" y1="213.3" x2="900" y2="213.3"/><line x1="100" y1="373.3" x2="900" y2="373.3"/>
+</g>
+<line x1="100" y1="293.3" x2="900" y2="293.3" stroke="#94a3b8" stroke-width="1.5"/>
+<g font-size="16" fill="#475569" text-anchor="end">
+<text x="90" y="299">0</text><text x="90" y="219">0,3</text><text x="90" y="139">0,6</text><text x="90" y="379">−0,3</text>
+</g>
+<g font-size="16" fill="#475569" text-anchor="middle">
+<text x="150" y="504">1</text><text x="200" y="504">2</text><text x="250" y="504">3</text><text x="300" y="504">4</text><text x="350" y="504">5</text><text x="400" y="504">6</text><text x="500" y="504">8</text><text x="600" y="504">10</text><text x="700" y="504">12</text><text x="850" y="504">15</text>
+</g>
+<text x="500" y="530" font-size="16" text-anchor="middle" fill="#475569">umbral u</text>
+<text x="40" y="280" font-size="16" text-anchor="middle" fill="#475569" transform="rotate(-90 40 280)">forma estimada ξ</text>
+<line x1="100" y1="204.4" x2="900" y2="204.4" stroke="#16a34a" stroke-width="3" stroke-dasharray="10 6"/>
+<text x="880" y="196" font-size="16" text-anchor="end" fill="#166534" font-weight="bold">verdad ξ = 1/3</text>
+<g stroke="#334155" stroke-width="2">
+<line x1="150" y1="259.5" x2="150" y2="266.4"/><line x1="200" y1="218.7" x2="200" y2="229.3"/><line x1="250" y1="237.9" x2="250" y2="254.4"/><line x1="300" y1="182.7" x2="300" y2="204"/><line x1="350" y1="205.6" x2="350" y2="237.1"/><line x1="400" y1="226.1" x2="400" y2="267.7"/><line x1="500" y1="211.5" x2="500" y2="271.2"/><line x1="600" y1="172" x2="600" y2="258.4"/><line x1="700" y1="141.9" x2="700" y2="261.9"/><line x1="850" y1="262.1" x2="850" y2="452"/>
+</g>
+<g fill="#2563eb" stroke="#0f172a" stroke-width="1">
+<circle cx="150" cy="262.9" r="6"/><circle cx="200" cy="224" r="6"/><circle cx="250" cy="246.1" r="6"/><circle cx="300" cy="193.3" r="6"/><circle cx="350" cy="221.3" r="6"/><circle cx="400" cy="246.9" r="6"/><circle cx="500" cy="241.3" r="6"/><circle cx="600" cy="215.2" r="6"/><circle cx="700" cy="201.9" r="6"/><circle cx="850" cy="357.1" r="6"/>
+</g>
+<text x="215" y="320" font-size="16" fill="#334155">barras: ± 1 error típico, (1 + ξ)/√k</text>
+<text x="500" y="552" font-size="16" text-anchor="middle" fill="#475569">Una sola muestra es ruidosa: elegir el umbral mirando este gráfico exige criterio, no una regla mecánica.</text>
+</svg>

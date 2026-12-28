@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Crecimiento del valor esperado del máximo con el tamaño de muestra</title>
+<desc>Gráfico con ambos ejes en escala logarítmica: valor esperado del máximo de n observaciones para n entre 10 y 10000. La Pareto de índice 2 sube en línea recta con pendiente un medio, la Pareto de índice 4 con pendiente un cuarto, la exponencial muy despacio y la uniforme se queda pegada a su tope uno.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cuánto crece el mayor dato al añadir datos</text>
+<rect x="100" y="80" width="800" height="400" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="466" x2="900" y2="466" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="100" y1="312" x2="900" y2="312" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="100" y1="159" x2="900" y2="159" stroke="#cbd5e1" stroke-width="1"/>
+<text x="92" y="472" font-size="16" text-anchor="end" fill="#0f172a">1</text>
+<text x="92" y="318" font-size="16" text-anchor="end" fill="#0f172a">10</text>
+<text x="92" y="165" font-size="16" text-anchor="end" fill="#0f172a">100</text>
+<text x="100" y="505" font-size="16" text-anchor="middle" fill="#0f172a">10</text>
+<text x="367" y="505" font-size="16" text-anchor="middle" fill="#0f172a">100</text>
+<text x="633" y="505" font-size="16" text-anchor="middle" fill="#0f172a">1000</text>
+<text x="900" y="505" font-size="16" text-anchor="middle" fill="#0f172a">10000</text>
+<text x="500" y="535" font-size="18" text-anchor="middle" fill="#0f172a">tamaño de la muestra n</text>
+<text x="30" y="280" font-size="18" text-anchor="middle" fill="#0f172a" transform="rotate(-90 30 280)">valor esperado del máximo</text>
+<polyline fill="none" stroke="#b91c1c" stroke-width="4" points="100,349 367,272 633,196 900,119"/>
+<polyline fill="none" stroke="#b45309" stroke-width="4" points="100,412 367,374 633,336 900,297"/>
+<polyline fill="none" stroke="#15803d" stroke-width="4" points="100,393 367,355 633,330 900,312"/>
+<polyline fill="none" stroke="#1d4ed8" stroke-width="4" points="100,471 367,465 633,466 900,466"/>
+<text x="640" y="240" font-size="18" fill="#b91c1c" font-weight="bold">Pareto 2: crece como √n</text>
+<text x="150" y="432" font-size="18" fill="#b45309" font-weight="bold">Pareto, índice 4</text>
+<text x="560" y="410" font-size="18" fill="#15803d" font-weight="bold">Exponencial: crece como ln n</text>
+<text x="420" y="452" font-size="18" fill="#1d4ed8" font-weight="bold">Uniforme en (0, 1): tope en 1</text>
+<text x="130" y="110" font-size="16" fill="#0f172a">Valores en n = 1000: Pareto(2) 56,06 · Pareto(4) 6,89 · exponencial 7,49 · uniforme 0,999</text>
+</svg>

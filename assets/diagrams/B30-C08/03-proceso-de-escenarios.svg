@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Proceso para construir y usar escenarios adversos</title>
+<desc>Seis pasos conectados por flechas: definir la pregunta, elegir factores, calibrar plausibilidad, evaluar la pérdida, invertir el problema y comunicar con las incertidumbres. Un bucle de retorno indica revisar los supuestos.</desc>
+<defs><marker id="f" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Seis pasos para trabajar con escenarios adversos</text>
+<rect x="40" y="90" width="270" height="150" rx="10" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="175" y="125" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">1. La pregunta</text>
+<text x="175" y="160" font-size="16" text-anchor="middle" fill="#0f172a">¿Qué se protege y qué</text>
+<text x="175" y="184" font-size="16" text-anchor="middle" fill="#0f172a">pérdida es intolerable?</text>
+<text x="175" y="208" font-size="16" text-anchor="middle" fill="#0f172a">Fija el colchón K.</text>
+<rect x="365" y="90" width="270" height="150" rx="10" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="500" y="125" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">2. Los factores</text>
+<text x="500" y="160" font-size="16" text-anchor="middle" fill="#0f172a">Elige los choques que</text>
+<text x="500" y="184" font-size="16" text-anchor="middle" fill="#0f172a">mueven la pérdida y</text>
+<text x="500" y="208" font-size="16" text-anchor="middle" fill="#0f172a">cómo se combinan.</text>
+<rect x="690" y="90" width="270" height="150" rx="10" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="825" y="125" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">3. La plausibilidad</text>
+<text x="825" y="160" font-size="16" text-anchor="middle" fill="#0f172a">Mide qué tan extremo es</text>
+<text x="825" y="184" font-size="16" text-anchor="middle" fill="#0f172a">el escenario con una</text>
+<text x="825" y="208" font-size="16" text-anchor="middle" fill="#0f172a">distancia y una cola.</text>
+<rect x="690" y="320" width="270" height="150" rx="10" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="825" y="355" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">4. La pérdida</text>
+<text x="825" y="390" font-size="16" text-anchor="middle" fill="#0f172a">Evalúa la pérdida del</text>
+<text x="825" y="414" font-size="16" text-anchor="middle" fill="#0f172a">escenario y compárala</text>
+<text x="825" y="438" font-size="16" text-anchor="middle" fill="#0f172a">con el colchón.</text>
+<rect x="365" y="320" width="270" height="150" rx="10" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="500" y="355" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">5. El problema inverso</text>
+<text x="500" y="390" font-size="16" text-anchor="middle" fill="#0f172a">Busca el escenario más</text>
+<text x="500" y="414" font-size="16" text-anchor="middle" fill="#0f172a">plausible que agota K</text>
+<text x="500" y="438" font-size="16" text-anchor="middle" fill="#0f172a">y juzga si es creíble.</text>
+<rect x="40" y="320" width="270" height="150" rx="10" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="175" y="355" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">6. La comunicación</text>
+<text x="175" y="390" font-size="16" text-anchor="middle" fill="#0f172a">Informa supuestos, cola</text>
+<text x="175" y="414" font-size="16" text-anchor="middle" fill="#0f172a">elegida y rango de</text>
+<text x="175" y="438" font-size="16" text-anchor="middle" fill="#0f172a">probabilidades.</text>
+<line x1="310" y1="165" x2="360" y2="165" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<line x1="635" y1="165" x2="685" y2="165" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<line x1="825" y1="240" x2="825" y2="315" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<line x1="685" y1="395" x2="640" y2="395" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<line x1="360" y1="395" x2="315" y2="395" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<path d="M175 318 L175 270 L500 270 L500 248" fill="none" stroke="#b91c1c" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#f)"/>
+<text x="500" y="520" font-size="17" text-anchor="middle" fill="#b91c1c">Línea roja: si el escenario no convence, se revisan los factores y la cola.</text>
+</svg>

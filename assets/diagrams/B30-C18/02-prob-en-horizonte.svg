@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Probabilidad de al menos una superación en un horizonte de L años</title>
+<desc>Curvas de la probabilidad de que el nivel de retorno de 10, 50, 100 o 500 años sea superado al menos una vez en L años, para L de 0 a 100. Con T igual a 100 y L igual a 30 la probabilidad es 0,26; con L igual a 100 es 0,63. Con T igual a 10 llega casi a 1 en 30 años.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Un periodo de retorno no es un calendario</text>
+<rect x="120" y="80" width="780" height="400" fill="#ffffff" stroke="#cbd5e1"/>
+<g stroke="#e2e8f0" stroke-width="1">
+<line x1="120" y1="380" x2="900" y2="380"/><line x1="120" y1="280" x2="900" y2="280"/><line x1="120" y1="180" x2="900" y2="180"/>
+<line x1="276" y1="80" x2="276" y2="480"/><line x1="432" y1="80" x2="432" y2="480"/><line x1="588" y1="80" x2="588" y2="480"/><line x1="744" y1="80" x2="744" y2="480"/>
+</g>
+<g font-size="16" fill="#475569" text-anchor="end">
+<text x="110" y="486">0</text><text x="110" y="386">0,25</text><text x="110" y="286">0,5</text><text x="110" y="186">0,75</text><text x="110" y="86">1</text>
+</g>
+<g font-size="16" fill="#475569" text-anchor="middle">
+<text x="120" y="504">0</text><text x="276" y="504">20</text><text x="432" y="504">40</text><text x="588" y="504">60</text><text x="744" y="504">80</text><text x="900" y="504">100</text>
+</g>
+<text x="510" y="530" font-size="16" text-anchor="middle" fill="#475569">horizonte L (años)</text>
+<text x="40" y="280" font-size="16" text-anchor="middle" fill="#475569" transform="rotate(-90 40 280)">P(al menos una superación)</text>
+<polyline fill="none" stroke="#dc2626" stroke-width="3.5" points="120,480 159,316.2 198,219.5 276,128.6 354,97 432,85.9 510,82.1 588,80.7 666,80.3 744,80.1 900,80"/>
+<polyline fill="none" stroke="#f59e0b" stroke-width="3.5" points="120,480 159,441.6 198,406.8 276,347 354,298.2 432,258.3 510,225.7 588,199 666,177.2 744,159.5 822,144.9 900,133"/>
+<polyline fill="none" stroke="#2563eb" stroke-width="3.5" points="120,480 159,460.4 198,441.8 276,407.2 354,375.9 432,347.6 510,322 588,298.9 666,277.9 744,259 822,241.9 900,226.4"/>
+<polyline fill="none" stroke="#16a34a" stroke-width="3.5" points="120,480 159,476 198,472.1 276,464.3 354,456.7 432,449.2 510,441.9 588,434.7 666,427.7 744,420.8 822,414 900,407.4"/>
+<circle cx="354" cy="375.9" r="7" fill="#2563eb" stroke="#0f172a"/>
+<text x="370" y="400" font-size="16" fill="#1e3a8a" font-weight="bold">T = 100, L = 30: 0,26</text>
+<g font-size="16" font-weight="bold">
+<text x="520" y="112" fill="#b91c1c">T = 10</text>
+<text x="700" y="140" fill="#b45309">T = 50</text>
+<text x="700" y="248" fill="#1e3a8a">T = 100</text>
+<text x="700" y="400" fill="#166534">T = 500</text>
+</g>
+<text x="500" y="552" font-size="16" text-anchor="middle" fill="#475569">Con T = 100, en 100 años la probabilidad de verlo es 0,63, no 1.</text>
+</svg>

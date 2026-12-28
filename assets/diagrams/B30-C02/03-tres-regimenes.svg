@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Tres regímenes para el máximo según la cola</title>
+<desc>Tres columnas. Cola ligera exponencial: el máximo crece como el logaritmo de n y su forma límite es la de Gumbel. Cola de potencia: crece como n elevado a uno sobre alfa y la forma límite es la de Fréchet. Dato acotado: el máximo se acerca al tope y la forma límite es de tipo Weibull.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Tres maneras de crecer, tres formas límite</text>
+<rect x="30" y="70" width="300" height="440" fill="#dcfce7" stroke="#15803d" stroke-width="3"/>
+<rect x="350" y="70" width="300" height="440" fill="#fee2e2" stroke="#b91c1c" stroke-width="3"/>
+<rect x="670" y="70" width="300" height="440" fill="#dbeafe" stroke="#1d4ed8" stroke-width="3"/>
+<text x="180" y="105" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Cola exponencial</text>
+<text x="500" y="105" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Cola de potencia</text>
+<text x="820" y="105" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Dato acotado</text>
+<text x="180" y="145" font-size="16" text-anchor="middle" fill="#0f172a">Ejemplo: exponencial</text>
+<text x="500" y="145" font-size="16" text-anchor="middle" fill="#0f172a">Ejemplo: Pareto, índice 2</text>
+<text x="820" y="145" font-size="16" text-anchor="middle" fill="#0f172a">Ejemplo: uniforme (0, 1)</text>
+<text x="180" y="200" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Crece como ln n</text>
+<text x="500" y="200" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Crece como n^(1/α)</text>
+<text x="820" y="200" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Se acerca al tope</text>
+<text x="180" y="250" font-size="16" text-anchor="middle" fill="#0f172a">n = 10: 2,929</text>
+<text x="180" y="278" font-size="16" text-anchor="middle" fill="#0f172a">n = 1000: 7,486</text>
+<text x="180" y="306" font-size="16" text-anchor="middle" fill="#0f172a">n = 10000: 9,788</text>
+<text x="500" y="250" font-size="16" text-anchor="middle" fill="#0f172a">n = 10: 5,675</text>
+<text x="500" y="278" font-size="16" text-anchor="middle" fill="#0f172a">n = 1000: 56,06</text>
+<text x="500" y="306" font-size="16" text-anchor="middle" fill="#0f172a">n = 10000: 177,2</text>
+<text x="820" y="250" font-size="16" text-anchor="middle" fill="#0f172a">n = 10: 0,909</text>
+<text x="820" y="278" font-size="16" text-anchor="middle" fill="#0f172a">n = 1000: 0,999</text>
+<text x="820" y="306" font-size="16" text-anchor="middle" fill="#0f172a">n = 10000: 0,9999</text>
+<text x="180" y="360" font-size="16" text-anchor="middle" fill="#0f172a">cada diez veces más datos,</text>
+<text x="180" y="384" font-size="16" text-anchor="middle" fill="#0f172a">el máximo sube unos 2,3</text>
+<text x="500" y="360" font-size="16" text-anchor="middle" fill="#0f172a">cada cien veces más datos,</text>
+<text x="500" y="384" font-size="16" text-anchor="middle" fill="#0f172a">el máximo se multiplica por 10</text>
+<text x="820" y="360" font-size="16" text-anchor="middle" fill="#0f172a">la distancia al tope baja</text>
+<text x="820" y="384" font-size="16" text-anchor="middle" fill="#0f172a">como 1/(n + 1)</text>
+<text x="180" y="450" font-size="20" text-anchor="middle" fill="#15803d" font-weight="bold">Forma límite: Gumbel</text>
+<text x="500" y="450" font-size="20" text-anchor="middle" fill="#b91c1c" font-weight="bold">Forma límite: Fréchet</text>
+<text x="820" y="450" font-size="20" text-anchor="middle" fill="#1d4ed8" font-weight="bold">Forma límite: Weibull</text>
+<text x="180" y="485" font-size="16" text-anchor="middle" fill="#0f172a">ξ = 0</text>
+<text x="500" y="485" font-size="16" text-anchor="middle" fill="#0f172a">ξ &gt; 0</text>
+<text x="820" y="485" font-size="16" text-anchor="middle" fill="#0f172a">ξ &lt; 0</text>
+</svg>

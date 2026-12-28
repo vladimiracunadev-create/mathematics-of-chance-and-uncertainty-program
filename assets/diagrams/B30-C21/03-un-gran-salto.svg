@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>El principio del gran salto: un solo sumando explica la suma extrema</title>
+<desc>Composición media de una pérdida agregada de dos riesgos independientes cuando supera su VaR del 99,9 por ciento. Con Pareto de índice 2 el mayor sumando aporta el 96,9 por ciento; con índice 0,8 aporta el 99,9 por ciento. El esquema inferior contrasta una suma moderada, repartida entre varios sumandos, con una suma extrema dominada por uno.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Cuando la suma es extrema, manda un solo sumando</text>
+<text x="40" y="95" font-size="18" fill="#0f172a" font-weight="bold">Pareto α = 2</text>
+<rect x="40" y="110" width="900" height="50" fill="#e2e8f0" stroke="#334155" stroke-width="1.5"/>
+<rect x="40" y="110" width="872.1" height="50" fill="#dc2626"/>
+<text x="476" y="143" font-size="18" fill="#ffffff" text-anchor="middle" font-weight="bold">mayor sumando: 96,9 %</text>
+<text x="926" y="143" font-size="14" fill="#0f172a" text-anchor="middle">3,1</text>
+<text x="40" y="215" font-size="18" fill="#0f172a" font-weight="bold">Pareto α = 0,8</text>
+<rect x="40" y="230" width="900" height="50" fill="#e2e8f0" stroke="#334155" stroke-width="1.5"/>
+<rect x="40" y="230" width="899.1" height="50" fill="#dc2626"/>
+<text x="490" y="263" font-size="18" fill="#ffffff" text-anchor="middle" font-weight="bold">mayor sumando: 99,9 %</text>
+<text x="500" y="320" font-size="16" text-anchor="middle" fill="#475569">Condición: la suma supera su VaR del 99,9 %; 400 casos en cada simulación.</text>
+<line x1="40" y1="345" x2="960" y2="345" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="250" y="380" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">Suma moderada: varios aportan</text>
+<g stroke="#1d4ed8" stroke-width="2" fill="#93c5fd">
+<rect x="90" y="440" width="40" height="70"/><rect x="140" y="420" width="40" height="90"/><rect x="190" y="450" width="40" height="60"/><rect x="240" y="430" width="40" height="80"/><rect x="290" y="445" width="40" height="65"/><rect x="340" y="435" width="40" height="75"/>
+</g>
+<text x="250" y="535" font-size="16" text-anchor="middle" fill="#475569">ninguno domina; promediar ayuda</text>
+<text x="740" y="380" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">Suma extrema: uno aporta casi todo</text>
+<g stroke="#1d4ed8" stroke-width="2" fill="#93c5fd">
+<rect x="590" y="495" width="40" height="15"/><rect x="640" y="490" width="40" height="20"/><rect x="690" y="498" width="40" height="12"/><rect x="740" y="492" width="40" height="18"/><rect x="790" y="496" width="40" height="14"/>
+</g>
+<rect x="840" y="395" width="50" height="115" fill="#dc2626" stroke="#7f1d1d" stroke-width="2"/>
+<text x="740" y="535" font-size="16" text-anchor="middle" fill="#475569">promediar no reduce el riesgo de cola</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Serie sintética con umbral, excedencias y agrupaciones</title>
+<desc>Serie temporal sintética que fluctúa por debajo de un umbral u. Cinco puntos la superan: dos agrupaciones consecutivas, de tres y de dos puntos, y una excedencia aislada. Cada excedencia se mide como la altura sobre el umbral.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Excedencias de un umbral en una serie</text>
+<line x1="80" y1="480" x2="940" y2="480" stroke="#334155" stroke-width="2"/>
+<line x1="80" y1="80" x2="80" y2="480" stroke="#334155" stroke-width="2"/>
+<text x="510" y="520" font-size="16" text-anchor="middle" fill="#475569">tiempo (días de una serie sintética)</text>
+<text x="40" y="280" font-size="16" text-anchor="middle" fill="#475569" transform="rotate(-90 40 280)">valor observado</text>
+<line x1="80" y1="220" x2="940" y2="220" stroke="#b91c1c" stroke-width="2" stroke-dasharray="10 6"/>
+<text x="930" y="208" font-size="18" text-anchor="end" fill="#b91c1c" font-weight="bold">umbral u</text>
+<polyline fill="none" stroke="#2563eb" stroke-width="2.5" points="90,400 125,370 160,390 195,340 230,360 265,310 300,330 335,290 370,350 405,320 440,200 475,170 510,190 545,300 580,330 615,280 650,340 685,310 720,205 755,175 790,290 825,340 860,300 895,350 930,380"/>
+<g fill="#2563eb">
+<circle cx="90" cy="400" r="4"/><circle cx="125" cy="370" r="4"/><circle cx="160" cy="390" r="4"/><circle cx="195" cy="340" r="4"/><circle cx="230" cy="360" r="4"/><circle cx="265" cy="310" r="4"/><circle cx="300" cy="330" r="4"/><circle cx="335" cy="290" r="4"/><circle cx="370" cy="350" r="4"/><circle cx="405" cy="320" r="4"/>
+<circle cx="545" cy="300" r="4"/><circle cx="580" cy="330" r="4"/><circle cx="615" cy="280" r="4"/><circle cx="650" cy="340" r="4"/><circle cx="685" cy="310" r="4"/>
+<circle cx="790" cy="290" r="4"/><circle cx="825" cy="340" r="4"/><circle cx="860" cy="300" r="4"/><circle cx="895" cy="350" r="4"/><circle cx="930" cy="380" r="4"/>
+</g>
+<g fill="#dc2626" stroke="#7f1d1d" stroke-width="1.5">
+<circle cx="440" cy="200" r="7"/><circle cx="475" cy="170" r="7"/><circle cx="510" cy="190" r="7"/>
+<circle cx="720" cy="205" r="7"/><circle cx="755" cy="175" r="7"/>
+</g>
+<g stroke="#dc2626" stroke-width="3">
+<line x1="440" y1="220" x2="440" y2="200"/><line x1="475" y1="220" x2="475" y2="170"/><line x1="510" y1="220" x2="510" y2="190"/>
+<line x1="720" y1="220" x2="720" y2="205"/><line x1="755" y1="220" x2="755" y2="175"/>
+</g>
+<path d="M432 140 L432 130 L518 130 L518 140" fill="none" stroke="#0f172a" stroke-width="2"/>
+<text x="475" y="116" font-size="16" text-anchor="middle" fill="#0f172a">agrupación 1: 3 días seguidos</text>
+<path d="M712 150 L712 140 L763 140 L763 150" fill="none" stroke="#0f172a" stroke-width="2"/>
+<text x="738" y="116" font-size="16" text-anchor="middle" fill="#0f172a">agrupación 2: 2 días</text>
+<text x="475" y="252" font-size="16" text-anchor="middle" fill="#7f1d1d">excesos y_i = x_i − u</text>
+<text x="500" y="552" font-size="16" text-anchor="middle" fill="#475569">Cinco días superan u, pero solo hay dos eventos independientes.</text>
+</svg>

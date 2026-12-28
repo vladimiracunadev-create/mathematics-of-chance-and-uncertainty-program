@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Niveles de retorno de tres GEV según el periodo de retorno</title>
+<desc>Nivel superado una vez cada T bloques, con T en escala logarítmica de 2 a 1000, para una GEV de posición 50 y escala 10. Con forma negativa la curva se aplana hacia un tope de 100, con forma cero es una recta y con forma 0,2 se curva hacia arriba y llega a 199 en T igual a 1000.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Nivel de retorno según el periodo de retorno</text>
+<rect x="100" y="80" width="800" height="400" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="380" x2="900" y2="380" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="100" y1="280" x2="900" y2="280" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="100" y1="180" x2="900" y2="180" stroke="#cbd5e1" stroke-width="1"/>
+<text x="92" y="486" font-size="16" text-anchor="end" fill="#0f172a">40</text>
+<text x="92" y="386" font-size="16" text-anchor="end" fill="#0f172a">80</text>
+<text x="92" y="286" font-size="16" text-anchor="end" fill="#0f172a">120</text>
+<text x="92" y="186" font-size="16" text-anchor="end" fill="#0f172a">160</text>
+<text x="92" y="86" font-size="16" text-anchor="end" fill="#0f172a">200</text>
+<text x="100" y="505" font-size="16" text-anchor="middle" fill="#0f172a">2</text>
+<text x="397" y="505" font-size="16" text-anchor="middle" fill="#0f172a">10</text>
+<text x="693" y="505" font-size="16" text-anchor="middle" fill="#0f172a">100</text>
+<text x="900" y="505" font-size="16" text-anchor="middle" fill="#0f172a">1000</text>
+<text x="500" y="535" font-size="18" text-anchor="middle" fill="#0f172a">periodo de retorno T (bloques, escala logarítmica)</text>
+<text x="30" y="280" font-size="18" text-anchor="middle" fill="#0f172a" transform="rotate(-90 30 280)">nivel de retorno</text>
+<polyline fill="none" stroke="#b91c1c" stroke-width="4" points="100,445 152,430 218,411 307,384 397,354 515,307 604,266 693,220 811,147 900,82"/>
+<polyline fill="none" stroke="#15803d" stroke-width="4" points="100,446 152,432 218,418 307,399 397,381 515,357 604,340 693,323 811,300 900,282"/>
+<polyline fill="none" stroke="#1d4ed8" stroke-width="4" points="100,446 152,434 218,423 307,410 397,399 515,387 604,380 693,373 811,366 900,361"/>
+<line x1="100" y1="340" x2="900" y2="340" stroke="#1d4ed8" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="130" y="332" font-size="16" fill="#1d4ed8">tope 100 (ξ negativa)</text>
+<rect x="130" y="100" width="28" height="6" fill="#b91c1c"/>
+<text x="170" y="108" font-size="18" fill="#b91c1c" font-weight="bold">ξ = 0,2: curva hacia arriba, 199 en T = 1000</text>
+<rect x="130" y="130" width="28" height="6" fill="#15803d"/>
+<text x="170" y="138" font-size="18" fill="#15803d" font-weight="bold">ξ = 0: recta, 119 en T = 1000</text>
+<rect x="130" y="160" width="28" height="6" fill="#1d4ed8"/>
+<text x="170" y="168" font-size="18" fill="#1d4ed8" font-weight="bold">ξ = -0,2: se aplana, 87 en T = 1000</text>
+</svg>

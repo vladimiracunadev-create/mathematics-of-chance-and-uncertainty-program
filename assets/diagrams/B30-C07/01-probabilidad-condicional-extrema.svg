@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Probabilidad de que una variable sea extrema sabiendo que la otra lo es</title>
+<desc>Probabilidad condicional de superar el cuantil q de la segunda variable sabiendo que la primera superó el suyo, para q igual a 0,9, 0,99 y 0,999, con correlación 0,7. En la normal baja de 0,464 a 0,263 y a 0,149. En la t con tres grados de libertad se mantiene cerca de 0,45, cercana al coeficiente teórico 0,448.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La correlación es la misma, la cola no</text>
+<rect x="100" y="80" width="800" height="400" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="347" x2="900" y2="347" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="100" y1="213" x2="900" y2="213" stroke="#cbd5e1" stroke-width="1"/>
+<text x="92" y="486" font-size="16" text-anchor="end" fill="#0f172a">0</text>
+<text x="92" y="353" font-size="16" text-anchor="end" fill="#0f172a">0,2</text>
+<text x="92" y="219" font-size="16" text-anchor="end" fill="#0f172a">0,4</text>
+<text x="92" y="86" font-size="16" text-anchor="end" fill="#0f172a">0,6</text>
+<text x="200" y="505" font-size="16" text-anchor="middle" fill="#0f172a">q = 0,9</text>
+<text x="500" y="505" font-size="16" text-anchor="middle" fill="#0f172a">q = 0,99</text>
+<text x="800" y="505" font-size="16" text-anchor="middle" fill="#0f172a">q = 0,999</text>
+<text x="500" y="535" font-size="18" text-anchor="middle" fill="#0f172a">cuantil q (cada paso es diez veces más extremo)</text>
+<text x="30" y="280" font-size="18" text-anchor="middle" fill="#0f172a" transform="rotate(-90 30 280)">P(Y supera su cuantil | X supera el suyo)</text>
+<line x1="100" y1="181" x2="900" y2="181" stroke="#b91c1c" stroke-width="2" stroke-dasharray="8 6"/>
+<polyline fill="none" stroke="#1d4ed8" stroke-width="4" points="200,171 500,305 800,381"/>
+<polyline fill="none" stroke="#b91c1c" stroke-width="4" points="200,125 500,169 800,184"/>
+<circle cx="200" cy="171" r="7" fill="#1d4ed8"/>
+<circle cx="500" cy="305" r="7" fill="#1d4ed8"/>
+<circle cx="800" cy="381" r="7" fill="#1d4ed8"/>
+<circle cx="200" cy="125" r="7" fill="#b91c1c"/>
+<circle cx="500" cy="169" r="7" fill="#b91c1c"/>
+<circle cx="800" cy="184" r="7" fill="#b91c1c"/>
+<text x="215" y="190" font-size="16" fill="#1d4ed8" font-weight="bold">0,464</text>
+<text x="515" y="325" font-size="16" fill="#1d4ed8" font-weight="bold">0,263</text>
+<text x="815" y="402" font-size="16" fill="#1d4ed8" font-weight="bold">0,149</text>
+<text x="215" y="115" font-size="16" fill="#b91c1c" font-weight="bold">0,532</text>
+<text x="515" y="154" font-size="16" fill="#b91c1c" font-weight="bold">0,467</text>
+<text x="815" y="172" font-size="16" fill="#b91c1c" font-weight="bold">0,444</text>
+<rect x="540" y="395" width="28" height="6" fill="#1d4ed8"/>
+<text x="580" y="403" font-size="18" fill="#1d4ed8" font-weight="bold">Normal bivariante</text>
+<rect x="540" y="425" width="28" height="6" fill="#b91c1c"/>
+<text x="580" y="433" font-size="18" fill="#b91c1c" font-weight="bold">t con 3 grados (raya: λ = 0,448)</text>
+<text x="400" y="460" font-size="16" fill="#0f172a">correlación 0,7 en ambas</text>
+</svg>

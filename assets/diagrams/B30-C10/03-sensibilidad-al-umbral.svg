@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Sensibilidad de la probabilidad extrapolada al umbral elegido</title>
+<desc>Barras horizontales en escala logarítmica para la probabilidad de superar 50 en una cola lognormal. El valor verdadero es 4,6 por cien mil. Ajustar una cola Pareto desde el cuantil 0,90 da 4,2 por diez mil, desde el 0,95 da 2,3 por diez mil y desde el 0,99 da 9,5 por cien mil.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La misma muestra, tres umbrales, tres respuestas</text>
+<text x="500" y="68" font-size="16" text-anchor="middle" fill="#475569">Probabilidad extrapolada de superar 50, escala logarítmica</text>
+<line x1="250" y1="110" x2="250" y2="430" stroke="#334155" stroke-width="1"/>
+<line x1="575" y1="110" x2="575" y2="430" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="900" y1="110" x2="900" y2="430" stroke="#cbd5e1" stroke-width="1"/>
+<text x="250" y="458" font-size="16" text-anchor="middle" fill="#475569">0,00001</text>
+<text x="575" y="458" font-size="16" text-anchor="middle" fill="#475569">0,0001</text>
+<text x="900" y="458" font-size="16" text-anchor="middle" fill="#475569">0,001</text>
+<text x="235" y="150" font-size="17" text-anchor="end" fill="#0f172a">Verdadero (lognormal)</text>
+<rect x="250" y="125" width="215" height="40" fill="#94a3b8" stroke="#334155"/>
+<text x="478" y="152" font-size="17" fill="#0f172a">0,000046</text>
+<text x="235" y="235" font-size="17" text-anchor="end" fill="#0f172a">Umbral 0,99 (alfa 3,01)</text>
+<rect x="250" y="210" width="318" height="40" fill="#38bdf8" stroke="#334155"/>
+<text x="580" y="237" font-size="17" fill="#0f172a">0,000095</text>
+<text x="235" y="320" font-size="17" text-anchor="end" fill="#0f172a">Umbral 0,95 (alfa 2,39)</text>
+<rect x="250" y="295" width="444" height="40" fill="#f59e0b" stroke="#334155"/>
+<text x="706" y="322" font-size="17" fill="#0f172a">0,00023</text>
+<text x="235" y="405" font-size="17" text-anchor="end" fill="#0f172a">Umbral 0,90 (alfa 2,10)</text>
+<rect x="250" y="380" width="527" height="40" fill="#ef4444" stroke="#334155"/>
+<text x="789" y="407" font-size="17" fill="#0f172a">0,00042</text>
+<text x="500" y="510" font-size="17" text-anchor="middle" fill="#0f172a">Un umbral demasiado bajo ajusta el cuerpo y no la cola: sobreestima unas nueve veces.</text>
+</svg>

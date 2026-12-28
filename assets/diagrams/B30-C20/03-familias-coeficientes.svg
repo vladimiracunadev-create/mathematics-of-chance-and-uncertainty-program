@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Coeficientes de dependencia de cola de familias de cópulas</title>
+<desc>Tabla gráfica con los coeficientes de dependencia de cola inferior y superior de la independencia, la gaussiana, la t con 4 grados de libertad, la de Clayton, la de Gumbel y la comonótona, todas con tau de Kendall 0,49 salvo la independencia y la comonótona. Gaussiana 0 y 0; t 0,39 y 0,39; Clayton 0,70 y 0; Gumbel 0 y 0,58; comonótona 1 y 1.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Dependencia de cola de cada familia (tau = 0,49)</text>
+<g font-size="18" font-weight="bold" fill="#0f172a">
+<text x="40" y="88">Familia</text><text x="330" y="88">Cola inferior λ_L</text><text x="670" y="88">Cola superior λ_U</text>
+</g>
+<line x1="30" y1="100" x2="970" y2="100" stroke="#334155" stroke-width="2"/>
+<g font-size="18" fill="#0f172a">
+<text x="40" y="150">Independencia</text><text x="40" y="220">Gaussiana (ρ = 0,7)</text><text x="40" y="290">t con 4 g. l. (ρ = 0,7)</text><text x="40" y="360">Clayton (θ = 1,95)</text><text x="40" y="430">Gumbel (θ = 1,97)</text><text x="40" y="500">Comonótona</text>
+</g>
+<g fill="#e2e8f0">
+<rect x="330" y="130" width="300" height="28"/><rect x="330" y="200" width="300" height="28"/><rect x="330" y="270" width="300" height="28"/><rect x="330" y="340" width="300" height="28"/><rect x="330" y="410" width="300" height="28"/><rect x="330" y="480" width="300" height="28"/>
+<rect x="670" y="130" width="300" height="28"/><rect x="670" y="200" width="300" height="28"/><rect x="670" y="270" width="300" height="28"/><rect x="670" y="340" width="300" height="28"/><rect x="670" y="410" width="300" height="28"/><rect x="670" y="480" width="300" height="28"/>
+</g>
+<g fill="#dc2626">
+<rect x="330" y="270" width="117" height="28"/><rect x="330" y="340" width="210" height="28"/><rect x="330" y="480" width="300" height="28"/>
+<rect x="670" y="270" width="117" height="28"/><rect x="670" y="410" width="174" height="28"/><rect x="670" y="480" width="300" height="28"/>
+</g>
+<g font-size="18" font-weight="bold" fill="#0f172a" text-anchor="middle">
+<text x="480" y="152" fill="#0f172a">0</text><text x="480" y="222">0</text><text x="400" y="292" fill="#ffffff">0,39</text><text x="420" y="362" fill="#ffffff">0,70</text><text x="480" y="432">0</text><text x="480" y="502" fill="#ffffff">1</text>
+<text x="820" y="152">0</text><text x="820" y="222">0</text><text x="740" y="292" fill="#ffffff">0,39</text><text x="820" y="362">0</text><text x="760" y="432" fill="#ffffff">0,58</text><text x="820" y="502" fill="#ffffff">1</text>
+</g>
+<text x="500" y="540" font-size="16" text-anchor="middle" fill="#475569">Asociación media idéntica no implica colas iguales: la tau no mide la cola.</text>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Compromiso entre sesgo y varianza al elegir el umbral</title>
+<desc>Resultados de 200 réplicas para cinco umbrales. El valor absoluto del sesgo es grande con umbral 1 y casi nulo con umbral 5; la desviación típica crece con el umbral. El error cuadrático medio, su raíz, es mínimo con umbral 2 y vuelve a crecer con umbrales altos.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Sesgo y varianza: el umbral intermedio</text>
+<rect x="100" y="80" width="800" height="400" fill="#ffffff" stroke="#cbd5e1"/>
+<g stroke="#e2e8f0" stroke-width="1">
+<line x1="100" y1="147" x2="900" y2="147"/><line x1="100" y1="213" x2="900" y2="213"/><line x1="100" y1="280" x2="900" y2="280"/><line x1="100" y1="347" x2="900" y2="347"/><line x1="100" y1="413" x2="900" y2="413"/>
+</g>
+<g font-size="16" fill="#475569" text-anchor="end">
+<text x="90" y="486">0</text><text x="90" y="419">0,1</text><text x="90" y="353">0,2</text><text x="90" y="286">0,3</text><text x="90" y="219">0,4</text><text x="90" y="153">0,5</text>
+</g>
+<g font-size="16" fill="#475569" text-anchor="middle">
+<text x="170" y="504">u = 1</text><text x="345" y="504">u = 2</text><text x="520" y="504">u = 5</text><text x="695" y="504">u = 8</text><text x="870" y="504">u = 12</text>
+</g>
+<text x="40" y="280" font-size="16" text-anchor="middle" fill="#475569" transform="rotate(-90 40 280)">error en la forma ξ</text>
+<polyline fill="none" stroke="#dc2626" stroke-width="3" points="170,346 345,436 520,478.7 695,452 870,358"/>
+<polyline fill="none" stroke="#2563eb" stroke-width="3" points="170,460 345,452.7 520,408.7 695,338 870,121.3"/>
+<polyline fill="none" stroke="#0f172a" stroke-width="3" stroke-dasharray="10 6" points="170,344.7 345,428 520,408.7 695,335.3 870,100.6"/>
+<g fill="#dc2626"><circle cx="170" cy="346" r="6"/><circle cx="345" cy="436" r="6"/><circle cx="520" cy="478.7" r="6"/><circle cx="695" cy="452" r="6"/><circle cx="870" cy="358" r="6"/></g>
+<g fill="#2563eb"><circle cx="170" cy="460" r="6"/><circle cx="345" cy="452.7" r="6"/><circle cx="520" cy="408.7" r="6"/><circle cx="695" cy="338" r="6"/><circle cx="870" cy="121.3" r="6"/></g>
+<g fill="#0f172a"><circle cx="170" cy="344.7" r="5"/><circle cx="345" cy="428" r="5"/><circle cx="520" cy="408.7" r="5"/><circle cx="695" cy="335.3" r="5"/><circle cx="870" cy="100.6" r="5"/></g>
+<rect x="130" y="96" width="330" height="96" rx="6" fill="#ffffff" stroke="#94a3b8"/>
+<line x1="144" y1="118" x2="172" y2="118" stroke="#dc2626" stroke-width="3"/><text x="182" y="124" font-size="16" fill="#0f172a">|sesgo| (error sistemático)</text>
+<line x1="144" y1="146" x2="172" y2="146" stroke="#2563eb" stroke-width="3"/><text x="182" y="152" font-size="16" fill="#0f172a">desviación típica (azar)</text>
+<line x1="144" y1="174" x2="172" y2="174" stroke="#0f172a" stroke-width="3" stroke-dasharray="8 5"/><text x="182" y="180" font-size="16" fill="#0f172a">raíz del error cuadrático</text>
+<text x="500" y="552" font-size="16" text-anchor="middle" fill="#475569">Umbral bajo: sesgo; umbral alto: azar. El mejor compromiso queda en medio.</text>
+</svg>

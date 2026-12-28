@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Muestreo ingenuo y muestreo por importancia para una cola rara</title>
+<desc>Dos campanas de Gauss. La azul, centrada en 0, es la distribución original; casi nunca produce valores mayores que 4. La naranja, centrada en 4, es la distribución auxiliar, que pone la mitad de sus muestras en la región de interés. Una línea vertical marca el umbral 4.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Dónde caen las muestras: original frente a desplazada</text>
+<line x1="60" y1="440" x2="940" y2="440" stroke="#334155" stroke-width="2"/>
+<polyline points="80,436 99,433 118,426 137,415 156,397 175,371 195,336 214,294 233,246 252,199 271,158 290,131 309,121 328,131 347,158 366,199 385,246 405,294 424,336 443,371 462,397 481,415 500,426 519,433 538,436 557,438 576,439 595,440 615,440" fill="none" stroke="#0369a1" stroke-width="4"/>
+<polyline points="347,439 366,438 385,436 405,433 424,426 443,415 462,397 481,371 500,336 519,294 538,246 557,199 576,158 595,131 615,121 634,131 653,158 672,199 691,246 710,294 729,336 748,371 767,397 786,415 805,426 825,433 844,436 863,438 882,439 901,440" fill="none" stroke="#ea580c" stroke-width="4"/>
+<line x1="615" y1="100" x2="615" y2="440" stroke="#b91c1c" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="627" y="112" font-size="17" fill="#b91c1c" font-weight="bold">umbral u = 4</text>
+<text x="309" y="108" font-size="17" text-anchor="middle" fill="#0369a1" font-weight="bold">N(0, 1)</text>
+<text x="800" y="262" font-size="17" text-anchor="middle" fill="#ea580c" font-weight="bold">N(4, 1)</text>
+<text x="309" y="470" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<text x="615" y="470" font-size="16" text-anchor="middle" fill="#0f172a">4</text>
+<text x="80" y="470" font-size="16" text-anchor="middle" fill="#0f172a">-3</text>
+<text x="920" y="470" font-size="16" text-anchor="middle" fill="#0f172a">8</text>
+<text x="500" y="505" font-size="16" text-anchor="middle" fill="#0f172a">Original: 1 muestra de cada 31.600 supera 4. Desplazada: 1 de cada 2.</text>
+<text x="500" y="531" font-size="16" text-anchor="middle" fill="#475569">Cada muestra desplazada se corrige con el peso exp(-4x + 8) para recuperar la probabilidad original.</text>
+</svg>

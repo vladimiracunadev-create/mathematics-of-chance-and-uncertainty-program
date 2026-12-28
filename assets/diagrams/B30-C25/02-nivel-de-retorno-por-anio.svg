@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Nivel de retorno de 100 años según el año, con y sin tendencia</title>
+<desc>Tres líneas. El nivel estacionario estimado es 92 en todos los años. El nivel verdadero sube de 96 en el año 0 a 100,5 en el año 30, 104,9 en el año 59 y 109,5 en el año 90. El nivel estimado con tendencia sube de 79,7 a 86,8, 93,6 y 100,9. Después del año 59 todo es extrapolación.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="34" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">El nivel de 1 en 100 depende del año y también del ajuste</text>
+<text x="500" y="60" font-size="16" text-anchor="middle" fill="#475569">Resultados del laboratorio con una sola serie de 60 años</text>
+<line x1="100" y1="500" x2="900" y2="500" stroke="#0f172a" stroke-width="2"/>
+<line x1="100" y1="100" x2="100" y2="500" stroke="#0f172a" stroke-width="2"/>
+<g font-size="16" fill="#0f172a" text-anchor="end">
+<text x="92" y="506">70</text>
+<text x="92" y="406">80</text>
+<text x="92" y="306">90</text>
+<text x="92" y="206">100</text>
+<text x="92" y="106">110</text>
+</g>
+<g font-size="16" fill="#0f172a" text-anchor="middle">
+<text x="100" y="524">año 0</text>
+<text x="360" y="524">año 30</text>
+<text x="611" y="524">año 59</text>
+<text x="880" y="524">año 90</text>
+</g>
+<rect x="611" y="80" width="289" height="420" fill="#fef3c7" fill-opacity="0.55"/>
+<line x1="611" y1="80" x2="611" y2="500" stroke="#b45309" stroke-width="2" stroke-dasharray="7 6"/>
+<text x="755" y="102" font-size="17" font-weight="bold" fill="#92400e" text-anchor="middle">más allá de los datos</text>
+<line x1="100" y1="300" x2="880" y2="300" stroke="#b45309" stroke-width="4"/>
+<polyline points="100,240 360,195 611,151 880,105" fill="none" stroke="#b91c1c" stroke-width="4"/>
+<polyline points="100,403 360,332 611,264 880,191" fill="none" stroke="#15803d" stroke-width="4"/>
+<g fill="#b91c1c"><circle cx="100" cy="240" r="6"/><circle cx="360" cy="195" r="6"/><circle cx="611" cy="151" r="6"/><circle cx="880" cy="105" r="6"/></g>
+<g fill="#15803d"><circle cx="100" cy="403" r="6"/><circle cx="360" cy="332" r="6"/><circle cx="611" cy="264" r="6"/><circle cx="880" cy="191" r="6"/></g>
+<g font-size="17" font-weight="bold">
+<text x="116" y="228" fill="#b91c1c">verdad: 96,0</text>
+<text x="116" y="288" fill="#b45309">estacionario: 92,0 en todos los años</text>
+<text x="116" y="428" fill="#15803d">con tendencia: 79,7</text>
+<text x="620" y="130" fill="#b91c1c" font-size="16">105</text>
+<text x="880" y="108" fill="#b91c1c" text-anchor="end" font-size="16">109,5</text>
+<text x="880" y="215" fill="#15803d" text-anchor="end" font-size="16">100,9</text>
+</g>
+<text x="500" y="548" font-size="17" text-anchor="middle" fill="#0f172a">El ajuste con tendencia parte bajo la verdad porque estimó una pendiente de 0,235 en lugar de 0,15.</text>
+</svg>

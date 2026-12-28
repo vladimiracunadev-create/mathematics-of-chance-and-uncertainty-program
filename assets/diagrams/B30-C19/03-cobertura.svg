@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cobertura real de los intervalos nominales del 95 por ciento</title>
+<desc>Cobertura observada en 300 réplicas para el nivel de retorno de 100 años. Con 20 máximos, el método delta cubre 0,893 y la verosimilitud perfilada 0,947. Con 50 máximos ambos cubren 0,933. La línea marca el nivel nominal 0,95.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Cobertura real frente a la nominal (95 %)</text>
+<rect x="120" y="70" width="780" height="400" fill="#ffffff" stroke="#cbd5e1"/>
+<g stroke="#e2e8f0" stroke-width="1">
+<line x1="120" y1="150" x2="900" y2="150"/><line x1="120" y1="230" x2="900" y2="230"/><line x1="120" y1="310" x2="900" y2="310"/><line x1="120" y1="390" x2="900" y2="390"/>
+</g>
+<g font-size="16" fill="#475569" text-anchor="end">
+<text x="110" y="476">0,75</text><text x="110" y="396">0,80</text><text x="110" y="316">0,85</text><text x="110" y="236">0,90</text><text x="110" y="156">0,95</text>
+</g>
+<line x1="120" y1="150" x2="900" y2="150" stroke="#16a34a" stroke-width="3" stroke-dasharray="10 6"/>
+<text x="890" y="140" font-size="16" text-anchor="end" fill="#166534" font-weight="bold">nominal 0,95</text>
+<g>
+<rect x="220" y="241.2" width="120" height="228.8" fill="#7c3aed"/><rect x="360" y="154.8" width="120" height="315.2" fill="#15803d"/>
+<rect x="580" y="177.2" width="120" height="292.8" fill="#7c3aed"/><rect x="720" y="177.2" width="120" height="292.8" fill="#15803d"/>
+</g>
+<g font-size="18" fill="#0f172a" font-weight="bold" text-anchor="middle">
+<text x="280" y="233">0,893</text><text x="420" y="132">0,947</text>
+<text x="640" y="170">0,933</text><text x="780" y="170">0,933</text>
+<text x="350" y="500">n = 20 máximos</text><text x="710" y="500">n = 50 máximos</text>
+</g>
+<rect x="150" y="82" width="20" height="16" fill="#7c3aed"/><text x="178" y="96" font-size="16" fill="#0f172a">delta (Wald)</text>
+<rect x="150" y="106" width="20" height="16" fill="#15803d"/><text x="178" y="120" font-size="16" fill="#0f172a">perfil</text>
+<text x="500" y="540" font-size="16" text-anchor="middle" fill="#475569">Con 300 réplicas el error de simulación es de unos 0,014: las diferencias pequeñas no son concluyentes.</text>
+</svg>

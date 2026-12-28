@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Potencia de la prueba de Kupiec según los días y la tasa real de superaciones</title>
+<desc>Cuatro curvas con la probabilidad de que la prueba rechace un modelo cuyo VaR del 99 por ciento se supera en realidad con tasa 1, 1,5, 2 y 3 por ciento. Con 250 días rechaza 9,5, 10,8, 24,3 y 62,5 por ciento; con 500, 7,1, 22,7, 54,4 y 93,3; con 1000, 5,5, 33,6, 78,2 y 99,7; con 2500, 4,4, 62,0, 98,5 y 100.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Un modelo que subestima el riesgo a la mitad pasa desapercibido</text>
+<text x="500" y="62" font-size="16" text-anchor="middle" fill="#475569">Probabilidad de que la prueba de cobertura al 5 % rechace el modelo, según la tasa real de superaciones</text>
+<line x1="90" y1="450" x2="940" y2="450" stroke="#0f172a" stroke-width="2"/>
+<line x1="90" y1="100" x2="90" y2="450" stroke="#0f172a" stroke-width="2"/>
+<g font-size="16" fill="#0f172a" text-anchor="end">
+<text x="82" y="456">0 %</text>
+<text x="82" y="369">25 %</text>
+<text x="82" y="281">50 %</text>
+<text x="82" y="194">75 %</text>
+<text x="82" y="106">100 %</text>
+</g>
+<line x1="90" y1="362" x2="940" y2="362" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="6 6"/>
+<line x1="90" y1="275" x2="940" y2="275" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="6 6"/>
+<line x1="90" y1="187" x2="940" y2="187" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="6 6"/>
+<g font-size="17" fill="#0f172a" text-anchor="middle">
+<text x="190" y="478">1 % (modelo correcto)</text>
+<text x="380" y="478">1,5 %</text>
+<text x="570" y="478">2 % (el doble)</text>
+<text x="780" y="478">3 %</text>
+<text x="515" y="508" font-size="18">tasa real de superaciones del VaR del 99 %</text>
+</g>
+<polyline points="190,417 380,412 570,365 780,231" fill="none" stroke="#b91c1c" stroke-width="4"/>
+<polyline points="190,425 380,371 570,260 780,123" fill="none" stroke="#b45309" stroke-width="4"/>
+<polyline points="190,431 380,332 570,176 780,101" fill="none" stroke="#15803d" stroke-width="4"/>
+<polyline points="190,435 380,233 570,105 780,100" fill="none" stroke="#1d4ed8" stroke-width="4"/>
+<g fill="#b91c1c"><circle cx="190" cy="417" r="6"/><circle cx="380" cy="412" r="6"/><circle cx="570" cy="365" r="6"/><circle cx="780" cy="231" r="6"/></g>
+<g fill="#b45309"><circle cx="190" cy="425" r="6"/><circle cx="380" cy="371" r="6"/><circle cx="570" cy="260" r="6"/><circle cx="780" cy="123" r="6"/></g>
+<g fill="#15803d"><circle cx="190" cy="431" r="6"/><circle cx="380" cy="332" r="6"/><circle cx="570" cy="176" r="6"/><circle cx="780" cy="101" r="6"/></g>
+<g fill="#1d4ed8"><circle cx="190" cy="435" r="6"/><circle cx="380" cy="233" r="6"/><circle cx="570" cy="105" r="6"/><circle cx="780" cy="100" r="6"/></g>
+<g font-size="17" font-weight="bold">
+<text x="800" y="238" fill="#b91c1c">250 días</text>
+<text x="800" y="132" fill="#b45309">500 días</text>
+<text x="800" y="108" fill="#15803d">1.000 y 2.500 días</text>
+<text x="120" y="130" fill="#0f172a" font-size="16">A la tasa del 2 %: 24 %, 54 %, 78 % y 99 %</text>
+</g>
+</svg>

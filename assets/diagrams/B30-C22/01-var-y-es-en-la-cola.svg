@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Valor en riesgo y expected shortfall en la cola de una Pareto</title>
+<desc>Densidad de una distribución de Pareto de índice 3 entre 4 y 10. La zona sombreada es el uno por ciento más extremo. Una línea vertical marca el cuantil del 99 por ciento, 4,64, donde empieza la cola; otra marca el expected shortfall, 6,96, que es la media de la zona sombreada.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Dónde empieza la cola y cuánto pesa por dentro</text>
+<text x="500" y="62" font-size="16" text-anchor="middle" fill="#475569">Pareto de índice 3, mínimo 1; se muestra solo el tramo entre 4 y 10</text>
+<line x1="80" y1="470" x2="940" y2="470" stroke="#0f172a" stroke-width="2"/>
+<line x1="80" y1="100" x2="80" y2="470" stroke="#0f172a" stroke-width="2"/>
+<path d="M170,470 L170,302 L185,317 L220,345 L255,367 L290,385 L325,399 L360,410 L395,419 L430,426 L465,432 L500,438 L535,442 L570,445 L605,448 L640,451 L675,453 L710,455 L745,457 L780,458 L815,459 L850,460 L885,461 L920,462 L920,470 Z" fill="#fca5a5" stroke="none"/>
+<path d="M80,165 L115,231 L150,280 L185,317 L220,345 L255,367 L290,385 L325,399 L360,410 L395,419 L430,426 L465,432 L500,438 L535,442 L570,445 L605,448 L640,451 L675,453 L710,455 L745,457 L780,458 L815,459 L850,460 L885,461 L920,462" fill="none" stroke="#1d4ed8" stroke-width="3"/>
+<line x1="170" y1="140" x2="170" y2="470" stroke="#b45309" stroke-width="3" stroke-dasharray="8 6"/>
+<line x1="495" y1="140" x2="495" y2="470" stroke="#991b1b" stroke-width="3" stroke-dasharray="8 6"/>
+<g font-size="16" fill="#0f172a" text-anchor="middle">
+<text x="80" y="494">4</text>
+<text x="220" y="494">5</text>
+<text x="360" y="494">6</text>
+<text x="500" y="494">7</text>
+<text x="640" y="494">8</text>
+<text x="780" y="494">9</text>
+<text x="920" y="494">10</text>
+<text x="500" y="520" font-size="17">Pérdida</text>
+</g>
+<text x="6" y="300" font-size="14" fill="#0f172a" text-anchor="start">densidad</text>
+<g font-size="18" font-weight="bold">
+<text x="184" y="128" fill="#b45309">VaR 99 % = 4,64</text>
+<text x="509" y="128" fill="#991b1b">ES 99 % = 6,96</text>
+</g>
+<g font-size="16" fill="#0f172a">
+<text x="184" y="152">empieza la cola: solo el 1 %</text>
+<text x="184" y="172">de las pérdidas lo supera</text>
+<text x="509" y="152">media de las pérdidas</text>
+<text x="509" y="172">que superan el VaR</text>
+</g>
+<text x="680" y="400" font-size="17" fill="#7f1d1d" font-weight="bold">zona sombreada: 1 % de probabilidad</text>
+<text x="680" y="424" font-size="16" fill="#0f172a">el ES = 1,5 veces el VaR</text>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Distribución del máximo de mil exponenciales frente a la curva de Gumbel</title>
+<desc>Curva de la función de distribución de Gumbel, exp(-exp(-x)), para x entre menos dos y cinco. Cuatro puntos rojos marcan las frecuencias acumuladas simuladas del máximo menos el logaritmo de mil en x igual a menos uno, cero, uno y dos, que quedan encima de la curva.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">El máximo, centrado, sigue una forma fija</text>
+<rect x="100" y="80" width="800" height="400" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="280" x2="900" y2="280" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="100" y1="180" x2="900" y2="180" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="100" y1="380" x2="900" y2="380" stroke="#cbd5e1" stroke-width="1"/>
+<text x="92" y="486" font-size="16" text-anchor="end" fill="#0f172a">0</text>
+<text x="92" y="386" font-size="16" text-anchor="end" fill="#0f172a">0,25</text>
+<text x="92" y="286" font-size="16" text-anchor="end" fill="#0f172a">0,5</text>
+<text x="92" y="186" font-size="16" text-anchor="end" fill="#0f172a">0,75</text>
+<text x="92" y="86" font-size="16" text-anchor="end" fill="#0f172a">1</text>
+<text x="100" y="505" font-size="16" text-anchor="middle" fill="#0f172a">-2</text>
+<text x="329" y="505" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<text x="557" y="505" font-size="16" text-anchor="middle" fill="#0f172a">2</text>
+<text x="786" y="505" font-size="16" text-anchor="middle" fill="#0f172a">4</text>
+<text x="500" y="535" font-size="18" text-anchor="middle" fill="#0f172a">x = máximo menos ln n</text>
+<text x="30" y="280" font-size="18" text-anchor="middle" fill="#0f172a" transform="rotate(-90 30 280)">probabilidad acumulada</text>
+<polyline fill="none" stroke="#1d4ed8" stroke-width="4" points="100,480 129,479 157,475 186,468 214,454 243,432 271,403 300,369 329,333 357,296 386,262 414,231 443,203 471,180 500,160 529,144 557,131 586,120 614,112 643,105 671,99 700,95 729,92 757,89 786,87 814,86 843,84 871,83 900,83"/>
+<circle cx="214" cy="452" r="8" fill="#b91c1c"/>
+<circle cx="329" cy="329" r="8" fill="#b91c1c"/>
+<circle cx="443" cy="197" r="8" fill="#b91c1c"/>
+<circle cx="557" cy="129" r="8" fill="#b91c1c"/>
+<text x="580" y="360" font-size="18" fill="#1d4ed8" font-weight="bold">Curva de Gumbel exp(-exp(-x))</text>
+<text x="580" y="388" font-size="18" fill="#b91c1c" font-weight="bold">Puntos: 4000 máximos simulados</text>
+<text x="560" y="416" font-size="14" fill="#0f172a">cada máximo viene de 1000 datos exponenciales</text>
+<text x="130" y="120" font-size="16" fill="#0f172a">x = -1: simulado 0,0703 y Gumbel 0,0660</text>
+<text x="130" y="148" font-size="16" fill="#0f172a">x = 0: simulado 0,3767 y Gumbel 0,3679</text>
+<text x="130" y="176" font-size="16" fill="#0f172a">x = 1: simulado 0,7075 y Gumbel 0,6922</text>
+<text x="130" y="204" font-size="16" fill="#0f172a">x = 2: simulado 0,8772 y Gumbel 0,8734</text>
+</svg>

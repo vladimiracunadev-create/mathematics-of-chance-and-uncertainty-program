@@ -3,9 +3,9 @@
 
 # 📘 Bloque 32 — Optimización discreta
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 727 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 754 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-727-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-754-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -132,22 +132,22 @@ En la figura, un método voraz encuentra una mochila de valor 110, el óptimo ex
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
 | [B32-C01 — Programación entera](B32-C01.md) | ✅ desarrollada | B10, B13, B31 |
-| [B32-C02 — Set cover](B32-C02.md) | 📝 ficha (por desarrollar) | B10, B13, B31 |
-| [B32-C03 — Knapsack](B32-C03.md) | 📝 ficha (por desarrollar) | B10, B13, B31 |
+| [B32-C02 — Set cover](B32-C02.md) | ✅ desarrollada | B10, B13, B31 |
+| [B32-C03 — Knapsack](B32-C03.md) | ✅ desarrollada | B10, B13, B31 |
 | [B32-C04 — Branch and bound](B32-C04.md) | 📝 ficha (por desarrollar) | B10, B13, B31 |
 | [B32-C05 — SAT](B32-C05.md) | 📝 ficha (por desarrollar) | B10, B13, B31 |
 | [B32-C06 — MaxSAT](B32-C06.md) | 📝 ficha (por desarrollar) | B10, B13, B31 |
 | [B32-C07 — CP-SAT](B32-C07.md) | 📝 ficha (por desarrollar) | B10, B13, B31 |
 | [B32-C08 — Heurísticas](B32-C08.md) | ✅ desarrollada | B10, B13, B31 |
-| [B32-C09 — Cotas](B32-C09.md) | 📝 ficha (por desarrollar) | B10, B13, B31 |
-| [B32-C10 — Certificados](B32-C10.md) | 📝 ficha (por desarrollar) | B10, B13, B31 |
+| [B32-C09 — Cotas](B32-C09.md) | ✅ desarrollada | B10, B13, B31 |
+| [B32-C10 — Certificados](B32-C10.md) | ✅ desarrollada | B10, B13, B31 |
 | [B32-C11 — Modelado binario y entero mixto](B32-C11.md) | 📝 ficha (por desarrollar) | B10, B13, B31 |
 | [B32-C12 — Relajaciones lineales](B32-C12.md) | 📝 ficha (por desarrollar) | B10, B13, B31 |
 | [B32-C13 — Planos de corte](B32-C13.md) | 📝 ficha (por desarrollar) | B10, B13, B31 |
 | [B32-C14 — Branch and cut](B32-C14.md) | 📝 ficha (por desarrollar) | B10, B13, B31 |
-| [B32-C15 — Problemas de cobertura y empaquetamiento](B32-C15.md) | 📝 ficha (por desarrollar) | B10, B13, B31 |
-| [B32-C16 — Asignación y transporte](B32-C16.md) | 📝 ficha (por desarrollar) | B10, B13, B31 |
-| [B32-C17 — Restricciones lógicas](B32-C17.md) | 📝 ficha (por desarrollar) | B10, B13, B31 |
+| [B32-C15 — Problemas de cobertura y empaquetamiento](B32-C15.md) | ✅ desarrollada | B10, B13, B31 |
+| [B32-C16 — Asignación y transporte](B32-C16.md) | ✅ desarrollada | B10, B13, B31 |
+| [B32-C17 — Restricciones lógicas](B32-C17.md) | ✅ desarrollada | B10, B13, B31 |
 | [B32-C18 — Satisfacibilidad y CNF](B32-C18.md) | 📝 ficha (por desarrollar) | B10, B13, B31 |
 | [B32-C19 — Satisfacción de restricciones](B32-C19.md) | 📝 ficha (por desarrollar) | B10, B13, B31 |
 | [B32-C20 — Simetrías en problemas discretos](B32-C20.md) | 📝 ficha (por desarrollar) | B10, B13, B31 |

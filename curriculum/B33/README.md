@@ -3,9 +3,9 @@
 
 # 📘 Bloque 33 — Simulación
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 727 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 754 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-727-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-754-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -111,15 +111,15 @@ Mira el gráfico con calma. Entre el primer punto y el segundo hay un factor cie
 <!-- clases:inicio -->
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
-| [B33-C01 — Monte Carlo](B33-C01.md) | 📝 ficha (por desarrollar) | B19, B20, B27, B108 |
-| [B33-C02 — Semillas](B33-C02.md) | 📝 ficha (por desarrollar) | B19, B20, B27, B108 |
-| [B33-C03 — Muestreo inverso](B33-C03.md) | 📝 ficha (por desarrollar) | B19, B20, B27, B108 |
+| [B33-C01 — Monte Carlo](B33-C01.md) | ✅ desarrollada | B19, B20, B27, B108 |
+| [B33-C02 — Semillas](B33-C02.md) | ✅ desarrollada | B19, B20, B27, B108 |
+| [B33-C03 — Muestreo inverso](B33-C03.md) | ✅ desarrollada | B19, B20, B27, B108 |
 | [B33-C04 — Rechazo](B33-C04.md) | 📝 ficha (por desarrollar) | B19, B20, B27, B108 |
 | [B33-C05 — Variables antitéticas](B33-C05.md) | 📝 ficha (por desarrollar) | B19, B20, B27, B108 |
 | [B33-C06 — Estratificación](B33-C06.md) | 📝 ficha (por desarrollar) | B19, B20, B27, B108 |
 | [B33-C07 — Importance sampling](B33-C07.md) | 📝 ficha (por desarrollar) | B19, B20, B27, B108 |
-| [B33-C08 — Quasi Monte Carlo](B33-C08.md) | 📝 ficha (por desarrollar) | B19, B20, B27, B108 |
-| [B33-C09 — Intervalos](B33-C09.md) | 📝 ficha (por desarrollar) | B19, B20, B27, B108 |
+| [B33-C08 — Quasi Monte Carlo](B33-C08.md) | ✅ desarrollada | B19, B20, B27, B108 |
+| [B33-C09 — Intervalos](B33-C09.md) | ✅ desarrollada | B19, B20, B27, B108 |
 | [B33-C10 — Validación](B33-C10.md) | 📝 ficha (por desarrollar) | B19, B20, B27, B108 |
 | [B33-C11 — PRNG para simulación y seguridad](B33-C11.md) | 📝 ficha (por desarrollar) | B19, B20, B27, B108 |
 | [B33-C12 — Replicaciones independientes](B33-C12.md) | 📝 ficha (por desarrollar) | B19, B20, B27, B108 |

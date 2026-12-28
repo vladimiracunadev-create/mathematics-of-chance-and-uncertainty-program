@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Gráfico de Hill para cuatro colas con 5000 datos</title>
+<desc>Estimación del índice de cola con las k mayores observaciones, para k de 25 a 2000. La Pareto clásica queda cerca de 2 en todo el rango. La Pareto II baja de 1,9 a 1,0. La cola con factor logarítmico se mantiene entre 1,2 y 1,5 y baja a 1,0. La lognormal baja de 2,8 a 1,4. El valor verdadero es 2.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">El gráfico de Hill: qué se ve al variar k</text>
+<line x1="120" y1="450" x2="920" y2="450" stroke="#334155" stroke-width="2"/>
+<line x1="120" y1="100" x2="120" y2="450" stroke="#334155" stroke-width="2"/>
+<line x1="120" y1="265" x2="920" y2="265" stroke="#b91c1c" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="108" y="271" font-size="16" text-anchor="end" fill="#b91c1c">2</text>
+<text x="108" y="425" font-size="16" text-anchor="end" fill="#475569">1</text>
+<text x="108" y="116" font-size="16" text-anchor="end" fill="#475569">3</text>
+<text x="156" y="478" font-size="16" text-anchor="middle" fill="#475569">25</text>
+<text x="380" y="478" font-size="16" text-anchor="middle" fill="#475569">100</text>
+<text x="640" y="478" font-size="16" text-anchor="middle" fill="#475569">500</text>
+<text x="863" y="478" font-size="16" text-anchor="middle" fill="#475569">2000</text>
+<text x="520" y="508" font-size="17" text-anchor="middle" fill="#0f172a">número k de observaciones mayores usadas (escala logarítmica)</text>
+<polyline points="156,225 268,180 380,238 528,235 640,253 751,248 863,260" fill="none" stroke="#0369a1" stroke-width="4"/>
+<polyline points="156,289 268,272 380,276 528,327 640,337 751,369 863,412" fill="none" stroke="#15803d" stroke-width="4"/>
+<polyline points="156,394 268,353 380,361 528,346 640,359 751,379 863,424" fill="none" stroke="#7c3aed" stroke-width="4"/>
+<polyline points="156,148 268,150 380,210 528,218 640,255 751,293 863,359" fill="none" stroke="#ea580c" stroke-width="4"/>
+<rect x="590" y="120" width="320" height="120" rx="8" fill="#ffffff" stroke="#334155" stroke-width="1"/>
+<line x1="604" y1="148" x2="644" y2="148" stroke="#0369a1" stroke-width="5"/>
+<text x="656" y="154" font-size="17" fill="#0f172a">Pareto clásica</text>
+<line x1="604" y1="176" x2="644" y2="176" stroke="#15803d" stroke-width="5"/>
+<text x="656" y="182" font-size="17" fill="#0f172a">Pareto II (desplazada)</text>
+<line x1="604" y1="204" x2="644" y2="204" stroke="#7c3aed" stroke-width="5"/>
+<text x="656" y="210" font-size="17" fill="#0f172a">con factor logarítmico</text>
+<line x1="604" y1="232" x2="644" y2="232" stroke="#ea580c" stroke-width="5"/>
+<text x="656" y="238" font-size="17" fill="#0f172a">lognormal</text>
+</svg>
