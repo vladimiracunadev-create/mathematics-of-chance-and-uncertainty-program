@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>La prueba de frecuencias sin y con corrección por extraer sin reemplazo</title>
+<desc>Dos paneles. A la izquierda, la media del estadístico de Pearson en una máquina ideal: 43,19 observada, 43 teórica y 48 que supondría la prueba ingenua. A la derecha, las falsas alarmas: 0,012 con el valor crítico ingenuo y 0,049 con el corregido, frente al 0,05 nominal.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Extraer sin reemplazo cambia la prueba de frecuencias</text>
+<rect x="30" y="70" width="450" height="440" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="255" y="102" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Media del estadístico (máquina ideal)</text>
+<line x1="80" y1="460" x2="440" y2="460" stroke="#334155" stroke-width="2"/>
+<rect x="100" y="190" width="70" height="270" fill="#94a3b8" stroke="#334155" stroke-width="2"/>
+<text x="135" y="180" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">48</text>
+<text x="135" y="485" font-size="14" text-anchor="middle" fill="#0f172a">ingenua</text>
+<rect x="200" y="219" width="70" height="241" fill="#38bdf8" stroke="#334155" stroke-width="2"/>
+<text x="235" y="209" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">43</text>
+<text x="235" y="485" font-size="14" text-anchor="middle" fill="#0f172a">teórica</text>
+<rect x="300" y="218" width="70" height="242" fill="#fbbf24" stroke="#334155" stroke-width="2"/>
+<text x="335" y="208" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">43,19</text>
+<text x="335" y="485" font-size="14" text-anchor="middle" fill="#0f172a">simulada</text>
+<text x="255" y="130" font-size="14" text-anchor="middle" fill="#475569">1 000 experimentos de 300 sorteos</text>
+<rect x="520" y="70" width="450" height="440" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="745" y="102" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Falsas alarmas al nivel 5 %</text>
+<line x1="570" y1="460" x2="930" y2="460" stroke="#334155" stroke-width="2"/>
+<rect x="590" y="436" width="70" height="24" fill="#94a3b8" stroke="#334155" stroke-width="2"/>
+<text x="625" y="426" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">0,012</text>
+<text x="625" y="485" font-size="14" text-anchor="middle" fill="#0f172a">crítico ingenuo</text>
+<rect x="700" y="362" width="70" height="98" fill="#fbbf24" stroke="#334155" stroke-width="2"/>
+<text x="735" y="352" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">0,049</text>
+<text x="735" y="485" font-size="14" text-anchor="middle" fill="#0f172a">crítico corregido</text>
+<line x1="570" y1="360" x2="930" y2="360" stroke="#dc2626" stroke-width="2" stroke-dasharray="8 5"/>
+<text x="930" y="345" font-size="14" text-anchor="end" fill="#b91c1c">nominal 0,05</text>
+<text x="745" y="130" font-size="14" text-anchor="middle" fill="#475569">La prueba ingenua casi nunca avisa</text>
+<text x="500" y="540" font-size="16" text-anchor="middle" fill="#475569">Estadístico de Pearson con 49 bolas; sin corrección se compara con 48 grados de libertad</text>
+</svg>

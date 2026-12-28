@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Sesgo de módulo al generar números de 0 a 48 con un byte</title>
+<desc>Esquema de los 256 valores de un byte repartidos entre 49 residuos. Once residuos reciben seis valores y treinta y ocho reciben cinco, por lo que unos son 20 por ciento más probables. Con rechazo de los valores 245 a 255 todos reciben cinco.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un byte no se reparte por igual entre 49 resultados</text>
+<rect x="60" y="80" width="880" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<rect x="60" y="80" width="770" height="56" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<rect x="830" y="80" width="110" height="56" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="445" y="115" font-size="18" text-anchor="middle" fill="#0f172a">valores 0 a 244: cinco vueltas completas de 49 residuos</text>
+<text x="885" y="106" font-size="16" text-anchor="middle" fill="#0f172a">245 a 255</text>
+<text x="885" y="126" font-size="16" text-anchor="middle" fill="#0f172a">(11 valores)</text>
+<text x="500" y="170" font-size="17" text-anchor="middle" fill="#334155">Los 11 valores sobrantes caen en los residuos 0 a 10 si se usa el resto de dividir entre 49</text>
+<line x1="120" y1="470" x2="900" y2="470" stroke="#334155" stroke-width="2"/>
+<rect x="180" y="290" width="240" height="180" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<rect x="520" y="325" width="240" height="145" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<line x1="120" y1="307" x2="900" y2="307" stroke="#b91c1c" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="896" y="297" font-size="16" text-anchor="end" fill="#b91c1c">ideal: 256 / 49 = 5,22 valores por residuo</text>
+<text x="300" y="340" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">6 valores</text>
+<text x="300" y="368" font-size="17" text-anchor="middle" fill="#0f172a">P = 6/256 = 2,34 %</text>
+<text x="640" y="375" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">5 valores</text>
+<text x="640" y="403" font-size="17" text-anchor="middle" fill="#0f172a">P = 5/256 = 1,95 %</text>
+<text x="300" y="498" font-size="17" text-anchor="middle" fill="#0f172a">Residuos 0 a 10 (11 residuos)</text>
+<text x="640" y="498" font-size="17" text-anchor="middle" fill="#0f172a">Residuos 11 a 48 (38 residuos)</text>
+<text x="500" y="535" font-size="17" text-anchor="middle" fill="#0f172a">Razón entre ambas probabilidades: 1,2. Con rechazo de 245 a 255, todos valen 5/245.</text>
+</svg>

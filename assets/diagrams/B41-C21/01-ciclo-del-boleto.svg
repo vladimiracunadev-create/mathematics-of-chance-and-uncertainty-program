@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Ciclo de vida de un boleto y controles en cada etapa</title>
+<desc>Cinco etapas en fila: venta, emisión del identificador, registro con sello de tiempo, cierre de ventas y sorteo. Debajo de cada etapa aparece el control que le corresponde. Una barra inferior indica que la conciliación compara los registros después del sorteo.</desc>
+<defs><marker id="f" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cada etapa del boleto necesita su propio control</text>
+<text x="500" y="75" font-size="16" text-anchor="middle" fill="#475569">Datos sintéticos: ningún sistema real participa en este esquema</text>
+<g stroke="#334155" stroke-width="2">
+<rect x="25" y="110" width="170" height="110" rx="8" fill="#bae6fd"/>
+<rect x="220" y="110" width="170" height="110" rx="8" fill="#bae6fd"/>
+<rect x="415" y="110" width="170" height="110" rx="8" fill="#bae6fd"/>
+<rect x="610" y="110" width="170" height="110" rx="8" fill="#fde68a"/>
+<rect x="805" y="110" width="170" height="110" rx="8" fill="#fbcfe8"/>
+</g>
+<g font-size="18" font-weight="bold" fill="#0f172a" text-anchor="middle">
+<text x="110" y="145">1. Venta</text>
+<text x="305" y="145">2. Emisión</text>
+<text x="500" y="145">3. Registro</text>
+<text x="695" y="145">4. Cierre</text>
+<text x="890" y="145">5. Sorteo</text>
+</g>
+<g font-size="15" fill="#0f172a" text-anchor="middle">
+<text x="110" y="173">Una terminal recibe</text><text x="110" y="195">la compra y el pago</text>
+<text x="305" y="173">Se asigna un número</text><text x="305" y="195">único al boleto</text>
+<text x="500" y="173">Se guarda la fila con</text><text x="500" y="195">hora y huella digital</text>
+<text x="695" y="173">Desde un instante</text><text x="695" y="195">fijo no se vende más</text>
+<text x="890" y="173">Se extrae el</text><text x="890" y="195">resultado uniforme</text>
+</g>
+<g stroke="#334155" stroke-width="2" marker-end="url(#f)">
+<line x1="195" y1="165" x2="218" y2="165"/><line x1="390" y1="165" x2="413" y2="165"/><line x1="585" y1="165" x2="608" y2="165"/><line x1="780" y1="165" x2="803" y2="165"/>
+</g>
+<g stroke="#334155" stroke-width="2" stroke-dasharray="6 4"><line x1="110" y1="222" x2="110" y2="262"/><line x1="305" y1="222" x2="305" y2="262"/><line x1="500" y1="222" x2="500" y2="262"/><line x1="695" y1="222" x2="695" y2="262"/><line x1="890" y1="222" x2="890" y2="262"/></g>
+<g stroke="#334155" stroke-width="2" fill="#bbf7d0">
+<rect x="25" y="262" width="170" height="130" rx="8"/>
+<rect x="220" y="262" width="170" height="130" rx="8"/>
+<rect x="415" y="262" width="170" height="130" rx="8"/>
+<rect x="610" y="262" width="170" height="130" rx="8"/>
+<rect x="805" y="262" width="170" height="130" rx="8"/>
+</g>
+<g font-size="16" font-weight="bold" fill="#0f172a" text-anchor="middle">
+<text x="110" y="290">Control</text><text x="305" y="290">Control</text><text x="500" y="290">Control</text><text x="695" y="290">Control</text><text x="890" y="290">Control</text>
+</g>
+<g font-size="15" fill="#0f172a" text-anchor="middle">
+<text x="110" y="316">Precio y límites</text><text x="110" y="338">por terminal</text><text x="110" y="360">autorizada</text>
+<text x="305" y="316">Dígito de control</text><text x="305" y="338">y número sin</text><text x="305" y="360">repeticiones</text>
+<text x="500" y="316">Cadena de huellas</text><text x="500" y="338">y secuencia sin</text><text x="500" y="360">saltos</text>
+<text x="695" y="316">Reloj central, no</text><text x="695" y="338">el de la terminal</text><text x="695" y="360">(con tolerancia)</text>
+<text x="890" y="316">Huella del registro</text><text x="890" y="338">publicada antes</text><text x="890" y="360">del sorteo</text>
+</g>
+<rect x="25" y="430" width="950" height="90" rx="8" fill="#e0e7ff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="465" font-size="18" font-weight="bold" text-anchor="middle" fill="#0f172a">Después del sorteo: conciliación</text>
+<text x="500" y="495" font-size="15" text-anchor="middle" fill="#0f172a">Se comparan registro central, terminales y dinero recibido; toda diferencia se clasifica y se documenta.</text>
+</svg>

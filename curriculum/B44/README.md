@@ -3,9 +3,9 @@
 
 # 📘 Bloque 44 — Loterías de Europa
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 999 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 1025 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-999-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-1025-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -107,22 +107,22 @@ La figura 2 es el método de trabajo. Los cinco pasos son ubicar la fuente prima
 <!-- clases:inicio -->
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
-| [B44-C01 — EuroMillions y gobernanza compartida](B44-C01.md) | 📝 ficha (por desarrollar) | B41, B96 |
-| [B44-C02 — EuroJackpot y reglas por territorio](B44-C02.md) | 📝 ficha (por desarrollar) | B41, B96 |
+| [B44-C01 — EuroMillions y gobernanza compartida](B44-C01.md) | ✅ desarrollada | B41, B96 |
+| [B44-C02 — EuroJackpot y reglas por territorio](B44-C02.md) | ✅ desarrollada | B41, B96 |
 | [B44-C03 — España y loterías nacionales](B44-C03.md) | 📝 ficha (por desarrollar) | B41, B96 |
 | [B44-C04 — Reino Unido y evolución de Lotto](B44-C04.md) | 📝 ficha (por desarrollar) | B41, B96 |
 | [B44-C05 — Irlanda y reformas de formato](B44-C05.md) | 📝 ficha (por desarrollar) | B41, B96 |
-| [B44-C06 — Francia y concesiones](B44-C06.md) | 📝 ficha (por desarrollar) | B41, B96 |
-| [B44-C07 — Alemania y regulación regional](B44-C07.md) | 📝 ficha (por desarrollar) | B41, B96 |
+| [B44-C06 — Francia y concesiones](B44-C06.md) | ✅ desarrollada | B41, B96 |
+| [B44-C07 — Alemania y regulación regional](B44-C07.md) | ✅ desarrollada | B41, B96 |
 | [B44-C08 — Italia y estructura de juegos](B44-C08.md) | 📝 ficha (por desarrollar) | B41, B96 |
 | [B44-C09 — Portugal y particularidades](B44-C09.md) | 📝 ficha (por desarrollar) | B41, B96 |
-| [B44-C10 — Rumania y contexto histórico](B44-C10.md) | 📝 ficha (por desarrollar) | B41, B96 |
+| [B44-C10 — Rumania y contexto histórico](B44-C10.md) | ✅ desarrollada | B41, B96 |
 | [B44-C11 — Austria y Suiza](B44-C11.md) | 📝 ficha (por desarrollar) | B41, B96 |
 | [B44-C12 — Bélgica y Países Bajos](B44-C12.md) | 📝 ficha (por desarrollar) | B41, B96 |
 | [B44-C13 — Países nórdicos y modelos de monopolio](B44-C13.md) | 📝 ficha (por desarrollar) | B41, B96 |
 | [B44-C14 — Europa central y oriental](B44-C14.md) | 📝 ficha (por desarrollar) | B41, B96 |
-| [B44-C15 — Diferencia entre reglas nacionales y coordinación europea](B44-C15.md) | 📝 ficha (por desarrollar) | B41, B96 |
-| [B44-C16 — Comparación documental de sanciones y protección](B44-C16.md) | 📝 ficha (por desarrollar) | B41, B96 |
+| [B44-C15 — Diferencia entre reglas nacionales y coordinación europea](B44-C15.md) | ✅ desarrollada | B41, B96 |
+| [B44-C16 — Comparación documental de sanciones y protección](B44-C16.md) | ✅ desarrollada | B41, B96 |
 | [B44-C17 — Fiscalidad remitida a B102](B44-C17.md) | 📝 ficha (por desarrollar) | B41, B96 |
 | [B44-C18 — Historial de cambios y contramedidas verificadas](B44-C18.md) | 📝 ficha (por desarrollar) | B41, B96 |
 <!-- clases:fin -->

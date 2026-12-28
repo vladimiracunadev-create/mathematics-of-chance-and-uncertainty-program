@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Un barajado ingenuo no reparte por igual las seis permutaciones de tres elementos</title>
+<desc>Seis barras, una por permutación de tres elementos. Con el barajado ingenuo, tres permutaciones reciben cuatro de las 27 trayectorias y tres reciben cinco. La línea de puntos marca el valor ideal 4,5, imposible de alcanzar con enteros.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Barajado ingenuo con tres elementos: 27 trayectorias, 6 permutaciones</text>
+<text x="500" y="72" font-size="17" text-anchor="middle" fill="#475569">Cada posición se intercambia con otra elegida entre las tres: 3 · 3 · 3 = 27 trayectorias igual de probables</text>
+<line x1="100" y1="440" x2="920" y2="440" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="110" x2="100" y2="440" stroke="#334155" stroke-width="2"/>
+<rect x="130" y="235" width="100" height="205" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<rect x="260" y="184" width="100" height="256" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<rect x="390" y="184" width="100" height="256" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<rect x="520" y="184" width="100" height="256" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<rect x="650" y="235" width="100" height="205" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<rect x="780" y="235" width="100" height="205" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="210" x2="920" y2="210" stroke="#b91c1c" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="916" y="196" font-size="16" text-anchor="end" fill="#b91c1c">ideal: 27 / 6 = 4,5</text>
+<text x="180" y="277" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="bold">4</text>
+<text x="310" y="226" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="bold">5</text>
+<text x="440" y="226" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="bold">5</text>
+<text x="570" y="226" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="bold">5</text>
+<text x="700" y="277" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="bold">4</text>
+<text x="830" y="277" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="bold">4</text>
+<text x="180" y="470" font-size="17" text-anchor="middle" fill="#0f172a">0, 1, 2</text>
+<text x="310" y="470" font-size="17" text-anchor="middle" fill="#0f172a">0, 2, 1</text>
+<text x="440" y="470" font-size="17" text-anchor="middle" fill="#0f172a">1, 0, 2</text>
+<text x="570" y="470" font-size="17" text-anchor="middle" fill="#0f172a">1, 2, 0</text>
+<text x="700" y="470" font-size="17" text-anchor="middle" fill="#0f172a">2, 0, 1</text>
+<text x="830" y="470" font-size="17" text-anchor="middle" fill="#0f172a">2, 1, 0</text>
+<text x="500" y="505" font-size="17" text-anchor="middle" fill="#0f172a">27 no es múltiplo de 6, así que ningún reparto de trayectorias puede ser exactamente uniforme.</text>
+<text x="500" y="532" font-size="17" text-anchor="middle" fill="#0f172a">Con cuatro elementos: 256 trayectorias y 24 permutaciones; unas reciben 8 y otras 15.</text>
+</svg>

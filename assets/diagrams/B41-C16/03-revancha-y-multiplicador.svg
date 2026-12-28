@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Sorteo adicional independiente y multiplicador independiente</title>
+<desc>Dos esquemas. A la izquierda, un boleto que participa en dos sorteos independientes con probabilidad de acertar los dos igual al cuadrado de la probabilidad de uno. A la derecha, un premio fijo de diez unidades multiplicado por un factor aleatorio independiente: la media se multiplica por 1,8 y la varianza pasa de 1,73 a 7,49.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cuando el sorteo extra no depende del primero</text>
+<rect x="30" y="70" width="450" height="460" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="255" y="102" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Sorteo adicional independiente</text>
+<rect x="60" y="125" width="170" height="70" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="145" y="155" font-size="16" text-anchor="middle" fill="#0f172a">Sorteo 1</text>
+<text x="145" y="178" font-size="16" text-anchor="middle" fill="#0f172a">p = 1/13 983 816</text>
+<rect x="270" y="125" width="170" height="70" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="355" y="155" font-size="16" text-anchor="middle" fill="#0f172a">Sorteo 2</text>
+<text x="355" y="178" font-size="16" text-anchor="middle" fill="#0f172a">p = 1/13 983 816</text>
+<text x="255" y="165" font-size="24" text-anchor="middle" fill="#0f172a">×</text>
+<text x="255" y="240" font-size="16" text-anchor="middle" fill="#0f172a">Acertar los dos: p al cuadrado</text>
+<text x="255" y="270" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">5,114 × 10⁻¹⁵</text>
+<text x="255" y="320" font-size="16" text-anchor="middle" fill="#0f172a">Acertar al menos uno: 2p − p²</text>
+<text x="255" y="350" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">1,430225 × 10⁻⁷</text>
+<text x="255" y="400" font-size="16" text-anchor="middle" fill="#475569">El segundo sorteo casi duplica la</text>
+<text x="255" y="424" font-size="16" text-anchor="middle" fill="#475569">probabilidad de acertar alguno,</text>
+<text x="255" y="448" font-size="16" text-anchor="middle" fill="#475569">y la de acertar ambos es ínfima.</text>
+<text x="255" y="490" font-size="16" text-anchor="middle" fill="#475569">No hay «compensación» entre sorteos.</text>
+<rect x="520" y="70" width="450" height="460" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="745" y="102" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Multiplicador independiente</text>
+<rect x="550" y="125" width="190" height="70" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="645" y="155" font-size="16" text-anchor="middle" fill="#0f172a">Premio X</text>
+<text x="645" y="178" font-size="16" text-anchor="middle" fill="#0f172a">3 aciertos: 10 unidades</text>
+<rect x="780" y="125" width="160" height="70" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="860" y="155" font-size="16" text-anchor="middle" fill="#0f172a">Factor M</text>
+<text x="860" y="178" font-size="16" text-anchor="middle" fill="#0f172a">1, 2, 3 o 5</text>
+<text x="760" y="165" font-size="24" text-anchor="middle" fill="#0f172a">×</text>
+<text x="745" y="240" font-size="16" text-anchor="middle" fill="#0f172a">E[X M] = E[X] E[M]</text>
+<text x="745" y="270" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">0,31771 = 0,1765 × 1,8</text>
+<text x="745" y="320" font-size="16" text-anchor="middle" fill="#0f172a">Varianza sin y con factor</text>
+<text x="745" y="350" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">1,7339 → 7,4887</text>
+<text x="745" y="400" font-size="16" text-anchor="middle" fill="#475569">El factor independiente multiplica</text>
+<text x="745" y="424" font-size="16" text-anchor="middle" fill="#475569">la media por 1,8 y más que cuadruplica</text>
+<text x="745" y="448" font-size="16" text-anchor="middle" fill="#475569">la varianza del pago.</text>
+<text x="745" y="490" font-size="16" text-anchor="middle" fill="#475569">Independiente no significa inocuo.</text>
+</svg>

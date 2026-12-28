@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Conciliación: redondear tres partes puede perder un centavo</title>
+<desc>Ejemplo con un total de 1 000 001 centavos repartido en 50, 15 y 35 por ciento. El redondeo ingenuo suma 1 000 000 y pierde un centavo. El método de los restos mayores suma 1 000 001. En diez mil totales sintéticos, el redondeo ingenuo descuadra 2 562 y los restos mayores ninguno.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Repartir un total sin perder centavos</text>
+<rect x="40" y="75" width="450" height="270" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="265" y="108" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Redondeo ingenuo</text>
+<text x="265" y="145" font-size="16" text-anchor="middle" fill="#0f172a">Total: 1 000 001 centavos</text>
+<text x="265" y="185" font-size="16" text-anchor="middle" fill="#0f172a">Premios (50 %): 500 000,5 → 500 000</text>
+<text x="265" y="215" font-size="16" text-anchor="middle" fill="#0f172a">Administración (15 %): 150 000,15 → 150 000</text>
+<text x="265" y="245" font-size="16" text-anchor="middle" fill="#0f172a">Destino (35 %): 350 000,35 → 350 000</text>
+<text x="265" y="290" font-size="18" text-anchor="middle" fill="#b91c1c" font-weight="bold">Suma: 1 000 000 (falta 1 centavo)</text>
+<rect x="510" y="75" width="450" height="270" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="735" y="108" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Restos mayores</text>
+<text x="735" y="145" font-size="16" text-anchor="middle" fill="#0f172a">Total: 1 000 001 centavos</text>
+<text x="735" y="185" font-size="16" text-anchor="middle" fill="#0f172a">Premios: 500 000 + 1 (resto 0,5, el mayor)</text>
+<text x="735" y="215" font-size="16" text-anchor="middle" fill="#0f172a">Administración: 150 000 (resto 0,15)</text>
+<text x="735" y="245" font-size="16" text-anchor="middle" fill="#0f172a">Destino: 350 000 (resto 0,35)</text>
+<text x="735" y="290" font-size="18" text-anchor="middle" fill="#166534" font-weight="bold">Suma: 1 000 001 (cuadra)</text>
+<text x="500" y="385" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Descuadres en 10 000 totales sintéticos</text>
+<rect x="260" y="405" width="256" height="40" fill="#fb923c" stroke="#334155" stroke-width="2"/>
+<text x="250" y="432" font-size="16" text-anchor="end" fill="#0f172a">Ingenuo</text>
+<text x="526" y="432" font-size="18" fill="#0f172a" font-weight="bold">2 562</text>
+<rect x="260" y="465" width="3" height="40" fill="#22c55e" stroke="#334155" stroke-width="2"/>
+<text x="250" y="492" font-size="16" text-anchor="end" fill="#0f172a">Restos mayores</text>
+<text x="273" y="492" font-size="18" fill="#0f172a" font-weight="bold">0</text>
+<text x="500" y="540" font-size="14" text-anchor="middle" fill="#475569">Longitud de la barra proporcional al número de descuadres</text>
+</svg>

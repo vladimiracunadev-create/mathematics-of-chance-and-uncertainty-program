@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cadena de huellas del registro de emisión</title>
+<desc>Cuatro eslabones encadenados. Cada eslabón guarda sus datos y una huella calculada con los datos y la huella anterior. Al alterar los datos del tercer eslabón, su huella y las de los siguientes dejan de coincidir con las publicadas.</desc>
+<defs><marker id="f" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Alterar una fila rompe todas las huellas posteriores</text>
+<g stroke="#334155" stroke-width="2">
+<rect x="30" y="100" width="210" height="200" rx="8" fill="#bae6fd"/>
+<rect x="270" y="100" width="210" height="200" rx="8" fill="#bae6fd"/>
+<rect x="510" y="100" width="210" height="200" rx="8" fill="#fecaca"/>
+<rect x="750" y="100" width="210" height="200" rx="8" fill="#fecaca"/>
+</g>
+<g font-size="18" font-weight="bold" fill="#0f172a" text-anchor="middle">
+<text x="135" y="130">Fila 1</text><text x="375" y="130">Fila 2</text><text x="615" y="130">Fila 3 (alterada)</text><text x="855" y="130">Fila 4</text>
+</g>
+<g font-size="15" fill="#0f172a" text-anchor="middle">
+<text x="135" y="162">id 0300000015</text><text x="135" y="186">hora 900033</text><text x="135" y="210">combinación A</text>
+<text x="375" y="162">id 0100000029</text><text x="375" y="186">hora 900066</text><text x="375" y="210">combinación B</text>
+<text x="615" y="162">id 0400000032</text><text x="615" y="186">hora 900100</text><text x="615" y="210">combinación C'</text>
+<text x="855" y="162">id 0200000046</text><text x="855" y="186">hora 900133</text><text x="855" y="210">combinación D</text>
+</g>
+<g stroke="#334155" stroke-width="1.5" fill="#ffffff">
+<rect x="45" y="235" width="180" height="50" rx="6"/><rect x="285" y="235" width="180" height="50" rx="6"/><rect x="525" y="235" width="180" height="50" rx="6" stroke="#b91c1c"/><rect x="765" y="235" width="180" height="50" rx="6" stroke="#b91c1c"/>
+</g>
+<g font-size="15" fill="#0f172a" text-anchor="middle">
+<text x="135" y="256">huella H1</text><text x="135" y="276">(datos + 000…0)</text>
+<text x="375" y="256">huella H2</text><text x="375" y="276">(datos + H1)</text>
+<text x="615" y="256">huella H3 distinta</text><text x="615" y="276">(datos + H2)</text>
+<text x="855" y="256">huella H4 distinta</text><text x="855" y="276">(datos + H3)</text>
+</g>
+<g stroke="#334155" stroke-width="2" marker-end="url(#f)">
+<line x1="240" y1="200" x2="268" y2="200"/><line x1="480" y1="200" x2="508" y2="200"/><line x1="720" y1="200" x2="748" y2="200"/>
+</g>
+<rect x="30" y="335" width="930" height="85" rx="8" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="495" y="368" font-size="18" font-weight="bold" text-anchor="middle" fill="#0f172a">Huella publicada antes del sorteo: la de la última fila</text>
+<text x="495" y="398" font-size="15" text-anchor="middle" fill="#0f172a">Quien reescribiera todas las huellas desde la fila 3 obtendría una última huella distinta de la publicada.</text>
+<rect x="30" y="445" width="930" height="85" rx="8" fill="#e0e7ff" stroke="#334155" stroke-width="2"/>
+<text x="495" y="478" font-size="18" font-weight="bold" text-anchor="middle" fill="#0f172a">Qué no hace la cadena</text>
+<text x="495" y="508" font-size="15" text-anchor="middle" fill="#0f172a">No impide emitir una fila falsa al final de la cadena: eso lo detectan el cierre y la conciliación.</text>
+</svg>

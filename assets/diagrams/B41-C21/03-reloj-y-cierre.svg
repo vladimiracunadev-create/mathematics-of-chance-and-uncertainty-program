@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cierre de ventas y desfase del reloj de una terminal</title>
+<desc>Dos líneas de tiempo paralelas, una con el reloj central y otra con el reloj de una terminal atrasada 120 segundos. Una marca vertical indica el cierre. Las ventas de la terminal atrasada que ocurren entre el cierre y 120 segundos después parecen anteriores al cierre según su propio reloj.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">El cierre se mide con el reloj central</text>
+<text x="40" y="120" font-size="18" font-weight="bold" fill="#0f172a">Reloj central</text>
+<line x1="40" y1="170" x2="960" y2="170" stroke="#334155" stroke-width="3"/>
+<rect x="640" y="140" width="320" height="60" fill="#fecaca" opacity="0.6"/>
+<line x1="640" y1="110" x2="640" y2="360" stroke="#b91c1c" stroke-width="4"/>
+<text x="640" y="95" font-size="18" font-weight="bold" text-anchor="middle" fill="#b91c1c">Cierre</text>
+<text x="800" y="132" font-size="15" text-anchor="middle" fill="#0f172a">Ventas que ya no deben aceptarse</text>
+<g fill="#0369a1"><circle cx="150" cy="170" r="8"/><circle cx="300" cy="170" r="8"/><circle cx="450" cy="170" r="8"/><circle cx="560" cy="170" r="8"/><circle cx="610" cy="170" r="8"/></g>
+<g fill="#b91c1c"><circle cx="670" cy="170" r="8"/><circle cx="720" cy="170" r="8"/><circle cx="880" cy="170" r="8"/></g>
+<text x="40" y="270" font-size="18" font-weight="bold" fill="#0f172a">Reloj de una terminal atrasado 120 s</text>
+<line x1="40" y1="320" x2="960" y2="320" stroke="#334155" stroke-width="3"/>
+<rect x="640" y="290" width="320" height="60" fill="#fecaca" opacity="0.6"/>
+<g fill="#0369a1"><circle cx="150" cy="320" r="8"/><circle cx="300" cy="320" r="8"/><circle cx="450" cy="320" r="8"/><circle cx="560" cy="320" r="8"/><circle cx="610" cy="320" r="8"/></g>
+<g fill="#b91c1c"><circle cx="560" cy="320" r="0"/><circle cx="640" cy="320" r="8"/><circle cx="690" cy="320" r="8"/><circle cx="850" cy="320" r="8"/></g>
+<line x1="670" y1="190" x2="640" y2="300" stroke="#334155" stroke-width="2" stroke-dasharray="5 4"/>
+<line x1="720" y1="190" x2="690" y2="300" stroke="#334155" stroke-width="2" stroke-dasharray="5 4"/>
+<rect x="40" y="380" width="920" height="145" rx="8" fill="#e0e7ff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="412" font-size="18" font-weight="bold" text-anchor="middle" fill="#0f172a">Lectura del esquema</text>
+<text x="500" y="442" font-size="15" text-anchor="middle" fill="#0f172a">Los puntos rojos son ventas posteriores al cierre central. Los dos primeros, vistos con el reloj atrasado,</text>
+<text x="500" y="466" font-size="15" text-anchor="middle" fill="#0f172a">parecen anteriores al cierre. Por eso la decisión usa el reloj central, y la tolerancia se escribe en la regla.</text>
+<text x="500" y="500" font-size="15" text-anchor="middle" fill="#0f172a">En el laboratorio de la clase, 7 de 120 ventas tardías pasan por buenas con el reloj de la terminal 3.</text>
+</svg>

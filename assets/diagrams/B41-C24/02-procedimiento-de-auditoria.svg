@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Procedimiento para auditar un sorteo histórico contra la regla vigente</title>
+<desc>Cinco pasos encadenados con flechas: tomar la fecha, buscar la versión vigente, comparar parámetros, registrar hallazgos y clasificarlos con evidencia. Debajo, las cinco comprobaciones que se hacen en la comparación.</desc>
+<defs><marker id="f" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Auditar es comparar cada hecho con la regla de su fecha</text>
+<g stroke="#334155" stroke-width="2">
+<rect x="25" y="75" width="170" height="130" rx="8" fill="#bae6fd"/>
+<rect x="220" y="75" width="170" height="130" rx="8" fill="#bae6fd"/>
+<rect x="415" y="75" width="170" height="130" rx="8" fill="#fde68a"/>
+<rect x="610" y="75" width="170" height="130" rx="8" fill="#fecaca"/>
+<rect x="805" y="75" width="170" height="130" rx="8" fill="#bbf7d0"/>
+</g>
+<g font-size="17" font-weight="bold" fill="#0f172a" text-anchor="middle">
+<text x="110" y="105">1. Fecha</text><text x="305" y="105">2. Versión</text><text x="500" y="105">3. Comparar</text><text x="695" y="105">4. Hallazgos</text><text x="890" y="105">5. Clasificar</text>
+</g>
+<g font-size="15" fill="#0f172a" text-anchor="middle">
+<text x="110" y="135">Se toma la fecha</text><text x="110" y="157">del sorteo del</text><text x="110" y="179">acta primaria</text>
+<text x="305" y="135">Búsqueda binaria</text><text x="305" y="157">sobre las fechas</text><text x="305" y="179">de inicio</text>
+<text x="500" y="135">Parámetros usados</text><text x="500" y="157">frente a los de la</text><text x="500" y="179">versión vigente</text>
+<text x="695" y="135">Cada diferencia</text><text x="695" y="157">queda anotada con</text><text x="695" y="179">fecha y sorteo</text>
+<text x="890" y="135">Error, laguna o</text><text x="890" y="157">incumplimiento,</text><text x="890" y="179">con evidencia</text>
+</g>
+<g stroke="#334155" stroke-width="2" marker-end="url(#f)">
+<line x1="195" y1="140" x2="218" y2="140"/><line x1="390" y1="140" x2="413" y2="140"/><line x1="585" y1="140" x2="608" y2="140"/><line x1="780" y1="140" x2="803" y2="140"/>
+</g>
+<text x="500" y="250" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Cinco comprobaciones del paso 3</text>
+<g stroke="#334155" stroke-width="2" fill="#ffffff">
+<rect x="30" y="275" width="176" height="130" rx="8"/><rect x="216" y="275" width="176" height="130" rx="8"/><rect x="402" y="275" width="176" height="130" rx="8"/><rect x="588" y="275" width="176" height="130" rx="8"/><rect x="774" y="275" width="196" height="130" rx="8"/>
+</g>
+<g font-size="15" fill="#0f172a" text-anchor="middle">
+<text x="118" y="305" font-weight="bold">Versión</text><text x="118" y="332">¿Se aplicó la</text><text x="118" y="354">vigente en esa</text><text x="118" y="376">fecha?</text>
+<text x="304" y="305" font-weight="bold">Rango</text><text x="304" y="332">¿Todos los números</text><text x="304" y="354">caben en el rango</text><text x="304" y="376">de la versión?</text>
+<text x="490" y="305" font-weight="bold">Distintos</text><text x="490" y="332">¿Se extrajeron</text><text x="490" y="354">seis números sin</text><text x="490" y="376">repetir?</text>
+<text x="676" y="305" font-weight="bold">Precio</text><text x="676" y="332">¿El precio es el</text><text x="676" y="354">de la versión</text><text x="676" y="376">vigente?</text>
+<text x="872" y="305" font-weight="bold">Calendario</text><text x="872" y="332">¿Hay un sorteo por</text><text x="872" y="354">cada fecha prevista,</text><text x="872" y="376">sin huecos?</text>
+</g>
+<rect x="30" y="435" width="940" height="100" rx="8" fill="#e0e7ff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="468" font-size="16" font-weight="bold" text-anchor="middle" fill="#0f172a">Regla de frontera</text>
+<text x="500" y="494" font-size="15" text-anchor="middle" fill="#0f172a">La fecha de inicio de una versión ya pertenece a la versión nueva: el 30 de junio rige la anterior y el 1 de julio, la nueva.</text>
+<text x="500" y="518" font-size="15" text-anchor="middle" fill="#0f172a">Si el documento no fija la frontera, esa laguna es en sí un hallazgo.</text>
+</svg>

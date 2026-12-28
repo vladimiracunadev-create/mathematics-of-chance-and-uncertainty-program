@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Conciliación de tres listas independientes</title>
+<desc>Tres cajas: registro central de boletos, reportes de terminales e ingresos de dinero. Flechas entre ellas indican las comparaciones. Abajo, cinco categorías en las que se clasifica cada diferencia.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Conciliar es comparar listas que no dependen una de otra</text>
+<g stroke="#334155" stroke-width="2">
+<rect x="40" y="80" width="260" height="120" rx="8" fill="#bae6fd"/>
+<rect x="370" y="80" width="260" height="120" rx="8" fill="#bae6fd"/>
+<rect x="700" y="80" width="260" height="120" rx="8" fill="#bae6fd"/>
+</g>
+<g text-anchor="middle" fill="#0f172a">
+<text x="170" y="115" font-size="18" font-weight="bold">Registro central</text>
+<text x="170" y="145" font-size="15">Un boleto por fila, con</text><text x="170" y="167" font-size="15">hora y monto registrado</text>
+<text x="500" y="115" font-size="18" font-weight="bold">Reporte de terminales</text>
+<text x="500" y="145" font-size="15">Lo que cada punto de</text><text x="500" y="167" font-size="15">venta dice haber vendido</text>
+<text x="830" y="115" font-size="18" font-weight="bold">Dinero recibido</text>
+<text x="830" y="145" font-size="15">Pagos acreditados,</text><text x="830" y="167" font-size="15">por identificador</text>
+</g>
+<g stroke="#334155" stroke-width="3">
+<line x1="300" y1="140" x2="368" y2="140"/><line x1="630" y1="140" x2="698" y2="140"/>
+</g>
+<path d="M170 202 L170 235 L830 235 L830 202" fill="none" stroke="#334155" stroke-width="3"/>
+<text x="500" y="226" font-size="15" text-anchor="middle" fill="#0f172a">comparación directa, la más importante</text>
+<text x="500" y="262" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Cada diferencia se clasifica en una de cinco categorías</text>
+<g stroke="#334155" stroke-width="2">
+<rect x="30" y="285" width="176" height="150" rx="8" fill="#fde68a"/>
+<rect x="216" y="285" width="176" height="150" rx="8" fill="#fecaca"/>
+<rect x="402" y="285" width="176" height="150" rx="8" fill="#fecaca"/>
+<rect x="588" y="285" width="176" height="150" rx="8" fill="#fbcfe8"/>
+<rect x="774" y="285" width="196" height="150" rx="8" fill="#fbcfe8"/>
+</g>
+<g text-anchor="middle" fill="#0f172a">
+<text x="118" y="315" font-size="16" font-weight="bold">Desfase de tiempo</text>
+<text x="118" y="345" font-size="15">El pago llega al</text><text x="118" y="367" font-size="15">día siguiente; se</text><text x="118" y="389" font-size="15">limpia solo</text>
+<text x="304" y="315" font-size="16" font-weight="bold">Sin pago</text>
+<text x="304" y="345" font-size="15">Boleto registrado</text><text x="304" y="367" font-size="15">y nunca cobrado;</text><text x="304" y="389" font-size="15">hay que explicarlo</text>
+<text x="490" y="315" font-size="16" font-weight="bold">Pago sin boleto</text>
+<text x="490" y="345" font-size="15">Dinero sin fila que</text><text x="490" y="367" font-size="15">lo respalde; se</text><text x="490" y="389" font-size="15">investiga primero</text>
+<text x="676" y="315" font-size="16" font-weight="bold">Duplicado</text>
+<text x="676" y="345" font-size="15">El mismo pago llega</text><text x="676" y="367" font-size="15">dos veces; suele ser</text><text x="676" y="389" font-size="15">un reintento de red</text>
+<text x="872" y="315" font-size="16" font-weight="bold">Monto distinto</text>
+<text x="872" y="345" font-size="15">Se cobró un importe</text><text x="872" y="367" font-size="15">que no es el precio;</text><text x="872" y="389" font-size="15">error de captura</text>
+</g>
+<rect x="30" y="460" width="940" height="75" rx="8" fill="#e0e7ff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="492" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Una diferencia no es todavía un fraude</text>
+<text x="500" y="517" font-size="15" text-anchor="middle" fill="#0f172a">Es una partida abierta: se documenta, se explica con evidencia y solo entonces se cierra.</text>
+</svg>

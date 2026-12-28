@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Curvas de concentración del gasto en boletos frente a la curva de Lorenz del ingreso</title>
+<desc>Gráfico cuadrado con la proporción acumulada de hogares ordenados por ingreso en el eje horizontal. La diagonal es el gasto igual para todos. La curva de Lorenz del ingreso queda por debajo. La curva del gasto con elasticidad 0,5 queda entre ambas. A la derecha se leen los índices de Kakwani de cada escenario.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Dónde se concentra el gasto frente a dónde se concentra el ingreso</text>
+<rect x="130" y="40" width="400" height="400" fill="#ffffff" stroke="#334155" stroke-width="2" transform="translate(0 20)"/>
+<g stroke="#e2e8f0" stroke-width="1"><line x1="210" y1="60" x2="210" y2="460"/><line x1="290" y1="60" x2="290" y2="460"/><line x1="370" y1="60" x2="370" y2="460"/><line x1="450" y1="60" x2="450" y2="460"/><line x1="130" y1="140" x2="530" y2="140"/><line x1="130" y1="220" x2="530" y2="220"/><line x1="130" y1="300" x2="530" y2="300"/><line x1="130" y1="380" x2="530" y2="380"/></g>
+<line x1="130" y1="460" x2="530" y2="60" stroke="#fca5a5" stroke-width="4"/>
+<polyline fill="none" stroke="#d97706" stroke-width="4" points="130,460 210,410 290,344 370,268 450,178 530,60"/>
+<polyline fill="none" stroke="#1d4ed8" stroke-width="4" points="130,460 210,430 290,382 370,314 450,222 530,60"/>
+<g font-size="14" fill="#475569" text-anchor="middle"><text x="130" y="482">0</text><text x="330" y="482">50 %</text><text x="530" y="482">100 %</text></g>
+<g font-size="14" fill="#475569" text-anchor="end"><text x="122" y="465">0</text><text x="122" y="265">50 %</text><text x="122" y="65">100 %</text></g>
+<text x="330" y="508" font-size="16" text-anchor="middle" fill="#0f172a">Proporción acumulada de hogares, de menor a mayor ingreso</text>
+<text x="52" y="260" font-size="16" fill="#0f172a" text-anchor="middle" transform="rotate(-90 52 260)">Proporción acumulada del gasto o del ingreso</text>
+<g stroke="#334155" stroke-width="2" fill="#ffffff"><rect x="580" y="90" width="380" height="330" rx="8"/></g>
+<text x="770" y="122" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Índice de Kakwani</text>
+<text x="770" y="144" font-size="14" text-anchor="middle" fill="#475569">concentración del gasto menos Gini (0,3297)</text>
+<g font-size="16" fill="#0f172a">
+<rect x="600" y="170" width="24" height="6" fill="#fca5a5"/><text x="632" y="178">Gasto igual (e = 0): −0,3297</text>
+<text x="632" y="204" font-size="14" fill="#475569">regresivo: la carga cae con el ingreso</text>
+<rect x="600" y="240" width="24" height="6" fill="#d97706"/><text x="632" y="248">Gasto con e = 0,5: −0,1609</text>
+<text x="632" y="274" font-size="14" fill="#475569">regresivo, pero menos</text>
+<rect x="600" y="310" width="24" height="6" fill="#1d4ed8"/><text x="632" y="318">Ingreso y gasto con e = 1: 0,0000</text>
+<text x="632" y="344" font-size="14" fill="#475569">proporcional: la misma carga para todos</text>
+</g>
+<text x="770" y="388" font-size="14" text-anchor="middle" fill="#0f172a">Negativo: regresivo · Cero: proporcional</text>
+<text x="770" y="408" font-size="14" text-anchor="middle" fill="#0f172a">Positivo: progresivo</text>
+<text x="770" y="470" font-size="15" text-anchor="middle" fill="#475569">Hogares sintéticos; ningún dato real</text>
+</svg>

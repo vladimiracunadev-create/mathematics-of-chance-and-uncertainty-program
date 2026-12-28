@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Descomposición del cambio en la probabilidad de que haya ganador entre formato y ventas</title>
+<desc>Dos caminos desde la situación inicial con formato A y cinco millones de boletos, con probabilidad 0,4587, hasta la situación final con formato B y tres millones y medio de boletos, con probabilidad 0,2214. En el primer camino se cambia primero el formato y luego las ventas; en el segundo, al revés. Los cocientes de cada paso difieren según el orden.</desc>
+<defs><marker id="f" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">El efecto del formato depende del orden en que se mide</text>
+<g stroke="#334155" stroke-width="2">
+<rect x="40" y="215" width="210" height="110" rx="8" fill="#fecaca"/>
+<rect x="395" y="75" width="210" height="110" rx="8" fill="#fde68a"/>
+<rect x="395" y="355" width="210" height="110" rx="8" fill="#fde68a"/>
+<rect x="750" y="215" width="210" height="110" rx="8" fill="#bae6fd"/>
+</g>
+<g font-size="17" font-weight="bold" fill="#0f172a" text-anchor="middle">
+<text x="145" y="245">Antes</text><text x="500" y="105">B con 5 M</text><text x="500" y="385">A con 3,5 M</text><text x="855" y="245">Después</text>
+</g>
+<g font-size="15" fill="#0f172a" text-anchor="middle">
+<text x="145" y="272">Formato A, 5 M de</text><text x="145" y="294">boletos: 0,4587</text>
+<text x="500" y="132">Solo cambia el formato</text><text x="500" y="154">0,3006</text>
+<text x="500" y="412">Solo bajan las ventas</text><text x="500" y="434">0,3492</text>
+<text x="855" y="272">Formato B, 3,5 M de</text><text x="855" y="294">boletos: 0,2214</text>
+</g>
+<g stroke="#334155" stroke-width="3" fill="none" marker-end="url(#f)">
+<path d="M250 250 L393 150"/><path d="M605 130 L748 235"/><path d="M250 290 L393 390"/><path d="M605 410 L748 305"/>
+</g>
+<g font-size="15" fill="#0f172a" text-anchor="middle" font-weight="bold">
+<text x="305" y="172">× 0,6553</text><text x="700" y="172">× 0,7366</text><text x="305" y="388">× 0,7614</text><text x="700" y="388">× 0,6339</text>
+</g>
+<g font-size="15" fill="#0f172a" text-anchor="middle"><text x="305" y="192">formato</text><text x="700" y="192">ventas</text><text x="305" y="408">ventas</text><text x="700" y="408">formato</text></g>
+<rect x="40" y="485" width="920" height="60" rx="8" fill="#e0e7ff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="510" font-size="15" text-anchor="middle" fill="#0f172a">El producto de los dos factores es siempre 0,4827. El formato pesa entre 0,6339 y 0,6553 según el orden;</text>
+<text x="500" y="532" font-size="15" text-anchor="middle" fill="#0f172a">el promedio geométrico de ambos órdenes da 0,6445 para el formato y 0,7489 para las ventas.</text>
+</svg>

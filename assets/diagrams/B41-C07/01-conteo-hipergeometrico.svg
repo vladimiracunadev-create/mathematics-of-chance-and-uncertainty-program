@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Conteo hipergeométrico de las combinaciones con exactamente tres aciertos</title>
+<desc>Esquema del producto de dos elecciones. De los 6 números premiados se eligen 3 de 20 maneras. De los 43 números no premiados se eligen los otros 3 de 12.341 maneras. El producto es 246.820 combinaciones sobre un total de 13.983.816.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cómo se cuentan las combinaciones con 3 aciertos</text>
+<rect x="40" y="75" width="410" height="150" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="245" y="108" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Acertar 3 de los 6 premiados</text>
+<text x="245" y="146" font-size="17" text-anchor="middle" fill="#0f172a">elegir 3 entre 6 números buenos</text>
+<text x="245" y="186" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="bold">C(6, 3) = 20</text>
+<rect x="550" y="75" width="410" height="150" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="755" y="108" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Fallar los otros 3 números</text>
+<text x="755" y="146" font-size="17" text-anchor="middle" fill="#0f172a">elegir 3 entre 43 números no premiados</text>
+<text x="755" y="186" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="bold">C(43, 3) = 12.341</text>
+<text x="500" y="165" font-size="40" text-anchor="middle" fill="#334155">×</text>
+<line x1="245" y1="225" x2="400" y2="290" stroke="#334155" stroke-width="2"/>
+<line x1="755" y1="225" x2="600" y2="290" stroke="#334155" stroke-width="2"/>
+<rect x="250" y="290" width="500" height="90" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="500" y="325" font-size="20" text-anchor="middle" fill="#0f172a">Combinaciones con exactamente 3 aciertos</text>
+<text x="500" y="362" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="bold">20 × 12.341 = 246.820</text>
+<text x="500" y="425" font-size="20" text-anchor="middle" fill="#0f172a">Probabilidad = 246.820 / 13.983.816 = 8.815 / 499.422 ≈ 0,01765</text>
+<text x="500" y="470" font-size="17" text-anchor="middle" fill="#0f172a">Si se olvida el factor de fallar el resto, el número queda 12.341 veces más pequeño.</text>
+<text x="500" y="502" font-size="17" text-anchor="middle" fill="#0f172a">Los 49 números se reparten entre 6 premiados y 43 no premiados; los 6 elegidos entre ambos grupos.</text>
+</svg>

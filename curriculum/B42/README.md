@@ -3,9 +3,9 @@
 
 # 📘 Bloque 42 — Loterías de Chile
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 999 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 1025 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-999-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-1025-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -136,15 +136,15 @@ Las clases se numeran de forma consecutiva, de C01 a C27, en el mismo orden en q
 | [B42-C16 — Kino: historial de formatos y categorías](B42-C16.md) | ✅ desarrollada | B41, B96 |
 | [B42-C17 — Juegos adicionales y reglamentos específicos](B42-C17.md) | ✅ desarrollada | B41, B96 |
 | [B42-C18 — Premios de lotería frente a otros premios](B42-C18.md) | ✅ desarrollada | B41, B96 |
-| [B42-C19 — Sorteos y procedimientos de fiscalización](B42-C19.md) | 📝 ficha (por desarrollar) | B41, B96 |
-| [B42-C20 — Obtención de datos públicos y límites de acceso](B42-C20.md) | 📝 ficha (por desarrollar) | B41, B96 |
-| [B42-C21 — Validación de series históricas](B42-C21.md) | 📝 ficha (por desarrollar) | B41, B96 |
+| [B42-C19 — Sorteos y procedimientos de fiscalización](B42-C19.md) | ✅ desarrollada | B41, B96 |
+| [B42-C20 — Obtención de datos públicos y límites de acceso](B42-C20.md) | ✅ desarrollada | B41, B96 |
+| [B42-C21 — Validación de series históricas](B42-C21.md) | ✅ desarrollada | B41, B96 |
 | [B42-C22 — Comparación de versiones de reglamentos](B42-C22.md) | ✅ desarrollada | B41, B96 |
 | [B42-C23 — Tratamiento de premios no cobrados](B42-C23.md) | ✅ desarrollada | B41, B96 |
 | [B42-C24 — Organismos competentes y atribuciones](B42-C24.md) | ✅ desarrollada | B41, B96 |
 | [B42-C25 — Protección del consumidor y menores](B42-C25.md) | ✅ desarrollada | B41, B96 |
 | [B42-C26 — Apuestas en línea y evolución judicial y legislativa](B42-C26.md) | ✅ desarrollada | B41, B96 |
-| [B42-C27 — Cronología legal con vigencia y evidencia](B42-C27.md) | 📝 ficha (por desarrollar) | B41, B96 |
+| [B42-C27 — Cronología legal con vigencia y evidencia](B42-C27.md) | ✅ desarrollada | B41, B96 |
 <!-- clases:fin -->
 
 ## Clase por clase

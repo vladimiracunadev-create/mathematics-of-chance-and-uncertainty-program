@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" role="img">
+<title>Comprobación de una fila del registro histórico</title>
+<desc>Diagrama de flujo: se toma una fila, se busca el régimen por el número de sorteo, se comprueban cantidad, rango y repetidos, y la fila queda como coherente o marcada.</desc>
+<rect width="1000" height="560" fill="#f7f9fc"/>
+<text x="500" y="46" font-family="sans-serif" font-size="26" font-weight="bold" text-anchor="middle" fill="#1b2a41">Cómo se comprueba una fila del registro</text>
+<g font-family="sans-serif" font-size="18" fill="#1b2a41" text-anchor="middle">
+<rect x="40" y="120" width="220" height="100" rx="12" fill="#e3f0ff" stroke="#2b6cb0" stroke-width="3"/>
+<text x="150" y="162">Fila del registro</text>
+<text x="150" y="192">sorteo y números</text>
+<rect x="390" y="120" width="220" height="100" rx="12" fill="#e6f7ec" stroke="#2f855a" stroke-width="3"/>
+<text x="500" y="162">Buscar el régimen</text>
+<text x="500" y="192">por número de sorteo</text>
+<rect x="740" y="120" width="220" height="100" rx="12" fill="#fff1e0" stroke="#c05621" stroke-width="3"/>
+<text x="850" y="162">Tres pruebas:</text>
+<text x="850" y="192">cantidad, rango, únicos</text>
+<line x1="260" y1="170" x2="385" y2="170" stroke="#1b2a41" stroke-width="3"/>
+<polygon points="390,170 374,162 374,178" fill="#1b2a41"/>
+<line x1="610" y1="170" x2="735" y2="170" stroke="#1b2a41" stroke-width="3"/>
+<polygon points="740,170 724,162 724,178" fill="#1b2a41"/>
+<line x1="850" y1="220" x2="850" y2="300" stroke="#1b2a41" stroke-width="3"/>
+<line x1="850" y1="300" x2="270" y2="300" stroke="#1b2a41" stroke-width="3"/>
+<line x1="270" y1="300" x2="270" y2="355" stroke="#1b2a41" stroke-width="3"/>
+<polygon points="270,360 262,344 278,344" fill="#1b2a41"/>
+<line x1="850" y1="300" x2="730" y2="300" stroke="#1b2a41" stroke-width="3"/>
+<line x1="730" y1="300" x2="730" y2="355" stroke="#1b2a41" stroke-width="3"/>
+<polygon points="730,360 722,344 738,344" fill="#1b2a41"/>
+<text x="790" y="285" font-size="17">si falla alguna</text>
+<text x="500" y="285" font-size="17">si pasan las tres</text>
+<rect x="100" y="360" width="340" height="110" rx="12" fill="#e6f7ec" stroke="#2f855a" stroke-width="3"/>
+<text x="270" y="405">Coherente</text>
+<text x="270" y="437">la fila entra al análisis</text>
+<rect x="560" y="360" width="340" height="110" rx="12" fill="#ffe3e3" stroke="#c53030" stroke-width="3"/>
+<text x="730" y="405">Marcada para revisión</text>
+<text x="730" y="437">se corrige con el acta</text>
+</g>
+</svg>

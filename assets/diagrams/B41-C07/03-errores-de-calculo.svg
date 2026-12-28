@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Tres cálculos de la probabilidad de tres aciertos: el exacto y dos errores típicos</title>
+<desc>Barras horizontales para la probabilidad de exactamente tres aciertos. El cálculo hipergeométrico exacto da 0,01765. La aproximación binomial, que trata las extracciones como independientes, da 0,02481, un 40,6 por ciento más. Olvidar el término de fallar el resto da 0,0000014302, doce mil trescientas cuarenta y una veces menos, invisible a esta escala.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Tres maneras de calcular P(exactamente 3 aciertos)</text>
+<text x="500" y="64" font-size="16" text-anchor="middle" fill="#475569">Formato ficticio 6/49; escala lineal, 20.000 unidades de ancho por unidad de probabilidad</text>
+<line x1="60" y1="85" x2="60" y2="350" stroke="#334155" stroke-width="2"/>
+<text x="70" y="108" font-size="17" fill="#0f172a">Hipergeométrica exacta: C(6,3) · C(43,3) / C(49,6)</text>
+<rect x="60" y="116" width="353" height="44" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="425" y="146" font-size="20" fill="#0f172a" font-weight="bold">0,01765</text>
+<text x="70" y="196" font-size="17" fill="#0f172a">Binomial: extracciones tratadas como independientes (+40,6 %)</text>
+<rect x="60" y="204" width="496" height="44" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="568" y="234" font-size="20" fill="#0f172a" font-weight="bold">0,02481</text>
+<text x="70" y="284" font-size="17" fill="#0f172a">Sin el factor de fallar el resto: C(6,3) / C(49,6), 12.341 veces menor</text>
+<rect x="60" y="292" width="3" height="44" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="75" y="322" font-size="20" fill="#0f172a" font-weight="bold">0,0000014302</text>
+<text x="500" y="400" font-size="18" text-anchor="middle" fill="#0f172a">El conteo correcto exige los dos factores: acertar los que se aciertan y fallar los demás.</text>
+<text x="500" y="438" font-size="17" text-anchor="middle" fill="#0f172a">La binomial es una aproximación razonable solo cuando se extrae una parte pequeña de la población.</text>
+<text x="500" y="476" font-size="17" text-anchor="middle" fill="#0f172a">Aquí se extraen 6 de 49, y la dependencia entre extracciones se nota ya en la primera cifra significativa.</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#475569">Los tres valores salen del programa del laboratorio.</text>
+</svg>

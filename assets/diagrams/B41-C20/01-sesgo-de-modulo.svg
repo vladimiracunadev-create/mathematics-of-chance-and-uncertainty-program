@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Sesgo de módulo al reducir un entero aleatorio con resto 49</title>
+<desc>Con enteros de ocho bits hay 256 valores y 49 resultados: los primeros 11 resultados reciben 6 valores cada uno y los otros 38 reciben 5, de modo que unos son un veinte por ciento más probables. A la derecha, el cociente de probabilidades para 8, 16, 32 y 64 bits.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Reducir con el resto de una división no es uniforme</text>
+<rect x="30" y="70" width="520" height="430" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="290" y="102" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Enteros de 8 bits: 256 valores, 49 resultados</text>
+<line x1="70" y1="440" x2="510" y2="440" stroke="#334155" stroke-width="2"/>
+<rect x="90" y="190" width="160" height="250" fill="#fb923c" stroke="#334155" stroke-width="2"/>
+<text x="170" y="178" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">6 / 256</text>
+<text x="170" y="465" font-size="16" text-anchor="middle" fill="#0f172a">resultados 0 a 10</text>
+<text x="170" y="487" font-size="14" text-anchor="middle" fill="#475569">11 resultados</text>
+<rect x="320" y="231" width="160" height="209" fill="#38bdf8" stroke="#334155" stroke-width="2"/>
+<text x="400" y="219" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">5 / 256</text>
+<text x="400" y="465" font-size="16" text-anchor="middle" fill="#0f172a">resultados 11 a 48</text>
+<text x="400" y="487" font-size="14" text-anchor="middle" fill="#475569">38 resultados</text>
+<text x="290" y="135" font-size="16" text-anchor="middle" fill="#0f172a">256 = 5 · 49 + 11: sobran 11 valores que favorecen a los primeros</text>
+<rect x="570" y="70" width="400" height="430" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="770" y="102" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Cuánto más probable es un resultado</text>
+<text x="770" y="128" font-size="14" text-anchor="middle" fill="#475569">cociente entre la mayor y la menor probabilidad</text>
+<text x="620" y="190" font-size="18" fill="#0f172a">8 bits</text>
+<text x="770" y="190" font-size="18" fill="#b91c1c" font-weight="bold">1,2000000</text>
+<text x="620" y="250" font-size="18" fill="#0f172a">16 bits</text>
+<text x="770" y="250" font-size="18" fill="#0f172a" font-weight="bold">1,0007479</text>
+<text x="620" y="310" font-size="18" fill="#0f172a">32 bits</text>
+<text x="770" y="310" font-size="18" fill="#0f172a" font-weight="bold">1,0000000114</text>
+<text x="620" y="370" font-size="18" fill="#0f172a">64 bits</text>
+<text x="770" y="370" font-size="18" fill="#0f172a" font-weight="bold">1 + unos 10⁻¹⁷</text>
+<text x="770" y="430" font-size="16" text-anchor="middle" fill="#475569">Más bits lo achican, pero no lo eliminan;</text>
+<text x="770" y="452" font-size="16" text-anchor="middle" fill="#475569">el rechazo sí lo elimina por completo.</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#475569">Rechazo: descartar los valores sobrantes y volver a extraer</text>
+</svg>

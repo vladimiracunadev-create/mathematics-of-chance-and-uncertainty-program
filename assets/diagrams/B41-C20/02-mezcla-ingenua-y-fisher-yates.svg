@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Mezcla ingenua frente a Fisher-Yates con tres elementos</title>
+<desc>Probabilidad de cada una de las seis permutaciones de tres elementos. La mezcla ingenua, con 27 caminos equiprobables, da cuatro veintisieteavos a tres permutaciones y cinco veintisieteavos a las otras tres. Fisher-Yates, con seis caminos, da un sexto a cada una.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Una mezcla que parece correcta pero no lo es</text>
+<text x="500" y="68" font-size="16" text-anchor="middle" fill="#475569">Probabilidad de cada permutación de tres elementos según el algoritmo</text>
+<rect x="640" y="85" width="22" height="18" fill="#fb923c" stroke="#334155" stroke-width="1"/>
+<text x="670" y="100" font-size="14" fill="#0f172a">Ingenua (27 caminos)</text>
+<rect x="640" y="110" width="22" height="18" fill="#38bdf8" stroke="#334155" stroke-width="1"/>
+<text x="670" y="125" font-size="14" fill="#0f172a">Fisher-Yates (6 caminos)</text>
+<line x1="80" y1="470" x2="940" y2="470" stroke="#334155" stroke-width="2"/>
+<line x1="80" y1="150" x2="80" y2="470" stroke="#334155" stroke-width="2"/>
+<text x="72" y="475" font-size="14" text-anchor="end" fill="#475569">0</text>
+<text x="72" y="320" font-size="14" text-anchor="end" fill="#475569">0,1</text>
+<text x="72" y="160" font-size="14" text-anchor="end" fill="#475569">0,2</text>
+<line x1="80" y1="310" x2="940" y2="310" stroke="#cbd5e1" stroke-width="1"/>
+<rect x="100" y="233" width="55" height="237" fill="#fb923c" stroke="#334155" stroke-width="2"/>
+<rect x="160" y="203" width="55" height="267" fill="#38bdf8" stroke="#334155" stroke-width="2"/>
+<text x="127" y="225" font-size="14" text-anchor="middle" fill="#0f172a">0,148</text>
+<text x="187" y="195" font-size="14" text-anchor="middle" fill="#0f172a">0,167</text>
+<text x="157" y="500" font-size="14" text-anchor="middle" fill="#0f172a">(0,1,2)</text>
+<rect x="240" y="174" width="55" height="296" fill="#fb923c" stroke="#334155" stroke-width="2"/>
+<rect x="300" y="203" width="55" height="267" fill="#38bdf8" stroke="#334155" stroke-width="2"/>
+<text x="267" y="166" font-size="14" text-anchor="middle" fill="#0f172a">0,185</text>
+<text x="327" y="195" font-size="14" text-anchor="middle" fill="#0f172a">0,167</text>
+<text x="297" y="500" font-size="14" text-anchor="middle" fill="#0f172a">(0,2,1)</text>
+<rect x="380" y="174" width="55" height="296" fill="#fb923c" stroke="#334155" stroke-width="2"/>
+<rect x="440" y="203" width="55" height="267" fill="#38bdf8" stroke="#334155" stroke-width="2"/>
+<text x="407" y="166" font-size="14" text-anchor="middle" fill="#0f172a">0,185</text>
+<text x="467" y="195" font-size="14" text-anchor="middle" fill="#0f172a">0,167</text>
+<text x="437" y="500" font-size="14" text-anchor="middle" fill="#0f172a">(1,0,2)</text>
+<rect x="520" y="174" width="55" height="296" fill="#fb923c" stroke="#334155" stroke-width="2"/>
+<rect x="580" y="203" width="55" height="267" fill="#38bdf8" stroke="#334155" stroke-width="2"/>
+<text x="547" y="166" font-size="14" text-anchor="middle" fill="#0f172a">0,185</text>
+<text x="607" y="195" font-size="14" text-anchor="middle" fill="#0f172a">0,167</text>
+<text x="577" y="500" font-size="14" text-anchor="middle" fill="#0f172a">(1,2,0)</text>
+<rect x="660" y="233" width="55" height="237" fill="#fb923c" stroke="#334155" stroke-width="2"/>
+<rect x="720" y="203" width="55" height="267" fill="#38bdf8" stroke="#334155" stroke-width="2"/>
+<text x="687" y="225" font-size="14" text-anchor="middle" fill="#0f172a">0,148</text>
+<text x="747" y="195" font-size="14" text-anchor="middle" fill="#0f172a">0,167</text>
+<text x="717" y="500" font-size="14" text-anchor="middle" fill="#0f172a">(2,0,1)</text>
+<rect x="800" y="233" width="55" height="237" fill="#fb923c" stroke="#334155" stroke-width="2"/>
+<rect x="860" y="203" width="55" height="267" fill="#38bdf8" stroke="#334155" stroke-width="2"/>
+<text x="827" y="225" font-size="14" text-anchor="middle" fill="#0f172a">0,148</text>
+<text x="887" y="195" font-size="14" text-anchor="middle" fill="#0f172a">0,167</text>
+<text x="857" y="500" font-size="14" text-anchor="middle" fill="#0f172a">(2,1,0)</text>
+<text x="500" y="540" font-size="16" text-anchor="middle" fill="#475569">27 no es divisible entre 6: ninguna repartición de caminos puede ser pareja</text>
+</svg>
