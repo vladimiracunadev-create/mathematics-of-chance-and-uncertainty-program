@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Umbrales de Bonferroni, Holm y Benjamini-Hochberg para diez valores p</title>
+<desc>Diez valores p ordenados de menor a mayor. Los siete primeros son 0,001, 0,008, 0,012, 0,021, 0,034, 0,041 y 0,060; los tres últimos, 0,200, 0,500 y 0,900, quedan fuera de la escala. El umbral de Bonferroni es constante en 0,005. El de Holm crece de 0,005 a 0,05. El de Benjamini-Hochberg es la recta 0,005 por k. Solo el primer punto queda bajo el umbral de Holm; los tres primeros quedan bajo el de Benjamini-Hochberg.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un mismo conjunto de valores p, tres umbrales</text>
+<line x1="60" y1="64" x2="100" y2="64" stroke="#64748b" stroke-width="3" stroke-dasharray="8 5"/>
+<text x="108" y="69" font-size="16" fill="#0f172a">Bonferroni: 0,005 fijo</text>
+<line x1="330" y1="64" x2="370" y2="64" stroke="#2563eb" stroke-width="3"/>
+<text x="378" y="69" font-size="16" fill="#0f172a">Holm: 0,05 / (m − k + 1)</text>
+<line x1="640" y1="64" x2="680" y2="64" stroke="#ea580c" stroke-width="3"/>
+<text x="688" y="69" font-size="16" fill="#0f172a">Benjamini-Hochberg: 0,005 k</text>
+<line x1="100" y1="470" x2="900" y2="470" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="110" x2="100" y2="470" stroke="#334155" stroke-width="2"/>
+<text x="92" y="475" font-size="14" text-anchor="end" fill="#334155">0</text>
+<text x="92" y="375" font-size="14" text-anchor="end" fill="#334155">0,02</text>
+<text x="92" y="275" font-size="14" text-anchor="end" fill="#334155">0,04</text>
+<text x="92" y="175" font-size="14" text-anchor="end" fill="#334155">0,06</text>
+<line x1="100" y1="370" x2="900" y2="370" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="100" y1="270" x2="900" y2="270" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="100" y1="170" x2="900" y2="170" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="110" y1="445" x2="830" y2="445" stroke="#64748b" stroke-width="3" stroke-dasharray="8 5"/>
+<polyline points="130,445 205,442.2 280,438.8 355,434.3 430,428.3 505,420 580,407.5 655,386.7 730,345 805,220" fill="none" stroke="#2563eb" stroke-width="3"/>
+<polyline points="130,445 205,420 280,395 355,370 430,345 505,320 580,295 655,270 730,245 805,220" fill="none" stroke="#ea580c" stroke-width="3"/>
+<circle cx="130" cy="465" r="8" fill="#0f172a"/>
+<circle cx="205" cy="430" r="8" fill="#0f172a"/>
+<circle cx="280" cy="410" r="8" fill="#0f172a"/>
+<circle cx="355" cy="365" r="8" fill="#0f172a"/>
+<circle cx="430" cy="300" r="8" fill="#0f172a"/>
+<circle cx="505" cy="265" r="8" fill="#0f172a"/>
+<circle cx="580" cy="170" r="8" fill="#0f172a"/>
+<text x="130" y="496" font-size="16" text-anchor="middle" fill="#0f172a">1</text>
+<text x="205" y="496" font-size="16" text-anchor="middle" fill="#0f172a">2</text>
+<text x="280" y="496" font-size="16" text-anchor="middle" fill="#0f172a">3</text>
+<text x="355" y="496" font-size="16" text-anchor="middle" fill="#0f172a">4</text>
+<text x="430" y="496" font-size="16" text-anchor="middle" fill="#0f172a">5</text>
+<text x="505" y="496" font-size="16" text-anchor="middle" fill="#0f172a">6</text>
+<text x="580" y="496" font-size="16" text-anchor="middle" fill="#0f172a">7</text>
+<text x="655" y="496" font-size="16" text-anchor="middle" fill="#0f172a">8</text>
+<text x="730" y="496" font-size="16" text-anchor="middle" fill="#0f172a">9</text>
+<text x="805" y="496" font-size="16" text-anchor="middle" fill="#0f172a">10</text>
+<text x="500" y="523" font-size="16" text-anchor="middle" fill="#475569">posición k del valor p, de menor a mayor</text>
+<text x="950" y="130" font-size="16" text-anchor="end" fill="#0f172a">k = 8, 9 y 10: 0,200; 0,500 y 0,900</text>
+<text x="950" y="152" font-size="16" text-anchor="end" fill="#475569">(fuera de la escala del dibujo)</text>
+<text x="500" y="548" font-size="16" text-anchor="middle" fill="#0f172a">Un punto por debajo de la línea se rechaza: Holm y Bonferroni conservan 1, Benjamini-Hochberg 3.</text>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Probabilidad de algún falso positivo según el número de resultados medidos</title>
+<desc>La curva teórica 1 menos 0,95 a la k crece con el número k de resultados independientes: 0,05 con 1, 0,226 con 5, 0,401 con 10 y 0,642 con 20. Los puntos simulados son 0,0563, 0,2402, 0,4250 y 0,6843, algo mayores por la aproximación normal con 30 datos por grupo.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Más resultados medidos, más «hallazgos» falsos</text>
+<line x1="100" y1="480" x2="900" y2="480" stroke="#334155" stroke-width="2"/><line x1="100" y1="80" x2="100" y2="480" stroke="#334155" stroke-width="2"/>
+<polyline points="100,460 142,441 184,423 226,406 268,390 311,374 353,359 395,345 437,332 479,319 521,308 563,296 605,285 647,275 689,265 732,256 774,247 816,239 858,231 900,223" fill="none" stroke="#0369a1" stroke-width="4"/>
+<circle cx="100" cy="457" r="8" fill="#b91c1c"/><text x="112" y="447" font-size="16" fill="#7f1d1d">0,0563</text>
+<circle cx="268" cy="384" r="8" fill="#b91c1c"/><text x="280" y="374" font-size="16" fill="#7f1d1d">0,2402</text>
+<circle cx="479" cy="310" r="8" fill="#b91c1c"/><text x="491" y="300" font-size="16" fill="#7f1d1d">0,425</text>
+<circle cx="900" cy="206" r="8" fill="#b91c1c"/><text x="912" y="196" font-size="16" fill="#7f1d1d">0,6843</text>
+<text x="100" y="505" font-size="16" text-anchor="middle" fill="#0f172a">1</text><text x="268" y="505" font-size="16" text-anchor="middle" fill="#0f172a">5</text><text x="479" y="505" font-size="16" text-anchor="middle" fill="#0f172a">10</text><text x="689" y="505" font-size="16" text-anchor="middle" fill="#0f172a">15</text><text x="900" y="505" font-size="16" text-anchor="middle" fill="#0f172a">20</text><text x="88" y="486" font-size="16" text-anchor="end" fill="#0f172a">0</text><text x="88" y="406" font-size="16" text-anchor="end" fill="#0f172a">0,2</text><text x="88" y="326" font-size="16" text-anchor="end" fill="#0f172a">0,4</text><text x="88" y="246" font-size="16" text-anchor="end" fill="#0f172a">0,6</text><text x="88" y="166" font-size="16" text-anchor="end" fill="#0f172a">0,8</text><text x="88" y="86" font-size="16" text-anchor="end" fill="#0f172a">1,0</text>
+<text x="520" y="535" font-size="16" text-anchor="middle" fill="#475569">Número de resultados independientes (curva azul: teoría; puntos rojos: simulación)</text>
+</svg>

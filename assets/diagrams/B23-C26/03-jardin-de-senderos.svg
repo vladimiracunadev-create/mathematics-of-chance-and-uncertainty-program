@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Jardín de senderos: 18 análisis posibles del mismo conjunto de datos</title>
+<desc>Tres decisiones razonables producen 18 especificaciones: dos transformaciones, tres reglas para valores atípicos y tres subgrupos. En un conjunto sintético sin efecto, solo 1 de las 18 resultó significativa, con p mínimo 0,0431 y p mediano 0,3897; informar solo esa sería engañoso.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Tres decisiones razonables, dieciocho análisis</text>
+<rect x="60" y="90" width="260" height="90" rx="6" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="190" y="125" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Transformación</text>
+<text x="190" y="152" font-size="16" text-anchor="middle" fill="#0f172a">bruto o logaritmo (2)</text>
+<rect x="370" y="90" width="260" height="90" rx="6" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="500" y="125" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Valores atípicos</text>
+<text x="500" y="152" font-size="16" text-anchor="middle" fill="#0f172a">sin corte, 3 s, 2,5 s (3)</text>
+<rect x="680" y="90" width="260" height="90" rx="6" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="810" y="125" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Subgrupo</text>
+<text x="810" y="152" font-size="16" text-anchor="middle" fill="#0f172a">todos, 1.ª mitad, 2.ª mitad (3)</text>
+<line x1="320" y1="135" x2="370" y2="135" stroke="#334155" stroke-width="3"/>
+<line x1="630" y1="135" x2="680" y2="135" stroke="#334155" stroke-width="3"/>
+<text x="500" y="225" font-size="18" text-anchor="middle" fill="#0f172a">2 × 3 × 3 = 18 especificaciones del mismo experimento</text>
+<line x1="500" y1="240" x2="500" y2="275" stroke="#334155" stroke-width="3"/>
+<rect x="150" y="275" width="700" height="100" rx="6" fill="#fef3c7" stroke="#a16207" stroke-width="2"/>
+<text x="500" y="310" font-size="18" text-anchor="middle" fill="#0f172a">Conjunto sintético sin efecto real (semilla 2701)</text>
+<text x="500" y="340" font-size="16" text-anchor="middle" fill="#0f172a">1 de 18 con p &lt; 0,05; p mínimo 0,0431; p mediano 0,3897</text>
+<text x="500" y="364" font-size="16" text-anchor="middle" fill="#0f172a">la «mejor»: datos brutos, sin corte, primera mitad</text>
+<line x1="330" y1="375" x2="250" y2="420" stroke="#334155" stroke-width="3"/>
+<line x1="670" y1="375" x2="750" y2="420" stroke="#334155" stroke-width="3"/>
+<rect x="60" y="420" width="400" height="90" rx="6" fill="#fecaca" stroke="#991b1b" stroke-width="2"/>
+<text x="260" y="452" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Informar solo la mejor</text>
+<text x="260" y="480" font-size="16" text-anchor="middle" fill="#0f172a">falsos positivos: 0,2827 de los conjuntos</text>
+<rect x="540" y="420" width="400" height="90" rx="6" fill="#bbf7d0" stroke="#166534" stroke-width="2"/>
+<text x="740" y="452" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Informar las 18</text>
+<text x="740" y="480" font-size="16" text-anchor="middle" fill="#0f172a">se ve que 17 de 18 no concluyen nada</text>
+</svg>

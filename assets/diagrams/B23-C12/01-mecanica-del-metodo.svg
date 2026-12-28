@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Mecánica del método de momentos con el ejemplo de la gamma</title>
+<desc>Cuatro cajas encadenadas: momentos teóricos de la gamma, momentos muestrales con media 5,7987 y varianza 10,8095, igualación de ambos y despeje de la escala 1,8641 y la forma 3,1107. Debajo se compara con la máxima verosimilitud, forma 2,9486 y escala 1,9666.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Igualar lo teórico con lo observado y despejar</text>
+<rect x="30" y="90" width="200" height="190" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="130" y="125" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">1. Teóricos</text>
+<text x="130" y="170" font-size="15" text-anchor="middle" fill="#0f172a">Gamma(forma k,</text>
+<text x="130" y="195" font-size="15" text-anchor="middle" fill="#0f172a">escala s):</text>
+<text x="130" y="225" font-size="16" text-anchor="middle" fill="#0f172a">media = k s</text>
+<text x="130" y="250" font-size="16" text-anchor="middle" fill="#0f172a">varianza = k s²</text>
+<rect x="280" y="90" width="200" height="190" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="380" y="125" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">2. Muestrales</text>
+<text x="380" y="170" font-size="15" text-anchor="middle" fill="#0f172a">200 reparaciones</text>
+<text x="380" y="195" font-size="15" text-anchor="middle" fill="#0f172a">sintéticas:</text>
+<text x="380" y="225" font-size="16" text-anchor="middle" fill="#0f172a">x̄ = 5,7987</text>
+<text x="380" y="250" font-size="16" text-anchor="middle" fill="#0f172a">v = 10,8095</text>
+<rect x="530" y="90" width="200" height="190" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="630" y="125" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">3. Igualar</text>
+<text x="630" y="170" font-size="15" text-anchor="middle" fill="#0f172a">Dos ecuaciones,</text>
+<text x="630" y="195" font-size="15" text-anchor="middle" fill="#0f172a">dos incógnitas:</text>
+<text x="630" y="225" font-size="16" text-anchor="middle" fill="#0f172a">k s = 5,7987</text>
+<text x="630" y="250" font-size="16" text-anchor="middle" fill="#0f172a">k s² = 10,8095</text>
+<rect x="780" y="90" width="200" height="190" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="880" y="125" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">4. Despejar</text>
+<text x="880" y="170" font-size="15" text-anchor="middle" fill="#0f172a">Dividir y sustituir:</text>
+<text x="880" y="205" font-size="16" text-anchor="middle" fill="#0f172a">s = v / x̄ = 1,8641</text>
+<text x="880" y="240" font-size="16" text-anchor="middle" fill="#0f172a">k = x̄² / v = 3,1107</text>
+<polygon points="232,185 272,185 272,179 280,185 272,191 272,185" fill="#334155" stroke="#334155" stroke-width="2"/>
+<polygon points="482,185 522,185 522,179 530,185 522,191 522,185" fill="#334155" stroke="#334155" stroke-width="2"/>
+<polygon points="732,185 772,185 772,179 780,185 772,191 772,185" fill="#334155" stroke="#334155" stroke-width="2"/>
+<text x="500" y="345" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Comparación con la máxima verosimilitud (misma muestra)</text>
+<text x="500" y="385" font-size="17" text-anchor="middle" fill="#0f172a">Momentos: forma 3,1107 · escala 1,8641</text>
+<text x="500" y="415" font-size="17" text-anchor="middle" fill="#0f172a">Máxima verosimilitud: forma 2,9486 · escala 1,9666</text>
+<text x="500" y="445" font-size="17" text-anchor="middle" fill="#0f172a">Valores usados para generar los datos: forma 3 · escala 2</text>
+<text x="500" y="500" font-size="16" text-anchor="middle" fill="#475569">El modelo ajustado reproduce exactamente la media y la varianza de la muestra, y solo eso.</text>
+</svg>

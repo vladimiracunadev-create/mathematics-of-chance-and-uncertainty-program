@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Decisión frente a realidad en un contraste</title>
+<desc>Tabla de dos por dos. Si la hipótesis nula es cierta, rechazarla es un error de tipo I, con probabilidad igual al tamaño del contraste, 0,0414 en el ejemplo de 20 lanzamientos; no rechazarla es acertar. Si la hipótesis nula es falsa, no rechazarla es un error de tipo II, con probabilidad 0,952 si la moneda tiene p igual a 0,6 y solo 10 lanzamientos; rechazarla es acertar con probabilidad 0,048.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Dos maneras de acertar y dos de equivocarse</text>
+<text x="600" y="95" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">Realidad</text>
+<text x="450" y="135" font-size="17" text-anchor="middle" fill="#0f172a">H0 es cierta</text>
+<text x="750" y="135" font-size="17" text-anchor="middle" fill="#0f172a">H0 es falsa</text>
+<text x="150" y="250" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">Decisión</text>
+<text x="290" y="215" font-size="17" text-anchor="end" fill="#0f172a">rechazar H0</text>
+<text x="290" y="355" font-size="17" text-anchor="end" fill="#0f172a">no rechazar H0</text>
+<rect x="300" y="150" width="300" height="130" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="450" y="190" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">Error de tipo I</text>
+<text x="450" y="218" font-size="16" text-anchor="middle" fill="#0f172a">falsa alarma</text>
+<text x="450" y="246" font-size="16" text-anchor="middle" fill="#0f172a">probabilidad 0,0414</text>
+<rect x="600" y="150" width="300" height="130" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="750" y="190" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">Acierto: potencia</text>
+<text x="750" y="218" font-size="16" text-anchor="middle" fill="#0f172a">con p = 0,6 y 10 tiros</text>
+<text x="750" y="246" font-size="16" text-anchor="middle" fill="#0f172a">probabilidad 0,048</text>
+<rect x="300" y="280" width="300" height="130" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="450" y="320" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">Acierto</text>
+<text x="450" y="348" font-size="16" text-anchor="middle" fill="#0f172a">no se acusa a una H0 cierta</text>
+<text x="450" y="376" font-size="16" text-anchor="middle" fill="#0f172a">probabilidad 1 menos alfa</text>
+<rect x="600" y="280" width="300" height="130" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="750" y="320" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">Error de tipo II</text>
+<text x="750" y="348" font-size="16" text-anchor="middle" fill="#0f172a">se pierde el efecto real</text>
+<text x="750" y="376" font-size="16" text-anchor="middle" fill="#0f172a">probabilidad 0,952</text>
+<text x="500" y="460" font-size="17" text-anchor="middle" fill="#0f172a">El nivel alfa controla solo la esquina de arriba a la izquierda.</text>
+<text x="500" y="488" font-size="17" text-anchor="middle" fill="#0f172a">Con pocos datos, no rechazar H0 dice casi nada: la esquina de abajo a la derecha es enorme.</text>
+</svg>

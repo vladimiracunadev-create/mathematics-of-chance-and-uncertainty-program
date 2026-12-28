@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Aproximación Monte Carlo del valor p de permutación según el número de remuestreos</title>
+<desc>Estimaciones del valor p con 200, 2.000 y 20.000 permutaciones aleatorias: 0,0050, 0,0045 y 0,0031, con errores típicos aproximados 0,0050, 0,0015 y 0,0004. La línea horizontal marca el valor exacto 0,0040.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Muestrear permutaciones aproxima el valor p exacto</text>
+<text x="500" y="64" font-size="16" text-anchor="middle" fill="#475569">Estimación ± un error típico, con la corrección (aciertos + 1) / (B + 1)</text>
+<line x1="140" y1="450" x2="920" y2="450" stroke="#334155" stroke-width="2"/>
+<line x1="140" y1="100" x2="140" y2="450" stroke="#334155" stroke-width="2"/>
+<text x="132" y="456" font-size="14" text-anchor="end" fill="#334155">0</text>
+<text x="132" y="278" font-size="14" text-anchor="end" fill="#334155">0,005</text>
+<text x="132" y="106" font-size="14" text-anchor="end" fill="#334155">0,010</text>
+<line x1="140" y1="311" x2="920" y2="311" stroke="#16a34a" stroke-width="3" stroke-dasharray="8 5"/>
+<text x="915" y="301" font-size="16" text-anchor="end" fill="#16a34a" font-weight="bold">p exacto = 0,0040</text>
+<circle cx="260" cy="275" r="9" fill="#0369a1" stroke="#334155" stroke-width="2"/>
+<line x1="260" y1="100" x2="260" y2="450" stroke="#0369a1" stroke-width="4"/>
+<circle cx="520" cy="292.5" r="9" fill="#0369a1" stroke="#334155" stroke-width="2"/>
+<line x1="520" y1="240" x2="520" y2="345" stroke="#0369a1" stroke-width="4"/>
+<circle cx="780" cy="341.5" r="9" fill="#0369a1" stroke="#334155" stroke-width="2"/>
+<line x1="780" y1="327.5" x2="780" y2="355.5" stroke="#0369a1" stroke-width="4"/>
+<text x="330" y="92" font-size="16" text-anchor="middle" fill="#0f172a">0,0050 ± 0,0050</text>
+<text x="520" y="230" font-size="16" text-anchor="middle" fill="#0f172a">0,0045 ± 0,0015</text>
+<text x="780" y="372" font-size="16" text-anchor="middle" fill="#0f172a">0,0031 ± 0,0004</text>
+<text x="260" y="490" font-size="18" text-anchor="middle" fill="#0f172a">B = 200</text>
+<text x="520" y="490" font-size="18" text-anchor="middle" fill="#0f172a">B = 2.000</text>
+<text x="780" y="490" font-size="18" text-anchor="middle" fill="#0f172a">B = 20.000</text>
+<text x="500" y="530" font-size="16" text-anchor="middle" fill="#475569">El último punto queda a unos dos errores típicos del exacto; con otras cuatro semillas no se repitió</text>
+</svg>

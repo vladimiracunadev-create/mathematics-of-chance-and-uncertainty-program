@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Probabilidad de equivocarse por más de 0,1 en una población normal</title>
+<desc>Líneas con la probabilidad de que el estimador se aleje del parámetro más de 0,1 para n igual a 10, 100 y 1000. La media baja de 0,733 a 0,003. La media más 5 entre n también baja, de 0,940 a 0,003. La primera observación se queda cerca de 0,9.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Consistente o no: lo decide la tendencia</text>
+<text x="500" y="68" font-size="16" text-anchor="middle" fill="#475569">Población normal (0; 1). Probabilidad de que |T - 0| > 0,1, con 300 repeticiones por punto</text>
+<line x1="110" y1="450" x2="900" y2="450" stroke="#e2e8f0"/>
+<text x="100" y="455" font-size="14" text-anchor="end" fill="#475569">0</text>
+<line x1="110" y1="362.5" x2="900" y2="362.5" stroke="#e2e8f0"/>
+<text x="100" y="367.5" font-size="14" text-anchor="end" fill="#475569">0,25</text>
+<line x1="110" y1="275.0" x2="900" y2="275.0" stroke="#e2e8f0"/>
+<text x="100" y="280.0" font-size="14" text-anchor="end" fill="#475569">0,5</text>
+<line x1="110" y1="187.5" x2="900" y2="187.5" stroke="#e2e8f0"/>
+<text x="100" y="192.5" font-size="14" text-anchor="end" fill="#475569">0,75</text>
+<line x1="110" y1="100.0" x2="900" y2="100.0" stroke="#e2e8f0"/>
+<text x="100" y="105.0" font-size="14" text-anchor="end" fill="#475569">1,0</text>
+<line x1="110" y1="450" x2="900" y2="450" stroke="#334155" stroke-width="2"/>
+<text x="200" y="476" font-size="16" text-anchor="middle" fill="#0f172a">n = 10</text>
+<text x="500" y="476" font-size="16" text-anchor="middle" fill="#0f172a">n = 100</text>
+<text x="800" y="476" font-size="16" text-anchor="middle" fill="#0f172a">n = 1000</text>
+<text x="500" y="530" font-size="16" text-anchor="middle" fill="#475569">tamaño de muestra (escala logarítmica)</text>
+<text x="30" y="275" font-size="15" fill="#475569" transform="rotate(-90 30 275)" text-anchor="middle">P(error > 0,1)</text>
+<polyline points="200,193.4 500,339.1 800,448.9" fill="none" stroke="#0284c7" stroke-width="3"/>
+<circle cx="200" cy="193.4" r="7" fill="#0284c7" stroke="#0f172a"/>
+<text x="212" y="179.4" font-size="15" fill="#0f172a">0,733</text>
+<circle cx="500" cy="339.1" r="7" fill="#0284c7" stroke="#0f172a"/>
+<text x="512" y="325.1" font-size="15" fill="#0f172a">0,317</text>
+<circle cx="800" cy="448.9" r="7" fill="#0284c7" stroke="#0f172a"/>
+<text x="812" y="434.9" font-size="15" fill="#0f172a">0,003</text>
+<polyline points="200,121.0 500,331.0 800,448.9" fill="none" stroke="#f59e0b" stroke-width="3"/>
+<circle cx="200" cy="121.0" r="7" fill="#f59e0b" stroke="#0f172a"/>
+<text x="267" y="107.0" font-size="15" fill="#0f172a">0,94</text>
+<circle cx="500" cy="331.0" r="7" fill="#f59e0b" stroke="#0f172a"/>
+<text x="567" y="317.0" font-size="15" fill="#0f172a">0,34</text>
+<circle cx="800" cy="448.9" r="7" fill="#f59e0b" stroke="#0f172a"/>
+<text x="867" y="434.9" font-size="15" fill="#0f172a">0,003</text>
+<polyline points="200,136.1 500,131.5 800,121.0" fill="none" stroke="#64748b" stroke-width="3"/>
+<circle cx="200" cy="136.1" r="7" fill="#64748b" stroke="#0f172a"/>
+<text x="212" y="122.1" font-size="15" fill="#0f172a">0,897</text>
+<circle cx="500" cy="131.5" r="7" fill="#64748b" stroke="#0f172a"/>
+<text x="512" y="117.5" font-size="15" fill="#0f172a">0,91</text>
+<circle cx="800" cy="121.0" r="7" fill="#64748b" stroke="#0f172a"/>
+<text x="812" y="107.0" font-size="15" fill="#0f172a">0,94</text>
+<rect x="130" y="488" width="18" height="18" fill="#0284c7" stroke="#334155"/>
+<text x="156" y="503" font-size="16" fill="#0f172a">media</text>
+<rect x="430" y="488" width="18" height="18" fill="#f59e0b" stroke="#334155"/>
+<text x="456" y="503" font-size="16" fill="#0f172a">media + 5/n (sesgada)</text>
+<rect x="730" y="488" width="18" height="18" fill="#64748b" stroke="#334155"/>
+<text x="756" y="503" font-size="16" fill="#0f172a">primera observación</text>
+</svg>

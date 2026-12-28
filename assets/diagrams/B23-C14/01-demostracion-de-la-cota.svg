@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Tres pasos de la demostración de la cota de Cramér-Rao</title>
+<desc>Primero, la covarianza entre el estimador T y el score U vale la derivada de la esperanza de T. Segundo, la desigualdad de Cauchy-Schwarz acota el cuadrado de esa covarianza por el producto de las varianzas. Tercero, como la varianza del score es n por la información, se despeja la cota. La igualdad se da cuando el score es lineal en T.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Por qué la varianza no puede bajar de 1 / (n I)</text>
+<rect x="50" y="80" width="900" height="110" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="75" y="125" font-size="20" fill="#0f172a" font-weight="bold">1. Cov(T, U) = g'(θ)</text>
+<text x="75" y="160" font-size="16" fill="#475569">T con esperanza g(θ); U es el score de la muestra</text>
+<text x="560" y="125" font-size="17" fill="#0f172a">Derivar E[T] = g(θ) bajo la integral:</text>
+<text x="560" y="155" font-size="17" fill="#0f172a">E[T U] = g'(θ) y E[U] = 0</text>
+<rect x="50" y="210" width="900" height="110" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="75" y="255" font-size="20" fill="#0f172a" font-weight="bold">2. Cov(T, U)² ≤ Var(T) · Var(U)</text>
+<text x="75" y="290" font-size="16" fill="#475569">una covarianza no supera el producto de desviaciones</text>
+<text x="560" y="255" font-size="17" fill="#0f172a">Desigualdad de Cauchy-Schwarz,</text>
+<text x="560" y="285" font-size="17" fill="#0f172a">válida para cualquier par de variables</text>
+<rect x="50" y="340" width="900" height="110" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="75" y="385" font-size="20" fill="#0f172a" font-weight="bold">3. Var(T) ≥ g'(θ)² / (n I(θ))</text>
+<text x="75" y="420" font-size="16" fill="#475569">insesgado: g'(θ) = 1 y la cota es 1 / (n I)</text>
+<text x="560" y="385" font-size="17" fill="#0f172a">Se usa Var(U) = n I(θ) y se despeja</text>
+<text x="560" y="415" font-size="17" fill="#0f172a">Var(T), que es positiva</text>
+<text x="500" y="487" font-size="16" text-anchor="middle" fill="#0f172a">Hay igualdad si y solo si el score es una función lineal de T.</text>
+<text x="500" y="515" font-size="16" text-anchor="middle" fill="#475569">Requiere regularidad: el soporte no puede depender de θ (la uniforme en (0, θ) queda fuera).</text>
+</svg>

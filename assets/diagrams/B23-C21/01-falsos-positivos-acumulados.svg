@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Probabilidad de al menos un falso positivo según el número de pruebas</title>
+<desc>Con nulas ciertas y nivel 5 por ciento por prueba, la probabilidad de al menos un falso positivo es 5,0 por ciento con una prueba, 22,6 con cinco, 64,2 con veinte y 99,4 con cien. Una línea marca el 5 por ciento que se pretende conservar.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Muchas pruebas al 5 %: el error se acumula</text>
+<text x="500" y="64" font-size="16" text-anchor="middle" fill="#475569">Probabilidad de al menos un rechazo falso cuando todas las hipótesis nulas son ciertas</text>
+<line x1="120" y1="450" x2="920" y2="450" stroke="#334155" stroke-width="2"/>
+<line x1="120" y1="100" x2="120" y2="450" stroke="#334155" stroke-width="2"/>
+<text x="112" y="456" font-size="14" text-anchor="end" fill="#334155">0</text>
+<text x="112" y="285" font-size="14" text-anchor="end" fill="#334155">50</text>
+<text x="112" y="124" font-size="14" text-anchor="end" fill="#334155">100</text>
+<line x1="120" y1="433.5" x2="920" y2="433.5" stroke="#dc2626" stroke-width="3" stroke-dasharray="8 5"/>
+<text x="800" y="424" font-size="14" text-anchor="start" fill="#dc2626" font-weight="bold">5 % que se quiere conservar</text>
+<rect x="170" y="433.5" width="110" height="16.5" fill="#22c55e" stroke="#334155" stroke-width="2"/>
+<rect x="340" y="375.4" width="110" height="74.6" fill="#f59e0b" stroke="#334155" stroke-width="2"/>
+<rect x="510" y="238.1" width="110" height="211.9" fill="#f97316" stroke="#334155" stroke-width="2"/>
+<rect x="680" y="122" width="110" height="328" fill="#dc2626" stroke="#334155" stroke-width="2"/>
+<text x="225" y="470" font-size="18" text-anchor="middle" fill="#0f172a">m = 1</text>
+<text x="395" y="470" font-size="18" text-anchor="middle" fill="#0f172a">m = 5</text>
+<text x="565" y="470" font-size="18" text-anchor="middle" fill="#0f172a">m = 20</text>
+<text x="735" y="470" font-size="18" text-anchor="middle" fill="#0f172a">m = 100</text>
+<text x="225" y="396" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">5,0 %</text>
+<text x="395" y="366" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">22,6 %</text>
+<text x="565" y="229" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">64,2 %</text>
+<text x="735" y="113" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">99,4 %</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#0f172a">Fórmula exacta: 1 − 0,95 elevado a m; la simulación con 20.000 repeticiones coincide</text>
+</svg>

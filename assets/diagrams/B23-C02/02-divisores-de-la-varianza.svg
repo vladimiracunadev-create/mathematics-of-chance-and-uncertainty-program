@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Sesgo y error cuadrático medio según el divisor de la varianza</title>
+<desc>Dos grupos de barras para tres estimadores de la varianza con n igual a 5 y varianza verdadera 4. Con divisor 4 el sesgo es casi cero pero el error cuadrático medio es el mayor, 8,04. Con divisor 5 el sesgo es 0,81 y el error 5,80. Con divisor 6 el sesgo es 1,34 y el error es el menor, 5,36.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Quitar el sesgo no baja el error</text>
+<text x="500" y="68" font-size="16" text-anchor="middle" fill="#475569">Normal con varianza 4, n = 5, 40 000 repeticiones</text>
+<text x="500" y="110" font-size="19" text-anchor="middle" font-weight="bold" fill="#0f172a">Sesgo (en valor absoluto)</text>
+<text x="230" y="148" font-size="17" text-anchor="end" fill="#0f172a">divisor 4 (n-1)</text>
+<rect x="250" y="126" width="1" height="30" fill="#94a3b8" stroke="#334155"/>
+<text x="262" y="148" font-size="16" fill="#0f172a">0,0063</text>
+<text x="230" y="190" font-size="17" text-anchor="end" fill="#0f172a">divisor 5 (n)</text>
+<rect x="250" y="168" width="121" height="30" fill="#f59e0b" stroke="#334155"/>
+<text x="380" y="190" font-size="16" fill="#0f172a">0,8050</text>
+<text x="230" y="232" font-size="17" text-anchor="end" fill="#0f172a">divisor 6 (n+1)</text>
+<rect x="250" y="210" width="201" height="30" fill="#f59e0b" stroke="#334155"/>
+<text x="460" y="232" font-size="16" fill="#0f172a">1,3375</text>
+<text x="500" y="295" font-size="19" text-anchor="middle" font-weight="bold" fill="#0f172a">Error cuadrático medio</text>
+<text x="230" y="333" font-size="17" text-anchor="end" fill="#0f172a">divisor 4 (n-1)</text>
+<rect x="250" y="311" width="402" height="30" fill="#94a3b8" stroke="#334155"/>
+<text x="662" y="333" font-size="16" fill="#0f172a">8,0438</text>
+<text x="230" y="375" font-size="17" text-anchor="end" fill="#0f172a">divisor 5 (n)</text>
+<rect x="250" y="353" width="290" height="30" fill="#94a3b8" stroke="#334155"/>
+<text x="550" y="375" font-size="16" fill="#0f172a">5,7961</text>
+<text x="230" y="417" font-size="17" text-anchor="end" fill="#0f172a">divisor 6 (n+1)</text>
+<rect x="250" y="395" width="268" height="30" fill="#38bdf8" stroke="#334155"/>
+<text x="528" y="417" font-size="16" fill="#0f172a">5,3640</text>
+<text x="500" y="480" font-size="17" text-anchor="middle" fill="#0f172a">El único divisor sin sesgo apreciable, n-1, es el de mayor error cuadrático medio.</text>
+<text x="500" y="508" font-size="17" text-anchor="middle" fill="#0f172a">Se paga el sesgo con varianza menor: el compromiso entre ambos es el tema de la clase.</text>
+</svg>

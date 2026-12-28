@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>La media no es consistente con datos de Cauchy</title>
+<desc>Líneas con la probabilidad de equivocarse por más de 0,5 en una población de Cauchy centrada en 0. La media se mantiene cerca de 0,7 para n igual a 10, 100 y 1000. La mediana baja de 0,320 a 0,000.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Cuando la media no converge</text>
+<text x="500" y="68" font-size="16" text-anchor="middle" fill="#475569">Población de Cauchy centrada en 0. Probabilidad de que |T| > 0,5, con 300 repeticiones por punto</text>
+<line x1="110" y1="450" x2="900" y2="450" stroke="#e2e8f0"/>
+<text x="100" y="455" font-size="14" text-anchor="end" fill="#475569">0</text>
+<line x1="110" y1="362.5" x2="900" y2="362.5" stroke="#e2e8f0"/>
+<text x="100" y="367.5" font-size="14" text-anchor="end" fill="#475569">0,25</text>
+<line x1="110" y1="275.0" x2="900" y2="275.0" stroke="#e2e8f0"/>
+<text x="100" y="280.0" font-size="14" text-anchor="end" fill="#475569">0,5</text>
+<line x1="110" y1="187.5" x2="900" y2="187.5" stroke="#e2e8f0"/>
+<text x="100" y="192.5" font-size="14" text-anchor="end" fill="#475569">0,75</text>
+<line x1="110" y1="100.0" x2="900" y2="100.0" stroke="#e2e8f0"/>
+<text x="100" y="105.0" font-size="14" text-anchor="end" fill="#475569">1,0</text>
+<line x1="110" y1="450" x2="900" y2="450" stroke="#334155" stroke-width="2"/>
+<text x="200" y="476" font-size="16" text-anchor="middle" fill="#0f172a">n = 10</text>
+<text x="500" y="476" font-size="16" text-anchor="middle" fill="#0f172a">n = 100</text>
+<text x="800" y="476" font-size="16" text-anchor="middle" fill="#0f172a">n = 1000</text>
+<text x="500" y="530" font-size="16" text-anchor="middle" fill="#475569">tamaño de muestra (escala logarítmica)</text>
+<text x="30" y="275" font-size="15" fill="#475569" transform="rotate(-90 30 275)" text-anchor="middle">P(error > 0,5)</text>
+<polyline points="200,199.1 500,212.0 800,202.6" fill="none" stroke="#dc2626" stroke-width="3"/>
+<circle cx="200" cy="199.1" r="7" fill="#dc2626" stroke="#0f172a"/>
+<text x="212" y="185.1" font-size="15" fill="#0f172a">0,717</text>
+<circle cx="500" cy="212.0" r="7" fill="#dc2626" stroke="#0f172a"/>
+<text x="512" y="198.0" font-size="15" fill="#0f172a">0,68</text>
+<circle cx="800" cy="202.6" r="7" fill="#dc2626" stroke="#0f172a"/>
+<text x="812" y="188.6" font-size="15" fill="#0f172a">0,707</text>
+<polyline points="200,338.0 500,446.5 800,450.0" fill="none" stroke="#0284c7" stroke-width="3"/>
+<circle cx="200" cy="338.0" r="7" fill="#0284c7" stroke="#0f172a"/>
+<text x="212" y="324.0" font-size="15" fill="#0f172a">0,32</text>
+<circle cx="500" cy="446.5" r="7" fill="#0284c7" stroke="#0f172a"/>
+<text x="512" y="432.5" font-size="15" fill="#0f172a">0,01</text>
+<circle cx="800" cy="450.0" r="7" fill="#0284c7" stroke="#0f172a"/>
+<text x="812" y="436.0" font-size="15" fill="#0f172a">0,0</text>
+<rect x="130" y="488" width="18" height="18" fill="#dc2626" stroke="#334155"/>
+<text x="156" y="503" font-size="16" fill="#0f172a">media muestral</text>
+<rect x="430" y="488" width="18" height="18" fill="#0284c7" stroke="#334155"/>
+<text x="456" y="503" font-size="16" fill="#0f172a">mediana muestral</text>
+</svg>

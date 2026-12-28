@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Tasa base y falsos descubrimientos</title>
+<desc>Arriba, una barra con 1000 hipótesis: 900 nulas y 100 con efecto real. Abajo, ampliada, una barra con los 125 resultados significativos esperados con alfa 0,05 y potencia 0,80: 45 falsas alarmas y 80 aciertos. El 36 por ciento de los significativos son falsos.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un nivel de 5 % no es un 5 % de resultados falsos</text>
+<text x="100" y="100" font-size="18" fill="#0f172a" font-weight="bold">1.000 hipótesis puestas a prueba</text>
+<rect x="100" y="115" width="720" height="60" fill="#cbd5e1" stroke="#334155" stroke-width="2"/>
+<text x="460" y="152" font-size="18" text-anchor="middle" fill="#0f172a">900 nulas (no hay efecto)</text>
+<rect x="820" y="115" width="80" height="60" fill="#2dd4bf" stroke="#334155" stroke-width="2"/>
+<text x="860" y="200" font-size="16" text-anchor="middle" fill="#0f172a">100 con efecto real</text>
+<text x="460" y="205" font-size="16" text-anchor="middle" fill="#475569">α = 5 % de 900 da 45 falsas alarmas</text>
+<text x="860" y="226" font-size="16" text-anchor="middle" fill="#475569">potencia 80 % de 100 da 80</text>
+<text x="100" y="290" font-size="18" fill="#0f172a" font-weight="bold">Los 125 resultados significativos (ampliados)</text>
+<rect x="100" y="305" width="270" height="70" fill="#f87171" stroke="#334155" stroke-width="2"/>
+<text x="235" y="347" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">45 falsos</text>
+<rect x="370" y="305" width="480" height="70" fill="#2dd4bf" stroke="#334155" stroke-width="2"/>
+<text x="610" y="347" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">80 verdaderos</text>
+<text x="500" y="425" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">45 de 125 = 36 % de los significativos son falsas alarmas</text>
+<text x="500" y="465" font-size="16" text-anchor="middle" fill="#475569">Con 500 efectos reales serían 5,9 %; con solo 10 efectos reales, 86,1 %.</text>
+<text x="500" y="500" font-size="16" text-anchor="middle" fill="#475569">La proporción depende de la tasa base y de la potencia, no solo de α.</text>
+</svg>

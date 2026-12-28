@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Mil contrastes: de la significación a los falsos positivos</title>
+<desc>Barra horizontal que reparte 1000 contrastes. De 900 con hipótesis nula cierta, 855 no son significativos y 45 sí lo son. De 100 con efecto real y potencia de 0,70, 70 son significativos y 30 no. De los 115 significativos, 45, es decir 0,391, son falsos positivos.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Significativo no es lo mismo que probablemente cierto</text>
+<text x="500" y="68" font-size="16" text-anchor="middle" fill="#475569">1000 contrastes ficticios: 900 con nula cierta, 100 con efecto real; alfa = 0,05; potencia = 0,70</text>
+<rect x="60" y="110" width="855" height="60" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<rect x="60" y="110" width="855" height="60" fill="none"/>
+<text x="487" y="147" font-size="18" text-anchor="middle" fill="#0f172a">855 nulas ciertas no significativas</text>
+<rect x="915" y="110" width="45" height="60" fill="#fca5a5" stroke="#334155" stroke-width="2"/>
+<text x="937" y="200" font-size="15" text-anchor="middle" fill="#dc2626">45</text>
+<text x="500" y="230" font-size="17" text-anchor="middle" fill="#0f172a">Primer bloque: 900 nulas ciertas. Rojo: 45 falsas alarmas (5 % de 900).</text>
+<rect x="60" y="280" width="30" height="60" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<rect x="90" y="280" width="70" height="60" fill="#86efac" stroke="#334155" stroke-width="2"/>
+<text x="75" y="368" font-size="15" text-anchor="middle" fill="#92400e">30</text>
+<text x="125" y="368" font-size="15" text-anchor="middle" fill="#166534">70</text>
+<text x="500" y="318" font-size="17" text-anchor="middle" fill="#0f172a">Segundo bloque: 100 efectos reales. 70 se detectan (verde), 30 se pierden (amarillo).</text>
+<rect x="150" y="420" width="450" height="46" fill="#86efac" stroke="#334155" stroke-width="2"/>
+<rect x="600" y="420" width="287" height="46" fill="#fca5a5" stroke="#334155" stroke-width="2"/>
+<text x="375" y="450" font-size="17" text-anchor="middle" fill="#0f172a">70 verdaderos positivos</text>
+<text x="743" y="450" font-size="17" text-anchor="middle" fill="#0f172a">45 falsos positivos</text>
+<text x="500" y="500" font-size="17" text-anchor="middle" fill="#0f172a">Entre los 115 significativos, 45 (0,391) son falsas alarmas, aunque alfa sea 0,05.</text>
+<text x="500" y="528" font-size="16" text-anchor="middle" fill="#475569">El valor de alfa se refiere a las nulas ciertas; la proporción de falsos positivos depende de cuántas nulas hay.</text>
+</svg>

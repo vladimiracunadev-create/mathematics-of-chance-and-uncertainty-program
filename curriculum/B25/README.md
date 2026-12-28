@@ -3,9 +3,9 @@
 
 # 📘 Bloque 25 — Regresión y causalidad
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 534 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 562 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-534-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-562-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -120,28 +120,28 @@ En el primer panel, una causa común Z abre un camino falso entre X e Y, y ajust
 | [B25-C01 — Regresión lineal](B25-C01.md) | ✅ desarrollada | B04, B21, B23 |
 | [B25-C02 — Logística](B25-C02.md) | ✅ desarrollada | B04, B21, B23 |
 | [B25-C03 — Poisson](B25-C03.md) | ✅ desarrollada | B04, B21, B23 |
-| [B25-C04 — Regularización](B25-C04.md) | 📝 ficha (por desarrollar) | B04, B21, B23 |
-| [B25-C05 — Residuos](B25-C05.md) | 📝 ficha (por desarrollar) | B04, B21, B23 |
-| [B25-C06 — Confusores](B25-C06.md) | 📝 ficha (por desarrollar) | B04, B21, B23 |
-| [B25-C07 — DAG causales](B25-C07.md) | 📝 ficha (por desarrollar) | B04, B21, B23 |
-| [B25-C08 — Contrafactuales](B25-C08.md) | 📝 ficha (por desarrollar) | B04, B21, B23 |
+| [B25-C04 — Regularización](B25-C04.md) | ✅ desarrollada | B04, B21, B23 |
+| [B25-C05 — Residuos](B25-C05.md) | ✅ desarrollada | B04, B21, B23 |
+| [B25-C06 — Confusores](B25-C06.md) | ✅ desarrollada | B04, B21, B23 |
+| [B25-C07 — DAG causales](B25-C07.md) | ✅ desarrollada | B04, B21, B23 |
+| [B25-C08 — Contrafactuales](B25-C08.md) | ✅ desarrollada | B04, B21, B23 |
 | [B25-C09 — Experimentos](B25-C09.md) | ✅ desarrollada | B04, B21, B23 |
-| [B25-C10 — Validación externa](B25-C10.md) | 📝 ficha (por desarrollar) | B04, B21, B23 |
-| [B25-C11 — Mínimos cuadrados y proyecciones](B25-C11.md) | 📝 ficha (por desarrollar) | B04, B21, B23 |
-| [B25-C12 — Supuestos de regresión lineal](B25-C12.md) | 📝 ficha (por desarrollar) | B04, B21, B23 |
-| [B25-C13 — Heterocedasticidad y errores robustos](B25-C13.md) | 📝 ficha (por desarrollar) | B04, B21, B23 |
-| [B25-C14 — Multicolinealidad](B25-C14.md) | 📝 ficha (por desarrollar) | B04, B21, B23 |
+| [B25-C10 — Validación externa](B25-C10.md) | ✅ desarrollada | B04, B21, B23 |
+| [B25-C11 — Mínimos cuadrados y proyecciones](B25-C11.md) | ✅ desarrollada | B04, B21, B23 |
+| [B25-C12 — Supuestos de regresión lineal](B25-C12.md) | ✅ desarrollada | B04, B21, B23 |
+| [B25-C13 — Heterocedasticidad y errores robustos](B25-C13.md) | ✅ desarrollada | B04, B21, B23 |
+| [B25-C14 — Multicolinealidad](B25-C14.md) | ✅ desarrollada | B04, B21, B23 |
 | [B25-C15 — Interacciones y no linealidad](B25-C15.md) | 📝 ficha (por desarrollar) | B04, B21, B23 |
-| [B25-C16 — GLM y funciones de enlace](B25-C16.md) | 📝 ficha (por desarrollar) | B04, B21, B23 |
-| [B25-C17 — Modelos binomiales y de conteo](B25-C17.md) | 📝 ficha (por desarrollar) | B04, B21, B23 |
-| [B25-C18 — Sobredispersión](B25-C18.md) | 📝 ficha (por desarrollar) | B04, B21, B23 |
-| [B25-C19 — Validación cruzada](B25-C19.md) | 📝 ficha (por desarrollar) | B04, B21, B23 |
-| [B25-C20 — Variables omitidas](B25-C20.md) | 📝 ficha (por desarrollar) | B04, B21, B23 |
+| [B25-C16 — GLM y funciones de enlace](B25-C16.md) | ✅ desarrollada | B04, B21, B23 |
+| [B25-C17 — Modelos binomiales y de conteo](B25-C17.md) | ✅ desarrollada | B04, B21, B23 |
+| [B25-C18 — Sobredispersión](B25-C18.md) | ✅ desarrollada | B04, B21, B23 |
+| [B25-C19 — Validación cruzada](B25-C19.md) | ✅ desarrollada | B04, B21, B23 |
+| [B25-C20 — Variables omitidas](B25-C20.md) | ✅ desarrollada | B04, B21, B23 |
 | [B25-C21 — Criterio backdoor](B25-C21.md) | 📝 ficha (por desarrollar) | B04, B21, B23 |
 | [B25-C22 — Selección y colisionadores](B25-C22.md) | 📝 ficha (por desarrollar) | B04, B21, B23 |
-| [B25-C23 — Experimentos aleatorizados](B25-C23.md) | 📝 ficha (por desarrollar) | B04, B21, B23 |
-| [B25-C24 — Experimentos naturales](B25-C24.md) | 📝 ficha (por desarrollar) | B04, B21, B23 |
-| [B25-C25 — Diferencias en diferencias](B25-C25.md) | 📝 ficha (por desarrollar) | B04, B21, B23 |
+| [B25-C23 — Experimentos aleatorizados](B25-C23.md) | ✅ desarrollada | B04, B21, B23 |
+| [B25-C24 — Experimentos naturales](B25-C24.md) | ✅ desarrollada | B04, B21, B23 |
+| [B25-C25 — Diferencias en diferencias](B25-C25.md) | ✅ desarrollada | B04, B21, B23 |
 | [B25-C26 — Variables instrumentales](B25-C26.md) | 📝 ficha (por desarrollar) | B04, B21, B23 |
 | [B25-C27 — Regresión discontinua](B25-C27.md) | 📝 ficha (por desarrollar) | B04, B21, B23 |
 | [B25-C28 — Propensity scores y límites](B25-C28.md) | 📝 ficha (por desarrollar) | B04, B21, B23 |

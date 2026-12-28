@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Descomposición del error cuadrático medio de tres estimadores de la varianza</title>
+<desc>Gráfico de barras apiladas para n igual a 5 y varianza 4. Cada barra suma la varianza y el sesgo al cuadrado del estimador con divisor 4, 5 y 6. El error total es 8, 5,76 y 5,333.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Error cuadrático medio = varianza + sesgo al cuadrado</text>
+<text x="500" y="68" font-size="16" text-anchor="middle" fill="#475569">Estimadores SC/d de la varianza, n = 5, varianza verdadera 4 (valores exactos)</text>
+<line x1="120" y1="470" x2="900" y2="470" stroke="#334155" stroke-width="2"/>
+<line x1="120" y1="130" x2="120" y2="470" stroke="#334155" stroke-width="2"/>
+<text x="110" y="476" font-size="16" text-anchor="end" fill="#334155">0</text>
+<text x="110" y="310" font-size="16" text-anchor="end" fill="#334155">4</text>
+<text x="110" y="150" font-size="16" text-anchor="end" fill="#334155">8</text>
+<line x1="115" y1="310" x2="900" y2="310" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="6 6"/>
+<line x1="115" y1="150" x2="900" y2="150" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="6 6"/>
+<rect x="190" y="150" width="150" height="320" fill="#38bdf8" stroke="#334155" stroke-width="2"/>
+<text x="265" y="140" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">ECM 8</text>
+<text x="265" y="320" font-size="16" text-anchor="middle" fill="#0f172a">varianza 8</text>
+<text x="265" y="345" font-size="16" text-anchor="middle" fill="#0f172a">sesgo 0</text>
+<text x="265" y="505" font-size="18" text-anchor="middle" fill="#0f172a">divisor 4</text>
+<text x="265" y="527" font-size="16" text-anchor="middle" fill="#475569">insesgado</text>
+<rect x="440" y="265.2" width="150" height="204.8" fill="#38bdf8" stroke="#334155" stroke-width="2"/>
+<rect x="440" y="239.6" width="150" height="25.6" fill="#f59e0b" stroke="#334155" stroke-width="2"/>
+<text x="515" y="228" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">ECM 5,76</text>
+<text x="515" y="375" font-size="16" text-anchor="middle" fill="#0f172a">varianza 5,12</text>
+<text x="515" y="505" font-size="18" text-anchor="middle" fill="#0f172a">divisor 5</text>
+<text x="515" y="527" font-size="16" text-anchor="middle" fill="#475569">sesgo 0,64 arriba</text>
+<rect x="690" y="327.8" width="150" height="142.2" fill="#38bdf8" stroke="#334155" stroke-width="2"/>
+<rect x="690" y="256.7" width="150" height="71.1" fill="#f59e0b" stroke="#334155" stroke-width="2"/>
+<text x="765" y="245" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">ECM 5,333</text>
+<text x="765" y="405" font-size="16" text-anchor="middle" fill="#0f172a">varianza 3,556</text>
+<text x="765" y="298" font-size="16" text-anchor="middle" fill="#0f172a">sesgo² 1,778</text>
+<text x="765" y="505" font-size="18" text-anchor="middle" fill="#0f172a">divisor 6</text>
+<text x="765" y="527" font-size="16" text-anchor="middle" fill="#475569">menor ECM</text>
+<rect x="640" y="85" width="22" height="22" fill="#38bdf8" stroke="#334155"/>
+<text x="670" y="102" font-size="16" fill="#0f172a">varianza</text>
+<rect x="770" y="85" width="22" height="22" fill="#f59e0b" stroke="#334155"/>
+<text x="800" y="102" font-size="16" fill="#0f172a">sesgo al cuadrado</text>
+</svg>

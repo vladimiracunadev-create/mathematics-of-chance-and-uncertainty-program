@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Tres trayectorias de un proceso y un corte en un instante</title>
+<desc>Gráfico con el tiempo en el eje horizontal y el valor en el vertical. Tres trayectorias de una caminata aleatoria parten de cero. Una línea vertical discontinua en el instante 5 corta las tres trayectorias en los valores 1, 5 y menos 3, que son tres realizaciones de una misma variable aleatoria.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un proceso es una familia de variables: una por instante</text>
+<line x1="100" y1="300" x2="930" y2="300" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="60" x2="100" y2="440" stroke="#334155" stroke-width="2"/>
+<text x="940" y="306" font-size="16" fill="#0f172a">t</text>
+<text x="70" y="70" font-size="16" text-anchor="middle" fill="#0f172a">valor</text>
+<text x="90" y="305" font-size="14" text-anchor="end" fill="#475569">0</text>
+<text x="90" y="105" font-size="14" text-anchor="end" fill="#475569">5</text>
+<text x="90" y="425" font-size="14" text-anchor="end" fill="#475569">-3</text>
+<line x1="600" y1="55" x2="600" y2="445" stroke="#b45309" stroke-width="3" stroke-dasharray="10 6"/>
+<polyline points="100,300 200,260 300,220 400,260 500,220 600,260 700,220 800,180 900,220" fill="none" stroke="#1d4ed8" stroke-width="3"/>
+<polyline points="100,300 200,260 300,220 400,180 500,140 600,100 700,140 800,100 900,60" fill="none" stroke="#15803d" stroke-width="3"/>
+<polyline points="100,300 200,340 300,380 400,420 500,380 600,420 700,380 800,420 900,380" fill="none" stroke="#b91c1c" stroke-width="3"/>
+<circle cx="600" cy="260" r="7" fill="#1d4ed8"/>
+<circle cx="600" cy="100" r="7" fill="#15803d"/>
+<circle cx="600" cy="420" r="7" fill="#b91c1c"/>
+<text x="615" y="258" font-size="16" fill="#1d4ed8">1</text>
+<text x="615" y="96" font-size="16" fill="#15803d">5</text>
+<text x="615" y="440" font-size="16" fill="#b91c1c">-3</text>
+<text x="600" y="470" font-size="16" text-anchor="middle" fill="#b45309" font-weight="bold">corte en t = 5</text>
+<text x="100" y="470" font-size="14" text-anchor="middle" fill="#475569">0</text>
+<text x="900" y="470" font-size="14" text-anchor="middle" fill="#475569">8</text>
+<text x="500" y="510" font-size="16" text-anchor="middle" fill="#0f172a">Cada curva es una trayectoria (un resultado completo). Cada corte vertical es una variable aleatoria.</text>
+<text x="500" y="536" font-size="16" text-anchor="middle" fill="#0f172a">Los tres puntos del corte son tres realizaciones de X_5; la ley de X_5 se estima con muchas curvas.</text>
+</svg>

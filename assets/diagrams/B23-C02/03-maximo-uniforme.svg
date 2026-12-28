@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>El máximo de una muestra uniforme se queda corto</title>
+<desc>Recta numérica de 0 a 10 con el parámetro theta igual a 10. El máximo de cinco observaciones tiene media simulada 8,33, por debajo del parámetro. El estimador corregido, seis quintos del máximo, tiene media 9,997 y menor error cuadrático medio.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Un sesgo con dirección conocida</text>
+<text x="500" y="70" font-size="16" text-anchor="middle" fill="#475569">Observaciones uniformes en [0; 10], n = 5; el parámetro es el extremo derecho, 10</text>
+<line x1="100" y1="200" x2="900" y2="200" stroke="#334155" stroke-width="3"/>
+<line x1="100" y1="190" x2="100" y2="210" stroke="#334155" stroke-width="3"/>
+<text x="100" y="236" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<line x1="900" y1="190" x2="900" y2="210" stroke="#dc2626" stroke-width="4"/>
+<text x="900" y="236" font-size="16" text-anchor="middle" fill="#dc2626">10 (parámetro)</text>
+<circle cx="767" cy="200" r="11" fill="#f59e0b" stroke="#0f172a" stroke-width="2"/>
+<text x="767" y="170" font-size="17" text-anchor="middle" fill="#0f172a">media del máximo: 8,33</text>
+<circle cx="899" cy="200" r="11" fill="#38bdf8" stroke="#0f172a" stroke-width="2"/>
+<text x="780" y="268" font-size="17" text-anchor="middle" fill="#0f172a">media del estimador corregido: 9,9974</text>
+<path d="M767,200 L899,200" stroke="#f59e0b" stroke-width="5" stroke-dasharray="2 0" opacity="0.5"/>
+<text x="833" y="318" font-size="16" text-anchor="middle" fill="#b45309">sesgo del máximo: -1,67 (teórico -10/6)</text>
+<text x="250" y="400" font-size="19" font-weight="bold" fill="#0f172a">Error cuadrático medio simulado</text>
+<text x="230" y="440" font-size="17" text-anchor="end" fill="#0f172a">máximo</text>
+<rect x="250" y="418" width="400" height="30" fill="#94a3b8" stroke="#334155"/>
+<text x="660" y="440" font-size="16" fill="#0f172a">4,77</text>
+<text x="230" y="482" font-size="17" text-anchor="end" fill="#0f172a">corregido</text>
+<rect x="250" y="460" width="240" height="30" fill="#38bdf8" stroke="#334155"/>
+<text x="500" y="482" font-size="16" fill="#0f172a">2,86</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#475569">Aquí corregir el sesgo sí reduce el error: el sesgo es grande frente a la varianza.</text>
+</svg>

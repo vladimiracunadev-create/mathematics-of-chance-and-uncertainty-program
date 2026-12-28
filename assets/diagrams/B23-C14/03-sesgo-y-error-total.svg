@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Error cuadrático medio de tres divisores para la varianza normal</title>
+<desc>Barras del error cuadrático medio teórico para estimar una varianza igual a 4 con n igual a 10: divisor n menos 1, 3,5556; divisor n, 3,0400; divisor n más 1, 2,9091. Una línea horizontal en 3,2 marca la cota de Cramér-Rao para estimadores insesgados. Solo el insesgado queda por encima.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Aceptar algo de sesgo puede reducir el error total</text>
+<text x="500" y="70" font-size="16" text-anchor="middle" fill="#475569">Estimar σ² = 4 con n = 10 datos normales; error cuadrático medio teórico</text>
+<line x1="100" y1="440" x2="900" y2="440" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="152" x2="900" y2="152" stroke="#b91c1c" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="900" y="143" font-size="15" text-anchor="end" fill="#b91c1c" font-weight="bold">cota de los insesgados: 3,2000</text>
+<rect x="170" y="120" width="140" height="320" fill="#38bdf8" stroke="#334155" stroke-width="1"/>
+<text x="240" y="112" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">3,5556</text>
+<text x="240" y="468" font-size="17" text-anchor="middle" fill="#0f172a">divisor n − 1</text>
+<text x="240" y="490" font-size="14" text-anchor="middle" fill="#475569">insesgado · simulado 3,4663</text>
+<rect x="430" y="166.4" width="140" height="273.6" fill="#2dd4bf" stroke="#334155" stroke-width="1"/>
+<text x="500" y="158" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">3,0400</text>
+<text x="500" y="468" font-size="17" text-anchor="middle" fill="#0f172a">divisor n</text>
+<text x="500" y="490" font-size="14" text-anchor="middle" fill="#475569">sesgado · simulado 2,9769</text>
+<rect x="690" y="178.2" width="140" height="261.8" fill="#2dd4bf" stroke="#334155" stroke-width="1"/>
+<text x="760" y="170" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">2,9091</text>
+<text x="760" y="468" font-size="17" text-anchor="middle" fill="#0f172a">divisor n + 1</text>
+<text x="760" y="490" font-size="14" text-anchor="middle" fill="#475569">sesgado · simulado 2,8646</text>
+<text x="500" y="530" font-size="16" text-anchor="middle" fill="#475569">La cota no se viola: solo rige para estimadores insesgados.</text>
+</svg>

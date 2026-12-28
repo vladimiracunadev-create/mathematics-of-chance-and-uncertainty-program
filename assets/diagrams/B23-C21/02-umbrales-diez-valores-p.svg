@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Valores p ordenados y umbrales de Bonferroni, Holm y Benjamini-Hochberg</title>
+<desc>Diez valores p ordenados de menor a mayor. Bonferroni usa el umbral constante 0,005. Holm usa 0,05 dividido por 11 menos k, creciente. Benjamini-Hochberg usa k por 0,005 y rechaza hasta el mayor k cuyo p cae por debajo, que es 3. Los tres últimos valores p, 0,20, 0,46 y 0,74, quedan fuera de escala.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Mismos diez valores p, tres reglas de decisión (α = 0,05)</text>
+<text x="500" y="64" font-size="16" text-anchor="middle" fill="#475569">Los puntos son los valores p ordenados; se rechaza lo que queda por debajo del umbral</text>
+<line x1="100" y1="450" x2="940" y2="450" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="100" x2="100" y2="450" stroke="#334155" stroke-width="2"/>
+<text x="92" y="456" font-size="14" text-anchor="end" fill="#334155">0</text>
+<text x="92" y="276" font-size="14" text-anchor="end" fill="#334155">0,025</text>
+<text x="92" y="106" font-size="14" text-anchor="end" fill="#334155">0,05</text>
+<text x="150" y="476" font-size="16" text-anchor="middle" fill="#334155">1</text>
+<text x="233" y="476" font-size="16" text-anchor="middle" fill="#334155">2</text>
+<text x="317" y="476" font-size="16" text-anchor="middle" fill="#334155">3</text>
+<text x="400" y="476" font-size="16" text-anchor="middle" fill="#334155">4</text>
+<text x="483" y="476" font-size="16" text-anchor="middle" fill="#334155">5</text>
+<text x="567" y="476" font-size="16" text-anchor="middle" fill="#334155">6</text>
+<text x="650" y="476" font-size="16" text-anchor="middle" fill="#334155">7</text>
+<text x="733" y="476" font-size="16" text-anchor="middle" fill="#334155">8</text>
+<text x="817" y="476" font-size="16" text-anchor="middle" fill="#334155">9</text>
+<text x="900" y="476" font-size="16" text-anchor="middle" fill="#334155">10</text>
+<text x="520" y="500" font-size="16" text-anchor="middle" fill="#334155">posición k del valor p ordenado</text>
+<line x1="150" y1="415" x2="900" y2="415" stroke="#dc2626" stroke-width="3"/>
+<polyline points="150,415 233,411.1 317,406.3 400,400 483,391.7 567,380 650,362.5 733,333.3 817,275 900,100" fill="none" stroke="#7c3aed" stroke-width="3" stroke-dasharray="10 5"/>
+<polyline points="150,415 233,380 317,345 400,310 483,275 567,240 650,205 733,170 817,135 900,100" fill="none" stroke="#16a34a" stroke-width="3"/>
+<circle cx="150" cy="443" r="8" fill="#0369a1" stroke="#0f172a" stroke-width="2"/>
+<circle cx="233" cy="394" r="8" fill="#0369a1" stroke="#0f172a" stroke-width="2"/>
+<circle cx="317" cy="366" r="8" fill="#0369a1" stroke="#0f172a" stroke-width="2"/>
+<circle cx="400" cy="303" r="8" fill="#0369a1" stroke="#0f172a" stroke-width="2"/>
+<circle cx="483" cy="205" r="8" fill="#0369a1" stroke="#0f172a" stroke-width="2"/>
+<circle cx="567" cy="163" r="8" fill="#0369a1" stroke="#0f172a" stroke-width="2"/>
+<circle cx="650" cy="142" r="8" fill="#0369a1" stroke="#0f172a" stroke-width="2"/>
+<text x="733" y="130" font-size="16" text-anchor="middle" fill="#0369a1" font-weight="bold">p = 0,20 (fuera de escala)</text>
+<text x="817" y="108" font-size="16" text-anchor="middle" fill="#0369a1" font-weight="bold">0,46 y 0,74 también</text>
+<text x="200" y="438" font-size="14" fill="#0f172a">0,001</text>
+<text x="170" y="386" font-size="14" fill="#0f172a">0,008</text>
+<rect x="640" y="222" width="22" height="22" fill="#dc2626"/>
+<text x="670" y="239" font-size="16" fill="#0f172a">Bonferroni: 0,005</text>
+<rect x="640" y="252" width="22" height="22" fill="#7c3aed"/>
+<text x="670" y="269" font-size="16" fill="#0f172a">Holm: 0,05 / (11 − k)</text>
+<rect x="640" y="282" width="22" height="22" fill="#16a34a"/>
+<text x="670" y="299" font-size="16" fill="#0f172a">Benjamini-Hochberg: 0,005 k</text>
+<text x="640" y="330" font-size="16" fill="#0f172a">Rechazos: Bonferroni 1, Holm 1, BH 3</text>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cinco pasos para obtener un estimador de máxima verosimilitud</title>
+<desc>Cinco cajas conectadas por flechas: elegir el modelo, escribir la verosimilitud, tomar logaritmos, maximizar derivando o con un método numérico, y verificar que es un máximo. Debajo de cada caja, el ejemplo de la exponencial. Se advierte que la uniforme y la Cauchy rompen la receta.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">De los datos al estimador de máxima verosimilitud</text>
+<rect x="30" y="100" width="150" height="190" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="105" y="135" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">1. Modelo</text>
+<text x="105" y="175" font-size="15" text-anchor="middle" fill="#0f172a">Elige la familia</text>
+<text x="105" y="200" font-size="15" text-anchor="middle" fill="#0f172a">f(x; θ) y supón</text>
+<text x="105" y="225" font-size="15" text-anchor="middle" fill="#0f172a">independencia</text>
+<rect x="230" y="100" width="150" height="190" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="305" y="135" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">2. Verosimilitud</text>
+<text x="305" y="175" font-size="15" text-anchor="middle" fill="#0f172a">L(θ) = producto</text>
+<text x="305" y="200" font-size="15" text-anchor="middle" fill="#0f172a">de f(xᵢ; θ) con</text>
+<text x="305" y="225" font-size="15" text-anchor="middle" fill="#0f172a">datos fijos</text>
+<rect x="430" y="100" width="150" height="190" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="505" y="135" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">3. Logaritmo</text>
+<text x="505" y="175" font-size="15" text-anchor="middle" fill="#0f172a">ℓ(θ) = suma de</text>
+<text x="505" y="200" font-size="15" text-anchor="middle" fill="#0f172a">ln f(xᵢ; θ):</text>
+<text x="505" y="225" font-size="15" text-anchor="middle" fill="#0f172a">mismo máximo</text>
+<rect x="630" y="100" width="150" height="190" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="705" y="135" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">4. Maximizar</text>
+<text x="705" y="175" font-size="15" text-anchor="middle" fill="#0f172a">Deriva e iguala</text>
+<text x="705" y="200" font-size="15" text-anchor="middle" fill="#0f172a">a cero, o busca</text>
+<text x="705" y="225" font-size="15" text-anchor="middle" fill="#0f172a">numéricamente</text>
+<rect x="830" y="100" width="150" height="190" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="905" y="135" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">5. Verificar</text>
+<text x="905" y="175" font-size="15" text-anchor="middle" fill="#0f172a">Segunda derivada</text>
+<text x="905" y="200" font-size="15" text-anchor="middle" fill="#0f172a">negativa, frontera</text>
+<text x="905" y="225" font-size="15" text-anchor="middle" fill="#0f172a">y ajuste del modelo</text>
+<polygon points="182,195 224,195 224,189 232,195 224,201 224,195" fill="#334155" stroke="#334155" stroke-width="2"/>
+<polygon points="382,195 424,195 424,189 432,195 424,201 424,195" fill="#334155" stroke="#334155" stroke-width="2"/>
+<polygon points="582,195 624,195 624,189 632,195 624,201 624,195" fill="#334155" stroke="#334155" stroke-width="2"/>
+<polygon points="782,195 824,195 824,189 832,195 824,201 824,195" fill="#334155" stroke="#334155" stroke-width="2"/>
+<text x="500" y="340" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Ejemplo con la exponencial</text>
+<text x="105" y="378" font-size="16" text-anchor="middle" fill="#0f172a">f = λ e^(−λx)</text>
+<text x="305" y="378" font-size="16" text-anchor="middle" fill="#0f172a">λⁿ e^(−λΣx)</text>
+<text x="505" y="378" font-size="16" text-anchor="middle" fill="#0f172a">n ln λ − λΣx</text>
+<text x="705" y="378" font-size="16" text-anchor="middle" fill="#0f172a">n/λ − Σx = 0</text>
+<text x="905" y="378" font-size="16" text-anchor="middle" fill="#0f172a">−n/λ² &lt; 0</text>
+<text x="500" y="440" font-size="18" text-anchor="middle" fill="#0f172a">Resultado: λ̂ = n / Σx = 1 / x̄</text>
+<text x="500" y="490" font-size="16" text-anchor="middle" fill="#475569">La receta se rompe en la uniforme (el máximo está en la frontera, sin derivada nula)</text>
+<text x="500" y="516" font-size="16" text-anchor="middle" fill="#475569">y en la Cauchy (no hay fórmula cerrada: se maximiza con un método numérico).</text>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Sesgo del estimador de máxima verosimilitud en dos modelos</title>
+<desc>Dos paneles de barras. A la izquierda, varianza normal con n igual a 5 y valor verdadero 4: el estimador de máxima verosimilitud promedia 3,1920 y la varianza muestral con divisor n menos 1 promedia 3,9899. A la derecha, máximo de una uniforme con theta igual a 5 y n igual a 10: el máximo promedia 4,5464 y el máximo corregido promedia 5,0010.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">El estimador de máxima verosimilitud puede subestimar</text>
+<text x="260" y="95" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Varianza normal (n = 5)</text>
+<text x="740" y="95" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Máximo de una uniforme (n = 10)</text>
+<line x1="60" y1="440" x2="460" y2="440" stroke="#334155" stroke-width="2"/>
+<line x1="540" y1="440" x2="940" y2="440" stroke="#334155" stroke-width="2"/>
+<rect x="90" y="200" width="80" height="240" fill="#94a3b8" stroke="#334155" stroke-width="1"/>
+<text x="130" y="192" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">4,0000</text>
+<text x="130" y="465" font-size="16" text-anchor="middle" fill="#0f172a">verdadero</text>
+<rect x="220" y="248.5" width="80" height="191.5" fill="#f87171" stroke="#334155" stroke-width="1"/>
+<text x="260" y="240" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">3,1920</text>
+<text x="260" y="465" font-size="16" text-anchor="middle" fill="#0f172a">EMV (÷ n)</text>
+<rect x="350" y="200.6" width="80" height="239.4" fill="#2dd4bf" stroke="#334155" stroke-width="1"/>
+<text x="390" y="192" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">3,9899</text>
+<text x="390" y="465" font-size="16" text-anchor="middle" fill="#0f172a">s² (÷ n − 1)</text>
+<rect x="570" y="140" width="80" height="300" fill="#94a3b8" stroke="#334155" stroke-width="1"/>
+<text x="610" y="132" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">5,0000</text>
+<text x="610" y="465" font-size="16" text-anchor="middle" fill="#0f172a">verdadero</text>
+<rect x="700" y="167.2" width="80" height="272.8" fill="#f87171" stroke="#334155" stroke-width="1"/>
+<text x="740" y="159" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">4,5464</text>
+<text x="740" y="465" font-size="16" text-anchor="middle" fill="#0f172a">máximo (EMV)</text>
+<rect x="830" y="139.9" width="80" height="300.1" fill="#2dd4bf" stroke="#334155" stroke-width="1"/>
+<text x="870" y="131" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">5,0010</text>
+<text x="870" y="465" font-size="16" text-anchor="middle" fill="#0f172a">corregido</text>
+<text x="500" y="515" font-size="16" text-anchor="middle" fill="#475569">Promedios de 20.000 muestras sintéticas. El sesgo desaparece al crecer n: (n − 1)/n y n/(n + 1) tienden a 1.</text>
+</svg>

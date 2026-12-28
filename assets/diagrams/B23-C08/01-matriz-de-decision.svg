@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Matriz de decisión de un contraste de hipótesis</title>
+<desc>Tabla de dos por dos. Las columnas son los estados del mundo: H0 cierta y H1 cierta. Las filas son las decisiones: no rechazar H0 y rechazar H0. No rechazar con H0 cierta es acierto con probabilidad 1 menos alfa. No rechazar con H1 cierta es error de tipo II con probabilidad beta. Rechazar con H0 cierta es error de tipo I con probabilidad alfa. Rechazar con H1 cierta es acierto con probabilidad 1 menos beta, la potencia.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Dos estados del mundo, dos decisiones, dos errores</text>
+<text x="400" y="110" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Si H0 es cierta</text>
+<text x="700" y="110" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Si H1 es cierta</text>
+<text x="235" y="215" font-size="18" text-anchor="end" fill="#0f172a" font-weight="bold">No rechazar H0</text>
+<text x="235" y="355" font-size="18" text-anchor="end" fill="#0f172a" font-weight="bold">Rechazar H0</text>
+<rect x="250" y="130" width="300" height="130" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="400" y="180" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Decisión correcta</text>
+<text x="400" y="208" font-size="16" text-anchor="middle" fill="#0f172a">probabilidad 1 − α</text>
+<text x="400" y="234" font-size="16" text-anchor="middle" fill="#475569">(nivel de confianza)</text>
+<rect x="550" y="130" width="300" height="130" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="700" y="180" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Error de tipo II</text>
+<text x="700" y="208" font-size="16" text-anchor="middle" fill="#0f172a">probabilidad β</text>
+<text x="700" y="234" font-size="16" text-anchor="middle" fill="#475569">(un efecto real pasa inadvertido)</text>
+<rect x="250" y="260" width="300" height="130" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="400" y="310" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Error de tipo I</text>
+<text x="400" y="338" font-size="16" text-anchor="middle" fill="#0f172a">probabilidad α</text>
+<text x="400" y="364" font-size="16" text-anchor="middle" fill="#475569">(falsa alarma)</text>
+<rect x="550" y="260" width="300" height="130" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="700" y="310" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Decisión correcta</text>
+<text x="700" y="338" font-size="16" text-anchor="middle" fill="#0f172a">probabilidad 1 − β</text>
+<text x="700" y="364" font-size="16" text-anchor="middle" fill="#475569">(potencia)</text>
+<text x="500" y="440" font-size="16" text-anchor="middle" fill="#0f172a">Cada columna suma 1: α y 1 − α pertenecen a la columna de H0; β y 1 − β, a la de H1.</text>
+<text x="500" y="470" font-size="16" text-anchor="middle" fill="#0f172a">α se fija antes de mirar los datos; β depende del efecto real, de n y de α.</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#475569">No se suman probabilidades de columnas distintas como si fueran complementarias.</text>
+</svg>

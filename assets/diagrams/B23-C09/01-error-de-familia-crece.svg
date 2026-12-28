@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>La probabilidad de al menos una falsa alarma crece con el número de pruebas</title>
+<desc>Barras para 1, 5, 10, 20, 50 y 100 pruebas independientes con hipótesis nula cierta y nivel 0,05. La probabilidad de al menos una falsa alarma vale 0,0500, 0,2262, 0,4013, 0,6415, 0,9231 y 0,9941. Una línea punteada marca el 5 por ciento.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Sin corrección, cada prueba extra suma una oportunidad de error</text>
+<text x="500" y="66" font-size="16" text-anchor="middle" fill="#475569">Probabilidad de al menos una falsa alarma: 1 − (1 − 0,05)^m, con m pruebas independientes</text>
+<line x1="90" y1="470" x2="900" y2="470" stroke="#334155" stroke-width="2"/>
+<line x1="90" y1="451" x2="900" y2="451" stroke="#b91c1c" stroke-width="1.5" stroke-dasharray="7 5"/>
+<text x="905" y="456" font-size="14" fill="#b91c1c">5 %</text>
+<rect x="125" y="451" width="90" height="19" fill="#38bdf8" stroke="#334155" stroke-width="1"/>
+<text x="170" y="443" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">0,0500</text>
+<text x="170" y="496" font-size="16" text-anchor="middle" fill="#0f172a">m = 1</text>
+<rect x="255" y="384" width="90" height="86" fill="#38bdf8" stroke="#334155" stroke-width="1"/>
+<text x="300" y="376" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">0,2262</text>
+<text x="300" y="496" font-size="16" text-anchor="middle" fill="#0f172a">m = 5</text>
+<rect x="385" y="317.5" width="90" height="152.5" fill="#38bdf8" stroke="#334155" stroke-width="1"/>
+<text x="430" y="309" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">0,4013</text>
+<text x="430" y="496" font-size="16" text-anchor="middle" fill="#0f172a">m = 10</text>
+<rect x="515" y="226" width="90" height="244" fill="#38bdf8" stroke="#334155" stroke-width="1"/>
+<text x="560" y="218" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">0,6415</text>
+<text x="560" y="496" font-size="16" text-anchor="middle" fill="#0f172a">m = 20</text>
+<rect x="645" y="119" width="90" height="351" fill="#38bdf8" stroke="#334155" stroke-width="1"/>
+<text x="690" y="111" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">0,9231</text>
+<text x="690" y="496" font-size="16" text-anchor="middle" fill="#0f172a">m = 50</text>
+<rect x="775" y="92" width="90" height="378" fill="#38bdf8" stroke="#334155" stroke-width="1"/>
+<text x="820" y="84" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">0,9941</text>
+<text x="820" y="496" font-size="16" text-anchor="middle" fill="#0f172a">m = 100</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#475569">Con Bonferroni (umbral 0,05 / m) la probabilidad de familia queda cerca de 0,049 para cualquier m.</text>
+</svg>

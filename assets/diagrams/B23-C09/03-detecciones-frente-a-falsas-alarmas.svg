@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Efectos detectados frente a falsas alarmas en cuatro estrategias</title>
+<desc>Simulación con 100 hipótesis, 20 de ellas con efecto real. Arriba, efectos verdaderos detectados en promedio: sin corregir 18,19, Bonferroni 7,70, Holm 7,86 y Benjamini-Hochberg 14,26. Abajo, probabilidad de al menos un falso: sin corregir 0,980, Bonferroni 0,032, Holm 0,032 y Benjamini-Hochberg 0,434.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Más detecciones cuestan más falsas alarmas</text>
+<text x="250" y="92" font-size="18" fill="#0f172a" font-weight="bold">Efectos verdaderos detectados, en promedio (de 20)</text>
+<text x="235" y="132" font-size="16" text-anchor="end" fill="#0f172a">Sin corregir</text>
+<rect x="250" y="110" width="545.7" height="30" fill="#2dd4bf" stroke="#334155" stroke-width="1"/>
+<text x="803" y="132" font-size="16" fill="#0f172a">18,19</text>
+<text x="235" y="172" font-size="16" text-anchor="end" fill="#0f172a">Bonferroni</text>
+<rect x="250" y="150" width="231" height="30" fill="#2dd4bf" stroke="#334155" stroke-width="1"/>
+<text x="489" y="172" font-size="16" fill="#0f172a">7,70</text>
+<text x="235" y="212" font-size="16" text-anchor="end" fill="#0f172a">Holm</text>
+<rect x="250" y="190" width="235.8" height="30" fill="#2dd4bf" stroke="#334155" stroke-width="1"/>
+<text x="493" y="212" font-size="16" fill="#0f172a">7,86</text>
+<text x="235" y="252" font-size="16" text-anchor="end" fill="#0f172a">BH, q = 0,05</text>
+<rect x="250" y="230" width="427.8" height="30" fill="#2dd4bf" stroke="#334155" stroke-width="1"/>
+<text x="685" y="252" font-size="16" fill="#0f172a">14,26</text>
+<text x="250" y="312" font-size="18" fill="#0f172a" font-weight="bold">Probabilidad de al menos un falso descubrimiento</text>
+<text x="235" y="352" font-size="16" text-anchor="end" fill="#0f172a">Sin corregir</text>
+<rect x="250" y="330" width="588" height="30" fill="#f87171" stroke="#334155" stroke-width="1"/>
+<text x="846" y="352" font-size="16" fill="#0f172a">0,980</text>
+<text x="235" y="392" font-size="16" text-anchor="end" fill="#0f172a">Bonferroni</text>
+<rect x="250" y="370" width="19.2" height="30" fill="#f87171" stroke="#334155" stroke-width="1"/>
+<text x="277" y="392" font-size="16" fill="#0f172a">0,032</text>
+<text x="235" y="432" font-size="16" text-anchor="end" fill="#0f172a">Holm</text>
+<rect x="250" y="410" width="19.2" height="30" fill="#f87171" stroke="#334155" stroke-width="1"/>
+<text x="277" y="432" font-size="16" fill="#0f172a">0,032</text>
+<text x="235" y="472" font-size="16" text-anchor="end" fill="#0f172a">BH, q = 0,05</text>
+<rect x="250" y="450" width="260.4" height="30" fill="#f87171" stroke="#334155" stroke-width="1"/>
+<text x="518" y="472" font-size="16" fill="#0f172a">0,434</text>
+<text x="500" y="525" font-size="16" text-anchor="middle" fill="#475569">Escenario sintético: 2.000 repeticiones; efectos de 3 errores estándar en 20 de 100 hipótesis.</text>
+</svg>

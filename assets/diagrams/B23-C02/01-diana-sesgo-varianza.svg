@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Sesgo y varianza como una diana</title>
+<desc>Cuatro dianas con ocho estimaciones cada una. Sin sesgo las estimaciones se reparten alrededor del centro, con poca o mucha dispersión. Con sesgo se agrupan desplazadas hacia un lado, con poca o mucha dispersión.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Dos maneras distintas de fallar</text>
+<rect x="80" y="50" width="400" height="205" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="280" y="76" font-size="17" text-anchor="middle" font-weight="bold" fill="#0f172a">Sin sesgo, poca varianza</text>
+<circle cx="280" cy="180" r="25" fill="none" stroke="#94a3b8"/>
+<circle cx="280" cy="180" r="50" fill="none" stroke="#94a3b8"/>
+<circle cx="280" cy="180" r="72" fill="none" stroke="#94a3b8"/>
+<circle cx="280" cy="180" r="5" fill="#dc2626"/>
+<circle cx="298" cy="184" r="6" fill="#0284c7" stroke="#0f172a"/>
+<circle cx="270" cy="194" r="6" fill="#0284c7" stroke="#0f172a"/>
+<circle cx="264" cy="169" r="6" fill="#0284c7" stroke="#0f172a"/>
+<circle cx="286" cy="164" r="6" fill="#0284c7" stroke="#0f172a"/>
+<circle cx="282" cy="182" r="6" fill="#0284c7" stroke="#0f172a"/>
+<circle cx="276" cy="176" r="6" fill="#0284c7" stroke="#0f172a"/>
+<circle cx="292" cy="173" r="6" fill="#0284c7" stroke="#0f172a"/>
+<circle cx="262" cy="182" r="6" fill="#0284c7" stroke="#0f172a"/>
+<rect x="500" y="50" width="400" height="205" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="700" y="76" font-size="17" text-anchor="middle" font-weight="bold" fill="#0f172a">Sin sesgo, mucha varianza</text>
+<circle cx="700" cy="180" r="25" fill="none" stroke="#94a3b8"/>
+<circle cx="700" cy="180" r="50" fill="none" stroke="#94a3b8"/>
+<circle cx="700" cy="180" r="72" fill="none" stroke="#94a3b8"/>
+<circle cx="700" cy="180" r="5" fill="#dc2626"/>
+<circle cx="750" cy="190" r="6" fill="#0284c7" stroke="#0f172a"/>
+<circle cx="672" cy="220" r="6" fill="#0284c7" stroke="#0f172a"/>
+<circle cx="656" cy="150" r="6" fill="#0284c7" stroke="#0f172a"/>
+<circle cx="716" cy="135" r="6" fill="#0284c7" stroke="#0f172a"/>
+<circle cx="706" cy="185" r="6" fill="#0284c7" stroke="#0f172a"/>
+<circle cx="689" cy="170" r="6" fill="#0284c7" stroke="#0f172a"/>
+<circle cx="733" cy="160" r="6" fill="#0284c7" stroke="#0f172a"/>
+<circle cx="650" cy="185" r="6" fill="#0284c7" stroke="#0f172a"/>
+<rect x="80" y="270" width="400" height="205" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="280" y="296" font-size="17" text-anchor="middle" font-weight="bold" fill="#0f172a">Con sesgo, poca varianza</text>
+<circle cx="280" cy="400" r="25" fill="none" stroke="#94a3b8"/>
+<circle cx="280" cy="400" r="50" fill="none" stroke="#94a3b8"/>
+<circle cx="280" cy="400" r="72" fill="none" stroke="#94a3b8"/>
+<circle cx="280" cy="400" r="5" fill="#dc2626"/>
+<circle cx="343" cy="404" r="6" fill="#0284c7" stroke="#0f172a"/>
+<circle cx="315" cy="414" r="6" fill="#0284c7" stroke="#0f172a"/>
+<circle cx="309" cy="389" r="6" fill="#0284c7" stroke="#0f172a"/>
+<circle cx="331" cy="384" r="6" fill="#0284c7" stroke="#0f172a"/>
+<circle cx="327" cy="402" r="6" fill="#0284c7" stroke="#0f172a"/>
+<circle cx="321" cy="396" r="6" fill="#0284c7" stroke="#0f172a"/>
+<circle cx="337" cy="393" r="6" fill="#0284c7" stroke="#0f172a"/>
+<circle cx="307" cy="402" r="6" fill="#0284c7" stroke="#0f172a"/>
+<rect x="500" y="270" width="400" height="205" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="700" y="296" font-size="17" text-anchor="middle" font-weight="bold" fill="#0f172a">Con sesgo, mucha varianza</text>
+<circle cx="700" cy="400" r="25" fill="none" stroke="#94a3b8"/>
+<circle cx="700" cy="400" r="50" fill="none" stroke="#94a3b8"/>
+<circle cx="700" cy="400" r="72" fill="none" stroke="#94a3b8"/>
+<circle cx="700" cy="400" r="5" fill="#dc2626"/>
+<circle cx="794" cy="410" r="6" fill="#0284c7" stroke="#0f172a"/>
+<circle cx="718" cy="440" r="6" fill="#0284c7" stroke="#0f172a"/>
+<circle cx="701" cy="370" r="6" fill="#0284c7" stroke="#0f172a"/>
+<circle cx="762" cy="355" r="6" fill="#0284c7" stroke="#0f172a"/>
+<circle cx="750" cy="405" r="6" fill="#0284c7" stroke="#0f172a"/>
+<circle cx="734" cy="390" r="6" fill="#0284c7" stroke="#0f172a"/>
+<circle cx="778" cy="380" r="6" fill="#0284c7" stroke="#0f172a"/>
+<circle cx="696" cy="405" r="6" fill="#0284c7" stroke="#0f172a"/>
+<text x="500" y="510" font-size="17" text-anchor="middle" fill="#0f172a">Punto rojo: el parámetro. Puntos azules: estimaciones de ocho muestras distintas.</text>
+<text x="500" y="536" font-size="17" text-anchor="middle" fill="#0f172a">El sesgo es la distancia del centro de la nube al punto rojo; la varianza, el tamaño de la nube.</text>
+</svg>

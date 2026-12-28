@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Varianza medida dividida entre la cota de Cramér-Rao</title>
+<desc>Barras horizontales con el cociente entre la varianza simulada y la cota. Proporción de una Bernoulli: 1,011. Media de una normal: 0,990. Varianza muestral s al cuadrado: 1,083. Estimador insesgado de la tasa exponencial: 1,085. Una línea vertical marca el valor 1, que corresponde a un estimador que alcanza la cota.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cuánto se aleja cada estimador de la cota</text>
+<text x="500" y="70" font-size="16" text-anchor="middle" fill="#475569">Cociente varianza simulada / cota; 1 significa que alcanza la cota</text>
+<line x1="750" y1="95" x2="750" y2="430" stroke="#b91c1c" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="750" y="88" font-size="16" text-anchor="middle" fill="#b91c1c" font-weight="bold">1</text>
+<line x1="250" y1="95" x2="250" y2="430" stroke="#334155" stroke-width="2"/>
+<text x="235" y="150" font-size="17" text-anchor="end" fill="#0f172a">Proporción (Bernoulli)</text>
+<rect x="250" y="120" width="505.7" height="44" fill="#2dd4bf" stroke="#334155" stroke-width="1"/>
+<text x="770" y="150" font-size="17" fill="#0f172a" font-weight="bold">1,011</text>
+<text x="235" y="230" font-size="17" text-anchor="end" fill="#0f172a">Media (normal)</text>
+<rect x="250" y="200" width="495.1" height="44" fill="#2dd4bf" stroke="#334155" stroke-width="1"/>
+<text x="770" y="230" font-size="17" fill="#0f172a" font-weight="bold">0,990</text>
+<text x="235" y="310" font-size="17" text-anchor="end" fill="#0f172a">s² (varianza normal)</text>
+<rect x="250" y="280" width="541.6" height="44" fill="#38bdf8" stroke="#334155" stroke-width="1"/>
+<text x="810" y="310" font-size="17" fill="#0f172a" font-weight="bold">1,083</text>
+<text x="235" y="390" font-size="17" text-anchor="end" fill="#0f172a">Tasa exponencial</text>
+<text x="235" y="410" font-size="14" text-anchor="end" fill="#475569">(insesgado)</text>
+<rect x="250" y="360" width="542.4" height="44" fill="#38bdf8" stroke="#334155" stroke-width="1"/>
+<text x="810" y="390" font-size="17" fill="#0f172a" font-weight="bold">1,085</text>
+<text x="500" y="470" font-size="16" text-anchor="middle" fill="#0f172a">Las dos primeras alcanzan la cota (las diferencias son ruido de simulación).</text>
+<text x="500" y="498" font-size="16" text-anchor="middle" fill="#0f172a">Las dos últimas son los mejores insesgados, pero no la alcanzan: eficiencia 0,90.</text>
+</svg>

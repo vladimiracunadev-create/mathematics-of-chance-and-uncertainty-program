@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Dos grupos de datos y el efecto de un valor extremo sobre las medias</title>
+<desc>Diagrama de puntos de dos grupos sintéticos sobre un eje de 10 a 14. El grupo 1 tiene ocho datos entre 11,4 y 13,4 y el grupo 2 tiene diez datos entre 10,5 y 12,4. Una flecha indica que cambiar 13,4 por 40,0 no altera el orden de los datos, aunque desplaza la media del grupo 1.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Los rangos solo miran el orden, no la distancia</text>
+<text x="500" y="64" font-size="16" text-anchor="middle" fill="#475569">Datos sintéticos de la clase: grupo 1 (8 datos) y grupo 2 (10 datos)</text>
+<text x="80" y="212" font-size="18" text-anchor="end" fill="#0f172a" font-weight="bold">Grupo 1</text>
+<text x="80" y="332" font-size="18" text-anchor="end" fill="#0f172a" font-weight="bold">Grupo 2</text>
+<line x1="100" y1="200" x2="940" y2="200" stroke="#cbd5e1" stroke-width="2"/>
+<line x1="100" y1="320" x2="940" y2="320" stroke="#cbd5e1" stroke-width="2"/>
+<circle cx="520" cy="200" r="9" fill="#0ea5e9" stroke="#334155" stroke-width="2"/>
+<circle cx="380" cy="200" r="9" fill="#0ea5e9" stroke="#334155" stroke-width="2"/>
+<circle cx="700" cy="200" r="9" fill="#0ea5e9" stroke="#334155" stroke-width="2"/>
+<circle cx="620" cy="200" r="9" fill="#0ea5e9" stroke="#334155" stroke-width="2"/>
+<circle cx="480" cy="200" r="9" fill="#0ea5e9" stroke="#334155" stroke-width="2"/>
+<circle cx="660" cy="200" r="9" fill="#0ea5e9" stroke="#334155" stroke-width="2"/>
+<circle cx="540" cy="200" r="9" fill="#0ea5e9" stroke="#334155" stroke-width="2"/>
+<circle cx="780" cy="200" r="9" fill="#dc2626" stroke="#334155" stroke-width="2"/>
+<circle cx="280" cy="320" r="9" fill="#f97316" stroke="#334155" stroke-width="2"/>
+<circle cx="440" cy="320" r="9" fill="#f97316" stroke="#334155" stroke-width="2"/>
+<circle cx="500" cy="320" r="9" fill="#f97316" stroke="#334155" stroke-width="2"/>
+<circle cx="320" cy="320" r="9" fill="#f97316" stroke="#334155" stroke-width="2"/>
+<circle cx="200" cy="320" r="9" fill="#f97316" stroke="#334155" stroke-width="2"/>
+<circle cx="460" cy="320" r="9" fill="#f97316" stroke="#334155" stroke-width="2"/>
+<circle cx="360" cy="320" r="9" fill="#f97316" stroke="#334155" stroke-width="2"/>
+<circle cx="580" cy="320" r="9" fill="#f97316" stroke="#334155" stroke-width="2"/>
+<circle cx="260" cy="320" r="9" fill="#f97316" stroke="#334155" stroke-width="2"/>
+<circle cx="420" cy="320" r="9" fill="#f97316" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="420" x2="940" y2="420" stroke="#334155" stroke-width="2"/>
+<text x="100" y="448" font-size="16" text-anchor="middle" fill="#334155">10</text>
+<text x="300" y="448" font-size="16" text-anchor="middle" fill="#334155">11</text>
+<text x="500" y="448" font-size="16" text-anchor="middle" fill="#334155">12</text>
+<text x="700" y="448" font-size="16" text-anchor="middle" fill="#334155">13</text>
+<text x="900" y="448" font-size="16" text-anchor="middle" fill="#334155">14</text>
+<line x1="792" y1="200" x2="930" y2="200" stroke="#dc2626" stroke-width="4"/>
+<polygon points="930,190 950,200 930,210" fill="#dc2626"/>
+<text x="780" y="168" font-size="16" text-anchor="middle" fill="#dc2626" font-weight="bold">13,4</text>
+<text x="860" y="244" font-size="16" text-anchor="middle" fill="#dc2626">si pasa a 40,0, sigue siendo</text>
+<text x="860" y="266" font-size="16" text-anchor="middle" fill="#dc2626">el dato mayor de todos</text>
+<text x="500" y="500" font-size="16" text-anchor="middle" fill="#0f172a">Su rango no cambia, pero la media del grupo 1 sube de 12,425 a 15,75 y la prueba t pierde la señal</text>
+<text x="500" y="526" font-size="16" text-anchor="middle" fill="#475569">Mann-Whitney: U = 71 y p exacto = 0,0044 en ambos casos</text>
+</svg>
