@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Propiedad de agrupación de la entropía</title>
+<desc>Dos caminos para elegir entre tres resultados con probabilidades 1/2, 1/3 y 1/6: una elección directa o una elección en dos etapas; ambas suman 1,459148 bits.</desc>
+<rect width="1000" height="560" fill="#ffffff"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#1b2a41">Elegir en un paso o en dos pasos da la misma entropía</text>
+<rect x="40" y="90" width="430" height="420" rx="10" fill="#eaf2ff" stroke="#1f6feb" stroke-width="2"/>
+<text x="255" y="130" font-size="20" text-anchor="middle" fill="#1b2a41">Un solo paso</text>
+<rect x="80" y="170" width="350" height="40" fill="#1f6feb"/>
+<text x="255" y="198" font-size="18" text-anchor="middle" fill="#ffffff">x1: 1/2</text>
+<rect x="80" y="230" width="233" height="40" fill="#2e8b57"/>
+<text x="196" y="258" font-size="18" text-anchor="middle" fill="#ffffff">x2: 1/3</text>
+<rect x="80" y="290" width="117" height="40" fill="#e67e22"/>
+<text x="138" y="318" font-size="18" text-anchor="middle" fill="#ffffff">x3: 1/6</text>
+<text x="255" y="400" font-size="18" text-anchor="middle" fill="#222">H(1/2, 1/3, 1/6)</text>
+<text x="255" y="440" font-size="20" text-anchor="middle" fill="#1f6feb">= 1,459148 bits</text>
+<rect x="530" y="90" width="430" height="420" rx="10" fill="#fff4e5" stroke="#e67e22" stroke-width="2"/>
+<text x="745" y="130" font-size="20" text-anchor="middle" fill="#1b2a41">Dos pasos</text>
+<text x="745" y="170" font-size="18" text-anchor="middle" fill="#222">1. ¿x1 o «otro»? H(1/2, 1/2) = 1 bit</text>
+<text x="745" y="210" font-size="18" text-anchor="middle" fill="#222">2. Si es «otro» (prob. 1/2):</text>
+<text x="745" y="240" font-size="18" text-anchor="middle" fill="#222">¿x2 o x3? H(2/3, 1/3) = 0,9183 bits</text>
+<text x="745" y="300" font-size="18" text-anchor="middle" fill="#222">Total: 1 + 1/2 · 0,9183</text>
+<text x="745" y="340" font-size="20" text-anchor="middle" fill="#e67e22">= 1,459148 bits</text>
+<text x="745" y="400" font-size="18" text-anchor="middle" fill="#222">El segundo paso solo ocurre</text>
+<text x="745" y="430" font-size="18" text-anchor="middle" fill="#222">la mitad de las veces.</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Tres cadenas de mil bits y su tamaño comprimido con zlib</title>
+<desc>Barras horizontales: la cadena periódica comprime a 96 bits; la cadena al azar a 1088 bits; la cadena de un generador congruencial, que tiene una regla corta, también a 1088 bits. La línea vertical marca los mil bits originales.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un compresor da una cota superior, no la complejidad</text>
+<line x1="280" y1="95" x2="280" y2="400" stroke="#334155" stroke-width="2"/>
+<line x1="880" y1="95" x2="880" y2="400" stroke="#b91c1c" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="880" y="85" font-size="16" text-anchor="middle" fill="#b91c1c">1000 bits originales</text>
+<text x="40" y="150" font-size="18" fill="#0f172a" font-weight="bold">Periódica</text>
+<text x="40" y="172" font-size="16" fill="#475569">(01 repetido)</text>
+<rect x="280" y="125" width="58" height="60" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="350" y="162" font-size="18" fill="#0f172a">96 bits</text>
+<text x="40" y="250" font-size="18" fill="#0f172a" font-weight="bold">Al azar</text>
+<text x="40" y="272" font-size="16" fill="#475569">(semilla fija)</text>
+<rect x="280" y="225" width="653" height="60" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="560" y="262" font-size="18" text-anchor="middle" fill="#0f172a">1088 bits: peor que el original</text>
+<text x="40" y="350" font-size="18" fill="#0f172a" font-weight="bold">Generador</text>
+<text x="40" y="372" font-size="16" fill="#475569">(regla corta)</text>
+<rect x="280" y="325" width="653" height="60" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="560" y="362" font-size="18" text-anchor="middle" fill="#0f172a">1088 bits: el compresor no ve la regla</text>
+<rect x="60" y="430" width="880" height="105" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+<text x="500" y="462" font-size="18" text-anchor="middle" fill="#0f172a">La tercera cadena tiene una descripción muy corta (la regla y la semilla),</text>
+<text x="500" y="488" font-size="18" text-anchor="middle" fill="#0f172a">pero zlib no la encuentra. Comprimir bien prueba que una cadena es simple;</text>
+<text x="500" y="514" font-size="18" text-anchor="middle" fill="#0f172a">comprimir mal no prueba que sea compleja.</text>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Entropía de la versión discretizada frente al ancho de celda</title>
+<desc>Cinco puntos que muestran la entropía de una normal estándar discretizada con celdas de ancho 1, 0,5, 0,25, 0,125 y 0,0625: 2,1048; 3,0620; 4,0508; 5,0480 y 6,0473 bits. Cada vez que el ancho se divide por dos, la entropía sube un bit y se acerca a la fórmula h menos log2 de delta.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Afinar la medida a la mitad cuesta un bit más</text>
+<line x1="100" y1="440" x2="900" y2="440" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="100" x2="100" y2="440" stroke="#334155" stroke-width="2"/>
+<text x="90" y="445" font-size="16" text-anchor="end" fill="#0f172a">2</text>
+<text x="90" y="293" font-size="16" text-anchor="end" fill="#0f172a">4</text>
+<text x="90" y="141" font-size="16" text-anchor="end" fill="#0f172a">6</text>
+<line x1="100" y1="436" x2="900" y2="436" stroke="#e2e8f0" stroke-width="1"/>
+<polyline fill="none" stroke="#16a34a" stroke-width="3" stroke-dasharray="8 6" points="200,436 370,360 540,284 710,208 880,132"/>
+<circle cx="200" cy="432" r="9" fill="#2563eb" stroke="#0f172a" stroke-width="2"/>
+<circle cx="370" cy="359" r="9" fill="#2563eb" stroke="#0f172a" stroke-width="2"/>
+<circle cx="540" cy="284" r="9" fill="#2563eb" stroke="#0f172a" stroke-width="2"/>
+<circle cx="710" cy="208" r="9" fill="#2563eb" stroke="#0f172a" stroke-width="2"/>
+<circle cx="880" cy="132" r="9" fill="#2563eb" stroke="#0f172a" stroke-width="2"/>
+<text x="200" y="415" font-size="16" text-anchor="middle" fill="#0f172a">2,1048</text>
+<text x="370" y="340" font-size="16" text-anchor="middle" fill="#0f172a">3,0620</text>
+<text x="540" y="265" font-size="16" text-anchor="middle" fill="#0f172a">4,0508</text>
+<text x="710" y="189" font-size="16" text-anchor="middle" fill="#0f172a">5,0480</text>
+<text x="880" y="113" font-size="16" text-anchor="middle" fill="#0f172a">6,0473</text>
+<text x="200" y="468" font-size="16" text-anchor="middle" fill="#0f172a">delta = 1</text>
+<text x="370" y="468" font-size="16" text-anchor="middle" fill="#0f172a">0,5</text>
+<text x="540" y="468" font-size="16" text-anchor="middle" fill="#0f172a">0,25</text>
+<text x="710" y="468" font-size="16" text-anchor="middle" fill="#0f172a">0,125</text>
+<text x="880" y="468" font-size="16" text-anchor="middle" fill="#0f172a">0,0625</text>
+<text x="500" y="505" font-size="18" text-anchor="middle" fill="#0f172a">Puntos azules: entropía de la versión discreta. Línea verde: h - log2(delta).</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#475569">Con h = 2,0471 bits para la normal estándar; la diferencia se vuelve despreciable al afinar.</text>
+</svg>

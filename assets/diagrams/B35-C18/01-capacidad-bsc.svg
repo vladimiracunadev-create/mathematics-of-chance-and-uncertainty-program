@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Capacidad del canal binario simétrico según su error</title>
+<desc>Curva de la capacidad C = 1 - h(e) en bits por uso frente a la probabilidad de error e; vale 1 con e = 0, 0,531 con e = 0,1, 0,5 con e = 0,11 y 0 con e = 0,5.</desc>
+<rect width="1000" height="560" fill="#ffffff"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#1b2a41">Capacidad del canal binario simétrico: C = 1 - h(e)</text>
+<line x1="100" y1="450" x2="900" y2="450" stroke="#333" stroke-width="2"/>
+<line x1="100" y1="450" x2="100" y2="100" stroke="#333" stroke-width="2"/>
+<line x1="100" y1="280" x2="900" y2="280" stroke="#bbb" stroke-dasharray="6 6"/>
+<polyline points="100.0,110.0 116.0,137.5 132.0,158.1 148.0,176.1 180.0,207.4 212.0,234.4 244.0,258.4 276.0,280.0 340.0,317.3 420.0,355.5 500.0,385.8 580.0,409.6 660.0,427.6 740.0,440.1 820.0,447.5 900.0,450.0" fill="none" stroke="#1f6feb" stroke-width="4"/>
+<circle cx="100" cy="110" r="8" fill="#2e8b57"/>
+<text x="120" y="108" font-size="18" fill="#333">e = 0: 1 bit (canal perfecto)</text>
+<circle cx="260" cy="269" r="8" fill="#e67e22"/>
+<text x="285" y="262" font-size="18" fill="#333">e = 0,1: 0,531</text>
+<circle cx="276" cy="280" r="6" fill="#c0392b"/>
+<text x="300" y="300" font-size="18" fill="#c0392b">e = 0,11: 0,5</text>
+<circle cx="900" cy="450" r="8" fill="#c0392b"/>
+<text x="880" y="430" font-size="18" text-anchor="end" fill="#333">e = 0,5: 0 (inútil)</text>
+<text x="100" y="480" font-size="18" text-anchor="middle" fill="#333">0</text>
+<text x="500" y="480" font-size="18" text-anchor="middle" fill="#333">0,25</text>
+<text x="900" y="480" font-size="18" text-anchor="middle" fill="#333">0,5</text>
+<text x="500" y="520" font-size="18" text-anchor="middle" fill="#333">probabilidad de error e del canal</text>
+<text x="85" y="455" font-size="18" text-anchor="end" fill="#333">0</text>
+<text x="85" y="115" font-size="18" text-anchor="end" fill="#333">1</text>
+<text x="85" y="285" font-size="18" text-anchor="end" fill="#333">0,5</text>
+</svg>

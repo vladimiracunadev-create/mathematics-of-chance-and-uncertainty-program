@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Árbol de preguntas de sí o no para cuatro símbolos</title>
+<desc>Árbol binario con las preguntas que identifican el símbolo a, b, c o d cuando sus probabilidades son 1/2, 1/4, 1/8 y 1/8; las longitudes 1, 2, 3 y 3 igualan la sorpresa de cada símbolo.</desc>
+<rect width="1000" height="560" fill="#ffffff"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#1b2a41">Adivinar con preguntas de sí o no</text>
+<rect x="60" y="90" width="260" height="60" rx="8" fill="#eaf2ff" stroke="#1f6feb" stroke-width="2"/>
+<text x="190" y="127" font-size="18" text-anchor="middle" fill="#222">¿Es a? (prob. 1/2)</text>
+<line x1="320" y1="120" x2="480" y2="120" stroke="#333" stroke-width="2"/>
+<text x="400" y="110" font-size="18" text-anchor="middle" fill="#2e8b57">sí</text>
+<rect x="480" y="90" width="200" height="60" rx="8" fill="#e8f7ee" stroke="#2e8b57" stroke-width="2"/>
+<text x="580" y="127" font-size="18" text-anchor="middle" fill="#222">a: 1 pregunta</text>
+<line x1="190" y1="150" x2="190" y2="230" stroke="#333" stroke-width="2"/>
+<text x="210" y="195" font-size="18" fill="#c0392b">no</text>
+<rect x="60" y="230" width="260" height="60" rx="8" fill="#eaf2ff" stroke="#1f6feb" stroke-width="2"/>
+<text x="190" y="267" font-size="18" text-anchor="middle" fill="#222">¿Es b? (1/4 de 1/2)</text>
+<line x1="320" y1="260" x2="480" y2="260" stroke="#333" stroke-width="2"/>
+<text x="400" y="250" font-size="18" text-anchor="middle" fill="#2e8b57">sí</text>
+<rect x="480" y="230" width="200" height="60" rx="8" fill="#e8f7ee" stroke="#2e8b57" stroke-width="2"/>
+<text x="580" y="267" font-size="18" text-anchor="middle" fill="#222">b: 2 preguntas</text>
+<line x1="190" y1="290" x2="190" y2="370" stroke="#333" stroke-width="2"/>
+<text x="210" y="335" font-size="18" fill="#c0392b">no</text>
+<rect x="60" y="370" width="260" height="60" rx="8" fill="#eaf2ff" stroke="#1f6feb" stroke-width="2"/>
+<text x="190" y="407" font-size="18" text-anchor="middle" fill="#222">¿Es c? (1/8 de 1/4)</text>
+<line x1="320" y1="400" x2="480" y2="400" stroke="#333" stroke-width="2"/>
+<text x="400" y="390" font-size="18" text-anchor="middle" fill="#2e8b57">sí</text>
+<rect x="480" y="370" width="200" height="60" rx="8" fill="#e8f7ee" stroke="#2e8b57" stroke-width="2"/>
+<text x="580" y="407" font-size="18" text-anchor="middle" fill="#222">c: 3 preguntas</text>
+<line x1="190" y1="430" x2="190" y2="490" stroke="#333" stroke-width="2"/>
+<text x="210" y="465" font-size="18" fill="#c0392b">no</text>
+<rect x="60" y="490" width="260" height="50" rx="8" fill="#fff4e5" stroke="#e67e22" stroke-width="2"/>
+<text x="190" y="522" font-size="18" text-anchor="middle" fill="#222">d: 3 preguntas</text>
+<rect x="730" y="150" width="240" height="300" rx="10" fill="#f6f6f6" stroke="#999" stroke-width="2"/>
+<text x="850" y="190" font-size="18" text-anchor="middle" fill="#222">Promedio de preguntas</text>
+<text x="850" y="225" font-size="16" text-anchor="middle" fill="#222">1/2·1 + 1/4·2</text>
+<text x="850" y="255" font-size="16" text-anchor="middle" fill="#222">+ 1/8·3 + 1/8·3</text>
+<text x="850" y="295" font-size="20" text-anchor="middle" fill="#1f6feb">= 1,75 bits</text>
+<text x="850" y="340" font-size="16" text-anchor="middle" fill="#222">Es la entropía H(p).</text>
+<text x="850" y="375" font-size="16" text-anchor="middle" fill="#222">Un uniforme de 4 símbolos</text>
+<text x="850" y="400" font-size="16" text-anchor="middle" fill="#222">exigiría 2 bits.</text>
+</svg>

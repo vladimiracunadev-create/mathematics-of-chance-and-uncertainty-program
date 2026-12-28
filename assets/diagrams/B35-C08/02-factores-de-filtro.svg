@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Factores de filtro de la regularización de Tikhonov</title>
+<desc>Barras agrupadas que muestran, para tres valores de lambda, cuánto de cada componente conserva el filtro sigma cuadrado entre sigma cuadrado más lambda. La componente fuerte se conserva casi entera; la débil se apaga.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La regularización apaga lo débil y conserva lo fuerte</text>
+<line x1="110" y1="440" x2="900" y2="440" stroke="#334155" stroke-width="2"/>
+<line x1="110" y1="100" x2="110" y2="440" stroke="#334155" stroke-width="2"/>
+<text x="95" y="108" font-size="16" text-anchor="end" fill="#0f172a">1,0</text>
+<text x="95" y="278" font-size="16" text-anchor="end" fill="#0f172a">0,5</text>
+<text x="95" y="445" font-size="16" text-anchor="end" fill="#0f172a">0</text>
+<line x1="105" y1="100" x2="900" y2="100" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="105" y1="270" x2="900" y2="270" stroke="#cbd5e1" stroke-width="1"/>
+<rect x="150" y="102" width="90" height="338" fill="#38bdf8" stroke="#334155" stroke-width="2"/>
+<rect x="250" y="372" width="90" height="68" fill="#f97316" stroke="#334155" stroke-width="2"/>
+<text x="195" y="92" font-size="16" text-anchor="middle" fill="#0f172a">1,0000</text>
+<text x="295" y="362" font-size="16" text-anchor="middle" fill="#0f172a">0,1999</text>
+<text x="295" y="475" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">lambda = 1e-6</text>
+<rect x="400" y="102" width="90" height="338" fill="#38bdf8" stroke="#334155" stroke-width="2"/>
+<rect x="500" y="439" width="90" height="1" fill="#f97316" stroke="#f97316" stroke-width="2"/>
+<text x="445" y="92" font-size="16" text-anchor="middle" fill="#0f172a">1,0000</text>
+<text x="545" y="425" font-size="16" text-anchor="middle" fill="#0f172a">0,0025</text>
+<text x="545" y="475" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">lambda = 1e-4</text>
+<rect x="650" y="103" width="90" height="337" fill="#38bdf8" stroke="#334155" stroke-width="2"/>
+<rect x="750" y="439" width="90" height="1" fill="#f97316" stroke="#f97316" stroke-width="2"/>
+<text x="695" y="92" font-size="16" text-anchor="middle" fill="#0f172a">0,9975</text>
+<text x="795" y="425" font-size="16" text-anchor="middle" fill="#0f172a">0,00003</text>
+<text x="795" y="475" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">lambda = 1e-2</text>
+<rect x="150" y="505" width="24" height="24" fill="#38bdf8" stroke="#334155" stroke-width="2"/>
+<text x="185" y="524" font-size="16" fill="#0f172a">componente fuerte (sigma al cuadrado = 4,002)</text>
+<rect x="560" y="505" width="24" height="24" fill="#f97316" stroke="#334155" stroke-width="2"/>
+<text x="595" y="524" font-size="16" fill="#0f172a">componente débil (sigma al cuadrado = 2,5e-7)</text>
+</svg>

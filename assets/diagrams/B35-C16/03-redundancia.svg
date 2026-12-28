@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Descomposición del largo medio en entropía y redundancia</title>
+<desc>Cuatro barras horizontales: código fijo de 3 bits y Huffman para una fuente de ocho símbolos con entropía 2,6763, y descripción con y sin memoria de una cadena binaria con entropía 1,0 y 0,4726 bits.</desc>
+<rect width="1000" height="560" fill="#ffffff"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#1b2a41">Largo medio = entropía + redundancia</text>
+<text x="150" y="85" font-size="20" fill="#1b2a41">Fuente de ocho símbolos (escala: 200 px por bit)</text>
+<rect x="150" y="105" width="535" height="60" fill="#1f6feb"/>
+<rect x="685" y="105" width="65" height="60" fill="#c0392b"/>
+<text x="417" y="142" font-size="18" text-anchor="middle" fill="#ffffff">H = 2,6763</text>
+<text x="780" y="142" font-size="18" fill="#333">fijo: 3 (sobra 0,32)</text>
+<rect x="150" y="185" width="535" height="60" fill="#1f6feb"/>
+<rect x="685" y="185" width="5" height="60" fill="#c0392b"/>
+<text x="417" y="222" font-size="18" text-anchor="middle" fill="#ffffff">H = 2,6763</text>
+<text x="710" y="222" font-size="18" fill="#333">Huffman: 2,7 (sobra 0,02)</text>
+<text x="150" y="305" font-size="20" fill="#1b2a41">Cadena binaria con memoria (misma escala)</text>
+<rect x="150" y="325" width="200" height="60" fill="#e67e22"/>
+<text x="250" y="362" font-size="18" text-anchor="middle" fill="#ffffff">orden 0: 1,0</text>
+<text x="370" y="362" font-size="18" fill="#333">ignora la memoria</text>
+<rect x="150" y="405" width="95" height="60" fill="#2e8b57"/>
+<text x="197" y="442" font-size="18" text-anchor="middle" fill="#ffffff">0,47</text>
+<text x="265" y="442" font-size="18" fill="#333">con memoria: 0,4726 (sobra 0,5274 al ignorarla)</text>
+<text x="500" y="520" font-size="18" text-anchor="middle" fill="#333">Rojo: redundancia. La memoria de la fuente es redundancia que un modelo de orden 0 no ve.</text>
+</svg>

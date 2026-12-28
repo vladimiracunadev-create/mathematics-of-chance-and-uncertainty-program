@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Atenuación de la pendiente por errores en la variable explicativa</title>
+<desc>Gráfico con la desviación del error de medida de x en el eje horizontal, de 0 a 2, y la pendiente estimada en el vertical. La curva teórica 2 entre 1 más su al cuadrado baja de 2 a 0,4. Cuatro puntos simulados, 1,997, 1,601, 1,005 y 0,397, caen sobre la curva. La pendiente verdadera es 2.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">El error en x encoge la pendiente hacia cero</text>
+<rect x="120" y="110" width="780" height="360" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<line x1="120" y1="130" x2="900" y2="130" stroke="#16a34a" stroke-width="3" stroke-dasharray="10 6"/>
+<text x="890" y="144" font-size="16" text-anchor="end" fill="#166534">pendiente verdadera = 2</text>
+<text x="108" y="476" font-size="16" text-anchor="end" fill="#475569">0</text>
+<text x="108" y="301" font-size="16" text-anchor="end" fill="#475569">1</text>
+<text x="108" y="136" font-size="16" text-anchor="end" fill="#475569">2</text>
+<line x1="120" y1="300" x2="900" y2="300" stroke="#e2e8f0" stroke-width="1"/>
+<text x="120" y="495" font-size="16" text-anchor="middle" fill="#475569">0</text>
+<text x="315" y="495" font-size="16" text-anchor="middle" fill="#475569">0,5</text>
+<text x="510" y="495" font-size="16" text-anchor="middle" fill="#475569">1</text>
+<text x="705" y="495" font-size="16" text-anchor="middle" fill="#475569">1,5</text>
+<text x="900" y="495" font-size="16" text-anchor="middle" fill="#475569">2</text>
+<text x="510" y="525" font-size="18" text-anchor="middle" fill="#0f172a">desviación típica del error de medida en x</text>
+<text x="40" y="290" font-size="18" text-anchor="middle" fill="#0f172a" transform="rotate(-90 40 290)">pendiente estimada</text>
+<polyline fill="none" stroke="#2563eb" stroke-width="4" points="120,130 159,133 198,143 237,158 276,177 315,198 354,220 393,242 432,263 471,282 510,300 549,316 588,331 627,344 666,355 705,365 744,374 783,383 822,390 861,396 900,402"/>
+<circle cx="120" cy="131" r="8" fill="#dc2626"/>
+<circle cx="315" cy="198" r="8" fill="#dc2626"/>
+<circle cx="510" cy="299" r="8" fill="#dc2626"/>
+<circle cx="900" cy="403" r="8" fill="#dc2626"/>
+<rect x="540" y="150" width="340" height="70" rx="8" fill="#ffffff" stroke="#334155" stroke-width="1"/>
+<line x1="555" y1="175" x2="595" y2="175" stroke="#2563eb" stroke-width="4"/>
+<text x="605" y="181" font-size="16" fill="#0f172a">teoría: 2 / (1 + s²)</text>
+<circle cx="575" cy="203" r="8" fill="#dc2626"/>
+<text x="605" y="209" font-size="16" fill="#0f172a">simulación (20000 pares)</text>
+</svg>

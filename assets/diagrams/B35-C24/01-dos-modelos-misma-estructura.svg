@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Dos mecanismos distintos con las mismas autocovarianzas</title>
+<desc>Dos cajas, el modelo A con theta 0,5 y desviación 2, y el modelo B con theta 2 y desviación 1, apuntan a una misma caja central con varianza 5, covarianza de retardo uno igual a 2 y correlación 0,4. Debajo, una tabla con la densidad espectral en cuatro frecuencias, idéntica para ambos modelos.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Dos causas, una misma huella de segundo orden</text>
+<rect x="40" y="70" width="360" height="110" rx="10" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="220" y="105" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Modelo A</text>
+<text x="220" y="135" font-size="18" text-anchor="middle" fill="#0f172a">x(t) = e(t) + 0,5 e(t−1)</text>
+<text x="220" y="163" font-size="18" text-anchor="middle" fill="#0f172a">desviación de e = 2</text>
+<rect x="600" y="70" width="360" height="110" rx="10" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="780" y="105" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Modelo B</text>
+<text x="780" y="135" font-size="18" text-anchor="middle" fill="#0f172a">x(t) = e(t) + 2 e(t−1)</text>
+<text x="780" y="163" font-size="18" text-anchor="middle" fill="#0f172a">desviación de e = 1</text>
+<path d="M220 185 L220 215 L500 215 M780 185 L780 215 L500 215 M500 215 L500 235" fill="none" stroke="#334155" stroke-width="2"/>
+<polygon points="490,235 510,235 500,252" fill="#334155"/>
+<rect x="170" y="255" width="660" height="80" rx="10" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="500" y="287" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Misma huella: varianza 5, covarianza 2, correlación 0,4</text>
+<text x="500" y="318" font-size="18" text-anchor="middle" fill="#0f172a">Ninguna serie gaussiana permite distinguir A de B</text>
+<text x="500" y="372" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Densidad espectral (idéntica en las cuatro frecuencias)</text>
+<rect x="140" y="385" width="720" height="40" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="230" y="411" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">frecuencia</text>
+<text x="430" y="411" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">modelo A</text>
+<text x="600" y="411" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">modelo B</text>
+<rect x="140" y="425" width="720" height="34" fill="#ffffff" stroke="#334155" stroke-width="1"/>
+<text x="230" y="449" font-size="18" text-anchor="middle" fill="#0f172a">0</text>
+<text x="430" y="449" font-size="18" text-anchor="middle" fill="#0f172a">9,0000</text>
+<text x="600" y="449" font-size="18" text-anchor="middle" fill="#0f172a">9,0000</text>
+<rect x="140" y="459" width="720" height="34" fill="#ffffff" stroke="#334155" stroke-width="1"/>
+<text x="230" y="483" font-size="18" text-anchor="middle" fill="#0f172a">π/4</text>
+<text x="430" y="483" font-size="18" text-anchor="middle" fill="#0f172a">7,8284</text>
+<text x="600" y="483" font-size="18" text-anchor="middle" fill="#0f172a">7,8284</text>
+<rect x="140" y="493" width="720" height="34" fill="#ffffff" stroke="#334155" stroke-width="1"/>
+<text x="230" y="517" font-size="18" text-anchor="middle" fill="#0f172a">π/2 y π</text>
+<text x="430" y="517" font-size="18" text-anchor="middle" fill="#0f172a">5,0000 y 1,0000</text>
+<text x="600" y="517" font-size="18" text-anchor="middle" fill="#0f172a">5,0000 y 1,0000</text>
+</svg>

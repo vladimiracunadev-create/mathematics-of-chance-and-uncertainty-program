@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Factores de filtro de Tikhonov</title>
+<desc>Gráfico con eje horizontal logarítmico de valor singular s y eje vertical del factor s al cuadrado entre s al cuadrado más lambda. Dos curvas en S, para lambda 0,0001 y lambda 0,0000001, y dos marcas verticales en los valores singulares 0,00005 y 2,00005 del ejemplo.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cada componente se deja pasar o se apaga</text>
+<rect x="120" y="120" width="780" height="350" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<line x1="120" y1="295" x2="900" y2="295" stroke="#cbd5e1" stroke-width="1"/>
+<text x="108" y="476" font-size="16" text-anchor="end" fill="#475569">0</text>
+<text x="108" y="301" font-size="16" text-anchor="end" fill="#475569">0,5</text>
+<text x="108" y="126" font-size="16" text-anchor="end" fill="#475569">1</text>
+<text x="120" y="495" font-size="16" text-anchor="middle" fill="#475569">10⁻⁵</text>
+<text x="380" y="495" font-size="16" text-anchor="middle" fill="#475569">10⁻³</text>
+<text x="640" y="495" font-size="16" text-anchor="middle" fill="#475569">10⁻¹</text>
+<text x="900" y="495" font-size="16" text-anchor="middle" fill="#475569">10</text>
+<text x="510" y="525" font-size="18" text-anchor="middle" fill="#0f172a">valor singular s (escala logarítmica)</text>
+<text x="40" y="300" font-size="18" text-anchor="middle" fill="#0f172a" transform="rotate(-90 40 300)">factor de filtro</text>
+<polyline fill="none" stroke="#2563eb" stroke-width="4" points="120,470 146,470 172,470 198,470 224,470 250,470 276,470 302,470 328,469 354,469 380,467 406,461 432,449 458,422 484,370 510,295 536,220 562,168 588,141 614,129 640,123 666,121 692,121 718,120 744,120 770,120 796,120 822,120 848,120 874,120 900,120"/>
+<polyline fill="none" stroke="#dc2626" stroke-width="4" points="120,470 146,469 172,468 198,465 224,457 250,438 276,400 302,335 328,255 354,190 380,152 406,133 432,125 458,122 484,121 510,120 536,120 562,120 588,120 614,120 640,120 666,120 692,120 718,120 744,120 770,120 796,120 822,120 848,120 874,120 900,120"/>
+<line x1="211" y1="120" x2="211" y2="470" stroke="#16a34a" stroke-width="3" stroke-dasharray="8 6"/>
+<line x1="809" y1="120" x2="809" y2="470" stroke="#16a34a" stroke-width="3" stroke-dasharray="8 6"/>
+<text x="220" y="165" font-size="16" fill="#166534">s₂ = 0,00005</text>
+<text x="800" y="165" font-size="16" text-anchor="end" fill="#166534">s₁ = 2,00005</text>
+<rect x="560" y="320" width="320" height="62" rx="8" fill="#ffffff" stroke="#334155" stroke-width="1"/>
+<line x1="575" y1="341" x2="615" y2="341" stroke="#2563eb" stroke-width="4"/>
+<text x="625" y="347" font-size="16" fill="#0f172a">λ = 0,0001 (apaga s₂)</text>
+<line x1="575" y1="367" x2="615" y2="367" stroke="#dc2626" stroke-width="4"/>
+<text x="625" y="373" font-size="16" fill="#0f172a">λ = 0,0000001 (deja pasar un 2 %)</text>
+</svg>

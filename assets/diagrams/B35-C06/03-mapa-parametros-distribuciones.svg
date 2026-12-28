@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Identificable frente a no identificable como mapas</title>
+<desc>A la izquierda, un modelo identificable donde cada parámetro lleva a una distribución distinta; a la derecha, un modelo no identificable donde varios parámetros, como theta 0,5 y theta -0,5 en p = theta al cuadrado, llevan a la misma distribución.</desc>
+<rect width="1000" height="560" fill="#ffffff"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#1b2a41">Parámetros que se pueden distinguir y parámetros que no</text>
+<text x="240" y="90" font-size="20" text-anchor="middle" fill="#2e8b57">Identificable: p de una moneda</text>
+<text x="760" y="90" font-size="20" text-anchor="middle" fill="#c0392b">No identificable: p = theta al cuadrado</text>
+<rect x="40" y="120" width="120" height="360" rx="10" fill="#eaf2ff" stroke="#1f6feb" stroke-width="2"/>
+<rect x="320" y="120" width="120" height="360" rx="10" fill="#e8f7ee" stroke="#2e8b57" stroke-width="2"/>
+<text x="100" y="150" font-size="16" text-anchor="middle" fill="#222">parámetros</text>
+<text x="380" y="150" font-size="16" text-anchor="middle" fill="#222">distribuciones</text>
+<circle cx="100" cy="220" r="8" fill="#1f6feb"/><text x="100" y="205" font-size="16" text-anchor="middle" fill="#222">p = 0,3</text>
+<circle cx="100" cy="320" r="8" fill="#1f6feb"/><text x="100" y="305" font-size="16" text-anchor="middle" fill="#222">p = 0,5</text>
+<circle cx="100" cy="420" r="8" fill="#1f6feb"/><text x="100" y="405" font-size="16" text-anchor="middle" fill="#222">p = 0,7</text>
+<circle cx="380" cy="220" r="8" fill="#2e8b57"/><text x="380" y="205" font-size="16" text-anchor="middle" fill="#222">B(0,3)</text>
+<circle cx="380" cy="320" r="8" fill="#2e8b57"/><text x="380" y="305" font-size="16" text-anchor="middle" fill="#222">B(0,5)</text>
+<circle cx="380" cy="420" r="8" fill="#2e8b57"/><text x="380" y="405" font-size="16" text-anchor="middle" fill="#222">B(0,7)</text>
+<line x1="108" y1="220" x2="372" y2="220" stroke="#333" stroke-width="2"/>
+<line x1="108" y1="320" x2="372" y2="320" stroke="#333" stroke-width="2"/>
+<line x1="108" y1="420" x2="372" y2="420" stroke="#333" stroke-width="2"/>
+<text x="240" y="520" font-size="16" text-anchor="middle" fill="#222">una flecha por distribución: se puede invertir</text>
+<rect x="560" y="120" width="120" height="360" rx="10" fill="#eaf2ff" stroke="#1f6feb" stroke-width="2"/>
+<rect x="840" y="120" width="120" height="360" rx="10" fill="#fdecea" stroke="#c0392b" stroke-width="2"/>
+<text x="620" y="150" font-size="16" text-anchor="middle" fill="#222">parámetros</text>
+<text x="900" y="150" font-size="16" text-anchor="middle" fill="#222">distribuciones</text>
+<circle cx="620" cy="230" r="8" fill="#1f6feb"/><text x="620" y="215" font-size="16" text-anchor="middle" fill="#222">theta = 0,5</text>
+<circle cx="620" cy="410" r="8" fill="#1f6feb"/><text x="620" y="395" font-size="16" text-anchor="middle" fill="#222">theta = -0,5</text>
+<circle cx="900" cy="320" r="8" fill="#c0392b"/><text x="900" y="305" font-size="16" text-anchor="middle" fill="#222">B(0,25)</text>
+<line x1="628" y1="230" x2="892" y2="320" stroke="#333" stroke-width="2"/>
+<line x1="628" y1="410" x2="892" y2="320" stroke="#333" stroke-width="2"/>
+<text x="760" y="520" font-size="16" text-anchor="middle" fill="#222">dos flechas a la misma distribución: no se puede invertir</text>
+</svg>

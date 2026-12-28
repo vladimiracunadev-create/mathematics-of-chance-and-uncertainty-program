@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Longitudes de código según el modelo</title>
+<desc>Tabla gráfica de cuatro estados del cielo con su probabilidad verdadera y las longitudes en bits que asignan tres modelos; el coste medio se pondera con la probabilidad verdadera.</desc>
+<rect width="1000" height="560" fill="#ffffff"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#1b2a41">La longitud la fija el modelo; el promedio lo fija la realidad</text>
+<rect x="40" y="80" width="920" height="50" fill="#1b2a41"/>
+<text x="140" y="112" font-size="18" text-anchor="middle" fill="#ffffff">Estado</text>
+<text x="300" y="112" font-size="18" text-anchor="middle" fill="#ffffff">p verdadera</text>
+<text x="500" y="112" font-size="18" text-anchor="middle" fill="#ffffff">Modelo p (bits)</text>
+<text x="700" y="112" font-size="18" text-anchor="middle" fill="#ffffff">Uniforme (bits)</text>
+<text x="880" y="112" font-size="18" text-anchor="middle" fill="#ffffff">Invertido (bits)</text>
+<g font-size="18" fill="#222" text-anchor="middle">
+<rect x="40" y="130" width="920" height="60" fill="#eaf2ff"/>
+<text x="140" y="168">despejado</text><text x="300" y="168">1/2</text><text x="500" y="168">1</text><text x="700" y="168">2</text><text x="880" y="168">3</text>
+<rect x="40" y="190" width="920" height="60" fill="#ffffff"/>
+<text x="140" y="228">parcial</text><text x="300" y="228">1/4</text><text x="500" y="228">2</text><text x="700" y="228">2</text><text x="880" y="228">3</text>
+<rect x="40" y="250" width="920" height="60" fill="#eaf2ff"/>
+<text x="140" y="288">nublado</text><text x="300" y="288">1/8</text><text x="500" y="288">3</text><text x="700" y="288">2</text><text x="880" y="288">2</text>
+<rect x="40" y="310" width="920" height="60" fill="#ffffff"/>
+<text x="140" y="348">lluvioso</text><text x="300" y="348">1/8</text><text x="500" y="348">3</text><text x="700" y="348">2</text><text x="880" y="348">1</text>
+</g>
+<rect x="40" y="390" width="920" height="70" fill="#fff4e5" stroke="#e67e22" stroke-width="2"/>
+<text x="140" y="432" font-size="18" text-anchor="middle" fill="#222">Promedio</text>
+<text x="500" y="432" font-size="20" text-anchor="middle" fill="#1f6feb">1,75</text>
+<text x="700" y="432" font-size="20" text-anchor="middle" fill="#e67e22">2,00</text>
+<text x="880" y="432" font-size="20" text-anchor="middle" fill="#c0392b">2,625</text>
+<text x="500" y="500" font-size="18" text-anchor="middle" fill="#333">Cada promedio pondera las longitudes con la columna «p verdadera».</text>
+<text x="500" y="530" font-size="18" text-anchor="middle" fill="#333">Un modelo que asigna poca probabilidad a lo frecuente se paga caro.</text>
+</svg>

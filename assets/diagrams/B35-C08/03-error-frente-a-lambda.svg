@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Error y residuo frente al parámetro de regularización</title>
+<desc>Gráfico en escala logarítmica para la matriz de Hilbert de orden seis: el error de la solución baja hasta un mínimo cerca de lambda igual a diez a la menos cinco y luego sube; el residuo crece de forma monótona con lambda.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">El error tiene forma de U; el residuo solo sube</text>
+<line x1="100" y1="480" x2="880" y2="480" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="100" x2="100" y2="480" stroke="#334155" stroke-width="2"/>
+<text x="490" y="530" font-size="16" text-anchor="middle" fill="#0f172a">lambda (escala logarítmica, de 1e-12 a 1)</text>
+<text x="100" y="505" font-size="16" text-anchor="middle" fill="#0f172a">1e-12</text>
+<text x="360" y="505" font-size="16" text-anchor="middle" fill="#0f172a">1e-8</text>
+<text x="620" y="505" font-size="16" text-anchor="middle" fill="#0f172a">1e-4</text>
+<text x="880" y="505" font-size="16" text-anchor="middle" fill="#0f172a">1</text>
+<line x1="360" y1="100" x2="360" y2="480" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="620" y1="100" x2="620" y2="480" stroke="#e2e8f0" stroke-width="1"/>
+<polyline fill="none" stroke="#dc2626" stroke-width="4" points="100,131 165,181 230,204 295,279 360,382 425,434 490,450 555,458 620,451 685,425 750,416 815,415 880,396"/>
+<polyline fill="none" stroke="#2563eb" stroke-width="4" points="100,474 165,473 230,472 295,468 360,466 425,466 490,466 555,465 620,436 685,387 750,342 815,229 880,122"/>
+<circle cx="555" cy="458" r="9" fill="#dc2626" stroke="#0f172a" stroke-width="2"/>
+<text x="555" y="425" font-size="16" text-anchor="middle" fill="#0f172a">mínimo del error</text>
+<text x="555" y="445" font-size="16" text-anchor="middle" fill="#0f172a">0,1567</text>
+<text x="205" y="120" font-size="16" fill="#dc2626" font-weight="bold">error: 104,55 con lambda = 1e-12</text>
+<text x="520" y="300" font-size="16" fill="#2563eb" font-weight="bold">residuo: 0,00089 a 0,64</text>
+<text x="520" y="322" font-size="16" fill="#2563eb">(escala vertical propia)</text>
+<rect x="650" y="60" width="26" height="6" fill="#dc2626"/>
+<text x="686" y="68" font-size="16" fill="#0f172a">error de x</text>
+<rect x="790" y="60" width="26" height="6" fill="#2563eb"/>
+<text x="826" y="68" font-size="16" fill="#0f172a">residuo</text>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Presupuesto de Kraft de tres códigos</title>
+<desc>Tres barras horizontales de longitud 1 que representan el presupuesto de Kraft: el código del observatorio lo gasta entero (0,5 + 0,25 + 0,125 + 0,125); el código con longitudes redondeadas para un dado usa solo 0,75; el de la moneda sesgada usa 0,5625.</desc>
+<rect width="1000" height="560" fill="#ffffff"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#1b2a41">Cada palabra de código gasta 2 elevado a menos su longitud</text>
+<text x="40" y="115" font-size="18" fill="#222">Observatorio</text>
+<text x="40" y="135" font-size="16" fill="#555">longitudes 1, 2, 3, 3</text>
+<rect x="240" y="90" width="360" height="50" fill="#1f6feb"/>
+<rect x="600" y="90" width="180" height="50" fill="#2e8b57"/>
+<rect x="780" y="90" width="90" height="50" fill="#e67e22"/>
+<rect x="870" y="90" width="90" height="50" fill="#c0392b"/>
+<text x="420" y="122" font-size="18" text-anchor="middle" fill="#ffffff">1/2</text>
+<text x="690" y="122" font-size="18" text-anchor="middle" fill="#ffffff">1/4</text>
+<text x="825" y="122" font-size="16" text-anchor="middle" fill="#ffffff">1/8</text>
+<text x="915" y="122" font-size="16" text-anchor="middle" fill="#ffffff">1/8</text>
+<text x="240" y="170" font-size="16" fill="#222">Suma = 1: presupuesto completo, código sin desperdicio</text>
+<text x="40" y="255" font-size="18" fill="#222">Dado justo</text>
+<text x="40" y="275" font-size="16" fill="#555">longitudes 3 en las seis caras</text>
+<rect x="240" y="230" width="540" height="50" fill="#1f6feb"/>
+<rect x="780" y="230" width="180" height="50" fill="#dddddd" stroke="#999" stroke-dasharray="6 4"/>
+<text x="510" y="262" font-size="18" text-anchor="middle" fill="#ffffff">6 × 1/8 = 0,75</text>
+<text x="870" y="262" font-size="16" text-anchor="middle" fill="#555">sobra 0,25</text>
+<text x="240" y="310" font-size="16" fill="#222">Suma = 0,75: hay espacio para acortar palabras (Huffman usa 2 y 3 bits)</text>
+<text x="40" y="395" font-size="18" fill="#222">Moneda 0,9 / 0,1</text>
+<text x="40" y="415" font-size="16" fill="#555">longitudes 1 y 4</text>
+<rect x="240" y="370" width="360" height="50" fill="#1f6feb"/>
+<rect x="600" y="370" width="45" height="50" fill="#e67e22"/>
+<rect x="645" y="370" width="315" height="50" fill="#dddddd" stroke="#999" stroke-dasharray="6 4"/>
+<text x="420" y="402" font-size="18" text-anchor="middle" fill="#ffffff">1/2</text>
+<text x="800" y="402" font-size="16" text-anchor="middle" fill="#555">sobra 0,4375</text>
+<text x="240" y="450" font-size="16" fill="#222">Suma = 0,5625: un código mucho mejor cabe en el presupuesto</text>
+<text x="500" y="520" font-size="18" text-anchor="middle" fill="#333">Un código sin prefijos exige que la suma sea como mucho 1 (desigualdad de Kraft).</text>
+</svg>

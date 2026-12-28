@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Información que conserva cada resumen de la observación</title>
+<desc>Barras horizontales con la información de X sobre distintos resúmenes Z de la observación Y, con X de tres bits: la identidad conserva 1,6290; agrupar de a dos conserva 1,2781; separar mitad alta y baja conserva 0,6390; la paridad conserva 0,0290; una constante conserva 0.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cualquier resumen de Y conserva a lo sumo lo que Y sabía de X</text>
+<line x1="340" y1="90" x2="340" y2="410" stroke="#334155" stroke-width="2"/>
+<line x1="540" y1="90" x2="540" y2="410" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="740" y1="90" x2="740" y2="410" stroke="#cbd5e1" stroke-width="1"/>
+<text x="340" y="432" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<text x="540" y="432" font-size="16" text-anchor="middle" fill="#0f172a">1 bit</text>
+<text x="740" y="432" font-size="16" text-anchor="middle" fill="#0f172a">2 bits</text>
+<text x="320" y="130" font-size="18" text-anchor="end" fill="#0f172a">Z = Y (identidad)</text>
+<rect x="340" y="105" width="326" height="40" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="680" y="132" font-size="18" fill="#0f172a">1,6290</text>
+<text x="320" y="200" font-size="18" text-anchor="end" fill="#0f172a">Z = Y // 2</text>
+<rect x="340" y="175" width="256" height="40" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="610" y="202" font-size="18" fill="#0f172a">1,2781</text>
+<text x="320" y="270" font-size="18" text-anchor="end" fill="#0f172a">Z = Y // 4</text>
+<rect x="340" y="245" width="128" height="40" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="480" y="272" font-size="18" fill="#0f172a">0,6390</text>
+<text x="320" y="340" font-size="18" text-anchor="end" fill="#0f172a">Z = Y % 2</text>
+<rect x="340" y="315" width="6" height="40" fill="#dc2626" stroke="#334155" stroke-width="2"/>
+<text x="360" y="342" font-size="18" fill="#0f172a">0,0290</text>
+<text x="320" y="395" font-size="18" text-anchor="end" fill="#0f172a">Z = constante</text>
+<text x="360" y="395" font-size="18" fill="#0f172a">0</text>
+<rect x="60" y="455" width="880" height="85" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+<text x="500" y="487" font-size="18" text-anchor="middle" fill="#0f172a">X tiene 3 bits y Y ve 1,6290 de ellos. Cualquier función Z de Y conserva igual o menos.</text>
+<text x="500" y="515" font-size="18" text-anchor="middle" fill="#0f172a">La paridad de Y casi no informa, aunque Y sí: importa qué se descarta.</text>
+</svg>

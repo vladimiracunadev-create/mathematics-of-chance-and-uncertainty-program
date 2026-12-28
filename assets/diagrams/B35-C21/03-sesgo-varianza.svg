@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Sesgo y varianza frente a lambda</title>
+<desc>Gráfico logarítmico con lambda en el eje horizontal, de 10 a la menos 8 hasta 10 a la menos 1, y el error en el eje vertical. La varianza baja al aumentar lambda, el sesgo al cuadrado sube a partir de lambda 0,0001 y el error cuadrático medio tiene su mínimo cerca de lambda 0,001.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">El compromiso entre sesgo y varianza</text>
+<rect x="120" y="110" width="780" height="360" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="108" y="476" font-size="16" text-anchor="end" fill="#475569">10⁻⁹</text>
+<text x="108" y="296" font-size="16" text-anchor="end" fill="#475569">10⁻³</text>
+<text x="108" y="116" font-size="16" text-anchor="end" fill="#475569">10³</text>
+<line x1="120" y1="290" x2="900" y2="290" stroke="#e2e8f0" stroke-width="1"/>
+<text x="120" y="495" font-size="16" text-anchor="middle" fill="#475569">10⁻⁸</text>
+<text x="454" y="495" font-size="16" text-anchor="middle" fill="#475569">10⁻⁵</text>
+<text x="789" y="495" font-size="16" text-anchor="middle" fill="#475569">10⁻²</text>
+<text x="510" y="525" font-size="18" text-anchor="middle" fill="#0f172a">λ (escala logarítmica)</text>
+<text x="40" y="290" font-size="18" text-anchor="middle" fill="#0f172a" transform="rotate(-90 40 290)">error (escala logarítmica)</text>
+<polyline fill="none" stroke="#dc2626" stroke-width="4" points="120,164 231,219 343,278 454,338 566,389 677,398 789,398 900,399"/>
+<polyline fill="none" stroke="#2563eb" stroke-width="4" points="120,296 231,351 343,408 454,451 566,457 677,407 789,347 900,288"/>
+<polyline fill="none" stroke="#16a34a" stroke-width="4" stroke-dasharray="10 6" points="120,164 231,219 343,278 454,338 566,389 677,393 789,347 900,288"/>
+<circle cx="677" cy="393" r="9" fill="none" stroke="#16a34a" stroke-width="3"/>
+<text x="677" y="437" font-size="16" text-anchor="middle" fill="#166534">mínimo del error</text>
+<rect x="580" y="125" width="300" height="102" rx="8" fill="#ffffff" stroke="#334155" stroke-width="1"/>
+<line x1="595" y1="150" x2="635" y2="150" stroke="#dc2626" stroke-width="4"/>
+<text x="645" y="156" font-size="16" fill="#0f172a">varianza</text>
+<line x1="595" y1="182" x2="635" y2="182" stroke="#2563eb" stroke-width="4"/>
+<text x="645" y="188" font-size="16" fill="#0f172a">sesgo al cuadrado</text>
+<line x1="595" y1="214" x2="635" y2="214" stroke="#16a34a" stroke-width="4" stroke-dasharray="10 6"/>
+<text x="645" y="220" font-size="16" fill="#0f172a">error total (suma)</text>
+</svg>

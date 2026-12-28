@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Promediar reduce el error aleatorio pero no el sesgo</title>
+<desc>Gráfico logarítmico con el número de lecturas n en el eje horizontal y el error en el vertical. La desviación de la media baja como uno entre raíz de n, de 0,997 con una lectura a 0,031 con mil lecturas. El sesgo sistemático de 0,30 es una línea horizontal. El error total se aplana en torno a 0,30.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Más lecturas no corrigen un sesgo</text>
+<rect x="120" y="110" width="780" height="360" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="108" y="476" font-size="16" text-anchor="end" fill="#475569">0,01</text>
+<text x="108" y="332" font-size="16" text-anchor="end" fill="#475569">0,1</text>
+<text x="108" y="188" font-size="16" text-anchor="end" fill="#475569">1</text>
+<line x1="120" y1="326" x2="900" y2="326" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="120" y1="182" x2="900" y2="182" stroke="#e2e8f0" stroke-width="1"/>
+<text x="120" y="495" font-size="16" text-anchor="middle" fill="#475569">1</text>
+<text x="380" y="495" font-size="16" text-anchor="middle" fill="#475569">10</text>
+<text x="640" y="495" font-size="16" text-anchor="middle" fill="#475569">100</text>
+<text x="900" y="495" font-size="16" text-anchor="middle" fill="#475569">1000</text>
+<text x="510" y="525" font-size="18" text-anchor="middle" fill="#0f172a">número de lecturas n (escala logarítmica)</text>
+<text x="40" y="290" font-size="18" text-anchor="middle" fill="#0f172a" transform="rotate(-90 40 290)">error (escala logarítmica)</text>
+<line x1="120" y1="257" x2="900" y2="257" stroke="#dc2626" stroke-width="4" stroke-dasharray="10 6"/>
+<polyline fill="none" stroke="#2563eb" stroke-width="4" points="120,182 277,224 433,269 640,323 900,399"/>
+<polyline fill="none" stroke="#16a34a" stroke-width="4" points="120,179 277,215 433,241 640,254 900,257"/>
+<circle cx="120" cy="182" r="6" fill="#2563eb"/>
+<circle cx="277" cy="224" r="6" fill="#2563eb"/>
+<circle cx="433" cy="269" r="6" fill="#2563eb"/>
+<circle cx="640" cy="323" r="6" fill="#2563eb"/>
+<circle cx="900" cy="399" r="6" fill="#2563eb"/>
+<rect x="470" y="125" width="410" height="102" rx="8" fill="#ffffff" stroke="#334155" stroke-width="1"/>
+<line x1="485" y1="150" x2="525" y2="150" stroke="#2563eb" stroke-width="4"/>
+<text x="535" y="156" font-size="16" fill="#0f172a">desviación de la media (aleatorio)</text>
+<line x1="485" y1="182" x2="525" y2="182" stroke="#dc2626" stroke-width="4" stroke-dasharray="10 6"/>
+<text x="535" y="188" font-size="16" fill="#0f172a">sesgo sistemático = 0,30</text>
+<line x1="485" y1="214" x2="525" y2="214" stroke="#16a34a" stroke-width="4"/>
+<text x="535" y="220" font-size="16" fill="#0f172a">error total (se suman en cuadratura)</text>
+</svg>

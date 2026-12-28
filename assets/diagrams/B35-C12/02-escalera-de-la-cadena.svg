@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Regla de la cadena para cuatro variables</title>
+<desc>Una barra de 3,4544 bits dividida en cuatro tramos, los términos H de X1, H de X2 dado X1, H de X3 dado X1 y X2, y H de X4 dado las tres anteriores. Debajo, la suma de las entropías marginales, 3,8607 bits, que es una cota superior.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La incertidumbre se acumula por etapas, y cada etapa pesa menos</text>
+<text x="100" y="105" font-size="18" fill="#0f172a" font-weight="bold">H(X1,X2,X3,X4) = 3,4544 bits</text>
+<rect x="100" y="120" width="197" height="90" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<rect x="297" y="120" width="196" height="90" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<rect x="493" y="120" width="173" height="90" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<rect x="666" y="120" width="125" height="90" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="198" y="170" font-size="18" text-anchor="middle" fill="#0f172a">0,9856</text>
+<text x="395" y="170" font-size="18" text-anchor="middle" fill="#0f172a">0,9788</text>
+<text x="580" y="170" font-size="18" text-anchor="middle" fill="#0f172a">0,8633</text>
+<text x="728" y="170" font-size="18" text-anchor="middle" fill="#0f172a">0,6267</text>
+<text x="198" y="240" font-size="16" text-anchor="middle" fill="#0f172a">H(X1)</text>
+<text x="395" y="240" font-size="16" text-anchor="middle" fill="#0f172a">H(X2|X1)</text>
+<text x="580" y="240" font-size="16" text-anchor="middle" fill="#0f172a">H(X3|X1,X2)</text>
+<text x="728" y="240" font-size="16" text-anchor="middle" fill="#0f172a">H(X4|X1,X2,X3)</text>
+<text x="100" y="325" font-size="18" fill="#0f172a" font-weight="bold">Suma de H(Xk) por separado = 3,8607 bits</text>
+<rect x="100" y="340" width="772" height="90" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="486" y="392" font-size="18" text-anchor="middle" fill="#0f172a">cota superior: ignora lo que cada variable dice de las otras</text>
+<rect x="100" y="470" width="772" height="70" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+<text x="486" y="500" font-size="18" text-anchor="middle" fill="#0f172a">Diferencia: 3,8607 - 3,4544 = 0,4063 bits de dependencia entre las cuatro variables</text>
+<text x="486" y="525" font-size="16" text-anchor="middle" fill="#475569">Escala: 200 píxeles por bit.</text>
+</svg>

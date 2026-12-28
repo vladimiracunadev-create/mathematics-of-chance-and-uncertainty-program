@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>A priori, verosimilitud y a posteriori en una dimensión</title>
+<desc>Tres curvas de campana sobre un eje de parámetro x: un a priori ancho centrado en cero con desviación 0,5, una verosimilitud estrecha centrada en 1 con desviación 0,1 y un a posteriori todavía más estrecho centrado en 0,9615, muy cerca de la verosimilitud.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Las creencias se actualizan con los datos</text>
+<rect x="100" y="90" width="800" height="360" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="450" x2="900" y2="450" stroke="#334155" stroke-width="2"/>
+<polyline fill="none" stroke="#2563eb" stroke-width="4" points="100,442 113,440 127,438 140,436 153,434 167,431 180,428 193,425 207,421 220,418 233,414 247,411 260,407 273,404 287,401 300,398 313,396 327,394 340,392 353,391 367,391 380,391 393,392 407,394 420,396 433,398 447,401 460,404 473,407 487,411 500,414 513,418 527,421 540,425 553,428 567,431 580,434 593,436 607,438 620,440 633,442 647,444 660,445 673,446 687,447 700,447 713,448 727,448 740,449 753,449 767,449 780,450 793,450 807,450 820,450 833,450 847,450 860,450 873,450 887,450 900,450"/>
+<polyline fill="none" stroke="#d97706" stroke-width="4" points="527,450 540,449 553,447 567,437 580,410 593,355 607,272 620,191 633,156 647,191 660,272 673,355 687,410 700,437 713,447 727,449 740,450"/>
+<polyline fill="none" stroke="#16a34a" stroke-width="4" stroke-dasharray="10 6" points="540,448 553,441 567,421 580,373 593,293 607,204 620,152 633,172 647,250 660,339 673,403 687,434 700,446 713,449 727,450"/>
+<line x1="633" y1="450" x2="633" y2="456" stroke="#334155" stroke-width="2"/>
+<line x1="367" y1="450" x2="367" y2="456" stroke="#334155" stroke-width="2"/>
+<text x="367" y="478" font-size="16" text-anchor="middle" fill="#475569">0</text>
+<text x="633" y="478" font-size="16" text-anchor="middle" fill="#475569">1</text>
+<text x="100" y="478" font-size="16" text-anchor="middle" fill="#475569">−1</text>
+<text x="900" y="478" font-size="16" text-anchor="middle" fill="#475569">2</text>
+<text x="500" y="505" font-size="18" text-anchor="middle" fill="#0f172a">valor del parámetro x</text>
+<rect x="130" y="110" width="300" height="130" rx="8" fill="#ffffff" stroke="#334155" stroke-width="1"/>
+<line x1="145" y1="140" x2="185" y2="140" stroke="#2563eb" stroke-width="4"/>
+<text x="195" y="146" font-size="16" fill="#0f172a">a priori N(0; 0,5²)</text>
+<line x1="145" y1="175" x2="185" y2="175" stroke="#d97706" stroke-width="4"/>
+<text x="195" y="181" font-size="16" fill="#0f172a">verosimilitud, centro en 1</text>
+<line x1="145" y1="210" x2="185" y2="210" stroke="#16a34a" stroke-width="4" stroke-dasharray="10 6"/>
+<text x="195" y="216" font-size="16" fill="#0f172a">a posteriori, media 0,9615</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#475569">Datos: a = 1, y = 1, ruido 0,1. La posterior queda entre ambas, mucho más cerca de la verosimilitud.</text>
+</svg>

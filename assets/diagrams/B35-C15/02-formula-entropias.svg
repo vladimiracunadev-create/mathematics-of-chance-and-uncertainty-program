@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Dos caminos al mismo número: entropías y divergencias KL</title>
+<desc>Esquema de P y Q que se mezclan en M; a la izquierda el cálculo como entropía de la mezcla menos la media de entropías, a la derecha como media de dos divergencias KL hacia M. Ambos dan 0,038 bits.</desc>
+<rect width="1000" height="560" fill="#ffffff"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#1b2a41">Dos caminos para calcular la JSD</text>
+<rect x="60" y="70" width="180" height="60" rx="8" fill="#dbe8fb" stroke="#1f6feb" stroke-width="2"/>
+<text x="150" y="108" font-size="20" text-anchor="middle" fill="#1b2a41">P</text>
+<rect x="760" y="70" width="180" height="60" rx="8" fill="#fde7d3" stroke="#e67e22" stroke-width="2"/>
+<text x="850" y="108" font-size="20" text-anchor="middle" fill="#1b2a41">Q</text>
+<rect x="390" y="150" width="220" height="60" rx="8" fill="#d9f0e2" stroke="#2e8b57" stroke-width="2"/>
+<text x="500" y="188" font-size="20" text-anchor="middle" fill="#1b2a41">M = (P + Q) / 2</text>
+<line x1="150" y1="130" x2="420" y2="150" stroke="#555" stroke-width="2"/>
+<line x1="850" y1="130" x2="580" y2="150" stroke="#555" stroke-width="2"/>
+<rect x="40" y="260" width="430" height="230" rx="10" fill="#f4f6fa" stroke="#888" stroke-width="2"/>
+<text x="255" y="292" font-size="20" text-anchor="middle" fill="#1b2a41">Camino 1: entropías</text>
+<text x="255" y="330" font-size="18" text-anchor="middle" fill="#333">H(M) = 1,5914</text>
+<text x="255" y="360" font-size="18" text-anchor="middle" fill="#333">media de H(P) y H(Q) = 1,5534</text>
+<text x="255" y="400" font-size="18" text-anchor="middle" fill="#333">JSD = 1,5914 - 1,5534</text>
+<text x="255" y="440" font-size="22" text-anchor="middle" fill="#c0392b">0,038 bits</text>
+<rect x="530" y="260" width="430" height="230" rx="10" fill="#f4f6fa" stroke="#888" stroke-width="2"/>
+<text x="745" y="292" font-size="20" text-anchor="middle" fill="#1b2a41">Camino 2: divergencias KL</text>
+<text x="745" y="330" font-size="18" text-anchor="middle" fill="#333">KL(P || M) = 0,0351</text>
+<text x="745" y="360" font-size="18" text-anchor="middle" fill="#333">KL(Q || M) = 0,0410</text>
+<text x="745" y="400" font-size="18" text-anchor="middle" fill="#333">JSD = media de las dos</text>
+<text x="745" y="440" font-size="22" text-anchor="middle" fill="#c0392b">0,038 bits</text>
+<line x1="450" y1="210" x2="255" y2="260" stroke="#555" stroke-width="2"/>
+<line x1="550" y1="210" x2="745" y2="260" stroke="#555" stroke-width="2"/>
+<text x="500" y="535" font-size="18" text-anchor="middle" fill="#333">Los dos caminos coinciden siempre; el segundo explica por qué la JSD nunca es infinita.</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cadena X, Y, Z con dos canales binarios simétricos</title>
+<desc>Tres cajas X, Y y Z unidas por dos canales con probabilidad de error 0,10 y 0,15. Debajo, dos barras: la información de X con Y vale 0,5310 bits y la de X con Z vale 0,2398 bits, menor porque Z solo ve a X a través de Y.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Procesar no crea información: cada paso solo puede perderla</text>
+<rect x="60" y="90" width="180" height="90" fill="#bae6fd" stroke="#334155" stroke-width="3"/>
+<text x="150" y="130" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">X</text>
+<text x="150" y="160" font-size="16" text-anchor="middle" fill="#0f172a">bit justo</text>
+<rect x="410" y="90" width="180" height="90" fill="#fde68a" stroke="#334155" stroke-width="3"/>
+<text x="500" y="130" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Y</text>
+<text x="500" y="160" font-size="16" text-anchor="middle" fill="#0f172a">observación</text>
+<rect x="760" y="90" width="180" height="90" fill="#bbf7d0" stroke="#334155" stroke-width="3"/>
+<text x="850" y="130" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Z</text>
+<text x="850" y="160" font-size="16" text-anchor="middle" fill="#0f172a">procesada</text>
+<line x1="240" y1="135" x2="395" y2="135" stroke="#0f172a" stroke-width="3"/>
+<polygon points="410,135 392,127 392,143" fill="#0f172a"/>
+<text x="325" y="120" font-size="16" text-anchor="middle" fill="#0f172a">error 0,10</text>
+<line x1="590" y1="135" x2="745" y2="135" stroke="#0f172a" stroke-width="3"/>
+<polygon points="760,135 742,127 742,143" fill="#0f172a"/>
+<text x="675" y="120" font-size="16" text-anchor="middle" fill="#0f172a">error 0,15</text>
+<text x="60" y="250" font-size="18" fill="#0f172a" font-weight="bold">Información sobre X, en bits (600 píxeles por bit)</text>
+<text x="60" y="300" font-size="16" fill="#0f172a">I(X;Y)</text>
+<rect x="160" y="280" width="319" height="40" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="495" y="307" font-size="18" fill="#0f172a">0,5310</text>
+<text x="60" y="360" font-size="16" fill="#0f172a">I(X;Z)</text>
+<rect x="160" y="340" width="144" height="40" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="320" y="367" font-size="18" fill="#0f172a">0,2398</text>
+<rect x="60" y="420" width="880" height="110" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+<text x="500" y="452" font-size="18" text-anchor="middle" fill="#0f172a">Los dos canales equivalen a uno solo con error 0,10 + 0,15 - 2 x 0,10 x 0,15 = 0,22.</text>
+<text x="500" y="480" font-size="18" text-anchor="middle" fill="#0f172a">Se pierden 0,2912 bits, y no hay manera de recuperarlos mirando solo a Z.</text>
+<text x="500" y="508" font-size="16" text-anchor="middle" fill="#475569">I(X;Z) es menor o igual que I(X;Y) y que I(Y;Z).</text>
+</svg>

@@ -3,9 +3,9 @@
 
 # 📘 Bloque 36 — Orígenes históricos
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 857 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 883 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-857-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-883-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -121,7 +121,7 @@ Las barras cuentan cuántas de las dieciséis secuencias de cuatro partidas dan 
 | [B36-C03 — Huygens](B36-C03.md) | ✅ desarrollada | B05, B16 |
 | [B36-C04 — Jacob Bernoulli](B36-C04.md) | ✅ desarrollada | B05, B16 |
 | [B36-C05 — Daniel Bernoulli](B36-C05.md) | ✅ desarrollada | B05, B16 |
-| [B36-C06 — Bayes](B36-C06.md) | 📝 ficha (por desarrollar) | B05, B16 |
+| [B36-C06 — Bayes](B36-C06.md) | ✅ desarrollada | B05, B16 |
 | [B36-C07 — Laplace](B36-C07.md) | ✅ desarrollada | B05, B16 |
 | [B36-C08 — De Moivre](B36-C08.md) | ✅ desarrollada | B05, B16 |
 | [B36-C09 — Kolmogórov](B36-C09.md) | ✅ desarrollada | B05, B16 |
@@ -132,7 +132,7 @@ Las barras cuentan cuántas de las dieciséis secuencias de cuatro partidas dan 
 | [B36-C14 — De Moivre y aproximación normal](B36-C14.md) | ✅ desarrollada | B05, B16 |
 | [B36-C15 — Laplace y probabilidad inversa](B36-C15.md) | ✅ desarrollada | B05, B16 |
 | [B36-C16 — Markov y dependencia](B36-C16.md) | ✅ desarrollada | B05, B16 |
-| [B36-C17 — Borel y teoría de la medida](B36-C17.md) | 📝 ficha (por desarrollar) | B05, B16 |
+| [B36-C17 — Borel y teoría de la medida](B36-C17.md) | ✅ desarrollada | B05, B16 |
 | [B36-C18 — Nacimiento de estadística moderna](B36-C18.md) | ✅ desarrollada | B05, B16 |
 | [B36-C19 — Historia del cálculo actuarial](B36-C19.md) | ✅ desarrollada | B05, B16 |
 | [B36-C20 — Mujeres e investigadores omitidos en historiografías](B36-C20.md) | ✅ desarrollada | B05, B16 |

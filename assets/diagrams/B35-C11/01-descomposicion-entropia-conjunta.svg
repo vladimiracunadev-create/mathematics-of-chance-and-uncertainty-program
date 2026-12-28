@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Descomposición de la entropía conjunta</title>
+<desc>Una barra de 2,1150 bits dividida en tres tramos: H de X dado Y igual a 0,6295, información mutua igual a 0,0924 y H de Y dado X igual a 1,3931. Debajo, las barras de H de X y H de Y como suma de dos tramos cada una.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La entropía conjunta se parte en tres piezas</text>
+<text x="150" y="105" font-size="18" fill="#0f172a" font-weight="bold">H(X,Y) = 2,1150 bits</text>
+<rect x="100" y="120" width="214" height="80" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<rect x="314" y="120" width="31" height="80" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<rect x="345" y="120" width="474" height="80" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="207" y="167" font-size="18" text-anchor="middle" fill="#0f172a">H(X|Y) = 0,6295</text>
+<text x="582" y="167" font-size="18" text-anchor="middle" fill="#0f172a">H(Y|X) = 1,3931</text>
+<line x1="330" y1="200" x2="330" y2="240" stroke="#334155" stroke-width="2"/>
+<text x="330" y="262" font-size="18" text-anchor="middle" fill="#0f172a">I(X;Y) = 0,0924</text>
+<text x="100" y="335" font-size="18" fill="#0f172a" font-weight="bold">H(X) = 0,7219 = H(X|Y) + I(X;Y)</text>
+<rect x="100" y="348" width="214" height="50" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<rect x="314" y="348" width="31" height="50" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="345" y="440" font-size="18" fill="#0f172a" font-weight="bold">H(Y) = 1,4855 = I(X;Y) + H(Y|X)</text>
+<rect x="314" y="453" width="31" height="50" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<rect x="345" y="453" width="474" height="50" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="500" y="530" font-size="16" text-anchor="middle" fill="#475569">Escala: 340 píxeles por bit. Conocer una variable solo descuenta lo que comparten.</text>
+</svg>

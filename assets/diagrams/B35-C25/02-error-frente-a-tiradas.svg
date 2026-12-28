@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Error del mejor test para distinguir dos monedas</title>
+<desc>Gráfico con el número de tiradas n en escala logarítmica, de 10 a 5000, y el error del mejor test entre una moneda de probabilidad 0,50 y otra de 0,55. El error exacto baja de 0,4363 con 10 tiradas a 0,0566 con 1000, 0,0125 con 2000 y 0,0002 con 5000. Una línea marca el 5 por ciento, que se alcanza con 1079 tiradas.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Distinguir dos monedas parecidas cuesta mil tiradas</text>
+<rect x="120" y="110" width="780" height="360" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="108" y="476" font-size="16" text-anchor="end" fill="#475569">0</text>
+<text x="108" y="296" font-size="16" text-anchor="end" fill="#475569">0,25</text>
+<text x="108" y="116" font-size="16" text-anchor="end" fill="#475569">0,5</text>
+<line x1="120" y1="290" x2="900" y2="290" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="120" y1="434" x2="900" y2="434" stroke="#dc2626" stroke-width="3" stroke-dasharray="10 6"/>
+<text x="130" y="425" font-size="16" fill="#991b1b">error 5 %</text>
+<line x1="708" y1="110" x2="708" y2="470" stroke="#16a34a" stroke-width="3" stroke-dasharray="8 6"/>
+<text x="700" y="140" font-size="16" text-anchor="end" fill="#166534">n = 1079</text>
+<text x="120" y="495" font-size="16" text-anchor="middle" fill="#475569">10</text>
+<text x="409" y="495" font-size="16" text-anchor="middle" fill="#475569">100</text>
+<text x="698" y="495" font-size="16" text-anchor="middle" fill="#475569">1000</text>
+<text x="900" y="495" font-size="16" text-anchor="middle" fill="#475569">5000</text>
+<text x="510" y="525" font-size="18" text-anchor="middle" fill="#0f172a">número de tiradas n (escala logarítmica)</text>
+<text x="40" y="290" font-size="18" text-anchor="middle" fill="#0f172a" transform="rotate(-90 40 290)">probabilidad de equivocarse</text>
+<polyline fill="none" stroke="#2563eb" stroke-width="4" points="120,156 409,248 611,376 698,429 785,461 900,470"/>
+<circle cx="120" cy="156" r="7" fill="#2563eb"/>
+<circle cx="409" cy="248" r="7" fill="#2563eb"/>
+<circle cx="611" cy="376" r="7" fill="#2563eb"/>
+<circle cx="698" cy="429" r="7" fill="#2563eb"/>
+<circle cx="785" cy="461" r="7" fill="#2563eb"/>
+<circle cx="900" cy="470" r="7" fill="#2563eb"/>
+<circle cx="120" cy="162" r="9" fill="none" stroke="#d97706" stroke-width="3"/>
+<circle cx="409" cy="240" r="9" fill="none" stroke="#d97706" stroke-width="3"/>
+<circle cx="611" cy="375" r="9" fill="none" stroke="#d97706" stroke-width="3"/>
+<circle cx="698" cy="429" r="9" fill="none" stroke="#d97706" stroke-width="3"/>
+<rect x="520" y="165" width="360" height="72" rx="8" fill="#ffffff" stroke="#334155" stroke-width="1"/>
+<circle cx="545" cy="188" r="7" fill="#2563eb"/>
+<text x="565" y="194" font-size="16" fill="#0f172a">error óptimo exacto</text>
+<circle cx="545" cy="217" r="9" fill="none" stroke="#d97706" stroke-width="3"/>
+<text x="565" y="223" font-size="16" fill="#0f172a">simulación (5000 ensayos)</text>
+</svg>

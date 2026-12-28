@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Argumento de conteo: casi ninguna cadena se comprime mucho</title>
+<desc>Tres barras horizontales con la fracción máxima de cadenas de veinte bits que pueden describirse con k bits menos: casi todas con un bit de ahorro, menos del uno por ciento con ocho bits y treinta por millón con dieciséis bits.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Hay pocas descripciones cortas, así que pocas cadenas se comprimen</text>
+<text x="500" y="85" font-size="18" text-anchor="middle" fill="#0f172a">Cadenas de 20 bits: hay 1.048.576. Fracción máxima que admite un ahorro de al menos k bits</text>
+<text x="40" y="170" font-size="18" fill="#0f172a" font-weight="bold">k = 1</text>
+<rect x="150" y="140" width="700" height="50" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="500" y="172" font-size="18" text-anchor="middle" fill="#0f172a">a lo sumo 1.048.575 cadenas (0,999999)</text>
+<text x="40" y="270" font-size="18" fill="#0f172a" font-weight="bold">k = 8</text>
+<rect x="150" y="240" width="454" height="50" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="377" y="272" font-size="18" text-anchor="middle" fill="#0f172a">a lo sumo 8.191 (0,0078)</text>
+<text x="40" y="370" font-size="18" fill="#0f172a" font-weight="bold">k = 16</text>
+<rect x="150" y="340" width="172" height="50" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="340" y="372" font-size="18" fill="#0f172a">a lo sumo 31 (0,00003)</text>
+<text x="500" y="440" font-size="16" text-anchor="middle" fill="#475569">La longitud de cada barra es proporcional al logaritmo de la fracción, no a la fracción.</text>
+<rect x="150" y="465" width="700" height="70" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+<text x="500" y="494" font-size="18" text-anchor="middle" fill="#0f172a">Hay 2^m - 1 descripciones de menos de m bits: no alcanzan para cadenas distintas.</text>
+<text x="500" y="520" font-size="18" text-anchor="middle" fill="#0f172a">Casi todo es incomprimible; lo comprimible es la excepción.</text>
+</svg>

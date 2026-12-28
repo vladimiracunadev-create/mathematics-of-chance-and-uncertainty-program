@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Error de la derivada numérica con ruido según el paso h</title>
+<desc>Error medio al derivar sen(t) en t = 1 con ruido de 0,0001 en las medidas: 0,08565 con h = 1, 0,00096 con h = 0,1, 0,0058 con h = 0,01, 0,05629 con h = 0,001 y 0,56835 con h = 0,0001; forma de V con mínimo cerca de h = 0,1.</desc>
+<rect width="1000" height="560" fill="#ffffff"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#1b2a41">Derivar datos con ruido: achicar el paso empeora el error</text>
+<line x1="100" y1="470" x2="920" y2="470" stroke="#333" stroke-width="2"/>
+<line x1="100" y1="470" x2="100" y2="100" stroke="#333" stroke-width="2"/>
+<polyline points="140.0,267.4 320.0,452.7 500.0,378.5 680.0,284.7 860.0,189.3" fill="none" stroke="#1f6feb" stroke-width="4"/>
+<circle cx="140.0" cy="267.4" r="8" fill="#1f6feb"/><text x="140.0" y="253.4" font-size="16" text-anchor="middle" fill="#222">0,08565</text><text x="140.0" y="500" font-size="16" text-anchor="middle" fill="#333">h = 1,0</text><circle cx="320.0" cy="452.7" r="8" fill="#1f6feb"/><text x="320.0" y="438.7" font-size="16" text-anchor="middle" fill="#222">0,00096</text><text x="320.0" y="500" font-size="16" text-anchor="middle" fill="#333">h = 0,1</text><circle cx="500.0" cy="378.5" r="8" fill="#1f6feb"/><text x="500.0" y="364.5" font-size="16" text-anchor="middle" fill="#222">0,0058</text><text x="500.0" y="500" font-size="16" text-anchor="middle" fill="#333">h = 0,01</text><circle cx="680.0" cy="284.7" r="8" fill="#1f6feb"/><text x="680.0" y="270.7" font-size="16" text-anchor="middle" fill="#222">0,05629</text><text x="680.0" y="500" font-size="16" text-anchor="middle" fill="#333">h = 0,001</text><circle cx="860.0" cy="189.3" r="8" fill="#1f6feb"/><text x="860.0" y="175.3" font-size="16" text-anchor="middle" fill="#222">0,56835</text><text x="860.0" y="500" font-size="16" text-anchor="middle" fill="#333">h = 0,0001</text>
+<text x="330" y="130" font-size="18" fill="#c0392b">pasos grandes: domina el error de aproximación</text>
+<text x="330" y="160" font-size="18" fill="#c0392b">pasos pequeños: domina el ruido dividido por h</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#333">escala logarítmica en ambos ejes (paso h decreciente hacia la derecha)</text>
+</svg>

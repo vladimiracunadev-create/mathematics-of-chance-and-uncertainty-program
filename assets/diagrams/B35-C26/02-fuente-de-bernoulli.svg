@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Entropía de una fuente de Bernoulli frente a lo que logra el compresor</title>
+<desc>Barras agrupadas para tres valores de p. Con p igual a 0,5 la entropía es 1,0000 bits por símbolo y el compresor llega a 1,2426. Con p igual a 0,1 son 0,4690 y 0,6606. Con p igual a 0,01 son 0,0808 y 0,1272. El compresor nunca baja de la entropía.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La entropía es el suelo; el compresor real queda por encima</text>
+<rect x="120" y="90" width="780" height="380" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<line x1="120" y1="440" x2="900" y2="440" stroke="#334155" stroke-width="2"/>
+<text x="108" y="446" font-size="16" text-anchor="end" fill="#475569">0</text>
+<line x1="120" y1="210" x2="900" y2="210" stroke="#e2e8f0" stroke-width="1"/>
+<text x="108" y="216" font-size="16" text-anchor="end" fill="#475569">1</text>
+<rect x="190" y="210" width="100" height="230" fill="#2563eb"/>
+<rect x="300" y="154" width="100" height="286" fill="#d97706"/>
+<rect x="450" y="332" width="100" height="108" fill="#2563eb"/>
+<rect x="560" y="288" width="100" height="152" fill="#d97706"/>
+<rect x="710" y="421" width="60" height="19" fill="#2563eb"/>
+<rect x="780" y="411" width="60" height="29" fill="#d97706"/>
+<text x="240" y="204" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">1,0000</text>
+<text x="350" y="148" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">1,2426</text>
+<text x="500" y="326" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">0,4690</text>
+<text x="610" y="282" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">0,6606</text>
+<text x="740" y="405" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">0,0808</text>
+<text x="830" y="395" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">0,1272</text>
+<text x="295" y="466" font-size="18" text-anchor="middle" fill="#0f172a">p = 0,5</text>
+<text x="555" y="466" font-size="18" text-anchor="middle" fill="#0f172a">p = 0,1</text>
+<text x="775" y="466" font-size="18" text-anchor="middle" fill="#0f172a">p = 0,01</text>
+<rect x="580" y="105" width="14" height="14" fill="#2563eb"/>
+<text x="602" y="118" font-size="16" fill="#0f172a">entropía H(p), bits por símbolo</text>
+<rect x="580" y="130" width="14" height="14" fill="#d97706"/>
+<text x="602" y="143" font-size="16" fill="#0f172a">zlib, bits por símbolo</text>
+<text x="500" y="505" font-size="16" text-anchor="middle" fill="#475569">100000 símbolos por caso, escritos como caracteres. Escala: 230 píxeles por bit.</text>
+<text x="500" y="530" font-size="16" text-anchor="middle" fill="#475569">La diferencia es el coste de un compresor de propósito general, no una violación del límite.</text>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Horizonte de predicción del mapa logístico</title>
+<desc>Tres barras horizontales con el número de pasos tras los cuales dos trayectorias que empiezan a distancia 1e-6, 1e-10 y 1e-14 se separan más de 0,1: 18, 31 y 44 pasos. Cada cuatro órdenes de magnitud de precisión se ganan unos trece pasos.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Medir diez mil veces mejor solo gana unos 13 pasos</text>
+<line x1="250" y1="90" x2="250" y2="380" stroke="#334155" stroke-width="2"/>
+<text x="40" y="170" font-size="18" fill="#0f172a" font-weight="bold">Error inicial</text>
+<text x="40" y="195" font-size="18" fill="#0f172a" font-weight="bold">1e-6</text>
+<rect x="250" y="140" width="270" height="70" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="535" y="182" font-size="18" fill="#0f172a">18 pasos</text>
+<text x="40" y="270" font-size="18" fill="#0f172a" font-weight="bold">Error inicial</text>
+<text x="40" y="295" font-size="18" fill="#0f172a" font-weight="bold">1e-10</text>
+<rect x="250" y="240" width="465" height="70" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="730" y="282" font-size="18" fill="#0f172a">31 pasos</text>
+<text x="40" y="370" font-size="18" fill="#0f172a" font-weight="bold">Error inicial</text>
+<text x="40" y="395" font-size="18" fill="#0f172a" font-weight="bold">1e-14</text>
+<rect x="250" y="340" width="660" height="70" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="900" y="334" font-size="18" text-anchor="end" fill="#0f172a">44 pasos</text>
+<text x="500" y="455" font-size="18" text-anchor="middle" fill="#0f172a">Separación mayor que 0,1 entre dos trayectorias casi idénticas</text>
+<rect x="60" y="475" width="880" height="65" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+<text x="500" y="503" font-size="18" text-anchor="middle" fill="#0f172a">Exponente de Lyapunov = 0,6931 (ln 2): el error se duplica en cada paso.</text>
+<text x="500" y="527" font-size="18" text-anchor="middle" fill="#0f172a">Cuatro órdenes de magnitud más de precisión equivalen a unos 13 pasos.</text>
+</svg>

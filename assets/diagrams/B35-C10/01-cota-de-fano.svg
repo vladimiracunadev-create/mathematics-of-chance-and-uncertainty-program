@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cota de Fano para cuatro símbolos</title>
+<desc>Curva que relaciona la incertidumbre restante H de X dado Y, en bits, con el error mínimo que cualquier predictor comete con cuatro símbolos. La curva sube de cero a tres cuartos, el error del azar puro, cuando H llega a dos bits.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cuanta más incertidumbre queda, más error es inevitable</text>
+<line x1="100" y1="460" x2="920" y2="460" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="90" x2="100" y2="460" stroke="#334155" stroke-width="2"/>
+<text x="90" y="105" font-size="16" text-anchor="end" fill="#0f172a">0,75</text>
+<text x="90" y="300" font-size="16" text-anchor="end" fill="#0f172a">0,35</text>
+<text x="90" y="465" font-size="16" text-anchor="end" fill="#0f172a">0</text>
+<line x1="100" y1="100" x2="900" y2="100" stroke="#b91c1c" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="420" y="85" font-size="16" fill="#b91c1c">error del azar puro con 4 símbolos: 0,75</text>
+<text x="100" y="490" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<text x="500" y="490" font-size="16" text-anchor="middle" fill="#0f172a">1</text>
+<text x="900" y="490" font-size="16" text-anchor="middle" fill="#0f172a">2</text>
+<text x="500" y="525" font-size="18" text-anchor="middle" fill="#0f172a">H(X dado Y), en bits: lo que sigue ignorándose tras mirar Y</text>
+<text x="40" y="280" font-size="18" fill="#0f172a" transform="rotate(-90 40 280)" text-anchor="middle">error mínimo Pe</text>
+<polyline fill="none" stroke="#2563eb" stroke-width="4" points="100,460 197,446 351,412 643,316 869,172 900,100"/>
+<circle cx="197" cy="446" r="8" fill="#2563eb" stroke="#0f172a" stroke-width="2"/>
+<circle cx="351" cy="412" r="8" fill="#2563eb" stroke="#0f172a" stroke-width="2"/>
+<circle cx="643" cy="316" r="8" fill="#2563eb" stroke="#0f172a" stroke-width="2"/>
+<circle cx="869" cy="172" r="8" fill="#2563eb" stroke="#0f172a" stroke-width="2"/>
+<text x="230" y="425" font-size="16" fill="#0f172a">H=0,242: Pe=0,030</text>
+<text x="390" y="395" font-size="16" fill="#0f172a">H=0,627: Pe=0,100</text>
+<text x="680" y="345" font-size="16" fill="#0f172a">H=1,357: Pe=0,300</text>
+<text x="640" y="190" font-size="16" fill="#0f172a">H=1,922: Pe=0,600</text>
+<text x="500" y="260" font-size="16" fill="#475569">Con este canal simétrico, el error real coincide con la cota</text>
+</svg>

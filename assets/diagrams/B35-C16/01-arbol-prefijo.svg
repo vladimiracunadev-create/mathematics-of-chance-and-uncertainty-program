@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Árbol de un código prefijo para una fuente de cuatro símbolos</title>
+<desc>Árbol binario cuyas hojas son los símbolos a, b, c y d con palabras 0, 10, 110 y 111; las longitudes 1, 2, 3 y 3 cumplen la desigualdad de Kraft con suma uno.</desc>
+<rect width="1000" height="560" fill="#ffffff"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#1b2a41">Un código prefijo es un árbol: solo las hojas son palabras</text>
+<line x1="430" y1="110" x2="260" y2="220" stroke="#555" stroke-width="3"/>
+<line x1="470" y1="110" x2="640" y2="220" stroke="#555" stroke-width="3"/>
+<line x1="640" y1="260" x2="520" y2="350" stroke="#555" stroke-width="3"/>
+<line x1="680" y1="260" x2="790" y2="350" stroke="#555" stroke-width="3"/>
+<line x1="790" y1="390" x2="700" y2="460" stroke="#555" stroke-width="3"/>
+<line x1="830" y1="390" x2="900" y2="460" stroke="#555" stroke-width="3"/>
+<text x="330" y="150" font-size="20" fill="#c0392b">0</text>
+<text x="580" y="150" font-size="20" fill="#c0392b">1</text>
+<text x="560" y="310" font-size="20" fill="#c0392b">0</text>
+<text x="755" y="310" font-size="20" fill="#c0392b">1</text>
+<text x="728" y="430" font-size="20" fill="#c0392b">0</text>
+<text x="880" y="430" font-size="20" fill="#c0392b">1</text>
+<circle cx="450" cy="90" r="22" fill="#dbe8fb" stroke="#1f6feb" stroke-width="2"/>
+<text x="450" y="97" font-size="18" text-anchor="middle" fill="#1b2a41">raíz</text>
+<rect x="160" y="220" width="200" height="70" rx="8" fill="#d9f0e2" stroke="#2e8b57" stroke-width="2"/>
+<text x="260" y="250" font-size="20" text-anchor="middle" fill="#1b2a41">a: 0</text>
+<text x="260" y="276" font-size="16" text-anchor="middle" fill="#333">p = 0,5 · 1 bit</text>
+<circle cx="660" cy="240" r="20" fill="#dbe8fb" stroke="#1f6feb" stroke-width="2"/>
+<rect x="420" y="350" width="200" height="70" rx="8" fill="#d9f0e2" stroke="#2e8b57" stroke-width="2"/>
+<text x="520" y="380" font-size="20" text-anchor="middle" fill="#1b2a41">b: 10</text>
+<text x="520" y="406" font-size="16" text-anchor="middle" fill="#333">p = 0,25 · 2 bits</text>
+<circle cx="810" cy="370" r="20" fill="#dbe8fb" stroke="#1f6feb" stroke-width="2"/>
+<rect x="580" y="460" width="210" height="70" rx="8" fill="#d9f0e2" stroke="#2e8b57" stroke-width="2"/>
+<text x="685" y="490" font-size="20" text-anchor="middle" fill="#1b2a41">c: 110</text>
+<text x="685" y="516" font-size="16" text-anchor="middle" fill="#333">p = 0,125 · 3 bits</text>
+<rect x="800" y="460" width="190" height="70" rx="8" fill="#d9f0e2" stroke="#2e8b57" stroke-width="2"/>
+<text x="895" y="490" font-size="20" text-anchor="middle" fill="#1b2a41">d: 111</text>
+<text x="895" y="516" font-size="16" text-anchor="middle" fill="#333">p = 0,125 · 3 bits</text>
+<text x="40" y="420" font-size="18" fill="#333">Kraft: 1/2 + 1/4 + 1/8 + 1/8 = 1</text>
+<text x="40" y="450" font-size="18" fill="#333">largo medio = H = 1,75 bits</text>
+</svg>
