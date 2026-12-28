@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Rueda completa de diez números en una lotería de seis entre cuarenta y nueve</title>
+<desc>A la izquierda, diez números elegidos que generan 210 boletos. A la derecha, una tabla con el número j de sorteados entre los diez, su probabilidad y cuántos boletos tienen tres o más aciertos: 0, 0, 0, 35, 95, 155 y 195.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Rueda completa: 10 números, 210 boletos</text>
+<rect x="40" y="70" width="300" height="300" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+<text x="190" y="105" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Tus 10 números</text>
+<circle cx="90" cy="160" r="26" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<circle cx="170" cy="160" r="26" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<circle cx="250" cy="160" r="26" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<circle cx="90" cy="230" r="26" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<circle cx="170" cy="230" r="26" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<circle cx="250" cy="230" r="26" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<circle cx="90" cy="300" r="26" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<circle cx="170" cy="300" r="26" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<circle cx="250" cy="300" r="26" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<circle cx="300" cy="230" r="26" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="190" y="355" font-size="16" text-anchor="middle" fill="#0f172a">C(10, 6) = 210 boletos de seis</text>
+<path d="M 345 220 L 395 220" stroke="#334155" stroke-width="3" fill="none"/>
+<polygon points="405,220 390,212 390,228" fill="#334155"/>
+<rect x="410" y="70" width="550" height="300" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="490" y="100" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">j</text>
+<text x="640" y="100" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Probabilidad de j</text>
+<text x="850" y="100" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Boletos con 3 o más</text>
+<line x1="410" y1="112" x2="960" y2="112" stroke="#334155" stroke-width="2"/>
+<text x="490" y="141" font-size="16" text-anchor="middle" fill="#0f172a">0</text><text x="640" y="141" font-size="16" text-anchor="middle" fill="#0f172a">0,2333</text><text x="850" y="141" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<text x="490" y="173" font-size="16" text-anchor="middle" fill="#0f172a">1</text><text x="640" y="173" font-size="16" text-anchor="middle" fill="#0f172a">0,4117</text><text x="850" y="173" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<text x="490" y="205" font-size="16" text-anchor="middle" fill="#0f172a">2</text><text x="640" y="205" font-size="16" text-anchor="middle" fill="#0f172a">0,2647</text><text x="850" y="205" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<rect x="410" y="214" width="550" height="32" fill="#bbf7d0"/>
+<text x="490" y="237" font-size="16" text-anchor="middle" fill="#0f172a">3</text><text x="640" y="237" font-size="16" text-anchor="middle" fill="#0f172a">0,0784</text><text x="850" y="237" font-size="16" text-anchor="middle" fill="#0f172a">35</text>
+<rect x="410" y="246" width="550" height="32" fill="#bbf7d0"/>
+<text x="490" y="269" font-size="16" text-anchor="middle" fill="#0f172a">4</text><text x="640" y="269" font-size="16" text-anchor="middle" fill="#0f172a">0,0111</text><text x="850" y="269" font-size="16" text-anchor="middle" fill="#0f172a">95</text>
+<rect x="410" y="278" width="550" height="32" fill="#bbf7d0"/>
+<text x="490" y="301" font-size="16" text-anchor="middle" fill="#0f172a">5</text><text x="640" y="301" font-size="16" text-anchor="middle" fill="#0f172a">0,0007</text><text x="850" y="301" font-size="16" text-anchor="middle" fill="#0f172a">155</text>
+<rect x="410" y="310" width="550" height="32" fill="#bbf7d0"/>
+<text x="490" y="333" font-size="16" text-anchor="middle" fill="#0f172a">6</text><text x="640" y="333" font-size="16" text-anchor="middle" fill="#0f172a">0,00002</text><text x="850" y="333" font-size="16" text-anchor="middle" fill="#0f172a">195</text>
+<text x="685" y="360" font-size="14" text-anchor="middle" fill="#475569">j = cuántos de los 6 sorteados están entre tus 10 números</text>
+<rect x="40" y="400" width="920" height="130" fill="#fef3c7" stroke="#334155" stroke-width="2"/>
+<text x="500" y="435" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">La garantía solo opera con j de 3 o más: probabilidad total 0,0903.</text>
+<text x="500" y="465" font-size="18" text-anchor="middle" fill="#0f172a">En el 91 % de los sorteos ningún boleto de la rueda llega a tres aciertos.</text>
+<text x="500" y="495" font-size="16" text-anchor="middle" fill="#0f172a">El total esperado de aciertos es 1.080/7 = 154,29, igual que con 210 boletos cualesquiera.</text>
+<text x="500" y="518" font-size="14" text-anchor="middle" fill="#475569">Lotería ficticia de seis números entre cuarenta y nueve; cálculo exacto con combinatoria.</text>
+</svg>

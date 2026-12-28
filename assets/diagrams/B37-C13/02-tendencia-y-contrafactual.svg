@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Serie sintética de ventas, cambio en la semana 60 y contrafactual de tendencia</title>
+<desc>Dos paneles esquemáticos sin ruido. A la izquierda, sin efecto del cambio: la serie sigue la tendencia y coincide con el contrafactual; la diferencia ingenua es menos 120,6 y frente al contrafactual menos 5,8. A la derecha, con un efecto de más 60: la serie salta sobre el contrafactual; la diferencia ingenua es menos 61,9 y frente al contrafactual más 69,5.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Antes y después no bastan: hace falta el contrafactual</text>
+<rect x="40" y="60" width="440" height="380" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<rect x="520" y="60" width="440" height="380" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="260" y="90" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Sin efecto del cambio</text>
+<text x="740" y="90" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Con efecto real de +60</text>
+<line x1="70" y1="410" x2="460" y2="410" stroke="#334155" stroke-width="2"/>
+<line x1="550" y1="410" x2="940" y2="410" stroke="#334155" stroke-width="2"/>
+<line x1="265" y1="110" x2="265" y2="410" stroke="#94a3b8" stroke-width="2" stroke-dasharray="6 6"/>
+<line x1="745" y1="110" x2="745" y2="410" stroke="#94a3b8" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="265" y="430" font-size="14" text-anchor="middle" fill="#334155">semana 60: cambio</text>
+<text x="745" y="430" font-size="14" text-anchor="middle" fill="#334155">semana 60: cambio</text>
+<polyline points="70,140 265,265 460,390" fill="none" stroke="#2563eb" stroke-width="4"/>
+<polyline points="265,265 460,390" fill="none" stroke="#dc2626" stroke-width="3" stroke-dasharray="10 6"/>
+<polyline points="550,140 745,265" fill="none" stroke="#2563eb" stroke-width="4"/>
+<polyline points="745,205 940,330" fill="none" stroke="#2563eb" stroke-width="4"/>
+<polyline points="745,265 940,390" fill="none" stroke="#dc2626" stroke-width="3" stroke-dasharray="10 6"/>
+<line x1="745" y1="265" x2="745" y2="205" stroke="#15803d" stroke-width="4"/>
+<text x="790" y="245" font-size="16" fill="#15803d" font-weight="bold">salto +60</text>
+<text x="260" y="470" font-size="16" text-anchor="middle" fill="#0f172a">Ingenua: −120,6</text>
+<text x="260" y="494" font-size="16" text-anchor="middle" fill="#0f172a">Frente al contrafactual: −5,8</text>
+<text x="740" y="470" font-size="16" text-anchor="middle" fill="#0f172a">Ingenua: −61,9</text>
+<text x="740" y="494" font-size="16" text-anchor="middle" fill="#0f172a">Frente al contrafactual: +69,5</text>
+<line x1="330" y1="527" x2="370" y2="527" stroke="#2563eb" stroke-width="4"/>
+<text x="380" y="532" font-size="14" fill="#0f172a">serie observada</text>
+<line x1="540" y1="527" x2="580" y2="527" stroke="#dc2626" stroke-width="3" stroke-dasharray="10 6"/>
+<text x="590" y="532" font-size="14" fill="#0f172a">contrafactual (tendencia previa proyectada)</text>
+</svg>

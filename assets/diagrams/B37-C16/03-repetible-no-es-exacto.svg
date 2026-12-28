@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Repetir con la misma semilla y con otra semilla</title>
+<desc>Tres estimaciones por simulación del retorno esperado con intervalos de dos errores típicos. Las dos con semilla 16 son idénticas y la de semilla 17 es distinta. Una línea vertical marca el valor exacto 0,9597, dentro de ambos intervalos.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Repetible no es lo mismo que exacto</text>
+<text x="500" y="64" font-size="16" text-anchor="middle" fill="#475569">Estimaciones con 200.000 boletos simulados: media y más/menos dos errores típicos</text>
+<line x1="330.0" y1="120" x2="330.0" y2="400" stroke="#e2e8f0" stroke-width="1"/>
+<text x="330.0" y="422" font-size="15" text-anchor="middle" fill="#0f172a">0,6</text>
+<line x1="480.0" y1="120" x2="480.0" y2="400" stroke="#e2e8f0" stroke-width="1"/>
+<text x="480.0" y="422" font-size="15" text-anchor="middle" fill="#0f172a">0,8</text>
+<line x1="630.0" y1="120" x2="630.0" y2="400" stroke="#e2e8f0" stroke-width="1"/>
+<text x="630.0" y="422" font-size="15" text-anchor="middle" fill="#0f172a">1,0</text>
+<line x1="780.0" y1="120" x2="780.0" y2="400" stroke="#e2e8f0" stroke-width="1"/>
+<text x="780.0" y="422" font-size="15" text-anchor="middle" fill="#0f172a">1,2</text>
+<line x1="930.0" y1="120" x2="930.0" y2="400" stroke="#e2e8f0" stroke-width="1"/>
+<text x="930.0" y="422" font-size="15" text-anchor="middle" fill="#0f172a">1,4</text>
+<line x1="599.8" y1="110" x2="599.8" y2="400" stroke="#dc2626" stroke-width="3" stroke-dasharray="8 6"/>
+<text x="599.8" y="104" font-size="16" text-anchor="middle" fill="#dc2626">exacto 0,9597</text>
+<text x="310" y="175" font-size="16" text-anchor="end" fill="#0f172a">Semilla 16</text>
+<line x1="480.3" y1="170" x2="799.2" y2="170" stroke="#2563eb" stroke-width="5"/>
+<line x1="480.3" y1="160" x2="480.3" y2="180" stroke="#2563eb" stroke-width="4"/>
+<line x1="799.2" y1="160" x2="799.2" y2="180" stroke="#2563eb" stroke-width="4"/>
+<circle cx="639.8" cy="170" r="8" fill="#2563eb"/>
+<text x="653.8" y="154" font-size="15" text-anchor="start" fill="#0f172a">1,0130</text>
+<text x="310" y="260" font-size="16" text-anchor="end" fill="#0f172a">Semilla 16 (repetida)</text>
+<line x1="480.3" y1="255" x2="799.2" y2="255" stroke="#2563eb" stroke-width="5"/>
+<line x1="480.3" y1="245" x2="480.3" y2="265" stroke="#2563eb" stroke-width="4"/>
+<line x1="799.2" y1="245" x2="799.2" y2="265" stroke="#2563eb" stroke-width="4"/>
+<circle cx="639.8" cy="255" r="8" fill="#2563eb"/>
+<text x="653.8" y="239" font-size="15" text-anchor="start" fill="#0f172a">1,0130</text>
+<text x="310" y="345" font-size="16" text-anchor="end" fill="#0f172a">Semilla 17</text>
+<line x1="426.5" y1="340" x2="707.9" y2="340" stroke="#9333ea" stroke-width="5"/>
+<line x1="426.5" y1="330" x2="426.5" y2="350" stroke="#9333ea" stroke-width="4"/>
+<line x1="707.9" y1="330" x2="707.9" y2="350" stroke="#9333ea" stroke-width="4"/>
+<circle cx="567.2" cy="340" r="8" fill="#9333ea"/>
+<text x="553.2" y="324" font-size="15" text-anchor="end" fill="#0f172a">0,9163</text>
+<text x="500" y="460" font-size="16" text-anchor="middle" fill="#0f172a">Mismas semilla y datos: mismo resultado y misma huella. Otra semilla: otro resultado, compatible con el exacto.</text>
+<text x="500" y="490" font-size="16" text-anchor="middle" fill="#475569">Un informe repetible declara semilla, tamaño de muestra y error típico.</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#475569">Con un cálculo exacto disponible, la simulación solo sirve para comprobarlo.</text>
+</svg>

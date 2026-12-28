@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Estados de una fila y evidencia que exige cada paso</title>
+<desc>Tres estados, por verificar, verificado y contradictorio, con flechas que indican qué evidencia hace pasar de uno a otro y la regla de que verificado exige fuente primaria, fecha, vigencia y cifra.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="44" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Una fila cambia de estado solo con evidencia</text>
+<rect x="380" y="90" width="240" height="90" rx="12" fill="#fde68a" stroke="#334155" stroke-width="3"/>
+<text x="500" y="128" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">Por verificar</text>
+<text x="500" y="156" font-size="15" text-anchor="middle" fill="#0f172a">estado de partida</text>
+<rect x="40" y="320" width="300" height="110" rx="12" fill="#bbf7d0" stroke="#334155" stroke-width="3"/>
+<text x="190" y="358" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">Verificado</text>
+<text x="190" y="388" font-size="15" text-anchor="middle" fill="#0f172a">cifra confirmada</text>
+<text x="190" y="410" font-size="15" text-anchor="middle" fill="#0f172a">por fuente primaria</text>
+<rect x="660" y="320" width="300" height="110" rx="12" fill="#fecaca" stroke="#334155" stroke-width="3"/>
+<text x="810" y="358" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">Contradictorio</text>
+<text x="810" y="388" font-size="15" text-anchor="middle" fill="#0f172a">la fuente primaria dice</text>
+<text x="810" y="410" font-size="15" text-anchor="middle" fill="#0f172a">otra cosa que la afirmación</text>
+<line x1="420" y1="180" x2="260" y2="320" stroke="#166534" stroke-width="4"/>
+<line x1="580" y1="180" x2="740" y2="320" stroke="#991b1b" stroke-width="4"/>
+<text x="30" y="250" font-size="15" fill="#0f172a">Coincide con el documento:</text>
+<text x="30" y="272" font-size="15" fill="#0f172a">se anota fuente, fecha y cifra</text>
+<text x="700" y="250" font-size="15" fill="#0f172a">No coincide: se anotan ambas cifras</text>
+<text x="700" y="272" font-size="15" fill="#0f172a">y se busca una explicación</text>
+<path d="M 620 130 C 760 130 760 190 620 160" fill="none" stroke="#334155" stroke-width="3"/>
+<text x="780" y="150" font-size="15" fill="#0f172a">Sin documento:</text>
+<text x="780" y="172" font-size="15" fill="#0f172a">sigue igual</text>
+<rect x="60" y="470" width="880" height="56" rx="8" fill="#ffffff" stroke="#94a3b8"/>
+<text x="500" y="494" font-size="16" text-anchor="middle" fill="#0f172a">Verificado exige: fuente, fecha, vigencia, tipo primaria o secundaria y cifra.</text>
+<text x="500" y="516" font-size="15" text-anchor="middle" fill="#334155">Una fuente terciaria o anónima no basta para pasar a verificado.</text>
+</svg>
