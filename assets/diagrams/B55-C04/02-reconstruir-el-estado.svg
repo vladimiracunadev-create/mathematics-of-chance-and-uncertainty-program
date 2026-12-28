@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Reconstruir el estado repitiendo eventos</title>
+<desc>Una línea de tiempo con 60 eventos y dos marcas, una en el evento 30 y otra en el 60. Repetir los eventos hasta cada marca da el estado en ese momento. Entre ambos estados, 20 de los 30 campos tienen un valor distinto.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">El estado de cualquier día sale de repetir los eventos</text>
+<line x1="80" y1="200" x2="920" y2="200" stroke="#334155" stroke-width="4"/>
+<circle cx="80" cy="200" r="10" fill="#38bdf8" stroke="#334155"/>
+<text x="80" y="240" font-size="16" text-anchor="middle" fill="#0f172a">evento 1</text>
+<circle cx="500" cy="200" r="14" fill="#facc15" stroke="#334155"/>
+<text x="500" y="240" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">evento 30</text>
+<circle cx="920" cy="200" r="14" fill="#f472b6" stroke="#334155"/>
+<text x="920" y="240" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">evento 60</text>
+<text x="500" y="160" font-size="16" text-anchor="middle" fill="#475569">mitad del registro</text>
+<text x="500" y="130" font-size="16" text-anchor="middle" fill="#0f172a">Estado A</text>
+<text x="920" y="160" font-size="16" text-anchor="middle" fill="#475569">final</text>
+<text x="920" y="130" font-size="16" text-anchor="middle" fill="#0f172a">Estado B</text>
+<text x="500" y="300" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">30 campos en total: 10 caballos por 3 campos</text>
+<rect x="100" y="330" width="800" height="50" fill="#e2e8f0" stroke="#334155"/>
+<rect x="100" y="330" width="533" height="50" fill="#fb923c" stroke="#334155"/>
+<text x="366" y="362" font-size="18" text-anchor="middle" fill="#0f172a">20 campos distintos entre A y B</text>
+<text x="766" y="362" font-size="18" text-anchor="middle" fill="#0f172a">10 sin cambio</text>
+<text x="500" y="430" font-size="16" text-anchor="middle" fill="#475569">Sin registro de eventos solo se vería el estado B y habría que creer lo que dice.</text>
+<text x="500" y="455" font-size="16" text-anchor="middle" fill="#475569">Con el registro se puede preguntar qué valía cada campo en cualquier momento pasado.</text>
+</svg>

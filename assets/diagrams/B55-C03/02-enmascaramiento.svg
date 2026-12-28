@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Enmascaramiento: errores groseros inflan la desviación</title>
+<desc>Dos rectas numéricas de 0 a 120 segundos. Con datos limpios la banda de aceptación va de 56,5 a 63,5 segundos y deja fuera el 67,5 y el 52,4. Con los errores groseros incluidos la desviación sube de 1,176 a 17,303 y la banda va de 8,5 a 112,4, de modo que el 67,5 y el 52,4 pasan dentro de la banda.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Los errores grandes esconden a los moderados</text>
+<text x="500" y="105" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Con datos limpios: desviación 1,176</text>
+<line x1="100" y1="200" x2="940" y2="200" stroke="#334155" stroke-width="2"/>
+<rect x="495" y="160" width="50" height="40" fill="#bbf7d0" stroke="#334155"/>
+<text x="520" y="150" font-size="16" text-anchor="middle" fill="#0f172a">banda 56,5 a 63,5</text>
+<circle cx="467" cy="180" r="9" fill="#fb923c" stroke="#334155"/>
+<text x="467" y="235" font-size="16" text-anchor="middle" fill="#0f172a">52,4</text>
+<circle cx="573" cy="180" r="9" fill="#fb923c" stroke="#334155"/>
+<text x="573" y="235" font-size="16" text-anchor="middle" fill="#0f172a">67,5</text>
+<text x="500" y="270" font-size="16" text-anchor="middle" fill="#475569">Los dos valores caen fuera de la banda: se marcan.</text>
+<text x="500" y="325" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Con los errores groseros dentro: desviación 17,303</text>
+<line x1="100" y1="420" x2="940" y2="420" stroke="#334155" stroke-width="2"/>
+<rect x="160" y="380" width="727" height="40" fill="#bbf7d0" stroke="#334155"/>
+<text x="523" y="370" font-size="16" text-anchor="middle" fill="#0f172a">banda 8,5 a 112,4</text>
+<circle cx="467" cy="400" r="9" fill="#fb923c" stroke="#334155"/>
+<text x="467" y="455" font-size="16" text-anchor="middle" fill="#0f172a">52,4</text>
+<circle cx="573" cy="400" r="9" fill="#fb923c" stroke="#334155"/>
+<text x="573" y="455" font-size="16" text-anchor="middle" fill="#0f172a">67,5</text>
+<text x="142" y="455" font-size="16" text-anchor="middle" fill="#0f172a">6,0</text>
+<circle cx="142" cy="400" r="9" fill="#f472b6" stroke="#334155"/>
+<text x="100" y="455" font-size="16" text-anchor="middle" fill="#0f172a">0,0</text>
+<circle cx="100" cy="400" r="9" fill="#f472b6" stroke="#334155"/>
+<text x="500" y="500" font-size="16" text-anchor="middle" fill="#475569">Ahora 52,4 y 67,5 quedan dentro de la banda y pasan inadvertidos; el 600 queda fuera del dibujo.</text>
+<text x="500" y="525" font-size="16" text-anchor="middle" fill="#475569">Escala en segundos, de 0 a 120.</text>
+</svg>

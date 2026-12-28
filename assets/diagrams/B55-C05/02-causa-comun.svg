@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>El efecto de una causa común de fallo</title>
+<desc>Tres barras con la probabilidad de que un error atraviese los tres controles. Sin causa común es 0,06. Con una causa común del 10 por ciento sube a 0,154. Con una causa común del 30 por ciento sube a 0,342.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Una sola falla compartida anula la redundancia</text>
+<line x1="130" y1="440" x2="900" y2="440" stroke="#334155" stroke-width="2"/>
+<line x1="130" y1="100" x2="130" y2="440" stroke="#334155" stroke-width="2"/>
+<text x="120" y="445" font-size="16" text-anchor="end" fill="#0f172a">0</text>
+<text x="120" y="275" font-size="16" text-anchor="end" fill="#0f172a">0,25</text>
+<text x="120" y="110" font-size="16" text-anchor="end" fill="#0f172a">0,5</text>
+<rect x="200" y="399" width="140" height="41" fill="#4ade80" stroke="#334155"/>
+<text x="270" y="385" font-size="18" text-anchor="middle" fill="#0f172a">0,06</text>
+<text x="270" y="470" font-size="16" text-anchor="middle" fill="#0f172a">sin causa común</text>
+<rect x="430" y="335" width="140" height="105" fill="#facc15" stroke="#334155"/>
+<text x="500" y="321" font-size="18" text-anchor="middle" fill="#0f172a">0,154</text>
+<text x="500" y="470" font-size="16" text-anchor="middle" fill="#0f172a">causa común 0,10</text>
+<rect x="660" y="207" width="140" height="233" fill="#f472b6" stroke="#334155"/>
+<text x="730" y="195" font-size="18" text-anchor="middle" fill="#0f172a">0,342</text>
+<text x="730" y="470" font-size="16" text-anchor="middle" fill="#0f172a">causa común 0,30</text>
+<text x="500" y="510" font-size="16" text-anchor="middle" fill="#475569">Ejemplo de causa común: los tres controles dependen de la misma persona, del mismo reloj o de la misma hoja.</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#475569">Probabilidad de escape = causa común + (1 menos causa común) por 0,06.</text>
+</svg>

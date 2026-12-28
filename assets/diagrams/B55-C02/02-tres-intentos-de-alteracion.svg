@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Tres intentos de alteración y qué detecta la cadena</title>
+<desc>Tabla gráfica con tres casos sobre una cadena de 30 carreras. Caso A, cambio sin recalcular: el fallo interno se ve en la carrera 17. Caso B, se recalcula solo ese eslabón: el fallo se ve en la carrera 18. En ambos la huella final sigue coincidiendo con el ancla. Caso C, se recalcula toda la cadena: no hay fallo interno, pero la huella final no coincide con el ancla publicada.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cambiar la carrera 17 de tres maneras</text>
+<rect x="40" y="90" width="920" height="50" fill="#e2e8f0" stroke="#334155"/>
+<text x="60" y="122" font-size="18" fill="#0f172a" font-weight="bold">Intento</text>
+<text x="330" y="122" font-size="18" fill="#0f172a" font-weight="bold">Primer fallo interno</text>
+<text x="620" y="122" font-size="18" fill="#0f172a" font-weight="bold">Contra el ancla</text>
+<rect x="40" y="140" width="920" height="110" fill="#e0f2fe" stroke="#334155"/>
+<text x="60" y="180" font-size="20" fill="#0f172a" font-weight="bold">A</text>
+<text x="100" y="180" font-size="16" fill="#0f172a">Se cambia el orden y no</text>
+<text x="100" y="204" font-size="16" fill="#0f172a">se recalcula nada</text>
+<text x="330" y="190" font-size="20" fill="#0f172a">carrera 17</text>
+<text x="620" y="180" font-size="16" fill="#0f172a">Coincide (final intacto)</text>
+<text x="620" y="204" font-size="16" fill="#475569">Lo delata la cadena interna</text>
+<rect x="40" y="250" width="920" height="110" fill="#fef9c3" stroke="#334155"/>
+<text x="60" y="290" font-size="20" fill="#0f172a" font-weight="bold">B</text>
+<text x="100" y="290" font-size="16" fill="#0f172a">Se cambia y se recalcula</text>
+<text x="100" y="314" font-size="16" fill="#0f172a">solo la huella de la 17</text>
+<text x="330" y="300" font-size="20" fill="#0f172a">carrera 18</text>
+<text x="620" y="290" font-size="16" fill="#0f172a">Coincide (final intacto)</text>
+<text x="620" y="314" font-size="16" fill="#475569">El eslabón 18 apunta mal</text>
+<rect x="40" y="360" width="920" height="110" fill="#fce7f3" stroke="#334155"/>
+<text x="60" y="400" font-size="20" fill="#0f172a" font-weight="bold">C</text>
+<text x="100" y="400" font-size="16" fill="#0f172a">Se cambia y se recalcula</text>
+<text x="100" y="424" font-size="16" fill="#0f172a">toda la cadena posterior</text>
+<text x="330" y="410" font-size="20" fill="#0f172a">ninguno</text>
+<text x="620" y="400" font-size="16" fill="#0f172a">No coincide</text>
+<text x="620" y="424" font-size="16" fill="#475569">Solo el ancla lo delata</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#475569">La cadena sola no basta: la huella final debe guardarse fuera del alcance de quien edita.</text>
+</svg>

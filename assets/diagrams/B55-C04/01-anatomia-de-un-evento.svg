@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Anatomía de un evento de cambio</title>
+<desc>Un evento de registro responde seis preguntas: cuál es su número de secuencia, cuándo ocurrió, quién lo hizo, qué se cambió con valor anterior y posterior, por qué se hizo y cómo se encadena con el evento previo mediante una huella. El evento se añade al final del registro y nunca se edita.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un cambio es un evento nuevo, no una edición</text>
+<rect x="40" y="90" width="290" height="110" rx="10" fill="#e0f2fe" stroke="#334155"/>
+<text x="185" y="125" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Orden</text>
+<text x="185" y="155" font-size="16" text-anchor="middle" fill="#0f172a">número de secuencia</text>
+<text x="185" y="178" font-size="16" text-anchor="middle" fill="#475569">sin huecos ni repetidos</text>
+<rect x="355" y="90" width="290" height="110" rx="10" fill="#dcfce7" stroke="#334155"/>
+<text x="500" y="125" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Momento</text>
+<text x="500" y="155" font-size="16" text-anchor="middle" fill="#0f172a">fecha y hora</text>
+<text x="500" y="178" font-size="16" text-anchor="middle" fill="#475569">que no retrocede</text>
+<rect x="670" y="90" width="290" height="110" rx="10" fill="#fef9c3" stroke="#334155"/>
+<text x="815" y="125" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Autoría</text>
+<text x="815" y="155" font-size="16" text-anchor="middle" fill="#0f172a">quién actuó</text>
+<text x="815" y="178" font-size="16" text-anchor="middle" fill="#475569">persona, rol o sistema</text>
+<rect x="40" y="225" width="290" height="110" rx="10" fill="#fce7f3" stroke="#334155"/>
+<text x="185" y="260" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Contenido</text>
+<text x="185" y="290" font-size="16" text-anchor="middle" fill="#0f172a">campo, valor antes</text>
+<text x="185" y="313" font-size="16" text-anchor="middle" fill="#475569">y valor después</text>
+<rect x="355" y="225" width="290" height="110" rx="10" fill="#ede9fe" stroke="#334155"/>
+<text x="500" y="260" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Motivo</text>
+<text x="500" y="290" font-size="16" text-anchor="middle" fill="#0f172a">razón del cambio</text>
+<text x="500" y="313" font-size="16" text-anchor="middle" fill="#475569">y documento de apoyo</text>
+<rect x="670" y="225" width="290" height="110" rx="10" fill="#ffedd5" stroke="#334155"/>
+<text x="815" y="260" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Huella</text>
+<text x="815" y="290" font-size="16" text-anchor="middle" fill="#0f172a">calculada con todo lo</text>
+<text x="815" y="313" font-size="16" text-anchor="middle" fill="#475569">anterior y la huella previa</text>
+<path d="M500 335 L500 395" stroke="#334155" stroke-width="3" fill="none"/>
+<polygon points="488,395 512,395 500,415" fill="#334155"/>
+<rect x="150" y="420" width="700" height="95" rx="10" fill="#fff" stroke="#b45309" stroke-width="3"/>
+<text x="500" y="455" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Se añade al final del registro</text>
+<text x="500" y="483" font-size="16" text-anchor="middle" fill="#0f172a">Corregir es añadir otro evento que cita al anterior; el original permanece.</text>
+</svg>

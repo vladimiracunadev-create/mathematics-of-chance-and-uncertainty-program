@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cadena de huellas de resultados</title>
+<desc>Cuatro eslabones consecutivos. Cada eslabón guarda el resultado de una carrera, la huella del eslabón anterior y su propia huella, calculada con ambos. Una flecha lleva la huella de cada eslabón al siguiente.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cada resultado lleva la huella del anterior</text>
+<rect x="30" y="110" width="200" height="250" rx="10" fill="#e0f2fe" stroke="#334155"/>
+<text x="130" y="145" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Carrera 1</text>
+<text x="130" y="185" font-size="16" text-anchor="middle" fill="#0f172a">Orden y tiempo</text>
+<text x="130" y="225" font-size="16" text-anchor="middle" fill="#475569">anterior: INICIO</text>
+<rect x="45" y="280" width="170" height="60" rx="6" fill="#fff" stroke="#334155"/>
+<text x="130" y="305" font-size="16" text-anchor="middle" fill="#0f172a">huella 1</text>
+<text x="130" y="327" font-size="14" text-anchor="middle" fill="#475569">calculada con todo</text>
+<rect x="270" y="110" width="200" height="250" rx="10" fill="#dcfce7" stroke="#334155"/>
+<text x="370" y="145" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Carrera 2</text>
+<text x="370" y="185" font-size="16" text-anchor="middle" fill="#0f172a">Orden y tiempo</text>
+<text x="370" y="225" font-size="16" text-anchor="middle" fill="#475569">anterior: huella 1</text>
+<rect x="285" y="280" width="170" height="60" rx="6" fill="#fff" stroke="#334155"/>
+<text x="370" y="305" font-size="16" text-anchor="middle" fill="#0f172a">huella 2</text>
+<text x="370" y="327" font-size="14" text-anchor="middle" fill="#475569">calculada con todo</text>
+<rect x="510" y="110" width="200" height="250" rx="10" fill="#fef9c3" stroke="#334155"/>
+<text x="610" y="145" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Carrera 3</text>
+<text x="610" y="185" font-size="16" text-anchor="middle" fill="#0f172a">Orden y tiempo</text>
+<text x="610" y="225" font-size="16" text-anchor="middle" fill="#475569">anterior: huella 2</text>
+<rect x="525" y="280" width="170" height="60" rx="6" fill="#fff" stroke="#334155"/>
+<text x="610" y="305" font-size="16" text-anchor="middle" fill="#0f172a">huella 3</text>
+<text x="610" y="327" font-size="14" text-anchor="middle" fill="#475569">calculada con todo</text>
+<rect x="750" y="110" width="200" height="250" rx="10" fill="#fce7f3" stroke="#334155"/>
+<text x="850" y="145" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Carrera 4</text>
+<text x="850" y="185" font-size="16" text-anchor="middle" fill="#0f172a">Orden y tiempo</text>
+<text x="850" y="225" font-size="16" text-anchor="middle" fill="#475569">anterior: huella 3</text>
+<rect x="765" y="280" width="170" height="60" rx="6" fill="#fff" stroke="#334155"/>
+<text x="850" y="305" font-size="16" text-anchor="middle" fill="#0f172a">huella 4</text>
+<text x="850" y="327" font-size="14" text-anchor="middle" fill="#475569">calculada con todo</text>
+<path d="M215 310 L270 235 M455 310 L510 235 M695 310 L750 235" fill="none" stroke="#334155" stroke-width="3"/>
+<polygon points="270,235 258,244 268,251" fill="#334155"/>
+<polygon points="510,235 498,244 508,251" fill="#334155"/>
+<polygon points="750,235 738,244 748,251" fill="#334155"/>
+<rect x="150" y="410" width="700" height="100" rx="10" fill="#fff" stroke="#b45309" stroke-width="3"/>
+<text x="500" y="445" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Cambiar un resultado antiguo cambia su huella</text>
+<text x="500" y="472" font-size="16" text-anchor="middle" fill="#0f172a">y, en cascada, la de todos los eslabones posteriores.</text>
+<text x="500" y="495" font-size="16" text-anchor="middle" fill="#475569">Solo una huella final guardada aparte delata la reescritura completa.</text>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>De cada cien alertas, cuántas corresponden a una irregularidad real</title>
+<desc>Cuadrícula de diez por diez círculos que representa cien alertas del modelo de la clase. Cuatro círculos rojos son alertas reales y noventa y seis grises son alertas sin irregularidad.</desc>
+<defs>
+<pattern id="gris" x="95" y="81" width="50" height="38" patternUnits="userSpaceOnUse">
+<circle cx="25" cy="19" r="14" fill="#cbd5e1" stroke="#64748b" stroke-width="2"/>
+</pattern>
+</defs>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cien personas nombradas por una alerta sin revisar</text>
+<rect x="95" y="81" width="500" height="380" fill="url(#gris)"/>
+<circle cx="120" cy="100" r="14" fill="#dc2626" stroke="#991b1b" stroke-width="2"/>
+<circle cx="170" cy="100" r="14" fill="#dc2626" stroke="#991b1b" stroke-width="2"/>
+<circle cx="220" cy="100" r="14" fill="#dc2626" stroke="#991b1b" stroke-width="2"/>
+<circle cx="270" cy="100" r="14" fill="#dc2626" stroke="#991b1b" stroke-width="2"/>
+<rect x="640" y="90" width="330" height="360" rx="12" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<circle cx="672" cy="130" r="14" fill="#dc2626" stroke="#991b1b" stroke-width="2"/>
+<text x="700" y="136" font-size="16" fill="#0f172a">Alerta con irregularidad real:</text>
+<text x="700" y="160" font-size="16" fill="#0f172a">4 de cada 100 (4,3 %).</text>
+<circle cx="672" cy="210" r="14" fill="#cbd5e1" stroke="#64748b" stroke-width="2"/>
+<text x="700" y="216" font-size="16" fill="#0f172a">Alerta sin irregularidad:</text>
+<text x="700" y="240" font-size="16" fill="#0f172a">96 de cada 100.</text>
+<text x="660" y="300" font-size="16" fill="#b91c1c" font-weight="bold">Consecuencia ética:</text>
+<text x="660" y="328" font-size="16" fill="#0f172a">publicar un nombre por</text>
+<text x="660" y="352" font-size="16" fill="#0f172a">una alerta sin confirmar</text>
+<text x="660" y="376" font-size="16" fill="#0f172a">dañaría a unas 96 de</text>
+<text x="660" y="400" font-size="16" fill="#0f172a">cada 100 personas.</text>
+<text x="500" y="500" font-size="16" text-anchor="middle" fill="#0f172a">Modelo: 2 irregularidades reales en 1000 carreras, sensibilidad 90 %, falsas alertas 4 %.</text>
+<text x="500" y="540" font-size="14" text-anchor="middle" fill="#475569">Cifras inventadas; proporción 1,8 sobre 41,72 alertas esperadas.</text>
+</svg>

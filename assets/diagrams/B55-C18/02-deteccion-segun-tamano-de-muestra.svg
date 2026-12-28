@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Probabilidad de detectar al menos un error según el tamaño de la muestra</title>
+<desc>Gráfico de líneas para una entrega de 2000 registros. El eje horizontal es el tamaño de la muestra de 0 a 300 y el vertical la probabilidad de detección de 0 a 1. Tres curvas, para 10, 20 y 60 errores reales, y una línea horizontal en 0,95. Con 60 errores se supera 0,95 con unos 100 registros; con 20 hacen falta unos 280; con 10, unos 520.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cuánto hay que mirar para tener probabilidad de ver</text>
+<line x1="100" y1="470" x2="900" y2="470" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="470" x2="100" y2="90" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="118" x2="900" y2="118" stroke="#dc2626" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="905" y="124" font-size="16" fill="#dc2626">0,95</text>
+<text x="92" y="476" font-size="16" text-anchor="end" fill="#0f172a">0</text>
+<text x="92" y="283" font-size="16" text-anchor="end" fill="#0f172a">0,5</text>
+<text x="92" y="104" font-size="16" text-anchor="end" fill="#0f172a">1</text>
+<text x="233" y="498" font-size="16" text-anchor="middle" fill="#0f172a">50</text>
+<text x="367" y="498" font-size="16" text-anchor="middle" fill="#0f172a">100</text>
+<text x="500" y="498" font-size="16" text-anchor="middle" fill="#0f172a">150</text>
+<text x="900" y="498" font-size="16" text-anchor="middle" fill="#0f172a">300</text>
+<text x="500" y="530" font-size="18" text-anchor="middle" fill="#0f172a">Registros revisados en la muestra (de 2000)</text>
+<polyline points="100,470 233,387 367,321 500,269 900,173" fill="none" stroke="#16a34a" stroke-width="4"/>
+<polyline points="100,470 233,322 367,232 500,177 900,114" fill="none" stroke="#2563eb" stroke-width="4"/>
+<polyline points="100,470 233,179 367,116 500,103 900,100" fill="none" stroke="#ea580c" stroke-width="4"/>
+<rect x="620" y="300" width="270" height="110" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<line x1="635" y1="327" x2="675" y2="327" stroke="#ea580c" stroke-width="4"/>
+<text x="685" y="333" font-size="16" fill="#0f172a">60 errores (3,0 %)</text>
+<line x1="635" y1="357" x2="675" y2="357" stroke="#2563eb" stroke-width="4"/>
+<text x="685" y="363" font-size="16" fill="#0f172a">20 errores (1,0 %)</text>
+<line x1="635" y1="387" x2="675" y2="387" stroke="#16a34a" stroke-width="4"/>
+<text x="685" y="393" font-size="16" fill="#0f172a">10 errores (0,5 %)</text>
+</svg>

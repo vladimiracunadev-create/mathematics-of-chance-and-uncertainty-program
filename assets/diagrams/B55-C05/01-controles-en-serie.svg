@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Tres controles en serie y la fracción de errores que sobrevive</title>
+<desc>Un error entra a la izquierda con probabilidad 1. El primer control detecta el 60 por ciento y deja pasar 0,40. El segundo detecta el 70 por ciento de lo que le llega y deja pasar 0,12. El tercero detecta el 50 por ciento y deja pasar 0,06. Si los controles son independientes, el 6 por ciento de los errores atraviesa los tres.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cada control deja pasar lo que no detecta</text>
+<rect x="30" y="200" width="130" height="100" rx="10" fill="#e2e8f0" stroke="#334155"/>
+<text x="95" y="240" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Error</text>
+<text x="95" y="268" font-size="16" text-anchor="middle" fill="#0f172a">entra: 1,00</text>
+<rect x="240" y="170" width="170" height="160" rx="10" fill="#e0f2fe" stroke="#334155"/>
+<text x="325" y="205" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Control 1</text>
+<text x="325" y="235" font-size="16" text-anchor="middle" fill="#0f172a">detecta 0,60</text>
+<text x="325" y="262" font-size="16" text-anchor="middle" fill="#475569">p. ej. validación</text>
+<text x="325" y="285" font-size="16" text-anchor="middle" fill="#475569">automática</text>
+<rect x="490" y="170" width="170" height="160" rx="10" fill="#dcfce7" stroke="#334155"/>
+<text x="575" y="205" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Control 2</text>
+<text x="575" y="235" font-size="16" text-anchor="middle" fill="#0f172a">detecta 0,70</text>
+<text x="575" y="262" font-size="16" text-anchor="middle" fill="#475569">p. ej. segunda</text>
+<text x="575" y="285" font-size="16" text-anchor="middle" fill="#475569">persona revisa</text>
+<rect x="740" y="170" width="170" height="160" rx="10" fill="#fef9c3" stroke="#334155"/>
+<text x="825" y="205" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Control 3</text>
+<text x="825" y="235" font-size="16" text-anchor="middle" fill="#0f172a">detecta 0,50</text>
+<text x="825" y="262" font-size="16" text-anchor="middle" fill="#475569">p. ej. conciliación</text>
+<text x="825" y="285" font-size="16" text-anchor="middle" fill="#475569">periódica</text>
+<path d="M160 250 L240 250 M410 250 L490 250 M660 250 L740 250" stroke="#334155" stroke-width="3" fill="none"/>
+<polygon points="240,250 228,243 228,257" fill="#334155"/>
+<polygon points="490,250 478,243 478,257" fill="#334155"/>
+<polygon points="740,250 728,243 728,257" fill="#334155"/>
+<text x="200" y="235" font-size="16" text-anchor="middle" fill="#0f172a">1,00</text>
+<text x="450" y="235" font-size="16" text-anchor="middle" fill="#0f172a">0,40</text>
+<text x="700" y="235" font-size="16" text-anchor="middle" fill="#0f172a">0,12</text>
+<text x="940" y="235" font-size="16" text-anchor="middle" fill="#0f172a">0,06</text>
+<path d="M910 250 L960 250" stroke="#334155" stroke-width="3" fill="none"/>
+<rect x="150" y="400" width="700" height="100" rx="10" fill="#fff" stroke="#b45309" stroke-width="3"/>
+<text x="500" y="438" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">0,40 por 0,30 por 0,50 es 0,06</text>
+<text x="500" y="466" font-size="16" text-anchor="middle" fill="#0f172a">Solo vale si los controles fallan por causas independientes.</text>
+<text x="500" y="488" font-size="16" text-anchor="middle" fill="#475569">Con causas comunes, la protección real es menor.</text>
+</svg>

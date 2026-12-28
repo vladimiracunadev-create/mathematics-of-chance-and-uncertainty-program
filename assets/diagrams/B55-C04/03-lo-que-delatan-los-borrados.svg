@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Qué señales produce cada manipulación del registro</title>
+<desc>Tres filas. Borrar el evento 14 produce hueco de secuencia, cadena rota en el evento 15 y valor anterior que no coincide en el evento 47. Adelantar la hora del evento 40 produce cadena rota y hora que retrocede en el evento 40. Borrar el último evento no produce ninguna señal interna y solo se ve comparando con un recuento anclado de 60 eventos.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Tres manipulaciones y lo que delatan</text>
+<rect x="40" y="85" width="300" height="50" fill="#e2e8f0" stroke="#334155"/>
+<text x="60" y="117" font-size="18" fill="#0f172a" font-weight="bold">Manipulación</text>
+<rect x="340" y="85" width="620" height="50" fill="#e2e8f0" stroke="#334155"/>
+<text x="360" y="117" font-size="18" fill="#0f172a" font-weight="bold">Señales que aparecen</text>
+<rect x="40" y="135" width="300" height="115" fill="#e0f2fe" stroke="#334155"/>
+<text x="60" y="180" font-size="18" fill="#0f172a" font-weight="bold">Borrar el evento 14</text>
+<text x="60" y="206" font-size="16" fill="#475569">de en medio del registro</text>
+<rect x="340" y="135" width="620" height="115" fill="#fff" stroke="#334155"/>
+<text x="360" y="170" font-size="16" fill="#0f172a">1. Hueco de secuencia: esperado 14, hallado 15</text>
+<text x="360" y="198" font-size="16" fill="#0f172a">2. Cadena rota en el evento 15</text>
+<text x="360" y="226" font-size="16" fill="#0f172a">3. Valor anterior que no coincide en el evento 47</text>
+<rect x="40" y="250" width="300" height="115" fill="#fef9c3" stroke="#334155"/>
+<text x="60" y="295" font-size="18" fill="#0f172a" font-weight="bold">Adelantar la hora</text>
+<text x="60" y="321" font-size="16" fill="#475569">del evento 40 a febrero</text>
+<rect x="340" y="250" width="620" height="115" fill="#fff" stroke="#334155"/>
+<text x="360" y="293" font-size="16" fill="#0f172a">1. Cadena rota en el evento 40</text>
+<text x="360" y="321" font-size="16" fill="#0f172a">2. La hora retrocede respecto del evento anterior</text>
+<rect x="40" y="365" width="300" height="115" fill="#fce7f3" stroke="#334155"/>
+<text x="60" y="410" font-size="18" fill="#0f172a" font-weight="bold">Borrar el último evento</text>
+<text x="60" y="436" font-size="16" fill="#475569">el número 60</text>
+<rect x="340" y="365" width="620" height="115" fill="#fff" stroke="#334155"/>
+<text x="360" y="403" font-size="16" fill="#0f172a">Ninguna señal interna: la secuencia llega a 59 sin huecos.</text>
+<text x="360" y="431" font-size="16" fill="#0f172a">Solo lo delata un recuento anclado aparte: 60 eventos.</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#475569">Por eso conviene publicar fuera del registro el recuento y la última huella.</text>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>De los datos a una alerta con explicación</title>
+<desc>Cuatro cajas conectadas por flechas: datos de la carrera, regla de umbral, alerta y explicación en lenguaje humano. Debajo, un ejemplo con cifras inventadas.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Una alerta explicable lleva su razón consigo</text>
+<rect x="30" y="90" width="200" height="130" rx="12" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="130" y="125" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">1. Datos</text>
+<text x="130" y="157" font-size="16" text-anchor="middle" fill="#0f172a">tiempo de la carrera</text>
+<text x="130" y="181" font-size="16" text-anchor="middle" fill="#0f172a">y 40 carreras previas</text>
+<text x="130" y="205" font-size="16" text-anchor="middle" fill="#0f172a">de la misma distancia</text>
+<rect x="280" y="90" width="200" height="130" rx="12" fill="#fef9c3" stroke="#a16207" stroke-width="2"/>
+<text x="380" y="125" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">2. Regla</text>
+<text x="380" y="157" font-size="16" text-anchor="middle" fill="#0f172a">z = (tiempo - media)</text>
+<text x="380" y="181" font-size="16" text-anchor="middle" fill="#0f172a">dividido por la desviación</text>
+<text x="380" y="205" font-size="16" text-anchor="middle" fill="#0f172a">alerta si |z| supera 3</text>
+<rect x="530" y="90" width="200" height="130" rx="12" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+<text x="630" y="125" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">3. Alerta</text>
+<text x="630" y="157" font-size="16" text-anchor="middle" fill="#0f172a">marca la carrera</text>
+<text x="630" y="181" font-size="16" text-anchor="middle" fill="#0f172a">para revisión;</text>
+<text x="630" y="205" font-size="16" text-anchor="middle" fill="#0f172a">no es una conclusión</text>
+<rect x="780" y="90" width="200" height="130" rx="12" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="880" y="125" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">4. Explicación</text>
+<text x="880" y="157" font-size="16" text-anchor="middle" fill="#0f172a">frase con el dato,</text>
+<text x="880" y="181" font-size="16" text-anchor="middle" fill="#0f172a">la regla y el umbral</text>
+<text x="880" y="205" font-size="16" text-anchor="middle" fill="#0f172a">que la revisora lee</text>
+<line x1="230" y1="155" x2="272" y2="155" stroke="#334155" stroke-width="3"/>
+<polygon points="280,155 268,148 268,162" fill="#334155"/>
+<line x1="480" y1="155" x2="522" y2="155" stroke="#334155" stroke-width="3"/>
+<polygon points="530,155 518,148 518,162" fill="#334155"/>
+<line x1="730" y1="155" x2="772" y2="155" stroke="#334155" stroke-width="3"/>
+<polygon points="780,155 768,148 768,162" fill="#334155"/>
+<rect x="30" y="270" width="950" height="230" rx="12" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="505" y="305" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Ejemplo con datos inventados</text>
+<text x="55" y="345" font-size="16" fill="#0f172a">Media de las 40 carreras previas: 97,28 s. Desviación: 1,61 s.</text>
+<text x="55" y="375" font-size="16" fill="#0f172a">Tiempo registrado hoy: 91,0 s. Distancia a la media: 6,28 s, es decir 3,91 desviaciones.</text>
+<text x="55" y="410" font-size="16" fill="#b91c1c" font-weight="bold">Explicación: el tiempo es menor que la media por 3,91 desviaciones (umbral 3).</text>
+<text x="55" y="445" font-size="16" fill="#0f172a">Contrafactual: con un tiempo de 92,46 s o más lento no habría alerta.</text>
+<text x="55" y="475" font-size="16" fill="#0f172a">La revisora sabe qué comprobar: reloj, tramo medido y estado de la pista.</text>
+<text x="500" y="540" font-size="14" text-anchor="middle" fill="#475569">Cifras sintéticas generadas con semilla fija; no corresponden a ninguna carrera real.</text>
+</svg>
