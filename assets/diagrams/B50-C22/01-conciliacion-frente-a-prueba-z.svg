@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Conciliación exacta frente a prueba estadística en tres días del mes</title>
+<desc>Matriz de dos filas y tres columnas. El día 3 no tiene error: la conciliación no señala y la prueba z da una falsa alarma con z de 3,59. El día 9 tiene un premio no registrado de 600: la conciliación lo detecta y la prueba z no, con z de 1,90. El día 21 tiene 8.000 sin registrar: ambas lo detectan, con z de 17,65.</desc>
+<rect width="1000" height="560" fill="#f7f9fc"/>
+<text x="500" y="38" font-size="22" font-weight="bold" text-anchor="middle" fill="#1f2d3d">Dos controles, tres días</text>
+<text x="300" y="100" font-size="17" font-weight="bold" text-anchor="middle" fill="#1f2d3d">Día 3</text>
+<text x="300" y="122" font-size="14" text-anchor="middle" fill="#555">sin error</text>
+<text x="560" y="100" font-size="17" font-weight="bold" text-anchor="middle" fill="#1f2d3d">Día 9</text>
+<text x="560" y="122" font-size="14" text-anchor="middle" fill="#555">faltan 600</text>
+<text x="820" y="100" font-size="17" font-weight="bold" text-anchor="middle" fill="#1f2d3d">Día 21</text>
+<text x="820" y="122" font-size="14" text-anchor="middle" fill="#555">faltan 8.000</text>
+<text x="40" y="196" font-size="17" font-weight="bold" fill="#1f2d3d">Conciliación</text>
+<text x="30" y="218" font-size="14" fill="#555">servidor y contabilidad</text>
+<rect x="180" y="140" width="240" height="110" rx="10" fill="#d7ecd7" stroke="#3b7a3b" stroke-width="2"/>
+<text x="300" y="186" font-size="17" font-weight="bold" text-anchor="middle" fill="#2a5a2a">Diferencia 0</text>
+<text x="300" y="214" font-size="15" text-anchor="middle" fill="#333">no señala: correcto</text>
+<rect x="440" y="140" width="240" height="110" rx="10" fill="#d7ecd7" stroke="#3b7a3b" stroke-width="2"/>
+<text x="560" y="186" font-size="17" font-weight="bold" text-anchor="middle" fill="#2a5a2a">Diferencia 600</text>
+<text x="560" y="214" font-size="15" text-anchor="middle" fill="#333">señala: correcto</text>
+<rect x="700" y="140" width="240" height="110" rx="10" fill="#d7ecd7" stroke="#3b7a3b" stroke-width="2"/>
+<text x="820" y="186" font-size="17" font-weight="bold" text-anchor="middle" fill="#2a5a2a">Diferencia 8.000</text>
+<text x="820" y="214" font-size="15" text-anchor="middle" fill="#333">señala: correcto</text>
+<text x="40" y="346" font-size="17" font-weight="bold" fill="#1f2d3d">Prueba z</text>
+<text x="40" y="368" font-size="14" fill="#555">umbral |z| mayor que 3</text>
+<rect x="180" y="290" width="240" height="110" rx="10" fill="#f6d0cb" stroke="#b03a2e" stroke-width="2"/>
+<text x="300" y="336" font-size="17" font-weight="bold" text-anchor="middle" fill="#8e2a20">z = 3,59</text>
+<text x="300" y="364" font-size="15" text-anchor="middle" fill="#333">falsa alarma</text>
+<rect x="440" y="290" width="240" height="110" rx="10" fill="#fff1d6" stroke="#b9770e" stroke-width="2"/>
+<text x="560" y="336" font-size="17" font-weight="bold" text-anchor="middle" fill="#8a5a0a">z = 1,90</text>
+<text x="560" y="364" font-size="15" text-anchor="middle" fill="#333">no lo ve: omisión</text>
+<rect x="700" y="290" width="240" height="110" rx="10" fill="#d7ecd7" stroke="#3b7a3b" stroke-width="2"/>
+<text x="820" y="336" font-size="17" font-weight="bold" text-anchor="middle" fill="#2a5a2a">z = 17,65</text>
+<text x="820" y="364" font-size="15" text-anchor="middle" fill="#333">señala: correcto</text>
+<text x="40" y="450" font-size="16" fill="#333">La identidad contable detecta cualquier diferencia, pero solo entre dos registros que deberían</text>
+<text x="40" y="476" font-size="16" fill="#333">coincidir. La prueba estadística mira un solo registro y solo ve lo que el azar no explicaría.</text>
+<text x="40" y="518" font-size="15" fill="#555">Un mes simulado de 30 días con 200.000 apuestas diarias; datos sintéticos, semilla fija.</text>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Falsas alarmas en 480 pruebas sin ningún problema real</title>
+<desc>Barras para tres umbrales sobre 480 pruebas sin error: con valor absoluto de z mayor que 2 hay 31 señaladas y se esperaban 21,8; con mayor que 3 hay 2 y se esperaban 1,3; con el umbral de Bonferroni de 3,88 hay 0.</desc>
+<rect width="1000" height="560" fill="#fbf8f1"/>
+<text x="500" y="38" font-size="22" font-weight="bold" text-anchor="middle" fill="#2a2a2a">480 pruebas, ningún problema real: cuántas alarmas suenan</text>
+<line x1="100" y1="400" x2="940" y2="400" stroke="#333" stroke-width="2"/>
+<line x1="100" y1="80" x2="100" y2="400" stroke="#333" stroke-width="2"/>
+<text x="90" y="405" font-size="14" text-anchor="end" fill="#333">0</text>
+<line x1="95" y1="240" x2="940" y2="240" stroke="#c9c0a8" stroke-width="1"/>
+<text x="90" y="245" font-size="14" text-anchor="end" fill="#333">20</text>
+<rect x="150" y="152" width="100" height="248" fill="#b03a2e"/>
+<text x="200" y="142" font-size="17" font-weight="bold" text-anchor="middle" fill="#8e2a20">31</text>
+<rect x="260" y="226" width="100" height="174" fill="#9aa5b1"/>
+<text x="310" y="216" font-size="17" font-weight="bold" text-anchor="middle" fill="#555">21,8</text>
+<rect x="470" y="384" width="100" height="16" fill="#b03a2e"/>
+<text x="520" y="374" font-size="17" font-weight="bold" text-anchor="middle" fill="#8e2a20">2</text>
+<rect x="580" y="390" width="100" height="10" fill="#9aa5b1"/>
+<text x="630" y="380" font-size="17" font-weight="bold" text-anchor="middle" fill="#555">1,3</text>
+<rect x="790" y="396" width="100" height="4" fill="#3b7a3b"/>
+<text x="840" y="386" font-size="17" font-weight="bold" text-anchor="middle" fill="#2a5a2a">0</text>
+<text x="255" y="432" font-size="16" font-weight="bold" text-anchor="middle" fill="#222">|z| mayor que 2</text>
+<text x="575" y="432" font-size="16" font-weight="bold" text-anchor="middle" fill="#222">|z| mayor que 3</text>
+<text x="840" y="432" font-size="16" font-weight="bold" text-anchor="middle" fill="#222">|z| mayor que 3,88</text>
+<text x="840" y="452" font-size="14" text-anchor="middle" fill="#555">(Bonferroni, 5 % global)</text>
+<rect x="300" y="478" width="16" height="16" fill="#b03a2e"/>
+<text x="324" y="492" font-size="15" fill="#333">señaladas</text>
+<rect x="450" y="478" width="16" height="16" fill="#9aa5b1"/>
+<text x="474" y="492" font-size="15" fill="#333">esperadas por azar</text>
+<text x="500" y="535" font-size="15" text-anchor="middle" fill="#555">Cuantas más pruebas se hacen, más alarmas falsas aparecen aunque todo esté bien.</text>
+</svg>

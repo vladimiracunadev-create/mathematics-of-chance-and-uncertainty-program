@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>La cola de pérdidas con defaults independientes y con factor común</title>
+<desc>Gráfico de barras agrupadas con tres medidas para dos supuestos: la media es casi igual (140.741 y 141.308), pero el cuantil 99 sube de 1.200.000 a 1.750.000 y la pérdida media en la cola de 1.965.137 a 2.701.404 cuando la correlación pasa de 0 a 0,30.</desc>
+<rect width="1000" height="560" fill="#f7f9fc"/>
+<text x="500" y="36" font-size="22" font-weight="bold" text-anchor="middle" fill="#1f2d3d">Misma pérdida media, cola muy distinta</text>
+<line x1="120" y1="470" x2="940" y2="470" stroke="#333" stroke-width="2"/>
+<line x1="120" y1="80" x2="120" y2="470" stroke="#333" stroke-width="2"/>
+<text x="110" y="475" font-size="14" text-anchor="end" fill="#333">0</text>
+<line x1="115" y1="372" x2="940" y2="372" stroke="#c9d3de" stroke-width="1"/>
+<text x="110" y="377" font-size="14" text-anchor="end" fill="#333">1 M</text>
+<line x1="115" y1="274" x2="940" y2="274" stroke="#c9d3de" stroke-width="1"/>
+<text x="110" y="279" font-size="14" text-anchor="end" fill="#333">2 M</text>
+<line x1="115" y1="176" x2="940" y2="176" stroke="#c9d3de" stroke-width="1"/>
+<text x="110" y="181" font-size="14" text-anchor="end" fill="#333">3 M</text>
+<rect x="170" y="456" width="90" height="14" fill="#1f4e79"/>
+<text x="215" y="446" font-size="14" font-weight="bold" text-anchor="middle" fill="#1f4e79">140.741</text>
+<rect x="270" y="352" width="90" height="118" fill="#b9770e"/>
+<text x="315" y="342" font-size="14" font-weight="bold" text-anchor="middle" fill="#8a5a0a">1.200.000</text>
+<rect x="370" y="277" width="90" height="193" fill="#b03a2e"/>
+<text x="415" y="267" font-size="14" font-weight="bold" text-anchor="middle" fill="#8e2a20">1.965.137</text>
+<rect x="560" y="456" width="90" height="14" fill="#1f4e79"/>
+<text x="605" y="446" font-size="14" font-weight="bold" text-anchor="middle" fill="#1f4e79">141.308</text>
+<rect x="660" y="298" width="90" height="172" fill="#b9770e"/>
+<text x="705" y="288" font-size="14" font-weight="bold" text-anchor="middle" fill="#8a5a0a">1.750.000</text>
+<rect x="760" y="205" width="90" height="265" fill="#b03a2e"/>
+<text x="805" y="195" font-size="14" font-weight="bold" text-anchor="middle" fill="#8e2a20">2.701.404</text>
+<text x="315" y="500" font-size="17" font-weight="bold" text-anchor="middle" fill="#1f2d3d">Independientes (ρ = 0)</text>
+<text x="705" y="500" font-size="17" font-weight="bold" text-anchor="middle" fill="#1f2d3d">Factor común (ρ = 0,30)</text>
+<rect x="180" y="518" width="16" height="16" fill="#1f4e79"/>
+<text x="204" y="532" font-size="14" fill="#333">media</text>
+<rect x="290" y="518" width="16" height="16" fill="#b9770e"/>
+<text x="314" y="532" font-size="14" fill="#333">cuantil 99</text>
+<rect x="430" y="518" width="16" height="16" fill="#b03a2e"/>
+<text x="454" y="532" font-size="14" fill="#333">pérdida media en el 1 % peor</text>
+</svg>

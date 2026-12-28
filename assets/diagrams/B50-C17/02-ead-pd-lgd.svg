@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Pérdida esperada como producto de tres factores</title>
+<desc>Tres cajas muestran exposición, probabilidad de incumplimiento y pérdida dada el incumplimiento del procesador de pagos ficticio, y una cuarta caja su producto: pérdida esperada de 12.000. Debajo, dos barras comparan la pérdida esperada con la pérdida si el incumplimiento ocurre.</desc>
+<rect width="1000" height="560" fill="#fbf8f1"/>
+<text x="500" y="38" font-size="22" font-weight="bold" text-anchor="middle" fill="#2a2a2a">EL = EAD × PD × LGD: el caso del procesador de pagos</text>
+<rect x="30" y="80" width="210" height="130" rx="10" fill="#e3efe3" stroke="#3b7a3b" stroke-width="2"/>
+<text x="135" y="112" font-size="17" font-weight="bold" text-anchor="middle" fill="#222">EAD</text>
+<text x="135" y="140" font-size="14" text-anchor="middle" fill="#333">exposición si falla</text>
+<text x="135" y="178" font-size="20" font-weight="bold" text-anchor="middle" fill="#2a5a2a">4.000.000</text>
+<text x="272" y="152" font-size="30" font-weight="bold" text-anchor="middle" fill="#555">×</text>
+<rect x="305" y="80" width="210" height="130" rx="10" fill="#fff1d6" stroke="#b9770e" stroke-width="2"/>
+<text x="410" y="112" font-size="17" font-weight="bold" text-anchor="middle" fill="#222">PD</text>
+<text x="410" y="140" font-size="14" text-anchor="middle" fill="#333">probabilidad en un año</text>
+<text x="410" y="178" font-size="20" font-weight="bold" text-anchor="middle" fill="#8a5a0a">0,5 %</text>
+<text x="547" y="152" font-size="30" font-weight="bold" text-anchor="middle" fill="#555">×</text>
+<rect x="580" y="80" width="210" height="130" rx="10" fill="#fdecea" stroke="#b03a2e" stroke-width="2"/>
+<text x="685" y="112" font-size="17" font-weight="bold" text-anchor="middle" fill="#222">LGD</text>
+<text x="685" y="140" font-size="14" text-anchor="middle" fill="#333">fracción que no se recupera</text>
+<text x="685" y="178" font-size="20" font-weight="bold" text-anchor="middle" fill="#8e2a20">60 %</text>
+<text x="822" y="152" font-size="30" font-weight="bold" text-anchor="middle" fill="#555">=</text>
+<rect x="850" y="80" width="130" height="130" rx="10" fill="#e8f1fb" stroke="#1f4e79" stroke-width="2"/>
+<text x="915" y="112" font-size="17" font-weight="bold" text-anchor="middle" fill="#222">EL</text>
+<text x="915" y="140" font-size="14" text-anchor="middle" fill="#333">por año</text>
+<text x="915" y="178" font-size="20" font-weight="bold" text-anchor="middle" fill="#1f4e79">12.000</text>
+<text x="40" y="270" font-size="18" font-weight="bold" fill="#2a2a2a">Dos cifras que no se deben confundir</text>
+<text x="40" y="318" font-size="15" fill="#333">Pérdida si ocurre</text>
+<rect x="240" y="298" width="720" height="30" fill="#b03a2e"/>
+<text x="950" y="319" font-size="15" font-weight="bold" text-anchor="end" fill="#ffffff">2.400.000</text>
+<text x="40" y="378" font-size="15" fill="#333">Pérdida esperada</text>
+<rect x="240" y="358" width="4" height="30" fill="#1f4e79"/>
+<text x="256" y="379" font-size="15" font-weight="bold" fill="#1f4e79">12.000 (0,5 % de la barra de arriba)</text>
+<text x="40" y="440" font-size="16" fill="#333">La pérdida esperada es un promedio ponderado por la probabilidad: casi siempre no se pierde nada</text>
+<text x="40" y="468" font-size="16" fill="#333">y, con probabilidad 0,5 %, se pierde la barra roja entera. Ninguno de los dos años típicos</text>
+<text x="40" y="496" font-size="16" fill="#333">se parece a 12.000.</text>
+</svg>

@@ -3,9 +3,9 @@
 
 # 📘 Bloque 53 — Modelos hípicos
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 1203 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 1225 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-1203-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-1225-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -127,29 +127,29 @@ La lección de la figura es incómoda y valiosa. Mucha gente mira un gráfico de
 <!-- clases:inicio -->
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
-| [B53-C01 — Logit multinomial](B53-C01.md) | 📝 ficha (por desarrollar) | B24, B25, B51, B52 |
-| [B53-C02 — Plackett-Luce](B53-C02.md) | 📝 ficha (por desarrollar) | B24, B25, B51, B52 |
-| [B53-C03 — Ranking](B53-C03.md) | 📝 ficha (por desarrollar) | B24, B25, B51, B52 |
-| [B53-C04 — Calibración](B53-C04.md) | 📝 ficha (por desarrollar) | B24, B25, B51, B52 |
+| [B53-C01 — Logit multinomial](B53-C01.md) | ✅ desarrollada | B24, B25, B51, B52 |
+| [B53-C02 — Plackett-Luce](B53-C02.md) | ✅ desarrollada | B24, B25, B51, B52 |
+| [B53-C03 — Ranking](B53-C03.md) | ✅ desarrollada | B24, B25, B51, B52 |
+| [B53-C04 — Calibración](B53-C04.md) | ✅ desarrollada | B24, B25, B51, B52 |
 | [B53-C05 — Variables latentes](B53-C05.md) | 📝 ficha (por desarrollar) | B24, B25, B51, B52 |
 | [B53-C06 — Incertidumbre](B53-C06.md) | 📝 ficha (por desarrollar) | B24, B25, B51, B52 |
 | [B53-C07 — Benter como caso](B53-C07.md) | 📝 ficha (por desarrollar) | B24, B25, B51, B52 |
-| [B53-C08 — Comparación con baseline](B53-C08.md) | 📝 ficha (por desarrollar) | B24, B25, B51, B52 |
-| [B53-C09 — Validación temporal](B53-C09.md) | 📝 ficha (por desarrollar) | B24, B25, B51, B52 |
-| [B53-C10 — Limitaciones](B53-C10.md) | 📝 ficha (por desarrollar) | B24, B25, B51, B52 |
+| [B53-C08 — Comparación con baseline](B53-C08.md) | ✅ desarrollada | B24, B25, B51, B52 |
+| [B53-C09 — Validación temporal](B53-C09.md) | ✅ desarrollada | B24, B25, B51, B52 |
+| [B53-C10 — Limitaciones](B53-C10.md) | ✅ desarrollada | B24, B25, B51, B52 |
 | [B53-C11 — Probabilidad de orden y ranking](B53-C11.md) | 📝 ficha (por desarrollar) | B24, B25, B51, B52 |
 | [B53-C12 — Modelo Bradley-Terry](B53-C12.md) | 📝 ficha (por desarrollar) | B24, B25, B51, B52 |
 | [B53-C13 — Modelos Plackett-Luce con empates](B53-C13.md) | 📝 ficha (por desarrollar) | B24, B25, B51, B52 |
-| [B53-C14 — Logit condicional](B53-C14.md) | 📝 ficha (por desarrollar) | B24, B25, B51, B52 |
-| [B53-C15 — Modelos multinomiales y efectos jerárquicos](B53-C15.md) | 📝 ficha (por desarrollar) | B24, B25, B51, B52 |
-| [B53-C16 — Efectos de pista y distancia](B53-C16.md) | 📝 ficha (por desarrollar) | B24, B25, B51, B52 |
-| [B53-C17 — Modelos de tiempo y supervivencia](B53-C17.md) | 📝 ficha (por desarrollar) | B24, B25, B51, B52 |
+| [B53-C14 — Logit condicional](B53-C14.md) | ✅ desarrollada | B24, B25, B51, B52 |
+| [B53-C15 — Modelos multinomiales y efectos jerárquicos](B53-C15.md) | ✅ desarrollada | B24, B25, B51, B52 |
+| [B53-C16 — Efectos de pista y distancia](B53-C16.md) | ✅ desarrollada | B24, B25, B51, B52 |
+| [B53-C17 — Modelos de tiempo y supervivencia](B53-C17.md) | ✅ desarrollada | B24, B25, B51, B52 |
 | [B53-C18 — Datos censurados por abandono](B53-C18.md) | 📝 ficha (por desarrollar) | B24, B25, B51, B52 |
 | [B53-C19 — Interacciones caballo-jockey](B53-C19.md) | 📝 ficha (por desarrollar) | B24, B25, B51, B52 |
 | [B53-C20 — Validación por temporada](B53-C20.md) | 📝 ficha (por desarrollar) | B24, B25, B51, B52 |
-| [B53-C21 — Evaluación de probabilidades multiclase](B53-C21.md) | 📝 ficha (por desarrollar) | B24, B25, B51, B52 |
-| [B53-C22 — Calibración por subgrupos](B53-C22.md) | 📝 ficha (por desarrollar) | B24, B25, B51, B52 |
-| [B53-C23 — Baselines no informativos](B53-C23.md) | 📝 ficha (por desarrollar) | B24, B25, B51, B52 |
+| [B53-C21 — Evaluación de probabilidades multiclase](B53-C21.md) | ✅ desarrollada | B24, B25, B51, B52 |
+| [B53-C22 — Calibración por subgrupos](B53-C22.md) | ✅ desarrollada | B24, B25, B51, B52 |
+| [B53-C23 — Baselines no informativos](B53-C23.md) | ✅ desarrollada | B24, B25, B51, B52 |
 | [B53-C24 — Estimación de incertidumbre](B53-C24.md) | 📝 ficha (por desarrollar) | B24, B25, B51, B52 |
 | [B53-C25 — Deriva entre hipódromos](B53-C25.md) | 📝 ficha (por desarrollar) | B24, B25, B51, B52 |
 | [B53-C26 — Sesgo de publicación y comparación científica](B53-C26.md) | 📝 ficha (por desarrollar) | B24, B25, B51, B52 |
