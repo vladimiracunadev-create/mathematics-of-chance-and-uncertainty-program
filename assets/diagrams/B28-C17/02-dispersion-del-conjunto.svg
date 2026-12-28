@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>La dispersión de un conjunto de pronósticos crece hasta saturarse</title>
+<desc>Desviación típica, en escala logarítmica, de 1000 miembros de un conjunto de pronósticos del mapa logístico con r = 4, que parten con error gaussiano de desviación 10 a la menos 6 alrededor de 0,3. Crece casi en línea recta hasta el paso 19, donde llega a 0,33, y después se queda en torno a 0,35, que es la desviación de la distribución invariante, 1 sobre raíz de 8.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="34" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Del pronóstico a la climatología en unos veinte pasos</text>
+<text x="500" y="58" font-size="16" text-anchor="middle" fill="#475569">Conjunto de 1000 miembros, r = 4, error inicial de desviación 10^-6</text>
+<line x1="120" y1="460" x2="920" y2="460" stroke="#334155" stroke-width="2"/>
+<line x1="120" y1="90" x2="120" y2="460" stroke="#334155" stroke-width="2"/>
+<line x1="120" y1="93" x2="920" y2="93" stroke="#94a3b8" stroke-width="1" stroke-dasharray="6 5"/>
+<text x="500" y="84" font-size="15" text-anchor="middle" fill="#475569">saturación: 1 / raíz de 8 = 0,354</text>
+<text x="110" y="466" font-size="15" text-anchor="end" fill="#0f172a">10^-6</text>
+<text x="110" y="400" font-size="15" text-anchor="end" fill="#0f172a">10^-5</text>
+<text x="110" y="334" font-size="15" text-anchor="end" fill="#0f172a">10^-4</text>
+<text x="110" y="268" font-size="15" text-anchor="end" fill="#0f172a">10^-3</text>
+<text x="110" y="202" font-size="15" text-anchor="end" fill="#0f172a">10^-2</text>
+<text x="110" y="136" font-size="15" text-anchor="end" fill="#0f172a">10^-1</text>
+<text x="120" y="486" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<text x="380" y="486" font-size="16" text-anchor="middle" fill="#0f172a">10</text>
+<text x="640" y="486" font-size="16" text-anchor="middle" fill="#0f172a">20</text>
+<text x="900" y="486" font-size="16" text-anchor="middle" fill="#0f172a">30</text>
+<text x="510" y="518" font-size="16" text-anchor="middle" fill="#0f172a">paso</text>
+<line x1="120" y1="460" x2="510" y2="162" stroke="#64748b" stroke-width="2" stroke-dasharray="8 6"/>
+<polyline points="120,460 250,374 380,284 510,167 536,140 562,148 588,114 614,95 640,94 770,94 900,93" fill="none" stroke="#2563eb" stroke-width="3"/>
+<circle cx="120" cy="460" r="5" fill="#2563eb"/>
+<circle cx="250" cy="374" r="5" fill="#2563eb"/>
+<circle cx="380" cy="284" r="5" fill="#2563eb"/>
+<circle cx="510" cy="167" r="5" fill="#2563eb"/>
+<circle cx="640" cy="94" r="5" fill="#2563eb"/>
+<text x="260" y="320" font-size="16" fill="#475569">recta de pendiente</text>
+<text x="260" y="342" font-size="16" fill="#475569">ln 2 por paso</text>
+<text x="600" y="250" font-size="16" fill="#0f172a">hacia el paso 19 la</text>
+<text x="600" y="272" font-size="16" fill="#0f172a">dispersión alcanza el</text>
+<text x="600" y="294" font-size="16" fill="#0f172a">tamaño del atractor</text>
+<text x="500" y="546" font-size="15" text-anchor="middle" fill="#475569">Datos del laboratorio de la clase; los puntos son los pasos 0, 5, 10, 15 y 20.</text>
+</svg>

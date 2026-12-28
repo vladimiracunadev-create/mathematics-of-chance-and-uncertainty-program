@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Tres tipos de bifurcación local en un mapa de una variable</title>
+<desc>Tres paneles esquemáticos con el parámetro en horizontal y los puntos fijos o ciclos en vertical. Bifurcación de nodo-silla: dos puntos fijos, uno estable y otro inestable, nacen juntos al pasar un valor crítico. Transcrítica: dos puntos fijos se cruzan e intercambian su estabilidad. Duplicación de periodo: un punto fijo estable pierde la estabilidad y de él nace un ciclo de periodo 2 estable.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="34" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Tres maneras locales de cambiar de régimen</text>
+<rect x="30" y="80" width="300" height="300" fill="#ffffff" stroke="#334155"/>
+<rect x="350" y="80" width="300" height="300" fill="#ffffff" stroke="#334155"/>
+<rect x="670" y="80" width="300" height="300" fill="#ffffff" stroke="#334155"/>
+<line x1="180" y1="80" x2="180" y2="380" stroke="#94a3b8" stroke-dasharray="6 5"/>
+<line x1="500" y1="80" x2="500" y2="380" stroke="#94a3b8" stroke-dasharray="6 5"/>
+<line x1="820" y1="80" x2="820" y2="380" stroke="#94a3b8" stroke-dasharray="6 5"/>
+<path d="M180,230 C230,140 280,120 320,110" fill="none" stroke="#2563eb" stroke-width="3.5"/>
+<path d="M180,230 C230,320 280,340 320,350" fill="none" stroke="#94a3b8" stroke-width="3" stroke-dasharray="8 6"/>
+<line x1="370" y1="330" x2="500" y2="230" stroke="#94a3b8" stroke-width="3" stroke-dasharray="8 6"/>
+<line x1="500" y1="230" x2="630" y2="130" stroke="#2563eb" stroke-width="3.5"/>
+<line x1="370" y1="130" x2="500" y2="230" stroke="#2563eb" stroke-width="3.5"/>
+<line x1="500" y1="230" x2="630" y2="330" stroke="#94a3b8" stroke-width="3" stroke-dasharray="8 6"/>
+<line x1="690" y1="230" x2="820" y2="230" stroke="#2563eb" stroke-width="3.5"/>
+<line x1="820" y1="230" x2="950" y2="230" stroke="#94a3b8" stroke-width="3" stroke-dasharray="8 6"/>
+<path d="M820,230 C860,185 900,165 950,150" fill="none" stroke="#16a34a" stroke-width="3.5"/>
+<path d="M820,230 C860,275 900,295 950,310" fill="none" stroke="#16a34a" stroke-width="3.5"/>
+<text x="180" y="68" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Nodo-silla</text>
+<text x="500" y="68" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Transcrítica</text>
+<text x="820" y="68" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Duplicación de periodo</text>
+<text x="180" y="410" font-size="16" text-anchor="middle" fill="#0f172a">Multiplicador cruza +1.</text>
+<text x="180" y="433" font-size="16" text-anchor="middle" fill="#0f172a">Nacen dos puntos fijos juntos.</text>
+<text x="180" y="456" font-size="16" text-anchor="middle" fill="#0f172a">Ejemplo: ventana de periodo 3,</text>
+<text x="180" y="479" font-size="16" text-anchor="middle" fill="#0f172a">r = 1 + raíz de 8 = 3,8284.</text>
+<text x="500" y="410" font-size="16" text-anchor="middle" fill="#0f172a">Multiplicador cruza +1.</text>
+<text x="500" y="433" font-size="16" text-anchor="middle" fill="#0f172a">Dos puntos fijos se cruzan y</text>
+<text x="500" y="456" font-size="16" text-anchor="middle" fill="#0f172a">se intercambian la estabilidad.</text>
+<text x="500" y="479" font-size="16" text-anchor="middle" fill="#0f172a">Ejemplo: logístico en r = 1.</text>
+<text x="820" y="410" font-size="16" text-anchor="middle" fill="#0f172a">Multiplicador cruza -1.</text>
+<text x="820" y="433" font-size="16" text-anchor="middle" fill="#0f172a">Nace un ciclo de periodo 2.</text>
+<text x="820" y="456" font-size="16" text-anchor="middle" fill="#0f172a">Ejemplo: logístico en r = 3</text>
+<text x="820" y="479" font-size="16" text-anchor="middle" fill="#0f172a">y luego en r = 3,4495.</text>
+<text x="500" y="525" font-size="16" text-anchor="middle" fill="#475569">Línea continua: estable. Discontinua gris: inestable. Verde: ciclo de periodo 2. El parámetro crece hacia la derecha.</text>
+</svg>

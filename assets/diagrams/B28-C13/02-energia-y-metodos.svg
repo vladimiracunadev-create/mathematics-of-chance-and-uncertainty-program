@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Un retrato de centro depende del método numérico</title>
+<desc>A la izquierda, plano de fase del oscilador armónico: la órbita exacta es una circunferencia y la de Euler explícito es una espiral que se abre. A la derecha, la energía en función del tiempo hasta t igual a 100: Euler explícito sube de 0,5 a 1,3591, Euler simpléctico oscila alrededor de 0,5 y RK4 permanece en 0,5.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="34" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un centro es frágil: el método numérico puede destruirlo</text>
+<rect x="40" y="80" width="400" height="400" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<line x1="40" y1="300" x2="440" y2="300" stroke="#94a3b8" stroke-width="1.5"/>
+<line x1="240" y1="80" x2="240" y2="480" stroke="#94a3b8" stroke-width="1.5"/>
+<circle cx="240" cy="300" r="90" fill="none" stroke="#16a34a" stroke-width="3"/>
+<polyline fill="none" stroke="#dc2626" stroke-width="2" points="330,300 289,376 202,383 150,313 180,231 266,212 329,274 310,361 226,393 154,339 161,249 240,205 321,249 327,340 253,396 166,363 147,272 213,206 305,226 338,315 281,391 185,384 140,299 186,215 283,208 341,286 306,378 210,399 140,328 162,231 256,197 336,257 328,358 239,406 150,357 143,254 226,193 323,230 344,332 269,405 167,382 131,283 195,198 302,207 352,302 299,396 191,402 127,314 167,212 274,190 351,269 326,378 221,415 132,347 142,234 242,182 341,238 348,352 255,419 147,377 124,263 208,182 322,209 362,320 289,414 170,403 115,297 175,193 295,186 366,285 321,399 201,422 115,333 144,212 262,172 361,249 349,374 236,432 126,369 120,241 225,167 345,215 369,342 274,432 147,401 104,276 187,172 319,186 380,305 312,421 177,426 99,315 150,189 285,164 379,264 346,399 214,443 105,356 119,216 245,152 368,224"/>
+<circle cx="330" cy="300" r="5" fill="#111827"/>
+<text x="338" y="320" font-size="15" fill="#111827">inicio</text>
+<text x="244" y="104" font-size="15" fill="#991b1b" font-weight="bold">Euler explícito</text>
+<text x="240" y="466" font-size="15" text-anchor="middle" fill="#14532d" font-weight="bold">circunferencia exacta</text>
+<text x="240" y="502" font-size="16" text-anchor="middle" fill="#475569">Plano de fase (posición, velocidad)</text>
+<rect x="500" y="80" width="460" height="400" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<line x1="520" y1="442" x2="940" y2="442" stroke="#16a34a" stroke-width="2.5"/>
+<polyline fill="none" stroke="#2563eb" stroke-width="2" points="520,442 541,441 562,443 583,441 604,443 625,442 646,442 667,443 688,441 709,443 730,442 751,442 772,443 793,441 814,443 835,441 856,442 877,442 898,441 919,443 940,441"/>
+<polyline fill="none" stroke="#dc2626" stroke-width="3" points="520,442 541,432 562,422 583,411 604,400 625,388 646,376 667,362 688,349 709,334 730,319 751,303 772,286 793,268 814,249 835,230 856,209 877,187 898,165 919,141 940,116"/>
+<text x="936" y="106" font-size="15" text-anchor="end" fill="#991b1b" font-weight="bold">Euler explícito: 1,3591</text>
+<text x="620" y="430" font-size="15" fill="#1e3a8a" font-weight="bold">simpléctico: oscila alrededor de 0,5</text>
+<text x="700" y="468" font-size="15" fill="#14532d" font-weight="bold">RK4: 0,500000</text>
+<text x="494" y="446" font-size="15" text-anchor="end" fill="#0f172a">0,5</text>
+<text x="494" y="256" font-size="15" text-anchor="end" fill="#0f172a">1,0</text>
+<text x="520" y="502" font-size="15" text-anchor="middle" fill="#0f172a">0</text>
+<text x="730" y="502" font-size="15" text-anchor="middle" fill="#0f172a">50</text>
+<text x="940" y="502" font-size="15" text-anchor="middle" fill="#0f172a">100</text>
+<text x="730" y="526" font-size="16" text-anchor="middle" fill="#475569">tiempo t (paso h = 0,01)</text>
+<text x="520" y="106" font-size="16" fill="#475569">Energía E</text>
+</svg>

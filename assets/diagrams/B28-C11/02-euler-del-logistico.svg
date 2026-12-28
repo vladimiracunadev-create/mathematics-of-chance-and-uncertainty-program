@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Regímenes de la discretización de Euler de la ecuación logística según h por r</title>
+<desc>Recta horizontal con el producto h por r, de 0 a 3,2. La ecuación logística continua nunca es caótica, pero su discretización de Euler equivale al mapa logístico con parámetro 1 más h por r. Hasta h r igual a 2 la serie converge; de 2 a 2,449 alterna entre dos valores; de 2,449 a 2,570 duplica el periodo; de 2,570 a 3 es caótica con ventanas; más allá de 3 los valores escapan. Seis casos calculados se marcan con su exponente de Lyapunov.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="34" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">El mismo modelo continuo, regular; su cálculo con paso grande, caótico</text>
+<rect x="60" y="80" width="400" height="90" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+<rect x="460" y="80" width="90" height="90" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<rect x="550" y="80" width="24" height="90" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+<rect x="574" y="80" width="86" height="90" fill="#fee2e2" stroke="#dc2626" stroke-width="1.5"/>
+<rect x="660" y="80" width="40" height="90" fill="#e5e7eb" stroke="#64748b" stroke-width="1.5"/>
+<text x="260" y="118" font-size="18" text-anchor="middle" fill="#14532d" font-weight="bold">Converge a 1</text>
+<text x="260" y="144" font-size="16" text-anchor="middle" fill="#14532d">h r menor que 2 (r' menor que 3)</text>
+<text x="505" y="118" font-size="16" text-anchor="middle" fill="#1e3a8a" font-weight="bold">Periodo 2</text>
+<text x="505" y="144" font-size="15" text-anchor="middle" fill="#1e3a8a">2 a 2,45</text>
+<text x="612" y="118" font-size="16" text-anchor="middle" fill="#991b1b" font-weight="bold">Caos</text>
+<text x="612" y="144" font-size="15" text-anchor="middle" fill="#991b1b">2,57 a 3</text>
+<text x="680" y="74" font-size="14" text-anchor="middle" fill="#334155" font-weight="bold">Escapa: más de 3</text>
+<line x1="60" y1="190" x2="700" y2="190" stroke="#334155" stroke-width="2"/>
+<line x1="60" y1="184" x2="60" y2="196" stroke="#334155" stroke-width="2"/>
+<line x1="260" y1="184" x2="260" y2="196" stroke="#334155" stroke-width="2"/>
+<line x1="460" y1="184" x2="460" y2="196" stroke="#334155" stroke-width="2"/>
+<line x1="660" y1="184" x2="660" y2="196" stroke="#334155" stroke-width="2"/>
+<text x="60" y="214" font-size="15" text-anchor="middle" fill="#0f172a">0</text>
+<text x="260" y="214" font-size="15" text-anchor="middle" fill="#0f172a">1</text>
+<text x="460" y="214" font-size="15" text-anchor="middle" fill="#0f172a">2</text>
+<text x="660" y="214" font-size="15" text-anchor="middle" fill="#0f172a">3</text>
+<text x="380" y="240" font-size="16" text-anchor="middle" fill="#475569">producto h r (paso por tasa de crecimiento)</text>
+<text x="380" y="266" font-size="15" text-anchor="middle" fill="#6d28d9">Banda violeta estrecha (2,45 a 2,57): periodos 4, 8, 16...</text>
+<circle cx="80" cy="190" r="6" fill="#0f172a"/><circle cx="360" cy="190" r="6" fill="#0f172a"/><circle cx="500" cy="190" r="6" fill="#0f172a"/><circle cx="560" cy="190" r="6" fill="#0f172a"/><circle cx="620" cy="190" r="6" fill="#0f172a"/><circle cx="660" cy="190" r="6" fill="#0f172a"/>
+<rect x="730" y="80" width="240" height="160" rx="8" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<text x="745" y="108" font-size="16" fill="#0f172a" font-weight="bold">La equivalencia</text>
+<text x="735" y="132" font-size="14" fill="#0f172a">Euler: x(n+1) = x(n) + h r x(n)(1 - x(n))</text>
+<text x="745" y="156" font-size="15" fill="#0f172a">Con y = h r x / (1 + h r) queda</text>
+<text x="745" y="180" font-size="15" fill="#0f172a">y(n+1) = r' y(n) (1 - y(n)),</text>
+<text x="745" y="204" font-size="15" fill="#0f172a">con r' = 1 + h r. Es el mapa del</text>
+<text x="745" y="228" font-size="15" fill="#0f172a">bloque, con otro parámetro.</text>
+<text x="80" y="290" font-size="16" fill="#0f172a" font-weight="bold">Casos calculados en el laboratorio</text>
+<rect x="60" y="305" width="900" height="30" fill="#334155"/>
+<text x="75" y="326" font-size="16" fill="#ffffff" font-weight="bold">h r</text>
+<text x="180" y="326" font-size="16" fill="#ffffff" font-weight="bold">r'</text>
+<text x="280" y="326" font-size="16" fill="#ffffff" font-weight="bold">lambda</text>
+<text x="420" y="326" font-size="16" fill="#ffffff" font-weight="bold">Comportamiento de la cola de la serie</text>
+<rect x="60" y="335" width="900" height="30" fill="#f0fdf4"/>
+<text x="75" y="356" font-size="16" fill="#0f172a">0,1</text><text x="180" y="356" font-size="16" fill="#0f172a">1,1</text><text x="280" y="356" font-size="16" fill="#0f172a">-0,105</text><text x="420" y="356" font-size="16" fill="#0f172a">Un solo valor: 1,0000 (el correcto)</text>
+<rect x="60" y="365" width="900" height="30" fill="#ffffff"/>
+<text x="75" y="386" font-size="16" fill="#0f172a">1,5</text><text x="180" y="386" font-size="16" fill="#0f172a">2,5</text><text x="280" y="386" font-size="16" fill="#0f172a">-0,693</text><text x="420" y="386" font-size="16" fill="#0f172a">Un solo valor: 1,0000, convergencia más rápida</text>
+<rect x="60" y="395" width="900" height="30" fill="#eff6ff"/>
+<text x="75" y="416" font-size="16" fill="#0f172a">2,2</text><text x="180" y="416" font-size="16" fill="#0f172a">3,2</text><text x="280" y="416" font-size="16" fill="#0f172a">-0,917</text><text x="420" y="416" font-size="16" fill="#0f172a">Dos valores: 0,7462 y 1,1628 (falso: nunca hay oscilación)</text>
+<rect x="60" y="425" width="900" height="30" fill="#ffffff"/>
+<text x="75" y="446" font-size="16" fill="#0f172a">2,5</text><text x="180" y="446" font-size="16" fill="#0f172a">3,5</text><text x="280" y="446" font-size="16" fill="#0f172a">-0,874</text><text x="420" y="446" font-size="16" fill="#0f172a">Cuatro valores: 0,5359 / 0,7012 / 1,1577 / 1,2250</text>
+<rect x="60" y="455" width="900" height="30" fill="#fef2f2"/>
+<text x="75" y="476" font-size="16" fill="#0f172a">2,8</text><text x="180" y="476" font-size="16" fill="#0f172a">3,8</text><text x="280" y="476" font-size="16" fill="#0f172a">+0,438</text><text x="420" y="476" font-size="16" fill="#0f172a">Caos: 381 valores distintos en 400 pasos</text>
+<rect x="60" y="485" width="900" height="30" fill="#ffffff"/>
+<text x="75" y="506" font-size="16" fill="#0f172a">3,0</text><text x="180" y="506" font-size="16" fill="#0f172a">4,0</text><text x="280" y="506" font-size="16" fill="#0f172a">+0,693</text><text x="420" y="506" font-size="16" fill="#0f172a">Caos pleno: 391 valores distintos, lambda = ln 2</text>
+<text x="500" y="544" font-size="16" text-anchor="middle" fill="#991b1b">Ninguna de estas oscilaciones existe en la ecuación continua: son artefactos del paso.</text>
+</svg>

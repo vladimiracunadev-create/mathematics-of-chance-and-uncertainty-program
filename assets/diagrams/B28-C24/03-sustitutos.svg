@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Una serie frente a sus 19 sustitutos lineales</title>
+<desc>Para cuatro series de 400 datos, un segmento muestra el rango del error de predicción de 19 sustitutos AR(1) y un punto marca el error de la serie original. La logística limpia (0,002), la logística con ruido 0,20 (1,326) y el AR(1) (0,418) quedan por debajo del rango; el ruido blanco (1,774) queda dentro.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500.0" y="36.0" font-size="21" text-anchor="middle" fill="#0f172a" font-weight="bold">El contraste con sustitutos: ¿cae la serie fuera del rango del ruido lineal?</text>
+<text x="288.0" y="116.0" font-size="17" text-anchor="end" fill="#0f172a">Logística r = 4</text>
+<rect x="723.0" y="96.0" width="184.8" height="28.0" fill="#cbd5e1" stroke="#64748b" stroke-width="1.5"/>
+<circle cx="300.5" cy="110.0" r="9.0" fill="#b91c1c" fill-opacity="1.00" stroke="none"/>
+<text x="300.5" y="88.0" font-size="15" text-anchor="middle" fill="#0f172a" font-weight="bold">0,002</text>
+<text x="815.4" y="144.0" font-size="15" text-anchor="middle" fill="#475569">sustitutos: 1,69 a 2,43</text>
+<text x="288.0" y="201.0" font-size="17" text-anchor="end" fill="#0f172a">Logística + ruido 0,20</text>
+<rect x="708.5" y="181.0" width="188.7" height="28.0" fill="#cbd5e1" stroke="#64748b" stroke-width="1.5"/>
+<circle cx="631.5" cy="195.0" r="9.0" fill="#b91c1c" fill-opacity="1.00" stroke="none"/>
+<text x="631.5" y="173.0" font-size="15" text-anchor="middle" fill="#0f172a" font-weight="bold">1,326</text>
+<text x="802.9" y="229.0" font-size="15" text-anchor="middle" fill="#475569">sustitutos: 1,63 a 2,39</text>
+<text x="288.0" y="286.0" font-size="17" text-anchor="end" fill="#0f172a">Ruido AR(1), ρ = 0,9</text>
+<rect x="414.5" y="266.0" width="75.5" height="28.0" fill="#cbd5e1" stroke="#64748b" stroke-width="1.5"/>
+<circle cx="404.5" cy="280.0" r="9.0" fill="#b91c1c" fill-opacity="1.00" stroke="none"/>
+<text x="404.5" y="258.0" font-size="15" text-anchor="middle" fill="#0f172a" font-weight="bold">0,418</text>
+<text x="452.2" y="314.0" font-size="15" text-anchor="middle" fill="#475569">sustitutos: 0,46 a 0,76</text>
+<text x="288.0" y="371.0" font-size="17" text-anchor="end" fill="#0f172a">Ruido blanco uniforme</text>
+<rect x="702.0" y="351.0" width="186.3" height="28.0" fill="#cbd5e1" stroke="#64748b" stroke-width="1.5"/>
+<circle cx="743.5" cy="365.0" r="9.0" fill="#15803d" fill-opacity="1.00" stroke="none"/>
+<text x="743.5" y="343.0" font-size="15" text-anchor="middle" fill="#0f172a" font-weight="bold">1,774</text>
+<text x="795.1" y="399.0" font-size="15" text-anchor="middle" fill="#475569">sustitutos: 1,61 a 2,35</text>
+<line x1="300.0" y1="440.0" x2="300.0" y2="448.0" stroke="#0f172a" stroke-width="2"/>
+<text x="300.0" y="468.0" font-size="15" text-anchor="middle" fill="#0f172a">0</text>
+<line x1="425.0" y1="440.0" x2="425.0" y2="448.0" stroke="#0f172a" stroke-width="2"/>
+<text x="425.0" y="468.0" font-size="15" text-anchor="middle" fill="#0f172a">0,5</text>
+<line x1="550.0" y1="440.0" x2="550.0" y2="448.0" stroke="#0f172a" stroke-width="2"/>
+<text x="550.0" y="468.0" font-size="15" text-anchor="middle" fill="#0f172a">1</text>
+<line x1="675.0" y1="440.0" x2="675.0" y2="448.0" stroke="#0f172a" stroke-width="2"/>
+<text x="675.0" y="468.0" font-size="15" text-anchor="middle" fill="#0f172a">1,5</text>
+<line x1="800.0" y1="440.0" x2="800.0" y2="448.0" stroke="#0f172a" stroke-width="2"/>
+<text x="800.0" y="468.0" font-size="15" text-anchor="middle" fill="#0f172a">2</text>
+<line x1="925.0" y1="440.0" x2="925.0" y2="448.0" stroke="#0f172a" stroke-width="2"/>
+<text x="925.0" y="468.0" font-size="15" text-anchor="middle" fill="#0f172a">2,5</text>
+<line x1="300.0" y1="440.0" x2="925.0" y2="440.0" stroke="#0f172a" stroke-width="2"/>
+<text x="625.0" y="495.0" font-size="16" text-anchor="middle" fill="#0f172a">error relativo del predictor de vecino</text>
+<circle cx="300.0" cy="525.0" r="8.0" fill="#b91c1c" fill-opacity="1.00" stroke="none"/>
+<text x="315.0" y="531.0" font-size="15" text-anchor="start" fill="#0f172a">original fuera del rango (menor que los 19)</text>
+<circle cx="640.0" cy="525.0" r="8.0" fill="#15803d" fill-opacity="1.00" stroke="none"/>
+<text x="655.0" y="531.0" font-size="15" text-anchor="start" fill="#0f172a">original dentro del rango</text>
+</svg>

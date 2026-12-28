@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Separación de dos trayectorias vecinas sin renormalizar</title>
+<desc>Logaritmo decimal de la separación entre dos órbitas del mapa logístico con r = 4 que parten a una distancia de 10 elevado a menos 12, en función del número de pasos hasta 60. Sube casi en línea recta, con pendiente cercana a log10 de 2 por paso, hasta unos 40 pasos y luego se queda en torno a 0,1 a 1, el tamaño del atractor.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="34" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La separación crece y luego se satura</text>
+<text x="500" y="58" font-size="16" text-anchor="middle" fill="#475569">Mapa logístico con r = 4, separación inicial de 10^-12, sin reescalar</text>
+<line x1="120" y1="460" x2="920" y2="460" stroke="#334155" stroke-width="2"/>
+<line x1="120" y1="90" x2="120" y2="460" stroke="#334155" stroke-width="2"/>
+<line x1="120" y1="100" x2="920" y2="100" stroke="#94a3b8" stroke-width="1" stroke-dasharray="6 5"/>
+<text x="928" y="106" font-size="15" fill="#475569">1</text>
+<text x="110" y="466" font-size="15" text-anchor="end" fill="#0f172a">10^-12</text>
+<text x="110" y="376" font-size="15" text-anchor="end" fill="#0f172a">10^-9</text>
+<text x="110" y="286" font-size="15" text-anchor="end" fill="#0f172a">10^-6</text>
+<text x="110" y="196" font-size="15" text-anchor="end" fill="#0f172a">10^-3</text>
+<text x="110" y="106" font-size="15" text-anchor="end" fill="#0f172a">1</text>
+<text x="120" y="486" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<text x="380" y="486" font-size="16" text-anchor="middle" fill="#0f172a">20</text>
+<text x="640" y="486" font-size="16" text-anchor="middle" fill="#0f172a">40</text>
+<text x="900" y="486" font-size="16" text-anchor="middle" fill="#0f172a">60</text>
+<text x="510" y="518" font-size="16" text-anchor="middle" fill="#0f172a">número de pasos</text>
+<line x1="120" y1="460" x2="614" y2="117" stroke="#64748b" stroke-width="2" stroke-dasharray="8 6"/>
+<polyline points="120,460 159,456 198,406 237,398 276,350 315,327 354,302 393,272 432,242 471,226 510,199 549,172 588,145 627,118 666,110 705,111 744,137 783,119 822,132 861,105 900,133" fill="none" stroke="#2563eb" stroke-width="3"/>
+<circle cx="120" cy="460" r="5" fill="#2563eb"/>
+<circle cx="900" cy="133" r="5" fill="#2563eb"/>
+<text x="330" y="190" font-size="17" fill="#475569">recta de pendiente</text>
+<text x="330" y="212" font-size="17" fill="#475569">ln 2 por paso</text>
+<text x="650" y="300" font-size="17" fill="#2563eb">tramo útil: unos 38 pasos</text>
+<text x="690" y="400" font-size="17" fill="#0f172a">después, la separación</text>
+<text x="690" y="422" font-size="17" fill="#0f172a">ya no mide nada local</text>
+<text x="500" y="546" font-size="15" text-anchor="middle" fill="#475569">Datos del laboratorio de la clase; en el paso 30, ln(separación / 10^-12) / 30 vale 0,668.</text>
+</svg>

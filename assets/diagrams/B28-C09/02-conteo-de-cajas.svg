@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Conteo de cajas en escala logarítmica: Sierpinski y Hénon</title>
+<desc>Gráfica del logaritmo natural del número de cajas ocupadas frente al número k, con cajas de lado 2 elevado a menos k. Los siete puntos del triángulo de Sierpinski caen exactamente sobre una recta de pendiente 1,585. Los siete puntos del atractor de Hénon siguen una recta de pendiente cercana a 1,23, algo menos limpia. A la derecha, un cuadro con las cifras.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="34" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Contar cajas: la pendiente es la dimensión</text>
+<rect x="80" y="80" width="460" height="420" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<line x1="80" y1="416" x2="540" y2="416" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="80" y1="332" x2="540" y2="332" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="80" y1="248" x2="540" y2="248" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="80" y1="164" x2="540" y2="164" stroke="#e2e8f0" stroke-width="1"/>
+<polyline fill="none" stroke="#7c3aed" stroke-width="2" points="128,442 175,396 223,349 270,303 318,257 365,211 413,165"/>
+<circle cx="128" cy="442" r="5" fill="#7c3aed"/><circle cx="175" cy="396" r="5" fill="#7c3aed"/><circle cx="223" cy="349" r="5" fill="#7c3aed"/><circle cx="270" cy="303" r="5" fill="#7c3aed"/><circle cx="318" cy="257" r="5" fill="#7c3aed"/><circle cx="365" cy="211" r="5" fill="#7c3aed"/><circle cx="413" cy="165" r="5" fill="#7c3aed"/>
+<polyline fill="none" stroke="#ea580c" stroke-width="2" points="223,326 270,290 318,254 365,218 413,182 460,146 508,111"/>
+<rect x="218" y="321" width="10" height="10" fill="#ea580c"/><rect x="265" y="285" width="10" height="10" fill="#ea580c"/><rect x="313" y="249" width="10" height="10" fill="#ea580c"/><rect x="360" y="213" width="10" height="10" fill="#ea580c"/><rect x="408" y="177" width="10" height="10" fill="#ea580c"/><rect x="455" y="141" width="10" height="10" fill="#ea580c"/><rect x="503" y="106" width="10" height="10" fill="#ea580c"/>
+<text x="74" y="504" font-size="15" text-anchor="end" fill="#0f172a">0</text>
+<text x="74" y="420" font-size="15" text-anchor="end" fill="#0f172a">2</text>
+<text x="74" y="336" font-size="15" text-anchor="end" fill="#0f172a">4</text>
+<text x="74" y="252" font-size="15" text-anchor="end" fill="#0f172a">6</text>
+<text x="74" y="168" font-size="15" text-anchor="end" fill="#0f172a">8</text>
+<text x="74" y="84" font-size="15" text-anchor="end" fill="#0f172a">10</text>
+<text x="80" y="522" font-size="15" text-anchor="middle" fill="#0f172a">0</text>
+<text x="175" y="522" font-size="15" text-anchor="middle" fill="#0f172a">2</text>
+<text x="270" y="522" font-size="15" text-anchor="middle" fill="#0f172a">4</text>
+<text x="365" y="522" font-size="15" text-anchor="middle" fill="#0f172a">6</text>
+<text x="460" y="522" font-size="15" text-anchor="middle" fill="#0f172a">8</text>
+<text x="310" y="548" font-size="16" text-anchor="middle" fill="#475569">k (cajas de lado 2 elevado a menos k)</text>
+<text x="36" y="290" font-size="16" text-anchor="middle" fill="#475569" transform="rotate(-90 36 290)">ln del número de cajas ocupadas</text>
+<rect x="580" y="80" width="380" height="130" rx="8" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="600" y="110" font-size="18" fill="#0f172a" font-weight="bold">Círculos violeta: Sierpinski</text>
+<text x="600" y="138" font-size="16" fill="#0f172a">Cajas: 4, 12, 36, 108, 324, 972, 2916.</text>
+<text x="600" y="162" font-size="16" fill="#0f172a">Cada paso multiplica por 3 exacto.</text>
+<text x="600" y="186" font-size="16" fill="#0f172a">Pendiente 1,5850 = ln 3 / ln 2.</text>
+<rect x="580" y="225" width="380" height="150" rx="8" fill="#fff7ed" stroke="#ea580c" stroke-width="1.5"/>
+<text x="600" y="255" font-size="18" fill="#0f172a" font-weight="bold">Cuadrados naranja: Hénon</text>
+<text x="600" y="283" font-size="16" fill="#0f172a">Cajas: 63, 148, 349, 831, 1926,</text>
+<text x="600" y="307" font-size="16" fill="#0f172a">4526, 10459 (400 000 puntos).</text>
+<text x="600" y="331" font-size="16" fill="#0f172a">Pendiente 1,231 con k de 3 a 9;</text>
+<text x="600" y="355" font-size="16" fill="#0f172a">1,240 con k de 3 a 6 y 1,219 de 6 a 9.</text>
+<rect x="580" y="390" width="380" height="110" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+<text x="600" y="420" font-size="18" fill="#0f172a" font-weight="bold">Cómo se lee</text>
+<text x="600" y="448" font-size="16" fill="#0f172a">Si N cajas crecen como 2 elevado a</text>
+<text x="600" y="472" font-size="16" fill="#0f172a">D por k, la recta tiene pendiente D ln 2</text>
+<text x="600" y="494" font-size="16" fill="#0f172a">en k; en ln(1/lado) la pendiente es D.</text>
+</svg>

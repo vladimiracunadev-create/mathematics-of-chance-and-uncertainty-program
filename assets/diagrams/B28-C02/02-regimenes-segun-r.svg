@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Regímenes del mapa logístico según el valor de r</title>
+<desc>Una recta horizontal para el parámetro r desde 0 hasta 4,2 dividida en tramos: extinción para r menor que 1, punto fijo estable entre 1 y 3, ciclo de periodo 2 entre 3 y 3,4495, cascada de duplicaciones hasta 3,5699, región con caos y ventanas periódicas hasta 4 y escape fuera del intervalo para r mayor que 4.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Qué hace la misma fórmula al mover r</text>
+<rect x="60" y="150" width="190" height="60" fill="#e2e8f0" stroke="#334155"/>
+<rect x="250" y="150" width="380" height="60" fill="#bfdbfe" stroke="#334155"/>
+<rect x="630" y="150" width="108" height="60" fill="#bbf7d0" stroke="#334155"/>
+<rect x="738" y="150" width="82" height="60" fill="#fecaca" stroke="#334155"/>
+<rect x="820" y="150" width="38" height="60" fill="#d4d4d8" stroke="#334155"/>
+<text x="155" y="186" font-size="16" text-anchor="middle" fill="#0f172a">0 a 1</text>
+<text x="440" y="186" font-size="16" text-anchor="middle" fill="#0f172a">1 a 3</text>
+<text x="684" y="186" font-size="15" text-anchor="middle" fill="#0f172a">3 a 3,57</text>
+<text x="779" y="186" font-size="15" text-anchor="middle" fill="#0f172a">a 4</text>
+<text x="839" y="186" font-size="14" text-anchor="middle" fill="#0f172a">&gt; 4</text>
+<text x="60" y="140" font-size="16" fill="#475569">r = 0</text>
+<text x="630" y="140" font-size="16" fill="#475569">r = 3</text>
+<text x="800" y="140" font-size="16" fill="#475569">r = 4</text>
+<rect x="60" y="250" width="280" height="110" rx="8" fill="#ffffff" stroke="#334155"/>
+<text x="76" y="278" font-size="17" fill="#0f172a" font-weight="bold">r menor que 1: extinción</text>
+<text x="76" y="304" font-size="16" fill="#0f172a">Toda órbita tiende a 0.</text>
+<text x="76" y="328" font-size="16" fill="#0f172a">Ejemplo: r = 0,8, valor final 0.</text>
+<rect x="360" y="250" width="280" height="110" rx="8" fill="#ffffff" stroke="#334155"/>
+<text x="376" y="278" font-size="17" fill="#0f172a" font-weight="bold">r entre 1 y 3: valor fijo</text>
+<text x="376" y="304" font-size="16" fill="#0f172a">Se asienta en 1 - 1/r.</text>
+<text x="376" y="328" font-size="16" fill="#0f172a">r = 1,5 da 0,3333; r = 2,5 da 0,6.</text>
+<rect x="660" y="250" width="280" height="110" rx="8" fill="#ffffff" stroke="#334155"/>
+<text x="676" y="278" font-size="17" fill="#0f172a" font-weight="bold">r pasa de 3: se parte en dos</text>
+<text x="676" y="304" font-size="16" fill="#0f172a">r = 3,2 alterna 0,513 y 0,7995.</text>
+<text x="676" y="328" font-size="16" fill="#0f172a">r = 3,5 repite cuatro valores.</text>
+<rect x="60" y="390" width="430" height="130" rx="8" fill="#ffffff" stroke="#334155"/>
+<text x="76" y="418" font-size="17" fill="#0f172a" font-weight="bold">r entre 3,57 y 4: caos con ventanas</text>
+<text x="76" y="444" font-size="16" fill="#0f172a">r = 3,9 no muestra periodo visible.</text>
+<text x="76" y="468" font-size="16" fill="#0f172a">r = 3,83 cae en un ciclo de periodo 3:</text>
+<text x="76" y="492" font-size="16" fill="#0f172a">una ventana ordenada dentro del caos.</text>
+<rect x="520" y="390" width="420" height="130" rx="8" fill="#ffffff" stroke="#334155"/>
+<text x="536" y="418" font-size="17" fill="#0f172a" font-weight="bold">r mayor que 4: se sale del intervalo</text>
+<text x="536" y="444" font-size="16" fill="#0f172a">Desde 0,3 y r = 4,1 la órbita sale</text>
+<text x="536" y="468" font-size="16" fill="#0f172a">de [0, 1] en el paso 3; con r = 4,01</text>
+<text x="536" y="492" font-size="16" fill="#0f172a">tarda 16 pasos y luego diverge.</text>
+</svg>

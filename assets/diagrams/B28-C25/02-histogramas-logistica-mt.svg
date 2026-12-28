@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Los valores de la logística no son uniformes; los del generador estándar sí</title>
+<desc>Dos histogramas de 20000 valores en diez casillas de [0,1]. La logística con r = 4 acumula unos 4088 y 4078 valores en las casillas extremas y unos 1300 en las centrales. El generador de Python da unos 2000 en cada casilla.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500.0" y="36.0" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Mismo número de valores, dos repartos muy distintos</text>
+<rect x="70.0" y="90.0" width="400.0" height="360.0" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<line x1="70.0" y1="450.0" x2="470.0" y2="450.0" stroke="#cbd5e1" stroke-width="1"/>
+<text x="62.0" y="455.0" font-size="14" text-anchor="end" fill="#0f172a">0</text>
+<line x1="70.0" y1="370.0" x2="470.0" y2="370.0" stroke="#cbd5e1" stroke-width="1"/>
+<text x="62.0" y="375.0" font-size="14" text-anchor="end" fill="#0f172a">1000</text>
+<line x1="70.0" y1="290.0" x2="470.0" y2="290.0" stroke="#cbd5e1" stroke-width="1"/>
+<text x="62.0" y="295.0" font-size="14" text-anchor="end" fill="#0f172a">2000</text>
+<line x1="70.0" y1="210.0" x2="470.0" y2="210.0" stroke="#cbd5e1" stroke-width="1"/>
+<text x="62.0" y="215.0" font-size="14" text-anchor="end" fill="#0f172a">3000</text>
+<line x1="70.0" y1="130.0" x2="470.0" y2="130.0" stroke="#cbd5e1" stroke-width="1"/>
+<text x="62.0" y="135.0" font-size="14" text-anchor="end" fill="#0f172a">4000</text>
+<rect x="73.0" y="123.0" width="34.0" height="327.0" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<text x="90.0" y="117.0" font-size="14" text-anchor="middle" fill="#0f172a">4088</text>
+<text x="90.0" y="472.0" font-size="14" text-anchor="middle" fill="#0f172a">0,0</text>
+<rect x="113.0" y="305.0" width="34.0" height="145.0" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<text x="130.0" y="299.0" font-size="14" text-anchor="middle" fill="#0f172a">1812</text>
+<text x="130.0" y="472.0" font-size="14" text-anchor="middle" fill="#0f172a">0,1</text>
+<rect x="153.0" y="331.7" width="34.0" height="118.3" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<text x="170.0" y="325.7" font-size="14" text-anchor="middle" fill="#0f172a">1479</text>
+<text x="170.0" y="472.0" font-size="14" text-anchor="middle" fill="#0f172a">0,2</text>
+<rect x="193.0" y="344.5" width="34.0" height="105.5" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<text x="210.0" y="338.5" font-size="14" text-anchor="middle" fill="#0f172a">1319</text>
+<text x="210.0" y="472.0" font-size="14" text-anchor="middle" fill="#0f172a">0,3</text>
+<rect x="233.0" y="345.7" width="34.0" height="104.3" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<text x="250.0" y="339.7" font-size="14" text-anchor="middle" fill="#0f172a">1304</text>
+<text x="250.0" y="472.0" font-size="14" text-anchor="middle" fill="#0f172a">0,4</text>
+<rect x="273.0" y="347.5" width="34.0" height="102.5" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<text x="290.0" y="341.5" font-size="14" text-anchor="middle" fill="#0f172a">1281</text>
+<text x="290.0" y="472.0" font-size="14" text-anchor="middle" fill="#0f172a">0,5</text>
+<rect x="313.0" y="341.4" width="34.0" height="108.6" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<text x="330.0" y="335.4" font-size="14" text-anchor="middle" fill="#0f172a">1358</text>
+<text x="330.0" y="472.0" font-size="14" text-anchor="middle" fill="#0f172a">0,6</text>
+<rect x="353.0" y="333.4" width="34.0" height="116.6" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<text x="370.0" y="327.4" font-size="14" text-anchor="middle" fill="#0f172a">1458</text>
+<text x="370.0" y="472.0" font-size="14" text-anchor="middle" fill="#0f172a">0,7</text>
+<rect x="393.0" y="304.2" width="34.0" height="145.8" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<text x="410.0" y="298.2" font-size="14" text-anchor="middle" fill="#0f172a">1823</text>
+<text x="410.0" y="472.0" font-size="14" text-anchor="middle" fill="#0f172a">0,8</text>
+<rect x="433.0" y="123.8" width="34.0" height="326.2" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<text x="450.0" y="117.8" font-size="14" text-anchor="middle" fill="#0f172a">4078</text>
+<text x="450.0" y="472.0" font-size="14" text-anchor="middle" fill="#0f172a">0,9</text>
+<text x="270.0" y="78.0" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Logística r = 4</text>
+<rect x="540.0" y="90.0" width="400.0" height="360.0" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<line x1="540.0" y1="450.0" x2="940.0" y2="450.0" stroke="#cbd5e1" stroke-width="1"/>
+<text x="532.0" y="455.0" font-size="14" text-anchor="end" fill="#0f172a">0</text>
+<line x1="540.0" y1="370.0" x2="940.0" y2="370.0" stroke="#cbd5e1" stroke-width="1"/>
+<text x="532.0" y="375.0" font-size="14" text-anchor="end" fill="#0f172a">1000</text>
+<line x1="540.0" y1="290.0" x2="940.0" y2="290.0" stroke="#cbd5e1" stroke-width="1"/>
+<text x="532.0" y="295.0" font-size="14" text-anchor="end" fill="#0f172a">2000</text>
+<line x1="540.0" y1="210.0" x2="940.0" y2="210.0" stroke="#cbd5e1" stroke-width="1"/>
+<text x="532.0" y="215.0" font-size="14" text-anchor="end" fill="#0f172a">3000</text>
+<line x1="540.0" y1="130.0" x2="940.0" y2="130.0" stroke="#cbd5e1" stroke-width="1"/>
+<text x="532.0" y="135.0" font-size="14" text-anchor="end" fill="#0f172a">4000</text>
+<rect x="543.0" y="289.4" width="34.0" height="160.6" fill="#15803d" stroke="#15803d" stroke-width="1"/>
+<text x="560.0" y="283.4" font-size="14" text-anchor="middle" fill="#0f172a">2008</text>
+<text x="560.0" y="472.0" font-size="14" text-anchor="middle" fill="#0f172a">0,0</text>
+<rect x="583.0" y="289.7" width="34.0" height="160.3" fill="#15803d" stroke="#15803d" stroke-width="1"/>
+<text x="600.0" y="283.7" font-size="14" text-anchor="middle" fill="#0f172a">2004</text>
+<text x="600.0" y="472.0" font-size="14" text-anchor="middle" fill="#0f172a">0,1</text>
+<rect x="623.0" y="285.7" width="34.0" height="164.3" fill="#15803d" stroke="#15803d" stroke-width="1"/>
+<text x="640.0" y="279.7" font-size="14" text-anchor="middle" fill="#0f172a">2054</text>
+<text x="640.0" y="472.0" font-size="14" text-anchor="middle" fill="#0f172a">0,2</text>
+<rect x="663.0" y="288.6" width="34.0" height="161.4" fill="#15803d" stroke="#15803d" stroke-width="1"/>
+<text x="680.0" y="282.6" font-size="14" text-anchor="middle" fill="#0f172a">2017</text>
+<text x="680.0" y="472.0" font-size="14" text-anchor="middle" fill="#0f172a">0,3</text>
+<rect x="703.0" y="289.4" width="34.0" height="160.6" fill="#15803d" stroke="#15803d" stroke-width="1"/>
+<text x="720.0" y="283.4" font-size="14" text-anchor="middle" fill="#0f172a">2007</text>
+<text x="720.0" y="472.0" font-size="14" text-anchor="middle" fill="#0f172a">0,4</text>
+<rect x="743.0" y="292.6" width="34.0" height="157.4" fill="#15803d" stroke="#15803d" stroke-width="1"/>
+<text x="760.0" y="286.6" font-size="14" text-anchor="middle" fill="#0f172a">1967</text>
+<text x="760.0" y="472.0" font-size="14" text-anchor="middle" fill="#0f172a">0,5</text>
+<rect x="783.0" y="290.7" width="34.0" height="159.3" fill="#15803d" stroke="#15803d" stroke-width="1"/>
+<text x="800.0" y="284.7" font-size="14" text-anchor="middle" fill="#0f172a">1991</text>
+<text x="800.0" y="472.0" font-size="14" text-anchor="middle" fill="#0f172a">0,6</text>
+<rect x="823.0" y="291.9" width="34.0" height="158.1" fill="#15803d" stroke="#15803d" stroke-width="1"/>
+<text x="840.0" y="285.9" font-size="14" text-anchor="middle" fill="#0f172a">1976</text>
+<text x="840.0" y="472.0" font-size="14" text-anchor="middle" fill="#0f172a">0,7</text>
+<rect x="863.0" y="293.8" width="34.0" height="156.2" fill="#15803d" stroke="#15803d" stroke-width="1"/>
+<text x="880.0" y="287.8" font-size="14" text-anchor="middle" fill="#0f172a">1953</text>
+<text x="880.0" y="472.0" font-size="14" text-anchor="middle" fill="#0f172a">0,8</text>
+<rect x="903.0" y="288.2" width="34.0" height="161.8" fill="#15803d" stroke="#15803d" stroke-width="1"/>
+<text x="920.0" y="282.2" font-size="14" text-anchor="middle" fill="#0f172a">2023</text>
+<text x="920.0" y="472.0" font-size="14" text-anchor="middle" fill="#0f172a">0,9</text>
+<text x="740.0" y="78.0" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Generador de Python (Mersenne Twister)</text>
+<text x="500.0" y="520.0" font-size="16" text-anchor="middle" fill="#475569">Casillas de ancho 0,1 sobre [0, 1]. Con uniformidad se esperarían 2000 por casilla.</text>
+</svg>

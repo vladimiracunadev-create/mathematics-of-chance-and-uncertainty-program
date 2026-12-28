@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Tres velocidades de convergencia hacia un punto fijo</title>
+<desc>Gráfica del logaritmo decimal del error en 20 pasos. El método de Newton para la raíz de 2, con multiplicador 0, cae en cinco pasos hasta el límite de la máquina. El mapa logístico con r = 2,8, con multiplicador -0,8, baja de forma geométrica hasta 9 por diez a la menos cuatro. El mapa x menos x al cubo, con multiplicador 1, baja muy despacio, hasta 0,144.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cuánto tarda en acercarse una órbita a su punto fijo</text>
+<rect x="80" y="80" width="480" height="400" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<line x1="80" y1="180" x2="560" y2="180" stroke="#e2e8f0"/>
+<line x1="80" y1="280" x2="560" y2="280" stroke="#e2e8f0"/>
+<line x1="80" y1="380" x2="560" y2="380" stroke="#e2e8f0"/>
+<polyline points="80,89.6 104,106.7 128,145.3 152,221.8 176,374.9 200,471.3 224,471.3 560,471.3" fill="none" stroke="#2563eb" stroke-width="3"/>
+<polyline points="80,88.8 104,97.8 128,112.6 152,113.3 176,117.7 200,119.0 224,122.5 248,124.2 272,127.3 296,129.2 320,132.1 344,134.2 368,136.8 392,139.1 416,141.7 440,144.0 464,146.5 488,148.8 512,151.3 536,153.7 560,156.1" fill="none" stroke="#16a34a" stroke-width="3"/>
+<polyline points="80,87.5 104,90.6 128,92.3 152,93.5 176,94.4 200,95.2 224,95.9 248,96.5 272,97.0 296,97.5 320,98.0 344,98.4 368,98.7 392,99.1 416,99.4 440,99.7 464,100.0 488,100.3 512,100.5 536,100.8 560,101.0" fill="none" stroke="#dc2626" stroke-width="3"/>
+<text x="70" y="86" font-size="15" text-anchor="end" fill="#0f172a">1</text>
+<text x="70" y="186" font-size="15" text-anchor="end" fill="#0f172a">1e-4</text>
+<text x="70" y="286" font-size="15" text-anchor="end" fill="#0f172a">1e-8</text>
+<text x="70" y="386" font-size="15" text-anchor="end" fill="#0f172a">1e-12</text>
+<text x="70" y="486" font-size="15" text-anchor="end" fill="#0f172a">1e-16</text>
+<text x="80" y="505" font-size="15" text-anchor="middle" fill="#0f172a">0</text>
+<text x="320" y="505" font-size="15" text-anchor="middle" fill="#0f172a">10</text>
+<text x="560" y="505" font-size="15" text-anchor="middle" fill="#0f172a">20</text>
+<text x="320" y="530" font-size="16" text-anchor="middle" fill="#475569">número de pasos n (eje vertical: error, escala logarítmica)</text>
+<rect x="600" y="100" width="360" height="110" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+<text x="616" y="128" font-size="17" fill="#0f172a" font-weight="bold">Azul: Newton para la raíz de 2</text>
+<text x="616" y="154" font-size="16" fill="#0f172a">Multiplicador 0 (superestable).</text>
+<text x="616" y="178" font-size="16" fill="#0f172a">El error se eleva al cuadrado:</text>
+<text x="616" y="200" font-size="16" fill="#0f172a">2,5e-3, 2,1e-6, 1,6e-12.</text>
+<rect x="600" y="230" width="360" height="110" rx="8" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.5"/>
+<text x="616" y="258" font-size="17" fill="#0f172a" font-weight="bold">Verde: logístico, r = 2,8</text>
+<text x="616" y="284" font-size="16" fill="#0f172a">Multiplicador -0,8: el error se</text>
+<text x="616" y="308" font-size="16" fill="#0f172a">reduce a un 80 % en cada paso.</text>
+<text x="616" y="330" font-size="16" fill="#0f172a">Tras 20 pasos: 9,0e-4.</text>
+<rect x="600" y="360" width="360" height="120" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/>
+<text x="616" y="388" font-size="17" fill="#0f172a" font-weight="bold">Rojo: x menos x al cubo</text>
+<text x="616" y="414" font-size="16" fill="#0f172a">Multiplicador 1 (caso marginal).</text>
+<text x="616" y="438" font-size="16" fill="#0f172a">Tras 20 pasos el valor sigue en 0,144;</text>
+<text x="616" y="462" font-size="16" fill="#0f172a">la bajada es muy lenta.</text>
+</svg>

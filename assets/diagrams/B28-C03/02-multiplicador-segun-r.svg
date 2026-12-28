@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Multiplicador de los dos puntos fijos del mapa logístico según r</title>
+<desc>Gráfica del multiplicador f'(x*) frente a r entre 0 y 4. El punto fijo 0 tiene multiplicador r, una recta creciente que cruza el valor 1 en r = 1. El punto fijo 1 - 1/r tiene multiplicador 2 - r, una recta decreciente que vale 1 en r = 1, 0 en r = 2 y -1 en r = 3. La banda gris entre -1 y 1 es la zona de estabilidad.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Multiplicador de cada punto fijo frente al parámetro r</text>
+<rect x="80" y="80" width="540" height="400" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<rect x="80" y="280" width="540" height="133.3" fill="#e2e8f0"/>
+<line x1="80" y1="346.7" x2="620" y2="346.7" stroke="#334155" stroke-width="1.5"/>
+<line x1="80" y1="346.7" x2="620" y2="80" stroke="#dc2626" stroke-width="3"/>
+<line x1="215" y1="280" x2="620" y2="480" stroke="#2563eb" stroke-width="3"/>
+<circle cx="215" cy="280" r="6" fill="#0f172a"/>
+<circle cx="350" cy="346.7" r="6" fill="#0f172a"/>
+<circle cx="485" cy="413.3" r="6" fill="#0f172a"/>
+<text x="215" y="505" font-size="16" text-anchor="middle" fill="#0f172a">1</text>
+<text x="350" y="505" font-size="16" text-anchor="middle" fill="#0f172a">2</text>
+<text x="485" y="505" font-size="16" text-anchor="middle" fill="#0f172a">3</text>
+<text x="620" y="505" font-size="16" text-anchor="middle" fill="#0f172a">4</text>
+<text x="80" y="505" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<text x="70" y="286" font-size="16" text-anchor="end" fill="#0f172a">1</text>
+<text x="70" y="352" font-size="16" text-anchor="end" fill="#0f172a">0</text>
+<text x="70" y="419" font-size="16" text-anchor="end" fill="#0f172a">-1</text>
+<text x="70" y="86" font-size="16" text-anchor="end" fill="#0f172a">4</text>
+<text x="350" y="530" font-size="16" text-anchor="middle" fill="#475569">parámetro r</text>
+<text x="510" y="180" font-size="16" fill="#dc2626" font-weight="bold">punto fijo 0: r</text>
+<text x="100" y="450" font-size="16" fill="#2563eb" font-weight="bold">punto fijo 1 - 1/r: 2 - r (para r mayor que 1)</text>
+<rect x="660" y="90" width="300" height="110" rx="8" fill="#ffffff" stroke="#334155"/>
+<text x="676" y="118" font-size="14" fill="#0f172a" font-weight="bold">Banda gris: |multiplicador| menor que 1</text>
+<text x="676" y="146" font-size="16" fill="#0f172a">Dentro de ella el punto fijo atrae;</text>
+<text x="676" y="170" font-size="16" fill="#0f172a">fuera, repele. En el borde (1 o -1)</text>
+<text x="676" y="194" font-size="16" fill="#0f172a">la linealización no decide.</text>
+<rect x="660" y="220" width="300" height="130" rx="8" fill="#ffffff" stroke="#334155"/>
+<text x="676" y="248" font-size="17" fill="#0f172a" font-weight="bold">Tres puntos marcados</text>
+<text x="676" y="276" font-size="16" fill="#0f172a">r = 1: los dos puntos fijos se cruzan</text>
+<text x="676" y="300" font-size="16" fill="#0f172a">y se intercambian la estabilidad.</text>
+<text x="676" y="324" font-size="16" fill="#0f172a">r = 2: multiplicador 0, convergencia</text>
+<text x="676" y="344" font-size="16" fill="#0f172a">muy rápida.</text>
+<rect x="660" y="370" width="300" height="110" rx="8" fill="#ffffff" stroke="#334155"/>
+<text x="676" y="398" font-size="17" fill="#0f172a" font-weight="bold">r = 3: multiplicador -1</text>
+<text x="676" y="426" font-size="16" fill="#0f172a">El punto 1 - 1/r deja de atraer y</text>
+<text x="676" y="450" font-size="16" fill="#0f172a">nace un ciclo de periodo 2.</text>
+</svg>

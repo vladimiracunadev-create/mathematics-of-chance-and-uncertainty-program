@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Error de predicción por vecino más próximo según el horizonte</title>
+<desc>Gráfica en escala logarítmica del error cuadrático medio al predecir h pasos adelante con el método del vecino más próximo, para h igual a 1, 2, 3, 4, 6 y 8. Para la serie caótica el error sube de 0,0010 a 0,1411, es decir, crece de forma exponencial con el horizonte. Para la serie aleatoria el error se queda en torno a 0,41 sin importar el horizonte.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="34" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Predecible al principio, impredecible después</text>
+<rect x="70" y="80" width="560" height="410" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<line x1="70" y1="455" x2="630" y2="455" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="70" y1="330" x2="630" y2="330" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="70" y1="205" x2="630" y2="205" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="70" y1="80" x2="630" y2="80" stroke="#e2e8f0" stroke-width="1"/>
+<polyline fill="none" stroke="#2563eb" stroke-width="3" points="110,455 205,415 300,379 395,338 490,265 585,186"/>
+<circle cx="110" cy="455" r="6" fill="#2563eb"/><circle cx="205" cy="415" r="6" fill="#2563eb"/><circle cx="300" cy="379" r="6" fill="#2563eb"/><circle cx="395" cy="338" r="6" fill="#2563eb"/><circle cx="490" cy="265" r="6" fill="#2563eb"/><circle cx="585" cy="186" r="6" fill="#2563eb"/>
+<polyline fill="none" stroke="#ea580c" stroke-width="3" points="110,127 205,126 300,130 395,127 490,128 585,128"/>
+<rect x="104" y="121" width="12" height="12" fill="#ea580c"/><rect x="199" y="120" width="12" height="12" fill="#ea580c"/><rect x="294" y="124" width="12" height="12" fill="#ea580c"/><rect x="389" y="121" width="12" height="12" fill="#ea580c"/><rect x="484" y="122" width="12" height="12" fill="#ea580c"/><rect x="579" y="122" width="12" height="12" fill="#ea580c"/>
+<text x="64" y="459" font-size="15" text-anchor="end" fill="#0f172a">0,001</text>
+<text x="64" y="334" font-size="15" text-anchor="end" fill="#0f172a">0,01</text>
+<text x="64" y="209" font-size="15" text-anchor="end" fill="#0f172a">0,1</text>
+<text x="64" y="84" font-size="15" text-anchor="end" fill="#0f172a">1</text>
+<text x="110" y="512" font-size="15" text-anchor="middle" fill="#0f172a">1</text>
+<text x="205" y="512" font-size="15" text-anchor="middle" fill="#0f172a">2</text>
+<text x="300" y="512" font-size="15" text-anchor="middle" fill="#0f172a">3</text>
+<text x="395" y="512" font-size="15" text-anchor="middle" fill="#0f172a">4</text>
+<text x="490" y="512" font-size="15" text-anchor="middle" fill="#0f172a">6</text>
+<text x="585" y="512" font-size="15" text-anchor="middle" fill="#0f172a">8</text>
+<text x="350" y="540" font-size="16" text-anchor="middle" fill="#475569">horizonte h (pasos hacia adelante)</text>
+<text x="500" y="302" font-size="16" fill="#1d4ed8" font-weight="bold">Caos</text>
+<text x="500" y="156" font-size="16" fill="#c2410c" font-weight="bold">Azar</text>
+<rect x="660" y="80" width="300" height="140" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+<text x="680" y="110" font-size="18" fill="#0f172a" font-weight="bold">Serie caótica (r = 4)</text>
+<text x="680" y="138" font-size="16" fill="#0f172a">h = 1: error 0,0010</text>
+<text x="680" y="162" font-size="16" fill="#0f172a">h = 4: error 0,0087</text>
+<text x="680" y="186" font-size="16" fill="#0f172a">h = 8: error 0,1411</text>
+<text x="680" y="210" font-size="16" fill="#0f172a">Crece unas 140 veces en 7 pasos.</text>
+<rect x="660" y="235" width="300" height="115" rx="8" fill="#fff7ed" stroke="#ea580c" stroke-width="1.5"/>
+<text x="680" y="265" font-size="18" fill="#0f172a" font-weight="bold">Serie aleatoria</text>
+<text x="680" y="293" font-size="16" fill="#0f172a">Error entre 0,40 y 0,42 siempre.</text>
+<text x="680" y="317" font-size="16" fill="#0f172a">El pasado no ayuda a predecir.</text>
+<text x="680" y="341" font-size="16" fill="#0f172a">Es 1,4 veces la desviación típica.</text>
+<rect x="660" y="365" width="300" height="125" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+<text x="680" y="395" font-size="18" fill="#0f172a" font-weight="bold">Lección</text>
+<text x="680" y="423" font-size="16" fill="#0f172a">El caos es predecible a corto</text>
+<text x="680" y="447" font-size="16" fill="#0f172a">plazo y el azar no lo es nunca;</text>
+<text x="680" y="471" font-size="16" fill="#0f172a">el error del caos crece con h.</text>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Espectros de Lyapunov de los atractores de Hénon y de Lorenz</title>
+<desc>Dos paneles de barras. A la izquierda, el mapa de Hénon, con exponentes 0,4209 (estira) y -1,6248 (contrae); su suma, -1,2040, es el logaritmo de 0,3. A la derecha, el flujo de Lorenz, con exponentes 0,896 (estira), -0,003 (neutro, a lo largo de la trayectoria) y -14,559 (contrae); su suma, -13,667, es la divergencia del campo. Las escalas de los dos paneles son distintas.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="34" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un atractor extraño estira en una dirección y contrae en las demás</text>
+<rect x="30" y="70" width="400" height="420" rx="10" fill="#ffffff" stroke="#334155"/>
+<rect x="450" y="70" width="520" height="420" rx="10" fill="#ffffff" stroke="#334155"/>
+<text x="230" y="102" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Hénon (mapa)</text>
+<text x="710" y="102" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Lorenz (flujo)</text>
+<line x1="60" y1="190" x2="400" y2="190" stroke="#334155" stroke-width="2"/>
+<rect x="120" y="150" width="70" height="40" fill="#16a34a"/>
+<rect x="260" y="190" width="70" height="146" fill="#dc2626"/>
+<text x="155" y="140" font-size="17" text-anchor="middle" fill="#0f172a">0,4209</text>
+<text x="295" y="360" font-size="17" text-anchor="middle" fill="#0f172a">-1,6248</text>
+<text x="155" y="214" font-size="15" text-anchor="middle" fill="#ffffff">estira</text>
+<text x="295" y="263" font-size="15" text-anchor="middle" fill="#ffffff">contrae</text>
+<text x="230" y="400" font-size="16" text-anchor="middle" fill="#0f172a">suma = -1,2040 = ln 0,3</text>
+<text x="230" y="424" font-size="16" text-anchor="middle" fill="#0f172a">el área se multiplica por 0,3</text>
+<text x="230" y="460" font-size="15" text-anchor="middle" fill="#475569">escala: 90 px por unidad</text>
+<line x1="470" y1="150" x2="950" y2="150" stroke="#334155" stroke-width="2"/>
+<rect x="520" y="136" width="70" height="14" fill="#16a34a"/>
+<rect x="670" y="149" width="70" height="2" fill="#64748b"/>
+<rect x="820" y="150" width="70" height="218" fill="#dc2626"/>
+<text x="555" y="124" font-size="17" text-anchor="middle" fill="#0f172a">0,896</text>
+<text x="705" y="134" font-size="17" text-anchor="middle" fill="#0f172a">-0,003</text>
+<text x="855" y="392" font-size="17" text-anchor="middle" fill="#0f172a">-14,559</text>
+<text x="555" y="178" font-size="15" text-anchor="middle" fill="#0f172a">estira</text>
+<text x="705" y="178" font-size="15" text-anchor="middle" fill="#0f172a">neutro</text>
+<text x="855" y="262" font-size="15" text-anchor="middle" fill="#ffffff">contrae</text>
+<text x="710" y="430" font-size="16" text-anchor="middle" fill="#0f172a">suma = -13,667 = -(sigma + 1 + beta)</text>
+<text x="710" y="454" font-size="16" text-anchor="middle" fill="#0f172a">el volumen se multiplica por 0,255 cada 0,1</text>
+<text x="710" y="478" font-size="15" text-anchor="middle" fill="#475569">escala: 15 px por unidad</text>
+<text x="500" y="526" font-size="15" text-anchor="middle" fill="#475569">Valores del laboratorio de la clase (Lorenz: T = 300, un único integrador de paso fijo).</text>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Pendiente local del conteo de cajas según la escala, en Hénon y en Lorenz</title>
+<desc>Pendiente local de log N frente a log 1/lado, en función de log2 de 1/lado. Para Hénon, con 200000 puntos, la pendiente se mantiene entre 1,10 y 1,25 para lados de 1/8 a 1/2048. Para Lorenz, con 100000 puntos, sube a 1,85 con lados de 1 a 2, y cae hasta 0,40 con lados pequeños porque faltan puntos. Las rectas horizontales marcan los valores de Kaplan y Yorke, 1,259 y 2,061.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="34" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Hay que elegir bien el rango de escalas</text>
+<text x="500" y="58" font-size="16" text-anchor="middle" fill="#475569">Pendiente local del conteo de cajas entre lados consecutivos</text>
+<line x1="120" y1="460" x2="920" y2="460" stroke="#334155" stroke-width="2"/>
+<line x1="120" y1="90" x2="120" y2="460" stroke="#334155" stroke-width="2"/>
+<text x="110" y="466" font-size="15" text-anchor="end" fill="#0f172a">0</text>
+<text x="110" y="386" font-size="15" text-anchor="end" fill="#0f172a">0,5</text>
+<text x="110" y="316" font-size="15" text-anchor="end" fill="#0f172a">1</text>
+<text x="110" y="236" font-size="15" text-anchor="end" fill="#0f172a">1,5</text>
+<text x="110" y="166" font-size="15" text-anchor="end" fill="#0f172a">2</text>
+<text x="120" y="486" font-size="15" text-anchor="middle" fill="#0f172a">-2</text>
+<text x="240" y="486" font-size="15" text-anchor="middle" fill="#0f172a">0</text>
+<text x="360" y="486" font-size="15" text-anchor="middle" fill="#0f172a">2</text>
+<text x="480" y="486" font-size="15" text-anchor="middle" fill="#0f172a">4</text>
+<text x="600" y="486" font-size="15" text-anchor="middle" fill="#0f172a">6</text>
+<text x="720" y="486" font-size="15" text-anchor="middle" fill="#0f172a">8</text>
+<text x="840" y="486" font-size="15" text-anchor="middle" fill="#0f172a">10</text>
+<text x="520" y="516" font-size="16" text-anchor="middle" fill="#0f172a">log2 de 1/lado de la caja (hacia la derecha, cajas más pequeñas)</text>
+<line x1="120" y1="271" x2="920" y2="271" stroke="#ea580c" stroke-width="1.5" stroke-dasharray="6 5"/>
+<line x1="120" y1="151" x2="920" y2="151" stroke="#2563eb" stroke-width="1.5" stroke-dasharray="6 5"/>
+<polyline points="420,285 480,275 540,274 600,273 660,278 720,276 780,280 840,275 900,294" fill="none" stroke="#ea580c" stroke-width="3"/>
+<polyline points="120,192 180,184 240,182 300,195 360,228 420,307 480,400" fill="none" stroke="#2563eb" stroke-width="3"/>
+<circle cx="420" cy="285" r="5" fill="#ea580c"/>
+<circle cx="480" cy="275" r="5" fill="#ea580c"/>
+<circle cx="540" cy="274" r="5" fill="#ea580c"/>
+<circle cx="600" cy="273" r="5" fill="#ea580c"/>
+<circle cx="660" cy="278" r="5" fill="#ea580c"/>
+<circle cx="720" cy="276" r="5" fill="#ea580c"/>
+<circle cx="780" cy="280" r="5" fill="#ea580c"/>
+<circle cx="840" cy="275" r="5" fill="#ea580c"/>
+<circle cx="900" cy="294" r="5" fill="#ea580c"/>
+<circle cx="120" cy="192" r="5" fill="#2563eb"/>
+<circle cx="180" cy="184" r="5" fill="#2563eb"/>
+<circle cx="240" cy="182" r="5" fill="#2563eb"/>
+<circle cx="300" cy="195" r="5" fill="#2563eb"/>
+<circle cx="360" cy="228" r="5" fill="#2563eb"/>
+<circle cx="420" cy="307" r="5" fill="#2563eb"/>
+<circle cx="480" cy="400" r="5" fill="#2563eb"/>
+<text x="560" y="250" font-size="16" fill="#ea580c">Hénon (200.000 puntos); Kaplan y Yorke 1,259</text>
+<text x="140" y="140" font-size="16" fill="#2563eb">Lorenz (100.000 puntos); Kaplan y Yorke 2,061</text>
+<text x="500" y="420" font-size="16" fill="#0f172a">Cuando faltan puntos, la pendiente cae:</text>
+<text x="500" y="444" font-size="16" fill="#0f172a">la curva azul baja a 0,40 con lado 1/16.</text>
+<text x="500" y="546" font-size="15" text-anchor="middle" fill="#475569">Datos del laboratorio de la clase; cada punto compara dos lados consecutivos de razón 1/2.</text>
+</svg>

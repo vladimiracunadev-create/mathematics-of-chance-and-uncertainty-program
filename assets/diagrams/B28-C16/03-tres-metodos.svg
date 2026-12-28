@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Tres maneras de calcular numéricamente un exponente de Lyapunov</title>
+<desc>Tres columnas. Primera: promedio de logaritmos de la derivada, para mapas de una variable, con resultado 0,6931 en r = 4. Segunda: dos trayectorias con reescalado de la separación, con resultado 0,6931 en r = 4 y datos de partida 10 a la menos 8. Tercera: vector tangente con normalización, para mapas y flujos de varias variables, con resultados 0,4209 en Hénon y 0,905 en Lorenz.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Tres métodos, un mismo número</text>
+<rect x="30" y="70" width="300" height="410" rx="10" fill="#ffffff" stroke="#2563eb" stroke-width="2"/>
+<rect x="350" y="70" width="300" height="410" rx="10" fill="#ffffff" stroke="#16a34a" stroke-width="2"/>
+<rect x="670" y="70" width="300" height="410" rx="10" fill="#ffffff" stroke="#ea580c" stroke-width="2"/>
+<text x="180" y="104" font-size="20" text-anchor="middle" fill="#2563eb" font-weight="bold">1. Derivada</text>
+<text x="500" y="104" font-size="20" text-anchor="middle" fill="#16a34a" font-weight="bold">2. Dos trayectorias</text>
+<text x="820" y="104" font-size="20" text-anchor="middle" fill="#ea580c" font-weight="bold">3. Vector tangente</text>
+<text x="180" y="140" font-size="16" text-anchor="middle" fill="#0f172a">Para mapas de una variable</text>
+<text x="180" y="180" font-size="16" text-anchor="middle" fill="#0f172a">1. Se descarta el transitorio.</text>
+<text x="180" y="208" font-size="16" text-anchor="middle" fill="#0f172a">2. En cada paso se suma</text>
+<text x="180" y="232" font-size="16" text-anchor="middle" fill="#0f172a">ln|f'(x)|.</text>
+<text x="180" y="260" font-size="16" text-anchor="middle" fill="#0f172a">3. Se divide entre n.</text>
+<text x="180" y="310" font-size="16" text-anchor="middle" fill="#475569">Necesita la derivada exacta.</text>
+<text x="180" y="334" font-size="16" text-anchor="middle" fill="#475569">Falla si f' = 0 en la órbita.</text>
+<text x="180" y="400" font-size="17" text-anchor="middle" fill="#0f172a">Logístico, r = 4:</text>
+<text x="180" y="430" font-size="22" text-anchor="middle" fill="#2563eb" font-weight="bold">0,6931</text>
+<text x="500" y="140" font-size="16" text-anchor="middle" fill="#0f172a">No exige la derivada</text>
+<text x="500" y="180" font-size="16" text-anchor="middle" fill="#0f172a">1. Dos órbitas a distancia d0.</text>
+<text x="500" y="208" font-size="16" text-anchor="middle" fill="#0f172a">2. Un paso de ambas y se mide</text>
+<text x="500" y="232" font-size="16" text-anchor="middle" fill="#0f172a">la distancia d.</text>
+<text x="500" y="260" font-size="16" text-anchor="middle" fill="#0f172a">3. Se suma ln(d / d0).</text>
+<text x="500" y="288" font-size="16" text-anchor="middle" fill="#0f172a">4. Se acerca la segunda órbita</text>
+<text x="500" y="312" font-size="16" text-anchor="middle" fill="#0f172a">hasta que vuelve a valer d0.</text>
+<text x="500" y="352" font-size="16" text-anchor="middle" fill="#475569">d0 ni muy grande ni muy pequeño.</text>
+<text x="500" y="400" font-size="17" text-anchor="middle" fill="#0f172a">Logístico, r = 4:</text>
+<text x="500" y="430" font-size="22" text-anchor="middle" fill="#16a34a" font-weight="bold">0,6931</text>
+<text x="820" y="140" font-size="16" text-anchor="middle" fill="#0f172a">Para varias variables y flujos</text>
+<text x="820" y="180" font-size="16" text-anchor="middle" fill="#0f172a">1. Se avanza el estado y un</text>
+<text x="820" y="204" font-size="16" text-anchor="middle" fill="#0f172a">vector v con la matriz jacobiana.</text>
+<text x="820" y="232" font-size="16" text-anchor="middle" fill="#0f172a">2. Se suma ln de la longitud de v.</text>
+<text x="820" y="260" font-size="16" text-anchor="middle" fill="#0f172a">3. Se normaliza v a longitud 1.</text>
+<text x="820" y="310" font-size="16" text-anchor="middle" fill="#475569">Evita el desbordamiento y da</text>
+<text x="820" y="334" font-size="16" text-anchor="middle" fill="#475569">el exponente mayor.</text>
+<text x="780" y="400" font-size="17" text-anchor="end" fill="#0f172a">Hénon:</text>
+<text x="800" y="400" font-size="22" fill="#ea580c" font-weight="bold">0,4209</text>
+<text x="780" y="440" font-size="17" text-anchor="end" fill="#0f172a">Lorenz:</text>
+<text x="800" y="440" font-size="22" fill="#ea580c" font-weight="bold">0,905</text>
+<text x="500" y="516" font-size="16" text-anchor="middle" fill="#475569">Resultados del laboratorio de la clase; Lorenz con sigma = 10, rho = 28, beta = 8/3 y T = 1000.</text>
+</svg>

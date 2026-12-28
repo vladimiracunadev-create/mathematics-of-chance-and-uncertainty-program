@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Horizonte de previsión según los dígitos correctos del dato inicial</title>
+<desc>Gráfica de pasos hasta que dos órbitas del mapa logístico con r igual a 4 se separan más de 0,1, frente a los dígitos decimales correctos del dato inicial. Puntos medidos: 4 dígitos, 11 pasos; 8 dígitos, 24,9; 12 dígitos, 37,6; coma flotante de 16 dígitos, 52; 30 dígitos, 101. Una recta de pendiente 3,32 pasos por dígito se ajusta a los puntos.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="34" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Cada dígito extra compra unos 3,3 pasos de previsión</text>
+<rect x="90" y="80" width="480" height="400" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<line x1="90" y1="390" x2="570" y2="390" stroke="#e2e8f0"/>
+<line x1="90" y1="300" x2="570" y2="300" stroke="#e2e8f0"/>
+<line x1="90" y1="210" x2="570" y2="210" stroke="#e2e8f0"/>
+<line x1="90" y1="120" x2="570" y2="120" stroke="#e2e8f0"/>
+<line x1="105" y1="480" x2="540" y2="133.4" stroke="#94a3b8" stroke-width="2" stroke-dasharray="7 5"/>
+<polyline points="150,440.4 210,390.4 270,344.6 330,292.8 540,116.4" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+<circle cx="150" cy="440.4" r="7" fill="#2563eb"/>
+<circle cx="210" cy="390.4" r="7" fill="#2563eb"/>
+<circle cx="270" cy="344.6" r="7" fill="#2563eb"/>
+<circle cx="330" cy="292.8" r="9" fill="#dc2626"/>
+<circle cx="540" cy="116.4" r="7" fill="#2563eb"/>
+<text x="80" y="486" font-size="15" text-anchor="end" fill="#0f172a">0</text>
+<text x="80" y="394" font-size="15" text-anchor="end" fill="#0f172a">25</text>
+<text x="80" y="304" font-size="15" text-anchor="end" fill="#0f172a">50</text>
+<text x="80" y="214" font-size="15" text-anchor="end" fill="#0f172a">75</text>
+<text x="80" y="124" font-size="15" text-anchor="end" fill="#0f172a">100</text>
+<text x="150" y="506" font-size="15" text-anchor="middle" fill="#0f172a">4</text>
+<text x="210" y="506" font-size="15" text-anchor="middle" fill="#0f172a">8</text>
+<text x="270" y="506" font-size="15" text-anchor="middle" fill="#0f172a">12</text>
+<text x="330" y="506" font-size="15" text-anchor="middle" fill="#0f172a">16</text>
+<text x="540" y="506" font-size="15" text-anchor="middle" fill="#0f172a">30</text>
+<text x="330" y="535" font-size="15" text-anchor="middle" fill="#475569">dígitos decimales correctos del dato inicial</text>
+<text x="165" y="425" font-size="15" fill="#1e3a8a">11</text>
+<text x="225" y="378" font-size="15" fill="#1e3a8a">24,9</text>
+<text x="285" y="334" font-size="15" fill="#1e3a8a">37,6</text>
+<text x="345" y="282" font-size="15" fill="#7f1d1d">52</text>
+<text x="500" y="106" font-size="15" fill="#1e3a8a">101</text>
+<rect x="610" y="90" width="350" height="390" rx="8" fill="#ffffff" stroke="#334155"/>
+<text x="626" y="120" font-size="17" fill="#0f172a" font-weight="bold">Cómo leer la gráfica</text>
+<text x="626" y="152" font-size="16" fill="#0f172a">Vertical: pasos hasta que dos</text>
+<text x="626" y="176" font-size="16" fill="#0f172a">órbitas difieren en más de 0,1.</text>
+<text x="626" y="214" font-size="16" fill="#0f172a">Azul: medidas con diferencias</text>
+<text x="626" y="238" font-size="16" fill="#0f172a">iniciales de 1e-4, 1e-8, 1e-12 y</text>
+<text x="626" y="262" font-size="16" fill="#0f172a">con 30 dígitos contra 60.</text>
+<text x="626" y="300" font-size="16" fill="#dc2626">Rojo: coma flotante (unos 16</text>
+<text x="626" y="324" font-size="16" fill="#dc2626">dígitos) contra 80 dígitos: 52.</text>
+<text x="626" y="362" font-size="16" fill="#0f172a">Gris discontinua: la predicción</text>
+<text x="626" y="386" font-size="16" fill="#0f172a">3,32 por dígito, menos 1 dígito</text>
+<text x="626" y="410" font-size="16" fill="#0f172a">porque se mide hasta 0,1.</text>
+<text x="626" y="448" font-size="16" fill="#475569">El plazo crece en proporción a los dígitos.</text>
+</svg>

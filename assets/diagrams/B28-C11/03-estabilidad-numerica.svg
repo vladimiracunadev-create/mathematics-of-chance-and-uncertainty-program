@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Factor de amplificación por paso de tres métodos para la ecuación x' = -lambda x</title>
+<desc>Gráfica del valor absoluto del factor por el que cada método multiplica la solución en un paso, en función de z igual a h por lambda, entre 0 y 3,2. Euler explícito, |1 - z|, es estable hasta z = 2. Runge-Kutta 4 es estable hasta cerca de 2,785. Euler implícito, 1 dividido por 1 + z, es estable para todo z positivo. La línea horizontal en 1 separa la zona estable de la inestable.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="34" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Hasta qué paso es estable cada método</text>
+<rect x="80" y="80" width="480" height="400" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<line x1="80" y1="280" x2="560" y2="280" stroke="#dc2626" stroke-width="2" stroke-dasharray="8 6"/>
+<polyline fill="none" stroke="#2563eb" stroke-width="3" points="80,280 110,320 140,360 170,400 200,440 230,480 260,440 290,400 320,360 350,320 380,280 410,240 440,200 470,160 500,120 530,80 560,40"/>
+<polyline fill="none" stroke="#16a34a" stroke-width="3" points="80,280 110,316 140,346 170,370 200,390 230,405 260,416 290,423 320,426 350,423 380,413 410,396 440,368 470,329 500,276 530,205 560,114"/>
+<polyline fill="none" stroke="#ea580c" stroke-width="3" points="80,280 110,313 140,337 170,355 200,369 230,380 260,389 290,397 320,403 350,409 380,413 410,418 440,421 470,424 500,427 530,430 560,432"/>
+<line x1="380" y1="480" x2="380" y2="80" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4 4"/>
+<line x1="498" y1="480" x2="498" y2="80" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="74" y="484" font-size="15" text-anchor="end" fill="#0f172a">0</text>
+<text x="74" y="284" font-size="15" text-anchor="end" fill="#b91c1c" font-weight="bold">1</text>
+<text x="74" y="84" font-size="15" text-anchor="end" fill="#0f172a">2</text>
+<text x="80" y="502" font-size="15" text-anchor="middle" fill="#0f172a">0</text>
+<text x="230" y="502" font-size="15" text-anchor="middle" fill="#0f172a">1</text>
+<text x="380" y="502" font-size="15" text-anchor="middle" fill="#0f172a">2</text>
+<text x="530" y="502" font-size="15" text-anchor="middle" fill="#0f172a">3</text>
+<text x="320" y="530" font-size="16" text-anchor="middle" fill="#475569">z = h lambda (paso por velocidad de decaimiento)</text>
+<text x="36" y="280" font-size="16" text-anchor="middle" fill="#475569" transform="rotate(-90 36 280)">factor por paso</text>
+<text x="388" y="462" font-size="15" fill="#475569">z = 2</text>
+<text x="566" y="462" font-size="15" fill="#475569">z = 2,785</text>
+<rect x="600" y="80" width="360" height="110" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+<text x="620" y="110" font-size="18" fill="#0f172a" font-weight="bold">Euler explícito: 1 - z</text>
+<text x="620" y="138" font-size="16" fill="#0f172a">Estable solo si z es menor que 2.</text>
+<text x="620" y="162" font-size="16" fill="#0f172a">Con z entre 1 y 2 el signo oscila.</text>
+<text x="620" y="182" font-size="16" fill="#0f172a">Con z mayor que 2 diverge.</text>
+<rect x="600" y="205" width="360" height="110" rx="8" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.5"/>
+<text x="620" y="235" font-size="18" fill="#0f172a" font-weight="bold">Runge-Kutta 4: polinomio de 4.º grado</text>
+<text x="620" y="263" font-size="16" fill="#0f172a">Estable hasta z = 2,785 (aprox.).</text>
+<text x="620" y="287" font-size="16" fill="#0f172a">Más margen que Euler, no infinito.</text>
+<text x="620" y="307" font-size="16" fill="#0f172a">Con z = 3 el factor ya es 1,375.</text>
+<rect x="600" y="330" width="360" height="110" rx="8" fill="#fff7ed" stroke="#ea580c" stroke-width="1.5"/>
+<text x="620" y="360" font-size="18" fill="#0f172a" font-weight="bold">Euler implícito: 1 / (1 + z)</text>
+<text x="620" y="388" font-size="16" fill="#0f172a">Estable para todo z positivo.</text>
+<text x="620" y="412" font-size="16" fill="#0f172a">Pero amortigua de más: con z = 3</text>
+<text x="620" y="432" font-size="16" fill="#0f172a">la solución cae un 75 % por paso.</text>
+<text x="780" y="478" font-size="15" text-anchor="middle" fill="#991b1b">Zona inestable: factor mayor que 1</text>
+</svg>

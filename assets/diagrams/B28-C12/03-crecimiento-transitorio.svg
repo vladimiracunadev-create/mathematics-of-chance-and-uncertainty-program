@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Crecimiento transitorio en un sistema lineal con autovalores negativos</title>
+<desc>Gráfica de la norma de la matriz exponencial de A en función del tiempo, entre 0 y 6, para A con filas (-1, 10) y (0, -2), cuyos autovalores son -1 y -2. La curva azul sube de 1 a un máximo de 2,563 en t = 0,66 antes de decaer. La curva naranja es e elevado a -t, el decaimiento del caso sin acoplamiento, que baja desde 1. Una línea horizontal marca el nivel 1.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="34" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Estable no significa que todo decaiga enseguida</text>
+<rect x="80" y="80" width="480" height="400" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<line x1="80" y1="347" x2="560" y2="347" stroke="#dc2626" stroke-width="2" stroke-dasharray="8 6"/>
+<polyline fill="none" stroke="#2563eb" stroke-width="3" points="80,347 100,217 120,148 140,141 160,166 180,205 200,247 220,287 240,323 260,353 280,379 300,400 320,417 340,430 360,441 380,449 400,456 420,461 440,465 460,469 480,471 500,473 520,475 540,476 560,477"/>
+<polyline fill="none" stroke="#ea580c" stroke-width="3" points="80,347 100,376 120,399 140,417 160,431 180,442 200,450 220,457 240,462 260,466 280,469 300,471 320,473 340,475 360,476 380,477 400,478 420,478 440,479 460,479 480,479 500,479 520,479 540,480 560,480"/>
+<circle cx="133" cy="138" r="6" fill="#2563eb"/>
+<text x="148" y="130" font-size="15" fill="#1e3a8a" font-weight="bold">máximo 2,563 en t = 0,66</text>
+<text x="74" y="484" font-size="15" text-anchor="end" fill="#0f172a">0</text>
+<text x="74" y="351" font-size="15" text-anchor="end" fill="#b91c1c" font-weight="bold">1</text>
+<text x="74" y="217" font-size="15" text-anchor="end" fill="#0f172a">2</text>
+<text x="74" y="84" font-size="15" text-anchor="end" fill="#0f172a">3</text>
+<text x="80" y="502" font-size="15" text-anchor="middle" fill="#0f172a">0</text>
+<text x="240" y="502" font-size="15" text-anchor="middle" fill="#0f172a">2</text>
+<text x="400" y="502" font-size="15" text-anchor="middle" fill="#0f172a">4</text>
+<text x="560" y="502" font-size="15" text-anchor="middle" fill="#0f172a">6</text>
+<text x="320" y="530" font-size="16" text-anchor="middle" fill="#475569">tiempo t</text>
+<text x="36" y="280" font-size="16" text-anchor="middle" fill="#475569" transform="rotate(-90 36 280)">norma de exp(At)</text>
+<text x="300" y="300" font-size="15" fill="#1e3a8a" font-weight="bold">A con acoplamiento 10</text>
+<text x="300" y="440" font-size="15" fill="#c2410c" font-weight="bold">sin acoplamiento: e^(-t)</text>
+<rect x="600" y="80" width="370" height="130" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+<text x="620" y="108" font-size="18" fill="#0f172a" font-weight="bold">A = [-1, 10; 0, -2]</text>
+<text x="620" y="136" font-size="16" fill="#0f172a">Autovalores -1 y -2: estable.</text>
+<text x="620" y="160" font-size="16" fill="#0f172a">Pero la norma sube a 2,56 y baja</text>
+<text x="620" y="184" font-size="16" fill="#0f172a">por debajo de 1 recién en t = 2,2.</text>
+<rect x="600" y="225" width="370" height="130" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+<text x="620" y="253" font-size="18" fill="#0f172a" font-weight="bold">Valores medidos</text>
+<text x="620" y="281" font-size="16" fill="#0f172a">t = 0,5: 2,488     t = 1: 2,358</text>
+<text x="620" y="305" font-size="16" fill="#0f172a">t = 2: 1,178       t = 5: 0,0673</text>
+<text x="620" y="329" font-size="16" fill="#0f172a">t = 10: 0,0005</text>
+<rect x="600" y="370" width="370" height="110" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/>
+<text x="620" y="398" font-size="18" fill="#0f172a" font-weight="bold">Por qué importa</text>
+<text x="620" y="426" font-size="16" fill="#0f172a">Una perturbación pequeña puede</text>
+<text x="620" y="450" font-size="16" fill="#0f172a">crecer antes de decaer, y salir de</text>
+<text x="620" y="472" font-size="16" fill="#0f172a">la zona donde vale la linealización.</text>
+</svg>

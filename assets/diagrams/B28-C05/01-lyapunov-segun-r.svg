@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Exponente de Lyapunov del mapa logístico según r</title>
+<desc>Gráfica del exponente de Lyapunov estimado para r entre 2,8 y 4. Es negativo mientras hay un punto fijo o un ciclo estable, toca el cero en cada duplicación de periodo, cae a valores muy negativos en los ciclos superestables, se vuelve positivo después de r igual a 3,57 y se hunde de nuevo en la ventana de periodo 3 cerca de r igual a 3,83. En r igual a 4 vale ln 2, aproximadamente 0,693.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="32" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Signo del exponente de Lyapunov a lo largo de r</text>
+<rect x="90" y="70" width="840" height="430" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<rect x="90" y="70" width="840" height="143.3" fill="#fef2f2"/>
+<line x1="90" y1="213.3" x2="930" y2="213.3" stroke="#0f172a" stroke-width="1.5"/>
+<line x1="230" y1="70" x2="230" y2="500" stroke="#94a3b8" stroke-dasharray="6 5"/>
+<line x1="545" y1="70" x2="545" y2="500" stroke="#94a3b8" stroke-dasharray="6 5"/>
+<line x1="629" y1="70" x2="629" y2="500" stroke="#94a3b8" stroke-dasharray="6 5"/>
+<polyline points="90,245 97,243 104,242 111,240 118,238 125,237 132,235 139,233 146,232 153,230 160,228 167,227 174,225 181,224 188,222 195,221 202,219 209,218 216,216 223,215 230,213 237,216 244,219 251,223 258,226 265,230 272,233 279,237 286,242 293,246 300,251 307,256 314,262 321,268 328,275 335,283 342,292 349,302 356,313 363,327 370,345 377,368 384,402 391,472 398,500 405,412 412,373 419,348 426,329 433,314 440,302 447,291 454,282 461,274 468,267 475,260 482,254 489,248 496,243 503,238 510,233 517,229 524,224 531,220 538,217 545,214 552,222 559,232 566,247 573,275 580,338 587,264 594,241 601,227 608,217 615,228 622,224 629,212 636,198 643,193 650,187 657,185 664,184 671,216 678,180 685,177 692,173 699,169 706,164 713,163 720,162 727,161 734,160 741,160 748,229 755,162 762,158 769,154 776,154 783,153 790,151 797,151 804,151 811,266 818,220 825,212 832,158 839,152 846,147 853,143 860,142 867,143 874,136 881,134 888,134 895,130 902,137 909,128 916,125 923,122 930,114" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+<text x="80" y="76" font-size="15" text-anchor="end" fill="#0f172a">1</text>
+<text x="80" y="219" font-size="15" text-anchor="end" fill="#0f172a">0</text>
+<text x="80" y="362" font-size="15" text-anchor="end" fill="#0f172a">-1</text>
+<text x="80" y="506" font-size="15" text-anchor="end" fill="#0f172a">-2</text>
+<text x="90" y="522" font-size="15" text-anchor="middle" fill="#0f172a">2,8</text>
+<text x="230" y="522" font-size="15" text-anchor="middle" fill="#0f172a">3,0</text>
+<text x="370" y="522" font-size="15" text-anchor="middle" fill="#0f172a">3,2</text>
+<text x="510" y="522" font-size="15" text-anchor="middle" fill="#0f172a">3,4</text>
+<text x="650" y="522" font-size="15" text-anchor="middle" fill="#0f172a">3,6</text>
+<text x="790" y="522" font-size="15" text-anchor="middle" fill="#0f172a">3,8</text>
+<text x="930" y="522" font-size="15" text-anchor="middle" fill="#0f172a">4,0</text>
+<text x="510" y="548" font-size="15" text-anchor="middle" fill="#475569">parámetro r (el eje se corta en -2; en los ciclos superestables el valor real baja más)</text>
+<text x="238" y="142" font-size="15" fill="#0f172a">r = 3: toca 0</text>
+<text x="553" y="120" font-size="15" fill="#0f172a">r = 3,4495: toca 0</text>
+<text x="637" y="250" font-size="15" fill="#0f172a">r = 3,5699</text>
+<text x="700" y="320" font-size="15" fill="#0f172a">ventana de periodo 3</text>
+<text x="700" y="340" font-size="15" fill="#0f172a">(r = 3,83: lambda = -0,37)</text>
+<line x1="811" y1="270" x2="811" y2="300" stroke="#0f172a"/>
+<text x="860" y="95" font-size="15" text-anchor="middle" fill="#0f172a">r = 4: ln 2</text>
+<text x="105" y="110" font-size="15" fill="#b91c1c">zona positiva: sensibilidad</text>
+<text x="105" y="400" font-size="15" fill="#1d4ed8">zona negativa: estable</text>
+</svg>

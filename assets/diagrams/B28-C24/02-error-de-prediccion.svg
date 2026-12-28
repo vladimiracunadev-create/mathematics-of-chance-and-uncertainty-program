@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Error relativo del predictor de vecino más próximo por tipo de serie</title>
+<desc>Barras horizontales del error cuadrático relativo a la varianza: logística limpia 0,000; logística con ruido 0,05 de 0,208; AR(1) de 0,454; logística con ruido 0,20 de 1,288; ruido blanco de 1,928. Una línea marca el valor 1, que corresponde a predecir con la media.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500.0" y="36.0" font-size="21" text-anchor="middle" fill="#0f172a" font-weight="bold">Cuánto predice un vecino: error relativo a la varianza (menor es mejor)</text>
+<text x="318.0" y="117.0" font-size="17" text-anchor="end" fill="#0f172a">Logística r = 4, limpia</text>
+<rect x="330.0" y="85.0" width="2.0" height="46.0" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<text x="340.0" y="117.0" font-size="17" text-anchor="start" fill="#0f172a" font-weight="bold">0,000</text>
+<text x="318.0" y="195.0" font-size="17" text-anchor="end" fill="#0f172a">Logística + ruido 0,05</text>
+<rect x="330.0" y="163.0" width="58.2" height="46.0" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<text x="398.2" y="195.0" font-size="17" text-anchor="start" fill="#0f172a" font-weight="bold">0,208</text>
+<text x="318.0" y="273.0" font-size="17" text-anchor="end" fill="#0f172a">Ruido AR(1), ρ = 0,9</text>
+<rect x="330.0" y="241.0" width="127.1" height="46.0" fill="#ea580c" stroke="#ea580c" stroke-width="1"/>
+<text x="467.1" y="273.0" font-size="17" text-anchor="start" fill="#0f172a" font-weight="bold">0,454</text>
+<text x="318.0" y="351.0" font-size="17" text-anchor="end" fill="#0f172a">Logística + ruido 0,20</text>
+<rect x="330.0" y="319.0" width="360.6" height="46.0" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<text x="700.6" y="351.0" font-size="17" text-anchor="start" fill="#0f172a" font-weight="bold">1,288</text>
+<text x="318.0" y="429.0" font-size="17" text-anchor="end" fill="#0f172a">Ruido blanco uniforme</text>
+<rect x="330.0" y="397.0" width="539.8" height="46.0" fill="#ea580c" stroke="#ea580c" stroke-width="1"/>
+<text x="879.8" y="429.0" font-size="17" text-anchor="start" fill="#0f172a" font-weight="bold">1,928</text>
+<line x1="610.0" y1="70.0" x2="610.0" y2="470.0" stroke="#b91c1c" stroke-width="2" stroke-dasharray="7.5"/>
+<text x="610.0" y="492.0" font-size="16" text-anchor="middle" fill="#b91c1c" font-weight="bold">1 = predecir siempre la media</text>
+<line x1="330.0" y1="470.0" x2="330.0" y2="478.0" stroke="#0f172a" stroke-width="2"/>
+<text x="330.0" y="516.0" font-size="15" text-anchor="middle" fill="#0f172a">0</text>
+<line x1="470.0" y1="470.0" x2="470.0" y2="478.0" stroke="#0f172a" stroke-width="2"/>
+<text x="470.0" y="516.0" font-size="15" text-anchor="middle" fill="#0f172a">0,5</text>
+<line x1="610.0" y1="470.0" x2="610.0" y2="478.0" stroke="#0f172a" stroke-width="2"/>
+<text x="610.0" y="516.0" font-size="15" text-anchor="middle" fill="#0f172a">1</text>
+<line x1="750.0" y1="470.0" x2="750.0" y2="478.0" stroke="#0f172a" stroke-width="2"/>
+<text x="750.0" y="516.0" font-size="15" text-anchor="middle" fill="#0f172a">1,5</text>
+<line x1="890.0" y1="470.0" x2="890.0" y2="478.0" stroke="#0f172a" stroke-width="2"/>
+<text x="890.0" y="516.0" font-size="15" text-anchor="middle" fill="#0f172a">2</text>
+<line x1="330.0" y1="470.0" x2="890.0" y2="470.0" stroke="#0f172a" stroke-width="2"/>
+<rect x="700.0" y="130.0" width="14.0" height="14.0" fill="#2563eb" stroke="#2563eb" stroke-width="2"/>
+<text x="722.0" y="143.0" font-size="16" text-anchor="start" fill="#0f172a">dinámica logística</text>
+<rect x="700.0" y="160.0" width="14.0" height="14.0" fill="#ea580c" stroke="#ea580c" stroke-width="2"/>
+<text x="722.0" y="173.0" font-size="16" text-anchor="start" fill="#0f172a">ruido sin determinismo</text>
+</svg>

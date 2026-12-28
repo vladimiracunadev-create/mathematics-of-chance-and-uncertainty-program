@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Conteo de cajas del atractor de Hénon en escala logarítmica</title>
+<desc>Logaritmo en base 2 del número de cajas ocupadas por 200000 puntos del atractor de Hénon, frente al logaritmo en base 2 del inverso del lado, para lados de 1/4 a 1/2048. Los puntos siguen una recta de pendiente 1,222 entre los lados 1/32 y 1/512 y se curvan hacia abajo con los lados más pequeños, porque no hay puntos suficientes. Una recta de referencia de pendiente 2 muestra lo que daría un conjunto que llenase el plano.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="34" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Contar cajas: la pendiente es la dimensión</text>
+<text x="500" y="58" font-size="16" text-anchor="middle" fill="#475569">Hénon, 200.000 puntos; cajas de lado 2^-k para k de 2 a 11</text>
+<line x1="120" y1="460" x2="920" y2="460" stroke="#334155" stroke-width="2"/>
+<line x1="120" y1="90" x2="120" y2="460" stroke="#334155" stroke-width="2"/>
+<text x="110" y="466" font-size="15" text-anchor="end" fill="#0f172a">4</text>
+<text x="110" y="376" font-size="15" text-anchor="end" fill="#0f172a">7</text>
+<text x="110" y="286" font-size="15" text-anchor="end" fill="#0f172a">10</text>
+<text x="110" y="196" font-size="15" text-anchor="end" fill="#0f172a">13</text>
+<text x="110" y="106" font-size="15" text-anchor="end" fill="#0f172a">16</text>
+<text x="60" y="280" font-size="16" text-anchor="middle" fill="#0f172a" transform="rotate(-90 60 280)">log2 de N (cajas ocupadas)</text>
+<text x="120" y="486" font-size="15" text-anchor="middle" fill="#0f172a">2</text>
+<text x="280" y="486" font-size="15" text-anchor="middle" fill="#0f172a">4</text>
+<text x="440" y="486" font-size="15" text-anchor="middle" fill="#0f172a">6</text>
+<text x="600" y="486" font-size="15" text-anchor="middle" fill="#0f172a">8</text>
+<text x="760" y="486" font-size="15" text-anchor="middle" fill="#0f172a">10</text>
+<text x="520" y="516" font-size="16" text-anchor="middle" fill="#0f172a">k, con lado de caja 2^-k</text>
+<line x1="120" y1="436" x2="552" y2="100" stroke="#94a3b8" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="566" y="116" font-size="15" fill="#475569">pendiente 2 (llenaría el plano)</text>
+<line x1="120" y1="437" x2="840" y2="117" stroke="#16a34a" stroke-width="2"/>
+<circle cx="120" cy="436" r="6" fill="#2563eb"/>
+<circle cx="200" cy="401" r="6" fill="#2563eb"/>
+<circle cx="280" cy="364" r="6" fill="#2563eb"/>
+<circle cx="360" cy="327" r="6" fill="#2563eb"/>
+<circle cx="440" cy="289" r="6" fill="#2563eb"/>
+<circle cx="520" cy="253" r="6" fill="#2563eb"/>
+<circle cx="600" cy="216" r="6" fill="#2563eb"/>
+<circle cx="680" cy="180" r="6" fill="#2563eb"/>
+<circle cx="760" cy="143" r="6" fill="#2563eb"/>
+<circle cx="840" cy="110" r="6" fill="#2563eb"/>
+<text x="560" y="350" font-size="17" fill="#16a34a">recta ajustada entre k = 5 y k = 9:</text>
+<text x="560" y="374" font-size="17" fill="#16a34a" font-weight="bold">pendiente 1,222</text>
+<text x="560" y="410" font-size="16" fill="#0f172a">Valor de Kaplan y Yorke: 1,259</text>
+<text x="560" y="82" font-size="15" fill="#475569">con k grande se agotan los puntos y la curva se aplana</text>
+<text x="500" y="546" font-size="15" text-anchor="middle" fill="#475569">Datos del laboratorio de la clase; N va de 28 cajas con k = 2 a 52.287 con k = 11.</text>
+</svg>

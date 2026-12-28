@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Horizonte de predicción frente al error inicial en el mapa logístico</title>
+<desc>Para r = 4 y tolerancia 0,1, el número medio de pasos antes de que dos órbitas se separen más que la tolerancia crece en línea recta con el logaritmo del inverso del error inicial: 10,9 pasos con error 10 a la menos 4; 17,7 con 10 a la menos 6; 24,4 con 10 a la menos 8; 30,9 con 10 a la menos 10 y 37,6 con 10 a la menos 12. Cada punto lleva una barra con el mínimo y el máximo entre 2000 condiciones iniciales, y una recta de la fórmula teórica.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="34" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cada dos cifras de precisión compran unos siete pasos</text>
+<text x="500" y="58" font-size="16" text-anchor="middle" fill="#475569">Mapa logístico con r = 4, tolerancia 0,1, 2000 condiciones iniciales</text>
+<line x1="120" y1="460" x2="920" y2="460" stroke="#334155" stroke-width="2"/>
+<line x1="120" y1="90" x2="120" y2="460" stroke="#334155" stroke-width="2"/>
+<text x="110" y="466" font-size="15" text-anchor="end" fill="#0f172a">0</text>
+<text x="110" y="386" font-size="15" text-anchor="end" fill="#0f172a">10</text>
+<text x="110" y="306" font-size="15" text-anchor="end" fill="#0f172a">20</text>
+<text x="110" y="226" font-size="15" text-anchor="end" fill="#0f172a">30</text>
+<text x="110" y="146" font-size="15" text-anchor="end" fill="#0f172a">40</text>
+<text x="60" y="280" font-size="16" text-anchor="middle" fill="#0f172a" transform="rotate(-90 60 280)">pasos hasta la tolerancia</text>
+<text x="120" y="486" font-size="16" text-anchor="middle" fill="#0f172a">10^-4</text>
+<text x="310" y="486" font-size="16" text-anchor="middle" fill="#0f172a">10^-6</text>
+<text x="500" y="486" font-size="16" text-anchor="middle" fill="#0f172a">10^-8</text>
+<text x="690" y="486" font-size="16" text-anchor="middle" fill="#0f172a">10^-10</text>
+<text x="880" y="486" font-size="16" text-anchor="middle" fill="#0f172a">10^-12</text>
+<text x="500" y="518" font-size="16" text-anchor="middle" fill="#0f172a">error inicial d0</text>
+<line x1="120" y1="380" x2="880" y2="168" stroke="#64748b" stroke-width="2" stroke-dasharray="8 6"/>
+<line x1="120" y1="380" x2="120" y2="324" stroke="#2563eb" stroke-width="3"/>
+<line x1="310" y1="332" x2="310" y2="252" stroke="#2563eb" stroke-width="3"/>
+<line x1="500" y1="276" x2="500" y2="180" stroke="#2563eb" stroke-width="3"/>
+<line x1="690" y1="220" x2="690" y2="132" stroke="#2563eb" stroke-width="3"/>
+<line x1="880" y1="172" x2="880" y2="108" stroke="#2563eb" stroke-width="3"/>
+<circle cx="120" cy="373" r="7" fill="#ea580c"/>
+<circle cx="310" cy="318" r="7" fill="#ea580c"/>
+<circle cx="500" cy="265" r="7" fill="#ea580c"/>
+<circle cx="690" cy="213" r="7" fill="#ea580c"/>
+<circle cx="880" cy="159" r="7" fill="#ea580c"/>
+<text x="140" y="360" font-size="15" fill="#0f172a">10,9</text>
+<text x="330" y="312" font-size="15" fill="#0f172a">17,7</text>
+<text x="520" y="262" font-size="15" fill="#0f172a">24,4</text>
+<text x="710" y="210" font-size="15" fill="#0f172a">30,9</text>
+<text x="780" y="156" font-size="15" fill="#0f172a">37,6</text>
+<rect x="560" y="340" width="350" height="92" rx="8" fill="#ffffff" stroke="#334155"/>
+<circle cx="580" cy="362" r="7" fill="#ea580c"/>
+<text x="600" y="368" font-size="15" fill="#0f172a">media medida</text>
+<line x1="580" y1="388" x2="580" y2="404" stroke="#2563eb" stroke-width="3"/>
+<text x="600" y="400" font-size="15" fill="#0f172a">mínimo y máximo observados</text>
+<line x1="572" y1="420" x2="590" y2="420" stroke="#64748b" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="600" y="425" font-size="15" fill="#0f172a">ln(tol / d0) / ln 2</text>
+</svg>

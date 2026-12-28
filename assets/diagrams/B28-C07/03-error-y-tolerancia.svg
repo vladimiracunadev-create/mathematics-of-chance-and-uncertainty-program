@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Error que crece de forma exponencial y plazo de una previsión útil</title>
+<desc>Esquema con eje vertical logarítmico. Una recta ascendente representa el error de dos datos iniciales que difieren 1e-10 y crece un factor 2 por paso. Corta la línea de tolerancia de 0,1 hacia el paso 30. Una segunda recta, con error inicial 1e-12, corta la tolerancia hacia el paso 36 o 37. Arriba, una banda a 0,5 marca la saturación.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="34" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Previsión útil: el tiempo que tarda el error en alcanzar la tolerancia</text>
+<rect x="90" y="80" width="450" height="400" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<rect x="90" y="80" width="450" height="94" fill="#fee2e2"/>
+<line x1="90" y1="174" x2="540" y2="174" stroke="#b91c1c" stroke-width="2.5"/>
+<line x1="90" y1="157.6" x2="540" y2="157.6" stroke="#94a3b8" stroke-dasharray="6 5"/>
+<line x1="90" y1="386" x2="389" y2="174" stroke="#2563eb" stroke-width="3"/>
+<line x1="90" y1="433" x2="455" y2="174" stroke="#16a34a" stroke-width="3"/>
+<line x1="389" y1="174" x2="389" y2="480" stroke="#2563eb" stroke-width="1.5" stroke-dasharray="6 5"/>
+<line x1="455" y1="174" x2="455" y2="480" stroke="#16a34a" stroke-width="1.5" stroke-dasharray="6 5"/>
+<circle cx="389" cy="174" r="7" fill="#2563eb"/>
+<circle cx="455" cy="174" r="7" fill="#16a34a"/>
+<text x="80" y="179" font-size="15" text-anchor="end" fill="#b91c1c">0,1</text>
+<text x="80" y="162" font-size="15" text-anchor="end" fill="#475569">0,5</text>
+<text x="80" y="391" font-size="15" text-anchor="end" fill="#0f172a">1e-10</text>
+<text x="80" y="438" font-size="15" text-anchor="end" fill="#0f172a">1e-12</text>
+<text x="389" y="506" font-size="15" text-anchor="middle" fill="#1e3a8a">30</text>
+<text x="455" y="506" font-size="15" text-anchor="middle" fill="#14532d">37</text>
+<text x="90" y="506" font-size="15" text-anchor="middle" fill="#0f172a">0</text>
+<text x="315" y="535" font-size="15" text-anchor="middle" fill="#475569">paso n (eje vertical logarítmico)</text>
+<text x="110" y="130" font-size="16" fill="#7f1d1d">previsión inservible</text>
+<text x="110" y="200" font-size="16" fill="#b91c1c">tolerancia 0,1</text>
+<rect x="580" y="90" width="380" height="390" rx="8" fill="#ffffff" stroke="#334155"/>
+<text x="596" y="120" font-size="17" fill="#0f172a" font-weight="bold">Idea central</text>
+<text x="596" y="152" font-size="16" fill="#0f172a">Error en el paso n: e(n) = e0 por 2 a</text>
+<text x="596" y="176" font-size="16" fill="#0f172a">la n, en el logístico con r = 4.</text>
+<text x="596" y="214" font-size="16" fill="#0f172a">Plazo: n = ln(tolerancia / e0) / ln 2.</text>
+<text x="596" y="252" font-size="16" fill="#2563eb">Azul: e0 = 1e-10, plazo cercano a 30.</text>
+<text x="596" y="276" font-size="16" fill="#16a34a">Verde: e0 = 1e-12, plazo cercano a 37.</text>
+<text x="596" y="314" font-size="16" fill="#0f172a">Dividir el error inicial entre 100</text>
+<text x="596" y="338" font-size="16" fill="#0f172a">suma unos 6,6 pasos; no los</text>
+<text x="596" y="362" font-size="16" fill="#0f172a">multiplica.</text>
+<text x="596" y="400" font-size="16" fill="#475569">Banda gris discontinua: la distancia</text>
+<text x="596" y="424" font-size="16" fill="#475569">deja de crecer cerca de 0,5.</text>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Separación de dos trayectorias de Lorenz en escala logarítmica</title>
+<desc>Gráfica del logaritmo decimal de la distancia entre dos trayectorias de Lorenz que parten con una diferencia de 1e-8 en x, durante 30 unidades de tiempo. La curva permanece cerca de 1e-8 hasta t = 12 aproximadamente, luego sube con pendiente aproximada de lambda por log10(e) y satura cerca de 20. A la izquierda, un cuadro con las cifras.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Dos trayectorias que empiezan a 1e-8 de distancia</text>
+<rect x="40" y="70" width="460" height="420" rx="8" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<text x="60" y="100" font-size="18" fill="#0f172a" font-weight="bold">Lectura de la gráfica</text>
+<text x="60" y="132" font-size="16" fill="#0f172a">Eje horizontal: tiempo t, de 0 a 30.</text>
+<text x="60" y="156" font-size="16" fill="#0f172a">Eje vertical: log10 de la distancia.</text>
+<text x="60" y="190" font-size="16" fill="#0f172a">Hasta t = 12 la distancia casi no cambia:</text>
+<text x="60" y="214" font-size="16" fill="#0f172a">la perturbación aún no ha encontrado una</text>
+<text x="60" y="238" font-size="16" fill="#0f172a">dirección de estiramiento fuerte.</text>
+<text x="60" y="272" font-size="16" fill="#0f172a">Después crece como e elevado a lambda t,</text>
+<text x="60" y="296" font-size="16" fill="#0f172a">con lambda cercano a 0,91: en escala log10</text>
+<text x="60" y="320" font-size="16" fill="#0f172a">es una recta de pendiente 0,91 / 2,3026</text>
+<text x="60" y="344" font-size="16" fill="#0f172a">= 0,397 por unidad de tiempo.</text>
+<text x="60" y="378" font-size="16" fill="#0f172a">La distancia supera 1 en t = 28,48.</text>
+<text x="60" y="402" font-size="16" fill="#0f172a">Luego se frena: ya no cabe más separación</text>
+<text x="60" y="426" font-size="16" fill="#0f172a">dentro del atractor (tamaño cercano a 20).</text>
+<text x="60" y="460" font-size="16" fill="#991b1b">Tras t = 30 las dos son trayectorias distintas.</text>
+<rect x="580" y="80" width="360" height="420" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<line x1="580" y1="462" x2="940" y2="462" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="580" y1="385" x2="940" y2="385" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="580" y1="309" x2="940" y2="309" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="580" y1="233" x2="940" y2="233" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="580" y1="156" x2="940" y2="156" stroke="#94a3b8" stroke-width="1.5"/>
+<polyline fill="none" stroke="#2563eb" stroke-width="2.5" points="606,430 611,460 617,456 623,459 628,461 634,456 640,456 645,452 651,455 657,458 662,453 668,452 674,448 679,453 685,455 691,450 696,448 702,446 708,456 713,452 719,448 725,447 730,463 736,460 742,464 747,436 753,444 759,387 764,412 770,409 776,415 781,395 787,402 793,359 798,380 804,384 810,322 815,342 821,339 827,346 832,329 838,334 844,283 849,312 855,314 861,265 866,288 872,293 878,240 883,251 889,251 895,244 900,242 906,212 912,222 917,222 923,153 929,183 934,179 940,180"/>
+<line x1="750" y1="440" x2="908" y2="227" stroke="#dc2626" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="574" y="466" font-size="15" text-anchor="end" fill="#0f172a">-8</text>
+<text x="574" y="389" font-size="15" text-anchor="end" fill="#0f172a">-6</text>
+<text x="574" y="313" font-size="15" text-anchor="end" fill="#0f172a">-4</text>
+<text x="574" y="237" font-size="15" text-anchor="end" fill="#0f172a">-2</text>
+<text x="574" y="160" font-size="15" text-anchor="end" fill="#0f172a">0</text>
+<text x="580" y="522" font-size="15" text-anchor="middle" fill="#0f172a">0</text>
+<text x="693" y="522" font-size="15" text-anchor="middle" fill="#0f172a">10</text>
+<text x="807" y="522" font-size="15" text-anchor="middle" fill="#0f172a">20</text>
+<text x="920" y="522" font-size="15" text-anchor="middle" fill="#0f172a">30</text>
+<text x="760" y="546" font-size="16" text-anchor="middle" fill="#475569">tiempo t</text>
+<text x="548" y="290" font-size="16" text-anchor="middle" fill="#475569" transform="rotate(-90 548 290)">log10 de la distancia</text>
+<text x="596" y="196" font-size="15" fill="#991b1b">Línea roja discontinua: recta</text>
+<text x="596" y="216" font-size="15" fill="#991b1b">de pendiente lambda (referencia)</text>
+</svg>

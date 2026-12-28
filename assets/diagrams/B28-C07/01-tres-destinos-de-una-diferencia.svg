@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Evolución de una diferencia inicial de 1e-10 en tres sistemas</title>
+<desc>Gráfica con eje vertical logarítmico de la distancia entre dos órbitas que empiezan separadas 1e-10, durante 45 pasos. En el mapa logístico con r igual a 4 la distancia crece de forma aproximadamente exponencial y se detiene hacia 0,5. En el mapa logístico con r igual a 3,2 se queda casi constante y luego cae hasta anularse. En el mapa x a 2x de la recta la distancia crece sin límite.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="34" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Una diferencia de 1e-10: crece, se encoge o se desborda</text>
+<rect x="90" y="80" width="450" height="400" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<line x1="90" y1="151" x2="540" y2="151" stroke="#e2e8f0"/>
+<line x1="90" y1="221" x2="540" y2="221" stroke="#e2e8f0"/>
+<line x1="90" y1="292" x2="540" y2="292" stroke="#e2e8f0"/>
+<line x1="90" y1="362" x2="540" y2="362" stroke="#e2e8f0"/>
+<line x1="90" y1="433" x2="540" y2="433" stroke="#e2e8f0"/>
+<polyline points="90,386 100,379 110,372 120,365 130,358 140,350 150,343 160,336 170,329 180,322 190,315 200,308 210,301 220,294 230,287 240,280 250,273 260,265 270,258 280,251 290,244 300,237 310,230 320,223 330,216 340,209 350,202 360,195 370,188 380,180 390,173 400,166 410,159 420,152 430,145 440,138 450,131 460,124 470,117 480,110 490,103 500,95 510,88 520,81" fill="none" stroke="#7c3aed" stroke-width="2.5" stroke-dasharray="8 5"/>
+<polyline points="90,386 100,383 110,382 120,380 130,379 140,376 150,376 160,372 170,373 180,369 190,372 200,367 210,372 220,366 230,375 240,369 250,384 260,377 270,398 280,391 290,416 300,409 310,434 320,428 330,453 340,446 350,472 360,465 370,480 540,480" fill="none" stroke="#16a34a" stroke-width="2.5"/>
+<polyline points="90,386 100,381 110,371 120,383 130,369 140,355 150,343 160,340 170,328 180,337 190,323 200,310 210,300 220,309 230,295 240,282 250,272 260,276 270,262 280,251 290,251 300,238 310,230 320,226 330,215 340,231 350,217 360,203 370,189 380,180 390,184 400,170 410,159 420,161 430,153 440,157 450,156 460,155 470,161 480,167 490,157 500,175 510,171 520,160 530,185 540,175" fill="none" stroke="#dc2626" stroke-width="2.5"/>
+<text x="80" y="156" font-size="15" text-anchor="end" fill="#0f172a">1</text>
+<text x="80" y="226" font-size="15" text-anchor="end" fill="#0f172a">1e-3</text>
+<text x="80" y="297" font-size="15" text-anchor="end" fill="#0f172a">1e-6</text>
+<text x="80" y="367" font-size="15" text-anchor="end" fill="#0f172a">1e-9</text>
+<text x="80" y="438" font-size="15" text-anchor="end" fill="#0f172a">1e-12</text>
+<text x="80" y="86" font-size="15" text-anchor="end" fill="#0f172a">1e3</text>
+<text x="90" y="506" font-size="15" text-anchor="middle" fill="#0f172a">0</text>
+<text x="315" y="506" font-size="15" text-anchor="middle" fill="#0f172a">22</text>
+<text x="540" y="506" font-size="15" text-anchor="middle" fill="#0f172a">45</text>
+<text x="315" y="535" font-size="15" text-anchor="middle" fill="#475569">paso n (eje vertical logarítmico)</text>
+<rect x="580" y="90" width="380" height="390" rx="8" fill="#ffffff" stroke="#334155"/>
+<text x="596" y="120" font-size="17" fill="#0f172a" font-weight="bold">Tres comportamientos</text>
+<text x="596" y="154" font-size="16" fill="#dc2626" font-weight="bold">Rojo: logístico con r = 4</text>
+<text x="596" y="178" font-size="16" fill="#0f172a">Crece unas 2 veces por paso hasta</text>
+<text x="596" y="202" font-size="16" fill="#0f172a">saturarse hacia 0,5: es sensibilidad</text>
+<text x="596" y="226" font-size="16" fill="#0f172a">con límite, dentro del intervalo.</text>
+<text x="596" y="266" font-size="16" fill="#16a34a" font-weight="bold">Verde: logístico con r = 3,2</text>
+<text x="596" y="290" font-size="16" fill="#0f172a">La distancia se mantiene y después</text>
+<text x="596" y="314" font-size="16" fill="#0f172a">cae hasta 0 exacto en coma flotante.</text>
+<text x="596" y="354" font-size="16" fill="#7c3aed" font-weight="bold">Violeta: x pasa a 2x en la recta</text>
+<text x="596" y="378" font-size="16" fill="#0f172a">Se duplica siempre y no se detiene:</text>
+<text x="596" y="402" font-size="16" fill="#0f172a">110 tras 40 pasos. Hay sensibilidad,</text>
+<text x="596" y="426" font-size="16" fill="#0f172a">pero no hay caos: el sistema no</text>
+<text x="596" y="450" font-size="16" fill="#0f172a">queda acotado.</text>
+</svg>

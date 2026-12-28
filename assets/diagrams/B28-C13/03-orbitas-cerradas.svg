@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Órbitas cerradas del sistema presa-depredador y su integral primera</title>
+<desc>Plano de fase del sistema x' = x - xy, y' = -y + xy con el equilibrio en (1, 1) y tres órbitas cerradas, calculadas con RK4 desde (1,1; 1), (1,5; 1) y (2,5; 1). Las órbitas se recorren en sentido antihorario; sus periodos medidos son 6,288, 6,383 y 6,908, cercanos al valor 2 pi del sistema linealizado cuando la órbita es pequeña.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="34" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Órbitas cerradas: una cantidad que se conserva</text>
+<rect x="80" y="90" width="480" height="380" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<line x1="80" y1="470" x2="560" y2="470" stroke="#334155" stroke-width="2"/>
+<line x1="80" y1="90" x2="80" y2="470" stroke="#334155" stroke-width="2"/>
+<polyline fill="none" stroke="#2563eb" stroke-width="2.5" points="256,343 256,342 256,341 255,339 254,338 254,337 253,336 252,335 250,334 249,333 247,332 246,332 244,331 243,331 241,331 239,331 238,331 236,331 234,332 233,332 232,333 230,334 229,335 228,336 227,337 227,338 226,339 226,340 225,341 225,343 225,344 225,345 225,346 226,347 226,348 227,350 228,351 229,351 230,352 231,353 232,354 234,354 235,355 236,355 238,355 239,355 241,355 243,355 244,355 246,354 247,354 249,353 250,353 251,352 252,351 253,350 254,349 255,348 255,346 256,345 256,344 256,343"/>
+<polyline fill="none" stroke="#16a34a" stroke-width="2.5" points="320,343 319,336 317,329 314,322 309,315 303,308 296,301 288,296 279,290 270,286 261,283 252,281 243,280 235,280 227,281 220,283 213,286 207,290 202,294 197,299 193,304 190,309 187,315 184,320 183,326 181,331 181,336 180,342 180,347 181,351 182,356 183,360 184,364 186,368 189,371 192,375 195,378 198,380 202,383 206,385 211,386 216,388 221,389 226,390 232,390 238,391 245,391 251,390 258,389 265,388 272,387 279,385 286,382 292,379 299,376 304,372 309,368 314,363 317,357 319,351 320,345 320,343"/>
+<polyline fill="none" stroke="#ea580c" stroke-width="2.5" points="480,343 476,320 463,293 441,263 411,234 376,206 338,183 301,166 268,156 238,153 213,157 193,165 176,177 163,191 153,207 145,224 139,241 134,257 130,273 128,288 126,302 124,316 123,328 123,340 123,350 123,360 124,369 126,377 127,384 129,391 131,397 134,402 137,407 141,411 145,415 149,419 154,422 160,425 166,427 173,429 180,431 189,433 198,434 208,435 219,436 232,436 245,436 259,436 275,435 292,434 310,432 329,430 349,427 370,423 391,418 412,412 432,404 450,394 465,381 476,365 480,345 480,343"/>
+<circle cx="240" cy="343" r="5" fill="#111827"/>
+<text x="262" y="366" font-size="15" fill="#111827">(1, 1)</text>
+<text x="80" y="492" font-size="15" text-anchor="middle" fill="#0f172a">0</text>
+<text x="240" y="492" font-size="15" text-anchor="middle" fill="#0f172a">1</text>
+<text x="400" y="492" font-size="15" text-anchor="middle" fill="#0f172a">2</text>
+<text x="560" y="492" font-size="15" text-anchor="end" fill="#0f172a">3</text>
+<text x="320" y="516" font-size="16" text-anchor="middle" fill="#475569">presa x</text>
+<text x="72" y="347" font-size="15" text-anchor="end" fill="#0f172a">1</text>
+<text x="72" y="220" font-size="15" text-anchor="end" fill="#0f172a">2</text>
+<text x="72" y="96" font-size="15" text-anchor="end" fill="#0f172a">3</text>
+<text x="38" y="280" font-size="16" text-anchor="middle" fill="#475569" transform="rotate(-90 38 280)">depredador y</text>
+<text x="490" y="326" font-size="15" fill="#c2410c" font-weight="bold">(2,5; 1)</text>
+<text x="326" y="334" font-size="15" fill="#15803d" font-weight="bold">(1,5; 1)</text>
+<rect x="600" y="90" width="370" height="380" rx="8" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<text x="620" y="120" font-size="18" fill="#0f172a" font-weight="bold">Tres órbitas, tres periodos</text>
+<text x="620" y="152" font-size="16" fill="#1e3a8a">Azul, desde (1,1; 1): H = 2,0047</text>
+<text x="620" y="176" font-size="15" fill="#0f172a">periodo 6,288</text>
+<text x="620" y="208" font-size="16" fill="#15803d">Verde, desde (1,5; 1): H = 2,0945</text>
+<text x="620" y="232" font-size="15" fill="#0f172a">periodo 6,383</text>
+<text x="620" y="264" font-size="16" fill="#c2410c">Naranja, desde (2,5; 1): H = 2,5837</text>
+<text x="620" y="288" font-size="15" fill="#0f172a">periodo 6,908</text>
+<text x="620" y="324" font-size="16" fill="#0f172a">Linealizado en (1, 1): periodo 2 pi = 6,283.</text>
+<text x="620" y="360" font-size="15" fill="#0f172a">H = x - ln x + y - ln y no cambia</text>
+<text x="620" y="384" font-size="15" fill="#0f172a">a lo largo de una órbita: la deriva</text>
+<text x="620" y="408" font-size="15" fill="#0f172a">máxima medida fue 3,5e-14.</text>
+<text x="620" y="444" font-size="15" fill="#475569">Sentido de giro: antihorario.</text>
+</svg>

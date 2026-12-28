@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Ciclo límite del oscilador de Van der Pol</title>
+<desc>Plano de fase del oscilador de Van der Pol con mu igual a 1. Una trayectoria que parte cerca del origen se abre en espiral y otra que parte de x igual a 4 se cierra en espiral; ambas convergen a la misma órbita cerrada, el ciclo límite, de amplitud 2,0086 y periodo 6,6633. El origen es un foco inestable.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="34" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un ciclo límite atrae desde dentro y desde fuera</text>
+<rect x="80" y="100" width="440" height="400" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<line x1="80" y1="300" x2="520" y2="300" stroke="#94a3b8" stroke-width="1.5"/>
+<line x1="300" y1="100" x2="300" y2="500" stroke="#94a3b8" stroke-width="1.5"/>
+<polyline fill="none" stroke="#2563eb" stroke-width="2" points="305,300 305,301 304,303 303,305 302,307 300,309 297,312 294,314 290,315 286,316 281,316 278,314 274,311 272,306 272,299 273,292 276,283 281,274 290,263 301,251 315,240 332,232 349,236 364,252 373,276 377,298 375,314 370,327 361,338 350,350 335,364 316,384 291,409 260,426 229,407 207,356 199,313 199,289 204,277 211,269 220,263 230,256 243,246 258,233 278,214 304,188 336,167 370,182 394,237 403,285 404,310"/>
+<polyline fill="none" stroke="#dc2626" stroke-width="2" points="508,300 505,313 502,314 498,314 495,314 491,315 487,315 483,315 479,316 475,316 471,317 466,317 462,318 457,318 452,319 447,320 442,321 437,322 431,323 425,324 418,326 411,327 404,330 396,333 387,337 377,342 365,349 351,360 333,376 311,399 281,425 247,433 217,394 200,337 195,300 198,283 204,273"/>
+<polyline fill="none" stroke="#111827" stroke-width="3.5" stroke-dasharray="10 6" points="403,315 399,324 393,329 387,334 379,339 370,344 360,351 349,361 335,373 318,391 297,412 272,430 244,431 220,400 204,354 197,316 196,294 198,282 203,274 209,269 216,264 224,259 233,253 243,246 256,235 271,221 289,203 311,181 338,167 365,177 387,216 400,261 404,293 403,315"/>
+<circle cx="300" cy="300" r="5" fill="#111827"/>
+<circle cx="508" cy="300" r="5" fill="#dc2626"/>
+<text x="310" y="322" font-size="15" fill="#111827">foco inestable</text>
+<text x="420" y="292" font-size="15" fill="#991b1b">x0 = 4</text>
+<text x="100" y="124" font-size="16" fill="#475569">x horizontal, velocidad vertical</text>
+<text x="300" y="520" font-size="15" text-anchor="middle" fill="#475569">mu = 1</text>
+<rect x="560" y="100" width="410" height="400" rx="8" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<text x="580" y="132" font-size="18" fill="#0f172a" font-weight="bold">Medido en el laboratorio</text>
+<text x="580" y="162" font-size="16" fill="#1e3a8a">Azul: parte de x0 = 0,1 y se abre.</text>
+<text x="580" y="186" font-size="16" fill="#991b1b">Rojo: parte de x0 = 4 y se cierra.</text>
+<text x="580" y="210" font-size="16" fill="#0f172a">Negro: el ciclo límite al que llegan.</text>
+<text x="580" y="248" font-size="16" fill="#0f172a">mu = 0,5: amplitud 2,0025, periodo 6,3807</text>
+<text x="580" y="272" font-size="16" fill="#0f172a">mu = 1,0: amplitud 2,0086, periodo 6,6633</text>
+<text x="580" y="296" font-size="16" fill="#0f172a">mu = 3,0: amplitud 2,0233, periodo 8,8591</text>
+<text x="580" y="326" font-size="15" fill="#475569">Las dos condiciones iniciales dan los</text>
+<text x="580" y="348" font-size="15" fill="#475569">mismos valores hasta la cuarta cifra.</text>
+<text x="580" y="386" font-size="16" fill="#0f172a">Máximos sucesivos desde x0 = 3:</text>
+<text x="580" y="410" font-size="16" fill="#0f172a">3,0000; 2,0087; 2,0086; 2,0086</text>
+<text x="580" y="440" font-size="15" fill="#475569">Pendiente del mapa de retorno cerca</text>
+<text x="580" y="462" font-size="15" fill="#475569">del ciclo: 0,0102, casi superestable.</text>
+</svg>

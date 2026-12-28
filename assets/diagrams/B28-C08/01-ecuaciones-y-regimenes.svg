@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Ecuaciones de Lorenz y regímenes según rho</title>
+<desc>A la izquierda, las tres ecuaciones del sistema de Lorenz con el significado de cada término. A la derecha, una recta del parámetro rho con tres regiones: rho menor que 1, donde el origen es estable; rho entre 1 y 24,74, donde los equilibrios C+ y C- son estables; y rho mayor que 24,74, donde todos los equilibrios son inestables y aparece el atractor.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">El sistema de Lorenz y lo que cambia con rho</text>
+<rect x="30" y="60" width="450" height="460" rx="10" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<text x="50" y="95" font-size="18" fill="#0f172a" font-weight="bold">Tres ecuaciones, tres variables</text>
+<text x="50" y="135" font-size="20" fill="#1d4ed8" font-weight="bold">dx/dt = sigma (y - x)</text>
+<text x="50" y="163" font-size="16" fill="#0f172a">x tiende a igualarse con y</text>
+<text x="50" y="204" font-size="20" fill="#1d4ed8" font-weight="bold">dy/dt = x (rho - z) - y</text>
+<text x="50" y="232" font-size="16" fill="#0f172a">y crece con x y se frena con z y con y</text>
+<text x="50" y="273" font-size="20" fill="#1d4ed8" font-weight="bold">dz/dt = x y - beta z</text>
+<text x="50" y="301" font-size="16" fill="#0f172a">z crece con el producto x y y decae</text>
+<line x1="50" y1="322" x2="460" y2="322" stroke="#cbd5e1" stroke-width="1"/>
+<text x="50" y="352" font-size="16" fill="#0f172a">Valores clásicos: sigma = 10, rho = 28,</text>
+<text x="50" y="376" font-size="16" fill="#0f172a">beta = 8/3.</text>
+<text x="50" y="410" font-size="16" fill="#0f172a">Solo hay dos productos (x z y x y):</text>
+<text x="50" y="434" font-size="16" fill="#0f172a">esa es toda la no linealidad.</text>
+<text x="50" y="468" font-size="16" fill="#0f172a">Divergencia del campo: -(sigma + 1 + beta)</text>
+<text x="50" y="492" font-size="16" fill="#0f172a">= -13,6667, constante en todo el espacio.</text>
+<rect x="510" y="60" width="460" height="460" rx="10" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<text x="530" y="95" font-size="18" fill="#0f172a" font-weight="bold">Regímenes con sigma = 10, beta = 8/3</text>
+<line x1="540" y1="160" x2="940" y2="160" stroke="#334155" stroke-width="3"/>
+<line x1="590" y1="148" x2="590" y2="172" stroke="#334155" stroke-width="2"/>
+<line x1="780" y1="148" x2="780" y2="172" stroke="#334155" stroke-width="2"/>
+<text x="590" y="194" font-size="16" text-anchor="middle" fill="#0f172a">rho = 1</text>
+<text x="780" y="194" font-size="16" text-anchor="middle" fill="#0f172a">rho = 24,74</text>
+<text x="945" y="140" font-size="16" text-anchor="end" fill="#475569">rho crece →</text>
+<rect x="530" y="225" width="130" height="130" rx="8" fill="#ecfdf5" stroke="#16a34a" stroke-width="1.5"/>
+<text x="595" y="252" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">rho &lt; 1</text>
+<text x="595" y="282" font-size="15" text-anchor="middle" fill="#0f172a">Solo existe</text>
+<text x="595" y="302" font-size="15" text-anchor="middle" fill="#0f172a">el origen y</text>
+<text x="595" y="322" font-size="15" text-anchor="middle" fill="#0f172a">es estable.</text>
+<rect x="670" y="225" width="150" height="130" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+<text x="745" y="252" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">1 &lt; rho &lt; 24,74</text>
+<text x="745" y="282" font-size="15" text-anchor="middle" fill="#0f172a">C+ y C- son</text>
+<text x="745" y="302" font-size="15" text-anchor="middle" fill="#0f172a">estables y</text>
+<text x="745" y="322" font-size="15" text-anchor="middle" fill="#0f172a">atraen todo.</text>
+<rect x="830" y="225" width="125" height="130" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/>
+<text x="892" y="252" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">rho &gt; 24,74</text>
+<text x="892" y="282" font-size="15" text-anchor="middle" fill="#0f172a">Ningún</text>
+<text x="892" y="302" font-size="15" text-anchor="middle" fill="#0f172a">equilibrio</text>
+<text x="892" y="322" font-size="15" text-anchor="middle" fill="#0f172a">atrae.</text>
+<text x="530" y="395" font-size="16" fill="#0f172a">El umbral 24,74 es 470/19, que sale de</text>
+<text x="530" y="419" font-size="16" fill="#0f172a">sigma (sigma + beta + 3) / (sigma - beta - 1).</text>
+<text x="530" y="453" font-size="16" fill="#0f172a">Con rho = 28 estamos a la derecha del umbral:</text>
+<text x="530" y="477" font-size="16" fill="#0f172a">C+ tiene autovalores 0,094 ± 10,195 i y -13,855.</text>
+<text x="530" y="501" font-size="16" fill="#0f172a">La parte real positiva expulsa a la trayectoria.</text>
+</svg>

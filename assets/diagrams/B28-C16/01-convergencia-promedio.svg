@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>El promedio de ln|f'| converge despacio al exponente de Lyapunov</title>
+<desc>Estimación del exponente de Lyapunov con n pasos, en escala logarítmica de n entre 10 y 100000. Para r = 4 la estimación se acerca rápido al valor exacto ln 2 = 0,6931. Para r = 3,9 oscila entre 0,39 y 0,60 con pocos pasos y se acerca a 0,495 con cien mil pasos.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="34" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cuántos pasos hacen falta para fiarse del número</text>
+<text x="500" y="58" font-size="16" text-anchor="middle" fill="#475569">Estimación con n pasos del promedio de ln|f'|, desde x0 = 0,3</text>
+<line x1="120" y1="460" x2="920" y2="460" stroke="#334155" stroke-width="2"/>
+<line x1="120" y1="90" x2="120" y2="460" stroke="#334155" stroke-width="2"/>
+<line x1="120" y1="177" x2="920" y2="177" stroke="#94a3b8" stroke-width="1" stroke-dasharray="6 5"/>
+<text x="928" y="183" font-size="15" fill="#475569">ln 2</text>
+<text x="110" y="466" font-size="15" text-anchor="end" fill="#0f172a">0,3</text>
+<text x="110" y="394" font-size="15" text-anchor="end" fill="#0f172a">0,4</text>
+<text x="110" y="322" font-size="15" text-anchor="end" fill="#0f172a">0,5</text>
+<text x="110" y="250" font-size="15" text-anchor="end" fill="#0f172a">0,6</text>
+<text x="110" y="178" font-size="15" text-anchor="end" fill="#0f172a">0,7</text>
+<text x="120" y="486" font-size="16" text-anchor="middle" fill="#0f172a">10</text>
+<text x="315" y="486" font-size="16" text-anchor="middle" fill="#0f172a">100</text>
+<text x="510" y="486" font-size="16" text-anchor="middle" fill="#0f172a">1.000</text>
+<text x="705" y="486" font-size="16" text-anchor="middle" fill="#0f172a">10.000</text>
+<text x="900" y="486" font-size="16" text-anchor="middle" fill="#0f172a">100.000</text>
+<text x="510" y="518" font-size="16" text-anchor="middle" fill="#0f172a">número de pasos n (escala logarítmica)</text>
+<polyline points="120,261 179,206 256,172 315,191 374,176 451,177 510,177 569,177 646,177 705,177 764,177 841,177 900,177" fill="none" stroke="#2563eb" stroke-width="3"/>
+<polyline points="120,241 179,392 256,342 315,345 374,336 451,343 510,342 569,326 646,320 705,319 764,320 841,318 900,320" fill="none" stroke="#ea580c" stroke-width="3"/>
+<circle cx="120" cy="261" r="5" fill="#2563eb"/>
+<circle cx="179" cy="206" r="5" fill="#2563eb"/>
+<circle cx="900" cy="177" r="5" fill="#2563eb"/>
+<circle cx="120" cy="241" r="5" fill="#ea580c"/>
+<circle cx="179" cy="392" r="5" fill="#ea580c"/>
+<circle cx="900" cy="320" r="5" fill="#ea580c"/>
+<rect x="560" y="90" width="340" height="62" rx="8" fill="#ffffff" stroke="#334155"/>
+<line x1="574" y1="110" x2="614" y2="110" stroke="#2563eb" stroke-width="4"/>
+<text x="624" y="116" font-size="16" fill="#0f172a">r = 4 (exacto: ln 2 = 0,6931)</text>
+<line x1="574" y1="136" x2="614" y2="136" stroke="#ea580c" stroke-width="4"/>
+<text x="624" y="142" font-size="16" fill="#0f172a">r = 3,9 (sin fórmula exacta)</text>
+<text x="500" y="546" font-size="15" text-anchor="middle" fill="#475569">Valores del laboratorio de la clase; el caso r = 4 converge mucho más rápido que el típico.</text>
+</svg>

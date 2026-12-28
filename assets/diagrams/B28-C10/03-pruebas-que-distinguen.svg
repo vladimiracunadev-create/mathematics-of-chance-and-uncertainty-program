@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Qué pruebas distinguen la serie caótica de la aleatoria</title>
+<desc>Tabla de siete pruebas aplicadas a 10 000 valores del mapa logístico con r igual a 4 y a 10 000 números uniformes. La media, la autocorrelación y los símbolos binarios no distinguen las series. La varianza y el histograma las distinguen si se conoce la ley uniforme. El error de predicción por vecino más próximo y la proporción de varianza explicada las distinguen con claridad.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="34" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Pruebas que sí y no distinguen caos de azar</text>
+<rect x="30" y="56" width="940" height="44" fill="#334155"/>
+<text x="46" y="84" font-size="17" fill="#ffffff" font-weight="bold">Prueba</text>
+<text x="400" y="84" font-size="17" fill="#ffffff" font-weight="bold">Caos (r = 4)</text>
+<text x="540" y="84" font-size="17" fill="#ffffff" font-weight="bold">Azar uniforme</text>
+<text x="680" y="84" font-size="17" fill="#ffffff" font-weight="bold">¿Distingue?</text>
+<rect x="30" y="100" width="940" height="50" fill="#ecfdf5"/>
+<text x="46" y="131" font-size="16" fill="#0f172a">Media de la serie</text>
+<text x="400" y="131" font-size="16" fill="#0f172a">0,5019</text><text x="540" y="131" font-size="16" fill="#0f172a">0,5057</text><text x="680" y="131" font-size="16" fill="#166534" font-weight="bold">No</text>
+<rect x="30" y="150" width="940" height="50" fill="#ffffff"/>
+<text x="46" y="181" font-size="16" fill="#0f172a">Autocorrelación con retardo 1</text>
+<text x="400" y="181" font-size="16" fill="#0f172a">-0,015</text><text x="540" y="181" font-size="16" fill="#0f172a">-0,004</text><text x="680" y="181" font-size="16" fill="#166534" font-weight="bold">No</text>
+<rect x="30" y="200" width="940" height="50" fill="#ecfdf5"/>
+<text x="46" y="231" font-size="16" fill="#0f172a">Rachas de la serie binaria (x &gt; 0,5)</text>
+<text x="400" y="231" font-size="16" fill="#0f172a">5057</text><text x="540" y="231" font-size="16" fill="#0f172a">4998</text><text x="680" y="231" font-size="16" fill="#166534" font-weight="bold">No (esperado 5000)</text>
+<rect x="30" y="250" width="940" height="50" fill="#ffffff"/>
+<text x="46" y="281" font-size="16" fill="#0f172a">Varianza de la serie</text>
+<text x="400" y="281" font-size="16" fill="#0f172a">0,1245</text><text x="540" y="281" font-size="16" fill="#0f172a">0,0846</text><text x="680" y="281" font-size="16" fill="#b45309" font-weight="bold">Sí, si se conoce la ley</text>
+<rect x="30" y="300" width="940" height="50" fill="#fffbeb"/>
+<text x="46" y="331" font-size="16" fill="#0f172a">Fracción de valores en [0; 0,1)</text>
+<text x="400" y="331" font-size="16" fill="#0f172a">0,1981</text><text x="540" y="331" font-size="16" fill="#0f172a">0,0973</text><text x="680" y="331" font-size="16" fill="#b45309" font-weight="bold">Sí, si se conoce la ley</text>
+<rect x="30" y="350" width="940" height="50" fill="#fef2f2"/>
+<text x="46" y="381" font-size="16" fill="#0f172a">Error de predicción a un paso (vecino)</text>
+<text x="400" y="381" font-size="16" fill="#0f172a">0,0010</text><text x="540" y="381" font-size="16" fill="#0f172a">0,4180</text><text x="680" y="381" font-size="16" fill="#991b1b" font-weight="bold">Sí, con claridad</text>
+<rect x="30" y="400" width="940" height="50" fill="#ffffff"/>
+<text x="46" y="431" font-size="16" fill="#0f172a">Varianza explicada por x(n) (R2)</text>
+<text x="400" y="431" font-size="16" fill="#0f172a">0,997</text><text x="540" y="431" font-size="16" fill="#0f172a">0,004</text><text x="680" y="431" font-size="16" fill="#991b1b" font-weight="bold">Sí, con claridad</text>
+<rect x="30" y="466" width="940" height="76" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+<text x="46" y="494" font-size="16" fill="#0f172a">Las pruebas que miran un solo valor o pares lineales no ven el determinismo; las que miran la</text>
+<text x="46" y="516" font-size="16" fill="#0f172a">estructura del par (x(n), x(n+1)) lo ven. Barajar la serie caótica deja el histograma igual (0,1981)</text>
+<text x="46" y="538" font-size="16" fill="#0f172a">pero hunde R2 de 0,997 a 0,003: el orden temporal es lo que contiene la regla.</text>
+</svg>
