@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Tres versiones del estado de pista y lo que ve cada consulta</title>
+<desc>Una línea de tiempo con tres versiones de la misma variable: firme desde 30 horas antes, blanda desde 2 horas antes y pesada desde 4 horas después. Cinco consultas a distintos momentos devuelven ninguna, firme, firme, blanda y blanda. Usar la versión final, pesada, en cualquier momento anterior sería una fuga.</desc>
+<rect width="1000" height="560" fill="#f7f9fc"/>
+<defs><marker id="f" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f2a44"/></marker></defs>
+<text x="500" y="32" font-size="22" font-weight="bold" text-anchor="middle" fill="#1f2a44">Una variable, tres versiones, un solo valor por momento</text>
+<text x="40" y="80" font-size="16" font-weight="bold" fill="#1a5fa8">Versiones (no a escala)</text>
+<rect x="60" y="100" width="190" height="56" rx="6" fill="#eceff4" stroke="#8a94a6" stroke-width="1.5"/>
+<text x="155" y="134" font-size="16" text-anchor="middle" fill="#1f2a44">sin dato</text>
+<rect x="250" y="100" width="260" height="56" rx="6" fill="#e6f0fb" stroke="#1a5fa8" stroke-width="2"/>
+<text x="380" y="134" font-size="16" text-anchor="middle" fill="#1f2a44">firme (desde T-30 h)</text>
+<rect x="510" y="100" width="190" height="56" rx="6" fill="#fff4e0" stroke="#b45f06" stroke-width="2"/>
+<text x="605" y="134" font-size="16" text-anchor="middle" fill="#1f2a44">blanda (T-2 h)</text>
+<rect x="700" y="100" width="260" height="56" rx="6" fill="#fbe9e7" stroke="#c0392b" stroke-width="2"/>
+<text x="830" y="134" font-size="16" text-anchor="middle" fill="#1f2a44">pesada (T+4 h)</text>
+<line x1="630" y1="100" x2="630" y2="330" stroke="#1f2a44" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="630" y="352" font-size="14" text-anchor="middle" fill="#1f2a44">partida</text>
+<text x="40" y="196" font-size="16" font-weight="bold" fill="#1a5fa8">Consultas</text>
+<circle cx="200" cy="236" r="8" fill="#1f2a44"/>
+<line x1="200" y1="246" x2="200" y2="296" stroke="#1f2a44" stroke-width="2" marker-end="url(#f)"/>
+<text x="200" y="224" font-size="14" text-anchor="middle" fill="#1f2a44">T-48 h</text>
+<text x="200" y="324" font-size="16" font-weight="bold" text-anchor="middle" fill="#1f2a44">ninguna</text>
+<circle cx="300" cy="236" r="8" fill="#1f2a44"/>
+<line x1="300" y1="246" x2="300" y2="296" stroke="#1f2a44" stroke-width="2" marker-end="url(#f)"/>
+<text x="300" y="224" font-size="14" text-anchor="middle" fill="#1f2a44">T-24 h</text>
+<text x="300" y="324" font-size="16" font-weight="bold" text-anchor="middle" fill="#1f2a44">firme</text>
+<circle cx="480" cy="236" r="8" fill="#1f2a44"/>
+<line x1="480" y1="246" x2="480" y2="296" stroke="#1f2a44" stroke-width="2" marker-end="url(#f)"/>
+<text x="480" y="224" font-size="14" text-anchor="middle" fill="#1f2a44">T-3 h</text>
+<text x="480" y="324" font-size="16" font-weight="bold" text-anchor="middle" fill="#1f2a44">firme</text>
+<circle cx="560" cy="236" r="8" fill="#1f2a44"/>
+<line x1="560" y1="246" x2="560" y2="296" stroke="#1f2a44" stroke-width="2" marker-end="url(#f)"/>
+<text x="560" y="224" font-size="14" text-anchor="middle" fill="#1f2a44">T-1 h</text>
+<text x="560" y="324" font-size="16" font-weight="bold" text-anchor="middle" fill="#1f2a44">blanda</text>
+<circle cx="640" cy="236" r="8" fill="#1f2a44"/>
+<line x1="640" y1="246" x2="640" y2="296" stroke="#1f2a44" stroke-width="2" marker-end="url(#f)"/>
+<text x="650" y="224" font-size="14" text-anchor="start" fill="#1f2a44">T-0 h</text>
+<text x="650" y="324" font-size="16" font-weight="bold" text-anchor="start" fill="#1f2a44">blanda</text>
+<rect x="40" y="380" width="920" height="150" rx="8" fill="#ffffff" stroke="#1f2a44" stroke-width="1.5"/>
+<text x="60" y="410" font-size="16" font-weight="bold" fill="#c0392b">El atajo que filtra el futuro</text>
+<text x="60" y="438" font-size="14" fill="#1f2a44">Una tabla con una sola columna «estado de pista» suele guardar el último valor: pesada.</text>
+<text x="60" y="462" font-size="14" fill="#1f2a44">Si se usa para reconstruir lo que se sabía antes de la partida, ninguna de las cuatro consultas</text>
+<text x="60" y="486" font-size="14" fill="#1f2a44">con respuesta coincidiría: el valor final no existía en ninguno de esos momentos.</text>
+<text x="60" y="510" font-size="14" fill="#1f2a44">Guardar cada versión con la fecha en que se supo permite responder «qué se sabía entonces».</text>
+</svg>

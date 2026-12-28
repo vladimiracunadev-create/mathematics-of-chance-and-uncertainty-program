@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Estados de un resultado y reglas de tratamiento</title>
+<desc>Diagrama de estados. Un resultado nace provisional y puede pasar a confirmado, a corregido o a anulado. Un corregido puede volver a corregirse. Debajo, tres reglas: no sobrescribir, consultar con la fecha de publicación y tratar la descalificación y la anulación como estados con significado, no como datos faltantes al azar.</desc>
+<rect width="1000" height="560" fill="#f7f9fc"/>
+<defs><marker id="f" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f2a44"/></marker></defs>
+<text x="500" y="32" font-size="22" font-weight="bold" text-anchor="middle" fill="#1f2a44">Cuatro estados, ninguna sobrescritura</text>
+<rect x="40" y="170" width="200" height="80" rx="10" fill="#e6f0fb" stroke="#1a5fa8" stroke-width="2"/>
+<text x="140" y="205" font-size="18" font-weight="bold" text-anchor="middle" fill="#1f2a44">provisional</text>
+<text x="140" y="230" font-size="14" text-anchor="middle" fill="#1f2a44">primera publicación</text>
+<rect x="400" y="70" width="200" height="80" rx="10" fill="#e9f6ec" stroke="#2e8b57" stroke-width="2"/>
+<text x="500" y="105" font-size="18" font-weight="bold" text-anchor="middle" fill="#1f2a44">confirmado</text>
+<text x="500" y="130" font-size="14" text-anchor="middle" fill="#1f2a44">el orden se mantiene</text>
+<rect x="400" y="190" width="200" height="80" rx="10" fill="#fff4e0" stroke="#b45f06" stroke-width="2"/>
+<text x="500" y="225" font-size="18" font-weight="bold" text-anchor="middle" fill="#1f2a44">corregido</text>
+<text x="500" y="250" font-size="14" text-anchor="middle" fill="#1f2a44">cambia orden o tiempo</text>
+<rect x="760" y="190" width="200" height="80" rx="10" fill="#fbe9e7" stroke="#c0392b" stroke-width="2"/>
+<text x="860" y="225" font-size="18" font-weight="bold" text-anchor="middle" fill="#1f2a44">anulado</text>
+<text x="860" y="250" font-size="14" text-anchor="middle" fill="#1f2a44">la carrera no cuenta</text>
+<line x1="240" y1="190" x2="398" y2="120" stroke="#1f2a44" stroke-width="2" marker-end="url(#f)"/>
+<line x1="240" y1="210" x2="398" y2="225" stroke="#1f2a44" stroke-width="2" marker-end="url(#f)"/>
+<path d="M240,235 C 300,330 700,330 758,255" fill="none" stroke="#1f2a44" stroke-width="2" marker-end="url(#f)"/>
+<path d="M560,190 C 560,160 440,160 440,188" fill="none" stroke="#1f2a44" stroke-width="2" marker-end="url(#f)"/>
+<text x="500" y="176" font-size="14" text-anchor="middle" fill="#1f2a44">otra corrección</text>
+<line x1="600" y1="230" x2="758" y2="230" stroke="#1f2a44" stroke-width="2" marker-end="url(#f)"/>
+<rect x="40" y="350" width="290" height="180" rx="8" fill="#ffffff" stroke="#1f2a44" stroke-width="1.5"/>
+<text x="60" y="380" font-size="16" font-weight="bold" fill="#1a5fa8">1. No sobrescribir</text>
+<text x="60" y="408" font-size="14" fill="#1f2a44">Cada estado es una fila nueva</text>
+<text x="60" y="430" font-size="14" fill="#1f2a44">con su fecha de publicación.</text>
+<text x="60" y="452" font-size="14" fill="#1f2a44">La anterior no se borra: se</text>
+<text x="60" y="474" font-size="14" fill="#1f2a44">cierra su vigencia.</text>
+<rect x="355" y="350" width="290" height="180" rx="8" fill="#ffffff" stroke="#1f2a44" stroke-width="1.5"/>
+<text x="375" y="380" font-size="16" font-weight="bold" fill="#1a5fa8">2. Consultar con fecha</text>
+<text x="375" y="408" font-size="14" fill="#1f2a44">Para cada momento de decisión,</text>
+<text x="375" y="430" font-size="14" fill="#1f2a44">la versión vigente es la última</text>
+<text x="375" y="452" font-size="14" fill="#1f2a44">publicada en ese momento o</text>
+<text x="375" y="474" font-size="14" fill="#1f2a44">antes. Nunca la final.</text>
+<rect x="670" y="350" width="290" height="180" rx="8" fill="#ffffff" stroke="#1f2a44" stroke-width="1.5"/>
+<text x="690" y="380" font-size="16" font-weight="bold" fill="#1a5fa8">3. Dar sentido a la ausencia</text>
+<text x="690" y="408" font-size="14" fill="#1f2a44">Descalificado y anulado no son</text>
+<text x="690" y="430" font-size="14" fill="#1f2a44">vacíos al azar: son estados con</text>
+<text x="690" y="452" font-size="14" fill="#1f2a44">motivo. Se codifican aparte y</text>
+<text x="690" y="474" font-size="14" fill="#1f2a44">se cuentan por separado.</text>
+</svg>

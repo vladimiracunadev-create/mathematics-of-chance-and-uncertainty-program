@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cuatro familias de reglas de un contrato de datos</title>
+<desc>Cuatro cajas: esquema, dominio, relaciones y completitud con frescura. Cada caja muestra una regla de ejemplo y el número de violaciones que encontró el laboratorio en un lote sintético de 406 corridas. Debajo, una flecha indica que el lote pasa por todas las reglas antes de aceptarse.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un contrato de datos agrupa reglas en cuatro familias</text>
+<rect x="40" y="80" width="215" height="300" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="147" y="115" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Esquema</text>
+<text x="147" y="155" font-size="16" text-anchor="middle" fill="#0f172a">Columnas y tipos</text>
+<text x="147" y="180" font-size="16" text-anchor="middle" fill="#0f172a">esperados.</text>
+<text x="147" y="230" font-size="16" text-anchor="middle" fill="#0f172a">Ejemplo: tiempo_s</text>
+<text x="147" y="255" font-size="16" text-anchor="middle" fill="#0f172a">es decimal y se</text>
+<text x="147" y="280" font-size="16" text-anchor="middle" fill="#0f172a">mide en segundos.</text>
+<text x="147" y="345" font-size="16" text-anchor="middle" fill="#475569">Se cambia con versión.</text>
+<rect x="275" y="80" width="215" height="300" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="382" y="115" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Dominio</text>
+<text x="382" y="155" font-size="16" text-anchor="middle" fill="#0f172a">Rangos y catálogos</text>
+<text x="382" y="180" font-size="16" text-anchor="middle" fill="#0f172a">de valores.</text>
+<text x="382" y="230" font-size="16" text-anchor="middle" fill="#0f172a">Tiempo positivo: 4</text>
+<text x="382" y="255" font-size="16" text-anchor="middle" fill="#0f172a">Puesto 1 a 12: 5</text>
+<text x="382" y="280" font-size="16" text-anchor="middle" fill="#0f172a">Superficie: 2</text>
+<text x="382" y="345" font-size="16" text-anchor="middle" fill="#475569">Violaciones halladas.</text>
+<rect x="510" y="80" width="215" height="300" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="617" y="115" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Relaciones</text>
+<text x="617" y="155" font-size="16" text-anchor="middle" fill="#0f172a">Claves únicas y</text>
+<text x="617" y="180" font-size="16" text-anchor="middle" fill="#0f172a">referencias.</text>
+<text x="617" y="230" font-size="16" text-anchor="middle" fill="#0f172a">Clave repetida: 6</text>
+<text x="617" y="255" font-size="16" text-anchor="middle" fill="#0f172a">Carrera huérfana: 3</text>
+<text x="617" y="345" font-size="16" text-anchor="middle" fill="#475569">Violaciones halladas.</text>
+<rect x="745" y="80" width="215" height="300" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="852" y="115" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Completitud</text>
+<text x="852" y="155" font-size="16" text-anchor="middle" fill="#0f172a">Ausentes y frescura.</text>
+<text x="852" y="230" font-size="16" text-anchor="middle" fill="#0f172a">Tiempos ausentes: 7</text>
+<text x="852" y="255" font-size="16" text-anchor="middle" fill="#0f172a">(1,72 % de 406)</text>
+<text x="852" y="280" font-size="16" text-anchor="middle" fill="#0f172a">Fechas futuras: 3</text>
+<text x="852" y="345" font-size="16" text-anchor="middle" fill="#475569">Con umbral y aviso.</text>
+<line x1="500" y1="400" x2="500" y2="445" stroke="#334155" stroke-width="3"/>
+<polygon points="500,455 488,435 512,435" fill="#334155"/>
+<rect x="250" y="460" width="500" height="60" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="500" y="497" font-size="18" text-anchor="middle" fill="#0f172a">Decisión del lote: aceptado o rechazado</text>
+</svg>

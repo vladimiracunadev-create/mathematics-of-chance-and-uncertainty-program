@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Ventana permitida para una variable derivada</title>
+<desc>Línea de tiempo con cinco carreras de un mismo caballo sintético. Para predecir la quinta carrera solo pueden usarse las tres anteriores cuyo resultado ya estaba disponible. La carrera cuatro, a dos días de la quinta, no está disponible porque el resultado tarda tres días. Se muestra también la ventana incorrecta que incluye la carrera actual.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Qué carreras puede ver la variable de la quinta carrera</text>
+<line x1="60" y1="250" x2="950" y2="250" stroke="#334155" stroke-width="3"/>
+<circle cx="140" cy="250" r="26" fill="#38bdf8" stroke="#334155" stroke-width="2"/>
+<text x="140" y="257" font-size="18" text-anchor="middle" fill="#0f172a">C1</text>
+<circle cx="330" cy="250" r="26" fill="#38bdf8" stroke="#334155" stroke-width="2"/>
+<text x="330" y="257" font-size="18" text-anchor="middle" fill="#0f172a">C2</text>
+<circle cx="520" cy="250" r="26" fill="#38bdf8" stroke="#334155" stroke-width="2"/>
+<text x="520" y="257" font-size="18" text-anchor="middle" fill="#0f172a">C3</text>
+<circle cx="710" cy="250" r="26" fill="#94a3b8" stroke="#334155" stroke-width="2"/>
+<text x="710" y="257" font-size="18" text-anchor="middle" fill="#0f172a">C4</text>
+<circle cx="800" cy="250" r="26" fill="#fb923c" stroke="#334155" stroke-width="2"/>
+<text x="800" y="257" font-size="18" text-anchor="middle" fill="#0f172a">C5</text>
+<text x="140" y="310" font-size="16" text-anchor="middle" fill="#475569">día 0</text>
+<text x="330" y="310" font-size="16" text-anchor="middle" fill="#475569">día 14</text>
+<text x="520" y="310" font-size="16" text-anchor="middle" fill="#475569">día 28</text>
+<text x="710" y="310" font-size="16" text-anchor="middle" fill="#475569">día 42</text>
+<text x="830" y="310" font-size="16" text-anchor="start" fill="#475569">día 44</text>
+<text x="330" y="125" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Ventana correcta: C1, C2, C3</text>
+<line x1="140" y1="150" x2="520" y2="150" stroke="#16a34a" stroke-width="6"/>
+<line x1="140" y1="140" x2="140" y2="160" stroke="#16a34a" stroke-width="4"/>
+<line x1="520" y1="140" x2="520" y2="160" stroke="#16a34a" stroke-width="4"/>
+<text x="710" y="205" font-size="16" text-anchor="middle" fill="#0f172a">C4: resultado llega el día 45</text>
+<text x="710" y="185" font-size="16" text-anchor="middle" fill="#dc2626" font-weight="bold">todavía no disponible</text>
+<text x="800" y="355" font-size="18" text-anchor="middle" fill="#dc2626" font-weight="bold">Carrera a predecir</text>
+<line x1="140" y1="395" x2="800" y2="395" stroke="#dc2626" stroke-width="6" stroke-dasharray="14 8"/>
+<text x="470" y="430" font-size="18" text-anchor="middle" fill="#dc2626" font-weight="bold">Ventana incorrecta: C3, C4 y C5 (incluye la actual)</text>
+<text x="500" y="480" font-size="16" text-anchor="middle" fill="#475569">El resultado oficial tarda 3 días en estar disponible: la regla es «disponible desde ≤ fecha de la fila».</text>
+<text x="500" y="515" font-size="16" text-anchor="middle" fill="#475569">Datos sintéticos; las fechas son ilustrativas.</text>
+</svg>

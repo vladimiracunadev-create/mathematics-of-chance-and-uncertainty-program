@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Sesgo de la media observada según el mecanismo de ausencia</title>
+<desc>Tres barras con el sesgo, en segundos, de la media de los datos observados respecto de la media de todos los datos en una simulación sintética de 20000 filas: ausencia completamente al azar, sesgo 0,006; ausencia explicada por la superficie, sesgo menos 0,135 que se corrige a casi cero; ausencia que depende del propio tiempo, sesgo menos 0,356 que no se puede corregir con lo observado.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Por qué falta el dato decide cuánto engaña la media</text>
+<line x1="60" y1="140" x2="940" y2="140" stroke="#334155" stroke-width="2"/>
+<text x="50" y="146" font-size="16" text-anchor="end" fill="#475569">0</text>
+<text x="500" y="84" font-size="16" text-anchor="middle" fill="#475569">Sesgo = media observada menos media de todos los datos (segundos). Hacia abajo: subestima.</text>
+<rect x="150" y="138" width="130" height="2" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="215" y="125" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">+0,006</text>
+<rect x="430" y="140" width="130" height="55" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="495" y="220" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">-0,135</text>
+<rect x="710" y="140" width="130" height="144" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="775" y="309" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">-0,356</text>
+<text x="215" y="340" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Al azar (MCAR)</text>
+<text x="495" y="340" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Explicada (MAR)</text>
+<text x="775" y="340" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Depende del valor (MNAR)</text>
+<text x="215" y="372" font-size="16" text-anchor="middle" fill="#0f172a">falta sin relación</text>
+<text x="215" y="396" font-size="16" text-anchor="middle" fill="#0f172a">con nada</text>
+<text x="215" y="430" font-size="16" text-anchor="middle" fill="#166534" font-weight="bold">sin sesgo apreciable</text>
+<text x="495" y="372" font-size="16" text-anchor="middle" fill="#0f172a">falta más en arena;</text>
+<text x="495" y="396" font-size="16" text-anchor="middle" fill="#0f172a">la superficie se observa</text>
+<text x="495" y="430" font-size="16" text-anchor="middle" fill="#92400e" font-weight="bold">corregible: 72,493</text>
+<text x="775" y="372" font-size="16" text-anchor="middle" fill="#0f172a">falta más cuanto</text>
+<text x="775" y="396" font-size="16" text-anchor="middle" fill="#0f172a">más lento fue</text>
+<text x="775" y="430" font-size="16" text-anchor="middle" fill="#991b1b" font-weight="bold">no corregible solo con lo observado</text>
+<text x="500" y="500" font-size="16" text-anchor="middle" fill="#475569">Media verdadera de la simulación: 72,496. La corrección MAR da 72,493.</text>
+</svg>

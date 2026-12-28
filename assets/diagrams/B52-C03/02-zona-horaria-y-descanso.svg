@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>La zona horaria cambia el conteo de días de descanso</title>
+<desc>Dos carreras sintéticas. La carrera A empieza el 20 de marzo a las 23:30 en hora local, que son las 03:30 del 21 de marzo en UTC. La carrera B empieza el 27 de marzo a las 18:00 local, que son las 22:00 del 27 de marzo en UTC. Con fechas locales el descanso es de 7 días; con fechas UTC es de 6; las horas transcurridas son 162,5.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Una misma pareja de carreras, dos descansos distintos</text>
+<text x="40" y="115" font-size="18" fill="#0f172a" font-weight="bold">Hora local (UTC-4)</text>
+<rect x="40" y="130" width="400" height="90" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="240" y="165" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">A: 20 mar, 23:30</text>
+<text x="240" y="196" font-size="16" text-anchor="middle" fill="#475569">carrera tarde por la noche</text>
+<rect x="560" y="130" width="400" height="90" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="760" y="165" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">B: 27 mar, 18:00</text>
+<text x="760" y="196" font-size="16" text-anchor="middle" fill="#475569">carrera por la tarde</text>
+<path d="M440 175 L555 175" stroke="#334155" stroke-width="2" fill="none"/>
+<polygon points="555,168 569,175 555,182" fill="#334155"/>
+<text x="500" y="160" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">7 días</text>
+<text x="40" y="285" font-size="18" fill="#0f172a" font-weight="bold">Mismos instantes, expresados en UTC</text>
+<rect x="40" y="300" width="400" height="90" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="240" y="335" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">A: 21 mar, 03:30</text>
+<text x="240" y="366" font-size="16" text-anchor="middle" fill="#475569">cambió de día</text>
+<rect x="560" y="300" width="400" height="90" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="760" y="335" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">B: 27 mar, 22:00</text>
+<text x="760" y="366" font-size="16" text-anchor="middle" fill="#475569">mismo día</text>
+<path d="M440 345 L555 345" stroke="#334155" stroke-width="2" fill="none"/>
+<polygon points="555,338 569,345 555,352" fill="#334155"/>
+<text x="500" y="330" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">6 días</text>
+<text x="500" y="445" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Tiempo realmente transcurrido: 162,5 horas</text>
+<text x="500" y="480" font-size="16" text-anchor="middle" fill="#0f172a">Se elige una zona de referencia, se escribe en el contrato de datos y se usa siempre la misma.</text>
+<text x="500" y="508" font-size="16" text-anchor="middle" fill="#475569">Si solo se guarda la fecha sin hora ni zona, la diferencia no se puede reconstruir.</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Probabilidad de coincidencia de nombres y de etiquetas recortadas</title>
+<desc>Dos gráficos de barras. A la izquierda, la probabilidad de que al menos dos de n caballos compartan nombre en una bolsa de 2000 nombres: 0,0223 con 10, 0,4608 con 50 y 0,9193 con 100. A la derecha, la probabilidad de colisión de 300 etiquetas recortadas: 0,4961 con 4 dígitos hexadecimales, 0,00267 con 6 y 0,00001 con 8.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Las coincidencias llegan antes de lo que se espera</text>
+<text x="250" y="95" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Nombres repetidos (bolsa de 2000)</text>
+<line x1="70" y1="430" x2="450" y2="430" stroke="#334155" stroke-width="2"/>
+<line x1="70" y1="130" x2="70" y2="430" stroke="#334155" stroke-width="2"/>
+<rect x="110" y="423" width="80" height="7" fill="#93c5fd" stroke="#334155" stroke-width="2"/>
+<text x="150" y="400" font-size="16" text-anchor="middle" fill="#0f172a">0,022</text>
+<text x="150" y="455" font-size="16" text-anchor="middle" fill="#0f172a">n = 10</text>
+<rect x="215" y="292" width="80" height="138" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="255" y="282" font-size="16" text-anchor="middle" fill="#0f172a">0,461</text>
+<text x="255" y="455" font-size="16" text-anchor="middle" fill="#0f172a">n = 50</text>
+<rect x="320" y="154" width="80" height="276" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="360" y="144" font-size="16" text-anchor="middle" fill="#0f172a">0,919</text>
+<text x="360" y="455" font-size="16" text-anchor="middle" fill="#0f172a">n = 100</text>
+<text x="750" y="95" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Etiquetas recortadas (300 caballos)</text>
+<line x1="550" y1="430" x2="950" y2="430" stroke="#334155" stroke-width="2"/>
+<line x1="550" y1="130" x2="550" y2="430" stroke="#334155" stroke-width="2"/>
+<rect x="590" y="281" width="80" height="149" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="630" y="271" font-size="16" text-anchor="middle" fill="#0f172a">0,496</text>
+<text x="630" y="455" font-size="16" text-anchor="middle" fill="#0f172a">4 hex</text>
+<rect x="695" y="429" width="80" height="2" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="735" y="410" font-size="16" text-anchor="middle" fill="#0f172a">0,0027</text>
+<text x="735" y="455" font-size="16" text-anchor="middle" fill="#0f172a">6 hex</text>
+<rect x="800" y="429" width="80" height="2" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="840" y="410" font-size="16" text-anchor="middle" fill="#0f172a">0,00001</text>
+<text x="840" y="455" font-size="16" text-anchor="middle" fill="#0f172a">8 hex</text>
+<text x="500" y="500" font-size="16" text-anchor="middle" fill="#0f172a">Alturas proporcionales a la probabilidad; el eje llega hasta 1. Con 100 caballos ya es casi seguro</text>
+<text x="500" y="525" font-size="16" text-anchor="middle" fill="#0f172a">que dos comparten nombre, aunque la bolsa tenga 2000. Eso es el problema del cumpleaños.</text>
+</svg>

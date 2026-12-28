@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cuatro inserciones rechazadas por restricciones</title>
+<desc>Cuatro filas, cada una con un intento de inserción, la restricción que lo rechaza y el mensaje del motor. Caballo inexistente: clave foránea. Par repetido: unicidad de la clave primaria. Distancia negativa: restricción de comprobación. Superficie rara: restricción de comprobación.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Las restricciones impiden lo imposible antes de que entre</text>
+<rect x="30" y="75" width="230" height="45" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="145" y="104" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Intento</text>
+<rect x="260" y="75" width="230" height="45" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="375" y="104" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Restricción</text>
+<rect x="490" y="75" width="480" height="45" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="730" y="104" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Mensaje del motor</text>
+<rect x="30" y="120" width="230" height="80" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="145" y="153" font-size="16" text-anchor="middle" fill="#0f172a">Caballo inexistente</text>
+<text x="145" y="178" font-size="14" text-anchor="middle" fill="#475569">participación con C99</text>
+<rect x="260" y="120" width="230" height="80" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="375" y="167" font-size="16" text-anchor="middle" fill="#0f172a">Clave foránea</text>
+<rect x="490" y="120" width="480" height="80" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="730" y="167" font-size="16" text-anchor="middle" fill="#0f172a">FOREIGN KEY constraint failed</text>
+<rect x="30" y="200" width="230" height="80" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="145" y="233" font-size="16" text-anchor="middle" fill="#0f172a">Par repetido</text>
+<text x="145" y="258" font-size="14" text-anchor="middle" fill="#475569">R1 y C01 por segunda vez</text>
+<rect x="260" y="200" width="230" height="80" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="375" y="247" font-size="16" text-anchor="middle" fill="#0f172a">Clave compuesta única</text>
+<rect x="490" y="200" width="480" height="80" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="730" y="233" font-size="15" text-anchor="middle" fill="#0f172a">UNIQUE constraint failed:</text>
+<text x="730" y="258" font-size="15" text-anchor="middle" fill="#0f172a">participacion.carrera_id, participacion.caballo_id</text>
+<rect x="30" y="280" width="230" height="80" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="145" y="313" font-size="16" text-anchor="middle" fill="#0f172a">Distancia negativa</text>
+<text x="145" y="338" font-size="14" text-anchor="middle" fill="#475569">carrera de -1200 m</text>
+<rect x="260" y="280" width="230" height="80" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="375" y="327" font-size="16" text-anchor="middle" fill="#0f172a">Comprobación</text>
+<rect x="490" y="280" width="480" height="80" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="730" y="327" font-size="16" text-anchor="middle" fill="#0f172a">CHECK constraint failed: distancia &gt; 0</text>
+<rect x="30" y="360" width="230" height="80" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="145" y="393" font-size="16" text-anchor="middle" fill="#0f172a">Superficie rara</text>
+<text x="145" y="418" font-size="14" text-anchor="middle" fill="#475569">superficie «nieve»</text>
+<rect x="260" y="360" width="230" height="80" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="375" y="407" font-size="16" text-anchor="middle" fill="#0f172a">Comprobación</text>
+<rect x="490" y="360" width="480" height="80" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="730" y="393" font-size="15" text-anchor="middle" fill="#0f172a">CHECK constraint failed:</text>
+<text x="730" y="418" font-size="15" text-anchor="middle" fill="#0f172a">superficie IN ('arena', 'cesped')</text>
+<text x="500" y="490" font-size="17" text-anchor="middle" fill="#0f172a">Los cuatro intentos se rechazan: la tabla conserva 6, 4 y 16 filas</text>
+<text x="500" y="518" font-size="15" text-anchor="middle" fill="#475569">Una restricción no sustituye la revisión de calidad: solo atrapa lo que alguien supo formular</text>
+</svg>

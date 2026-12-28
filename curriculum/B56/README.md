@@ -3,9 +3,9 @@
 
 # 📘 Bloque 56 — Deportes: datos
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 1247 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 1271 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-1247-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-1271-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -119,24 +119,24 @@ La escalera te enseña dos cosas. De un nivel alto siempre se puede bajar a uno 
 <!-- clases:inicio -->
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
-| [B56-C01 — Deportes olímpicos](B56-C01.md) | 📝 ficha (por desarrollar) | B21, B72 |
-| [B56-C02 — Modelo de eventos frente a resultados finales](B56-C02.md) | 📝 ficha (por desarrollar) | B21, B72 |
-| [B56-C03 — Fútbol: estructura temporal y reglas](B56-C03.md) | 📝 ficha (por desarrollar) | B21, B72 |
-| [B56-C04 — Baloncesto: posesiones y ritmo](B56-C04.md) | 📝 ficha (por desarrollar) | B21, B72 |
+| [B56-C01 — Deportes olímpicos](B56-C01.md) | ✅ desarrollada | B21, B72 |
+| [B56-C02 — Modelo de eventos frente a resultados finales](B56-C02.md) | ✅ desarrollada | B21, B72 |
+| [B56-C03 — Fútbol: estructura temporal y reglas](B56-C03.md) | ✅ desarrollada | B21, B72 |
+| [B56-C04 — Baloncesto: posesiones y ritmo](B56-C04.md) | ✅ desarrollada | B21, B72 |
 | [B56-C05 — Tenis: puntos, juegos y sets](B56-C05.md) | 📝 ficha (por desarrollar) | B21, B72 |
-| [B56-C06 — Béisbol: entradas y estados](B56-C06.md) | 📝 ficha (por desarrollar) | B21, B72 |
-| [B56-C07 — Hockey y prórrogas](B56-C07.md) | 📝 ficha (por desarrollar) | B21, B72 |
-| [B56-C08 — Rugby y anotación](B56-C08.md) | 📝 ficha (por desarrollar) | B21, B72 |
+| [B56-C06 — Béisbol: entradas y estados](B56-C06.md) | ✅ desarrollada | B21, B72 |
+| [B56-C07 — Hockey y prórrogas](B56-C07.md) | ✅ desarrollada | B21, B72 |
+| [B56-C08 — Rugby y anotación](B56-C08.md) | ✅ desarrollada | B21, B72 |
 | [B56-C09 — Voleibol y rotaciones](B56-C09.md) | 📝 ficha (por desarrollar) | B21, B72 |
 | [B56-C10 — Cricket y formatos](B56-C10.md) | 📝 ficha (por desarrollar) | B21, B72 |
-| [B56-C11 — Automovilismo y abandonos](B56-C11.md) | 📝 ficha (por desarrollar) | B21, B72 |
-| [B56-C12 — Ciclismo y etapas](B56-C12.md) | 📝 ficha (por desarrollar) | B21, B72 |
-| [B56-C13 — Atletismo y marcas](B56-C13.md) | 📝 ficha (por desarrollar) | B21, B72 |
+| [B56-C11 — Automovilismo y abandonos](B56-C11.md) | ✅ desarrollada | B21, B72 |
+| [B56-C12 — Ciclismo y etapas](B56-C12.md) | ✅ desarrollada | B21, B72 |
+| [B56-C13 — Atletismo y marcas](B56-C13.md) | ✅ desarrollada | B21, B72 |
 | [B56-C14 — Natación y tiempos](B56-C14.md) | 📝 ficha (por desarrollar) | B21, B72 |
 | [B56-C15 — Combates y categorías](B56-C15.md) | 📝 ficha (por desarrollar) | B21, B72 |
-| [B56-C16 — Competiciones femeninas y sesgos de cobertura](B56-C16.md) | 📝 ficha (por desarrollar) | B21, B72 |
-| [B56-C17 — Lesiones y datos sensibles](B56-C17.md) | 📝 ficha (por desarrollar) | B21, B72 |
-| [B56-C18 — Fuentes oficiales y licencias](B56-C18.md) | 📝 ficha (por desarrollar) | B21, B72 |
+| [B56-C16 — Competiciones femeninas y sesgos de cobertura](B56-C16.md) | ✅ desarrollada | B21, B72 |
+| [B56-C17 — Lesiones y datos sensibles](B56-C17.md) | ✅ desarrollada | B21, B72 |
+| [B56-C18 — Fuentes oficiales y licencias](B56-C18.md) | ✅ desarrollada | B21, B72 |
 | [B56-C19 — Normalización entre temporadas y torneos](B56-C19.md) | 📝 ficha (por desarrollar) | B21, B72 |
 <!-- clases:fin -->
 

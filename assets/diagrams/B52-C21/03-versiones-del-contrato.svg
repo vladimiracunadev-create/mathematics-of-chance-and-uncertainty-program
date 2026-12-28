@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Versiones de un contrato: cambio compatible y ruptura</title>
+<desc>Tres cajas en fila que representan las versiones 1.0, 1.1 y 2.0 del contrato. De 1.0 a 1.1 se añade la columna tipo_pista y el cambio es compatible. De 1.0 a 2.0 se elimina peso_kg y la unidad de tiempo pasa de segundos a milisegundos, lo que es una ruptura.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un cambio compatible y una ruptura</text>
+<rect x="40" y="130" width="260" height="190" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="170" y="165" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Versión 1.0</text>
+<text x="170" y="200" font-size="16" text-anchor="middle" fill="#0f172a">5 columnas</text>
+<text x="170" y="225" font-size="16" text-anchor="middle" fill="#0f172a">tiempo_s en segundos</text>
+<text x="170" y="250" font-size="16" text-anchor="middle" fill="#0f172a">incluye peso_kg</text>
+<rect x="370" y="80" width="260" height="130" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="500" y="115" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Versión 1.1</text>
+<text x="500" y="150" font-size="16" text-anchor="middle" fill="#0f172a">se añade tipo_pista</text>
+<text x="500" y="175" font-size="16" text-anchor="middle" fill="#0f172a">lo anterior no cambia</text>
+<rect x="370" y="270" width="260" height="130" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="500" y="305" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Versión 2.0</text>
+<text x="500" y="340" font-size="16" text-anchor="middle" fill="#0f172a">se elimina peso_kg</text>
+<text x="500" y="365" font-size="16" text-anchor="middle" fill="#0f172a">tiempo pasa a milisegundos</text>
+<line x1="300" y1="200" x2="360" y2="160" stroke="#16a34a" stroke-width="4"/>
+<polygon points="370,155 350,152 358,170" fill="#16a34a"/>
+<line x1="300" y1="260" x2="360" y2="310" stroke="#dc2626" stroke-width="4"/>
+<polygon points="370,315 351,300 342,318" fill="#dc2626"/>
+<text x="720" y="140" font-size="18" fill="#16a34a" font-weight="bold">Compatible</text>
+<text x="720" y="170" font-size="16" fill="#0f172a">Quien lee 1.0 sigue</text>
+<text x="720" y="193" font-size="16" fill="#0f172a">funcionando sin cambios.</text>
+<text x="720" y="320" font-size="18" fill="#dc2626" font-weight="bold">Ruptura</text>
+<text x="720" y="350" font-size="16" fill="#0f172a">Quien lee 1.0 falla o,</text>
+<text x="720" y="373" font-size="16" fill="#0f172a">peor, lee mal en silencio.</text>
+<text x="500" y="450" font-size="18" text-anchor="middle" fill="#0f172a">Regla: la ruptura exige número mayor nuevo y aviso previo.</text>
+<text x="500" y="490" font-size="16" text-anchor="middle" fill="#475569">Pasar de segundos a milisegundos conserva el tipo decimal pero multiplica los valores por mil.</text>
+</svg>

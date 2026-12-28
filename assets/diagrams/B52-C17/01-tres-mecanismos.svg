@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Tres mecanismos por los que falta un dato: MCAR, MAR y MNAR</title>
+<desc>Tres paneles. En MCAR la ausencia no depende de nada. En MAR depende de una variable observada, la distancia. En MNAR depende del propio valor que falta, la velocidad. Cada panel muestra el sesgo de la media observada en la simulación: 0,0006, 0,0542 y 0,1828 metros por segundo.</desc>
+<rect width="1000" height="560" fill="#f7f9fc"/>
+<defs><marker id="f" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f2a44"/></marker><marker id="r" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/></marker></defs>
+<text x="500" y="32" font-size="22" font-weight="bold" text-anchor="middle" fill="#1f2a44">¿De qué depende que el dato falte?</text>
+<rect x="20" y="56" width="310" height="480" rx="10" fill="#ffffff" stroke="#2e8b57" stroke-width="2"/>
+<text x="175" y="90" font-size="20" font-weight="bold" text-anchor="middle" fill="#2e8b57">MCAR</text>
+<text x="175" y="114" font-size="14" text-anchor="middle" fill="#1f2a44">faltan al azar</text>
+<rect x="40" y="150" width="130" height="50" rx="6" fill="#e6f0fb" stroke="#1a5fa8" stroke-width="2"/>
+<text x="105" y="180" font-size="14" text-anchor="middle" fill="#1f2a44">distancia</text>
+<rect x="190" y="150" width="120" height="50" rx="6" fill="#e6f0fb" stroke="#1a5fa8" stroke-width="2"/>
+<text x="250" y="180" font-size="14" text-anchor="middle" fill="#1f2a44">velocidad Y</text>
+<rect x="105" y="270" width="140" height="50" rx="6" fill="#fff4e0" stroke="#b45f06" stroke-width="2"/>
+<text x="175" y="300" font-size="14" text-anchor="middle" fill="#1f2a44">¿falta Y?</text>
+<text x="175" y="360" font-size="14" text-anchor="middle" fill="#1f2a44">ninguna flecha llega:</text>
+<text x="175" y="380" font-size="14" text-anchor="middle" fill="#1f2a44">la ausencia es ruido</text>
+<text x="175" y="430" font-size="16" font-weight="bold" text-anchor="middle" fill="#1f2a44">sesgo de la media</text>
+<text x="175" y="460" font-size="20" font-weight="bold" text-anchor="middle" fill="#2e8b57">+0,0006</text>
+<text x="175" y="494" font-size="14" text-anchor="middle" fill="#1f2a44">se pierde precisión,</text>
+<text x="175" y="514" font-size="14" text-anchor="middle" fill="#1f2a44">no exactitud</text>
+<rect x="345" y="56" width="310" height="480" rx="10" fill="#ffffff" stroke="#b45f06" stroke-width="2"/>
+<text x="500" y="90" font-size="20" font-weight="bold" text-anchor="middle" fill="#b45f06">MAR</text>
+<text x="500" y="114" font-size="14" text-anchor="middle" fill="#1f2a44">depende de lo observado</text>
+<rect x="365" y="150" width="130" height="50" rx="6" fill="#e6f0fb" stroke="#1a5fa8" stroke-width="2"/>
+<text x="430" y="180" font-size="14" text-anchor="middle" fill="#1f2a44">distancia</text>
+<rect x="515" y="150" width="120" height="50" rx="6" fill="#e6f0fb" stroke="#1a5fa8" stroke-width="2"/>
+<text x="575" y="180" font-size="14" text-anchor="middle" fill="#1f2a44">velocidad Y</text>
+<rect x="430" y="270" width="140" height="50" rx="6" fill="#fff4e0" stroke="#b45f06" stroke-width="2"/>
+<text x="500" y="300" font-size="14" text-anchor="middle" fill="#1f2a44">¿falta Y?</text>
+<line x1="430" y1="200" x2="480" y2="266" stroke="#1f2a44" stroke-width="2" marker-end="url(#f)"/>
+<text x="500" y="360" font-size="14" text-anchor="middle" fill="#1f2a44">más faltas a mayor distancia</text>
+<text x="500" y="380" font-size="14" text-anchor="middle" fill="#1f2a44">(10 %, 25 %, 40 %)</text>
+<text x="500" y="430" font-size="16" font-weight="bold" text-anchor="middle" fill="#1f2a44">sesgo de la media</text>
+<text x="500" y="460" font-size="20" font-weight="bold" text-anchor="middle" fill="#b45f06">+0,0542</text>
+<text x="500" y="494" font-size="14" text-anchor="middle" fill="#1f2a44">se corrige por estratos:</text>
+<text x="500" y="514" font-size="14" text-anchor="middle" fill="#1f2a44">queda +0,0004</text>
+<rect x="670" y="56" width="310" height="480" rx="10" fill="#ffffff" stroke="#c0392b" stroke-width="2"/>
+<text x="825" y="90" font-size="20" font-weight="bold" text-anchor="middle" fill="#c0392b">MNAR</text>
+<text x="825" y="114" font-size="14" text-anchor="middle" fill="#1f2a44">depende del valor que falta</text>
+<rect x="690" y="150" width="130" height="50" rx="6" fill="#e6f0fb" stroke="#1a5fa8" stroke-width="2"/>
+<text x="755" y="180" font-size="14" text-anchor="middle" fill="#1f2a44">distancia</text>
+<rect x="840" y="150" width="120" height="50" rx="6" fill="#e6f0fb" stroke="#1a5fa8" stroke-width="2"/>
+<text x="900" y="180" font-size="14" text-anchor="middle" fill="#1f2a44">velocidad Y</text>
+<rect x="755" y="270" width="140" height="50" rx="6" fill="#fff4e0" stroke="#b45f06" stroke-width="2"/>
+<text x="825" y="300" font-size="14" text-anchor="middle" fill="#1f2a44">¿falta Y?</text>
+<line x1="890" y1="200" x2="850" y2="266" stroke="#c0392b" stroke-width="3" marker-end="url(#r)"/>
+<text x="825" y="360" font-size="14" text-anchor="middle" fill="#1f2a44">faltan más los valores bajos</text>
+<text x="825" y="380" font-size="14" text-anchor="middle" fill="#1f2a44">(70 % frente a 10 %)</text>
+<text x="825" y="430" font-size="16" font-weight="bold" text-anchor="middle" fill="#1f2a44">sesgo de la media</text>
+<text x="825" y="460" font-size="20" font-weight="bold" text-anchor="middle" fill="#c0392b">+0,1828</text>
+<text x="825" y="494" font-size="14" text-anchor="middle" fill="#1f2a44">por estratos sigue en +0,1395:</text>
+<text x="825" y="514" font-size="14" text-anchor="middle" fill="#1f2a44">no se corrige con lo observado</text>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Sesgo de la media con casos completos y con corrección por estratos según el mecanismo</title>
+<desc>Gráfico de barras agrupado en metros por segundo. MCAR: 0,0006 con casos completos y 0,0004 por estratos. MAR: 0,0542 y 0,0004. MNAR: 0,1828 y 0,1395. La corrección por estratos elimina el sesgo bajo MAR y deja la mayor parte bajo MNAR.</desc>
+<rect width="1000" height="560" fill="#f7f9fc"/>
+<text x="500" y="32" font-size="22" font-weight="bold" text-anchor="middle" fill="#1f2a44">Corregir con lo observado solo funciona si falta por lo observado</text>
+<line x1="90" y1="420" x2="940" y2="420" stroke="#1f2a44" stroke-width="2"/>
+<line x1="90" y1="420" x2="90" y2="100" stroke="#1f2a44" stroke-width="2"/>
+<text x="80" y="425" font-size="14" text-anchor="end" fill="#1f2a44">0</text>
+<line x1="85" y1="270" x2="95" y2="270" stroke="#1f2a44" stroke-width="2"/>
+<text x="80" y="275" font-size="14" text-anchor="end" fill="#1f2a44">0,10</text>
+<line x1="85" y1="120" x2="95" y2="120" stroke="#1f2a44" stroke-width="2"/>
+<text x="80" y="125" font-size="14" text-anchor="end" fill="#1f2a44">0,20</text>
+<rect x="150" y="419" width="80" height="1" fill="#b45f06" stroke="#b45f06" stroke-width="2"/>
+<text x="190" y="404" font-size="14" text-anchor="middle" fill="#1f2a44">0,0006</text>
+<rect x="240" y="419" width="80" height="1" fill="#2e8b57" stroke="#2e8b57" stroke-width="2"/>
+<text x="280" y="394" font-size="14" text-anchor="middle" fill="#1f2a44">0,0004</text>
+<text x="235" y="448" font-size="16" font-weight="bold" text-anchor="middle" fill="#1f2a44">MCAR</text>
+<rect x="430" y="339" width="80" height="81" fill="#b45f06" stroke="#b45f06" stroke-width="2"/>
+<text x="470" y="328" font-size="14" text-anchor="middle" fill="#1f2a44">0,0542</text>
+<rect x="520" y="419" width="80" height="1" fill="#2e8b57" stroke="#2e8b57" stroke-width="2"/>
+<text x="560" y="404" font-size="14" text-anchor="middle" fill="#1f2a44">0,0004</text>
+<text x="515" y="448" font-size="16" font-weight="bold" text-anchor="middle" fill="#1f2a44">MAR</text>
+<rect x="710" y="146" width="80" height="274" fill="#b45f06" stroke="#b45f06" stroke-width="2"/>
+<text x="750" y="135" font-size="14" text-anchor="middle" fill="#1f2a44">0,1828</text>
+<rect x="800" y="211" width="80" height="209" fill="#2e8b57" stroke="#2e8b57" stroke-width="2"/>
+<text x="840" y="200" font-size="14" text-anchor="middle" fill="#1f2a44">0,1395</text>
+<text x="795" y="448" font-size="16" font-weight="bold" text-anchor="middle" fill="#1f2a44">MNAR</text>
+<rect x="100" y="478" width="20" height="20" fill="#b45f06"/>
+<text x="130" y="494" font-size="14" fill="#1f2a44">casos completos (media de lo observado)</text>
+<rect x="500" y="478" width="20" height="20" fill="#2e8b57"/>
+<text x="530" y="494" font-size="14" fill="#1f2a44">corregido por estratos de distancia</text>
+<text x="500" y="534" font-size="14" text-anchor="middle" fill="#1f2a44">Sesgo = estimación menos media verdadera, en m/s; 40 000 filas sintéticas.</text>
+</svg>

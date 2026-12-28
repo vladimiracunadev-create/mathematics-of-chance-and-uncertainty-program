@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Exhaustividad del detector según el tipo de defecto</title>
+<desc>Barras horizontales con las filas detectadas de las sembradas: duplicadas 32 de 32, atípicas 16 de 16, ausentes 16 de 16 y sutiles 0 de 16. La precisión de las atípicas es 0,94 porque una fila duplicada de una atípica también se marcó.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">El detector acierta en lo obvio y no ve lo sutil</text>
+<line x1="260" y1="80" x2="260" y2="400" stroke="#334155" stroke-width="2"/>
+<rect x="260" y="100" width="640" height="50" fill="#e2e8f0" stroke="#334155" stroke-width="1"/>
+<rect x="260" y="100" width="640" height="50" fill="#38bdf8" stroke="#334155" stroke-width="2"/>
+<text x="250" y="133" font-size="18" text-anchor="end" fill="#0f172a">Duplicadas</text>
+<text x="580" y="133" font-size="16" text-anchor="middle" fill="#0f172a">32 de 32</text>
+<rect x="260" y="180" width="640" height="50" fill="#38bdf8" stroke="#334155" stroke-width="2"/>
+<text x="250" y="213" font-size="18" text-anchor="end" fill="#0f172a">Atípicas</text>
+<text x="580" y="213" font-size="16" text-anchor="middle" fill="#0f172a">16 de 16 (precisión 0,94)</text>
+<rect x="260" y="260" width="640" height="50" fill="#38bdf8" stroke="#334155" stroke-width="2"/>
+<text x="250" y="293" font-size="18" text-anchor="end" fill="#0f172a">Ausentes</text>
+<text x="580" y="293" font-size="16" text-anchor="middle" fill="#0f172a">16 de 16</text>
+<rect x="260" y="340" width="640" height="50" fill="#fee2e2" stroke="#334155" stroke-width="2"/>
+<text x="250" y="373" font-size="18" text-anchor="end" fill="#0f172a">Sutiles</text>
+<text x="580" y="373" font-size="16" text-anchor="middle" fill="#0f172a">0 de 16</text>
+<text x="500" y="440" font-size="18" text-anchor="middle" fill="#0f172a">Barra completa = 100 % de lo sembrado detectado.</text>
+<text x="500" y="478" font-size="16" text-anchor="middle" fill="#475569">La precisión de 0,94 se debe a un duplicado de una fila atípica, también marcado.</text>
+<text x="500" y="513" font-size="16" text-anchor="middle" fill="#475569">Un 100 % general ocultaría que el detector no ve el defecto sutil.</text>
+</svg>

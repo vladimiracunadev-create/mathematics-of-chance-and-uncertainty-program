@@ -3,9 +3,9 @@
 
 # 📘 Bloque 55 — Auditoría hípica
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 1247 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 1271 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-1247-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-1271-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -114,25 +114,25 @@ El embudo no dice que los detectores sean inútiles. Dice que una alerta es el c
 <!-- clases:inicio -->
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
-| [B55-C01 — Fraude documental](B55-C01.md) | 📝 ficha (por desarrollar) | B52, B91, B94 |
-| [B55-C02 — Integridad de resultados](B55-C02.md) | 📝 ficha (por desarrollar) | B52, B91, B94 |
-| [B55-C03 — Datos anómalos](B55-C03.md) | 📝 ficha (por desarrollar) | B52, B91, B94 |
-| [B55-C04 — Trazabilidad](B55-C04.md) | 📝 ficha (por desarrollar) | B52, B91, B94 |
+| [B55-C01 — Fraude documental](B55-C01.md) | ✅ desarrollada | B52, B91, B94 |
+| [B55-C02 — Integridad de resultados](B55-C02.md) | ✅ desarrollada | B52, B91, B94 |
+| [B55-C03 — Datos anómalos](B55-C03.md) | ✅ desarrollada | B52, B91, B94 |
+| [B55-C04 — Trazabilidad](B55-C04.md) | ✅ desarrollada | B52, B91, B94 |
 | [B55-C05 — Controles de operador](B55-C05.md) | 📝 ficha (por desarrollar) | B52, B91, B94 |
 | [B55-C06 — Gobernanza](B55-C06.md) | 📝 ficha (por desarrollar) | B52, B91, B94 |
-| [B55-C07 — Explicabilidad](B55-C07.md) | 📝 ficha (por desarrollar) | B52, B91, B94 |
-| [B55-C08 — Revisión humana](B55-C08.md) | 📝 ficha (por desarrollar) | B52, B91, B94 |
-| [B55-C09 — Ética](B55-C09.md) | 📝 ficha (por desarrollar) | B52, B91, B94 |
-| [B55-C10 — Informe reproducible](B55-C10.md) | 📝 ficha (por desarrollar) | B52, B91, B94 |
+| [B55-C07 — Explicabilidad](B55-C07.md) | ✅ desarrollada | B52, B91, B94 |
+| [B55-C08 — Revisión humana](B55-C08.md) | ✅ desarrollada | B52, B91, B94 |
+| [B55-C09 — Ética](B55-C09.md) | ✅ desarrollada | B52, B91, B94 |
+| [B55-C10 — Informe reproducible](B55-C10.md) | ✅ desarrollada | B52, B91, B94 |
 | [B55-C11 — Integridad de inscripciones y resultados](B55-C11.md) | 📝 ficha (por desarrollar) | B52, B91, B94 |
-| [B55-C12 — Control de cambios en datos](B55-C12.md) | 📝 ficha (por desarrollar) | B52, B91, B94 |
-| [B55-C13 — Anomalías de cronometraje](B55-C13.md) | 📝 ficha (por desarrollar) | B52, B91, B94 |
-| [B55-C14 — Controles de acceso a sistemas](B55-C14.md) | 📝 ficha (por desarrollar) | B52, B91, B94 |
-| [B55-C15 — Registro de incidentes](B55-C15.md) | 📝 ficha (por desarrollar) | B52, B91, B94 |
+| [B55-C12 — Control de cambios en datos](B55-C12.md) | ✅ desarrollada | B52, B91, B94 |
+| [B55-C13 — Anomalías de cronometraje](B55-C13.md) | ✅ desarrollada | B52, B91, B94 |
+| [B55-C14 — Controles de acceso a sistemas](B55-C14.md) | ✅ desarrollada | B52, B91, B94 |
+| [B55-C15 — Registro de incidentes](B55-C15.md) | ✅ desarrollada | B52, B91, B94 |
 | [B55-C16 — Falsos positivos y explicaciones alternativas](B55-C16.md) | 📝 ficha (por desarrollar) | B52, B91, B94 |
-| [B55-C17 — Sesgo por disponibilidad de datos](B55-C17.md) | 📝 ficha (por desarrollar) | B52, B91, B94 |
-| [B55-C18 — Auditoría de proveedores](B55-C18.md) | 📝 ficha (por desarrollar) | B52, B91, B94 |
-| [B55-C19 — Integridad deportiva y organismos competentes](B55-C19.md) | 📝 ficha (por desarrollar) | B52, B91, B94 |
+| [B55-C17 — Sesgo por disponibilidad de datos](B55-C17.md) | ✅ desarrollada | B52, B91, B94 |
+| [B55-C18 — Auditoría de proveedores](B55-C18.md) | ✅ desarrollada | B52, B91, B94 |
+| [B55-C19 — Integridad deportiva y organismos competentes](B55-C19.md) | ✅ desarrollada | B52, B91, B94 |
 | [B55-C20 — Bienestar animal y documentación](B55-C20.md) | 📝 ficha (por desarrollar) | B52, B91, B94 |
 | [B55-C21 — Protección de denunciantes](B55-C21.md) | 📝 ficha (por desarrollar) | B52, B91, B94 |
 | [B55-C22 — Informe de evidencia sin atribuciones infundadas](B55-C22.md) | 📝 ficha (por desarrollar) | B52, B91, B94 |

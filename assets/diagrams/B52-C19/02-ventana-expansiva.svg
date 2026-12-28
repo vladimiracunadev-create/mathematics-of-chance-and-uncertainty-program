@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Validación hacia adelante con ventana expansiva</title>
+<desc>Cuatro filas, una por pliegue. En cada fila el bloque azul de entrenamiento crece hacia la derecha y el bloque naranja de prueba es el tramo inmediatamente posterior. Al final de cada fila se indica el error medio absoluto del pliegue.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cuatro pliegues hacia adelante: el entrenamiento crece</text>
+<text x="60" y="95" font-size="16" fill="#475569">Eje de tiempo de izquierda a derecha: 2023 a finales de 2024</text>
+<rect x="60" y="120" width="320" height="60" fill="#38bdf8" stroke="#334155" stroke-width="2"/>
+<rect x="380" y="120" width="80" height="60" fill="#fb923c" stroke="#334155" stroke-width="2"/>
+<text x="220" y="157" font-size="18" text-anchor="middle" fill="#0f172a">entrenamiento (490)</text>
+<text x="420" y="157" font-size="16" text-anchor="middle" fill="#0f172a">126</text>
+<text x="500" y="157" font-size="18" fill="#0f172a">Pliegue 1 · MAE 6,376</text>
+<rect x="60" y="210" width="400" height="60" fill="#38bdf8" stroke="#334155" stroke-width="2"/>
+<rect x="460" y="210" width="80" height="60" fill="#fb923c" stroke="#334155" stroke-width="2"/>
+<text x="260" y="247" font-size="18" text-anchor="middle" fill="#0f172a">entrenamiento (616)</text>
+<text x="500" y="247" font-size="16" text-anchor="middle" fill="#0f172a">120</text>
+<text x="580" y="247" font-size="18" fill="#0f172a">Pliegue 2 · MAE 5,445</text>
+<rect x="60" y="300" width="480" height="60" fill="#38bdf8" stroke="#334155" stroke-width="2"/>
+<rect x="540" y="300" width="80" height="60" fill="#fb923c" stroke="#334155" stroke-width="2"/>
+<text x="300" y="337" font-size="18" text-anchor="middle" fill="#0f172a">entrenamiento (736)</text>
+<text x="580" y="337" font-size="16" text-anchor="middle" fill="#0f172a">115</text>
+<text x="660" y="337" font-size="18" fill="#0f172a">Pliegue 3 · MAE 5,361</text>
+<rect x="60" y="390" width="560" height="60" fill="#38bdf8" stroke="#334155" stroke-width="2"/>
+<rect x="620" y="390" width="80" height="60" fill="#fb923c" stroke="#334155" stroke-width="2"/>
+<text x="340" y="427" font-size="18" text-anchor="middle" fill="#0f172a">entrenamiento (851)</text>
+<text x="660" y="427" font-size="16" text-anchor="middle" fill="#0f172a">117</text>
+<text x="740" y="427" font-size="18" fill="#0f172a">Pliegue 4 · MAE 8,091</text>
+<rect x="60" y="480" width="22" height="22" fill="#38bdf8" stroke="#334155" stroke-width="1"/>
+<text x="92" y="498" font-size="16" fill="#0f172a">entrenamiento</text>
+<rect x="260" y="480" width="22" height="22" fill="#fb923c" stroke="#334155" stroke-width="1"/>
+<text x="292" y="498" font-size="16" fill="#0f172a">prueba (número de registros)</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#475569">El error varía de 5,36 a 8,09 según el tramo: un solo número oculta esa dispersión.</text>
+</svg>
