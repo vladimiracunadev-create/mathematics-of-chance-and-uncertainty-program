@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Dos sumas iteradas distintas de la misma doble sucesión</title>
+<desc>Esquina de la cuadrícula infinita con unos en la diagonal y menos unos en la posición inmediatamente a la derecha de la diagonal. A la derecha de cada fila se anota su suma, siempre cero. Debajo de cada columna se anota su suma: uno para la primera y cero para las demás. La suma de las sumas por filas es cero y la de las sumas por columnas es uno.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Sin integrabilidad, el orden cambia el resultado</text>
+<g stroke="#cbd5e1" stroke-width="1">
+<rect x="90" y="80" width="360" height="360" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<line x1="150" y1="80" x2="150" y2="440"/><line x1="210" y1="80" x2="210" y2="440"/><line x1="270" y1="80" x2="270" y2="440"/><line x1="330" y1="80" x2="330" y2="440"/><line x1="390" y1="80" x2="390" y2="440"/>
+<line x1="90" y1="140" x2="450" y2="140"/><line x1="90" y1="200" x2="450" y2="200"/><line x1="90" y1="260" x2="450" y2="260"/><line x1="90" y1="320" x2="450" y2="320"/><line x1="90" y1="380" x2="450" y2="380"/>
+</g>
+<g font-size="20" text-anchor="middle" font-weight="bold">
+<text x="120" y="119" fill="#15803d">1</text><text x="180" y="119" fill="#b91c1c">-1</text>
+<text x="180" y="179" fill="#15803d">1</text><text x="240" y="179" fill="#b91c1c">-1</text>
+<text x="240" y="239" fill="#15803d">1</text><text x="300" y="239" fill="#b91c1c">-1</text>
+<text x="300" y="299" fill="#15803d">1</text><text x="360" y="299" fill="#b91c1c">-1</text>
+<text x="360" y="359" fill="#15803d">1</text><text x="420" y="359" fill="#b91c1c">-1</text>
+<text x="420" y="419" fill="#15803d">1</text>
+</g>
+<g font-size="16" fill="#64748b" text-anchor="middle">
+<text x="120" y="70">k=1</text><text x="180" y="70">k=2</text><text x="240" y="70">k=3</text><text x="300" y="70">k=4</text><text x="360" y="70">k=5</text><text x="420" y="70">k=6</text>
+</g>
+<g font-size="18" fill="#1d4ed8" font-weight="bold" text-anchor="start">
+<text x="470" y="116">suma 0</text><text x="470" y="176">suma 0</text><text x="470" y="236">suma 0</text><text x="470" y="296">suma 0</text><text x="470" y="356">suma 0</text><text x="470" y="416">...</text>
+</g>
+<g font-size="18" fill="#7c3aed" font-weight="bold" text-anchor="middle">
+<text x="120" y="468">suma 1</text><text x="180" y="468">0</text><text x="240" y="468">0</text><text x="300" y="468">0</text><text x="360" y="468">0</text><text x="420" y="468">0</text>
+</g>
+<rect x="590" y="90" width="380" height="150" fill="#ffffff" stroke="#2563eb" stroke-width="3"/>
+<text x="780" y="124" font-size="18" text-anchor="middle" fill="#1d4ed8" font-weight="bold">Filas primero</text>
+<text x="780" y="154" font-size="16" text-anchor="middle" fill="#0f172a">cada fila suma 1 + (-1) = 0</text>
+<text x="780" y="180" font-size="16" text-anchor="middle" fill="#0f172a">total de las sumas por filas</text>
+<text x="780" y="214" font-size="22" text-anchor="middle" fill="#1d4ed8" font-weight="bold">0</text>
+<rect x="590" y="260" width="380" height="150" fill="#ffffff" stroke="#7c3aed" stroke-width="3"/>
+<text x="780" y="294" font-size="18" text-anchor="middle" fill="#6d28d9" font-weight="bold">Columnas primero</text>
+<text x="780" y="324" font-size="16" text-anchor="middle" fill="#0f172a">la columna 1 suma 1, las demás 0</text>
+<text x="780" y="350" font-size="16" text-anchor="middle" fill="#0f172a">total de las sumas por columnas</text>
+<text x="780" y="384" font-size="22" text-anchor="middle" fill="#6d28d9" font-weight="bold">1</text>
+<rect x="90" y="490" width="880" height="55" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+<text x="530" y="515" font-size="18" text-anchor="middle" fill="#b91c1c" font-weight="bold">La suma de los valores absolutos hasta M filas es 2M: diverge, Fubini no se aplica</text>
+<text x="530" y="536" font-size="16" text-anchor="middle" fill="#0f172a">con M = 1000 el laboratorio da 0, 1 y 2000</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Probabilidad total y Bayes con dos máquinas</title>
+<desc>Un rectángulo representa toda la producción. La máquina uno produce el 60 por ciento con 2 por ciento de piezas defectuosas y la máquina dos el 40 por ciento con 5 por ciento defectuosas. El defecto total es 0,032 y, dado un defecto, la máquina uno explica 3/8 y la máquina dos 5/8.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="bold">Dos máquinas, un defecto: de la causa al efecto y vuelta</text>
+<text x="300" y="85" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Toda la producción (ancho = 1)</text>
+<rect x="60" y="100" width="360" height="260" fill="#bae6fd" stroke="#0369a1" stroke-width="3"/>
+<rect x="420" y="100" width="240" height="260" fill="#fde68a" stroke="#b45309" stroke-width="3"/>
+<rect x="60" y="340" width="360" height="20" fill="#ef4444" stroke="#7f1d1d" stroke-width="2"/>
+<rect x="420" y="310" width="240" height="50" fill="#ef4444" stroke="#7f1d1d" stroke-width="2"/>
+<text x="240" y="200" font-size="22" text-anchor="middle" fill="#0f172a">Máquina 1</text>
+<text x="240" y="230" font-size="18" text-anchor="middle" fill="#0f172a">60 % de las piezas</text>
+<text x="540" y="200" font-size="22" text-anchor="middle" fill="#0f172a">Máquina 2</text>
+<text x="540" y="230" font-size="18" text-anchor="middle" fill="#0f172a">40 % de las piezas</text>
+<text x="240" y="324" font-size="16" text-anchor="middle" fill="#0f172a">defectuosas: 2 %</text>
+<text x="540" y="300" font-size="16" text-anchor="middle" fill="#0f172a">defectuosas: 5 %</text>
+<text x="240" y="382" font-size="17" text-anchor="middle" fill="#0f172a">0,6 × 0,02 = 0,012</text>
+<text x="540" y="382" font-size="17" text-anchor="middle" fill="#0f172a">0,4 × 0,05 = 0,020</text>
+<text x="380" y="402" font-size="15" text-anchor="middle" fill="#334155">Franjas rojas: alturas ampliadas para verlas (proporción 2 a 5).</text>
+<rect x="700" y="100" width="270" height="260" rx="12" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="835" y="135" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">Probabilidad total</text>
+<text x="835" y="170" font-size="17" text-anchor="middle" fill="#0f172a">P(defecto) =</text>
+<text x="835" y="198" font-size="17" text-anchor="middle" fill="#0f172a">0,012 + 0,020</text>
+<text x="835" y="230" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">= 0,032 = 4/125</text>
+<text x="835" y="275" font-size="16" text-anchor="middle" fill="#334155">Se suman las áreas rojas:</text>
+<text x="835" y="300" font-size="16" text-anchor="middle" fill="#334155">la parte de cada causa</text>
+<text x="835" y="325" font-size="16" text-anchor="middle" fill="#334155">que acaba en defecto.</text>
+<rect x="60" y="410" width="910" height="130" rx="12" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="515" y="443" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">Regla de Bayes: ¿de quién viene una pieza defectuosa?</text>
+<text x="515" y="478" font-size="18" text-anchor="middle" fill="#0f172a">P(M1 | defecto) = 0,012 / 0,032 = 3/8      P(M2 | defecto) = 0,020 / 0,032 = 5/8</text>
+<text x="515" y="510" font-size="16" text-anchor="middle" fill="#334155">La máquina 2 fabrica menos piezas, pero explica más defectos porque falla más a menudo.</text>
+</svg>

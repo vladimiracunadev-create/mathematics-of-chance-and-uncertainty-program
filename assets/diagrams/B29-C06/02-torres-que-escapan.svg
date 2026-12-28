@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Torres de altura n y ancho 1/n: la masa escapa por el origen</title>
+<desc>Cuatro rectángulos de altura 1, 2, 4 y 8 y de ancho 1, 1/2, 1/4 y 1/8, todos de área uno. Los límites puntuales son cero, con integral cero, mientras que cada integral vale uno: la masa se concentra en el origen y desaparece del límite.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="bold">Cuando no hay cota integrable, la masa escapa</text>
+<rect x="25" y="65" width="620" height="400" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<line x1="80" y1="420" x2="620" y2="420" stroke="#334155" stroke-width="2"/>
+<line x1="80" y1="420" x2="80" y2="100" stroke="#334155" stroke-width="2"/>
+<rect x="80" y="388" width="480" height="32" fill="#38bdf8" fill-opacity="0.35" stroke="#0369a1" stroke-width="2"/>
+<rect x="80" y="356" width="240" height="64" fill="#bbf7d0" fill-opacity="0.55" stroke="#15803d" stroke-width="2"/>
+<rect x="80" y="292" width="120" height="128" fill="#fde68a" fill-opacity="0.65" stroke="#b45309" stroke-width="2"/>
+<rect x="80" y="164" width="60" height="256" fill="#fca5a5" fill-opacity="0.75" stroke="#b91c1c" stroke-width="2"/>
+<text x="570" y="383" font-size="16" fill="#0369a1">n = 1</text>
+<text x="330" y="351" font-size="16" fill="#15803d">n = 2</text>
+<text x="210" y="287" font-size="16" fill="#b45309">n = 4</text>
+<text x="150" y="190" font-size="16" fill="#b91c1c">n = 8</text>
+<text x="335" y="455" font-size="15" text-anchor="middle" fill="#334155">Altura: 32 px por unidad. Ancho de [0, 1]: 480 px.</text>
+<text x="80" y="446" font-size="16" text-anchor="middle" fill="#334155">0</text>
+<text x="560" y="446" font-size="16" text-anchor="middle" fill="#334155">1</text>
+<text x="335" y="95" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">gₙ = n · 1(0, 1/n)  para n = 1, 2, 4, 8</text>
+<rect x="670" y="65" width="305" height="400" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="822" y="97" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">Qué pasa con las áreas</text>
+<text x="822" y="140" font-size="17" text-anchor="middle" fill="#0f172a">∫ gₙ = n · (1/n) = 1</text>
+<text x="822" y="168" font-size="17" text-anchor="middle" fill="#0f172a">para todo n</text>
+<text x="822" y="215" font-size="17" text-anchor="middle" fill="#0f172a">gₙ(x) → 0 para cada x</text>
+<text x="822" y="243" font-size="17" text-anchor="middle" fill="#0f172a">(en cuanto 1/n ≤ x)</text>
+<text x="822" y="290" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">lim ∫ gₙ = 1 ≠ 0 = ∫ lim gₙ</text>
+<text x="822" y="335" font-size="16" text-anchor="middle" fill="#334155">Una cota g ≥ todas las gₙ</text>
+<text x="822" y="359" font-size="16" text-anchor="middle" fill="#334155">tendría ∫g ≥ 1/2 + 1/3 + 1/4 + …</text>
+<text x="822" y="383" font-size="16" text-anchor="middle" fill="#334155">y esa serie diverge.</text>
+<text x="822" y="430" font-size="16" text-anchor="middle" fill="#b91c1c">No hay función dominante integrable.</text>
+<rect x="25" y="482" width="950" height="60" rx="10" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="500" y="508" font-size="17" text-anchor="middle" fill="#0f172a">Lección: la hipótesis de dominación no es adorno. Sin ella, el límite de las integrales</text>
+<text x="500" y="531" font-size="17" text-anchor="middle" fill="#0f172a">puede ser mayor que la integral del límite (desigualdad de Fatou estricta).</text>
+</svg>

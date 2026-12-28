@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>La esperanza condicional minimiza el error cuadrático y descompone la varianza</title>
+<desc>A la izquierda, cuatro barras con el error cuadrático medio al predecir la suma de dos dados con funciones del primer dado: la esperanza condicional da 35/12, X1 más 3 da 19/6, la constante 7 da 35/6 y dos veces X1 da 35/6. A la derecha, la varianza 35/6 se descompone en dos mitades iguales de 35/12.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="bold">El mejor predictor y la varianza que queda</text>
+<rect x="25" y="65" width="560" height="410" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<rect x="600" y="65" width="375" height="410" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="305" y="97" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">Error cuadrático medio de cada predictor</text>
+<text x="787" y="97" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">Var(S) = 35/6</text>
+<line x1="300" y1="130" x2="300" y2="440" stroke="#334155" stroke-width="2"/>
+<text x="285" y="175" font-size="16" text-anchor="end" fill="#0f172a">E[S | X₁] = X₁ + 7/2</text>
+<rect x="300" y="150" width="175" height="40" fill="#38bdf8" stroke="#334155"/>
+<text x="485" y="177" font-size="17" fill="#0f172a">35/12</text>
+<text x="285" y="257" font-size="16" text-anchor="end" fill="#0f172a">X₁ + 3</text>
+<rect x="300" y="232" width="190" height="40" fill="#fde68a" stroke="#334155"/>
+<text x="500" y="259" font-size="17" fill="#0f172a">19/6</text>
+<text x="285" y="339" font-size="16" text-anchor="end" fill="#0f172a">constante 7</text>
+<rect x="300" y="314" width="350" height="40" fill="#fca5a5" stroke="#334155"/>
+<text x="540" y="341" font-size="17" fill="#0f172a">35/6</text>
+<text x="285" y="421" font-size="16" text-anchor="end" fill="#0f172a">2 · X₁</text>
+<rect x="300" y="396" width="350" height="40" fill="#fca5a5" stroke="#334155"/>
+<text x="540" y="423" font-size="17" fill="#0f172a">35/6</text>
+<text x="305" y="462" font-size="15" text-anchor="middle" fill="#334155">Escala: 60 px por unidad de error.</text>
+<rect x="680" y="130" width="215" height="155" fill="#38bdf8" stroke="#334155"/>
+<rect x="680" y="285" width="215" height="155" fill="#fde68a" stroke="#334155"/>
+<text x="787" y="195" font-size="18" text-anchor="middle" fill="#0f172a">Var(E[S|X₁])</text>
+<text x="787" y="223" font-size="18" text-anchor="middle" fill="#0f172a">= 35/12</text>
+<text x="787" y="245" font-size="15" text-anchor="middle" fill="#334155">lo que explica X₁</text>
+<text x="787" y="350" font-size="18" text-anchor="middle" fill="#0f172a">E[Var(S|X₁)]</text>
+<text x="787" y="378" font-size="18" text-anchor="middle" fill="#0f172a">= 35/12</text>
+<text x="787" y="400" font-size="15" text-anchor="middle" fill="#334155">lo que queda sin explicar</text>
+<rect x="25" y="490" width="950" height="52" rx="10" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="500" y="513" font-size="17" text-anchor="middle" fill="#0f172a">De todas las funciones del primer dado, la esperanza condicional es la que menos se equivoca en promedio cuadrático.</text>
+<text x="500" y="533" font-size="17" text-anchor="middle" fill="#0f172a">La varianza total se reparte en la parte explicada y la parte residual.</text>
+</svg>

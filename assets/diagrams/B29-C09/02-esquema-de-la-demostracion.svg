@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Esquema de la demostración del teorema de Birkhoff</title>
+<desc>Cadena de cinco pasos: desigualdad ergódica maximal, conjuntos de oscilación invariantes, medida cero de los conjuntos de oscilación, existencia del límite casi seguro y, si el sistema es ergódico, límite constante igual a la integral.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cómo se llega al teorema, paso a paso</text>
+<defs><marker id="p" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#334155"/></marker></defs>
+<rect x="60" y="80" width="400" height="90" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="260" y="115" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">1. Desigualdad maximal</text>
+<text x="260" y="145" font-size="16" text-anchor="middle" fill="#0f172a">la integral sobre {M &gt; 0} no es negativa</text>
+<rect x="540" y="80" width="400" height="90" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="740" y="115" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">2. Conjuntos de oscilación</text>
+<text x="740" y="145" font-size="16" text-anchor="middle" fill="#0f172a">E(a,b) = {liminf &lt; a &lt; b &lt; limsup}</text>
+<rect x="60" y="230" width="400" height="90" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="260" y="265" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">3. Cada E(a,b) es invariante</text>
+<text x="260" y="295" font-size="16" text-anchor="middle" fill="#0f172a">y la maximal lo fuerza a medir cero</text>
+<rect x="540" y="230" width="400" height="90" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="740" y="265" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">4. El límite existe</text>
+<text x="740" y="295" font-size="16" text-anchor="middle" fill="#0f172a">casi seguro, por unión numerable</text>
+<rect x="250" y="400" width="500" height="110" fill="#ddd6fe" stroke="#334155" stroke-width="2"/>
+<text x="500" y="435" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">5. El límite es invariante</text>
+<text x="500" y="465" font-size="16" text-anchor="middle" fill="#0f172a">si T es ergódica, es constante</text>
+<text x="500" y="492" font-size="16" text-anchor="middle" fill="#0f172a">e igual a la integral de f</text>
+<line x1="460" y1="125" x2="535" y2="125" stroke="#334155" stroke-width="3" marker-end="url(#p)"/>
+<line x1="740" y1="170" x2="300" y2="228" stroke="#334155" stroke-width="3" marker-end="url(#p)"/>
+<line x1="460" y1="275" x2="535" y2="275" stroke="#334155" stroke-width="3" marker-end="url(#p)"/>
+<line x1="740" y1="320" x2="560" y2="398" stroke="#334155" stroke-width="3" marker-end="url(#p)"/>
+</svg>

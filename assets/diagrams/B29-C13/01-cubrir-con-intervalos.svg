@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>La medida exterior como ínfimo de longitudes de coberturas</title>
+<desc>Un conjunto de seis puntos sobre el segmento de cero a uno se cubre de dos maneras: con un solo intervalo largo, de longitud 0,76, o con tres intervalos cortos, de longitud total 0,26. La medida exterior es el ínfimo de las longitudes totales de todas las coberturas posibles, aquí a lo sumo 0,26.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Medir cubriendo: se toma la mejor cobertura</text>
+<line x1="100" y1="280" x2="900" y2="280" stroke="#334155" stroke-width="3"/>
+<text x="100" y="312" font-size="14" text-anchor="middle" fill="#0f172a">0</text>
+<text x="900" y="312" font-size="14" text-anchor="middle" fill="#0f172a">1</text>
+<g fill="#dc2626" stroke="#7f1d1d" stroke-width="2">
+<circle cx="196" cy="280" r="7"/><circle cx="220" cy="280" r="7"/><circle cx="244" cy="280" r="7"/><circle cx="540" cy="280" r="7"/><circle cx="580" cy="280" r="7"/><circle cx="764" cy="280" r="7"/>
+</g>
+<text x="500" y="262" font-size="16" text-anchor="middle" fill="#b91c1c" font-weight="bold">el conjunto A: seis puntos</text>
+<text x="500" y="85" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Cobertura 1: una sola pieza</text>
+<rect x="180" y="110" width="608" height="50" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="484" y="142" font-size="16" text-anchor="middle" fill="#0f172a">longitud 0,76</text>
+<text x="500" y="375" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Cobertura 2: tres piezas</text>
+<rect x="180" y="395" width="80" height="50" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<rect x="516" y="395" width="80" height="50" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<rect x="740" y="395" width="48" height="50" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="220" y="427" font-size="16" text-anchor="middle" fill="#0f172a">0,10</text>
+<text x="556" y="427" font-size="16" text-anchor="middle" fill="#0f172a">0,10</text>
+<text x="764" y="427" font-size="16" text-anchor="middle" fill="#0f172a">0,06</text>
+<text x="500" y="485" font-size="16" text-anchor="middle" fill="#0f172a">suma de longitudes 0,26: mucho mejor que 0,76</text>
+<text x="500" y="525" font-size="16" text-anchor="middle" fill="#0f172a">medida exterior de A = el ínfimo de las sumas sobre todas las coberturas numerables por intervalos</text>
+</svg>

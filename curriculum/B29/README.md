@@ -3,9 +3,9 @@
 
 # 📘 Bloque 29 — Medida y ergodicidad
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 700 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 727 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-700-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-727-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -133,16 +133,16 @@ En el panel izquierdo, el arco rojo es el evento que nos interesa: que el punto 
 | [B29-C15 — Funciones medibles](B29-C15.md) | ✅ desarrollada | B03, B06, B18, B27 |
 | [B29-C16 — Integral de Lebesgue](B29-C16.md) | ✅ desarrollada | B03, B06, B18, B27 |
 | [B29-C17 — Teorema de convergencia monótona](B29-C17.md) | ✅ desarrollada | B03, B06, B18, B27 |
-| [B29-C18 — Lema de Fatou](B29-C18.md) | 📝 ficha (por desarrollar) | B03, B06, B18, B27 |
-| [B29-C19 — Medidas producto y Fubini](B29-C19.md) | 📝 ficha (por desarrollar) | B03, B06, B18, B27 |
-| [B29-C20 — Continuidad absoluta](B29-C20.md) | 📝 ficha (por desarrollar) | B03, B06, B18, B27 |
+| [B29-C18 — Lema de Fatou](B29-C18.md) | ✅ desarrollada | B03, B06, B18, B27 |
+| [B29-C19 — Medidas producto y Fubini](B29-C19.md) | ✅ desarrollada | B03, B06, B18, B27 |
+| [B29-C20 — Continuidad absoluta](B29-C20.md) | ✅ desarrollada | B03, B06, B18, B27 |
 | [B29-C21 — Radon-Nikodym](B29-C21.md) | ✅ desarrollada | B03, B06, B18, B27 |
 | [B29-C22 — Esperanza condicional formal](B29-C22.md) | ✅ desarrollada | B03, B06, B18, B27 |
-| [B29-C23 — Transformaciones que preservan medida](B29-C23.md) | 📝 ficha (por desarrollar) | B03, B06, B18, B27 |
-| [B29-C24 — Teorema ergódico en cadenas](B29-C24.md) | 📝 ficha (por desarrollar) | B03, B06, B18, B27 |
-| [B29-C25 — Ergodicidad frente a estacionariedad](B29-C25.md) | 📝 ficha (por desarrollar) | B03, B06, B18, B27 |
-| [B29-C26 — Ejemplos no ergódicos](B29-C26.md) | 📝 ficha (por desarrollar) | B03, B06, B18, B27 |
-| [B29-C27 — Medidas singulares y eventos nulos](B29-C27.md) | 📝 ficha (por desarrollar) | B03, B06, B18, B27 |
+| [B29-C23 — Transformaciones que preservan medida](B29-C23.md) | ✅ desarrollada | B03, B06, B18, B27 |
+| [B29-C24 — Teorema ergódico en cadenas](B29-C24.md) | ✅ desarrollada | B03, B06, B18, B27 |
+| [B29-C25 — Ergodicidad frente a estacionariedad](B29-C25.md) | ✅ desarrollada | B03, B06, B18, B27 |
+| [B29-C26 — Ejemplos no ergódicos](B29-C26.md) | ✅ desarrollada | B03, B06, B18, B27 |
+| [B29-C27 — Medidas singulares y eventos nulos](B29-C27.md) | ✅ desarrollada | B03, B06, B18, B27 |
 <!-- clases:fin -->
 
 ## Clase por clase

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Continuidad de una medida por abajo, por arriba y su fallo con medida infinita</title>
+<desc>A la izquierda, intervalos crecientes cuya longitud tiende a uno. En el centro, intervalos decrecientes cuya longitud tiende a cero. A la derecha, las colas de los naturales, cada una con medida infinita, cuya intersección es vacía y tiene medida cero.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="bold">Medir un límite de conjuntos</text>
+<rect x="25" y="70" width="310" height="400" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<rect x="345" y="70" width="310" height="400" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<rect x="665" y="70" width="310" height="400" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="180" y="100" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">Por abajo (crecen)</text>
+<text x="500" y="100" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">Por arriba (decrecen)</text>
+<text x="820" y="100" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">Medida infinita: falla</text>
+<rect x="50" y="130" width="150" height="26" fill="#38bdf8" stroke="#334155"/>
+<text x="215" y="150" font-size="16" fill="#0f172a">1/2</text>
+<rect x="50" y="175" width="225" height="26" fill="#38bdf8" stroke="#334155"/>
+<text x="285" y="195" font-size="16" fill="#0f172a">9/10</text>
+<rect x="50" y="220" width="240" height="26" fill="#38bdf8" stroke="#334155"/>
+<text x="345" y="262" font-size="16" fill="#0f172a">99/100</text>
+<text x="180" y="290" font-size="16" text-anchor="middle" fill="#0f172a">A₂ ⊂ A₁₀ ⊂ A₁₀₀ ⊂ …</text>
+<text x="180" y="320" font-size="17" text-anchor="middle" fill="#0f172a">μ(Aₙ) → 1 = μ(∪Aₙ)</text>
+<text x="180" y="370" font-size="16" text-anchor="middle" fill="#334155">Aₙ = [0, 1 − 1/n)</text>
+<text x="180" y="400" font-size="16" text-anchor="middle" fill="#334155">La medida del límite es</text>
+<text x="180" y="422" font-size="16" text-anchor="middle" fill="#334155">el límite de las medidas.</text>
+<rect x="370" y="130" width="125" height="26" fill="#fde68a" stroke="#334155"/>
+<text x="505" y="150" font-size="16" fill="#0f172a">1/2</text>
+<rect x="370" y="175" width="25" height="26" fill="#fde68a" stroke="#334155"/>
+<text x="405" y="195" font-size="16" fill="#0f172a">1/10</text>
+<rect x="370" y="220" width="3" height="26" fill="#fde68a" stroke="#334155"/>
+<text x="383" y="240" font-size="16" fill="#0f172a">1/100</text>
+<text x="500" y="290" font-size="16" text-anchor="middle" fill="#0f172a">B₂ ⊃ B₁₀ ⊃ B₁₀₀ ⊃ …</text>
+<text x="500" y="320" font-size="17" text-anchor="middle" fill="#0f172a">μ(Bₙ) → 0 = μ(∩Bₙ)</text>
+<text x="500" y="370" font-size="16" text-anchor="middle" fill="#334155">Bₙ = [0, 1/n), ∩ = {0}</text>
+<text x="500" y="400" font-size="16" text-anchor="middle" fill="#334155">Vale porque μ(B₁) es finita.</text>
+<text x="500" y="422" font-size="16" text-anchor="middle" fill="#334155">Sin ese dato, puede fallar.</text>
+<rect x="690" y="130" width="250" height="26" fill="#fca5a5" stroke="#334155"/>
+<text x="700" y="150" font-size="16" fill="#0f172a">C₁ = {1, 2, 3, …}  μ = ∞</text>
+<rect x="715" y="175" width="225" height="26" fill="#fca5a5" stroke="#334155"/>
+<text x="725" y="195" font-size="16" fill="#0f172a">C₂ = {2, 3, 4, …}  μ = ∞</text>
+<rect x="740" y="220" width="200" height="26" fill="#fca5a5" stroke="#334155"/>
+<text x="750" y="240" font-size="16" fill="#0f172a">C₃ = {3, 4, …}  μ = ∞</text>
+<text x="820" y="290" font-size="16" text-anchor="middle" fill="#0f172a">C₁ ⊃ C₂ ⊃ C₃ ⊃ …</text>
+<text x="820" y="320" font-size="17" text-anchor="middle" fill="#0f172a">μ(Cₙ) = ∞ para todo n</text>
+<text x="820" y="350" font-size="17" text-anchor="middle" fill="#0f172a">pero ∩Cₙ = ∅ y μ(∅) = 0</text>
+<text x="820" y="400" font-size="16" text-anchor="middle" fill="#334155">Medida de conteo en los</text>
+<text x="820" y="422" font-size="16" text-anchor="middle" fill="#334155">naturales: ∞ ≠ 0.</text>
+<rect x="25" y="490" width="950" height="55" rx="10" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="500" y="523" font-size="18" text-anchor="middle" fill="#0f172a">Hacia arriba hace falta una medida finita; hacia abajo no hace falta nada.</text>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>La esperanza condicional minimiza el error cuadrático y reparte la varianza</title>
+<desc>A la izquierda, tres barras con el error cuadrático medio de tres predictores del dado que solo conocen la paridad: la constante tres y medio con 35 doceavos, el predictor dos y cinco con once tercios y la esperanza condicional con ocho tercios, la menor. A la derecha, la varianza de la suma de dos dados, 35 sextos, dividida en dos mitades iguales de 35 doceavos.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Mejor predictor y descomposición de la varianza</text>
+<text x="260" y="80" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Error cuadrático medio, dado un dado</text>
+<line x1="60" y1="420" x2="470" y2="420" stroke="#334155" stroke-width="2"/>
+<rect x="80" y="187" width="100" height="233" fill="#fbbf24" stroke="#334155" stroke-width="2"/>
+<text x="130" y="177" font-size="16" text-anchor="middle" fill="#0f172a">35/12</text>
+<text x="130" y="446" font-size="16" text-anchor="middle" fill="#0f172a">constante 7/2</text>
+<rect x="210" y="127" width="100" height="293" fill="#f87171" stroke="#334155" stroke-width="2"/>
+<text x="260" y="117" font-size="16" text-anchor="middle" fill="#0f172a">11/3</text>
+<text x="260" y="446" font-size="16" text-anchor="middle" fill="#0f172a">predictor 2 y 5</text>
+<rect x="340" y="207" width="100" height="213" fill="#34d399" stroke="#334155" stroke-width="2"/>
+<text x="390" y="197" font-size="16" text-anchor="middle" fill="#0f172a">8/3</text>
+<text x="390" y="446" font-size="16" text-anchor="middle" fill="#0f172a">esperanza cond.</text>
+<text x="740" y="80" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Varianza de la suma de dos dados</text>
+<rect x="540" y="130" width="400" height="60" fill="#e5e7eb" stroke="#334155" stroke-width="2"/>
+<text x="740" y="167" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Var total = 35/6</text>
+<rect x="540" y="260" width="200" height="60" fill="#bfdbfe" stroke="#334155" stroke-width="2"/>
+<rect x="740" y="260" width="200" height="60" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="640" y="287" font-size="16" text-anchor="middle" fill="#0f172a">lo que explica</text>
+<text x="640" y="309" font-size="16" text-anchor="middle" fill="#0f172a">el primer dado: 35/12</text>
+<text x="840" y="287" font-size="16" text-anchor="middle" fill="#0f172a">lo que queda</text>
+<text x="840" y="309" font-size="16" text-anchor="middle" fill="#0f172a">sin explicar: 35/12</text>
+<path d="M 640 190 L 640 258" stroke="#334155" stroke-width="3" fill="none"/>
+<path d="M 840 190 L 840 258" stroke="#334155" stroke-width="3" fill="none"/>
+<text x="640" y="350" font-size="16" text-anchor="middle" fill="#0f172a">Var(E[S | Y])</text>
+<text x="840" y="350" font-size="16" text-anchor="middle" fill="#0f172a">E[Var(S | Y)]</text>
+<rect x="60" y="480" width="880" height="55" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="503" font-size="16" text-anchor="middle" fill="#0f172a">Entre todos los predictores que solo usan la información, la esperanza condicional deja el menor error.</text>
+<text x="500" y="525" font-size="16" text-anchor="middle" fill="#0f172a">El error que queda es exactamente la varianza que la información no explica.</text>
+</svg>

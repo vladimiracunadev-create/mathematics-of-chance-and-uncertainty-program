@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Mapa de procesos: estacionarios, ergódicos y ninguno de los dos</title>
+<desc>Una elipse grande representa los procesos estacionarios y dentro de ella una elipse menor los ergódicos. En la elipse menor están las monedas independientes y la fase aleatoria. En la parte de la grande que no es ergódica están la mezcla de monedas y la constante aleatoria. Fuera de ambas elipses hay una cadena arrancada fuera del equilibrio, cuyo promedio converge, y un proceso con bloques alternos, cuyo promedio no converge.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Estacionario y ergódico no son lo mismo</text>
+<ellipse cx="370" cy="290" rx="330" ry="215" fill="#fef3c7" stroke="#334155" stroke-width="3"/>
+<ellipse cx="230" cy="300" rx="170" ry="130" fill="#bbf7d0" stroke="#334155" stroke-width="3"/>
+<text x="370" y="100" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Procesos estacionarios</text>
+<text x="230" y="205" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Ergódicos</text>
+<text x="230" y="250" font-size="16" text-anchor="middle" fill="#0f172a">A: monedas independientes</text>
+<text x="230" y="276" font-size="16" text-anchor="middle" fill="#0f172a">promedio temporal = 1/2</text>
+<text x="230" y="330" font-size="16" text-anchor="middle" fill="#0f172a">D: patrón 0101 con fase</text>
+<text x="230" y="356" font-size="16" text-anchor="middle" fill="#0f172a">aleatoria, promedio = 1/2</text>
+<text x="545" y="240" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">B: moneda de 0,3 o 0,7</text>
+<text x="545" y="266" font-size="16" text-anchor="middle" fill="#0f172a">elegida una sola vez</text>
+<text x="545" y="292" font-size="16" text-anchor="middle" fill="#0f172a">promedio: 0,3 o 0,7</text>
+<text x="545" y="350" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">C: Z constante en el tiempo</text>
+<text x="545" y="376" font-size="16" text-anchor="middle" fill="#0f172a">promedio: 0 o 1</text>
+<rect x="710" y="150" width="270" height="150" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="845" y="178" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">E: cadena que arranca fuera</text>
+<text x="845" y="200" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">del equilibrio</text>
+<text x="845" y="230" font-size="16" text-anchor="middle" fill="#0f172a">no es estacionaria, pero</text>
+<text x="845" y="252" font-size="16" text-anchor="middle" fill="#0f172a">el promedio converge a 2/3</text>
+<rect x="710" y="330" width="270" height="130" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="845" y="358" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">F: bloques alternos</text>
+<text x="845" y="388" font-size="16" text-anchor="middle" fill="#0f172a">no es estacionario y el</text>
+<text x="845" y="410" font-size="16" text-anchor="middle" fill="#0f172a">promedio oscila entre</text>
+<text x="845" y="432" font-size="16" text-anchor="middle" fill="#0f172a">0,4 y 0,6</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#0f172a">Ergódico se define dentro de los estacionarios.</text>
+<text x="500" y="545" font-size="16" text-anchor="middle" fill="#0f172a">Fuera de ellos solo se puede preguntar si el promedio converge o no.</text>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Dos maneras de repartir el área bajo una curva</title>
+<desc>Izquierda: la integral de Riemann corta el dominio en columnas verticales. Derecha: la de Lebesgue corta el recorrido en franjas horizontales y mide con la medida de cada conjunto donde la función toma esos valores.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="bold">Cortar el dominio o cortar el recorrido</text>
+<rect x="25" y="65" width="470" height="400" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<rect x="505" y="65" width="470" height="400" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="260" y="97" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Riemann: columnas</text>
+<text x="740" y="97" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Lebesgue: franjas</text>
+<line x1="70" y1="400" x2="450" y2="400" stroke="#334155" stroke-width="2"/>
+<line x1="70" y1="400" x2="70" y2="130" stroke="#334155" stroke-width="2"/>
+<rect x="70" y="354" width="76" height="46" fill="#38bdf8" stroke="#334155"/>
+<rect x="146" y="308" width="76" height="92" fill="#38bdf8" stroke="#334155"/>
+<rect x="222" y="262" width="76" height="138" fill="#38bdf8" stroke="#334155"/>
+<rect x="298" y="216" width="76" height="184" fill="#38bdf8" stroke="#334155"/>
+<rect x="374" y="170" width="76" height="230" fill="#38bdf8" stroke="#334155"/>
+<line x1="70" y1="400" x2="450" y2="170" stroke="#b91c1c" stroke-width="3"/>
+<text x="260" y="432" font-size="16" text-anchor="middle" fill="#334155">cada columna: ancho × altura (aquí, por exceso)</text>
+<text x="260" y="455" font-size="16" text-anchor="middle" fill="#334155">se corta el eje x</text>
+<line x1="550" y1="400" x2="930" y2="400" stroke="#334155" stroke-width="2"/>
+<line x1="550" y1="400" x2="550" y2="130" stroke="#334155" stroke-width="2"/>
+<rect x="550" y="350" width="380" height="50" fill="#fde68a" stroke="#334155"/>
+<rect x="632.6" y="300" width="297.4" height="50" fill="#fde68a" stroke="#334155"/>
+<rect x="715.2" y="250" width="214.8" height="50" fill="#fde68a" stroke="#334155"/>
+<rect x="797.8" y="200" width="132.2" height="50" fill="#fde68a" stroke="#334155"/>
+<rect x="880.4" y="150" width="49.6" height="50" fill="#fde68a" stroke="#334155"/>
+<line x1="550" y1="400" x2="930" y2="170" stroke="#b91c1c" stroke-width="3"/>
+<text x="740" y="432" font-size="16" text-anchor="middle" fill="#334155">cada franja: altura × medida de {f ≥ nivel}</text>
+<text x="740" y="455" font-size="16" text-anchor="middle" fill="#334155">se corta el eje y</text>
+<rect x="25" y="480" width="950" height="62" rx="10" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="500" y="507" font-size="18" text-anchor="middle" fill="#0f172a">Para funciones suaves el resultado coincide. Cortar el recorrido funciona</text>
+<text x="500" y="531" font-size="18" text-anchor="middle" fill="#0f172a">también cuando la función salta sin orden, y para cualquier medida.</text>
+</svg>

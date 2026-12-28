@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Espacio de probabilidad: conjunto, eventos y medida</title>
+<desc>Tres cajas encadenadas: el espacio muestral omega, la sigma-álgebra de eventos F y la medida de probabilidad P que lleva cada evento a un número entre cero y uno. Debajo, los tres axiomas y tres consecuencias.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="bold">Espacio de probabilidad (Ω, F, P)</text>
+<rect x="30" y="70" width="270" height="150" rx="12" fill="#bae6fd" stroke="#0369a1" stroke-width="3"/>
+<text x="165" y="110" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Ω</text>
+<text x="165" y="143" font-size="17" text-anchor="middle" fill="#0f172a">resultados posibles</text>
+<text x="165" y="170" font-size="16" text-anchor="middle" fill="#334155">dos dados: 36 pares</text>
+<text x="165" y="195" font-size="16" text-anchor="middle" fill="#334155">(1,1), (1,2), … (6,6)</text>
+<rect x="365" y="70" width="270" height="150" rx="12" fill="#fde68a" stroke="#b45309" stroke-width="3"/>
+<text x="500" y="110" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">F</text>
+<text x="500" y="143" font-size="17" text-anchor="middle" fill="#0f172a">eventos permitidos</text>
+<text x="500" y="170" font-size="16" text-anchor="middle" fill="#334155">sigma-álgebra de Ω</text>
+<text x="500" y="195" font-size="16" text-anchor="middle" fill="#334155">(aquí: las 2³⁶ partes)</text>
+<rect x="700" y="70" width="270" height="150" rx="12" fill="#bbf7d0" stroke="#15803d" stroke-width="3"/>
+<text x="835" y="110" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">P</text>
+<text x="835" y="143" font-size="17" text-anchor="middle" fill="#0f172a">medida con P(Ω) = 1</text>
+<text x="835" y="170" font-size="16" text-anchor="middle" fill="#334155">cada evento recibe</text>
+<text x="835" y="195" font-size="16" text-anchor="middle" fill="#334155">un número en [0, 1]</text>
+<line x1="300" y1="145" x2="365" y2="145" stroke="#334155" stroke-width="3"/>
+<polygon points="365,145 352,138 352,152" fill="#334155"/>
+<line x1="635" y1="145" x2="700" y2="145" stroke="#334155" stroke-width="3"/>
+<polygon points="700,145 687,138 687,152" fill="#334155"/>
+<rect x="30" y="245" width="455" height="285" rx="12" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="257" y="278" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Tres axiomas</text>
+<text x="50" y="318" font-size="17" fill="#0f172a">1. P(A) ≥ 0 para todo evento A.</text>
+<text x="50" y="358" font-size="17" fill="#0f172a">2. P(Ω) = 1.</text>
+<text x="50" y="398" font-size="17" fill="#0f172a">3. Si A₁, A₂, … son disjuntos,</text>
+<text x="76" y="425" font-size="17" fill="#0f172a">P(A₁ ∪ A₂ ∪ …) = P(A₁) + P(A₂) + …</text>
+<text x="50" y="475" font-size="16" fill="#334155">Nada más: lo demás se deduce.</text>
+<text x="50" y="505" font-size="16" fill="#334155">No dicen cuánto vale cada P.</text>
+<rect x="515" y="245" width="455" height="285" rx="12" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="742" y="278" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Consecuencias</text>
+<text x="535" y="318" font-size="17" fill="#0f172a">P(Aᶜ) = 1 − P(A)</text>
+<text x="535" y="358" font-size="17" fill="#0f172a">P(A ∪ B) = P(A) + P(B) − P(A ∩ B)</text>
+<text x="535" y="398" font-size="17" fill="#0f172a">P(∪Aₙ) ≤ ΣP(Aₙ)  (cota de unión)</text>
+<text x="535" y="438" font-size="17" fill="#0f172a">0 ≤ P(A) ≤ 1 y P(∅) = 0</text>
+<text x="535" y="485" font-size="16" fill="#334155">Ejemplo: P(primer dado par) = 1/2,</text>
+<text x="535" y="510" font-size="16" fill="#334155">P(suma 7) = 1/6, P(ambos) = 1/12.</text>
+</svg>

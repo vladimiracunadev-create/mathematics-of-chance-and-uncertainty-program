@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Camino con barreras absorbentes: la trayectoria termina en un extremo</title>
+<desc>Once estados numerados de cero a diez en una fila. Los estados cero y diez están marcados como absorbentes. El camino parte del estado tres, avanza o retrocede con probabilidad un medio y acaba en el diez con probabilidad 0,3 o en el cero con probabilidad 0,7. El tiempo medio hasta la absorción es 21 pasos.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Estados absorbentes: cada trayectoria acaba en un extremo</text>
+<circle cx="90" cy="230" r="30" fill="#fecaca" stroke="#334155" stroke-width="3"/>
+<text x="90" y="237" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">0</text>
+<line x1="120" y1="230" x2="142" y2="230" stroke="#334155" stroke-width="2"/>
+<circle cx="172" cy="230" r="30" fill="#e5e7eb" stroke="#334155" stroke-width="3"/>
+<text x="172" y="237" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">1</text>
+<line x1="202" y1="230" x2="224" y2="230" stroke="#334155" stroke-width="2"/>
+<circle cx="254" cy="230" r="30" fill="#e5e7eb" stroke="#334155" stroke-width="3"/>
+<text x="254" y="237" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">2</text>
+<line x1="284" y1="230" x2="306" y2="230" stroke="#334155" stroke-width="2"/>
+<circle cx="336" cy="230" r="30" fill="#fde68a" stroke="#334155" stroke-width="3"/>
+<text x="336" y="237" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">3</text>
+<line x1="366" y1="230" x2="388" y2="230" stroke="#334155" stroke-width="2"/>
+<circle cx="418" cy="230" r="30" fill="#e5e7eb" stroke="#334155" stroke-width="3"/>
+<text x="418" y="237" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">4</text>
+<line x1="448" y1="230" x2="470" y2="230" stroke="#334155" stroke-width="2"/>
+<circle cx="500" cy="230" r="30" fill="#e5e7eb" stroke="#334155" stroke-width="3"/>
+<text x="500" y="237" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">5</text>
+<line x1="530" y1="230" x2="552" y2="230" stroke="#334155" stroke-width="2"/>
+<circle cx="582" cy="230" r="30" fill="#e5e7eb" stroke="#334155" stroke-width="3"/>
+<text x="582" y="237" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">6</text>
+<line x1="612" y1="230" x2="634" y2="230" stroke="#334155" stroke-width="2"/>
+<circle cx="664" cy="230" r="30" fill="#e5e7eb" stroke="#334155" stroke-width="3"/>
+<text x="664" y="237" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">7</text>
+<line x1="694" y1="230" x2="716" y2="230" stroke="#334155" stroke-width="2"/>
+<circle cx="746" cy="230" r="30" fill="#e5e7eb" stroke="#334155" stroke-width="3"/>
+<text x="746" y="237" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">8</text>
+<line x1="776" y1="230" x2="798" y2="230" stroke="#334155" stroke-width="2"/>
+<circle cx="828" cy="230" r="30" fill="#e5e7eb" stroke="#334155" stroke-width="3"/>
+<text x="828" y="237" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">9</text>
+<line x1="858" y1="230" x2="880" y2="230" stroke="#334155" stroke-width="2"/>
+<circle cx="910" cy="230" r="30" fill="#bfdbfe" stroke="#334155" stroke-width="3"/>
+<text x="910" y="237" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">10</text>
+<text x="90" y="290" font-size="16" text-anchor="middle" fill="#0f172a">absorbente</text>
+<text x="910" y="290" font-size="16" text-anchor="middle" fill="#0f172a">absorbente</text>
+<text x="336" y="290" font-size="16" text-anchor="middle" fill="#0f172a">inicio</text>
+<text x="500" y="150" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">En cada paso, sube o baja 1 con probabilidad 1/2</text>
+<rect x="60" y="330" width="420" height="150" fill="#fee2e2" stroke="#334155" stroke-width="2"/>
+<text x="270" y="362" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Trayectorias que acaban en 0</text>
+<text x="270" y="394" font-size="16" text-anchor="middle" fill="#0f172a">Probabilidad exacta: 7/10 = 0,70</text>
+<text x="270" y="422" font-size="16" text-anchor="middle" fill="#0f172a">Simulado: 0,7049</text>
+<text x="270" y="456" font-size="16" text-anchor="middle" fill="#0f172a">Promedio temporal del estado 10: 0</text>
+<rect x="520" y="330" width="420" height="150" fill="#dbeafe" stroke="#334155" stroke-width="2"/>
+<text x="730" y="362" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Trayectorias que acaban en 10</text>
+<text x="730" y="394" font-size="16" text-anchor="middle" fill="#0f172a">Probabilidad exacta: 3/10 = 0,30</text>
+<text x="730" y="422" font-size="16" text-anchor="middle" fill="#0f172a">Simulado: 0,2951</text>
+<text x="730" y="456" font-size="16" text-anchor="middle" fill="#0f172a">Promedio temporal del estado 10: 1</text>
+<text x="500" y="515" font-size="16" text-anchor="middle" fill="#0f172a">Tiempo medio hasta la absorción: 21 pasos (simulado 21,02).</text>
+</svg>

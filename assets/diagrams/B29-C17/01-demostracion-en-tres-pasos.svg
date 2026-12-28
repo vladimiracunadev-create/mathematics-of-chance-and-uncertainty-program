@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Demostración del teorema de convergencia monótona en tres pasos</title>
+<desc>A la izquierda, tres cajas con los pasos de la demostración: el límite es medible, la desigualdad fácil que da la cota superior para el límite de las integrales, y la desigualdad difícil con los conjuntos E_n y la constante c menor que uno. A la derecha, tres óvalos anidados E_1, E_2 y E_3 dentro del espacio completo, que crecen hasta cubrirlo.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Tres pasos para pasar el límite dentro de la integral</text>
+<rect x="30" y="70" width="520" height="110" rx="12" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="50" y="102" font-size="18" fill="#0f172a" font-weight="bold">Paso 1. El límite f es medible</text>
+<text x="50" y="132" font-size="16" fill="#0f172a">f es el supremo numerable de las funciones f_n,</text>
+<text x="50" y="158" font-size="16" fill="#0f172a">y los supremos numerables conservan la medibilidad.</text>
+<rect x="30" y="200" width="520" height="130" rx="12" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="50" y="232" font-size="18" fill="#0f172a" font-weight="bold">Paso 2. Desigualdad fácil: el techo</text>
+<text x="50" y="262" font-size="16" fill="#0f172a">f_n menor o igual que f, luego la integral de f_n</text>
+<text x="50" y="288" font-size="16" fill="#0f172a">es menor o igual que la de f. Las integrales crecen</text>
+<text x="50" y="314" font-size="16" fill="#0f172a">hasta un límite L, y L es menor o igual que la integral de f.</text>
+<rect x="30" y="350" width="520" height="190" rx="12" fill="#ffffff" stroke="#16a34a" stroke-width="3"/>
+<text x="50" y="382" font-size="18" fill="#15803d" font-weight="bold">Paso 3. Desigualdad difícil: el piso</text>
+<text x="50" y="412" font-size="16" fill="#0f172a">Se fija una simple s menor o igual que f y c menor que 1.</text>
+<text x="50" y="438" font-size="16" fill="#0f172a">E_n = {f_n mayor o igual que c por s} crece hasta todo.</text>
+<text x="50" y="464" font-size="16" fill="#0f172a">Integral de f_n al menos c por la suma de a_k por</text>
+<text x="50" y="490" font-size="16" fill="#0f172a">medida de (A_k con E_n), que tiende a c por la integral de s.</text>
+<text x="50" y="520" font-size="16" fill="#0f172a">Luego c tiende a 1 y se toma el supremo sobre s.</text>
+<rect x="600" y="90" width="360" height="400" rx="16" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+<ellipse cx="780" cy="370" rx="55" ry="35" fill="#bae6fd" stroke="#2563eb" stroke-width="3"/>
+<ellipse cx="780" cy="340" rx="130" ry="95" fill="none" stroke="#7c3aed" stroke-width="3"/>
+<ellipse cx="780" cy="300" rx="165" ry="150" fill="none" stroke="#dc2626" stroke-width="3"/>
+<text x="780" y="377" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">E_1</text>
+<text x="780" y="285" font-size="18" text-anchor="middle" fill="#6d28d9" font-weight="bold">E_2</text>
+<text x="780" y="190" font-size="18" text-anchor="middle" fill="#b91c1c" font-weight="bold">E_3</text>
+<text x="780" y="120" font-size="16" text-anchor="middle" fill="#0f172a">espacio completo</text>
+<text x="780" y="515" font-size="16" text-anchor="middle" fill="#0f172a">E_1 dentro de E_2 dentro de E_3 ... y la unión es todo</text>
+<text x="780" y="539" font-size="16" text-anchor="middle" fill="#b91c1c" font-weight="bold">sin c menor que 1 la unión puede fallar</text>
+</svg>

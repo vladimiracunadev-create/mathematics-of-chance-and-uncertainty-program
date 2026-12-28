@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Del intervalo abierto al conjunto de Borel</title>
+<desc>Esquema de construcción. De los intervalos abiertos salen los abiertos por uniones numerables y los cerrados por complemento. De los abiertos, por intersecciones numerables, salen los conjuntos de tipo G delta, como los irracionales. De los cerrados, por uniones numerables, los de tipo F sigma, como los racionales. Todo junto, iterado, es la sigma-álgebra de Borel.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cómo se llega a los conjuntos de Borel</text>
+<defs><marker id="b" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#334155"/></marker></defs>
+<g stroke="#334155" stroke-width="3" fill="none">
+<line x1="260" y1="270" x2="330" y2="150" marker-end="url(#b)"/>
+<line x1="260" y1="290" x2="330" y2="410" marker-end="url(#b)"/>
+<line x1="590" y1="140" x2="660" y2="140" marker-end="url(#b)"/>
+<line x1="590" y1="420" x2="660" y2="420" marker-end="url(#b)"/>
+<line x1="810" y1="180" x2="810" y2="238" marker-end="url(#b)"/>
+<line x1="810" y1="380" x2="810" y2="322" marker-end="url(#b)"/>
+<line x1="460" y1="182" x2="460" y2="378" stroke-dasharray="8 6" marker-end="url(#b)"/>
+</g>
+<g stroke="#334155" stroke-width="2">
+<rect x="40" y="240" width="220" height="80" fill="#fde68a"/>
+<rect x="330" y="100" width="260" height="80" fill="#bae6fd"/>
+<rect x="330" y="380" width="260" height="80" fill="#bbf7d0"/>
+<rect x="660" y="100" width="300" height="80" fill="#ddd6fe"/>
+<rect x="660" y="380" width="300" height="80" fill="#fecaca"/>
+<rect x="660" y="240" width="300" height="80" fill="#ffffff"/>
+</g>
+<g font-size="16" text-anchor="middle" fill="#0f172a">
+<text x="150" y="272" font-weight="bold">Intervalos abiertos</text><text x="150" y="296">(a, b)</text>
+<text x="460" y="132" font-weight="bold">Conjuntos abiertos</text><text x="460" y="156">uniones numerables</text>
+<text x="460" y="412" font-weight="bold">Conjuntos cerrados</text><text x="460" y="436">complementos de abiertos</text>
+<text x="810" y="132" font-weight="bold">Tipo G delta</text><text x="810" y="156">intersecciones numerables</text>
+<text x="810" y="412" font-weight="bold">Tipo F sigma</text><text x="810" y="436">uniones numerables de cerrados</text>
+<text x="810" y="272" font-weight="bold">Sigma-álgebra de Borel</text><text x="810" y="296">todo lo que se obtiene al iterar</text>
+</g>
+<text x="480" y="285" font-size="16" fill="#0f172a">complemento</text>
+<text x="810" y="205" font-size="14" text-anchor="middle" fill="#0f172a">ejemplo: los irracionales</text>
+<text x="810" y="358" font-size="14" text-anchor="middle" fill="#0f172a">ejemplo: los racionales</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#0f172a">el conjunto de Cantor es cerrado, luego de Borel; los racionales son numerables, luego de Borel</text>
+</svg>

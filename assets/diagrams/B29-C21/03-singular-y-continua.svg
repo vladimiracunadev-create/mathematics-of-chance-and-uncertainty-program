@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cuándo existe la derivada de Radon-Nikodym</title>
+<desc>Diagrama con tres cajas. A la izquierda, la medida nu absolutamente continua respecto de mu, que tiene derivada. A la derecha, una medida con masa en un conjunto que mu considera nulo, que no la tiene. Abajo, la descomposición de Lebesgue en parte continua y parte singular.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La condición que hace falta: mu(A)=0 obliga a nu(A)=0</text>
+<rect x="40" y="70" width="430" height="230" fill="#dcfce7" stroke="#334155" stroke-width="2"/>
+<text x="255" y="105" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">nu absolutamente continua</text>
+<text x="255" y="140" font-size="16" text-anchor="middle" fill="#0f172a">Todo evento nulo para mu</text>
+<text x="255" y="165" font-size="16" text-anchor="middle" fill="#0f172a">es también nulo para nu.</text>
+<text x="255" y="205" font-size="16" text-anchor="middle" fill="#0f172a">Existe g con nu(A) = integral de g</text>
+<text x="255" y="230" font-size="16" text-anchor="middle" fill="#0f172a">sobre A respecto de mu.</text>
+<text x="255" y="272" font-size="16" text-anchor="middle" fill="#0f172a">Ejemplo: Exp(2) frente a Exp(1).</text>
+<rect x="530" y="70" width="430" height="230" fill="#fee2e2" stroke="#334155" stroke-width="2"/>
+<text x="745" y="105" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">nu con masa en un evento nulo</text>
+<text x="745" y="140" font-size="16" text-anchor="middle" fill="#0f172a">mu da 0 a un conjunto N,</text>
+<text x="745" y="165" font-size="16" text-anchor="middle" fill="#0f172a">pero nu da 1/2 a ese conjunto.</text>
+<text x="745" y="205" font-size="16" text-anchor="middle" fill="#0f172a">Ninguna g puede lograrlo, porque</text>
+<text x="745" y="230" font-size="16" text-anchor="middle" fill="#0f172a">integrar sobre N da siempre cero.</text>
+<text x="745" y="272" font-size="16" text-anchor="middle" fill="#0f172a">Ejemplo: delta en 3 frente a longitud.</text>
+<path d="M 255 300 L 255 345" stroke="#334155" stroke-width="3"/>
+<path d="M 745 300 L 745 345" stroke="#334155" stroke-width="3"/>
+<rect x="40" y="345" width="920" height="190" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="380" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Descomposición de Lebesgue: nu = parte continua + parte singular</text>
+<rect x="80" y="405" width="500" height="50" fill="#86efac" stroke="#334155" stroke-width="2"/>
+<rect x="580" y="405" width="300" height="50" fill="#fca5a5" stroke="#334155" stroke-width="2"/>
+<text x="330" y="437" font-size="16" text-anchor="middle" fill="#0f172a">parte continua: tiene densidad respecto de mu</text>
+<text x="730" y="437" font-size="16" text-anchor="middle" fill="#0f172a">parte singular: vive en un nulo</text>
+<text x="500" y="490" font-size="16" text-anchor="middle" fill="#0f172a">En el ejemplo de tres resultados, 1/4 y 1/4 son continuos y el 1/2 del tercer resultado es singular.</text>
+<text x="500" y="515" font-size="16" text-anchor="middle" fill="#0f172a">El teorema de Radon-Nikodym dice que la parte continua siempre tiene derivada.</text>
+</svg>

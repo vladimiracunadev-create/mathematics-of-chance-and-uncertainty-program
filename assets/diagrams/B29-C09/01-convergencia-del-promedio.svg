@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Promedios de Birkhoff en el giro irracional</title>
+<desc>Gráfico de dos curvas en función del número de pasos, de 10 a 100.000. La curva de la indicadora del arco de cero a un cuarto converge a 0,25 y la de la función identidad converge a 0,5, que son sus integrales.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">El promedio temporal se acerca a la integral</text>
+<line x1="100" y1="480" x2="940" y2="480" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="480" x2="100" y2="100" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="154" x2="940" y2="154" stroke="#94a3b8" stroke-width="1" stroke-dasharray="6 6"/>
+<line x1="100" y1="426" x2="940" y2="426" stroke="#94a3b8" stroke-width="1" stroke-dasharray="6 6"/>
+<text x="90" y="159" font-size="14" text-anchor="end" fill="#0f172a">0,5</text>
+<text x="90" y="431" font-size="14" text-anchor="end" fill="#0f172a">0,25</text>
+<text x="90" y="485" font-size="14" text-anchor="end" fill="#0f172a">0,2</text>
+<polyline points="150,371 330,437 510,426 690,426 870,426" fill="none" stroke="#dc2626" stroke-width="3"/>
+<polyline points="150,193 330,150 510,155 690,154 870,154" fill="none" stroke="#2563eb" stroke-width="3"/>
+<g fill="#ffffff" stroke="#334155" stroke-width="2">
+<circle cx="150" cy="371" r="7"/><circle cx="330" cy="437" r="7"/><circle cx="510" cy="426" r="7"/><circle cx="690" cy="426" r="7"/><circle cx="870" cy="426" r="7"/>
+<circle cx="150" cy="193" r="7"/><circle cx="330" cy="150" r="7"/><circle cx="510" cy="155" r="7"/><circle cx="690" cy="154" r="7"/><circle cx="870" cy="154" r="7"/>
+</g>
+<g font-size="16" text-anchor="middle" fill="#0f172a">
+<text x="150" y="510">n = 10</text><text x="330" y="510">n = 100</text><text x="510" y="510">n = 1.000</text><text x="690" y="510">n = 10.000</text><text x="870" y="510">n = 100.000</text>
+</g>
+<text x="520" y="120" font-size="16" text-anchor="middle" fill="#1d4ed8" font-weight="bold">f(x) = x: tiende a 0,5</text>
+<text x="520" y="395" font-size="16" text-anchor="middle" fill="#b91c1c" font-weight="bold">indicadora del arco [0, 1/4): tiende a 0,25</text>
+<text x="520" y="545" font-size="14" text-anchor="middle" fill="#0f172a">giro de ángulo raíz de 2 menos 1, punto de partida 0,3</text>
+</svg>

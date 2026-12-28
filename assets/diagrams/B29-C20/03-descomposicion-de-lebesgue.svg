@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Descomposición de Lebesgue de una medida sobre cuatro puntos</title>
+<desc>Tres filas de barras sobre los puntos cero a tres. La primera muestra la medida mu con masa un tercio en los puntos cero, uno y dos y masa cero en el tres. La segunda muestra nu con masa un cuarto en los cuatro puntos. La tercera separa nu en su parte absolutamente continua, azul, con un cuarto en los puntos cero, uno y dos, y su parte singular, roja, con un cuarto en el punto tres, que es nulo para mu.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Separar lo que mu ve de lo que mu no ve</text>
+<g stroke="#334155" stroke-width="2"><line x1="120" y1="190" x2="560" y2="190"/><line x1="120" y1="360" x2="560" y2="360"/><line x1="120" y1="530" x2="560" y2="530"/></g>
+<g font-size="16" fill="#0f172a" text-anchor="middle">
+<text x="170" y="212">0</text><text x="280" y="212">1</text><text x="390" y="212">2</text><text x="500" y="212">3</text>
+<text x="170" y="382">0</text><text x="280" y="382">1</text><text x="390" y="382">2</text><text x="500" y="382">3</text>
+<text x="170" y="552">0</text><text x="280" y="552">1</text><text x="390" y="552">2</text><text x="500" y="552">3</text>
+</g>
+<g fill="#64748b"><rect x="150" y="90" width="40" height="100"/><rect x="260" y="90" width="40" height="100"/><rect x="370" y="90" width="40" height="100"/></g>
+<text x="500" y="170" font-size="16" text-anchor="middle" fill="#64748b" font-weight="bold">masa 0</text>
+<text x="640" y="125" font-size="18" fill="#0f172a" font-weight="bold">mu: 1/3, 1/3, 1/3, 0</text>
+<text x="640" y="150" font-size="16" fill="#0f172a">el punto 3 es mu-nulo</text>
+<g fill="#16a34a"><rect x="150" y="280" width="40" height="80"/><rect x="260" y="280" width="40" height="80"/><rect x="370" y="280" width="40" height="80"/><rect x="480" y="280" width="40" height="80"/></g>
+<text x="640" y="300" font-size="18" fill="#0f172a" font-weight="bold">nu: 1/4, 1/4, 1/4, 1/4</text>
+<text x="640" y="326" font-size="16" fill="#0f172a">nu del punto 3 es 1/4, no es nula</text>
+<text x="640" y="352" font-size="16" fill="#b91c1c" font-weight="bold">por eso nu no es absolutamente continua</text>
+<g fill="#2563eb"><rect x="150" y="450" width="40" height="80"/><rect x="260" y="450" width="40" height="80"/><rect x="370" y="450" width="40" height="80"/></g>
+<rect x="480" y="450" width="40" height="80" fill="#dc2626"/>
+<text x="640" y="470" font-size="18" fill="#1d4ed8" font-weight="bold">parte continua: 1/4, 1/4, 1/4, 0</text>
+<text x="640" y="496" font-size="18" fill="#b91c1c" font-weight="bold">parte singular: 0, 0, 0, 1/4</text>
+<text x="640" y="524" font-size="16" fill="#0f172a">suma = nu; la singular vive en un nulo</text>
+</svg>

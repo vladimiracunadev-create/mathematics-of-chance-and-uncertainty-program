@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Envolventes inferiores de las colas de una sucesión de funciones</title>
+<desc>Cuatro funciones f1 a f4 que oscilan sobre el intervalo de cero a uno y tres envolventes inferiores g1, g2 y g3, donde g_k es el mínimo punto a punto de las funciones desde la k en adelante. Las envolventes quedan cada vez más arriba y cada g_k está por debajo de f_k. A la derecha, el recordatorio de los tres pasos de la demostración de Fatou.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="330" y="40" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">La envolvente de la cola sube con k</text>
+<line x1="70" y1="470" x2="600" y2="470" stroke="#334155" stroke-width="2"/>
+<line x1="70" y1="470" x2="70" y2="90" stroke="#334155" stroke-width="2"/>
+<text x="330" y="505" font-size="16" text-anchor="middle" fill="#0f172a">punto x del espacio (cuatro funciones de la sucesión)</text>
+<polyline fill="none" stroke="#2563eb" stroke-width="2" opacity="0.8" points="70,151 96,147 122,154 148,171 174,198 200,230 226,265 252,300 278,331 304,356 330,370 356,374 382,367 408,350 434,323 460,291 486,256 512,221 538,190 564,165 590,151"/>
+<polyline fill="none" stroke="#16a34a" stroke-width="2" opacity="0.8" points="70,213 96,240 122,268 148,296 174,320 200,339 226,349 252,351 278,344 304,329 330,308 356,281 382,253 408,225 434,201 460,182 486,172 512,170 538,177 564,192 590,213"/>
+<polyline fill="none" stroke="#d97706" stroke-width="2" opacity="0.8" points="70,339 96,361 122,373 148,374 174,363 200,343 226,315 252,281 278,246 304,212 330,182 356,160 382,148 408,147 434,158 460,178 486,206 512,240 538,275 564,309 590,339"/>
+<polyline fill="none" stroke="#7c3aed" stroke-width="2" opacity="0.8" points="70,341 96,324 122,301 148,273 174,245 200,218 226,195 252,179 278,170 304,171 330,180 356,197 382,220 408,248 434,276 460,303 486,326 512,342 538,351 564,350 590,341"/>
+<polyline fill="none" stroke="#0f172a" stroke-width="6" points="70,341 96,361 122,373 148,374 174,363 200,343 226,349 252,351 278,344 304,356 330,370 356,374 382,367 408,350 434,323 460,303 486,326 512,342 538,351 564,350 590,341"/>
+<polyline fill="none" stroke="#dc2626" stroke-width="4" stroke-dasharray="10 6" points="70,341 96,361 122,373 148,374 174,363 200,343 226,349 252,351 278,344 304,329 330,308 356,281 382,253 408,248 434,276 460,303 486,326 512,342 538,351 564,350 590,341"/>
+<polyline fill="none" stroke="#15803d" stroke-width="3" stroke-dasharray="3 5" points="70,341 96,361 122,373 148,374 174,363 200,343 226,315 252,281 278,246 304,212 330,182 356,197 382,220 408,248 434,276 460,303 486,326 512,342 538,351 564,350 590,341"/>
+<rect x="640" y="80" width="330" height="140" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<g font-size="16" fill="#0f172a">
+<text x="655" y="108" font-weight="bold">Curvas finas: f_1, f_2, f_3, f_4</text>
+<text x="655" y="136">Trazo grueso negro: g_1 (mínimo de</text>
+<text x="655" y="160">todas), rojo: g_2 (desde la 2),</text>
+<text x="655" y="184">verde: g_3 (desde la 3)</text>
+<text x="655" y="208" fill="#b91c1c">g_1 menor o igual que g_2 que g_3</text>
+</g>
+<rect x="640" y="240" width="330" height="240" fill="#ffffff" stroke="#16a34a" stroke-width="3"/>
+<g font-size="16" fill="#0f172a">
+<text x="655" y="270" font-weight="bold" fill="#15803d">Cómo se usa en la demostración</text>
+<text x="655" y="302">1. g_k es creciente en k.</text>
+<text x="655" y="330">2. g_k tiende al límite inferior</text>
+<text x="655" y="354">   de las f_n, punto a punto.</text>
+<text x="655" y="382">3. g_k es menor o igual que f_k,</text>
+<text x="655" y="406">   luego su integral también.</text>
+<text x="655" y="440">Monótona da: integral del límite</text>
+<text x="655" y="464">inferior = límite de integrales de g_k.</text>
+</g>
+</svg>

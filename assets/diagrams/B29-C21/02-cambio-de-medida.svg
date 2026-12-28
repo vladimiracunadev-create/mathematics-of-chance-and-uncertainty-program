@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cambio de medida entre dos exponenciales</title>
+<desc>Gráfico de las densidades de una exponencial de tasa uno y de una exponencial de tasa dos sobre el intervalo de cero a cuatro, junto con la derivada de Radon-Nikodym, que es dos veces la exponencial de menos x y decrece desde dos hasta casi cero.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cambiar de medida con una densidad</text>
+<line x1="100" y1="440" x2="900" y2="440" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="440" x2="100" y2="90" stroke="#334155" stroke-width="2"/>
+<text x="100" y="468" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<text x="300" y="468" font-size="16" text-anchor="middle" fill="#0f172a">1</text>
+<text x="500" y="468" font-size="16" text-anchor="middle" fill="#0f172a">2</text>
+<text x="700" y="468" font-size="16" text-anchor="middle" fill="#0f172a">3</text>
+<text x="900" y="468" font-size="16" text-anchor="middle" fill="#0f172a">4</text>
+<text x="85" y="445" font-size="16" text-anchor="end" fill="#0f172a">0</text>
+<text x="85" y="275" font-size="16" text-anchor="end" fill="#0f172a">1</text>
+<text x="85" y="105" font-size="16" text-anchor="end" fill="#0f172a">2</text>
+<polyline points="100,270 120,286 140,301 160,314 180,326 200,337 220,347 240,356 260,364 280,371 300,377 320,383 340,389 360,394 380,398 400,402 420,406 440,409 460,412 480,415 500,417 520,419 540,421 560,423 580,425 600,426 620,427 640,429 660,430 680,431 700,432 720,432 740,433 760,434 780,434 800,435 820,435 840,436 860,436 880,437 900,437" fill="none" stroke="#d97706" stroke-width="4"/>
+<polyline points="100,100 120,162 140,212 160,253 180,287 200,315 220,338 240,356 260,371 280,384 300,394 320,402 340,409 360,415 380,419 400,423 420,426 440,429 460,431 480,432 500,434 520,435 540,436 560,437 580,437 600,438 620,438 640,438 660,439 680,439 700,439 720,439 740,439 760,440 780,440 800,440 820,440 840,440 860,440 880,440 900,440" fill="none" stroke="#2563eb" stroke-width="4"/>
+<polyline points="100,100 120,132 140,162 160,188 180,212 200,234 220,253 240,271 260,287 280,302 300,315 320,327 340,338 360,347 380,356 400,364 420,371 440,378 460,384 480,389 500,394 520,398 540,402 560,406 580,409 600,412 620,415 640,417 660,419 680,421 700,423 720,425 740,426 760,427 780,429 800,430 820,431 840,432 860,432 880,433 900,434" fill="none" stroke="#059669" stroke-width="4" stroke-dasharray="12 6"/>
+<rect x="560" y="110" width="22" height="6" fill="#d97706"/>
+<text x="595" y="120" font-size="16" fill="#0f172a">densidad de mu: exp(-x)</text>
+<rect x="560" y="140" width="22" height="6" fill="#2563eb"/>
+<text x="595" y="150" font-size="16" fill="#0f172a">densidad de nu: 2 exp(-2x)</text>
+<rect x="560" y="170" width="22" height="6" fill="#059669"/>
+<text x="595" y="180" font-size="16" fill="#0f172a">cociente g(x) = 2 exp(-x)</text>
+<rect x="60" y="490" width="880" height="55" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="513" font-size="16" text-anchor="middle" fill="#0f172a">Promediar con la densidad de nu equivale a promediar con la de mu ponderando por g.</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#0f172a">Es la base del muestreo por importancia: estimación 0,01842 frente al valor exacto 0,01832.</text>
+</svg>

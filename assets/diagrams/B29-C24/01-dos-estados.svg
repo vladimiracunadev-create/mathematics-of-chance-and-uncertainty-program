@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cadena de dos estados y su distribución estacionaria</title>
+<desc>Dos estados, cero y uno. De cero a uno se pasa con probabilidad una décima y se queda con nueve décimas. De uno a cero se pasa con probabilidad una quinta y se queda con cuatro quintos. La distribución estacionaria es dos tercios y un tercio, que equilibra los flujos entre los estados.</desc>
+<defs><marker id="f" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" refX="10" refY="6" orient="auto"><path d="M 0 0 L 12 6 L 0 12 z" fill="#334155"/></marker></defs>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Una cadena de dos estados y su equilibrio</text>
+<circle cx="270" cy="230" r="70" fill="#fde68a" stroke="#334155" stroke-width="3"/>
+<circle cx="730" cy="230" r="70" fill="#bfdbfe" stroke="#334155" stroke-width="3"/>
+<text x="270" y="225" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Estado 0</text>
+<text x="270" y="255" font-size="16" text-anchor="middle" fill="#0f172a">pi = 2/3</text>
+<text x="730" y="225" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Estado 1</text>
+<text x="730" y="255" font-size="16" text-anchor="middle" fill="#0f172a">pi = 1/3</text>
+<path d="M 330 190 Q 500 120 670 190" fill="none" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<text x="500" y="135" font-size="18" text-anchor="middle" fill="#0f172a">0 a 1: probabilidad 1/10</text>
+<path d="M 670 270 Q 500 340 330 270" fill="none" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<text x="500" y="335" font-size="18" text-anchor="middle" fill="#0f172a">1 a 0: probabilidad 1/5</text>
+<path d="M 225 175 C 160 100 130 160 205 185" fill="none" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<text x="110" y="145" font-size="16" text-anchor="middle" fill="#0f172a">se queda: 9/10</text>
+<path d="M 775 175 C 840 100 870 160 795 185" fill="none" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<text x="890" y="145" font-size="16" text-anchor="middle" fill="#0f172a">se queda: 4/5</text>
+<rect x="60" y="390" width="880" height="140" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="422" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Equilibrio de flujos: pi0 por 1/10 = pi1 por 1/5</text>
+<text x="500" y="452" font-size="16" text-anchor="middle" fill="#0f172a">Con pi0 = 2/3 y pi1 = 1/3 los dos lados valen 1/15: lo que sale de cada estado entra desde el otro.</text>
+<text x="500" y="480" font-size="16" text-anchor="middle" fill="#0f172a">El teorema ergódico dice que la fracción de tiempo en el estado 0 de una sola trayectoria larga</text>
+<text x="500" y="506" font-size="16" text-anchor="middle" fill="#0f172a">se acerca a 2/3, sea cual sea el estado de partida.</text>
+</svg>

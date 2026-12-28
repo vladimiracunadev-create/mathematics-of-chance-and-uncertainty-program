@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cadena de tres estados y su distribución invariante</title>
+<desc>Tres estados en fila con las probabilidades de transición: del 1 al 1 y al 2 con 1/2, del 2 al 1 con 1/4, al 2 con 1/2 y al 3 con 1/4, del 3 al 2 y al 3 con 1/2. La distribución invariante es 1/4, 1/2, 1/4. Una tabla muestra cómo la distribución que parte del estado 1 se acerca a ella.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="bold">Una distribución que el sistema no cambia</text>
+<circle cx="140" cy="190" r="48" fill="#bae6fd" stroke="#0369a1" stroke-width="3"/>
+<circle cx="360" cy="190" r="48" fill="#fde68a" stroke="#b45309" stroke-width="3"/>
+<circle cx="580" cy="190" r="48" fill="#bbf7d0" stroke="#15803d" stroke-width="3"/>
+<text x="140" y="198" font-size="24" text-anchor="middle" fill="#0f172a">1</text>
+<text x="360" y="198" font-size="24" text-anchor="middle" fill="#0f172a">2</text>
+<text x="580" y="198" font-size="24" text-anchor="middle" fill="#0f172a">3</text>
+<line x1="188" y1="172" x2="312" y2="172" stroke="#334155" stroke-width="2"/>
+<polygon points="312,172 300,166 300,178" fill="#334155"/>
+<text x="250" y="160" font-size="16" text-anchor="middle" fill="#0f172a">1/2</text>
+<line x1="312" y1="208" x2="188" y2="208" stroke="#334155" stroke-width="2"/>
+<polygon points="188,208 200,202 200,214" fill="#334155"/>
+<text x="250" y="232" font-size="16" text-anchor="middle" fill="#0f172a">1/4</text>
+<line x1="408" y1="172" x2="532" y2="172" stroke="#334155" stroke-width="2"/>
+<polygon points="532,172 520,166 520,178" fill="#334155"/>
+<text x="470" y="160" font-size="16" text-anchor="middle" fill="#0f172a">1/4</text>
+<line x1="532" y1="208" x2="408" y2="208" stroke="#334155" stroke-width="2"/>
+<polygon points="408,208 420,202 420,214" fill="#334155"/>
+<text x="470" y="232" font-size="16" text-anchor="middle" fill="#0f172a">1/2</text>
+<path d="M 118 148 C 90 100 190 100 162 148" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="140" y="108" font-size="16" text-anchor="middle" fill="#0f172a">1/2</text>
+<path d="M 338 148 C 310 100 410 100 382 148" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="360" y="108" font-size="16" text-anchor="middle" fill="#0f172a">1/2</text>
+<path d="M 558 148 C 530 100 630 100 602 148" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="580" y="108" font-size="16" text-anchor="middle" fill="#0f172a">1/2</text>
+<rect x="680" y="85" width="290" height="170" rx="12" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="825" y="118" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">Distribución invariante</text>
+<text x="825" y="160" font-size="22" text-anchor="middle" fill="#0f172a">π = (1/4, 1/2, 1/4)</text>
+<text x="825" y="196" font-size="17" text-anchor="middle" fill="#334155">π P = π, comprobado</text>
+<text x="825" y="220" font-size="17" text-anchor="middle" fill="#334155">con fracciones exactas</text>
+<rect x="60" y="290" width="900" height="240" rx="12" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="510" y="322" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">Partiendo del estado 1 con certeza: ¿cuánto pesa cada estado después de n pasos?</text>
+<text x="150" y="360" font-size="17" fill="#0f172a" font-weight="bold">pasos n</text>
+<text x="330" y="360" font-size="17" fill="#0f172a" font-weight="bold">estado 1</text>
+<text x="480" y="360" font-size="17" fill="#0f172a" font-weight="bold">estado 2</text>
+<text x="630" y="360" font-size="17" fill="#0f172a" font-weight="bold">estado 3</text>
+<text x="780" y="360" font-size="17" fill="#0f172a" font-weight="bold">distancia a π</text>
+<line x1="80" y1="372" x2="940" y2="372" stroke="#94a3b8"/>
+<text x="150" y="402" font-size="17" fill="#0f172a">1</text><text x="330" y="402" font-size="17" fill="#0f172a">0,5000</text><text x="480" y="402" font-size="17" fill="#0f172a">0,5000</text><text x="630" y="402" font-size="17" fill="#0f172a">0,0000</text><text x="780" y="402" font-size="17" fill="#0f172a">grande</text>
+<text x="150" y="434" font-size="17" fill="#0f172a">2</text><text x="330" y="434" font-size="17" fill="#0f172a">0,3750</text><text x="480" y="434" font-size="17" fill="#0f172a">0,5000</text><text x="630" y="434" font-size="17" fill="#0f172a">0,1250</text><text x="780" y="434" font-size="17" fill="#0f172a">menor</text>
+<text x="150" y="466" font-size="17" fill="#0f172a">4</text><text x="330" y="466" font-size="17" fill="#0f172a">0,2812</text><text x="480" y="466" font-size="17" fill="#0f172a">0,5000</text><text x="630" y="466" font-size="17" fill="#0f172a">0,2188</text><text x="780" y="466" font-size="17" fill="#0f172a">pequeña</text>
+<text x="150" y="498" font-size="17" fill="#0f172a">8</text><text x="330" y="498" font-size="17" fill="#0f172a">0,2520</text><text x="480" y="498" font-size="17" fill="#0f172a">0,5000</text><text x="630" y="498" font-size="17" fill="#0f172a">0,2480</text><text x="780" y="498" font-size="17" fill="#0f172a">casi cero</text>
+</svg>

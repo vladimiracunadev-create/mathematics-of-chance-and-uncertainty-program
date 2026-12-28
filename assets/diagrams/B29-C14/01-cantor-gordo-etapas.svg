@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Primeras etapas del conjunto de Cantor gordo</title>
+<desc>Cuatro filas de segmentos. Se parte del intervalo cero a uno y, en la etapa n, se quita de cada segmento un trozo central muy pequeño: en la primera etapa un cuarto, en la segunda dieciseisavos, y así sucesivamente. La longitud que queda es 3/4, 5/8 y 9/16, y tiende a un medio, aunque el conjunto límite no contiene ningún intervalo.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un conjunto sin intervalos con medida positiva</text>
+<g fill="#7c3aed">
+<rect x="100" y="100" width="800" height="32"/>
+<rect x="100" y="200" width="300" height="32"/><rect x="600" y="200" width="300" height="32"/>
+<rect x="100" y="300" width="125" height="32"/><rect x="275" y="300" width="125" height="32"/><rect x="600" y="300" width="125" height="32"/><rect x="775" y="300" width="125" height="32"/>
+<rect x="100" y="400" width="56.2" height="32"/><rect x="168.8" y="400" width="56.2" height="32"/><rect x="275" y="400" width="56.2" height="32"/><rect x="343.8" y="400" width="56.2" height="32"/><rect x="600" y="400" width="56.2" height="32"/><rect x="668.8" y="400" width="56.2" height="32"/><rect x="775" y="400" width="56.2" height="32"/><rect x="843.8" y="400" width="56.2" height="32"/>
+</g>
+<g font-size="16" fill="#0f172a">
+<text x="100" y="92">Etapa 0: 1 intervalo, longitud total 1</text>
+<text x="100" y="192">Etapa 1: se quita 1/4 del centro; quedan 2 intervalos, longitud total 3/4</text>
+<text x="100" y="292">Etapa 2: se quitan 2 huecos de 1/16; quedan 4 intervalos, longitud total 5/8</text>
+<text x="100" y="392">Etapa 3: se quitan 4 huecos de 1/64; quedan 8 intervalos, longitud total 9/16</text>
+</g>
+<text x="500" y="480" font-size="16" text-anchor="middle" fill="#0f172a">en la etapa n se quitan 2 elevado a n menos 1 huecos de longitud 1 entre 4 elevado a n</text>
+<text x="500" y="508" font-size="16" text-anchor="middle" fill="#0f172a">longitud total retirada: 1/2; el conjunto límite mide 1/2 y no contiene ningún intervalo</text>
+</svg>

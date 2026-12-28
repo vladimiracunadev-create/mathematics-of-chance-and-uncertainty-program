@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>De la medida exterior a una medida: el camino de Carathéodory</title>
+<desc>Cuatro cajas encadenadas. La medida exterior está definida para todos los conjuntos pero solo es subaditiva. El criterio de Carathéodory selecciona los conjuntos que se cortan bien. Esos conjuntos forman una sigma-álgebra. Restringida a ella, la medida exterior es una medida aditiva numerable.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cuatro pasos de la cobertura a la medida</text>
+<defs><marker id="c" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#334155"/></marker></defs>
+<g stroke="#334155" stroke-width="2">
+<rect x="30" y="110" width="190" height="130" fill="#fde68a"/>
+<rect x="270" y="110" width="190" height="130" fill="#bae6fd"/>
+<rect x="510" y="110" width="190" height="130" fill="#bbf7d0"/>
+<rect x="750" y="110" width="190" height="130" fill="#ddd6fe"/>
+</g>
+<g stroke="#334155" stroke-width="3" fill="none">
+<line x1="220" y1="175" x2="268" y2="175" marker-end="url(#c)"/>
+<line x1="460" y1="175" x2="508" y2="175" marker-end="url(#c)"/>
+<line x1="700" y1="175" x2="748" y2="175" marker-end="url(#c)"/>
+</g>
+<g font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">
+<text x="125" y="150">1. Medida</text><text x="125" y="172">exterior</text>
+<text x="365" y="150">2. Criterio de</text><text x="365" y="172">Carathéodory</text>
+<text x="605" y="150">3. Sigma-álgebra</text><text x="605" y="172">de medibles</text>
+<text x="845" y="150">4. Medida</text><text x="845" y="172">aditiva</text>
+</g>
+<g font-size="16" text-anchor="middle" fill="#0f172a">
+<text x="125" y="205">todos los conjuntos</text><text x="125" y="228">solo subaditiva</text>
+<text x="365" y="205">el conjunto A corta</text><text x="365" y="228">bien a todo E</text>
+<text x="605" y="205">cerrada por</text><text x="605" y="228">uniones numerables</text>
+<text x="845" y="205">aditiva numerable</text><text x="845" y="228">sobre los medibles</text>
+</g>
+<g font-size="16" fill="#0f172a">
+<text x="60" y="310">Propiedades de la medida exterior: el vacío mide cero, es monótona y es subaditiva numerable.</text>
+<text x="60" y="345">Condición de Carathéodory: la medida exterior de E es la de E dentro de A más la de E fuera de A, para todo E.</text>
+<text x="60" y="380">Resultado: los medibles forman una sigma-álgebra y la medida exterior restringida a ella es una medida.</text>
+<text x="60" y="415">Los intervalos son medibles, así que la longitud se extiende a todos los conjuntos de Borel.</text>
+</g>
+<rect x="60" y="450" width="880" height="70" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="480" font-size="16" text-anchor="middle" fill="#0f172a">En el ejemplo finito de la clase, los medibles son el vacío, {0,1}, {2,3} y el total:</text>
+<text x="500" y="506" font-size="16" text-anchor="middle" fill="#0f172a">una sigma-álgebra de cuatro eventos, menor que las 16 partes del espacio.</text>
+</svg>

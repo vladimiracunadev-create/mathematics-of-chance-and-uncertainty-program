@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Propiedad de la torre en la esperanza condicional</title>
+<desc>Tres niveles. Arriba la variable original, el valor del dado. En medio la esperanza condicional dada la partición fina en tres pares de caras, con valores un medio y medio, tres y medio y cinco y medio. Abajo la esperanza condicional dada la partición gruesa, con valores dos y medio y cinco y medio. Flechas indican que promediar en dos pasos equivale a promediar directamente.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Promediar en dos pasos o en uno da lo mismo</text>
+<text x="30" y="125" font-size="16" fill="#0f172a" font-weight="bold">Variable X</text>
+<rect x="210" y="90" width="100" height="60" fill="#e5e7eb" stroke="#334155" stroke-width="2"/>
+<text x="260" y="126" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">X = 1</text>
+<rect x="330" y="90" width="100" height="60" fill="#e5e7eb" stroke="#334155" stroke-width="2"/>
+<text x="380" y="126" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">X = 2</text>
+<rect x="450" y="90" width="100" height="60" fill="#e5e7eb" stroke="#334155" stroke-width="2"/>
+<text x="500" y="126" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">X = 3</text>
+<rect x="570" y="90" width="100" height="60" fill="#e5e7eb" stroke="#334155" stroke-width="2"/>
+<text x="620" y="126" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">X = 4</text>
+<rect x="690" y="90" width="100" height="60" fill="#e5e7eb" stroke="#334155" stroke-width="2"/>
+<text x="740" y="126" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">X = 5</text>
+<rect x="810" y="90" width="100" height="60" fill="#e5e7eb" stroke="#334155" stroke-width="2"/>
+<text x="860" y="126" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">X = 6</text>
+<text x="30" y="255" font-size="16" fill="#0f172a" font-weight="bold">E[X | fina]</text>
+<text x="30" y="278" font-size="16" fill="#0f172a">pares de caras</text>
+<rect x="210" y="230" width="220" height="60" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="320" y="266" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">3/2</text>
+<rect x="450" y="230" width="220" height="60" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="560" y="266" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">7/2</text>
+<rect x="690" y="230" width="220" height="60" fill="#ddd6fe" stroke="#334155" stroke-width="2"/>
+<text x="800" y="266" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">11/2</text>
+<text x="30" y="385" font-size="16" fill="#0f172a" font-weight="bold">Doble promedio</text>
+<text x="30" y="408" font-size="16" fill="#0f172a">cuatro caras y dos</text>
+<rect x="210" y="360" width="460" height="60" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="440" y="396" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">5/2 (caras 1 a 4)</text>
+<rect x="690" y="360" width="220" height="60" fill="#ddd6fe" stroke="#334155" stroke-width="2"/>
+<text x="800" y="396" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">11/2 (caras 5 y 6)</text>
+<path d="M 320 150 L 320 228" stroke="#334155" stroke-width="3" fill="none"/>
+<path d="M 560 150 L 560 228" stroke="#334155" stroke-width="3" fill="none"/>
+<path d="M 800 150 L 800 228" stroke="#334155" stroke-width="3" fill="none"/>
+<path d="M 320 290 L 440 358" stroke="#334155" stroke-width="3" fill="none"/>
+<path d="M 560 290 L 440 358" stroke="#334155" stroke-width="3" fill="none"/>
+<path d="M 800 290 L 800 358" stroke="#334155" stroke-width="3" fill="none"/>
+<rect x="60" y="450" width="880" height="85" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="480" font-size="16" text-anchor="middle" fill="#0f172a">Primer bloque grueso: (3/2 + 7/2) / 2 = 5/2. Segundo bloque grueso: 11/2.</text>
+<text x="500" y="507" font-size="16" text-anchor="middle" fill="#0f172a">Coincide con promediar directamente X dentro de cada bloque grueso: (1+2+3+4)/4 y (5+6)/2.</text>
+</svg>
