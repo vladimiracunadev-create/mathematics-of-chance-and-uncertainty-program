@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Fibonacci y doblar con el mismo capital de 255 unidades</title>
+<desc>A la izquierda, proporción de sesiones simuladas que terminan en ruina con capital 255: en 100 ciclos, 0,3162 con Fibonacci y 0,3845 doblando; en 1000 ciclos, 0,9084 y 0,9398. A la derecha, capital final medio tras 1000 ciclos: 157,44 con Fibonacci y 190,95 doblando, ambos por debajo de 255.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Menos ruina por ciclo, más pérdida esperada</text>
+<text x="300" y="75" font-size="16" text-anchor="middle" fill="#475569">Proporción de sesiones en ruina</text>
+<line x1="70" y1="430" x2="470" y2="430" stroke="#334155" stroke-width="2"/>
+<line x1="540" y1="430" x2="960" y2="430" stroke="#334155" stroke-width="2"/>
+<rect x="90" y="335" width="70" height="95" fill="#f59e0b" stroke="#334155"/><text x="125" y="327" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">0,3162</text><text x="125" y="452" font-size="14" text-anchor="middle" fill="#0f172a">Fib.</text>
+<rect x="170" y="315" width="70" height="115" fill="#38bdf8" stroke="#334155"/><text x="205" y="307" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">0,3845</text><text x="205" y="452" font-size="14" text-anchor="middle" fill="#0f172a">doblar</text>
+<text x="165" y="472" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">100 ciclos</text>
+<rect x="300" y="157" width="70" height="273" fill="#f59e0b" stroke="#334155"/><text x="335" y="149" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">0,9084</text><text x="335" y="452" font-size="14" text-anchor="middle" fill="#0f172a">Fib.</text>
+<rect x="380" y="148" width="70" height="282" fill="#38bdf8" stroke="#334155"/><text x="415" y="140" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">0,9398</text><text x="415" y="452" font-size="14" text-anchor="middle" fill="#0f172a">doblar</text>
+<text x="375" y="472" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">1000 ciclos</text>
+<line x1="560" y1="130" x2="940" y2="130" stroke="#64748b" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="940" y="122" font-size="14" text-anchor="end" fill="#475569">capital inicial: 255</text>
+<rect x="620" y="245" width="70" height="185" fill="#f59e0b" stroke="#334155"/><text x="655" y="237" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">157,44</text><text x="655" y="452" font-size="14" text-anchor="middle" fill="#0f172a">Fib.</text>
+<rect x="760" y="205" width="70" height="225" fill="#38bdf8" stroke="#334155"/><text x="795" y="197" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">190,95</text><text x="795" y="452" font-size="14" text-anchor="middle" fill="#0f172a">doblar</text>
+<text x="725" y="472" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">capital final medio, 1000 ciclos</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#475569">20.000 sesiones simuladas por barra, semilla 40, ruleta europea. Las barras anaranjadas son Fibonacci.</text>
+</svg>

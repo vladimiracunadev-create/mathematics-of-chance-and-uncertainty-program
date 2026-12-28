@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Extrapolar una recta ajustada a un tramo corto</title>
+<desc>Barras horizontales que comparan el error absoluto mediano, 47,6, y el del percentil 90, 107,2, al predecir el paso 400 de un camino aleatorio con una recta ajustada a los primeros 40 pasos, con la desviación típica real del camino en ese paso, que es 20.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La recta del tramo corto falla lejos del tramo</text>
+<text x="500" y="68" font-size="16" text-anchor="middle" fill="#475569">Camino aleatorio sin tendencia; recta de mínimos cuadrados ajustada a los primeros 40 pasos y leída en el paso 400</text>
+<line x1="300" y1="110" x2="300" y2="400" stroke="#334155" stroke-width="2"/>
+<text x="290" y="170" font-size="17" text-anchor="end" fill="#0f172a">Dispersión real</text>
+<text x="290" y="192" font-size="15" text-anchor="end" fill="#475569">(desviación típica)</text>
+<rect x="300" y="145" width="124" height="60" fill="#34d399" stroke="#334155"/>
+<text x="440" y="182" font-size="20" fill="#0f172a" font-weight="bold">20</text>
+<text x="290" y="262" font-size="17" text-anchor="end" fill="#0f172a">Error mediano</text>
+<text x="290" y="284" font-size="15" text-anchor="end" fill="#475569">de la recta</text>
+<rect x="300" y="237" width="295" height="60" fill="#fbbf24" stroke="#334155"/>
+<text x="611" y="274" font-size="20" fill="#0f172a" font-weight="bold">47,6</text>
+<text x="290" y="354" font-size="17" text-anchor="end" fill="#0f172a">Error del</text>
+<text x="290" y="376" font-size="15" text-anchor="end" fill="#475569">percentil 90</text>
+<rect x="300" y="329" width="664" height="60" fill="#f87171" stroke="#334155"/>
+<text x="880" y="366" font-size="20" fill="#0f172a" font-weight="bold">107,2</text>
+<text x="500" y="445" font-size="16" text-anchor="middle" fill="#475569">Escala: 1 unidad de error equivale a unos 6,2 píxeles de barra.</text>
+<text x="500" y="480" font-size="16" text-anchor="middle" fill="#0f172a">En el 56 % de los caminos la recta se equivoca por más del doble de la dispersión real del paso 400.</text>
+<text x="500" y="512" font-size="16" text-anchor="middle" fill="#475569">La recta describe bien el tramo ajustado, pero allí no había ninguna tendencia que extender.</text>
+</svg>

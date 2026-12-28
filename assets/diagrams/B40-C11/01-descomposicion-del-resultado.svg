@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Por qué ninguna progresión cambia el signo de la expectativa</title>
+<desc>Esquema del argumento: el resultado neto es la suma, ronda a ronda, de la apuesta multiplicada por el resultado de la ronda. La apuesta depende solo del pasado, y el resultado de la ronda tiene expectativa menos 1 entre 37 sin importar el pasado. Por tanto la expectativa del neto es menos un treinta y sieteavo de lo apostado en total.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Una suma de apuestas positivas por ventajas negativas</text>
+<rect x="40" y="75" width="920" height="80" rx="8" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="500" y="108" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Neto = apuesta 1 × resultado 1 + apuesta 2 × resultado 2 + … + apuesta N × resultado N</text>
+<text x="500" y="138" font-size="16" text-anchor="middle" fill="#475569">resultado de cada ronda: +1 con probabilidad 18/37, −1 con probabilidad 19/37</text>
+<line x1="250" y1="155" x2="250" y2="205" stroke="#334155" stroke-width="2"/>
+<line x1="750" y1="155" x2="750" y2="205" stroke="#334155" stroke-width="2"/>
+<rect x="40" y="205" width="420" height="140" rx="8" fill="#fef9c3" stroke="#a16207" stroke-width="2"/>
+<text x="250" y="240" font-size="20" text-anchor="middle" fill="#713f12" font-weight="bold">La apuesta de la ronda t</text>
+<text x="250" y="274" font-size="16" text-anchor="middle" fill="#0f172a">la fija la progresión con lo ocurrido</text>
+<text x="250" y="300" font-size="16" text-anchor="middle" fill="#0f172a">antes: es decisión del pasado</text>
+<text x="250" y="326" font-size="16" text-anchor="middle" fill="#0f172a">y nunca es negativa</text>
+<rect x="540" y="205" width="420" height="140" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="750" y="240" font-size="20" text-anchor="middle" fill="#14532d" font-weight="bold">El resultado de la ronda t</text>
+<text x="750" y="274" font-size="16" text-anchor="middle" fill="#0f172a">es independiente del pasado:</text>
+<text x="750" y="300" font-size="16" text-anchor="middle" fill="#0f172a">su expectativa es −1/37</text>
+<text x="750" y="326" font-size="16" text-anchor="middle" fill="#0f172a">sin importar qué se apostó</text>
+<line x1="250" y1="345" x2="500" y2="395" stroke="#334155" stroke-width="2"/>
+<line x1="750" y1="345" x2="500" y2="395" stroke="#334155" stroke-width="2"/>
+<rect x="150" y="395" width="700" height="80" rx="8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+<text x="500" y="430" font-size="20" text-anchor="middle" fill="#1e3a8a" font-weight="bold">E[neto] = −(1/37) × E[total apostado]</text>
+<text x="500" y="458" font-size="16" text-anchor="middle" fill="#0f172a">Cada término vale −1/37 de su apuesta; sumar términos negativos no da uno positivo.</text>
+<text x="500" y="515" font-size="16" text-anchor="middle" fill="#475569">La progresión cambia cuánto se apuesta en total y cómo se reparte el resultado, no el signo.</text>
+</svg>

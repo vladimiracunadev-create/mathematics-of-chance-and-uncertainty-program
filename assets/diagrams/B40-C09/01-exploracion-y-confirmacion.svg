@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Exploración y confirmación con datos nuevos</title>
+<desc>Esquema en dos etapas. En la muestra 1 se prueban 50 reglas sin ventaja y se elige la mejor, con acierto medio 0,5561. En la muestra 2, con datos nuevos y esa única regla fijada, el acierto medio es 0,4995.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Elegir con unos datos, confirmar con otros</text>
+<rect x="40" y="80" width="400" height="260" rx="8" fill="#fef9c3" stroke="#a16207" stroke-width="2"/>
+<text x="240" y="115" font-size="20" text-anchor="middle" fill="#713f12" font-weight="bold">Muestra 1: exploración</text>
+<text x="240" y="152" font-size="16" text-anchor="middle" fill="#0f172a">400 rondas simuladas</text>
+<text x="240" y="182" font-size="16" text-anchor="middle" fill="#0f172a">50 reglas candidatas, ninguna</text>
+<text x="240" y="208" font-size="16" text-anchor="middle" fill="#0f172a">con ventaja real</text>
+<text x="240" y="250" font-size="16" text-anchor="middle" fill="#0f172a">Se elige la de mayor acierto</text>
+<text x="240" y="296" font-size="20" text-anchor="middle" fill="#713f12" font-weight="bold">acierto medio 0,5561</text>
+<rect x="560" y="80" width="400" height="260" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="760" y="115" font-size="20" text-anchor="middle" fill="#14532d" font-weight="bold">Muestra 2: confirmación</text>
+<text x="760" y="152" font-size="16" text-anchor="middle" fill="#0f172a">400 rondas nuevas</text>
+<text x="760" y="182" font-size="16" text-anchor="middle" fill="#0f172a">Solo la regla elegida,</text>
+<text x="760" y="208" font-size="16" text-anchor="middle" fill="#0f172a">sin tocar sus parámetros</text>
+<text x="760" y="250" font-size="16" text-anchor="middle" fill="#0f172a">Sin selección posible</text>
+<text x="760" y="296" font-size="20" text-anchor="middle" fill="#14532d" font-weight="bold">acierto medio 0,4995</text>
+<line x1="440" y1="210" x2="556" y2="210" stroke="#334155" stroke-width="3"/>
+<polygon points="556,210 540,201 540,219" fill="#334155"/>
+<text x="500" y="196" font-size="16" text-anchor="middle" fill="#334155">congelar</text>
+<rect x="140" y="390" width="720" height="110" rx="8" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="500" y="428" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">La caída de 0,5561 a 0,4995 no es mala suerte</text>
+<text x="500" y="458" font-size="16" text-anchor="middle" fill="#0f172a">Es el valor verdadero (0,5) reapareciendo cuando ya no hay selección.</text>
+<text x="500" y="484" font-size="16" text-anchor="middle" fill="#0f172a">Si la regla tuviera una ventaja real, parte de ella sobreviviría.</text>
+</svg>

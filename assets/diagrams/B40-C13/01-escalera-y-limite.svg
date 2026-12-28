@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>La escalera de doblar frente a un límite de mesa</title>
+<desc>Once barras con las apuestas 1, 2, 4, hasta 1024 de una progresión de doblar y una línea horizontal en 100 que marca el límite de mesa hipotético; las barras de 128 en adelante superan la línea y no se pueden hacer.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">El límite de mesa corta la escalera antes que el capital</text>
+<text x="500" y="64" font-size="16" text-anchor="middle" fill="#475569">Apuesta número j de un ciclo de doblar, base 1. Límite de mesa hipotético: 100</text>
+<line x1="40" y1="440" x2="970" y2="440" stroke="#334155" stroke-width="2"/>
+<rect x="50" y="438" width="62" height="2" fill="#38bdf8" stroke="#334155"/>
+<rect x="125" y="438" width="62" height="2" fill="#38bdf8" stroke="#334155"/>
+<rect x="200" y="437" width="62" height="3" fill="#38bdf8" stroke="#334155"/>
+<rect x="275" y="437" width="62" height="3" fill="#38bdf8" stroke="#334155"/>
+<rect x="350" y="435" width="62" height="5" fill="#38bdf8" stroke="#334155"/>
+<rect x="425" y="431" width="62" height="9" fill="#38bdf8" stroke="#334155"/>
+<rect x="500" y="421" width="62" height="19" fill="#38bdf8" stroke="#334155"/>
+<rect x="575" y="402" width="62" height="38" fill="#f87171" stroke="#334155"/>
+<rect x="650" y="365" width="62" height="75" fill="#f87171" stroke="#334155"/>
+<rect x="725" y="290" width="62" height="150" fill="#f87171" stroke="#334155"/>
+<rect x="800" y="140" width="62" height="300" fill="#f87171" stroke="#334155"/>
+<line x1="40" y1="411" x2="970" y2="411" stroke="#b91c1c" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="880" y="400" font-size="16" fill="#b91c1c" font-weight="bold">límite 100</text>
+<text x="81" y="466" font-size="15" text-anchor="middle" fill="#0f172a">1</text>
+<text x="156" y="466" font-size="15" text-anchor="middle" fill="#0f172a">2</text>
+<text x="231" y="466" font-size="15" text-anchor="middle" fill="#0f172a">4</text>
+<text x="306" y="466" font-size="15" text-anchor="middle" fill="#0f172a">8</text>
+<text x="381" y="466" font-size="15" text-anchor="middle" fill="#0f172a">16</text>
+<text x="456" y="466" font-size="15" text-anchor="middle" fill="#0f172a">32</text>
+<text x="531" y="466" font-size="15" text-anchor="middle" fill="#0f172a">64</text>
+<text x="606" y="466" font-size="15" text-anchor="middle" fill="#0f172a">128</text>
+<text x="681" y="466" font-size="15" text-anchor="middle" fill="#0f172a">256</text>
+<text x="756" y="466" font-size="15" text-anchor="middle" fill="#0f172a">512</text>
+<text x="831" y="466" font-size="15" text-anchor="middle" fill="#0f172a">1024</text>
+<text x="81" y="490" font-size="14" text-anchor="middle" fill="#475569">j = 1</text>
+<text x="531" y="490" font-size="14" text-anchor="middle" fill="#475569">j = 7</text>
+<text x="606" y="490" font-size="14" text-anchor="middle" fill="#475569">j = 8</text>
+<text x="831" y="490" font-size="14" text-anchor="middle" fill="#475569">j = 11</text>
+<rect x="60" y="150" width="440" height="110" rx="8" fill="#e0f2fe" stroke="#0369a1"/>
+<text x="76" y="178" font-size="16" fill="#0f172a" font-weight="bold">Azul: apuestas que la mesa admite</text>
+<text x="76" y="204" font-size="15" fill="#0f172a">Las siete primeras suman 127 unidades.</text>
+<text x="76" y="228" font-size="15" fill="#0f172a">Con límite 100 el ciclo tiene m = 7.</text>
+<text x="76" y="250" font-size="15" fill="#0f172a">Fracaso: pérdida de 127, prob. 0,00942.</text>
+<text x="500" y="522" font-size="16" text-anchor="middle" fill="#475569">Rojo: la apuesta 128 supera el límite. Con capital de 1023 sobraría dinero, pero no mesa.</text>
+</svg>

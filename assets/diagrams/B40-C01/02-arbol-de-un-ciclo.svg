@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Un ciclo de siete apuestas: casi siempre gana 1, a veces pierde 127</title>
+<desc>Árbol de dos ramas para un ciclo de martingala con capital de 127 unidades y ruleta europea. Con probabilidad 0,9906 el ciclo gana 1 unidad y con probabilidad 0,0094 pierde 127. La esperanza del ciclo es menos 0,2052.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un ciclo con capital de 127 unidades (7 apuestas posibles)</text>
+<rect x="60" y="230" width="220" height="90" rx="10" fill="#e2e8f0" stroke="#334155"/>
+<text x="170" y="270" font-size="18" text-anchor="middle" fill="#0f172a">Empieza el ciclo</text>
+<text x="170" y="296" font-size="16" text-anchor="middle" fill="#475569">apuesta base 1</text>
+<line x1="280" y1="260" x2="470" y2="140" stroke="#334155" stroke-width="3"/>
+<line x1="280" y1="290" x2="470" y2="410" stroke="#334155" stroke-width="3"/>
+<text x="310" y="175" font-size="16" fill="#0f172a">probabilidad 0,9906</text>
+<text x="310" y="395" font-size="16" fill="#0f172a">probabilidad 0,0094</text>
+<rect x="470" y="90" width="470" height="100" rx="10" fill="#bbf7d0" stroke="#166534"/>
+<text x="705" y="130" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">Alguna de las 7 apuestas gana</text>
+<text x="705" y="160" font-size="18" text-anchor="middle" fill="#0f172a">el ciclo termina con +1 unidad</text>
+<rect x="470" y="360" width="470" height="100" rx="10" fill="#fecaca" stroke="#991b1b"/>
+<text x="705" y="400" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">Las 7 apuestas pierden</text>
+<text x="705" y="430" font-size="18" text-anchor="middle" fill="#0f172a">el ciclo termina con −127 unidades</text>
+<text x="500" y="508" font-size="18" text-anchor="middle" fill="#0f172a">Esperanza del ciclo: 0,9906 × 1 − 0,0094 × 127 = −0,2052 unidades</text>
+<text x="500" y="536" font-size="16" text-anchor="middle" fill="#475569">Muchas ganancias pequeñas y una pérdida grande: el promedio sigue siendo negativo.</text>
+</svg>

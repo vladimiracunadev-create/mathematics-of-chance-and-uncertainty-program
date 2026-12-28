@@ -3,9 +3,9 @@
 
 # 📘 Bloque 43 — Loterías de América
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 976 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 999 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-976-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-999-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -123,12 +123,12 @@ Las fechas y los campos del dibujo son ficticios. Lo importante es el método. L
 <!-- clases:inicio -->
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
-| [B43-C01 — Federalismo de loterías en Estados Unidos](B43-C01.md) | 📝 ficha (por desarrollar) | B41, B96 |
+| [B43-C01 — Federalismo de loterías en Estados Unidos](B43-C01.md) | ✅ desarrollada | B41, B96 |
 | [B43-C02 — Powerball y Mega Millions como diseños diferentes](B43-C02.md) | 📝 ficha (por desarrollar) | B41, B96 |
 | [B43-C03 — Sorteos estatales de Estados Unidos](B43-C03.md) | 📝 ficha (por desarrollar) | B41, B96 |
 | [B43-C04 — Casos de Massachusetts y Texas](B43-C04.md) | 📝 ficha (por desarrollar) | B41, B96 |
 | [B43-C05 — Canadá y provincias](B43-C05.md) | 📝 ficha (por desarrollar) | B41, B96 |
-| [B43-C06 — Ontario y protección de ganadores](B43-C06.md) | 📝 ficha (por desarrollar) | B41, B96 |
+| [B43-C06 — Ontario y protección de ganadores](B43-C06.md) | ✅ desarrollada | B41, B96 |
 | [B43-C07 — Brasil y loterías federales](B43-C07.md) | 📝 ficha (por desarrollar) | B41, B96 |
 | [B43-C08 — Argentina y jurisdicciones provinciales](B43-C08.md) | 📝 ficha (por desarrollar) | B41, B96 |
 | [B43-C09 — Regulación en México](B43-C09.md) | 📝 ficha (por desarrollar) | B41, B96 |

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Pérdida acumulada tras n derrotas seguidas: apuesta fija, D'Alembert y doblar</title>
+<desc>Barras en escala logarítmica con la pérdida acumulada tras n derrotas seguidas, para n de 1 a 10. Con apuesta fija vale n. Con D'Alembert vale n por n más 1 entre 2: 1, 3, 6, 10, 15, 21, 28, 36, 45 y 55. Doblando vale 2 elevado a n menos 1: hasta 1023.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Crecimiento cuadrático frente a exponencial</text>
+<text x="500" y="62" font-size="16" text-anchor="middle" fill="#475569">Pérdida acumulada tras n derrotas seguidas (escala logarítmica, apuesta base 1)</text>
+<rect x="250" y="76" width="18" height="18" fill="#cbd5e1" stroke="#334155"/>
+<text x="274" y="91" font-size="16" fill="#0f172a">apuesta fija</text>
+<rect x="410" y="76" width="18" height="18" fill="#a78bfa" stroke="#334155"/>
+<text x="434" y="91" font-size="16" fill="#0f172a">D'Alembert</text>
+<rect x="560" y="76" width="18" height="18" fill="#38bdf8" stroke="#334155"/>
+<text x="584" y="91" font-size="16" fill="#0f172a">doblar</text>
+<line x1="80" y1="440" x2="950" y2="440" stroke="#334155" stroke-width="2"/>
+<rect x="90" y="406" width="24" height="34" fill="#cbd5e1" stroke="#334155"/>
+<rect x="116" y="406" width="24" height="34" fill="#a78bfa" stroke="#334155"/>
+<rect x="142" y="406" width="24" height="34" fill="#38bdf8" stroke="#334155"/>
+<text x="129" y="466" font-size="15" text-anchor="middle" fill="#0f172a">1</text>
+<text x="128" y="400" font-size="14" text-anchor="middle" fill="#0f172a">1</text>
+<rect x="176" y="386" width="24" height="54" fill="#cbd5e1" stroke="#334155"/>
+<rect x="202" y="372" width="24" height="68" fill="#a78bfa" stroke="#334155"/>
+<rect x="228" y="372" width="24" height="68" fill="#38bdf8" stroke="#334155"/>
+<text x="215" y="466" font-size="15" text-anchor="middle" fill="#0f172a">2</text>
+<text x="214" y="366" font-size="14" text-anchor="middle" fill="#0f172a">3</text>
+<rect x="262" y="372" width="24" height="68" fill="#cbd5e1" stroke="#334155"/>
+<rect x="288" y="345" width="24" height="95" fill="#a78bfa" stroke="#334155"/>
+<rect x="314" y="338" width="24" height="102" fill="#38bdf8" stroke="#334155"/>
+<text x="301" y="466" font-size="15" text-anchor="middle" fill="#0f172a">3</text>
+<text x="300" y="339" font-size="14" text-anchor="middle" fill="#0f172a">6</text>
+<rect x="348" y="361" width="24" height="79" fill="#cbd5e1" stroke="#334155"/>
+<rect x="374" y="322" width="24" height="118" fill="#a78bfa" stroke="#334155"/>
+<rect x="400" y="304" width="24" height="136" fill="#38bdf8" stroke="#334155"/>
+<text x="387" y="466" font-size="15" text-anchor="middle" fill="#0f172a">4</text>
+<text x="386" y="316" font-size="14" text-anchor="middle" fill="#0f172a">10</text>
+<rect x="434" y="352" width="24" height="88" fill="#cbd5e1" stroke="#334155"/>
+<rect x="460" y="304" width="24" height="136" fill="#a78bfa" stroke="#334155"/>
+<rect x="486" y="270" width="24" height="170" fill="#38bdf8" stroke="#334155"/>
+<text x="473" y="466" font-size="15" text-anchor="middle" fill="#0f172a">5</text>
+<text x="472" y="298" font-size="14" text-anchor="middle" fill="#0f172a">15</text>
+<rect x="520" y="345" width="24" height="95" fill="#cbd5e1" stroke="#334155"/>
+<rect x="546" y="288" width="24" height="152" fill="#a78bfa" stroke="#334155"/>
+<rect x="572" y="236" width="24" height="204" fill="#38bdf8" stroke="#334155"/>
+<text x="559" y="466" font-size="15" text-anchor="middle" fill="#0f172a">6</text>
+<text x="558" y="282" font-size="14" text-anchor="middle" fill="#0f172a">21</text>
+<rect x="606" y="338" width="24" height="102" fill="#cbd5e1" stroke="#334155"/>
+<rect x="632" y="275" width="24" height="165" fill="#a78bfa" stroke="#334155"/>
+<rect x="658" y="202" width="24" height="238" fill="#38bdf8" stroke="#334155"/>
+<text x="645" y="466" font-size="15" text-anchor="middle" fill="#0f172a">7</text>
+<text x="644" y="269" font-size="14" text-anchor="middle" fill="#0f172a">28</text>
+<rect x="692" y="332" width="24" height="108" fill="#cbd5e1" stroke="#334155"/>
+<rect x="718" y="263" width="24" height="177" fill="#a78bfa" stroke="#334155"/>
+<rect x="744" y="168" width="24" height="272" fill="#38bdf8" stroke="#334155"/>
+<text x="731" y="466" font-size="15" text-anchor="middle" fill="#0f172a">8</text>
+<text x="730" y="257" font-size="14" text-anchor="middle" fill="#0f172a">36</text>
+<rect x="778" y="327" width="24" height="113" fill="#cbd5e1" stroke="#334155"/>
+<rect x="804" y="252" width="24" height="188" fill="#a78bfa" stroke="#334155"/>
+<rect x="830" y="134" width="24" height="306" fill="#38bdf8" stroke="#334155"/>
+<text x="817" y="466" font-size="15" text-anchor="middle" fill="#0f172a">9</text>
+<text x="816" y="246" font-size="14" text-anchor="middle" fill="#0f172a">45</text>
+<rect x="864" y="322" width="24" height="118" fill="#cbd5e1" stroke="#334155"/>
+<rect x="890" y="243" width="24" height="197" fill="#a78bfa" stroke="#334155"/>
+<rect x="916" y="100" width="24" height="340" fill="#38bdf8" stroke="#334155"/>
+<text x="903" y="466" font-size="15" text-anchor="middle" fill="#0f172a">10</text>
+<text x="902" y="237" font-size="14" text-anchor="middle" fill="#0f172a">55</text>
+<text x="500" y="505" font-size="16" text-anchor="middle" fill="#475569">Número n de derrotas seguidas. A las 10 derrotas: 10, 55 y 1023 unidades perdidas.</text>
+</svg>

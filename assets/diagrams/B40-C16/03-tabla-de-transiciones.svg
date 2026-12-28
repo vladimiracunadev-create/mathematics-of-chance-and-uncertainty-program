@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Tabla de transiciones y estadístico ji cuadrado</title>
+<desc>Tabla de 2 por 2 con las transiciones observadas entre la ronda anterior y la siguiente en una secuencia de 500 rondas: perder a perder 119, perder a ganar 116, ganar a perder 116 y ganar a ganar 148; con los valores esperados 110,67, 124,33, 124,33 y 139,67 y el estadístico ji cuadrado 2,24 con valor p 0,1345.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Si la ronda anterior no informa, las filas se parecen</text>
+<text x="500" y="64" font-size="16" text-anchor="middle" fill="#475569">Transiciones de una secuencia de 500 rondas con dependencia sintética pequeña. Observado y esperado bajo independencia</text>
+<text x="395" y="118" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Ronda siguiente</text>
+<text x="300" y="150" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">pierde</text>
+<text x="490" y="150" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">gana</text>
+<text x="90" y="262" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Ronda</text>
+<text x="90" y="284" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">anterior</text>
+<text x="204" y="214" font-size="16" text-anchor="end" fill="#0f172a" font-weight="bold">pierde</text>
+<text x="190" y="330" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">gana</text>
+<rect x="210" y="165" width="180" height="100" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+<rect x="400" y="165" width="180" height="100" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+<rect x="210" y="275" width="180" height="100" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+<rect x="400" y="275" width="180" height="100" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+<text x="300" y="208" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="bold">119</text>
+<text x="300" y="234" font-size="15" text-anchor="middle" fill="#475569">esperado 110,67</text>
+<text x="300" y="254" font-size="15" text-anchor="middle" fill="#475569">aporta 0,627</text>
+<text x="490" y="208" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="bold">116</text>
+<text x="490" y="234" font-size="15" text-anchor="middle" fill="#475569">esperado 124,33</text>
+<text x="490" y="254" font-size="15" text-anchor="middle" fill="#475569">aporta 0,558</text>
+<text x="300" y="318" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="bold">116</text>
+<text x="300" y="344" font-size="15" text-anchor="middle" fill="#475569">esperado 124,33</text>
+<text x="300" y="364" font-size="15" text-anchor="middle" fill="#475569">aporta 0,558</text>
+<text x="490" y="318" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="bold">148</text>
+<text x="490" y="344" font-size="15" text-anchor="middle" fill="#475569">esperado 139,67</text>
+<text x="490" y="364" font-size="15" text-anchor="middle" fill="#475569">aporta 0,497</text>
+<rect x="620" y="165" width="350" height="210" rx="10" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="795" y="196" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Lectura</text>
+<text x="640" y="226" font-size="16" fill="#0f172a">Esperado = fila por columna / 499</text>
+<text x="640" y="252" font-size="16" fill="#0f172a">Suma de aportes: 2,24</text>
+<text x="640" y="278" font-size="16" fill="#0f172a">Un grado de libertad</text>
+<text x="640" y="304" font-size="16" fill="#0f172a" font-weight="bold">Valor p = 0,1345: no rechaza</text>
+<text x="640" y="336" font-size="15" fill="#475569">Tras ganar: gana 148 de 264 (0,561)</text>
+<text x="640" y="358" font-size="15" fill="#475569">Tras perder: gana 116 de 235 (0,494)</text>
+<text x="500" y="425" font-size="16" text-anchor="middle" fill="#0f172a">La diferencia de 0,067 entre las dos proporciones es compatible con el azar en 500 rondas.</text>
+<text x="500" y="455" font-size="16" text-anchor="middle" fill="#0f172a">Pero la dependencia sintética existe: la prueba no la detecta porque tiene poca potencia.</text>
+<text x="500" y="500" font-size="16" text-anchor="middle" fill="#475569">Un resultado no significativo no es una prueba de independencia.</text>
+</svg>

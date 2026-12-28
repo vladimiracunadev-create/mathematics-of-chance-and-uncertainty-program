@@ -3,9 +3,9 @@
 
 # 📘 Bloque 41 — Loterías: diseño
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 976 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 999 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-976-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-999-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -117,27 +117,27 @@ Esa caída explica por qué los premios altos son escasos y los bajos son abunda
 | [B41-C02 — Extracción sin reemplazo](B41-C02.md) | ✅ desarrollada | B13, B19 |
 | [B41-C03 — Premios por niveles](B41-C03.md) | ✅ desarrollada | B13, B19 |
 | [B41-C04 — Pozo acumulado](B41-C04.md) | ✅ desarrollada | B13, B19 |
-| [B41-C05 — Premios compartidos](B41-C05.md) | 📝 ficha (por desarrollar) | B13, B19 |
-| [B41-C06 — Costo social](B41-C06.md) | 📝 ficha (por desarrollar) | B13, B19 |
-| [B41-C07 — Probabilidad exacta](B41-C07.md) | 📝 ficha (por desarrollar) | B13, B19 |
+| [B41-C05 — Premios compartidos](B41-C05.md) | ✅ desarrollada | B13, B19 |
+| [B41-C06 — Costo social](B41-C06.md) | ✅ desarrollada | B13, B19 |
+| [B41-C07 — Probabilidad exacta](B41-C07.md) | ✅ desarrollada | B13, B19 |
 | [B41-C08 — Reglas históricas](B41-C08.md) | ✅ desarrollada | B13, B19 |
 | [B41-C09 — Auditoría](B41-C09.md) | ✅ desarrollada | B13, B19 |
 | [B41-C10 — Transparencia](B41-C10.md) | ✅ desarrollada | B13, B19 |
 | [B41-C11 — Modalidades numéricas y de boletos](B41-C11.md) | ✅ desarrollada | B13, B19 |
 | [B41-C12 — Premios fijos y variables](B41-C12.md) | ✅ desarrollada | B13, B19 |
-| [B41-C13 — Probabilidad de cada categoría](B41-C13.md) | 📝 ficha (por desarrollar) | B13, B19 |
+| [B41-C13 — Probabilidad de cada categoría](B41-C13.md) | ✅ desarrollada | B13, B19 |
 | [B41-C14 — Distribución de premios compartidos](B41-C14.md) | ✅ desarrollada | B13, B19 |
 | [B41-C15 — Bolsas acumuladas y mecanismos de redistribución](B41-C15.md) | ✅ desarrollada | B13, B19 |
 | [B41-C16 — Sorteos adicionales y dependencia](B41-C16.md) | ✅ desarrollada | B13, B19 |
 | [B41-C17 — Reglas de elegibilidad y caducidad](B41-C17.md) | ✅ desarrollada | B13, B19 |
-| [B41-C18 — Costo administrativo y destino de fondos](B41-C18.md) | 📝 ficha (por desarrollar) | B13, B19 |
-| [B41-C19 — Diseño de sorteos físicos](B41-C19.md) | 📝 ficha (por desarrollar) | B13, B19 |
-| [B41-C20 — Diseño de sorteos digitales certificados](B41-C20.md) | 📝 ficha (por desarrollar) | B13, B19 |
+| [B41-C18 — Costo administrativo y destino de fondos](B41-C18.md) | ✅ desarrollada | B13, B19 |
+| [B41-C19 — Diseño de sorteos físicos](B41-C19.md) | ✅ desarrollada | B13, B19 |
+| [B41-C20 — Diseño de sorteos digitales certificados](B41-C20.md) | ✅ desarrollada | B13, B19 |
 | [B41-C21 — Controles de venta y emisión](B41-C21.md) | ✅ desarrollada | B13, B19 |
 | [B41-C22 — Conciliación de boletos](B41-C22.md) | ✅ desarrollada | B13, B19 |
 | [B41-C23 — Publicación de probabilidades](B41-C23.md) | ✅ desarrollada | B13, B19 |
-| [B41-C24 — Auditoría de reglas históricas](B41-C24.md) | 📝 ficha (por desarrollar) | B13, B19 |
-| [B41-C25 — Evaluación de cambios de formato](B41-C25.md) | 📝 ficha (por desarrollar) | B13, B19 |
+| [B41-C24 — Auditoría de reglas históricas](B41-C24.md) | ✅ desarrollada | B13, B19 |
+| [B41-C25 — Evaluación de cambios de formato](B41-C25.md) | ✅ desarrollada | B13, B19 |
 | [B41-C26 — Impacto social y evaluación de equidad](B41-C26.md) | 📝 ficha (por desarrollar) | B13, B19 |
 <!-- clases:fin -->
 

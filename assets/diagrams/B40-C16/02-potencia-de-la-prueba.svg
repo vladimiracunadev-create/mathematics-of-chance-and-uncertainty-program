@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Tasa de rechazo de la prueba de independencia según el número de rondas</title>
+<desc>Para n igual a 100, 500 y 2000 rondas, barras con la proporción de rechazos al 5 por ciento con la prueba ji cuadrado de transiciones: secuencias independientes 0,049, 0,056 y 0,046; secuencias con correlación 0,10 entre rondas consecutivas, 0,137, 0,572 y 0,992.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Sin muchas rondas, la prueba no ve una dependencia pequeña</text>
+<text x="500" y="64" font-size="16" text-anchor="middle" fill="#475569">Proporción de 1000 secuencias en que la prueba rechaza la independencia al nivel del 5 %</text>
+<line x1="90" y1="440" x2="960" y2="440" stroke="#334155" stroke-width="2"/>
+<line x1="90" y1="140" x2="90" y2="440" stroke="#334155" stroke-width="2"/>
+<text x="80" y="446" font-size="14" text-anchor="end" fill="#475569">0</text>
+<text x="80" y="296" font-size="14" text-anchor="end" fill="#475569">0,5</text>
+<text x="80" y="146" font-size="14" text-anchor="end" fill="#475569">1</text>
+<line x1="90" y1="290" x2="960" y2="290" stroke="#cbd5e1" stroke-dasharray="4 6"/>
+<line x1="90" y1="140" x2="960" y2="140" stroke="#cbd5e1" stroke-dasharray="4 6"/>
+<line x1="90" y1="425" x2="960" y2="425" stroke="#b91c1c" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="955" y="462" font-size="14" text-anchor="end" fill="#b91c1c">nivel nominal 0,05</text>
+<rect x="170" y="425" width="90" height="15" fill="#38bdf8" stroke="#334155"/>
+<rect x="270" y="399" width="90" height="41" fill="#f87171" stroke="#334155"/>
+<rect x="440" y="423" width="90" height="17" fill="#38bdf8" stroke="#334155"/>
+<rect x="540" y="268" width="90" height="172" fill="#f87171" stroke="#334155"/>
+<rect x="710" y="426" width="90" height="14" fill="#38bdf8" stroke="#334155"/>
+<rect x="810" y="142" width="90" height="298" fill="#f87171" stroke="#334155"/>
+<text x="215" y="472" font-size="15" text-anchor="middle" fill="#0f172a" font-weight="bold">0,049</text>
+<text x="315" y="391" font-size="15" text-anchor="middle" fill="#0f172a" font-weight="bold">0,137</text>
+<text x="485" y="472" font-size="15" text-anchor="middle" fill="#0f172a" font-weight="bold">0,056</text>
+<text x="585" y="260" font-size="15" text-anchor="middle" fill="#0f172a" font-weight="bold">0,572</text>
+<text x="755" y="472" font-size="15" text-anchor="middle" fill="#0f172a" font-weight="bold">0,046</text>
+<text x="855" y="134" font-size="15" text-anchor="middle" fill="#0f172a" font-weight="bold">0,992</text>
+<text x="265" y="496" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">n = 100</text>
+<text x="535" y="496" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">n = 500</text>
+<text x="805" y="496" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">n = 2000</text>
+<rect x="320" y="90" width="22" height="16" fill="#38bdf8" stroke="#334155"/>
+<text x="350" y="104" font-size="15" fill="#0f172a">independiente</text>
+<rect x="520" y="90" width="22" height="16" fill="#f87171" stroke="#334155"/>
+<text x="550" y="104" font-size="15" fill="#0f172a">dependiente (correlación 0,10)</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#475569">No rechazar no demuestra independencia: con 100 rondas se detecta una de cada siete dependencias.</text>
+</svg>

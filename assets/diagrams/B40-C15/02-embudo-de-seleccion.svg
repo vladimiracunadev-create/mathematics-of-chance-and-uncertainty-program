@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Del abanico de reglas a la regla elegida</title>
+<desc>Tres cajas encadenadas con flechas: 208 reglas candidatas, selección de la mejor con las 1000 tiradas del pasado, y evaluación de esa regla con 1000 tiradas nuevas. Debajo, el resultado medio de 300 repeticiones: más 37,9 en el pasado, menos 24,1 en el futuro, y 64 de 300 con resultado positivo.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Elegir con el pasado es contar solo las pruebas que salieron bien</text>
+<text x="500" y="64" font-size="16" text-anchor="middle" fill="#475569">Diseño del experimento del laboratorio, con datos sintéticos de una ruleta europea</text>
+<rect x="30" y="110" width="270" height="200" rx="10" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="165" y="142" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">1. Un abanico</text>
+<text x="165" y="176" font-size="16" text-anchor="middle" fill="#0f172a">208 reglas candidatas</text>
+<text x="165" y="202" font-size="15" text-anchor="middle" fill="#475569">ventana de 2 a 14 tiradas</text>
+<text x="165" y="226" font-size="15" text-anchor="middle" fill="#475569">umbral de altos</text>
+<text x="165" y="250" font-size="15" text-anchor="middle" fill="#475569">seguir o ir en contra</text>
+<text x="165" y="286" font-size="15" text-anchor="middle" fill="#475569">todas inútiles por construcción</text>
+<rect x="365" y="110" width="270" height="200" rx="10" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="500" y="142" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">2. El pasado elige</text>
+<text x="500" y="176" font-size="16" text-anchor="middle" fill="#0f172a">1000 tiradas de ajuste</text>
+<text x="500" y="202" font-size="15" text-anchor="middle" fill="#475569">se mide el resultado</text>
+<text x="500" y="226" font-size="15" text-anchor="middle" fill="#475569">de cada regla</text>
+<text x="500" y="250" font-size="15" text-anchor="middle" fill="#475569">y se guarda la mejor</text>
+<text x="500" y="286" font-size="15" text-anchor="middle" fill="#475569">la elección ve el ruido</text>
+<rect x="700" y="110" width="270" height="200" rx="10" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+<text x="835" y="142" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">3. El futuro juzga</text>
+<text x="835" y="176" font-size="16" text-anchor="middle" fill="#0f172a">1000 tiradas nuevas</text>
+<text x="835" y="202" font-size="15" text-anchor="middle" fill="#475569">se evalúa solo la</text>
+<text x="835" y="226" font-size="15" text-anchor="middle" fill="#475569">regla elegida</text>
+<text x="835" y="250" font-size="15" text-anchor="middle" fill="#475569">sin retoques</text>
+<text x="835" y="286" font-size="15" text-anchor="middle" fill="#475569">el ruido ya no coincide</text>
+<line x1="302" y1="210" x2="362" y2="210" stroke="#334155" stroke-width="4"/>
+<polygon points="362,200 380,210 362,220" fill="#334155"/>
+<line x1="637" y1="210" x2="697" y2="210" stroke="#334155" stroke-width="4"/>
+<polygon points="697,200 715,210 697,220" fill="#334155"/>
+<rect x="30" y="350" width="940" height="150" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="382" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Resultado de repetir el experimento con 300 conjuntos de datos</text>
+<text x="60" y="420" font-size="16" fill="#0f172a">Mejor regla en el pasado: resultado medio de +37,9 (entre +8 y +108)</text>
+<text x="60" y="448" font-size="16" fill="#0f172a">La misma regla en el futuro: resultado medio de -24,1, con resultado positivo en 64 de 300</text>
+<text x="60" y="476" font-size="16" fill="#0f172a">Pérdida esperada de cualquier regla en 1000 tiradas: -27,0</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#475569">La ventaja aparente del pasado es el premio al azar más afortunado, no una propiedad de la regla.</text>
+</svg>

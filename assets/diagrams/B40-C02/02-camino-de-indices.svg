@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>La regla de Fibonacci como un camino sobre los índices</title>
+<desc>Nodos para el índice i de la apuesta, de 1 a 6, con la apuesta correspondiente y el neto acumulado, que siempre vale 1 menos F(i+1). Perder avanza un índice; ganar retrocede dos. Ganar desde i igual a 1 termina el ciclo con neto más 1 y desde i igual a 2 termina con neto 0.</desc>
+<defs>
+<marker id="r" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#b91c1c"/></marker>
+<marker id="g" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#15803d"/></marker>
+</defs>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Perder avanza un paso, ganar retrocede dos</text>
+<text x="500" y="68" font-size="16" text-anchor="middle" fill="#475569">Invariante: el neto del ciclo es siempre 1 menos el número de Fibonacci F(i+1)</text>
+<rect x="26" y="300" width="88" height="80" rx="10" fill="#e2e8f0" stroke="#334155"/>
+<text x="70" y="333" font-size="15" text-anchor="middle" fill="#0f172a">ciclo fin</text>
+<text x="70" y="358" font-size="15" text-anchor="middle" fill="#0f172a" font-weight="bold">neto +1</text>
+<rect x="141" y="300" width="88" height="80" rx="10" fill="#e2e8f0" stroke="#334155"/>
+<text x="185" y="333" font-size="15" text-anchor="middle" fill="#0f172a">ciclo fin</text>
+<text x="185" y="358" font-size="15" text-anchor="middle" fill="#0f172a" font-weight="bold">neto 0</text>
+<rect x="256" y="300" width="88" height="80" rx="10" fill="#bae6fd" stroke="#334155"/>
+<text x="300" y="323" font-size="15" text-anchor="middle" fill="#0f172a" font-weight="bold">i = 1</text>
+<text x="300" y="345" font-size="15" text-anchor="middle" fill="#0f172a">apuesta 1</text>
+<text x="300" y="367" font-size="15" text-anchor="middle" fill="#0f172a">neto 0</text>
+<line x1="344" y1="350" x2="369" y2="350" stroke="#b91c1c" stroke-width="3" marker-end="url(#r)"/>
+<rect x="371" y="300" width="88" height="80" rx="10" fill="#bae6fd" stroke="#334155"/>
+<text x="415" y="323" font-size="15" text-anchor="middle" fill="#0f172a" font-weight="bold">i = 2</text>
+<text x="415" y="345" font-size="15" text-anchor="middle" fill="#0f172a">apuesta 1</text>
+<text x="415" y="367" font-size="15" text-anchor="middle" fill="#0f172a">neto −1</text>
+<line x1="459" y1="350" x2="484" y2="350" stroke="#b91c1c" stroke-width="3" marker-end="url(#r)"/>
+<rect x="486" y="300" width="88" height="80" rx="10" fill="#bae6fd" stroke="#334155"/>
+<text x="530" y="323" font-size="15" text-anchor="middle" fill="#0f172a" font-weight="bold">i = 3</text>
+<text x="530" y="345" font-size="15" text-anchor="middle" fill="#0f172a">apuesta 2</text>
+<text x="530" y="367" font-size="15" text-anchor="middle" fill="#0f172a">neto −2</text>
+<line x1="574" y1="350" x2="599" y2="350" stroke="#b91c1c" stroke-width="3" marker-end="url(#r)"/>
+<rect x="601" y="300" width="88" height="80" rx="10" fill="#bae6fd" stroke="#334155"/>
+<text x="645" y="323" font-size="15" text-anchor="middle" fill="#0f172a" font-weight="bold">i = 4</text>
+<text x="645" y="345" font-size="15" text-anchor="middle" fill="#0f172a">apuesta 3</text>
+<text x="645" y="367" font-size="15" text-anchor="middle" fill="#0f172a">neto −4</text>
+<line x1="689" y1="350" x2="714" y2="350" stroke="#b91c1c" stroke-width="3" marker-end="url(#r)"/>
+<rect x="716" y="300" width="88" height="80" rx="10" fill="#bae6fd" stroke="#334155"/>
+<text x="760" y="323" font-size="15" text-anchor="middle" fill="#0f172a" font-weight="bold">i = 5</text>
+<text x="760" y="345" font-size="15" text-anchor="middle" fill="#0f172a">apuesta 5</text>
+<text x="760" y="367" font-size="15" text-anchor="middle" fill="#0f172a">neto −7</text>
+<line x1="804" y1="350" x2="829" y2="350" stroke="#b91c1c" stroke-width="3" marker-end="url(#r)"/>
+<rect x="831" y="300" width="88" height="80" rx="10" fill="#bae6fd" stroke="#334155"/>
+<text x="875" y="323" font-size="15" text-anchor="middle" fill="#0f172a" font-weight="bold">i = 6</text>
+<text x="875" y="345" font-size="15" text-anchor="middle" fill="#0f172a">apuesta 8</text>
+<text x="875" y="367" font-size="15" text-anchor="middle" fill="#0f172a">neto −12</text>
+<path d="M 280 300 Q 185.0 190 90 298" fill="none" stroke="#15803d" stroke-width="3" marker-end="url(#g)"/>
+<path d="M 395 300 Q 300.0 190 205 298" fill="none" stroke="#15803d" stroke-width="3" marker-end="url(#g)"/>
+<path d="M 510 300 Q 415.0 190 320 298" fill="none" stroke="#15803d" stroke-width="3" marker-end="url(#g)"/>
+<path d="M 625 300 Q 530.0 190 435 298" fill="none" stroke="#15803d" stroke-width="3" marker-end="url(#g)"/>
+<path d="M 740 300 Q 645.0 190 550 298" fill="none" stroke="#15803d" stroke-width="3" marker-end="url(#g)"/>
+<path d="M 855 300 Q 760.0 190 665 298" fill="none" stroke="#15803d" stroke-width="3" marker-end="url(#g)"/>
+<line x1="150" y1="470" x2="200" y2="470" stroke="#b91c1c" stroke-width="3" marker-end="url(#r)"/>
+<text x="210" y="476" font-size="16" fill="#0f172a">pierde: pasa al índice siguiente</text>
+<path d="M 520 480 Q 545 450 570 480" fill="none" stroke="#15803d" stroke-width="3" marker-end="url(#g)"/>
+<text x="585" y="476" font-size="16" fill="#0f172a">gana: retrocede dos índices</text>
+<text x="500" y="530" font-size="16" text-anchor="middle" fill="#475569">Todo ciclo que termina deja neto +1 o neto 0; nunca más.</text>
+</svg>
