@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Ingredientes para decidir el tamaño de muestra</title>
+<desc>Diagrama de flujo: cuatro decisiones de entrada (margen, confianza, variabilidad, población) alimentan la fórmula n cero; después se corrige por población finita, se multiplica por el efecto de diseño y se divide por la tasa de respuesta para obtener el número de unidades que hay que contactar.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">De las decisiones al número de unidades a contactar</text>
+<rect x="40" y="90" width="230" height="64" rx="8" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+<text x="155" y="129" font-size="18" text-anchor="middle" fill="#0f172a">Margen de error e</text>
+<rect x="40" y="180" width="230" height="64" rx="8" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+<text x="155" y="219" font-size="18" text-anchor="middle" fill="#0f172a">Confianza (valor z)</text>
+<rect x="40" y="270" width="230" height="64" rx="8" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+<text x="155" y="309" font-size="18" text-anchor="middle" fill="#0f172a">Variabilidad (p o σ)</text>
+<rect x="40" y="360" width="230" height="64" rx="8" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+<text x="155" y="399" font-size="18" text-anchor="middle" fill="#0f172a">Población N</text>
+<line x1="270" y1="122" x2="330" y2="250" stroke="#334155" stroke-width="2"/>
+<line x1="270" y1="212" x2="330" y2="260" stroke="#334155" stroke-width="2"/>
+<line x1="270" y1="302" x2="330" y2="285" stroke="#334155" stroke-width="2"/>
+<rect x="330" y="215" width="190" height="100" rx="8" fill="#fef3c7" stroke="#334155" stroke-width="2"/>
+<text x="425" y="255" font-size="18" text-anchor="middle" fill="#0f172a">Fórmula básica</text>
+<text x="425" y="285" font-size="16" text-anchor="middle" fill="#0f172a">n0 = z² p(1−p) / e²</text>
+<line x1="520" y1="265" x2="560" y2="265" stroke="#334155" stroke-width="2"/>
+<rect x="560" y="215" width="190" height="100" rx="8" fill="#fef3c7" stroke="#334155" stroke-width="2"/>
+<text x="655" y="255" font-size="18" text-anchor="middle" fill="#0f172a">Corrección finita</text>
+<text x="655" y="285" font-size="16" text-anchor="middle" fill="#0f172a">n = n0 / (1+(n0−1)/N)</text>
+<line x1="270" y1="392" x2="655" y2="392" stroke="#334155" stroke-width="2"/>
+<line x1="655" y1="392" x2="655" y2="315" stroke="#334155" stroke-width="2"/>
+<line x1="750" y1="265" x2="790" y2="265" stroke="#334155" stroke-width="2"/>
+<rect x="790" y="140" width="180" height="100" rx="8" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="880" y="180" font-size="18" text-anchor="middle" fill="#0f172a">× efecto de</text>
+<text x="880" y="208" font-size="18" text-anchor="middle" fill="#0f172a">diseño (deff)</text>
+<line x1="880" y1="240" x2="880" y2="290" stroke="#334155" stroke-width="2"/>
+<rect x="790" y="290" width="180" height="100" rx="8" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="880" y="330" font-size="18" text-anchor="middle" fill="#0f172a">÷ tasa de</text>
+<text x="880" y="358" font-size="18" text-anchor="middle" fill="#0f172a">respuesta</text>
+<line x1="880" y1="390" x2="880" y2="440" stroke="#334155" stroke-width="2"/>
+<rect x="690" y="440" width="280" height="64" rx="8" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="830" y="479" font-size="18" text-anchor="middle" fill="#0f172a">Unidades a contactar</text>
+<text x="330" y="500" font-size="16" fill="#475569">Cada ingrediente es una decisión, no un dato.</text>
+</svg>

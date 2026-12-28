@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>El jackknife acierta con la media y falla con la mediana</title>
+<desc>Barras para muestras de 30 datos y 300 repeticiones. Media: desviación real 0,1806 y error jackknife promedio 0,1814. Mediana: desviación real 0,2157, error jackknife promedio 0,2364 y variación del error jackknife entre muestras 0,2281.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">El jackknife acierta con la media y falla con la mediana</text>
+<text x="500" y="68" font-size="16" text-anchor="middle" fill="#475569">Al omitir un dato la mediana toma solo dos valores distintos, y eso vuelve ruidosa la estimación</text>
+<line x1="50" y1="450" x2="950" y2="450" stroke="#334155" stroke-width="2"/>
+<rect x="70" y="233" width="130" height="217" fill="#34d399" stroke="#334155" stroke-width="1"/>
+<text x="135" y="263" font-size="18" text-anchor="middle" fill="#0f172a">0,1806</text>
+<text x="135" y="480" font-size="15" text-anchor="middle" fill="#0f172a">Media: real</text>
+<rect x="230" y="232" width="130" height="218" fill="#38bdf8" stroke="#334155" stroke-width="1"/>
+<text x="295" y="262" font-size="18" text-anchor="middle" fill="#0f172a">0,1814</text>
+<text x="295" y="480" font-size="15" text-anchor="middle" fill="#0f172a">Media: jackknife</text>
+<rect x="470" y="191" width="130" height="259" fill="#34d399" stroke="#334155" stroke-width="1"/>
+<text x="535" y="221" font-size="18" text-anchor="middle" fill="#0f172a">0,2157</text>
+<text x="535" y="480" font-size="15" text-anchor="middle" fill="#0f172a">Mediana: real</text>
+<rect x="630" y="166" width="130" height="284" fill="#38bdf8" stroke="#334155" stroke-width="1"/>
+<text x="695" y="196" font-size="18" text-anchor="middle" fill="#0f172a">0,2364</text>
+<text x="695" y="480" font-size="15" text-anchor="middle" fill="#0f172a">Mediana: jackknife</text>
+<rect x="790" y="176" width="130" height="274" fill="#f87171" stroke="#334155" stroke-width="1"/>
+<text x="855" y="206" font-size="18" text-anchor="middle" fill="#0f172a">0,2281</text>
+<text x="855" y="480" font-size="15" text-anchor="middle" fill="#0f172a">Variación del jackknife</text>
+<text x="500" y="525" font-size="16" text-anchor="middle" fill="#475569">Con la mediana el error jackknife promedia bien, pero varía entre muestras tanto como su valor.</text>
+</svg>

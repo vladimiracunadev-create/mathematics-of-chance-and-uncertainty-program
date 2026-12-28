@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Factor de corrección sqrt(1 - f) según la fracción de muestreo</title>
+<desc>Seis barras verticales con el factor por el que se multiplica el error estándar: f=0,01 da 0,9950; f=0,05 da 0,9747; f=0,10 da 0,9487; f=0,20 da 0,8944; f=0,50 da 0,7071; f=0,90 da 0,3162.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Factor de corrección sqrt(1 - f) según la fracción de muestreo</text>
+<text x="500" y="68" font-size="16" text-anchor="middle" fill="#475569">Con f hasta 0,10 el error estándar casi no cambia; solo cerca del censo cae de verdad</text>
+<line x1="100" y1="480" x2="940" y2="480" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="120" x2="940" y2="120" stroke="#94a3b8" stroke-width="1" stroke-dasharray="6 4"/>
+<text x="92" y="126" font-size="16" text-anchor="end" fill="#475569">1</text>
+<rect x="130" y="122" width="100" height="358" fill="#38bdf8" stroke="#334155" stroke-width="1"/>
+<text x="180" y="114" font-size="18" text-anchor="middle" fill="#0f172a">0,9950</text>
+<text x="180" y="508" font-size="18" text-anchor="middle" fill="#0f172a">f = 0,01</text>
+<rect x="265" y="129" width="100" height="351" fill="#38bdf8" stroke="#334155" stroke-width="1"/>
+<text x="315" y="121" font-size="18" text-anchor="middle" fill="#0f172a">0,9747</text>
+<text x="315" y="508" font-size="18" text-anchor="middle" fill="#0f172a">f = 0,05</text>
+<rect x="400" y="138" width="100" height="342" fill="#38bdf8" stroke="#334155" stroke-width="1"/>
+<text x="450" y="130" font-size="18" text-anchor="middle" fill="#0f172a">0,9487</text>
+<text x="450" y="508" font-size="18" text-anchor="middle" fill="#0f172a">f = 0,10</text>
+<rect x="535" y="158" width="100" height="322" fill="#34d399" stroke="#334155" stroke-width="1"/>
+<text x="585" y="150" font-size="18" text-anchor="middle" fill="#0f172a">0,8944</text>
+<text x="585" y="508" font-size="18" text-anchor="middle" fill="#0f172a">f = 0,20</text>
+<rect x="670" y="225" width="100" height="255" fill="#fbbf24" stroke="#334155" stroke-width="1"/>
+<text x="720" y="217" font-size="18" text-anchor="middle" fill="#0f172a">0,7071</text>
+<text x="720" y="508" font-size="18" text-anchor="middle" fill="#0f172a">f = 0,50</text>
+<rect x="805" y="366" width="100" height="114" fill="#f87171" stroke="#334155" stroke-width="1"/>
+<text x="855" y="358" font-size="18" text-anchor="middle" fill="#0f172a">0,3162</text>
+<text x="855" y="508" font-size="18" text-anchor="middle" fill="#0f172a">f = 0,90</text>
+<text x="500" y="540" font-size="16" text-anchor="middle" fill="#475569">Si n es menos de la décima parte de N, ignorar el factor cambia el error estándar menos de un 5 %.</text>
+</svg>

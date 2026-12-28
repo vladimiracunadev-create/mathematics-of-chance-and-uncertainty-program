@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Media estimada con y sin pesos frente al valor real</title>
+<desc>Eje horizontal de 75 a 105. El valor real es 96,331. La media sin pesos promedia 80,244 con un desvío de 1,246 y queda lejos del valor real. La media ponderada promedia 96,311 con un desvío de 1,832 y queda sobre el valor real. Las barras horizontales cubren más y menos dos desvíos.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Sesgo contra variabilidad</text>
+<text x="500" y="72" font-size="16" text-anchor="middle" fill="#475569">3.000 repeticiones; punto = promedio de las estimaciones, barra = más y menos dos desvíos</text>
+<line x1="100" y1="400" x2="900" y2="400" stroke="#334155" stroke-width="2"/>
+<g stroke="#334155" stroke-width="1">
+<line x1="100" y1="394" x2="100" y2="406"/><line x1="233" y1="394" x2="233" y2="406"/><line x1="367" y1="394" x2="367" y2="406"/><line x1="500" y1="394" x2="500" y2="406"/><line x1="633" y1="394" x2="633" y2="406"/><line x1="767" y1="394" x2="767" y2="406"/><line x1="900" y1="394" x2="900" y2="406"/>
+</g>
+<g font-size="16" text-anchor="middle" fill="#0f172a">
+<text x="100" y="430">75</text><text x="233" y="430">80</text><text x="367" y="430">85</text><text x="500" y="430">90</text><text x="633" y="430">95</text><text x="767" y="430">100</text><text x="900" y="430">105</text>
+</g>
+<line x1="669" y1="110" x2="669" y2="400" stroke="#15803d" stroke-width="3" stroke-dasharray="8 5"/>
+<text x="669" y="104" font-size="16" text-anchor="middle" fill="#15803d">valor real 96,33</text>
+<text x="90" y="215" font-size="18" text-anchor="end" fill="#0f172a">Sin pesos</text>
+<line x1="174" y1="210" x2="306" y2="210" stroke="#b91c1c" stroke-width="5"/>
+<circle cx="240" cy="210" r="10" fill="#ef4444" stroke="#7f1d1d" stroke-width="2"/>
+<text x="240" y="245" font-size="16" text-anchor="middle" fill="#0f172a">80,24</text>
+<text x="90" y="315" font-size="18" text-anchor="end" fill="#0f172a">Con pesos</text>
+<line x1="571" y1="310" x2="766" y2="310" stroke="#0369a1" stroke-width="5"/>
+<circle cx="668" cy="310" r="10" fill="#38bdf8" stroke="#0c4a6e" stroke-width="2"/>
+<text x="668" y="345" font-size="16" text-anchor="middle" fill="#0f172a">96,31</text>
+<text x="500" y="490" font-size="16" text-anchor="middle" fill="#475569">Ponderar elimina un sesgo de 16 puntos a cambio de algo más de desvío (1,83 frente a 1,25).</text>
+</svg>

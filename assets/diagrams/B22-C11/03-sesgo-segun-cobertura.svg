@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Sesgo de cobertura según la cobertura del marco</title>
+<desc>Recta decreciente en valor absoluto: el sesgo de cobertura es igual a uno menos la cobertura por la diferencia entre cubiertos y no cubiertos, que vale menos 19,95. Con cobertura 0,5 el sesgo es cerca de menos 10; con 0,837 es menos 3,24; con 0,9 es menos 2,0; con cobertura total es cero.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">El sesgo crece con lo que falta y con cuánto difiere lo que falta</text>
+<line x1="100" y1="140" x2="900" y2="140" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="140" x2="100" y2="450" stroke="#334155" stroke-width="2"/>
+<text x="90" y="146" font-size="16" text-anchor="end" fill="#0f172a">0</text>
+<text x="90" y="296" font-size="16" text-anchor="end" fill="#0f172a">−5</text>
+<text x="90" y="446" font-size="16" text-anchor="end" fill="#0f172a">−10</text>
+<line x1="100" y1="290" x2="880" y2="290" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="100" y1="440" x2="880" y2="440" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="100" y1="439" x2="880" y2="140" stroke="#0ea5e9" stroke-width="4"/>
+<circle cx="626" cy="237" r="9" fill="#f97316" stroke="#0f172a"/>
+<text x="640" y="272" font-size="18" fill="#0f172a">c = 0,837: sesgo −3,24</text>
+<circle cx="724" cy="200" r="9" fill="#16a34a" stroke="#0f172a"/>
+<text x="740" y="190" font-size="18" fill="#0f172a">c = 0,9: −2,0</text>
+<text x="100" y="475" font-size="16" text-anchor="middle" fill="#0f172a">0,5</text>
+<text x="490" y="475" font-size="16" text-anchor="middle" fill="#0f172a">0,75</text>
+<text x="880" y="475" font-size="16" text-anchor="middle" fill="#0f172a">1</text>
+<text x="490" y="500" font-size="16" text-anchor="middle" fill="#0f172a">cobertura del marco c</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#475569">Con la diferencia fija de −19,95 entre cubiertos y no cubiertos, cada punto de cobertura perdido cuesta 0,2 unidades.</text>
+</svg>

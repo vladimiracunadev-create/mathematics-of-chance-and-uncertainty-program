@@ -3,9 +3,9 @@
 
 # 📘 Bloque 24 — Inferencia bayesiana
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 510 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 534 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-510-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-534-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -123,29 +123,29 @@ Observa que esta segunda figura es independiente de cualquier modelo concreto. S
 <!-- clases:inicio -->
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
-| [B24-C01 — Prior](B24-C01.md) | 📝 ficha (por desarrollar) | B17, B18 |
-| [B24-C02 — Verosimilitud](B24-C02.md) | 📝 ficha (por desarrollar) | B17, B18 |
-| [B24-C03 — Posterior](B24-C03.md) | 📝 ficha (por desarrollar) | B17, B18 |
-| [B24-C04 — Conjugación](B24-C04.md) | 📝 ficha (por desarrollar) | B17, B18 |
-| [B24-C05 — Beta-binomial](B24-C05.md) | 📝 ficha (por desarrollar) | B17, B18 |
+| [B24-C01 — Prior](B24-C01.md) | ✅ desarrollada | B17, B18 |
+| [B24-C02 — Verosimilitud](B24-C02.md) | ✅ desarrollada | B17, B18 |
+| [B24-C03 — Posterior](B24-C03.md) | ✅ desarrollada | B17, B18 |
+| [B24-C04 — Conjugación](B24-C04.md) | ✅ desarrollada | B17, B18 |
+| [B24-C05 — Beta-binomial](B24-C05.md) | ✅ desarrollada | B17, B18 |
 | [B24-C06 — Predictiva](B24-C06.md) | 📝 ficha (por desarrollar) | B17, B18 |
 | [B24-C07 — Intervalos creíbles](B24-C07.md) | 📝 ficha (por desarrollar) | B17, B18 |
-| [B24-C08 — MCMC](B24-C08.md) | 📝 ficha (por desarrollar) | B17, B18 |
-| [B24-C09 — Sensibilidad](B24-C09.md) | 📝 ficha (por desarrollar) | B17, B18 |
-| [B24-C10 — Comparación de modelos](B24-C10.md) | 📝 ficha (por desarrollar) | B17, B18 |
-| [B24-C11 — Priors informativas y débiles](B24-C11.md) | 📝 ficha (por desarrollar) | B17, B18 |
-| [B24-C12 — Priors impropias y posterior propia](B24-C12.md) | 📝 ficha (por desarrollar) | B17, B18 |
-| [B24-C13 — Modelo normal-normal](B24-C13.md) | 📝 ficha (por desarrollar) | B17, B18 |
+| [B24-C08 — MCMC](B24-C08.md) | ✅ desarrollada | B17, B18 |
+| [B24-C09 — Sensibilidad](B24-C09.md) | ✅ desarrollada | B17, B18 |
+| [B24-C10 — Comparación de modelos](B24-C10.md) | ✅ desarrollada | B17, B18 |
+| [B24-C11 — Priors informativas y débiles](B24-C11.md) | ✅ desarrollada | B17, B18 |
+| [B24-C12 — Priors impropias y posterior propia](B24-C12.md) | ✅ desarrollada | B17, B18 |
+| [B24-C13 — Modelo normal-normal](B24-C13.md) | ✅ desarrollada | B17, B18 |
 | [B24-C14 — Modelo Gamma-Poisson](B24-C14.md) | 📝 ficha (por desarrollar) | B17, B18 |
-| [B24-C15 — Modelos jerárquicos y pooling parcial](B24-C15.md) | 📝 ficha (por desarrollar) | B17, B18 |
-| [B24-C16 — Posterior predictiva](B24-C16.md) | 📝 ficha (por desarrollar) | B17, B18 |
-| [B24-C17 — Chequeos predictivos previos](B24-C17.md) | 📝 ficha (por desarrollar) | B17, B18 |
-| [B24-C18 — Chequeos predictivos posteriores](B24-C18.md) | 📝 ficha (por desarrollar) | B17, B18 |
+| [B24-C15 — Modelos jerárquicos y pooling parcial](B24-C15.md) | ✅ desarrollada | B17, B18 |
+| [B24-C16 — Posterior predictiva](B24-C16.md) | ✅ desarrollada | B17, B18 |
+| [B24-C17 — Chequeos predictivos previos](B24-C17.md) | ✅ desarrollada | B17, B18 |
+| [B24-C18 — Chequeos predictivos posteriores](B24-C18.md) | ✅ desarrollada | B17, B18 |
 | [B24-C19 — Integración numérica](B24-C19.md) | 📝 ficha (por desarrollar) | B17, B18 |
 | [B24-C20 — Metropolis-Hastings](B24-C20.md) | 📝 ficha (por desarrollar) | B17, B18 |
 | [B24-C21 — Gibbs sampling](B24-C21.md) | 📝 ficha (por desarrollar) | B17, B18 |
-| [B24-C22 — Hamiltonian Monte Carlo](B24-C22.md) | 📝 ficha (por desarrollar) | B17, B18 |
-| [B24-C23 — Diagnósticos R-hat y ESS](B24-C23.md) | 📝 ficha (por desarrollar) | B17, B18 |
+| [B24-C22 — Hamiltonian Monte Carlo](B24-C22.md) | ✅ desarrollada | B17, B18 |
+| [B24-C23 — Diagnósticos R-hat y ESS](B24-C23.md) | ✅ desarrollada | B17, B18 |
 | [B24-C24 — Inferencia variacional](B24-C24.md) | 📝 ficha (por desarrollar) | B17, B18 |
 | [B24-C25 — Factores de Bayes y límites](B24-C25.md) | 📝 ficha (por desarrollar) | B17, B18 |
 | [B24-C26 — LOO y WAIC](B24-C26.md) | 📝 ficha (por desarrollar) | B17, B18 |

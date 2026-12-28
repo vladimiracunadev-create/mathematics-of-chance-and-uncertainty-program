@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Dos series con la misma dispersión y distinto orden</title>
+<desc>Dos trayectorias sintéticas de 60 puntos. Arriba, una serie con dependencia positiva (autorregresiva con coeficiente 0,7) que se mueve en rachas largas. Abajo, valores independientes con dispersión parecida, que saltan sin memoria.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Dos series con la misma dispersión y distinto orden</text>
+<text x="500" y="68" font-size="16" text-anchor="middle" fill="#475569">Arriba: dependencia (coeficiente 0,7). Abajo: independencia. Misma dispersión marginal</text>
+<line x1="80" y1="215" x2="950" y2="215" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="80" y1="410" x2="950" y2="410" stroke="#cbd5e1" stroke-width="1"/>
+<polyline points="80.0,206.7 94.5,208.3 109.0,226.1 123.5,209.1 138.0,211.5 152.5,227.4 167.0,222.5 181.5,220.5 196.0,213.2 210.5,223.2 225.0,217.8 239.5,219.9 254.0,192.1 268.5,204.8 283.0,186.8 297.5,196.5 312.0,183.5 326.5,154.9 341.0,179.2 355.5,187.5 370.0,210.5 384.5,223.4 399.0,230.0 413.5,224.0 428.0,206.1 442.5,194.1 457.0,208.3 471.5,207.9 486.0,233.9 500.5,218.7 515.0,221.5 529.5,237.2 544.0,242.4 558.5,224.8 573.0,220.3 587.5,208.2 602.0,217.5 616.5,214.2 631.0,218.3 645.5,242.1 660.0,236.6 674.5,232.3 689.0,238.3 703.5,218.5 718.0,182.5 732.5,169.1 747.0,182.1 761.5,210.9 776.0,215.1 790.5,225.3 805.0,219.7 819.5,198.9 834.0,204.7 848.5,230.8 863.0,204.0 877.5,206.4 892.0,186.8 906.5,209.6 921.0,170.5 935.5,203.7" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+<polyline points="80.0,406.9 94.5,391.5 109.0,468.7 123.5,428.0 138.0,446.3 152.5,370.9 167.0,394.1 181.5,431.8 196.0,449.7 210.5,449.8 225.0,406.1 239.5,428.3 254.0,401.7 268.5,422.2 283.0,448.7 297.5,368.8 312.0,398.9 326.5,425.9 341.0,417.8 355.5,380.1 370.0,391.3 384.5,438.4 399.0,376.7 413.5,424.1 428.0,396.9 442.5,437.5 457.0,425.3 471.5,392.0 486.0,437.4 500.5,408.3 515.0,400.7 529.5,425.1 544.0,376.9 558.5,394.8 573.0,413.1 587.5,386.9 602.0,378.7 616.5,381.7 631.0,412.8 645.5,391.6 660.0,401.1 674.5,435.0 689.0,418.0 703.5,363.8 718.0,428.1 732.5,398.9 747.0,371.4 761.5,418.5 776.0,410.3 790.5,427.0 805.0,398.3 819.5,437.8 834.0,399.7 848.5,428.8 863.0,402.3 877.5,449.0 892.0,434.9 906.5,388.9 921.0,396.6 935.5,479.4" fill="none" stroke="#dc2626" stroke-width="2.5"/>
+<text x="80" y="108" font-size="18" fill="#2563eb" font-weight="bold">Serie dependiente: rachas largas por encima y por debajo de la media</text>
+<text x="80" y="318" font-size="18" fill="#dc2626" font-weight="bold">Serie independiente: cada valor ignora al anterior</text>
+<text x="500" y="525" font-size="16" text-anchor="middle" fill="#475569">Remuestrear valores sueltos destruye las rachas y con ellas la información sobre la incertidumbre de la media.</text>
+</svg>

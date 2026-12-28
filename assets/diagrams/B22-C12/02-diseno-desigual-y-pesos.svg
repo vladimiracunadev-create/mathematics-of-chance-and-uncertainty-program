@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Diseño con probabilidades desiguales y sus pesos</title>
+<desc>Dos grupos de tres unidades. En el grupo A se elige una unidad, con probabilidad de inclusión 1 tercio y peso 3. En el grupo B se eligen dos, con probabilidad 2 tercios y peso 1,5. El total verdadero es 51; la esperanza del estimador con pesos es 51 y la del estimador sin pesos es 62.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Probabilidades distintas piden pesos distintos</text>
+<rect x="40" y="80" width="430" height="190" rx="8" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="255" y="112" font-size="20" text-anchor="middle" fill="#0c4a6e" font-weight="bold">Grupo A: valores 2, 3 y 4</text>
+<text x="255" y="148" font-size="18" text-anchor="middle" fill="#0f172a">se elige 1 de 3 unidades</text>
+<text x="255" y="180" font-size="18" text-anchor="middle" fill="#0f172a">probabilidad de inclusión 1/3</text>
+<text x="255" y="212" font-size="18" text-anchor="middle" fill="#0f172a">peso de cada unidad: 3</text>
+<rect x="530" y="80" width="430" height="190" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="745" y="112" font-size="20" text-anchor="middle" fill="#78350f" font-weight="bold">Grupo B: valores 10, 14 y 18</text>
+<text x="745" y="148" font-size="18" text-anchor="middle" fill="#0f172a">se eligen 2 de 3 unidades</text>
+<text x="745" y="180" font-size="18" text-anchor="middle" fill="#0f172a">probabilidad de inclusión 2/3</text>
+<text x="745" y="212" font-size="18" text-anchor="middle" fill="#0f172a">peso de cada unidad: 1,5</text>
+<text x="500" y="320" font-size="18" text-anchor="middle" fill="#0f172a">Total verdadero de las seis unidades: 51</text>
+<text x="300" y="380" font-size="18" text-anchor="end" fill="#0f172a">Verdad</text>
+<rect x="320" y="355" width="306" height="36" fill="#86efac" stroke="#334155"/>
+<text x="638" y="381" font-size="18" fill="#0f172a">51</text>
+<text x="300" y="430" font-size="18" text-anchor="end" fill="#0f172a">Con pesos 1/π</text>
+<rect x="320" y="405" width="306" height="36" fill="#38bdf8" stroke="#334155"/>
+<text x="638" y="431" font-size="18" fill="#0f172a">51</text>
+<text x="300" y="480" font-size="18" text-anchor="end" fill="#0f172a">Sin pesos</text>
+<rect x="320" y="455" width="372" height="36" fill="#f87171" stroke="#334155"/>
+<text x="704" y="481" font-size="18" fill="#0f172a">62</text>
+<text x="500" y="530" font-size="16" text-anchor="middle" fill="#475569">Esperanzas exactas sobre las 9 muestras posibles; el estimador sin pesos sobrestima en 11.</text>
+</svg>

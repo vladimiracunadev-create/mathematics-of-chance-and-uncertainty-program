@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Tres etapas de selección y producto de probabilidades</title>
+<desc>Cadena de tres etapas: comunas con probabilidad 0,2, manzanas dentro de la comuna con probabilidad 0,1 y viviendas dentro de la manzana con probabilidad 0,25. La probabilidad final es el producto, 0,005, y el peso de la vivienda es 200.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La probabilidad final es el producto de las etapas</text>
+<text x="500" y="72" font-size="16" text-anchor="middle" fill="#475569">Ejemplo sintético de una vivienda elegida en un diseño de tres etapas</text>
+<rect x="40" y="120" width="250" height="150" rx="10" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="165" y="158" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Etapa 1</text>
+<text x="165" y="190" font-size="18" text-anchor="middle" fill="#0f172a">se elige la comuna</text>
+<text x="165" y="232" font-size="22" text-anchor="middle" fill="#0c4a6e" font-weight="bold">p1 = 0,2</text>
+<rect x="375" y="120" width="250" height="150" rx="10" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="500" y="158" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Etapa 2</text>
+<text x="500" y="190" font-size="18" text-anchor="middle" fill="#0f172a">se elige la manzana</text>
+<text x="500" y="232" font-size="22" text-anchor="middle" fill="#14532d" font-weight="bold">p2 = 0,1</text>
+<rect x="710" y="120" width="250" height="150" rx="10" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="835" y="158" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Etapa 3</text>
+<text x="835" y="190" font-size="18" text-anchor="middle" fill="#0f172a">se elige la vivienda</text>
+<text x="835" y="232" font-size="22" text-anchor="middle" fill="#78350f" font-weight="bold">p3 = 0,25</text>
+<line x1="290" y1="195" x2="370" y2="195" stroke="#334155" stroke-width="3"/>
+<polygon points="375,195 361,187 361,203" fill="#334155"/>
+<line x1="625" y1="195" x2="705" y2="195" stroke="#334155" stroke-width="3"/>
+<polygon points="710,195 696,187 696,203" fill="#334155"/>
+<text x="330" y="180" font-size="16" text-anchor="middle" fill="#334155">dentro de</text>
+<text x="665" y="180" font-size="16" text-anchor="middle" fill="#334155">dentro de</text>
+<line x1="165" y1="270" x2="165" y2="330" stroke="#334155" stroke-width="2"/>
+<line x1="500" y1="270" x2="500" y2="330" stroke="#334155" stroke-width="2"/>
+<line x1="835" y1="270" x2="835" y2="330" stroke="#334155" stroke-width="2"/>
+<line x1="165" y1="330" x2="835" y2="330" stroke="#334155" stroke-width="2"/>
+<line x1="500" y1="330" x2="500" y2="360" stroke="#334155" stroke-width="2"/>
+<polygon points="500,368 492,354 508,354" fill="#334155"/>
+<rect x="200" y="372" width="600" height="80" rx="10" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+<text x="500" y="408" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">0,2 × 0,1 × 0,25 = 0,005</text>
+<text x="500" y="438" font-size="18" text-anchor="middle" fill="#0f172a">peso de la vivienda = 1 / 0,005 = 200</text>
+<text x="500" y="508" font-size="16" text-anchor="middle" fill="#475569">Cada vivienda elegida representa a 200 viviendas de la población, contándose a sí misma.</text>
+</svg>

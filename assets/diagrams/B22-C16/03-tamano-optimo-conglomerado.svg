@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Varianza relativa según el tamaño del conglomerado con presupuesto fijo</title>
+<desc>Curva de la varianza relativa de la media con presupuesto fijo de 10.000, costo 100 por conglomerado, 10 por persona y rho 0,05. El mínimo, 2,828, ocurre cerca de 14 personas por conglomerado. Con 5 personas la varianza vale 3,600 y con 50 personas 4,140.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Hay un tamaño de conglomerado que minimiza la varianza</text>
+<text x="500" y="72" font-size="16" text-anchor="middle" fill="#475569">Presupuesto 10.000; 100 por conglomerado visitado, 10 por persona entrevistada; ρ = 0,05</text>
+<line x1="100" y1="440" x2="900" y2="440" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="110" x2="100" y2="440" stroke="#334155" stroke-width="2"/>
+<g font-size="16" text-anchor="middle" fill="#0f172a">
+<text x="173" y="466">5</text><text x="318" y="466">15</text><text x="464" y="466">25</text><text x="609" y="466">35</text><text x="755" y="466">45</text>
+<text x="500" y="495" font-size="18">personas por conglomerado b</text>
+</g>
+<g font-size="16" text-anchor="end" fill="#0f172a">
+<text x="90" y="446">2,5</text><text x="90" y="366">3,0</text><text x="90" y="286">3,5</text><text x="90" y="206">4,0</text><text x="90" y="126">4,5</text>
+</g>
+<g stroke="#e2e8f0" stroke-width="1"><line x1="100" y1="360" x2="900" y2="360"/><line x1="100" y1="280" x2="900" y2="280"/><line x1="100" y1="200" x2="900" y2="200"/><line x1="100" y1="120" x2="900" y2="120"/></g>
+<polyline fill="none" stroke="#0369a1" stroke-width="3" points="173,264 202,335 231,367 260,382 289,387 318,387 347,383 376,376 405,368 435,358 464,347 493,336 522,324 551,311 580,298 609,285 638,271 667,257 696,243 725,229 755,214 784,200 813,185 842,170 871,155 900,140"/>
+<circle cx="300" cy="387" r="9" fill="#facc15" stroke="#854d0e" stroke-width="2"/>
+<text x="420" y="300" font-size="18" text-anchor="middle" fill="#0f172a">mínimo cerca de b = 14</text>
+<text x="420" y="322" font-size="16" text-anchor="middle" fill="#0f172a">varianza relativa 2,83</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#475569">Con conglomerados muy chicos se gasta en traslados; con muy grandes se repiten datos parecidos.</text>
+</svg>

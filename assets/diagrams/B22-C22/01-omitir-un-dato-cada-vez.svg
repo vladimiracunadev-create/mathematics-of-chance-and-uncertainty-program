@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Jackknife con cinco datos: se omite uno cada vez</title>
+<desc>Cinco datos 3, 5, 8, 10 y 14 con media 8. Al omitir cada uno, las medias restantes son 9,25; 8,75; 8,00; 7,50 y 6,50. Los seudovalores, 5 por 8 menos 4 por cada media, recuperan los datos originales.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Jackknife con cinco datos: se omite uno cada vez</text>
+<text x="500" y="68" font-size="16" text-anchor="middle" fill="#475569">Seudovalor = 5 × 8 − 4 × (media sin ese dato)</text>
+<rect x="60" y="110" width="150" height="70" fill="#bae6fd" stroke="#334155" stroke-width="1"/>
+<text x="135" y="155" font-size="26" text-anchor="middle" fill="#0f172a">3</text>
+<text x="135" y="215" font-size="16" text-anchor="middle" fill="#475569">se omite el 3</text>
+<rect x="60" y="235" width="150" height="70" fill="#fde68a" stroke="#334155" stroke-width="1"/>
+<text x="135" y="278" font-size="22" text-anchor="middle" fill="#0f172a">media 9,25</text>
+<rect x="60" y="340" width="150" height="70" fill="#bbf7d0" stroke="#334155" stroke-width="1"/>
+<text x="135" y="383" font-size="22" text-anchor="middle" fill="#0f172a">seudovalor 3</text>
+<rect x="240" y="110" width="150" height="70" fill="#bae6fd" stroke="#334155" stroke-width="1"/>
+<text x="315" y="155" font-size="26" text-anchor="middle" fill="#0f172a">5</text>
+<text x="315" y="215" font-size="16" text-anchor="middle" fill="#475569">se omite el 5</text>
+<rect x="240" y="235" width="150" height="70" fill="#fde68a" stroke="#334155" stroke-width="1"/>
+<text x="315" y="278" font-size="22" text-anchor="middle" fill="#0f172a">media 8,75</text>
+<rect x="240" y="340" width="150" height="70" fill="#bbf7d0" stroke="#334155" stroke-width="1"/>
+<text x="315" y="383" font-size="22" text-anchor="middle" fill="#0f172a">seudovalor 5</text>
+<rect x="420" y="110" width="150" height="70" fill="#bae6fd" stroke="#334155" stroke-width="1"/>
+<text x="495" y="155" font-size="26" text-anchor="middle" fill="#0f172a">8</text>
+<text x="495" y="215" font-size="16" text-anchor="middle" fill="#475569">se omite el 8</text>
+<rect x="420" y="235" width="150" height="70" fill="#fde68a" stroke="#334155" stroke-width="1"/>
+<text x="495" y="278" font-size="22" text-anchor="middle" fill="#0f172a">media 8,00</text>
+<rect x="420" y="340" width="150" height="70" fill="#bbf7d0" stroke="#334155" stroke-width="1"/>
+<text x="495" y="383" font-size="22" text-anchor="middle" fill="#0f172a">seudovalor 8</text>
+<rect x="600" y="110" width="150" height="70" fill="#bae6fd" stroke="#334155" stroke-width="1"/>
+<text x="675" y="155" font-size="26" text-anchor="middle" fill="#0f172a">10</text>
+<text x="675" y="215" font-size="16" text-anchor="middle" fill="#475569">se omite el 10</text>
+<rect x="600" y="235" width="150" height="70" fill="#fde68a" stroke="#334155" stroke-width="1"/>
+<text x="675" y="278" font-size="22" text-anchor="middle" fill="#0f172a">media 7,50</text>
+<rect x="600" y="340" width="150" height="70" fill="#bbf7d0" stroke="#334155" stroke-width="1"/>
+<text x="675" y="383" font-size="22" text-anchor="middle" fill="#0f172a">seudovalor 10</text>
+<rect x="780" y="110" width="150" height="70" fill="#bae6fd" stroke="#334155" stroke-width="1"/>
+<text x="855" y="155" font-size="26" text-anchor="middle" fill="#0f172a">14</text>
+<text x="855" y="215" font-size="16" text-anchor="middle" fill="#475569">se omite el 14</text>
+<rect x="780" y="235" width="150" height="70" fill="#fde68a" stroke="#334155" stroke-width="1"/>
+<text x="855" y="278" font-size="22" text-anchor="middle" fill="#0f172a">media 6,50</text>
+<rect x="780" y="340" width="150" height="70" fill="#bbf7d0" stroke="#334155" stroke-width="1"/>
+<text x="855" y="383" font-size="22" text-anchor="middle" fill="#0f172a">seudovalor 14</text>
+<text x="500" y="450" font-size="18" text-anchor="middle" fill="#0f172a">Error estándar jackknife = 1,92354 = s / raíz de n: para la media coincide con la fórmula clásica</text>
+<text x="500" y="490" font-size="16" text-anchor="middle" fill="#475569">Arriba: datos. Centro: media sin ese dato. Abajo: seudovalor.</text>
+</svg>

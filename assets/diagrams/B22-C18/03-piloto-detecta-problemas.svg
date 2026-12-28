@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Probabilidad de que un piloto de conveniencia detecte un problema del cuestionario</title>
+<desc>Barras agrupadas para pilotos de 10, 20 y 30 personas. Para un problema que afecta al 5 por ciento: 0,401, 0,642 y 0,785. Para uno que afecta al 10 por ciento: 0,651, 0,878 y 0,958.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un uso legítimo: probar el cuestionario con pocas personas</text>
+<text x="500" y="72" font-size="16" text-anchor="middle" fill="#475569">Probabilidad de ver el problema al menos una vez = 1 − (1 − f)^n</text>
+<line x1="100" y1="440" x2="900" y2="440" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="130" x2="100" y2="440" stroke="#334155" stroke-width="2"/>
+<g font-size="16" text-anchor="end" fill="#0f172a">
+<text x="90" y="446">0</text><text x="90" y="344">0,33</text><text x="90" y="238">0,67</text><text x="90" y="136">1</text>
+</g>
+<g stroke="#e2e8f0" stroke-width="1"><line x1="100" y1="338" x2="900" y2="338"/><line x1="100" y1="232" x2="900" y2="232"/><line x1="100" y1="130" x2="900" y2="130"/></g>
+<rect x="170" y="316" width="90" height="124" fill="#94a3b8" stroke="#334155" stroke-width="1"/>
+<rect x="270" y="238" width="90" height="202" fill="#38bdf8" stroke="#334155" stroke-width="1"/>
+<rect x="400" y="241" width="90" height="199" fill="#94a3b8" stroke="#334155" stroke-width="1"/>
+<rect x="500" y="168" width="90" height="272" fill="#38bdf8" stroke="#334155" stroke-width="1"/>
+<rect x="630" y="197" width="90" height="243" fill="#94a3b8" stroke="#334155" stroke-width="1"/>
+<rect x="730" y="143" width="90" height="297" fill="#38bdf8" stroke="#334155" stroke-width="1"/>
+<g font-size="16" text-anchor="middle" fill="#0f172a">
+<text x="215" y="308">0,401</text><text x="315" y="230">0,651</text><text x="445" y="233">0,642</text><text x="545" y="160">0,878</text><text x="675" y="189">0,785</text><text x="775" y="135">0,958</text>
+</g>
+<g font-size="18" text-anchor="middle" fill="#0f172a">
+<text x="265" y="470">10 personas</text><text x="495" y="470">20 personas</text><text x="725" y="470">30 personas</text>
+</g>
+<rect x="640" y="85" width="18" height="18" fill="#94a3b8" stroke="#334155" stroke-width="1"/>
+<text x="666" y="100" font-size="16" fill="#0f172a">afecta al 5 %</text>
+<rect x="780" y="85" width="18" height="18" fill="#38bdf8" stroke="#334155" stroke-width="1"/>
+<text x="806" y="100" font-size="16" fill="#0f172a">afecta al 10 %</text>
+<text x="500" y="525" font-size="16" text-anchor="middle" fill="#475569">Sirve para encontrar fallos, no para medir cuántas personas los tienen.</text>
+</svg>
