@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Árbol de un juego secuencial y plan completo del segundo jugador</title>
+<desc>Árbol con una raíz donde el jugador A elige x, y o z. En cada rama el jugador B observa la elección y escoge izquierda o derecha, lo que da seis hojas. Debajo se indica que una estrategia de B es una respuesta para cada una de las tres ramas, por lo que B tiene 2 por 2 por 2 igual a 8 estrategias y el juego tiene 24 perfiles.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Una estrategia es un plan para todas las ramas</text>
+<rect x="440" y="65" width="120" height="44" rx="10" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="500" y="94" font-size="18" text-anchor="middle" fill="#0f172a">A elige</text>
+<line x1="470" y1="109" x2="190" y2="205" stroke="#334155" stroke-width="2"/>
+<line x1="500" y1="109" x2="500" y2="205" stroke="#334155" stroke-width="2"/>
+<line x1="530" y1="109" x2="810" y2="205" stroke="#334155" stroke-width="2"/>
+<text x="300" y="148" font-size="18" fill="#0f172a">x</text>
+<text x="512" y="165" font-size="18" fill="#0f172a">y</text>
+<text x="690" y="148" font-size="18" fill="#0f172a">z</text>
+<rect x="110" y="205" width="160" height="44" rx="10" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="190" y="234" font-size="18" text-anchor="middle" fill="#0f172a">B ve x y elige</text>
+<rect x="420" y="205" width="160" height="44" rx="10" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="500" y="234" font-size="18" text-anchor="middle" fill="#0f172a">B ve y y elige</text>
+<rect x="730" y="205" width="160" height="44" rx="10" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="810" y="234" font-size="18" text-anchor="middle" fill="#0f172a">B ve z y elige</text>
+<line x1="165" y1="249" x2="110" y2="330" stroke="#334155" stroke-width="2"/>
+<line x1="215" y1="249" x2="270" y2="330" stroke="#334155" stroke-width="2"/>
+<line x1="475" y1="249" x2="430" y2="330" stroke="#334155" stroke-width="2"/>
+<line x1="525" y1="249" x2="570" y2="330" stroke="#334155" stroke-width="2"/>
+<line x1="785" y1="249" x2="750" y2="330" stroke="#334155" stroke-width="2"/>
+<line x1="835" y1="249" x2="890" y2="330" stroke="#334155" stroke-width="2"/>
+<text x="118" y="290" font-size="16" text-anchor="end" fill="#0f172a">izq</text>
+<text x="262" y="290" font-size="16" fill="#0f172a">der</text>
+<text x="438" y="290" font-size="16" text-anchor="end" fill="#0f172a">izq</text>
+<text x="562" y="290" font-size="16" fill="#0f172a">der</text>
+<text x="742" y="290" font-size="16" text-anchor="end" fill="#0f172a">izq</text>
+<text x="898" y="290" font-size="16" fill="#0f172a">der</text>
+<rect x="50" y="330" width="120" height="44" rx="8" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="110" y="359" font-size="18" text-anchor="middle" fill="#0f172a">x, izq</text>
+<rect x="210" y="330" width="120" height="44" rx="8" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="270" y="359" font-size="18" text-anchor="middle" fill="#0f172a">x, der</text>
+<rect x="370" y="330" width="120" height="44" rx="8" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="430" y="359" font-size="18" text-anchor="middle" fill="#0f172a">y, izq</text>
+<rect x="510" y="330" width="120" height="44" rx="8" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="570" y="359" font-size="18" text-anchor="middle" fill="#0f172a">y, der</text>
+<rect x="690" y="330" width="120" height="44" rx="8" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="750" y="359" font-size="18" text-anchor="middle" fill="#0f172a">z, izq</text>
+<rect x="830" y="330" width="120" height="44" rx="8" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="890" y="359" font-size="18" text-anchor="middle" fill="#0f172a">z, der</text>
+<text x="500" y="425" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Un plan de B es una respuesta por cada nodo: (si x → der, si y → izq, si z → der)</text>
+<text x="500" y="458" font-size="18" text-anchor="middle" fill="#0f172a">Estrategias de A: 3. Estrategias de B: 2 × 2 × 2 = 8.</text>
+<text x="500" y="491" font-size="18" text-anchor="middle" fill="#0f172a">Perfiles de estrategias: 3 × 8 = 24, aunque solo hay 6 recorridos posibles.</text>
+<text x="500" y="530" font-size="16" text-anchor="middle" fill="#334155">El plan completo debe decir qué haría B también en las ramas que no se llegan a visitar.</text>
+</svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Cuatro capas de comprobación de la integridad de un feed</title>
+<desc>Cuatro filas: secuencia, estructura, rango y firma. Cada fila indica qué detecta y qué no puede detectar. La secuencia detecta huecos y duplicados; la estructura, campos ausentes; el rango, valores imposibles; la firma, alteraciones.</desc>
+<rect width="1000" height="560" fill="#f7f9fc"/>
+<text x="500" y="40" font-size="22" font-weight="bold" text-anchor="middle" fill="#1f2a44">Cada capa de comprobación ve lo que las otras no ven</text>
+<rect x="30" y="70" width="190" height="40" fill="#1f2a44"/>
+<rect x="220" y="70" width="380" height="40" fill="#1f2a44"/>
+<rect x="600" y="70" width="370" height="40" fill="#1f2a44"/>
+<text x="125" y="97" font-size="16" font-weight="bold" text-anchor="middle" fill="#ffffff">Capa</text>
+<text x="410" y="97" font-size="16" font-weight="bold" text-anchor="middle" fill="#ffffff">Qué detecta</text>
+<text x="785" y="97" font-size="16" font-weight="bold" text-anchor="middle" fill="#ffffff">Qué no detecta</text>
+<rect x="30" y="110" width="190" height="85" fill="#dbe7f5" stroke="#1a5fa8"/>
+<rect x="220" y="110" width="380" height="85" fill="#ffffff" stroke="#1a5fa8"/>
+<rect x="600" y="110" width="370" height="85" fill="#ffffff" stroke="#1a5fa8"/>
+<text x="125" y="160" font-size="17" font-weight="bold" text-anchor="middle" fill="#1f2a44">1. Secuencia</text>
+<text x="235" y="146" font-size="15" fill="#222">Huecos, duplicados y mensajes</text>
+<text x="235" y="168" font-size="15" fill="#222">fuera de orden por su número.</text>
+<text x="615" y="146" font-size="15" fill="#222">Un mensaje con número correcto</text>
+<text x="615" y="168" font-size="15" fill="#222">pero contenido absurdo.</text>
+<rect x="30" y="195" width="190" height="85" fill="#dff1e7" stroke="#2e8b57"/>
+<rect x="220" y="195" width="380" height="85" fill="#ffffff" stroke="#2e8b57"/>
+<rect x="600" y="195" width="370" height="85" fill="#ffffff" stroke="#2e8b57"/>
+<text x="125" y="245" font-size="17" font-weight="bold" text-anchor="middle" fill="#1f2a44">2. Estructura</text>
+<text x="235" y="231" font-size="15" fill="#222">Campos obligatorios ausentes,</text>
+<text x="235" y="253" font-size="15" fill="#222">tipos erróneos, formato roto.</text>
+<text x="615" y="231" font-size="15" fill="#222">Un valor bien formado pero</text>
+<text x="615" y="253" font-size="15" fill="#222">imposible, como el minuto 999.</text>
+<rect x="30" y="280" width="190" height="85" fill="#f6e8d8" stroke="#b5651d"/>
+<rect x="220" y="280" width="380" height="85" fill="#ffffff" stroke="#b5651d"/>
+<rect x="600" y="280" width="370" height="85" fill="#ffffff" stroke="#b5651d"/>
+<text x="125" y="330" font-size="17" font-weight="bold" text-anchor="middle" fill="#1f2a44">3. Rango</text>
+<text x="235" y="316" font-size="15" fill="#222">Valores fuera de lo posible:</text>
+<text x="235" y="338" font-size="15" fill="#222">minuto 999, marcador negativo.</text>
+<text x="615" y="316" font-size="15" fill="#222">Un valor posible pero falso,</text>
+<text x="615" y="338" font-size="15" fill="#222">como un gol que no ocurrió.</text>
+<rect x="30" y="365" width="190" height="85" fill="#f7dcdc" stroke="#c0392b"/>
+<rect x="220" y="365" width="380" height="85" fill="#ffffff" stroke="#c0392b"/>
+<rect x="600" y="365" width="370" height="85" fill="#ffffff" stroke="#c0392b"/>
+<text x="125" y="415" font-size="17" font-weight="bold" text-anchor="middle" fill="#1f2a44">4. Firma</text>
+<text x="235" y="401" font-size="15" fill="#222">Alteraciones del contenido en</text>
+<text x="235" y="423" font-size="15" fill="#222">tránsito, con CRC o con HMAC.</text>
+<text x="615" y="401" font-size="15" fill="#222">Un error de la propia fuente,</text>
+<text x="615" y="423" font-size="15" fill="#222">firmado correctamente.</text>
+<text x="500" y="495" font-size="16" text-anchor="middle" fill="#444">Ninguna capa prueba que el dato sea verdadero. Prueban que llegó completo y sin alterar.</text>
+<text x="500" y="525" font-size="16" text-anchor="middle" fill="#444">Datos sintéticos.</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Huecos en la secuencia de un flujo de eventos</title>
+<desc>Una fila de doce casillas numeradas del 1 al 12. Las casillas 4, 5 y 9 aparecen vacías en rojo porque no llegaron. Debajo se muestra cómo el receptor compara cada número recibido con el anterior y marca los rangos que faltan.</desc>
+<rect width="1000" height="560" fill="#f4f7fb"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#1d2b3a" font-weight="bold">El número de secuencia convierte una pérdida en un hueco visible</text>
+<text x="500" y="70" font-size="15" text-anchor="middle" fill="#3b4a5a">Datos ficticios: doce eventos emitidos, nueve recibidos</text>
+<g font-size="18" text-anchor="middle" fill="#1d2b3a" font-weight="bold">
+<rect x="40" y="110" width="66" height="66" fill="#d7ead7" stroke="#2f6b3a" stroke-width="2"/><text x="73" y="152">1</text>
+<rect x="116" y="110" width="66" height="66" fill="#d7ead7" stroke="#2f6b3a" stroke-width="2"/><text x="149" y="152">2</text>
+<rect x="192" y="110" width="66" height="66" fill="#d7ead7" stroke="#2f6b3a" stroke-width="2"/><text x="225" y="152">3</text>
+<rect x="268" y="110" width="66" height="66" fill="#fbe0dc" stroke="#c0392b" stroke-width="3" stroke-dasharray="7 5"/><text x="301" y="152" fill="#c0392b">4</text>
+<rect x="344" y="110" width="66" height="66" fill="#fbe0dc" stroke="#c0392b" stroke-width="3" stroke-dasharray="7 5"/><text x="377" y="152" fill="#c0392b">5</text>
+<rect x="420" y="110" width="66" height="66" fill="#d7ead7" stroke="#2f6b3a" stroke-width="2"/><text x="453" y="152">6</text>
+<rect x="496" y="110" width="66" height="66" fill="#d7ead7" stroke="#2f6b3a" stroke-width="2"/><text x="529" y="152">7</text>
+<rect x="572" y="110" width="66" height="66" fill="#d7ead7" stroke="#2f6b3a" stroke-width="2"/><text x="605" y="152">8</text>
+<rect x="648" y="110" width="66" height="66" fill="#fbe0dc" stroke="#c0392b" stroke-width="3" stroke-dasharray="7 5"/><text x="681" y="152" fill="#c0392b">9</text>
+<rect x="724" y="110" width="66" height="66" fill="#d7ead7" stroke="#2f6b3a" stroke-width="2"/><text x="757" y="152">10</text>
+<rect x="800" y="110" width="66" height="66" fill="#d7ead7" stroke="#2f6b3a" stroke-width="2"/><text x="833" y="152">11</text>
+<rect x="876" y="110" width="66" height="66" fill="#d7ead7" stroke="#2f6b3a" stroke-width="2"/><text x="909" y="152">12</text>
+</g>
+<text x="500" y="206" font-size="15" text-anchor="middle" fill="#3b4a5a">Verde: llegó. Rojo discontinuo: se emitió y no llegó.</text>
+<rect x="40" y="240" width="920" height="260" fill="#ffffff" stroke="#8a97a6" stroke-width="2" rx="8"/>
+<text x="500" y="278" font-size="19" text-anchor="middle" fill="#1d4e89" font-weight="bold">Regla del receptor: comparar cada seq con el anterior</text>
+<g font-size="16" fill="#1d2b3a">
+<text x="70" y="318">Llega 3 y después 6: la diferencia es 3, faltan 4 y 5.</text>
+<text x="70" y="348">Llega 8 y después 10: la diferencia es 2, falta 9.</text>
+<text x="70" y="378">Llega 10, 11, 12: diferencia de 1 en cada paso, sin hueco.</text>
+<text x="70" y="418" font-weight="bold">Huecos detectados: (4 a 5) y (9 a 9).</text>
+<text x="70" y="448" font-weight="bold">Petición de repetición: «dame de la 4 a la 5 y la 9».</text>
+<text x="70" y="478" fill="#9a5b13">Si el último número se pierde, el hueco al final no se ve hasta que llega algo más.</text>
+</g>
+</svg>

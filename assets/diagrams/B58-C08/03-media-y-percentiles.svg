@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Latencia: mediana, media, p95, p99 y promedio de p95 por minuto</title>
+<desc>Barras horizontales con la latencia en milisegundos: mediana 80,9; media 101,3; p95 global 179,3; promedio de los p95 por minuto 292,9; p99 667,8. El promedio de percentiles por minuto no coincide con el percentil global.</desc>
+<rect width="1000" height="560" fill="#f7f9fc"/>
+<text x="500" y="40" font-size="22" font-weight="bold" text-anchor="middle" fill="#1f2a44">Cinco cifras de latencia para el mismo feed</text>
+<line x1="250" y1="90" x2="250" y2="440" stroke="#333" stroke-width="2"/>
+<text x="240" y="132" font-size="16" text-anchor="end" fill="#222">Mediana</text>
+<text x="240" y="202" font-size="16" text-anchor="end" fill="#222">Media</text>
+<text x="240" y="272" font-size="16" text-anchor="end" fill="#222">p95 global</text>
+<text x="240" y="327" font-size="15" text-anchor="end" fill="#222">Promedio</text>
+<text x="240" y="347" font-size="15" text-anchor="end" fill="#222">de p95/min</text>
+<text x="240" y="412" font-size="16" text-anchor="end" fill="#222">p99</text>
+<rect x="250" y="110" width="81" height="34" fill="#4a7fc1"/>
+<rect x="250" y="180" width="101" height="34" fill="#4a7fc1"/>
+<rect x="250" y="250" width="179" height="34" fill="#1a5fa8"/>
+<rect x="250" y="320" width="293" height="34" fill="#b5651d"/>
+<rect x="250" y="390" width="668" height="34" fill="#c0392b"/>
+<text x="341" y="133" font-size="16" font-weight="bold" fill="#1f2a44">80,9 ms</text>
+<text x="361" y="203" font-size="16" font-weight="bold" fill="#1f2a44">101,3 ms</text>
+<text x="439" y="273" font-size="16" font-weight="bold" fill="#1f2a44">179,3 ms</text>
+<text x="553" y="343" font-size="16" font-weight="bold" fill="#1f2a44">292,9 ms</text>
+<text x="908" y="446" font-size="16" font-weight="bold" text-anchor="end" fill="#1f2a44">667,8 ms</text>
+<text x="500" y="485" font-size="16" text-anchor="middle" fill="#444">La media esconde la cola. Y el promedio de percentiles por minuto no es el percentil global.</text>
+<text x="500" y="515" font-size="16" text-anchor="middle" fill="#444">Escala: 1 píxel por milisegundo. 1.156 eventos aceptados, datos sintéticos.</text>
+</svg>

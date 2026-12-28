@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Cuatro anomalías en la secuencia recibida de 30 mensajes</title>
+<desc>Dos tiras con el orden de llegada. En la primera falta el mensaje 7 y el 12 llega dos veces. En la segunda el 21 llega antes que el 20 y el mensaje 25 trae el minuto 999. El conteo total es 30, igual al esperado, aunque el feed no es íntegro.</desc>
+<rect width="1000" height="560" fill="#f7f9fc"/>
+<text x="500" y="40" font-size="22" font-weight="bold" text-anchor="middle" fill="#1f2a44">Treinta mensajes recibidos, treinta esperados, y aun así hay fallos</text>
+<text x="60" y="95" font-size="17" font-weight="bold" fill="#1f2a44">Orden de llegada, mensajes 5 a 13</text>
+<rect x="60" y="110" width="80" height="60" fill="#4a7fc1"/>
+<rect x="150" y="110" width="80" height="60" fill="#4a7fc1"/>
+<rect x="240" y="110" width="80" height="60" fill="#f7f9fc" stroke="#c0392b" stroke-width="3" stroke-dasharray="8 5"/>
+<rect x="330" y="110" width="80" height="60" fill="#4a7fc1"/>
+<rect x="420" y="110" width="80" height="60" fill="#4a7fc1"/>
+<rect x="510" y="110" width="80" height="60" fill="#4a7fc1"/>
+<rect x="600" y="110" width="80" height="60" fill="#4a7fc1"/>
+<rect x="690" y="110" width="80" height="60" fill="#e0a526"/>
+<rect x="780" y="110" width="80" height="60" fill="#e0a526"/>
+<rect x="870" y="110" width="80" height="60" fill="#4a7fc1"/>
+<text x="100" y="148" font-size="20" font-weight="bold" text-anchor="middle" fill="#ffffff">5</text>
+<text x="190" y="148" font-size="20" font-weight="bold" text-anchor="middle" fill="#ffffff">6</text>
+<text x="280" y="148" font-size="20" font-weight="bold" text-anchor="middle" fill="#c0392b">7</text>
+<text x="370" y="148" font-size="20" font-weight="bold" text-anchor="middle" fill="#ffffff">8</text>
+<text x="460" y="148" font-size="20" font-weight="bold" text-anchor="middle" fill="#ffffff">9</text>
+<text x="550" y="148" font-size="20" font-weight="bold" text-anchor="middle" fill="#ffffff">10</text>
+<text x="640" y="148" font-size="20" font-weight="bold" text-anchor="middle" fill="#ffffff">11</text>
+<text x="730" y="148" font-size="20" font-weight="bold" text-anchor="middle" fill="#1f2a44">12</text>
+<text x="820" y="148" font-size="20" font-weight="bold" text-anchor="middle" fill="#1f2a44">12</text>
+<text x="910" y="148" font-size="20" font-weight="bold" text-anchor="middle" fill="#ffffff">13</text>
+<text x="280" y="200" font-size="16" font-weight="bold" text-anchor="middle" fill="#c0392b">hueco</text>
+<text x="280" y="222" font-size="15" text-anchor="middle" fill="#222">nunca llega</text>
+<text x="775" y="200" font-size="16" font-weight="bold" text-anchor="middle" fill="#8a6100">duplicado</text>
+<text x="775" y="222" font-size="15" text-anchor="middle" fill="#222">mismo número dos veces</text>
+<text x="60" y="290" font-size="17" font-weight="bold" fill="#1f2a44">Orden de llegada, mensajes 19 a 25</text>
+<rect x="60" y="305" width="110" height="60" fill="#4a7fc1"/>
+<rect x="190" y="305" width="110" height="60" fill="#7a5aa6"/>
+<rect x="320" y="305" width="110" height="60" fill="#7a5aa6"/>
+<rect x="450" y="305" width="110" height="60" fill="#4a7fc1"/>
+<rect x="580" y="305" width="110" height="60" fill="#4a7fc1"/>
+<rect x="710" y="305" width="110" height="60" fill="#4a7fc1"/>
+<rect x="840" y="305" width="110" height="60" fill="#c0392b"/>
+<text x="115" y="343" font-size="20" font-weight="bold" text-anchor="middle" fill="#ffffff">19</text>
+<text x="245" y="343" font-size="20" font-weight="bold" text-anchor="middle" fill="#ffffff">21</text>
+<text x="375" y="343" font-size="20" font-weight="bold" text-anchor="middle" fill="#ffffff">20</text>
+<text x="505" y="343" font-size="20" font-weight="bold" text-anchor="middle" fill="#ffffff">22</text>
+<text x="635" y="343" font-size="20" font-weight="bold" text-anchor="middle" fill="#ffffff">23</text>
+<text x="765" y="343" font-size="20" font-weight="bold" text-anchor="middle" fill="#ffffff">24</text>
+<text x="895" y="343" font-size="20" font-weight="bold" text-anchor="middle" fill="#ffffff">25</text>
+<text x="310" y="395" font-size="16" font-weight="bold" text-anchor="middle" fill="#5b3f8a">fuera de orden</text>
+<text x="310" y="417" font-size="15" text-anchor="middle" fill="#222">el 20 llega tras el 21</text>
+<text x="895" y="395" font-size="16" font-weight="bold" text-anchor="middle" fill="#c0392b">minuto 999</text>
+<text x="895" y="417" font-size="15" text-anchor="middle" fill="#222">fuera de rango</text>
+<text x="500" y="480" font-size="17" font-weight="bold" text-anchor="middle" fill="#1f2a44">Total recibido: 30. Total esperado: 30. El conteo no detecta nada.</text>
+<text x="500" y="515" font-size="16" text-anchor="middle" fill="#444">Falta uno, sobra uno, otro llegó tarde y otro es imposible. Datos sintéticos.</text>
+</svg>

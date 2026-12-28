@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Vida de un hecho: alta, corrección y retractación</title>
+<desc>Un hecho ficticio con identificador 12 pasa por tres revisiones. La revisión 1 lo da de alta como gol del equipo local en el minuto 24. La revisión 2 lo corrige a gol del visitante en el minuto 25. La revisión 3 lo retracta. Debajo, el estado vigente tras cada revisión y el cambio que recibe el marcador: más uno local; menos uno local y más uno visitante; menos uno visitante.</desc>
+<rect width="1000" height="560" fill="#f4f7fb"/>
+<defs><marker id="a" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="#3b4a5a"/></marker></defs>
+<text x="500" y="36" font-size="22" text-anchor="middle" fill="#1d2b3a" font-weight="bold">Un hecho, tres mensajes, una sola verdad vigente</text>
+<text x="500" y="60" font-size="14" text-anchor="middle" fill="#3b4a5a">Hecho ficticio n.º 12; cada mensaje lleva el mismo identificador y un número de revisión creciente</text>
+
+<rect x="40" y="90" width="270" height="130" rx="8" fill="#ffffff" stroke="#1d4e89" stroke-width="3"/>
+<text x="175" y="118" font-size="17" text-anchor="middle" fill="#1d4e89" font-weight="bold">Revisión 1: alta</text>
+<text x="175" y="146" font-size="15" text-anchor="middle" fill="#1d2b3a">gol del equipo local</text>
+<text x="175" y="168" font-size="15" text-anchor="middle" fill="#1d2b3a">minuto 24</text>
+<text x="175" y="196" font-size="14" text-anchor="middle" fill="#5a6877">operación: alta</text>
+<line x1="310" y1="155" x2="365" y2="155" stroke="#3b4a5a" stroke-width="3" marker-end="url(#a)"/>
+<rect x="370" y="90" width="270" height="130" rx="8" fill="#ffffff" stroke="#9a5b13" stroke-width="3"/>
+<text x="505" y="118" font-size="17" text-anchor="middle" fill="#9a5b13" font-weight="bold">Revisión 2: corrección</text>
+<text x="505" y="146" font-size="15" text-anchor="middle" fill="#1d2b3a">gol del equipo visitante</text>
+<text x="505" y="168" font-size="15" text-anchor="middle" fill="#1d2b3a">minuto 25</text>
+<text x="505" y="196" font-size="14" text-anchor="middle" fill="#5a6877">operación: corrección</text>
+<line x1="640" y1="155" x2="695" y2="155" stroke="#3b4a5a" stroke-width="3" marker-end="url(#a)"/>
+<rect x="700" y="90" width="260" height="130" rx="8" fill="#ffffff" stroke="#c0392b" stroke-width="3"/>
+<text x="830" y="118" font-size="17" text-anchor="middle" fill="#c0392b" font-weight="bold">Revisión 3: retractación</text>
+<text x="830" y="146" font-size="15" text-anchor="middle" fill="#1d2b3a">el gol queda anulado</text>
+<text x="830" y="168" font-size="15" text-anchor="middle" fill="#1d2b3a">tras revisar la jugada</text>
+<text x="830" y="196" font-size="14" text-anchor="middle" fill="#5a6877">operación: retractación</text>
+
+<text x="20" y="268" font-size="16" fill="#1d2b3a" font-weight="bold">Estado vigente tras aplicar cada revisión</text>
+<rect x="40" y="280" width="270" height="56" rx="6" fill="#dff2e3" stroke="#2e8b57" stroke-width="2"/>
+<text x="175" y="314" font-size="16" text-anchor="middle" fill="#1e5c3a" font-weight="bold">viva · local · min 24</text>
+<rect x="370" y="280" width="270" height="56" rx="6" fill="#dff2e3" stroke="#2e8b57" stroke-width="2"/>
+<text x="505" y="314" font-size="16" text-anchor="middle" fill="#1e5c3a" font-weight="bold">viva · visitante · min 25</text>
+<rect x="700" y="280" width="260" height="56" rx="6" fill="#fde8e6" stroke="#c0392b" stroke-width="2"/>
+<text x="830" y="314" font-size="16" text-anchor="middle" fill="#c0392b" font-weight="bold">anulada (lápida)</text>
+
+<text x="20" y="384" font-size="16" fill="#1d2b3a" font-weight="bold">Cambios que recibe quien suma el marcador aguas abajo</text>
+<rect x="40" y="396" width="270" height="70" rx="6" fill="#ffffff" stroke="#5a6877" stroke-width="2"/>
+<text x="175" y="438" font-size="20" text-anchor="middle" fill="#1d2b3a" font-weight="bold">local +1</text>
+<rect x="370" y="396" width="270" height="70" rx="6" fill="#ffffff" stroke="#5a6877" stroke-width="2"/>
+<text x="505" y="428" font-size="20" text-anchor="middle" fill="#1d2b3a" font-weight="bold">local −1</text>
+<text x="505" y="454" font-size="20" text-anchor="middle" fill="#1d2b3a" font-weight="bold">visitante +1</text>
+<rect x="700" y="396" width="260" height="70" rx="6" fill="#ffffff" stroke="#5a6877" stroke-width="2"/>
+<text x="830" y="438" font-size="20" text-anchor="middle" fill="#1d2b3a" font-weight="bold">visitante −1</text>
+
+<text x="500" y="506" font-size="15" text-anchor="middle" fill="#3b4a5a">La suma de todos los cambios del hecho es cero: nació y murió sin dejar rastro en el marcador final.</text>
+<text x="500" y="530" font-size="14" text-anchor="middle" fill="#5a6877">La lápida conserva el identificador y la revisión para que una copia vieja no lo resucite.</text>
+</svg>

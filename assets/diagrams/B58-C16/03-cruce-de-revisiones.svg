@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Cuando la retractación llega antes que la corrección</title>
+<desc>Ejemplo ilustrativo de un hecho. En la fuente las revisiones ocurren en orden 1, 2, 3. En la red la revisión 3, una retractación, adelanta a la revisión 2, una corrección. Si gana el último mensaje en llegar, el hecho queda vivo, error. Si gana la revisión mayor, queda anulado, acierto.</desc>
+<rect width="1000" height="560" fill="#f4f7fb"/>
+<defs><marker id="a" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="#3b4a5a"/></marker></defs>
+<text x="500" y="36" font-size="22" text-anchor="middle" fill="#1d2b3a" font-weight="bold">El orden de llegada no es el orden de las revisiones</text>
+<text x="500" y="60" font-size="14" text-anchor="middle" fill="#3b4a5a">Ejemplo ilustrativo con un hecho sintético</text>
+
+<text x="40" y="110" font-size="16" fill="#1d4e89" font-weight="bold">En la fuente (orden de revisiones)</text>
+<rect x="60" y="124" width="200" height="50" rx="6" fill="#ffffff" stroke="#1d4e89" stroke-width="2"/>
+<text x="160" y="155" font-size="16" text-anchor="middle" fill="#1d2b3a">rev 1 · alta</text>
+<line x1="260" y1="149" x2="330" y2="149" stroke="#3b4a5a" stroke-width="3" marker-end="url(#a)"/>
+<rect x="335" y="124" width="200" height="50" rx="6" fill="#ffffff" stroke="#1d4e89" stroke-width="2"/>
+<text x="435" y="155" font-size="16" text-anchor="middle" fill="#1d2b3a">rev 2 · corrección</text>
+<line x1="535" y1="149" x2="605" y2="149" stroke="#3b4a5a" stroke-width="3" marker-end="url(#a)"/>
+<rect x="610" y="124" width="210" height="50" rx="6" fill="#ffffff" stroke="#1d4e89" stroke-width="2"/>
+<text x="715" y="155" font-size="16" text-anchor="middle" fill="#1d2b3a">rev 3 · retractación</text>
+
+<text x="40" y="236" font-size="16" fill="#9a5b13" font-weight="bold">En el receptor (orden de llegada)</text>
+<rect x="60" y="250" width="200" height="50" rx="6" fill="#ffffff" stroke="#9a5b13" stroke-width="2"/>
+<text x="160" y="281" font-size="16" text-anchor="middle" fill="#1d2b3a">rev 1 · alta</text>
+<line x1="260" y1="275" x2="330" y2="275" stroke="#3b4a5a" stroke-width="3" marker-end="url(#a)"/>
+<rect x="335" y="250" width="210" height="50" rx="6" fill="#fde8e6" stroke="#c0392b" stroke-width="3"/>
+<text x="440" y="281" font-size="16" text-anchor="middle" fill="#1d2b3a">rev 3 · retractación</text>
+<line x1="545" y1="275" x2="615" y2="275" stroke="#3b4a5a" stroke-width="3" marker-end="url(#a)"/>
+<rect x="620" y="250" width="200" height="50" rx="6" fill="#fde8e6" stroke="#c0392b" stroke-width="3"/>
+<text x="720" y="281" font-size="16" text-anchor="middle" fill="#1d2b3a">rev 2 · corrección</text>
+<text x="880" y="281" font-size="15" fill="#c0392b" font-weight="bold">se cruzan</text>
+
+<rect x="40" y="340" width="440" height="170" rx="8" fill="#fde8e6" stroke="#c0392b" stroke-width="2"/>
+<text x="260" y="370" font-size="17" text-anchor="middle" fill="#c0392b" font-weight="bold">Gana el último en llegar</text>
+<text x="260" y="400" font-size="15" text-anchor="middle" fill="#1d2b3a">Tras la rev 3: anulada.</text>
+<text x="260" y="424" font-size="15" text-anchor="middle" fill="#1d2b3a">Llega la rev 2 y la pisa:</text>
+<text x="260" y="448" font-size="15" text-anchor="middle" fill="#1d2b3a">el hecho vuelve a estar vivo.</text>
+<text x="260" y="486" font-size="16" text-anchor="middle" fill="#c0392b" font-weight="bold">Resultado: gol fantasma</text>
+
+<rect x="520" y="340" width="440" height="170" rx="8" fill="#dff2e3" stroke="#2e8b57" stroke-width="2"/>
+<text x="740" y="370" font-size="17" text-anchor="middle" fill="#1e5c3a" font-weight="bold">Gana la revisión mayor</text>
+<text x="740" y="400" font-size="15" text-anchor="middle" fill="#1d2b3a">Tras la rev 3: anulada, revisión 3.</text>
+<text x="740" y="424" font-size="15" text-anchor="middle" fill="#1d2b3a">Llega la rev 2: es menor que 3</text>
+<text x="740" y="448" font-size="15" text-anchor="middle" fill="#1d2b3a">y se ignora.</text>
+<text x="740" y="486" font-size="16" text-anchor="middle" fill="#1e5c3a" font-weight="bold">Resultado: anulada, correcto</text>
+</svg>

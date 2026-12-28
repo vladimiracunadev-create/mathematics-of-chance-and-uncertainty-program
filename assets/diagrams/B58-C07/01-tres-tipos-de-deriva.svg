@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Tres tipos de deriva en un feed de eventos en vivo</title>
+<desc>Tres columnas: deriva de frecuencia, deriva de distribución y deriva de significado o de formato. Cada columna indica qué cambia, un ejemplo sintético y la señal que la detecta.</desc>
+<rect width="1000" height="560" fill="#f7f9fc"/>
+<text x="500" y="40" font-size="22" font-weight="bold" text-anchor="middle" fill="#1f2a44">Tres maneras en que un feed cambia sin romperse</text>
+<rect x="30" y="70" width="300" height="60" rx="8" fill="#1a5fa8"/>
+<text x="180" y="108" font-size="18" font-weight="bold" text-anchor="middle" fill="#ffffff">Frecuencia</text>
+<rect x="350" y="70" width="300" height="60" rx="8" fill="#2e8b57"/>
+<text x="500" y="108" font-size="18" font-weight="bold" text-anchor="middle" fill="#ffffff">Distribución</text>
+<rect x="670" y="70" width="300" height="60" rx="8" fill="#b5651d"/>
+<text x="820" y="108" font-size="18" font-weight="bold" text-anchor="middle" fill="#ffffff">Significado y formato</text>
+<rect x="30" y="140" width="300" height="340" rx="8" fill="#ffffff" stroke="#1a5fa8" stroke-width="2"/>
+<rect x="350" y="140" width="300" height="340" rx="8" fill="#ffffff" stroke="#2e8b57" stroke-width="2"/>
+<rect x="670" y="140" width="300" height="340" rx="8" fill="#ffffff" stroke="#b5651d" stroke-width="2"/>
+<text x="45" y="172" font-size="16" font-weight="bold" fill="#1f2a44">Qué cambia</text>
+<text x="45" y="198" font-size="15" fill="#222">Cuántos eventos llegan</text>
+<text x="45" y="220" font-size="15" fill="#222">por minuto.</text>
+<text x="45" y="262" font-size="16" font-weight="bold" fill="#1f2a44">Ejemplo sintético</text>
+<text x="45" y="288" font-size="15" fill="#222">La cobertura baja y la tasa</text>
+<text x="45" y="310" font-size="15" fill="#222">pasa de 12 a 6 por minuto.</text>
+<text x="45" y="352" font-size="16" font-weight="bold" fill="#1f2a44">Cómo se ve</text>
+<text x="45" y="378" font-size="15" fill="#222">Conteos más bajos, sin</text>
+<text x="45" y="400" font-size="15" fill="#222">errores ni mensajes rotos.</text>
+<text x="45" y="442" font-size="16" font-weight="bold" fill="#1f2a44">Detector: CUSUM</text>
+<text x="365" y="172" font-size="16" font-weight="bold" fill="#1f2a44">Qué cambia</text>
+<text x="365" y="198" font-size="15" fill="#222">La forma de una variable,</text>
+<text x="365" y="220" font-size="15" fill="#222">como la latencia.</text>
+<text x="365" y="262" font-size="16" font-weight="bold" fill="#1f2a44">Ejemplo sintético</text>
+<text x="365" y="288" font-size="15" fill="#222">La latencia típica sube</text>
+<text x="365" y="310" font-size="15" fill="#222">de 80 ms a 100 ms.</text>
+<text x="365" y="352" font-size="16" font-weight="bold" fill="#1f2a44">Cómo se ve</text>
+<text x="365" y="378" font-size="15" fill="#222">Las barras de un histograma</text>
+<text x="365" y="400" font-size="15" fill="#222">se reparten de otro modo.</text>
+<text x="365" y="442" font-size="16" font-weight="bold" fill="#1f2a44">Detector: PSI</text>
+<text x="685" y="172" font-size="16" font-weight="bold" fill="#1f2a44">Qué cambia</text>
+<text x="685" y="198" font-size="15" fill="#222">Cómo se escribe o qué</text>
+<text x="685" y="220" font-size="15" fill="#222">significa un campo.</text>
+<text x="685" y="262" font-size="16" font-weight="bold" fill="#1f2a44">Ejemplo sintético</text>
+<text x="685" y="288" font-size="15" fill="#222">El minuto pasa de «34»</text>
+<text x="685" y="310" font-size="15" fill="#222">a «34'» con apóstrofo.</text>
+<text x="685" y="352" font-size="16" font-weight="bold" fill="#1f2a44">Cómo se ve</text>
+<text x="685" y="378" font-size="15" fill="#222">Campos que ya no se</text>
+<text x="685" y="400" font-size="15" fill="#222">pueden leer como antes.</text>
+<text x="685" y="442" font-size="16" font-weight="bold" fill="#1f2a44">Detector: tasa de lectura</text>
+<text x="45" y="466" font-size="15" fill="#444">Suma acumulada de desvíos.</text>
+<text x="365" y="466" font-size="15" fill="#444">Compara histogramas.</text>
+<text x="685" y="466" font-size="15" fill="#444">Cuenta mensajes legibles.</text>
+<text x="500" y="525" font-size="16" text-anchor="middle" fill="#444">Las tres derivas pueden ocurrir sin ningún mensaje de error. Datos sintéticos.</text>
+</svg>

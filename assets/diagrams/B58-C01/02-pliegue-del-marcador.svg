@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>El estado como pliegue de eventos</title>
+<desc>Una cadena de cuatro eventos aplicados uno a uno a un estado inicial 0 a 0, con el estado resultante bajo cada paso. Debajo, la regla de que el estado depende solo del estado anterior y del evento nuevo.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">El estado se construye aplicando eventos uno a uno</text>
+<rect x="40" y="110" width="140" height="80" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="110" y="142" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Estado 0</text>
+<text x="110" y="168" font-size="16" text-anchor="middle" fill="#0f172a">0 - 0</text>
+<rect x="250" y="110" width="140" height="80" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="320" y="142" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Estado 1</text>
+<text x="320" y="168" font-size="16" text-anchor="middle" fill="#0f172a">0 - 0</text>
+<rect x="460" y="110" width="140" height="80" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="530" y="142" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Estado 2</text>
+<text x="530" y="168" font-size="16" text-anchor="middle" fill="#0f172a">1 - 0</text>
+<rect x="670" y="110" width="140" height="80" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="740" y="142" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Estado 3</text>
+<text x="740" y="168" font-size="16" text-anchor="middle" fill="#0f172a">1 - 0</text>
+<rect x="860" y="110" width="110" height="80" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="915" y="142" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Estado 4</text>
+<text x="915" y="168" font-size="16" text-anchor="middle" fill="#0f172a">1 - 1</text>
+<line x1="180" y1="150" x2="250" y2="150" stroke="#334155" stroke-width="3"/>
+<line x1="390" y1="150" x2="460" y2="150" stroke="#334155" stroke-width="3"/>
+<line x1="600" y1="150" x2="670" y2="150" stroke="#334155" stroke-width="3"/>
+<line x1="810" y1="150" x2="860" y2="150" stroke="#334155" stroke-width="3"/>
+<text x="215" y="86" font-size="16" text-anchor="middle" fill="#0f172a">falta</text>
+<text x="425" y="86" font-size="16" text-anchor="middle" fill="#0f172a">gol L</text>
+<text x="635" y="86" font-size="16" text-anchor="middle" fill="#0f172a">falta</text>
+<text x="835" y="86" font-size="16" text-anchor="middle" fill="#0f172a">gol V</text>
+<text x="215" y="224" font-size="16" text-anchor="middle" fill="#475569">faltas: 1</text>
+<text x="425" y="224" font-size="16" text-anchor="middle" fill="#475569">goles: 1</text>
+<text x="635" y="224" font-size="16" text-anchor="middle" fill="#475569">faltas: 2</text>
+<text x="835" y="224" font-size="16" text-anchor="middle" fill="#475569">goles: 2</text>
+<rect x="60" y="270" width="880" height="110" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="500" y="308" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Regla: estado nuevo = aplicar(estado anterior, evento)</text>
+<text x="500" y="340" font-size="16" text-anchor="middle" fill="#0f172a">El estado final depende del estado inicial, de los eventos y de su orden.</text>
+<text x="500" y="364" font-size="16" text-anchor="middle" fill="#0f172a">Si falta un evento, todos los estados siguientes cargan con el hueco.</text>
+<rect x="60" y="410" width="410" height="110" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="265" y="445" font-size="18" text-anchor="middle" fill="#15803d" font-weight="bold">Ventaja</text>
+<text x="265" y="474" font-size="16" text-anchor="middle" fill="#0f172a">Se puede reproducir cualquier estado</text>
+<text x="265" y="498" font-size="16" text-anchor="middle" fill="#0f172a">pasado volviendo a aplicar el prefijo.</text>
+<rect x="530" y="410" width="410" height="110" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="735" y="445" font-size="18" text-anchor="middle" fill="#b91c1c" font-weight="bold">Riesgo</text>
+<text x="735" y="474" font-size="16" text-anchor="middle" fill="#0f172a">Un evento perdido o repetido cambia</text>
+<text x="735" y="498" font-size="16" text-anchor="middle" fill="#0f172a">todo lo que se calcula después.</text>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Tiempo medio en una cola según la utilización</title>
+<desc>Curva del tiempo medio en el sistema de una cola M/M/1 con servicio de 10 ms, en función de la utilización rho entre 0 y 0,95. La curva pasa de 10 ms sin carga a 20 ms con rho 0,5, 50 ms con 0,8, 100 ms con 0,9 y 200 ms con 0,95. Cuatro puntos marcan los resultados de la simulación: 19,9, 51,7, 97,9 y 249,5 ms.</desc>
+<rect width="1000" height="560" fill="#f4f7fb"/>
+<text x="500" y="34" font-size="22" text-anchor="middle" fill="#1d2b3a" font-weight="bold">La espera explota cerca de la saturación</text>
+<text x="500" y="58" font-size="14" text-anchor="middle" fill="#3b4a5a">Cola de un servidor con 100 mensajes por segundo de capacidad; tiempo medio de un mensaje en el sistema</text>
+<line x1="100" y1="460" x2="930" y2="460" stroke="#555" stroke-width="2"/>
+<line x1="100" y1="110" x2="100" y2="460" stroke="#555" stroke-width="2"/>
+<text x="92" y="464" font-size="14" text-anchor="end" fill="#555">0</text>
+<text x="92" y="330" font-size="14" text-anchor="end" fill="#555">100</text>
+<line x1="96" y1="330" x2="930" y2="330" stroke="#d3d9e0" stroke-width="1"/>
+<text x="92" y="200" font-size="14" text-anchor="end" fill="#555">200</text>
+<line x1="96" y1="200" x2="930" y2="200" stroke="#d3d9e0" stroke-width="1"/>
+<text x="40" y="330" font-size="14" fill="#555" transform="rotate(-90 40 330)">tiempo medio (ms)</text>
+<text x="100" y="484" font-size="14" text-anchor="middle" fill="#555">0</text>
+<text x="510" y="484" font-size="14" text-anchor="middle" fill="#555">0,5</text>
+<text x="920" y="484" font-size="14" text-anchor="middle" fill="#555">1,0</text>
+<text x="510" y="508" font-size="15" text-anchor="middle" fill="#2a3a4a">utilización ρ = llegadas por segundo ÷ capacidad</text>
+<polyline points="100,447 182,445.6 264,443.8 346,441.4 428,438.3 510,434 592,427.5 674,416.7 756,395 797,373.3 838,330 879,200" fill="none" stroke="#1d4e89" stroke-width="3"/>
+<circle cx="510" cy="434" r="7" fill="#c0762b"/>
+<circle cx="756" cy="393" r="7" fill="#c0762b"/>
+<circle cx="838" cy="333" r="7" fill="#c0762b"/>
+<circle cx="879" cy="136" r="7" fill="#c0762b"/>
+<text x="520" y="420" font-size="15" fill="#1d2b3a">ρ 0,5: 20 ms</text>
+<text x="624" y="376" font-size="15" fill="#1d2b3a">ρ 0,8: 50 ms</text>
+<text x="702" y="318" font-size="15" fill="#1d2b3a">ρ 0,9: 100 ms</text>
+<text x="702" y="170" font-size="15" fill="#1d2b3a">ρ 0,95: 200 ms</text>
+<text x="702" y="190" font-size="14" fill="#9a5b13">la simulación dio 249,5 ms</text>
+<circle cx="150" cy="130" r="7" fill="#c0762b"/>
+<text x="164" y="135" font-size="15" fill="#1d2b3a">simulación (100 000 mensajes)</text>
+<line x1="136" y1="156" x2="164" y2="156" stroke="#1d4e89" stroke-width="3"/>
+<text x="172" y="161" font-size="15" fill="#1d2b3a">valor teórico 1 ÷ (capacidad − llegadas)</text>
+<text x="500" y="540" font-size="14" text-anchor="middle" fill="#5a6877">De 0,5 a 0,95 de utilización la espera media se multiplica por diez; el servicio sigue costando 10 ms.</text>
+</svg>

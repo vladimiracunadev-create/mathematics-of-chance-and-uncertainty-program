@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Relojes lógicos de Lamport en tres procesos</title>
+<desc>Tres líneas: sensor A, cámara B y árbitro C. El sensor tiene los eventos 1 y 2 y envía un aviso a la cámara, que lo recibe con el valor 3 y llega a 5 al enviar una confirmación. El tablero C recibe con el valor 6. El evento 1 del árbitro es concurrente con el del sensor, aunque ambos valen 1.</desc>
+<rect width="1000" height="560" fill="#f7f9fc"/>
+<text x="500" y="40" font-size="22" font-weight="bold" text-anchor="middle" fill="#1f2a44">Un orden lógico: causa antes que efecto, sin mirar la hora</text>
+<line x1="80" y1="140" x2="940" y2="140" stroke="#333" stroke-width="2"/>
+<line x1="80" y1="270" x2="940" y2="270" stroke="#333" stroke-width="2"/>
+<line x1="80" y1="400" x2="940" y2="400" stroke="#333" stroke-width="2"/>
+<text x="20" y="146" font-size="18" font-weight="bold" fill="#1a5fa8">A</text>
+<text x="20" y="276" font-size="18" font-weight="bold" fill="#b5651d">B</text>
+<text x="20" y="406" font-size="18" font-weight="bold" fill="#2e8b57">C</text>
+<line x1="320" y1="140" x2="440" y2="270" stroke="#c0392b" stroke-width="3"/>
+<line x1="680" y1="270" x2="790" y2="400" stroke="#c0392b" stroke-width="3"/>
+<circle cx="180" cy="140" r="16" fill="#1a5fa8"/>
+<circle cx="320" cy="140" r="16" fill="#1a5fa8"/>
+<circle cx="440" cy="270" r="16" fill="#b5651d"/>
+<circle cx="560" cy="270" r="16" fill="#b5651d"/>
+<circle cx="680" cy="270" r="16" fill="#b5651d"/>
+<circle cx="230" cy="400" r="16" fill="#2e8b57"/>
+<circle cx="790" cy="400" r="16" fill="#2e8b57"/>
+<text x="180" y="146" font-size="16" font-weight="bold" text-anchor="middle" fill="#ffffff">1</text>
+<text x="320" y="146" font-size="16" font-weight="bold" text-anchor="middle" fill="#ffffff">2</text>
+<text x="440" y="276" font-size="16" font-weight="bold" text-anchor="middle" fill="#ffffff">3</text>
+<text x="560" y="276" font-size="16" font-weight="bold" text-anchor="middle" fill="#ffffff">4</text>
+<text x="680" y="276" font-size="16" font-weight="bold" text-anchor="middle" fill="#ffffff">5</text>
+<text x="230" y="406" font-size="16" font-weight="bold" text-anchor="middle" fill="#ffffff">1</text>
+<text x="790" y="406" font-size="16" font-weight="bold" text-anchor="middle" fill="#ffffff">6</text>
+<text x="180" y="108" font-size="15" text-anchor="middle" fill="#222">sensor marca gol</text>
+<text x="330" y="108" font-size="15" text-anchor="middle" fill="#222">sensor avisa</text>
+<text x="440" y="310" font-size="15" text-anchor="middle" fill="#222">cámara recibe</text>
+<text x="565" y="238" font-size="15" text-anchor="middle" fill="#222">cámara confirma</text>
+<text x="700" y="238" font-size="15" text-anchor="middle" fill="#222">cámara envía</text>
+<text x="230" y="436" font-size="15" text-anchor="middle" fill="#222">árbitro revisa</text>
+<text x="790" y="436" font-size="15" text-anchor="middle" fill="#222">tablero recibe</text>
+<text x="500" y="485" font-size="16" text-anchor="middle" fill="#1f2a44">De 21 pares de eventos, 16 tienen relación causal y 5 son concurrentes.</text>
+<text x="500" y="513" font-size="16" text-anchor="middle" fill="#444">Lamport da un orden total y ordena igualmente 4 de los 5 pares concurrentes. Datos sintéticos.</text>
+</svg>

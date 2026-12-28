@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Las tres señales de observabilidad aplicadas a un feed de eventos</title>
+<desc>Tres columnas: métricas, registros y trazas. Cada una indica la pregunta que responde, un ejemplo del feed de un partido sintético y su principal limitación.</desc>
+<rect width="1000" height="560" fill="#f7f9fc"/>
+<text x="500" y="40" font-size="22" font-weight="bold" text-anchor="middle" fill="#1f2a44">Tres señales para ver dentro de un feed</text>
+<rect x="30" y="70" width="300" height="60" rx="8" fill="#1a5fa8"/>
+<text x="180" y="108" font-size="18" font-weight="bold" text-anchor="middle" fill="#ffffff">Métricas</text>
+<rect x="350" y="70" width="300" height="60" rx="8" fill="#2e8b57"/>
+<text x="500" y="108" font-size="18" font-weight="bold" text-anchor="middle" fill="#ffffff">Registros</text>
+<rect x="670" y="70" width="300" height="60" rx="8" fill="#b5651d"/>
+<text x="820" y="108" font-size="18" font-weight="bold" text-anchor="middle" fill="#ffffff">Trazas</text>
+<rect x="30" y="140" width="300" height="350" rx="8" fill="#ffffff" stroke="#1a5fa8" stroke-width="2"/>
+<rect x="350" y="140" width="300" height="350" rx="8" fill="#ffffff" stroke="#2e8b57" stroke-width="2"/>
+<rect x="670" y="140" width="300" height="350" rx="8" fill="#ffffff" stroke="#b5651d" stroke-width="2"/>
+<text x="45" y="172" font-size="16" font-weight="bold" fill="#1f2a44">Pregunta que responde</text>
+<text x="45" y="198" font-size="15" fill="#222">¿Cuánto y con qué</text>
+<text x="45" y="220" font-size="15" fill="#222">tendencia?</text>
+<text x="45" y="262" font-size="16" font-weight="bold" fill="#1f2a44">Ejemplo</text>
+<text x="45" y="288" font-size="15" fill="#222">Eventos por minuto, p95</text>
+<text x="45" y="310" font-size="15" fill="#222">de latencia, tasa de rechazo.</text>
+<text x="45" y="352" font-size="16" font-weight="bold" fill="#1f2a44">Límite</text>
+<text x="45" y="378" font-size="15" fill="#222">Resume: pierde el caso</text>
+<text x="45" y="400" font-size="15" fill="#222">individual y su contexto.</text>
+<text x="365" y="172" font-size="16" font-weight="bold" fill="#1f2a44">Pregunta que responde</text>
+<text x="365" y="198" font-size="15" fill="#222">¿Qué pasó exactamente</text>
+<text x="365" y="220" font-size="15" fill="#222">con este mensaje?</text>
+<text x="365" y="262" font-size="16" font-weight="bold" fill="#1f2a44">Ejemplo</text>
+<text x="365" y="288" font-size="15" fill="#222">«Mensaje 4021 rechazado:</text>
+<text x="365" y="310" font-size="15" fill="#222">minuto ilegible».</text>
+<text x="365" y="352" font-size="16" font-weight="bold" fill="#1f2a44">Límite</text>
+<text x="365" y="378" font-size="15" fill="#222">Es caro de guardar y</text>
+<text x="365" y="400" font-size="15" fill="#222">difícil de resumir a mano.</text>
+<text x="685" y="172" font-size="16" font-weight="bold" fill="#1f2a44">Pregunta que responde</text>
+<text x="685" y="198" font-size="15" fill="#222">¿Por qué etapas pasó</text>
+<text x="685" y="220" font-size="15" fill="#222">y cuánto tardó en cada una?</text>
+<text x="685" y="262" font-size="16" font-weight="bold" fill="#1f2a44">Ejemplo</text>
+<text x="685" y="288" font-size="15" fill="#222">Recorrido de un gol: fuente,</text>
+<text x="685" y="310" font-size="15" fill="#222">red, validación, estado.</text>
+<text x="685" y="352" font-size="16" font-weight="bold" fill="#1f2a44">Límite</text>
+<text x="685" y="378" font-size="15" fill="#222">Exige un identificador que</text>
+<text x="685" y="400" font-size="15" fill="#222">viaje con cada mensaje.</text>
+<text x="500" y="525" font-size="16" text-anchor="middle" fill="#444">Se decide de antemano qué se mide: lo que no se registró no se recupera. Datos sintéticos.</text>
+</svg>

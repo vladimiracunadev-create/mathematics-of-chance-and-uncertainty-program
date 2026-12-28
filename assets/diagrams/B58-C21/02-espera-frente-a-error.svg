@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Espera antes de publicar frente a porcentaje de eventos perdidos</title>
+<desc>Gráfico de barras con el porcentaje de eventos que el streaming deja fuera según la espera tras el cierre de la ventana: 14,25 por ciento con 0 segundos, 7,17 con 5, 4,25 con 15, 1,83 con 30 y 0 con 60. Cada barra indica también la latencia de publicación.</desc>
+<rect width="1000" height="560" fill="#f4f7fb"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#1d2b3a" font-weight="bold">Esperar más reduce el error, pero retrasa la cifra</text>
+<text x="500" y="66" font-size="15" text-anchor="middle" fill="#3b4a5a">Flujo sintético de 1200 eventos; error medido contra el lote</text>
+<line x1="120" y1="440" x2="920" y2="440" stroke="#1d2b3a" stroke-width="2"/>
+<line x1="120" y1="100" x2="120" y2="440" stroke="#1d2b3a" stroke-width="2"/>
+<g font-size="14" fill="#3b4a5a" text-anchor="end">
+<text x="108" y="445">0 %</text>
+<text x="108" y="377">4 %</text>
+<text x="108" y="309">8 %</text>
+<text x="108" y="241">12 %</text>
+<text x="108" y="173">16 %</text>
+</g>
+<g stroke="#d0d7e0" stroke-width="1">
+<line x1="120" y1="372" x2="920" y2="372"/>
+<line x1="120" y1="304" x2="920" y2="304"/>
+<line x1="120" y1="236" x2="920" y2="236"/>
+<line x1="120" y1="168" x2="920" y2="168"/>
+</g>
+<g fill="#c0392b">
+<rect x="150" y="196" width="100" height="244"/>
+<rect x="310" y="317" width="100" height="123"/>
+<rect x="470" y="367" width="100" height="73"/>
+<rect x="630" y="409" width="100" height="31" fill="#9a5b13"/>
+<rect x="790" y="438" width="100" height="2" fill="#2f6b3a"/>
+</g>
+<g font-size="18" text-anchor="middle" fill="#1d2b3a" font-weight="bold">
+<text x="200" y="186">14,25 %</text>
+<text x="360" y="307">7,17 %</text>
+<text x="520" y="357">4,25 %</text>
+<text x="680" y="399">1,83 %</text>
+<text x="840" y="428">0 %</text>
+</g>
+<g font-size="17" text-anchor="middle" fill="#1d2b3a">
+<text x="200" y="470">espera 0 s</text>
+<text x="360" y="470">espera 5 s</text>
+<text x="520" y="470">espera 15 s</text>
+<text x="680" y="470">espera 30 s</text>
+<text x="840" y="470">espera 60 s</text>
+</g>
+<g font-size="15" text-anchor="middle" fill="#3b4a5a">
+<text x="200" y="496">cifra a los 60 s</text>
+<text x="360" y="496">a los 65 s</text>
+<text x="520" y="496">a los 75 s</text>
+<text x="680" y="496">a los 90 s</text>
+<text x="840" y="496">a los 120 s</text>
+</g>
+<text x="500" y="535" font-size="15" text-anchor="middle" fill="#3b4a5a">Los tiempos son los del cierre de la primera ventana (60 s) más la espera.</text>
+</svg>

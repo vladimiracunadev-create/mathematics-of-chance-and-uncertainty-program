@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Seudonimizar con hash sin clave frente a hacerlo con clave secreta</title>
+<desc>Dos columnas. A la izquierda, un hash sin clave del par club y dorsal: quien conoce las 396 combinaciones posibles las prueba todas y recupera la identidad en un intento exitoso. A la derecha, un HMAC con clave secreta: el mismo ataque no recupera nada porque el atacante no tiene la clave.</desc>
+<rect width="1000" height="560" fill="#f4f7fb"/>
+<defs><marker id="a" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="#555"/></marker></defs>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#1d2b3a" font-weight="bold">Un seudónimo sin clave se puede deshacer probando todas las opciones</text>
+<rect x="40" y="75" width="440" height="400" fill="#ffffff" stroke="#c0392b" stroke-width="2" rx="8"/>
+<text x="260" y="108" font-size="19" text-anchor="middle" fill="#c0392b" font-weight="bold">Hash sin clave</text>
+<rect x="70" y="130" width="380" height="50" fill="#fde9c9" stroke="#9a5b13" stroke-width="2"/>
+<text x="260" y="162" font-size="16" text-anchor="middle" fill="#1d2b3a">entrada: club y dorsal</text>
+<line x1="260" y1="180" x2="260" y2="210" stroke="#555" stroke-width="3" marker-end="url(#a)"/>
+<rect x="70" y="214" width="380" height="50" fill="#fde9c9" stroke="#9a5b13" stroke-width="2"/>
+<text x="260" y="246" font-size="16" text-anchor="middle" fill="#1d2b3a">SHA-256 público, sin clave</text>
+<line x1="260" y1="264" x2="260" y2="294" stroke="#555" stroke-width="3" marker-end="url(#a)"/>
+<rect x="70" y="298" width="380" height="50" fill="#fbe0dc" stroke="#c0392b" stroke-width="2"/>
+<text x="260" y="330" font-size="16" text-anchor="middle" fill="#1d2b3a">«seudónimo» publicado</text>
+<g font-size="16" fill="#1d2b3a">
+<text x="70" y="388">Atacante: prueba 4 clubes por 99 dorsales.</text>
+<text x="70" y="414">Espacio de búsqueda: 396 casos.</text>
+<text x="70" y="444" font-weight="bold" fill="#c0392b">Recupera ('Sur', 17) en una pasada.</text>
+</g>
+<rect x="520" y="75" width="440" height="400" fill="#ffffff" stroke="#2f6b3a" stroke-width="2" rx="8"/>
+<text x="740" y="108" font-size="19" text-anchor="middle" fill="#2f6b3a" font-weight="bold">HMAC con clave secreta</text>
+<rect x="550" y="130" width="380" height="50" fill="#d7ead7" stroke="#2f6b3a" stroke-width="2"/>
+<text x="740" y="162" font-size="16" text-anchor="middle" fill="#1d2b3a">entrada: club y dorsal</text>
+<line x1="740" y1="180" x2="740" y2="210" stroke="#555" stroke-width="3" marker-end="url(#a)"/>
+<rect x="550" y="214" width="380" height="50" fill="#d7ead7" stroke="#2f6b3a" stroke-width="2"/>
+<text x="740" y="246" font-size="16" text-anchor="middle" fill="#1d2b3a">HMAC-SHA256 con clave guardada aparte</text>
+<line x1="740" y1="264" x2="740" y2="294" stroke="#555" stroke-width="3" marker-end="url(#a)"/>
+<rect x="550" y="298" width="380" height="50" fill="#d7ead7" stroke="#2f6b3a" stroke-width="2"/>
+<text x="740" y="330" font-size="16" text-anchor="middle" fill="#1d2b3a">seudónimo publicado</text>
+<g font-size="16" fill="#1d2b3a">
+<text x="550" y="388">Atacante: las mismas 396 pruebas.</text>
+<text x="550" y="414">Sin la clave, ninguna coincide.</text>
+<text x="550" y="444" font-weight="bold" fill="#2f6b3a">Recupera: lista vacía.</text>
+</g>
+<text x="500" y="510" font-size="16" text-anchor="middle" fill="#1d2b3a">La clave es el secreto; si se filtra, el seudónimo vuelve a ser reversible.</text>
+<text x="500" y="536" font-size="15" text-anchor="middle" fill="#3b4a5a">Seudonimizar no es anonimizar: quien tenga la clave puede volver a identificar.</text>
+</svg>

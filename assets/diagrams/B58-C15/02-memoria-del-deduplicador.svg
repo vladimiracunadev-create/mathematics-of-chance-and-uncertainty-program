@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Duplicados que se escapan según la memoria del deduplicador</title>
+<desc>Gráfico de barras con los duplicados residuales para cuatro tamaños de memoria: 47 con memoria de 5 identificadores, 17 con 20, y 0 con 100 y con 1000. Un recuadro indica que la distancia mediana entre un duplicado y su original fue de 19 mensajes y la máxima de 70.</desc>
+<rect width="1000" height="560" fill="#f7f5ef"/>
+<text x="500" y="36" font-size="22" text-anchor="middle" fill="#2a2a2a" font-weight="bold">Recordar poco deja pasar copias</text>
+<text x="500" y="60" font-size="14" text-anchor="middle" fill="#4a4a4a">365 mensajes recibidos, 300 eventos únicos, 65 duplicados que hay que detectar</text>
+<line x1="80" y1="400" x2="940" y2="400" stroke="#555" stroke-width="2"/>
+<line x1="80" y1="100" x2="80" y2="400" stroke="#555" stroke-width="2"/>
+<text x="70" y="404" font-size="14" text-anchor="end" fill="#555">0</text>
+<text x="70" y="304" font-size="14" text-anchor="end" fill="#555">20</text>
+<line x1="75" y1="300" x2="940" y2="300" stroke="#d6d2c4" stroke-width="1"/>
+<text x="70" y="204" font-size="14" text-anchor="end" fill="#555">40</text>
+<line x1="75" y1="200" x2="940" y2="200" stroke="#d6d2c4" stroke-width="1"/>
+<text x="30" y="250" font-size="14" fill="#555" transform="rotate(-90 30 250)">duplicados residuales</text>
+<rect x="130" y="259" width="120" height="141" fill="#c0392b"/>
+<text x="190" y="250" font-size="20" text-anchor="middle" fill="#2a2a2a" font-weight="bold">47</text>
+<text x="190" y="430" font-size="16" text-anchor="middle" fill="#2a2a2a">memoria 5</text>
+<rect x="340" y="349" width="120" height="51" fill="#d98c2b"/>
+<text x="400" y="340" font-size="20" text-anchor="middle" fill="#2a2a2a" font-weight="bold">17</text>
+<text x="400" y="430" font-size="16" text-anchor="middle" fill="#2a2a2a">memoria 20</text>
+<rect x="550" y="397" width="120" height="3" fill="#2e8b57"/>
+<text x="610" y="388" font-size="20" text-anchor="middle" fill="#2a2a2a" font-weight="bold">0</text>
+<text x="610" y="430" font-size="16" text-anchor="middle" fill="#2a2a2a">memoria 100</text>
+<rect x="760" y="397" width="120" height="3" fill="#2e8b57"/>
+<text x="820" y="388" font-size="20" text-anchor="middle" fill="#2a2a2a" font-weight="bold">0</text>
+<text x="820" y="430" font-size="16" text-anchor="middle" fill="#2a2a2a">memoria 1000</text>
+<rect x="150" y="462" width="700" height="72" rx="8" fill="#ffffff" stroke="#9a5b13" stroke-width="2"/>
+<text x="500" y="490" font-size="16" text-anchor="middle" fill="#2a2a2a">Distancia entre el original y su copia: mediana de 19 mensajes, máxima de 70.</text>
+<text x="500" y="516" font-size="16" text-anchor="middle" fill="#2a2a2a">En esta muestra bastaban unos 70 identificadores; en otra muestra, quizá no.</text>
+</svg>

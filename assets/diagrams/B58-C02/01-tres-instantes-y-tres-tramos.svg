@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Los tres instantes de un evento y los tres tramos de su latencia</title>
+<desc>Línea de tiempo con tres instantes: ocurrencia en el estadio, llegada al sistema y fin del procesamiento. Entre ellos, los tramos de red, cola y proceso. Debajo, un resumen con las medianas y la media de cada tramo en el laboratorio.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un evento, tres instantes, tres tramos</text>
+<line x1="80" y1="190" x2="920" y2="190" stroke="#334155" stroke-width="4"/>
+<circle cx="100" cy="190" r="16" fill="#fde68a" stroke="#334155" stroke-width="3"/>
+<circle cx="500" cy="190" r="16" fill="#bae6fd" stroke="#334155" stroke-width="3"/>
+<circle cx="900" cy="190" r="16" fill="#bbf7d0" stroke="#334155" stroke-width="3"/>
+<text x="100" y="140" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Ocurre</text>
+<text x="100" y="236" font-size="16" text-anchor="middle" fill="#475569">reloj de la fuente</text>
+<text x="500" y="140" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Llega</text>
+<text x="500" y="236" font-size="16" text-anchor="middle" fill="#475569">reloj del consumidor</text>
+<text x="900" y="140" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Se procesa</text>
+<text x="900" y="236" font-size="16" text-anchor="middle" fill="#475569">ya se puede usar</text>
+<rect x="100" y="290" width="200" height="56" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<rect x="300" y="290" width="200" height="56" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<rect x="500" y="290" width="400" height="56" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="200" y="324" font-size="16" text-anchor="middle" fill="#0f172a">red</text>
+<text x="400" y="324" font-size="16" text-anchor="middle" fill="#0f172a">cola</text>
+<text x="700" y="324" font-size="16" text-anchor="middle" fill="#0f172a">proceso</text>
+<text x="500" y="380" font-size="16" text-anchor="middle" fill="#475569">Los anchos del dibujo son ilustrativos y no están a escala.</text>
+<rect x="60" y="410" width="880" height="120" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="442" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Latencia de extremo a extremo = red + cola + proceso</text>
+<text x="500" y="474" font-size="16" text-anchor="middle" fill="#0f172a">En el laboratorio: red con mediana 50 ms, proceso con mediana 15 ms.</text>
+<text x="500" y="500" font-size="16" text-anchor="middle" fill="#0f172a">La cola casi siempre es corta, pero 3 de cada 100 veces espera entre 300 y 1500 ms.</text>
+</svg>

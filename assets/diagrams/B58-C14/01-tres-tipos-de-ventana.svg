@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Tres tipos de ventana sobre los mismos nueve eventos</title>
+<desc>Una línea de tiempo con nueve eventos en los segundos 3, 8, 12, 14, 21, 22, 40, 41 y 47. Debajo, ventanas fijas de 10 segundos con conteos 2, 2, 2, 0 y 3; dos filas de ventanas deslizantes de 10 segundos con salto de 5; y cuatro sesiones separadas por huecos de al menos 6 segundos.</desc>
+<rect width="1000" height="560" fill="#f4f7fb"/>
+<text x="500" y="36" font-size="22" text-anchor="middle" fill="#1d2b3a" font-weight="bold">Los mismos eventos, tres maneras de agruparlos</text>
+<line x1="60" y1="100" x2="900" y2="100" stroke="#3b4a5a" stroke-width="2"/>
+<text x="905" y="105" font-size="14" fill="#3b4a5a">s</text>
+<circle cx="105" cy="100" r="6" fill="#c0392b"/>
+<circle cx="180" cy="100" r="6" fill="#c0392b"/>
+<circle cx="240" cy="100" r="6" fill="#c0392b"/>
+<circle cx="270" cy="100" r="6" fill="#c0392b"/>
+<circle cx="375" cy="100" r="6" fill="#c0392b"/>
+<circle cx="390" cy="100" r="6" fill="#c0392b"/>
+<circle cx="660" cy="100" r="6" fill="#c0392b"/>
+<circle cx="675" cy="100" r="6" fill="#c0392b"/>
+<circle cx="765" cy="100" r="6" fill="#c0392b"/>
+<text x="60" y="76" font-size="14" fill="#3b4a5a">0</text>
+<text x="210" y="76" font-size="14" fill="#3b4a5a">10</text>
+<text x="360" y="76" font-size="14" fill="#3b4a5a">20</text>
+<text x="510" y="76" font-size="14" fill="#3b4a5a">30</text>
+<text x="660" y="76" font-size="14" fill="#3b4a5a">40</text>
+<text x="810" y="76" font-size="14" fill="#3b4a5a">50</text>
+<text x="105" y="124" font-size="14" text-anchor="middle" fill="#c0392b">3</text>
+<text x="180" y="124" font-size="14" text-anchor="middle" fill="#c0392b">8</text>
+<text x="240" y="124" font-size="14" text-anchor="middle" fill="#c0392b">12</text>
+<text x="270" y="140" font-size="14" text-anchor="middle" fill="#c0392b">14</text>
+<text x="375" y="124" font-size="14" text-anchor="middle" fill="#c0392b">21</text>
+<text x="395" y="140" font-size="14" text-anchor="middle" fill="#c0392b">22</text>
+<text x="660" y="124" font-size="14" text-anchor="middle" fill="#c0392b">40</text>
+<text x="680" y="140" font-size="14" text-anchor="middle" fill="#c0392b">41</text>
+<text x="765" y="124" font-size="14" text-anchor="middle" fill="#c0392b">47</text>
+
+<text x="60" y="172" font-size="16" fill="#1d4e89" font-weight="bold">Fijas: tamaño 10, sin solape. Cada evento está en una sola ventana</text>
+<rect x="60" y="182" width="150" height="40" fill="#dce6f2" stroke="#1d4e89" stroke-width="2"/>
+<text x="135" y="209" font-size="18" text-anchor="middle" fill="#1d2b3a" font-weight="bold">2</text>
+<rect x="210" y="182" width="150" height="40" fill="#c9daee" stroke="#1d4e89" stroke-width="2"/>
+<text x="285" y="209" font-size="18" text-anchor="middle" fill="#1d2b3a" font-weight="bold">2</text>
+<rect x="360" y="182" width="150" height="40" fill="#dce6f2" stroke="#1d4e89" stroke-width="2"/>
+<text x="435" y="209" font-size="18" text-anchor="middle" fill="#1d2b3a" font-weight="bold">2</text>
+<rect x="510" y="182" width="150" height="40" fill="#f7f9fc" stroke="#1d4e89" stroke-width="2"/>
+<text x="585" y="209" font-size="18" text-anchor="middle" fill="#5a6877" font-weight="bold">0 (vacía)</text>
+<rect x="660" y="182" width="150" height="40" fill="#c9daee" stroke="#1d4e89" stroke-width="2"/>
+<text x="735" y="209" font-size="18" text-anchor="middle" fill="#1d2b3a" font-weight="bold">3</text>
+
+<text x="60" y="258" font-size="16" fill="#9a5b13" font-weight="bold">Deslizantes: tamaño 10, salto 5. Cada evento está en dos ventanas</text>
+<rect x="60" y="268" width="150" height="34" fill="#fde9cc" stroke="#9a5b13" stroke-width="2"/>
+<text x="135" y="291" font-size="16" text-anchor="middle" fill="#1d2b3a" font-weight="bold">[0,10): 2</text>
+<rect x="210" y="268" width="150" height="34" fill="#fde9cc" stroke="#9a5b13" stroke-width="2"/>
+<text x="285" y="291" font-size="16" text-anchor="middle" fill="#1d2b3a" font-weight="bold">[10,20): 2</text>
+<rect x="360" y="268" width="150" height="34" fill="#fde9cc" stroke="#9a5b13" stroke-width="2"/>
+<text x="435" y="291" font-size="16" text-anchor="middle" fill="#1d2b3a" font-weight="bold">[20,30): 2</text>
+<rect x="660" y="268" width="150" height="34" fill="#fde9cc" stroke="#9a5b13" stroke-width="2"/>
+<text x="735" y="291" font-size="16" text-anchor="middle" fill="#1d2b3a" font-weight="bold">[40,50): 3</text>
+<rect x="135" y="308" width="150" height="34" fill="#f9d6a0" stroke="#9a5b13" stroke-width="2"/>
+<text x="210" y="331" font-size="16" text-anchor="middle" fill="#1d2b3a" font-weight="bold">[5,15): 3</text>
+<rect x="285" y="308" width="150" height="34" fill="#f9d6a0" stroke="#9a5b13" stroke-width="2"/>
+<text x="360" y="331" font-size="16" text-anchor="middle" fill="#1d2b3a" font-weight="bold">[15,25): 2</text>
+<rect x="585" y="308" width="150" height="34" fill="#f9d6a0" stroke="#9a5b13" stroke-width="2"/>
+<text x="660" y="331" font-size="16" text-anchor="middle" fill="#1d2b3a" font-weight="bold">[35,45): 2</text>
+<rect x="735" y="308" width="150" height="34" fill="#f9d6a0" stroke="#9a5b13" stroke-width="2"/>
+<text x="810" y="331" font-size="16" text-anchor="middle" fill="#1d2b3a" font-weight="bold">[45,55): 1</text>
+
+<text x="60" y="378" font-size="16" fill="#1e5c3a" font-weight="bold">Sesiones: un evento continúa la sesión si dista menos de 6 s del anterior</text>
+<rect x="95" y="388" width="185" height="40" rx="14" fill="#dff2e3" stroke="#2e8b57" stroke-width="2"/>
+<text x="187" y="414" font-size="16" text-anchor="middle" fill="#1d2b3a" font-weight="bold">4 eventos</text>
+<rect x="365" y="388" width="35" height="40" rx="14" fill="#dff2e3" stroke="#2e8b57" stroke-width="2"/>
+<text x="382" y="448" font-size="14" text-anchor="middle" fill="#1d2b3a">2</text>
+<rect x="650" y="388" width="35" height="40" rx="14" fill="#dff2e3" stroke="#2e8b57" stroke-width="2"/>
+<text x="667" y="448" font-size="14" text-anchor="middle" fill="#1d2b3a">2</text>
+<rect x="755" y="388" width="20" height="40" rx="10" fill="#dff2e3" stroke="#2e8b57" stroke-width="2"/>
+<text x="765" y="448" font-size="14" text-anchor="middle" fill="#1d2b3a">1</text>
+
+<text x="500" y="492" font-size="15" text-anchor="middle" fill="#3b4a5a">Suma de conteos: fijas 9 (cada evento una vez), deslizantes 18 (cada evento dos veces), sesiones 9.</text>
+<text x="500" y="516" font-size="14" text-anchor="middle" fill="#5a6877">Las ventanas deslizantes que tocan los bordes (por ejemplo [-5,5)) se omiten en el dibujo. Datos sintéticos.</text>
+</svg>

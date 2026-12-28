@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Recuperación tras un corte de conexión</title>
+<desc>Dos columnas, el consumidor a la izquierda y la fuente a la derecha, con cinco pasos numerados: el consumidor guarda el último seq 27, la conexión cae, se reconecta, pide desde 28 y la fuente repite los eventos, que el consumidor aplica sin duplicar.</desc>
+<rect width="1000" height="560" fill="#f4f7fb"/>
+<defs><marker id="a" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="#1d4e89"/></marker><marker id="b" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="#2f6b3a"/></marker></defs>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#1d2b3a" font-weight="bold">Recuperar es pedir desde el último número aplicado</text>
+<rect x="60" y="70" width="300" height="56" fill="#cfe2f3" stroke="#1d4e89" stroke-width="2" rx="6"/>
+<text x="210" y="105" font-size="19" text-anchor="middle" fill="#1d2b3a" font-weight="bold">Consumidor</text>
+<rect x="640" y="70" width="300" height="56" fill="#fde9c9" stroke="#9a5b13" stroke-width="2" rx="6"/>
+<text x="790" y="105" font-size="19" text-anchor="middle" fill="#1d2b3a" font-weight="bold">Fuente con registro</text>
+<line x1="210" y1="126" x2="210" y2="520" stroke="#8a97a6" stroke-width="2" stroke-dasharray="6 5"/>
+<line x1="790" y1="126" x2="790" y2="520" stroke="#8a97a6" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="70" y="168" font-size="16" fill="#1d2b3a" font-weight="bold">1. Guarda último seq = 27</text>
+<line x1="790" y1="205" x2="230" y2="205" stroke="#2f6b3a" stroke-width="3" marker-end="url(#b)"/>
+<text x="500" y="195" font-size="15" text-anchor="middle" fill="#2f6b3a">eventos 26, 27 llegan con normalidad</text>
+<rect x="330" y="245" width="340" height="44" fill="#fbe0dc" stroke="#c0392b" stroke-width="2" rx="6"/>
+<text x="500" y="273" font-size="16" text-anchor="middle" fill="#c0392b" font-weight="bold">2. Corte: 30 s sin mensajes (60 eventos)</text>
+<line x1="210" y1="330" x2="770" y2="330" stroke="#1d4e89" stroke-width="3" marker-end="url(#a)"/>
+<text x="500" y="320" font-size="15" text-anchor="middle" fill="#1d4e89">3. Reconecta y pide: «desde 28»</text>
+<line x1="790" y1="400" x2="230" y2="400" stroke="#2f6b3a" stroke-width="3" marker-end="url(#b)"/>
+<text x="500" y="390" font-size="15" text-anchor="middle" fill="#2f6b3a">4. Repite 28, 29, 30 ... hasta el último</text>
+<rect x="60" y="440" width="500" height="64" fill="#d7ead7" stroke="#2f6b3a" stroke-width="2" rx="6"/>
+<text x="310" y="468" font-size="16" text-anchor="middle" fill="#1d2b3a" font-weight="bold">5. Aplica cada evento una sola vez:</text>
+<text x="310" y="492" font-size="15" text-anchor="middle" fill="#1d2b3a">si ya tenía el seq, lo ignora</text>
+<text x="780" y="470" font-size="15" text-anchor="middle" fill="#3b4a5a">Sin registro en la fuente</text>
+<text x="780" y="492" font-size="15" text-anchor="middle" fill="#3b4a5a">no hay nada que repetir</text>
+</svg>

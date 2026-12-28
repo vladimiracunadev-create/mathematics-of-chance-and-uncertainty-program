@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Punto de silla en el juego B: mínimos por fila y máximos por columna</title>
+<desc>Matriz de pagos de dos filas y tres columnas con filas 4, 2, 3 y 1, 0, 5. El mínimo de la fila 1 es 2 y el de la fila 2 es 0. El máximo de la columna 1 es 4, el de la columna 2 es 2 y el de la columna 3 es 5. La casilla fila 1 columna 2 vale 2 y es el punto de silla.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Juego B: cuando el suelo y el techo coinciden</text>
+<text x="360" y="110" font-size="18" text-anchor="middle" fill="#0f172a">col. 1</text>
+<text x="500" y="110" font-size="18" text-anchor="middle" fill="#0f172a">col. 2</text>
+<text x="640" y="110" font-size="18" text-anchor="middle" fill="#0f172a">col. 3</text>
+<text x="780" y="110" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">mín. fila</text>
+<text x="230" y="195" font-size="18" text-anchor="end" fill="#0f172a">fila 1</text>
+<text x="230" y="315" font-size="18" text-anchor="end" fill="#0f172a">fila 2</text>
+<rect x="290" y="130" width="140" height="100" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<rect x="430" y="130" width="140" height="100" fill="#bbf7d0" stroke="#16a34a" stroke-width="5"/>
+<rect x="570" y="130" width="140" height="100" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<rect x="290" y="250" width="140" height="100" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<rect x="430" y="250" width="140" height="100" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<rect x="570" y="250" width="140" height="100" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="360" y="192" font-size="28" text-anchor="middle" fill="#0f172a">4</text>
+<text x="500" y="192" font-size="28" text-anchor="middle" fill="#0f172a" font-weight="bold">2</text>
+<text x="640" y="192" font-size="28" text-anchor="middle" fill="#0f172a">3</text>
+<text x="360" y="312" font-size="28" text-anchor="middle" fill="#0f172a">1</text>
+<text x="500" y="312" font-size="28" text-anchor="middle" fill="#0f172a">0</text>
+<text x="640" y="312" font-size="28" text-anchor="middle" fill="#0f172a">5</text>
+<text x="780" y="192" font-size="28" text-anchor="middle" fill="#2563eb" font-weight="bold">2</text>
+<text x="780" y="312" font-size="28" text-anchor="middle" fill="#2563eb">0</text>
+<text x="230" y="395" font-size="18" text-anchor="end" fill="#dc2626" font-weight="bold">máx. col.</text>
+<text x="360" y="395" font-size="28" text-anchor="middle" fill="#dc2626">4</text>
+<text x="500" y="395" font-size="28" text-anchor="middle" fill="#dc2626" font-weight="bold">2</text>
+<text x="640" y="395" font-size="28" text-anchor="middle" fill="#dc2626">5</text>
+<text x="500" y="460" font-size="20" text-anchor="middle" fill="#0f172a">maximin = máx(2, 0) = 2        minimax = mín(4, 2, 5) = 2</text>
+<text x="500" y="500" font-size="18" text-anchor="middle" fill="#475569">La casilla verde es mínimo de su fila y máximo de su columna: punto de silla, valor 2.</text>
+</svg>

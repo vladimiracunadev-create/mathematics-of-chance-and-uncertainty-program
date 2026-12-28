@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>El precio de esperar: eventos tardíos frente a demora de cierre</title>
+<desc>Dos paneles de barras horizontales para seis valores de tolerancia L entre 0 y 40 segundos. A la izquierda, el porcentaje de eventos tardíos baja de 9,0 a 0. A la derecha, la demora media de cierre de las ventanas sube de 1,03 a 41,08 segundos.</desc>
+<rect width="1000" height="560" fill="#f7f5ef"/>
+<text x="500" y="36" font-size="22" text-anchor="middle" fill="#2a2a2a" font-weight="bold">Más tolerancia, menos tardíos, pero más espera</text>
+<text x="500" y="60" font-size="14" text-anchor="middle" fill="#4a4a4a">400 eventos sintéticos, ventanas de 10 s; resultados del laboratorio de la clase</text>
+<text x="250" y="102" font-size="16" text-anchor="middle" fill="#9a5b13" font-weight="bold">Eventos tardíos (% de 400)</text>
+<text x="745" y="102" font-size="16" text-anchor="middle" fill="#1d4e89" font-weight="bold">Demora media de cierre (s)</text>
+<line x1="120" y1="115" x2="120" y2="500" stroke="#777" stroke-width="2"/>
+<line x1="560" y1="115" x2="560" y2="500" stroke="#777" stroke-width="2"/>
+
+<text x="104" y="157" font-size="15" text-anchor="end" fill="#2a2a2a">L = 0</text>
+<rect x="121" y="135" width="252" height="34" fill="#d98c2b"/>
+<text x="383" y="158" font-size="15" fill="#2a2a2a">9,0</text>
+<rect x="561" y="135" width="8" height="34" fill="#2f6db0"/>
+<text x="579" y="158" font-size="15" fill="#2a2a2a">1,03</text>
+
+<text x="104" y="219" font-size="15" text-anchor="end" fill="#2a2a2a">L = 2</text>
+<rect x="121" y="197" width="168" height="34" fill="#d98c2b"/>
+<text x="299" y="220" font-size="15" fill="#2a2a2a">6,0</text>
+<rect x="561" y="197" width="24" height="34" fill="#2f6db0"/>
+<text x="595" y="220" font-size="15" fill="#2a2a2a">3,05</text>
+
+<text x="104" y="281" font-size="15" text-anchor="end" fill="#2a2a2a">L = 5</text>
+<rect x="121" y="259" width="62" height="34" fill="#d98c2b"/>
+<text x="193" y="282" font-size="15" fill="#2a2a2a">2,2</text>
+<rect x="561" y="259" width="47" height="34" fill="#2f6db0"/>
+<text x="618" y="282" font-size="15" fill="#2a2a2a">5,85</text>
+
+<text x="104" y="343" font-size="15" text-anchor="end" fill="#2a2a2a">L = 10</text>
+<rect x="121" y="321" width="6" height="34" fill="#d98c2b"/>
+<text x="137" y="344" font-size="15" fill="#2a2a2a">0,2</text>
+<rect x="561" y="321" width="88" height="34" fill="#2f6db0"/>
+<text x="659" y="344" font-size="15" fill="#2a2a2a">11,04</text>
+
+<text x="104" y="405" font-size="15" text-anchor="end" fill="#2a2a2a">L = 20</text>
+<text x="131" y="406" font-size="15" fill="#2a2a2a">0,0</text>
+<rect x="561" y="383" width="168" height="34" fill="#2f6db0"/>
+<text x="739" y="406" font-size="15" fill="#2a2a2a">21,03</text>
+
+<text x="104" y="467" font-size="15" text-anchor="end" fill="#2a2a2a">L = 40</text>
+<text x="131" y="468" font-size="15" fill="#2a2a2a">0,0</text>
+<rect x="561" y="445" width="329" height="34" fill="#2f6db0"/>
+<text x="900" y="468" font-size="15" fill="#2a2a2a">41,08</text>
+
+<text x="500" y="530" font-size="15" text-anchor="middle" fill="#3b3b3b">No existe una tolerancia que gane en las dos columnas a la vez: cada mejora a la izquierda se paga a la derecha.</text>
+</svg>

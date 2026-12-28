@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Mensajes con violaciones por tramo de cien: el salto del cambio de esquema</title>
+<desc>Diez barras, una por tramo de cien mensajes. Las siete primeras valen 5, 7, 11, 8, 7, 5 y 10. Las tres últimas valen 100 porque a partir del mensaje 701 el productor renombró el campo minuto a min sin avisar. Una línea punteada marca un umbral de alerta del 20 por ciento.</desc>
+<rect width="1000" height="560" fill="#f7f5ef"/>
+<text x="500" y="36" font-size="22" text-anchor="middle" fill="#2a2a2a" font-weight="bold">Un cambio de esquema se ve como un escalón</text>
+<line x1="90" y1="460" x2="940" y2="460" stroke="#555" stroke-width="2"/>
+<line x1="90" y1="110" x2="90" y2="460" stroke="#555" stroke-width="2"/>
+<text x="80" y="464" font-size="14" text-anchor="end" fill="#555">0</text>
+<text x="80" y="289" font-size="14" text-anchor="end" fill="#555">50</text>
+<line x1="85" y1="285" x2="940" y2="285" stroke="#d6d2c4" stroke-width="1"/>
+<text x="80" y="114" font-size="14" text-anchor="end" fill="#555">100</text>
+<line x1="85" y1="110" x2="940" y2="110" stroke="#d6d2c4" stroke-width="1"/>
+<text x="30" y="330" font-size="14" fill="#555" transform="rotate(-90 30 330)">mensajes con violación (de 100)</text>
+<line x1="90" y1="390" x2="940" y2="390" stroke="#c0392b" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="672" y="372" font-size="14" text-anchor="end" fill="#c0392b">umbral de alerta: 20</text>
+
+<rect x="108" y="442.5" width="60" height="17.5" fill="#6a97c9"/><text x="138" y="435.5" font-size="15" text-anchor="middle" fill="#222">5</text>
+<rect x="190" y="435.5" width="60" height="24.5" fill="#6a97c9"/><text x="220" y="428.5" font-size="15" text-anchor="middle" fill="#222">7</text>
+<rect x="272" y="421.5" width="60" height="38.5" fill="#6a97c9"/><text x="302" y="414.5" font-size="15" text-anchor="middle" fill="#222">11</text>
+<rect x="354" y="432" width="60" height="28" fill="#6a97c9"/><text x="384" y="425" font-size="15" text-anchor="middle" fill="#222">8</text>
+<rect x="436" y="435.5" width="60" height="24.5" fill="#6a97c9"/><text x="466" y="428.5" font-size="15" text-anchor="middle" fill="#222">7</text>
+<rect x="518" y="442.5" width="60" height="17.5" fill="#6a97c9"/><text x="548" y="435.5" font-size="15" text-anchor="middle" fill="#222">5</text>
+<rect x="600" y="425" width="60" height="35" fill="#6a97c9"/><text x="630" y="418" font-size="15" text-anchor="middle" fill="#222">10</text>
+<rect x="682" y="110" width="60" height="350" fill="#c0392b"/><text x="712" y="103" font-size="15" text-anchor="middle" fill="#222">100</text>
+<rect x="764" y="110" width="60" height="350" fill="#c0392b"/><text x="794" y="103" font-size="15" text-anchor="middle" fill="#222">100</text>
+<rect x="846" y="110" width="60" height="350" fill="#c0392b"/><text x="876" y="103" font-size="15" text-anchor="middle" fill="#222">100</text>
+
+<text x="138" y="482" font-size="14" text-anchor="middle" fill="#555">1–100</text>
+<text x="302" y="482" font-size="14" text-anchor="middle" fill="#555">201–300</text>
+<text x="466" y="482" font-size="14" text-anchor="middle" fill="#555">401–500</text>
+<text x="630" y="482" font-size="14" text-anchor="middle" fill="#555">601–700</text>
+<text x="794" y="482" font-size="14" text-anchor="middle" fill="#555">701–800</text>
+<text x="876" y="502" font-size="14" text-anchor="middle" fill="#555">901–1000</text>
+<text x="500" y="536" font-size="15" text-anchor="middle" fill="#3b3b3b">A partir del mensaje 701 el campo minuto pasó a llamarse min: ningún mensaje cumple el contrato v1.</text>
+</svg>

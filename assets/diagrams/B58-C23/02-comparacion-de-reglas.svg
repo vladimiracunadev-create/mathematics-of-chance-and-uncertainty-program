@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Comparación de cinco reglas de alerta sobre el mismo día</title>
+<desc>Tabla con cinco filas, una por regla: un minuto, dos seguidos, tres seguidos, cinco seguidos y tres de cinco. Para cada una se muestran las alertas verdaderas y las falsas, los incidentes detectados de tres y el retraso de detección en minutos para cada incidente.</desc>
+<rect width="1000" height="560" fill="#f4f7fb"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#1d2b3a" font-weight="bold">Cada regla cambia falsas alarmas por retraso o por incidentes perdidos</text>
+<rect x="40" y="75" width="920" height="50" fill="#bcd4ea" stroke="#1d4e89" stroke-width="2"/>
+<g font-size="16" font-weight="bold" fill="#1d2b3a" text-anchor="middle">
+<text x="130" y="107">Regla</text><text x="290" y="107">Verdaderas</text><text x="430" y="107">Falsas</text><text x="590" y="107">Detectados</text><text x="820" y="107">Retraso en minutos</text>
+</g>
+<g font-size="17" fill="#1d2b3a" text-anchor="middle">
+<rect x="40" y="125" width="920" height="66" fill="#fbe0dc" stroke="#8a97a6"/>
+<text x="130" y="165" font-weight="bold">1 minuto</text><text x="290" y="165">4</text><text x="430" y="165" fill="#c0392b" font-weight="bold">12</text><text x="590" y="165">3 de 3</text><text x="820" y="165">0, 0, 0</text>
+<rect x="40" y="191" width="920" height="66" fill="#ffffff" stroke="#8a97a6"/>
+<text x="130" y="231" font-weight="bold">2 seguidos</text><text x="290" y="231">3</text><text x="430" y="231">0</text><text x="590" y="231">3 de 3</text><text x="820" y="231">1, 3, 1</text>
+<rect x="40" y="257" width="920" height="66" fill="#ffffff" stroke="#8a97a6"/>
+<text x="130" y="297" font-weight="bold">3 seguidos</text><text x="290" y="297">3</text><text x="430" y="297">0</text><text x="590" y="297">3 de 3</text><text x="820" y="297">2, 4, 2</text>
+<rect x="40" y="323" width="920" height="66" fill="#fde9c9" stroke="#8a97a6"/>
+<text x="130" y="363" font-weight="bold">5 seguidos</text><text x="290" y="363">1</text><text x="430" y="363">0</text><text x="590" y="363" fill="#c0392b" font-weight="bold">1 de 3</text><text x="820" y="363">4, nada, nada</text>
+<rect x="40" y="389" width="920" height="66" fill="#d7ead7" stroke="#2f6b3a" stroke-width="2"/>
+<text x="130" y="429" font-weight="bold">3 de 5</text><text x="290" y="429">3</text><text x="430" y="429">0</text><text x="590" y="429">3 de 3</text><text x="820" y="429">2, 3, 2</text>
+</g>
+<text x="500" y="492" font-size="16" text-anchor="middle" fill="#1d2b3a">Incidentes: 60 min con factor 3, 5 min con factor 2,2 y 3 min con factor 4.</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#1d2b3a" font-weight="bold">Ninguna regla es la mejor en abstracto: depende de qué cueste más, el ruido o el retraso.</text>
+</svg>

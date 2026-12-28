@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Un contrato de feed y las cinco clases de violación</title>
+<desc>A la izquierda, la tabla del contrato versión 1 con siete campos: tipo, obligatoriedad y restricción. A la derecha, un mensaje de ejemplo con tres violaciones marcadas: tipo equivocado en el minuto, valor no previsto en el tipo de evento y campo extra. Abajo, los recuentos de violaciones del flujo de 1000 mensajes: falta 315, tipo 13, rango 6, valor 8 y extra 324.</desc>
+<rect width="1000" height="560" fill="#f4f7fb"/>
+<text x="500" y="34" font-size="22" text-anchor="middle" fill="#1d2b3a" font-weight="bold">El contrato dice qué es un mensaje válido</text>
+<rect x="30" y="56" width="460" height="320" rx="8" fill="#ffffff" stroke="#1d4e89" stroke-width="2"/>
+<text x="260" y="82" font-size="17" text-anchor="middle" fill="#1d4e89" font-weight="bold">Contrato v1</text>
+<text x="44" y="110" font-size="14" fill="#5a6877" font-weight="bold">campo</text>
+<text x="140" y="110" font-size="14" fill="#5a6877" font-weight="bold">tipo</text>
+<text x="215" y="110" font-size="14" fill="#5a6877" font-weight="bold">obligatorio</text>
+<text x="315" y="110" font-size="14" fill="#5a6877" font-weight="bold">restricción</text>
+<line x1="40" y1="118" x2="480" y2="118" stroke="#8a97a6" stroke-width="1"/>
+<text x="44" y="144" font-size="15" fill="#1d2b3a">id</text><text x="140" y="144" font-size="15" fill="#1d2b3a">entero</text><text x="215" y="144" font-size="15" fill="#1d2b3a">sí</text><text x="315" y="144" font-size="15" fill="#1d2b3a">mayor que 0</text>
+<text x="44" y="172" font-size="15" fill="#1d2b3a">partido</text><text x="140" y="172" font-size="15" fill="#1d2b3a">texto</text><text x="215" y="172" font-size="15" fill="#1d2b3a">sí</text><text x="315" y="172" font-size="15" fill="#1d2b3a">ninguna</text>
+<text x="44" y="200" font-size="15" fill="#1d2b3a">minuto</text><text x="140" y="200" font-size="15" fill="#1d2b3a">entero</text><text x="215" y="200" font-size="15" fill="#1d2b3a">sí</text><text x="315" y="200" font-size="15" fill="#1d2b3a">de 0 a 130</text>
+<text x="44" y="228" font-size="15" fill="#1d2b3a">tipo</text><text x="140" y="228" font-size="15" fill="#1d2b3a">texto</text><text x="215" y="228" font-size="15" fill="#1d2b3a">sí</text><text x="315" y="228" font-size="15" fill="#1d2b3a">cuatro valores</text>
+<text x="44" y="256" font-size="15" fill="#1d2b3a">equipo</text><text x="140" y="256" font-size="15" fill="#1d2b3a">texto</text><text x="215" y="256" font-size="15" fill="#1d2b3a">sí</text><text x="315" y="256" font-size="15" fill="#1d2b3a">L o V</text>
+<text x="44" y="284" font-size="15" fill="#1d2b3a">rev</text><text x="140" y="284" font-size="15" fill="#1d2b3a">entero</text><text x="215" y="284" font-size="15" fill="#1d2b3a">sí</text><text x="315" y="284" font-size="15" fill="#1d2b3a">1 o más</text>
+<text x="44" y="312" font-size="15" fill="#1d2b3a">var</text><text x="140" y="312" font-size="15" fill="#1d2b3a">booleano</text><text x="215" y="312" font-size="15" fill="#1d2b3a">no</text><text x="315" y="312" font-size="15" fill="#1d2b3a">ninguna</text>
+<text x="260" y="352" font-size="14" text-anchor="middle" fill="#5a6877">Un campo que el contrato no menciona cuenta como «extra».</text>
+
+<rect x="520" y="56" width="450" height="320" rx="8" fill="#ffffff" stroke="#9a5b13" stroke-width="2"/>
+<text x="745" y="82" font-size="17" text-anchor="middle" fill="#9a5b13" font-weight="bold">Un mensaje de ejemplo</text>
+<text x="545" y="120" font-size="16" font-family="monospace" fill="#1d2b3a">id: 412</text>
+<text x="545" y="152" font-size="16" font-family="monospace" fill="#1d2b3a">partido: "P1"</text>
+<text x="545" y="184" font-size="16" font-family="monospace" fill="#c0392b">minuto: "34'"</text>
+<rect x="780" y="168" width="170" height="24" rx="4" fill="#fde8e6" stroke="#c0392b" stroke-width="1"/>
+<text x="865" y="186" font-size="14" text-anchor="middle" fill="#c0392b" font-weight="bold">tipo equivocado</text>
+<text x="545" y="216" font-size="16" font-family="monospace" fill="#c0392b">tipo: "autogol"</text>
+<rect x="780" y="200" width="170" height="24" rx="4" fill="#fde8e6" stroke="#c0392b" stroke-width="1"/>
+<text x="865" y="218" font-size="14" text-anchor="middle" fill="#c0392b" font-weight="bold">valor no previsto</text>
+<text x="545" y="248" font-size="16" font-family="monospace" fill="#1d2b3a">equipo: "L"</text>
+<text x="545" y="280" font-size="16" font-family="monospace" fill="#1d2b3a">rev: 1</text>
+<text x="545" y="312" font-size="16" font-family="monospace" fill="#c0392b">fuente: "cam2"</text>
+<rect x="780" y="296" width="170" height="24" rx="4" fill="#fff4e0" stroke="#9a5b13" stroke-width="1"/>
+<text x="865" y="314" font-size="14" text-anchor="middle" fill="#9a5b13" font-weight="bold">campo extra</text>
+<text x="745" y="352" font-size="14" text-anchor="middle" fill="#5a6877">Mensaje inventado; tres de sus siete campos incumplen.</text>
+
+<text x="500" y="410" font-size="16" text-anchor="middle" fill="#1d2b3a" font-weight="bold">Violaciones halladas en 1000 mensajes sintéticos</text>
+<rect x="30" y="426" width="176" height="86" rx="8" fill="#fde8e6" stroke="#c0392b" stroke-width="2"/>
+<text x="118" y="456" font-size="16" text-anchor="middle" fill="#1d2b3a" font-weight="bold">campo ausente</text>
+<text x="118" y="494" font-size="28" text-anchor="middle" fill="#c0392b" font-weight="bold">315</text>
+<rect x="216" y="426" width="176" height="86" rx="8" fill="#fde8e6" stroke="#c0392b" stroke-width="2"/>
+<text x="304" y="456" font-size="16" text-anchor="middle" fill="#1d2b3a" font-weight="bold">tipo equivocado</text>
+<text x="304" y="494" font-size="28" text-anchor="middle" fill="#c0392b" font-weight="bold">13</text>
+<rect x="402" y="426" width="176" height="86" rx="8" fill="#fde8e6" stroke="#c0392b" stroke-width="2"/>
+<text x="490" y="456" font-size="16" text-anchor="middle" fill="#1d2b3a" font-weight="bold">fuera de rango</text>
+<text x="490" y="494" font-size="28" text-anchor="middle" fill="#c0392b" font-weight="bold">6</text>
+<rect x="588" y="426" width="176" height="86" rx="8" fill="#fde8e6" stroke="#c0392b" stroke-width="2"/>
+<text x="676" y="456" font-size="16" text-anchor="middle" fill="#1d2b3a" font-weight="bold">valor no previsto</text>
+<text x="676" y="494" font-size="28" text-anchor="middle" fill="#c0392b" font-weight="bold">8</text>
+<rect x="774" y="426" width="196" height="86" rx="8" fill="#fff4e0" stroke="#9a5b13" stroke-width="2"/>
+<text x="872" y="456" font-size="16" text-anchor="middle" fill="#1d2b3a" font-weight="bold">campo extra</text>
+<text x="872" y="494" font-size="28" text-anchor="middle" fill="#9a5b13" font-weight="bold">324</text>
+</svg>

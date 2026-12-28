@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Reconciliación comparando huellas de prefijos</title>
+<desc>Una tabla de seis filas, una por cada prefijo de eventos aplicados, con la huella de la réplica A, la de la réplica C y una marca de igual o distinto. Las huellas coinciden en los prefijos de 1 y 2 eventos y difieren desde el prefijo de 3. A la derecha, los pasos de la reparación.</desc>
+<rect width="1000" height="560" fill="#f4f7fb"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#1d2b3a" font-weight="bold">Se busca el primer prefijo donde las huellas dejan de coincidir</text>
+<text x="500" y="66" font-size="15" text-anchor="middle" fill="#3b4a5a">Cada fila compara A y C tras aplicar los primeros k eventos de su propia lista</text>
+<rect x="40" y="90" width="560" height="50" fill="#bcd4ea" stroke="#1d4e89" stroke-width="2"/>
+<g font-size="16" fill="#1d2b3a" font-weight="bold" text-anchor="middle">
+<text x="95" y="122">k</text><text x="250" y="122">Huella de A</text><text x="430" y="122">Huella de C</text><text x="550" y="122">¿Igual?</text>
+</g>
+<g font-size="16" fill="#1d2b3a" text-anchor="middle">
+<rect x="40" y="140" width="560" height="52" fill="#ffffff" stroke="#8a97a6"/><text x="95" y="172">1</text><text x="250" y="172">c476be8fdc</text><text x="430" y="172">c476be8fdc</text><text x="550" y="172" fill="#2f6b3a" font-weight="bold">sí</text>
+<rect x="40" y="192" width="560" height="52" fill="#ffffff" stroke="#8a97a6"/><text x="95" y="224">2</text><text x="250" y="224">d527e152aa</text><text x="430" y="224">d527e152aa</text><text x="550" y="224" fill="#2f6b3a" font-weight="bold">sí</text>
+<rect x="40" y="244" width="560" height="52" fill="#fbe0dc" stroke="#c0392b" stroke-width="2"/><text x="95" y="276">3</text><text x="250" y="276">66d8d7cc45</text><text x="430" y="276">2415da25c3</text><text x="550" y="276" fill="#c0392b" font-weight="bold">no</text>
+<rect x="40" y="296" width="560" height="52" fill="#ffffff" stroke="#8a97a6"/><text x="95" y="328">4</text><text x="250" y="328">64b1ab94dc</text><text x="430" y="328">8e75d64849</text><text x="550" y="328" fill="#c0392b" font-weight="bold">no</text>
+<rect x="40" y="348" width="560" height="52" fill="#ffffff" stroke="#8a97a6"/><text x="95" y="380">5</text><text x="250" y="380">0c47c89eef</text><text x="430" y="380">c3cd54747e</text><text x="550" y="380" fill="#c0392b" font-weight="bold">no</text>
+<rect x="40" y="400" width="560" height="52" fill="#ffffff" stroke="#8a97a6"/><text x="95" y="432">6</text><text x="250" y="432">059164aff1</text><text x="430" y="432">c3cd54747e</text><text x="550" y="432" fill="#c0392b" font-weight="bold">no</text>
+</g>
+<text x="40" y="490" font-size="15" fill="#3b4a5a">C solo tiene 5 eventos: su prefijo de 6 repite el de 5. La divergencia aparece en k = 3.</text>
+<rect x="640" y="90" width="320" height="362" fill="#ffffff" stroke="#1d4e89" stroke-width="2" rx="8"/>
+<text x="800" y="124" font-size="19" text-anchor="middle" fill="#1d4e89" font-weight="bold">Reparación</text>
+<g font-size="16" fill="#1d2b3a" text-anchor="middle">
+<text x="800" y="164">1. Comparar huellas finales:</text><text x="800" y="188">son distintas.</text>
+<text x="800" y="228">2. Localizar el primer prefijo</text><text x="800" y="252">que difiere: k = 3.</text>
+<text x="800" y="292">3. Listar números ausentes</text><text x="800" y="316">en C: solo el 3.</text>
+<text x="800" y="356">4. Pedir el 3, reaplicar en orden</text><text x="800" y="380">de secuencia.</text>
+<text x="800" y="420" font-weight="bold">5. Huellas iguales: 059164aff1</text>
+</g>
+</svg>

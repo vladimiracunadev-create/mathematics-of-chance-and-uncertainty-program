@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>El orden de aplicación cambia el estado cuando la anulación es ansiosa</title>
+<desc>Dos columnas. A la izquierda, el gol 1 se aplica antes de su anulación y el marcador local queda en cero. A la derecha, la anulación llega primero, no encuentra nada que borrar y después el gol 1 se suma. Debajo, una barra indica que 360 de 720 órdenes dan el estado correcto.</desc>
+<rect width="1000" height="560" fill="#f4f7fb"/>
+<defs><marker id="a" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="#1d4e89"/></marker></defs>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#1d2b3a" font-weight="bold">Una corrección aplicada antes que su objetivo se pierde</text>
+<rect x="40" y="70" width="430" height="300" fill="#ffffff" stroke="#2f6b3a" stroke-width="2" rx="8"/>
+<text x="255" y="102" font-size="19" text-anchor="middle" fill="#2f6b3a" font-weight="bold">Orden correcto</text>
+<rect x="70" y="125" width="170" height="50" fill="#d7ead7" stroke="#2f6b3a" stroke-width="2"/>
+<text x="155" y="156" font-size="16" text-anchor="middle" fill="#1d2b3a">1. gol 1 (local)</text>
+<line x1="155" y1="175" x2="155" y2="205" stroke="#1d4e89" stroke-width="3" marker-end="url(#a)"/>
+<rect x="70" y="210" width="170" height="50" fill="#d7ead7" stroke="#2f6b3a" stroke-width="2"/>
+<text x="155" y="241" font-size="16" text-anchor="middle" fill="#1d2b3a">2. anula gol 1</text>
+<text x="350" y="148" font-size="16" text-anchor="middle" fill="#1d2b3a">Tras el paso 1:</text>
+<text x="350" y="172" font-size="16" text-anchor="middle" fill="#1d2b3a">goles {1}</text>
+<text x="350" y="228" font-size="16" text-anchor="middle" fill="#1d2b3a">Tras el paso 2:</text>
+<text x="350" y="252" font-size="16" text-anchor="middle" fill="#1d2b3a">goles { } vacío</text>
+<text x="255" y="320" font-size="18" text-anchor="middle" fill="#2f6b3a" font-weight="bold">Resultado: local 0</text>
+<rect x="530" y="70" width="430" height="300" fill="#ffffff" stroke="#c0392b" stroke-width="2" rx="8"/>
+<text x="745" y="102" font-size="19" text-anchor="middle" fill="#c0392b" font-weight="bold">Orden invertido</text>
+<rect x="560" y="125" width="170" height="50" fill="#fbe0dc" stroke="#c0392b" stroke-width="2"/>
+<text x="645" y="156" font-size="16" text-anchor="middle" fill="#1d2b3a">anula gol 1</text>
+<line x1="645" y1="175" x2="645" y2="205" stroke="#1d4e89" stroke-width="3" marker-end="url(#a)"/>
+<rect x="560" y="210" width="170" height="50" fill="#fbe0dc" stroke="#c0392b" stroke-width="2"/>
+<text x="645" y="241" font-size="16" text-anchor="middle" fill="#1d2b3a">gol 1 (local)</text>
+<text x="840" y="148" font-size="16" text-anchor="middle" fill="#1d2b3a">No hay gol que borrar:</text>
+<text x="840" y="172" font-size="16" text-anchor="middle" fill="#1d2b3a">la anulación se pierde</text>
+<text x="840" y="228" font-size="16" text-anchor="middle" fill="#1d2b3a">Tras el paso 2:</text>
+<text x="840" y="252" font-size="16" text-anchor="middle" fill="#1d2b3a">goles {1}</text>
+<text x="745" y="320" font-size="18" text-anchor="middle" fill="#c0392b" font-weight="bold">Resultado: local 1</text>
+<text x="500" y="410" font-size="18" text-anchor="middle" fill="#1d2b3a" font-weight="bold">Seis eventos del laboratorio: 720 órdenes posibles</text>
+<rect x="100" y="430" width="400" height="44" fill="#d7ead7" stroke="#2f6b3a" stroke-width="2"/>
+<rect x="500" y="430" width="400" height="44" fill="#fbe0dc" stroke="#c0392b" stroke-width="2"/>
+<text x="300" y="459" font-size="17" text-anchor="middle" fill="#1d2b3a">360 dan el estado correcto</text>
+<text x="700" y="459" font-size="17" text-anchor="middle" fill="#1d2b3a">360 dan otro estado</text>
+<text x="500" y="515" font-size="15" text-anchor="middle" fill="#3b4a5a">Con una regla que no conmuta, el orden es parte del dato y debe conservarse.</text>
+</svg>

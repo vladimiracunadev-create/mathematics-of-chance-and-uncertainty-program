@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Cuántos mensajes pasan con cada regla y qué marcador resulta</title>
+<desc>Cuatro barras horizontales con los mensajes que pasan: 365 sin filtro, 317 con deduplicación por identificador y memoria de 20, 264 deduplicando por contenido y 300 por identificador con memoria ilimitada. Una línea marca los 300 eventos únicos reales. Debajo, el marcador ingenuo 9 a 12 frente al real 9 a 8.</desc>
+<rect width="1000" height="560" fill="#f4f7fb"/>
+<text x="500" y="36" font-size="22" text-anchor="middle" fill="#1d2b3a" font-weight="bold">Tres reglas, tres resultados distintos</text>
+<line x1="780" y1="75" x2="780" y2="385" stroke="#2e8b57" stroke-width="3" stroke-dasharray="8 6"/>
+<text x="780" y="68" font-size="15" text-anchor="middle" fill="#1e5c3a" font-weight="bold">300 eventos únicos</text>
+<text x="310" y="132" font-size="16" text-anchor="end" fill="#1d2b3a">Sin filtro</text>
+<rect x="330" y="108" width="548" height="36" fill="#c0392b"/>
+<text x="870" y="133" font-size="17" text-anchor="end" fill="#ffffff" font-weight="bold">365</text>
+<text x="310" y="202" font-size="16" text-anchor="end" fill="#1d2b3a">Por id, memoria 20</text>
+<rect x="330" y="178" width="476" height="36" fill="#d98c2b"/>
+<text x="798" y="203" font-size="17" text-anchor="end" fill="#1d2b3a" font-weight="bold">317</text>
+<text x="310" y="272" font-size="16" text-anchor="end" fill="#1d2b3a">Por id, sin límite</text>
+<rect x="330" y="248" width="450" height="36" fill="#2e8b57"/>
+<text x="772" y="273" font-size="17" text-anchor="end" fill="#ffffff" font-weight="bold">300</text>
+<text x="310" y="342" font-size="16" text-anchor="end" fill="#1d2b3a">Por contenido</text>
+<rect x="330" y="318" width="396" height="36" fill="#6a4c93"/>
+<text x="718" y="343" font-size="17" text-anchor="end" fill="#ffffff" font-weight="bold">264</text>
+<text x="500" y="378" font-size="14" text-anchor="middle" fill="#3b4a5a">mensajes que pasan el filtro (escala común)</text>
+
+<rect x="110" y="410" width="360" height="120" rx="8" fill="#fde8e6" stroke="#c0392b" stroke-width="2"/>
+<text x="290" y="440" font-size="16" text-anchor="middle" fill="#1d2b3a" font-weight="bold">Marcador sin filtro</text>
+<text x="290" y="490" font-size="38" text-anchor="middle" fill="#c0392b" font-weight="bold">9 - 12</text>
+<text x="290" y="516" font-size="14" text-anchor="middle" fill="#1d2b3a">cuatro goles de más del visitante</text>
+<rect x="530" y="410" width="360" height="120" rx="8" fill="#dff2e3" stroke="#2e8b57" stroke-width="2"/>
+<text x="710" y="440" font-size="16" text-anchor="middle" fill="#1d2b3a" font-weight="bold">Marcador real y deduplicado</text>
+<text x="710" y="490" font-size="38" text-anchor="middle" fill="#1e5c3a" font-weight="bold">9 - 8</text>
+<text x="710" y="516" font-size="14" text-anchor="middle" fill="#1d2b3a">por id, sin límite de memoria</text>
+</svg>

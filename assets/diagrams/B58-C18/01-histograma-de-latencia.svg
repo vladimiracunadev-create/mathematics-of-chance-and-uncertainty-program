@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Histograma de latencias simuladas con dos jorobas</title>
+<desc>Histograma de 20000 latencias simuladas en milisegundos, en intervalos de 40 ms, con altura proporcional a la raíz cuadrada del conteo. Una joroba grande entre 0 y 200 ms con mediana 81 y media 101, y una joroba pequeña entre 520 y 680 ms causada por retransmisiones. Se marcan la mediana, la media, el percentil 95 en 205 ms y el percentil 99 en 586 ms.</desc>
+<rect width="1000" height="560" fill="#f7f5ef"/>
+<text x="500" y="34" font-size="22" text-anchor="middle" fill="#2a2a2a" font-weight="bold">Una latencia con dos jorobas: el promedio no cuenta la historia</text>
+<text x="500" y="58" font-size="14" text-anchor="middle" fill="#4a4a4a">20 000 latencias sintéticas; la altura de cada barra es proporcional a la raíz cuadrada del conteo</text>
+<line x1="70" y1="420" x2="900" y2="420" stroke="#555" stroke-width="2"/>
+<rect x="70" y="286" width="34" height="134" fill="#6a97c9"/>
+<rect x="108" y="120" width="34" height="300" fill="#1d4e89"/>
+<rect x="146" y="167" width="34" height="253" fill="#6a97c9"/>
+<rect x="184" y="258" width="34" height="162" fill="#6a97c9"/>
+<rect x="222" y="316" width="34" height="104" fill="#6a97c9"/>
+<rect x="260" y="355" width="34" height="65" fill="#6a97c9"/>
+<rect x="298" y="378" width="34" height="42" fill="#6a97c9"/>
+<rect x="336" y="396" width="34" height="24" fill="#6a97c9"/>
+<rect x="374" y="403" width="34" height="17" fill="#6a97c9"/>
+<rect x="412" y="409" width="34" height="11" fill="#6a97c9"/>
+<rect x="450" y="413" width="34" height="7" fill="#6a97c9"/>
+<rect x="488" y="413" width="34" height="7" fill="#6a97c9"/>
+<rect x="526" y="414" width="34" height="6" fill="#6a97c9"/>
+<rect x="564" y="386" width="34" height="34" fill="#c0762b"/>
+<rect x="602" y="377" width="34" height="43" fill="#c0762b"/>
+<rect x="640" y="389" width="34" height="31" fill="#c0762b"/>
+<rect x="678" y="397" width="34" height="23" fill="#c0762b"/>
+<rect x="716" y="409" width="34" height="11" fill="#c0762b"/>
+<rect x="754" y="414" width="34" height="6" fill="#c0762b"/>
+<rect x="792" y="417" width="34" height="3" fill="#c0762b"/>
+<rect x="830" y="417" width="34" height="3" fill="#c0762b"/>
+<line x1="147" y1="100" x2="147" y2="420" stroke="#1e5c3a" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="141" y="108" font-size="15" text-anchor="end" fill="#1e5c3a" font-weight="bold">mediana 81</text>
+<line x1="166" y1="116" x2="166" y2="420" stroke="#6a4c93" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="172" y="132" font-size="15" fill="#6a4c93" font-weight="bold">media 101</text>
+<line x1="265" y1="100" x2="265" y2="420" stroke="#9a5b13" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="271" y="108" font-size="15" fill="#9a5b13" font-weight="bold">percentil 95: 205</text>
+<line x1="627" y1="100" x2="627" y2="420" stroke="#c0392b" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="621" y="108" font-size="15" text-anchor="end" fill="#c0392b" font-weight="bold">percentil 99: 586</text>
+<text x="70" y="444" font-size="14" text-anchor="middle" fill="#555">0</text>
+<text x="260" y="444" font-size="14" text-anchor="middle" fill="#555">200</text>
+<text x="450" y="444" font-size="14" text-anchor="middle" fill="#555">400</text>
+<text x="640" y="444" font-size="14" text-anchor="middle" fill="#555">600</text>
+<text x="830" y="444" font-size="14" text-anchor="middle" fill="#555">800</text>
+<text x="900" y="444" font-size="14" fill="#555">ms</text>
+<rect x="80" y="466" width="18" height="18" fill="#6a97c9"/>
+<text x="106" y="481" font-size="15" fill="#2a2a2a">camino normal (cuerpo lognormal)</text>
+<rect x="420" y="466" width="18" height="18" fill="#c0762b"/>
+<text x="446" y="481" font-size="15" fill="#2a2a2a">retransmisión: +500 ms en el 2 % de los mensajes</text>
+<text x="500" y="524" font-size="15" text-anchor="middle" fill="#3b3b3b">El 33 % de los eventos supera la media, y el percentil 99 es más de siete veces la mediana.</text>
+</svg>

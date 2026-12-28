@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Matriz de minimización: qué campos necesita cada uso</title>
+<desc>Tabla de seis campos del registro de un participante ficticio (identificador, club, posición, edad, altura y pulso máximo) frente a tres usos: panel público, análisis interno y equipo médico. Cada celda indica si el uso necesita el campo. El panel público solo necesita club y posición; el pulso máximo solo lo necesita el equipo médico.</desc>
+<rect width="1000" height="560" fill="#f4f7fb"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#1d2b3a" font-weight="bold">Cada uso recibe solo los campos que necesita</text>
+<text x="500" y="66" font-size="15" text-anchor="middle" fill="#3b4a5a">Participantes ficticios del laboratorio; «seudo» significa identificador sustituido por un seudónimo</text>
+<rect x="40" y="90" width="920" height="54" fill="#bcd4ea" stroke="#1d4e89" stroke-width="2"/>
+<g font-size="17" font-weight="bold" fill="#1d2b3a" text-anchor="middle">
+<text x="150" y="124">Campo</text><text x="440" y="124">Panel público</text><text x="650" y="124">Análisis interno</text><text x="860" y="124">Equipo médico</text>
+</g>
+<g font-size="17" fill="#1d2b3a" text-anchor="middle">
+<rect x="40" y="144" width="920" height="56" fill="#ffffff" stroke="#8a97a6"/>
+<text x="150" y="179" font-weight="bold">identificador</text><text x="440" y="179" fill="#c0392b">no</text><text x="650" y="179" fill="#9a5b13">seudo</text><text x="860" y="179" fill="#2f6b3a">sí</text>
+<rect x="40" y="200" width="920" height="56" fill="#ffffff" stroke="#8a97a6"/>
+<text x="150" y="235" font-weight="bold">club</text><text x="440" y="235" fill="#2f6b3a">sí</text><text x="650" y="235" fill="#2f6b3a">sí</text><text x="860" y="235" fill="#2f6b3a">sí</text>
+<rect x="40" y="256" width="920" height="56" fill="#ffffff" stroke="#8a97a6"/>
+<text x="150" y="291" font-weight="bold">posición</text><text x="440" y="291" fill="#2f6b3a">sí</text><text x="650" y="291" fill="#2f6b3a">sí</text><text x="860" y="291" fill="#2f6b3a">sí</text>
+<rect x="40" y="312" width="920" height="56" fill="#ffffff" stroke="#8a97a6"/>
+<text x="150" y="347" font-weight="bold">edad</text><text x="440" y="347" fill="#c0392b">no</text><text x="650" y="347" fill="#9a5b13">en tramos</text><text x="860" y="347" fill="#2f6b3a">sí</text>
+<rect x="40" y="368" width="920" height="56" fill="#ffffff" stroke="#8a97a6"/>
+<text x="150" y="403" font-weight="bold">altura</text><text x="440" y="403" fill="#c0392b">no</text><text x="650" y="403" fill="#9a5b13">en tramos</text><text x="860" y="403" fill="#2f6b3a">sí</text>
+<rect x="40" y="424" width="920" height="56" fill="#fbe0dc" stroke="#c0392b" stroke-width="2"/>
+<text x="150" y="459" font-weight="bold">pulso máximo</text><text x="440" y="459" fill="#c0392b">no</text><text x="650" y="459" fill="#c0392b">no</text><text x="860" y="459" fill="#2f6b3a">sí, restringido</text>
+</g>
+<text x="500" y="512" font-size="16" text-anchor="middle" fill="#1d2b3a">Descartados del panel público: 4 de 6 campos. El dato biométrico queda en un solo lugar.</text>
+<text x="500" y="538" font-size="15" text-anchor="middle" fill="#3b4a5a">Qué uso es legítimo y qué plazo corresponde depende de la norma vigente en cada jurisdicción.</text>
+</svg>

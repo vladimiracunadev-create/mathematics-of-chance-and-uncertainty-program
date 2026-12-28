@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Partición al azar frente a partición temporal</title>
+<desc>Dos tiras de 20 minutos. En la partición al azar los minutos de prueba quedan rodeados de minutos de entrenamiento y el error del vecino más cercano es 3,806. En la partición temporal la prueba va después del entrenamiento y el error es 5,611. La media de entrenamiento da 3,628.</desc>
+<rect width="1000" height="560" fill="#f7f9fc"/>
+<text x="500" y="40" font-size="22" font-weight="bold" text-anchor="middle" fill="#1f2a44">Barajar el tiempo regala vecinos a la prueba</text>
+<text x="40" y="95" font-size="17" font-weight="bold" fill="#1f2a44">Partición al azar</text>
+<rect x="40" y="110" width="44" height="44" fill="#4a7fc1"/>
+<rect x="90" y="110" width="44" height="44" fill="#e0a526"/>
+<rect x="140" y="110" width="44" height="44" fill="#4a7fc1"/>
+<rect x="190" y="110" width="44" height="44" fill="#4a7fc1"/>
+<rect x="240" y="110" width="44" height="44" fill="#e0a526"/>
+<rect x="290" y="110" width="44" height="44" fill="#4a7fc1"/>
+<rect x="340" y="110" width="44" height="44" fill="#4a7fc1"/>
+<rect x="390" y="110" width="44" height="44" fill="#4a7fc1"/>
+<rect x="440" y="110" width="44" height="44" fill="#e0a526"/>
+<rect x="490" y="110" width="44" height="44" fill="#4a7fc1"/>
+<rect x="540" y="110" width="44" height="44" fill="#4a7fc1"/>
+<rect x="590" y="110" width="44" height="44" fill="#e0a526"/>
+<rect x="640" y="110" width="44" height="44" fill="#4a7fc1"/>
+<rect x="690" y="110" width="44" height="44" fill="#4a7fc1"/>
+<rect x="740" y="110" width="44" height="44" fill="#4a7fc1"/>
+<rect x="790" y="110" width="44" height="44" fill="#e0a526"/>
+<rect x="840" y="110" width="44" height="44" fill="#4a7fc1"/>
+<rect x="890" y="110" width="44" height="44" fill="#4a7fc1"/>
+<text x="500" y="190" font-size="16" text-anchor="middle" fill="#222">Cada minuto de prueba tiene vecinos de entrenamiento a un paso, a ambos lados.</text>
+<text x="500" y="218" font-size="18" font-weight="bold" text-anchor="middle" fill="#2e8b57">Error del vecino más cercano: 3,806</text>
+<text x="40" y="285" font-size="17" font-weight="bold" fill="#1f2a44">Partición temporal</text>
+<rect x="40" y="300" width="44" height="44" fill="#4a7fc1"/>
+<rect x="90" y="300" width="44" height="44" fill="#4a7fc1"/>
+<rect x="140" y="300" width="44" height="44" fill="#4a7fc1"/>
+<rect x="190" y="300" width="44" height="44" fill="#4a7fc1"/>
+<rect x="240" y="300" width="44" height="44" fill="#4a7fc1"/>
+<rect x="290" y="300" width="44" height="44" fill="#4a7fc1"/>
+<rect x="340" y="300" width="44" height="44" fill="#4a7fc1"/>
+<rect x="390" y="300" width="44" height="44" fill="#4a7fc1"/>
+<rect x="440" y="300" width="44" height="44" fill="#4a7fc1"/>
+<rect x="490" y="300" width="44" height="44" fill="#4a7fc1"/>
+<rect x="540" y="300" width="44" height="44" fill="#4a7fc1"/>
+<rect x="590" y="300" width="44" height="44" fill="#4a7fc1"/>
+<rect x="640" y="300" width="44" height="44" fill="#4a7fc1"/>
+<rect x="690" y="300" width="44" height="44" fill="#4a7fc1"/>
+<rect x="740" y="300" width="44" height="44" fill="#e0a526"/>
+<rect x="790" y="300" width="44" height="44" fill="#e0a526"/>
+<rect x="840" y="300" width="44" height="44" fill="#e0a526"/>
+<rect x="890" y="300" width="44" height="44" fill="#e0a526"/>
+<text x="500" y="380" font-size="16" text-anchor="middle" fill="#222">La prueba empieza después del último minuto de entrenamiento, como en la vida real.</text>
+<text x="500" y="408" font-size="18" font-weight="bold" text-anchor="middle" fill="#c0392b">Error del vecino más cercano: 5,611</text>
+<text x="500" y="440" font-size="16" text-anchor="middle" fill="#222">Referencia: predecir siempre la media de entrenamiento da 3,628.</text>
+<rect x="300" y="470" width="24" height="24" fill="#4a7fc1"/>
+<text x="334" y="488" font-size="16" fill="#222">Entrenamiento</text>
+<rect x="520" y="470" width="24" height="24" fill="#e0a526"/>
+<text x="554" y="488" font-size="16" fill="#222">Prueba</text>
+<text x="500" y="530" font-size="15" text-anchor="middle" fill="#444">Esquema de 20 minutos; las cifras vienen de 1.200 minutos sintéticos, 70 % y 30 %.</text>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Dos caminos para contar el mismo flujo: lote y streaming</title>
+<desc>Dos líneas de tiempo de diez minutos. En la de lote, una única publicación al final, cuando el último evento ya llegó, con la cifra completa. En la de streaming, diez publicaciones, una por ventana de un minuto, con valor provisional y posibles revisiones.</desc>
+<rect width="1000" height="560" fill="#f4f7fb"/>
+<defs><marker id="a" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="#555"/></marker></defs>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#1d2b3a" font-weight="bold">Lote: una cifra completa al final. Streaming: muchas cifras a tiempo.</text>
+<text x="60" y="100" font-size="19" fill="#1d4e89" font-weight="bold">Lote</text>
+<line x1="60" y1="150" x2="940" y2="150" stroke="#1d4e89" stroke-width="3" marker-end="url(#a)"/>
+<rect x="60" y="120" width="720" height="60" fill="#cfe2f3" stroke="#1d4e89" stroke-width="2" opacity="0.7"/>
+<text x="420" y="157" font-size="17" text-anchor="middle" fill="#1d2b3a">Se acumulan todos los eventos y no se publica nada</text>
+<rect x="780" y="120" width="160" height="60" fill="#d7ead7" stroke="#2f6b3a" stroke-width="3"/>
+<text x="860" y="147" font-size="16" text-anchor="middle" fill="#1d2b3a" font-weight="bold">Cifra única</text>
+<text x="860" y="168" font-size="15" text-anchor="middle" fill="#1d2b3a">1200 eventos</text>
+<text x="60" y="215" font-size="15" fill="#3b4a5a">Minuto 0 (inicio del flujo)</text>
+<text x="940" y="215" font-size="15" text-anchor="end" fill="#3b4a5a">Segundo 640: llega el último evento</text>
+<text x="60" y="290" font-size="19" fill="#9a5b13" font-weight="bold">Streaming con espera de 5 s</text>
+<line x1="60" y1="340" x2="940" y2="340" stroke="#9a5b13" stroke-width="3" marker-end="url(#a)"/>
+<g font-size="15" text-anchor="middle" fill="#1d2b3a">
+<rect x="60" y="310" width="72" height="60" fill="#fde9c9" stroke="#9a5b13" stroke-width="2"/><text x="96" y="345">V1</text>
+<rect x="140" y="310" width="72" height="60" fill="#fde9c9" stroke="#9a5b13" stroke-width="2"/><text x="176" y="345">V2</text>
+<rect x="220" y="310" width="72" height="60" fill="#fde9c9" stroke="#9a5b13" stroke-width="2"/><text x="256" y="345">V3</text>
+<rect x="300" y="310" width="72" height="60" fill="#fde9c9" stroke="#9a5b13" stroke-width="2"/><text x="336" y="345">V4</text>
+<rect x="380" y="310" width="72" height="60" fill="#fde9c9" stroke="#9a5b13" stroke-width="2"/><text x="416" y="345">V5</text>
+<rect x="460" y="310" width="72" height="60" fill="#fde9c9" stroke="#9a5b13" stroke-width="2"/><text x="496" y="345">V6</text>
+<rect x="540" y="310" width="72" height="60" fill="#fde9c9" stroke="#9a5b13" stroke-width="2"/><text x="576" y="345">V7</text>
+<rect x="620" y="310" width="72" height="60" fill="#fde9c9" stroke="#9a5b13" stroke-width="2"/><text x="656" y="345">V8</text>
+<rect x="700" y="310" width="72" height="60" fill="#fde9c9" stroke="#9a5b13" stroke-width="2"/><text x="736" y="345">V9</text>
+<rect x="780" y="310" width="72" height="60" fill="#fde9c9" stroke="#9a5b13" stroke-width="2"/><text x="816" y="345">V10</text>
+</g>
+<text x="60" y="400" font-size="15" fill="#3b4a5a">Cada Vn es la cuenta de la ventana n, publicada 5 s después de su cierre.</text>
+<rect x="40" y="430" width="920" height="100" fill="#ffffff" stroke="#8a97a6" stroke-width="2" rx="8"/>
+<g font-size="16" fill="#1d2b3a">
+<text x="60" y="462">Lote: ventana 0 disponible hacia el segundo 640. Cifra exacta: 120 por ventana.</text>
+<text x="60" y="490">Streaming: ventana 0 disponible a los 65 s, pero con 7,17 % de eventos aún por llegar.</text>
+<text x="60" y="518" font-weight="bold">No son opuestos: son dos puntos de una misma curva entre rapidez y completitud.</text>
+</g>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Registros únicos de 60 al generalizar los cuasi-identificadores</title>
+<desc>Gráfico de barras con el número de participantes ficticios que son únicos en su grupo, de un total de 60: 60 con los datos originales, 48 con edad en tramos de 5 años y altura en tramos de 10 centímetros, 23 con tramos de 10 años y 20 centímetros, 8 al quitar el club, 1 usando solo posición y edad en tramos de 10 años, y 0 usando solo la edad en tramos, con k igual a 7.</desc>
+<rect width="1000" height="560" fill="#f4f7fb"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#1d2b3a" font-weight="bold">Generalizar reduce a los únicos, pero cuesta detalle</text>
+<text x="500" y="66" font-size="15" text-anchor="middle" fill="#3b4a5a">Participantes ficticios que son únicos en su grupo, de 60</text>
+<line x1="100" y1="420" x2="940" y2="420" stroke="#1d2b3a" stroke-width="2"/>
+<line x1="100" y1="100" x2="100" y2="420" stroke="#1d2b3a" stroke-width="2"/>
+<g font-size="14" fill="#3b4a5a" text-anchor="end">
+<text x="92" y="425">0</text><text x="92" y="372">10</text><text x="92" y="319">20</text><text x="92" y="266">30</text><text x="92" y="213">40</text><text x="92" y="160">50</text><text x="92" y="107">60</text>
+</g>
+<g fill="#c0392b">
+<rect x="120" y="100" width="100" height="320"/>
+</g>
+<g fill="#9a5b13">
+<rect x="250" y="164" width="100" height="256"/>
+<rect x="380" y="297" width="100" height="123"/>
+</g>
+<g fill="#1d4e89">
+<rect x="510" y="377" width="100" height="43"/>
+<rect x="640" y="415" width="100" height="5"/>
+</g>
+<g fill="#2f6b3a">
+<rect x="770" y="418" width="100" height="2"/>
+</g>
+<g font-size="20" text-anchor="middle" fill="#1d2b3a" font-weight="bold">
+<text x="170" y="92">60</text><text x="300" y="156">48</text><text x="430" y="289">23</text><text x="560" y="369">8</text><text x="690" y="407">1</text><text x="820" y="410">0</text>
+</g>
+<g font-size="14" text-anchor="middle" fill="#1d2b3a">
+<text x="170" y="444">original</text><text x="170" y="462">4 campos</text>
+<text x="300" y="444">edad 5 años</text><text x="300" y="462">altura 10 cm</text>
+<text x="430" y="444">edad 10 años</text><text x="430" y="462">altura 20 cm</text>
+<text x="560" y="444">sin club</text><text x="560" y="462">3 campos</text>
+<text x="690" y="444">posición</text><text x="690" y="462">y edad</text>
+<text x="820" y="444">solo edad</text><text x="820" y="462">en tramos</text>
+</g>
+<text x="500" y="500" font-size="16" text-anchor="middle" fill="#1d2b3a" font-weight="bold">Con solo la edad en tramos, k = 7 y el riesgo máximo de singularizar baja a 1/7 = 0,143.</text>
+<text x="500" y="526" font-size="15" text-anchor="middle" fill="#3b4a5a">Cada paso quita información: un conjunto útil para estadística gruesa, no para seguir a una persona.</text>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Latencia p95 por minuto de un día sintético con tres incidentes</title>
+<desc>Gráfico de líneas con el máximo de la latencia p95 por bloques de diez minutos a lo largo de 1440 minutos. La línea base ronda los 200 milisegundos y una línea de umbral marca 400. Tres zonas sombreadas indican los incidentes inyectados: uno largo de 60 minutos, uno corto de 5 y uno muy corto de 3. Varios picos aislados superan el umbral durante un solo minuto.</desc>
+<rect width="1000" height="560" fill="#f4f7fb"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#1d2b3a" font-weight="bold">Un día de latencia: tres incidentes y muchos picos aislados</text>
+<text x="500" y="62" font-size="15" text-anchor="middle" fill="#3b4a5a">Serie sintética, un punto por cada diez minutos (se dibuja el máximo del bloque)</text>
+<rect x="319" y="90" width="36" height="350" fill="#fbe0dc"/>
+<rect x="616" y="90" width="5" height="350" fill="#fbe0dc" stroke="#c0392b" stroke-width="2"/>
+<rect x="796" y="90" width="4" height="350" fill="#fbe0dc" stroke="#c0392b" stroke-width="2"/>
+<line x1="80" y1="440" x2="940" y2="440" stroke="#1d2b3a" stroke-width="2"/>
+<line x1="80" y1="90" x2="80" y2="440" stroke="#1d2b3a" stroke-width="2"/>
+<g font-size="14" fill="#3b4a5a" text-anchor="end">
+<text x="72" y="445">0</text><text x="72" y="406">200</text><text x="72" y="372">400</text><text x="72" y="270">1000</text><text x="72" y="100">2000 ms</text>
+</g>
+<line x1="80" y1="372" x2="940" y2="372" stroke="#9a5b13" stroke-width="3" stroke-dasharray="9 6"/>
+<text x="936" y="364" font-size="16" text-anchor="end" fill="#9a5b13" font-weight="bold">Umbral = 2 veces lo habitual</text>
+<polyline fill="none" stroke="#1d4e89" stroke-width="2" points="80,396 86,399 92,394 98,394 104,399 110,401 116,395 122,401 128,362 134,400 140,401 146,403 152,399 158,393 164,396 170,322 176,398 182,395 188,396 194,393 200,396 206,397 212,364 218,395 224,395 230,399 236,395 242,394 248,388 254,390 260,394 266,392 272,388 278,395 284,393 290,395 297,402 303,397 309,396 315,398 321,309 327,327 333,132 339,295 345,211 351,327 357,399 363,401 369,397 375,393 381,359 387,401 393,398 399,397 405,393 411,400 417,392 423,360 429,395 435,401 441,399 447,400 453,398 459,366 465,387 471,403 477,404 483,396 489,389 495,397 501,399 507,397 513,391 519,395 525,399 531,393 537,398 543,394 549,398 555,392 561,401 567,399 573,392 579,399 585,394 591,393 597,391 603,393 609,397 615,394 621,335 627,397 633,396 639,402 645,394 651,400 657,397 663,392 669,394 675,396 681,370 687,392 693,400 699,365 705,401 711,395 717,337 723,403 730,393 736,392 742,396 748,390 754,342 760,403 766,403 772,398 778,400 784,391 790,391 796,403 802,287 808,391 814,396 820,398 826,394 832,350 838,400 844,401 850,400 856,394 862,401 868,398 874,395 880,397 886,398 892,392 898,403 904,401 910,399 916,340 922,400 928,400 934,399 940,399"/>
+<g font-size="15" fill="#c0392b" font-weight="bold" text-anchor="middle">
+<text x="337" y="82">incidente 1: 60 min</text>
+<text x="618" y="118">incidente 2: 5 min</text>
+<text x="798" y="146">incidente 3: 3 min</text>
+</g>
+<g font-size="14" fill="#3b4a5a" text-anchor="middle">
+<text x="80" y="462">minuto 0</text><text x="367" y="462">minuto 480</text><text x="653" y="462">minuto 960</text><text x="940" y="462">minuto 1440</text>
+</g>
+<rect x="40" y="480" width="920" height="64" fill="#ffffff" stroke="#8a97a6" stroke-width="2" rx="8"/>
+<text x="60" y="508" font-size="16" fill="#1d2b3a">Se inyectaron 14 picos aislados de un minuto; 12 minutos fuera de los incidentes superan el umbral.</text>
+<text x="60" y="532" font-size="16" fill="#1d2b3a" font-weight="bold">Una alerta que salte con un solo minuto avisaría 12 veces en falso este día.</text>
+</svg>

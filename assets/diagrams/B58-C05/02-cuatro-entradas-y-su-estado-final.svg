@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cuatro versiones de la misma entrada y el estado final que producen</title>
+<desc>Tabla con cuatro filas: la entrada correcta da 2 a 0 con 11 contra 10 jugadores; sin la tarjeta roja da 2 a 0 con 11 contra 11; con un gol duplicado y sin deduplicar da 3 a 0; con la anulación antes del gol da 2 a 0 final pero un marcador intermedio de menos 1 para el visitante.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La misma historia con cuatro entradas distintas</text>
+<rect x="40" y="80" width="920" height="50" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="190" y="112" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Entrada</text>
+<text x="450" y="112" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Estado final</text>
+<text x="780" y="112" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Veredicto</text>
+<rect x="40" y="130" width="920" height="90" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="190" y="170" font-size="16" text-anchor="middle" fill="#0f172a">Correcta</text>
+<text x="450" y="162" font-size="16" text-anchor="middle" fill="#0f172a">2 - 0, jugadores 11 v 10</text>
+<text x="450" y="188" font-size="16" text-anchor="middle" fill="#475569">última secuencia: 11</text>
+<text x="780" y="170" font-size="16" text-anchor="middle" fill="#15803d" font-weight="bold">referencia</text>
+<rect x="40" y="220" width="920" height="90" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="190" y="260" font-size="16" text-anchor="middle" fill="#0f172a">Falta la roja (seq 4)</text>
+<text x="450" y="252" font-size="16" text-anchor="middle" fill="#0f172a">2 - 0, jugadores 11 v 11</text>
+<text x="450" y="278" font-size="16" text-anchor="middle" fill="#475569">hueco detectable: [4]</text>
+<text x="780" y="260" font-size="16" text-anchor="middle" fill="#b91c1c" font-weight="bold">marcador bien, jugadores mal</text>
+<rect x="40" y="310" width="920" height="90" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="190" y="350" font-size="16" text-anchor="middle" fill="#0f172a">Gol de seq 10 repetido</text>
+<text x="450" y="342" font-size="16" text-anchor="middle" fill="#0f172a">3 - 0, jugadores 11 v 10</text>
+<text x="450" y="368" font-size="16" text-anchor="middle" fill="#475569">última secuencia: 10 (retrocede)</text>
+<text x="780" y="350" font-size="16" text-anchor="middle" fill="#b91c1c" font-weight="bold">marcador mal</text>
+<rect x="40" y="400" width="920" height="90" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="190" y="440" font-size="16" text-anchor="middle" fill="#0f172a">Anulación antes del gol</text>
+<text x="450" y="432" font-size="16" text-anchor="middle" fill="#0f172a">2 - 0 al final; V = -1 en medio</text>
+<text x="450" y="458" font-size="16" text-anchor="middle" fill="#475569">estado intermedio imposible</text>
+<text x="780" y="440" font-size="16" text-anchor="middle" fill="#b91c1c" font-weight="bold">bien al final, mal en el camino</text>
+<text x="500" y="525" font-size="16" text-anchor="middle" fill="#0f172a">Cada fallo deja una huella distinta: hueco, secuencia repetida o invariante rota.</text>
+</svg>

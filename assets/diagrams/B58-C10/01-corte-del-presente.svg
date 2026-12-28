@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560 " width="1000" height="560" font-family="sans-serif">
+<title>El corte del presente: ventana honesta y ventana con fuga</title>
+<desc>Línea de tiempo con un corte en el minuto t. A la izquierda está el pasado conocido; a la derecha, el futuro aún no ocurrido. La ventana honesta cubre los minutos t-4 a t. La ventana centrada en t+1 cubre t-1 a t+3 y cruza el corte, por lo que usa el futuro.</desc>
+<rect width="1000" height="560" fill="#f7f9fc"/>
+<text x="500" y="40" font-size="22" font-weight="bold" text-anchor="middle" fill="#1f2a44">En el minuto t solo existe el pasado</text>
+<rect x="40" y="80" width="520" height="150" fill="#e6f0fa"/>
+<rect x="560" y="80" width="400" height="150" fill="#f3e4e4"/>
+<text x="300" y="112" font-size="17" font-weight="bold" text-anchor="middle" fill="#1f2a44">Pasado: ya llegó al sistema</text>
+<text x="760" y="112" font-size="17" font-weight="bold" text-anchor="middle" fill="#8a2a22">Futuro: aún no ocurrió</text>
+<line x1="560" y1="70" x2="560" y2="240" stroke="#1f2a44" stroke-width="4"/>
+<text x="560" y="262" font-size="16" font-weight="bold" text-anchor="middle" fill="#1f2a44">corte en el minuto t</text>
+<line x1="60" y1="190" x2="940" y2="190" stroke="#333" stroke-width="2"/>
+<rect x="80" y="170" width="40" height="40" fill="#ffffff" stroke="#333"/>
+<rect x="160" y="170" width="40" height="40" fill="#ffffff" stroke="#333"/>
+<rect x="240" y="170" width="40" height="40" fill="#ffffff" stroke="#333"/>
+<rect x="320" y="170" width="40" height="40" fill="#ffffff" stroke="#333"/>
+<rect x="400" y="170" width="40" height="40" fill="#ffffff" stroke="#333"/>
+<rect x="480" y="170" width="40" height="40" fill="#ffffff" stroke="#333"/>
+<rect x="600" y="170" width="40" height="40" fill="#ffffff" stroke="#333"/>
+<rect x="680" y="170" width="40" height="40" fill="#ffffff" stroke="#333"/>
+<rect x="760" y="170" width="40" height="40" fill="#ffffff" stroke="#333"/>
+<rect x="840" y="170" width="40" height="40" fill="#ffffff" stroke="#333"/>
+<text x="100" y="196" font-size="14" text-anchor="middle" fill="#222">t-5</text>
+<text x="180" y="196" font-size="14" text-anchor="middle" fill="#222">t-4</text>
+<text x="260" y="196" font-size="14" text-anchor="middle" fill="#222">t-3</text>
+<text x="340" y="196" font-size="14" text-anchor="middle" fill="#222">t-2</text>
+<text x="420" y="196" font-size="14" text-anchor="middle" fill="#222">t-1</text>
+<text x="500" y="196" font-size="14" text-anchor="middle" fill="#222">t</text>
+<text x="620" y="196" font-size="14" text-anchor="middle" fill="#222">t+1</text>
+<text x="700" y="196" font-size="14" text-anchor="middle" fill="#222">t+2</text>
+<text x="780" y="196" font-size="14" text-anchor="middle" fill="#222">t+3</text>
+<text x="860" y="196" font-size="14" text-anchor="middle" fill="#222">t+4</text>
+<rect x="160" y="290" width="360" height="44" rx="6" fill="#2e8b57"/>
+<text x="340" y="318" font-size="16" font-weight="bold" text-anchor="middle" fill="#ffffff">Ventana honesta: t-4 a t</text>
+<rect x="400" y="360" width="400" height="44" rx="6" fill="#c0392b"/>
+<text x="600" y="388" font-size="16" font-weight="bold" text-anchor="middle" fill="#ffffff">Ventana centrada en t+1: t-1 a t+3</text>
+<text x="530" y="440" font-size="16" text-anchor="middle" fill="#222">La segunda cruza el corte. Incluye el minuto t+1, que es justo el valor que se quiere predecir.</text>
+<text x="500" y="500" font-size="16" text-anchor="middle" fill="#444">MAE honesto 3,159 frente a MAE con fuga 2,462. El resultado «mejor» es el falso. Datos sintéticos.</text>
+</svg>

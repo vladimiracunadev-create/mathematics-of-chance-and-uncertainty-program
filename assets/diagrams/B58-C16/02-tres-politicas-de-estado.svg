@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Tres políticas para aplicar correcciones y sus resultados</title>
+<desc>Barras horizontales con el número de hechos cuyo estado final es incorrecto entre 40: 19 si solo se aplican las altas, 4 si gana el último mensaje en llegar y 0 si gana la revisión mayor. A la derecha, el marcador de cada política: 22 a 18, 18 a 17 y 15 a 17, frente al marcador correcto de 15 a 17.</desc>
+<rect width="1000" height="560" fill="#f7f5ef"/>
+<text x="500" y="36" font-size="22" text-anchor="middle" fill="#2a2a2a" font-weight="bold">Qué pasa con 40 hechos y 62 mensajes según la política</text>
+<text x="40" y="84" font-size="16" fill="#2a2a2a" font-weight="bold">Hechos con estado final incorrecto</text>
+<text x="700" y="84" font-size="16" fill="#2a2a2a" font-weight="bold">Marcador local - visitante</text>
+<line x1="270" y1="100" x2="270" y2="400" stroke="#777" stroke-width="2"/>
+
+<text x="255" y="148" font-size="16" text-anchor="end" fill="#2a2a2a">A: solo altas</text>
+<rect x="271" y="124" width="304" height="40" fill="#c0392b"/>
+<text x="585" y="151" font-size="18" fill="#2a2a2a" font-weight="bold">19</text>
+<text x="700" y="152" font-size="26" fill="#c0392b" font-weight="bold">22 - 18</text>
+
+<text x="255" y="228" font-size="16" text-anchor="end" fill="#2a2a2a">B: gana el último</text>
+<text x="255" y="248" font-size="14" text-anchor="end" fill="#555">en llegar</text>
+<rect x="271" y="204" width="64" height="40" fill="#d98c2b"/>
+<text x="345" y="231" font-size="18" fill="#2a2a2a" font-weight="bold">4</text>
+<text x="700" y="232" font-size="26" fill="#9a5b13" font-weight="bold">18 - 17</text>
+
+<text x="255" y="308" font-size="16" text-anchor="end" fill="#2a2a2a">C: gana la</text>
+<text x="255" y="328" font-size="14" text-anchor="end" fill="#555">revisión mayor</text>
+<rect x="271" y="284" width="3" height="40" fill="#2e8b57"/>
+<text x="285" y="311" font-size="18" fill="#2a2a2a" font-weight="bold">0</text>
+<text x="700" y="312" font-size="26" fill="#1e5c3a" font-weight="bold">15 - 17</text>
+
+<rect x="40" y="410" width="920" height="2" fill="#bbb"/>
+<text x="500" y="448" font-size="18" text-anchor="middle" fill="#2a2a2a" font-weight="bold">Marcador correcto: 15 - 17</text>
+<text x="500" y="478" font-size="15" text-anchor="middle" fill="#3b3b3b">En el flujo hubo 14 correcciones y 8 retractaciones; cuatro mensajes llegaron después de una revisión mayor del mismo hecho.</text>
+<text x="500" y="502" font-size="15" text-anchor="middle" fill="#3b3b3b">La política B falla solo en esos cuatro cruces; la A ignora todo lo que no es alta.</text>
+<text x="500" y="530" font-size="14" text-anchor="middle" fill="#5a6877">Datos sintéticos de una semilla fija; las cifras ilustran el mecanismo, no un proveedor real.</text>
+</svg>
