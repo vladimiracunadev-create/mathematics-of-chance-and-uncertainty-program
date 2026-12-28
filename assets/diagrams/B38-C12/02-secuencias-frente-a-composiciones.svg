@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Nodos visitados por la enumeración ciega frente a estados guardados por composiciones</title>
+<desc>Dos barras horizontales con escala lineal en un mazo reducido de 24 cartas. La enumeración de todas las secuencias visita 23.420 nodos. La recursión sobre composiciones guarda 479 estados. La razón es 48,9. Ambos métodos obtienen exactamente la misma probabilidad, 3448831 sobre 9085230.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Mismo resultado exacto con cuarenta y nueve veces menos trabajo</text>
+<text x="500" y="75" font-size="16" text-anchor="middle" fill="#334155">Mazo reducido de 24 cartas; probabilidad de que el crupier se pase con un 6 visible</text>
+<line x1="300" y1="110" x2="300" y2="370" stroke="#334155" stroke-width="2"/>
+<line x1="300" y1="370" x2="940" y2="370" stroke="#334155" stroke-width="2"/>
+<text x="300" y="395" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<text x="620" y="395" font-size="16" text-anchor="middle" fill="#0f172a">12.000</text>
+<text x="940" y="395" font-size="16" text-anchor="middle" fill="#0f172a">24.000</text>
+<rect x="300" y="140" width="624" height="70" fill="#fca5a5" stroke="#7f1d1d" stroke-width="2"/>
+<text x="290" y="170" font-size="18" text-anchor="end" fill="#0f172a" font-weight="bold">Método A</text>
+<text x="290" y="194" font-size="16" text-anchor="end" fill="#334155">todas las secuencias</text>
+<text x="620" y="182" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">23.420 nodos</text>
+<rect x="300" y="250" width="13" height="70" fill="#86efac" stroke="#14532d" stroke-width="2"/>
+<text x="290" y="280" font-size="18" text-anchor="end" fill="#0f172a" font-weight="bold">Método B</text>
+<text x="290" y="304" font-size="16" text-anchor="end" fill="#334155">composiciones</text>
+<text x="330" y="292" font-size="20" fill="#0f172a" font-weight="bold">479 estados</text>
+<rect x="100" y="420" width="800" height="70" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="450" font-size="18" text-anchor="middle" fill="#0f172a">Resultado de ambos métodos: 3448831/9085230, que es 0,379609.</text>
+<text x="500" y="476" font-size="16" text-anchor="middle" fill="#0f172a">Coinciden exactamente, sin diferencia alguna; razón de trabajo: 48,9.</text>
+<text x="500" y="530" font-size="16" text-anchor="middle" fill="#334155">Cifras del laboratorio. Con un mazo de 52 cartas la razón sería mucho mayor.</text>
+</svg>

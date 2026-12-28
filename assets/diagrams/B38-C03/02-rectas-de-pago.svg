@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Pagos esperados de la fila según su probabilidad de elegir la fila 1</title>
+<desc>Dos rectas: contra la columna 1 el pago esperado es 5p menos 2 y contra la columna 2 es 1 menos 2p. Se cortan en p igual a 3/7 con pago 1/7, que es el máximo de la envolvente inferior.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La fila elige p para maximizar su peor caso</text>
+<line x1="150" y1="440.0" x2="850" y2="440.0" stroke="#334155" stroke-width="2"/>
+<line x1="150" y1="110.0" x2="150" y2="440.0" stroke="#334155" stroke-width="2"/>
+<line x1="150" y1="308.0" x2="850" y2="308.0" stroke="#94a3b8" stroke-width="1" stroke-dasharray="6 6"/>
+<line x1="150" y1="440.0" x2="850" y2="110.0" stroke="#0284c7" stroke-width="3"/>
+<line x1="150" y1="242.0" x2="850" y2="374.0" stroke="#16a34a" stroke-width="3"/>
+<polyline points="150,440.0 450.0,298.57142857142856 850,374.0" fill="none" stroke="#f97316" stroke-width="7" stroke-opacity="0.55"/>
+<circle cx="450.0" cy="298.57142857142856" r="9" fill="#f97316" stroke="#334155" stroke-width="2"/>
+<text x="466.0" y="284.57142857142856" font-size="18" fill="#0f172a">p = 3/7, pago 1/7</text>
+<text x="290" y="418" font-size="17" fill="#0284c7">contra columna 1: 5p − 2</text>
+<text x="535.0" y="397.7" font-size="17" fill="#16a34a">contra columna 2: 1 − 2p</text>
+<text x="150" y="468.0" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<text x="500.0" y="468.0" font-size="16" text-anchor="middle" fill="#0f172a">0,5</text>
+<text x="850" y="468.0" font-size="16" text-anchor="middle" fill="#0f172a">1</text>
+<text x="138" y="445.0" font-size="16" text-anchor="end" fill="#0f172a">-2</text>
+<text x="138" y="313.0" font-size="16" text-anchor="end" fill="#0f172a">0</text>
+<text x="138" y="115.0" font-size="16" text-anchor="end" fill="#0f172a">3</text>
+<text x="500" y="525" font-size="16" text-anchor="middle" fill="#475569">Línea gruesa: el peor caso de la fila. Su punto más alto es el valor del juego.</text>
+</svg>

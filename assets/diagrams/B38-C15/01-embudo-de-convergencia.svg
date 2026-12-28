@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Embudo de convergencia de una simulación de Monte Carlo</title>
+<desc>Medias simuladas de la apuesta a un número de una ruleta europea para 100, 1000, 10000, 100000 y un millón de giros, dentro de un embudo de más y menos dos errores típicos alrededor del valor teórico de menos 0,02703.</desc>
+<rect width="1000" height="560" fill="#f7f4ec"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" font-weight="bold" fill="#2b2b2b">Una simulación estima: el embudo se cierra con la raíz de n</text>
+<text x="500" y="66" font-size="15" text-anchor="middle" fill="#555">Apuesta a un número, ruleta europea, semilla 1; banda de más y menos dos errores típicos</text>
+<line x1="130" y1="100" x2="130" y2="470" stroke="#333" stroke-width="2"/>
+<line x1="130" y1="470" x2="900" y2="470" stroke="#333" stroke-width="2"/>
+<line x1="130" y1="280" x2="900" y2="280" stroke="#999" stroke-dasharray="4.4"/>
+<line x1="126" y1="142" x2="130" y2="142" stroke="#333"/>
+<line x1="126" y1="418" x2="130" y2="418" stroke="#333"/>
+<text x="120" y="148" font-size="14" text-anchor="end" fill="#333">+1</text>
+<text x="120" y="286" font-size="14" text-anchor="end" fill="#333">0</text>
+<text x="120" y="424" font-size="14" text-anchor="end" fill="#333">−1</text>
+<polygon points="130.0,122.6 176.9,162.9 223.8,193.1 270.6,215.8 317.5,232.8 364.4,245.5 411.2,255.1 458.1,262.2 505.0,267.6 551.9,271.6 598.8,274.7 645.6,276.9 692.5,278.6 739.4,279.9 786.2,280.9 833.1,281.6 880.0,282.1 880.0,285.3 833.1,285.9 786.2,286.6 739.4,287.6 692.5,288.8 645.6,290.5 598.8,292.8 551.9,295.8 505.0,299.8 458.1,305.2 411.2,312.4 364.4,321.9 317.5,334.7 270.6,351.7 223.8,374.3 176.9,404.6 130.0,444.9" fill="#cfe0f7" fill-opacity="0.8" stroke="#1f6feb" stroke-width="2"/>
+<line x1="130" y1="283.7" x2="900" y2="283.7" stroke="#d1495b" stroke-width="2" stroke-dasharray="8.5"/>
+<text x="895" y="324" font-size="15" text-anchor="end" fill="#a02a3a" font-weight="bold">valor teórico −0,02703</text>
+<circle cx="130" cy="219.3" r="7" fill="#c9730a"/>
+<circle cx="317.5" cy="283.9" r="7" fill="#c9730a"/>
+<circle cx="505" cy="289.8" r="7" fill="#c9730a"/>
+<circle cx="692.5" cy="282.9" r="7" fill="#c9730a"/>
+<circle cx="880" cy="283.2" r="7" fill="#c9730a"/>
+<text x="146" y="214" font-size="15" fill="#8a4d06" font-weight="bold">+0,44</text>
+<text x="317.5" y="262" font-size="15" text-anchor="middle" fill="#8a4d06" font-weight="bold">−0,028</text>
+<text x="505" y="330" font-size="15" text-anchor="middle" fill="#8a4d06" font-weight="bold">−0,0712</text>
+<text x="692.5" y="262" font-size="15" text-anchor="middle" fill="#8a4d06" font-weight="bold">−0,0208</text>
+<text x="880" y="262" font-size="15" text-anchor="end" fill="#8a4d06" font-weight="bold">−0,0231</text>
+<text x="130" y="494" font-size="15" text-anchor="middle" fill="#222">100</text>
+<text x="317.5" y="494" font-size="15" text-anchor="middle" fill="#222">1 000</text>
+<text x="505" y="494" font-size="15" text-anchor="middle" fill="#222">10 000</text>
+<text x="692.5" y="494" font-size="15" text-anchor="middle" fill="#222">100 000</text>
+<text x="880" y="494" font-size="15" text-anchor="middle" fill="#222">1 000 000</text>
+<text x="505" y="522" font-size="16" text-anchor="middle" fill="#2b2b2b">Número de giros simulados (escala logarítmica)</text>
+<text x="500" y="546" font-size="15" text-anchor="middle" fill="#555">Con 100 giros la media simulada es positiva aunque la esperanza es negativa: ruido de muestreo.</text>
+</svg>

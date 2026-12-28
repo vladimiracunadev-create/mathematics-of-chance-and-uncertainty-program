@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Probabilidad de una racha de victorias en rondas justas</title>
+<desc>Barras con la probabilidad exacta de al menos una racha de k victorias seguidas en un juego justo. En 100 rondas: 81,0 por ciento para k igual a 5, 54,6 por ciento para 6 y 17,0 por ciento para 8. En 20 rondas, para k igual a 6, 12,2 por ciento.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Las rachas largas son normales en el azar</text>
+<line x1="110" y1="450" x2="940" y2="450" stroke="#334155" stroke-width="2"/>
+<line x1="110" y1="100" x2="110" y2="450" stroke="#334155" stroke-width="2"/>
+<text x="100" y="456" font-size="14" text-anchor="end" fill="#475569">0 %</text>
+<text x="100" y="310" font-size="14" text-anchor="end" fill="#475569">40 %</text>
+<text x="100" y="170" font-size="14" text-anchor="end" fill="#475569">80 %</text>
+<line x1="110" y1="310" x2="940" y2="310" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="110" y1="170" x2="940" y2="170" stroke="#cbd5e1" stroke-width="1"/>
+<rect x="160" y="166.5" width="130" height="283.5" fill="#fb923c" stroke="#334155" stroke-width="2"/>
+<text x="225" y="155" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">81,0 %</text>
+<rect x="340" y="258.9" width="130" height="191.1" fill="#fbbf24" stroke="#334155" stroke-width="2"/>
+<text x="405" y="247" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">54,6 %</text>
+<rect x="520" y="390.5" width="130" height="59.5" fill="#a3e635" stroke="#334155" stroke-width="2"/>
+<text x="585" y="379" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">17,0 %</text>
+<rect x="720" y="407.2" width="130" height="42.8" fill="#67e8f9" stroke="#334155" stroke-width="2"/>
+<text x="785" y="396" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">12,2 %</text>
+<text x="225" y="478" font-size="16" text-anchor="middle" fill="#0f172a">5 seguidas</text>
+<text x="405" y="478" font-size="16" text-anchor="middle" fill="#0f172a">6 seguidas</text>
+<text x="585" y="478" font-size="16" text-anchor="middle" fill="#0f172a">8 seguidas</text>
+<text x="785" y="478" font-size="16" text-anchor="middle" fill="#0f172a">6 seguidas</text>
+<text x="405" y="502" font-size="14" text-anchor="middle" fill="#475569">en 100 rondas</text>
+<text x="785" y="502" font-size="14" text-anchor="middle" fill="#475569">en 20 rondas</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#475569">Cálculo exacto por programación dinámica; la simulación de 5000 secuencias dio 55,1 % para 6</text>
+</svg>

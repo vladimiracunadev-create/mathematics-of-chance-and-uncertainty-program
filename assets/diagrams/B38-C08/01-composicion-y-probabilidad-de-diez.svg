@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Probabilidad de que la siguiente carta valga diez según lo que ya salió del mazo</title>
+<desc>Tres barras horizontales. Mazo completo: 4/13, es decir 0,3077. Mazo sin tres cartas de valor diez: 13/49, es decir 0,2653. Mazo sin tres cincos: 16/49, es decir 0,3265. Una línea vertical punteada marca el valor del mazo completo.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La siguiente carta cambia de probabilidad según lo que salió</text>
+<text x="500" y="78" font-size="16" text-anchor="middle" fill="#334155">Probabilidad de que la próxima carta valga diez (un mazo de 52 cartas, 16 de valor diez)</text>
+<line x1="340" y1="110" x2="340" y2="430" stroke="#334155" stroke-width="2"/>
+<line x1="340" y1="430" x2="940" y2="430" stroke="#334155" stroke-width="2"/>
+<text x="340" y="455" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<text x="490" y="455" font-size="16" text-anchor="middle" fill="#0f172a">0,10</text>
+<text x="640" y="455" font-size="16" text-anchor="middle" fill="#0f172a">0,20</text>
+<text x="790" y="455" font-size="16" text-anchor="middle" fill="#0f172a">0,30</text>
+<text x="940" y="455" font-size="16" text-anchor="middle" fill="#0f172a">0,40</text>
+<rect x="340" y="130" width="461" height="70" fill="#93c5fd" stroke="#1e3a8a" stroke-width="2"/>
+<text x="325" y="160" font-size="18" text-anchor="end" fill="#0f172a" font-weight="bold">Mazo completo</text>
+<text x="325" y="184" font-size="16" text-anchor="end" fill="#334155">52 cartas</text>
+<text x="815" y="172" font-size="18" fill="#0f172a">4/13 = 0,3077</text>
+<rect x="340" y="235" width="398" height="70" fill="#fca5a5" stroke="#7f1d1d" stroke-width="2"/>
+<text x="325" y="265" font-size="18" text-anchor="end" fill="#0f172a" font-weight="bold">Sin tres de valor diez</text>
+<text x="325" y="289" font-size="16" text-anchor="end" fill="#334155">49 cartas, 13 de diez</text>
+<text x="355" y="277" font-size="18" fill="#0f172a">13/49 = 0,2653</text>
+<rect x="340" y="340" width="490" height="70" fill="#86efac" stroke="#14532d" stroke-width="2"/>
+<text x="325" y="370" font-size="18" text-anchor="end" fill="#0f172a" font-weight="bold">Sin tres cincos</text>
+<text x="325" y="394" font-size="16" text-anchor="end" fill="#334155">49 cartas, 16 de diez</text>
+<text x="842" y="382" font-size="18" fill="#0f172a">16/49 = 0,3265</text>
+<line x1="801" y1="112" x2="801" y2="428" stroke="#0f172a" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="500" y="505" font-size="18" text-anchor="middle" fill="#0f172a">Quitar cartas altas baja la probabilidad de diez; quitar cartas bajas la sube.</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#334155">La línea punteada marca el valor del mazo completo. Los números salen del laboratorio.</text>
+</svg>

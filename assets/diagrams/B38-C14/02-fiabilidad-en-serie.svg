@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>La fiabilidad de una cadena en serie y el efecto de duplicar eslabones</title>
+<desc>A la izquierda, barras de fiabilidad de una cadena de 1, 2, 4, 6 y 10 eslabones de 0,95 cada uno, que bajan de 0,95 a 0,5987. A la derecha, cuatro eslabones de 0,9 en serie dan 0,6561 y con cada eslabón duplicado en paralelo dan 0,9606.</desc>
+<rect width="1000" height="560" fill="#f7f4ec"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" font-weight="bold" fill="#2b2b2b">La fiabilidad se multiplica; la redundancia la rescata</text>
+<line x1="80" y1="100" x2="80" y2="440" stroke="#333" stroke-width="2"/>
+<line x1="80" y1="440" x2="560" y2="440" stroke="#333" stroke-width="2"/>
+<text x="70" y="446" font-size="14" text-anchor="end" fill="#333">0</text>
+<text x="70" y="106" font-size="14" text-anchor="end" fill="#333">1</text>
+<text x="70" y="276" font-size="14" text-anchor="end" fill="#333">0,5</text>
+<line x1="80" y1="270" x2="560" y2="270" stroke="#bbb" stroke-dasharray="4.4"/>
+<rect x="100" y="116.3" width="60" height="323.7" fill="#9db8e6" stroke="#1f6feb"/>
+<rect x="190" y="132.4" width="60" height="307.6" fill="#9db8e6" stroke="#1f6feb"/>
+<rect x="280" y="162.8" width="60" height="277.2" fill="#9db8e6" stroke="#1f6feb"/>
+<rect x="370" y="189.9" width="60" height="250.1" fill="#f0b86a" stroke="#c9730a"/>
+<rect x="460" y="236.6" width="60" height="203.4" fill="#e8a0aa" stroke="#d1495b"/>
+<text x="130" y="108" font-size="15" text-anchor="middle" font-weight="bold" fill="#222">0,95</text>
+<text x="220" y="124" font-size="15" text-anchor="middle" font-weight="bold" fill="#222">0,9025</text>
+<text x="310" y="154" font-size="15" text-anchor="middle" font-weight="bold" fill="#222">0,8145</text>
+<text x="400" y="181" font-size="15" text-anchor="middle" font-weight="bold" fill="#222">0,7351</text>
+<text x="490" y="228" font-size="15" text-anchor="middle" font-weight="bold" fill="#222">0,5987</text>
+<text x="130" y="466" font-size="15" text-anchor="middle" fill="#222">1</text>
+<text x="220" y="466" font-size="15" text-anchor="middle" fill="#222">2</text>
+<text x="310" y="466" font-size="15" text-anchor="middle" fill="#222">4</text>
+<text x="400" y="466" font-size="15" text-anchor="middle" fill="#222">6</text>
+<text x="490" y="466" font-size="15" text-anchor="middle" fill="#222">10</text>
+<text x="320" y="494" font-size="16" text-anchor="middle" fill="#2b2b2b">Número de eslabones, cada uno con fiabilidad 0,95</text>
+<line x1="610" y1="100" x2="610" y2="440" stroke="#333" stroke-width="2"/>
+<line x1="610" y1="440" x2="940" y2="440" stroke="#333" stroke-width="2"/>
+<rect x="650" y="216.2" width="100" height="223.8" fill="#e8a0aa" stroke="#d1495b"/>
+<rect x="790" y="113.3" width="100" height="326.7" fill="#8fd0a4" stroke="#2e8b57"/>
+<text x="700" y="208" font-size="16" text-anchor="middle" font-weight="bold" fill="#222">0,6561</text>
+<text x="840" y="105" font-size="16" text-anchor="middle" font-weight="bold" fill="#222">0,9606</text>
+<text x="700" y="466" font-size="15" text-anchor="middle" fill="#222">en serie</text>
+<text x="840" y="466" font-size="15" text-anchor="middle" fill="#222">cada uno duplicado</text>
+<text x="775" y="494" font-size="16" text-anchor="middle" fill="#2b2b2b">4 eslabones de 0,9</text>
+<text x="500" y="528" font-size="15" text-anchor="middle" fill="#555">Duplicar piezas ayuda, pero añade peso, coste, cables y nuevas maneras de fallar.</text>
+</svg>

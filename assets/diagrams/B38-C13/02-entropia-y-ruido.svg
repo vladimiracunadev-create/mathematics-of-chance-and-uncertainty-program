@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Incertidumbre que queda según el ruido de medición</title>
+<desc>Barras con la entropía del error de casilla en bits para cinco niveles de ruido en la velocidad inicial, de 5,209 bits con ruido 0,5 a 0,436 bits con ruido 0,001, y una línea de referencia en log2(37) igual a 5,2095 bits.</desc>
+<rect width="1000" height="560" fill="#f7f4ec"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" font-weight="bold" fill="#2b2b2b">Cuánta incertidumbre queda al medir con ruido</text>
+<text x="500" y="66" font-size="15" text-anchor="middle" fill="#555">Entropía del error de casilla (bits), modelo de juguete con 40 000 giros simulados por columna</text>
+<line x1="110" y1="110" x2="110" y2="440" stroke="#333" stroke-width="2"/>
+<line x1="110" y1="440" x2="920" y2="440" stroke="#333" stroke-width="2"/>
+<line x1="110" y1="153.5" x2="920" y2="153.5" stroke="#d1495b" stroke-width="2" stroke-dasharray="8.5"/>
+<text x="915" y="144" font-size="15" text-anchor="end" fill="#a02a3a" font-weight="bold">log2(37) = 5,2095 bits: sin información</text>
+<text x="100" y="446" font-size="14" text-anchor="end" fill="#333">0</text>
+<text x="100" y="336" font-size="14" text-anchor="end" fill="#333">2</text>
+<text x="100" y="226" font-size="14" text-anchor="end" fill="#333">4</text>
+<line x1="106" y1="330" x2="110" y2="330" stroke="#333"/>
+<line x1="106" y1="220" x2="110" y2="220" stroke="#333"/>
+<rect x="125" y="153.5" width="100" height="286.5" fill="#c4c4c4" stroke="#777"/>
+<rect x="285" y="162.4" width="100" height="277.6" fill="#9db8e6" stroke="#1f6feb"/>
+<rect x="445" y="280.1" width="100" height="159.9" fill="#f0b86a" stroke="#c9730a"/>
+<rect x="605" y="367.9" width="100" height="72.1" fill="#8fd0a4" stroke="#2e8b57"/>
+<rect x="765" y="416" width="100" height="24" fill="#4fae73" stroke="#1d6b3f"/>
+<text x="175" y="176" font-size="16" text-anchor="middle" font-weight="bold" fill="#222">5,209</text>
+<text x="335" y="186" font-size="16" text-anchor="middle" font-weight="bold" fill="#222">5,047</text>
+<text x="495" y="304" font-size="16" text-anchor="middle" font-weight="bold" fill="#222">2,907</text>
+<text x="655" y="392" font-size="16" text-anchor="middle" font-weight="bold" fill="#222">1,311</text>
+<text x="815" y="408" font-size="16" text-anchor="middle" font-weight="bold" fill="#222">0,436</text>
+<text x="175" y="466" font-size="16" text-anchor="middle" fill="#222">ruido 0,5</text>
+<text x="335" y="466" font-size="16" text-anchor="middle" fill="#222">ruido 0,1</text>
+<text x="495" y="466" font-size="16" text-anchor="middle" fill="#222">ruido 0,02</text>
+<text x="655" y="466" font-size="16" text-anchor="middle" fill="#222">ruido 0,005</text>
+<text x="815" y="466" font-size="16" text-anchor="middle" fill="#222">ruido 0,001</text>
+<text x="175" y="492" font-size="15" text-anchor="middle" fill="#555">acierto 0,028</text>
+<text x="335" y="492" font-size="15" text-anchor="middle" fill="#555">acierto 0,047</text>
+<text x="495" y="492" font-size="15" text-anchor="middle" fill="#555">acierto 0,218</text>
+<text x="655" y="492" font-size="15" text-anchor="middle" fill="#555">acierto 0,651</text>
+<text x="815" y="492" font-size="15" text-anchor="middle" fill="#555">acierto 0,930</text>
+<text x="500" y="530" font-size="15" text-anchor="middle" fill="#2b2b2b">Ruido en rad/s sobre la velocidad inicial. Solo un modelo de enseñanza; no describe ninguna ruleta real.</text>
+</svg>

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Flujo de una simulación de Monte Carlo y sus comprobaciones</title>
+<desc>Cinco pasos encadenados, reglas, generador con semilla, repetición, promedio y error típico, y tres comprobaciones: 21 natural exacto 32/663 igual a 0,04827 y simulado 0,04829; medias de diez semillas entre menos 0,0474 y 0,0008; y 34080351 giros para un error típico de 0,001.</desc>
+<rect width="1000" height="560" fill="#f7f4ec"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" font-weight="bold" fill="#2b2b2b">Cómo se hace una simulación y cómo se desconfía de ella</text>
+<rect x="30" y="90" width="170" height="110" rx="10" fill="#e3eefc" stroke="#1f6feb" stroke-width="2"/>
+<text x="115" y="124" font-size="17" text-anchor="middle" font-weight="bold" fill="#17407a">1. Reglas</text>
+<text x="115" y="152" font-size="15" text-anchor="middle" fill="#222">pagos, mazo,</text>
+<text x="115" y="174" font-size="15" text-anchor="middle" fill="#222">plantarse en 17</text>
+<rect x="225" y="90" width="170" height="110" rx="10" fill="#e8f5ec" stroke="#2e8b57" stroke-width="2"/>
+<text x="310" y="124" font-size="17" text-anchor="middle" font-weight="bold" fill="#1d5c3a">2. Generador</text>
+<text x="310" y="152" font-size="15" text-anchor="middle" fill="#222">pseudoaleatorio</text>
+<text x="310" y="174" font-size="15" text-anchor="middle" fill="#222">con semilla fija</text>
+<rect x="420" y="90" width="170" height="110" rx="10" fill="#fdf0dc" stroke="#c9730a" stroke-width="2"/>
+<text x="505" y="124" font-size="17" text-anchor="middle" font-weight="bold" fill="#8a4d06">3. Repetir</text>
+<text x="505" y="152" font-size="15" text-anchor="middle" fill="#222">n veces el juego</text>
+<text x="505" y="174" font-size="15" text-anchor="middle" fill="#222">completo</text>
+<rect x="615" y="90" width="170" height="110" rx="10" fill="#fbe6ea" stroke="#d1495b" stroke-width="2"/>
+<text x="700" y="124" font-size="17" text-anchor="middle" font-weight="bold" fill="#8f2a3a">4. Promediar</text>
+<text x="700" y="152" font-size="15" text-anchor="middle" fill="#222">media de los</text>
+<text x="700" y="174" font-size="15" text-anchor="middle" fill="#222">resultados</text>
+<rect x="810" y="90" width="160" height="110" rx="10" fill="#efe9ff" stroke="#7c5cff" stroke-width="2"/>
+<text x="890" y="124" font-size="17" text-anchor="middle" font-weight="bold" fill="#4a3499">5. Error típico</text>
+<text x="890" y="152" font-size="15" text-anchor="middle" fill="#222">σ dividido por</text>
+<text x="890" y="174" font-size="15" text-anchor="middle" fill="#222">la raíz de n</text>
+<line x1="201" y1="145" x2="223" y2="145" stroke="#333" stroke-width="3"/>
+<polygon points="223,145 213,139 213,151" fill="#333"/>
+<line x1="396" y1="145" x2="418" y2="145" stroke="#333" stroke-width="3"/>
+<polygon points="418,145 408,139 408,151" fill="#333"/>
+<line x1="591" y1="145" x2="613" y2="145" stroke="#333" stroke-width="3"/>
+<polygon points="613,145 603,139 603,151" fill="#333"/>
+<line x1="786" y1="145" x2="808" y2="145" stroke="#333" stroke-width="3"/>
+<polygon points="808,145 798,139 798,151" fill="#333"/>
+<text x="500" y="250" font-size="19" text-anchor="middle" font-weight="bold" fill="#2b2b2b">Tres comprobaciones del laboratorio</text>
+<rect x="30" y="275" width="300" height="200" rx="12" fill="#fff" stroke="#888" stroke-width="2"/>
+<text x="180" y="308" font-size="17" text-anchor="middle" font-weight="bold" fill="#2b2b2b">Contra el cálculo exacto</text>
+<text x="180" y="342" font-size="15" text-anchor="middle" fill="#222">21 natural exacto: 32/663</text>
+<text x="180" y="366" font-size="15" text-anchor="middle" fill="#222">= 0,04827</text>
+<text x="180" y="396" font-size="15" text-anchor="middle" fill="#222">simulado (200 000): 0,04829</text>
+<text x="180" y="436" font-size="14" text-anchor="middle" fill="#555">Concuerdan en 3 cifras.</text>
+<rect x="350" y="275" width="300" height="200" rx="12" fill="#fff" stroke="#888" stroke-width="2"/>
+<text x="500" y="308" font-size="17" text-anchor="middle" font-weight="bold" fill="#2b2b2b">Entre semillas distintas</text>
+<text x="500" y="342" font-size="15" text-anchor="middle" fill="#222">10 semillas, 100 000 giros</text>
+<text x="500" y="366" font-size="15" text-anchor="middle" fill="#222">medias de −0,0474 a +0,0008</text>
+<text x="500" y="396" font-size="15" text-anchor="middle" fill="#222">dispersión 0,0141 (pred. 0,0185)</text>
+<text x="500" y="436" font-size="14" text-anchor="middle" fill="#555">Cada semilla da una respuesta.</text>
+<rect x="670" y="275" width="300" height="200" rx="12" fill="#fff" stroke="#888" stroke-width="2"/>
+<text x="820" y="308" font-size="17" text-anchor="middle" font-weight="bold" fill="#2b2b2b">Cuánto cuesta precisar</text>
+<text x="820" y="342" font-size="15" text-anchor="middle" fill="#222">Error típico 0,001 en la</text>
+<text x="820" y="366" font-size="15" text-anchor="middle" fill="#222">apuesta a un número exige</text>
+<text x="820" y="396" font-size="17" text-anchor="middle" font-weight="bold" fill="#a02a3a">34 080 351 giros</text>
+<text x="820" y="436" font-size="14" text-anchor="middle" fill="#555">Diez veces menos error</text>
+<text x="820" y="456" font-size="14" text-anchor="middle" fill="#555">exige cien veces más giros.</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#2b2b2b">Una simulación no demuestra: estima, con un error que se puede medir.</text>
+</svg>

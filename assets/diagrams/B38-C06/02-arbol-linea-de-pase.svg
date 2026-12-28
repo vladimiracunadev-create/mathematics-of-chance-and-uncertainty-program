@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cómo se obtiene la probabilidad de ganar la línea de pase</title>
+<desc>Diagrama en árbol: en la tirada de salida, 8 de 36 combinaciones ganan, 4 de 36 pierden y 24 de 36 fijan un punto. Cada punto gana si sale antes que el 7. La probabilidad total de ganar es 244 entre 495, aproximadamente 0,4929.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Línea de pase: dos etapas</text>
+<rect x="60" y="210" width="190" height="90" rx="10" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+<text x="155" y="245" font-size="18" text-anchor="middle" fill="#0f172a">Tirada de salida</text>
+<text x="155" y="275" font-size="16" text-anchor="middle" fill="#0f172a">36 combinaciones</text>
+<rect x="380" y="90" width="230" height="70" rx="10" fill="#dcfce7" stroke="#334155" stroke-width="2"/>
+<text x="495" y="120" font-size="17" text-anchor="middle" fill="#0f172a">7 u 11: gana</text>
+<text x="495" y="146" font-size="16" text-anchor="middle" fill="#0f172a">8/36 = 0,2222</text>
+<rect x="380" y="215" width="230" height="80" rx="10" fill="#fef3c7" stroke="#334155" stroke-width="2"/>
+<text x="495" y="245" font-size="17" text-anchor="middle" fill="#0f172a">Punto 4, 5, 6, 8, 9, 10</text>
+<text x="495" y="275" font-size="16" text-anchor="middle" fill="#0f172a">24/36 = 0,6667</text>
+<rect x="380" y="350" width="230" height="70" rx="10" fill="#fee2e2" stroke="#334155" stroke-width="2"/>
+<text x="495" y="380" font-size="17" text-anchor="middle" fill="#0f172a">2, 3 o 12: pierde</text>
+<text x="495" y="406" font-size="16" text-anchor="middle" fill="#0f172a">4/36 = 0,1111</text>
+<rect x="740" y="190" width="230" height="130" rx="10" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+<text x="855" y="222" font-size="17" text-anchor="middle" fill="#0f172a">El punto gana si sale</text>
+<text x="855" y="247" font-size="17" text-anchor="middle" fill="#0f172a">antes que el 7:</text>
+<text x="855" y="278" font-size="16" text-anchor="middle" fill="#0f172a">aporta 0.2707 a ganar</text>
+<text x="855" y="303" font-size="16" text-anchor="middle" fill="#0f172a">(0,2222 + 0.2707)</text>
+<path d="M252 240 L378 130" stroke="#334155" stroke-width="3" fill="none"/>
+<path d="M252 255 L378 255" stroke="#334155" stroke-width="3" fill="none"/>
+<path d="M252 275 L378 380" stroke="#334155" stroke-width="3" fill="none"/>
+<path d="M612 255 L738 255" stroke="#334155" stroke-width="3" fill="none"/>
+<text x="500" y="480" font-size="19" text-anchor="middle" fill="#0f172a">P(ganar) = 244/495 ≈ 0,4929 · P(perder) = 251/495 ≈ 0,5071</text>
+<text x="500" y="515" font-size="16" text-anchor="middle" fill="#475569">Esperanza por unidad: 244/495 − 251/495 = −7/495 ≈ −1,41 %</text>
+</svg>
