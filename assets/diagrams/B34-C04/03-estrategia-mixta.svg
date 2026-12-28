@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Mezclar acciones reduce la peor pérdida</title>
+<desc>Gráfico de la peor pérdida al elegir la acción A con probabilidad q y la B con probabilidad 1 menos q, cuando A pierde 0 o 10 y B pierde 10 o 0 según el estado. La peor pérdida es el máximo de 10 por 1 menos q y 10 por q; vale 10 en los extremos y baja a 5 en q igual a 0,5.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Mezclar dos acciones baja la peor pérdida de 10 a 5</text>
+<line x1="100" y1="440" x2="920" y2="440" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="100" x2="100" y2="440" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="120" x2="900" y2="440" stroke="#0369a1" stroke-width="3" stroke-dasharray="8 6"/>
+<line x1="100" y1="440" x2="900" y2="120" stroke="#b45309" stroke-width="3" stroke-dasharray="8 6"/>
+<polyline points="100,120 500,280 900,120" fill="none" stroke="#b91c1c" stroke-width="5"/>
+<circle cx="500" cy="280" r="9" fill="#15803d"/>
+<g font-size="16" fill="#0f172a" text-anchor="middle">
+<text x="100" y="468">0</text><text x="300" y="468">0,25</text><text x="500" y="468">0,5</text><text x="700" y="468">0,75</text><text x="900" y="468">1</text>
+<text x="500" y="498" fill="#475569">q = probabilidad de elegir la acción A</text>
+</g>
+<g font-size="16" fill="#0f172a" text-anchor="end">
+<text x="90" y="126">10</text><text x="90" y="286">5</text><text x="90" y="446">0</text>
+</g>
+<text x="500" y="66" font-size="16" fill="#0369a1" text-anchor="middle">línea azul punteada: pérdida si el estado es S2, 10 por (1 menos q)</text>
+<text x="500" y="88" font-size="16" fill="#b45309" text-anchor="middle">línea ocre punteada: pérdida si el estado es S1, 10 por q</text>
+<text x="500" y="110" font-size="16" fill="#b91c1c" text-anchor="middle" font-weight="bold">línea roja: la peor pérdida, el máximo de las dos</text>
+<line x1="500" y1="292" x2="500" y2="380" stroke="#15803d" stroke-width="2" stroke-dasharray="4 4"/>
+<text x="500" y="400" font-size="16" fill="#15803d" text-anchor="middle" font-weight="bold">mínimo en q = 0,5: peor pérdida 5</text>
+</svg>

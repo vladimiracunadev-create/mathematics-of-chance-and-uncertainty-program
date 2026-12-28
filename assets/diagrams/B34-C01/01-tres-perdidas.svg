@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Tres funciones de pérdida frente al error</title>
+<desc>Gráfico del coste de equivocarse según el error de la predicción, de menos cuatro a más cuatro. La pérdida cuadrática crece como una parábola, la absoluta como una V y la de cero-uno es una línea plana de valor uno salvo en el acierto exacto, donde vale cero.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Tres maneras de medir cuánto duele equivocarse</text>
+<line x1="80" y1="470" x2="920" y2="470" stroke="#334155" stroke-width="2"/>
+<line x1="500" y1="110" x2="500" y2="480" stroke="#94a3b8" stroke-width="1"/>
+<polyline points="100,150 150,225 200,290 250,345 300,390 350,425 400,450 450,465 500,470 550,465 600,450 650,425 700,390 750,345 800,290 850,225 900,150" fill="none" stroke="#b91c1c" stroke-width="4"/>
+<polyline points="100,390 150,400 200,410 250,420 300,430 350,440 400,450 450,460 500,470 550,460 600,450 650,440 700,430 750,420 800,410 850,400 900,390" fill="none" stroke="#0369a1" stroke-width="4"/>
+<line x1="100" y1="450" x2="492" y2="450" stroke="#15803d" stroke-width="4"/>
+<line x1="508" y1="450" x2="900" y2="450" stroke="#15803d" stroke-width="4"/>
+<circle cx="500" cy="450" r="6" fill="#f8fafc" stroke="#15803d" stroke-width="3"/>
+<circle cx="500" cy="470" r="6" fill="#15803d"/>
+<text x="100" y="496" font-size="16" text-anchor="middle" fill="#0f172a">-4</text>
+<text x="300" y="496" font-size="16" text-anchor="middle" fill="#0f172a">-2</text>
+<text x="500" y="496" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<text x="700" y="496" font-size="16" text-anchor="middle" fill="#0f172a">2</text>
+<text x="900" y="496" font-size="16" text-anchor="middle" fill="#0f172a">4</text>
+<text x="500" y="522" font-size="16" text-anchor="middle" fill="#475569">error = predicción menos valor real</text>
+<rect x="110" y="70" width="270" height="130" fill="#ffffff" stroke="#94a3b8" stroke-width="1"/>
+<line x1="125" y1="95" x2="165" y2="95" stroke="#b91c1c" stroke-width="4"/>
+<text x="175" y="101" font-size="16" fill="#0f172a">cuadrática: e al cuadrado</text>
+<line x1="125" y1="130" x2="165" y2="130" stroke="#0369a1" stroke-width="4"/>
+<text x="175" y="136" font-size="16" fill="#0f172a">absoluta: valor de e</text>
+<line x1="125" y1="165" x2="165" y2="165" stroke="#15803d" stroke-width="4"/>
+<text x="175" y="171" font-size="16" fill="#0f172a">cero-uno: 1 si falla</text>
+<text x="760" y="100" font-size="16" fill="#0f172a" text-anchor="middle">La cuadrática castiga mucho los errores grandes</text>
+<text x="760" y="124" font-size="16" fill="#0f172a" text-anchor="middle">y la cero-uno solo distingue acierto de fallo</text>
+</svg>

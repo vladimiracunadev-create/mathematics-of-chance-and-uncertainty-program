@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Pérdida asimétrica: faltar cuesta tres veces más que sobrar</title>
+<desc>Gráfica de la pérdida en función del error de pedido, cantidad pedida menos demanda. Si sobra, cada unidad cuesta 1; si falta, cada unidad cuesta 3. La pérdida forma una V asimétrica con mínimo en error cero.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Equivocarse por defecto duele más</text>
+<line x1="150" y1="450" x2="850" y2="450" stroke="#334155" stroke-width="2"/><line x1="500" y1="450" x2="500" y2="110" stroke="#334155" stroke-width="2"/>
+<text x="500" y="525" font-size="18" text-anchor="middle" fill="#0f172a">Error = cantidad pedida − demanda (unidades)</text>
+<text x="60" y="280" font-size="18" text-anchor="middle" fill="#0f172a" transform="rotate(-90 60 280)">Pérdida (costo)</text>
+<text x="200" y="474" font-size="16" text-anchor="middle" fill="#475569">−20</text>
+<text x="350" y="474" font-size="16" text-anchor="middle" fill="#475569">−10</text>
+<text x="500" y="474" font-size="16" text-anchor="middle" fill="#475569">0</text>
+<text x="650" y="474" font-size="16" text-anchor="middle" fill="#475569">10</text>
+<text x="800" y="474" font-size="16" text-anchor="middle" fill="#475569">20</text>
+<text x="488" y="455" font-size="16" text-anchor="end" fill="#475569">0</text>
+<text x="488" y="355" font-size="16" text-anchor="end" fill="#475569">20</text>
+<text x="488" y="255" font-size="16" text-anchor="end" fill="#475569">40</text>
+<text x="488" y="155" font-size="16" text-anchor="end" fill="#475569">60</text>
+<polyline points="200,150 500,450 800,350" fill="none" stroke="#0369a1" stroke-width="4"/>
+<text x="290" y="175" font-size="17" fill="#0f172a">faltan unidades:</text><text x="290" y="197" font-size="17" fill="#0f172a">cada una cuesta 3</text>
+<text x="800" y="336" font-size="17" text-anchor="end" fill="#0f172a">sobran unidades: cada una cuesta 1</text>
+</svg>

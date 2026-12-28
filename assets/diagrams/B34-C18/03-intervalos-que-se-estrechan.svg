@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Intervalos de probabilidad que se estrechan al acumular datos</title>
+<desc>Intervalos del modelo de urna imprecisa para la probabilidad de éxito con una proporción observada de 0,4. Con ningún dato el intervalo va de 0 a 1. Con 10 ensayos va de 0,333 a 0,500, con 40 de 0,381 a 0,429, con 100 de 0,392 a 0,412 y con 1000 de 0,399 a 0,401. Más datos estrechan la ambigüedad pero no la eliminan.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Más datos estrechan la ambigüedad, sin eliminarla</text>
+<line x1="100" y1="470" x2="900" y2="470" stroke="#334155" stroke-width="2"/>
+<text x="500" y="525" font-size="18" text-anchor="middle" fill="#0f172a">Probabilidad de éxito</text>
+<text x="100" y="495" font-size="16" text-anchor="middle" fill="#475569">0</text>
+<text x="300" y="495" font-size="16" text-anchor="middle" fill="#475569">0,25</text>
+<text x="500" y="495" font-size="16" text-anchor="middle" fill="#475569">0,50</text>
+<text x="700" y="495" font-size="16" text-anchor="middle" fill="#475569">0,75</text>
+<text x="900" y="495" font-size="16" text-anchor="middle" fill="#475569">1</text>
+<line x1="420" y1="85" x2="420" y2="470" stroke="#15803d" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="428" y="78" font-size="16" fill="#15803d">frecuencia observada 0,4</text>
+<text x="95" y="131" font-size="17" text-anchor="end" fill="#0f172a">n = 0</text>
+<line x1="100" y1="125" x2="900" y2="125" stroke="#0369a1" stroke-width="12"/>
+<text x="500" y="152" font-size="16" text-anchor="middle" fill="#0f172a">[0; 1]</text>
+<text x="95" y="211" font-size="17" text-anchor="end" fill="#0f172a">n = 10</text>
+<line x1="367" y1="205" x2="500" y2="205" stroke="#0369a1" stroke-width="12"/>
+<text x="515" y="211" font-size="16" fill="#0f172a">[0,333; 0,500]</text>
+<text x="95" y="291" font-size="17" text-anchor="end" fill="#0f172a">n = 40</text>
+<line x1="405" y1="285" x2="443" y2="285" stroke="#0369a1" stroke-width="12"/>
+<text x="458" y="291" font-size="16" fill="#0f172a">[0,381; 0,429]</text>
+<text x="95" y="371" font-size="17" text-anchor="end" fill="#0f172a">n = 100</text>
+<line x1="414" y1="365" x2="429" y2="365" stroke="#0369a1" stroke-width="12"/>
+<text x="444" y="371" font-size="16" fill="#0f172a">[0,392; 0,412]</text>
+<text x="95" y="451" font-size="17" text-anchor="end" fill="#0f172a">n = 1000</text>
+<line x1="419" y1="445" x2="421" y2="445" stroke="#0369a1" stroke-width="12"/>
+<text x="436" y="451" font-size="16" fill="#0f172a">[0,399; 0,401]</text>
+<text x="600" y="320" font-size="17" fill="#0f172a">Anchura: 1; 0,167; 0,048; 0,020; 0,002.</text>
+<text x="600" y="344" font-size="17" fill="#0f172a">Se reduce con más datos, pero el</text>
+<text x="600" y="368" font-size="17" fill="#0f172a">modelo no supone que desaparezca.</text>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Pérdida esperada sin datos, con la muestra y con información perfecta</title>
+<desc>Tres barras con la pérdida esperada de la inspección: 15 si se decide solo con la creencia previa, 6,65 si se decide tras observar la muestra de cinco piezas, y 3 si se conociera el estado del lote antes de decidir. La simulación de 20.000 lotes da 6,74 con la regla de Bayes y 15,01 aceptando siempre.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Observar la muestra reduce la pérdida esperada de 15 a 6,65</text>
+<line x1="100" y1="440" x2="900" y2="440" stroke="#334155" stroke-width="2"/>
+<rect x="150" y="140" width="170" height="300" fill="#b45309"/>
+<rect x="415" y="307" width="170" height="133" fill="#0369a1"/>
+<rect x="680" y="380" width="170" height="60" fill="#15803d"/>
+<g font-size="20" fill="#0f172a" text-anchor="middle" font-weight="bold">
+<text x="235" y="128">15</text><text x="500" y="295">6,65</text><text x="765" y="368">3</text>
+</g>
+<g font-size="18" fill="#0f172a" text-anchor="middle">
+<text x="235" y="468">Solo la previa</text><text x="500" y="468">Con la muestra</text><text x="765" y="468">Información perfecta</text>
+</g>
+<rect x="60" y="486" width="880" height="56" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="500" y="510" font-size="18" text-anchor="middle" fill="#0f172a">La muestra ahorra 8,35 de pérdida esperada; saberlo todo ahorraría 12.</text>
+<text x="500" y="532" font-size="16" text-anchor="middle" fill="#475569">Simulación de 20.000 lotes: 6,74 con la regla de Bayes y 15,01 aceptando siempre.</text>
+</svg>

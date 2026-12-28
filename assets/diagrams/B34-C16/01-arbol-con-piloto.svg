@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Árbol de decisión con un piloto previo y resolución hacia atrás</title>
+<desc>Árbol con tres opciones iniciales: lanzar ya, con valor 50; no lanzar, con valor 0; o pagar un piloto de coste 15. El piloto da señal buena con probabilidad 0,42, tras la cual conviene lanzar con valor 164,29, o señal mala con probabilidad 0,58, tras la cual conviene no lanzar con valor 0. El valor del piloto es 69,00 menos 15, es decir, 54,00, el mejor de los tres.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Se resuelve de derecha a izquierda: primero lo último que se decide</text>
+<rect x="60" y="260" width="40" height="40" fill="#e2e8f0" stroke="#0f172a" stroke-width="2"/>
+<text x="80" y="325" font-size="16" text-anchor="middle" fill="#475569">decidir</text>
+<path d="M100 280 L300 110" fill="none" stroke="#334155" stroke-width="2"/>
+<path d="M100 280 H305" fill="none" stroke="#334155" stroke-width="2"/>
+<path d="M100 280 L300 460" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="160" y="268" font-size="16" fill="#0f172a">Piloto (coste 15)</text>
+<rect x="300" y="80" width="330" height="60" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="312" y="104" font-size="17" fill="#0f172a" font-weight="bold">Lanzar ya: valor 50,00</text>
+<text x="312" y="128" font-size="16" fill="#0f172a">éxito 0,40: +200; fracaso 0,60: −50</text>
+<rect x="300" y="440" width="330" height="40" fill="#e2e8f0" stroke="#475569" stroke-width="2"/>
+<text x="312" y="466" font-size="17" fill="#0f172a">No lanzar: valor 0</text>
+<circle cx="330" cy="280" r="25" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="330" y="285" font-size="16" text-anchor="middle" fill="#0f172a">azar</text>
+<path d="M355 280 H430 V200 H520" fill="none" stroke="#334155" stroke-width="2"/>
+<path d="M355 280 H430 V360 H520" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="435" y="192" font-size="16" fill="#0f172a">señal buena 0,42</text>
+<text x="435" y="352" font-size="16" fill="#0f172a">señal mala 0,58</text>
+<rect x="520" y="180" width="40" height="40" fill="#e2e8f0" stroke="#0f172a" stroke-width="2"/>
+<rect x="520" y="340" width="40" height="40" fill="#e2e8f0" stroke="#0f172a" stroke-width="2"/>
+<path d="M560 200 H600 V150 H680" fill="none" stroke="#334155" stroke-width="2"/>
+<path d="M560 200 H600 V250 H680" fill="none" stroke="#334155" stroke-width="2"/>
+<path d="M560 360 H600 V320 H680" fill="none" stroke="#334155" stroke-width="2"/>
+<path d="M560 360 H600 V410 H680" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="680" y="130" width="290" height="40" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="690" y="156" font-size="16" fill="#0f172a">lanzar: 164,29 (elegida)</text>
+<rect x="680" y="230" width="290" height="40" fill="#e2e8f0" stroke="#475569" stroke-width="2"/>
+<text x="690" y="256" font-size="16" fill="#0f172a">no lanzar: 0</text>
+<rect x="680" y="300" width="290" height="40" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="690" y="326" font-size="16" fill="#0f172a">no lanzar: 0 (elegida)</text>
+<rect x="680" y="390" width="290" height="40" fill="#e2e8f0" stroke="#475569" stroke-width="2"/>
+<text x="690" y="416" font-size="16" fill="#0f172a">lanzar: −32,76 (descartada)</text>
+<text x="60" y="520" font-size="18" fill="#0f172a" font-weight="bold">Piloto: 0,42 · 164,29 + 0,58 · 0 = 69,00; menos 15 de coste = 54,00 (mayor que 50 y que 0)</text>
+</svg>

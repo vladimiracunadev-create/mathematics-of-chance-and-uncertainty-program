@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Árbol de decisión: decidir ahora o comprar un test</title>
+<desc>Árbol con dos ramas desde la decisión inicial. Decidir ahora da un valor esperado de 4 al lanzar. Comprar un test con resultado positivo o negativo, cada uno con probabilidad 0,50, lleva a lanzar con valor 42,4 o a no lanzar con valor 0, para un valor esperado de 21,2 antes de descontar el costo del test.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Decidir ahora o después de observar</text>
+<rect x="30" y="250" width="130" height="60" rx="8" fill="#e2e8f0" stroke="#334155"/>
+<text x="95" y="287" font-size="18" text-anchor="middle" fill="#0f172a">Decisión</text>
+<line x1="160" y1="270" x2="290" y2="130" stroke="#334155" stroke-width="2"/>
+<line x1="160" y1="290" x2="290" y2="400" stroke="#334155" stroke-width="2"/>
+<text x="165" y="175" font-size="16" fill="#334155">decidir ahora</text>
+<text x="150" y="395" font-size="16" fill="#334155" text-anchor="end">comprar test</text>
+<rect x="290" y="95" width="250" height="70" rx="8" fill="#fef3c7" stroke="#92400e"/>
+<text x="415" y="125" font-size="18" text-anchor="middle" fill="#0f172a">Lanzar: 0,4·100 + 0,6·(−60)</text>
+<text x="415" y="150" font-size="18" text-anchor="middle" fill="#0f172a">= 4 (no lanzar vale 0)</text>
+<line x1="540" y1="130" x2="640" y2="130" stroke="#334155" stroke-width="2"/>
+<rect x="640" y="100" width="330" height="60" rx="8" fill="#bae6fd" stroke="#0369a1"/>
+<text x="805" y="137" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Valor de decidir ahora: 4</text>
+<circle cx="320" cy="400" r="30" fill="#e2e8f0" stroke="#334155"/>
+<text x="320" y="406" font-size="16" text-anchor="middle" fill="#0f172a">test</text>
+<line x1="345" y1="385" x2="440" y2="320" stroke="#334155" stroke-width="2"/>
+<line x1="345" y1="415" x2="440" y2="480" stroke="#334155" stroke-width="2"/>
+<text x="350" y="340" font-size="16" fill="#334155">+ (0,50)</text>
+<text x="350" y="475" font-size="16" fill="#334155">− (0,50)</text>
+<rect x="440" y="285" width="310" height="70" rx="8" fill="#fef3c7" stroke="#92400e"/>
+<text x="595" y="313" font-size="18" text-anchor="middle" fill="#0f172a">Posterior 0,64: lanzar</text>
+<text x="595" y="338" font-size="18" text-anchor="middle" fill="#0f172a">valor 42,4</text>
+<rect x="440" y="445" width="310" height="70" rx="8" fill="#fef3c7" stroke="#92400e"/>
+<text x="595" y="473" font-size="18" text-anchor="middle" fill="#0f172a">Posterior 0,16: no lanzar</text>
+<text x="595" y="498" font-size="18" text-anchor="middle" fill="#0f172a">valor 0</text>
+<line x1="750" y1="320" x2="800" y2="400" stroke="#334155" stroke-width="2"/>
+<line x1="750" y1="480" x2="800" y2="420" stroke="#334155" stroke-width="2"/>
+<rect x="780" y="385" width="200" height="50" rx="8" fill="#bbf7d0" stroke="#166534"/>
+<text x="880" y="408" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">0,5·42,4 + 0,5·0</text>
+<text x="880" y="428" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">= 21,2</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Coeficiente de aversión absoluta al riesgo de dos utilidades</title>
+<desc>Gráfico del coeficiente de aversión absoluta al riesgo para riqueza entre 50 y 200. En la utilidad logarítmica vale uno dividido por la riqueza y baja de 0,02 a 0,005. En la utilidad exponencial con parámetro 0,02 es constante e igual a 0,02.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cuánto rechaza el riesgo cada utilidad, según la riqueza</text>
+<line x1="100" y1="440" x2="920" y2="440" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="100" x2="100" y2="440" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="120" x2="900" y2="120" stroke="#b45309" stroke-width="4"/>
+<polyline points="100,120 233,227 367,280 500,312 633,333 767,349 900,360" fill="none" stroke="#0369a1" stroke-width="4"/>
+<circle cx="100" cy="120" r="7" fill="#0369a1"/>
+<circle cx="367" cy="280" r="7" fill="#0369a1"/>
+<circle cx="900" cy="360" r="7" fill="#0369a1"/>
+<g font-size="16" fill="#0f172a" text-anchor="middle">
+<text x="100" y="468">50</text><text x="367" y="468">100</text><text x="633" y="468">150</text><text x="900" y="468">200</text>
+<text x="500" y="500" fill="#475569">riqueza x</text>
+</g>
+<g font-size="16" fill="#0f172a" text-anchor="end">
+<text x="90" y="126">0,02</text><text x="90" y="286">0,01</text><text x="90" y="366">0,005</text><text x="90" y="446">0</text>
+</g>
+<text x="30" y="270" font-size="16" fill="#475569" transform="rotate(-90 30 270)" text-anchor="middle">aversión absoluta A(x)</text>
+<text x="560" y="106" font-size="16" fill="#b45309" font-weight="bold">exponencial con a = 0,02: constante</text>
+<text x="420" y="262" font-size="16" fill="#0369a1" font-weight="bold">logarítmica: A(x) = 1 / x, decrece</text>
+<rect x="560" y="380" width="350" height="46" fill="#ffffff" stroke="#94a3b8" stroke-width="1"/>
+<text x="735" y="408" font-size="16" text-anchor="middle" fill="#0f172a">A(x) = menos u'' dividido por u'</text>
+</svg>

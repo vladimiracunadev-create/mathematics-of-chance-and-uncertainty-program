@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Prima máxima que pagaría una persona con utilidad logarítmica</title>
+<desc>Recta de riqueza final entre 50 y 100. Sin seguro la persona queda con 100 con probabilidad 0,9 o con 50 con probabilidad 0,1, valor esperado 95. Su equivalente cierto es 93,30. Pagaría hasta 6,70 por un seguro que cubra la pérdida, mientras que la prima justa es 5.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un seguro entre la prima justa y la prima máxima</text>
+<line x1="100" y1="300" x2="900" y2="300" stroke="#334155" stroke-width="3"/>
+<g font-size="16" fill="#0f172a" text-anchor="middle">
+<text x="100" y="334">50</text><text x="260" y="334">60</text><text x="420" y="334">70</text><text x="580" y="334">80</text><text x="740" y="334">90</text><text x="900" y="334">100</text>
+<text x="500" y="364" fill="#475569">riqueza final (unidades ficticias)</text>
+</g>
+<g stroke="#334155" stroke-width="2">
+<line x1="100" y1="292" x2="100" y2="308"/><line x1="260" y1="292" x2="260" y2="308"/><line x1="420" y1="292" x2="420" y2="308"/>
+<line x1="580" y1="292" x2="580" y2="308"/><line x1="740" y1="292" x2="740" y2="308"/><line x1="900" y1="292" x2="900" y2="308"/>
+</g>
+<circle cx="100" cy="300" r="12" fill="#b91c1c"/>
+<circle cx="900" cy="300" r="12" fill="#15803d"/>
+<text x="100" y="262" font-size="16" text-anchor="middle" fill="#b91c1c" font-weight="bold">50 con p = 0,1</text>
+<text x="900" y="262" font-size="16" text-anchor="middle" fill="#15803d" font-weight="bold">100 con p = 0,9</text>
+<rect x="780" y="270" width="2" height="0" fill="none"/>
+<line x1="820" y1="200" x2="820" y2="300" stroke="#0369a1" stroke-width="3"/>
+<text x="820" y="188" font-size="16" text-anchor="middle" fill="#0369a1" font-weight="bold">valor esperado 95</text>
+<line x1="793" y1="140" x2="793" y2="300" stroke="#b45309" stroke-width="3"/>
+<text x="780" y="128" font-size="16" text-anchor="end" fill="#b45309" font-weight="bold">equivalente cierto 93,30</text>
+<rect x="793" y="388" width="27" height="40" fill="#bbf7d0" stroke="#15803d" stroke-width="2"/>
+<text x="500" y="410" font-size="16" text-anchor="end" fill="#0f172a">margen donde el seguro conviene a ambas partes</text>
+<line x1="506" y1="406" x2="790" y2="406" stroke="#475569" stroke-width="1"/>
+<rect x="60" y="450" width="880" height="90" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="500" y="482" font-size="18" text-anchor="middle" fill="#0f172a">Prima justa: 0,1 por 50 = 5. Prima máxima: 100 menos 93,30 = 6,70.</text>
+<text x="500" y="510" font-size="16" text-anchor="middle" fill="#475569">Entre 5 y 6,70 la persona gana al asegurarse y el asegurador cubre su coste medio.</text>
+</svg>

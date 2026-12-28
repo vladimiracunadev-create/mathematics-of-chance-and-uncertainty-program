@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>La acción robusta depende de la lista de escenarios</title>
+<desc>Esquema en árbol: la lista original de cuatro escenarios da como ganadora del maximin a la acción Pequeña con piso 20; si se quita la crisis gana Pequeña con piso 40; si se añade un escenario de colapso gana Cobertura con piso 0.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cambiar la lista cambia el problema</text>
+<rect x="300" y="70" width="400" height="90" rx="10" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="500" y="105" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Lista original: baja, media, alta, crisis</text>
+<text x="500" y="135" font-size="18" text-anchor="middle" fill="#0f172a">Gana Pequeña, piso 20</text>
+<line x1="400" y1="160" x2="200" y2="240" stroke="#334155" stroke-width="2"/>
+<line x1="600" y1="160" x2="800" y2="240" stroke="#334155" stroke-width="2"/>
+<text x="250" y="190" font-size="16" text-anchor="middle" fill="#475569">Se quita la crisis</text>
+<text x="755" y="190" font-size="16" text-anchor="middle" fill="#475569">Se añade un colapso</text>
+<rect x="40" y="240" width="320" height="110" rx="10" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="200" y="275" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Tres escenarios</text>
+<text x="200" y="305" font-size="18" text-anchor="middle" fill="#0f172a">Gana Pequeña</text>
+<text x="200" y="332" font-size="18" text-anchor="middle" fill="#0f172a">piso 40</text>
+<rect x="640" y="240" width="320" height="110" rx="10" fill="#fbcfe8" stroke="#334155" stroke-width="2"/>
+<text x="800" y="275" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Cinco escenarios</text>
+<text x="800" y="305" font-size="18" text-anchor="middle" fill="#0f172a">Gana Cobertura</text>
+<text x="800" y="332" font-size="18" text-anchor="middle" fill="#0f172a">piso 0</text>
+<rect x="120" y="410" width="760" height="110" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="445" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Lección</text>
+<text x="500" y="475" font-size="18" text-anchor="middle" fill="#0f172a">Se comparan acciones frente a una lista concreta de futuros.</text>
+<text x="500" y="502" font-size="18" text-anchor="middle" fill="#0f172a">Si la lista cambia, hay que volver a resolver y volver a explicar.</text>
+</svg>

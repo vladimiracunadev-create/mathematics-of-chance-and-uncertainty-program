@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Curva de crecimiento logarítmico según la fracción expuesta</title>
+<desc>Gráfico de la tasa de crecimiento logarítmico por ronda para una moneda ficticia con probabilidad 0,55. La curva sube hasta un máximo en la fracción 0,10, vuelve a cruzar el cero cerca de 0,1987 y cae por debajo después. Se marcan la mitad de Kelly, Kelly y el doble de Kelly.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Crecer más deprisa tiene un máximo y después se hunde</text>
+<line x1="100" y1="183" x2="900" y2="183" stroke="#334155" stroke-width="2"/>
+<text x="92" y="188" font-size="16" text-anchor="end" fill="#0f172a">g = 0</text>
+<line x1="227" y1="100" x2="227" y2="430" stroke="#94a3b8" stroke-dasharray="6 6"/>
+<line x1="353" y1="100" x2="353" y2="430" stroke="#94a3b8" stroke-dasharray="6 6"/>
+<line x1="607" y1="100" x2="607" y2="430" stroke="#94a3b8" stroke-dasharray="6 6"/>
+<text x="227" y="90" font-size="16" text-anchor="middle" fill="#0f172a">Kelly/2</text>
+<text x="353" y="90" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Kelly</text>
+<text x="607" y="90" font-size="16" text-anchor="middle" fill="#0f172a">2 Kelly</text>
+<polyline points="100,183 163,153 227,131 290,118.5 353,114 417,118.5 480,132 543,154 607,185 670,225 733,275.5 797,332.5 860,406" fill="none" stroke="#3b82f6" stroke-width="4"/>
+<circle cx="353" cy="114" r="8" fill="#dc2626" stroke="#0f172a" stroke-width="2"/>
+<circle cx="227" cy="131" r="6" fill="#f59e0b" stroke="#0f172a"/>
+<circle cx="607" cy="185" r="6" fill="#f59e0b" stroke="#0f172a"/>
+<text x="400" y="108" font-size="16" fill="#0f172a">máximo: 0,0050 por ronda</text>
+<text x="238" y="158" font-size="16" fill="#0f172a">0,0038</text>
+<text x="625" y="168" font-size="16" fill="#0f172a">cruce en 0,1987</text>
+<text x="745" y="340" font-size="16" fill="#991b1b">g negativo: el capital se hunde</text>
+<line x1="100" y1="430" x2="900" y2="430" stroke="#334155" stroke-width="2"/>
+<text x="100" y="455" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<text x="227" y="455" font-size="16" text-anchor="middle" fill="#0f172a">0,05</text>
+<text x="353" y="455" font-size="16" text-anchor="middle" fill="#0f172a">0,10</text>
+<text x="480" y="455" font-size="16" text-anchor="middle" fill="#0f172a">0,15</text>
+<text x="607" y="455" font-size="16" text-anchor="middle" fill="#0f172a">0,20</text>
+<text x="733" y="455" font-size="16" text-anchor="middle" fill="#0f172a">0,25</text>
+<text x="860" y="455" font-size="16" text-anchor="middle" fill="#0f172a">0,30</text>
+<text x="500" y="490" font-size="16" text-anchor="middle" fill="#0f172a">Fracción del capital expuesta en cada ronda</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#475569">Moneda ficticia con p = 0,55 y pago 1 a 1. Apostar de más cuesta mucho más que apostar de menos.</text>
+</svg>

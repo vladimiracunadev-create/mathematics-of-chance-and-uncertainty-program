@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>La utilidad logarítmica es cóncava: la cuerda queda por debajo de la curva</title>
+<desc>Gráfico de la utilidad ln de la riqueza entre 200 y 2000 unidades. Una lotería 50/50 entre 500 y 1500 tiene utilidad esperada sobre la cuerda; la riqueza segura con esa misma utilidad es 866,03, menor que la media 1000. La diferencia es la prima de riesgo.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Utilidad ln(riqueza): una lotería 50/50 entre 500 y 1500</text>
+<line x1="100" y1="480" x2="900" y2="480" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="480" x2="100" y2="70" stroke="#334155" stroke-width="2"/>
+<text x="640" y="535" font-size="18" text-anchor="middle" fill="#0f172a">Riqueza final (unidades ficticias)</text>
+<text x="35" y="275" font-size="18" text-anchor="middle" fill="#0f172a" transform="rotate(-90 35 275)">Utilidad ln(riqueza)</text>
+<text x="233" y="505" font-size="16" text-anchor="middle" fill="#475569">500</text>
+<text x="456" y="505" font-size="16" text-anchor="middle" fill="#475569">1000</text>
+<text x="678" y="505" font-size="16" text-anchor="middle" fill="#475569">1500</text>
+<text x="900" y="505" font-size="16" text-anchor="middle" fill="#475569">2000</text>
+<polyline points="100,437 144,379 189,338 233,306 278,280 322,258 367,239 411,223 456,207 500,194 544,181 589,170 633,159 678,150 722,140 767,132 811,123 856,116 900,108" fill="none" stroke="#0369a1" stroke-width="4"/>
+<line x1="233" y1="306" x2="678" y2="150" stroke="#b45309" stroke-width="3" stroke-dasharray="8 6"/>
+<circle cx="233" cy="306" r="8" fill="#0369a1" stroke="#0f172a"/>
+<circle cx="678" cy="150" r="8" fill="#0369a1" stroke="#0f172a"/>
+<circle cx="456" cy="207" r="8" fill="#0369a1" stroke="#0f172a"/>
+<circle cx="456" cy="228" r="8" fill="#b45309" stroke="#0f172a"/>
+<line x1="396" y1="228" x2="456" y2="228" stroke="#b45309" stroke-width="2"/>
+<circle cx="396" cy="228" r="8" fill="#15803d" stroke="#0f172a"/>
+<line x1="396" y1="228" x2="396" y2="480" stroke="#15803d" stroke-width="2" stroke-dasharray="4 5"/>
+<text x="250" y="335" font-size="17" fill="#0f172a">pierde: 500, ln = 6,21</text>
+<text x="560" y="130" font-size="17" fill="#0f172a">gana: 1500, ln = 7,31</text>
+<text x="475" y="198" font-size="17" fill="#0369a1">ln 1000 = 6,91</text>
+<text x="475" y="252" font-size="17" fill="#b45309">utilidad esperada = 6,76</text>
+<text x="396" y="520" font-size="16" text-anchor="middle" fill="#15803d" font-weight="bold">866,03</text>
+<text x="560" y="380" font-size="18" fill="#0f172a" font-weight="bold">Equivalente cierto: 866,03</text>
+<text x="560" y="406" font-size="17" fill="#475569">Prima de riesgo: 1000 − 866,03 = 133,97</text>
+<text x="560" y="430" font-size="17" fill="#475569">La cuerda queda bajo la curva (cóncava)</text>
+</svg>

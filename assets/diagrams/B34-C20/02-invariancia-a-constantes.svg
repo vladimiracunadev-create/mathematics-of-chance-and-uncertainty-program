@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Sumar una constante a una columna: maximin frente a arrepentimiento</title>
+<desc>Dos paneles. A la izquierda, la tabla original: el maximin elige Licenciar y el arrepentimiento mínimo elige Lanzar ya. A la derecha, tras sumar 100 a la columna Baja: el maximin pasa a Piloto y el arrepentimiento sigue eligiendo Lanzar ya.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Una constante común no debería cambiar la decisión</text>
+<rect x="40" y="70" width="430" height="440" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<rect x="530" y="70" width="430" height="440" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="255" y="105" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Tabla original</text>
+<text x="745" y="105" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Se suma 100 a la columna Baja</text>
+<text x="255" y="150" font-size="16" text-anchor="middle" fill="#0f172a">Peor resultado por acción:</text>
+<text x="255" y="180" font-size="16" text-anchor="middle" fill="#0f172a">−80, −20, 0, 15</text>
+<rect x="85" y="205" width="340" height="60" rx="8" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="255" y="242" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Maximin: Licenciar</text>
+<text x="255" y="320" font-size="16" text-anchor="middle" fill="#0f172a">Máximos de arrepentimiento:</text>
+<text x="255" y="350" font-size="16" text-anchor="middle" fill="#0f172a">95, 100, 190, 200</text>
+<rect x="85" y="375" width="340" height="60" rx="8" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="255" y="412" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Arrepentimiento: Lanzar ya</text>
+<text x="745" y="150" font-size="16" text-anchor="middle" fill="#0f172a">Peor resultado por acción:</text>
+<text x="745" y="180" font-size="16" text-anchor="middle" fill="#0f172a">20, 30, 10, 25</text>
+<rect x="575" y="205" width="340" height="60" rx="8" fill="#fde68a" stroke="#dc2626" stroke-width="4"/>
+<text x="745" y="242" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Maximin: Piloto (cambió)</text>
+<text x="745" y="320" font-size="16" text-anchor="middle" fill="#0f172a">Máximos de arrepentimiento:</text>
+<text x="745" y="350" font-size="16" text-anchor="middle" fill="#0f172a">95, 100, 190, 200 (iguales)</text>
+<rect x="575" y="375" width="340" height="60" rx="8" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="745" y="412" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Arrepentimiento: Lanzar ya</text>
+<text x="500" y="540" font-size="16" text-anchor="middle" fill="#475569">El arrepentimiento resta la constante de la columna; el maximin no.</text>
+</svg>

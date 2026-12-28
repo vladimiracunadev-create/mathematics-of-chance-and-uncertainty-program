@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Utilidad cóncava y equivalente cierto de una lotería</title>
+<desc>Gráfico de la utilidad raíz cuadrada del dinero entre 0 y 100. La lotería de cien o nada con igual probabilidad tiene valor esperado 50 y utilidad esperada 5. Esa utilidad 5 corresponde en la curva a 25 euros seguros, el equivalente cierto, muy por debajo de 50.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Con utilidad cóncava, 25 seguros valen lo que la lotería de 100 o nada</text>
+<line x1="100" y1="460" x2="920" y2="460" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="100" x2="100" y2="460" stroke="#334155" stroke-width="2"/>
+<polyline points="100,460 140,384 180,352 220,328 260,308 300,290 340,274 380,259 420,245 460,232 500,220 540,208 580,197 620,186 660,176 700,166 740,156 780,147 820,137 860,129 900,120" fill="none" stroke="#0369a1" stroke-width="4"/>
+<line x1="100" y1="460" x2="900" y2="120" stroke="#94a3b8" stroke-width="2" stroke-dasharray="8 6"/>
+<line x1="100" y1="290" x2="500" y2="290" stroke="#b91c1c" stroke-width="2" stroke-dasharray="4 4"/>
+<line x1="300" y1="290" x2="300" y2="460" stroke="#15803d" stroke-width="3"/>
+<line x1="500" y1="290" x2="500" y2="460" stroke="#b91c1c" stroke-width="3"/>
+<circle cx="300" cy="290" r="8" fill="#15803d"/>
+<circle cx="500" cy="290" r="8" fill="#b91c1c"/>
+<circle cx="500" cy="220" r="6" fill="#0369a1"/>
+<g font-size="16" fill="#0f172a" text-anchor="middle">
+<text x="100" y="486">0</text><text x="300" y="486">25</text><text x="500" y="486">50</text><text x="700" y="486">75</text><text x="900" y="486">100</text>
+<text x="500" y="514" fill="#475569">dinero (euros ficticios)</text>
+</g>
+<text x="90" y="466" font-size="16" text-anchor="end" fill="#0f172a">0</text>
+<text x="90" y="296" font-size="16" text-anchor="end" fill="#0f172a">5</text>
+<text x="90" y="126" font-size="16" text-anchor="end" fill="#0f172a">10</text>
+<text x="40" y="300" font-size="16" fill="#475569" transform="rotate(-90 40 300)" text-anchor="middle">utilidad = raíz del dinero</text>
+<rect x="540" y="300" width="370" height="130" fill="#ffffff" stroke="#94a3b8" stroke-width="1"/>
+<text x="555" y="326" font-size="16" fill="#b91c1c" font-weight="bold">Punto rojo: lotería</text>
+<text x="555" y="350" font-size="16" fill="#0f172a">valor esperado 50, utilidad esperada 5</text>
+<text x="555" y="380" font-size="16" fill="#15803d" font-weight="bold">Punto verde: equivalente cierto</text>
+<text x="555" y="404" font-size="16" fill="#0f172a">25 seguros dan utilidad 5</text>
+<text x="488" y="200" font-size="16" fill="#0369a1" text-anchor="end">utilidad de 50 seguros: 7,07</text>
+<text x="640" y="262" font-size="16" fill="#475569">cuerda: mezcla de 0 y 100</text>
+</svg>

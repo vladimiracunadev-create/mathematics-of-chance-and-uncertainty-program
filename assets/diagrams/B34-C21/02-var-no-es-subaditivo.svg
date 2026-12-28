@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>El VaR no es subaditivo y el CVaR sí</title>
+<desc>Barras para dos préstamos independientes que pierden 100 con probabilidad 0,04. A la izquierda el VaR al 95 %: 0 para un préstamo, 0 la suma de dos y 100 para la cartera de dos. A la derecha el CVaR al 95 %: 80 para uno, 160 la suma de dos y 103,2 para la cartera.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Diversificar sube el VaR pero no el CVaR</text>
+<text x="260" y="74" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">VaR al 95 %</text>
+<text x="720" y="74" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">CVaR al 95 %</text>
+<line x1="60" y1="430" x2="940" y2="430" stroke="#334155" stroke-width="2"/>
+<line x1="480" y1="100" x2="480" y2="430" stroke="#cbd5e1" stroke-dasharray="6 6"/>
+<rect x="100" y="428" width="80" height="4" fill="#f59e0b" stroke="#334155"/>
+<text x="140" y="418" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<rect x="220" y="428" width="80" height="4" fill="#f59e0b" stroke="#334155"/>
+<text x="260" y="418" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<rect x="340" y="230" width="80" height="200" fill="#f59e0b" stroke="#dc2626" stroke-width="4"/>
+<text x="380" y="220" font-size="16" text-anchor="middle" fill="#0f172a">100</text>
+<rect x="560" y="270" width="80" height="160" fill="#3b82f6" stroke="#334155"/>
+<text x="600" y="260" font-size="16" text-anchor="middle" fill="#0f172a">80</text>
+<rect x="680" y="110" width="80" height="320" fill="#3b82f6" stroke="#334155"/>
+<text x="720" y="102" font-size="16" text-anchor="middle" fill="#0f172a">160</text>
+<rect x="800" y="224" width="80" height="206" fill="#3b82f6" stroke="#334155"/>
+<text x="840" y="214" font-size="16" text-anchor="middle" fill="#0f172a">103,2</text>
+<text x="140" y="455" font-size="16" text-anchor="middle" fill="#0f172a">Un préstamo</text>
+<text x="260" y="455" font-size="16" text-anchor="middle" fill="#0f172a">Suma de dos</text>
+<text x="380" y="455" font-size="16" text-anchor="middle" fill="#0f172a">Cartera</text>
+<text x="600" y="455" font-size="16" text-anchor="middle" fill="#0f172a">Un préstamo</text>
+<text x="720" y="455" font-size="16" text-anchor="middle" fill="#0f172a">Suma de dos</text>
+<text x="840" y="455" font-size="16" text-anchor="middle" fill="#0f172a">Cartera</text>
+<text x="500" y="495" font-size="16" text-anchor="middle" fill="#0f172a">VaR: la cartera (100) supera a la suma de las partes (0). CVaR: la cartera (103,2) queda bajo la suma (160).</text>
+<text x="500" y="525" font-size="16" text-anchor="middle" fill="#475569">Cada préstamo pierde 100 con probabilidad 0,04; los dos son independientes. Cifras ficticias.</text>
+</svg>

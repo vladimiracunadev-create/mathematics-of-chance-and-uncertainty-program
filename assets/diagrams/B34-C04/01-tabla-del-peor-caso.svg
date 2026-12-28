@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Tabla de pagos y peor caso de tres locales</title>
+<desc>Tabla con tres acciones, local pequeño, mediano y grande, y tres estados de demanda, baja, media y alta. Los pagos son 20, 30, 35; 5, 40, 60; y menos 30, 35, 90. La columna del peor pago marca 20, 5 y menos 30, y el criterio maximin elige el local pequeño. El valor esperado con probabilidades 0,3, 0,4 y 0,3 es 28,5, 35,5 y 32.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">El maximin mira solo la columna del peor caso</text>
+<g stroke="#334155" stroke-width="2" fill="#ffffff">
+<rect x="40" y="70" width="200" height="70" fill="#e2e8f0"/><rect x="240" y="70" width="120" height="70" fill="#e2e8f0"/><rect x="360" y="70" width="120" height="70" fill="#e2e8f0"/><rect x="480" y="70" width="120" height="70" fill="#e2e8f0"/>
+<rect x="600" y="70" width="170" height="70" fill="#fee2e2"/><rect x="770" y="70" width="190" height="70" fill="#dbeafe"/>
+<rect x="40" y="140" width="200" height="80"/><rect x="240" y="140" width="120" height="80"/><rect x="360" y="140" width="120" height="80"/><rect x="480" y="140" width="120" height="80"/><rect x="600" y="140" width="170" height="80" fill="#bbf7d0"/><rect x="770" y="140" width="190" height="80" fill="#dbeafe"/>
+<rect x="40" y="220" width="200" height="80"/><rect x="240" y="220" width="120" height="80"/><rect x="360" y="220" width="120" height="80"/><rect x="480" y="220" width="120" height="80"/><rect x="600" y="220" width="170" height="80" fill="#fee2e2"/><rect x="770" y="220" width="190" height="80" fill="#bbf7d0"/>
+<rect x="40" y="300" width="200" height="80"/><rect x="240" y="300" width="120" height="80"/><rect x="360" y="300" width="120" height="80"/><rect x="480" y="300" width="120" height="80"/><rect x="600" y="300" width="170" height="80" fill="#fee2e2"/><rect x="770" y="300" width="190" height="80" fill="#dbeafe"/>
+</g>
+<g font-size="18" fill="#0f172a" text-anchor="middle">
+<text x="140" y="112" font-weight="bold">Acción</text>
+<text x="300" y="112" font-weight="bold">Baja</text><text x="420" y="112" font-weight="bold">Media</text><text x="540" y="112" font-weight="bold">Alta</text>
+<text x="685" y="112" font-weight="bold">Peor pago</text><text x="865" y="102" font-weight="bold">Valor esperado</text><text x="865" y="126" font-size="16">p = 0,3 · 0,4 · 0,3</text>
+<text x="140" y="187">Local pequeño</text><text x="140" y="267">Local mediano</text><text x="140" y="347">Local grande</text>
+<text x="300" y="187">20</text><text x="420" y="187">30</text><text x="540" y="187">35</text><text x="685" y="187" font-weight="bold">20</text><text x="865" y="187">28,5</text>
+<text x="300" y="267">5</text><text x="420" y="267">40</text><text x="540" y="267">60</text><text x="685" y="267" font-weight="bold">5</text><text x="865" y="267" font-weight="bold">35,5</text>
+<text x="300" y="347">-30</text><text x="420" y="347">35</text><text x="540" y="347">90</text><text x="685" y="347" font-weight="bold">-30</text><text x="865" y="347">32</text>
+</g>
+<rect x="40" y="410" width="920" height="120" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="500" y="445" font-size="18" text-anchor="middle" fill="#0f172a">Maximin: se escoge el mayor de los peores pagos (20, 5, -30), es decir, el local pequeño.</text>
+<text x="500" y="475" font-size="18" text-anchor="middle" fill="#0f172a">Valor esperado: gana el local mediano (35,5), que el maximin ni considera.</text>
+<text x="500" y="505" font-size="16" text-anchor="middle" fill="#475569">Verde: la celda que cada criterio elige. Cifras en miles de euros ficticios.</text>
+</svg>

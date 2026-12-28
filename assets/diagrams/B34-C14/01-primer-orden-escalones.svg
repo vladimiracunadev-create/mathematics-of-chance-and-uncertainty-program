@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Dominancia de primer orden: la función de distribución de Y queda siempre por debajo de la de X</title>
+<desc>Dos funciones de distribución escalonadas. X toma los valores 20, 40 y 60 con probabilidades 0,25, 0,50 y 0,25. Y es X desplazada diez unidades a la derecha. La curva de Y nunca supera a la de X, de modo que Y domina a X en primer orden.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Primer orden: F_Y(x) ≤ F_X(x) para todo x</text>
+<line x1="100" y1="480" x2="900" y2="480" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="480" x2="100" y2="70" stroke="#334155" stroke-width="2"/>
+<text x="500" y="535" font-size="18" text-anchor="middle" fill="#0f172a">Resultado x (unidades ficticias)</text>
+<text x="35" y="275" font-size="18" text-anchor="middle" fill="#0f172a" transform="rotate(-90 35 275)">Probabilidad acumulada F(x)</text>
+<text x="300" y="505" font-size="16" text-anchor="middle" fill="#475569">20</text>
+<text x="500" y="505" font-size="16" text-anchor="middle" fill="#475569">40</text>
+<text x="700" y="505" font-size="16" text-anchor="middle" fill="#475569">60</text>
+<text x="900" y="505" font-size="16" text-anchor="middle" fill="#475569">80</text>
+<text x="92" y="485" font-size="16" text-anchor="end" fill="#475569">0</text>
+<text x="92" y="385" font-size="16" text-anchor="end" fill="#475569">0,25</text>
+<text x="92" y="285" font-size="16" text-anchor="end" fill="#475569">0,50</text>
+<text x="92" y="185" font-size="16" text-anchor="end" fill="#475569">0,75</text>
+<text x="92" y="85" font-size="16" text-anchor="end" fill="#475569">1</text>
+<line x1="100" y1="80" x2="900" y2="80" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="4 5"/>
+<path d="M100 480 H300 V380 H500 V180 H700 V80 H900" fill="none" stroke="#0369a1" stroke-width="4"/>
+<path d="M100 480 H400 V380 H600 V180 H800 V80 H900" fill="none" stroke="#b45309" stroke-width="4"/>
+<rect x="130" y="110" width="22" height="22" fill="#0369a1" stroke="#0f172a"/>
+<text x="162" y="128" font-size="17" fill="#0f172a">F_X: valores 20, 40, 60</text>
+<rect x="130" y="142" width="22" height="22" fill="#b45309" stroke="#0f172a"/>
+<text x="162" y="160" font-size="17" fill="#0f172a">F_Y: valores 30, 50, 70</text>
+<text x="555" y="415" font-size="17" fill="#0f172a">La curva naranja va siempre por debajo o</text>
+<text x="555" y="439" font-size="17" fill="#0f172a">sobre la azul: Y da más probabilidad a</text>
+<text x="555" y="463" font-size="17" fill="#0f172a">los resultados altos. Y domina a X.</text>
+</svg>

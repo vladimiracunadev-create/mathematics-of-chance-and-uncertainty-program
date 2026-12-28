@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Pasos para calcular la utilidad esperada</title>
+<desc>Diagrama de cuatro pasos con un ejemplo numérico: listar los resultados y sus probabilidades, convertir cada resultado en utilidad, promediar con las probabilidades y elegir la opción de mayor utilidad esperada. El ejemplo compara 40 seguros con una lotería de 100 o nada.</desc>
+<defs>
+<marker id="flecha" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker>
+</defs>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cuatro pasos: resultados, utilidades, promedio, elección</text>
+<g stroke="#334155" stroke-width="2">
+<rect x="30" y="80" width="210" height="150" fill="#dbeafe"/>
+<rect x="270" y="80" width="210" height="150" fill="#dbeafe"/>
+<rect x="510" y="80" width="210" height="150" fill="#dbeafe"/>
+<rect x="750" y="80" width="220" height="150" fill="#bbf7d0"/>
+</g>
+<g stroke="#334155" stroke-width="3" fill="none">
+<line x1="242" y1="155" x2="266" y2="155" marker-end="url(#flecha)"/>
+<line x1="482" y1="155" x2="506" y2="155" marker-end="url(#flecha)"/>
+<line x1="722" y1="155" x2="746" y2="155" marker-end="url(#flecha)"/>
+</g>
+<g font-size="18" fill="#0f172a" text-anchor="middle">
+<text x="135" y="112" font-weight="bold">1. Resultados</text>
+<text x="135" y="142" font-size="16">Opción X: 40 seguro</text>
+<text x="135" y="168" font-size="16">Opción Y: 100 con 0,5</text>
+<text x="135" y="194" font-size="16">y 0 con 0,5</text>
+<text x="375" y="112" font-weight="bold">2. Utilidad</text>
+<text x="375" y="142" font-size="16">u(x) = raíz de x</text>
+<text x="375" y="168" font-size="16">u(40) = 6,32</text>
+<text x="375" y="194" font-size="16">u(100) = 10, u(0) = 0</text>
+<text x="615" y="112" font-weight="bold">3. Promedio</text>
+<text x="615" y="142" font-size="16">EU(X) = 6,32</text>
+<text x="615" y="168" font-size="16">EU(Y) = 0,5 · 10</text>
+<text x="615" y="194" font-size="16">+ 0,5 · 0 = 5</text>
+<text x="860" y="112" font-weight="bold">4. Elección</text>
+<text x="860" y="142" font-size="16">6,32 mayor que 5</text>
+<text x="860" y="168" font-size="16">se prefiere X, aunque</text>
+<text x="860" y="194" font-size="16">el promedio de Y sea 50</text>
+</g>
+<rect x="30" y="270" width="940" height="250" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<g font-size="18" fill="#0f172a">
+<text x="60" y="308" font-weight="bold">Qué conviene recordar</text>
+<text x="60" y="344" font-size="16">La utilidad es una escala de preferencia de una persona, no una medida de dinero.</text>
+<text x="60" y="376" font-size="16">Cambiar u por 3u + 7 no altera la elección; cambiarla por una curva distinta, sí.</text>
+<text x="60" y="408" font-size="16">Con u lineal se recupera el valor esperado: X vale 40 e Y vale 50, y se elige Y.</text>
+<text x="60" y="440" font-size="16">La utilidad esperada resume una decisión repetible; no predice el resultado de una vez.</text>
+<text x="60" y="484" font-size="16" fill="#475569">Cifras ficticias. Ninguna regla de este diagrama sirve para anticipar un sorteo aleatorio.</text>
+</g>
+</svg>

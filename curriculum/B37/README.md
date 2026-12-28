@@ -3,9 +3,9 @@
 
 # 📘 Bloque 37 — Matemáticos de loterías
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 833 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 857 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-833-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-857-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -121,7 +121,7 @@ Fíjate en la estructura del mapa. Arriba hay tres raíces: contar, probar y sab
 <!-- clases:inicio -->
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
-| [B37-C01 — La Condamine](B37-C01.md) | 📝 ficha (por desarrollar) | B14, B16, B36 |
+| [B37-C01 — La Condamine](B37-C01.md) | ✅ desarrollada | B14, B16, B36 |
 | [B37-C02 — Voltaire](B37-C02.md) | 📝 ficha (por desarrollar) | B14, B16, B36 |
 | [B37-C03 — Mandel](B37-C03.md) | 📝 ficha (por desarrollar) | B14, B16, B36 |
 | [B37-C04 — Klincewicz](B37-C04.md) | 📝 ficha (por desarrollar) | B14, B16, B36 |
@@ -141,7 +141,7 @@ Fíjate en la estructura del mapa. Arriba hay tres raíces: contar, probar y sab
 | [B37-C18 — Mohan Srivastava y divulgación responsable](B37-C18.md) | 📝 ficha (por desarrollar) | B14, B16, B36 |
 | [B37-C19 — Texas 2023 y documentación oficial](B37-C19.md) | 📝 ficha (por desarrollar) | B14, B16, B36 |
 | [B37-C20 — Casos de grupos sin rentabilidad](B37-C20.md) | 📝 ficha (por desarrollar) | B14, B16, B36 |
-| [B37-C21 — Auditoría de cifras monetarias históricas](B37-C21.md) | 📝 ficha (por desarrollar) | B14, B16, B36 |
+| [B37-C21 — Auditoría de cifras monetarias históricas](B37-C21.md) | ✅ desarrollada | B14, B16, B36 |
 | [B37-C22 — Selección de ganadores y sesgo de supervivencia](B37-C22.md) | 📝 ficha (por desarrollar) | B14, B16, B36 |
 | [B37-C23 — Comparación de evidencia entre investigadores](B37-C23.md) | 📝 ficha (por desarrollar) | B14, B16, B36 |
 | [B37-C24 — Controles regulatorios posteriores](B37-C24.md) | 📝 ficha (por desarrollar) | B14, B16, B36 |

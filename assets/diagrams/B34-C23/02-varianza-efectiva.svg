@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>La dependencia cambia la varianza efectiva y con ella la ruina</title>
+<desc>Tres paneles. Con dependencia negativa (correlación -0,33) la varianza efectiva por paso es 0,495 y la ruina aproximada 0,1326. Sin dependencia es 0,99 y 0,3642. Con dependencia positiva (correlación 0,33) es 1,98 y 0,6035. La deriva es la misma en los tres.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Misma deriva, distinta dispersión</text>
+<rect x="30" y="70" width="300" height="400" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<rect x="350" y="70" width="300" height="400" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<rect x="670" y="70" width="300" height="400" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="180" y="105" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Alternancia</text>
+<text x="500" y="105" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Independencia</text>
+<text x="820" y="105" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Rachas</text>
+<text x="180" y="140" font-size="16" text-anchor="middle" fill="#0f172a">correlación −0,33</text>
+<text x="500" y="140" font-size="16" text-anchor="middle" fill="#0f172a">correlación 0</text>
+<text x="820" y="140" font-size="16" text-anchor="middle" fill="#0f172a">correlación +0,33</text>
+<text x="180" y="190" font-size="16" text-anchor="middle" fill="#0f172a">factor (1+ρ)/(1−ρ) = 0,5</text>
+<text x="500" y="190" font-size="16" text-anchor="middle" fill="#0f172a">factor (1+ρ)/(1−ρ) = 1</text>
+<text x="820" y="190" font-size="16" text-anchor="middle" fill="#0f172a">factor (1+ρ)/(1−ρ) = 2</text>
+<text x="180" y="240" font-size="16" text-anchor="middle" fill="#0f172a">varianza efectiva</text>
+<text x="500" y="240" font-size="16" text-anchor="middle" fill="#0f172a">varianza efectiva</text>
+<text x="820" y="240" font-size="16" text-anchor="middle" fill="#0f172a">varianza efectiva</text>
+<rect x="50" y="255" width="64" height="30" fill="#3b82f6" stroke="#334155"/>
+<text x="130" y="277" font-size="18" fill="#0f172a" font-weight="bold">0,495</text>
+<rect x="370" y="255" width="129" height="30" fill="#3b82f6" stroke="#334155"/>
+<text x="510" y="277" font-size="18" fill="#0f172a" font-weight="bold">0,99</text>
+<rect x="690" y="255" width="257" height="30" fill="#3b82f6" stroke="#334155"/>
+<text x="820" y="320" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">1,98</text>
+<text x="180" y="340" font-size="16" text-anchor="middle" fill="#0f172a">ruina aproximada</text>
+<text x="500" y="340" font-size="16" text-anchor="middle" fill="#0f172a">ruina aproximada</text>
+<text x="820" y="360" font-size="16" text-anchor="middle" fill="#0f172a">ruina aproximada</text>
+<text x="180" y="395" font-size="30" text-anchor="middle" fill="#166534" font-weight="bold">0,133</text>
+<text x="500" y="395" font-size="30" text-anchor="middle" fill="#92400e" font-weight="bold">0,364</text>
+<text x="820" y="415" font-size="30" text-anchor="middle" fill="#991b1b" font-weight="bold">0,604</text>
+<text x="500" y="510" font-size="16" text-anchor="middle" fill="#0f172a">Ruina ≈ exp(−2·μ·x0 / varianza efectiva), con μ = 0,1 y capital inicial x0 = 5.</text>
+<text x="500" y="537" font-size="16" text-anchor="middle" fill="#475569">Frecuencia de victorias 0,55 en los tres paneles; solo cambia cómo se agrupan los resultados.</text>
+</svg>
