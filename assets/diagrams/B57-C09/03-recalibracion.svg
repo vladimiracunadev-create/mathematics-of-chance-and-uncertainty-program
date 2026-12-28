@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Recalibración logística y su efecto fuera de muestra</title>
+<desc>A la izquierda, la curva de recalibración que convierte la probabilidad anunciada en una probabilidad corregida: con a = 0,016 y b = 0,602 el 0,07 pasa a 0,18 y el 0,92 a 0,82. A la derecha, la mejora en la mitad de prueba: ECE de 0,0772 a 0,0193, Brier de 0,2281 a 0,2222 y log-loss de 0,651 a 0,634.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Recalibrar: encoger los logits y medir en datos nuevos</text>
+<rect x="100" y="80" width="400" height="400" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="480" x2="500" y2="80" stroke="#64748b" stroke-width="3" stroke-dasharray="10 8"/>
+<polyline fill="none" stroke="#0369a1" stroke-width="4" points="128,410 160,375 200,342 240,315 300,278 360,242 400,215 440,183 468,154"/>
+<circle cx="128" cy="410" r="6" fill="#0369a1"/><circle cx="200" cy="342" r="6" fill="#0369a1"/><circle cx="300" cy="278" r="6" fill="#0369a1"/><circle cx="400" cy="215" r="6" fill="#0369a1"/><circle cx="468" cy="154" r="6" fill="#0369a1"/>
+<text x="100" y="508" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<text x="300" y="508" font-size="16" text-anchor="middle" fill="#0f172a">0,5</text>
+<text x="500" y="508" font-size="16" text-anchor="middle" fill="#0f172a">1</text>
+<text x="300" y="535" font-size="17" text-anchor="middle" fill="#0f172a">Probabilidad anunciada</text>
+<text x="40" y="280" font-size="17" text-anchor="middle" fill="#0f172a" transform="rotate(-90 40 280)">Probabilidad corregida</text>
+<text x="150" y="445" font-size="15" fill="#0369a1" font-weight="bold">0,07 → 0,18</text>
+<text x="340" y="150" font-size="15" fill="#0369a1" font-weight="bold">0,92 → 0,82</text>
+<text x="560" y="105" font-size="18" fill="#0f172a" font-weight="bold">Mitad de prueba (2000 partidos)</text>
+<text x="560" y="150" font-size="16" fill="#0f172a">ECE (10 cubos)</text>
+<rect x="560" y="160" width="193" height="26" fill="#ef4444"/>
+<text x="765" y="180" font-size="15" fill="#0f172a">0,0772 antes</text>
+<rect x="560" y="194" width="48" height="26" fill="#22c55e"/>
+<text x="620" y="214" font-size="15" fill="#0f172a">0,0193 después</text>
+<text x="560" y="270" font-size="16" fill="#0f172a">Brier</text>
+<text x="560" y="300" font-size="15" fill="#0f172a">0,2281 antes → 0,2222 después</text>
+<text x="560" y="350" font-size="16" fill="#0f172a">Log-loss</text>
+<text x="560" y="380" font-size="15" fill="#0f172a">0,6510 antes → 0,6342 después</text>
+<text x="560" y="440" font-size="16" fill="#334155">Los parámetros se ajustaron solo en</text>
+<text x="560" y="463" font-size="16" fill="#334155">la primera mitad de los partidos.</text>
+<text x="560" y="486" font-size="16" fill="#334155">La mejora se mide en la segunda.</text>
+</svg>

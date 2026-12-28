@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Ciclo de actualización de un rating con ventaja local</title>
+<desc>Cuatro cajas en fila: ratings previos y ventaja local, probabilidad esperada, resultado observado y actualización de los ratings y de la ventaja. Una flecha de retorno lleva las cifras nuevas al partido siguiente. Debajo, un ejemplo numérico con ratings 1520 y 1480, ventaja 60 y victoria local.</desc>
+<defs><marker id="f" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un partido: predecir, observar, corregir</text>
+<rect x="30" y="90" width="210" height="130" rx="10" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="135" y="125" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">1. Antes</text>
+<text x="135" y="153" font-size="16" text-anchor="middle" fill="#0f172a">rating local</text>
+<text x="135" y="176" font-size="16" text-anchor="middle" fill="#0f172a">rating visitante</text>
+<text x="135" y="199" font-size="16" text-anchor="middle" fill="#0f172a">ventaja local H</text>
+<rect x="280" y="90" width="210" height="130" rx="10" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="385" y="125" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">2. Pronóstico</text>
+<text x="385" y="153" font-size="16" text-anchor="middle" fill="#0f172a">diferencia + H</text>
+<text x="385" y="176" font-size="16" text-anchor="middle" fill="#0f172a">curva logística</text>
+<text x="385" y="199" font-size="16" text-anchor="middle" fill="#0f172a">probabilidad E</text>
+<rect x="530" y="90" width="210" height="130" rx="10" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="635" y="125" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">3. Resultado</text>
+<text x="635" y="153" font-size="16" text-anchor="middle" fill="#0f172a">S = 1 si gana</text>
+<text x="635" y="176" font-size="16" text-anchor="middle" fill="#0f172a">el local, S = 0</text>
+<text x="635" y="199" font-size="16" text-anchor="middle" fill="#0f172a">si no</text>
+<rect x="780" y="90" width="195" height="130" rx="10" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="877" y="125" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">4. Corrección</text>
+<text x="877" y="153" font-size="16" text-anchor="middle" fill="#0f172a">error = S - E</text>
+<text x="877" y="176" font-size="16" text-anchor="middle" fill="#0f172a">ratings: paso K</text>
+<text x="877" y="199" font-size="16" text-anchor="middle" fill="#0f172a">H: paso k_h</text>
+<line x1="240" y1="155" x2="278" y2="155" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<line x1="490" y1="155" x2="528" y2="155" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<line x1="740" y1="155" x2="778" y2="155" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<path d="M877,220 L877,262 L135,262 L135,222" fill="none" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<text x="506" y="288" font-size="16" text-anchor="middle" fill="#475569">las cifras nuevas son el punto de partida del partido siguiente</text>
+<rect x="60" y="320" width="880" height="200" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="352" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Ejemplo con K = 20 y H = 60</text>
+<text x="90" y="388" font-size="16" fill="#0f172a">Local 1520, visitante 1480: diferencia efectiva 1520 - 1480 + 60 = 100 puntos.</text>
+<text x="90" y="418" font-size="16" fill="#0f172a">Probabilidad de victoria local: E = 0,6401 (el 64 % de las veces, si el modelo acierta).</text>
+<text x="90" y="448" font-size="16" fill="#0f172a">Si gana el local: error = 0,3599; el local sube 7,2 puntos y el visitante baja 7,2.</text>
+<text x="90" y="478" font-size="16" fill="#0f172a">Si no gana: error = -0,6401; el local baja 12,8 puntos y el visitante sube 12,8.</text>
+<text x="90" y="507" font-size="16" fill="#475569">La corrección es mayor cuanto más sorprendente fue el resultado.</text>
+</svg>

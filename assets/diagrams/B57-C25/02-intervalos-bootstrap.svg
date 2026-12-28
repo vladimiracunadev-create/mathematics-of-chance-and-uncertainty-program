@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Intervalos bootstrap de la diferencia de Brier entre el modelo y dos baselines</title>
+<desc>Gráfico de intervalos horizontales con la diferencia de Brier del modelo menos el baseline, para el baseline histórico global y el histórico por equipo. Ambos intervalos del noventa y cinco por ciento contienen el cero, que está marcado con una línea vertical.</desc>
+<rect width="1000" height="560" fill="#fbf8f1"/>
+<text x="500" y="36" font-size="22" font-weight="bold" text-anchor="middle" fill="#2a2a2a">La ventaja del modelo cabe dentro del ruido</text>
+<line x1="200" y1="400" x2="900" y2="400" stroke="#444" stroke-width="2"/>
+<line x1="667" y1="110" x2="667" y2="400" stroke="#d8693b" stroke-width="3"/>
+<text x="667" y="100" font-size="15" text-anchor="middle" fill="#d8693b">0 = sin diferencia</text>
+<text x="200" y="428" font-size="15" text-anchor="middle" fill="#444">-0,02</text>
+<text x="433" y="428" font-size="15" text-anchor="middle" fill="#444">-0,01</text>
+<text x="667" y="428" font-size="15" text-anchor="middle" fill="#444">0</text>
+<text x="900" y="428" font-size="15" text-anchor="middle" fill="#444">0,01</text>
+<text x="40" y="226" font-size="16" fill="#222">Frente al</text>
+<text x="40" y="248" font-size="16" fill="#222">histórico global</text>
+<line x1="278" y1="240" x2="732" y2="240" stroke="#3b7dd8" stroke-width="5"/>
+<line x1="278" y1="226" x2="278" y2="254" stroke="#3b7dd8" stroke-width="3"/>
+<line x1="732" y1="226" x2="732" y2="254" stroke="#3b7dd8" stroke-width="3"/>
+<circle cx="514" cy="240" r="9" fill="#3b7dd8"/>
+<text x="514" y="212" font-size="15" text-anchor="middle" fill="#222">-0,0065</text>
+<text x="278" y="278" font-size="14" text-anchor="middle" fill="#555">-0,0166</text>
+<text x="732" y="278" font-size="14" text-anchor="middle" fill="#555">0,0028</text>
+<text x="40" y="336" font-size="16" fill="#222">Frente al</text>
+<text x="40" y="358" font-size="16" fill="#222">histórico por equipo</text>
+<line x1="492" y1="350" x2="734" y2="350" stroke="#6a9a3c" stroke-width="5"/>
+<line x1="492" y1="336" x2="492" y2="364" stroke="#6a9a3c" stroke-width="3"/>
+<line x1="734" y1="336" x2="734" y2="364" stroke="#6a9a3c" stroke-width="3"/>
+<circle cx="608" cy="350" r="9" fill="#6a9a3c"/>
+<text x="608" y="322" font-size="15" text-anchor="middle" fill="#222">-0,0025</text>
+<text x="450" y="378" font-size="14" text-anchor="middle" fill="#555">-0,0075</text>
+<text x="760" y="378" font-size="14" text-anchor="middle" fill="#555">0,0029</text>
+<text x="40" y="472" font-size="15" fill="#333">Diferencia negativa significa que el modelo tiene menos error que el baseline.</text>
+<text x="40" y="500" font-size="15" fill="#333">Intervalo del 95 % por bootstrap pareado de 1.000 remuestras de los 1.520 partidos.</text>
+</svg>

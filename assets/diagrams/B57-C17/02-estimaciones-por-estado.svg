@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Efecto del marcador sobre la tasa de goles: valor verdadero y dos estimaciones</title>
+<desc>Barras agrupadas para cinco estados del marcador. Para cada estado hay tres barras: el factor verdadero de la simulación, la estimación ingenua que compara goles por minuto, y la estimación que usa la tasa previa del equipo como referencia. Los valores son, de pierde por dos o más a gana por dos o más: verdadero 1,25, 1,15, 1,00, 0,85 y 0,75; ingenuo 1,25, 1,13, 1,00, 0,88 y 0,85; con tasa previa 1,35, 1,17, 1,00, 0,82 y 0,73.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Comparar con la tasa previa corrige parte del sesgo</text>
+<rect x="90" y="75" width="860" height="395" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<line x1="90" y1="250" x2="950" y2="250" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="84" y="255" font-size="14" text-anchor="end" fill="#475569">1,0</text>
+<rect x="130" y="200" width="36" height="250" fill="#16a34a" stroke="#334155" stroke-width="1.5"/>
+<text x="148" y="194" font-size="14" text-anchor="middle" fill="#0f172a">1,25</text>
+<rect x="170" y="200" width="36" height="250" fill="#f59e0b" stroke="#334155" stroke-width="1.5"/>
+<text x="188" y="194" font-size="14" text-anchor="middle" fill="#0f172a">1,25</text>
+<rect x="210" y="180" width="36" height="270" fill="#1f6feb" stroke="#334155" stroke-width="1.5"/>
+<text x="228" y="174" font-size="14" text-anchor="middle" fill="#0f172a">1,35</text>
+<text x="188" y="500" font-size="16" text-anchor="middle" fill="#0f172a">Pierde ≥ 2</text>
+<rect x="285" y="220" width="36" height="230" fill="#16a34a" stroke="#334155" stroke-width="1.5"/>
+<text x="303" y="214" font-size="14" text-anchor="middle" fill="#0f172a">1,15</text>
+<rect x="325" y="224" width="36" height="226" fill="#f59e0b" stroke="#334155" stroke-width="1.5"/>
+<text x="343" y="218" font-size="14" text-anchor="middle" fill="#0f172a">1,13</text>
+<rect x="365" y="216" width="36" height="234" fill="#1f6feb" stroke="#334155" stroke-width="1.5"/>
+<text x="383" y="210" font-size="14" text-anchor="middle" fill="#0f172a">1,17</text>
+<text x="343" y="500" font-size="16" text-anchor="middle" fill="#0f172a">Pierde 1</text>
+<rect x="440" y="250" width="36" height="200" fill="#16a34a" stroke="#334155" stroke-width="1.5"/>
+<text x="458" y="244" font-size="14" text-anchor="middle" fill="#0f172a">1,00</text>
+<rect x="480" y="250" width="36" height="200" fill="#f59e0b" stroke="#334155" stroke-width="1.5"/>
+<text x="498" y="244" font-size="14" text-anchor="middle" fill="#0f172a">1,00</text>
+<rect x="520" y="250" width="36" height="200" fill="#1f6feb" stroke="#334155" stroke-width="1.5"/>
+<text x="538" y="244" font-size="14" text-anchor="middle" fill="#0f172a">1,00</text>
+<text x="498" y="500" font-size="16" text-anchor="middle" fill="#0f172a">Empate</text>
+<rect x="595" y="280" width="36" height="170" fill="#16a34a" stroke="#334155" stroke-width="1.5"/>
+<text x="613" y="274" font-size="14" text-anchor="middle" fill="#0f172a">0,85</text>
+<rect x="635" y="274" width="36" height="176" fill="#f59e0b" stroke="#334155" stroke-width="1.5"/>
+<text x="653" y="268" font-size="14" text-anchor="middle" fill="#0f172a">0,88</text>
+<rect x="675" y="286" width="36" height="164" fill="#1f6feb" stroke="#334155" stroke-width="1.5"/>
+<text x="693" y="280" font-size="14" text-anchor="middle" fill="#0f172a">0,82</text>
+<text x="653" y="500" font-size="16" text-anchor="middle" fill="#0f172a">Gana 1</text>
+<rect x="750" y="300" width="36" height="150" fill="#16a34a" stroke="#334155" stroke-width="1.5"/>
+<text x="768" y="294" font-size="14" text-anchor="middle" fill="#0f172a">0,75</text>
+<rect x="790" y="280" width="36" height="170" fill="#f59e0b" stroke="#334155" stroke-width="1.5"/>
+<text x="808" y="274" font-size="14" text-anchor="middle" fill="#0f172a">0,85</text>
+<rect x="830" y="304" width="36" height="146" fill="#1f6feb" stroke="#334155" stroke-width="1.5"/>
+<text x="848" y="298" font-size="14" text-anchor="middle" fill="#0f172a">0,73</text>
+<text x="808" y="500" font-size="16" text-anchor="middle" fill="#0f172a">Gana ≥ 2</text>
+<rect x="170" y="510" width="24" height="20" fill="#16a34a" stroke="#334155"/>
+<text x="202" y="527" font-size="16" fill="#0f172a">verdadero</text>
+<rect x="340" y="510" width="24" height="20" fill="#f59e0b" stroke="#334155"/>
+<text x="372" y="527" font-size="16" fill="#0f172a">ingenuo (goles por minuto)</text>
+<rect x="640" y="510" width="24" height="20" fill="#1f6feb" stroke="#334155"/>
+<text x="672" y="527" font-size="16" fill="#0f172a">con tasa previa del equipo</text>
+</svg>

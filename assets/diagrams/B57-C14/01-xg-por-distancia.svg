@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Probabilidad de gol de un tiro según distancia y ángulo</title>
+<desc>Tres curvas decrecientes con la probabilidad de gol estimada para tiros de 6 a 30 metros, con ángulos de 0,2, 0,5 y 0,8 radianes. Con 6 metros las probabilidades son 0,211, 0,291 y 0,386; con 30 metros, 0,012, 0,019 y 0,029.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">El xG de un tiro depende de dónde se dispara</text>
+<rect x="110" y="110" width="420" height="360" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<line x1="110" y1="390" x2="530" y2="390" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="110" y1="310" x2="530" y2="310" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="110" y1="230" x2="530" y2="230" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="110" y1="150" x2="530" y2="150" stroke="#e2e8f0" stroke-width="1"/>
+<polyline fill="none" stroke="#c2410c" stroke-width="4" points="110,161 215,289 320,374 425,422 530,447"/>
+<polyline fill="none" stroke="#7c3aed" stroke-width="4" points="110,237 215,342 320,404 425,438 530,455"/>
+<polyline fill="none" stroke="#0369a1" stroke-width="4" points="110,301 215,381 320,426 425,449 530,460"/>
+<g fill="#c2410c"><circle cx="110" cy="161" r="6"/><circle cx="215" cy="289" r="6"/><circle cx="320" cy="374" r="6"/><circle cx="425" cy="422" r="6"/><circle cx="530" cy="447" r="6"/></g>
+<g fill="#7c3aed"><circle cx="110" cy="237" r="6"/><circle cx="215" cy="342" r="6"/><circle cx="320" cy="404" r="6"/><circle cx="425" cy="438" r="6"/><circle cx="530" cy="455" r="6"/></g>
+<g fill="#0369a1"><circle cx="110" cy="301" r="6"/><circle cx="215" cy="381" r="6"/><circle cx="320" cy="426" r="6"/><circle cx="425" cy="449" r="6"/><circle cx="530" cy="460" r="6"/></g>
+<g font-size="16" text-anchor="end" fill="#0f172a"><text x="100" y="476">0</text><text x="100" y="396">0,1</text><text x="100" y="316">0,2</text><text x="100" y="236">0,3</text><text x="100" y="156">0,4</text></g>
+<g font-size="16" text-anchor="middle" fill="#0f172a"><text x="110" y="498">6</text><text x="215" y="498">12</text><text x="320" y="498">18</text><text x="425" y="498">24</text><text x="530" y="498">30</text></g>
+<text x="320" y="530" font-size="17" text-anchor="middle" fill="#0f172a">Distancia a la portería (m)</text>
+<text x="40" y="290" font-size="17" text-anchor="middle" fill="#0f172a" transform="rotate(-90 40 290)">Probabilidad de gol (xG)</text>
+<text x="580" y="150" font-size="18" fill="#0f172a" font-weight="bold">Modelo estimado con 4000 tiros</text>
+<text x="580" y="185" font-size="16" fill="#c2410c" font-weight="bold">Ángulo 0,8 rad: 0,386 a 6 m</text>
+<text x="580" y="210" font-size="16" fill="#7c3aed" font-weight="bold">Ángulo 0,5 rad: 0,291 a 6 m</text>
+<text x="580" y="235" font-size="16" fill="#0369a1" font-weight="bold">Ángulo 0,2 rad: 0,211 a 6 m</text>
+<text x="580" y="285" font-size="16" fill="#0f172a">A 30 m el xG es de 0,012 a 0,029:</text>
+<text x="580" y="308" font-size="16" fill="#0f172a">casi ningún tiro lejano entra.</text>
+<text x="580" y="353" font-size="16" fill="#334155">Coeficientes estimados:</text>
+<text x="580" y="376" font-size="16" fill="#334155">constante −0,841, distancia −0,127,</text>
+<text x="580" y="399" font-size="16" fill="#334155">ángulo 1,424 (verdad: −0,9; −0,12; 1,5).</text>
+<text x="580" y="444" font-size="15" fill="#334155">Datos sintéticos: no representan</text>
+<text x="580" y="465" font-size="15" fill="#334155">ninguna liga ni jugador reales.</text>
+</svg>

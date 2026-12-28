@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Origen móvil frente a validación aleatoria</title>
+<desc>Esquema de una línea de tiempo con tres orígenes de predicción: en cada uno el modelo se entrena solo con el pasado y se prueba en un bloque posterior. Debajo, una validación aleatoria en la que los bloques de prueba quedan mezclados con bloques de entrenamiento situados en el futuro.</desc>
+<rect width="1000" height="560" fill="#fbf8f1"/>
+<text x="500" y="36" font-size="22" font-weight="bold" text-anchor="middle" fill="#2a2a2a">El origen móvil mira solo atrás; la aleatoria mira también adelante</text>
+<text x="40" y="92" font-size="16" font-weight="bold" fill="#333">Origen móvil (esquema)</text>
+<text x="40" y="136" font-size="15" fill="#222">Origen 1</text>
+<rect x="140" y="116" width="340" height="28" fill="#9a9a9a"/>
+<rect x="480" y="116" width="34" height="28" fill="#d8693b"/>
+<text x="140" y="164" font-size="14" fill="#555">entrenamiento: todo el pasado</text>
+<text x="40" y="216" font-size="15" fill="#222">Origen 2</text>
+<rect x="140" y="196" width="476" height="28" fill="#9a9a9a"/>
+<rect x="616" y="196" width="34" height="28" fill="#d8693b"/>
+<text x="140" y="244" font-size="14" fill="#555">el origen avanza y el entrenamiento crece</text>
+<text x="40" y="296" font-size="15" fill="#222">Origen 3</text>
+<rect x="140" y="276" width="612" height="28" fill="#9a9a9a"/>
+<rect x="752" y="276" width="34" height="28" fill="#d8693b"/>
+<text x="140" y="324" font-size="14" fill="#555">nunca se entrena con datos posteriores al bloque de prueba</text>
+<text x="40" y="378" font-size="16" font-weight="bold" fill="#333">Validación aleatoria (esquema)</text>
+<text x="40" y="420" font-size="15" fill="#222">Bloques</text>
+<rect x="140" y="400" width="68" height="28" fill="#9a9a9a"/>
+<rect x="208" y="400" width="68" height="28" fill="#d8693b"/>
+<rect x="276" y="400" width="68" height="28" fill="#9a9a9a"/>
+<rect x="344" y="400" width="68" height="28" fill="#9a9a9a"/>
+<rect x="412" y="400" width="68" height="28" fill="#d8693b"/>
+<rect x="480" y="400" width="68" height="28" fill="#d8693b"/>
+<rect x="548" y="400" width="68" height="28" fill="#9a9a9a"/>
+<rect x="616" y="400" width="68" height="28" fill="#9a9a9a"/>
+<rect x="684" y="400" width="68" height="28" fill="#d8693b"/>
+<rect x="752" y="400" width="68" height="28" fill="#9a9a9a"/>
+<rect x="820" y="400" width="68" height="28" fill="#d8693b"/>
+<rect x="888" y="400" width="68" height="28" fill="#9a9a9a"/>
+<text x="140" y="448" font-size="14" fill="#555">el modelo ve partidos de después del bloque que debe pronosticar</text>
+<rect x="140" y="488" width="22" height="16" fill="#9a9a9a"/>
+<text x="170" y="501" font-size="15" fill="#222">entrenamiento</text>
+<rect x="330" y="488" width="22" height="16" fill="#d8693b"/>
+<text x="360" y="501" font-size="15" fill="#222">prueba</text>
+<text x="500" y="501" font-size="15" fill="#222">El eje horizontal es el tiempo, de izquierda a derecha.</text>
+</svg>

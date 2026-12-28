@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Construcción de la Poisson bivariante con una componente común</title>
+<desc>Tres cajas de variables de Poisson independientes: Y1 con media 1,4, Z con media 0,2 e Y2 con media 0,9. Flechas llevan Y1 y Z a los goles locales X, y Z e Y2 a los goles visitantes Y. Z es la parte compartida y produce una covarianza de 0,2 y una correlación de 0,15.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Dos marcadores que comparten una pieza</text>
+<rect x="60" y="100" width="240" height="90" rx="10" fill="#bae6fd" stroke="#0369a1" stroke-width="2"/>
+<text x="180" y="138" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Parte propia del local</text>
+<text x="180" y="168" font-size="17" text-anchor="middle" fill="#0f172a">Y1 ~ Poisson(1,4)</text>
+<rect x="380" y="100" width="240" height="90" rx="10" fill="#fed7aa" stroke="#c2410c" stroke-width="2"/>
+<text x="500" y="138" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Parte compartida</text>
+<text x="500" y="168" font-size="17" text-anchor="middle" fill="#0f172a">Z ~ Poisson(0,2)</text>
+<rect x="700" y="100" width="240" height="90" rx="10" fill="#bae6fd" stroke="#0369a1" stroke-width="2"/>
+<text x="820" y="138" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Parte propia del visitante</text>
+<text x="820" y="168" font-size="17" text-anchor="middle" fill="#0f172a">Y2 ~ Poisson(0,9)</text>
+<line x1="180" y1="190" x2="240" y2="300" stroke="#334155" stroke-width="3"/>
+<line x1="500" y1="190" x2="300" y2="300" stroke="#334155" stroke-width="3"/>
+<line x1="500" y1="190" x2="700" y2="300" stroke="#334155" stroke-width="3"/>
+<line x1="820" y1="190" x2="760" y2="300" stroke="#334155" stroke-width="3"/>
+<rect x="110" y="300" width="260" height="90" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="240" y="338" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Goles del local</text>
+<text x="240" y="368" font-size="17" text-anchor="middle" fill="#0f172a">X = Y1 + Z, media 1,6</text>
+<rect x="630" y="300" width="260" height="90" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="760" y="338" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Goles del visitante</text>
+<text x="760" y="368" font-size="17" text-anchor="middle" fill="#0f172a">Y = Y2 + Z, media 1,1</text>
+<text x="500" y="440" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Covarianza entre X e Y = media de Z = 0,2</text>
+<text x="500" y="472" font-size="17" text-anchor="middle" fill="#0f172a">Correlación = 0,2 / raíz(1,6 · 1,1) = 0,151</text>
+<text x="500" y="512" font-size="16" text-anchor="middle" fill="#334155">Cada marcador sigue siendo Poisson por separado; solo cambia la relación entre ambos</text>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Mejora fuera de muestra respecto del modelo constante</title>
+<desc>A la izquierda, mejora de log-verosimilitud por fila de prueba: 0 para el modelo constante, 0,0525 sin localía y 0,0538 con el modelo completo. A la derecha, reducción del error cuadrático medio: 0 para la constante, 0,1321 con mínimos cuadrados y 0,1335 con Poisson.</desc>
+<rect width="1000" height="560" fill="#f7f9fc"/>
+<text x="500" y="36" font-size="22" font-weight="bold" text-anchor="middle" fill="#1f2a44">Lo que ganan los modelos en 400 filas de prueba</text>
+<text x="270" y="86" font-size="17" font-weight="bold" text-anchor="middle" fill="#333">Log-verosimilitud ganada por fila</text>
+<line x1="60" y1="440" x2="480" y2="440" stroke="#333" stroke-width="2"/>
+<rect x="90" y="437" width="90" height="3" fill="#8fb4de"/>
+<text x="135" y="427" font-size="16" font-weight="bold" text-anchor="middle" fill="#1f2a44">0</text>
+<text x="135" y="468" font-size="15" text-anchor="middle" fill="#222">Constante</text>
+<rect x="210" y="167" width="90" height="273" fill="#1a5fa8"/>
+<text x="255" y="157" font-size="16" font-weight="bold" text-anchor="middle" fill="#1f2a44">0,0525</text>
+<text x="255" y="468" font-size="15" text-anchor="middle" fill="#222">Sin localía</text>
+<rect x="330" y="160" width="90" height="280" fill="#2e8b57"/>
+<text x="375" y="150" font-size="16" font-weight="bold" text-anchor="middle" fill="#1f2a44">0,0538</text>
+<text x="375" y="468" font-size="15" text-anchor="middle" fill="#222">Completo</text>
+<text x="750" y="86" font-size="17" font-weight="bold" text-anchor="middle" fill="#333">Error cuadrático medio reducido</text>
+<line x1="540" y1="440" x2="960" y2="440" stroke="#333" stroke-width="2"/>
+<rect x="570" y="437" width="90" height="3" fill="#8fb4de"/>
+<text x="615" y="427" font-size="16" font-weight="bold" text-anchor="middle" fill="#1f2a44">0</text>
+<text x="615" y="468" font-size="15" text-anchor="middle" fill="#222">Constante</text>
+<rect x="690" y="125" width="90" height="315" fill="#b45f06"/>
+<text x="735" y="115" font-size="16" font-weight="bold" text-anchor="middle" fill="#1f2a44">0,1321</text>
+<text x="735" y="468" font-size="15" text-anchor="middle" fill="#222">Mínimos cuadrados</text>
+<rect x="810" y="121" width="90" height="319" fill="#2e8b57"/>
+<text x="855" y="111" font-size="16" font-weight="bold" text-anchor="middle" fill="#1f2a44">0,1335</text>
+<text x="855" y="468" font-size="15" text-anchor="middle" fill="#222">Poisson</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#444">Datos sintéticos. Entre los dos últimos modelos de cada panel la diferencia es mínima.</text>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Diagrama de fiabilidad de un modelo sobreconfiado</title>
+<desc>Gráfico de dispersión con la probabilidad pronosticada en el eje horizontal y la frecuencia observada en el vertical, para diez cubos de 4000 partidos sintéticos. Los puntos forman una curva más plana que la diagonal: los pronósticos bajos se quedan cortos y los altos se pasan.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Diagrama de fiabilidad: lo anunciado frente a lo observado</text>
+<rect x="120" y="80" width="500" height="400" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<line x1="120" y1="380" x2="620" y2="380" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="120" y1="280" x2="620" y2="280" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="120" y1="180" x2="620" y2="180" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="245" y1="80" x2="245" y2="480" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="370" y1="80" x2="370" y2="480" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="495" y1="80" x2="495" y2="480" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="120" y1="480" x2="620" y2="80" stroke="#64748b" stroke-width="3" stroke-dasharray="10 8"/>
+<polyline fill="none" stroke="#c2410c" stroke-width="4" points="155,411 197,384 245,339 294,318 345,286 394,267 444,236 496,221 544,178 582,161"/>
+<circle cx="155" cy="411" r="7" fill="#c2410c"/><circle cx="197" cy="384" r="7" fill="#c2410c"/><circle cx="245" cy="339" r="7" fill="#c2410c"/><circle cx="294" cy="318" r="7" fill="#c2410c"/><circle cx="345" cy="286" r="7" fill="#c2410c"/><circle cx="394" cy="267" r="7" fill="#c2410c"/><circle cx="444" cy="236" r="7" fill="#c2410c"/><circle cx="496" cy="221" r="7" fill="#c2410c"/><circle cx="544" cy="178" r="7" fill="#c2410c"/><circle cx="582" cy="161" r="7" fill="#c2410c"/>
+<text x="120" y="508" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<text x="370" y="508" font-size="16" text-anchor="middle" fill="#0f172a">0,5</text>
+<text x="620" y="508" font-size="16" text-anchor="middle" fill="#0f172a">1</text>
+<text x="105" y="486" font-size="16" text-anchor="end" fill="#0f172a">0</text>
+<text x="105" y="286" font-size="16" text-anchor="end" fill="#0f172a">0,5</text>
+<text x="105" y="86" font-size="16" text-anchor="end" fill="#0f172a">1</text>
+<text x="370" y="535" font-size="17" text-anchor="middle" fill="#0f172a">Probabilidad pronosticada (media del cubo)</text>
+<text x="40" y="280" font-size="17" text-anchor="middle" fill="#0f172a" transform="rotate(-90 40 280)">Frecuencia observada</text>
+<text x="660" y="130" font-size="18" fill="#0f172a" font-weight="bold">Cómo leerlo</text>
+<text x="660" y="165" font-size="16" fill="#334155">Línea gris discontinua: calibración</text>
+<text x="660" y="188" font-size="16" fill="#334155">perfecta (lo anunciado = lo ocurrido).</text>
+<text x="660" y="228" font-size="16" fill="#334155">Puntos naranjas: el modelo.</text>
+<text x="660" y="268" font-size="16" fill="#0f172a">Cubo de 0,07: ocurre 17,2 %.</text>
+<text x="660" y="296" font-size="16" fill="#0f172a">Cubo de 0,92: ocurre 79,7 %.</text>
+<text x="660" y="336" font-size="16" fill="#334155">La curva es más plana que la</text>
+<text x="660" y="359" font-size="16" fill="#334155">diagonal: el modelo está</text>
+<text x="660" y="382" font-size="16" fill="#334155">sobreconfiado en ambos extremos.</text>
+<text x="660" y="430" font-size="16" fill="#0f172a">ECE con 10 cubos: 0,068</text>
+<text x="660" y="455" font-size="16" fill="#0f172a">Brier: 0,2289 · log-loss: 0,654</text>
+</svg>

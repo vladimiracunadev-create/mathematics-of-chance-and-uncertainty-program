@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Escalera de referencias: cuánta mejora ya consigue un baseline histórico</title>
+<desc>Barras horizontales con la puntuación de habilidad de Brier frente al pronóstico uniforme de un tercio para tres pronosticadores: el histórico global, el histórico por equipo y el modelo. La mayor parte de la mejora del modelo ya la logra el baseline global.</desc>
+<rect width="1000" height="560" fill="#fbf8f1"/>
+<text x="500" y="36" font-size="22" font-weight="bold" text-anchor="middle" fill="#2a2a2a">Casi toda la mejora sobre «un tercio cada uno» es historia</text>
+<text x="40" y="84" font-size="16" fill="#333">Habilidad de Brier frente al pronóstico uniforme (1.520 partidos de prueba)</text>
+<line x1="300" y1="110" x2="300" y2="420" stroke="#444" stroke-width="2"/>
+<text x="40" y="176" font-size="16" fill="#222">Uniforme</text>
+<rect x="300" y="154" width="2" height="34" fill="#9a9a9a"/>
+<text x="312" y="178" font-size="16" fill="#222">0 (referencia)</text>
+<text x="40" y="246" font-size="16" fill="#222">Histórico global</text>
+<rect x="300" y="224" width="325" height="34" fill="#6a9a3c"/>
+<text x="635" y="248" font-size="16" fill="#222">0,0406</text>
+<text x="40" y="316" font-size="16" fill="#222">Histórico por equipo</text>
+<rect x="300" y="294" width="373" height="34" fill="#d8693b"/>
+<text x="683" y="318" font-size="16" fill="#222">0,0466</text>
+<text x="40" y="386" font-size="16" fill="#222">Modelo</text>
+<rect x="300" y="364" width="403" height="34" fill="#3b7dd8"/>
+<text x="713" y="388" font-size="16" fill="#222">0,0504</text>
+<text x="40" y="460" font-size="15" fill="#333">El histórico global ya consigue el 81 % de la mejora total del modelo.</text>
+<text x="40" y="488" font-size="15" fill="#333">El tramo que añade el modelo sobre el histórico por equipo es solo 0,0038.</text>
+<text x="40" y="516" font-size="15" fill="#333">Datos sintéticos: 20 equipos, cuatro temporadas de prueba, semilla fija.</text>
+</svg>

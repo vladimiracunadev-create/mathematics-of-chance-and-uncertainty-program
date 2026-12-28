@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Canalización reproducible con semilla y huella</title>
+<desc>Diagrama de cinco etapas encadenadas: fijar la semilla, generar los datos, ajustar y evaluar, redondear y guardar la salida y calcular una huella; debajo, el resultado de repetir con la misma semilla, que da la misma huella, y con veinte semillas distintas, que da una distribución.</desc>
+<rect width="1000" height="560" fill="#fbf8f1"/>
+<text x="500" y="36" font-size="22" font-weight="bold" text-anchor="middle" fill="#2a2a2a">Reproducir es poder repetir la misma cuenta y obtener la misma cifra</text>
+<rect x="30" y="90" width="170" height="130" rx="10" fill="#efe6d2" stroke="#999" stroke-width="1"/>
+<text x="115" y="120" font-size="16" font-weight="bold" text-anchor="middle" fill="#222">1. Semilla</text>
+<text x="115" y="150" font-size="15" text-anchor="middle" fill="#222">se fija y se</text>
+<text x="115" y="172" font-size="15" text-anchor="middle" fill="#222">escribe en el</text>
+<text x="115" y="194" font-size="15" text-anchor="middle" fill="#222">informe</text>
+<rect x="220" y="90" width="170" height="130" rx="10" fill="#efe6d2" stroke="#999" stroke-width="1"/>
+<text x="305" y="120" font-size="16" font-weight="bold" text-anchor="middle" fill="#222">2. Datos</text>
+<text x="305" y="150" font-size="15" text-anchor="middle" fill="#222">se generan o se</text>
+<text x="305" y="172" font-size="15" text-anchor="middle" fill="#222">leen siempre</text>
+<text x="305" y="194" font-size="15" text-anchor="middle" fill="#222">igual</text>
+<rect x="410" y="90" width="170" height="130" rx="10" fill="#efe6d2" stroke="#999" stroke-width="1"/>
+<text x="495" y="120" font-size="16" font-weight="bold" text-anchor="middle" fill="#222">3. Modelo</text>
+<text x="495" y="150" font-size="15" text-anchor="middle" fill="#222">ajuste y</text>
+<text x="495" y="172" font-size="15" text-anchor="middle" fill="#222">evaluación sin</text>
+<text x="495" y="194" font-size="15" text-anchor="middle" fill="#222">pasos manuales</text>
+<rect x="600" y="90" width="170" height="130" rx="10" fill="#efe6d2" stroke="#999" stroke-width="1"/>
+<text x="685" y="120" font-size="16" font-weight="bold" text-anchor="middle" fill="#222">4. Salida</text>
+<text x="685" y="150" font-size="15" text-anchor="middle" fill="#222">cifras con</text>
+<text x="685" y="172" font-size="15" text-anchor="middle" fill="#222">redondeo fijo,</text>
+<text x="685" y="194" font-size="15" text-anchor="middle" fill="#222">guardadas</text>
+<rect x="790" y="90" width="180" height="130" rx="10" fill="#efe6d2" stroke="#999" stroke-width="1"/>
+<text x="880" y="120" font-size="16" font-weight="bold" text-anchor="middle" fill="#222">5. Huella</text>
+<text x="880" y="150" font-size="15" text-anchor="middle" fill="#222">resumen sha256</text>
+<text x="880" y="172" font-size="15" text-anchor="middle" fill="#222">de la salida para</text>
+<text x="880" y="194" font-size="15" text-anchor="middle" fill="#222">comparar corridas</text>
+<line x1="200" y1="155" x2="220" y2="155" stroke="#444" stroke-width="3"/>
+<line x1="390" y1="155" x2="410" y2="155" stroke="#444" stroke-width="3"/>
+<line x1="580" y1="155" x2="600" y2="155" stroke="#444" stroke-width="3"/>
+<line x1="770" y1="155" x2="790" y2="155" stroke="#444" stroke-width="3"/>
+<rect x="30" y="280" width="450" height="230" rx="10" fill="#fbf8f1" stroke="#999" stroke-width="1"/>
+<text x="50" y="312" font-size="17" font-weight="bold" fill="#222">Misma semilla (7), dos corridas</text>
+<text x="50" y="346" font-size="15" fill="#222">salida: (-0,019324; -0,385254)</text>
+<text x="50" y="376" font-size="15" fill="#222">salida repetida: idéntica</text>
+<text x="50" y="406" font-size="15" fill="#222">huella: ed7b9d4d49169bc1</text>
+<text x="50" y="446" font-size="15" fill="#555">Si la huella cambia, algo de la</text>
+<text x="50" y="468" font-size="15" fill="#555">canalización ha cambiado.</text>
+<rect x="520" y="280" width="450" height="230" rx="10" fill="#fbf8f1" stroke="#999" stroke-width="1"/>
+<text x="540" y="312" font-size="17" font-weight="bold" fill="#222">Veinte semillas distintas</text>
+<text x="540" y="346" font-size="15" fill="#222">z medio 0,148 y desviación 1,044</text>
+<text x="540" y="376" font-size="15" fill="#222">mínimo -1,505 y máximo 1,757</text>
+<text x="540" y="406" font-size="15" fill="#222">ninguna corrida supera 1,96</text>
+<text x="540" y="446" font-size="15" fill="#555">Una cifra aislada no es el resultado:</text>
+<text x="540" y="468" font-size="15" fill="#555">el resultado es la distribución.</text>
+</svg>

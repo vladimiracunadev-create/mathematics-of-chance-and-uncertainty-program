@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Probabilidad de encontrar alguna señal falsa según cuántas se prueban</title>
+<desc>Barras con la probabilidad de que al menos una de k pruebas independientes de puro ruido salga significativa al nivel del cinco por ciento, para uno, cinco, diez, veinte, cuarenta y cien intentos. Con cuarenta intentos la probabilidad es 0,87, y la simulación del laboratorio da 0,87.</desc>
+<rect width="1000" height="560" fill="#fbf8f1"/>
+<text x="500" y="34" font-size="22" font-weight="bold" text-anchor="middle" fill="#2a2a2a">Probar muchas señales casi garantiza encontrar alguna falsa</text>
+<line x1="100" y1="450" x2="960" y2="450" stroke="#444" stroke-width="2"/>
+<line x1="100" y1="90" x2="100" y2="450" stroke="#444" stroke-width="2"/>
+<text x="90" y="456" font-size="14" text-anchor="end" fill="#444">0</text>
+<line x1="95" y1="110" x2="960" y2="110" stroke="#ddd" stroke-width="1"/>
+<text x="90" y="116" font-size="14" text-anchor="end" fill="#444">1</text>
+<line x1="95" y1="280" x2="960" y2="280" stroke="#ddd" stroke-width="1"/>
+<text x="90" y="286" font-size="14" text-anchor="end" fill="#444">0,5</text>
+<rect x="130" y="433" width="90" height="17" fill="#3b7dd8"/>
+<text x="175" y="424" font-size="15" text-anchor="middle" fill="#222">0,050</text>
+<text x="175" y="480" font-size="16" text-anchor="middle" fill="#222">1</text>
+<rect x="260" y="373" width="90" height="77" fill="#3b7dd8"/>
+<text x="305" y="364" font-size="15" text-anchor="middle" fill="#222">0,226</text>
+<text x="305" y="480" font-size="16" text-anchor="middle" fill="#222">5</text>
+<rect x="390" y="314" width="90" height="136" fill="#3b7dd8"/>
+<text x="435" y="305" font-size="15" text-anchor="middle" fill="#222">0,401</text>
+<text x="435" y="480" font-size="16" text-anchor="middle" fill="#222">10</text>
+<rect x="520" y="232" width="90" height="218" fill="#3b7dd8"/>
+<text x="565" y="223" font-size="15" text-anchor="middle" fill="#222">0,642</text>
+<text x="565" y="480" font-size="16" text-anchor="middle" fill="#222">20</text>
+<rect x="650" y="154" width="90" height="296" fill="#d8693b"/>
+<text x="695" y="145" font-size="15" text-anchor="middle" fill="#222">0,872</text>
+<text x="695" y="480" font-size="16" text-anchor="middle" fill="#222">40</text>
+<rect x="780" y="112" width="90" height="338" fill="#3b7dd8"/>
+<text x="825" y="103" font-size="15" text-anchor="middle" fill="#222">0,994</text>
+<text x="825" y="480" font-size="16" text-anchor="middle" fill="#222">100</text>
+<text x="530" y="512" font-size="15" text-anchor="middle" fill="#333">número de señales de puro ruido probadas en la misma temporada</text>
+<text x="40" y="546" font-size="15" fill="#333">Exacto: 1 menos 0,95 elevado al número de pruebas. La simulación con 40 señales dio 0,870.</text>
+</svg>

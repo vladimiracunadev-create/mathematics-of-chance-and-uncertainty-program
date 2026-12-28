@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Riesgo de gol por minuto en cuatro tramos: verdadero y estimado</title>
+<desc>Barras agrupadas por tramo del partido: minutos 0 a 15, 15 a 45, 45 a 75 y 75 a 90. En verde, el riesgo verdadero de la simulación: 0,0200, 0,0260, 0,0300 y 0,0360 por minuto. En azul, la estimación a partir de sucesos entre exposición: 0,0201, 0,0254, 0,0300 y 0,0388. Una línea discontinua marca el riesgo constante exponencial estimado, 0,0247.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">El riesgo de gol crece a lo largo del partido</text>
+<rect x="90" y="75" width="860" height="390" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<line x1="90" y1="259" x2="950" y2="259" stroke="#b91c1c" stroke-width="3" stroke-dasharray="10 6"/>
+<text x="100" y="251" font-size="16" text-anchor="start" fill="#b91c1c" font-weight="bold">modelo exponencial: 0,0247</text>
+<rect x="130" y="293" width="64" height="147" fill="#16a34a" stroke="#334155" stroke-width="2"/>
+<text x="162" y="285" font-size="15" text-anchor="middle" fill="#0f172a">0,0200</text>
+<rect x="200" y="293" width="64" height="147" fill="#1f6feb" stroke="#334155" stroke-width="2"/>
+<text x="232" y="285" font-size="15" text-anchor="middle" fill="#0f172a">0,0201</text>
+<text x="197" y="492" font-size="17" text-anchor="middle" fill="#0f172a">minutos 0-15</text>
+<rect x="330" y="249" width="64" height="191" fill="#16a34a" stroke="#334155" stroke-width="2"/>
+<text x="362" y="241" font-size="15" text-anchor="middle" fill="#0f172a">0,0260</text>
+<rect x="400" y="254" width="64" height="186" fill="#1f6feb" stroke="#334155" stroke-width="2"/>
+<text x="432" y="246" font-size="15" text-anchor="middle" fill="#0f172a">0,0254</text>
+<text x="397" y="492" font-size="17" text-anchor="middle" fill="#0f172a">minutos 15-45</text>
+<rect x="530" y="220" width="64" height="220" fill="#16a34a" stroke="#334155" stroke-width="2"/>
+<text x="562" y="212" font-size="15" text-anchor="middle" fill="#0f172a">0,0300</text>
+<rect x="600" y="220" width="64" height="220" fill="#1f6feb" stroke="#334155" stroke-width="2"/>
+<text x="632" y="212" font-size="15" text-anchor="middle" fill="#0f172a">0,0300</text>
+<text x="597" y="492" font-size="17" text-anchor="middle" fill="#0f172a">minutos 45-75</text>
+<rect x="730" y="176" width="64" height="264" fill="#16a34a" stroke="#334155" stroke-width="2"/>
+<text x="762" y="168" font-size="15" text-anchor="middle" fill="#0f172a">0,0360</text>
+<rect x="800" y="155" width="64" height="285" fill="#1f6feb" stroke="#334155" stroke-width="2"/>
+<text x="832" y="147" font-size="15" text-anchor="middle" fill="#0f172a">0,0388</text>
+<text x="797" y="492" font-size="17" text-anchor="middle" fill="#0f172a">minutos 75-90</text>
+<rect x="270" y="505" width="24" height="20" fill="#16a34a" stroke="#334155"/><text x="302" y="522" font-size="16" fill="#0f172a">riesgo verdadero</text>
+<rect x="520" y="505" width="24" height="20" fill="#1f6feb" stroke="#334155"/><text x="552" y="522" font-size="16" fill="#0f172a">estimado (sucesos / exposición)</text>
+</svg>

@@ -3,9 +3,9 @@
 
 # 📘 Bloque 61 — Matemática de operadores
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 1360 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 1387 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-1360-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-1387-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -114,28 +114,28 @@ Las clases se numeran de forma consecutiva, de C01 a C25, en el mismo orden en q
 <!-- clases:inicio -->
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
-| [B61-C01 — Overround](B61-C01.md) | 📝 ficha (por desarrollar) | B18, B19, B41 |
-| [B61-C02 — RTP](B61-C02.md) | 📝 ficha (por desarrollar) | B18, B19, B41 |
-| [B61-C03 — House edge](B61-C03.md) | 📝 ficha (por desarrollar) | B18, B19, B41 |
-| [B61-C04 — Hold](B61-C04.md) | 📝 ficha (por desarrollar) | B18, B19, B41 |
+| [B61-C01 — Overround](B61-C01.md) | ✅ desarrollada | B18, B19, B41 |
+| [B61-C02 — RTP](B61-C02.md) | ✅ desarrollada | B18, B19, B41 |
+| [B61-C03 — House edge](B61-C03.md) | ✅ desarrollada | B18, B19, B41 |
+| [B61-C04 — Hold](B61-C04.md) | ✅ desarrollada | B18, B19, B41 |
 | [B61-C05 — Takeout](B61-C05.md) | 📝 ficha (por desarrollar) | B18, B19, B41 |
 | [B61-C06 — Valor esperado](B61-C06.md) | 📝 ficha (por desarrollar) | B18, B19, B41 |
 | [B61-C07 — Pasivos](B61-C07.md) | 📝 ficha (por desarrollar) | B18, B19, B41 |
-| [B61-C08 — Reservas](B61-C08.md) | 📝 ficha (por desarrollar) | B18, B19, B41 |
-| [B61-C09 — Exposición](B61-C09.md) | 📝 ficha (por desarrollar) | B18, B19, B41 |
-| [B61-C10 — Escenarios](B61-C10.md) | 📝 ficha (por desarrollar) | B18, B19, B41 |
+| [B61-C08 — Reservas](B61-C08.md) | ✅ desarrollada | B18, B19, B41 |
+| [B61-C09 — Exposición](B61-C09.md) | ✅ desarrollada | B18, B19, B41 |
+| [B61-C10 — Escenarios](B61-C10.md) | ✅ desarrollada | B18, B19, B41 |
 | [B61-C11 — Probabilidad implícita y normalización](B61-C11.md) | 📝 ficha (por desarrollar) | B18, B19, B41 |
 | [B61-C12 — Overround y límites de interpretación](B61-C12.md) | 📝 ficha (por desarrollar) | B18, B19, B41 |
 | [B61-C13 — RTP teórico de categorías](B61-C13.md) | 📝 ficha (por desarrollar) | B18, B19, B41 |
-| [B61-C14 — Ventaja matemática y supuestos](B61-C14.md) | 📝 ficha (por desarrollar) | B18, B19, B41 |
-| [B61-C15 — Hold observado frente al esperado](B61-C15.md) | 📝 ficha (por desarrollar) | B18, B19, B41 |
-| [B61-C16 — Takeout y fondos comunes](B61-C16.md) | 📝 ficha (por desarrollar) | B18, B19, B41 |
+| [B61-C14 — Ventaja matemática y supuestos](B61-C14.md) | ✅ desarrollada | B18, B19, B41 |
+| [B61-C15 — Hold observado frente al esperado](B61-C15.md) | ✅ desarrollada | B18, B19, B41 |
+| [B61-C16 — Takeout y fondos comunes](B61-C16.md) | ✅ desarrollada | B18, B19, B41 |
 | [B61-C17 — Premios compartidos y riesgo agregado](B61-C17.md) | 📝 ficha (por desarrollar) | B18, B19, B41 |
 | [B61-C18 — Distribución de pasivos](B61-C18.md) | 📝 ficha (por desarrollar) | B18, B19, B41 |
 | [B61-C19 — Reservas y liquidez](B61-C19.md) | 📝 ficha (por desarrollar) | B18, B19, B41 |
-| [B61-C20 — Correlación de resultados](B61-C20.md) | 📝 ficha (por desarrollar) | B18, B19, B41 |
-| [B61-C21 — Costos de operación y beneficio neto](B61-C21.md) | 📝 ficha (por desarrollar) | B18, B19, B41 |
-| [B61-C22 — Pruebas de estrés](B61-C22.md) | 📝 ficha (por desarrollar) | B18, B19, B41 |
+| [B61-C20 — Correlación de resultados](B61-C20.md) | ✅ desarrollada | B18, B19, B41 |
+| [B61-C21 — Costos de operación y beneficio neto](B61-C21.md) | ✅ desarrollada | B18, B19, B41 |
+| [B61-C22 — Pruebas de estrés](B61-C22.md) | ✅ desarrollada | B18, B19, B41 |
 | [B61-C23 — Transparencia de probabilidades](B61-C23.md) | 📝 ficha (por desarrollar) | B18, B19, B41 |
 | [B61-C24 — Evaluación de escenarios de protección](B61-C24.md) | 📝 ficha (por desarrollar) | B18, B19, B41 |
 | [B61-C25 — Revisión de evidencia de modelos propietarios](B61-C25.md) | 📝 ficha (por desarrollar) | B18, B19, B41 |

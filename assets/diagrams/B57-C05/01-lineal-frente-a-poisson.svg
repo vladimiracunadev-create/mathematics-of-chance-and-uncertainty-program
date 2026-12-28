@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Tasa de goles predicha por mínimos cuadrados y por regresión de Poisson</title>
+<desc>Para un equipo visitante con diferencia de fuerza de menos 3 a más 3 unidades de 100 puntos, la regresión de Poisson predice de 0,4525 a 2,2785 goles y siempre es positiva. La recta de mínimos cuadrados predice 0,0039 en menos 3 y 2,1207 en más 3.</desc>
+<rect width="1000" height="560" fill="#f7f9fc"/>
+<text x="500" y="36" font-size="22" font-weight="bold" text-anchor="middle" fill="#1f2a44">La recta puede tocar el cero; la curva de Poisson no</text>
+<line x1="100" y1="470" x2="900" y2="470" stroke="#333" stroke-width="2"/>
+<line x1="100" y1="470" x2="100" y2="110" stroke="#333" stroke-width="2"/>
+<text x="90" y="476" font-size="14" text-anchor="end" fill="#333">0</text>
+<text x="90" y="326" font-size="14" text-anchor="end" fill="#333">1</text>
+<text x="90" y="182" font-size="14" text-anchor="end" fill="#333">2</text>
+<line x1="95" y1="326" x2="100" y2="326" stroke="#333" stroke-width="2"/>
+<line x1="95" y1="182" x2="100" y2="182" stroke="#333" stroke-width="2"/>
+<polyline points="100,404.8 233.3,384.7 366.7,358.3 500,323.8 633.3,278.6 766.7,219.4 900,141.9" fill="none" stroke="#1a5fa8" stroke-width="4"/>
+<polyline points="100,469.4 233.3,418.6 366.7,367.8 500,317 633.3,266.2 766.7,215.4 900,164.6" fill="none" stroke="#b45f06" stroke-width="4" stroke-dasharray="10 6"/>
+<circle cx="100" cy="404.8" r="6" fill="#1a5fa8"/>
+<circle cx="100" cy="469.4" r="6" fill="#b45f06"/>
+<text x="120" y="398" font-size="16" font-weight="bold" fill="#1a5fa8">0,4525</text>
+<text x="120" y="456" font-size="16" font-weight="bold" fill="#b45f06">0,0039</text>
+<text x="900" y="128" font-size="16" font-weight="bold" text-anchor="end" fill="#1a5fa8">2,2785</text>
+<text x="900" y="186" font-size="16" font-weight="bold" text-anchor="end" fill="#b45f06">2,1207</text>
+<text x="100" y="498" font-size="16" text-anchor="middle" fill="#222">-3</text>
+<text x="300" y="498" font-size="16" text-anchor="middle" fill="#222">-1,5</text>
+<text x="500" y="498" font-size="16" text-anchor="middle" fill="#222">0</text>
+<text x="700" y="498" font-size="16" text-anchor="middle" fill="#222">1,5</text>
+<text x="900" y="498" font-size="16" text-anchor="middle" fill="#222">3</text>
+<line x1="300" y1="70" x2="340" y2="70" stroke="#1a5fa8" stroke-width="4"/>
+<text x="350" y="76" font-size="16" fill="#222">Poisson (exponencial)</text>
+<line x1="580" y1="70" x2="620" y2="70" stroke="#b45f06" stroke-width="4" stroke-dasharray="10 6"/>
+<text x="630" y="76" font-size="16" fill="#222">Mínimos cuadrados (recta)</text>
+<text x="500" y="525" font-size="16" text-anchor="middle" fill="#444">Eje horizontal: diferencia de fuerza en unidades de 100 puntos, equipo visitante. Datos sintéticos.</text>
+</svg>

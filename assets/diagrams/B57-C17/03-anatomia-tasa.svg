@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Anatomía de la tasa de goles con covariables previas y estado del partido</title>
+<desc>Esquema de tres columnas. A la izquierda, covariables conocidas antes del partido: fuerza de ataque, fuerza de defensa del rival, localía y descanso. En el centro, la tasa previa, que es el producto de esos factores. A la derecha, el estado del partido en cada minuto, que multiplica la tasa previa para dar la tasa instantánea. Debajo, la verosimilitud de Poisson usa goles observados y la exposición en minutos.</desc>
+<defs><marker id="f" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Covariables antes del partido, estado durante el partido</text>
+<rect x="30" y="80" width="260" height="250" rx="10" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="160" y="112" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Antes del pitido</text>
+<text x="160" y="150" font-size="16" text-anchor="middle" fill="#0f172a">fuerza de ataque propia</text>
+<text x="160" y="182" font-size="16" text-anchor="middle" fill="#0f172a">fuerza de defensa rival</text>
+<text x="160" y="214" font-size="16" text-anchor="middle" fill="#0f172a">localía</text>
+<text x="160" y="246" font-size="16" text-anchor="middle" fill="#0f172a">días de descanso</text>
+<text x="160" y="290" font-size="16" text-anchor="middle" fill="#475569">se conocen sin ver el partido</text>
+<rect x="370" y="80" width="260" height="250" rx="10" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="500" y="112" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Tasa previa</text>
+<text x="500" y="160" font-size="16" text-anchor="middle" fill="#0f172a">goles por minuto que se</text>
+<text x="500" y="186" font-size="16" text-anchor="middle" fill="#0f172a">esperan con el marcador</text>
+<text x="500" y="212" font-size="16" text-anchor="middle" fill="#0f172a">empatado</text>
+<text x="500" y="262" font-size="16" text-anchor="middle" fill="#475569">producto de los factores</text>
+<text x="500" y="288" font-size="16" text-anchor="middle" fill="#475569">de la izquierda</text>
+<rect x="710" y="80" width="260" height="250" rx="10" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="840" y="112" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Durante el partido</text>
+<text x="840" y="150" font-size="16" text-anchor="middle" fill="#0f172a">diferencia de goles</text>
+<text x="840" y="182" font-size="16" text-anchor="middle" fill="#0f172a">minuto actual</text>
+<text x="840" y="214" font-size="16" text-anchor="middle" fill="#0f172a">expulsiones</text>
+<text x="840" y="290" font-size="16" text-anchor="middle" fill="#475569">cambian minuto a minuto</text>
+<line x1="290" y1="205" x2="368" y2="205" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<line x1="710" y1="205" x2="632" y2="205" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<text x="500" y="352" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="bold">tasa en el minuto m = tasa previa × factor del estado</text>
+<rect x="60" y="385" width="880" height="140" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="418" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Cómo se estima el factor de cada estado</text>
+<text x="500" y="452" font-size="16" text-anchor="middle" fill="#0f172a">factor = goles marcados en ese estado ÷ goles esperados con la tasa previa en esos minutos</text>
+<text x="500" y="482" font-size="16" text-anchor="middle" fill="#0f172a">Cada minuto expuesto en un estado suma su tasa previa a la exposición del estado.</text>
+<text x="500" y="508" font-size="16" text-anchor="middle" fill="#475569">Es el estimador de máxima verosimilitud de un modelo de Poisson con desplazamiento.</text>
+</svg>

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Estructura de un modelo jerárquico de dos niveles por liga</title>
+<desc>Árbol de tres niveles. Arriba, la media global de todas las ligas. En el medio, tres ligas con su propia media y la dispersión omega entre ligas. Abajo, equipos dentro de cada liga con su fuerza y la dispersión tau entre equipos. A la derecha se explica qué dato alimenta cada nivel.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cada equipo toma prestada información de su liga, y cada liga del conjunto</text>
+<rect x="230" y="70" width="300" height="70" rx="10" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="380" y="100" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Media global</text>
+<text x="380" y="126" font-size="16" text-anchor="middle" fill="#0f172a">fuerza media de todas las ligas</text>
+<rect x="30" y="220" width="220" height="80" rx="10" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="140" y="250" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Liga A</text>
+<text x="140" y="278" font-size="16" text-anchor="middle" fill="#0f172a">media propia de la liga</text>
+<rect x="270" y="220" width="220" height="80" rx="10" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="380" y="250" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Liga B</text>
+<text x="380" y="278" font-size="16" text-anchor="middle" fill="#0f172a">media propia de la liga</text>
+<rect x="510" y="220" width="220" height="80" rx="10" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="620" y="250" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Liga C (pequeña)</text>
+<text x="620" y="278" font-size="16" text-anchor="middle" fill="#0f172a">pocos equipos, más prestado</text>
+<line x1="330" y1="140" x2="140" y2="220" stroke="#334155" stroke-width="3"/>
+<line x1="380" y1="140" x2="380" y2="220" stroke="#334155" stroke-width="3"/>
+<line x1="430" y1="140" x2="620" y2="220" stroke="#334155" stroke-width="3"/>
+<text x="590" y="160" font-size="17" fill="#b45309" font-weight="bold">omega: entre ligas</text>
+<rect x="30" y="380" width="100" height="60" rx="8" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="80" y="416" font-size="16" text-anchor="middle" fill="#0f172a">equipo 1</text>
+<rect x="150" y="380" width="100" height="60" rx="8" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="200" y="416" font-size="16" text-anchor="middle" fill="#0f172a">equipo 2</text>
+<rect x="270" y="380" width="100" height="60" rx="8" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="320" y="416" font-size="16" text-anchor="middle" fill="#0f172a">equipo 3</text>
+<rect x="390" y="380" width="100" height="60" rx="8" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="440" y="416" font-size="16" text-anchor="middle" fill="#0f172a">equipo 4</text>
+<rect x="540" y="380" width="100" height="60" rx="8" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="590" y="416" font-size="16" text-anchor="middle" fill="#0f172a">equipo 5</text>
+<rect x="660" y="380" width="100" height="60" rx="8" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="710" y="416" font-size="16" text-anchor="middle" fill="#0f172a">equipo 6</text>
+<line x1="110" y1="300" x2="80" y2="380" stroke="#334155" stroke-width="2"/>
+<line x1="170" y1="300" x2="200" y2="380" stroke="#334155" stroke-width="2"/>
+<line x1="350" y1="300" x2="320" y2="380" stroke="#334155" stroke-width="2"/>
+<line x1="410" y1="300" x2="440" y2="380" stroke="#334155" stroke-width="2"/>
+<line x1="590" y1="300" x2="590" y2="380" stroke="#334155" stroke-width="2"/>
+<line x1="650" y1="300" x2="710" y2="380" stroke="#334155" stroke-width="2"/>
+<text x="30" y="475" font-size="17" fill="#15803d" font-weight="bold">tau: dispersión entre equipos de una misma liga</text>
+<text x="395" y="520" font-size="17" text-anchor="middle" fill="#0f172a">Datos: goles de cada partido, con ruido sigma alrededor de la fuerza del equipo</text>
+<rect x="780" y="70" width="200" height="370" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="880" y="100" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Cómo se lee</text>
+<text x="880" y="135" font-size="16" text-anchor="middle" fill="#0f172a">Mucho dato</text>
+<text x="880" y="157" font-size="16" text-anchor="middle" fill="#0f172a">propio: el equipo</text>
+<text x="880" y="179" font-size="16" text-anchor="middle" fill="#0f172a">manda.</text>
+<text x="880" y="225" font-size="16" text-anchor="middle" fill="#0f172a">Poco dato: manda</text>
+<text x="880" y="247" font-size="16" text-anchor="middle" fill="#0f172a">la media de su</text>
+<text x="880" y="269" font-size="16" text-anchor="middle" fill="#0f172a">liga.</text>
+<text x="880" y="315" font-size="16" text-anchor="middle" fill="#0f172a">Liga con pocos</text>
+<text x="880" y="337" font-size="16" text-anchor="middle" fill="#0f172a">equipos: manda</text>
+<text x="880" y="359" font-size="16" text-anchor="middle" fill="#0f172a">la media global.</text>
+<text x="880" y="405" font-size="16" text-anchor="middle" fill="#475569">Todo con pesos</text>
+<text x="880" y="427" font-size="16" text-anchor="middle" fill="#475569">calculados.</text>
+</svg>

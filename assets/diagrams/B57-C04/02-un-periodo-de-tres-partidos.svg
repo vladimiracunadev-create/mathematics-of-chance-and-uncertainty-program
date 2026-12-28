@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Un periodo de tres partidos en Glicko</title>
+<desc>Un equipo con rating 1500 y RD 200 gana a un rival de 1400 con RD 30 y pierde con uno de 1550 con RD 100 y con otro de 1700 con RD 300. Termina con rating 1464,1 y RD 151,4. Cada tramo horizontal es el rating más o menos una desviación.</desc>
+<rect width="1000" height="560" fill="#f7f9fc"/>
+<text x="500" y="36" font-size="22" font-weight="bold" text-anchor="middle" fill="#1f2a44">Tres partidos mueven el rating y encogen la incertidumbre</text>
+<text x="100" y="86" font-size="16" fill="#222">Rival 1: 1400, RD 30 (el equipo gana)</text>
+<line x1="343" y1="104" x2="397" y2="104" stroke="#2e8b57" stroke-width="4"/>
+<circle cx="370" cy="104" r="7" fill="#2e8b57"/>
+<text x="100" y="146" font-size="16" fill="#222">Rival 2: 1550, RD 100 (el equipo pierde)</text>
+<line x1="415" y1="164" x2="595" y2="164" stroke="#c0392b" stroke-width="4"/>
+<circle cx="505" cy="164" r="7" fill="#c0392b"/>
+<text x="100" y="206" font-size="16" fill="#222">Rival 3: 1700, RD 300 (el equipo pierde)</text>
+<line x1="370" y1="224" x2="910" y2="224" stroke="#c0392b" stroke-width="4"/>
+<circle cx="640" cy="224" r="7" fill="#c0392b"/>
+<text x="100" y="296" font-size="17" font-weight="bold" fill="#1f2a44">Equipo antes: 1500, RD 200</text>
+<line x1="280" y1="316" x2="640" y2="316" stroke="#1a5fa8" stroke-width="6"/>
+<circle cx="460" cy="316" r="9" fill="#1a5fa8"/>
+<text x="100" y="376" font-size="17" font-weight="bold" fill="#1f2a44">Equipo después: 1464,1, RD 151,4</text>
+<line x1="291" y1="396" x2="564" y2="396" stroke="#b45f06" stroke-width="6"/>
+<circle cx="428" cy="396" r="9" fill="#b45f06"/>
+<line x1="100" y1="450" x2="910" y2="450" stroke="#333" stroke-width="2"/>
+<line x1="100" y1="445" x2="100" y2="455" stroke="#333" stroke-width="2"/>
+<line x1="460" y1="445" x2="460" y2="455" stroke="#333" stroke-width="2"/>
+<line x1="910" y1="445" x2="910" y2="455" stroke="#333" stroke-width="2"/>
+<text x="100" y="478" font-size="15" text-anchor="middle" fill="#222">1100</text>
+<text x="460" y="478" font-size="15" text-anchor="middle" fill="#222">1500</text>
+<text x="910" y="478" font-size="15" text-anchor="end" fill="#222">2000</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#444">Datos del ejemplo clásico del método; cada tramo es rating más o menos una desviación. Eje en puntos.</text>
+</svg>

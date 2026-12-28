@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Descomposición del Brier en incertidumbre, resolución y fiabilidad</title>
+<desc>Cascada con la incertidumbre de 0,2500, a la que se resta la resolución de 0,0267 y se suma la fiabilidad de 0,0057 para obtener el Brier de 0,2289 de un modelo sobreconfiado. La barra de incertidumbre es la referencia del pronóstico climatológico.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Brier = incertidumbre − resolución + fiabilidad</text>
+<line x1="80" y1="470" x2="940" y2="470" stroke="#334155" stroke-width="2"/>
+<text x="75" y="476" font-size="15" text-anchor="end" fill="#0f172a">0</text>
+<text x="75" y="136" font-size="15" text-anchor="end" fill="#0f172a">0,25</text>
+<rect x="110" y="132" width="150" height="338" fill="#94a3b8" stroke="#334155" stroke-width="2"/>
+<text x="185" y="120" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">0,2500</text>
+<text x="185" y="505" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Incertidumbre</text>
+<text x="185" y="528" font-size="15" text-anchor="middle" fill="#334155">(el azar del evento)</text>
+<rect x="320" y="132" width="150" height="36" fill="#22c55e" stroke="#166534" stroke-width="2"/>
+<text x="395" y="120" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">− 0,0267</text>
+<text x="395" y="505" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Resolución</text>
+<text x="395" y="528" font-size="15" text-anchor="middle" fill="#334155">(distinguir unos partidos de otros)</text>
+<rect x="530" y="160" width="150" height="8" fill="#ef4444" stroke="#991b1b" stroke-width="2"/>
+<text x="605" y="148" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">+ 0,0057</text>
+<text x="605" y="505" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Fiabilidad</text>
+<text x="605" y="528" font-size="15" text-anchor="middle" fill="#334155">(error de calibración)</text>
+<rect x="740" y="132" width="150" height="338" fill="#0ea5e9" fill-opacity="0.15" stroke="none"/>
+<rect x="740" y="160" width="150" height="310" fill="#38bdf8" stroke="#0369a1" stroke-width="2"/>
+<text x="815" y="148" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">0,2289</text>
+<text x="815" y="505" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Brier del modelo</text>
+<text x="815" y="528" font-size="15" text-anchor="middle" fill="#334155">(menor es mejor)</text>
+<text x="500" y="80" font-size="16" text-anchor="middle" fill="#334155">La fiabilidad es la única parte que la recalibración puede corregir</text>
+</svg>

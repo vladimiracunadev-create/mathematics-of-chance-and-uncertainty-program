@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Tres esquemas de evaluación sobre una línea de tiempo</title>
+<desc>Tres filas de diez bloques de rondas ordenados en el tiempo. En la primera, todo se usa para ajustar y evaluar. En la segunda, los bloques de entrenamiento y de prueba se mezclan al azar y el entrenamiento incluye bloques posteriores. En la tercera, solo los bloques anteriores entrenan y el siguiente se evalúa.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Qué parte del tiempo ve el modelo antes de pronosticar</text>
+<text x="500" y="64" font-size="16" text-anchor="middle" fill="#334155">Azul: entrenamiento · naranja: evaluación · gris: no usado · el tiempo avanza hacia la derecha</text>
+<text x="40" y="115" font-size="18" fill="#0f172a" font-weight="bold">1. Dentro de la muestra</text>
+<text x="40" y="138" font-size="15" fill="#334155">ajusta y evalúa con los mismos partidos</text>
+<g stroke="#334155" stroke-width="1.5">
+<rect x="60" y="150" width="80" height="50" fill="#fdba74"/><rect x="140" y="150" width="80" height="50" fill="#fdba74"/><rect x="220" y="150" width="80" height="50" fill="#fdba74"/><rect x="300" y="150" width="80" height="50" fill="#fdba74"/><rect x="380" y="150" width="80" height="50" fill="#fdba74"/><rect x="460" y="150" width="80" height="50" fill="#fdba74"/><rect x="540" y="150" width="80" height="50" fill="#fdba74"/><rect x="620" y="150" width="80" height="50" fill="#fdba74"/><rect x="700" y="150" width="80" height="50" fill="#fdba74"/><rect x="780" y="150" width="80" height="50" fill="#fdba74"/>
+</g>
+<text x="880" y="182" font-size="16" fill="#0f172a">0,5461</text>
+<text x="40" y="250" font-size="18" fill="#0f172a" font-weight="bold">2. Validación cruzada aleatoria</text>
+<text x="40" y="273" font-size="15" fill="#334155">el entrenamiento incluye partidos posteriores al evaluado</text>
+<g stroke="#334155" stroke-width="1.5">
+<rect x="60" y="285" width="80" height="50" fill="#38bdf8"/><rect x="140" y="285" width="80" height="50" fill="#fdba74"/><rect x="220" y="285" width="80" height="50" fill="#38bdf8"/><rect x="300" y="285" width="80" height="50" fill="#38bdf8"/><rect x="380" y="285" width="80" height="50" fill="#38bdf8"/><rect x="460" y="285" width="80" height="50" fill="#38bdf8"/><rect x="540" y="285" width="80" height="50" fill="#38bdf8"/><rect x="620" y="285" width="80" height="50" fill="#38bdf8"/><rect x="700" y="285" width="80" height="50" fill="#38bdf8"/><rect x="780" y="285" width="80" height="50" fill="#38bdf8"/>
+</g>
+<text x="880" y="317" font-size="16" fill="#0f172a">0,5832</text>
+<text x="40" y="385" font-size="18" fill="#0f172a" font-weight="bold">3. Rolling origin (origen móvil)</text>
+<text x="40" y="408" font-size="15" fill="#334155">solo el pasado entrena; se evalúa el bloque siguiente</text>
+<g stroke="#334155" stroke-width="1.5">
+<rect x="60" y="420" width="80" height="50" fill="#38bdf8"/><rect x="140" y="420" width="80" height="50" fill="#38bdf8"/><rect x="220" y="420" width="80" height="50" fill="#38bdf8"/><rect x="300" y="420" width="80" height="50" fill="#38bdf8"/><rect x="380" y="420" width="80" height="50" fill="#38bdf8"/><rect x="460" y="420" width="80" height="50" fill="#fdba74"/><rect x="540" y="420" width="80" height="50" fill="#e2e8f0"/><rect x="620" y="420" width="80" height="50" fill="#e2e8f0"/><rect x="700" y="420" width="80" height="50" fill="#e2e8f0"/><rect x="780" y="420" width="80" height="50" fill="#e2e8f0"/>
+</g>
+<text x="880" y="452" font-size="16" fill="#0f172a">0,6045</text>
+<text x="500" y="520" font-size="17" text-anchor="middle" fill="#0f172a">El número de la derecha es el log-loss del laboratorio: cuanto más futuro ve, más optimista</text>
+<line x1="60" y1="492" x2="860" y2="492" stroke="#334155" stroke-width="2"/>
+<polygon points="860,492 848,486 848,498" fill="#334155"/>
+<text x="900" y="498" font-size="15" fill="#334155">tiempo</text>
+</svg>

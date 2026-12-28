@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Parámetros verdaderos y estimados de ataque y defensa</title>
+<desc>Gráfico de dispersión con el valor verdadero en el eje horizontal y el estimado con 168 partidos en el vertical, para ocho ataques (círculos azules) y ocho defensas (cuadrados naranjas) de una liga sintética. Los puntos se agrupan alrededor de la diagonal con desviaciones de hasta 0,29 en la defensa.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Verdad frente a estimación con 168 partidos</text>
+<rect x="100" y="80" width="400" height="400" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="480" x2="500" y2="80" stroke="#64748b" stroke-width="3" stroke-dasharray="10 8"/>
+<g fill="#0ea5e9" stroke="#0369a1" stroke-width="2">
+<circle cx="200" cy="368" r="8"/><circle cx="228" cy="284" r="8"/><circle cx="324" cy="256" r="8"/><circle cx="204" cy="348" r="8"/><circle cx="216" cy="360" r="8"/><circle cx="236" cy="396" r="8"/><circle cx="132" cy="444" r="8"/><circle cx="216" cy="428" r="8"/>
+</g>
+<g fill="#fb923c" stroke="#c2410c" stroke-width="2">
+<rect x="324" y="300" width="16" height="16"/><rect x="376" y="108" width="16" height="16"/><rect x="156" y="388" width="16" height="16"/><rect x="220" y="308" width="16" height="16"/><rect x="156" y="292" width="16" height="16"/><rect x="380" y="172" width="16" height="16"/><rect x="344" y="240" width="16" height="16"/><rect x="140" y="416" width="16" height="16"/>
+</g>
+<text x="100" y="508" font-size="16" text-anchor="middle" fill="#0f172a">0,7</text>
+<text x="300" y="508" font-size="16" text-anchor="middle" fill="#0f172a">1,2</text>
+<text x="500" y="508" font-size="16" text-anchor="middle" fill="#0f172a">1,7</text>
+<text x="300" y="540" font-size="17" text-anchor="middle" fill="#0f172a">Valor verdadero</text>
+<text x="88" y="486" font-size="16" text-anchor="end" fill="#0f172a">0,7</text>
+<text x="88" y="286" font-size="16" text-anchor="end" fill="#0f172a">1,2</text>
+<text x="88" y="86" font-size="16" text-anchor="end" fill="#0f172a">1,7</text>
+<text x="30" y="280" font-size="17" text-anchor="middle" fill="#0f172a" transform="rotate(-90 30 280)">Valor estimado</text>
+<text x="560" y="130" font-size="18" fill="#0f172a" font-weight="bold">Qué muestra</text>
+<circle cx="572" cy="165" r="8" fill="#0ea5e9" stroke="#0369a1" stroke-width="2"/>
+<text x="592" y="171" font-size="16" fill="#0f172a">ataque (ocho equipos)</text>
+<rect x="564" y="190" width="16" height="16" fill="#fb923c" stroke="#c2410c" stroke-width="2"/>
+<text x="592" y="204" font-size="16" fill="#0f172a">defensa (ocho equipos)</text>
+<text x="560" y="250" font-size="16" fill="#0f172a">Ventaja local: verdadera 1,30,</text>
+<text x="560" y="273" font-size="16" fill="#0f172a">estimada 1,276.</text>
+<text x="560" y="313" font-size="16" fill="#0f172a">Mayor error de ataque: 0,17</text>
+<text x="560" y="336" font-size="16" fill="#0f172a">(equipo 1, 1,02 frente a 1,19).</text>
+<text x="560" y="376" font-size="16" fill="#0f172a">Mayor error de defensa: 0,29</text>
+<text x="560" y="399" font-size="16" fill="#0f172a">(equipo 4, 0,86 frente a 1,15).</text>
+<text x="560" y="445" font-size="15" fill="#334155">Con solo 42 partidos por equipo,</text>
+<text x="560" y="467" font-size="15" fill="#334155">la estimación individual es ruidosa.</text>
+</svg>
