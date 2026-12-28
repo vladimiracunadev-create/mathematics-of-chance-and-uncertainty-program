@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Tres parejas conjugadas: la prior y la posterior son de la misma familia</title>
+<desc>Tres filas, una por modelo. Beta con binomial: la posterior es Beta(a más y, b más n menos y). Gamma con Poisson: la posterior es Gamma(a más suma de x, b más n). Normal con normal de varianza conocida: se suman las precisiones y la media es un promedio ponderado.</desc>
+<rect width="1000" height="560" fill="#fbfaf5"/>
+<text x="500" y="36" font-size="22" text-anchor="middle" font-weight="bold" fill="#2b2b2b">Conjugación: actualizar es cambiar uno o dos números</text>
+<text x="130" y="76" font-size="16" text-anchor="middle" font-weight="bold" fill="#555">Prior</text>
+<text x="395" y="76" font-size="16" text-anchor="middle" font-weight="bold" fill="#555">Datos (verosimilitud)</text>
+<text x="800" y="76" font-size="16" text-anchor="middle" font-weight="bold" fill="#555">Posterior, misma familia</text>
+<rect x="30" y="95" width="200" height="110" fill="#e8f0fe" stroke="#1f6feb" stroke-width="3"/>
+<text x="130" y="135" font-size="20" text-anchor="middle" font-weight="bold" fill="#1f6feb">Beta(a, b)</text>
+<text x="130" y="165" font-size="15" text-anchor="middle" fill="#222">proporción desconocida</text>
+<rect x="290" y="95" width="210" height="110" fill="#fff4e0" stroke="#b36b00" stroke-width="3"/>
+<text x="395" y="135" font-size="18" text-anchor="middle" font-weight="bold" fill="#b36b00">y caras en n</text>
+<text x="395" y="165" font-size="15" text-anchor="middle" fill="#222">binomial</text>
+<rect x="590" y="95" width="380" height="110" fill="#e6f4ea" stroke="#1b6e3c" stroke-width="3"/>
+<text x="780" y="135" font-size="20" text-anchor="middle" font-weight="bold" fill="#1b6e3c">Beta(a + y, b + n − y)</text>
+<text x="780" y="165" font-size="15" text-anchor="middle" fill="#222">suma caras y cruces a los parámetros</text>
+<line x1="232" y1="150" x2="288" y2="150" stroke="#444" stroke-width="3"/><polygon points="290,150 278,143 278,157" fill="#444"/>
+<line x1="502" y1="150" x2="588" y2="150" stroke="#444" stroke-width="3"/><polygon points="590,150 578,143 578,157" fill="#444"/>
+<rect x="30" y="235" width="200" height="110" fill="#e8f0fe" stroke="#1f6feb" stroke-width="3"/>
+<text x="130" y="275" font-size="20" text-anchor="middle" font-weight="bold" fill="#1f6feb">Gamma(a, b)</text>
+<text x="130" y="305" font-size="15" text-anchor="middle" fill="#222">tasa de eventos</text>
+<rect x="290" y="235" width="210" height="110" fill="#fff4e0" stroke="#b36b00" stroke-width="3"/>
+<text x="395" y="275" font-size="18" text-anchor="middle" font-weight="bold" fill="#b36b00">n conteos x</text>
+<text x="395" y="305" font-size="15" text-anchor="middle" fill="#222">Poisson</text>
+<rect x="590" y="235" width="380" height="110" fill="#e6f4ea" stroke="#1b6e3c" stroke-width="3"/>
+<text x="780" y="275" font-size="20" text-anchor="middle" font-weight="bold" fill="#1b6e3c">Gamma(a + Σx, b + n)</text>
+<text x="780" y="305" font-size="15" text-anchor="middle" fill="#222">suma los eventos y las horas observadas</text>
+<line x1="232" y1="290" x2="288" y2="290" stroke="#444" stroke-width="3"/><polygon points="290,290 278,283 278,297" fill="#444"/>
+<line x1="502" y1="290" x2="588" y2="290" stroke="#444" stroke-width="3"/><polygon points="590,290 578,283 578,297" fill="#444"/>
+<rect x="30" y="375" width="200" height="110" fill="#e8f0fe" stroke="#1f6feb" stroke-width="3"/>
+<text x="130" y="415" font-size="20" text-anchor="middle" font-weight="bold" fill="#1f6feb">Normal(μ₀, τ₀)</text>
+<text x="130" y="445" font-size="15" text-anchor="middle" fill="#222">media desconocida</text>
+<rect x="290" y="375" width="210" height="110" fill="#fff4e0" stroke="#b36b00" stroke-width="3"/>
+<text x="395" y="415" font-size="16" text-anchor="middle" font-weight="bold" fill="#b36b00">n medidas, σ conocida</text>
+<text x="395" y="445" font-size="15" text-anchor="middle" fill="#222">normal</text>
+<rect x="590" y="375" width="380" height="110" fill="#e6f4ea" stroke="#1b6e3c" stroke-width="3"/>
+<text x="780" y="415" font-size="20" text-anchor="middle" font-weight="bold" fill="#1b6e3c">Normal: precisiones se suman</text>
+<text x="780" y="445" font-size="15" text-anchor="middle" fill="#222">media = promedio ponderado por precisión</text>
+<line x1="232" y1="430" x2="288" y2="430" stroke="#444" stroke-width="3"/><polygon points="290,430 278,423 278,437" fill="#444"/>
+<line x1="502" y1="430" x2="588" y2="430" stroke="#444" stroke-width="3"/><polygon points="590,430 578,423 578,437" fill="#444"/>
+<text x="500" y="525" font-size="15" text-anchor="middle" fill="#555">En los tres casos no hay integrales: la posterior se escribe con una suma</text>
+</svg>

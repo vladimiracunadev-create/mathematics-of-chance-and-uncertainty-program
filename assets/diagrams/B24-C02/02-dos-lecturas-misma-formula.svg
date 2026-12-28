@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Una fórmula, dos lecturas: probabilidad y verosimilitud</title>
+<desc>Dos paneles. A la izquierda, con theta fijo en 0,7, la probabilidad de y caras en diez lanzamientos suma uno sobre los once valores de y. A la derecha, con y fijo en 7, la misma fórmula como función de theta tiene área 1 sobre 11, es decir 0,0909, y no suma uno.</desc>
+<rect width="1000" height="560" fill="#fbfaf5"/>
+<text x="500" y="38" font-size="22" text-anchor="middle" font-weight="bold" fill="#2b2b2b">La misma fórmula leída de dos maneras</text>
+<rect x="30" y="60" width="450" height="470" fill="#ffffff" stroke="#bbb" stroke-width="2"/>
+<rect x="520" y="60" width="450" height="470" fill="#ffffff" stroke="#bbb" stroke-width="2"/>
+<text x="255" y="92" font-size="18" text-anchor="middle" font-weight="bold" fill="#1f6feb">Probabilidad: θ fijo, y varía</text>
+<text x="745" y="92" font-size="18" text-anchor="middle" font-weight="bold" fill="#b3261e">Verosimilitud: y fijo, θ varía</text>
+<text x="255" y="118" font-size="15" text-anchor="middle" fill="#444">θ = 0,7 · cada barra es P(Y = y)</text>
+<text x="745" y="118" font-size="15" text-anchor="middle" fill="#444">y = 7 · la curva es C(10,7) θ⁷ (1−θ)³</text>
+<line x1="60" y1="440" x2="450" y2="440" stroke="#333" stroke-width="2"/>
+<g fill="#1f6feb">
+<rect x="62" y="439" width="22" height="1"/><rect x="97" y="439" width="22" height="1"/><rect x="132" y="439" width="22" height="1"/><rect x="167" y="434" width="22" height="6"/><rect x="202" y="416" width="22" height="24"/><rect x="237" y="372" width="22" height="68"/><rect x="272" y="309" width="22" height="131"/><rect x="307" y="265" width="22" height="175"/><rect x="342" y="287" width="22" height="153"/><rect x="377" y="361" width="22" height="79"/><rect x="412" y="421" width="22" height="19"/>
+</g>
+<text x="318" y="255" font-size="14" text-anchor="middle" fill="#1f6feb">0,267</text>
+<g font-size="14" text-anchor="middle" fill="#222">
+<text x="73" y="460">0</text><text x="108" y="460">1</text><text x="143" y="460">2</text><text x="178" y="460">3</text><text x="213" y="460">4</text><text x="248" y="460">5</text><text x="283" y="460">6</text><text x="318" y="460">7</text><text x="353" y="460">8</text><text x="388" y="460">9</text><text x="423" y="460">10</text>
+</g>
+<text x="255" y="490" font-size="16" text-anchor="middle" fill="#1f6feb">suma de las 11 barras = 1</text>
+<text x="255" y="514" font-size="14" text-anchor="middle" fill="#555">número de caras y</text>
+<line x1="550" y1="440" x2="940" y2="440" stroke="#333" stroke-width="2"/>
+<polyline points="550,440 589,440 628,439 667,436 706,423 745,394 784,355 823,335 862,361 901,417 940,440" fill="none" stroke="#b3261e" stroke-width="4"/>
+<g font-size="14" text-anchor="middle" fill="#222">
+<text x="550" y="460">0,0</text><text x="667" y="460">0,3</text><text x="745" y="460">0,5</text><text x="823" y="460">0,7</text><text x="940" y="460">1,0</text>
+</g>
+<line x1="823" y1="440" x2="823" y2="315" stroke="#b3261e" stroke-width="2" stroke-dasharray="5 5"/>
+<text x="735" y="300" font-size="14" fill="#b3261e">máximo en θ = 0,7</text>
+<text x="745" y="490" font-size="16" text-anchor="middle" fill="#b3261e">área bajo la curva = 1/11 = 0,091</text>
+<text x="745" y="514" font-size="14" text-anchor="middle" fill="#555">valor supuesto θ</text>
+</svg>

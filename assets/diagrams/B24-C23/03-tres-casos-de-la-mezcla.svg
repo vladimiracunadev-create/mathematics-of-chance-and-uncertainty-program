@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Tres corridas sobre una mezcla de dos modos y lo que dicen los diagnósticos</title>
+<desc>Tres tarjetas. Inicios en ambos modos con paso 1: R-hat 6,437, ESS 2,0, media estimada -0,049 y probabilidad de x positivo 0,500, un acierto casual. Todas las cadenas en el modo -6: R-hat 1,004, ESS 1008,2, media -6,032 y probabilidad 0,000, un error que el R-hat no detecta. Paso 9: R-hat 1,004, ESS 562,7, media -0,076 y probabilidad 0,491, una corrida aceptable.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Mezcla de dos modos: media verdadera 0, P(x > 0) verdadera 0,5</text>
+<rect x="30" y="80" width="300" height="360" rx="12" fill="#fee2e2" stroke="#334155" stroke-width="2"/>
+<text x="180" y="112" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Caso A</text>
+<text x="180" y="140" font-size="15" text-anchor="middle" fill="#0f172a">inicios en ambos modos,</text>
+<text x="180" y="162" font-size="15" text-anchor="middle" fill="#0f172a">paso 1</text>
+<text x="180" y="212" font-size="17" text-anchor="middle" fill="#0f172a">R-hat = 6,437</text>
+<text x="180" y="244" font-size="17" text-anchor="middle" fill="#0f172a">ESS = 2,0</text>
+<text x="180" y="276" font-size="17" text-anchor="middle" fill="#0f172a">media = -0,049</text>
+<text x="180" y="308" font-size="17" text-anchor="middle" fill="#0f172a">P(x > 0) = 0,500</text>
+<text x="180" y="360" font-size="15" text-anchor="middle" fill="#0f172a">Las cifras finales aciertan</text>
+<text x="180" y="382" font-size="15" text-anchor="middle" fill="#0f172a">por casualidad; R-hat alerta</text>
+<text x="180" y="404" font-size="15" text-anchor="middle" fill="#0f172a">de que no se pueden usar</text>
+<rect x="350" y="80" width="300" height="360" rx="12" fill="#fef3c7" stroke="#334155" stroke-width="2"/>
+<text x="500" y="112" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Caso B</text>
+<text x="500" y="140" font-size="15" text-anchor="middle" fill="#0f172a">todas en el modo -6,</text>
+<text x="500" y="162" font-size="15" text-anchor="middle" fill="#0f172a">paso 1</text>
+<text x="500" y="212" font-size="17" text-anchor="middle" fill="#0f172a">R-hat = 1,004</text>
+<text x="500" y="244" font-size="17" text-anchor="middle" fill="#0f172a">ESS = 1008,2</text>
+<text x="500" y="276" font-size="17" text-anchor="middle" fill="#0f172a">media = -6,032</text>
+<text x="500" y="308" font-size="17" text-anchor="middle" fill="#0f172a">P(x > 0) = 0,000</text>
+<text x="500" y="360" font-size="15" text-anchor="middle" fill="#0f172a">Diagnósticos impecables y</text>
+<text x="500" y="382" font-size="15" text-anchor="middle" fill="#0f172a">resultado falso: nadie vio</text>
+<text x="500" y="404" font-size="15" text-anchor="middle" fill="#0f172a">el segundo modo</text>
+<rect x="670" y="80" width="300" height="360" rx="12" fill="#dcfce7" stroke="#334155" stroke-width="2"/>
+<text x="820" y="112" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Caso C</text>
+<text x="820" y="140" font-size="15" text-anchor="middle" fill="#0f172a">inicios en ambos modos,</text>
+<text x="820" y="162" font-size="15" text-anchor="middle" fill="#0f172a">paso 9</text>
+<text x="820" y="212" font-size="17" text-anchor="middle" fill="#0f172a">R-hat = 1,004</text>
+<text x="820" y="244" font-size="17" text-anchor="middle" fill="#0f172a">ESS = 562,7</text>
+<text x="820" y="276" font-size="17" text-anchor="middle" fill="#0f172a">media = -0,076</text>
+<text x="820" y="308" font-size="17" text-anchor="middle" fill="#0f172a">P(x > 0) = 0,491</text>
+<text x="820" y="360" font-size="15" text-anchor="middle" fill="#0f172a">Las cadenas saltan entre</text>
+<text x="820" y="382" font-size="15" text-anchor="middle" fill="#0f172a">modos, aceptación 0,204:</text>
+<text x="820" y="404" font-size="15" text-anchor="middle" fill="#0f172a">corrida utilizable</text>
+<text x="500" y="486" font-size="16" text-anchor="middle" fill="#0f172a">Un R-hat cercano a 1 es necesario, no suficiente: solo detecta desacuerdo entre cadenas</text>
+<text x="500" y="514" font-size="16" text-anchor="middle" fill="#0f172a">Para sospechar de modos ocultos hay que iniciar desde puntos dispersos</text>
+</svg>

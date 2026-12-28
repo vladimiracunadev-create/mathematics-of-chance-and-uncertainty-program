@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Normal-normal: la posterior queda entre la prior y los datos</title>
+<desc>Tres campanas sobre la media desconocida de un tiempo de espera en minutos. La prior es normal con media 10 y desviación 2. La verosimilitud de cinco medidas tiene media 11,8 y desviación 1,342. La posterior tiene media 11,241 y desviación 1,114, y es la más estrecha.</desc>
+<rect width="1000" height="560" fill="#fbfaf5"/>
+<text x="500" y="38" font-size="22" text-anchor="middle" font-weight="bold" fill="#2b2b2b">La media posterior es un promedio ponderado por precisión</text>
+<line x1="90" y1="470" x2="910" y2="470" stroke="#333" stroke-width="2"/>
+<g font-size="15" text-anchor="middle" fill="#222">
+<line x1="90" y1="470" x2="90" y2="477" stroke="#333" stroke-width="2"/><text x="90" y="497">4</text>
+<line x1="207" y1="470" x2="207" y2="477" stroke="#333" stroke-width="2"/><text x="207" y="497">6</text>
+<line x1="324" y1="470" x2="324" y2="477" stroke="#333" stroke-width="2"/><text x="324" y="497">8</text>
+<line x1="441" y1="470" x2="441" y2="477" stroke="#333" stroke-width="2"/><text x="441" y="497">10</text>
+<line x1="559" y1="470" x2="559" y2="477" stroke="#333" stroke-width="2"/><text x="559" y="497">12</text>
+<line x1="676" y1="470" x2="676" y2="477" stroke="#333" stroke-width="2"/><text x="676" y="497">14</text>
+<line x1="793" y1="470" x2="793" y2="477" stroke="#333" stroke-width="2"/><text x="793" y="497">16</text>
+<line x1="910" y1="470" x2="910" y2="477" stroke="#333" stroke-width="2"/><text x="910" y="497">18</text>
+</g>
+<text x="500" y="525" font-size="16" text-anchor="middle" fill="#222">μ = media del tiempo de espera, en minutos</text>
+<polyline points="90,468 105,468 119,467 134,466 149,464 163,462 178,459 192,455 207,451 222,446 236,440 251,433 266,425 280,416 295,406 310,396 324,385 339,375 354,365 368,355 383,347 398,340 412,335 427,331 441,330 456,331 471,335 485,340 500,347 515,355 529,365 544,375 559,385 573,396 588,406 602,416 617,425 632,433 646,440 661,446 676,451 690,455 705,459 720,462 734,464 749,466 764,467 778,468 793,468 808,469 822,469 837,470 910,470" fill="none" stroke="#1f6feb" stroke-width="4"/>
+<polyline points="90,470 266,470 280,469 295,469 310,468 324,466 339,464 354,460 368,454 383,446 398,436 412,422 427,405 441,385 456,363 471,340 485,317 500,296 515,279 529,267 544,262 559,264 573,273 588,288 602,308 617,330 632,354 646,377 661,398 676,416 690,431 705,443 720,451 734,458 749,462 764,465 778,467 793,468 808,469 822,470 910,470" fill="none" stroke="#b3261e" stroke-width="4" stroke-dasharray="10 6"/>
+<polyline points="90,470 280,470 295,469 310,468 324,466 339,463 354,458 368,449 383,437 398,419 412,396 427,368 441,335 456,301 471,269 485,243 500,225 515,219 529,226 544,244 559,271 573,304 588,338 602,370 617,398 632,421 646,438 661,450 676,458 690,463 705,467 720,468 734,469 749,470 910,470" fill="none" stroke="#1b6e3c" stroke-width="5"/>
+<text x="100" y="300" font-size="17" font-weight="bold" fill="#1f6feb">Prior N(10; 2)</text>
+<text x="100" y="322" font-size="14" fill="#1f6feb">pesa 31 % en la media final</text>
+<text x="700" y="330" font-size="17" font-weight="bold" fill="#b3261e">Datos: media 11,8</text>
+<text x="700" y="352" font-size="14" fill="#b3261e">error de la media 1,342</text>
+<text x="700" y="374" font-size="14" fill="#b3261e">pesan 69 %</text>
+<text x="330" y="185" font-size="17" font-weight="bold" fill="#1b6e3c">Posterior N(11,241; 1,114)</text>
+<text x="330" y="207" font-size="14" fill="#1b6e3c">la más estrecha de las tres</text>
+<text x="500" y="90" font-size="15" text-anchor="middle" fill="#555">Cinco tiempos ficticios: 12, 9, 14, 11 y 13 minutos, con σ = 3 conocida</text>
+</svg>

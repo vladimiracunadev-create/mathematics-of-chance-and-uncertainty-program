@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Error máximo de energía según el tamaño de paso</title>
+<desc>Cuatro barras en escala logarítmica con el error máximo de energía del método salto de rana en una trayectoria de tiempo total cuatro: 0,00203 con paso 0,05; 0,00808 con 0,10; 0,03902 con 0,20 y 0,62658 con 0,40. El límite de estabilidad de este objetivo es 0,447.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Error máximo de energía en una trayectoria de tiempo 4</text>
+<line x1="150" y1="440" x2="880" y2="440" stroke="#334155" stroke-width="2"/>
+<line x1="150" y1="130" x2="150" y2="440" stroke="#334155" stroke-width="2"/>
+<text x="140" y="445" font-size="14" text-anchor="end" fill="#0f172a">0,001</text>
+<text x="140" y="345" font-size="14" text-anchor="end" fill="#0f172a">0,01</text>
+<text x="140" y="245" font-size="14" text-anchor="end" fill="#0f172a">0,1</text>
+<text x="140" y="145" font-size="14" text-anchor="end" fill="#0f172a">1</text>
+<line x1="150" y1="340" x2="880" y2="340" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="6 6"/>
+<line x1="150" y1="240" x2="880" y2="240" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="6 6"/>
+<line x1="150" y1="140" x2="880" y2="140" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="6 6"/>
+<rect x="200" y="409" width="110" height="31" fill="#16a34a" stroke="#334155" stroke-width="1.5"/>
+<text x="255" y="401" font-size="15" text-anchor="middle" fill="#0f172a">0,00203</text>
+<text x="255" y="468" font-size="16" text-anchor="middle" fill="#0f172a">eps 0,05</text>
+<rect x="360" y="349" width="110" height="91" fill="#16a34a" stroke="#334155" stroke-width="1.5"/>
+<text x="415" y="341" font-size="15" text-anchor="middle" fill="#0f172a">0,00808</text>
+<text x="415" y="468" font-size="16" text-anchor="middle" fill="#0f172a">eps 0,10</text>
+<rect x="520" y="281" width="110" height="159" fill="#f59e0b" stroke="#334155" stroke-width="1.5"/>
+<text x="575" y="273" font-size="15" text-anchor="middle" fill="#0f172a">0,03902</text>
+<text x="575" y="468" font-size="16" text-anchor="middle" fill="#0f172a">eps 0,20</text>
+<rect x="680" y="160" width="110" height="280" fill="#dc2626" stroke="#334155" stroke-width="1.5"/>
+<text x="735" y="152" font-size="15" text-anchor="middle" fill="#0f172a">0,62658</text>
+<text x="735" y="468" font-size="16" text-anchor="middle" fill="#0f172a">eps 0,40</text>
+<text x="515" y="500" font-size="16" text-anchor="middle" fill="#0f172a">Tamaño de paso eps (escala vertical logarítmica, error = máximo de |H - H0|)</text>
+<text x="515" y="528" font-size="16" text-anchor="middle" fill="#0f172a">Duplicar el paso multiplica el error por unos 4 y luego por mucho más al acercarse a 0,447</text>
+</svg>

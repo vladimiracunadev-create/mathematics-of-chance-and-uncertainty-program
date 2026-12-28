@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Posterior de theta con siete éxitos en diez según seis priors</title>
+<desc>Seis filas con la media posterior y el intervalo central del 90 por ciento. Beta(1,1): media 0,6667, intervalo 0,436 a 0,865. Jeffreys Beta(0,5;0,5): 0,6818, 0,442 a 0,883. Beta(2,2): 0,6429, 0,427 a 0,834. Beta(10,10): 0,5667, 0,417 a 0,711. Beta(1,9) escéptica: 0,4000, 0,230 a 0,582. Beta(9,1) optimista: 0,8000, 0,641 a 0,925. Una línea vertical marca la proporción observada, 0,7.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">7 éxitos en 10: media e intervalo del 90 % según la prior</text>
+<line x1="300" y1="80" x2="300" y2="440" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="580" y1="80" x2="580" y2="440" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="860" y1="80" x2="860" y2="440" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="440" y1="80" x2="440" y2="440" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="720" y1="80" x2="720" y2="440" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="692" y1="75" x2="692" y2="445" stroke="#0f172a" stroke-width="2.5" stroke-dasharray="8 6"/>
+<text x="692" y="68" font-size="15" text-anchor="middle" fill="#0f172a">proporción observada 0,7</text>
+<line x1="300" y1="440" x2="860" y2="440" stroke="#334155" stroke-width="2"/>
+<text x="300" y="466" font-size="15" text-anchor="middle" fill="#0f172a">0,0</text>
+<text x="440" y="466" font-size="15" text-anchor="middle" fill="#0f172a">0,25</text>
+<text x="580" y="466" font-size="15" text-anchor="middle" fill="#0f172a">0,5</text>
+<text x="720" y="466" font-size="15" text-anchor="middle" fill="#0f172a">0,75</text>
+<text x="860" y="466" font-size="15" text-anchor="middle" fill="#0f172a">1,0</text>
+<text x="30" y="115" font-size="16" fill="#0f172a">Beta(1, 1) plana</text>
+<line x1="544" y1="110" x2="784" y2="110" stroke="#15803d" stroke-width="6"/>
+<circle cx="673" cy="110" r="8" fill="#16a34a" stroke="#334155" stroke-width="2"/>
+<text x="30" y="175" font-size="16" fill="#0f172a">Beta(0,5; 0,5) Jeffreys</text>
+<line x1="548" y1="170" x2="794" y2="170" stroke="#15803d" stroke-width="6"/>
+<circle cx="682" cy="170" r="8" fill="#16a34a" stroke="#334155" stroke-width="2"/>
+<text x="30" y="235" font-size="16" fill="#0f172a">Beta(2, 2) suave</text>
+<line x1="539" y1="230" x2="767" y2="230" stroke="#15803d" stroke-width="6"/>
+<circle cx="660" cy="230" r="8" fill="#16a34a" stroke="#334155" stroke-width="2"/>
+<text x="30" y="295" font-size="16" fill="#0f172a">Beta(10, 10) centrada</text>
+<line x1="534" y1="290" x2="698" y2="290" stroke="#b45309" stroke-width="6"/>
+<circle cx="617" cy="290" r="8" fill="#f59e0b" stroke="#334155" stroke-width="2"/>
+<text x="30" y="355" font-size="16" fill="#0f172a">Beta(1, 9) escéptica</text>
+<line x1="429" y1="350" x2="626" y2="350" stroke="#b91c1c" stroke-width="6"/>
+<circle cx="524" cy="350" r="8" fill="#dc2626" stroke="#334155" stroke-width="2"/>
+<text x="30" y="415" font-size="16" fill="#0f172a">Beta(9, 1) optimista</text>
+<line x1="659" y1="410" x2="818" y2="410" stroke="#1d4ed8" stroke-width="6"/>
+<circle cx="748" cy="410" r="8" fill="#3b82f6" stroke="#334155" stroke-width="2"/>
+<text x="500" y="506" font-size="16" text-anchor="middle" fill="#0f172a">Con 10 datos, la prior mueve la media entre 0,40 y 0,80: la conclusión depende de ella</text>
+<text x="500" y="532" font-size="15" text-anchor="middle" fill="#0f172a">Punto: media posterior. Segmento: intervalo central del 90 %.</text>
+</svg>

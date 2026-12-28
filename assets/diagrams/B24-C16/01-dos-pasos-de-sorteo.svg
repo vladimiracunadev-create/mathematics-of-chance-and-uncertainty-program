@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cómo se simula la posterior predictiva en dos pasos</title>
+<desc>Cinco cajas en cadena: datos observados, posterior de theta, sortear un theta, simular un dato nuevo con ese theta y acumular los datos simulados en un histograma. Una flecha de retorno indica que el ciclo se repite muchas veces.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="44" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Predecir = mezclar todos los θ plausibles</text>
+<rect x="30" y="110" width="170" height="130" rx="10" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="115" y="140" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">1. Datos</text>
+<text x="115" y="170" font-size="15" text-anchor="middle" fill="#0f172a">y = 7 de n = 10</text>
+<text x="115" y="195" font-size="15" text-anchor="middle" fill="#0f172a">más la prior</text>
+<text x="115" y="220" font-size="15" text-anchor="middle" fill="#0f172a">Beta(2, 2)</text>
+<rect x="225" y="110" width="170" height="130" rx="10" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="310" y="140" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">2. Posterior</text>
+<text x="310" y="170" font-size="15" text-anchor="middle" fill="#0f172a">θ | y ~ Beta(9, 5)</text>
+<text x="310" y="195" font-size="15" text-anchor="middle" fill="#0f172a">media 0,643</text>
+<text x="310" y="220" font-size="15" text-anchor="middle" fill="#0f172a">no es un punto</text>
+<rect x="420" y="110" width="170" height="130" rx="10" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="505" y="140" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">3. Sortear θ</text>
+<text x="505" y="170" font-size="15" text-anchor="middle" fill="#0f172a">Un valor de la</text>
+<text x="505" y="195" font-size="15" text-anchor="middle" fill="#0f172a">posterior, por ejemplo</text>
+<text x="505" y="220" font-size="15" text-anchor="middle" fill="#0f172a">θ = 0,71</text>
+<rect x="615" y="110" width="170" height="130" rx="10" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="700" y="140" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">4. Simular</text>
+<text x="700" y="170" font-size="15" text-anchor="middle" fill="#0f172a">y nuevo con</text>
+<text x="700" y="195" font-size="15" text-anchor="middle" fill="#0f172a">Binomial(5, θ)</text>
+<text x="700" y="220" font-size="15" text-anchor="middle" fill="#0f172a">con ese θ</text>
+<rect x="810" y="110" width="170" height="130" rx="10" fill="#e9d5ff" stroke="#334155" stroke-width="2"/>
+<text x="895" y="140" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">5. Acumular</text>
+<text x="895" y="170" font-size="15" text-anchor="middle" fill="#0f172a">Contar cuántas</text>
+<text x="895" y="195" font-size="15" text-anchor="middle" fill="#0f172a">veces sale cada</text>
+<text x="895" y="220" font-size="15" text-anchor="middle" fill="#0f172a">valor de y nuevo</text>
+<line x1="200" y1="175" x2="223" y2="175" stroke="#0f172a" stroke-width="3"/><polygon points="223,175 212,169 212,181" fill="#0f172a"/>
+<line x1="395" y1="175" x2="418" y2="175" stroke="#0f172a" stroke-width="3"/><polygon points="418,175 407,169 407,181" fill="#0f172a"/>
+<line x1="590" y1="175" x2="613" y2="175" stroke="#0f172a" stroke-width="3"/><polygon points="613,175 602,169 602,181" fill="#0f172a"/>
+<line x1="785" y1="175" x2="808" y2="175" stroke="#0f172a" stroke-width="3"/><polygon points="808,175 797,169 797,181" fill="#0f172a"/>
+<polyline points="895,240 895,310 505,310 505,242" fill="none" stroke="#0f172a" stroke-width="3" stroke-dasharray="10 6"/>
+<polygon points="505,242 499,254 511,254" fill="#0f172a"/>
+<text x="700" y="298" font-size="16" text-anchor="middle" fill="#0f172a">Repetir 20 000 veces (pasos 3 a 5)</text>
+<rect x="100" y="360" width="800" height="150" rx="10" fill="#ffffff" stroke="#475569" stroke-width="2"/>
+<text x="500" y="394" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Qué se obtiene</text>
+<text x="500" y="424" font-size="15" text-anchor="middle" fill="#0f172a">Las frecuencias aproximan la predictiva exacta: 0,015 / 0,073 / 0,188 / 0,291 / 0,284 / 0,149.</text>
+<text x="500" y="452" font-size="15" text-anchor="middle" fill="#0f172a">Incluye dos fuentes de variación: la incertidumbre sobre θ (paso 3)</text>
+<text x="500" y="478" font-size="15" text-anchor="middle" fill="#0f172a">y el azar propio del dato nuevo (paso 4).</text>
+</svg>

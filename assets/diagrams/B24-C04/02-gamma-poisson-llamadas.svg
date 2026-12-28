@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Gamma-Poisson: la tasa de llamadas antes y después de cinco horas</title>
+<desc>Dos curvas sobre la tasa de llamadas por hora. La prior Gamma(4,1) es ancha, con media 4 y desviación 2. La posterior Gamma(24,6) tras cinco horas con 20 llamadas es más estrecha, con media 4 y desviación 0,816.</desc>
+<rect width="1000" height="560" fill="#fbfaf5"/>
+<text x="500" y="38" font-size="22" text-anchor="middle" font-weight="bold" fill="#2b2b2b">Cinco horas de llamadas estrechan la tasa</text>
+<line x1="90" y1="470" x2="910" y2="470" stroke="#333" stroke-width="2"/>
+<line x1="90" y1="470" x2="90" y2="120" stroke="#333" stroke-width="2"/>
+<g font-size="15" text-anchor="middle" fill="#222">
+<line x1="90" y1="470" x2="90" y2="477" stroke="#333" stroke-width="2"/><text x="90" y="497">0</text>
+<line x1="254" y1="470" x2="254" y2="477" stroke="#333" stroke-width="2"/><text x="254" y="497">2</text>
+<line x1="418" y1="470" x2="418" y2="477" stroke="#333" stroke-width="2"/><text x="418" y="497">4</text>
+<line x1="582" y1="470" x2="582" y2="477" stroke="#333" stroke-width="2"/><text x="582" y="497">6</text>
+<line x1="746" y1="470" x2="746" y2="477" stroke="#333" stroke-width="2"/><text x="746" y="497">8</text>
+<line x1="910" y1="470" x2="910" y2="477" stroke="#333" stroke-width="2"/><text x="910" y="497">10</text>
+</g>
+<text x="500" y="525" font-size="16" text-anchor="middle" fill="#222">λ = llamadas por hora</text>
+<text x="40" y="300" font-size="16" text-anchor="middle" fill="#222" transform="rotate(-90 40 300)">densidad</text>
+<polyline points="90,470 110,469 131,462 152,450 172,433 192,414 213,395 234,377 254,362 274,350 295,342 316,337 336,336 356,337 377,341 398,346 418,353 438,360 459,369 480,377 500,386 520,394 541,402 562,409 582,416 602,423 623,429 644,434 664,439 684,443 705,447 726,450 746,453 766,455 787,458 808,459 828,461 848,462 869,464 890,465 910,465" fill="none" stroke="#1f6feb" stroke-width="4"/>
+<polyline points="90,470 234,470 254,464 274,451 295,422 316,374 336,312 356,248 377,198 398,173 418,178 438,207 459,252 480,301 500,347 520,386 541,415 562,436 582,450 602,459 623,464 644,467 664,468 684,469 705,470 910,470" fill="none" stroke="#1b6e3c" stroke-width="5"/>
+<line x1="418" y1="470" x2="418" y2="150" stroke="#555" stroke-width="2" stroke-dasharray="5 5"/>
+<text x="430" y="150" font-size="14" fill="#555">media 4 en ambas</text>
+<text x="600" y="330" font-size="17" font-weight="bold" fill="#1f6feb">Prior Gamma(4,1)</text>
+<text x="600" y="352" font-size="14" fill="#1f6feb">media 4, desviación 2,000</text>
+<text x="500" y="215" font-size="17" font-weight="bold" fill="#1b6e3c">Posterior Gamma(24,6)</text>
+<text x="500" y="237" font-size="14" fill="#1b6e3c">media 4, desviación 0,816</text>
+<text x="500" y="90" font-size="15" text-anchor="middle" fill="#555">Datos: 3, 5, 4, 6 y 2 llamadas en cinco horas (ficticios)</text>
+</svg>

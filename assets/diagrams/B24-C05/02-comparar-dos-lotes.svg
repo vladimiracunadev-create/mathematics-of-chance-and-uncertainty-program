@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Comparar dos lotes con posteriors beta</title>
+<desc>Dos curvas posteriores. El lote A, con 18 éxitos en 30 y prior plana, tiene posterior Beta(19,13) con media 0,594. El lote B, con 12 en 30, tiene posterior Beta(13,19) con media 0,406. La probabilidad de que la tasa del lote A supere la del B es 0,937.</desc>
+<rect width="1000" height="560" fill="#fbfaf5"/>
+<text x="500" y="38" font-size="22" text-anchor="middle" font-weight="bold" fill="#2b2b2b">Dos lotes, dos posteriors, una pregunta directa</text>
+<line x1="90" y1="450" x2="910" y2="450" stroke="#333" stroke-width="2"/>
+<g font-size="15" text-anchor="middle" fill="#222">
+<line x1="90" y1="450" x2="90" y2="457" stroke="#333" stroke-width="2"/><text x="90" y="477">0,0</text>
+<line x1="254" y1="450" x2="254" y2="457" stroke="#333" stroke-width="2"/><text x="254" y="477">0,2</text>
+<line x1="418" y1="450" x2="418" y2="457" stroke="#333" stroke-width="2"/><text x="418" y="477">0,4</text>
+<line x1="582" y1="450" x2="582" y2="457" stroke="#333" stroke-width="2"/><text x="582" y="477">0,6</text>
+<line x1="746" y1="450" x2="746" y2="457" stroke="#333" stroke-width="2"/><text x="746" y="477">0,8</text>
+<line x1="910" y1="450" x2="910" y2="457" stroke="#333" stroke-width="2"/><text x="910" y="477">1,0</text>
+</g>
+<text x="500" y="508" font-size="16" text-anchor="middle" fill="#222">θ = tasa de éxito del lote</text>
+<polyline points="90,450 320,450 336,449 352,448 369,446 385,442 402,436 418,426 434,411 451,392 467,366 484,335 500,300 516,264 533,230 549,202 566,183 582,176 598,183 615,203 631,233 648,271 664,311 680,349 697,382 713,408 730,426 746,438 762,445 779,448 795,449 812,450 910,450" fill="none" stroke="#1f6feb" stroke-width="5"/>
+<polyline points="90,450 188,450 205,449 221,448 238,445 254,438 270,426 287,408 303,382 320,349 336,311 352,271 369,233 385,203 402,183 418,176 434,183 451,202 467,230 484,264 500,300 516,335 533,366 549,392 566,411 582,426 598,436 615,442 631,446 648,448 664,449 680,450 910,450" fill="none" stroke="#b3261e" stroke-width="5" stroke-dasharray="10 6"/>
+<text x="640" y="170" font-size="18" font-weight="bold" fill="#1f6feb">Lote A: 18 de 30</text>
+<text x="640" y="192" font-size="15" fill="#1f6feb">Beta(19,13), media 0,594</text>
+<text x="120" y="170" font-size="18" font-weight="bold" fill="#b3261e">Lote B: 12 de 30</text>
+<text x="120" y="192" font-size="15" fill="#b3261e">Beta(13,19), media 0,406</text>
+<text x="500" y="90" font-size="17" text-anchor="middle" font-weight="bold" fill="#222">P(θA &gt; θB) = 0,937 · diferencia media 0,188</text>
+<text x="500" y="114" font-size="15" text-anchor="middle" fill="#555">intervalo del 90 % para la diferencia: de −0,014 a 0,384</text>
+</svg>

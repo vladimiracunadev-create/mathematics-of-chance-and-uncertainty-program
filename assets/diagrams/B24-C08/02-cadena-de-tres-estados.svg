@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cadena de Markov de tres estados y su distribución estacionaria</title>
+<desc>Tres estados en fila con las probabilidades de transición entre vecinos y de quedarse en el sitio. Debajo, la distribución tras 1, 2, 5 y 30 pasos, que converge a un cuarto, un medio y un cuarto.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Una cadena que olvida de dónde partió</text>
+<circle cx="200" cy="150" r="55" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<circle cx="500" cy="150" r="55" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<circle cx="800" cy="150" r="55" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="200" y="158" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Estado 1</text>
+<text x="500" y="158" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Estado 2</text>
+<text x="800" y="158" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Estado 3</text>
+<path d="M255 135 L443 135" stroke="#334155" stroke-width="2.5"/>
+<polygon points="443,128 457,135 443,142" fill="#334155"/>
+<path d="M445 165 L257 165" stroke="#334155" stroke-width="2.5"/>
+<polygon points="257,158 243,165 257,172" fill="#334155"/>
+<path d="M555 135 L743 135" stroke="#334155" stroke-width="2.5"/>
+<polygon points="743,128 757,135 743,142" fill="#334155"/>
+<path d="M745 165 L557 165" stroke="#334155" stroke-width="2.5"/>
+<polygon points="557,158 543,165 557,172" fill="#334155"/>
+<text x="350" y="122" font-size="16" text-anchor="middle" fill="#0f172a">0,50</text>
+<text x="350" y="192" font-size="16" text-anchor="middle" fill="#0f172a">0,25</text>
+<text x="650" y="122" font-size="16" text-anchor="middle" fill="#0f172a">0,25</text>
+<text x="650" y="192" font-size="16" text-anchor="middle" fill="#0f172a">0,50</text>
+<text x="200" y="245" font-size="16" text-anchor="middle" fill="#0f172a">se queda: 0,50</text>
+<text x="500" y="245" font-size="16" text-anchor="middle" fill="#0f172a">se queda: 0,50</text>
+<text x="800" y="245" font-size="16" text-anchor="middle" fill="#0f172a">se queda: 0,50</text>
+<text x="500" y="295" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Distribución de la cadena si parte del estado 1</text>
+<rect x="60" y="315" width="880" height="215" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="90" y="355" font-size="18" fill="#0f172a" font-weight="bold">Paso</text>
+<text x="330" y="355" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Estado 1</text>
+<text x="530" y="355" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Estado 2</text>
+<text x="730" y="355" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Estado 3</text>
+<text x="90" y="395" font-size="18" fill="#0f172a">1</text>
+<text x="330" y="395" font-size="18" text-anchor="middle" fill="#0f172a">0,5000</text>
+<text x="530" y="395" font-size="18" text-anchor="middle" fill="#0f172a">0,5000</text>
+<text x="730" y="395" font-size="18" text-anchor="middle" fill="#0f172a">0,0000</text>
+<text x="90" y="430" font-size="18" fill="#0f172a">2</text>
+<text x="330" y="430" font-size="18" text-anchor="middle" fill="#0f172a">0,3750</text>
+<text x="530" y="430" font-size="18" text-anchor="middle" fill="#0f172a">0,5000</text>
+<text x="730" y="430" font-size="18" text-anchor="middle" fill="#0f172a">0,1250</text>
+<text x="90" y="465" font-size="18" fill="#0f172a">5</text>
+<text x="330" y="465" font-size="18" text-anchor="middle" fill="#0f172a">0,2656</text>
+<text x="530" y="465" font-size="18" text-anchor="middle" fill="#0f172a">0,5000</text>
+<text x="730" y="465" font-size="18" text-anchor="middle" fill="#0f172a">0,2344</text>
+<text x="90" y="500" font-size="18" fill="#0f172a" font-weight="bold">30</text>
+<text x="330" y="500" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">0,2500</text>
+<text x="530" y="500" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">0,5000</text>
+<text x="730" y="500" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">0,2500</text>
+</svg>

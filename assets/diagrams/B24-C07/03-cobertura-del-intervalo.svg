@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Cobertura del intervalo creíble del 95 por ciento con veinte ensayos</title>
+<desc>Cinco barras con la proporción de veces que el intervalo creíble central del 95 por ciento, con prior plana y veinte ensayos, contiene el valor verdadero. Con theta fijo en 0,1, 0,5 y 0,9 la cobertura es 0,957, 0,959 y 0,957. Con theta fijo en 0,99 baja a 0,818. Con theta sorteado de la prior vale 0,951.</desc>
+<rect width="1000" height="560" fill="#fbfaf5"/>
+<text x="500" y="36" font-size="22" text-anchor="middle" font-weight="bold" fill="#2b2b2b">Un intervalo del 95 % no acierta el 95 % de las veces en todo caso</text>
+<text x="500" y="64" font-size="15" text-anchor="middle" fill="#555">Proporción de repeticiones en que el intervalo contiene al valor verdadero</text>
+<line x1="90" y1="450" x2="910" y2="450" stroke="#333" stroke-width="2"/>
+<line x1="90" y1="165" x2="910" y2="165" stroke="#999" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="80" y="170" font-size="14" text-anchor="end" fill="#555">0,95</text>
+<text x="80" y="454" font-size="14" text-anchor="end" fill="#555">0</text>
+<text x="80" y="155" font-size="14" text-anchor="end" fill="#555">1</text>
+<rect x="130" y="163" width="100" height="287" fill="#1f6feb"/>
+<rect x="290" y="162" width="100" height="288" fill="#1f6feb"/>
+<rect x="450" y="163" width="100" height="287" fill="#1f6feb"/>
+<rect x="610" y="205" width="100" height="245" fill="#b3261e"/>
+<rect x="770" y="165" width="100" height="285" fill="#1b6e3c"/>
+<g font-size="17" font-weight="bold" text-anchor="middle">
+<text x="180" y="150" fill="#1f6feb">0,957</text><text x="340" y="150" fill="#1f6feb">0,959</text><text x="500" y="150" fill="#1f6feb">0,957</text><text x="660" y="192" fill="#b3261e">0,818</text><text x="820" y="150" fill="#1b6e3c">0,951</text>
+</g>
+<g font-size="16" text-anchor="middle" fill="#222">
+<text x="180" y="478">θ = 0,1</text><text x="340" y="478">θ = 0,5</text><text x="500" y="478">θ = 0,9</text><text x="660" y="478">θ = 0,99</text><text x="820" y="478">θ de la prior</text>
+</g>
+<text x="500" y="515" font-size="15" text-anchor="middle" fill="#555">Los cuatro primeros usan un θ fijo y los datos varían; el último sortea también θ de la prior</text>
+<text x="500" y="540" font-size="15" text-anchor="middle" fill="#555">La garantía del 95 % es exacta en promedio sobre la prior, y aproximada para cada θ fijo</text>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Una iteración de Monte Carlo hamiltoniano</title>
+<desc>Cuatro cajas en secuencia: sortear el momento, integrar L pasos con el método salto de rana, invertir el momento y aceptar o rechazar con la probabilidad dada por el cambio de energía. Una flecha vuelve a la primera caja con la nueva posición.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="44" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Una iteración de HMC, de la posición q a la nueva posición</text>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<rect x="40" y="110" width="200" height="150" rx="12" fill="#dbeafe" stroke="#334155" stroke-width="2"/>
+<text x="140" y="142" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">1. Sortear p</text>
+<text x="140" y="174" font-size="15" text-anchor="middle" fill="#0f172a">Momento nuevo</text>
+<text x="140" y="196" font-size="15" text-anchor="middle" fill="#0f172a">p ~ Normal(0, 1)</text>
+<text x="140" y="218" font-size="15" text-anchor="middle" fill="#0f172a">en cada coordenada</text>
+<text x="140" y="240" font-size="15" text-anchor="middle" fill="#0f172a">independiente de q</text>
+<rect x="280" y="110" width="200" height="150" rx="12" fill="#dcfce7" stroke="#334155" stroke-width="2"/>
+<text x="380" y="142" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">2. L pasos</text>
+<text x="380" y="174" font-size="15" text-anchor="middle" fill="#0f172a">Salto de rana</text>
+<text x="380" y="196" font-size="15" text-anchor="middle" fill="#0f172a">con tamaño eps:</text>
+<text x="380" y="218" font-size="15" text-anchor="middle" fill="#0f172a">mitad de p, paso de q,</text>
+<text x="380" y="240" font-size="15" text-anchor="middle" fill="#0f172a">mitad de p</text>
+<rect x="520" y="110" width="200" height="150" rx="12" fill="#fef3c7" stroke="#334155" stroke-width="2"/>
+<text x="620" y="142" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">3. Invertir p</text>
+<text x="620" y="174" font-size="15" text-anchor="middle" fill="#0f172a">Se cambia el signo</text>
+<text x="620" y="196" font-size="15" text-anchor="middle" fill="#0f172a">del momento final</text>
+<text x="620" y="218" font-size="15" text-anchor="middle" fill="#0f172a">para que la propuesta</text>
+<text x="620" y="240" font-size="15" text-anchor="middle" fill="#0f172a">sea simétrica</text>
+<rect x="760" y="110" width="200" height="150" rx="12" fill="#fce7f3" stroke="#334155" stroke-width="2"/>
+<text x="860" y="142" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">4. Aceptar</text>
+<text x="860" y="174" font-size="15" text-anchor="middle" fill="#0f172a">Con probabilidad</text>
+<text x="860" y="196" font-size="15" text-anchor="middle" fill="#0f172a">min(1, exp(-ΔH))</text>
+<text x="860" y="218" font-size="15" text-anchor="middle" fill="#0f172a">se queda con q'; si no,</text>
+<text x="860" y="240" font-size="15" text-anchor="middle" fill="#0f172a">repite q</text>
+<line x1="240" y1="185" x2="278" y2="185" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<line x1="480" y1="185" x2="518" y2="185" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<line x1="720" y1="185" x2="758" y2="185" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<path d="M860,262 L860,330 L140,330 L140,262" fill="none" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<text x="500" y="318" font-size="16" text-anchor="middle" fill="#0f172a">la posición resultante es el punto de partida de la iteración siguiente</text>
+<rect x="60" y="380" width="880" height="140" rx="12" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="414" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Energía total H(q, p) = U(q) + K(p)</text>
+<text x="500" y="446" font-size="16" text-anchor="middle" fill="#0f172a">U(q) = menos el logaritmo de la densidad posterior (energía potencial)</text>
+<text x="500" y="472" font-size="16" text-anchor="middle" fill="#0f172a">K(p) = p·p / 2 (energía cinética con masa uno)</text>
+<text x="500" y="498" font-size="16" text-anchor="middle" fill="#0f172a">ΔH es el error numérico del integrador; si fuera cero se aceptaría siempre</text>
+</svg>

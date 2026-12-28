@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Simular la distribución predictiva en dos pasos</title>
+<desc>Diagrama de flujo con tres cajas unidas por flechas. Primero se sortea theta de la posterior Beta(9,5). Después se simulan cinco lanzamientos con ese theta. Al repetir doscientas mil veces, las frecuencias coinciden con la fórmula exacta: 0,015, 0,074, 0,183, 0,288, 0,289 y 0,151 frente a 0,015, 0,074, 0,184, 0,289, 0,289 y 0,150.</desc>
+<rect width="1000" height="560" fill="#fbfaf5"/>
+<text x="500" y="38" font-size="22" text-anchor="middle" font-weight="bold" fill="#2b2b2b">Predecir es simular en dos pasos y repetir</text>
+<rect x="40" y="90" width="270" height="130" fill="#e6f4ea" stroke="#1b6e3c" stroke-width="3"/>
+<text x="175" y="125" font-size="18" text-anchor="middle" font-weight="bold" fill="#1b6e3c">Paso 1</text>
+<text x="175" y="155" font-size="16" text-anchor="middle" fill="#222">Sortear θ de la</text>
+<text x="175" y="177" font-size="16" text-anchor="middle" fill="#222">posterior Beta(9,5)</text>
+<text x="175" y="203" font-size="14" text-anchor="middle" fill="#555">por ejemplo θ = 0,71</text>
+<rect x="365" y="90" width="270" height="130" fill="#fff4e0" stroke="#b36b00" stroke-width="3"/>
+<text x="500" y="125" font-size="18" text-anchor="middle" font-weight="bold" fill="#b36b00">Paso 2</text>
+<text x="500" y="155" font-size="16" text-anchor="middle" fill="#222">Con ese θ, simular</text>
+<text x="500" y="177" font-size="16" text-anchor="middle" fill="#222">5 lanzamientos nuevos</text>
+<text x="500" y="203" font-size="14" text-anchor="middle" fill="#555">por ejemplo 4 caras</text>
+<rect x="690" y="90" width="270" height="130" fill="#e8f0fe" stroke="#1f6feb" stroke-width="3"/>
+<text x="825" y="125" font-size="18" text-anchor="middle" font-weight="bold" fill="#1f6feb">Repetir 200.000 veces</text>
+<text x="825" y="155" font-size="16" text-anchor="middle" fill="#222">Contar cuántas veces</text>
+<text x="825" y="177" font-size="16" text-anchor="middle" fill="#222">sale cada número de caras</text>
+<text x="825" y="203" font-size="14" text-anchor="middle" fill="#555">frecuencias = predictiva</text>
+<line x1="312" y1="155" x2="355" y2="155" stroke="#444" stroke-width="3"/><polygon points="365,155 353,148 353,162" fill="#444"/>
+<line x1="637" y1="155" x2="680" y2="155" stroke="#444" stroke-width="3"/><polygon points="690,155 678,148 678,162" fill="#444"/>
+<text x="500" y="285" font-size="18" text-anchor="middle" font-weight="bold" fill="#222">Simulación frente a fórmula exacta</text>
+<g font-size="16" text-anchor="middle" fill="#222">
+<text x="170" y="325" font-weight="bold">Caras</text><text x="300" y="325" font-weight="bold">0</text><text x="400" y="325" font-weight="bold">1</text><text x="500" y="325" font-weight="bold">2</text><text x="600" y="325" font-weight="bold">3</text><text x="700" y="325" font-weight="bold">4</text><text x="800" y="325" font-weight="bold">5</text>
+<text x="170" y="365" fill="#1f6feb">Simulación</text><text x="300" y="365">0,015</text><text x="400" y="365">0,074</text><text x="500" y="365">0,183</text><text x="600" y="365">0,288</text><text x="700" y="365">0,289</text><text x="800" y="365">0,151</text>
+<text x="170" y="405" fill="#1b6e3c">Fórmula exacta</text><text x="300" y="405">0,015</text><text x="400" y="405">0,074</text><text x="500" y="405">0,184</text><text x="600" y="405">0,289</text><text x="700" y="405">0,289</text><text x="800" y="405">0,150</text>
+</g>
+<line x1="90" y1="338" x2="880" y2="338" stroke="#999" stroke-width="2"/>
+<text x="500" y="470" font-size="16" text-anchor="middle" fill="#555">Si se omitiera el paso 1 y se usara siempre θ = 0,643, saldrían 0,006, 0,052, 0,188, 0,339, 0,305 y 0,110</text>
+<text x="500" y="500" font-size="15" text-anchor="middle" fill="#555">La diferencia es la incertidumbre sobre θ que el paso 1 reintroduce</text>
+</svg>

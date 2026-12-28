@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Dos diseños de muestreo con la misma forma de verosimilitud</title>
+<desc>Diagrama con dos cajas de entrada, lanzar diez veces y lanzar hasta la tercera cruz, que producen los mismos datos de siete caras y tres cruces. Ambas flechas llegan a una caja central con la verosimilitud proporcional a theta a la séptima por uno menos theta al cubo, y debajo se muestra que el cociente entre las dos probabilidades vale 3,333 para cualquier theta.</desc>
+<rect width="1000" height="560" fill="#fbfaf5"/>
+<text x="500" y="38" font-size="22" text-anchor="middle" font-weight="bold" fill="#2b2b2b">Cómo se detuvo el experimento no cambia lo que dicen los datos sobre θ</text>
+<rect x="40" y="80" width="400" height="140" fill="#e8f0fe" stroke="#1f6feb" stroke-width="3"/>
+<text x="240" y="115" font-size="18" text-anchor="middle" font-weight="bold" fill="#1f6feb">Diseño A: 10 lanzamientos fijos</text>
+<text x="240" y="147" font-size="15" text-anchor="middle" fill="#222">Se decide n = 10 de antemano</text>
+<text x="240" y="172" font-size="15" text-anchor="middle" fill="#222">Resultado: 7 caras y 3 cruces</text>
+<text x="240" y="200" font-size="15" text-anchor="middle" fill="#1f6feb">P = 120 · θ⁷ (1−θ)³  (binomial)</text>
+<rect x="560" y="80" width="400" height="140" fill="#fdecea" stroke="#b3261e" stroke-width="3"/>
+<text x="760" y="115" font-size="18" text-anchor="middle" font-weight="bold" fill="#b3261e">Diseño B: hasta la 3.ª cruz</text>
+<text x="760" y="147" font-size="15" text-anchor="middle" fill="#222">Se para al ver la tercera cruz</text>
+<text x="760" y="172" font-size="15" text-anchor="middle" fill="#222">Resultado: 7 caras y 3 cruces</text>
+<text x="760" y="200" font-size="15" text-anchor="middle" fill="#b3261e">P = 36 · θ⁷ (1−θ)³  (binomial negativa)</text>
+<line x1="240" y1="220" x2="400" y2="300" stroke="#444" stroke-width="3"/>
+<line x1="760" y1="220" x2="600" y2="300" stroke="#444" stroke-width="3"/>
+<polygon points="400,300 386,290 392,304" fill="#444"/>
+<polygon points="600,300 614,290 608,304" fill="#444"/>
+<rect x="300" y="300" width="400" height="110" fill="#e6f4ea" stroke="#1b6e3c" stroke-width="3"/>
+<text x="500" y="335" font-size="18" text-anchor="middle" font-weight="bold" fill="#1b6e3c">Verosimilitud para θ</text>
+<text x="500" y="368" font-size="20" text-anchor="middle" fill="#1b6e3c">L(θ) ∝ θ⁷ (1−θ)³</text>
+<text x="500" y="396" font-size="15" text-anchor="middle" fill="#222">la misma forma en los dos diseños</text>
+<text x="500" y="448" font-size="17" text-anchor="middle" font-weight="bold" fill="#222">Cociente de las dos probabilidades, 120 / 36</text>
+<text x="500" y="478" font-size="16" text-anchor="middle" fill="#222">θ = 0,3: 3,333     θ = 0,5: 3,333     θ = 0,7: 3,333</text>
+<text x="500" y="512" font-size="15" text-anchor="middle" fill="#555">Una constante que no depende de θ desaparece al normalizar la posterior</text>
+</svg>

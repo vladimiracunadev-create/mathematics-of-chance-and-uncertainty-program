@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Tres posteriors con pocos datos y con muchos datos</title>
+<desc>Dos paneles. A la izquierda, con 7 caras en 10 lanzamientos, las posteriors de las priors Beta(1,1), Beta(2,2) y Beta(20,20) quedan separadas, con medias 0,667, 0,643 y 0,540. A la derecha, con 70 caras en 100 lanzamientos, las posteriors de esas mismas priors quedan casi juntas, con medias 0,696, 0,692 y 0,643.</desc>
+<rect width="1000" height="560" fill="#fbfaf5"/>
+<text x="500" y="34" font-size="22" text-anchor="middle" font-weight="bold" fill="#2b2b2b">Con pocos datos la prior pesa; con muchos, las posteriors se acercan</text>
+<text x="255" y="78" font-size="18" text-anchor="middle" font-weight="bold" fill="#222">7 caras en 10 lanzamientos</text>
+<text x="745" y="78" font-size="18" text-anchor="middle" font-weight="bold" fill="#222">70 caras en 100 lanzamientos</text>
+<line x1="40" y1="470" x2="470" y2="470" stroke="#333" stroke-width="2"/>
+<line x1="530" y1="470" x2="960" y2="470" stroke="#333" stroke-width="2"/>
+<g font-size="15" text-anchor="middle" fill="#222">
+<text x="40" y="494">0,0</text><text x="255" y="494">0,5</text><text x="470" y="494">1,0</text>
+<text x="530" y="494">0,0</text><text x="745" y="494">0,5</text><text x="960" y="494">1,0</text>
+</g>
+<text x="255" y="520" font-size="15" text-anchor="middle" fill="#222">θ</text>
+<text x="745" y="520" font-size="15" text-anchor="middle" fill="#222">θ</text>
+<polyline points="40,470 126,470 137,469 148,469 158,468 169,466 180,464 191,461 201,457 212,451 223,445 234,437 244,428 255,418 266,408 277,397 287,386 298,375 309,366 320,359 330,354 341,353 352,354 363,360 373,369 384,381 395,396 406,413 416,430 427,445 438,457 449,465 459,469 470,470" fill="none" stroke="#1f6feb" stroke-width="4"/>
+<polyline points="40,470 126,470 137,469 148,469 158,468 169,466 180,463 191,460 201,455 212,448 223,440 234,430 244,419 255,407 266,394 277,382 287,370 298,359 309,351 320,347 330,346 341,350 352,358 363,369 373,384 384,401 395,418 406,434 416,448 427,459 438,466 449,469 459,470 470,470" fill="none" stroke="#b3261e" stroke-width="4" stroke-dasharray="10 6"/>
+<polyline points="40,470 158,470 169,469 180,468 191,464 201,455 212,438 223,410 234,370 244,323 255,279 266,251 277,246 287,268 298,309 309,357 320,402 330,434 341,454 352,464 363,468 373,470 470,470" fill="none" stroke="#1b6e3c" stroke-width="5"/>
+<polyline points="530,470 756,470 766,468 777,464 788,450 799,419 810,370 820,318 831,295 842,320 853,378 863,431 874,460 885,468 896,470 960,470" fill="none" stroke="#1f6feb" stroke-width="4"/>
+<polyline points="530,470 756,470 766,468 777,463 788,447 799,413 810,362 820,311 831,294 842,327 853,387 863,438 874,462 885,469 896,470 960,470" fill="none" stroke="#b3261e" stroke-width="4" stroke-dasharray="10 6"/>
+<polyline points="530,470 734,470 745,469 756,467 766,455 777,422 788,361 799,295 810,275 820,321 831,395 842,446 853,465 863,470 960,470" fill="none" stroke="#1b6e3c" stroke-width="5"/>
+<text x="60" y="130" font-size="16" font-weight="bold" fill="#1f6feb">Prior Beta(1,1): media 0,667</text>
+<text x="60" y="154" font-size="16" font-weight="bold" fill="#b3261e">Prior Beta(2,2): media 0,643</text>
+<text x="60" y="178" font-size="16" font-weight="bold" fill="#1b6e3c">Prior Beta(20,20): media 0,540</text>
+<text x="550" y="130" font-size="16" font-weight="bold" fill="#1f6feb">Prior Beta(1,1): media 0,696</text>
+<text x="550" y="154" font-size="16" font-weight="bold" fill="#b3261e">Prior Beta(2,2): media 0,692</text>
+<text x="550" y="178" font-size="16" font-weight="bold" fill="#1b6e3c">Prior Beta(20,20): media 0,643</text>
+<text x="255" y="548" font-size="14" text-anchor="middle" fill="#555">las curvas están a la misma escala vertical dentro de cada panel</text>
+</svg>

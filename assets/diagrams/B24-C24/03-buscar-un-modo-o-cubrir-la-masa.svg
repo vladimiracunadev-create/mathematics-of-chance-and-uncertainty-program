@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Ajustar una normal a una mezcla de dos modos: buscar un modo o cubrir la masa</title>
+<desc>Curva de la mezcla de dos campanas centradas en -3 y 3, con altura máxima 0,199. Una normal con media 2,984 y desviación 1,023 se pega al modo derecho, que es lo que logra la divergencia de Kullback-Leibler inversa. Una normal con media 0 y desviación 3,162 cubre toda la masa pero deja poca densidad sobre los modos.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Mezcla de dos campanas y dos aproximaciones normales</text>
+<line x1="120" y1="440" x2="880" y2="440" stroke="#334155" stroke-width="2"/>
+<line x1="500" y1="440" x2="500" y2="452" stroke="#334155" stroke-width="2"/>
+<line x1="120" y1="440" x2="120" y2="452" stroke="#334155" stroke-width="2"/>
+<line x1="880" y1="440" x2="880" y2="452" stroke="#334155" stroke-width="2"/>
+<text x="500" y="474" font-size="15" text-anchor="middle" fill="#0f172a">0</text>
+<text x="120" y="474" font-size="15" text-anchor="middle" fill="#0f172a">-9</text>
+<text x="880" y="474" font-size="15" text-anchor="middle" fill="#0f172a">9</text>
+<polyline fill="none" stroke="#0f172a" stroke-width="3" points="120,440 128,440 137,440 145,440 154,440 162,440 171,440 179,440 188,440 196,440 204,440 213,440 221,440 230,440 238,439 247,438 255,437 264,435 272,432 280,427 289,420 297,410 306,398 314,384 323,367 331,349 340,331 348,315 356,302 365,293 373,290 382,293 390,302 399,315 407,331 416,349 424,367 432,384 441,398 449,410 458,420 466,427 475,431 483,434 492,436 500,437 508,436 517,434 525,431 534,427 542,420 551,410 559,398 568,384 576,367 584,349 593,331 601,315 610,302 618,293 627,290 635,293 644,302 652,315 660,331 669,349 677,367 686,384 694,398 703,410 711,420 720,427 728,432 736,435 745,437 753,438 762,439 770,440 779,440 787,440 796,440 804,440 812,440 821,440 829,440 838,440 846,440 855,440 863,440 872,440 880,440"/>
+<polyline fill="none" stroke="#dc2626" stroke-width="3" points="120,440 466,440 475,439 483,439 492,438 500,436 508,433 517,428 525,421 534,410 542,395 551,376 559,352 568,323 576,290 584,256 593,222 601,191 610,167 618,152 627,148 635,154 644,171 652,196 660,227 669,261 677,296 686,328 694,356 703,379 711,398 720,412 728,422 736,429 745,433 753,436 762,438 770,439 779,439 787,440 880,440"/>
+<polyline fill="none" stroke="#2563eb" stroke-width="3" stroke-dasharray="10 6" points="120,438 128,438 137,438 145,437 154,437 162,436 171,435 179,435 188,434 196,433 204,432 213,431 221,429 230,428 238,426 247,424 255,422 264,420 272,418 280,416 289,413 297,410 306,407 314,404 323,401 331,397 340,394 348,391 356,387 365,383 373,380 382,376 390,373 399,369 407,366 416,363 424,360 432,357 441,354 449,352 458,350 466,348 475,347 483,346 492,346 500,345 508,346 517,346 525,347 534,348 542,350 551,352 559,354 568,357 576,360 584,363 593,366 601,369 610,373 618,376 627,380 635,383 644,387 652,391 660,394 669,397 677,401 686,404 694,407 703,410 711,413 720,416 728,418 736,420 745,422 753,424 762,426 770,428 779,429 787,431 796,432 804,433 812,434 821,435 829,435 838,436 846,437 855,437 863,438 872,438 880,438"/>
+<line x1="110" y1="80" x2="132" y2="80" stroke="#0f172a" stroke-width="3"/>
+<text x="142" y="86" font-size="16" fill="#0f172a">densidad verdadera (mezcla)</text>
+<line x1="110" y1="106" x2="132" y2="106" stroke="#dc2626" stroke-width="3"/>
+<text x="142" y="112" font-size="16" fill="#0f172a">normal que busca un modo: media 2,984, sd 1,023, KL(q||p) = 0,689</text>
+<line x1="110" y1="132" x2="132" y2="132" stroke="#2563eb" stroke-width="3" stroke-dasharray="10 6"/>
+<text x="142" y="138" font-size="16" fill="#0f172a">normal que cubre la masa: media 0, sd 3,162</text>
+<text x="500" y="508" font-size="16" text-anchor="middle" fill="#0f172a">La normal roja ignora por completo el modo de la izquierda; la azul describe un valle donde casi no hay densidad</text>
+<text x="500" y="534" font-size="16" text-anchor="middle" fill="#0f172a">Una normal con media 0 y sd 2,744 también es un mínimo local, con KL(q||p) = 0,841</text>
+</svg>

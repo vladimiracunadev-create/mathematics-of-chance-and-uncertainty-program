@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Paradoja de Lindley: probabilidad de la hipótesis nula con p-valor fijo cerca de 0,05</title>
+<desc>Seis barras con la probabilidad posterior de que theta valga 0,5 cuando el estadístico z es siempre cercano a 1,96 y el número de lanzamientos crece de 10 a un millón, con prior uniforme bajo la alternativa y probabilidades previas iguales: 0,3259; 0,5227; 0,7871; 0,9212; 0,9736 y 0,9915. Debajo de cada barra figura el factor de Bayes de la alternativa contra la nula.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">P(H0 | datos) con el mismo p-valor (cerca de 0,05)</text>
+<line x1="120" y1="430" x2="920" y2="430" stroke="#334155" stroke-width="2"/>
+<line x1="120" y1="100" x2="120" y2="430" stroke="#334155" stroke-width="2"/>
+<text x="110" y="435" font-size="14" text-anchor="end" fill="#0f172a">0</text>
+<text x="110" y="280" font-size="14" text-anchor="end" fill="#0f172a">0,5</text>
+<text x="110" y="135" font-size="14" text-anchor="end" fill="#0f172a">1</text>
+<line x1="120" y1="280" x2="920" y2="280" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="6 6"/>
+<line x1="120" y1="130" x2="920" y2="130" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="6 6"/>
+<rect x="150" y="332" width="90" height="98" fill="#f59e0b" stroke="#334155" stroke-width="1.5"/>
+<text x="195" y="324" font-size="16" text-anchor="middle" fill="#0f172a">0,3259</text>
+<text x="195" y="456" font-size="16" text-anchor="middle" fill="#0f172a">n = 10</text>
+<text x="195" y="478" font-size="14" text-anchor="middle" fill="#0f172a">BF10 2,069</text>
+<rect x="270" y="273" width="90" height="157" fill="#f59e0b" stroke="#334155" stroke-width="1.5"/>
+<text x="315" y="265" font-size="16" text-anchor="middle" fill="#0f172a">0,5227</text>
+<text x="315" y="456" font-size="16" text-anchor="middle" fill="#0f172a">n = 100</text>
+<text x="315" y="478" font-size="14" text-anchor="middle" fill="#0f172a">BF10 0,913</text>
+<rect x="390" y="194" width="90" height="236" fill="#84cc16" stroke="#334155" stroke-width="1.5"/>
+<text x="435" y="186" font-size="16" text-anchor="middle" fill="#0f172a">0,7871</text>
+<text x="435" y="456" font-size="16" text-anchor="middle" fill="#0f172a">n = 1000</text>
+<text x="435" y="478" font-size="14" text-anchor="middle" fill="#0f172a">BF10 0,2705</text>
+<rect x="510" y="154" width="90" height="276" fill="#16a34a" stroke="#334155" stroke-width="1.5"/>
+<text x="555" y="146" font-size="16" text-anchor="middle" fill="#0f172a">0,9212</text>
+<text x="555" y="456" font-size="16" text-anchor="middle" fill="#0f172a">n = 10 000</text>
+<text x="555" y="478" font-size="14" text-anchor="middle" fill="#0f172a">BF10 0,0855</text>
+<rect x="630" y="138" width="90" height="292" fill="#16a34a" stroke="#334155" stroke-width="1.5"/>
+<text x="675" y="130" font-size="16" text-anchor="middle" fill="#0f172a">0,9736</text>
+<text x="675" y="456" font-size="16" text-anchor="middle" fill="#0f172a">n = 100 000</text>
+<text x="675" y="478" font-size="14" text-anchor="middle" fill="#0f172a">BF10 0,0271</text>
+<rect x="750" y="133" width="90" height="297" fill="#16a34a" stroke="#334155" stroke-width="1.5"/>
+<text x="795" y="125" font-size="16" text-anchor="middle" fill="#0f172a">0,9915</text>
+<text x="795" y="456" font-size="16" text-anchor="middle" fill="#0f172a">n = 1 000 000</text>
+<text x="795" y="478" font-size="14" text-anchor="middle" fill="#0f172a">BF10 0,0086</text>
+<text x="520" y="520" font-size="16" text-anchor="middle" fill="#0f172a">Un p-valor de 0,05 «rechaza» siempre, y sin embargo la nula se hace cada vez más probable</text>
+<text x="520" y="544" font-size="15" text-anchor="middle" fill="#0f172a">Resultado sujeto a la prior Beta(1,1) bajo H1; con otra prior el ritmo cambia, no la tendencia</text>
+</svg>

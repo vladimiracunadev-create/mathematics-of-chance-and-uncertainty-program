@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Ventaja predictiva acumulada del modelo flexible y ajuste a datos nuevos</title>
+<desc>A la izquierda, cuatro barras con la ventaja acumulada en logaritmo de la puntuación predictiva del modelo flexible sobre la moneda justa tras 10, 20, 40 y 60 lanzamientos simulados: 4,534; 5,571; 10,615; 10,918. A la derecha, el ajuste con máxima verosimilitud es mejor en el entrenamiento que en la prueba.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Predecir lo que viene: la prueba que no se puede amañar</text>
+<text x="260" y="85" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Ventaja acumulada de M1 sobre M0</text>
+<line x1="60" y1="430" x2="470" y2="430" stroke="#334155" stroke-width="2"/>
+<rect x="80" y="316.6" width="70" height="113.4" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<rect x="165" y="290.7" width="70" height="139.3" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<rect x="250" y="164.6" width="70" height="265.4" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<rect x="335" y="157" width="70" height="273" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="115" y="306" font-size="16" text-anchor="middle" fill="#0f172a">4,53</text>
+<text x="200" y="280" font-size="16" text-anchor="middle" fill="#0f172a">5,57</text>
+<text x="285" y="154" font-size="16" text-anchor="middle" fill="#0f172a">10,62</text>
+<text x="370" y="147" font-size="16" text-anchor="middle" fill="#0f172a">10,92</text>
+<text x="115" y="455" font-size="16" text-anchor="middle" fill="#0f172a">n = 10</text>
+<text x="200" y="455" font-size="16" text-anchor="middle" fill="#0f172a">n = 20</text>
+<text x="285" y="455" font-size="16" text-anchor="middle" fill="#0f172a">n = 40</text>
+<text x="370" y="455" font-size="16" text-anchor="middle" fill="#0f172a">n = 60</text>
+<text x="260" y="490" font-size="16" text-anchor="middle" fill="#475569">Diferencia de logaritmos de la puntuación</text>
+<text x="745" y="85" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Entrenamiento y prueba (30 + 30)</text>
+<rect x="520" y="115" width="450" height="125" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="745" y="150" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Moneda justa (θ = 0,5)</text>
+<text x="745" y="185" font-size="16" text-anchor="middle" fill="#0f172a">entrenamiento −20,794</text>
+<text x="745" y="215" font-size="16" text-anchor="middle" fill="#0f172a">prueba −20,794</text>
+<rect x="520" y="270" width="450" height="125" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="745" y="305" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Proporción ajustada (0,833)</text>
+<text x="745" y="340" font-size="16" text-anchor="middle" fill="#0f172a">entrenamiento −13,517</text>
+<text x="745" y="370" font-size="16" text-anchor="middle" fill="#0f172a">prueba −15,126</text>
+<text x="745" y="435" font-size="16" text-anchor="middle" fill="#475569">El ajuste luce mejor donde se entrenó</text>
+<text x="745" y="460" font-size="16" text-anchor="middle" fill="#475569">que sobre datos que no vio</text>
+</svg>

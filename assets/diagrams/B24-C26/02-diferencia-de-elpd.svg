@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Diferencia de elpd entre el modelo sin agrupar y el agrupado, con su error típico</title>
+<desc>Dos puntos con intervalos de un error típico a cada lado. Con probabilidad común 0,4 la diferencia es -4,905 con error 1,808, a favor del modelo agrupado. Con probabilidades distintas entre grupos la diferencia es +16,962 con error 4,345, a favor del modelo sin agrupar. El cociente entre diferencia y error es -2,71 y 3,90.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">elpd(sin agrupar) - elpd(agrupado), exacto, n = 80 datos</text>
+<line x1="150" y1="400" x2="850" y2="400" stroke="#334155" stroke-width="2"/>
+<line x1="350" y1="80" x2="350" y2="400" stroke="#0f172a" stroke-width="2"/>
+<line x1="150" y1="400" x2="150" y2="410" stroke="#334155" stroke-width="2"/>
+<line x1="350" y1="400" x2="350" y2="410" stroke="#334155" stroke-width="2"/>
+<line x1="550" y1="400" x2="550" y2="410" stroke="#334155" stroke-width="2"/>
+<line x1="750" y1="400" x2="750" y2="410" stroke="#334155" stroke-width="2"/>
+<text x="150" y="432" font-size="15" text-anchor="middle" fill="#0f172a">-10</text>
+<text x="350" y="432" font-size="15" text-anchor="middle" fill="#0f172a">0</text>
+<text x="550" y="432" font-size="15" text-anchor="middle" fill="#0f172a">10</text>
+<text x="750" y="432" font-size="15" text-anchor="middle" fill="#0f172a">20</text>
+<text x="250" y="76" font-size="16" text-anchor="middle" fill="#0f172a">favorece al agrupado</text>
+<text x="650" y="76" font-size="16" text-anchor="middle" fill="#0f172a">favorece al sin agrupar</text>
+<text x="40" y="190" font-size="17" fill="#0f172a" font-weight="bold">Escenario 1</text>
+<text x="40" y="214" font-size="15" fill="#0f172a">todos los grupos</text>
+<text x="40" y="236" font-size="15" fill="#0f172a">con theta = 0,4</text>
+<line x1="216" y1="210" x2="288" y2="210" stroke="#b91c1c" stroke-width="5"/>
+<circle cx="252" cy="210" r="9" fill="#dc2626" stroke="#334155" stroke-width="2"/>
+<text x="420" y="205" font-size="16" fill="#0f172a">-4,905 con error típico 1,808</text>
+<text x="420" y="228" font-size="16" fill="#0f172a">cociente -2,71</text>
+<text x="40" y="320" font-size="17" fill="#0f172a" font-weight="bold">Escenario 2</text>
+<text x="40" y="344" font-size="15" fill="#0f172a">theta entre 0,1 y 0,9</text>
+<text x="40" y="366" font-size="15" fill="#0f172a">según el grupo</text>
+<line x1="602" y1="320" x2="776" y2="320" stroke="#15803d" stroke-width="5"/>
+<circle cx="689" cy="320" r="9" fill="#16a34a" stroke="#334155" stroke-width="2"/>
+<text x="560" y="300" font-size="16" fill="#0f172a">+16,962 con error típico 4,345</text>
+<text x="560" y="350" font-size="16" fill="#0f172a">cociente +3,90</text>
+<text x="500" y="480" font-size="16" text-anchor="middle" fill="#0f172a">Segmento: un error típico a cada lado de la diferencia estimada</text>
+<text x="500" y="506" font-size="16" text-anchor="middle" fill="#0f172a">Con 8 grupos y 80 datos, cocientes de 3 a 4 ya son poco robustos: el error típico es aproximado</text>
+<text x="500" y="532" font-size="16" text-anchor="middle" fill="#0f172a">Una sola semilla de datos sintéticos; otra semilla daría otros números</text>
+</svg>

@@ -3,9 +3,9 @@
 
 # 📘 Bloque 26 — Procesos estocásticos
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 562 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 590 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-562-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-590-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -122,18 +122,18 @@ Si lees ambos dibujos juntos aparece la forma del bloque. El primero te dice por
 | [B26-C01 — Procesos indexados](B26-C01.md) | ✅ desarrollada | B18, B17 |
 | [B26-C02 — Estacionariedad](B26-C02.md) | ✅ desarrollada | B18, B17 |
 | [B26-C03 — Incrementos](B26-C03.md) | ✅ desarrollada | B18, B17 |
-| [B26-C04 — Caminata aleatoria](B26-C04.md) | 📝 ficha (por desarrollar) | B18, B17 |
-| [B26-C05 — Markov](B26-C05.md) | 📝 ficha (por desarrollar) | B18, B17 |
-| [B26-C06 — Poisson temporal](B26-C06.md) | 📝 ficha (por desarrollar) | B18, B17 |
+| [B26-C04 — Caminata aleatoria](B26-C04.md) | ✅ desarrollada | B18, B17 |
+| [B26-C05 — Markov](B26-C05.md) | ✅ desarrollada | B18, B17 |
+| [B26-C06 — Poisson temporal](B26-C06.md) | ✅ desarrollada | B18, B17 |
 | [B26-C07 — Browniano](B26-C07.md) | 📝 ficha (por desarrollar) | B18, B17 |
-| [B26-C08 — Martingalas](B26-C08.md) | 📝 ficha (por desarrollar) | B18, B17 |
-| [B26-C09 — Tiempo de parada](B26-C09.md) | 📝 ficha (por desarrollar) | B18, B17 |
-| [B26-C10 — Filtraciones](B26-C10.md) | 📝 ficha (por desarrollar) | B18, B17 |
+| [B26-C08 — Martingalas](B26-C08.md) | ✅ desarrollada | B18, B17 |
+| [B26-C09 — Tiempo de parada](B26-C09.md) | ✅ desarrollada | B18, B17 |
+| [B26-C10 — Filtraciones](B26-C10.md) | ✅ desarrollada | B18, B17 |
 | [B26-C11 — Distribuciones finito-dimensionales](B26-C11.md) | 📝 ficha (por desarrollar) | B18, B17 |
 | [B26-C12 — Cadenas de Markov y matrices de transición](B26-C12.md) | 📝 ficha (por desarrollar) | B18, B17 |
 | [B26-C13 — Estados recurrentes y transitorios](B26-C13.md) | 📝 ficha (por desarrollar) | B18, B17 |
 | [B26-C14 — Clases comunicantes](B26-C14.md) | 📝 ficha (por desarrollar) | B18, B17 |
-| [B26-C15 — Distribución estacionaria](B26-C15.md) | 📝 ficha (por desarrollar) | B18, B17 |
+| [B26-C15 — Distribución estacionaria](B26-C15.md) | ✅ desarrollada | B18, B17 |
 | [B26-C16 — Cadenas absorbentes](B26-C16.md) | 📝 ficha (por desarrollar) | B18, B17 |
 | [B26-C17 — Tiempos de llegada](B26-C17.md) | 📝 ficha (por desarrollar) | B18, B17 |
 | [B26-C18 — Procesos de renovación](B26-C18.md) | 📝 ficha (por desarrollar) | B18, B17 |
@@ -141,7 +141,7 @@ Si lees ambos dibujos juntos aparece la forma del bloque. El primero te dice por
 | [B26-C20 — Procesos de Poisson no homogéneos](B26-C20.md) | 📝 ficha (por desarrollar) | B18, B17 |
 | [B26-C21 — Procesos gaussianos](B26-C21.md) | 📝 ficha (por desarrollar) | B18, B17 |
 | [B26-C22 — Movimiento browniano geométrico](B26-C22.md) | 📝 ficha (por desarrollar) | B18, B17 |
-| [B26-C23 — Variación cuadrática](B26-C23.md) | 📝 ficha (por desarrollar) | B18, B17 |
+| [B26-C23 — Variación cuadrática](B26-C23.md) | ✅ desarrollada | B18, B17 |
 | [B26-C24 — Martingalas y submartingalas](B26-C24.md) | 📝 ficha (por desarrollar) | B18, B17 |
 | [B26-C25 — Teorema de parada opcional e hipótesis](B26-C25.md) | 📝 ficha (por desarrollar) | B18, B17 |
 | [B26-C26 — Simulación de trayectorias](B26-C26.md) | 📝 ficha (por desarrollar) | B18, B17 |

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Validación cruzada dejando uno fuera</title>
+<desc>Diez cuadrados representan los datos. Para cada índice i se aparta un dato, se ajusta el modelo con los nueve restantes, se calcula el logaritmo de la probabilidad predictiva que el modelo asignó al dato apartado y se suman los diez resultados para obtener el elpd de dejar uno fuera.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Una vuelta de dejar uno fuera, con n = 10 datos</text>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<rect x="100" y="80" width="50" height="50" fill="#bfdbfe" stroke="#334155" stroke-width="2"/>
+<rect x="160" y="80" width="50" height="50" fill="#bfdbfe" stroke="#334155" stroke-width="2"/>
+<rect x="220" y="80" width="50" height="50" fill="#bfdbfe" stroke="#334155" stroke-width="2"/>
+<rect x="280" y="80" width="50" height="50" fill="#bfdbfe" stroke="#334155" stroke-width="2"/>
+<rect x="340" y="80" width="50" height="50" fill="#bfdbfe" stroke="#334155" stroke-width="2"/>
+<rect x="400" y="80" width="50" height="50" fill="#bfdbfe" stroke="#334155" stroke-width="2"/>
+<rect x="460" y="80" width="50" height="50" fill="#fca5a5" stroke="#b91c1c" stroke-width="4"/>
+<rect x="520" y="80" width="50" height="50" fill="#bfdbfe" stroke="#334155" stroke-width="2"/>
+<rect x="580" y="80" width="50" height="50" fill="#bfdbfe" stroke="#334155" stroke-width="2"/>
+<rect x="640" y="80" width="50" height="50" fill="#bfdbfe" stroke="#334155" stroke-width="2"/>
+<text x="125" y="112" font-size="16" text-anchor="middle" fill="#0f172a">y1</text>
+<text x="185" y="112" font-size="16" text-anchor="middle" fill="#0f172a">y2</text>
+<text x="245" y="112" font-size="16" text-anchor="middle" fill="#0f172a">y3</text>
+<text x="305" y="112" font-size="16" text-anchor="middle" fill="#0f172a">y4</text>
+<text x="365" y="112" font-size="16" text-anchor="middle" fill="#0f172a">y5</text>
+<text x="425" y="112" font-size="16" text-anchor="middle" fill="#0f172a">y6</text>
+<text x="485" y="112" font-size="16" text-anchor="middle" fill="#0f172a">y7</text>
+<text x="545" y="112" font-size="16" text-anchor="middle" fill="#0f172a">y8</text>
+<text x="605" y="112" font-size="16" text-anchor="middle" fill="#0f172a">y9</text>
+<text x="665" y="112" font-size="16" text-anchor="middle" fill="#0f172a">y10</text>
+<text x="760" y="100" font-size="16" fill="#0f172a">En rojo: el dato apartado</text>
+<text x="760" y="122" font-size="16" fill="#0f172a">(aquí i = 7)</text>
+<rect x="60" y="190" width="260" height="160" rx="12" fill="#dcfce7" stroke="#334155" stroke-width="2"/>
+<text x="190" y="224" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">1. Ajustar</text>
+<text x="190" y="256" font-size="16" text-anchor="middle" fill="#0f172a">posterior con los nueve</text>
+<text x="190" y="280" font-size="16" text-anchor="middle" fill="#0f172a">datos que quedan:</text>
+<text x="190" y="304" font-size="16" text-anchor="middle" fill="#0f172a">p(theta | y sin y7)</text>
+<rect x="370" y="190" width="260" height="160" rx="12" fill="#fef3c7" stroke="#334155" stroke-width="2"/>
+<text x="500" y="224" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">2. Predecir</text>
+<text x="500" y="256" font-size="16" text-anchor="middle" fill="#0f172a">probabilidad que el modelo</text>
+<text x="500" y="280" font-size="16" text-anchor="middle" fill="#0f172a">daba al dato apartado:</text>
+<text x="500" y="304" font-size="16" text-anchor="middle" fill="#0f172a">log p(y7 | y sin y7)</text>
+<rect x="680" y="190" width="260" height="160" rx="12" fill="#fce7f3" stroke="#334155" stroke-width="2"/>
+<text x="810" y="224" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">3. Acumular</text>
+<text x="810" y="256" font-size="16" text-anchor="middle" fill="#0f172a">repetir con i = 1 a 10</text>
+<text x="810" y="280" font-size="16" text-anchor="middle" fill="#0f172a">y sumar los diez</text>
+<text x="810" y="304" font-size="16" text-anchor="middle" fill="#0f172a">resultados: elpd_loo</text>
+<line x1="320" y1="270" x2="368" y2="270" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<line x1="630" y1="270" x2="678" y2="270" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<line x1="485" y1="132" x2="190" y2="188" stroke="#334155" stroke-width="2" stroke-dasharray="8 6" marker-end="url(#f)"/>
+<rect x="60" y="390" width="880" height="130" rx="12" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="424" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Lectura: elpd es el logaritmo de la densidad predictiva esperada de un dato nuevo</text>
+<text x="500" y="454" font-size="16" text-anchor="middle" fill="#0f172a">Cuanto más alto (menos negativo), mejor predice el modelo lo que no vio</text>
+<text x="500" y="480" font-size="16" text-anchor="middle" fill="#0f172a">Se compara siempre una diferencia entre modelos, con su error típico</text>
+<text x="500" y="506" font-size="16" text-anchor="middle" fill="#0f172a">p_loo = lppd - elpd_loo mide cuántos parámetros efectivos usa el modelo</text>
+</svg>

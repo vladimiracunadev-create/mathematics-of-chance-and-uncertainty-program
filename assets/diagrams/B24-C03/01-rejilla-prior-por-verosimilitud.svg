@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>La posterior en una rejilla: prior por verosimilitud, normalizado</title>
+<desc>Tres filas de barras sobre once valores de theta, de 0 a 1 en pasos de 0,1. La primera fila es la prior Beta(2,2) con máximo en 0,5. La segunda es la verosimilitud relativa de 7 caras en 10 lanzamientos con máximo en 0,7. La tercera es el producto normalizado, la posterior, con máximo 0,300 en 0,7 y media 0,643.</desc>
+<rect width="1000" height="560" fill="#fbfaf5"/>
+<text x="500" y="30" font-size="22" text-anchor="middle" font-weight="bold" fill="#2b2b2b">Multiplicar punto por punto y volver a normalizar</text>
+<text x="100" y="62" font-size="16" font-weight="bold" fill="#1f6feb">Prior Beta(2,2), pesos que suman 1</text>
+<text x="100" y="232" font-size="16" font-weight="bold" fill="#b3261e">× Verosimilitud relativa de 7 caras en 10</text>
+<text x="100" y="402" font-size="16" font-weight="bold" fill="#1b6e3c">= Posterior (producto dividido por su suma)</text>
+<line x1="90" y1="180" x2="910" y2="180" stroke="#333" stroke-width="2"/>
+<line x1="90" y1="350" x2="910" y2="350" stroke="#333" stroke-width="2"/>
+<line x1="90" y1="520" x2="910" y2="520" stroke="#333" stroke-width="2"/>
+<g fill="#1f6feb">
+<rect x="176" y="141" width="40" height="39"/><rect x="252" y="112" width="40" height="68"/><rect x="328" y="91" width="40" height="89"/><rect x="404" y="79" width="40" height="101"/><rect x="480" y="74" width="40" height="106"/><rect x="556" y="79" width="40" height="101"/><rect x="632" y="91" width="40" height="89"/><rect x="708" y="112" width="40" height="68"/><rect x="784" y="141" width="40" height="39"/>
+</g>
+<g fill="#b3261e">
+<rect x="252" y="349" width="40" height="1"/><rect x="328" y="346" width="40" height="4"/><rect x="404" y="333" width="40" height="17"/><rect x="480" y="304" width="40" height="46"/><rect x="556" y="265" width="40" height="85"/><rect x="632" y="245" width="40" height="105"/><rect x="708" y="271" width="40" height="79"/><rect x="784" y="327" width="40" height="23"/>
+</g>
+<g fill="#1b6e3c">
+<rect x="252" y="519" width="40" height="1"/><rect x="328" y="516" width="40" height="4"/><rect x="404" y="501" width="40" height="19"/><rect x="480" y="465" width="40" height="55"/><rect x="556" y="423" width="40" height="97"/><rect x="632" y="415" width="40" height="105"/><rect x="708" y="460" width="40" height="60"/><rect x="784" y="510" width="40" height="10"/>
+</g>
+<g font-size="15" text-anchor="middle" fill="#222">
+<text x="120" y="542">0,0</text><text x="196" y="542">0,1</text><text x="272" y="542">0,2</text><text x="348" y="542">0,3</text><text x="424" y="542">0,4</text><text x="500" y="542">0,5</text><text x="576" y="542">0,6</text><text x="652" y="542">0,7</text><text x="728" y="542">0,8</text><text x="804" y="542">0,9</text><text x="880" y="542">1,0</text>
+</g>
+<text x="760" y="62" font-size="15" fill="#555">máximo 0,152 en 0,5</text>
+<text x="760" y="232" font-size="15" fill="#555">máximo 1 en 0,7</text>
+<text x="640" y="402" font-size="15" fill="#555">máximo 0,300 en 0,7 · media 0,643</text>
+</svg>

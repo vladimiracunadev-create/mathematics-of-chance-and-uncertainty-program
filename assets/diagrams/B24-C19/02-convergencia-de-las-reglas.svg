@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Error relativo de tres reglas de cuadratura según el número de intervalos</title>
+<desc>Gráfico semilogarítmico del error relativo al integrar el núcleo de la posterior con 4, 8, 16, 32 y 64 intervalos. Las tres reglas bajan varios órdenes de magnitud; el punto medio y el trapecio son casi iguales y quedan por debajo de Simpson en este integrando, que se anula en los extremos.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="44" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Error relativo frente al número de intervalos (eje vertical logarítmico)</text>
+<line x1="150" y1="431.1" x2="800" y2="431.1" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="6 6"/><text x="140" y="436.1" font-size="14" text-anchor="end" fill="#0f172a">10^-9</text>
+<line x1="150" y1="355.6" x2="800" y2="355.6" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="6 6"/><text x="140" y="360.6" font-size="14" text-anchor="end" fill="#0f172a">10^-7</text>
+<line x1="150" y1="280.0" x2="800" y2="280.0" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="6 6"/><text x="140" y="285.0" font-size="14" text-anchor="end" fill="#0f172a">10^-5</text>
+<line x1="150" y1="204.4" x2="800" y2="204.4" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="6 6"/><text x="140" y="209.4" font-size="14" text-anchor="end" fill="#0f172a">10^-3</text>
+<line x1="150" y1="128.9" x2="800" y2="128.9" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="6 6"/><text x="140" y="133.9" font-size="14" text-anchor="end" fill="#0f172a">10^-1</text>
+<text x="150.0" y="476" font-size="15" text-anchor="middle" fill="#0f172a">4</text>
+<text x="312.5" y="476" font-size="15" text-anchor="middle" fill="#0f172a">8</text>
+<text x="475.0" y="476" font-size="15" text-anchor="middle" fill="#0f172a">16</text>
+<text x="637.5" y="476" font-size="15" text-anchor="middle" fill="#0f172a">32</text>
+<text x="800.0" y="476" font-size="15" text-anchor="middle" fill="#0f172a">64</text>
+<line x1="150" y1="450" x2="800" y2="450" stroke="#334155" stroke-width="2"/>
+<line x1="150" y1="100" x2="150" y2="450" stroke="#334155" stroke-width="2"/>
+<polyline points="150.0,149.6 312.5,211.0 475.0,277.7 637.5,345.6 800.0,413.8" fill="none" stroke="#0369a1" stroke-width="3"/>
+<circle cx="150.0" cy="149.6" r="5" fill="#0369a1"/>
+<circle cx="312.5" cy="211.0" r="5" fill="#0369a1"/>
+<circle cx="475.0" cy="277.7" r="5" fill="#0369a1"/>
+<circle cx="637.5" cy="345.6" r="5" fill="#0369a1"/>
+<circle cx="800.0" cy="413.8" r="5" fill="#0369a1"/>
+<rect x="830" y="150" width="20" height="14" fill="#0369a1"/><text x="858" y="163" font-size="15" fill="#0f172a">Punto medio</text>
+<polyline points="150.0,148.8 312.5,210.5 475.0,277.3 637.5,345.1 800.0,413.3" fill="none" stroke="#16a34a" stroke-width="3"/>
+<circle cx="150.0" cy="148.8" r="5" fill="#16a34a"/>
+<circle cx="312.5" cy="210.5" r="5" fill="#16a34a"/>
+<circle cx="475.0" cy="277.3" r="5" fill="#16a34a"/>
+<circle cx="637.5" cy="345.1" r="5" fill="#16a34a"/>
+<circle cx="800.0" cy="413.3" r="5" fill="#16a34a"/>
+<rect x="830" y="184" width="20" height="14" fill="#16a34a"/><text x="858" y="197" font-size="15" fill="#0f172a">Trapecio</text>
+<polyline points="150.0,127.2 312.5,168.5 475.0,229.7 637.5,296.4 800.0,364.2" fill="none" stroke="#b91c1c" stroke-width="3"/>
+<circle cx="150.0" cy="127.2" r="5" fill="#b91c1c"/>
+<circle cx="312.5" cy="168.5" r="5" fill="#b91c1c"/>
+<circle cx="475.0" cy="229.7" r="5" fill="#b91c1c"/>
+<circle cx="637.5" cy="296.4" r="5" fill="#b91c1c"/>
+<circle cx="800.0" cy="364.2" r="5" fill="#b91c1c"/>
+<rect x="830" y="218" width="20" height="14" fill="#b91c1c"/><text x="858" y="231" font-size="15" fill="#0f172a">Simpson</text>
+<text x="475" y="505" font-size="16" text-anchor="middle" fill="#0f172a">Número de intervalos n (escala logarítmica en base 2)</text>
+<text x="500" y="535" font-size="15" text-anchor="middle" fill="#475569">Con el integrando 1/(1+t²), que no se anula en los extremos, Simpson ganaría por varios órdenes.</text>
+</svg>

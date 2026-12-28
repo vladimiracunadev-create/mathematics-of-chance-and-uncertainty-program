@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Condicionales completas de tres usos de Gibbs</title>
+<desc>Tres columnas. Normal bivariada: x dado y y luego y dado x, ambas normales. Normal con media y precisión desconocidas: la media dado la precisión es normal y la precisión dada la media es gamma. Datos faltantes: los valores faltantes dado mu son normales y mu dado los datos completados es normal. Debajo de cada columna, el resultado numérico del laboratorio.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Tres modelos, un mismo esquema: sortear cada bloque dado el resto</text>
+<rect x="25" y="70" width="300" height="400" rx="10" fill="#ffffff" stroke="#475569" stroke-width="2"/>
+<text x="175" y="102" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">A. Normal bivariada</text>
+<rect x="55" y="125" width="240" height="70" rx="8" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="175" y="152" font-size="15" text-anchor="middle" fill="#0f172a">x | y ~ N(ρ y, 1 − ρ²)</text>
+<text x="175" y="178" font-size="14" text-anchor="middle" fill="#475569">normal exacta</text>
+<polygon points="175,215 169,203 181,203" fill="#0f172a"/><line x1="175" y1="195" x2="175" y2="205" stroke="#0f172a" stroke-width="3"/>
+<rect x="55" y="225" width="240" height="70" rx="8" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="175" y="252" font-size="15" text-anchor="middle" fill="#0f172a">y | x ~ N(ρ x, 1 − ρ²)</text>
+<text x="175" y="278" font-size="14" text-anchor="middle" fill="#475569">normal exacta</text>
+<text x="175" y="335" font-size="15" text-anchor="middle" fill="#0f172a">Resultado: la correlación</text>
+<text x="175" y="358" font-size="15" text-anchor="middle" fill="#0f172a">estimada coincide con ρ;</text>
+<text x="175" y="381" font-size="15" text-anchor="middle" fill="#0f172a">la autocorrelación de x</text>
+<text x="175" y="404" font-size="15" text-anchor="middle" fill="#0f172a">en un paso es ρ².</text>
+<rect x="350" y="70" width="300" height="400" rx="10" fill="#ffffff" stroke="#475569" stroke-width="2"/>
+<text x="500" y="102" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">B. Media y precisión</text>
+<rect x="380" y="125" width="240" height="70" rx="8" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="500" y="152" font-size="15" text-anchor="middle" fill="#0f172a">μ | τ, datos ~ normal</text>
+<text x="500" y="178" font-size="14" text-anchor="middle" fill="#475569">media ponderada</text>
+<line x1="500" y1="195" x2="500" y2="205" stroke="#0f172a" stroke-width="3"/><polygon points="500,215 494,203 506,203" fill="#0f172a"/>
+<rect x="380" y="225" width="240" height="70" rx="8" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="500" y="252" font-size="15" text-anchor="middle" fill="#0f172a">τ | μ, datos ~ gamma</text>
+<text x="500" y="278" font-size="14" text-anchor="middle" fill="#475569">forma 1 + n/2</text>
+<text x="500" y="335" font-size="15" text-anchor="middle" fill="#0f172a">Resultado: E[μ] = 4,614</text>
+<text x="500" y="358" font-size="15" text-anchor="middle" fill="#0f172a">con Gibbs frente a 4,6155</text>
+<text x="500" y="381" font-size="15" text-anchor="middle" fill="#0f172a">con una rejilla de</text>
+<text x="500" y="404" font-size="15" text-anchor="middle" fill="#0f172a">comprobación.</text>
+<rect x="675" y="70" width="300" height="400" rx="10" fill="#ffffff" stroke="#475569" stroke-width="2"/>
+<text x="825" y="102" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">C. Datos faltantes</text>
+<rect x="705" y="125" width="240" height="70" rx="8" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="825" y="152" font-size="15" text-anchor="middle" fill="#0f172a">faltantes | μ ~ N(μ, 1)</text>
+<text x="825" y="178" font-size="14" text-anchor="middle" fill="#475569">se «inventan» y se descartan</text>
+<line x1="825" y1="195" x2="825" y2="205" stroke="#0f172a" stroke-width="3"/><polygon points="825,215 819,203 831,203" fill="#0f172a"/>
+<rect x="705" y="225" width="240" height="70" rx="8" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="825" y="252" font-size="15" text-anchor="middle" fill="#0f172a">μ | datos completados</text>
+<text x="825" y="278" font-size="14" text-anchor="middle" fill="#475569">normal, como sin faltantes</text>
+<text x="825" y="335" font-size="15" text-anchor="middle" fill="#0f172a">Resultado: media 4,910 y</text>
+<text x="825" y="358" font-size="15" text-anchor="middle" fill="#0f172a">sd 0,352, frente a la exacta</text>
+<text x="825" y="381" font-size="15" text-anchor="middle" fill="#0f172a">4,906 y 0,353 que usa solo</text>
+<text x="825" y="404" font-size="15" text-anchor="middle" fill="#0f172a">los datos observados.</text>
+<text x="500" y="515" font-size="15" text-anchor="middle" fill="#475569">Las flechas indican el orden de actualización dentro de cada iteración; luego se repite.</text>
+</svg>

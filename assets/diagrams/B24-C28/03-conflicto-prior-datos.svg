@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Conflicto entre una prior fuerte y los datos: tres posteriores</title>
+<desc>Con tres éxitos en veinte ensayos, la prior Beta(30,2), de media 0,9375, da una media posterior de 0,6346 y probabilidad 0,9756 de que theta supere 0,5. La prior plana da 0,1818 y 0,0007. La mezcla 0,9 Beta(30,2) más 0,1 Beta(1,1) pone peso posterior casi total en el componente plano y da lo mismo que la plana: 0,1818 y 0,0007.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">3 éxitos en 20: media posterior de theta según la prior</text>
+<line x1="120" y1="430" x2="920" y2="430" stroke="#334155" stroke-width="2"/>
+<line x1="120" y1="90" x2="120" y2="430" stroke="#334155" stroke-width="2"/>
+<text x="110" y="435" font-size="14" text-anchor="end" fill="#0f172a">0</text>
+<text x="110" y="265" font-size="14" text-anchor="end" fill="#0f172a">0,5</text>
+<text x="110" y="105" font-size="14" text-anchor="end" fill="#0f172a">0,9</text>
+<line x1="120" y1="260" x2="920" y2="260" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="6 6"/>
+<line x1="120" y1="124" x2="920" y2="124" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="6 6"/>
+<line x1="120" y1="379" x2="920" y2="379" stroke="#0f172a" stroke-width="2.5" stroke-dasharray="8 6"/>
+<text x="1000" y="392" font-size="14" text-anchor="end" fill="#0f172a">proporción observada 0,15</text>
+<rect x="190" y="214.4" width="150" height="215.6" fill="#f59e0b" stroke="#334155" stroke-width="1.5"/>
+<text x="265" y="206" font-size="16" text-anchor="middle" fill="#0f172a">0,6346</text>
+<text x="265" y="456" font-size="15" text-anchor="middle" fill="#0f172a">Beta(30, 2)</text>
+<text x="265" y="476" font-size="15" text-anchor="middle" fill="#0f172a">P(theta &gt; 0,5) = 0,9756</text>
+<rect x="440" y="368.2" width="150" height="61.8" fill="#16a34a" stroke="#334155" stroke-width="1.5"/>
+<text x="515" y="360" font-size="16" text-anchor="middle" fill="#0f172a">0,1818</text>
+<text x="515" y="456" font-size="15" text-anchor="middle" fill="#0f172a">Beta(1, 1)</text>
+<text x="515" y="476" font-size="15" text-anchor="middle" fill="#0f172a">P(theta &gt; 0,5) = 0,0007</text>
+<rect x="690" y="368.2" width="150" height="61.8" fill="#8b5cf6" stroke="#334155" stroke-width="1.5"/>
+<text x="765" y="360" font-size="16" text-anchor="middle" fill="#0f172a">0,1818</text>
+<text x="765" y="456" font-size="15" text-anchor="middle" fill="#0f172a">Mezcla 0,9 y 0,1</text>
+<text x="765" y="476" font-size="15" text-anchor="middle" fill="#0f172a">P(theta &gt; 0,5) = 0,0007</text>
+<text x="500" y="514" font-size="16" text-anchor="middle" fill="#0f172a">La prior fuerte sola concluye que theta supera 0,5 con 98 % de probabilidad, con 3 éxitos en 20</text>
+<text x="500" y="540" font-size="15" text-anchor="middle" fill="#0f172a">La mezcla deja de creer en el componente fuerte: su peso posterior es 2,2 por diez millones</text>
+</svg>

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Ciclo de un chequeo predictivo posterior</title>
+<desc>Cinco cajas: ajustar el modelo a los datos observados, generar réplicas de datos con la posterior, calcular un estadístico en datos y en réplicas, comparar y leer el valor p predictivo. Si la comparación muestra discrepancia, se modifica el modelo y se repite.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="44" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Chequeo posterior: ¿puede el modelo fabricar datos como los míos?</text>
+<rect x="30" y="100" width="170" height="140" rx="10" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="115" y="130" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">1. Ajustar</text>
+<text x="115" y="160" font-size="15" text-anchor="middle" fill="#0f172a">Posterior del</text>
+<text x="115" y="185" font-size="15" text-anchor="middle" fill="#0f172a">modelo con los</text>
+<text x="115" y="210" font-size="15" text-anchor="middle" fill="#0f172a">datos observados</text>
+<rect x="225" y="100" width="170" height="140" rx="10" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="310" y="130" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">2. Replicar</text>
+<text x="310" y="160" font-size="15" text-anchor="middle" fill="#0f172a">Sortear θ de la</text>
+<text x="310" y="185" font-size="15" text-anchor="middle" fill="#0f172a">posterior y simular</text>
+<text x="310" y="210" font-size="15" text-anchor="middle" fill="#0f172a">un conjunto entero</text>
+<rect x="420" y="100" width="170" height="140" rx="10" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="505" y="130" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">3. Resumir</text>
+<text x="505" y="160" font-size="15" text-anchor="middle" fill="#0f172a">Calcular T en los</text>
+<text x="505" y="185" font-size="15" text-anchor="middle" fill="#0f172a">datos y en cada</text>
+<text x="505" y="210" font-size="15" text-anchor="middle" fill="#0f172a">réplica</text>
+<rect x="615" y="100" width="170" height="140" rx="10" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="700" y="130" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">4. Comparar</text>
+<text x="700" y="160" font-size="15" text-anchor="middle" fill="#0f172a">¿Dónde cae T</text>
+<text x="700" y="185" font-size="15" text-anchor="middle" fill="#0f172a">observado dentro</text>
+<text x="700" y="210" font-size="15" text-anchor="middle" fill="#0f172a">de las réplicas?</text>
+<rect x="810" y="100" width="170" height="140" rx="10" fill="#e9d5ff" stroke="#334155" stroke-width="2"/>
+<text x="895" y="130" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">5. Leer p</text>
+<text x="895" y="160" font-size="15" text-anchor="middle" fill="#0f172a">Proporción de</text>
+<text x="895" y="185" font-size="15" text-anchor="middle" fill="#0f172a">réplicas con T ≥</text>
+<text x="895" y="210" font-size="15" text-anchor="middle" fill="#0f172a">T observado</text>
+<line x1="200" y1="170" x2="223" y2="170" stroke="#0f172a" stroke-width="3"/><polygon points="223,170 212,164 212,176" fill="#0f172a"/>
+<line x1="395" y1="170" x2="418" y2="170" stroke="#0f172a" stroke-width="3"/><polygon points="418,170 407,164 407,176" fill="#0f172a"/>
+<line x1="590" y1="170" x2="613" y2="170" stroke="#0f172a" stroke-width="3"/><polygon points="613,170 602,164 602,176" fill="#0f172a"/>
+<line x1="785" y1="170" x2="808" y2="170" stroke="#0f172a" stroke-width="3"/><polygon points="808,170 797,164 797,176" fill="#0f172a"/>
+<rect x="60" y="300" width="400" height="200" rx="10" fill="#ffffff" stroke="#475569" stroke-width="2"/>
+<text x="260" y="332" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Si p es muy cercano a 0 o a 1</text>
+<text x="260" y="364" font-size="15" text-anchor="middle" fill="#0f172a">El modelo no reproduce ese rasgo.</text>
+<text x="260" y="390" font-size="15" text-anchor="middle" fill="#0f172a">Hay que preguntarse por qué y</text>
+<text x="260" y="416" font-size="15" text-anchor="middle" fill="#0f172a">modificar el modelo: otra</text>
+<text x="260" y="442" font-size="15" text-anchor="middle" fill="#0f172a">verosimilitud, más parámetros,</text>
+<text x="260" y="468" font-size="15" text-anchor="middle" fill="#0f172a">dependencia, otro nivel.</text>
+<rect x="540" y="300" width="400" height="200" rx="10" fill="#ffffff" stroke="#475569" stroke-width="2"/>
+<text x="740" y="332" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Si p es intermedio</text>
+<text x="740" y="364" font-size="15" text-anchor="middle" fill="#0f172a">El modelo no falla en ESE rasgo.</text>
+<text x="740" y="390" font-size="15" text-anchor="middle" fill="#0f172a">No prueba que sea correcto:</text>
+<text x="740" y="416" font-size="15" text-anchor="middle" fill="#0f172a">otros rasgos pueden estar mal</text>
+<text x="740" y="442" font-size="15" text-anchor="middle" fill="#0f172a">y la potencia depende de</text>
+<text x="740" y="468" font-size="15" text-anchor="middle" fill="#0f172a">cuánto sepa T de lo que falla.</text>
+<line x1="895" y1="240" x2="895" y2="272" stroke="#0f172a" stroke-width="3"/>
+<line x1="895" y1="272" x2="260" y2="272" stroke="#0f172a" stroke-width="3"/>
+<polygon points="260,300 254,289 266,289" fill="#0f172a"/>
+<line x1="260" y1="272" x2="260" y2="298" stroke="#0f172a" stroke-width="3"/>
+<line x1="740" y1="272" x2="740" y2="298" stroke="#0f172a" stroke-width="3"/>
+<polygon points="740,300 734,289 746,289" fill="#0f172a"/>
+<text x="500" y="535" font-size="15" text-anchor="middle" fill="#475569">Cada estadístico T examina un rasgo; conviene usar varios, elegidos antes de mirar los resultados.</text>
+</svg>

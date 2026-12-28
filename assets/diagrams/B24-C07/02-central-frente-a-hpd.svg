@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Intervalo central frente a intervalo de máxima densidad en una posterior asimétrica</title>
+<desc>Curva de la posterior Beta(1,11), con máximo en cero y cola larga a la derecha. El intervalo central del 95 por ciento va de 0,002 a 0,285 y mide 0,283. El intervalo de máxima densidad del 95 por ciento va de 0,000 a 0,238 y mide 0,238, más corto.</desc>
+<rect width="1000" height="560" fill="#fbfaf5"/>
+<text x="500" y="36" font-size="22" text-anchor="middle" font-weight="bold" fill="#2b2b2b">Cero éxitos en diez ensayos: dos formas de resumir la misma posterior</text>
+<text x="500" y="64" font-size="15" text-anchor="middle" fill="#555">Posterior Beta(1,11) con prior plana. El eje llega hasta θ = 0,6</text>
+<line x1="90" y1="450" x2="910" y2="450" stroke="#333" stroke-width="2"/>
+<line x1="90" y1="450" x2="90" y2="150" stroke="#333" stroke-width="2"/>
+<polyline points="90,175 117,225 145,267 172,302 199,331 227,354 254,373 281,389 309,402 336,412 363,420 391,427 418,432 445,436 473,440 500,442 527,444 555,446 582,447 609,448 637,448 664,449 691,449 719,449 746,450 910,450" fill="none" stroke="#1b6e3c" stroke-width="5"/>
+<g font-size="15" text-anchor="middle" fill="#222">
+<line x1="90" y1="450" x2="90" y2="457" stroke="#333" stroke-width="2"/><text x="90" y="477">0,0</text>
+<line x1="363" y1="450" x2="363" y2="457" stroke="#333" stroke-width="2"/><text x="363" y="477">0,2</text>
+<line x1="637" y1="450" x2="637" y2="457" stroke="#333" stroke-width="2"/><text x="637" y="477">0,4</text>
+<line x1="910" y1="450" x2="910" y2="457" stroke="#333" stroke-width="2"/><text x="910" y="477">0,6</text>
+</g>
+<rect x="93" y="500" width="387" height="16" fill="#1f6feb"/>
+<text x="500" y="513" font-size="15" fill="#1f6feb">Central: 0,002 a 0,285 (ancho 0,283)</text>
+<rect x="90" y="522" width="325" height="16" fill="#b3261e"/>
+<text x="435" y="535" font-size="15" fill="#b3261e">Máxima densidad: 0,000 a 0,238 (ancho 0,238)</text>
+<text x="300" y="165" font-size="16" font-weight="bold" fill="#1b6e3c">El valor más plausible es 0 y la densidad solo baja</text>
+<text x="300" y="187" font-size="15" fill="#1b6e3c">El intervalo central deja fuera los valores más plausibles</text>
+<text x="300" y="209" font-size="15" fill="#1b6e3c">y el de máxima densidad no</text>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Tamaño efectivo de muestra estimado y teórico en cadenas AR(1)</title>
+<desc>Barras en escala logarítmica para cuatro cadenas de 2000 datos con autocorrelación phi igual a 0, 0,5, 0,9 y 0,99. El valor teórico es 8000, 2666,7, 421,1 y 40,2 y el estimado es 8058,1, 2634,3, 436,4 y 52,0. El estimador acierta con claridad salvo en el caso más extremo, donde sobrestima.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">ESS teórico y estimado, 4 cadenas de 2000 datos AR(1)</text>
+<line x1="130" y1="440" x2="900" y2="440" stroke="#334155" stroke-width="2"/>
+<line x1="130" y1="120" x2="130" y2="440" stroke="#334155" stroke-width="2"/>
+<text x="120" y="445" font-size="14" text-anchor="end" fill="#0f172a">10</text>
+<text x="120" y="345" font-size="14" text-anchor="end" fill="#0f172a">100</text>
+<text x="120" y="245" font-size="14" text-anchor="end" fill="#0f172a">1000</text>
+<text x="120" y="145" font-size="14" text-anchor="end" fill="#0f172a">10000</text>
+<line x1="130" y1="340" x2="900" y2="340" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="6 6"/>
+<line x1="130" y1="240" x2="900" y2="240" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="6 6"/>
+<line x1="130" y1="140" x2="900" y2="140" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="6 6"/>
+<rect x="170" y="150" width="56" height="290" fill="#3b82f6" stroke="#334155" stroke-width="1.5"/>
+<rect x="230" y="149" width="56" height="291" fill="#16a34a" stroke="#334155" stroke-width="1.5"/>
+<text x="198" y="142" font-size="14" text-anchor="middle" fill="#0f172a">8000</text>
+<text x="258" y="134" font-size="14" text-anchor="middle" fill="#0f172a">8058</text>
+<text x="228" y="468" font-size="16" text-anchor="middle" fill="#0f172a">phi 0</text>
+<rect x="360" y="197" width="56" height="243" fill="#3b82f6" stroke="#334155" stroke-width="1.5"/>
+<rect x="420" y="198" width="56" height="242" fill="#16a34a" stroke="#334155" stroke-width="1.5"/>
+<text x="388" y="190" font-size="14" text-anchor="middle" fill="#0f172a">2667</text>
+<text x="448" y="214" font-size="14" text-anchor="middle" fill="#0f172a">2634</text>
+<text x="418" y="468" font-size="16" text-anchor="middle" fill="#0f172a">phi 0,5</text>
+<rect x="550" y="278" width="56" height="162" fill="#3b82f6" stroke="#334155" stroke-width="1.5"/>
+<rect x="610" y="276" width="56" height="164" fill="#16a34a" stroke="#334155" stroke-width="1.5"/>
+<text x="578" y="270" font-size="14" text-anchor="middle" fill="#0f172a">421</text>
+<text x="638" y="268" font-size="14" text-anchor="middle" fill="#0f172a">436</text>
+<text x="608" y="468" font-size="16" text-anchor="middle" fill="#0f172a">phi 0,9</text>
+<rect x="740" y="380" width="56" height="60" fill="#3b82f6" stroke="#334155" stroke-width="1.5"/>
+<rect x="800" y="368" width="56" height="72" fill="#16a34a" stroke="#334155" stroke-width="1.5"/>
+<text x="768" y="372" font-size="14" text-anchor="middle" fill="#0f172a">40</text>
+<text x="828" y="360" font-size="14" text-anchor="middle" fill="#0f172a">52</text>
+<text x="798" y="468" font-size="16" text-anchor="middle" fill="#0f172a">phi 0,99</text>
+<rect x="300" y="494" width="22" height="16" fill="#3b82f6" stroke="#334155"/>
+<text x="330" y="508" font-size="15" fill="#0f172a">teórico: 8000 (1-phi)/(1+phi)</text>
+<rect x="610" y="494" width="22" height="16" fill="#16a34a" stroke="#334155"/>
+<text x="640" y="508" font-size="15" fill="#0f172a">estimado con Geyer</text>
+<text x="500" y="540" font-size="15" text-anchor="middle" fill="#0f172a">Con autocorrelación muy alta, el estimador es optimista (52 frente a 40,2)</text>
+</svg>
