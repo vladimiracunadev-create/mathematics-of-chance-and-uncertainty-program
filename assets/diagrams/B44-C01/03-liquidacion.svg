@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Fondo común y liquidación entre operadores ficticios</title>
+<desc>Tres operadores ficticios aportan al fondo común según sus ventas, el fondo paga a los ganadores de cada país y los saldos netos suman cero.</desc>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">El fondo común y la compensación de saldos</text>
+<rect x="30" y="85" width="250" height="95" fill="#dcfce7" stroke="#334155" stroke-width="2"/>
+<text x="155" y="120" font-size="17" text-anchor="middle" font-weight="bold" fill="#0f172a">País A</text>
+<text x="155" y="148" font-size="15" text-anchor="middle" fill="#0f172a">40 millones de apuestas</text>
+<text x="155" y="168" font-size="15" text-anchor="middle" fill="#0f172a">aporta 5.000.000</text>
+<rect x="30" y="215" width="250" height="95" fill="#dcfce7" stroke="#334155" stroke-width="2"/>
+<text x="155" y="250" font-size="17" text-anchor="middle" font-weight="bold" fill="#0f172a">País B</text>
+<text x="155" y="278" font-size="15" text-anchor="middle" fill="#0f172a">35 millones de apuestas</text>
+<text x="155" y="298" font-size="15" text-anchor="middle" fill="#0f172a">aporta 4.375.000</text>
+<rect x="30" y="345" width="250" height="95" fill="#dcfce7" stroke="#334155" stroke-width="2"/>
+<text x="155" y="380" font-size="17" text-anchor="middle" font-weight="bold" fill="#0f172a">País C</text>
+<text x="155" y="408" font-size="15" text-anchor="middle" fill="#0f172a">25 millones de apuestas</text>
+<text x="155" y="428" font-size="15" text-anchor="middle" fill="#0f172a">aporta 3.125.000</text>
+<rect x="385" y="150" width="230" height="200" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+<text x="500" y="200" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">Fondo común</text>
+<text x="500" y="232" font-size="15" text-anchor="middle" fill="#0f172a">categoría 3+0</text>
+<text x="500" y="256" font-size="15" text-anchor="middle" fill="#0f172a">12.500.000 en total</text>
+<text x="500" y="290" font-size="15" text-anchor="middle" fill="#0f172a">318.955 ganadores</text>
+<text x="500" y="314" font-size="15" text-anchor="middle" fill="#0f172a">39,19 por ganador</text>
+<rect x="720" y="85" width="250" height="95" fill="#fef3c7" stroke="#334155" stroke-width="2"/>
+<text x="845" y="120" font-size="17" text-anchor="middle" font-weight="bold" fill="#0f172a">Ganadores de A</text>
+<text x="845" y="148" font-size="15" text-anchor="middle" fill="#0f172a">127.410: debe pagar 4.993.259</text>
+<text x="845" y="168" font-size="15" text-anchor="middle" fill="#0f172a">saldo +6.741</text>
+<rect x="720" y="215" width="250" height="95" fill="#fef3c7" stroke="#334155" stroke-width="2"/>
+<text x="845" y="250" font-size="17" text-anchor="middle" font-weight="bold" fill="#0f172a">Ganadores de B</text>
+<text x="845" y="278" font-size="15" text-anchor="middle" fill="#0f172a">111.702: debe pagar 4.377.655</text>
+<text x="845" y="298" font-size="15" text-anchor="middle" fill="#0f172a">saldo -2.655</text>
+<rect x="720" y="345" width="250" height="95" fill="#fef3c7" stroke="#334155" stroke-width="2"/>
+<text x="845" y="380" font-size="17" text-anchor="middle" font-weight="bold" fill="#0f172a">Ganadores de C</text>
+<text x="845" y="408" font-size="15" text-anchor="middle" fill="#0f172a">79.843: debe pagar 3.129.086</text>
+<text x="845" y="428" font-size="15" text-anchor="middle" fill="#0f172a">saldo -4.086</text>
+<line x1="280" y1="132" x2="383" y2="210" stroke="#334155" stroke-width="2" marker-end="url(#f)"/>
+<line x1="280" y1="262" x2="383" y2="250" stroke="#334155" stroke-width="2" marker-end="url(#f)"/>
+<line x1="280" y1="392" x2="383" y2="300" stroke="#334155" stroke-width="2" marker-end="url(#f)"/>
+<line x1="617" y1="210" x2="718" y2="132" stroke="#334155" stroke-width="2" marker-end="url(#f)"/>
+<line x1="617" y1="250" x2="718" y2="262" stroke="#334155" stroke-width="2" marker-end="url(#f)"/>
+<line x1="617" y1="300" x2="718" y2="392" stroke="#334155" stroke-width="2" marker-end="url(#f)"/>
+<text x="500" y="490" font-size="16" text-anchor="middle" fill="#0f172a">La suma de saldos es cero: la compensación solo reparte diferencias, no crea dinero.</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#0f172a">Cifras de una simulación con datos ficticios y semilla fija.</text>
+</svg>

@@ -3,9 +3,9 @@
 
 # 📘 Bloque 46 — Casinos y ruleta
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 1069 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 1087 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-1069-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-1087-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -123,24 +123,24 @@ Esta figura es la base de las clases sobre sesgo físico, desviación muestral y
 | [B46-C02 — Ruleta americana](B46-C02.md) | ✅ desarrollada | B16, B18 |
 | [B46-C03 — Espacio muestral](B46-C03.md) | ✅ desarrollada | B16, B18 |
 | [B46-C04 — Sesgo físico](B46-C04.md) | ✅ desarrollada | B16, B18 |
-| [B46-C05 — Independencia](B46-C05.md) | 📝 ficha (por desarrollar) | B16, B18 |
-| [B46-C06 — Margen de casa](B46-C06.md) | 📝 ficha (por desarrollar) | B16, B18 |
+| [B46-C05 — Independencia](B46-C05.md) | ✅ desarrollada | B16, B18 |
+| [B46-C06 — Margen de casa](B46-C06.md) | ✅ desarrollada | B16, B18 |
 | [B46-C07 — Volatilidad](B46-C07.md) | ✅ desarrollada | B16, B18 |
 | [B46-C08 — Inspección mecánica](B46-C08.md) | ✅ desarrollada | B16, B18 |
 | [B46-C09 — Historia](B46-C09.md) | ✅ desarrollada | B16, B18 |
-| [B46-C10 — Juego responsable](B46-C10.md) | 📝 ficha (por desarrollar) | B16, B18 |
-| [B46-C11 — Historia de ruedas y reglas](B46-C11.md) | 📝 ficha (por desarrollar) | B16, B18 |
+| [B46-C10 — Juego responsable](B46-C10.md) | ✅ desarrollada | B16, B18 |
+| [B46-C11 — Historia de ruedas y reglas](B46-C11.md) | ✅ desarrollada | B16, B18 |
 | [B46-C12 — Espacios de resultados y categorías](B46-C12.md) | 📝 ficha (por desarrollar) | B16, B18 |
 | [B46-C13 — Distribuciones de pagos hipotéticos](B46-C13.md) | ✅ desarrollada | B16, B18 |
 | [B46-C14 — Esperanza y varianza de pagos](B46-C14.md) | ✅ desarrollada | B16, B18 |
 | [B46-C15 — Dependencia y sesgo bajo hipótesis](B46-C15.md) | ✅ desarrollada | B16, B18 |
-| [B46-C16 — Diferencia entre desviación muestral y sesgo físico](B46-C16.md) | 📝 ficha (por desarrollar) | B16, B18 |
-| [B46-C17 — Instrumentos de certificación mecánica](B46-C17.md) | 📝 ficha (por desarrollar) | B16, B18 |
+| [B46-C16 — Diferencia entre desviación muestral y sesgo físico](B46-C16.md) | ✅ desarrollada | B16, B18 |
+| [B46-C17 — Instrumentos de certificación mecánica](B46-C17.md) | ✅ desarrollada | B16, B18 |
 | [B46-C18 — Condiciones de observación y error](B46-C18.md) | 📝 ficha (por desarrollar) | B16, B18 |
 | [B46-C19 — Sistemas de progresión y falacias](B46-C19.md) | ✅ desarrollada | B16, B18 |
 | [B46-C20 — Ruletas digitales frente a mecánicas](B46-C20.md) | ✅ desarrollada | B16, B18 |
 | [B46-C21 — Comparación de reglas publicadas](B46-C21.md) | ✅ desarrollada | B16, B18 |
-| [B46-C22 — Simulaciones neutrales de riesgo](B46-C22.md) | 📝 ficha (por desarrollar) | B16, B18 |
+| [B46-C22 — Simulaciones neutrales de riesgo](B46-C22.md) | ✅ desarrollada | B16, B18 |
 | [B46-C23 — Riesgo económico y medidas de protección](B46-C23.md) | 📝 ficha (por desarrollar) | B16, B18 |
 <!-- clases:fin -->
 
