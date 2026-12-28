@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Dos regresiones distintas y el riesgo de extrapolar</title>
+<desc>A la izquierda, una nube de puntos con dos rectas que se cruzan en el punto de las medias: la de y sobre x y la de x sobre y, con pendientes 5,112 y 5,448 al expresarlas en el mismo eje. A la derecha, una recta con la zona observada de 1 a 12 horas y las predicciones en 6,5 y en 20 horas.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Dos advertencias sobre la recta ajustada</text>
+<text x="250" y="80" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Dos rectas, dos preguntas</text>
+<rect x="40" y="95" width="420" height="330" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<ellipse cx="250" cy="260" rx="170" ry="75" transform="rotate(-30 250 260)" fill="#e0f2fe" stroke="#64748b" stroke-width="2"/>
+<line x1="90" y1="365" x2="410" y2="150" stroke="#2563eb" stroke-width="3"/>
+<line x1="120" y1="395" x2="380" y2="125" stroke="#dc2626" stroke-width="3"/>
+<circle cx="250" cy="260" r="6" fill="#0f172a"/>
+<text x="262" y="285" font-size="14" fill="#0f172a">punto de las medias</text>
+<text x="60" y="130" font-size="16" fill="#1d4ed8">y sobre x: pendiente 5,112</text>
+<text x="60" y="152" font-size="16" fill="#dc2626">x sobre y, vista en el mismo eje: 5,448</text>
+<text x="250" y="455" font-size="16" text-anchor="middle" fill="#475569">Ambas pasan por las medias; la inversa de una</text>
+<text x="250" y="477" font-size="16" text-anchor="middle" fill="#475569">no es la otra mientras la correlación no sea 1.</text>
+<text x="745" y="80" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Interpolar y extrapolar</text>
+<rect x="520" y="95" width="440" height="330" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<rect x="560" y="105" width="140" height="310" fill="#dcfce7"/>
+<text x="630" y="130" font-size="14" text-anchor="middle" fill="#166534">zona observada</text>
+<text x="630" y="148" font-size="14" text-anchor="middle" fill="#166534">1 a 12 horas</text>
+<line x1="545" y1="380" x2="945" y2="130" stroke="#2563eb" stroke-width="3"/>
+<line x1="760" y1="245" x2="945" y2="130" stroke="#2563eb" stroke-width="3" stroke-dasharray="8 6"/>
+<circle cx="640" cy="330" r="6" fill="#0f172a"/>
+<text x="706" y="355" font-size="16" fill="#0f172a">6,5 h: 73,50</text>
+<circle cx="920" cy="146" r="6" fill="#dc2626"/>
+<text x="905" y="190" font-size="16" text-anchor="end" fill="#dc2626">20 h: 142,51, sin respaldo</text>
+<text x="745" y="455" font-size="16" text-anchor="middle" fill="#475569">Fuera de lo observado, la recta es una suposición,</text>
+<text x="745" y="477" font-size="16" text-anchor="middle" fill="#475569">no un resultado de los datos.</text>
+</svg>

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Del patrón de residuos a la posible causa y a la acción</title>
+<desc>Tabla en tres columnas con flechas. Cada fila une un patrón de los residuos con su causa probable y una acción razonable: forma de U con relación curva y añadir un término cuadrático o transformar; embudo con varianza no constante y usar errores robustos o modelar la varianza; atípico aislado con error de registro o caso distinto y revisar el dato; tendencia o rachas con dependencia entre casos y modelar la dependencia.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Leer el patrón, pensar la causa, decidir la acción</text>
+<rect x="30" y="60" width="260" height="40" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<rect x="370" y="60" width="270" height="40" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<rect x="720" y="60" width="250" height="40" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="160" y="87" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Patrón observado</text>
+<text x="505" y="87" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Causa probable</text>
+<text x="845" y="87" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Acción razonable</text>
+<rect x="30" y="125" width="260" height="75" fill="#ffedd5" stroke="#334155" stroke-width="2"/>
+<rect x="370" y="125" width="270" height="75" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<rect x="720" y="125" width="250" height="75" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="160" y="157" font-size="16" text-anchor="middle" fill="#0f172a">Forma de U o de S</text>
+<text x="160" y="180" font-size="14" text-anchor="middle" fill="#475569">media de residuos por tramos</text>
+<text x="505" y="157" font-size="16" text-anchor="middle" fill="#0f172a">La relación no es una recta</text>
+<text x="505" y="180" font-size="14" text-anchor="middle" fill="#475569">o falta una variable</text>
+<text x="845" y="157" font-size="16" text-anchor="middle" fill="#0f172a">Añadir término cuadrático,</text>
+<text x="845" y="180" font-size="16" text-anchor="middle" fill="#0f172a">transformar, ampliar modelo</text>
+<rect x="30" y="225" width="260" height="75" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<rect x="370" y="225" width="270" height="75" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<rect x="720" y="225" width="250" height="75" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="160" y="257" font-size="16" text-anchor="middle" fill="#0f172a">Embudo</text>
+<text x="160" y="280" font-size="14" text-anchor="middle" fill="#475569">la dispersión crece con x</text>
+<text x="505" y="257" font-size="16" text-anchor="middle" fill="#0f172a">Varianza no constante</text>
+<text x="505" y="280" font-size="14" text-anchor="middle" fill="#475569">errores proporcionales al nivel</text>
+<text x="845" y="257" font-size="16" text-anchor="middle" fill="#0f172a">Errores robustos, pesos,</text>
+<text x="845" y="280" font-size="16" text-anchor="middle" fill="#0f172a">o modelar en logaritmos</text>
+<rect x="30" y="325" width="260" height="75" fill="#ede9fe" stroke="#334155" stroke-width="2"/>
+<rect x="370" y="325" width="270" height="75" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<rect x="720" y="325" width="250" height="75" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="160" y="357" font-size="16" text-anchor="middle" fill="#0f172a">Un punto muy lejos</text>
+<text x="160" y="380" font-size="14" text-anchor="middle" fill="#475569">residuo estandarizado mayor que 3</text>
+<text x="505" y="357" font-size="16" text-anchor="middle" fill="#0f172a">Error de registro o caso</text>
+<text x="505" y="380" font-size="16" text-anchor="middle" fill="#0f172a">de otra población</text>
+<text x="845" y="357" font-size="16" text-anchor="middle" fill="#0f172a">Revisar el dato; ajustar con</text>
+<text x="845" y="380" font-size="16" text-anchor="middle" fill="#0f172a">y sin él; no borrar sin razón</text>
+<rect x="30" y="425" width="260" height="75" fill="#dcfce7" stroke="#334155" stroke-width="2"/>
+<rect x="370" y="425" width="270" height="75" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<rect x="720" y="425" width="250" height="75" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="160" y="457" font-size="16" text-anchor="middle" fill="#0f172a">Rachas de un mismo signo</text>
+<text x="160" y="480" font-size="14" text-anchor="middle" fill="#475569">pocos cambios de signo</text>
+<text x="505" y="457" font-size="16" text-anchor="middle" fill="#0f172a">Dependencia entre casos</text>
+<text x="505" y="480" font-size="14" text-anchor="middle" fill="#475569">o curvatura no modelada</text>
+<text x="845" y="457" font-size="16" text-anchor="middle" fill="#0f172a">Modelar el orden o el tiempo,</text>
+<text x="845" y="480" font-size="16" text-anchor="middle" fill="#0f172a">errores agrupados</text>
+<line x1="290" y1="162" x2="365" y2="162" stroke="#334155" stroke-width="3"/>
+<line x1="640" y1="162" x2="715" y2="162" stroke="#334155" stroke-width="3"/>
+<line x1="290" y1="262" x2="365" y2="262" stroke="#334155" stroke-width="3"/>
+<line x1="640" y1="262" x2="715" y2="262" stroke="#334155" stroke-width="3"/>
+<line x1="290" y1="362" x2="365" y2="362" stroke="#334155" stroke-width="3"/>
+<line x1="640" y1="362" x2="715" y2="362" stroke="#334155" stroke-width="3"/>
+<line x1="290" y1="462" x2="365" y2="462" stroke="#334155" stroke-width="3"/>
+<line x1="640" y1="462" x2="715" y2="462" stroke="#334155" stroke-width="3"/>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#475569">Un patrón es una pista, no un veredicto: cada acción exige volver a ajustar y volver a mirar.</text>
+</svg>

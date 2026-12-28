@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Estadístico de Pearson sobre grados de libertad en tres modelos</title>
+<desc>Gráfico de barras con el estadístico de Pearson dividido por los grados de libertad: 0,915 para el modelo de Poisson con exposición, 2,006 para el modelo que ignora la exposición y 3,646 para datos con sobredispersión. Una línea horizontal marca el valor 1 que se espera si el modelo de Poisson es adecuado.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="28" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un termómetro de dispersión: Pearson dividido por los grados de libertad</text>
+<line x1="100" y1="480" x2="640" y2="480" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="80" x2="100" y2="480" stroke="#334155" stroke-width="2"/>
+<text x="90" y="486" font-size="14" text-anchor="end" fill="#475569">0</text>
+<text x="90" y="366" font-size="14" text-anchor="end" fill="#475569">1</text>
+<text x="90" y="246" font-size="14" text-anchor="end" fill="#475569">2</text>
+<text x="90" y="126" font-size="14" text-anchor="end" fill="#475569">3</text>
+<rect x="140" y="370" width="110" height="110" fill="#bbf7d0" stroke="#334155" stroke-width="1"/>
+<rect x="320" y="240" width="110" height="240" fill="#fde68a" stroke="#334155" stroke-width="1"/>
+<rect x="500" y="43" width="110" height="437" fill="#fecaca" stroke="#334155" stroke-width="1"/>
+<line x1="100" y1="360" x2="640" y2="360" stroke="#dc2626" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="195" y="410" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">0,915</text>
+<text x="375" y="290" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">2,006</text>
+<text x="555" y="95" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">3,646</text>
+<text x="195" y="505" font-size="14" text-anchor="middle" fill="#0f172a">con exposición</text>
+<text x="375" y="505" font-size="14" text-anchor="middle" fill="#0f172a">sin exposición</text>
+<text x="555" y="505" font-size="14" text-anchor="middle" fill="#0f172a">sobredispersión</text>
+<text x="606" y="352" font-size="14" text-anchor="end" fill="#dc2626">valor esperado: 1</text>
+<rect x="680" y="100" width="290" height="380" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="825" y="135" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Qué hacer con ello</text>
+<text x="695" y="172" font-size="16" fill="#0f172a">Cerca de 1: la varianza</text>
+<text x="695" y="194" font-size="16" fill="#0f172a">coincide con la media.</text>
+<text x="695" y="236" font-size="16" fill="#0f172a">Mucho mayor que 1: los</text>
+<text x="695" y="258" font-size="16" fill="#0f172a">errores estándar de Poisson</text>
+<text x="695" y="280" font-size="16" fill="#0f172a">son demasiado optimistas.</text>
+<text x="695" y="322" font-size="16" fill="#0f172a">Con 3,646 el error de la</text>
+<text x="695" y="344" font-size="16" fill="#0f172a">pendiente pasa de 0,0376 a</text>
+<text x="695" y="366" font-size="16" fill="#0f172a">0,0718 al corregirlo.</text>
+<text x="695" y="408" font-size="16" fill="#475569">Antes de culpar al azar,</text>
+<text x="695" y="430" font-size="16" fill="#475569">revisa la exposición y las</text>
+<text x="695" y="452" font-size="16" fill="#475569">variables omitidas.</text>
+</svg>

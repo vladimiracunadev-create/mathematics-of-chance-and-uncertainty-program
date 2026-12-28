@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Efecto corregido para distintas fuerzas de un confusor no medido</title>
+<desc>Cuadrícula de cuatro filas por cuatro columnas con el efecto corregido a partir de 3,82 según gamma, el efecto del confusor sobre el resultado, y delta, su diferencia entre tratados y controles. Las celdas con valor negativo indican que el efecto se invertiría.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cuánto resiste el efecto estimado de 3,82</text>
+<text x="560" y="85" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">delta: diferencia del confusor entre tratados y controles</text>
+<text x="170" y="150" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">gamma</text>
+<text x="170" y="172" font-size="14" text-anchor="middle" fill="#334155">efecto en Y</text>
+<g font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">
+<text x="340" y="150">0,25</text><text x="500" y="150">0,50</text><text x="660" y="150">1,00</text><text x="820" y="150">1,50</text>
+</g>
+<g font-size="18" text-anchor="end" fill="#0f172a" font-weight="bold">
+<text x="255" y="225">0,5</text><text x="255" y="305">1,0</text><text x="255" y="385">2,0</text><text x="255" y="465">4,0</text>
+</g>
+<g stroke="#334155" stroke-width="2">
+<rect x="270" y="185" width="140" height="60" fill="#bbf7d0"/><rect x="430" y="185" width="140" height="60" fill="#bbf7d0"/><rect x="590" y="185" width="140" height="60" fill="#bbf7d0"/><rect x="750" y="185" width="140" height="60" fill="#bbf7d0"/>
+<rect x="270" y="265" width="140" height="60" fill="#bbf7d0"/><rect x="430" y="265" width="140" height="60" fill="#bbf7d0"/><rect x="590" y="265" width="140" height="60" fill="#d9f99d"/><rect x="750" y="265" width="140" height="60" fill="#fde68a"/>
+<rect x="270" y="345" width="140" height="60" fill="#bbf7d0"/><rect x="430" y="345" width="140" height="60" fill="#d9f99d"/><rect x="590" y="345" width="140" height="60" fill="#fde68a"/><rect x="750" y="345" width="140" height="60" fill="#fdba74"/>
+<rect x="270" y="425" width="140" height="60" fill="#d9f99d"/><rect x="430" y="425" width="140" height="60" fill="#fde68a"/><rect x="590" y="425" width="140" height="60" fill="#fca5a5"/><rect x="750" y="425" width="140" height="60" fill="#fca5a5"/>
+</g>
+<g font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">
+<text x="340" y="223">3,70</text><text x="500" y="223">3,57</text><text x="660" y="223">3,32</text><text x="820" y="223">3,07</text>
+<text x="340" y="303">3,57</text><text x="500" y="303">3,32</text><text x="660" y="303">2,82</text><text x="820" y="303">2,32</text>
+<text x="340" y="383">3,32</text><text x="500" y="383">2,82</text><text x="660" y="383">1,82</text><text x="820" y="383">0,82</text>
+<text x="340" y="463">2,82</text><text x="500" y="463">1,82</text><text x="660" y="463">-0,18</text><text x="820" y="463">-2,18</text>
+</g>
+<text x="500" y="518" font-size="16" text-anchor="middle" fill="#0f172a">Efecto corregido = 3,82 menos gamma por delta. El efecto se anula cuando ese producto llega a 3,82.</text>
+<text x="500" y="542" font-size="16" text-anchor="middle" fill="#334155">Con gamma = 4 y delta = 1 el signo ya cambia (-0,18); con gamma = 1 haría falta un delta de 3,82.</text>
+</svg>

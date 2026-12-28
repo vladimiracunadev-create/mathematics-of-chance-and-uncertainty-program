@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Ruta de diagnóstico y respuesta ante la sobredispersión</title>
+<desc>Diagrama de flujo: se ajusta el modelo de Poisson, se calcula el cociente de Pearson phi, y según su valor se acepta el modelo, se busca la causa, o se corrige con quasi-Poisson, binomial negativa o errores robustos.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Qué hacer cuando la varianza excede a la media</text>
+<rect x="320" y="65" width="360" height="60" rx="10" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="500" y="102" font-size="18" text-anchor="middle" fill="#0f172a">Ajustar Poisson y calcular phi</text>
+<path d="M500 125 L500 160" stroke="#334155" stroke-width="3" fill="none"/>
+<polygon points="500,160 492,146 508,146" fill="#334155"/>
+<rect x="320" y="160" width="360" height="60" rx="10" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="500" y="197" font-size="18" text-anchor="middle" fill="#0f172a">phi = Pearson / (n - p)</text>
+<path d="M360 220 L160 270" stroke="#334155" stroke-width="3" fill="none"/>
+<path d="M500 220 L500 270" stroke="#334155" stroke-width="3" fill="none"/>
+<path d="M640 220 L840 270" stroke="#334155" stroke-width="3" fill="none"/>
+<rect x="30" y="270" width="270" height="85" rx="10" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="165" y="305" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">phi cerca de 1</text>
+<text x="165" y="332" font-size="16" text-anchor="middle" fill="#0f172a">Poisson es razonable</text>
+<rect x="365" y="270" width="270" height="85" rx="10" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="500" y="305" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">phi mayor que 1</text>
+<text x="500" y="332" font-size="16" text-anchor="middle" fill="#0f172a">sobredispersión</text>
+<rect x="700" y="270" width="270" height="85" rx="10" fill="#e9d5ff" stroke="#334155" stroke-width="2"/>
+<text x="835" y="305" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">phi menor que 1</text>
+<text x="835" y="332" font-size="16" text-anchor="middle" fill="#0f172a">subdispersión: revisar</text>
+<path d="M500 355 L500 385" stroke="#334155" stroke-width="3" fill="none"/>
+<polygon points="500,385 492,371 508,371" fill="#334155"/>
+<rect x="150" y="385" width="700" height="50" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="417" font-size="17" text-anchor="middle" fill="#0f172a">Primero buscar la causa: variable omitida, grupos, ceros de más, forma de x</text>
+<rect x="40" y="460" width="290" height="80" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="185" y="492" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Quasi-Poisson</text>
+<text x="185" y="518" font-size="16" text-anchor="middle" fill="#0f172a">corrige errores estándar</text>
+<rect x="355" y="460" width="290" height="80" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="492" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Binomial negativa</text>
+<text x="500" y="518" font-size="16" text-anchor="middle" fill="#0f172a">nueva varianza y verosimilitud</text>
+<rect x="670" y="460" width="290" height="80" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="815" y="492" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Errores robustos</text>
+<text x="815" y="518" font-size="16" text-anchor="middle" fill="#0f172a">sin suponer la varianza</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Mínimos cuadrados como proyección ortogonal</title>
+<desc>Esquema geométrico: el vector de respuestas y se proyecta sobre el plano generado por las columnas de la matriz X. La proyección es el vector de valores ajustados y el segmento restante, perpendicular al plano, es el vector de residuos.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Ajustar es proyectar: el residuo cae perpendicular al plano de X</text>
+<polygon points="120,400 640,400 800,270 280,270" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="210" y="385" font-size="16" fill="#0f172a">Plano de las columnas de X</text>
+<text x="210" y="360" font-size="14" fill="#475569">(unos y horas de práctica)</text>
+<line x1="460" y1="335" x2="460" y2="110" stroke="#dc2626" stroke-width="3"/>
+<line x1="300" y1="360" x2="460" y2="335" stroke="#2563eb" stroke-width="3"/>
+<line x1="300" y1="360" x2="460" y2="110" stroke="#0f172a" stroke-width="3"/>
+<circle cx="300" cy="360" r="6" fill="#0f172a"/>
+<circle cx="460" cy="335" r="6" fill="#2563eb"/>
+<circle cx="460" cy="110" r="6" fill="#0f172a"/>
+<polyline points="445,338 443,322 458,320" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="470" y="105" font-size="18" fill="#0f172a" font-weight="bold">y (respuestas observadas)</text>
+<text x="475" y="345" font-size="18" fill="#1d4ed8" font-weight="bold">y ajustado = X b</text>
+<text x="475" y="230" font-size="18" fill="#dc2626" font-weight="bold">residuo e</text>
+<text x="290" y="414" font-size="14" fill="#475569">origen</text>
+<rect x="640" y="110" width="330" height="300" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="805" y="145" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Qué dice la figura</text>
+<text x="655" y="180" font-size="16" fill="#0f172a">1. El ajuste es el punto del</text>
+<text x="655" y="202" font-size="16" fill="#0f172a">plano más cercano a y.</text>
+<text x="655" y="240" font-size="16" fill="#0f172a">2. Lo más cercano se alcanza</text>
+<text x="655" y="262" font-size="16" fill="#0f172a">cuando el residuo es</text>
+<text x="655" y="284" font-size="16" fill="#0f172a">perpendicular al plano.</text>
+<text x="655" y="322" font-size="16" fill="#0f172a">3. Perpendicular significa que</text>
+<text x="655" y="344" font-size="16" fill="#0f172a">X traspuesta por e es cero:</text>
+<text x="655" y="366" font-size="16" fill="#0f172a">las ecuaciones normales.</text>
+<text x="500" y="470" font-size="16" text-anchor="middle" fill="#475569">Con doce observaciones, y vive en un espacio de doce dimensiones;</text>
+<text x="500" y="494" font-size="16" text-anchor="middle" fill="#475569">el plano de dos dimensiones solo contiene las rectas posibles.</text>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Aleatorizar corta la flecha del confusor hacia el tratamiento</title>
+<desc>Dos diagramas causales. A la izquierda, en un estudio observacional, la motivación previa U influye en quién se trata Z y en el resultado Y. A la derecha, en un experimento, una moneda decide Z y la flecha de U hacia Z desaparece.</desc>
+<defs><marker id="p" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#0f172a"/></marker></defs>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Con moneda, el confusor ya no decide quién se trata</text>
+<text x="250" y="100" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Estudio observacional</text>
+<text x="750" y="100" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Experimento aleatorizado</text>
+<line x1="500" y1="75" x2="500" y2="520" stroke="#94a3b8" stroke-width="2" stroke-dasharray="8 6"/>
+<rect x="150" y="140" width="200" height="70" rx="12" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="250" y="170" font-size="18" text-anchor="middle" fill="#0f172a">U motivación</text>
+<text x="250" y="195" font-size="16" text-anchor="middle" fill="#0f172a">(no observada)</text>
+<rect x="40" y="340" width="190" height="70" rx="12" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="135" y="370" font-size="18" text-anchor="middle" fill="#0f172a">Z tratamiento</text>
+<text x="135" y="395" font-size="16" text-anchor="middle" fill="#0f172a">se elige solo</text>
+<rect x="290" y="340" width="190" height="70" rx="12" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="385" y="370" font-size="18" text-anchor="middle" fill="#0f172a">Y resultado</text>
+<text x="385" y="395" font-size="16" text-anchor="middle" fill="#0f172a">puntaje final</text>
+<line x1="210" y1="212" x2="150" y2="336" stroke="#0f172a" stroke-width="3" marker-end="url(#p)"/>
+<line x1="290" y1="212" x2="360" y2="336" stroke="#0f172a" stroke-width="3" marker-end="url(#p)"/>
+<line x1="232" y1="375" x2="286" y2="375" stroke="#0f172a" stroke-width="3" marker-end="url(#p)"/>
+<text x="250" y="470" font-size="16" text-anchor="middle" fill="#7f1d1d">Camino abierto Z ← U → Y:</text>
+<text x="250" y="495" font-size="16" text-anchor="middle" fill="#7f1d1d">la diferencia mezcla efecto y selección</text>
+<rect x="650" y="140" width="200" height="70" rx="12" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="750" y="170" font-size="18" text-anchor="middle" fill="#0f172a">U motivación</text>
+<text x="750" y="195" font-size="16" text-anchor="middle" fill="#0f172a">(sigue existiendo)</text>
+<rect x="520" y="340" width="190" height="70" rx="12" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="615" y="370" font-size="18" text-anchor="middle" fill="#0f172a">Z tratamiento</text>
+<text x="615" y="395" font-size="16" text-anchor="middle" fill="#0f172a">lo fija el azar</text>
+<rect x="790" y="340" width="190" height="70" rx="12" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="885" y="370" font-size="18" text-anchor="middle" fill="#0f172a">Y resultado</text>
+<text x="885" y="395" font-size="16" text-anchor="middle" fill="#0f172a">puntaje final</text>
+<rect x="540" y="215" width="150" height="50" rx="25" fill="#e9d5ff" stroke="#334155" stroke-width="2"/>
+<text x="615" y="247" font-size="18" text-anchor="middle" fill="#0f172a">moneda</text>
+<line x1="615" y1="267" x2="615" y2="336" stroke="#0f172a" stroke-width="3" marker-end="url(#p)"/>
+<line x1="790" y1="212" x2="860" y2="336" stroke="#0f172a" stroke-width="3" marker-end="url(#p)"/>
+<line x1="712" y1="375" x2="786" y2="375" stroke="#0f172a" stroke-width="3" marker-end="url(#p)"/>
+<line x1="710" y1="212" x2="660" y2="290" stroke="#94a3b8" stroke-width="3" stroke-dasharray="6 6"/>
+<text x="730" y="300" font-size="28" fill="#b91c1c" font-weight="bold">×</text>
+<text x="750" y="470" font-size="16" text-anchor="middle" fill="#14532d">Sin camino Z ← U → Y:</text>
+<text x="750" y="495" font-size="16" text-anchor="middle" fill="#14532d">la diferencia estima el efecto</text>
+</svg>

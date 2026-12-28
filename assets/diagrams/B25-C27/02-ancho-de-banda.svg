@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Sesgo y dispersión según el ancho de banda</title>
+<desc>Cuatro filas con la media de 100 repeticiones del estimador local lineal y la desviación entre repeticiones: ancho 40 media 1,18 desviación 0,63; ancho 20 media 4,57 desviación 0,95; ancho 10 media 5,18 desviación 1,29; ancho 5 media 5,13 desviación 1,71. El valor verdadero es 5.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Ancho de banda: sesgo contra ruido</text>
+<line x1="230" y1="70" x2="230" y2="410" stroke="#334155" stroke-width="2"/>
+<line x1="230" y1="410" x2="960" y2="410" stroke="#334155" stroke-width="2"/>
+<g font-size="16" fill="#0f172a" text-anchor="middle">
+<text x="230" y="435">0</text><text x="320" y="435">1</text><text x="410" y="435">2</text><text x="500" y="435">3</text><text x="590" y="435">4</text><text x="680" y="435">5</text><text x="770" y="435">6</text><text x="860" y="435">7</text><text x="950" y="435">8</text>
+</g>
+<line x1="680" y1="70" x2="680" y2="410" stroke="#15803d" stroke-width="3" stroke-dasharray="8 6"/>
+<text x="685" y="85" font-size="16" fill="#166534">verdadero 5</text>
+<text x="20" y="135" font-size="18" fill="#0f172a" font-weight="bold">Ancho 40</text>
+<text x="20" y="157" font-size="14" fill="#334155">media 1,18</text>
+<line x1="279" y1="140" x2="393" y2="140" stroke="#0f172a" stroke-width="4"/>
+<circle cx="336" cy="140" r="10" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="410" y="146" font-size="16" fill="#7f1d1d">sesgo grande, poca dispersión (0,63)</text>
+<text x="20" y="225" font-size="18" fill="#0f172a" font-weight="bold">Ancho 20</text>
+<text x="20" y="247" font-size="14" fill="#334155">media 4,57</text>
+<line x1="556" y1="230" x2="727" y2="230" stroke="#0f172a" stroke-width="4"/>
+<circle cx="641" cy="230" r="10" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="740" y="236" font-size="16" fill="#0f172a">desviación 0,95</text>
+<text x="20" y="315" font-size="18" fill="#0f172a" font-weight="bold">Ancho 10</text>
+<text x="20" y="337" font-size="14" fill="#334155">media 5,18</text>
+<line x1="580" y1="320" x2="812" y2="320" stroke="#0f172a" stroke-width="4"/>
+<circle cx="696" cy="320" r="10" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="825" y="326" font-size="16" fill="#0f172a">desviación 1,29</text>
+<text x="20" y="395" font-size="18" fill="#0f172a" font-weight="bold">Ancho 5</text>
+<text x="20" y="417" font-size="14" fill="#334155">media 5,13</text>
+<line x1="538" y1="395" x2="846" y2="395" stroke="#0f172a" stroke-width="4"/>
+<circle cx="692" cy="395" r="10" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="500" y="470" font-size="16" text-anchor="middle" fill="#334155">Cada trazo va de la media menos una desviación a la media más una (90 píxeles por punto).</text>
+<rect x="30" y="485" width="940" height="60" rx="12" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="512" font-size="16" text-anchor="middle" fill="#0f172a">Una ventana ancha es estable y equivocada; una estrecha acierta en promedio pero varía mucho.</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#0f172a">Elegir el ancho es elegir cuánto sesgo se tolera a cambio de precisión.</text>
+</svg>

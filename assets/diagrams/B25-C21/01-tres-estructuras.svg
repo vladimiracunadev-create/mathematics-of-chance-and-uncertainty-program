@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Las tres estructuras básicas de un grafo causal y qué hace condicionar</title>
+<desc>Tres columnas: cadena X a M a Y, que se bloquea al condicionar por M; bifurcación X desde Z hacia Y, que se bloquea al condicionar por Z; y colisionador X hacia C desde Y, que está bloqueado de entrada y se abre al condicionar por C.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Tres piezas bastan para leer cualquier camino</text>
+<rect x="25" y="65" width="300" height="440" rx="12" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="175" y="98" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Cadena</text>
+<circle cx="70" cy="190" r="26" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<circle cx="175" cy="190" r="26" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<circle cx="280" cy="190" r="26" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="70" y="197" font-size="18" text-anchor="middle" fill="#0f172a">X</text>
+<text x="175" y="197" font-size="18" text-anchor="middle" fill="#0f172a">M</text>
+<text x="280" y="197" font-size="18" text-anchor="middle" fill="#0f172a">Y</text>
+<path d="M96 190 L147 190 M202 190 L252 190" stroke="#334155" stroke-width="3" fill="none"/>
+<polygon points="149,190 135,182 135,198" fill="#334155"/>
+<polygon points="254,190 240,182 240,198" fill="#334155"/>
+<text x="175" y="270" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Sin condicionar: abierto</text>
+<text x="175" y="298" font-size="16" text-anchor="middle" fill="#0f172a">X influye en Y a través de M</text>
+<text x="175" y="345" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Condicionando por M: bloqueado</text>
+<text x="175" y="373" font-size="16" text-anchor="middle" fill="#0f172a">Se pierde el efecto indirecto</text>
+<text x="175" y="450" font-size="16" text-anchor="middle" fill="#334155">M es mediador: no se ajusta</text>
+<text x="175" y="474" font-size="16" text-anchor="middle" fill="#334155">si se busca el efecto total</text>
+<rect x="350" y="65" width="300" height="440" rx="12" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="500" y="98" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Bifurcación</text>
+<circle cx="500" cy="150" r="26" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<circle cx="395" cy="215" r="26" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<circle cx="605" cy="215" r="26" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="157" font-size="18" text-anchor="middle" fill="#0f172a">Z</text>
+<text x="395" y="222" font-size="18" text-anchor="middle" fill="#0f172a">X</text>
+<text x="605" y="222" font-size="18" text-anchor="middle" fill="#0f172a">Y</text>
+<path d="M478 165 L416 200 M522 165 L584 200" stroke="#334155" stroke-width="3" fill="none"/>
+<polygon points="416,200 434,198 426,184" fill="#334155"/>
+<polygon points="584,200 566,198 574,184" fill="#334155"/>
+<text x="500" y="285" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Sin condicionar: abierto</text>
+<text x="500" y="313" font-size="16" text-anchor="middle" fill="#0f172a">Z crea asociación espuria</text>
+<text x="500" y="355" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Condicionando por Z: bloqueado</text>
+<text x="500" y="383" font-size="16" text-anchor="middle" fill="#0f172a">Desaparece la asociación espuria</text>
+<text x="500" y="450" font-size="16" text-anchor="middle" fill="#334155">Z es confusor: se ajusta</text>
+<text x="500" y="474" font-size="16" text-anchor="middle" fill="#334155">si el camino es de puerta trasera</text>
+<rect x="675" y="65" width="300" height="440" rx="12" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="825" y="98" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Colisionador</text>
+<circle cx="720" cy="150" r="26" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<circle cx="930" cy="150" r="26" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<circle cx="825" cy="215" r="26" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="720" y="157" font-size="18" text-anchor="middle" fill="#0f172a">X</text>
+<text x="930" y="157" font-size="18" text-anchor="middle" fill="#0f172a">Y</text>
+<text x="825" y="222" font-size="18" text-anchor="middle" fill="#0f172a">C</text>
+<path d="M741 168 L804 200 M909 168 L846 200" stroke="#334155" stroke-width="3" fill="none"/>
+<polygon points="804,200 788,198 796,184" fill="#334155" transform="translate(2,0)"/>
+<polygon points="846,200 862,198 854,184" fill="#334155" transform="translate(-2,0)"/>
+<text x="825" y="285" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Sin condicionar: bloqueado</text>
+<text x="825" y="313" font-size="16" text-anchor="middle" fill="#0f172a">X e Y no se asocian por aquí</text>
+<text x="825" y="355" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Condicionando por C: abierto</text>
+<text x="825" y="383" font-size="16" text-anchor="middle" fill="#0f172a">Aparece una asociación falsa</text>
+<text x="825" y="450" font-size="16" text-anchor="middle" fill="#334155">C o sus descendientes:</text>
+<text x="825" y="474" font-size="16" text-anchor="middle" fill="#334155">no se ajusta</text>
+</svg>

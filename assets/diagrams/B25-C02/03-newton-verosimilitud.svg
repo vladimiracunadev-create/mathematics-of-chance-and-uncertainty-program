@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cuatro pasos de Newton hacia el máximo de la log-verosimilitud</title>
+<desc>Gráfico de barras de la log-verosimilitud del modelo logística en las iteraciones 0 a 4 del método de Newton: menos 138,269 en el modelo nulo, menos 88,793, menos 84,676, menos 84,439 y menos 84,438. La altura de cada barra indica cuánto se acerca al máximo.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Newton converge en pocos pasos porque la función es cóncava</text>
+<line x1="90" y1="470" x2="660" y2="470" stroke="#334155" stroke-width="2"/>
+<line x1="90" y1="80" x2="90" y2="470" stroke="#334155" stroke-width="2"/>
+<text x="75" y="95" font-size="14" text-anchor="end" fill="#475569">-84</text>
+<text x="75" y="470" font-size="14" text-anchor="end" fill="#475569">-140</text>
+<rect x="115" y="458" width="80" height="12" fill="#fecaca" stroke="#334155" stroke-width="1"/>
+<rect x="225" y="127" width="80" height="343" fill="#fed7aa" stroke="#334155" stroke-width="1"/>
+<rect x="335" y="100" width="80" height="370" fill="#fde68a" stroke="#334155" stroke-width="1"/>
+<rect x="445" y="98" width="80" height="372" fill="#d9f99d" stroke="#334155" stroke-width="1"/>
+<rect x="555" y="98" width="80" height="372" fill="#bbf7d0" stroke="#334155" stroke-width="1"/>
+<text x="155" y="445" font-size="16" text-anchor="middle" fill="#0f172a">-138,27</text>
+<text x="265" y="170" font-size="16" text-anchor="middle" fill="#0f172a">-88,79</text>
+<text x="375" y="145" font-size="16" text-anchor="middle" fill="#0f172a">-84,68</text>
+<text x="485" y="145" font-size="16" text-anchor="middle" fill="#0f172a">-84,44</text>
+<text x="595" y="145" font-size="16" text-anchor="middle" fill="#0f172a">-84,44</text>
+<text x="155" y="495" font-size="16" text-anchor="middle" fill="#0f172a">nulo</text>
+<text x="265" y="495" font-size="16" text-anchor="middle" fill="#0f172a">paso 1</text>
+<text x="375" y="495" font-size="16" text-anchor="middle" fill="#0f172a">paso 2</text>
+<text x="485" y="495" font-size="16" text-anchor="middle" fill="#0f172a">paso 3</text>
+<text x="595" y="495" font-size="16" text-anchor="middle" fill="#0f172a">paso 4</text>
+<text x="375" y="530" font-size="16" text-anchor="middle" fill="#475569">Más alta es mejor: el máximo es lo más verosímil.</text>
+<rect x="690" y="100" width="285" height="370" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="832" y="135" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Cómo se lee</text>
+<text x="705" y="172" font-size="16" fill="#0f172a">Cada paso resuelve una</text>
+<text x="705" y="194" font-size="16" fill="#0f172a">regresión lineal ponderada</text>
+<text x="705" y="216" font-size="16" fill="#0f172a">con pesos p por (1 - p).</text>
+<text x="705" y="254" font-size="16" fill="#0f172a">No hay fórmula cerrada,</text>
+<text x="705" y="276" font-size="16" fill="#0f172a">como en mínimos cuadrados:</text>
+<text x="705" y="298" font-size="16" fill="#0f172a">se itera hasta que el paso</text>
+<text x="705" y="320" font-size="16" fill="#0f172a">es casi cero.</text>
+<text x="705" y="358" font-size="16" fill="#475569">Pendiente final: 0,1846</text>
+<text x="705" y="382" font-size="16" fill="#475569">por grado, con error</text>
+<text x="705" y="406" font-size="16" fill="#475569">estándar de 0,0244.</text>
+</svg>

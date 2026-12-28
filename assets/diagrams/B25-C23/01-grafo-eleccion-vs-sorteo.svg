@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Quién decide el tratamiento: elección frente a sorteo</title>
+<desc>Dos diagramas de flechas. A la izquierda, el nivel previo influye en quién recibe el tratamiento y en el resultado, de modo que hay un camino de confusión. A la derecha, un sorteo decide el tratamiento y la flecha del nivel previo hacia el tratamiento desaparece.</desc>
+<defs><marker id="p" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0 0 L12 6 L0 12 z" fill="#334155"/></marker>
+<marker id="r" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0 0 L12 6 L0 12 z" fill="#b91c1c"/></marker></defs>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Lo que cambia al sortear el tratamiento</text>
+<rect x="30" y="70" width="450" height="360" rx="12" fill="#fef2f2" stroke="#334155" stroke-width="2"/>
+<text x="255" y="105" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Cada persona elige</text>
+<rect x="170" y="130" width="170" height="60" rx="10" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="255" y="156" font-size="16" text-anchor="middle" fill="#0f172a">Nivel previo X</text>
+<text x="255" y="178" font-size="14" text-anchor="middle" fill="#334155">(confusor)</text>
+<rect x="50" y="300" width="170" height="60" rx="10" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="135" y="326" font-size="16" text-anchor="middle" fill="#0f172a">Tratamiento Z</text>
+<text x="135" y="348" font-size="14" text-anchor="middle" fill="#334155">se apunta quien tiene X alto</text>
+<rect x="290" y="300" width="170" height="60" rx="10" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="375" y="326" font-size="16" text-anchor="middle" fill="#0f172a">Resultado Y</text>
+<text x="375" y="348" font-size="14" text-anchor="middle" fill="#334155">también sube con X</text>
+<path d="M215 190 L150 296" stroke="#b91c1c" stroke-width="3" fill="none" marker-end="url(#r)"/>
+<path d="M295 190 L360 296" stroke="#b91c1c" stroke-width="3" fill="none" marker-end="url(#r)"/>
+<path d="M220 330 L286 330" stroke="#334155" stroke-width="3" fill="none" marker-end="url(#p)"/>
+<text x="255" y="400" font-size="16" text-anchor="middle" fill="#7f1d1d">Camino de confusión Z - X - Y abierto</text>
+<rect x="520" y="70" width="450" height="360" rx="12" fill="#f0fdf4" stroke="#334155" stroke-width="2"/>
+<text x="745" y="105" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Un sorteo asigna</text>
+<rect x="660" y="130" width="170" height="60" rx="10" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="745" y="156" font-size="16" text-anchor="middle" fill="#0f172a">Nivel previo X</text>
+<text x="745" y="178" font-size="14" text-anchor="middle" fill="#334155">(ya no confunde)</text>
+<rect x="540" y="300" width="170" height="60" rx="10" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="625" y="326" font-size="16" text-anchor="middle" fill="#0f172a">Tratamiento Z</text>
+<text x="625" y="348" font-size="14" text-anchor="middle" fill="#334155">lo fija un sorteo</text>
+<rect x="780" y="300" width="170" height="60" rx="10" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="865" y="326" font-size="16" text-anchor="middle" fill="#0f172a">Resultado Y</text>
+<text x="865" y="348" font-size="14" text-anchor="middle" fill="#334155">X sigue influyendo</text>
+<rect x="540" y="215" width="170" height="44" rx="10" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="625" y="243" font-size="16" text-anchor="middle" fill="#0f172a">Sorteo S</text>
+<path d="M625 259 L625 296" stroke="#334155" stroke-width="3" fill="none" marker-end="url(#p)"/>
+<path d="M785 190 L850 296" stroke="#334155" stroke-width="3" fill="none" marker-end="url(#p)"/>
+<path d="M710 330 L776 330" stroke="#334155" stroke-width="3" fill="none" marker-end="url(#p)"/>
+<text x="745" y="400" font-size="16" text-anchor="middle" fill="#166534">Sin flecha de X a Z: camino cerrado</text>
+<rect x="30" y="455" width="940" height="85" rx="12" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="487" font-size="16" text-anchor="middle" fill="#0f172a">Con elección, la diferencia de medias mezcla el efecto de Z con el de X.</text>
+<text x="500" y="513" font-size="16" text-anchor="middle" fill="#0f172a">Con sorteo, los dos grupos se parecen en todo salvo en Z, y la diferencia estima el efecto.</text>
+</svg>

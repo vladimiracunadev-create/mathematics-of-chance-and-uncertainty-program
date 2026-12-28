@@ -3,9 +3,9 @@
 
 # 📘 Bloque 25 — Regresión y causalidad
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 590 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 620 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-590-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-620-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -144,9 +144,9 @@ En el primer panel, una causa común Z abre un camino falso entre X e Y, y ajust
 | [B25-C25 — Diferencias en diferencias](B25-C25.md) | ✅ desarrollada | B04, B21, B23 |
 | [B25-C26 — Variables instrumentales](B25-C26.md) | ✅ desarrollada | B04, B21, B23 |
 | [B25-C27 — Regresión discontinua](B25-C27.md) | ✅ desarrollada | B04, B21, B23 |
-| [B25-C28 — Propensity scores y límites](B25-C28.md) | 📝 ficha (por desarrollar) | B04, B21, B23 |
-| [B25-C29 — Análisis de sensibilidad a confusión](B25-C29.md) | 📝 ficha (por desarrollar) | B04, B21, B23 |
-| [B25-C30 — Estimandos causales frente a predicción](B25-C30.md) | 📝 ficha (por desarrollar) | B04, B21, B23 |
+| [B25-C28 — Propensity scores y límites](B25-C28.md) | ✅ desarrollada | B04, B21, B23 |
+| [B25-C29 — Análisis de sensibilidad a confusión](B25-C29.md) | ✅ desarrollada | B04, B21, B23 |
+| [B25-C30 — Estimandos causales frente a predicción](B25-C30.md) | ✅ desarrollada | B04, B21, B23 |
 <!-- clases:fin -->
 
 ## Clase por clase

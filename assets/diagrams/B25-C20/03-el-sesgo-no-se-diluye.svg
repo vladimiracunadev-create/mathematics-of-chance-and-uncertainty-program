@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>El sesgo por variable omitida persiste al crecer la muestra</title>
+<desc>Para muestras de 50, 500 y 5000 unidades se muestra la media de la pendiente corta en 200 repeticiones y un intervalo de más y menos dos desviaciones típicas. La media está cerca de 3,5 en los tres casos, lejos del valor verdadero 2, y el intervalo se estrecha al crecer n.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Más datos dan precisión, no dan verdad</text>
+<rect x="110" y="80" width="800" height="400" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<path d="M110 413 L910 413" stroke="#dc2626" stroke-width="2" stroke-dasharray="8 6" fill="none"/>
+<path d="M110 213 L910 213" stroke="#94a3b8" stroke-width="2" stroke-dasharray="4 6" fill="none"/>
+<text x="900" y="403" font-size="16" text-anchor="end" fill="#dc2626">Efecto verdadero = 2</text>
+<text x="900" y="250" font-size="16" text-anchor="end" fill="#475569">Valor al que converge la regresión corta = 3,5</text>
+<path d="M250 102 L250 327 M230 102 L270 102 M230 327 L270 327" stroke="#334155" stroke-width="3" fill="none"/>
+<circle cx="250" cy="215" r="9" fill="#f59e0b" stroke="#334155" stroke-width="2"/>
+<path d="M500 178 L500 252 M480 178 L520 178 M480 252 L520 252" stroke="#334155" stroke-width="3" fill="none"/>
+<circle cx="500" cy="214" r="9" fill="#f59e0b" stroke="#334155" stroke-width="2"/>
+<path d="M750 202 L750 225 M730 202 L770 202 M730 225 L770 225" stroke="#334155" stroke-width="3" fill="none"/>
+<circle cx="750" cy="213" r="9" fill="#f59e0b" stroke="#334155" stroke-width="2"/>
+<text x="250" y="510" font-size="17" text-anchor="middle" fill="#0f172a">n = 50</text>
+<text x="500" y="510" font-size="17" text-anchor="middle" fill="#0f172a">n = 500</text>
+<text x="750" y="510" font-size="17" text-anchor="middle" fill="#0f172a">n = 5 000</text>
+<text x="330" y="300" font-size="16" fill="#0f172a">media 3,492</text>
+<text x="330" y="322" font-size="16" fill="#0f172a">desv. típica 0,423</text>
+<text x="580" y="290" font-size="16" fill="#0f172a">media 3,493</text>
+<text x="580" y="312" font-size="16" fill="#0f172a">desv. típica 0,140</text>
+<text x="615" y="150" font-size="16" fill="#0f172a">media 3,500, desv. típica 0,043</text>
+<text x="500" y="540" font-size="16" text-anchor="middle" fill="#334155">Cada punto resume 200 muestras; las barras marcan la media más y menos dos desviaciones típicas.</text>
+</svg>

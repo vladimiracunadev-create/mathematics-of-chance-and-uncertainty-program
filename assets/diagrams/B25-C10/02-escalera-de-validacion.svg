@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Escalera de validación: cuatro errores del mismo modelo de grado 2</title>
+<desc>Cuatro barras horizontales con el error cuadrático medio de un polinomio de grado 2: 0,619 en los datos de entrenamiento, 1,094 en datos nuevos del mismo origen, 1,559 en otro sitio con relación distinta y 1,678 en covariables fuera del rango de entrenamiento.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">El mismo modelo, cuatro exámenes cada vez más duros</text>
+<line x1="340" y1="90" x2="340" y2="440" stroke="#334155" stroke-width="2"/>
+<text x="325" y="150" font-size="18" text-anchor="end" fill="#0f172a">1. Entrenamiento</text>
+<text x="325" y="165" font-size="14" text-anchor="end" fill="#475569">lo que el modelo ya vio</text>
+<rect x="340" y="120" width="186" height="60" fill="#93c5fd" stroke="#334155" stroke-width="2"/>
+<text x="540" y="158" font-size="18" fill="#0f172a">0,619</text>
+<text x="325" y="240" font-size="18" text-anchor="end" fill="#0f172a">2. Prueba interna</text>
+<text x="325" y="255" font-size="14" text-anchor="end" fill="#475569">datos nuevos, mismo origen</text>
+<rect x="340" y="210" width="328" height="60" fill="#a5b4fc" stroke="#334155" stroke-width="2"/>
+<text x="682" y="248" font-size="18" fill="#0f172a">1,094</text>
+<text x="325" y="330" font-size="18" text-anchor="end" fill="#0f172a">3. Otro sitio</text>
+<text x="325" y="345" font-size="14" text-anchor="end" fill="#475569">la relación cambió</text>
+<rect x="340" y="300" width="468" height="60" fill="#fcd34d" stroke="#334155" stroke-width="2"/>
+<text x="822" y="338" font-size="18" fill="#0f172a">1,559</text>
+<text x="325" y="420" font-size="18" text-anchor="end" fill="#0f172a">4. Fuera de rango</text>
+<text x="325" y="435" font-size="14" text-anchor="end" fill="#475569">x entre 2 y 3,5</text>
+<rect x="340" y="390" width="503" height="60" fill="#fca5a5" stroke="#334155" stroke-width="2"/>
+<text x="857" y="428" font-size="18" fill="#0f172a">1,678</text>
+<line x1="640" y1="100" x2="640" y2="470" stroke="#64748b" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="650" y="108" font-size="14" fill="#475569">ruido irreducible 1,0</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#0f172a">Error cuadrático medio; datos sintéticos. Cada escalón responde a una pregunta distinta.</text>
+</svg>

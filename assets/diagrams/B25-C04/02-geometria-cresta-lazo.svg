@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Geometría de la cresta y del lazo</title>
+<desc>Dos esquemas del plano de dos coeficientes. A la izquierda, la región de la cresta es un círculo y las curvas de nivel elípticas del error lo tocan en un punto con ambos coeficientes distintos de cero. A la derecha, la región del lazo es un rombo con vértices sobre los ejes y la elipse lo toca en un vértice, donde un coeficiente vale cero.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Dos formas de la región permitida, dos comportamientos</text>
+<text x="250" y="80" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Cresta: círculo</text>
+<line x1="50" y1="280" x2="450" y2="280" stroke="#94a3b8" stroke-width="2"/>
+<line x1="250" y1="100" x2="250" y2="460" stroke="#94a3b8" stroke-width="2"/>
+<circle cx="250" cy="280" r="100" fill="#fde68a" fill-opacity="0.6" stroke="#92400e" stroke-width="3"/>
+<ellipse cx="385" cy="195" rx="50" ry="26" transform="rotate(-35 385 195)" fill="none" stroke="#2563eb" stroke-width="2"/>
+<ellipse cx="385" cy="195" rx="90" ry="47" transform="rotate(-35 385 195)" fill="none" stroke="#2563eb" stroke-width="2"/>
+<ellipse cx="385" cy="195" rx="135" ry="70" transform="rotate(-35 385 195)" fill="none" stroke="#2563eb" stroke-width="2"/>
+<circle cx="385" cy="195" r="5" fill="#0f172a"/>
+<circle cx="317" cy="205" r="6" fill="#dc2626"/>
+<text x="385" y="165" font-size="14" text-anchor="middle" fill="#0f172a">mínimos cuadrados</text>
+<text x="215" y="210" font-size="14" text-anchor="middle" fill="#dc2626">tangencia: ambos</text>
+<text x="215" y="228" font-size="14" text-anchor="middle" fill="#dc2626">coeficientes no nulos</text>
+<text x="440" y="298" font-size="14" text-anchor="end" fill="#475569">b1</text>
+<text x="262" y="118" font-size="14" fill="#475569">b2</text>
+<text x="750" y="80" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Lazo: rombo</text>
+<line x1="550" y1="280" x2="950" y2="280" stroke="#94a3b8" stroke-width="2"/>
+<line x1="750" y1="100" x2="750" y2="460" stroke="#94a3b8" stroke-width="2"/>
+<polygon points="750,180 850,280 750,380 650,280" fill="#bbf7d0" fill-opacity="0.7" stroke="#166534" stroke-width="3"/>
+<ellipse cx="900" cy="190" rx="50" ry="22" transform="rotate(-40 900 190)" fill="none" stroke="#2563eb" stroke-width="2"/>
+<ellipse cx="900" cy="190" rx="92" ry="42" transform="rotate(-40 900 190)" fill="none" stroke="#2563eb" stroke-width="2"/>
+<circle cx="900" cy="190" r="5" fill="#0f172a"/>
+<circle cx="750" cy="180" r="6" fill="#dc2626"/>
+<text x="900" y="150" font-size="14" text-anchor="middle" fill="#0f172a">mínimos cuadrados</text>
+<text x="770" y="168" font-size="14" fill="#dc2626">vértice: b1 vale cero</text>
+<text x="940" y="298" font-size="14" text-anchor="end" fill="#475569">b1</text>
+<text x="762" y="118" font-size="14" fill="#475569">b2</text>
+<rect x="60" y="480" width="880" height="60" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="506" font-size="16" text-anchor="middle" fill="#0f172a">Se busca el punto de la región permitida más cercano al óptimo sin restricción, es decir, la primera elipse que la toca.</text>
+<text x="500" y="528" font-size="16" text-anchor="middle" fill="#0f172a">El rombo tiene esquinas sobre los ejes y por eso suele ser tocado en una esquina.</text>
+</svg>

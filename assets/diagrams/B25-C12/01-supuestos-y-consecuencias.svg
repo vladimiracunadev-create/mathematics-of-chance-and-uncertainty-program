@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Supuestos de la regresión lineal y qué se rompe al violarlos</title>
+<desc>Cuadro de cinco filas. Cada fila une un supuesto con la consecuencia de violarlo: linealidad y exogeneidad sesgan el coeficiente, la varianza constante y la independencia estropean los errores estándar, y la normalidad solo importa para muestras pequeñas.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cada supuesto protege una cosa distinta</text>
+<text x="250" y="90" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Supuesto</text>
+<text x="740" y="90" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Si falla, se daña…</text>
+<rect x="40" y="105" width="420" height="68" rx="10" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="250" y="146" font-size="18" text-anchor="middle" fill="#0f172a">1. La relación es lineal en los coeficientes</text>
+<rect x="500" y="105" width="460" height="68" rx="10" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="730" y="146" font-size="18" text-anchor="middle" fill="#0f172a">la forma del modelo: el ajuste es incorrecto</text>
+<rect x="40" y="188" width="420" height="68" rx="10" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="250" y="229" font-size="18" text-anchor="middle" fill="#0f172a">2. El error no se relaciona con las x</text>
+<rect x="500" y="188" width="460" height="68" rx="10" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="730" y="229" font-size="18" text-anchor="middle" fill="#0f172a">el valor del coeficiente: sesgo</text>
+<rect x="40" y="271" width="420" height="68" rx="10" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="250" y="312" font-size="18" text-anchor="middle" fill="#0f172a">3. La varianza del error es constante</text>
+<rect x="500" y="271" width="460" height="68" rx="10" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="730" y="312" font-size="18" text-anchor="middle" fill="#0f172a">el error estándar y los intervalos</text>
+<rect x="40" y="354" width="420" height="68" rx="10" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="250" y="395" font-size="18" text-anchor="middle" fill="#0f172a">4. Los errores son independientes entre sí</text>
+<rect x="500" y="354" width="460" height="68" rx="10" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="730" y="395" font-size="18" text-anchor="middle" fill="#0f172a">el error estándar y los intervalos</text>
+<rect x="40" y="437" width="420" height="68" rx="10" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="250" y="478" font-size="18" text-anchor="middle" fill="#0f172a">5. Los errores son normales</text>
+<rect x="500" y="437" width="460" height="68" rx="10" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="730" y="478" font-size="18" text-anchor="middle" fill="#0f172a">poco, salvo con muestras muy pequeñas</text>
+<text x="480" y="148" font-size="26" text-anchor="middle" fill="#334155">→</text>
+<text x="480" y="231" font-size="26" text-anchor="middle" fill="#334155">→</text>
+<text x="480" y="314" font-size="26" text-anchor="middle" fill="#334155">→</text>
+<text x="480" y="397" font-size="26" text-anchor="middle" fill="#334155">→</text>
+<text x="480" y="480" font-size="26" text-anchor="middle" fill="#334155">→</text>
+<text x="500" y="540" font-size="16" text-anchor="middle" fill="#475569">Rojo: daña la estimación. Amarillo: daña la incertidumbre. Verde: daño menor.</text>
+</svg>

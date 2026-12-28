@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Balance de covariables antes y después de ponderar</title>
+<desc>Diferencias estandarizadas entre tratados y controles. Covariable x1: 0,73 antes y menos 0,08 después de ponderar. Covariable x2: 0,49 antes y menos 0,08 después. Una banda marca el umbral de 0,1 en valor absoluto.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">El puntaje de propensión sirve si deja las covariables parecidas</text>
+<line x1="400" y1="70" x2="400" y2="420" stroke="#334155" stroke-width="2"/>
+<rect x="360" y="70" width="80" height="350" fill="#dcfce7" opacity="0.7"/>
+<text x="400" y="62" font-size="14" text-anchor="middle" fill="#166534">zona de ±0,1</text>
+<g font-size="14" fill="#0f172a" text-anchor="middle">
+<text x="400" y="445">0</text><text x="520" y="445">0,3</text><text x="640" y="445">0,6</text><text x="760" y="445">0,9</text><text x="280" y="445">-0,3</text>
+</g>
+<text x="20" y="130" font-size="18" fill="#0f172a" font-weight="bold">x1 antes</text>
+<rect x="400" y="105" width="292" height="40" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="705" y="132" font-size="18" fill="#0f172a" font-weight="bold">0,73</text>
+<text x="20" y="200" font-size="18" fill="#0f172a" font-weight="bold">x1 después</text>
+<rect x="368" y="175" width="32" height="40" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="300" y="202" font-size="18" fill="#0f172a" font-weight="bold">-0,08</text>
+<text x="20" y="290" font-size="18" fill="#0f172a" font-weight="bold">x2 antes</text>
+<rect x="400" y="265" width="196" height="40" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="610" y="292" font-size="18" fill="#0f172a" font-weight="bold">0,49</text>
+<text x="20" y="360" font-size="18" fill="#0f172a" font-weight="bold">x2 después</text>
+<rect x="368" y="335" width="32" height="40" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="300" y="362" font-size="18" fill="#0f172a" font-weight="bold">-0,08</text>
+<text x="500" y="478" font-size="14" text-anchor="middle" fill="#334155">400 píxeles por unidad de diferencia estandarizada</text>
+<rect x="30" y="490" width="940" height="60" rx="12" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="516" font-size="16" text-anchor="middle" fill="#0f172a">La ponderación inversa reduce el desequilibrio observado a menos de 0,1.</text>
+<text x="500" y="539" font-size="16" text-anchor="middle" fill="#7f1d1d">Eso dice poco de lo que no se midió: el balance solo habla de las covariables usadas.</text>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Error de entrenamiento y de prueba según la fuerza de la penalización</title>
+<desc>Gráfico de dos curvas para seis valores de lambda de la regresión cresta: el error cuadrático medio de entrenamiento sube siempre, de 6,95 a 15,45, mientras que el de prueba baja de 18,68 a un mínimo de 12,59 cerca de lambda 0,5 y luego vuelve a subir hasta 18,77. Una línea horizontal marca el ruido irreducible de 9.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Penalizar un poco mejora la predicción en datos nuevos</text>
+<line x1="80" y1="470" x2="900" y2="470" stroke="#334155" stroke-width="2"/>
+<line x1="80" y1="90" x2="80" y2="470" stroke="#334155" stroke-width="2"/>
+<text x="70" y="450" font-size="14" text-anchor="end" fill="#475569">5</text>
+<text x="70" y="280" font-size="14" text-anchor="end" fill="#475569">15</text>
+<text x="70" y="195" font-size="14" text-anchor="end" fill="#475569">20</text>
+<line x1="80" y1="382" x2="900" y2="382" stroke="#94a3b8" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="890" y="374" font-size="14" text-anchor="end" fill="#475569">ruido irreducible: 9</text>
+<polyline points="120,417 260,415 400,402 540,373 680,338 820,273" fill="none" stroke="#2563eb" stroke-width="4"/>
+<polyline points="120,218 260,269 400,321 540,322 680,291 820,216" fill="none" stroke="#dc2626" stroke-width="4"/>
+<g fill="#2563eb">
+<circle cx="120" cy="417" r="6"/>
+<circle cx="260" cy="415" r="6"/>
+<circle cx="400" cy="402" r="6"/>
+<circle cx="540" cy="373" r="6"/>
+<circle cx="680" cy="338" r="6"/>
+<circle cx="820" cy="273" r="6"/>
+</g>
+<g fill="#dc2626">
+<circle cx="120" cy="218" r="6"/>
+<circle cx="260" cy="269" r="6"/>
+<circle cx="400" cy="321" r="6"/>
+<circle cx="540" cy="322" r="6"/>
+<circle cx="680" cy="291" r="6"/>
+<circle cx="820" cy="216" r="6"/>
+</g>
+<text x="120" y="494" font-size="14" text-anchor="middle" fill="#0f172a">0</text>
+<text x="260" y="494" font-size="14" text-anchor="middle" fill="#0f172a">0,05</text>
+<text x="400" y="494" font-size="14" text-anchor="middle" fill="#0f172a">0,2</text>
+<text x="540" y="494" font-size="14" text-anchor="middle" fill="#0f172a">0,5</text>
+<text x="680" y="494" font-size="14" text-anchor="middle" fill="#0f172a">1</text>
+<text x="820" y="494" font-size="14" text-anchor="middle" fill="#0f172a">3</text>
+<text x="490" y="525" font-size="16" text-anchor="middle" fill="#475569">Penalización lambda (sin penalizar a la izquierda, muy penalizado a la derecha)</text>
+<text x="125" y="440" font-size="16" fill="#1d4ed8">entrenamiento: 6,95 a 15,45</text>
+<text x="145" y="200" font-size="16" fill="#dc2626">prueba: 18,68 a 12,59 y de vuelta a 18,77</text>
+<text x="540" y="350" font-size="14" text-anchor="middle" fill="#0f172a">mínimo en prueba</text>
+</svg>

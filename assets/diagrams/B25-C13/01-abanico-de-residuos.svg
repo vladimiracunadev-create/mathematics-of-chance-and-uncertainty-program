@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Abanico de residuos: la dispersión crece con el valor ajustado</title>
+<desc>Dos paneles de residuos contra valores ajustados. A la izquierda, con varianza constante, los puntos forman una banda horizontal de ancho uniforme. A la derecha, con varianza creciente, los puntos forman un abanico que se abre hacia la derecha.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Dos maneras de ver el mismo gráfico de residuos</text>
+<text x="260" y="95" font-size="20" text-anchor="middle" fill="#14532d" font-weight="bold">Varianza constante</text>
+<text x="740" y="95" font-size="20" text-anchor="middle" fill="#7f1d1d" font-weight="bold">Varianza creciente</text>
+<line x1="60" y1="300" x2="470" y2="300" stroke="#334155" stroke-width="2"/>
+<line x1="60" y1="120" x2="60" y2="460" stroke="#334155" stroke-width="2"/>
+<line x1="540" y1="300" x2="950" y2="300" stroke="#334155" stroke-width="2"/>
+<line x1="540" y1="120" x2="540" y2="460" stroke="#334155" stroke-width="2"/>
+<rect x="60" y="215" width="410" height="170" fill="#bbf7d0" fill-opacity="0.5" stroke="none"/>
+<polygon points="540,285 950,160 950,440 540,315" fill="#fecaca" fill-opacity="0.6" stroke="none"/>
+<circle cx="90" cy="270" r="6" fill="#16a34a"/><circle cx="120" cy="340" r="6" fill="#16a34a"/><circle cx="150" cy="240" r="6" fill="#16a34a"/><circle cx="180" cy="320" r="6" fill="#16a34a"/>
+<circle cx="210" cy="260" r="6" fill="#16a34a"/><circle cx="240" cy="355" r="6" fill="#16a34a"/><circle cx="270" cy="235" r="6" fill="#16a34a"/><circle cx="300" cy="330" r="6" fill="#16a34a"/>
+<circle cx="330" cy="275" r="6" fill="#16a34a"/><circle cx="360" cy="350" r="6" fill="#16a34a"/><circle cx="390" cy="245" r="6" fill="#16a34a"/><circle cx="420" cy="325" r="6" fill="#16a34a"/>
+<circle cx="450" cy="265" r="6" fill="#16a34a"/>
+<circle cx="570" cy="292" r="6" fill="#dc2626"/><circle cx="600" cy="310" r="6" fill="#dc2626"/><circle cx="630" cy="280" r="6" fill="#dc2626"/><circle cx="660" cy="325" r="6" fill="#dc2626"/>
+<circle cx="690" cy="262" r="6" fill="#dc2626"/><circle cx="720" cy="345" r="6" fill="#dc2626"/><circle cx="750" cy="240" r="6" fill="#dc2626"/><circle cx="780" cy="365" r="6" fill="#dc2626"/>
+<circle cx="810" cy="215" r="6" fill="#dc2626"/><circle cx="840" cy="385" r="6" fill="#dc2626"/><circle cx="870" cy="190" r="6" fill="#dc2626"/><circle cx="900" cy="415" r="6" fill="#dc2626"/>
+<circle cx="930" cy="170" r="6" fill="#dc2626"/>
+<text x="265" y="490" font-size="16" text-anchor="middle" fill="#0f172a">valores ajustados →</text>
+<text x="745" y="490" font-size="16" text-anchor="middle" fill="#0f172a">valores ajustados →</text>
+<text x="52" y="210" font-size="16" text-anchor="end" fill="#0f172a">+</text>
+<text x="52" y="395" font-size="16" text-anchor="end" fill="#0f172a">−</text>
+<text x="532" y="210" font-size="16" text-anchor="end" fill="#0f172a">+</text>
+<text x="532" y="465" font-size="16" text-anchor="end" fill="#0f172a">−</text>
+<text x="265" y="520" font-size="16" text-anchor="middle" fill="#14532d">banda horizontal: nada que corregir</text>
+<text x="745" y="520" font-size="16" text-anchor="middle" fill="#7f1d1d">abanico: el error estándar habitual miente</text>
+</svg>

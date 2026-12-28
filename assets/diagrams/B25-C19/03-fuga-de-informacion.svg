@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Fuga de información al seleccionar variables antes de validar</title>
+<desc>Dos columnas. A la izquierda el procedimiento incorrecto: seleccionar con todos los datos y después validar, con error 0,596 que parece mejor que la varianza 0,723. A la derecha el correcto: seleccionar dentro de cada pliegue, con error 0,936, peor que no predecir.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">100 predictores de puro ruido y 40 datos</text>
+<rect x="30" y="60" width="440" height="400" rx="12" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="250" y="95" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">Incorrecto</text>
+<rect x="70" y="115" width="360" height="56" rx="8" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="250" y="150" font-size="16" text-anchor="middle" fill="#0f172a">1. Elegir 5 columnas con los 40 datos</text>
+<path d="M250 171 L250 200" stroke="#334155" stroke-width="3" fill="none"/>
+<polygon points="250,200 242,186 258,186" fill="#334155"/>
+<rect x="70" y="200" width="360" height="56" rx="8" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="250" y="235" font-size="16" text-anchor="middle" fill="#0f172a">2. Validación cruzada en 5 pliegues</text>
+<path d="M250 256 L250 285" stroke="#334155" stroke-width="3" fill="none"/>
+<polygon points="250,285 242,271 258,271" fill="#334155"/>
+<rect x="70" y="285" width="360" height="56" rx="8" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="250" y="320" font-size="16" text-anchor="middle" fill="#0f172a">Error de validación: 0,596</text>
+<text x="250" y="385" font-size="16" text-anchor="middle" fill="#0f172a">Parece mejor que la varianza, 0,723,</text>
+<text x="250" y="411" font-size="16" text-anchor="middle" fill="#0f172a">pero los predictores no tienen señal.</text>
+<text x="250" y="437" font-size="16" text-anchor="middle" fill="#0f172a">Los datos de validación ya eligieron.</text>
+<rect x="530" y="60" width="440" height="400" rx="12" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="750" y="95" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">Correcto</text>
+<rect x="570" y="115" width="360" height="56" rx="8" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="750" y="150" font-size="16" text-anchor="middle" fill="#0f172a">1. Separar el pliegue de validación</text>
+<path d="M750 171 L750 200" stroke="#334155" stroke-width="3" fill="none"/>
+<polygon points="750,200 742,186 758,186" fill="#334155"/>
+<rect x="570" y="200" width="360" height="56" rx="8" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="750" y="235" font-size="16" text-anchor="middle" fill="#0f172a">2. Elegir 5 columnas solo con el ajuste</text>
+<path d="M750 256 L750 285" stroke="#334155" stroke-width="3" fill="none"/>
+<polygon points="750,285 742,271 758,271" fill="#334155"/>
+<rect x="570" y="285" width="360" height="56" rx="8" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="750" y="320" font-size="16" text-anchor="middle" fill="#0f172a">Error de validación: 0,936</text>
+<text x="750" y="385" font-size="16" text-anchor="middle" fill="#0f172a">Peor que predecir la media, 0,723:</text>
+<text x="750" y="411" font-size="16" text-anchor="middle" fill="#0f172a">el resultado honesto cuando no hay señal.</text>
+<text x="750" y="437" font-size="16" text-anchor="middle" fill="#0f172a">Se repite todo el proceso en cada pliegue.</text>
+<text x="500" y="500" font-size="16" text-anchor="middle" fill="#0f172a">Regla: todo paso que mire la respuesta debe ocurrir dentro del pliegue de ajuste.</text>
+<text x="500" y="526" font-size="16" text-anchor="middle" fill="#334155">Incluye elegir variables, transformar con estadísticos de la muestra y fijar hiperparámetros.</text>
+</svg>

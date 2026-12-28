@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Región de incertidumbre de los dos coeficientes según la correlación entre regresores</title>
+<desc>Plano con el coeficiente b1 en el eje horizontal y b2 en el vertical, centrado en el valor verdadero 2 y 2. Con correlación 0 la región es un círculo pequeño. Con 0,9 es una elipse alargada en diagonal descendente. Con 0,99 es una elipse muy larga y delgada: la suma b1 más b2 queda bien determinada y cada coeficiente por separado no.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La suma se conoce bien; cada sumando por separado, mal</text>
+<line x1="150" y1="300" x2="850" y2="300" stroke="#94a3b8" stroke-width="2"/>
+<line x1="500" y1="80" x2="500" y2="520" stroke="#94a3b8" stroke-width="2"/>
+<text x="850" y="322" font-size="16" text-anchor="end" fill="#0f172a">b1</text>
+<text x="512" y="100" font-size="16" fill="#0f172a">b2</text>
+<ellipse cx="500" cy="300" rx="200" ry="14" transform="rotate(45 500 300)" fill="#fecaca" fill-opacity="0.6" stroke="#b91c1c" stroke-width="3"/>
+<ellipse cx="500" cy="300" rx="63" ry="14.5" transform="rotate(45 500 300)" fill="#fde68a" fill-opacity="0.7" stroke="#b45309" stroke-width="3"/>
+<circle cx="500" cy="300" r="20" fill="#bfdbfe" fill-opacity="0.8" stroke="#1d4ed8" stroke-width="3"/>
+<circle cx="500" cy="300" r="4" fill="#0f172a"/>
+<text x="520" y="285" font-size="16" fill="#0f172a">valor verdadero (2; 2)</text>
+<line x1="720" y1="130" x2="770" y2="130" stroke="#b91c1c" stroke-width="4"/>
+<text x="780" y="135" font-size="16" fill="#7f1d1d">r = 0,99</text>
+<line x1="720" y1="160" x2="770" y2="160" stroke="#b45309" stroke-width="4"/>
+<text x="780" y="165" font-size="16" fill="#92400e">r = 0,90</text>
+<line x1="720" y1="190" x2="770" y2="190" stroke="#1d4ed8" stroke-width="4"/>
+<text x="780" y="195" font-size="16" fill="#1d4ed8">r = 0</text>
+<text x="60" y="110" font-size="16" fill="#0f172a">a lo largo de la diagonal:</text>
+<text x="60" y="132" font-size="16" fill="#0f172a">b1 sube y b2 baja (corr = −0,99)</text>
+<text x="500" y="540" font-size="16" text-anchor="middle" fill="#475569">Un desvío típico de cada región (n = 100, ruido de varianza 1); eje en unidades de coeficiente.</text>
+</svg>

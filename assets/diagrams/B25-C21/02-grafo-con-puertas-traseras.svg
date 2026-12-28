@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Grafo causal con dos confusores, un mediador y un colisionador</title>
+<desc>Nodos Edad y Gravedad arriba, con flechas hacia X y hacia Y. X tiene flecha directa a Y y a través del mediador M. C recibe flechas de X y de Y. Los dos caminos de puerta trasera pasan por Edad y por Gravedad; el conjunto de ajuste es Edad y Gravedad.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Dos puertas traseras: se cierran con Edad y Gravedad</text>
+<rect x="150" y="70" width="140" height="60" rx="30" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="220" y="108" font-size="18" text-anchor="middle" fill="#0f172a">Edad</text>
+<rect x="450" y="70" width="140" height="60" rx="30" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="520" y="108" font-size="18" text-anchor="middle" fill="#0f172a">Gravedad</text>
+<rect x="80" y="260" width="120" height="60" rx="30" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="140" y="298" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">X</text>
+<rect x="760" y="260" width="120" height="60" rx="30" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="820" y="298" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Y</text>
+<rect x="410" y="260" width="120" height="60" rx="30" fill="#e9d5ff" stroke="#334155" stroke-width="2"/>
+<text x="470" y="298" font-size="20" text-anchor="middle" fill="#0f172a">M</text>
+<rect x="410" y="430" width="120" height="60" rx="30" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="470" y="468" font-size="20" text-anchor="middle" fill="#0f172a">C</text>
+<path d="M200 130 L150 258 M240 130 L770 262" stroke="#dc2626" stroke-width="3" fill="none"/>
+<path d="M480 130 L170 258 M560 130 L800 258" stroke="#dc2626" stroke-width="3" fill="none"/>
+<path d="M200 290 L408 290 M532 290 L758 290" stroke="#334155" stroke-width="3" fill="none"/>
+<path d="M170 322 L420 440 M820 322 L520 440" stroke="#334155" stroke-width="3" fill="none"/>
+<path d="M200 275 C400 180 560 180 758 275" stroke="#2563eb" stroke-width="4" fill="none"/>
+<polygon points="758,290 742,282 742,298" fill="#334155"/>
+<polygon points="408,290 392,282 392,298" fill="#334155"/>
+<polygon points="418,440 404,430 402,442" fill="#334155"/>
+<polygon points="522,440 536,430 538,442" fill="#334155"/>
+<text x="330" y="195" font-size="16" fill="#2563eb" font-weight="bold">efecto directo</text>
+<text x="620" y="235" font-size="16" fill="#dc2626" font-weight="bold">puertas traseras (rojo)</text>
+<text x="60" y="420" font-size="16" fill="#0f172a" font-weight="bold">Conjunto de ajuste: {Edad, Gravedad}</text>
+<text x="60" y="446" font-size="16" fill="#0f172a">No incluir M (mediador) ni C (colisionador,</text>
+<text x="60" y="470" font-size="16" fill="#0f172a">descendiente de X).</text>
+<text x="620" y="450" font-size="16" fill="#334155">Condicionar por C abriría</text>
+<text x="620" y="474" font-size="16" fill="#334155">un camino que estaba cerrado.</text>
+</svg>

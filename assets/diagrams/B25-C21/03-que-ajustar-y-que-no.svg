@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Efecto estimado con y sin ajuste en tres situaciones causales</title>
+<desc>Seis barras agrupadas en tres pares. Confusor: 0,40 sin ajustar y 0,20 ajustando, con efecto verdadero 0,20. Sesgo M: 0,20 sin ajustar y 0,096 ajustando por el colisionador, con verdadero 0,20. Mediador: 0,30 sin ajustar y 0,10 ajustando, con efecto total verdadero 0,30.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Ajustar ayuda, no ayuda o daña, según el grafo</text>
+<path d="M100 80 L100 440 L920 440" stroke="#334155" stroke-width="2" fill="none"/>
+<text x="90" y="446" font-size="16" text-anchor="end" fill="#0f172a">0</text>
+<text x="90" y="266" font-size="16" text-anchor="end" fill="#0f172a">0,20</text>
+<text x="90" y="86" font-size="16" text-anchor="end" fill="#0f172a">0,40</text>
+<path d="M120 260 L640 260 M670 170 L900 170" stroke="#dc2626" stroke-width="2" stroke-dasharray="8 6" fill="none"/>
+<rect x="150" y="80" width="90" height="360" fill="#f59e0b"/>
+<rect x="250" y="260" width="90" height="180" fill="#16a34a"/>
+<rect x="420" y="260" width="90" height="180" fill="#f59e0b"/>
+<rect x="520" y="354" width="90" height="86" fill="#dc2626"/>
+<rect x="690" y="170" width="90" height="270" fill="#f59e0b"/>
+<rect x="790" y="350" width="90" height="90" fill="#dc2626"/>
+<text x="195" y="72" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">0,40</text>
+<text x="295" y="252" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">0,20</text>
+<text x="465" y="252" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">0,20</text>
+<text x="565" y="346" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">0,096</text>
+<text x="735" y="162" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">0,30</text>
+<text x="835" y="342" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">0,10</text>
+<text x="195" y="466" font-size="15" text-anchor="middle" fill="#0f172a">sin ajustar</text>
+<text x="295" y="466" font-size="15" text-anchor="middle" fill="#0f172a">ajustando Z</text>
+<text x="465" y="466" font-size="15" text-anchor="middle" fill="#0f172a">sin ajustar</text>
+<text x="565" y="466" font-size="15" text-anchor="middle" fill="#0f172a">ajustando B</text>
+<text x="735" y="466" font-size="15" text-anchor="middle" fill="#0f172a">sin ajustar</text>
+<text x="835" y="466" font-size="15" text-anchor="middle" fill="#0f172a">ajustando M</text>
+<text x="245" y="500" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Confusor Z</text>
+<text x="515" y="500" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Sesgo M (B)</text>
+<text x="785" y="500" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Mediador M</text>
+<text x="500" y="523" font-size="16" text-anchor="middle" fill="#334155">Naranja: sin ajustar. Verde: ajuste correcto. Rojo: ajuste que daña la estimación del efecto total.</text>
+<text x="500" y="547" font-size="16" text-anchor="middle" fill="#dc2626">Línea discontinua: efecto total verdadero, 0,20 en los dos primeros casos y 0,30 en el del mediador.</text>
+</svg>

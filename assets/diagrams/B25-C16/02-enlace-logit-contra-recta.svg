@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>El enlace logit frente a una recta para una probabilidad</title>
+<desc>Gráfico con el predictor lineal eta en el eje horizontal y la media mu en el vertical. La curva logística se mantiene entre 0 y 1; una recta con identidad sale de ese intervalo en ambos extremos.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="32" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Una probabilidad no cabe en una recta</text>
+<rect x="120" y="80" width="760" height="400" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<path d="M120 80 L880 80 M120 480 L880 480" stroke="#94a3b8" stroke-width="1" stroke-dasharray="6 6" fill="none"/>
+<path d="M500 80 L500 480" stroke="#cbd5e1" stroke-width="1" fill="none"/>
+<polyline points="120,479 151,478 183,477 215,475 246,472 278,468 310,461 341,449 373,432 405,407 436,372 468,328 500,280 531,231 563,187 595,152 626,127 658,110 690,98 721,91 753,87 785,84 816,82 848,81 880,80" fill="none" stroke="#2563eb" stroke-width="4"/>
+<polyline points="152,500 848,60" fill="none" stroke="#dc2626" stroke-width="4"/>
+<rect x="152" y="484" width="40" height="22" fill="#fecaca" opacity="0.8"/>
+<rect x="808" y="54" width="40" height="22" fill="#fecaca" opacity="0.8"/>
+<text x="100" y="86" font-size="16" text-anchor="end" fill="#0f172a">1</text>
+<text x="100" y="486" font-size="16" text-anchor="end" fill="#0f172a">0</text>
+<text x="100" y="286" font-size="16" text-anchor="end" fill="#0f172a">0,5</text>
+<text x="120" y="510" font-size="16" text-anchor="middle" fill="#0f172a">-6</text>
+<text x="500" y="510" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<text x="880" y="510" font-size="16" text-anchor="middle" fill="#0f172a">6</text>
+<text x="500" y="540" font-size="16" text-anchor="middle" fill="#334155">Predictor lineal eta (escala del enlace)</text>
+<text x="30" y="285" font-size="16" text-anchor="middle" fill="#334155" transform="rotate(-90 30 285)">Media mu = probabilidad</text>
+<text x="650" y="250" font-size="16" fill="#2563eb" font-weight="bold">Logit: nunca sale de 0 a 1</text>
+<text x="215" y="200" font-size="16" fill="#dc2626" font-weight="bold">Identidad: se pasa de 1</text>
+<text x="215" y="224" font-size="16" fill="#dc2626">y baja de 0 en los extremos</text>
+</svg>

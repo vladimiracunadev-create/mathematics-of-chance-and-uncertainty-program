@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Datos agrupados e individuales dan el mismo modelo binomial</title>
+<desc>A la izquierda, una tabla de datos agrupados con nueve filas, cada una con ensayos y éxitos. A la derecha, 460 filas individuales de ceros y unos. Una flecha en medio indica que los coeficientes estimados son idénticos.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Agrupar no cambia el modelo</text>
+<rect x="40" y="75" width="360" height="40" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="90" y="102" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">x</text>
+<text x="220" y="102" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">ensayos m</text>
+<text x="340" y="102" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">éxitos</text>
+<rect x="40" y="115" width="360" height="40" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="90" y="142" font-size="16" text-anchor="middle" fill="#0f172a">0,00</text>
+<text x="220" y="142" font-size="16" text-anchor="middle" fill="#0f172a">40</text>
+<rect x="40" y="155" width="360" height="40" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="90" y="182" font-size="16" text-anchor="middle" fill="#0f172a">0,25</text>
+<text x="220" y="182" font-size="16" text-anchor="middle" fill="#0f172a">55</text>
+<rect x="40" y="195" width="360" height="40" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="90" y="222" font-size="16" text-anchor="middle" fill="#0f172a">0,50</text>
+<text x="220" y="222" font-size="16" text-anchor="middle" fill="#0f172a">60</text>
+<rect x="40" y="235" width="360" height="40" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="220" y="263" font-size="18" text-anchor="middle" fill="#334155">... nueve filas</text>
+<text x="220" y="320" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">9 filas, 460 ensayos</text>
+<text x="220" y="348" font-size="16" text-anchor="middle" fill="#334155">y = éxitos / m, peso = m</text>
+<rect x="600" y="75" width="360" height="40" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="650" y="102" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">x</text>
+<text x="880" y="102" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">y (0 o 1)</text>
+<rect x="600" y="115" width="360" height="40" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="650" y="142" font-size="16" text-anchor="middle" fill="#0f172a">0,00</text>
+<text x="880" y="142" font-size="16" text-anchor="middle" fill="#0f172a">1</text>
+<rect x="600" y="155" width="360" height="40" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="650" y="182" font-size="16" text-anchor="middle" fill="#0f172a">0,00</text>
+<text x="880" y="182" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<rect x="600" y="195" width="360" height="40" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="650" y="222" font-size="16" text-anchor="middle" fill="#0f172a">0,25</text>
+<text x="880" y="222" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<rect x="600" y="235" width="360" height="40" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="780" y="263" font-size="18" text-anchor="middle" fill="#334155">... 460 filas</text>
+<text x="780" y="320" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">460 filas, un ensayo cada una</text>
+<text x="780" y="348" font-size="16" text-anchor="middle" fill="#334155">peso = 1</text>
+<path d="M420 190 L580 190" stroke="#334155" stroke-width="3" fill="none"/>
+<polygon points="580,190 566,182 566,198" fill="#334155"/>
+<path d="M580 230 L420 230" stroke="#334155" stroke-width="3" fill="none"/>
+<polygon points="420,230 434,222 434,238" fill="#334155"/>
+<text x="500" y="165" font-size="16" text-anchor="middle" fill="#0f172a">mismos</text>
+<text x="500" y="262" font-size="16" text-anchor="middle" fill="#0f172a">coeficientes</text>
+<rect x="40" y="395" width="920" height="125" rx="12" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="500" y="432" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Resultado del laboratorio: (-1,497707; 1,34086) en los dos casos</text>
+<text x="500" y="466" font-size="16" text-anchor="middle" fill="#0f172a">La verosimilitud solo depende de cuántos éxitos hubo en cada valor de x,</text>
+<text x="500" y="492" font-size="16" text-anchor="middle" fill="#0f172a">no de cómo se escriben las filas. Cambia la devianza total, no las estimaciones.</text>
+</svg>

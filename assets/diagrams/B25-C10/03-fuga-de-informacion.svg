@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Fuga de información en la validación cruzada</title>
+<desc>Dos flujos de trabajo con 40 predictores de ruido puro. A la izquierda, la selección de variables usa todos los datos y la validación cruzada informa un error de 0,887, mejor que el valor de referencia 1,0. A la derecha, la selección se repite dentro de cada partición y el error es 1,418, peor que la referencia.</desc>
+<defs><marker id="f" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#0f172a"/></marker></defs>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Dónde se elige importa tanto como cómo se elige</text>
+<line x1="500" y1="70" x2="500" y2="520" stroke="#94a3b8" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="250" y="95" font-size="20" text-anchor="middle" fill="#7f1d1d" font-weight="bold">Con fuga (incorrecto)</text>
+<rect x="60" y="115" width="380" height="70" rx="10" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="250" y="145" font-size="18" text-anchor="middle" fill="#0f172a">1. Elegir las 5 variables mejores</text>
+<text x="250" y="170" font-size="18" text-anchor="middle" fill="#0f172a">mirando los 40 datos completos</text>
+<line x1="250" y1="187" x2="250" y2="225" stroke="#0f172a" stroke-width="3" marker-end="url(#f)"/>
+<rect x="60" y="230" width="380" height="70" rx="10" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="250" y="260" font-size="18" text-anchor="middle" fill="#0f172a">2. Validación cruzada de 5 partes</text>
+<text x="250" y="285" font-size="18" text-anchor="middle" fill="#0f172a">solo del ajuste con esas 5</text>
+<line x1="250" y1="302" x2="250" y2="340" stroke="#0f172a" stroke-width="3" marker-end="url(#f)"/>
+<rect x="60" y="345" width="380" height="100" rx="10" fill="#fff" stroke="#b91c1c" stroke-width="3"/>
+<text x="250" y="385" font-size="20" text-anchor="middle" fill="#0f172a">Error informado: 0,887</text>
+<text x="250" y="415" font-size="16" text-anchor="middle" fill="#7f1d1d">mejor que la referencia 1,0,</text>
+<text x="250" y="436" font-size="16" text-anchor="middle" fill="#7f1d1d">con predictores que son ruido</text>
+<text x="750" y="95" font-size="20" text-anchor="middle" fill="#14532d" font-weight="bold">Sin fuga (correcto)</text>
+<rect x="560" y="115" width="380" height="70" rx="10" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="750" y="145" font-size="18" text-anchor="middle" fill="#0f172a">1. En cada partición, apartar</text>
+<text x="750" y="170" font-size="18" text-anchor="middle" fill="#0f172a">los datos de validación</text>
+<line x1="750" y1="187" x2="750" y2="225" stroke="#0f172a" stroke-width="3" marker-end="url(#f)"/>
+<rect x="560" y="230" width="380" height="70" rx="10" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="750" y="260" font-size="18" text-anchor="middle" fill="#0f172a">2. Elegir las 5 variables solo</text>
+<text x="750" y="285" font-size="18" text-anchor="middle" fill="#0f172a">con los datos de entrenamiento</text>
+<line x1="750" y1="302" x2="750" y2="340" stroke="#0f172a" stroke-width="3" marker-end="url(#f)"/>
+<rect x="560" y="345" width="380" height="100" rx="10" fill="#fff" stroke="#15803d" stroke-width="3"/>
+<text x="750" y="385" font-size="20" text-anchor="middle" fill="#0f172a">Error informado: 1,418</text>
+<text x="750" y="415" font-size="16" text-anchor="middle" fill="#14532d">peor que la referencia 1,0:</text>
+<text x="750" y="436" font-size="16" text-anchor="middle" fill="#14532d">el modelo no sabe nada útil</text>
+<text x="500" y="500" font-size="16" text-anchor="middle" fill="#475569">Promedio de 200 repeticiones con datos sintéticos de ruido puro (n = 40, 40 predictores).</text>
+</svg>

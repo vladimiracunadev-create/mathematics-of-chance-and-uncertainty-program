@@ -3,9 +3,9 @@
 
 # 📘 Bloque 27 — Teoremas límite
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 590 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 620 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-590-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-620-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -118,26 +118,26 @@ La lección de esta figura es doble. Primero, una cota que dice «a lo sumo 0,83
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
 | [B27-C01 — Ley débil](B27-C01.md) | ✅ desarrollada | B18 |
-| [B27-C02 — Ley fuerte](B27-C02.md) | 📝 ficha (por desarrollar) | B18 |
-| [B27-C03 — Teorema central del límite](B27-C03.md) | 📝 ficha (por desarrollar) | B18 |
-| [B27-C04 — Convergencia](B27-C04.md) | 📝 ficha (por desarrollar) | B18 |
+| [B27-C02 — Ley fuerte](B27-C02.md) | ✅ desarrollada | B18 |
+| [B27-C03 — Teorema central del límite](B27-C03.md) | ✅ desarrollada | B18 |
+| [B27-C04 — Convergencia](B27-C04.md) | ✅ desarrollada | B18 |
 | [B27-C05 — Desigualdad de Markov](B27-C05.md) | 📝 ficha (por desarrollar) | B18 |
 | [B27-C06 — Chebyshev](B27-C06.md) | 📝 ficha (por desarrollar) | B18 |
 | [B27-C07 — Hoeffding](B27-C07.md) | 📝 ficha (por desarrollar) | B18 |
 | [B27-C08 — Concentración](B27-C08.md) | ✅ desarrollada | B18 |
-| [B27-C09 — Delta method](B27-C09.md) | 📝 ficha (por desarrollar) | B18 |
-| [B27-C10 — Errores asintóticos](B27-C10.md) | 📝 ficha (por desarrollar) | B18 |
-| [B27-C11 — Convergencia casi segura](B27-C11.md) | 📝 ficha (por desarrollar) | B18 |
+| [B27-C09 — Delta method](B27-C09.md) | ✅ desarrollada | B18 |
+| [B27-C10 — Errores asintóticos](B27-C10.md) | ✅ desarrollada | B18 |
+| [B27-C11 — Convergencia casi segura](B27-C11.md) | ✅ desarrollada | B18 |
 | [B27-C12 — Convergencia en probabilidad](B27-C12.md) | 📝 ficha (por desarrollar) | B18 |
 | [B27-C13 — Convergencia en distribución](B27-C13.md) | 📝 ficha (por desarrollar) | B18 |
 | [B27-C14 — Convergencia en Lp](B27-C14.md) | 📝 ficha (por desarrollar) | B18 |
-| [B27-C15 — Desigualdad de Jensen aplicada](B27-C15.md) | 📝 ficha (por desarrollar) | B18 |
-| [B27-C16 — Desigualdad de Chernoff](B27-C16.md) | 📝 ficha (por desarrollar) | B18 |
-| [B27-C17 — Borel-Cantelli](B27-C17.md) | 📝 ficha (por desarrollar) | B18 |
+| [B27-C15 — Desigualdad de Jensen aplicada](B27-C15.md) | ✅ desarrollada | B18 |
+| [B27-C16 — Desigualdad de Chernoff](B27-C16.md) | ✅ desarrollada | B18 |
+| [B27-C17 — Borel-Cantelli](B27-C17.md) | ✅ desarrollada | B18 |
 | [B27-C18 — Ley de grandes números con supuestos](B27-C18.md) | 📝 ficha (por desarrollar) | B18 |
 | [B27-C19 — TCL y corrección de continuidad](B27-C19.md) | 📝 ficha (por desarrollar) | B18 |
 | [B27-C20 — TCL para variables no idénticas](B27-C20.md) | 📝 ficha (por desarrollar) | B18 |
-| [B27-C21 — Teorema de Slutsky](B27-C21.md) | 📝 ficha (por desarrollar) | B18 |
+| [B27-C21 — Teorema de Slutsky](B27-C21.md) | ✅ desarrollada | B18 |
 | [B27-C22 — Teorema de mapeo continuo](B27-C22.md) | 📝 ficha (por desarrollar) | B18 |
 | [B27-C23 — Convergencia de estimadores](B27-C23.md) | 📝 ficha (por desarrollar) | B18 |
 | [B27-C24 — Concentración para variables acotadas](B27-C24.md) | 📝 ficha (por desarrollar) | B18 |

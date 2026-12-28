@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>La exposición como término de desfase en un modelo de conteo</title>
+<desc>Dos unidades con la misma tasa pero distinta exposición, 4 y 16 días, producen conteos esperados distintos. Debajo, la ecuación log de mu igual a log de exposición más predictor lineal, y el efecto de omitir el desfase en los coeficientes del laboratorio.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Contar no es lo mismo que medir una tasa</text>
+<rect x="60" y="80" width="400" height="190" rx="12" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="260" y="115" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Unidad A: 4 días</text>
+<rect x="90" y="140" width="40" height="40" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<rect x="140" y="140" width="40" height="40" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<rect x="190" y="140" width="40" height="40" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<rect x="240" y="140" width="40" height="40" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="260" y="220" font-size="16" text-anchor="middle" fill="#0f172a">Tasa 0,5 por día</text>
+<text x="260" y="248" font-size="16" text-anchor="middle" fill="#0f172a">Conteo esperado: 2</text>
+<rect x="540" y="80" width="400" height="190" rx="12" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="740" y="115" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Unidad B: 16 días</text>
+<rect x="560" y="140" width="40" height="40" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<rect x="605" y="140" width="40" height="40" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<rect x="650" y="140" width="40" height="40" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<rect x="695" y="140" width="40" height="40" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<rect x="740" y="140" width="40" height="40" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<rect x="785" y="140" width="40" height="40" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<rect x="830" y="140" width="40" height="40" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<rect x="875" y="140" width="40" height="40" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="740" y="220" font-size="16" text-anchor="middle" fill="#0f172a">Tasa 0,5 por día (la misma)</text>
+<text x="740" y="248" font-size="16" text-anchor="middle" fill="#0f172a">Conteo esperado: 8</text>
+<rect x="60" y="300" width="880" height="80" rx="12" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="500" y="335" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">log(mu) = log(exposición) + b0 + b1 x</text>
+<text x="500" y="364" font-size="16" text-anchor="middle" fill="#0f172a">El logaritmo de la exposición entra con coeficiente fijo igual a 1: es el desfase (offset).</text>
+<rect x="60" y="400" width="880" height="125" rx="12" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="432" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Laboratorio: ordenada en el origen</text>
+<text x="500" y="462" font-size="16" text-anchor="middle" fill="#0f172a">Con desfase: -1,469 (verdad -1,5). Sin desfase: 0,867, que mezcla la tasa con la exposición media.</text>
+<text x="500" y="490" font-size="16" text-anchor="middle" fill="#0f172a">La pendiente casi no cambia aquí porque la exposición se generó sin relación con x.</text>
+</svg>

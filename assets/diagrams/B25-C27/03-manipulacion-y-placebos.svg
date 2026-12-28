@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Pruebas de validez: conteos a ambos lados y umbrales falsos</title>
+<desc>A la izquierda, conteos de unidades en los 4 puntos a cada lado del umbral: sin manipulación 243 y 233; con manipulación 95 y 380. A la derecha, intervalos del 95 por ciento para el umbral real, 4,01, y para cuatro umbrales falsos: 1,81, 0,38, menos 0,60 y 0,49.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Dos pruebas para desconfiar del diseño</text>
+<text x="240" y="85" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Conteos junto al umbral</text>
+<line x1="60" y1="380" x2="430" y2="380" stroke="#334155" stroke-width="2"/>
+<rect x="80" y="234" width="70" height="146" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<rect x="160" y="240" width="70" height="140" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="115" y="224" font-size="16" text-anchor="middle" fill="#0f172a">243</text>
+<text x="195" y="230" font-size="16" text-anchor="middle" fill="#0f172a">233</text>
+<rect x="260" y="323" width="70" height="57" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<rect x="340" y="152" width="70" height="228" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="295" y="313" font-size="16" text-anchor="middle" fill="#0f172a">95</text>
+<text x="375" y="142" font-size="16" text-anchor="middle" fill="#0f172a">380</text>
+<text x="115" y="402" font-size="14" text-anchor="middle" fill="#334155">debajo</text>
+<text x="195" y="402" font-size="14" text-anchor="middle" fill="#334155">encima</text>
+<text x="295" y="402" font-size="14" text-anchor="middle" fill="#334155">debajo</text>
+<text x="375" y="402" font-size="14" text-anchor="middle" fill="#334155">encima</text>
+<text x="155" y="430" font-size="16" text-anchor="middle" fill="#166534">sin manipulación</text>
+<text x="335" y="430" font-size="16" text-anchor="middle" fill="#7f1d1d">con manipulación</text>
+<text x="760" y="85" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Umbrales falsos (ancho 10)</text>
+<line x1="770" y1="105" x2="770" y2="405" stroke="#334155" stroke-width="2"/>
+<g font-size="14" text-anchor="middle" fill="#334155">
+<text x="700" y="428">-2</text><text x="770" y="428">0</text><text x="805" y="428">1</text><text x="945" y="428">5</text>
+</g>
+<text x="540" y="140" font-size="16" fill="#0f172a">umbral real (0)</text>
+<line x1="856" y1="135" x2="965" y2="135" stroke="#0f172a" stroke-width="4"/><circle cx="910" cy="135" r="8" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="540" y="210" font-size="16" fill="#0f172a">falso en -30</text>
+<line x1="778" y1="205" x2="888" y2="205" stroke="#0f172a" stroke-width="4"/><circle cx="833" cy="205" r="8" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="540" y="280" font-size="16" fill="#0f172a">falso en -15</text>
+<line x1="736" y1="275" x2="831" y2="275" stroke="#0f172a" stroke-width="4"/><circle cx="783" cy="275" r="8" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="540" y="350" font-size="16" fill="#0f172a">falso en 15</text>
+<line x1="695" y1="345" x2="803" y2="345" stroke="#0f172a" stroke-width="4"/><circle cx="749" cy="345" r="8" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="540" y="400" font-size="16" fill="#0f172a">falso en 30</text>
+<line x1="731" y1="395" x2="844" y2="395" stroke="#0f172a" stroke-width="4"/><circle cx="787" cy="395" r="8" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="760" y="455" font-size="14" text-anchor="middle" fill="#334155">35 píxeles por punto; trazo = intervalo del 95 %</text>
+<rect x="30" y="475" width="940" height="70" rx="12" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="505" font-size="16" text-anchor="middle" fill="#0f172a">Un salto en los conteos revela que alguien eligió de qué lado caer; en un umbral falso el efecto debe ser nulo.</text>
+<text x="500" y="531" font-size="16" text-anchor="middle" fill="#0f172a">Uno de cuatro umbrales falsos (-30) no contiene el cero: ocurre por azar, y por eso importa el conjunto.</text>
+</svg>

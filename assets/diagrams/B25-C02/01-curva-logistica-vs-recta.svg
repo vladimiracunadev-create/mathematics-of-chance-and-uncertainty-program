@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Curva logística frente a una recta para una respuesta de tipo sí o no</title>
+<desc>Gráfico de la probabilidad de falla según la temperatura. La curva logística ajustada se mantiene entre 0 y 1; la recta de mínimos cuadrados sobre ceros y unos baja de cero a los 20 grados y sube de uno a los 60 grados. Cuatro puntos marcan la proporción observada de fallas en cuatro tramos de temperatura.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Una probabilidad no puede salirse de 0 a 1; la recta sí</text>
+<rect x="80" y="120" width="460" height="340" fill="#ecfdf5"/>
+<line x1="80" y1="490" x2="540" y2="490" stroke="#334155" stroke-width="2"/>
+<line x1="80" y1="70" x2="80" y2="490" stroke="#334155" stroke-width="2"/>
+<line x1="80" y1="120" x2="540" y2="120" stroke="#94a3b8" stroke-width="1" stroke-dasharray="6 5"/>
+<line x1="80" y1="460" x2="540" y2="460" stroke="#94a3b8" stroke-width="1" stroke-dasharray="6 5"/>
+<text x="70" y="126" font-size="14" text-anchor="end" fill="#475569">1</text>
+<text x="70" y="466" font-size="14" text-anchor="end" fill="#475569">0</text>
+<text x="70" y="296" font-size="14" text-anchor="end" fill="#475569">0,5</text>
+<text x="80" y="512" font-size="14" text-anchor="middle" fill="#475569">20</text>
+<text x="310" y="512" font-size="14" text-anchor="middle" fill="#475569">40</text>
+<text x="540" y="512" font-size="14" text-anchor="middle" fill="#475569">60</text>
+<text x="310" y="540" font-size="16" text-anchor="middle" fill="#475569">Temperatura de operación (grados)</text>
+<line x1="80" y1="485" x2="540" y2="75" stroke="#dc2626" stroke-width="3" stroke-dasharray="9 6"/>
+<polyline points="80,450 103,446 126,439 149,431 172,420 195,405 218,385 241,362 264,334 287,303 310,272 333,242 356,215 379,192 402,173 425,159 448,148 471,140 494,134 517,130 540,127" fill="none" stroke="#2563eb" stroke-width="4"/>
+<circle cx="138" cy="437" r="7" fill="#0f172a"/>
+<circle cx="245" cy="353" r="7" fill="#0f172a"/>
+<circle cx="361" cy="211" r="7" fill="#0f172a"/>
+<circle cx="477" cy="141" r="7" fill="#0f172a"/>
+<text x="100" y="82" font-size="16" fill="#dc2626">recta: sale del intervalo</text>
+<text x="330" y="440" font-size="16" fill="#1d4ed8">curva logística</text>
+<text x="330" y="470" font-size="14" fill="#0f172a">puntos: proporción observada</text>
+<rect x="590" y="110" width="380" height="350" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="780" y="145" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Valores del laboratorio</text>
+<text x="610" y="185" font-size="16" fill="#0f172a">Recta en 20 grados: menos 0,072</text>
+<text x="610" y="211" font-size="16" fill="#0f172a">Recta en 60 grados: 1,131</text>
+<text x="610" y="247" font-size="16" fill="#0f172a">Curva en 20 grados: 0,030</text>
+<text x="610" y="273" font-size="16" fill="#0f172a">Curva en 60 grados: 0,980</text>
+<text x="610" y="309" font-size="16" fill="#0f172a">Proporción de fallas por tramo:</text>
+<text x="610" y="335" font-size="16" fill="#0f172a">0,068 · 0,314 · 0,732 · 0,939</text>
+<text x="610" y="378" font-size="16" fill="#475569">La logística modela la probabilidad</text>
+<text x="610" y="400" font-size="16" fill="#475569">en una escala sin límites (el</text>
+<text x="610" y="422" font-size="16" fill="#475569">logit) y la devuelve a 0 a 1.</text>
+</svg>

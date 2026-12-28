@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Variable omitida que influye en la exposición y en la respuesta</title>
+<desc>Triángulo con tres nodos: Z arriba, X a la izquierda abajo e Y a la derecha abajo. Flechas de Z a X con coeficiente 0,5, de Z a Y con coeficiente 3 y de X a Y con coeficiente 2. Una caja explica que el sesgo de la regresión corta es el producto 3 por 0,5.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Qué pasa cuando Z no está en el modelo</text>
+<rect x="400" y="75" width="200" height="80" rx="40" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="500" y="108" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Z</text>
+<text x="500" y="136" font-size="16" text-anchor="middle" fill="#0f172a">omitida</text>
+<rect x="100" y="320" width="200" height="80" rx="40" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="200" y="353" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">X</text>
+<text x="200" y="381" font-size="16" text-anchor="middle" fill="#0f172a">exposición</text>
+<rect x="700" y="320" width="200" height="80" rx="40" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="800" y="353" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Y</text>
+<text x="800" y="381" font-size="16" text-anchor="middle" fill="#0f172a">respuesta</text>
+<path d="M430 150 L270 318" stroke="#334155" stroke-width="3" fill="none"/>
+<polygon points="270,318 288,310 276,298" fill="#334155" transform="translate(-6,4)"/>
+<path d="M570 150 L730 318" stroke="#334155" stroke-width="3" fill="none"/>
+<polygon points="730,318 712,310 724,298" fill="#334155" transform="translate(6,4)"/>
+<path d="M300 360 L690 360" stroke="#2563eb" stroke-width="4" fill="none"/>
+<polygon points="700,360 684,351 684,369" fill="#2563eb"/>
+<text x="320" y="225" font-size="18" text-anchor="middle" fill="#0f172a">0,5 por unidad</text>
+<text x="685" y="225" font-size="18" text-anchor="middle" fill="#0f172a">3 por unidad</text>
+<text x="500" y="350" font-size="18" text-anchor="middle" fill="#2563eb" font-weight="bold">efecto verdadero: 2</text>
+<rect x="100" y="435" width="800" height="95" rx="12" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="468" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Regresión corta de Y sobre X: pendiente = 2 + 3 por 0,5 = 3,5</text>
+<text x="500" y="498" font-size="16" text-anchor="middle" fill="#0f172a">El sesgo es el efecto de Z sobre Y multiplicado por la pendiente de Z sobre X.</text>
+</svg>
