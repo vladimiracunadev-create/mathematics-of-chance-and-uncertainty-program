@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Probabilidad exacta de que el pago total alcance la apuesta total</title>
+<desc>Barras con la probabilidad exacta de que el pago total sea al menos la apuesta total del juego de referencia: 0,35 con una partida, 0,1859 con diez y 0,2418 con cien. Un marcador muestra que la aproximación normal da 0,4538 con cien partidas.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="26" text-anchor="middle" font-weight="bold" fill="#0f172a">Con RTP 0,92, ¿cuántas veces se recupera lo apostado?</text>
+<line x1="120" y1="440" x2="900" y2="440" stroke="#334155" stroke-width="2"/>
+<line x1="120" y1="90" x2="120" y2="440" stroke="#334155" stroke-width="2"/>
+<g font-size="16" fill="#475569" text-anchor="end">
+<text x="108" y="445">0</text><text x="108" y="265">0,25</text><text x="108" y="95">0,5</text>
+</g>
+<g stroke="#334155" fill="#38bdf8">
+<rect x="190" y="195" width="150" height="245"/>
+<rect x="415" y="310" width="150" height="130"/>
+<rect x="640" y="271" width="150" height="169"/>
+</g>
+<line x1="620" y1="122" x2="810" y2="122" stroke="#dc2626" stroke-width="3" stroke-dasharray="8 5"/>
+<text x="715" y="108" font-size="17" text-anchor="middle" fill="#dc2626">aproximación normal: 0,4538</text>
+<g font-size="20" text-anchor="middle" fill="#0f172a">
+<text x="265" y="185" font-weight="bold">0,3500</text>
+<text x="490" y="300" font-weight="bold">0,1859</text>
+<text x="715" y="261" font-weight="bold">0,2418</text>
+<text x="265" y="475">1 partida</text>
+<text x="490" y="475">10 partidas</text>
+<text x="715" y="475">100 partidas</text>
+</g>
+<text x="500" y="515" font-size="17" text-anchor="middle" fill="#475569">Probabilidad exacta (convolución) de que el pago total sea mayor o igual que la apuesta total.</text>
+</svg>

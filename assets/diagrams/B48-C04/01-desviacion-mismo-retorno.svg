@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Tres juegos con el mismo retorno y distinta desviación típica</title>
+<desc>Barras horizontales con la desviación típica del pago por partida: juego B 1,6534, juego de referencia 6,8988 y juego C 7,8964. Los tres tienen RTP 0,92. Se indica también la frecuencia de pago: 47,8 %, 35,0 % y 3,8 %.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="26" text-anchor="middle" font-weight="bold" fill="#0f172a">Mismo RTP 0,92, tres dispersiones distintas</text>
+<line x1="250" y1="100" x2="250" y2="440" stroke="#334155" stroke-width="2"/>
+<g font-size="19" fill="#0f172a" text-anchor="end">
+<text x="235" y="170">Juego B</text><text x="235" y="290">Referencia</text><text x="235" y="410">Juego C</text>
+</g>
+<g stroke="#334155">
+<rect x="252" y="140" width="132" height="40" fill="#22c55e"/>
+<rect x="252" y="260" width="552" height="40" fill="#38bdf8"/>
+<rect x="252" y="380" width="632" height="40" fill="#f59e0b"/>
+</g>
+<g font-size="19" fill="#0f172a">
+<text x="396" y="168" font-weight="bold">sd 1,6534</text>
+<text x="816" y="288" font-weight="bold">sd 6,8988</text>
+<text x="270" y="408" font-weight="bold">sd 7,8964</text>
+<text x="252" y="205" font-size="16" fill="#475569">paga algo en el 47,8 % de las partidas; pago máximo 10</text>
+<text x="252" y="325" font-size="16" fill="#475569">paga algo en el 35,0 %; pago máximo 500</text>
+<text x="252" y="445" font-size="16" fill="#475569">paga algo en el 3,8 %; pago máximo 100</text>
+</g>
+<text x="500" y="500" font-size="18" text-anchor="middle" fill="#0f172a">Longitud de la barra = desviación típica del pago (80 unidades de pantalla por unidad de pago)</text>
+<text x="500" y="530" font-size="17" text-anchor="middle" fill="#475569">La media no distingue estos juegos; la dispersión sí.</text>
+</svg>

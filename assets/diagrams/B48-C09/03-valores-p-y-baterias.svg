@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Valores p bajo hipótesis cierta y alarmas en baterías de pruebas</title>
+<desc>A la izquierda, histograma por deciles de 2.000 valores p de un dado justo, casi uniforme. A la derecha, la probabilidad de al menos una falsa alarma al hacer 1, 5, 10, 20 y 50 pruebas con nivel del 5 por ciento.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un generador sano también produce valores p bajos</text>
+<text x="250" y="85" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">2.000 valores p por deciles</text>
+<line x1="50" y1="400" x2="450" y2="400" stroke="#334155" stroke-width="2"/>
+<rect x="55" y="192" width="33" height="208" fill="#38bdf8" stroke="#334155"/>
+<rect x="93" y="215" width="33" height="185" fill="#38bdf8" stroke="#334155"/>
+<rect x="131" y="215" width="33" height="185" fill="#38bdf8" stroke="#334155"/>
+<rect x="169" y="200" width="33" height="200" fill="#38bdf8" stroke="#334155"/>
+<rect x="207" y="200" width="33" height="200" fill="#38bdf8" stroke="#334155"/>
+<rect x="245" y="176" width="33" height="224" fill="#38bdf8" stroke="#334155"/>
+<rect x="283" y="203" width="33" height="197" fill="#38bdf8" stroke="#334155"/>
+<rect x="321" y="209" width="33" height="191" fill="#38bdf8" stroke="#334155"/>
+<rect x="359" y="194" width="33" height="206" fill="#38bdf8" stroke="#334155"/>
+<rect x="397" y="196" width="33" height="204" fill="#38bdf8" stroke="#334155"/>
+<line x1="50" y1="200" x2="450" y2="200" stroke="#b45309" stroke-width="3" stroke-dasharray="10 6"/>
+<text x="72" y="425" font-size="14" text-anchor="middle" fill="#0f172a">0,0</text>
+<text x="250" y="425" font-size="14" text-anchor="middle" fill="#0f172a">0,5</text>
+<text x="430" y="425" font-size="14" text-anchor="middle" fill="#0f172a">1,0</text>
+<text x="250" y="455" font-size="16" text-anchor="middle" fill="#0f172a">valor p por deciles; esperado 200 por decil</text>
+<text x="250" y="485" font-size="16" text-anchor="middle" fill="#0f172a">con p &lt; 0,05: 5,4 % de las pruebas</text>
+<text x="750" y="85" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Al menos una alarma en k pruebas</text>
+<line x1="540" y1="400" x2="960" y2="400" stroke="#334155" stroke-width="2"/>
+<rect x="560" y="385" width="50" height="15" fill="#fbbf24" stroke="#334155"/>
+<rect x="640" y="332" width="50" height="68" fill="#fbbf24" stroke="#334155"/>
+<rect x="720" y="280" width="50" height="120" fill="#fbbf24" stroke="#334155"/>
+<rect x="800" y="207" width="50" height="193" fill="#f87171" stroke="#334155"/>
+<rect x="880" y="123" width="50" height="277" fill="#f87171" stroke="#334155"/>
+<text x="585" y="375" font-size="16" text-anchor="middle" fill="#0f172a">0,05</text>
+<text x="665" y="322" font-size="16" text-anchor="middle" fill="#0f172a">0,226</text>
+<text x="745" y="270" font-size="16" text-anchor="middle" fill="#0f172a">0,401</text>
+<text x="825" y="197" font-size="16" text-anchor="middle" fill="#0f172a">0,642</text>
+<text x="905" y="113" font-size="16" text-anchor="middle" fill="#0f172a">0,923</text>
+<text x="585" y="425" font-size="16" text-anchor="middle" fill="#0f172a">k = 1</text>
+<text x="665" y="425" font-size="16" text-anchor="middle" fill="#0f172a">k = 5</text>
+<text x="745" y="425" font-size="16" text-anchor="middle" fill="#0f172a">k = 10</text>
+<text x="825" y="425" font-size="16" text-anchor="middle" fill="#0f172a">k = 20</text>
+<text x="905" y="425" font-size="16" text-anchor="middle" fill="#0f172a">k = 50</text>
+<text x="750" y="455" font-size="16" text-anchor="middle" fill="#0f172a">probabilidad con generador sano: 1 − 0,95^k</text>
+<text x="750" y="485" font-size="16" text-anchor="middle" fill="#0f172a">en 100 baterías de 20 pruebas: 65 con alarma</text>
+<text x="500" y="525" font-size="16" text-anchor="middle" fill="#475569">Con la corrección de Bonferroni (0,05/20) solo 6 de 100 baterías dieron alarma.</text>
+</svg>

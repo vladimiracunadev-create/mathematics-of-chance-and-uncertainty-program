@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Máquina de estados de una ronda de un juego electrónico</title>
+<desc>Cinco estados: espera, apuesta, decidido, bonus y pagado, unidos por los eventos apostar, decidir, pagar, activar bonus, girar bonus y cerrar. Es el único camino permitido de una ronda.</desc>
+<defs><marker id="f" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Una ronda: cinco estados y siete transiciones</text>
+<rect x="30" y="150" width="150" height="70" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="105" y="192" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">ESPERA</text>
+<rect x="260" y="150" width="150" height="70" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="335" y="192" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">APUESTA</text>
+<rect x="490" y="150" width="170" height="70" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="575" y="192" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">DECIDIDO</text>
+<rect x="820" y="150" width="150" height="70" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="895" y="192" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">PAGADO</text>
+<rect x="490" y="360" width="170" height="70" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="575" y="402" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">BONUS</text>
+<line x1="180" y1="185" x2="257" y2="185" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<text x="218" y="170" font-size="16" text-anchor="middle" fill="#0f172a">apostar</text>
+<line x1="410" y1="185" x2="487" y2="185" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<text x="448" y="170" font-size="16" text-anchor="middle" fill="#0f172a">decidir</text>
+<line x1="660" y1="185" x2="817" y2="185" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<text x="738" y="170" font-size="16" text-anchor="middle" fill="#0f172a">pagar</text>
+<line x1="575" y1="220" x2="575" y2="357" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<text x="470" y="295" font-size="16" fill="#0f172a">activar_bonus</text>
+<line x1="660" y1="395" x2="895" y2="395" stroke="#334155" stroke-width="3"/>
+<line x1="895" y1="395" x2="895" y2="223" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<text x="770" y="385" font-size="16" text-anchor="middle" fill="#0f172a">pagar</text>
+<path d="M 540 360 C 500 300 500 300 520 300" fill="none" stroke="none"/>
+<path d="M 620 360 C 640 310 700 310 700 340 C 700 362 660 372 660 372" fill="none" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<text x="770" y="330" font-size="16" fill="#0f172a">girar_bonus</text>
+<path d="M 895 150 C 895 80 105 80 105 147" fill="none" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<text x="500" y="102" font-size="16" text-anchor="middle" fill="#0f172a">cerrar</text>
+<text x="500" y="490" font-size="16" text-anchor="middle" fill="#475569">Cualquier otro evento en cada estado se rechaza y se anota.</text>
+<text x="500" y="518" font-size="16" text-anchor="middle" fill="#475569">Probabilidades de ejemplo: de DECIDIDO a BONUS 1/200; en BONUS, repetir 1/2.</text>
+</svg>

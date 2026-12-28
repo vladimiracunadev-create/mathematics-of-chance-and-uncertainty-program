@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Separación entre el motor de juego y la presentación</title>
+<desc>Dos bloques unidos por una flecha en un solo sentido. El motor de juego contiene el generador, la tabla y el resultado fijado. La presentación contiene animación, sonido y mensajes y solo lee el resultado. Tres estilos de animación producen la misma huella de resultados, 0906f177b375.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="26" text-anchor="middle" font-weight="bold" fill="#0f172a">El resultado fluye en un solo sentido</text>
+<rect x="40" y="90" width="380" height="270" rx="12" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+<rect x="580" y="90" width="380" height="270" rx="12" fill="#fef3c7" stroke="#334155" stroke-width="2"/>
+<g font-size="22" font-weight="bold" text-anchor="middle" fill="#0f172a">
+<text x="230" y="128">Motor de juego</text><text x="770" y="128">Presentación</text>
+</g>
+<g font-size="18" fill="#0f172a">
+<text x="65" y="170">Generador de números</text>
+<text x="65" y="205">Tabla de premios</text>
+<text x="65" y="240">Resultado: paradas y pago</text>
+<text x="65" y="275">Registro de la partida</text>
+<text x="65" y="320" font-size="16" fill="#475569">Se prueba y se certifica</text>
+<text x="605" y="170">Animación de los rodillos</text>
+<text x="605" y="205">Sonido y luces</text>
+<text x="605" y="240">Mensajes en pantalla</text>
+<text x="605" y="275">Duración y ritmo</text>
+<text x="605" y="320" font-size="16" fill="#475569">Se revisa por accesibilidad y claridad</text>
+</g>
+<path d="M420 225 H580" stroke="#334155" stroke-width="4" fill="none"/>
+<path d="M580 225 l-14 -9 v18 z" fill="#334155"/>
+<text x="500" y="205" font-size="18" text-anchor="middle" fill="#0f172a">resultado ya fijado</text>
+<text x="500" y="262" font-size="16" text-anchor="middle" fill="#dc2626">sin flecha de vuelta</text>
+<rect x="40" y="390" width="920" height="130" rx="10" fill="#ffffff" stroke="#334155"/>
+<g font-size="18" fill="#0f172a">
+<text x="65" y="425">Prueba del laboratorio: mil partidas con la semilla 48 y tres estilos de animación.</text>
+<text x="65" y="455">Estilo rápida, normal y dramática: huella de los resultados 0906f177b375 en los tres.</text>
+<text x="65" y="485">Retorno observado en esa sesión: 1,397 para los tres. La animación no entra en el cálculo.</text>
+</g>
+</svg>

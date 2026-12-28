@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cuatro capas de una prueba de conformidad</title>
+<desc>Cuatro cajas en fila: huella de la tabla, vectores conocidos, invariantes de reglas y pruebas estadísticas. Debajo, qué detecta cada capa y qué no detecta. Todas alimentan un informe único con veredicto.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="44" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Una prueba de conformidad tiene capas, no un solo número</text>
+<rect x="30" y="80" width="210" height="110" rx="8" fill="#e0f2fe" stroke="#334155"/>
+<text x="135" y="115" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">1. Huella</text>
+<text x="135" y="142" font-size="16" text-anchor="middle" fill="#0f172a">¿Es exactamente la</text>
+<text x="135" y="164" font-size="16" text-anchor="middle" fill="#0f172a">tabla aprobada?</text>
+<rect x="265" y="80" width="210" height="110" rx="8" fill="#dcfce7" stroke="#334155"/>
+<text x="370" y="115" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">2. Vectores</text>
+<text x="370" y="142" font-size="16" text-anchor="middle" fill="#0f172a">Entradas fijas, salida</text>
+<text x="370" y="164" font-size="16" text-anchor="middle" fill="#0f172a">conocida de antemano</text>
+<rect x="500" y="80" width="210" height="110" rx="8" fill="#fef9c3" stroke="#334155"/>
+<text x="605" y="115" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">3. Invariantes</text>
+<text x="605" y="142" font-size="16" text-anchor="middle" fill="#0f172a">Reglas que nunca</text>
+<text x="605" y="164" font-size="16" text-anchor="middle" fill="#0f172a">deben romperse</text>
+<rect x="735" y="80" width="235" height="110" rx="8" fill="#fee2e2" stroke="#334155"/>
+<text x="852" y="115" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">4. Estadística</text>
+<text x="852" y="142" font-size="16" text-anchor="middle" fill="#0f172a">Retorno y frecuencias</text>
+<text x="852" y="164" font-size="16" text-anchor="middle" fill="#0f172a">en muchas partidas</text>
+<text x="135" y="235" font-size="16" text-anchor="middle" fill="#0f172a">Detecta: cualquier</text>
+<text x="135" y="257" font-size="16" text-anchor="middle" fill="#0f172a">cambio, por pequeño</text>
+<text x="135" y="279" font-size="16" text-anchor="middle" fill="#b91c1c">No ve: fallo de código</text>
+<text x="370" y="235" font-size="16" text-anchor="middle" fill="#0f172a">Detecta: errores en</text>
+<text x="370" y="257" font-size="16" text-anchor="middle" fill="#0f172a">los límites de tramo</text>
+<text x="370" y="279" font-size="16" text-anchor="middle" fill="#b91c1c">No ve: el resto del rango</text>
+<text x="605" y="235" font-size="16" text-anchor="middle" fill="#0f172a">Detecta: pagos dobles,</text>
+<text x="605" y="257" font-size="16" text-anchor="middle" fill="#0f172a">premios fuera de tabla</text>
+<text x="605" y="279" font-size="16" text-anchor="middle" fill="#b91c1c">No ve: sesgos pequeños</text>
+<text x="852" y="235" font-size="16" text-anchor="middle" fill="#0f172a">Detecta: desvíos grandes</text>
+<text x="852" y="257" font-size="16" text-anchor="middle" fill="#0f172a">con muestra suficiente</text>
+<text x="852" y="279" font-size="16" text-anchor="middle" fill="#b91c1c">No ve: desvíos de 1 %</text>
+<line x1="135" y1="300" x2="500" y2="395" stroke="#334155" stroke-width="2"/>
+<line x1="370" y1="300" x2="500" y2="395" stroke="#334155" stroke-width="2"/>
+<line x1="605" y1="300" x2="500" y2="395" stroke="#334155" stroke-width="2"/>
+<line x1="852" y1="300" x2="500" y2="395" stroke="#334155" stroke-width="2"/>
+<rect x="260" y="395" width="480" height="90" rx="8" fill="#ede9fe" stroke="#334155" stroke-width="2"/>
+<text x="500" y="430" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Informe de conformidad</text>
+<text x="500" y="458" font-size="16" text-anchor="middle" fill="#0f172a">veredicto por capa, versión probada, semilla y fecha</text>
+<text x="500" y="525" font-size="16" text-anchor="middle" fill="#475569">Ninguna capa sustituye a las otras: cada una cubre un hueco de las demás.</text>
+</svg>

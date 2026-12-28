@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Retorno de un diseño acoplado y de uno separado cuando cambia el dibujo de los carretes</title>
+<desc>Barras verticales. En el diseño acoplado, el retorno es 0,724 con carretes de 20 posiciones y baja a 0,419 cuando arte añade 4 huecos y los carretes pasan a 24 posiciones. En el diseño separado el retorno es 0,724 antes y después del cambio de dibujo.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un cambio de dibujo no debería mover el retorno</text>
+<text x="500" y="66" font-size="16" text-anchor="middle" fill="#475569">Tres carretes, pagos 6, 30 y 100 por tres símbolos iguales</text>
+<line x1="100" y1="440" x2="950" y2="440" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="100" x2="100" y2="440" stroke="#334155" stroke-width="2"/>
+<text x="92" y="445" font-size="16" text-anchor="end" fill="#0f172a">0</text>
+<text x="92" y="270" font-size="16" text-anchor="end" fill="#0f172a">0,4</text>
+<text x="92" y="104" font-size="16" text-anchor="end" fill="#0f172a">0,8</text>
+<rect x="150" y="178" width="110" height="262" fill="#fb923c" stroke="#334155" stroke-width="1.5"/>
+<text x="205" y="168" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">0,724</text>
+<text x="205" y="468" font-size="16" text-anchor="middle" fill="#0f172a">Acoplado</text>
+<text x="205" y="488" font-size="16" text-anchor="middle" fill="#0f172a">20 posiciones</text>
+<rect x="320" y="289" width="110" height="151" fill="#dc2626" stroke="#334155" stroke-width="1.5"/>
+<text x="375" y="279" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">0,419</text>
+<text x="375" y="468" font-size="16" text-anchor="middle" fill="#0f172a">Acoplado</text>
+<text x="375" y="488" font-size="16" text-anchor="middle" fill="#0f172a">24 posiciones</text>
+<rect x="560" y="178" width="110" height="262" fill="#38bdf8" stroke="#334155" stroke-width="1.5"/>
+<text x="615" y="168" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">0,724</text>
+<text x="615" y="468" font-size="16" text-anchor="middle" fill="#0f172a">Separado</text>
+<text x="615" y="488" font-size="16" text-anchor="middle" fill="#0f172a">20 posiciones</text>
+<rect x="730" y="178" width="110" height="262" fill="#38bdf8" stroke="#334155" stroke-width="1.5"/>
+<text x="785" y="168" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">0,724</text>
+<text x="785" y="468" font-size="16" text-anchor="middle" fill="#0f172a">Separado</text>
+<text x="785" y="488" font-size="16" text-anchor="middle" fill="#0f172a">24 posiciones</text>
+<text x="500" y="528" font-size="16" text-anchor="middle" fill="#475569">Añadir cuatro huecos al dibujo bajó el retorno un 42 % en el diseño acoplado</text>
+</svg>

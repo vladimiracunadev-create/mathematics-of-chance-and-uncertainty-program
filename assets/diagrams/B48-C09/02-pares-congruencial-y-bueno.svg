@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Parejas de valores consecutivos: generador defectuoso y generador sin defecto</title>
+<desc>Dos cuadrículas de ocho por ocho. A la izquierda, un generador congruencial defectuoso ocupa solo cuatro de las sesenta y cuatro casillas, con 800 parejas en cada una. A la derecha, un generador sin defecto reparte las parejas por todas las casillas.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Parejas de valores seguidos, 3.200 parejas por generador</text>
+<text x="260" y="85" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Congruencial defectuoso</text>
+<text x="740" y="85" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Generador sin defecto</text>
+<rect x="100" y="100" width="320" height="320" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+<rect x="580" y="100" width="320" height="320" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<rect x="100" y="140" width="40" height="40" fill="#dc2626"/>
+<rect x="180" y="220" width="40" height="40" fill="#dc2626"/>
+<rect x="260" y="300" width="40" height="40" fill="#dc2626"/>
+<rect x="340" y="380" width="40" height="40" fill="#dc2626"/>
+<g stroke="#94a3b8" stroke-width="1">
+<line x1="140" y1="100" x2="140" y2="420"/><line x1="180" y1="100" x2="180" y2="420"/><line x1="220" y1="100" x2="220" y2="420"/><line x1="260" y1="100" x2="260" y2="420"/><line x1="300" y1="100" x2="300" y2="420"/><line x1="340" y1="100" x2="340" y2="420"/><line x1="380" y1="100" x2="380" y2="420"/>
+<line x1="100" y1="140" x2="420" y2="140"/><line x1="100" y1="180" x2="420" y2="180"/><line x1="100" y1="220" x2="420" y2="220"/><line x1="100" y1="260" x2="420" y2="260"/><line x1="100" y1="300" x2="420" y2="300"/><line x1="100" y1="340" x2="420" y2="340"/><line x1="100" y1="380" x2="420" y2="380"/>
+<line x1="620" y1="100" x2="620" y2="420"/><line x1="660" y1="100" x2="660" y2="420"/><line x1="700" y1="100" x2="700" y2="420"/><line x1="740" y1="100" x2="740" y2="420"/><line x1="780" y1="100" x2="780" y2="420"/><line x1="820" y1="100" x2="820" y2="420"/><line x1="860" y1="100" x2="860" y2="420"/>
+<line x1="580" y1="140" x2="900" y2="140"/><line x1="580" y1="180" x2="900" y2="180"/><line x1="580" y1="220" x2="900" y2="220"/><line x1="580" y1="260" x2="900" y2="260"/><line x1="580" y1="300" x2="900" y2="300"/><line x1="580" y1="340" x2="900" y2="340"/><line x1="580" y1="380" x2="900" y2="380"/>
+</g>
+<text x="260" y="450" font-size="16" text-anchor="middle" fill="#0f172a">4 casillas con 800 parejas; 60 casillas vacías</text>
+<text x="740" y="450" font-size="16" text-anchor="middle" fill="#0f172a">64 casillas con unas 50 parejas cada una</text>
+<text x="260" y="485" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">ji cuadrada = 48.000, valor p = 0</text>
+<text x="740" y="485" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">ji cuadrada = 58,8, valor p = 0,6253</text>
+<text x="500" y="525" font-size="16" text-anchor="middle" fill="#475569">Filas: primer valor del par. Columnas: segundo valor. Ambos generadores pasan la prueba de frecuencia.</text>
+</svg>

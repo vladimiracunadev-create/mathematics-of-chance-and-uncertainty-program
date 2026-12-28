@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Separación de funciones en la revisión de un cambio</title>
+<desc>Tres roles en fila: autor del cambio, revisor independiente y aprobador del despliegue. Una regla dice que el revisor no puede ser ni el autor ni el aprobador. Debajo, tres casos del laboratorio: Ana revisada por Ana no es válido, Ana revisada por Berta es válido, Ana revisada por Luis que además aprueba no es válido.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="44" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Quien escribe, quien revisa y quien aprueba</text>
+<rect x="40" y="90" width="260" height="120" rx="8" fill="#e0f2fe" stroke="#334155"/>
+<text x="170" y="125" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Autor</text>
+<text x="170" y="152" font-size="16" text-anchor="middle" fill="#0f172a">escribe el cambio y</text>
+<text x="170" y="174" font-size="16" text-anchor="middle" fill="#0f172a">sus pruebas</text>
+<rect x="370" y="90" width="260" height="120" rx="8" fill="#dcfce7" stroke="#334155"/>
+<text x="500" y="125" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Revisor independiente</text>
+<text x="500" y="152" font-size="16" text-anchor="middle" fill="#0f172a">lee, recalcula y repite</text>
+<text x="500" y="174" font-size="16" text-anchor="middle" fill="#0f172a">las comprobaciones</text>
+<rect x="700" y="90" width="260" height="120" rx="8" fill="#fef9c3" stroke="#334155"/>
+<text x="830" y="125" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Aprobador</text>
+<text x="830" y="152" font-size="16" text-anchor="middle" fill="#0f172a">decide el despliegue</text>
+<text x="830" y="174" font-size="16" text-anchor="middle" fill="#0f172a">con el informe en mano</text>
+<line x1="300" y1="150" x2="370" y2="150" stroke="#334155" stroke-width="3"/>
+<line x1="630" y1="150" x2="700" y2="150" stroke="#334155" stroke-width="3"/>
+<rect x="150" y="240" width="700" height="60" rx="8" fill="#ede9fe" stroke="#334155"/>
+<text x="500" y="278" font-size="18" text-anchor="middle" fill="#0f172a">Regla: el revisor no es el autor ni el aprobador</text>
+<rect x="40" y="340" width="280" height="130" rx="8" fill="#fecaca" stroke="#334155"/>
+<text x="180" y="372" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Ana revisada por Ana</text>
+<text x="180" y="402" font-size="16" text-anchor="middle" fill="#b91c1c" font-weight="bold">no válida</text>
+<text x="180" y="430" font-size="16" text-anchor="middle" fill="#0f172a">el autor se revisa a sí mismo</text>
+<rect x="360" y="340" width="280" height="130" rx="8" fill="#bbf7d0" stroke="#334155"/>
+<text x="500" y="372" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Ana revisada por Berta</text>
+<text x="500" y="402" font-size="16" text-anchor="middle" fill="#15803d" font-weight="bold">válida</text>
+<text x="500" y="430" font-size="16" text-anchor="middle" fill="#0f172a">aprueba Luis, otra persona</text>
+<rect x="680" y="340" width="280" height="130" rx="8" fill="#fecaca" stroke="#334155"/>
+<text x="820" y="372" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Ana revisada por Luis</text>
+<text x="820" y="402" font-size="16" text-anchor="middle" fill="#b91c1c" font-weight="bold">no válida</text>
+<text x="820" y="430" font-size="16" text-anchor="middle" fill="#0f172a">Luis también aprueba</text>
+<text x="500" y="515" font-size="16" text-anchor="middle" fill="#475569">Nombres ficticios. La independencia es una regla de organización, no una propiedad del código.</text>
+</svg>

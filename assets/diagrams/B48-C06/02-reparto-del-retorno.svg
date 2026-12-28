@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Reparto del retorno entre la base y el bonus, con y sin reactivación</title>
+<desc>Tres barras horizontales. Sin reactivación: base 0,82 y bonus 0,10, total 0,92. Con reactivación 0,1: base 0,82 y bonus 0,1111, total 0,9311. Con reactivación 0,2: base 0,82 y bonus 0,125, total 0,945.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="26" text-anchor="middle" font-weight="bold" fill="#0f172a">Cuánto del retorno viene del bonus</text>
+<g font-size="18" fill="#0f172a" text-anchor="end">
+<text x="230" y="158">sin reactivación</text><text x="230" y="278">reactivación 0,1</text><text x="230" y="398">reactivación 0,2</text>
+</g>
+<line x1="240" y1="100" x2="240" y2="440" stroke="#334155" stroke-width="2"/>
+<g stroke="#334155">
+<rect x="241" y="130" width="574" height="40" fill="#38bdf8"/>
+<rect x="815" y="130" width="70" height="40" fill="#f59e0b"/>
+<rect x="241" y="250" width="574" height="40" fill="#38bdf8"/>
+<rect x="815" y="250" width="77.8" height="40" fill="#f59e0b"/>
+<rect x="241" y="370" width="574" height="40" fill="#38bdf8"/>
+<rect x="815" y="370" width="87.5" height="40" fill="#f59e0b"/>
+</g>
+<g font-size="18" fill="#0f172a" text-anchor="middle">
+<text x="528" y="156">base 0,82</text><text x="528" y="276">base 0,82</text><text x="528" y="396">base 0,82</text>
+<text x="850" y="120">bonus 0,10</text><text x="854" y="240">bonus 0,1111</text><text x="858" y="360">bonus 0,125</text>
+</g>
+<g font-size="18" fill="#0f172a" font-weight="bold" text-anchor="start">
+<text x="245" y="195">total 0,92</text><text x="245" y="315">total 0,9311</text><text x="245" y="435">total 0,945</text>
+</g>
+<text x="500" y="490" font-size="17" text-anchor="middle" fill="#475569">Escala: 700 unidades de pantalla por unidad de retorno apostada.</text>
+<text x="500" y="520" font-size="17" text-anchor="middle" fill="#475569">Reactivar el bonus con probabilidad r multiplica su valor esperado por 1/(1-r).</text>
+</svg>

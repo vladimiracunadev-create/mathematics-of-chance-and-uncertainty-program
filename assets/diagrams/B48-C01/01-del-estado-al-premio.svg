@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Del estado interno del generador al premio</title>
+<desc>Cadena de seis cajas: semilla, generador, entero de 0 a 9999, tabla de premios, premio fijado y pantalla. Una banda indica que el resultado queda decidido antes de que la pantalla muestre nada.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="50" font-size="26" text-anchor="middle" font-weight="bold" fill="#0f172a">Del estado interno al premio</text>
+<g stroke="#334155" stroke-width="1.5">
+<rect x="35" y="140" width="130" height="90" rx="8" fill="#e0f2fe"/>
+<rect x="195" y="140" width="130" height="90" rx="8" fill="#e0f2fe"/>
+<rect x="355" y="140" width="130" height="90" rx="8" fill="#e0f2fe"/>
+<rect x="515" y="140" width="130" height="90" rx="8" fill="#fef3c7"/>
+<rect x="675" y="140" width="130" height="90" rx="8" fill="#fef3c7"/>
+<rect x="835" y="140" width="130" height="90" rx="8" fill="#e2e8f0"/>
+</g>
+<g font-size="17" text-anchor="middle" fill="#0f172a">
+<text x="100" y="180">Semilla</text><text x="100" y="205" font-size="15">estado inicial</text>
+<text x="260" y="180">Generador</text><text x="260" y="205" font-size="15">siguiente estado</text>
+<text x="420" y="180">Entero</text><text x="420" y="205" font-size="15">de 0 a 9999</text>
+<text x="580" y="180">Tabla de</text><text x="580" y="205">premios</text>
+<text x="740" y="180">Premio</text><text x="740" y="205" font-size="15">ya fijado</text>
+<text x="900" y="180">Pantalla</text><text x="900" y="205" font-size="15">solo muestra</text>
+</g>
+<g stroke="#334155" stroke-width="2" fill="none">
+<path d="M165 185 H195"/><path d="M325 185 H355"/><path d="M485 185 H515"/><path d="M645 185 H675"/><path d="M805 185 H835"/>
+</g>
+<g fill="#334155">
+<path d="M195 185 l-9 -5 v10 z"/><path d="M355 185 l-9 -5 v10 z"/><path d="M515 185 l-9 -5 v10 z"/><path d="M675 185 l-9 -5 v10 z"/><path d="M835 185 l-9 -5 v10 z"/>
+</g>
+<rect x="35" y="270" width="770" height="14" fill="#38bdf8" opacity="0.6"/>
+<text x="420" y="310" font-size="17" text-anchor="middle" fill="#0f172a">Aquí se decide el resultado: determinista dado el estado</text>
+<rect x="835" y="270" width="130" height="14" fill="#94a3b8" opacity="0.7"/>
+<text x="900" y="310" font-size="17" text-anchor="middle" fill="#0f172a">Aquí solo se muestra</text>
+<rect x="35" y="360" width="930" height="150" rx="10" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<g font-size="17" fill="#0f172a">
+<text x="60" y="395">Misma semilla y mismo código dan la misma secuencia: sirve para repetir y auditar.</text>
+<text x="60" y="425">En producción la semilla se toma de una fuente impredecible y se renueva.</text>
+<text x="60" y="455">El entero se compara con cortes acumulados de la tabla: 6500, 9000, 9600...</text>
+<text x="60" y="485">Ninguna animación puede cambiar el premio una vez calculado el entero.</text>
+</g>
+</svg>

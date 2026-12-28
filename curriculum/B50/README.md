@@ -3,9 +3,9 @@
 
 # 📘 Bloque 50 — Economía de casinos
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 1151 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 1177 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-1151-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-1177-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -121,25 +121,25 @@ Las clases se numeran de forma consecutiva, de C01 a C22, en el mismo orden en q
 | [B50-C01 — Margen](B50-C01.md) | ✅ desarrollada | B18, B41 |
 | [B50-C02 — Hold](B50-C02.md) | ✅ desarrollada | B18, B41 |
 | [B50-C03 — Ingresos brutos](B50-C03.md) | ✅ desarrollada | B18, B41 |
-| [B50-C04 — Costos](B50-C04.md) | 📝 ficha (por desarrollar) | B18, B41 |
-| [B50-C05 — Impuestos](B50-C05.md) | 📝 ficha (por desarrollar) | B18, B41 |
+| [B50-C04 — Costos](B50-C04.md) | ✅ desarrollada | B18, B41 |
+| [B50-C05 — Impuestos](B50-C05.md) | ✅ desarrollada | B18, B41 |
 | [B50-C06 — Riesgo agregado](B50-C06.md) | ✅ desarrollada | B18, B41 |
 | [B50-C07 — Reservas](B50-C07.md) | ✅ desarrollada | B18, B41 |
-| [B50-C08 — Concentración](B50-C08.md) | 📝 ficha (por desarrollar) | B18, B41 |
-| [B50-C09 — Pruebas de estrés](B50-C09.md) | 📝 ficha (por desarrollar) | B18, B41 |
-| [B50-C10 — Protección del consumidor](B50-C10.md) | 📝 ficha (por desarrollar) | B18, B41 |
-| [B50-C11 — Ingresos brutos de juego y definiciones contables](B50-C11.md) | 📝 ficha (por desarrollar) | B18, B41 |
+| [B50-C08 — Concentración](B50-C08.md) | ✅ desarrollada | B18, B41 |
+| [B50-C09 — Pruebas de estrés](B50-C09.md) | ✅ desarrollada | B18, B41 |
+| [B50-C10 — Protección del consumidor](B50-C10.md) | ✅ desarrollada | B18, B41 |
+| [B50-C11 — Ingresos brutos de juego y definiciones contables](B50-C11.md) | ✅ desarrollada | B18, B41 |
 | [B50-C12 — Premios devengados y pagados](B50-C12.md) | ✅ desarrollada | B18, B41 |
 | [B50-C13 — Pasivos por jackpots](B50-C13.md) | ✅ desarrollada | B18, B41 |
-| [B50-C14 — Flujos de caja y liquidez](B50-C14.md) | 📝 ficha (por desarrollar) | B18, B41 |
-| [B50-C15 — Costos tecnológicos y operativos](B50-C15.md) | 📝 ficha (por desarrollar) | B18, B41 |
-| [B50-C16 — Tributos por jurisdicción](B50-C16.md) | 📝 ficha (por desarrollar) | B18, B41 |
+| [B50-C14 — Flujos de caja y liquidez](B50-C14.md) | ✅ desarrollada | B18, B41 |
+| [B50-C15 — Costos tecnológicos y operativos](B50-C15.md) | ✅ desarrollada | B18, B41 |
+| [B50-C16 — Tributos por jurisdicción](B50-C16.md) | ✅ desarrollada | B18, B41 |
 | [B50-C17 — Riesgo de contraparte](B50-C17.md) | ✅ desarrollada | B18, B41 |
 | [B50-C18 — Concentración y correlación de premios](B50-C18.md) | ✅ desarrollada | B18, B41 |
-| [B50-C19 — Estimación de volatilidad de ingresos](B50-C19.md) | 📝 ficha (por desarrollar) | B18, B41 |
-| [B50-C20 — Escenarios de estrés](B50-C20.md) | 📝 ficha (por desarrollar) | B18, B41 |
-| [B50-C21 — Externalidades y costos sociales](B50-C21.md) | 📝 ficha (por desarrollar) | B18, B41 |
-| [B50-C22 — Auditoría financiera y límites del modelo](B50-C22.md) | 📝 ficha (por desarrollar) | B18, B41 |
+| [B50-C19 — Estimación de volatilidad de ingresos](B50-C19.md) | ✅ desarrollada | B18, B41 |
+| [B50-C20 — Escenarios de estrés](B50-C20.md) | ✅ desarrollada | B18, B41 |
+| [B50-C21 — Externalidades y costos sociales](B50-C21.md) | ✅ desarrollada | B18, B41 |
+| [B50-C22 — Auditoría financiera y límites del modelo](B50-C22.md) | ✅ desarrollada | B18, B41 |
 <!-- clases:fin -->
 
 ## Clase por clase

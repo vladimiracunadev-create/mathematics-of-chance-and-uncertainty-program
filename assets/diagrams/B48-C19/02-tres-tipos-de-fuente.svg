@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Tres tipos de fuente de azar y cómo se combinan</title>
+<desc>Tres columnas de cajas. Fuente física: ruido de un fenómeno, digitalización, acondicionamiento y pruebas de salud. Generador pseudoaleatorio común: semilla y algoritmo, reproducible y predecible si se conoce el estado. Generador criptográfico: semilla con entropía suficiente, algoritmo diseñado para ser impredecible y reinicio periódico. Una flecha lleva la entropía de la fuente física a la semilla del generador criptográfico.</desc>
+<defs>
+<marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#0f172a"/></marker>
+</defs>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Tres fuentes, tres propiedades distintas</text>
+<rect x="25" y="70" width="300" height="360" rx="10" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+<text x="175" y="102" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Física</text>
+<rect x="45" y="120" width="260" height="46" rx="6" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<text x="175" y="149" font-size="16" text-anchor="middle" fill="#0f172a">Ruido de un fenómeno real</text>
+<rect x="45" y="182" width="260" height="46" rx="6" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<text x="175" y="211" font-size="16" text-anchor="middle" fill="#0f172a">Digitalización de la señal</text>
+<rect x="45" y="244" width="260" height="46" rx="6" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<text x="175" y="273" font-size="16" text-anchor="middle" fill="#0f172a">Acondicionamiento del sesgo</text>
+<rect x="45" y="306" width="260" height="46" rx="6" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<text x="175" y="335" font-size="16" text-anchor="middle" fill="#0f172a">Pruebas de salud continuas</text>
+<text x="175" y="388" font-size="16" text-anchor="middle" fill="#0f172a">Entropía real, lenta y sesgada</text>
+<text x="175" y="412" font-size="16" text-anchor="middle" fill="#0f172a">No se puede reproducir</text>
+<rect x="350" y="70" width="300" height="360" rx="10" fill="#fef3c7" stroke="#334155" stroke-width="2"/>
+<text x="500" y="102" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Pseudoaleatoria común</text>
+<rect x="370" y="120" width="260" height="46" rx="6" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<text x="500" y="149" font-size="16" text-anchor="middle" fill="#0f172a">Semilla</text>
+<rect x="370" y="182" width="260" height="46" rx="6" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<text x="500" y="211" font-size="16" text-anchor="middle" fill="#0f172a">Algoritmo determinista</text>
+<rect x="370" y="244" width="260" height="46" rx="6" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<text x="500" y="273" font-size="16" text-anchor="middle" fill="#0f172a">Flujo estadísticamente bueno</text>
+<text x="500" y="332" font-size="16" text-anchor="middle" fill="#0f172a">Rápida y reproducible</text>
+<text x="500" y="356" font-size="16" text-anchor="middle" fill="#0f172a">Útil para pruebas y simulación</text>
+<text x="500" y="388" font-size="16" text-anchor="middle" fill="#991b1b" font-weight="bold">Predecible si se conoce el estado</text>
+<text x="500" y="412" font-size="16" text-anchor="middle" fill="#991b1b" font-weight="bold">o si la semilla es pequeña</text>
+<rect x="675" y="70" width="300" height="360" rx="10" fill="#dcfce7" stroke="#334155" stroke-width="2"/>
+<text x="825" y="102" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Criptográfica</text>
+<rect x="695" y="120" width="260" height="46" rx="6" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<text x="825" y="149" font-size="16" text-anchor="middle" fill="#0f172a">Semilla con entropía suficiente</text>
+<rect x="695" y="182" width="260" height="46" rx="6" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<text x="825" y="211" font-size="16" text-anchor="middle" fill="#0f172a">Algoritmo contra adversarios</text>
+<rect x="695" y="244" width="260" height="46" rx="6" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<text x="825" y="273" font-size="16" text-anchor="middle" fill="#0f172a">Reinicio periódico de semilla</text>
+<text x="825" y="332" font-size="16" text-anchor="middle" fill="#0f172a">Rápida e impredecible</text>
+<text x="825" y="356" font-size="16" text-anchor="middle" fill="#0f172a">sin conocer el estado interno</text>
+<text x="825" y="388" font-size="16" text-anchor="middle" fill="#0f172a">Depende de la calidad</text>
+<text x="825" y="412" font-size="16" text-anchor="middle" fill="#0f172a">de su semilla</text>
+<path d="M325 450 L325 480 L825 480 L825 436" fill="none" stroke="#0f172a" stroke-width="3" marker-end="url(#f)"/>
+<text x="575" y="506" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">La entropía física alimenta la semilla del generador criptográfico</text>
+<text x="575" y="534" font-size="16" text-anchor="middle" fill="#475569">Combinación habitual: fuente física para la semilla y algoritmo para el volumen</text>
+</svg>

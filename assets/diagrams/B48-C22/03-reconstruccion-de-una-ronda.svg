@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Reconstrucción de una ronda a partir del registro</title>
+<desc>Flujo de cuatro pasos para resolver una reclamación: localizar la ronda por su identificador, leer el número generado y la versión de la tabla, recalcular el premio con esa versión y comparar con el pago registrado. Si coinciden, el pago fue correcto; si no, se abre una investigación. Debajo, qué campos se guardan y cuáles no se guardan por privacidad.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="44" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Resolver una reclamación sin depender de la memoria</text>
+<rect x="30" y="80" width="200" height="110" rx="8" fill="#e0f2fe" stroke="#334155"/>
+<text x="130" y="115" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">1. Localizar</text>
+<text x="130" y="144" font-size="16" text-anchor="middle" fill="#0f172a">ronda e identificador</text>
+<text x="130" y="166" font-size="16" text-anchor="middle" fill="#0f172a">de sesión</text>
+<rect x="280" y="80" width="200" height="110" rx="8" fill="#dcfce7" stroke="#334155"/>
+<text x="380" y="115" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">2. Leer</text>
+<text x="380" y="144" font-size="16" text-anchor="middle" fill="#0f172a">número u y huella</text>
+<text x="380" y="166" font-size="16" text-anchor="middle" fill="#0f172a">de la tabla usada</text>
+<rect x="530" y="80" width="200" height="110" rx="8" fill="#fef9c3" stroke="#334155"/>
+<text x="630" y="115" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">3. Recalcular</text>
+<text x="630" y="144" font-size="16" text-anchor="middle" fill="#0f172a">premio de u con esa</text>
+<text x="630" y="166" font-size="16" text-anchor="middle" fill="#0f172a">versión de la tabla</text>
+<rect x="780" y="80" width="190" height="110" rx="8" fill="#ede9fe" stroke="#334155"/>
+<text x="875" y="115" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">4. Comparar</text>
+<text x="875" y="144" font-size="16" text-anchor="middle" fill="#0f172a">con el pago</text>
+<text x="875" y="166" font-size="16" text-anchor="middle" fill="#0f172a">registrado</text>
+<line x1="230" y1="135" x2="280" y2="135" stroke="#334155" stroke-width="3"/>
+<line x1="480" y1="135" x2="530" y2="135" stroke="#334155" stroke-width="3"/>
+<line x1="730" y1="135" x2="780" y2="135" stroke="#334155" stroke-width="3"/>
+<rect x="500" y="230" width="230" height="70" rx="8" fill="#bbf7d0" stroke="#334155"/>
+<text x="615" y="262" font-size="16" text-anchor="middle" fill="#0f172a">Coinciden: pago correcto,</text>
+<text x="615" y="284" font-size="16" text-anchor="middle" fill="#0f172a">se explica a la persona</text>
+<rect x="760" y="230" width="210" height="70" rx="8" fill="#fecaca" stroke="#334155"/>
+<text x="865" y="262" font-size="16" text-anchor="middle" fill="#0f172a">Difieren: se abre</text>
+<text x="865" y="284" font-size="16" text-anchor="middle" fill="#0f172a">una investigación</text>
+<line x1="830" y1="190" x2="615" y2="230" stroke="#334155" stroke-width="2"/>
+<line x1="900" y1="190" x2="865" y2="230" stroke="#334155" stroke-width="2"/>
+<rect x="30" y="330" width="430" height="190" rx="8" fill="#ffffff" stroke="#334155"/>
+<text x="245" y="362" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Se guarda</text>
+<text x="50" y="394" font-size="16" fill="#0f172a">secuencia y tipo de evento</text>
+<text x="50" y="420" font-size="16" fill="#0f172a">ronda, monto y premio</text>
+<text x="50" y="446" font-size="16" fill="#0f172a">número generado u</text>
+<text x="50" y="472" font-size="16" fill="#0f172a">huella de la versión de tabla</text>
+<text x="50" y="498" font-size="16" fill="#0f172a">sesión seudónima y huellas</text>
+<rect x="520" y="330" width="450" height="190" rx="8" fill="#ffffff" stroke="#334155"/>
+<text x="745" y="362" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">No se guarda en el registro de juego</text>
+<text x="540" y="394" font-size="16" fill="#0f172a">nombre, documento ni correo</text>
+<text x="540" y="420" font-size="16" fill="#0f172a">datos de pago o de cuenta</text>
+<text x="540" y="446" font-size="16" fill="#0f172a">dirección ni teléfono</text>
+<text x="540" y="472" font-size="16" fill="#0f172a">nada que identifique a una persona</text>
+<text x="540" y="498" font-size="16" fill="#475569">La relación sesión-persona vive aparte.</text>
+</svg>

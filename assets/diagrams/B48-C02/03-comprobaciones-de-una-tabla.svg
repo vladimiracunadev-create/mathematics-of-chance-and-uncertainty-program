@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cuatro comprobaciones automáticas de una tabla de premios</title>
+<desc>Cuatro filas: suma de pesos, recorrido completo de los enteros, retorno exacto con fracciones y huella de la versión. Cada fila indica qué defecto detecta y un ejemplo del laboratorio.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="26" text-anchor="middle" font-weight="bold" fill="#0f172a">Qué se comprueba antes de aceptar una tabla</text>
+<g font-size="18" font-weight="bold" fill="#0f172a">
+<text x="60" y="100">Comprobación</text><text x="360" y="100">Defecto que detecta</text><text x="700" y="100">Ejemplo del laboratorio</text>
+</g>
+<g stroke="#334155" stroke-width="1.5">
+<rect x="40" y="120" width="920" height="80" rx="8" fill="#e0f2fe"/>
+<rect x="40" y="215" width="920" height="80" rx="8" fill="#e0f2fe"/>
+<rect x="40" y="310" width="920" height="80" rx="8" fill="#fef3c7"/>
+<rect x="40" y="405" width="920" height="80" rx="8" fill="#fef3c7"/>
+</g>
+<g font-size="18" fill="#0f172a">
+<text x="60" y="152" font-weight="bold">1. Suma de pesos</text>
+<text x="60" y="178" font-size="16">debe ser 10000</text>
+<text x="360" y="152">Probabilidades que no suman 1</text>
+<text x="360" y="178" font-size="16">pesos negativos o pagos negativos</text>
+<text x="700" y="152">suma 10001 en lugar</text>
+<text x="700" y="178">de 10000</text>
+<text x="60" y="247" font-weight="bold">2. Recorrido completo</text>
+<text x="60" y="273" font-size="16">los 10000 enteros</text>
+<text x="360" y="247">Huecos y solapes entre cortes</text>
+<text x="360" y="273" font-size="16">un entero sin premio o con dos</text>
+<text x="700" y="247">el recuento por pago</text>
+<text x="700" y="273">coincide con los pesos</text>
+<text x="60" y="342" font-weight="bold">3. Retorno exacto</text>
+<text x="60" y="368" font-size="16">con fracciones</text>
+<text x="360" y="342">Errores de redondeo y una cifra</text>
+<text x="360" y="368" font-size="16">anunciada que no sale de la tabla</text>
+<text x="700" y="342">23/25 = 0,92</text>
+<text x="700" y="368">frecuencia de pago 7/20</text>
+<text x="60" y="437" font-weight="bold">4. Huella de la versión</text>
+<text x="60" y="463" font-size="16">resumen criptográfico</text>
+<text x="360" y="437">Cambios silenciosos de un peso</text>
+<text x="360" y="463" font-size="16">tablas distintas con el mismo nombre</text>
+<text x="700" y="437">mover un peso cambia</text>
+<text x="700" y="463">la huella y el RTP: 0,97</text>
+</g>
+<text x="500" y="530" font-size="17" text-anchor="middle" fill="#475569">Las tres primeras comprobaciones son matemáticas; la cuarta es de gestión.</text>
+</svg>

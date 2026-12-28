@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Máquina de estados de un juego con ronda bonus</title>
+<desc>Dos estados: base y bonus. Desde la base se vuelve a la base con probabilidad 0,995 y se pasa al bonus con probabilidad 0,005. El bonus dura 10 giros con su propia tabla y devuelve el control a la base.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="26" text-anchor="middle" font-weight="bold" fill="#0f172a">Dos estados, dos tablas</text>
+<rect x="80" y="170" width="300" height="170" rx="14" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+<rect x="620" y="170" width="300" height="170" rx="14" fill="#fef3c7" stroke="#334155" stroke-width="2"/>
+<g font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">
+<text x="230" y="210">Estado base</text><text x="770" y="210">Estado bonus</text>
+</g>
+<g font-size="18" text-anchor="middle" fill="#0f172a">
+<text x="230" y="245">tabla base de 10000 pesos</text>
+<text x="230" y="272">pago medio 0,82 por partida</text>
+<text x="230" y="299">50 pesos activan el bonus</text>
+<text x="770" y="245">10 giros con su tabla</text>
+<text x="770" y="272">pago medio 2 por giro</text>
+<text x="770" y="299">total medio del bonus: 20</text>
+</g>
+<path d="M380 215 H620" stroke="#334155" stroke-width="3" fill="none"/>
+<path d="M620 215 l-12 -7 v14 z" fill="#334155"/>
+<text x="500" y="200" font-size="18" text-anchor="middle" fill="#0f172a">activa: 0,005</text>
+<path d="M620 300 H380" stroke="#334155" stroke-width="3" fill="none"/>
+<path d="M380 300 l12 -7 v14 z" fill="#334155"/>
+<text x="500" y="330" font-size="18" text-anchor="middle" fill="#0f172a">termina el bonus</text>
+<path d="M150 170 C150 100 310 100 310 170" stroke="#334155" stroke-width="3" fill="none"/>
+<path d="M310 170 l-7 -12 h14 z" fill="#334155" transform="rotate(0 310 170)"/>
+<text x="230" y="105" font-size="18" text-anchor="middle" fill="#0f172a">sigue en base: 0,995</text>
+<rect x="80" y="400" width="840" height="110" rx="10" fill="#ffffff" stroke="#334155"/>
+<g font-size="18" fill="#0f172a">
+<text x="100" y="435">Retorno total = retorno base + (prob. de activar) x (valor esperado del bonus)</text>
+<text x="100" y="465">0,92 = 0,82 + 0,005 x 20 = 0,82 + 0,10</text>
+<text x="100" y="495" font-size="16" fill="#475569">Olvidar el segundo sumando deja una cifra de retorno falsa en diez puntos.</text>
+</g>
+</svg>

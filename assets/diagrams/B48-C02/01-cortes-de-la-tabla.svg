@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cortes acumulados de la tabla de referencia sobre los enteros 0 a 9999</title>
+<desc>Una barra horizontal dividida en siete tramos proporcionales a los pesos 6500, 2500, 600, 300, 80, 19 y 1. Debajo, una tabla con el pago, el rango de enteros y el peso de cada tramo.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="26" text-anchor="middle" font-weight="bold" fill="#0f172a">Un entero de 0 a 9999 cae en un único tramo</text>
+<rect x="50" y="75" width="585" height="50" fill="#94a3b8" stroke="#334155"/>
+<rect x="635" y="75" width="225" height="50" fill="#38bdf8" stroke="#334155"/>
+<rect x="860" y="75" width="54" height="50" fill="#22c55e" stroke="#334155"/>
+<rect x="914" y="75" width="27" height="50" fill="#f59e0b" stroke="#334155"/>
+<rect x="941" y="75" width="7.2" height="50" fill="#ef4444" stroke="#334155"/>
+<rect x="948.2" y="75" width="1.7" height="50" fill="#7c3aed" stroke="#334155"/>
+<text x="342" y="107" font-size="18" text-anchor="middle" fill="#0f172a">pago 0</text>
+<text x="747" y="107" font-size="18" text-anchor="middle" fill="#0f172a">pago 1</text>
+<text x="50" y="150" font-size="16" fill="#475569">0</text>
+<text x="950" y="150" font-size="16" text-anchor="end" fill="#475569">10000</text>
+<text x="500" y="150" font-size="16" text-anchor="middle" fill="#475569">ancho proporcional al peso; los tramos finos son los premios altos</text>
+<g font-size="17" fill="#0f172a">
+<text x="60" y="200" font-weight="bold">Pago</text><text x="200" y="200" font-weight="bold">Enteros que lo producen</text><text x="560" y="200" font-weight="bold">Peso</text><text x="680" y="200" font-weight="bold">Probabilidad</text>
+<line x1="50" y1="212" x2="950" y2="212" stroke="#334155"/>
+<text x="60" y="245">0</text><text x="200" y="245">0 a 6499</text><text x="560" y="245">6500</text><text x="680" y="245">65 %</text>
+<text x="60" y="278">1</text><text x="200" y="278">6500 a 8999</text><text x="560" y="278">2500</text><text x="680" y="278">25 %</text>
+<text x="60" y="311">2</text><text x="200" y="311">9000 a 9599</text><text x="560" y="311">600</text><text x="680" y="311">6 %</text>
+<text x="60" y="344">5</text><text x="200" y="344">9600 a 9899</text><text x="560" y="344">300</text><text x="680" y="344">3 %</text>
+<text x="60" y="377">20</text><text x="200" y="377">9900 a 9979</text><text x="560" y="377">80</text><text x="680" y="377">0,8 %</text>
+<text x="60" y="410">100</text><text x="200" y="410">9980 a 9998</text><text x="560" y="410">19</text><text x="680" y="410">0,19 %</text>
+<text x="60" y="443">500</text><text x="200" y="443">9999</text><text x="560" y="443">1</text><text x="680" y="443">0,01 %</text>
+<line x1="50" y1="458" x2="950" y2="458" stroke="#334155"/>
+<text x="60" y="490" font-weight="bold">Suma de pesos: 10000</text>
+<text x="400" y="490">Cada entero pertenece a un solo tramo: sin huecos ni solapes.</text>
+</g>
+</svg>

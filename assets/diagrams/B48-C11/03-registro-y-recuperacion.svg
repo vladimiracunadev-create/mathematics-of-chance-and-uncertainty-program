@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Registro de eventos y recuperación tras un corte</title>
+<desc>Línea de tiempo: apostar y decidir quedan en el registro con el premio 20; ocurre un corte de energía; al reiniciar se reproduce el registro, el estado vuelve a DECIDIDO con saldo 9 y el pago se acredita una sola vez, con saldo 29.</desc>
+<defs><marker id="f" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">El registro permite volver exactamente al mismo punto</text>
+<rect x="40" y="90" width="260" height="90" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="170" y="125" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">1. apostar</text>
+<text x="170" y="155" font-size="16" text-anchor="middle" fill="#0f172a">saldo 10 pasa a 9</text>
+<rect x="370" y="90" width="260" height="90" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="500" y="125" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">2. decidir</text>
+<text x="500" y="155" font-size="16" text-anchor="middle" fill="#0f172a">premio 20 anotado</text>
+<rect x="700" y="90" width="260" height="90" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="830" y="125" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Corte de energía</text>
+<text x="830" y="155" font-size="16" text-anchor="middle" fill="#0f172a">se pierde la memoria</text>
+<line x1="300" y1="135" x2="367" y2="135" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<line x1="630" y1="135" x2="697" y2="135" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<rect x="40" y="250" width="920" height="70" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="500" y="280" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Registro en disco: (apostar, sin premio), (decidir, premio 20)</text>
+<text x="500" y="306" font-size="16" text-anchor="middle" fill="#0f172a">Se guarda el resultado ya decidido; al reproducir no se vuelve a sortear.</text>
+<line x1="830" y1="180" x2="830" y2="247" stroke="#334155" stroke-width="2" stroke-dasharray="8 5"/>
+<rect x="40" y="390" width="260" height="90" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="170" y="425" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">3. reproducir</text>
+<text x="170" y="455" font-size="16" text-anchor="middle" fill="#0f172a">DECIDIDO, saldo 9</text>
+<rect x="370" y="390" width="260" height="90" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="500" y="425" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">4. pagar</text>
+<text x="500" y="455" font-size="16" text-anchor="middle" fill="#0f172a">saldo 29</text>
+<rect x="700" y="390" width="260" height="90" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="830" y="425" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">5. pagar otra vez</text>
+<text x="830" y="455" font-size="16" text-anchor="middle" fill="#0f172a">se ignora: sigue 29</text>
+<line x1="300" y1="435" x2="367" y2="435" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<line x1="630" y1="435" x2="697" y2="435" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<line x1="170" y1="320" x2="170" y2="387" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<text x="500" y="525" font-size="16" text-anchor="middle" fill="#475569">El pago es idempotente: se identifica por el número de ronda.</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Probabilidad de k partidas seguidas sin pago en el juego de referencia</title>
+<desc>Barras con la probabilidad 0,65 elevada a k: 0,2746 para 3 partidas, 0,1160 para 5, 0,0135 para 10 y 0,0002 para 20. La espera media hasta un pago es 2,857 partidas.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="26" text-anchor="middle" font-weight="bold" fill="#0f172a">Rachas sin pago: raras, pero no imposibles</text>
+<line x1="120" y1="440" x2="900" y2="440" stroke="#334155" stroke-width="2"/>
+<line x1="120" y1="100" x2="120" y2="440" stroke="#334155" stroke-width="2"/>
+<g stroke="#334155" fill="#38bdf8">
+<rect x="170" y="164.6" width="130" height="275.4"/>
+<rect x="370" y="323.8" width="130" height="116.2"/>
+<rect x="570" y="426.5" width="130" height="13.5"/>
+<rect x="770" y="439.8" width="130" height="0.2"/>
+</g>
+<g font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">
+<text x="235" y="152">0,2746</text><text x="435" y="312">0,1160</text><text x="635" y="414">0,0135</text><text x="835" y="428">0,0002</text>
+</g>
+<g font-size="19" text-anchor="middle" fill="#0f172a">
+<text x="235" y="470">3 seguidas</text><text x="435" y="470">5 seguidas</text><text x="635" y="470">10 seguidas</text><text x="835" y="470">20 seguidas</text>
+</g>
+<text x="500" y="510" font-size="17" text-anchor="middle" fill="#475569">P(k partidas seguidas sin pago) = 0,65 elevado a k. Tras una racha, la siguiente partida paga igualmente con 0,35.</text>
+<text x="500" y="75" font-size="17" text-anchor="middle" fill="#475569">Altura proporcional a la probabilidad (escala lineal, máximo 0,2746)</text>
+</svg>
