@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Intervalo ingenuo frente a intervalo por lotes en una sola corrida de una cola</title>
+<desc>Dos barras con la cobertura de intervalos nominales del 95 por ciento en 300 experimentos de una corrida de 20000 clientes de una cola: el intervalo ingenuo cubre el 14,7 por ciento con semiancho 0,068, y el intervalo por lotes cubre el 93,3 por ciento con semiancho 0,614.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Tratar clientes correlacionados como independientes engaña</text>
+<text x="500" y="64" font-size="16" text-anchor="middle" fill="#475569">Cobertura real de un intervalo nominal del 95 % para la espera media de una cola con valor verdadero 4</text>
+<line x1="100" y1="420" x2="900" y2="420" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="100" x2="100" y2="420" stroke="#334155" stroke-width="2"/>
+<text x="90" y="106" font-size="16" text-anchor="end" fill="#475569">1,0</text>
+<text x="90" y="264" font-size="16" text-anchor="end" fill="#475569">0,5</text>
+<text x="90" y="424" font-size="16" text-anchor="end" fill="#475569">0</text>
+<line x1="100" y1="116" x2="900" y2="116" stroke="#dc2626" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="890" y="108" font-size="16" text-anchor="end" fill="#dc2626">0,95 nominal</text>
+<rect x="210" y="373" width="170" height="47" fill="#dc2626" stroke="#334155" stroke-width="2"/>
+<text x="295" y="363" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">0,147</text>
+<text x="295" y="452" font-size="17" text-anchor="middle" fill="#0f172a">Ingenuo</text>
+<text x="295" y="474" font-size="16" text-anchor="middle" fill="#475569">semiancho 0,068</text>
+<rect x="560" y="121" width="170" height="299" fill="#22c55e" stroke="#334155" stroke-width="2"/>
+<text x="645" y="111" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">0,933</text>
+<text x="645" y="452" font-size="17" text-anchor="middle" fill="#0f172a">Por lotes (20 de 1000)</text>
+<text x="645" y="474" font-size="16" text-anchor="middle" fill="#475569">semiancho 0,614</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#0f172a">El intervalo ingenuo es nueve veces más estrecho que el honesto y falla en 85 de cada 100 corridas.</text>
+</svg>

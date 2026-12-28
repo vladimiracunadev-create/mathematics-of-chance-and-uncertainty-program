@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Espera media en tres escenarios nombrados</title>
+<desc>Tres barras horizontales con la espera media simulada en cola: escenario optimista 0,736 con intervalo de más y menos 0,030, escenario base 3,873 con más y menos 0,336 y escenario pesimista 8,247 con más y menos 1,034. Una marca vertical indica el valor exacto de cada uno: 0,738, 4 y 9.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Tres escenarios, tres esperas medias en el mostrador</text>
+<text x="500" y="62" font-size="16" text-anchor="middle" fill="#475569">Barra: media simulada de 20 réplicas. Línea fina: intervalo del 95 %. Rombo: valor exacto M/M/1.</text>
+<line x1="260" y1="100" x2="260" y2="470" stroke="#334155" stroke-width="2"/>
+<line x1="260" y1="470" x2="930" y2="470" stroke="#334155" stroke-width="2"/>
+<path d="M260 470V480M330 470V480M400 470V480M470 470V480M540 470V480M610 470V480M680 470V480M750 470V480M820 470V480M890 470V480" stroke="#334155" stroke-width="2" fill="none"/>
+<text x="260" y="502" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<text x="400" y="502" font-size="16" text-anchor="middle" fill="#0f172a">2</text>
+<text x="540" y="502" font-size="16" text-anchor="middle" fill="#0f172a">4</text>
+<text x="680" y="502" font-size="16" text-anchor="middle" fill="#0f172a">6</text>
+<text x="820" y="502" font-size="16" text-anchor="middle" fill="#0f172a">8</text>
+<text x="595" y="534" font-size="16" text-anchor="middle" fill="#0f172a">Espera media en cola, en minutos</text>
+<text x="250" y="160" font-size="17" text-anchor="end" fill="#0f172a">Optimista</text>
+<text x="250" y="180" font-size="15" text-anchor="end" fill="#475569">λ 0,6 · μ 1,25</text>
+<rect x="260" y="130" width="52" height="60" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<path d="M310 160H314M312 150V170" stroke="#0f172a" stroke-width="3" fill="none"/>
+<path d="M312 112L320 120L312 128L304 120Z" fill="#0f172a" transform="translate(0 40)"/>
+<text x="340" y="165" font-size="17" fill="#0f172a">0,736 ± 0,030</text>
+<text x="250" y="295" font-size="17" text-anchor="end" fill="#0f172a">Base</text>
+<text x="250" y="315" font-size="15" text-anchor="end" fill="#475569">λ 0,8 · μ 1,0</text>
+<rect x="260" y="265" width="271" height="60" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<path d="M507 295H555M507 285V305M555 285V305" stroke="#0f172a" stroke-width="3" fill="none"/>
+<path d="M540 267L548 275L540 283L532 275Z" fill="#0f172a" transform="translate(0 20)"/>
+<text x="570" y="300" font-size="17" fill="#0f172a">3,873 ± 0,336</text>
+<text x="250" y="410" font-size="17" text-anchor="end" fill="#0f172a">Pesimista</text>
+<text x="250" y="430" font-size="15" text-anchor="end" fill="#475569">λ 0,9 · μ 1,0</text>
+<rect x="260" y="380" width="577" height="60" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<path d="M765 410H910M765 400V420M910 400V420" stroke="#0f172a" stroke-width="3" fill="none"/>
+<path d="M890 382L898 390L890 398L882 390Z" fill="#0f172a" transform="translate(0 20)"/>
+<text x="640" y="418" font-size="17" fill="#0f172a">8,247 ± 1,034</text>
+<text x="760" y="100" font-size="16" fill="#0f172a">Exactos: 0,738 · 4 · 9</text>
+</svg>

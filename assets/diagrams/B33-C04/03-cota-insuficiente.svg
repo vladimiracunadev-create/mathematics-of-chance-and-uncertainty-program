@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Una cota demasiado pequeña sesga la muestra</title>
+<desc>A la izquierda, la densidad de la Beta de parámetros 2 y 2 recortada por una cota M igual a 1,2, que aplana el centro. A la derecha, dos barras: la probabilidad correcta de que X esté entre 0,4 y 0,6, que es 0,2960, y la observada con la cota insuficiente, 0,2639.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Si M no cubre el máximo, el centro queda aplanado</text>
+<line x1="60" y1="440" x2="460" y2="440" stroke="#334155" stroke-width="2"/>
+<path d="M 60 440 L 100 360 L 140 295 L 180 250 L 220 230 L 260 225 L 300 230 L 340 250 L 380 295 L 420 360 L 460 440" fill="none" stroke="#0369a1" stroke-width="4"/>
+<line x1="60" y1="270" x2="460" y2="270" stroke="#b45309" stroke-width="3" stroke-dasharray="8 6"/>
+<path d="M 60 440 L 100 360 L 140 295 L 160 270 L 360 270 L 380 295 L 420 360 L 460 440" fill="none" stroke="#ea580c" stroke-width="4"/>
+<text x="260" y="206" font-size="17" text-anchor="middle" fill="#0369a1" font-weight="bold">densidad correcta (máximo 1,5)</text>
+<text x="260" y="256" font-size="17" text-anchor="middle" fill="#b45309" font-weight="bold">cota M·g = 1,2</text>
+<text x="260" y="470" font-size="16" text-anchor="middle" fill="#475569">x de 0 a 1</text>
+<rect x="540" y="130" width="130" height="300" fill="#0369a1"/>
+<rect x="740" y="165" width="130" height="265" fill="#ea580c"/>
+<text x="605" y="118" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">0,2960</text>
+<text x="805" y="153" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">0,2639</text>
+<text x="605" y="462" font-size="17" text-anchor="middle" fill="#0f172a">correcta</text>
+<text x="805" y="462" font-size="17" text-anchor="middle" fill="#0f172a">con M = 1,2</text>
+<text x="705" y="492" font-size="16" text-anchor="middle" fill="#475569">P(0,4 ≤ X ≤ 0,6)</text>
+<rect x="100" y="505" width="800" height="40" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="500" y="531" font-size="17" text-anchor="middle" fill="#0f172a">Más muestras no corrigen este sesgo: es un error de diseño, no de muestreo</text>
+</svg>

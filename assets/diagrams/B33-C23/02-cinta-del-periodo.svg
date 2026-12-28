@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Flujos como tramos de la cinta del periodo de un generador</title>
+<desc>Una cinta horizontal representa el ciclo completo de un generador. Tres flujos de la misma longitud empiezan en puntos al azar. Los flujos A y B se solapan en un tramo marcado en rojo, y el flujo C queda separado. Una leyenda explica que el solapamiento repite los mismos números en dos flujos.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Repartir flujos es repartir tramos de una misma cinta</text>
+<rect x="60" y="220" width="880" height="60" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="60" y="210" font-size="16" fill="#0f172a">Inicio del ciclo</text>
+<text x="940" y="210" font-size="16" text-anchor="end" fill="#0f172a">Fin del ciclo: vuelve al inicio</text>
+<rect x="160" y="300" width="260" height="40" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="290" y="326" font-size="17" text-anchor="middle" fill="#0f172a">Flujo A</text>
+<rect x="340" y="350" width="260" height="40" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="470" y="376" font-size="17" text-anchor="middle" fill="#0f172a">Flujo B</text>
+<rect x="340" y="220" width="80" height="60" fill="#ef4444" fill-opacity="0.55"/>
+<text x="380" y="256" font-size="16" text-anchor="middle" fill="#0f172a">repetido</text>
+<rect x="700" y="300" width="200" height="40" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="800" y="326" font-size="17" text-anchor="middle" fill="#0f172a">Flujo C</text>
+<path d="M160 280V300M340 280V350M700 280V300" stroke="#334155" stroke-width="2" fill="none"/>
+<text x="500" y="440" font-size="17" text-anchor="middle" fill="#0f172a">En el tramo rojo, A y B producen los mismos números en el mismo orden:</text>
+<text x="500" y="468" font-size="17" text-anchor="middle" fill="#0f172a">sus resultados quedan correlacionados y el intervalo de confianza se vuelve optimista.</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#475569">Cuanto más corto es el ciclo y más largos los flujos, más probable es el solapamiento.</text>
+</svg>

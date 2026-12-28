@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Escalera de validación de una simulación</title>
+<desc>Seis peldaños ordenados de menor a mayor exigencia: casos triviales, solución exacta, invariantes, orden de convergencia, errores sembrados y comparación entre implementaciones. Cada peldaño responde a una pregunta distinta.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Seis peldaños para creer en una simulación</text>
+<rect x="40" y="410" width="280" height="110" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="180" y="445" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">1. Casos triviales</text>
+<text x="180" y="473" font-size="16" text-anchor="middle" fill="#0f172a">¿Da lo obvio cuando</text>
+<text x="180" y="495" font-size="16" text-anchor="middle" fill="#0f172a">el resultado es evidente?</text>
+<rect x="360" y="410" width="280" height="110" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="500" y="445" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">2. Solución exacta</text>
+<text x="500" y="473" font-size="16" text-anchor="middle" fill="#0f172a">¿Coincide con una fórmula</text>
+<text x="500" y="495" font-size="16" text-anchor="middle" fill="#0f172a">dentro del error estándar?</text>
+<rect x="680" y="410" width="280" height="110" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="820" y="445" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">3. Invariantes</text>
+<text x="820" y="473" font-size="16" text-anchor="middle" fill="#0f172a">¿Se cumplen las leyes de</text>
+<text x="820" y="495" font-size="16" text-anchor="middle" fill="#0f172a">conservación y simetrías?</text>
+<rect x="40" y="250" width="280" height="110" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="180" y="285" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">4. Orden de convergencia</text>
+<text x="180" y="313" font-size="16" text-anchor="middle" fill="#0f172a">¿El error baja con</text>
+<text x="180" y="335" font-size="16" text-anchor="middle" fill="#0f172a">la pendiente esperada?</text>
+<rect x="360" y="250" width="280" height="110" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="500" y="285" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">5. Errores sembrados</text>
+<text x="500" y="313" font-size="16" text-anchor="middle" fill="#0f172a">¿Detecta una falla</text>
+<text x="500" y="335" font-size="16" text-anchor="middle" fill="#0f172a">introducida a propósito?</text>
+<rect x="680" y="250" width="280" height="110" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="820" y="285" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">6. Otra implementación</text>
+<text x="820" y="313" font-size="16" text-anchor="middle" fill="#0f172a">¿Otro programa o método</text>
+<text x="820" y="335" font-size="16" text-anchor="middle" fill="#0f172a">da el mismo intervalo?</text>
+<line x1="320" y1="465" x2="360" y2="465" stroke="#334155" stroke-width="3"/>
+<line x1="640" y1="465" x2="680" y2="465" stroke="#334155" stroke-width="3"/>
+<line x1="820" y1="410" x2="820" y2="360" stroke="#334155" stroke-width="3"/>
+<line x1="640" y1="305" x2="680" y2="305" stroke="#334155" stroke-width="3"/>
+<line x1="320" y1="305" x2="360" y2="305" stroke="#334155" stroke-width="3"/>
+<text x="500" y="120" font-size="18" text-anchor="middle" fill="#0f172a">Se recorre en zigzag: abajo de izquierda a derecha, arriba de derecha a izquierda</text>
+<text x="500" y="160" font-size="16" text-anchor="middle" fill="#475569">Pasar un peldaño no demuestra que el programa sea correcto:</text>
+<text x="500" y="186" font-size="16" text-anchor="middle" fill="#475569">solo reduce el conjunto de errores que podrían quedar sin detectar</text>
+<text x="500" y="226" font-size="16" text-anchor="middle" fill="#dc2626" font-weight="bold">Cada peldaño responde a una pregunta distinta</text>
+</svg>

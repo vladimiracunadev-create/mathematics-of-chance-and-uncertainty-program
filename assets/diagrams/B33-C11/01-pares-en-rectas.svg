@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Los pares consecutivos de un congruencial caen sobre pocas rectas</title>
+<desc>Dieciséis puntos (x, 5x+3 módulo 16) dibujados en una cuadrícula de 16 por 16. Se alinean en cinco rectas paralelas. A la derecha, la consecuencia para RANDU: sus ternas caen en quince planos paralelos.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Un congruencial no llena el espacio: lo reparte en rectas y planos</text>
+<rect x="100" y="100" width="400" height="400" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<line x1="112" y1="413" x2="162" y2="163" stroke="#7c5cff" stroke-width="2"/>
+<line x1="187" y1="438" x2="237" y2="188" stroke="#7c5cff" stroke-width="2"/>
+<line x1="262" y1="463" x2="312" y2="213" stroke="#7c5cff" stroke-width="2"/>
+<line x1="337" y1="488" x2="412" y2="113" stroke="#7c5cff" stroke-width="2"/>
+<line x1="437" y1="388" x2="487" y2="138" stroke="#7c5cff" stroke-width="2"/>
+<circle cx="112" cy="413" r="6" fill="#e67e22" stroke="#334155"/>
+<circle cx="137" cy="288" r="6" fill="#e67e22" stroke="#334155"/>
+<circle cx="162" cy="163" r="6" fill="#e67e22" stroke="#334155"/>
+<circle cx="187" cy="438" r="6" fill="#e67e22" stroke="#334155"/>
+<circle cx="212" cy="313" r="6" fill="#e67e22" stroke="#334155"/>
+<circle cx="237" cy="188" r="6" fill="#e67e22" stroke="#334155"/>
+<circle cx="262" cy="463" r="6" fill="#e67e22" stroke="#334155"/>
+<circle cx="287" cy="338" r="6" fill="#e67e22" stroke="#334155"/>
+<circle cx="312" cy="213" r="6" fill="#e67e22" stroke="#334155"/>
+<circle cx="337" cy="488" r="6" fill="#e67e22" stroke="#334155"/>
+<circle cx="362" cy="363" r="6" fill="#e67e22" stroke="#334155"/>
+<circle cx="387" cy="238" r="6" fill="#e67e22" stroke="#334155"/>
+<circle cx="412" cy="113" r="6" fill="#e67e22" stroke="#334155"/>
+<circle cx="437" cy="388" r="6" fill="#e67e22" stroke="#334155"/>
+<circle cx="462" cy="263" r="6" fill="#e67e22" stroke="#334155"/>
+<circle cx="487" cy="138" r="6" fill="#e67e22" stroke="#334155"/>
+<text x="300" y="530" font-size="16" text-anchor="middle" fill="#0f172a">x[n] (horizontal) contra x[n+1] (vertical)</text>
+<text x="760" y="140" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Modelo de juguete</text>
+<text x="760" y="170" font-size="16" text-anchor="middle" fill="#0f172a">x[n+1] = (5 x[n] + 3) mod 16</text>
+<text x="760" y="196" font-size="16" text-anchor="middle" fill="#0f172a">16 puntos, 5 rectas paralelas</text>
+<text x="760" y="222" font-size="16" text-anchor="middle" fill="#0f172a">con huecos grandes entre ellas</text>
+<line x1="560" y1="260" x2="960" y2="260" stroke="#cbd5e1" stroke-width="2"/>
+<text x="760" y="300" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">RANDU en tres dimensiones</text>
+<text x="760" y="330" font-size="16" text-anchor="middle" fill="#0f172a">x[n+2] = 6 x[n+1] - 9 x[n] mod 2^31</text>
+<text x="760" y="356" font-size="16" text-anchor="middle" fill="#0f172a">implica 9u - 6v + w = entero</text>
+<text x="760" y="382" font-size="16" text-anchor="middle" fill="#0f172a">Aparecen 15 valores enteros:</text>
+<text x="760" y="408" font-size="16" text-anchor="middle" fill="#0f172a">15 planos paralelos en el cubo</text>
+<text x="760" y="450" font-size="16" text-anchor="middle" fill="#dc2626" font-weight="bold">Una simulación en tres dimensiones</text>
+<text x="760" y="476" font-size="16" text-anchor="middle" fill="#dc2626" font-weight="bold">no explora el espacio entre planos</text>
+</svg>

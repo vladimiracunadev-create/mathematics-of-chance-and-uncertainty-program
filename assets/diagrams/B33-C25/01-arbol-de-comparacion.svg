@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Qué tipo de comparación corresponde según cómo difieren dos implementaciones</title>
+<desc>Un árbol de decisión. Si dos implementaciones usan el mismo algoritmo y la misma semilla, se compara el resultado número a número con tolerancia por el orden de las operaciones. Si usan algoritmos distintos, se comparan estadísticamente: distribución con Kolmogorov-Smirnov, medias con intervalo, y dependencia con la autocorrelación.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Dos programas, ¿cómo se comparan?</text>
+<rect x="330" y="70" width="340" height="70" rx="8" fill="#ddd6fe" stroke="#334155" stroke-width="2"/>
+<text x="500" y="100" font-size="18" text-anchor="middle" fill="#0f172a">¿Mismo algoritmo,</text>
+<text x="500" y="126" font-size="18" text-anchor="middle" fill="#0f172a">mismas semillas y mismo orden?</text>
+<path d="M400 140L220 210M600 140L780 210" stroke="#334155" stroke-width="3" fill="none"/>
+<text x="290" y="168" font-size="17" fill="#0f172a">Sí</text>
+<text x="700" y="168" font-size="17" fill="#0f172a">No</text>
+<rect x="60" y="210" width="320" height="90" rx="8" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="220" y="240" font-size="18" text-anchor="middle" fill="#0f172a">Comparación número a número</text>
+<text x="220" y="266" font-size="16" text-anchor="middle" fill="#0f172a">Igualdad exacta si es posible;</text>
+<text x="220" y="286" font-size="16" text-anchor="middle" fill="#0f172a">si no, tolerancia relativa</text>
+<rect x="620" y="210" width="320" height="90" rx="8" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="780" y="240" font-size="18" text-anchor="middle" fill="#0f172a">Comparación estadística</text>
+<text x="780" y="266" font-size="16" text-anchor="middle" fill="#0f172a">Las cifras no coinciden una a una;</text>
+<text x="780" y="286" font-size="16" text-anchor="middle" fill="#0f172a">deben coincidir sus propiedades</text>
+<path d="M780 300V340M780 340H560M780 340H780M780 340H900M560 340V360M780 340V360M900 340V360" stroke="#334155" stroke-width="3" fill="none"/>
+<rect x="440" y="360" width="240" height="90" rx="8" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="560" y="392" font-size="17" text-anchor="middle" fill="#0f172a">Distribución</text>
+<text x="560" y="418" font-size="16" text-anchor="middle" fill="#0f172a">Kolmogorov-Smirnov</text>
+<rect x="700" y="360" width="140" height="90" rx="8" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="770" y="392" font-size="17" text-anchor="middle" fill="#0f172a">Medias</text>
+<text x="770" y="418" font-size="16" text-anchor="middle" fill="#0f172a">con intervalo</text>
+<rect x="850" y="360" width="130" height="90" rx="8" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="915" y="392" font-size="17" text-anchor="middle" fill="#0f172a">Dependencia</text>
+<text x="915" y="418" font-size="16" text-anchor="middle" fill="#0f172a">autocorrelación</text>
+<text x="500" y="500" font-size="17" text-anchor="middle" fill="#0f172a">Una sola de las tres pruebas no basta: un programa puede pasar dos y fallar la tercera.</text>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Tres intervalos de Wald para la probabilidad de que dos dados sumen siete</title>
+<desc>Recta numérica de 0,08 a 0,28 con la línea del valor verdadero 1/6 y tres intervalos de confianza del 95 % calculados con 100, 1000 y 10000 lanzamientos. El ancho baja de 0,1506 a 0,0478 y a 0,0146.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Un intervalo se estrecha con la raíz de n</text>
+<line x1="100" y1="440" x2="900" y2="440" stroke="#334155" stroke-width="2"/>
+<line x1="180" y1="434" x2="180" y2="446" stroke="#334155" stroke-width="2"/>
+<line x1="380" y1="434" x2="380" y2="446" stroke="#334155" stroke-width="2"/>
+<line x1="580" y1="434" x2="580" y2="446" stroke="#334155" stroke-width="2"/>
+<line x1="780" y1="434" x2="780" y2="446" stroke="#334155" stroke-width="2"/>
+<text x="180" y="470" font-size="16" text-anchor="middle" fill="#334155">0,10</text>
+<text x="380" y="470" font-size="16" text-anchor="middle" fill="#334155">0,15</text>
+<text x="580" y="470" font-size="16" text-anchor="middle" fill="#334155">0,20</text>
+<text x="780" y="470" font-size="16" text-anchor="middle" fill="#334155">0,25</text>
+<line x1="447" y1="80" x2="447" y2="440" stroke="#dc2626" stroke-width="3" stroke-dasharray="8 6"/>
+<text x="447" y="500" font-size="16" text-anchor="middle" fill="#dc2626" font-weight="bold">valor verdadero 1/6 = 0,1667</text>
+<text x="100" y="125" font-size="18" fill="#0f172a" font-weight="bold">n = 100, estimación 0,1800</text>
+<line x1="199" y1="160" x2="801" y2="160" stroke="#7c5cff" stroke-width="8"/>
+<circle cx="500" cy="160" r="9" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="500" y="195" font-size="16" text-anchor="middle" fill="#0f172a">[0,1047 ; 0,2553], ancho 0,1506</text>
+<text x="100" y="250" font-size="18" fill="#0f172a" font-weight="bold">n = 1000, estimación 0,1820</text>
+<line x1="412" y1="285" x2="604" y2="285" stroke="#e67e22" stroke-width="8"/>
+<circle cx="508" cy="285" r="9" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="700" y="290" font-size="16" fill="#0f172a">[0,1581 ; 0,2059], ancho 0,0478</text>
+<text x="100" y="345" font-size="18" fill="#0f172a" font-weight="bold">n = 10000, estimación 0,1675</text>
+<line x1="421" y1="380" x2="479" y2="380" stroke="#16a34a" stroke-width="8"/>
+<circle cx="450" cy="380" r="9" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="560" y="385" font-size="16" fill="#0f172a">[0,1602 ; 0,1748], ancho 0,0146</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#475569">Los tres intervalos contienen el valor verdadero; ninguno lo garantiza</text>
+</svg>

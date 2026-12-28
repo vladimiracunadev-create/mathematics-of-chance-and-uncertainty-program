@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Dos usos de los números aleatorios: simulación y seguridad</title>
+<desc>Dos columnas comparan lo que se exige a un generador para simulación científica, reproducible y rápido, con lo que se exige para seguridad, impredecible y no reproducible. En el centro, la regla de nunca mezclar ambos usos.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Mismo nombre, requisitos opuestos</text>
+<rect x="40" y="70" width="430" height="400" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<rect x="40" y="70" width="430" height="50" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="255" y="103" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Simulación científica</text>
+<text x="70" y="160" font-size="16" fill="#0f172a" font-weight="bold">Exige</text>
+<text x="70" y="190" font-size="16" fill="#0f172a">Reproducibilidad: misma semilla,</text>
+<text x="70" y="212" font-size="16" fill="#0f172a">mismos números</text>
+<text x="70" y="248" font-size="16" fill="#0f172a">Velocidad y periodo enorme</text>
+<text x="70" y="284" font-size="16" fill="#0f172a">Buena uniformidad en muchas</text>
+<text x="70" y="306" font-size="16" fill="#0f172a">dimensiones</text>
+<text x="70" y="342" font-size="16" fill="#0f172a">Flujos independientes en paralelo</text>
+<text x="70" y="390" font-size="16" fill="#0f172a" font-weight="bold">No exige</text>
+<text x="70" y="418" font-size="16" fill="#0f172a">Que nadie pueda adivinar el siguiente</text>
+<text x="70" y="440" font-size="16" fill="#0f172a">número: la semilla se publica</text>
+<rect x="530" y="70" width="430" height="400" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<rect x="530" y="70" width="430" height="50" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="745" y="103" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Seguridad</text>
+<text x="560" y="160" font-size="16" fill="#0f172a" font-weight="bold">Exige</text>
+<text x="560" y="190" font-size="16" fill="#0f172a">Impredecibilidad aunque se conozcan</text>
+<text x="560" y="212" font-size="16" fill="#0f172a">salidas anteriores</text>
+<text x="560" y="248" font-size="16" fill="#0f172a">Entropía real del sistema operativo</text>
+<text x="560" y="284" font-size="16" fill="#0f172a">Que la semilla no se pueda deducir</text>
+<text x="560" y="320" font-size="16" fill="#0f172a">Que el estado interno no se filtre</text>
+<text x="560" y="390" font-size="16" fill="#0f172a" font-weight="bold">No exige</text>
+<text x="560" y="418" font-size="16" fill="#0f172a">Reproducibilidad: al contrario,</text>
+<text x="560" y="440" font-size="16" fill="#0f172a">sería un fallo de seguridad</text>
+<text x="255" y="505" font-size="16" text-anchor="middle" fill="#0f172a">En Python: módulo random</text>
+<text x="745" y="505" font-size="16" text-anchor="middle" fill="#0f172a">En Python: módulo secrets</text>
+<text x="500" y="540" font-size="16" text-anchor="middle" fill="#dc2626" font-weight="bold">Nunca se usa un generador de simulación para proteger algo</text>
+</svg>

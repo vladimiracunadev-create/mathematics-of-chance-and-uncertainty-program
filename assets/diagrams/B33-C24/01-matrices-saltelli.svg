@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Esquema de matrices A, B y AB para estimar índices de Sobol</title>
+<desc>Dos matrices de muestras independientes, A y B, con tres columnas cada una para las entradas X1, X2 y X3. Debajo, tres matrices híbridas AB1, AB2 y AB3 que copian A salvo la columna i, que se toma de B. El modelo se evalúa en todas, con un coste de n por cinco evaluaciones.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Cinco bloques de evaluaciones por muestra base</text>
+<text x="90" y="92" font-size="18" fill="#0f172a" font-weight="bold">Matriz A</text>
+<rect x="90" y="104" width="75" height="100" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<rect x="165" y="104" width="75" height="100" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<rect x="240" y="104" width="75" height="100" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="127" y="160" font-size="17" text-anchor="middle" fill="#0f172a">X1</text>
+<text x="202" y="160" font-size="17" text-anchor="middle" fill="#0f172a">X2</text>
+<text x="277" y="160" font-size="17" text-anchor="middle" fill="#0f172a">X3</text>
+<text x="500" y="92" font-size="18" fill="#0f172a" font-weight="bold">Matriz B</text>
+<rect x="500" y="104" width="75" height="100" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<rect x="575" y="104" width="75" height="100" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<rect x="650" y="104" width="75" height="100" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="537" y="160" font-size="17" text-anchor="middle" fill="#0f172a">X1</text>
+<text x="612" y="160" font-size="17" text-anchor="middle" fill="#0f172a">X2</text>
+<text x="687" y="160" font-size="17" text-anchor="middle" fill="#0f172a">X3</text>
+<text x="400" y="160" font-size="16" text-anchor="middle" fill="#475569">independientes</text>
+<text x="90" y="262" font-size="18" fill="#0f172a" font-weight="bold">Matrices híbridas: A con una columna tomada de B</text>
+<rect x="90" y="280" width="75" height="70" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<rect x="165" y="280" width="75" height="70" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<rect x="240" y="280" width="75" height="70" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="380" y="322" font-size="17" fill="#0f172a">AB1</text>
+<rect x="90" y="370" width="75" height="70" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<rect x="165" y="370" width="75" height="70" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<rect x="240" y="370" width="75" height="70" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="380" y="412" font-size="17" fill="#0f172a">AB2</text>
+<rect x="90" y="460" width="75" height="70" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<rect x="165" y="460" width="75" height="70" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<rect x="240" y="460" width="75" height="70" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="380" y="502" font-size="17" fill="#0f172a">AB3</text>
+<text x="500" y="300" font-size="17" fill="#0f172a">Se evalúa el modelo en A, B, AB1, AB2 y AB3:</text>
+<text x="500" y="328" font-size="17" fill="#0f172a">n × (k + 2) evaluaciones, con k = 3 entradas.</text>
+<text x="500" y="378" font-size="17" fill="#0f172a">Comparar f(A) con f(ABi) aísla lo que aporta</text>
+<text x="500" y="406" font-size="17" fill="#0f172a">cambiar solo la entrada i.</text>
+<text x="500" y="456" font-size="17" fill="#0f172a">Con n = 5.000: 25.000 evaluaciones por réplica.</text>
+</svg>

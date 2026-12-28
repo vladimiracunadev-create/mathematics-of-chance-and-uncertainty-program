@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Error relativo de estimar una probabilidad con 10000 repeticiones</title>
+<desc>Gráfico logarítmico del error relativo teórico raíz((1-p)/(n p)) con n = 10000 para p = 0,1; 0,01; 0,001; 0,0001 y 0,00001. Sube de 0,03 a 3,16. Con p = 0,0001 el error relativo ya es del 100 %. Un punto medido en p = 0,001 vale 0,306.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Cuanto más raro el suceso, peor el error relativo</text>
+<line x1="100" y1="500" x2="920" y2="500" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="80" x2="100" y2="500" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="280" x2="920" y2="280" stroke="#dc2626" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="910" y="302" font-size="16" text-anchor="end" fill="#dc2626">error relativo = 100 %: el error iguala a la propia probabilidad</text>
+<text x="90" y="285" font-size="16" text-anchor="end" fill="#334155">1</text>
+<text x="90" y="396" font-size="16" text-anchor="end" fill="#334155">0,1</text>
+<text x="90" y="232" font-size="16" text-anchor="end" fill="#334155">3</text>
+<polyline points="150,447 310,390 470,335 630,280 790,225" fill="none" stroke="#7c5cff" stroke-width="3"/>
+<circle cx="150" cy="447" r="9" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<circle cx="310" cy="390" r="9" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<circle cx="470" cy="335" r="9" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<circle cx="630" cy="280" r="9" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<circle cx="790" cy="225" r="9" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<circle cx="470" cy="338" r="5" fill="#e67e22" stroke="#334155" stroke-width="1"/>
+<text x="150" y="425" font-size="16" text-anchor="middle" fill="#0f172a">0,030</text>
+<text x="310" y="368" font-size="16" text-anchor="middle" fill="#0f172a">0,0995</text>
+<text x="400" y="320" font-size="16" text-anchor="middle" fill="#0f172a">0,316</text>
+<text x="615" y="262" font-size="16" text-anchor="middle" fill="#0f172a">1,0</text>
+<text x="790" y="205" font-size="16" text-anchor="middle" fill="#0f172a">3,16</text>
+<text x="150" y="530" font-size="16" text-anchor="middle" fill="#0f172a">p = 0,1</text>
+<text x="310" y="530" font-size="16" text-anchor="middle" fill="#0f172a">p = 0,01</text>
+<text x="470" y="530" font-size="16" text-anchor="middle" fill="#0f172a">p = 0,001</text>
+<text x="630" y="530" font-size="16" text-anchor="middle" fill="#0f172a">p = 0,0001</text>
+<text x="790" y="530" font-size="16" text-anchor="middle" fill="#0f172a">p = 0,00001</text>
+<text x="560" y="428" font-size="16" fill="#475569">Punto naranja: error relativo medido en p = 0,001, valor 0,306</text>
+</svg>

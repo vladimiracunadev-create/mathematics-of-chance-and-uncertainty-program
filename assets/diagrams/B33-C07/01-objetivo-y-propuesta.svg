@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Muestreo por importancia: propuesta desplazada hacia la cola</title>
+<desc>Esquema de dos campanas. La normal estándar, centrada en cero, casi no llega a la región x mayor que 4. La propuesta, una normal centrada en 4, pone la mitad de sus muestras en esa región. Una línea vertical marca x igual a 4.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Sortear donde ocurre el suceso y corregir con pesos</text>
+<line x1="60" y1="400" x2="960" y2="400" stroke="#334155" stroke-width="2"/>
+<polyline points="100,398 180,373 260,279 340,200 420,279 500,373 580,398" fill="none" stroke="#0369a1" stroke-width="4"/>
+<polyline points="420,398 500,373 580,279 660,200 740,279 820,373 900,398" fill="none" stroke="#ea580c" stroke-width="4"/>
+<line x1="660" y1="150" x2="660" y2="400" stroke="#15803d" stroke-width="3" stroke-dasharray="8 6"/>
+<rect x="660" y="385" width="240" height="15" fill="#bbf7d0"/>
+<text x="340" y="180" font-size="18" text-anchor="middle" fill="#0369a1" font-weight="bold">objetivo f: normal estándar</text>
+<text x="660" y="180" font-size="18" text-anchor="middle" fill="#ea580c" font-weight="bold" dx="150">propuesta g: normal con media 4</text>
+<text x="660" y="140" font-size="18" text-anchor="middle" fill="#15803d" font-weight="bold">umbral x = 4</text>
+<text x="340" y="428" font-size="17" text-anchor="middle" fill="#0f172a">0</text>
+<text x="660" y="428" font-size="17" text-anchor="middle" fill="#0f172a">4</text>
+<text x="820" y="428" font-size="17" text-anchor="middle" fill="#0f172a">6</text>
+<rect x="60" y="450" width="880" height="90" rx="10" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="500" y="482" font-size="17" text-anchor="middle" fill="#0f172a">Con f, solo 3 de cada 100.000 muestras pasan de 4. Con g, la mitad lo hace.</text>
+<text x="500" y="510" font-size="17" text-anchor="middle" fill="#0f172a">Cada muestra x se pesa con w(x) = f(x) / g(x) = e^(−4x + 8), y el promedio sigue sin sesgo</text>
+</svg>

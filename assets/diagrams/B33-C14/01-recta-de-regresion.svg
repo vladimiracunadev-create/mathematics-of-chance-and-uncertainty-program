@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>La variable de control U explica casi toda la variación de e elevado a U</title>
+<desc>A la izquierda, la curva e^U sobre el intervalo 0 a 1 y la recta de regresión sobre U, casi superpuestas; la correlación es 0,9918. A la derecha, la varianza restante tras usar el control: 1,6 % de la original.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Un control bien elegido deja un residuo diminuto</text>
+<rect x="60" y="60" width="520" height="450" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="480" x2="520" y2="480" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="90" x2="100" y2="480" stroke="#334155" stroke-width="2"/>
+<polyline points="100,480 200,417 300,337 400,233 500,100" fill="none" stroke="#7c5cff" stroke-width="4"/>
+<line x1="140" y1="471" x2="500" y2="134" stroke="#e67e22" stroke-width="3" stroke-dasharray="10 6"/>
+<line x1="300" y1="337" x2="300" y2="321" stroke="#dc2626" stroke-width="4"/>
+<text x="100" y="505" font-size="16" text-anchor="middle" fill="#334155">0</text>
+<text x="300" y="505" font-size="16" text-anchor="middle" fill="#334155">0,5</text>
+<text x="500" y="505" font-size="16" text-anchor="middle" fill="#334155">1</text>
+<text x="90" y="486" font-size="16" text-anchor="end" fill="#334155">1</text>
+<text x="90" y="106" font-size="16" text-anchor="end" fill="#334155">e</text>
+<text x="190" y="140" font-size="16" fill="#7c5cff" font-weight="bold">curva e^U</text>
+<text x="300" y="440" font-size="16" fill="#e67e22" font-weight="bold">recta 0,873 + 1,690 U</text>
+<text x="325" y="300" font-size="16" fill="#dc2626">diferencia 0,07 en U = 0,5</text>
+<text x="320" y="530" font-size="16" text-anchor="middle" fill="#0f172a">U (variable de control, media conocida 1/2)</text>
+<rect x="620" y="60" width="330" height="450" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="785" y="95" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Varianza del estimador</text>
+<line x1="660" y1="440" x2="910" y2="440" stroke="#334155" stroke-width="2"/>
+<rect x="690" y="140" width="80" height="300" fill="#7c5cff" stroke="#334155"/>
+<rect x="800" y="435" width="80" height="5" fill="#16a34a" stroke="#334155"/>
+<text x="730" y="130" font-size="16" text-anchor="middle" fill="#0f172a">100 %</text>
+<text x="840" y="425" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">1,6 %</text>
+<text x="730" y="466" font-size="16" text-anchor="middle" fill="#0f172a">simple</text>
+<text x="840" y="466" font-size="16" text-anchor="middle" fill="#0f172a">con control</text>
+<text x="785" y="496" font-size="16" text-anchor="middle" fill="#475569">1 - rho² = 0,0163 (61 veces menos)</text>
+</svg>

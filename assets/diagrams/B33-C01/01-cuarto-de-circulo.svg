@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Estimar pi lanzando puntos al azar en un cuadrado</title>
+<desc>Esquema de un cuadrado unidad con un cuarto de círculo. Los puntos dentro del arco se pintan en azul y los de fuera en naranja. A la derecha, la fórmula que convierte la fracción de aciertos en una estimación de pi.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Monte Carlo: una fracción de aciertos se convierte en un área</text>
+<rect x="80" y="90" width="400" height="400" fill="#ffffff" stroke="#334155" stroke-width="3"/>
+<path d="M 80 490 L 480 490 A 400 400 0 0 0 80 90 Z" fill="#e0f2fe" stroke="none"/>
+<path d="M 480 490 A 400 400 0 0 0 80 90" fill="none" stroke="#0369a1" stroke-width="4"/>
+<circle cx="130" cy="440" r="7" fill="#0369a1"/>
+<circle cx="210" cy="400" r="7" fill="#0369a1"/>
+<circle cx="300" cy="430" r="7" fill="#0369a1"/>
+<circle cx="170" cy="300" r="7" fill="#0369a1"/>
+<circle cx="260" cy="320" r="7" fill="#0369a1"/>
+<circle cx="360" cy="360" r="7" fill="#0369a1"/>
+<circle cx="150" cy="210" r="7" fill="#0369a1"/>
+<circle cx="250" cy="220" r="7" fill="#0369a1"/>
+<circle cx="340" cy="270" r="7" fill="#0369a1"/>
+<circle cx="420" cy="440" r="7" fill="#0369a1"/>
+<circle cx="200" cy="140" r="7" fill="#0369a1"/>
+<circle cx="400" cy="200" r="7" fill="#ea580c"/>
+<circle cx="440" cy="130" r="7" fill="#ea580c"/>
+<circle cx="330" cy="140" r="7" fill="#ea580c"/>
+<circle cx="450" cy="300" r="7" fill="#ea580c"/>
+<circle cx="380" cy="120" r="7" fill="#ea580c"/>
+<text x="80" y="520" font-size="16" fill="#475569">0</text>
+<text x="470" y="520" font-size="16" fill="#475569">1</text>
+<text x="55" y="100" font-size="16" fill="#475569">1</text>
+<text x="280" y="545" font-size="16" text-anchor="middle" fill="#475569">x (uniforme en 0 a 1)</text>
+<text x="540" y="130" font-size="20" fill="#0f172a" font-weight="bold">Receta</text>
+<text x="540" y="170" font-size="18" fill="#0f172a">1. Sortear x e y uniformes en 0 a 1.</text>
+<text x="540" y="205" font-size="18" fill="#0f172a">2. Contar si x² + y² ≤ 1 (acierto).</text>
+<text x="540" y="240" font-size="18" fill="#0f172a">3. Fracción de aciertos ≈ π / 4.</text>
+<text x="540" y="275" font-size="18" fill="#0f172a">4. Estimación de π = 4 × fracción.</text>
+<rect x="540" y="310" width="400" height="90" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="740" y="342" font-size="17" text-anchor="middle" fill="#0f172a">Con n puntos el error típico es</text>
+<text x="740" y="374" font-size="17" text-anchor="middle" fill="#0f172a">σ / √n, y crece poco con cada punto</text>
+<circle cx="560" cy="440" r="8" fill="#0369a1"/>
+<text x="580" y="446" font-size="16" fill="#0f172a">punto dentro del arco</text>
+<circle cx="560" cy="475" r="8" fill="#ea580c"/>
+<text x="580" y="481" font-size="16" fill="#0f172a">punto fuera del arco</text>
+<text x="540" y="520" font-size="14" fill="#475569">Esquema ilustrativo: los puntos no provienen de una ejecución.</text>
+</svg>

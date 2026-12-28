@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Un par antitético sobre la curva exponencial</title>
+<desc>Gráfico de la función e elevada a u en el intervalo de cero a uno. Se marcan los puntos u igual a 0,2 y 1 menos u igual a 0,8, con valores 1,2214 y 2,2255. Su promedio, 1,7235, queda muy cerca de la media verdadera 1,7183.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un valor bajo y uno alto se compensan al promediarlos</text>
+<line x1="120" y1="480" x2="560" y2="480" stroke="#334155" stroke-width="2"/>
+<line x1="120" y1="120" x2="120" y2="480" stroke="#334155" stroke-width="2"/>
+<polyline points="120,480 160,461 200,438 240,414 280,388 320,359 360,328 400,295 440,247 480,215 520,154" fill="none" stroke="#0369a1" stroke-width="4"/>
+<line x1="200" y1="438" x2="200" y2="480" stroke="#b45309" stroke-width="2" stroke-dasharray="6 5"/>
+<line x1="440" y1="247" x2="440" y2="480" stroke="#b45309" stroke-width="2" stroke-dasharray="6 5"/>
+<circle cx="200" cy="438" r="8" fill="#b45309"/>
+<circle cx="440" cy="247" r="8" fill="#b45309"/>
+<line x1="120" y1="343" x2="560" y2="343" stroke="#15803d" stroke-width="3"/>
+<text x="200" y="508" font-size="17" text-anchor="middle" fill="#0f172a">u = 0,2</text>
+<text x="440" y="508" font-size="17" text-anchor="middle" fill="#0f172a">1 − u = 0,8</text>
+<text x="120" y="508" font-size="16" text-anchor="middle" fill="#475569">0</text>
+<text x="520" y="508" font-size="16" text-anchor="middle" fill="#475569">1</text>
+<text x="226" y="430" font-size="17" fill="#0f172a">1,2214</text>
+<text x="466" y="244" font-size="17" fill="#0f172a">2,2255</text>
+<text x="300" y="334" font-size="17" fill="#15803d" font-weight="bold">promedio del par 1,7235</text>
+<rect x="600" y="130" width="360" height="350" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="780" y="168" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Lectura del esquema</text>
+<text x="780" y="210" font-size="17" text-anchor="middle" fill="#0f172a">Media verdadera: e − 1 = 1,7183</text>
+<text x="780" y="242" font-size="17" text-anchor="middle" fill="#0f172a">Promedio de este par: 1,7235</text>
+<text x="780" y="290" font-size="17" text-anchor="middle" fill="#0f172a">Si u es bajo, 1 − u es alto:</text>
+<text x="780" y="318" font-size="17" text-anchor="middle" fill="#0f172a">los errores tienen signo opuesto</text>
+<text x="780" y="346" font-size="17" text-anchor="middle" fill="#0f172a">y se cancelan en gran parte</text>
+<text x="780" y="400" font-size="17" text-anchor="middle" fill="#b45309" font-weight="bold">Funciona porque e^u crece:</text>
+<text x="780" y="428" font-size="17" text-anchor="middle" fill="#b45309" font-weight="bold">la función es monótona</text>
+</svg>

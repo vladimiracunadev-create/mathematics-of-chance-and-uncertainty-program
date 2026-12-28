@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Tasa de aceptación del rechazo desde el cubo hacia la bola según la dimensión</title>
+<desc>Barras verticales con la fracción de puntos aceptados al muestrear uniformemente en el cubo y quedarse con los que caen dentro de la bola unidad: 0,785 en dimensión 2, 0,164 en dimensión 5 y 0,0022 en dimensión 10. Un cuarto grupo muestra el método por normalización, que acepta el 100 por ciento.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">El rechazo se arruina al subir la dimensión</text>
+<text x="500" y="64" font-size="16" text-anchor="middle" fill="#475569">Fracción de puntos del cubo [-1, 1]^d que caen dentro de la bola unidad (200 000 intentos por dimensión)</text>
+<line x1="100" y1="440" x2="940" y2="440" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="110" x2="100" y2="440" stroke="#334155" stroke-width="2"/>
+<text x="90" y="116" font-size="16" text-anchor="end" fill="#475569">1,0</text>
+<text x="90" y="280" font-size="16" text-anchor="end" fill="#475569">0,5</text>
+<text x="90" y="444" font-size="16" text-anchor="end" fill="#475569">0</text>
+<path d="M100 275H940" stroke="#e2e8f0" stroke-width="1" fill="none"/>
+<rect x="150" y="181" width="120" height="259" fill="#7c5cff" stroke="#334155" stroke-width="2"/>
+<text x="210" y="168" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">0,785</text>
+<text x="210" y="468" font-size="17" text-anchor="middle" fill="#0f172a">d = 2</text>
+<rect x="330" y="386" width="120" height="54" fill="#7c5cff" stroke="#334155" stroke-width="2"/>
+<text x="390" y="373" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">0,164</text>
+<text x="390" y="468" font-size="17" text-anchor="middle" fill="#0f172a">d = 5</text>
+<rect x="510" y="438" width="120" height="2" fill="#7c5cff" stroke="#334155" stroke-width="2"/>
+<text x="570" y="425" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">0,0022</text>
+<text x="570" y="468" font-size="17" text-anchor="middle" fill="#0f172a">d = 10</text>
+<rect x="710" y="110" width="120" height="330" fill="#e67e22" stroke="#334155" stroke-width="2"/>
+<text x="770" y="98" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">1,000</text>
+<text x="770" y="468" font-size="17" text-anchor="middle" fill="#0f172a">d = 10</text>
+<text x="770" y="490" font-size="16" text-anchor="middle" fill="#475569">por normalización</text>
+<text x="390" y="520" font-size="16" text-anchor="middle" fill="#0f172a">En d = 10 hacen falta unos 400 intentos por punto.</text>
+<text x="770" y="520" font-size="16" text-anchor="middle" fill="#0f172a">No rechaza nada.</text>
+</svg>

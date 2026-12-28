@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Semillas hijas derivadas de una semilla maestra y del índice de réplica</title>
+<desc>Una caja con la semilla maestra 123 alimenta una función de mezcla que, junto con el índice de réplica 0, 1, 2 y 3, produce cuatro semillas hijas. Cada semilla hija genera un flujo independiente. Debajo, dos trabajadores se reparten las réplicas en cualquier orden sin cambiar las semillas.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">La semilla depende de la réplica, no del trabajador</text>
+<rect x="60" y="80" width="200" height="70" rx="8" fill="#ddd6fe" stroke="#334155" stroke-width="2"/>
+<text x="160" y="112" font-size="18" text-anchor="middle" fill="#0f172a">Semilla maestra</text>
+<text x="160" y="136" font-size="16" text-anchor="middle" fill="#0f172a">123</text>
+<rect x="360" y="80" width="280" height="70" rx="8" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="500" y="112" font-size="18" text-anchor="middle" fill="#0f172a">Mezcla (hash) de</text>
+<text x="500" y="136" font-size="16" text-anchor="middle" fill="#0f172a">maestra e índice de réplica</text>
+<path d="M260 115H360" stroke="#334155" stroke-width="3" fill="none"/>
+<path d="M350 107L362 115L350 123Z" fill="#334155"/>
+<path d="M500 150V190M500 190H160M500 190H380M500 190H620M500 190H840M160 190V210M380 190V210M620 190V210M840 190V210" stroke="#334155" stroke-width="3" fill="none"/>
+<rect x="60" y="210" width="200" height="80" rx="8" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="160" y="242" font-size="18" text-anchor="middle" fill="#0f172a">Réplica 0</text>
+<text x="160" y="270" font-size="16" text-anchor="middle" fill="#0f172a">semilla hija 0</text>
+<rect x="280" y="210" width="200" height="80" rx="8" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="380" y="242" font-size="18" text-anchor="middle" fill="#0f172a">Réplica 1</text>
+<text x="380" y="270" font-size="16" text-anchor="middle" fill="#0f172a">semilla hija 1</text>
+<rect x="520" y="210" width="200" height="80" rx="8" fill="#fbcfe8" stroke="#334155" stroke-width="2"/>
+<text x="620" y="242" font-size="18" text-anchor="middle" fill="#0f172a">Réplica 2</text>
+<text x="620" y="270" font-size="16" text-anchor="middle" fill="#0f172a">semilla hija 2</text>
+<rect x="740" y="210" width="200" height="80" rx="8" fill="#fed7aa" stroke="#334155" stroke-width="2"/>
+<text x="840" y="242" font-size="18" text-anchor="middle" fill="#0f172a">Réplica 3</text>
+<text x="840" y="270" font-size="16" text-anchor="middle" fill="#0f172a">semilla hija 3</text>
+<text x="60" y="350" font-size="18" fill="#0f172a" font-weight="bold">Reparto entre dos trabajadores</text>
+<rect x="60" y="370" width="400" height="60" rx="8" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="260" y="406" font-size="17" text-anchor="middle" fill="#0f172a">Trabajador A: réplicas 2 y 0</text>
+<rect x="540" y="370" width="400" height="60" rx="8" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="740" y="406" font-size="17" text-anchor="middle" fill="#0f172a">Trabajador B: réplicas 3 y 1</text>
+<text x="500" y="480" font-size="17" text-anchor="middle" fill="#0f172a">Con otro reparto, o con un solo trabajador, cada réplica recibe la misma semilla</text>
+<text x="500" y="508" font-size="17" text-anchor="middle" fill="#0f172a">y el resultado global no cambia.</text>
+</svg>

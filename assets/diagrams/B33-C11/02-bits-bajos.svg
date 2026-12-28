@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Los bits bajos de un congruencial con módulo potencia de dos son periódicos</title>
+<desc>Tabla con ocho salidas consecutivas de un generador congruencial, 2, 3, 0, 1, 6, 7, 4, 5 módulo 8, escritas en tres bits. El bit menos significativo alterna 0 y 1, el siguiente repite cada cuatro salidas y el más alto cada ocho.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Cada bit tiene su propio periodo</text>
+<text x="500" y="75" font-size="16" text-anchor="middle" fill="#475569">Ocho salidas consecutivas del congruencial a = 1103515245, c = 12345, módulo 2^31, vistas módulo 8</text>
+<rect x="100" y="100" width="150" height="46" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="175" y="130" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Salida n</text>
+<rect x="250" y="100" width="150" height="46" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="325" y="130" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Valor mod 8</text>
+<rect x="400" y="100" width="130" height="46" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="465" y="130" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">bit 2</text>
+<rect x="530" y="100" width="130" height="46" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="595" y="130" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">bit 1</text>
+<rect x="660" y="100" width="130" height="46" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="725" y="130" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">bit 0</text>
+<rect x="100" y="146" width="150" height="42" fill="#ffffff" stroke="#334155"/><text x="175" y="174" font-size="16" text-anchor="middle" fill="#0f172a">1</text>
+<rect x="250" y="146" width="150" height="42" fill="#ffffff" stroke="#334155"/><text x="325" y="174" font-size="16" text-anchor="middle" fill="#0f172a">2</text>
+<rect x="400" y="146" width="130" height="42" fill="#f1f5f9" stroke="#334155"/><text x="465" y="174" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<rect x="530" y="146" width="130" height="42" fill="#fde68a" stroke="#334155"/><text x="595" y="174" font-size="16" text-anchor="middle" fill="#0f172a">1</text>
+<rect x="660" y="146" width="130" height="42" fill="#f1f5f9" stroke="#334155"/><text x="725" y="174" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<rect x="100" y="188" width="150" height="42" fill="#ffffff" stroke="#334155"/><text x="175" y="216" font-size="16" text-anchor="middle" fill="#0f172a">2</text>
+<rect x="250" y="188" width="150" height="42" fill="#ffffff" stroke="#334155"/><text x="325" y="216" font-size="16" text-anchor="middle" fill="#0f172a">3</text>
+<rect x="400" y="188" width="130" height="42" fill="#f1f5f9" stroke="#334155"/><text x="465" y="216" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<rect x="530" y="188" width="130" height="42" fill="#fde68a" stroke="#334155"/><text x="595" y="216" font-size="16" text-anchor="middle" fill="#0f172a">1</text>
+<rect x="660" y="188" width="130" height="42" fill="#fde68a" stroke="#334155"/><text x="725" y="216" font-size="16" text-anchor="middle" fill="#0f172a">1</text>
+<rect x="100" y="230" width="150" height="42" fill="#ffffff" stroke="#334155"/><text x="175" y="258" font-size="16" text-anchor="middle" fill="#0f172a">3</text>
+<rect x="250" y="230" width="150" height="42" fill="#ffffff" stroke="#334155"/><text x="325" y="258" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<rect x="400" y="230" width="130" height="42" fill="#f1f5f9" stroke="#334155"/><text x="465" y="258" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<rect x="530" y="230" width="130" height="42" fill="#f1f5f9" stroke="#334155"/><text x="595" y="258" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<rect x="660" y="230" width="130" height="42" fill="#f1f5f9" stroke="#334155"/><text x="725" y="258" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<rect x="100" y="272" width="150" height="42" fill="#ffffff" stroke="#334155"/><text x="175" y="300" font-size="16" text-anchor="middle" fill="#0f172a">4</text>
+<rect x="250" y="272" width="150" height="42" fill="#ffffff" stroke="#334155"/><text x="325" y="300" font-size="16" text-anchor="middle" fill="#0f172a">1</text>
+<rect x="400" y="272" width="130" height="42" fill="#f1f5f9" stroke="#334155"/><text x="465" y="300" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<rect x="530" y="272" width="130" height="42" fill="#f1f5f9" stroke="#334155"/><text x="595" y="300" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<rect x="660" y="272" width="130" height="42" fill="#fde68a" stroke="#334155"/><text x="725" y="300" font-size="16" text-anchor="middle" fill="#0f172a">1</text>
+<rect x="100" y="314" width="150" height="42" fill="#ffffff" stroke="#334155"/><text x="175" y="342" font-size="16" text-anchor="middle" fill="#0f172a">5</text>
+<rect x="250" y="314" width="150" height="42" fill="#ffffff" stroke="#334155"/><text x="325" y="342" font-size="16" text-anchor="middle" fill="#0f172a">6</text>
+<rect x="400" y="314" width="130" height="42" fill="#fde68a" stroke="#334155"/><text x="465" y="342" font-size="16" text-anchor="middle" fill="#0f172a">1</text>
+<rect x="530" y="314" width="130" height="42" fill="#fde68a" stroke="#334155"/><text x="595" y="342" font-size="16" text-anchor="middle" fill="#0f172a">1</text>
+<rect x="660" y="314" width="130" height="42" fill="#f1f5f9" stroke="#334155"/><text x="725" y="342" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<rect x="100" y="356" width="150" height="42" fill="#ffffff" stroke="#334155"/><text x="175" y="384" font-size="16" text-anchor="middle" fill="#0f172a">6</text>
+<rect x="250" y="356" width="150" height="42" fill="#ffffff" stroke="#334155"/><text x="325" y="384" font-size="16" text-anchor="middle" fill="#0f172a">7</text>
+<rect x="400" y="356" width="130" height="42" fill="#fde68a" stroke="#334155"/><text x="465" y="384" font-size="16" text-anchor="middle" fill="#0f172a">1</text>
+<rect x="530" y="356" width="130" height="42" fill="#fde68a" stroke="#334155"/><text x="595" y="384" font-size="16" text-anchor="middle" fill="#0f172a">1</text>
+<rect x="660" y="356" width="130" height="42" fill="#fde68a" stroke="#334155"/><text x="725" y="384" font-size="16" text-anchor="middle" fill="#0f172a">1</text>
+<rect x="100" y="398" width="150" height="42" fill="#ffffff" stroke="#334155"/><text x="175" y="426" font-size="16" text-anchor="middle" fill="#0f172a">7</text>
+<rect x="250" y="398" width="150" height="42" fill="#ffffff" stroke="#334155"/><text x="325" y="426" font-size="16" text-anchor="middle" fill="#0f172a">4</text>
+<rect x="400" y="398" width="130" height="42" fill="#fde68a" stroke="#334155"/><text x="465" y="426" font-size="16" text-anchor="middle" fill="#0f172a">1</text>
+<rect x="530" y="398" width="130" height="42" fill="#f1f5f9" stroke="#334155"/><text x="595" y="426" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<rect x="660" y="398" width="130" height="42" fill="#f1f5f9" stroke="#334155"/><text x="725" y="426" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<rect x="100" y="440" width="150" height="42" fill="#ffffff" stroke="#334155"/><text x="175" y="468" font-size="16" text-anchor="middle" fill="#0f172a">8</text>
+<rect x="250" y="440" width="150" height="42" fill="#ffffff" stroke="#334155"/><text x="325" y="468" font-size="16" text-anchor="middle" fill="#0f172a">5</text>
+<rect x="400" y="440" width="130" height="42" fill="#fde68a" stroke="#334155"/><text x="465" y="468" font-size="16" text-anchor="middle" fill="#0f172a">1</text>
+<rect x="530" y="440" width="130" height="42" fill="#f1f5f9" stroke="#334155"/><text x="595" y="468" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<rect x="660" y="440" width="130" height="42" fill="#fde68a" stroke="#334155"/><text x="725" y="468" font-size="16" text-anchor="middle" fill="#0f172a">1</text>
+<text x="860" y="170" font-size="16" fill="#0f172a">bit 0:</text>
+<text x="860" y="194" font-size="16" fill="#0f172a">periodo 2</text>
+<text x="860" y="260" font-size="16" fill="#0f172a">bit 1:</text>
+<text x="860" y="284" font-size="16" fill="#0f172a">periodo 4</text>
+<text x="860" y="350" font-size="16" fill="#0f172a">bit 2:</text>
+<text x="860" y="374" font-size="16" fill="#0f172a">periodo 8</text>
+<text x="500" y="525" font-size="16" text-anchor="middle" fill="#dc2626" font-weight="bold">Por eso se usan los bits altos, o un generador sin esta debilidad</text>
+</svg>

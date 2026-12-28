@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Correlación de Pearson y de rangos tras cambiar las marginales con una cópula gaussiana</title>
+<desc>Cuatro barras con valores de correlación: la de las normales de partida, 0,699; la de Pearson de las exponenciales obtenidas, 0,655; la de rangos de Spearman de esas exponenciales, 0,684; y el valor teórico de Spearman, 0,683. Muestra que cambiar las marginales altera Pearson pero casi no altera la de rangos.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Cambiar las marginales no conserva la correlación de Pearson</text>
+<text x="500" y="64" font-size="16" text-anchor="middle" fill="#475569">Cópula gaussiana con parámetro 0,7 y marginales exponenciales</text>
+<line x1="100" y1="440" x2="940" y2="440" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="100" x2="100" y2="440" stroke="#334155" stroke-width="2"/>
+<text x="90" y="106" font-size="16" text-anchor="end" fill="#475569">0,8</text>
+<text x="90" y="274" font-size="16" text-anchor="end" fill="#475569">0,4</text>
+<text x="90" y="444" font-size="16" text-anchor="end" fill="#475569">0</text>
+<path d="M100 270H940M100 355H940M100 185H940" stroke="#e2e8f0" stroke-width="1" fill="none"/>
+<rect x="150" y="144" width="130" height="296" fill="#7c5cff" stroke="#334155" stroke-width="2"/>
+<text x="215" y="132" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">0,699</text>
+<text x="215" y="466" font-size="16" text-anchor="middle" fill="#0f172a">Pearson de las</text>
+<text x="215" y="486" font-size="16" text-anchor="middle" fill="#0f172a">normales</text>
+<rect x="340" y="163" width="130" height="277" fill="#e67e22" stroke="#334155" stroke-width="2"/>
+<text x="405" y="151" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">0,655</text>
+<text x="405" y="466" font-size="16" text-anchor="middle" fill="#0f172a">Pearson de las</text>
+<text x="405" y="486" font-size="16" text-anchor="middle" fill="#0f172a">exponenciales</text>
+<rect x="530" y="151" width="130" height="289" fill="#22c55e" stroke="#334155" stroke-width="2"/>
+<text x="595" y="139" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">0,684</text>
+<text x="595" y="466" font-size="16" text-anchor="middle" fill="#0f172a">Spearman de las</text>
+<text x="595" y="486" font-size="16" text-anchor="middle" fill="#0f172a">exponenciales</text>
+<rect x="720" y="151" width="130" height="289" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="785" y="139" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">0,683</text>
+<text x="785" y="466" font-size="16" text-anchor="middle" fill="#0f172a">Spearman</text>
+<text x="785" y="486" font-size="16" text-anchor="middle" fill="#0f172a">teórico</text>
+<text x="500" y="530" font-size="16" text-anchor="middle" fill="#0f172a">La correlación de rangos solo depende de la cópula; la de Pearson depende también de las marginales.</text>
+</svg>

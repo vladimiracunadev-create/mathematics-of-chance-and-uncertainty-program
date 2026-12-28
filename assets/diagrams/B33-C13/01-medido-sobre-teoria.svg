@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Error cuadrático medio medido dividido por sigma sobre raíz de n</title>
+<desc>Cuatro puntos con el cociente entre el error medido en 400 réplicas y el valor teórico sigma/raíz(n), para n = 100, 400, 1600 y 6400. Los cocientes son 1,001, 0,991, 0,983 y 1,037, todos dentro de una banda de más o menos 0,07 alrededor de uno.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">La fórmula sigma/raíz(n) acierta con el error medido</text>
+<line x1="120" y1="450" x2="920" y2="450" stroke="#334155" stroke-width="2"/>
+<line x1="120" y1="90" x2="120" y2="450" stroke="#334155" stroke-width="2"/>
+<rect x="120" y="230" width="800" height="100" fill="#bbf7d0" stroke="#16a34a" stroke-dasharray="6 4"/>
+<line x1="120" y1="280" x2="920" y2="280" stroke="#16a34a" stroke-width="3"/>
+<text x="110" y="286" font-size="16" text-anchor="end" fill="#334155">1,00</text>
+<text x="110" y="236" font-size="16" text-anchor="end" fill="#334155">1,07</text>
+<text x="110" y="336" font-size="16" text-anchor="end" fill="#334155">0,93</text>
+<circle cx="230" cy="279" r="12" fill="#7c5cff" stroke="#334155" stroke-width="2"/>
+<circle cx="420" cy="287" r="12" fill="#7c5cff" stroke="#334155" stroke-width="2"/>
+<circle cx="610" cy="295" r="12" fill="#7c5cff" stroke="#334155" stroke-width="2"/>
+<circle cx="800" cy="257" r="12" fill="#7c5cff" stroke="#334155" stroke-width="2"/>
+<text x="230" y="250" font-size="16" text-anchor="middle" fill="#0f172a">1,001</text>
+<text x="420" y="326" font-size="16" text-anchor="middle" fill="#0f172a">0,991</text>
+<text x="610" y="312" font-size="16" text-anchor="middle" fill="#0f172a">0,983</text>
+<text x="800" y="252" font-size="16" text-anchor="middle" fill="#0f172a">1,037</text>
+<text x="230" y="480" font-size="16" text-anchor="middle" fill="#0f172a">n = 100</text>
+<text x="420" y="480" font-size="16" text-anchor="middle" fill="#0f172a">n = 400</text>
+<text x="610" y="480" font-size="16" text-anchor="middle" fill="#0f172a">n = 1600</text>
+<text x="800" y="480" font-size="16" text-anchor="middle" fill="#0f172a">n = 6400</text>
+<text x="500" y="525" font-size="16" text-anchor="middle" fill="#475569">Banda verde: ruido esperado al medir el error con 400 réplicas, ±7 % (dos desviaciones de 3,5 %)</text>
+<text x="500" y="75" font-size="16" text-anchor="middle" fill="#475569">Integrando e^U sobre [0,1]; sigma = 0,49197</text>
+</svg>

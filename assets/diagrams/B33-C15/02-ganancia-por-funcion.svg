@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Ganancia del hipercubo latino según el tipo de función</title>
+<desc>Barras horizontales con el cociente entre el error cuadrático medio del azar simple y el del hipercubo latino, con 20 puntos en cinco dimensiones: 20,2 para la función aditiva, 10,35 para la exponencial de la media, 2,55 para la interacción de dos coordenadas y 1,44 para el producto de cinco factores.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Cuánto gana el hipercubo latino depende de la función</text>
+<text x="500" y="68" font-size="16" text-anchor="middle" fill="#475569">Cociente de errores: error del azar simple dividido entre error del hipercubo (n = 20, d = 5, 2000 réplicas)</text>
+<line x1="330" y1="100" x2="330" y2="470" stroke="#334155" stroke-width="2"/>
+<line x1="358" y1="100" x2="358" y2="470" stroke="#e67e22" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="358" y="492" font-size="16" text-anchor="middle" fill="#e67e22">cociente 1: sin ganancia</text>
+<text x="40" y="150" font-size="17" fill="#0f172a" font-weight="bold">Aditiva</text>
+<text x="40" y="172" font-size="16" fill="#475569">suma de las 5 coordenadas</text>
+<rect x="330" y="125" width="566" height="56" fill="#7c5cff" stroke="#334155"/>
+<text x="906" y="160" font-size="18" fill="#0f172a" font-weight="bold">20,2</text>
+<text x="40" y="244" font-size="17" fill="#0f172a" font-weight="bold">Casi aditiva</text>
+<text x="40" y="266" font-size="16" fill="#475569">exponencial de la media</text>
+<rect x="330" y="215" width="290" height="56" fill="#7c5cff" stroke="#334155"/>
+<text x="630" y="250" font-size="18" fill="#0f172a" font-weight="bold">10,35</text>
+<text x="40" y="338" font-size="17" fill="#0f172a" font-weight="bold">Interacción</text>
+<text x="40" y="360" font-size="16" fill="#475569">producto x1 por x2</text>
+<rect x="330" y="305" width="71" height="56" fill="#e67e22" stroke="#334155"/>
+<text x="411" y="340" font-size="18" fill="#0f172a" font-weight="bold">2,55</text>
+<text x="40" y="428" font-size="17" fill="#0f172a" font-weight="bold">Producto fuerte</text>
+<text x="40" y="450" font-size="16" fill="#475569">2x1 por 2x2 ... por 2x5</text>
+<rect x="330" y="395" width="40" height="56" fill="#e67e22" stroke="#334155"/>
+<text x="380" y="430" font-size="18" fill="#0f172a" font-weight="bold">1,44</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#0f172a">Más parte aditiva en la función, más ganancia. Con interacciones fuertes casi no hay ventaja.</text>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Desplazar la distribución de muestreo hacia la región rara</title>
+<desc>Dos campanas. La de la distribución original, centrada en 0, apenas tiene masa a la derecha de 4, lo que se muestra con un área mínima. La de la propuesta, centrada en 4, tiene la mitad de su masa a la derecha de 4, sombreada en naranja.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Muestrear donde ocurre el suceso y corregir con pesos</text>
+<rect x="60" y="70" width="880" height="370" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<polygon points="620,440 620,101 660,141 700,234 740,330 780,394 820,425 860,436 900,439 940,440" fill="#e67e22" fill-opacity="0.45"/>
+<polyline points="60,436 100,425 140,394 180,330 220,234 260,141 300,101 340,141 380,234 420,330 460,394 500,425 540,436 580,439 620,440 940,440" fill="none" stroke="#7c5cff" stroke-width="4"/>
+<polyline points="60,440 300,440 340,439 380,436 420,425 460,394 500,330 540,234 580,141 620,101 660,141 700,234 740,330 780,394 820,425 860,436 900,439 940,440" fill="none" stroke="#e67e22" stroke-width="4"/>
+<line x1="620" y1="70" x2="620" y2="440" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/>
+<path d="M300 440V450M620 440V450M940 440V450" stroke="#334155" stroke-width="2" fill="none"/>
+<text x="300" y="472" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<text x="620" y="472" font-size="16" text-anchor="middle" fill="#0f172a">4</text>
+<text x="930" y="472" font-size="16" text-anchor="end" fill="#0f172a">8</text>
+<text x="300" y="92" font-size="17" text-anchor="middle" fill="#7c5cff" font-weight="bold">Original N(0, 1)</text>
+<text x="780" y="92" font-size="17" text-anchor="middle" fill="#e67e22" font-weight="bold">Propuesta N(4, 1)</text>
+<text x="730" y="170" font-size="16" fill="#0f172a">mitad de la masa</text>
+<text x="730" y="190" font-size="16" fill="#0f172a">a la derecha de 4</text>
+<text x="500" y="508" font-size="16" text-anchor="middle" fill="#0f172a">Original: 3 de cada 100 000 muestras superan 4. Propuesta: 1 de cada 2. Cada acierto pesa exp(-4x + 8).</text>
+<text x="500" y="534" font-size="16" text-anchor="middle" fill="#475569">El peso corrige el desplazamiento y el estimador sigue siendo insesgado.</text>
+</svg>

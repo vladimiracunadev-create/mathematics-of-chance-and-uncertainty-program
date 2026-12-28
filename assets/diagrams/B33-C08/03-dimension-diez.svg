@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cuando la dimensión sube, la ventaja de Halton se pierde</title>
+<desc>Tres paneles. Izquierda: error en dimensión 2 con 1024 puntos, Halton frente a aleatorio. Centro: error en dimensión 10 con 1000 puntos, donde Halton queda peor. Derecha: las bases 23 y 29 producen coordenadas casi iguales en los primeros puntos.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">La ventaja de Halton depende de la dimensión</text>
+<rect x="40" y="70" width="290" height="440" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="185" y="100" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Dimensión 2, n = 1024</text>
+<text x="185" y="124" font-size="16" text-anchor="middle" fill="#475569">integral de exp(xy)</text>
+<line x1="70" y1="440" x2="300" y2="440" stroke="#334155" stroke-width="2"/>
+<rect x="90" y="263" width="60" height="177" fill="#7c5cff" stroke="#334155"/>
+<rect x="190" y="407" width="60" height="33" fill="#e67e22" stroke="#334155"/>
+<text x="120" y="250" font-size="16" text-anchor="middle" fill="#0f172a">0,0101</text>
+<text x="220" y="397" font-size="16" text-anchor="middle" fill="#0f172a">0,0019</text>
+<text x="120" y="470" font-size="16" text-anchor="middle" fill="#0f172a">aleatorio</text>
+<text x="220" y="470" font-size="16" text-anchor="middle" fill="#0f172a">Halton</text>
+<text x="185" y="500" font-size="16" text-anchor="middle" fill="#475569">Halton gana por mucho</text>
+<rect x="355" y="70" width="290" height="440" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="100" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Dimensión 10, n = 1000</text>
+<text x="500" y="124" font-size="16" text-anchor="middle" fill="#475569">integral de producto 2x</text>
+<line x1="385" y1="440" x2="615" y2="440" stroke="#334155" stroke-width="2"/>
+<rect x="405" y="270" width="60" height="170" fill="#7c5cff" stroke="#334155"/>
+<rect x="505" y="204" width="60" height="236" fill="#e67e22" stroke="#334155"/>
+<text x="435" y="258" font-size="16" text-anchor="middle" fill="#0f172a">0,126</text>
+<text x="535" y="192" font-size="16" text-anchor="middle" fill="#0f172a">0,175</text>
+<text x="435" y="470" font-size="16" text-anchor="middle" fill="#0f172a">aleatorio</text>
+<text x="535" y="470" font-size="16" text-anchor="middle" fill="#0f172a">Halton</text>
+<text x="500" y="500" font-size="16" text-anchor="middle" fill="#475569">Halton queda peor</text>
+<rect x="670" y="70" width="290" height="440" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="815" y="100" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Bases 23 y 29</text>
+<text x="815" y="124" font-size="16" text-anchor="middle" fill="#475569">primeros cinco puntos</text>
+<rect x="700" y="150" width="230" height="40" fill="#bae6fd" stroke="#334155"/>
+<text x="815" y="177" font-size="16" text-anchor="middle" fill="#0f172a">(0,0435 ; 0,0345)</text>
+<rect x="700" y="190" width="230" height="40" fill="#ffffff" stroke="#334155"/>
+<text x="815" y="217" font-size="16" text-anchor="middle" fill="#0f172a">(0,0870 ; 0,0690)</text>
+<rect x="700" y="230" width="230" height="40" fill="#bae6fd" stroke="#334155"/>
+<text x="815" y="257" font-size="16" text-anchor="middle" fill="#0f172a">(0,1304 ; 0,1034)</text>
+<rect x="700" y="270" width="230" height="40" fill="#ffffff" stroke="#334155"/>
+<text x="815" y="297" font-size="16" text-anchor="middle" fill="#0f172a">(0,1739 ; 0,1379)</text>
+<rect x="700" y="310" width="230" height="40" fill="#bae6fd" stroke="#334155"/>
+<text x="815" y="337" font-size="16" text-anchor="middle" fill="#0f172a">(0,2174 ; 0,1724)</text>
+<text x="815" y="390" font-size="16" text-anchor="middle" fill="#0f172a">Los puntos quedan casi sobre</text>
+<text x="815" y="414" font-size="16" text-anchor="middle" fill="#0f172a">una diagonal: las dos</text>
+<text x="815" y="438" font-size="16" text-anchor="middle" fill="#0f172a">coordenadas están correlacionadas</text>
+<text x="815" y="480" font-size="16" text-anchor="middle" fill="#475569">y no llenan el cuadrado</text>
+</svg>

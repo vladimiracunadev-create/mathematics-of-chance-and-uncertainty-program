@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Traza de una cola con un servidor y cinco clientes</title>
+<desc>Tres franjas con el mismo eje de tiempo de 0 a 7. Arriba, las llegadas de los clientes C1 a C5 en los tiempos 0, 1, 2, 3,5 y 4. En medio, el servidor ocupado por cada cliente: C1 de 0 a 2,5, C2 de 2,5 a 3,5, C3 de 3,5 a 5, C4 de 5 a 6 y C5 de 6 a 6,5. Abajo, el número de clientes esperando, que llega a un máximo de dos.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="34" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Una cola de un servidor, evento por evento</text>
+<text x="40" y="68" font-size="17" fill="#0f172a" font-weight="bold">Llegadas</text>
+<path d="M150 100V130M265 100V130M380 100V130M552 100V130M610 100V130" stroke="#7c5cff" stroke-width="3" fill="none"/>
+<path d="M142 122L150 134L158 122ZM257 122L265 134L273 122ZM372 122L380 134L388 122ZM544 122L552 134L560 122ZM602 122L610 134L618 122Z" fill="#7c5cff"/>
+<text x="150" y="92" font-size="16" text-anchor="middle" fill="#0f172a">C1</text>
+<text x="265" y="92" font-size="16" text-anchor="middle" fill="#0f172a">C2</text>
+<text x="380" y="92" font-size="16" text-anchor="middle" fill="#0f172a">C3</text>
+<text x="552" y="92" font-size="16" text-anchor="middle" fill="#0f172a">C4</text>
+<text x="610" y="92" font-size="16" text-anchor="middle" fill="#0f172a">C5</text>
+<text x="40" y="175" font-size="17" fill="#0f172a" font-weight="bold">Servidor ocupado</text>
+<rect x="150" y="188" width="287" height="50" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<rect x="437" y="188" width="115" height="50" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<rect x="552" y="188" width="173" height="50" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<rect x="725" y="188" width="115" height="50" fill="#fbcfe8" stroke="#334155" stroke-width="2"/>
+<rect x="840" y="188" width="57" height="50" fill="#ddd6fe" stroke="#334155" stroke-width="2"/>
+<text x="293" y="220" font-size="17" text-anchor="middle" fill="#0f172a">C1 (2,5)</text>
+<text x="494" y="220" font-size="17" text-anchor="middle" fill="#0f172a">C2 (1)</text>
+<text x="638" y="220" font-size="17" text-anchor="middle" fill="#0f172a">C3 (1,5)</text>
+<text x="782" y="220" font-size="17" text-anchor="middle" fill="#0f172a">C4 (1)</text>
+<text x="868" y="220" font-size="16" text-anchor="middle" fill="#0f172a">C5</text>
+<text x="40" y="290" font-size="17" fill="#0f172a" font-weight="bold">Clientes esperando</text>
+<rect x="150" y="305" width="805" height="125" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="140" y="344" font-size="16" text-anchor="end" fill="#475569">2</text>
+<text x="140" y="384" font-size="16" text-anchor="end" fill="#475569">1</text>
+<text x="140" y="424" font-size="16" text-anchor="end" fill="#475569">0</text>
+<polyline points="150,420 265,420 265,380 380,380 380,340 437,340 437,380 610,380 610,340 725,340 725,380 840,380 840,420 955,420" fill="none" stroke="#e67e22" stroke-width="4"/>
+<line x1="150" y1="450" x2="955" y2="450" stroke="#334155" stroke-width="2"/>
+<path d="M150 450V460M265 450V460M380 450V460M495 450V460M610 450V460M725 450V460M840 450V460M955 450V460" stroke="#334155" stroke-width="2" fill="none"/>
+<text x="150" y="482" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<text x="265" y="482" font-size="16" text-anchor="middle" fill="#0f172a">1</text>
+<text x="380" y="482" font-size="16" text-anchor="middle" fill="#0f172a">2</text>
+<text x="495" y="482" font-size="16" text-anchor="middle" fill="#0f172a">3</text>
+<text x="610" y="482" font-size="16" text-anchor="middle" fill="#0f172a">4</text>
+<text x="725" y="482" font-size="16" text-anchor="middle" fill="#0f172a">5</text>
+<text x="840" y="482" font-size="16" text-anchor="middle" fill="#0f172a">6</text>
+<text x="955" y="482" font-size="16" text-anchor="middle" fill="#0f172a">7</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#0f172a">Esperas de C1 a C5: 0; 1,5; 1,5; 1,5; 2. Entre eventos nada cambia, y el reloj salta de uno al siguiente.</text>
+</svg>

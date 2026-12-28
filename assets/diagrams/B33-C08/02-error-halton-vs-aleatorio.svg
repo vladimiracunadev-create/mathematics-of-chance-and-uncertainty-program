@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Error al estimar el área de un cuarto de círculo: Halton frente a puntos aleatorios</title>
+<desc>Gráfico de barras agrupadas con el error absoluto de Halton y el error cuadrático medio de 200 réplicas aleatorias para 64, 256, 1024, 4096 y 16384 puntos. Halton es menor en todos los tamaños, pero no baja de forma regular.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Error al estimar el área del cuarto de círculo (π/4)</text>
+<line x1="120" y1="450" x2="940" y2="450" stroke="#334155" stroke-width="2"/>
+<line x1="120" y1="80" x2="120" y2="450" stroke="#334155" stroke-width="2"/>
+<text x="110" y="456" font-size="16" text-anchor="end" fill="#334155">0</text>
+<text x="110" y="357" font-size="16" text-anchor="end" fill="#334155">0,02</text>
+<text x="110" y="265" font-size="16" text-anchor="end" fill="#334155">0,04</text>
+<text x="110" y="173" font-size="16" text-anchor="end" fill="#334155">0,06</text>
+<line x1="120" y1="358" x2="940" y2="358" stroke="#cbd5e1"/>
+<line x1="120" y1="266" x2="940" y2="266" stroke="#cbd5e1"/>
+<line x1="120" y1="174" x2="940" y2="174" stroke="#cbd5e1"/>
+<rect x="150" y="207" width="55" height="243" fill="#7c5cff" stroke="#334155"/>
+<rect x="205" y="397" width="55" height="53" fill="#e67e22" stroke="#334155"/>
+<rect x="315" y="328" width="55" height="122" fill="#7c5cff" stroke="#334155"/>
+<rect x="370" y="397" width="55" height="53" fill="#e67e22" stroke="#334155"/>
+<rect x="480" y="392" width="55" height="58" fill="#7c5cff" stroke="#334155"/>
+<rect x="535" y="442" width="55" height="8" fill="#e67e22" stroke="#334155"/>
+<rect x="645" y="420" width="55" height="30" fill="#7c5cff" stroke="#334155"/>
+<rect x="700" y="442" width="55" height="8" fill="#e67e22" stroke="#334155"/>
+<rect x="810" y="435" width="55" height="15" fill="#7c5cff" stroke="#334155"/>
+<rect x="865" y="444" width="55" height="6" fill="#e67e22" stroke="#334155"/>
+<text x="205" y="480" font-size="16" text-anchor="middle" fill="#0f172a">n = 64</text>
+<text x="370" y="480" font-size="16" text-anchor="middle" fill="#0f172a">n = 256</text>
+<text x="535" y="480" font-size="16" text-anchor="middle" fill="#0f172a">n = 1024</text>
+<text x="700" y="480" font-size="16" text-anchor="middle" fill="#0f172a">n = 4096</text>
+<text x="865" y="480" font-size="16" text-anchor="middle" fill="#0f172a">n = 16384</text>
+<rect x="300" y="505" width="22" height="22" fill="#7c5cff" stroke="#334155"/>
+<text x="332" y="523" font-size="16" fill="#0f172a">Aleatorio (RMS de 200 semillas)</text>
+<rect x="620" y="505" width="22" height="22" fill="#e67e22" stroke="#334155"/>
+<text x="652" y="523" font-size="16" fill="#0f172a">Halton (un solo conjunto)</text>
+<text x="180" y="197" font-size="16" text-anchor="middle" fill="#0f172a">0,053</text>
+<text x="345" y="318" font-size="16" text-anchor="middle" fill="#0f172a">0,0265</text>
+<text x="510" y="382" font-size="16" text-anchor="middle" fill="#0f172a">0,0127</text>
+<text x="675" y="410" font-size="16" text-anchor="middle" fill="#0f172a">0,0066</text>
+<text x="840" y="425" font-size="16" text-anchor="middle" fill="#0f172a">0,0032</text>
+</svg>

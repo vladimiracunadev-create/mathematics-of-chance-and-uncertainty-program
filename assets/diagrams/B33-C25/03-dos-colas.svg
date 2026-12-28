@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Dos implementaciones de la cola M/M/1 y su diferencia</title>
+<desc>Intervalos del 95 por ciento. Lindley: 2,351 más y menos 0,055. Eventos: 2,377 más y menos 0,072. Ambos contienen el valor exacto 2,333, marcado con una línea vertical. Debajo, la diferencia entre ambas, menos 0,026 más y menos 0,075, que contiene el cero.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Dos programas, una misma cola</text>
+<text x="500" y="62" font-size="16" text-anchor="middle" fill="#475569">Espera media con λ = 0,7 y μ = 1, 20 réplicas por programa</text>
+<text x="40" y="170" font-size="18" fill="#0f172a">Recursión de Lindley</text>
+<text x="40" y="270" font-size="18" fill="#0f172a">Eventos discretos</text>
+<line x1="270" y1="120" x2="270" y2="330" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/>
+<line x1="270" y1="330" x2="950" y2="330" stroke="#334155" stroke-width="2"/>
+<path d="M270 330V340M440 330V340M610 330V340M780 330V340M950 330V340" stroke="#334155" stroke-width="2" fill="none"/>
+<text x="270" y="362" font-size="16" text-anchor="middle" fill="#0f172a">2,25</text>
+<text x="440" y="362" font-size="16" text-anchor="middle" fill="#0f172a">2,30</text>
+<text x="610" y="362" font-size="16" text-anchor="middle" fill="#0f172a">2,35</text>
+<text x="780" y="362" font-size="16" text-anchor="middle" fill="#0f172a">2,40</text>
+<text x="950" y="362" font-size="16" text-anchor="middle" fill="#0f172a">2,45</text>
+<line x1="552" y1="110" x2="552" y2="330" stroke="#e67e22" stroke-width="3"/>
+<text x="552" y="102" font-size="16" text-anchor="middle" fill="#e67e22">exacto 2,333</text>
+<path d="M426 165H800M426 153V177M800 153V177" stroke="#0f172a" stroke-width="4" fill="none"/>
+<circle cx="613" cy="165" r="9" fill="#7c5cff"/>
+<path d="M457 265H947M457 253V277M947 253V277" stroke="#0f172a" stroke-width="4" fill="none"/>
+<circle cx="702" cy="265" r="9" fill="#7c5cff"/>
+<text x="812" y="140" font-size="17" fill="#0f172a">2,351 ± 0,055</text>
+<text x="702" y="238" text-anchor="middle" font-size="17" fill="#0f172a">2,377 ± 0,072</text>
+<text x="500" y="415" font-size="17" text-anchor="middle" fill="#0f172a">Diferencia Lindley − Eventos: −0,026 ± 0,075</text>
+<text x="500" y="445" font-size="17" text-anchor="middle" fill="#0f172a">El intervalo contiene el cero: no hay evidencia de que los programas difieran.</text>
+<text x="500" y="495" font-size="16" text-anchor="middle" fill="#475569">Ausencia de diferencia detectada no es lo mismo que equivalencia demostrada.</text>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Error de Monte Carlo según el número de simulaciones</title>
+<desc>Curva descendente del semiancho relativo del intervalo de una probabilidad de 0,0498 en función del número de simulaciones. Con 1.833 simulaciones el semiancho relativo es 0,20, con 7.332 es 0,10 y con 29.328 es 0,05. Cada cuadruplicación de las simulaciones reduce el error a la mitad.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Reducir el error a la mitad cuesta cuatro veces más</text>
+<line x1="140" y1="90" x2="140" y2="440" stroke="#334155" stroke-width="2"/>
+<line x1="140" y1="440" x2="920" y2="440" stroke="#334155" stroke-width="2"/>
+<text x="130" y="446" font-size="16" text-anchor="end" fill="#0f172a">0</text>
+<text x="130" y="356" font-size="16" text-anchor="end" fill="#0f172a">0,10</text>
+<text x="130" y="278" font-size="16" text-anchor="end" fill="#0f172a">0,20</text>
+<text x="130" y="194" font-size="16" text-anchor="end" fill="#0f172a">0,30</text>
+<text x="30" y="260" font-size="16" fill="#0f172a" transform="rotate(-90 40 260)">Semiancho relativo</text>
+<path d="M200 141 C 280 215, 340 250, 400 272 C 480 318, 560 342, 640 356 C 720 380, 800 392, 880 398" fill="none" stroke="#7c5cff" stroke-width="4"/>
+<circle cx="400" cy="272" r="9" fill="#e67e22"/>
+<circle cx="640" cy="356" r="9" fill="#e67e22"/>
+<circle cx="880" cy="398" r="9" fill="#e67e22"/>
+<text x="420" y="252" font-size="17" fill="#0f172a">n = 1.833: 0,20</text>
+<text x="650" y="338" font-size="17" fill="#0f172a">n = 7.332: 0,10</text>
+<text x="720" y="380" font-size="17" fill="#0f172a">n = 29.328: 0,05</text>
+<path d="M400 440V281M640 440V365M880 440V407" stroke="#334155" stroke-width="2" stroke-dasharray="6 5" fill="none"/>
+<text x="400" y="466" font-size="16" text-anchor="middle" fill="#0f172a">× 4</text>
+<text x="640" y="466" font-size="16" text-anchor="middle" fill="#0f172a">× 4</text>
+<text x="500" y="520" font-size="17" text-anchor="middle" fill="#0f172a">Error relativo de P(X &gt; 3) para una exponencial de media 1; las tres marcas están separadas por un factor 4 en n.</text>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Estadístico z de un error de programación según el número de repeticiones</title>
+<desc>Barras con el estadístico z de P(suma = 7) contra el valor correcto 1/6 cuando los dados tienen caras de 1 a 5. Con 1000 y 10000 repeticiones z vale -1,41 y -0,96, dentro de la zona de ruido. Con 100000 vale -4,27 y delata el error.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Un error pequeño solo aparece con muchas repeticiones</text>
+<line x1="120" y1="110" x2="900" y2="110" stroke="#334155" stroke-width="2"/>
+<text x="110" y="116" font-size="16" text-anchor="end" fill="#334155">z = 0</text>
+<line x1="120" y1="232" x2="900" y2="232" stroke="#dc2626" stroke-width="3" stroke-dasharray="8 6"/>
+<text x="110" y="238" font-size="16" text-anchor="end" fill="#dc2626">-1,96</text>
+<text x="500" y="76" font-size="16" text-anchor="middle" fill="#dc2626">Entre la línea 0 y la roja el valor es compatible con el azar; por debajo de la roja, no</text>
+<rect x="190" y="110" width="120" height="87" fill="#7c5cff" stroke="#334155"/>
+<rect x="450" y="110" width="120" height="60" fill="#7c5cff" stroke="#334155"/>
+<rect x="710" y="110" width="120" height="265" fill="#e67e22" stroke="#334155"/>
+<text x="250" y="222" font-size="16" text-anchor="middle" fill="#0f172a">-1,41</text>
+<text x="510" y="195" font-size="16" text-anchor="middle" fill="#0f172a">-0,96</text>
+<text x="770" y="405" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">-4,27</text>
+<text x="250" y="450" font-size="16" text-anchor="middle" fill="#0f172a">n = 1000</text>
+<text x="510" y="450" font-size="16" text-anchor="middle" fill="#0f172a">n = 10000</text>
+<text x="770" y="450" font-size="16" text-anchor="middle" fill="#0f172a">n = 100000</text>
+<text x="250" y="474" font-size="16" text-anchor="middle" fill="#475569">no se detecta</text>
+<text x="510" y="474" font-size="16" text-anchor="middle" fill="#475569">no se detecta</text>
+<text x="770" y="474" font-size="16" text-anchor="middle" fill="#475569">se detecta</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#0f172a">Probabilidad correcta 0,1667; con el error de programación 0,1600</text>
+</svg>

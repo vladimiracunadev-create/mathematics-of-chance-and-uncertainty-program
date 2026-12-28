@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Una cola con dos servidores frente a dos colas separadas</title>
+<desc>Dos barras horizontales con la espera media en cola simulada, con la misma utilización de 0,80 por servidor. Una sola cola con dos servidores: 1,77, con teoría de Erlang C de 1,78. Dos colas independientes con un servidor cada una: 4,04, con teoría de 4,0. Se muestran barras de error del intervalo de confianza al 95 por ciento.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Mismos servidores, mismo trabajo, distinta espera</text>
+<text x="500" y="68" font-size="16" text-anchor="middle" fill="#475569">Espera media en cola (unidades de tiempo) con 20 réplicas de 20000 clientes; utilización 0,80 en ambos casos</text>
+<line x1="300" y1="100" x2="300" y2="440" stroke="#334155" stroke-width="2"/>
+<path d="M400 100V440M500 100V440M600 100V440M700 100V440" stroke="#e2e8f0" stroke-width="1" fill="none"/>
+<text x="300" y="468" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<text x="400" y="468" font-size="16" text-anchor="middle" fill="#0f172a">1</text>
+<text x="500" y="468" font-size="16" text-anchor="middle" fill="#0f172a">2</text>
+<text x="600" y="468" font-size="16" text-anchor="middle" fill="#0f172a">3</text>
+<text x="700" y="468" font-size="16" text-anchor="middle" fill="#0f172a">4</text>
+<text x="40" y="170" font-size="17" fill="#0f172a" font-weight="bold">Una cola,</text>
+<text x="40" y="192" font-size="17" fill="#0f172a" font-weight="bold">dos servidores</text>
+<text x="40" y="214" font-size="16" fill="#475569">llegadas 1,6 por unidad</text>
+<rect x="300" y="150" width="177" height="70" fill="#7c5cff" stroke="#334155" stroke-width="2"/>
+<path d="M470 185H484M470 175V195M484 175V195" stroke="#0f172a" stroke-width="3" fill="none"/>
+<text x="500" y="192" font-size="18" fill="#0f172a" font-weight="bold">1,77</text>
+<text x="560" y="192" font-size="16" fill="#475569">teoría 1,78</text>
+<text x="40" y="320" font-size="17" fill="#0f172a" font-weight="bold">Dos colas,</text>
+<text x="40" y="342" font-size="17" fill="#0f172a" font-weight="bold">un servidor cada una</text>
+<text x="40" y="364" font-size="16" fill="#475569">llegadas 0,8 por cola</text>
+<rect x="300" y="300" width="404" height="70" fill="#e67e22" stroke="#334155" stroke-width="2"/>
+<path d="M686 335H722M686 325V345M722 325V345" stroke="#0f172a" stroke-width="3" fill="none"/>
+<text x="740" y="342" font-size="18" fill="#0f172a" font-weight="bold">4,04</text>
+<text x="800" y="342" font-size="16" fill="#475569">teoría 4,0</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#0f172a">Las marcas negras son el intervalo del 95 %. Compartir la cola reduce la espera a menos de la mitad.</text>
+</svg>

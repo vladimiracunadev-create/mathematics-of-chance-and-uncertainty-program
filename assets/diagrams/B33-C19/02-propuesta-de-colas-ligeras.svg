@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Error relativo con cuatro propuestas para estimar P(Z mayor que 1,5)</title>
+<desc>Barras horizontales con el error relativo de cuatro propuestas con 10000 puntos: Monte Carlo simple 0,036; normal estrecha de desviación 0,5 con 0,695; normal desplazada a 1,5 con 0,011; mezcla defensiva con 0,040.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Una propuesta de colas más ligeras que el objetivo es peligrosa</text>
+<text x="500" y="64" font-size="16" text-anchor="middle" fill="#475569">P(Z &gt; 1,5) = 0,0668; 10 000 puntos por réplica, 100 réplicas; error relativo</text>
+<line x1="330" y1="90" x2="330" y2="450" stroke="#334155" stroke-width="2"/>
+<text x="40" y="145" font-size="17" fill="#0f172a" font-weight="bold">Monte Carlo simple</text>
+<text x="40" y="167" font-size="16" fill="#475569">N(0, 1)</text>
+<rect x="330" y="115" width="51" height="60" fill="#7c5cff" stroke="#334155" stroke-width="2"/>
+<text x="395" y="152" font-size="18" fill="#0f172a" font-weight="bold">0,036</text>
+<text x="40" y="235" font-size="17" fill="#0f172a" font-weight="bold">Colas ligeras</text>
+<text x="40" y="257" font-size="16" fill="#475569">N(0, 0,5 al cuadrado)</text>
+<rect x="330" y="205" width="560" height="60" fill="#dc2626" stroke="#334155" stroke-width="2"/>
+<text x="610" y="242" font-size="18" fill="#ffffff" font-weight="bold">0,695: un peso aporta el 29 %</text>
+<text x="40" y="325" font-size="17" fill="#0f172a" font-weight="bold">Desplazada</text>
+<text x="40" y="347" font-size="16" fill="#475569">N(1,5; 1)</text>
+<rect x="330" y="295" width="9" height="60" fill="#22c55e" stroke="#334155" stroke-width="2"/>
+<text x="355" y="332" font-size="18" fill="#0f172a" font-weight="bold">0,011</text>
+<text x="40" y="415" font-size="17" fill="#0f172a" font-weight="bold">Mezcla defensiva</text>
+<text x="40" y="437" font-size="16" fill="#475569">mitad estrecha, mitad ancha</text>
+<rect x="330" y="385" width="51" height="60" fill="#e67e22" stroke="#334155" stroke-width="2"/>
+<text x="395" y="422" font-size="18" fill="#0f172a" font-weight="bold">0,040</text>
+<text x="500" y="500" font-size="16" text-anchor="middle" fill="#0f172a">La mezcla acota el peso por 4 y devuelve un error finito, aunque sin ganar al simple.</text>
+<text x="500" y="526" font-size="16" text-anchor="middle" fill="#475569">Anchura de barra: 800 píxeles por unidad de error relativo.</text>
+</svg>

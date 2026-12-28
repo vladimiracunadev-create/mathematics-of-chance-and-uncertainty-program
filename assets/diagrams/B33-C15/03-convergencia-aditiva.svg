@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Error frente a tamaño de muestra para una función aditiva</title>
+<desc>Gráfico con ambos ejes en escala logarítmica. El error del azar simple baja con pendiente menos un medio, de 0,203 con 10 puntos a 0,0247 con 640. El error del hipercubo latino baja con pendiente cercana a menos tres medios, de 0,0211 a 0,000039.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Función aditiva en cinco dimensiones: el error baja a otro ritmo</text>
+<rect x="110" y="80" width="800" height="380" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<path d="M110 135H910M110 225H910M110 315H910M110 405H910" stroke="#e2e8f0" stroke-width="1" fill="none"/>
+<text x="100" y="140" font-size="16" text-anchor="end" fill="#475569">0,1</text>
+<text x="100" y="230" font-size="16" text-anchor="end" fill="#475569">0,01</text>
+<text x="100" y="320" font-size="16" text-anchor="end" fill="#475569">0,001</text>
+<text x="100" y="410" font-size="16" text-anchor="end" fill="#475569">0,0001</text>
+<path d="M150 450V460M383 450V460M617 450V460M850 450V460" stroke="#334155" stroke-width="2" fill="none"/>
+<text x="150" y="482" font-size="16" text-anchor="middle" fill="#0f172a">n = 10</text>
+<text x="383" y="482" font-size="16" text-anchor="middle" fill="#0f172a">n = 40</text>
+<text x="617" y="482" font-size="16" text-anchor="middle" fill="#0f172a">n = 160</text>
+<text x="850" y="482" font-size="16" text-anchor="middle" fill="#0f172a">n = 640</text>
+<polyline points="150,107 383,132 617,161 850,190" fill="none" stroke="#e67e22" stroke-width="3"/>
+<circle cx="150" cy="107" r="7" fill="#e67e22" stroke="#0f172a"/>
+<circle cx="383" cy="132" r="7" fill="#e67e22" stroke="#0f172a"/>
+<circle cx="617" cy="161" r="7" fill="#e67e22" stroke="#0f172a"/>
+<circle cx="850" cy="190" r="7" fill="#e67e22" stroke="#0f172a"/>
+<polyline points="150,196 383,279 617,360 850,442" fill="none" stroke="#7c5cff" stroke-width="3"/>
+<circle cx="150" cy="196" r="7" fill="#7c5cff" stroke="#0f172a"/>
+<circle cx="383" cy="279" r="7" fill="#7c5cff" stroke="#0f172a"/>
+<circle cx="617" cy="360" r="7" fill="#7c5cff" stroke="#0f172a"/>
+<circle cx="850" cy="442" r="7" fill="#7c5cff" stroke="#0f172a"/>
+<text x="560" y="116" font-size="17" fill="#e67e22" font-weight="bold">Azar simple: pendiente -1/2</text>
+<text x="140" y="435" font-size="17" fill="#7c5cff" font-weight="bold">Hipercubo latino: pendiente -3/2</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#0f172a">Error cuadrático medio de la media estimada (eje vertical) y tamaño de muestra (eje horizontal), ambos en escala log.</text>
+<text x="500" y="545" font-size="16" text-anchor="middle" fill="#475569">Cuatro veces más puntos dividen el error entre 2 en el azar y entre unas 8 en el hipercubo.</text>
+</svg>
