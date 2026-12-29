@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Probabilidad de que dos fuentes discrepen cerca del umbral</title>
+<desc>Gráfico de dos curvas con la probabilidad de que dos fuentes con error independiente den lecturas en lados opuestos del umbral 50, para desviación 1,0 y 0,5, según el valor verdadero entre 46 y 54. El máximo es 0,5 en el umbral y la zona gris se estrecha al mejorar la medición.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cerca del umbral, dos fuentes honestas pueden discrepar</text>
+<text x="500" y="64" font-size="16" text-anchor="middle" fill="#334155">Probabilidad de lecturas en lados opuestos de T = 50 según el valor verdadero x</text>
+<rect x="305" y="110" width="390" height="340" fill="#fef9c3"/>
+<line x1="100" y1="450" x2="900" y2="450" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="110" x2="100" y2="450" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="418" x2="900" y2="418" stroke="#64748b" stroke-width="1.5" stroke-dasharray="8 6"/>
+<text x="905" y="414" font-size="14" fill="#334155">0,05</text>
+<polyline points="100,449.9 300,421.5 400,279.1 450,176.9 500,130 550,176.9 600,279.1 700,421.5 900,449.9" fill="none" stroke="#2563eb" stroke-width="4"/>
+<polyline points="100,450 300,449.9 400,421.5 450,279.1 500,130 550,279.1 600,421.5 700,449.9 900,450" fill="none" stroke="#dc2626" stroke-width="4"/>
+<text x="500" y="122" font-size="15" text-anchor="middle" fill="#0f172a">0,50 en x = 50</text>
+<text x="100" y="476" font-size="15" text-anchor="middle" fill="#0f172a">46</text>
+<text x="300" y="476" font-size="15" text-anchor="middle" fill="#0f172a">48</text>
+<text x="500" y="476" font-size="15" text-anchor="middle" fill="#0f172a">50</text>
+<text x="700" y="476" font-size="15" text-anchor="middle" fill="#0f172a">52</text>
+<text x="900" y="476" font-size="15" text-anchor="middle" fill="#0f172a">54</text>
+<text x="500" y="500" font-size="16" text-anchor="middle" fill="#0f172a">Valor verdadero x (unidades del contrato)</text>
+<rect x="640" y="130" width="22" height="16" fill="#2563eb"/>
+<text x="705" y="144" font-size="15" fill="#0f172a">desviación 1,0: |x - 50| &lt; 1,949</text>
+<rect x="640" y="156" width="22" height="16" fill="#dc2626"/>
+<text x="705" y="170" font-size="15" fill="#0f172a">desviación 0,5: |x - 50| &lt; 0,974</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#334155">Franja amarilla: zona gris de la curva azul, donde el desacuerdo supera 5 %</text>
+</svg>

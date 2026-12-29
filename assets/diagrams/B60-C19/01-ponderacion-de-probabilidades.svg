@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Probabilidad verdadera frente a probabilidad percibida</title>
+<desc>La curva de ponderación con parámetro 0,7 queda por encima de la diagonal para probabilidades bajas y por debajo para probabilidades altas. Con 0,02 se percibe 0,0616; con 0,05, 0,1129; con 0,2, 0,2748; con 0,5, 0,5; con 0,8, 0,7252; con 0,95, 0,8871; con 0,98, 0,9384.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cómo «ve» la probabilidad un participante sesgado</text>
+<line x1="140" y1="440" x2="780" y2="440" stroke="#334155" stroke-width="2"/>
+<line x1="140" y1="440" x2="140" y2="100" stroke="#334155" stroke-width="2"/>
+<line x1="140" y1="440" x2="780" y2="440" stroke="#e2e8f0"/>
+<text x="130" y="446" font-size="16" text-anchor="end" fill="#0f172a">0,00</text>
+<text x="140" y="468" font-size="16" text-anchor="middle" fill="#0f172a">0,00</text>
+<line x1="140" y1="358" x2="780" y2="358" stroke="#e2e8f0"/>
+<text x="130" y="363.5" font-size="16" text-anchor="end" fill="#0f172a">0,25</text>
+<text x="300.0" y="468" font-size="16" text-anchor="middle" fill="#0f172a">0,25</text>
+<line x1="140" y1="275" x2="780" y2="275" stroke="#e2e8f0"/>
+<text x="130" y="281.0" font-size="16" text-anchor="end" fill="#0f172a">0,50</text>
+<text x="460.0" y="468" font-size="16" text-anchor="middle" fill="#0f172a">0,50</text>
+<line x1="140" y1="192" x2="780" y2="192" stroke="#e2e8f0"/>
+<text x="130" y="198.5" font-size="16" text-anchor="end" fill="#0f172a">0,75</text>
+<text x="620.0" y="468" font-size="16" text-anchor="middle" fill="#0f172a">0,75</text>
+<line x1="140" y1="110" x2="780" y2="110" stroke="#e2e8f0"/>
+<text x="130" y="116" font-size="16" text-anchor="end" fill="#0f172a">1,00</text>
+<text x="780" y="468" font-size="16" text-anchor="middle" fill="#0f172a">1,00</text>
+<text x="460" y="498" font-size="18" text-anchor="middle" fill="#475569">probabilidad verdadera</text>
+<text transform="rotate(-90 60 275)" x="60" y="275" font-size="16" text-anchor="middle" fill="#475569">probabilidad percibida</text>
+<line x1="140" y1="440" x2="780" y2="110" stroke="#15803d" stroke-width="3" stroke-dasharray="8 5"/>
+<polyline points="146,427 153,420 159,413 166,408 172,403 178,398 185,394 191,389 198,385 204,382 210,378 217,374 223,371 230,368 236,364 242,361 249,358 255,355 262,352 268,349 274,346 281,344 287,341 294,338 300,335 306,333 313,330 319,328 326,325 332,323 338,320 345,318 351,315 358,313 364,310 370,308 377,305 383,303 390,301 396,298 402,296 409,294 415,291 422,289 428,287 434,284 441,282 447,280 454,277 460,275 466,273 473,270 479,268 486,266 492,263 498,261 505,259 511,256 518,254 524,252 530,249 537,247 543,245 550,242 556,240 562,237 569,235 575,232 582,230 588,227 594,225 601,222 607,220 614,217 620,215 626,212 633,209 639,206 646,204 652,201 658,198 665,195 671,192 678,189 684,186 690,182 697,179 703,176 710,172 716,168 722,165 729,161 735,156 742,152 748,147 754,142 761,137 767,130 774,123" fill="none" stroke="#b91c1c" stroke-width="4"/>
+<circle cx="153" cy="420" r="6" fill="#b91c1c"/>
+<circle cx="172" cy="403" r="6" fill="#b91c1c"/>
+<circle cx="268" cy="349" r="6" fill="#b91c1c"/>
+<circle cx="460" cy="275" r="6" fill="#b91c1c"/>
+<circle cx="652" cy="201" r="6" fill="#b91c1c"/>
+<circle cx="748" cy="147" r="6" fill="#b91c1c"/>
+<circle cx="767" cy="130" r="6" fill="#b91c1c"/>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#475569">Parámetro 0,7 inventado para la clase. Con 0,5 no hay distorsión.</text>
+<text x="166" y="143" font-size="16" fill="#b91c1c" font-weight="bold">Sobrevalora lo improbable:</text>
+<text x="166" y="165" font-size="16" fill="#b91c1c">0,02 se percibe como 0,0616</text>
+<text x="428" y="358" font-size="16" fill="#b91c1c" font-weight="bold">Subvalora lo casi seguro:</text>
+<text x="428" y="380" font-size="16" fill="#b91c1c">0,98 se percibe como 0,9384</text>
+<text x="428" y="408" font-size="16" fill="#15803d">Diagonal verde: sin sesgo</text>
+</svg>

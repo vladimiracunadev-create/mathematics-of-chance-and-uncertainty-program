@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Calibración de un pronosticador que exagera</title>
+<desc>Gráfico de probabilidad informada contra frecuencia observada. La diagonal es la calibración perfecta. Los puntos del pronosticador B quedan más planos: informa 0,059 y ocurre 0,19; informa 0,943 y ocurre 0,82.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Calibración: lo informado frente a lo observado</text>
+<line x1="140" y1="440" x2="860" y2="440" stroke="#334155" stroke-width="2"/>
+<line x1="140" y1="440" x2="140" y2="100" stroke="#334155" stroke-width="2"/>
+<line x1="140" y1="440" x2="860" y2="440" stroke="#e2e8f0"/>
+<text x="130" y="446" font-size="16" text-anchor="end" fill="#0f172a">0.00</text>
+<text x="140" y="468" font-size="16" text-anchor="middle" fill="#0f172a">0.00</text>
+<line x1="140" y1="358" x2="860" y2="358" stroke="#e2e8f0"/>
+<text x="130" y="363.5" font-size="16" text-anchor="end" fill="#0f172a">0.25</text>
+<text x="320.0" y="468" font-size="16" text-anchor="middle" fill="#0f172a">0.25</text>
+<line x1="140" y1="275" x2="860" y2="275" stroke="#e2e8f0"/>
+<text x="130" y="281.0" font-size="16" text-anchor="end" fill="#0f172a">0.50</text>
+<text x="500.0" y="468" font-size="16" text-anchor="middle" fill="#0f172a">0.50</text>
+<line x1="140" y1="192" x2="860" y2="192" stroke="#e2e8f0"/>
+<text x="130" y="198.5" font-size="16" text-anchor="end" fill="#0f172a">0.75</text>
+<text x="680.0" y="468" font-size="16" text-anchor="middle" fill="#0f172a">0.75</text>
+<line x1="140" y1="110" x2="860" y2="110" stroke="#e2e8f0"/>
+<text x="130" y="116.0" font-size="16" text-anchor="end" fill="#0f172a">1.00</text>
+<text x="860.0" y="468" font-size="16" text-anchor="middle" fill="#0f172a">1.00</text>
+<text x="500" y="498" font-size="18" text-anchor="middle" fill="#475569">probabilidad informada</text>
+<text transform="rotate(-90 60 260)" x="60" y="260" font-size="16" text-anchor="middle" fill="#475569">frec. observada</text>
+<line x1="140" y1="440" x2="860" y2="110" stroke="#15803d" stroke-width="3" stroke-dasharray="8 5"/>
+<text x="170" y="150" font-size="18" text-anchor="start" fill="#15803d" font-weight="bold">calibración perfecta</text>
+<polyline points="182,377 357,320 503,268 643,230 819,169" fill="none" stroke="#b91c1c" stroke-width="4"/>
+<circle cx="182" cy="377" r="7" fill="#b91c1c"/>
+<circle cx="357" cy="320" r="7" fill="#b91c1c"/>
+<circle cx="503" cy="268" r="7" fill="#b91c1c"/>
+<circle cx="643" cy="230" r="7" fill="#b91c1c"/>
+<circle cx="819" cy="169" r="7" fill="#b91c1c"/>
+<text x="600" y="350" font-size="18" text-anchor="start" fill="#b91c1c" font-weight="bold">B: exagera</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#475569">Con 5000 eventos sintéticos: en los extremos B se pasa de confiado.</text>
+</svg>

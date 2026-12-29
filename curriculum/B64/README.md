@@ -3,9 +3,9 @@
 
 # 📘 Bloque 64 — Teoría de juegos
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 1435 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 1460 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-1435-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-1460-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -125,35 +125,35 @@ Aquí el eje horizontal es la probabilidad con que A juega su primera fila. Cada
 <!-- clases:inicio -->
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
-| [B64-C01 — Estrategias](B64-C01.md) | 📝 ficha (por desarrollar) | B17, B34 |
-| [B64-C02 — Pagos](B64-C02.md) | 📝 ficha (por desarrollar) | B17, B34 |
-| [B64-C03 — Dominancia](B64-C03.md) | 📝 ficha (por desarrollar) | B17, B34 |
-| [B64-C04 — Nash](B64-C04.md) | 📝 ficha (por desarrollar) | B17, B34 |
-| [B64-C05 — Minimax](B64-C05.md) | 📝 ficha (por desarrollar) | B17, B34 |
-| [B64-C06 — Juegos repetidos](B64-C06.md) | 📝 ficha (por desarrollar) | B17, B34 |
-| [B64-C07 — Información incompleta](B64-C07.md) | 📝 ficha (por desarrollar) | B17, B34 |
-| [B64-C08 — Juegos bayesianos](B64-C08.md) | 📝 ficha (por desarrollar) | B17, B34 |
-| [B64-C09 — Mecanismos](B64-C09.md) | 📝 ficha (por desarrollar) | B17, B34 |
-| [B64-C10 — Cooperación](B64-C10.md) | 📝 ficha (por desarrollar) | B17, B34 |
-| [B64-C11 — Forma normal y extensiva](B64-C11.md) | 📝 ficha (por desarrollar) | B17, B34 |
-| [B64-C12 — Estrategias puras y mixtas](B64-C12.md) | 📝 ficha (por desarrollar) | B17, B34 |
-| [B64-C13 — Eliminación de dominadas](B64-C13.md) | 📝 ficha (por desarrollar) | B17, B34 |
-| [B64-C14 — Juegos de suma cero](B64-C14.md) | 📝 ficha (por desarrollar) | B17, B34 |
-| [B64-C15 — Teorema minimax](B64-C15.md) | 📝 ficha (por desarrollar) | B17, B34 |
-| [B64-C16 — Existencia de equilibrio de Nash](B64-C16.md) | 📝 ficha (por desarrollar) | B17, B34 |
-| [B64-C17 — Juegos de coordinación](B64-C17.md) | 📝 ficha (por desarrollar) | B17, B34 |
+| [B64-C01 — Estrategias](B64-C01.md) | ✅ desarrollada | B17, B34 |
+| [B64-C02 — Pagos](B64-C02.md) | ✅ desarrollada | B17, B34 |
+| [B64-C03 — Dominancia](B64-C03.md) | ✅ desarrollada | B17, B34 |
+| [B64-C04 — Nash](B64-C04.md) | ✅ desarrollada | B17, B34 |
+| [B64-C05 — Minimax](B64-C05.md) | ✅ desarrollada | B17, B34 |
+| [B64-C06 — Juegos repetidos](B64-C06.md) | ✅ desarrollada | B17, B34 |
+| [B64-C07 — Información incompleta](B64-C07.md) | ✅ desarrollada | B17, B34 |
+| [B64-C08 — Juegos bayesianos](B64-C08.md) | ✅ desarrollada | B17, B34 |
+| [B64-C09 — Mecanismos](B64-C09.md) | ✅ desarrollada | B17, B34 |
+| [B64-C10 — Cooperación](B64-C10.md) | ✅ desarrollada | B17, B34 |
+| [B64-C11 — Forma normal y extensiva](B64-C11.md) | ✅ desarrollada | B17, B34 |
+| [B64-C12 — Estrategias puras y mixtas](B64-C12.md) | ✅ desarrollada | B17, B34 |
+| [B64-C13 — Eliminación de dominadas](B64-C13.md) | ✅ desarrollada | B17, B34 |
+| [B64-C14 — Juegos de suma cero](B64-C14.md) | ✅ desarrollada | B17, B34 |
+| [B64-C15 — Teorema minimax](B64-C15.md) | ✅ desarrollada | B17, B34 |
+| [B64-C16 — Existencia de equilibrio de Nash](B64-C16.md) | ✅ desarrollada | B17, B34 |
+| [B64-C17 — Juegos de coordinación](B64-C17.md) | ✅ desarrollada | B17, B34 |
 | [B64-C18 — Dilema del prisionero](B64-C18.md) | 📝 ficha (por desarrollar) | B17, B34 |
-| [B64-C19 — Equilibrios correlacionados](B64-C19.md) | 📝 ficha (por desarrollar) | B17, B34 |
-| [B64-C20 — Inducción hacia atrás](B64-C20.md) | 📝 ficha (por desarrollar) | B17, B34 |
-| [B64-C21 — Equilibrio perfecto en subjuegos](B64-C21.md) | 📝 ficha (por desarrollar) | B17, B34 |
-| [B64-C22 — Juegos bayesianos y tipos](B64-C22.md) | 📝 ficha (por desarrollar) | B17, B34 |
-| [B64-C23 — Señalización e información asimétrica](B64-C23.md) | 📝 ficha (por desarrollar) | B17, B34 |
-| [B64-C24 — Juegos repetidos y cooperación](B64-C24.md) | 📝 ficha (por desarrollar) | B17, B34 |
-| [B64-C25 — Diseño de mecanismos](B64-C25.md) | 📝 ficha (por desarrollar) | B17, B34 |
-| [B64-C26 — Subastas y compatibilidad de incentivos](B64-C26.md) | 📝 ficha (por desarrollar) | B17, B34 |
-| [B64-C27 — Juegos evolutivos](B64-C27.md) | 📝 ficha (por desarrollar) | B17, B34 |
-| [B64-C28 — Límites de racionalidad](B64-C28.md) | 📝 ficha (por desarrollar) | B17, B34 |
-| [B64-C29 — Experimentos sintéticos y evaluación ética](B64-C29.md) | 📝 ficha (por desarrollar) | B17, B34 |
+| [B64-C19 — Equilibrios correlacionados](B64-C19.md) | ✅ desarrollada | B17, B34 |
+| [B64-C20 — Inducción hacia atrás](B64-C20.md) | ✅ desarrollada | B17, B34 |
+| [B64-C21 — Equilibrio perfecto en subjuegos](B64-C21.md) | ✅ desarrollada | B17, B34 |
+| [B64-C22 — Juegos bayesianos y tipos](B64-C22.md) | ✅ desarrollada | B17, B34 |
+| [B64-C23 — Señalización e información asimétrica](B64-C23.md) | ✅ desarrollada | B17, B34 |
+| [B64-C24 — Juegos repetidos y cooperación](B64-C24.md) | ✅ desarrollada | B17, B34 |
+| [B64-C25 — Diseño de mecanismos](B64-C25.md) | ✅ desarrollada | B17, B34 |
+| [B64-C26 — Subastas y compatibilidad de incentivos](B64-C26.md) | ✅ desarrollada | B17, B34 |
+| [B64-C27 — Juegos evolutivos](B64-C27.md) | ✅ desarrollada | B17, B34 |
+| [B64-C28 — Límites de racionalidad](B64-C28.md) | ✅ desarrollada | B17, B34 |
+| [B64-C29 — Experimentos sintéticos y evaluación ética](B64-C29.md) | ✅ desarrollada | B17, B34 |
 <!-- clases:fin -->
 
 ## Clase por clase

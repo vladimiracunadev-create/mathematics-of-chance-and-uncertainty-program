@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Inventario máximo con y sin desplazamiento de precios</title>
+<desc>Tres barras de una simulación sintética de 20.000 pasos. Sin desplazamiento, el inventario máximo llega a 112 contratos y la raíz del promedio cuadrático es 41,88. Con desplazamiento 0,002 baja a 25 y 5,87. Con 0,010 baja a 9 y 2,47.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Desplazar los precios mantiene el inventario cerca de cero</text>
+<line x1="80" y1="450" x2="940" y2="450" stroke="#334155" stroke-width="2"/>
+<rect x="150" y="170" width="160" height="280" fill="#fca5a5" stroke="#334155" stroke-width="2"/>
+<text x="230" y="158" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">112</text>
+<text x="230" y="480" font-size="17" text-anchor="middle" fill="#0f172a">Sin desplazamiento</text>
+<text x="230" y="503" font-size="15" text-anchor="middle" fill="#0f172a">(k = 0) · RMS 41,88</text>
+<rect x="410" y="388" width="160" height="62" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="490" y="376" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">25</text>
+<text x="490" y="480" font-size="17" text-anchor="middle" fill="#0f172a">Desplazamiento suave</text>
+<text x="490" y="503" font-size="15" text-anchor="middle" fill="#0f172a">(k = 0,002) · RMS 5,87</text>
+<rect x="670" y="428" width="160" height="22" fill="#86efac" stroke="#334155" stroke-width="2"/>
+<text x="750" y="416" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">9</text>
+<text x="750" y="480" font-size="17" text-anchor="middle" fill="#0f172a">Desplazamiento fuerte</text>
+<text x="750" y="503" font-size="15" text-anchor="middle" fill="#0f172a">(k = 0,010) · RMS 2,47</text>
+<text x="500" y="100" font-size="17" text-anchor="middle" fill="#0f172a">Inventario máximo en valor absoluto, en 20.000 clientes sintéticos con semilla fija</text>
+<text x="500" y="130" font-size="16" text-anchor="middle" fill="#0f172a">RMS: raíz del promedio de los cuadrados del inventario</text>
+<text x="500" y="540" font-size="16" text-anchor="middle" fill="#0f172a">El precio de salir del inventario es ofrecer peor precio en el otro sentido; no se obtiene gratis.</text>
+</svg>

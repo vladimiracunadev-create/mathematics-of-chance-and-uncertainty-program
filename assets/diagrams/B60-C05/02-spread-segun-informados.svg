@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Compra y venta según la proporción de operaciones informadas</title>
+<desc>Con probabilidad previa 0,5, el precio de venta sube de 0,50 a 0,75 y el de compra baja de 0,50 a 0,25 cuando la proporción de operaciones informadas pasa de 0 a 0,5. El spread es igual a esa proporción: 0, 0,1, 0,2 y 0,5.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Más informados, más ancha la banda</text>
+<line x1="100" y1="500" x2="900" y2="500" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="100" x2="100" y2="500" stroke="#334155" stroke-width="2"/>
+<text x="92" y="137" font-size="16" text-anchor="end" fill="#0f172a">0,75</text>
+<text x="92" y="304" font-size="16" text-anchor="end" fill="#0f172a">0,50</text>
+<text x="92" y="471" font-size="16" text-anchor="end" fill="#0f172a">0,25</text>
+<line x1="100" y1="300" x2="900" y2="300" stroke="#e2e8f0" stroke-width="1"/>
+<text x="100" y="525" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<text x="260" y="525" font-size="16" text-anchor="middle" fill="#0f172a">0,1</text>
+<text x="420" y="525" font-size="16" text-anchor="middle" fill="#0f172a">0,2</text>
+<text x="900" y="525" font-size="16" text-anchor="middle" fill="#0f172a">0,5</text>
+<text x="500" y="548" font-size="16" text-anchor="middle" fill="#0f172a">proporción de operaciones de gente informada</text>
+<polyline points="100,300 260,267 420,233 900,133" fill="none" stroke="#b91c1c" stroke-width="4"/>
+<polyline points="100,300 260,333 420,367 900,467" fill="none" stroke="#15803d" stroke-width="4"/>
+<circle cx="260" cy="267" r="6" fill="#b91c1c"/>
+<circle cx="420" cy="233" r="6" fill="#b91c1c"/>
+<circle cx="900" cy="133" r="6" fill="#b91c1c"/>
+<circle cx="260" cy="333" r="6" fill="#15803d"/>
+<circle cx="420" cy="367" r="6" fill="#15803d"/>
+<circle cx="900" cy="467" r="6" fill="#15803d"/>
+<text x="260" y="252" font-size="15" text-anchor="middle" fill="#b91c1c">0,55</text>
+<text x="420" y="218" font-size="15" text-anchor="middle" fill="#b91c1c">0,60</text>
+<text x="860" y="122" font-size="15" text-anchor="end" fill="#b91c1c">0,75</text>
+<text x="260" y="360" font-size="15" text-anchor="middle" fill="#15803d">0,45</text>
+<text x="420" y="394" font-size="15" text-anchor="middle" fill="#15803d">0,40</text>
+<text x="860" y="490" font-size="15" text-anchor="end" fill="#15803d">0,25</text>
+<text x="560" y="180" font-size="17" fill="#b91c1c" font-weight="bold">Precio de venta (ask)</text>
+<text x="560" y="425" font-size="17" fill="#15803d" font-weight="bold">Precio de compra (bid)</text>
+<rect x="520" y="235" width="380" height="60" fill="#fef3c7" stroke="#334155" stroke-width="2"/>
+<text x="710" y="260" font-size="16" text-anchor="middle" fill="#0f172a">Con probabilidad previa 0,5,</text>
+<text x="710" y="283" font-size="16" text-anchor="middle" fill="#0f172a">el spread es igual a esa proporción.</text>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Ganancia por ronda de un cotizador según el spread que fija</title>
+<desc>Barras de una simulación sintética de 100.000 rondas por spread. Con spreads de 0,05, 0,10 y 0,20 la ganancia por ronda es negativa: menos 0,0761, menos 0,0549 y menos 0,0206. Con 0,30 es más 0,0032, con 0,50 es más 0,0257 y con 0,70 baja a más 0,0052.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Ni demasiado estrecho ni demasiado ancho</text>
+<text x="500" y="72" font-size="16" text-anchor="middle" fill="#0f172a">Simulación sintética: 20 % de operaciones informadas; los no informados se van si el spread sube</text>
+<line x1="80" y1="300" x2="940" y2="300" stroke="#334155" stroke-width="2"/>
+<text x="72" y="306" font-size="15" text-anchor="end" fill="#0f172a">0</text>
+<rect x="110" y="300" width="100" height="190" fill="#fca5a5" stroke="#334155" stroke-width="2"/>
+<text x="160" y="515" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">0,05</text>
+<text x="160" y="285" font-size="16" text-anchor="middle" fill="#0f172a">-0,0761</text>
+<rect x="260" y="300" width="100" height="137" fill="#fca5a5" stroke="#334155" stroke-width="2"/>
+<text x="310" y="515" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">0,10</text>
+<text x="310" y="285" font-size="16" text-anchor="middle" fill="#0f172a">-0,0549</text>
+<rect x="410" y="300" width="100" height="51" fill="#fca5a5" stroke="#334155" stroke-width="2"/>
+<text x="460" y="515" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">0,20</text>
+<text x="460" y="285" font-size="16" text-anchor="middle" fill="#0f172a">-0,0206</text>
+<rect x="560" y="292" width="100" height="8" fill="#86efac" stroke="#334155" stroke-width="2"/>
+<text x="610" y="515" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">0,30</text>
+<text x="610" y="280" font-size="16" text-anchor="middle" fill="#0f172a">+0,0032</text>
+<rect x="710" y="236" width="100" height="64" fill="#86efac" stroke="#334155" stroke-width="2"/>
+<text x="760" y="515" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">0,50</text>
+<text x="760" y="226" font-size="16" text-anchor="middle" fill="#0f172a">+0,0257</text>
+<rect x="840" y="287" width="90" height="13" fill="#86efac" stroke="#334155" stroke-width="2"/>
+<text x="885" y="515" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">0,70</text>
+<text x="885" y="275" font-size="16" text-anchor="middle" fill="#0f172a">+0,0052</text>
+<text x="500" y="545" font-size="16" text-anchor="middle" fill="#0f172a">Spread fijado por el cotizador. Ganancia media por ronda, en unidades del contrato.</text>
+</svg>

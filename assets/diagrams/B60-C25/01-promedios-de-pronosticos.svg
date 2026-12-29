@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Promedio simple y promedio en log-odds de tres pronósticos</title>
+<desc>Dos rectas de probabilidad entre 0,5 y 1. En la primera, los pronósticos 0,55, 0,60 y 0,70 dan un promedio simple de 0,6167 y uno en log-odds de 0,6188. En la segunda, 0,55, 0,60 y 0,99 dan 0,7133 y 0,8499, y se ve que un pronóstico extremo pesa mucho más en log-odds.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Dos formas de promediar pronósticos</text>
+<line x1="100" y1="200" x2="900" y2="200" stroke="#334155" stroke-width="3"/>
+<circle cx="180" cy="200" r="9" fill="#2563eb"/>
+<circle cx="420" cy="200" r="9" fill="#2563eb"/>
+<circle cx="260" cy="200" r="9" fill="#2563eb"/>
+<text x="180" y="170" font-size="17" text-anchor="middle" fill="#0f172a">0,55</text>
+<text x="260" y="170" font-size="17" text-anchor="middle" fill="#0f172a">0,60</text>
+<text x="420" y="170" font-size="17" text-anchor="middle" fill="#0f172a">0,70</text>
+<line x1="287" y1="200" x2="287" y2="236" stroke="#f59e0b" stroke-width="5"/>
+<line x1="291" y1="200" x2="291" y2="258" stroke="#dc2626" stroke-width="5"/>
+<text x="305" y="238" font-size="17" fill="#0f172a">simple 0,6167</text>
+<text x="305" y="262" font-size="17" fill="#0f172a">log-odds 0,6188</text>
+<text x="100" y="296" font-size="16" fill="#475569">Con pronósticos parecidos, los dos promedios casi coinciden.</text>
+<line x1="100" y1="400" x2="900" y2="400" stroke="#334155" stroke-width="3"/>
+<circle cx="180" cy="400" r="9" fill="#2563eb"/>
+<circle cx="260" cy="400" r="9" fill="#2563eb"/>
+<circle cx="884" cy="400" r="9" fill="#2563eb"/>
+<text x="180" y="370" font-size="17" text-anchor="middle" fill="#0f172a">0,55</text>
+<text x="260" y="370" font-size="17" text-anchor="middle" fill="#0f172a">0,60</text>
+<text x="860" y="370" font-size="17" text-anchor="middle" fill="#0f172a">0,99</text>
+<line x1="541" y1="400" x2="541" y2="436" stroke="#f59e0b" stroke-width="5"/>
+<line x1="760" y1="400" x2="760" y2="436" stroke="#dc2626" stroke-width="5"/>
+<text x="541" y="458" font-size="17" text-anchor="middle" fill="#0f172a">simple 0,7133</text>
+<text x="760" y="458" font-size="17" text-anchor="middle" fill="#0f172a">log-odds 0,8499</text>
+<text x="500" y="500" font-size="17" text-anchor="middle" fill="#0f172a">El pronóstico extremo arrastra más al promedio en log-odds.</text>
+<text x="500" y="528" font-size="16" text-anchor="middle" fill="#475569">Eje de 0,50 (izquierda) a 1,00 (derecha). Naranja: promedio simple. Rojo: promedio en log-odds.</text>
+</svg>

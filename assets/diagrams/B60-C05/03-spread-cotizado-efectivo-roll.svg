@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Spread cotizado, efectivo y estimado con la medida de Roll</title>
+<desc>Cuatro barras de una simulación sintética con semilla fija: spread cotizado 0,0400; efectivo sin mejora de precio 0,0400; efectivo con mejora en el 30 por ciento de las operaciones 0,0337; y estimado con la medida de Roll 0,0386.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cuatro maneras de medir el mismo spread</text>
+<line x1="80" y1="450" x2="940" y2="450" stroke="#334155" stroke-width="2"/>
+<rect x="110" y="210" width="150" height="240" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="185" y="198" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">0,0400</text>
+<text x="185" y="480" font-size="16" text-anchor="middle" fill="#0f172a">Cotizado</text>
+<text x="185" y="502" font-size="15" text-anchor="middle" fill="#0f172a">(venta menos compra)</text>
+<rect x="300" y="210" width="150" height="240" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="375" y="198" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">0,0400</text>
+<text x="375" y="480" font-size="16" text-anchor="middle" fill="#0f172a">Efectivo</text>
+<text x="375" y="502" font-size="15" text-anchor="middle" fill="#0f172a">(sin mejora de precio)</text>
+<rect x="490" y="248" width="150" height="202" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="565" y="236" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">0,0337</text>
+<text x="565" y="480" font-size="16" text-anchor="middle" fill="#0f172a">Efectivo</text>
+<text x="565" y="502" font-size="15" text-anchor="middle" fill="#0f172a">(30 % con mejora)</text>
+<rect x="680" y="218" width="150" height="232" fill="#fbcfe8" stroke="#334155" stroke-width="2"/>
+<text x="755" y="206" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">0,0386</text>
+<text x="755" y="480" font-size="16" text-anchor="middle" fill="#0f172a">Medida de Roll</text>
+<text x="755" y="502" font-size="15" text-anchor="middle" fill="#0f172a">(solo con precios)</text>
+<text x="500" y="90" font-size="17" text-anchor="middle" fill="#0f172a">Simulación sintética de 2.000 operaciones con semilla fija; escala común, de 0 a 0,05</text>
+<text x="500" y="540" font-size="17" text-anchor="middle" fill="#0f172a">El spread efectivo mide lo que se paga de verdad; la medida de Roll lo infiere sin ver el libro.</text>
+</svg>

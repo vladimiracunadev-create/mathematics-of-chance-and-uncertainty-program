@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Puntuación de Brier de pronosticadores y de sus combinaciones</title>
+<desc>Barras de la puntuación de Brier, donde menos es mejor. Un pronosticador individual 0,2076; promedio lineal de cinco 0,1843; promedio de log-odds 0,1843; la probabilidad verdadera 0,1769. En un segundo experimento, pesos iguales 0,2062 y pesos por precisión 0,1823.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Combinar pronósticos reduce el error, hasta un límite</text>
+<text x="500" y="72" font-size="16" text-anchor="middle" fill="#0f172a">Puntuación de Brier en 20.000 eventos sintéticos (menor es mejor; eje desde 0)</text>
+<line x1="60" y1="450" x2="940" y2="450" stroke="#334155" stroke-width="2"/>
+<rect x="80" y="199" width="110" height="251" fill="#fca5a5" stroke="#334155" stroke-width="2"/>
+<text x="135" y="188" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">0,2076</text>
+<text x="135" y="475" font-size="15" text-anchor="middle" fill="#0f172a">Uno solo</text>
+<rect x="210" y="227" width="110" height="223" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="265" y="216" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">0,1843</text>
+<text x="265" y="475" font-size="15" text-anchor="middle" fill="#0f172a">Promedio</text>
+<text x="265" y="495" font-size="15" text-anchor="middle" fill="#0f172a">lineal de 5</text>
+<rect x="340" y="227" width="110" height="223" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="395" y="216" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">0,1843</text>
+<text x="395" y="475" font-size="15" text-anchor="middle" fill="#0f172a">Promedio de</text>
+<text x="395" y="495" font-size="15" text-anchor="middle" fill="#0f172a">log-odds de 5</text>
+<rect x="470" y="236" width="110" height="214" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="525" y="225" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">0,1769</text>
+<text x="525" y="475" font-size="15" text-anchor="middle" fill="#0f172a">Probabilidad</text>
+<text x="525" y="495" font-size="15" text-anchor="middle" fill="#0f172a">verdadera</text>
+<line x1="620" y1="120" x2="620" y2="520" stroke="#94a3b8" stroke-width="2" stroke-dasharray="6 6"/>
+<rect x="670" y="201" width="110" height="249" fill="#fca5a5" stroke="#334155" stroke-width="2"/>
+<text x="725" y="192" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">0,2062</text>
+<text x="725" y="475" font-size="15" text-anchor="middle" fill="#0f172a">Dos expertos,</text>
+<text x="725" y="495" font-size="15" text-anchor="middle" fill="#0f172a">pesos iguales</text>
+<rect x="810" y="231" width="110" height="219" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="865" y="220" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">0,1823</text>
+<text x="865" y="475" font-size="15" text-anchor="middle" fill="#0f172a">Dos expertos,</text>
+<text x="865" y="495" font-size="15" text-anchor="middle" fill="#0f172a">pesos por precisión</text>
+<text x="500" y="540" font-size="16" text-anchor="middle" fill="#0f172a">La verdad sintética marca el piso: ningún agregador puede bajar de 0,1769 en este experimento.</text>
+</svg>

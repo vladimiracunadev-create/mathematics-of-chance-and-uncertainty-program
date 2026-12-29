@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Arbitraje cuando un activo cotiza por debajo de su réplica</title>
+<desc>Esquema de dos operaciones: comprar el activo que paga 10, 4 y 0 en tres estados a 5,50 y vender su réplica hecha de valores de Arrow a 6,20. La suma de pagos es cero en cada estado y la ganancia de hoy es 0,70.</desc>
+<defs>
+<marker id="flecha" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+<path d="M0,0 L10,5 L0,10 z" fill="#334155"/>
+</marker>
+</defs>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un precio que no cuadra con su réplica deja ganancia sin riesgo</text>
+<text x="500" y="64" font-size="16" text-anchor="middle" fill="#334155">Valores de Arrow a 0,50, 0,30 y 0,20; activo que paga 10, 4 y 0</text>
+<rect x="50" y="110" width="330" height="170" rx="10" fill="#dbeafe" stroke="#334155" stroke-width="2"/>
+<text x="215" y="148" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">Comprar el activo</text>
+<text x="215" y="182" font-size="16" text-anchor="middle" fill="#0f172a">hoy paga 5,50</text>
+<text x="215" y="210" font-size="16" text-anchor="middle" fill="#0f172a">cobra 10 en el estado 1</text>
+<text x="215" y="236" font-size="16" text-anchor="middle" fill="#0f172a">cobra 4 en el estado 2</text>
+<text x="215" y="262" font-size="16" text-anchor="middle" fill="#0f172a">cobra 0 en el estado 3</text>
+<rect x="620" y="110" width="330" height="170" rx="10" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="785" y="148" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">Vender la réplica</text>
+<text x="785" y="182" font-size="16" text-anchor="middle" fill="#0f172a">hoy cobra 6,20</text>
+<text x="785" y="210" font-size="16" text-anchor="middle" fill="#0f172a">paga 10 en el estado 1</text>
+<text x="785" y="236" font-size="16" text-anchor="middle" fill="#0f172a">paga 4 en el estado 2</text>
+<text x="785" y="262" font-size="16" text-anchor="middle" fill="#0f172a">paga 0 en el estado 3</text>
+<line x1="215" y1="282" x2="430" y2="350" stroke="#334155" stroke-width="2.5" marker-end="url(#flecha)"/>
+<line x1="785" y1="282" x2="570" y2="350" stroke="#334155" stroke-width="2.5" marker-end="url(#flecha)"/>
+<rect x="300" y="352" width="400" height="150" rx="10" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="500" y="388" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">Resultado de la pareja</text>
+<text x="500" y="420" font-size="16" text-anchor="middle" fill="#0f172a">Estados 1, 2 y 3: 10-10, 4-4 y 0-0 son cero</text>
+<text x="500" y="448" font-size="16" text-anchor="middle" fill="#0f172a">Hoy: se cobra 6,20 y se paga 5,50</text>
+<text x="500" y="482" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Ganancia segura: 0,70</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#334155">Ilustración de lógica de precios con números inventados; no es una instrucción para operar</text>
+</svg>

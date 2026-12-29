@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Error del precio al cierre según el momento del empuje</title>
+<desc>Barras horizontales con el error absoluto medio del precio al cierre en 500 mercados sintéticos: 0,0156 sin manipulación, 0,0161 con empuje en la ronda 10, 0,1595 con empuje en la ronda 19 y 0,2212 con empuje en la ronda 20.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">El mismo empuje, efectos muy distintos según cuándo ocurre</text>
+<text x="500" y="68" font-size="16" text-anchor="middle" fill="#334155">Error absoluto medio entre el precio de cierre y la probabilidad verdadera, 500 mercados sintéticos</text>
+<line x1="320" y1="110" x2="320" y2="470" stroke="#334155" stroke-width="2"/>
+<text x="300" y="178" font-size="16" text-anchor="end" fill="#0f172a">sin manipulación</text>
+<rect x="320" y="145" width="42" height="60" fill="#16a34a"/>
+<text x="375" y="182" font-size="16" fill="#0f172a">0,0156</text>
+<text x="300" y="268" font-size="16" text-anchor="end" fill="#0f172a">empuje en la ronda 10</text>
+<rect x="320" y="235" width="44" height="60" fill="#16a34a"/>
+<text x="377" y="272" font-size="16" fill="#0f172a">0,0161</text>
+<text x="300" y="358" font-size="16" text-anchor="end" fill="#0f172a">empuje en la ronda 19</text>
+<rect x="320" y="325" width="431" height="60" fill="#f59e0b"/>
+<text x="764" y="362" font-size="16" fill="#0f172a">0,1595</text>
+<text x="300" y="448" font-size="16" text-anchor="end" fill="#0f172a">empuje en la ronda 20</text>
+<rect x="320" y="415" width="597" height="60" fill="#dc2626"/>
+<text x="930" y="452" font-size="16" fill="#0f172a">0,2212</text>
+<text x="500" y="510" font-size="16" text-anchor="middle" fill="#334155">Cierre en la ronda 20; el operador informado corrige 30 % de la distancia a la verdad en cada ronda</text>
+<text x="500" y="536" font-size="16" text-anchor="middle" fill="#334155">El empuje de la última ronda deja un error unas 14 veces mayor que el del mercado sin manipular</text>
+</svg>

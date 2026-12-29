@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Sesgo del precio justo por errores de resolución</title>
+<desc>Barras verticales con la diferencia entre el precio justo y la probabilidad verdadera en seis escenarios sintéticos de errores de resolución: falso negativo, falso positivo y anulación, para probabilidades verdaderas de 0,30 y 0,60.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un error de resolución desplaza el precio justo</text>
+<text x="500" y="68" font-size="16" text-anchor="middle" fill="#334155">Precio justo menos probabilidad verdadera; fn y fp son los errores del resolvedor</text>
+<line x1="60" y1="290" x2="950" y2="290" stroke="#334155" stroke-width="2"/>
+<text x="30" y="282" font-size="14" fill="#334155">sesgo 0</text>
+<rect x="100" y="238" width="80" height="52" fill="#2563eb"/>
+<text x="140" y="228" font-size="15" text-anchor="middle" fill="#0f172a">+0,0080</text>
+<rect x="240" y="290" width="80" height="52" fill="#dc2626"/>
+<text x="280" y="362" font-size="15" text-anchor="middle" fill="#0f172a">-0,0080</text>
+<rect x="380" y="186" width="80" height="104" fill="#2563eb"/>
+<text x="420" y="176" font-size="15" text-anchor="middle" fill="#0f172a">+0,0160</text>
+<rect x="520" y="290" width="80" height="26" fill="#dc2626"/>
+<text x="560" y="336" font-size="15" text-anchor="middle" fill="#0f172a">-0,0040</text>
+<rect x="660" y="290" width="80" height="169" fill="#dc2626"/>
+<text x="700" y="479" font-size="15" text-anchor="middle" fill="#0f172a">-0,0260</text>
+<rect x="800" y="290" width="80" height="52" fill="#dc2626"/>
+<text x="840" y="362" font-size="15" text-anchor="middle" fill="#0f172a">-0,0080</text>
+<text x="140" y="516" font-size="14" text-anchor="middle" fill="#0f172a">q 0,30</text>
+<text x="140" y="534" font-size="14" text-anchor="middle" fill="#0f172a">fn 0,02 fp 0,02</text>
+<text x="280" y="516" font-size="14" text-anchor="middle" fill="#0f172a">q 0,30</text>
+<text x="280" y="534" font-size="14" text-anchor="middle" fill="#0f172a">fn 0,05 fp 0,01</text>
+<text x="420" y="516" font-size="14" text-anchor="middle" fill="#0f172a">q 0,30</text>
+<text x="420" y="534" font-size="14" text-anchor="middle" fill="#0f172a">fn fp 0,02 anul. 0,04</text>
+<text x="560" y="516" font-size="14" text-anchor="middle" fill="#0f172a">q 0,60</text>
+<text x="560" y="534" font-size="14" text-anchor="middle" fill="#0f172a">fn 0,02 fp 0,02</text>
+<text x="700" y="516" font-size="14" text-anchor="middle" fill="#0f172a">q 0,60</text>
+<text x="700" y="534" font-size="14" text-anchor="middle" fill="#0f172a">fn 0,05 fp 0,01</text>
+<text x="840" y="516" font-size="14" text-anchor="middle" fill="#0f172a">q 0,60</text>
+<text x="840" y="534" font-size="14" text-anchor="middle" fill="#0f172a">fn fp 0,02 anul. 0,04</text>
+<text x="760" y="120" font-size="15" fill="#0f172a">Azul: el precio queda por encima</text>
+<text x="760" y="144" font-size="15" fill="#0f172a">Rojo: el precio queda por debajo</text>
+</svg>
