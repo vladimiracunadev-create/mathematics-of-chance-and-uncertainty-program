@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>La diferencia entre dos mediciones es menos fiable que cada medición</title>
+<desc>Barras horizontales: fiabilidad de la primera ocasión 0,805, de la segunda 0,793, y de la diferencia 0,424 en la simulación, con valor teórico 0,444. Un recuadro explica que la fiabilidad de la diferencia baja cuando las dos mediciones correlacionan alto.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Restar mediciones fiables da una diferencia poco fiable</text>
+<line x1="260" y1="90" x2="260" y2="380" stroke="#334155" stroke-width="2"/>
+<line x1="260" y1="380" x2="900" y2="380" stroke="#334155" stroke-width="2"/>
+<text x="260" y="404" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<text x="580" y="404" font-size="16" text-anchor="middle" fill="#0f172a">0,5</text>
+<text x="900" y="404" font-size="16" text-anchor="middle" fill="#0f172a">1,0</text>
+<line x1="580" y1="90" x2="580" y2="380" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="900" y1="90" x2="900" y2="380" stroke="#cbd5e1" stroke-width="1"/>
+<text x="245" y="141" font-size="16" text-anchor="end" fill="#0f172a">Primera ocasión</text>
+<rect x="260" y="110" width="515" height="50" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="790" y="143" font-size="18" fill="#0f172a" font-weight="bold">0,805</text>
+<text x="245" y="231" font-size="16" text-anchor="end" fill="#0f172a">Segunda ocasión</text>
+<rect x="260" y="200" width="507" height="50" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="782" y="233" font-size="18" fill="#0f172a" font-weight="bold">0,793</text>
+<text x="245" y="321" font-size="16" text-anchor="end" fill="#0f172a">Diferencia</text>
+<rect x="260" y="290" width="271" height="50" fill="#fca5a5" stroke="#334155" stroke-width="2"/>
+<text x="546" y="323" font-size="18" fill="#0f172a" font-weight="bold">0,424</text>
+<text x="640" y="323" font-size="16" fill="#475569">(teórico 0,444)</text>
+<rect x="60" y="430" width="880" height="100" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="462" font-size="16" text-anchor="middle" fill="#0f172a">Fórmula con fiabilidades iguales: (r1 + r2 - 2·r12) / (2 - 2·r12), con r12 la correlación entre ocasiones.</text>
+<text x="500" y="488" font-size="16" text-anchor="middle" fill="#0f172a">Cuanto más se parecen las dos mediciones, menos queda de cambio verdadero que medir</text>
+<text x="500" y="512" font-size="16" text-anchor="middle" fill="#0f172a">y más pesa el error de ambas.</text>
+</svg>

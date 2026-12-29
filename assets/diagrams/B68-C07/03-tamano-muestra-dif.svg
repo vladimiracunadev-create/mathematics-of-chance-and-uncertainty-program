@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Detección de DIF con grupos pequeños y grandes</title>
+<desc>Dos paneles. Con 150 personas por grupo, se marcan 33 de 200 ítems sin DIF (16,5 por ciento) y el DIF real se detecta 7 de 10 veces. Con 3.000 personas por grupo, se marcan 0 de 200 ítems sin DIF y el DIF real se detecta 10 de 10 veces.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Con pocas personas, el DIF aparece donde no está y se escapa donde sí está</text>
+<line x1="500" y1="60" x2="500" y2="540" stroke="#94a3b8" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="260" y="85" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">150 personas por grupo</text>
+<rect x="60" y="130" width="400" height="60" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<rect x="60" y="130" width="66" height="60" fill="#fca5a5" stroke="#334155" stroke-width="2"/>
+<text x="260" y="118" font-size="16" text-anchor="middle" fill="#0f172a">Ítems sin DIF marcados por error</text>
+<text x="260" y="168" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">33 de 200 (16,5 %)</text>
+<rect x="60" y="270" width="400" height="60" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<rect x="60" y="270" width="280" height="60" fill="#86efac" stroke="#334155" stroke-width="2"/>
+<text x="260" y="258" font-size="16" text-anchor="middle" fill="#0f172a">DIF real detectado</text>
+<text x="400" y="308" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">7 de 10</text>
+<text x="260" y="390" font-size="16" text-anchor="middle" fill="#0f172a">Barra completa = 100 %.</text>
+<text x="740" y="85" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">3.000 personas por grupo</text>
+<rect x="540" y="130" width="400" height="60" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="740" y="118" font-size="16" text-anchor="middle" fill="#0f172a">Ítems sin DIF marcados por error</text>
+<text x="740" y="168" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">0 de 200 (0 %)</text>
+<rect x="540" y="270" width="400" height="60" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<rect x="540" y="270" width="400" height="60" fill="#86efac" stroke="#334155" stroke-width="2"/>
+<text x="740" y="258" font-size="16" text-anchor="middle" fill="#0f172a">DIF real detectado</text>
+<text x="740" y="308" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">10 de 10</text>
+<text x="740" y="390" font-size="16" text-anchor="middle" fill="#0f172a">Barra completa = 100 %.</text>
+<rect x="60" y="430" width="880" height="95" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="462" font-size="16" text-anchor="middle" fill="#0f172a">Regla usada: se marca un ítem si el valor absoluto del delta de Mantel-Haenszel es 1 o más.</text>
+<text x="500" y="488" font-size="16" text-anchor="middle" fill="#0f172a">Sin una prueba de significación, los grupos pequeños producen alarmas falsas;</text>
+<text x="500" y="512" font-size="16" text-anchor="middle" fill="#0f172a">con grupos muy pequeños, además, ni siquiera se puede estimar.</text>
+</svg>

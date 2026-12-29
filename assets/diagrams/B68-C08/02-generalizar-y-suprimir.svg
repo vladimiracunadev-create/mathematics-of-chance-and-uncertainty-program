@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Generalizar y suprimir antes de publicar</title>
+<desc>Flujo en seis pasos: 240 registros con edad exacta, generalización de la edad en tramos de 5 años que deja 22 clases con mínimo 2 personas, supresión de clases con menos de 5 personas que conserva 224 registros y suprime 16, y revisión de la diversidad del dato sensible.</desc>
+<rect width="1000" height="560" fill="#fbfaf5"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#2b2b2b" font-weight="bold">De los datos crudos a una tabla publicable</text>
+<text x="500" y="68" font-size="16" text-anchor="middle" fill="#555">Pasos con los números del laboratorio</text>
+<rect x="40" y="110" width="280" height="120" rx="8" fill="#eef4fb" stroke="#1f4f9a" stroke-width="2"/>
+<text x="180.0" y="153.6" font-size="16" text-anchor="middle" fill="#222" font-weight="bold">1. Datos crudos</text>
+<text x="180.0" y="175.6" font-size="16" text-anchor="middle" fill="#222">240 registros</text>
+<text x="180.0" y="197.6" font-size="16" text-anchor="middle" fill="#222">edad exacta, sexo, zona</text>
+<rect x="360" y="110" width="280" height="120" rx="8" fill="#fdf0d9" stroke="#c9730a" stroke-width="2"/>
+<text x="500.0" y="153.6" font-size="16" text-anchor="middle" fill="#222" font-weight="bold">2. Generalizar la edad</text>
+<text x="500.0" y="175.6" font-size="16" text-anchor="middle" fill="#222">tramos de 5 años</text>
+<text x="500.0" y="197.6" font-size="16" text-anchor="middle" fill="#222">22 clases, k = 2</text>
+<rect x="680" y="110" width="280" height="120" rx="8" fill="#eef4fb" stroke="#1f4f9a" stroke-width="2"/>
+<text x="820.0" y="153.6" font-size="16" text-anchor="middle" fill="#222" font-weight="bold">3. Contar clases pequeñas</text>
+<text x="820.0" y="175.6" font-size="16" text-anchor="middle" fill="#222">hay clases de 2 a 4</text>
+<text x="820.0" y="197.6" font-size="16" text-anchor="middle" fill="#222">personas</text>
+<line x1="320" y1="170" x2="358" y2="170" stroke="#333" stroke-width="3"/>
+<polygon points="358,170 346.9,174.7 346.9,165.3" fill="#333"/>
+<line x1="640" y1="170" x2="678" y2="170" stroke="#333" stroke-width="3"/>
+<polygon points="678,170 666.9,174.7 666.9,165.3" fill="#333"/>
+<line x1="820" y1="232" x2="820" y2="318" stroke="#333" stroke-width="3"/>
+<polygon points="820,318 815.3,306.9 824.7,306.9" fill="#333"/>
+<rect x="680" y="320" width="280" height="120" rx="8" fill="#fdf0d9" stroke="#c9730a" stroke-width="2"/>
+<text x="820.0" y="363.6" font-size="16" text-anchor="middle" fill="#222" font-weight="bold">4. Suprimir</text>
+<text x="820.0" y="385.6" font-size="16" text-anchor="middle" fill="#222">clases con menos</text>
+<text x="820.0" y="407.6" font-size="16" text-anchor="middle" fill="#222">de 5 personas</text>
+<rect x="360" y="320" width="280" height="120" rx="8" fill="#e6f4ea" stroke="#2e7d32" stroke-width="2"/>
+<text x="500.0" y="363.6" font-size="16" text-anchor="middle" fill="#222" font-weight="bold">5. Resultado</text>
+<text x="500.0" y="385.6" font-size="16" text-anchor="middle" fill="#222">224 registros quedan</text>
+<text x="500.0" y="407.6" font-size="16" text-anchor="middle" fill="#222">16 se suprimen</text>
+<rect x="40" y="320" width="280" height="120" rx="8" fill="#eef4fb" stroke="#1f4f9a" stroke-width="2"/>
+<text x="180.0" y="363.6" font-size="16" text-anchor="middle" fill="#222" font-weight="bold">6. Revisar diversidad</text>
+<text x="180.0" y="385.6" font-size="16" text-anchor="middle" fill="#222">0 de 16 clases tienen</text>
+<text x="180.0" y="407.6" font-size="16" text-anchor="middle" fill="#222">puntaje alto homogéneo</text>
+<line x1="678" y1="380" x2="642" y2="380" stroke="#333" stroke-width="3"/>
+<polygon points="642,380 653.1,375.3 653.1,384.7" fill="#333"/>
+<line x1="358" y1="380" x2="322" y2="380" stroke="#333" stroke-width="3"/>
+<polygon points="322,380 333.1,375.3 333.1,384.7" fill="#333"/>
+<text x="500" y="490" font-size="16" text-anchor="middle" fill="#444">Menos detalle protege más, pero también deja menos información útil</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#444">k-anonimato: cada combinación visible aparece al menos k veces</text>
+</svg>
