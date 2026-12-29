@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Dos distribuciones de puntuación de cribado y un punto de corte</title>
+<desc>Dos curvas normales. La primera, centrada en 8, corresponde a personas sin necesidad de apoyo; la segunda, centrada en 14, a personas con necesidad. Una línea vertical marca el corte 12. Se solapan, así que cualquier corte deja falsos positivos y falsos negativos. Con el corte 12 la sensibilidad es 0,716 y la especificidad 0,909.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un corte separa, pero nunca del todo</text>
+<line x1="100" y1="480" x2="900" y2="480" stroke="#334155" stroke-width="2"/>
+<polyline fill="none" stroke="#0284c7" stroke-width="4" points="100,471.4 133.3,460.3 166.7,439.4 200,405.2 233.3,356.7 266.7,298.1 300,239.9 333.3,196.3 366.7,180.1 400,196.3 433.3,239.9 466.7,298.1 500,356.7 533.3,405.2 566.7,439.4 600,460.3 633.3,471.4 666.7,476.7 700,478.8 733.3,479.6 766.7,479.9 800,480"/>
+<polyline fill="none" stroke="#ea580c" stroke-width="4" points="100,479.9 133.3,479.7 166.7,479.3 200,478.2 233.3,475.7 266.7,470.6 300,461.1 333.3,445.2 366.7,420.9 400,387.4 433.3,346.2 466.7,302 500,261.7 533.3,233.2 566.7,223 600,233.2 633.3,261.7 666.7,302 700,346.2 733.3,387.4 766.7,420.9 800,445.2 833.3,461.1 866.7,470.6 900,475.7"/>
+<line x1="500" y1="110" x2="500" y2="480" stroke="#0f172a" stroke-width="3" stroke-dasharray="8 6"/>
+<text x="510" y="130" font-size="16" fill="#0f172a" font-weight="bold">Corte 12: se deriva desde aquí</text>
+<text x="366" y="160" font-size="16" text-anchor="middle" fill="#0284c7" font-weight="bold">Sin necesidad (media 8)</text>
+<text x="700" y="210" font-size="16" text-anchor="middle" fill="#ea580c" font-weight="bold">Con necesidad (media 14)</text>
+<text x="100" y="505" font-size="14" text-anchor="middle" fill="#334155">0</text>
+<text x="367" y="505" font-size="14" text-anchor="middle" fill="#334155">8</text>
+<text x="633" y="505" font-size="14" text-anchor="middle" fill="#334155">16</text>
+<text x="900" y="505" font-size="14" text-anchor="middle" fill="#334155">24</text>
+<text x="500" y="532" font-size="16" text-anchor="middle" fill="#475569">Con el corte 12: sensibilidad 0,716 y especificidad 0,909. Puntuaciones ficticias.</text>
+</svg>

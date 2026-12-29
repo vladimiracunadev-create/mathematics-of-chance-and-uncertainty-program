@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Incidencia, recuperación y prevalencia de equilibrio</title>
+<desc>Dos cajas: personas sin el problema y personas con el problema. Una flecha hacia la derecha con incidencia de 0,4 % anual y otra hacia la izquierda con recuperación de 20 % anual. La prevalencia de equilibrio es i dividido por i más r, 1,96 %.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="44" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">La prevalencia es un equilibrio entre quienes entran y quienes salen</text>
+<g stroke="#334155" stroke-width="2">
+<rect x="60" y="150" width="340" height="170" rx="10" fill="#bae6fd"/>
+<rect x="600" y="150" width="340" height="170" rx="10" fill="#fca5a5"/>
+</g>
+<g font-size="22" font-weight="bold" fill="#0f172a" text-anchor="middle">
+<text x="230" y="210">Sin el problema</text><text x="770" y="210">Con el problema</text>
+</g>
+<g font-size="18" fill="#0f172a" text-anchor="middle">
+<text x="230" y="250">98,04 % en equilibrio</text><text x="770" y="250">1,96 % en equilibrio</text>
+</g>
+<g stroke="#334155" stroke-width="4" fill="none">
+<path d="M400 195 H600"/><path d="M590 185 L600 195 L590 205"/>
+<path d="M600 275 H400"/><path d="M410 265 L400 275 L410 285"/>
+</g>
+<g font-size="18" fill="#0f172a" text-anchor="middle">
+<text x="500" y="170">Incidencia i = 0,4 % al año</text>
+<text x="500" y="310">Recuperación r = 20 % al año</text>
+</g>
+<rect x="120" y="380" width="760" height="130" rx="10" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<g font-size="20" fill="#0f172a" text-anchor="middle">
+<text x="500" y="418" font-weight="bold">Prevalencia de equilibrio p = i / (i + r) = 0,004 / 0,204 = 1,96 %</text>
+<text x="500" y="452" font-size="18">Con r = 10 % la misma incidencia da 3,85 %: duración mayor, prevalencia mayor.</text>
+<text x="500" y="484" font-size="18">La simulación de 50 000 personas dio 1,99 % de media entre los años 61 y 120.</text>
+</g>
+</svg>

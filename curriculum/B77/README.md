@@ -3,9 +3,9 @@
 
 # 📘 Bloque 77 — Evaluación predictiva
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 1677 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 1702 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-1677-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-1702-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -114,32 +114,32 @@ Los cuadros azules son datos de entrenamiento, los ámbar son los de prueba y lo
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
 | [B77-C01 — Brier score](B77-C01.md) | ✅ desarrollada | B23, B76 |
-| [B77-C02 — Log loss](B77-C02.md) | 📝 ficha (por desarrollar) | B23, B76 |
-| [B77-C03 — Calibración](B77-C03.md) | 📝 ficha (por desarrollar) | B23, B76 |
-| [B77-C04 — ROC](B77-C04.md) | 📝 ficha (por desarrollar) | B23, B76 |
-| [B77-C05 — Precisión y recall](B77-C05.md) | 📝 ficha (por desarrollar) | B23, B76 |
-| [B77-C06 — MAE](B77-C06.md) | 📝 ficha (por desarrollar) | B23, B76 |
-| [B77-C07 — RMSE](B77-C07.md) | 📝 ficha (por desarrollar) | B23, B76 |
+| [B77-C02 — Log loss](B77-C02.md) | ✅ desarrollada | B23, B76 |
+| [B77-C03 — Calibración](B77-C03.md) | ✅ desarrollada | B23, B76 |
+| [B77-C04 — ROC](B77-C04.md) | ✅ desarrollada | B23, B76 |
+| [B77-C05 — Precisión y recall](B77-C05.md) | ✅ desarrollada | B23, B76 |
+| [B77-C06 — MAE](B77-C06.md) | ✅ desarrollada | B23, B76 |
+| [B77-C07 — RMSE](B77-C07.md) | ✅ desarrollada | B23, B76 |
 | [B77-C08 — Backtesting temporal](B77-C08.md) | 📝 ficha (por desarrollar) | B23, B76 |
-| [B77-C09 — Fuga de datos](B77-C09.md) | 📝 ficha (por desarrollar) | B23, B76 |
-| [B77-C10 — Pruebas de permutación](B77-C10.md) | 📝 ficha (por desarrollar) | B23, B76 |
-| [B77-C11 — Separación temporal y por grupos](B77-C11.md) | 📝 ficha (por desarrollar) | B23, B76 |
-| [B77-C12 — Validación cruzada anidada](B77-C12.md) | 📝 ficha (por desarrollar) | B23, B76 |
-| [B77-C13 — Rolling origin](B77-C13.md) | 📝 ficha (por desarrollar) | B23, B76 |
+| [B77-C09 — Fuga de datos](B77-C09.md) | ✅ desarrollada | B23, B76 |
+| [B77-C10 — Pruebas de permutación](B77-C10.md) | ✅ desarrollada | B23, B76 |
+| [B77-C11 — Separación temporal y por grupos](B77-C11.md) | ✅ desarrollada | B23, B76 |
+| [B77-C12 — Validación cruzada anidada](B77-C12.md) | ✅ desarrollada | B23, B76 |
+| [B77-C13 — Rolling origin](B77-C13.md) | ✅ desarrollada | B23, B76 |
 | [B77-C14 — Métricas de clasificación multiclase](B77-C14.md) | 📝 ficha (por desarrollar) | B23, B76 |
 | [B77-C15 — PR-AUC y clases raras](B77-C15.md) | 📝 ficha (por desarrollar) | B23, B76 |
 | [B77-C16 — Curvas de calibración](B77-C16.md) | 📝 ficha (por desarrollar) | B23, B76 |
-| [B77-C17 — Brier y descomposición](B77-C17.md) | 📝 ficha (por desarrollar) | B23, B76 |
-| [B77-C18 — Log loss y reglas propias](B77-C18.md) | 📝 ficha (por desarrollar) | B23, B76 |
-| [B77-C19 — Intervalos de predicción](B77-C19.md) | 📝 ficha (por desarrollar) | B23, B76 |
-| [B77-C20 — Evaluación de ranking](B77-C20.md) | 📝 ficha (por desarrollar) | B23, B76 |
-| [B77-C21 — Errores por subgrupos](B77-C21.md) | 📝 ficha (por desarrollar) | B23, B76 |
+| [B77-C17 — Brier y descomposición](B77-C17.md) | ✅ desarrollada | B23, B76 |
+| [B77-C18 — Log loss y reglas propias](B77-C18.md) | ✅ desarrollada | B23, B76 |
+| [B77-C19 — Intervalos de predicción](B77-C19.md) | ✅ desarrollada | B23, B76 |
+| [B77-C20 — Evaluación de ranking](B77-C20.md) | ✅ desarrollada | B23, B76 |
+| [B77-C21 — Errores por subgrupos](B77-C21.md) | ✅ desarrollada | B23, B76 |
 | [B77-C22 — Comparación estadística de modelos](B77-C22.md) | 📝 ficha (por desarrollar) | B23, B76 |
 | [B77-C23 — Incertidumbre de métricas](B77-C23.md) | 📝 ficha (por desarrollar) | B23, B76 |
-| [B77-C24 — Fuga de etiquetas y variables posteriores](B77-C24.md) | 📝 ficha (por desarrollar) | B23, B76 |
-| [B77-C25 — Overfitting de hiperparámetros](B77-C25.md) | 📝 ficha (por desarrollar) | B23, B76 |
-| [B77-C26 — Validación externa](B77-C26.md) | 📝 ficha (por desarrollar) | B23, B76 |
-| [B77-C27 — Monitoreo de deriva](B77-C27.md) | 📝 ficha (por desarrollar) | B23, B76 |
+| [B77-C24 — Fuga de etiquetas y variables posteriores](B77-C24.md) | ✅ desarrollada | B23, B76 |
+| [B77-C25 — Overfitting de hiperparámetros](B77-C25.md) | ✅ desarrollada | B23, B76 |
+| [B77-C26 — Validación externa](B77-C26.md) | ✅ desarrollada | B23, B76 |
+| [B77-C27 — Monitoreo de deriva](B77-C27.md) | ✅ desarrollada | B23, B76 |
 | [B77-C28 — Pruebas negativas y baseline](B77-C28.md) | 📝 ficha (por desarrollar) | B23, B76 |
 | [B77-C29 — Reporte reproducible de resultados](B77-C29.md) | 📝 ficha (por desarrollar) | B23, B76 |
 <!-- clases:fin -->

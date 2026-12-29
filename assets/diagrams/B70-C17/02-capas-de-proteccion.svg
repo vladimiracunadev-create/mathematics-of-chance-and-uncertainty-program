@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Tres capas de protección y la probabilidad de que todas fallen</title>
+<desc>Tres cajas en serie con probabilidades de fallo de 30 %, 20 % y 25 %. Si fallan de forma independiente, la probabilidad de que fallen las tres es 1,5 %. Si una parte de los casos es difícil para todas las capas, sube a 2,03 % con 30 % de casos difíciles y a 3,05 % con 60 %.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="44" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Varias capas ayudan, pero menos si fallan por la misma razón</text>
+<g stroke="#334155" stroke-width="2">
+<rect x="60" y="110" width="240" height="140" rx="10" fill="#bae6fd"/>
+<rect x="380" y="110" width="240" height="140" rx="10" fill="#bae6fd"/>
+<rect x="700" y="110" width="240" height="140" rx="10" fill="#bae6fd"/>
+</g>
+<g font-size="20" font-weight="bold" fill="#0f172a" text-anchor="middle">
+<text x="180" y="155">Capa 1</text><text x="500" y="155">Capa 2</text><text x="820" y="155">Capa 3</text>
+</g>
+<g font-size="18" fill="#0f172a" text-anchor="middle">
+<text x="180" y="190">Identificación en</text><text x="180" y="214">el primer contacto</text>
+<text x="500" y="190">Verificación y</text><text x="500" y="214">límites de acceso</text>
+<text x="820" y="190">Revisión posterior</text><text x="820" y="214">y derivación</text>
+</g>
+<g stroke="#334155" stroke-width="3" fill="none">
+<path d="M300 180 H380"/><path d="M370 172 L380 180 L370 188"/>
+<path d="M620 180 H700"/><path d="M690 172 L700 180 L690 188"/>
+</g>
+<g font-size="18" font-weight="bold" fill="#b91c1c" text-anchor="middle">
+<text x="180" y="278">falla 30 %</text><text x="500" y="278">falla 20 %</text><text x="820" y="278">falla 25 %</text>
+</g>
+<rect x="60" y="320" width="880" height="190" rx="10" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<g font-size="20" fill="#0f172a">
+<text x="90" y="360" font-weight="bold">Probabilidad de que fallen las tres capas</text>
+<text x="90" y="400" font-size="18">Independientes: 0,30 · 0,20 · 0,25 = 1,50 %</text>
+<text x="90" y="436" font-size="18">Con 30 % de casos difíciles para todas las capas: 2,03 %</text>
+<text x="90" y="472" font-size="18">Con 60 % de casos difíciles para todas las capas: 3,05 %</text>
+<text x="90" y="500" font-size="16">El fallo medio de cada capa se mantiene igual en los tres cálculos.</text>
+</g>
+</svg>

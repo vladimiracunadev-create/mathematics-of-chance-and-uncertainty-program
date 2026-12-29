@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Confusión: una razón de odds cruda de 3,3 que desaparece al separar por estratos</title>
+<desc>Tres paneles. Estrato de riesgo alto: 20 % de casos entre expuestos y 20 % entre no expuestos. Estrato de riesgo bajo: 2 % y 2 %. Datos agregados: 16,4 % entre expuestos y 5,6 % entre no expuestos, con razón de odds cruda 3,307.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="44" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Al juntar los estratos aparece una asociación que no existe dentro de ellos</text>
+<g stroke="#334155" stroke-width="2" fill="#ffffff">
+<rect x="20" y="90" width="300" height="400" rx="8"/>
+<rect x="350" y="90" width="300" height="400" rx="8"/>
+<rect x="680" y="90" width="300" height="400" rx="8" fill="#fef3c7"/>
+</g>
+<g font-size="18" font-weight="bold" fill="#0f172a" text-anchor="middle">
+<text x="170" y="125">Riesgo alto</text><text x="500" y="125">Riesgo bajo</text><text x="830" y="125">Datos agregados</text>
+</g>
+<g stroke="#334155" stroke-width="2">
+<rect x="60" y="270" width="90" height="140" fill="#fca5a5"/>
+<rect x="190" y="270" width="90" height="140" fill="#7dd3fc"/>
+<rect x="390" y="396" width="90" height="14" fill="#fca5a5"/>
+<rect x="520" y="396" width="90" height="14" fill="#7dd3fc"/>
+<rect x="720" y="295" width="90" height="115" fill="#fca5a5"/>
+<rect x="850" y="371" width="90" height="39" fill="#7dd3fc"/>
+</g>
+<g font-size="18" font-weight="bold" fill="#0f172a" text-anchor="middle">
+<text x="105" y="258">20 %</text><text x="235" y="258">20 %</text>
+<text x="435" y="384">2 %</text><text x="565" y="384">2 %</text>
+<text x="765" y="283">16,4 %</text><text x="895" y="359">5,6 %</text>
+</g>
+<g font-size="16" fill="#0f172a" text-anchor="middle">
+<text x="105" y="436">Expuestos</text><text x="235" y="436">No expuestos</text>
+<text x="435" y="436">Expuestos</text><text x="565" y="436">No expuestos</text>
+<text x="765" y="436">Expuestos</text><text x="895" y="436">No expuestos</text>
+<text x="170" y="466">OR = 1,000</text><text x="500" y="466">OR = 1,000</text><text x="830" y="466">OR crudo = 3,307</text>
+<text x="170" y="160">800 de 1000 expuestos</text><text x="500" y="160">200 de 1000 expuestos</text>
+<text x="830" y="160">1000 expuestos y 1000 no</text>
+<text x="170" y="184">200 no expuestos</text><text x="500" y="184">800 no expuestos</text>
+</g>
+<text x="500" y="530" font-size="18" text-anchor="middle" fill="#0f172a">El riesgo de base reparte desigual a los expuestos y confunde la comparación.</text>
+</svg>

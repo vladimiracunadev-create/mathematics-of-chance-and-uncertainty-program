@@ -3,9 +3,9 @@
 
 # 📘 Bloque 78 — IA avanzada
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 1677 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 1702 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-1677-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-1702-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -115,23 +115,23 @@ Las clases se numeran de forma consecutiva, de C01 a C28, en el mismo orden en q
 <!-- clases:inicio -->
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
-| [B78-C01 — Redes neuronales](B78-C01.md) | 📝 ficha (por desarrollar) | B76, B77 |
-| [B78-C02 — Transformers](B78-C02.md) | 📝 ficha (por desarrollar) | B76, B77 |
-| [B78-C03 — Embeddings](B78-C03.md) | 📝 ficha (por desarrollar) | B76, B77 |
-| [B78-C04 — Series temporales](B78-C04.md) | 📝 ficha (por desarrollar) | B76, B77 |
+| [B78-C01 — Redes neuronales](B78-C01.md) | ✅ desarrollada | B76, B77 |
+| [B78-C02 — Transformers](B78-C02.md) | ✅ desarrollada | B76, B77 |
+| [B78-C03 — Embeddings](B78-C03.md) | ✅ desarrollada | B76, B77 |
+| [B78-C04 — Series temporales](B78-C04.md) | ✅ desarrollada | B76, B77 |
 | [B78-C05 — AutoML](B78-C05.md) | 📝 ficha (por desarrollar) | B76, B77 |
 | [B78-C06 — Ensembles](B78-C06.md) | 📝 ficha (por desarrollar) | B76, B77 |
 | [B78-C07 — Transferencia](B78-C07.md) | 📝 ficha (por desarrollar) | B76, B77 |
-| [B78-C08 — Deriva](B78-C08.md) | 📝 ficha (por desarrollar) | B76, B77 |
-| [B78-C09 — Explicabilidad](B78-C09.md) | 📝 ficha (por desarrollar) | B76, B77 |
-| [B78-C10 — Costo computacional](B78-C10.md) | 📝 ficha (por desarrollar) | B76, B77 |
+| [B78-C08 — Deriva](B78-C08.md) | ✅ desarrollada | B76, B77 |
+| [B78-C09 — Explicabilidad](B78-C09.md) | ✅ desarrollada | B76, B77 |
+| [B78-C10 — Costo computacional](B78-C10.md) | ✅ desarrollada | B76, B77 |
 | [B78-C11 — Perceptrón y redes multicapa](B78-C11.md) | 📝 ficha (por desarrollar) | B76, B77 |
 | [B78-C12 — Retropropagación y optimización](B78-C12.md) | 📝 ficha (por desarrollar) | B76, B77 |
 | [B78-C13 — Regularización en redes](B78-C13.md) | 📝 ficha (por desarrollar) | B76, B77 |
 | [B78-C14 — CNN y datos estructurados](B78-C14.md) | 📝 ficha (por desarrollar) | B76, B77 |
-| [B78-C15 — RNN y LSTM](B78-C15.md) | 📝 ficha (por desarrollar) | B76, B77 |
-| [B78-C16 — Atención y Transformers](B78-C16.md) | 📝 ficha (por desarrollar) | B76, B77 |
-| [B78-C17 — Embeddings y representación](B78-C17.md) | 📝 ficha (por desarrollar) | B76, B77 |
+| [B78-C15 — RNN y LSTM](B78-C15.md) | ✅ desarrollada | B76, B77 |
+| [B78-C16 — Atención y Transformers](B78-C16.md) | ✅ desarrollada | B76, B77 |
+| [B78-C17 — Embeddings y representación](B78-C17.md) | ✅ desarrollada | B76, B77 |
 | [B78-C18 — Modelos de series temporales](B78-C18.md) | 📝 ficha (por desarrollar) | B76, B77 |
 | [B78-C19 — ARIMA y baselines clásicos](B78-C19.md) | 📝 ficha (por desarrollar) | B76, B77 |
 | [B78-C20 — Estacionalidad y cambios de régimen](B78-C20.md) | 📝 ficha (por desarrollar) | B76, B77 |
