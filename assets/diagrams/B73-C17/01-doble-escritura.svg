@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Doble escritura: dos órdenes y tres puntos de caída cada uno</title>
+<desc>Dos líneas de tiempo. En la primera se confirma el cambio y luego se publica el mensaje. En la segunda se publica y luego se confirma. En ambas hay tres puntos de caída posibles; el intermedio deja el sistema incoherente: un cambio sin aviso en la primera y un aviso sin cambio en la segunda.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cambiar el orden mueve el fallo, no lo quita</text>
+<text x="40" y="82" font-size="19" fill="#0f172a" font-weight="bold">Confirmar y luego publicar</text>
+<rect x="150" y="100" width="260" height="60" fill="#dcfce7" stroke="#166534" stroke-width="2"/>
+<text x="280" y="137" font-size="18" text-anchor="middle" fill="#0f172a">commit en la base</text>
+<rect x="500" y="100" width="260" height="60" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="630" y="137" font-size="18" text-anchor="middle" fill="#0f172a">publica el mensaje</text>
+<text x="80" y="190" font-size="26" text-anchor="middle" fill="#475569" font-weight="bold">✕1</text>
+<text x="455" y="190" font-size="26" text-anchor="middle" fill="#b91c1c" font-weight="bold">✕2</text>
+<text x="830" y="190" font-size="26" text-anchor="middle" fill="#475569" font-weight="bold">✕3</text>
+<text x="80" y="222" font-size="16" text-anchor="middle" fill="#0f172a">nada pasó</text>
+<text x="455" y="222" font-size="17" text-anchor="middle" fill="#b91c1c" font-weight="bold">cambio sin aviso</text>
+<text x="830" y="222" font-size="16" text-anchor="middle" fill="#0f172a">todo hecho</text>
+<line x1="40" y1="238" x2="960" y2="238" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="40" y="282" font-size="19" fill="#0f172a" font-weight="bold">Publicar y luego confirmar</text>
+<rect x="150" y="300" width="260" height="60" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="280" y="337" font-size="18" text-anchor="middle" fill="#0f172a">publica el mensaje</text>
+<rect x="500" y="300" width="260" height="60" fill="#dcfce7" stroke="#166534" stroke-width="2"/>
+<text x="630" y="337" font-size="18" text-anchor="middle" fill="#0f172a">commit en la base</text>
+<text x="80" y="390" font-size="26" text-anchor="middle" fill="#475569" font-weight="bold">✕1</text>
+<text x="455" y="390" font-size="26" text-anchor="middle" fill="#b91c1c" font-weight="bold">✕2</text>
+<text x="830" y="390" font-size="26" text-anchor="middle" fill="#475569" font-weight="bold">✕3</text>
+<text x="80" y="422" font-size="16" text-anchor="middle" fill="#0f172a">nada pasó</text>
+<text x="455" y="422" font-size="17" text-anchor="middle" fill="#b91c1c" font-weight="bold">aviso sin cambio</text>
+<text x="830" y="422" font-size="16" text-anchor="middle" fill="#0f172a">todo hecho</text>
+<rect x="40" y="460" width="920" height="80" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="500" y="492" font-size="18" text-anchor="middle" fill="#0f172a">Tres puntos de caída por orden; en cada uno, el del medio es incoherente.</text>
+<text x="500" y="520" font-size="17" text-anchor="middle" fill="#0f172a">No hay transacción única que abarque la base y el canal.</text>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Puntos de corte de una transferencia con y sin transacción</title>
+<desc>Dos líneas de tiempo con las cuatro órdenes de la transferencia: débito, asiento negativo, crédito y asiento positivo. La banda superior, sin transacción, muestra que un corte tras una, dos o tres órdenes deja el total en un valor intermedio. La banda inferior, con transacción, muestra que todo corte antes del commit vuelve al estado inicial con total 80000.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cinco puntos de corte, dos finales posibles</text>
+<text x="40" y="95" font-size="19" fill="#0f172a" font-weight="bold">Sin transacción</text>
+<rect x="60" y="110" width="170" height="60" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+<text x="145" y="146" font-size="17" text-anchor="middle" fill="#0f172a">1 débito de A</text>
+<rect x="250" y="110" width="170" height="60" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+<text x="335" y="146" font-size="17" text-anchor="middle" fill="#0f172a">2 asiento -12000</text>
+<rect x="440" y="110" width="170" height="60" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+<text x="525" y="146" font-size="17" text-anchor="middle" fill="#0f172a">3 crédito a B</text>
+<rect x="630" y="110" width="170" height="60" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+<text x="715" y="146" font-size="17" text-anchor="middle" fill="#0f172a">4 asiento +12000</text>
+<text x="240" y="200" font-size="22" text-anchor="middle" fill="#b91c1c" font-weight="bold">✂</text>
+<text x="430" y="200" font-size="22" text-anchor="middle" fill="#b91c1c" font-weight="bold">✂</text>
+<text x="620" y="200" font-size="22" text-anchor="middle" fill="#b91c1c" font-weight="bold">✂</text>
+<text x="240" y="228" font-size="16" text-anchor="middle" fill="#0f172a">total 68000</text>
+<text x="430" y="228" font-size="16" text-anchor="middle" fill="#0f172a">total 68000</text>
+<text x="620" y="228" font-size="16" text-anchor="middle" fill="#0f172a">total 80000</text>
+<text x="880" y="140" font-size="17" text-anchor="middle" fill="#0f172a">Estados a</text>
+<text x="880" y="162" font-size="17" text-anchor="middle" fill="#0f172a">medias: 3</text>
+<line x1="40" y1="260" x2="960" y2="260" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="40" y="300" font-size="19" fill="#0f172a" font-weight="bold">Con transacción</text>
+<rect x="60" y="315" width="170" height="60" fill="#dcfce7" stroke="#166534" stroke-width="2"/>
+<text x="145" y="351" font-size="17" text-anchor="middle" fill="#0f172a">1 débito de A</text>
+<rect x="250" y="315" width="170" height="60" fill="#dcfce7" stroke="#166534" stroke-width="2"/>
+<text x="335" y="351" font-size="17" text-anchor="middle" fill="#0f172a">2 asiento -12000</text>
+<rect x="440" y="315" width="170" height="60" fill="#dcfce7" stroke="#166534" stroke-width="2"/>
+<text x="525" y="351" font-size="17" text-anchor="middle" fill="#0f172a">3 crédito a B</text>
+<rect x="630" y="315" width="170" height="60" fill="#dcfce7" stroke="#166534" stroke-width="2"/>
+<text x="715" y="351" font-size="17" text-anchor="middle" fill="#0f172a">4 asiento +12000</text>
+<line x1="830" y1="300" x2="830" y2="395" stroke="#0f172a" stroke-width="6"/>
+<text x="830" y="420" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">commit</text>
+<text x="400" y="420" font-size="17" text-anchor="middle" fill="#0f172a">cualquier corte antes del commit: rollback al estado inicial, total 80000</text>
+<rect x="40" y="450" width="920" height="90" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="500" y="482" font-size="18" text-anchor="middle" fill="#0f172a">Una operación de n órdenes tiene n+1 puntos de corte y n-1 estados a medias.</text>
+<text x="500" y="512" font-size="18" text-anchor="middle" fill="#0f172a">La transacción reduce los finales observables a dos: el de antes o el de después.</text>
+</svg>

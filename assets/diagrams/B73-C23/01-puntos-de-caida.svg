@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Puntos de caída de una transferencia con registro de intenciones</title>
+<desc>Cinco operaciones consecutivas: dos registros de actualización, el registro de confirmación y dos escrituras de datos. Una caída antes de la confirmación deja la transferencia en nada; después, la recuperación la completa.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Una transferencia de 300 en cinco operaciones</text>
+<rect x="30" y="80" width="170" height="90" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="115" y="108" font-size="16" text-anchor="middle" font-weight="bold" fill="#0f172a">Operación 0</text>
+<text x="115" y="134" font-size="16" text-anchor="middle" fill="#0f172a">anota A baja a 700</text>
+<text x="115" y="156" font-size="16" text-anchor="middle" fill="#334155">(en el registro)</text>
+<rect x="215" y="80" width="170" height="90" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="300" y="108" font-size="16" text-anchor="middle" font-weight="bold" fill="#0f172a">Operación 1</text>
+<text x="300" y="134" font-size="16" text-anchor="middle" fill="#0f172a">anota B sube a 1300</text>
+<text x="300" y="156" font-size="16" text-anchor="middle" fill="#334155">(en el registro)</text>
+<rect x="400" y="80" width="170" height="90" fill="#fde68a" stroke="#334155" stroke-width="3"/>
+<text x="485" y="108" font-size="16" text-anchor="middle" font-weight="bold" fill="#0f172a">Operación 2</text>
+<text x="485" y="134" font-size="16" text-anchor="middle" fill="#0f172a">anota CONFIRMADA</text>
+<text x="485" y="156" font-size="16" text-anchor="middle" fill="#334155">(en el registro)</text>
+<rect x="585" y="80" width="170" height="90" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="670" y="108" font-size="16" text-anchor="middle" font-weight="bold" fill="#0f172a">Operación 3</text>
+<text x="670" y="134" font-size="16" text-anchor="middle" fill="#0f172a">escribe A = 700</text>
+<text x="670" y="156" font-size="16" text-anchor="middle" fill="#334155">(en los datos)</text>
+<rect x="770" y="80" width="200" height="90" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="870" y="108" font-size="16" text-anchor="middle" font-weight="bold" fill="#0f172a">Operación 4</text>
+<text x="870" y="134" font-size="16" text-anchor="middle" fill="#0f172a">escribe B = 1300</text>
+<text x="870" y="156" font-size="16" text-anchor="middle" fill="#334155">(en los datos)</text>
+<line x1="578" y1="60" x2="578" y2="180" stroke="#b91c1c" stroke-width="3" stroke-dasharray="10 5"/>
+<text x="578" y="205" font-size="16" text-anchor="middle" fill="#7f1d1d">momento de la confirmación</text>
+<rect x="30" y="230" width="535" height="110" fill="#fecaca" stroke="#334155"/>
+<text x="297" y="262" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">Caída antes de la confirmación (puntos 0, 1, 2)</text>
+<text x="297" y="292" font-size="16" text-anchor="middle" fill="#0f172a">Al recuperar no hay CONFIRMADA: se ignora lo anotado.</text>
+<text x="297" y="318" font-size="16" text-anchor="middle" fill="#0f172a">Estado: nada. El cliente no recibió aviso.</text>
+<rect x="590" y="230" width="380" height="110" fill="#bbf7d0" stroke="#334155"/>
+<text x="780" y="262" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">Caída después (puntos 3, 4, 5)</text>
+<text x="780" y="292" font-size="16" text-anchor="middle" fill="#0f172a">Al recuperar se rehace lo anotado.</text>
+<text x="780" y="318" font-size="16" text-anchor="middle" fill="#0f172a">Estado: completa. Ya había aviso.</text>
+<rect x="30" y="380" width="940" height="140" fill="#dbeafe" stroke="#334155"/>
+<text x="500" y="412" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">Sin registro, las dos escrituras de datos son lo único que hay</text>
+<text x="500" y="442" font-size="16" text-anchor="middle" fill="#0f172a">Una caída entre ambas deja A en 700 y B en 1000: el total pasa de 4000 a 3700.</text>
+<text x="500" y="468" font-size="16" text-anchor="middle" fill="#0f172a">Con registro, ese estado intermedio no puede ser el que sobrevive.</text>
+<text x="500" y="500" font-size="16" text-anchor="middle" fill="#334155">Cuentas y saldos sintéticos de práctica.</text>
+</svg>

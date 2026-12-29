@@ -3,9 +3,9 @@
 
 # 📘 Bloque 80 — Agentes de investigación
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 1753 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 1778 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-1753-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-1778-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -144,7 +144,7 @@ En esa figura el recuadro de la izquierda enumera qué guarda cada fragmento: ve
 | [B80-C18 — Memoria documental versionada](B80-C18.md) | ✅ desarrollada | B71, B72, B76 |
 | [B80-C19 — Validación de salidas](B80-C19.md) | ✅ desarrollada | B71, B72, B76 |
 | [B80-C20 — Agentes críticos independientes](B80-C20.md) | ✅ desarrollada | B71, B72, B76 |
-| [B80-C21 — Inyección de instrucciones y fuentes no confiables](B80-C21.md) | 📝 ficha (por desarrollar) | B71, B72, B76 |
+| [B80-C21 — Inyección de instrucciones y fuentes no confiables](B80-C21.md) | ✅ desarrollada | B71, B72, B76 |
 | [B80-C22 — Presupuesto de tokens y recursos](B80-C22.md) | ✅ desarrollada | B71, B72, B76 |
 | [B80-C23 — Evaluación de tareas](B80-C23.md) | ✅ desarrollada | B71, B72, B76 |
 | [B80-C24 — Pruebas de fallos](B80-C24.md) | ✅ desarrollada | B71, B72, B76 |

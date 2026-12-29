@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Corregir un error con un contraasiento en lugar de borrar</title>
+<desc>Línea de tiempo con tres momentos. Primero los saldos de A y B son 41000 y 39000. Luego una transferencia por error de 5000 deja 36000 y 44000. Finalmente un contraasiento de 5000 devuelve 41000 y 39000, y la historia conserva los cuatro asientos adicionales.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Se corrige añadiendo, no borrando</text>
+<line x1="70" y1="120" x2="930" y2="120" stroke="#334155" stroke-width="3"/>
+<circle cx="170" cy="120" r="14" fill="#38bdf8" stroke="#0369a1" stroke-width="2"/>
+<circle cx="500" cy="120" r="14" fill="#f87171" stroke="#b91c1c" stroke-width="2"/>
+<circle cx="830" cy="120" r="14" fill="#4ade80" stroke="#166534" stroke-width="2"/>
+<text x="170" y="165" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">1. Estado correcto</text>
+<text x="500" y="165" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">2. Entra un error</text>
+<text x="830" y="165" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">3. Se corrige</text>
+<rect x="50" y="195" width="240" height="120" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="170" y="235" font-size="20" text-anchor="middle" fill="#0f172a">A = 41000</text>
+<text x="170" y="270" font-size="20" text-anchor="middle" fill="#0f172a">B = 39000</text>
+<text x="170" y="302" font-size="17" text-anchor="middle" fill="#0f172a">total 80000</text>
+<rect x="380" y="195" width="240" height="120" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+<text x="500" y="235" font-size="20" text-anchor="middle" fill="#0f172a">A = 36000</text>
+<text x="500" y="270" font-size="20" text-anchor="middle" fill="#0f172a">B = 44000</text>
+<text x="500" y="302" font-size="17" text-anchor="middle" fill="#0f172a">total 80000</text>
+<rect x="710" y="195" width="240" height="120" fill="#dcfce7" stroke="#166534" stroke-width="2"/>
+<text x="830" y="235" font-size="20" text-anchor="middle" fill="#0f172a">A = 41000</text>
+<text x="830" y="270" font-size="20" text-anchor="middle" fill="#0f172a">B = 39000</text>
+<text x="830" y="302" font-size="17" text-anchor="middle" fill="#0f172a">total 80000</text>
+<text x="335" y="222" font-size="17" text-anchor="middle" fill="#0f172a">asientos</text>
+<text x="335" y="243" font-size="17" text-anchor="middle" fill="#0f172a">7 y 8</text>
+<line x1="295" y1="255" x2="375" y2="255" stroke="#0f172a" stroke-width="2.5"/>
+<polygon points="375,247 390,255 375,263" fill="#0f172a"/>
+<text x="665" y="222" font-size="17" text-anchor="middle" fill="#0f172a">asientos</text>
+<text x="665" y="243" font-size="17" text-anchor="middle" fill="#0f172a">9 y 10</text>
+<line x1="625" y1="255" x2="705" y2="255" stroke="#0f172a" stroke-width="2.5"/>
+<polygon points="705,247 720,255 705,263" fill="#0f172a"/>
+<rect x="50" y="360" width="900" height="160" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="500" y="397" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">Lo que queda en el libro después del paso 3</text>
+<text x="500" y="432" font-size="18" text-anchor="middle" fill="#0f172a">7: A -5000 y 8: B +5000 (la transferencia por error)</text>
+<text x="500" y="462" font-size="18" text-anchor="middle" fill="#0f172a">9: B -5000 y 10: A +5000 (el contraasiento que la anula)</text>
+<text x="500" y="500" font-size="18" text-anchor="middle" fill="#334155">Los saldos vuelven, pero el error y su corrección quedan a la vista.</text>
+</svg>

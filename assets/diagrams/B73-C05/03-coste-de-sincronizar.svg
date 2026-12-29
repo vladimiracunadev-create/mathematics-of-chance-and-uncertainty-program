@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Sincronizar en cada commit frente a sincronizar una vez por lote</title>
+<desc>Dos barras horizontales para cien transferencias. Sincronizar en cada confirmación cuesta 100 sincronizaciones. Sincronizar una vez por lote cuesta 1. Debajo, dos cajas con el compromiso: en el primer caso cada cliente recibe la confirmación tras su propio fsync; en el segundo, nadie debe recibir confirmación hasta que el lote se sincronice, y un corte antes pierde todo el lote.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cien transferencias: cuántas veces se fuerza el disco</text>
+<text x="40" y="115" font-size="19" fill="#0f172a" font-weight="bold">Una por commit</text>
+<rect x="260" y="85" width="640" height="50" fill="#f87171" stroke="#7f1d1d" stroke-width="1.5"/>
+<text x="580" y="119" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">100 sincronizaciones</text>
+<text x="40" y="200" font-size="19" fill="#0f172a" font-weight="bold">Una por lote</text>
+<rect x="260" y="170" width="6" height="50" fill="#38bdf8" stroke="#0369a1" stroke-width="1.5"/>
+<text x="285" y="204" font-size="22" fill="#0f172a" font-weight="bold">1 sincronización</text>
+<text x="500" y="262" font-size="17" text-anchor="middle" fill="#334155">Las dos formas dejan en el registro las mismas 100 transacciones completas.</text>
+<rect x="30" y="295" width="450" height="230" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+<text x="255" y="327" font-size="19" text-anchor="middle" fill="#7f1d1d" font-weight="bold">Sincronizar en cada commit</text>
+<text x="255" y="365" font-size="17" text-anchor="middle" fill="#0f172a">Cada cliente recibe «confirmado»</text>
+<text x="255" y="389" font-size="17" text-anchor="middle" fill="#0f172a">justo después de su propia sincronización.</text>
+<text x="255" y="429" font-size="17" text-anchor="middle" fill="#0f172a">Un corte pierde como mucho la</text>
+<text x="255" y="453" font-size="17" text-anchor="middle" fill="#0f172a">transacción en vuelo.</text>
+<text x="255" y="493" font-size="17" text-anchor="middle" fill="#7f1d1d">Coste: la espera se paga cien veces.</text>
+<rect x="520" y="295" width="450" height="230" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="745" y="327" font-size="19" text-anchor="middle" fill="#0c4a6e" font-weight="bold">Sincronizar una vez por lote</text>
+<text x="745" y="365" font-size="17" text-anchor="middle" fill="#0f172a">Nadie recibe «confirmado» hasta</text>
+<text x="745" y="389" font-size="17" text-anchor="middle" fill="#0f172a">que la sincronización del lote termine.</text>
+<text x="745" y="429" font-size="17" text-anchor="middle" fill="#0f172a">Un corte antes pierde el lote entero,</text>
+<text x="745" y="453" font-size="17" text-anchor="middle" fill="#0f172a">pero a nadie se le prometió nada.</text>
+<text x="745" y="493" font-size="17" text-anchor="middle" fill="#0c4a6e">Coste: más espera para cada cliente.</text>
+</svg>

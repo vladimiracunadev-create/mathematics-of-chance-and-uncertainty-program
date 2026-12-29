@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Las cuatro propiedades ACID alrededor de una transferencia</title>
+<desc>En el centro, una transferencia sintética de 12000 de la cuenta A a la B con total 80000. A su alrededor, cuatro cajas: atomicidad, consistencia, durabilidad y aislamiento, cada una con la pregunta a la que responde y el mecanismo que la cumple. Una franja inferior indica que atomicidad y durabilidad comparten la bitácora.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cuatro preguntas sobre la misma transferencia</text>
+<line x1="450" y1="150" x2="400" y2="215" stroke="#475569" stroke-width="2"/>
+<line x1="550" y1="150" x2="600" y2="215" stroke="#475569" stroke-width="2"/>
+<line x1="450" y1="410" x2="400" y2="345" stroke="#475569" stroke-width="2"/>
+<line x1="550" y1="410" x2="600" y2="345" stroke="#475569" stroke-width="2"/>
+<rect x="30" y="70" width="420" height="120" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="240" y="102" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">A · Atomicidad</text>
+<text x="240" y="132" font-size="17" text-anchor="middle" fill="#0f172a">¿Y si falla a la mitad?</text>
+<text x="240" y="160" font-size="17" text-anchor="middle" fill="#0f172a">Todo o nada: commit o rollback</text>
+<rect x="550" y="70" width="420" height="120" fill="#dcfce7" stroke="#166534" stroke-width="2"/>
+<text x="760" y="102" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">C · Consistencia</text>
+<text x="760" y="132" font-size="17" text-anchor="middle" fill="#0f172a">¿Y si rompe una regla?</text>
+<text x="760" y="160" font-size="17" text-anchor="middle" fill="#0f172a">Restricciones: motor y aplicación</text>
+<rect x="350" y="215" width="300" height="130" fill="#e0f2fe" stroke="#0369a1" stroke-width="3" stroke-dasharray="8 5"/>
+<text x="500" y="245" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Transferencia</text>
+<text x="500" y="275" font-size="18" text-anchor="middle" fill="#0f172a">A: -12000   B: +12000</text>
+<text x="500" y="303" font-size="18" text-anchor="middle" fill="#0f172a">suma de los asientos: 0</text>
+<text x="500" y="331" font-size="18" text-anchor="middle" fill="#0f172a">total del sistema: 80000</text>
+<rect x="30" y="370" width="420" height="120" fill="#fce7f3" stroke="#be185d" stroke-width="2"/>
+<text x="240" y="402" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">D · Durabilidad</text>
+<text x="240" y="432" font-size="17" text-anchor="middle" fill="#0f172a">¿Y si se cae tras confirmar?</text>
+<text x="240" y="460" font-size="17" text-anchor="middle" fill="#0f172a">Bitácora volcada antes de responder</text>
+<rect x="550" y="370" width="420" height="120" fill="#ede9fe" stroke="#6d28d9" stroke-width="2"/>
+<text x="760" y="402" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">I · Aislamiento</text>
+<text x="760" y="432" font-size="17" text-anchor="middle" fill="#0f172a">¿Y si otro trabaja a la vez?</text>
+<text x="760" y="460" font-size="17" text-anchor="middle" fill="#0f172a">Nadie ve lo no confirmado</text>
+<rect x="30" y="505" width="940" height="42" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="500" y="532" font-size="17" text-anchor="middle" fill="#0f172a">Atomicidad y durabilidad comparten la bitácora; la consistencia es un acuerdo con la aplicación.</text>
+</svg>

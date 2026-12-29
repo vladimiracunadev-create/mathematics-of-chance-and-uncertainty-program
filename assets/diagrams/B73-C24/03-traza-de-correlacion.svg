@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Traza reconstruida con un identificador de correlación aleatorio</title>
+<desc>Cuatro pasos de una operación comparten un identificador aleatorio sin datos de personas. Una traza incompleta, sin el paso autorizada, se detecta comparando con la secuencia esperada. De 200 trazas, 164 salieron completas frente a 0,8853 teórico.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Una operación, un identificador, ningún dato personal</text>
+<rect x="30" y="75" width="940" height="60" fill="#ede9fe" stroke="#334155"/>
+<text x="500" y="112" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">Identificador de correlación aleatorio: 6cc4481bac848493</text>
+<rect x="30" y="170" width="210" height="110" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="135" y="205" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">1. recibida</text>
+<text x="135" y="235" font-size="16" text-anchor="middle" fill="#0f172a">servicio de entrada</text>
+<text x="135" y="259" font-size="16" text-anchor="middle" fill="#0f172a">lleva el identificador</text>
+<rect x="270" y="170" width="210" height="110" fill="#fecaca" stroke="#334155" stroke-width="2" stroke-dasharray="8 4"/>
+<text x="375" y="205" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">2. autorizada</text>
+<text x="375" y="235" font-size="16" text-anchor="middle" fill="#7f1d1d">línea perdida</text>
+<text x="375" y="259" font-size="16" text-anchor="middle" fill="#7f1d1d">en esta traza</text>
+<rect x="510" y="170" width="210" height="110" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="615" y="205" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">3. asentada</text>
+<text x="615" y="235" font-size="16" text-anchor="middle" fill="#0f172a">libro mayor</text>
+<text x="615" y="259" font-size="16" text-anchor="middle" fill="#0f172a">mismo identificador</text>
+<rect x="750" y="170" width="220" height="110" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="860" y="205" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">4. notificada</text>
+<text x="860" y="235" font-size="16" text-anchor="middle" fill="#0f172a">aviso al cliente</text>
+<text x="860" y="259" font-size="16" text-anchor="middle" fill="#0f172a">mismo identificador</text>
+<line x1="240" y1="225" x2="270" y2="225" stroke="#334155" stroke-width="3"/>
+<line x1="480" y1="225" x2="510" y2="225" stroke="#334155" stroke-width="3"/>
+<line x1="720" y1="225" x2="750" y2="225" stroke="#334155" stroke-width="3"/>
+<rect x="30" y="315" width="460" height="120" fill="#e2e8f0" stroke="#334155"/>
+<text x="260" y="347" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">Qué permite</text>
+<text x="260" y="377" font-size="16" text-anchor="middle" fill="#0f172a">Agrupar líneas de servicios distintos,</text>
+<text x="260" y="401" font-size="16" text-anchor="middle" fill="#0f172a">ver qué paso falta y dónde se perdió</text>
+<text x="260" y="421" font-size="16" text-anchor="middle" fill="#0f172a">el trabajo, sin saber de quién era.</text>
+<rect x="510" y="315" width="460" height="120" fill="#e2e8f0" stroke="#334155"/>
+<text x="740" y="347" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">Resultado de la simulación</text>
+<text x="740" y="377" font-size="16" text-anchor="middle" fill="#0f172a">200 trazas: 164 completas, 36 incompletas.</text>
+<text x="740" y="401" font-size="16" text-anchor="middle" fill="#0f172a">Observado 0,8200; teórico 0,8853,</text>
+<text x="740" y="421" font-size="16" text-anchor="middle" fill="#0f172a">con 3 % de líneas perdidas.</text>
+<rect x="30" y="455" width="940" height="80" fill="#dbeafe" stroke="#334155"/>
+<text x="500" y="487" font-size="16" text-anchor="middle" fill="#0f172a">El identificador no se deriva de datos de la persona: es un número al azar creado al recibir la solicitud.</text>
+<text x="500" y="513" font-size="16" text-anchor="middle" fill="#0f172a">Para saber de quién fue, hace falta otra tabla, con acceso restringido, que lo vincule.</text>
+</svg>

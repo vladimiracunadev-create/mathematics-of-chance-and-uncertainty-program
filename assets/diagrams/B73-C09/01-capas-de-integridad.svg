@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cinco capas de integridad en un sistema transaccional</title>
+<desc>Cinco filas apiladas: integridad de dominio con CHECK, de entidad con clave primaria y UNIQUE, referencial con clave foránea, contable con invariantes de suma y de contenido con huellas. Cada fila indica qué impide o qué detecta.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Qué protege cada capa de integridad</text>
+<rect x="40" y="70" width="230" height="75" fill="#38bdf8" stroke="#334155"/>
+<text x="155" y="115" font-size="18" text-anchor="middle" fill="#0f172a">De dominio</text>
+<rect x="270" y="70" width="690" height="75" fill="#e2e8f0" stroke="#334155"/>
+<text x="290" y="100" font-size="16" fill="#0f172a">Cada valor está en su rango: un importe positivo, una fecha válida.</text>
+<text x="290" y="126" font-size="16" fill="#0f172a">Mecanismo: CHECK y tipos de columna. Impide.</text>
+<rect x="40" y="155" width="230" height="75" fill="#a78bfa" stroke="#334155"/>
+<text x="155" y="200" font-size="18" text-anchor="middle" fill="#0f172a">De entidad</text>
+<rect x="270" y="155" width="690" height="75" fill="#e2e8f0" stroke="#334155"/>
+<text x="290" y="185" font-size="16" fill="#0f172a">Cada fila se identifica sin ambigüedad y no se repite.</text>
+<text x="290" y="211" font-size="16" fill="#0f172a">Mecanismo: clave primaria y UNIQUE. Impide.</text>
+<rect x="40" y="240" width="230" height="75" fill="#34d399" stroke="#334155"/>
+<text x="155" y="285" font-size="18" text-anchor="middle" fill="#0f172a">Referencial</text>
+<rect x="270" y="240" width="690" height="75" fill="#e2e8f0" stroke="#334155"/>
+<text x="290" y="270" font-size="16" fill="#0f172a">Todo movimiento apunta a una cuenta que existe.</text>
+<text x="290" y="296" font-size="16" fill="#0f172a">Mecanismo: clave foránea activada. Impide.</text>
+<rect x="40" y="325" width="230" height="75" fill="#fcd34d" stroke="#334155"/>
+<text x="155" y="370" font-size="18" text-anchor="middle" fill="#0f172a">Contable</text>
+<rect x="270" y="325" width="690" height="75" fill="#e2e8f0" stroke="#334155"/>
+<text x="290" y="355" font-size="16" fill="#0f172a">El saldo guardado iguala la suma de los movimientos.</text>
+<text x="290" y="381" font-size="16" fill="#0f172a">Mecanismo: transacción, disparadores o conciliación. Impide o detecta.</text>
+<rect x="40" y="410" width="230" height="75" fill="#fca5a5" stroke="#334155"/>
+<text x="155" y="455" font-size="18" text-anchor="middle" fill="#0f172a">De contenido</text>
+<rect x="270" y="410" width="690" height="75" fill="#e2e8f0" stroke="#334155"/>
+<text x="290" y="440" font-size="16" fill="#0f172a">El registro no cambió desde que se escribió.</text>
+<text x="290" y="466" font-size="16" fill="#0f172a">Mecanismo: sumas de verificación, cadenas de huellas, HMAC. Detecta.</text>
+<text x="500" y="525" font-size="16" text-anchor="middle" fill="#475569">Las capas se complementan: ninguna sustituye a otra.</text>
+</svg>

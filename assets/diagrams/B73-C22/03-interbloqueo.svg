@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Interbloqueo de dos transferencias y su solución por orden fijo</title>
+<desc>A la izquierda, la transferencia 1 toma el candado A y espera B, mientras la transferencia 2 toma B y espera A: un ciclo de espera. A la derecha, con orden fijo, ambas toman A primero y no hay ciclo.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Dos transferencias en sentido contrario</text>
+<rect x="30" y="70" width="450" height="55" fill="#fecaca" stroke="#334155"/>
+<text x="255" y="104" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">Orden libre: 2 de 6 se bloquean</text>
+<rect x="520" y="70" width="450" height="55" fill="#bbf7d0" stroke="#334155"/>
+<text x="745" y="104" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">Orden fijo: 0 de 2 se bloquean</text>
+<rect x="60" y="170" width="170" height="70" fill="#bae6fd" stroke="#334155"/>
+<text x="145" y="200" font-size="16" text-anchor="middle" fill="#0f172a">Transferencia 1</text>
+<text x="145" y="224" font-size="16" text-anchor="middle" fill="#0f172a">de A hacia B</text>
+<rect x="280" y="170" width="170" height="70" fill="#bae6fd" stroke="#334155"/>
+<text x="365" y="200" font-size="16" text-anchor="middle" fill="#0f172a">Transferencia 2</text>
+<text x="365" y="224" font-size="16" text-anchor="middle" fill="#0f172a">de B hacia A</text>
+<rect x="60" y="330" width="170" height="60" fill="#fde68a" stroke="#334155"/>
+<text x="145" y="366" font-size="16" text-anchor="middle" fill="#0f172a">Candado A</text>
+<rect x="280" y="330" width="170" height="60" fill="#fde68a" stroke="#334155"/>
+<text x="365" y="366" font-size="16" text-anchor="middle" fill="#0f172a">Candado B</text>
+<line x1="145" y1="240" x2="145" y2="330" stroke="#15803d" stroke-width="3"/>
+<line x1="365" y1="240" x2="365" y2="330" stroke="#15803d" stroke-width="3"/>
+<line x1="170" y1="240" x2="330" y2="330" stroke="#b91c1c" stroke-width="3" stroke-dasharray="8 4"/>
+<line x1="340" y1="240" x2="190" y2="330" stroke="#b91c1c" stroke-width="3" stroke-dasharray="8 4"/>
+<text x="255" y="285" font-size="16" text-anchor="middle" fill="#7f1d1d">esperan</text>
+<text x="255" y="430" font-size="16" text-anchor="middle" fill="#0f172a">Cada una tiene un candado y espera el otro.</text>
+<text x="255" y="456" font-size="16" text-anchor="middle" fill="#0f172a">Ninguna avanza nunca.</text>
+<rect x="550" y="170" width="170" height="70" fill="#bae6fd" stroke="#334155"/>
+<text x="635" y="200" font-size="16" text-anchor="middle" fill="#0f172a">Transferencia 1</text>
+<text x="635" y="224" font-size="16" text-anchor="middle" fill="#0f172a">pide A y luego B</text>
+<rect x="770" y="170" width="170" height="70" fill="#bae6fd" stroke="#334155"/>
+<text x="855" y="200" font-size="16" text-anchor="middle" fill="#0f172a">Transferencia 2</text>
+<text x="855" y="224" font-size="16" text-anchor="middle" fill="#0f172a">pide A y luego B</text>
+<rect x="660" y="330" width="170" height="60" fill="#fde68a" stroke="#334155"/>
+<text x="745" y="366" font-size="16" text-anchor="middle" fill="#0f172a">Candado A primero</text>
+<line x1="635" y1="240" x2="720" y2="330" stroke="#15803d" stroke-width="3"/>
+<line x1="855" y1="240" x2="770" y2="330" stroke="#15803d" stroke-width="3"/>
+<text x="745" y="430" font-size="16" text-anchor="middle" fill="#0f172a">Quien llega segundo espera en A</text>
+<text x="745" y="456" font-size="16" text-anchor="middle" fill="#0f172a">y no sostiene ningún otro candado.</text>
+<rect x="30" y="485" width="940" height="55" fill="#dbeafe" stroke="#334155"/>
+<text x="500" y="518" font-size="16" text-anchor="middle" fill="#0f172a">Regla: todos los procesos piden los candados en el mismo orden global; así no puede haber ciclo.</text>
+</svg>

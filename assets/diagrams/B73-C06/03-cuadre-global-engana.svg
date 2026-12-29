@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Dos errores opuestos se compensan y el total cuadra</title>
+<desc>Dos listas con tres movimientos. El libro tiene Q1 de 6000, Q2 de 4000 y Q3 de 1000, total 11000. El extracto tiene Q1 de 6000, Q2 de 4000 y Q9 de 1000, total 11000. Los totales son iguales pero Q3 falta en el extracto y Q9 es desconocido para el libro.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Totales iguales, líneas distintas</text>
+<rect x="40" y="75" width="420" height="270" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="250" y="108" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Nuestro libro</text>
+<text x="80" y="155" font-size="19" fill="#0f172a">Q1   6000</text>
+<text x="80" y="195" font-size="19" fill="#0f172a">Q2   4000</text>
+<rect x="70" y="215" width="360" height="40" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+<text x="80" y="242" font-size="19" fill="#7f1d1d" font-weight="bold">Q3   1000</text>
+<line x1="70" y1="280" x2="430" y2="280" stroke="#0f172a" stroke-width="2"/>
+<text x="80" y="318" font-size="20" fill="#0f172a" font-weight="bold">Total 11000</text>
+<rect x="540" y="75" width="420" height="270" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="750" y="108" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Extracto del tercero</text>
+<text x="580" y="155" font-size="19" fill="#0f172a">Q1   6000</text>
+<text x="580" y="195" font-size="19" fill="#0f172a">Q2   4000</text>
+<rect x="570" y="215" width="360" height="40" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+<text x="580" y="242" font-size="19" fill="#7f1d1d" font-weight="bold">Q9   1000</text>
+<line x1="570" y1="280" x2="930" y2="280" stroke="#0f172a" stroke-width="2"/>
+<text x="580" y="318" font-size="20" fill="#0f172a" font-weight="bold">Total 11000</text>
+<text x="500" y="222" font-size="34" text-anchor="middle" fill="#166534" font-weight="bold">=</text>
+<text x="500" y="262" font-size="16" text-anchor="middle" fill="#166534">totales</text>
+<rect x="40" y="375" width="920" height="150" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="500" y="410" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">Conciliando línea por línea aparecen dos diferencias que el total esconde</text>
+<text x="500" y="445" font-size="18" text-anchor="middle" fill="#0f172a">Q3 falta en el extracto: -1000.   Q9 es desconocido para nosotros: +1000.</text>
+<text x="500" y="478" font-size="18" text-anchor="middle" fill="#0f172a">Suman cero, y por eso la comparación de totales no las ve.</text>
+<text x="500" y="508" font-size="17" text-anchor="middle" fill="#334155">Quizá sea el mismo pago con dos identificadores: hay que averiguarlo, no suponerlo.</text>
+</svg>

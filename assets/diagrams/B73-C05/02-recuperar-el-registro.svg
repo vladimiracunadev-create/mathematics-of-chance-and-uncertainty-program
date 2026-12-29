@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Recuperación releyendo un registro con una transacción sin cerrar y una línea cortada</title>
+<desc>Un registro con cuatro bloques. La transacción 1 abre con A más 50000 y B más 30000 y termina con marcador de fin. La transacción 2 mueve 12000 de A a B y termina con marcador. La transacción 3 tiene una línea, menos 700 en A, pero no tiene marcador de fin. La línea 4 está cortada a mitad. La recuperación aplica solo las transacciones 1 y 2 y deja A en 38000 y B en 42000.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Al arrancar: solo cuenta lo que tiene marcador de fin</text>
+<rect x="30" y="75" width="940" height="290" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="50" y="105" font-size="17" fill="#334155" font-weight="bold">Contenido del registro, de arriba abajo</text>
+<rect x="50" y="120" width="420" height="55" fill="#dcfce7" stroke="#166534" stroke-width="2"/>
+<text x="62" y="154" font-size="17" fill="#0f172a">tx 1: A +50000, B +30000, fin</text>
+<rect x="50" y="185" width="420" height="55" fill="#dcfce7" stroke="#166534" stroke-width="2"/>
+<text x="62" y="219" font-size="17" fill="#0f172a">tx 2: A -12000, B +12000, fin</text>
+<rect x="50" y="250" width="420" height="50" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="62" y="282" font-size="17" fill="#0f172a">tx 3: A -700 ... (sin marcador de fin)</text>
+<rect x="50" y="310" width="420" height="45" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+<text x="62" y="339" font-size="17" fill="#0f172a">tx 4: línea cortada a mitad de escribir</text>
+<text x="500" y="154" font-size="26" fill="#166534" font-weight="bold">→</text>
+<text x="540" y="154" font-size="18" fill="#14532d" font-weight="bold">se aplica</text>
+<text x="500" y="219" font-size="26" fill="#166534" font-weight="bold">→</text>
+<text x="540" y="219" font-size="18" fill="#14532d" font-weight="bold">se aplica</text>
+<text x="500" y="282" font-size="26" fill="#d97706" font-weight="bold">→</text>
+<text x="540" y="282" font-size="18" fill="#92400e" font-weight="bold">se descarta: nunca se confirmó</text>
+<text x="500" y="339" font-size="26" fill="#b91c1c" font-weight="bold">→</text>
+<text x="540" y="339" font-size="18" fill="#7f1d1d" font-weight="bold">se ignora: ilegible</text>
+<rect x="30" y="395" width="940" height="130" fill="#e0f2fe" stroke="#0369a1" stroke-width="2.5"/>
+<text x="500" y="430" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Estado recuperado: A = 38000, B = 42000, total 80000</text>
+<text x="500" y="466" font-size="18" text-anchor="middle" fill="#0f172a">50000 - 12000 = 38000 para A, y 30000 + 12000 = 42000 para B.</text>
+<text x="500" y="496" font-size="18" text-anchor="middle" fill="#0f172a">La transacción 3 queda fuera: su -700 no llegó a confirmarse.</text>
+</svg>

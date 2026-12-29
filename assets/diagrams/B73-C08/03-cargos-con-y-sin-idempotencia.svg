@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cargos aplicados a diez mil pagos con y sin idempotencia</title>
+<desc>Tres barras: lo esperado es 10000 cargos de 100 unidades sintéticas; con reintentos sin clave se aplican 12418 cargos; con reintentos idempotentes se aplican 9999 cargos y un pago nunca llegó.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Cargos aplicados para 10 000 pagos (hasta 4 intentos)</text>
+<text x="300" y="150" font-size="18" text-anchor="end" fill="#0f172a">Lo esperado</text>
+<rect x="320" y="120" width="483" height="50" fill="#94a3b8" stroke="#334155"/>
+<text x="815" y="153" font-size="18" fill="#0f172a">10 000</text>
+<text x="300" y="260" font-size="18" text-anchor="end" fill="#0f172a">Reintento sin clave</text>
+<rect x="320" y="230" width="600" height="50" fill="#ef4444" stroke="#334155"/>
+<text x="620" y="263" font-size="18" text-anchor="middle" fill="#0f172a">12 418 (2 418 de más)</text>
+<text x="300" y="370" font-size="18" text-anchor="end" fill="#0f172a">Reintento idempotente</text>
+<rect x="320" y="340" width="483" height="50" fill="#34d399" stroke="#334155"/>
+<text x="815" y="373" font-size="18" fill="#0f172a">9 999</text>
+<text x="500" y="450" font-size="18" text-anchor="middle" fill="#0f172a">El único pago que falta nunca llegó al servidor; ninguno se cobró dos veces.</text>
+<text x="500" y="485" font-size="16" text-anchor="middle" fill="#475569">De 56 pagos que el cliente no vio confirmados, 55 estaban aplicados y 1 no.</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#475569">Datos sintéticos con semilla fija; la barra mide el número de cargos.</text>
+</svg>

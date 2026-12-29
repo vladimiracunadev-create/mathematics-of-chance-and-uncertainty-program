@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Operaciones hasta que un invariante detecta el defecto</title>
+<desc>Barras con el número de operaciones hasta la primera violación: entrada duplicada 40, abono perdido 50, sobregiro 52 y diario con importe corto 60. Comprobar tras cada operación localiza el defecto en la operación exacta.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">En qué operación salta la alarma</text>
+<text x="300" y="140" font-size="18" text-anchor="end" fill="#0f172a">Entrada duplicada</text>
+<rect x="320" y="115" width="400" height="40" fill="#a78bfa" stroke="#334155"/>
+<text x="732" y="142" font-size="18" fill="#0f172a">40</text>
+<text x="300" y="220" font-size="18" text-anchor="end" fill="#0f172a">Abono perdido</text>
+<rect x="320" y="195" width="500" height="40" fill="#f59e0b" stroke="#334155"/>
+<text x="832" y="222" font-size="18" fill="#0f172a">50</text>
+<text x="300" y="300" font-size="18" text-anchor="end" fill="#0f172a">Sobregiro</text>
+<rect x="320" y="275" width="520" height="40" fill="#fca5a5" stroke="#334155"/>
+<text x="852" y="302" font-size="18" fill="#0f172a">52</text>
+<text x="300" y="380" font-size="18" text-anchor="end" fill="#0f172a">Diario con importe corto</text>
+<rect x="320" y="355" width="600" height="40" fill="#38bdf8" stroke="#334155"/>
+<text x="932" y="382" font-size="18" fill="#0f172a">60</text>
+<text x="500" y="450" font-size="18" text-anchor="middle" fill="#0f172a">Comprobando tras cada operación, el prefijo más corto con violación</text>
+<text x="500" y="478" font-size="18" text-anchor="middle" fill="#0f172a">coincide con la operación defectuosa: 40, 50, 52 y 60.</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#475569">Comprobar solo al final dice que algo falló, pero no dónde.</text>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Anatomía de un reverso y una corrección</title>
+<desc>Tres líneas del libro: la original M3 que carga Gastos y abona Caja por 1.200, el reverso M3-R1 que invierte los lados, y la corrección M3-C por 120. Debajo, el efecto neto sobre cada cuenta.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Las tres líneas de una corrección</text>
+<rect x="30" y="70" width="300" height="190" fill="#fecaca" stroke="#334155"/>
+<text x="180" y="100" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">M3 (original)</text>
+<text x="180" y="135" font-size="16" text-anchor="middle" fill="#0f172a">Debe: Gastos</text>
+<text x="180" y="162" font-size="16" text-anchor="middle" fill="#0f172a">Haber: Caja</text>
+<text x="180" y="189" font-size="16" text-anchor="middle" fill="#0f172a">Importe: 1.200,00</text>
+<text x="180" y="225" font-size="16" text-anchor="middle" fill="#7f1d1d">importe equivocado</text>
+<rect x="350" y="70" width="300" height="190" fill="#fde68a" stroke="#334155"/>
+<text x="500" y="100" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">M3-R1 (reverso)</text>
+<text x="500" y="135" font-size="16" text-anchor="middle" fill="#0f172a">Debe: Caja</text>
+<text x="500" y="162" font-size="16" text-anchor="middle" fill="#0f172a">Haber: Gastos</text>
+<text x="500" y="189" font-size="16" text-anchor="middle" fill="#0f172a">Importe: 1.200,00</text>
+<text x="500" y="225" font-size="16" text-anchor="middle" fill="#713f12">cita a M3, lados invertidos</text>
+<rect x="670" y="70" width="300" height="190" fill="#bbf7d0" stroke="#334155"/>
+<text x="820" y="100" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">M3-C (corrección)</text>
+<text x="820" y="135" font-size="16" text-anchor="middle" fill="#0f172a">Debe: Gastos</text>
+<text x="820" y="162" font-size="16" text-anchor="middle" fill="#0f172a">Haber: Caja</text>
+<text x="820" y="189" font-size="16" text-anchor="middle" fill="#0f172a">Importe: 120,00</text>
+<text x="820" y="225" font-size="16" text-anchor="middle" fill="#14532d">cita a M3, importe correcto</text>
+<line x1="330" y1="165" x2="350" y2="165" stroke="#334155" stroke-width="3"/>
+<line x1="650" y1="165" x2="670" y2="165" stroke="#334155" stroke-width="3"/>
+<text x="500" y="305" font-size="20" text-anchor="middle" font-weight="bold" fill="#0f172a">Efecto neto de las tres líneas sobre cada cuenta</text>
+<rect x="150" y="325" width="320" height="80" fill="#e2e8f0" stroke="#334155"/>
+<text x="310" y="355" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">Gastos</text>
+<text x="310" y="383" font-size="16" text-anchor="middle" fill="#0f172a">+1.200 - 1.200 + 120 = +120</text>
+<rect x="530" y="325" width="320" height="80" fill="#e2e8f0" stroke="#334155"/>
+<text x="690" y="355" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">Caja</text>
+<text x="690" y="383" font-size="16" text-anchor="middle" fill="#0f172a">-1.200 + 1.200 - 120 = -120</text>
+<rect x="150" y="430" width="700" height="70" fill="#dbeafe" stroke="#334155"/>
+<text x="500" y="460" font-size="16" text-anchor="middle" fill="#0f172a">La suma de todos los saldos sigue en cero: cada línea carga y abona el mismo importe.</text>
+<text x="500" y="484" font-size="16" text-anchor="middle" fill="#0f172a">El libro tiene tres líneas donde antes había una, y ninguna fue modificada.</text>
+</svg>

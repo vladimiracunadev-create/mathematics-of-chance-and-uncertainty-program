@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Resultados de las simulaciones de caída y de punto de control</title>
+<desc>A la izquierda, tres barras sobre 1000 pruebas de caída al azar: sin registro 530 con dinero alterado, con registro 0 y avisando antes de confirmar 615 avisadas y perdidas. A la derecha, registros que se releen según el punto de control: 3165, 165 y 15.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Qué ocurre con caídas al azar y cuánto cuesta recuperar</text>
+<text x="260" y="85" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">Fallos en 1000 pruebas</text>
+<line x1="60" y1="420" x2="480" y2="420" stroke="#334155" stroke-width="2"/>
+<rect x="90" y="161" width="90" height="259" fill="#fca5a5" stroke="#334155"/>
+<text x="135" y="150" font-size="16" text-anchor="middle" fill="#0f172a">530</text>
+<rect x="215" y="418" width="90" height="2" fill="#86efac" stroke="#334155"/>
+<text x="260" y="406" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<rect x="340" y="120" width="90" height="300" fill="#fdba74" stroke="#334155"/>
+<text x="385" y="109" font-size="16" text-anchor="middle" fill="#0f172a">615</text>
+<text x="135" y="445" font-size="16" text-anchor="middle" fill="#0f172a">Sin registro</text>
+<text x="260" y="445" font-size="16" text-anchor="middle" fill="#0f172a">Con registro</text>
+<text x="385" y="445" font-size="16" text-anchor="middle" fill="#0f172a">Aviso antes</text>
+<text x="135" y="467" font-size="16" text-anchor="middle" fill="#334155">dinero alterado</text>
+<text x="260" y="467" font-size="16" text-anchor="middle" fill="#334155">estado inválido</text>
+<text x="385" y="467" font-size="16" text-anchor="middle" fill="#334155">avisadas, perdidas</text>
+<rect x="530" y="100" width="440" height="330" fill="#e2e8f0" stroke="#334155"/>
+<text x="750" y="132" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">Registros que se releen al recuperar</text>
+<text x="560" y="180" font-size="16" fill="#0f172a">Sin punto de control</text>
+<text x="940" y="180" font-size="16" text-anchor="end" fill="#0f172a">3.165</text>
+<text x="560" y="228" font-size="16" fill="#0f172a">Punto de control cada 100</text>
+<text x="940" y="228" font-size="16" text-anchor="end" fill="#0f172a">165</text>
+<text x="560" y="276" font-size="16" fill="#0f172a">Punto de control cada 10</text>
+<text x="940" y="276" font-size="16" text-anchor="end" fill="#0f172a">15</text>
+<text x="750" y="340" font-size="16" text-anchor="middle" fill="#0f172a">1.055 transferencias en total,</text>
+<text x="750" y="366" font-size="16" text-anchor="middle" fill="#0f172a">tres líneas de registro por cada una.</text>
+<text x="750" y="400" font-size="16" text-anchor="middle" fill="#0f172a">El estado final fue el mismo en los tres.</text>
+<rect x="30" y="490" width="940" height="55" fill="#dbeafe" stroke="#334155"/>
+<text x="500" y="523" font-size="16" text-anchor="middle" fill="#0f172a">Avisar al cliente después de la confirmación es lo que evita las 615 pérdidas anunciadas.</text>
+</svg>

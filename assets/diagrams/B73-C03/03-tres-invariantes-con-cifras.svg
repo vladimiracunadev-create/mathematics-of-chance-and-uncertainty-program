@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Tres invariantes comprobadas con las cifras de una transferencia</title>
+<desc>Tres tarjetas con los números tras transferir 12000 de A a B. Invariante 1: los asientos de la transacción 1 suman menos 12000 más 12000, igual a cero. Invariante 2: el total de saldos es 38000 más 42000, igual a 80000. Invariante 3: el saldo de A es 50000 menos 12000, igual a 38000, y el de B es 30000 más 12000, igual a 42000.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Las tres comprobaciones tras transferir 12000 de A a B</text>
+<rect x="30" y="80" width="300" height="360" fill="#e0f2fe" stroke="#0369a1" stroke-width="2.5"/>
+<text x="180" y="118" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Invariante 1</text>
+<text x="180" y="150" font-size="17" text-anchor="middle" fill="#0369a1">cada transacción suma cero</text>
+<text x="180" y="215" font-size="19" text-anchor="middle" fill="#0f172a">asiento A: -12000</text>
+<text x="180" y="250" font-size="19" text-anchor="middle" fill="#0f172a">asiento B: +12000</text>
+<line x1="80" y1="270" x2="280" y2="270" stroke="#0f172a" stroke-width="2"/>
+<text x="180" y="305" font-size="26" text-anchor="middle" fill="#166534" font-weight="bold">suma = 0</text>
+<text x="180" y="360" font-size="17" text-anchor="middle" fill="#0f172a">Si no da cero, falta</text>
+<text x="180" y="384" font-size="17" text-anchor="middle" fill="#0f172a">o sobra un lado.</text>
+<rect x="350" y="80" width="300" height="360" fill="#fef3c7" stroke="#d97706" stroke-width="2.5"/>
+<text x="500" y="118" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Invariante 2</text>
+<text x="500" y="150" font-size="17" text-anchor="middle" fill="#92400e">el total se conserva</text>
+<text x="500" y="215" font-size="19" text-anchor="middle" fill="#0f172a">saldo A: 38000</text>
+<text x="500" y="250" font-size="19" text-anchor="middle" fill="#0f172a">saldo B: 42000</text>
+<line x1="400" y1="270" x2="600" y2="270" stroke="#0f172a" stroke-width="2"/>
+<text x="500" y="305" font-size="26" text-anchor="middle" fill="#166534" font-weight="bold">total = 80000</text>
+<text x="500" y="360" font-size="17" text-anchor="middle" fill="#0f172a">Debe valer lo mismo</text>
+<text x="500" y="384" font-size="17" text-anchor="middle" fill="#0f172a">que antes de empezar.</text>
+<rect x="670" y="80" width="300" height="360" fill="#dcfce7" stroke="#166534" stroke-width="2.5"/>
+<text x="820" y="118" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Invariante 3</text>
+<text x="820" y="150" font-size="17" text-anchor="middle" fill="#14532d">saldo = apertura + libro</text>
+<text x="820" y="215" font-size="19" text-anchor="middle" fill="#0f172a">A: 50000 - 12000</text>
+<text x="820" y="250" font-size="19" text-anchor="middle" fill="#0f172a">B: 30000 + 12000</text>
+<line x1="720" y1="270" x2="920" y2="270" stroke="#0f172a" stroke-width="2"/>
+<text x="820" y="305" font-size="24" text-anchor="middle" fill="#166534" font-weight="bold">38000 y 42000</text>
+<text x="820" y="360" font-size="17" text-anchor="middle" fill="#0f172a">Coinciden con los</text>
+<text x="820" y="384" font-size="17" text-anchor="middle" fill="#0f172a">saldos guardados.</text>
+<rect x="30" y="470" width="940" height="70" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="500" y="500" font-size="18" text-anchor="middle" fill="#0f172a">Un fallo puede romper una y dejar las otras en pie: por eso se comprueban las tres.</text>
+<text x="500" y="526" font-size="17" text-anchor="middle" fill="#334155">Ejemplo: cobrar 5000 y abonar 500 rompe la 1 y la 2, pero no la 3.</text>
+</svg>

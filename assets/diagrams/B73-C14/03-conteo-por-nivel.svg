@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Entrelazados con anomalía según el nivel del modelo</title>
+<desc>Barras horizontales. Arriba, actualización perdida sobre 20 entrelazados: 18 en lectura confirmada, 0 en instantánea y 0 en serializable. Abajo, sesgo de escritura sobre 70 entrelazados: 64 en lectura confirmada, 68 en instantánea y 0 en serializable.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cuántos entrelazados fallan en cada nivel del modelo</text>
+<text x="40" y="82" font-size="19" fill="#0f172a" font-weight="bold">Actualización perdida (sobre 20 entrelazados)</text>
+<text x="40" y="125" font-size="17" fill="#0f172a">Lectura confirmada</text>
+<rect x="240" y="100" width="540" height="36" fill="#e2e8f0"/>
+<rect x="240" y="100" width="486" height="36" fill="#dc2626"/>
+<text x="800" y="125" font-size="18" fill="#0f172a" font-weight="bold">18</text>
+<text x="40" y="177" font-size="17" fill="#0f172a">Instantánea</text>
+<rect x="240" y="152" width="540" height="36" fill="#e2e8f0"/>
+<text x="800" y="177" font-size="18" fill="#0f172a" font-weight="bold">0</text>
+<text x="40" y="229" font-size="17" fill="#0f172a">Serializable</text>
+<rect x="240" y="204" width="540" height="36" fill="#e2e8f0"/>
+<text x="800" y="229" font-size="18" fill="#0f172a" font-weight="bold">0</text>
+<line x1="40" y1="268" x2="960" y2="268" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="40" y="304" font-size="19" fill="#0f172a" font-weight="bold">Sesgo de escritura (sobre 70 entrelazados)</text>
+<text x="40" y="347" font-size="17" fill="#0f172a">Lectura confirmada</text>
+<rect x="240" y="322" width="540" height="36" fill="#e2e8f0"/>
+<rect x="240" y="322" width="494" height="36" fill="#dc2626"/>
+<text x="800" y="347" font-size="18" fill="#0f172a" font-weight="bold">64</text>
+<text x="40" y="399" font-size="17" fill="#0f172a">Instantánea</text>
+<rect x="240" y="374" width="540" height="36" fill="#e2e8f0"/>
+<rect x="240" y="374" width="525" height="36" fill="#dc2626"/>
+<text x="800" y="399" font-size="18" fill="#0f172a" font-weight="bold">68</text>
+<text x="40" y="451" font-size="17" fill="#0f172a">Serializable</text>
+<rect x="240" y="426" width="540" height="36" fill="#e2e8f0"/>
+<text x="800" y="451" font-size="18" fill="#0f172a" font-weight="bold">0</text>
+<text x="870" y="451" font-size="16" fill="#0f172a">68 abortos</text>
+<rect x="40" y="485" width="920" height="60" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="500" y="512" font-size="17" text-anchor="middle" fill="#0f172a">La instantánea cierra la actualización perdida pero no el sesgo de escritura.</text>
+<text x="500" y="535" font-size="17" text-anchor="middle" fill="#0f172a">Serializable lo cierra a cambio de abortar y reintentar.</text>
+</svg>

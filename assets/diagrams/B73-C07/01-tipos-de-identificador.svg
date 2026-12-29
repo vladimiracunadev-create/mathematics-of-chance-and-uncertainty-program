@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Tres familias de identificadores y sus propiedades</title>
+<desc>Tres columnas comparan el identificador secuencial, el aleatorio de 122 bits y el compuesto por cuenta y secuencia, según si se pueden ordenar, si se pueden generar sin coordinación y si revelan volumen.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Tres maneras de nombrar un movimiento</text>
+<rect x="30" y="80" width="300" height="60" fill="#38bdf8" stroke="#334155"/>
+<text x="180" y="108" font-size="18" text-anchor="middle" fill="#0f172a">Secuencial</text>
+<text x="180" y="130" font-size="16" text-anchor="middle" fill="#0f172a">TX-000001, TX-000002</text>
+<rect x="350" y="80" width="300" height="60" fill="#a78bfa" stroke="#334155"/>
+<text x="500" y="108" font-size="18" text-anchor="middle" fill="#0f172a">Aleatorio (UUID v4)</text>
+<text x="500" y="130" font-size="16" text-anchor="middle" fill="#0f172a">6513270e-269e-4d37-...</text>
+<rect x="670" y="80" width="300" height="60" fill="#34d399" stroke="#334155"/>
+<text x="820" y="108" font-size="18" text-anchor="middle" fill="#0f172a">Compuesto</text>
+<text x="820" y="130" font-size="16" text-anchor="middle" fill="#0f172a">cuenta A-17 + secuencia 42</text>
+<text x="30" y="185" font-size="18" font-weight="bold" fill="#0f172a">Propiedad</text>
+<rect x="30" y="200" width="300" height="70" fill="#e2e8f0" stroke="#334155"/>
+<text x="180" y="230" font-size="16" text-anchor="middle" fill="#0f172a">Orden cronológico</text>
+<text x="180" y="254" font-size="16" text-anchor="middle" fill="#0f172a">sí, por construcción</text>
+<rect x="350" y="200" width="300" height="70" fill="#e2e8f0" stroke="#334155"/>
+<text x="500" y="230" font-size="16" text-anchor="middle" fill="#0f172a">Orden cronológico</text>
+<text x="500" y="254" font-size="16" text-anchor="middle" fill="#0f172a">no, es azar</text>
+<rect x="670" y="200" width="300" height="70" fill="#e2e8f0" stroke="#334155"/>
+<text x="820" y="230" font-size="16" text-anchor="middle" fill="#0f172a">Orden cronológico</text>
+<text x="820" y="254" font-size="16" text-anchor="middle" fill="#0f172a">sí, dentro de cada cuenta</text>
+<rect x="30" y="285" width="300" height="70" fill="#e2e8f0" stroke="#334155"/>
+<text x="180" y="315" font-size="16" text-anchor="middle" fill="#0f172a">Generación sin coordinar</text>
+<text x="180" y="339" font-size="16" text-anchor="middle" fill="#0f172a">no, exige un contador único</text>
+<rect x="350" y="285" width="300" height="70" fill="#e2e8f0" stroke="#334155"/>
+<text x="500" y="315" font-size="16" text-anchor="middle" fill="#0f172a">Generación sin coordinar</text>
+<text x="500" y="339" font-size="16" text-anchor="middle" fill="#0f172a">sí, cada nodo por su cuenta</text>
+<rect x="670" y="285" width="300" height="70" fill="#e2e8f0" stroke="#334155"/>
+<text x="820" y="315" font-size="16" text-anchor="middle" fill="#0f172a">Generación sin coordinar</text>
+<text x="820" y="339" font-size="16" text-anchor="middle" fill="#0f172a">sí, un contador por cuenta</text>
+<rect x="30" y="370" width="300" height="70" fill="#e2e8f0" stroke="#334155"/>
+<text x="180" y="400" font-size="16" text-anchor="middle" fill="#0f172a">Revela el volumen</text>
+<text x="180" y="424" font-size="16" text-anchor="middle" fill="#0f172a">sí, el último número lo dice</text>
+<rect x="350" y="370" width="300" height="70" fill="#e2e8f0" stroke="#334155"/>
+<text x="500" y="400" font-size="16" text-anchor="middle" fill="#0f172a">Revela el volumen</text>
+<text x="500" y="424" font-size="16" text-anchor="middle" fill="#0f172a">no revela nada</text>
+<rect x="670" y="370" width="300" height="70" fill="#e2e8f0" stroke="#334155"/>
+<text x="820" y="400" font-size="16" text-anchor="middle" fill="#0f172a">Revela el volumen</text>
+<text x="820" y="424" font-size="16" text-anchor="middle" fill="#0f172a">sí, de cada cuenta</text>
+<text x="500" y="490" font-size="18" text-anchor="middle" fill="#0f172a">Ninguna familia gana en todo: se elige según qué propiedad importa.</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#475569">Los identificadores de la figura son sintéticos.</text>
+</svg>

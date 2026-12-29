@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Anatomía de un evento de auditoría</title>
+<desc>Un evento central con número de secuencia 4 y seis preguntas alrededor: quién actuó, qué hizo, sobre qué cuenta, por cuánto, quién lo aprobó y qué huella lo enlaza con el evento anterior. El actor u3 y el aprobador u3 coinciden y se marca como alerta.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Un evento de auditoría responde seis preguntas</text>
+<rect x="340" y="215" width="320" height="130" fill="#cbd5e1" stroke="#334155" stroke-width="2"/>
+<text x="500" y="260" font-size="22" text-anchor="middle" font-weight="bold" fill="#0f172a">Evento seq 4</text>
+<text x="500" y="295" font-size="18" text-anchor="middle" fill="#0f172a">solo se añade, nunca se edita</text>
+<text x="500" y="322" font-size="16" text-anchor="middle" fill="#475569">datos sintéticos de práctica</text>
+<line x1="340" y1="250" x2="260" y2="150" stroke="#334155"/>
+<line x1="500" y1="215" x2="500" y2="150" stroke="#334155"/>
+<line x1="660" y1="250" x2="740" y2="150" stroke="#334155"/>
+<line x1="340" y1="310" x2="260" y2="410" stroke="#334155"/>
+<line x1="500" y1="345" x2="500" y2="410" stroke="#334155"/>
+<line x1="660" y1="310" x2="740" y2="410" stroke="#334155"/>
+<rect x="60" y="85" width="260" height="75" fill="#38bdf8" stroke="#334155"/>
+<text x="190" y="115" font-size="18" text-anchor="middle" fill="#0f172a">¿Quién actuó?</text>
+<text x="190" y="142" font-size="16" text-anchor="middle" fill="#0f172a">actor: u3</text>
+<rect x="370" y="75" width="260" height="75" fill="#a78bfa" stroke="#334155"/>
+<text x="500" y="105" font-size="18" text-anchor="middle" fill="#0f172a">¿Qué hizo?</text>
+<text x="500" y="132" font-size="16" text-anchor="middle" fill="#0f172a">acción: cargo</text>
+<rect x="680" y="85" width="260" height="75" fill="#34d399" stroke="#334155"/>
+<text x="810" y="115" font-size="18" text-anchor="middle" fill="#0f172a">¿Sobre qué?</text>
+<text x="810" y="142" font-size="16" text-anchor="middle" fill="#0f172a">cuenta: A-2</text>
+<rect x="60" y="410" width="260" height="75" fill="#fcd34d" stroke="#334155"/>
+<text x="190" y="440" font-size="18" text-anchor="middle" fill="#0f172a">¿Por cuánto?</text>
+<text x="190" y="467" font-size="16" text-anchor="middle" fill="#0f172a">importe: 800 unidades</text>
+<rect x="370" y="410" width="260" height="75" fill="#fca5a5" stroke="#334155"/>
+<text x="500" y="440" font-size="18" text-anchor="middle" fill="#0f172a">¿Quién lo aprobó?</text>
+<text x="500" y="467" font-size="16" text-anchor="middle" fill="#0f172a">aprobador: u3 (¡el mismo!)</text>
+<rect x="680" y="410" width="260" height="75" fill="#e2e8f0" stroke="#334155"/>
+<text x="810" y="440" font-size="18" text-anchor="middle" fill="#0f172a">¿Cómo se enlaza?</text>
+<text x="810" y="467" font-size="16" text-anchor="middle" fill="#0f172a">huella del anterior + datos</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#475569">Quien ejecuta y quien aprueba coinciden: la segregación de funciones falló.</text>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cuántos entrelazados son seguros</title>
+<desc>Barras horizontales con la proporción de entrelazados correctos. Con dos tareas de dos pasos, 2 de 6. Con tres tareas de dos pasos, 6 de 90. Debajo, los turnos de bloqueo: con orden origen-destino 4 completos y 2 bloqueados; con orden global 2 completos y 0 bloqueados.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Lo seguro es la minoría de los órdenes posibles</text>
+<text x="40" y="82" font-size="19" fill="#0f172a" font-weight="bold">Carrera de leer-modificar-escribir</text>
+<text x="40" y="128" font-size="17" fill="#0f172a">2 tareas</text>
+<rect x="190" y="104" width="600" height="36" fill="#fecaca"/>
+<rect x="190" y="104" width="200" height="36" fill="#16a34a"/>
+<text x="810" y="129" font-size="18" fill="#0f172a" font-weight="bold">2 de 6</text>
+<text x="40" y="188" font-size="17" fill="#0f172a">3 tareas</text>
+<rect x="190" y="164" width="600" height="36" fill="#fecaca"/>
+<rect x="190" y="164" width="40" height="36" fill="#16a34a"/>
+<text x="810" y="189" font-size="18" fill="#0f172a" font-weight="bold">6 de 90</text>
+<text x="190" y="228" font-size="16" fill="#475569">verde: correctos (los equivalentes a un orden en serie); rosa: pierden depósitos</text>
+<line x1="40" y1="255" x2="960" y2="255" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="40" y="295" font-size="19" fill="#0f172a" font-weight="bold">Turnos de dos transferencias cruzadas</text>
+<text x="40" y="341" font-size="17" fill="#0f172a">Origen, destino</text>
+<rect x="250" y="317" width="540" height="36" fill="#fecaca"/>
+<rect x="250" y="317" width="360" height="36" fill="#16a34a"/>
+<text x="810" y="342" font-size="18" fill="#0f172a" font-weight="bold">4 + 2</text>
+<text x="40" y="401" font-size="17" fill="#0f172a">Orden global</text>
+<rect x="250" y="377" width="540" height="36" fill="#16a34a"/>
+<text x="810" y="402" font-size="18" fill="#0f172a" font-weight="bold">2 + 0</text>
+<text x="250" y="441" font-size="16" fill="#475569">verde: turnos completos; rosa: turnos que acaban en bloqueo mutuo</text>
+<rect x="40" y="465" width="920" height="80" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="500" y="497" font-size="18" text-anchor="middle" fill="#0f172a">Entrelazados = (n·p)! / (p!)^n: crece muy rápido con tareas y pasos.</text>
+<text x="500" y="525" font-size="17" text-anchor="middle" fill="#0f172a">Una ejecución sin error casi no dice nada sobre las demás.</text>
+</svg>

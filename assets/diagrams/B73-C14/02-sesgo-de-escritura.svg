@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Sesgo de escritura: dos retiros que rompen la regla juntos</title>
+<desc>Dos carriles de transacciones leen la misma fotografía con A igual a 6000 y B igual a 6000. Cada una comprueba que 6000 más 6000 menos 10000 es 2000 y escribe en una cuenta distinta. El resultado es A igual a menos 4000 y B igual a menos 4000, con suma menos 8000, que viola la regla de suma no negativa.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cada una cumple la regla; juntas la rompen</text>
+<rect x="340" y="60" width="320" height="80" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="500" y="92" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Fotografía común</text>
+<text x="500" y="122" font-size="18" text-anchor="middle" fill="#0f172a">A = 6000   B = 6000   suma 12000</text>
+<line x1="400" y1="140" x2="230" y2="190" stroke="#475569" stroke-width="2"/>
+<line x1="600" y1="140" x2="770" y2="190" stroke="#475569" stroke-width="2"/>
+<rect x="40" y="190" width="380" height="60" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="230" y="228" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">T1: retira 10000 de A</text>
+<rect x="580" y="190" width="380" height="60" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="770" y="228" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">T2: retira 10000 de B</text>
+<rect x="40" y="270" width="380" height="80" fill="#ffffff" stroke="#475569" stroke-width="1.5"/>
+<text x="230" y="302" font-size="17" text-anchor="middle" fill="#0f172a">Comprueba 6000 + 6000 - 10000</text>
+<text x="230" y="330" font-size="17" text-anchor="middle" fill="#0f172a">= 2000, que es mayor o igual a 0</text>
+<rect x="580" y="270" width="380" height="80" fill="#ffffff" stroke="#475569" stroke-width="1.5"/>
+<text x="770" y="302" font-size="17" text-anchor="middle" fill="#0f172a">Comprueba 6000 + 6000 - 10000</text>
+<text x="770" y="330" font-size="17" text-anchor="middle" fill="#0f172a">= 2000, que es mayor o igual a 0</text>
+<rect x="40" y="370" width="380" height="60" fill="#dcfce7" stroke="#166534" stroke-width="2"/>
+<text x="230" y="407" font-size="18" text-anchor="middle" fill="#0f172a">escribe A = -4000 y confirma</text>
+<rect x="580" y="370" width="380" height="60" fill="#dcfce7" stroke="#166534" stroke-width="2"/>
+<text x="770" y="407" font-size="18" text-anchor="middle" fill="#0f172a">escribe B = -4000 y confirma</text>
+<text x="500" y="320" font-size="17" text-anchor="middle" fill="#475569">filas</text>
+<text x="500" y="345" font-size="17" text-anchor="middle" fill="#475569">distintas</text>
+<rect x="150" y="455" width="700" height="90" fill="#fee2e2" stroke="#b91c1c" stroke-width="3"/>
+<text x="500" y="488" font-size="20" text-anchor="middle" fill="#b91c1c" font-weight="bold">Resultado: A = -4000, B = -4000, suma -8000</text>
+<text x="500" y="520" font-size="17" text-anchor="middle" fill="#0f172a">La regla de suma no negativa queda rota sin error ni aviso.</text>
+</svg>

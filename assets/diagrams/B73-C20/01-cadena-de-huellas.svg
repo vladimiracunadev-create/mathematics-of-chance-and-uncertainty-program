@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cadena de huellas de un registro de solo anexar</title>
+<desc>Cuatro líneas consecutivas del libro. Cada una guarda su contenido, la huella de la línea anterior y su propia huella, calculada sobre ambos. La primera parte de una huella inicial de ceros.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Cada línea encadena la huella de la anterior</text>
+<rect x="30" y="80" width="210" height="250" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+<text x="135" y="110" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">Línea 1</text>
+<text x="135" y="145" font-size="16" text-anchor="middle" fill="#0f172a">M1 Caja 1.000</text>
+<text x="135" y="185" font-size="16" text-anchor="middle" fill="#334155">anterior:</text>
+<text x="135" y="208" font-size="16" text-anchor="middle" fill="#0f172a">00000000 (inicio)</text>
+<text x="135" y="248" font-size="16" text-anchor="middle" fill="#334155">huella propia:</text>
+<text x="135" y="271" font-size="16" text-anchor="middle" fill="#0f172a">83e66e15</text>
+<rect x="270" y="80" width="210" height="250" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+<text x="375" y="110" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">Línea 2</text>
+<text x="375" y="145" font-size="16" text-anchor="middle" fill="#0f172a">M2 Inventario 2.000</text>
+<text x="375" y="185" font-size="16" text-anchor="middle" fill="#334155">anterior:</text>
+<text x="375" y="208" font-size="16" text-anchor="middle" fill="#0f172a">83e66e15</text>
+<text x="375" y="248" font-size="16" text-anchor="middle" fill="#334155">huella propia:</text>
+<text x="375" y="271" font-size="16" text-anchor="middle" fill="#0f172a">9421285d</text>
+<rect x="510" y="80" width="210" height="250" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+<text x="615" y="110" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">Línea 3</text>
+<text x="615" y="145" font-size="16" text-anchor="middle" fill="#0f172a">M3 Caja 3.000</text>
+<text x="615" y="185" font-size="16" text-anchor="middle" fill="#334155">anterior:</text>
+<text x="615" y="208" font-size="16" text-anchor="middle" fill="#0f172a">9421285d</text>
+<text x="615" y="248" font-size="16" text-anchor="middle" fill="#334155">huella propia:</text>
+<text x="615" y="271" font-size="16" text-anchor="middle" fill="#0f172a">ee87d53c</text>
+<rect x="750" y="80" width="210" height="250" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+<text x="855" y="110" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">Línea 4</text>
+<text x="855" y="145" font-size="16" text-anchor="middle" fill="#0f172a">M4 Inventario 4.000</text>
+<text x="855" y="185" font-size="16" text-anchor="middle" fill="#334155">anterior:</text>
+<text x="855" y="208" font-size="16" text-anchor="middle" fill="#0f172a">ee87d53c</text>
+<text x="855" y="248" font-size="16" text-anchor="middle" fill="#334155">huella propia:</text>
+<text x="855" y="271" font-size="16" text-anchor="middle" fill="#0f172a">(calculada)</text>
+<line x1="240" y1="271" x2="270" y2="208" stroke="#0369a1" stroke-width="3"/>
+<line x1="480" y1="271" x2="510" y2="208" stroke="#0369a1" stroke-width="3"/>
+<line x1="720" y1="271" x2="750" y2="208" stroke="#0369a1" stroke-width="3"/>
+<rect x="30" y="365" width="930" height="150" fill="#fef9c3" stroke="#334155"/>
+<text x="495" y="398" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">Regla de cálculo</text>
+<text x="495" y="430" font-size="16" text-anchor="middle" fill="#0f172a">huella de la línea n = SHA-256 de (huella de la línea n-1, contenido de la línea n)</text>
+<text x="495" y="458" font-size="16" text-anchor="middle" fill="#0f172a">Cambiar un solo carácter de una línea cambia su huella, y con ella la de todas las siguientes.</text>
+<text x="495" y="486" font-size="16" text-anchor="middle" fill="#0f172a">Se muestran solo los primeros ocho caracteres hexadecimales de cada huella.</text>
+</svg>

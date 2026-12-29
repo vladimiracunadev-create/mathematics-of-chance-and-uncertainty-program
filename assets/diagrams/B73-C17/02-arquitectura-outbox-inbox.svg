@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Bandeja de salida y bandeja de entrada entre un emisor y un receptor</title>
+<desc>De izquierda a derecha: el servicio emisor con una transacción que escribe el cambio de estado y la fila de la bandeja de salida; el retransmisor que lee lo pendiente, publica y marca; el canal que puede repetir mensajes; y el receptor con una transacción que escribe el identificador en la bandeja de entrada y el efecto.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Dos transacciones, un canal que puede repetir</text>
+<text x="130" y="80" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">Emisor</text>
+<rect x="20" y="95" width="220" height="300" fill="#ffffff" stroke="#0369a1" stroke-width="2"/>
+<rect x="35" y="115" width="190" height="200" fill="#fef3c7" stroke="#d97706" stroke-width="3" stroke-dasharray="8 5"/>
+<text x="130" y="142" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">una transacción</text>
+<rect x="50" y="160" width="160" height="60" fill="#dcfce7" stroke="#166534" stroke-width="1.5"/>
+<text x="130" y="187" font-size="17" text-anchor="middle" fill="#0f172a">cambio de</text>
+<text x="130" y="209" font-size="17" text-anchor="middle" fill="#0f172a">estado</text>
+<rect x="50" y="235" width="160" height="60" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.5"/>
+<text x="130" y="262" font-size="17" text-anchor="middle" fill="#0f172a">fila en la</text>
+<text x="130" y="284" font-size="17" text-anchor="middle" fill="#0f172a">bandeja de salida</text>
+<text x="130" y="355" font-size="16" text-anchor="middle" fill="#0f172a">o se guardan los dos</text>
+<text x="130" y="378" font-size="16" text-anchor="middle" fill="#0f172a">o ninguno</text>
+<rect x="290" y="170" width="170" height="130" fill="#ede9fe" stroke="#6d28d9" stroke-width="2"/>
+<text x="375" y="205" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Retransmisor</text>
+<text x="375" y="235" font-size="16" text-anchor="middle" fill="#0f172a">1. lee pendientes</text>
+<text x="375" y="258" font-size="16" text-anchor="middle" fill="#0f172a">2. publica</text>
+<text x="375" y="281" font-size="16" text-anchor="middle" fill="#0f172a">3. marca enviado</text>
+<line x1="240" y1="265" x2="285" y2="240" stroke="#0f172a" stroke-width="2.5"/>
+<polygon points="284,232 300,238 286,250" fill="#0f172a"/>
+<rect x="510" y="170" width="150" height="130" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+<text x="585" y="205" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Canal</text>
+<text x="585" y="235" font-size="16" text-anchor="middle" fill="#0f172a">entrega al menos</text>
+<text x="585" y="258" font-size="16" text-anchor="middle" fill="#0f172a">una vez: puede</text>
+<text x="585" y="281" font-size="16" text-anchor="middle" fill="#0f172a">repetir mensajes</text>
+<line x1="460" y1="235" x2="505" y2="235" stroke="#0f172a" stroke-width="2.5"/>
+<polygon points="504,227 520,235 504,243" fill="#0f172a"/>
+<text x="840" y="80" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">Receptor</text>
+<rect x="710" y="95" width="270" height="300" fill="#ffffff" stroke="#0369a1" stroke-width="2"/>
+<rect x="725" y="115" width="240" height="200" fill="#fef3c7" stroke="#d97706" stroke-width="3" stroke-dasharray="8 5"/>
+<text x="845" y="142" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">una transacción</text>
+<rect x="745" y="160" width="200" height="60" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.5"/>
+<text x="845" y="187" font-size="17" text-anchor="middle" fill="#0f172a">id en la bandeja</text>
+<text x="845" y="209" font-size="17" text-anchor="middle" fill="#0f172a">de entrada</text>
+<rect x="745" y="235" width="200" height="60" fill="#dcfce7" stroke="#166534" stroke-width="1.5"/>
+<text x="845" y="262" font-size="17" text-anchor="middle" fill="#0f172a">efecto: crédito</text>
+<text x="845" y="284" font-size="17" text-anchor="middle" fill="#0f172a">(solo si id nuevo)</text>
+<text x="845" y="355" font-size="16" text-anchor="middle" fill="#0f172a">un id repetido se descarta</text>
+<text x="845" y="378" font-size="16" text-anchor="middle" fill="#0f172a">sin tocar el efecto</text>
+<line x1="660" y1="235" x2="705" y2="235" stroke="#0f172a" stroke-width="2.5"/>
+<polygon points="704,227 720,235 704,243" fill="#0f172a"/>
+<rect x="20" y="425" width="960" height="115" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="500" y="458" font-size="18" text-anchor="middle" fill="#0f172a">Bandeja de salida: ningún mensaje se pierde si el cambio se confirmó.</text>
+<text x="500" y="488" font-size="18" text-anchor="middle" fill="#0f172a">Bandeja de entrada: ningún mensaje cuenta dos veces.</text>
+<text x="500" y="518" font-size="18" text-anchor="middle" fill="#0f172a">Juntas: entrega al menos una vez y efecto exactamente una vez.</text>
+</svg>

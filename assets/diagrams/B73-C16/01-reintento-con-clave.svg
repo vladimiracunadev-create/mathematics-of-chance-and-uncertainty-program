@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Reintento con la misma clave tras una respuesta perdida</title>
+<desc>Diagrama de secuencia entre cliente y servidor. El primer intento con la clave k1 se aplica pero su respuesta se pierde. El cliente agota el plazo y reintenta con la misma clave. El servidor encuentra la clave y devuelve la respuesta guardada sin repetir el cobro. A la derecha, el registro de claves.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Dos intentos, un solo cobro</text>
+<rect x="60" y="55" width="180" height="40" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="150" y="82" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">Cliente</text>
+<rect x="460" y="55" width="180" height="40" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="550" y="82" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">Servidor</text>
+<line x1="150" y1="95" x2="150" y2="500" stroke="#475569" stroke-width="2" stroke-dasharray="6 5"/>
+<line x1="550" y1="95" x2="550" y2="500" stroke="#475569" stroke-width="2" stroke-dasharray="6 5"/>
+<line x1="150" y1="140" x2="540" y2="140" stroke="#0f172a" stroke-width="2.5"/>
+<polygon points="540,132 556,140 540,148" fill="#0f172a"/>
+<text x="345" y="128" font-size="17" text-anchor="middle" fill="#0f172a">1. pagar 100, clave k1</text>
+<rect x="400" y="160" width="300" height="46" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+<text x="550" y="189" font-size="17" text-anchor="middle" fill="#0f172a">aplica el cobro y guarda k1</text>
+<line x1="540" y1="240" x2="160" y2="240" stroke="#b91c1c" stroke-width="2.5" stroke-dasharray="8 5"/>
+<polygon points="160,232 144,240 160,248" fill="#b91c1c"/>
+<text x="350" y="228" font-size="17" text-anchor="middle" fill="#0f172a">respuesta: hecho</text>
+<text x="350" y="268" font-size="26" text-anchor="middle" fill="#b91c1c" font-weight="bold">✕ se pierde</text>
+<rect x="30" y="285" width="240" height="46" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.5"/>
+<text x="150" y="314" font-size="17" text-anchor="middle" fill="#0f172a">plazo agotado: ¿se hizo?</text>
+<line x1="150" y1="370" x2="540" y2="370" stroke="#0f172a" stroke-width="2.5"/>
+<polygon points="540,362 556,370 540,378" fill="#0f172a"/>
+<text x="345" y="358" font-size="17" text-anchor="middle" fill="#0f172a">2. pagar 100, clave k1</text>
+<rect x="400" y="388" width="300" height="46" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+<text x="550" y="417" font-size="17" text-anchor="middle" fill="#0f172a">k1 existe con la misma huella</text>
+<line x1="540" y1="465" x2="160" y2="465" stroke="#166534" stroke-width="2.5"/>
+<polygon points="160,457 144,465 160,473" fill="#166534"/>
+<text x="350" y="453" font-size="17" text-anchor="middle" fill="#0f172a">hecho (repetida), sin cobrar otra vez</text>
+<rect x="730" y="130" width="250" height="150" fill="#ffffff" stroke="#0369a1" stroke-width="2"/>
+<text x="855" y="160" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Registro de claves</text>
+<text x="855" y="192" font-size="17" text-anchor="middle" fill="#0f172a">antes: vacío</text>
+<text x="855" y="222" font-size="17" text-anchor="middle" fill="#0f172a">después del paso 1:</text>
+<text x="855" y="250" font-size="17" text-anchor="middle" fill="#166534" font-weight="bold">k1 → hecho</text>
+<rect x="730" y="350" width="250" height="100" fill="#ffffff" stroke="#0369a1" stroke-width="2"/>
+<text x="855" y="385" font-size="17" text-anchor="middle" fill="#0f172a">tras el paso 2:</text>
+<text x="855" y="415" font-size="17" text-anchor="middle" fill="#0f172a">sin cambios</text>
+<text x="500" y="535" font-size="17" text-anchor="middle" fill="#0f172a">El cliente no sabe si se hizo; la clave permite repetir sin riesgo.</text>
+</svg>

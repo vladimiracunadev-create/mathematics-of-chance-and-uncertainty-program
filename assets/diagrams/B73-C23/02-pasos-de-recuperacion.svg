@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Pasos de la recuperación después de una caída</title>
+<desc>Cuatro pasos: leer el registro, verificar la suma de cada línea, reunir las transacciones confirmadas y rehacer sus valores absolutos. Debajo, por qué repetir la recuperación es seguro.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Recuperar: leer, verificar, reunir, rehacer</text>
+<rect x="30" y="80" width="210" height="170" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+<text x="135" y="110" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">1. Leer</text>
+<text x="135" y="145" font-size="16" text-anchor="middle" fill="#0f172a">Recorrer el registro</text>
+<text x="135" y="170" font-size="16" text-anchor="middle" fill="#0f172a">desde el principio</text>
+<text x="135" y="195" font-size="16" text-anchor="middle" fill="#0f172a">o desde el último</text>
+<text x="135" y="220" font-size="16" text-anchor="middle" fill="#0f172a">punto de control</text>
+<rect x="270" y="80" width="210" height="170" fill="#fef9c3" stroke="#334155" stroke-width="2"/>
+<text x="375" y="110" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">2. Verificar</text>
+<text x="375" y="145" font-size="16" text-anchor="middle" fill="#0f172a">Comprobar la suma</text>
+<text x="375" y="170" font-size="16" text-anchor="middle" fill="#0f172a">de verificación de</text>
+<text x="375" y="195" font-size="16" text-anchor="middle" fill="#0f172a">cada línea; parar en</text>
+<text x="375" y="220" font-size="16" text-anchor="middle" fill="#0f172a">la primera dañada</text>
+<rect x="510" y="80" width="210" height="170" fill="#ede9fe" stroke="#334155" stroke-width="2"/>
+<text x="615" y="110" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">3. Reunir</text>
+<text x="615" y="145" font-size="16" text-anchor="middle" fill="#0f172a">Hacer la lista de</text>
+<text x="615" y="170" font-size="16" text-anchor="middle" fill="#0f172a">transacciones con</text>
+<text x="615" y="195" font-size="16" text-anchor="middle" fill="#0f172a">línea CONFIRMADA;</text>
+<text x="615" y="220" font-size="16" text-anchor="middle" fill="#0f172a">el resto se descarta</text>
+<rect x="750" y="80" width="220" height="170" fill="#dcfce7" stroke="#334155" stroke-width="2"/>
+<text x="860" y="110" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">4. Rehacer</text>
+<text x="860" y="145" font-size="16" text-anchor="middle" fill="#0f172a">Escribir en los datos</text>
+<text x="860" y="170" font-size="16" text-anchor="middle" fill="#0f172a">el valor final de cada</text>
+<text x="860" y="195" font-size="16" text-anchor="middle" fill="#0f172a">cuenta, en el orden</text>
+<text x="860" y="220" font-size="16" text-anchor="middle" fill="#0f172a">del registro</text>
+<line x1="240" y1="165" x2="270" y2="165" stroke="#334155" stroke-width="3"/>
+<line x1="480" y1="165" x2="510" y2="165" stroke="#334155" stroke-width="3"/>
+<line x1="720" y1="165" x2="750" y2="165" stroke="#334155" stroke-width="3"/>
+<rect x="30" y="285" width="940" height="105" fill="#dbeafe" stroke="#334155"/>
+<text x="500" y="318" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">Repetir la recuperación es seguro</text>
+<text x="500" y="348" font-size="16" text-anchor="middle" fill="#0f172a">Cada línea guarda un valor absoluto (A = 700), no una diferencia (A baja 300).</text>
+<text x="500" y="374" font-size="16" text-anchor="middle" fill="#0f172a">Escribir dos veces A = 700 deja lo mismo que escribirlo una vez.</text>
+<rect x="30" y="410" width="460" height="110" fill="#e2e8f0" stroke="#334155"/>
+<text x="260" y="442" font-size="16" text-anchor="middle" font-weight="bold" fill="#0f172a">Caída durante la recuperación</text>
+<text x="260" y="470" font-size="16" text-anchor="middle" fill="#0f172a">18 combinaciones probadas,</text>
+<text x="260" y="496" font-size="16" text-anchor="middle" fill="#0f172a">18 correctas</text>
+<rect x="510" y="410" width="460" height="110" fill="#e2e8f0" stroke="#334155"/>
+<text x="740" y="442" font-size="16" text-anchor="middle" font-weight="bold" fill="#0f172a">Línea dañada en el registro</text>
+<text x="740" y="470" font-size="16" text-anchor="middle" fill="#0f172a">detectada en 1000 de 1000 pruebas</text>
+<text x="740" y="496" font-size="16" text-anchor="middle" fill="#0f172a">con suma de verificación</text>
+</svg>

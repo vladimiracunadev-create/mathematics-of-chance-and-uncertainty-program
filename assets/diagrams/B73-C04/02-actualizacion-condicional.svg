@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Actualización condicional atómica que rechaza la segunda retirada</title>
+<desc>Dos clientes envían la sentencia update saldo menos 8000 donde saldo es mayor o igual que 8000. La base las atiende una tras otra. La primera encuentra 10000, cumple la condición y deja 2000. La segunda encuentra 2000, no cumple la condición, no modifica ninguna fila y se informa como rechazada.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La condición viaja dentro de la sentencia</text>
+<rect x="40" y="70" width="920" height="70" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="500" y="100" font-size="18" text-anchor="middle" fill="#0f172a" font-family="monospace">update cuentas set saldo = saldo - 8000</text>
+<text x="500" y="126" font-size="18" text-anchor="middle" fill="#0f172a" font-family="monospace">where id = 'A' and saldo &gt;= 8000</text>
+<rect x="40" y="185" width="270" height="200" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="175" y="220" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Cliente 1</text>
+<text x="175" y="255" font-size="17" text-anchor="middle" fill="#0f172a">envía la sentencia</text>
+<text x="175" y="290" font-size="17" text-anchor="middle" fill="#0f172a">la base encuentra</text>
+<text x="175" y="315" font-size="17" text-anchor="middle" fill="#0f172a">saldo 10000 &gt;= 8000</text>
+<text x="175" y="360" font-size="18" text-anchor="middle" fill="#166534" font-weight="bold">1 fila cambiada</text>
+<line x1="310" y1="285" x2="365" y2="285" stroke="#0f172a" stroke-width="3"/>
+<polygon points="365,275 385,285 365,295" fill="#0f172a"/>
+<rect x="390" y="225" width="220" height="120" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="500" y="262" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">Saldo guardado</text>
+<text x="500" y="298" font-size="24" text-anchor="middle" fill="#0f172a">10000 → 2000</text>
+<text x="500" y="327" font-size="16" text-anchor="middle" fill="#92400e">una sola escritura a la vez</text>
+<line x1="610" y1="285" x2="665" y2="285" stroke="#0f172a" stroke-width="3"/>
+<polygon points="665,275 685,285 665,295" fill="#0f172a"/>
+<rect x="690" y="185" width="270" height="200" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+<text x="825" y="220" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Cliente 2</text>
+<text x="825" y="255" font-size="17" text-anchor="middle" fill="#0f172a">envía la sentencia</text>
+<text x="825" y="290" font-size="17" text-anchor="middle" fill="#0f172a">la base encuentra</text>
+<text x="825" y="315" font-size="17" text-anchor="middle" fill="#0f172a">saldo 2000 &lt; 8000</text>
+<text x="825" y="360" font-size="18" text-anchor="middle" fill="#b91c1c" font-weight="bold">0 filas cambiadas</text>
+<rect x="40" y="420" width="920" height="105" fill="#dcfce7" stroke="#166534" stroke-width="2"/>
+<text x="500" y="455" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">Resultado: ['aceptado', 'rechazado'], saldo final 2000</text>
+<text x="500" y="487" font-size="18" text-anchor="middle" fill="#0f172a">El programa mira cuántas filas cambió: si fue 0, rechaza la operación.</text>
+</svg>

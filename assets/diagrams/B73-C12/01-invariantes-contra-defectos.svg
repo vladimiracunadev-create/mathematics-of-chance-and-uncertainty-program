@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Qué invariante detecta cada defecto</title>
+<desc>Matriz de cuatro defectos y cuatro invariantes. La pérdida de abono rompe conservación y saldo igual a diario. El sobregiro rompe solo saldos no negativos. El duplicado rompe saldo igual a diario e identificadores únicos. El diario corto rompe solo saldo igual a diario.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Cada defecto lo caza un invariante distinto</text>
+<g font-size="16" text-anchor="middle" fill="#0f172a">
+<rect x="30" y="70" width="230" height="80" fill="#cbd5e1" stroke="#334155"/><text x="145" y="115" font-size="18">Defecto</text>
+<rect x="260" y="70" width="175" height="80" fill="#cbd5e1" stroke="#334155"/><text x="347" y="105">I1</text><text x="347" y="130">conservación</text>
+<rect x="435" y="70" width="175" height="80" fill="#cbd5e1" stroke="#334155"/><text x="522" y="105">I2</text><text x="522" y="130">sin negativos</text>
+<rect x="610" y="70" width="175" height="80" fill="#cbd5e1" stroke="#334155"/><text x="697" y="105">I3</text><text x="697" y="130">saldo = diario</text>
+<rect x="785" y="70" width="185" height="80" fill="#cbd5e1" stroke="#334155"/><text x="877" y="105">I4</text><text x="877" y="130">ids únicos</text>
+<rect x="30" y="150" width="230" height="75" fill="#e2e8f0" stroke="#334155"/><text x="145" y="182">Abono perdido</text><text x="145" y="205" font-size="14">cada 50 operaciones</text>
+<rect x="260" y="150" width="175" height="75" fill="#6ee7b7" stroke="#334155"/><text x="347" y="195" font-size="18">detecta</text>
+<rect x="435" y="150" width="175" height="75" fill="#f1f5f9" stroke="#334155"/><text x="522" y="195" fill="#64748b">no</text>
+<rect x="610" y="150" width="175" height="75" fill="#6ee7b7" stroke="#334155"/><text x="697" y="195" font-size="18">detecta</text>
+<rect x="785" y="150" width="185" height="75" fill="#f1f5f9" stroke="#334155"/><text x="877" y="195" fill="#64748b">no</text>
+<rect x="30" y="225" width="230" height="75" fill="#e2e8f0" stroke="#334155"/><text x="145" y="257">Sobregiro permitido</text><text x="145" y="280" font-size="14">no se comprueban fondos</text>
+<rect x="260" y="225" width="175" height="75" fill="#f1f5f9" stroke="#334155"/><text x="347" y="270" fill="#64748b">no</text>
+<rect x="435" y="225" width="175" height="75" fill="#6ee7b7" stroke="#334155"/><text x="522" y="270" font-size="18">detecta</text>
+<rect x="610" y="225" width="175" height="75" fill="#f1f5f9" stroke="#334155"/><text x="697" y="270" fill="#64748b">no</text>
+<rect x="785" y="225" width="185" height="75" fill="#f1f5f9" stroke="#334155"/><text x="877" y="270" fill="#64748b">no</text>
+<rect x="30" y="300" width="230" height="75" fill="#e2e8f0" stroke="#334155"/><text x="145" y="332">Entrada duplicada</text><text x="145" y="355" font-size="14">cada 40 operaciones</text>
+<rect x="260" y="300" width="175" height="75" fill="#f1f5f9" stroke="#334155"/><text x="347" y="345" fill="#64748b">no</text>
+<rect x="435" y="300" width="175" height="75" fill="#f1f5f9" stroke="#334155"/><text x="522" y="345" fill="#64748b">no</text>
+<rect x="610" y="300" width="175" height="75" fill="#6ee7b7" stroke="#334155"/><text x="697" y="345" font-size="18">detecta</text>
+<rect x="785" y="300" width="185" height="75" fill="#6ee7b7" stroke="#334155"/><text x="877" y="345" font-size="18">detecta</text>
+<rect x="30" y="375" width="230" height="75" fill="#e2e8f0" stroke="#334155"/><text x="145" y="407">Diario con importe corto</text><text x="145" y="430" font-size="14">cada 60 operaciones</text>
+<rect x="260" y="375" width="175" height="75" fill="#f1f5f9" stroke="#334155"/><text x="347" y="420" fill="#64748b">no</text>
+<rect x="435" y="375" width="175" height="75" fill="#f1f5f9" stroke="#334155"/><text x="522" y="420" fill="#64748b">no</text>
+<rect x="610" y="375" width="175" height="75" fill="#6ee7b7" stroke="#334155"/><text x="697" y="420" font-size="18">detecta</text>
+<rect x="785" y="375" width="185" height="75" fill="#f1f5f9" stroke="#334155"/><text x="877" y="420" fill="#64748b">no</text>
+</g>
+<text x="500" y="492" font-size="16" text-anchor="middle" fill="#0f172a">Ningún invariante basta solo: el diario corto solo lo ve I3 y el sobregiro solo I2.</text>
+<text x="500" y="522" font-size="16" text-anchor="middle" fill="#475569">Resultados de 2000 transferencias sintéticas con semilla fija.</text>
+</svg>

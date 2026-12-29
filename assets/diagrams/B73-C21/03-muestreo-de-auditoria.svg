@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Probabilidad de no ver ninguna violación al auditar por muestra</title>
+<desc>Tres barras para muestras de 50, 100 y 300 solicitudes sobre 3.000 con 50 violaciones: la probabilidad de no ver ninguna es 0,4285, 0,1810 y 0,0049. A la derecha, la muestra mínima para un 95 por ciento de detección según el número de violaciones.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Cuánto se escapa cuando se audita una muestra</text>
+<text x="270" y="82" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">P(no ver ninguna de las 50)</text>
+<line x1="70" y1="440" x2="470" y2="440" stroke="#334155" stroke-width="2"/>
+<line x1="70" y1="100" x2="70" y2="440" stroke="#334155" stroke-width="2"/>
+<rect x="110" y="183" width="80" height="257" fill="#fca5a5" stroke="#334155"/>
+<text x="150" y="172" font-size="16" text-anchor="middle" fill="#0f172a">0,4285</text>
+<text x="150" y="468" font-size="16" text-anchor="middle" fill="#0f172a">n = 50</text>
+<rect x="230" y="331" width="80" height="109" fill="#fde68a" stroke="#334155"/>
+<text x="270" y="320" font-size="16" text-anchor="middle" fill="#0f172a">0,1810</text>
+<text x="270" y="468" font-size="16" text-anchor="middle" fill="#0f172a">n = 100</text>
+<rect x="350" y="437" width="80" height="3" fill="#86efac" stroke="#334155"/>
+<text x="390" y="426" font-size="16" text-anchor="middle" fill="#0f172a">0,0049</text>
+<text x="390" y="468" font-size="16" text-anchor="middle" fill="#0f172a">n = 300</text>
+<rect x="530" y="100" width="440" height="340" fill="#e2e8f0" stroke="#334155"/>
+<text x="750" y="132" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">Muestra mínima para 95 % de detección</text>
+<text x="570" y="180" font-size="16" fill="#0f172a">1 violación</text>
+<text x="900" y="180" font-size="16" text-anchor="end" fill="#0f172a">2.850</text>
+<text x="570" y="228" font-size="16" fill="#0f172a">5 violaciones</text>
+<text x="900" y="228" font-size="16" text-anchor="end" fill="#0f172a">1.352</text>
+<text x="570" y="276" font-size="16" fill="#0f172a">20 violaciones</text>
+<text x="900" y="276" font-size="16" text-anchor="end" fill="#0f172a">417</text>
+<text x="570" y="324" font-size="16" fill="#0f172a">50 violaciones</text>
+<text x="900" y="324" font-size="16" text-anchor="end" fill="#0f172a">174</text>
+<text x="750" y="390" font-size="16" text-anchor="middle" fill="#0f172a">Total de solicitudes: 3.000</text>
+<rect x="30" y="490" width="940" height="55" fill="#dbeafe" stroke="#334155"/>
+<text x="500" y="523" font-size="16" text-anchor="middle" fill="#0f172a">Una infracción aislada casi nunca aparece en una muestra pequeña; una auditoría completa sí la encuentra.</text>
+</svg>

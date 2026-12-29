@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Tres capas que defienden la consistencia</title>
+<desc>Tres filas. Primera capa, restricciones de columna como not null, check y unique, que detectan valores individuales imposibles. Segunda capa, claves foráneas, que detectan referencias a cuentas inexistentes y exigen activar foreign_keys en SQLite. Tercera capa, invariantes comprobadas por consulta antes del commit, que detectan desajustes entre filas como una transacción cuyos asientos no suman cero.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cada capa atrapa un tipo distinto de error</text>
+<rect x="40" y="75" width="920" height="125" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="60" y="108" font-size="20" fill="#0f172a" font-weight="bold">1. Restricciones de columna</text>
+<text x="60" y="140" font-size="17" fill="#0f172a">not null, check (saldo &gt;= 0), check (importe &lt;&gt; 0), unique, primary key</text>
+<text x="60" y="170" font-size="17" fill="#0369a1">Atrapa: un valor imposible dentro de una sola fila (saldo negativo, importe cero).</text>
+<rect x="40" y="215" width="920" height="125" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="60" y="248" font-size="20" fill="#0f172a" font-weight="bold">2. Claves foráneas</text>
+<text x="60" y="280" font-size="17" fill="#0f172a">asientos.cuenta references cuentas(id), con la opción foreign_keys activada</text>
+<text x="60" y="310" font-size="17" fill="#92400e">Atrapa: un asiento que apunta a una cuenta que no existe. Sin la opción, pasa sin aviso.</text>
+<rect x="40" y="355" width="920" height="125" fill="#dcfce7" stroke="#166534" stroke-width="2"/>
+<text x="60" y="388" font-size="20" fill="#0f172a" font-weight="bold">3. Invariantes comprobadas por consulta antes del commit</text>
+<text x="60" y="420" font-size="17" fill="#0f172a">cada transacción suma cero; el total es 80000; saldo = apertura + asientos</text>
+<text x="60" y="450" font-size="17" fill="#14532d">Atrapa: errores entre filas que ninguna restricción de columna ve (cobrar 5000 y abonar 500).</text>
+<text x="500" y="520" font-size="17" text-anchor="middle" fill="#334155">Ninguna capa sustituye a las otras: la base no adivina las reglas del negocio.</text>
+</svg>

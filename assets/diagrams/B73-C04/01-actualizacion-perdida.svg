@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Actualización perdida: dos retiradas de 8000 sobre un saldo de 10000</title>
+<desc>Dos carriles de tiempo, uno por cliente, y una fila inferior con el saldo guardado. Ambos clientes leen 10000, ambos calculan 2000 y ambos escriben 2000. El saldo final es 2000 aunque se entregaron 16000 y solo se descontaron 8000.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Leer, calcular, escribir: dos clientes se pisan</text>
+<text x="40" y="125" font-size="20" fill="#0f172a" font-weight="bold">Cliente 1</text>
+<text x="40" y="255" font-size="20" fill="#0f172a" font-weight="bold">Cliente 2</text>
+<line x1="170" y1="120" x2="960" y2="120" stroke="#475569" stroke-width="2"/>
+<line x1="170" y1="250" x2="960" y2="250" stroke="#475569" stroke-width="2"/>
+<rect x="190" y="85" width="170" height="70" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="275" y="115" font-size="17" text-anchor="middle" fill="#0f172a">1. lee saldo</text>
+<text x="275" y="140" font-size="17" text-anchor="middle" fill="#0f172a">ve 10000</text>
+<rect x="380" y="215" width="170" height="70" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="465" y="245" font-size="17" text-anchor="middle" fill="#0f172a">2. lee saldo</text>
+<text x="465" y="270" font-size="17" text-anchor="middle" fill="#0f172a">ve 10000</text>
+<rect x="570" y="85" width="170" height="70" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="655" y="115" font-size="17" text-anchor="middle" fill="#0f172a">3. escribe</text>
+<text x="655" y="140" font-size="16" text-anchor="middle" fill="#0f172a">10000 - 8000 = 2000</text>
+<rect x="760" y="215" width="200" height="70" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="860" y="245" font-size="17" text-anchor="middle" fill="#0f172a">4. escribe</text>
+<text x="860" y="270" font-size="16" text-anchor="middle" fill="#0f172a">10000 - 8000 = 2000</text>
+<line x1="170" y1="345" x2="960" y2="345" stroke="#475569" stroke-width="2"/>
+<text x="40" y="350" font-size="20" fill="#0f172a" font-weight="bold">Saldo</text>
+<text x="275" y="385" font-size="19" text-anchor="middle" fill="#0f172a">10000</text>
+<text x="465" y="385" font-size="19" text-anchor="middle" fill="#0f172a">10000</text>
+<text x="655" y="385" font-size="19" text-anchor="middle" fill="#0f172a">2000</text>
+<text x="860" y="385" font-size="19" text-anchor="middle" fill="#b91c1c" font-weight="bold">2000</text>
+<rect x="40" y="425" width="920" height="100" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+<text x="500" y="460" font-size="19" text-anchor="middle" fill="#7f1d1d" font-weight="bold">Se entregaron 16000 y solo se descontaron 8000</text>
+<text x="500" y="492" font-size="18" text-anchor="middle" fill="#0f172a">La escritura 4 borra el efecto de la 3 porque se calculó con un saldo ya viejo.</text>
+</svg>

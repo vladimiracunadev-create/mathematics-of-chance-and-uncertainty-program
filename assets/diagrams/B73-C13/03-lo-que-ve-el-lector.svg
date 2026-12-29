@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Lo que ve el lector antes y después del commit del escritor</title>
+<desc>Dos carriles. El carril del escritor muestra begin, la transferencia sin confirmar y el commit. El carril del lector muestra que antes del commit ve los saldos 50000 y 30000 y después del commit ve 38000 y 42000. Nunca ve el estado intermedio con total 68000.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">El lector nunca ve el estado a medias</text>
+<text x="40" y="95" font-size="19" fill="#0f172a" font-weight="bold">Escritor</text>
+<rect x="60" y="110" width="150" height="70" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="135" y="152" font-size="18" text-anchor="middle" fill="#0f172a">begin</text>
+<rect x="230" y="110" width="330" height="70" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="395" y="140" font-size="17" text-anchor="middle" fill="#0f172a">mueve 12000 de A a B</text>
+<text x="395" y="165" font-size="17" text-anchor="middle" fill="#0f172a">ve 38000 y 42000, sin confirmar</text>
+<rect x="580" y="110" width="150" height="70" fill="#dcfce7" stroke="#166534" stroke-width="2"/>
+<text x="655" y="152" font-size="18" text-anchor="middle" fill="#0f172a">commit</text>
+<line x1="655" y1="190" x2="655" y2="470" stroke="#0f172a" stroke-width="4" stroke-dasharray="10 6"/>
+<text x="40" y="250" font-size="19" fill="#0f172a" font-weight="bold">Lector</text>
+<rect x="60" y="265" width="580" height="90" fill="#ede9fe" stroke="#6d28d9" stroke-width="2"/>
+<text x="350" y="300" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Antes del commit</text>
+<text x="350" y="332" font-size="18" text-anchor="middle" fill="#0f172a">ve A = 50000 y B = 30000 (suma 80000)</text>
+<rect x="670" y="265" width="290" height="90" fill="#ede9fe" stroke="#6d28d9" stroke-width="2"/>
+<text x="815" y="300" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Después del commit</text>
+<text x="815" y="332" font-size="17" text-anchor="middle" fill="#0f172a">A = 38000 y B = 42000</text>
+<rect x="60" y="385" width="580" height="75" fill="#fee2e2" stroke="#b91c1c" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="350" y="418" font-size="18" text-anchor="middle" fill="#b91c1c" font-weight="bold">Estado que nunca se muestra</text>
+<text x="350" y="445" font-size="17" text-anchor="middle" fill="#0f172a">A = 38000 y B = 30000: total 68000</text>
+<rect x="670" y="385" width="290" height="75" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="815" y="418" font-size="17" text-anchor="middle" fill="#0f172a">El cambio es visible</text>
+<text x="815" y="443" font-size="17" text-anchor="middle" fill="#0f172a">de golpe, entero</text>
+<text x="500" y="520" font-size="18" text-anchor="middle" fill="#0f172a">Entre el begin y el commit, el mundo exterior ve solo el estado anterior.</text>
+</svg>

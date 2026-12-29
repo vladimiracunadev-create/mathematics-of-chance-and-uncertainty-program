@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Bloqueo mutuo entre dos transferencias y su corrección</title>
+<desc>A la izquierda, un grafo con las tareas T1 y T2 y los candados A y B: T1 tiene A y espera B, T2 tiene B y espera A, formando un ciclo. A la derecha, con orden global alfabético, ambas piden primero A y no hay ciclo posible.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un ciclo de esperas lo bloquea todo</text>
+<text x="240" y="82" font-size="19" text-anchor="middle" fill="#b91c1c" font-weight="bold">Orden origen, destino</text>
+<circle cx="110" cy="190" r="50" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="110" y="196" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">T1</text>
+<circle cx="110" cy="390" r="50" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="110" y="396" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">T2</text>
+<rect x="290" y="150" width="80" height="80" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="330" y="199" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">A</text>
+<rect x="290" y="350" width="80" height="80" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="330" y="399" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">B</text>
+<line x1="290" y1="190" x2="165" y2="190" stroke="#166534" stroke-width="3"/>
+<polygon points="165,181 145,190 165,199" fill="#166534"/>
+<text x="228" y="176" font-size="16" text-anchor="middle" fill="#166534">tiene</text>
+<line x1="290" y1="390" x2="165" y2="390" stroke="#166534" stroke-width="3"/>
+<polygon points="165,381 145,390 165,399" fill="#166534"/>
+<text x="228" y="376" font-size="16" text-anchor="middle" fill="#166534">tiene</text>
+<line x1="125" y1="240" x2="285" y2="360" stroke="#b91c1c" stroke-width="3" stroke-dasharray="8 5"/>
+<polygon points="278,351 296,367 272,367" fill="#b91c1c"/>
+<text x="150" y="300" font-size="16" fill="#b91c1c">espera B</text>
+<line x1="125" y1="340" x2="285" y2="220" stroke="#b91c1c" stroke-width="3" stroke-dasharray="8 5"/>
+<polygon points="278,229 296,213 272,213" fill="#b91c1c"/>
+<text x="215" y="300" font-size="16" fill="#b91c1c">espera A</text>
+<text x="240" y="480" font-size="17" text-anchor="middle" fill="#0f172a">T1 espera a T2 y T2 espera a T1:</text>
+<text x="240" y="506" font-size="17" text-anchor="middle" fill="#0f172a">2 de 6 turnos acaban bloqueados</text>
+<line x1="500" y1="70" x2="500" y2="530" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="750" y="82" font-size="19" text-anchor="middle" fill="#166534" font-weight="bold">Orden global: primero A, luego B</text>
+<rect x="560" y="150" width="380" height="90" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="750" y="185" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">T1: pide A, después B</text>
+<text x="750" y="214" font-size="17" text-anchor="middle" fill="#0f172a">mueve de A a B</text>
+<rect x="560" y="270" width="380" height="90" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="750" y="305" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">T2: pide A, después B</text>
+<text x="750" y="334" font-size="17" text-anchor="middle" fill="#0f172a">mueve de B a A</text>
+<text x="750" y="395" font-size="17" text-anchor="middle" fill="#0f172a">La que llega segunda espera en A</text>
+<text x="750" y="421" font-size="17" text-anchor="middle" fill="#0f172a">sin retener nada: no hay ciclo.</text>
+<text x="750" y="480" font-size="17" text-anchor="middle" fill="#0f172a">2 turnos posibles, ambos completos</text>
+<text x="750" y="506" font-size="17" text-anchor="middle" fill="#0f172a">y 0 bloqueados</text>
+</svg>

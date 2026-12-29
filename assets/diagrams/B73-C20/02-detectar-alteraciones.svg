@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Tres ataques al registro y qué los detecta</title>
+<desc>Tres columnas: editar una línea, que rompe el encadenamiento; rehacer toda la cadena desde la línea editada, que solo detecta un ancla externa; y truncar el final, que también solo detecta el ancla externa.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Qué detecta la cadena y qué exige un ancla externa</text>
+<rect x="30" y="70" width="300" height="70" fill="#fecaca" stroke="#334155"/>
+<text x="180" y="100" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">Editar la línea 3</text>
+<text x="180" y="124" font-size="16" text-anchor="middle" fill="#0f172a">sin tocar las demás</text>
+<rect x="350" y="70" width="300" height="70" fill="#fdba74" stroke="#334155"/>
+<text x="500" y="100" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">Rehacer desde la 3</text>
+<text x="500" y="124" font-size="16" text-anchor="middle" fill="#0f172a">recalcular todas las huellas</text>
+<rect x="670" y="70" width="300" height="70" fill="#fde68a" stroke="#334155"/>
+<text x="820" y="100" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">Truncar el final</text>
+<text x="820" y="124" font-size="16" text-anchor="middle" fill="#0f172a">quitar las últimas líneas</text>
+<rect x="30" y="165" width="300" height="130" fill="#e2e8f0" stroke="#334155"/>
+<text x="180" y="195" font-size="16" text-anchor="middle" fill="#0f172a">La huella guardada de la</text>
+<text x="180" y="219" font-size="16" text-anchor="middle" fill="#0f172a">línea 3 ya no coincide con</text>
+<text x="180" y="243" font-size="16" text-anchor="middle" fill="#0f172a">su contenido: la revisión</text>
+<text x="180" y="267" font-size="16" text-anchor="middle" fill="#0f172a">falla en la línea 3</text>
+<rect x="350" y="165" width="300" height="130" fill="#e2e8f0" stroke="#334155"/>
+<text x="500" y="195" font-size="16" text-anchor="middle" fill="#0f172a">La cadena queda coherente</text>
+<text x="500" y="219" font-size="16" text-anchor="middle" fill="#0f172a">y la revisión interna pasa,</text>
+<text x="500" y="243" font-size="16" text-anchor="middle" fill="#0f172a">pero la huella final es</text>
+<text x="500" y="267" font-size="16" text-anchor="middle" fill="#0f172a">otra distinta de la anterior</text>
+<rect x="670" y="165" width="300" height="130" fill="#e2e8f0" stroke="#334155"/>
+<text x="820" y="195" font-size="16" text-anchor="middle" fill="#0f172a">Las líneas que quedan son</text>
+<text x="820" y="219" font-size="16" text-anchor="middle" fill="#0f172a">coherentes y la revisión</text>
+<text x="820" y="243" font-size="16" text-anchor="middle" fill="#0f172a">pasa, pero el largo y la</text>
+<text x="820" y="267" font-size="16" text-anchor="middle" fill="#0f172a">cabeza son otros</text>
+<rect x="30" y="320" width="300" height="80" fill="#bbf7d0" stroke="#334155"/>
+<text x="180" y="352" font-size="16" text-anchor="middle" fill="#0f172a">Lo detecta la propia cadena</text>
+<text x="180" y="376" font-size="16" text-anchor="middle" fill="#0f172a">(revisión interna)</text>
+<rect x="350" y="320" width="300" height="80" fill="#fecaca" stroke="#334155"/>
+<text x="500" y="352" font-size="16" text-anchor="middle" fill="#0f172a">No lo detecta la cadena sola;</text>
+<text x="500" y="376" font-size="16" text-anchor="middle" fill="#0f172a">lo detecta el ancla externa</text>
+<rect x="670" y="320" width="300" height="80" fill="#fecaca" stroke="#334155"/>
+<text x="820" y="352" font-size="16" text-anchor="middle" fill="#0f172a">No lo detecta la cadena sola;</text>
+<text x="820" y="376" font-size="16" text-anchor="middle" fill="#0f172a">lo detecta el ancla externa</text>
+<rect x="30" y="425" width="940" height="100" fill="#dbeafe" stroke="#334155"/>
+<text x="500" y="458" font-size="16" text-anchor="middle" fill="#0f172a">Ancla externa: el par (largo, huella de cabeza) guardado fuera del alcance de quien escribe el libro.</text>
+<text x="500" y="486" font-size="16" text-anchor="middle" fill="#0f172a">Sin ancla, un registro «inmutable» solo es difícil de alterar sin dejar rastro interno, no imposible.</text>
+</svg>

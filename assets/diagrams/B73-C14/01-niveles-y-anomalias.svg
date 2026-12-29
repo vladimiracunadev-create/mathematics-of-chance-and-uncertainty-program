@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Niveles de aislamiento y anomalías que permiten</title>
+<desc>Matriz con cinco niveles en las filas y cinco anomalías en las columnas. Rojo significa que puede ocurrir, verde que se impide y amarillo que depende del motor. La lectura no confirmada permite todas; la serializable ninguna; la instantánea impide todo salvo el sesgo de escritura.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Qué anomalías permite cada nivel (modelo ideal)</text>
+<rect x="30" y="60" width="270" height="50" fill="#e2e8f0" stroke="#475569" stroke-width="1.5"/>
+<text x="165" y="92" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Nivel</text>
+<rect x="310" y="60" width="130" height="50" fill="#e2e8f0" stroke="#475569" stroke-width="1.5"/>
+<text x="375" y="92" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Lectura sucia</text>
+<rect x="450" y="60" width="130" height="50" fill="#e2e8f0" stroke="#475569" stroke-width="1.5"/>
+<text x="515" y="92" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">No repetible</text>
+<rect x="590" y="60" width="130" height="50" fill="#e2e8f0" stroke="#475569" stroke-width="1.5"/>
+<text x="655" y="92" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Fantasma</text>
+<rect x="730" y="60" width="130" height="50" fill="#e2e8f0" stroke="#475569" stroke-width="1.5"/>
+<text x="795" y="92" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Perdida</text>
+<rect x="870" y="60" width="100" height="50" fill="#e2e8f0" stroke="#475569" stroke-width="1.5"/>
+<text x="920" y="92" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Sesgo</text>
+
+<rect x="30" y="118" width="270" height="56" fill="#ffffff" stroke="#475569" stroke-width="1.5"/>
+<text x="165" y="152" font-size="17" text-anchor="middle" fill="#0f172a">Lectura no confirmada</text>
+<rect x="310" y="118" width="130" height="56" fill="#fecaca" stroke="#475569" stroke-width="1.5"/>
+<text x="375" y="152" font-size="16" text-anchor="middle" fill="#0f172a">puede</text>
+<rect x="450" y="118" width="130" height="56" fill="#fecaca" stroke="#475569" stroke-width="1.5"/>
+<text x="515" y="152" font-size="16" text-anchor="middle" fill="#0f172a">puede</text>
+<rect x="590" y="118" width="130" height="56" fill="#fecaca" stroke="#475569" stroke-width="1.5"/>
+<text x="655" y="152" font-size="16" text-anchor="middle" fill="#0f172a">puede</text>
+<rect x="730" y="118" width="130" height="56" fill="#fecaca" stroke="#475569" stroke-width="1.5"/>
+<text x="795" y="152" font-size="16" text-anchor="middle" fill="#0f172a">puede</text>
+<rect x="870" y="118" width="100" height="56" fill="#fecaca" stroke="#475569" stroke-width="1.5"/>
+<text x="920" y="152" font-size="16" text-anchor="middle" fill="#0f172a">puede</text>
+
+<rect x="30" y="182" width="270" height="56" fill="#ffffff" stroke="#475569" stroke-width="1.5"/>
+<text x="165" y="216" font-size="17" text-anchor="middle" fill="#0f172a">Lectura confirmada</text>
+<rect x="310" y="182" width="130" height="56" fill="#bbf7d0" stroke="#475569" stroke-width="1.5"/>
+<text x="375" y="216" font-size="16" text-anchor="middle" fill="#0f172a">impide</text>
+<rect x="450" y="182" width="130" height="56" fill="#fecaca" stroke="#475569" stroke-width="1.5"/>
+<text x="515" y="216" font-size="16" text-anchor="middle" fill="#0f172a">puede</text>
+<rect x="590" y="182" width="130" height="56" fill="#fecaca" stroke="#475569" stroke-width="1.5"/>
+<text x="655" y="216" font-size="16" text-anchor="middle" fill="#0f172a">puede</text>
+<rect x="730" y="182" width="130" height="56" fill="#fecaca" stroke="#475569" stroke-width="1.5"/>
+<text x="795" y="216" font-size="16" text-anchor="middle" fill="#0f172a">puede</text>
+<rect x="870" y="182" width="100" height="56" fill="#fecaca" stroke="#475569" stroke-width="1.5"/>
+<text x="920" y="216" font-size="16" text-anchor="middle" fill="#0f172a">puede</text>
+
+<rect x="30" y="246" width="270" height="56" fill="#ffffff" stroke="#475569" stroke-width="1.5"/>
+<text x="165" y="280" font-size="17" text-anchor="middle" fill="#0f172a">Lectura repetible</text>
+<rect x="310" y="246" width="130" height="56" fill="#bbf7d0" stroke="#475569" stroke-width="1.5"/>
+<text x="375" y="280" font-size="16" text-anchor="middle" fill="#0f172a">impide</text>
+<rect x="450" y="246" width="130" height="56" fill="#bbf7d0" stroke="#475569" stroke-width="1.5"/>
+<text x="515" y="280" font-size="16" text-anchor="middle" fill="#0f172a">impide</text>
+<rect x="590" y="246" width="130" height="56" fill="#fecaca" stroke="#475569" stroke-width="1.5"/>
+<text x="655" y="280" font-size="16" text-anchor="middle" fill="#0f172a">puede</text>
+<rect x="730" y="246" width="130" height="56" fill="#fde68a" stroke="#475569" stroke-width="1.5"/>
+<text x="795" y="280" font-size="16" text-anchor="middle" fill="#0f172a">depende</text>
+<rect x="870" y="246" width="100" height="56" fill="#fde68a" stroke="#475569" stroke-width="1.5"/>
+<text x="920" y="280" font-size="16" text-anchor="middle" fill="#0f172a">depende</text>
+
+<rect x="30" y="310" width="270" height="56" fill="#ffffff" stroke="#475569" stroke-width="1.5"/>
+<text x="165" y="344" font-size="17" text-anchor="middle" fill="#0f172a">Instantánea</text>
+<rect x="310" y="310" width="130" height="56" fill="#bbf7d0" stroke="#475569" stroke-width="1.5"/>
+<text x="375" y="344" font-size="16" text-anchor="middle" fill="#0f172a">impide</text>
+<rect x="450" y="310" width="130" height="56" fill="#bbf7d0" stroke="#475569" stroke-width="1.5"/>
+<text x="515" y="344" font-size="16" text-anchor="middle" fill="#0f172a">impide</text>
+<rect x="590" y="310" width="130" height="56" fill="#bbf7d0" stroke="#475569" stroke-width="1.5"/>
+<text x="655" y="344" font-size="16" text-anchor="middle" fill="#0f172a">impide</text>
+<rect x="730" y="310" width="130" height="56" fill="#bbf7d0" stroke="#475569" stroke-width="1.5"/>
+<text x="795" y="344" font-size="16" text-anchor="middle" fill="#0f172a">impide</text>
+<rect x="870" y="310" width="100" height="56" fill="#fecaca" stroke="#475569" stroke-width="1.5"/>
+<text x="920" y="344" font-size="16" text-anchor="middle" fill="#0f172a">puede</text>
+
+<rect x="30" y="374" width="270" height="56" fill="#ffffff" stroke="#475569" stroke-width="1.5"/>
+<text x="165" y="408" font-size="17" text-anchor="middle" fill="#0f172a">Serializable</text>
+<rect x="310" y="374" width="130" height="56" fill="#bbf7d0" stroke="#475569" stroke-width="1.5"/>
+<text x="375" y="408" font-size="16" text-anchor="middle" fill="#0f172a">impide</text>
+<rect x="450" y="374" width="130" height="56" fill="#bbf7d0" stroke="#475569" stroke-width="1.5"/>
+<text x="515" y="408" font-size="16" text-anchor="middle" fill="#0f172a">impide</text>
+<rect x="590" y="374" width="130" height="56" fill="#bbf7d0" stroke="#475569" stroke-width="1.5"/>
+<text x="655" y="408" font-size="16" text-anchor="middle" fill="#0f172a">impide</text>
+<rect x="730" y="374" width="130" height="56" fill="#bbf7d0" stroke="#475569" stroke-width="1.5"/>
+<text x="795" y="408" font-size="16" text-anchor="middle" fill="#0f172a">impide</text>
+<rect x="870" y="374" width="100" height="56" fill="#bbf7d0" stroke="#475569" stroke-width="1.5"/>
+<text x="920" y="408" font-size="16" text-anchor="middle" fill="#0f172a">impide</text>
+
+<rect x="30" y="450" width="940" height="95" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="500" y="480" font-size="17" text-anchor="middle" fill="#0f172a">Perdida = actualización perdida; Sesgo = sesgo de escritura. Amarillo: depende del motor.</text>
+<text x="500" y="508" font-size="17" text-anchor="middle" fill="#0f172a">Es el modelo de los libros; cada motor se desvía en detalles.</text>
+<text x="500" y="534" font-size="17" text-anchor="middle" fill="#0f172a">Hay que leer su documentación y probar el caso que importa.</text>
+</svg>

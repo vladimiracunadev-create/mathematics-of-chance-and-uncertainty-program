@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Una transacción lleva de un estado válido a otro estado válido</title>
+<desc>Un óvalo grande representa los estados válidos, que cumplen todas las reglas. Dentro hay dos puntos, el estado antes con A 50000 y B 30000 y el estado después con A 38000 y B 42000, unidos por una flecha de transferencia confirmada. Fuera del óvalo, en la zona de estados inválidos, hay dos estados rechazados con flechas cortadas: saldo negativo y total de 75500.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La consistencia define el óvalo; la transacción no puede salirse</text>
+<ellipse cx="400" cy="290" rx="340" ry="200" fill="#dcfce7" stroke="#166534" stroke-width="3"/>
+<text x="400" y="130" font-size="20" text-anchor="middle" fill="#14532d" font-weight="bold">Estados válidos (cumplen todas las reglas)</text>
+<rect x="110" y="250" width="200" height="90" fill="#ffffff" stroke="#166534" stroke-width="2"/>
+<text x="210" y="283" font-size="18" text-anchor="middle" fill="#0f172a">Antes</text>
+<text x="210" y="312" font-size="17" text-anchor="middle" fill="#0f172a">A 50000, B 30000</text>
+<rect x="490" y="250" width="200" height="90" fill="#ffffff" stroke="#166534" stroke-width="2"/>
+<text x="590" y="283" font-size="18" text-anchor="middle" fill="#0f172a">Después</text>
+<text x="590" y="312" font-size="17" text-anchor="middle" fill="#0f172a">A 38000, B 42000</text>
+<line x1="310" y1="295" x2="480" y2="295" stroke="#166534" stroke-width="4"/>
+<polygon points="480,283 500,295 480,307" fill="#166534"/>
+<text x="400" y="278" font-size="17" text-anchor="middle" fill="#14532d">12000 de A a B</text>
+<text x="400" y="326" font-size="17" text-anchor="middle" fill="#14532d">confirmada</text>
+<text x="400" y="405" font-size="17" text-anchor="middle" fill="#0f172a">Total 80000, saldos no negativos, asientos que suman cero</text>
+<rect x="760" y="150" width="210" height="100" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+<text x="865" y="180" font-size="17" text-anchor="middle" fill="#7f1d1d" font-weight="bold">Saldo -61999</text>
+<text x="865" y="206" font-size="16" text-anchor="middle" fill="#0f172a">retirar 99999 de A</text>
+<text x="865" y="230" font-size="16" text-anchor="middle" fill="#0f172a">regla saldo &gt;= 0</text>
+<rect x="760" y="340" width="210" height="100" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+<text x="865" y="370" font-size="17" text-anchor="middle" fill="#7f1d1d" font-weight="bold">Total 75500</text>
+<text x="865" y="396" font-size="16" text-anchor="middle" fill="#0f172a">5000 salen, 500 entran</text>
+<text x="865" y="420" font-size="16" text-anchor="middle" fill="#0f172a">asientos suman -4500</text>
+<line x1="690" y1="250" x2="750" y2="215" stroke="#b91c1c" stroke-width="3" stroke-dasharray="7 5"/>
+<line x1="690" y1="330" x2="750" y2="375" stroke="#b91c1c" stroke-width="3" stroke-dasharray="7 5"/>
+<text x="865" y="480" font-size="17" text-anchor="middle" fill="#7f1d1d">Inválidos: rollback</text>
+<text x="500" y="535" font-size="17" text-anchor="middle" fill="#334155">El estado inválido nunca llega a confirmarse, aunque dentro de la transacción exista un instante.</text>
+</svg>

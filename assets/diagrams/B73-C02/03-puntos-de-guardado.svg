@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Lote de tres pasos con puntos de guardado</title>
+<desc>Un lote dentro de una transacción con tres pasos. El paso 1 mueve 1000 de A a B y se libera. El paso 2 intenta mover 500000 de B a A, viola la regla de saldo no negativo y se descarta con rollback to. El paso 3 mueve 2000 de B a A y se aplica. Al final el commit deja A en 39000 y B en 41000.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un lote: begin, tres puntos de guardado y un solo commit</text>
+<rect x="30" y="70" width="940" height="330" fill="#eff6ff" stroke="#0369a1" stroke-width="2.5" stroke-dasharray="10 6"/>
+<text x="60" y="100" font-size="18" fill="#0369a1" font-weight="bold">transacción exterior (begin ... commit)</text>
+<rect x="60" y="125" width="270" height="250" fill="#dcfce7" stroke="#166534" stroke-width="2"/>
+<text x="195" y="158" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">savepoint p1</text>
+<text x="195" y="192" font-size="17" text-anchor="middle" fill="#0f172a">mover 1000 de A a B</text>
+<text x="195" y="222" font-size="17" text-anchor="middle" fill="#0f172a">sin problema</text>
+<text x="195" y="262" font-size="18" text-anchor="middle" fill="#14532d" font-weight="bold">release p1</text>
+<text x="195" y="300" font-size="17" text-anchor="middle" fill="#0f172a">A = 37000</text>
+<text x="195" y="326" font-size="17" text-anchor="middle" fill="#0f172a">B = 43000</text>
+<text x="195" y="356" font-size="16" text-anchor="middle" fill="#14532d">aplicado</text>
+<rect x="365" y="125" width="270" height="250" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+<text x="500" y="158" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">savepoint p2</text>
+<text x="500" y="192" font-size="17" text-anchor="middle" fill="#0f172a">mover 500000 de B a A</text>
+<text x="500" y="222" font-size="17" text-anchor="middle" fill="#7f1d1d">saldo de B sería negativo</text>
+<text x="500" y="262" font-size="18" text-anchor="middle" fill="#7f1d1d" font-weight="bold">rollback to p2</text>
+<text x="500" y="300" font-size="17" text-anchor="middle" fill="#0f172a">A = 37000</text>
+<text x="500" y="326" font-size="17" text-anchor="middle" fill="#0f172a">B = 43000</text>
+<text x="500" y="356" font-size="16" text-anchor="middle" fill="#7f1d1d">descartado, sin huella</text>
+<rect x="670" y="125" width="270" height="250" fill="#dcfce7" stroke="#166534" stroke-width="2"/>
+<text x="805" y="158" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">savepoint p3</text>
+<text x="805" y="192" font-size="17" text-anchor="middle" fill="#0f172a">mover 2000 de B a A</text>
+<text x="805" y="222" font-size="17" text-anchor="middle" fill="#0f172a">sin problema</text>
+<text x="805" y="262" font-size="18" text-anchor="middle" fill="#14532d" font-weight="bold">release p3</text>
+<text x="805" y="300" font-size="17" text-anchor="middle" fill="#0f172a">A = 39000</text>
+<text x="805" y="326" font-size="17" text-anchor="middle" fill="#0f172a">B = 41000</text>
+<text x="805" y="356" font-size="16" text-anchor="middle" fill="#14532d">aplicado</text>
+<rect x="150" y="440" width="700" height="90" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+<text x="500" y="474" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">commit: quedan los pasos 1 y 3, con 6 asientos en total</text>
+<text x="500" y="506" font-size="18" text-anchor="middle" fill="#0f172a">Total 39000 + 41000 = 80000, igual que al empezar</text>
+</svg>

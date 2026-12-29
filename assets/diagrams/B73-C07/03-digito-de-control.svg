@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cálculo del dígito de control de Luhn paso a paso</title>
+<desc>Para el cuerpo sintético 7350291 se leen los dígitos de derecha a izquierda, se duplican los de posición par, se restan 9 cuando el doble pasa de 9, se suman 24 y el dígito de control es 6, de modo que el identificador completo es 73502916.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Dígito de control para el cuerpo 7350291</text>
+<text x="120" y="110" font-size="18" text-anchor="end" fill="#0f172a">Dígito</text>
+<text x="120" y="190" font-size="18" text-anchor="end" fill="#0f172a">¿Se duplica?</text>
+<text x="120" y="270" font-size="18" text-anchor="end" fill="#0f172a">Resultado</text>
+<g text-anchor="middle" font-size="22" fill="#0f172a">
+<rect x="150" y="75" width="90" height="50" fill="#e2e8f0" stroke="#334155"/><text x="195" y="110">1</text>
+<rect x="260" y="75" width="90" height="50" fill="#e2e8f0" stroke="#334155"/><text x="305" y="110">9</text>
+<rect x="370" y="75" width="90" height="50" fill="#e2e8f0" stroke="#334155"/><text x="415" y="110">2</text>
+<rect x="480" y="75" width="90" height="50" fill="#e2e8f0" stroke="#334155"/><text x="525" y="110">0</text>
+<rect x="590" y="75" width="90" height="50" fill="#e2e8f0" stroke="#334155"/><text x="635" y="110">5</text>
+<rect x="700" y="75" width="90" height="50" fill="#e2e8f0" stroke="#334155"/><text x="745" y="110">3</text>
+<rect x="810" y="75" width="90" height="50" fill="#e2e8f0" stroke="#334155"/><text x="855" y="110">7</text>
+</g>
+<g text-anchor="middle" font-size="18" fill="#0f172a">
+<text x="195" y="195">sí</text><text x="305" y="195">no</text><text x="415" y="195">sí</text><text x="525" y="195">no</text>
+<text x="635" y="195">sí</text><text x="745" y="195">no</text><text x="855" y="195">sí</text>
+</g>
+<g text-anchor="middle" font-size="22" fill="#0f172a">
+<rect x="150" y="235" width="90" height="50" fill="#38bdf8" stroke="#334155"/><text x="195" y="270">2</text>
+<rect x="260" y="235" width="90" height="50" fill="#e2e8f0" stroke="#334155"/><text x="305" y="270">9</text>
+<rect x="370" y="235" width="90" height="50" fill="#38bdf8" stroke="#334155"/><text x="415" y="270">4</text>
+<rect x="480" y="235" width="90" height="50" fill="#e2e8f0" stroke="#334155"/><text x="525" y="270">0</text>
+<rect x="590" y="235" width="90" height="50" fill="#38bdf8" stroke="#334155"/><text x="635" y="270">1</text>
+<rect x="700" y="235" width="90" height="50" fill="#e2e8f0" stroke="#334155"/><text x="745" y="270">3</text>
+<rect x="810" y="235" width="90" height="50" fill="#38bdf8" stroke="#334155"/><text x="855" y="270">5</text>
+</g>
+<text x="500" y="335" font-size="18" text-anchor="middle" fill="#0f172a">10 se reduce a 1 y 14 a 5 (se resta 9 al doble cuando pasa de 9)</text>
+<text x="500" y="385" font-size="20" text-anchor="middle" fill="#0f172a">Suma = 2 + 9 + 4 + 0 + 1 + 3 + 5 = 24</text>
+<text x="500" y="425" font-size="20" text-anchor="middle" fill="#0f172a">Control = (10 − 24 mod 10) mod 10 = 6</text>
+<rect x="300" y="450" width="400" height="55" fill="#34d399" stroke="#334155"/>
+<text x="500" y="486" font-size="22" text-anchor="middle" font-weight="bold" fill="#0f172a">Identificador completo: 73502916</text>
+</svg>
