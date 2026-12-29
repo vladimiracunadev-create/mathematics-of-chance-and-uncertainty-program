@@ -3,9 +3,9 @@
 
 # 📘 Bloque 70 — Impacto social y salud
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 1564 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 1580 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-1564-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-1580-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -114,26 +114,26 @@ Entre las dos fases hay un salto de enfoque. En la primera aprendes qué hay y q
 | [B70-C03 — Estigma](B70-C03.md) | ✅ desarrollada | B66, B68 |
 | [B70-C04 — Prevención](B70-C04.md) | ✅ desarrollada | B66, B68 |
 | [B70-C05 — Derivación profesional](B70-C05.md) | ✅ desarrollada | B66, B68 |
-| [B70-C06 — Protección de menores](B70-C06.md) | 📝 ficha (por desarrollar) | B66, B68 |
-| [B70-C07 — Políticas públicas](B70-C07.md) | 📝 ficha (por desarrollar) | B66, B68 |
+| [B70-C06 — Protección de menores](B70-C06.md) | ✅ desarrollada | B66, B68 |
+| [B70-C07 — Políticas públicas](B70-C07.md) | ✅ desarrollada | B66, B68 |
 | [B70-C08 — Investigación ética](B70-C08.md) | ✅ desarrollada | B66, B68 |
 | [B70-C09 — Medición de impacto](B70-C09.md) | ✅ desarrollada | B66, B68 |
 | [B70-C10 — Recursos de ayuda](B70-C10.md) | ✅ desarrollada | B66, B68 |
 | [B70-C11 — Distinción entre participación y trastorno](B70-C11.md) | ✅ desarrollada | B66, B68 |
-| [B70-C12 — Factores de riesgo y protección](B70-C12.md) | 📝 ficha (por desarrollar) | B66, B68 |
-| [B70-C13 — Consecuencias económicas familiares](B70-C13.md) | 📝 ficha (por desarrollar) | B66, B68 |
-| [B70-C14 — Estigma y barreras de ayuda](B70-C14.md) | 📝 ficha (por desarrollar) | B66, B68 |
+| [B70-C12 — Factores de riesgo y protección](B70-C12.md) | ✅ desarrollada | B66, B68 |
+| [B70-C13 — Consecuencias económicas familiares](B70-C13.md) | ✅ desarrollada | B66, B68 |
+| [B70-C14 — Estigma y barreras de ayuda](B70-C14.md) | ✅ desarrollada | B66, B68 |
 | [B70-C15 — Investigación epidemiológica y sus límites](B70-C15.md) | ✅ desarrollada | B66, B68 |
 | [B70-C16 — Indicadores poblacionales](B70-C16.md) | ✅ desarrollada | B66, B68 |
 | [B70-C17 — Protección de personas vulnerables](B70-C17.md) | ✅ desarrollada | B66, B68 |
 | [B70-C18 — Prevención primaria, secundaria y terciaria](B70-C18.md) | ✅ desarrollada | B66, B68 |
-| [B70-C19 — Política de autoexclusión](B70-C19.md) | 📝 ficha (por desarrollar) | B66, B68 |
-| [B70-C20 — Publicidad y exposición de menores](B70-C20.md) | 📝 ficha (por desarrollar) | B66, B68 |
+| [B70-C19 — Política de autoexclusión](B70-C19.md) | ✅ desarrollada | B66, B68 |
+| [B70-C20 — Publicidad y exposición de menores](B70-C20.md) | ✅ desarrollada | B66, B68 |
 | [B70-C21 — Impactos laborales y sociales](B70-C21.md) | ✅ desarrollada | B66, B68 |
 | [B70-C22 — Recursos de ayuda por jurisdicción](B70-C22.md) | ✅ desarrollada | B66, B68 |
 | [B70-C23 — Evaluación de intervenciones](B70-C23.md) | ✅ desarrollada | B66, B68 |
 | [B70-C24 — Investigación con consentimiento](B70-C24.md) | ✅ desarrollada | B66, B68 |
-| [B70-C25 — Comunicación no estigmatizante](B70-C25.md) | 📝 ficha (por desarrollar) | B66, B68 |
+| [B70-C25 — Comunicación no estigmatizante](B70-C25.md) | ✅ desarrollada | B66, B68 |
 <!-- clases:fin -->
 
 Las clases de este bloque son fichas de temario revisado y desarrollo pendiente. Todavía no están redactadas como lecciones completas. El estado de cada clase figura en la tabla de clases de la guía del bloque y el de todo el programa en el [estado del programa](../../docs/status.md); ninguna se considera completa sin revisión humana independiente. Esta guía te sirve para estudiar el tema mientras tanto y para saber qué esperar de cada ficha.

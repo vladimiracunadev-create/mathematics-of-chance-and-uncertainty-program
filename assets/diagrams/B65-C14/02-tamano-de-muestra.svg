@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Tamaño de muestra de auditoría según la tasa de desviación que se quiere detectar</title>
+<desc>Barras horizontales: para detectar con 95 por ciento de confianza una tasa de desviación de 5 por ciento hacen falta 59 registros, para 2 por ciento 149 y para 1 por ciento 299. En una población finita de 1.000 registros con 20 desviaciones bastan 138.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cuanto más rara la desviación, más registros hay que mirar</text>
+<line x1="280" y1="80" x2="280" y2="400" stroke="#334155" stroke-width="2"/>
+<text x="265" y="125" font-size="17" text-anchor="end" fill="#0f172a" font-weight="bold">Tasa 5 %</text>
+<rect x="280" y="95" width="118" height="45" fill="#4ade80" stroke="#334155" stroke-width="2"/>
+<text x="410" y="125" font-size="18" fill="#0f172a" font-weight="bold">59 registros</text>
+<text x="265" y="205" font-size="17" text-anchor="end" fill="#0f172a" font-weight="bold">Tasa 2 %</text>
+<rect x="280" y="175" width="298" height="45" fill="#fbbf24" stroke="#334155" stroke-width="2"/>
+<text x="590" y="205" font-size="18" fill="#0f172a" font-weight="bold">149 registros</text>
+<text x="265" y="285" font-size="17" text-anchor="end" fill="#0f172a" font-weight="bold">Tasa 1 %</text>
+<rect x="280" y="255" width="598" height="45" fill="#f87171" stroke="#334155" stroke-width="2"/>
+<text x="890" y="285" font-size="18" fill="#0f172a" font-weight="bold">299</text>
+<text x="265" y="365" font-size="17" text-anchor="end" fill="#0f172a" font-weight="bold">2 % de 1.000</text>
+<rect x="280" y="335" width="276" height="45" fill="#38bdf8" stroke="#334155" stroke-width="2"/>
+<text x="568" y="365" font-size="18" fill="#0f172a" font-weight="bold">138 registros (exacto)</text>
+<text x="500" y="440" font-size="16" text-anchor="middle" fill="#0f172a">Fórmula con población grande: n = ln(0,05) / ln(1 - p). Con población finita se usa la hipergeométrica.</text>
+<text x="500" y="468" font-size="16" text-anchor="middle" fill="#0f172a">Si la muestra no encuentra ninguna desviación, se concluye «tasa probablemente menor que p», no «cero».</text>
+<text x="500" y="505" font-size="15" text-anchor="middle" fill="#475569">Escala: 2 píxeles por registro. Datos sintéticos.</text>
+</svg>

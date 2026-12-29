@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cadena de huellas de un registro de auditoría con un registro alterado</title>
+<desc>Cuatro registros encadenados, cada uno con la huella calculada a partir del registro y de la huella anterior. El tercer registro se editó de cambio de versión 2.4 a 2.5 sin recalcular su huella, y la verificación detecta el fallo en el índice 2.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Si alguien edita un registro, la cadena se rompe</text>
+<rect x="30" y="90" width="215" height="170" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="137" y="120" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Registro 0</text>
+<text x="137" y="150" font-size="15" text-anchor="middle" fill="#0f172a">alta de juego J1</text>
+<text x="137" y="188" font-size="15" text-anchor="middle" fill="#475569">huella e66b5cdd0c87</text>
+<text x="137" y="214" font-size="15" text-anchor="middle" fill="#475569">depende de: 000…0</text>
+<text x="137" y="240" font-size="15" text-anchor="middle" fill="#0f172a">correcto</text>
+<rect x="270" y="90" width="215" height="170" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="377" y="120" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Registro 1</text>
+<text x="377" y="150" font-size="15" text-anchor="middle" fill="#0f172a">prueba de RNG aprobada</text>
+<text x="377" y="188" font-size="15" text-anchor="middle" fill="#475569">huella 7bd12d849575</text>
+<text x="377" y="214" font-size="15" text-anchor="middle" fill="#475569">depende de: e66b5cdd…</text>
+<text x="377" y="240" font-size="15" text-anchor="middle" fill="#0f172a">correcto</text>
+<rect x="510" y="90" width="215" height="170" fill="#fca5a5" stroke="#b91c1c" stroke-width="4"/>
+<text x="617" y="120" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Registro 2 (editado)</text>
+<text x="617" y="150" font-size="15" text-anchor="middle" fill="#0f172a">cambio de versión 2.5</text>
+<text x="617" y="188" font-size="15" text-anchor="middle" fill="#475569">huella 73af281ea409</text>
+<text x="617" y="214" font-size="15" text-anchor="middle" fill="#475569">no coincide con 2.5</text>
+<text x="617" y="240" font-size="15" text-anchor="middle" fill="#0f172a" font-weight="bold">fallo en el índice 2</text>
+<rect x="750" y="90" width="220" height="170" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="860" y="120" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Registro 3</text>
+<text x="860" y="150" font-size="15" text-anchor="middle" fill="#0f172a">informe enviado</text>
+<text x="860" y="188" font-size="15" text-anchor="middle" fill="#475569">huella 31832819fb49</text>
+<text x="860" y="214" font-size="15" text-anchor="middle" fill="#475569">depende de: 73af281e…</text>
+<text x="860" y="240" font-size="15" text-anchor="middle" fill="#0f172a">en duda</text>
+<polygon points="270,175 258,168 258,182" fill="#334155"/>
+<polygon points="510,175 498,168 498,182" fill="#334155"/>
+<polygon points="750,175 738,168 738,182" fill="#334155"/>
+<rect x="30" y="310" width="940" height="200" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="345" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">Qué demuestra y qué no</text>
+<text x="500" y="380" font-size="16" text-anchor="middle" fill="#0f172a">Demuestra: ningún registro cambió desde que se calculó la cadena, o dónde empezó el cambio.</text>
+<text x="500" y="410" font-size="16" text-anchor="middle" fill="#0f172a">No demuestra: que los registros sean ciertos, completos ni que se escribieran a tiempo.</text>
+<text x="500" y="440" font-size="16" text-anchor="middle" fill="#0f172a">Quien edita y recalcula toda la cadena no deja rastro, salvo que la última huella</text>
+<text x="500" y="468" font-size="16" text-anchor="middle" fill="#0f172a">se haya guardado aparte, con un tercero o con fecha, antes de la edición.</text>
+</svg>

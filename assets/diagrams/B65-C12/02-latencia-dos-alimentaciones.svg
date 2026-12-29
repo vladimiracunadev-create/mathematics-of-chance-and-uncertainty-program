@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Latencia de dos alimentaciones sintéticas</title>
+<desc>Barras horizontales con la media, la mediana, el percentil 95 y el percentil 99 de la latencia, en segundos, de dos alimentaciones ficticias A y B. A tiene 1,09, 0,99, 1,95 y 2,67 segundos; B tiene 2,02, 1,45, 5,60 y 9,02 segundos.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La cola importa más que la media</text>
+<line x1="200" y1="70" x2="200" y2="470" stroke="#334155" stroke-width="2"/>
+<text x="185" y="125" font-size="17" text-anchor="end" fill="#0f172a" font-weight="bold">Media</text>
+<rect x="200" y="85" width="49" height="30" fill="#38bdf8" stroke="#334155" stroke-width="1"/>
+<text x="257" y="107" font-size="15" fill="#0f172a">A: 1,09 s</text>
+<rect x="200" y="120" width="91" height="30" fill="#fb923c" stroke="#334155" stroke-width="1"/>
+<text x="299" y="142" font-size="15" fill="#0f172a">B: 2,02 s</text>
+<text x="185" y="225" font-size="17" text-anchor="end" fill="#0f172a" font-weight="bold">Mediana</text>
+<rect x="200" y="185" width="45" height="30" fill="#38bdf8" stroke="#334155" stroke-width="1"/>
+<text x="253" y="207" font-size="15" fill="#0f172a">A: 0,99 s</text>
+<rect x="200" y="220" width="65" height="30" fill="#fb923c" stroke="#334155" stroke-width="1"/>
+<text x="273" y="242" font-size="15" fill="#0f172a">B: 1,45 s</text>
+<text x="185" y="325" font-size="17" text-anchor="end" fill="#0f172a" font-weight="bold">Percentil 95</text>
+<rect x="200" y="285" width="88" height="30" fill="#38bdf8" stroke="#334155" stroke-width="1"/>
+<text x="296" y="307" font-size="15" fill="#0f172a">A: 1,95 s</text>
+<rect x="200" y="320" width="252" height="30" fill="#fb923c" stroke="#334155" stroke-width="1"/>
+<text x="460" y="342" font-size="15" fill="#0f172a">B: 5,60 s</text>
+<text x="185" y="425" font-size="17" text-anchor="end" fill="#0f172a" font-weight="bold">Percentil 99</text>
+<rect x="200" y="385" width="120" height="30" fill="#38bdf8" stroke="#334155" stroke-width="1"/>
+<text x="328" y="407" font-size="15" fill="#0f172a">A: 2,67 s</text>
+<rect x="200" y="420" width="406" height="30" fill="#fb923c" stroke="#334155" stroke-width="1"/>
+<text x="614" y="442" font-size="15" fill="#0f172a">B: 9,02 s</text>
+<text x="500" y="505" font-size="16" text-anchor="middle" fill="#0f172a">La media de B es 1,85 veces la de A; su percentil 99 es 3,4 veces el de A.</text>
+<text x="500" y="532" font-size="15" text-anchor="middle" fill="#475569">Datos sintéticos, 5.000 eventos por alimentación. Escala: 45 píxeles por segundo.</text>
+</svg>

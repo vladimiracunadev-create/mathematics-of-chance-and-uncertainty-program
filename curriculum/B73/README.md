@@ -3,9 +3,9 @@
 
 # 📘 Bloque 73 — Sistemas transaccionales
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 1564 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 1580 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-1564-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-1580-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -125,13 +125,13 @@ Lee la figura así. Los dos asientos (menos 120,00 en A y más 120,00 en B) suma
 <!-- clases:inicio -->
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
-| [B73-C01 — Ledger sintético](B73-C01.md) | 📝 ficha (por desarrollar) | B71, B72 |
+| [B73-C01 — Ledger sintético](B73-C01.md) | ✅ desarrollada | B71, B72 |
 | [B73-C02 — Atomicidad](B73-C02.md) | 📝 ficha (por desarrollar) | B71, B72 |
 | [B73-C03 — Consistencia](B73-C03.md) | 📝 ficha (por desarrollar) | B71, B72 |
 | [B73-C04 — Aislamiento](B73-C04.md) | 📝 ficha (por desarrollar) | B71, B72 |
 | [B73-C05 — Durabilidad](B73-C05.md) | 📝 ficha (por desarrollar) | B71, B72 |
 | [B73-C06 — Conciliación](B73-C06.md) | 📝 ficha (por desarrollar) | B71, B72 |
-| [B73-C07 — Identificadores](B73-C07.md) | 📝 ficha (por desarrollar) | B71, B72 |
+| [B73-C07 — Identificadores](B73-C07.md) | ✅ desarrollada | B71, B72 |
 | [B73-C08 — Reintentos](B73-C08.md) | 📝 ficha (por desarrollar) | B71, B72 |
 | [B73-C09 — Integridad](B73-C09.md) | 📝 ficha (por desarrollar) | B71, B72 |
 | [B73-C10 — Auditoría](B73-C10.md) | 📝 ficha (por desarrollar) | B71, B72 |

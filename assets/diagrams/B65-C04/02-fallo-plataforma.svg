@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif" font-size="16">
+<title>Qué operadores pierden la plataforma si falla Plat1</title>
+<desc>Plat1 a la izquierda enlazada con Op1, Op2 y Op3, marcados en rosa como afectados sin alternativa. Op4 queda a salvo en verde porque su plataforma procede de Mixta1.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Prueba de fallo: ¿quién se queda sin plataforma?</text>
+<rect x="60" y="200" width="220" height="100" fill="#fbcfe8" stroke="#334155" stroke-width="3"/>
+<text x="170" y="245" text-anchor="middle" font-weight="bold" fill="#0f172a">Plat1 falla</text>
+<text x="170" y="273" text-anchor="middle" fill="#0f172a">3 operadores la usan</text>
+<rect x="470" y="85" width="220" height="70" fill="#fbcfe8" stroke="#334155" stroke-width="2"/>
+<text x="580" y="128" text-anchor="middle" fill="#0f172a">Op1: sin plataforma</text>
+<rect x="470" y="185" width="220" height="70" fill="#fbcfe8" stroke="#334155" stroke-width="2"/>
+<text x="580" y="228" text-anchor="middle" fill="#0f172a">Op2: sin plataforma</text>
+<rect x="470" y="285" width="220" height="70" fill="#fbcfe8" stroke="#334155" stroke-width="2"/>
+<text x="580" y="328" text-anchor="middle" fill="#0f172a">Op3: sin plataforma</text>
+<rect x="470" y="385" width="220" height="70" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="580" y="428" text-anchor="middle" fill="#0f172a">Op4: sigue con Mixta1</text>
+<line x1="280" y1="225" x2="465" y2="120" stroke="#334155" stroke-width="2"/>
+<line x1="280" y1="240" x2="465" y2="220" stroke="#334155" stroke-width="2"/>
+<line x1="280" y1="262" x2="465" y2="320" stroke="#334155" stroke-width="2"/>
+<line x1="280" y1="285" x2="465" y2="415" stroke="#334155" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="700" y="120" fill="#475569">Op1, Op2, Op3: 3 de 4</text>
+<rect x="740" y="190" width="230" height="170" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="855" y="225" text-anchor="middle" font-weight="bold" fill="#0f172a">Qué mide</text>
+<text x="855" y="252" text-anchor="middle" fill="#0f172a">cuántos operadores</text>
+<text x="855" y="274" text-anchor="middle" fill="#0f172a">no tienen alternativa</text>
+<text x="855" y="306" text-anchor="middle" fill="#0f172a">en los datos del mapa.</text>
+<text x="855" y="334" text-anchor="middle" fill="#475569">No mide el tiempo ni el coste.</text>
+<text x="500" y="515" text-anchor="middle" fill="#475569">Solo vale lo que consta: una relación no registrada podría ofrecer alternativa.</text>
+</svg>
