@@ -3,9 +3,9 @@
 
 # 📘 Bloque 69 — Diseño digital responsable
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 1508 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 1535 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-1508-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-1535-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -125,21 +125,21 @@ Las clases se numeran de forma consecutiva, de C01 a C23, en el mismo orden en q
 |---|---|---|
 | [B69-C01 — Patrones oscuros](B69-C01.md) | ✅ desarrollada | B66, B67, B75 |
 | [B69-C02 — Accesibilidad](B69-C02.md) | ✅ desarrollada | B66, B67, B75 |
-| [B69-C03 — Información de riesgo](B69-C03.md) | 📝 ficha (por desarrollar) | B66, B67, B75 |
-| [B69-C04 — Límites voluntarios](B69-C04.md) | 📝 ficha (por desarrollar) | B66, B67, B75 |
-| [B69-C05 — Pausas](B69-C05.md) | 📝 ficha (por desarrollar) | B66, B67, B75 |
-| [B69-C06 — Autoexclusión](B69-C06.md) | 📝 ficha (por desarrollar) | B66, B67, B75 |
+| [B69-C03 — Información de riesgo](B69-C03.md) | ✅ desarrollada | B66, B67, B75 |
+| [B69-C04 — Límites voluntarios](B69-C04.md) | ✅ desarrollada | B66, B67, B75 |
+| [B69-C05 — Pausas](B69-C05.md) | ✅ desarrollada | B66, B67, B75 |
+| [B69-C06 — Autoexclusión](B69-C06.md) | ✅ desarrollada | B66, B67, B75 |
 | [B69-C07 — Notificaciones](B69-C07.md) | 📝 ficha (por desarrollar) | B66, B67, B75 |
 | [B69-C08 — Diseño inclusivo](B69-C08.md) | ✅ desarrollada | B66, B67, B75 |
-| [B69-C09 — Pruebas UX](B69-C09.md) | 📝 ficha (por desarrollar) | B66, B67, B75 |
-| [B69-C10 — Evaluación de daño](B69-C10.md) | 📝 ficha (por desarrollar) | B66, B67, B75 |
-| [B69-C11 — Patrones oscuros y taxonomía](B69-C11.md) | 📝 ficha (por desarrollar) | B66, B67, B75 |
-| [B69-C12 — Información clara de costos y probabilidades](B69-C12.md) | 📝 ficha (por desarrollar) | B66, B67, B75 |
+| [B69-C09 — Pruebas UX](B69-C09.md) | ✅ desarrollada | B66, B67, B75 |
+| [B69-C10 — Evaluación de daño](B69-C10.md) | ✅ desarrollada | B66, B67, B75 |
+| [B69-C11 — Patrones oscuros y taxonomía](B69-C11.md) | ✅ desarrollada | B66, B67, B75 |
+| [B69-C12 — Información clara de costos y probabilidades](B69-C12.md) | ✅ desarrollada | B66, B67, B75 |
 | [B69-C13 — Diseño de límites y pausas](B69-C13.md) | 📝 ficha (por desarrollar) | B66, B67, B75 |
 | [B69-C14 — Autoexclusión y su verificación](B69-C14.md) | 📝 ficha (por desarrollar) | B66, B67, B75 |
-| [B69-C15 — Accesibilidad cognitiva](B69-C15.md) | 📝 ficha (por desarrollar) | B66, B67, B75 |
-| [B69-C16 — Fricción protectora](B69-C16.md) | 📝 ficha (por desarrollar) | B66, B67, B75 |
-| [B69-C17 — Notificaciones y consentimiento](B69-C17.md) | 📝 ficha (por desarrollar) | B66, B67, B75 |
+| [B69-C15 — Accesibilidad cognitiva](B69-C15.md) | ✅ desarrollada | B66, B67, B75 |
+| [B69-C16 — Fricción protectora](B69-C16.md) | ✅ desarrollada | B66, B67, B75 |
+| [B69-C17 — Notificaciones y consentimiento](B69-C17.md) | ✅ desarrollada | B66, B67, B75 |
 | [B69-C18 — Evaluación ética de A/B](B69-C18.md) | 📝 ficha (por desarrollar) | B66, B67, B75 |
 | [B69-C19 — Detección de sesgo de interfaz](B69-C19.md) | 📝 ficha (por desarrollar) | B66, B67, B75 |
 | [B69-C20 — Protección de menores](B69-C20.md) | 📝 ficha (por desarrollar) | B66, B67, B75 |

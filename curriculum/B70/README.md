@@ -3,9 +3,9 @@
 
 # 📘 Bloque 70 — Impacto social y salud
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 1508 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 1535 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-1508-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-1535-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -109,14 +109,14 @@ Entre las dos fases hay un salto de enfoque. En la primera aprendes qué hay y q
 <!-- clases:inicio -->
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
-| [B70-C01 — Daño económico](B70-C01.md) | 📝 ficha (por desarrollar) | B66, B68 |
+| [B70-C01 — Daño económico](B70-C01.md) | ✅ desarrollada | B66, B68 |
 | [B70-C02 — Riesgos familiares](B70-C02.md) | 📝 ficha (por desarrollar) | B66, B68 |
 | [B70-C03 — Estigma](B70-C03.md) | 📝 ficha (por desarrollar) | B66, B68 |
 | [B70-C04 — Prevención](B70-C04.md) | 📝 ficha (por desarrollar) | B66, B68 |
 | [B70-C05 — Derivación profesional](B70-C05.md) | 📝 ficha (por desarrollar) | B66, B68 |
 | [B70-C06 — Protección de menores](B70-C06.md) | 📝 ficha (por desarrollar) | B66, B68 |
 | [B70-C07 — Políticas públicas](B70-C07.md) | 📝 ficha (por desarrollar) | B66, B68 |
-| [B70-C08 — Investigación ética](B70-C08.md) | 📝 ficha (por desarrollar) | B66, B68 |
+| [B70-C08 — Investigación ética](B70-C08.md) | ✅ desarrollada | B66, B68 |
 | [B70-C09 — Medición de impacto](B70-C09.md) | 📝 ficha (por desarrollar) | B66, B68 |
 | [B70-C10 — Recursos de ayuda](B70-C10.md) | 📝 ficha (por desarrollar) | B66, B68 |
 | [B70-C11 — Distinción entre participación y trastorno](B70-C11.md) | 📝 ficha (por desarrollar) | B66, B68 |
@@ -129,7 +129,7 @@ Entre las dos fases hay un salto de enfoque. En la primera aprendes qué hay y q
 | [B70-C18 — Prevención primaria, secundaria y terciaria](B70-C18.md) | 📝 ficha (por desarrollar) | B66, B68 |
 | [B70-C19 — Política de autoexclusión](B70-C19.md) | 📝 ficha (por desarrollar) | B66, B68 |
 | [B70-C20 — Publicidad y exposición de menores](B70-C20.md) | 📝 ficha (por desarrollar) | B66, B68 |
-| [B70-C21 — Impactos laborales y sociales](B70-C21.md) | 📝 ficha (por desarrollar) | B66, B68 |
+| [B70-C21 — Impactos laborales y sociales](B70-C21.md) | ✅ desarrollada | B66, B68 |
 | [B70-C22 — Recursos de ayuda por jurisdicción](B70-C22.md) | 📝 ficha (por desarrollar) | B66, B68 |
 | [B70-C23 — Evaluación de intervenciones](B70-C23.md) | 📝 ficha (por desarrollar) | B66, B68 |
 | [B70-C24 — Investigación con consentimiento](B70-C24.md) | 📝 ficha (por desarrollar) | B66, B68 |

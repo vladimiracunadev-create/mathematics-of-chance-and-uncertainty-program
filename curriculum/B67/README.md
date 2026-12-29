@@ -3,9 +3,9 @@
 
 # 📘 Bloque 67 — Economía conductual
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 1508 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 1535 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-1508-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-1535-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -137,8 +137,8 @@ Con las dos figuras en la cabeza, el resto del bloque se organiza solo. Todo lo 
 | [B67-C20 — Sesgo de statu quo](B67-C20.md) | ✅ desarrollada | B34, B66 |
 | [B67-C21 — Incentivos y efectos no deseados](B67-C21.md) | ✅ desarrollada | B34, B66 |
 | [B67-C22 — Arquitectura de decisiones responsable](B67-C22.md) | ✅ desarrollada | B34, B66 |
-| [B67-C23 — Evaluación de bienestar](B67-C23.md) | 📝 ficha (por desarrollar) | B34, B66 |
-| [B67-C24 — Replicación y controversias](B67-C24.md) | 📝 ficha (por desarrollar) | B34, B66 |
+| [B67-C23 — Evaluación de bienestar](B67-C23.md) | ✅ desarrollada | B34, B66 |
+| [B67-C24 — Replicación y controversias](B67-C24.md) | ✅ desarrollada | B34, B66 |
 <!-- clases:fin -->
 
 ## Clase por clase

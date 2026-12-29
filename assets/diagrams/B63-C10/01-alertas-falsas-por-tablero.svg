@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Probabilidad de alguna alerta falsa según el número de indicadores</title>
+<desc>Cuatro barras: con 1 indicador la probabilidad de al menos una alerta falsa en un día normal es 5,0 por ciento; con 5, 22,6 por ciento; con 12, 46,0 por ciento; con 25, 72,3 por ciento.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un tablero con muchos indicadores siempre tiene algo en rojo</text>
+<line x1="120" y1="430" x2="900" y2="430" stroke="#334155" stroke-width="2"/>
+<line x1="120" y1="430" x2="120" y2="100" stroke="#334155" stroke-width="2"/>
+<text x="110" y="436" font-size="16" text-anchor="end" fill="#0f172a">0 %</text>
+<text x="110" y="270" font-size="16" text-anchor="end" fill="#0f172a">40 %</text>
+<text x="110" y="110" font-size="16" text-anchor="end" fill="#0f172a">80 %</text>
+<rect x="170" y="410" width="130" height="20" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="235" y="400" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">5,0 %</text>
+<text x="235" y="462" font-size="16" text-anchor="middle" fill="#0f172a">1 indicador</text>
+<rect x="340" y="338" width="130" height="92" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="405" y="328" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">22,6 %</text>
+<text x="405" y="462" font-size="16" text-anchor="middle" fill="#0f172a">5 indicadores</text>
+<rect x="510" y="243" width="130" height="187" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="575" y="233" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">46,0 %</text>
+<text x="575" y="462" font-size="16" text-anchor="middle" fill="#0f172a">12 indicadores</text>
+<rect x="680" y="136" width="130" height="294" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="745" y="126" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">72,3 %</text>
+<text x="745" y="462" font-size="16" text-anchor="middle" fill="#0f172a">25 indicadores</text>
+<text x="500" y="505" font-size="16" text-anchor="middle" fill="#334155">Probabilidad de al menos una alerta falsa en un día normal: 1 − 0,95^k (cada indicador con 5 % de falsa alarma, independientes)</text>
+</svg>

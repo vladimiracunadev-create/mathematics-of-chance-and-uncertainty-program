@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Correlación estimada por régimen y su efecto sobre el VaR</title>
+<desc>Tres cajas muestran la correlación estimada en una muestra sintética: 0,19 en 900 días de calma, 0,77 en 100 días de estrés y 0,25 en los 1000 días juntos. Debajo, el VaR de dos posiciones iguales vale 360,4 con correlación 0,2 y 441,4 con correlación 0,8.</desc>
+<rect width="1000" height="560" fill="#f6f8fb"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" font-weight="bold" fill="#1d2b3a">La correlación depende del régimen del que se mide</text>
+<rect x="50" y="90" width="270" height="140" rx="10" fill="#fff" stroke="#1f4e79" stroke-width="2"/>
+<text x="185" y="122" font-size="18" text-anchor="middle" font-weight="bold" fill="#1f4e79">Días de calma</text>
+<text x="185" y="156" font-size="15" text-anchor="middle" fill="#1d2b3a">900 días</text>
+<text x="185" y="196" font-size="26" text-anchor="middle" font-weight="bold" fill="#1d2b3a">0,19</text>
+<rect x="365" y="90" width="270" height="140" rx="10" fill="#fff" stroke="#b03a2e" stroke-width="2"/>
+<text x="500" y="122" font-size="18" text-anchor="middle" font-weight="bold" fill="#b03a2e">Días de estrés</text>
+<text x="500" y="156" font-size="15" text-anchor="middle" fill="#1d2b3a">100 días</text>
+<text x="500" y="196" font-size="26" text-anchor="middle" font-weight="bold" fill="#1d2b3a">0,77</text>
+<rect x="680" y="90" width="270" height="140" rx="10" fill="#fff" stroke="#6c2a7a" stroke-width="2"/>
+<text x="815" y="122" font-size="18" text-anchor="middle" font-weight="bold" fill="#6c2a7a">Todos mezclados</text>
+<text x="815" y="156" font-size="15" text-anchor="middle" fill="#1d2b3a">1000 días</text>
+<text x="815" y="196" font-size="26" text-anchor="middle" font-weight="bold" fill="#1d2b3a">0,25</text>
+<text x="500" y="270" font-size="17" text-anchor="middle" font-weight="bold" fill="#1d2b3a">VaR 99 % de dos posiciones de desviación 100 cada una</text>
+<rect x="150" y="295" width="325" height="40" fill="#9fb3c8" stroke="#1f4e79" stroke-width="2"/>
+<text x="140" y="321" font-size="16" text-anchor="end" fill="#1d2b3a">ρ = 0,2</text>
+<text x="490" y="321" font-size="16" fill="#1d2b3a">360,4</text>
+<rect x="150" y="355" width="398" height="40" fill="#e8a5a0" stroke="#b03a2e" stroke-width="2"/>
+<text x="140" y="381" font-size="16" text-anchor="end" fill="#1d2b3a">ρ = 0,8</text>
+<text x="563" y="381" font-size="16" fill="#1d2b3a">441,4</text>
+<rect x="60" y="428" width="880" height="110" rx="10" fill="#fff" stroke="#9fb3c8" stroke-width="1.5"/>
+<text x="500" y="458" font-size="15" text-anchor="middle" fill="#1d2b3a">Medir con la muestra completa da 0,25, un número que no describe ni la calma ni el estrés.</text>
+<text x="500" y="484" font-size="15" text-anchor="middle" fill="#1d2b3a">Usar el valor de calma cuando llega el estrés subestima el VaR en 81, es decir, en un 18 %</text>
+<text x="500" y="510" font-size="15" text-anchor="middle" fill="#1d2b3a">respecto al valor de estrés. La clase B63-C15 retoma este problema con las correlaciones bajo estrés.</text>
+</svg>

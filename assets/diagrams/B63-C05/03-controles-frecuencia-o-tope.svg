@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Dos formas de reducir el riesgo operacional: menos frecuencia o un tope por evento</title>
+<desc>Con el modelo base, la pérdida anual media es 1541 y el VaR al 99,9 por ciento 8729. Reducir la frecuencia un 40 por ciento baja la media a 921 y el VaR a 6386. Limitar cada pérdida a 300 baja la media a 1220 y el VaR a 2844.</desc>
+<rect width="1000" height="560" fill="#f6f8fb"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" font-weight="bold" fill="#1d2b3a">Qué hace cada control con la media y con la cola</text>
+<text x="500" y="64" font-size="15" text-anchor="middle" fill="#46586b">Simulación sintética de 20.000 años por escenario; cifras en miles de una moneda ficticia</text>
+<text x="60" y="108" font-size="17" font-weight="bold" fill="#1d2b3a">Base: 25 eventos al año, sin tope</text>
+<rect x="60" y="118" width="106" height="30" fill="#9fb3c8" stroke="#1f4e79" stroke-width="2"/>
+<text x="176" y="140" font-size="15" fill="#1d2b3a">media 1541</text>
+<rect x="60" y="154" width="600" height="30" fill="#e8a5a0" stroke="#b03a2e" stroke-width="2"/>
+<text x="670" y="176" font-size="15" fill="#1d2b3a">VaR 99,9 % = 8729</text>
+<text x="60" y="236" font-size="17" font-weight="bold" fill="#1d2b3a">Control sobre la frecuencia: 15 eventos al año</text>
+<rect x="60" y="246" width="63" height="30" fill="#9fb3c8" stroke="#1f4e79" stroke-width="2"/>
+<text x="133" y="268" font-size="15" fill="#1d2b3a">media 921</text>
+<rect x="60" y="282" width="439" height="30" fill="#e8a5a0" stroke="#b03a2e" stroke-width="2"/>
+<text x="509" y="304" font-size="15" fill="#1d2b3a">VaR 99,9 % = 6386</text>
+<text x="60" y="364" font-size="17" font-weight="bold" fill="#1d2b3a">Control sobre la severidad: tope de 300 por evento</text>
+<rect x="60" y="374" width="84" height="30" fill="#9fb3c8" stroke="#1f4e79" stroke-width="2"/>
+<text x="154" y="396" font-size="15" fill="#1d2b3a">media 1220</text>
+<rect x="60" y="410" width="195" height="30" fill="#e8a5a0" stroke="#b03a2e" stroke-width="2"/>
+<text x="265" y="432" font-size="15" fill="#1d2b3a">VaR 99,9 % = 2844</text>
+<rect x="60" y="466" width="880" height="72" rx="10" fill="#fff" stroke="#9fb3c8" stroke-width="1.5"/>
+<text x="500" y="494" font-size="15" text-anchor="middle" fill="#1d2b3a">Bajar la frecuencia un 40 % reduce la media un 40 % y el VaR un 27 %. Un tope por evento baja la media</text>
+<text x="500" y="520" font-size="15" text-anchor="middle" fill="#1d2b3a">solo un 21 % pero recorta la cola dos tercios, porque la cola sale de los pocos eventos extremos.</text>
+</svg>

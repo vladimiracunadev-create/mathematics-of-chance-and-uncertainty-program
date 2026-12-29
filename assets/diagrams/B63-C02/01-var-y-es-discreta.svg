@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>VaR y Expected Shortfall en una distribución discreta de pérdidas</title>
+<desc>Cuatro barras muestran las pérdidas 0, 100, 300 y 1000 con probabilidades 0,90, 0,06, 0,03 y 0,01. Una marca señala el VaR al 99 por ciento en 300 y otra el Expected Shortfall al 99 por ciento en 1000, que es el promedio de la cola del uno por ciento.</desc>
+<rect width="1000" height="560" fill="#f6f8fb"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" font-weight="bold" fill="#1d2b3a">Una cola discreta: el umbral y el promedio de la cola</text>
+<text x="500" y="64" font-size="15" text-anchor="middle" fill="#46586b">Altura de cada barra: probabilidad de esa pérdida (escala del eje vertical no lineal en la barra del cero)</text>
+<line x1="90" y1="400" x2="920" y2="400" stroke="#333" stroke-width="2"/>
+<rect x="130" y="130" width="120" height="270" fill="#9fb3c8" stroke="#1f4e79" stroke-width="2"/>
+<text x="190" y="120" font-size="16" text-anchor="middle" fill="#1d2b3a">0,90</text>
+<text x="190" y="428" font-size="16" text-anchor="middle" fill="#1d2b3a">pérdida 0</text>
+<rect x="310" y="340" width="120" height="60" fill="#9fb3c8" stroke="#1f4e79" stroke-width="2"/>
+<text x="370" y="330" font-size="16" text-anchor="middle" fill="#1d2b3a">0,06</text>
+<text x="370" y="428" font-size="16" text-anchor="middle" fill="#1d2b3a">pérdida 100</text>
+<rect x="490" y="370" width="120" height="30" fill="#e8a5a0" stroke="#b03a2e" stroke-width="2"/>
+<text x="550" y="360" font-size="16" text-anchor="middle" fill="#1d2b3a">0,03</text>
+<text x="550" y="428" font-size="16" text-anchor="middle" fill="#1d2b3a">pérdida 300</text>
+<rect x="670" y="385" width="120" height="15" fill="#e8a5a0" stroke="#b03a2e" stroke-width="2"/>
+<text x="730" y="375" font-size="16" text-anchor="middle" fill="#1d2b3a">0,01</text>
+<text x="730" y="428" font-size="16" text-anchor="middle" fill="#1d2b3a">pérdida 1000</text>
+<line x1="550" y1="170" x2="550" y2="400" stroke="#b03a2e" stroke-width="3" stroke-dasharray="8 5"/>
+<rect x="400" y="130" width="300" height="40" rx="8" fill="#fff" stroke="#b03a2e" stroke-width="2"/>
+<text x="550" y="156" font-size="16" text-anchor="middle" font-weight="bold" fill="#b03a2e">VaR al 99 % = 300</text>
+<line x1="730" y1="230" x2="730" y2="380" stroke="#6c2a7a" stroke-width="3"/>
+<rect x="640" y="190" width="260" height="40" rx="8" fill="#fff" stroke="#6c2a7a" stroke-width="2"/>
+<text x="770" y="216" font-size="16" text-anchor="middle" font-weight="bold" fill="#6c2a7a">ES al 99 % = 1000</text>
+<rect x="90" y="456" width="830" height="82" rx="10" fill="#fff" stroke="#9fb3c8" stroke-width="1.5"/>
+<text x="505" y="484" font-size="15" text-anchor="middle" fill="#1d2b3a">La cola del 1 % es exactamente la barra de la pérdida 1000, así que su promedio es 1000.</text>
+<text x="505" y="508" font-size="15" text-anchor="middle" fill="#1d2b3a">El VaR vale 300 porque la acumulada llega a 0,99 en esa barra. Si la última pérdida</text>
+<text x="505" y="530" font-size="15" text-anchor="middle" fill="#1d2b3a">pasara a 50.000, el VaR seguiría en 300 y el ES subiría a 50.000.</text>
+</svg>

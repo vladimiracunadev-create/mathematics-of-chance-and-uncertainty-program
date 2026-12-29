@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Correlación medida al condicionar a movimientos grandes</title>
+<desc>Con una correlación verdadera constante de 0,3 en datos sintéticos, la correlación muestral es 0,297 en toda la muestra y sube a 0,439, 0,520 y 0,590 al conservar solo los días en que el primer activo se mueve más de 1; 1,5 y 2 desviaciones. Una línea marca el valor verdadero 0,3.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Medir solo en los días extremos infla la correlación</text>
+<text x="500" y="70" font-size="16" text-anchor="middle" fill="#475569">Datos sintéticos con correlación verdadera constante de 0,3 y 200 000 días</text>
+<line x1="110" y1="440" x2="900" y2="440" stroke="#475569" stroke-width="2"/>
+<line x1="110" y1="120" x2="110" y2="440" stroke="#475569" stroke-width="2"/>
+<line x1="106" y1="344" x2="900" y2="344" stroke="#1e3a8a" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="965" y="334" font-size="15" text-anchor="end" fill="#1e3a8a">Valor verdadero: 0,3</text>
+<rect x="150" y="345" width="130" height="95" fill="#60a5fa" stroke="#1e3a8a"/>
+<rect x="330" y="300" width="130" height="140" fill="#fbbf24" stroke="#92400e"/>
+<rect x="510" y="274" width="130" height="166" fill="#f59e0b" stroke="#92400e"/>
+<rect x="690" y="251" width="130" height="189" fill="#f87171" stroke="#7f1d1d"/>
+<text x="215" y="335" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">0,297</text>
+<text x="395" y="290" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">0,439</text>
+<text x="575" y="264" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">0,520</text>
+<text x="755" y="241" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">0,590</text>
+<text x="215" y="468" font-size="15" text-anchor="middle" fill="#0f172a">todos los días</text>
+<text x="395" y="468" font-size="15" text-anchor="middle" fill="#0f172a">|x| &gt; 1</text>
+<text x="575" y="468" font-size="15" text-anchor="middle" fill="#0f172a">|x| &gt; 1,5</text>
+<text x="755" y="468" font-size="15" text-anchor="middle" fill="#0f172a">|x| &gt; 2</text>
+<text x="215" y="492" font-size="14" text-anchor="middle" fill="#334155">n = 200 000</text>
+<text x="395" y="492" font-size="14" text-anchor="middle" fill="#334155">n = 63 503</text>
+<text x="575" y="492" font-size="14" text-anchor="middle" fill="#334155">n = 26 686</text>
+<text x="755" y="492" font-size="14" text-anchor="middle" fill="#334155">n = 9 046</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#334155">La dependencia no cambió: cambió el filtro con el que se la mira</text>
+</svg>

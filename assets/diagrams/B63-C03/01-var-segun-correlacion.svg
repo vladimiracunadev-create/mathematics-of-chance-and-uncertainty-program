@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>VaR de dos posiciones iguales según la correlación</title>
+<desc>Barras horizontales muestran el VaR normal al 99 por ciento de dos posiciones con desviación 100 cada una: 0 con correlación menos uno, 232,6 con menos 0,5, 329,0 con cero, 402,9 con 0,5, 453,5 con 0,9 y 465,3 con uno.</desc>
+<rect width="1000" height="560" fill="#f6f8fb"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" font-weight="bold" fill="#1d2b3a">El mismo par de posiciones, seis correlaciones</text>
+<text x="500" y="64" font-size="15" text-anchor="middle" fill="#46586b">VaR normal al 99 % de la suma; cada posición sola tiene VaR 232,6</text>
+<line x1="210" y1="85" x2="210" y2="405" stroke="#333" stroke-width="2"/>
+<text x="195" y="124" font-size="16" text-anchor="end" fill="#1d2b3a">ρ = −1</text>
+<rect x="210" y="102" width="4" height="34" fill="#1f4e79"/>
+<text x="228" y="125" font-size="16" fill="#1d2b3a">0</text>
+<text x="195" y="174" font-size="16" text-anchor="end" fill="#1d2b3a">ρ = −0,5</text>
+<rect x="210" y="152" width="233" height="34" fill="#9fb3c8" stroke="#1f4e79" stroke-width="2"/>
+<text x="457" y="175" font-size="16" fill="#1d2b3a">232,6</text>
+<text x="195" y="224" font-size="16" text-anchor="end" fill="#1d2b3a">ρ = 0</text>
+<rect x="210" y="202" width="329" height="34" fill="#9fb3c8" stroke="#1f4e79" stroke-width="2"/>
+<text x="553" y="225" font-size="16" fill="#1d2b3a">329,0</text>
+<text x="195" y="274" font-size="16" text-anchor="end" fill="#1d2b3a">ρ = 0,5</text>
+<rect x="210" y="252" width="403" height="34" fill="#9fb3c8" stroke="#1f4e79" stroke-width="2"/>
+<text x="627" y="275" font-size="16" fill="#1d2b3a">402,9</text>
+<text x="195" y="324" font-size="16" text-anchor="end" fill="#1d2b3a">ρ = 0,9</text>
+<rect x="210" y="302" width="454" height="34" fill="#e8a5a0" stroke="#b03a2e" stroke-width="2"/>
+<text x="678" y="325" font-size="16" fill="#1d2b3a">453,5</text>
+<text x="195" y="374" font-size="16" text-anchor="end" fill="#1d2b3a">ρ = 1</text>
+<rect x="210" y="352" width="465" height="34" fill="#e8a5a0" stroke="#b03a2e" stroke-width="2"/>
+<text x="689" y="375" font-size="16" fill="#1d2b3a">465,3 = 2 × 232,6</text>
+<rect x="60" y="428" width="880" height="110" rx="10" fill="#fff" stroke="#9fb3c8" stroke-width="1.5"/>
+<text x="500" y="458" font-size="15" text-anchor="middle" fill="#1d2b3a">La correlación fija cuánto se compensan las posiciones. Con ρ = 1 no hay compensación y el VaR suma;</text>
+<text x="500" y="484" font-size="15" text-anchor="middle" fill="#1d2b3a">con ρ = −1 la cobertura es perfecta y el VaR desaparece. Entre ambos extremos, pasar de 0,5 a 0,9</text>
+<text x="500" y="510" font-size="15" text-anchor="middle" fill="#1d2b3a">añade 50,6 al VaR sin cambiar ninguna posición: solo cambió el supuesto sobre cómo se mueven juntas.</text>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Redundancia de dos réplicas con fallo de causa común</title>
+<desc>Barras con los minutos de caída al año de un par de réplicas de 99 % de disponibilidad según la fracción beta de fallos de causa común: 53 con beta 0; 104 con 0,01; 310 con 0,05; 568 con 0,10. Una réplica sola cae 5256 minutos al año.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La causa común erosiona el beneficio de duplicar</text>
+<text x="500" y="64" font-size="16" text-anchor="middle" fill="#475569">Dos réplicas de 99 %; minutos de caída al año según la fracción de fallos que afectan a ambas</text>
+<line x1="110" y1="450" x2="920" y2="450" stroke="#475569" stroke-width="2"/>
+<line x1="110" y1="120" x2="110" y2="450" stroke="#475569" stroke-width="2"/>
+<rect x="170" y="422" width="130" height="28" fill="#34d399" stroke="#065f46"/>
+<rect x="360" y="395.1" width="130" height="54.9" fill="#60a5fa" stroke="#1e3a8a"/>
+<rect x="550" y="286.3" width="130" height="163.7" fill="#fbbf24" stroke="#92400e"/>
+<rect x="740" y="150" width="130" height="300" fill="#f87171" stroke="#7f1d1d"/>
+<text x="235" y="412" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">53 min</text>
+<text x="425" y="385" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">104 min</text>
+<text x="615" y="276" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">310 min</text>
+<text x="805" y="140" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">568 min</text>
+<text x="235" y="476" font-size="16" text-anchor="middle" fill="#0f172a">β = 0</text>
+<text x="425" y="476" font-size="16" text-anchor="middle" fill="#0f172a">β = 0,01</text>
+<text x="615" y="476" font-size="16" text-anchor="middle" fill="#0f172a">β = 0,05</text>
+<text x="805" y="476" font-size="16" text-anchor="middle" fill="#0f172a">β = 0,10</text>
+<text x="500" y="510" font-size="16" text-anchor="middle" fill="#334155">Una sola réplica de 99 % cae 5256 minutos al año, más de nueve veces lo que cae el par con β = 0,10</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#334155">Con β = 0,01 la disponibilidad del par es 99,98 % y la indisponibilidad se duplica respecto de β = 0</text>
+</svg>

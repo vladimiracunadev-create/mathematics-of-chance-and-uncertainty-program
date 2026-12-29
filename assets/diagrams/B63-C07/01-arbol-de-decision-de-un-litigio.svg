@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Árbol de decisión de un litigio ficticio</title>
+<desc>Una decisión entre litigar y aceptar un acuerdo de 450. Litigar cuesta 120 en gastos propios y, con probabilidad 0,6, no hay daños; con probabilidad 0,4 se pagan daños de 600, 1000 o 1500 con probabilidades 0,3, 0,5 y 0,2. El costo esperado de litigar es 512.</desc>
+<rect width="1000" height="560" fill="#f6f8fb"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" font-weight="bold" fill="#1d2b3a">Litigar o llegar a un acuerdo: el árbol con números</text>
+<rect x="40" y="230" width="150" height="60" rx="10" fill="#fff" stroke="#1f4e79" stroke-width="2"/>
+<text x="115" y="266" font-size="17" text-anchor="middle" font-weight="bold" fill="#1f4e79">Decisión</text>
+<line x1="190" y1="250" x2="300" y2="150" stroke="#333" stroke-width="2"/>
+<line x1="190" y1="270" x2="300" y2="430" stroke="#333" stroke-width="2"/>
+<rect x="300" y="120" width="200" height="60" rx="10" fill="#fff" stroke="#6c2a7a" stroke-width="2"/>
+<text x="400" y="146" font-size="16" text-anchor="middle" font-weight="bold" fill="#6c2a7a">Litigar</text>
+<text x="400" y="168" font-size="14" text-anchor="middle" fill="#1d2b3a">gastos propios 120</text>
+<rect x="300" y="400" width="200" height="60" rx="10" fill="#fff" stroke="#2e7d32" stroke-width="2"/>
+<text x="400" y="426" font-size="16" text-anchor="middle" font-weight="bold" fill="#2e7d32">Acuerdo hoy</text>
+<text x="400" y="448" font-size="14" text-anchor="middle" fill="#1d2b3a">pago cierto de 450</text>
+<line x1="500" y1="140" x2="600" y2="100" stroke="#333" stroke-width="2"/>
+<line x1="500" y1="160" x2="600" y2="250" stroke="#333" stroke-width="2"/>
+<text x="525" y="108" font-size="14" fill="#1d2b3a">gana, 0,6</text>
+<text x="538" y="214" font-size="14" fill="#1d2b3a">pierde, 0,4</text>
+<rect x="600" y="76" width="180" height="48" rx="8" fill="#fff" stroke="#9fb3c8" stroke-width="1.5"/>
+<text x="690" y="106" font-size="15" text-anchor="middle" fill="#1d2b3a">daños 0 · costo 120</text>
+<line x1="780" y1="250" x2="820" y2="200" stroke="#333" stroke-width="2"/>
+<line x1="780" y1="250" x2="820" y2="250" stroke="#333" stroke-width="2"/>
+<line x1="780" y1="250" x2="820" y2="300" stroke="#333" stroke-width="2"/>
+<rect x="600" y="226" width="180" height="48" rx="8" fill="#fff" stroke="#9fb3c8" stroke-width="1.5"/>
+<text x="690" y="256" font-size="15" text-anchor="middle" fill="#1d2b3a">se fijan los daños</text>
+<rect x="820" y="180" width="150" height="40" rx="8" fill="#fff" stroke="#b03a2e" stroke-width="1.5"/>
+<text x="895" y="206" font-size="14" text-anchor="middle" fill="#1d2b3a">600 (0,3) → 720</text>
+<rect x="820" y="230" width="150" height="40" rx="8" fill="#fff" stroke="#b03a2e" stroke-width="1.5"/>
+<text x="895" y="256" font-size="14" text-anchor="middle" fill="#1d2b3a">1000 (0,5) → 1120</text>
+<rect x="820" y="280" width="150" height="40" rx="8" fill="#fff" stroke="#b03a2e" stroke-width="1.5"/>
+<text x="895" y="306" font-size="14" text-anchor="middle" fill="#1d2b3a">1500 (0,2) → 1620</text>
+<rect x="560" y="400" width="400" height="60" rx="10" fill="#fff" stroke="#1d2b3a" stroke-width="2"/>
+<text x="760" y="426" font-size="16" text-anchor="middle" fill="#1d2b3a">Costo esperado de litigar = 120 + 0,4 × 980 = 512</text>
+<text x="760" y="448" font-size="16" text-anchor="middle" fill="#1d2b3a">Costo del acuerdo = 450</text>
+<rect x="40" y="486" width="920" height="52" rx="10" fill="#fff" stroke="#9fb3c8" stroke-width="1.5"/>
+<text x="500" y="518" font-size="15" text-anchor="middle" fill="#1d2b3a">El acuerdo gana por 62 en valor esperado y además elimina la cola de 1620. El equilibrio está en p(gana) = 0,663.</text>
+</svg>

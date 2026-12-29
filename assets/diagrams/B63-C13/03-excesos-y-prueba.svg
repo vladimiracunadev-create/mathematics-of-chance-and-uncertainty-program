@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Excesos observados frente a los esperados en el backtesting</title>
+<desc>Tres barras sobre 1.250 días: excesos esperados 12,5; VaR histórico con 15 excesos y p-valor 0,491 de la prueba de Kupiec; VaR normal con 26 excesos y p-valor 0,001.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Backtesting a un día, 1.250 días evaluados</text>
+<line x1="120" y1="420" x2="900" y2="420" stroke="#334155" stroke-width="2"/>
+<line x1="120" y1="420" x2="120" y2="100" stroke="#334155" stroke-width="2"/>
+<text x="110" y="426" font-size="16" text-anchor="end" fill="#0f172a">0</text>
+<text x="110" y="270" font-size="16" text-anchor="end" fill="#0f172a">15</text>
+<text x="110" y="120" font-size="16" text-anchor="end" fill="#0f172a">30</text>
+<rect x="190" y="295" width="150" height="125" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="265" y="285" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">12,5</text>
+<text x="265" y="450" font-size="16" text-anchor="middle" fill="#0f172a">Esperados</text>
+<rect x="400" y="270" width="150" height="150" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="475" y="260" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">15</text>
+<text x="475" y="450" font-size="16" text-anchor="middle" fill="#0f172a">Histórico</text>
+<text x="475" y="476" font-size="16" text-anchor="middle" fill="#0f172a">p = 0,491</text>
+<rect x="610" y="160" width="150" height="260" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="685" y="150" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">26</text>
+<text x="685" y="450" font-size="16" text-anchor="middle" fill="#0f172a">Normal</text>
+<text x="685" y="476" font-size="16" text-anchor="middle" fill="#0f172a">p = 0,001</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#334155">Prueba de cobertura incondicional de Kupiec, con probabilidad nominal de exceso de 1 %</text>
+</svg>

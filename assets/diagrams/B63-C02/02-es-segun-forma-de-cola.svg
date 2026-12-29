@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>VaR y ES al 99 por ciento según la forma de la cola</title>
+<desc>Barras horizontales comparan, con varianza igual a uno, el VaR y el Expected Shortfall al 99 por ciento de una normal (2,326 y 2,665) y de una t de Student con tres grados de libertad (2,622 y 4,043). El ES crece mucho más que el VaR cuando la cola es pesada.</desc>
+<rect width="1000" height="560" fill="#f6f8fb"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" font-weight="bold" fill="#1d2b3a">Mismo nivel, misma varianza, distinta cola</text>
+<text x="500" y="64" font-size="15" text-anchor="middle" fill="#46586b">Valores en unidades de desviación típica, con pérdidas de varianza uno</text>
+<text x="60" y="130" font-size="18" font-weight="bold" fill="#1d2b3a">Normal</text>
+<rect x="60" y="145" width="465" height="40" fill="#9fb3c8" stroke="#1f4e79" stroke-width="2"/>
+<text x="540" y="172" font-size="16" fill="#1d2b3a">VaR 2,326</text>
+<rect x="60" y="195" width="533" height="40" fill="#e8a5a0" stroke="#b03a2e" stroke-width="2"/>
+<text x="608" y="222" font-size="16" fill="#1d2b3a">ES 2,665</text>
+<text x="60" y="290" font-size="18" font-weight="bold" fill="#1d2b3a">t de Student con 3 grados de libertad</text>
+<rect x="60" y="305" width="524" height="40" fill="#9fb3c8" stroke="#1f4e79" stroke-width="2"/>
+<text x="599" y="332" font-size="16" fill="#1d2b3a">VaR 2,622</text>
+<rect x="60" y="355" width="809" height="40" fill="#e8a5a0" stroke="#b03a2e" stroke-width="2"/>
+<text x="884" y="382" font-size="16" fill="#1d2b3a">ES 4,043</text>
+<line x1="60" y1="115" x2="60" y2="410" stroke="#333" stroke-width="2"/>
+<rect x="60" y="438" width="860" height="100" rx="10" fill="#fff" stroke="#9fb3c8" stroke-width="1.5"/>
+<text x="490" y="466" font-size="15" text-anchor="middle" fill="#1d2b3a">Entre la normal y la t el VaR cambia poco, de 2,326 a 2,622, un 13 %.</text>
+<text x="490" y="490" font-size="15" text-anchor="middle" fill="#1d2b3a">El ES cambia de 2,665 a 4,043, un 52 %. La razón ES/VaR pasa de 1,15 a 1,54:</text>
+<text x="490" y="514" font-size="15" text-anchor="middle" fill="#1d2b3a">esa razón es una forma sencilla de leer cuán pesada es la cola.</text>
+</svg>

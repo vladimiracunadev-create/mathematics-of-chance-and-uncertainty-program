@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>El circuito del backtesting y de la prueba de sensibilidad</title>
+<desc>Diagrama de flujo con cinco cajas: el modelo emite un VaR diario, se compara con la pérdida real, se marca la excepción, se cuenta y se prueba su cobertura e independencia. Debajo, un segundo carril cambia un supuesto a la vez y mide cuánto se mueve el resultado.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Dos pruebas distintas sobre la misma medida</text>
+<text x="500" y="75" font-size="18" text-anchor="middle" fill="#475569" font-weight="bold">Carril 1: backtesting (mira hacia atrás)</text>
+<rect x="30" y="100" width="170" height="110" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="115" y="140" font-size="16" text-anchor="middle" fill="#0f172a">Modelo emite</text>
+<text x="115" y="165" font-size="16" text-anchor="middle" fill="#0f172a">el VaR de</text>
+<text x="115" y="190" font-size="16" text-anchor="middle" fill="#0f172a">cada día</text>
+<rect x="225" y="100" width="170" height="110" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="310" y="140" font-size="16" text-anchor="middle" fill="#0f172a">Llega la</text>
+<text x="310" y="165" font-size="16" text-anchor="middle" fill="#0f172a">pérdida real</text>
+<text x="310" y="190" font-size="16" text-anchor="middle" fill="#0f172a">del día</text>
+<rect x="420" y="100" width="170" height="110" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="505" y="140" font-size="16" text-anchor="middle" fill="#0f172a">Excepción:</text>
+<text x="505" y="165" font-size="16" text-anchor="middle" fill="#0f172a">1 si la pérdida</text>
+<text x="505" y="190" font-size="16" text-anchor="middle" fill="#0f172a">supera al VaR</text>
+<rect x="615" y="100" width="170" height="110" fill="#fbcfe8" stroke="#334155" stroke-width="2"/>
+<text x="700" y="140" font-size="16" text-anchor="middle" fill="#0f172a">Se cuentan</text>
+<text x="700" y="165" font-size="16" text-anchor="middle" fill="#0f172a">las excepciones</text>
+<text x="700" y="190" font-size="16" text-anchor="middle" fill="#0f172a">de la ventana</text>
+<rect x="810" y="100" width="165" height="110" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="892" y="130" font-size="16" text-anchor="middle" fill="#0f172a">Pruebas:</text>
+<text x="892" y="155" font-size="16" text-anchor="middle" fill="#0f172a">cobertura y</text>
+<text x="892" y="180" font-size="16" text-anchor="middle" fill="#0f172a">agrupamiento</text>
+<line x1="200" y1="155" x2="225" y2="155" stroke="#334155" stroke-width="3"/>
+<line x1="395" y1="155" x2="420" y2="155" stroke="#334155" stroke-width="3"/>
+<line x1="590" y1="155" x2="615" y2="155" stroke="#334155" stroke-width="3"/>
+<line x1="785" y1="155" x2="810" y2="155" stroke="#334155" stroke-width="3"/>
+<text x="500" y="270" font-size="18" text-anchor="middle" fill="#475569" font-weight="bold">Carril 2: sensibilidad (mira hacia los supuestos)</text>
+<rect x="30" y="295" width="215" height="110" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="137" y="335" font-size="16" text-anchor="middle" fill="#0f172a">Resultado base</text>
+<text x="137" y="360" font-size="16" text-anchor="middle" fill="#0f172a">con los</text>
+<text x="137" y="385" font-size="16" text-anchor="middle" fill="#0f172a">supuestos actuales</text>
+<rect x="290" y="295" width="215" height="110" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="397" y="335" font-size="16" text-anchor="middle" fill="#0f172a">Se cambia un</text>
+<text x="397" y="360" font-size="16" text-anchor="middle" fill="#0f172a">solo supuesto:</text>
+<text x="397" y="385" font-size="16" text-anchor="middle" fill="#0f172a">ventana, nivel...</text>
+<rect x="550" y="295" width="215" height="110" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="657" y="335" font-size="16" text-anchor="middle" fill="#0f172a">Se recalcula</text>
+<text x="657" y="360" font-size="16" text-anchor="middle" fill="#0f172a">y se anota</text>
+<text x="657" y="385" font-size="16" text-anchor="middle" fill="#0f172a">cuánto se movió</text>
+<rect x="810" y="295" width="165" height="110" fill="#fbcfe8" stroke="#334155" stroke-width="2"/>
+<text x="892" y="335" font-size="16" text-anchor="middle" fill="#0f172a">Se ordenan</text>
+<text x="892" y="360" font-size="16" text-anchor="middle" fill="#0f172a">los supuestos</text>
+<text x="892" y="385" font-size="16" text-anchor="middle" fill="#0f172a">por influencia</text>
+<line x1="245" y1="350" x2="290" y2="350" stroke="#334155" stroke-width="3"/>
+<line x1="505" y1="350" x2="550" y2="350" stroke="#334155" stroke-width="3"/>
+<line x1="765" y1="350" x2="810" y2="350" stroke="#334155" stroke-width="3"/>
+<rect x="30" y="440" width="945" height="90" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="502" y="475" font-size="16" text-anchor="middle" fill="#0f172a">El primer carril pregunta si el modelo acertó con sus datos pasados.</text>
+<text x="502" y="505" font-size="16" text-anchor="middle" fill="#0f172a">El segundo pregunta qué tan frágil es la cifra frente a decisiones que alguien eligió.</text>
+</svg>

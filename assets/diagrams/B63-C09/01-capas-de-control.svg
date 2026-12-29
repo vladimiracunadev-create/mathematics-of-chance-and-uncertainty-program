@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Tres capas de control en serie y una causa común</title>
+<desc>Un error entra por la izquierda y atraviesa tres controles que detectan el 70, el 60 y el 50 por ciento. Si las capas son independientes pasa el 6,0 por ciento; si una causa común del 10 por ciento las desactiva a la vez, pasa el 15,4 por ciento.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Capas de control: el error que sobrevive</text>
+<rect x="25" y="120" width="140" height="130" rx="10" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="95" y="170" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Error</text>
+<text x="95" y="198" font-size="16" text-anchor="middle" fill="#0f172a">entra: 100 %</text>
+<rect x="205" y="120" width="190" height="130" rx="10" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="300" y="160" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Control 1</text>
+<text x="300" y="188" font-size="16" text-anchor="middle" fill="#0f172a">detecta el 70 %</text>
+<text x="300" y="214" font-size="16" text-anchor="middle" fill="#0f172a">pasa el 30 %</text>
+<rect x="425" y="120" width="190" height="130" rx="10" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="520" y="160" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Control 2</text>
+<text x="520" y="188" font-size="16" text-anchor="middle" fill="#0f172a">detecta el 60 %</text>
+<text x="520" y="214" font-size="16" text-anchor="middle" fill="#0f172a">pasa el 40 %</text>
+<rect x="645" y="120" width="190" height="130" rx="10" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="740" y="160" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Control 3</text>
+<text x="740" y="188" font-size="16" text-anchor="middle" fill="#0f172a">detecta el 50 %</text>
+<text x="740" y="214" font-size="16" text-anchor="middle" fill="#0f172a">pasa el 50 %</text>
+<rect x="865" y="120" width="115" height="130" rx="10" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="922" y="170" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Llega</text>
+<text x="922" y="198" font-size="16" text-anchor="middle" fill="#0f172a">0,3×0,4×0,5</text>
+<text x="922" y="224" font-size="16" text-anchor="middle" fill="#0f172a">= 6,0 %</text>
+<path d="M165 185 H205 M395 185 H425 M615 185 H645 M835 185 H865" stroke="#334155" stroke-width="3" fill="none"/>
+<text x="185" y="285" font-size="16" text-anchor="middle" fill="#0f172a">100 %</text>
+<text x="410" y="285" font-size="16" text-anchor="middle" fill="#0f172a">30 %</text>
+<text x="630" y="285" font-size="16" text-anchor="middle" fill="#0f172a">12 %</text>
+<text x="850" y="285" font-size="16" text-anchor="middle" fill="#0f172a">6 %</text>
+<text x="500" y="320" font-size="16" text-anchor="middle" fill="#334155">Proporción de errores que sigue viva después de cada capa (capas independientes)</text>
+<rect x="25" y="360" width="950" height="150" rx="10" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="500" y="397" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Si las tres capas comparten una causa común (10 % de los casos)</text>
+<text x="500" y="432" font-size="16" text-anchor="middle" fill="#0f172a">Ejemplo: el mismo sistema, la misma persona o la misma orden que las apaga a la vez.</text>
+<text x="500" y="462" font-size="16" text-anchor="middle" fill="#0f172a">Pasa: 0,10 + 0,90 × 0,06 = 15,4 %, más de dos veces y media el 6,0 % de la serie independiente.</text>
+<text x="500" y="492" font-size="16" text-anchor="middle" fill="#0f172a">Tres capas que fallan juntas valen menos que tres capas separadas.</text>
+</svg>
