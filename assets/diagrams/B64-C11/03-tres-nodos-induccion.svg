@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Árbol de tres nodos en fila resuelto por inducción hacia atrás</title>
+<desc>Tres nodos de decisión en fila. En el primero el jugador 1 elige Parar, con pagos 1 y 0, o Seguir. En el segundo el jugador 2 elige Parar, con pagos 0 y 2, o Seguir. En el tercero el jugador 1 elige Parar, con pagos 3 y 1, o Seguir, con pagos 2 y 4. Resolviendo desde el final, en el tercer nodo el jugador 1 prefiere Parar porque 3 supera a 2; en el segundo el jugador 2 prefiere Parar porque 2 supera a 1; en el primero el jugador 1 prefiere Parar porque 1 supera a 0. El jugador 1 tiene cuatro estrategias y el 2 tiene dos.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Inducción hacia atrás en tres nodos</text>
+<rect x="60" y="80" width="150" height="46" rx="10" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="135" y="110" font-size="18" text-anchor="middle" fill="#0f172a">Nodo 1: J1</text>
+<rect x="340" y="80" width="150" height="46" rx="10" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="415" y="110" font-size="18" text-anchor="middle" fill="#0f172a">Nodo 2: J2</text>
+<rect x="620" y="80" width="150" height="46" rx="10" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="695" y="110" font-size="18" text-anchor="middle" fill="#0f172a">Nodo 3: J1</text>
+<line x1="210" y1="103" x2="340" y2="103" stroke="#334155" stroke-width="2"/>
+<line x1="490" y1="103" x2="620" y2="103" stroke="#334155" stroke-width="2"/>
+<line x1="770" y1="103" x2="860" y2="103" stroke="#334155" stroke-width="2"/>
+<text x="275" y="94" font-size="16" text-anchor="middle" fill="#0f172a">Seguir</text>
+<text x="555" y="94" font-size="16" text-anchor="middle" fill="#0f172a">Seguir</text>
+<text x="815" y="94" font-size="16" text-anchor="middle" fill="#0f172a">Seguir</text>
+<rect x="860" y="80" width="100" height="46" rx="8" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="910" y="110" font-size="18" text-anchor="middle" fill="#0f172a">(2, 4)</text>
+<line x1="135" y1="126" x2="135" y2="215" stroke="#334155" stroke-width="2"/>
+<line x1="415" y1="126" x2="415" y2="215" stroke="#334155" stroke-width="2"/>
+<line x1="695" y1="126" x2="695" y2="215" stroke="#334155" stroke-width="2"/>
+<text x="150" y="175" font-size="16" fill="#0f172a">Parar</text>
+<text x="430" y="175" font-size="16" fill="#0f172a">Parar</text>
+<text x="710" y="175" font-size="16" fill="#0f172a">Parar</text>
+<rect x="75" y="215" width="120" height="46" rx="8" fill="#bbf7d0" stroke="#334155" stroke-width="3"/>
+<text x="135" y="245" font-size="20" text-anchor="middle" fill="#0f172a">(1, 0)</text>
+<rect x="355" y="215" width="120" height="46" rx="8" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="415" y="245" font-size="20" text-anchor="middle" fill="#0f172a">(0, 2)</text>
+<rect x="635" y="215" width="120" height="46" rx="8" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="695" y="245" font-size="20" text-anchor="middle" fill="#0f172a">(3, 1)</text>
+<text x="500" y="305" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Se resuelve de derecha a izquierda</text>
+<text x="500" y="340" font-size="18" text-anchor="middle" fill="#0f172a">Nodo 3: J1 compara Parar = 3 con Seguir = 2 y elige Parar.</text>
+<text x="500" y="370" font-size="18" text-anchor="middle" fill="#0f172a">Nodo 2: J2 sabe eso; compara Parar = 2 con Seguir = 1 y elige Parar.</text>
+<text x="500" y="400" font-size="18" text-anchor="middle" fill="#0f172a">Nodo 1: J1 sabe todo; compara Parar = 1 con Seguir = 0 y elige Parar.</text>
+<text x="500" y="440" font-size="18" text-anchor="middle" fill="#166534" font-weight="bold">Resultado: (1, 0). Aunque (2, 4) sería mejor para los dos, no se alcanza.</text>
+<text x="500" y="480" font-size="18" text-anchor="middle" fill="#0f172a">Estrategias: J1 tiene 2 × 2 = 4 (una acción por nodo suyo); J2 tiene 2.</text>
+<text x="500" y="510" font-size="18" text-anchor="middle" fill="#0f172a">Parar/Parar y Parar/Seguir dan siempre lo mismo: el nodo 3 no se alcanza.</text>
+<text x="500" y="543" font-size="16" text-anchor="middle" fill="#334155">Pagos (jugador 1, jugador 2) sintéticos.</text>
+</svg>

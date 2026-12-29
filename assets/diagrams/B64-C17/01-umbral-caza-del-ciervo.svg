@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Umbral de tres cuartos en la caza del ciervo</title>
+<desc>Gráfico con la proporción x de la población que juega ciervo en el eje horizontal. La ganancia de jugar ciervo es la recta 4x y la de jugar liebre es la constante 3. Se cruzan en x igual a tres cuartos. A la izquierda conviene la liebre y la población se desplaza hacia todos liebre; a la derecha conviene el ciervo y se desplaza hacia todos ciervo.</desc>
+<style>
+.t{font-size:16px;fill:#0f172a;text-anchor:middle}
+.h{font-size:18px;fill:#0f172a;font-weight:bold}
+.c{font-size:16px;fill:#334155}
+</style>
+<defs>
+<marker id="f" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker>
+</defs>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" font-weight="bold" text-anchor="middle" fill="#0f172a">El ciervo solo conviene si casi todos lo juegan</text>
+<rect x="100" y="120" width="450" height="340" fill="#fde68a" fill-opacity="0.35"/>
+<rect x="550" y="120" width="150" height="340" fill="#bbf7d0" fill-opacity="0.55"/>
+<line x1="100" y1="460" x2="700" y2="460" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="460" x2="100" y2="110" stroke="#334155" stroke-width="2"/>
+<line x1="95" y1="375" x2="700" y2="375" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="95" y1="290" x2="700" y2="290" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="95" y1="120" x2="700" y2="120" stroke="#cbd5e1" stroke-width="1"/>
+<text x="88" y="466" class="t" style="text-anchor:end">0</text>
+<text x="88" y="381" class="t" style="text-anchor:end">1</text>
+<text x="88" y="296" class="t" style="text-anchor:end">2</text>
+<text x="88" y="211" class="t" style="text-anchor:end">3</text>
+<text x="88" y="126" class="t" style="text-anchor:end">4</text>
+<line x1="95" y1="205" x2="700" y2="205" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="100" y1="460" x2="700" y2="120" stroke="#2563eb" stroke-width="4"/>
+<line x1="100" y1="205" x2="700" y2="205" stroke="#dc2626" stroke-width="4"/>
+<circle cx="550" cy="205" r="9" fill="#f59e0b" stroke="#0f172a" stroke-width="2"/>
+<text x="100" y="485" class="t">0</text>
+<text x="550" y="485" class="t">3/4</text>
+<text x="700" y="485" class="t">1</text>
+<line x1="545" y1="500" x2="130" y2="500" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<line x1="555" y1="500" x2="670" y2="500" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<text x="340" y="530" class="c" text-anchor="middle">la población tiende a todos liebre</text>
+<text x="615" y="530" class="c" text-anchor="middle">a todos ciervo</text>
+<line x1="125" y1="140" x2="165" y2="140" stroke="#2563eb" stroke-width="4"/>
+<text x="175" y="146" class="c">ganancia del ciervo: 4x</text>
+<line x1="125" y1="170" x2="165" y2="170" stroke="#dc2626" stroke-width="4"/>
+<text x="175" y="176" class="c">ganancia de la liebre: 3</text>
+<text x="330" y="255" class="t">Aquí conviene la liebre</text>
+<text x="625" y="300" class="t">Aquí</text>
+<text x="625" y="322" class="t">conviene</text>
+<text x="625" y="344" class="t">el ciervo</text>
+<text x="735" y="150" class="h">Lectura</text>
+<text x="735" y="182" class="c">x es la proporción de la</text>
+<text x="735" y="205" class="c">población que juega ciervo.</text>
+<text x="735" y="245" class="c">Con x = 3/4 ambas jugadas</text>
+<text x="735" y="268" class="c">rinden 3: es el equilibrio</text>
+<text x="735" y="291" class="c">mixto, un punto inestable.</text>
+<text x="735" y="331" class="c">Basta pasar de 3/4 para</text>
+<text x="735" y="354" class="c">que todos acaben en ciervo.</text>
+</svg>

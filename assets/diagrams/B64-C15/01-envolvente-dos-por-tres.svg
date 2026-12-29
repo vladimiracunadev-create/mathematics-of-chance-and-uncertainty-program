@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Envolvente inferior de un juego de dos filas y tres columnas</title>
+<desc>Gráfico con la probabilidad p de que la fila 1 sea elegida en el eje horizontal. Tres rectas dan el pago esperado de A contra cada columna pura. La envolvente inferior sube hasta p igual a 0,6, donde se cruzan las rectas de las columnas 1 y 2 con valor 2,4. La recta de la columna 3 queda por encima en ese punto.</desc>
+<style>
+.t{font-size:16px;fill:#0f172a;text-anchor:middle}
+.h{font-size:18px;fill:#0f172a;font-weight:bold}
+.c{font-size:16px;fill:#334155}
+</style>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" font-weight="bold" text-anchor="middle" fill="#0f172a">Dos columnas fijan el valor; la tercera no interviene</text>
+<line x1="100" y1="460" x2="700" y2="460" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="460" x2="100" y2="100" stroke="#334155" stroke-width="2"/>
+<line x1="95" y1="390" x2="700" y2="390" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="95" y1="320" x2="700" y2="320" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="95" y1="250" x2="700" y2="250" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="95" y1="180" x2="700" y2="180" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="95" y1="110" x2="700" y2="110" stroke="#cbd5e1" stroke-width="1"/>
+<text x="88" y="466" class="t" style="text-anchor:end">0</text>
+<text x="88" y="396" class="t" style="text-anchor:end">1</text>
+<text x="88" y="326" class="t" style="text-anchor:end">2</text>
+<text x="88" y="256" class="t" style="text-anchor:end">3</text>
+<text x="88" y="186" class="t" style="text-anchor:end">4</text>
+<text x="88" y="116" class="t" style="text-anchor:end">5</text>
+<text x="100" y="485" class="t">0</text><text x="460" y="485" class="t">0,6</text><text x="700" y="485" class="t">1</text>
+<text x="400" y="518" class="c" text-anchor="middle">p = probabilidad de que A juegue la fila 1</text>
+<line x1="100" y1="250" x2="700" y2="320" stroke="#2563eb" stroke-width="3"/>
+<line x1="100" y1="460" x2="700" y2="180" stroke="#16a34a" stroke-width="3"/>
+<line x1="100" y1="110" x2="700" y2="390" stroke="#9333ea" stroke-width="3"/>
+<polyline points="100,460 460,292 500,297 700,390" fill="none" stroke="#f59e0b" stroke-width="8" stroke-opacity="0.6"/>
+<circle cx="460" cy="292" r="9" fill="#dc2626" stroke="#0f172a" stroke-width="2"/>
+<text x="708" y="324" class="c" fill="#2563eb" style="fill:#2563eb">col. 1</text>
+<text x="708" y="184" class="c" style="fill:#16a34a">col. 2</text>
+<text x="708" y="394" class="c" style="fill:#9333ea">col. 3</text>
+<text x="790" y="150" class="h">Lectura</text>
+<text x="790" y="182" class="c">Valor 2,4 en p = 0,6.</text>
+<text x="790" y="222" class="c">La columna 3 queda</text>
+<text x="790" y="245" class="c">por encima (2,6): B</text>
+<text x="790" y="268" class="c">no la usa.</text>
+<text x="790" y="308" class="c">B mezcla las columnas</text>
+<text x="790" y="331" class="c">1 y 2 con 0,8 y 0,2.</text>
+<text x="790" y="371" class="c">Línea amarilla: lo que</text>
+<text x="790" y="394" class="c">A se asegura con cada p.</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Estructura de un juego bayesiano: tipos, estrategias y creencias</title>
+<desc>La naturaleza sortea el tipo del jugador 1, fuerte con probabilidad p o débil con probabilidad uno menos p. Cada tipo conoce el suyo y elige una acción; la estrategia es una función del tipo a la acción. El jugador 2 no ve el tipo, solo conoce p, y elige entrar o quedarse fuera.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="44" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un juego bayesiano: la estrategia es una función del tipo</text>
+<rect x="330" y="80" width="340" height="80" rx="10" fill="#e9d5ff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="112" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Naturaleza sortea el tipo de 1</text>
+<text x="500" y="140" font-size="16" text-anchor="middle" fill="#0f172a">F con probabilidad p, D con 1 - p</text>
+<line x1="420" y1="160" x2="230" y2="215" stroke="#0f172a" stroke-width="3"/>
+<polygon points="230,215 243,206 246,219" fill="#0f172a"/>
+<line x1="580" y1="160" x2="540" y2="215" stroke="#0f172a" stroke-width="3"/>
+<polygon points="540,215 543,229 553,221" fill="#0f172a"/>
+<rect x="50" y="215" width="360" height="150" rx="10" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="230" y="247" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Tipo F (fuerte)</text>
+<text x="230" y="276" font-size="16" text-anchor="middle" fill="#0f172a">Conoce que es F</text>
+<text x="230" y="302" font-size="16" text-anchor="middle" fill="#0f172a">Invertir domina a no invertir</text>
+<text x="230" y="328" font-size="16" text-anchor="middle" fill="#0f172a">Acción de F: invertir</text>
+<rect x="430" y="215" width="270" height="150" rx="10" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="565" y="247" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Tipo D (débil)</text>
+<text x="565" y="276" font-size="16" text-anchor="middle" fill="#0f172a">Conoce que es D</text>
+<text x="565" y="302" font-size="16" text-anchor="middle" fill="#0f172a">Invierte solo si cree que</text>
+<text x="565" y="328" font-size="16" text-anchor="middle" fill="#0f172a">2 entra con prob. &lt; 1/2</text>
+<rect x="730" y="215" width="230" height="150" rx="10" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="845" y="247" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Jugador 2</text>
+<text x="845" y="276" font-size="16" text-anchor="middle" fill="#0f172a">No ve el tipo; conoce p</text>
+<text x="845" y="302" font-size="16" text-anchor="middle" fill="#0f172a">Elige entrar o quedarse</text>
+<text x="845" y="328" font-size="16" text-anchor="middle" fill="#0f172a">fuera según su creencia</text>
+<rect x="50" y="400" width="910" height="115" rx="10" fill="#ffffff" stroke="#475569" stroke-width="2"/>
+<text x="505" y="430" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Estrategia de 1 = una acción por cada tipo: cuatro posibles</text>
+<text x="505" y="460" font-size="16" text-anchor="middle" fill="#0f172a">(F invierte, D invierte)   (F invierte, D no)   (F no, D invierte)   (F no, D no)</text>
+<text x="505" y="490" font-size="16" text-anchor="middle" fill="#0f172a">El equilibrio exige optimalidad tipo por tipo para 1 y optimalidad promedio para 2.</text>
+</svg>

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Una estrategia que ninguna pura domina, pero sí una mezcla</title>
+<desc>Gráfico de barras con los pagos de A contra cada columna. Las filas T y M pagan 3 y 0 o 0 y 3. La fila B paga 1 en ambas columnas. La mezcla mitad T, mitad M paga 1,5 en ambas columnas y supera a B.</desc>
+<style>
+.t{font-size:16px;fill:#0f172a;text-anchor:middle}
+.h{font-size:18px;fill:#0f172a;font-weight:bold}
+.c{font-size:16px;fill:#334155}
+</style>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" font-weight="bold" text-anchor="middle" fill="#0f172a">Ninguna fila pura domina a B, pero una mezcla sí</text>
+<!-- ejes -->
+<line x1="100" y1="440" x2="640" y2="440" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="440" x2="100" y2="110" stroke="#334155" stroke-width="2"/>
+<line x1="95" y1="140" x2="640" y2="140" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="95" y1="240" x2="640" y2="240" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="95" y1="340" x2="640" y2="340" stroke="#cbd5e1" stroke-width="1"/>
+<text x="85" y="446" class="t" text-anchor="end" style="text-anchor:end">0</text>
+<text x="85" y="346" class="t" style="text-anchor:end">1</text>
+<text x="85" y="246" class="t" style="text-anchor:end">2</text>
+<text x="85" y="146" class="t" style="text-anchor:end">3</text>
+<text x="40" y="280" class="c" transform="rotate(-90 40 280)" text-anchor="middle">pago de A</text>
+<!-- barras columna L: T=3, M=0, B=1, mezcla=1.5 -->
+<rect x="130" y="140" width="50" height="300" fill="#93c5fd" stroke="#334155" stroke-width="2"/>
+<rect x="190" y="438" width="50" height="2" fill="#86efac" stroke="#334155" stroke-width="2"/>
+<rect x="250" y="340" width="50" height="100" fill="#fca5a5" stroke="#334155" stroke-width="2"/>
+<rect x="310" y="290" width="50" height="150" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<!-- columna R: T=0, M=3, B=1, mezcla=1.5 -->
+<rect x="400" y="438" width="50" height="2" fill="#93c5fd" stroke="#334155" stroke-width="2"/>
+<rect x="460" y="140" width="50" height="300" fill="#86efac" stroke="#334155" stroke-width="2"/>
+<rect x="520" y="340" width="50" height="100" fill="#fca5a5" stroke="#334155" stroke-width="2"/>
+<rect x="580" y="290" width="50" height="150" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="155" y="132" class="t">3</text><text x="215" y="428" class="t">0</text><text x="275" y="332" class="t">1</text><text x="335" y="282" class="t">1,5</text>
+<text x="425" y="428" class="t">0</text><text x="485" y="132" class="t">3</text><text x="545" y="332" class="t">1</text><text x="605" y="282" class="t">1,5</text>
+<text x="245" y="475" class="h" text-anchor="middle">Si B juega L</text>
+<text x="515" y="475" class="h" text-anchor="middle">Si B juega R</text>
+<!-- leyenda -->
+<rect x="700" y="130" width="30" height="24" fill="#93c5fd" stroke="#334155" stroke-width="2"/>
+<text x="740" y="149" class="c">fila T</text>
+<rect x="700" y="170" width="30" height="24" fill="#86efac" stroke="#334155" stroke-width="2"/>
+<text x="740" y="189" class="c">fila M</text>
+<rect x="700" y="210" width="30" height="24" fill="#fca5a5" stroke="#334155" stroke-width="2"/>
+<text x="740" y="229" class="c">fila B</text>
+<rect x="700" y="250" width="30" height="24" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="740" y="269" class="c">mezcla: mitad T, mitad M</text>
+<text x="700" y="325" class="c">Ninguna fila pura supera a B</text>
+<text x="700" y="350" class="c">en las dos columnas a la vez:</text>
+<text x="700" y="375" class="c">T pierde en R y M pierde en L.</text>
+<text x="700" y="415" class="c">La mezcla paga 1,5 en ambas,</text>
+<text x="700" y="440" class="c">más que el 1 de B. B sale.</text>
+<text x="500" y="525" class="c" text-anchor="middle">Pagos de A en el juego 3: T = (3, 0), M = (0, 3), B = (1, 1) contra las columnas (L, R).</text>
+</svg>

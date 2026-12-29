@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Pagos esperados del jugador 2 al elegir L o R según la probabilidad del tipo a</title>
+<desc>Gráfico con dos rectas. En el eje horizontal está mu, la probabilidad de que el jugador 1 sea del tipo a, de 0 a 1. La recta de L sube de 0 a 2 y la recta de R baja de 3 a 0. Se cortan en mu igual a tres quintos, con valor seis quintos. A la izquierda de ese punto R es mejor respuesta y a la derecha lo es L. Se marca mu igual a un medio, donde L vale 1 y R vale 3 medios.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La creencia decide: R si μ &lt; 3/5, L si μ &gt; 3/5</text>
+<line x1="120" y1="440" x2="880" y2="440" stroke="#334155" stroke-width="2"/>
+<line x1="120" y1="90" x2="120" y2="440" stroke="#334155" stroke-width="2"/>
+<text x="120" y="470" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<text x="880" y="470" font-size="16" text-anchor="middle" fill="#0f172a">1</text>
+<text x="500" y="500" font-size="18" text-anchor="middle" fill="#0f172a">μ = probabilidad de que el jugador 1 sea del tipo a</text>
+<text x="100" y="446" font-size="16" text-anchor="end" fill="#0f172a">0</text>
+<text x="100" y="336" font-size="16" text-anchor="end" fill="#0f172a">1</text>
+<text x="100" y="226" font-size="16" text-anchor="end" fill="#0f172a">2</text>
+<text x="100" y="116" font-size="16" text-anchor="end" fill="#0f172a">3</text>
+<line x1="120" y1="440" x2="880" y2="220" stroke="#1d4ed8" stroke-width="4"/>
+<line x1="120" y1="110" x2="880" y2="440" stroke="#b45309" stroke-width="4"/>
+<text x="790" y="230" font-size="18" text-anchor="end" fill="#1d4ed8" font-weight="bold">E[L] = 2μ</text>
+<text x="330" y="140" font-size="18" fill="#b45309" font-weight="bold">E[R] = 3 − 3μ</text>
+<line x1="576" y1="90" x2="576" y2="440" stroke="#b91c1c" stroke-width="2" stroke-dasharray="10 6"/>
+<circle cx="576" cy="308" r="8" fill="#b91c1c"/>
+<text x="590" y="300" font-size="18" fill="#b91c1c" font-weight="bold">μ = 3/5, valor 6/5</text>
+<line x1="500" y1="90" x2="500" y2="440" stroke="#64748b" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="500" y="400" font-size="16" text-anchor="middle" fill="#0f172a">μ = 1/2</text>
+<text x="500" y="420" font-size="16" text-anchor="middle" fill="#0f172a">L vale 1, R vale 3/2</text>
+<text x="230" y="470" font-size="16" fill="#b45309">elige R</text>
+<text x="700" y="410" font-size="16" fill="#1d4ed8">elige L</text>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Con dominancia débil el orden de eliminación cambia el resultado</title>
+<desc>A la izquierda, una tabla de pagos con filas T, M y B y columnas L y R. A la derecha, dos recuadros con dos órdenes distintos de eliminación débil: el orden A deja las casillas M-R y B-R, y el orden B deja las casillas M-L y M-R.</desc>
+<style>
+.t{font-size:16px;fill:#0f172a;text-anchor:middle}
+.h{font-size:18px;fill:#0f172a;font-weight:bold}
+.c{font-size:16px;fill:#334155}
+</style>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" font-weight="bold" text-anchor="middle" fill="#0f172a">La dominancia débil depende del orden</text>
+<text x="200" y="105" class="h" text-anchor="middle">El juego</text>
+<text x="125" y="147" class="t">L</text><text x="215" y="147" class="t">R</text>
+<text x="55" y="196" class="t">T</text><text x="55" y="256" class="t">M</text><text x="55" y="316" class="t">B</text>
+<rect x="80" y="160" width="90" height="60" fill="#fff" stroke="#334155" stroke-width="2"/>
+<rect x="170" y="160" width="90" height="60" fill="#fff" stroke="#334155" stroke-width="2"/>
+<rect x="80" y="220" width="90" height="60" fill="#fff" stroke="#334155" stroke-width="2"/>
+<rect x="170" y="220" width="90" height="60" fill="#fff" stroke="#334155" stroke-width="2"/>
+<rect x="80" y="280" width="90" height="60" fill="#fff" stroke="#334155" stroke-width="2"/>
+<rect x="170" y="280" width="90" height="60" fill="#fff" stroke="#334155" stroke-width="2"/>
+<text x="125" y="196" class="t">1, 1</text><text x="215" y="196" class="t">0, 0</text>
+<text x="125" y="256" class="t">1, 1</text><text x="215" y="256" class="t">2, 1</text>
+<text x="125" y="316" class="t">0, 0</text><text x="215" y="316" class="t">2, 1</text>
+<text x="170" y="385" class="c" text-anchor="middle">Equilibrios de Nash puros:</text>
+<text x="170" y="410" class="c" text-anchor="middle">(T, L), (M, L), (M, R), (B, R)</text>
+<text x="170" y="450" class="c" text-anchor="middle">M domina débilmente a T y a B.</text>
+
+<rect x="400" y="95" width="560" height="190" rx="8" fill="#fef9c3" stroke="#334155" stroke-width="2"/>
+<text x="420" y="127" class="h">Orden A: primero T, luego L</text>
+<text x="420" y="160" class="c">1. M domina débilmente a T: sale T.</text>
+<text x="420" y="188" class="c">2. Sin T, R domina débilmente a L (1 ≥ 1 y 1 &gt; 0): sale L.</text>
+<text x="420" y="216" class="c">3. Quedan M y B contra R, con pagos (2, 1) y (2, 1).</text>
+<text x="420" y="256" class="h">Sobreviven (M, R) y (B, R)</text>
+
+<rect x="400" y="305" width="560" height="190" rx="8" fill="#dcfce7" stroke="#334155" stroke-width="2"/>
+<text x="420" y="337" class="h">Orden B: primero B, luego T</text>
+<text x="420" y="370" class="c">1. M domina débilmente a B: sale B.</text>
+<text x="420" y="398" class="c">2. M domina débilmente a T: sale T.</text>
+<text x="420" y="426" class="c">3. Queda M con L y R, con pagos (1, 1) y (2, 1).</text>
+<text x="420" y="466" class="h">Sobreviven (M, L) y (M, R)</text>
+
+<text x="500" y="535" class="c" text-anchor="middle">Dos órdenes legales dan dos resultados distintos; en ambos desaparece (T, L), que era un equilibrio.</text>
+</svg>

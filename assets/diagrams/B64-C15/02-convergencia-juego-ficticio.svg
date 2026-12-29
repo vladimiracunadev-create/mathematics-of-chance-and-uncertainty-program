@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Las cotas del juego ficticio se acercan al valor del juego</title>
+<desc>Gráfico con el número de rondas en escala logarítmica de 1 a 10000. La cota inferior sube desde menos 2 y la cota superior baja desde 3. Ambas se acercan a la línea del valor del juego, 7 sobre 72, aproximadamente 0,097.</desc>
+<style>
+.t{font-size:16px;fill:#0f172a;text-anchor:middle}
+.h{font-size:18px;fill:#0f172a;font-weight:bold}
+.c{font-size:16px;fill:#334155}
+</style>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" font-weight="bold" text-anchor="middle" fill="#0f172a">Dos cotas que se estrechan sobre el valor</text>
+<line x1="100" y1="460" x2="700" y2="460" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="460" x2="100" y2="110" stroke="#334155" stroke-width="2"/>
+<line x1="95" y1="392" x2="700" y2="392" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="95" y1="324" x2="700" y2="324" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="95" y1="256" x2="700" y2="256" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="95" y1="188" x2="700" y2="188" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="95" y1="120" x2="700" y2="120" stroke="#cbd5e1" stroke-width="1"/>
+<text x="88" y="466" class="t" style="text-anchor:end">-2</text>
+<text x="88" y="398" class="t" style="text-anchor:end">-1</text>
+<text x="88" y="330" class="t" style="text-anchor:end">0</text>
+<text x="88" y="262" class="t" style="text-anchor:end">1</text>
+<text x="88" y="194" class="t" style="text-anchor:end">2</text>
+<text x="88" y="126" class="t" style="text-anchor:end">3</text>
+<text x="100" y="485" class="t">1</text><text x="250" y="485" class="t">10</text><text x="400" y="485" class="t">100</text><text x="550" y="485" class="t">1000</text><text x="700" y="485" class="t">10000</text>
+<text x="400" y="518" class="c" text-anchor="middle">rondas de juego ficticio (escala logarítmica)</text>
+<line x1="100" y1="317" x2="700" y2="317" stroke="#dc2626" stroke-width="2" stroke-dasharray="8 6"/>
+<polyline points="100,460 145,460 205,433 250,372 295,355 355,340 400,328 445,335 505,325 550,323 595,322 655,321 700,320" fill="none" stroke="#2563eb" stroke-width="3"/>
+<polyline points="100,120 145,256 205,270 250,283 295,283 355,293 400,298 445,309 505,309 550,313 595,314 655,316 700,316" fill="none" stroke="#16a34a" stroke-width="3"/>
+<text x="735" y="150" class="h">Lectura</text>
+<text x="735" y="182" class="c" style="fill:#2563eb">Azul: cota inferior, lo</text>
+<text x="735" y="205" class="c" style="fill:#2563eb">que A se asegura con</text>
+<text x="735" y="228" class="c" style="fill:#2563eb">su historia de jugadas.</text>
+<text x="735" y="268" class="c" style="fill:#16a34a">Verde: cota superior,</text>
+<text x="735" y="291" class="c" style="fill:#16a34a">lo que B concede con la</text>
+<text x="735" y="314" class="c" style="fill:#16a34a">suya.</text>
+<text x="735" y="354" class="c" style="fill:#dc2626">Rojo discontinuo: el</text>
+<text x="735" y="377" class="c" style="fill:#dc2626">valor 7/72 ≈ 0,097.</text>
+<text x="735" y="417" class="c">Siempre azul ≤ valor ≤ verde.</text>
+</svg>

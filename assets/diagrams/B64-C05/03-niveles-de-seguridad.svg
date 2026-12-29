@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Orden entre maximin puro, valor del juego y minimax puro</title>
+<desc>Dos rectas numéricas. En la primera, para el juego de dos por dos, el maximin puro es 40, el valor del juego es 430 sobre 7, aproximadamente 61,4, y el minimax puro es 85. En la segunda, para el juego de tres por tres, el maximin puro es menos 1, el valor es 1 y el minimax puro es 3. El valor queda siempre entre ambos.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">maximin puro ≤ valor del juego ≤ minimax puro</text>
+<text x="120" y="105" font-size="18" fill="#0f172a" font-weight="bold">Juego de 2 × 2 (escala 0 a 100)</text>
+<line x1="120" y1="190" x2="880" y2="190" stroke="#334155" stroke-width="3"/>
+<line x1="424" y1="190" x2="766" y2="190" stroke="#94a3b8" stroke-width="14"/>
+<circle cx="424" cy="190" r="12" fill="#38bdf8" stroke="#0f172a" stroke-width="3"/>
+<circle cx="587" cy="190" r="12" fill="#22c55e" stroke="#0f172a" stroke-width="3"/>
+<circle cx="766" cy="190" r="12" fill="#fb923c" stroke="#0f172a" stroke-width="3"/>
+<text x="424" y="150" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">40</text>
+<text x="424" y="235" font-size="16" text-anchor="middle" fill="#334155">maximin puro</text>
+<text x="587" y="150" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">430/7 ≈ 61,4</text>
+<text x="587" y="235" font-size="16" text-anchor="middle" fill="#334155">valor del juego</text>
+<text x="766" y="150" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">85</text>
+<text x="766" y="235" font-size="16" text-anchor="middle" fill="#334155">minimax puro</text>
+<text x="120" y="320" font-size="18" fill="#0f172a" font-weight="bold">Juego de 3 × 3 (escala -5 a 5)</text>
+<line x1="120" y1="400" x2="880" y2="400" stroke="#334155" stroke-width="3"/>
+<line x1="424" y1="400" x2="728" y2="400" stroke="#94a3b8" stroke-width="14"/>
+<circle cx="424" cy="400" r="12" fill="#38bdf8" stroke="#0f172a" stroke-width="3"/>
+<circle cx="576" cy="400" r="12" fill="#22c55e" stroke="#0f172a" stroke-width="3"/>
+<circle cx="728" cy="400" r="12" fill="#fb923c" stroke="#0f172a" stroke-width="3"/>
+<text x="424" y="360" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">-1</text>
+<text x="424" y="445" font-size="16" text-anchor="middle" fill="#334155">maximin puro</text>
+<text x="576" y="360" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">1</text>
+<text x="576" y="445" font-size="16" text-anchor="middle" fill="#334155">valor del juego</text>
+<text x="728" y="360" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">3</text>
+<text x="728" y="445" font-size="16" text-anchor="middle" fill="#334155">minimax puro</text>
+<text x="500" y="515" font-size="16" text-anchor="middle" fill="#334155">Con punto de silla los tres coinciden; sin él, mezclar cierra la brecha entre los dos extremos puros.</text>
+</svg>

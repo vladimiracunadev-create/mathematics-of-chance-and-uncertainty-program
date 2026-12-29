@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Correspondencias de mejor respuesta del juego de inspección en el cuadrado de mezclas</title>
+<desc>Cuadrado unitario con la probabilidad p de inspeccionar en el eje horizontal y la probabilidad q de evadir en el vertical. La mejor respuesta del inspector es p igual a 0 cuando q es menor que dos séptimos, p igual a 1 cuando q es mayor, y cualquier p cuando q es igual a dos séptimos. La mejor respuesta del contribuyente es q igual a 1 cuando p es menor que un quinto, q igual a 0 cuando p es mayor, y cualquier q cuando p es un quinto. Las dos curvas se cruzan en un único punto, p igual a un quinto y q igual a dos séptimos, que es el equilibrio.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">El equilibrio es donde se cruzan las mejores respuestas</text>
+<rect x="100" y="90" width="380" height="380" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<polyline points="100,470 100,361.4 480,361.4 480,90" fill="none" stroke="#1d4ed8" stroke-width="5"/>
+<polyline points="100,90 176.0,90 176.0,470 480,470" fill="none" stroke="#b45309" stroke-width="5"/>
+<circle cx="176.0" cy="361.4" r="10" fill="#b91c1c"/>
+<line x1="176.0" y1="361.4" x2="176.0" y2="470" stroke="#b91c1c" stroke-width="2" stroke-dasharray="8 5"/>
+<line x1="100" y1="361.4" x2="176.0" y2="361.4" stroke="#b91c1c" stroke-width="2" stroke-dasharray="8 5"/>
+<text x="100" y="498" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<text x="176.0" y="498" font-size="16" text-anchor="middle" fill="#b91c1c" font-weight="bold">1/5</text>
+<text x="480" y="498" font-size="16" text-anchor="middle" fill="#0f172a">1</text>
+<text x="88" y="475" font-size="16" text-anchor="end" fill="#0f172a">0</text>
+<text x="88" y="366.4" font-size="16" text-anchor="end" fill="#b91c1c" font-weight="bold">2/7</text>
+<text x="88" y="95" font-size="16" text-anchor="end" fill="#0f172a">1</text>
+<text x="290" y="525" font-size="18" text-anchor="middle" fill="#0f172a">p = prob. de inspeccionar</text>
+<text x="38" y="280.0" font-size="18" text-anchor="middle" fill="#0f172a" transform="rotate(-90 38 280.0)">q = prob. de evadir</text>
+<text x="196.0" y="343.4" font-size="18" fill="#b91c1c" font-weight="bold">equilibrio (1/5, 2/7)</text>
+<line x1="510" y1="140" x2="550" y2="140" stroke="#1d4ed8" stroke-width="5"/>
+<text x="562" y="146" font-size="18" fill="#0f172a">mejor respuesta del inspector</text>
+<line x1="510" y1="180" x2="550" y2="180" stroke="#b45309" stroke-width="5"/>
+<text x="562" y="186" font-size="18" fill="#0f172a">mejor respuesta del contribuyente</text>
+<text x="510" y="245" font-size="18" fill="#0f172a">Si q &lt; 2/7, el inspector no inspecciona (p = 0).</text>
+<text x="510" y="275" font-size="18" fill="#0f172a">Si q &gt; 2/7, inspecciona siempre (p = 1).</text>
+<text x="510" y="305" font-size="18" fill="#0f172a">Si q = 2/7, cualquier p le da lo mismo.</text>
+<text x="510" y="350" font-size="18" fill="#0f172a">Si p &lt; 1/5, el contribuyente evade (q = 1).</text>
+<text x="510" y="380" font-size="18" fill="#0f172a">Si p &gt; 1/5, cumple siempre (q = 0).</text>
+<text x="510" y="410" font-size="18" fill="#0f172a">Si p = 1/5, cualquier q le da lo mismo.</text>
+<text x="510" y="460" font-size="18" fill="#166534" font-weight="bold">Un solo cruce: no hay equilibrio puro.</text>
+<text x="510" y="490" font-size="16" fill="#334155">Pagos sintéticos del juego de la clase.</text>
+</svg>

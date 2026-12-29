@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Dos matrices de pagos, una por cada tipo del jugador 1, con el mismo jugador 2</title>
+<desc>Dos matrices de dos filas y dos columnas. El jugador 1 elige fila, T o B, y el jugador 2 elige columna, L o R. A la izquierda la matriz del tipo a, donde T domina a B. A la derecha la matriz del tipo b, donde B domina a T. Cada casilla muestra el pago del jugador 1 y el del jugador 2. El jugador 2 no observa el tipo y cree que a ocurre con probabilidad un medio.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un jugador 2 que no sabe en cuál de las dos matrices está</text>
+<text x="285" y="105" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Tipo a (probabilidad 1/2)</text>
+<text x="775" y="105" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Tipo b (probabilidad 1/2)</text>
+<text x="155" y="150" font-size="18" text-anchor="middle" fill="#0f172a">L</text>
+<text x="285" y="150" font-size="18" text-anchor="middle" fill="#0f172a">R</text>
+<text x="645" y="150" font-size="18" text-anchor="middle" fill="#0f172a">L</text>
+<text x="775" y="150" font-size="18" text-anchor="middle" fill="#0f172a">R</text>
+<text x="70" y="215" font-size="18" text-anchor="middle" fill="#0f172a">T</text>
+<text x="70" y="305" font-size="18" text-anchor="middle" fill="#0f172a">B</text>
+<text x="560" y="215" font-size="18" text-anchor="middle" fill="#0f172a">T</text>
+<text x="560" y="305" font-size="18" text-anchor="middle" fill="#0f172a">B</text>
+<rect x="90" y="165" width="130" height="90" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<rect x="220" y="165" width="130" height="90" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<rect x="90" y="255" width="130" height="90" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<rect x="220" y="255" width="130" height="90" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="155" y="218" font-size="22" text-anchor="middle" fill="#0f172a">(3, 2)</text>
+<text x="285" y="218" font-size="22" text-anchor="middle" fill="#0f172a">(2, 0)</text>
+<text x="155" y="308" font-size="22" text-anchor="middle" fill="#0f172a">(1, 0)</text>
+<text x="285" y="308" font-size="22" text-anchor="middle" fill="#0f172a">(0, 3)</text>
+<rect x="580" y="165" width="130" height="90" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<rect x="710" y="165" width="130" height="90" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<rect x="580" y="255" width="130" height="90" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<rect x="710" y="255" width="130" height="90" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="645" y="218" font-size="22" text-anchor="middle" fill="#0f172a">(0, 2)</text>
+<text x="775" y="218" font-size="22" text-anchor="middle" fill="#0f172a">(1, 0)</text>
+<text x="645" y="308" font-size="22" text-anchor="middle" fill="#0f172a">(2, 0)</text>
+<text x="775" y="308" font-size="22" text-anchor="middle" fill="#0f172a">(3, 3)</text>
+<text x="285" y="385" font-size="18" text-anchor="middle" fill="#166534" font-weight="bold">T domina: 3 &gt; 1 y 2 &gt; 0</text>
+<text x="775" y="385" font-size="18" text-anchor="middle" fill="#166534" font-weight="bold">B domina: 2 &gt; 0 y 3 &gt; 1</text>
+<text x="500" y="440" font-size="18" text-anchor="middle" fill="#0f172a">Cada casilla muestra (pago del jugador 1, pago del jugador 2); el verde marca la fila dominante.</text>
+<text x="500" y="475" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Estrategia del jugador 1: una acción por tipo, (T si a, B si b); son 2 × 2 = 4 estrategias.</text>
+<text x="500" y="510" font-size="18" text-anchor="middle" fill="#0f172a">El jugador 2 ve la acción pero no el tipo: con esa estrategia, T delata a a y B delata a b.</text>
+<text x="500" y="540" font-size="16" text-anchor="middle" fill="#334155">Pero el jugador 2 mueve sin ver la acción: solo puede razonar con la creencia μ = P(a).</text>
+</svg>

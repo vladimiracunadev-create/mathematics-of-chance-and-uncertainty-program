@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Trayectorias de la dinámica del replicador en la caza del ciervo</title>
+<desc>Gráfico del tiempo, de 0 a 12, contra la proporción de ciervo. Las poblaciones que empiezan en 0,70 y 0,74 bajan a cero. Las que empiezan en 0,76 y 0,80 suben a uno. La línea punteada en 0,75 es el equilibrio mixto, que no se mantiene ante perturbaciones.</desc>
+<style>
+.t{font-size:16px;fill:#0f172a;text-anchor:middle}
+.h{font-size:18px;fill:#0f172a;font-weight:bold}
+.c{font-size:16px;fill:#334155}
+</style>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" font-weight="bold" text-anchor="middle" fill="#0f172a">Un par de puntos porcentuales deciden el destino</text>
+<line x1="100" y1="460" x2="700" y2="460" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="460" x2="100" y2="110" stroke="#334155" stroke-width="2"/>
+<line x1="95" y1="110" x2="700" y2="110" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="95" y1="285" x2="700" y2="285" stroke="#cbd5e1" stroke-width="1"/>
+<text x="88" y="466" class="t" style="text-anchor:end">0</text>
+<text x="88" y="291" class="t" style="text-anchor:end">0,5</text>
+<text x="88" y="116" class="t" style="text-anchor:end">1</text>
+<text x="100" y="485" class="t">0</text><text x="250" y="485" class="t">3</text><text x="400" y="485" class="t">6</text><text x="550" y="485" class="t">9</text><text x="700" y="485" class="t">12</text>
+<text x="400" y="518" class="c" text-anchor="middle">tiempo t de la dinámica (paso 0,01)</text>
+<line x1="100" y1="198" x2="700" y2="198" stroke="#64748b" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="705" y="203" class="c">0,75</text>
+<polyline points="100,215 125,224 150,240 175,265 200,309 225,371 250,427 275,451 300,458 325,460 350,460 700,460" fill="none" stroke="#dc2626" stroke-width="3"/>
+<polyline points="100,201 125,203 150,205 175,209 200,215 225,224 250,238 275,263 300,306 325,368 350,424 375,450 400,458 425,460 700,460" fill="none" stroke="#f59e0b" stroke-width="3"/>
+<polyline points="100,194 125,192 150,190 175,187 200,183 225,178 250,171 275,163 300,153 325,144 350,135 375,127 400,122 425,118 450,115 475,113 500,112 525,111 550,111 575,110 700,110" fill="none" stroke="#16a34a" stroke-width="3"/>
+<polyline points="100,180 125,174 150,166 175,157 200,147 225,138 250,130 275,124 300,119 325,116 350,114 375,112 400,111 425,111 450,110 700,110" fill="none" stroke="#2563eb" stroke-width="3"/>
+<line x1="420" y1="250" x2="460" y2="250" stroke="#2563eb" stroke-width="3"/>
+<text x="470" y="256" class="c">empieza en 0,80</text>
+<line x1="420" y1="285" x2="460" y2="285" stroke="#16a34a" stroke-width="3"/>
+<text x="470" y="291" class="c">empieza en 0,76</text>
+<line x1="420" y1="320" x2="460" y2="320" stroke="#f59e0b" stroke-width="3"/>
+<text x="470" y="326" class="c">empieza en 0,74</text>
+<line x1="420" y1="355" x2="460" y2="355" stroke="#dc2626" stroke-width="3"/>
+<text x="470" y="361" class="c">empieza en 0,70</text>
+<text x="740" y="150" class="h">Lectura</text>
+<text x="740" y="182" class="c">Cuatro poblaciones, cuatro</text>
+<text x="740" y="205" class="c">puntos de partida. Las dos</text>
+<text x="740" y="228" class="c">que parten por encima de</text>
+<text x="740" y="251" class="c">3/4 acaban en ciervo; las</text>
+<text x="740" y="274" class="c">dos que parten por debajo,</text>
+<text x="740" y="297" class="c">en liebre.</text>
+<text x="740" y="337" class="c">Partiendo exactamente de</text>
+<text x="740" y="360" class="c">3/4 la proporción no se</text>
+<text x="740" y="383" class="c">mueve, pero cualquier</text>
+<text x="740" y="406" class="c">error la aleja.</text>
+</svg>

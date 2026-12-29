@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Comprobación de obediencia ante la señal del mediador</title>
+<desc>El mediador sortea una casilla y envía a cada jugador solo su parte. Se muestra el cálculo de A: si oye ceder, obedecer vale 4 y desviarse vale 3,5; si oye seguir, obedecer vale 7 y desviarse vale 6.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="44" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La obediencia se comprueba señal por señal</text>
+<rect x="350" y="75" width="300" height="90" rx="10" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="500" y="108" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Mediador</text>
+<text x="500" y="134" font-size="15" text-anchor="middle" fill="#0f172a">sortea una casilla: CC, CS o SC</text>
+<text x="500" y="154" font-size="15" text-anchor="middle" fill="#0f172a">con probabilidad 1/3 cada una</text>
+<line x1="420" y1="165" x2="250" y2="215" stroke="#0f172a" stroke-width="3"/>
+<polygon points="250,215 263,206 266,219" fill="#0f172a"/>
+<line x1="580" y1="165" x2="750" y2="215" stroke="#0f172a" stroke-width="3"/>
+<polygon points="750,215 734,219 737,206" fill="#0f172a"/>
+<rect x="60" y="215" width="380" height="60" rx="10" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="250" y="251" font-size="16" text-anchor="middle" fill="#0f172a">A oye solo la letra de A: C o S</text>
+<rect x="560" y="215" width="380" height="60" rx="10" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="750" y="251" font-size="16" text-anchor="middle" fill="#0f172a">B oye solo la letra de B: C o S</text>
+<rect x="30" y="310" width="450" height="130" rx="10" fill="#ffffff" stroke="#475569" stroke-width="2"/>
+<text x="255" y="338" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">A oye «ceder»</text>
+<text x="255" y="366" font-size="15" text-anchor="middle" fill="#0f172a">B cede o sigue con probabilidad 1/2 y 1/2</text>
+<text x="255" y="392" font-size="15" text-anchor="middle" fill="#0f172a">Obedecer: (6 + 2) / 2 = 4</text>
+<text x="255" y="418" font-size="15" text-anchor="middle" fill="#0f172a">Desviarse a seguir: (7 + 0) / 2 = 3,5. Obedece.</text>
+<rect x="520" y="310" width="450" height="130" rx="10" fill="#ffffff" stroke="#475569" stroke-width="2"/>
+<text x="745" y="338" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">A oye «seguir»</text>
+<text x="745" y="366" font-size="15" text-anchor="middle" fill="#0f172a">B cede con certeza: la única casilla es SC</text>
+<text x="745" y="392" font-size="15" text-anchor="middle" fill="#0f172a">Obedecer: 7</text>
+<text x="745" y="418" font-size="15" text-anchor="middle" fill="#0f172a">Desviarse a ceder: 6. Obedece.</text>
+<text x="500" y="485" font-size="16" text-anchor="middle" fill="#0f172a">Por simetría, B enfrenta las mismas cuatro cuentas. Nadie tiene motivo para desobedecer.</text>
+<text x="500" y="520" font-size="15" text-anchor="middle" fill="#475569">El mediador no obliga: solo señala, y la señal es creíble porque conviene seguirla.</text>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Retículo de coaliciones de tres vecinos con sus valores y el valor de Shapley</title>
+<desc>Retículo de coaliciones de los jugadores A, B y C. Cada jugador solo vale 0. Las parejas valen 4 para A y B, 5 para A y C, y 6 para B y C. La coalición de los tres vale 12. Debajo, el valor de Shapley reparte 7 medios a A, 4 a B y 9 medios a C, que suman 12. Se indica que ese reparto está en el núcleo porque ninguna pareja recibe menos de lo que consigue por su cuenta.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Coaliciones: cuánto crea cada grupo y cómo repartirlo</text>
+<line x1="500" y1="115" x2="200" y2="200" stroke="#334155" stroke-width="2"/>
+<line x1="500" y1="115" x2="500" y2="200" stroke="#334155" stroke-width="2"/>
+<line x1="500" y1="115" x2="800" y2="200" stroke="#334155" stroke-width="2"/>
+<line x1="200" y1="250" x2="150" y2="320" stroke="#334155" stroke-width="2"/>
+<line x1="200" y1="250" x2="500" y2="320" stroke="#334155" stroke-width="2"/>
+<line x1="500" y1="250" x2="150" y2="320" stroke="#334155" stroke-width="2"/>
+<line x1="500" y1="250" x2="850" y2="320" stroke="#334155" stroke-width="2"/>
+<line x1="800" y1="250" x2="500" y2="320" stroke="#334155" stroke-width="2"/>
+<line x1="800" y1="250" x2="850" y2="320" stroke="#334155" stroke-width="2"/>
+<rect x="400" y="60" width="200" height="55" rx="10" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="500" y="85" font-size="18" text-anchor="middle" fill="#0f172a">A, B y C</text>
+<text x="500" y="106" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">v = 12</text>
+<rect x="100" y="200" width="200" height="50" rx="10" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="200" y="231" font-size="18" text-anchor="middle" fill="#0f172a">A y B: v = 4</text>
+<rect x="400" y="200" width="200" height="50" rx="10" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="500" y="231" font-size="18" text-anchor="middle" fill="#0f172a">A y C: v = 5</text>
+<rect x="700" y="200" width="200" height="50" rx="10" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="800" y="231" font-size="18" text-anchor="middle" fill="#0f172a">B y C: v = 6</text>
+<rect x="90" y="320" width="120" height="50" rx="10" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="150" y="351" font-size="18" text-anchor="middle" fill="#0f172a">A: v = 0</text>
+<rect x="440" y="320" width="120" height="50" rx="10" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="500" y="351" font-size="18" text-anchor="middle" fill="#0f172a">B: v = 0</text>
+<rect x="790" y="320" width="120" height="50" rx="10" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="850" y="351" font-size="18" text-anchor="middle" fill="#0f172a">C: v = 0</text>
+<rect x="120" y="405" width="760" height="75" rx="12" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="438" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Valor de Shapley: A recibe 7/2, B recibe 4, C recibe 9/2</text>
+<text x="500" y="468" font-size="18" text-anchor="middle" fill="#0f172a">Suman 12: promedio de la contribución marginal en los 6 órdenes.</text>
+<text x="500" y="512" font-size="18" text-anchor="middle" fill="#166534" font-weight="bold">Está en el núcleo: A+B = 7,5 ≥ 4, A+C = 8 ≥ 5, B+C = 8,5 ≥ 6.</text>
+<text x="500" y="541" font-size="16" text-anchor="middle" fill="#334155">Valores sintéticos, en decenas de unidades monetarias.</text>
+</svg>

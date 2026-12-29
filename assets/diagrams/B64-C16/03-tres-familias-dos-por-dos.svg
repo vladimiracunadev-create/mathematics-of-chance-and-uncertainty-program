@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Tres familias de juegos de dos por dos y su número de equilibrios</title>
+<desc>Tres tablas de pagos. La primera tiene una estrategia dominante para cada jugador y un único equilibrio puro. La segunda es un juego de coordinación con dos equilibrios puros y uno mixto. La tercera es un juego cíclico sin equilibrio puro y con un único equilibrio mixto. En los tres casos el número de equilibrios es impar.</desc>
+<style>
+.t{font-size:16px;fill:#0f172a;text-anchor:middle}
+.h{font-size:18px;fill:#0f172a;font-weight:bold;text-anchor:middle}
+.c{font-size:16px;fill:#334155;text-anchor:middle}
+</style>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" font-weight="bold" text-anchor="middle" fill="#0f172a">Uno, tres o uno: siempre un número impar</text>
+<text x="170" y="110" class="h">Dominancia</text>
+<text x="500" y="110" class="h">Coordinación</text>
+<text x="830" y="110" class="h">Cíclico</text>
+<!-- Panel 1 -->
+<text x="110" y="153" class="t">L</text><text x="190" y="153" class="t">R</text>
+<text x="55" y="195" class="t">U</text><text x="55" y="250" class="t">D</text>
+<rect x="70" y="165" width="80" height="55" fill="#fff" stroke="#334155" stroke-width="2"/>
+<rect x="150" y="165" width="80" height="55" fill="#fff" stroke="#334155" stroke-width="2"/>
+<rect x="70" y="220" width="80" height="55" fill="#fff" stroke="#334155" stroke-width="2"/>
+<rect x="150" y="220" width="80" height="55" fill="#bbf7d0" stroke="#15803d" stroke-width="3"/>
+<text x="110" y="198" class="t">3, 3</text><text x="190" y="198" class="t">0, 5</text>
+<text x="110" y="253" class="t">5, 0</text><text x="190" y="253" class="t">1, 1</text>
+<text x="150" y="320" class="c">Un equilibrio puro: (D, R)</text>
+<text x="150" y="345" class="c">Cada uno tiene una</text>
+<text x="150" y="368" class="c">estrategia dominante.</text>
+<!-- Panel 2 -->
+<text x="440" y="153" class="t">L</text><text x="520" y="153" class="t">R</text>
+<text x="385" y="195" class="t">U</text><text x="385" y="250" class="t">D</text>
+<rect x="400" y="165" width="80" height="55" fill="#bbf7d0" stroke="#15803d" stroke-width="3"/>
+<rect x="480" y="165" width="80" height="55" fill="#fff" stroke="#334155" stroke-width="2"/>
+<rect x="400" y="220" width="80" height="55" fill="#fff" stroke="#334155" stroke-width="2"/>
+<rect x="480" y="220" width="80" height="55" fill="#bbf7d0" stroke="#15803d" stroke-width="3"/>
+<text x="440" y="198" class="t">2, 1</text><text x="520" y="198" class="t">0, 0</text>
+<text x="440" y="253" class="t">0, 0</text><text x="520" y="253" class="t">1, 2</text>
+<text x="480" y="320" class="c">Dos puros: (U, L) y (D, R)</text>
+<text x="480" y="345" class="c">y uno mixto: A juega U con 2/3</text>
+<text x="480" y="368" class="c">y B juega L con 1/3.</text>
+<!-- Panel 3 -->
+<text x="770" y="153" class="t">L</text><text x="850" y="153" class="t">R</text>
+<text x="715" y="195" class="t">U</text><text x="715" y="250" class="t">D</text>
+<rect x="730" y="165" width="80" height="55" fill="#fff" stroke="#334155" stroke-width="2"/>
+<rect x="810" y="165" width="80" height="55" fill="#fff" stroke="#334155" stroke-width="2"/>
+<rect x="730" y="220" width="80" height="55" fill="#fff" stroke="#334155" stroke-width="2"/>
+<rect x="810" y="220" width="80" height="55" fill="#fff" stroke="#334155" stroke-width="2"/>
+<text x="770" y="198" class="t">1, -1</text><text x="850" y="198" class="t">-1, 1</text>
+<text x="770" y="253" class="t">-1, 1</text><text x="850" y="253" class="t">1, -1</text>
+<text x="810" y="320" class="c">Ningún equilibrio puro; uno</text>
+<text x="810" y="345" class="c">mixto: ambos mezclan a mitades.</text>
+<text x="500" y="440" class="h">Un equilibrio, tres equilibrios, un equilibrio</text>
+<text x="500" y="470" class="c">Contar equilibrios da siempre un número impar en juegos sin empates;</text>
+<text x="500" y="495" class="c">en ningún caso da cero: eso es lo que afirma el teorema de Nash.</text>
+</svg>

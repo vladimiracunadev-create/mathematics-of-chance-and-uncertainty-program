@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Valor de cooperar y de desviarse según el factor de descuento</title>
+<desc>Dos curvas en función del factor de descuento entre 0 y 0,9. La curva azul es el valor de cooperar siempre, 3 dividido entre 1 menos delta. La curva naranja es el valor de desviarse una vez y recibir el castigo, 5 más delta dividido entre 1 menos delta. Se cruzan en delta igual a un medio, con valor 6. A la derecha de ese punto cooperar vale más.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cooperar compensa si el futuro pesa lo bastante</text>
+<line x1="120" y1="480" x2="900" y2="480" stroke="#334155" stroke-width="2"/>
+<line x1="120" y1="480" x2="120" y2="90" stroke="#334155" stroke-width="2"/>
+<text x="500" y="527" font-size="18" text-anchor="middle" fill="#0f172a">δ: peso que se da al futuro (factor de descuento)</text>
+<text x="120" y="76" font-size="18" text-anchor="middle" fill="#0f172a">Valor presente</text>
+<text x="120" y="504" font-size="16" text-anchor="middle" fill="#334155">0</text>
+<text x="542" y="504" font-size="16" text-anchor="middle" fill="#334155">1/2</text>
+<text x="880" y="504" font-size="16" text-anchor="middle" fill="#334155">0,9</text>
+<text x="104" y="486" font-size="16" text-anchor="end" fill="#334155">0</text>
+<text x="104" y="411" font-size="16" text-anchor="end" fill="#334155">6</text>
+<text x="104" y="111" font-size="16" text-anchor="end" fill="#334155">30</text>
+<rect x="120" y="90" width="422" height="390" fill="#fee2e2" opacity="0.5"/>
+<rect x="542" y="90" width="358" height="390" fill="#dcfce7" opacity="0.6"/>
+<polyline points="120,442.5 204.4,438.3 288.9,433.1 373.3,426.4 457.8,417.5 542.2,405 626.6,386.2 711.1,355 795.5,292.5 880,105" fill="none" stroke="#0369a1" stroke-width="5"/>
+<polyline points="120,417.5 204.4,416.1 288.9,414.4 373.3,412.1 457.8,409.2 542.2,405 626.6,398.8 711.1,388.3 795.5,367.5 880,305" fill="none" stroke="#ea580c" stroke-width="5"/>
+<line x1="542.2" y1="480" x2="542.2" y2="405" stroke="#334155" stroke-width="2" stroke-dasharray="7 6"/>
+<circle cx="542.2" cy="405" r="10" fill="#ffffff" stroke="#0f172a" stroke-width="3"/>
+<text x="330" y="140" font-size="18" text-anchor="middle" fill="#7f1d1d" font-weight="bold">δ menor que 1/2</text>
+<text x="330" y="164" font-size="16" text-anchor="middle" fill="#0f172a">desviarse vale más</text>
+<text x="720" y="140" font-size="18" text-anchor="middle" fill="#14532d" font-weight="bold">δ mayor que 1/2</text>
+<text x="720" y="164" font-size="16" text-anchor="middle" fill="#0f172a">cooperar vale más</text>
+<text x="800" y="452" font-size="18" text-anchor="middle" fill="#0369a1" font-weight="bold">cooperar: 3 / (1 - δ)</text>
+<text x="400" y="372" font-size="18" text-anchor="middle" fill="#c2410c" font-weight="bold">desviarse: 5 + δ / (1 - δ)</text>
+</svg>

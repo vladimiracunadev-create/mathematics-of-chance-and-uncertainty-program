@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Envolvente inferior de una mezcla en un juego de suma cero de dos por dos</title>
+<desc>Gráfica del pago de la fila al mezclar sus dos filas con probabilidad p en la primera. Contra la columna 1 el pago baja de 85 a 40 y contra la columna 2 sube de 30 a 90. La envolvente inferior, trazada gruesa, alcanza su máximo 430 sobre 7, aproximadamente 61,4, en p igual a 11 sobre 21. Las filas puras solo aseguran 30 y 40.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Mezclar sube el nivel de seguridad de 40 a 61,4</text>
+<line x1="120" y1="480" x2="880" y2="480" stroke="#334155" stroke-width="2"/>
+<line x1="120" y1="480" x2="120" y2="90" stroke="#334155" stroke-width="2"/>
+<text x="500" y="527" font-size="18" text-anchor="middle" fill="#0f172a">p = probabilidad de jugar la fila 1 (con 1 - p se juega la fila 2)</text>
+<text x="120" y="76" font-size="18" text-anchor="middle" fill="#0f172a">Pago esperado de la fila</text>
+<text x="120" y="504" font-size="16" text-anchor="middle" fill="#334155">0</text>
+<text x="518" y="504" font-size="16" text-anchor="middle" fill="#334155">11/21</text>
+<text x="880" y="504" font-size="16" text-anchor="middle" fill="#334155">1</text>
+<text x="104" y="486" font-size="16" text-anchor="end" fill="#334155">0</text>
+<text x="104" y="366" font-size="16" text-anchor="end" fill="#334155">30</text>
+<text x="104" y="328" font-size="16" text-anchor="end" fill="#334155">40</text>
+<text x="104" y="157" font-size="16" text-anchor="end" fill="#334155">85</text>
+<line x1="120" y1="157" x2="880" y2="328" stroke="#0369a1" stroke-width="3"/>
+<line x1="120" y1="366" x2="880" y2="138" stroke="#c2410c" stroke-width="3"/>
+<polyline points="120,366 518,246.6 880,328" fill="none" stroke="#16a34a" stroke-width="7"/>
+<line x1="518" y1="480" x2="518" y2="246.6" stroke="#16a34a" stroke-width="2" stroke-dasharray="7 6"/>
+<circle cx="518" cy="246.6" r="10" fill="#22c55e" stroke="#14532d" stroke-width="3"/>
+<circle cx="880" cy="328" r="8" fill="#ffffff" stroke="#0f172a" stroke-width="3"/>
+<circle cx="120" cy="366" r="8" fill="#ffffff" stroke="#0f172a" stroke-width="3"/>
+<text x="190" y="140" font-size="18" fill="#0369a1" font-weight="bold">contra la columna 1: 85 - 45p</text>
+<text x="190" y="418" font-size="18" fill="#c2410c" font-weight="bold">contra la columna 2: 30 + 60p</text>
+<text x="140" y="256" font-size="18" fill="#14532d" font-weight="bold">máximo: 430/7 (punto verde)</text>
+<text x="860" y="380" font-size="16" text-anchor="end" fill="#0f172a">fila pura 1 asegura 40</text>
+<text x="140" y="446" font-size="16" fill="#0f172a">fila pura 2 asegura 30</text>
+</svg>

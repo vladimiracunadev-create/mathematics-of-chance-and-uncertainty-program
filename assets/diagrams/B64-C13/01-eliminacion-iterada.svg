@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Eliminación iterada de estrategias estrictamente dominadas en un juego de tres por tres</title>
+<desc>Tres tablas de pagos del mismo juego. En la primera se señala la columna C como dominada por R. En la segunda, ya sin C, se señalan las filas M y D como dominadas por U. En la tercera se señala la columna R como dominada por L, y la casilla U, L queda como único resultado.</desc>
+<style>
+.t{font-size:16px;fill:#0f172a;text-anchor:middle}
+.h{font-size:18px;fill:#0f172a;text-anchor:middle;font-weight:bold}
+.g{font-size:16px;fill:#94a3b8;text-anchor:middle}
+.c{font-size:16px;fill:#334155}
+</style>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" class="h" font-size="24" style="font-size:24px">Tres rondas de eliminación dejan una sola casilla</text>
+<text x="170" y="105" class="h">Ronda 1</text>
+<text x="500" y="105" class="h">Ronda 2</text>
+<text x="830" y="105" class="h">Ronda 3</text>
+
+<!-- Panel 1 -->
+<text x="110" y="157" class="t">L</text><text x="190" y="157" class="t">C</text><text x="270" y="157" class="t">R</text>
+<text x="50" y="206" class="t">U</text><text x="50" y="266" class="t">M</text><text x="50" y="326" class="t">D</text>
+<rect x="70" y="170" width="80" height="60" fill="#fff" stroke="#334155" stroke-width="2"/>
+<rect x="150" y="170" width="80" height="60" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<rect x="230" y="170" width="80" height="60" fill="#fff" stroke="#334155" stroke-width="2"/>
+<rect x="70" y="230" width="80" height="60" fill="#fff" stroke="#334155" stroke-width="2"/>
+<rect x="150" y="230" width="80" height="60" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<rect x="230" y="230" width="80" height="60" fill="#fff" stroke="#334155" stroke-width="2"/>
+<rect x="70" y="290" width="80" height="60" fill="#fff" stroke="#334155" stroke-width="2"/>
+<rect x="150" y="290" width="80" height="60" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<rect x="230" y="290" width="80" height="60" fill="#fff" stroke="#334155" stroke-width="2"/>
+<text x="110" y="206" class="t">4, 3</text><text x="190" y="206" class="t">5, 1</text><text x="270" y="206" class="t">6, 2</text>
+<text x="110" y="266" class="t">2, 1</text><text x="190" y="266" class="t">8, 4</text><text x="270" y="266" class="t">3, 6</text>
+<text x="110" y="326" class="t">3, 0</text><text x="190" y="326" class="t">9, 6</text><text x="270" y="326" class="t">2, 8</text>
+<text x="170" y="400" class="c" text-anchor="middle">Para B, la columna R paga más</text>
+<text x="170" y="425" class="c" text-anchor="middle">que C en cada fila: 2 &gt; 1,</text>
+<text x="170" y="450" class="c" text-anchor="middle">6 &gt; 4 y 8 &gt; 6. Sale C.</text>
+
+<!-- Panel 2 -->
+<text x="440" y="157" class="t">L</text><text x="520" y="157" class="g">C</text><text x="600" y="157" class="t">R</text>
+<text x="380" y="206" class="t">U</text><text x="380" y="266" class="t">M</text><text x="380" y="326" class="t">D</text>
+<rect x="400" y="170" width="80" height="60" fill="#fff" stroke="#334155" stroke-width="2"/>
+<rect x="480" y="170" width="80" height="60" fill="#e2e8f0" stroke="#94a3b8" stroke-width="2"/>
+<rect x="560" y="170" width="80" height="60" fill="#fff" stroke="#334155" stroke-width="2"/>
+<rect x="400" y="230" width="80" height="60" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<rect x="480" y="230" width="80" height="60" fill="#e2e8f0" stroke="#94a3b8" stroke-width="2"/>
+<rect x="560" y="230" width="80" height="60" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<rect x="400" y="290" width="80" height="60" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<rect x="480" y="290" width="80" height="60" fill="#e2e8f0" stroke="#94a3b8" stroke-width="2"/>
+<rect x="560" y="290" width="80" height="60" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="440" y="206" class="t">4, 3</text><text x="520" y="206" class="g">5, 1</text><text x="600" y="206" class="t">6, 2</text>
+<text x="440" y="266" class="t">2, 1</text><text x="520" y="266" class="g">8, 4</text><text x="600" y="266" class="t">3, 6</text>
+<text x="440" y="326" class="t">3, 0</text><text x="520" y="326" class="g">9, 6</text><text x="600" y="326" class="t">2, 8</text>
+<text x="500" y="400" class="c" text-anchor="middle">Sin C, la fila U paga a A más</text>
+<text x="500" y="425" class="c" text-anchor="middle">que M (4 &gt; 2, 6 &gt; 3) y que D</text>
+<text x="500" y="450" class="c" text-anchor="middle">(4 &gt; 3, 6 &gt; 2). Salen M y D.</text>
+
+<!-- Panel 3 -->
+<text x="770" y="157" class="t">L</text><text x="850" y="157" class="g">C</text><text x="930" y="157" class="t">R</text>
+<text x="710" y="206" class="t">U</text><text x="710" y="266" class="g">M</text><text x="710" y="326" class="g">D</text>
+<rect x="730" y="170" width="80" height="60" fill="#bbf7d0" stroke="#15803d" stroke-width="3"/>
+<rect x="810" y="170" width="80" height="60" fill="#e2e8f0" stroke="#94a3b8" stroke-width="2"/>
+<rect x="890" y="170" width="80" height="60" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<rect x="730" y="230" width="80" height="60" fill="#e2e8f0" stroke="#94a3b8" stroke-width="2"/>
+<rect x="810" y="230" width="80" height="60" fill="#e2e8f0" stroke="#94a3b8" stroke-width="2"/>
+<rect x="890" y="230" width="80" height="60" fill="#e2e8f0" stroke="#94a3b8" stroke-width="2"/>
+<rect x="730" y="290" width="80" height="60" fill="#e2e8f0" stroke="#94a3b8" stroke-width="2"/>
+<rect x="810" y="290" width="80" height="60" fill="#e2e8f0" stroke="#94a3b8" stroke-width="2"/>
+<rect x="890" y="290" width="80" height="60" fill="#e2e8f0" stroke="#94a3b8" stroke-width="2"/>
+<text x="770" y="206" class="t">4, 3</text><text x="850" y="206" class="g">5, 1</text><text x="930" y="206" class="t">6, 2</text>
+<text x="770" y="266" class="g">2, 1</text><text x="850" y="266" class="g">8, 4</text><text x="930" y="266" class="g">3, 6</text>
+<text x="770" y="326" class="g">3, 0</text><text x="850" y="326" class="g">9, 6</text><text x="930" y="326" class="g">2, 8</text>
+<text x="830" y="400" class="c" text-anchor="middle">Solo queda U: B gana 3 con L</text>
+<text x="830" y="425" class="c" text-anchor="middle">y 2 con R. Sale R. Resultado:</text>
+<text x="830" y="450" class="c" text-anchor="middle">(U, L), con pagos 4 y 3.</text>
+
+<!-- Leyenda -->
+<rect x="150" y="490" width="30" height="24" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="190" y="509" class="c">se elimina en esta ronda</text>
+<rect x="430" y="490" width="30" height="24" fill="#e2e8f0" stroke="#94a3b8" stroke-width="2"/>
+<text x="470" y="509" class="c">ya eliminado</text>
+<rect x="620" y="490" width="30" height="24" fill="#bbf7d0" stroke="#15803d" stroke-width="3"/>
+<text x="660" y="509" class="c">resultado final</text>
+</svg>

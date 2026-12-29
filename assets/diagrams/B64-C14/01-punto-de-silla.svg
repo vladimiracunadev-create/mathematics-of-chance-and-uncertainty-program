@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Un juego de suma cero de tres por tres con dos puntos de silla</title>
+<desc>Tabla con los pagos de A en un juego de suma cero. A la derecha de cada fila se anota su mínimo y debajo de cada columna su máximo. El mayor de los mínimos de fila y el menor de los máximos de columna valen 1, y las dos casillas con ese valor en la columna 2 son puntos de silla.</desc>
+<style>
+.t{font-size:18px;fill:#0f172a;text-anchor:middle}
+.h{font-size:18px;fill:#0f172a;font-weight:bold}
+.c{font-size:16px;fill:#334155}
+</style>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" font-weight="bold" text-anchor="middle" fill="#0f172a">Dónde coinciden el mejor mínimo y el peor máximo</text>
+<text x="370" y="105" class="h" text-anchor="middle">Pagos de A (B recibe lo opuesto)</text>
+<text x="270" y="150" class="t">Col. 1</text><text x="370" y="150" class="t">Col. 2</text><text x="470" y="150" class="t">Col. 3</text>
+<text x="165" y="215" class="t">Fila 1</text><text x="165" y="285" class="t">Fila 2</text><text x="165" y="355" class="t">Fila 3</text>
+<rect x="220" y="170" width="100" height="70" fill="#fff" stroke="#334155" stroke-width="2"/>
+<rect x="320" y="170" width="100" height="70" fill="#bbf7d0" stroke="#15803d" stroke-width="3"/>
+<rect x="420" y="170" width="100" height="70" fill="#fff" stroke="#334155" stroke-width="2"/>
+<rect x="220" y="240" width="100" height="70" fill="#fff" stroke="#334155" stroke-width="2"/>
+<rect x="320" y="240" width="100" height="70" fill="#fff" stroke="#334155" stroke-width="2"/>
+<rect x="420" y="240" width="100" height="70" fill="#fff" stroke="#334155" stroke-width="2"/>
+<rect x="220" y="310" width="100" height="70" fill="#fff" stroke="#334155" stroke-width="2"/>
+<rect x="320" y="310" width="100" height="70" fill="#bbf7d0" stroke="#15803d" stroke-width="3"/>
+<rect x="420" y="310" width="100" height="70" fill="#fff" stroke="#334155" stroke-width="2"/>
+<text x="270" y="213" class="t">3</text><text x="370" y="213" class="t">1</text><text x="470" y="213" class="t">4</text>
+<text x="270" y="283" class="t">2</text><text x="370" y="283" class="t">0</text><text x="470" y="283" class="t">-1</text>
+<text x="270" y="353" class="t">5</text><text x="370" y="353" class="t">1</text><text x="470" y="353" class="t">2</text>
+<!-- mínimos de fila -->
+<text x="600" y="150" class="t">Mínimo de fila</text>
+<rect x="560" y="170" width="80" height="70" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<rect x="560" y="240" width="80" height="70" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<rect x="560" y="310" width="80" height="70" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="600" y="213" class="t">1</text><text x="600" y="283" class="t">-1</text><text x="600" y="353" class="t">1</text>
+<!-- máximos de columna -->
+<text x="205" y="422" class="t" style="text-anchor:end">Máximo de</text>
+<text x="205" y="444" class="t" style="text-anchor:end">columna</text>
+<rect x="220" y="400" width="100" height="50" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<rect x="320" y="400" width="100" height="50" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<rect x="420" y="400" width="100" height="50" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="270" y="432" class="t">5</text><text x="370" y="432" class="t">1</text><text x="470" y="432" class="t">4</text>
+<!-- explicación -->
+<text x="690" y="170" class="h">Lectura</text>
+<text x="690" y="205" class="c">A busca el mayor de los</text>
+<text x="690" y="228" class="c">mínimos de fila: maximin = 1.</text>
+<text x="690" y="265" class="c">B busca el menor de los</text>
+<text x="690" y="288" class="c">máximos de columna:</text>
+<text x="690" y="311" class="c">minimax = 1.</text>
+<text x="690" y="348" class="c">Coinciden: las dos casillas</text>
+<text x="690" y="371" class="c">verdes (fila 1 y fila 3 en la</text>
+<text x="690" y="394" class="c">columna 2) son puntos de silla.</text>
+<text x="500" y="510" class="c" text-anchor="middle">Ninguno gana desviándose de una casilla verde; el valor del juego es 1.</text>
+</svg>

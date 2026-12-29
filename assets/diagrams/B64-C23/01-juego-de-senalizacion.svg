@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Secuencia de un juego de señalización con título</title>
+<desc>La naturaleza sortea el tipo del trabajador: diligente con probabilidad dos quintos o menos diligente con tres quintos. El trabajador, que conoce su tipo, decide si se titula. El empleador observa solo si hay título, forma una creencia con la regla de Bayes y paga un salario igual a la productividad esperada.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="44" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Señalización: el empleador solo ve la acción, no el tipo</text>
+<rect x="30" y="100" width="210" height="130" rx="10" fill="#e9d5ff" stroke="#334155" stroke-width="2"/>
+<text x="135" y="132" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">1. Naturaleza</text>
+<text x="135" y="162" font-size="15" text-anchor="middle" fill="#0f172a">Sortea el tipo:</text>
+<text x="135" y="186" font-size="15" text-anchor="middle" fill="#0f172a">D con prob. 2/5</text>
+<text x="135" y="210" font-size="15" text-anchor="middle" fill="#0f172a">L con prob. 3/5</text>
+<rect x="290" y="100" width="210" height="130" rx="10" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="395" y="132" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">2. Trabajador</text>
+<text x="395" y="162" font-size="15" text-anchor="middle" fill="#0f172a">Conoce su tipo y</text>
+<text x="395" y="186" font-size="15" text-anchor="middle" fill="#0f172a">elige: titularse (T)</text>
+<text x="395" y="210" font-size="15" text-anchor="middle" fill="#0f172a">o no titularse (N)</text>
+<rect x="550" y="100" width="210" height="130" rx="10" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="655" y="132" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">3. Empleador</text>
+<text x="655" y="162" font-size="15" text-anchor="middle" fill="#0f172a">Observa T o N, no</text>
+<text x="655" y="186" font-size="15" text-anchor="middle" fill="#0f172a">el tipo. Calcula su</text>
+<text x="655" y="210" font-size="15" text-anchor="middle" fill="#0f172a">creencia con Bayes</text>
+<rect x="810" y="100" width="165" height="130" rx="10" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="892" y="132" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">4. Pagos</text>
+<text x="892" y="162" font-size="15" text-anchor="middle" fill="#0f172a">Salario igual a la</text>
+<text x="892" y="186" font-size="15" text-anchor="middle" fill="#0f172a">productividad</text>
+<text x="892" y="210" font-size="15" text-anchor="middle" fill="#0f172a">esperada, menos costo</text>
+<line x1="240" y1="165" x2="288" y2="165" stroke="#0f172a" stroke-width="3"/>
+<polygon points="288,165 277,159 277,171" fill="#0f172a"/>
+<line x1="500" y1="165" x2="548" y2="165" stroke="#0f172a" stroke-width="3"/>
+<polygon points="548,165 537,159 537,171" fill="#0f172a"/>
+<line x1="760" y1="165" x2="808" y2="165" stroke="#0f172a" stroke-width="3"/>
+<polygon points="808,165 797,159 797,171" fill="#0f172a"/>
+<rect x="30" y="275" width="450" height="235" rx="10" fill="#ffffff" stroke="#475569" stroke-width="2"/>
+<text x="255" y="307" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Datos sintéticos</text>
+<text x="50" y="340" font-size="16" fill="#0f172a">Productividad: D vale 10, L vale 4.</text>
+<text x="50" y="368" font-size="16" fill="#0f172a">Costo del título: 3 para D y 7 para L.</text>
+<text x="50" y="396" font-size="16" fill="#0f172a">El título no cambia la productividad.</text>
+<text x="50" y="424" font-size="16" fill="#0f172a">Sin información, el salario es</text>
+<text x="50" y="452" font-size="16" fill="#0f172a">0,4 por 10 más 0,6 por 4, o sea 6,4.</text>
+<text x="50" y="488" font-size="16" fill="#0f172a">Solo importa lo que cada tipo paga.</text>
+<rect x="520" y="275" width="450" height="235" rx="10" fill="#ffffff" stroke="#475569" stroke-width="2"/>
+<text x="745" y="307" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Equilibrio separador</text>
+<text x="540" y="340" font-size="16" fill="#0f172a">D se titula y L no.</text>
+<text x="540" y="368" font-size="16" fill="#0f172a">Creencia tras T: es D con certeza.</text>
+<text x="540" y="396" font-size="16" fill="#0f172a">Creencia tras N: es L con certeza.</text>
+<text x="540" y="424" font-size="16" fill="#0f172a">Salarios: 10 con título, 4 sin él.</text>
+<text x="540" y="452" font-size="16" fill="#0f172a">Pagos: D recibe 10 - 3 = 7; L recibe 4.</text>
+<text x="540" y="488" font-size="16" fill="#0f172a">Ninguno quiere cambiar de acción.</text>
+</svg>

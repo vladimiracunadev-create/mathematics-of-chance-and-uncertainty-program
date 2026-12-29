@@ -3,9 +3,9 @@
 
 # 📘 Bloque 68 — Psicometría
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 1535 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 1564 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-1535-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-1564-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -139,7 +139,7 @@ Arriba se ve un puntaje de 100 con su intervalo, que va de 91,2 a 108,8. Abajo s
 | [B68-C18 — Análisis factorial confirmatorio](B68-C18.md) | ✅ desarrollada | B21, B23, B66 |
 | [B68-C19 — Teoría de respuesta al ítem](B68-C19.md) | ✅ desarrollada | B21, B23, B66 |
 | [B68-C20 — Invarianza de medición](B68-C20.md) | ✅ desarrollada | B21, B23, B66 |
-| [B68-C21 — Funcionamiento diferencial de ítems](B68-C21.md) | 📝 ficha (por desarrollar) | B21, B23, B66 |
+| [B68-C21 — Funcionamiento diferencial de ítems](B68-C21.md) | ✅ desarrollada | B21, B23, B66 |
 | [B68-C22 — Interpretación de escalas y normas](B68-C22.md) | ✅ desarrollada | B21, B23, B66 |
 | [B68-C23 — Instrumentos de riesgo y licencias](B68-C23.md) | ✅ desarrollada | B21, B23, B66 |
 | [B68-C24 — Sesgos culturales](B68-C24.md) | ✅ desarrollada | B21, B23, B66 |

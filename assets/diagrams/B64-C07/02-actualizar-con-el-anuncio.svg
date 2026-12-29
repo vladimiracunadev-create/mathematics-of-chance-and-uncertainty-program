@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Actualización bayesiana de la creencia sobre el tipo tras observar un anuncio</title>
+<desc>Tres pares de barras horizontales. La creencia previa de que el incumbente sea Fuerte es un medio. Tras observar un anuncio de rebaja de precios la creencia sube a tres cuartos y el entrante prefiere quedarse fuera. Si no hay anuncio la creencia baja a un cuarto y el entrante prefiere entrar. Una línea vertical marca el umbral cinco octavos, por encima del cual entrar deja de convenir.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Una señal mueve la creencia, y la creencia mueve la decisión</text>
+<text x="80" y="95" font-size="18" fill="#0f172a">Creencia de que el incumbente es Fuerte (escala de 0 a 1)</text>
+<line x1="200" y1="125" x2="900" y2="125" stroke="#334155" stroke-width="2"/>
+<text x="200" y="115" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<text x="550" y="115" font-size="16" text-anchor="middle" fill="#0f172a">1/2</text>
+<text x="900" y="115" font-size="16" text-anchor="middle" fill="#0f172a">1</text>
+<line x1="637.5" y1="130" x2="637.5" y2="470" stroke="#b91c1c" stroke-width="3" stroke-dasharray="10 6"/>
+<text x="637.5" y="495" font-size="18" text-anchor="middle" fill="#b91c1c" font-weight="bold">umbral 5/8</text>
+<text x="190" y="190" font-size="18" text-anchor="end" fill="#0f172a">Previa</text>
+<rect x="200" y="165" width="350" height="40" fill="#93c5fd" stroke="#334155" stroke-width="2"/>
+<text x="212" y="192" font-size="18" fill="#0f172a">1/2 → entrar (valor 1)</text>
+<text x="190" y="300" font-size="18" text-anchor="end" fill="#0f172a">Hay anuncio</text>
+<rect x="200" y="275" width="525" height="40" fill="#fca5a5" stroke="#334155" stroke-width="2"/>
+<text x="735" y="302" font-size="18" fill="#0f172a">3/4 → fuera (valor 0)</text>
+<text x="190" y="410" font-size="18" text-anchor="end" fill="#0f172a">No hay anuncio</text>
+<rect x="200" y="385" width="175" height="40" fill="#86efac" stroke="#334155" stroke-width="2"/>
+<text x="385" y="412" font-size="18" fill="#0f172a">1/4 → entrar (valor 3)</text>
+<text x="500" y="530" font-size="18" text-anchor="middle" fill="#0f172a">Cada señal ocurre con prob. 1/2: valor con señal 0,5 · 0 + 0,5 · 3 = 3/2, frente a 1.</text>
+<text x="500" y="552" font-size="16" text-anchor="middle" fill="#334155">Los números son sintéticos; la regla de Bayes es la de B17.</text>
+</svg>

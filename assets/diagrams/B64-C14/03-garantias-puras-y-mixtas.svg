@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Garantías con estrategias puras y valor del juego con mezclas</title>
+<desc>Recta numérica de 0,4 a 0,9. Marca el maximin puro 0,5 del lanzador, el valor del juego 0,65 y el minimax puro 0,8 del portero. El tramo entre 0,5 y 0,65 es lo que gana el lanzador al mezclar y el tramo entre 0,65 y 0,8 es lo que gana el portero al mezclar.</desc>
+<style>
+.t{font-size:16px;fill:#0f172a;text-anchor:middle}
+.h{font-size:18px;fill:#0f172a;font-weight:bold;text-anchor:middle}
+.c{font-size:16px;fill:#334155;text-anchor:middle}
+</style>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" font-weight="bold" text-anchor="middle" fill="#0f172a">Mezclar cierra la brecha entre maximin y minimax</text>
+<line x1="100" y1="300" x2="900" y2="300" stroke="#334155" stroke-width="3"/>
+<line x1="100" y1="290" x2="100" y2="310" stroke="#334155" stroke-width="2"/>
+<line x1="420" y1="290" x2="420" y2="310" stroke="#334155" stroke-width="2"/>
+<line x1="580" y1="290" x2="580" y2="310" stroke="#334155" stroke-width="2"/>
+<line x1="900" y1="290" x2="900" y2="310" stroke="#334155" stroke-width="2"/>
+<text x="100" y="335" class="t">0,4</text>
+<text x="420" y="335" class="t">0,6</text>
+<text x="580" y="335" class="t">0,7</text>
+<text x="900" y="335" class="t">0,9</text>
+<rect x="260" y="270" width="240" height="26" fill="#93c5fd" stroke="#334155" stroke-width="2"/>
+<rect x="500" y="270" width="240" height="26" fill="#86efac" stroke="#334155" stroke-width="2"/>
+<circle cx="260" cy="283" r="9" fill="#2563eb" stroke="#0f172a" stroke-width="2"/>
+<circle cx="500" cy="283" r="10" fill="#dc2626" stroke="#0f172a" stroke-width="2"/>
+<circle cx="740" cy="283" r="9" fill="#16a34a" stroke="#0f172a" stroke-width="2"/>
+<!-- etiquetas arriba -->
+<text x="260" y="140" class="h">Maximin puro: 0,5</text>
+<text x="260" y="165" class="c">el lanzador se asegura</text>
+<text x="260" y="188" class="c">esto sin mezclar</text>
+<line x1="260" y1="200" x2="260" y2="268" stroke="#2563eb" stroke-width="2"/>
+<text x="740" y="140" class="h">Minimax puro: 0,8</text>
+<text x="740" y="165" class="c">el portero concede</text>
+<text x="740" y="188" class="c">esto sin mezclar</text>
+<line x1="740" y1="200" x2="740" y2="268" stroke="#16a34a" stroke-width="2"/>
+<!-- etiqueta abajo -->
+<text x="500" y="385" class="h">Valor con mezclas: 0,65</text>
+<text x="500" y="410" class="c">maximin mixto = minimax mixto</text>
+<line x1="500" y1="320" x2="500" y2="368" stroke="#dc2626" stroke-width="2"/>
+<text x="380" y="250" class="c">lanzador gana 0,15</text>
+<text x="620" y="250" class="c">portero gana 0,15</text>
+<text x="500" y="520" class="c">Siempre: maximin puro ≤ valor ≤ minimax puro. Con mezclas, los dos extremos se encuentran en el valor.</text>
+</svg>

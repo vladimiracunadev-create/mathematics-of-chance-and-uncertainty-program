@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Impuesto pivotal de Clarke en un ejemplo de tres vecinos</title>
+<desc>Tres barras horizontales con los valores netos 6, menos 2 y menos 3 de tres vecinos ante un proyecto. La suma es 1, así que se construye. Para el vecino 1 la suma de los demás es menos 5, lo que cambiaría la decisión, y paga 5. Los vecinos 2 y 3 no cambian la decisión y no pagan.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="23" text-anchor="middle" fill="#0f172a" font-weight="bold">Perfil (6, −2, −3): suma 1, se construye; solo el vecino 1 es pivotal</text>
+<line x1="500" y1="80" x2="500" y2="330" stroke="#0f172a" stroke-width="2"/>
+<text x="500" y="72" font-size="15" text-anchor="middle" fill="#0f172a">0</text>
+<rect x="500" y="100" width="300" height="50" fill="#2563eb"/>
+<text x="810" y="132" font-size="18" fill="#0f172a">Vecino 1: +6</text>
+<rect x="400" y="180" width="100" height="50" fill="#dc2626"/>
+<text x="390" y="212" font-size="18" text-anchor="end" fill="#0f172a">Vecino 2: −2</text>
+<rect x="350" y="260" width="150" height="50" fill="#dc2626"/>
+<text x="340" y="292" font-size="18" text-anchor="end" fill="#0f172a">Vecino 3: −3</text>
+<rect x="40" y="355" width="920" height="185" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="60" y="388" font-size="17" fill="#0f172a">Vecino 1: los demás suman −5, sin él no se construye. Su voto cambia la decisión y paga 5.</text>
+<text x="60" y="420" font-size="17" fill="#0f172a">Vecino 2: los demás suman 3, con o sin él se construye. No cambia nada y paga 0.</text>
+<text x="60" y="452" font-size="17" fill="#0f172a">Vecino 3: los demás suman 4, con o sin él se construye. No cambia nada y paga 0.</text>
+<text x="60" y="490" font-size="17" fill="#166534" font-weight="bold">Utilidades con la verdad: 6 − 5 = 1, −2 y −3. El pago es el daño que el pivote impone a los demás.</text>
+<text x="60" y="520" font-size="17" fill="#334155">Los 5 pagados no vuelven a los vecinos: se pierden (superávit del mecanismo).</text>
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Ciempiés de cuatro nodos y su solución hacia atrás</title>
+<desc>Cuatro nodos de decisión alternados entre A y B. En cada uno se puede parar, con los pagos uno-cero, cero-dos, tres-uno y dos-cuatro, o seguir. Si todos siguen se llega a cuatro-tres. La inducción hacia atrás lleva a parar en el primer nodo con pagos uno y cero.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="44" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Ciempiés: todos podrían ganar más, pero se para al inicio</text>
+<line x1="130" y1="150" x2="340" y2="150" stroke="#334155" stroke-width="4"/>
+<line x1="340" y1="150" x2="550" y2="150" stroke="#334155" stroke-width="4"/>
+<line x1="550" y1="150" x2="760" y2="150" stroke="#334155" stroke-width="4"/>
+<line x1="760" y1="150" x2="900" y2="150" stroke="#334155" stroke-width="4"/>
+<line x1="130" y1="150" x2="130" y2="290" stroke="#15803d" stroke-width="6"/>
+<line x1="340" y1="150" x2="340" y2="290" stroke="#64748b" stroke-width="3"/>
+<line x1="550" y1="150" x2="550" y2="290" stroke="#64748b" stroke-width="3"/>
+<line x1="760" y1="150" x2="760" y2="290" stroke="#64748b" stroke-width="3"/>
+<circle cx="130" cy="150" r="28" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="130" y="158" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">A</text>
+<circle cx="340" cy="150" r="28" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="340" y="158" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">B</text>
+<circle cx="550" cy="150" r="28" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="550" y="158" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">A</text>
+<circle cx="760" cy="150" r="28" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="760" y="158" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">B</text>
+<text x="235" y="135" font-size="16" text-anchor="middle" fill="#0f172a">seguir</text>
+<text x="445" y="135" font-size="16" text-anchor="middle" fill="#0f172a">seguir</text>
+<text x="655" y="135" font-size="16" text-anchor="middle" fill="#0f172a">seguir</text>
+<text x="830" y="135" font-size="16" text-anchor="middle" fill="#0f172a">seguir</text>
+<text x="120" y="230" font-size="16" text-anchor="end" fill="#0f172a">parar</text>
+<text x="330" y="230" font-size="16" text-anchor="end" fill="#0f172a">parar</text>
+<text x="540" y="230" font-size="16" text-anchor="end" fill="#0f172a">parar</text>
+<text x="750" y="230" font-size="16" text-anchor="end" fill="#0f172a">parar</text>
+<rect x="75" y="290" width="110" height="50" rx="8" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="130" y="322" font-size="20" text-anchor="middle" fill="#0f172a">(1, 0)</text>
+<rect x="285" y="290" width="110" height="50" rx="8" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="340" y="322" font-size="20" text-anchor="middle" fill="#0f172a">(0, 2)</text>
+<rect x="495" y="290" width="110" height="50" rx="8" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="550" y="322" font-size="20" text-anchor="middle" fill="#0f172a">(3, 1)</text>
+<rect x="705" y="290" width="110" height="50" rx="8" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="760" y="322" font-size="20" text-anchor="middle" fill="#0f172a">(2, 4)</text>
+<rect x="870" y="125" width="110" height="50" rx="8" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="925" y="157" font-size="20" text-anchor="middle" fill="#0f172a">(4, 3)</text>
+<rect x="60" y="385" width="880" height="125" rx="10" fill="#ffffff" stroke="#475569" stroke-width="2"/>
+<text x="500" y="415" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Resolución desde el último nodo</text>
+<text x="500" y="443" font-size="16" text-anchor="middle" fill="#0f172a">B último: parar da 4 y seguir da 3, así que para. A: parar da 3 y seguir lleva a 2, así que para.</text>
+<text x="500" y="469" font-size="16" text-anchor="middle" fill="#0f172a">B segundo: parar da 2 y seguir lleva a 1, así que para. A primero: parar da 1 y seguir lleva a 0.</text>
+<text x="500" y="495" font-size="16" text-anchor="middle" fill="#0f172a">Resultado: A para de inmediato con (1, 0), aunque seguir hasta el final daría (4, 3).</text>
+</svg>

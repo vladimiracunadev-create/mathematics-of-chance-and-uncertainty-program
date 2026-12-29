@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Geometría del teorema minimax en un juego de dos filas</title>
+<desc>Plano donde cada columna del juego es un punto con el pago de la fila 1 y el de la fila 2. Las mezclas de B llenan el triángulo que forman las tres columnas. B busca el punto del triángulo que toque primero el cuadrante de pagos menores o iguales a v. Ese contacto ocurre en el punto 2,4 y 2,4 sobre la arista entre las columnas 1 y 2.</desc>
+<style>
+.t{font-size:16px;fill:#0f172a;text-anchor:middle}
+.h{font-size:18px;fill:#0f172a;font-weight:bold}
+.c{font-size:16px;fill:#334155}
+</style>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" font-weight="bold" text-anchor="middle" fill="#0f172a">B busca el punto del triángulo más cercano a la esquina</text>
+<rect x="120" y="288" width="192" height="192" fill="#fde68a" fill-opacity="0.6" stroke="#f59e0b" stroke-width="2"/>
+<polygon points="280,240 440,480 200,80" fill="#bae6fd" fill-opacity="0.8" stroke="#334155" stroke-width="2"/>
+<line x1="120" y1="480" x2="520" y2="80" stroke="#64748b" stroke-width="2" stroke-dasharray="8 6"/>
+<line x1="120" y1="480" x2="560" y2="480" stroke="#334155" stroke-width="2"/>
+<line x1="120" y1="480" x2="120" y2="64" stroke="#334155" stroke-width="2"/>
+<circle cx="280" cy="240" r="7" fill="#2563eb" stroke="#0f172a" stroke-width="2"/>
+<circle cx="440" cy="480" r="7" fill="#16a34a" stroke="#0f172a" stroke-width="2"/>
+<circle cx="200" cy="80" r="7" fill="#9333ea" stroke="#0f172a" stroke-width="2"/>
+<circle cx="312" cy="288" r="9" fill="#dc2626" stroke="#0f172a" stroke-width="2"/>
+<text x="300" y="232" class="c" style="fill:#2563eb">col. 1: (2, 3)</text>
+<text x="440" y="508" class="t" style="fill:#16a34a">col. 2: (4, 0)</text>
+<text x="215" y="86" class="c" style="fill:#9333ea">col. 3: (1, 5)</text>
+<text x="285" y="278" class="c" style="text-anchor:end">(2,4; 2,4)</text>
+<text x="216" y="395" class="t">Cuadrante</text>
+<text x="216" y="418" class="t">u ≤ 2,4 en ambas</text>
+<text x="545" y="84" class="c">u1 = u2</text>
+<text x="120" y="508" class="c" text-anchor="middle">0</text>
+<text x="590" y="486" class="c">pago a la fila 1</text>
+<text x="130" y="58" class="c">pago a la fila 2</text>
+<text x="600" y="150" class="h">Lectura</text>
+<text x="600" y="182" class="c">Cada columna es un punto:</text>
+<text x="600" y="205" class="c">(pago de la fila 1, pago</text>
+<text x="600" y="228" class="c">de la fila 2). Al mezclar</text>
+<text x="600" y="251" class="c">columnas, B elige cualquier</text>
+<text x="600" y="274" class="c">punto del triángulo.</text>
+<text x="600" y="314" class="c">A cobra el mayor de los dos</text>
+<text x="600" y="337" class="c">pagos. B quiere el punto con</text>
+<text x="600" y="360" class="c">el menor máximo: el que toca</text>
+<text x="600" y="383" class="c">primero el cuadrante.</text>
+<text x="600" y="423" class="c">El contacto está en la arista</text>
+<text x="600" y="446" class="c">entre col. 1 y col. 2: el valor</text>
+<text x="600" y="469" class="c">es 2,4 y B mezcla 0,8 y 0,2.</text>
+</svg>

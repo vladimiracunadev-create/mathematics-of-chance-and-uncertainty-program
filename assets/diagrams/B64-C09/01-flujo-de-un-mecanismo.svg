@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Flujo de un mecanismo: valores privados, reportes, regla pública y resultado</title>
+<desc>Diagrama de flujo de izquierda a derecha. Tres participantes tienen valores privados. Cada uno envía un reporte, que puede ser verdadero o no. Un mecanismo con regla pública calcula la elección, por ejemplo quién recibe el objeto, y las transferencias, por ejemplo cuánto paga cada uno. Debajo se indica que el diseñador fija las reglas sin ver los valores y que el mecanismo es compatible con incentivos si decir la verdad es la mejor opción para cada participante.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un mecanismo es una regla que convierte reportes en resultados</text>
+<rect x="30" y="100" width="200" height="60" rx="10" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="130" y="137" font-size="18" text-anchor="middle" fill="#0f172a">Participante 1: v1</text>
+<rect x="30" y="200" width="200" height="60" rx="10" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="130" y="237" font-size="18" text-anchor="middle" fill="#0f172a">Participante 2: v2</text>
+<rect x="30" y="300" width="200" height="60" rx="10" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="130" y="337" font-size="18" text-anchor="middle" fill="#0f172a">Participante 3: v3</text>
+<text x="130" y="85" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Valores privados</text>
+<line x1="230" y1="130" x2="380" y2="200" stroke="#334155" stroke-width="2"/>
+<line x1="230" y1="230" x2="380" y2="230" stroke="#334155" stroke-width="2"/>
+<line x1="230" y1="330" x2="380" y2="260" stroke="#334155" stroke-width="2"/>
+<text x="305" y="170" font-size="18" text-anchor="middle" fill="#0f172a">r1</text>
+<text x="305" y="222" font-size="18" text-anchor="middle" fill="#0f172a">r2</text>
+<text x="305" y="305" font-size="18" text-anchor="middle" fill="#0f172a">r3</text>
+<text x="305" y="85" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Reportes</text>
+<rect x="380" y="150" width="280" height="160" rx="14" fill="#fde68a" stroke="#334155" stroke-width="3"/>
+<text x="520" y="190" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Mecanismo</text>
+<text x="520" y="225" font-size="18" text-anchor="middle" fill="#0f172a">elección x(r1, r2, r3)</text>
+<text x="520" y="255" font-size="18" text-anchor="middle" fill="#0f172a">transferencias t(r1, r2, r3)</text>
+<text x="520" y="290" font-size="16" text-anchor="middle" fill="#334155">regla pública y fija</text>
+<text x="520" y="85" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Regla</text>
+<line x1="660" y1="230" x2="760" y2="230" stroke="#334155" stroke-width="3"/>
+<polygon points="760,220 780,230 760,240" fill="#334155"/>
+<rect x="780" y="150" width="200" height="160" rx="14" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="880" y="195" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Resultado</text>
+<text x="880" y="228" font-size="18" text-anchor="middle" fill="#0f172a">quién recibe</text>
+<text x="880" y="256" font-size="18" text-anchor="middle" fill="#0f172a">cuánto paga cada uno</text>
+<text x="880" y="85" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Salida</text>
+<rect x="60" y="400" width="880" height="125" rx="12" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="436" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">El diseñador elige la regla sin ver v1, v2 ni v3.</text>
+<text x="500" y="468" font-size="18" text-anchor="middle" fill="#0f172a">Cada participante elige su reporte mirando su propio interés, no el del diseñador.</text>
+<text x="500" y="500" font-size="18" text-anchor="middle" fill="#166534" font-weight="bold">Compatible con incentivos: decir la verdad (ri = vi) es lo mejor para cada uno.</text>
+</svg>

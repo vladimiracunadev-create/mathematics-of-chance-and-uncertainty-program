@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Tres tipos de juegos de coordinación de dos por dos</title>
+<desc>Tres tablas de pagos. La coordinación pura tiene intereses idénticos y dos equilibrios iguales. Las dos citas tienen dos equilibrios que cada jugador valora distinto. La caza del ciervo tiene un equilibrio mejor para ambos y otro más seguro.</desc>
+<style>
+.t{font-size:16px;fill:#0f172a;text-anchor:middle}
+.h{font-size:18px;fill:#0f172a;font-weight:bold;text-anchor:middle}
+.c{font-size:16px;fill:#334155;text-anchor:middle}
+</style>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" font-weight="bold" text-anchor="middle" fill="#0f172a">Dos equilibrios puros, tres maneras de disputarlos</text>
+<text x="170" y="110" class="h">Coordinación pura</text>
+<text x="500" y="110" class="h">Dos citas</text>
+<text x="830" y="110" class="h">Caza del ciervo</text>
+<!-- Panel 1 -->
+<text x="110" y="153" class="t">I</text><text x="190" y="153" class="t">D</text>
+<text x="55" y="195" class="t">I</text><text x="55" y="250" class="t">D</text>
+<rect x="70" y="165" width="80" height="55" fill="#bbf7d0" stroke="#15803d" stroke-width="3"/>
+<rect x="150" y="165" width="80" height="55" fill="#fff" stroke="#334155" stroke-width="2"/>
+<rect x="70" y="220" width="80" height="55" fill="#fff" stroke="#334155" stroke-width="2"/>
+<rect x="150" y="220" width="80" height="55" fill="#bbf7d0" stroke="#15803d" stroke-width="3"/>
+<text x="110" y="198" class="t">1, 1</text><text x="190" y="198" class="t">0, 0</text>
+<text x="110" y="253" class="t">0, 0</text><text x="190" y="253" class="t">1, 1</text>
+<text x="150" y="320" class="c">Intereses idénticos.</text>
+<text x="150" y="345" class="c">El problema es elegir</text>
+<text x="150" y="368" class="c">el mismo lado.</text>
+<!-- Panel 2 -->
+<text x="440" y="153" class="t">C</text><text x="520" y="153" class="t">O</text>
+<text x="385" y="195" class="t">C</text><text x="385" y="250" class="t">O</text>
+<rect x="400" y="165" width="80" height="55" fill="#bbf7d0" stroke="#15803d" stroke-width="3"/>
+<rect x="480" y="165" width="80" height="55" fill="#fff" stroke="#334155" stroke-width="2"/>
+<rect x="400" y="220" width="80" height="55" fill="#fff" stroke="#334155" stroke-width="2"/>
+<rect x="480" y="220" width="80" height="55" fill="#bbf7d0" stroke="#15803d" stroke-width="3"/>
+<text x="440" y="198" class="t">2, 1</text><text x="520" y="198" class="t">0, 0</text>
+<text x="440" y="253" class="t">0, 0</text><text x="520" y="253" class="t">1, 2</text>
+<text x="480" y="320" class="c">Ambos quieren coincidir,</text>
+<text x="480" y="345" class="c">pero cada uno prefiere</text>
+<text x="480" y="368" class="c">un equilibrio distinto.</text>
+<!-- Panel 3 -->
+<text x="770" y="153" class="t">C</text><text x="850" y="153" class="t">L</text>
+<text x="715" y="195" class="t">C</text><text x="715" y="250" class="t">L</text>
+<rect x="730" y="165" width="80" height="55" fill="#bbf7d0" stroke="#15803d" stroke-width="3"/>
+<rect x="810" y="165" width="80" height="55" fill="#fff" stroke="#334155" stroke-width="2"/>
+<rect x="730" y="220" width="80" height="55" fill="#fff" stroke="#334155" stroke-width="2"/>
+<rect x="810" y="220" width="80" height="55" fill="#fde68a" stroke="#b45309" stroke-width="3"/>
+<text x="770" y="198" class="t">4, 4</text><text x="850" y="198" class="t">0, 3</text>
+<text x="770" y="253" class="t">3, 0</text><text x="850" y="253" class="t">3, 3</text>
+<text x="810" y="320" class="c">Mejor para ambos: (C, C).</text>
+<text x="810" y="345" class="c">Más seguro: (L, L), en</text>
+<text x="810" y="368" class="c">amarillo. Riesgo y pago</text>
+<text x="810" y="391" class="c">se oponen.</text>
+<text x="500" y="450" class="h">Qué decide cuál se juega</text>
+<text x="500" y="480" class="c">una señal compartida, una convención o el temor a que el otro falle</text>
+<text x="500" y="508" class="c">Los tres tienen dos equilibrios puros y un equilibrio mixto inestable.</text>
+</svg>

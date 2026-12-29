@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Valor descontado de cooperar frente a desviarse según la paciencia</title>
+<desc>Gráfico del factor de descuento delta de 0 a 0,8 contra el valor descontado total. La curva de cooperar siempre cruza la de desertar siempre en delta igual a un medio y la de alternar desertar y cooperar en delta igual a dos tercios. A partir de cada cruce, cooperar rinde más.</desc>
+<style>
+.t{font-size:16px;fill:#0f172a;text-anchor:middle}
+.h{font-size:18px;fill:#0f172a;font-weight:bold}
+.c{font-size:16px;fill:#334155}
+</style>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" font-weight="bold" text-anchor="middle" fill="#0f172a">Cooperar rinde cuando el futuro pesa lo bastante</text>
+<line x1="100" y1="460" x2="700" y2="460" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="460" x2="100" y2="110" stroke="#334155" stroke-width="2"/>
+<line x1="95" y1="354" x2="700" y2="354" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="95" y1="248" x2="700" y2="248" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="95" y1="141" x2="700" y2="141" stroke="#cbd5e1" stroke-width="1"/>
+<text x="88" y="466" class="t" style="text-anchor:end">0</text>
+<text x="88" y="360" class="t" style="text-anchor:end">5</text>
+<text x="88" y="254" class="t" style="text-anchor:end">10</text>
+<text x="88" y="147" class="t" style="text-anchor:end">15</text>
+<text x="100" y="485" class="t">0</text><text x="250" y="485" class="t">0,2</text><text x="400" y="485" class="t">0,4</text><text x="550" y="485" class="t">0,6</text><text x="700" y="485" class="t">0,8</text>
+<text x="475" y="485" class="t" style="fill:#7c3aed">1/2</text><text x="600" y="485" class="t" style="fill:#7c3aed">2/3</text>
+<text x="400" y="518" class="c" text-anchor="middle">delta = peso del futuro (factor de descuento)</text>
+<line x1="475" y1="460" x2="475" y2="332" stroke="#7c3aed" stroke-width="2" stroke-dasharray="6 5"/>
+<line x1="600" y1="460" x2="600" y2="269" stroke="#7c3aed" stroke-width="2" stroke-dasharray="6 5"/>
+<polyline points="100,396 175,389 250,380 325,369 400,354 475,332 550,301 625,248 700,141" fill="none" stroke="#2563eb" stroke-width="4"/>
+<polyline points="100,354 175,351 250,348 325,345 400,340 475,332 550,322 625,304 700,269" fill="none" stroke="#dc2626" stroke-width="4"/>
+<polyline points="100,354 175,353 250,349 325,343 400,334 475,318 550,294 625,252 700,165" fill="none" stroke="#f59e0b" stroke-width="4"/>
+<line x1="125" y1="130" x2="165" y2="130" stroke="#2563eb" stroke-width="4"/>
+<text x="175" y="136" class="c">cooperar siempre: 3 / (1 - delta)</text>
+<line x1="125" y1="160" x2="165" y2="160" stroke="#dc2626" stroke-width="4"/>
+<text x="175" y="166" class="c">desertar siempre: 5 + delta / (1 - delta)</text>
+<line x1="125" y1="190" x2="165" y2="190" stroke="#f59e0b" stroke-width="4"/>
+<text x="175" y="196" class="c">alternar D y C: 5 / (1 - delta al cuadrado)</text>
+<text x="735" y="150" class="h">Lectura</text>
+<text x="735" y="182" class="c">Contra la rencorosa basta</text>
+<text x="735" y="205" class="c">con delta de 1/2: cruce de</text>
+<text x="735" y="228" class="c">azul y rojo.</text>
+<text x="735" y="268" class="c">Contra ojo por ojo hace</text>
+<text x="735" y="291" class="c">falta delta de 2/3: la</text>
+<text x="735" y="314" class="c">alternancia es la desviación</text>
+<text x="735" y="337" class="c">más tentadora.</text>
+<text x="735" y="377" class="c">Con poco futuro, desertar</text>
+<text x="735" y="400" class="c">siempre rinde más.</text>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Esquema de la demostración de existencia con punto fijo</title>
+<desc>Cuatro recuadros encadenados con flechas. Primero el conjunto de perfiles mixtos, que es compacto y convexo. Después la aplicación de Nash que refuerza las estrategias que mejorarían el pago. Luego el teorema de punto fijo de Brouwer. Por último, un punto fijo es un equilibrio porque nadie quiere cambiar.</desc>
+<style>
+.t{font-size:17px;fill:#0f172a;text-anchor:middle}
+.h{font-size:18px;fill:#0f172a;font-weight:bold}
+.c{font-size:16px;fill:#334155}
+</style>
+<defs>
+<marker id="f" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker>
+</defs>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" font-weight="bold" text-anchor="middle" fill="#0f172a">De un teorema de punto fijo a un equilibrio</text>
+<rect x="60" y="85" width="440" height="80" rx="8" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="280" y="118" class="t">1. Conjunto de perfiles mixtos</text>
+<text x="280" y="144" class="t">compacto, convexo y no vacío</text>
+<rect x="60" y="205" width="440" height="80" rx="8" fill="#fef9c3" stroke="#334155" stroke-width="2"/>
+<text x="280" y="238" class="t">2. Aplicación de Nash T</text>
+<text x="280" y="264" class="t">refuerza lo que mejoraría el pago</text>
+<rect x="60" y="325" width="440" height="80" rx="8" fill="#fef9c3" stroke="#334155" stroke-width="2"/>
+<text x="280" y="358" class="t">3. T es continua</text>
+<text x="280" y="384" class="t">Brouwer: existe un punto fijo</text>
+<rect x="60" y="445" width="440" height="80" rx="8" fill="#bbf7d0" stroke="#15803d" stroke-width="3"/>
+<text x="280" y="478" class="t">4. Punto fijo implica equilibrio</text>
+<text x="280" y="504" class="t">ninguna estrategia pura mejora</text>
+<line x1="280" y1="165" x2="280" y2="203" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<line x1="280" y1="285" x2="280" y2="323" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<line x1="280" y1="405" x2="280" y2="443" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<text x="540" y="115" class="c">Cada jugador elige una mezcla.</text>
+<text x="540" y="138" class="c">El producto de los símplex es un</text>
+<text x="540" y="161" class="c">conjunto sin huecos ni bordes sueltos.</text>
+<text x="540" y="235" class="c">g(i, j): lo que ganaría el jugador i</text>
+<text x="540" y="258" class="c">pasándose a la estrategia pura j, si es</text>
+<text x="540" y="281" class="c">positivo; si no, cero. T suma g y reescala.</text>
+<text x="540" y="355" class="c">Es una composición de sumas, máximos y</text>
+<text x="540" y="378" class="c">cocientes con denominador al menos 1.</text>
+<text x="540" y="475" class="c">Si alguna g fuera positiva, el promedio</text>
+<text x="540" y="498" class="c">de ganancias se contradiría con el punto</text>
+<text x="540" y="521" class="c">fijo; luego todas son cero.</text>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Árbol del juego de entrada resuelto hacia atrás</title>
+<desc>El entrante A elige entrar o no entrar. Si entra, la establecida B elige pelear, con pagos menos uno y cero, o acomodar, con pagos dos y dos. La inducción hacia atrás elige acomodar en el nodo de B y entrar en el nodo de A; pelear queda marcado como amenaza no creíble.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="44" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Juego de entrada: se resuelve de abajo hacia arriba</text>
+<line x1="300" y1="130" x2="130" y2="300" stroke="#64748b" stroke-width="3"/>
+<line x1="300" y1="130" x2="480" y2="260" stroke="#15803d" stroke-width="6"/>
+<line x1="480" y1="260" x2="380" y2="410" stroke="#b91c1c" stroke-width="3" stroke-dasharray="9 6"/>
+<line x1="480" y1="260" x2="580" y2="410" stroke="#15803d" stroke-width="6"/>
+<circle cx="300" cy="110" r="30" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="300" y="118" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">A</text>
+<circle cx="480" cy="250" r="30" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="480" y="258" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">B</text>
+<text x="170" y="190" font-size="16" text-anchor="middle" fill="#0f172a">no entrar</text>
+<text x="440" y="165" font-size="16" text-anchor="middle" fill="#0f172a">entrar</text>
+<text x="395" y="330" font-size="16" text-anchor="end" fill="#0f172a">pelear</text>
+<text x="565" y="330" font-size="16" text-anchor="start" fill="#0f172a">acomodar</text>
+<rect x="60" y="300" width="140" height="56" rx="8" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="130" y="335" font-size="20" text-anchor="middle" fill="#0f172a">(0, 5)</text>
+<rect x="300" y="410" width="140" height="56" rx="8" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="370" y="445" font-size="20" text-anchor="middle" fill="#0f172a">(-1, 0)</text>
+<rect x="510" y="410" width="140" height="56" rx="8" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="580" y="445" font-size="20" text-anchor="middle" fill="#0f172a">(2, 2)</text>
+<rect x="690" y="100" width="290" height="360" rx="10" fill="#ffffff" stroke="#475569" stroke-width="2"/>
+<text x="835" y="132" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Orden de resolución</text>
+<text x="710" y="170" font-size="16" fill="#0f172a">1. B mira su pago (el segundo</text>
+<text x="710" y="194" font-size="16" fill="#0f172a">número de cada par): pelear</text>
+<text x="710" y="218" font-size="16" fill="#0f172a">le da 0 y acomodar le da 2.</text>
+<text x="710" y="242" font-size="16" fill="#0f172a">B elige acomodar.</text>
+<text x="710" y="278" font-size="16" fill="#0f172a">2. Entonces entrar vale</text>
+<text x="710" y="302" font-size="16" fill="#0f172a">(2, 2) para A y no entrar</text>
+<text x="710" y="326" font-size="16" fill="#0f172a">vale (0, 5): A elige entrar.</text>
+<text x="710" y="362" font-size="16" fill="#0f172a">3. La amenaza de pelear no</text>
+<text x="710" y="386" font-size="16" fill="#0f172a">es creíble: cumplirla le</text>
+<text x="710" y="410" font-size="16" fill="#0f172a">cuesta 2 a quien la hace.</text>
+<text x="500" y="515" font-size="15" text-anchor="middle" fill="#475569">Verde grueso: decisiones óptimas. Rojo discontinuo: acción descartada. Pagos sintéticos.</text>
+</svg>

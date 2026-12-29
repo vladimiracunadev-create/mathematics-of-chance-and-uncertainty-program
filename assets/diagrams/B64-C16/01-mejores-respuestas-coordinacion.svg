@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Las curvas de mejor respuesta se cruzan en tres puntos</title>
+<desc>Cuadrado unitario con la probabilidad p de que A juegue U en el eje horizontal y la probabilidad q de que B juegue L en el eje vertical. La mejor respuesta de A es una escalera con salto en q igual a un tercio, la de B es una escalera con salto en p igual a dos tercios, y se cruzan en tres puntos: abajo a la izquierda, arriba a la derecha y el punto mixto.</desc>
+<style>
+.t{font-size:16px;fill:#0f172a;text-anchor:middle}
+.h{font-size:18px;fill:#0f172a;font-weight:bold}
+.c{font-size:16px;fill:#334155}
+</style>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" font-weight="bold" text-anchor="middle" fill="#0f172a">Equilibrio = cruce de mejores respuestas</text>
+<rect x="100" y="100" width="400" height="400" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<line x1="367" y1="100" x2="367" y2="500" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="5 5"/>
+<line x1="100" y1="367" x2="500" y2="367" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="5 5"/>
+<polyline points="100,500 100,367 500,367 500,100" fill="none" stroke="#2563eb" stroke-width="5" stroke-opacity="0.8"/>
+<polyline points="100,500 367,500 367,100 500,100" fill="none" stroke="#16a34a" stroke-width="5" stroke-opacity="0.8"/>
+<circle cx="100" cy="500" r="10" fill="#dc2626" stroke="#0f172a" stroke-width="2"/>
+<circle cx="367" cy="367" r="10" fill="#dc2626" stroke="#0f172a" stroke-width="2"/>
+<circle cx="500" cy="100" r="10" fill="#dc2626" stroke="#0f172a" stroke-width="2"/>
+<text x="100" y="525" class="t">0</text>
+<text x="367" y="525" class="t">2/3</text>
+<text x="500" y="525" class="t">1</text>
+<text x="300" y="548" class="c" text-anchor="middle">p = probabilidad de que A juegue U</text>
+<text x="88" y="506" class="t" style="text-anchor:end">0</text>
+<text x="88" y="373" class="t" style="text-anchor:end">1/3</text>
+<text x="88" y="106" class="t" style="text-anchor:end">1</text>
+<text x="100" y="80" class="c">q = probabilidad de que B juegue L</text>
+<text x="125" y="478" class="c">(D, R)</text>
+<text x="480" y="130" class="c" style="text-anchor:end">(U, L)</text>
+<text x="385" y="400" class="c">mixto (2/3, 1/3)</text>
+<line x1="560" y1="130" x2="600" y2="130" stroke="#2563eb" stroke-width="5" stroke-opacity="0.8"/>
+<text x="610" y="136" class="c">mejor respuesta de A</text>
+<line x1="560" y1="165" x2="600" y2="165" stroke="#16a34a" stroke-width="5" stroke-opacity="0.8"/>
+<text x="610" y="171" class="c">mejor respuesta de B</text>
+<circle cx="580" cy="200" r="10" fill="#dc2626" stroke="#0f172a" stroke-width="2"/>
+<text x="610" y="206" class="c">equilibrio de Nash</text>
+<text x="560" y="270" class="c">A prefiere U si B juega L con</text>
+<text x="560" y="293" class="c">probabilidad mayor que 1/3.</text>
+<text x="560" y="333" class="c">B prefiere L si A juega U con</text>
+<text x="560" y="356" class="c">probabilidad mayor que 2/3.</text>
+<text x="560" y="396" class="c">Las curvas se cruzan tres veces:</text>
+<text x="560" y="419" class="c">dos equilibrios puros y uno mixto.</text>
+</svg>

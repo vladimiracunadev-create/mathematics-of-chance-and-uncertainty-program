@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Matriz de pagos del dilema del prisionero</title>
+<desc>Tabla de dos por dos con pagos 3 y 3 si ambos cooperan, 0 y 5 si A coopera y B no, 5 y 0 al revés, y 1 y 1 si ninguno coopera. Desertar es la mejor respuesta a cualquier jugada del otro, de modo que el equilibrio es desertar los dos, con 1 y 1, aunque cooperar los dos daría 3 y 3.</desc>
+<style>
+.t{font-size:22px;fill:#0f172a;text-anchor:middle;font-weight:bold}
+.s{font-size:16px;fill:#334155;text-anchor:middle}
+.l{font-size:18px;fill:#0f172a;text-anchor:middle}
+.c{font-size:16px;fill:#334155}
+.h{font-size:18px;fill:#0f172a;font-weight:bold}
+</style>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" font-weight="bold" text-anchor="middle" fill="#0f172a">Lo mejor para cada uno es lo peor para los dos</text>
+<text x="170" y="150" class="l">A \ B</text>
+<text x="295" y="150" class="l">C (cooperar)</text>
+<text x="445" y="150" class="l">D (desertar)</text>
+<text x="170" y="218" class="l">C</text>
+<text x="170" y="308" class="l">D</text>
+<rect x="220" y="165" width="150" height="90" fill="#fef9c3" stroke="#334155" stroke-width="2"/>
+<rect x="370" y="165" width="150" height="90" fill="#fff" stroke="#334155" stroke-width="2"/>
+<rect x="220" y="255" width="150" height="90" fill="#fff" stroke="#334155" stroke-width="2"/>
+<rect x="370" y="255" width="150" height="90" fill="#bbf7d0" stroke="#15803d" stroke-width="4"/>
+<text x="295" y="212" class="t">3, 3</text><text x="295" y="240" class="s">recompensa R</text>
+<text x="445" y="212" class="t">0, 5</text><text x="445" y="240" class="s">A: S, B: T</text>
+<text x="295" y="302" class="t">5, 0</text><text x="295" y="330" class="s">A: T, B: S</text>
+<text x="445" y="302" class="t">1, 1</text><text x="445" y="330" class="s">castigo P</text>
+<text x="590" y="150" class="h">Qué pasa</text>
+<text x="590" y="182" class="c">Si B coopera, A gana 5 al</text>
+<text x="590" y="205" class="c">desertar y 3 al cooperar.</text>
+<text x="590" y="238" class="c">Si B deserta, A gana 1 al</text>
+<text x="590" y="261" class="c">desertar y 0 al cooperar.</text>
+<text x="590" y="294" class="c">Desertar domina; B razona</text>
+<text x="590" y="317" class="c">igual. Equilibrio: (D, D),</text>
+<text x="590" y="340" class="c">casilla verde, con 1 y 1.</text>
+<text x="590" y="380" class="c">Pero (C, C), casilla amarilla,</text>
+<text x="590" y="403" class="c">daría 3 y 3 a los dos.</text>
+<text x="500" y="440" class="l">Orden de los pagos: T &gt; R &gt; P &gt; S, es decir, 5 &gt; 3 &gt; 1 &gt; 0</text>
+<text x="500" y="475" class="s">Para el juego repetido se pide además que 2R &gt; T + S, es decir, 6 &gt; 5.</text>
+</svg>

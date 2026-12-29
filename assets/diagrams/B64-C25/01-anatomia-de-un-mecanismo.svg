@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Anatomía de un mecanismo</title>
+<desc>Diagrama de flujo de izquierda a derecha: los tipos privados de los agentes se convierten en informes mediante una estrategia, la regla del mecanismo transforma los informes en una decisión y en pagos, y los agentes evalúan el resultado con su utilidad. Una flecha inferior marca el principio de revelación, que reduce el análisis a mecanismos directos en los que el informe es el tipo.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un mecanismo es una regla que convierte informes en resultados</text>
+<defs><marker id="a" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#334155"/></marker></defs>
+<rect x="30" y="110" width="200" height="130" rx="10" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+<text x="130" y="148" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Tipos privados</text>
+<text x="130" y="178" font-size="16" text-anchor="middle" fill="#0f172a">cada agente conoce</text>
+<text x="130" y="200" font-size="16" text-anchor="middle" fill="#0f172a">su propio valor v</text>
+<text x="130" y="222" font-size="16" text-anchor="middle" fill="#0f172a">(nadie más lo ve)</text>
+<rect x="290" y="110" width="200" height="130" rx="10" fill="#fef9c3" stroke="#a16207" stroke-width="2"/>
+<text x="390" y="148" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Informes</text>
+<text x="390" y="178" font-size="16" text-anchor="middle" fill="#0f172a">cada agente elige</text>
+<text x="390" y="200" font-size="16" text-anchor="middle" fill="#0f172a">qué declarar, r</text>
+<text x="390" y="222" font-size="16" text-anchor="middle" fill="#0f172a">(puede mentir)</text>
+<rect x="550" y="110" width="200" height="130" rx="10" fill="#dcfce7" stroke="#166534" stroke-width="2"/>
+<text x="650" y="148" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Regla pública</text>
+<text x="650" y="178" font-size="16" text-anchor="middle" fill="#0f172a">decisión d(r)</text>
+<text x="650" y="200" font-size="16" text-anchor="middle" fill="#0f172a">y pagos t(r)</text>
+<text x="650" y="222" font-size="16" text-anchor="middle" fill="#0f172a">fijados de antemano</text>
+<rect x="810" y="110" width="170" height="130" rx="10" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+<text x="895" y="148" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Utilidad</text>
+<text x="895" y="178" font-size="16" text-anchor="middle" fill="#0f172a">u = v · d − t</text>
+<text x="895" y="200" font-size="16" text-anchor="middle" fill="#0f172a">con el valor</text>
+<text x="895" y="222" font-size="16" text-anchor="middle" fill="#0f172a">verdadero</text>
+<line x1="230" y1="175" x2="288" y2="175" stroke="#334155" stroke-width="3" marker-end="url(#a)"/>
+<line x1="490" y1="175" x2="548" y2="175" stroke="#334155" stroke-width="3" marker-end="url(#a)"/>
+<line x1="750" y1="175" x2="808" y2="175" stroke="#334155" stroke-width="3" marker-end="url(#a)"/>
+<text x="260" y="268" font-size="16" text-anchor="middle" fill="#334155">estrategia</text>
+<text x="520" y="268" font-size="16" text-anchor="middle" fill="#334155">se calcula</text>
+<text x="780" y="268" font-size="16" text-anchor="middle" fill="#334155">se evalúa</text>
+<rect x="30" y="320" width="950" height="190" rx="12" fill="#ede9fe" stroke="#6d28d9" stroke-width="2"/>
+<text x="505" y="358" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Principio de revelación</text>
+<text x="505" y="394" font-size="17" text-anchor="middle" fill="#0f172a">Si un mecanismo cualquiera logra un resultado en equilibrio,</text>
+<text x="505" y="420" font-size="17" text-anchor="middle" fill="#0f172a">existe otro «directo» en el que el informe es el propio tipo</text>
+<text x="505" y="446" font-size="17" text-anchor="middle" fill="#0f172a">y decir la verdad es una conducta de equilibrio que da el mismo resultado.</text>
+<text x="505" y="486" font-size="17" text-anchor="middle" fill="#6d28d9" font-weight="bold">Por eso basta estudiar reglas donde la verdad conviene.</text>
+</svg>
