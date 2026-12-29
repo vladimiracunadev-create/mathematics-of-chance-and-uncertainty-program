@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>La palabra resultado en dos contextos</title>
+<desc>Dos fichas lado a lado. En el contexto de ejecución, un resultado es una serie de medias por réplica, con identificador de experimento y semilla. En el contexto de publicación, un resultado es una tabla con título, filas y fuente. Entre ambas, una flecha etiquetada traducir.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Misma palabra, dos significados</text>
+<rect x="40" y="80" width="380" height="60" rx="10" fill="#bfdbfe" stroke="#334155" stroke-width="2"/>
+<text x="230" y="118" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Ejecución: resultado</text>
+<rect x="580" y="80" width="380" height="60" rx="10" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="770" y="118" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Publicación: resultado</text>
+<rect x="40" y="160" width="380" height="250" fill="#ffffff" stroke="#334155" stroke-width="1"/>
+<text x="60" y="200" font-size="18" fill="#0f172a">id_experimento: «E7»</text>
+<text x="60" y="235" font-size="18" fill="#0f172a">semilla: 71</text>
+<text x="60" y="270" font-size="18" fill="#0f172a">medias: 0,5012; 0,4987; 0,5049</text>
+<text x="60" y="320" font-size="16" fill="#475569">Valores crudos, sin redondeo.</text>
+<text x="60" y="348" font-size="16" fill="#475569">Sirve para repetir y verificar.</text>
+<text x="60" y="376" font-size="16" fill="#475569">Cambia si cambia la simulación.</text>
+<rect x="580" y="160" width="380" height="250" fill="#ffffff" stroke="#334155" stroke-width="1"/>
+<text x="600" y="200" font-size="18" fill="#0f172a">título: «Experimento E7»</text>
+<text x="600" y="235" font-size="18" fill="#0f172a">filas: (1; 0,501) (2; 0,499) (3; 0,505)</text>
+<text x="600" y="270" font-size="18" fill="#0f172a">fuente: «semilla 71»</text>
+<text x="600" y="320" font-size="16" fill="#475569">Valores redondeados a tres decimales.</text>
+<text x="600" y="348" font-size="16" fill="#475569">Sirve para leer y citar.</text>
+<text x="600" y="376" font-size="16" fill="#475569">Cambia si cambia la maqueta.</text>
+<line x1="424" y1="285" x2="574" y2="285" stroke="#334155" stroke-width="4"/>
+<polygon points="574,285 556,276 556,294" fill="#334155"/>
+<text x="500" y="270" font-size="18" text-anchor="middle" fill="#0f172a">traducir</text>
+<text x="500" y="460" font-size="18" text-anchor="middle" fill="#0f172a">Un cambio interno de ejecución, como añadir el tiempo de CPU, no altera lo publicado.</text>
+<text x="500" y="495" font-size="16" text-anchor="middle" fill="#475569">Solo el traductor se entera del cambio; la publicación sigue igual.</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Anatomía de un registro de decisión de arquitectura</title>
+<desc>Una ficha con seis secciones: título y estado, contexto, decisión, alternativas consideradas, consecuencias y condición de revisión. Cada sección lleva un ejemplo breve tomado de la decisión de usar un monolito modular.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">ADR-1: una página con seis partes</text>
+<rect x="40" y="80" width="920" height="60" rx="8" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="60" y="118" font-size="20" fill="#0f172a" font-weight="bold">Título y estado</text>
+<text x="330" y="118" font-size="18" fill="#0f172a">Usar un monolito modular · aceptada</text>
+<rect x="40" y="150" width="920" height="60" rx="8" fill="#dbeafe" stroke="#334155" stroke-width="2"/>
+<text x="60" y="188" font-size="20" fill="#0f172a" font-weight="bold">Contexto</text>
+<text x="330" y="188" font-size="18" fill="#0f172a">Equipo de tres personas; un solo despliegue</text>
+<rect x="40" y="220" width="920" height="60" rx="8" fill="#dcfce7" stroke="#334155" stroke-width="2"/>
+<text x="60" y="258" font-size="20" fill="#0f172a" font-weight="bold">Decisión</text>
+<text x="330" y="258" font-size="18" fill="#0f172a">Un proceso con módulos separados por interfaces</text>
+<rect x="40" y="290" width="920" height="60" rx="8" fill="#fef9c3" stroke="#334155" stroke-width="2"/>
+<text x="60" y="328" font-size="20" fill="#0f172a" font-weight="bold">Alternativas</text>
+<text x="330" y="328" font-size="18" fill="#0f172a">Microservicios; un script único</text>
+<rect x="40" y="360" width="920" height="60" rx="8" fill="#fed7aa" stroke="#334155" stroke-width="2"/>
+<text x="60" y="398" font-size="20" fill="#0f172a" font-weight="bold">Consecuencias</text>
+<text x="330" y="398" font-size="18" fill="#0f172a">Despliegue simple; se escala todo junto</text>
+<rect x="40" y="430" width="920" height="60" rx="8" fill="#e9d5ff" stroke="#334155" stroke-width="2"/>
+<text x="60" y="468" font-size="20" fill="#0f172a" font-weight="bold">Revisión</text>
+<text x="330" y="468" font-size="18" fill="#0f172a">Reabrir si hay más de cuatro equipos</text>
+<text x="500" y="525" font-size="16" text-anchor="middle" fill="#475569">Un ADR sin alternativas o sin consecuencias negativas es solo una proclama.</text>
+</svg>

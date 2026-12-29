@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>CQRS: lado de escritura, registro de eventos y lado de lectura</title>
+<desc>Un comando entra al lado de escritura, que valida reglas y añade eventos al registro. Un proyector lee los eventos y actualiza una vista de totales por día. Las consultas leen solo la vista. Entre el registro y la vista puede haber un desfase.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Dos modelos: uno para cambiar y otro para leer</text>
+<rect x="30" y="150" width="190" height="100" rx="10" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="125" y="192" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Comando</text>
+<text x="125" y="222" font-size="16" text-anchor="middle" fill="#0f172a">registrar operación</text>
+<rect x="290" y="130" width="220" height="140" rx="10" fill="#fed7aa" stroke="#334155" stroke-width="2"/>
+<text x="400" y="172" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Lado de escritura</text>
+<text x="400" y="203" font-size="16" text-anchor="middle" fill="#0f172a">valida reglas</text>
+<text x="400" y="227" font-size="16" text-anchor="middle" fill="#0f172a">rechaza 81 de 1000</text>
+<text x="400" y="251" font-size="16" text-anchor="middle" fill="#0f172a">acepta 919</text>
+<rect x="580" y="150" width="190" height="100" rx="10" fill="#fef9c3" stroke="#334155" stroke-width="2"/>
+<text x="675" y="192" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Registro</text>
+<text x="675" y="222" font-size="16" text-anchor="middle" fill="#0f172a">919 eventos</text>
+<rect x="580" y="340" width="190" height="100" rx="10" fill="#e9d5ff" stroke="#334155" stroke-width="2"/>
+<text x="675" y="382" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Proyector</text>
+<text x="675" y="412" font-size="16" text-anchor="middle" fill="#0f172a">suma por día</text>
+<rect x="290" y="340" width="220" height="100" rx="10" fill="#dcfce7" stroke="#334155" stroke-width="2"/>
+<text x="400" y="382" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Vista de lectura</text>
+<text x="400" y="412" font-size="16" text-anchor="middle" fill="#0f172a">totales por día</text>
+<rect x="30" y="340" width="190" height="100" rx="10" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="125" y="382" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Consulta</text>
+<text x="125" y="412" font-size="16" text-anchor="middle" fill="#0f172a">total del día 3</text>
+<line x1="220" y1="200" x2="288" y2="200" stroke="#334155" stroke-width="3"/>
+<polygon points="288,200 272,192 272,208" fill="#334155"/>
+<line x1="510" y1="200" x2="578" y2="200" stroke="#334155" stroke-width="3"/>
+<polygon points="578,200 562,192 562,208" fill="#334155"/>
+<line x1="675" y1="250" x2="675" y2="338" stroke="#334155" stroke-width="3"/>
+<polygon points="675,338 667,322 683,322" fill="#334155"/>
+<line x1="580" y1="390" x2="512" y2="390" stroke="#334155" stroke-width="3"/>
+<polygon points="512,390 528,382 528,398" fill="#334155"/>
+<line x1="290" y1="390" x2="222" y2="390" stroke="#334155" stroke-width="3"/>
+<polygon points="222,390 238,382 238,398" fill="#334155"/>
+<text x="692" y="304" font-size="16" fill="#0f172a">desfase posible: 85 eventos</text>
+<text x="500" y="490" font-size="18" text-anchor="middle" fill="#0f172a">Sin vista, la consulta recorre 919 eventos; con vista, hace 1 búsqueda.</text>
+<text x="500" y="525" font-size="16" text-anchor="middle" fill="#475569">La vista se puede borrar y reconstruir desde el registro.</text>
+</svg>

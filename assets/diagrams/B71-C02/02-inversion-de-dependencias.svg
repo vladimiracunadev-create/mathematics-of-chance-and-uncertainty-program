@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Un ciclo entre dominio e infraestructura y su ruptura con un puerto</title>
+<desc>A la izquierda, experimento y repo_sql se usan mutuamente formando un ciclo. A la derecha, experimento y repo_sql dependen ambos de un puerto definido en el dominio, y el ciclo desaparece.</desc>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker>
+<marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b91c1c"/></marker></defs>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Invertir una dependencia rompe el ciclo</text>
+<line x1="500" y1="60" x2="500" y2="530" stroke="#94a3b8" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="250" y="85" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">Antes: ciclo</text>
+<text x="750" y="85" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">Después: puerto en el dominio</text>
+<rect x="100" y="130" width="300" height="80" rx="8" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="250" y="165" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">experimento</text>
+<text x="250" y="192" font-size="14" text-anchor="middle" fill="#0f172a">capa de dominio</text>
+<rect x="100" y="370" width="300" height="80" rx="8" fill="#e9d5ff" stroke="#334155" stroke-width="2"/>
+<text x="250" y="405" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">repo_sql</text>
+<text x="250" y="432" font-size="14" text-anchor="middle" fill="#0f172a">capa de infraestructura</text>
+<line x1="190" y1="212" x2="190" y2="368" stroke="#334155" stroke-width="2" marker-end="url(#f)"/>
+<line x1="310" y1="368" x2="310" y2="212" stroke="#b91c1c" stroke-width="2" marker-end="url(#r)"/>
+<text x="180" y="295" font-size="14" text-anchor="end" fill="#0f172a">guarda con</text>
+<text x="320" y="295" font-size="14" fill="#b91c1c">lee tipos de</text>
+<text x="250" y="500" font-size="16" text-anchor="middle" fill="#0f172a">Cada uno exige al otro: es un solo bloque.</text>
+<rect x="540" y="130" width="200" height="80" rx="8" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="640" y="165" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">experimento</text>
+<text x="640" y="192" font-size="14" text-anchor="middle" fill="#0f172a">dominio</text>
+<rect x="780" y="130" width="200" height="80" rx="8" fill="#fef3c7" stroke="#334155" stroke-width="2" stroke-dasharray="8 4"/>
+<text x="880" y="165" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">puerto_repo</text>
+<text x="880" y="192" font-size="14" text-anchor="middle" fill="#0f172a">interfaz del dominio</text>
+<rect x="780" y="370" width="200" height="80" rx="8" fill="#e9d5ff" stroke="#334155" stroke-width="2"/>
+<text x="880" y="405" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">repo_sql</text>
+<text x="880" y="432" font-size="14" text-anchor="middle" fill="#0f172a">infraestructura</text>
+<line x1="742" y1="170" x2="778" y2="170" stroke="#334155" stroke-width="2" marker-end="url(#f)"/>
+<line x1="880" y1="368" x2="880" y2="212" stroke="#334155" stroke-width="2" marker-end="url(#f)"/>
+<text x="870" y="295" font-size="14" text-anchor="end" fill="#0f172a">implementa</text>
+<text x="760" y="500" font-size="16" text-anchor="middle" fill="#0f172a">Las flechas apuntan al puerto: sin ciclos.</text>
+</svg>

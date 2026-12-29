@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Tres consumidores ante una entrega con duplicados y desorden</title>
+<desc>Barras con los ensayos aceptados por tres consumidores cuando se entregan 1094 eventos, de ellos 94 duplicados, y algunos pares intercambiados. El consumidor ingenuo acepta 1083 ensayos, el que solo descarta duplicados acepta 989 y rechaza 1 ensayo como tardío por llegar después del cierre, y el idempotente con reordenación acepta 990 sin tardíos. La verdad son 990.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Ensayos aceptados con 94 duplicados y desorden local</text>
+<text x="500" y="68" font-size="16" text-anchor="middle" fill="#334155">El registro tiene 990 ensayos; la entrega trae 1094 eventos</text>
+<line x1="270" y1="95" x2="270" y2="400" stroke="#0f172a" stroke-width="2"/>
+<line x1="840" y1="95" x2="840" y2="400" stroke="#16a34a" stroke-width="2" stroke-dasharray="8 5"/>
+<text x="840" y="418" font-size="15" text-anchor="middle" fill="#14532d">Verdad: 990</text>
+<text x="255" y="150" font-size="17" text-anchor="end" fill="#0f172a">Ingenuo</text>
+<rect x="272" y="115" width="623" height="56" fill="#ef4444" stroke="#0f172a"/>
+<text x="905" y="150" font-size="17" fill="#0f172a" font-weight="bold">1083</text>
+<text x="255" y="250" font-size="17" text-anchor="end" fill="#0f172a">Solo sin duplicados</text>
+<rect x="272" y="215" width="566" height="56" fill="#f59e0b" stroke="#0f172a"/>
+<text x="560" y="250" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">989 aceptados y 1 tardío espurio</text>
+<text x="255" y="350" font-size="17" text-anchor="end" fill="#0f172a">Idempotente y reordena</text>
+<rect x="272" y="315" width="568" height="56" fill="#22c55e" stroke="#0f172a"/>
+<text x="560" y="350" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">990 y 0 tardíos</text>
+<text x="500" y="462" font-size="16" text-anchor="middle" fill="#0f172a">Quitar duplicados no basta si el orden también falla: el cierre de E0 llegó antes que su último ensayo.</text>
+<text x="500" y="492" font-size="16" text-anchor="middle" fill="#0f172a">Hace falta además una secuencia por clave y retener lo que llega adelantado.</text>
+<text x="500" y="535" font-size="15" text-anchor="middle" fill="#475569">Escala: 990 ensayos equivalen a 568 píxeles de barra; datos sintéticos, semilla 99.</text>
+</svg>

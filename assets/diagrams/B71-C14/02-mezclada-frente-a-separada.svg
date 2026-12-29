@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Versión mezclada frente a versión separada</title>
+<desc>Dos columnas comparan la misma llamada repetida dos veces. La versión mezclada usa un estado global oculto y devuelve 7,022 y luego 6,935. La versión separada recibe la semilla como argumento y devuelve 6,871 las dos veces.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La misma llamada, dos veces seguidas, con 1000 ensayos</text>
+<rect x="40" y="75" width="430" height="400" rx="10" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="255" y="110" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">Mezclada</text>
+<text x="255" y="140" font-size="15" text-anchor="middle" fill="#0f172a">Calcula, imprime y lee un estado global</text>
+<rect x="80" y="170" width="350" height="64" rx="8" fill="#ffffff" stroke="#475569" stroke-width="1"/>
+<text x="255" y="196" font-size="16" text-anchor="middle" fill="#0f172a">Primera llamada</text>
+<text x="255" y="222" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">media 7,022</text>
+<rect x="80" y="250" width="350" height="64" rx="8" fill="#ffffff" stroke="#475569" stroke-width="1"/>
+<text x="255" y="276" font-size="16" text-anchor="middle" fill="#0f172a">Segunda llamada</text>
+<text x="255" y="302" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">media 6,935</text>
+<text x="255" y="352" font-size="15" text-anchor="middle" fill="#0f172a">El resultado depende de cuántas veces</text>
+<text x="255" y="376" font-size="15" text-anchor="middle" fill="#0f172a">se llamó antes. Para probarla hay que</text>
+<text x="255" y="400" font-size="15" text-anchor="middle" fill="#0f172a">capturar la pantalla y reiniciar el estado.</text>
+<text x="255" y="440" font-size="15" text-anchor="middle" fill="#7f1d1d" font-weight="bold">No reproducible sin conocer el historial</text>
+<rect x="530" y="75" width="430" height="400" rx="10" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="745" y="110" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">Separada</text>
+<text x="745" y="140" font-size="15" text-anchor="middle" fill="#0f172a">La semilla viaja como argumento</text>
+<rect x="570" y="170" width="350" height="64" rx="8" fill="#ffffff" stroke="#475569" stroke-width="1"/>
+<text x="745" y="196" font-size="16" text-anchor="middle" fill="#0f172a">Primera llamada, semilla 2024</text>
+<text x="745" y="222" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">media 6,871</text>
+<rect x="570" y="250" width="350" height="64" rx="8" fill="#ffffff" stroke="#475569" stroke-width="1"/>
+<text x="745" y="276" font-size="16" text-anchor="middle" fill="#0f172a">Segunda llamada, semilla 2024</text>
+<text x="745" y="302" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">media 6,871</text>
+<text x="745" y="352" font-size="15" text-anchor="middle" fill="#0f172a">Mismas entradas, misma salida. La</text>
+<text x="745" y="376" font-size="15" text-anchor="middle" fill="#0f172a">prueba compara un número con otro</text>
+<text x="745" y="400" font-size="15" text-anchor="middle" fill="#0f172a">sin tocar pantalla ni disco.</text>
+<text x="745" y="440" font-size="15" text-anchor="middle" fill="#14532d" font-weight="bold">Reproducible: la huella lo confirma</text>
+<text x="500" y="520" font-size="15" text-anchor="middle" fill="#475569">Ambas versiones calculan lo mismo; solo una permite repetir y comprobar el experimento.</text>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Disponibilidad en serie y en paralelo</title>
+<desc>Tres esquemas. Cinco componentes en serie con disponibilidad 0,999 cada uno dan 0,99501, unos 2622,7 minutos caídos al año. Dos réplicas en paralelo con 0,99 cada una dan 0,9999. Tres etapas en serie, cada una con dos réplicas de 0,99, dan 0,9997.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Serie multiplica, paralelo multiplica los fallos</text>
+<text x="40" y="84" font-size="17" fill="#0f172a" font-weight="bold">A. Cinco componentes en serie, 0,999 cada uno</text>
+<rect x="40" y="100" width="130" height="50" rx="8" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="105" y="131" font-size="16" text-anchor="middle" fill="#0f172a">0,999</text>
+<rect x="215" y="100" width="130" height="50" rx="8" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="280" y="131" font-size="16" text-anchor="middle" fill="#0f172a">0,999</text>
+<rect x="390" y="100" width="130" height="50" rx="8" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="455" y="131" font-size="16" text-anchor="middle" fill="#0f172a">0,999</text>
+<rect x="565" y="100" width="130" height="50" rx="8" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="630" y="131" font-size="16" text-anchor="middle" fill="#0f172a">0,999</text>
+<rect x="740" y="100" width="130" height="50" rx="8" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="805" y="131" font-size="16" text-anchor="middle" fill="#0f172a">0,999</text>
+<line x1="170" y1="125" x2="213" y2="125" stroke="#0f172a" stroke-width="2"/>
+<line x1="345" y1="125" x2="388" y2="125" stroke="#0f172a" stroke-width="2"/>
+<line x1="520" y1="125" x2="563" y2="125" stroke="#0f172a" stroke-width="2"/>
+<line x1="695" y1="125" x2="738" y2="125" stroke="#0f172a" stroke-width="2"/>
+<text x="40" y="184" font-size="16" fill="#7f1d1d" font-weight="bold">Resultado: 0,99501, unos 2622,7 minutos caídos al año</text>
+<text x="40" y="236" font-size="17" fill="#0f172a" font-weight="bold">B. Dos réplicas en paralelo, 0,99 cada una</text>
+<rect x="40" y="252" width="130" height="44" rx="8" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="105" y="280" font-size="16" text-anchor="middle" fill="#0f172a">0,99</text>
+<rect x="40" y="306" width="130" height="44" rx="8" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="105" y="334" font-size="16" text-anchor="middle" fill="#0f172a">0,99</text>
+<text x="200" y="306" font-size="16" fill="#14532d" font-weight="bold">Resultado: 0,9999. Falla solo si fallan las dos.</text>
+<text x="200" y="334" font-size="15" fill="#0f172a">1 menos (0,01 por 0,01) da 0,9999; con tres réplicas, 0,999999.</text>
+<text x="40" y="394" font-size="17" fill="#0f172a" font-weight="bold">C. Tres etapas en serie, cada una con dos réplicas de 0,99</text>
+<rect x="40" y="410" width="110" height="36" rx="8" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<rect x="40" y="452" width="110" height="36" rx="8" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<rect x="200" y="410" width="110" height="36" rx="8" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<rect x="200" y="452" width="110" height="36" rx="8" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<rect x="360" y="410" width="110" height="36" rx="8" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<rect x="360" y="452" width="110" height="36" rx="8" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="95" y="434" font-size="15" text-anchor="middle" fill="#0f172a">0,99</text>
+<text x="95" y="476" font-size="15" text-anchor="middle" fill="#0f172a">0,99</text>
+<text x="255" y="434" font-size="15" text-anchor="middle" fill="#0f172a">0,99</text>
+<text x="255" y="476" font-size="15" text-anchor="middle" fill="#0f172a">0,99</text>
+<text x="415" y="434" font-size="15" text-anchor="middle" fill="#0f172a">0,99</text>
+<text x="415" y="476" font-size="15" text-anchor="middle" fill="#0f172a">0,99</text>
+<text x="510" y="454" font-size="16" fill="#0f172a" font-weight="bold">Resultado: 0,9997</text>
+<text x="500" y="530" font-size="15" text-anchor="middle" fill="#475569">La redundancia solo ayuda si los fallos son independientes entre réplicas.</text>
+</svg>

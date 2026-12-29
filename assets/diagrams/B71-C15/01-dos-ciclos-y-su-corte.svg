@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Dos ciclos de dependencias y la arista que se corta en cada uno</title>
+<desc>A la izquierda, estadistica y grafica se dependen mutuamente; se corta la flecha de estadistica hacia grafica moviendo el diagnóstico gráfico a informe. A la derecha, utilidades y registro se dependen mutuamente; se corta la flecha de utilidades hacia registro.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un ciclo impide ordenar la construcción: hay que cortar una flecha</text>
+<rect x="30" y="70" width="450" height="380" rx="10" fill="#ffffff" stroke="#475569" stroke-width="2"/>
+<text x="255" y="102" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Ciclo 1: estadística y gráfica</text>
+<rect x="60" y="160" width="160" height="60" rx="8" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="140" y="197" font-size="17" text-anchor="middle" fill="#0f172a">estadistica</text>
+<rect x="290" y="160" width="160" height="60" rx="8" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="370" y="197" font-size="17" text-anchor="middle" fill="#0f172a">grafica</text>
+<line x1="290" y1="178" x2="224" y2="178" stroke="#0f172a" stroke-width="3"/>
+<polygon points="222,178 234,172 234,184" fill="#0f172a"/>
+<line x1="222" y1="206" x2="288" y2="206" stroke="#dc2626" stroke-width="3" stroke-dasharray="8 5"/>
+<polygon points="290,206 278,200 278,212" fill="#dc2626"/>
+<text x="255" y="150" font-size="15" text-anchor="middle" fill="#0f172a">grafica usa estadistica</text>
+<text x="255" y="246" font-size="15" text-anchor="middle" fill="#b91c1c">estadistica usaba grafica: se corta</text>
+<text x="255" y="300" font-size="15" text-anchor="middle" fill="#0f172a">Solución: el diagnóstico gráfico</text>
+<text x="255" y="324" font-size="15" text-anchor="middle" fill="#0f172a">pasa al módulo informe, que ya</text>
+<text x="255" y="348" font-size="15" text-anchor="middle" fill="#0f172a">conoce a los dos.</text>
+<text x="255" y="400" font-size="15" text-anchor="middle" fill="#475569">Cada cálculo queda sin saber dibujar.</text>
+<rect x="520" y="70" width="450" height="380" rx="10" fill="#ffffff" stroke="#475569" stroke-width="2"/>
+<text x="745" y="102" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Ciclo 2: utilidades y registro</text>
+<rect x="550" y="160" width="160" height="60" rx="8" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="630" y="197" font-size="17" text-anchor="middle" fill="#0f172a">utilidades</text>
+<rect x="780" y="160" width="160" height="60" rx="8" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="860" y="197" font-size="17" text-anchor="middle" fill="#0f172a">registro</text>
+<line x1="780" y1="178" x2="714" y2="178" stroke="#0f172a" stroke-width="3"/>
+<polygon points="712,178 724,172 724,184" fill="#0f172a"/>
+<line x1="712" y1="206" x2="778" y2="206" stroke="#dc2626" stroke-width="3" stroke-dasharray="8 5"/>
+<polygon points="780,206 768,200 768,212" fill="#dc2626"/>
+<text x="745" y="150" font-size="15" text-anchor="middle" fill="#0f172a">registro usa utilidades</text>
+<text x="745" y="246" font-size="15" text-anchor="middle" fill="#b91c1c">utilidades usaba registro: se corta</text>
+<text x="745" y="300" font-size="15" text-anchor="middle" fill="#0f172a">Solución: utilidades recibe una</text>
+<text x="745" y="324" font-size="15" text-anchor="middle" fill="#0f172a">función para avisar y no importa</text>
+<text x="745" y="348" font-size="15" text-anchor="middle" fill="#0f172a">el módulo concreto: se invierte.</text>
+<text x="745" y="400" font-size="15" text-anchor="middle" fill="#475569">Quien registra decide qué función pasa.</text>
+<text x="500" y="490" font-size="16" text-anchor="middle" fill="#0f172a">Con las dos flechas cortadas el sistema pasa de 22 a 20 aristas y deja de tener ciclos.</text>
+<text x="500" y="520" font-size="15" text-anchor="middle" fill="#475569">Flecha continua: dependencia que se conserva. Flecha discontinua roja: dependencia eliminada.</text>
+</svg>

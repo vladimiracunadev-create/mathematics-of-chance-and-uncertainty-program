@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Un contrato de API como proposición lógica</title>
+<desc>Dos cajas, consumidor y proveedor, unidas por una petición y una respuesta. Debajo, dos reglas de evolución: la entrada puede ensancharse pero no estrecharse, y la salida puede estrecharse pero no ensancharse.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="44" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un contrato dice: si me das esto, te devuelvo aquello</text>
+<rect x="40" y="90" width="230" height="150" rx="10" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="155" y="122" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Consumidor</text>
+<text x="155" y="156" font-size="15" text-anchor="middle" fill="#0f172a">Envía la petición</text>
+<text x="155" y="182" font-size="15" text-anchor="middle" fill="#0f172a">y lee solo los campos</text>
+<text x="155" y="208" font-size="15" text-anchor="middle" fill="#0f172a">que necesita</text>
+<rect x="730" y="90" width="230" height="150" rx="10" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="845" y="122" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Proveedor</text>
+<text x="845" y="156" font-size="15" text-anchor="middle" fill="#0f172a">Valida la petición</text>
+<text x="845" y="182" font-size="15" text-anchor="middle" fill="#0f172a">y promete una</text>
+<text x="845" y="208" font-size="15" text-anchor="middle" fill="#0f172a">forma de respuesta</text>
+<line x1="272" y1="130" x2="726" y2="130" stroke="#0f172a" stroke-width="3"/>
+<polygon points="728,130 716,124 716,136" fill="#0f172a"/>
+<text x="500" y="118" font-size="16" text-anchor="middle" fill="#0f172a">Petición: precondición</text>
+<line x1="728" y1="200" x2="274" y2="200" stroke="#0f172a" stroke-width="3"/>
+<polygon points="272,200 284,194 284,206" fill="#0f172a"/>
+<text x="500" y="228" font-size="16" text-anchor="middle" fill="#0f172a">Respuesta: postcondición</text>
+<rect x="40" y="290" width="440" height="190" rx="10" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="260" y="322" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Entrada: se puede ensanchar</text>
+<text x="260" y="356" font-size="15" text-anchor="middle" fill="#0f172a">Aceptar más de lo que se aceptaba</text>
+<text x="260" y="382" font-size="15" text-anchor="middle" fill="#0f172a">nunca rompe a un cliente antiguo.</text>
+<text x="260" y="416" font-size="15" text-anchor="middle" fill="#0f172a">Ejemplo: ensayos de 1 a 100</text>
+<text x="260" y="442" font-size="15" text-anchor="middle" fill="#0f172a">pasa a ensayos de 1 a 500.</text>
+<rect x="520" y="290" width="440" height="190" rx="10" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="740" y="322" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Salida: se puede estrechar</text>
+<text x="740" y="356" font-size="15" text-anchor="middle" fill="#0f172a">Prometer menos valores distintos</text>
+<text x="740" y="382" font-size="15" text-anchor="middle" fill="#0f172a">cabe dentro de lo que se leía.</text>
+<text x="740" y="416" font-size="15" text-anchor="middle" fill="#0f172a">Ensanchar la salida sí rompe:</text>
+<text x="740" y="442" font-size="15" text-anchor="middle" fill="#0f172a">el cliente no esperaba esos valores.</text>
+<text x="500" y="525" font-size="15" text-anchor="middle" fill="#475569">Compatibilidad: el proveedor nuevo debe cumplir todo lo que el viejo prometía.</text>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>El contrato como pacto entre quien llama y quien implementa</title>
+<desc>Tres cajas en fila: la precondición, que es obligación de quien llama; la función, que mantiene el invariante; y la postcondición, que es obligación de quien implementa. Debajo, cuatro llamadas del laboratorio y su resultado.</desc>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Cada parte cumple lo suyo: quien llama y quien implementa</text>
+<rect x="30" y="70" width="270" height="150" rx="8" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="165" y="102" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">Precondición</text>
+<text x="165" y="128" font-size="14" text-anchor="middle" fill="#0f172a">obligación de quien llama</text>
+<text x="165" y="162" font-size="14" text-anchor="middle" fill="#0f172a">la muestra tiene al menos</text>
+<text x="165" y="182" font-size="14" text-anchor="middle" fill="#0f172a">2 datos y el nivel está</text>
+<text x="165" y="202" font-size="14" text-anchor="middle" fill="#0f172a">entre 0 y 1, sin extremos</text>
+<rect x="365" y="70" width="270" height="150" rx="8" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="500" y="102" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">intervalo_media</text>
+<text x="500" y="128" font-size="14" text-anchor="middle" fill="#0f172a">la implementación</text>
+<text x="500" y="162" font-size="14" text-anchor="middle" fill="#0f172a">no modifica la muestra;</text>
+<text x="500" y="182" font-size="14" text-anchor="middle" fill="#0f172a">mismo dato, mismo</text>
+<text x="500" y="202" font-size="14" text-anchor="middle" fill="#0f172a">resultado (invariante)</text>
+<rect x="700" y="70" width="270" height="150" rx="8" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="835" y="102" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">Postcondición</text>
+<text x="835" y="128" font-size="14" text-anchor="middle" fill="#0f172a">obligación de quien implementa</text>
+<text x="835" y="162" font-size="14" text-anchor="middle" fill="#0f172a">el intervalo contiene a</text>
+<text x="835" y="182" font-size="14" text-anchor="middle" fill="#0f172a">la media de la muestra</text>
+<line x1="302" y1="145" x2="363" y2="145" stroke="#334155" stroke-width="2" marker-end="url(#f)"/>
+<line x1="637" y1="145" x2="698" y2="145" stroke="#334155" stroke-width="2" marker-end="url(#f)"/>
+<text x="500" y="262" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">Cuatro llamadas del laboratorio</text>
+<rect x="60" y="280" width="880" height="40" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="80" y="307" font-size="16" font-weight="bold" fill="#0f172a">Llamada</text><text x="500" y="307" font-size="16" font-weight="bold" fill="#0f172a">Resultado</text>
+<rect x="60" y="320" width="880" height="40" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="80" y="347" font-size="16" fill="#0f172a">muestra 1,2,3,4,5 con nivel 0,95</text><text x="500" y="347" font-size="16" fill="#0f172a">cumple: intervalo de 1,614 a 4,386</text>
+<rect x="60" y="360" width="880" height="40" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="80" y="387" font-size="16" fill="#0f172a">muestra de un solo dato</text><text x="500" y="387" font-size="16" fill="#0f172a">rompe la precondición: culpa de quien llama</text>
+<rect x="60" y="400" width="880" height="40" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="80" y="427" font-size="16" fill="#0f172a">nivel igual a 1,0</text><text x="500" y="427" font-size="16" fill="#0f172a">rompe la precondición: culpa de quien llama</text>
+<rect x="60" y="440" width="880" height="40" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="80" y="467" font-size="16" fill="#0f172a">versión defectuosa de la función</text><text x="500" y="467" font-size="16" fill="#0f172a">rompe la postcondición: culpa de quien implementa</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#0f172a">El contrato reparte las culpas antes de que haya una discusión.</text>
+</svg>

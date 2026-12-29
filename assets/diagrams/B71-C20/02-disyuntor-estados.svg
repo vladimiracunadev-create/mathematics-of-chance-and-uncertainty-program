@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Estados de un disyuntor de circuito</title>
+<desc>Tres estados: cerrado, abierto y semiabierto. Cerrado pasa a abierto tras cinco fallos seguidos; abierto pasa a semiabierto tras veinte ticks; semiabierto vuelve a cerrado si la prueba tiene éxito y a abierto si falla. Un recuadro compara 619 llamadas sin disyuntor con 339 con disyuntor.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">El disyuntor deja de insistir y prueba de vez en cuando</text>
+<rect x="40" y="130" width="220" height="100" rx="10" fill="#dcfce7" stroke="#334155" stroke-width="2"/>
+<text x="150" y="172" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Cerrado</text>
+<text x="150" y="203" font-size="16" text-anchor="middle" fill="#0f172a">las llamadas pasan</text>
+<rect x="390" y="130" width="220" height="100" rx="10" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="500" y="172" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Abierto</text>
+<text x="500" y="203" font-size="16" text-anchor="middle" fill="#0f172a">rechazo inmediato</text>
+<rect x="740" y="130" width="220" height="100" rx="10" fill="#fef9c3" stroke="#334155" stroke-width="2"/>
+<text x="850" y="172" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Semiabierto</text>
+<text x="850" y="203" font-size="16" text-anchor="middle" fill="#0f172a">una llamada de prueba</text>
+<line x1="262" y1="165" x2="388" y2="165" stroke="#334155" stroke-width="3"/>
+<text x="325" y="145" font-size="16" text-anchor="middle" fill="#0f172a">5 fallos</text>
+<text x="325" y="190" font-size="16" text-anchor="middle" fill="#0f172a">seguidos</text>
+<line x1="612" y1="165" x2="738" y2="165" stroke="#334155" stroke-width="3"/>
+<text x="675" y="145" font-size="16" text-anchor="middle" fill="#0f172a">pasan</text>
+<text x="675" y="190" font-size="16" text-anchor="middle" fill="#0f172a">20 ticks</text>
+<path d="M 850 232 L 850 300 L 150 300 L 150 232" fill="none" stroke="#15803d" stroke-width="3"/>
+<text x="500" y="325" font-size="16" text-anchor="middle" fill="#0f172a">la prueba tiene éxito: vuelve a cerrado</text>
+<path d="M 780 232 L 780 270 L 540 270 L 540 232" fill="none" stroke="#b91c1c" stroke-width="3"/>
+<text x="660" y="258" font-size="16" text-anchor="middle" fill="#0f172a">la prueba falla</text>
+<rect x="150" y="370" width="700" height="150" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="405" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Simulación: 400 ticks, servicio caído entre el 100 y el 199</text>
+<text x="500" y="445" font-size="18" text-anchor="middle" fill="#0f172a">sin disyuntor: 619 llamadas al servicio, 300 peticiones exitosas</text>
+<text x="500" y="480" font-size="18" text-anchor="middle" fill="#0f172a">con disyuntor: 339 llamadas, 295 exitosas, 95 rechazos rápidos</text>
+</svg>

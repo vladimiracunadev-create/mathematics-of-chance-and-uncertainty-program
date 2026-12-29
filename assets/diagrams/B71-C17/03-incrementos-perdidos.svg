@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Incrementos perdidos con último escritor gana</title>
+<desc>Barras con el valor final de un contador al que se aplican 200 incrementos repartidos entre dos réplicas. Con sincronización cada paso el valor es 200. Con sincronización cada 5, 10, 25 y 50 pasos, la media de 200 semillas es 120,3, 110,3, 103,8 y 102,3. Un contador con una ranura por réplica da 200 siempre.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Valor final tras 200 incrementos en dos réplicas</text>
+<line x1="120" y1="440" x2="940" y2="440" stroke="#0f172a" stroke-width="2"/>
+<line x1="120" y1="70" x2="120" y2="440" stroke="#0f172a" stroke-width="2"/>
+<text x="110" y="446" font-size="14" text-anchor="end" fill="#0f172a">0</text>
+<text x="110" y="256" font-size="14" text-anchor="end" fill="#0f172a">100</text>
+<text x="110" y="76" font-size="14" text-anchor="end" fill="#0f172a">200</text>
+<line x1="120" y1="70" x2="940" y2="70" stroke="#16a34a" stroke-width="2" stroke-dasharray="8 5"/>
+<text x="930" y="62" font-size="15" text-anchor="end" fill="#14532d">Verdad: 200</text>
+<rect x="150" y="70" width="90" height="370" fill="#38bdf8" stroke="#0f172a"/>
+<text x="195" y="466" font-size="15" text-anchor="middle" fill="#0f172a">cada 1</text>
+<text x="195" y="62" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">200</text>
+<rect x="290" y="217.7" width="90" height="222.3" fill="#f59e0b" stroke="#0f172a"/>
+<text x="335" y="466" font-size="15" text-anchor="middle" fill="#0f172a">cada 5</text>
+<text x="335" y="210" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">120,3</text>
+<rect x="430" y="236.0" width="90" height="204.0" fill="#f59e0b" stroke="#0f172a"/>
+<text x="475" y="466" font-size="15" text-anchor="middle" fill="#0f172a">cada 10</text>
+<text x="475" y="228" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">110,3</text>
+<rect x="570" y="248.1" width="90" height="191.9" fill="#ef4444" stroke="#0f172a"/>
+<text x="615" y="466" font-size="15" text-anchor="middle" fill="#0f172a">cada 25</text>
+<text x="615" y="240" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">103,8</text>
+<rect x="710" y="251.1" width="90" height="188.9" fill="#ef4444" stroke="#0f172a"/>
+<text x="755" y="466" font-size="15" text-anchor="middle" fill="#0f172a">cada 50</text>
+<text x="755" y="243" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">102,3</text>
+<text x="500" y="494" font-size="15" text-anchor="middle" fill="#0f172a">Sincronización cada k pasos. El contador con una ranura por réplica da 200 en todos los casos.</text>
+<text x="500" y="526" font-size="15" text-anchor="middle" fill="#475569">Media de 200 semillas por barra; altura proporcional al valor; datos sintéticos.</text>
+</svg>

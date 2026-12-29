@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Reintentos con y sin azar en la espera</title>
+<desc>Cien clientes fallan a la vez ante un servicio que atiende veinte peticiones por tramo. Con espera exponencial sin azar se tardan 31 tramos, se envían 300 peticiones y el mayor grupo de reintentos en un tramo es de 80. Con azar se tardan 9 tramos con la semilla 4 y 9,7 de media en 100 semillas, se envían 229 peticiones y el mayor grupo es de 47.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cien clientes fallan a la vez; el servicio atiende veinte por tramo</text>
+<line x1="250" y1="70" x2="250" y2="480" stroke="#0f172a" stroke-width="2"/>
+<text x="235" y="118" font-size="17" text-anchor="end" fill="#0f172a">Tramos hasta</text>
+<text x="235" y="140" font-size="17" text-anchor="end" fill="#0f172a">atender a todos</text>
+<rect x="252" y="86" width="465" height="30" fill="#ef4444" stroke="#0f172a"/>
+<text x="727" y="108" font-size="16" fill="#0f172a" font-weight="bold">31 sin azar</text>
+<rect x="252" y="124" width="135" height="30" fill="#22c55e" stroke="#0f172a"/>
+<text x="397" y="146" font-size="16" fill="#0f172a" font-weight="bold">9 con azar (media de 100 semillas: 9,7)</text>
+<text x="235" y="248" font-size="17" text-anchor="end" fill="#0f172a">Peticiones</text>
+<text x="235" y="270" font-size="17" text-anchor="end" fill="#0f172a">enviadas</text>
+<rect x="252" y="216" width="450" height="30" fill="#ef4444" stroke="#0f172a"/>
+<text x="712" y="238" font-size="16" fill="#0f172a" font-weight="bold">300 sin azar</text>
+<rect x="252" y="254" width="343" height="30" fill="#22c55e" stroke="#0f172a"/>
+<text x="605" y="276" font-size="16" fill="#0f172a" font-weight="bold">229 con azar</text>
+<text x="235" y="378" font-size="17" text-anchor="end" fill="#0f172a">Mayor grupo de</text>
+<text x="235" y="400" font-size="17" text-anchor="end" fill="#0f172a">reintentos juntos</text>
+<rect x="252" y="346" width="400" height="30" fill="#ef4444" stroke="#0f172a"/>
+<text x="662" y="368" font-size="16" fill="#0f172a" font-weight="bold">80 sin azar</text>
+<rect x="252" y="384" width="235" height="30" fill="#22c55e" stroke="#0f172a"/>
+<text x="497" y="406" font-size="16" fill="#0f172a" font-weight="bold">47 con azar</text>
+<text x="500" y="456" font-size="16" text-anchor="middle" fill="#0f172a">Sin azar los clientes que fallaron juntos vuelven juntos, una y otra vez.</text>
+<text x="500" y="486" font-size="16" text-anchor="middle" fill="#0f172a">El azar reparte los reintentos en el tiempo y el servicio se recupera antes.</text>
+<text x="500" y="530" font-size="15" text-anchor="middle" fill="#475569">Cada barra usa su propia escala; semilla 4, salvo la media indicada. Datos sintéticos.</text>
+</svg>

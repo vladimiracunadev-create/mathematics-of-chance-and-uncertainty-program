@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>De la conversación con el experto al módulo de código</title>
+<desc>Cuatro pasos encadenados: conversación con la persona experta, glosario compartido, modelo con entidades, valores y reglas, y módulo de código con el mismo vocabulario. Debajo, un ejemplo con la palabra semilla.</desc>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">El dominio viaja de la conversación al código con las mismas palabras</text>
+<rect x="30" y="90" width="200" height="120" rx="8" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="130" y="125" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">1. Conversación</text>
+<text x="130" y="155" font-size="14" text-anchor="middle" fill="#0f172a">la persona experta</text>
+<text x="130" y="177" font-size="14" text-anchor="middle" fill="#0f172a">explica su trabajo</text>
+<rect x="270" y="90" width="200" height="120" rx="8" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="370" y="125" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">2. Glosario</text>
+<text x="370" y="155" font-size="14" text-anchor="middle" fill="#0f172a">cada término con una</text>
+<text x="370" y="177" font-size="14" text-anchor="middle" fill="#0f172a">sola definición</text>
+<rect x="510" y="90" width="200" height="120" rx="8" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="610" y="125" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">3. Modelo</text>
+<text x="610" y="155" font-size="14" text-anchor="middle" fill="#0f172a">entidades, valores</text>
+<text x="610" y="177" font-size="14" text-anchor="middle" fill="#0f172a">y reglas</text>
+<rect x="750" y="90" width="220" height="120" rx="8" fill="#e9d5ff" stroke="#334155" stroke-width="2"/>
+<text x="860" y="125" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">4. Módulo</text>
+<text x="860" y="155" font-size="14" text-anchor="middle" fill="#0f172a">clases y funciones con</text>
+<text x="860" y="177" font-size="14" text-anchor="middle" fill="#0f172a">los mismos nombres</text>
+<line x1="232" y1="150" x2="268" y2="150" stroke="#334155" stroke-width="2" marker-end="url(#f)"/>
+<line x1="472" y1="150" x2="508" y2="150" stroke="#334155" stroke-width="2" marker-end="url(#f)"/>
+<line x1="712" y1="150" x2="748" y2="150" stroke="#334155" stroke-width="2" marker-end="url(#f)"/>
+<text x="500" y="270" font-size="20" text-anchor="middle" font-weight="bold" fill="#0f172a">Ejemplo con la palabra «semilla»</text>
+<rect x="30" y="300" width="450" height="190" rx="8" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="255" y="332" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">Lenguaje del dominio</text>
+<text x="50" y="368" font-size="16" fill="#0f172a">Una semilla es el número que fija el</text>
+<text x="50" y="394" font-size="16" fill="#0f172a">arranque de un generador. Con la misma</text>
+<text x="50" y="420" font-size="16" fill="#0f172a">semilla se repite la misma secuencia.</text>
+<text x="50" y="460" font-size="16" fill="#0f172a">Regla: toda corrida registra su semilla.</text>
+<rect x="520" y="300" width="450" height="190" rx="8" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="745" y="332" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">Código con el mismo nombre</text>
+<text x="540" y="372" font-size="16" fill="#0f172a" font-family="monospace">class Semilla:</text>
+<text x="540" y="398" font-size="16" fill="#0f172a" font-family="monospace">    valor: int</text>
+<text x="540" y="432" font-size="16" fill="#0f172a" font-family="monospace">def registrar_corrida(semilla):</text>
+<text x="540" y="458" font-size="16" fill="#0f172a" font-family="monospace">    ...  # nunca sin semilla</text>
+<line x1="482" y1="395" x2="518" y2="395" stroke="#334155" stroke-width="2" marker-end="url(#f)"/>
+<text x="500" y="530" font-size="16" text-anchor="middle" fill="#0f172a">Si el código dice «seed_value_2» y la persona experta dice «semilla», la traducción oculta errores.</text>
+</svg>

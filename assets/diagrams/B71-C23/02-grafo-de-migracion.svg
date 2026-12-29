@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Grafo de dependencias entre módulos a migrar</title>
+<desc>Seis módulos: base, dominio, api, calculo, informes y panel. Las flechas indican qué módulo debe migrar antes que otro: base antes que dominio e informes, dominio antes que api y calculo, calculo antes que informes y api antes que panel. Solo 6 de las 720 permutaciones de los módulos respetan las flechas.</desc>
+<defs><marker id="p" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#334155"/></marker></defs>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Las flechas fijan el orden: solo 6 de 720 permutaciones valen</text>
+<rect x="40" y="225" width="160" height="70" rx="8" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+<text x="120" y="268" font-size="21" text-anchor="middle" fill="#0f172a" font-weight="bold">base</text>
+<rect x="300" y="225" width="160" height="70" rx="8" fill="#dcfce7" stroke="#334155" stroke-width="2"/>
+<text x="380" y="268" font-size="21" text-anchor="middle" fill="#0f172a" font-weight="bold">dominio</text>
+<rect x="560" y="95" width="160" height="70" rx="8" fill="#fef9c3" stroke="#334155" stroke-width="2"/>
+<text x="640" y="138" font-size="21" text-anchor="middle" fill="#0f172a" font-weight="bold">api</text>
+<rect x="800" y="95" width="160" height="70" rx="8" fill="#fce7f3" stroke="#334155" stroke-width="2"/>
+<text x="880" y="138" font-size="21" text-anchor="middle" fill="#0f172a" font-weight="bold">panel</text>
+<rect x="560" y="355" width="160" height="70" rx="8" fill="#ffedd5" stroke="#334155" stroke-width="2"/>
+<text x="640" y="398" font-size="21" text-anchor="middle" fill="#0f172a" font-weight="bold">calculo</text>
+<rect x="800" y="355" width="160" height="70" rx="8" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="880" y="398" font-size="21" text-anchor="middle" fill="#0f172a" font-weight="bold">informes</text>
+<line x1="202" y1="260" x2="296" y2="260" stroke="#334155" stroke-width="3" marker-end="url(#p)"/>
+<line x1="462" y1="240" x2="556" y2="150" stroke="#334155" stroke-width="3" marker-end="url(#p)"/>
+<line x1="462" y1="285" x2="556" y2="375" stroke="#334155" stroke-width="3" marker-end="url(#p)"/>
+<line x1="722" y1="130" x2="796" y2="130" stroke="#334155" stroke-width="3" marker-end="url(#p)"/>
+<line x1="722" y1="390" x2="796" y2="390" stroke="#334155" stroke-width="3" marker-end="url(#p)"/>
+<path d="M 120 297 L 120 495 L 880 495 L 880 427" fill="none" stroke="#334155" stroke-width="3" marker-end="url(#p)"/>
+<text x="500" y="520" font-size="17" text-anchor="middle" fill="#0f172a">base también debe migrar antes que informes</text>
+<text x="500" y="72" font-size="18" text-anchor="middle" fill="#0f172a">Un orden válido: base, dominio, api, calculo, informes, panel</text>
+</svg>

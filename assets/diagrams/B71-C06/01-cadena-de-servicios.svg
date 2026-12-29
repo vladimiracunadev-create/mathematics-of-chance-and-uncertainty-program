@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cadena síncrona de cinco servicios y su disponibilidad conjunta</title>
+<desc>Cinco servicios en cadena, portal, informes, inferencia, simulación y almacén, cada uno con disponibilidad 99,9 por ciento. La disponibilidad conjunta es 0,99501 y equivale a unos 2623 minutos de caída al año. Una tabla compara 1, 3, 5 y 10 servicios.</desc>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Cada salto síncrono multiplica la probabilidad de fallar</text>
+<rect x="20" y="80" width="150" height="90" rx="8" fill="#bae6fd" stroke="#334155" stroke-width="2"/><text x="95" y="118" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">portal</text><text x="95" y="146" font-size="14" text-anchor="middle" fill="#0f172a">99,9 %</text>
+<rect x="215" y="80" width="150" height="90" rx="8" fill="#bae6fd" stroke="#334155" stroke-width="2"/><text x="290" y="118" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">informes</text><text x="290" y="146" font-size="14" text-anchor="middle" fill="#0f172a">99,9 %</text>
+<rect x="410" y="80" width="150" height="90" rx="8" fill="#bae6fd" stroke="#334155" stroke-width="2"/><text x="485" y="118" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">inferencia</text><text x="485" y="146" font-size="14" text-anchor="middle" fill="#0f172a">99,9 %</text>
+<rect x="605" y="80" width="170" height="90" rx="8" fill="#bae6fd" stroke="#334155" stroke-width="2"/><text x="690" y="118" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">simulación</text><text x="690" y="146" font-size="14" text-anchor="middle" fill="#0f172a">99,9 %</text>
+<rect x="820" y="80" width="160" height="90" rx="8" fill="#bae6fd" stroke="#334155" stroke-width="2"/><text x="900" y="118" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">almacén</text><text x="900" y="146" font-size="14" text-anchor="middle" fill="#0f172a">99,9 %</text>
+<line x1="172" y1="125" x2="213" y2="125" stroke="#334155" stroke-width="2" marker-end="url(#f)"/>
+<line x1="367" y1="125" x2="408" y2="125" stroke="#334155" stroke-width="2" marker-end="url(#f)"/>
+<line x1="562" y1="125" x2="603" y2="125" stroke="#334155" stroke-width="2" marker-end="url(#f)"/>
+<line x1="777" y1="125" x2="818" y2="125" stroke="#334155" stroke-width="2" marker-end="url(#f)"/>
+<text x="500" y="215" font-size="18" text-anchor="middle" fill="#0f172a">Disponibilidad conjunta = 0,999 elevado a 5 = 0,99501</text>
+<rect x="150" y="250" width="700" height="44" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="170" y="279" font-size="16" font-weight="bold" fill="#0f172a">Servicios en cadena</text><text x="480" y="279" font-size="16" font-weight="bold" fill="#0f172a">Disponibilidad</text><text x="680" y="279" font-size="16" font-weight="bold" fill="#0f172a">Caída al año</text>
+<rect x="150" y="294" width="700" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/><text x="170" y="323" font-size="16" fill="#0f172a">1</text><text x="480" y="323" font-size="16" fill="#0f172a">0,99900</text><text x="680" y="323" font-size="16" fill="#0f172a">526 minutos</text>
+<rect x="150" y="338" width="700" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/><text x="170" y="367" font-size="16" fill="#0f172a">3</text><text x="480" y="367" font-size="16" fill="#0f172a">0,99700</text><text x="680" y="367" font-size="16" fill="#0f172a">1575 minutos</text>
+<rect x="150" y="382" width="700" height="44" fill="#fde68a" stroke="#334155" stroke-width="2"/><text x="170" y="411" font-size="16" fill="#0f172a">5 (esta cadena)</text><text x="480" y="411" font-size="16" fill="#0f172a">0,99501</text><text x="680" y="411" font-size="16" fill="#0f172a">2623 minutos</text>
+<rect x="150" y="426" width="700" height="44" fill="#fecaca" stroke="#334155" stroke-width="2"/><text x="170" y="455" font-size="16" fill="#0f172a">10</text><text x="480" y="455" font-size="16" fill="#0f172a">0,99004</text><text x="680" y="455" font-size="16" fill="#0f172a">5232 minutos</text>
+<text x="500" y="508" font-size="16" text-anchor="middle" fill="#0f172a">Año de 365 días = 525600 minutos. Supone fallos independientes entre servicios.</text>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Tres capas de un experimento: cálculo, datos y presentación</title>
+<desc>Tres cajas en fila. El cálculo contiene funciones puras que producen frecuencias; la capa de datos guarda y lee un archivo CSV; la presentación formatea tablas y barras. Las flechas muestran que la información fluye de izquierda a derecha y que el cálculo no conoce a las otras capas.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cada capa tiene una sola razón para cambiar</text>
+<rect x="30" y="80" width="280" height="270" rx="10" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="170" y="112" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">Cálculo</text>
+<text x="170" y="146" font-size="15" text-anchor="middle" fill="#0f172a">simular, resumir, teóricas</text>
+<text x="170" y="182" font-size="15" text-anchor="middle" fill="#0f172a">Recibe números y</text>
+<text x="170" y="206" font-size="15" text-anchor="middle" fill="#0f172a">devuelve números.</text>
+<text x="170" y="242" font-size="15" text-anchor="middle" fill="#0f172a">No lee archivos, no</text>
+<text x="170" y="266" font-size="15" text-anchor="middle" fill="#0f172a">imprime, no usa reloj</text>
+<text x="170" y="290" font-size="15" text-anchor="middle" fill="#0f172a">ni estado global.</text>
+<text x="170" y="326" font-size="15" text-anchor="middle" fill="#0f172a" font-weight="bold">Cambia si cambia el modelo</text>
+<rect x="360" y="80" width="280" height="270" rx="10" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="500" y="112" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">Datos</text>
+<text x="500" y="146" font-size="15" text-anchor="middle" fill="#0f172a">a_csv, de_csv, huella</text>
+<text x="500" y="182" font-size="15" text-anchor="middle" fill="#0f172a">Convierte resultados</text>
+<text x="500" y="206" font-size="15" text-anchor="middle" fill="#0f172a">en texto y de vuelta.</text>
+<text x="500" y="242" font-size="15" text-anchor="middle" fill="#0f172a">Fija el formato y la</text>
+<text x="500" y="266" font-size="15" text-anchor="middle" fill="#0f172a">huella que permite</text>
+<text x="500" y="290" font-size="15" text-anchor="middle" fill="#0f172a">comparar ejecuciones.</text>
+<text x="500" y="326" font-size="15" text-anchor="middle" fill="#0f172a" font-weight="bold">Cambia si cambia el formato</text>
+<rect x="690" y="80" width="280" height="270" rx="10" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="830" y="112" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">Presentación</text>
+<text x="830" y="146" font-size="15" text-anchor="middle" fill="#0f172a">tabla, barras</text>
+<text x="830" y="182" font-size="15" text-anchor="middle" fill="#0f172a">Decide decimales,</text>
+<text x="830" y="206" font-size="15" text-anchor="middle" fill="#0f172a">columnas y gráficos.</text>
+<text x="830" y="242" font-size="15" text-anchor="middle" fill="#0f172a">No calcula nada que</text>
+<text x="830" y="266" font-size="15" text-anchor="middle" fill="#0f172a">no le hayan entregado.</text>
+<text x="830" y="326" font-size="15" text-anchor="middle" fill="#0f172a" font-weight="bold">Cambia si cambia el lector</text>
+<line x1="312" y1="215" x2="356" y2="215" stroke="#0f172a" stroke-width="3"/>
+<polygon points="358,215 346,209 346,221" fill="#0f172a"/>
+<line x1="642" y1="215" x2="686" y2="215" stroke="#0f172a" stroke-width="3"/>
+<polygon points="688,215 676,209 676,221" fill="#0f172a"/>
+<rect x="120" y="395" width="760" height="120" rx="10" fill="#ffffff" stroke="#475569" stroke-width="2"/>
+<text x="500" y="428" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Regla de dependencia</text>
+<text x="500" y="458" font-size="15" text-anchor="middle" fill="#0f172a">La presentación puede importar datos y cálculo; los datos pueden importar cálculo;</text>
+<text x="500" y="484" font-size="15" text-anchor="middle" fill="#0f172a">el cálculo no importa nada de las otras dos. Así se prueba y se repite sin pantalla ni disco.</text>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Inestabilidad de cada módulo tras limpiar las importaciones</title>
+<desc>Barras horizontales con la inestabilidad I igual a Ce dividido entre Ca más Ce. Simulación 1/2, inferencia 1/2, reportes 1, acceso 0 y almacén 0.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Inestabilidad I = Ce / (Ca + Ce) de cada módulo</text>
+<line x1="260" y1="80" x2="260" y2="400" stroke="#334155" stroke-width="2"/>
+<line x1="260" y1="400" x2="900" y2="400" stroke="#334155" stroke-width="2"/>
+<line x1="580" y1="80" x2="580" y2="400" stroke="#cbd5e1"/><line x1="900" y1="80" x2="900" y2="400" stroke="#cbd5e1"/>
+<text x="260" y="424" font-size="14" text-anchor="middle" fill="#475569">0</text>
+<text x="580" y="424" font-size="14" text-anchor="middle" fill="#475569">0,5</text>
+<text x="900" y="424" font-size="14" text-anchor="middle" fill="#475569">1</text>
+<text x="250" y="120" font-size="16" text-anchor="end" fill="#0f172a">Reportes</text>
+<rect x="260" y="95" width="640" height="38" fill="#f87171"/><text x="890" y="120" font-size="14" text-anchor="end" fill="#0f172a">Ca 0, Ce 3: I = 1</text>
+<text x="250" y="190" font-size="16" text-anchor="end" fill="#0f172a">Inferencia</text>
+<rect x="260" y="165" width="320" height="38" fill="#fbbf24"/><text x="590" y="190" font-size="14" fill="#0f172a">Ca 1, Ce 1: I = 1/2</text>
+<text x="250" y="260" font-size="16" text-anchor="end" fill="#0f172a">Simulación</text>
+<rect x="260" y="235" width="320" height="38" fill="#fbbf24"/><text x="590" y="260" font-size="14" fill="#0f172a">Ca 1, Ce 1: I = 1/2</text>
+<text x="250" y="330" font-size="16" text-anchor="end" fill="#0f172a">Acceso</text>
+<rect x="260" y="305" width="6" height="38" fill="#34d399"/><text x="280" y="330" font-size="14" fill="#0f172a">Ca 1, Ce 0: I = 0</text>
+<text x="250" y="385" font-size="16" text-anchor="end" fill="#0f172a">Almacén</text>
+<rect x="260" y="362" width="6" height="30" fill="#34d399"/><text x="280" y="383" font-size="14" fill="#0f172a">Ca 2, Ce 0: I = 0</text>
+<text x="500" y="470" font-size="16" text-anchor="middle" fill="#0f172a">I cercano a 0: muchos dependen de él y él de pocos; cambia con dificultad.</text>
+<text x="500" y="498" font-size="16" text-anchor="middle" fill="#0f172a">I cercano a 1: depende de muchos y nadie depende de él; cambia con facilidad.</text>
+</svg>

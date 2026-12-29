@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Quorums de escritura y lectura que se solapan</title>
+<desc>Tres réplicas, A, B y C. Una escritura llega a A y B, que guardan la versión 2; C sigue con la versión 1. Una lectura que consulta B y C encuentra a B en común con la escritura y devuelve la versión 2. Con dos réplicas de escritura y dos de lectura sobre tres, siempre hay al menos una réplica en común.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Con N = 3, W = 2 y R = 2 siempre hay una réplica en común</text>
+<rect x="60" y="100" width="240" height="140" rx="10" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="180" y="136" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">Réplica A</text>
+<text x="180" y="170" font-size="16" text-anchor="middle" fill="#0f172a">versión 2</text>
+<text x="180" y="200" font-size="15" text-anchor="middle" fill="#0f172a">recibió la escritura</text>
+<rect x="380" y="100" width="240" height="140" rx="10" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="500" y="136" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">Réplica B</text>
+<text x="500" y="170" font-size="16" text-anchor="middle" fill="#0f172a">versión 2</text>
+<text x="500" y="200" font-size="15" text-anchor="middle" fill="#0f172a">recibió la escritura</text>
+<rect x="700" y="100" width="240" height="140" rx="10" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="820" y="136" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">Réplica C</text>
+<text x="820" y="170" font-size="16" text-anchor="middle" fill="#0f172a">versión 1</text>
+<text x="820" y="200" font-size="15" text-anchor="middle" fill="#0f172a">aún no la recibió</text>
+<rect x="50" y="90" width="580" height="160" rx="14" fill="none" stroke="#16a34a" stroke-width="3" stroke-dasharray="10 6"/>
+<text x="340" y="82" font-size="16" text-anchor="middle" fill="#14532d" font-weight="bold">Quorum de escritura (W = 2)</text>
+<rect x="370" y="290" width="580" height="160" rx="14" fill="none" stroke="#2563eb" stroke-width="3" stroke-dasharray="10 6"/>
+<text x="660" y="282" font-size="16" text-anchor="middle" fill="#1e3a8a" font-weight="bold">Quorum de lectura (R = 2): B y C</text>
+<line x1="500" y1="242" x2="500" y2="330" stroke="#0f172a" stroke-width="3"/>
+<polygon points="500,332 494,320 506,320" fill="#0f172a"/>
+<text x="508" y="322" font-size="15" fill="#0f172a">B en común</text>
+<rect x="400" y="340" width="200" height="90" rx="8" fill="#ffffff" stroke="#475569" stroke-width="2"/>
+<text x="500" y="372" font-size="16" text-anchor="middle" fill="#0f172a">B responde 2</text>
+<text x="500" y="400" font-size="16" text-anchor="middle" fill="#0f172a">C responde 1</text>
+<rect x="720" y="340" width="200" height="90" rx="8" fill="#ffffff" stroke="#475569" stroke-width="2"/>
+<text x="820" y="372" font-size="16" text-anchor="middle" fill="#0f172a">Gana la mayor:</text>
+<text x="820" y="400" font-size="16" text-anchor="middle" fill="#0f172a">devuelve la 2</text>
+<text x="500" y="486" font-size="16" text-anchor="middle" fill="#0f172a">Si W + R es mayor que N, dos conjuntos de réplicas se solapan siempre.</text>
+<text x="500" y="518" font-size="15" text-anchor="middle" fill="#475569">Con W = 1 y R = 1 la lectura puede caer justo en C y devolver la versión 1.</text>
+</svg>

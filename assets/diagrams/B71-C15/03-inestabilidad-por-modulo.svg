@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Inestabilidad de cada módulo</title>
+<desc>Barras horizontales con la inestabilidad de los doce módulos, de cero en utilidades a uno en cli. La inestabilidad es Ce dividido entre Ca más Ce, donde Ca cuenta los módulos que dependen del módulo y Ce los módulos de los que depende.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="34" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Inestabilidad I = Ce / (Ca + Ce)</text>
+<text x="500" y="58" font-size="15" text-anchor="middle" fill="#334155">Ca: quién depende de mí. Ce: de quién dependo yo. Cerca de 0 es estable; cerca de 1 es inestable.</text>
+<line x1="250" y1="72" x2="250" y2="468" stroke="#0f172a" stroke-width="2"/>
+<text x="250" y="490" font-size="14" text-anchor="middle" fill="#0f172a">0</text>
+<text x="550" y="490" font-size="14" text-anchor="middle" fill="#0f172a">0,5</text>
+<text x="850" y="490" font-size="14" text-anchor="middle" fill="#0f172a">1</text>
+<line x1="550" y1="72" x2="550" y2="468" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4 4"/>
+<line x1="850" y1="72" x2="850" y2="468" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="240" y="98" font-size="15" text-anchor="end" fill="#0f172a">utilidades (7, 0)</text>
+<rect x="252" y="80" width="3" height="26" fill="#2563eb"/>
+<text x="240" y="130" font-size="15" text-anchor="end" fill="#0f172a">formato (2, 1)</text>
+<rect x="252" y="112" width="200" height="26" fill="#2563eb"/>
+<text x="240" y="162" font-size="15" text-anchor="end" fill="#0f172a">validacion (2, 1)</text>
+<rect x="252" y="144" width="200" height="26" fill="#2563eb"/>
+<text x="240" y="194" font-size="15" text-anchor="end" fill="#0f172a">config (1, 1)</text>
+<rect x="252" y="176" width="300" height="26" fill="#2563eb"/>
+<text x="240" y="226" font-size="15" text-anchor="end" fill="#0f172a">estadistica (2, 2)</text>
+<rect x="252" y="208" width="300" height="26" fill="#2563eb"/>
+<text x="240" y="258" font-size="15" text-anchor="end" fill="#0f172a">nucleo_aleatorio (1, 1)</text>
+<rect x="252" y="240" width="300" height="26" fill="#2563eb"/>
+<text x="240" y="290" font-size="15" text-anchor="end" fill="#0f172a">registro (1, 1)</text>
+<rect x="252" y="272" width="300" height="26" fill="#2563eb"/>
+<text x="240" y="322" font-size="15" text-anchor="end" fill="#0f172a">calculo (1, 2)</text>
+<rect x="252" y="304" width="400" height="26" fill="#f59e0b"/>
+<text x="240" y="354" font-size="15" text-anchor="end" fill="#0f172a">datos_csv (1, 2)</text>
+<rect x="252" y="336" width="400" height="26" fill="#f59e0b"/>
+<text x="240" y="386" font-size="15" text-anchor="end" fill="#0f172a">grafica (1, 2)</text>
+<rect x="252" y="368" width="400" height="26" fill="#f59e0b"/>
+<text x="240" y="418" font-size="15" text-anchor="end" fill="#0f172a">informe (1, 4)</text>
+<rect x="252" y="400" width="480" height="26" fill="#dc2626"/>
+<text x="240" y="450" font-size="15" text-anchor="end" fill="#0f172a">cli (0, 3)</text>
+<rect x="252" y="432" width="600" height="26" fill="#dc2626"/>
+<text x="500" y="518" font-size="14" text-anchor="middle" fill="#334155">Entre paréntesis, (Ca, Ce). Longitud de cada barra proporcional a I; la de cli equivale a 1.</text>
+<text x="500" y="544" font-size="15" text-anchor="middle" fill="#0f172a">Aviso: estadistica (0,5) depende de calculo (0,67): una arista hacia algo más inestable.</text>
+</svg>

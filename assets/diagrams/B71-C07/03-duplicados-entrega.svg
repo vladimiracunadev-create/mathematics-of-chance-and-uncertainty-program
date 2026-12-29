@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Entrega al menos una vez: 200 eventos, 262 entregas</title>
+<desc>Barras horizontales. Se publican 200 eventos distintos con una probabilidad de repetición de 0,25 por entrega. Hay 262 entregas. Un contador ingenuo cuenta 262; un contador que recuerda los identificadores cuenta 200.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Los reintentos duplican entregas</text>
+<text x="500" y="75" font-size="16" text-anchor="middle" fill="#475569">Probabilidad de repetir una entrega: 0,25; semilla 5</text>
+<text x="250" y="168" font-size="18" text-anchor="end" fill="#0f172a">Eventos publicados</text>
+<rect x="270" y="140" width="500" height="44" fill="#94a3b8" stroke="#334155" stroke-width="1"/>
+<text x="782" y="170" font-size="18" fill="#0f172a">200</text>
+<text x="250" y="258" font-size="18" text-anchor="end" fill="#0f172a">Entregas recibidas</text>
+<rect x="270" y="230" width="655" height="44" fill="#fb923c" stroke="#334155" stroke-width="1"/>
+<text x="937" y="260" font-size="18" fill="#0f172a">262</text>
+<text x="250" y="348" font-size="18" text-anchor="end" fill="#0f172a">Conteo ingenuo</text>
+<rect x="270" y="320" width="655" height="44" fill="#f87171" stroke="#334155" stroke-width="1"/>
+<text x="937" y="350" font-size="18" fill="#0f172a">262</text>
+<text x="250" y="438" font-size="18" text-anchor="end" fill="#0f172a">Conteo con identificador</text>
+<rect x="270" y="410" width="500" height="44" fill="#38bdf8" stroke="#334155" stroke-width="1"/>
+<text x="782" y="440" font-size="18" fill="#0f172a">200</text>
+<text x="500" y="505" font-size="18" text-anchor="middle" fill="#0f172a">62 entregas sobran: el conteo ingenuo se infla un 31 %.</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#475569">Recordar los identificadores ya vistos devuelve la cifra correcta.</text>
+</svg>

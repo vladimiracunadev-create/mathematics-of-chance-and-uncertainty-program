@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Un publicador, un bus y tres oyentes independientes</title>
+<desc>Una simulación publica el evento simulacion_terminada en un bus. El bus lo entrega por separado a tres oyentes: guardar, panel y avisar. El oyente de avisos falla en tres de ocho eventos y los otros dos siguen funcionando.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Quien publica no conoce a quien escucha</text>
+<rect x="40" y="220" width="220" height="110" rx="10" fill="#dbeafe" stroke="#334155" stroke-width="2"/>
+<text x="150" y="265" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Simulación</text>
+<text x="150" y="295" font-size="16" text-anchor="middle" fill="#0f172a">publica un hecho</text>
+<rect x="390" y="200" width="220" height="150" rx="10" fill="#fef9c3" stroke="#334155" stroke-width="2"/>
+<text x="500" y="245" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Bus de eventos</text>
+<text x="500" y="278" font-size="16" text-anchor="middle" fill="#0f172a">registro añadido</text>
+<text x="500" y="302" font-size="16" text-anchor="middle" fill="#0f172a">solo al final</text>
+<text x="500" y="326" font-size="16" text-anchor="middle" fill="#0f172a">8 eventos</text>
+<line x1="260" y1="275" x2="388" y2="275" stroke="#334155" stroke-width="3"/>
+<polygon points="388,275 372,267 372,283" fill="#334155"/>
+<text x="324" y="262" font-size="16" text-anchor="middle" fill="#0f172a">evento</text>
+<rect x="740" y="90" width="220" height="90" rx="10" fill="#dcfce7" stroke="#334155" stroke-width="2"/>
+<text x="850" y="128" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">guardar</text>
+<text x="850" y="156" font-size="16" text-anchor="middle" fill="#0f172a">8 de 8 guardados</text>
+<rect x="740" y="230" width="220" height="90" rx="10" fill="#dcfce7" stroke="#334155" stroke-width="2"/>
+<text x="850" y="268" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">panel</text>
+<text x="850" y="296" font-size="16" text-anchor="middle" fill="#0f172a">8 de 8 contados</text>
+<rect x="740" y="370" width="220" height="90" rx="10" fill="#fee2e2" stroke="#334155" stroke-width="2"/>
+<text x="850" y="408" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">avisar</text>
+<text x="850" y="436" font-size="16" text-anchor="middle" fill="#0f172a">5 de 8; fallan 3</text>
+<line x1="610" y1="250" x2="738" y2="135" stroke="#334155" stroke-width="3"/>
+<polygon points="738,135 720,139 730,151" fill="#334155"/>
+<line x1="610" y1="275" x2="738" y2="275" stroke="#334155" stroke-width="3"/>
+<polygon points="738,275 722,267 722,283" fill="#334155"/>
+<line x1="610" y1="300" x2="738" y2="415" stroke="#334155" stroke-width="3"/>
+<polygon points="738,415 730,399 720,411" fill="#334155"/>
+<text x="500" y="500" font-size="18" text-anchor="middle" fill="#0f172a">El fallo de avisar no detiene a guardar ni al panel.</text>
+<text x="500" y="530" font-size="16" text-anchor="middle" fill="#475569">Cada flecha es una suscripción; añadir un oyente no cambia a la simulación.</text>
+</svg>

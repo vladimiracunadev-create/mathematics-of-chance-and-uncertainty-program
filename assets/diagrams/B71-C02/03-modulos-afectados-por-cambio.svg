@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Módulos afectados por un cambio, antes y después de invertir la dependencia</title>
+<desc>Barras agrupadas para tres cambios. Antes de la inversión: generador 7, experimento 7 y repo_sql 7. Después: generador 6, experimento 5 y repo_sql 1.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Cuántos módulos se enteran de un cambio</text>
+<line x1="250" y1="80" x2="250" y2="430" stroke="#334155" stroke-width="2"/>
+<line x1="250" y1="430" x2="950" y2="430" stroke="#334155" stroke-width="2"/>
+<line x1="390" y1="80" x2="390" y2="430" stroke="#cbd5e1"/><line x1="530" y1="80" x2="530" y2="430" stroke="#cbd5e1"/><line x1="670" y1="80" x2="670" y2="430" stroke="#cbd5e1"/><line x1="810" y1="80" x2="810" y2="430" stroke="#cbd5e1"/><line x1="950" y1="80" x2="950" y2="430" stroke="#cbd5e1"/>
+<text x="250" y="452" font-size="14" text-anchor="middle" fill="#475569">0</text>
+<text x="390" y="452" font-size="14" text-anchor="middle" fill="#475569">2</text>
+<text x="530" y="452" font-size="14" text-anchor="middle" fill="#475569">4</text>
+<text x="670" y="452" font-size="14" text-anchor="middle" fill="#475569">6</text>
+<text x="810" y="452" font-size="14" text-anchor="middle" fill="#475569">8</text>
+<text x="950" y="452" font-size="14" text-anchor="middle" fill="#475569">10</text>
+<text x="600" y="482" font-size="14" text-anchor="middle" fill="#475569">módulos afectados, contando también al propio módulo si está en un ciclo</text>
+<text x="240" y="135" font-size="18" text-anchor="end" fill="#0f172a">cambia generador</text>
+<rect x="250" y="95" width="490" height="34" fill="#f87171"/><text x="750" y="120" font-size="16" fill="#0f172a">7</text>
+<rect x="250" y="135" width="420" height="34" fill="#34d399"/><text x="680" y="160" font-size="16" fill="#0f172a">6</text>
+<text x="240" y="265" font-size="18" text-anchor="end" fill="#0f172a">cambia experimento</text>
+<rect x="250" y="225" width="490" height="34" fill="#f87171"/><text x="750" y="250" font-size="16" fill="#0f172a">7</text>
+<rect x="250" y="265" width="350" height="34" fill="#34d399"/><text x="610" y="290" font-size="16" fill="#0f172a">5</text>
+<text x="240" y="385" font-size="18" text-anchor="end" fill="#0f172a">cambia repo_sql</text>
+<rect x="250" y="345" width="490" height="34" fill="#f87171"/><text x="750" y="370" font-size="16" fill="#0f172a">7</text>
+<rect x="250" y="385" width="70" height="34" fill="#34d399"/><text x="330" y="410" font-size="16" fill="#0f172a">1</text>
+<rect x="780" y="95" width="20" height="20" fill="#f87171"/><text x="808" y="112" font-size="16" fill="#0f172a">antes</text>
+<rect x="780" y="125" width="20" height="20" fill="#34d399"/><text x="808" y="142" font-size="16" fill="#0f172a">después</text>
+<text x="500" y="525" font-size="16" text-anchor="middle" fill="#0f172a">El mayor efecto está en repo_sql: de 7 módulos a 1.</text>
+</svg>

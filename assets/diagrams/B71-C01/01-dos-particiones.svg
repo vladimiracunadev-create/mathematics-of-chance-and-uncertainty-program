@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Dos particiones del mismo laboratorio de simulación</title>
+<desc>A la izquierda, tres módulos por técnica (datos, lógica y presentación) con un ciclo entre datos y lógica. A la derecha, cinco módulos por dominio sin ciclos. Ambos agrupan los mismos doce conceptos y las mismas dieciséis dependencias.</desc>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Los mismos 12 conceptos y 16 dependencias, dos formas de agruparlos</text>
+<text x="230" y="80" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">Por técnica</text>
+<text x="750" y="80" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">Por dominio</text>
+<line x1="500" y1="60" x2="500" y2="520" stroke="#94a3b8" stroke-width="2" stroke-dasharray="6 6"/>
+<rect x="60" y="100" width="340" height="80" rx="8" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="230" y="132" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">Datos</text>
+<text x="230" y="158" font-size="14" text-anchor="middle" fill="#0f172a">Semilla, Muestra, Registro, Archivo...</text>
+<rect x="60" y="250" width="340" height="80" rx="8" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="230" y="282" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">Lógica</text>
+<text x="230" y="308" font-size="14" text-anchor="middle" fill="#0f172a">Experimento, Generador, Estimador, Intervalo</text>
+<rect x="60" y="400" width="340" height="80" rx="8" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="230" y="432" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">Presentación</text>
+<text x="230" y="458" font-size="14" text-anchor="middle" fill="#0f172a">Informe, Grafico</text>
+<line x1="150" y1="250" x2="150" y2="182" stroke="#334155" stroke-width="2" marker-end="url(#f)"/>
+<line x1="310" y1="182" x2="310" y2="248" stroke="#b91c1c" stroke-width="2" marker-end="url(#f)"/>
+<line x1="230" y1="400" x2="230" y2="332" stroke="#334155" stroke-width="2" marker-end="url(#f)"/>
+<text x="140" y="222" font-size="14" text-anchor="end" fill="#0f172a">lógica usa datos</text>
+<text x="320" y="222" font-size="14" fill="#b91c1c">datos usa lógica</text>
+<text x="230" y="508" font-size="16" text-anchor="middle" fill="#0f172a">11 de 16 aristas cruzan; hay ciclo</text>
+<rect x="520" y="100" width="210" height="80" rx="8" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="625" y="130" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">Simulación</text>
+<text x="625" y="153" font-size="14" text-anchor="middle" fill="#0f172a">Experimento, Semilla,</text>
+<text x="625" y="171" font-size="14" text-anchor="middle" fill="#0f172a">Generador, Muestra</text>
+<rect x="770" y="100" width="210" height="80" rx="8" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="875" y="135" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">Inferencia</text>
+<text x="875" y="160" font-size="14" text-anchor="middle" fill="#0f172a">Estimador, Intervalo</text>
+<rect x="770" y="250" width="210" height="80" rx="8" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="875" y="285" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">Reportes</text>
+<text x="875" y="310" font-size="14" text-anchor="middle" fill="#0f172a">Informe, Grafico</text>
+<rect x="520" y="250" width="210" height="80" rx="8" fill="#e9d5ff" stroke="#334155" stroke-width="2"/>
+<text x="625" y="285" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">Almacén</text>
+<text x="625" y="310" font-size="14" text-anchor="middle" fill="#0f172a">Registro, Archivo</text>
+<rect x="770" y="400" width="210" height="80" rx="8" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="875" y="435" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">Acceso</text>
+<text x="875" y="460" font-size="14" text-anchor="middle" fill="#0f172a">Usuario, Permiso</text>
+<line x1="768" y1="140" x2="732" y2="140" stroke="#334155" stroke-width="2" marker-end="url(#f)"/>
+<line x1="875" y1="250" x2="875" y2="182" stroke="#334155" stroke-width="2" marker-end="url(#f)"/>
+<line x1="768" y1="290" x2="732" y2="290" stroke="#334155" stroke-width="2" marker-end="url(#f)"/>
+<line x1="625" y1="182" x2="625" y2="248" stroke="#334155" stroke-width="2" marker-end="url(#f)"/>
+<line x1="875" y1="332" x2="875" y2="398" stroke="#334155" stroke-width="2" marker-end="url(#f)"/>
+<text x="640" y="222" font-size="14" fill="#0f172a">guarda en</text>
+<text x="750" y="508" font-size="16" text-anchor="middle" fill="#0f172a">7 de 16 aristas cruzan; sin ciclos</text>
+</svg>

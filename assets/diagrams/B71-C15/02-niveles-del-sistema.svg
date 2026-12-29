@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Siete niveles de un sistema sin ciclos</title>
+<desc>Siete bandas horizontales numeradas de 0 a 6 con los módulos de cada nivel. El nivel 0 contiene utilidades y el nivel 6 contiene cli. Cada módulo depende solo de módulos de niveles inferiores.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Nivel = camino más largo hasta un módulo sin dependencias</text>
+<rect x="40" y="58" width="920" height="58" fill="#fecaca" stroke="#334155" stroke-width="1"/>
+<text x="60" y="94" font-size="17" fill="#0f172a" font-weight="bold">Nivel 6</text>
+<text x="200" y="94" font-size="17" fill="#0f172a">cli</text>
+<rect x="40" y="116" width="920" height="58" fill="#fde68a" stroke="#334155" stroke-width="1"/>
+<text x="60" y="152" font-size="17" fill="#0f172a" font-weight="bold">Nivel 5</text>
+<text x="200" y="152" font-size="17" fill="#0f172a">informe</text>
+<rect x="40" y="174" width="920" height="58" fill="#fef9c3" stroke="#334155" stroke-width="1"/>
+<text x="60" y="210" font-size="17" fill="#0f172a" font-weight="bold">Nivel 4</text>
+<text x="200" y="210" font-size="17" fill="#0f172a">grafica</text>
+<rect x="40" y="232" width="920" height="58" fill="#dcfce7" stroke="#334155" stroke-width="1"/>
+<text x="60" y="268" font-size="17" fill="#0f172a" font-weight="bold">Nivel 3</text>
+<text x="200" y="268" font-size="17" fill="#0f172a">estadistica</text>
+<rect x="40" y="290" width="920" height="58" fill="#cffafe" stroke="#334155" stroke-width="1"/>
+<text x="60" y="326" font-size="17" fill="#0f172a" font-weight="bold">Nivel 2</text>
+<text x="200" y="326" font-size="17" fill="#0f172a">calculo · config · datos_csv</text>
+<rect x="40" y="348" width="920" height="58" fill="#dbeafe" stroke="#334155" stroke-width="1"/>
+<text x="60" y="384" font-size="17" fill="#0f172a" font-weight="bold">Nivel 1</text>
+<text x="200" y="384" font-size="17" fill="#0f172a">formato · nucleo_aleatorio · registro · validacion</text>
+<rect x="40" y="406" width="920" height="58" fill="#e0e7ff" stroke="#334155" stroke-width="1"/>
+<text x="60" y="442" font-size="17" fill="#0f172a" font-weight="bold">Nivel 0</text>
+<text x="200" y="442" font-size="17" fill="#0f172a">utilidades</text>
+<text x="500" y="494" font-size="16" text-anchor="middle" fill="#0f172a">Una flecha de dependencia siempre baja: de un nivel alto a uno más bajo.</text>
+<text x="500" y="522" font-size="15" text-anchor="middle" fill="#475569">Un ciclo haría imposible asignar niveles: cada módulo del ciclo estaría por encima de otro.</text>
+</svg>

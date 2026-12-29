@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Costo esperado de migrar de golpe o por pasos</title>
+<desc>Barras para probabilidades de fallo por componente de 0,01, 0,05 y 0,10 con diez componentes. De golpe cuesta 12,11, 23,40 y 47,36 unidades; por pasos cuesta 10,20, 11,05 y 12,22.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Los pasos pequeños limitan lo que cuesta cada fallo</text>
+<line x1="100" y1="470" x2="940" y2="470" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="470" x2="100" y2="90" stroke="#334155" stroke-width="2"/>
+<text x="90" y="476" font-size="16" text-anchor="end" fill="#0f172a">0</text>
+<text x="90" y="286" font-size="16" text-anchor="end" fill="#0f172a">25</text>
+<text x="90" y="100" font-size="16" text-anchor="end" fill="#0f172a">50</text>
+<line x1="100" y1="280" x2="940" y2="280" stroke="#cbd5e1" stroke-dasharray="5 5"/>
+<rect x="150" y="378" width="80" height="92" fill="#f59e0b" stroke="#334155"/>
+<text x="190" y="368" font-size="17" text-anchor="middle" fill="#0f172a">12,11</text>
+<rect x="240" y="392" width="80" height="78" fill="#38bdf8" stroke="#334155"/>
+<text x="280" y="382" font-size="17" text-anchor="middle" fill="#0f172a">10,20</text>
+<text x="235" y="497" font-size="18" text-anchor="middle" fill="#0f172a">p = 0,01</text>
+<rect x="400" y="292" width="80" height="178" fill="#f59e0b" stroke="#334155"/>
+<text x="440" y="282" font-size="17" text-anchor="middle" fill="#0f172a">23,40</text>
+<rect x="490" y="386" width="80" height="84" fill="#38bdf8" stroke="#334155"/>
+<text x="530" y="376" font-size="17" text-anchor="middle" fill="#0f172a">11,05</text>
+<text x="485" y="497" font-size="18" text-anchor="middle" fill="#0f172a">p = 0,05</text>
+<rect x="650" y="110" width="80" height="360" fill="#f59e0b" stroke="#334155"/>
+<text x="690" y="100" font-size="17" text-anchor="middle" fill="#0f172a">47,36</text>
+<rect x="740" y="377" width="80" height="93" fill="#38bdf8" stroke="#334155"/>
+<text x="780" y="367" font-size="17" text-anchor="middle" fill="#0f172a">12,22</text>
+<text x="735" y="497" font-size="18" text-anchor="middle" fill="#0f172a">p = 0,10</text>
+<rect x="150" y="130" width="22" height="22" fill="#f59e0b" stroke="#334155"/>
+<text x="182" y="148" font-size="17" fill="#0f172a">todo de golpe</text>
+<rect x="150" y="165" width="22" height="22" fill="#38bdf8" stroke="#334155"/>
+<text x="182" y="183" font-size="17" fill="#0f172a">un componente por vez</text>
+<text x="500" y="535" font-size="17" text-anchor="middle" fill="#0f172a">Diez componentes; cada fallo obliga a deshacer y repetir; unidades inventadas</text>
+</svg>

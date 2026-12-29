@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Probabilidad exacta de leer un dato obsoleto según N, W y R</title>
+<desc>Ocho barras horizontales con la probabilidad de que una lectura no vea la última escritura. Con tres réplicas: 0,667 para W=1 y R=1; 0,333 para W=2 y R=1; 0,333 para W=1 y R=2; 0 para W=2 y R=2. Con cinco réplicas: 0,8 para W=1 y R=1; 0,3 para W=2 y R=2; 0 para W=3 y R=3; 0,1 para W=3 y R=2.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Probabilidad de que una lectura no vea la última escritura</text>
+<line x1="280" y1="62" x2="280" y2="470" stroke="#0f172a" stroke-width="2"/>
+<text x="268" y="102" font-size="16" text-anchor="end" fill="#0f172a">N=3, W=1, R=1</text>
+<rect x="282" y="82" width="533" height="30" fill="#ef4444" stroke="#0f172a"/>
+<text x="825" y="104" font-size="16" fill="#0f172a" font-weight="bold">0,667</text>
+<text x="268" y="152" font-size="16" text-anchor="end" fill="#0f172a">N=3, W=2, R=1</text>
+<rect x="282" y="132" width="267" height="30" fill="#f59e0b" stroke="#0f172a"/>
+<text x="559" y="154" font-size="16" fill="#0f172a" font-weight="bold">0,333</text>
+<text x="268" y="202" font-size="16" text-anchor="end" fill="#0f172a">N=3, W=1, R=2</text>
+<rect x="282" y="182" width="267" height="30" fill="#f59e0b" stroke="#0f172a"/>
+<text x="559" y="204" font-size="16" fill="#0f172a" font-weight="bold">0,333</text>
+<text x="268" y="252" font-size="16" text-anchor="end" fill="#0f172a">N=3, W=2, R=2</text>
+<rect x="282" y="232" width="3" height="30" fill="#22c55e"/>
+<text x="295" y="254" font-size="16" fill="#0f172a" font-weight="bold">0 (W + R &gt; N)</text>
+<text x="268" y="302" font-size="16" text-anchor="end" fill="#0f172a">N=5, W=1, R=1</text>
+<rect x="282" y="282" width="640" height="30" fill="#ef4444" stroke="#0f172a"/>
+<text x="680" y="304" font-size="16" text-anchor="middle" fill="#ffffff" font-weight="bold">0,800</text>
+<text x="268" y="352" font-size="16" text-anchor="end" fill="#0f172a">N=5, W=2, R=2</text>
+<rect x="282" y="332" width="240" height="30" fill="#f59e0b" stroke="#0f172a"/>
+<text x="532" y="354" font-size="16" fill="#0f172a" font-weight="bold">0,300</text>
+<text x="268" y="402" font-size="16" text-anchor="end" fill="#0f172a">N=5, W=3, R=3</text>
+<rect x="282" y="382" width="3" height="30" fill="#22c55e"/>
+<text x="295" y="404" font-size="16" fill="#0f172a" font-weight="bold">0 (W + R &gt; N)</text>
+<text x="268" y="452" font-size="16" text-anchor="end" fill="#0f172a">N=5, W=3, R=2</text>
+<rect x="282" y="432" width="80" height="30" fill="#84cc16" stroke="#0f172a"/>
+<text x="372" y="454" font-size="16" fill="#0f172a" font-weight="bold">0,100</text>
+<text x="500" y="500" font-size="16" text-anchor="middle" fill="#0f172a">Fórmula exacta: C(N-W, R) dividido entre C(N, R), con la escritura en W réplicas al azar.</text>
+<text x="500" y="530" font-size="15" text-anchor="middle" fill="#475569">Longitud de la barra proporcional a la probabilidad; 0,8 equivale a 640 píxeles.</text>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Ocho cambios de contrato y su nivel de versión</title>
+<desc>Tabla de ocho cambios de ejemplo. Cada fila indica si el cambio rompe a clientes antiguos y qué número de versión semántica sube: menor para cambios compatibles con novedad y mayor para incompatibles.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Ocho cambios sobre el contrato v1 y su clasificación</text>
+<rect x="30" y="64" width="940" height="38" fill="#cbd5e1" stroke="#334155" stroke-width="1"/>
+<text x="46" y="89" font-size="16" fill="#0f172a" font-weight="bold">Cambio</text>
+<text x="640" y="89" font-size="16" fill="#0f172a" font-weight="bold">¿Rompe?</text>
+<text x="790" y="89" font-size="16" fill="#0f172a" font-weight="bold">Sube</text>
+<rect x="30" y="102" width="940" height="46" fill="#dcfce7" stroke="#334155" stroke-width="1"/>
+<text x="46" y="131" font-size="16" fill="#0f172a">C1 añadir campo opcional a la respuesta</text>
+<text x="640" y="131" font-size="16" fill="#0f172a">No</text>
+<text x="790" y="131" font-size="16" fill="#0f172a">menor (1.1.0)</text>
+<rect x="30" y="148" width="940" height="46" fill="#fee2e2" stroke="#334155" stroke-width="1"/>
+<text x="46" y="177" font-size="16" fill="#0f172a">C2 añadir campo obligatorio a la petición</text>
+<text x="640" y="177" font-size="16" fill="#0f172a">Sí</text>
+<text x="790" y="177" font-size="16" fill="#0f172a">mayor (2.0.0)</text>
+<rect x="30" y="194" width="940" height="46" fill="#dcfce7" stroke="#334155" stroke-width="1"/>
+<text x="46" y="223" font-size="16" fill="#0f172a">C3 añadir campo opcional a la petición</text>
+<text x="640" y="223" font-size="16" fill="#0f172a">No</text>
+<text x="790" y="223" font-size="16" fill="#0f172a">menor (1.1.0)</text>
+<rect x="30" y="240" width="940" height="46" fill="#fee2e2" stroke="#334155" stroke-width="1"/>
+<text x="46" y="269" font-size="16" fill="#0f172a">C4 quitar «ensayos» de la respuesta</text>
+<text x="640" y="269" font-size="16" fill="#0f172a">Sí</text>
+<text x="790" y="269" font-size="16" fill="#0f172a">mayor (2.0.0)</text>
+<rect x="30" y="286" width="940" height="46" fill="#fee2e2" stroke="#334155" stroke-width="1"/>
+<text x="46" y="315" font-size="16" fill="#0f172a">C5 «media» pasa de número a texto</text>
+<text x="640" y="315" font-size="16" fill="#0f172a">Sí</text>
+<text x="790" y="315" font-size="16" fill="#0f172a">mayor (2.0.0)</text>
+<rect x="30" y="332" width="940" height="46" fill="#fee2e2" stroke="#334155" stroke-width="1"/>
+<text x="46" y="361" font-size="16" fill="#0f172a">C6 «id» pasa a opcional en la respuesta</text>
+<text x="640" y="361" font-size="16" fill="#0f172a">Sí</text>
+<text x="790" y="361" font-size="16" fill="#0f172a">mayor (2.0.0)</text>
+<rect x="30" y="378" width="940" height="46" fill="#fee2e2" stroke="#334155" stroke-width="1"/>
+<text x="46" y="407" font-size="16" fill="#0f172a">C7 «modo» pasa a obligatorio en la petición</text>
+<text x="640" y="407" font-size="16" fill="#0f172a">Sí</text>
+<text x="790" y="407" font-size="16" fill="#0f172a">mayor (2.0.0)</text>
+<rect x="30" y="424" width="940" height="46" fill="#fee2e2" stroke="#334155" stroke-width="1"/>
+<text x="46" y="453" font-size="16" fill="#0f172a">C8 renombrar «media» a «promedio»</text>
+<text x="640" y="453" font-size="16" fill="#0f172a">Sí</text>
+<text x="790" y="453" font-size="16" fill="#0f172a">mayor (2.0.0)</text>
+<text x="500" y="505" font-size="15" text-anchor="middle" fill="#475569">Aviso: C1 figura como compatible, pero rompe a 3 de 10 clientes que no toleran campos extra.</text>
+<text x="500" y="531" font-size="15" text-anchor="middle" fill="#475569">La compatibilidad formal y la compatibilidad real pueden no coincidir.</text>
+</svg>

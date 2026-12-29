@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Superficie de ataque de una arquitectura ficticia</title>
+<desc>Grafo de nueve componentes. Dos entradas, un usuario anónimo y un administrador remoto, llegan a dos activos, la base de datos y el almacén de resultados, por once pasos. Cada flecha lleva la probabilidad de que el paso no esté bloqueado.</desc>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#334155"/></marker></defs>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La superficie de ataque es un grafo con probabilidades en las flechas</text>
+<rect x="30" y="70" width="150" height="60" rx="8" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="105" y="107" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">anónimo</text>
+<rect x="230" y="70" width="150" height="60" rx="8" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+<text x="305" y="107" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">balanceador</text>
+<rect x="430" y="70" width="150" height="60" rx="8" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+<text x="505" y="107" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">api</text>
+<rect x="630" y="70" width="150" height="60" rx="8" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+<text x="705" y="107" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">cálculo</text>
+<rect x="830" y="70" width="140" height="60" rx="8" fill="#fef9c3" stroke="#334155" stroke-width="3"/>
+<text x="900" y="107" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">almacén</text>
+<rect x="630" y="200" width="150" height="60" rx="8" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+<text x="705" y="237" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">cola</text>
+<rect x="830" y="330" width="140" height="60" rx="8" fill="#fef9c3" stroke="#334155" stroke-width="3"/>
+<text x="900" y="367" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">base de datos</text>
+<rect x="30" y="460" width="150" height="60" rx="8" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="105" y="490" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">administrador</text>
+<text x="105" y="510" font-size="16" text-anchor="middle" fill="#0f172a">remoto</text>
+<rect x="430" y="460" width="150" height="60" rx="8" fill="#dcfce7" stroke="#334155" stroke-width="2"/>
+<text x="505" y="497" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">panel</text>
+<line x1="182" y1="100" x2="228" y2="100" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<text x="205" y="88" font-size="16" text-anchor="middle" fill="#0f172a">1,0</text>
+<line x1="382" y1="100" x2="428" y2="100" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<text x="405" y="88" font-size="16" text-anchor="middle" fill="#0f172a">0,9</text>
+<line x1="582" y1="100" x2="628" y2="100" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<text x="605" y="88" font-size="16" text-anchor="middle" fill="#0f172a">0,5</text>
+<line x1="782" y1="100" x2="828" y2="100" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<text x="805" y="88" font-size="16" text-anchor="middle" fill="#0f172a">0,6</text>
+<line x1="560" y1="132" x2="640" y2="198" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<text x="580" y="185" font-size="16" text-anchor="middle" fill="#0f172a">0,5</text>
+<line x1="705" y1="198" x2="705" y2="132" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<text x="735" y="170" font-size="16" text-anchor="middle" fill="#0f172a">0,8</text>
+<path d="M 470 132 L 470 360 L 828 360" fill="none" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<text x="540" y="350" font-size="16" text-anchor="middle" fill="#0f172a">0,3</text>
+<line x1="770" y1="132" x2="860" y2="328" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<text x="838" y="232" font-size="16" text-anchor="start" fill="#0f172a">0,4</text>
+<line x1="182" y1="490" x2="428" y2="490" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<text x="305" y="478" font-size="16" text-anchor="middle" fill="#0f172a">0,2</text>
+<path d="M 582 500 L 900 500 L 900 392" fill="none" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<text x="740" y="520" font-size="16" text-anchor="middle" fill="#0f172a">0,7</text>
+<path d="M 582 475 L 990 475 L 990 100 L 972 100" fill="none" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<text x="975" y="300" font-size="16" text-anchor="end" fill="#0f172a">0,7</text>
+<text x="500" y="552" font-size="16" text-anchor="middle" fill="#0f172a">El número de cada flecha es la probabilidad de que el paso no esté bloqueado; los activos tienen borde grueso</text>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Estados de un cortacircuitos y su efecto</title>
+<desc>Tres estados: cerrado, abierto y semiabierto. Cinco fallos seguidos pasan de cerrado a abierto. Tras diez tramos pasa a semiabierto y deja pasar una petición de prueba; si falla vuelve a abierto y si funciona vuelve a cerrado. Con la dependencia caída 40 tramos, solo 8 peticiones la alcanzan, frente a 40 sin cortacircuitos.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un cortacircuitos deja de insistir contra lo que no responde</text>
+<rect x="40" y="110" width="220" height="110" rx="10" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="150" y="150" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">Cerrado</text>
+<text x="150" y="180" font-size="15" text-anchor="middle" fill="#0f172a">Las peticiones pasan</text>
+<text x="150" y="202" font-size="15" text-anchor="middle" fill="#0f172a">y se cuentan los fallos</text>
+<rect x="390" y="110" width="220" height="110" rx="10" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="500" y="150" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">Abierto</text>
+<text x="500" y="180" font-size="15" text-anchor="middle" fill="#0f172a">Se rechaza al instante,</text>
+<text x="500" y="202" font-size="15" text-anchor="middle" fill="#0f172a">sin llamar</text>
+<rect x="740" y="110" width="220" height="110" rx="10" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="850" y="150" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">Semiabierto</text>
+<text x="850" y="180" font-size="15" text-anchor="middle" fill="#0f172a">Pasa una sola</text>
+<text x="850" y="202" font-size="15" text-anchor="middle" fill="#0f172a">petición de prueba</text>
+<line x1="262" y1="150" x2="386" y2="150" stroke="#0f172a" stroke-width="3"/>
+<polygon points="388,150 376,144 376,156" fill="#0f172a"/>
+<text x="324" y="138" font-size="14" text-anchor="middle" fill="#0f172a">5 fallos</text>
+<line x1="612" y1="150" x2="736" y2="150" stroke="#0f172a" stroke-width="3"/>
+<polygon points="738,150 726,144 726,156" fill="#0f172a"/>
+<text x="674" y="138" font-size="14" text-anchor="middle" fill="#0f172a">pasan 10 tramos</text>
+<polyline points="850,222 850,270 500,270 500,224" fill="none" stroke="#dc2626" stroke-width="3"/>
+<polygon points="500,222 494,234 506,234" fill="#dc2626"/>
+<text x="675" y="262" font-size="14" text-anchor="middle" fill="#b91c1c">la prueba falla</text>
+<polyline points="850,222 850,320 150,320 150,224" fill="none" stroke="#16a34a" stroke-width="3"/>
+<polygon points="150,222 144,234 156,234" fill="#16a34a"/>
+<text x="500" y="312" font-size="14" text-anchor="middle" fill="#14532d">la prueba funciona: vuelve a cerrado</text>
+<rect x="100" y="360" width="800" height="140" rx="10" fill="#ffffff" stroke="#475569" stroke-width="2"/>
+<text x="500" y="392" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Dependencia caída durante 40 tramos, 100 tramos en total</text>
+<text x="500" y="424" font-size="16" text-anchor="middle" fill="#0f172a">Sin cortacircuitos: 40 peticiones contra lo caído; primer éxito en el tramo 60.</text>
+<text x="500" y="452" font-size="16" text-anchor="middle" fill="#0f172a">Con cortacircuitos: 8 contra lo caído y 36 rechazadas al instante;</text>
+<text x="500" y="478" font-size="16" text-anchor="middle" fill="#0f172a">primer éxito en el tramo 64, cuatro tramos después de la recuperación.</text>
+<text x="500" y="530" font-size="15" text-anchor="middle" fill="#475569">Se ahorra carga y espera a costa de tardar algo más en notar la recuperación.</text>
+</svg>

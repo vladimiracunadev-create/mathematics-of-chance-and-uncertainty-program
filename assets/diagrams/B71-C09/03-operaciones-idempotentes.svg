@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Operaciones idempotentes y no idempotentes</title>
+<desc>Dos columnas. A la izquierda, operaciones idempotentes: poner a 5, tomar el máximo con 2, método HTTP PUT, DELETE y GET. A la derecha, no idempotentes: sumar 10 y el método POST; con una clave de idempotencia se vuelven seguras de repetir.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Aplicarla dos veces, ¿da lo mismo que una?</text>
+<rect x="40" y="80" width="430" height="60" rx="10" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="255" y="119" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Idempotentes: f(f(x)) = f(x)</text>
+<rect x="530" y="80" width="430" height="60" rx="10" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="745" y="119" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">No idempotentes</text>
+<rect x="40" y="160" width="430" height="64" fill="#ffffff" stroke="#334155" stroke-width="1"/>
+<text x="255" y="188" font-size="18" text-anchor="middle" fill="#0f172a">poner el valor en 5</text>
+<text x="255" y="212" font-size="16" text-anchor="middle" fill="#475569">repetirlo deja 5</text>
+<rect x="530" y="160" width="430" height="64" fill="#ffffff" stroke="#334155" stroke-width="1"/>
+<text x="745" y="188" font-size="18" text-anchor="middle" fill="#0f172a">sumar 10 al saldo</text>
+<text x="745" y="212" font-size="16" text-anchor="middle" fill="#475569">repetirlo suma 20</text>
+<rect x="40" y="232" width="430" height="64" fill="#ffffff" stroke="#334155" stroke-width="1"/>
+<text x="255" y="260" font-size="18" text-anchor="middle" fill="#0f172a">tomar el máximo con 2</text>
+<text x="255" y="284" font-size="16" text-anchor="middle" fill="#475569">repetirlo no cambia nada</text>
+<rect x="530" y="232" width="430" height="64" fill="#ffffff" stroke="#334155" stroke-width="1"/>
+<text x="745" y="260" font-size="18" text-anchor="middle" fill="#0f172a">añadir un elemento a una lista</text>
+<text x="745" y="284" font-size="16" text-anchor="middle" fill="#475569">repetirlo lo duplica</text>
+<rect x="40" y="304" width="430" height="64" fill="#ffffff" stroke="#334155" stroke-width="1"/>
+<text x="255" y="332" font-size="18" text-anchor="middle" fill="#0f172a">HTTP PUT y DELETE</text>
+<text x="255" y="356" font-size="16" text-anchor="middle" fill="#475569">definidos así en RFC 9110</text>
+<rect x="530" y="304" width="430" height="64" fill="#ffffff" stroke="#334155" stroke-width="1"/>
+<text x="745" y="332" font-size="18" text-anchor="middle" fill="#0f172a">HTTP POST</text>
+<text x="745" y="356" font-size="16" text-anchor="middle" fill="#475569">no lo es por definición</text>
+<rect x="40" y="376" width="430" height="64" fill="#ffffff" stroke="#334155" stroke-width="1"/>
+<text x="255" y="404" font-size="18" text-anchor="middle" fill="#0f172a">GET: consultar</text>
+<text x="255" y="428" font-size="16" text-anchor="middle" fill="#475569">además es seguro: no cambia nada</text>
+<rect x="530" y="376" width="430" height="64" rx="0" fill="#fef9c3" stroke="#334155" stroke-width="1"/>
+<text x="745" y="404" font-size="18" text-anchor="middle" fill="#0f172a">Remedio: añadir una clave</text>
+<text x="745" y="428" font-size="16" text-anchor="middle" fill="#475569">y recordar las ya procesadas</text>
+<text x="500" y="490" font-size="18" text-anchor="middle" fill="#0f172a">Con clave guardada, hasta «sumar 10» se puede reintentar sin riesgo.</text>
+<text x="500" y="525" font-size="16" text-anchor="middle" fill="#475569">Idempotente no significa que la respuesta sea idéntica, sino que el efecto es el mismo.</text>
+</svg>

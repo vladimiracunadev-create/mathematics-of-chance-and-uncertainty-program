@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Registro de eventos con productores y proyecciones</title>
+<desc>Un productor añade eventos numerados a un registro que solo crece. Dos consumidores leen el registro y construyen cada uno su propia proyección: un resumen por experimento y un contador de cierres. El estado se obtiene aplicando los eventos en orden.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">El registro es la fuente; el estado se deduce de él</text>
+<rect x="30" y="170" width="200" height="150" rx="10" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="130" y="205" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Productor</text>
+<text x="130" y="236" font-size="15" text-anchor="middle" fill="#0f172a">Anota hechos:</text>
+<text x="130" y="260" font-size="15" text-anchor="middle" fill="#0f172a">creado, ensayo,</text>
+<text x="130" y="284" font-size="15" text-anchor="middle" fill="#0f172a">cerrado</text>
+<line x1="232" y1="245" x2="296" y2="245" stroke="#0f172a" stroke-width="3"/>
+<polygon points="298,245 286,239 286,251" fill="#0f172a"/>
+<rect x="300" y="110" width="320" height="270" rx="10" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="460" y="144" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Registro de eventos</text>
+<text x="460" y="168" font-size="15" text-anchor="middle" fill="#0f172a">Solo se añade; nunca se edita</text>
+<rect x="320" y="190" width="280" height="30" fill="#ffffff" stroke="#475569"/>
+<text x="460" y="211" font-size="15" text-anchor="middle" fill="#0f172a">1 creado E0</text>
+<rect x="320" y="220" width="280" height="30" fill="#ffffff" stroke="#475569"/>
+<text x="460" y="241" font-size="15" text-anchor="middle" fill="#0f172a">6 ensayo E0 valor 6</text>
+<rect x="320" y="250" width="280" height="30" fill="#ffffff" stroke="#475569"/>
+<text x="460" y="271" font-size="15" text-anchor="middle" fill="#0f172a">7 ensayo E1 valor 4</text>
+<rect x="320" y="280" width="280" height="30" fill="#ffffff" stroke="#475569"/>
+<text x="460" y="301" font-size="15" text-anchor="middle" fill="#0f172a">... hasta el evento 1000</text>
+<text x="460" y="344" font-size="15" text-anchor="middle" fill="#0f172a">Cada evento: id, clave, secuencia</text>
+<line x1="622" y1="200" x2="716" y2="150" stroke="#0f172a" stroke-width="3"/>
+<polygon points="718,149 706,148 712,159" fill="#0f172a"/>
+<line x1="622" y1="290" x2="716" y2="340" stroke="#0f172a" stroke-width="3"/>
+<polygon points="718,341 712,331 706,342" fill="#0f172a"/>
+<rect x="720" y="90" width="250" height="120" rx="10" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="845" y="122" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Proyección A</text>
+<text x="845" y="150" font-size="15" text-anchor="middle" fill="#0f172a">Resumen por experimento:</text>
+<text x="845" y="174" font-size="15" text-anchor="middle" fill="#0f172a">cuántos ensayos y qué media</text>
+<rect x="720" y="280" width="250" height="120" rx="10" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="845" y="312" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Proyección B</text>
+<text x="845" y="340" font-size="15" text-anchor="middle" fill="#0f172a">Panel de cierres:</text>
+<text x="845" y="364" font-size="15" text-anchor="middle" fill="#0f172a">cuáles siguen abiertos</text>
+<text x="500" y="440" font-size="16" text-anchor="middle" fill="#0f172a">Estado = aplicar los eventos, en orden, a un estado inicial vacío.</text>
+<text x="500" y="468" font-size="16" text-anchor="middle" fill="#0f172a">Reproducir los 1000 eventos dos veces da el mismo estado; una instantánea acorta el recorrido.</text>
+<text x="500" y="520" font-size="15" text-anchor="middle" fill="#475569">El productor no sabe cuántos consumidores hay ni qué hace cada uno.</text>
+</svg>

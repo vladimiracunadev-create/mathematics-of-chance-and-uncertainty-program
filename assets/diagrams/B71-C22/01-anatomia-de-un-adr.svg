@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Anatomía de un registro de decisión de arquitectura</title>
+<desc>Una ficha con siete campos: título, estado, contexto, decisión, alternativas, consecuencias y condición de revisión. A la derecha, el ciclo de estados: propuesta, aceptada y luego sustituida u obsoleta.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un ADR es una ficha corta con la razón escrita</text>
+<rect x="30" y="70" width="560" height="450" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<rect x="45" y="85" width="530" height="48" fill="#bae6fd" stroke="#334155"/>
+<text x="310" y="116" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">Título: una decisión, en una frase</text>
+<rect x="45" y="138" width="530" height="48" fill="#e0f2fe" stroke="#334155"/>
+<text x="310" y="169" font-size="18" text-anchor="middle" fill="#0f172a">Estado: propuesta, aceptada, sustituida</text>
+<rect x="45" y="191" width="530" height="48" fill="#dcfce7" stroke="#334155"/>
+<text x="310" y="222" font-size="18" text-anchor="middle" fill="#0f172a">Contexto: fuerzas, requisitos y restricciones</text>
+<rect x="45" y="244" width="530" height="48" fill="#fef9c3" stroke="#334155"/>
+<text x="310" y="275" font-size="18" text-anchor="middle" fill="#0f172a">Decisión: lo que se hará</text>
+<rect x="45" y="297" width="530" height="48" fill="#fce7f3" stroke="#334155"/>
+<text x="310" y="328" font-size="18" text-anchor="middle" fill="#0f172a">Alternativas: lo que se descartó y por qué</text>
+<rect x="45" y="350" width="530" height="48" fill="#ffedd5" stroke="#334155"/>
+<text x="310" y="381" font-size="18" text-anchor="middle" fill="#0f172a">Consecuencias: ventajas, costos y riesgos</text>
+<rect x="45" y="403" width="530" height="48" fill="#e2e8f0" stroke="#334155"/>
+<text x="310" y="434" font-size="18" text-anchor="middle" fill="#0f172a">Revisión: qué evidencia haría cambiarla</text>
+<text x="310" y="490" font-size="16" text-anchor="middle" fill="#334155">se guarda junto al código y no se borra</text>
+<rect x="650" y="110" width="300" height="70" rx="10" fill="#fef9c3" stroke="#334155" stroke-width="2"/>
+<text x="800" y="153" font-size="21" text-anchor="middle" fill="#0f172a" font-weight="bold">Propuesta</text>
+<rect x="650" y="240" width="300" height="70" rx="10" fill="#dcfce7" stroke="#334155" stroke-width="2"/>
+<text x="800" y="283" font-size="21" text-anchor="middle" fill="#0f172a" font-weight="bold">Aceptada</text>
+<rect x="650" y="370" width="300" height="70" rx="10" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="800" y="413" font-size="21" text-anchor="middle" fill="#0f172a" font-weight="bold">Sustituida u obsoleta</text>
+<line x1="800" y1="182" x2="800" y2="238" stroke="#334155" stroke-width="3"/>
+<line x1="800" y1="312" x2="800" y2="368" stroke="#334155" stroke-width="3"/>
+<text x="880" y="215" font-size="16" text-anchor="middle" fill="#0f172a">se revisa</text>
+<text x="885" y="345" font-size="16" text-anchor="middle" fill="#0f172a">cambia el contexto</text>
+<text x="800" y="480" font-size="16" text-anchor="middle" fill="#334155">el ADR nuevo enlaza al viejo</text>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Reintento tras perder la confirmación</title>
+<desc>Diagrama de secuencia entre un cliente y una cuenta. El cliente envía la orden orden-7, la cuenta la aplica y responde, pero la confirmación se pierde. El cliente reintenta con la misma clave. Sin clave la cuenta suma otra vez; con clave devuelve la respuesta guardada.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Si se pierde la confirmación, el cliente reintenta</text>
+<rect x="80" y="80" width="200" height="50" rx="8" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="180" y="112" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Cliente</text>
+<rect x="720" y="80" width="200" height="50" rx="8" fill="#fed7aa" stroke="#334155" stroke-width="2"/>
+<text x="820" y="112" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Cuenta</text>
+<line x1="180" y1="130" x2="180" y2="440" stroke="#64748b" stroke-width="2" stroke-dasharray="6 6"/>
+<line x1="820" y1="130" x2="820" y2="440" stroke="#64748b" stroke-width="2" stroke-dasharray="6 6"/>
+<line x1="180" y1="170" x2="816" y2="170" stroke="#334155" stroke-width="3"/>
+<polygon points="816,170 800,162 800,178" fill="#334155"/>
+<text x="500" y="160" font-size="18" text-anchor="middle" fill="#0f172a">1. abonar 10, clave orden-7</text>
+<text x="830" y="205" font-size="16" fill="#0f172a">aplica: saldo +10</text>
+<line x1="820" y1="235" x2="540" y2="235" stroke="#dc2626" stroke-width="3" stroke-dasharray="10 6"/>
+<text x="500" y="228" font-size="18" text-anchor="middle" fill="#b91c1c">2. confirmación perdida</text>
+<text x="500" y="262" font-size="16" text-anchor="middle" fill="#475569">el cliente no sabe si la orden llegó</text>
+<line x1="180" y1="310" x2="816" y2="310" stroke="#334155" stroke-width="3"/>
+<polygon points="816,310 800,302 800,318" fill="#334155"/>
+<text x="500" y="300" font-size="18" text-anchor="middle" fill="#0f172a">3. reintento: abonar 10, clave orden-7</text>
+<rect x="560" y="345" width="400" height="60" rx="8" fill="#fee2e2" stroke="#334155" stroke-width="1"/>
+<text x="760" y="372" font-size="16" text-anchor="middle" fill="#0f172a">sin clave: suma otros 10</text>
+<text x="760" y="394" font-size="16" text-anchor="middle" fill="#0f172a">saldo +20 por una sola orden</text>
+<rect x="560" y="415" width="400" height="60" rx="8" fill="#dcfce7" stroke="#334155" stroke-width="1"/>
+<text x="760" y="442" font-size="16" text-anchor="middle" fill="#0f172a">con clave: reconoce orden-7</text>
+<text x="760" y="464" font-size="16" text-anchor="middle" fill="#0f172a">devuelve la respuesta guardada, saldo +10</text>
+<text x="500" y="520" font-size="18" text-anchor="middle" fill="#0f172a">Reintentar es seguro solo si repetir la orden no cambia el resultado.</text>
+</svg>

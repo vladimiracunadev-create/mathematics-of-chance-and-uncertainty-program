@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Mil órdenes con confirmaciones perdidas: saldo con y sin clave</title>
+<desc>Barras horizontales. Con probabilidad 0,2 de perder la confirmación, mil órdenes de 10 créditos generan 1286 envíos. Sin clave se aplican 1286 y el saldo es 12860. Con clave se aplican 1000 y el saldo es 10000.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La clave devuelve la cuenta exacta</text>
+<text x="500" y="75" font-size="16" text-anchor="middle" fill="#475569">1000 órdenes de 10 créditos; probabilidad de perder la confirmación: 0,2; semilla 9</text>
+<text x="250" y="168" font-size="18" text-anchor="end" fill="#0f172a">Órdenes distintas</text>
+<rect x="270" y="140" width="500" height="44" fill="#94a3b8" stroke="#334155" stroke-width="1"/>
+<text x="782" y="170" font-size="18" fill="#0f172a">1000</text>
+<text x="250" y="258" font-size="18" text-anchor="end" fill="#0f172a">Envíos realizados</text>
+<rect x="270" y="230" width="643" height="44" fill="#fb923c" stroke="#334155" stroke-width="1"/>
+<text x="925" y="260" font-size="18" fill="#0f172a">1286</text>
+<text x="250" y="348" font-size="18" text-anchor="end" fill="#0f172a">Aplicadas sin clave</text>
+<rect x="270" y="320" width="643" height="44" fill="#f87171" stroke="#334155" stroke-width="1"/>
+<text x="925" y="350" font-size="18" fill="#0f172a">1286</text>
+<text x="250" y="438" font-size="18" text-anchor="end" fill="#0f172a">Aplicadas con clave</text>
+<rect x="270" y="410" width="500" height="44" fill="#38bdf8" stroke="#334155" stroke-width="1"/>
+<text x="782" y="440" font-size="18" fill="#0f172a">1000</text>
+<text x="500" y="500" font-size="18" text-anchor="middle" fill="#0f172a">Saldo sin clave: 12860. Saldo con clave: 10000. Sobran 2860 créditos.</text>
+<text x="500" y="530" font-size="16" text-anchor="middle" fill="#475569">Los 286 envíos repetidos aumentan el saldo un 28,6 %.</text>
+</svg>

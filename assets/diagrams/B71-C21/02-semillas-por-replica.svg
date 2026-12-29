@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Semilla por réplica frente a generador compartido</title>
+<desc>A la izquierda, una semilla maestra deriva por hash una semilla independiente para cada réplica, de modo que el orden no importa y las huellas coinciden. A la derecha, un único generador compartido entrega números según el orden de llegada y las huellas difieren entre orden directo e inverso.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Una semilla por réplica hace irrelevante el orden</text>
+<rect x="30" y="70" width="450" height="430" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="255" y="105" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Semilla derivada por réplica</text>
+<rect x="140" y="130" width="230" height="50" rx="6" fill="#bae6fd" stroke="#334155"/>
+<text x="255" y="162" font-size="18" text-anchor="middle" fill="#0f172a">semilla maestra 2024</text>
+<line x1="180" y1="182" x2="100" y2="250" stroke="#334155" stroke-width="2"/>
+<line x1="255" y1="182" x2="255" y2="250" stroke="#334155" stroke-width="2"/>
+<line x1="330" y1="182" x2="410" y2="250" stroke="#334155" stroke-width="2"/>
+<rect x="45" y="250" width="110" height="60" rx="6" fill="#dcfce7" stroke="#334155"/>
+<text x="100" y="275" font-size="17" text-anchor="middle" fill="#0f172a">réplica 0</text>
+<text x="100" y="298" font-size="16" text-anchor="middle" fill="#0f172a">hash(2024:0)</text>
+<rect x="200" y="250" width="110" height="60" rx="6" fill="#dcfce7" stroke="#334155"/>
+<text x="255" y="275" font-size="17" text-anchor="middle" fill="#0f172a">réplica 1</text>
+<text x="255" y="298" font-size="16" text-anchor="middle" fill="#0f172a">hash(2024:1)</text>
+<rect x="355" y="250" width="110" height="60" rx="6" fill="#dcfce7" stroke="#334155"/>
+<text x="410" y="275" font-size="17" text-anchor="middle" fill="#0f172a">réplica 2</text>
+<text x="410" y="298" font-size="16" text-anchor="middle" fill="#0f172a">hash(2024:2)</text>
+<text x="255" y="360" font-size="18" text-anchor="middle" fill="#0f172a">cada réplica usa su propia secuencia</text>
+<text x="255" y="395" font-size="18" text-anchor="middle" fill="#0f172a">orden directo: a97810c67714</text>
+<text x="255" y="425" font-size="18" text-anchor="middle" fill="#0f172a">orden inverso: a97810c67714</text>
+<text x="255" y="470" font-size="18" text-anchor="middle" fill="#15803d" font-weight="bold">iguales</text>
+<rect x="520" y="70" width="450" height="430" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="745" y="105" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Un generador compartido</text>
+<rect x="630" y="130" width="230" height="50" rx="6" fill="#fecaca" stroke="#334155"/>
+<text x="745" y="162" font-size="18" text-anchor="middle" fill="#0f172a">un solo generador</text>
+<line x1="745" y1="182" x2="745" y2="215" stroke="#334155" stroke-width="2"/>
+<rect x="560" y="215" width="370" height="95" rx="6" fill="#fef9c3" stroke="#334155"/>
+<text x="745" y="248" font-size="17" text-anchor="middle" fill="#0f172a">la réplica que llega primero</text>
+<text x="745" y="274" font-size="17" text-anchor="middle" fill="#0f172a">consume los primeros números;</text>
+<text x="745" y="298" font-size="17" text-anchor="middle" fill="#0f172a">el reparto cambia con el orden</text>
+<text x="745" y="360" font-size="18" text-anchor="middle" fill="#0f172a">el resultado depende del reparto</text>
+<text x="745" y="395" font-size="18" text-anchor="middle" fill="#0f172a">orden directo: 2743cd2a7b5e</text>
+<text x="745" y="425" font-size="18" text-anchor="middle" fill="#0f172a">orden inverso: b55210b1ad01</text>
+<text x="745" y="470" font-size="18" text-anchor="middle" fill="#b91c1c" font-weight="bold">distintas</text>
+</svg>

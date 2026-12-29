@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cuatro capas y los cuatro tipos de dependencia</title>
+<desc>Cuatro capas apiladas: presentación, aplicación, dominio e infraestructura. A la derecha, una tabla de recuento de las 14 dependencias del laboratorio: 7 a la capa inmediata, 3 con salto, 3 dentro de la misma capa y 1 hacia arriba.</desc>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker>
+<marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b91c1c"/></marker></defs>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Las 14 dependencias del laboratorio, clasificadas por capa</text>
+<rect x="40" y="70" width="460" height="90" rx="8" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="60" y="100" font-size="18" font-weight="bold" fill="#0f172a">0. Presentación</text>
+<text x="60" y="132" font-size="16" fill="#0f172a">web_ui, cli</text>
+<rect x="40" y="190" width="460" height="90" rx="8" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="60" y="220" font-size="18" font-weight="bold" fill="#0f172a">1. Aplicación</text>
+<text x="60" y="252" font-size="16" fill="#0f172a">caso_correr, caso_informe</text>
+<rect x="40" y="310" width="460" height="90" rx="8" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="60" y="340" font-size="18" font-weight="bold" fill="#0f172a">2. Dominio</text>
+<text x="60" y="372" font-size="16" fill="#0f172a">experimento, generador, estimador</text>
+<rect x="40" y="430" width="460" height="90" rx="8" fill="#e9d5ff" stroke="#334155" stroke-width="2"/>
+<text x="60" y="460" font-size="18" font-weight="bold" fill="#0f172a">3. Infraestructura</text>
+<text x="60" y="492" font-size="16" fill="#0f172a">repo_sql, archivo_csv, reloj</text>
+<line x1="440" y1="162" x2="440" y2="188" stroke="#334155" stroke-width="2" marker-end="url(#f)"/>
+<line x1="440" y1="282" x2="440" y2="308" stroke="#334155" stroke-width="2" marker-end="url(#f)"/>
+<line x1="440" y1="402" x2="440" y2="428" stroke="#334155" stroke-width="2" marker-end="url(#f)"/>
+<line x1="300" y1="428" x2="300" y2="402" stroke="#b91c1c" stroke-width="2" marker-end="url(#r)"/>
+<text x="290" y="418" font-size="14" text-anchor="end" fill="#b91c1c">hacia arriba</text>
+<rect x="540" y="90" width="430" height="50" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="560" y="122" font-size="18" font-weight="bold" fill="#0f172a">Tipo de arista</text>
+<text x="940" y="122" font-size="18" text-anchor="end" font-weight="bold" fill="#0f172a">Cuántas</text>
+<rect x="540" y="140" width="430" height="50" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="560" y="172" font-size="16" fill="#0f172a">A la capa inmediata inferior</text>
+<text x="940" y="172" font-size="18" text-anchor="end" fill="#0f172a">7</text>
+<rect x="540" y="190" width="430" height="50" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="560" y="222" font-size="16" fill="#0f172a">Con salto de dos o más capas</text>
+<text x="940" y="222" font-size="18" text-anchor="end" fill="#0f172a">3</text>
+<rect x="540" y="240" width="430" height="50" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="560" y="272" font-size="16" fill="#0f172a">Dentro de la misma capa</text>
+<text x="940" y="272" font-size="18" text-anchor="end" fill="#0f172a">3</text>
+<rect x="540" y="290" width="430" height="50" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="560" y="322" font-size="16" fill="#0f172a">Hacia una capa superior</text>
+<text x="940" y="322" font-size="18" text-anchor="end" fill="#0f172a">1</text>
+<text x="755" y="385" font-size="16" text-anchor="middle" fill="#0f172a">Capas estrictas: solo 7 de 14 son legales.</text>
+<text x="755" y="412" font-size="16" text-anchor="middle" fill="#0f172a">Capas relajadas: 10 de 14 (7 + 3).</text>
+<text x="755" y="439" font-size="16" text-anchor="middle" fill="#0f172a">La flecha hacia arriba cierra un ciclo.</text>
+</svg>

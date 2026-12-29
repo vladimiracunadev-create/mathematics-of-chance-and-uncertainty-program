@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Paginación por desplazamiento frente a paginación por cursor</title>
+<desc>Dos filas de tres bloques: lectura con offset, donde la segunda página repite tres filas tras llegar tres filas nuevas, y lectura con cursor, donde no hay repetidas. Cada bloque indica los identificadores que contiene.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Leer 25 filas en páginas de 10 mientras llegan 3 filas nuevas</text>
+<text x="40" y="95" font-size="18" font-weight="bold" fill="#0f172a">Con desplazamiento (offset)</text>
+<rect x="40" y="110" width="300" height="90" rx="6" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="190" y="142" font-size="16" text-anchor="middle" font-weight="bold" fill="#0f172a">Página 1: offset 0</text>
+<text x="190" y="172" font-size="16" text-anchor="middle" fill="#0f172a">ids 25 a 16</text>
+<rect x="350" y="110" width="360" height="90" rx="6" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="530" y="142" font-size="16" text-anchor="middle" font-weight="bold" fill="#0f172a">Página 2: offset 10</text>
+<text x="530" y="172" font-size="16" text-anchor="middle" fill="#0f172a">ids 18 a 9 (repite 18, 17, 16)</text>
+<rect x="720" y="110" width="240" height="90" rx="6" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="840" y="142" font-size="16" text-anchor="middle" font-weight="bold" fill="#0f172a">Página 3: offset 20</text>
+<text x="840" y="172" font-size="16" text-anchor="middle" fill="#0f172a">ids 8 a 1</text>
+<text x="40" y="228" font-size="16" fill="#0f172a">Total leído: 28 filas, 25 distintas, 3 repetidas.</text>
+<text x="40" y="300" font-size="18" font-weight="bold" fill="#0f172a">Con cursor (después del último id visto)</text>
+<rect x="40" y="315" width="300" height="90" rx="6" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="190" y="347" font-size="16" text-anchor="middle" font-weight="bold" fill="#0f172a">Página 1: sin cursor</text>
+<text x="190" y="377" font-size="16" text-anchor="middle" fill="#0f172a">ids 25 a 16</text>
+<rect x="350" y="315" width="300" height="90" rx="6" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="500" y="347" font-size="16" text-anchor="middle" font-weight="bold" fill="#0f172a">Página 2: antes de 16</text>
+<text x="500" y="377" font-size="16" text-anchor="middle" fill="#0f172a">ids 15 a 6</text>
+<rect x="660" y="315" width="300" height="90" rx="6" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="810" y="347" font-size="16" text-anchor="middle" font-weight="bold" fill="#0f172a">Página 3: antes de 6</text>
+<text x="810" y="377" font-size="16" text-anchor="middle" fill="#0f172a">ids 5 a 1</text>
+<text x="40" y="433" font-size="16" fill="#0f172a">Total leído: 25 filas, 25 distintas, 0 repetidas.</text>
+<text x="500" y="490" font-size="16" text-anchor="middle" fill="#0f172a">Las filas 26, 27 y 28 llegaron después de la página 1: el cursor no las muestra en esta lectura.</text>
+<text x="500" y="518" font-size="16" text-anchor="middle" fill="#0f172a">Eso es coherente con la lectura iniciada; se verán al empezar otra.</text>
+</svg>

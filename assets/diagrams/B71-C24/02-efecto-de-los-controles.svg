@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Probabilidad de alcanzar cada activo tras añadir controles de diseño</title>
+<desc>Barras agrupadas para cuatro etapas del diseño. Base de datos: 0,524, 0,357, 0,167 y 0,167. Almacén: 0,465, 0,465, 0,465 y 0,194. Cada control reduce solo el activo cuyo camino toca.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cada control protege solo el camino que corta</text>
+<line x1="100" y1="440" x2="960" y2="440" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="440" x2="100" y2="80" stroke="#334155" stroke-width="2"/>
+<text x="90" y="446" font-size="16" text-anchor="end" fill="#0f172a">0</text>
+<text x="90" y="266" font-size="16" text-anchor="end" fill="#0f172a">0,5</text>
+<text x="90" y="90" font-size="16" text-anchor="end" fill="#0f172a">1,0</text>
+<line x1="100" y1="260" x2="960" y2="260" stroke="#cbd5e1" stroke-dasharray="5 5"/>
+<rect x="130" y="241" width="70" height="199" fill="#f59e0b" stroke="#334155"/>
+<text x="165" y="231" font-size="17" text-anchor="middle" fill="#0f172a">0,524</text>
+<rect x="205" y="263" width="70" height="177" fill="#38bdf8" stroke="#334155"/>
+<text x="240" y="253" font-size="17" text-anchor="middle" fill="#0f172a">0,465</text>
+<text x="202" y="467" font-size="16" text-anchor="middle" fill="#0f172a">diseño inicial</text>
+<rect x="340" y="305" width="70" height="135" fill="#f59e0b" stroke="#334155"/>
+<text x="375" y="295" font-size="17" text-anchor="middle" fill="#0f172a">0,357</text>
+<rect x="415" y="263" width="70" height="177" fill="#38bdf8" stroke="#334155"/>
+<text x="450" y="253" font-size="17" text-anchor="middle" fill="#0f172a">0,465</text>
+<text x="412" y="467" font-size="16" text-anchor="middle" fill="#0f172a">sin api a base</text>
+<rect x="550" y="376" width="70" height="64" fill="#f59e0b" stroke="#334155"/>
+<text x="585" y="366" font-size="17" text-anchor="middle" fill="#0f172a">0,167</text>
+<rect x="625" y="263" width="70" height="177" fill="#38bdf8" stroke="#334155"/>
+<text x="660" y="253" font-size="17" text-anchor="middle" fill="#0f172a">0,465</text>
+<text x="622" y="467" font-size="16" text-anchor="middle" fill="#0f172a">cálculo a base 0,05</text>
+<rect x="760" y="376" width="70" height="64" fill="#f59e0b" stroke="#334155"/>
+<text x="795" y="366" font-size="17" text-anchor="middle" fill="#0f172a">0,167</text>
+<rect x="835" y="366" width="70" height="74" fill="#38bdf8" stroke="#334155"/>
+<text x="870" y="356" font-size="17" text-anchor="middle" fill="#0f172a">0,194</text>
+<text x="832" y="467" font-size="16" text-anchor="middle" fill="#0f172a">cálculo a almacén 0,1</text>
+<rect x="130" y="110" width="22" height="22" fill="#f59e0b" stroke="#334155"/>
+<text x="162" y="128" font-size="17" fill="#0f172a">base de datos</text>
+<rect x="130" y="145" width="22" height="22" fill="#38bdf8" stroke="#334155"/>
+<text x="162" y="163" font-size="17" fill="#0f172a">almacén de resultados</text>
+<text x="530" y="520" font-size="17" text-anchor="middle" fill="#0f172a">Cada etapa añade un control a las anteriores; probabilidades exactas del modelo</text>
+</svg>
