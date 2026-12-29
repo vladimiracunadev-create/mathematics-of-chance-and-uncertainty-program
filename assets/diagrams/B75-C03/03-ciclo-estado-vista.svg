@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Ciclo de estado, vista y evento</title>
+<desc>Ciclo de cuatro cajas: el estado describe la pantalla, la vista se dibuja desde el estado, el usuario produce un evento, y una función pura calcula un estado nuevo. Abajo, la tabla de acciones del cuestionario del laboratorio.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un cuestionario como ciclo de estado</text>
+<rect x="60" y="90" width="240" height="90" rx="8" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="180" y="127" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Estado</text>
+<text x="180" y="155" font-size="16" text-anchor="middle" fill="#0f172a">respuestas, aciertos</text>
+<rect x="380" y="90" width="240" height="90" rx="8" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+<text x="500" y="127" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Vista</text>
+<text x="500" y="155" font-size="16" text-anchor="middle" fill="#0f172a">el HTML que se dibuja</text>
+<rect x="700" y="90" width="240" height="90" rx="8" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="820" y="127" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Evento</text>
+<text x="820" y="155" font-size="16" text-anchor="middle" fill="#0f172a">clic o tecla de la persona</text>
+<rect x="380" y="230" width="240" height="90" rx="8" fill="#dcfce7" stroke="#334155" stroke-width="2"/>
+<text x="500" y="267" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Reductor</text>
+<text x="500" y="295" font-size="16" text-anchor="middle" fill="#0f172a">(estado, acción) → estado</text>
+<g stroke="#334155" stroke-width="3" fill="none"><path d="M300 135 L374 135"/><path d="M620 135 L694 135"/><path d="M820 180 L820 275 L626 275"/><path d="M374 275 L180 275 L180 186"/></g>
+<rect x="40" y="360" width="920" height="46" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="60" y="390" font-size="18" fill="#0f172a" font-weight="bold">Acción del laboratorio</text>
+<text x="560" y="390" font-size="18" fill="#0f172a" font-weight="bold">Respuestas guardadas tras aplicarla</text>
+<g stroke="#334155" stroke-width="1"><rect x="40" y="406" width="920" height="36" fill="#fff"/><rect x="40" y="442" width="920" height="36" fill="#f1f5f9"/><rect x="40" y="478" width="920" height="36" fill="#fff"/></g>
+<g font-size="16" fill="#0f172a">
+<text x="60" y="430">responder 1-b, 2-c y 3-c (tres acciones)</text><text x="560" y="430">1, 2 y 3</text>
+<text x="60" y="466">responder 2-a: reemplaza la respuesta de la 2</text><text x="560" y="466">3 (no crece)</text>
+<text x="60" y="502">corregir</text><text x="560" y="502">3; aciertos: 3 de 3</text>
+</g>
+</svg>

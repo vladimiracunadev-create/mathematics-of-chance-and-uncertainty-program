@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Tubería de indexado de un texto</title>
+<desc>Cuatro etapas de izquierda a derecha: texto original, tokenización, normalización sin tildes ni mayúsculas y descarte de palabras vacías; debajo, el resultado alimenta un índice invertido y la misma tubería se aplica a la consulta.</desc>
+<rect width="1000" height="560" fill="#f7f4ec"/>
+<defs><marker id="f" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#555"/></marker></defs>
+<text x="500" y="44" font-size="24" text-anchor="middle" fill="#2b2b2b" font-weight="bold">De un texto a términos que se pueden buscar</text>
+<text x="500" y="74" font-size="15" text-anchor="middle" fill="#555">Ejemplo con la frase ficticia «Búsqueda local: un índice invertido»</text>
+<rect x="30" y="110" width="210" height="190" rx="12" fill="#ffe9c9" stroke="#c9730a" stroke-width="2"/>
+<text x="135" y="142" font-size="17" text-anchor="middle" fill="#222" font-weight="bold">1. Texto</text>
+<text x="135" y="184" font-size="15" text-anchor="middle" fill="#333">Búsqueda local:</text>
+<text x="135" y="208" font-size="15" text-anchor="middle" fill="#333">un índice</text>
+<text x="135" y="232" font-size="15" text-anchor="middle" fill="#333">invertido</text>
+<text x="135" y="276" font-size="14" text-anchor="middle" fill="#666">cadena sin procesar</text>
+<rect x="280" y="110" width="210" height="190" rx="12" fill="#d6ecf5" stroke="#2a7fa5" stroke-width="2"/>
+<text x="385" y="142" font-size="17" text-anchor="middle" fill="#222" font-weight="bold">2. Tokenizar</text>
+<text x="385" y="178" font-size="15" text-anchor="middle" fill="#333">Búsqueda</text>
+<text x="385" y="200" font-size="15" text-anchor="middle" fill="#333">local · un</text>
+<text x="385" y="222" font-size="15" text-anchor="middle" fill="#333">índice</text>
+<text x="385" y="244" font-size="15" text-anchor="middle" fill="#333">invertido</text>
+<text x="385" y="276" font-size="14" text-anchor="middle" fill="#666">se cortan las palabras</text>
+<rect x="530" y="110" width="210" height="190" rx="12" fill="#e3f1dc" stroke="#4a8f2f" stroke-width="2"/>
+<text x="635" y="142" font-size="17" text-anchor="middle" fill="#222" font-weight="bold">3. Normalizar</text>
+<text x="635" y="178" font-size="15" text-anchor="middle" fill="#333">busqueda</text>
+<text x="635" y="200" font-size="15" text-anchor="middle" fill="#333">local · un</text>
+<text x="635" y="222" font-size="15" text-anchor="middle" fill="#333">indice</text>
+<text x="635" y="244" font-size="15" text-anchor="middle" fill="#333">invertido</text>
+<text x="635" y="276" font-size="14" text-anchor="middle" fill="#666">sin tildes ni mayúsculas</text>
+<rect x="780" y="110" width="190" height="190" rx="12" fill="#eadcf5" stroke="#7a4fa5" stroke-width="2"/>
+<text x="875" y="142" font-size="17" text-anchor="middle" fill="#222" font-weight="bold">4. Filtrar</text>
+<text x="875" y="178" font-size="15" text-anchor="middle" fill="#333">busqueda</text>
+<text x="875" y="200" font-size="15" text-anchor="middle" fill="#333">local</text>
+<text x="875" y="222" font-size="15" text-anchor="middle" fill="#333">indice</text>
+<text x="875" y="244" font-size="15" text-anchor="middle" fill="#333">invertido</text>
+<text x="875" y="276" font-size="14" text-anchor="middle" fill="#666">«un» se descarta</text>
+<path d="M242 205 L278 205" stroke="#555" stroke-width="2" marker-end="url(#f)"/>
+<path d="M492 205 L528 205" stroke="#555" stroke-width="2" marker-end="url(#f)"/>
+<path d="M742 205 L778 205" stroke="#555" stroke-width="2" marker-end="url(#f)"/>
+<path d="M875 302 L875 358" stroke="#555" stroke-width="2" marker-end="url(#f)"/>
+<rect x="560" y="360" width="410" height="150" rx="12" fill="#fde2e2" stroke="#b03a3a" stroke-width="2"/>
+<text x="765" y="392" font-size="17" text-anchor="middle" fill="#222" font-weight="bold">Índice invertido</text>
+<text x="765" y="426" font-size="15" text-anchor="middle" fill="#333">busqueda → clase 5</text>
+<text x="765" y="450" font-size="15" text-anchor="middle" fill="#333">local → clase 5</text>
+<text x="765" y="474" font-size="15" text-anchor="middle" fill="#333">indice → clase 5 · invertido → clase 5</text>
+<rect x="30" y="360" width="470" height="150" rx="12" fill="#ffffff" stroke="#888" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="265" y="392" font-size="17" text-anchor="middle" fill="#222" font-weight="bold">La consulta pasa por la misma tubería</text>
+<text x="265" y="426" font-size="15" text-anchor="middle" fill="#333">«Búsqueda» tecleada por la persona</text>
+<text x="265" y="450" font-size="15" text-anchor="middle" fill="#333">se convierte en «busqueda» y coincide</text>
+<text x="265" y="474" font-size="15" text-anchor="middle" fill="#333">con el término guardado en el índice</text>
+<path d="M502 435 L558 435" stroke="#555" stroke-width="2" marker-end="url(#f)"/>
+</svg>

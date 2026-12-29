@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Modelo de caja con contenido de 300 px</title>
+<desc>Rectángulos anidados: margen de 10 px, borde de 2 px, relleno de 20 px y contenido de 300 px. A la derecha, los anchos totales de 364 px con content-box y 320 px con border-box.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Todo elemento es una caja con cuatro capas</text>
+<rect x="40" y="80" width="520" height="400" fill="#fef3c7" stroke="#334155" stroke-width="2" stroke-dasharray="8 4"/>
+<text x="60" y="108" font-size="16" fill="#0f172a">margen 10 px (fuera del elemento)</text>
+<rect x="80" y="130" width="440" height="320" fill="#fecaca" stroke="#334155" stroke-width="4"/>
+<text x="100" y="158" font-size="16" fill="#0f172a">borde 2 px</text>
+<rect x="110" y="170" width="380" height="250" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="130" y="198" font-size="16" fill="#0f172a">relleno 20 px</text>
+<rect x="150" y="215" width="300" height="160" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="300" y="285" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">contenido</text>
+<text x="300" y="315" font-size="18" text-anchor="middle" fill="#0f172a">width: 300 px</text>
+<rect x="600" y="100" width="360" height="170" rx="8" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="780" y="135" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">content-box</text>
+<text x="780" y="170" font-size="16" text-anchor="middle" fill="#0f172a">300 + 2 × (20 + 2 + 10)</text>
+<text x="780" y="205" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">364 px</text>
+<text x="780" y="245" font-size="16" text-anchor="middle" fill="#0f172a">tres cajas: 1092 px, no caben en 1000</text>
+<rect x="600" y="300" width="360" height="170" rx="8" fill="#dcfce7" stroke="#334155" stroke-width="2"/>
+<text x="780" y="335" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">border-box</text>
+<text x="780" y="370" font-size="16" text-anchor="middle" fill="#0f172a">300 + 2 × 10 (solo el margen)</text>
+<text x="780" y="405" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">320 px</text>
+<text x="780" y="445" font-size="16" text-anchor="middle" fill="#0f172a">el ancho declarado ya incluye todo</text>
+<text x="300" y="515" font-size="16" text-anchor="middle" fill="#475569">Dibujo no proporcional al tamaño real.</text>
+</svg>

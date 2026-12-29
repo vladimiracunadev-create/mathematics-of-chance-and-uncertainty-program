@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cómo decide la cascada qué regla gana</title>
+<desc>Tres reglas CSS compiten por el color de un párrafo. Se comparan primero por especificidad y, si empatan, por orden de aparición. Gana la regla p.nota, con color azul.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La cascada: primero especificidad, luego orden</text>
+<text x="500" y="86" font-size="18" text-anchor="middle" fill="#0f172a">Elemento: &lt;p class="nota"&gt;</text>
+<rect x="60" y="110" width="280" height="90" rx="8" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="200" y="145" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">p</text>
+<text x="200" y="175" font-size="16" text-anchor="middle" fill="#0f172a">color negro · (0,0,1)</text>
+<rect x="360" y="110" width="280" height="90" rx="8" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="145" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">.nota</text>
+<text x="500" y="175" font-size="16" text-anchor="middle" fill="#0f172a">color gris · (0,1,0)</text>
+<rect x="660" y="110" width="280" height="90" rx="8" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="800" y="145" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">p.nota</text>
+<text x="800" y="175" font-size="16" text-anchor="middle" fill="#0f172a">color azul · (0,1,1)</text>
+<g stroke="#334155" stroke-width="2" fill="none"><path d="M200 200 L200 250"/><path d="M500 200 L500 250"/><path d="M800 200 L800 250"/></g>
+<rect x="60" y="250" width="880" height="70" rx="8" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+<text x="500" y="282" font-size="18" text-anchor="middle" fill="#0f172a">Paso 1: comparar (ids, clases, elementos) de izquierda a derecha</text>
+<text x="500" y="306" font-size="16" text-anchor="middle" fill="#0f172a">(0,1,1) supera a (0,1,0) y a (0,0,1): no hace falta mirar el orden</text>
+<rect x="60" y="350" width="880" height="70" rx="8" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="500" y="382" font-size="18" text-anchor="middle" fill="#0f172a">Paso 2, solo si hay empate: gana la declaración que aparece después</text>
+<text x="500" y="406" font-size="16" text-anchor="middle" fill="#0f172a">Si .nota aparece dos veces, vale la última, como el verde del laboratorio</text>
+<rect x="260" y="450" width="480" height="70" rx="8" fill="#dcfce7" stroke="#334155" stroke-width="2"/>
+<text x="500" y="492" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Resultado en el laboratorio: azul</text>
+</svg>

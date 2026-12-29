@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Orden del documento y orden de tabulación de una página ficticia</title>
+<desc>A la izquierda, diez elementos en el orden del documento, tres de ellos marcados como excluidos del tabulador: un div con clic, un botón deshabilitado y un enlace con tabindex negativo. A la derecha, el orden real de tabulación en siete pasos, que empieza por el enlace de contacto porque tiene un tabindex positivo.</desc>
+<rect width="1000" height="560" fill="#f7f4ec"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#2b2b2b" font-weight="bold">Dónde para el tabulador y en qué orden</text>
+<text x="240" y="76" font-size="16" text-anchor="middle" fill="#2a7fa5" font-weight="bold">Orden del documento</text>
+<text x="760" y="76" font-size="16" text-anchor="middle" fill="#4a8f2f" font-weight="bold">Orden de la tecla Tab</text>
+<rect x="30" y="90" width="420" height="36" rx="6" fill="#d6ecf5" stroke="#2a7fa5" stroke-width="2"/><text x="44" y="114" font-size="14" fill="#222">e1 · enlace «Saltar al contenido»</text>
+<rect x="30" y="132" width="420" height="36" rx="6" fill="#d6ecf5" stroke="#2a7fa5" stroke-width="2"/><text x="44" y="156" font-size="14" fill="#222">e2 · enlace «Inicio»</text>
+<rect x="30" y="174" width="420" height="36" rx="6" fill="#d6ecf5" stroke="#2a7fa5" stroke-width="2"/><text x="44" y="198" font-size="14" fill="#222">e3 · botón con aria-label «Abrir menú»</text>
+<rect x="30" y="216" width="420" height="36" rx="6" fill="#d6ecf5" stroke="#2a7fa5" stroke-width="2"/><text x="44" y="240" font-size="14" fill="#222">e4 · campo de búsqueda «Buscar clases»</text>
+<rect x="30" y="258" width="420" height="36" rx="6" fill="#fde2e2" stroke="#b03a3a" stroke-width="2" stroke-dasharray="6 4"/><text x="44" y="282" font-size="14" fill="#222">e5 · div con clic «Cerrar aviso» (sin foco)</text>
+<rect x="30" y="300" width="420" height="36" rx="6" fill="#d6ecf5" stroke="#2a7fa5" stroke-width="2"/><text x="44" y="324" font-size="14" fill="#222">e6 · botón sin texto ni etiqueta</text>
+<rect x="30" y="342" width="420" height="36" rx="6" fill="#ffe9c9" stroke="#c9730a" stroke-width="3"/><text x="44" y="366" font-size="14" fill="#222">e7 · enlace «Contacto» con tabindex 3</text>
+<rect x="30" y="384" width="420" height="36" rx="6" fill="#fde2e2" stroke="#b03a3a" stroke-width="2" stroke-dasharray="6 4"/><text x="44" y="408" font-size="14" fill="#222">e8 · botón «Enviar» deshabilitado</text>
+<rect x="30" y="426" width="420" height="36" rx="6" fill="#fde2e2" stroke="#b03a3a" stroke-width="2" stroke-dasharray="6 4"/><text x="44" y="450" font-size="14" fill="#222">e9 · enlace con tabindex -1</text>
+<rect x="30" y="468" width="420" height="36" rx="6" fill="#d6ecf5" stroke="#2a7fa5" stroke-width="2"/><text x="44" y="492" font-size="14" fill="#222">e10 · campo con aria-labelledby «Correo»</text>
+<rect x="530" y="90" width="440" height="40" rx="6" fill="#ffe9c9" stroke="#c9730a" stroke-width="3"/><text x="544" y="116" font-size="15" fill="#222">1 · e7 Contacto (tabindex positivo: va primero)</text>
+<rect x="530" y="140" width="440" height="40" rx="6" fill="#e3f1dc" stroke="#4a8f2f" stroke-width="2"/><text x="544" y="166" font-size="15" fill="#222">2 · e1 Saltar al contenido</text>
+<rect x="530" y="190" width="440" height="40" rx="6" fill="#e3f1dc" stroke="#4a8f2f" stroke-width="2"/><text x="544" y="216" font-size="15" fill="#222">3 · e2 Inicio</text>
+<rect x="530" y="240" width="440" height="40" rx="6" fill="#e3f1dc" stroke="#4a8f2f" stroke-width="2"/><text x="544" y="266" font-size="15" fill="#222">4 · e3 Abrir menú</text>
+<rect x="530" y="290" width="440" height="40" rx="6" fill="#e3f1dc" stroke="#4a8f2f" stroke-width="2"/><text x="544" y="316" font-size="15" fill="#222">5 · e4 Buscar clases</text>
+<rect x="530" y="340" width="440" height="40" rx="6" fill="#e3f1dc" stroke="#4a8f2f" stroke-width="2"/><text x="544" y="366" font-size="15" fill="#222">6 · e6 (sin nombre accesible)</text>
+<rect x="530" y="390" width="440" height="40" rx="6" fill="#e3f1dc" stroke="#4a8f2f" stroke-width="2"/><text x="544" y="416" font-size="15" fill="#222">7 · e10 Correo</text>
+<rect x="530" y="448" width="440" height="56" rx="6" fill="#ffffff" stroke="#b03a3a" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="750" y="472" font-size="15" text-anchor="middle" fill="#b03a3a" font-weight="bold">Nunca reciben el foco con Tab</text>
+<text x="750" y="494" font-size="14" text-anchor="middle" fill="#333">e5, e8 y e9: su causa está a la izquierda</text>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Regiones de la página y enlace de salto</title>
+<desc>Esquema de una página con cuatro regiones de referencia: cabecera, navegación con doce enlaces, contenido principal y pie. Una flecha curva parte del enlace de salto y llega al contenido principal. A la derecha, la comparación de 13 pulsaciones de Tab sin enlace de salto frente a 1 con él, y el atajo de navegar por regiones.</desc>
+<rect width="1000" height="560" fill="#f7f4ec"/>
+<defs><marker id="f" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#b03a3a"/></marker></defs>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#2b2b2b" font-weight="bold">Regiones de referencia y enlace para saltar</text>
+<rect x="30" y="70" width="560" height="460" rx="12" fill="#ffffff" stroke="#888" stroke-width="2"/>
+<rect x="46" y="86" width="528" height="60" rx="8" fill="#eadcf5" stroke="#7a4fa5" stroke-width="2"/>
+<text x="62" y="110" font-size="15" fill="#222" font-weight="bold">Cabecera (banner)</text>
+<rect x="62" y="118" width="220" height="22" rx="4" fill="#ffe9c9" stroke="#c9730a" stroke-width="2"/>
+<text x="72" y="134" font-size="14" fill="#222">Saltar al contenido</text>
+<rect x="46" y="156" width="528" height="100" rx="8" fill="#d6ecf5" stroke="#2a7fa5" stroke-width="2"/>
+<text x="62" y="180" font-size="15" fill="#222" font-weight="bold">Navegación (12 enlaces)</text>
+<g fill="#ffffff" stroke="#2a7fa5" stroke-width="2">
+<rect x="62" y="196" width="36" height="22"/><rect x="104" y="196" width="36" height="22"/><rect x="146" y="196" width="36" height="22"/><rect x="188" y="196" width="36" height="22"/><rect x="230" y="196" width="36" height="22"/><rect x="272" y="196" width="36" height="22"/>
+<rect x="62" y="224" width="36" height="22"/><rect x="104" y="224" width="36" height="22"/><rect x="146" y="224" width="36" height="22"/><rect x="188" y="224" width="36" height="22"/><rect x="230" y="224" width="36" height="22"/><rect x="272" y="224" width="36" height="22"/>
+</g>
+<rect x="46" y="266" width="528" height="190" rx="8" fill="#e3f1dc" stroke="#4a8f2f" stroke-width="2"/>
+<text x="62" y="292" font-size="15" fill="#222" font-weight="bold">Contenido principal (main) · id «principal»</text>
+<text x="62" y="322" font-size="14" fill="#333">Título de la clase, texto, figuras, ejercicios</text>
+<rect x="46" y="466" width="528" height="48" rx="8" fill="#eadcf5" stroke="#7a4fa5" stroke-width="2"/>
+<text x="62" y="496" font-size="15" fill="#222" font-weight="bold">Pie de página (contentinfo)</text>
+<path d="M290 132 C 420 132, 440 200, 440 300" fill="none" stroke="#b03a3a" stroke-width="3" marker-end="url(#f)"/>
+<text x="454" y="214" font-size="14" fill="#b03a3a" font-weight="bold">salto</text>
+<rect x="620" y="70" width="350" height="140" rx="12" fill="#fde2e2" stroke="#b03a3a" stroke-width="2"/>
+<text x="795" y="102" font-size="17" text-anchor="middle" fill="#222" font-weight="bold">Sin enlace de salto</text>
+<text x="795" y="134" font-size="15" text-anchor="middle" fill="#333">12 enlaces de navegación + 1</text>
+<text x="795" y="162" font-size="26" text-anchor="middle" fill="#b03a3a" font-weight="bold">13 pulsaciones de Tab</text>
+<text x="795" y="190" font-size="14" text-anchor="middle" fill="#555">en cada página que se visita</text>
+<rect x="620" y="230" width="350" height="110" rx="12" fill="#e3f1dc" stroke="#4a8f2f" stroke-width="2"/>
+<text x="795" y="262" font-size="17" text-anchor="middle" fill="#222" font-weight="bold">Con enlace de salto</text>
+<text x="795" y="300" font-size="26" text-anchor="middle" fill="#4a8f2f" font-weight="bold">1 pulsación de Tab</text>
+<text x="795" y="326" font-size="14" text-anchor="middle" fill="#555">más Intro para activarlo</text>
+<rect x="620" y="360" width="350" height="170" rx="12" fill="#ffffff" stroke="#2a7fa5" stroke-width="2"/>
+<text x="795" y="392" font-size="17" text-anchor="middle" fill="#222" font-weight="bold">Regiones con nombre</text>
+<text x="795" y="424" font-size="15" text-anchor="middle" fill="#333">Un lector de pantalla permite saltar</text>
+<text x="795" y="448" font-size="15" text-anchor="middle" fill="#333">de región en región: cabecera,</text>
+<text x="795" y="472" font-size="15" text-anchor="middle" fill="#333">navegación, principal y pie, si el</text>
+<text x="795" y="496" font-size="15" text-anchor="middle" fill="#333">HTML las declara</text>
+</svg>

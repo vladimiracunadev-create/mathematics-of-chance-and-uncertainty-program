@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Fracción de problemas hallados según el número de personas</title>
+<desc>Gráfico de dos líneas con el número de personas de uno a quince en el eje horizontal y la fracción esperada de problemas hallados en el vertical. El modelo homogéneo con probabilidad media 0,29 sube hasta 0,994 con quince personas. El modelo con problemas comunes, medios y raros sube más despacio y llega a 0,893. Con cinco personas, 0,820 frente a 0,702.</desc>
+<rect width="1000" height="560" fill="#f7f4ec"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#2b2b2b" font-weight="bold">Los problemas raros necesitan más gente</text>
+<text x="500" y="64" font-size="15" text-anchor="middle" fill="#555">Diez problemas ficticios: cuatro comunes (0,5), cuatro medios (0,2) y dos raros (0,05)</text>
+<line x1="120" y1="100" x2="120" y2="440" stroke="#555" stroke-width="2"/>
+<line x1="120" y1="440" x2="940" y2="440" stroke="#555" stroke-width="2"/>
+<line x1="120" y1="100" x2="940" y2="100" stroke="#cfcab9" stroke-width="1" stroke-dasharray="6 6"/>
+<line x1="120" y1="270" x2="940" y2="270" stroke="#cfcab9" stroke-width="1" stroke-dasharray="6 6"/>
+<text x="110" y="106" font-size="14" text-anchor="end" fill="#555">1,0</text>
+<text x="110" y="276" font-size="14" text-anchor="end" fill="#555">0,5</text>
+<text x="110" y="446" font-size="14" text-anchor="end" fill="#555">0,0</text>
+<text x="173" y="466" font-size="14" text-anchor="middle" fill="#555">1</text>
+<text x="280" y="466" font-size="14" text-anchor="middle" fill="#555">3</text>
+<text x="387" y="466" font-size="14" text-anchor="middle" fill="#555">5</text>
+<text x="653" y="466" font-size="14" text-anchor="middle" fill="#555">10</text>
+<text x="920" y="466" font-size="14" text-anchor="middle" fill="#555">15</text>
+<text x="530" y="492" font-size="15" text-anchor="middle" fill="#2b2b2b">Personas que prueban</text>
+<polyline points="173,341 280,222 387,161 653,111 920,102" fill="none" stroke="#2a7fa5" stroke-width="3"/>
+<polyline points="173,341 280,245 387,201 653,155 920,136" fill="none" stroke="#b5482c" stroke-width="3"/>
+<circle cx="173" cy="341" r="6" fill="#ffffff" stroke="#555" stroke-width="2"/>
+<circle cx="280" cy="222" r="6" fill="#2a7fa5"/>
+<circle cx="387" cy="161" r="6" fill="#2a7fa5"/>
+<circle cx="653" cy="111" r="6" fill="#2a7fa5"/>
+<circle cx="920" cy="102" r="6" fill="#2a7fa5"/>
+<circle cx="280" cy="245" r="6" fill="#b5482c"/>
+<circle cx="387" cy="201" r="6" fill="#b5482c"/>
+<circle cx="653" cy="155" r="6" fill="#b5482c"/>
+<circle cx="920" cy="136" r="6" fill="#b5482c"/>
+<text x="400" y="140" font-size="15" fill="#1f6a8a" font-weight="bold">0,820</text>
+<text x="400" y="222" font-size="15" fill="#8a3a1f" font-weight="bold">0,702</text>
+<text x="190" y="336" font-size="15" fill="#2b2b2b">0,290 con una persona</text>
+<rect x="560" y="320" width="22" height="6" fill="#2a7fa5"/>
+<text x="592" y="328" font-size="15" fill="#2b2b2b">Homogéneo: todos con p = 0,29</text>
+<rect x="560" y="350" width="22" height="6" fill="#b5482c"/>
+<text x="592" y="358" font-size="15" fill="#2b2b2b">Heterogéneo: comunes, medios y raros</text>
+<text x="500" y="530" font-size="15" text-anchor="middle" fill="#555">El modelo homogéneo sobreestima: con 5 personas promete 0,820 y el heterogéneo da 0,702</text>
+</svg>

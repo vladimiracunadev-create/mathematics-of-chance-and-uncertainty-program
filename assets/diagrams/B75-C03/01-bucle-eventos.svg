@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Orden de ejecución en el bucle de eventos</title>
+<desc>Cuatro pasos numerados: el script principal, el fin del script, las tareas inmediatas como la promesa, y por último las tareas diferidas como setTimeout con cero milisegundos. Debajo, las dos colas.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">El orden que imprime el laboratorio</text>
+<rect x="40" y="80" width="200" height="90" rx="8" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="140" y="118" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">1. script</text>
+<text x="140" y="146" font-size="16" text-anchor="middle" fill="#0f172a">corre el código</text>
+<rect x="280" y="80" width="200" height="90" rx="8" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="380" y="118" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">2. fin del script</text>
+<text x="380" y="146" font-size="16" text-anchor="middle" fill="#0f172a">la pila queda vacía</text>
+<rect x="520" y="80" width="200" height="90" rx="8" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="620" y="118" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">3. promesa</text>
+<text x="620" y="146" font-size="16" text-anchor="middle" fill="#0f172a">cola de microtareas</text>
+<rect x="760" y="80" width="200" height="90" rx="8" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="860" y="118" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">4. setTimeout 0</text>
+<text x="860" y="146" font-size="16" text-anchor="middle" fill="#0f172a">cola de macrotareas</text>
+<g stroke="#334155" stroke-width="3" fill="none"><path d="M240 125 L274 125"/><path d="M480 125 L514 125"/><path d="M720 125 L754 125"/></g>
+<rect x="60" y="230" width="420" height="230" rx="8" fill="#fef3c7" stroke="#334155" stroke-width="2"/>
+<text x="270" y="265" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Microtareas</text>
+<text x="270" y="305" font-size="16" text-anchor="middle" fill="#0f172a">promesas resueltas, queueMicrotask</text>
+<text x="270" y="335" font-size="16" text-anchor="middle" fill="#0f172a">se vacían por completo</text>
+<text x="270" y="365" font-size="16" text-anchor="middle" fill="#0f172a">antes de pintar y antes</text>
+<text x="270" y="395" font-size="16" text-anchor="middle" fill="#0f172a">de la siguiente macrotarea</text>
+<rect x="520" y="230" width="420" height="230" rx="8" fill="#fee2e2" stroke="#334155" stroke-width="2"/>
+<text x="730" y="265" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Macrotareas</text>
+<text x="730" y="305" font-size="16" text-anchor="middle" fill="#0f172a">temporizadores, eventos del usuario,</text>
+<text x="730" y="335" font-size="16" text-anchor="middle" fill="#0f172a">respuestas de red</text>
+<text x="730" y="365" font-size="16" text-anchor="middle" fill="#0f172a">se atiende una por turno;</text>
+<text x="730" y="395" font-size="16" text-anchor="middle" fill="#0f172a">entre turnos, el navegador puede pintar</text>
+<text x="500" y="510" font-size="18" text-anchor="middle" fill="#0f172a">script → fin del script → promesa → setTimeout 0</text>
+</svg>

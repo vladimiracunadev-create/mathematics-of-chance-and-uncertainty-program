@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Qué versión recibe la persona con cada estrategia de caché</title>
+<desc>Línea de tiempo de doce días. El servidor publica la versión 2 el día 4 y la versión 3 el día 8, y la persona está sin conexión los días 5 a 7. Con la estrategia de caché primero sirve siempre la versión 1; con red primero sirve siempre la versión vigente; con revalidar sirve la versión guardada y se retrasa un día respecto del servidor tras cada cambio. Los tramos desactualizados llevan borde rojo.</desc>
+<rect width="1000" height="560" fill="#f7f4ec"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#2b2b2b" font-weight="bold">Doce días, tres estrategias</text>
+<rect x="550" y="104" width="186" height="384" fill="#e5e2d8"/>
+<text x="643" y="120" font-size="14" text-anchor="middle" fill="#555">sin conexión: días 5 a 7</text>
+<text x="20" y="96" font-size="15" fill="#2b2b2b" font-weight="bold">Día</text>
+<g font-size="14" text-anchor="middle" fill="#2b2b2b">
+<text x="271" y="96">0</text><text x="333" y="96">1</text><text x="395" y="96">2</text><text x="457" y="96">3</text>
+<text x="519" y="96">4</text><text x="581" y="96">5</text><text x="643" y="96">6</text><text x="705" y="96">7</text>
+<text x="767" y="96">8</text><text x="829" y="96">9</text><text x="891" y="96">10</text><text x="953" y="96">11</text>
+</g>
+<text x="20" y="172" font-size="16" fill="#2b2b2b" font-weight="bold">Servidor</text>
+<rect x="240" y="136" width="248" height="60" fill="#d6ecf5" stroke="#2a7fa5" stroke-width="2"/>
+<text x="364" y="172" font-size="16" text-anchor="middle" fill="#2b2b2b">versión 1</text>
+<rect x="488" y="136" width="248" height="60" fill="#ffe9c9" stroke="#c9730a" stroke-width="2"/>
+<text x="612" y="172" font-size="16" text-anchor="middle" fill="#2b2b2b">versión 2</text>
+<rect x="736" y="136" width="248" height="60" fill="#e3f1dc" stroke="#4a8f2f" stroke-width="2"/>
+<text x="860" y="172" font-size="16" text-anchor="middle" fill="#2b2b2b">versión 3</text>
+<text x="20" y="262" font-size="16" fill="#2b2b2b" font-weight="bold">Caché primero</text>
+<rect x="240" y="226" width="248" height="60" fill="#d6ecf5" stroke="#2a7fa5" stroke-width="2"/>
+<text x="364" y="262" font-size="16" text-anchor="middle" fill="#2b2b2b">versión 1</text>
+<rect x="488" y="226" width="496" height="60" fill="#d6ecf5" stroke="#b5482c" stroke-width="4" stroke-dasharray="10 6"/>
+<text x="643" y="262" font-size="16" text-anchor="middle" fill="#2b2b2b">versión 1 (8 días)</text>
+<text x="20" y="352" font-size="16" fill="#2b2b2b" font-weight="bold">Red primero</text>
+<rect x="240" y="316" width="248" height="60" fill="#d6ecf5" stroke="#2a7fa5" stroke-width="2"/>
+<text x="364" y="352" font-size="16" text-anchor="middle" fill="#2b2b2b">versión 1</text>
+<rect x="488" y="316" width="248" height="60" fill="#ffe9c9" stroke="#c9730a" stroke-width="2"/>
+<text x="645" y="352" font-size="16" text-anchor="middle" fill="#2b2b2b">versión 2 (guardada)</text>
+<rect x="736" y="316" width="248" height="60" fill="#e3f1dc" stroke="#4a8f2f" stroke-width="2"/>
+<text x="860" y="352" font-size="16" text-anchor="middle" fill="#2b2b2b">versión 3</text>
+<text x="20" y="442" font-size="16" fill="#2b2b2b" font-weight="bold">Revalidar</text>
+<rect x="240" y="406" width="248" height="60" fill="#d6ecf5" stroke="#2a7fa5" stroke-width="2"/>
+<text x="364" y="442" font-size="16" text-anchor="middle" fill="#2b2b2b">versión 1</text>
+<rect x="488" y="406" width="62" height="60" fill="#d6ecf5" stroke="#b5482c" stroke-width="4" stroke-dasharray="10 6"/>
+<text x="519" y="442" font-size="16" text-anchor="middle" fill="#2b2b2b">v1</text>
+<rect x="550" y="406" width="186" height="60" fill="#ffe9c9" stroke="#c9730a" stroke-width="2"/>
+<text x="643" y="442" font-size="16" text-anchor="middle" fill="#2b2b2b">versión 2</text>
+<rect x="736" y="406" width="62" height="60" fill="#ffe9c9" stroke="#b5482c" stroke-width="4" stroke-dasharray="10 6"/>
+<text x="767" y="442" font-size="16" text-anchor="middle" fill="#2b2b2b">v2</text>
+<rect x="798" y="406" width="186" height="60" fill="#e3f1dc" stroke="#4a8f2f" stroke-width="2"/>
+<text x="891" y="442" font-size="16" text-anchor="middle" fill="#2b2b2b">versión 3</text>
+<text x="500" y="524" font-size="15" text-anchor="middle" fill="#555">Borde rojo discontinuo: la persona lee una versión más antigua que la del servidor</text>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Ciclo de vida de una versión de caché sin conexión</title>
+<desc>Cuatro etapas en fila: instalación, espera, activación y limpieza. Debajo, tres cajas de caché con las versiones v1, v2 y v3 y su tamaño en kilobytes; v3 queda vigente y v1 y v2 se borran, liberando 820 kilobytes.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">De una versión a la siguiente sin romper la lectura</text>
+<defs><marker id="f" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<g font-size="17" fill="#0f172a" text-anchor="middle">
+<rect x="20" y="80" width="205" height="110" rx="8" fill="#bae6fd" stroke="#334155"/>
+<text x="122" y="112" font-weight="bold">1. Instalación</text><text x="122" y="140">Descarga y guarda</text><text x="122" y="164">la lista de archivos</text>
+<rect x="280" y="80" width="205" height="110" rx="8" fill="#e2e8f0" stroke="#334155"/>
+<text x="382" y="112" font-weight="bold">2. Espera</text><text x="382" y="140">La versión vieja</text><text x="382" y="164">sigue atendiendo</text>
+<rect x="540" y="80" width="205" height="110" rx="8" fill="#bbf7d0" stroke="#334155"/>
+<text x="642" y="112" font-weight="bold">3. Activación</text><text x="642" y="140">La nueva toma el</text><text x="642" y="164">control de la página</text>
+<rect x="800" y="80" width="185" height="110" rx="8" fill="#fde68a" stroke="#334155"/>
+<text x="892" y="112" font-weight="bold">4. Limpieza</text><text x="892" y="140">Se borran las</text><text x="892" y="164">cachés viejas</text>
+</g>
+<path d="M225 135 L276 135" stroke="#334155" stroke-width="2" marker-end="url(#f)"/>
+<path d="M485 135 L536 135" stroke="#334155" stroke-width="2" marker-end="url(#f)"/>
+<path d="M745 135 L796 135" stroke="#334155" stroke-width="2" marker-end="url(#f)"/>
+<g font-size="17" fill="#0f172a" text-anchor="middle">
+<rect x="130" y="270" width="200" height="90" rx="8" fill="#fecaca" stroke="#334155"/>
+<text x="230" y="305" font-weight="bold">Caché v1</text><text x="230" y="334">400 KB, se borra</text>
+<rect x="400" y="270" width="200" height="90" rx="8" fill="#fecaca" stroke="#334155"/>
+<text x="500" y="305" font-weight="bold">Caché v2</text><text x="500" y="334">420 KB, se borra</text>
+<rect x="670" y="270" width="200" height="90" rx="8" fill="#86efac" stroke="#334155"/>
+<text x="770" y="305" font-weight="bold">Caché v3</text><text x="770" y="334">450 KB, vigente</text>
+</g>
+<g font-size="16" fill="#334155" text-anchor="middle">
+<text x="500" y="410">Al limpiar se liberan 400 + 420 = 820 KB y queda una sola versión.</text>
+<text x="500" y="440">Borrar la caché vigente por error dejaría la página sin copias en modo sin conexión.</text>
+<text x="500" y="470">Cada versión debe poder funcionar por sí sola: nombres con versión evitan mezclarlas.</text>
+</g>
+</svg>

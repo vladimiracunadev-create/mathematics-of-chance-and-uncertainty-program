@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Dos temas de color con las mismas variables</title>
+<desc>Dos paneles lado a lado muestran una misma página en tema claro, con fondo crema y texto casi negro, y en tema oscuro, con fondo casi negro y texto claro. Debajo, la regla de definir los colores como variables y cambiarlos con la preferencia del sistema, y una advertencia sobre invertir los colores de forma ingenua.</desc>
+<rect width="1000" height="560" fill="#2f2f2f"/>
+<text x="500" y="44" font-size="24" text-anchor="middle" fill="#ffffff" font-weight="bold">Un diseño, dos temas: se cambian las variables, no el contenido</text>
+<rect x="30" y="80" width="450" height="250" rx="12" fill="#f7f4ec" stroke="#222" stroke-width="2"/>
+<text x="255" y="116" font-size="18" text-anchor="middle" fill="#222" font-weight="bold">Tema claro</text>
+<rect x="60" y="140" width="390" height="90" rx="8" fill="#ffffff" stroke="#555" stroke-width="2"/>
+<text x="76" y="172" font-size="16" fill="#222">Texto principal #222</text>
+<text x="76" y="200" font-size="16" fill="#555">Texto secundario #555</text>
+<rect x="60" y="248" width="390" height="56" rx="8" fill="#fde2e2" stroke="#b03a3a" stroke-width="2"/>
+<text x="76" y="282" font-size="16" fill="#b03a3a" font-weight="bold">Aviso: rojo #b03a3a sobre rosa</text>
+<rect x="520" y="80" width="450" height="250" rx="12" fill="#121212" stroke="#e8e6e3" stroke-width="2"/>
+<text x="745" y="116" font-size="18" text-anchor="middle" fill="#e8e6e3" font-weight="bold">Tema oscuro</text>
+<rect x="550" y="140" width="390" height="90" rx="8" fill="#1e1e1e" stroke="#aaaaaa" stroke-width="2"/>
+<text x="566" y="172" font-size="16" fill="#e8e6e3">Texto principal #e8e6e3</text>
+<text x="566" y="200" font-size="16" fill="#b8b8b8">Texto secundario #b8b8b8</text>
+<rect x="550" y="248" width="390" height="56" rx="8" fill="#3a1a1a" stroke="#ff9d9d" stroke-width="2"/>
+<text x="566" y="282" font-size="16" fill="#ff9d9d" font-weight="bold">Aviso: rojo claro sobre fondo vino</text>
+<rect x="30" y="350" width="450" height="180" rx="12" fill="#ffffff" stroke="#2a7fa5" stroke-width="2"/>
+<text x="255" y="382" font-size="17" text-anchor="middle" fill="#222" font-weight="bold">Cómo se cambia de tema</text>
+<text x="255" y="414" font-size="15" text-anchor="middle" fill="#333">Los colores se declaran una vez, como variables:</text>
+<text x="255" y="438" font-size="15" text-anchor="middle" fill="#333">fondo, texto, aviso. Una consulta sobre la</text>
+<text x="255" y="462" font-size="15" text-anchor="middle" fill="#333">preferencia del sistema redefine sus valores.</text>
+<text x="255" y="494" font-size="15" text-anchor="middle" fill="#555">Y la persona debería poder elegir ella misma</text>
+<rect x="520" y="350" width="450" height="180" rx="12" fill="#ffffff" stroke="#b03a3a" stroke-width="2"/>
+<text x="745" y="382" font-size="17" text-anchor="middle" fill="#222" font-weight="bold">Invertir sin pensar no basta</text>
+<text x="745" y="414" font-size="15" text-anchor="middle" fill="#333">Restar cada canal de 255 vuelve turquesa</text>
+<text x="745" y="438" font-size="15" text-anchor="middle" fill="#333">el rojo de aviso: cambia su significado.</text>
+<text x="745" y="462" font-size="15" text-anchor="middle" fill="#333">Cada color del tema oscuro se elige a mano</text>
+<text x="745" y="494" font-size="15" text-anchor="middle" fill="#555">y se vuelve a medir el contraste</text>
+</svg>

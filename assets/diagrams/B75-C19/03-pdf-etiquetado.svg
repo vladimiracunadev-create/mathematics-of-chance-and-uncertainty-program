@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Un PDF con estructura y un PDF que es una foto</title>
+<desc>Dos caminos desde una misma página. Arriba, el texto se guarda como texto con etiquetas de título, párrafo y figura, idioma y título del documento, y un lector de pantalla lo recorre por títulos. Abajo, la página se guarda como imagen y el lector de pantalla no encuentra nada que leer.</desc>
+<rect width="1000" height="560" fill="#f7f4ec"/>
+<defs><marker id="f" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#555"/></marker></defs>
+<text x="500" y="44" font-size="24" text-anchor="middle" fill="#2b2b2b" font-weight="bold">Dos PDF que se ven igual y se leen distinto</text>
+<rect x="40" y="90" width="200" height="130" rx="12" fill="#ffe9c9" stroke="#c9730a" stroke-width="2"/>
+<text x="140" y="148" font-size="16" text-anchor="middle" fill="#2b2b2b">Página de la clase</text>
+<text x="140" y="174" font-size="16" text-anchor="middle" fill="#2b2b2b">en la pantalla</text>
+<line x1="240" y1="130" x2="300" y2="130" stroke="#555" stroke-width="3" marker-end="url(#f)"/>
+<line x1="240" y1="190" x2="300" y2="400" stroke="#555" stroke-width="3" marker-end="url(#f)"/>
+<rect x="310" y="90" width="320" height="170" rx="12" fill="#e3f1dc" stroke="#4a8f2f" stroke-width="2"/>
+<text x="470" y="122" font-size="17" text-anchor="middle" fill="#4a8f2f" font-weight="bold">PDF con estructura</text>
+<text x="470" y="152" font-size="15" text-anchor="middle" fill="#2b2b2b">Texto real y fuentes incrustadas</text>
+<text x="470" y="178" font-size="15" text-anchor="middle" fill="#2b2b2b">Etiquetas: título, párrafo, figura</text>
+<text x="470" y="204" font-size="15" text-anchor="middle" fill="#2b2b2b">Idioma: es · título del documento</text>
+<text x="470" y="230" font-size="15" text-anchor="middle" fill="#2b2b2b">Texto alternativo en la figura</text>
+<line x1="630" y1="175" x2="690" y2="175" stroke="#555" stroke-width="3" marker-end="url(#f)"/>
+<rect x="700" y="90" width="260" height="170" rx="12" fill="#e3f1dc" stroke="#4a8f2f" stroke-width="2"/>
+<text x="830" y="130" font-size="16" text-anchor="middle" fill="#2b2b2b">El lector de pantalla</text>
+<text x="830" y="156" font-size="16" text-anchor="middle" fill="#2b2b2b">salta de título en título,</text>
+<text x="830" y="182" font-size="16" text-anchor="middle" fill="#2b2b2b">lee la figura y se puede</text>
+<text x="830" y="208" font-size="16" text-anchor="middle" fill="#2b2b2b">buscar y copiar texto</text>
+<rect x="310" y="330" width="320" height="170" rx="12" fill="#f9dcd3" stroke="#b5482c" stroke-width="2"/>
+<text x="470" y="362" font-size="17" text-anchor="middle" fill="#b5482c" font-weight="bold">PDF de imagen</text>
+<text x="470" y="392" font-size="15" text-anchor="middle" fill="#2b2b2b">Cada página es una fotografía</text>
+<text x="470" y="418" font-size="15" text-anchor="middle" fill="#2b2b2b">Sin etiquetas ni texto real</text>
+<text x="470" y="444" font-size="15" text-anchor="middle" fill="#2b2b2b">Sin idioma ni título</text>
+<text x="470" y="470" font-size="15" text-anchor="middle" fill="#2b2b2b">Al ampliar, se pixela</text>
+<line x1="630" y1="415" x2="690" y2="415" stroke="#555" stroke-width="3" marker-end="url(#f)"/>
+<rect x="700" y="330" width="260" height="170" rx="12" fill="#f9dcd3" stroke="#b5482c" stroke-width="2"/>
+<text x="830" y="370" font-size="16" text-anchor="middle" fill="#2b2b2b">El lector de pantalla</text>
+<text x="830" y="396" font-size="16" text-anchor="middle" fill="#2b2b2b">no encuentra texto,</text>
+<text x="830" y="422" font-size="16" text-anchor="middle" fill="#2b2b2b">no se puede buscar</text>
+<text x="830" y="448" font-size="16" text-anchor="middle" fill="#2b2b2b">ni copiar ni ajustar</text>
+<text x="500" y="535" font-size="15" text-anchor="middle" fill="#555">Esquema conceptual: en la práctica hay casos intermedios, y cada herramienta decide qué conserva</text>
+</svg>

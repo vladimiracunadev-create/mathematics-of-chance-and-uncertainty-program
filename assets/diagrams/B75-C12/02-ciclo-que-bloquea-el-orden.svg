@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Un ciclo de prerrequisitos que bloquea el orden de estudio</title>
+<desc>Siete clases forman un anillo en el que cada una es previa de la siguiente: Conteo, Probabilidad, Variable, Esperanza, Varianza, Intervalos y Bootstrap, y la arista añadida de Bootstrap a Conteo cierra el ciclo. A la derecha, Python y Simulación quedan ordenadas, y Condicional, Bayes y LGN quedan atrapadas porque dependen del anillo. En total se ordenan 2 de 12 clases y 10 quedan atrapadas.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Si el ciclo existe, no hay primera clase posible</text>
+<defs><marker id="r" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="#b91c1c"/></marker></defs>
+<g stroke="#b91c1c" stroke-width="3" fill="none" marker-end="url(#r)">
+<path d="M377 148 L420 168"/>
+<path d="M473 217 L495 313"/>
+<path d="M481 364 L426 433"/>
+<path d="M340 458 L320 458"/>
+<path d="M234 433 L179 364"/>
+<path d="M165 313 L187 217"/>
+<path d="M240 168 L283 148"/>
+</g>
+<g font-size="15" fill="#0f172a" text-anchor="middle" stroke="#334155" stroke-width="2">
+<rect x="270" y="105" width="120" height="40" rx="8" fill="#fecaca"/><text x="330" y="131" stroke="none">Conteo</text>
+<rect x="407" y="171" width="120" height="40" rx="8" fill="#fecaca"/><text x="467" y="197" stroke="none">Probabilidad</text>
+<rect x="441" y="319" width="120" height="40" rx="8" fill="#fecaca"/><text x="501" y="345" stroke="none">Variable</text>
+<rect x="346" y="438" width="120" height="40" rx="8" fill="#fecaca"/><text x="406" y="464" stroke="none">Esperanza</text>
+<rect x="194" y="438" width="120" height="40" rx="8" fill="#fecaca"/><text x="254" y="464" stroke="none">Varianza</text>
+<rect x="99" y="319" width="120" height="40" rx="8" fill="#fecaca"/><text x="159" y="345" stroke="none">Intervalos</text>
+<rect x="133" y="171" width="120" height="40" rx="8" fill="#fecaca"/><text x="193" y="197" stroke="none">Bootstrap</text>
+</g>
+<text x="330" y="305" font-size="17" text-anchor="middle" fill="#b91c1c" font-weight="bold">anillo</text>
+<text x="330" y="330" font-size="16" text-anchor="middle" fill="#b91c1c">la flecha de Bootstrap</text>
+<text x="330" y="352" font-size="16" text-anchor="middle" fill="#b91c1c">a Conteo cierra el ciclo</text>
+<g font-size="16" fill="#0f172a" text-anchor="middle" stroke="#334155" stroke-width="2">
+<text x="800" y="104" stroke="none" font-weight="bold" font-size="18">Ordenadas: 2</text>
+<rect x="680" y="120" width="120" height="40" rx="8" fill="#bbf7d0"/><text x="740" y="146" stroke="none">Python</text>
+<rect x="820" y="120" width="120" height="40" rx="8" fill="#bbf7d0"/><text x="880" y="146" stroke="none">Simulación</text>
+<text x="800" y="224" stroke="none" font-weight="bold" font-size="18">Atrapadas fuera del anillo: 3</text>
+<rect x="680" y="240" width="120" height="40" rx="8" fill="#fde68a"/><text x="740" y="266" stroke="none">Condicional</text>
+<rect x="820" y="240" width="120" height="40" rx="8" fill="#fde68a"/><text x="880" y="266" stroke="none">Bayes</text>
+<rect x="750" y="296" width="120" height="40" rx="8" fill="#fde68a"/><text x="810" y="322" stroke="none">LGN</text>
+</g>
+<g font-size="16" fill="#334155" text-anchor="middle">
+<text x="810" y="380">Las tres esperan a clases del anillo.</text>
+<text x="810" y="410">Diez de doce clases quedan sin orden.</text>
+<text x="810" y="440">Detectarlo: Kahn termina con clases</text>
+<text x="810" y="464">pendientes que nunca llegan a cero.</text>
+</g>
+<text x="500" y="530" font-size="16" text-anchor="middle" fill="#334155">Ningún orden de estudio respeta un ciclo: cada clase del anillo exige a otra del anillo antes que a sí misma.</text>
+</svg>

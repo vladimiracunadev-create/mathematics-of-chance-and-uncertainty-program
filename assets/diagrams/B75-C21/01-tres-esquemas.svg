@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Tres formas de apuntar a una clase y qué pasa al reorganizar</title>
+<desc>Tres tarjetas. Un enlace por identificador sobrevive a un cambio de título y a un cambio de orden y los cinco enlaces siguen correctos. Un enlace por título se rompe cuando se renombra una clase, de modo que quedan cuatro de cinco. Un enlace por posición sigue existiendo pero apunta a otra clase en tres de cinco casos, de modo que solo dos de cinco son correctos.</desc>
+<rect width="1000" height="560" fill="#f7f4ec"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#2b2b2b" font-weight="bold">Cinco citas guardadas, dos reorganizaciones</text>
+<text x="500" y="68" font-size="15" text-anchor="middle" fill="#555">Se renombra B75-C04 y se mueve B75-C03 al final de la lista</text>
+<rect x="30" y="92" width="300" height="420" rx="12" fill="#e3f1dc" stroke="#4a8f2f" stroke-width="2"/>
+<text x="180" y="128" font-size="19" text-anchor="middle" fill="#4a8f2f" font-weight="bold">Por identificador</text>
+<text x="180" y="168" font-size="15" text-anchor="middle" fill="#555">Cita guardada</text>
+<rect x="60" y="180" width="240" height="44" rx="8" fill="#ffffff" stroke="#4a8f2f" stroke-width="1.5"/>
+<text x="180" y="209" font-size="16" text-anchor="middle" fill="#2b2b2b">/clases/B75-C04</text>
+<text x="180" y="262" font-size="15" text-anchor="middle" fill="#555">Después de reorganizar</text>
+<rect x="60" y="274" width="240" height="44" rx="8" fill="#ffffff" stroke="#4a8f2f" stroke-width="1.5"/>
+<text x="180" y="303" font-size="16" text-anchor="middle" fill="#2b2b2b">sigue siendo B75-C04</text>
+<text x="180" y="372" font-size="30" text-anchor="middle" fill="#4a8f2f" font-weight="bold">5 de 5</text>
+<text x="180" y="404" font-size="16" text-anchor="middle" fill="#2b2b2b">vivos y correctos</text>
+<text x="180" y="450" font-size="15" text-anchor="middle" fill="#555">El nombre no cambia aunque</text>
+<text x="180" y="474" font-size="15" text-anchor="middle" fill="#555">cambien el título o el orden</text>
+<rect x="350" y="92" width="300" height="420" rx="12" fill="#ffe9c9" stroke="#c9730a" stroke-width="2"/>
+<text x="500" y="128" font-size="19" text-anchor="middle" fill="#c9730a" font-weight="bold">Por título</text>
+<text x="500" y="168" font-size="15" text-anchor="middle" fill="#555">Cita guardada</text>
+<rect x="380" y="180" width="240" height="44" rx="8" fill="#ffffff" stroke="#c9730a" stroke-width="1.5"/>
+<text x="500" y="209" font-size="16" text-anchor="middle" fill="#2b2b2b">/clases/accesibilidad</text>
+<text x="500" y="262" font-size="15" text-anchor="middle" fill="#555">Después de reorganizar</text>
+<rect x="380" y="274" width="240" height="44" rx="8" fill="#ffffff" stroke="#b5482c" stroke-width="2"/>
+<text x="500" y="303" font-size="16" text-anchor="middle" fill="#2b2b2b">no existe: error 404</text>
+<text x="500" y="372" font-size="30" text-anchor="middle" fill="#c9730a" font-weight="bold">4 de 5</text>
+<text x="500" y="404" font-size="16" text-anchor="middle" fill="#2b2b2b">vivos y correctos</text>
+<text x="500" y="450" font-size="15" text-anchor="middle" fill="#555">Se rompe el enlace de la clase</text>
+<text x="500" y="474" font-size="15" text-anchor="middle" fill="#555">cuyo título se cambió</text>
+<rect x="670" y="92" width="300" height="420" rx="12" fill="#f9dcd3" stroke="#b5482c" stroke-width="2"/>
+<text x="820" y="128" font-size="19" text-anchor="middle" fill="#b5482c" font-weight="bold">Por posición</text>
+<text x="820" y="168" font-size="15" text-anchor="middle" fill="#555">Cita guardada</text>
+<rect x="700" y="180" width="240" height="44" rx="8" fill="#ffffff" stroke="#b5482c" stroke-width="1.5"/>
+<text x="820" y="209" font-size="16" text-anchor="middle" fill="#2b2b2b">/clases/4</text>
+<text x="820" y="262" font-size="15" text-anchor="middle" fill="#555">Después de reorganizar</text>
+<rect x="700" y="274" width="240" height="44" rx="8" fill="#ffffff" stroke="#b5482c" stroke-width="2"/>
+<text x="820" y="303" font-size="16" text-anchor="middle" fill="#2b2b2b">existe, pero es otra clase</text>
+<text x="820" y="372" font-size="30" text-anchor="middle" fill="#b5482c" font-weight="bold">2 de 5</text>
+<text x="820" y="404" font-size="16" text-anchor="middle" fill="#2b2b2b">correctos (los 5 existen)</text>
+<text x="820" y="450" font-size="15" text-anchor="middle" fill="#555">Tres citas apuntan en silencio</text>
+<text x="820" y="474" font-size="15" text-anchor="middle" fill="#555">a una clase equivocada</text>
+</svg>

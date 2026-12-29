@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Tres capas de comprobación que se complementan</title>
+<desc>Tres tarjetas. La comprobación automática es rápida y detecta fallos mecánicos como imágenes sin texto alternativo, pero no juzga si el texto es útil. La revisión manual con teclado y lector de pantalla juzga orden y claridad, pero depende de quien revisa. Las pruebas con personas muestran si se logra una tarea, pero son lentas y con pocas personas dejan mucha incertidumbre.</desc>
+<rect width="1000" height="560" fill="#f7f4ec"/>
+<defs><marker id="f" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#555"/></marker></defs>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#2b2b2b" font-weight="bold">Ninguna capa basta por sí sola</text>
+<rect x="30" y="70" width="300" height="400" rx="12" fill="#d6ecf5" stroke="#2a7fa5" stroke-width="2"/>
+<text x="180" y="106" font-size="19" text-anchor="middle" fill="#1f6a8a" font-weight="bold">1. Automática</text>
+<text x="180" y="138" font-size="15" text-anchor="middle" fill="#2b2b2b">Un programa lee el código</text>
+<text x="50" y="186" font-size="16" fill="#1f6a8a" font-weight="bold">Detecta bien</text>
+<text x="50" y="214" font-size="15" fill="#2b2b2b">imagen sin alt</text>
+<text x="50" y="238" font-size="15" fill="#2b2b2b">falta de idioma</text>
+<text x="50" y="262" font-size="15" fill="#2b2b2b">salto de encabezados</text>
+<text x="50" y="286" font-size="15" fill="#2b2b2b">contraste bajo</text>
+<text x="50" y="338" font-size="16" fill="#8a3a1f" font-weight="bold">No puede decidir</text>
+<text x="50" y="366" font-size="15" fill="#2b2b2b">si el alt sirve de algo</text>
+<text x="50" y="390" font-size="15" fill="#2b2b2b">si el orden tiene sentido</text>
+<text x="50" y="414" font-size="15" fill="#2b2b2b">si la tarea se entiende</text>
+<text x="180" y="452" font-size="15" text-anchor="middle" fill="#555">Barata, repetible</text>
+<rect x="350" y="70" width="300" height="400" rx="12" fill="#ffe9c9" stroke="#c9730a" stroke-width="2"/>
+<text x="500" y="106" font-size="19" text-anchor="middle" fill="#9a5200" font-weight="bold">2. Revisión manual</text>
+<text x="500" y="138" font-size="15" text-anchor="middle" fill="#2b2b2b">Una persona usa teclado y lector</text>
+<text x="370" y="186" font-size="16" fill="#9a5200" font-weight="bold">Detecta bien</text>
+<text x="370" y="214" font-size="15" fill="#2b2b2b">orden de lectura raro</text>
+<text x="370" y="238" font-size="15" fill="#2b2b2b">foco que se pierde</text>
+<text x="370" y="262" font-size="15" fill="#2b2b2b">textos alternativos vacíos</text>
+<text x="370" y="286" font-size="15" fill="#2b2b2b">enlaces poco claros</text>
+<text x="370" y="338" font-size="16" fill="#8a3a1f" font-weight="bold">No puede decidir</text>
+<text x="370" y="366" font-size="15" fill="#2b2b2b">qué le pasa a otra persona</text>
+<text x="370" y="390" font-size="15" fill="#2b2b2b">con otras habilidades</text>
+<text x="370" y="414" font-size="15" fill="#2b2b2b">y otras herramientas</text>
+<text x="500" y="452" font-size="15" text-anchor="middle" fill="#555">Depende de quien revisa</text>
+<rect x="670" y="70" width="300" height="400" rx="12" fill="#e3f1dc" stroke="#4a8f2f" stroke-width="2"/>
+<text x="820" y="106" font-size="19" text-anchor="middle" fill="#2f6b1c" font-weight="bold">3. Con personas</text>
+<text x="820" y="138" font-size="15" text-anchor="middle" fill="#2b2b2b">Se observan tareas reales</text>
+<text x="690" y="186" font-size="16" fill="#2f6b1c" font-weight="bold">Detecta bien</text>
+<text x="690" y="214" font-size="15" fill="#2b2b2b">dónde dudan y se equivocan</text>
+<text x="690" y="238" font-size="15" fill="#2b2b2b">si la tarea se completa</text>
+<text x="690" y="262" font-size="15" fill="#2b2b2b">qué esperaban encontrar</text>
+<text x="690" y="338" font-size="16" fill="#8a3a1f" font-weight="bold">No puede decidir</text>
+<text x="690" y="366" font-size="15" fill="#2b2b2b">nada general con 5 personas:</text>
+<text x="690" y="390" font-size="15" fill="#2b2b2b">la incertidumbre es grande</text>
+<text x="820" y="452" font-size="15" text-anchor="middle" fill="#555">Lenta, la más informativa</text>
+<line x1="180" y1="500" x2="820" y2="500" stroke="#555" stroke-width="2" marker-end="url(#f)"/>
+<text x="500" y="530" font-size="15" text-anchor="middle" fill="#555">Más cuesta, más se aprende de cada hallazgo</text>
+</svg>

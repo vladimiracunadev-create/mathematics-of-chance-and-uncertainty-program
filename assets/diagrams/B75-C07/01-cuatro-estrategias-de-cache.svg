@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cuatro estrategias de caché para una página sin conexión</title>
+<desc>Cuatro columnas, una por estrategia: solo red, caché primero, red primero y obsoleto mientras se revalida. Cada columna muestra tres pasos en orden y el comportamiento cuando no hay conexión.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Qué hace el navegador con una petición</text>
+<g font-size="17" fill="#0f172a" text-anchor="middle">
+<rect x="20" y="70" width="225" height="56" rx="8" fill="#94a3b8" stroke="#334155"/>
+<text x="132" y="105" font-weight="bold">Solo red</text>
+<rect x="20" y="150" width="225" height="70" rx="8" fill="#e2e8f0" stroke="#334155"/>
+<text x="132" y="180">1. Pide el recurso</text><text x="132" y="204">a la red</text>
+<rect x="20" y="250" width="225" height="70" rx="8" fill="#e2e8f0" stroke="#334155"/>
+<text x="132" y="280">2. Entrega lo que</text><text x="132" y="304">llegó</text>
+<rect x="20" y="350" width="225" height="70" rx="8" fill="#fecaca" stroke="#334155"/>
+<text x="132" y="380">3. Sin red: la</text><text x="132" y="404">petición falla</text>
+<rect x="270" y="70" width="225" height="56" rx="8" fill="#38bdf8" stroke="#334155"/>
+<text x="382" y="105" font-weight="bold">Caché primero</text>
+<rect x="270" y="150" width="225" height="70" rx="8" fill="#e2e8f0" stroke="#334155"/>
+<text x="382" y="180">1. Busca el recurso</text><text x="382" y="204">en la caché</text>
+<rect x="270" y="250" width="225" height="70" rx="8" fill="#e2e8f0" stroke="#334155"/>
+<text x="382" y="280">2. Si está, lo entrega</text><text x="382" y="304">sin usar la red</text>
+<rect x="270" y="350" width="225" height="70" rx="8" fill="#fde68a" stroke="#334155"/>
+<text x="382" y="380">3. Si no está, lo</text><text x="382" y="404">pide y lo guarda</text>
+<rect x="520" y="70" width="225" height="56" rx="8" fill="#4ade80" stroke="#334155"/>
+<text x="632" y="105" font-weight="bold">Red primero</text>
+<rect x="520" y="150" width="225" height="70" rx="8" fill="#e2e8f0" stroke="#334155"/>
+<text x="632" y="180">1. Pide el recurso</text><text x="632" y="204">a la red</text>
+<rect x="520" y="250" width="225" height="70" rx="8" fill="#e2e8f0" stroke="#334155"/>
+<text x="632" y="280">2. Guarda una copia</text><text x="632" y="304">en la caché</text>
+<rect x="520" y="350" width="225" height="70" rx="8" fill="#fde68a" stroke="#334155"/>
+<text x="632" y="380">3. Sin red: entrega</text><text x="632" y="404">la copia guardada</text>
+<rect x="770" y="70" width="215" height="56" rx="8" fill="#c4b5fd" stroke="#334155"/>
+<text x="877" y="95" font-weight="bold">Obsoleto y</text><text x="877" y="117" font-weight="bold">revalida</text>
+<rect x="770" y="150" width="215" height="70" rx="8" fill="#e2e8f0" stroke="#334155"/>
+<text x="877" y="180">1. Entrega la copia</text><text x="877" y="204">de inmediato</text>
+<rect x="770" y="250" width="215" height="70" rx="8" fill="#e2e8f0" stroke="#334155"/>
+<text x="877" y="280">2. Con red, pide la</text><text x="877" y="304">versión nueva</text>
+<rect x="770" y="350" width="215" height="70" rx="8" fill="#fde68a" stroke="#334155"/>
+<text x="877" y="380">3. Reemplaza la copia</text><text x="877" y="404">para la próxima vez</text>
+</g>
+<g font-size="16" fill="#334155" text-anchor="middle">
+<text x="500" y="468">Rojo: falla sin conexión. Amarillo: depende de que exista una copia.</text>
+<text x="500" y="498">Ninguna estrategia es la mejor en todo: cambia rapidez, frescura y robustez.</text>
+<text x="500" y="528">Los datos de la clase son sintéticos y salen del laboratorio.</text>
+</g>
+</svg>

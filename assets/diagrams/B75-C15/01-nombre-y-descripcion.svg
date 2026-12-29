@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Nombre y descripción accesibles de un SVG</title>
+<desc>A la izquierda, la estructura de un SVG con role img, aria-labelledby, un title y un desc. Flechas llevan el title al nombre accesible y el desc a la descripción accesible. A la derecha, lo que anuncia un lector de pantalla.</desc>
+<rect width="1000" height="560" fill="#f7f4ec"/>
+<defs><marker id="f" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#555"/></marker></defs>
+<text x="500" y="44" font-size="24" text-anchor="middle" fill="#2b2b2b" font-weight="bold">Un SVG con nombre y descripción propios</text>
+<text x="500" y="74" font-size="15" text-anchor="middle" fill="#555">El nombre dice qué es; la descripción cuenta lo que muestra</text>
+<rect x="30" y="100" width="420" height="410" rx="12" fill="#ffffff" stroke="#c9730a" stroke-width="2"/>
+<text x="240" y="132" font-size="17" text-anchor="middle" fill="#c9730a" font-weight="bold">Dentro del archivo SVG</text>
+<rect x="50" y="152" width="380" height="64" rx="8" fill="#ffe9c9" stroke="#c9730a" stroke-width="2"/>
+<text x="64" y="178" font-size="14" fill="#222" font-family="monospace">svg role="img"</text>
+<text x="64" y="200" font-size="14" fill="#222" font-family="monospace">aria-labelledby="t1 d1"</text>
+<rect x="70" y="236" width="360" height="64" rx="8" fill="#d6ecf5" stroke="#2a7fa5" stroke-width="2"/>
+<text x="84" y="262" font-size="14" fill="#222" font-family="monospace">title id="t1"</text>
+<text x="84" y="284" font-size="14" fill="#222">Dos ramas de un árbol</text>
+<rect x="70" y="320" width="360" height="64" rx="8" fill="#e3f1dc" stroke="#4a8f2f" stroke-width="2"/>
+<text x="84" y="346" font-size="14" fill="#222" font-family="monospace">desc id="d1"</text>
+<text x="84" y="368" font-size="14" fill="#222">Lluvia 0,3 y sin lluvia 0,7</text>
+<rect x="70" y="404" width="360" height="84" rx="8" fill="#f1f1f1" stroke="#888" stroke-width="2"/>
+<text x="84" y="430" font-size="14" fill="#222">Resto de formas y textos del dibujo</text>
+<text x="84" y="454" font-size="14" fill="#555">(se dibujan, pero el nombre ya</text>
+<text x="84" y="474" font-size="14" fill="#555">resume lo esencial)</text>
+<path d="M432 268 L538 268" stroke="#555" stroke-width="2" marker-end="url(#f)"/>
+<path d="M432 352 L538 352" stroke="#555" stroke-width="2" marker-end="url(#f)"/>
+<rect x="540" y="236" width="430" height="64" rx="12" fill="#d6ecf5" stroke="#2a7fa5" stroke-width="2"/>
+<text x="755" y="262" font-size="16" text-anchor="middle" fill="#222" font-weight="bold">Nombre accesible</text>
+<text x="755" y="284" font-size="14" text-anchor="middle" fill="#222">«Imagen: Dos ramas de un árbol…»</text>
+<rect x="540" y="320" width="430" height="64" rx="12" fill="#e3f1dc" stroke="#4a8f2f" stroke-width="2"/>
+<text x="755" y="346" font-size="16" text-anchor="middle" fill="#222" font-weight="bold">Descripción accesible</text>
+<text x="755" y="368" font-size="14" text-anchor="middle" fill="#222">«Lluvia 0,3 y sin lluvia 0,7»</text>
+<text x="755" y="440" font-size="15" text-anchor="middle" fill="#444">Los navegadores y lectores de pantalla</text>
+<text x="755" y="464" font-size="15" text-anchor="middle" fill="#444">no coinciden en todo: se prueba con varios</text>
+</svg>

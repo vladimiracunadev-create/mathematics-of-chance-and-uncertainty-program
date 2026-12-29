@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Del color a la razón de contraste</title>
+<desc>Cuatro pasos de izquierda a derecha para calcular la razón de contraste entre un gris 767676 y el blanco: pasar cada canal a luz lineal, combinar los canales en una luminancia, ordenar la más clara y la más oscura y aplicar la razón con 0,05 sumado a ambas. El resultado es 4,542.</desc>
+<rect width="1000" height="560" fill="#f7f4ec"/>
+<defs><marker id="f" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#555"/></marker></defs>
+<text x="500" y="44" font-size="24" text-anchor="middle" fill="#2b2b2b" font-weight="bold">Cómo se mide el contraste entre dos colores</text>
+<text x="500" y="74" font-size="15" text-anchor="middle" fill="#555">Ejemplo: texto gris #767676 sobre fondo blanco #ffffff</text>
+<rect x="30" y="110" width="210" height="230" rx="12" fill="#ffe9c9" stroke="#c9730a" stroke-width="2"/>
+<text x="135" y="142" font-size="17" text-anchor="middle" fill="#222" font-weight="bold">1. Canales</text>
+<text x="135" y="182" font-size="15" text-anchor="middle" fill="#333">R, G y B valen</text>
+<text x="135" y="206" font-size="15" text-anchor="middle" fill="#333">118 cada uno</text>
+<text x="135" y="246" font-size="15" text-anchor="middle" fill="#333">se dividen entre 255</text>
+<text x="135" y="270" font-size="15" text-anchor="middle" fill="#333">y se pasa a luz</text>
+<text x="135" y="294" font-size="15" text-anchor="middle" fill="#333">lineal con una curva</text>
+<rect x="280" y="110" width="210" height="230" rx="12" fill="#d6ecf5" stroke="#2a7fa5" stroke-width="2"/>
+<text x="385" y="142" font-size="17" text-anchor="middle" fill="#222" font-weight="bold">2. Luminancia</text>
+<text x="385" y="182" font-size="15" text-anchor="middle" fill="#333">L = 0,2126 R</text>
+<text x="385" y="206" font-size="15" text-anchor="middle" fill="#333">+ 0,7152 G</text>
+<text x="385" y="230" font-size="15" text-anchor="middle" fill="#333">+ 0,0722 B</text>
+<text x="385" y="274" font-size="15" text-anchor="middle" fill="#333">El verde pesa más:</text>
+<text x="385" y="298" font-size="15" text-anchor="middle" fill="#333">el ojo lo ve más claro</text>
+<rect x="530" y="110" width="210" height="230" rx="12" fill="#e3f1dc" stroke="#4a8f2f" stroke-width="2"/>
+<text x="635" y="142" font-size="17" text-anchor="middle" fill="#222" font-weight="bold">3. Ordenar</text>
+<text x="635" y="182" font-size="15" text-anchor="middle" fill="#333">Blanco: L = 1</text>
+<text x="635" y="206" font-size="15" text-anchor="middle" fill="#333">Gris: L ≈ 0,181</text>
+<text x="635" y="250" font-size="15" text-anchor="middle" fill="#333">La más clara va</text>
+<text x="635" y="274" font-size="15" text-anchor="middle" fill="#333">arriba de la razón,</text>
+<text x="635" y="298" font-size="15" text-anchor="middle" fill="#333">la oscura abajo</text>
+<rect x="780" y="110" width="190" height="230" rx="12" fill="#eadcf5" stroke="#7a4fa5" stroke-width="2"/>
+<text x="875" y="142" font-size="17" text-anchor="middle" fill="#222" font-weight="bold">4. Razón</text>
+<text x="875" y="182" font-size="15" text-anchor="middle" fill="#333">(1 + 0,05)</text>
+<text x="875" y="206" font-size="15" text-anchor="middle" fill="#333">÷ (0,181 + 0,05)</text>
+<text x="875" y="260" font-size="20" text-anchor="middle" fill="#222" font-weight="bold">≈ 4,54 : 1</text>
+<text x="875" y="300" font-size="15" text-anchor="middle" fill="#333">justo sobre 4,5</text>
+<path d="M242 225 L278 225" stroke="#555" stroke-width="2" marker-end="url(#f)"/>
+<path d="M492 225 L528 225" stroke="#555" stroke-width="2" marker-end="url(#f)"/>
+<path d="M742 225 L778 225" stroke="#555" stroke-width="2" marker-end="url(#f)"/>
+<rect x="30" y="380" width="940" height="140" rx="12" fill="#ffffff" stroke="#888" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="500" y="414" font-size="17" text-anchor="middle" fill="#222" font-weight="bold">Umbrales de las pautas de accesibilidad para texto</text>
+<text x="500" y="448" font-size="15" text-anchor="middle" fill="#333">3 : 1 texto grande y elementos gráficos · 4,5 : 1 texto normal (nivel AA)</text>
+<text x="500" y="474" font-size="15" text-anchor="middle" fill="#333">7 : 1 texto normal con exigencia reforzada (nivel AAA)</text>
+<text x="500" y="500" font-size="15" text-anchor="middle" fill="#555">Los umbrales son convenciones normativas; cumplirlos no garantiza que todos lean con comodidad</text>
+</svg>

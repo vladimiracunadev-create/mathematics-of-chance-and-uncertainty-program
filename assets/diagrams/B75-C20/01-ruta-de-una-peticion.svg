@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Ruta de una petición con caché opcional</title>
+<desc>Diagrama de flujo. La página pide un archivo. Si la persona no activó el guardado, la petición va directa a la red. Si lo activó, el service worker la intercepta, busca en el caché y decide según la estrategia si responde con la copia guardada o consulta la red. La respuesta vuelve a la página en ambos casos.</desc>
+<rect width="1000" height="560" fill="#f7f4ec"/>
+<defs><marker id="f" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#555"/></marker></defs>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#2b2b2b" font-weight="bold">La caché solo actúa si la persona la activó</text>
+<rect x="40" y="200" width="180" height="90" rx="12" fill="#ffe9c9" stroke="#c9730a" stroke-width="2"/>
+<text x="130" y="240" font-size="17" text-anchor="middle" fill="#2b2b2b">La página</text>
+<text x="130" y="264" font-size="17" text-anchor="middle" fill="#2b2b2b">pide un archivo</text>
+<line x1="220" y1="245" x2="290" y2="245" stroke="#555" stroke-width="3" marker-end="url(#f)"/>
+<rect x="300" y="190" width="200" height="110" rx="12" fill="#ffffff" stroke="#555" stroke-width="2"/>
+<text x="400" y="232" font-size="17" text-anchor="middle" fill="#2b2b2b" font-weight="bold">¿Activó el</text>
+<text x="400" y="258" font-size="17" text-anchor="middle" fill="#2b2b2b" font-weight="bold">guardado?</text>
+<text x="400" y="284" font-size="14" text-anchor="middle" fill="#555">decisión de la persona</text>
+<line x1="400" y1="190" x2="400" y2="120" stroke="#555" stroke-width="3" marker-end="url(#f)"/>
+<text x="412" y="160" font-size="15" fill="#555">no</text>
+<rect x="300" y="60" width="200" height="60" rx="12" fill="#d6ecf5" stroke="#2a7fa5" stroke-width="2"/>
+<text x="400" y="96" font-size="16" text-anchor="middle" fill="#2b2b2b">Directo a la red</text>
+<line x1="500" y1="245" x2="570" y2="245" stroke="#555" stroke-width="3" marker-end="url(#f)"/>
+<text x="535" y="232" font-size="15" text-anchor="middle" fill="#555">sí</text>
+<rect x="580" y="190" width="200" height="110" rx="12" fill="#e3f1dc" stroke="#4a8f2f" stroke-width="2"/>
+<text x="680" y="232" font-size="17" text-anchor="middle" fill="#2b2b2b" font-weight="bold">Service worker</text>
+<text x="680" y="258" font-size="15" text-anchor="middle" fill="#2b2b2b">intercepta la petición</text>
+<text x="680" y="282" font-size="15" text-anchor="middle" fill="#2b2b2b">y aplica la estrategia</text>
+<line x1="680" y1="300" x2="560" y2="380" stroke="#555" stroke-width="3" marker-end="url(#f)"/>
+<line x1="680" y1="300" x2="820" y2="380" stroke="#555" stroke-width="3" marker-end="url(#f)"/>
+<rect x="420" y="385" width="230" height="90" rx="12" fill="#ffe9c9" stroke="#c9730a" stroke-width="2"/>
+<text x="535" y="424" font-size="16" text-anchor="middle" fill="#2b2b2b">Copia guardada</text>
+<text x="535" y="450" font-size="15" text-anchor="middle" fill="#2b2b2b">rápida, funciona sin red</text>
+<rect x="720" y="385" width="230" height="90" rx="12" fill="#d6ecf5" stroke="#2a7fa5" stroke-width="2"/>
+<text x="835" y="424" font-size="16" text-anchor="middle" fill="#2b2b2b">Red</text>
+<text x="835" y="450" font-size="15" text-anchor="middle" fill="#2b2b2b">actual, puede fallar</text>
+<text x="760" y="82" font-size="15" text-anchor="middle" fill="#555">Cualquiera sea el camino, la respuesta vuelve a la página</text>
+<text x="500" y="525" font-size="15" text-anchor="middle" fill="#555">Sin activar el guardado la página funciona igual: es la regla de una caché opcional</text>
+</svg>

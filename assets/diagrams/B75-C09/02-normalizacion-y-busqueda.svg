@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Dos formas de escribir é y cómo la normalización las une</title>
+<desc>A la izquierda, la letra é como un solo punto de código U+00E9 y como dos puntos de código, e más un acento combinante. Ambas pasan por la normalización NFC y quedan iguales. A la derecha, una búsqueda sin tildes: se descomponen las letras, se quitan las marcas combinantes y se comparan en minúsculas, de modo que algebra encuentra Álgebra.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Lo que se ve igual no siempre es igual</text>
+<defs><marker id="f" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<g font-size="17" fill="#0f172a" text-anchor="middle">
+<text x="250" y="85" font-size="19" font-weight="bold">Igualdad de texto</text>
+<rect x="40" y="110" width="420" height="80" rx="8" fill="#bae6fd" stroke="#334155"/>
+<text x="250" y="142">Forma 1: un solo punto de código</text><text x="250" y="170">U+00E9, longitud 1</text>
+<rect x="40" y="230" width="420" height="80" rx="8" fill="#fde68a" stroke="#334155"/>
+<text x="250" y="262">Forma 2: dos puntos de código</text><text x="250" y="290">e (U+0065) + acento (U+0301), longitud 2</text>
+<rect x="40" y="350" width="420" height="80" rx="8" fill="#bbf7d0" stroke="#334155"/>
+<text x="250" y="382">Tras normalizar a NFC: iguales</text><text x="250" y="410">antes de normalizar, la comparación da falso</text>
+<path d="M250 190 L250 226" stroke="#334155" stroke-width="2"/>
+<path d="M250 310 L250 346" stroke="#334155" stroke-width="2" marker-end="url(#f)"/>
+<text x="750" y="85" font-size="19" font-weight="bold">Búsqueda sin tildes</text>
+<rect x="540" y="110" width="420" height="60" rx="8" fill="#e2e8f0" stroke="#334155"/>
+<text x="750" y="147">1. Descomponer (NFD): Á pasa a A + acento</text>
+<rect x="540" y="200" width="420" height="60" rx="8" fill="#e2e8f0" stroke="#334155"/>
+<text x="750" y="237">2. Quitar las marcas combinantes</text>
+<rect x="540" y="290" width="420" height="60" rx="8" fill="#e2e8f0" stroke="#334155"/>
+<text x="750" y="327">3. Pasar a minúsculas (casefold)</text>
+<rect x="540" y="380" width="420" height="60" rx="8" fill="#bbf7d0" stroke="#334155"/>
+<text x="750" y="417">algebra encuentra Álgebra lineal</text>
+<path d="M750 170 L750 196" stroke="#334155" stroke-width="2" marker-end="url(#f)"/>
+<path d="M750 260 L750 286" stroke="#334155" stroke-width="2" marker-end="url(#f)"/>
+<path d="M750 350 L750 376" stroke="#334155" stroke-width="2" marker-end="url(#f)"/>
+</g>
+<text x="500" y="490" font-size="16" text-anchor="middle" fill="#334155">Quitar tildes sirve para buscar, no para guardar: el título original conserva sus acentos.</text>
+<text x="500" y="518" font-size="16" text-anchor="middle" fill="#334155">En español la tilde distingue palabras; la búsqueda indulgente las trata como candidatas, no como idénticas.</text>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Debounce y throttle sobre ocho pulsaciones</title>
+<desc>Línea de tiempo de 0 a 1800 milisegundos con ocho pulsaciones. El debounce de 300 ms ejecuta tres veces, en 610, 1260 y 1800. El throttle de 300 ms ejecuta cuatro veces, en 0, 310, 900 y 1500.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Dos formas de ahorrar trabajo ante ráfagas de eventos</text>
+<text x="40" y="115" font-size="18" fill="#0f172a" font-weight="bold">Pulsaciones (8)</text>
+<line x1="60" y1="150" x2="940" y2="150" stroke="#334155" stroke-width="2"/>
+<g fill="#0b5fff" stroke="#0f172a" stroke-width="1">
+<circle cx="60" cy="150" r="9"/><circle cx="99" cy="150" r="9"/><circle cx="132" cy="150" r="9"/><circle cx="170" cy="150" r="9"/><circle cx="209" cy="150" r="9"/><circle cx="492" cy="150" r="9"/><circle cx="521" cy="150" r="9"/><circle cx="780" cy="150" r="9"/>
+</g>
+<g font-size="16" fill="#0f172a" text-anchor="middle">
+<text x="60" y="190">0</text><text x="209" y="190">310</text><text x="492" y="190">900</text><text x="780" y="190">1500</text>
+</g>
+<text x="40" y="250" font-size="18" fill="#0f172a" font-weight="bold">Debounce 300 ms: ejecuta 3 veces</text>
+<line x1="60" y1="290" x2="940" y2="290" stroke="#334155" stroke-width="2"/>
+<g fill="#16a34a" stroke="#0f172a" stroke-width="1"><rect x="347" y="276" width="26" height="28"/><rect x="662" y="276" width="26" height="28"/><rect x="913" y="276" width="26" height="28"/></g>
+<g font-size="16" fill="#0f172a" text-anchor="middle"><text x="360" y="330">610</text><text x="675" y="330">1260</text><text x="920" y="330">1800</text></g>
+<text x="40" y="390" font-size="18" fill="#0f172a" font-weight="bold">Throttle 300 ms: ejecuta 4 veces</text>
+<line x1="60" y1="430" x2="940" y2="430" stroke="#334155" stroke-width="2"/>
+<g fill="#dc2626" stroke="#0f172a" stroke-width="1"><rect x="47" y="416" width="26" height="28"/><rect x="196" y="416" width="26" height="28"/><rect x="479" y="416" width="26" height="28"/><rect x="767" y="416" width="26" height="28"/></g>
+<g font-size="16" fill="#0f172a" text-anchor="middle"><text x="60" y="470">0</text><text x="209" y="470">310</text><text x="492" y="470">900</text><text x="780" y="470">1500</text></g>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#475569">Escala: 1 px del dibujo equivale a unos 2,1 ms; el eje llega a 1800 ms.</text>
+</svg>

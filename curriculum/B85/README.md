@@ -3,9 +3,9 @@
 
 # 📘 Bloque 85 — Ciencia autónoma supervisada
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 1801 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 1824 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-1801-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-1824-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -111,12 +111,12 @@ En este caso inventado se parte de mil hipótesis candidatas. Cien describen un 
 <!-- clases:inicio -->
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
-| [B85-C01 — Hipótesis](B85-C01.md) | 📝 ficha (por desarrollar) | B77, B80, B98 |
-| [B85-C02 — Prerregistro](B85-C02.md) | 📝 ficha (por desarrollar) | B77, B80, B98 |
-| [B85-C03 — Diseño experimental](B85-C03.md) | 📝 ficha (por desarrollar) | B77, B80, B98 |
-| [B85-C04 — Agentes críticos](B85-C04.md) | 📝 ficha (por desarrollar) | B77, B80, B98 |
-| [B85-C05 — Registro de experimentos](B85-C05.md) | 📝 ficha (por desarrollar) | B77, B80, B98 |
-| [B85-C06 — Proveniencia](B85-C06.md) | 📝 ficha (por desarrollar) | B77, B80, B98 |
+| [B85-C01 — Hipótesis](B85-C01.md) | ✅ desarrollada | B77, B80, B98 |
+| [B85-C02 — Prerregistro](B85-C02.md) | ✅ desarrollada | B77, B80, B98 |
+| [B85-C03 — Diseño experimental](B85-C03.md) | ✅ desarrollada | B77, B80, B98 |
+| [B85-C04 — Agentes críticos](B85-C04.md) | ✅ desarrollada | B77, B80, B98 |
+| [B85-C05 — Registro de experimentos](B85-C05.md) | ✅ desarrollada | B77, B80, B98 |
+| [B85-C06 — Proveniencia](B85-C06.md) | ✅ desarrollada | B77, B80, B98 |
 | [B85-C07 — Resultados nulos](B85-C07.md) | 📝 ficha (por desarrollar) | B77, B80, B98 |
 | [B85-C08 — Replicación](B85-C08.md) | 📝 ficha (por desarrollar) | B77, B80, B98 |
 | [B85-C09 — Publicación](B85-C09.md) | 📝 ficha (por desarrollar) | B77, B80, B98 |

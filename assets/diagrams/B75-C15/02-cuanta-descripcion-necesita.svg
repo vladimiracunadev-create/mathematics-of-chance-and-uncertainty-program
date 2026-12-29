@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Cuánta descripción necesita un diagrama</title>
+<desc>Árbol de decisión de arriba abajo: primero se pregunta si el diagrama aporta información; si no, se marca como decorativo. Si sí, se pregunta si cabe en una frase; si cabe, basta un nombre y una descripción breve; si no, se añade la explicación en el texto o una tabla con los datos.</desc>
+<rect width="1000" height="560" fill="#f7f4ec"/>
+<defs><marker id="f" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#555"/></marker></defs>
+<text x="500" y="44" font-size="24" text-anchor="middle" fill="#2b2b2b" font-weight="bold">Decidir cuánta descripción lleva cada figura</text>
+<rect x="300" y="80" width="400" height="70" rx="12" fill="#ffe9c9" stroke="#c9730a" stroke-width="2"/>
+<text x="500" y="122" font-size="17" text-anchor="middle" fill="#222" font-weight="bold">¿La figura aporta información?</text>
+<path d="M300 115 L180 115 L180 218" fill="none" stroke="#555" stroke-width="2" marker-end="url(#f)"/>
+<text x="240" y="106" font-size="15" fill="#b03a3a" font-weight="bold">no</text>
+<path d="M700 115 L780 115 L780 218" fill="none" stroke="#555" stroke-width="2" marker-end="url(#f)"/>
+<text x="730" y="106" font-size="15" fill="#4a8f2f" font-weight="bold">sí</text>
+<rect x="30" y="220" width="300" height="130" rx="12" fill="#f1f1f1" stroke="#888" stroke-width="2"/>
+<text x="180" y="254" font-size="17" text-anchor="middle" fill="#222" font-weight="bold">Decorativa</text>
+<text x="180" y="286" font-size="15" text-anchor="middle" fill="#333">Se oculta a las tecnologías</text>
+<text x="180" y="308" font-size="15" text-anchor="middle" fill="#333">de apoyo: no estorba</text>
+<rect x="560" y="220" width="420" height="70" rx="12" fill="#d6ecf5" stroke="#2a7fa5" stroke-width="2"/>
+<text x="770" y="262" font-size="17" text-anchor="middle" fill="#222" font-weight="bold">¿Se resume en una frase?</text>
+<path d="M660 290 L660 350 L520 350 L520 388" fill="none" stroke="#555" stroke-width="2" marker-end="url(#f)"/>
+<text x="580" y="342" font-size="15" fill="#4a8f2f" font-weight="bold">sí</text>
+<path d="M880 290 L880 350 L860 350 L860 388" fill="none" stroke="#555" stroke-width="2" marker-end="url(#f)"/>
+<text x="900" y="342" font-size="15" fill="#b03a3a" font-weight="bold">no</text>
+<rect x="340" y="390" width="320" height="130" rx="12" fill="#e3f1dc" stroke="#4a8f2f" stroke-width="2"/>
+<text x="500" y="424" font-size="17" text-anchor="middle" fill="#222" font-weight="bold">Nombre y desc breves</text>
+<text x="500" y="456" font-size="15" text-anchor="middle" fill="#333">Una o dos frases con</text>
+<text x="500" y="478" font-size="15" text-anchor="middle" fill="#333">la información esencial</text>
+<rect x="690" y="390" width="290" height="130" rx="12" fill="#eadcf5" stroke="#7a4fa5" stroke-width="2"/>
+<text x="835" y="424" font-size="17" text-anchor="middle" fill="#222" font-weight="bold">Texto o tabla aparte</text>
+<text x="835" y="456" font-size="15" text-anchor="middle" fill="#333">Se explica en el cuerpo</text>
+<text x="835" y="478" font-size="15" text-anchor="middle" fill="#333">o se ofrecen los datos</text>
+</svg>

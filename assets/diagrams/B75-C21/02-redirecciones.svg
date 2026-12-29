@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Cadenas de redirección: una correcta y un bucle</title>
+<desc>Arriba, una cadena correcta: la dirección antigua clase-vieja redirige a clase-media y esta a B75-C04, donde está el contenido, en dos saltos. Abajo, un bucle: a redirige a b, b a c y c de nuevo a a, de modo que el navegador nunca llega a un contenido y el programa lo detecta tras tres saltos.</desc>
+<rect width="1000" height="560" fill="#f7f4ec"/>
+<defs><marker id="f" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#555"/></marker></defs>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#2b2b2b" font-weight="bold">Una redirección es una promesa que hay que cumplir</text>
+<text x="40" y="92" font-size="18" fill="#4a8f2f" font-weight="bold">Cadena correcta: 2 saltos</text>
+<rect x="40" y="110" width="240" height="90" rx="12" fill="#ffe9c9" stroke="#c9730a" stroke-width="2"/>
+<text x="160" y="150" font-size="17" text-anchor="middle" fill="#2b2b2b">/clase-vieja</text>
+<text x="160" y="178" font-size="14" text-anchor="middle" fill="#555">dirección guardada</text>
+<line x1="280" y1="155" x2="360" y2="155" stroke="#555" stroke-width="3" marker-end="url(#f)"/>
+<text x="320" y="142" font-size="14" text-anchor="middle" fill="#555">salto 1</text>
+<rect x="370" y="110" width="240" height="90" rx="12" fill="#ffe9c9" stroke="#c9730a" stroke-width="2"/>
+<text x="490" y="150" font-size="17" text-anchor="middle" fill="#2b2b2b">/clase-media</text>
+<text x="490" y="178" font-size="14" text-anchor="middle" fill="#555">paso intermedio</text>
+<line x1="610" y1="155" x2="690" y2="155" stroke="#555" stroke-width="3" marker-end="url(#f)"/>
+<text x="650" y="142" font-size="14" text-anchor="middle" fill="#555">salto 2</text>
+<rect x="700" y="110" width="260" height="90" rx="12" fill="#e3f1dc" stroke="#4a8f2f" stroke-width="2"/>
+<text x="830" y="150" font-size="17" text-anchor="middle" fill="#2b2b2b">/B75-C04</text>
+<text x="830" y="178" font-size="14" text-anchor="middle" fill="#555">contenido real</text>
+<text x="40" y="262" font-size="16" fill="#555">Mejor acortar la cadena: apuntar /clase-vieja directamente a /B75-C04 deja un solo salto</text>
+<text x="40" y="320" font-size="18" fill="#b5482c" font-weight="bold">Bucle: nunca se llega al contenido</text>
+<rect x="60" y="346" width="200" height="90" rx="12" fill="#f9dcd3" stroke="#b5482c" stroke-width="2"/>
+<text x="160" y="396" font-size="17" text-anchor="middle" fill="#2b2b2b">/a</text>
+<line x1="260" y1="391" x2="340" y2="391" stroke="#555" stroke-width="3" marker-end="url(#f)"/>
+<rect x="350" y="346" width="200" height="90" rx="12" fill="#f9dcd3" stroke="#b5482c" stroke-width="2"/>
+<text x="450" y="396" font-size="17" text-anchor="middle" fill="#2b2b2b">/b</text>
+<line x1="550" y1="391" x2="630" y2="391" stroke="#555" stroke-width="3" marker-end="url(#f)"/>
+<rect x="640" y="346" width="200" height="90" rx="12" fill="#f9dcd3" stroke="#b5482c" stroke-width="2"/>
+<text x="740" y="396" font-size="17" text-anchor="middle" fill="#2b2b2b">/c</text>
+<path d="M740 436 L740 480 L160 480 L160 440" fill="none" stroke="#b5482c" stroke-width="3" marker-end="url(#f)"/>
+<text x="450" y="505" font-size="15" text-anchor="middle" fill="#b5482c">c vuelve a a: el navegador da error tras demasiados saltos</text>
+<text x="900" y="396" font-size="15" fill="#555">3 saltos</text>
+<text x="900" y="418" font-size="15" fill="#555">y vuelta</text>
+</svg>

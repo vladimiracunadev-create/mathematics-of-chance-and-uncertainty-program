@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Los mismos dos valores con el eje en cero y con el eje truncado</title>
+<desc>Dos gráficos de barras con los valores 80 y 100. A la izquierda el eje empieza en 0 y la segunda barra es un 25 por ciento más alta, factor de mentira 1. A la derecha el eje empieza en 70 y la segunda barra parece tres veces más alta que la primera, factor de mentira 8.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Mismos datos, dos impresiones distintas</text>
+<g font-size="18" fill="#0f172a" text-anchor="middle">
+<text x="250" y="85" font-weight="bold">Eje desde 0</text>
+<text x="750" y="85" font-weight="bold">Eje desde 70</text>
+</g>
+<line x1="90" y1="440" x2="440" y2="440" stroke="#0f172a" stroke-width="2"/>
+<line x1="90" y1="120" x2="90" y2="440" stroke="#0f172a" stroke-width="2"/>
+<rect x="150" y="200" width="100" height="240" fill="#94a3b8" stroke="#334155"/>
+<rect x="290" y="140" width="100" height="300" fill="#38bdf8" stroke="#334155"/>
+<line x1="590" y1="440" x2="940" y2="440" stroke="#0f172a" stroke-width="2"/>
+<line x1="590" y1="120" x2="590" y2="440" stroke="#0f172a" stroke-width="2"/>
+<rect x="650" y="410" width="100" height="30" fill="#94a3b8" stroke="#334155"/>
+<rect x="790" y="350" width="100" height="90" fill="#38bdf8" stroke="#334155"/>
+<g font-size="17" fill="#0f172a" text-anchor="middle">
+<text x="200" y="465">A = 80</text><text x="340" y="465">B = 100</text>
+<text x="700" y="465">A = 80</text><text x="840" y="465">B = 100</text>
+<text x="76" y="446" text-anchor="end">0</text>
+<text x="76" y="146" text-anchor="end">100</text>
+<text x="576" y="446" text-anchor="end">70</text>
+<text x="576" y="356" text-anchor="end">100</text>
+</g>
+<g font-size="16" fill="#334155" text-anchor="middle">
+<text x="250" y="505">B parece 1,25 veces A: factor de mentira 1</text>
+<text x="750" y="505">B parece 3 veces A: factor de mentira 8</text>
+<text x="500" y="540">Factor de mentira = efecto dibujado dividido por efecto real en los datos.</text>
+</g>
+</svg>

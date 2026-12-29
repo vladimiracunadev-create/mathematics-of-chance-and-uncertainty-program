@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Capas de estilo de menor a mayor en un diseño mobile-first</title>
+<desc>Tres rectángulos anidados de menor a mayor: la base para cualquier pantalla, la capa que se añade desde 600 píxeles de ancho y la capa que se añade desde 1024 píxeles. A la derecha, cuántas reglas aplican en cada caso y el principio de añadir, no deshacer.</desc>
+<rect width="1000" height="560" fill="#f7f4ec"/>
+<text x="500" y="44" font-size="24" text-anchor="middle" fill="#2b2b2b" font-weight="bold">Se empieza por lo mínimo y se añade al crecer</text>
+<text x="500" y="74" font-size="15" text-anchor="middle" fill="#555">Las condiciones usan ancho mínimo: cada capa suma sobre la anterior</text>
+<rect x="30" y="110" width="560" height="410" rx="12" fill="#e3f1dc" stroke="#4a8f2f" stroke-width="2"/>
+<text x="50" y="140" font-size="17" fill="#222" font-weight="bold">Base · cualquier ancho</text>
+<text x="50" y="164" font-size="14" fill="#333">Una columna, texto legible, controles grandes</text>
+<rect x="60" y="190" width="490" height="300" rx="12" fill="#d6ecf5" stroke="#2a7fa5" stroke-width="2"/>
+<text x="80" y="220" font-size="17" fill="#222" font-weight="bold">Desde 600 px de ancho</text>
+<text x="80" y="244" font-size="14" fill="#333">Más espacio y márgenes mayores</text>
+<rect x="90" y="270" width="430" height="190" rx="12" fill="#ffe9c9" stroke="#c9730a" stroke-width="2"/>
+<text x="110" y="300" font-size="17" fill="#222" font-weight="bold">Desde 1024 px de ancho</text>
+<text x="110" y="324" font-size="14" fill="#333">Varias columnas y barra lateral</text>
+<text x="110" y="370" font-size="14" fill="#555">Los 600 px y los 1024 px son</text>
+<text x="110" y="392" font-size="14" fill="#555">puntos de ruptura habituales:</text>
+<text x="110" y="414" font-size="14" fill="#555">se eligen según el contenido</text>
+<rect x="620" y="110" width="350" height="130" rx="12" fill="#ffffff" stroke="#888" stroke-width="2"/>
+<text x="795" y="142" font-size="17" text-anchor="middle" fill="#222" font-weight="bold">En una pantalla de 360 px</text>
+<text x="795" y="176" font-size="15" text-anchor="middle" fill="#333">Se aplica solo la base</text>
+<text x="795" y="200" font-size="15" text-anchor="middle" fill="#333">No se descargan ni se</text>
+<text x="795" y="222" font-size="15" text-anchor="middle" fill="#333">deshacen reglas de otras capas</text>
+<rect x="620" y="260" width="350" height="130" rx="12" fill="#ffffff" stroke="#888" stroke-width="2"/>
+<text x="795" y="292" font-size="17" text-anchor="middle" fill="#222" font-weight="bold">En una pantalla de 1280 px</text>
+<text x="795" y="326" font-size="15" text-anchor="middle" fill="#333">Se aplican las tres capas</text>
+<text x="795" y="350" font-size="15" text-anchor="middle" fill="#333">en orden: base, media y amplia</text>
+<rect x="620" y="410" width="350" height="110" rx="12" fill="#fde2e2" stroke="#b03a3a" stroke-width="2"/>
+<text x="795" y="442" font-size="17" text-anchor="middle" fill="#222" font-weight="bold">Idea clave</text>
+<text x="795" y="472" font-size="15" text-anchor="middle" fill="#333">La versión pequeña es la que</text>
+<text x="795" y="494" font-size="15" text-anchor="middle" fill="#333">siempre funciona; lo demás mejora</text>
+</svg>

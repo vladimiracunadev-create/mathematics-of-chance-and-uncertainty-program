@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Esquema de encabezados correcto y con salto de nivel</title>
+<desc>Dos esquemas de encabezados lado a lado. A la izquierda, uno correcto: h1, dos h2 y un h3 bajo el primer h2. A la derecha, uno con salto de nivel: un h3 colgando directamente de un h1, marcado en rojo como error.</desc>
+<rect width="1000" height="560" fill="#f7f4ec"/>
+<text x="500" y="44" font-size="24" text-anchor="middle" fill="#2b2b2b" font-weight="bold">Los encabezados son el índice que oye quien no ve la página</text>
+<text x="500" y="74" font-size="15" text-anchor="middle" fill="#555">Un lector de pantalla permite saltar de encabezado en encabezado: el esquema debe tener sentido</text>
+<rect x="30" y="100" width="440" height="410" rx="12" fill="#ffffff" stroke="#4a8f2f" stroke-width="2"/>
+<text x="250" y="134" font-size="18" text-anchor="middle" fill="#4a8f2f" font-weight="bold">Esquema correcto</text>
+<rect x="60" y="160" width="380" height="50" rx="8" fill="#e3f1dc" stroke="#4a8f2f" stroke-width="2"/>
+<text x="76" y="192" font-size="16" fill="#222">h1 · Probabilidad condicional</text>
+<rect x="100" y="230" width="340" height="50" rx="8" fill="#e3f1dc" stroke="#4a8f2f" stroke-width="2"/>
+<text x="116" y="262" font-size="16" fill="#222">h2 · Definición</text>
+<rect x="140" y="300" width="300" height="50" rx="8" fill="#e3f1dc" stroke="#4a8f2f" stroke-width="2"/>
+<text x="156" y="332" font-size="16" fill="#222">h3 · Caso particular</text>
+<rect x="100" y="370" width="340" height="50" rx="8" fill="#e3f1dc" stroke="#4a8f2f" stroke-width="2"/>
+<text x="116" y="402" font-size="16" fill="#222">h2 · Ejemplo trabajado</text>
+<text x="250" y="468" font-size="15" text-anchor="middle" fill="#444">Cada nivel baja de uno en uno</text>
+<text x="250" y="490" font-size="15" text-anchor="middle" fill="#444">y cuelga de su padre</text>
+<rect x="530" y="100" width="440" height="410" rx="12" fill="#ffffff" stroke="#b03a3a" stroke-width="2"/>
+<text x="750" y="134" font-size="18" text-anchor="middle" fill="#b03a3a" font-weight="bold">Esquema con salto</text>
+<rect x="560" y="160" width="380" height="50" rx="8" fill="#fde2e2" stroke="#b03a3a" stroke-width="2"/>
+<text x="576" y="192" font-size="16" fill="#222">h1 · Probabilidad condicional</text>
+<rect x="640" y="230" width="300" height="50" rx="8" fill="#fde2e2" stroke="#b03a3a" stroke-width="3" stroke-dasharray="7 4"/>
+<text x="656" y="262" font-size="16" fill="#222">h3 · Definición</text>
+<text x="560" y="262" font-size="26" fill="#b03a3a" font-weight="bold">?</text>
+<rect x="560" y="300" width="380" height="50" rx="8" fill="#fde2e2" stroke="#b03a3a" stroke-width="2"/>
+<text x="576" y="332" font-size="16" fill="#222">h2 · Ejemplo trabajado</text>
+<text x="750" y="398" font-size="15" text-anchor="middle" fill="#444">Falta el nivel h2 entre h1 y h3</text>
+<text x="750" y="420" font-size="15" text-anchor="middle" fill="#444">y el esquema parece desordenado</text>
+<text x="750" y="468" font-size="15" text-anchor="middle" fill="#b03a3a">El laboratorio lo detecta con la regla R1</text>
+</svg>

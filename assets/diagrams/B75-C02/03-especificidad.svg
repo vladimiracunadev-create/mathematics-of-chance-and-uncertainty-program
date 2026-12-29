@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Especificidad de ocho selectores</title>
+<desc>Tabla con ocho selectores y su especificidad como tres contadores: ids, clases y elementos, calculados por el laboratorio. El selector con id gana a todos los demás salvo a otro con más ids.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Especificidad: tres contadores, no un número</text>
+<rect x="40" y="70" width="920" height="46" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="60" y="100" font-size="18" fill="#0f172a" font-weight="bold">Selector</text>
+<text x="620" y="100" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">ids</text>
+<text x="740" y="100" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">clases</text>
+<text x="880" y="100" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">elementos</text>
+<g stroke="#334155" stroke-width="1">
+<rect x="40" y="116" width="920" height="42" fill="#fff"/><rect x="40" y="158" width="920" height="42" fill="#f1f5f9"/>
+<rect x="40" y="200" width="920" height="42" fill="#fff"/><rect x="40" y="242" width="920" height="42" fill="#f1f5f9"/>
+<rect x="40" y="284" width="920" height="42" fill="#fff"/><rect x="40" y="326" width="920" height="42" fill="#f1f5f9"/>
+<rect x="40" y="368" width="920" height="42" fill="#fff"/><rect x="40" y="410" width="920" height="42" fill="#f1f5f9"/>
+</g>
+<g font-size="18" fill="#0f172a" font-family="monospace">
+<text x="60" y="144">p</text><text x="620" y="144" text-anchor="middle">0</text><text x="740" y="144" text-anchor="middle">0</text><text x="880" y="144" text-anchor="middle">1</text>
+<text x="60" y="186">p.nota</text><text x="620" y="186" text-anchor="middle">0</text><text x="740" y="186" text-anchor="middle">1</text><text x="880" y="186" text-anchor="middle">1</text>
+<text x="60" y="228">#aviso</text><text x="620" y="228" text-anchor="middle">1</text><text x="740" y="228" text-anchor="middle">0</text><text x="880" y="228" text-anchor="middle">0</text>
+<text x="60" y="270">nav ul li a</text><text x="620" y="270" text-anchor="middle">0</text><text x="740" y="270" text-anchor="middle">0</text><text x="880" y="270" text-anchor="middle">4</text>
+<text x="60" y="312">a:hover</text><text x="620" y="312" text-anchor="middle">0</text><text x="740" y="312" text-anchor="middle">1</text><text x="880" y="312" text-anchor="middle">1</text>
+<text x="60" y="354">input[type=text]</text><text x="620" y="354" text-anchor="middle">0</text><text x="740" y="354" text-anchor="middle">1</text><text x="880" y="354" text-anchor="middle">1</text>
+<text x="60" y="396">#menu .item:first-child</text><text x="620" y="396" text-anchor="middle">1</text><text x="740" y="396" text-anchor="middle">2</text><text x="880" y="396" text-anchor="middle">0</text>
+<text x="60" y="438">main article h2::before</text><text x="620" y="438" text-anchor="middle">0</text><text x="740" y="438" text-anchor="middle">0</text><text x="880" y="438" text-anchor="middle">4</text>
+</g>
+<text x="500" y="490" font-size="16" text-anchor="middle" fill="#0f172a">Cuatro elementos (0,0,4) pierden contra una sola clase (0,1,0): los contadores no se suman.</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#475569">Cifras impresas por el laboratorio.</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Versiones de la caché y limpieza de las antiguas</title>
+<desc>Tres etapas en fila: instalar guarda las seis piezas de la versión nueva en una caché con otro nombre, activar borra las cachés que ya no son la vigente y el uso diario sirve la vigente. Debajo, barras que comparan 372 kilobytes guardados antes de limpiar con 192 después.</desc>
+<rect width="1000" height="560" fill="#f7f4ec"/>
+<defs><marker id="f" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#555"/></marker></defs>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#2b2b2b" font-weight="bold">Una caché nueva por versión, y limpieza al activar</text>
+<rect x="40" y="80" width="260" height="170" rx="12" fill="#d6ecf5" stroke="#2a7fa5" stroke-width="2"/>
+<text x="170" y="116" font-size="18" text-anchor="middle" fill="#2a7fa5" font-weight="bold">1. Instalar</text>
+<text x="170" y="150" font-size="15" text-anchor="middle" fill="#2b2b2b">Guarda las 6 piezas</text>
+<text x="170" y="176" font-size="15" text-anchor="middle" fill="#2b2b2b">en «clases-v2»</text>
+<text x="170" y="202" font-size="15" text-anchor="middle" fill="#2b2b2b">y la v1 sigue en uso</text>
+<line x1="300" y1="165" x2="370" y2="165" stroke="#555" stroke-width="3" marker-end="url(#f)"/>
+<rect x="380" y="80" width="260" height="170" rx="12" fill="#ffe9c9" stroke="#c9730a" stroke-width="2"/>
+<text x="510" y="116" font-size="18" text-anchor="middle" fill="#c9730a" font-weight="bold">2. Activar</text>
+<text x="510" y="150" font-size="15" text-anchor="middle" fill="#2b2b2b">Borra todo lo que</text>
+<text x="510" y="176" font-size="15" text-anchor="middle" fill="#2b2b2b">no sea «clases-v2»</text>
+<text x="510" y="202" font-size="15" text-anchor="middle" fill="#2b2b2b">y libera espacio</text>
+<line x1="640" y1="165" x2="710" y2="165" stroke="#555" stroke-width="3" marker-end="url(#f)"/>
+<rect x="720" y="80" width="240" height="170" rx="12" fill="#e3f1dc" stroke="#4a8f2f" stroke-width="2"/>
+<text x="840" y="116" font-size="18" text-anchor="middle" fill="#4a8f2f" font-weight="bold">3. Uso diario</text>
+<text x="840" y="150" font-size="15" text-anchor="middle" fill="#2b2b2b">Sirve la versión</text>
+<text x="840" y="176" font-size="15" text-anchor="middle" fill="#2b2b2b">vigente y comprueba</text>
+<text x="840" y="202" font-size="15" text-anchor="middle" fill="#2b2b2b">si hay otra nueva</text>
+<text x="40" y="318" font-size="17" fill="#2b2b2b" font-weight="bold">Espacio ocupado en kilobytes</text>
+<text x="40" y="372" font-size="16" fill="#2b2b2b">Antes de limpiar</text>
+<rect x="260" y="346" width="372" height="40" fill="#f9dcd3" stroke="#b5482c" stroke-width="2"/>
+<text x="650" y="373" font-size="16" fill="#2b2b2b">372 (v1 más v2)</text>
+<text x="40" y="432" font-size="16" fill="#2b2b2b">Después de limpiar</text>
+<rect x="260" y="406" width="192" height="40" fill="#e3f1dc" stroke="#4a8f2f" stroke-width="2"/>
+<text x="470" y="433" font-size="16" fill="#2b2b2b">192 (solo v2)</text>
+<text x="40" y="500" font-size="15" fill="#555">Longitud de barra proporcional a los kilobytes; la v2 pesa 12 más que la v1 por un archivo añadido</text>
+</svg>

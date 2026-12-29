@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Profundidad en clics de un sitio pequeño y páginas huérfanas</title>
+<desc>Diez páginas organizadas por clics desde el inicio. Nivel 0: inicio. Nivel 1: bloques y buscar. Nivel 2: B01 y B02. Nivel 3: B01-C01, B01-C02 y B02-C01. Dos páginas, glosario y ayuda, no son alcanzables desde el inicio y quedan marcadas como huérfanas.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cuántos clics hasta cada página</text>
+<defs><marker id="f" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<g font-size="16" fill="#334155">
+<text x="6" y="116">0 clics</text><text x="6" y="206">1 clic</text><text x="6" y="296">2 clics</text><text x="6" y="386">3 clics</text>
+</g>
+<g stroke="#334155" stroke-width="2" fill="none" marker-end="url(#f)">
+<path d="M450 130 L330 188"/>
+<path d="M550 130 L690 188"/>
+<path d="M300 232 L240 278"/>
+<path d="M360 232 L500 278"/>
+<path d="M210 322 L160 368"/>
+<path d="M270 322 L360 368"/>
+<path d="M510 322 L540 368"/>
+<path d="M240 394 L296 394"/>
+</g>
+<g font-size="17" fill="#0f172a" text-anchor="middle" stroke="#334155" stroke-width="2">
+<rect x="420" y="90" width="160" height="44" rx="8" fill="#bae6fd"/><text x="500" y="119" stroke="none">inicio</text>
+<rect x="250" y="190" width="160" height="44" rx="8" fill="#bbf7d0"/><text x="330" y="219" stroke="none">bloques</text>
+<rect x="620" y="190" width="160" height="44" rx="8" fill="#bbf7d0"/><text x="700" y="219" stroke="none">buscar</text>
+<rect x="150" y="280" width="140" height="44" rx="8" fill="#fde68a"/><text x="220" y="309" stroke="none">B01</text>
+<rect x="450" y="280" width="140" height="44" rx="8" fill="#fde68a"/><text x="520" y="309" stroke="none">B02</text>
+<rect x="60" y="370" width="170" height="44" rx="8" fill="#e2e8f0"/><text x="145" y="399" stroke="none">B01-C01</text>
+<rect x="300" y="370" width="170" height="44" rx="8" fill="#e2e8f0"/><text x="385" y="399" stroke="none">B01-C02</text>
+<rect x="500" y="370" width="170" height="44" rx="8" fill="#e2e8f0"/><text x="585" y="399" stroke="none">B02-C01</text>
+<rect x="740" y="290" width="150" height="44" rx="8" fill="#fecaca" stroke-dasharray="8 5"/><text x="815" y="319" stroke="none">glosario</text>
+<rect x="740" y="370" width="150" height="44" rx="8" fill="#fecaca" stroke-dasharray="8 5"/><text x="815" y="399" stroke="none">ayuda</text>
+</g>
+<text x="815" y="270" font-size="17" text-anchor="middle" fill="#b91c1c" font-weight="bold">Huérfanas</text>
+<text x="500" y="466" font-size="16" text-anchor="middle" fill="#334155">Profundidad = menor número de clics desde el inicio. Se calcula con una búsqueda en anchura.</text>
+<text x="500" y="494" font-size="16" text-anchor="middle" fill="#334155">Glosario enlaza a una clase, pero nadie enlaza al glosario: solo se llega a él con la dirección exacta.</text>
+<text x="500" y="522" font-size="16" text-anchor="middle" fill="#334155">Una página huérfana existe para el servidor y no existe para quien navega.</text>
+</svg>

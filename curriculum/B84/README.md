@@ -3,9 +3,9 @@
 
 # 📘 Bloque 84 — IA adversarial y robustez
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 1801 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 1824 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-1801-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-1824-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -117,24 +117,24 @@ Las clases se numeran de forma consecutiva, de C01 a C23, en el mismo orden en q
 |---|---|---|
 | [B84-C01 — Perturbaciones sintéticas](B84-C01.md) | ✅ desarrollada | B77, B91 |
 | [B84-C02 — Pruebas de estrés](B84-C02.md) | ✅ desarrollada | B77, B91 |
-| [B84-C03 — Distribución fuera de dominio](B84-C03.md) | 📝 ficha (por desarrollar) | B77, B91 |
-| [B84-C04 — Inyección de datos](B84-C04.md) | 📝 ficha (por desarrollar) | B77, B91 |
-| [B84-C05 — Sesgo](B84-C05.md) | 📝 ficha (por desarrollar) | B77, B91 |
-| [B84-C06 — Incertidumbre](B84-C06.md) | 📝 ficha (por desarrollar) | B77, B91 |
-| [B84-C07 — Defensas](B84-C07.md) | 📝 ficha (por desarrollar) | B77, B91 |
+| [B84-C03 — Distribución fuera de dominio](B84-C03.md) | ✅ desarrollada | B77, B91 |
+| [B84-C04 — Inyección de datos](B84-C04.md) | ✅ desarrollada | B77, B91 |
+| [B84-C05 — Sesgo](B84-C05.md) | ✅ desarrollada | B77, B91 |
+| [B84-C06 — Incertidumbre](B84-C06.md) | ✅ desarrollada | B77, B91 |
+| [B84-C07 — Defensas](B84-C07.md) | ✅ desarrollada | B77, B91 |
 | [B84-C08 — Evaluación independiente](B84-C08.md) | ✅ desarrollada | B77, B91 |
-| [B84-C09 — Controles](B84-C09.md) | 📝 ficha (por desarrollar) | B77, B91 |
-| [B84-C10 — Divulgación responsable](B84-C10.md) | 📝 ficha (por desarrollar) | B77, B91 |
-| [B84-C11 — Perturbaciones de datos sintéticos](B84-C11.md) | 📝 ficha (por desarrollar) | B77, B91 |
-| [B84-C12 — Ataques de datos como taxonomía defensiva](B84-C12.md) | 📝 ficha (por desarrollar) | B77, B91 |
-| [B84-C13 — Sensibilidad a variables](B84-C13.md) | 📝 ficha (por desarrollar) | B77, B91 |
-| [B84-C14 — Incertidumbre y abstención](B84-C14.md) | 📝 ficha (por desarrollar) | B77, B91 |
-| [B84-C15 — Pruebas de estrés por subgrupos](B84-C15.md) | 📝 ficha (por desarrollar) | B77, B91 |
-| [B84-C16 — Robustez a ruido](B84-C16.md) | 📝 ficha (por desarrollar) | B77, B91 |
-| [B84-C17 — Evaluación de instrucciones no confiables](B84-C17.md) | 📝 ficha (por desarrollar) | B77, B91 |
-| [B84-C18 — Controles de acceso de agentes](B84-C18.md) | 📝 ficha (por desarrollar) | B77, B91 |
-| [B84-C19 — Validación de salidas](B84-C19.md) | 📝 ficha (por desarrollar) | B77, B91 |
-| [B84-C20 — Pruebas de degradación controlada](B84-C20.md) | 📝 ficha (por desarrollar) | B77, B91 |
+| [B84-C09 — Controles](B84-C09.md) | ✅ desarrollada | B77, B91 |
+| [B84-C10 — Divulgación responsable](B84-C10.md) | ✅ desarrollada | B77, B91 |
+| [B84-C11 — Perturbaciones de datos sintéticos](B84-C11.md) | ✅ desarrollada | B77, B91 |
+| [B84-C12 — Ataques de datos como taxonomía defensiva](B84-C12.md) | ✅ desarrollada | B77, B91 |
+| [B84-C13 — Sensibilidad a variables](B84-C13.md) | ✅ desarrollada | B77, B91 |
+| [B84-C14 — Incertidumbre y abstención](B84-C14.md) | ✅ desarrollada | B77, B91 |
+| [B84-C15 — Pruebas de estrés por subgrupos](B84-C15.md) | ✅ desarrollada | B77, B91 |
+| [B84-C16 — Robustez a ruido](B84-C16.md) | ✅ desarrollada | B77, B91 |
+| [B84-C17 — Evaluación de instrucciones no confiables](B84-C17.md) | ✅ desarrollada | B77, B91 |
+| [B84-C18 — Controles de acceso de agentes](B84-C18.md) | ✅ desarrollada | B77, B91 |
+| [B84-C19 — Validación de salidas](B84-C19.md) | ✅ desarrollada | B77, B91 |
+| [B84-C20 — Pruebas de degradación controlada](B84-C20.md) | ✅ desarrollada | B77, B91 |
 | [B84-C21 — Monitoreo de modelos](B84-C21.md) | 📝 ficha (por desarrollar) | B77, B91 |
 | [B84-C22 — Separación de entrenamiento y evaluación](B84-C22.md) | 📝 ficha (por desarrollar) | B77, B91 |
 | [B84-C23 — Reporte de riesgos residuales](B84-C23.md) | 📝 ficha (por desarrollar) | B77, B91 |
