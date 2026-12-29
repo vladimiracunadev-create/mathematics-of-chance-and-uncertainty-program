@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Regla de parada por daño con 1.000 personas por versión</title>
+<desc>Arriba, la proporción de personas que superan su propio límite: versión A 0,040 con intervalo de Wilson de 0,030 a 0,054, versión B 0,061 con intervalo de 0,048 a 0,078. Abajo, la diferencia B menos A es 0,021 con intervalo de 0,002 a 0,041. Dos líneas marcan el cero y el umbral de parada de 0,015, ambos superados.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un criterio de parada escrito antes de empezar</text>
+<text x="500" y="64" font-size="16" text-anchor="middle" fill="#475569">Personas que superan su propio límite de gasto: datos sintéticos, 1.000 por versión</text>
+<line x1="150" y1="200" x2="900" y2="200" stroke="#334155"/>
+<line x1="150" y1="194" x2="150" y2="206" stroke="#334155"/>
+<line x1="525" y1="194" x2="525" y2="206" stroke="#334155"/>
+<line x1="900" y1="194" x2="900" y2="206" stroke="#334155"/>
+<text x="150" y="226" font-size="15" text-anchor="middle" fill="#0f172a">0</text>
+<text x="525" y="226" font-size="15" text-anchor="middle" fill="#0f172a">0,05</text>
+<text x="900" y="226" font-size="15" text-anchor="middle" fill="#0f172a">0,10</text>
+<text x="40" y="118" font-size="17" fill="#0f172a" font-weight="bold">A</text>
+<line x1="371" y1="114" x2="555" y2="114" stroke="#1d4ed8" stroke-width="6"/>
+<circle cx="450" cy="114" r="8" fill="#1d4ed8"/>
+<text x="450" y="92" font-size="16" text-anchor="middle" fill="#0f172a">0,040 [0,030; 0,054]</text>
+<text x="40" y="172" font-size="17" fill="#0f172a" font-weight="bold">B</text>
+<line x1="508" y1="168" x2="732" y2="168" stroke="#b91c1c" stroke-width="6"/>
+<circle cx="608" cy="168" r="8" fill="#b91c1c"/>
+<text x="700" y="146" font-size="16" text-anchor="middle" fill="#0f172a">0,061 [0,048; 0,078]</text>
+<text x="500" y="276" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Diferencia B menos A</text>
+<line x1="150" y1="390" x2="900" y2="390" stroke="#334155"/>
+<line x1="275" y1="320" x2="275" y2="440" stroke="#7c3aed" stroke-dasharray="6 5"/>
+<text x="275" y="462" font-size="15" text-anchor="middle" fill="#7c3aed">0</text>
+<line x1="462" y1="320" x2="462" y2="440" stroke="#b91c1c" stroke-dasharray="6 5"/>
+<text x="462" y="462" font-size="15" text-anchor="middle" fill="#b91c1c">umbral 0,015</text>
+<line x1="300" y1="390" x2="788" y2="390" stroke="#1d4ed8" stroke-width="6"/>
+<circle cx="538" cy="390" r="8" fill="#1d4ed8"/>
+<text x="620" y="364" font-size="16" text-anchor="middle" fill="#0f172a">0,021 [0,002; 0,041]</text>
+<text x="500" y="508" font-size="16" text-anchor="middle" fill="#475569">Límite inferior sobre cero y estimado sobre 0,015: la regla escrita ordena DETENER.</text>
+</svg>

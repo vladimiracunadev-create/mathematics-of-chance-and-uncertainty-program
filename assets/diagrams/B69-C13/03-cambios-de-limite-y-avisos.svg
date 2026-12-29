@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Asimetría en los cambios de límite y alcance de los avisos de sesión</title>
+<desc>Arriba, cinco solicitudes de cambio de límite en una línea de horas: bajar el límite surte efecto de inmediato (horas 0 y 5) y subirlo espera 24 horas (solicitudes de las horas 3, 30 y 31 que se aplican en las horas 27, 54 y 55). Abajo, la probabilidad de que una sesión siga activa en el minuto de un aviso: 0,7772 a los 15 minutos, 0,6040 a los 30, 0,3648 a los 60, 0,1331 a los 120 y 0,0485 a los 180.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="34" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Bajar es inmediato, subir espera 24 horas</text>
+<text x="230" y="105" font-size="17" text-anchor="end" fill="#0f172a">Bajar (hora 0)</text>
+<circle cx="250" cy="100" r="8" fill="#16a34a" stroke="#334155"/>
+<text x="270" y="105" font-size="16" fill="#0f172a">aplica de inmediato</text>
+<text x="230" y="145" font-size="17" text-anchor="end" fill="#0f172a">Subir (hora 3)</text>
+<line x1="283" y1="140" x2="547" y2="140" stroke="#dc2626" stroke-width="4"/>
+<circle cx="283" cy="140" r="8" fill="#dc2626" stroke="#334155"/>
+<rect x="539" y="132" width="16" height="16" fill="#dc2626" stroke="#334155"/>
+<text x="567" y="145" font-size="16" fill="#0f172a">aplica en la hora 27</text>
+<text x="230" y="185" font-size="17" text-anchor="end" fill="#0f172a">Bajar (hora 5)</text>
+<circle cx="305" cy="180" r="8" fill="#16a34a" stroke="#334155"/>
+<text x="325" y="185" font-size="16" fill="#0f172a">aplica de inmediato</text>
+<text x="230" y="225" font-size="17" text-anchor="end" fill="#0f172a">Subir (hora 30)</text>
+<line x1="580" y1="220" x2="844" y2="220" stroke="#dc2626" stroke-width="4"/>
+<circle cx="580" cy="220" r="8" fill="#dc2626" stroke="#334155"/>
+<rect x="836" y="212" width="16" height="16" fill="#dc2626" stroke="#334155"/>
+<text x="860" y="226" font-size="16" fill="#0f172a">hora 54</text>
+<text x="230" y="265" font-size="17" text-anchor="end" fill="#0f172a">Subir (hora 31)</text>
+<line x1="591" y1="260" x2="855" y2="260" stroke="#dc2626" stroke-width="4"/>
+<circle cx="591" cy="260" r="8" fill="#dc2626" stroke="#334155"/>
+<rect x="847" y="252" width="16" height="16" fill="#dc2626" stroke="#334155"/>
+<text x="870" y="266" font-size="16" fill="#0f172a">hora 55</text>
+<line x1="250" y1="290" x2="910" y2="290" stroke="#334155" stroke-width="2"/>
+<text x="250" y="312" font-size="16" text-anchor="middle" fill="#475569">0 h</text>
+<text x="580" y="312" font-size="16" text-anchor="middle" fill="#475569">30 h</text>
+<text x="910" y="312" font-size="16" text-anchor="middle" fill="#475569">60 h</text>
+<text x="500" y="352" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Sesiones que siguen activas en el minuto del aviso</text>
+<line x1="230" y1="500" x2="770" y2="500" stroke="#334155" stroke-width="2"/>
+<rect x="260" y="399" width="60" height="101" fill="#38bdf8" stroke="#334155"/>
+<text x="290" y="390" font-size="17" text-anchor="middle" fill="#0f172a">0,7772</text>
+<text x="290" y="522" font-size="16" text-anchor="middle" fill="#0f172a">15 min</text>
+<rect x="360" y="421" width="60" height="79" fill="#38bdf8" stroke="#334155"/>
+<text x="390" y="412" font-size="17" text-anchor="middle" fill="#0f172a">0,6040</text>
+<text x="390" y="522" font-size="16" text-anchor="middle" fill="#0f172a">30 min</text>
+<rect x="460" y="453" width="60" height="47" fill="#38bdf8" stroke="#334155"/>
+<text x="490" y="444" font-size="17" text-anchor="middle" fill="#0f172a">0,3648</text>
+<text x="490" y="522" font-size="16" text-anchor="middle" fill="#0f172a">60 min</text>
+<rect x="560" y="483" width="60" height="17" fill="#38bdf8" stroke="#334155"/>
+<text x="590" y="474" font-size="17" text-anchor="middle" fill="#0f172a">0,1331</text>
+<text x="590" y="522" font-size="16" text-anchor="middle" fill="#0f172a">120 min</text>
+<rect x="660" y="494" width="60" height="6" fill="#38bdf8" stroke="#334155"/>
+<text x="690" y="485" font-size="17" text-anchor="middle" fill="#0f172a">0,0485</text>
+<text x="690" y="522" font-size="16" text-anchor="middle" fill="#0f172a">180 min</text>
+</svg>

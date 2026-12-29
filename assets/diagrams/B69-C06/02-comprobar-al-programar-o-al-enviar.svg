@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Mensajes ya programados: comprobar la exclusión al programar o al enviar</title>
+<desc>Línea de tiempo con tres hitos: día 0, se programa un mensaje; día 12, la persona se autoexcluye; día 20, se envía el mensaje. Comprobar al programar deja pasar 395 de 8000 mensajes; comprobar al enviar deja pasar 0.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La exclusión debe consultarse en el momento del envío</text>
+<line x1="80" y1="190" x2="920" y2="190" stroke="#334155" stroke-width="3"/>
+<circle cx="150" cy="190" r="16" fill="#93c5fd" stroke="#334155" stroke-width="2"/>
+<circle cx="480" cy="190" r="16" fill="#fca5a5" stroke="#334155" stroke-width="2"/>
+<circle cx="820" cy="190" r="16" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="150" y="140" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Día 0</text>
+<text x="150" y="240" font-size="16" text-anchor="middle" fill="#0f172a">Se programa</text>
+<text x="150" y="263" font-size="16" text-anchor="middle" fill="#0f172a">el mensaje</text>
+<text x="480" y="140" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Día 12</text>
+<text x="480" y="240" font-size="16" text-anchor="middle" fill="#0f172a">La persona se</text>
+<text x="480" y="263" font-size="16" text-anchor="middle" fill="#0f172a">autoexcluye</text>
+<text x="820" y="140" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Día 20</text>
+<text x="820" y="240" font-size="16" text-anchor="middle" fill="#0f172a">Toca enviar</text>
+<text x="820" y="263" font-size="16" text-anchor="middle" fill="#0f172a">el mensaje</text>
+<rect x="60" y="310" width="420" height="190" rx="10" fill="#fee2e2" stroke="#334155" stroke-width="2"/>
+<text x="270" y="345" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Comprobar al programar</text>
+<text x="270" y="385" font-size="16" text-anchor="middle" fill="#0f172a">El día 0 la persona aún no</text>
+<text x="270" y="408" font-size="16" text-anchor="middle" fill="#0f172a">estaba excluida: pasa el filtro.</text>
+<text x="270" y="455" font-size="18" text-anchor="middle" fill="#b91c1c" font-weight="bold">395 de 8000 enviados</text>
+<rect x="520" y="310" width="420" height="190" rx="10" fill="#dcfce7" stroke="#334155" stroke-width="2"/>
+<text x="730" y="345" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Comprobar al enviar</text>
+<text x="730" y="385" font-size="16" text-anchor="middle" fill="#0f172a">El día 20 se consulta la lista</text>
+<text x="730" y="408" font-size="16" text-anchor="middle" fill="#0f172a">y el mensaje se suprime.</text>
+<text x="730" y="455" font-size="18" text-anchor="middle" fill="#15803d" font-weight="bold">0 de 8000 enviados</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#475569">Población sintética: 1000 personas, 99 se excluyen, 8 mensajes programados por persona.</text>
+</svg>

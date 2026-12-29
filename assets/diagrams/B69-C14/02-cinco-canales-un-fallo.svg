@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cinco canales que deben respetar la autoexclusión</title>
+<desc>Cinco recuadros representan canales: correo promocional, notificación push, SMS, publicidad dirigida e inicio de sesión. Si cada uno falla de forma independiente con probabilidad 0,02, la probabilidad de que falle al menos uno es 0,0961; con 0,01 por canal, 0,049.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La exclusión debe valer en todos los canales</text>
+<text x="500" y="64" font-size="16" text-anchor="middle" fill="#475569">Basta que falle uno para que la persona reciba lo que pidió no recibir</text>
+<rect x="25" y="100" width="170" height="130" fill="#bae6fd" stroke="#334155"/>
+<text x="110" y="145" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Correo</text>
+<text x="110" y="168" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">promocional</text>
+<text x="110" y="205" font-size="18" text-anchor="middle" fill="#b91c1c">falla 2 %</text>
+<rect x="220" y="100" width="170" height="130" fill="#bae6fd" stroke="#334155"/>
+<text x="305" y="145" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Notificación</text>
+<text x="305" y="168" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">push</text>
+<text x="305" y="205" font-size="18" text-anchor="middle" fill="#b91c1c">falla 2 %</text>
+<rect x="415" y="100" width="170" height="130" fill="#bae6fd" stroke="#334155"/>
+<text x="500" y="162" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">SMS</text>
+<text x="500" y="205" font-size="18" text-anchor="middle" fill="#b91c1c">falla 2 %</text>
+<rect x="610" y="100" width="170" height="130" fill="#bae6fd" stroke="#334155"/>
+<text x="695" y="145" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Publicidad</text>
+<text x="695" y="168" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">dirigida</text>
+<text x="695" y="205" font-size="18" text-anchor="middle" fill="#b91c1c">falla 2 %</text>
+<rect x="805" y="100" width="170" height="130" fill="#bae6fd" stroke="#334155"/>
+<text x="890" y="145" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Inicio</text>
+<text x="890" y="168" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">de sesión</text>
+<text x="890" y="205" font-size="18" text-anchor="middle" fill="#b91c1c">falla 2 %</text>
+<line x1="110" y1="235" x2="110" y2="290" stroke="#334155" stroke-width="2"/>
+<line x1="305" y1="235" x2="305" y2="290" stroke="#334155" stroke-width="2"/>
+<line x1="500" y1="235" x2="500" y2="290" stroke="#334155" stroke-width="2"/>
+<line x1="695" y1="235" x2="695" y2="290" stroke="#334155" stroke-width="2"/>
+<line x1="890" y1="235" x2="890" y2="290" stroke="#334155" stroke-width="2"/>
+<line x1="110" y1="290" x2="890" y2="290" stroke="#334155" stroke-width="2"/>
+<line x1="500" y1="290" x2="500" y2="320" stroke="#334155" stroke-width="2"/>
+<rect x="200" y="320" width="600" height="110" rx="8" fill="#fecaca" stroke="#334155"/>
+<text x="500" y="360" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Probabilidad de que falle al menos uno</text>
+<text x="500" y="395" font-size="26" text-anchor="middle" fill="#0f172a">1 − 0,98⁵ = 0,0961</text>
+<text x="500" y="420" font-size="16" text-anchor="middle" fill="#475569">Con 1 % por canal: 0,049</text>
+<text x="500" y="475" font-size="17" text-anchor="middle" fill="#0f172a">Cinco fallos pequeños se vuelven casi uno de cada diez.</text>
+<text x="500" y="505" font-size="16" text-anchor="middle" fill="#475569">Supone fallos independientes; si comparten una causa, el cálculo cambia.</text>
+</svg>
