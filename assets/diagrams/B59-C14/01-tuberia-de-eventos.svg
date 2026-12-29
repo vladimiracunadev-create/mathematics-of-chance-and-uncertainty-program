@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Recorrido de un evento desde la partida hasta el análisis</title>
+<desc>Cadena de cinco etapas: el hecho ocurre en un instante continuo, el servidor lo asigna a un tick, el registro lo guarda con posibles duplicados, pérdidas y desorden, la limpieza descarta duplicados y ordena, y el análisis agrega por ventanas. Cada etapa lista el riesgo que introduce.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">De un hecho del juego a un número en una tabla</text>
+<rect x="20" y="100" width="170" height="130" rx="10" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="105" y="140" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">1. Hecho</text>
+<text x="105" y="172" font-size="16" text-anchor="middle" fill="#0f172a">Ocurre en un</text>
+<text x="105" y="196" font-size="16" text-anchor="middle" fill="#0f172a">instante continuo</text>
+<rect x="215" y="100" width="170" height="130" rx="10" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="300" y="140" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">2. Tick</text>
+<text x="300" y="172" font-size="16" text-anchor="middle" fill="#0f172a">El servidor lo</text>
+<text x="300" y="196" font-size="16" text-anchor="middle" fill="#0f172a">asigna a un paso</text>
+<rect x="410" y="100" width="170" height="130" rx="10" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="495" y="140" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">3. Registro</text>
+<text x="495" y="172" font-size="16" text-anchor="middle" fill="#0f172a">Se guarda en un</text>
+<text x="495" y="196" font-size="16" text-anchor="middle" fill="#0f172a">archivo o flujo</text>
+<rect x="605" y="100" width="170" height="130" rx="10" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="690" y="140" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">4. Limpieza</text>
+<text x="690" y="172" font-size="16" text-anchor="middle" fill="#0f172a">Duplicados, orden</text>
+<text x="690" y="196" font-size="16" text-anchor="middle" fill="#0f172a">y huecos</text>
+<rect x="800" y="100" width="180" height="130" rx="10" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="890" y="140" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">5. Análisis</text>
+<text x="890" y="172" font-size="16" text-anchor="middle" fill="#0f172a">Ventanas, medias</text>
+<text x="890" y="196" font-size="16" text-anchor="middle" fill="#0f172a">y medianas</text>
+<line x1="190" y1="165" x2="210" y2="165" stroke="#334155" stroke-width="3"/>
+<polygon points="215,165 203,158 203,172" fill="#334155"/>
+<line x1="385" y1="165" x2="405" y2="165" stroke="#334155" stroke-width="3"/>
+<polygon points="410,165 398,158 398,172" fill="#334155"/>
+<line x1="580" y1="165" x2="600" y2="165" stroke="#334155" stroke-width="3"/>
+<polygon points="605,165 593,158 593,172" fill="#334155"/>
+<line x1="775" y1="165" x2="795" y2="165" stroke="#334155" stroke-width="3"/>
+<polygon points="800,165 788,158 788,172" fill="#334155"/>
+<rect x="20" y="270" width="960" height="250" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="308" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Qué puede salir mal en cada etapa</text>
+<text x="45" y="348" font-size="17" fill="#0f172a">Etapa 2: el instante se redondea; con 64 pasos por segundo el error medio es 7,8 ms.</text>
+<text x="45" y="380" font-size="17" fill="#0f172a">Etapa 3: un evento se pierde (9 de 300) o se envía dos veces (5 repetidos en el ejemplo).</text>
+<text x="45" y="412" font-size="17" fill="#0f172a">Etapa 3: las filas llegan desordenadas (19 pares fuera de orden en el ejemplo).</text>
+<text x="45" y="444" font-size="17" fill="#0f172a">Etapa 4: sin un identificador único, no se distingue un repetido de un hecho nuevo.</text>
+<text x="45" y="476" font-size="17" fill="#0f172a">Etapa 5: una media sobre pocas ventanas la mueve un solo minuto atípico.</text>
+<text x="45" y="506" font-size="16" fill="#475569">Cifras del laboratorio de esta clase, con datos sintéticos.</text>
+</svg>

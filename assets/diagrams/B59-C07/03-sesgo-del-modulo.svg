@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Sesgo del módulo al reducir ocho valores a seis caras</title>
+<desc>Gráfico de barras con las seis caras de un dado. Cuando un generador de tres bits produce ocho valores equiprobables y se reducen con el resto de dividir entre seis, las caras uno y dos reciben dos valores cada una y las demás uno solo. A la derecha una tabla muestra cómo el sesgo se hace diminuto con ocho, dieciséis y treinta y dos bits.</desc>
+<rect width="1000" height="560" fill="#f7f9fc"/>
+<text x="500" y="40" font-size="24" font-weight="bold" text-anchor="middle" fill="#1f2d3d">Reducir con «resto» reparte mal si 6 no divide al rango</text>
+<text x="40" y="84" font-size="17" font-weight="bold" fill="#222">Generador de 3 bits (valores 0 a 7), cara = resto entre 6 + 1</text>
+<line x1="60" y1="440" x2="560" y2="440" stroke="#333" stroke-width="2"/>
+<line x1="60" y1="440" x2="60" y2="110" stroke="#333" stroke-width="2"/>
+<text x="50" y="446" font-size="14" text-anchor="end" fill="#333">0</text>
+<text x="50" y="276" font-size="14" text-anchor="end" fill="#333">1</text>
+<text x="50" y="116" font-size="14" text-anchor="end" fill="#333">2</text>
+<line x1="60" y1="274" x2="560" y2="274" stroke="#bbb" stroke-dasharray="5.5"/>
+<line x1="60" y1="114" x2="560" y2="114" stroke="#bbb" stroke-dasharray="5.5"/>
+<rect x="80" y="114" width="55" height="326" fill="#e08a3c"/>
+<rect x="150" y="114" width="55" height="326" fill="#e08a3c"/>
+<rect x="220" y="274" width="55" height="166" fill="#2f6db5"/>
+<rect x="290" y="274" width="55" height="166" fill="#2f6db5"/>
+<rect x="360" y="274" width="55" height="166" fill="#2f6db5"/>
+<rect x="430" y="274" width="55" height="166" fill="#2f6db5"/>
+<g font-size="16" text-anchor="middle" fill="#222">
+<text x="107" y="466">cara 1</text><text x="177" y="466">cara 2</text><text x="247" y="466">cara 3</text><text x="317" y="466">cara 4</text><text x="387" y="466">cara 5</text><text x="457" y="466">cara 6</text>
+</g>
+<text x="107" y="104" font-size="15" text-anchor="middle" fill="#7a3d00">2 valores</text>
+<text x="177" y="104" font-size="15" text-anchor="middle" fill="#7a3d00">2 valores</text>
+<text x="300" y="260" font-size="15" text-anchor="middle" fill="#123c6b">1 valor cada una</text>
+<text x="310" y="500" font-size="16" text-anchor="middle" fill="#333">Las caras 1 y 2 salen el doble de veces que las demás.</text>
+<rect x="600" y="110" width="360" height="270" rx="10" fill="#ffffff" stroke="#999" stroke-width="1.5"/>
+<text x="780" y="142" font-size="17" font-weight="bold" text-anchor="middle" fill="#222">Con más bits el sesgo se encoge</text>
+<text x="620" y="180" font-size="15" font-weight="bold" fill="#444">Bits</text>
+<text x="710" y="180" font-size="15" font-weight="bold" fill="#444">Caras con un valor extra</text>
+<line x1="615" y1="190" x2="945" y2="190" stroke="#bbb"/>
+<text x="620" y="222" font-size="16" fill="#222">8</text><text x="710" y="222" font-size="16" fill="#222">4 de 6; mayor/menor = 1,0238</text>
+<text x="620" y="262" font-size="16" fill="#222">16</text><text x="710" y="262" font-size="16" fill="#222">4 de 6; razón = 1,0000916</text>
+<text x="620" y="302" font-size="16" fill="#222">32</text><text x="710" y="302" font-size="16" fill="#222">4 de 6; razón = 1,0000000014</text>
+<text x="620" y="352" font-size="15" fill="#444">Pequeño no es cero: se corrige</text>
+<text x="620" y="372" font-size="15" fill="#444">descartando valores (rechazo).</text>
+<rect x="600" y="410" width="360" height="110" rx="10" fill="#fff3d6" stroke="#b9822b" stroke-width="1.5"/>
+<text x="620" y="440" font-size="16" font-weight="bold" fill="#5b3b00">Rechazo</text>
+<text x="620" y="466" font-size="15" fill="#5b3b00">Si el valor cae en el resto sobrante,</text>
+<text x="620" y="488" font-size="15" fill="#5b3b00">se descarta y se vuelve a sortear.</text>
+<text x="620" y="510" font-size="15" fill="#5b3b00">Así las seis caras quedan iguales.</text>
+</svg>

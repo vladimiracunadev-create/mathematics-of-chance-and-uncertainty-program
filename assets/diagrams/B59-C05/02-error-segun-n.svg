@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Error al recuperar las fuerzas de seis equipos según el número de partidas</title>
+<desc>Tres barras con el error cuadrático medio, en puntos Elo, al recuperar las seis fuerzas verdaderas con 200, 1000 y 5000 partidas sintéticas: 33,3, 16,5 y 6,7. Marcas de referencia muestran lo que predice un descenso proporcional a la inversa de la raíz del número de partidas.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Veinticinco veces más partidas, cinco veces menos error</text>
+<line x1="120" y1="450" x2="900" y2="450" stroke="#334155" stroke-width="2"/>
+<line x1="120" y1="100" x2="120" y2="450" stroke="#334155" stroke-width="2"/>
+<text x="112" y="456" font-size="14" text-anchor="end" fill="#334155">0</text>
+<text x="112" y="310" font-size="14" text-anchor="end" fill="#334155">20</text>
+<text x="112" y="170" font-size="14" text-anchor="end" fill="#334155">40</text>
+<line x1="120" y1="310" x2="900" y2="310" stroke="#cbd5e1" stroke-dasharray="6 6"/>
+<line x1="120" y1="170" x2="900" y2="170" stroke="#cbd5e1" stroke-dasharray="6 6"/>
+<rect x="180" y="217.2" width="140" height="232.8" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<rect x="430" y="334.5" width="140" height="115.5" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<rect x="680" y="403.1" width="140" height="46.9" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="250" y="208" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">33,3</text>
+<text x="500" y="326" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">16,5</text>
+<text x="750" y="395" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">6,7</text>
+<circle cx="500" cy="345.6" r="9" fill="#e67e22" stroke="#334155" stroke-width="2"/>
+<circle cx="750" cy="403.4" r="9" fill="#e67e22" stroke="#334155" stroke-width="2"/>
+<text x="250" y="480" font-size="16" text-anchor="middle" fill="#0f172a">200 partidas</text>
+<text x="500" y="480" font-size="16" text-anchor="middle" fill="#0f172a">1000 partidas</text>
+<text x="750" y="480" font-size="16" text-anchor="middle" fill="#0f172a">5000 partidas</text>
+<circle cx="180" cy="130" r="9" fill="#e67e22" stroke="#334155" stroke-width="2"/>
+<text x="200" y="136" font-size="14" fill="#0f172a">Referencia: error de 200 partidas dividido por la raíz del cociente de partidas</text>
+<text x="500" y="520" font-size="14" text-anchor="middle" fill="#475569">Barras: RMSE en puntos Elo, promedio de 50 conjuntos sintéticos. Referencias: 14,9 y 6,7.</text>
+</svg>

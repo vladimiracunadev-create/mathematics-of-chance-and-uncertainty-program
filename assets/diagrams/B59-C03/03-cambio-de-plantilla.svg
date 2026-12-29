@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cuánto tarda el Elo en seguir un cambio real de plantilla</title>
+<desc>Líneas con el Elo estimado del equipo 0 antes del cambio y 100, 400 y 1600 partidas después, para K igual a 16 y a 32, frente a la fuerza verdadera que baja de 217,5 a 130,0 sobre la media de la liga.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">El Elo sigue al equipo con retraso</text>
+<line x1="120" y1="440" x2="880" y2="440" stroke="#334155" stroke-width="2"/>
+<line x1="120" y1="120" x2="120" y2="440" stroke="#334155" stroke-width="2"/>
+<text x="112" y="156" font-size="14" text-anchor="end" fill="#334155">220</text>
+<text x="112" y="276" font-size="14" text-anchor="end" fill="#334155">180</text>
+<text x="112" y="396" font-size="14" text-anchor="end" fill="#334155">140</text>
+<line x1="120" y1="142.5" x2="880" y2="142.5" stroke="#e67e22" stroke-width="3" stroke-dasharray="10 6"/>
+<text x="780" y="130" font-size="14" fill="#0f172a">verdad antes: 217,5</text>
+<line x1="120" y1="420" x2="880" y2="420" stroke="#e67e22" stroke-width="3" stroke-dasharray="10 6"/>
+<text x="780" y="412" font-size="14" fill="#0f172a">verdad después: 130,0</text>
+<polyline points="170,193.8 420,280.8 670,384.3 840,421.8" fill="none" stroke="#2e8b57" stroke-width="4"/>
+<polyline points="170,165.9 420,321 670,394.5 840,423.3" fill="none" stroke="#1f6feb" stroke-width="4"/>
+<circle cx="170" cy="193.8" r="7" fill="#2e8b57"/>
+<circle cx="420" cy="280.8" r="7" fill="#2e8b57"/>
+<circle cx="670" cy="384.3" r="7" fill="#2e8b57"/>
+<circle cx="840" cy="421.8" r="7" fill="#2e8b57"/>
+<circle cx="170" cy="165.9" r="7" fill="#1f6feb"/>
+<circle cx="420" cy="321" r="7" fill="#1f6feb"/>
+<circle cx="670" cy="394.5" r="7" fill="#1f6feb"/>
+<circle cx="840" cy="423.3" r="7" fill="#1f6feb"/>
+<text x="170" y="468" font-size="16" text-anchor="middle" fill="#0f172a">antes</text>
+<text x="420" y="468" font-size="16" text-anchor="middle" fill="#0f172a">+100</text>
+<text x="670" y="468" font-size="16" text-anchor="middle" fill="#0f172a">+400</text>
+<text x="840" y="468" font-size="16" text-anchor="middle" fill="#0f172a">+1600</text>
+<text x="500" y="492" font-size="14" text-anchor="middle" fill="#475569">Partidas de la liga tras el cambio (cada equipo juega cerca de una cuarta parte de ellas)</text>
+<line x1="200" y1="62" x2="230" y2="62" stroke="#2e8b57" stroke-width="4"/>
+<text x="238" y="67" font-size="14" fill="#0f172a">K = 16: 205,4; 176,4; 141,9; 129,4</text>
+<line x1="560" y1="62" x2="590" y2="62" stroke="#1f6feb" stroke-width="4"/>
+<text x="598" y="67" font-size="14" fill="#0f172a">K = 32: 214,7; 163,0; 138,5; 128,9</text>
+<text x="500" y="525" font-size="14" text-anchor="middle" fill="#475569">Elo centrado sobre la media de la liga. Promedio de 100 simulaciones sintéticas.</text>
+</svg>

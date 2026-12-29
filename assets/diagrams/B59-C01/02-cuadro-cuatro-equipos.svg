@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cuadro de eliminación simple con cuatro equipos</title>
+<desc>Cuadro con semifinales A contra D y B contra C, y una final. A la derecha, tabla con la probabilidad de ganar el torneo cada equipo cuando las series son al mejor de 1, 3 y 5 mapas.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un cuadro, tres formatos de serie</text>
+<rect x="40" y="110" width="170" height="50" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="125" y="142" font-size="18" text-anchor="middle" fill="#0f172a">A (fuerza 4)</text>
+<rect x="40" y="190" width="170" height="50" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="125" y="222" font-size="18" text-anchor="middle" fill="#0f172a">D (fuerza 1)</text>
+<rect x="40" y="310" width="170" height="50" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="125" y="342" font-size="18" text-anchor="middle" fill="#0f172a">B (fuerza 3)</text>
+<rect x="40" y="390" width="170" height="50" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="125" y="422" font-size="18" text-anchor="middle" fill="#0f172a">C (fuerza 2)</text>
+<polyline points="210,135 260,135 260,215 210,215" fill="none" stroke="#334155" stroke-width="2"/>
+<polyline points="210,335 260,335 260,415 210,415" fill="none" stroke="#334155" stroke-width="2"/>
+<line x1="260" y1="175" x2="310" y2="175" stroke="#334155" stroke-width="2"/>
+<line x1="260" y1="375" x2="310" y2="375" stroke="#334155" stroke-width="2"/>
+<polyline points="310,175 360,175 360,375 310,375" fill="none" stroke="#334155" stroke-width="2"/>
+<line x1="360" y1="275" x2="410" y2="275" stroke="#334155" stroke-width="2"/>
+<rect x="410" y="250" width="110" height="50" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="465" y="282" font-size="18" text-anchor="middle" fill="#0f172a">Final</text>
+<text x="285" y="500" font-size="16" text-anchor="middle" fill="#475569">Fuerza: p(i gana un mapa) = fi / (fi + fj)</text>
+<rect x="580" y="110" width="380" height="50" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="650" y="142" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Título</text>
+<text x="720" y="142" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">1 mapa</text>
+<text x="810" y="142" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Al mejor de 3</text>
+<text x="908" y="142" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Mejor de 5</text>
+<rect x="580" y="160" width="380" height="50" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="610" y="192" font-size="18" text-anchor="middle" fill="#0f172a">A</text>
+<text x="720" y="192" font-size="18" text-anchor="middle" fill="#0f172a">0,4876</text>
+<text x="810" y="192" font-size="18" text-anchor="middle" fill="#0f172a">0,5857</text>
+<text x="918" y="192" font-size="18" text-anchor="middle" fill="#0f172a">0,6428</text>
+<rect x="580" y="210" width="380" height="50" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="610" y="242" font-size="18" text-anchor="middle" fill="#0f172a">B</text>
+<text x="720" y="242" font-size="18" text-anchor="middle" fill="#0f172a">0,2957</text>
+<text x="810" y="242" font-size="18" text-anchor="middle" fill="#0f172a">0,2854</text>
+<text x="918" y="242" font-size="18" text-anchor="middle" fill="#0f172a">0,2720</text>
+<rect x="580" y="260" width="380" height="50" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="610" y="292" font-size="18" text-anchor="middle" fill="#0f172a">C</text>
+<text x="720" y="292" font-size="18" text-anchor="middle" fill="#0f172a">0,1600</text>
+<text x="810" y="292" font-size="18" text-anchor="middle" fill="#0f172a">0,1089</text>
+<text x="918" y="292" font-size="18" text-anchor="middle" fill="#0f172a">0,0773</text>
+<rect x="580" y="310" width="380" height="50" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="610" y="342" font-size="18" text-anchor="middle" fill="#0f172a">D</text>
+<text x="720" y="342" font-size="18" text-anchor="middle" fill="#0f172a">0,0567</text>
+<text x="810" y="342" font-size="18" text-anchor="middle" fill="#0f172a">0,0200</text>
+<text x="918" y="342" font-size="18" text-anchor="middle" fill="#0f172a">0,0080</text>
+<text x="770" y="410" font-size="16" text-anchor="middle" fill="#475569">Cada columna suma 1. Series largas favorecen al fuerte</text>
+<text x="770" y="435" font-size="16" text-anchor="middle" fill="#475569">y comprimen las opciones del débil. Datos sintéticos.</text>
+</svg>

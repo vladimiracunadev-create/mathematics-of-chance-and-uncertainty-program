@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Sensibilidad de una simulación a sus parámetros</title>
+<desc>Barras agrupadas con las probabilidades de victoria, empate y derrota del equipo local en un modelo de goles de Poisson. Con medias de 1,6 y 1,1 goles las probabilidades son 0,490, 0,249 y 0,262. Con medias de 1,4 y 1,2 pasan a 0,416, 0,262 y 0,322. Un cambio pequeño de parámetros mueve mucho el resultado.</desc>
+<rect width="1000" height="560" fill="#fbf8f1"/>
+<text x="500" y="38" font-size="24" font-weight="bold" text-anchor="middle" fill="#2a2a2a">En una simulación, el parámetro es parte del resultado</text>
+<line x1="80" y1="420" x2="940" y2="420" stroke="#333" stroke-width="2"/>
+<line x1="80" y1="420" x2="80" y2="100" stroke="#333" stroke-width="2"/>
+<text x="72" y="424" font-size="14" text-anchor="end" fill="#333">0</text>
+<text x="72" y="295" font-size="14" text-anchor="end" fill="#333">0,25</text>
+<text x="72" y="170" font-size="14" text-anchor="end" fill="#333">0,50</text>
+<line x1="80" y1="295" x2="940" y2="295" stroke="#ccc" stroke-dasharray="5.5"/>
+<line x1="80" y1="170" x2="940" y2="170" stroke="#ccc" stroke-dasharray="5.5"/>
+<rect x="130" y="175" width="70" height="245" fill="#2f6db5"/><text x="165" y="167" font-size="15" font-weight="bold" text-anchor="middle" fill="#123c6b">0,490</text>
+<rect x="210" y="296" width="70" height="124" fill="#2f6db5"/><text x="245" y="288" font-size="15" font-weight="bold" text-anchor="middle" fill="#123c6b">0,249</text>
+<rect x="290" y="289" width="70" height="131" fill="#2f6db5"/><text x="325" y="281" font-size="15" font-weight="bold" text-anchor="middle" fill="#123c6b">0,262</text>
+<rect x="550" y="212" width="70" height="208" fill="#e08a3c"/><text x="585" y="204" font-size="15" font-weight="bold" text-anchor="middle" fill="#7a3d00">0,416</text>
+<rect x="630" y="289" width="70" height="131" fill="#e08a3c"/><text x="665" y="281" font-size="15" font-weight="bold" text-anchor="middle" fill="#7a3d00">0,262</text>
+<rect x="710" y="259" width="70" height="161" fill="#e08a3c"/><text x="745" y="251" font-size="15" font-weight="bold" text-anchor="middle" fill="#7a3d00">0,322</text>
+<text x="165" y="446" font-size="15" text-anchor="middle" fill="#222">gana</text>
+<text x="245" y="446" font-size="15" text-anchor="middle" fill="#222">empata</text>
+<text x="325" y="446" font-size="15" text-anchor="middle" fill="#222">pierde</text>
+<text x="585" y="446" font-size="15" text-anchor="middle" fill="#222">gana</text>
+<text x="665" y="446" font-size="15" text-anchor="middle" fill="#222">empata</text>
+<text x="745" y="446" font-size="15" text-anchor="middle" fill="#222">pierde</text>
+<text x="245" y="476" font-size="17" font-weight="bold" text-anchor="middle" fill="#123c6b">Medias de goles 1,6 y 1,1</text>
+<text x="665" y="476" font-size="17" font-weight="bold" text-anchor="middle" fill="#7a3d00">Medias de goles 1,4 y 1,2</text>
+<text x="500" y="518" font-size="16" text-anchor="middle" fill="#333">Cambiar 0,2 goles en cada media baja 7,4 puntos la probabilidad de ganar del local.</text>
+<text x="500" y="542" font-size="15" text-anchor="middle" fill="#555">Cálculo exacto con la distribución de Poisson, sin simular.</text>
+</svg>

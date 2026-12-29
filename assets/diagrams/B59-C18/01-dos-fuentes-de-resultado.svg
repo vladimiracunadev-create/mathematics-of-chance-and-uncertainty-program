@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Dónde entra la incertidumbre en una física simulada y en un generador aleatorio</title>
+<desc>Dos cadenas paralelas. A la izquierda, la física simulada: condiciones iniciales, ecuaciones y método numérico, resultado; la incertidumbre entra por las condiciones iniciales. A la derecha, el generador: semilla, algoritmo, resultado; la incertidumbre entra por la semilla. Ambas son deterministas una vez fijada su entrada.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Dos programas deterministas, dos puertas de entrada del azar</text>
+<rect x="30" y="75" width="450" height="415" rx="12" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+<text x="255" y="108" font-size="21" text-anchor="middle" fill="#0f172a" font-weight="bold">Física simulada</text>
+<rect x="80" y="130" width="350" height="62" rx="8" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="255" y="168" font-size="17" text-anchor="middle" fill="#0f172a">Condiciones iniciales (velocidad)</text>
+<rect x="80" y="225" width="350" height="62" rx="8" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="255" y="263" font-size="17" text-anchor="middle" fill="#0f172a">Ecuaciones y paso de tiempo</text>
+<rect x="80" y="320" width="350" height="62" rx="8" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="255" y="358" font-size="17" text-anchor="middle" fill="#0f172a">Resultado: un sector</text>
+<line x1="255" y1="192" x2="255" y2="218" stroke="#334155" stroke-width="3"/>
+<polygon points="255,224 248,212 262,212" fill="#334155"/>
+<line x1="255" y1="287" x2="255" y2="313" stroke="#334155" stroke-width="3"/>
+<polygon points="255,319 248,307 262,307" fill="#334155"/>
+<text x="255" y="416" font-size="16" text-anchor="middle" fill="#0f172a">Entra por: la entrada del jugador</text>
+<text x="255" y="442" font-size="16" text-anchor="middle" fill="#0f172a">Integrar con paso 0,01 en vez de</text>
+<text x="255" y="466" font-size="16" text-anchor="middle" fill="#0f172a">la solución exacta cambia 18,8 % de sectores</text>
+<rect x="520" y="75" width="450" height="415" rx="12" fill="#fef9c3" stroke="#334155" stroke-width="2"/>
+<text x="745" y="108" font-size="21" text-anchor="middle" fill="#0f172a" font-weight="bold">Generador pseudoaleatorio</text>
+<rect x="570" y="130" width="350" height="62" rx="8" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="745" y="168" font-size="17" text-anchor="middle" fill="#0f172a">Semilla y estado interno</text>
+<rect x="570" y="225" width="350" height="62" rx="8" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="745" y="263" font-size="17" text-anchor="middle" fill="#0f172a">Algoritmo que mezcla el estado</text>
+<rect x="570" y="320" width="350" height="62" rx="8" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="745" y="358" font-size="17" text-anchor="middle" fill="#0f172a">Resultado: un sector</text>
+<line x1="745" y1="192" x2="745" y2="218" stroke="#334155" stroke-width="3"/>
+<polygon points="745,224 738,212 752,212" fill="#334155"/>
+<line x1="745" y1="287" x2="745" y2="313" stroke="#334155" stroke-width="3"/>
+<polygon points="745,319 738,307 752,307" fill="#334155"/>
+<text x="745" y="416" font-size="16" text-anchor="middle" fill="#0f172a">Entra por: la semilla</text>
+<text x="745" y="442" font-size="16" text-anchor="middle" fill="#0f172a">Misma semilla, misma secuencia:</text>
+<text x="745" y="466" font-size="16" text-anchor="middle" fill="#0f172a">5, 8, 3, 10, 4, 8, 3, 2 en ambas</text>
+<text x="500" y="535" font-size="17" text-anchor="middle" fill="#0f172a">Ninguno de los dos produce azar por sí mismo: lo hereda de lo que se les da.</text>
+</svg>

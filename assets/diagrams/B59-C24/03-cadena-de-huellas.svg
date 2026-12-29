@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cadena de huellas en un registro de auditoría y detección de una alteración</title>
+<desc>Cuatro registros encadenados, cada uno con la huella del anterior. Cuando se altera el texto del tercer registro, la verificación detecta el fallo en el índice 2, contando desde cero, porque su huella ya no coincide con su contenido.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cada registro lleva la huella del anterior</text>
+<rect x="20" y="90" width="215" height="170" rx="10" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="127" y="122" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Registro 0</text>
+<text x="127" y="152" font-size="16" text-anchor="middle" fill="#0f172a">inicio de auditoría</text>
+<text x="127" y="186" font-size="16" text-anchor="middle" fill="#475569">previa: 000000000000</text>
+<text x="127" y="214" font-size="16" text-anchor="middle" fill="#0f172a">huella calculada</text>
+<text x="127" y="240" font-size="16" text-anchor="middle" fill="#15803d">coincide</text>
+<rect x="265" y="90" width="215" height="170" rx="10" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="372" y="122" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Registro 1</text>
+<text x="372" y="152" font-size="16" text-anchor="middle" fill="#0f172a">datos recibidos</text>
+<text x="372" y="186" font-size="16" text-anchor="middle" fill="#475569">previa: huella 0</text>
+<text x="372" y="214" font-size="16" text-anchor="middle" fill="#0f172a">huella calculada</text>
+<text x="372" y="240" font-size="16" text-anchor="middle" fill="#15803d">coincide</text>
+<rect x="510" y="90" width="215" height="170" rx="10" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+<text x="617" y="122" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Registro 2</text>
+<text x="617" y="152" font-size="16" text-anchor="middle" fill="#0f172a">texto alterado</text>
+<text x="617" y="186" font-size="16" text-anchor="middle" fill="#475569">previa: huella 1</text>
+<text x="617" y="214" font-size="16" text-anchor="middle" fill="#0f172a">huella calculada</text>
+<text x="617" y="240" font-size="16" text-anchor="middle" fill="#b91c1c">no coincide</text>
+<rect x="755" y="90" width="215" height="170" rx="10" fill="#fef9c3" stroke="#a16207" stroke-width="2"/>
+<text x="862" y="122" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Registro 3</text>
+<text x="862" y="152" font-size="16" text-anchor="middle" fill="#0f172a">informe emitido</text>
+<text x="862" y="186" font-size="16" text-anchor="middle" fill="#475569">previa: huella 2</text>
+<text x="862" y="214" font-size="16" text-anchor="middle" fill="#0f172a">ya no se puede fiar</text>
+<text x="862" y="240" font-size="16" text-anchor="middle" fill="#a16207">tras el fallo</text>
+<line x1="235" y1="175" x2="265" y2="175" stroke="#334155" stroke-width="3"/>
+<line x1="480" y1="175" x2="510" y2="175" stroke="#334155" stroke-width="3"/>
+<line x1="725" y1="175" x2="755" y2="175" stroke="#334155" stroke-width="3"/>
+<text x="500" y="340" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Resultado de la verificación en el laboratorio</text>
+<text x="500" y="378" font-size="18" text-anchor="middle" fill="#0f172a">Cadena íntegra: primer fallo = ninguno</text>
+<text x="500" y="410" font-size="18" text-anchor="middle" fill="#0f172a">Cadena con el registro 2 alterado: primer fallo en el registro 2</text>
+<text x="500" y="470" font-size="16" text-anchor="middle" fill="#475569">La cadena detecta alteraciones, pero no prueba que los hechos anotados sean ciertos.</text>
+</svg>

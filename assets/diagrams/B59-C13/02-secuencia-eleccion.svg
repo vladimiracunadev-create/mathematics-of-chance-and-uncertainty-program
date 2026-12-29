@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Secuencia de elección de mapas en una serie al mejor de tres</title>
+<desc>Diagrama de flujo con cuatro cajas: el grupo de cinco mapas, la elección de Rojo (Faro), la elección de Azul (Cima) y el mapa decisivo sorteado entre los tres restantes. Debajo, la regla de parada: la serie termina cuando un equipo suma dos mapas.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cómo se reparte la elección en la serie</text>
+<rect x="40" y="110" width="200" height="150" rx="10" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="140" y="150" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Grupo de mapas</text>
+<text x="140" y="185" font-size="16" text-anchor="middle" fill="#0f172a">Faro, Puerto, Mina,</text>
+<text x="140" y="210" font-size="16" text-anchor="middle" fill="#0f172a">Bosque, Cima</text>
+<text x="140" y="240" font-size="16" text-anchor="middle" fill="#475569">5 mapas</text>
+<rect x="290" y="110" width="200" height="150" rx="10" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="390" y="150" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Elige Rojo</text>
+<text x="390" y="185" font-size="16" text-anchor="middle" fill="#0f172a">Mayor ventaja propia:</text>
+<text x="390" y="210" font-size="16" text-anchor="middle" fill="#0f172a">Faro</text>
+<text x="390" y="240" font-size="16" text-anchor="middle" fill="#475569">quedan 4</text>
+<rect x="540" y="110" width="200" height="150" rx="10" fill="#fed7aa" stroke="#334155" stroke-width="2"/>
+<text x="640" y="150" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Elige Azul</text>
+<text x="640" y="185" font-size="16" text-anchor="middle" fill="#0f172a">Menor ventaja de Rojo:</text>
+<text x="640" y="210" font-size="16" text-anchor="middle" fill="#0f172a">Cima</text>
+<text x="640" y="240" font-size="16" text-anchor="middle" fill="#475569">quedan 3</text>
+<rect x="790" y="110" width="180" height="150" rx="10" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="880" y="150" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Decisivo</text>
+<text x="880" y="185" font-size="16" text-anchor="middle" fill="#0f172a">Sorteo entre</text>
+<text x="880" y="210" font-size="16" text-anchor="middle" fill="#0f172a">Puerto, Mina, Bosque</text>
+<text x="880" y="240" font-size="16" text-anchor="middle" fill="#475569">solo si hay 1-1</text>
+<line x1="240" y1="185" x2="285" y2="185" stroke="#334155" stroke-width="3"/>
+<polygon points="290,185 276,178 276,192" fill="#334155"/>
+<line x1="490" y1="185" x2="535" y2="185" stroke="#334155" stroke-width="3"/>
+<polygon points="540,185 526,178 526,192" fill="#334155"/>
+<line x1="740" y1="185" x2="785" y2="185" stroke="#334155" stroke-width="3"/>
+<polygon points="790,185 776,178 776,192" fill="#334155"/>
+<rect x="40" y="320" width="930" height="200" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="360" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Regla de parada y lectura de los datos</text>
+<text x="70" y="400" font-size="17" fill="#0f172a">1. La serie termina cuando un equipo suma dos mapas ganados.</text>
+<text x="70" y="432" font-size="17" fill="#0f172a">2. Faro y Cima se juegan en todas las series; Puerto, Mina y Bosque solo a veces.</text>
+<text x="70" y="464" font-size="17" fill="#0f172a">3. El récord de un mapa mezcla su dificultad con quién lo eligió.</text>
+<text x="70" y="496" font-size="17" fill="#0f172a">4. Solo el mapa sorteado se parece a una comparación neutral.</text>
+</svg>

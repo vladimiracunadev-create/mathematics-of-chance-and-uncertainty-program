@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Géneros de juego ordenados por cantidad de azar interno</title>
+<desc>Escala horizontal de poco a mucho azar interno con tres ejemplos de modelo. En un género tipo lucha sin azar interno el mejor gana una partida con probabilidad 0,841 y una serie al mejor de cinco con 0,969. En estrategia, 0,692 y 0,825. En cartas con robo aleatorio, 0,631 y 0,734.</desc>
+<rect width="1000" height="560" fill="#fbf8f1"/>
+<text x="500" y="38" font-size="24" font-weight="bold" text-anchor="middle" fill="#2a2a2a">El género decide cuánto azar entra en el resultado</text>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2f6db5"/><stop offset="1" stop-color="#e08a3c"/></linearGradient></defs>
+<rect x="60" y="80" width="880" height="26" rx="13" fill="url(#g)"/>
+<text x="60" y="130" font-size="16" font-weight="bold" fill="#123c6b">Poco azar interno</text>
+<text x="940" y="130" font-size="16" font-weight="bold" text-anchor="end" fill="#7a3d00">Mucho azar interno</text>
+<rect x="40" y="160" width="280" height="290" rx="10" fill="#e3efff" stroke="#2f6db5" stroke-width="2"/>
+<text x="180" y="196" font-size="20" font-weight="bold" text-anchor="middle" fill="#123c6b">Lucha, uno contra uno</text>
+<text x="180" y="226" font-size="16" text-anchor="middle" fill="#123c6b">Ambos controlan todo;</text>
+<text x="180" y="248" font-size="16" text-anchor="middle" fill="#123c6b">varía la ejecución.</text>
+<text x="180" y="300" font-size="15" text-anchor="middle" fill="#123c6b">Modelo: ruido de 0,5</text>
+<text x="180" y="338" font-size="30" font-weight="bold" text-anchor="middle" fill="#123c6b">0,841</text>
+<text x="180" y="362" font-size="15" text-anchor="middle" fill="#123c6b">gana una partida</text>
+<text x="180" y="402" font-size="30" font-weight="bold" text-anchor="middle" fill="#123c6b">0,969</text>
+<text x="180" y="426" font-size="15" text-anchor="middle" fill="#123c6b">gana serie al mejor de 5</text>
+<rect x="360" y="160" width="280" height="290" rx="10" fill="#f1f1f1" stroke="#777" stroke-width="2"/>
+<text x="500" y="196" font-size="20" font-weight="bold" text-anchor="middle" fill="#333">Estrategia</text>
+<text x="500" y="226" font-size="16" text-anchor="middle" fill="#333">Decisiones largas, algo</text>
+<text x="500" y="248" font-size="16" text-anchor="middle" fill="#333">de azar y de información.</text>
+<text x="500" y="300" font-size="15" text-anchor="middle" fill="#333">Modelo: ruido de 1,0</text>
+<text x="500" y="338" font-size="30" font-weight="bold" text-anchor="middle" fill="#333">0,692</text>
+<text x="500" y="362" font-size="15" text-anchor="middle" fill="#333">gana una partida</text>
+<text x="500" y="402" font-size="30" font-weight="bold" text-anchor="middle" fill="#333">0,825</text>
+<text x="500" y="426" font-size="15" text-anchor="middle" fill="#333">gana serie al mejor de 5</text>
+<rect x="680" y="160" width="280" height="290" rx="10" fill="#fff3d6" stroke="#b9822b" stroke-width="2"/>
+<text x="820" y="196" font-size="20" font-weight="bold" text-anchor="middle" fill="#5b3b00">Cartas con robo</text>
+<text x="820" y="226" font-size="16" text-anchor="middle" fill="#5b3b00">Lo que llega a la mano</text>
+<text x="820" y="248" font-size="16" text-anchor="middle" fill="#5b3b00">lo decide el azar.</text>
+<text x="820" y="300" font-size="15" text-anchor="middle" fill="#5b3b00">Modelo: ruido de 1,5</text>
+<text x="820" y="338" font-size="30" font-weight="bold" text-anchor="middle" fill="#5b3b00">0,631</text>
+<text x="820" y="362" font-size="15" text-anchor="middle" fill="#5b3b00">gana una partida</text>
+<text x="820" y="402" font-size="30" font-weight="bold" text-anchor="middle" fill="#5b3b00">0,734</text>
+<text x="820" y="426" font-size="15" text-anchor="middle" fill="#5b3b00">gana serie al mejor de 5</text>
+<text x="500" y="486" font-size="16" text-anchor="middle" fill="#333">Misma ventaja de habilidad (0,5 unidades) en los tres casos; cambia solo el ruido del modelo.</text>
+<text x="500" y="514" font-size="15" text-anchor="middle" fill="#555">Los valores de ruido son ilustrativos, no medidos en ningún juego real.</text>
+</svg>

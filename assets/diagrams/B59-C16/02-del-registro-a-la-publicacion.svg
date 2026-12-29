@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Pasos para preparar una tabla de jugadores antes de compartirla</title>
+<desc>Cuatro pasos en cadena: quitar el identificador directo o sustituirlo por un seudónimo con clave, generalizar edad, hora y rango, suprimir los grupos de menos de cinco personas y comprobar el anonimato k. El resultado del ejemplo pasa de 728 registros únicos a k igual a 5 con 292 registros suprimidos.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">De la tabla original a una tabla compartible</text>
+<rect x="20" y="95" width="215" height="170" rx="10" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="127" y="130" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">1. Seudónimo</text>
+<text x="127" y="163" font-size="16" text-anchor="middle" fill="#0f172a">Se quita el nombre</text>
+<text x="127" y="188" font-size="16" text-anchor="middle" fill="#0f172a">y el id se cambia</text>
+<text x="127" y="213" font-size="16" text-anchor="middle" fill="#0f172a">por uno con clave</text>
+<text x="127" y="245" font-size="16" text-anchor="middle" fill="#475569">36,4 % únicos</text>
+<rect x="265" y="95" width="215" height="170" rx="10" fill="#fed7aa" stroke="#334155" stroke-width="2"/>
+<text x="372" y="130" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">2. Generalizar</text>
+<text x="372" y="163" font-size="16" text-anchor="middle" fill="#0f172a">Edad, hora y rango</text>
+<text x="372" y="188" font-size="16" text-anchor="middle" fill="#0f172a">en tramos más</text>
+<text x="372" y="213" font-size="16" text-anchor="middle" fill="#0f172a">amplios</text>
+<text x="372" y="245" font-size="16" text-anchor="middle" fill="#475569">1,9 % únicos</text>
+<rect x="510" y="95" width="215" height="170" rx="10" fill="#fef08a" stroke="#334155" stroke-width="2"/>
+<text x="617" y="130" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">3. Suprimir</text>
+<text x="617" y="163" font-size="16" text-anchor="middle" fill="#0f172a">Se quitan grupos</text>
+<text x="617" y="188" font-size="16" text-anchor="middle" fill="#0f172a">de menos de</text>
+<text x="617" y="213" font-size="16" text-anchor="middle" fill="#0f172a">cinco personas</text>
+<text x="617" y="245" font-size="16" text-anchor="middle" fill="#475569">292 suprimidos</text>
+<rect x="755" y="95" width="225" height="170" rx="10" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="867" y="130" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">4. Comprobar</text>
+<text x="867" y="163" font-size="16" text-anchor="middle" fill="#0f172a">Se calcula k de</text>
+<text x="867" y="188" font-size="16" text-anchor="middle" fill="#0f172a">nuevo y se deja</text>
+<text x="867" y="213" font-size="16" text-anchor="middle" fill="#0f172a">constancia</text>
+<text x="867" y="245" font-size="16" text-anchor="middle" fill="#475569">k = 5</text>
+<line x1="235" y1="180" x2="260" y2="180" stroke="#334155" stroke-width="3"/>
+<polygon points="265,180 253,173 253,187" fill="#334155"/>
+<line x1="480" y1="180" x2="505" y2="180" stroke="#334155" stroke-width="3"/>
+<polygon points="510,180 498,173 498,187" fill="#334155"/>
+<line x1="725" y1="180" x2="750" y2="180" stroke="#334155" stroke-width="3"/>
+<polygon points="755,180 743,173 743,187" fill="#334155"/>
+<rect x="20" y="310" width="960" height="210" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="348" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Lo que cada paso cuesta</text>
+<text x="45" y="385" font-size="17" fill="#0f172a">Seudónimo: no protege por sí solo; sin clave, un id de cinco cifras se recupera enumerando.</text>
+<text x="45" y="418" font-size="17" fill="#0f172a">Generalizar: se pierde detalle, por ejemplo la edad exacta de cada tramo.</text>
+<text x="45" y="451" font-size="17" fill="#0f172a">Suprimir: 292 de 2000 registros (14,6 %) no se comparten, y no al azar.</text>
+<text x="45" y="484" font-size="17" fill="#0f172a">Comprobar: k = 5 limita el riesgo de reidentificar, pero no lo elimina.</text>
+</svg>
