@@ -3,9 +3,9 @@
 
 # 📘 Bloque 73 — Sistemas transaccionales
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 1580 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 1603 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-1580-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-1603-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -126,25 +126,25 @@ Lee la figura así. Los dos asientos (menos 120,00 en A y más 120,00 en B) suma
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
 | [B73-C01 — Ledger sintético](B73-C01.md) | ✅ desarrollada | B71, B72 |
-| [B73-C02 — Atomicidad](B73-C02.md) | 📝 ficha (por desarrollar) | B71, B72 |
-| [B73-C03 — Consistencia](B73-C03.md) | 📝 ficha (por desarrollar) | B71, B72 |
-| [B73-C04 — Aislamiento](B73-C04.md) | 📝 ficha (por desarrollar) | B71, B72 |
-| [B73-C05 — Durabilidad](B73-C05.md) | 📝 ficha (por desarrollar) | B71, B72 |
+| [B73-C02 — Atomicidad](B73-C02.md) | ✅ desarrollada | B71, B72 |
+| [B73-C03 — Consistencia](B73-C03.md) | ✅ desarrollada | B71, B72 |
+| [B73-C04 — Aislamiento](B73-C04.md) | ✅ desarrollada | B71, B72 |
+| [B73-C05 — Durabilidad](B73-C05.md) | ✅ desarrollada | B71, B72 |
 | [B73-C06 — Conciliación](B73-C06.md) | 📝 ficha (por desarrollar) | B71, B72 |
 | [B73-C07 — Identificadores](B73-C07.md) | ✅ desarrollada | B71, B72 |
-| [B73-C08 — Reintentos](B73-C08.md) | 📝 ficha (por desarrollar) | B71, B72 |
-| [B73-C09 — Integridad](B73-C09.md) | 📝 ficha (por desarrollar) | B71, B72 |
-| [B73-C10 — Auditoría](B73-C10.md) | 📝 ficha (por desarrollar) | B71, B72 |
-| [B73-C11 — Partida doble y cuentas sintéticas](B73-C11.md) | 📝 ficha (por desarrollar) | B71, B72 |
+| [B73-C08 — Reintentos](B73-C08.md) | ✅ desarrollada | B71, B72 |
+| [B73-C09 — Integridad](B73-C09.md) | ✅ desarrollada | B71, B72 |
+| [B73-C10 — Auditoría](B73-C10.md) | ✅ desarrollada | B71, B72 |
+| [B73-C11 — Partida doble y cuentas sintéticas](B73-C11.md) | ✅ desarrollada | B71, B72 |
 | [B73-C12 — Invariantes contables](B73-C12.md) | 📝 ficha (por desarrollar) | B71, B72 |
-| [B73-C13 — Transacciones ACID](B73-C13.md) | 📝 ficha (por desarrollar) | B71, B72 |
-| [B73-C14 — Niveles de aislamiento](B73-C14.md) | 📝 ficha (por desarrollar) | B71, B72 |
+| [B73-C13 — Transacciones ACID](B73-C13.md) | ✅ desarrollada | B71, B72 |
+| [B73-C14 — Niveles de aislamiento](B73-C14.md) | ✅ desarrollada | B71, B72 |
 | [B73-C15 — Condiciones de carrera y bloqueos](B73-C15.md) | 📝 ficha (por desarrollar) | B71, B72 |
 | [B73-C16 — Idempotencia y deduplicación](B73-C16.md) | 📝 ficha (por desarrollar) | B71, B72 |
 | [B73-C17 — Outbox e inbox](B73-C17.md) | 📝 ficha (por desarrollar) | B71, B72 |
 | [B73-C18 — Conciliación de tres fuentes](B73-C18.md) | 📝 ficha (por desarrollar) | B71, B72 |
-| [B73-C19 — Reversos y correcciones](B73-C19.md) | 📝 ficha (por desarrollar) | B71, B72 |
-| [B73-C20 — Registro inmutable lógico](B73-C20.md) | 📝 ficha (por desarrollar) | B71, B72 |
+| [B73-C19 — Reversos y correcciones](B73-C19.md) | ✅ desarrollada | B71, B72 |
+| [B73-C20 — Registro inmutable lógico](B73-C20.md) | ✅ desarrollada | B71, B72 |
 | [B73-C21 — Auditoría de autorizaciones](B73-C21.md) | 📝 ficha (por desarrollar) | B71, B72 |
 | [B73-C22 — Pruebas de concurrencia](B73-C22.md) | 📝 ficha (por desarrollar) | B71, B72 |
 | [B73-C23 — Recuperación después de fallos](B73-C23.md) | 📝 ficha (por desarrollar) | B71, B72 |

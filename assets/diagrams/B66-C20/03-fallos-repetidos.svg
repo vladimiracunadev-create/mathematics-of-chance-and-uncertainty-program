@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Probabilidad de al menos un fallo en varias oportunidades</title>
+<desc>Seis barras agrupadas por la probabilidad de fallo por oportunidad, 0,05, 0,10 y 0,30. Para 5 oportunidades: 0,226, 0,410 y 0,832. Para 20 oportunidades: 0,642, 0,878 y 0,999.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un fallo pequeño, repetido, deja de ser pequeño</text>
+<line x1="100" y1="470" x2="940" y2="470" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="90" x2="100" y2="470" stroke="#334155" stroke-width="2"/>
+<text x="90" y="476" font-size="16" text-anchor="end" fill="#0f172a">0</text>
+<text x="90" y="286" font-size="16" text-anchor="end" fill="#0f172a">0,5</text>
+<text x="90" y="96" font-size="16" text-anchor="end" fill="#0f172a">1</text>
+<rect x="150" y="384" width="80" height="86" fill="#7dd3fc" stroke="#334155" stroke-width="2"/>
+<rect x="240" y="226" width="80" height="244" fill="#fca5a5" stroke="#334155" stroke-width="2"/>
+<rect x="400" y="314" width="80" height="156" fill="#7dd3fc" stroke="#334155" stroke-width="2"/>
+<rect x="490" y="136" width="80" height="334" fill="#fca5a5" stroke="#334155" stroke-width="2"/>
+<rect x="650" y="154" width="80" height="316" fill="#7dd3fc" stroke="#334155" stroke-width="2"/>
+<rect x="740" y="90" width="80" height="380" fill="#fca5a5" stroke="#334155" stroke-width="2"/>
+<text x="190" y="376" font-size="18" text-anchor="middle" fill="#0f172a">0,226</text>
+<text x="280" y="218" font-size="18" text-anchor="middle" fill="#0f172a">0,642</text>
+<text x="440" y="306" font-size="18" text-anchor="middle" fill="#0f172a">0,410</text>
+<text x="530" y="128" font-size="18" text-anchor="middle" fill="#0f172a">0,878</text>
+<text x="690" y="146" font-size="18" text-anchor="middle" fill="#0f172a">0,832</text>
+<text x="780" y="82" font-size="18" text-anchor="middle" fill="#0f172a">0,999</text>
+<text x="235" y="498" font-size="18" text-anchor="middle" fill="#0f172a">p = 0,05</text>
+<text x="485" y="498" font-size="18" text-anchor="middle" fill="#0f172a">p = 0,10</text>
+<text x="735" y="498" font-size="18" text-anchor="middle" fill="#0f172a">p = 0,30</text>
+<rect x="840" y="200" width="120" height="76" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<rect x="852" y="214" width="20" height="20" fill="#7dd3fc" stroke="#334155"/>
+<text x="880" y="230" font-size="16" fill="#0f172a">5 veces</text>
+<rect x="852" y="244" width="20" height="20" fill="#fca5a5" stroke="#334155"/>
+<text x="880" y="260" font-size="16" fill="#0f172a">20 veces</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#475569">P(al menos un fallo) = 1 − (1 − p) elevado al número de oportunidades.</text>
+</svg>

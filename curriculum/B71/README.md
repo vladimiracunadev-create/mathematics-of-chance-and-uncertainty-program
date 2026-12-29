@@ -3,9 +3,9 @@
 
 # 📘 Bloque 71 — Arquitectura de software
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 1580 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 1603 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-1580-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-1603-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -137,7 +137,7 @@ Una observación sobre la numeración: los números de las clases del núcleo av
 | [B71-C15 — Diseño modular y dependencias](B71-C15.md) | ✅ desarrollada | B05, B08 |
 | [B71-C16 — Arquitectura orientada a eventos](B71-C16.md) | ✅ desarrollada | B05, B08 |
 | [B71-C17 — Consistencia y eventual consistency](B71-C17.md) | ✅ desarrollada | B05, B08 |
-| [B71-C18 — Patrones de resiliencia](B71-C18.md) | 📝 ficha (por desarrollar) | B05, B08 |
+| [B71-C18 — Patrones de resiliencia](B71-C18.md) | ✅ desarrollada | B05, B08 |
 | [B71-C19 — Pruebas de contrato](B71-C19.md) | ✅ desarrollada | B05, B08 |
 | [B71-C20 — Manejo de fallos](B71-C20.md) | ✅ desarrollada | B05, B08 |
 | [B71-C21 — Arquitectura reproducible de experimentos](B71-C21.md) | ✅ desarrollada | B05, B08 |

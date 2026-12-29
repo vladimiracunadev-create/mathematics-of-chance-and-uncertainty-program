@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Modelo de carrera entre el proceso de ir y el proceso de parar</title>
+<desc>Línea de tiempo en milisegundos. El proceso de ir arranca en cero y termina en el tiempo de respuesta. La señal de parada aparece en el retraso SSD y el proceso de parar tarda SSRT en completarse. Si el proceso de ir termina antes, la persona responde; si termina después, logra parar.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Carrera entre «ir» y «parar»</text>
+<line x1="100" y1="470" x2="940" y2="470" stroke="#334155" stroke-width="2"/>
+<text x="100" y="498" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<text x="940" y="498" font-size="16" text-anchor="end" fill="#0f172a">tiempo (ms)</text>
+<text x="100" y="150" font-size="18" fill="#0f172a" font-weight="bold">Caso A: el proceso de ir llega primero</text>
+<rect x="100" y="165" width="450" height="40" fill="#fca5a5" stroke="#334155" stroke-width="2"/>
+<text x="325" y="192" font-size="16" text-anchor="middle" fill="#0f172a">ir: RT = 450 ms</text>
+<rect x="400" y="215" width="200" height="40" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="500" y="242" font-size="16" text-anchor="middle" fill="#0f172a">parar: SSRT = 200 ms</text>
+<text x="730" y="195" font-size="16" fill="#0f172a">responde (fallo al parar)</text>
+<text x="100" y="320" font-size="18" fill="#0f172a" font-weight="bold">Caso B: el proceso de parar llega primero</text>
+<rect x="100" y="335" width="650" height="40" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="425" y="362" font-size="16" text-anchor="middle" fill="#0f172a">ir: RT = 650 ms (no llega a ejecutarse)</text>
+<rect x="400" y="385" width="200" height="40" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="500" y="412" font-size="16" text-anchor="middle" fill="#0f172a">parar: SSRT = 200 ms</text>
+<text x="770" y="365" font-size="16" fill="#0f172a">logra parar</text>
+<line x1="400" y1="130" x2="400" y2="470" stroke="#475569" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="400" y="120" font-size="16" text-anchor="middle" fill="#0f172a">señal: SSD = 300 ms</text>
+<line x1="600" y1="130" x2="600" y2="470" stroke="#475569" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="600" y="120" font-size="16" text-anchor="middle" fill="#0f172a">fin de parar: 500 ms</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#475569">Se responde si el tiempo de ir es menor que SSD + SSRT. Valores ficticios para ilustrar el modelo.</text>
+</svg>

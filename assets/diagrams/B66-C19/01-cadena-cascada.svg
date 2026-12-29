@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cadena de estados de una cascada de información</title>
+<desc>Cinco estados en fila según las señales netas reveladas, de menos dos a más dos. Los extremos son absorbentes y marcan la cascada. Las flechas llevan la probabilidad q de una señal acertada y uno menos q de una señal errónea cuando el estado real es bueno.</desc>
+<defs><marker id="f" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Señales netas reveladas: el grupo deja de aprender en ±2</text>
+<rect x="30" y="170" width="150" height="110" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="105" y="205" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">d = −2</text>
+<text x="105" y="235" font-size="16" text-anchor="middle" fill="#0f172a">cascada:</text>
+<text x="105" y="258" font-size="16" text-anchor="middle" fill="#0f172a">todos rechazan</text>
+<rect x="225" y="170" width="150" height="110" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="300" y="215" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">d = −1</text>
+<text x="300" y="245" font-size="16" text-anchor="middle" fill="#0f172a">aún se aprende</text>
+<rect x="425" y="170" width="150" height="110" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="500" y="215" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">d = 0</text>
+<text x="500" y="245" font-size="16" text-anchor="middle" fill="#0f172a">inicio</text>
+<rect x="625" y="170" width="150" height="110" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="700" y="215" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">d = +1</text>
+<text x="700" y="245" font-size="16" text-anchor="middle" fill="#0f172a">aún se aprende</text>
+<rect x="820" y="170" width="150" height="110" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="895" y="205" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">d = +2</text>
+<text x="895" y="235" font-size="16" text-anchor="middle" fill="#0f172a">cascada:</text>
+<text x="895" y="258" font-size="16" text-anchor="middle" fill="#0f172a">todos adoptan</text>
+<line x1="575" y1="205" x2="623" y2="205" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<line x1="775" y1="205" x2="818" y2="205" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<line x1="425" y1="245" x2="377" y2="245" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<line x1="225" y1="245" x2="182" y2="245" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<path d="M700 280 C700 340 520 340 502 282" fill="none" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<path d="M300 280 C300 340 480 340 498 282" fill="none" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<text x="600" y="190" font-size="16" text-anchor="middle" fill="#0f172a">q</text>
+<text x="800" y="190" font-size="16" text-anchor="middle" fill="#0f172a">q</text>
+<text x="400" y="235" font-size="16" text-anchor="middle" fill="#0f172a">1−q</text>
+<text x="203" y="235" font-size="16" text-anchor="middle" fill="#0f172a">1−q</text>
+<text x="700" y="372" font-size="16" text-anchor="middle" fill="#0f172a">señal contraria: 1−q</text>
+<text x="300" y="372" font-size="16" text-anchor="middle" fill="#0f172a">señal contraria: q</text>
+<text x="500" y="440" font-size="18" text-anchor="middle" fill="#0f172a">Estado real «bueno». Con q = 0,7, dos señales buenas seguidas dan 0,49; dos malas, 0,09.</text>
+<text x="500" y="480" font-size="16" text-anchor="middle" fill="#475569">Al llegar a ±2 las acciones dejan de revelar señales privadas y nadie aporta información nueva.</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#475569">Sin cascada tras dos agentes: 0,42, la probabilidad de que las dos primeras señales discrepen.</text>
+</svg>

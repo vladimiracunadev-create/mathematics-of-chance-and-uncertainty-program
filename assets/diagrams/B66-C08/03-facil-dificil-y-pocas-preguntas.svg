@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Efecto difícil-fácil y ruido con pocas preguntas</title>
+<desc>A la izquierda, barras de confianza y exactitud para preguntas fáciles y difíciles con la misma confianza media. A la derecha, la probabilidad de que un agente bien calibrado parezca sobreconfiado según el número de preguntas.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La dificultad y el tamaño de la muestra</text>
+<text x="270" y="78" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Misma confianza, distinta exactitud</text>
+<line x1="60" y1="450" x2="490" y2="450" stroke="#475569" stroke-width="2"/>
+<rect x="100" y="188" width="70" height="262" fill="#93c5fd" stroke="#1d4ed8"/>
+<rect x="180" y="136" width="70" height="314" fill="#86efac" stroke="#15803d"/>
+<rect x="300" y="187" width="70" height="263" fill="#93c5fd" stroke="#1d4ed8"/>
+<rect x="380" y="241" width="70" height="209" fill="#fca5a5" stroke="#b91c1c"/>
+<text x="135" y="180" font-size="14" text-anchor="middle" fill="#0f172a">0,750</text>
+<text x="215" y="128" font-size="14" text-anchor="middle" fill="#0f172a">0,897</text>
+<text x="335" y="179" font-size="14" text-anchor="middle" fill="#0f172a">0,751</text>
+<text x="415" y="233" font-size="14" text-anchor="middle" fill="#0f172a">0,598</text>
+<text x="175" y="476" font-size="16" text-anchor="middle" fill="#0f172a">preguntas fáciles</text>
+<text x="375" y="476" font-size="16" text-anchor="middle" fill="#0f172a">preguntas difíciles</text>
+<rect x="95" y="498" width="16" height="16" fill="#93c5fd" stroke="#1d4ed8"/>
+<text x="117" y="511" font-size="14" fill="#0f172a">confianza</text>
+<rect x="215" y="498" width="16" height="16" fill="#86efac" stroke="#15803d"/>
+<text x="237" y="511" font-size="14" fill="#0f172a">exactitud (fácil)</text>
+<rect x="365" y="498" width="16" height="16" fill="#fca5a5" stroke="#b91c1c"/>
+<text x="387" y="511" font-size="14" fill="#0f172a">exactitud (difícil)</text>
+<line x1="510" y1="70" x2="510" y2="530" stroke="#cbd5e1" stroke-width="2"/>
+<text x="750" y="78" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Agente calibrado en 0,75</text>
+<text x="750" y="102" font-size="15" text-anchor="middle" fill="#334155">¿con qué frecuencia parece fallar en 10 puntos o más?</text>
+<rect x="560" y="140" width="380" height="90" rx="8" fill="#fef9c3" stroke="#a16207"/>
+<text x="750" y="178" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">20 preguntas: 21,4 %</text>
+<text x="750" y="206" font-size="15" text-anchor="middle" fill="#334155">una de cada cinco veces</text>
+<rect x="560" y="250" width="380" height="90" rx="8" fill="#ffedd5" stroke="#c2410c"/>
+<text x="750" y="288" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">100 preguntas: 1,6 %</text>
+<text x="750" y="316" font-size="15" text-anchor="middle" fill="#334155">ya es raro</text>
+<rect x="560" y="360" width="380" height="90" rx="8" fill="#dcfce7" stroke="#15803d"/>
+<text x="750" y="398" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">500 preguntas: casi 0 %</text>
+<text x="750" y="426" font-size="15" text-anchor="middle" fill="#334155">la brecha ya se distingue del ruido</text>
+<text x="750" y="500" font-size="14" text-anchor="middle" fill="#475569">Cálculo binomial exacto; simulación con semilla 11.</text>
+</svg>

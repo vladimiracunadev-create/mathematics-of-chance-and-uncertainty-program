@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Función de inhibición en dos escenarios sintéticos</title>
+<desc>Dos curvas de la probabilidad de responder a pesar de la señal de parada según el retraso SSD entre 100 y 350 ms. La curva base pasa por 0,023, 0,067, 0,159, 0,309, 0,5 y 0,692. La curva de estrés hipotético pasa por 0,122, 0,227, 0,369, 0,533, 0,692 y 0,820.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cuanto más tarde llega la señal, más difícil es parar</text>
+<line x1="150" y1="470" x2="930" y2="470" stroke="#334155" stroke-width="2"/>
+<line x1="150" y1="90" x2="150" y2="470" stroke="#334155" stroke-width="2"/>
+<text x="140" y="476" font-size="16" text-anchor="end" fill="#0f172a">0</text>
+<text x="140" y="286" font-size="16" text-anchor="end" fill="#0f172a">0,5</text>
+<text x="140" y="96" font-size="16" text-anchor="end" fill="#0f172a">1</text>
+<text x="150" y="498" font-size="16" text-anchor="middle" fill="#0f172a">100</text>
+<text x="300" y="498" font-size="16" text-anchor="middle" fill="#0f172a">150</text>
+<text x="450" y="498" font-size="16" text-anchor="middle" fill="#0f172a">200</text>
+<text x="600" y="498" font-size="16" text-anchor="middle" fill="#0f172a">250</text>
+<text x="750" y="498" font-size="16" text-anchor="middle" fill="#0f172a">300</text>
+<text x="900" y="498" font-size="16" text-anchor="middle" fill="#0f172a">350</text>
+<text x="540" y="530" font-size="16" text-anchor="middle" fill="#0f172a">retraso de la señal de parada, SSD (ms)</text>
+<text x="40" y="285" font-size="16" text-anchor="middle" fill="#0f172a" transform="rotate(-90 40 285)">P(responde)</text>
+<polyline points="150,461 300,445 450,410 600,353 750,280 900,207" fill="none" stroke="#2563eb" stroke-width="4"/>
+<polyline points="150,424 300,384 450,330 600,267 750,207 900,158" fill="none" stroke="#dc2626" stroke-width="4"/>
+<circle cx="150" cy="461" r="6" fill="#2563eb"/><circle cx="300" cy="445" r="6" fill="#2563eb"/><circle cx="450" cy="410" r="6" fill="#2563eb"/><circle cx="600" cy="353" r="6" fill="#2563eb"/><circle cx="750" cy="280" r="6" fill="#2563eb"/><circle cx="900" cy="207" r="6" fill="#2563eb"/>
+<circle cx="150" cy="424" r="6" fill="#dc2626"/><circle cx="300" cy="384" r="6" fill="#dc2626"/><circle cx="450" cy="330" r="6" fill="#dc2626"/><circle cx="600" cy="267" r="6" fill="#dc2626"/><circle cx="750" cy="207" r="6" fill="#dc2626"/><circle cx="900" cy="158" r="6" fill="#dc2626"/>
+<rect x="190" y="110" width="300" height="76" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<line x1="205" y1="132" x2="245" y2="132" stroke="#2563eb" stroke-width="4"/>
+<text x="255" y="138" font-size="16" fill="#0f172a">base (SSRT 200, sd 100)</text>
+<line x1="205" y1="164" x2="245" y2="164" stroke="#dc2626" stroke-width="4"/>
+<text x="255" y="170" font-size="16" fill="#0f172a">estrés hipotético</text>
+</svg>

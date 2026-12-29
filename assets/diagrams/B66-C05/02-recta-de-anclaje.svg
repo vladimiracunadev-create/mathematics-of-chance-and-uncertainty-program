@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Las estimaciones se acercan al ancla que recibieron</title>
+<desc>Recta numérica de 0 a 1000. El ancla baja es 200 y la media de estimaciones con esa ancla es 409,4. La verdad es 500. La media con el ancla alta es 589,4 y el ancla alta es 800. El índice de anclaje es 0,3.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Estimar una cantidad cuyo valor verdadero es 500 (unidades sintéticas)</text>
+<line x1="80" y1="300" x2="920" y2="300" stroke="#334155" stroke-width="3"/>
+<line x1="80" y1="292" x2="80" y2="308" stroke="#334155" stroke-width="2"/>
+<text x="80" y="335" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<line x1="248" y1="292" x2="248" y2="308" stroke="#334155" stroke-width="2"/>
+<text x="248" y="335" font-size="16" text-anchor="middle" fill="#0f172a">200</text>
+<line x1="416" y1="292" x2="416" y2="308" stroke="#334155" stroke-width="2"/>
+<text x="416" y="335" font-size="16" text-anchor="middle" fill="#0f172a">400</text>
+<line x1="584" y1="292" x2="584" y2="308" stroke="#334155" stroke-width="2"/>
+<text x="584" y="335" font-size="16" text-anchor="middle" fill="#0f172a">600</text>
+<line x1="752" y1="292" x2="752" y2="308" stroke="#334155" stroke-width="2"/>
+<text x="752" y="335" font-size="16" text-anchor="middle" fill="#0f172a">800</text>
+<line x1="920" y1="292" x2="920" y2="308" stroke="#334155" stroke-width="2"/>
+<text x="920" y="335" font-size="16" text-anchor="middle" fill="#0f172a">1000</text>
+<circle cx="248" cy="300" r="13" fill="#2563eb" stroke="#334155" stroke-width="2"/>
+<line x1="248" y1="287" x2="248" y2="124" stroke="#2563eb" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="248" y="110" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">ancla baja</text>
+<circle cx="500" cy="300" r="13" fill="#16a34a" stroke="#334155" stroke-width="2"/>
+<line x1="500" y1="287" x2="500" y2="124" stroke="#16a34a" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="500" y="110" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">valor verdadero (500)</text>
+<circle cx="752" cy="300" r="13" fill="#dc2626" stroke="#334155" stroke-width="2"/>
+<line x1="752" y1="287" x2="752" y2="124" stroke="#dc2626" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="752" y="110" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">ancla alta</text>
+<circle cx="424" cy="300" r="10" fill="#1d4ed8" stroke="#334155" stroke-width="2"/>
+<line x1="424" y1="290" x2="424" y2="204" stroke="#1d4ed8" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="418" y="190" font-size="16" text-anchor="end" fill="#0f172a" font-weight="bold">media: 409,4</text>
+<circle cx="575" cy="300" r="10" fill="#c2410c" stroke="#334155" stroke-width="2"/>
+<line x1="575" y1="290" x2="575" y2="204" stroke="#c2410c" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="581" y="190" font-size="16" text-anchor="start" fill="#0f172a" font-weight="bold">media: 589,4</text>
+<text x="500" y="420" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">Índice de anclaje = (589,4 − 409,4) / (800 − 200) = 0,30</text>
+<text x="500" y="454" font-size="17" text-anchor="middle" fill="#0f172a">Cada estimación se desplazó el 30 % del camino hacia el ancla recibida.</text>
+<text x="500" y="530" font-size="15" text-anchor="middle" fill="#475569">Simulación con 20 000 jueces sintéticos por ancla, semilla 66.</text>
+</svg>

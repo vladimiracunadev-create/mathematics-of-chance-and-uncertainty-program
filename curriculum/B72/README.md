@@ -3,9 +3,9 @@
 
 # 📘 Bloque 72 — Datos e ingeniería
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 1580 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 1603 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-1580-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-1603-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -130,29 +130,29 @@ Debajo de la tubería la figura muestra cuatro prácticas que no pertenecen a un
 | [B72-C02 — Parquet](B72-C02.md) | ✅ desarrollada | B21, B71 |
 | [B72-C03 — SQL](B72-C03.md) | ✅ desarrollada | B21, B71 |
 | [B72-C04 — DuckDB](B72-C04.md) | ✅ desarrollada | B21, B71 |
-| [B72-C05 — ETL](B72-C05.md) | 📝 ficha (por desarrollar) | B21, B71 |
-| [B72-C06 — Validación](B72-C06.md) | 📝 ficha (por desarrollar) | B21, B71 |
+| [B72-C05 — ETL](B72-C05.md) | ✅ desarrollada | B21, B71 |
+| [B72-C06 — Validación](B72-C06.md) | ✅ desarrollada | B21, B71 |
 | [B72-C07 — Linaje](B72-C07.md) | ✅ desarrollada | B21, B71 |
 | [B72-C08 — Versionado](B72-C08.md) | ✅ desarrollada | B21, B71 |
 | [B72-C09 — Catálogo](B72-C09.md) | ✅ desarrollada | B21, B71 |
 | [B72-C10 — Datos históricos](B72-C10.md) | ✅ desarrollada | B21, B71 |
-| [B72-C11 — Tipos y esquemas de datos](B72-C11.md) | 📝 ficha (por desarrollar) | B21, B71 |
-| [B72-C12 — Normalización relacional](B72-C12.md) | 📝 ficha (por desarrollar) | B21, B71 |
+| [B72-C11 — Tipos y esquemas de datos](B72-C11.md) | ✅ desarrollada | B21, B71 |
+| [B72-C12 — Normalización relacional](B72-C12.md) | ✅ desarrollada | B21, B71 |
 | [B72-C13 — Claves e integridad referencial](B72-C13.md) | ✅ desarrollada | B21, B71 |
 | [B72-C14 — SQL analítico y ventanas](B72-C14.md) | ✅ desarrollada | B21, B71 |
 | [B72-C15 — Formatos columnares](B72-C15.md) | ✅ desarrollada | B21, B71 |
-| [B72-C16 — Ingesta por lotes](B72-C16.md) | 📝 ficha (por desarrollar) | B21, B71 |
-| [B72-C17 — Ingesta incremental](B72-C17.md) | 📝 ficha (por desarrollar) | B21, B71 |
+| [B72-C16 — Ingesta por lotes](B72-C16.md) | ✅ desarrollada | B21, B71 |
+| [B72-C17 — Ingesta incremental](B72-C17.md) | ✅ desarrollada | B21, B71 |
 | [B72-C18 — Particionamiento y almacenamiento](B72-C18.md) | 📝 ficha (por desarrollar) | B21, B71 |
 | [B72-C19 — Contratos de datos](B72-C19.md) | ✅ desarrollada | B21, B71 |
 | [B72-C20 — Pruebas de calidad](B72-C20.md) | ✅ desarrollada | B21, B71 |
-| [B72-C21 — Datos faltantes y duplicados](B72-C21.md) | 📝 ficha (por desarrollar) | B21, B71 |
-| [B72-C22 — Linaje y metadatos](B72-C22.md) | 📝 ficha (por desarrollar) | B21, B71 |
-| [B72-C23 — Versionado de datasets](B72-C23.md) | 📝 ficha (por desarrollar) | B21, B71 |
+| [B72-C21 — Datos faltantes y duplicados](B72-C21.md) | ✅ desarrollada | B21, B71 |
+| [B72-C22 — Linaje y metadatos](B72-C22.md) | ✅ desarrollada | B21, B71 |
+| [B72-C23 — Versionado de datasets](B72-C23.md) | ✅ desarrollada | B21, B71 |
 | [B72-C24 — Temporalidad bitemporal](B72-C24.md) | ✅ desarrollada | B21, B71 |
 | [B72-C25 — Licencias y minimización](B72-C25.md) | ✅ desarrollada | B21, B71 |
-| [B72-C26 — DuckDB y SQLite en bajo consumo](B72-C26.md) | 📝 ficha (por desarrollar) | B21, B71 |
-| [B72-C27 — Reproducción local y Colab](B72-C27.md) | 📝 ficha (por desarrollar) | B21, B71 |
+| [B72-C26 — DuckDB y SQLite en bajo consumo](B72-C26.md) | ✅ desarrollada | B21, B71 |
+| [B72-C27 — Reproducción local y Colab](B72-C27.md) | ✅ desarrollada | B21, B71 |
 <!-- clases:fin -->
 
 ## Clase por clase

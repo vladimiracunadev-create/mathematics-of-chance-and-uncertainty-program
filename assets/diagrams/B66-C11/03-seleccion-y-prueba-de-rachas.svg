@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Sesgo de selección y prueba de rachas</title>
+<desc>A la izquierda, la proporción media de caras tras una cara en series de 4 lanzamientos, 0,4048, y en series de 100, 0,4953, frente al valor 0,5. A la derecha, tres series de 20 con su número de rachas y su valor z.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Dos formas de leer una serie corta</text>
+<text x="250" y="78" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Proporción de caras tras cara</text>
+<line x1="60" y1="430" x2="450" y2="430" stroke="#475569" stroke-width="2"/>
+<line x1="60" y1="130" x2="450" y2="130" stroke="#15803d" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="455" y="135" font-size="14" fill="#14532d">0,5</text>
+<rect x="100" y="187" width="100" height="243" fill="#fca5a5" stroke="#b91c1c"/>
+<rect x="260" y="133" width="100" height="297" fill="#93c5fd" stroke="#1d4ed8"/>
+<text x="150" y="177" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">0,4048</text>
+<text x="310" y="123" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">0,4953</text>
+<text x="150" y="458" font-size="15" text-anchor="middle" fill="#0f172a">series de 4</text>
+<text x="310" y="458" font-size="15" text-anchor="middle" fill="#0f172a">series de 100</text>
+<text x="250" y="490" font-size="14" text-anchor="middle" fill="#334155">promedio de promedios por serie</text>
+<line x1="500" y1="70" x2="500" y2="540" stroke="#cbd5e1" stroke-width="2"/>
+<text x="740" y="78" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Prueba de rachas en tres series de 20</text>
+<rect x="530" y="110" width="420" height="100" rx="8" fill="#fee2e2" stroke="#b91c1c"/>
+<text x="740" y="142" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Alternada (01010101...)</text>
+<text x="740" y="170" font-size="16" text-anchor="middle" fill="#0f172a">20 rachas, z = 4,14</text>
+<text x="740" y="194" font-size="14" text-anchor="middle" fill="#7f1d1d">demasiado regular para el azar</text>
+<rect x="530" y="230" width="420" height="100" rx="8" fill="#fee2e2" stroke="#b91c1c"/>
+<text x="740" y="262" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Dos bloques (0000000000 1111111111)</text>
+<text x="740" y="290" font-size="16" text-anchor="middle" fill="#0f172a">2 rachas, z = -4,14</text>
+<text x="740" y="314" font-size="14" text-anchor="middle" fill="#7f1d1d">demasiado agrupada para el azar</text>
+<rect x="530" y="350" width="420" height="100" rx="8" fill="#dcfce7" stroke="#15803d"/>
+<text x="740" y="382" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Mixta con rachas de 3</text>
+<text x="740" y="410" font-size="16" text-anchor="middle" fill="#0f172a">12 rachas, z = 0,46</text>
+<text x="740" y="434" font-size="14" text-anchor="middle" fill="#14532d">compatible con el azar</text>
+<text x="500" y="535" font-size="14" text-anchor="middle" fill="#475569">Cálculo exacto para series de 4; simulación con 20 000 series de 100 (semilla 3); aproximación normal para z.</text>
+</svg>

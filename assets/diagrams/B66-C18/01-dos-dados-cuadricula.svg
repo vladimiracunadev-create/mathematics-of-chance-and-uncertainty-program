@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Dos dados: suma 7 es independiente del primer dado y suma 8 no lo es</title>
+<desc>Dos cuadrículas de 36 resultados de dos dados. A la izquierda, la columna del primer dado igual a 3 y la diagonal de suma 7 comparten una casilla, 1/36, igual a 1/6 por 1/6. A la derecha, la diagonal de suma 8 comparte también una casilla con la columna, 1/36, distinto de 5/36 por 1/6.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Independencia en una cuadrícula de 36 resultados</text>
+<rect x="80" y="110" width="300" height="300" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<rect x="180" y="110" width="50" height="300" fill="#93c5fd" fill-opacity="0.6"/>
+<rect x="80" y="110" width="50" height="50" fill="#fdba74"/>
+<rect x="130" y="160" width="50" height="50" fill="#fdba74"/>
+<rect x="180" y="210" width="50" height="50" fill="#4ade80" stroke="#166534" stroke-width="3"/>
+<rect x="230" y="260" width="50" height="50" fill="#fdba74"/>
+<rect x="280" y="310" width="50" height="50" fill="#fdba74"/>
+<rect x="330" y="360" width="50" height="50" fill="#fdba74"/>
+<path d="M130 110V410M180 110V410M230 110V410M280 110V410M330 110V410M80 160H380M80 210H380M80 260H380M80 310H380M80 360H380" stroke="#94a3b8" stroke-width="1" fill="none"/>
+<text x="230" y="95" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Suma 7 y primer dado 3</text>
+<text x="230" y="440" font-size="17" text-anchor="middle" fill="#0f172a">P(A) = 6/36 = 1/6; P(B) = 6/36 = 1/6</text>
+<text x="230" y="465" font-size="17" text-anchor="middle" fill="#0f172a">P(A y B) = 1/36 = 1/6 por 1/6</text>
+<text x="230" y="495" font-size="18" text-anchor="middle" fill="#166534" font-weight="bold">Independientes</text>
+<rect x="580" y="110" width="300" height="300" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<rect x="680" y="110" width="50" height="300" fill="#93c5fd" fill-opacity="0.6"/>
+<rect x="630" y="110" width="50" height="50" fill="#fdba74"/>
+<rect x="680" y="160" width="50" height="50" fill="#fca5a5" stroke="#991b1b" stroke-width="3"/>
+<rect x="730" y="210" width="50" height="50" fill="#fdba74"/>
+<rect x="780" y="260" width="50" height="50" fill="#fdba74"/>
+<rect x="830" y="310" width="50" height="50" fill="#fdba74"/>
+<path d="M630 110V410M680 110V410M730 110V410M780 110V410M830 110V410M580 160H880M580 210H880M580 260H880M580 310H880M580 360H880" stroke="#94a3b8" stroke-width="1" fill="none"/>
+<text x="730" y="95" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Suma 8 y primer dado 3</text>
+<text x="730" y="440" font-size="17" text-anchor="middle" fill="#0f172a">P(A) = 5/36; P(B) = 1/6</text>
+<text x="730" y="465" font-size="17" text-anchor="middle" fill="#0f172a">P(A y B) = 1/36, pero 5/36 por 1/6 = 5/216</text>
+<text x="730" y="495" font-size="18" text-anchor="middle" fill="#991b1b" font-weight="bold">Dependientes</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#334155">Columna azul: primer dado igual a 3. Casillas naranjas: la suma pedida. Casilla con borde: la intersección</text>
+</svg>

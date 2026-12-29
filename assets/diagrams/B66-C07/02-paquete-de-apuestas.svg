@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Agrupar apuestas reduce el rechazo</title>
+<desc>Barras con la probabilidad de pérdida neta y la fracción de agentes sintéticos que acepta un paquete de n repeticiones de una apuesta de más 150 o menos 100: baja la primera y sube la segunda al crecer n.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Mirar el paquete cambia la decisión</text>
+<text x="500" y="68" font-size="16" text-anchor="middle" fill="#334155">Apuesta 50/50: ganar 150 o perder 100, repetida n veces y evaluada en conjunto</text>
+<line x1="100" y1="440" x2="900" y2="440" stroke="#475569" stroke-width="2"/>
+<line x1="100" y1="110" x2="100" y2="440" stroke="#475569" stroke-width="2"/>
+<text x="92" y="116" font-size="14" text-anchor="end" fill="#334155">100 %</text>
+<text x="92" y="276" font-size="14" text-anchor="end" fill="#334155">50 %</text>
+<text x="92" y="444" font-size="14" text-anchor="end" fill="#334155">0 %</text>
+<line x1="100" y1="275" x2="900" y2="275" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="4 4"/>
+<rect x="130" y="275" width="50" height="165" fill="#fca5a5" stroke="#b91c1c"/>
+<rect x="185" y="363" width="50" height="77" fill="#86efac" stroke="#15803d"/>
+<text x="180" y="470" font-size="16" text-anchor="end" fill="#0f172a">n = 1</text>
+<rect x="290" y="357" width="50" height="83" fill="#fca5a5" stroke="#b91c1c"/>
+<rect x="345" y="276" width="50" height="164" fill="#86efac" stroke="#15803d"/>
+<text x="340" y="470" font-size="16" text-anchor="end" fill="#0f172a">n = 2</text>
+<rect x="450" y="378" width="50" height="62" fill="#fca5a5" stroke="#b91c1c"/>
+<rect x="505" y="144" width="50" height="296" fill="#86efac" stroke="#15803d"/>
+<text x="500" y="470" font-size="16" text-anchor="end" fill="#0f172a">n = 5</text>
+<rect x="610" y="397" width="50" height="43" fill="#fca5a5" stroke="#b91c1c"/>
+<rect x="665" y="110" width="50" height="330" fill="#86efac" stroke="#15803d"/>
+<text x="660" y="470" font-size="16" text-anchor="end" fill="#0f172a">n = 20</text>
+<text x="155" y="265" font-size="14" text-anchor="middle" fill="#7f1d1d">50,0</text>
+<text x="210" y="353" font-size="14" text-anchor="middle" fill="#14532d">23,2</text>
+<text x="315" y="347" font-size="14" text-anchor="middle" fill="#7f1d1d">25,0</text>
+<text x="370" y="266" font-size="14" text-anchor="middle" fill="#14532d">49,6</text>
+<text x="475" y="368" font-size="14" text-anchor="middle" fill="#7f1d1d">18,8</text>
+<text x="530" y="134" font-size="14" text-anchor="middle" fill="#14532d">89,7</text>
+<text x="635" y="387" font-size="14" text-anchor="middle" fill="#7f1d1d">13,2</text>
+<text x="690" y="100" font-size="14" text-anchor="middle" fill="#14532d">100</text>
+<rect x="760" y="150" width="20" height="20" fill="#fca5a5" stroke="#b91c1c"/>
+<text x="788" y="167" font-size="15" fill="#0f172a">probabilidad de pérdida neta</text>
+<rect x="760" y="185" width="20" height="20" fill="#86efac" stroke="#15803d"/>
+<text x="788" y="202" font-size="15" fill="#0f172a">agentes que aceptan</text>
+<text x="500" y="520" font-size="14" text-anchor="middle" fill="#475569">Cálculo exacto y población sintética de 10 000 agentes (semilla 66). Valores en porcentaje.</text>
+</svg>

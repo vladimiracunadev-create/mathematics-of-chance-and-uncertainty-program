@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Exactitud según muestras de evidencia y ruido</title>
+<desc>Tres curvas de exactitud frente al número de muestras de evidencia para ruido 1, 1,5 y 2. Con menos muestras o con más ruido la exactitud cae; con 4 muestras y ruido 1,5 baja de 0,84 a 0,75.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Menos tiempo o más ruido, peor decisión</text>
+<rect x="100" y="80" width="600" height="380" fill="#ffffff" stroke="#475569" stroke-width="2"/>
+<polyline points="100,314 117,262 134,226 151,200 185,163 237,130 288,111 357,97 425,89 511,84 597,82 700,81" fill="none" stroke="#15803d" stroke-width="4"/>
+<polyline points="100,360 117,322 134,294 151,271 185,237 237,200 288,174 357,149 425,131 511,116 597,105 700,97" fill="none" stroke="#b45309" stroke-width="4"/>
+<polyline points="100,384 117,354 134,332 151,314 185,285 237,252 288,226 357,200 425,180 511,160 597,144 700,130" fill="none" stroke="#b91c1c" stroke-width="4"/>
+<line x1="100" y1="270" x2="700" y2="270" stroke="#cbd5e1" stroke-dasharray="4 4"/>
+<text x="92" y="464" font-size="14" text-anchor="end" fill="#334155">0,5</text>
+<text x="92" y="274" font-size="14" text-anchor="end" fill="#334155">0,75</text>
+<text x="92" y="86" font-size="14" text-anchor="end" fill="#334155">1,0</text>
+<text x="100" y="486" font-size="14" text-anchor="middle" fill="#334155">1</text>
+<text x="400" y="486" font-size="14" text-anchor="middle" fill="#334155">18</text>
+<text x="700" y="486" font-size="14" text-anchor="middle" fill="#334155">36</text>
+<text x="400" y="514" font-size="16" text-anchor="middle" fill="#0f172a">muestras de evidencia (tiempo disponible)</text>
+<text x="36" y="270" font-size="16" fill="#0f172a" transform="rotate(-90 36 270)" text-anchor="middle">exactitud</text>
+<rect x="730" y="110" width="240" height="46" rx="8" fill="#dcfce7" stroke="#15803d"/>
+<text x="850" y="140" font-size="16" text-anchor="middle" fill="#0f172a">ruido 1,0 (calma)</text>
+<rect x="730" y="170" width="240" height="46" rx="8" fill="#fef3c7" stroke="#b45309"/>
+<text x="850" y="200" font-size="16" text-anchor="middle" fill="#0f172a">ruido 1,5</text>
+<rect x="730" y="230" width="240" height="46" rx="8" fill="#fee2e2" stroke="#b91c1c"/>
+<text x="850" y="260" font-size="16" text-anchor="middle" fill="#0f172a">ruido 2,0</text>
+<text x="850" y="320" font-size="16" text-anchor="middle" fill="#0f172a">con 4 muestras:</text>
+<text x="850" y="346" font-size="16" text-anchor="middle" fill="#0f172a">0,841, 0,748 y 0,692</text>
+<text x="850" y="386" font-size="16" text-anchor="middle" fill="#0f172a">con 16 muestras:</text>
+<text x="850" y="412" font-size="16" text-anchor="middle" fill="#0f172a">0,977, 0,909 y 0,841</text>
+<text x="500" y="545" font-size="14" text-anchor="middle" fill="#475569">Cálculo exacto con diferencia media 0,5 entre opciones; modelo didáctico.</text>
+</svg>

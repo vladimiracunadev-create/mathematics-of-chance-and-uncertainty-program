@@ -3,9 +3,9 @@
 
 # 📘 Bloque 74 — Infraestructura
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 1580 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 1603 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-1580-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-1603-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -117,13 +117,13 @@ Observa que la pila no obliga a subir hasta arriba. Puedes detenerte en la capa 
 <!-- clases:inicio -->
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
-| [B74-C01 — Linux](B74-C01.md) | 📝 ficha (por desarrollar) | B71 |
+| [B74-C01 — Linux](B74-C01.md) | ✅ desarrollada | B71 |
 | [B74-C02 — Windows](B74-C02.md) | 📝 ficha (por desarrollar) | B71 |
 | [B74-C03 — macOS](B74-C03.md) | 📝 ficha (por desarrollar) | B71 |
 | [B74-C04 — Chromebook](B74-C04.md) | 📝 ficha (por desarrollar) | B71 |
 | [B74-C05 — Contenedores](B74-C05.md) | 📝 ficha (por desarrollar) | B71 |
 | [B74-C06 — CI](B74-C06.md) | 📝 ficha (por desarrollar) | B71 |
-| [B74-C07 — Observabilidad](B74-C07.md) | 📝 ficha (por desarrollar) | B71 |
+| [B74-C07 — Observabilidad](B74-C07.md) | ✅ desarrollada | B71 |
 | [B74-C08 — Recursos](B74-C08.md) | 📝 ficha (por desarrollar) | B71 |
 | [B74-C09 — Backups](B74-C09.md) | 📝 ficha (por desarrollar) | B71 |
 | [B74-C10 — Despliegue estático](B74-C10.md) | 📝 ficha (por desarrollar) | B71 |

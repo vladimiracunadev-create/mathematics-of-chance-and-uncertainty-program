@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>La puntuación aparente mejora con la distorsión</title>
+<desc>Barras con la puntuación de Brier del pronóstico recordado para pesos de distorsión 0, 0,1, 0,25 y 0,5: baja de 0,198 a 0,050, lo que hace parecer mejor al pronosticador sin que haya mejorado.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Parecer mejor sin ser mejor</text>
+<text x="500" y="68" font-size="16" text-anchor="middle" fill="#334155">Puntuación de Brier calculada con el pronóstico recordado (menor es mejor)</text>
+<line x1="100" y1="440" x2="900" y2="440" stroke="#475569" stroke-width="2"/>
+<line x1="100" y1="120" x2="100" y2="440" stroke="#475569" stroke-width="2"/>
+<text x="92" y="444" font-size="14" text-anchor="end" fill="#334155">0</text>
+<text x="92" y="294" font-size="14" text-anchor="end" fill="#334155">0,10</text>
+<text x="92" y="144" font-size="14" text-anchor="end" fill="#334155">0,20</text>
+<line x1="100" y1="290" x2="900" y2="290" stroke="#cbd5e1" stroke-dasharray="4 4"/>
+<rect x="160" y="143" width="120" height="297" fill="#93c5fd" stroke="#1d4ed8"/>
+<rect x="340" y="199" width="120" height="241" fill="#fcd34d" stroke="#b45309"/>
+<rect x="520" y="273" width="120" height="167" fill="#fdba74" stroke="#c2410c"/>
+<rect x="700" y="366" width="120" height="74" fill="#fca5a5" stroke="#b91c1c"/>
+<text x="220" y="133" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">0,198</text>
+<text x="400" y="189" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">0,160</text>
+<text x="580" y="263" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">0,111</text>
+<text x="760" y="356" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">0,050</text>
+<text x="220" y="468" font-size="16" text-anchor="middle" fill="#0f172a">W = 0</text>
+<text x="400" y="468" font-size="16" text-anchor="middle" fill="#0f172a">W = 0,1</text>
+<text x="580" y="468" font-size="16" text-anchor="middle" fill="#0f172a">W = 0,25</text>
+<text x="760" y="468" font-size="16" text-anchor="middle" fill="#0f172a">W = 0,5</text>
+<text x="220" y="492" font-size="14" text-anchor="middle" fill="#334155">sin distorsión</text>
+<text x="760" y="492" font-size="14" text-anchor="middle" fill="#334155">recuerdo muy sesgado</text>
+<text x="500" y="535" font-size="14" text-anchor="middle" fill="#475569">10 000 sucesos sintéticos con semilla 66. El pronóstico original no cambia: solo el recuerdo.</text>
+</svg>
