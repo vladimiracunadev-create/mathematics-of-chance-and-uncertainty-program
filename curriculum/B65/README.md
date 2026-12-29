@@ -3,9 +3,9 @@
 
 # 📘 Bloque 65 — Empresas y proveedores
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 1460 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 1485 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-1460-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-1485-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -105,18 +105,18 @@ Una pista de lectura de ambas figuras juntas. La primera te dice quiénes interv
 | [B65-C01 — Light and Wonder](B65-C01.md) | ✅ desarrollada | B49, B61, B95 |
 | [B65-C02 — IGT](B65-C02.md) | ✅ desarrollada | B49, B61, B95 |
 | [B65-C03 — Compras y contratación](B65-C03.md) | ✅ desarrollada | B49, B61, B95 |
-| [B65-C04 — Mapa de operadores y proveedores](B65-C04.md) | 📝 ficha (por desarrollar) | B49, B61, B95 |
-| [B65-C05 — Roles de matemático de juegos y científico de datos](B65-C05.md) | 📝 ficha (por desarrollar) | B49, B61, B95 |
-| [B65-C06 — Roles de trading y control de riesgos](B65-C06.md) | 📝 ficha (por desarrollar) | B49, B61, B95 |
-| [B65-C07 — Laboratorios y alcance de acreditación](B65-C07.md) | 📝 ficha (por desarrollar) | B49, B61, B95 |
-| [B65-C08 — Sportradar y documentación pública](B65-C08.md) | 📝 ficha (por desarrollar) | B49, B61, B95 |
+| [B65-C04 — Mapa de operadores y proveedores](B65-C04.md) | ✅ desarrollada | B49, B61, B95 |
+| [B65-C05 — Roles de matemático de juegos y científico de datos](B65-C05.md) | ✅ desarrollada | B49, B61, B95 |
+| [B65-C06 — Roles de trading y control de riesgos](B65-C06.md) | ✅ desarrollada | B49, B61, B95 |
+| [B65-C07 — Laboratorios y alcance de acreditación](B65-C07.md) | ✅ desarrollada | B49, B61, B95 |
+| [B65-C08 — Sportradar y documentación pública](B65-C08.md) | ✅ desarrollada | B49, B61, B95 |
 | [B65-C09 — Hong Kong Jockey Club y fuentes institucionales](B65-C09.md) | ✅ desarrollada | B49, B61, B95 |
-| [B65-C10 — GLI y normas](B65-C10.md) | 📝 ficha (por desarrollar) | B49, B61, B95 |
-| [B65-C11 — Fabricantes y cambios de propiedad](B65-C11.md) | 📝 ficha (por desarrollar) | B49, B61, B95 |
-| [B65-C12 — Proveedores de datos deportivos](B65-C12.md) | 📝 ficha (por desarrollar) | B49, B61, B95 |
-| [B65-C13 — Contratos y dependencia tecnológica](B65-C13.md) | 📝 ficha (por desarrollar) | B49, B61, B95 |
-| [B65-C14 — Requisitos de licencias y auditorías](B65-C14.md) | 📝 ficha (por desarrollar) | B49, B61, B95 |
-| [B65-C15 — Conflictos de interés y separación funcional](B65-C15.md) | 📝 ficha (por desarrollar) | B49, B61, B95 |
+| [B65-C10 — GLI y normas](B65-C10.md) | ✅ desarrollada | B49, B61, B95 |
+| [B65-C11 — Fabricantes y cambios de propiedad](B65-C11.md) | ✅ desarrollada | B49, B61, B95 |
+| [B65-C12 — Proveedores de datos deportivos](B65-C12.md) | ✅ desarrollada | B49, B61, B95 |
+| [B65-C13 — Contratos y dependencia tecnológica](B65-C13.md) | ✅ desarrollada | B49, B61, B95 |
+| [B65-C14 — Requisitos de licencias y auditorías](B65-C14.md) | ✅ desarrollada | B49, B61, B95 |
+| [B65-C15 — Conflictos de interés y separación funcional](B65-C15.md) | ✅ desarrollada | B49, B61, B95 |
 | [B65-C16 — Investigación de modelos propietarios sin especulación](B65-C16.md) | 📝 ficha (por desarrollar) | B49, B61, B95 |
 <!-- clases:fin -->
 

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Trayectoria ilustrativa de una sesión con límite de pérdida</title>
+<desc>Gráfico del resultado neto frente al número de apuestas. Una trayectoria ilustrativa sube y baja y toca la línea horizontal del límite de pérdida de menos 10 unidades en la apuesta 51, momento en que la sesión se detiene. Una segunda trayectoria sin límite continúa hasta la apuesta 100.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un límite de pérdida detiene la sesión; no cambia cada apuesta</text>
+<line x1="100" y1="230" x2="900" y2="230" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="90" x2="100" y2="440" stroke="#334155" stroke-width="2"/>
+<text x="90" y="236" font-size="16" text-anchor="end" fill="#0f172a">0</text>
+<text x="90" y="120" font-size="16" text-anchor="end" fill="#0f172a">+8</text>
+<text x="90" y="442" font-size="16" text-anchor="end" fill="#0f172a">−15</text>
+<line x1="100" y1="370" x2="900" y2="370" stroke="#b91c1c" stroke-width="3" stroke-dasharray="10 6"/>
+<text x="905" y="376" font-size="16" fill="#b91c1c">límite −10</text>
+<polyline points="100,230 130,242 160,218 190,242 220,266 250,242 280,278 310,302 340,278 370,314 400,338 430,314 460,338 490,362 510,372" fill="none" stroke="#1d4ed8" stroke-width="3"/>
+<circle cx="510" cy="372" r="8" fill="#fecaca" stroke="#b91c1c" stroke-width="3"/>
+<text x="510" y="405" font-size="16" text-anchor="middle" fill="#0f172a">fin de la sesión (apuesta 51, ejemplo)</text>
+<polyline points="510,372 540,348 570,324 600,300 630,276 660,252 690,276 720,252 750,228 780,204 810,228 840,252 870,276 900,300" fill="none" stroke="#64748b" stroke-width="3" stroke-dasharray="6 5"/>
+<text x="820" y="326" font-size="16" text-anchor="middle" fill="#475569">continuaría sin límite</text>
+<text x="500" y="470" font-size="16" text-anchor="middle" fill="#0f172a">Número de apuestas (eje horizontal, de 0 a 100); resultado neto acumulado (eje vertical)</text>
+<text x="500" y="502" font-size="16" text-anchor="middle" fill="#475569">Trayectoria dibujada a mano para ilustrar; no es un resultado del laboratorio. En cada apuesta la probabilidad de ganar sigue siendo 18/37.</text>
+<text x="500" y="528" font-size="16" text-anchor="middle" fill="#475569">Con límite, la pérdida máxima queda acotada; la probabilidad por apuesta y la pérdida por unidad apostada no cambian.</text>
+</svg>

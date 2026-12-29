@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Espectro de evidencia sobre un modelo propietario</title>
+<desc>Tres cajas de izquierda a derecha: caja negra, donde solo se observan salidas y solo se puede verificar con muestras; caja gris, con documentación y tabla de pagos del fabricante que permite calcular el retorno pero no comprobar que se implementa; caja blanca, con código y datos revisados por un tercero independiente, que permite verificar la implementación. Una flecha indica más verificabilidad hacia la derecha.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cuanto menos se ve, más se debe pedir fuera del modelo</text>
+<rect x="40" y="90" width="290" height="320" rx="10" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="185" y="128" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Caja negra</text>
+<text x="185" y="166" font-size="16" text-anchor="middle" fill="#0f172a">Solo se observan salidas.</text>
+<text x="185" y="206" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Se puede:</text>
+<text x="185" y="232" font-size="16" text-anchor="middle" fill="#0f172a">contrastar con muestras</text>
+<text x="185" y="258" font-size="16" text-anchor="middle" fill="#0f172a">estimar con error amplio</text>
+<text x="185" y="298" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">No se puede:</text>
+<text x="185" y="324" font-size="16" text-anchor="middle" fill="#0f172a">saber por qué sale cada cifra</text>
+<text x="185" y="350" font-size="16" text-anchor="middle" fill="#0f172a">descartar casos raros</text>
+<rect x="355" y="90" width="290" height="320" rx="10" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="500" y="128" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Caja gris</text>
+<text x="500" y="166" font-size="16" text-anchor="middle" fill="#0f172a">Hay documentación del modelo.</text>
+<text x="500" y="206" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Se puede:</text>
+<text x="500" y="232" font-size="16" text-anchor="middle" fill="#0f172a">calcular el retorno exacto</text>
+<text x="500" y="258" font-size="16" text-anchor="middle" fill="#0f172a">buscar incoherencias</text>
+<text x="500" y="298" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">No se puede:</text>
+<text x="500" y="324" font-size="16" text-anchor="middle" fill="#0f172a">saber si se implementó así</text>
+<text x="500" y="350" font-size="16" text-anchor="middle" fill="#0f172a">saber si la versión es la misma</text>
+<rect x="670" y="90" width="290" height="320" rx="10" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="815" y="128" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Caja blanca</text>
+<text x="815" y="166" font-size="16" text-anchor="middle" fill="#0f172a">Un tercero revisa el código.</text>
+<text x="815" y="206" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Se puede:</text>
+<text x="815" y="232" font-size="16" text-anchor="middle" fill="#0f172a">comprobar la implementación</text>
+<text x="815" y="258" font-size="16" text-anchor="middle" fill="#0f172a">repetir resultados exactos</text>
+<text x="815" y="298" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">No se puede:</text>
+<text x="815" y="324" font-size="16" text-anchor="middle" fill="#0f172a">garantizar que no cambie luego</text>
+<text x="815" y="350" font-size="16" text-anchor="middle" fill="#0f172a">sustituir al juicio humano</text>
+<line x1="60" y1="450" x2="940" y2="450" stroke="#334155" stroke-width="3"/>
+<polygon points="940,450 922,442 922,458" fill="#334155"/>
+<text x="500" y="484" font-size="16" text-anchor="middle" fill="#475569">Mayor verificabilidad de la implementación, a costa de más acceso del revisor</text>
+<text x="500" y="514" font-size="16" text-anchor="middle" fill="#475569">Cada nivel exige además registrar la versión revisada y quién la revisó</text>
+</svg>

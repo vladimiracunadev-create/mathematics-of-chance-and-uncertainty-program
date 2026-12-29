@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Reserva al 99 por ciento: aproximación normal frente a cálculo más fino</title>
+<desc>Barras horizontales. Con 100 jugadas la reserva normal es 47,5 y la exacta 57. Con 300 jugadas la normal es 77,2 y la exacta 87. Con 10.000 jugadas la normal es 114,9 y la corregida por asimetría 125,6. La aproximación normal subestima la reserva en las tres comparaciones.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La campana se queda corta con pagos asimétricos</text>
+<text x="500" y="72" font-size="16" text-anchor="middle" fill="#475569">Reserva necesaria para cubrir el 99 % de los casos, en unidades</text>
+<rect x="260" y="95" width="18" height="18" fill="#60a5fa" stroke="#1e3a8a" stroke-width="1"/>
+<text x="288" y="110" font-size="16" fill="#0f172a">aproximación normal</text>
+<rect x="520" y="95" width="18" height="18" fill="#fb923c" stroke="#7c2d12" stroke-width="1"/>
+<text x="548" y="110" font-size="16" fill="#0f172a">cálculo exacto o corregido</text>
+<line x1="260" y1="130" x2="260" y2="470" stroke="#334155" stroke-width="2"/>
+<text x="240" y="168" font-size="18" text-anchor="end" fill="#0f172a">n = 100</text>
+<rect x="260" y="135" width="143" height="36" fill="#60a5fa" stroke="#1e3a8a" stroke-width="1"/>
+<text x="413" y="160" font-size="16" fill="#0f172a">47,5</text>
+<rect x="260" y="177" width="171" height="36" fill="#fb923c" stroke="#7c2d12" stroke-width="1"/>
+<text x="441" y="202" font-size="16" fill="#0f172a">57 (exacta)</text>
+<text x="240" y="308" font-size="18" text-anchor="end" fill="#0f172a">n = 300</text>
+<rect x="260" y="255" width="232" height="36" fill="#60a5fa" stroke="#1e3a8a" stroke-width="1"/>
+<text x="502" y="280" font-size="16" fill="#0f172a">77,2</text>
+<rect x="260" y="297" width="261" height="36" fill="#fb923c" stroke="#7c2d12" stroke-width="1"/>
+<text x="531" y="322" font-size="16" fill="#0f172a">87 (exacta)</text>
+<text x="240" y="428" font-size="18" text-anchor="end" fill="#0f172a">n = 10.000</text>
+<rect x="260" y="375" width="345" height="36" fill="#60a5fa" stroke="#1e3a8a" stroke-width="1"/>
+<text x="615" y="400" font-size="16" fill="#0f172a">114,9</text>
+<rect x="260" y="417" width="377" height="36" fill="#fb923c" stroke="#7c2d12" stroke-width="1"/>
+<text x="647" y="442" font-size="16" fill="#0f172a">125,6 (corregida)</text>
+<text x="500" y="505" font-size="16" text-anchor="middle" fill="#334155">En n = 10.000 la corrección usa la asimetría del pago, 6,58; no es un cálculo exacto.</text>
+<text x="500" y="535" font-size="14" text-anchor="middle" fill="#475569">Datos sintéticos del juego de la clase. Escala: 3 píxeles por unidad de reserva.</text>
+</svg>

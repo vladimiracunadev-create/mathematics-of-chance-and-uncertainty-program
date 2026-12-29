@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cascada del valor esperado: contribución de cada escenario</title>
+<desc>Cascada de cuatro barras. El primer escenario aporta más 408,9, el segundo menos 589,3, el tercero más 318,0 y el total es una ganancia esperada de 137,6 unidades. Cada aporte es el neto del escenario multiplicado por su probabilidad base.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">El valor esperado es una suma de aportes por escenario</text>
+<text x="500" y="68" font-size="16" text-anchor="middle" fill="#475569">Aporte = probabilidad base x neto del operador; escala de 0,3 píxeles por unidad</text>
+<line x1="70" y1="300" x2="930" y2="300" stroke="#334155" stroke-width="2"/>
+<text x="62" y="306" font-size="16" text-anchor="end" fill="#0f172a">0</text>
+<rect x="110" y="177" width="150" height="123" fill="#4ade80" stroke="#166534" stroke-width="2"/>
+<text x="185" y="166" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">+408,9</text>
+<text x="185" y="390" font-size="16" text-anchor="middle" fill="#0f172a">R1: 0,4543 x 900</text>
+<rect x="320" y="177" width="150" height="177" fill="#f87171" stroke="#991b1b" stroke-width="2"/>
+<text x="395" y="378" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">-589,3</text>
+<text x="395" y="412" font-size="16" text-anchor="middle" fill="#0f172a">R2: 0,2806 x (-2.100)</text>
+<rect x="530" y="259" width="150" height="95" fill="#4ade80" stroke="#166534" stroke-width="2"/>
+<text x="605" y="248" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">+318,0</text>
+<text x="605" y="434" font-size="16" text-anchor="middle" fill="#0f172a">R3: 0,2650 x 1.200</text>
+<rect x="740" y="259" width="150" height="41" fill="#60a5fa" stroke="#1e3a8a" stroke-width="2"/>
+<text x="815" y="248" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">+137,6</text>
+<text x="815" y="334" font-size="16" text-anchor="middle" fill="#0f172a">total</text>
+<line x1="260" y1="177" x2="320" y2="177" stroke="#64748b" stroke-width="1.5" stroke-dasharray="5 4"/>
+<line x1="470" y1="354" x2="530" y2="354" stroke="#64748b" stroke-width="1.5" stroke-dasharray="5 4"/>
+<line x1="680" y1="259" x2="740" y2="259" stroke="#64748b" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="500" y="486" font-size="16" text-anchor="middle" fill="#334155">Las probabilidades base son un supuesto del modelo; si cambian, cambia la cascada.</text>
+<text x="500" y="530" font-size="14" text-anchor="middle" fill="#475569">Datos sintéticos: cuotas 2,10, 3,40 y 3,60; apuestas 1.000, 1.500 y 500.</text>
+</svg>

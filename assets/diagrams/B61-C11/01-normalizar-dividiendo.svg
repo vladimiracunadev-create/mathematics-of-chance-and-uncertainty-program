@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Normalizar: de probabilidades implícitas que suman 1,0481 a probabilidades que suman 1</title>
+<desc>Dos columnas apiladas. La izquierda contiene las probabilidades implícitas 0,4762, 0,2941 y 0,2778, que suman 1,0481 y sobrepasan la línea del uno. La derecha contiene las normalizadas 0,4543, 0,2806 y 0,2650, que suman exactamente uno. Una flecha indica que cada valor se divide entre 1,0481.</desc>
+<defs><marker id="f" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Normalizar es dividir entre la suma</text>
+<text x="500" y="68" font-size="16" text-anchor="middle" fill="#475569">Escala: 280 píxeles equivalen a una probabilidad total de uno</text>
+<line x1="90" y1="450" x2="910" y2="450" stroke="#334155" stroke-width="2"/>
+<rect x="150" y="317" width="190" height="133" fill="#93c5fd" stroke="#1e3a8a" stroke-width="2"/>
+<text x="245" y="392" font-size="18" text-anchor="middle" fill="#0f172a">R1: 0,4762</text>
+<rect x="150" y="235" width="190" height="82" fill="#fdba74" stroke="#7c2d12" stroke-width="2"/>
+<text x="245" y="282" font-size="18" text-anchor="middle" fill="#0f172a">R2: 0,2941</text>
+<rect x="150" y="157" width="190" height="78" fill="#86efac" stroke="#166534" stroke-width="2"/>
+<text x="245" y="202" font-size="18" text-anchor="middle" fill="#0f172a">R3: 0,2778</text>
+<text x="245" y="480" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Implícitas: suma 1,0481</text>
+<rect x="660" y="323" width="190" height="127" fill="#93c5fd" stroke="#1e3a8a" stroke-width="2"/>
+<text x="755" y="392" font-size="18" text-anchor="middle" fill="#0f172a">R1: 0,4543</text>
+<rect x="660" y="245" width="190" height="78" fill="#fdba74" stroke="#7c2d12" stroke-width="2"/>
+<text x="755" y="290" font-size="18" text-anchor="middle" fill="#0f172a">R2: 0,2806</text>
+<rect x="660" y="170" width="190" height="75" fill="#86efac" stroke="#166534" stroke-width="2"/>
+<text x="755" y="214" font-size="18" text-anchor="middle" fill="#0f172a">R3: 0,2650</text>
+<text x="755" y="480" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Normalizadas: suma 1</text>
+<line x1="90" y1="170" x2="910" y2="170" stroke="#b91c1c" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="905" y="160" font-size="16" text-anchor="end" fill="#b91c1c">nivel 1</text>
+<line x1="360" y1="300" x2="640" y2="300" stroke="#334155" stroke-width="4" marker-end="url(#f)"/>
+<text x="500" y="280" font-size="18" text-anchor="middle" fill="#0f172a">dividir cada una</text>
+<text x="500" y="332" font-size="18" text-anchor="middle" fill="#0f172a">entre 1,0481</text>
+<text x="500" y="525" font-size="14" text-anchor="middle" fill="#475569">Datos sintéticos: cuotas 2,10, 3,40 y 3,60. El exceso de 0,0481 es el overround.</text>
+</svg>
