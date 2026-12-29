@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Pago esperado de rechazar una queja fundada según la tasa de auditoría</title>
+<desc>Línea recta que baja desde 4 con auditoría 0 % hasta menos 12 con auditoría 8 %. Cruza el cero en 2 %, que es el umbral bono dividido por sanción. A la izquierda del umbral rechazar conviene al decisor; a la derecha, no.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Pago esperado del decisor por rechazar una queja fundada</text>
+<rect x="120" y="100" width="190" height="380" fill="#fecaca" opacity="0.55"/>
+<rect x="310" y="100" width="570" height="380" fill="#bbf7d0" opacity="0.55"/>
+<line x1="120" y1="100" x2="120" y2="480" stroke="#0f172a" stroke-width="2"/>
+<line x1="120" y1="480" x2="880" y2="480" stroke="#0f172a" stroke-width="2"/>
+<line x1="120" y1="220" x2="880" y2="220" stroke="#475569" stroke-width="2" stroke-dasharray="8 6"/>
+<polyline points="120,140 215,180 310,220 500,300 595,340 880,460" fill="none" stroke="#1d4ed8" stroke-width="4"/>
+<circle cx="120" cy="140" r="7" fill="#1d4ed8"/>
+<circle cx="215" cy="180" r="7" fill="#1d4ed8"/>
+<circle cx="310" cy="220" r="8" fill="#b91c1c"/>
+<circle cx="500" cy="300" r="7" fill="#1d4ed8"/>
+<circle cx="595" cy="340" r="7" fill="#1d4ed8"/>
+<circle cx="880" cy="460" r="7" fill="#1d4ed8"/>
+<text x="100" y="146" font-size="15" text-anchor="end" fill="#0f172a">4</text>
+<text x="100" y="226" font-size="15" text-anchor="end" fill="#0f172a">0</text>
+<text x="100" y="466" font-size="15" text-anchor="end" fill="#0f172a">−12</text>
+<text x="120" y="504" font-size="15" text-anchor="middle" fill="#0f172a">0 %</text>
+<text x="310" y="504" font-size="15" text-anchor="middle" fill="#0f172a">2 %</text>
+<text x="500" y="504" font-size="15" text-anchor="middle" fill="#0f172a">4 %</text>
+<text x="880" y="504" font-size="15" text-anchor="middle" fill="#0f172a">8 %</text>
+<text x="500" y="536" font-size="16" text-anchor="middle" fill="#0f172a">Fracción de quejas auditadas</text>
+<text x="215" y="124" font-size="15" text-anchor="middle" fill="#0f172a" font-weight="bold">Conviene rechazar</text>
+<text x="600" y="124" font-size="15" text-anchor="middle" fill="#0f172a" font-weight="bold">No conviene rechazar</text>
+<text x="330" y="262" font-size="15" fill="#b91c1c" font-weight="bold">umbral = bono / sanción = 2 %</text>
+<text x="640" y="400" font-size="15" fill="#1d4ed8">pago = 4 − 200 · q</text>
+</svg>

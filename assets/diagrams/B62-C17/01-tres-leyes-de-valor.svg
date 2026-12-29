@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Tres maneras de valorar una red de n usuarios</title>
+<desc>Barras horizontales con longitud proporcional al logaritmo del valor. Para 100 usuarios: lineal 100, n log2 n 664 y enlaces 4.950. Para 1.000 usuarios: lineal 1.000, n log2 n 9.966 y enlaces 499.500.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">El supuesto sobre el valor cambia la conclusión</text>
+<text x="500" y="70" font-size="16" text-anchor="middle" fill="#475569">Longitud de la barra proporcional al logaritmo del valor (escala logarítmica)</text>
+<text x="40" y="125" font-size="20" fill="#0f172a" font-weight="bold">n = 100 usuarios</text>
+<text x="240" y="165" font-size="16" text-anchor="end" fill="#0f172a">Lineal</text>
+<rect x="250" y="145" width="200" height="30" fill="#3b82f6"/>
+<text x="460" y="167" font-size="16" fill="#0f172a">100</text>
+<text x="240" y="205" font-size="16" text-anchor="end" fill="#0f172a">n log2 n</text>
+<rect x="250" y="185" width="282" height="30" fill="#f59e0b"/>
+<text x="542" y="207" font-size="16" fill="#0f172a">664</text>
+<text x="240" y="245" font-size="16" text-anchor="end" fill="#0f172a">Enlaces</text>
+<rect x="250" y="225" width="369" height="30" fill="#ef4444"/>
+<text x="629" y="247" font-size="16" fill="#0f172a">4.950</text>
+<text x="40" y="320" font-size="20" fill="#0f172a" font-weight="bold">n = 1.000 usuarios</text>
+<text x="240" y="360" font-size="16" text-anchor="end" fill="#0f172a">Lineal</text>
+<rect x="250" y="340" width="300" height="30" fill="#3b82f6"/>
+<text x="560" y="362" font-size="16" fill="#0f172a">1.000</text>
+<text x="240" y="400" font-size="16" text-anchor="end" fill="#0f172a">n log2 n</text>
+<rect x="250" y="380" width="400" height="30" fill="#f59e0b"/>
+<text x="660" y="402" font-size="16" fill="#0f172a">9.966</text>
+<text x="240" y="440" font-size="16" text-anchor="end" fill="#0f172a">Enlaces</text>
+<rect x="250" y="420" width="570" height="30" fill="#ef4444"/>
+<text x="830" y="442" font-size="16" fill="#0f172a">499.500</text>
+<text x="500" y="505" font-size="16" text-anchor="middle" fill="#475569">Enlaces: n(n-1)/2. Si solo una fracción de los enlaces vale algo, la barra roja baja mucho.</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#475569">Datos ficticios: valor medido en unidades arbitrarias por enlace.</text>
+</svg>

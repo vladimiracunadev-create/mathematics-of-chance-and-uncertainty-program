@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cuatro proveedores críticos en serie</title>
+<desc>Cuatro cajas conectadas por flechas: nube con disponibilidad 0,9995, pagos 0,999, identidad 0,999 y datos 0,998. Debajo, la disponibilidad acumulada y las horas de caída al año: 4,38, 13,14, 21,88 y 39,36.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Si todos deben funcionar, las fallas se acumulan</text>
+<text x="500" y="75" font-size="16" text-anchor="middle" fill="#475569">Disponibilidad de cada proveedor y acumulada (datos ficticios)</text>
+<rect x="40" y="130" width="190" height="110" rx="10" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="135" y="175" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Nube</text>
+<text x="135" y="210" font-size="18" text-anchor="middle" fill="#0f172a">0,9995</text>
+<rect x="290" y="130" width="190" height="110" rx="10" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="385" y="175" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Pagos</text>
+<text x="385" y="210" font-size="18" text-anchor="middle" fill="#0f172a">0,999</text>
+<rect x="540" y="130" width="190" height="110" rx="10" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="635" y="175" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Identidad</text>
+<text x="635" y="210" font-size="18" text-anchor="middle" fill="#0f172a">0,999</text>
+<rect x="790" y="130" width="170" height="110" rx="10" fill="#fbcfe8" stroke="#334155" stroke-width="2"/>
+<text x="875" y="175" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Datos</text>
+<text x="875" y="210" font-size="18" text-anchor="middle" fill="#0f172a">0,998</text>
+<line x1="230" y1="185" x2="288" y2="185" stroke="#334155" stroke-width="3"/>
+<polygon points="288,185 276,178 276,192" fill="#334155"/>
+<line x1="480" y1="185" x2="538" y2="185" stroke="#334155" stroke-width="3"/>
+<polygon points="538,185 526,178 526,192" fill="#334155"/>
+<line x1="730" y1="185" x2="788" y2="185" stroke="#334155" stroke-width="3"/>
+<polygon points="788,185 776,178 776,192" fill="#334155"/>
+<text x="135" y="300" font-size="16" text-anchor="middle" fill="#475569">Acumulada</text>
+<text x="135" y="330" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">0,999500</text>
+<text x="135" y="365" font-size="18" text-anchor="middle" fill="#0f172a">4,38 h al año</text>
+<text x="385" y="300" font-size="16" text-anchor="middle" fill="#475569">Acumulada</text>
+<text x="385" y="330" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">0,998501</text>
+<text x="385" y="365" font-size="18" text-anchor="middle" fill="#0f172a">13,14 h al año</text>
+<text x="635" y="300" font-size="16" text-anchor="middle" fill="#475569">Acumulada</text>
+<text x="635" y="330" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">0,997502</text>
+<text x="635" y="365" font-size="18" text-anchor="middle" fill="#0f172a">21,88 h al año</text>
+<text x="875" y="300" font-size="16" text-anchor="middle" fill="#475569">Acumulada</text>
+<text x="875" y="330" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">0,995507</text>
+<text x="875" y="365" font-size="18" text-anchor="middle" fill="#0f172a">39,36 h al año</text>
+<text x="500" y="440" font-size="18" text-anchor="middle" fill="#0f172a">La disponibilidad del conjunto es el producto de las disponibilidades.</text>
+<text x="500" y="475" font-size="16" text-anchor="middle" fill="#475569">Cada proveedor añadido a la cadena empeora el total, aunque ninguno sea malo por separado.</text>
+</svg>

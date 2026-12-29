@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Costo reservado frente a costo bajo demanda según la fracción de uso</title>
+<desc>Una recta creciente de costo bajo demanda de 0 a 1 y una recta horizontal de costo reservado en 0,6. Se cruzan cuando se usa el 60 por ciento del mes.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cuándo conviene reservar capacidad</text>
+<line x1="100" y1="480" x2="900" y2="480" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="100" x2="100" y2="480" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="480" x2="900" y2="100" stroke="#2563eb" stroke-width="4"/>
+<line x1="100" y1="252" x2="900" y2="252" stroke="#ea580c" stroke-width="4"/>
+<line x1="580" y1="252" x2="580" y2="480" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/>
+<circle cx="580" cy="252" r="8" fill="#0f172a"/>
+<text x="90" y="108" font-size="16" text-anchor="end" fill="#0f172a">1,0</text>
+<text x="90" y="257" font-size="16" text-anchor="end" fill="#0f172a">0,6</text>
+<text x="90" y="485" font-size="16" text-anchor="end" fill="#0f172a">0</text>
+<text x="100" y="508" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<text x="580" y="508" font-size="16" text-anchor="middle" fill="#0f172a">0,6</text>
+<text x="900" y="508" font-size="16" text-anchor="middle" fill="#0f172a">1,0</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#475569">fracción del mes en que se usa el servidor</text>
+<text x="640" y="235" font-size="17" fill="#ea580c">reservado: 0,6 siempre</text>
+<text x="170" y="400" font-size="17" fill="#1d4ed8">bajo demanda: 1,0 por la fracción usada</text>
+<text x="590" y="400" font-size="17" fill="#0f172a">empate en 0,6</text>
+<text x="640" y="150" font-size="17" fill="#15803d">a la derecha conviene reservar</text>
+</svg>

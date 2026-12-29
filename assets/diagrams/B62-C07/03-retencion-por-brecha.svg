@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Fracción de usuarios retenidos según la brecha de precio</title>
+<desc>Tres curvas de retención frente a la brecha de precio 0, 1, 2 y 4. Sin costo de cambio se retiene 1, 0, 0, 0. Con costo medio 1 se retiene 1, 0,359, 0,137 y 0,021. Con costo medio 3 se retiene 1, 0,713, 0,508 y 0,26.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Quién se queda cuando el titular cobra más</text>
+<line x1="120" y1="470" x2="900" y2="470" stroke="#334155" stroke-width="2"/>
+<line x1="120" y1="90" x2="120" y2="470" stroke="#334155" stroke-width="2"/>
+<text x="110" y="100" font-size="16" text-anchor="end" fill="#0f172a">1,0</text>
+<text x="110" y="290" font-size="16" text-anchor="end" fill="#0f172a">0,5</text>
+<text x="110" y="475" font-size="16" text-anchor="end" fill="#0f172a">0</text>
+<text x="150" y="498" font-size="16" text-anchor="middle" fill="#0f172a">brecha 0</text>
+<text x="330" y="498" font-size="16" text-anchor="middle" fill="#0f172a">brecha 1</text>
+<text x="510" y="498" font-size="16" text-anchor="middle" fill="#0f172a">brecha 2</text>
+<text x="870" y="498" font-size="16" text-anchor="middle" fill="#0f172a">brecha 4</text>
+<polyline points="150,90 330,470 510,470 870,470" fill="none" stroke="#dc2626" stroke-width="4"/>
+<polyline points="150,90 330,334 510,418 870,462" fill="none" stroke="#2563eb" stroke-width="4"/>
+<polyline points="150,90 330,199 510,277 870,371" fill="none" stroke="#16a34a" stroke-width="4"/>
+<circle cx="330" cy="334" r="6" fill="#2563eb"/>
+<circle cx="510" cy="418" r="6" fill="#2563eb"/>
+<circle cx="330" cy="199" r="6" fill="#16a34a"/>
+<circle cx="510" cy="277" r="6" fill="#16a34a"/>
+<circle cx="870" cy="371" r="6" fill="#16a34a"/>
+<text x="360" y="190" font-size="16" fill="#15803d">0,713</text>
+<text x="540" y="268" font-size="16" fill="#15803d">0,508</text>
+<text x="800" y="355" font-size="16" fill="#15803d">0,26</text>
+<text x="360" y="326" font-size="16" fill="#1d4ed8">0,359</text>
+<text x="540" y="410" font-size="16" fill="#1d4ed8">0,137</text>
+<rect x="640" y="110" width="20" height="20" fill="#dc2626"/>
+<text x="670" y="127" font-size="16" fill="#0f172a">sin costo de cambio</text>
+<rect x="640" y="140" width="20" height="20" fill="#2563eb"/>
+<text x="670" y="157" font-size="16" fill="#0f172a">costo medio 1</text>
+<rect x="640" y="170" width="20" height="20" fill="#16a34a"/>
+<text x="670" y="187" font-size="16" fill="#0f172a">costo medio 3</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#475569">Simulación con 10.000 usuarios y costos de cambio exponenciales (semilla 11).</text>
+</svg>

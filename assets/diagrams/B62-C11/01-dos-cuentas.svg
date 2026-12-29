@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cuenta operativa y cuenta segregada de fondos de clientes</title>
+<desc>Esquema con una cuenta segregada que debe cubrir lo que se debe a los clientes y una cuenta operativa propia. Solo la comisión cobrada pasa de la segregada a la operativa. En el caso A la segregada tiene 124.000 y la deuda es 124.000. En el caso B tiene 115.000 y faltan 9.000.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Dos bolsillos que no deben mezclarse</text>
+<rect x="50" y="90" width="360" height="200" rx="10" fill="#e0f2fe" stroke="#334155" stroke-width="3"/>
+<text x="230" y="130" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">cuenta segregada</text>
+<text x="230" y="165" font-size="17" text-anchor="middle" fill="#0f172a">dinero de los clientes</text>
+<text x="230" y="200" font-size="17" text-anchor="middle" fill="#0f172a">debe cubrir lo que se les debe</text>
+<text x="230" y="240" font-size="17" text-anchor="middle" fill="#0f172a">caso A: 124.000 frente a 124.000</text>
+<text x="230" y="268" font-size="17" text-anchor="middle" fill="#0f172a">caso B: 115.000 frente a 124.000</text>
+<rect x="590" y="90" width="360" height="200" rx="10" fill="#fef3c7" stroke="#334155" stroke-width="3"/>
+<text x="770" y="130" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">cuenta operativa</text>
+<text x="770" y="165" font-size="17" text-anchor="middle" fill="#0f172a">dinero propio de la empresa</text>
+<text x="770" y="200" font-size="17" text-anchor="middle" fill="#0f172a">paga nube, personal e impuestos</text>
+<text x="770" y="240" font-size="17" text-anchor="middle" fill="#0f172a">caso A al final: 30.600</text>
+<line x1="410" y1="170" x2="590" y2="170" stroke="#16a34a" stroke-width="4"/>
+<polygon points="588,158 588,182 608,170" fill="#16a34a"/>
+<text x="500" y="150" font-size="16" text-anchor="middle" fill="#15803d">solo la comisión</text>
+<text x="500" y="200" font-size="16" text-anchor="middle" fill="#15803d">cobrada (6.000)</text>
+<line x1="590" y1="260" x2="410" y2="260" stroke="#dc2626" stroke-width="4" stroke-dasharray="10 6"/>
+<polygon points="412,248 412,272 392,260" fill="#dc2626"/>
+<text x="500" y="250" font-size="16" text-anchor="middle" fill="#b91c1c">nunca al revés para</text>
+<text x="500" y="284" font-size="16" text-anchor="middle" fill="#b91c1c">cubrir un gasto</text>
+<rect x="50" y="330" width="900" height="170" rx="10" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+<text x="500" y="370" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Regla de control en cada movimiento</text>
+<text x="500" y="410" font-size="18" text-anchor="middle" fill="#0f172a">saldo de la cuenta segregada ≥ suma de saldos de clientes</text>
+<text x="500" y="445" font-size="17" text-anchor="middle" fill="#0f172a">El caso B pagó 9.000 de nube con fondos de clientes y rompió la regla.</text>
+<text x="500" y="478" font-size="16" text-anchor="middle" fill="#475569">Cifras ficticias; la forma legal de la segregación depende de la jurisdicción.</text>
+</svg>
