@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Dividir un trabajo en trozos reanudables y estimar su tiempo</title>
+<desc>Arriba, diez unidades de trabajo divididas en tres trozos: de 0 a 4, de 4 a 8 y de 8 a 10. Abajo, una tabla de tiempos para dos mil millones de operaciones a tres velocidades: 100 segundos, 40 segundos y 10 segundos.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Trozos pequeños y una cuenta de tiempo</text>
+<text x="50" y="90" font-size="19" fill="#0f172a" font-weight="bold">10 unidades de trabajo en bloques de 4</text>
+<rect x="50" y="105" width="360" height="70" fill="#dcfce7" stroke="#166534" stroke-width="2"/>
+<text x="230" y="147" font-size="19" text-anchor="middle" fill="#0f172a">trozo 1: [0, 4)</text>
+<rect x="410" y="105" width="360" height="70" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="590" y="147" font-size="19" text-anchor="middle" fill="#0f172a">trozo 2: [4, 8)</text>
+<rect x="770" y="105" width="180" height="70" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="860" y="147" font-size="18" text-anchor="middle" fill="#0f172a">trozo 3: [8, 10)</text>
+<text x="500" y="215" font-size="18" text-anchor="middle" fill="#0f172a">Si el equipo se apaga tras el trozo 2, se reanuda en 8, no en 0.</text>
+<rect x="50" y="260" width="300" height="50" fill="#e2e8f0" stroke="#475569" stroke-width="1.5"/>
+<text x="200" y="293" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Velocidad (ops/s)</text>
+<rect x="350" y="260" width="300" height="50" fill="#e2e8f0" stroke="#475569" stroke-width="1.5"/>
+<text x="500" y="293" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Tiempo</text>
+<rect x="650" y="260" width="300" height="50" fill="#e2e8f0" stroke="#475569" stroke-width="1.5"/>
+<text x="800" y="293" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Minutos</text>
+<rect x="50" y="310" width="300" height="50" fill="#ffffff" stroke="#475569" stroke-width="1.5"/>
+<text x="200" y="343" font-size="18" text-anchor="middle" fill="#0f172a">20 millones (lento)</text>
+<rect x="350" y="310" width="300" height="50" fill="#ffffff" stroke="#475569" stroke-width="1.5"/>
+<text x="500" y="343" font-size="18" text-anchor="middle" fill="#0f172a">100 s</text>
+<rect x="650" y="310" width="300" height="50" fill="#ffffff" stroke="#475569" stroke-width="1.5"/>
+<text x="800" y="343" font-size="18" text-anchor="middle" fill="#0f172a">1,7</text>
+<rect x="50" y="360" width="300" height="50" fill="#ffffff" stroke="#475569" stroke-width="1.5"/>
+<text x="200" y="393" font-size="18" text-anchor="middle" fill="#0f172a">50 millones (medio)</text>
+<rect x="350" y="360" width="300" height="50" fill="#ffffff" stroke="#475569" stroke-width="1.5"/>
+<text x="500" y="393" font-size="18" text-anchor="middle" fill="#0f172a">40 s</text>
+<rect x="650" y="360" width="300" height="50" fill="#ffffff" stroke="#475569" stroke-width="1.5"/>
+<text x="800" y="393" font-size="18" text-anchor="middle" fill="#0f172a">0,7</text>
+<rect x="50" y="410" width="300" height="50" fill="#ffffff" stroke="#475569" stroke-width="1.5"/>
+<text x="200" y="443" font-size="18" text-anchor="middle" fill="#0f172a">200 millones (rápido)</text>
+<rect x="350" y="410" width="300" height="50" fill="#ffffff" stroke="#475569" stroke-width="1.5"/>
+<text x="500" y="443" font-size="18" text-anchor="middle" fill="#0f172a">10 s</text>
+<rect x="650" y="410" width="300" height="50" fill="#ffffff" stroke="#475569" stroke-width="1.5"/>
+<text x="800" y="443" font-size="18" text-anchor="middle" fill="#0f172a">0,2</text>
+<text x="500" y="500" font-size="18" text-anchor="middle" fill="#0f172a">Trabajo total: 2000 millones de operaciones. Velocidades ficticias.</text>
+</svg>

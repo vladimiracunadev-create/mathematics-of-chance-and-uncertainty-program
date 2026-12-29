@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Copias independientes frente a un almacén compartido de paquetes</title>
+<desc>Dos barras horizontales. Con 20 proyectos de 300 megabytes de dependencias cada uno y copias independientes, el espacio es 6000 megabytes. Con un almacén compartido en el que el 80 por ciento de los paquetes es común, el espacio es 1440 megabytes. Debajo, una explicación del reparto: un primer proyecto de 300 megabytes y 19 proyectos que añaden 60 megabytes cada uno.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un almacén compartido evita guardar lo mismo veinte veces</text>
+<text x="40" y="100" font-size="18" fill="#0f172a" font-weight="bold">Copias independientes</text>
+<rect x="40" y="115" width="900" height="60" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="490" y="153" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">6000 MB</text>
+<text x="40" y="225" font-size="18" fill="#0f172a" font-weight="bold">Almacén compartido</text>
+<rect x="40" y="240" width="216" height="60" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="148" y="278" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">1440 MB</text>
+<text x="270" y="278" font-size="16" fill="#475569">una cuarta parte del espacio</text>
+<rect x="40" y="340" width="920" height="190" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="375" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">De dónde sale la cifra</text>
+<text x="500" y="410" font-size="16" text-anchor="middle" fill="#0f172a">El primer proyecto añade al almacén sus 300 MB.</text>
+<text x="500" y="435" font-size="16" text-anchor="middle" fill="#0f172a">Cada uno de los otros 19 solo añade el 20 % que no comparte: 60 MB.</text>
+<text x="500" y="460" font-size="16" text-anchor="middle" fill="#0f172a">Total: 300 + 19 por 60 = 1440 MB, frente a 20 por 300 = 6000 MB.</text>
+<text x="500" y="500" font-size="16" text-anchor="middle" fill="#475569">Cifras sintéticas; la fracción común real debe medirse en cada caso</text>
+</svg>

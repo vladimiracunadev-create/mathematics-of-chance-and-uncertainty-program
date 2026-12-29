@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>De la tasa de llegada al número de instancias con la ley de Little</title>
+<desc>Cadena de cuatro cajas: 120 peticiones por segundo, multiplicadas por 0,25 segundos de servicio, dan 30 peticiones simultáneas; con 4 por instancia hacen falta 7,5, es decir 8 instancias; con un uso objetivo del 70 por ciento hacen falta 10,71, es decir 11.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cuatro multiplicaciones separan la demanda de la capacidad</text>
+<rect x="30" y="120" width="210" height="150" rx="10" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="135" y="160" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Llegadas</text>
+<text x="135" y="200" font-size="28" text-anchor="middle" fill="#0f172a" font-weight="bold">120</text>
+<text x="135" y="230" font-size="16" text-anchor="middle" fill="#0f172a">peticiones por segundo</text>
+<rect x="280" y="120" width="210" height="150" rx="10" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="385" y="160" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Tiempo de servicio</text>
+<text x="385" y="200" font-size="28" text-anchor="middle" fill="#0f172a" font-weight="bold">0,25</text>
+<text x="385" y="230" font-size="16" text-anchor="middle" fill="#0f172a">segundos cada una</text>
+<rect x="530" y="120" width="210" height="150" rx="10" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="635" y="160" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">En curso a la vez</text>
+<text x="635" y="200" font-size="28" text-anchor="middle" fill="#0f172a" font-weight="bold">30</text>
+<text x="635" y="230" font-size="16" text-anchor="middle" fill="#0f172a">L = 120 x 0,25</text>
+<rect x="780" y="120" width="190" height="150" rx="10" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="875" y="160" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Por instancia</text>
+<text x="875" y="200" font-size="28" text-anchor="middle" fill="#0f172a" font-weight="bold">4</text>
+<text x="875" y="230" font-size="16" text-anchor="middle" fill="#0f172a">huecos simultáneos</text>
+<text x="260" y="205" font-size="28" text-anchor="middle" fill="#0f172a">x</text>
+<text x="510" y="205" font-size="28" text-anchor="middle" fill="#0f172a">=</text>
+<text x="760" y="205" font-size="28" text-anchor="middle" fill="#0f172a">/</text>
+<rect x="60" y="340" width="400" height="150" rx="10" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="260" y="380" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Sin margen</text>
+<text x="260" y="420" font-size="20" text-anchor="middle" fill="#0f172a">30 / 4 = 7,5</text>
+<text x="260" y="455" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">8 instancias, al 93,8 %</text>
+<rect x="540" y="340" width="400" height="150" rx="10" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="740" y="380" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Con uso objetivo del 70 %</text>
+<text x="740" y="420" font-size="20" text-anchor="middle" fill="#0f172a">30 / (4 x 0,7) = 10,71</text>
+<text x="740" y="455" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">11 instancias, al 68,2 %</text>
+<text x="500" y="525" font-size="16" text-anchor="middle" fill="#475569">Valores sintéticos. El margen existe porque la concurrencia real fluctúa alrededor de 30.</text>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>La misma ruta leída con las reglas de Windows y con las de POSIX</title>
+<desc>Dos columnas comparan una ruta de Windows con unidad y barras invertidas y una ruta POSIX con barras normales. Debajo, una tabla de tres diferencias: separador, unidad y distinción de mayúsculas.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Dos formas de escribir dónde está un archivo</text>
+<rect x="50" y="70" width="430" height="190" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="265" y="105" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Windows</text>
+<text x="265" y="145" font-size="16" text-anchor="middle" fill="#0f172a">C:\Users\ana\proyecto\datos\muestra.csv</text>
+<text x="265" y="180" font-size="17" text-anchor="middle" fill="#0f172a">unidad: C:   nombre: muestra.csv</text>
+<text x="265" y="210" font-size="17" text-anchor="middle" fill="#0f172a">partes: 6 (la unidad cuenta como una)</text>
+<text x="265" y="240" font-size="17" text-anchor="middle" fill="#0f172a">Datos.CSV es igual a datos.csv</text>
+<rect x="520" y="70" width="430" height="190" fill="#dcfce7" stroke="#166534" stroke-width="2"/>
+<text x="735" y="105" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">POSIX (Linux, macOS)</text>
+<text x="735" y="145" font-size="16" text-anchor="middle" fill="#0f172a">/home/ana/proyecto/datos/muestra.csv</text>
+<text x="735" y="180" font-size="17" text-anchor="middle" fill="#0f172a">sin unidad: todo cuelga de la raíz /</text>
+<text x="735" y="210" font-size="17" text-anchor="middle" fill="#0f172a">partes: 6 (la raíz cuenta como una)</text>
+<text x="735" y="240" font-size="17" text-anchor="middle" fill="#0f172a">Datos.CSV no es igual a datos.csv</text>
+<rect x="50" y="300" width="300" height="50" fill="#e2e8f0" stroke="#475569" stroke-width="1.5"/>
+<text x="200" y="333" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Diferencia</text>
+<rect x="350" y="300" width="290" height="50" fill="#e2e8f0" stroke="#475569" stroke-width="1.5"/>
+<text x="495" y="333" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Windows</text>
+<rect x="640" y="300" width="310" height="50" fill="#e2e8f0" stroke="#475569" stroke-width="1.5"/>
+<text x="795" y="333" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">POSIX</text>
+<rect x="50" y="350" width="300" height="50" fill="#ffffff" stroke="#475569" stroke-width="1.5"/>
+<text x="200" y="383" font-size="18" text-anchor="middle" fill="#0f172a">Separador</text>
+<rect x="350" y="350" width="290" height="50" fill="#ffffff" stroke="#475569" stroke-width="1.5"/>
+<text x="495" y="383" font-size="18" text-anchor="middle" fill="#0f172a">barra invertida \</text>
+<rect x="640" y="350" width="310" height="50" fill="#ffffff" stroke="#475569" stroke-width="1.5"/>
+<text x="795" y="383" font-size="18" text-anchor="middle" fill="#0f172a">barra normal /</text>
+<rect x="50" y="400" width="300" height="50" fill="#ffffff" stroke="#475569" stroke-width="1.5"/>
+<text x="200" y="433" font-size="18" text-anchor="middle" fill="#0f172a">Raíz</text>
+<rect x="350" y="400" width="290" height="50" fill="#ffffff" stroke="#475569" stroke-width="1.5"/>
+<text x="495" y="433" font-size="18" text-anchor="middle" fill="#0f172a">una unidad por volumen</text>
+<rect x="640" y="400" width="310" height="50" fill="#ffffff" stroke="#475569" stroke-width="1.5"/>
+<text x="795" y="433" font-size="18" text-anchor="middle" fill="#0f172a">un solo árbol desde /</text>
+<rect x="50" y="450" width="300" height="50" fill="#ffffff" stroke="#475569" stroke-width="1.5"/>
+<text x="200" y="483" font-size="18" text-anchor="middle" fill="#0f172a">Mayúsculas en nombres</text>
+<rect x="350" y="450" width="290" height="50" fill="#ffffff" stroke="#475569" stroke-width="1.5"/>
+<text x="495" y="483" font-size="18" text-anchor="middle" fill="#0f172a">no se distinguen</text>
+<rect x="640" y="450" width="310" height="50" fill="#ffffff" stroke="#475569" stroke-width="1.5"/>
+<text x="795" y="483" font-size="18" text-anchor="middle" fill="#0f172a">se distinguen</text>
+<text x="500" y="535" font-size="17" text-anchor="middle" fill="#0f172a">Regla práctica: construir rutas con pathlib y no pegarlas a mano.</text>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Matriz completa frente a cobertura por pares con cuatro factores</title>
+<desc>Dos columnas comparan 48 combinaciones de la matriz completa con 12 filas del arreglo por pares para cuatro factores: sistema con 3 niveles, versión con 4, codificación con 2 y fin de línea con 2. Ambas cubren los 44 pares de valores.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cuatro factores: 48 combinaciones o 12 filas</text>
+<rect x="60" y="70" width="400" height="300" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="260" y="105" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Matriz completa</text>
+<text x="260" y="150" font-size="17" text-anchor="middle" fill="#0f172a">3 sistemas × 4 versiones</text>
+<text x="260" y="178" font-size="17" text-anchor="middle" fill="#0f172a">× 2 codificaciones × 2 finales de línea</text>
+<text x="260" y="250" font-size="54" text-anchor="middle" fill="#b91c1c" font-weight="bold">48</text>
+<text x="260" y="285" font-size="17" text-anchor="middle" fill="#0f172a">trabajos</text>
+<text x="260" y="330" font-size="16" text-anchor="middle" fill="#334155">Cubre los 44 pares y todos los triples</text>
+<rect x="540" y="70" width="400" height="300" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="740" y="105" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Cobertura por pares</text>
+<text x="740" y="150" font-size="17" text-anchor="middle" fill="#0f172a">mismos cuatro factores</text>
+<text x="740" y="178" font-size="17" text-anchor="middle" fill="#0f172a">elegidos de forma codiciosa</text>
+<text x="740" y="250" font-size="54" text-anchor="middle" fill="#166534" font-weight="bold">12</text>
+<text x="740" y="285" font-size="17" text-anchor="middle" fill="#0f172a">trabajos</text>
+<text x="740" y="330" font-size="16" text-anchor="middle" fill="#334155">Cubre los 44 pares; no todos los triples</text>
+<line x1="470" y1="220" x2="530" y2="220" stroke="#0f172a" stroke-width="3"/>
+<polygon points="530,208 530,232 548,220" fill="#0f172a"/>
+<rect x="60" y="400" width="880" height="130" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.5"/>
+<text x="500" y="436" font-size="18" text-anchor="middle" fill="#0f172a">La cota inferior es 3 × 4 = 12: hay que ver cada pareja de sistema y versión.</text>
+<text x="500" y="468" font-size="18" text-anchor="middle" fill="#0f172a">Se ahorra el 75 % de los trabajos y se pierde la garantía sobre combinaciones de tres.</text>
+<text x="500" y="500" font-size="16" text-anchor="middle" fill="#334155">Un fallo causado por tres factores a la vez puede pasar desapercibido.</text>
+</svg>

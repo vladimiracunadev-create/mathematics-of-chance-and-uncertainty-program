@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Declarar, resolver, bloquear y construir el entorno</title>
+<desc>Cuatro etapas de izquierda a derecha: declarar las dependencias que se quieren, resolver qué versiones concretas las satisfacen, bloquear el resultado en un archivo y construir un entorno aislado a partir de ese archivo. Dos carriles muestran el equivalente en Python y en JavaScript, con los nombres habituales de los archivos, que deben comprobarse en la documentación vigente.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Del deseo a un entorno que se puede repetir</text>
+<rect x="30" y="80" width="215" height="100" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="137" y="115" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">1. Declarar</text>
+<text x="137" y="145" font-size="16" text-anchor="middle" fill="#0f172a">lo que se necesita</text>
+<text x="137" y="167" font-size="16" text-anchor="middle" fill="#475569">rangos de versión</text>
+<rect x="270" y="80" width="215" height="100" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="377" y="115" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">2. Resolver</text>
+<text x="377" y="145" font-size="16" text-anchor="middle" fill="#0f172a">elegir versiones que</text>
+<text x="377" y="167" font-size="16" text-anchor="middle" fill="#0f172a">no se contradicen</text>
+<rect x="510" y="80" width="215" height="100" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="617" y="115" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">3. Bloquear</text>
+<text x="617" y="145" font-size="16" text-anchor="middle" fill="#0f172a">fijar versiones y</text>
+<text x="617" y="167" font-size="16" text-anchor="middle" fill="#0f172a">huellas en un archivo</text>
+<rect x="750" y="80" width="220" height="100" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="860" y="115" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">4. Construir</text>
+<text x="860" y="145" font-size="16" text-anchor="middle" fill="#0f172a">entorno aislado</text>
+<text x="860" y="167" font-size="16" text-anchor="middle" fill="#0f172a">desde el archivo</text>
+<line x1="245" y1="130" x2="260" y2="130" stroke="#334155" stroke-width="3"/>
+<polygon points="270,130 255,122 255,138" fill="#334155"/>
+<line x1="485" y1="130" x2="500" y2="130" stroke="#334155" stroke-width="3"/>
+<polygon points="510,130 495,122 495,138" fill="#334155"/>
+<line x1="725" y1="130" x2="740" y2="130" stroke="#334155" stroke-width="3"/>
+<polygon points="750,130 735,122 735,138" fill="#334155"/>
+<rect x="30" y="215" width="940" height="140" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="60" y="248" font-size="18" fill="#0f172a" font-weight="bold">Carril de Python (herramienta uv)</text>
+<text x="60" y="280" font-size="16" fill="#0f172a">Declara en pyproject.toml</text>
+<text x="340" y="280" font-size="16" fill="#0f172a">bloquea en uv.lock</text>
+<text x="620" y="280" font-size="16" fill="#0f172a">entorno en una carpeta .venv</text>
+<text x="60" y="322" font-size="16" fill="#475569">La versión del intérprete se fija aparte, por ejemplo en un archivo .python-version</text>
+<rect x="30" y="375" width="940" height="140" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="60" y="408" font-size="18" fill="#0f172a" font-weight="bold">Carril de JavaScript (herramienta pnpm)</text>
+<text x="60" y="440" font-size="16" fill="#0f172a">Declara en package.json</text>
+<text x="340" y="440" font-size="16" fill="#0f172a">bloquea en pnpm-lock.yaml</text>
+<text x="660" y="440" font-size="16" fill="#0f172a">entorno en node_modules</text>
+<text x="60" y="482" font-size="16" fill="#475569">Los nombres exactos de archivos y órdenes pueden cambiar: comprobar la documentación</text>
+<text x="500" y="540" font-size="16" text-anchor="middle" fill="#475569">Las dos herramientas siguen la misma lógica de cuatro etapas</text>
+</svg>

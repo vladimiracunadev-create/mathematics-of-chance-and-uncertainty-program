@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>La palabra señal en tres codificaciones y el error de leerla con la equivocada</title>
+<desc>Tres barras proporcionales muestran cuántos bytes ocupa la palabra señal: 6 en UTF-8, 5 en cp1252 y 10 en UTF-16 little endian. A la derecha, el texto se lee mal como seÃ±al cuando se decodifica con cp1252 lo que estaba en UTF-8.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Los mismos cinco caracteres, bytes distintos</text>
+<text x="50" y="100" font-size="19" fill="#0f172a" font-weight="bold">utf-8</text>
+<rect x="170" y="75" width="360" height="40" fill="#dcfce7" stroke="#166534" stroke-width="2"/>
+<text x="350" y="102" font-size="18" text-anchor="middle" fill="#0f172a">6 bytes</text>
+<text x="50" y="170" font-size="19" fill="#0f172a" font-weight="bold">cp1252</text>
+<rect x="170" y="145" width="300" height="40" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="320" y="172" font-size="18" text-anchor="middle" fill="#0f172a">5 bytes</text>
+<text x="50" y="240" font-size="19" fill="#0f172a" font-weight="bold">utf-16-le</text>
+<rect x="170" y="215" width="600" height="40" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="470" y="242" font-size="18" text-anchor="middle" fill="#0f172a">10 bytes</text>
+<text x="570" y="95" font-size="17" fill="#0f172a">en utf-8 las letras simples</text>
+<text x="570" y="120" font-size="17" fill="#0f172a">ocupan 1 byte y la ñ ocupa 2</text>
+<rect x="50" y="300" width="900" height="210" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="500" y="335" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">El error clásico: guardar con una codificación y leer con otra</text>
+<rect x="90" y="360" width="250" height="60" fill="#dcfce7" stroke="#166534" stroke-width="2"/>
+<text x="215" y="398" font-size="20" text-anchor="middle" fill="#0f172a">señal (utf-8)</text>
+<line x1="340" y1="390" x2="630" y2="390" stroke="#b91c1c" stroke-width="3"/>
+<polygon points="624,380 640,390 624,400" fill="#b91c1c"/>
+<text x="485" y="378" font-size="17" text-anchor="middle" fill="#b91c1c">se lee como cp1252</text>
+<rect x="640" y="360" width="270" height="60" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+<text x="775" y="398" font-size="20" text-anchor="middle" fill="#0f172a">seÃ±al</text>
+<text x="500" y="455" font-size="18" text-anchor="middle" fill="#0f172a">Los dos bytes de la ñ se interpretan como dos caracteres sueltos.</text>
+<text x="500" y="485" font-size="18" text-anchor="middle" fill="#0f172a">Solución: declarar siempre encoding="utf-8" al abrir y al guardar.</text>
+</svg>

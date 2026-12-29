@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Probabilidad de detectar corrupción según el tamaño de la muestra restaurada</title>
+<desc>Curva de la probabilidad de encontrar al menos un archivo corrupto cuando hay 10 corruptos entre 1000. Con 10 archivos probados es 0,096, con 50 es 0,403, con 100 es 0,653, con 200 es 0,894 y con 300 es 0,972. El 95 por ciento se alcanza con 258 archivos.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cuántos archivos probar para encontrar el daño</text>
+<text x="500" y="64" font-size="16" text-anchor="middle" fill="#334155">10 archivos corruptos entre 1000 (1 %)</text>
+<line x1="100" y1="90" x2="100" y2="450" stroke="#475569" stroke-width="2"/>
+<line x1="100" y1="450" x2="920" y2="450" stroke="#475569" stroke-width="2"/>
+<line x1="100" y1="117" x2="900" y2="117" stroke="#0369a1" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="110" y="108" font-size="16" fill="#0369a1" font-weight="bold">95 %</text>
+<line x1="771" y1="117" x2="771" y2="450" stroke="#0f172a" stroke-width="2" stroke-dasharray="8 6"/>
+<polyline points="100,450 126,416 230,309 360,221 620,137 880,110" fill="none" stroke="#c2410c" stroke-width="4"/>
+<circle cx="126" cy="416" r="7" fill="#c2410c"/>
+<circle cx="230" cy="309" r="7" fill="#c2410c"/>
+<circle cx="360" cy="221" r="7" fill="#c2410c"/>
+<circle cx="620" cy="137" r="7" fill="#c2410c"/>
+<circle cx="880" cy="110" r="7" fill="#c2410c"/>
+<text x="146" y="410" font-size="16" fill="#0f172a">0,096</text>
+<text x="246" y="318" font-size="16" fill="#0f172a">0,403</text>
+<text x="376" y="238" font-size="16" fill="#0f172a">0,653</text>
+<text x="590" y="170" font-size="16" fill="#0f172a">0,894</text>
+<text x="780" y="152" font-size="16" fill="#0f172a">0,972</text>
+<text x="771" y="480" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">258</text>
+<text x="126" y="478" font-size="16" text-anchor="middle" fill="#334155">10</text>
+<text x="230" y="478" font-size="16" text-anchor="middle" fill="#334155">50</text>
+<text x="360" y="478" font-size="16" text-anchor="middle" fill="#334155">100</text>
+<text x="620" y="478" font-size="16" text-anchor="middle" fill="#334155">200</text>
+<text x="880" y="478" font-size="16" text-anchor="middle" fill="#334155">300</text>
+<text x="90" y="455" font-size="16" text-anchor="end" fill="#334155">0</text>
+<text x="90" y="100" font-size="16" text-anchor="end" fill="#334155">1</text>
+<text x="500" y="520" font-size="17" text-anchor="middle" fill="#0f172a">Archivos restaurados y comprobados (de 1000)</text>
+</svg>

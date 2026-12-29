@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>La palabra análisis en forma compuesta NFC y descompuesta NFD</title>
+<desc>Dos filas de cajas muestran la palabra análisis: en NFC la letra á es un solo carácter y la palabra tiene 8 caracteres y 9 bytes; en NFD la á se descompone en a más un acento y la palabra tiene 9 caracteres y 10 bytes. Ambas se ven igual pero no son iguales hasta que se normalizan.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Se ven igual, pero no son la misma cadena</text>
+<text x="50" y="95" font-size="20" fill="#0f172a" font-weight="bold">NFC (compuesta): 8 caracteres, 9 bytes</text>
+<rect x="50" y="110" width="100" height="60" fill="#dcfce7" stroke="#166534" stroke-width="2"/>
+<text x="100" y="150" font-size="22" text-anchor="middle" fill="#0f172a">a</text>
+<rect x="150" y="110" width="100" height="60" fill="#dcfce7" stroke="#166534" stroke-width="2"/>
+<text x="200" y="150" font-size="22" text-anchor="middle" fill="#0f172a">n</text>
+<rect x="250" y="110" width="100" height="60" fill="#bbf7d0" stroke="#166534" stroke-width="3"/>
+<text x="300" y="150" font-size="22" text-anchor="middle" fill="#0f172a">á</text>
+<rect x="350" y="110" width="100" height="60" fill="#dcfce7" stroke="#166534" stroke-width="2"/>
+<text x="400" y="150" font-size="22" text-anchor="middle" fill="#0f172a">l</text>
+<rect x="450" y="110" width="100" height="60" fill="#dcfce7" stroke="#166534" stroke-width="2"/>
+<text x="500" y="150" font-size="22" text-anchor="middle" fill="#0f172a">i</text>
+<rect x="550" y="110" width="100" height="60" fill="#dcfce7" stroke="#166534" stroke-width="2"/>
+<text x="600" y="150" font-size="22" text-anchor="middle" fill="#0f172a">s</text>
+<rect x="650" y="110" width="100" height="60" fill="#dcfce7" stroke="#166534" stroke-width="2"/>
+<text x="700" y="150" font-size="22" text-anchor="middle" fill="#0f172a">i</text>
+<rect x="750" y="110" width="100" height="60" fill="#dcfce7" stroke="#166534" stroke-width="2"/>
+<text x="800" y="150" font-size="22" text-anchor="middle" fill="#0f172a">s</text>
+<text x="50" y="235" font-size="20" fill="#0f172a" font-weight="bold">NFD (descompuesta): 9 caracteres, 10 bytes</text>
+<rect x="50" y="250" width="90" height="60" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="95" y="290" font-size="22" text-anchor="middle" fill="#0f172a">a</text>
+<rect x="140" y="250" width="90" height="60" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="185" y="290" font-size="22" text-anchor="middle" fill="#0f172a">n</text>
+<rect x="230" y="250" width="90" height="60" fill="#bae6fd" stroke="#0369a1" stroke-width="3"/>
+<text x="275" y="290" font-size="22" text-anchor="middle" fill="#0f172a">a</text>
+<rect x="320" y="250" width="90" height="60" fill="#fee2e2" stroke="#b91c1c" stroke-width="3"/>
+<text x="365" y="290" font-size="18" text-anchor="middle" fill="#0f172a">´</text>
+<rect x="410" y="250" width="90" height="60" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="455" y="290" font-size="22" text-anchor="middle" fill="#0f172a">l</text>
+<rect x="500" y="250" width="90" height="60" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="545" y="290" font-size="22" text-anchor="middle" fill="#0f172a">i</text>
+<rect x="590" y="250" width="90" height="60" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="635" y="290" font-size="22" text-anchor="middle" fill="#0f172a">s</text>
+<rect x="680" y="250" width="90" height="60" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="725" y="290" font-size="22" text-anchor="middle" fill="#0f172a">i</text>
+<rect x="770" y="250" width="90" height="60" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="815" y="290" font-size="22" text-anchor="middle" fill="#0f172a">s</text>
+<text x="905" y="150" font-size="16" fill="#0f172a">á = 1</text>
+<text x="905" y="290" font-size="16" fill="#0f172a">a + ´</text>
+<rect x="50" y="355" width="910" height="150" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="505" y="390" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">Qué hacer</text>
+<text x="505" y="425" font-size="18" text-anchor="middle" fill="#b91c1c">Comparadas tal cual, las dos cadenas son distintas.</text>
+<text x="505" y="455" font-size="18" text-anchor="middle" fill="#166534">Normalizadas a una misma forma (NFC), son iguales.</text>
+<text x="505" y="485" font-size="18" text-anchor="middle" fill="#0f172a">Se normaliza en la entrada y se compara siempre la forma normalizada.</text>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Nombres con huella: qué archivos cambian al editar</title>
+<desc>Dos paneles. En el izquierdo, editar la lección 5 cambia solo el archivo leccion-5.html y los otros 9 archivos conservan su huella. En el derecho, editar la hoja de estilo cambia el nombre del archivo CSS, y como las 8 lecciones y el índice lo mencionan, los 10 archivos cambian. Abajo, una cuenta de tráfico: 500000 KB sin caché frente a 150000 KB con caché larga.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La huella en el nombre decide qué se vuelve a descargar</text>
+<rect x="30" y="70" width="460" height="300" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="260" y="102" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Se edita la lección 5</text>
+<rect x="60" y="125" width="400" height="44" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="260" y="154" font-size="16" text-anchor="middle" fill="#0f172a">leccion-5.html: huella nueva</text>
+<rect x="60" y="180" width="400" height="44" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="260" y="209" font-size="16" text-anchor="middle" fill="#0f172a">otras 7 lecciones: sin cambio</text>
+<rect x="60" y="235" width="400" height="44" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="260" y="264" font-size="16" text-anchor="middle" fill="#0f172a">índice y hoja de estilo: sin cambio</text>
+<text x="260" y="320" font-size="16" text-anchor="middle" fill="#0f172a">Cambia 1 archivo de 10</text>
+<text x="260" y="345" font-size="16" text-anchor="middle" fill="#475569">El navegador reutiliza los otros 9</text>
+<rect x="510" y="70" width="460" height="300" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="740" y="102" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Se edita la hoja de estilo</text>
+<rect x="540" y="125" width="400" height="44" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="740" y="154" font-size="16" text-anchor="middle" fill="#0f172a">estilo.huella.css: nombre nuevo</text>
+<rect x="540" y="180" width="400" height="44" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="740" y="209" font-size="16" text-anchor="middle" fill="#0f172a">8 lecciones: mencionan el nombre</text>
+<rect x="540" y="235" width="400" height="44" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="740" y="264" font-size="16" text-anchor="middle" fill="#0f172a">índice: menciona el nombre</text>
+<text x="740" y="320" font-size="16" text-anchor="middle" fill="#0f172a">Cambian los 10 archivos</text>
+<text x="740" y="345" font-size="16" text-anchor="middle" fill="#475569">El cambio se propaga hacia arriba</text>
+<rect x="30" y="400" width="940" height="140" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="500" y="435" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Cuenta de tráfico con 1000 visitas de 5 recursos de 100 KB</text>
+<text x="500" y="470" font-size="16" text-anchor="middle" fill="#0f172a">Sin caché: 500000 KB. Con nombres con huella y caché larga, y 300 visitantes nuevos:</text>
+<text x="500" y="495" font-size="16" text-anchor="middle" fill="#0f172a">150000 KB. Ahorro del 70 %, a cambio de que cada edición cambie el nombre del recurso.</text>
+<text x="500" y="525" font-size="16" text-anchor="middle" fill="#475569">Cifras sintéticas para razonar, no medidas de un sitio real</text>
+</svg>

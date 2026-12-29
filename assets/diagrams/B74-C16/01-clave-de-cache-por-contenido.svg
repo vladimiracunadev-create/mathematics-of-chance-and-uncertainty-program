@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cómo se forma una clave de caché a partir del contenido de las entradas</title>
+<desc>Tres entradas (sistema, versión del lenguaje y huella del archivo de bloqueo) se serializan en orden canónico, se resumen con SHA-256 y producen una clave. Si la clave existe se restaura la caché; si no, se construye y se guarda. Un archivo de bloqueo distinto da otra clave.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La clave nace del contenido, no del nombre</text>
+<rect x="40" y="80" width="230" height="56" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="155" y="114" font-size="17" text-anchor="middle" fill="#0f172a">sistema: linux</text>
+<rect x="40" y="156" width="230" height="56" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="155" y="190" font-size="17" text-anchor="middle" fill="#0f172a">lenguaje: v3</text>
+<rect x="40" y="232" width="230" height="56" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="155" y="266" font-size="17" text-anchor="middle" fill="#0f172a">huella del lockfile</text>
+<line x1="270" y1="108" x2="330" y2="180" stroke="#475569" stroke-width="2"/>
+<line x1="270" y1="184" x2="330" y2="184" stroke="#475569" stroke-width="2"/>
+<line x1="270" y1="260" x2="330" y2="188" stroke="#475569" stroke-width="2"/>
+<rect x="330" y="140" width="250" height="90" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="455" y="176" font-size="17" text-anchor="middle" fill="#0f172a">Texto canónico</text>
+<text x="455" y="202" font-size="16" text-anchor="middle" fill="#0f172a">claves ordenadas, sin espacios</text>
+<line x1="580" y1="185" x2="640" y2="185" stroke="#475569" stroke-width="2"/>
+<polygon points="640,175 640,195 656,185" fill="#475569"/>
+<rect x="656" y="140" width="290" height="90" fill="#ede9fe" stroke="#6d28d9" stroke-width="2"/>
+<text x="801" y="176" font-size="17" text-anchor="middle" fill="#0f172a">SHA-256 y primeros 12 caracteres</text>
+<text x="801" y="204" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">259e774c7a60</text>
+<line x1="801" y1="230" x2="801" y2="290" stroke="#475569" stroke-width="2"/>
+<rect x="620" y="290" width="360" height="56" fill="#ffffff" stroke="#475569" stroke-width="2"/>
+<text x="800" y="324" font-size="17" text-anchor="middle" fill="#0f172a">¿Existe la clave en la caché?</text>
+<rect x="60" y="390" width="400" height="80" fill="#bbf7d0" stroke="#166534" stroke-width="2"/>
+<text x="260" y="424" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Sí: restaurar (20 s)</text>
+<text x="260" y="452" font-size="16" text-anchor="middle" fill="#0f172a">se reutiliza lo guardado</text>
+<rect x="540" y="390" width="400" height="80" fill="#fed7aa" stroke="#c2410c" stroke-width="2"/>
+<text x="740" y="424" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">No: construir y guardar (195 s)</text>
+<text x="740" y="452" font-size="16" text-anchor="middle" fill="#0f172a">180 s de trabajo + 15 s de subida</text>
+<line x1="700" y1="346" x2="700" y2="390" stroke="#475569" stroke-width="2"/>
+<line x1="620" y1="318" x2="260" y2="318" stroke="#475569" stroke-width="2"/>
+<line x1="260" y1="318" x2="260" y2="390" stroke="#475569" stroke-width="2"/>
+<rect x="60" y="490" width="880" height="50" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.5"/>
+<text x="500" y="521" font-size="17" text-anchor="middle" fill="#0f172a">Con otro lockfile la clave es e61211f86309: no se reutiliza nada viejo por error.</text>
+</svg>

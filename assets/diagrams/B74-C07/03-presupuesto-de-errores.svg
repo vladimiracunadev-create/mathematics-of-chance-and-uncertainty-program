@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Presupuesto de errores y tasa de quema</title>
+<desc>Una barra horizontal muestra el presupuesto mensual de 1000 errores para un objetivo de 99,9 por ciento sobre un millón de peticiones. Otra barra, más larga, muestra los 1800 errores de un incidente de 30 minutos con 1 por ciento de error. Debajo, tres cajas resumen la tasa de quema de 10 y las 72 horas que tardaría en agotarse el presupuesto.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un incidente corto puede gastar todo el mes</text>
+<text x="40" y="110" font-size="18" fill="#0f172a" font-weight="bold">Presupuesto mensual</text>
+<rect x="40" y="125" width="500" height="50" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="290" y="157" font-size="18" text-anchor="middle" fill="#0f172a">1000 errores permitidos</text>
+<text x="40" y="225" font-size="18" fill="#0f172a" font-weight="bold">Incidente de 30 minutos</text>
+<rect x="40" y="240" width="900" height="50" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="490" y="272" font-size="18" text-anchor="middle" fill="#0f172a">1800 errores: 180 % del presupuesto</text>
+<line x1="540" y1="115" x2="540" y2="300" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="548" y="320" font-size="16" fill="#475569">límite del presupuesto</text>
+<rect x="40" y="350" width="280" height="170" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="180" y="385" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Ritmo permitido</text>
+<text x="180" y="420" font-size="16" text-anchor="middle" fill="#0f172a">0,1 % de errores</text>
+<text x="180" y="445" font-size="16" text-anchor="middle" fill="#0f172a">tasa de quema 1</text>
+<text x="180" y="480" font-size="16" text-anchor="middle" fill="#475569">dura el mes entero</text>
+<rect x="360" y="350" width="280" height="170" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="500" y="385" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Ritmo del incidente</text>
+<text x="500" y="420" font-size="16" text-anchor="middle" fill="#0f172a">1 % de errores</text>
+<text x="500" y="445" font-size="16" text-anchor="middle" fill="#0f172a">tasa de quema 10</text>
+<text x="500" y="480" font-size="16" text-anchor="middle" fill="#475569">diez veces más rápido</text>
+<rect x="680" y="350" width="280" height="170" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="820" y="385" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Consecuencia</text>
+<text x="820" y="420" font-size="16" text-anchor="middle" fill="#0f172a">72 horas hasta agotar</text>
+<text x="820" y="445" font-size="16" text-anchor="middle" fill="#0f172a">el presupuesto mensual</text>
+<text x="820" y="480" font-size="16" text-anchor="middle" fill="#475569">si nadie interviene</text>
+</svg>

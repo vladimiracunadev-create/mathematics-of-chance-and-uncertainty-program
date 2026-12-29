@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Presupuesto de memoria de 4096 MB y lo que ocupan cien millones de decimales</title>
+<desc>Una barra horizontal de 4096 MB se divide en una reserva de 1500 MB para el sistema y 2596 MB disponibles. Debajo, dos barras proporcionales: 100 millones de decimales en un array ocupan 800 MB y caben; en una lista ocupan 3200 MB y no caben.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Lo que cabe se calcula antes de ejecutar</text>
+<text x="50" y="90" font-size="19" fill="#0f172a" font-weight="bold">Equipo ficticio: 4096 MB de memoria</text>
+<rect x="50" y="105" width="256" height="60" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+<text x="178" y="143" font-size="17" text-anchor="middle" fill="#0f172a">reserva 1500</text>
+<rect x="306" y="105" width="444" height="60" fill="#dcfce7" stroke="#166534" stroke-width="2"/>
+<text x="528" y="143" font-size="18" text-anchor="middle" fill="#0f172a">disponible 2596 MB</text>
+<text x="770" y="143" font-size="17" fill="#0f172a">escala: 100 px = 585 MB</text>
+<text x="50" y="230" font-size="19" fill="#0f172a" font-weight="bold">Cien millones de decimales</text>
+<text x="50" y="275" font-size="18" fill="#0f172a">array</text>
+<rect x="150" y="250" width="137" height="40" fill="#dcfce7" stroke="#166534" stroke-width="2"/>
+<text x="300" y="277" font-size="18" fill="#166534" font-weight="bold">800 MB: cabe</text>
+<text x="50" y="345" font-size="18" fill="#0f172a">lista</text>
+<rect x="150" y="320" width="547" height="40" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+<text x="425" y="347" font-size="18" text-anchor="middle" fill="#0f172a">3200 MB: no cabe</text>
+<line x1="594" y1="230" x2="594" y2="380" stroke="#0f172a" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="606" y="245" font-size="16" fill="#0f172a">límite 2596 MB</text>
+<rect x="50" y="410" width="900" height="110" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="500" y="445" font-size="18" text-anchor="middle" fill="#0f172a">array: 8 bytes por número. Lista: 8 bytes del puntero más 24 del objeto = 32 bytes.</text>
+<text x="500" y="475" font-size="18" text-anchor="middle" fill="#0f172a">Con un resumen en línea (Welford) la memoria no crece con el número de datos.</text>
+<text x="500" y="503" font-size="17" text-anchor="middle" fill="#0f172a">Las cifras de memoria de este equipo son ficticias.</text>
+</svg>

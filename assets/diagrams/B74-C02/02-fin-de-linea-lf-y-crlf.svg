@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Fin de línea LF y CRLF: mismo texto, distintos bytes y distinta huella</title>
+<desc>Dos filas de cajas de bytes muestran el texto linea1 y linea2 con fin de línea LF (14 bytes) y con CRLF (16 bytes). Una caja inferior indica que las huellas SHA-256 difieren hasta que se normaliza.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un salto de línea, dos maneras de escribirlo</text>
+<text x="50" y="95" font-size="20" fill="#0f172a" font-weight="bold">LF (estilo Unix): 14 bytes</text>
+<rect x="50" y="110" width="400" height="60" fill="#dcfce7" stroke="#166534" stroke-width="2"/>
+<text x="250" y="148" font-size="20" text-anchor="middle" fill="#0f172a">linea1</text>
+<rect x="450" y="110" width="70" height="60" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="485" y="148" font-size="18" text-anchor="middle" fill="#0f172a">LF</text>
+<rect x="520" y="110" width="400" height="60" fill="#dcfce7" stroke="#166534" stroke-width="2"/>
+<text x="720" y="148" font-size="20" text-anchor="middle" fill="#0f172a">linea2</text>
+<rect x="920" y="110" width="40" height="60" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="940" y="148" font-size="14" text-anchor="middle" fill="#0f172a">LF</text>
+<text x="50" y="235" font-size="20" fill="#0f172a" font-weight="bold">CRLF (estilo Windows): 16 bytes</text>
+<rect x="50" y="250" width="360" height="60" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="230" y="288" font-size="20" text-anchor="middle" fill="#0f172a">linea1</text>
+<rect x="410" y="250" width="55" height="60" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+<text x="437" y="288" font-size="16" text-anchor="middle" fill="#0f172a">CR</text>
+<rect x="465" y="250" width="55" height="60" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="492" y="288" font-size="16" text-anchor="middle" fill="#0f172a">LF</text>
+<rect x="520" y="250" width="360" height="60" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="700" y="288" font-size="20" text-anchor="middle" fill="#0f172a">linea2</text>
+<rect x="880" y="250" width="40" height="60" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+<text x="900" y="288" font-size="14" text-anchor="middle" fill="#0f172a">CR</text>
+<rect x="920" y="250" width="40" height="60" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="940" y="288" font-size="14" text-anchor="middle" fill="#0f172a">LF</text>
+<rect x="50" y="350" width="910" height="150" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="505" y="385" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">Consecuencias medibles</text>
+<text x="505" y="420" font-size="18" text-anchor="middle" fill="#0f172a">El texto es el mismo, pero 14 bytes no son 16 bytes.</text>
+<text x="505" y="450" font-size="18" text-anchor="middle" fill="#b91c1c">Las huellas SHA-256 de los dos archivos son distintas.</text>
+<text x="505" y="480" font-size="18" text-anchor="middle" fill="#166534">Cambiando CRLF por LF, el contenido vuelve a ser idéntico.</text>
+</svg>

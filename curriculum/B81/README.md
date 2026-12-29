@@ -3,9 +3,9 @@
 
 # 📘 Bloque 81 — Descubrimiento algorítmico
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 1778 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 1801 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-1778-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-1801-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -124,28 +124,28 @@ Una observación sobre el mapa: el mapa no es una jerarquía de dificultad. Las 
 | [B81-C03 — Búsqueda de programas](B81-C03.md) | ✅ desarrollada | B10, B32, B76, B108 |
 | [B81-C04 — Algoritmos genéticos](B81-C04.md) | ✅ desarrollada | B10, B32, B76, B108 |
 | [B81-C05 — Optimización evolutiva](B81-C05.md) | ✅ desarrollada | B10, B32, B76, B108 |
-| [B81-C06 — Mutaciones](B81-C06.md) | 📝 ficha (por desarrollar) | B10, B32, B76, B108 |
-| [B81-C07 — Fitness](B81-C07.md) | 📝 ficha (por desarrollar) | B10, B32, B76, B108 |
+| [B81-C06 — Mutaciones](B81-C06.md) | ✅ desarrollada | B10, B32, B76, B108 |
+| [B81-C07 — Fitness](B81-C07.md) | ✅ desarrollada | B10, B32, B76, B108 |
 | [B81-C08 — Baselines](B81-C08.md) | ✅ desarrollada | B10, B32, B76, B108 |
 | [B81-C09 — Costos](B81-C09.md) | ✅ desarrollada | B10, B32, B76, B108 |
 | [B81-C10 — Reproducibilidad](B81-C10.md) | ✅ desarrollada | B10, B32, B76, B108 |
 | [B81-C11 — Búsqueda de programas y espacio de hipótesis](B81-C11.md) | ✅ desarrollada | B10, B32, B76, B108 |
 | [B81-C12 — Representación de algoritmos](B81-C12.md) | ✅ desarrollada | B10, B32, B76, B108 |
-| [B81-C13 — Evaluación automática y fitness](B81-C13.md) | 📝 ficha (por desarrollar) | B10, B32, B76, B108 |
-| [B81-C14 — Algoritmos evolutivos](B81-C14.md) | 📝 ficha (por desarrollar) | B10, B32, B76, B108 |
+| [B81-C13 — Evaluación automática y fitness](B81-C13.md) | ✅ desarrollada | B10, B32, B76, B108 |
+| [B81-C14 — Algoritmos evolutivos](B81-C14.md) | ✅ desarrollada | B10, B32, B76, B108 |
 | [B81-C15 — Mutación y recombinación](B81-C15.md) | ✅ desarrollada | B10, B32, B76, B108 |
 | [B81-C16 — Optimización multiobjetivo](B81-C16.md) | ✅ desarrollada | B10, B32, B76, B108 |
 | [B81-C17 — AlphaTensor y evidencia publicada](B81-C17.md) | ✅ desarrollada | B10, B32, B76, B108 |
 | [B81-C18 — AlphaEvolve y evaluación de código](B81-C18.md) | ✅ desarrollada | B10, B32, B76, B108 |
 | [B81-C19 — Búsqueda asistida por LLM](B81-C19.md) | ✅ desarrollada | B10, B32, B76, B108 |
-| [B81-C20 — Pruebas de propiedades](B81-C20.md) | 📝 ficha (por desarrollar) | B10, B32, B76, B108 |
-| [B81-C21 — Contraejemplos automáticos](B81-C21.md) | 📝 ficha (por desarrollar) | B10, B32, B76, B108 |
+| [B81-C20 — Pruebas de propiedades](B81-C20.md) | ✅ desarrollada | B10, B32, B76, B108 |
+| [B81-C21 — Contraejemplos automáticos](B81-C21.md) | ✅ desarrollada | B10, B32, B76, B108 |
 | [B81-C22 — Corrección frente a rapidez](B81-C22.md) | ✅ desarrollada | B10, B32, B76, B108 |
 | [B81-C23 — Comparación con algoritmos clásicos](B81-C23.md) | ✅ desarrollada | B10, B32, B76, B108 |
 | [B81-C24 — Costos de búsqueda y escalamiento](B81-C24.md) | ✅ desarrollada | B10, B32, B76, B108 |
 | [B81-C25 — Sesgo de selección de benchmarks](B81-C25.md) | ✅ desarrollada | B10, B32, B76, B108 |
-| [B81-C26 — Reproducción independiente de resultados](B81-C26.md) | 📝 ficha (por desarrollar) | B10, B32, B76, B108 |
-| [B81-C27 — Límites de descubrimientos empíricos](B81-C27.md) | 📝 ficha (por desarrollar) | B10, B32, B76, B108 |
+| [B81-C26 — Reproducción independiente de resultados](B81-C26.md) | ✅ desarrollada | B10, B32, B76, B108 |
+| [B81-C27 — Límites de descubrimientos empíricos](B81-C27.md) | ✅ desarrollada | B10, B32, B76, B108 |
 <!-- clases:fin -->
 
 ## Clase por clase

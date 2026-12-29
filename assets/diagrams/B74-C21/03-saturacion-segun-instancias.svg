@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Probabilidad de saturación según el número de instancias</title>
+<desc>Tres barras para 8, 11 y 12 instancias con una concurrencia de Poisson de media 30. La probabilidad de que la concurrencia supere los huecos disponibles es 0,3155 con 8 instancias, 0,0063 con 11 y 0,0009 con 12. La probabilidad de espera de Erlang C es 0,6302, 0,0109 y 0,0016.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Pasar de 8 a 11 instancias cambia el riesgo, no el promedio</text>
+<line x1="100" y1="420" x2="940" y2="420" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="100" x2="100" y2="420" stroke="#334155" stroke-width="2"/>
+<text x="90" y="426" font-size="14" text-anchor="end" fill="#0f172a">0</text>
+<text x="90" y="260" font-size="14" text-anchor="end" fill="#0f172a">0,2</text>
+<text x="90" y="110" font-size="14" text-anchor="end" fill="#0f172a">0,32</text>
+<rect x="170" y="116" width="150" height="304" fill="#ef4444"/>
+<text x="245" y="106" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">0,3155</text>
+<text x="245" y="450" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">8 instancias</text>
+<text x="245" y="474" font-size="16" text-anchor="middle" fill="#0f172a">32 huecos, uso 93,8 %</text>
+<text x="245" y="498" font-size="16" text-anchor="middle" fill="#0f172a">espera: 0,6302</text>
+<rect x="430" y="414" width="150" height="6" fill="#f59e0b"/>
+<text x="505" y="400" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">0,0063</text>
+<text x="505" y="450" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">11 instancias</text>
+<text x="505" y="474" font-size="16" text-anchor="middle" fill="#0f172a">44 huecos, uso 68,2 %</text>
+<text x="505" y="498" font-size="16" text-anchor="middle" fill="#0f172a">espera: 0,0109</text>
+<rect x="690" y="418" width="150" height="2" fill="#22c55e"/>
+<text x="765" y="400" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">0,0009</text>
+<text x="765" y="450" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">12 instancias</text>
+<text x="765" y="474" font-size="16" text-anchor="middle" fill="#0f172a">48 huecos, uso 62,5 %</text>
+<text x="765" y="498" font-size="16" text-anchor="middle" fill="#0f172a">espera: 0,0016</text>
+<text x="500" y="70" font-size="16" text-anchor="middle" fill="#475569">Altura de cada barra: P(concurrencia mayor que los huecos), con concurrencia de Poisson de media 30</text>
+<text x="500" y="536" font-size="14" text-anchor="middle" fill="#475569">Modelo simplificado y sintético: llegadas de Poisson y servicio exponencial de 0,25 s.</text>
+</svg>

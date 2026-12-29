@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Colisiones de nombres de archivo cuando el sistema no distingue mayúsculas</title>
+<desc>Cinco nombres de archivo del laboratorio pasan por un filtro que normaliza y pasa a minúsculas. Resultan dos colisiones: Resultados.csv con resultados.csv y notas.txt con NOTAS.TXT. El archivo grafico.svg no colisiona.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cinco nombres, dos colisiones</text>
+<rect x="50" y="80" width="320" height="50" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="210" y="113" font-size="18" text-anchor="middle" fill="#0f172a">Resultados.csv</text>
+<rect x="50" y="150" width="320" height="50" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="210" y="183" font-size="18" text-anchor="middle" fill="#0f172a">resultados.csv</text>
+<rect x="50" y="220" width="320" height="50" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="210" y="253" font-size="18" text-anchor="middle" fill="#0f172a">notas.txt</text>
+<rect x="50" y="290" width="320" height="50" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="210" y="323" font-size="18" text-anchor="middle" fill="#0f172a">NOTAS.TXT</text>
+<rect x="50" y="360" width="320" height="50" fill="#dcfce7" stroke="#166534" stroke-width="2"/>
+<text x="210" y="393" font-size="18" text-anchor="middle" fill="#0f172a">grafico.svg</text>
+<line x1="370" y1="105" x2="560" y2="140" stroke="#0f172a" stroke-width="2"/>
+<line x1="370" y1="175" x2="560" y2="150" stroke="#0f172a" stroke-width="2"/>
+<line x1="370" y1="245" x2="560" y2="280" stroke="#0f172a" stroke-width="2"/>
+<line x1="370" y1="315" x2="560" y2="290" stroke="#0f172a" stroke-width="2"/>
+<line x1="370" y1="385" x2="560" y2="385" stroke="#0f172a" stroke-width="2"/>
+<rect x="560" y="110" width="390" height="70" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+<text x="755" y="140" font-size="18" text-anchor="middle" fill="#0f172a">clave: resultados.csv</text>
+<text x="755" y="166" font-size="17" text-anchor="middle" fill="#b91c1c">dos archivos, una clave: choque</text>
+<rect x="560" y="250" width="390" height="70" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+<text x="755" y="280" font-size="18" text-anchor="middle" fill="#0f172a">clave: notas.txt</text>
+<text x="755" y="306" font-size="17" text-anchor="middle" fill="#b91c1c">dos archivos, una clave: choque</text>
+<rect x="560" y="360" width="390" height="50" fill="#dcfce7" stroke="#166534" stroke-width="2"/>
+<text x="755" y="393" font-size="18" text-anchor="middle" fill="#0f172a">clave: grafico.svg (sin choque)</text>
+<rect x="50" y="450" width="900" height="80" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="500" y="483" font-size="18" text-anchor="middle" fill="#0f172a">La clave se calcula normalizando a NFC y pasando a minúsculas (casefold).</text>
+<text x="500" y="511" font-size="18" text-anchor="middle" fill="#0f172a">Dos nombres con la misma clave no pueden convivir en un volumen que no distingue mayúsculas.</text>
+</svg>

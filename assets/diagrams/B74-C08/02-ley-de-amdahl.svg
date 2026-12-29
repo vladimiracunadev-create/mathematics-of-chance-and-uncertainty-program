@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Ley de Amdahl: aceleración según los núcleos y la fracción serie</title>
+<desc>Dos curvas de aceleración para 1, 2, 4, 8, 16 y 64 núcleos. Con fracción serie 0,10 la aceleración vale 1,00, 1,82, 3,08, 4,71, 6,40 y 8,77 y su límite es 10. Con fracción serie 0,25 vale 1,00, 1,60, 2,29, 2,91, 3,37 y 3,82 y su límite es 4.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Más núcleos no vencen a la parte serie</text>
+<line x1="100" y1="440" x2="900" y2="440" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="80" x2="100" y2="440" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="80" x2="900" y2="80" stroke="#94a3b8" stroke-width="1" stroke-dasharray="8 6"/>
+<line x1="100" y1="260" x2="900" y2="260" stroke="#94a3b8" stroke-width="1" stroke-dasharray="8 6"/>
+<text x="92" y="86" font-size="16" text-anchor="end" fill="#0f172a">10</text>
+<text x="92" y="266" font-size="16" text-anchor="end" fill="#0f172a">5</text>
+<text x="92" y="446" font-size="16" text-anchor="end" fill="#0f172a">0</text>
+<polyline points="150,404 290,374 430,329 570,270 710,210 850,124" fill="none" stroke="#15803d" stroke-width="4"/>
+<polyline points="150,404 290,382 430,358 570,335 710,319 850,302" fill="none" stroke="#b45309" stroke-width="4"/>
+<circle cx="150" cy="404" r="7" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<circle cx="290" cy="374" r="7" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<circle cx="430" cy="329" r="7" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<circle cx="570" cy="270" r="7" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<circle cx="710" cy="210" r="7" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<circle cx="850" cy="124" r="7" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<circle cx="150" cy="404" r="7" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<circle cx="290" cy="382" r="7" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<circle cx="430" cy="358" r="7" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<circle cx="570" cy="335" r="7" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<circle cx="710" cy="319" r="7" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<circle cx="850" cy="302" r="7" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="150" y="470" font-size="16" text-anchor="middle" fill="#0f172a">1</text>
+<text x="290" y="470" font-size="16" text-anchor="middle" fill="#0f172a">2</text>
+<text x="430" y="470" font-size="16" text-anchor="middle" fill="#0f172a">4</text>
+<text x="570" y="470" font-size="16" text-anchor="middle" fill="#0f172a">8</text>
+<text x="710" y="470" font-size="16" text-anchor="middle" fill="#0f172a">16</text>
+<text x="850" y="470" font-size="16" text-anchor="middle" fill="#0f172a">64</text>
+<text x="500" y="500" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Número de núcleos</text>
+<rect x="130" y="95" width="330" height="60" fill="#ffffff" stroke="#15803d" stroke-width="2"/>
+<text x="295" y="120" font-size="16" text-anchor="middle" fill="#0f172a">Verde: fracción serie 0,10</text>
+<text x="295" y="142" font-size="16" text-anchor="middle" fill="#0f172a">con 64 núcleos: 8,77 (límite 10)</text>
+<rect x="130" y="170" width="330" height="60" fill="#ffffff" stroke="#b45309" stroke-width="2"/>
+<text x="295" y="195" font-size="16" text-anchor="middle" fill="#0f172a">Naranja: fracción serie 0,25</text>
+<text x="295" y="217" font-size="16" text-anchor="middle" fill="#0f172a">con 64 núcleos: 3,82 (límite 4)</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#475569">Aceleración = 1 / (s + (1 - s) / n); el eje horizontal no está a escala</text>
+</svg>

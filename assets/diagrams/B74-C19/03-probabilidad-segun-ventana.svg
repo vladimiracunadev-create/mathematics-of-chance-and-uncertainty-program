@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Probabilidad de uso de un secreto filtrado según la ventana de rotación</title>
+<desc>Gráfico de barras con cinco ventanas de rotación: 1 día 0,0100; 7 días 0,0676; 30 días 0,2592; 90 días 0,5934; 365 días 0,9740, con una tasa ficticia de un hallazgo cada cien días en promedio.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cuanto más tarda la rotación, más probable es el abuso</text>
+<line x1="120" y1="450" x2="940" y2="450" stroke="#334155" stroke-width="2"/>
+<line x1="120" y1="80" x2="120" y2="450" stroke="#334155" stroke-width="2"/>
+<text x="110" y="456" font-size="14" text-anchor="end" fill="#0f172a">0</text>
+<text x="110" y="265" font-size="14" text-anchor="end" fill="#0f172a">0,5</text>
+<text x="110" y="90" font-size="14" text-anchor="end" fill="#0f172a">1</text>
+<line x1="120" y1="265" x2="940" y2="265" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="120" y1="85" x2="940" y2="85" stroke="#cbd5e1" stroke-width="1"/>
+<rect x="160" y="446" width="100" height="4" fill="#3b82f6"/>
+<text x="210" y="436" font-size="16" text-anchor="middle" fill="#0f172a">0,0100</text>
+<text x="210" y="480" font-size="16" text-anchor="middle" fill="#0f172a">1 día</text>
+<rect x="320" y="425" width="100" height="25" fill="#3b82f6"/>
+<text x="370" y="415" font-size="16" text-anchor="middle" fill="#0f172a">0,0676</text>
+<text x="370" y="480" font-size="16" text-anchor="middle" fill="#0f172a">7 días</text>
+<rect x="480" y="355" width="100" height="95" fill="#3b82f6"/>
+<text x="530" y="345" font-size="16" text-anchor="middle" fill="#0f172a">0,2592</text>
+<text x="530" y="480" font-size="16" text-anchor="middle" fill="#0f172a">30 días</text>
+<rect x="640" y="233" width="100" height="217" fill="#f59e0b"/>
+<text x="690" y="223" font-size="16" text-anchor="middle" fill="#0f172a">0,5934</text>
+<text x="690" y="480" font-size="16" text-anchor="middle" fill="#0f172a">90 días</text>
+<rect x="800" y="95" width="100" height="355" fill="#ef4444"/>
+<text x="850" y="85" font-size="16" text-anchor="middle" fill="#0f172a">0,9740</text>
+<text x="850" y="480" font-size="16" text-anchor="middle" fill="#0f172a">365 días</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#475569">P(uso) = 1 - exp(-0,01 · días), con un hallazgo cada 100 días en promedio (valor ficticio)</text>
+</svg>

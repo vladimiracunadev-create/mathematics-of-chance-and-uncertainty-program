@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Un proceso padre lanza un proceso hijo con un entorno y recibe un código de salida</title>
+<desc>A la izquierda el proceso padre con el entorno MI_VAR igual a azar. Una flecha lo lleva al proceso hijo, que escribe una salida y termina con el código 3. Una flecha de vuelta devuelve salida y código al padre. Debajo, la regla: cero significa éxito.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un programa llama a otro y se entera de cómo terminó</text>
+<rect x="50" y="90" width="300" height="220" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="200" y="125" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Proceso padre</text>
+<text x="200" y="165" font-size="17" text-anchor="middle" fill="#0f172a">decide qué lanzar</text>
+<text x="200" y="195" font-size="17" text-anchor="middle" fill="#0f172a">y con qué entorno:</text>
+<rect x="85" y="220" width="230" height="50" fill="#ffffff" stroke="#0369a1" stroke-width="1.5"/>
+<text x="200" y="252" font-size="18" text-anchor="middle" fill="#0f172a">MI_VAR=azar</text>
+<rect x="650" y="90" width="300" height="220" fill="#dcfce7" stroke="#166534" stroke-width="2"/>
+<text x="800" y="125" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Proceso hijo</text>
+<text x="800" y="165" font-size="17" text-anchor="middle" fill="#0f172a">lee el entorno y escribe</text>
+<rect x="685" y="190" width="230" height="45" fill="#ffffff" stroke="#166534" stroke-width="1.5"/>
+<text x="800" y="220" font-size="18" text-anchor="middle" fill="#0f172a">salida: VAR=azar</text>
+<rect x="685" y="250" width="230" height="45" fill="#ffffff" stroke="#166534" stroke-width="1.5"/>
+<text x="800" y="280" font-size="18" text-anchor="middle" fill="#0f172a">termina con código 3</text>
+<line x1="350" y1="150" x2="640" y2="150" stroke="#0f172a" stroke-width="3"/>
+<polygon points="634,140 650,150 634,160" fill="#0f172a"/>
+<text x="500" y="138" font-size="17" text-anchor="middle" fill="#0f172a">lanza con entorno</text>
+<line x1="650" y1="250" x2="360" y2="250" stroke="#b91c1c" stroke-width="3"/>
+<polygon points="366,240 350,250 366,260" fill="#b91c1c"/>
+<text x="500" y="238" font-size="17" text-anchor="middle" fill="#b91c1c">salida y código</text>
+<rect x="50" y="350" width="900" height="170" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="500" y="385" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Convención de los códigos de salida</text>
+<text x="500" y="420" font-size="18" text-anchor="middle" fill="#166534">0 = terminó bien</text>
+<text x="500" y="450" font-size="18" text-anchor="middle" fill="#b91c1c">cualquier otro número = algo falló (el 3 del ejemplo es solo una elección)</text>
+<text x="500" y="485" font-size="17" text-anchor="middle" fill="#0f172a">Así una tubería automática decide si continúa o se detiene.</text>
+</svg>

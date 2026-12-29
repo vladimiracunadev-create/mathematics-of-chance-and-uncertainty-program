@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Tasa de aciertos de una caché LRU frente a la política óptima sin bypass</title>
+<desc>Barras agrupadas para capacidades de 2, 4, 8, 16 y 32 entradas con 40 claves de popularidad inversamente proporcional al rango. La LRU obtiene 0,169, 0,300, 0,485, 0,699 y 0,929; la política óptima que conoce el futuro obtiene 0,312, 0,511, 0,691, 0,851 y 0,974.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Tasa de aciertos según la capacidad de la caché</text>
+<rect x="320" y="56" width="22" height="22" fill="#2563eb"/>
+<text x="350" y="74" font-size="16" fill="#0f172a">LRU</text>
+<rect x="430" y="56" width="22" height="22" fill="#16a34a"/>
+<text x="460" y="74" font-size="16" fill="#0f172a">Óptima (conoce el futuro)</text>
+<line x1="100" y1="100" x2="100" y2="450" stroke="#475569" stroke-width="2"/>
+<line x1="100" y1="450" x2="940" y2="450" stroke="#475569" stroke-width="2"/>
+<text x="90" y="456" font-size="16" text-anchor="end" fill="#334155">0</text>
+<text x="90" y="280" font-size="16" text-anchor="end" fill="#334155">0,5</text>
+<text x="90" y="110" font-size="16" text-anchor="end" fill="#334155">1,0</text>
+<rect x="165" y="393" width="40" height="57" fill="#2563eb"/>
+<rect x="210" y="344" width="40" height="106" fill="#16a34a"/>
+<text x="185" y="386" font-size="15" text-anchor="middle" fill="#0f172a">0,169</text>
+<text x="230" y="337" font-size="15" text-anchor="middle" fill="#0f172a">0,312</text>
+<rect x="325" y="348" width="40" height="102" fill="#2563eb"/>
+<rect x="370" y="276" width="40" height="174" fill="#16a34a"/>
+<text x="345" y="341" font-size="15" text-anchor="middle" fill="#0f172a">0,300</text>
+<text x="390" y="269" font-size="15" text-anchor="middle" fill="#0f172a">0,511</text>
+<rect x="485" y="285" width="40" height="165" fill="#2563eb"/>
+<rect x="530" y="215" width="40" height="235" fill="#16a34a"/>
+<text x="505" y="278" font-size="15" text-anchor="middle" fill="#0f172a">0,485</text>
+<text x="550" y="208" font-size="15" text-anchor="middle" fill="#0f172a">0,691</text>
+<rect x="645" y="212" width="40" height="238" fill="#2563eb"/>
+<rect x="690" y="161" width="40" height="289" fill="#16a34a"/>
+<text x="665" y="205" font-size="15" text-anchor="middle" fill="#0f172a">0,699</text>
+<text x="710" y="154" font-size="15" text-anchor="middle" fill="#0f172a">0,851</text>
+<rect x="805" y="134" width="40" height="316" fill="#2563eb"/>
+<rect x="850" y="119" width="40" height="331" fill="#16a34a"/>
+<text x="825" y="127" font-size="15" text-anchor="middle" fill="#0f172a">0,929</text>
+<text x="870" y="112" font-size="15" text-anchor="middle" fill="#0f172a">0,974</text>
+<text x="207" y="476" font-size="16" text-anchor="middle" fill="#0f172a">2 entradas</text>
+<text x="367" y="476" font-size="16" text-anchor="middle" fill="#0f172a">4 entradas</text>
+<text x="527" y="476" font-size="16" text-anchor="middle" fill="#0f172a">8 entradas</text>
+<text x="687" y="476" font-size="16" text-anchor="middle" fill="#0f172a">16 entradas</text>
+<text x="847" y="476" font-size="16" text-anchor="middle" fill="#0f172a">32 entradas</text>
+<rect x="60" y="494" width="880" height="48" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.5"/>
+<text x="500" y="525" font-size="17" text-anchor="middle" fill="#0f172a">Doblar la capacidad ayuda mucho al principio y cada vez menos hacia el final.</text>
+</svg>

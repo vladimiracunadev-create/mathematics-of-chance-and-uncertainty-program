@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Capas de una imagen y reutilización de la caché al cambiar el código o los requisitos</title>
+<desc>Tres columnas de cinco capas cada una. En la primera construcción las cinco se crean. Al cambiar el código se reutilizan tres capas y se rehacen dos. Al cambiar los requisitos se reutiliza una capa y se rehacen cuatro.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un cambio invalida su capa y todas las siguientes</text>
+<text x="190" y="82" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">Primera construcción</text>
+<text x="530" y="82" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">Cambia el código</text>
+<text x="850" y="82" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">Cambian los requisitos</text>
+<rect x="30" y="95" width="320" height="52" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="190" y="128" font-size="17" text-anchor="middle" fill="#0f172a">1 FROM base (nueva)</text>
+<rect x="30" y="152" width="320" height="52" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="190" y="185" font-size="17" text-anchor="middle" fill="#0f172a">2 COPY requisitos (nueva)</text>
+<rect x="30" y="209" width="320" height="52" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="190" y="242" font-size="17" text-anchor="middle" fill="#0f172a">3 RUN instalar (nueva)</text>
+<rect x="30" y="266" width="320" height="52" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="190" y="299" font-size="17" text-anchor="middle" fill="#0f172a">4 COPY código (nueva)</text>
+<rect x="30" y="323" width="320" height="52" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="190" y="356" font-size="17" text-anchor="middle" fill="#0f172a">5 CMD (nueva)</text>
+<rect x="370" y="95" width="320" height="52" fill="#dcfce7" stroke="#166534" stroke-width="2"/>
+<text x="530" y="128" font-size="17" text-anchor="middle" fill="#0f172a">1 reutilizada</text>
+<rect x="370" y="152" width="320" height="52" fill="#dcfce7" stroke="#166534" stroke-width="2"/>
+<text x="530" y="185" font-size="17" text-anchor="middle" fill="#0f172a">2 reutilizada</text>
+<rect x="370" y="209" width="320" height="52" fill="#dcfce7" stroke="#166534" stroke-width="2"/>
+<text x="530" y="242" font-size="17" text-anchor="middle" fill="#0f172a">3 reutilizada</text>
+<rect x="370" y="266" width="320" height="52" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+<text x="530" y="299" font-size="17" text-anchor="middle" fill="#0f172a">4 se rehace</text>
+<rect x="370" y="323" width="320" height="52" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+<text x="530" y="356" font-size="17" text-anchor="middle" fill="#0f172a">5 se rehace</text>
+<rect x="710" y="95" width="260" height="52" fill="#dcfce7" stroke="#166534" stroke-width="2"/>
+<text x="840" y="128" font-size="17" text-anchor="middle" fill="#0f172a">1 reutilizada</text>
+<rect x="710" y="152" width="260" height="52" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+<text x="840" y="185" font-size="17" text-anchor="middle" fill="#0f172a">2 se rehace</text>
+<rect x="710" y="209" width="260" height="52" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+<text x="840" y="242" font-size="17" text-anchor="middle" fill="#0f172a">3 se rehace</text>
+<rect x="710" y="266" width="260" height="52" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+<text x="840" y="299" font-size="17" text-anchor="middle" fill="#0f172a">4 se rehace</text>
+<rect x="710" y="323" width="260" height="52" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+<text x="840" y="356" font-size="17" text-anchor="middle" fill="#0f172a">5 se rehace</text>
+<rect x="30" y="405" width="940" height="125" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="500" y="440" font-size="18" text-anchor="middle" fill="#0f172a">Cada capa se identifica por la huella de la capa anterior, la instrucción y el contenido copiado.</text>
+<text x="500" y="470" font-size="18" text-anchor="middle" fill="#0f172a">Si una huella cambia, todas las posteriores cambian también.</text>
+<text x="500" y="500" font-size="18" text-anchor="middle" fill="#166534">Regla: lo que cambia poco va primero; lo que cambia mucho, al final.</text>
+</svg>

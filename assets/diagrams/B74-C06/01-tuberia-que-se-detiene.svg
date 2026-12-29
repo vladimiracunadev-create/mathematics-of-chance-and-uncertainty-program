@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Una tubería de integración continua que se detiene en la primera etapa que falla</title>
+<desc>Dos filas de cuatro etapas: instalar, estilo, pruebas e informe. En la fila superior todas terminan bien con código 0. En la inferior la etapa de estilo falla y las etapas de pruebas e informe se omiten, con código de salida 1.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Etapas en orden, y parar en la primera falla</text>
+<text x="50" y="90" font-size="20" fill="#166534" font-weight="bold">Sin fallos: código de salida 0</text>
+<rect x="50" y="105" width="190" height="80" fill="#dcfce7" stroke="#166534" stroke-width="2"/>
+<text x="145" y="142" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">instalar</text>
+<text x="145" y="168" font-size="17" text-anchor="middle" fill="#166534">ok</text>
+<rect x="290" y="105" width="190" height="80" fill="#dcfce7" stroke="#166534" stroke-width="2"/>
+<text x="385" y="142" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">estilo</text>
+<text x="385" y="168" font-size="17" text-anchor="middle" fill="#166534">ok</text>
+<rect x="530" y="105" width="190" height="80" fill="#dcfce7" stroke="#166534" stroke-width="2"/>
+<text x="625" y="142" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">pruebas</text>
+<text x="625" y="168" font-size="17" text-anchor="middle" fill="#166534">ok</text>
+<rect x="770" y="105" width="180" height="80" fill="#dcfce7" stroke="#166534" stroke-width="2"/>
+<text x="860" y="142" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">informe</text>
+<text x="860" y="168" font-size="17" text-anchor="middle" fill="#166534">ok</text>
+<line x1="240" y1="145" x2="284" y2="145" stroke="#0f172a" stroke-width="3"/>
+<polygon points="280,137 292,145 280,153" fill="#0f172a"/>
+<line x1="480" y1="145" x2="524" y2="145" stroke="#0f172a" stroke-width="3"/>
+<polygon points="520,137 532,145 520,153" fill="#0f172a"/>
+<line x1="720" y1="145" x2="764" y2="145" stroke="#0f172a" stroke-width="3"/>
+<polygon points="760,137 772,145 760,153" fill="#0f172a"/>
+<text x="50" y="270" font-size="20" fill="#b91c1c" font-weight="bold">Falla el estilo: código de salida 1</text>
+<rect x="50" y="285" width="190" height="80" fill="#dcfce7" stroke="#166534" stroke-width="2"/>
+<text x="145" y="322" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">instalar</text>
+<text x="145" y="348" font-size="17" text-anchor="middle" fill="#166534">ok</text>
+<rect x="290" y="285" width="190" height="80" fill="#fee2e2" stroke="#b91c1c" stroke-width="3"/>
+<text x="385" y="322" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">estilo</text>
+<text x="385" y="348" font-size="17" text-anchor="middle" fill="#b91c1c">FALLA</text>
+<rect x="530" y="285" width="190" height="80" fill="#e2e8f0" stroke="#94a3b8" stroke-width="2" stroke-dasharray="8 5"/>
+<text x="625" y="322" font-size="19" text-anchor="middle" fill="#475569" font-weight="bold">pruebas</text>
+<text x="625" y="348" font-size="17" text-anchor="middle" fill="#475569">se omite</text>
+<rect x="770" y="285" width="180" height="80" fill="#e2e8f0" stroke="#94a3b8" stroke-width="2" stroke-dasharray="8 5"/>
+<text x="860" y="322" font-size="19" text-anchor="middle" fill="#475569" font-weight="bold">informe</text>
+<text x="860" y="348" font-size="17" text-anchor="middle" fill="#475569">se omite</text>
+<line x1="240" y1="325" x2="284" y2="325" stroke="#0f172a" stroke-width="3"/>
+<polygon points="280,317 292,325 280,333" fill="#0f172a"/>
+<rect x="50" y="410" width="900" height="115" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="500" y="445" font-size="18" text-anchor="middle" fill="#0f172a">Las etapas baratas van antes que las caras: un fallo barato evita pagar las demás.</text>
+<text x="500" y="475" font-size="18" text-anchor="middle" fill="#0f172a">El código de salida de la tubería es el del primer paso que falló.</text>
+<text x="500" y="505" font-size="18" text-anchor="middle" fill="#0f172a">Nadie debería publicar un resultado de una tubería en rojo.</text>
+</svg>

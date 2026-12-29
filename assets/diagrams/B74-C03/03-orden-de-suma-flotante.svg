@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>El orden de una suma en coma flotante cambia el resultado</title>
+<desc>Tres columnas: sumar los valores 1e16, 1, menos 1e16 y 1 en ese orden da 1.0; reordenar a 1e16, menos 1e16, 1 y 1 da 2.0; la suma exacta con fsum da 2.0. Una nota explica que cerca de 1e16 los decimales de doble precisión están separados de dos en dos.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La suma no es asociativa en coma flotante</text>
+<rect x="50" y="80" width="280" height="220" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+<text x="190" y="115" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">Orden original</text>
+<text x="190" y="150" font-size="17" text-anchor="middle" fill="#0f172a">1e16 + 1 + (-1e16) + 1</text>
+<text x="190" y="190" font-size="17" text-anchor="middle" fill="#0f172a">1e16 + 1 se redondea a 1e16</text>
+<text x="190" y="240" font-size="34" text-anchor="middle" fill="#b91c1c" font-weight="bold">1.0</text>
+<rect x="360" y="80" width="280" height="220" fill="#dcfce7" stroke="#166534" stroke-width="2"/>
+<text x="500" y="115" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">Orden cambiado</text>
+<text x="500" y="150" font-size="17" text-anchor="middle" fill="#0f172a">1e16 + (-1e16) + 1 + 1</text>
+<text x="500" y="190" font-size="17" text-anchor="middle" fill="#0f172a">primero se cancelan los grandes</text>
+<text x="500" y="240" font-size="34" text-anchor="middle" fill="#166534" font-weight="bold">2.0</text>
+<rect x="670" y="80" width="280" height="220" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="810" y="115" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">Suma exacta (fsum)</text>
+<text x="810" y="150" font-size="17" text-anchor="middle" fill="#0f172a">compensa los redondeos</text>
+<text x="810" y="190" font-size="17" text-anchor="middle" fill="#0f172a">el orden ya no importa</text>
+<text x="810" y="240" font-size="34" text-anchor="middle" fill="#0369a1" font-weight="bold">2.0</text>
+<rect x="50" y="340" width="900" height="170" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="500" y="375" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">Por qué importa entre máquinas</text>
+<text x="500" y="410" font-size="18" text-anchor="middle" fill="#0f172a">Cerca de 1e16 los números de doble precisión están separados de 2 en 2.</text>
+<text x="500" y="440" font-size="18" text-anchor="middle" fill="#0f172a">Un compilador o una biblioteca que reordene una suma puede cambiar el resultado.</text>
+<text x="500" y="470" font-size="18" text-anchor="middle" fill="#0f172a">Se fija el orden, se usa una suma compensada o se tolera una diferencia pequeña.</text>
+</svg>

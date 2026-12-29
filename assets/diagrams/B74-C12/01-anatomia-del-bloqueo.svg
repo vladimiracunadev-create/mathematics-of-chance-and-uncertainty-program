@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Anatomía de un archivo de bloqueo sintético</title>
+<desc>Una tabla con cuatro paquetes del proyecto sintético: aleatoria 1.5, graficos 1.1, numeria 1.9 y simula 0.9, cada uno con el comienzo de su huella SHA-256. Tres anotaciones a la derecha explican que la versión es exacta, que la huella verifica el contenido y que el archivo incluye también las dependencias transitivas.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un archivo de bloqueo fija versión y contenido</text>
+<rect x="30" y="75" width="560" height="50" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="60" y="108" font-size="18" fill="#0f172a" font-weight="bold">Paquete</text>
+<text x="240" y="108" font-size="18" fill="#0f172a" font-weight="bold">Versión</text>
+<text x="380" y="108" font-size="18" fill="#0f172a" font-weight="bold">Huella SHA-256 (inicio)</text>
+<rect x="30" y="125" width="560" height="60" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="60" y="162" font-size="18" fill="#0f172a">aleatoria</text>
+<text x="240" y="162" font-size="18" fill="#0f172a">1.5</text>
+<text x="380" y="162" font-size="18" fill="#0f172a">e4ef3fcafdf2…</text>
+<rect x="30" y="185" width="560" height="60" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="60" y="222" font-size="18" fill="#0f172a">graficos</text>
+<text x="240" y="222" font-size="18" fill="#0f172a">1.1</text>
+<text x="380" y="222" font-size="18" fill="#0f172a">c3dcd73aac9b…</text>
+<rect x="30" y="245" width="560" height="60" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="60" y="282" font-size="18" fill="#0f172a">numeria</text>
+<text x="240" y="282" font-size="18" fill="#0f172a">1.9</text>
+<text x="380" y="282" font-size="18" fill="#0f172a">80e7422b21b4…</text>
+<rect x="30" y="305" width="560" height="60" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="60" y="342" font-size="18" fill="#0f172a">simula</text>
+<text x="240" y="342" font-size="18" fill="#0f172a">0.9</text>
+<text x="380" y="342" font-size="18" fill="#0f172a">fad395a3ba95…</text>
+<text x="310" y="395" font-size="16" text-anchor="middle" fill="#475569">La fila roja es el artefacto alterado en el laboratorio:</text>
+<text x="310" y="418" font-size="16" text-anchor="middle" fill="#475569">un byte de más basta para que no coincida la huella</text>
+<rect x="620" y="75" width="350" height="130" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="795" y="105" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Versión exacta</text>
+<text x="795" y="135" font-size="16" text-anchor="middle" fill="#0f172a">No un rango: una sola versión</text>
+<text x="795" y="158" font-size="16" text-anchor="middle" fill="#0f172a">por paquete, elegida por el</text>
+<text x="795" y="181" font-size="16" text-anchor="middle" fill="#0f172a">resolutor y guardada</text>
+<rect x="620" y="225" width="350" height="130" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="795" y="255" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Huella del contenido</text>
+<text x="795" y="285" font-size="16" text-anchor="middle" fill="#0f172a">Comprueba que lo descargado</text>
+<text x="795" y="308" font-size="16" text-anchor="middle" fill="#0f172a">es lo que se resolvió, aunque</text>
+<text x="795" y="331" font-size="16" text-anchor="middle" fill="#0f172a">cambie el servidor</text>
+<rect x="620" y="375" width="350" height="130" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="795" y="405" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Transitivas incluidas</text>
+<text x="795" y="435" font-size="16" text-anchor="middle" fill="#0f172a">Aleatoria y numeria no las</text>
+<text x="795" y="458" font-size="16" text-anchor="middle" fill="#0f172a">declaró el proyecto, pero</text>
+<text x="795" y="481" font-size="16" text-anchor="middle" fill="#0f172a">también quedan fijadas</text>
+<text x="310" y="470" font-size="16" text-anchor="middle" fill="#0f172a">El archivo completo del laboratorio</text>
+<text x="310" y="493" font-size="16" text-anchor="middle" fill="#0f172a">tiene 25 líneas y su propia huella</text>
+</svg>

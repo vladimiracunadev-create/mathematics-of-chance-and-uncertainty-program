@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Un límite de memoria de 512 MB y tres tareas de 300, 150 y 100 MB</title>
+<desc>Una barra de 512 MB se llena con la simulación de 300 MB y el informe de 150 MB hasta 450 MB. La prueba de 100 MB no cabe y le faltarían 38 MB.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un contenedor puede tener un tope de memoria</text>
+<text x="50" y="95" font-size="19" fill="#0f172a" font-weight="bold">Límite: 512 MB (ficticio). Escala: 100 px = 60 MB, aprox.</text>
+<rect x="50" y="115" width="860" height="70" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
+<rect x="50" y="115" width="506" height="70" fill="#dcfce7" stroke="#166534" stroke-width="2"/>
+<text x="303" y="157" font-size="19" text-anchor="middle" fill="#0f172a">simulación 300 MB</text>
+<rect x="556" y="115" width="253" height="70" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="682" y="157" font-size="19" text-anchor="middle" fill="#0f172a">informe 150</text>
+<text x="809" y="215" font-size="17" text-anchor="middle" fill="#0f172a">en uso: 450 MB</text>
+<text x="50" y="250" font-size="19" fill="#0f172a" font-weight="bold">Llega la prueba de 100 MB</text>
+<rect x="809" y="270" width="169" height="70" fill="#fee2e2" stroke="#b91c1c" stroke-width="3" stroke-dasharray="8 5"/>
+<text x="893" y="312" font-size="18" text-anchor="middle" fill="#0f172a">prueba 100</text>
+<line x1="910" y1="195" x2="910" y2="360" stroke="#0f172a" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="900" y="385" font-size="17" text-anchor="end" fill="#0f172a">tope 512 MB</text>
+<text x="500" y="440" font-size="19" text-anchor="middle" fill="#b91c1c" font-weight="bold">450 + 100 = 550 MB, que supera 512 en 38 MB</text>
+<rect x="50" y="465" width="900" height="75" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="500" y="497" font-size="18" text-anchor="middle" fill="#0f172a">El motor puede detener el proceso que sobrepasa su tope.</text>
+<text x="500" y="525" font-size="18" text-anchor="middle" fill="#0f172a">Solución: ejecutar la prueba aparte, ampliar el tope o reducir el trabajo.</text>
+</svg>

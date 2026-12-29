@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Orden de las capas de una imagen y reutilización de la caché</title>
+<desc>Dos pilas de cuatro capas. A la izquierda, con las dependencias antes del código, cambiar el código obliga a rehacer solo dos capas y cuesta 13 segundos. A la derecha, con el código antes de las dependencias, se rehacen tres capas y cuesta 73 segundos.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Una línea de código cambia: ¿qué se reconstruye?</text>
+<text x="270" y="82" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">Dependencias antes del código</text>
+<text x="730" y="82" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">Código antes de las dependencias</text>
+<rect x="100" y="100" width="340" height="60" fill="#bbf7d0" stroke="#166534" stroke-width="2"/>
+<text x="270" y="137" font-size="17" text-anchor="middle" fill="#0f172a">1 BASE (reutilizada)</text>
+<rect x="100" y="170" width="340" height="60" fill="#bbf7d0" stroke="#166534" stroke-width="2"/>
+<text x="270" y="207" font-size="17" text-anchor="middle" fill="#0f172a">2 DEPS (reutilizada, 60 s ahorrados)</text>
+<rect x="100" y="240" width="340" height="60" fill="#fed7aa" stroke="#c2410c" stroke-width="2"/>
+<text x="270" y="277" font-size="17" text-anchor="middle" fill="#0f172a">3 CODE (cambió, 3 s)</text>
+<rect x="100" y="310" width="340" height="60" fill="#fed7aa" stroke="#c2410c" stroke-width="2"/>
+<text x="270" y="347" font-size="17" text-anchor="middle" fill="#0f172a">4 RUN (se rehace, 10 s)</text>
+<rect x="560" y="100" width="340" height="60" fill="#bbf7d0" stroke="#166534" stroke-width="2"/>
+<text x="730" y="137" font-size="17" text-anchor="middle" fill="#0f172a">1 BASE (reutilizada)</text>
+<rect x="560" y="170" width="340" height="60" fill="#fecaca" stroke="#b91c1c" stroke-width="2"/>
+<text x="730" y="207" font-size="17" text-anchor="middle" fill="#0f172a">2 CODE (cambió, 3 s)</text>
+<rect x="560" y="240" width="340" height="60" fill="#fed7aa" stroke="#c2410c" stroke-width="2"/>
+<text x="730" y="277" font-size="17" text-anchor="middle" fill="#0f172a">3 DEPS (se rehace, 60 s)</text>
+<rect x="560" y="310" width="340" height="60" fill="#fed7aa" stroke="#c2410c" stroke-width="2"/>
+<text x="730" y="347" font-size="17" text-anchor="middle" fill="#0f172a">4 RUN (se rehace, 10 s)</text>
+<rect x="100" y="400" width="340" height="56" fill="#ffffff" stroke="#166534" stroke-width="2"/>
+<text x="270" y="435" font-size="20" text-anchor="middle" fill="#166534" font-weight="bold">Total: 13 s, 2 capas</text>
+<rect x="560" y="400" width="340" height="56" fill="#ffffff" stroke="#b91c1c" stroke-width="2"/>
+<text x="730" y="435" font-size="20" text-anchor="middle" fill="#b91c1c" font-weight="bold">Total: 73 s, 3 capas</text>
+<rect x="60" y="480" width="880" height="56" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.5"/>
+<text x="500" y="514" font-size="17" text-anchor="middle" fill="#0f172a">Una capa nueva invalida todas las que van encima: pon arriba lo que cambia más a menudo.</text>
+</svg>

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>De las fuentes al sitio estático publicado</title>
+<desc>Cuatro cajas encadenadas con flechas: fuentes en texto, construcción determinista, carpeta de archivos con manifiesto de huellas y publicación en un servidor de archivos. Debajo, dos cajas explican que la construcción debe ser repetible y que la comprobación de enlaces ocurre antes de publicar.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un sitio estático es el resultado de una construcción</text>
+<rect x="30" y="90" width="205" height="170" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="132" y="125" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Fuentes</text>
+<text x="132" y="160" font-size="16" text-anchor="middle" fill="#0f172a">Texto, datos</text>
+<text x="132" y="183" font-size="16" text-anchor="middle" fill="#0f172a">y plantillas bajo</text>
+<text x="132" y="206" font-size="16" text-anchor="middle" fill="#0f172a">control de versiones</text>
+<text x="132" y="240" font-size="16" text-anchor="middle" fill="#475569">8 lecciones</text>
+<rect x="270" y="90" width="205" height="170" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="372" y="125" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Construcción</text>
+<text x="372" y="160" font-size="16" text-anchor="middle" fill="#0f172a">Un programa genera</text>
+<text x="372" y="183" font-size="16" text-anchor="middle" fill="#0f172a">las páginas siempre</text>
+<text x="372" y="206" font-size="16" text-anchor="middle" fill="#0f172a">igual</text>
+<text x="372" y="240" font-size="16" text-anchor="middle" fill="#475569">sin marca de hora</text>
+<rect x="510" y="90" width="205" height="170" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="612" y="125" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Carpeta</text>
+<text x="612" y="160" font-size="16" text-anchor="middle" fill="#0f172a">10 archivos y un</text>
+<text x="612" y="183" font-size="16" text-anchor="middle" fill="#0f172a">manifiesto de</text>
+<text x="612" y="206" font-size="16" text-anchor="middle" fill="#0f172a">huellas</text>
+<text x="612" y="240" font-size="16" text-anchor="middle" fill="#475569">19079 bytes</text>
+<rect x="750" y="90" width="220" height="170" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="860" y="125" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Publicación</text>
+<text x="860" y="160" font-size="16" text-anchor="middle" fill="#0f172a">Un servidor de</text>
+<text x="860" y="183" font-size="16" text-anchor="middle" fill="#0f172a">archivos entrega</text>
+<text x="860" y="206" font-size="16" text-anchor="middle" fill="#0f172a">lo que hay, sin</text>
+<text x="860" y="229" font-size="16" text-anchor="middle" fill="#0f172a">ejecutar código</text>
+<line x1="235" y1="175" x2="260" y2="175" stroke="#334155" stroke-width="3"/>
+<polygon points="270,175 255,167 255,183" fill="#334155"/>
+<line x1="475" y1="175" x2="500" y2="175" stroke="#334155" stroke-width="3"/>
+<polygon points="510,175 495,167 495,183" fill="#334155"/>
+<line x1="715" y1="175" x2="740" y2="175" stroke="#334155" stroke-width="3"/>
+<polygon points="750,175 735,167 735,183" fill="#334155"/>
+<rect x="30" y="300" width="470" height="210" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="265" y="335" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Construcción repetible</text>
+<text x="265" y="370" font-size="16" text-anchor="middle" fill="#0f172a">Dos construcciones de la misma fuente</text>
+<text x="265" y="393" font-size="16" text-anchor="middle" fill="#0f172a">dan el mismo manifiesto. Con una marca</text>
+<text x="265" y="416" font-size="16" text-anchor="middle" fill="#0f172a">de hora en cada página, 8 de 10 archivos</text>
+<text x="265" y="439" font-size="16" text-anchor="middle" fill="#0f172a">cambian entre dos construcciones.</text>
+<text x="265" y="480" font-size="16" text-anchor="middle" fill="#475569">La repetibilidad se mide, no se supone</text>
+<rect x="520" y="300" width="450" height="210" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="745" y="335" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Comprobar antes de publicar</text>
+<text x="745" y="370" font-size="16" text-anchor="middle" fill="#0f172a">Un programa recorre los enlaces</text>
+<text x="745" y="393" font-size="16" text-anchor="middle" fill="#0f172a">internos. En el sitio sano no hay</text>
+<text x="745" y="416" font-size="16" text-anchor="middle" fill="#0f172a">ninguno roto; con un error plantado</text>
+<text x="745" y="439" font-size="16" text-anchor="middle" fill="#0f172a">aparece leccion-3 hacia leccion-99.</text>
+<text x="745" y="480" font-size="16" text-anchor="middle" fill="#475569">Si falla, no se publica</text>
+</svg>

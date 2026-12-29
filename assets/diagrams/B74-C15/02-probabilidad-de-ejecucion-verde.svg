@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Probabilidad de una ejecución completamente verde según el número de trabajos</title>
+<desc>Barras verticales para 1, 6, 12 y 48 trabajos, cada uno con probabilidad de fallo aleatorio de 0,02: las probabilidades de que todo salga verde son 0,980, 0,886, 0,785 y 0,379.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Muchos trabajos, aunque cada uno sea fiable</text>
+<text x="500" y="66" font-size="16" text-anchor="middle" fill="#334155">P(verde) = 0,98 elevado al número de trabajos (fallos independientes)</text>
+<line x1="120" y1="90" x2="120" y2="450" stroke="#475569" stroke-width="2"/>
+<line x1="120" y1="450" x2="920" y2="450" stroke="#475569" stroke-width="2"/>
+<text x="110" y="456" font-size="16" text-anchor="end" fill="#334155">0</text>
+<text x="110" y="276" font-size="16" text-anchor="end" fill="#334155">0,5</text>
+<text x="110" y="96" font-size="16" text-anchor="end" fill="#334155">1,0</text>
+<line x1="120" y1="270" x2="920" y2="270" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="6 6"/>
+<rect x="170" y="97" width="120" height="353" fill="#16a34a"/>
+<text x="230" y="87" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">0,980</text>
+<rect x="370" y="131" width="120" height="319" fill="#65a30d"/>
+<text x="430" y="121" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">0,886</text>
+<rect x="570" y="167" width="120" height="283" fill="#d97706"/>
+<text x="630" y="157" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">0,785</text>
+<rect x="770" y="313" width="120" height="137" fill="#dc2626"/>
+<text x="830" y="303" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">0,379</text>
+<text x="230" y="478" font-size="17" text-anchor="middle" fill="#0f172a">1 trabajo</text>
+<text x="430" y="478" font-size="17" text-anchor="middle" fill="#0f172a">6 trabajos</text>
+<text x="630" y="478" font-size="17" text-anchor="middle" fill="#0f172a">12 trabajos</text>
+<text x="830" y="478" font-size="17" text-anchor="middle" fill="#0f172a">48 trabajos</text>
+<rect x="60" y="494" width="880" height="48" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.5"/>
+<text x="500" y="525" font-size="17" text-anchor="middle" fill="#0f172a">Con 48 trabajos, más de seis de cada diez ejecuciones fallan sin que el código tenga error.</text>
+</svg>

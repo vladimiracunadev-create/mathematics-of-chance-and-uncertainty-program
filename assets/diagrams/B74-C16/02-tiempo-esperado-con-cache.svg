@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Tiempo esperado de construcción según la tasa de aciertos de la caché</title>
+<desc>Gráfica del tiempo esperado frente a la tasa de aciertos h. Una recta baja de 195 segundos con h igual a 0 hasta 20 segundos con h igual a 1. Una recta horizontal marca 180 segundos sin caché. Se cruzan en h igual a 0,0857.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Una caché solo compensa si acierta lo bastante</text>
+<text x="500" y="66" font-size="16" text-anchor="middle" fill="#334155">T(h) = h × 20 + (1 − h) × 195 segundos; sin caché, 180 segundos</text>
+<line x1="100" y1="90" x2="100" y2="460" stroke="#475569" stroke-width="2"/>
+<line x1="100" y1="460" x2="920" y2="460" stroke="#475569" stroke-width="2"/>
+<line x1="100" y1="136" x2="900" y2="136" stroke="#0369a1" stroke-width="4"/>
+<line x1="100" y1="109" x2="900" y2="424" stroke="#c2410c" stroke-width="4"/>
+<line x1="169" y1="136" x2="169" y2="460" stroke="#0f172a" stroke-width="2" stroke-dasharray="8 6"/>
+<circle cx="169" cy="136" r="7" fill="#0f172a"/>
+<text x="400" y="124" font-size="17" fill="#0369a1" font-weight="bold">Sin caché: 180 s</text>
+<text x="450" y="330" font-size="17" fill="#c2410c" font-weight="bold">Con caché</text>
+<text x="185" y="440" font-size="16" fill="#0f172a">h = 0,0857: equilibrio</text>
+<text x="100" y="486" font-size="16" text-anchor="middle" fill="#334155">0</text>
+<text x="500" y="486" font-size="16" text-anchor="middle" fill="#334155">0,5</text>
+<text x="900" y="486" font-size="16" text-anchor="middle" fill="#334155">1</text>
+<text x="90" y="465" font-size="16" text-anchor="end" fill="#334155">0 s</text>
+<text x="90" y="141" font-size="16" text-anchor="end" fill="#334155">180</text>
+<text x="90" y="100" font-size="16" text-anchor="end" fill="#334155">200</text>
+<text x="500" y="520" font-size="17" text-anchor="middle" fill="#0f172a">Tasa de aciertos h</text>
+</svg>

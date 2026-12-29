@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Las tres señales de observabilidad: métricas, registros y trazas</title>
+<desc>Tres columnas. Las métricas son números agregados en el tiempo y responden cuánto y con qué ritmo. Los registros son eventos individuales y responden qué ocurrió exactamente. Las trazas siguen una petición por varios componentes y responden dónde se fue el tiempo. Debajo, una flecha indica el recorrido habitual de la investigación.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Tres señales, tres preguntas distintas</text>
+<rect x="40" y="80" width="280" height="330" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="180" y="115" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Métricas</text>
+<text x="180" y="150" font-size="16" text-anchor="middle" fill="#0f172a">Números agregados</text>
+<text x="180" y="175" font-size="16" text-anchor="middle" fill="#0f172a">en el tiempo</text>
+<text x="180" y="215" font-size="16" text-anchor="middle" fill="#475569">Ejemplos:</text>
+<text x="180" y="240" font-size="16" text-anchor="middle" fill="#0f172a">tasa de error</text>
+<text x="180" y="265" font-size="16" text-anchor="middle" fill="#0f172a">percentil 99 de latencia</text>
+<text x="180" y="290" font-size="16" text-anchor="middle" fill="#0f172a">memoria usada</text>
+<text x="180" y="335" font-size="16" text-anchor="middle" fill="#475569">Barata y fácil de alertar</text>
+<text x="180" y="360" font-size="16" text-anchor="middle" fill="#475569">pero sin detalle</text>
+<text x="180" y="395" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">¿Cuánto y qué ritmo?</text>
+<rect x="360" y="80" width="280" height="330" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="500" y="115" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Registros</text>
+<text x="500" y="150" font-size="16" text-anchor="middle" fill="#0f172a">Un evento por línea,</text>
+<text x="500" y="175" font-size="16" text-anchor="middle" fill="#0f172a">con su contexto</text>
+<text x="500" y="215" font-size="16" text-anchor="middle" fill="#475569">Ejemplos:</text>
+<text x="500" y="240" font-size="16" text-anchor="middle" fill="#0f172a">línea JSON por petición</text>
+<text x="500" y="265" font-size="16" text-anchor="middle" fill="#0f172a">mensaje de excepción</text>
+<text x="500" y="290" font-size="16" text-anchor="middle" fill="#0f172a">cambio de configuración</text>
+<text x="500" y="335" font-size="16" text-anchor="middle" fill="#475569">Rico en detalle pero</text>
+<text x="500" y="360" font-size="16" text-anchor="middle" fill="#475569">voluminoso</text>
+<text x="500" y="395" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">¿Qué ocurrió exactamente?</text>
+<rect x="680" y="80" width="280" height="330" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="820" y="115" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Trazas</text>
+<text x="820" y="150" font-size="16" text-anchor="middle" fill="#0f172a">El camino de una petición</text>
+<text x="820" y="175" font-size="16" text-anchor="middle" fill="#0f172a">por varios componentes</text>
+<text x="820" y="215" font-size="16" text-anchor="middle" fill="#475569">Ejemplos:</text>
+<text x="820" y="240" font-size="16" text-anchor="middle" fill="#0f172a">tramos con duración</text>
+<text x="820" y="265" font-size="16" text-anchor="middle" fill="#0f172a">identificador compartido</text>
+<text x="820" y="290" font-size="16" text-anchor="middle" fill="#0f172a">cadena padre e hijo</text>
+<text x="820" y="335" font-size="16" text-anchor="middle" fill="#475569">Suele muestrearse porque</text>
+<text x="820" y="360" font-size="16" text-anchor="middle" fill="#475569">guardar todas cuesta mucho</text>
+<text x="820" y="395" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">¿Dónde se fue el tiempo?</text>
+<rect x="40" y="440" width="920" height="90" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="475" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Recorrido habitual de una investigación</text>
+<text x="500" y="508" font-size="16" text-anchor="middle" fill="#0f172a">la métrica avisa, la traza localiza el tramo lento y el registro explica el detalle</text>
+</svg>

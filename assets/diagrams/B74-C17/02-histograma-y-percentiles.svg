@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Histograma de latencias y percentiles exactos frente a estimados desde cubos</title>
+<desc>Barras con el número de solicitudes por cubo de latencia: hasta 50 ms 237, de 50 a 100 ms 575, de 100 a 200 ms 749, de 200 a 400 ms 356, de 400 a 800 ms 74 y de 800 a 1600 ms 9. Un recuadro compara los percentiles exactos 117,6, 374,5 y 614,4 ms con los estimados 125,1, 390,4 y 740,5 ms.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Latencias de 2000 solicitudes sintéticas</text>
+<line x1="80" y1="90" x2="80" y2="400" stroke="#475569" stroke-width="2"/>
+<line x1="80" y1="400" x2="620" y2="400" stroke="#475569" stroke-width="2"/>
+<rect x="95" y="305" width="70" height="95" fill="#2563eb"/>
+<text x="130" y="296" font-size="16" text-anchor="middle" fill="#0f172a">237</text>
+<rect x="175" y="170" width="70" height="230" fill="#2563eb"/>
+<text x="210" y="161" font-size="16" text-anchor="middle" fill="#0f172a">575</text>
+<rect x="255" y="100" width="70" height="300" fill="#2563eb"/>
+<text x="290" y="91" font-size="16" text-anchor="middle" fill="#0f172a">749</text>
+<rect x="335" y="258" width="70" height="142" fill="#2563eb"/>
+<text x="370" y="249" font-size="16" text-anchor="middle" fill="#0f172a">356</text>
+<rect x="415" y="370" width="70" height="30" fill="#2563eb"/>
+<text x="450" y="361" font-size="16" text-anchor="middle" fill="#0f172a">74</text>
+<rect x="495" y="396" width="70" height="4" fill="#2563eb"/>
+<text x="530" y="387" font-size="16" text-anchor="middle" fill="#0f172a">9</text>
+<text x="130" y="428" font-size="16" text-anchor="middle" fill="#0f172a">≤ 50</text>
+<text x="210" y="428" font-size="16" text-anchor="middle" fill="#0f172a">≤ 100</text>
+<text x="290" y="428" font-size="16" text-anchor="middle" fill="#0f172a">≤ 200</text>
+<text x="370" y="428" font-size="16" text-anchor="middle" fill="#0f172a">≤ 400</text>
+<text x="450" y="428" font-size="16" text-anchor="middle" fill="#0f172a">≤ 800</text>
+<text x="530" y="428" font-size="16" text-anchor="middle" fill="#0f172a">≤ 1600</text>
+<text x="350" y="458" font-size="17" text-anchor="middle" fill="#0f172a">Cubo de latencia (ms)</text>
+<rect x="650" y="110" width="310" height="290" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="805" y="142" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Percentil: exacto / estimado</text>
+<text x="670" y="195" font-size="17" fill="#0f172a">p50: 117,6 / 125,1 ms</text>
+<text x="670" y="235" font-size="17" fill="#0f172a">p95: 374,5 / 390,4 ms</text>
+<text x="670" y="275" font-size="17" fill="#0f172a">p99: 614,4 / 740,5 ms</text>
+<text x="670" y="325" font-size="17" fill="#0f172a">media: 150,4 ms</text>
+<text x="670" y="355" font-size="17" fill="#0f172a">máximo: 1240,5 ms</text>
+<rect x="60" y="486" width="880" height="56" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.5"/>
+<text x="500" y="520" font-size="17" text-anchor="middle" fill="#0f172a">La cola larga: la media no dice nada del 1 % más lento, y el cubo ancho lo estima mal.</text>
+</svg>

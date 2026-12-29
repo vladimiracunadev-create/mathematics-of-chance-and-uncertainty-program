@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Memoria necesaria para 250 millones de valores según la estructura</title>
+<desc>Barras horizontales: una lista de floats de Python usa 32 bytes por valor y necesita 8000 MB; un arreglo compacto usa 8 bytes por valor y necesita 2000 MB; procesar por trozos necesita solo el tamaño del trozo. Una línea vertical marca los 2200 MB libres de un Chromebook de 4 GB.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La misma información, tres huellas de memoria</text>
+<text x="500" y="76" font-size="16" text-anchor="middle" fill="#475569">250 millones de valores decimales de 64 bits, en un CPython de 64 bits</text>
+<text x="40" y="135" font-size="18" fill="#0f172a" font-weight="bold">Lista de floats (8 B de referencia + 24 B del objeto = 32 B por valor)</text>
+<rect x="40" y="150" width="800" height="56" fill="#ef4444" stroke="#334155" stroke-width="2"/>
+<text x="852" y="186" font-size="18" fill="#0f172a" font-weight="bold">8000 MB</text>
+<text x="40" y="262" font-size="18" fill="#0f172a" font-weight="bold">Arreglo compacto array('d') (8 B por valor)</text>
+<rect x="40" y="277" width="200" height="56" fill="#f59e0b" stroke="#334155" stroke-width="2"/>
+<text x="252" y="313" font-size="18" fill="#0f172a" font-weight="bold">2000 MB</text>
+<text x="40" y="389" font-size="18" fill="#0f172a" font-weight="bold">Por trozos de 100 000 valores (el trozo, 0,8 MB)</text>
+<rect x="40" y="404" width="4" height="56" fill="#22c55e" stroke="#15803d" stroke-width="2"/>
+<text x="60" y="440" font-size="18" fill="#0f172a" font-weight="bold">menos de 1 MB</text>
+<line x1="260" y1="110" x2="260" y2="480" stroke="#b91c1c" stroke-width="4" stroke-dasharray="10 6"/>
+<text x="272" y="358" font-size="16" fill="#b91c1c" font-weight="bold">2200 MB libres en un Chromebook de 4 GB</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#0f172a">La lista no cabe; el arreglo cabe por poco; el procesamiento por trozos cabe de sobra.</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Traza de una solicitud como cascada de intervalos</title>
+<desc>Cinco intervalos sobre un eje de 0 a 120 ms: la raíz de 0 a 120, el acceso a caché de 5 a 10, la base de datos de 10 a 70, el índice dentro de la base de datos de 15 a 45 y el renderizado de 75 a 115. Los tiempos propios son 15, 5, 30, 30 y 40 ms y suman 120.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Una solicitud de 120 ms, intervalo por intervalo</text>
+<line x1="220" y1="90" x2="220" y2="420" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="580" y1="90" x2="580" y2="420" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="820" y1="90" x2="820" y2="420" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="940" y1="90" x2="940" y2="420" stroke="#cbd5e1" stroke-width="1"/>
+<text x="220" y="80" font-size="16" text-anchor="middle" fill="#334155">0 ms</text>
+<text x="580" y="80" font-size="16" text-anchor="middle" fill="#334155">60 ms</text>
+<text x="820" y="80" font-size="16" text-anchor="middle" fill="#334155">100 ms</text>
+<text x="940" y="80" font-size="16" text-anchor="middle" fill="#334155">120 ms</text>
+<text x="205" y="127" font-size="17" text-anchor="end" fill="#0f172a">raíz</text>
+<rect x="220" y="105" width="720" height="34" fill="#94a3b8"/>
+<text x="580" y="128" font-size="16" text-anchor="middle" fill="#0f172a">120 ms (propio 15)</text>
+<text x="205" y="177" font-size="17" text-anchor="end" fill="#0f172a">caché</text>
+<rect x="250" y="155" width="30" height="34" fill="#16a34a"/>
+<text x="295" y="178" font-size="16" fill="#0f172a">5 ms</text>
+<text x="205" y="227" font-size="17" text-anchor="end" fill="#0f172a">bd</text>
+<rect x="280" y="205" width="360" height="34" fill="#2563eb"/>
+<text x="460" y="228" font-size="16" text-anchor="middle" fill="#ffffff">60 ms (propio 30)</text>
+<text x="205" y="277" font-size="17" text-anchor="end" fill="#0f172a">bd_índice</text>
+<rect x="310" y="255" width="180" height="34" fill="#7c3aed"/>
+<text x="400" y="278" font-size="16" text-anchor="middle" fill="#ffffff">30 ms</text>
+<text x="205" y="327" font-size="17" text-anchor="end" fill="#0f172a">render</text>
+<rect x="670" y="305" width="240" height="34" fill="#d97706"/>
+<text x="790" y="328" font-size="16" text-anchor="middle" fill="#0f172a">40 ms</text>
+<rect x="60" y="440" width="880" height="96" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.5"/>
+<text x="500" y="472" font-size="17" text-anchor="middle" fill="#0f172a">Tiempos propios: 15 + 5 + 30 + 30 + 40 = 120 ms, igual que la duración de la raíz.</text>
+<text x="500" y="502" font-size="17" text-anchor="middle" fill="#0f172a">El mayor tramo propio es el renderizado: ahí se gana más al optimizar.</text>
+</svg>

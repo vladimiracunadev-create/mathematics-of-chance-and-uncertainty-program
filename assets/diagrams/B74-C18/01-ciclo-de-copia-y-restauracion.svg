@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Ciclo de copia, verificación y restauración probada</title>
+<desc>Cinco pasos encadenados: calcular el manifiesto de huellas del origen, copiar los archivos, verificar la copia contra el manifiesto, restaurar en una carpeta nueva y comparar lo restaurado con el manifiesto. Solo el último paso prueba que la copia sirve.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Una copia solo cuenta cuando se ha restaurado</text>
+<rect x="40" y="90" width="170" height="110" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="125" y="125" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">1. Manifiesto</text>
+<text x="125" y="152" font-size="16" text-anchor="middle" fill="#0f172a">huella de cada</text>
+<text x="125" y="174" font-size="16" text-anchor="middle" fill="#0f172a">archivo del origen</text>
+<rect x="225" y="90" width="170" height="110" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="310" y="125" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">2. Copiar</text>
+<text x="310" y="152" font-size="16" text-anchor="middle" fill="#0f172a">archivos y manifiesto</text>
+<text x="310" y="174" font-size="16" text-anchor="middle" fill="#0f172a">a otro soporte</text>
+<rect x="410" y="90" width="170" height="110" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="495" y="125" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">3. Verificar</text>
+<text x="495" y="152" font-size="16" text-anchor="middle" fill="#0f172a">huellas de la copia</text>
+<text x="495" y="174" font-size="16" text-anchor="middle" fill="#0f172a">frente al manifiesto</text>
+<rect x="595" y="90" width="170" height="110" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="680" y="125" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">4. Restaurar</text>
+<text x="680" y="152" font-size="16" text-anchor="middle" fill="#0f172a">en una carpeta</text>
+<text x="680" y="174" font-size="16" text-anchor="middle" fill="#0f172a">nueva y vacía</text>
+<rect x="780" y="90" width="180" height="110" fill="#bbf7d0" stroke="#166534" stroke-width="3"/>
+<text x="870" y="125" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">5. Comparar</text>
+<text x="870" y="152" font-size="16" text-anchor="middle" fill="#0f172a">lo restaurado con</text>
+<text x="870" y="174" font-size="16" text-anchor="middle" fill="#0f172a">el manifiesto</text>
+<polygon points="210,145 225,138 225,152" fill="#475569"/>
+<polygon points="395,145 410,138 410,152" fill="#475569"/>
+<polygon points="580,145 595,138 595,152" fill="#475569"/>
+<polygon points="765,145 780,138 780,152" fill="#475569"/>
+<rect x="40" y="240" width="430" height="150" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="255" y="272" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Lo que prueba el paso 3</text>
+<text x="255" y="304" font-size="16" text-anchor="middle" fill="#0f172a">Que los bytes de la copia son los que se copiaron.</text>
+<text x="255" y="332" font-size="16" text-anchor="middle" fill="#0f172a">No prueba que el procedimiento de</text>
+<text x="255" y="358" font-size="16" text-anchor="middle" fill="#0f172a">recuperación funcione ni que sea rápido.</text>
+<rect x="530" y="240" width="430" height="150" fill="#ffffff" stroke="#166534" stroke-width="2"/>
+<text x="745" y="272" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Lo que prueba el paso 5</text>
+<text x="745" y="304" font-size="16" text-anchor="middle" fill="#0f172a">Que se puede recuperar, con qué pasos</text>
+<text x="745" y="332" font-size="16" text-anchor="middle" fill="#0f172a">y en cuánto tiempo; es la medida del</text>
+<text x="745" y="358" font-size="16" text-anchor="middle" fill="#0f172a">objetivo de tiempo de recuperación.</text>
+<rect x="60" y="430" width="880" height="100" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.5"/>
+<text x="500" y="466" font-size="17" text-anchor="middle" fill="#0f172a">Si el origen ya estaba dañado cuando se calculó el manifiesto, todo el ciclo sale en verde</text>
+<text x="500" y="494" font-size="17" text-anchor="middle" fill="#0f172a">y la copia es fiel a un dato malo: hace falta una comprobación independiente.</text>
+</svg>

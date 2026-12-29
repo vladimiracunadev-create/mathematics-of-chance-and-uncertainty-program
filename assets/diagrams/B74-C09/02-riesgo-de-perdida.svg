@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Probabilidad anual de perder todas las copias según su reparto</title>
+<desc>Tres barras horizontales en escala logarítmica. Una sola copia tiene probabilidad de pérdida 0,05. Tres copias en un mismo lugar tienen 0,010124 porque un desastre de lugar las destruye juntas. Tres copias en tres lugares tienen 0,000211. El eje marca 0,0001, 0,001, 0,01 y 0,1.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Repartir las copias pesa más que contarlas</text>
+<line x1="100" y1="100" x2="100" y2="420" stroke="#334155" stroke-width="1"/>
+<line x1="300" y1="100" x2="300" y2="420" stroke="#94a3b8" stroke-width="1" stroke-dasharray="8 6"/>
+<line x1="500" y1="100" x2="500" y2="420" stroke="#94a3b8" stroke-width="1" stroke-dasharray="8 6"/>
+<line x1="700" y1="100" x2="700" y2="420" stroke="#94a3b8" stroke-width="1" stroke-dasharray="8 6"/>
+<text x="100" y="445" font-size="16" text-anchor="middle" fill="#0f172a">0,0001</text>
+<text x="300" y="445" font-size="16" text-anchor="middle" fill="#0f172a">0,001</text>
+<text x="500" y="445" font-size="16" text-anchor="middle" fill="#0f172a">0,01</text>
+<text x="700" y="445" font-size="16" text-anchor="middle" fill="#0f172a">0,1</text>
+<text x="400" y="475" font-size="16" text-anchor="middle" fill="#475569">Probabilidad de perderlo todo en un año (escala logarítmica)</text>
+<rect x="100" y="110" width="540" height="60" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="660" y="147" font-size="18" fill="#0f172a" font-weight="bold">0,050000</text>
+<text x="110" y="147" font-size="16" fill="#0f172a">1 copia</text>
+<rect x="100" y="215" width="401" height="60" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="520" y="252" font-size="18" fill="#0f172a" font-weight="bold">0,010124</text>
+<text x="110" y="252" font-size="16" fill="#0f172a">3 copias, un solo lugar</text>
+<rect x="100" y="320" width="65" height="60" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="185" y="357" font-size="18" fill="#0f172a" font-weight="bold">0,000211</text>
+<text x="300" y="357" font-size="16" fill="#0f172a">3 copias en 3 lugares</text>
+<rect x="740" y="215" width="230" height="170" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="855" y="245" font-size="16" text-anchor="middle" fill="#0f172a">Supuestos del ejemplo:</text>
+<text x="855" y="275" font-size="16" text-anchor="middle" fill="#0f172a">falla cada copia: 5 %</text>
+<text x="855" y="300" font-size="16" text-anchor="middle" fill="#0f172a">desastre de lugar: 1 %</text>
+<text x="855" y="330" font-size="16" text-anchor="middle" fill="#475569">Cifras ficticias para</text>
+<text x="855" y="355" font-size="16" text-anchor="middle" fill="#475569">razonar, no medidas</text>
+<text x="500" y="520" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Tres copias juntas mejoran unas 5 veces, no las 400 de la independencia</text>
+</svg>

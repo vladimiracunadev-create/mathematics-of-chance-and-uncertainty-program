@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Capas de un sistema Linux, del hardware al programa de simulación</title>
+<desc>Cuatro cajas apiladas: hardware, núcleo, herramientas y bibliotecas del sistema, y programa de simulación. Flechas indican que cada capa pide servicios a la inferior. A la derecha, una nota por capa.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cada capa pide servicios a la de abajo</text>
+<rect x="50" y="80" width="480" height="90" fill="#dcfce7" stroke="#166534" stroke-width="2"/>
+<text x="290" y="118" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Programa de simulación</text>
+<text x="290" y="148" font-size="17" text-anchor="middle" fill="#0f172a">python3 simula.py --semilla 2024</text>
+<rect x="50" y="200" width="480" height="90" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="290" y="238" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Herramientas y bibliotecas</text>
+<text x="290" y="268" font-size="17" text-anchor="middle" fill="#0f172a">shell, intérprete, bibliotecas, paquetes</text>
+<rect x="50" y="320" width="480" height="90" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="290" y="358" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Núcleo (kernel)</text>
+<text x="290" y="388" font-size="17" text-anchor="middle" fill="#0f172a">procesos, memoria, archivos, permisos</text>
+<rect x="50" y="440" width="480" height="90" fill="#e2e8f0" stroke="#475569" stroke-width="2"/>
+<text x="290" y="478" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Hardware</text>
+<text x="290" y="508" font-size="17" text-anchor="middle" fill="#0f172a">procesador, memoria, disco</text>
+<line x1="290" y1="200" x2="290" y2="174" stroke="#0f172a" stroke-width="3"/>
+<polygon points="280,180 290,166 300,180" fill="#0f172a"/>
+<line x1="290" y1="320" x2="290" y2="294" stroke="#0f172a" stroke-width="3"/>
+<polygon points="280,300 290,286 300,300" fill="#0f172a"/>
+<line x1="290" y1="440" x2="290" y2="414" stroke="#0f172a" stroke-width="3"/>
+<polygon points="280,420 290,406 300,420" fill="#0f172a"/>
+<rect x="580" y="80" width="370" height="90" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="600" y="115" font-size="17" fill="#0f172a">Lo que tú escribes y versionas.</text>
+<text x="600" y="145" font-size="17" fill="#0f172a">Debe declarar sus versiones.</text>
+<rect x="580" y="200" width="370" height="90" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="600" y="235" font-size="17" fill="#0f172a">Cambia con cada distribución</text>
+<text x="600" y="265" font-size="17" fill="#0f172a">y con cada actualización.</text>
+<rect x="580" y="320" width="370" height="90" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="600" y="355" font-size="17" fill="#0f172a">Reparte recursos y aplica</text>
+<text x="600" y="385" font-size="17" fill="#0f172a">los permisos de cada archivo.</text>
+<rect x="580" y="440" width="370" height="90" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="600" y="475" font-size="17" fill="#0f172a">Fija los límites reales de</text>
+<text x="600" y="505" font-size="17" fill="#0f172a">memoria, disco y velocidad.</text>
+</svg>

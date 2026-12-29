@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Árbol de decisión para saber si hace falta un contenedor</title>
+<desc>Diagrama de flujo con tres preguntas: si el proyecto usa solo la biblioteca estándar, si necesita bibliotecas nativas o varios servicios, y si necesita aislamiento. Las salidas son sin contenedor, contenedor opcional y contenedor recomendado.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">¿Hace falta un contenedor?</text>
+<rect x="300" y="70" width="400" height="70" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="500" y="112" font-size="18" text-anchor="middle" fill="#0f172a">¿Usa solo la biblioteca estándar?</text>
+<line x1="300" y1="105" x2="210" y2="105" stroke="#475569" stroke-width="2"/>
+<line x1="210" y1="105" x2="210" y2="170" stroke="#475569" stroke-width="2"/>
+<text x="255" y="95" font-size="16" text-anchor="middle" fill="#0f172a">sí</text>
+<rect x="60" y="170" width="300" height="80" fill="#bbf7d0" stroke="#166534" stroke-width="2"/>
+<text x="210" y="205" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Sin contenedor</text>
+<text x="210" y="232" font-size="16" text-anchor="middle" fill="#0f172a">basta fijar la versión</text>
+<line x1="500" y1="140" x2="500" y2="190" stroke="#475569" stroke-width="2"/>
+<text x="525" y="170" font-size="16" fill="#0f172a">no</text>
+<rect x="300" y="190" width="400" height="70" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="500" y="222" font-size="18" text-anchor="middle" fill="#0f172a">¿Necesita bibliotecas nativas</text>
+<text x="500" y="246" font-size="18" text-anchor="middle" fill="#0f172a">o varios servicios a la vez?</text>
+<line x1="700" y1="225" x2="790" y2="225" stroke="#475569" stroke-width="2"/>
+<line x1="790" y1="225" x2="790" y2="300" stroke="#475569" stroke-width="2"/>
+<text x="745" y="215" font-size="16" text-anchor="middle" fill="#0f172a">sí</text>
+<rect x="640" y="300" width="300" height="80" fill="#fed7aa" stroke="#c2410c" stroke-width="2"/>
+<text x="790" y="335" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Contenedor opcional</text>
+<text x="790" y="362" font-size="16" text-anchor="middle" fill="#0f172a">o recomendado si suman</text>
+<line x1="500" y1="260" x2="500" y2="320" stroke="#475569" stroke-width="2"/>
+<text x="525" y="295" font-size="16" fill="#0f172a">no</text>
+<rect x="300" y="320" width="400" height="70" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="500" y="362" font-size="18" text-anchor="middle" fill="#0f172a">¿Necesita aislar procesos?</text>
+<line x1="500" y1="390" x2="500" y2="430" stroke="#475569" stroke-width="2"/>
+<text x="525" y="418" font-size="16" fill="#0f172a">sí</text>
+<rect x="300" y="430" width="400" height="60" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="500" y="466" font-size="17" text-anchor="middle" fill="#0f172a">Valora un contenedor y otras medidas</text>
+<line x1="300" y1="355" x2="210" y2="355" stroke="#475569" stroke-width="2"/>
+<line x1="210" y1="355" x2="210" y2="400" stroke="#475569" stroke-width="2"/>
+<text x="255" y="345" font-size="16" text-anchor="middle" fill="#0f172a">no</text>
+<rect x="60" y="400" width="300" height="80" fill="#bbf7d0" stroke="#166534" stroke-width="2"/>
+<text x="210" y="435" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Sin contenedor</text>
+<text x="210" y="462" font-size="16" text-anchor="middle" fill="#0f172a">entorno aislado local</text>
+<text x="500" y="525" font-size="16" text-anchor="middle" fill="#334155">Es una ayuda para pensar, no una regla: cada puntuación se justifica por escrito.</text>
+</svg>
