@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Linaje a nivel de columna del resumen por ciudad</title>
+<desc>Dos cadenas de columnas. La primera va de raw_ventas.monto a ventas_limpias.monto, a ventas_clientes.monto y a resumen_por_ciudad.total, con las reglas filtro, copia y suma por ciudad. La segunda va de raw_clientes.ciudad a ventas_clientes.ciudad y a resumen_por_ciudad.ciudad, con las reglas unión por cliente y agrupación.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<defs><marker id="f" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Linaje de columna: de qué columnas depende cada cifra</text>
+<text x="500" y="64" font-size="16" text-anchor="middle" fill="#475569">Cada flecha lleva la regla que transforma una columna en la siguiente</text>
+<text x="20" y="116" font-size="18" fill="#0f172a" font-weight="bold">Cadena del total</text>
+<g stroke="#334155" stroke-width="2.5" marker-end="url(#f)">
+<line x1="222" y1="190" x2="268" y2="190"/>
+<line x1="472" y1="190" x2="518" y2="190"/>
+<line x1="722" y1="190" x2="768" y2="190"/>
+</g>
+<g stroke-width="2.5">
+<rect x="20" y="150" width="200" height="80" rx="12" fill="#fde7d3" stroke="#c9730a"/>
+<rect x="270" y="150" width="200" height="80" rx="12" fill="#e3f1dc" stroke="#4b8b3b"/>
+<rect x="520" y="150" width="200" height="80" rx="12" fill="#e3f1dc" stroke="#4b8b3b"/>
+<rect x="770" y="150" width="200" height="80" rx="12" fill="#d9eefb" stroke="#1f6f9c"/>
+</g>
+<g font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">
+<text x="120" y="184">raw_ventas</text><text x="120" y="208">.monto</text>
+<text x="370" y="184">ventas_limpias</text><text x="370" y="208">.monto</text>
+<text x="620" y="184">ventas_clientes</text><text x="620" y="208">.monto</text>
+<text x="870" y="184">resumen_por_ciudad</text><text x="870" y="208">.total</text>
+</g>
+<g font-size="14" text-anchor="middle" fill="#334155">
+<text x="245" y="140">filtro</text><text x="245" y="260">monto &gt; 0</text>
+<text x="495" y="140">copia</text>
+<text x="745" y="140">suma</text><text x="745" y="260">por ciudad</text>
+</g>
+<text x="20" y="316" font-size="18" fill="#0f172a" font-weight="bold">Cadena de la ciudad</text>
+<g stroke="#334155" stroke-width="2.5" marker-end="url(#f)">
+<line x1="222" y1="390" x2="518" y2="390"/>
+<line x1="722" y1="390" x2="768" y2="390"/>
+</g>
+<g stroke-width="2.5">
+<rect x="20" y="350" width="200" height="80" rx="12" fill="#fde7d3" stroke="#c9730a"/>
+<rect x="520" y="350" width="200" height="80" rx="12" fill="#e3f1dc" stroke="#4b8b3b"/>
+<rect x="770" y="350" width="200" height="80" rx="12" fill="#d9eefb" stroke="#1f6f9c"/>
+</g>
+<g font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">
+<text x="120" y="384">raw_clientes</text><text x="120" y="408">.ciudad</text>
+<text x="620" y="384">ventas_clientes</text><text x="620" y="408">.ciudad</text>
+<text x="870" y="384">resumen_por_ciudad</text><text x="870" y="408">.ciudad</text>
+</g>
+<g font-size="14" text-anchor="middle" fill="#334155">
+<text x="370" y="368">unión por cliente</text>
+<text x="745" y="340">agrupación</text>
+</g>
+<rect x="60" y="470" width="880" height="70" rx="12" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="502" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Si una columna cruda cambia de unidad, el linaje de columna dice qué cifras finales se afectan</text>
+<text x="500" y="526" font-size="16" text-anchor="middle" fill="#334155">El linaje de tabla solo dice qué tablas; el de columna dice cuáles de sus campos</text>
+</svg>

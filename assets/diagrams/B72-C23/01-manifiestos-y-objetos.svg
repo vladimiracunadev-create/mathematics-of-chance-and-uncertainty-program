@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Tres versiones que comparten objetos en un almacén por contenido</title>
+<desc>Arriba, tres manifiestos: v1, v2 y v3, cada uno con la lista de sus archivos y la huella corta de cada uno. Abajo, cinco objetos del almacén: enero, febrero, marzo con error, marzo corregido y abril. Líneas de colores unen cada versión con los objetos que usa; enero y febrero son compartidos por las tres versiones.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Versiones ligeras: manifiestos que apuntan a objetos compartidos</text>
+<text x="500" y="62" font-size="16" text-anchor="middle" fill="#475569">Un manifiesto es solo una lista de nombres y huellas; el contenido se guarda una vez</text>
+<g stroke-width="2.5" fill="none">
+<g stroke="#2563eb">
+<line x1="100" y1="262" x2="110" y2="408"/>
+<line x1="170" y1="262" x2="300" y2="408"/>
+<line x1="240" y1="262" x2="490" y2="408"/>
+</g>
+<g stroke="#16a34a">
+<line x1="430" y1="262" x2="130" y2="408"/>
+<line x1="500" y1="262" x2="320" y2="408"/>
+<line x1="570" y1="262" x2="680" y2="408"/>
+</g>
+<g stroke="#7c3aed">
+<line x1="760" y1="262" x2="150" y2="408"/>
+<line x1="830" y1="262" x2="340" y2="408"/>
+<line x1="900" y1="262" x2="700" y2="408"/>
+<line x1="940" y1="262" x2="870" y2="408"/>
+</g>
+</g>
+<rect x="30" y="80" width="280" height="180" rx="12" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<rect x="360" y="80" width="280" height="180" rx="12" fill="#dcfce7" stroke="#16a34a" stroke-width="2.5"/>
+<rect x="690" y="80" width="280" height="180" rx="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="2.5"/>
+<g font-size="18" fill="#0f172a" font-weight="bold">
+<text x="46" y="108">Versión v1</text><text x="376" y="108">Versión v2</text><text x="706" y="108">Versión v3</text>
+</g>
+<g font-size="14" fill="#334155">
+<text x="46" y="130">raíz a5b63abff8d8</text><text x="376" y="130">raíz 5009e05130a9</text><text x="706" y="130">raíz ce5cfc612890</text>
+</g>
+<g font-size="16" fill="#0f172a">
+<text x="46" y="160">2024-01.csv → bb0ce890</text><text x="46" y="185">2024-02.csv → 8d80bf17</text><text x="46" y="210">2024-03.csv → 292b911d</text>
+<text x="376" y="160">2024-01.csv → bb0ce890</text><text x="376" y="185">2024-02.csv → 8d80bf17</text><text x="376" y="210">2024-03.csv → c7ab10dc</text>
+<text x="706" y="160">2024-01.csv → bb0ce890</text><text x="706" y="185">2024-02.csv → 8d80bf17</text><text x="706" y="210">2024-03.csv → c7ab10dc</text><text x="706" y="235">2024-04.csv → e4a595d7</text>
+</g>
+<rect x="30" y="410" width="160" height="70" rx="10" fill="#fde7d3" stroke="#c9730a" stroke-width="2.5"/>
+<rect x="220" y="410" width="160" height="70" rx="10" fill="#fde7d3" stroke="#c9730a" stroke-width="2.5"/>
+<rect x="410" y="410" width="160" height="70" rx="10" fill="#fecaca" stroke="#b91c1c" stroke-width="2.5"/>
+<rect x="600" y="410" width="160" height="70" rx="10" fill="#fde7d3" stroke="#c9730a" stroke-width="2.5"/>
+<rect x="790" y="410" width="160" height="70" rx="10" fill="#fde7d3" stroke="#c9730a" stroke-width="2.5"/>
+<g font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">
+<text x="110" y="440">bb0ce890</text><text x="300" y="440">8d80bf17</text><text x="490" y="440">292b911d</text><text x="680" y="440">c7ab10dc</text><text x="870" y="440">e4a595d7</text>
+</g>
+<g font-size="14" text-anchor="middle" fill="#334155">
+<text x="110" y="464">enero</text><text x="300" y="464">febrero</text><text x="490" y="464">marzo con error</text><text x="680" y="464">marzo corregido</text><text x="870" y="464">abril</text>
+</g>
+<text x="500" y="512" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Cinco objetos sostienen tres versiones; enero y febrero se guardan una sola vez</text>
+<text x="500" y="538" font-size="16" text-anchor="middle" fill="#334155">Volver a v1 es leer su manifiesto: el marzo con error sigue disponible</text>
+</svg>

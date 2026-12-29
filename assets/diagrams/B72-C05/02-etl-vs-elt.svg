@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>ETL frente a ELT</title>
+<desc>Dos cadenas de tres cajas. En ETL los datos se transforman antes de cargarse en el destino. En ELT los datos crudos se cargan primero y se transforman dentro del destino con SQL. Debajo se comparan ventajas y riesgos de cada orden.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="44" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="bold">El orden de las letras importa</text>
+<text x="500" y="88" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">ETL: transformar antes de cargar</text>
+<rect x="60" y="104" width="240" height="70" rx="10" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="180" y="146" font-size="18" text-anchor="middle" fill="#0f172a">Extraer del origen</text>
+<rect x="380" y="104" width="240" height="70" rx="10" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="500" y="146" font-size="18" text-anchor="middle" fill="#0f172a">Transformar fuera</text>
+<rect x="700" y="104" width="240" height="70" rx="10" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="820" y="146" font-size="18" text-anchor="middle" fill="#0f172a">Cargar lo limpio</text>
+<line x1="300" y1="139" x2="380" y2="139" stroke="#334155" stroke-width="3"/>
+<line x1="620" y1="139" x2="700" y2="139" stroke="#334155" stroke-width="3"/>
+<text x="500" y="226" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">ELT: cargar antes de transformar</text>
+<rect x="60" y="242" width="240" height="70" rx="10" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="180" y="284" font-size="18" text-anchor="middle" fill="#0f172a">Extraer del origen</text>
+<rect x="380" y="242" width="240" height="70" rx="10" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="500" y="284" font-size="18" text-anchor="middle" fill="#0f172a">Cargar lo crudo</text>
+<rect x="700" y="242" width="240" height="70" rx="10" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="820" y="284" font-size="18" text-anchor="middle" fill="#0f172a">Transformar con SQL</text>
+<line x1="300" y1="277" x2="380" y2="277" stroke="#334155" stroke-width="3"/>
+<line x1="620" y1="277" x2="700" y2="277" stroke="#334155" stroke-width="3"/>
+<rect x="60" y="350" width="430" height="180" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="80" y="382" font-size="18" fill="#0f172a" font-weight="bold">ETL: ventajas y riesgos</text>
+<text x="80" y="412" font-size="16" fill="#0f172a">Solo entra al destino lo ya validado.</text>
+<text x="80" y="436" font-size="16" fill="#0f172a">Pero el crudo se pierde si no se guarda</text>
+<text x="80" y="460" font-size="16" fill="#0f172a">aparte, y corregir una regla obliga a</text>
+<text x="80" y="484" font-size="16" fill="#0f172a">volver a extraer del origen.</text>
+<rect x="510" y="350" width="430" height="180" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="530" y="382" font-size="18" fill="#0f172a" font-weight="bold">ELT: ventajas y riesgos</text>
+<text x="530" y="412" font-size="16" fill="#0f172a">El crudo queda guardado: una regla</text>
+<text x="530" y="436" font-size="16" fill="#0f172a">nueva se aplica sin volver al origen.</text>
+<text x="530" y="460" font-size="16" fill="#0f172a">Pero datos sin validar viven en el</text>
+<text x="530" y="484" font-size="16" fill="#0f172a">destino y alguien puede usarlos.</text>
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Detección de salidas obsoletas comparando huellas de entrada</title>
+<desc>Tabla con las entradas de los tres pasos, la huella usada cuando el paso se ejecutó y la huella actual. Solo la entrada raw_clientes del paso unir cambió. Debajo, tres fichas encadenadas muestran la propagación: el paso unir queda obsoleto, luego ventas_clientes y luego resumen_por_ciudad.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<defs><marker id="f" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Una huella distinta delata una entrada cambiada</text>
+<text x="500" y="64" font-size="16" text-anchor="middle" fill="#475569">Se compara la huella guardada al ejecutar cada paso con la huella actual de su entrada</text>
+<g fill="#bae6fd" stroke="#334155" stroke-width="2">
+<rect x="30" y="86" width="130" height="46"/><rect x="160" y="86" width="210" height="46"/><rect x="370" y="86" width="210" height="46"/><rect x="580" y="86" width="210" height="46"/><rect x="790" y="86" width="180" height="46"/>
+</g>
+<g font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">
+<text x="95" y="116">Paso</text><text x="265" y="116">Entrada</text><text x="475" y="116">Huella usada</text><text x="685" y="116">Huella actual</text><text x="880" y="116">¿Igual?</text>
+</g>
+<g fill="#ffffff" stroke="#334155" stroke-width="1.5">
+<rect x="30" y="132" width="130" height="52"/><rect x="160" y="132" width="210" height="52"/><rect x="370" y="132" width="210" height="52"/><rect x="580" y="132" width="210" height="52"/>
+<rect x="30" y="184" width="130" height="52"/><rect x="160" y="184" width="210" height="52"/><rect x="370" y="184" width="210" height="52"/><rect x="580" y="184" width="210" height="52"/>
+<rect x="30" y="236" width="130" height="52"/><rect x="160" y="236" width="210" height="52"/><rect x="370" y="236" width="210" height="52"/><rect x="580" y="236" width="210" height="52"/>
+<rect x="30" y="288" width="130" height="52"/><rect x="160" y="288" width="210" height="52"/><rect x="370" y="288" width="210" height="52"/><rect x="580" y="288" width="210" height="52"/>
+</g>
+<g fill="#dcfce7" stroke="#15803d" stroke-width="1.5">
+<rect x="790" y="132" width="180" height="52"/><rect x="790" y="184" width="180" height="52"/><rect x="790" y="288" width="180" height="52"/>
+</g>
+<rect x="790" y="236" width="180" height="52" fill="#fecaca" stroke="#b91c1c" stroke-width="3"/>
+<g font-size="16" text-anchor="middle" fill="#0f172a">
+<text x="95" y="164">limpiar</text><text x="265" y="164">raw_ventas</text><text x="475" y="164">3d8550cb94d6</text><text x="685" y="164">3d8550cb94d6</text><text x="880" y="164" fill="#166534" font-weight="bold">igual</text>
+<text x="95" y="216">unir</text><text x="265" y="216">ventas_limpias</text><text x="475" y="216">3c6d13ebe5f6</text><text x="685" y="216">3c6d13ebe5f6</text><text x="880" y="216" fill="#166534" font-weight="bold">igual</text>
+<text x="95" y="268">unir</text><text x="265" y="268">raw_clientes</text><text x="475" y="268">f99b84cb3aa1</text><text x="685" y="268" fill="#991b1b" font-weight="bold">ba441916b2f3</text><text x="880" y="268" fill="#991b1b" font-weight="bold">CAMBIÓ</text>
+<text x="95" y="320">resumir</text><text x="265" y="320">ventas_clientes</text><text x="475" y="320">d9a2d2efd74d</text><text x="685" y="320">d9a2d2efd74d</text><text x="880" y="320" fill="#166534" font-weight="bold">igual</text>
+</g>
+<text x="500" y="378" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Efecto en cadena: lo que depende de algo obsoleto también lo está</text>
+<g stroke="#334155" stroke-width="2.5" marker-end="url(#f)">
+<line x1="272" y1="430" x2="338" y2="430"/>
+<line x1="632" y1="430" x2="698" y2="430"/>
+</g>
+<rect x="40" y="396" width="230" height="68" rx="12" fill="#fecaca" stroke="#b91c1c" stroke-width="2.5"/>
+<text x="155" y="426" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Paso unir</text>
+<text x="155" y="450" font-size="16" text-anchor="middle" fill="#334155">se ejecutó con otra entrada</text>
+<rect x="340" y="396" width="290" height="68" rx="12" fill="#fed7aa" stroke="#c2410c" stroke-width="2.5"/>
+<text x="485" y="426" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">ventas_clientes</text>
+<text x="485" y="450" font-size="16" text-anchor="middle" fill="#334155">obsoleto: hay que reconstruirlo</text>
+<rect x="700" y="396" width="270" height="68" rx="12" fill="#fed7aa" stroke="#c2410c" stroke-width="2.5"/>
+<text x="835" y="426" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">resumen_por_ciudad</text>
+<text x="835" y="450" font-size="16" text-anchor="middle" fill="#334155">obsoleto por propagación</text>
+<text x="500" y="508" font-size="16" text-anchor="middle" fill="#334155">El paso resumir muestra «igual» porque su entrada aún no se reconstruyó; la propagación lo detecta</text>
+</svg>

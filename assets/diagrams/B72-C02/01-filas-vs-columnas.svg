@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Almacenamiento por filas frente a almacenamiento por columnas</title>
+<desc>La misma tabla de tres filas y cuatro columnas se guarda de dos maneras. Por filas, los valores de un mismo registro quedan contiguos. Por columnas, los valores de una misma columna quedan contiguos, y una consulta que necesita solo la columna suma lee un único bloque.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="44" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="bold">La misma tabla, dos maneras de ordenar los bytes</text>
+<text x="500" y="84" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Tabla lógica</text>
+<rect x="250" y="96" width="125" height="36" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<rect x="375" y="96" width="125" height="36" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<rect x="500" y="96" width="125" height="36" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<rect x="625" y="96" width="125" height="36" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="312" y="121" font-size="16" text-anchor="middle" fill="#0f172a">id</text>
+<text x="437" y="121" font-size="16" text-anchor="middle" fill="#0f172a">fecha</text>
+<text x="562" y="121" font-size="16" text-anchor="middle" fill="#0f172a">juego</text>
+<text x="687" y="121" font-size="16" text-anchor="middle" fill="#0f172a">suma</text>
+<rect x="250" y="132" width="125" height="36" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<rect x="375" y="132" width="125" height="36" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<rect x="500" y="132" width="125" height="36" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<rect x="625" y="132" width="125" height="36" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="312" y="157" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<text x="437" y="157" font-size="16" text-anchor="middle" fill="#0f172a">01-01</text>
+<text x="562" y="157" font-size="16" text-anchor="middle" fill="#0f172a">A</text>
+<text x="687" y="157" font-size="16" text-anchor="middle" fill="#0f172a">39</text>
+<rect x="250" y="168" width="125" height="36" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<rect x="375" y="168" width="125" height="36" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<rect x="500" y="168" width="125" height="36" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<rect x="625" y="168" width="125" height="36" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="312" y="193" font-size="16" text-anchor="middle" fill="#0f172a">1</text>
+<text x="437" y="193" font-size="16" text-anchor="middle" fill="#0f172a">01-01</text>
+<text x="562" y="193" font-size="16" text-anchor="middle" fill="#0f172a">C</text>
+<text x="687" y="193" font-size="16" text-anchor="middle" fill="#0f172a">34</text>
+<rect x="250" y="204" width="125" height="36" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<rect x="375" y="204" width="125" height="36" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<rect x="500" y="204" width="125" height="36" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<rect x="625" y="204" width="125" height="36" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="312" y="229" font-size="16" text-anchor="middle" fill="#0f172a">2</text>
+<text x="437" y="229" font-size="16" text-anchor="middle" fill="#0f172a">01-01</text>
+<text x="562" y="229" font-size="16" text-anchor="middle" fill="#0f172a">B</text>
+<text x="687" y="229" font-size="16" text-anchor="middle" fill="#0f172a">27</text>
+<text x="200" y="285" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Por filas</text>
+<text x="800" y="285" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Por columnas</text>
+<rect x="40" y="300" width="440" height="50" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="260" y="332" font-size="16" text-anchor="middle" fill="#0f172a">0 · 01-01 · A · 39 | 1 · 01-01 · C · 34 | 2 · 01-01 · B · 27</text>
+<rect x="520" y="300" width="440" height="50" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="740" y="332" font-size="16" text-anchor="middle" fill="#0f172a">0 1 2 | 01-01 01-01 01-01 | A C B | 39 34 27</text>
+<rect x="40" y="375" width="440" height="150" rx="10" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="60" y="405" font-size="18" fill="#0f172a" font-weight="bold">Ventaja: leer un registro entero</text>
+<text x="60" y="435" font-size="16" fill="#0f172a">Insertar o recuperar una fila toca un solo</text>
+<text x="60" y="459" font-size="16" fill="#0f172a">lugar. Para promediar la suma hay que</text>
+<text x="60" y="483" font-size="16" fill="#0f172a">recorrer todos los bytes de todas las</text>
+<text x="60" y="507" font-size="16" fill="#0f172a">columnas.</text>
+<rect x="520" y="375" width="440" height="150" rx="10" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="540" y="405" font-size="18" fill="#0f172a" font-weight="bold">Ventaja: leer pocas columnas</text>
+<text x="540" y="435" font-size="16" fill="#0f172a">Promediar la suma lee solo su bloque.</text>
+<text x="540" y="459" font-size="16" fill="#0f172a">Los valores contiguos se parecen y se</text>
+<text x="540" y="483" font-size="16" fill="#0f172a">comprimen mejor. Reconstruir una fila</text>
+<text x="540" y="507" font-size="16" fill="#0f172a">exige juntar piezas de varios bloques.</text>
+</svg>

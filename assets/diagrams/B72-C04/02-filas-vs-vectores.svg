@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Ejecución fila a fila frente a ejecución por bloques</title>
+<desc>Dos filas de cajas representan el recorrido de 50000 valores. Fila a fila, el bucle externo se ejecuta 50000 veces. Por bloques de 2048 valores, se ejecuta 25 veces. Ambos obtienen el mismo resultado: promedios de 44,461, 44,453 y 44,43 para los juegos A, B y C.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="44" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="bold">Procesar de uno en uno o por bloques</text>
+<text x="40" y="100" font-size="20" fill="#0f172a" font-weight="bold">Fila a fila: 50.000 pasos del bucle externo</text>
+<rect x="40" y="116" width="40" height="50" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<rect x="84" y="116" width="40" height="50" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<rect x="128" y="116" width="40" height="50" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<rect x="172" y="116" width="40" height="50" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<rect x="216" y="116" width="40" height="50" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<rect x="260" y="116" width="40" height="50" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<rect x="304" y="116" width="40" height="50" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<rect x="348" y="116" width="40" height="50" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="440" y="148" font-size="18" fill="#0f172a">cada caja es un valor; el motor</text>
+<text x="440" y="172" font-size="18" fill="#0f172a">decide qué hacer con cada una</text>
+<text x="40" y="236" font-size="20" fill="#0f172a" font-weight="bold">Por bloques de 2.048: 25 pasos del bucle externo</text>
+<rect x="40" y="252" width="320" height="50" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<rect x="370" y="252" width="320" height="50" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="200" y="284" font-size="16" text-anchor="middle" fill="#0f172a">bloque de 2.048 valores</text>
+<text x="530" y="284" font-size="16" text-anchor="middle" fill="#0f172a">bloque de 2.048 valores</text>
+<text x="720" y="284" font-size="18" fill="#0f172a">… hasta 25 bloques</text>
+<text x="40" y="350" font-size="18" fill="#0f172a">El último bloque tiene 50.000 − 24 · 2.048 = 848 valores.</text>
+<rect x="40" y="380" width="920" height="150" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="60" y="412" font-size="18" fill="#0f172a" font-weight="bold">Lo que no cambia: el resultado</text>
+<text x="60" y="442" font-size="16" fill="#0f172a">Promedio de suma (solo sorteos con suma de 30 o más):  A = 44,461   B = 44,453   C = 44,43</text>
+<text x="60" y="472" font-size="16" fill="#0f172a">Lo que cambia es cuánto trabajo de coordinación se paga por valor: 50.000 decisiones frente a 25.</text>
+<text x="60" y="502" font-size="16" fill="#0f172a">Esta clase cuenta pasos; no mide tiempos, que dependen de la máquina y del lenguaje.</text>
+</svg>

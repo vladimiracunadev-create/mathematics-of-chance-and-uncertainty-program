@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Orden lógico de evaluación de una consulta SELECT</title>
+<desc>Siete etapas encadenadas: FROM, WHERE, GROUP BY, HAVING, SELECT, ORDER BY y LIMIT. Debajo de cada etapa aparece el número de filas o grupos que la consulta de ejemplo del laboratorio tiene en ese punto.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="44" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="bold">Se escribe en un orden y se evalúa en otro</text>
+<text x="500" y="76" font-size="16" text-anchor="middle" fill="#475569">Consulta: juegos con más de 50 sorteos de suma mayor que 40</text>
+<rect x="20" y="110" width="120" height="70" rx="8" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="80" y="152" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">FROM</text>
+<rect x="152" y="110" width="120" height="70" rx="8" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="212" y="152" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">WHERE</text>
+<rect x="284" y="110" width="140" height="70" rx="8" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="354" y="152" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">GROUP BY</text>
+<rect x="436" y="110" width="130" height="70" rx="8" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="501" y="152" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">HAVING</text>
+<rect x="578" y="110" width="130" height="70" rx="8" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="643" y="152" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">SELECT</text>
+<rect x="720" y="110" width="140" height="70" rx="8" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="790" y="152" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">ORDER BY</text>
+<rect x="872" y="110" width="110" height="70" rx="8" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="927" y="152" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">LIMIT</text>
+<text x="80" y="212" font-size="16" text-anchor="middle" fill="#0f172a">600 filas</text>
+<text x="212" y="212" font-size="16" text-anchor="middle" fill="#0f172a">287 filas</text>
+<text x="354" y="212" font-size="16" text-anchor="middle" fill="#0f172a">2 grupos</text>
+<text x="501" y="212" font-size="16" text-anchor="middle" fill="#0f172a">2 grupos</text>
+<text x="643" y="212" font-size="16" text-anchor="middle" fill="#0f172a">2 filas</text>
+<text x="790" y="212" font-size="16" text-anchor="middle" fill="#0f172a">2 filas</text>
+<text x="927" y="212" font-size="16" text-anchor="middle" fill="#0f172a">2 filas</text>
+<rect x="20" y="250" width="465" height="280" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="40" y="282" font-size="18" fill="#0f172a" font-weight="bold">Qué hace cada etapa</text>
+<text x="40" y="312" font-size="16" fill="#0f172a">FROM: elige las tablas y las une.</text>
+<text x="40" y="338" font-size="16" fill="#0f172a">WHERE: descarta filas una por una.</text>
+<text x="40" y="364" font-size="16" fill="#0f172a">GROUP BY: reúne filas en grupos.</text>
+<text x="40" y="390" font-size="16" fill="#0f172a">HAVING: descarta grupos enteros.</text>
+<text x="40" y="416" font-size="16" fill="#0f172a">SELECT: calcula las columnas de salida.</text>
+<text x="40" y="442" font-size="16" fill="#0f172a">ORDER BY: ordena el resultado.</text>
+<text x="40" y="468" font-size="16" fill="#0f172a">LIMIT: corta las primeras filas.</text>
+<rect x="515" y="250" width="465" height="280" rx="10" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="535" y="282" font-size="18" fill="#0f172a" font-weight="bold">Consecuencias prácticas</text>
+<text x="535" y="312" font-size="16" fill="#0f172a">El WHERE no puede usar un promedio:</text>
+<text x="535" y="336" font-size="16" fill="#0f172a">los grupos aún no existen. Para eso</text>
+<text x="535" y="360" font-size="16" fill="#0f172a">está HAVING.</text>
+<text x="535" y="396" font-size="16" fill="#0f172a">Filtrar temprano reduce el trabajo:</text>
+<text x="535" y="420" font-size="16" fill="#0f172a">600 filas pasaron a 287 antes de agrupar.</text>
+<text x="535" y="456" font-size="16" fill="#0f172a">El juego C desapareció en el WHERE:</text>
+<text x="535" y="480" font-size="16" fill="#0f172a">sus sumas nunca superan 40, y un grupo</text>
+<text x="535" y="504" font-size="16" fill="#0f172a">sin filas no se forma.</text>
+</svg>

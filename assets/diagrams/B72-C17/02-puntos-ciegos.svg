@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Dos puntos ciegos de la carga por marca de agua</title>
+<desc>A la izquierda, el borrado físico: la fila 5 desaparece de la fuente y nunca llega como cambio, así que sigue en el destino, que tiene 10 filas frente a 9 de la fuente. A la derecha, el empate de marcas: la fila 12 se confirma después de la carga con la misma marca 12; sin solape no se lee y con un solape de una unidad sí.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Lo que una marca de agua no ve por sí sola</text>
+
+<rect x="30" y="70" width="450" height="440" rx="10" fill="#ffffff" stroke="#b91c1c" stroke-width="2"/>
+<text x="255" y="102" font-size="19" text-anchor="middle" fill="#b91c1c" font-weight="bold">1. El borrado físico</text>
+<rect x="60" y="126" width="170" height="130" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="145" y="156" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Fuente</text>
+<text x="145" y="186" font-size="16" text-anchor="middle" fill="#0f172a">9 filas</text>
+<text x="145" y="214" font-size="16" text-anchor="middle" fill="#0f172a">la fila 5 ya no está</text>
+<rect x="280" y="126" width="170" height="130" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="365" y="156" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Destino</text>
+<text x="365" y="186" font-size="16" text-anchor="middle" fill="#0f172a">10 filas</text>
+<text x="365" y="214" font-size="16" text-anchor="middle" fill="#0f172a">la fila 5 sigue</text>
+<text x="255" y="296" font-size="16" text-anchor="middle" fill="#0f172a">Una fila que ya no existe no tiene marca</text>
+<text x="255" y="322" font-size="16" text-anchor="middle" fill="#0f172a">nueva que leer: el cambio es invisible.</text>
+<text x="255" y="366" font-size="16" text-anchor="middle" fill="#0f172a">Se detecta comparando solo identificadores:</text>
+<text x="255" y="392" font-size="16" text-anchor="middle" fill="#0f172a">sobran en destino [5], no falta ninguno.</text>
+<text x="255" y="436" font-size="16" text-anchor="middle" fill="#0f172a">Remedio: borrado lógico en la fuente</text>
+<text x="255" y="462" font-size="16" text-anchor="middle" fill="#0f172a">(la fila 6 sí llegó, con su indicador).</text>
+
+<rect x="520" y="70" width="450" height="440" rx="10" fill="#ffffff" stroke="#b91c1c" stroke-width="2"/>
+<text x="745" y="102" font-size="19" text-anchor="middle" fill="#b91c1c" font-weight="bold">2. El empate de marcas</text>
+<rect x="550" y="126" width="390" height="46" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="745" y="156" font-size="16" text-anchor="middle" fill="#0f172a">Carga: lee la fila 11 (marca 12); marca de agua 12</text>
+<rect x="550" y="182" width="390" height="46" fill="#fed7aa" stroke="#334155" stroke-width="2"/>
+<text x="745" y="212" font-size="16" text-anchor="middle" fill="#0f172a">Después se confirma la fila 12, también con marca 12</text>
+<rect x="550" y="238" width="390" height="46" fill="#fecaca" stroke="#b91c1c" stroke-width="2"/>
+<text x="745" y="268" font-size="16" text-anchor="middle" fill="#0f172a">Marca mayor que 12: lee 0 filas, la fila 12 no llega</text>
+<rect x="550" y="294" width="390" height="46" fill="#bbf7d0" stroke="#15803d" stroke-width="2"/>
+<text x="745" y="324" font-size="16" text-anchor="middle" fill="#0f172a">Solape 1 y marca mayor o igual: lee 3 filas, llega</text>
+<text x="745" y="378" font-size="16" text-anchor="middle" fill="#0f172a">Releer unas filas es seguro si la carga es</text>
+<text x="745" y="404" font-size="16" text-anchor="middle" fill="#0f172a">idempotente: la clave evita duplicados</text>
+<text x="745" y="430" font-size="16" text-anchor="middle" fill="#0f172a">y la actualización deja el mismo estado.</text>
+<text x="745" y="474" font-size="16" text-anchor="middle" fill="#0f172a">El solape cuesta lecturas repetidas, no datos.</text>
+</svg>

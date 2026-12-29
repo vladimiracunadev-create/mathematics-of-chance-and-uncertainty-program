@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>La regla estadística de frecuencia de bolas</title>
+<desc>Un eje horizontal de 0 a 60 con el umbral en 30,144. La tabla limpia da 11,59 en bruto y 13,76 corregido. La tabla sesgada da 486,67, fuera de la escala. Debajo, las tasas de falsas alarmas en 400 tablas limpias: 0,0125 sin corregir y 0,06 con la corrección, frente al 0,05 que promete el umbral.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="44" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="bold">Una regla que mira la tabla entera</text>
+<line x1="60" y1="190" x2="900" y2="190" stroke="#334155" stroke-width="3"/>
+<text x="60" y="222" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<line x1="60" y1="180" x2="60" y2="200" stroke="#334155" stroke-width="3"/>
+<text x="480" y="222" font-size="16" text-anchor="middle" fill="#0f172a">30</text>
+<line x1="480" y1="180" x2="480" y2="200" stroke="#334155" stroke-width="3"/>
+<text x="900" y="222" font-size="16" text-anchor="middle" fill="#0f172a">60</text>
+<line x1="900" y1="180" x2="900" y2="200" stroke="#334155" stroke-width="3"/>
+<line x1="482" y1="110" x2="482" y2="205" stroke="#b91c1c" stroke-width="4"/>
+<text x="500" y="102" font-size="18" fill="#0f172a" font-weight="bold">Umbral 30,144</text>
+<circle cx="222" cy="190" r="9" fill="#2563eb" stroke="#0f172a" stroke-width="2"/>
+<text x="222" y="150" font-size="16" text-anchor="middle" fill="#0f172a">limpia 11,59</text>
+<circle cx="253" cy="190" r="9" fill="#16a34a" stroke="#0f172a" stroke-width="2"/>
+<text x="290" y="250" font-size="16" text-anchor="middle" fill="#0f172a">corregida 13,76</text>
+<polygon points="900,170 940,190 900,210" fill="#dc2626" stroke="#0f172a" stroke-width="2"/>
+<text x="840" y="150" font-size="16" text-anchor="middle" fill="#0f172a">sesgada 486,67 →</text>
+<text x="500" y="285" font-size="16" text-anchor="middle" fill="#0f172a">Eje: estadístico ji cuadrada de las frecuencias de las 20 bolas (2.000 sorteos por tabla)</text>
+<rect x="40" y="315" width="450" height="215" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="60" y="347" font-size="18" fill="#0f172a" font-weight="bold">Sin corregir: 1,25 % de falsas alarmas</text>
+<text x="60" y="377" font-size="16" fill="#0f172a">El umbral de 30,144 promete 5 %, pero</text>
+<text x="60" y="401" font-size="16" fill="#0f172a">las bolas de un sorteo se extraen sin</text>
+<text x="60" y="425" font-size="16" fill="#0f172a">reemplazo y la varianza real es menor.</text>
+<text x="60" y="455" font-size="16" fill="#0f172a">El detector es demasiado tolerante:</text>
+<text x="60" y="479" font-size="16" fill="#0f172a">una regla que casi nunca alarma puede</text>
+<text x="60" y="503" font-size="16" fill="#0f172a">no ver defectos moderados.</text>
+<rect x="510" y="315" width="450" height="215" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="530" y="347" font-size="18" fill="#0f172a" font-weight="bold">Corregida por 19/16: 6 % de falsas alarmas</text>
+<text x="530" y="377" font-size="16" fill="#0f172a">Multiplicar por 19/16 compensa la</text>
+<text x="530" y="401" font-size="16" fill="#0f172a">extracción sin reemplazo. Con 400 tablas</text>
+<text x="530" y="425" font-size="16" fill="#0f172a">la tasa observada, 6 %, es compatible</text>
+<text x="530" y="449" font-size="16" fill="#0f172a">con el 5 % buscado, dado el azar del</text>
+<text x="530" y="473" font-size="16" fill="#0f172a">propio muestreo de tablas.</text>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Defectos inyectados y violaciones detectadas por regla</title>
+<desc>Tabla en forma de barras con siete reglas. Para cada una se muestran los defectos inyectados y las violaciones detectadas: 5 de 5, 10 de 10, 4 de 4, 8 de 8, 6 de 6, 7 de 7, y la suma consistente detecta 26, de las cuales 12 son propias y 14 son consecuencia de los defectos de rango y de bolas repetidas.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="44" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="bold">52 filas dañadas, 52 filas marcadas</text>
+<text x="40" y="84" font-size="16" fill="#0f172a" font-weight="bold">Regla</text>
+<text x="260" y="84" font-size="16" fill="#0f172a" font-weight="bold">Inyectados</text>
+<text x="400" y="84" font-size="16" fill="#0f172a" font-weight="bold">Violaciones</text>
+<text x="560" y="84" font-size="16" fill="#0f172a" font-weight="bold">Una unidad = 12 píxeles</text>
+<text x="40" y="124" font-size="16" fill="#0f172a">no nulos</text>
+<text x="290" y="124" font-size="16" text-anchor="middle" fill="#0f172a">5</text>
+<text x="440" y="124" font-size="16" text-anchor="middle" fill="#0f172a">5</text>
+<rect x="560" y="106" width="60" height="26" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="40" y="168" font-size="16" fill="#0f172a">unicidad de id</text>
+<text x="290" y="168" font-size="16" text-anchor="middle" fill="#0f172a">10</text>
+<text x="440" y="168" font-size="16" text-anchor="middle" fill="#0f172a">10</text>
+<rect x="560" y="150" width="120" height="26" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="40" y="212" font-size="16" fill="#0f172a">dominio de juego</text>
+<text x="290" y="212" font-size="16" text-anchor="middle" fill="#0f172a">4</text>
+<text x="440" y="212" font-size="16" text-anchor="middle" fill="#0f172a">4</text>
+<rect x="560" y="194" width="48" height="26" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="40" y="256" font-size="16" fill="#0f172a">rango de bolas</text>
+<text x="290" y="256" font-size="16" text-anchor="middle" fill="#0f172a">8</text>
+<text x="440" y="256" font-size="16" text-anchor="middle" fill="#0f172a">8</text>
+<rect x="560" y="238" width="96" height="26" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="40" y="300" font-size="16" fill="#0f172a">bolas distintas</text>
+<text x="290" y="300" font-size="16" text-anchor="middle" fill="#0f172a">6</text>
+<text x="440" y="300" font-size="16" text-anchor="middle" fill="#0f172a">6</text>
+<rect x="560" y="282" width="72" height="26" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="40" y="344" font-size="16" fill="#0f172a">fecha no futura</text>
+<text x="290" y="344" font-size="16" text-anchor="middle" fill="#0f172a">7</text>
+<text x="440" y="344" font-size="16" text-anchor="middle" fill="#0f172a">7</text>
+<rect x="560" y="326" width="84" height="26" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="40" y="388" font-size="16" fill="#0f172a">suma consistente</text>
+<text x="290" y="388" font-size="16" text-anchor="middle" fill="#0f172a">12</text>
+<text x="440" y="388" font-size="16" text-anchor="middle" fill="#0f172a">26</text>
+<rect x="560" y="370" width="144" height="26" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<rect x="704" y="370" width="168" height="26" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="888" y="388" font-size="16" fill="#0f172a">+14</text>
+<rect x="40" y="420" width="920" height="120" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="60" y="452" font-size="18" fill="#0f172a" font-weight="bold">Las 14 marcas «de más» de la suma no son falsas alarmas</text>
+<text x="60" y="482" font-size="16" fill="#0f172a">Son las 8 filas de rango y las 6 de bolas repetidas: al cambiar una bola, la suma dejó de coincidir.</text>
+<text x="60" y="508" font-size="16" fill="#0f172a">Una regla detecta lo que se rompe, no la causa. Se cuentan filas distintas, no marcas.</text>
+</svg>

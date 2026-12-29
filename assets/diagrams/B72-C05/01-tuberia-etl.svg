@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Tubería ETL con las cifras del laboratorio</title>
+<desc>Tres etapas: extraer 1039 registros, transformar y separar 957 válidos de 82 apartados, y cargar 957 filas en la tabla de destino. Los 82 apartados se desglosan en 22 duplicados exactos, 10 sustituidos por una versión posterior, 7 por juego inválido, 8 por rango, y 35 por suma vacía o no numérica.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="44" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="bold">Extraer, transformar, cargar: todo registro se cuenta</text>
+<rect x="30" y="80" width="260" height="150" rx="10" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="160" y="114" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Extraer</text>
+<text x="160" y="146" font-size="16" text-anchor="middle" fill="#0f172a">Leer el CSV de origen</text>
+<text x="160" y="170" font-size="16" text-anchor="middle" fill="#0f172a">sin interpretar nada</text>
+<text x="160" y="204" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">1.039 registros</text>
+<rect x="370" y="80" width="260" height="150" rx="10" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="500" y="114" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Transformar</text>
+<text x="500" y="146" font-size="16" text-anchor="middle" fill="#0f172a">Normalizar, validar,</text>
+<text x="500" y="170" font-size="16" text-anchor="middle" fill="#0f172a">quitar duplicados</text>
+<text x="500" y="204" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">957 buenos + 82 apartados</text>
+<rect x="710" y="80" width="260" height="150" rx="10" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="840" y="114" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Cargar</text>
+<text x="840" y="146" font-size="16" text-anchor="middle" fill="#0f172a">Escribir en la tabla</text>
+<text x="840" y="170" font-size="16" text-anchor="middle" fill="#0f172a">con clave primaria</text>
+<text x="840" y="204" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">957 filas</text>
+<line x1="290" y1="155" x2="370" y2="155" stroke="#334155" stroke-width="3"/>
+<line x1="630" y1="155" x2="710" y2="155" stroke="#334155" stroke-width="3"/>
+<line x1="500" y1="230" x2="500" y2="270" stroke="#334155" stroke-width="3"/>
+<rect x="30" y="270" width="940" height="170" rx="10" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="500" y="304" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Los 82 apartados no se tiran: van a una tabla de rechazos con su motivo</text>
+<text x="60" y="344" font-size="18" fill="#0f172a">22 duplicados exactos</text>
+<text x="360" y="344" font-size="18" fill="#0f172a">10 sustituidos por una versión posterior</text>
+<text x="60" y="380" font-size="18" fill="#0f172a">7 con juego inválido</text>
+<text x="360" y="380" font-size="18" fill="#0f172a">8 con suma fuera de rango</text>
+<text x="700" y="380" font-size="18" fill="#0f172a">35 con suma vacía</text>
+<text x="60" y="416" font-size="16" fill="#0f172a">Datos realmente perdidos: 7 + 8 + 35 = 50. Los otros 32 son copias o versiones antiguas de filas que sí se cargaron.</text>
+<rect x="30" y="466" width="940" height="70" rx="10" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="500" y="496" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Cuadre de control: 1.039 = 957 + 82</text>
+<text x="500" y="522" font-size="16" text-anchor="middle" fill="#0f172a">Si la suma no cierra, la tubería perdió o inventó registros y no debe darse por buena.</text>
+</svg>

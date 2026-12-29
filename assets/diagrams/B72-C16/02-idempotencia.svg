@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Repetir un lote: ingesta ingenua frente a ingesta idempotente</title>
+<desc>Dos columnas. A la izquierda, la ingesta ingenua que carga el mismo lote de 10 filas dos veces acaba con 20 filas y solo 10 identificadores distintos. A la derecha, la ingesta con registro de lotes y huella carga 10 filas la primera vez, omite la segunda y rechaza con conflicto un archivo con el mismo nombre pero otro contenido.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Repetir una ingesta no debe cambiar el resultado</text>
+
+<rect x="30" y="70" width="450" height="440" rx="10" fill="#ffffff" stroke="#b91c1c" stroke-width="2"/>
+<text x="255" y="102" font-size="19" text-anchor="middle" fill="#b91c1c" font-weight="bold">Ingesta ingenua</text>
+<text x="255" y="130" font-size="16" text-anchor="middle" fill="#0f172a">sin clave, sin registro de lotes</text>
+<rect x="60" y="150" width="390" height="50" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="255" y="182" font-size="16" text-anchor="middle" fill="#0f172a">Primera pasada: 10 filas</text>
+<rect x="60" y="210" width="390" height="50" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="255" y="242" font-size="16" text-anchor="middle" fill="#0f172a">Segunda pasada: otras 10 filas iguales</text>
+<rect x="60" y="290" width="390" height="70" fill="#fecaca" stroke="#b91c1c" stroke-width="3"/>
+<text x="255" y="320" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Resultado: 20 filas</text>
+<text x="255" y="346" font-size="16" text-anchor="middle" fill="#0f172a">solo 10 identificadores distintos</text>
+<text x="255" y="402" font-size="16" text-anchor="middle" fill="#0f172a">Cada reintento tras un fallo duplica datos.</text>
+<text x="255" y="430" font-size="16" text-anchor="middle" fill="#0f172a">Una suma o un conteo posterior sale doble</text>
+<text x="255" y="458" font-size="16" text-anchor="middle" fill="#0f172a">y nada avisa del error.</text>
+
+<rect x="520" y="70" width="450" height="440" rx="10" fill="#ffffff" stroke="#15803d" stroke-width="2"/>
+<text x="745" y="102" font-size="19" text-anchor="middle" fill="#15803d" font-weight="bold">Ingesta idempotente</text>
+<text x="745" y="130" font-size="16" text-anchor="middle" fill="#0f172a">con nombre de lote, huella y clave primaria</text>
+<rect x="550" y="150" width="390" height="50" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="745" y="182" font-size="16" text-anchor="middle" fill="#0f172a">Primera pasada: cargado 10</text>
+<rect x="550" y="210" width="390" height="50" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="745" y="242" font-size="16" text-anchor="middle" fill="#0f172a">Segunda pasada: omitido</text>
+<rect x="550" y="270" width="390" height="50" fill="#fed7aa" stroke="#334155" stroke-width="2"/>
+<text x="745" y="302" font-size="16" text-anchor="middle" fill="#0f172a">Mismo nombre, otro contenido: conflicto</text>
+<rect x="550" y="340" width="390" height="50" fill="#bbf7d0" stroke="#15803d" stroke-width="3"/>
+<text x="745" y="372" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Resultado: 26 filas en tres lotes</text>
+<text x="745" y="422" font-size="16" text-anchor="middle" fill="#0f172a">Repetir el lote B no cambia el total.</text>
+<text x="745" y="450" font-size="16" text-anchor="middle" fill="#0f172a">Un cambio silencioso del archivo no pasa:</text>
+<text x="745" y="478" font-size="16" text-anchor="middle" fill="#0f172a">la huella distinta lo delata.</text>
+</svg>

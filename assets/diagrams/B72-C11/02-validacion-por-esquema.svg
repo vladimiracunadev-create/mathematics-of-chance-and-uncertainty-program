@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Validación de seis filas contra un esquema de cuatro columnas</title>
+<desc>Tabla con seis filas y cuatro columnas: id entero, fecha, monto decimal que admite vacío y código postal de cinco dígitos. Las filas 1 y 6 son válidas. Fallan la fecha 2024-02-30 en la fila 2, el monto abc en la fila 3, el id x en la fila 4 y el código postal 1234 en la fila 5. Resultado: 2 filas válidas de 6.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cada celda se convierte según su tipo; la que no se convierte, falla</text>
+<rect x="40" y="62" width="70" height="56" fill="#e2e8f0" stroke="#334155" stroke-width="1"/>
+<text x="75" y="96" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">fila</text>
+<rect x="110" y="62" width="150" height="56" fill="#bae6fd" stroke="#334155" stroke-width="1"/>
+<text x="185" y="86" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">id</text>
+<text x="185" y="108" font-size="14" text-anchor="middle" fill="#0f172a">entero</text>
+<rect x="260" y="62" width="260" height="56" fill="#bae6fd" stroke="#334155" stroke-width="1"/>
+<text x="390" y="86" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">fecha</text>
+<text x="390" y="108" font-size="14" text-anchor="middle" fill="#0f172a">fecha ISO</text>
+<rect x="520" y="62" width="200" height="56" fill="#bae6fd" stroke="#334155" stroke-width="1"/>
+<text x="620" y="86" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">monto</text>
+<text x="620" y="108" font-size="14" text-anchor="middle" fill="#0f172a">decimal, admite vacío</text>
+<rect x="720" y="62" width="240" height="56" fill="#bae6fd" stroke="#334155" stroke-width="1"/>
+<text x="840" y="86" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">cp</text>
+<text x="840" y="108" font-size="14" text-anchor="middle" fill="#0f172a">texto de 5 dígitos</text>
+<rect x="40" y="118" width="70" height="48" fill="#ffffff" stroke="#334155" stroke-width="1"/><text x="75" y="149" font-size="16" text-anchor="middle" fill="#0f172a">1</text>
+<rect x="110" y="118" width="150" height="48" fill="#dcfce7" stroke="#334155" stroke-width="1"/><text x="185" y="149" font-size="16" text-anchor="middle" fill="#0f172a">1</text>
+<rect x="260" y="118" width="260" height="48" fill="#dcfce7" stroke="#334155" stroke-width="1"/><text x="390" y="149" font-size="16" text-anchor="middle" fill="#0f172a">2024-03-01</text>
+<rect x="520" y="118" width="200" height="48" fill="#dcfce7" stroke="#334155" stroke-width="1"/><text x="620" y="149" font-size="16" text-anchor="middle" fill="#0f172a">10.50</text>
+<rect x="720" y="118" width="240" height="48" fill="#dcfce7" stroke="#334155" stroke-width="1"/><text x="840" y="149" font-size="16" text-anchor="middle" fill="#0f172a">01234</text>
+<rect x="40" y="166" width="70" height="48" fill="#ffffff" stroke="#334155" stroke-width="1"/><text x="75" y="197" font-size="16" text-anchor="middle" fill="#0f172a">2</text>
+<rect x="110" y="166" width="150" height="48" fill="#dcfce7" stroke="#334155" stroke-width="1"/><text x="185" y="197" font-size="16" text-anchor="middle" fill="#0f172a">2</text>
+<rect x="260" y="166" width="260" height="48" fill="#fecaca" stroke="#991b1b" stroke-width="3"/><text x="390" y="197" font-size="16" text-anchor="middle" fill="#0f172a">2024-02-30</text>
+<rect x="520" y="166" width="200" height="48" fill="#dcfce7" stroke="#334155" stroke-width="1"/><text x="620" y="197" font-size="16" text-anchor="middle" fill="#0f172a">7.25</text>
+<rect x="720" y="166" width="240" height="48" fill="#dcfce7" stroke="#334155" stroke-width="1"/><text x="840" y="197" font-size="16" text-anchor="middle" fill="#0f172a">12345</text>
+<rect x="40" y="214" width="70" height="48" fill="#ffffff" stroke="#334155" stroke-width="1"/><text x="75" y="245" font-size="16" text-anchor="middle" fill="#0f172a">3</text>
+<rect x="110" y="214" width="150" height="48" fill="#dcfce7" stroke="#334155" stroke-width="1"/><text x="185" y="245" font-size="16" text-anchor="middle" fill="#0f172a">3</text>
+<rect x="260" y="214" width="260" height="48" fill="#dcfce7" stroke="#334155" stroke-width="1"/><text x="390" y="245" font-size="16" text-anchor="middle" fill="#0f172a">2024-03-03</text>
+<rect x="520" y="214" width="200" height="48" fill="#fecaca" stroke="#991b1b" stroke-width="3"/><text x="620" y="245" font-size="16" text-anchor="middle" fill="#0f172a">abc</text>
+<rect x="720" y="214" width="240" height="48" fill="#dcfce7" stroke="#334155" stroke-width="1"/><text x="840" y="245" font-size="16" text-anchor="middle" fill="#0f172a">12345</text>
+<rect x="40" y="262" width="70" height="48" fill="#ffffff" stroke="#334155" stroke-width="1"/><text x="75" y="293" font-size="16" text-anchor="middle" fill="#0f172a">4</text>
+<rect x="110" y="262" width="150" height="48" fill="#fecaca" stroke="#991b1b" stroke-width="3"/><text x="185" y="293" font-size="16" text-anchor="middle" fill="#0f172a">x</text>
+<rect x="260" y="262" width="260" height="48" fill="#dcfce7" stroke="#334155" stroke-width="1"/><text x="390" y="293" font-size="16" text-anchor="middle" fill="#0f172a">2024-03-04</text>
+<rect x="520" y="262" width="200" height="48" fill="#dcfce7" stroke="#334155" stroke-width="1"/><text x="620" y="293" font-size="16" text-anchor="middle" fill="#0f172a">3.00</text>
+<rect x="720" y="262" width="240" height="48" fill="#dcfce7" stroke="#334155" stroke-width="1"/><text x="840" y="293" font-size="16" text-anchor="middle" fill="#0f172a">12345</text>
+<rect x="40" y="310" width="70" height="48" fill="#ffffff" stroke="#334155" stroke-width="1"/><text x="75" y="341" font-size="16" text-anchor="middle" fill="#0f172a">5</text>
+<rect x="110" y="310" width="150" height="48" fill="#dcfce7" stroke="#334155" stroke-width="1"/><text x="185" y="341" font-size="16" text-anchor="middle" fill="#0f172a">5</text>
+<rect x="260" y="310" width="260" height="48" fill="#dcfce7" stroke="#334155" stroke-width="1"/><text x="390" y="341" font-size="16" text-anchor="middle" fill="#0f172a">2024-03-05</text>
+<rect x="520" y="310" width="200" height="48" fill="#fef9c3" stroke="#334155" stroke-width="1"/><text x="620" y="341" font-size="16" text-anchor="middle" fill="#0f172a">(vacío, admitido)</text>
+<rect x="720" y="310" width="240" height="48" fill="#fecaca" stroke="#991b1b" stroke-width="3"/><text x="840" y="341" font-size="16" text-anchor="middle" fill="#0f172a">1234</text>
+<rect x="40" y="358" width="70" height="48" fill="#ffffff" stroke="#334155" stroke-width="1"/><text x="75" y="389" font-size="16" text-anchor="middle" fill="#0f172a">6</text>
+<rect x="110" y="358" width="150" height="48" fill="#dcfce7" stroke="#334155" stroke-width="1"/><text x="185" y="389" font-size="16" text-anchor="middle" fill="#0f172a">6</text>
+<rect x="260" y="358" width="260" height="48" fill="#dcfce7" stroke="#334155" stroke-width="1"/><text x="390" y="389" font-size="16" text-anchor="middle" fill="#0f172a">2024-03-06</text>
+<rect x="520" y="358" width="200" height="48" fill="#dcfce7" stroke="#334155" stroke-width="1"/><text x="620" y="389" font-size="16" text-anchor="middle" fill="#0f172a">4.10</text>
+<rect x="720" y="358" width="240" height="48" fill="#dcfce7" stroke="#334155" stroke-width="1"/><text x="840" y="389" font-size="16" text-anchor="middle" fill="#0f172a">54321</text>
+<text x="500" y="452" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Filas válidas: 2 de 6 (la 1 y la 6)</text>
+<text x="500" y="484" font-size="16" text-anchor="middle" fill="#0f172a">Errores por columna, con el número de fila: fecha [2], monto [3], id [4], cp [5]</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#475569">Rojo: no se puede convertir al tipo declarado. Amarillo: vacío permitido por el esquema.</text>
+</svg>

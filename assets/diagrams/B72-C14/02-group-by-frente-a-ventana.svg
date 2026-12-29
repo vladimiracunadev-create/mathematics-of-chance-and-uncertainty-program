@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Agrupar colapsa las filas y una ventana las conserva</title>
+<desc>A la izquierda, la agrupación por juego devuelve dos filas: A con 6 sorteos y suma 504, y B con 6 sorteos y suma 445. A la derecha, la ventana con partición por juego devuelve las doce filas, y a cada fila le añade el total de su juego, 504 para A y 445 para B.</desc>
+<defs><marker id="f" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Dos maneras de sumar por juego</text>
+<text x="500" y="70" font-size="16" text-anchor="middle" fill="#475569">Las mismas 12 filas de entrada, dos formas de salida</text>
+
+<rect x="40" y="100" width="360" height="50" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="220" y="132" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">GROUP BY juego</text>
+<rect x="40" y="150" width="360" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="60" y="179" font-size="17" fill="#0f172a">juego</text>
+<text x="170" y="179" font-size="17" fill="#0f172a">filas</text>
+<text x="270" y="179" font-size="17" fill="#0f172a">suma total</text>
+<rect x="40" y="194" width="360" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="60" y="223" font-size="17" fill="#0f172a">A</text>
+<text x="170" y="223" font-size="17" fill="#0f172a">6</text>
+<text x="270" y="223" font-size="17" fill="#0f172a">504</text>
+<rect x="40" y="238" width="360" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="60" y="267" font-size="17" fill="#0f172a">B</text>
+<text x="170" y="267" font-size="17" fill="#0f172a">6</text>
+<text x="270" y="267" font-size="17" fill="#0f172a">445</text>
+<text x="220" y="316" font-size="16" text-anchor="middle" fill="#0f172a">12 filas entran, 2 salen.</text>
+<text x="220" y="342" font-size="16" text-anchor="middle" fill="#0f172a">Se pierde el detalle de cada sorteo.</text>
+
+<line x1="415" y1="200" x2="470" y2="200" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<text x="442" y="190" font-size="15" text-anchor="middle" fill="#0f172a">vs</text>
+
+<rect x="490" y="100" width="470" height="50" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="725" y="132" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">SUM(suma) OVER (PARTITION BY juego)</text>
+<rect x="490" y="150" width="470" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="510" y="179" font-size="17" fill="#0f172a">juego</text>
+<text x="610" y="179" font-size="17" fill="#0f172a">día</text>
+<text x="690" y="179" font-size="17" fill="#0f172a">suma</text>
+<text x="790" y="179" font-size="17" fill="#0f172a">total del juego</text>
+<rect x="490" y="194" width="470" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="510" y="223" font-size="17" fill="#0f172a">A</text>
+<text x="610" y="223" font-size="17" fill="#0f172a">1</text>
+<text x="690" y="223" font-size="17" fill="#0f172a">93</text>
+<text x="790" y="223" font-size="17" fill="#0f172a">504</text>
+<rect x="490" y="238" width="470" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="510" y="267" font-size="17" fill="#0f172a">A</text>
+<text x="610" y="267" font-size="17" fill="#0f172a">2</text>
+<text x="690" y="267" font-size="17" fill="#0f172a">68</text>
+<text x="790" y="267" font-size="17" fill="#0f172a">504</text>
+<rect x="490" y="282" width="470" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="510" y="311" font-size="17" fill="#0f172a">B</text>
+<text x="610" y="311" font-size="17" fill="#0f172a">1</text>
+<text x="690" y="311" font-size="17" fill="#0f172a">81</text>
+<text x="790" y="311" font-size="17" fill="#0f172a">445</text>
+<text x="725" y="352" font-size="16" text-anchor="middle" fill="#0f172a">12 filas entran, 12 salen (se muestran 3).</text>
+
+<rect x="40" y="390" width="920" height="140" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="500" y="422" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Qué elegir</text>
+<text x="500" y="454" font-size="16" text-anchor="middle" fill="#0f172a">La agrupación sirve para un informe resumido, con una fila por grupo.</text>
+<text x="500" y="482" font-size="16" text-anchor="middle" fill="#0f172a">La ventana sirve cuando cada fila necesita ver a las demás: porcentaje del total, acumulado, anterior.</text>
+<text x="500" y="510" font-size="16" text-anchor="middle" fill="#0f172a">Ambas dan las mismas sumas por juego; solo cambia cuántas filas quedan.</text>
+</svg>

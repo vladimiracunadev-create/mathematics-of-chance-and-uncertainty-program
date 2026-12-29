@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Plano bitemporal de las cuatro filas del precio P1</title>
+<desc>Plano con el tiempo de registro en el eje horizontal y el tiempo de validez en el eje vertical. Cuatro rectángulos cubren el plano sin solaparse: precio 100 hasta el 15 de febrero de registro, un resto de 100 entre el 15 de febrero y el 15 de marzo, precio 120 desde el 15 de febrero y precio corregido 90 desde el 15 de marzo. Dos puntos A y B muestran dos consultas.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="34" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Cada fila es un rectángulo: validez por registro</text>
+<text x="20" y="66" font-size="16" fill="#334155" font-weight="bold">Tiempo de validez ↑</text>
+<rect x="120" y="90" width="338" height="390" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<rect x="458" y="304" width="210" height="176" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<rect x="458" y="90" width="422" height="214" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<rect x="668" y="304" width="212" height="176" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="289" y="190" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="bold">100</text>
+<text x="289" y="220" font-size="16" text-anchor="middle" fill="#0f172a">fila 1: alta del 1 ene</text>
+<text x="289" y="244" font-size="16" text-anchor="middle" fill="#0f172a">visible hasta el 15 feb</text>
+<text x="563" y="385" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">100 (resto)</text>
+<text x="563" y="412" font-size="16" text-anchor="middle" fill="#0f172a">visible 15 feb a 15 mar</text>
+<text x="669" y="190" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="bold">120</text>
+<text x="669" y="220" font-size="16" text-anchor="middle" fill="#0f172a">fila 3: subida real del 15 feb</text>
+<text x="774" y="410" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="bold">90</text>
+<text x="774" y="438" font-size="16" text-anchor="middle" fill="#0f172a">corrección del 15 mar</text>
+<circle cx="420" cy="359" r="8" fill="#0f172a"/>
+<text x="330" y="337" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">A: sabido el 10 feb da 100</text>
+<circle cx="795" cy="359" r="8" fill="#0f172a"/>
+<text x="774" y="337" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">B: sabido 1 abr da 90</text>
+<line x1="120" y1="480" x2="900" y2="480" stroke="#0f172a" stroke-width="2"/>
+<line x1="120" y1="480" x2="120" y2="80" stroke="#0f172a" stroke-width="2"/>
+<text x="120" y="504" font-size="16" text-anchor="middle" fill="#334155">1 ene</text>
+<text x="458" y="504" font-size="16" text-anchor="middle" fill="#334155">15 feb</text>
+<text x="668" y="504" font-size="16" text-anchor="middle" fill="#334155">15 mar</text>
+<text x="880" y="504" font-size="16" text-anchor="middle" fill="#334155">abierto</text>
+<text x="110" y="486" font-size="16" text-anchor="end" fill="#334155">1 ene</text>
+<text x="110" y="310" font-size="16" text-anchor="end" fill="#334155">15 feb</text>
+<text x="110" y="96" font-size="16" text-anchor="end" fill="#334155">abierto</text>
+<text x="500" y="538" font-size="16" text-anchor="middle" fill="#334155" font-weight="bold">Tiempo de registro →</text>
+</svg>

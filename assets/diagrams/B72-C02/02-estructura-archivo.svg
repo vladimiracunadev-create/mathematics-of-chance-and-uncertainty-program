@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Estructura de un archivo columnar con grupos de filas y pie</title>
+<desc>Un archivo comienza con una marca mágica, contiene grupos de filas y cada grupo contiene un trozo por columna. Al final están el pie con metadatos, su longitud en cuatro bytes y la marca mágica repetida. El lector empieza por el final.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="44" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="bold">El archivo se lee de atrás hacia adelante</text>
+<rect x="30" y="80" width="90" height="90" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="75" y="120" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Marca</text>
+<text x="75" y="144" font-size="16" text-anchor="middle" fill="#0f172a">inicial</text>
+<rect x="120" y="80" width="300" height="90" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="270" y="108" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Grupo de filas 1</text>
+<text x="270" y="134" font-size="16" text-anchor="middle" fill="#0f172a">un trozo por columna,</text>
+<text x="270" y="156" font-size="16" text-anchor="middle" fill="#0f172a">cada uno comprimido</text>
+<rect x="420" y="80" width="300" height="90" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="570" y="108" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Grupo de filas 2</text>
+<text x="570" y="134" font-size="16" text-anchor="middle" fill="#0f172a">mismas columnas,</text>
+<text x="570" y="156" font-size="16" text-anchor="middle" fill="#0f172a">otras filas</text>
+<rect x="720" y="80" width="130" height="90" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="785" y="120" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Pie</text>
+<text x="785" y="144" font-size="16" text-anchor="middle" fill="#0f172a">metadatos</text>
+<rect x="850" y="80" width="60" height="90" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="880" y="120" font-size="16" text-anchor="middle" fill="#0f172a">4 B</text>
+<text x="880" y="144" font-size="16" text-anchor="middle" fill="#0f172a">largo</text>
+<rect x="910" y="80" width="60" height="90" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="940" y="120" font-size="16" text-anchor="middle" fill="#0f172a">Marca</text>
+<text x="940" y="144" font-size="16" text-anchor="middle" fill="#0f172a">final</text>
+<text x="500" y="215" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Orden de lectura de una consulta</text>
+<rect x="40" y="240" width="215" height="170" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="60" y="272" font-size="18" fill="#0f172a" font-weight="bold">1. Ir al final</text>
+<text x="60" y="302" font-size="16" fill="#0f172a">Se leen los últimos</text>
+<text x="60" y="326" font-size="16" fill="#0f172a">bytes: la marca y el</text>
+<text x="60" y="350" font-size="16" fill="#0f172a">largo del pie. Así se</text>
+<text x="60" y="374" font-size="16" fill="#0f172a">sabe dónde empieza.</text>
+<rect x="270" y="240" width="215" height="170" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="290" y="272" font-size="18" fill="#0f172a" font-weight="bold">2. Leer el pie</text>
+<text x="290" y="302" font-size="16" fill="#0f172a">Contiene posición,</text>
+<text x="290" y="326" font-size="16" fill="#0f172a">tamaño, mínimo y</text>
+<text x="290" y="350" font-size="16" fill="#0f172a">máximo de cada trozo</text>
+<text x="290" y="374" font-size="16" fill="#0f172a">de cada grupo.</text>
+<rect x="500" y="240" width="215" height="170" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="520" y="272" font-size="18" fill="#0f172a" font-weight="bold">3. Descartar</text>
+<text x="520" y="302" font-size="16" fill="#0f172a">Si el rango de un</text>
+<text x="520" y="326" font-size="16" fill="#0f172a">grupo no puede</text>
+<text x="520" y="350" font-size="16" fill="#0f172a">contener lo buscado,</text>
+<text x="520" y="374" font-size="16" fill="#0f172a">no se toca.</text>
+<rect x="730" y="240" width="230" height="170" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="750" y="272" font-size="18" fill="#0f172a" font-weight="bold">4. Leer lo necesario</text>
+<text x="750" y="302" font-size="16" fill="#0f172a">Solo los trozos de</text>
+<text x="750" y="326" font-size="16" fill="#0f172a">las columnas pedidas,</text>
+<text x="750" y="350" font-size="16" fill="#0f172a">en los grupos que</text>
+<text x="750" y="374" font-size="16" fill="#0f172a">sobrevivieron.</text>
+<rect x="40" y="440" width="920" height="90" rx="10" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="500" y="474" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">El pie va al final porque el archivo se escribe de una sola pasada</text>
+<text x="500" y="500" font-size="16" text-anchor="middle" fill="#0f172a">Solo cuando todos los trozos están escritos se conocen sus posiciones y se puede escribir el índice.</text>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Pico de memoria de tres maneras de sumar por grupo</title>
+<desc>Gráfico de barras horizontales en escala logarítmica con el pico de memoria medido con tracemalloc para tres métodos sobre doscientas mil filas: todo en memoria con diccionarios, aproximadamente cincuenta y siete megabytes; columnas compactas, aproximadamente dos megabytes; lectura por flujo, aproximadamente cuarenta y siete kilobytes.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Mismo resultado, picos de memoria muy distintos</text>
+<text x="500" y="64" font-size="16" text-anchor="middle" fill="#334155">Escala logarítmica; una sola ejecución, cifras aproximadas</text>
+<text x="190" y="148" font-size="18" text-anchor="end" fill="#0f172a" font-weight="bold">Todo en memoria</text>
+<rect x="200" y="110" width="563" height="60" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="775" y="148" font-size="18" fill="#0f172a" font-weight="bold">aprox. 57 MB</text>
+<text x="190" y="258" font-size="18" text-anchor="end" fill="#0f172a" font-weight="bold">Columnas compactas</text>
+<rect x="200" y="220" width="343" height="60" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="555" y="258" font-size="18" fill="#0f172a" font-weight="bold">aprox. 1,9 MB</text>
+<text x="190" y="368" font-size="18" text-anchor="end" fill="#0f172a" font-weight="bold">Flujo por filas</text>
+<rect x="200" y="330" width="101" height="60" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="313" y="368" font-size="18" fill="#0f172a" font-weight="bold">aprox. 47 KB</text>
+<line x1="200" y1="440" x2="800" y2="440" stroke="#0f172a" stroke-width="2"/>
+<line x1="200" y1="440" x2="200" y2="450" stroke="#0f172a" stroke-width="2"/>
+<text x="200" y="474" font-size="16" text-anchor="middle" fill="#334155">10 KB</text>
+<line x1="350" y1="440" x2="350" y2="450" stroke="#0f172a" stroke-width="2"/>
+<text x="350" y="474" font-size="16" text-anchor="middle" fill="#334155">100 KB</text>
+<line x1="500" y1="440" x2="500" y2="450" stroke="#0f172a" stroke-width="2"/>
+<text x="500" y="474" font-size="16" text-anchor="middle" fill="#334155">1 MB</text>
+<line x1="650" y1="440" x2="650" y2="450" stroke="#0f172a" stroke-width="2"/>
+<text x="650" y="474" font-size="16" text-anchor="middle" fill="#334155">10 MB</text>
+<line x1="800" y1="440" x2="800" y2="450" stroke="#0f172a" stroke-width="2"/>
+<text x="800" y="474" font-size="16" text-anchor="middle" fill="#334155">100 MB</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#0f172a">tracemalloc mide solo la memoria que pide Python, no la caché interna de SQLite</text>
+</svg>

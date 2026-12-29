@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Descomposición en cuatro tablas relacionadas por claves</title>
+<desc>Cuatro tablas: cliente con 4 filas, producto con 4 filas, pedido con 8 filas y linea con 12 filas. Las flechas muestran las claves foráneas: pedido apunta a cliente, linea apunta a pedido y linea apunta a producto. Las cuatro tablas suman 72 celdas frente a 84 de la tabla ancha.</desc>
+<defs>
+<marker id="s" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker>
+</defs>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cada hecho en un solo lugar</text>
+<rect x="40" y="80" width="260" height="130" rx="8" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="170" y="112" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">cliente</text>
+<text x="170" y="144" font-size="16" text-anchor="middle" fill="#0f172a">clave: cliente</text>
+<text x="170" y="170" font-size="16" text-anchor="middle" fill="#0f172a">ciudad</text>
+<text x="170" y="196" font-size="15" text-anchor="middle" fill="#475569">4 filas × 2 = 8 celdas</text>
+<rect x="370" y="80" width="260" height="130" rx="8" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="500" y="112" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">pedido</text>
+<text x="500" y="144" font-size="16" text-anchor="middle" fill="#0f172a">clave: pedido</text>
+<text x="500" y="170" font-size="16" text-anchor="middle" fill="#0f172a">cliente (foránea)</text>
+<text x="500" y="196" font-size="15" text-anchor="middle" fill="#475569">8 filas × 2 = 16 celdas</text>
+<rect x="700" y="80" width="260" height="130" rx="8" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="830" y="112" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">producto</text>
+<text x="830" y="144" font-size="16" text-anchor="middle" fill="#0f172a">clave: producto</text>
+<text x="830" y="170" font-size="16" text-anchor="middle" fill="#0f172a">categoría, precio</text>
+<text x="830" y="196" font-size="15" text-anchor="middle" fill="#475569">4 filas × 3 = 12 celdas</text>
+<rect x="370" y="330" width="260" height="140" rx="8" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="500" y="362" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">linea</text>
+<text x="500" y="394" font-size="16" text-anchor="middle" fill="#0f172a">clave: pedido + producto</text>
+<text x="500" y="420" font-size="16" text-anchor="middle" fill="#0f172a">cantidad</text>
+<text x="500" y="452" font-size="15" text-anchor="middle" fill="#475569">12 filas × 3 = 36 celdas</text>
+<line x1="366" y1="145" x2="304" y2="145" stroke="#334155" stroke-width="3" marker-end="url(#s)"/>
+<line x1="500" y1="330" x2="500" y2="214" stroke="#334155" stroke-width="3" marker-end="url(#s)"/>
+<line x1="630" y1="400" x2="830" y2="400" stroke="#334155" stroke-width="3"/>
+<line x1="830" y1="400" x2="830" y2="214" stroke="#334155" stroke-width="3" marker-end="url(#s)"/>
+<text x="335" y="132" font-size="14" text-anchor="middle" fill="#0f172a">cliente</text>
+<text x="545" y="280" font-size="14" fill="#0f172a">pedido</text>
+<text x="840" y="320" font-size="14" fill="#0f172a">producto</text>
+<rect x="40" y="330" width="290" height="140" rx="8" fill="#ffffff" stroke="#64748b" stroke-width="2"/>
+<text x="185" y="364" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Celdas guardadas</text>
+<text x="185" y="396" font-size="16" text-anchor="middle" fill="#0f172a">tabla ancha: 84</text>
+<text x="185" y="424" font-size="16" text-anchor="middle" fill="#0f172a">cuatro tablas: 72</text>
+<text x="185" y="452" font-size="15" text-anchor="middle" fill="#475569">ahorro: 12 celdas</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#475569">Las flechas van de la clave foránea a la clave primaria a la que apuntan.</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Una descomposición con pérdida inventa filas al reunir las tablas</title>
+<desc>La tabla ancha, proyectada a las columnas cliente, producto y pedido, tiene 12 filas distintas. Si se separa en dos tablas, una con cliente y producto y otra con producto y pedido, y se reúnen por producto, aparecen 39 filas: 27 son espurias. Un ejemplo es la fila de ana, mouse y pedido 2, que nunca ocurrió.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Separar mal: al reunir aparecen filas que nunca existieron</text>
+<rect x="40" y="76" width="420" height="120" rx="8" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="250" y="108" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">r1 (cliente, producto)</text>
+<text x="250" y="140" font-size="16" text-anchor="middle" fill="#0f172a">pares distintos de cliente y producto</text>
+<text x="250" y="170" font-size="16" text-anchor="middle" fill="#0f172a">el pedido se ha perdido</text>
+<rect x="540" y="76" width="420" height="120" rx="8" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="750" y="108" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">r2 (producto, pedido)</text>
+<text x="750" y="140" font-size="16" text-anchor="middle" fill="#0f172a">pares distintos de producto y pedido</text>
+<text x="750" y="170" font-size="16" text-anchor="middle" fill="#0f172a">el cliente se ha perdido</text>
+<text x="500" y="250" font-size="18" text-anchor="middle" fill="#0f172a">reunir r1 y r2 por producto</text>
+<text x="170" y="320" font-size="17" text-anchor="end" fill="#0f172a">filas reales</text>
+<rect x="190" y="298" width="180" height="32" fill="#22c55e" stroke="#334155" stroke-width="1"/>
+<text x="382" y="321" font-size="16" fill="#0f172a">12</text>
+<text x="170" y="380" font-size="17" text-anchor="end" fill="#0f172a">tras reunir</text>
+<rect x="190" y="358" width="585" height="32" fill="#f97316" stroke="#334155" stroke-width="1"/>
+<rect x="190" y="358" width="180" height="32" fill="#22c55e" stroke="#334155" stroke-width="1"/>
+<text x="787" y="381" font-size="16" fill="#0f172a">39 (27 espurias)</text>
+<text x="500" y="436" font-size="16" text-anchor="middle" fill="#0f172a">Ejemplo de fila inventada: cliente ana, producto mouse, pedido 2.</text>
+<text x="500" y="462" font-size="16" text-anchor="middle" fill="#0f172a">Ana compró el mouse en el pedido 3; el pedido 2 es de luis.</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#475569">Cada fila vale 15 píxeles. La reunión sin pérdida de la clase devuelve exactamente las 12 filas.</text>
+</svg>

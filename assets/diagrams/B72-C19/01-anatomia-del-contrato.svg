@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Anatomía de un contrato de datos entre productor y consumidor</title>
+<desc>Tres bloques de izquierda a derecha: el productor que publica datos, el contrato con sus seis cláusulas (estructura, significado, calidad, frescura, responsable y versión) y el consumidor que depende de ellos. Una puerta de comprobación automática vigila la frontera entre productor y contrato.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<defs><marker id="f" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un contrato de datos pone por escrito la frontera</text>
+<text x="500" y="70" font-size="16" text-anchor="middle" fill="#475569">Lo que cruza de un equipo a otro se declara y se comprueba, no se supone</text>
+<rect x="30" y="130" width="200" height="260" rx="14" fill="#fde7d3" stroke="#c9730a" stroke-width="2"/>
+<text x="130" y="175" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Productor</text>
+<text x="130" y="215" font-size="16" text-anchor="middle" fill="#334155">Genera el archivo</text>
+<text x="130" y="240" font-size="16" text-anchor="middle" fill="#334155">o la tabla y se</text>
+<text x="130" y="265" font-size="16" text-anchor="middle" fill="#334155">compromete a</text>
+<text x="130" y="290" font-size="16" text-anchor="middle" fill="#334155">cumplir lo escrito</text>
+<text x="130" y="335" font-size="16" text-anchor="middle" fill="#334155">Avisa antes de</text>
+<text x="130" y="360" font-size="16" text-anchor="middle" fill="#334155">cambiar algo</text>
+<line x1="232" y1="260" x2="298" y2="260" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<rect x="300" y="110" width="400" height="320" rx="14" fill="#dbeafe" stroke="#1d4ed8" stroke-width="3"/>
+<text x="500" y="150" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Contrato ventas_diarias 1.0.0</text>
+<text x="330" y="195" font-size="16" fill="#0f172a" font-weight="bold">1. Estructura:</text>
+<text x="480" y="195" font-size="16" fill="#334155">columnas, tipos, clave</text>
+<text x="330" y="232" font-size="16" fill="#0f172a" font-weight="bold">2. Significado:</text>
+<text x="480" y="232" font-size="16" fill="#334155">unidad, moneda, zona horaria</text>
+<text x="330" y="269" font-size="16" fill="#0f172a" font-weight="bold">3. Calidad:</text>
+<text x="480" y="269" font-size="16" fill="#334155">vacíos, rangos, duplicados</text>
+<text x="330" y="306" font-size="16" fill="#0f172a" font-weight="bold">4. Frescura:</text>
+<text x="480" y="306" font-size="16" fill="#334155">cada cuánto y con qué retraso</text>
+<text x="330" y="343" font-size="16" fill="#0f172a" font-weight="bold">5. Responsable:</text>
+<text x="480" y="343" font-size="16" fill="#334155">quién responde y cómo avisar</text>
+<text x="330" y="380" font-size="16" fill="#0f172a" font-weight="bold">6. Versión:</text>
+<text x="480" y="380" font-size="16" fill="#334155">qué cambios son compatibles</text>
+<text x="500" y="414" font-size="14" text-anchor="middle" fill="#1e3a8a">Las tres primeras se pueden automatizar</text>
+<line x1="702" y1="260" x2="768" y2="260" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<rect x="770" y="130" width="200" height="260" rx="14" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="870" y="175" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Consumidor</text>
+<text x="870" y="215" font-size="16" text-anchor="middle" fill="#334155">Construye informes</text>
+<text x="870" y="240" font-size="16" text-anchor="middle" fill="#334155">y modelos sobre lo</text>
+<text x="870" y="265" font-size="16" text-anchor="middle" fill="#334155">prometido, sin</text>
+<text x="870" y="290" font-size="16" text-anchor="middle" fill="#334155">adivinar</text>
+<text x="870" y="335" font-size="16" text-anchor="middle" fill="#334155">Puede protestar</text>
+<text x="870" y="360" font-size="16" text-anchor="middle" fill="#334155">si se rompe</text>
+<rect x="150" y="460" width="700" height="70" rx="12" fill="#fef9c3" stroke="#a16207" stroke-width="2"/>
+<text x="500" y="492" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Puerta automática en cada entrega</text>
+<text x="500" y="517" font-size="16" text-anchor="middle" fill="#334155">Si la entrega incumple una cláusula, se detiene y se avisa al responsable</text>
+<line x1="265" y1="395" x2="265" y2="458" stroke="#a16207" stroke-width="2" stroke-dasharray="6 5"/>
+<line x1="500" y1="432" x2="500" y2="458" stroke="#a16207" stroke-width="2" stroke-dasharray="6 5"/>
+</svg>

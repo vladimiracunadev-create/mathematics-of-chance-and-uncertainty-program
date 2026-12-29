@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cadena de versiones y detección de una alteración</title>
+<desc>Tres registros de versión encadenados: cada uno guarda la huella del anterior. Arriba la cadena íntegra, con huellas 6277a297a685, a1ca17791125 y ca78b79fb771. Abajo, la misma cadena con la versión 2 alterada: la verificación falla en la versión 2 y arrastra a la 3.</desc>
+<defs>
+<marker id="q" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker>
+</defs>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cada registro incluye la huella del anterior</text>
+<text x="30" y="84" font-size="18" fill="#166534" font-weight="bold">Cadena íntegra: verificación = 0</text>
+<rect x="30" y="100" width="280" height="130" rx="8" fill="#dcfce7" stroke="#166534" stroke-width="2"/>
+<text x="170" y="130" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">v1 · carga inicial</text>
+<text x="170" y="162" font-size="15" text-anchor="middle" fill="#0f172a">previo: 000000000000</text>
+<text x="170" y="192" font-size="15" text-anchor="middle" fill="#0f172a">huella: 6277a297a685</text>
+<rect x="360" y="100" width="280" height="130" rx="8" fill="#dcfce7" stroke="#166534" stroke-width="2"/>
+<text x="500" y="130" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">v2 · corrige id 2</text>
+<text x="500" y="162" font-size="15" text-anchor="middle" fill="#0f172a">previo: 6277a297a685</text>
+<text x="500" y="192" font-size="15" text-anchor="middle" fill="#0f172a">huella: a1ca17791125</text>
+<rect x="690" y="100" width="280" height="130" rx="8" fill="#dcfce7" stroke="#166534" stroke-width="2"/>
+<text x="830" y="130" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">v3 · agrega id 4</text>
+<text x="830" y="162" font-size="15" text-anchor="middle" fill="#0f172a">previo: a1ca17791125</text>
+<text x="830" y="192" font-size="15" text-anchor="middle" fill="#0f172a">huella: ca78b79fb771</text>
+<line x1="310" y1="165" x2="356" y2="165" stroke="#334155" stroke-width="3" marker-end="url(#q)"/>
+<line x1="640" y1="165" x2="686" y2="165" stroke="#334155" stroke-width="3" marker-end="url(#q)"/>
+<text x="30" y="294" font-size="18" fill="#991b1b" font-weight="bold">Se altera el contenido de v2: verificación = 2</text>
+<rect x="30" y="310" width="280" height="130" rx="8" fill="#dcfce7" stroke="#166534" stroke-width="2"/>
+<text x="170" y="340" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">v1 · coincide</text>
+<text x="170" y="372" font-size="15" text-anchor="middle" fill="#0f172a">huella recalculada igual</text>
+<text x="170" y="402" font-size="15" text-anchor="middle" fill="#0f172a">a la guardada</text>
+<rect x="360" y="310" width="280" height="130" rx="8" fill="#fee2e2" stroke="#991b1b" stroke-width="2"/>
+<text x="500" y="340" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">v2 · no coincide</text>
+<text x="500" y="372" font-size="15" text-anchor="middle" fill="#0f172a">el dato 20,5 no produce</text>
+<text x="500" y="402" font-size="15" text-anchor="middle" fill="#0f172a">la huella a1ca17791125</text>
+<rect x="690" y="310" width="280" height="130" rx="8" fill="#fef3c7" stroke="#92400e" stroke-width="2"/>
+<text x="830" y="340" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">v3 · en duda</text>
+<text x="830" y="372" font-size="15" text-anchor="middle" fill="#0f172a">depende de la huella</text>
+<text x="830" y="402" font-size="15" text-anchor="middle" fill="#0f172a">de una versión rota</text>
+<line x1="310" y1="375" x2="356" y2="375" stroke="#334155" stroke-width="3" marker-end="url(#q)"/>
+<line x1="640" y1="375" x2="686" y2="375" stroke="#334155" stroke-width="3" marker-end="url(#q)"/>
+<text x="500" y="500" font-size="16" text-anchor="middle" fill="#475569">La primera versión que falla señala dónde empezó la alteración.</text>
+<text x="500" y="526" font-size="16" text-anchor="middle" fill="#475569">Las huellas se muestran truncadas a 12 dígitos.</text>
+</svg>

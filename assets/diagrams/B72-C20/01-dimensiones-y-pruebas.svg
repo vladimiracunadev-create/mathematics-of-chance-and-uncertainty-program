@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Cinco dimensiones de calidad y la prueba que mide cada una</title>
+<desc>Cinco columnas, una por dimensión de calidad: completitud, unicidad, validez, consistencia y actualidad. Cada columna muestra la pregunta que formula y la prueba del laboratorio que la convierte en un conteo de filas culpables. Debajo, una regla común: la prueba pasa cuando el conteo es cero.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cada dimensión de calidad se vuelve un conteo</text>
+<text x="500" y="68" font-size="16" text-anchor="middle" fill="#475569">Una prueba devuelve cuántas filas violan la regla; cero significa que pasa</text>
+<rect x="20" y="95" width="184" height="52" rx="8" fill="#fde7d3" stroke="#c9730a" stroke-width="2"/>
+<text x="112" y="128" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Completitud</text>
+<rect x="212" y="95" width="184" height="52" rx="8" fill="#e3f1dc" stroke="#4b8b3b" stroke-width="2"/>
+<text x="304" y="128" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Unicidad</text>
+<rect x="404" y="95" width="184" height="52" rx="8" fill="#e8e2f7" stroke="#6b4fb0" stroke-width="2"/>
+<text x="496" y="128" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Validez</text>
+<rect x="596" y="95" width="184" height="52" rx="8" fill="#d9eefb" stroke="#1f6f9c" stroke-width="2"/>
+<text x="688" y="128" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Consistencia</text>
+<rect x="788" y="95" width="192" height="52" rx="8" fill="#fef9c3" stroke="#a16207" stroke-width="2"/>
+<text x="884" y="128" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Actualidad</text>
+<g font-size="16" text-anchor="middle" fill="#334155">
+<text x="112" y="190">¿Faltan valores</text><text x="112" y="212">que deberían estar?</text>
+<text x="304" y="190">¿Algún registro</text><text x="304" y="212">aparece repetido?</text>
+<text x="496" y="190">¿Cada valor cumple</text><text x="496" y="212">formato y rango?</text>
+<text x="688" y="190">¿Coinciden entre sí</text><text x="688" y="212">las tablas y totales?</text>
+<text x="884" y="190">¿Los datos están</text><text x="884" y="212">al día?</text>
+</g>
+<line x1="112" y1="235" x2="112" y2="268" stroke="#334155" stroke-width="2"/>
+<line x1="304" y1="235" x2="304" y2="268" stroke="#334155" stroke-width="2"/>
+<line x1="496" y1="235" x2="496" y2="268" stroke="#334155" stroke-width="2"/>
+<line x1="688" y1="235" x2="688" y2="268" stroke="#334155" stroke-width="2"/>
+<line x1="884" y1="235" x2="884" y2="268" stroke="#334155" stroke-width="2"/>
+<g fill="#ffffff" stroke="#334155" stroke-width="2">
+<rect x="20" y="270" width="184" height="110" rx="8"/><rect x="212" y="270" width="184" height="110" rx="8"/><rect x="404" y="270" width="184" height="110" rx="8"/><rect x="596" y="270" width="184" height="110" rx="8"/><rect x="788" y="270" width="192" height="110" rx="8"/>
+</g>
+<g font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">
+<text x="112" y="305">nulos_bajo_umbral</text>
+<text x="304" y="305">id_unico</text>
+<text x="496" y="305">valor_en_rango</text>
+<text x="688" y="305">sensor_existe</text>
+<text x="884" y="305">frescura_un_dia</text>
+</g>
+<g font-size="14" text-anchor="middle" fill="#334155">
+<text x="112" y="335">proporción de</text><text x="112" y="355">vacíos sobre 5 %</text>
+<text x="304" y="335">claves con más</text><text x="304" y="355">de una fila</text>
+<text x="496" y="335">valores fuera de</text><text x="496" y="355">menos 50 a 60</text>
+<text x="688" y="335">filas sin sensor</text><text x="688" y="355">en el catálogo</text>
+<text x="884" y="335">días desde la</text><text x="884" y="355">última lectura</text>
+</g>
+<rect x="20" y="410" width="960" height="120" rx="12" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+<text x="500" y="445" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Dos grados de severidad</text>
+<text x="260" y="485" font-size="16" text-anchor="middle" fill="#991b1b" font-weight="bold">Bloqueo</text>
+<text x="260" y="510" font-size="16" text-anchor="middle" fill="#334155">si falla, la carga se detiene</text>
+<text x="740" y="485" font-size="16" text-anchor="middle" fill="#a16207" font-weight="bold">Aviso</text>
+<text x="740" y="510" font-size="16" text-anchor="middle" fill="#334155">si falla, se registra y se continúa</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Carga por bloques de un CSV grande a SQLite</title>
+<desc>Flujo de izquierda a derecha: un archivo CSV de doscientas mil filas, un lector que entrega bloques de diez mil filas, la inserción por lotes en SQLite y finalmente un índice y una consulta. Debajo, una nota indica que solo un bloque vive en memoria a la vez y que se repite veinte veces.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Cargar sin tener nunca el archivo entero en memoria</text>
+<rect x="30" y="120" width="200" height="130" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="130" y="170" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Archivo CSV</text>
+<text x="130" y="200" font-size="16" text-anchor="middle" fill="#0f172a">200000 filas</text>
+<text x="130" y="224" font-size="16" text-anchor="middle" fill="#0f172a">en disco</text>
+<rect x="290" y="120" width="200" height="130" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="390" y="170" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Un bloque</text>
+<text x="390" y="200" font-size="16" text-anchor="middle" fill="#0f172a">10000 filas</text>
+<text x="390" y="224" font-size="16" text-anchor="middle" fill="#0f172a">convertidas a enteros</text>
+<rect x="550" y="120" width="200" height="130" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="650" y="170" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">executemany</text>
+<text x="650" y="200" font-size="16" text-anchor="middle" fill="#0f172a">inserta el bloque</text>
+<text x="650" y="224" font-size="16" text-anchor="middle" fill="#0f172a">en la tabla</text>
+<rect x="810" y="120" width="170" height="130" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="895" y="170" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">SQLite</text>
+<text x="895" y="200" font-size="16" text-anchor="middle" fill="#0f172a">tabla, índice</text>
+<text x="895" y="224" font-size="16" text-anchor="middle" fill="#0f172a">y consultas</text>
+<line x1="230" y1="185" x2="290" y2="185" stroke="#0f172a" stroke-width="4"/>
+<line x1="490" y1="185" x2="550" y2="185" stroke="#0f172a" stroke-width="4"/>
+<line x1="750" y1="185" x2="810" y2="185" stroke="#0f172a" stroke-width="4"/>
+<path d="M 650 250 L 650 310 L 390 310 L 390 250" fill="none" stroke="#0f172a" stroke-width="3"/>
+<text x="520" y="338" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">se repite 20 veces</text>
+<rect x="30" y="380" width="940" height="150" fill="#fef9c3" stroke="#334155" stroke-width="2"/>
+<text x="500" y="418" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Memoria viva en Python: un bloque, no 200000 filas</text>
+<text x="500" y="452" font-size="16" text-anchor="middle" fill="#0f172a">Bloques más pequeños gastan menos memoria y hacen más viajes a la base.</text>
+<text x="500" y="480" font-size="16" text-anchor="middle" fill="#0f172a">Bloques más grandes gastan más memoria y hacen menos viajes.</text>
+<text x="500" y="508" font-size="16" text-anchor="middle" fill="#0f172a">Se elige un tamaño intermedio y se mide en la máquina real.</text>
+</svg>

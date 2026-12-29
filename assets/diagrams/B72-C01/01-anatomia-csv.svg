@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Anatomía de un archivo CSV</title>
+<desc>Tres líneas de un archivo CSV sintético con cabecera y dos registros. Cuatro tarjetas explican la cabecera, el separador de campo, las comillas que protegen una coma y la comilla doble escrita dos veces.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="44" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="bold">Un CSV es texto con tres reglas</text>
+<rect x="60" y="70" width="880" height="170" rx="10" fill="#0f172a"/>
+<text x="90" y="110" font-size="20" font-family="monospace" fill="#fde68a">id,fecha,bolas,nota</text>
+<text x="90" y="155" font-size="20" font-family="monospace" fill="#e2e8f0">006,2026-01-06,3 9 12 18,"revisión, con coma"</text>
+<text x="90" y="200" font-size="20" font-family="monospace" fill="#e2e8f0">007,2026-01-07,2 5 7 20,"dijo ""repetir"" el sorteo"</text>
+<text x="760" y="110" font-size="16" fill="#94a3b8">línea 1</text>
+<text x="760" y="155" font-size="16" fill="#94a3b8">línea 2</text>
+<text x="760" y="200" font-size="16" fill="#94a3b8">línea 3</text>
+<rect x="60" y="270" width="430" height="120" rx="10" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="80" y="302" font-size="18" fill="#0f172a" font-weight="bold">1. La primera línea nombra columnas</text>
+<text x="80" y="332" font-size="16" fill="#0f172a">No es obligatoria en el formato, pero</text>
+<text x="80" y="356" font-size="16" fill="#0f172a">sin ella nadie sabe qué significa cada</text>
+<text x="80" y="380" font-size="16" fill="#0f172a">posición.</text>
+<rect x="510" y="270" width="430" height="120" rx="10" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="530" y="302" font-size="18" fill="#0f172a" font-weight="bold">2. La coma separa campos</text>
+<text x="530" y="332" font-size="16" fill="#0f172a">Cada línea del ejemplo tiene cuatro</text>
+<text x="530" y="356" font-size="16" fill="#0f172a">campos, aunque la coma aparezca en</text>
+<text x="530" y="380" font-size="16" fill="#0f172a">cinco lugares de la línea 2.</text>
+<rect x="60" y="410" width="430" height="120" rx="10" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="80" y="442" font-size="18" fill="#0f172a" font-weight="bold">3. Las comillas protegen</text>
+<text x="80" y="472" font-size="16" fill="#0f172a">Dentro de comillas la coma deja de</text>
+<text x="80" y="496" font-size="16" fill="#0f172a">separar: «revisión, con coma» es un</text>
+<text x="80" y="520" font-size="16" fill="#0f172a">solo campo.</text>
+<rect x="510" y="410" width="430" height="120" rx="10" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="530" y="442" font-size="18" fill="#0f172a" font-weight="bold">4. La comilla se duplica</text>
+<text x="530" y="472" font-size="16" fill="#0f172a">Para escribir una comilla dentro de un</text>
+<text x="530" y="496" font-size="16" fill="#0f172a">campo entre comillas se escribe dos</text>
+<text x="530" y="520" font-size="16" fill="#0f172a">veces: "" significa una comilla.</text>
+</svg>

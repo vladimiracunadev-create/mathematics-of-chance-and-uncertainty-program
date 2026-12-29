@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Niveles de reglas de validación</title>
+<desc>Una escalera de cinco niveles, de lo más barato a lo más costoso: reglas de campo, de fila, de tabla, entre tablas y estadísticas. Cada nivel indica un ejemplo del laboratorio y qué tipo de defecto atrapa.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="44" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="bold">Cinco niveles de reglas, cada uno ve algo distinto</text>
+<rect x="40" y="75" width="920" height="80" rx="10" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="60" y="105" font-size="20" fill="#0f172a" font-weight="bold">1. Campo</text>
+<text x="200" y="105" font-size="16" fill="#0f172a">Mira un valor solo: no nulo, de un dominio, dentro de un rango.</text>
+<text x="200" y="133" font-size="16" fill="#0f172a">Ejemplo: la bola debe estar entre 1 y 20; el juego debe ser A.</text>
+<rect x="40" y="165" width="920" height="80" rx="10" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="60" y="195" font-size="20" fill="#0f172a" font-weight="bold">2. Fila</text>
+<text x="200" y="195" font-size="16" fill="#0f172a">Compara campos de una misma fila entre sí.</text>
+<text x="200" y="223" font-size="16" fill="#0f172a">Ejemplo: la suma guardada debe ser la suma de las cuatro bolas.</text>
+<rect x="40" y="255" width="920" height="80" rx="10" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="60" y="285" font-size="20" fill="#0f172a" font-weight="bold">3. Tabla</text>
+<text x="200" y="285" font-size="16" fill="#0f172a">Mira la columna o la tabla entera: unicidad, orden, completitud.</text>
+<text x="200" y="313" font-size="16" fill="#0f172a">Ejemplo: ningún identificador de sorteo puede repetirse.</text>
+<rect x="40" y="345" width="920" height="80" rx="10" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="60" y="375" font-size="20" fill="#0f172a" font-weight="bold">4. Entre tablas</text>
+<text x="200" y="375" font-size="16" fill="#0f172a">Integridad referencial: cada código debe existir en su catálogo.</text>
+<text x="200" y="403" font-size="16" fill="#0f172a">Ejemplo: un sorteo del juego X no tiene catálogo al que apuntar.</text>
+<rect x="40" y="435" width="920" height="100" rx="10" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="60" y="465" font-size="20" fill="#0f172a" font-weight="bold">5. Estadística</text>
+<text x="200" y="465" font-size="16" fill="#0f172a">Compara la distribución con lo esperado; no señala filas, señala la tabla.</text>
+<text x="200" y="493" font-size="16" fill="#0f172a">Ejemplo: si 800 sorteos nunca usan bolas mayores que 15, cada fila es válida</text>
+<text x="200" y="517" font-size="16" fill="#0f172a">y solo la frecuencia de las bolas delata el problema.</text>
+</svg>

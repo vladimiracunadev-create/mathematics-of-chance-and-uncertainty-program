@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Granularidad de la partición y compactación de archivos pequeños</title>
+<desc>Comparación de dos claves. Particionar por día y juego produce 507 archivos con una mediana de 5 filas, y 171 archivos tienen 3 filas o menos. Particionar por mes y juego produce 18 archivos con una mediana de 151,5 filas. Una flecha de compactación lleva los 507 archivos a 18 conservando las 3000 filas.</desc>
+<defs><marker id="f" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Demasiadas particiones producen archivos diminutos</text>
+
+<rect x="30" y="70" width="410" height="330" rx="10" fill="#ffffff" stroke="#b91c1c" stroke-width="2"/>
+<text x="235" y="102" font-size="19" text-anchor="middle" fill="#b91c1c" font-weight="bold">Clave: juego y día</text>
+<text x="235" y="140" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">507 archivos</text>
+<text x="235" y="176" font-size="16" text-anchor="middle" fill="#0f172a">filas por archivo:</text>
+<text x="235" y="202" font-size="16" text-anchor="middle" fill="#0f172a">mínimo 1 · mediana 5 · máximo 18</text>
+<g fill="#fecaca" stroke="#b91c1c" stroke-width="1.5">
+<rect x="60" y="230" width="22" height="22"/><rect x="88" y="230" width="22" height="22"/><rect x="116" y="230" width="22" height="22"/><rect x="144" y="230" width="22" height="22"/><rect x="172" y="230" width="22" height="22"/><rect x="200" y="230" width="22" height="22"/><rect x="228" y="230" width="22" height="22"/><rect x="256" y="230" width="22" height="22"/><rect x="284" y="230" width="22" height="22"/><rect x="312" y="230" width="22" height="22"/><rect x="340" y="230" width="22" height="22"/><rect x="368" y="230" width="22" height="22"/>
+<rect x="60" y="258" width="22" height="22"/><rect x="88" y="258" width="22" height="22"/><rect x="116" y="258" width="22" height="22"/><rect x="144" y="258" width="22" height="22"/><rect x="172" y="258" width="22" height="22"/><rect x="200" y="258" width="22" height="22"/><rect x="228" y="258" width="22" height="22"/><rect x="256" y="258" width="22" height="22"/><rect x="284" y="258" width="22" height="22"/><rect x="312" y="258" width="22" height="22"/><rect x="340" y="258" width="22" height="22"/><rect x="368" y="258" width="22" height="22"/>
+</g>
+<text x="235" y="306" font-size="15" text-anchor="middle" fill="#475569">cada cuadro representa muchos archivos pequeños</text>
+<text x="235" y="342" font-size="16" text-anchor="middle" fill="#0f172a">171 archivos tienen 3 filas o menos.</text>
+<text x="235" y="370" font-size="16" text-anchor="middle" fill="#0f172a">Abrir cada uno cuesta más que leerlo.</text>
+
+<rect x="560" y="70" width="410" height="330" rx="10" fill="#ffffff" stroke="#15803d" stroke-width="2"/>
+<text x="765" y="102" font-size="19" text-anchor="middle" fill="#15803d" font-weight="bold">Clave: juego y mes</text>
+<text x="765" y="140" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">18 archivos</text>
+<text x="765" y="176" font-size="16" text-anchor="middle" fill="#0f172a">filas por archivo:</text>
+<text x="765" y="202" font-size="16" text-anchor="middle" fill="#0f172a">mínimo 39 · mediana 151,5 · máximo 327</text>
+<g fill="#bbf7d0" stroke="#15803d" stroke-width="2">
+<rect x="600" y="230" width="52" height="40"/><rect x="660" y="230" width="52" height="40"/><rect x="720" y="230" width="52" height="40"/><rect x="780" y="230" width="52" height="40"/><rect x="840" y="230" width="52" height="40"/><rect x="900" y="230" width="52" height="40"/>
+</g>
+<text x="765" y="306" font-size="15" text-anchor="middle" fill="#475569">seis meses por juego, tres juegos</text>
+<text x="765" y="342" font-size="16" text-anchor="middle" fill="#0f172a">Cada archivo tiene filas de sobra.</text>
+<text x="765" y="370" font-size="16" text-anchor="middle" fill="#0f172a">La poda sigue siendo útil.</text>
+
+<line x1="442" y1="235" x2="558" y2="235" stroke="#334155" stroke-width="4" marker-end="url(#f)"/>
+<text x="500" y="218" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">compactar</text>
+
+<rect x="30" y="430" width="940" height="110" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="500" y="462" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">La compactación une archivos de una misma partición sin perder filas</text>
+<text x="500" y="494" font-size="16" text-anchor="middle" fill="#0f172a">En el laboratorio: 507 archivos pasan a 18 y las filas siguen siendo 3 000 antes y después.</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#0f172a">Elegir bien la clave desde el principio evita tener que compactar.</text>
+</svg>

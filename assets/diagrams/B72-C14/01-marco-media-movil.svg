@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Media móvil de tres sorteos con un marco de ventana</title>
+<desc>Barras con la suma de cada uno de los seis sorteos del juego A: 93, 68, 74, 103, 79 y 87. Un marco resalta los sorteos 2, 3 y 4 para la fila del sorteo 4, cuya media móvil es 81,67. Debajo se listan las medias móviles de los seis sorteos.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cada fila mira un marco: ella y las dos anteriores</text>
+<text x="500" y="70" font-size="16" text-anchor="middle" fill="#475569">ROWS BETWEEN 2 PRECEDING AND CURRENT ROW, calculado para el sorteo 4</text>
+
+<rect x="215" y="95" width="465" height="285" rx="10" fill="#fde68a" fill-opacity="0.55" stroke="#b45309" stroke-width="3" stroke-dasharray="10 6"/>
+<text x="448" y="120" font-size="17" text-anchor="middle" fill="#7c2d12" font-weight="bold">marco del sorteo 4: tres filas</text>
+
+<line x1="60" y1="340" x2="940" y2="340" stroke="#334155" stroke-width="2"/>
+
+<rect x="90" y="170" width="110" height="170" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<rect x="245" y="217" width="110" height="123" fill="#7dd3fc" stroke="#334155" stroke-width="2"/>
+<rect x="400" y="205" width="110" height="135" fill="#7dd3fc" stroke="#334155" stroke-width="2"/>
+<rect x="555" y="152" width="110" height="188" fill="#7dd3fc" stroke="#334155" stroke-width="2"/>
+<rect x="710" y="195" width="110" height="145" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<rect x="865" y="181" width="75" height="159" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+
+<text x="145" y="160" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">93</text>
+<text x="300" y="207" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">68</text>
+<text x="455" y="195" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">74</text>
+<text x="610" y="142" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">103</text>
+<text x="765" y="185" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">79</text>
+<text x="902" y="171" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">87</text>
+
+<text x="145" y="366" font-size="16" text-anchor="middle" fill="#0f172a">sorteo 1</text>
+<text x="300" y="366" font-size="16" text-anchor="middle" fill="#0f172a">sorteo 2</text>
+<text x="455" y="366" font-size="16" text-anchor="middle" fill="#0f172a">sorteo 3</text>
+<text x="610" y="366" font-size="16" text-anchor="middle" fill="#0f172a">sorteo 4</text>
+<text x="765" y="366" font-size="16" text-anchor="middle" fill="#0f172a">sorteo 5</text>
+<text x="902" y="366" font-size="16" text-anchor="middle" fill="#0f172a">sorteo 6</text>
+
+<rect x="60" y="400" width="880" height="130" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="500" y="430" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Media móvil por sorteo (1 a 6): 93,00 · 80,50 · 78,33 · 81,67 · 85,33 · 89,67</text>
+<text x="500" y="462" font-size="16" text-anchor="middle" fill="#0f172a">Sorteo 4: (68 + 74 + 103) / 3 = 81,67</text>
+<text x="500" y="490" font-size="16" text-anchor="middle" fill="#0f172a">Los dos primeros sorteos tienen marcos de 1 y 2 filas: no hay tres anteriores todavía</text>
+<text x="500" y="516" font-size="16" text-anchor="middle" fill="#0f172a">Por eso la columna del conteo de la ventana vale 1, 2, 3, 3, 3, 3</text>
+</svg>

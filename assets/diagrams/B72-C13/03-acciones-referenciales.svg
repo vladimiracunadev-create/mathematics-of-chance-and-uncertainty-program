@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Tres acciones al borrar un padre</title>
+<desc>Tres columnas comparan qué ocurre al borrar un registro padre con tres reglas: CASCADE borra también a los hijos y deja 20 de 24 resultados; RESTRICT rechaza el borrado y deja todo igual; SET NULL conserva a los hijos con la referencia en nulo.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Qué hace el motor cuando se borra un padre</text>
+<text x="500" y="70" font-size="16" text-anchor="middle" fill="#475569">La regla se elige al declarar la clave externa, no al borrar</text>
+
+<rect x="40" y="100" width="290" height="60" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="185" y="138" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">ON DELETE CASCADE</text>
+<rect x="355" y="100" width="290" height="60" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="500" y="138" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">ON DELETE RESTRICT</text>
+<rect x="670" y="100" width="290" height="60" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="815" y="138" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">ON DELETE SET NULL</text>
+
+<rect x="40" y="160" width="290" height="250" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="185" y="196" font-size="17" text-anchor="middle" fill="#0f172a">Se borra el sorteo 6</text>
+<text x="185" y="232" font-size="17" text-anchor="middle" fill="#0f172a">y con él sus 4 resultados.</text>
+<text x="185" y="280" font-size="17" text-anchor="middle" fill="#0f172a">Antes: 24 resultados</text>
+<text x="185" y="310" font-size="17" text-anchor="middle" fill="#0f172a">Después: 20 resultados</text>
+<text x="185" y="360" font-size="16" text-anchor="middle" fill="#0f172a">No queda ningún huérfano.</text>
+<text x="185" y="388" font-size="16" text-anchor="middle" fill="#0f172a">Se pierde información hija.</text>
+
+<rect x="355" y="160" width="290" height="250" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="196" font-size="17" text-anchor="middle" fill="#0f172a">Se intenta borrar el padre 1</text>
+<text x="500" y="232" font-size="17" text-anchor="middle" fill="#0f172a">que tiene 2 hijos.</text>
+<text x="500" y="280" font-size="17" text-anchor="middle" fill="#0f172a">El motor responde:</text>
+<text x="500" y="310" font-size="16" text-anchor="middle" fill="#b91c1c">FOREIGN KEY constraint failed</text>
+<text x="500" y="360" font-size="16" text-anchor="middle" fill="#0f172a">No cambia nada.</text>
+<text x="500" y="388" font-size="16" text-anchor="middle" fill="#0f172a">Hay que tratar antes a los hijos.</text>
+
+<rect x="670" y="160" width="290" height="250" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="815" y="196" font-size="17" text-anchor="middle" fill="#0f172a">Se borra el padre 1</text>
+<text x="815" y="232" font-size="17" text-anchor="middle" fill="#0f172a">y sus hijos quedan así:</text>
+<text x="815" y="280" font-size="17" text-anchor="middle" fill="#0f172a">(1, nulo)  (2, nulo)  (3, 2)</text>
+<text x="815" y="330" font-size="16" text-anchor="middle" fill="#0f172a">Los hijos sobreviven</text>
+<text x="815" y="358" font-size="16" text-anchor="middle" fill="#0f172a">pero sin padre conocido.</text>
+<text x="815" y="388" font-size="16" text-anchor="middle" fill="#0f172a">La columna debe admitir nulos.</text>
+
+<rect x="40" y="440" width="920" height="90" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="500" y="474" font-size="17" text-anchor="middle" fill="#0f172a">Ninguna regla es la correcta en general: depende de si el hijo tiene sentido sin su padre.</text>
+<text x="500" y="506" font-size="17" text-anchor="middle" fill="#0f172a">Un resultado sin sorteo no significa nada; una nota sobre una fuente retirada sí puede conservarse.</text>
+</svg>

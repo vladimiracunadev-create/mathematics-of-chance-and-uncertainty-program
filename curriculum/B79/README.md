@@ -3,9 +3,9 @@
 
 # 📘 Bloque 79 — Aprendizaje por refuerzo
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 1726 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 1753 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-1726-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-1753-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -122,25 +122,25 @@ La segunda figura es una cadena de cuatro estados que usaremos como ejemplo recu
 | [B79-C06 — Bellman](B79-C06.md) | ✅ desarrollada | B26, B34, B76 |
 | [B79-C07 — Q-learning](B79-C07.md) | ✅ desarrollada | B26, B34, B76 |
 | [B79-C08 — Exploración](B79-C08.md) | ✅ desarrollada | B26, B34, B76 |
-| [B79-C09 — Evaluación offline](B79-C09.md) | 📝 ficha (por desarrollar) | B26, B34, B76 |
-| [B79-C10 — Seguridad experimental](B79-C10.md) | 📝 ficha (por desarrollar) | B26, B34, B76 |
-| [B79-C11 — Procesos de decisión de Markov](B79-C11.md) | 📝 ficha (por desarrollar) | B26, B34, B76 |
-| [B79-C12 — Descuento y horizonte](B79-C12.md) | 📝 ficha (por desarrollar) | B26, B34, B76 |
-| [B79-C13 — Ecuaciones de Bellman](B79-C13.md) | 📝 ficha (por desarrollar) | B26, B34, B76 |
+| [B79-C09 — Evaluación offline](B79-C09.md) | ✅ desarrollada | B26, B34, B76 |
+| [B79-C10 — Seguridad experimental](B79-C10.md) | ✅ desarrollada | B26, B34, B76 |
+| [B79-C11 — Procesos de decisión de Markov](B79-C11.md) | ✅ desarrollada | B26, B34, B76 |
+| [B79-C12 — Descuento y horizonte](B79-C12.md) | ✅ desarrollada | B26, B34, B76 |
+| [B79-C13 — Ecuaciones de Bellman](B79-C13.md) | ✅ desarrollada | B26, B34, B76 |
 | [B79-C14 — Evaluación de políticas](B79-C14.md) | 📝 ficha (por desarrollar) | B26, B34, B76 |
 | [B79-C15 — Iteración de valor y política](B79-C15.md) | ✅ desarrollada | B26, B34, B76 |
-| [B79-C16 — Monte Carlo para RL](B79-C16.md) | 📝 ficha (por desarrollar) | B26, B34, B76 |
-| [B79-C17 — Diferencias temporales](B79-C17.md) | 📝 ficha (por desarrollar) | B26, B34, B76 |
-| [B79-C18 — SARSA y Q-learning](B79-C18.md) | 📝 ficha (por desarrollar) | B26, B34, B76 |
+| [B79-C16 — Monte Carlo para RL](B79-C16.md) | ✅ desarrollada | B26, B34, B76 |
+| [B79-C17 — Diferencias temporales](B79-C17.md) | ✅ desarrollada | B26, B34, B76 |
+| [B79-C18 — SARSA y Q-learning](B79-C18.md) | ✅ desarrollada | B26, B34, B76 |
 | [B79-C19 — Aproximación de funciones](B79-C19.md) | 📝 ficha (por desarrollar) | B26, B34, B76 |
 | [B79-C20 — Policy gradients](B79-C20.md) | 📝 ficha (por desarrollar) | B26, B34, B76 |
 | [B79-C21 — Actor-critic](B79-C21.md) | 📝 ficha (por desarrollar) | B26, B34, B76 |
 | [B79-C22 — Exploración y explotación en tareas neutras](B79-C22.md) | ✅ desarrollada | B26, B34, B76 |
-| [B79-C23 — Aprendizaje offline](B79-C23.md) | 📝 ficha (por desarrollar) | B26, B34, B76 |
-| [B79-C24 — Evaluación contrafactual de políticas](B79-C24.md) | 📝 ficha (por desarrollar) | B26, B34, B76 |
-| [B79-C25 — Recompensas mal especificadas](B79-C25.md) | 📝 ficha (por desarrollar) | B26, B34, B76 |
-| [B79-C26 — Seguridad y restricciones](B79-C26.md) | 📝 ficha (por desarrollar) | B26, B34, B76 |
-| [B79-C27 — Comparación con políticas simples](B79-C27.md) | 📝 ficha (por desarrollar) | B26, B34, B76 |
+| [B79-C23 — Aprendizaje offline](B79-C23.md) | ✅ desarrollada | B26, B34, B76 |
+| [B79-C24 — Evaluación contrafactual de políticas](B79-C24.md) | ✅ desarrollada | B26, B34, B76 |
+| [B79-C25 — Recompensas mal especificadas](B79-C25.md) | ✅ desarrollada | B26, B34, B76 |
+| [B79-C26 — Seguridad y restricciones](B79-C26.md) | ✅ desarrollada | B26, B34, B76 |
+| [B79-C27 — Comparación con políticas simples](B79-C27.md) | ✅ desarrollada | B26, B34, B76 |
 <!-- clases:fin -->
 
 ## Clase por clase

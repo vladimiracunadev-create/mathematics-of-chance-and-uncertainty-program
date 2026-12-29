@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Almacenamiento por filas y por columnas</title>
+<desc>Dos tablas de cuatro filas por tres columnas. A la izquierda, un motor orientado a filas lee filas completas y toca las tres columnas. A la derecha, un motor orientado a columnas lee solo la columna monto, destacada, y no toca las otras dos.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Sumar una columna: qué bytes hay que leer</text>
+<text x="250" y="86" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Orientado a filas (estilo SQLite)</text>
+<text x="750" y="86" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Orientado a columnas (estilo DuckDB)</text>
+<rect x="70" y="110" width="120" height="50" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="130.0" y="140.0" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">id</text>
+<rect x="190" y="110" width="120" height="50" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="250.0" y="140.0" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">grupo</text>
+<rect x="310" y="110" width="120" height="50" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="370.0" y="140.0" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">monto</text>
+<rect x="70" y="160" width="120" height="50" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+
+<rect x="190" y="160" width="120" height="50" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+
+<rect x="310" y="160" width="120" height="50" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+
+<rect x="70" y="210" width="120" height="50" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+
+<rect x="190" y="210" width="120" height="50" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+
+<rect x="310" y="210" width="120" height="50" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+
+<rect x="70" y="260" width="120" height="50" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+
+<rect x="190" y="260" width="120" height="50" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+
+<rect x="310" y="260" width="120" height="50" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+
+<rect x="70" y="310" width="120" height="50" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+
+<rect x="190" y="310" width="120" height="50" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+
+<rect x="310" y="310" width="120" height="50" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+
+<rect x="570" y="110" width="120" height="50" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="630.0" y="140.0" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">id</text>
+<rect x="690" y="110" width="120" height="50" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="750.0" y="140.0" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">grupo</text>
+<rect x="810" y="110" width="120" height="50" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="870.0" y="140.0" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">monto</text>
+<rect x="570" y="160" width="120" height="50" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+
+<rect x="690" y="160" width="120" height="50" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+
+<rect x="810" y="160" width="120" height="50" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+
+<rect x="570" y="210" width="120" height="50" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+
+<rect x="690" y="210" width="120" height="50" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+
+<rect x="810" y="210" width="120" height="50" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+
+<rect x="570" y="260" width="120" height="50" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+
+<rect x="690" y="260" width="120" height="50" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+
+<rect x="810" y="260" width="120" height="50" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+
+<rect x="570" y="310" width="120" height="50" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+
+<rect x="690" y="310" width="120" height="50" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+
+<rect x="810" y="310" width="120" height="50" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+
+<text x="250" y="400" font-size="16" text-anchor="middle" fill="#0f172a">Se lee cada fila entera:</text>
+<text x="250" y="424" font-size="16" text-anchor="middle" fill="#0f172a">las tres columnas, aunque</text>
+<text x="250" y="448" font-size="16" text-anchor="middle" fill="#0f172a">la suma use solo una.</text>
+<text x="750" y="400" font-size="16" text-anchor="middle" fill="#0f172a">Se lee solo la columna monto,</text>
+<text x="750" y="424" font-size="16" text-anchor="middle" fill="#0f172a">guardada de forma contigua;</text>
+<text x="750" y="448" font-size="16" text-anchor="middle" fill="#0f172a">las otras dos no se tocan.</text>
+<rect x="60" y="480" width="880" height="56" fill="#fef9c3" stroke="#334155" stroke-width="2"/>
+<text x="500" y="514" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Filas: bueno para leer o escribir un registro. Columnas: bueno para resumir muchos registros.</text>
+</svg>

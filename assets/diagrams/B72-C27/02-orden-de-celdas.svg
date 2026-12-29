@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>El mismo cuaderno con tres órdenes de ejecución</title>
+<desc>Tres tarjetas muestran un cuaderno de tres celdas. La celda A asigna cien, la B suma cinco y la C multiplica por dos. El orden A, B, C da doscientos diez. El orden A, C, B da doscientos cinco. Ejecutar B dos veces da doscientos veinte. Los resultados difieren porque las celdas comparten estado.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Las mismas tres celdas, tres resultados distintos</text>
+<rect x="60" y="62" width="880" height="64" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="500" y="92" font-size="16" text-anchor="middle" fill="#0f172a">Celda A: total = 100.   Celda B: total = total + 5.   Celda C: total = total × 2.</text>
+<text x="500" y="114" font-size="16" text-anchor="middle" fill="#334155">Las tres comparten una variable en memoria</text>
+<rect x="30" y="160" width="290" height="270" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="175" y="196" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Orden A, B, C</text>
+<text x="175" y="240" font-size="16" text-anchor="middle" fill="#0f172a">100, luego 105, luego 210</text>
+<text x="175" y="330" font-size="44" text-anchor="middle" fill="#0f172a" font-weight="bold">210</text>
+<text x="175" y="390" font-size="16" text-anchor="middle" fill="#0f172a">el orden que se pensó</text>
+<rect x="355" y="160" width="290" height="270" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="500" y="196" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Orden A, C, B</text>
+<text x="500" y="240" font-size="16" text-anchor="middle" fill="#0f172a">100, luego 200, luego 205</text>
+<text x="500" y="330" font-size="44" text-anchor="middle" fill="#0f172a" font-weight="bold">205</text>
+<text x="500" y="390" font-size="16" text-anchor="middle" fill="#0f172a">se intercambiaron dos celdas</text>
+<rect x="680" y="160" width="290" height="270" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="825" y="196" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">A, B, B, C</text>
+<text x="825" y="240" font-size="16" text-anchor="middle" fill="#0f172a">100, 105, 110, luego 220</text>
+<text x="825" y="330" font-size="44" text-anchor="middle" fill="#0f172a" font-weight="bold">220</text>
+<text x="825" y="390" font-size="16" text-anchor="middle" fill="#0f172a">una celda se repitió</text>
+<rect x="60" y="456" width="880" height="84" fill="#fef9c3" stroke="#334155" stroke-width="2"/>
+<text x="500" y="488" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Remedio: «reiniciar y ejecutar todo» y un script único</text>
+<text x="500" y="518" font-size="16" text-anchor="middle" fill="#0f172a">Si el resultado solo existe en cierto orden, ese orden debe estar escrito en el código.</text>
+</svg>

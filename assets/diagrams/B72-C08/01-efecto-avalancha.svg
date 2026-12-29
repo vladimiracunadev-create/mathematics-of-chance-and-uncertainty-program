@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Un carácter distinto cambia casi la mitad de la huella</title>
+<desc>Dos versiones de un archivo de tres filas que difieren en un solo valor, 20,0 frente a 20,1. Sus huellas SHA-256 comienzan por b37da2fa9cb18c49 y 5051d3c0aaf53ce5 y difieren en 123 de 256 bits, es decir, en el 48 por ciento.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Efecto avalancha: un valor cambia, la huella se desordena</text>
+<rect x="40" y="80" width="400" height="190" rx="8" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="240" y="112" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Versión v1</text>
+<text x="70" y="150" font-size="18" font-family="monospace" fill="#0f172a">id,valor</text>
+<text x="70" y="180" font-size="18" font-family="monospace" fill="#0f172a">1,10.0</text>
+<text x="70" y="210" font-size="18" font-family="monospace" fill="#0f172a">2,20.0</text>
+<text x="70" y="240" font-size="18" font-family="monospace" fill="#0f172a">3,30.0</text>
+<rect x="560" y="80" width="400" height="190" rx="8" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="760" y="112" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Versión v2</text>
+<text x="590" y="150" font-size="18" font-family="monospace" fill="#0f172a">id,valor</text>
+<text x="590" y="180" font-size="18" font-family="monospace" fill="#0f172a">1,10.0</text>
+<rect x="580" y="190" width="170" height="28" fill="#fde68a"/>
+<text x="590" y="210" font-size="18" font-family="monospace" fill="#0f172a">2,20.1</text>
+<text x="590" y="240" font-size="18" font-family="monospace" fill="#0f172a">3,30.0</text>
+<text x="500" y="168" font-size="16" text-anchor="middle" fill="#991b1b">un solo dígito</text>
+<text x="500" y="196" font-size="16" text-anchor="middle" fill="#991b1b">distinto</text>
+<rect x="40" y="310" width="400" height="76" rx="8" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="240" y="340" font-size="15" text-anchor="middle" fill="#0f172a">SHA-256, primeros 16 dígitos</text>
+<text x="240" y="370" font-size="20" font-family="monospace" text-anchor="middle" fill="#0f172a">b37da2fa9cb18c49</text>
+<rect x="560" y="310" width="400" height="76" rx="8" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="760" y="340" font-size="15" text-anchor="middle" fill="#0f172a">SHA-256, primeros 16 dígitos</text>
+<text x="760" y="370" font-size="20" font-family="monospace" text-anchor="middle" fill="#0f172a">5051d3c0aaf53ce5</text>
+<line x1="240" y1="270" x2="240" y2="306" stroke="#334155" stroke-width="3"/>
+<line x1="760" y1="270" x2="760" y2="306" stroke="#334155" stroke-width="3"/>
+<text x="500" y="430" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Bits distintos: 123 de 256</text>
+<rect x="244" y="450" width="512" height="30" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<rect x="244" y="450" width="246" height="30" fill="#f97316" stroke="#334155" stroke-width="2"/>
+<text x="500" y="516" font-size="16" text-anchor="middle" fill="#475569">Cada bit tiene 2 píxeles de ancho; 123 bits son el 48 % de la huella.</text>
+</svg>

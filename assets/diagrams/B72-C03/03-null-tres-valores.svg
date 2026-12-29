@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>La lógica de tres valores de SQL con NULL</title>
+<desc>Un diagrama con los tres resultados posibles de una condición: verdadero, falso y desconocido. WHERE conserva solo las filas verdaderas. Se muestran los resultados reales del laboratorio: 600 sorteos se reparten en 254 con nota y 346 sin nota, la comparación con igual a NULL devuelve 0 filas y NOT IN con un NULL devuelve 0.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="44" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="bold">NULL no es un valor: es «no se sabe»</text>
+<rect x="40" y="80" width="280" height="110" rx="10" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="180" y="120" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">VERDADERO</text>
+<text x="180" y="152" font-size="16" text-anchor="middle" fill="#0f172a">La fila pasa el filtro.</text>
+<rect x="360" y="80" width="280" height="110" rx="10" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="500" y="120" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">FALSO</text>
+<text x="500" y="152" font-size="16" text-anchor="middle" fill="#0f172a">La fila no pasa el filtro.</text>
+<rect x="680" y="80" width="280" height="110" rx="10" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="820" y="120" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">DESCONOCIDO</text>
+<text x="820" y="152" font-size="16" text-anchor="middle" fill="#0f172a">Tampoco pasa el filtro.</text>
+<rect x="40" y="220" width="920" height="130" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="60" y="252" font-size="18" fill="#0f172a" font-weight="bold">Reparto de los 600 sorteos del laboratorio según la columna nota</text>
+<rect x="60" y="270" width="380" height="34" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="250" y="294" font-size="16" text-anchor="middle" fill="#0f172a">254 con nota (COUNT de nota)</text>
+<rect x="440" y="270" width="500" height="34" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="690" y="294" font-size="16" text-anchor="middle" fill="#0f172a">346 sin nota (nota IS NULL)</text>
+<text x="60" y="334" font-size="16" fill="#0f172a">254 + 346 = 600. Las dos partes cubren todas las filas, pero ninguna condición de igualdad ve la segunda.</text>
+<rect x="40" y="380" width="450" height="150" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="60" y="412" font-size="18" fill="#0f172a" font-weight="bold">nota = NULL devuelve 0 filas</text>
+<text x="60" y="442" font-size="16" fill="#0f172a">Comparar con NULL da DESCONOCIDO,</text>
+<text x="60" y="466" font-size="16" fill="#0f172a">nunca VERDADERO. La forma correcta</text>
+<text x="60" y="490" font-size="16" fill="#0f172a">es nota IS NULL, que devuelve 346.</text>
+<rect x="510" y="380" width="450" height="150" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="530" y="412" font-size="18" fill="#0f172a" font-weight="bold">NOT IN con un NULL devuelve 0</text>
+<text x="530" y="442" font-size="16" fill="#0f172a">juego NOT IN ('A', NULL) vale FALSO o</text>
+<text x="530" y="466" font-size="16" fill="#0f172a">DESCONOCIDO para todas las filas.</text>
+<text x="530" y="490" font-size="16" fill="#0f172a">Sin el NULL, la misma consulta da 406.</text>
+</svg>

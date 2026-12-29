@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>La media de un lote de diez filas según cada limpieza</title>
+<desc>Gráfico de cinco barras con la media calculada sobre el mismo lote: ingenua con centinela, -92,48; sin centinela, 20,84; sin duplicado exacto, 20,60; y dos resoluciones distintas de una clave repetida, conservando la primera fila, 19,87, o la última, 21,00. Muestra que cada defecto mueve la cifra y que la regla de duplicados importa.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cada defecto mueve la media, unos a gritos y otros en voz baja</text>
+<text x="500" y="64" font-size="16" text-anchor="middle" fill="#475569">Mismo lote de diez filas; la cifra cambia según cómo se limpie</text>
+<line x1="70" y1="170" x2="940" y2="170" stroke="#334155" stroke-width="2"/>
+<text x="62" y="175" font-size="14" text-anchor="end" fill="#334155">0</text>
+<text x="62" y="430" font-size="14" text-anchor="end" fill="#334155">-100</text>
+<rect x="110" y="170" width="120" height="244" fill="#dc2626"/>
+<text x="170" y="440" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">-92,48</text>
+<rect x="270" y="115" width="120" height="55" fill="#2563eb"/>
+<text x="330" y="105" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">20,84</text>
+<rect x="430" y="116" width="120" height="54" fill="#2563eb"/>
+<text x="490" y="106" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">20,60</text>
+<rect x="590" y="118" width="120" height="52" fill="#7c3aed"/>
+<text x="650" y="108" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">19,87</text>
+<rect x="750" y="115" width="120" height="55" fill="#7c3aed"/>
+<text x="810" y="105" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">21,00</text>
+<g font-size="16" text-anchor="middle" fill="#0f172a">
+<text x="170" y="474">1. Ingenua:</text><text x="170" y="494">solo quita vacíos</text>
+<text x="330" y="474">2. Sin vacío</text><text x="330" y="494">ni centinela</text>
+<text x="490" y="474">3. Sin duplicado</text><text x="490" y="494">exacto</text>
+<text x="650" y="474">4a. Conflicto:</text><text x="650" y="494">queda la primera</text>
+<text x="810" y="474">4b. Conflicto:</text><text x="810" y="494">queda la última</text>
+</g>
+<text x="500" y="537" font-size="16" text-anchor="middle" fill="#334155">Las barras 4a y 4b parten del mismo lote; solo difiere la regla elegida</text>
+</svg>

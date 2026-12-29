@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Grafo de linaje de una tubería de tres pasos</title>
+<desc>Cuatro conjuntos de datos en una fila, ventas crudas, ventas limpias, ventas con ciudad y resumen por ciudad, unidos por tres pasos: limpiar, unir y resumir. Un quinto conjunto, clientes crudos, entra al paso unir desde abajo. Cada conjunto lleva su huella de doce caracteres y cada paso su regla.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<defs><marker id="f" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">El linaje es un grafo: conjuntos, pasos y flechas</text>
+<text x="500" y="64" font-size="16" text-anchor="middle" fill="#475569">Cada flecha dice «este conjunto se produjo a partir de aquel»</text>
+<g stroke="#334155" stroke-width="2.5" marker-end="url(#f)" fill="none">
+<line x1="162" y1="180" x2="178" y2="180"/>
+<line x1="262" y1="180" x2="278" y2="180"/>
+<line x1="422" y1="180" x2="438" y2="180"/>
+<line x1="522" y1="180" x2="538" y2="180"/>
+<line x1="682" y1="180" x2="698" y2="180"/>
+<line x1="782" y1="180" x2="798" y2="180"/>
+<line x1="480" y1="338" x2="480" y2="214"/>
+</g>
+<g stroke-width="2.5">
+<rect x="20" y="140" width="140" height="80" rx="12" fill="#fde7d3" stroke="#c9730a"/>
+<rect x="280" y="140" width="140" height="80" rx="12" fill="#e3f1dc" stroke="#4b8b3b"/>
+<rect x="540" y="140" width="140" height="80" rx="12" fill="#e3f1dc" stroke="#4b8b3b"/>
+<rect x="800" y="140" width="140" height="80" rx="12" fill="#d9eefb" stroke="#1f6f9c"/>
+<rect x="410" y="340" width="140" height="80" rx="12" fill="#fde7d3" stroke="#c9730a"/>
+</g>
+<g stroke="#6b4fb0" stroke-width="2.5" fill="#e8e2f7">
+<rect x="180" y="150" width="80" height="60" rx="30"/>
+<rect x="440" y="150" width="80" height="60" rx="30"/>
+<rect x="700" y="150" width="80" height="60" rx="30"/>
+</g>
+<g font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">
+<text x="90" y="174">Ventas</text><text x="90" y="194">crudas</text>
+<text x="350" y="174">Ventas</text><text x="350" y="194">limpias</text>
+<text x="610" y="174">Ventas con</text><text x="610" y="194">ciudad</text>
+<text x="870" y="174">Resumen</text><text x="870" y="194">por ciudad</text>
+<text x="480" y="374">Clientes</text><text x="480" y="394">crudos</text>
+</g>
+<g font-size="14" text-anchor="middle" fill="#334155">
+<text x="90" y="212">3d8550cb94d6</text>
+<text x="350" y="212">3c6d13ebe5f6</text>
+<text x="610" y="212">d9a2d2efd74d</text>
+<text x="870" y="212">585c6c6c3779</text>
+<text x="480" y="412">f99b84cb3aa1</text>
+</g>
+<g font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">
+<text x="220" y="186">limpiar</text><text x="480" y="186">unir</text><text x="740" y="186">resumir</text>
+</g>
+<g font-size="14" text-anchor="middle" fill="#334155">
+<text x="220" y="94">monto &gt; 0</text><text x="220" y="114">versión 1.0</text>
+<text x="480" y="94">por cliente</text><text x="480" y="114">versión 1.0</text>
+<text x="740" y="94">suma por ciudad</text><text x="740" y="114">versión 1.0</text>
+</g>
+<rect x="60" y="460" width="880" height="80" rx="12" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="492" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Hacia atrás: ¿de dónde sale este resumen? Hacia delante: ¿qué se afecta si cambio una entrada?</text>
+<text x="500" y="518" font-size="16" text-anchor="middle" fill="#334155">Con el grafo guardado, las dos preguntas se responden recorriendo flechas</text>
+</svg>

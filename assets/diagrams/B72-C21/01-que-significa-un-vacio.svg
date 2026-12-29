@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Qué puede significar un valor que falta y cómo tratarlo</title>
+<desc>Un recuadro superior con la pregunta «falta un valor» del que salen cuatro ramas: no se midió, no aplica, error de captura y valor centinela. Cada rama indica el tratamiento recomendado: conservar la ausencia y analizar el mecanismo, usar una categoría propia, corregir en la fuente y convertir el centinela en ausencia declarada.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<defs><marker id="f" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un vacío no es un cero: primero hay que saber qué significa</text>
+<rect x="330" y="68" width="340" height="62" rx="12" fill="#dbeafe" stroke="#1d4ed8" stroke-width="3"/>
+<text x="500" y="108" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">En la tabla falta un valor</text>
+<line x1="420" y1="132" x2="130" y2="188" stroke="#334155" stroke-width="2.5" marker-end="url(#f)"/>
+<line x1="460" y1="132" x2="360" y2="188" stroke="#334155" stroke-width="2.5" marker-end="url(#f)"/>
+<line x1="540" y1="132" x2="640" y2="188" stroke="#334155" stroke-width="2.5" marker-end="url(#f)"/>
+<line x1="580" y1="132" x2="870" y2="188" stroke="#334155" stroke-width="2.5" marker-end="url(#f)"/>
+<rect x="20" y="190" width="220" height="86" rx="12" fill="#fde7d3" stroke="#c9730a" stroke-width="2"/>
+<text x="130" y="224" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">No se midió</text>
+<text x="130" y="250" font-size="16" text-anchor="middle" fill="#334155">El sensor no respondió</text>
+<rect x="260" y="190" width="220" height="86" rx="12" fill="#e3f1dc" stroke="#4b8b3b" stroke-width="2"/>
+<text x="370" y="224" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">No aplica</text>
+<text x="370" y="250" font-size="16" text-anchor="middle" fill="#334155">La columna no corresponde</text>
+<rect x="520" y="190" width="220" height="86" rx="12" fill="#e8e2f7" stroke="#6b4fb0" stroke-width="2"/>
+<text x="630" y="224" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Error de captura</text>
+<text x="630" y="250" font-size="16" text-anchor="middle" fill="#334155">Alguien olvidó anotarlo</text>
+<rect x="760" y="190" width="220" height="86" rx="12" fill="#fef9c3" stroke="#a16207" stroke-width="2"/>
+<text x="870" y="224" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Valor centinela</text>
+<text x="870" y="250" font-size="16" text-anchor="middle" fill="#334155">-999 o 9999 como marca</text>
+<line x1="130" y1="278" x2="130" y2="318" stroke="#334155" stroke-width="2.5" marker-end="url(#f)"/>
+<line x1="370" y1="278" x2="370" y2="318" stroke="#334155" stroke-width="2.5" marker-end="url(#f)"/>
+<line x1="630" y1="278" x2="630" y2="318" stroke="#334155" stroke-width="2.5" marker-end="url(#f)"/>
+<line x1="870" y1="278" x2="870" y2="318" stroke="#334155" stroke-width="2.5" marker-end="url(#f)"/>
+<rect x="20" y="320" width="220" height="150" rx="12" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="130" y="352" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Tratamiento</text>
+<text x="130" y="382" font-size="16" text-anchor="middle" fill="#334155">Conservar la ausencia</text>
+<text x="130" y="406" font-size="16" text-anchor="middle" fill="#334155">y preguntar por qué</text>
+<text x="130" y="430" font-size="16" text-anchor="middle" fill="#334155">se perdió: azar o</text>
+<text x="130" y="454" font-size="16" text-anchor="middle" fill="#334155">depende del valor</text>
+<rect x="260" y="320" width="220" height="150" rx="12" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="370" y="352" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Tratamiento</text>
+<text x="370" y="382" font-size="16" text-anchor="middle" fill="#334155">No es un dato perdido:</text>
+<text x="370" y="406" font-size="16" text-anchor="middle" fill="#334155">se modela con una</text>
+<text x="370" y="430" font-size="16" text-anchor="middle" fill="#334155">categoría propia o se</text>
+<text x="370" y="454" font-size="16" text-anchor="middle" fill="#334155">excluye del cálculo</text>
+<rect x="520" y="320" width="220" height="150" rx="12" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="630" y="352" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Tratamiento</text>
+<text x="630" y="382" font-size="16" text-anchor="middle" fill="#334155">Corregir en la fuente</text>
+<text x="630" y="406" font-size="16" text-anchor="middle" fill="#334155">si se puede; si no,</text>
+<text x="630" y="430" font-size="16" text-anchor="middle" fill="#334155">dejarlo ausente y</text>
+<text x="630" y="454" font-size="16" text-anchor="middle" fill="#334155">registrar el hueco</text>
+<rect x="760" y="320" width="220" height="150" rx="12" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="870" y="352" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Tratamiento</text>
+<text x="870" y="382" font-size="16" text-anchor="middle" fill="#334155">Convertirlo en ausencia</text>
+<text x="870" y="406" font-size="16" text-anchor="middle" fill="#334155">declarada antes de</text>
+<text x="870" y="430" font-size="16" text-anchor="middle" fill="#334155">calcular, nunca dejarlo</text>
+<text x="870" y="454" font-size="16" text-anchor="middle" fill="#334155">entrar en una media</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#991b1b" font-weight="bold">Sustituir el vacío por un cero inventa una medida que nadie hizo</text>
+</svg>

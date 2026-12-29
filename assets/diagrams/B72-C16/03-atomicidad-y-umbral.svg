@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Atomicidad y umbral de rechazo en la ingesta de un lote</title>
+<desc>Tres escenarios con diez filas. Fallo a mitad del lote: sin transacción quedarían 5 filas cargadas a medias; con transacción quedan 0 y el reintento carga las 10. Lote dañado: 7 de 10 filas rechazadas superan el umbral del 50 por ciento, el lote se revierte y quedan 0 filas. Lote normal: 6 cargadas y 4 rechazadas se confirman.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Dos razones para revertir un lote entero</text>
+<text x="500" y="66" font-size="16" text-anchor="middle" fill="#475569">Cada escenario tiene diez filas, representadas por diez cuadros</text>
+
+<text x="40" y="110" font-size="18" fill="#0f172a" font-weight="bold">1. Fallo a mitad del lote</text>
+<g stroke="#334155" stroke-width="2">
+<rect x="40" y="124" width="48" height="40" fill="#bbf7d0"/><rect x="92" y="124" width="48" height="40" fill="#bbf7d0"/><rect x="144" y="124" width="48" height="40" fill="#bbf7d0"/><rect x="196" y="124" width="48" height="40" fill="#bbf7d0"/><rect x="248" y="124" width="48" height="40" fill="#bbf7d0"/>
+<rect x="300" y="124" width="48" height="40" fill="#e2e8f0"/><rect x="352" y="124" width="48" height="40" fill="#e2e8f0"/><rect x="404" y="124" width="48" height="40" fill="#e2e8f0"/><rect x="456" y="124" width="48" height="40" fill="#e2e8f0"/><rect x="508" y="124" width="48" height="40" fill="#e2e8f0"/>
+</g>
+<text x="600" y="116" font-size="16" fill="#b91c1c" font-weight="bold">el fallo ocurre tras la fila 5</text>
+<text x="40" y="196" font-size="16" fill="#0f172a">Sin transacción: 5 filas quedarían cargadas y 5 no, y el lote parecería un archivo distinto.</text>
+<text x="40" y="224" font-size="16" fill="#0f172a">Con transacción: 0 filas y ningún lote registrado. El reintento carga las 10.</text>
+
+<text x="40" y="280" font-size="18" fill="#0f172a" font-weight="bold">2. Lote dañado: más rechazos que el umbral</text>
+<g stroke="#334155" stroke-width="2">
+<rect x="40" y="294" width="48" height="40" fill="#fecaca"/><rect x="92" y="294" width="48" height="40" fill="#fecaca"/><rect x="144" y="294" width="48" height="40" fill="#fecaca"/><rect x="196" y="294" width="48" height="40" fill="#fecaca"/><rect x="248" y="294" width="48" height="40" fill="#fecaca"/>
+<rect x="300" y="294" width="48" height="40" fill="#fecaca"/><rect x="352" y="294" width="48" height="40" fill="#fecaca"/><rect x="404" y="294" width="48" height="40" fill="#bbf7d0"/><rect x="456" y="294" width="48" height="40" fill="#bbf7d0"/><rect x="508" y="294" width="48" height="40" fill="#bbf7d0"/>
+</g>
+<text x="600" y="320" font-size="16" fill="#b91c1c" font-weight="bold">7 de 10 rechazadas: 70 %</text>
+<text x="40" y="366" font-size="16" fill="#0f172a">El umbral es 50 %. Cargar las 3 filas buenas daría una vista parcial engañosa.</text>
+<text x="40" y="394" font-size="16" fill="#0f172a">Se revierte todo y se avisa: filas cargadas del lote dañado, 0.</text>
+
+<text x="40" y="450" font-size="18" fill="#0f172a" font-weight="bold">3. Lote normal con rechazos tolerables</text>
+<g stroke="#334155" stroke-width="2">
+<rect x="40" y="464" width="48" height="40" fill="#bbf7d0"/><rect x="92" y="464" width="48" height="40" fill="#bbf7d0"/><rect x="144" y="464" width="48" height="40" fill="#fecaca"/><rect x="196" y="464" width="48" height="40" fill="#bbf7d0"/><rect x="248" y="464" width="48" height="40" fill="#fecaca"/>
+<rect x="300" y="464" width="48" height="40" fill="#bbf7d0"/><rect x="352" y="464" width="48" height="40" fill="#fecaca"/><rect x="404" y="464" width="48" height="40" fill="#bbf7d0"/><rect x="456" y="464" width="48" height="40" fill="#fecaca"/><rect x="508" y="464" width="48" height="40" fill="#bbf7d0"/>
+</g>
+<text x="600" y="490" font-size="16" fill="#15803d" font-weight="bold">6 cargadas + 4 rechazadas</text>
+<text x="600" y="518" font-size="16" fill="#0f172a">se confirma y queda el registro</text>
+
+<rect x="700" y="124" width="260" height="100" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="830" y="154" font-size="16" text-anchor="middle" fill="#0f172a">Verde: fila cargada</text>
+<text x="830" y="180" font-size="16" text-anchor="middle" fill="#0f172a">Rojo: fila rechazada</text>
+<text x="830" y="206" font-size="16" text-anchor="middle" fill="#0f172a">Gris: fila sin procesar</text>
+</svg>

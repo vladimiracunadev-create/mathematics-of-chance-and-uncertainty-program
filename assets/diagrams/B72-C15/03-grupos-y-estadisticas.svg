@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Estadísticas de mínimo y máximo por grupo de filas</title>
+<desc>Diez grupos de mil filas. Para la columna id, ordenada, el filtro id mayor o igual que 7300 solo obliga a leer los grupos 8, 9 y 10; los otros siete se descartan mirando su máximo. Para la columna suma, desordenada, todos los grupos tienen mínimos y máximos parecidos, y el filtro suma mayor o igual que 133 obliga a leer 3 de 10 grupos; tras ordenar la columna basta 1.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Saltar grupos enteros mirando solo mínimo y máximo</text>
+<text x="500" y="66" font-size="16" text-anchor="middle" fill="#475569">Cada grupo guarda el mínimo y el máximo de su columna, y no hay que abrirlo si el filtro no cabe</text>
+
+<text x="60" y="108" font-size="18" fill="#0f172a" font-weight="bold">Filtro: id mayor o igual que 7300 (id ordenado)</text>
+<g font-size="15" text-anchor="middle" fill="#0f172a">
+<rect x="60" y="120" width="86" height="72" fill="#e2e8f0" stroke="#334155" stroke-width="2"/><text x="103" y="146">G1</text><text x="103" y="168">máx 999</text>
+<rect x="152" y="120" width="86" height="72" fill="#e2e8f0" stroke="#334155" stroke-width="2"/><text x="195" y="146">G2</text><text x="195" y="168">máx 1999</text>
+<rect x="244" y="120" width="86" height="72" fill="#e2e8f0" stroke="#334155" stroke-width="2"/><text x="287" y="146">G3</text><text x="287" y="168">máx 2999</text>
+<rect x="336" y="120" width="86" height="72" fill="#e2e8f0" stroke="#334155" stroke-width="2"/><text x="379" y="146">G4</text><text x="379" y="168">máx 3999</text>
+<rect x="428" y="120" width="86" height="72" fill="#e2e8f0" stroke="#334155" stroke-width="2"/><text x="471" y="146">G5</text><text x="471" y="168">máx 4999</text>
+<rect x="520" y="120" width="86" height="72" fill="#e2e8f0" stroke="#334155" stroke-width="2"/><text x="563" y="146">G6</text><text x="563" y="168">máx 5999</text>
+<rect x="612" y="120" width="86" height="72" fill="#e2e8f0" stroke="#334155" stroke-width="2"/><text x="655" y="146">G7</text><text x="655" y="168">máx 6999</text>
+<rect x="704" y="120" width="86" height="72" fill="#bbf7d0" stroke="#15803d" stroke-width="3"/><text x="747" y="146">G8</text><text x="747" y="168">máx 7999</text>
+<rect x="796" y="120" width="86" height="72" fill="#bbf7d0" stroke="#15803d" stroke-width="3"/><text x="839" y="146">G9</text><text x="839" y="168">máx 8999</text>
+<rect x="888" y="120" width="86" height="72" fill="#bbf7d0" stroke="#15803d" stroke-width="3"/><text x="931" y="146">G10</text><text x="931" y="168">máx 9999</text>
+</g>
+<text x="60" y="216" font-size="16" fill="#0f172a">Gris: descartado sin leerlo (7 grupos). Verde: se lee (3 grupos).</text>
+
+<text x="60" y="270" font-size="18" fill="#0f172a" font-weight="bold">Filtro: suma mayor o igual que 133 (suma desordenada)</text>
+<rect x="60" y="284" width="914" height="110" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="517" y="316" font-size="16" text-anchor="middle" fill="#0f172a">Todos los grupos contienen sumas bajas y altas mezcladas.</text>
+<text x="517" y="344" font-size="16" text-anchor="middle" fill="#0f172a">El mínimo y el máximo de cada grupo apenas distinguen unos de otros:</text>
+<text x="517" y="372" font-size="16" text-anchor="middle" fill="#0f172a">el filtro obliga a leer 3 de los 10 grupos, los que sí tienen un valor tan alto.</text>
+
+<text x="60" y="436" font-size="18" fill="#0f172a" font-weight="bold">La misma columna, ordenada de menor a mayor</text>
+<g font-size="15" text-anchor="middle" fill="#0f172a">
+<rect x="60" y="448" width="86" height="44" fill="#e2e8f0" stroke="#334155" stroke-width="2"/><text x="103" y="476">G1</text>
+<rect x="152" y="448" width="86" height="44" fill="#e2e8f0" stroke="#334155" stroke-width="2"/><text x="195" y="476">G2</text>
+<rect x="244" y="448" width="86" height="44" fill="#e2e8f0" stroke="#334155" stroke-width="2"/><text x="287" y="476">G3</text>
+<rect x="336" y="448" width="86" height="44" fill="#e2e8f0" stroke="#334155" stroke-width="2"/><text x="379" y="476">G4</text>
+<rect x="428" y="448" width="86" height="44" fill="#e2e8f0" stroke="#334155" stroke-width="2"/><text x="471" y="476">G5</text>
+<rect x="520" y="448" width="86" height="44" fill="#e2e8f0" stroke="#334155" stroke-width="2"/><text x="563" y="476">G6</text>
+<rect x="612" y="448" width="86" height="44" fill="#e2e8f0" stroke="#334155" stroke-width="2"/><text x="655" y="476">G7</text>
+<rect x="704" y="448" width="86" height="44" fill="#e2e8f0" stroke="#334155" stroke-width="2"/><text x="747" y="476">G8</text>
+<rect x="796" y="448" width="86" height="44" fill="#e2e8f0" stroke="#334155" stroke-width="2"/><text x="839" y="476">G9</text>
+<rect x="888" y="448" width="86" height="44" fill="#bbf7d0" stroke="#15803d" stroke-width="3"/><text x="931" y="476">G10</text>
+</g>
+<text x="60" y="524" font-size="16" fill="#0f172a">Ordenar agrupa los valores altos: el mismo filtro lee 1 de 10 grupos.</text>
+</svg>
