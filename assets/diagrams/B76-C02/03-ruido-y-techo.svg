@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Con etiquetas ruidosas, el acierto medido cae aunque el modelo sea el mismo</title>
+<desc>Barras agrupadas para tres niveles de ruido en las etiquetas. Con ruido 0 el acierto es 0,769 contra la verdad y contra la etiqueta. Con ruido 0,1 es 0,740 contra la verdad y 0,693 contra la etiqueta ruidosa. Con ruido 0,3 es 0,729 contra la verdad y 0,558 contra la etiqueta ruidosa.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">El ruido en las etiquetas castiga la medición</text>
+<line x1="120" y1="440" x2="940" y2="440" stroke="#334155" stroke-width="2"/>
+<line x1="120" y1="100" x2="120" y2="440" stroke="#334155" stroke-width="2"/>
+<text x="110" y="446" font-size="14" text-anchor="end" fill="#0f172a">0</text>
+<text x="110" y="276" font-size="14" text-anchor="end" fill="#0f172a">0,5</text>
+<text x="110" y="106" font-size="14" text-anchor="end" fill="#0f172a">1</text>
+<line x1="120" y1="270" x2="940" y2="270" stroke="#cbd5e1" stroke-dasharray="6 6"/>
+<rect x="170" y="178" width="70" height="262" fill="#94a3b8" stroke="#334155"/>
+<rect x="250" y="178" width="70" height="262" fill="#38bdf8" stroke="#334155"/>
+<text x="205" y="168" font-size="16" text-anchor="middle" fill="#0f172a">0,769</text>
+<text x="285" y="168" font-size="16" text-anchor="middle" fill="#0f172a">0,769</text>
+<text x="245" y="475" font-size="16" text-anchor="middle" fill="#0f172a">ruido 0</text>
+<rect x="430" y="188" width="70" height="252" fill="#94a3b8" stroke="#334155"/>
+<rect x="510" y="204" width="70" height="236" fill="#38bdf8" stroke="#334155"/>
+<text x="465" y="178" font-size="16" text-anchor="middle" fill="#0f172a">0,740</text>
+<text x="545" y="194" font-size="16" text-anchor="middle" fill="#0f172a">0,693</text>
+<text x="505" y="475" font-size="16" text-anchor="middle" fill="#0f172a">ruido 0,1</text>
+<rect x="690" y="192" width="70" height="248" fill="#94a3b8" stroke="#334155"/>
+<rect x="770" y="250" width="70" height="190" fill="#38bdf8" stroke="#334155"/>
+<text x="725" y="182" font-size="16" text-anchor="middle" fill="#0f172a">0,729</text>
+<text x="805" y="240" font-size="16" text-anchor="middle" fill="#0f172a">0,558</text>
+<text x="765" y="475" font-size="16" text-anchor="middle" fill="#0f172a">ruido 0,3</text>
+<rect x="640" y="62" width="18" height="18" fill="#94a3b8" stroke="#334155"/>
+<text x="666" y="77" font-size="16" fill="#0f172a">contra la verdad</text>
+<rect x="800" y="62" width="18" height="18" fill="#38bdf8" stroke="#334155"/>
+<text x="826" y="77" font-size="16" fill="#0f172a">contra la etiqueta</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#475569">Mismo modelo, mismos datos de prueba: solo cambia cuánto se equivoca quien anota.</text>
+</svg>

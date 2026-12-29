@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Recta ajustada en el rango 0 a 10 frente a la relación curva verdadera, y la zona de extrapolación</title>
+<desc>La curva verdadera 10 por raíz de x y la recta 7,72 más 2,677 x se confunden entre 0 y 10, zona de entrenamiento sombreada, y se separan fuera: en x igual a 30 la recta vale 88,0 y la curva 54,8; en x igual a 40, 114,8 y 63,3.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Fuera del rango de entrenamiento la recta se aleja de la curva</text>
+<rect x="100" y="84" width="200" height="396" fill="#dcfce7"/>
+<line x1="100" y1="480" x2="900" y2="480" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="84" x2="100" y2="480" stroke="#334155" stroke-width="2"/>
+<line x1="95" y1="348" x2="900" y2="348" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="95" y1="216" x2="900" y2="216" stroke="#e2e8f0" stroke-width="1"/>
+<text x="88" y="486" font-size="16" text-anchor="end" fill="#0f172a">0</text>
+<text x="88" y="354" font-size="16" text-anchor="end" fill="#0f172a">40</text>
+<text x="88" y="222" font-size="16" text-anchor="end" fill="#0f172a">80</text>
+<text x="88" y="90" font-size="16" text-anchor="end" fill="#0f172a">120</text>
+<text x="100" y="506" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<text x="300" y="506" font-size="16" text-anchor="middle" fill="#0f172a">10</text>
+<text x="500" y="506" font-size="16" text-anchor="middle" fill="#0f172a">20</text>
+<text x="700" y="506" font-size="16" text-anchor="middle" fill="#0f172a">30</text>
+<text x="900" y="506" font-size="16" text-anchor="middle" fill="#0f172a">40</text>
+<text x="500" y="536" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Valor de la variable x</text>
+<text x="30" y="290" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold" transform="rotate(-90 30 290)">Respuesta</text>
+<polyline points="100,480 140,433 200,406 300,376 400,352 500,332 700,299 900,271" fill="none" stroke="#0f172a" stroke-width="4"/>
+<line x1="100" y1="454.5" x2="900" y2="101.2" stroke="#dc2626" stroke-width="4" stroke-dasharray="14 6"/>
+<circle cx="700" cy="299" r="6" fill="#0f172a"/>
+<circle cx="700" cy="189.5" r="6" fill="#dc2626"/>
+<circle cx="900" cy="271" r="6" fill="#0f172a"/>
+<circle cx="900" cy="101" r="6" fill="#dc2626"/>
+<text x="690" y="180" font-size="16" text-anchor="end" fill="#b91c1c">88,0</text>
+<text x="690" y="320" font-size="16" text-anchor="end" fill="#0f172a">54,8</text>
+<text x="912" y="106" font-size="16" fill="#b91c1c">114,8</text>
+<text x="912" y="276" font-size="16" fill="#0f172a">63,3</text>
+<text x="200" y="458" font-size="16" text-anchor="middle" fill="#166534" font-weight="bold">entrenamiento</text>
+<rect x="115" y="94" width="360" height="72" fill="#ffffff" stroke="#cbd5e1"/>
+<line x1="130" y1="118" x2="180" y2="118" stroke="#0f172a" stroke-width="4"/>
+<text x="125" y="124" font-size="16" fill="#0f172a">verdad: 10 por raíz de x</text>
+<line x1="130" y1="148" x2="180" y2="148" stroke="#dc2626" stroke-width="4" stroke-dasharray="14 6"/>
+<text x="125" y="154" font-size="16" fill="#0f172a">recta: 7,72 + 2,677 x</text>
+</svg>

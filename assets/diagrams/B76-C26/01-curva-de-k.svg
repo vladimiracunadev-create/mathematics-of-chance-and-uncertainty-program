@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Error de entrenamiento, de validación cruzada y de prueba según el número de vecinos</title>
+<desc>Tres curvas sobre nueve valores de k. El error de entrenamiento crece de 0 a 0,342. La validación cruzada y la prueba forman una U con mínimo cerca de k igual a 12: 0,275 y 0,236.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Un hiperparámetro, tres errores: solo dos dicen la verdad</text>
+<line x1="100" y1="440" x2="940" y2="440" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="100" x2="100" y2="440" stroke="#334155" stroke-width="2"/>
+<text x="90" y="445" font-size="16" text-anchor="end" fill="#475569">0,0</text>
+<text x="90" y="305" font-size="16" text-anchor="end" fill="#475569">0,25</text>
+<text x="90" y="145" font-size="16" text-anchor="end" fill="#475569">0,5</text>
+<line x1="100" y1="290" x2="940" y2="290" stroke="#cbd5e1" stroke-dasharray="4 6"/>
+<line x1="100" y1="140" x2="940" y2="140" stroke="#cbd5e1" stroke-dasharray="4 6"/>
+<polyline fill="none" stroke="#2563eb" stroke-width="4" points="130,440 225,366.8 320,342.8 415,313.4 510,305 605,301.4 700,284 795,276.8 890,234.8"/>
+<polyline fill="none" stroke="#f97316" stroke-width="4" points="130,138.2 225,179 320,209.6 415,242.6 510,264.8 605,275 700,258.8 795,252.8 890,137"/>
+<polyline fill="none" stroke="#16a34a" stroke-width="4" points="130,181.4 225,254.6 320,267.8 415,289.4 510,295.4 605,298.4 700,292.4 795,281 890,220.4"/>
+<circle cx="605" cy="275" r="10" fill="none" stroke="#b91c1c" stroke-width="3"/>
+<text x="130" y="466" font-size="16" text-anchor="middle" fill="#0f172a">1</text>
+<text x="225" y="466" font-size="16" text-anchor="middle" fill="#0f172a">2</text>
+<text x="320" y="466" font-size="16" text-anchor="middle" fill="#0f172a">3</text>
+<text x="415" y="466" font-size="16" text-anchor="middle" fill="#0f172a">5</text>
+<text x="510" y="466" font-size="16" text-anchor="middle" fill="#0f172a">8</text>
+<text x="605" y="466" font-size="16" text-anchor="middle" fill="#0f172a">12</text>
+<text x="700" y="466" font-size="16" text-anchor="middle" fill="#0f172a">20</text>
+<text x="795" y="466" font-size="16" text-anchor="middle" fill="#0f172a">30</text>
+<text x="890" y="466" font-size="16" text-anchor="middle" fill="#0f172a">50</text>
+<text x="520" y="492" font-size="16" text-anchor="middle" fill="#0f172a">k = número de vecinos (flexible a la izquierda, rígido a la derecha)</text>
+<text x="120" y="92" font-size="16" fill="#475569">error cuadrático medio</text>
+<rect x="150" y="515" width="26" height="6" fill="#2563eb"/>
+<text x="184" y="523" font-size="16" fill="#0f172a">entrenamiento</text>
+<rect x="340" y="515" width="26" height="6" fill="#f97316"/>
+<text x="374" y="523" font-size="16" fill="#0f172a">validación cruzada</text>
+<rect x="570" y="515" width="26" height="6" fill="#16a34a"/>
+<text x="604" y="523" font-size="16" fill="#0f172a">prueba (600 datos)</text>
+<text x="760" y="523" font-size="16" fill="#b91c1c">mejor k elegido</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>La exactitud engaña cuando una clase es rara</title>
+<desc>Cuatro barras horizontales entre 0 y 1. La exactitud de decir siempre negativo es 0,981. La exactitud de la regresión logística con umbral 0,5 es 0,982. Su precisión es 0,826 y su exhaustividad solo 0,067.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Con el 2 % de positivos, la exactitud no distingue nada</text>
+<text x="500" y="66" font-size="16" text-anchor="middle" fill="#475569">Prueba de 15.000 filas sintéticas con 284 positivos</text>
+<line x1="330" y1="100" x2="330" y2="450" stroke="#334155" stroke-width="2"/>
+<text x="320" y="172" font-size="17" text-anchor="end" fill="#0f172a">Exactitud: siempre negativo</text>
+<text x="320" y="262" font-size="17" text-anchor="end" fill="#0f172a">Exactitud: logística, u = 0,5</text>
+<text x="320" y="352" font-size="17" text-anchor="end" fill="#0f172a">Precisión de la logística</text>
+<text x="320" y="442" font-size="17" text-anchor="end" fill="#0f172a">Exhaustividad de la logística</text>
+<rect x="330" y="140" width="589" height="46" fill="#94a3b8" stroke="#334155" stroke-width="2"/>
+<rect x="330" y="230" width="589" height="46" fill="#2563eb" stroke="#334155" stroke-width="2"/>
+<rect x="330" y="320" width="496" height="46" fill="#16a34a" stroke="#334155" stroke-width="2"/>
+<rect x="330" y="410" width="40" height="46" fill="#dc2626" stroke="#334155" stroke-width="2"/>
+<text x="740" y="170" font-size="20" fill="#ffffff">0,981</text>
+<text x="740" y="260" font-size="20" fill="#ffffff">0,982</text>
+<text x="740" y="350" font-size="20" fill="#ffffff">0,826</text>
+<text x="382" y="440" font-size="20" fill="#0f172a">0,067</text>
+<text x="500" y="500" font-size="16" text-anchor="middle" fill="#0f172a">El modelo acierta casi siempre porque casi todo es negativo, pero detecta solo 19 de 284 positivos.</text>
+<text x="500" y="525" font-size="16" text-anchor="middle" fill="#0f172a">Una sola cifra de exactitud oculta el fallo que importa.</text>
+</svg>

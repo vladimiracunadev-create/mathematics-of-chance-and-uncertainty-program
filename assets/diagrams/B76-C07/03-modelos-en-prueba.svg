@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Error en el tramo de prueba de la línea base y de dos regresiones</title>
+<desc>Barras horizontales con la raíz del error cuadrático medio en prueba: línea base 39,83, regresión con superficie 13,32 y regresión con superficie y antigüedad 13,03. Una línea marca 12, la desviación del ruido con que se generaron los datos. A la derecha figuran los valores de R2: -0,019, 0,886 y 0,891.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Frente a la línea base, la regresión reduce el error a un tercio</text>
+<text x="40" y="110" font-size="18" fill="#334155" font-weight="bold">RMSE en el tramo de prueba (40 pisos)</text>
+<text x="700" y="110" font-size="18" fill="#334155" font-weight="bold">R2 en prueba</text>
+<line x1="260" y1="130" x2="260" y2="430" stroke="#334155" stroke-width="2"/>
+<text x="250" y="190" font-size="16" text-anchor="end" fill="#0f172a">Línea base</text>
+<text x="250" y="290" font-size="16" text-anchor="end" fill="#0f172a">Simple</text>
+<text x="250" y="390" font-size="16" text-anchor="end" fill="#0f172a">Múltiple</text>
+<rect x="260" y="160" width="319" height="50" fill="#94a3b8" stroke="#334155"/>
+<rect x="260" y="260" width="107" height="50" fill="#38bdf8" stroke="#334155"/>
+<rect x="260" y="360" width="104" height="50" fill="#38bdf8" stroke="#334155"/>
+<text x="590" y="192" font-size="18" fill="#0f172a" font-weight="bold">39,83</text>
+<text x="378" y="292" font-size="18" fill="#0f172a" font-weight="bold">13,32</text>
+<text x="375" y="392" font-size="18" fill="#0f172a" font-weight="bold">13,03</text>
+<line x1="356" y1="135" x2="356" y2="430" stroke="#dc2626" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="362" y="150" font-size="14" fill="#dc2626">12 = ruido de los datos</text>
+<text x="700" y="192" font-size="18" fill="#0f172a">-0,019</text>
+<text x="700" y="292" font-size="18" fill="#0f172a">0,886</text>
+<text x="700" y="392" font-size="18" fill="#0f172a">0,891</text>
+<rect x="40" y="448" width="920" height="90" rx="8" fill="#e0f2fe" stroke="#0369a1"/>
+<text x="60" y="480" font-size="16" fill="#0f172a">La línea base predice siempre la media del entrenamiento (127,33), de ahí R2 casi 0.</text>
+<text x="60" y="508" font-size="16" fill="#0f172a">Ningún modelo puede bajar de 12 de forma sostenida: ese ruido no depende de las variables.</text>
+</svg>

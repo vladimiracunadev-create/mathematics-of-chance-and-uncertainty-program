@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Un corte reduce la impureza de un nodo</title>
+<desc>Un nodo con 8 ejemplos de clase 1 y 2 de clase 0 tiene impureza de Gini 0,32 y entropía 0,722. Un corte lo divide en un hijo puro de 6 ejemplos y otro de 4 ejemplos con 2 de cada clase. La impureza de Gini ponderada baja a 0,2 y la entropía ponderada a 0,4.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un corte vale lo que reduce la impureza</text>
+<rect x="300" y="70" width="400" height="90" rx="8" fill="#e0f2fe" stroke="#0369a1"/>
+<text x="500" y="102" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Nodo: 8 de clase 1 y 2 de clase 0</text>
+<text x="500" y="132" font-size="16" text-anchor="middle" fill="#0f172a">Gini 0,320 · entropía 0,722</text>
+<line x1="420" y1="160" x2="230" y2="230" stroke="#334155" stroke-width="2"/>
+<line x1="580" y1="160" x2="770" y2="230" stroke="#334155" stroke-width="2"/>
+<text x="260" y="190" font-size="16" fill="#334155">x ≤ umbral</text>
+<text x="660" y="190" font-size="16" fill="#334155">x &gt; umbral</text>
+<rect x="60" y="230" width="340" height="110" rx="8" fill="#dcfce7" stroke="#15803d"/>
+<text x="230" y="265" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Hijo izquierdo: 6 de clase 1</text>
+<text x="230" y="297" font-size="16" text-anchor="middle" fill="#0f172a">puro: Gini 0 · entropía 0</text>
+<text x="230" y="323" font-size="16" text-anchor="middle" fill="#0f172a">pesa 6 de 10</text>
+<rect x="600" y="230" width="340" height="110" rx="8" fill="#fee2e2" stroke="#b91c1c"/>
+<text x="770" y="265" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Hijo derecho: 2 y 2</text>
+<text x="770" y="297" font-size="16" text-anchor="middle" fill="#0f172a">mezclado: Gini 0,5 · entropía 1</text>
+<text x="770" y="323" font-size="16" text-anchor="middle" fill="#0f172a">pesa 4 de 10</text>
+<rect x="40" y="380" width="920" height="160" rx="8" fill="#fef3c7" stroke="#d97706"/>
+<text x="60" y="412" font-size="18" fill="#0f172a" font-weight="bold">Impureza ponderada de los hijos</text>
+<text x="60" y="444" font-size="16" fill="#0f172a">Gini: (6 · 0 + 4 · 0,5) / 10 = 0,200, una reducción de 0,120 respecto del nodo.</text>
+<text x="60" y="472" font-size="16" fill="#0f172a">Entropía: (6 · 0 + 4 · 1) / 10 = 0,400, una reducción de 0,322.</text>
+<text x="60" y="500" font-size="16" fill="#0f172a">El algoritmo prueba todos los umbrales de todas las columnas y se queda con el de mayor reducción.</text>
+<text x="60" y="526" font-size="16" fill="#0f172a">Ambas medidas ordenan casi siempre los cortes del mismo modo; difieren en la escala.</text>
+</svg>

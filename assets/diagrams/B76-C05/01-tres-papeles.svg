@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Los tres tramos de datos y qué decisión se toma con cada uno</title>
+<desc>Tres cajas en fila: el entrenamiento ajusta los parámetros y se usa muchas veces; la validación elige hiperparámetros y se usa varias veces con cuidado; la prueba informa el rendimiento final y se mira una sola vez. Debajo, una flecha de tiempo indica que la prueba se aparta al principio y se abre al final.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cada tramo responde una pregunta distinta</text>
+<rect x="40" y="90" width="280" height="270" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="180" y="128" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Entrenamiento</text>
+<text x="180" y="170" font-size="16" text-anchor="middle" fill="#0f172a">Pregunta: ¿qué parámetros</text>
+<text x="180" y="194" font-size="16" text-anchor="middle" fill="#0f172a">ajustan estos datos?</text>
+<text x="180" y="240" font-size="16" text-anchor="middle" fill="#0f172a">Se usa todas las veces</text>
+<text x="180" y="264" font-size="16" text-anchor="middle" fill="#0f172a">que haga falta.</text>
+<text x="180" y="316" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Su error es optimista.</text>
+<rect x="360" y="90" width="280" height="270" rx="8" fill="#fef9c3" stroke="#a16207" stroke-width="2"/>
+<text x="500" y="128" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Validación</text>
+<text x="500" y="170" font-size="16" text-anchor="middle" fill="#0f172a">Pregunta: ¿qué configuración</text>
+<text x="500" y="194" font-size="16" text-anchor="middle" fill="#0f172a">elijo entre varias?</text>
+<text x="500" y="240" font-size="16" text-anchor="middle" fill="#0f172a">Se usa varias veces, pero</text>
+<text x="500" y="264" font-size="16" text-anchor="middle" fill="#0f172a">cada decisión la desgasta.</text>
+<text x="500" y="316" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Su mínimo es optimista.</text>
+<rect x="680" y="90" width="280" height="270" rx="8" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+<text x="820" y="128" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Prueba</text>
+<text x="820" y="170" font-size="16" text-anchor="middle" fill="#0f172a">Pregunta: ¿cuánto puedo</text>
+<text x="820" y="194" font-size="16" text-anchor="middle" fill="#0f172a">esperar del modelo final?</text>
+<text x="820" y="240" font-size="16" text-anchor="middle" fill="#0f172a">Se mira una sola vez,</text>
+<text x="820" y="264" font-size="16" text-anchor="middle" fill="#0f172a">al final.</text>
+<text x="820" y="316" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Es la medida neutral.</text>
+<line x1="60" y1="440" x2="930" y2="440" stroke="#0f172a" stroke-width="3"/>
+<polygon points="930,430 950,440 930,450" fill="#0f172a"/>
+<text x="60" y="425" font-size="16" fill="#0f172a">tiempo del proyecto</text>
+<circle cx="100" cy="440" r="9" fill="#b91c1c"/>
+<text x="100" y="480" font-size="16" text-anchor="middle" fill="#0f172a">se aparta</text>
+<text x="100" y="502" font-size="16" text-anchor="middle" fill="#0f172a">la prueba</text>
+<circle cx="480" cy="440" r="9" fill="#a16207"/>
+<text x="480" y="480" font-size="16" text-anchor="middle" fill="#0f172a">se elige</text>
+<text x="480" y="502" font-size="16" text-anchor="middle" fill="#0f172a">el modelo</text>
+<circle cx="880" cy="440" r="9" fill="#b91c1c"/>
+<text x="880" y="480" font-size="16" text-anchor="middle" fill="#0f172a">se abre la prueba</text>
+<text x="880" y="502" font-size="16" text-anchor="middle" fill="#0f172a">y se informa</text>
+</svg>

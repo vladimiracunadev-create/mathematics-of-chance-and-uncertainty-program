@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>La media minimiza el error cuadrático y la mediana el absoluto</title>
+<desc>Dos paneles de barras para la lista 1, 2, 3, 4 y 100. Panel izquierdo, error cuadrático medio: la media 22 da 1522 y la mediana 3 da 1883. Panel derecho, error absoluto medio: la media da 31,2 y la mediana 20,2. Cada medida prefiere un resumen distinto cuando hay un valor extremo.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cada medida de error elige su propio mejor resumen</text>
+<text x="500" y="76" font-size="16" text-anchor="middle" fill="#334155">Lista de ejemplo: 1, 2, 3, 4 y 100 (un valor extremo)</text>
+<text x="250" y="125" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Error cuadrático medio (MSE)</text>
+<text x="750" y="125" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Error absoluto medio (MAE)</text>
+<line x1="60" y1="440" x2="450" y2="440" stroke="#334155" stroke-width="2"/>
+<line x1="540" y1="440" x2="940" y2="440" stroke="#334155" stroke-width="2"/>
+<rect x="100" y="212" width="110" height="228" fill="#38bdf8" stroke="#334155"/>
+<rect x="290" y="158" width="110" height="282" fill="#f97316" stroke="#334155"/>
+<rect x="590" y="190" width="110" height="250" fill="#38bdf8" stroke="#334155"/>
+<rect x="780" y="278" width="110" height="162" fill="#f97316" stroke="#334155"/>
+<text x="155" y="203" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">1522</text>
+<text x="345" y="149" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">1883</text>
+<text x="645" y="181" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">31,2</text>
+<text x="835" y="269" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">20,2</text>
+<text x="155" y="468" font-size="16" text-anchor="middle" fill="#0f172a">media = 22</text>
+<text x="345" y="468" font-size="16" text-anchor="middle" fill="#0f172a">mediana = 3</text>
+<text x="645" y="468" font-size="16" text-anchor="middle" fill="#0f172a">media = 22</text>
+<text x="835" y="468" font-size="16" text-anchor="middle" fill="#0f172a">mediana = 3</text>
+<text x="250" y="505" font-size="16" text-anchor="middle" fill="#15803d" font-weight="bold">Gana la media (menor error)</text>
+<text x="750" y="505" font-size="16" text-anchor="middle" fill="#15803d" font-weight="bold">Gana la mediana (menor error)</text>
+<text x="500" y="540" font-size="14" text-anchor="middle" fill="#475569">Las escalas de los dos paneles son distintas; solo importa comparar las barras dentro de cada panel.</text>
+</svg>

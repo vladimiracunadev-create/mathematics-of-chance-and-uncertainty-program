@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Tres escaladores aplicados a un vector con un valor extremo</title>
+<desc>Tabla con el vector 10, 12, 11, 13, 12 y 200 y su transformación con tres escaladores. Estandarizado: valores entre menos 0,47 y 2,24, con los cinco normales casi pegados. Mínimo-máximo: los cinco normales quedan entre 0 y 0,016 y el extremo en 1. Robusto con mediana y rango intercuartil: los normales conservan su separación y el extremo vale 125,33.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un valor extremo y tres formas de escalar</text>
+<rect x="40" y="80" width="930" height="60" fill="#bae6fd" stroke="#334155"/>
+<rect x="40" y="160" width="930" height="60" fill="#ffffff" stroke="#334155"/>
+<rect x="40" y="240" width="930" height="60" fill="#ffffff" stroke="#334155"/>
+<rect x="40" y="320" width="930" height="60" fill="#ffffff" stroke="#334155"/>
+<rect x="850" y="80" width="120" height="300" fill="#fee2e2" fill-opacity="0.6" stroke="#334155"/>
+<line x1="250" y1="80" x2="250" y2="380" stroke="#334155"/>
+<line x1="370" y1="80" x2="370" y2="380" stroke="#94a3b8"/>
+<line x1="490" y1="80" x2="490" y2="380" stroke="#94a3b8"/>
+<line x1="610" y1="80" x2="610" y2="380" stroke="#94a3b8"/>
+<line x1="730" y1="80" x2="730" y2="380" stroke="#94a3b8"/>
+<line x1="850" y1="80" x2="850" y2="380" stroke="#334155"/>
+<text x="145" y="118" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">originales</text>
+<text x="145" y="196" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">estandarizado</text>
+<text x="145" y="214" font-size="14" text-anchor="middle" fill="#334155">(media y desviación)</text>
+<text x="145" y="276" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">mínimo-máximo</text>
+<text x="145" y="294" font-size="14" text-anchor="middle" fill="#334155">(al rango 0 a 1)</text>
+<text x="145" y="356" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">robusto</text>
+<text x="145" y="374" font-size="14" text-anchor="middle" fill="#334155">(mediana y cuartiles)</text>
+<text x="310" y="118" font-size="18" text-anchor="middle" fill="#0f172a">10</text>
+<text x="430" y="118" font-size="18" text-anchor="middle" fill="#0f172a">12</text>
+<text x="550" y="118" font-size="18" text-anchor="middle" fill="#0f172a">11</text>
+<text x="670" y="118" font-size="18" text-anchor="middle" fill="#0f172a">13</text>
+<text x="790" y="118" font-size="18" text-anchor="middle" fill="#0f172a">12</text>
+<text x="910" y="118" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">200</text>
+<text x="310" y="198" font-size="18" text-anchor="middle" fill="#0f172a">-0,47</text>
+<text x="430" y="198" font-size="18" text-anchor="middle" fill="#0f172a">-0,44</text>
+<text x="550" y="198" font-size="18" text-anchor="middle" fill="#0f172a">-0,46</text>
+<text x="670" y="198" font-size="18" text-anchor="middle" fill="#0f172a">-0,43</text>
+<text x="790" y="198" font-size="18" text-anchor="middle" fill="#0f172a">-0,44</text>
+<text x="910" y="198" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">2,24</text>
+<text x="310" y="278" font-size="18" text-anchor="middle" fill="#0f172a">0,000</text>
+<text x="430" y="278" font-size="18" text-anchor="middle" fill="#0f172a">0,011</text>
+<text x="550" y="278" font-size="18" text-anchor="middle" fill="#0f172a">0,005</text>
+<text x="670" y="278" font-size="18" text-anchor="middle" fill="#0f172a">0,016</text>
+<text x="790" y="278" font-size="18" text-anchor="middle" fill="#0f172a">0,011</text>
+<text x="910" y="278" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">1,000</text>
+<text x="310" y="358" font-size="18" text-anchor="middle" fill="#0f172a">-1,33</text>
+<text x="430" y="358" font-size="18" text-anchor="middle" fill="#0f172a">0,00</text>
+<text x="550" y="358" font-size="18" text-anchor="middle" fill="#0f172a">-0,67</text>
+<text x="670" y="358" font-size="18" text-anchor="middle" fill="#0f172a">0,67</text>
+<text x="790" y="358" font-size="18" text-anchor="middle" fill="#0f172a">0,00</text>
+<text x="910" y="358" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">125,33</text>
+<text x="500" y="430" font-size="16" text-anchor="middle" fill="#0f172a">Estandarizado y mínimo-máximo dejan los cinco valores normales casi pegados.</text>
+<text x="500" y="460" font-size="16" text-anchor="middle" fill="#0f172a">El robusto conserva su separación, pero el valor extremo sigue siendo enorme.</text>
+<text x="500" y="500" font-size="16" text-anchor="middle" fill="#334155">Ninguno elimina el extremo: solo cambian la escala en que se ve.</text>
+</svg>

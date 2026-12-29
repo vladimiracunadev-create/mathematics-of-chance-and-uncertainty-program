@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>La inercia baja en cada paso de Lloyd y la inicialización decide dónde se detiene</title>
+<desc>A la izquierda, la inercia tras cada paso del algoritmo de Lloyd con tres nubes: 2188,1, 1741,3, 1547,9, 730,8, 568,2, 567,2 y 567,0. A la derecha, 40 arranques con cinco nubes: con inicialización aleatoria la mejor inercia es 261,0, la mediana 670,7 y la peor 738,9, y 19 arranques quedan dentro del 1 por ciento del mejor; con siembra k-medias++ la mediana es 261,0 y 32 arranques quedan dentro del 1 por ciento.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Lloyd siempre baja, pero puede detenerse en un mal lugar</text>
+<text x="250" y="80" font-size="18" text-anchor="middle" fill="#334155" font-weight="bold">Inercia tras cada paso (tres nubes, k 3)</text>
+<line x1="100" y1="95" x2="100" y2="420" stroke="#334155" stroke-width="2"/>
+<text x="20" y="127" font-size="16" fill="#0f172a">paso 0</text>
+<rect x="100" y="105" width="394" height="30" fill="#38bdf8" stroke="#334155"/>
+<text x="502" y="127" font-size="16" fill="#0f172a">2188,1</text>
+<text x="20" y="171" font-size="16" fill="#0f172a">paso 1</text>
+<rect x="100" y="149" width="313" height="30" fill="#38bdf8" stroke="#334155"/>
+<text x="421" y="171" font-size="16" fill="#0f172a">1741,3</text>
+<text x="20" y="215" font-size="16" fill="#0f172a">paso 2</text>
+<rect x="100" y="193" width="279" height="30" fill="#38bdf8" stroke="#334155"/>
+<text x="387" y="215" font-size="16" fill="#0f172a">1547,9</text>
+<text x="20" y="259" font-size="16" fill="#0f172a">paso 3</text>
+<rect x="100" y="237" width="132" height="30" fill="#38bdf8" stroke="#334155"/>
+<text x="240" y="259" font-size="16" fill="#0f172a">730,8</text>
+<text x="20" y="303" font-size="16" fill="#0f172a">paso 4</text>
+<rect x="100" y="281" width="102" height="30" fill="#38bdf8" stroke="#334155"/>
+<text x="210" y="303" font-size="16" fill="#0f172a">568,2</text>
+<text x="20" y="347" font-size="16" fill="#0f172a">paso 5</text>
+<rect x="100" y="325" width="102" height="30" fill="#38bdf8" stroke="#334155"/>
+<text x="210" y="347" font-size="16" fill="#0f172a">567,2</text>
+<text x="20" y="391" font-size="16" fill="#0f172a">paso 6</text>
+<rect x="100" y="369" width="102" height="30" fill="#22c55e" stroke="#334155"/>
+<text x="210" y="391" font-size="16" fill="#0f172a">567,0 (converge)</text>
+<text x="100" y="445" font-size="16" fill="#334155">Ancho = inercia × 0,18.</text>
+<text x="740" y="80" font-size="18" text-anchor="middle" fill="#334155" font-weight="bold">40 arranques con k 5 en cinco nubes</text>
+<line x1="540" y1="95" x2="960" y2="95" stroke="#94a3b8"/>
+<text x="550" y="125" font-size="16" fill="#334155">siembra</text>
+<text x="660" y="125" font-size="16" fill="#334155">mejor</text>
+<text x="740" y="125" font-size="16" fill="#334155">mediana</text>
+<text x="835" y="125" font-size="16" fill="#334155">peor</text>
+<text x="550" y="170" font-size="16" fill="#0f172a">aleatoria</text>
+<text x="660" y="170" font-size="16" fill="#0f172a">261,0</text>
+<text x="740" y="170" font-size="16" fill="#b91c1c">670,7</text>
+<text x="835" y="170" font-size="16" fill="#0f172a">738,9</text>
+<text x="550" y="215" font-size="16" fill="#0f172a">k-medias++</text>
+<text x="660" y="215" font-size="16" fill="#0f172a">261,0</text>
+<text x="740" y="215" font-size="16" fill="#15803d" font-weight="bold">261,0</text>
+<text x="835" y="215" font-size="16" fill="#0f172a">736,8</text>
+<rect x="540" y="250" width="420" height="170" rx="8" fill="#fef3c7" stroke="#d97706"/>
+<text x="555" y="280" font-size="16" fill="#0f172a">Arranques dentro del 1 % del mejor:</text>
+<text x="555" y="308" font-size="16" fill="#0f172a">aleatoria 19 de 40; k-medias++ 32 de 40.</text>
+<text x="555" y="344" font-size="16" fill="#0f172a">El peor arranque de ambas siembras ronda</text>
+<text x="555" y="370" font-size="16" fill="#0f172a">los 737: dos centros cayeron en una nube y</text>
+<text x="555" y="396" font-size="16" fill="#0f172a">otra nube quedó sin centro propio.</text>
+<rect x="40" y="470" width="920" height="70" rx="8" fill="#e0f2fe" stroke="#0369a1"/>
+<text x="60" y="500" font-size="16" fill="#0f172a">Por eso se repite el algoritmo con varios arranques y se conserva el de menor inercia;</text>
+<text x="60" y="526" font-size="16" fill="#0f172a">la siembra k-medias++ no elimina el riesgo, solo lo reduce.</text>
+</svg>

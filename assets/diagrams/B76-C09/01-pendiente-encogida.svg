@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Pendiente de un modelo de una variable según la penalización: cresta y lasso</title>
+<desc>Gráfico de líneas con el parámetro de penalización lambda de 0 a 30 en el eje horizontal y la pendiente de 0 a 1,5 en el vertical. La cresta baja de 1,5 a 1,0 en lambda 5, 0,75 en 10 y 0,375 en 30 sin llegar nunca a cero. El lasso baja en línea recta hasta cero en lambda 15 y se queda en cero.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cómo encoge cada penalización la pendiente</text>
+<text x="500" y="64" font-size="16" text-anchor="middle" fill="#334155">Cinco puntos centrados: Sxx = 10, Sxy = 15, pendiente de mínimos cuadrados 1,5</text>
+<line x1="100" y1="480" x2="900" y2="480" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="100" x2="100" y2="480" stroke="#334155" stroke-width="2"/>
+<line x1="95" y1="120" x2="900" y2="120" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="95" y1="240" x2="900" y2="240" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="95" y1="360" x2="900" y2="360" stroke="#e2e8f0" stroke-width="1"/>
+<text x="88" y="486" font-size="16" text-anchor="end" fill="#0f172a">0</text>
+<text x="88" y="366" font-size="16" text-anchor="end" fill="#0f172a">0,5</text>
+<text x="88" y="246" font-size="16" text-anchor="end" fill="#0f172a">1,0</text>
+<text x="88" y="126" font-size="16" text-anchor="end" fill="#0f172a">1,5</text>
+<text x="100" y="508" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<text x="367" y="508" font-size="16" text-anchor="middle" fill="#0f172a">10</text>
+<text x="633" y="508" font-size="16" text-anchor="middle" fill="#0f172a">20</text>
+<text x="900" y="508" font-size="16" text-anchor="middle" fill="#0f172a">30</text>
+<text x="500" y="540" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Parámetro de penalización lambda</text>
+<text x="30" y="300" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold" transform="rotate(-90 30 300)">Pendiente</text>
+<polyline points="100,120 233,240 367,300 500,336 633,360 767,377 900,390" fill="none" stroke="#2563eb" stroke-width="4"/>
+<polyline points="100,120 500,480 900,480" fill="none" stroke="#dc2626" stroke-width="4" stroke-dasharray="14 6"/>
+<circle cx="233" cy="240" r="6" fill="#2563eb"/>
+<circle cx="367" cy="300" r="6" fill="#2563eb"/>
+<circle cx="900" cy="390" r="6" fill="#2563eb"/>
+<circle cx="500" cy="480" r="6" fill="#dc2626"/>
+<rect x="560" y="130" width="330" height="96" fill="#ffffff" stroke="#cbd5e1"/>
+<line x1="575" y1="156" x2="625" y2="156" stroke="#2563eb" stroke-width="4"/>
+<text x="635" y="162" font-size="16" fill="#0f172a">Cresta: Sxy / (Sxx + lambda)</text>
+<line x1="575" y1="196" x2="625" y2="196" stroke="#dc2626" stroke-width="4" stroke-dasharray="14 6"/>
+<text x="635" y="202" font-size="16" fill="#0f172a">Lasso: máx(Sxy - lambda, 0) / Sxx</text>
+<text x="250" y="226" font-size="16" fill="#1d4ed8">1,0 con lambda 5</text>
+<text x="380" y="290" font-size="16" fill="#1d4ed8">0,75 con lambda 10</text>
+<text x="700" y="420" font-size="16" fill="#1d4ed8">0,375 con lambda 30: no llega a cero</text>
+<text x="512" y="462" font-size="16" fill="#b91c1c">cero desde lambda 15</text>
+</svg>

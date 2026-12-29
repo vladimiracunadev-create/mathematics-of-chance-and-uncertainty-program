@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Pérdida de entrenamiento según la época para cuatro tasas de aprendizaje</title>
+<desc>Gráfico en escala logarítmica de la pérdida en las épocas 0, 10, 50 y 200. Con tasa 0,01 baja despacio de 23652 a 43,2. Con 0,1 llega a 35,87 hacia la época 50. Con 0,5 llega en menos de 10 épocas. Con 1,05 la pérdida crece y sale del gráfico: 158916 en la época 10 y 325 millones en la 50.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La tasa de aprendizaje decide si se llega y con qué rapidez</text>
+<line x1="100" y1="460" x2="940" y2="460" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="90" x2="100" y2="460" stroke="#334155" stroke-width="2"/>
+<text x="90" y="466" font-size="14" text-anchor="end" fill="#0f172a">10</text>
+<text x="90" y="326" font-size="14" text-anchor="end" fill="#0f172a">1000</text>
+<text x="90" y="186" font-size="14" text-anchor="end" fill="#0f172a">100000</text>
+<line x1="100" y1="321" x2="940" y2="321" stroke="#cbd5e1" stroke-dasharray="6 6"/>
+<line x1="100" y1="181" x2="940" y2="181" stroke="#cbd5e1" stroke-dasharray="6 6"/>
+<line x1="100" y1="421" x2="940" y2="421" stroke="#16a34a" stroke-dasharray="4 4"/>
+<text x="945" y="414" font-size="14" text-anchor="end" fill="#15803d">mínimo 35,87</text>
+<text x="160" y="490" font-size="16" text-anchor="middle" fill="#0f172a">época 0</text>
+<text x="400" y="490" font-size="16" text-anchor="middle" fill="#0f172a">época 10</text>
+<text x="640" y="490" font-size="16" text-anchor="middle" fill="#0f172a">época 50</text>
+<text x="880" y="490" font-size="16" text-anchor="middle" fill="#0f172a">época 200</text>
+<polyline points="160,224 400,236 640,285 880,415" fill="none" stroke="#2563eb" stroke-width="3"/>
+<polyline points="160,224 400,356 640,421 880,421" fill="none" stroke="#f97316" stroke-width="3"/>
+<polyline points="160,224 400,421 640,421 880,421" fill="none" stroke="#16a34a" stroke-width="3"/>
+<polyline points="160,224 400,166 640,100" fill="none" stroke="#dc2626" stroke-width="3" stroke-dasharray="8 5"/>
+<polygon points="630,106 640,92 650,106" fill="#dc2626"/>
+<circle cx="160" cy="224" r="6" fill="#0f172a"/>
+<text x="175" y="215" font-size="14" fill="#0f172a">23652</text>
+<text x="660" y="108" font-size="14" fill="#dc2626">sale del gráfico: 325 millones</text>
+<rect x="110" y="505" width="14" height="14" fill="#2563eb"/>
+<text x="130" y="517" font-size="15" fill="#0f172a">tasa 0,01</text>
+<rect x="260" y="505" width="14" height="14" fill="#f97316"/>
+<text x="280" y="517" font-size="15" fill="#0f172a">tasa 0,1</text>
+<rect x="400" y="505" width="14" height="14" fill="#16a34a"/>
+<text x="420" y="517" font-size="15" fill="#0f172a">tasa 0,5</text>
+<rect x="540" y="505" width="14" height="14" fill="#dc2626"/>
+<text x="560" y="517" font-size="15" fill="#0f172a">tasa 1,05 (diverge)</text>
+<text x="780" y="545" font-size="14" fill="#475569">eje vertical en escala logarítmica</text>
+</svg>

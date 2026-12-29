@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Escala, columnas de ruido y dimensión en los vecinos cercanos</title>
+<desc>A la izquierda, exactitud con k igual a 15 al añadir columnas de ruido: 0,860 con 0, 0,693 con 2, 0,620 con 5, 0,633 con 10 y 0,593 con 20. Debajo, el efecto de la escala: 0,670 sin estandarizar y 0,820 estandarizando. A la derecha, el cociente entre la distancia mínima y la máxima a un punto: 0,064 en dimensión 2, 0,392 en 10, 0,760 en 100 y 0,924 en 1000.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La distancia se estropea con la escala y con las columnas inútiles</text>
+<text x="260" y="76" font-size="18" text-anchor="middle" fill="#334155" font-weight="bold">Exactitud (k 15) al añadir columnas de ruido</text>
+<line x1="130" y1="90" x2="130" y2="330" stroke="#334155" stroke-width="2"/>
+<text x="20" y="118" font-size="16" fill="#0f172a">0 de ruido</text>
+<rect x="130" y="98" width="360" height="26" fill="#22c55e" stroke="#334155"/>
+<text x="498" y="118" font-size="16" fill="#0f172a">0,860</text>
+<text x="20" y="162" font-size="16" fill="#0f172a">2 de ruido</text>
+<rect x="130" y="142" width="193" height="26" fill="#38bdf8" stroke="#334155"/>
+<text x="331" y="162" font-size="16" fill="#0f172a">0,693</text>
+<text x="20" y="206" font-size="16" fill="#0f172a">5 de ruido</text>
+<rect x="130" y="186" width="120" height="26" fill="#38bdf8" stroke="#334155"/>
+<text x="258" y="206" font-size="16" fill="#0f172a">0,620</text>
+<text x="20" y="250" font-size="16" fill="#0f172a">10 de ruido</text>
+<rect x="130" y="230" width="133" height="26" fill="#38bdf8" stroke="#334155"/>
+<text x="271" y="250" font-size="16" fill="#0f172a">0,633</text>
+<text x="20" y="294" font-size="16" fill="#0f172a">20 de ruido</text>
+<rect x="130" y="274" width="93" height="26" fill="#f97316" stroke="#334155"/>
+<text x="231" y="294" font-size="16" fill="#0f172a">0,593</text>
+<text x="130" y="352" font-size="16" fill="#334155">Ancho = (exactitud − 0,5) × 1000.</text>
+<rect x="40" y="380" width="440" height="150" rx="8" fill="#fef3c7" stroke="#d97706"/>
+<text x="55" y="410" font-size="18" fill="#0f172a" font-weight="bold">Escala de una columna (k 15)</text>
+<text x="55" y="440" font-size="16" fill="#0f172a">Columna 0 multiplicada por 100:</text>
+<text x="55" y="466" font-size="16" fill="#0f172a">sin estandarizar acierta 0,670;</text>
+<text x="55" y="492" font-size="16" fill="#0f172a">estandarizando con el entrenamiento, 0,820.</text>
+<text x="55" y="518" font-size="16" fill="#0f172a">La unidad decide quién manda en la distancia.</text>
+<text x="740" y="76" font-size="18" text-anchor="middle" fill="#334155" font-weight="bold">Cociente entre distancia mínima y máxima</text>
+<line x1="530" y1="90" x2="960" y2="90" stroke="#94a3b8"/>
+<text x="545" y="120" font-size="16" fill="#334155">dimensión</text>
+<text x="700" y="120" font-size="16" fill="#334155">mínima / máxima</text>
+<text x="545" y="160" font-size="16" fill="#0f172a">2</text>
+<rect x="700" y="142" width="17" height="22" fill="#38bdf8" stroke="#334155"/>
+<text x="729" y="160" font-size="16" fill="#0f172a">0,064</text>
+<text x="545" y="204" font-size="16" fill="#0f172a">10</text>
+<rect x="700" y="186" width="106" height="22" fill="#38bdf8" stroke="#334155"/>
+<text x="816" y="204" font-size="16" fill="#0f172a">0,392</text>
+<text x="545" y="248" font-size="16" fill="#0f172a">100</text>
+<rect x="700" y="230" width="205" height="22" fill="#38bdf8" stroke="#334155"/>
+<text x="700" y="274" font-size="16" fill="#0f172a">0,760</text>
+<text x="545" y="316" font-size="16" fill="#0f172a">1000</text>
+<rect x="700" y="298" width="249" height="22" fill="#f97316" stroke="#334155"/>
+<text x="700" y="342" font-size="16" fill="#0f172a">0,924</text>
+<rect x="520" y="380" width="440" height="150" rx="8" fill="#e0f2fe" stroke="#0369a1"/>
+<text x="535" y="410" font-size="16" fill="#0f172a">60 puntos uniformes y 10 consultas.</text>
+<text x="535" y="436" font-size="16" fill="#0f172a">En dimensión alta el vecino más cercano</text>
+<text x="535" y="462" font-size="16" fill="#0f172a">casi no se distingue del más lejano:</text>
+<text x="535" y="488" font-size="16" fill="#0f172a">«cercano» pierde sentido.</text>
+</svg>

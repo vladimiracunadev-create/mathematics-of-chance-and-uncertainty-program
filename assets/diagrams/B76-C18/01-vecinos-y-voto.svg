@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Vecinos cercanos: el vecindario cambia con k y puede cambiar el voto</title>
+<desc>Esquema con puntos de dos clases alrededor de un punto de consulta. Con k igual a 3 los vecinos son dos de la clase B y uno de la clase A, y gana B. Con k igual a 7 los vecinos son cuatro de la clase A y tres de la clase B, y gana A.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">El voto depende de cuántos vecinos se consultan</text>
+<rect x="40" y="60" width="540" height="470" rx="8" fill="#ffffff" stroke="#94a3b8"/>
+<circle cx="300" cy="300" r="129" fill="#e0f2fe" fill-opacity="0.5" stroke="#0369a1" stroke-dasharray="8 5" stroke-width="2"/>
+<circle cx="300" cy="300" r="60" fill="#fef3c7" fill-opacity="0.7" stroke="#d97706" stroke-width="2"/>
+<circle cx="330" cy="280" r="9" fill="#f97316" stroke="#334155"/>
+<circle cx="260" cy="330" r="9" fill="#38bdf8" stroke="#334155"/>
+<circle cx="340" cy="340" r="9" fill="#f97316" stroke="#334155"/>
+<circle cx="200" cy="300" r="9" fill="#38bdf8" stroke="#334155"/>
+<circle cx="250" cy="200" r="9" fill="#38bdf8" stroke="#334155"/>
+<circle cx="420" cy="260" r="9" fill="#f97316" stroke="#334155"/>
+<circle cx="380" cy="400" r="9" fill="#38bdf8" stroke="#334155"/>
+<circle cx="180" cy="350" r="9" fill="#38bdf8" stroke="#334155"/>
+<circle cx="110" cy="130" r="9" fill="#38bdf8" stroke="#334155"/>
+<circle cx="500" cy="450" r="9" fill="#f97316" stroke="#334155"/>
+<circle cx="510" cy="130" r="9" fill="#f97316" stroke="#334155"/>
+<circle cx="100" cy="480" r="9" fill="#38bdf8" stroke="#334155"/>
+<polygon points="300,284 304,296 316,296 306,303 310,315 300,308 290,315 294,303 284,296 296,296" fill="#dc2626" stroke="#334155"/>
+<text x="318" y="304" font-size="16" fill="#0f172a">consulta</text>
+<rect x="610" y="70" width="350" height="60" rx="8" fill="#e0f2fe" stroke="#0369a1"/>
+<circle cx="636" cy="100" r="9" fill="#38bdf8" stroke="#334155"/>
+<text x="656" y="106" font-size="16" fill="#0f172a">clase A</text>
+<circle cx="760" cy="100" r="9" fill="#f97316" stroke="#334155"/>
+<text x="780" y="106" font-size="16" fill="#0f172a">clase B</text>
+<rect x="610" y="150" width="350" height="170" rx="8" fill="#fef3c7" stroke="#d97706"/>
+<text x="625" y="182" font-size="18" fill="#0f172a" font-weight="bold">k = 3 (círculo sólido)</text>
+<text x="625" y="212" font-size="16" fill="#0f172a">Distancias 36, 50 y 57 en el dibujo:</text>
+<text x="625" y="238" font-size="16" fill="#0f172a">vecinos B, A y B.</text>
+<text x="625" y="264" font-size="16" fill="#0f172a">Voto: 2 de B contra 1 de A.</text>
+<text x="625" y="298" font-size="18" fill="#0f172a" font-weight="bold">Predicción: B</text>
+<rect x="610" y="340" width="350" height="190" rx="8" fill="#e0f2fe" stroke="#0369a1"/>
+<text x="625" y="372" font-size="18" fill="#0f172a" font-weight="bold">k = 7 (círculo de trazos)</text>
+<text x="625" y="402" font-size="16" fill="#0f172a">Se suman los vecinos a 100, 112,</text>
+<text x="625" y="428" font-size="16" fill="#0f172a">126 y 128 en el dibujo: A, A, B, A.</text>
+<text x="625" y="454" font-size="16" fill="#0f172a">Voto: 4 de A contra 3 de B.</text>
+<text x="625" y="488" font-size="18" fill="#0f172a" font-weight="bold">Predicción: A</text>
+<text x="625" y="518" font-size="16" fill="#0f172a">Esquema ilustrativo, no sale del laboratorio.</text>
+</svg>

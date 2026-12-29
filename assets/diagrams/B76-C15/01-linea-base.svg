@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Error de prueba de la línea base de la media y de la regresión lineal, con y sin un valor atípico</title>
+<desc>Barras que parten de cero con el error de prueba: predecir siempre la media 6,836; regresión lineal 2,008; regresión con un solo valor atípico en el entrenamiento 2,769. Una línea marca el ruido de los datos, 2,0.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La regresión lineal recorre casi todo el camino hasta el ruido</text>
+<text x="500" y="64" font-size="16" text-anchor="middle" fill="#334155">100 filas de entrenamiento, 1000 de prueba, datos sintéticos con ruido 2,0</text>
+<line x1="90" y1="470" x2="950" y2="470" stroke="#334155" stroke-width="2"/>
+<line x1="90" y1="110" x2="90" y2="470" stroke="#334155" stroke-width="2"/>
+<line x1="85" y1="380" x2="950" y2="380" stroke="#dc2626" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="78" y="476" font-size="16" text-anchor="end" fill="#0f172a">0</text>
+<text x="78" y="386" font-size="16" text-anchor="end" fill="#0f172a">2</text>
+<text x="78" y="296" font-size="16" text-anchor="end" fill="#0f172a">4</text>
+<text x="78" y="206" font-size="16" text-anchor="end" fill="#0f172a">6</text>
+<text x="945" y="372" font-size="16" text-anchor="end" fill="#b91c1c">ruido 2,0</text>
+<rect x="150" y="162" width="190" height="308" fill="#94a3b8" stroke="#334155"/>
+<rect x="400" y="380" width="190" height="90" fill="#38bdf8" stroke="#334155"/>
+<rect x="650" y="345" width="190" height="125" fill="#fbbf24" stroke="#334155"/>
+<text x="245" y="152" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">6,836</text>
+<text x="495" y="420" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">2,008</text>
+<text x="745" y="337" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">2,769</text>
+<text x="245" y="498" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Predecir la media</text>
+<text x="495" y="498" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Regresión lineal</text>
+<text x="745" y="498" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Con un atípico</text>
+<text x="245" y="524" font-size="16" text-anchor="middle" fill="#475569">línea base</text>
+<text x="495" y="524" font-size="16" text-anchor="middle" fill="#475569">tres coeficientes</text>
+<text x="745" y="524" font-size="16" text-anchor="middle" fill="#475569">una fila de 101 con -60</text>
+</svg>

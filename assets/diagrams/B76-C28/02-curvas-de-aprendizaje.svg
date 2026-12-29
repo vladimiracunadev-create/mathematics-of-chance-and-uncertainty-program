@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Curvas de aprendizaje de tres modelos</title>
+<desc>RMSE de prueba y de entrenamiento según el tamaño del entrenamiento, de 10 a 400 datos. El modelo lineal se queda en torno a 1,5 en ambos errores: sesgo alto. El cuadrático converge a 0,68. El vecino más cercano tiene error de entrenamiento cero y de prueba cerca de 0,97: varianza alta.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Curvas de aprendizaje: la forma indica qué falta</text>
+<line x1="100" y1="470" x2="940" y2="470" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="90" x2="100" y2="470" stroke="#334155" stroke-width="2"/>
+<text x="90" y="475" font-size="16" text-anchor="end" fill="#475569">0</text>
+<text x="90" y="275" font-size="16" text-anchor="end" fill="#475569">1,0</text>
+<text x="90" y="135" font-size="16" text-anchor="end" fill="#475569">1,7</text>
+<line x1="100" y1="270" x2="940" y2="270" stroke="#cbd5e1" stroke-dasharray="4 6"/>
+<polyline fill="none" stroke="#f97316" stroke-width="4" points="150,154 300,154 450,164 600,156 750,164 900,162"/>
+<polyline fill="none" stroke="#f97316" stroke-width="3" stroke-dasharray="8 6" points="150,236 300,164 450,164 600,128 750,170 900,166"/>
+<polyline fill="none" stroke="#2563eb" stroke-width="4" points="150,314 300,334 450,330 600,328 750,334 900,334"/>
+<polyline fill="none" stroke="#2563eb" stroke-width="3" stroke-dasharray="8 6" points="150,388 300,336 450,362 600,326 750,332 900,334"/>
+<polyline fill="none" stroke="#16a34a" stroke-width="4" points="150,252 300,252 450,288 600,272 750,278 900,276"/>
+<polyline fill="none" stroke="#16a34a" stroke-width="3" stroke-dasharray="8 6" points="150,470 900,470"/>
+<text x="150" y="496" font-size="16" text-anchor="middle" fill="#0f172a">10</text>
+<text x="300" y="496" font-size="16" text-anchor="middle" fill="#0f172a">25</text>
+<text x="450" y="496" font-size="16" text-anchor="middle" fill="#0f172a">50</text>
+<text x="600" y="496" font-size="16" text-anchor="middle" fill="#0f172a">100</text>
+<text x="750" y="496" font-size="16" text-anchor="middle" fill="#0f172a">200</text>
+<text x="900" y="496" font-size="16" text-anchor="middle" fill="#0f172a">400</text>
+<text x="520" y="522" font-size="16" text-anchor="middle" fill="#0f172a">tamaño del entrenamiento (continua: prueba; discontinua: entrenamiento)</text>
+<text x="940" y="145" font-size="16" text-anchor="end" fill="#c2410c">lineal: ambos altos, sin hueco</text>
+<text x="940" y="222" font-size="16" text-anchor="end" fill="#15803d">1-vecino: entrenamiento 0, prueba alta</text>
+<text x="940" y="380" font-size="16" text-anchor="end" fill="#1d4ed8">cuadrático: ambos bajos y juntos</text>
+<text x="120" y="80" font-size="16" fill="#475569">RMSE</text>
+</svg>

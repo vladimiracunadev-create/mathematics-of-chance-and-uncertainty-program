@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Partición entrenamiento, validación y prueba, y validación cruzada de cinco pliegues</title>
+<desc>Arriba, una barra de 120 filas dividida en 60 de entrenamiento, 30 de validación y 30 de prueba. Abajo, las 90 filas de entrenamiento y validación divididas en cinco pliegues de 18 filas; en cada una de las cinco rondas un pliegue distinto actúa como validación y los otros cuatro como entrenamiento.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Dos formas de reservar datos para validar</text>
+<text x="60" y="90" font-size="18" fill="#0f172a" font-weight="bold">A. Una partición fija de las 120 filas</text>
+<rect x="60" y="105" width="440" height="60" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="280" y="143" font-size="18" text-anchor="middle" fill="#0f172a">Entrenamiento: 60 filas</text>
+<rect x="500" y="105" width="220" height="60" fill="#fef9c3" stroke="#a16207" stroke-width="2"/>
+<text x="610" y="143" font-size="18" text-anchor="middle" fill="#0f172a">Validación: 30</text>
+<rect x="720" y="105" width="220" height="60" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+<text x="830" y="143" font-size="18" text-anchor="middle" fill="#0f172a">Prueba: 30</text>
+<text x="60" y="195" font-size="16" fill="#0f172a">Ajusta los parámetros con el verde, elige hiperparámetros con el amarillo, mira el rojo una sola vez.</text>
+<text x="60" y="245" font-size="18" fill="#0f172a" font-weight="bold">B. Validación cruzada de 5 pliegues sobre las 90 filas restantes</text>
+<text x="60" y="290" font-size="16" fill="#0f172a">Ronda 1</text>
+<text x="60" y="340" font-size="16" fill="#0f172a">Ronda 2</text>
+<text x="60" y="390" font-size="16" fill="#0f172a">Ronda 3</text>
+<text x="60" y="440" font-size="16" fill="#0f172a">Ronda 4</text>
+<text x="60" y="490" font-size="16" fill="#0f172a">Ronda 5</text>
+<rect x="150" y="268" width="160" height="30" fill="#fef9c3" stroke="#a16207" stroke-width="2"/>
+<rect x="310" y="268" width="160" height="30" fill="#dcfce7" stroke="#15803d"/>
+<rect x="470" y="268" width="160" height="30" fill="#dcfce7" stroke="#15803d"/>
+<rect x="630" y="268" width="160" height="30" fill="#dcfce7" stroke="#15803d"/>
+<rect x="790" y="268" width="160" height="30" fill="#dcfce7" stroke="#15803d"/>
+<rect x="150" y="318" width="160" height="30" fill="#dcfce7" stroke="#15803d"/>
+<rect x="310" y="318" width="160" height="30" fill="#fef9c3" stroke="#a16207" stroke-width="2"/>
+<rect x="470" y="318" width="160" height="30" fill="#dcfce7" stroke="#15803d"/>
+<rect x="630" y="318" width="160" height="30" fill="#dcfce7" stroke="#15803d"/>
+<rect x="790" y="318" width="160" height="30" fill="#dcfce7" stroke="#15803d"/>
+<rect x="150" y="368" width="160" height="30" fill="#dcfce7" stroke="#15803d"/>
+<rect x="310" y="368" width="160" height="30" fill="#dcfce7" stroke="#15803d"/>
+<rect x="470" y="368" width="160" height="30" fill="#fef9c3" stroke="#a16207" stroke-width="2"/>
+<rect x="630" y="368" width="160" height="30" fill="#dcfce7" stroke="#15803d"/>
+<rect x="790" y="368" width="160" height="30" fill="#dcfce7" stroke="#15803d"/>
+<rect x="150" y="418" width="160" height="30" fill="#dcfce7" stroke="#15803d"/>
+<rect x="310" y="418" width="160" height="30" fill="#dcfce7" stroke="#15803d"/>
+<rect x="470" y="418" width="160" height="30" fill="#dcfce7" stroke="#15803d"/>
+<rect x="630" y="418" width="160" height="30" fill="#fef9c3" stroke="#a16207" stroke-width="2"/>
+<rect x="790" y="418" width="160" height="30" fill="#dcfce7" stroke="#15803d"/>
+<rect x="150" y="468" width="160" height="30" fill="#dcfce7" stroke="#15803d"/>
+<rect x="310" y="468" width="160" height="30" fill="#dcfce7" stroke="#15803d"/>
+<rect x="470" y="468" width="160" height="30" fill="#dcfce7" stroke="#15803d"/>
+<rect x="630" y="468" width="160" height="30" fill="#dcfce7" stroke="#15803d"/>
+<rect x="790" y="468" width="160" height="30" fill="#fef9c3" stroke="#a16207" stroke-width="2"/>
+<text x="230" y="534" font-size="16" text-anchor="middle" fill="#0f172a">pliegue 1</text>
+<text x="390" y="534" font-size="16" text-anchor="middle" fill="#0f172a">pliegue 2</text>
+<text x="550" y="534" font-size="16" text-anchor="middle" fill="#0f172a">pliegue 3</text>
+<text x="710" y="534" font-size="16" text-anchor="middle" fill="#0f172a">pliegue 4</text>
+<text x="870" y="534" font-size="16" text-anchor="middle" fill="#0f172a">pliegue 5</text>
+</svg>

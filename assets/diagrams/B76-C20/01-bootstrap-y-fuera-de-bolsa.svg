@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Muestras bootstrap y puntos fuera de bolsa de un bosque aleatorio</title>
+<desc>Esquema de 300 ejemplos que se remuestrean con reemplazo para formar la bolsa de cada árbol. En promedio cada bolsa contiene el 63,2 por ciento de los ejemplos distintos y deja fuera el 36,8 por ciento, que sirve para evaluar ese árbol. Tres árboles votan y la mayoría decide la clase.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cada árbol ve una bolsa distinta y se evalúa con lo que quedó fuera</text>
+<rect x="40" y="70" width="920" height="60" rx="8" fill="#e0f2fe" stroke="#0369a1"/>
+<text x="500" y="108" font-size="18" text-anchor="middle" fill="#0f172a">Datos de entrenamiento: 300 ejemplos</text>
+<line x1="500" y1="130" x2="150" y2="180" stroke="#334155" stroke-width="2"/>
+<line x1="500" y1="130" x2="500" y2="180" stroke="#334155" stroke-width="2"/>
+<line x1="500" y1="130" x2="850" y2="180" stroke="#334155" stroke-width="2"/>
+<text x="270" y="162" font-size="16" fill="#334155">sorteo con reemplazo</text>
+<g>
+<rect x="40" y="180" width="220" height="40" fill="#38bdf8" stroke="#334155"/>
+<rect x="40" y="220" width="220" height="40" fill="#cbd5e1" stroke="#334155"/>
+<text x="150" y="206" font-size="16" text-anchor="middle" fill="#0f172a">bolsa 1: 63,2 %</text>
+<text x="150" y="246" font-size="16" text-anchor="middle" fill="#0f172a">fuera: 36,8 %</text>
+<rect x="390" y="180" width="220" height="40" fill="#38bdf8" stroke="#334155"/>
+<rect x="390" y="220" width="220" height="40" fill="#cbd5e1" stroke="#334155"/>
+<text x="500" y="206" font-size="16" text-anchor="middle" fill="#0f172a">bolsa 2: 63,2 %</text>
+<text x="500" y="246" font-size="16" text-anchor="middle" fill="#0f172a">fuera: 36,8 %</text>
+<rect x="740" y="180" width="220" height="40" fill="#38bdf8" stroke="#334155"/>
+<rect x="740" y="220" width="220" height="40" fill="#cbd5e1" stroke="#334155"/>
+<text x="850" y="206" font-size="16" text-anchor="middle" fill="#0f172a">bolsa 3: 63,2 %</text>
+<text x="850" y="246" font-size="16" text-anchor="middle" fill="#0f172a">fuera: 36,8 %</text>
+</g>
+<line x1="150" y1="260" x2="150" y2="300" stroke="#334155" stroke-width="2"/>
+<line x1="500" y1="260" x2="500" y2="300" stroke="#334155" stroke-width="2"/>
+<line x1="850" y1="260" x2="850" y2="300" stroke="#334155" stroke-width="2"/>
+<rect x="60" y="300" width="180" height="50" rx="8" fill="#f97316" stroke="#334155"/>
+<text x="150" y="332" font-size="18" text-anchor="middle" fill="#0f172a">árbol 1</text>
+<rect x="410" y="300" width="180" height="50" rx="8" fill="#f97316" stroke="#334155"/>
+<text x="500" y="332" font-size="18" text-anchor="middle" fill="#0f172a">árbol 2</text>
+<rect x="760" y="300" width="180" height="50" rx="8" fill="#f97316" stroke="#334155"/>
+<text x="850" y="332" font-size="18" text-anchor="middle" fill="#0f172a">árbol 3</text>
+<line x1="150" y1="350" x2="500" y2="395" stroke="#334155" stroke-width="2"/>
+<line x1="500" y1="350" x2="500" y2="395" stroke="#334155" stroke-width="2"/>
+<line x1="850" y1="350" x2="500" y2="395" stroke="#334155" stroke-width="2"/>
+<rect x="340" y="395" width="320" height="50" rx="8" fill="#e0f2fe" stroke="#0369a1"/>
+<text x="500" y="427" font-size="18" text-anchor="middle" fill="#0f172a">voto de la mayoría</text>
+<rect x="40" y="470" width="920" height="70" rx="8" fill="#fef3c7" stroke="#d97706"/>
+<text x="60" y="500" font-size="16" fill="#0f172a">Medido: 0,631 de ejemplos distintos por bolsa (300 ejemplos, 200 repeticiones); la fórmula da 0,6327.</text>
+<text x="60" y="526" font-size="16" fill="#0f172a">Cada ejemplo se evalúa solo con los árboles cuya bolsa no lo contiene: es el error fuera de bolsa.</text>
+</svg>

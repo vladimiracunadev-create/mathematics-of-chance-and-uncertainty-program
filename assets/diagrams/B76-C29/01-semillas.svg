@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Exactitud según la semilla de la separación</title>
+<desc>Treinta puntos, uno por semilla, sobre un eje de exactitud entre 0,50 y 0,80. La media es 0,625 y la desviación 0,057. La peor nota es 0,517 y la mejor, 0,750, obtenida con la semilla 6.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Treinta semillas, treinta notas: la elección de la semilla no es neutra</text>
+<rect x="290.4" y="150" width="319.2" height="180" fill="#dbeafe" stroke="none"/>
+<line x1="100" y1="330" x2="940" y2="330" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="326" x2="100" y2="338" stroke="#334155" stroke-width="2"/>
+<line x1="380" y1="326" x2="380" y2="338" stroke="#334155" stroke-width="2"/>
+<line x1="660" y1="326" x2="660" y2="338" stroke="#334155" stroke-width="2"/>
+<line x1="940" y1="326" x2="940" y2="338" stroke="#334155" stroke-width="2"/>
+<text x="100" y="360" font-size="16" text-anchor="middle" fill="#0f172a">0,50</text>
+<text x="380" y="360" font-size="16" text-anchor="middle" fill="#0f172a">0,60</text>
+<text x="660" y="360" font-size="16" text-anchor="middle" fill="#0f172a">0,70</text>
+<text x="940" y="360" font-size="16" text-anchor="middle" fill="#0f172a">0,80</text>
+<line x1="450" y1="140" x2="450" y2="330" stroke="#1d4ed8" stroke-width="3" stroke-dasharray="8 6"/>
+<text x="458" y="132" font-size="16" fill="#1d4ed8">media 0,625</text>
+<text x="292" y="168" font-size="16" fill="#1e3a8a">media ± 1 desviación (0,057)</text>
+<g fill="#2563eb" stroke="#1e3a8a" stroke-width="1">
+<circle cx="146.7" cy="320" r="9"/>
+<circle cx="193.3" cy="320" r="9"/>
+<circle cx="240" cy="320" r="9"/><circle cx="240" cy="300" r="9"/><circle cx="240" cy="280" r="9"/>
+<circle cx="286.7" cy="320" r="9"/>
+<circle cx="333.3" cy="320" r="9"/><circle cx="333.3" cy="300" r="9"/><circle cx="333.3" cy="280" r="9"/>
+<circle cx="380" cy="320" r="9"/><circle cx="380" cy="300" r="9"/>
+<circle cx="426.7" cy="320" r="9"/><circle cx="426.7" cy="300" r="9"/><circle cx="426.7" cy="280" r="9"/>
+<circle cx="473.3" cy="320" r="9"/><circle cx="473.3" cy="300" r="9"/><circle cx="473.3" cy="280" r="9"/><circle cx="473.3" cy="260" r="9"/><circle cx="473.3" cy="240" r="9"/><circle cx="473.3" cy="220" r="9"/>
+<circle cx="520" cy="320" r="9"/>
+<circle cx="566.7" cy="320" r="9"/><circle cx="566.7" cy="300" r="9"/>
+<circle cx="613.3" cy="320" r="9"/><circle cx="613.3" cy="300" r="9"/><circle cx="613.3" cy="280" r="9"/><circle cx="613.3" cy="260" r="9"/>
+<circle cx="660" cy="320" r="9"/>
+<circle cx="706.7" cy="320" r="9"/>
+</g>
+<circle cx="800" cy="320" r="10" fill="#dc2626" stroke="#7f1d1d" stroke-width="2"/>
+<text x="800" y="296" font-size="16" text-anchor="middle" fill="#b91c1c">semilla 6</text>
+<text x="800" y="276" font-size="16" text-anchor="middle" fill="#b91c1c">0,750</text>
+<text x="147" y="296" font-size="16" text-anchor="middle" fill="#0f172a">0,517</text>
+<text x="500" y="420" font-size="18" text-anchor="middle" fill="#0f172a">Mismos datos, mismo modelo, mismo código: solo cambia el reparto entre entrenamiento y prueba.</text>
+<text x="500" y="452" font-size="16" text-anchor="middle" fill="#0f172a">Informar solo la mejor semilla anunciaría 0,750 cuando lo típico es 0,625.</text>
+<text x="500" y="480" font-size="16" text-anchor="middle" fill="#0f172a">Con la misma semilla, el resultado se repite exactamente.</text>
+</svg>

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Proyección de una nube de puntos sobre su primer componente principal</title>
+<desc>Una nube alargada de puntos en dos dimensiones, con una recta que marca la dirección de máxima varianza. Un punto destacado se proyecta perpendicularmente sobre la recta; el segmento punteado es el residuo que se pierde al pasar de dos dimensiones a una.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Reducir de dos dimensiones a una: proyectar sobre la dirección de más varianza</text>
+<rect x="60" y="70" width="640" height="440" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<line x1="120" y1="470" x2="680" y2="470" stroke="#94a3b8" stroke-width="2"/>
+<line x1="120" y1="470" x2="120" y2="90" stroke="#94a3b8" stroke-width="2"/>
+<text x="560" y="495" font-size="16" fill="#475569">variable 1</text>
+<text x="132" y="108" font-size="16" fill="#475569">variable 2</text>
+<line x1="200" y1="440" x2="680" y2="216" stroke="#2563eb" stroke-width="4"/>
+<text x="520" y="168" font-size="16" fill="#1d4ed8" font-weight="bold">primer componente</text>
+<g fill="#64748b" stroke="#334155" stroke-width="1">
+<circle cx="230" cy="430" r="6"/>
+<circle cx="262" cy="395" r="6"/>
+<circle cx="290" cy="415" r="6"/>
+<circle cx="318" cy="372" r="6"/>
+<circle cx="345" cy="360" r="6"/>
+<circle cx="372" cy="390" r="6"/>
+<circle cx="398" cy="335" r="6"/>
+<circle cx="430" cy="350" r="6"/>
+<circle cx="455" cy="300" r="6"/>
+<circle cx="560" cy="290" r="6"/>
+<circle cx="585" cy="250" r="6"/>
+<circle cx="612" cy="262" r="6"/>
+<circle cx="640" cy="225" r="6"/>
+<circle cx="478" cy="318" r="6"/>
+<circle cx="530" cy="268" r="6"/>
+</g>
+<line x1="500" y1="230" x2="526.7" y2="287.5" stroke="#dc2626" stroke-width="3" stroke-dasharray="7 5"/>
+<circle cx="500" cy="230" r="9" fill="#f59e0b" stroke="#334155" stroke-width="2"/>
+<circle cx="526.7" cy="287.5" r="7" fill="#2563eb" stroke="#334155" stroke-width="2"/>
+<text x="400" y="222" font-size="16" fill="#0f172a">punto original</text>
+<text x="545" y="325" font-size="16" fill="#1d4ed8">su proyección</text>
+<text x="536" y="262" font-size="16" fill="#b91c1c">residuo</text>
+<rect x="720" y="70" width="240" height="440" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+<text x="840" y="105" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">Qué enseña</text>
+<text x="735" y="145" font-size="16" fill="#0f172a">La recta azul recoge</text>
+<text x="735" y="168" font-size="16" fill="#0f172a">la mayor dispersión.</text>
+<text x="735" y="208" font-size="16" fill="#0f172a">Cada punto se resume</text>
+<text x="735" y="231" font-size="16" fill="#0f172a">con un solo número:</text>
+<text x="735" y="254" font-size="16" fill="#0f172a">su posición sobre ella.</text>
+<text x="735" y="294" font-size="16" fill="#0f172a">Lo que se pierde es</text>
+<text x="735" y="317" font-size="16" fill="#0f172a">la distancia punteada</text>
+<text x="735" y="340" font-size="16" fill="#0f172a">en rojo, perpendicular</text>
+<text x="735" y="363" font-size="16" fill="#0f172a">a la recta.</text>
+<text x="735" y="403" font-size="16" fill="#0f172a">La recta se elige para</text>
+<text x="735" y="426" font-size="16" fill="#0f172a">que la suma de esos</text>
+<text x="735" y="449" font-size="16" fill="#0f172a">residuos al cuadrado</text>
+<text x="735" y="472" font-size="16" fill="#0f172a">sea la menor posible.</text>
+</svg>

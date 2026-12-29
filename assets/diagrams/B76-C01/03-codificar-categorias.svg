@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Codificar una categoría: ordinal frente a una columna por categoría</title>
+<desc>Dos paneles con los barrios norte, centro y sur. A la izquierda, con códigos 0, 1 y 2 el centro queda a distancia 1 del norte y el sur a distancia 2, un orden inventado. A la derecha, con una columna de unos y ceros por barrio, los tres barrios quedan a la misma distancia, 1,41.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Una categoría no tiene orden: no se lo inventes</text>
+<text x="250" y="100" font-size="18" text-anchor="middle" fill="#334155" font-weight="bold">Códigos 0, 1, 2 (ordinal)</text>
+<text x="750" y="100" font-size="18" text-anchor="middle" fill="#334155" font-weight="bold">Una columna por barrio (one-hot)</text>
+<line x1="80" y1="220" x2="420" y2="220" stroke="#0f172a" stroke-width="3"/>
+<circle cx="100" cy="220" r="26" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<circle cx="250" cy="220" r="26" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<circle cx="400" cy="220" r="26" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="100" y="226" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<text x="250" y="226" font-size="16" text-anchor="middle" fill="#0f172a">1</text>
+<text x="400" y="226" font-size="16" text-anchor="middle" fill="#0f172a">2</text>
+<text x="100" y="275" font-size="16" text-anchor="middle" fill="#0f172a">norte</text>
+<text x="250" y="275" font-size="16" text-anchor="middle" fill="#0f172a">centro</text>
+<text x="400" y="275" font-size="16" text-anchor="middle" fill="#0f172a">sur</text>
+<text x="175" y="180" font-size="16" text-anchor="middle" fill="#b91c1c">distancia 1</text>
+<text x="325" y="180" font-size="16" text-anchor="middle" fill="#b91c1c">distancia 1</text>
+<text x="250" y="330" font-size="16" text-anchor="middle" fill="#b91c1c">norte-sur: distancia 2</text>
+<polygon points="750,150 620,300 880,300" fill="#fef9c3" stroke="#334155" stroke-width="2"/>
+<circle cx="750" cy="150" r="26" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<circle cx="620" cy="300" r="26" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<circle cx="880" cy="300" r="26" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="750" y="156" font-size="15" text-anchor="middle" fill="#0f172a">norte</text>
+<text x="620" y="306" font-size="15" text-anchor="middle" fill="#0f172a">centro</text>
+<text x="880" y="306" font-size="15" text-anchor="middle" fill="#0f172a">sur</text>
+<text x="660" y="215" font-size="16" text-anchor="end" fill="#15803d">1,41</text>
+<text x="840" y="215" font-size="16" fill="#15803d">1,41</text>
+<text x="750" y="335" font-size="16" text-anchor="middle" fill="#15803d">1,41</text>
+<rect x="40" y="380" width="920" height="140" rx="8" fill="#e0f2fe" stroke="#0369a1"/>
+<text x="60" y="412" font-size="18" fill="#0f172a" font-weight="bold">Los números del laboratorio</text>
+<text x="60" y="444" font-size="16" fill="#0f172a">Ordinal: norte-centro vale 1 y norte-sur vale 2, como si el sur fuera dos veces más distinto.</text>
+<text x="60" y="472" font-size="16" fill="#0f172a">One-hot: norte-centro y norte-sur valen 1,41 (raíz de 2): los tres barrios son equidistantes.</text>
+<text x="60" y="500" font-size="16" fill="#0f172a">Cuesta dos columnas más, pero no regala una geometría que los datos no tienen.</text>
+</svg>

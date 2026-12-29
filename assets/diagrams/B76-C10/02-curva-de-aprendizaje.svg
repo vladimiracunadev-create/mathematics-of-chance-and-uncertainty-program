@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Curva de aprendizaje del polinomio de grado 3 y del de grado 9</title>
+<desc>Gráfico de líneas con el número de filas de entrenamiento (12, 20, 40, 80, 160 y 320) en el eje horizontal y el error de 0 a 0,6 en el vertical. Para el grado 3 el error de entrenamiento sube de 0,223 a 0,303 y el de prueba baja de 0,406 a 0,305. El error de prueba del grado 9 vale 0,493, 0,320, 0,314 y 0,306 desde 40 filas; con 12 y 20 filas vale 90,4 y 14,7, fuera de escala.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Con más datos, las curvas se juntan en el nivel del ruido</text>
+<text x="500" y="64" font-size="16" text-anchor="middle" fill="#334155">Promedio de 30 repeticiones; datos sintéticos con ruido 0,3</text>
+<line x1="90" y1="480" x2="940" y2="480" stroke="#334155" stroke-width="2"/>
+<line x1="90" y1="100" x2="90" y2="480" stroke="#334155" stroke-width="2"/>
+<line x1="85" y1="360" x2="940" y2="360" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="85" y1="240" x2="940" y2="240" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="85" y1="120" x2="940" y2="120" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="85" y1="300" x2="940" y2="300" stroke="#94a3b8" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="78" y="486" font-size="16" text-anchor="end" fill="#0f172a">0</text>
+<text x="78" y="366" font-size="16" text-anchor="end" fill="#0f172a">0,2</text>
+<text x="78" y="246" font-size="16" text-anchor="end" fill="#0f172a">0,4</text>
+<text x="78" y="126" font-size="16" text-anchor="end" fill="#0f172a">0,6</text>
+<text x="935" y="324" font-size="16" text-anchor="end" fill="#475569">ruido 0,3</text>
+<polyline points="140,346 290,323 440,308 590,307 740,303 890,298" fill="none" stroke="#2563eb" stroke-width="4"/>
+<polyline points="140,236 290,270 440,293 590,296 740,297 890,297" fill="none" stroke="#dc2626" stroke-width="4"/>
+<polyline points="440,184 590,288 740,292 890,296" fill="none" stroke="#7c3aed" stroke-width="4" stroke-dasharray="14 6"/>
+<circle cx="440" cy="184" r="6" fill="#7c3aed"/>
+<text x="458" y="180" font-size="16" fill="#6d28d9">0,493</text>
+<text x="140" y="508" font-size="16" text-anchor="middle" fill="#0f172a">12</text>
+<text x="290" y="508" font-size="16" text-anchor="middle" fill="#0f172a">20</text>
+<text x="440" y="508" font-size="16" text-anchor="middle" fill="#0f172a">40</text>
+<text x="590" y="508" font-size="16" text-anchor="middle" fill="#0f172a">80</text>
+<text x="740" y="508" font-size="16" text-anchor="middle" fill="#0f172a">160</text>
+<text x="890" y="508" font-size="16" text-anchor="middle" fill="#0f172a">320</text>
+<text x="515" y="540" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Filas de entrenamiento (escala por categorías)</text>
+<text x="26" y="290" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold" transform="rotate(-90 26 290)">Error (RMSE)</text>
+<rect x="110" y="96" width="300" height="56" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="125" y="120" font-size="16" fill="#6d28d9">Grado 9 con 12 filas: 90,4</text>
+<text x="125" y="142" font-size="16" fill="#6d28d9">Grado 9 con 20 filas: 14,7</text>
+<rect x="590" y="90" width="340" height="108" fill="#ffffff" stroke="#cbd5e1"/>
+<line x1="605" y1="114" x2="655" y2="114" stroke="#2563eb" stroke-width="4"/>
+<text x="665" y="120" font-size="16" fill="#0f172a">Grado 3, entrenamiento</text>
+<line x1="605" y1="146" x2="655" y2="146" stroke="#dc2626" stroke-width="4"/>
+<text x="665" y="152" font-size="16" fill="#0f172a">Grado 3, prueba</text>
+<line x1="605" y1="178" x2="655" y2="178" stroke="#7c3aed" stroke-width="4" stroke-dasharray="14 6"/>
+<text x="665" y="184" font-size="16" fill="#0f172a">Grado 9, prueba</text>
+</svg>

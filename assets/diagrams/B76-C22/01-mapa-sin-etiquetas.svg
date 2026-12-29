@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cuatro tareas del aprendizaje no supervisado</title>
+<desc>Mapa de cuatro tareas sin etiquetas: agrupar, reducir la dimensión, detectar anomalías con densidad y buscar reglas de asociación. Cada una indica su pregunta, un resultado del laboratorio y su cautela principal. En el laboratorio, la distancia al quinto vecino halló 8 de 8 anomalías plantadas y la distancia al centro global halló 4; la regla café a azúcar tuvo elevación 3,14.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Sin etiqueta no hay respuesta correcta que imitar</text>
+<rect x="30" y="60" width="450" height="215" rx="8" fill="#e0f2fe" stroke="#0369a1"/>
+<text x="50" y="92" font-size="18" fill="#0f172a" font-weight="bold">1. Agrupar</text>
+<text x="50" y="122" font-size="16" fill="#0f172a">Pregunta: ¿qué ejemplos se parecen entre sí?</text>
+<text x="50" y="150" font-size="16" fill="#0f172a">Laboratorio: k-medias con k 3 explica el 88,8 %</text>
+<text x="50" y="176" font-size="16" fill="#0f172a">de la variación en tres nubes y el 72,5 % en ruido.</text>
+<text x="50" y="212" font-size="16" fill="#b91c1c">Cautela: siempre encuentra grupos, existan o no.</text>
+<text x="50" y="244" font-size="16" fill="#334155">Detalle en la clase de agrupamiento.</text>
+<rect x="520" y="60" width="450" height="215" rx="8" fill="#dcfce7" stroke="#15803d"/>
+<text x="540" y="92" font-size="18" fill="#0f172a" font-weight="bold">2. Reducir la dimensión</text>
+<text x="540" y="122" font-size="16" fill="#0f172a">Pregunta: ¿cabe lo esencial en menos columnas?</text>
+<text x="540" y="150" font-size="16" fill="#0f172a">Se conserva la mayor variación posible o las</text>
+<text x="540" y="176" font-size="16" fill="#0f172a">distancias entre ejemplos con pocas coordenadas.</text>
+<text x="540" y="212" font-size="16" fill="#b91c1c">Cautela: la escala de cada columna manda.</text>
+<text x="540" y="244" font-size="16" fill="#334155">Detalle en la clase de reducción dimensional.</text>
+<rect x="30" y="295" width="450" height="215" rx="8" fill="#fef3c7" stroke="#d97706"/>
+<text x="50" y="327" font-size="18" fill="#0f172a" font-weight="bold">3. Densidad y anomalías</text>
+<text x="50" y="357" font-size="16" fill="#0f172a">Pregunta: ¿qué ejemplos viven en zonas vacías?</text>
+<text x="50" y="385" font-size="16" fill="#0f172a">Laboratorio: la distancia al 5.º vecino halla 8 de 8</text>
+<text x="50" y="411" font-size="16" fill="#0f172a">anomalías plantadas; la distancia al centro, 4 de 8.</text>
+<text x="50" y="447" font-size="16" fill="#b91c1c">Cautela: raro no significa erróneo ni malicioso.</text>
+<text x="50" y="479" font-size="16" fill="#334155">Un grupo de anomalías juntas parece normal.</text>
+<rect x="520" y="295" width="450" height="215" rx="8" fill="#fee2e2" stroke="#b91c1c"/>
+<text x="540" y="327" font-size="18" fill="#0f172a" font-weight="bold">4. Reglas de asociación</text>
+<text x="540" y="357" font-size="16" fill="#0f172a">Pregunta: ¿qué cosas aparecen juntas?</text>
+<text x="540" y="385" font-size="16" fill="#0f172a">Laboratorio: café → azúcar tiene elevación 3,14;</text>
+<text x="540" y="411" font-size="16" fill="#0f172a">té → galletas, 0,94, es decir, casi independientes.</text>
+<text x="540" y="447" font-size="16" fill="#b91c1c">Cautela: asociación no es causa ni predicción.</text>
+<text x="540" y="479" font-size="16" fill="#334155">Cestas sintéticas de una tienda ficticia.</text>
+<text x="500" y="540" font-size="16" text-anchor="middle" fill="#334155">Ninguna tarea se califica contra una respuesta conocida: la validez se argumenta, no se mide con exactitud.</text>
+</svg>

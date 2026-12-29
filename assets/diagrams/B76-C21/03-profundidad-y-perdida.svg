@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Profundidad del árbol débil y pérdida logística según las rondas</title>
+<desc>A la izquierda, exactitud de un refuerzo logístico con interacción entre dos columnas: con árboles de profundidad 1 acierta 0,661 en prueba, con profundidad 2 acierta 0,743 y con profundidad 3 acierta 0,823. A la derecha, pérdida de entrenamiento, validación y prueba con 1, 10, 30, 60, 100 y 200 rondas: la de entrenamiento baja de 0,656 a 0,024 mientras la de prueba baja hasta 0,394 en 100 rondas y sube a 0,406 en 200.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Profundidad para las interacciones, parada temprana para el exceso</text>
+<text x="250" y="76" font-size="18" text-anchor="middle" fill="#334155" font-weight="bold">Exactitud según la profundidad (100 rondas)</text>
+<rect x="60" y="88" width="18" height="18" fill="#38bdf8" stroke="#334155"/>
+<text x="86" y="103" font-size="16" fill="#0f172a">entrenamiento</text>
+<rect x="240" y="88" width="18" height="18" fill="#f97316" stroke="#334155"/>
+<text x="266" y="103" font-size="16" fill="#0f172a">prueba</text>
+<line x1="130" y1="120" x2="130" y2="340" stroke="#334155" stroke-width="2"/>
+<text x="20" y="162" font-size="16" fill="#0f172a">prof. 1</text>
+<rect x="130" y="130" width="156.0" height="26" fill="#38bdf8" stroke="#334155"/>
+<text x="294.0" y="150" font-size="16" fill="#0f172a">0,760</text>
+<rect x="130" y="158" width="96.6" height="26" fill="#f97316" stroke="#334155"/>
+<text x="234.6" y="178" font-size="16" fill="#0f172a">0,661</text>
+<text x="20" y="242" font-size="16" fill="#0f172a">prof. 2</text>
+<rect x="130" y="210" width="276.0" height="26" fill="#38bdf8" stroke="#334155"/>
+<text x="414.0" y="230" font-size="16" fill="#0f172a">0,960</text>
+<rect x="130" y="238" width="145.8" height="26" fill="#f97316" stroke="#334155"/>
+<text x="283.8" y="258" font-size="16" fill="#0f172a">0,743</text>
+<text x="20" y="322" font-size="16" fill="#0f172a">prof. 3</text>
+<rect x="130" y="290" width="300.0" height="26" fill="#38bdf8" stroke="#334155"/>
+<text x="438.0" y="310" font-size="16" fill="#0f172a">1,000</text>
+<rect x="130" y="318" width="193.8" height="26" fill="#f97316" stroke="#334155"/>
+<text x="331.8" y="338" font-size="16" fill="#0f172a">0,823</text>
+<text x="130" y="368" font-size="16" fill="#334155">Ancho = (exactitud − 0,5) × 600.</text>
+<rect x="40" y="392" width="440" height="140" rx="8" fill="#fef3c7" stroke="#d97706"/>
+<text x="55" y="420" font-size="16" fill="#0f172a">La etiqueta depende de x₀·x₁, una interacción.</text>
+<text x="55" y="446" font-size="16" fill="#0f172a">Con tocones (profundidad 1) el modelo es una</text>
+<text x="55" y="472" font-size="16" fill="#0f172a">suma de funciones de una columna y no la capta.</text>
+<text x="55" y="498" font-size="16" fill="#0f172a">Con etiquetas al azar, 60 rondas aciertan 0,970</text>
+<text x="55" y="522" font-size="16" fill="#0f172a">en entrenamiento y 0,495 en prueba.</text>
+<text x="740" y="76" font-size="18" text-anchor="middle" fill="#334155" font-weight="bold">Pérdida logística según las rondas</text>
+<line x1="510" y1="90" x2="980" y2="90" stroke="#94a3b8"/>
+<text x="520" y="118" font-size="16" fill="#334155">rondas</text>
+<text x="610" y="118" font-size="16" fill="#334155">entren.</text>
+<text x="706" y="118" font-size="16" fill="#334155">valid.</text>
+<text x="794" y="118" font-size="16" fill="#334155">prueba</text>
+<text x="890" y="118" font-size="16" fill="#334155">exactitud</text>
+<text x="520" y="156" font-size="16" fill="#0f172a">1</text>
+<text x="610" y="156" font-size="16" fill="#0f172a">0,656</text>
+<text x="706" y="156" font-size="16" fill="#0f172a">0,667</text>
+<text x="794" y="156" font-size="16" fill="#0f172a">0,665</text>
+<text x="890" y="156" font-size="16" fill="#0f172a">0,710</text>
+<text x="520" y="196" font-size="16" fill="#0f172a">10</text>
+<text x="610" y="196" font-size="16" fill="#0f172a">0,453</text>
+<text x="706" y="196" font-size="16" fill="#0f172a">0,548</text>
+<text x="794" y="196" font-size="16" fill="#0f172a">0,541</text>
+<text x="890" y="196" font-size="16" fill="#0f172a">0,742</text>
+<text x="520" y="236" font-size="16" fill="#0f172a">30</text>
+<text x="610" y="236" font-size="16" fill="#0f172a">0,274</text>
+<text x="706" y="236" font-size="16" fill="#0f172a">0,469</text>
+<text x="794" y="236" font-size="16" fill="#0f172a">0,467</text>
+<text x="890" y="236" font-size="16" fill="#0f172a">0,775</text>
+<text x="520" y="276" font-size="16" fill="#0f172a">60</text>
+<text x="610" y="276" font-size="16" fill="#0f172a">0,160</text>
+<text x="706" y="276" font-size="16" fill="#0f172a">0,420</text>
+<text x="794" y="276" font-size="16" fill="#0f172a">0,436</text>
+<text x="890" y="276" font-size="16" fill="#0f172a">0,797</text>
+<text x="520" y="316" font-size="16" fill="#0f172a">100</text>
+<text x="610" y="316" font-size="16" fill="#0f172a">0,085</text>
+<text x="706" y="316" font-size="16" fill="#0f172a">0,367</text>
+<text x="794" y="316" font-size="16" fill="#0f172a">0,394</text>
+<text x="890" y="316" font-size="16" fill="#0f172a">0,823</text>
+<text x="520" y="356" font-size="16" fill="#0f172a">200</text>
+<text x="610" y="356" font-size="16" fill="#0f172a">0,024</text>
+<text x="706" y="356" font-size="16" fill="#0f172a">0,343</text>
+<text x="794" y="356" font-size="16" fill="#0f172a">0,406</text>
+<text x="890" y="356" font-size="16" fill="#0f172a">0,825</text>
+<rect x="510" y="392" width="470" height="140" rx="8" fill="#e0f2fe" stroke="#0369a1"/>
+<text x="525" y="420" font-size="16" fill="#0f172a">Profundidad 3 y tasa 0,1. La pérdida de</text>
+<text x="525" y="446" font-size="16" fill="#0f172a">entrenamiento siempre baja; la de validación</text>
+<text x="525" y="472" font-size="16" fill="#0f172a">toca fondo hacia la ronda 185. Con 100 rondas</text>
+<text x="525" y="498" font-size="16" fill="#0f172a">la de prueba ya era 0,394 y con 200 es 0,406.</text>
+</svg>

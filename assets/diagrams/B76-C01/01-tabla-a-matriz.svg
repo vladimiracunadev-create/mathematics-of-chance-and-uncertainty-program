@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>De la tabla de viviendas a la matriz de características y el vector de etiquetas</title>
+<desc>A la izquierda una tabla con tres viviendas sintéticas y cinco columnas: superficie, habitaciones, antigüedad, barrio y precio. A la derecha la matriz X con seis columnas numéricas, donde el barrio se ha convertido en tres columnas de unos y ceros, y el vector y con el precio, que es lo que se quiere predecir.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Una tabla de datos se convierte en matriz X y vector y</text>
+<text x="245" y="105" font-size="18" text-anchor="middle" fill="#334155" font-weight="bold">Tabla original</text>
+<text x="750" y="105" font-size="18" text-anchor="middle" fill="#334155" font-weight="bold">Matriz X (6 columnas) y vector y</text>
+<rect x="40" y="130" width="405" height="40" fill="#bae6fd" stroke="#334155" stroke-width="1"/>
+<rect x="40" y="170" width="405" height="120" fill="#ffffff" stroke="#334155" stroke-width="1"/>
+<line x1="125" y1="130" x2="125" y2="290" stroke="#94a3b8"/>
+<line x1="195" y1="130" x2="195" y2="290" stroke="#94a3b8"/>
+<line x1="265" y1="130" x2="265" y2="290" stroke="#94a3b8"/>
+<line x1="365" y1="130" x2="365" y2="290" stroke="#94a3b8"/>
+<line x1="40" y1="210" x2="445" y2="210" stroke="#94a3b8"/>
+<line x1="40" y1="250" x2="445" y2="250" stroke="#94a3b8"/>
+<text x="82" y="156" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">sup</text>
+<text x="160" y="156" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">hab</text>
+<text x="230" y="156" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">ant</text>
+<text x="315" y="156" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">barrio</text>
+<text x="405" y="156" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">precio</text>
+<text x="82" y="196" font-size="16" text-anchor="middle" fill="#0f172a">72,4</text>
+<text x="160" y="196" font-size="16" text-anchor="middle" fill="#0f172a">2</text>
+<text x="230" y="196" font-size="16" text-anchor="middle" fill="#0f172a">41</text>
+<text x="315" y="196" font-size="16" text-anchor="middle" fill="#0f172a">norte</text>
+<text x="405" y="196" font-size="16" text-anchor="middle" fill="#0f172a">73,2</text>
+<text x="82" y="236" font-size="16" text-anchor="middle" fill="#0f172a">93,6</text>
+<text x="160" y="236" font-size="16" text-anchor="middle" fill="#0f172a">3</text>
+<text x="230" y="236" font-size="16" text-anchor="middle" fill="#0f172a">3</text>
+<text x="315" y="236" font-size="16" text-anchor="middle" fill="#0f172a">sur</text>
+<text x="405" y="236" font-size="16" text-anchor="middle" fill="#0f172a">126,3</text>
+<text x="82" y="276" font-size="16" text-anchor="middle" fill="#0f172a">48,6</text>
+<text x="160" y="276" font-size="16" text-anchor="middle" fill="#0f172a">1</text>
+<text x="230" y="276" font-size="16" text-anchor="middle" fill="#0f172a">15</text>
+<text x="315" y="276" font-size="16" text-anchor="middle" fill="#0f172a">norte</text>
+<text x="405" y="276" font-size="16" text-anchor="middle" fill="#0f172a">64,9</text>
+<line x1="460" y1="210" x2="520" y2="210" stroke="#0f172a" stroke-width="3"/>
+<polygon points="520,200 540,210 520,220" fill="#0f172a"/>
+<rect x="555" y="130" width="348" height="40" fill="#bae6fd" stroke="#334155" stroke-width="1"/>
+<rect x="555" y="170" width="348" height="120" fill="#ffffff" stroke="#334155" stroke-width="1"/>
+<rect x="729" y="170" width="174" height="120" fill="#fef9c3" stroke="#334155" stroke-width="1"/>
+<rect x="915" y="130" width="70" height="40" fill="#fecaca" stroke="#334155" stroke-width="1"/>
+<rect x="915" y="170" width="70" height="120" fill="#ffffff" stroke="#334155" stroke-width="1"/>
+<line x1="613" y1="130" x2="613" y2="290" stroke="#94a3b8"/>
+<line x1="671" y1="130" x2="671" y2="290" stroke="#94a3b8"/>
+<line x1="729" y1="130" x2="729" y2="290" stroke="#94a3b8"/>
+<line x1="787" y1="130" x2="787" y2="290" stroke="#94a3b8"/>
+<line x1="845" y1="130" x2="845" y2="290" stroke="#94a3b8"/>
+<line x1="555" y1="210" x2="985" y2="210" stroke="#94a3b8"/>
+<line x1="555" y1="250" x2="985" y2="250" stroke="#94a3b8"/>
+<text x="584" y="156" font-size="15" text-anchor="middle" fill="#0f172a" font-weight="bold">sup</text>
+<text x="642" y="156" font-size="15" text-anchor="middle" fill="#0f172a" font-weight="bold">hab</text>
+<text x="700" y="156" font-size="15" text-anchor="middle" fill="#0f172a" font-weight="bold">ant</text>
+<text x="758" y="156" font-size="15" text-anchor="middle" fill="#0f172a" font-weight="bold">norte</text>
+<text x="816" y="156" font-size="15" text-anchor="middle" fill="#0f172a" font-weight="bold">centro</text>
+<text x="874" y="156" font-size="15" text-anchor="middle" fill="#0f172a" font-weight="bold">sur</text>
+<text x="950" y="156" font-size="15" text-anchor="middle" fill="#0f172a" font-weight="bold">y</text>
+<text x="584" y="196" font-size="16" text-anchor="middle" fill="#0f172a">72,4</text>
+<text x="642" y="196" font-size="16" text-anchor="middle" fill="#0f172a">2</text>
+<text x="700" y="196" font-size="16" text-anchor="middle" fill="#0f172a">41</text>
+<text x="758" y="196" font-size="16" text-anchor="middle" fill="#0f172a">1</text>
+<text x="816" y="196" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<text x="874" y="196" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<text x="950" y="196" font-size="16" text-anchor="middle" fill="#0f172a">73,2</text>
+<text x="584" y="236" font-size="16" text-anchor="middle" fill="#0f172a">93,6</text>
+<text x="642" y="236" font-size="16" text-anchor="middle" fill="#0f172a">3</text>
+<text x="700" y="236" font-size="16" text-anchor="middle" fill="#0f172a">3</text>
+<text x="758" y="236" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<text x="816" y="236" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<text x="874" y="236" font-size="16" text-anchor="middle" fill="#0f172a">1</text>
+<text x="950" y="236" font-size="16" text-anchor="middle" fill="#0f172a">126,3</text>
+<text x="584" y="276" font-size="16" text-anchor="middle" fill="#0f172a">48,6</text>
+<text x="642" y="276" font-size="16" text-anchor="middle" fill="#0f172a">1</text>
+<text x="700" y="276" font-size="16" text-anchor="middle" fill="#0f172a">15</text>
+<text x="758" y="276" font-size="16" text-anchor="middle" fill="#0f172a">1</text>
+<text x="816" y="276" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<text x="874" y="276" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<text x="950" y="276" font-size="16" text-anchor="middle" fill="#0f172a">64,9</text>
+<text x="816" y="320" font-size="16" text-anchor="middle" fill="#92400e">una columna de unos y ceros por barrio</text>
+<rect x="40" y="360" width="445" height="150" rx="8" fill="#e0f2fe" stroke="#0369a1"/>
+<text x="60" y="392" font-size="18" fill="#0f172a" font-weight="bold">Cada fila es un ejemplo</text>
+<text x="60" y="424" font-size="16" fill="#0f172a">Una vivienda, un cliente, una medición.</text>
+<text x="60" y="452" font-size="16" fill="#0f172a">Cada columna de X es una característica:</text>
+<text x="60" y="480" font-size="16" fill="#0f172a">un número que el modelo puede usar.</text>
+<rect x="515" y="360" width="445" height="150" rx="8" fill="#fee2e2" stroke="#b91c1c"/>
+<text x="535" y="392" font-size="18" fill="#0f172a" font-weight="bold">La columna y no entra en X</text>
+<text x="535" y="424" font-size="16" fill="#0f172a">El precio es lo que se quiere predecir.</text>
+<text x="535" y="452" font-size="16" fill="#0f172a">Si se colara en X, el modelo copiaría</text>
+<text x="535" y="480" font-size="16" fill="#0f172a">la respuesta en vez de aprender.</text>
+</svg>

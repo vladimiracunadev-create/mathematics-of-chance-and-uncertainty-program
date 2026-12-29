@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Margen máximo y vectores soporte en seis puntos</title>
+<desc>Plano con tres puntos positivos y tres negativos. La recta de decisión 2x+y=4 deja a ambos lados una franja de ancho 2,68. Tres puntos tocan los bordes de la franja y son los vectores soporte: (3,1) positivo, y (0,1) y (1,-1) negativos. Los otros tres no influyen en la solución.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La frontera solo la sostienen tres puntos</text>
+<rect x="40" y="55" width="500" height="470" fill="#ffffff" stroke="#cbd5e1"/>
+<polygon points="55,75 310,75 480,415 225,415" fill="#fef3c7" opacity="0.7"/>
+<line x1="55" y1="75" x2="225" y2="415" stroke="#d97706" stroke-width="2" stroke-dasharray="8 6"/>
+<line x1="310" y1="75" x2="480" y2="415" stroke="#d97706" stroke-width="2" stroke-dasharray="8 6"/>
+<line x1="182" y1="75" x2="352" y2="415" stroke="#0f172a" stroke-width="3"/>
+<circle cx="395" cy="245" r="11" fill="#38bdf8" stroke="#0f172a" stroke-width="3"/>
+<circle cx="480" cy="75" r="9" fill="#38bdf8" stroke="#334155"/>
+<circle cx="395" cy="75" r="9" fill="#38bdf8" stroke="#334155"/>
+<circle cx="140" cy="245" r="11" fill="#f97316" stroke="#0f172a" stroke-width="3"/>
+<circle cx="225" cy="415" r="11" fill="#f97316" stroke="#0f172a" stroke-width="3"/>
+<circle cx="140" cy="415" r="9" fill="#f97316" stroke="#334155"/>
+<text x="408" y="250" font-size="16" fill="#0f172a">(3, 1)</text>
+<text x="415" y="68" font-size="16" fill="#0f172a">(4, 3)</text>
+<text x="328" y="68" font-size="16" fill="#0f172a">(3, 3)</text>
+<text x="60" y="270" font-size="16" fill="#0f172a">(0, 1)</text>
+<text x="236" y="445" font-size="16" fill="#0f172a">(1, -1)</text>
+<text x="60" y="445" font-size="16" fill="#0f172a">(0, -1)</text>
+<text x="100" y="505" font-size="16" fill="#334155">Azul: +1. Naranja: -1. Trazo grueso: vectores soporte.</text>
+<rect x="570" y="70" width="400" height="440" rx="10" fill="#e0f2fe" stroke="#0369a1"/>
+<text x="590" y="105" font-size="18" fill="#0f172a" font-weight="bold">Lo que dice el dibujo</text>
+<text x="590" y="140" font-size="16" fill="#0f172a">Recta de decisión: 2x + y = 4</text>
+<text x="590" y="168" font-size="16" fill="#0f172a">Bordes de la franja: 2x + y = 7 y 2x + y = 1</text>
+<text x="590" y="196" font-size="16" fill="#0f172a">Ancho de la franja: 6 / raíz de 5 = 2,683</text>
+<text x="590" y="236" font-size="18" fill="#0f172a" font-weight="bold">Pesos del problema dual</text>
+<text x="590" y="266" font-size="16" fill="#0f172a">punto (3, 1): alfa = 5/18</text>
+<text x="590" y="294" font-size="16" fill="#0f172a">punto (0, 1): alfa = 2/18</text>
+<text x="590" y="322" font-size="16" fill="#0f172a">punto (1, -1): alfa = 3/18</text>
+<text x="590" y="350" font-size="16" fill="#0f172a">los otros tres puntos: alfa = 0</text>
+<text x="590" y="390" font-size="18" fill="#0f172a" font-weight="bold">Consecuencia</text>
+<text x="590" y="420" font-size="16" fill="#0f172a">Mover (4, 3) o (3, 3) sin cruzar el</text>
+<text x="590" y="446" font-size="16" fill="#0f172a">borde no cambia la recta. Mover un</text>
+<text x="590" y="472" font-size="16" fill="#0f172a">vector soporte sí la cambia.</text>
+</svg>

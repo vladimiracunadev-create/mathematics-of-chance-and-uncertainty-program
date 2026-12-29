@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Error de prueba según las rondas y la tasa de aprendizaje</title>
+<desc>Error cuadrático medio de prueba de un refuerzo con árboles de profundidad 2. Con tasa 1,0 baja de 0,293 a 0,122 en 5 rondas y vuelve a subir hasta 0,131 en 100. Con tasa 0,1 baja más despacio, de 0,293 a 0,110 en 50 rondas, y llega a 0,113 en 100.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Tasa grande: rápido y con sobreajuste; tasa pequeña: lento y más estable</text>
+<rect x="190" y="52" width="18" height="18" fill="#f97316" stroke="#334155"/>
+<text x="216" y="67" font-size="16" fill="#0f172a">tasa 1,0</text>
+<rect x="340" y="52" width="18" height="18" fill="#38bdf8" stroke="#334155"/>
+<text x="366" y="67" font-size="16" fill="#0f172a">tasa 0,1</text>
+<line x1="190" y1="82" x2="190" y2="500" stroke="#334155" stroke-width="2"/>
+<text x="40" y="115" font-size="16" fill="#0f172a">0 rondas</text>
+<rect x="190" y="92" width="440" height="30" fill="#cbd5e1" stroke="#334155"/>
+<text x="640" y="114" font-size="16" fill="#0f172a">0,293 (la media)</text>
+<text x="40" y="190" font-size="16" fill="#0f172a">1 ronda</text>
+<rect x="190" y="150" width="270" height="26" fill="#f97316" stroke="#334155"/>
+<text x="468" y="170" font-size="16" fill="#0f172a">0,180</text>
+<rect x="190" y="178" width="410" height="26" fill="#38bdf8" stroke="#334155"/>
+<text x="608" y="198" font-size="16" fill="#0f172a">0,273</text>
+<text x="40" y="262" font-size="16" fill="#0f172a">5 rondas</text>
+<rect x="190" y="222" width="183" height="26" fill="#f97316" stroke="#334155"/>
+<text x="381" y="242" font-size="16" fill="#0f172a">0,122</text>
+<rect x="190" y="250" width="327" height="26" fill="#38bdf8" stroke="#334155"/>
+<text x="525" y="270" font-size="16" fill="#0f172a">0,218</text>
+<text x="40" y="334" font-size="16" fill="#0f172a">20 rondas</text>
+<rect x="190" y="294" width="185" height="26" fill="#f97316" stroke="#334155"/>
+<text x="383" y="314" font-size="16" fill="#0f172a">0,123</text>
+<rect x="190" y="322" width="195" height="26" fill="#38bdf8" stroke="#334155"/>
+<text x="393" y="342" font-size="16" fill="#0f172a">0,130</text>
+<text x="40" y="406" font-size="16" fill="#0f172a">50 rondas</text>
+<rect x="190" y="366" width="195" height="26" fill="#f97316" stroke="#334155"/>
+<text x="393" y="386" font-size="16" fill="#0f172a">0,130</text>
+<rect x="190" y="394" width="165" height="26" fill="#22c55e" stroke="#334155"/>
+<text x="363" y="414" font-size="16" fill="#0f172a">0,110</text>
+<text x="40" y="478" font-size="16" fill="#0f172a">100 rondas</text>
+<rect x="190" y="438" width="197" height="26" fill="#f97316" stroke="#334155"/>
+<text x="395" y="458" font-size="16" fill="#0f172a">0,131</text>
+<rect x="190" y="466" width="170" height="26" fill="#38bdf8" stroke="#334155"/>
+<text x="368" y="486" font-size="16" fill="#0f172a">0,113</text>
+<text x="190" y="528" font-size="16" fill="#334155">Ancho de barra = error × 1500. Menos es mejor. 150 ejemplos de entrenamiento y 500 de prueba.</text>
+</svg>

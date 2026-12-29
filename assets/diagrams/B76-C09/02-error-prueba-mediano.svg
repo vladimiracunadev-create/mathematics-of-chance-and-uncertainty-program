@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Error de entrenamiento y de prueba de la regresión cresta según la penalización</title>
+<desc>Gráfico de líneas con nueve valores de lambda en el eje horizontal. El error de entrenamiento sube de 1,77 a 4,16. El error de prueba baja de 6,67 a un mínimo de 3,40 en lambda 10 y vuelve a subir hasta 4,69. Dos líneas horizontales marcan la línea base de la media, 4,76, y el ruido irreducible, 3,00.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un poco de penalización mejora la prueba; demasiada la empeora</text>
+<text x="500" y="64" font-size="16" text-anchor="middle" fill="#334155">24 filas de entrenamiento, 12 variables, 400 filas de prueba (datos sintéticos, una sola semilla)</text>
+<line x1="90" y1="480" x2="920" y2="480" stroke="#334155" stroke-width="2"/>
+<line x1="90" y1="95" x2="90" y2="480" stroke="#334155" stroke-width="2"/>
+<line x1="85" y1="425" x2="920" y2="425" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="85" y1="315" x2="920" y2="315" stroke="#fca5a5" stroke-width="2" stroke-dasharray="6 6"/>
+<line x1="85" y1="205" x2="920" y2="205" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="85" y1="218" x2="920" y2="218" stroke="#94a3b8" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="78" y="486" font-size="16" text-anchor="end" fill="#0f172a">0</text>
+<text x="78" y="431" font-size="16" text-anchor="end" fill="#0f172a">1</text>
+<text x="78" y="321" font-size="16" text-anchor="end" fill="#0f172a">3</text>
+<text x="78" y="211" font-size="16" text-anchor="end" fill="#0f172a">5</text>
+<text x="78" y="101" font-size="16" text-anchor="end" fill="#0f172a">7</text>
+<text x="130" y="210" font-size="16" fill="#475569">media: 4,76</text>
+<text x="130" y="308" font-size="16" fill="#b91c1c">ruido: 3,00</text>
+<polyline points="120,382 215,382 310,376 405,359 500,330 595,304 690,277 785,260 880,251" fill="none" stroke="#2563eb" stroke-width="4"/>
+<polyline points="120,113 215,127 310,209 405,275 500,293 595,271 690,246 785,230 880,222" fill="none" stroke="#dc2626" stroke-width="4"/>
+<circle cx="500" cy="293" r="8" fill="#dc2626"/>
+<text x="500" y="262" font-size="18" text-anchor="middle" fill="#b91c1c" font-weight="bold">mínimo 3,40</text>
+<text x="120" y="100" font-size="16" fill="#b91c1c">6,67</text>
+<text x="120" y="404" font-size="16" fill="#1d4ed8">1,77</text>
+<text x="880" y="280" font-size="16" text-anchor="end" fill="#1d4ed8">4,16</text>
+<text x="880" y="210" font-size="16" text-anchor="end" fill="#b91c1c">4,69</text>
+<text x="120" y="508" font-size="16" text-anchor="middle" fill="#0f172a">0,0001</text>
+<text x="215" y="508" font-size="16" text-anchor="middle" fill="#0f172a">0,1</text>
+<text x="310" y="508" font-size="16" text-anchor="middle" fill="#0f172a">1</text>
+<text x="405" y="508" font-size="16" text-anchor="middle" fill="#0f172a">3</text>
+<text x="500" y="508" font-size="16" text-anchor="middle" fill="#0f172a">10</text>
+<text x="595" y="508" font-size="16" text-anchor="middle" fill="#0f172a">30</text>
+<text x="690" y="508" font-size="16" text-anchor="middle" fill="#0f172a">100</text>
+<text x="785" y="508" font-size="16" text-anchor="middle" fill="#0f172a">300</text>
+<text x="880" y="508" font-size="16" text-anchor="middle" fill="#0f172a">1000</text>
+<text x="505" y="540" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Parámetro de penalización lambda (escala por categorías)</text>
+<text x="28" y="290" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold" transform="rotate(-90 28 290)">Error (RMSE)</text>
+<rect x="640" y="84" width="270" height="76" fill="#ffffff" stroke="#cbd5e1"/>
+<line x1="655" y1="108" x2="705" y2="108" stroke="#2563eb" stroke-width="4"/>
+<text x="715" y="114" font-size="16" fill="#0f172a">Entrenamiento</text>
+<line x1="655" y1="140" x2="705" y2="140" stroke="#dc2626" stroke-width="4"/>
+<text x="715" y="146" font-size="16" fill="#0f172a">Prueba</text>
+</svg>

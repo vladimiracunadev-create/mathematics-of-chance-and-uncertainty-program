@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Dos rondas de refuerzo de gradiente sobre tres puntos</title>
+<desc>Tres puntos con respuestas 0,629, 1,041 y 0,944. La predicción inicial es la media, 0,871. Los residuos de la primera ronda son menos 0,242, 0,170 y 0,073. Con tasa 0,5 la predicción pasa a 0,750, 0,956 y 0,908. Los residuos de la segunda ronda son menos 0,121, 0,085 y 0,036 y la predicción pasa a 0,690, 0,999 y 0,926.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cada ronda ajusta lo que la anterior dejó sin explicar</text>
+<rect x="30" y="70" width="170" height="250" rx="8" fill="#e0f2fe" stroke="#0369a1"/>
+<text x="115" y="100" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Datos</text>
+<text x="115" y="136" font-size="16" text-anchor="middle" fill="#0f172a">y₁ = 0,629</text>
+<text x="115" y="170" font-size="16" text-anchor="middle" fill="#0f172a">y₂ = 1,041</text>
+<text x="115" y="204" font-size="16" text-anchor="middle" fill="#0f172a">y₃ = 0,944</text>
+<text x="115" y="252" font-size="16" text-anchor="middle" fill="#0f172a">media 0,871</text>
+<text x="115" y="284" font-size="16" text-anchor="middle" fill="#334155">F₀ = la media</text>
+<line x1="200" y1="195" x2="230" y2="195" stroke="#334155" stroke-width="3"/>
+<rect x="230" y="70" width="210" height="250" rx="8" fill="#fef3c7" stroke="#d97706"/>
+<text x="335" y="100" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Residuos 1</text>
+<text x="335" y="130" font-size="16" text-anchor="middle" fill="#334155">r = y − F₀</text>
+<text x="335" y="170" font-size="16" text-anchor="middle" fill="#0f172a">−0,242</text>
+<text x="335" y="204" font-size="16" text-anchor="middle" fill="#0f172a">+0,170</text>
+<text x="335" y="238" font-size="16" text-anchor="middle" fill="#0f172a">+0,073</text>
+<text x="335" y="288" font-size="16" text-anchor="middle" fill="#334155">se ajusta un árbol a r</text>
+<line x1="440" y1="195" x2="470" y2="195" stroke="#334155" stroke-width="3"/>
+<rect x="470" y="70" width="210" height="250" rx="8" fill="#dcfce7" stroke="#15803d"/>
+<text x="575" y="100" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Predicción F₁</text>
+<text x="575" y="130" font-size="16" text-anchor="middle" fill="#334155">F₀ + 0,5 · r</text>
+<text x="575" y="170" font-size="16" text-anchor="middle" fill="#0f172a">0,750</text>
+<text x="575" y="204" font-size="16" text-anchor="middle" fill="#0f172a">0,956</text>
+<text x="575" y="238" font-size="16" text-anchor="middle" fill="#0f172a">0,908</text>
+<text x="575" y="288" font-size="16" text-anchor="middle" fill="#334155">tasa de aprendizaje 0,5</text>
+<line x1="680" y1="195" x2="710" y2="195" stroke="#334155" stroke-width="3"/>
+<rect x="710" y="70" width="260" height="250" rx="8" fill="#fef3c7" stroke="#d97706"/>
+<text x="840" y="100" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Residuos 2 y F₂</text>
+<text x="840" y="130" font-size="16" text-anchor="middle" fill="#334155">r = y − F₁, F₂ = F₁ + 0,5 · r</text>
+<text x="840" y="170" font-size="16" text-anchor="middle" fill="#0f172a">−0,121 → 0,690</text>
+<text x="840" y="204" font-size="16" text-anchor="middle" fill="#0f172a">+0,085 → 0,999</text>
+<text x="840" y="238" font-size="16" text-anchor="middle" fill="#0f172a">+0,036 → 0,926</text>
+<text x="840" y="288" font-size="16" text-anchor="middle" fill="#334155">los residuos se encogen a la mitad</text>
+<rect x="30" y="350" width="940" height="190" rx="8" fill="#e0f2fe" stroke="#0369a1"/>
+<text x="50" y="382" font-size="18" fill="#0f172a" font-weight="bold">Idea central</text>
+<text x="50" y="414" font-size="16" fill="#0f172a">El modelo final es una suma: F = F₀ + tasa · (árbol 1 + árbol 2 + …), y cada árbol corrige a los anteriores.</text>
+<text x="50" y="442" font-size="16" fill="#0f172a">Aquí el «árbol» es ideal y devuelve el residuo exacto de cada punto, solo para ver la aritmética.</text>
+<text x="50" y="470" font-size="16" fill="#0f172a">Un árbol real de poca profundidad solo capta parte del residuo, y por eso hacen falta muchas rondas.</text>
+<text x="50" y="498" font-size="16" fill="#0f172a">El residuo es el gradiente negativo de la pérdida cuadrática; con otras pérdidas, el gradiente cambia.</text>
+<text x="50" y="526" font-size="16" fill="#0f172a">Datos tomados de la curva sen(x) + 0,3x en x igual a 0,5, 3 y 5,5, sin ruido.</text>
+</svg>

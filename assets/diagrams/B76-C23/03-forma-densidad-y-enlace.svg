@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Formas no convexas, parámetro de densidad y efecto cadena del enlace simple</title>
+<desc>A la izquierda, dos anillos concentricos: k-medias con k igual a 2 tiene pureza 0,540, el enlace simple 1,000 y DBSCAN depende de eps: 13 grupos y 121 puntos de ruido con 0,2, 11 grupos con 0,4, 3 con 0,6, 2 con 1,0 y 1 con 1,8. A la derecha, dos nubes unidas por un puente de 5 puntos: el enlace simple deja grupos de 1 y 84 puntos y no separa las nubes; el enlace completo da 41 y 44 y el promedio 42 y 43, y ambos las separan.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cada método impone una forma de grupo</text>
+<text x="255" y="76" font-size="18" text-anchor="middle" fill="#334155" font-weight="bold">Dos anillos concéntricos (300 puntos)</text>
+<rect x="40" y="92" width="430" height="46" rx="8" fill="#fee2e2" stroke="#b91c1c"/>
+<text x="55" y="122" font-size="16" fill="#0f172a">k-medias, k 2: pureza 0,540 (casi azar)</text>
+<rect x="40" y="148" width="430" height="46" rx="8" fill="#dcfce7" stroke="#15803d"/>
+<text x="55" y="178" font-size="16" fill="#0f172a">Enlace simple, k 2: pureza 1,000</text>
+<text x="40" y="226" font-size="16" fill="#334155" font-weight="bold">DBSCAN con minpts 5, según eps</text>
+<line x1="40" y1="236" x2="470" y2="236" stroke="#94a3b8"/>
+<text x="50" y="262" font-size="16" fill="#334155">eps</text>
+<text x="130" y="262" font-size="16" fill="#334155">grupos</text>
+<text x="230" y="262" font-size="16" fill="#334155">ruido</text>
+<text x="330" y="262" font-size="16" fill="#334155">pureza</text>
+<text x="50" y="292" font-size="16" fill="#0f172a">0,2</text>
+<text x="130" y="292" font-size="16" fill="#0f172a">13</text>
+<text x="230" y="292" font-size="16" fill="#0f172a">121</text>
+<text x="330" y="292" font-size="16" fill="#0f172a">0,953</text>
+<text x="50" y="322" font-size="16" fill="#0f172a">0,4</text>
+<text x="130" y="322" font-size="16" fill="#0f172a">11</text>
+<text x="230" y="322" font-size="16" fill="#0f172a">20</text>
+<text x="330" y="322" font-size="16" fill="#0f172a">1,000</text>
+<text x="50" y="352" font-size="16" fill="#0f172a">0,6</text>
+<text x="130" y="352" font-size="16" fill="#0f172a">3</text>
+<text x="230" y="352" font-size="16" fill="#0f172a">0</text>
+<text x="330" y="352" font-size="16" fill="#0f172a">1,000</text>
+<text x="50" y="382" font-size="16" fill="#15803d" font-weight="bold">1,0</text>
+<text x="130" y="382" font-size="16" fill="#15803d" font-weight="bold">2</text>
+<text x="230" y="382" font-size="16" fill="#15803d" font-weight="bold">0</text>
+<text x="330" y="382" font-size="16" fill="#15803d" font-weight="bold">1,000</text>
+<text x="50" y="412" font-size="16" fill="#b91c1c">1,8</text>
+<text x="130" y="412" font-size="16" fill="#b91c1c">1</text>
+<text x="230" y="412" font-size="16" fill="#b91c1c">0</text>
+<text x="330" y="412" font-size="16" fill="#b91c1c">0,500</text>
+<text x="40" y="450" font-size="16" fill="#0f172a">Con 11 grupos la pureza 1,000 no vale nada:</text>
+<text x="40" y="476" font-size="16" fill="#0f172a">crece con el número de grupos.</text>
+<text x="740" y="76" font-size="18" text-anchor="middle" fill="#334155" font-weight="bold">Dos nubes y un puente de 5 puntos</text>
+<line x1="520" y1="92" x2="960" y2="92" stroke="#94a3b8"/>
+<text x="530" y="120" font-size="16" fill="#334155">enlace</text>
+<text x="650" y="120" font-size="16" fill="#334155">tamaños</text>
+<text x="790" y="120" font-size="16" fill="#334155">¿separa las nubes?</text>
+<text x="530" y="160" font-size="16" fill="#b91c1c">simple</text>
+<text x="650" y="160" font-size="16" fill="#b91c1c">1 y 84</text>
+<text x="790" y="160" font-size="16" fill="#b91c1c">no</text>
+<text x="530" y="200" font-size="16" fill="#15803d">completo</text>
+<text x="650" y="200" font-size="16" fill="#15803d">41 y 44</text>
+<text x="790" y="200" font-size="16" fill="#15803d">sí</text>
+<text x="530" y="240" font-size="16" fill="#15803d">promedio</text>
+<text x="650" y="240" font-size="16" fill="#15803d">42 y 43</text>
+<text x="790" y="240" font-size="16" fill="#15803d">sí</text>
+<rect x="520" y="275" width="440" height="200" rx="8" fill="#e0f2fe" stroke="#0369a1"/>
+<text x="535" y="305" font-size="16" fill="#0f172a">El enlace simple une por el par más cercano:</text>
+<text x="535" y="331" font-size="16" fill="#0f172a">el puente conecta las dos nubes paso a paso</text>
+<text x="535" y="357" font-size="16" fill="#0f172a">(efecto cadena) y con k 2 solo aísla un punto</text>
+<text x="535" y="383" font-size="16" fill="#0f172a">suelto. Completo y promedio miran todo el</text>
+<text x="535" y="409" font-size="16" fill="#0f172a">grupo y no se dejan arrastrar por un puente.</text>
+<text x="535" y="445" font-size="16" fill="#0f172a">Pero con anillos, el simple acierta y ellos no.</text>
+<text x="500" y="525" font-size="16" text-anchor="middle" fill="#334155">Ninguna regla es mejor en general: cada una encaja con cierta forma de grupo.</text>
+</svg>

@@ -3,9 +3,9 @@
 
 # 📘 Bloque 85 — Ciencia autónoma supervisada
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 1824 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 1853 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-1824-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-1853-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -117,26 +117,26 @@ En este caso inventado se parte de mil hipótesis candidatas. Cien describen un 
 | [B85-C04 — Agentes críticos](B85-C04.md) | ✅ desarrollada | B77, B80, B98 |
 | [B85-C05 — Registro de experimentos](B85-C05.md) | ✅ desarrollada | B77, B80, B98 |
 | [B85-C06 — Proveniencia](B85-C06.md) | ✅ desarrollada | B77, B80, B98 |
-| [B85-C07 — Resultados nulos](B85-C07.md) | 📝 ficha (por desarrollar) | B77, B80, B98 |
-| [B85-C08 — Replicación](B85-C08.md) | 📝 ficha (por desarrollar) | B77, B80, B98 |
-| [B85-C09 — Publicación](B85-C09.md) | 📝 ficha (por desarrollar) | B77, B80, B98 |
-| [B85-C10 — Gobernanza](B85-C10.md) | 📝 ficha (por desarrollar) | B77, B80, B98 |
-| [B85-C11 — Formulación de hipótesis falsables](B85-C11.md) | 📝 ficha (por desarrollar) | B77, B80, B98 |
-| [B85-C12 — Prerregistro de experimentos](B85-C12.md) | 📝 ficha (por desarrollar) | B77, B80, B98 |
+| [B85-C07 — Resultados nulos](B85-C07.md) | ✅ desarrollada | B77, B80, B98 |
+| [B85-C08 — Replicación](B85-C08.md) | ✅ desarrollada | B77, B80, B98 |
+| [B85-C09 — Publicación](B85-C09.md) | ✅ desarrollada | B77, B80, B98 |
+| [B85-C10 — Gobernanza](B85-C10.md) | ✅ desarrollada | B77, B80, B98 |
+| [B85-C11 — Formulación de hipótesis falsables](B85-C11.md) | ✅ desarrollada | B77, B80, B98 |
+| [B85-C12 — Prerregistro de experimentos](B85-C12.md) | ✅ desarrollada | B77, B80, B98 |
 | [B85-C13 — Diseño y tamaño de muestra](B85-C13.md) | 📝 ficha (por desarrollar) | B77, B80, B98 |
 | [B85-C14 — Agentes proponentes y críticos](B85-C14.md) | 📝 ficha (por desarrollar) | B77, B80, B98 |
-| [B85-C15 — Control de múltiples hipótesis](B85-C15.md) | 📝 ficha (por desarrollar) | B77, B80, B98 |
-| [B85-C16 — Registro de configuraciones](B85-C16.md) | 📝 ficha (por desarrollar) | B77, B80, B98 |
-| [B85-C17 — Linaje de datos y resultados](B85-C17.md) | 📝 ficha (por desarrollar) | B77, B80, B98 |
-| [B85-C18 — Resultados nulos y publicación](B85-C18.md) | 📝 ficha (por desarrollar) | B77, B80, B98 |
-| [B85-C19 — Replicación independiente](B85-C19.md) | 📝 ficha (por desarrollar) | B77, B80, B98 |
+| [B85-C15 — Control de múltiples hipótesis](B85-C15.md) | ✅ desarrollada | B77, B80, B98 |
+| [B85-C16 — Registro de configuraciones](B85-C16.md) | ✅ desarrollada | B77, B80, B98 |
+| [B85-C17 — Linaje de datos y resultados](B85-C17.md) | ✅ desarrollada | B77, B80, B98 |
+| [B85-C18 — Resultados nulos y publicación](B85-C18.md) | ✅ desarrollada | B77, B80, B98 |
+| [B85-C19 — Replicación independiente](B85-C19.md) | ✅ desarrollada | B77, B80, B98 |
 | [B85-C20 — Revisión bibliográfica reproducible](B85-C20.md) | 📝 ficha (por desarrollar) | B77, B80, B98 |
 | [B85-C21 — Auditoría de citas de IA](B85-C21.md) | 📝 ficha (por desarrollar) | B77, B80, B98 |
-| [B85-C22 — Verificación de resultados](B85-C22.md) | 📝 ficha (por desarrollar) | B77, B80, B98 |
-| [B85-C23 — Ética y autoría](B85-C23.md) | 📝 ficha (por desarrollar) | B77, B80, B98 |
-| [B85-C24 — Límites de autonomía](B85-C24.md) | 📝 ficha (por desarrollar) | B77, B80, B98 |
-| [B85-C25 — Gobernanza y aprobación humana](B85-C25.md) | 📝 ficha (por desarrollar) | B77, B80, B98 |
-| [B85-C26 — Informe de reproducibilidad](B85-C26.md) | 📝 ficha (por desarrollar) | B77, B80, B98 |
+| [B85-C22 — Verificación de resultados](B85-C22.md) | ✅ desarrollada | B77, B80, B98 |
+| [B85-C23 — Ética y autoría](B85-C23.md) | ✅ desarrollada | B77, B80, B98 |
+| [B85-C24 — Límites de autonomía](B85-C24.md) | ✅ desarrollada | B77, B80, B98 |
+| [B85-C25 — Gobernanza y aprobación humana](B85-C25.md) | ✅ desarrollada | B77, B80, B98 |
+| [B85-C26 — Informe de reproducibilidad](B85-C26.md) | ✅ desarrollada | B77, B80, B98 |
 <!-- clases:fin -->
 
 Esta tabla la genera un script a partir del manifiesto del currículo. Indica en qué estado real está cada clase. Si no aparece como desarrollada, es una ficha por desarrollar: su tema está revisado y la guía siguiente lo explica, pero la clase como tal está pendiente.

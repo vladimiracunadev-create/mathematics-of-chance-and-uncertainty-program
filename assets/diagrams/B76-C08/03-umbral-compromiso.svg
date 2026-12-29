@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Precisión y recall al mover el umbral</title>
+<desc>Gráfico de líneas con el umbral de 0 a 2,5 en el eje horizontal. La precisión sube de 0,153 a 0,724 y el recall baja de 0,954 a 0,241. Las curvas se cruzan cerca del umbral 1,5, donde la precisión vale 0,472 y el recall 0,586.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Subir el umbral gana precisión y pierde recall</text>
+<line x1="100" y1="460" x2="740" y2="460" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="100" x2="100" y2="460" stroke="#334155" stroke-width="2"/>
+<text x="90" y="106" font-size="14" text-anchor="end" fill="#334155">1,0</text>
+<text x="90" y="286" font-size="14" text-anchor="end" fill="#334155">0,5</text>
+<text x="90" y="464" font-size="14" text-anchor="end" fill="#334155">0</text>
+<line x1="100" y1="100" x2="740" y2="100" stroke="#cbd5e1" stroke-dasharray="6 6"/>
+<text x="100" y="486" font-size="14" text-anchor="middle" fill="#334155">0</text>
+<text x="220" y="486" font-size="14" text-anchor="middle" fill="#334155">0,5</text>
+<text x="340" y="486" font-size="14" text-anchor="middle" fill="#334155">1,0</text>
+<text x="460" y="486" font-size="14" text-anchor="middle" fill="#334155">1,5</text>
+<text x="580" y="486" font-size="14" text-anchor="middle" fill="#334155">2,0</text>
+<text x="700" y="486" font-size="14" text-anchor="middle" fill="#334155">2,5</text>
+<text x="420" y="520" font-size="16" text-anchor="middle" fill="#334155">Umbral de la puntuación</text>
+<polyline points="100,405 220,380 340,334 460,290 580,233 700,199" fill="none" stroke="#0369a1" stroke-width="3"/>
+<polyline points="100,117 220,133 340,162 460,249 580,319 700,373" fill="none" stroke="#ea580c" stroke-width="3"/>
+<circle cx="100" cy="405" r="6" fill="#0369a1"/>
+<circle cx="220" cy="380" r="6" fill="#0369a1"/>
+<circle cx="340" cy="334" r="6" fill="#0369a1"/>
+<circle cx="460" cy="290" r="6" fill="#0369a1"/>
+<circle cx="580" cy="233" r="6" fill="#0369a1"/>
+<circle cx="700" cy="199" r="6" fill="#0369a1"/>
+<circle cx="100" cy="117" r="6" fill="#ea580c"/>
+<circle cx="220" cy="133" r="6" fill="#ea580c"/>
+<circle cx="340" cy="162" r="6" fill="#ea580c"/>
+<circle cx="460" cy="249" r="6" fill="#ea580c"/>
+<circle cx="580" cy="319" r="6" fill="#ea580c"/>
+<circle cx="700" cy="373" r="6" fill="#ea580c"/>
+<text x="714" y="190" font-size="16" fill="#0369a1" font-weight="bold">precisión 0,724</text>
+<text x="714" y="406" font-size="16" fill="#ea580c" font-weight="bold">recall 0,241</text>
+<text x="116" y="428" font-size="16" fill="#0369a1" font-weight="bold">precisión 0,153</text>
+<text x="116" y="110" font-size="16" fill="#ea580c" font-weight="bold">recall 0,954</text>
+<rect x="770" y="230" width="210" height="150" rx="8" fill="#fef3c7" stroke="#b45309"/>
+<text x="785" y="258" font-size="16" fill="#0f172a" font-weight="bold">Mejor F1: 0,523</text>
+<text x="785" y="284" font-size="16" fill="#0f172a">en el umbral 1,5</text>
+<text x="785" y="316" font-size="14" fill="#475569">Con costos distintos por</text>
+<text x="785" y="338" font-size="14" fill="#475569">tipo de error, el mejor</text>
+<text x="785" y="360" font-size="14" fill="#475569">umbral puede ser otro.</text>
+</svg>

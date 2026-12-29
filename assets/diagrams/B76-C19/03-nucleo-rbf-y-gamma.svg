@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Exactitud con núcleo gaussiano según gamma en círculos concéntricos</title>
+<desc>Barras verticales de exactitud en entrenamiento y en prueba para cuatro valores de gamma. Con gamma 0,01 ambas son 0,58. Con 0,5 son 0,842 y 0,868. Con 5 son 0,892 y 0,833. Con 50 son 0,967 y 0,798. Una línea marca 0,537, la exactitud del modelo lineal en prueba.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Gamma grande memoriza el entrenamiento</text>
+<line x1="90" y1="430" x2="700" y2="430" stroke="#334155"/>
+<line x1="90" y1="110" x2="90" y2="430" stroke="#334155"/>
+<text x="80" y="436" font-size="14" text-anchor="end" fill="#334155">0</text>
+<text x="80" y="115" font-size="14" text-anchor="end" fill="#334155">1</text>
+<line x1="90" y1="258" x2="700" y2="258" stroke="#64748b" stroke-dasharray="6 6"/>
+<text x="770" y="273" font-size="14" fill="#334155">0,537 lineal</text>
+<rect x="130" y="244" width="60" height="186" fill="#38bdf8" stroke="#334155"/>
+<rect x="195" y="244" width="60" height="186" fill="#f97316" stroke="#334155"/>
+<text x="162" y="236" font-size="14" text-anchor="middle" fill="#0f172a">0,583</text>
+<text x="227" y="236" font-size="14" text-anchor="middle" fill="#0f172a">0,582</text>
+<text x="195" y="458" font-size="16" text-anchor="middle" fill="#0f172a">gamma 0,01</text>
+<rect x="290" y="160" width="60" height="270" fill="#38bdf8" stroke="#334155"/>
+<rect x="355" y="152" width="60" height="278" fill="#f97316" stroke="#334155"/>
+<text x="320" y="152" font-size="14" text-anchor="middle" fill="#0f172a">0,842</text>
+<text x="385" y="144" font-size="14" text-anchor="middle" fill="#0f172a">0,868</text>
+<text x="355" y="458" font-size="16" text-anchor="middle" fill="#0f172a">gamma 0,5</text>
+<rect x="450" y="145" width="60" height="285" fill="#38bdf8" stroke="#334155"/>
+<rect x="515" y="163" width="60" height="267" fill="#f97316" stroke="#334155"/>
+<text x="480" y="137" font-size="14" text-anchor="middle" fill="#0f172a">0,892</text>
+<text x="545" y="155" font-size="14" text-anchor="middle" fill="#0f172a">0,833</text>
+<text x="515" y="458" font-size="16" text-anchor="middle" fill="#0f172a">gamma 5</text>
+<rect x="590" y="120" width="40" height="310" fill="#38bdf8" stroke="#334155"/>
+<rect x="635" y="175" width="40" height="255" fill="#f97316" stroke="#334155"/>
+<text x="610" y="112" font-size="14" text-anchor="middle" fill="#0f172a">0,967</text>
+<text x="655" y="167" font-size="14" text-anchor="middle" fill="#0f172a">0,798</text>
+<text x="633" y="458" font-size="16" text-anchor="middle" fill="#0f172a">gamma 50</text>
+<rect x="760" y="110" width="210" height="170" rx="8" fill="#e0f2fe" stroke="#0369a1"/>
+<rect x="775" y="130" width="22" height="16" fill="#38bdf8" stroke="#334155"/>
+<text x="805" y="144" font-size="16" fill="#0f172a">entrenamiento</text>
+<rect x="775" y="160" width="22" height="16" fill="#f97316" stroke="#334155"/>
+<text x="805" y="174" font-size="16" fill="#0f172a">prueba</text>
+<text x="775" y="206" font-size="16" fill="#0f172a">La brecha entre las</text>
+<text x="775" y="228" font-size="16" fill="#0f172a">dos barras mide el</text>
+<text x="775" y="250" font-size="16" fill="#0f172a">sobreajuste.</text>
+<rect x="40" y="480" width="920" height="60" rx="8" fill="#e0f2fe" stroke="#0369a1"/>
+<text x="60" y="516" font-size="16" fill="#0f172a">Círculos concéntricos sintéticos (radios 1 y 1,8, ruido 0,35): 120 puntos de entrenamiento y 600 de prueba.</text>
+</svg>
