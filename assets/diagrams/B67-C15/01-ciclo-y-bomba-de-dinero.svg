@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Ciclo de preferencias y bomba de dinero</title>
+<desc>Tres objetos A, B y C unidos por flechas en círculo: se prefiere A a B, B a C y C a A. Cada cambio de objeto cuesta una comisión de 1, de modo que tras diez vueltas de tres cambios la persona vuelve al objeto de partida con 30 unidades menos.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<defs>
+<marker id="p" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker>
+</defs>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Si A gana a B, B gana a C y C gana a A, alguien puede cobrarte cada vuelta</text>
+<rect x="215" y="90" width="130" height="70" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="280" y="135" font-size="28" text-anchor="middle" fill="#0f172a" font-weight="bold">A</text>
+<rect x="60" y="400" width="130" height="70" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="125" y="445" font-size="28" text-anchor="middle" fill="#0f172a" font-weight="bold">B</text>
+<rect x="370" y="400" width="130" height="70" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="435" y="445" font-size="28" text-anchor="middle" fill="#0f172a" font-weight="bold">C</text>
+<line x1="250" y1="162" x2="150" y2="396" stroke="#334155" stroke-width="3" marker-end="url(#p)"/>
+<line x1="192" y1="436" x2="366" y2="436" stroke="#334155" stroke-width="3" marker-end="url(#p)"/>
+<line x1="410" y1="396" x2="310" y2="164" stroke="#334155" stroke-width="3" marker-end="url(#p)"/>
+<text x="50" y="270" font-size="18" fill="#0f172a">A mejor que B</text>
+<text x="280" y="470" font-size="18" text-anchor="middle" fill="#0f172a">B mejor que C</text>
+<text x="440" y="270" font-size="18" fill="#0f172a">C mejor que A</text>
+<rect x="580" y="110" width="380" height="360" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="770" y="146" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">La bomba de dinero</text>
+<text x="600" y="190" font-size="18" fill="#0f172a">1. Tienes C y te ofrecen B:</text>
+<text x="600" y="216" font-size="18" fill="#0f172a">prefieres B, pagas 1.</text>
+<text x="600" y="256" font-size="18" fill="#0f172a">2. Tienes B y te ofrecen A:</text>
+<text x="600" y="282" font-size="18" fill="#0f172a">prefieres A, pagas 1.</text>
+<text x="600" y="322" font-size="18" fill="#0f172a">3. Tienes A y te ofrecen C:</text>
+<text x="600" y="348" font-size="18" fill="#0f172a">prefieres C, pagas 1.</text>
+<text x="600" y="392" font-size="18" fill="#7f1d1d" font-weight="bold">Vuelves a C con 3 menos.</text>
+<text x="600" y="424" font-size="18" fill="#7f1d1d" font-weight="bold">Tras 10 vueltas: −30.</text>
+<text x="600" y="454" font-size="16" fill="#334155">Datos sintéticos de ilustración.</text>
+</svg>

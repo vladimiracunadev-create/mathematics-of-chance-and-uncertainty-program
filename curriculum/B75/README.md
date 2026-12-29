@@ -3,9 +3,9 @@
 
 # 📘 Bloque 75 — Interfaces educativas
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 1603 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 1627 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-1603-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-1627-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -121,20 +121,20 @@ Fíjate en que el índice se prepara una vez, antes de que nadie busque. Despué
 <!-- clases:inicio -->
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
-| [B75-C01 — HTML](B75-C01.md) | 📝 ficha (por desarrollar) | B71 |
-| [B75-C02 — CSS](B75-C02.md) | 📝 ficha (por desarrollar) | B71 |
-| [B75-C03 — JavaScript](B75-C03.md) | 📝 ficha (por desarrollar) | B71 |
+| [B75-C01 — HTML](B75-C01.md) | ✅ desarrollada | B71 |
+| [B75-C02 — CSS](B75-C02.md) | ✅ desarrollada | B71 |
+| [B75-C03 — JavaScript](B75-C03.md) | ✅ desarrollada | B71 |
 | [B75-C04 — Accesibilidad](B75-C04.md) | 📝 ficha (por desarrollar) | B71 |
 | [B75-C05 — Diseño responsive](B75-C05.md) | 📝 ficha (por desarrollar) | B71 |
 | [B75-C06 — Búsqueda](B75-C06.md) | 📝 ficha (por desarrollar) | B71 |
-| [B75-C07 — Offline](B75-C07.md) | 📝 ficha (por desarrollar) | B71 |
-| [B75-C08 — Visualizaciones](B75-C08.md) | 📝 ficha (por desarrollar) | B71 |
+| [B75-C07 — Offline](B75-C07.md) | ✅ desarrollada | B71 |
+| [B75-C08 — Visualizaciones](B75-C08.md) | ✅ desarrollada | B71 |
 | [B75-C09 — Internacionalización](B75-C09.md) | 📝 ficha (por desarrollar) | B71 |
 | [B75-C10 — Evaluación de usabilidad](B75-C10.md) | 📝 ficha (por desarrollar) | B71 |
 | [B75-C11 — Arquitectura de información](B75-C11.md) | 📝 ficha (por desarrollar) | B71 |
 | [B75-C12 — Navegación curricular y prerrequisitos](B75-C12.md) | 📝 ficha (por desarrollar) | B71 |
-| [B75-C13 — Búsqueda local e índices](B75-C13.md) | 📝 ficha (por desarrollar) | B71 |
-| [B75-C14 — Markdown y fórmulas accesibles](B75-C14.md) | 📝 ficha (por desarrollar) | B71 |
+| [B75-C13 — Búsqueda local e índices](B75-C13.md) | ✅ desarrollada | B71 |
+| [B75-C14 — Markdown y fórmulas accesibles](B75-C14.md) | ✅ desarrollada | B71 |
 | [B75-C15 — SVG con textos alternativos](B75-C15.md) | 📝 ficha (por desarrollar) | B71 |
 | [B75-C16 — Contraste y modo oscuro](B75-C16.md) | 📝 ficha (por desarrollar) | B71 |
 | [B75-C17 — Diseño mobile-first](B75-C17.md) | 📝 ficha (por desarrollar) | B71 |

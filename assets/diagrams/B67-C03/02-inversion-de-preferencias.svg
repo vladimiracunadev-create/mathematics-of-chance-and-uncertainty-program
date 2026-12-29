@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Inversión de preferencias con descuento hiperbólico</title>
+<desc>Valor presente de 100 recibidos a los t meses (curva roja) y de 110 recibidos un mes después (curva azul) con descuento hiperbólico k 0,25. En t = 0 la roja vale 100 y la azul 88, gana esperar menos. Se cruzan en t = 6 con valor 40. Para t mayor que 6 la azul supera a la roja y se prefiere esperar un mes más.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">100 en t meses frente a 110 en t + 1 meses</text>
+<line x1="100" y1="480" x2="900" y2="480" stroke="#475569" stroke-width="2"/>
+<line x1="100" y1="80" x2="100" y2="480" stroke="#475569" stroke-width="2"/>
+<text x="90" y="85" font-size="16" text-anchor="end" fill="#0f172a">100</text>
+<text x="90" y="285" font-size="16" text-anchor="end" fill="#0f172a">50</text>
+<text x="90" y="485" font-size="16" text-anchor="end" fill="#0f172a">0</text>
+<text x="100" y="505" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<text x="500" y="505" font-size="16" text-anchor="middle" fill="#0f172a">12</text>
+<text x="900" y="505" font-size="16" text-anchor="middle" fill="#0f172a">24</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#0f172a">t: meses hasta recibir el pago menor</text>
+<polyline points="100,80 167,213 233,280 300,320 367,347 433,366 500,380 567,391 633,400 700,407 767,413 833,418 900,423" fill="none" stroke="#dc2626" stroke-width="4"/>
+<polyline points="100,128 167,229 233,284 300,320 367,345 433,363 500,376 567,387 633,396 700,403 767,410 833,415 900,419" fill="none" stroke="#2563eb" stroke-width="4"/>
+<line x1="300" y1="320" x2="300" y2="480" stroke="#92400e" stroke-width="2" stroke-dasharray="6 6"/>
+<circle cx="300" cy="320" r="8" fill="#f59e0b" stroke="#92400e" stroke-width="2"/>
+<text x="312" y="300" font-size="16" fill="#92400e">Se cruzan en t = 6 (valor 40)</text>
+<text x="112" y="68" font-size="16" fill="#7f1d1d">t = 0: 100 contra 88</text>
+<rect x="540" y="110" width="390" height="120" rx="8" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<line x1="560" y1="140" x2="600" y2="140" stroke="#dc2626" stroke-width="4"/>
+<text x="610" y="146" font-size="16" fill="#0f172a">Valor de 100 en t meses</text>
+<line x1="560" y1="170" x2="600" y2="170" stroke="#2563eb" stroke-width="4"/>
+<text x="610" y="176" font-size="16" fill="#0f172a">Valor de 110 en t + 1 meses</text>
+<text x="560" y="206" font-size="16" fill="#334155">Antes de t = 6 gana la roja; después, la azul.</text>
+</svg>

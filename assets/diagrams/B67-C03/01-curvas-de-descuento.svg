@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Tres curvas de descuento en 24 meses</title>
+<desc>Factor de descuento en función del plazo en meses, de 0 a 24. La curva exponencial con delta 0,95 por mes baja de forma constante y llega a 0,292. La hiperbólica con k 0,25 cae muy rápido al principio y llega a 0,143. La cuasi-hiperbólica con beta 0,7 y delta 0,99 cae de golpe de 1 a 0,693 y luego baja despacio hasta 0,550.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cuánto vale hoy un euro futuro según el modelo</text>
+<line x1="100" y1="480" x2="900" y2="480" stroke="#475569" stroke-width="2"/>
+<line x1="100" y1="80" x2="100" y2="480" stroke="#475569" stroke-width="2"/>
+<line x1="100" y1="280" x2="900" y2="280" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="6 6"/>
+<text x="90" y="85" font-size="16" text-anchor="end" fill="#0f172a">1,0</text>
+<text x="90" y="285" font-size="16" text-anchor="end" fill="#0f172a">0,5</text>
+<text x="90" y="485" font-size="16" text-anchor="end" fill="#0f172a">0</text>
+<text x="100" y="505" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<text x="500" y="505" font-size="16" text-anchor="middle" fill="#0f172a">12</text>
+<text x="900" y="505" font-size="16" text-anchor="middle" fill="#0f172a">24</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#0f172a">Plazo en meses</text>
+<polyline points="100,80 167,119 233,154 300,186 367,215 433,241 500,264 567,285 633,304 700,321 767,337 833,351 900,363" fill="none" stroke="#2563eb" stroke-width="4"/>
+<polyline points="100,80 167,213 233,280 300,320 367,347 433,366 500,380 567,391 633,400 700,407 767,413 833,418 900,423" fill="none" stroke="#dc2626" stroke-width="4"/>
+<polyline points="100,80 167,206 233,211 300,216 367,222 433,227 500,232 567,237 633,242 700,246 767,251 833,256 900,260" fill="none" stroke="#16a34a" stroke-width="4"/>
+<rect x="560" y="95" width="370" height="115" rx="8" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<line x1="580" y1="125" x2="620" y2="125" stroke="#2563eb" stroke-width="4"/>
+<text x="630" y="131" font-size="16" fill="#0f172a">Exponencial, 0,95 por mes</text>
+<line x1="580" y1="155" x2="620" y2="155" stroke="#dc2626" stroke-width="4"/>
+<text x="630" y="161" font-size="16" fill="#0f172a">Hiperbólica, k = 0,25</text>
+<line x1="580" y1="185" x2="620" y2="185" stroke="#16a34a" stroke-width="4"/>
+<text x="630" y="191" font-size="16" fill="#0f172a">Cuasi-hiperbólica, 0,7 y 0,99</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Geometría de la regla de cambio con aversión a las pérdidas</title>
+<desc>Cuadrado de ventajas de B (eje vertical) y de A (eje horizontal), de 0 a 40. La recta g igual a l separa quienes prefieren B en abstracto. Con lambda 2, quien parte de A cambia si g supera 2l, un triángulo de un cuarto del área. Quien parte de B cambia si l supera 2g, otro cuarto. Entre ambas queda la zona de inercia, la mitad del área.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Lo que se deja pesa el doble: la zona de inercia</text>
+<polygon points="100,500 100,100 300,100" fill="#bfdbfe"/>
+<polygon points="100,500 500,500 500,300" fill="#fde68a"/>
+<polygon points="100,500 300,100 500,100 500,300" fill="#e2e8f0"/>
+<rect x="100" y="100" width="400" height="400" fill="none" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="500" x2="500" y2="100" stroke="#0f172a" stroke-width="3"/>
+<line x1="100" y1="500" x2="300" y2="100" stroke="#2563eb" stroke-width="3"/>
+<line x1="100" y1="500" x2="500" y2="300" stroke="#d97706" stroke-width="3"/>
+<text x="110" y="135" font-size="16" fill="#1e3a8a" font-weight="bold">Cambia a B desde A</text>
+<text x="110" y="158" font-size="16" fill="#1e3a8a">área 0,25</text>
+<text x="490" y="455" font-size="16" text-anchor="end" fill="#92400e" font-weight="bold">Cambia a A desde B</text>
+<text x="490" y="478" font-size="16" text-anchor="end" fill="#92400e">área 0,25</text>
+<text x="312" y="205" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Zona de</text>
+<text x="312" y="228" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">inercia 0,50</text>
+<text x="300" y="530" font-size="16" text-anchor="middle" fill="#334155">l: ventajas de A que se dejan al irse (0 a 40)</text>
+<text x="70" y="300" font-size="16" text-anchor="middle" fill="#334155" transform="rotate(-90 70 300)">g: ventajas de B que se ganan (0 a 40)</text>
+<line x1="560" y1="130" x2="600" y2="130" stroke="#0f172a" stroke-width="4"/>
+<text x="612" y="136" font-size="18" fill="#0f172a">g = l: elección activa, mitad y mitad</text>
+<line x1="560" y1="190" x2="600" y2="190" stroke="#2563eb" stroke-width="4"/>
+<text x="612" y="196" font-size="18" fill="#0f172a">g = 2l: desde A cambia quien esté encima</text>
+<line x1="560" y1="250" x2="600" y2="250" stroke="#d97706" stroke-width="4"/>
+<text x="612" y="256" font-size="18" fill="#0f172a">l = 2g: desde B cambia quien esté debajo</text>
+<rect x="560" y="300" width="400" height="150" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="580" y="336" font-size="18" fill="#0f172a">Con aversión λ y sin coste de cambiar:</text>
+<text x="580" y="370" font-size="18" fill="#0f172a">proporción que cambia = 1 / (2λ)</text>
+<text x="580" y="404" font-size="18" fill="#0f172a">brecha entre defectos = 1 − 1/λ</text>
+<text x="580" y="438" font-size="18" fill="#0f172a">λ = 1: 0   λ = 2: 0,5   λ = 3: 0,667</text>
+</svg>

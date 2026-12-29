@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Función de ponderación de probabilidades</title>
+<desc>Curva en forma de S invertida que sobrepondera las probabilidades pequeñas y subpondera las grandes, comparada con la diagonal que representa el peso igual a la probabilidad. Se marcan w(0,01) = 0,055 y w(0,95) = 0,793.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Ponderación: lo raro pesa de más, lo casi seguro pesa de menos</text>
+<rect x="300" y="100" width="400" height="400" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<line x1="300" y1="500" x2="700" y2="100" stroke="#64748b" stroke-width="2" stroke-dasharray="8 6"/>
+<polyline points="300,500 304,478 316,453 328,438 340,425 352,415 364,406 376,398 388,391 400,384 412,377 424,371 436,364 448,358 460,352 472,346 484,340 496,334 508,328 520,321 532,315 544,308 556,301 568,294 580,286 592,278 604,270 616,260 628,250 640,239 652,225 664,210 676,190 688,164 700,100" fill="none" stroke="#2563eb" stroke-width="4"/>
+<polyline points="300,500 304,484 316,461 328,445 340,432 352,420 364,410 376,400 388,391 400,383 412,374 424,366 436,359 448,351 460,343 472,336 484,328 496,321 508,313 520,306 532,298 544,290 556,282 568,274 580,265 592,256 604,246 616,236 628,225 640,213 652,200 664,185 676,167 688,144 700,100" fill="none" stroke="#dc2626" stroke-width="3"/>
+<circle cx="304" cy="478" r="6" fill="#2563eb"/>
+<text x="290" y="470" text-anchor="end" font-size="16" fill="#1e3a8a">p = 0,01: peso 0,055</text>
+<circle cx="680" cy="183" r="6" fill="#2563eb"/>
+<text x="715" y="205" font-size="16" fill="#1e3a8a">p = 0,95: peso 0,793</text>
+<text x="300" y="525" font-size="16" fill="#0f172a">0</text>
+<text x="700" y="525" font-size="16" text-anchor="end" fill="#0f172a">1</text>
+<text x="500" y="548" font-size="16" text-anchor="middle" fill="#0f172a">Probabilidad p</text>
+<text x="290" y="505" font-size="16" text-anchor="end" fill="#0f172a">0</text>
+<text x="290" y="110" font-size="16" text-anchor="end" fill="#0f172a">1</text>
+<text x="290" y="300" font-size="16" text-anchor="end" fill="#0f172a">Peso</text>
+<text x="715" y="330" font-size="16" fill="#1e3a8a">Azul: ganancias (0,61)</text>
+<text x="715" y="355" font-size="16" fill="#7f1d1d">Rojo: pérdidas (0,69)</text>
+<text x="715" y="380" font-size="16" fill="#334155">Gris: peso = p</text>
+</svg>

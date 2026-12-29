@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Funciones de peso de probabilidades frente a la diagonal</title>
+<desc>Tres curvas w de p sobre el cuadrado de cero a uno: ganancias de Tversky y Kahneman con gamma 0,61, pérdidas con gamma 0,69 y Prelec con alfa 0,65. Todas están por encima de la diagonal para probabilidades pequeñas y por debajo para probabilidades grandes. Para ganancias, w de 0,01 vale 0,055 y w de 0,99 vale 0,912.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Lo improbable pesa de más y lo casi seguro pesa de menos</text>
+<line x1="100" y1="480" x2="540" y2="480" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="80" x2="100" y2="480" stroke="#334155" stroke-width="2"/>
+<line x1="540" y1="80" x2="540" y2="480" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="100" y1="80" x2="540" y2="80" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="100" y1="480" x2="540" y2="80" stroke="#64748b" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="90" y="486" font-size="16" text-anchor="end" fill="#475569">0</text>
+<text x="90" y="286" font-size="16" text-anchor="end" fill="#475569">0,5</text>
+<text x="90" y="86" font-size="16" text-anchor="end" fill="#475569">1</text>
+<text x="100" y="508" font-size="16" text-anchor="middle" fill="#475569">0</text>
+<text x="320" y="508" font-size="16" text-anchor="middle" fill="#475569">0,5</text>
+<text x="540" y="508" font-size="16" text-anchor="middle" fill="#475569">1</text>
+<text x="320" y="540" font-size="18" text-anchor="middle" fill="#0f172a">Probabilidad p</text>
+<text x="38" y="285" font-size="18" text-anchor="middle" fill="#0f172a" transform="rotate(-90 38 285)">Peso w(p)</text>
+<polyline points="100,480 100,474 104,457 113,439 122,427 144,405 166,389 188,375 232,352 276,331 320,311 364,290 408,266 452,237 496,195 518,162 526,143 535,115 539,89 540,80" fill="none" stroke="#2563eb" stroke-width="4"/>
+<polyline points="100,480 100,476 104,464 113,447 122,435 144,411 166,393 188,377 232,348 276,323 320,298 364,272 408,244 452,212 496,170 518,140 526,124 535,101 539,84 540,80" fill="none" stroke="#16a34a" stroke-width="4"/>
+<polyline points="100,480 100,468 104,453 113,438 122,428 144,408 166,392 188,377 232,350 276,324 320,298 364,270 408,240 452,205 496,162 518,134 526,119 535,99 539,84 540,80" fill="none" stroke="#dc2626" stroke-width="3" stroke-dasharray="3 5"/>
+<rect x="600" y="100" width="370" height="60" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="785" y="126" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Ganancias, gamma 0,61</text>
+<text x="785" y="148" font-size="16" text-anchor="middle" fill="#0f172a">w(0,01) = 0,055 y w(0,99) = 0,912</text>
+<rect x="600" y="180" width="370" height="60" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="785" y="206" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Pérdidas, gamma 0,69</text>
+<text x="785" y="228" font-size="16" text-anchor="middle" fill="#0f172a">w(0,01) = 0,040 y w(0,99) = 0,945</text>
+<rect x="600" y="260" width="370" height="60" rx="8" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<text x="785" y="286" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Prelec, alfa 0,65</text>
+<text x="785" y="308" font-size="16" text-anchor="middle" fill="#0f172a">w(0,01) = 0,067 y w(0,99) = 0,951</text>
+<text x="600" y="360" font-size="16" fill="#0f172a">Punto donde la curva cruza la diagonal:</text>
+<text x="600" y="386" font-size="16" fill="#0f172a">0,339 en ganancias, 0,378 en pérdidas</text>
+<text x="600" y="412" font-size="16" fill="#0f172a">y 0,368 en Prelec.</text>
+<text x="600" y="450" font-size="16" fill="#475569">Discontinua larga: w(p) = p</text>
+</svg>

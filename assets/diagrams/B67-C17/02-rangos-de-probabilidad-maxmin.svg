@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Rango de valor de cada apuesta y valor del peor caso</title>
+<desc>Para cada apuesta A, B, C y D se muestra el intervalo de su valor esperado cuando k varía entre 0 y 60. A vale 33,3 siempre; B va de 0 a 66,7; C va de 33,3 a 100; D vale 66,7 siempre. Con la regla del peor caso, A supera a B y D supera a C.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Valor esperado de cada apuesta según k (de 0 a 60)</text>
+<line x1="100" y1="480" x2="920" y2="480" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="100" x2="100" y2="480" stroke="#334155" stroke-width="2"/>
+<text x="92" y="486" font-size="16" text-anchor="end" fill="#334155">0</text>
+<text x="92" y="360" font-size="16" text-anchor="end" fill="#334155">33,3</text>
+<text x="92" y="240" font-size="16" text-anchor="end" fill="#334155">66,7</text>
+<text x="92" y="116" font-size="16" text-anchor="end" fill="#334155">100</text>
+<line x1="100" y1="360" x2="920" y2="360" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="4 4"/>
+<line x1="100" y1="240" x2="920" y2="240" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="4 4"/>
+<rect x="165" y="357" width="70" height="6" fill="#1d4ed8"/>
+<rect x="365" y="240" width="70" height="240" fill="#fed7aa" stroke="#ea580c" stroke-width="2"/>
+<rect x="565" y="120" width="70" height="240" fill="#fed7aa" stroke="#ea580c" stroke-width="2"/>
+<rect x="765" y="237" width="70" height="6" fill="#1d4ed8"/>
+<text x="200" y="520" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">A</text>
+<text x="400" y="520" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">B</text>
+<text x="600" y="520" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">C</text>
+<text x="800" y="520" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">D</text>
+<text x="200" y="338" font-size="16" text-anchor="middle" fill="#0f172a">siempre 33,3</text>
+<text x="400" y="222" font-size="16" text-anchor="middle" fill="#0f172a">de 0 a 66,7</text>
+<text x="600" y="102" font-size="16" text-anchor="middle" fill="#0f172a">de 33,3 a 100</text>
+<text x="800" y="218" font-size="16" text-anchor="middle" fill="#0f172a">siempre 66,7</text>
+<text x="500" y="400" font-size="16" text-anchor="middle" fill="#7c2d12">peor caso: 0</text>
+<text x="600" y="400" font-size="16" text-anchor="middle" fill="#7c2d12">peor caso: 33,3</text>
+<text x="200" y="400" font-size="16" text-anchor="middle" fill="#1e3a8a">peor caso: 33,3</text>
+<text x="800" y="400" font-size="16" text-anchor="middle" fill="#1e3a8a">peor caso: 66,7</text>
+<text x="500" y="548" font-size="16" text-anchor="middle" fill="#334155">Peor caso: A (33,3) supera a B (0) y D (66,7) supera a C (33,3). Premio de 100 en cada apuesta.</text>
+</svg>

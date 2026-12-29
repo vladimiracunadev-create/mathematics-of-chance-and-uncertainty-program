@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Curvas de demanda y oferta con y sin efecto dotación</title>
+<desc>Curva de demanda decreciente de 8 a 2 para 22 compradores. La oferta sin efecto dotación va de 2 a 8 y corta a la demanda en 11 tazas. La oferta con lambda 2,25 va de 4,5 a 18 y corta a la demanda en unas 4 tazas, con precio cercano a 6,9.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">El efecto dotación desplaza la oferta hacia arriba</text>
+<line x1="100" y1="480" x2="900" y2="480" stroke="#475569" stroke-width="2"/>
+<line x1="100" y1="80" x2="100" y2="480" stroke="#475569" stroke-width="2"/>
+<text x="500" y="525" font-size="16" text-anchor="middle" fill="#0f172a">Número de tazas intercambiadas (0 a 22)</text>
+<text x="110" y="72" font-size="16" fill="#0f172a">Precio (euros)</text>
+<text x="90" y="485" font-size="16" text-anchor="end" fill="#0f172a">0</text>
+<text x="90" y="285" font-size="16" text-anchor="end" fill="#0f172a">10</text>
+<text x="90" y="125" font-size="16" text-anchor="end" fill="#0f172a">18</text>
+<text x="100" y="502" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<text x="500" y="502" font-size="16" text-anchor="middle" fill="#0f172a">11</text>
+<text x="900" y="502" font-size="16" text-anchor="middle" fill="#0f172a">22</text>
+<line x1="100" y1="320" x2="900" y2="440" stroke="#2563eb" stroke-width="4"/>
+<line x1="100" y1="440" x2="900" y2="320" stroke="#16a34a" stroke-width="4"/>
+<line x1="100" y1="390" x2="900" y2="120" stroke="#dc2626" stroke-width="4"/>
+<circle cx="500" cy="380" r="9" fill="#16a34a"/>
+<circle cx="244" cy="342" r="9" fill="#dc2626"/>
+<line x1="500" y1="380" x2="500" y2="480" stroke="#16a34a" stroke-width="2" stroke-dasharray="6 6"/>
+<line x1="244" y1="342" x2="244" y2="480" stroke="#dc2626" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="515" y="372" font-size="16" fill="#166534">Sin dotación: 11 tazas</text>
+<text x="256" y="335" font-size="16" fill="#7f1d1d">Con dotación: unas 4 tazas</text>
+<rect x="590" y="90" width="320" height="120" rx="8" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<line x1="605" y1="120" x2="645" y2="120" stroke="#2563eb" stroke-width="4"/>
+<text x="655" y="126" font-size="16" fill="#0f172a">Demanda de los 22 compradores</text>
+<line x1="605" y1="150" x2="645" y2="150" stroke="#16a34a" stroke-width="4"/>
+<text x="655" y="156" font-size="16" fill="#0f172a">Oferta sin efecto (λ = 1)</text>
+<line x1="605" y1="180" x2="645" y2="180" stroke="#dc2626" stroke-width="4"/>
+<text x="655" y="186" font-size="16" fill="#0f172a">Oferta con efecto (λ = 2,25)</text>
+</svg>

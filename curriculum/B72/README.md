@@ -3,9 +3,9 @@
 
 # 📘 Bloque 72 — Datos e ingeniería
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 1603 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 1627 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-1603-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-1627-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -143,7 +143,7 @@ Debajo de la tubería la figura muestra cuatro prácticas que no pertenecen a un
 | [B72-C15 — Formatos columnares](B72-C15.md) | ✅ desarrollada | B21, B71 |
 | [B72-C16 — Ingesta por lotes](B72-C16.md) | ✅ desarrollada | B21, B71 |
 | [B72-C17 — Ingesta incremental](B72-C17.md) | ✅ desarrollada | B21, B71 |
-| [B72-C18 — Particionamiento y almacenamiento](B72-C18.md) | 📝 ficha (por desarrollar) | B21, B71 |
+| [B72-C18 — Particionamiento y almacenamiento](B72-C18.md) | ✅ desarrollada | B21, B71 |
 | [B72-C19 — Contratos de datos](B72-C19.md) | ✅ desarrollada | B21, B71 |
 | [B72-C20 — Pruebas de calidad](B72-C20.md) | ✅ desarrollada | B21, B71 |
 | [B72-C21 — Datos faltantes y duplicados](B72-C21.md) | ✅ desarrollada | B21, B71 |
