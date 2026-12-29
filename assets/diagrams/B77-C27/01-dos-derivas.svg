@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Dos derivas: de covariables y de concepto, vistas con PSI y con AUC</title>
+<desc>Dos paneles de líneas sobre 24 semanas con deriva desde la semana 13. A la izquierda, el PSI de la entrada: en la deriva de covariables sube de 0,034 a 3,577 en la semana 24; en la de concepto se queda cerca de 0,02. A la derecha, el AUC del modelo: en covariables baja de 0,795 a 0,702; en concepto cae a 0,627 en la semana 13 y a 0,524 en la 20.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Vigilar las entradas no ve todos los cambios</text>
+<text x="260" y="85" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">PSI de la variable de entrada</text>
+<text x="740" y="85" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">AUC del modelo</text>
+<line x1="70" y1="400" x2="450" y2="400" stroke="#334155" stroke-width="2"/>
+<line x1="70" y1="120" x2="70" y2="400" stroke="#334155" stroke-width="2"/>
+<line x1="70" y1="383" x2="450" y2="383" stroke="#b91c1c" stroke-dasharray="6 6"/>
+<text x="458" y="378" font-size="14" fill="#b91c1c">0,25</text>
+<text x="60" y="406" font-size="14" text-anchor="end" fill="#0f172a">0</text>
+<text x="60" y="140" font-size="14" text-anchor="end" fill="#0f172a">4</text>
+<polyline points="70,398 252,395 268,398 318,379 384,277 450,158" fill="none" stroke="#f97316" stroke-width="4"/>
+<polyline points="70,398 252,395 268,399 318,399 384,399 450,397" fill="none" stroke="#0369a1" stroke-width="4"/>
+<line x1="268" y1="110" x2="268" y2="400" stroke="#0f172a" stroke-dasharray="4 6"/>
+<text x="274" y="125" font-size="14" fill="#0f172a">semana 13</text>
+<text x="70" y="425" font-size="14" fill="#0f172a">sem. 1</text>
+<text x="450" y="425" font-size="14" text-anchor="end" fill="#0f172a">sem. 24</text>
+<line x1="550" y1="400" x2="930" y2="400" stroke="#334155" stroke-width="2"/>
+<line x1="550" y1="120" x2="550" y2="400" stroke="#334155" stroke-width="2"/>
+<text x="540" y="406" font-size="14" text-anchor="end" fill="#0f172a">0,5</text>
+<text x="540" y="140" font-size="14" text-anchor="end" fill="#0f172a">0,85</text>
+<line x1="550" y1="246" x2="930" y2="246" stroke="#94a3b8" stroke-dasharray="6 6"/>
+<text x="540" y="252" font-size="14" text-anchor="end" fill="#0f172a">0,70</text>
+<polyline points="550,173 732,187 748,195 798,202 864,234 930,244" fill="none" stroke="#f97316" stroke-width="4"/>
+<polyline points="550,173 732,187 748,303 798,359 864,382 930,331" fill="none" stroke="#0369a1" stroke-width="4"/>
+<line x1="748" y1="110" x2="748" y2="400" stroke="#0f172a" stroke-dasharray="4 6"/>
+<text x="754" y="125" font-size="14" fill="#0f172a">semana 13</text>
+<text x="550" y="425" font-size="14" fill="#0f172a">sem. 1</text>
+<text x="930" y="425" font-size="14" text-anchor="end" fill="#0f172a">sem. 24</text>
+<rect x="60" y="448" width="22" height="14" fill="#f97316"/>
+<text x="90" y="460" font-size="16" fill="#0f172a">deriva de covariables: la entrada se desplaza, el modelo sigue bien</text>
+<rect x="60" y="480" width="22" height="14" fill="#0369a1"/>
+<text x="90" y="492" font-size="16" fill="#0f172a">deriva de concepto: la entrada no cambia, la relación sí</text>
+<text x="60" y="525" font-size="16" fill="#334155">Semanas dibujadas: 1, 12, 13, 16, 20 y 24 (lotes de 300 casos; el PSI usa 10 cajas).</text>
+</svg>

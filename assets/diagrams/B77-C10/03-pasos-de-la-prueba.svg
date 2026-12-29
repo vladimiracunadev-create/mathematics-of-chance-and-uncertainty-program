@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Los cuatro pasos de una prueba de permutación para un clasificador</title>
+<desc>Diagrama de flujo: calcular el estadístico observado, barajar etiquetas, repetir el procedimiento completo, y contar permutaciones extremas para obtener el valor p con la corrección más uno.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Prueba de permutación para un clasificador</text>
+<rect x="60" y="90" width="400" height="110" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="260" y="125" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">1. Estadístico observado</text>
+<text x="260" y="155" font-size="16" text-anchor="middle" fill="#0f172a">Exactitud de validación cruzada</text>
+<text x="260" y="180" font-size="16" text-anchor="middle" fill="#0f172a">con las etiquetas reales: T</text>
+<rect x="540" y="90" width="400" height="110" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="740" y="125" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">2. Barajar etiquetas</text>
+<text x="740" y="155" font-size="16" text-anchor="middle" fill="#0f172a">Las entradas no se tocan;</text>
+<text x="740" y="180" font-size="16" text-anchor="middle" fill="#0f172a">se reasignan las etiquetas</text>
+<rect x="540" y="260" width="400" height="140" fill="#fbcfe8" stroke="#334155" stroke-width="2"/>
+<text x="740" y="295" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">3. Procedimiento completo</text>
+<text x="740" y="325" font-size="16" text-anchor="middle" fill="#0f172a">Selección, escalado, ajuste y</text>
+<text x="740" y="350" font-size="16" text-anchor="middle" fill="#0f172a">validación cruzada de nuevo;</text>
+<text x="740" y="375" font-size="16" text-anchor="middle" fill="#0f172a">se anota la exactitud T*</text>
+<rect x="60" y="260" width="400" height="140" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="260" y="295" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">4. Contar y concluir</text>
+<text x="260" y="325" font-size="16" text-anchor="middle" fill="#0f172a">K = número de T* mayores o</text>
+<text x="260" y="350" font-size="16" text-anchor="middle" fill="#0f172a">iguales que T, tras R vueltas</text>
+<text x="260" y="375" font-size="16" text-anchor="middle" fill="#0f172a">p = (K + 1) / (R + 1)</text>
+<line x1="460" y1="145" x2="540" y2="145" stroke="#334155" stroke-width="3"/>
+<line x1="740" y1="200" x2="740" y2="260" stroke="#334155" stroke-width="3"/>
+<line x1="540" y1="330" x2="460" y2="330" stroke="#334155" stroke-width="3"/>
+<text x="740" y="237" font-size="16" text-anchor="middle" fill="#475569">repetir R veces</text>
+<rect x="60" y="440" width="880" height="85" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="472" font-size="18" text-anchor="middle" fill="#0f172a">Si la selección de columnas no se repite en el paso 3, la nula queda demasiado estrecha</text>
+<text x="500" y="503" font-size="18" text-anchor="middle" fill="#0f172a">y el valor p sale optimista: se permuta el procedimiento entero, no solo el modelo</text>
+</svg>

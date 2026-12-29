@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Descomposición del error cuadrático medio en sesgo al cuadrado y varianza</title>
+<desc>Dos barras apiladas. La señal exacta tiene error cuadrático medio 61,194, con sesgo al cuadrado 0,021 y varianza del error 61,173. La señal sin fin de semana tiene 102,488, con sesgo al cuadrado 10,751 y varianza 91,737.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">MSE = sesgo al cuadrado + varianza del error</text>
+<line x1="250" y1="110" x2="250" y2="400" stroke="#334155" stroke-width="2"/>
+<text x="30" y="200" font-size="18" fill="#0f172a">señal exacta</text>
+<text x="30" y="330" font-size="18" fill="#0f172a">sin fin de semana</text>
+<rect x="250" y="160" width="245" height="60" fill="#93c5fd" stroke="#334155" stroke-width="2"/>
+<rect x="250" y="290" width="43" height="60" fill="#fca5a5" stroke="#334155" stroke-width="2"/>
+<rect x="293" y="290" width="367" height="60" fill="#93c5fd" stroke="#334155" stroke-width="2"/>
+<text x="510" y="198" font-size="16" fill="#0f172a">61,194</text>
+<text x="675" y="328" font-size="16" fill="#0f172a">102,488</text>
+<text x="271" y="278" font-size="14" text-anchor="middle" fill="#0f172a">10,751</text>
+<text x="520" y="540" font-size="14" fill="#475569">escala: 4 píxeles por unidad de MSE</text>
+<rect x="100" y="400" width="360" height="130" rx="10" fill="#fee2e2" stroke="#334155" stroke-width="2"/>
+<text x="280" y="432" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Rojo: sesgo al cuadrado</text>
+<text x="280" y="462" font-size="16" text-anchor="middle" fill="#0f172a">Se corrige restando una</text>
+<text x="280" y="487" font-size="16" text-anchor="middle" fill="#0f172a">constante: el modelo se queda</text>
+<text x="280" y="512" font-size="16" text-anchor="middle" fill="#0f172a">corto 3,279 en promedio.</text>
+<rect x="500" y="400" width="430" height="100" rx="10" fill="#dbeafe" stroke="#334155" stroke-width="2"/>
+<text x="715" y="432" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Azul: varianza del error</text>
+<text x="715" y="462" font-size="16" text-anchor="middle" fill="#0f172a">Dispersión de los errores en</text>
+<text x="715" y="487" font-size="16" text-anchor="middle" fill="#0f172a">torno a su promedio.</text>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Error de calibración antes y después de recalibrar con la primera mitad</title>
+<desc>Barras del error de calibración esperado en la segunda mitad de los datos. El sobreconfiado baja de 0,1468 a 0,0364 y el tímido de 0,1186 a 0,0244, tras ajustar un mapa por cajas con la primera mitad. El Brier mejora de 0,2231 a 0,2037 y de 0,2247 a 0,2112.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Recalibrar con una mitad y medir con la otra</text>
+<line x1="100" y1="470" x2="600" y2="470" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="470" x2="100" y2="110" stroke="#334155" stroke-width="2"/>
+<text x="44" y="290" font-size="16" text-anchor="middle" fill="#0f172a" transform="rotate(-90 44 290)">Error de calibración (ECE)</text>
+<text x="86" y="476" font-size="14" text-anchor="end" fill="#475569">0</text>
+<text x="86" y="326" font-size="14" text-anchor="end" fill="#475569">0,08</text>
+<text x="86" y="195" font-size="14" text-anchor="end" fill="#475569">0,15</text>
+<rect x="150" y="195" width="80" height="275" fill="#fca5a5" stroke="#334155" stroke-width="2"/>
+<rect x="250" y="402" width="80" height="68" fill="#4ade80" stroke="#334155" stroke-width="2"/>
+<rect x="390" y="248" width="80" height="222" fill="#fca5a5" stroke="#334155" stroke-width="2"/>
+<rect x="490" y="424" width="80" height="46" fill="#4ade80" stroke="#334155" stroke-width="2"/>
+<text x="190" y="186" font-size="16" text-anchor="middle" fill="#0f172a">0,1468</text>
+<text x="290" y="393" font-size="16" text-anchor="middle" fill="#0f172a">0,0364</text>
+<text x="430" y="239" font-size="16" text-anchor="middle" fill="#0f172a">0,1186</text>
+<text x="530" y="415" font-size="16" text-anchor="middle" fill="#0f172a">0,0244</text>
+<text x="240" y="500" font-size="16" text-anchor="middle" fill="#0f172a">sobreconfiado</text>
+<text x="480" y="500" font-size="16" text-anchor="middle" fill="#0f172a">tímido</text>
+<text x="240" y="526" font-size="14" text-anchor="middle" fill="#475569">antes (rojo) y después (verde)</text>
+<rect x="640" y="110" width="330" height="150" rx="10" fill="#dcfce7" stroke="#334155" stroke-width="2"/>
+<text x="805" y="145" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Brier en la segunda mitad</text>
+<text x="805" y="180" font-size="16" text-anchor="middle" fill="#0f172a">Sobreconfiado: 0,2231 a 0,2037.</text>
+<text x="805" y="205" font-size="16" text-anchor="middle" fill="#0f172a">Tímido: 0,2247 a 0,2112.</text>
+<text x="805" y="240" font-size="16" text-anchor="middle" fill="#0f172a">Medido con 10 cajas iguales.</text>
+<rect x="640" y="280" width="330" height="130" rx="10" fill="#fef3c7" stroke="#334155" stroke-width="2"/>
+<text x="805" y="315" font-size="16" text-anchor="middle" fill="#0f172a">El mapa se ajusta con una</text>
+<text x="805" y="340" font-size="16" text-anchor="middle" fill="#0f172a">mitad y se mide con la otra:</text>
+<text x="805" y="365" font-size="16" text-anchor="middle" fill="#0f172a">así no se premia el ajuste</text>
+<text x="805" y="390" font-size="16" text-anchor="middle" fill="#0f172a">a los mismos datos.</text>
+</svg>

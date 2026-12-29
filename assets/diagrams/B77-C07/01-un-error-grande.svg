@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>MAE y RMSE al añadir un sexto error de tamaño creciente</title>
+<desc>Barras agrupadas con cinco errores fijos de 1, -2, 0, 1 y -1 y un sexto error de 0, 5, 10 y 50. El MAE vale 0,833, 1,667, 2,5 y 9,167. El RMSE vale 1,080, 2,309, 4,223 y 20,441. El RMSE crece mucho más rápido que el MAE.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">El cuadrado deja que un error domine</text>
+<line x1="100" y1="480" x2="620" y2="480" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="480" x2="100" y2="100" stroke="#334155" stroke-width="2"/>
+<text x="44" y="290" font-size="16" text-anchor="middle" fill="#0f172a" transform="rotate(-90 44 290)">Valor de la métrica (unidades de error)</text>
+<text x="86" y="486" font-size="14" text-anchor="end" fill="#475569">0</text>
+<text x="86" y="306" font-size="14" text-anchor="end" fill="#475569">10</text>
+<text x="86" y="126" font-size="14" text-anchor="end" fill="#475569">20</text>
+<rect x="130" y="465" width="45" height="15" fill="#4ade80" stroke="#334155" stroke-width="2"/>
+<rect x="180" y="460.6" width="45" height="19.4" fill="#f87171" stroke="#334155" stroke-width="2"/>
+<rect x="270" y="450" width="45" height="30" fill="#4ade80" stroke="#334155" stroke-width="2"/>
+<rect x="320" y="438.4" width="45" height="41.6" fill="#f87171" stroke="#334155" stroke-width="2"/>
+<rect x="410" y="435" width="45" height="45" fill="#4ade80" stroke="#334155" stroke-width="2"/>
+<rect x="460" y="404" width="45" height="76" fill="#f87171" stroke="#334155" stroke-width="2"/>
+<rect x="520" y="315" width="45" height="165" fill="#4ade80" stroke="#334155" stroke-width="2"/>
+<rect x="570" y="112" width="45" height="368" fill="#f87171" stroke="#334155" stroke-width="2"/>
+<text x="178" y="505" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<text x="318" y="505" font-size="16" text-anchor="middle" fill="#0f172a">5</text>
+<text x="458" y="505" font-size="16" text-anchor="middle" fill="#0f172a">10</text>
+<text x="568" y="505" font-size="16" text-anchor="middle" fill="#0f172a">50</text>
+<text x="360" y="535" font-size="16" text-anchor="middle" fill="#0f172a">Tamaño del sexto error</text>
+<rect x="660" y="110" width="310" height="130" rx="10" fill="#dcfce7" stroke="#334155" stroke-width="2"/>
+<text x="815" y="145" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Verde: MAE</text>
+<text x="815" y="178" font-size="16" text-anchor="middle" fill="#0f172a">De 0,833 a 9,167: crece</text>
+<text x="815" y="203" font-size="16" text-anchor="middle" fill="#0f172a">11 veces con un error 50.</text>
+<rect x="660" y="260" width="310" height="130" rx="10" fill="#fee2e2" stroke="#334155" stroke-width="2"/>
+<text x="815" y="295" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Rojo: RMSE</text>
+<text x="815" y="328" font-size="16" text-anchor="middle" fill="#0f172a">De 1,080 a 20,441: crece</text>
+<text x="815" y="353" font-size="16" text-anchor="middle" fill="#0f172a">19 veces con el mismo error.</text>
+<rect x="660" y="410" width="310" height="100" rx="10" fill="#fef3c7" stroke="#334155" stroke-width="2"/>
+<text x="815" y="445" font-size="16" text-anchor="middle" fill="#0f172a">Los otros cinco errores no</text>
+<text x="815" y="470" font-size="16" text-anchor="middle" fill="#0f172a">cambian; solo el sexto.</text>
+</svg>

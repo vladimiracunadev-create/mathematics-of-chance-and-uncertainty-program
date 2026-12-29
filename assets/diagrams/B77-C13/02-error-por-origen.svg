@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Error absoluto medio por bloque de orígenes, horizonte 3</title>
+<desc>Líneas con el error por bloque de ocho orígenes para tres métodos. Los bloques cubren los orígenes 200 a 395. El salto de nivel en el día 300 cae en el tercer bloque. La recta con ventana creciente sube hasta 5,022 en el cuarto bloque.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">El mejor método cambia de un tramo a otro</text>
+<line x1="110" y1="440" x2="930" y2="440" stroke="#334155" stroke-width="2"/>
+<line x1="110" y1="110" x2="110" y2="440" stroke="#334155" stroke-width="2"/>
+<text x="100" y="445" font-size="16" text-anchor="end" fill="#0f172a">0</text>
+<text x="100" y="341" font-size="16" text-anchor="end" fill="#0f172a">2</text>
+<text x="100" y="241" font-size="16" text-anchor="end" fill="#0f172a">4</text>
+<text x="100" y="140" font-size="16" text-anchor="end" fill="#0f172a">6</text>
+<line x1="110" y1="340" x2="930" y2="340" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="110" y1="240" x2="930" y2="240" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="110" y1="140" x2="930" y2="140" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="580" y1="110" x2="580" y2="440" stroke="#b91c1c" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="590" y="128" font-size="16" fill="#b91c1c">salto de nivel en t = 300</text>
+<polyline points="210,291 360,277 510,305 660,260 810,269" fill="none" stroke="#b45309" stroke-width="4"/>
+<polyline points="210,331 360,318 510,279 660,249 810,311" fill="none" stroke="#15803d" stroke-width="4"/>
+<polyline points="210,330 360,336 510,265 660,189 810,257" fill="none" stroke="#1d4ed8" stroke-width="4"/>
+<circle cx="210" cy="291" r="6" fill="#b45309"/><circle cx="360" cy="277" r="6" fill="#b45309"/><circle cx="510" cy="305" r="6" fill="#b45309"/><circle cx="660" cy="260" r="6" fill="#b45309"/><circle cx="810" cy="269" r="6" fill="#b45309"/>
+<circle cx="210" cy="331" r="6" fill="#15803d"/><circle cx="360" cy="318" r="6" fill="#15803d"/><circle cx="510" cy="279" r="6" fill="#15803d"/><circle cx="660" cy="249" r="6" fill="#15803d"/><circle cx="810" cy="311" r="6" fill="#15803d"/>
+<circle cx="210" cy="330" r="6" fill="#1d4ed8"/><circle cx="360" cy="336" r="6" fill="#1d4ed8"/><circle cx="510" cy="265" r="6" fill="#1d4ed8"/><circle cx="660" cy="189" r="6" fill="#1d4ed8"/><circle cx="810" cy="257" r="6" fill="#1d4ed8"/>
+<text x="210" y="468" font-size="16" text-anchor="middle" fill="#0f172a">200-235</text>
+<text x="360" y="468" font-size="16" text-anchor="middle" fill="#0f172a">240-275</text>
+<text x="510" y="468" font-size="16" text-anchor="middle" fill="#0f172a">280-315</text>
+<text x="660" y="468" font-size="16" text-anchor="middle" fill="#0f172a">320-355</text>
+<text x="810" y="468" font-size="16" text-anchor="middle" fill="#0f172a">360-395</text>
+<text x="660" y="170" font-size="16" text-anchor="middle" fill="#1d4ed8">5,022</text>
+<rect x="140" y="488" width="30" height="6" fill="#b45309"/>
+<text x="178" y="496" font-size="16" fill="#0f172a">Ingenuo estacional</text>
+<rect x="400" y="488" width="30" height="6" fill="#15803d"/>
+<text x="438" y="496" font-size="16" fill="#0f172a">Recta, ventana de 70</text>
+<rect x="670" y="488" width="30" height="6" fill="#1d4ed8"/>
+<text x="708" y="496" font-size="16" fill="#0f172a">Recta, ventana creciente</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#475569">Bloques de ocho orígenes, error absoluto medio a tres pasos</text>
+</svg>

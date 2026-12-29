@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Tres formas de repartir una línea de tiempo</title>
+<desc>Tres franjas con la misma línea de tiempo. En la primera, entrenamiento y prueba están mezclados al azar. En la segunda, el entrenamiento precede a la prueba. En la tercera, hay un hueco entre ambos. Los errores del laboratorio acompañan a los dos primeros diseños.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">El tiempo solo corre hacia delante</text>
+<text x="60" y="95" font-size="18" font-weight="bold" fill="#b91c1c">Al azar: el modelo interpola</text>
+<rect x="60" y="110" width="880" height="50" fill="#93c5fd" stroke="#334155" stroke-width="2"/>
+<rect x="110" y="110" width="30" height="50" fill="#fcd34d"/>
+<rect x="215" y="110" width="30" height="50" fill="#fcd34d"/>
+<rect x="320" y="110" width="30" height="50" fill="#fcd34d"/>
+<rect x="400" y="110" width="30" height="50" fill="#fcd34d"/>
+<rect x="520" y="110" width="30" height="50" fill="#fcd34d"/>
+<rect x="610" y="110" width="30" height="50" fill="#fcd34d"/>
+<rect x="705" y="110" width="30" height="50" fill="#fcd34d"/>
+<rect x="800" y="110" width="30" height="50" fill="#fcd34d"/>
+<rect x="880" y="110" width="30" height="50" fill="#fcd34d"/>
+<text x="500" y="190" font-size="18" text-anchor="middle" fill="#0f172a">Error absoluto medio: 0,8496</text>
+<text x="60" y="250" font-size="18" font-weight="bold" fill="#15803d">Corte temporal: el modelo extrapola</text>
+<rect x="60" y="265" width="700" height="50" fill="#93c5fd" stroke="#334155" stroke-width="2"/>
+<rect x="760" y="265" width="180" height="50" fill="#fcd34d" stroke="#334155" stroke-width="2"/>
+<text x="410" y="297" font-size="16" text-anchor="middle" fill="#0f172a">entrenamiento: instantes 0 a 239</text>
+<text x="850" y="297" font-size="16" text-anchor="middle" fill="#0f172a">prueba: 240 a 299</text>
+<text x="500" y="345" font-size="18" text-anchor="middle" fill="#0f172a">Error absoluto medio: 2,7503 · media del entrenamiento: 2,1929</text>
+<text x="60" y="405" font-size="18" font-weight="bold" fill="#15803d">Corte con hueco: ventanas que no se solapan</text>
+<rect x="60" y="420" width="560" height="50" fill="#93c5fd" stroke="#334155" stroke-width="2"/>
+<rect x="620" y="420" width="140" height="50" fill="#e2e8f0" stroke="#334155" stroke-width="2" stroke-dasharray="6 4"/>
+<rect x="760" y="420" width="180" height="50" fill="#fcd34d" stroke="#334155" stroke-width="2"/>
+<text x="340" y="452" font-size="16" text-anchor="middle" fill="#0f172a">entrenamiento</text>
+<text x="690" y="452" font-size="16" text-anchor="middle" fill="#0f172a">hueco</text>
+<text x="850" y="452" font-size="16" text-anchor="middle" fill="#0f172a">prueba</text>
+<text x="500" y="505" font-size="16" text-anchor="middle" fill="#475569">El hueco debe ser al menos el horizonte de predicción o la longitud de la ventana de las variables</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#475569">Amarillo: prueba · azul: entrenamiento · gris: descartado</text>
+</svg>

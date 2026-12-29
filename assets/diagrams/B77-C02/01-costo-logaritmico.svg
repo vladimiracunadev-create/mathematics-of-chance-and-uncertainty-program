@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Costo de la pérdida logarítmica frente al costo de Brier</title>
+<desc>Gráfico con la probabilidad dada al evento que ocurrió en el eje horizontal. La curva del logaritmo negativo crece sin límite cuando la probabilidad se acerca a cero, mientras que la curva de Brier sube solo hasta uno.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La pérdida logarítmica no tiene techo; la de Brier sí</text>
+<line x1="100" y1="480" x2="600" y2="480" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="480" x2="100" y2="100" stroke="#334155" stroke-width="2"/>
+<text x="350" y="530" font-size="16" text-anchor="middle" fill="#0f172a">Probabilidad dada a lo que ocurrió</text>
+<text x="52" y="300" font-size="16" text-anchor="middle" fill="#0f172a" transform="rotate(-90 52 300)">Costo del caso</text>
+<text x="100" y="502" font-size="14" text-anchor="middle" fill="#475569">0</text>
+<text x="350" y="502" font-size="14" text-anchor="middle" fill="#475569">0,5</text>
+<text x="600" y="502" font-size="14" text-anchor="middle" fill="#475569">1</text>
+<text x="86" y="486" font-size="14" text-anchor="end" fill="#475569">0</text>
+<text x="86" y="401" font-size="14" text-anchor="end" fill="#475569">1</text>
+<text x="86" y="322" font-size="14" text-anchor="end" fill="#475569">2</text>
+<text x="86" y="243" font-size="14" text-anchor="end" fill="#475569">3</text>
+<text x="86" y="164" font-size="14" text-anchor="end" fill="#475569">4</text>
+<line x1="100" y1="401" x2="600" y2="401" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="6 6"/>
+<polyline points="105,115 125,243 150,298 200,353 250,385 350,425 450,452 550,472 600,480" fill="none" stroke="#2563eb" stroke-width="4"/>
+<polyline points="100,401 150,416 250,441 350,460 450,473 550,479 600,480" fill="none" stroke="#16a34a" stroke-width="4"/>
+<rect x="640" y="110" width="330" height="130" rx="10" fill="#dbeafe" stroke="#334155" stroke-width="2"/>
+<text x="805" y="145" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Curva azul: menos ln p</text>
+<text x="805" y="175" font-size="16" text-anchor="middle" fill="#0f172a">Dar 0,01 a lo que ocurrió</text>
+<text x="805" y="200" font-size="16" text-anchor="middle" fill="#0f172a">cuesta 4,61 y sigue subiendo</text>
+<text x="805" y="225" font-size="16" text-anchor="middle" fill="#0f172a">hacia el infinito en p = 0.</text>
+<rect x="640" y="260" width="330" height="110" rx="10" fill="#dcfce7" stroke="#334155" stroke-width="2"/>
+<text x="805" y="295" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Curva verde: Brier (1 - p)^2</text>
+<text x="805" y="325" font-size="16" text-anchor="middle" fill="#0f172a">Con p = 0,01 cuesta 0,98.</text>
+<text x="805" y="350" font-size="16" text-anchor="middle" fill="#0f172a">Nunca pasa de 1.</text>
+<rect x="640" y="390" width="330" height="90" rx="10" fill="#fef3c7" stroke="#334155" stroke-width="2"/>
+<text x="805" y="425" font-size="16" text-anchor="middle" fill="#0f172a">Ambas valen 0 en p = 1</text>
+<text x="805" y="450" font-size="16" text-anchor="middle" fill="#0f172a">y se separan al dudar.</text>
+</svg>

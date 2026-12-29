@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cómo deforman las probabilidades la sobreconfianza y la timidez</title>
+<desc>Eje horizontal: probabilidad verdadera. Eje vertical: probabilidad que dice el modelo. La diagonal es el modelo calibrado. La curva sobreconfiada, con el logit multiplicado por 2, forma una S empinada. La curva tímida, con el logit multiplicado por 0,5, queda más plana que la diagonal.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Dos formas de descalibrarse sin cambiar el orden</text>
+<rect x="120" y="70" width="400" height="400" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<line x1="120" y1="470" x2="520" y2="70" stroke="#64748b" stroke-width="3" stroke-dasharray="8 6"/>
+<polyline points="120,470 140,469 160,465 180,458 200,446 220,430 240,408 260,380 280,347 300,310 320,270 340,230 360,193 380,160 400,132 420,110 440,94 460,82 480,75 500,71 520,70" fill="none" stroke="#b91c1c" stroke-width="4"/>
+<polyline points="120,470 140,395 160,370 180,352 200,337 220,324 240,312 260,301 280,290 300,280 320,270 340,260 360,250 380,239 400,228 420,216 440,203 460,188 480,170 500,145 520,70" fill="none" stroke="#1d4ed8" stroke-width="4"/>
+<text x="330" y="500" font-size="16" text-anchor="middle" fill="#0f172a">Probabilidad verdadera</text>
+<text x="70" y="270" font-size="16" text-anchor="middle" fill="#0f172a" transform="rotate(-90 70 270)">Probabilidad que dice el modelo</text>
+<text x="120" y="490" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<text x="520" y="490" font-size="16" text-anchor="middle" fill="#0f172a">1</text>
+<rect x="580" y="110" width="370" height="330" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<line x1="600" y1="150" x2="650" y2="150" stroke="#b91c1c" stroke-width="4"/>
+<text x="660" y="156" font-size="18" font-weight="bold" fill="#0f172a">Sobreconfiado</text>
+<text x="600" y="185" font-size="16" fill="#0f172a">Logit por 2: empuja hacia 0 y 1</text>
+<text x="600" y="210" font-size="16" fill="#0f172a">pendiente de Platt b = 0,498</text>
+<line x1="600" y1="260" x2="650" y2="260" stroke="#1d4ed8" stroke-width="4"/>
+<text x="660" y="266" font-size="18" font-weight="bold" fill="#0f172a">Tímido</text>
+<text x="600" y="295" font-size="16" fill="#0f172a">Logit por 0,5: acerca todo a 0,5</text>
+<text x="600" y="320" font-size="16" fill="#0f172a">pendiente de Platt b = 1,993</text>
+<line x1="600" y1="370" x2="650" y2="370" stroke="#64748b" stroke-width="3" stroke-dasharray="8 6"/>
+<text x="660" y="376" font-size="18" font-weight="bold" fill="#0f172a">Calibrado</text>
+<text x="600" y="405" font-size="16" fill="#0f172a">pendiente 1, sin deformación</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#475569">Ambas transformaciones son monótonas: el AUC no cambia, la calibración sí; el escalado de Platt las deshace</text>
+</svg>

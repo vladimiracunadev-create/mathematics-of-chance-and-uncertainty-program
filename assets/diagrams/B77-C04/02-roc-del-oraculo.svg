@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Curva ROC del oráculo sintético con seis umbrales</title>
+<desc>Curva ROC del oráculo sobre 4000 días, con puntos para los umbrales 0,7, 0,6, 0,5, 0,4, 0,3 y 0,2. El umbral 0,4 da tasa de verdaderos positivos 0,670 y de falsos positivos 0,341, con el mayor valor de J de Youden, 0,329. El área bajo la curva es 0,7327.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un umbral elige un punto de la curva</text>
+<line x1="100" y1="480" x2="600" y2="480" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="480" x2="100" y2="100" stroke="#334155" stroke-width="2"/>
+<text x="350" y="530" font-size="16" text-anchor="middle" fill="#0f172a">Tasa de falsos positivos</text>
+<text x="44" y="290" font-size="16" text-anchor="middle" fill="#0f172a" transform="rotate(-90 44 290)">Tasa de verdaderos positivos</text>
+<text x="100" y="502" font-size="14" text-anchor="middle" fill="#475569">0</text>
+<text x="350" y="502" font-size="14" text-anchor="middle" fill="#475569">0,5</text>
+<text x="600" y="502" font-size="14" text-anchor="middle" fill="#475569">1</text>
+<text x="86" y="486" font-size="14" text-anchor="end" fill="#475569">0</text>
+<text x="86" y="290" font-size="14" text-anchor="end" fill="#475569">0,5</text>
+<text x="86" y="106" font-size="14" text-anchor="end" fill="#475569">1</text>
+<line x1="100" y1="480" x2="600" y2="100" stroke="#94a3b8" stroke-width="2" stroke-dasharray="8 6"/>
+<polyline points="100,480 115.5,417.7 143.5,355.4 198,291.9 270.5,225.4 370,163.8 476.5,121.3 600,100" fill="none" stroke="#16a34a" stroke-width="4"/>
+<circle cx="115.5" cy="417.7" r="7" fill="#16a34a"/>
+<circle cx="143.5" cy="355.4" r="7" fill="#16a34a"/>
+<circle cx="198" cy="291.9" r="7" fill="#16a34a"/>
+<circle cx="270.5" cy="225.4" r="9" fill="#dc2626"/>
+<circle cx="370" cy="163.8" r="7" fill="#16a34a"/>
+<circle cx="476.5" cy="121.3" r="7" fill="#16a34a"/>
+<text x="130" y="425" font-size="14" fill="#0f172a">0,7</text>
+<text x="158" y="362" font-size="14" fill="#0f172a">0,6</text>
+<text x="212" y="305" font-size="14" fill="#0f172a">0,5</text>
+<text x="284" y="245" font-size="14" fill="#0f172a">0,4</text>
+<text x="384" y="184" font-size="14" fill="#0f172a">0,3</text>
+<text x="490" y="142" font-size="14" fill="#0f172a">0,2</text>
+<rect x="640" y="110" width="330" height="150" rx="10" fill="#dcfce7" stroke="#334155" stroke-width="2"/>
+<text x="805" y="145" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">AUC = 0,7327</text>
+<text x="805" y="180" font-size="16" text-anchor="middle" fill="#0f172a">Un positivo al azar supera a</text>
+<text x="805" y="205" font-size="16" text-anchor="middle" fill="#0f172a">un negativo al azar en el 73 %</text>
+<text x="805" y="230" font-size="16" text-anchor="middle" fill="#0f172a">de los pares.</text>
+<rect x="640" y="280" width="330" height="150" rx="10" fill="#fee2e2" stroke="#334155" stroke-width="2"/>
+<text x="805" y="315" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Punto rojo: umbral 0,4</text>
+<text x="805" y="345" font-size="16" text-anchor="middle" fill="#0f172a">Verdaderos positivos 0,670,</text>
+<text x="805" y="370" font-size="16" text-anchor="middle" fill="#0f172a">falsos positivos 0,341,</text>
+<text x="805" y="395" font-size="16" text-anchor="middle" fill="#0f172a">J de Youden = 0,329.</text>
+</svg>

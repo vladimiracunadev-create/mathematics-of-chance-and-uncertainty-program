@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Un AUC de una sola partición frente a su variación entre particiones</title>
+<desc>Eje horizontal de AUC entre 0,60 y 0,80. Una barra muestra el rango del AUC en 20 particiones distintas: de 0,6456 a 0,7379, con media 0,7085. Otra barra muestra el intervalo de bootstrap del AUC de la partición informada: de 0,6895 a 0,7888, con valor puntual 0,7371. Informar una sola partición sin intervalo es optimista.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un solo número esconde cuánto varía</text>
+<line x1="100" y1="400" x2="900" y2="400" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="395" x2="100" y2="405" stroke="#334155" stroke-width="2"/>
+<line x1="300" y1="395" x2="300" y2="405" stroke="#334155" stroke-width="2"/>
+<line x1="500" y1="395" x2="500" y2="405" stroke="#334155" stroke-width="2"/>
+<line x1="700" y1="395" x2="700" y2="405" stroke="#334155" stroke-width="2"/>
+<line x1="900" y1="395" x2="900" y2="405" stroke="#334155" stroke-width="2"/>
+<text x="100" y="428" font-size="16" text-anchor="middle" fill="#0f172a">0,60</text>
+<text x="300" y="428" font-size="16" text-anchor="middle" fill="#0f172a">0,65</text>
+<text x="500" y="428" font-size="16" text-anchor="middle" fill="#0f172a">0,70</text>
+<text x="700" y="428" font-size="16" text-anchor="middle" fill="#0f172a">0,75</text>
+<text x="900" y="428" font-size="16" text-anchor="middle" fill="#0f172a">0,80</text>
+<text x="100" y="130" font-size="18" fill="#0f172a" font-weight="bold">20 particiones distintas del mismo experimento</text>
+<rect x="282" y="150" width="370" height="40" fill="#38bdf8" stroke="#334155"/>
+<line x1="534" y1="142" x2="534" y2="198" stroke="#0f172a" stroke-width="4"/>
+<text x="282" y="215" font-size="16" fill="#0f172a">mínimo 0,6456</text>
+<text x="652" y="215" font-size="16" text-anchor="end" fill="#0f172a">máximo 0,7379</text>
+<text x="534" y="240" font-size="16" text-anchor="middle" fill="#0f172a">media 0,7085</text>
+<text x="100" y="290" font-size="18" fill="#0f172a" font-weight="bold">Partición informada, con intervalo de bootstrap</text>
+<rect x="458" y="310" width="397" height="40" fill="#f97316" stroke="#334155"/>
+<circle cx="648" cy="330" r="9" fill="#0f172a"/>
+<text x="458" y="372" font-size="16" fill="#0f172a">0,6895</text>
+<text x="855" y="372" font-size="16" text-anchor="end" fill="#0f172a">0,7888</text>
+<text x="648" y="300" font-size="16" text-anchor="middle" fill="#0f172a">punto 0,7371</text>
+<rect x="40" y="455" width="920" height="90" rx="8" fill="#fef9c3" stroke="#a16207"/>
+<text x="60" y="483" font-size="16" fill="#0f172a">El AUC informado (0,7371) es el segundo mejor entre las 20 particiones: casi el techo del rango.</text>
+<text x="60" y="507" font-size="16" fill="#0f172a">Un informe reproducible da la semilla, el intervalo y la variación entre particiones, no solo el punto.</text>
+<text x="60" y="531" font-size="16" fill="#0f172a">Elegir la partición que mejor luce sería, además, una forma de sobreajuste.</text>
+</svg>

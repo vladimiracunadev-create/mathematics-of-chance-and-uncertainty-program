@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Curva ROC en escalera de ocho casos</title>
+<desc>Curva ROC de ocho casos con cuatro positivos y cuatro negativos. La escalera sube un cuarto por cada positivo y avanza un cuarto por cada negativo, y el área bajo ella es 0,8125, igual a 13 de los 16 pares positivo-negativo bien ordenados.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cada paso de la curva es un caso</text>
+<polygon points="100,480 100,385 100,290 225,290 225,195 350,195 350,100 475,100 600,100 600,480" fill="#bfdbfe"/>
+<line x1="100" y1="480" x2="600" y2="480" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="480" x2="100" y2="100" stroke="#334155" stroke-width="2"/>
+<text x="350" y="530" font-size="16" text-anchor="middle" fill="#0f172a">Tasa de falsos positivos</text>
+<text x="44" y="290" font-size="16" text-anchor="middle" fill="#0f172a" transform="rotate(-90 44 290)">Tasa de verdaderos positivos</text>
+<text x="100" y="502" font-size="14" text-anchor="middle" fill="#475569">0</text>
+<text x="350" y="502" font-size="14" text-anchor="middle" fill="#475569">0,5</text>
+<text x="600" y="502" font-size="14" text-anchor="middle" fill="#475569">1</text>
+<text x="86" y="486" font-size="14" text-anchor="end" fill="#475569">0</text>
+<text x="86" y="290" font-size="14" text-anchor="end" fill="#475569">0,5</text>
+<text x="86" y="106" font-size="14" text-anchor="end" fill="#475569">1</text>
+<line x1="100" y1="480" x2="600" y2="100" stroke="#94a3b8" stroke-width="2" stroke-dasharray="8 6"/>
+<polyline points="100,480 100,385 100,290 225,290 225,195 350,195 350,100 475,100 600,100" fill="none" stroke="#2563eb" stroke-width="4"/>
+<circle cx="100" cy="385" r="6" fill="#2563eb"/>
+<circle cx="100" cy="290" r="6" fill="#2563eb"/>
+<circle cx="225" cy="290" r="6" fill="#2563eb"/>
+<circle cx="225" cy="195" r="6" fill="#2563eb"/>
+<circle cx="350" cy="195" r="6" fill="#2563eb"/>
+<circle cx="350" cy="100" r="6" fill="#2563eb"/>
+<circle cx="475" cy="100" r="6" fill="#2563eb"/>
+<rect x="640" y="110" width="330" height="150" rx="10" fill="#dbeafe" stroke="#334155" stroke-width="2"/>
+<text x="805" y="145" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Área sombreada = AUC</text>
+<text x="805" y="180" font-size="16" text-anchor="middle" fill="#0f172a">Vale 0,8125 = 13 de 16.</text>
+<text x="805" y="205" font-size="16" text-anchor="middle" fill="#0f172a">Hay 16 pares positivo-negativo</text>
+<text x="805" y="230" font-size="16" text-anchor="middle" fill="#0f172a">y 13 quedan bien ordenados.</text>
+<rect x="640" y="280" width="330" height="130" rx="10" fill="#fef3c7" stroke="#334155" stroke-width="2"/>
+<text x="805" y="315" font-size="16" text-anchor="middle" fill="#0f172a">Subida: entra un positivo.</text>
+<text x="805" y="340" font-size="16" text-anchor="middle" fill="#0f172a">Avance: entra un negativo.</text>
+<text x="805" y="365" font-size="16" text-anchor="middle" fill="#0f172a">Diagonal gris: puro azar.</text>
+</svg>

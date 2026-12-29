@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Origen móvil con ventana creciente y con ventana deslizante</title>
+<desc>Cuatro orígenes sucesivos en cada variante. En la ventana creciente la barra de historial se alarga. En la deslizante mantiene su longitud y se desplaza. El punto de prueba está siempre a un horizonte del origen.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Dos maneras de avanzar el origen</text>
+<text x="250" y="80" font-size="20" text-anchor="middle" font-weight="bold" fill="#0f172a">Ventana creciente</text>
+<text x="750" y="80" font-size="20" text-anchor="middle" font-weight="bold" fill="#0f172a">Ventana deslizante</text>
+<line x1="500" y1="60" x2="500" y2="440" stroke="#94a3b8" stroke-width="2" stroke-dasharray="6 6"/>
+<rect x="40" y="110" width="150" height="40" fill="#93c5fd" stroke="#334155" stroke-width="2"/>
+<rect x="190" y="110" width="40" height="40" fill="#fcd34d" stroke="#334155" stroke-width="2"/>
+<text x="115" y="136" font-size="16" text-anchor="middle" fill="#0f172a">historial</text>
+<rect x="40" y="180" width="210" height="40" fill="#93c5fd" stroke="#334155" stroke-width="2"/>
+<rect x="250" y="180" width="40" height="40" fill="#fcd34d" stroke="#334155" stroke-width="2"/>
+<text x="145" y="206" font-size="16" text-anchor="middle" fill="#0f172a">historial</text>
+<rect x="40" y="250" width="270" height="40" fill="#93c5fd" stroke="#334155" stroke-width="2"/>
+<rect x="310" y="250" width="40" height="40" fill="#fcd34d" stroke="#334155" stroke-width="2"/>
+<text x="175" y="276" font-size="16" text-anchor="middle" fill="#0f172a">historial</text>
+<rect x="40" y="320" width="330" height="40" fill="#93c5fd" stroke="#334155" stroke-width="2"/>
+<rect x="370" y="320" width="40" height="40" fill="#fcd34d" stroke="#334155" stroke-width="2"/>
+<text x="205" y="346" font-size="16" text-anchor="middle" fill="#0f172a">historial</text>
+<rect x="540" y="110" width="150" height="40" fill="#93c5fd" stroke="#334155" stroke-width="2"/>
+<rect x="690" y="110" width="40" height="40" fill="#fcd34d" stroke="#334155" stroke-width="2"/>
+<text x="615" y="136" font-size="16" text-anchor="middle" fill="#0f172a">ventana</text>
+<rect x="600" y="180" width="150" height="40" fill="#93c5fd" stroke="#334155" stroke-width="2"/>
+<rect x="750" y="180" width="40" height="40" fill="#fcd34d" stroke="#334155" stroke-width="2"/>
+<text x="675" y="206" font-size="16" text-anchor="middle" fill="#0f172a">ventana</text>
+<rect x="660" y="250" width="150" height="40" fill="#93c5fd" stroke="#334155" stroke-width="2"/>
+<rect x="810" y="250" width="40" height="40" fill="#fcd34d" stroke="#334155" stroke-width="2"/>
+<text x="735" y="276" font-size="16" text-anchor="middle" fill="#0f172a">ventana</text>
+<rect x="720" y="320" width="150" height="40" fill="#93c5fd" stroke="#334155" stroke-width="2"/>
+<rect x="870" y="320" width="40" height="40" fill="#fcd34d" stroke="#334155" stroke-width="2"/>
+<text x="795" y="346" font-size="16" text-anchor="middle" fill="#0f172a">ventana</text>
+<rect x="250" y="385" width="30" height="22" fill="#93c5fd" stroke="#334155" stroke-width="2"/>
+<text x="290" y="402" font-size="16" fill="#0f172a">Datos conocidos</text>
+<rect x="520" y="385" width="30" height="22" fill="#fcd34d" stroke="#334155" stroke-width="2"/>
+<text x="560" y="402" font-size="16" fill="#0f172a">Valor que se pronostica</text>
+<text x="250" y="460" font-size="16" text-anchor="middle" fill="#0f172a">Más datos, menos varianza,</text>
+<text x="250" y="483" font-size="16" text-anchor="middle" fill="#0f172a">pero reacciona tarde a los cambios</text>
+<text x="750" y="460" font-size="16" text-anchor="middle" fill="#0f172a">Menos datos, más varianza,</text>
+<text x="750" y="483" font-size="16" text-anchor="middle" fill="#0f172a">pero olvida el pasado lejano</text>
+<text x="500" y="530" font-size="16" text-anchor="middle" fill="#475569">Con salto de nivel en t = 300: error 4,163 (creciente) frente a 3,058 (deslizante de 70)</text>
+</svg>

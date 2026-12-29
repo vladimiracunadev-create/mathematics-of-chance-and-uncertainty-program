@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Mediana y media como predictores constantes de cinco valores</title>
+<desc>Recta numérica con los valores 1, 2, 2, 3 y 10. La mediana, 2, minimiza la suma de errores absolutos, que vale 10. La media, 3,6, minimiza la suma de errores cuadráticos, que vale 53,2. Con la media como predictor la suma absoluta sube a 12,8, y con la mediana la cuadrática sube a 66.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cada medida de error tiene su mejor constante</text>
+<line x1="100" y1="260" x2="900" y2="260" stroke="#334155" stroke-width="2"/>
+<text x="145" y="290" font-size="14" text-anchor="middle" fill="#475569">1</text>
+<text x="235" y="290" font-size="14" text-anchor="middle" fill="#475569">3</text>
+<text x="415" y="290" font-size="14" text-anchor="middle" fill="#475569">7</text>
+<text x="550" y="290" font-size="14" text-anchor="middle" fill="#475569">10</text>
+<circle cx="145" cy="260" r="10" fill="#2563eb"/>
+<circle cx="190" cy="260" r="10" fill="#2563eb"/>
+<circle cx="190" cy="232" r="10" fill="#2563eb"/>
+<circle cx="235" cy="260" r="10" fill="#2563eb"/>
+<circle cx="550" cy="260" r="10" fill="#2563eb"/>
+<line x1="190" y1="150" x2="190" y2="260" stroke="#16a34a" stroke-width="4" stroke-dasharray="8 6"/>
+<line x1="262" y1="150" x2="262" y2="260" stroke="#dc2626" stroke-width="4" stroke-dasharray="8 6"/>
+<text x="150" y="135" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">mediana 2</text>
+<text x="300" y="135" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">media 3,6</text>
+<rect x="100" y="330" width="380" height="170" rx="10" fill="#dcfce7" stroke="#334155" stroke-width="2"/>
+<text x="290" y="365" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Error absoluto total</text>
+<text x="290" y="400" font-size="16" text-anchor="middle" fill="#0f172a">Con la mediana: 10 (MAE 2,0).</text>
+<text x="290" y="430" font-size="16" text-anchor="middle" fill="#0f172a">Con la media: 12,8 (MAE 2,56).</text>
+<text x="290" y="470" font-size="16" text-anchor="middle" fill="#0f172a">Gana la mediana.</text>
+<rect x="520" y="330" width="380" height="170" rx="10" fill="#fee2e2" stroke="#334155" stroke-width="2"/>
+<text x="710" y="365" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Error cuadrático total</text>
+<text x="710" y="400" font-size="16" text-anchor="middle" fill="#0f172a">Con la media: 53,2.</text>
+<text x="710" y="430" font-size="16" text-anchor="middle" fill="#0f172a">Con la mediana: 66.</text>
+<text x="710" y="470" font-size="16" text-anchor="middle" fill="#0f172a">Gana la media.</text>
+<text x="640" y="200" font-size="16" fill="#0f172a">El valor 10 arrastra a la media</text>
+<text x="640" y="225" font-size="16" fill="#0f172a">pero casi no mueve a la mediana.</text>
+</svg>

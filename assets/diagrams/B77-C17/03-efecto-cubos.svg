@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Efecto del número de cubos sobre fiabilidad y resolución del oráculo</title>
+<desc>Dos paneles de barras con 2, 5, 10, 20, 50 y 200 cubos. A la izquierda la resolución sube de 0,02693 a 0,04316. A la derecha la fiabilidad estimada, que en el oráculo debería ser cero, sube de 0,00001 a 0,00172.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Oráculo con 20.000 casos: qué cambia al aumentar los cubos</text>
+<text x="300" y="86" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">Resolución estimada</text>
+<text x="770" y="86" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">Fiabilidad estimada (verdad: 0)</text>
+<line x1="70" y1="450" x2="540" y2="450" stroke="#334155" stroke-width="2"/>
+<line x1="560" y1="450" x2="980" y2="450" stroke="#334155" stroke-width="2"/>
+<rect x="90" y="270" width="50" height="180" fill="#4ade80" stroke="#334155" stroke-width="2"/>
+<rect x="165" y="192" width="50" height="258" fill="#4ade80" stroke="#334155" stroke-width="2"/>
+<rect x="240" y="179" width="50" height="271" fill="#4ade80" stroke="#334155" stroke-width="2"/>
+<rect x="315" y="174" width="50" height="276" fill="#4ade80" stroke="#334155" stroke-width="2"/>
+<rect x="390" y="172" width="50" height="278" fill="#4ade80" stroke="#334155" stroke-width="2"/>
+<rect x="465" y="162" width="50" height="288" fill="#4ade80" stroke="#334155" stroke-width="2"/>
+<text x="115" y="260" font-size="15" text-anchor="middle" fill="#0f172a">0,0269</text>
+<text x="190" y="182" font-size="15" text-anchor="middle" fill="#0f172a">0,0387</text>
+<text x="265" y="169" font-size="15" text-anchor="middle" fill="#0f172a">0,0407</text>
+<text x="340" y="164" font-size="15" text-anchor="middle" fill="#0f172a">0,0415</text>
+<text x="415" y="162" font-size="15" text-anchor="middle" fill="#0f172a">0,0417</text>
+<text x="490" y="152" font-size="15" text-anchor="middle" fill="#0f172a">0,0432</text>
+<rect x="580" y="448" width="45" height="2" fill="#dc2626" stroke="#334155" stroke-width="2"/>
+<rect x="645" y="438" width="45" height="12" fill="#fca5a5" stroke="#334155" stroke-width="2"/>
+<rect x="710" y="437" width="45" height="13" fill="#fca5a5" stroke="#334155" stroke-width="2"/>
+<rect x="775" y="422" width="45" height="28" fill="#fca5a5" stroke="#334155" stroke-width="2"/>
+<rect x="840" y="398" width="45" height="52" fill="#fca5a5" stroke="#334155" stroke-width="2"/>
+<rect x="905" y="163" width="45" height="287" fill="#fca5a5" stroke="#334155" stroke-width="2"/>
+<text x="602" y="430" font-size="14" text-anchor="middle" fill="#0f172a">0,00001</text>
+<text x="667" y="428" font-size="14" text-anchor="middle" fill="#0f172a">0,00007</text>
+<text x="732" y="427" font-size="14" text-anchor="middle" fill="#0f172a">0,00008</text>
+<text x="797" y="412" font-size="14" text-anchor="middle" fill="#0f172a">0,00017</text>
+<text x="862" y="388" font-size="14" text-anchor="middle" fill="#0f172a">0,00031</text>
+<text x="927" y="153" font-size="14" text-anchor="middle" fill="#0f172a">0,00172</text>
+<text x="115" y="476" font-size="16" text-anchor="middle" fill="#0f172a">k=2</text>
+<text x="190" y="476" font-size="16" text-anchor="middle" fill="#0f172a">k=5</text>
+<text x="265" y="476" font-size="16" text-anchor="middle" fill="#0f172a">k=10</text>
+<text x="340" y="476" font-size="16" text-anchor="middle" fill="#0f172a">k=20</text>
+<text x="415" y="476" font-size="16" text-anchor="middle" fill="#0f172a">k=50</text>
+<text x="490" y="476" font-size="16" text-anchor="middle" fill="#0f172a">k=200</text>
+<text x="602" y="476" font-size="16" text-anchor="middle" fill="#0f172a">k=2</text>
+<text x="667" y="476" font-size="16" text-anchor="middle" fill="#0f172a">k=5</text>
+<text x="732" y="476" font-size="16" text-anchor="middle" fill="#0f172a">k=10</text>
+<text x="797" y="476" font-size="16" text-anchor="middle" fill="#0f172a">k=20</text>
+<text x="862" y="476" font-size="16" text-anchor="middle" fill="#0f172a">k=50</text>
+<text x="927" y="476" font-size="16" text-anchor="middle" fill="#0f172a">k=200</text>
+<text x="500" y="526" font-size="17" text-anchor="middle" fill="#0f172a">Más cubos dan más detalle, pero cada cubo tiene menos casos y la fiabilidad se infla por ruido.</text>
+</svg>

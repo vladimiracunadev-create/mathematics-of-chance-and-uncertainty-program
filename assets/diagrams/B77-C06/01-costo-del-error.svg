@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Costo de un error según su tamaño: valor absoluto y cuadrado</title>
+<desc>Dos curvas sobre errores de menos tres a tres. El valor absoluto forma una uve que crece de forma lineal y vale 3 en los extremos. El cuadrado forma una parábola que vale 1 con error 1, 4 con error 2 y 9 con error 3.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">El error absoluto crece en línea recta</text>
+<line x1="100" y1="480" x2="600" y2="480" stroke="#334155" stroke-width="2"/>
+<line x1="350" y1="480" x2="350" y2="100" stroke="#334155" stroke-width="2"/>
+<text x="350" y="530" font-size="16" text-anchor="middle" fill="#0f172a">Error (predicción menos valor real)</text>
+<text x="44" y="290" font-size="16" text-anchor="middle" fill="#0f172a" transform="rotate(-90 44 290)">Costo del error</text>
+<text x="100" y="502" font-size="14" text-anchor="middle" fill="#475569">-3</text>
+<text x="183" y="502" font-size="14" text-anchor="middle" fill="#475569">-2</text>
+<text x="267" y="502" font-size="14" text-anchor="middle" fill="#475569">-1</text>
+<text x="350" y="502" font-size="14" text-anchor="middle" fill="#475569">0</text>
+<text x="433" y="502" font-size="14" text-anchor="middle" fill="#475569">1</text>
+<text x="517" y="502" font-size="14" text-anchor="middle" fill="#475569">2</text>
+<text x="600" y="502" font-size="14" text-anchor="middle" fill="#475569">3</text>
+<polyline points="100,353.3 350,480 600,353.3" fill="none" stroke="#16a34a" stroke-width="4"/>
+<polyline points="100,100 183.3,311.1 266.7,437.8 350,480 433.3,437.8 516.7,311.1 600,100" fill="none" stroke="#dc2626" stroke-width="4"/>
+<rect x="640" y="110" width="330" height="130" rx="10" fill="#dcfce7" stroke="#334155" stroke-width="2"/>
+<text x="805" y="145" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Verde: valor absoluto</text>
+<text x="805" y="178" font-size="16" text-anchor="middle" fill="#0f172a">Error 1 cuesta 1; error 3</text>
+<text x="805" y="203" font-size="16" text-anchor="middle" fill="#0f172a">cuesta 3. Cada unidad de</text>
+<text x="805" y="228" font-size="16" text-anchor="middle" fill="#0f172a">error pesa lo mismo.</text>
+<rect x="640" y="260" width="330" height="130" rx="10" fill="#fee2e2" stroke="#334155" stroke-width="2"/>
+<text x="805" y="295" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Rojo: cuadrado</text>
+<text x="805" y="328" font-size="16" text-anchor="middle" fill="#0f172a">Error 1 cuesta 1; error 3</text>
+<text x="805" y="353" font-size="16" text-anchor="middle" fill="#0f172a">cuesta 9. Lo grande domina.</text>
+<rect x="640" y="410" width="330" height="90" rx="10" fill="#fef3c7" stroke="#334155" stroke-width="2"/>
+<text x="805" y="445" font-size="16" text-anchor="middle" fill="#0f172a">El MAE usa la verde; el RMSE,</text>
+<text x="805" y="470" font-size="16" text-anchor="middle" fill="#0f172a">de la clase siguiente, la roja.</text>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>AUC interno y externo de dos modelos</title>
+<desc>Barras agrupadas. El modelo con la marca s tiene AUC interno 0,914 y externo 0,644. El modelo sin la marca tiene AUC interno 0,742 y externo 0,758. Una línea punteada marca 0,5. La validación externa revela que la marca era un atajo propio del sitio de desarrollo.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Lo que brilla adentro puede apagarse afuera</text>
+<line x1="100" y1="440" x2="940" y2="440" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="280" x2="940" y2="280" stroke="#94a3b8" stroke-dasharray="6 6"/>
+<text x="90" y="286" font-size="16" text-anchor="end" fill="#0f172a">0,5</text>
+<text x="90" y="446" font-size="16" text-anchor="end" fill="#0f172a">0</text>
+<text x="90" y="126" font-size="16" text-anchor="end" fill="#0f172a">1</text>
+<rect x="150" y="148" width="120" height="292" fill="#38bdf8" stroke="#334155"/>
+<rect x="290" y="234" width="120" height="206" fill="#f97316" stroke="#334155"/>
+<rect x="560" y="203" width="120" height="237" fill="#38bdf8" stroke="#334155"/>
+<rect x="700" y="198" width="120" height="242" fill="#f97316" stroke="#334155"/>
+<text x="210" y="138" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">0,914</text>
+<text x="350" y="224" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">0,644</text>
+<text x="620" y="193" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">0,742</text>
+<text x="760" y="188" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">0,758</text>
+<text x="210" y="466" font-size="16" text-anchor="middle" fill="#0f172a">interno</text>
+<text x="350" y="466" font-size="16" text-anchor="middle" fill="#0f172a">externo</text>
+<text x="620" y="466" font-size="16" text-anchor="middle" fill="#0f172a">interno</text>
+<text x="760" y="466" font-size="16" text-anchor="middle" fill="#0f172a">externo</text>
+<text x="280" y="494" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Con la marca s</text>
+<text x="690" y="494" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Sin la marca s</text>
+<rect x="40" y="505" width="920" height="45" rx="8" fill="#fef9c3" stroke="#a16207"/>
+<text x="60" y="534" font-size="16" fill="#0f172a">La marca s seguía a la etiqueta solo en el sitio A. Fuera de él el modelo que la usaba pierde 0,27 de AUC.</text>
+</svg>

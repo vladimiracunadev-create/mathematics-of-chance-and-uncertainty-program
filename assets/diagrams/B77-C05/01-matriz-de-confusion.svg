@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Matriz de confusión de un detector de casos raros</title>
+<desc>Matriz de dos por dos de mil casos con veinte positivos reales: doce verdaderos positivos, treinta falsos positivos, ocho falsos negativos y novecientos cincuenta verdaderos negativos. La precisión es 12 entre 42 y el recall es 12 entre 20.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Precisión mira la fila de lo marcado; recall, la de los positivos</text>
+<text x="250" y="110" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">El detector marca</text>
+<text x="450" y="110" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">El detector no marca</text>
+<text x="40" y="190" font-size="16" fill="#0f172a" font-weight="bold">Positivo real</text>
+<text x="40" y="330" font-size="16" fill="#0f172a" font-weight="bold">Negativo real</text>
+<rect x="150" y="130" width="200" height="120" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<rect x="350" y="130" width="200" height="120" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<rect x="150" y="250" width="200" height="120" fill="#fed7aa" stroke="#334155" stroke-width="2"/>
+<rect x="350" y="250" width="200" height="120" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="250" y="180" font-size="32" text-anchor="middle" fill="#0f172a" font-weight="bold">12</text>
+<text x="250" y="212" font-size="16" text-anchor="middle" fill="#0f172a">verdaderos positivos</text>
+<text x="450" y="180" font-size="32" text-anchor="middle" fill="#0f172a" font-weight="bold">8</text>
+<text x="450" y="212" font-size="16" text-anchor="middle" fill="#0f172a">falsos negativos</text>
+<text x="250" y="300" font-size="32" text-anchor="middle" fill="#0f172a" font-weight="bold">30</text>
+<text x="250" y="332" font-size="16" text-anchor="middle" fill="#0f172a">falsos positivos</text>
+<text x="450" y="300" font-size="32" text-anchor="middle" fill="#0f172a" font-weight="bold">950</text>
+<text x="450" y="332" font-size="16" text-anchor="middle" fill="#0f172a">verdaderos negativos</text>
+<rect x="590" y="130" width="380" height="120" rx="10" fill="#dbeafe" stroke="#334155" stroke-width="2"/>
+<text x="780" y="165" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Precisión = 12 / 42 = 0,2857</text>
+<text x="780" y="198" font-size="16" text-anchor="middle" fill="#0f172a">De lo que marcó, solo 29 %</text>
+<text x="780" y="223" font-size="16" text-anchor="middle" fill="#0f172a">era positivo (columna izquierda).</text>
+<rect x="590" y="260" width="380" height="120" rx="10" fill="#dcfce7" stroke="#334155" stroke-width="2"/>
+<text x="780" y="295" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Recall = 12 / 20 = 0,6</text>
+<text x="780" y="328" font-size="16" text-anchor="middle" fill="#0f172a">De los positivos reales,</text>
+<text x="780" y="353" font-size="16" text-anchor="middle" fill="#0f172a">encontró 60 % (fila superior).</text>
+<rect x="150" y="410" width="820" height="110" rx="10" fill="#fef3c7" stroke="#334155" stroke-width="2"/>
+<text x="560" y="445" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">La exactitud es 0,962, pero no marcar nada da 0,98</text>
+<text x="560" y="478" font-size="16" text-anchor="middle" fill="#0f172a">Con solo 20 positivos en mil casos, la exactitud premia la inacción.</text>
+<text x="560" y="503" font-size="16" text-anchor="middle" fill="#0f172a">Por eso se mira cada tasa dentro de su fila o de su columna.</text>
+</svg>

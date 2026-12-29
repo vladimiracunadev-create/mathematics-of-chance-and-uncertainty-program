@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Ciclo de vigilancia de un modelo en uso</title>
+<desc>Cuatro cajas conectadas por flechas. Entradas: PSI y KS, disponibles de inmediato. Salidas: distribución de las probabilidades emitidas, también inmediata. Resultados: AUC y Brier con retraso porque la etiqueta tarda en llegar. Decisión: revisar, recalibrar, reentrenar o retirar, según lo hallado. Una flecha de retorno indica que la decisión alimenta de nuevo la vigilancia.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Tres ventanas con distinta rapidez y una decisión</text>
+<rect x="40" y="110" width="210" height="170" rx="10" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="145" y="145" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">1. Entradas</text>
+<text x="145" y="177" font-size="16" text-anchor="middle" fill="#0f172a">PSI, KS, ausentes</text>
+<text x="145" y="203" font-size="16" text-anchor="middle" fill="#0f172a">disponible hoy</text>
+<text x="145" y="235" font-size="16" text-anchor="middle" fill="#0f172a">no ve cambios de</text>
+<text x="145" y="257" font-size="16" text-anchor="middle" fill="#0f172a">concepto</text>
+<rect x="290" y="110" width="210" height="170" rx="10" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+<text x="395" y="145" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">2. Salidas</text>
+<text x="395" y="177" font-size="16" text-anchor="middle" fill="#0f172a">distribución de las</text>
+<text x="395" y="199" font-size="16" text-anchor="middle" fill="#0f172a">probabilidades</text>
+<text x="395" y="231" font-size="16" text-anchor="middle" fill="#0f172a">disponible hoy</text>
+<text x="395" y="257" font-size="16" text-anchor="middle" fill="#0f172a">sin etiquetas</text>
+<rect x="540" y="110" width="210" height="170" rx="10" fill="#fef9c3" stroke="#a16207" stroke-width="2"/>
+<text x="645" y="145" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">3. Resultados</text>
+<text x="645" y="177" font-size="16" text-anchor="middle" fill="#0f172a">AUC, Brier, calibración</text>
+<text x="645" y="203" font-size="16" text-anchor="middle" fill="#0f172a">llegan con retraso</text>
+<text x="645" y="235" font-size="16" text-anchor="middle" fill="#0f172a">cuando la etiqueta</text>
+<text x="645" y="257" font-size="16" text-anchor="middle" fill="#0f172a">se conoce</text>
+<rect x="790" y="110" width="170" height="170" rx="10" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="875" y="145" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">4. Decisión</text>
+<text x="875" y="177" font-size="16" text-anchor="middle" fill="#0f172a">revisar</text>
+<text x="875" y="203" font-size="16" text-anchor="middle" fill="#0f172a">recalibrar</text>
+<text x="875" y="229" font-size="16" text-anchor="middle" fill="#0f172a">reentrenar</text>
+<text x="875" y="255" font-size="16" text-anchor="middle" fill="#0f172a">retirar</text>
+<line x1="252" y1="195" x2="288" y2="195" stroke="#334155" stroke-width="3"/>
+<polygon points="288,195 276,188 276,202" fill="#334155"/>
+<line x1="502" y1="195" x2="538" y2="195" stroke="#334155" stroke-width="3"/>
+<polygon points="538,195 526,188 526,202" fill="#334155"/>
+<line x1="752" y1="195" x2="788" y2="195" stroke="#334155" stroke-width="3"/>
+<polygon points="788,195 776,188 776,202" fill="#334155"/>
+<path d="M875 282 L875 330 L145 330 L145 284" fill="none" stroke="#334155" stroke-width="3" stroke-dasharray="8 6"/>
+<polygon points="145,284 138,298 152,298" fill="#334155"/>
+<text x="510" y="322" font-size="16" text-anchor="middle" fill="#334155">tras cada decisión se actualiza la referencia y se vuelve a vigilar</text>
+<rect x="40" y="365" width="920" height="165" rx="8" fill="#e0f2fe" stroke="#0369a1"/>
+<text x="60" y="397" font-size="18" fill="#0f172a" font-weight="bold">Reglas de uso</text>
+<text x="60" y="427" font-size="16" fill="#0f172a">Las ventanas 1 y 2 avisan pronto pero pueden dar falsas alarmas y no ven todo cambio.</text>
+<text x="60" y="455" font-size="16" fill="#0f172a">La ventana 3 mide lo que importa, pero tarda lo que tarde en llegar la etiqueta.</text>
+<text x="60" y="483" font-size="16" fill="#0f172a">Fija de antemano umbrales, responsables y acciones; una alarma sin protocolo no se resuelve.</text>
+<text x="60" y="511" font-size="16" fill="#0f172a">Una alarma es motivo de investigación, no de cambio automático del modelo.</text>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Log loss y Brier de los cuatro pronosticadores sintéticos</title>
+<desc>Dos paneles de barras para oráculo, sobreconfiado, temerario y climatología. Log loss: 0,5856, 0,7034, 2,1839 y 0,6724. Brier: 0,2010, 0,2231, 0,3154 y 0,2397. El sobreconfiado mejora a la climatología en Brier pero la empeora en log loss.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Dos reglas propias, dos ordenaciones de la climatología</text>
+<text x="270" y="80" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">Log loss (menor es mejor)</text>
+<text x="745" y="80" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">Brier (menor es mejor)</text>
+<line x1="60" y1="440" x2="490" y2="440" stroke="#334155" stroke-width="2"/>
+<line x1="530" y1="440" x2="960" y2="440" stroke="#334155" stroke-width="2"/>
+<rect x="80" y="360" width="70" height="80" fill="#4ade80" stroke="#334155" stroke-width="2"/>
+<rect x="170" y="344" width="70" height="96" fill="#fcd34d" stroke="#334155" stroke-width="2"/>
+<rect x="260" y="142" width="70" height="298" fill="#fca5a5" stroke="#334155" stroke-width="2"/>
+<rect x="350" y="348" width="70" height="92" fill="#93c5fd" stroke="#334155" stroke-width="2"/>
+<rect x="550" y="268" width="70" height="172" fill="#4ade80" stroke="#334155" stroke-width="2"/>
+<rect x="640" y="249" width="70" height="191" fill="#fcd34d" stroke="#334155" stroke-width="2"/>
+<rect x="730" y="170" width="70" height="270" fill="#fca5a5" stroke="#334155" stroke-width="2"/>
+<rect x="820" y="234" width="70" height="206" fill="#93c5fd" stroke="#334155" stroke-width="2"/>
+<text x="115" y="350" font-size="16" text-anchor="middle" fill="#0f172a">0,5856</text>
+<text x="205" y="334" font-size="16" text-anchor="middle" fill="#0f172a">0,7034</text>
+<text x="295" y="132" font-size="16" text-anchor="middle" fill="#0f172a">2,1839</text>
+<text x="385" y="338" font-size="16" text-anchor="middle" fill="#0f172a">0,6724</text>
+<text x="585" y="258" font-size="16" text-anchor="middle" fill="#0f172a">0,2010</text>
+<text x="675" y="239" font-size="16" text-anchor="middle" fill="#0f172a">0,2231</text>
+<text x="765" y="160" font-size="16" text-anchor="middle" fill="#0f172a">0,3154</text>
+<text x="855" y="224" font-size="16" text-anchor="middle" fill="#0f172a">0,2397</text>
+<text x="115" y="466" font-size="15" text-anchor="middle" fill="#0f172a">Oráculo</text>
+<text x="205" y="466" font-size="15" text-anchor="middle" fill="#0f172a">Sobreconf.</text>
+<text x="295" y="466" font-size="15" text-anchor="middle" fill="#0f172a">Temerario</text>
+<text x="385" y="466" font-size="15" text-anchor="middle" fill="#0f172a">Climatol.</text>
+<text x="585" y="466" font-size="15" text-anchor="middle" fill="#0f172a">Oráculo</text>
+<text x="675" y="466" font-size="15" text-anchor="middle" fill="#0f172a">Sobreconf.</text>
+<text x="765" y="466" font-size="15" text-anchor="middle" fill="#0f172a">Temerario</text>
+<text x="855" y="466" font-size="15" text-anchor="middle" fill="#0f172a">Climatol.</text>
+<text x="500" y="506" font-size="17" text-anchor="middle" fill="#0f172a">Sobreconfiado: mejor que la climatología en Brier, peor en log loss.</text>
+<text x="500" y="532" font-size="17" text-anchor="middle" fill="#0f172a">Exactitud igual (0,6839) en los tres primeros modelos.</text>
+</svg>

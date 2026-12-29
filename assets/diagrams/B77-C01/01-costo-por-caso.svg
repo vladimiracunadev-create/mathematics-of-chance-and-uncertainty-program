@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Costo de Brier de un solo caso según la probabilidad pronosticada</title>
+<desc>Gráfico con la probabilidad pronosticada p en el eje horizontal y el costo (p - y) al cuadrado en el eje vertical. Una curva baja de uno a cero cuando ocurre el evento y otra sube de cero a uno cuando no ocurre. Se cruzan en p igual a 0,5 con costo 0,25.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">El costo de un caso es el cuadrado del error de probabilidad</text>
+<line x1="100" y1="480" x2="600" y2="480" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="480" x2="100" y2="110" stroke="#334155" stroke-width="2"/>
+<text x="350" y="530" font-size="16" text-anchor="middle" fill="#0f172a">Probabilidad pronosticada p</text>
+<text x="60" y="300" font-size="16" text-anchor="middle" fill="#0f172a" transform="rotate(-90 60 300)">Costo (p - y)^2</text>
+<text x="100" y="502" font-size="14" text-anchor="middle" fill="#475569">0</text>
+<text x="350" y="502" font-size="14" text-anchor="middle" fill="#475569">0,5</text>
+<text x="600" y="502" font-size="14" text-anchor="middle" fill="#475569">1</text>
+<text x="86" y="486" font-size="14" text-anchor="end" fill="#475569">0</text>
+<text x="86" y="390" font-size="14" text-anchor="end" fill="#475569">0,25</text>
+<text x="86" y="124" font-size="14" text-anchor="end" fill="#475569">1</text>
+<line x1="100" y1="390" x2="600" y2="390" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="6 6"/>
+<polyline points="100,120 162.5,204.4 225,277.5 287.5,339.4 350,390 412.5,429.4 475,457.5 537.5,474.4 600,480" fill="none" stroke="#2563eb" stroke-width="4"/>
+<polyline points="100,480 162.5,474.4 225,457.5 287.5,429.4 350,390 412.5,339.4 475,277.5 537.5,204.4 600,120" fill="none" stroke="#dc2626" stroke-width="4"/>
+<circle cx="350" cy="390" r="7" fill="#0f172a"/>
+<rect x="640" y="110" width="330" height="110" rx="10" fill="#dbeafe" stroke="#334155" stroke-width="2"/>
+<text x="805" y="145" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Curva azul: llovió (y = 1)</text>
+<text x="805" y="175" font-size="16" text-anchor="middle" fill="#0f172a">Costo (1 - p) al cuadrado.</text>
+<text x="805" y="200" font-size="16" text-anchor="middle" fill="#0f172a">Decir 0,9 cuesta 0,01.</text>
+<rect x="640" y="240" width="330" height="110" rx="10" fill="#fee2e2" stroke="#334155" stroke-width="2"/>
+<text x="805" y="275" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Curva roja: no llovió (y = 0)</text>
+<text x="805" y="305" font-size="16" text-anchor="middle" fill="#0f172a">Costo p al cuadrado.</text>
+<text x="805" y="330" font-size="16" text-anchor="middle" fill="#0f172a">Decir 0,9 cuesta 0,81.</text>
+<rect x="640" y="370" width="330" height="110" rx="10" fill="#fef3c7" stroke="#334155" stroke-width="2"/>
+<text x="805" y="405" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Punto negro: p = 0,5</text>
+<text x="805" y="435" font-size="16" text-anchor="middle" fill="#0f172a">Cuesta 0,25 pase lo que pase.</text>
+<text x="805" y="460" font-size="16" text-anchor="middle" fill="#0f172a">Es la prudencia máxima.</text>
+</svg>

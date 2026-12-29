@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Ruido de una frecuencia observada según el número de casos</title>
+<desc>Tres intervalos de más o menos dos errores estándar alrededor de 0,7, la probabilidad verdadera de una caja. Con 20 casos el intervalo va de 0,495 a 0,905; con 200, de 0,635 a 0,765; con 2000, de 0,680 a 0,720. Una brecha de 0,05 solo es creíble con muchos casos.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Con pocos casos, la curva se mueve por azar</text>
+<line x1="100" y1="480" x2="600" y2="480" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="480" x2="100" y2="100" stroke="#334155" stroke-width="2"/>
+<text x="350" y="530" font-size="16" text-anchor="middle" fill="#0f172a">Casos en la caja</text>
+<text x="44" y="290" font-size="16" text-anchor="middle" fill="#0f172a" transform="rotate(-90 44 290)">Frecuencia observada</text>
+<text x="86" y="486" font-size="14" text-anchor="end" fill="#475569">0,4</text>
+<text x="86" y="290" font-size="14" text-anchor="end" fill="#475569">0,7</text>
+<text x="86" y="106" font-size="14" text-anchor="end" fill="#475569">1,0</text>
+<line x1="100" y1="290" x2="600" y2="290" stroke="#94a3b8" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="610" y="295" font-size="14" fill="#475569">0,7</text>
+<line x1="200" y1="160.2" x2="200" y2="419.8" stroke="#2563eb" stroke-width="6"/>
+<line x1="350" y1="248.9" x2="350" y2="331.2" stroke="#2563eb" stroke-width="6"/>
+<line x1="500" y1="277.3" x2="500" y2="302.7" stroke="#2563eb" stroke-width="6"/>
+<line x1="180" y1="160.2" x2="220" y2="160.2" stroke="#2563eb" stroke-width="4"/>
+<line x1="180" y1="419.8" x2="220" y2="419.8" stroke="#2563eb" stroke-width="4"/>
+<line x1="330" y1="248.9" x2="370" y2="248.9" stroke="#2563eb" stroke-width="4"/>
+<line x1="330" y1="331.2" x2="370" y2="331.2" stroke="#2563eb" stroke-width="4"/>
+<line x1="480" y1="277.3" x2="520" y2="277.3" stroke="#2563eb" stroke-width="4"/>
+<line x1="480" y1="302.7" x2="520" y2="302.7" stroke="#2563eb" stroke-width="4"/>
+<text x="200" y="502" font-size="16" text-anchor="middle" fill="#0f172a">20</text>
+<text x="350" y="502" font-size="16" text-anchor="middle" fill="#0f172a">200</text>
+<text x="500" y="502" font-size="16" text-anchor="middle" fill="#0f172a">2000</text>
+<rect x="640" y="110" width="330" height="130" rx="10" fill="#dbeafe" stroke="#334155" stroke-width="2"/>
+<text x="805" y="145" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Barra: más o menos 2 EE</text>
+<text x="805" y="175" font-size="16" text-anchor="middle" fill="#0f172a">20 casos: de 0,50 a 0,91.</text>
+<text x="805" y="200" font-size="16" text-anchor="middle" fill="#0f172a">200 casos: de 0,64 a 0,77.</text>
+<text x="805" y="225" font-size="16" text-anchor="middle" fill="#0f172a">2000 casos: de 0,68 a 0,72.</text>
+<rect x="640" y="260" width="330" height="120" rx="10" fill="#fef3c7" stroke="#334155" stroke-width="2"/>
+<text x="805" y="295" font-size="16" text-anchor="middle" fill="#0f172a">Una caja con 20 casos puede</text>
+<text x="805" y="320" font-size="16" text-anchor="middle" fill="#0f172a">desviarse 0,2 sin que el</text>
+<text x="805" y="345" font-size="16" text-anchor="middle" fill="#0f172a">modelo esté mal calibrado.</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Brier esperado según lo que se declara cuando la probabilidad verdadera es 0,7</title>
+<desc>Seis barras para los pronósticos 0,5, 0,6, 0,7, 0,8, 0,9 y 1,0. Los costos esperados son 0,25, 0,22, 0,21, 0,22, 0,25 y 0,30. La barra de 0,7 es la más baja, lo que ilustra que decir la verdad minimiza la pérdida esperada.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Si la probabilidad verdadera es 0,7, declarar 0,7 es lo mejor</text>
+<line x1="90" y1="460" x2="930" y2="460" stroke="#334155" stroke-width="2"/>
+<line x1="90" y1="460" x2="90" y2="100" stroke="#334155" stroke-width="2"/>
+<text x="510" y="535" font-size="16" text-anchor="middle" fill="#0f172a">Probabilidad que declara el pronosticador q</text>
+<text x="40" y="280" font-size="16" text-anchor="middle" fill="#0f172a" transform="rotate(-90 40 280)">Brier esperado</text>
+<text x="78" y="466" font-size="14" text-anchor="end" fill="#475569">0</text>
+<text x="78" y="160" font-size="14" text-anchor="end" fill="#475569">0,30</text>
+<rect x="130" y="190" width="100" height="270" fill="#93c5fd" stroke="#334155" stroke-width="2"/>
+<rect x="260" y="224" width="100" height="236" fill="#93c5fd" stroke="#334155" stroke-width="2"/>
+<rect x="390" y="238" width="100" height="222" fill="#4ade80" stroke="#334155" stroke-width="3"/>
+<rect x="520" y="224" width="100" height="236" fill="#93c5fd" stroke="#334155" stroke-width="2"/>
+<rect x="650" y="190" width="100" height="270" fill="#93c5fd" stroke="#334155" stroke-width="2"/>
+<rect x="780" y="136" width="100" height="324" fill="#fca5a5" stroke="#334155" stroke-width="2"/>
+<text x="180" y="180" font-size="18" text-anchor="middle" fill="#0f172a">0,25</text>
+<text x="310" y="214" font-size="18" text-anchor="middle" fill="#0f172a">0,22</text>
+<text x="440" y="228" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">0,21</text>
+<text x="570" y="214" font-size="18" text-anchor="middle" fill="#0f172a">0,22</text>
+<text x="700" y="180" font-size="18" text-anchor="middle" fill="#0f172a">0,25</text>
+<text x="830" y="126" font-size="18" text-anchor="middle" fill="#0f172a">0,30</text>
+<text x="180" y="486" font-size="16" text-anchor="middle" fill="#0f172a">q = 0,5</text>
+<text x="310" y="486" font-size="16" text-anchor="middle" fill="#0f172a">q = 0,6</text>
+<text x="440" y="486" font-size="16" text-anchor="middle" fill="#0f172a">q = 0,7</text>
+<text x="570" y="486" font-size="16" text-anchor="middle" fill="#0f172a">q = 0,8</text>
+<text x="700" y="486" font-size="16" text-anchor="middle" fill="#0f172a">q = 0,9</text>
+<text x="830" y="486" font-size="16" text-anchor="middle" fill="#0f172a">q = 1,0</text>
+<text x="440" y="270" font-size="16" text-anchor="middle" fill="#0f172a">mínimo</text>
+<text x="440" y="292" font-size="16" text-anchor="middle" fill="#0f172a">honesto</text>
+</svg>

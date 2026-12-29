@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Tres familias de fuga de datos sobre una línea de tiempo</title>
+<desc>Una línea de tiempo con el momento de la predicción en el centro. A la derecha del momento hay información futura (fuga de objetivo). Abajo se muestran filas gemelas a ambos lados de la partición (fuga de partición) y una estandarización con todos los datos (fuga de preprocesado).</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Tres grietas en la frontera entre entrenamiento y prueba</text>
+<line x1="60" y1="130" x2="940" y2="130" stroke="#334155" stroke-width="3"/>
+<line x1="500" y1="95" x2="500" y2="165" stroke="#b91c1c" stroke-width="4"/>
+<text x="500" y="85" font-size="18" text-anchor="middle" font-weight="bold" fill="#b91c1c">Momento de predecir</text>
+<text x="280" y="115" font-size="16" text-anchor="middle" fill="#0f172a">Pasado: datos disponibles</text>
+<text x="740" y="115" font-size="16" text-anchor="middle" fill="#0f172a">Futuro: desenlace y sus huellas</text>
+<rect x="60" y="195" width="280" height="150" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="200" y="228" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">Fuga de objetivo</text>
+<text x="200" y="260" font-size="16" text-anchor="middle" fill="#0f172a">Una columna se escribe</text>
+<text x="200" y="283" font-size="16" text-anchor="middle" fill="#0f172a">después del desenlace</text>
+<text x="200" y="306" font-size="16" text-anchor="middle" fill="#0f172a">y llega hacia atrás</text>
+<text x="200" y="329" font-size="16" text-anchor="middle" fill="#0f172a">hasta el modelo</text>
+<rect x="360" y="195" width="280" height="150" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="500" y="228" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">Fuga de partición</text>
+<text x="500" y="260" font-size="16" text-anchor="middle" fill="#0f172a">Gemelos, mismo sujeto o</text>
+<text x="500" y="283" font-size="16" text-anchor="middle" fill="#0f172a">mismo día quedan a ambos</text>
+<text x="500" y="306" font-size="16" text-anchor="middle" fill="#0f172a">lados de la frontera:</text>
+<text x="500" y="329" font-size="16" text-anchor="middle" fill="#0f172a">el modelo los recuerda</text>
+<rect x="660" y="195" width="280" height="150" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="800" y="228" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">Fuga de preprocesado</text>
+<text x="800" y="260" font-size="16" text-anchor="middle" fill="#0f172a">Escalas, imputaciones o</text>
+<text x="800" y="283" font-size="16" text-anchor="middle" fill="#0f172a">selecciones calculadas con</text>
+<text x="800" y="306" font-size="16" text-anchor="middle" fill="#0f172a">la prueba incluida:</text>
+<text x="800" y="329" font-size="16" text-anchor="middle" fill="#0f172a">leve sin etiquetas, grave con ellas</text>
+<text x="500" y="395" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">Pregunta de control para cada dato y cada paso</text>
+<rect x="150" y="415" width="700" height="80" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="448" font-size="18" text-anchor="middle" fill="#0f172a">¿Existiría con este valor en el instante de predecir,</text>
+<text x="500" y="474" font-size="18" text-anchor="middle" fill="#0f172a">sin haber mirado el caso que luego se usa como prueba?</text>
+<text x="500" y="530" font-size="16" text-anchor="middle" fill="#475569">Si la respuesta es no, o no se sabe, hay que sospechar</text>
+</svg>

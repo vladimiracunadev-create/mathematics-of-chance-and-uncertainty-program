@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Exactitud y AUC de la línea base de la mayoría y de un modelo con señal</title>
+<desc>Dos paneles de barras con 5000 casos y prevalencia 0,055. Exactitud: siempre negativo 0,945 y modelo con umbral 0,931. AUC: siempre negativo 0,5 y modelo 0,77. El modelo con señal real pierde en exactitud frente a la línea base trivial pero gana claramente en AUC.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Una métrica sin línea base puede engañar en ambos sentidos</text>
+<text x="260" y="85" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Exactitud</text>
+<text x="740" y="85" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">AUC</text>
+<line x1="60" y1="400" x2="460" y2="400" stroke="#334155" stroke-width="2"/>
+<line x1="540" y1="400" x2="940" y2="400" stroke="#334155" stroke-width="2"/>
+<rect x="100" y="148" width="130" height="252" fill="#94a3b8" stroke="#334155"/>
+<rect x="290" y="150" width="130" height="250" fill="#f97316" stroke="#334155"/>
+<text x="165" y="138" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">0,945</text>
+<text x="355" y="140" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">0,931</text>
+<rect x="580" y="260" width="130" height="140" fill="#94a3b8" stroke="#334155"/>
+<rect x="770" y="184" width="130" height="216" fill="#f97316" stroke="#334155"/>
+<text x="645" y="250" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">0,5</text>
+<text x="835" y="174" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">0,77</text>
+<text x="165" y="425" font-size="16" text-anchor="middle" fill="#0f172a">siempre</text>
+<text x="165" y="445" font-size="16" text-anchor="middle" fill="#0f172a">negativo</text>
+<text x="355" y="425" font-size="16" text-anchor="middle" fill="#0f172a">modelo</text>
+<text x="355" y="445" font-size="16" text-anchor="middle" fill="#0f172a">x mayor que 2</text>
+<text x="645" y="425" font-size="16" text-anchor="middle" fill="#0f172a">siempre</text>
+<text x="645" y="445" font-size="16" text-anchor="middle" fill="#0f172a">negativo</text>
+<text x="835" y="425" font-size="16" text-anchor="middle" fill="#0f172a">modelo</text>
+<text x="835" y="445" font-size="16" text-anchor="middle" fill="#0f172a">x mayor que 2</text>
+<rect x="40" y="470" width="920" height="75" rx="8" fill="#fef9c3" stroke="#a16207"/>
+<text x="60" y="498" font-size="16" fill="#0f172a">Solo el 5,5 % de los casos es positivo, así que no predecir nada acierta el 94,5 %.</text>
+<text x="60" y="522" font-size="16" fill="#0f172a">El modelo tiene señal real (AUC 0,77) y aun así «pierde» en exactitud: la métrica no era la adecuada.</text>
+</svg>

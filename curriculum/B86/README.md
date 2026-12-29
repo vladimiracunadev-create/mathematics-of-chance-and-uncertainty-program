@@ -3,9 +3,9 @@
 
 # 📘 Bloque 86 — Fundamentos cuánticos
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 1853 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 1882 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-1853-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-1882-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -117,33 +117,33 @@ Las clases se numeran de forma consecutiva, de C01 a C31, en el mismo orden en q
 | [B86-C02 — Superposición](B86-C02.md) | ✅ desarrollada | B04, B18, B108 |
 | [B86-C03 — Medición](B86-C03.md) | ✅ desarrollada | B04, B18, B108 |
 | [B86-C04 — Born](B86-C04.md) | ✅ desarrollada | B04, B18, B108 |
-| [B86-C05 — Matrices unitarias](B86-C05.md) | 📝 ficha (por desarrollar) | B04, B18, B108 |
-| [B86-C06 — Puertas](B86-C06.md) | 📝 ficha (por desarrollar) | B04, B18, B108 |
-| [B86-C07 — Entrelazamiento](B86-C07.md) | 📝 ficha (por desarrollar) | B04, B18, B108 |
-| [B86-C08 — Interferencia](B86-C08.md) | 📝 ficha (por desarrollar) | B04, B18, B108 |
+| [B86-C05 — Matrices unitarias](B86-C05.md) | ✅ desarrollada | B04, B18, B108 |
+| [B86-C06 — Puertas](B86-C06.md) | ✅ desarrollada | B04, B18, B108 |
+| [B86-C07 — Entrelazamiento](B86-C07.md) | ✅ desarrollada | B04, B18, B108 |
+| [B86-C08 — Interferencia](B86-C08.md) | ✅ desarrollada | B04, B18, B108 |
 | [B86-C09 — Circuitos](B86-C09.md) | ✅ desarrollada | B04, B18, B108 |
 | [B86-C10 — Ruido](B86-C10.md) | ✅ desarrollada | B04, B18, B108 |
 | [B86-C11 — Amplitudes complejas](B86-C11.md) | ✅ desarrollada | B04, B18, B108 |
-| [B86-C12 — Vectores normalizados](B86-C12.md) | 📝 ficha (por desarrollar) | B04, B18, B108 |
-| [B86-C13 — Esfera de Bloch](B86-C13.md) | 📝 ficha (por desarrollar) | B04, B18, B108 |
-| [B86-C14 — Notación bra-ket](B86-C14.md) | 📝 ficha (por desarrollar) | B04, B18, B108 |
-| [B86-C15 — Operadores hermíticos](B86-C15.md) | 📝 ficha (por desarrollar) | B04, B18, B108 |
+| [B86-C12 — Vectores normalizados](B86-C12.md) | ✅ desarrollada | B04, B18, B108 |
+| [B86-C13 — Esfera de Bloch](B86-C13.md) | ✅ desarrollada | B04, B18, B108 |
+| [B86-C14 — Notación bra-ket](B86-C14.md) | ✅ desarrollada | B04, B18, B108 |
+| [B86-C15 — Operadores hermíticos](B86-C15.md) | ✅ desarrollada | B04, B18, B108 |
 | [B86-C16 — Regla de Born y medición](B86-C16.md) | 📝 ficha (por desarrollar) | B04, B18, B108 |
 | [B86-C17 — Bases de medición](B86-C17.md) | ✅ desarrollada | B04, B18, B108 |
 | [B86-C18 — Puertas de un qubit](B86-C18.md) | ✅ desarrollada | B04, B18, B108 |
-| [B86-C19 — Puertas controladas](B86-C19.md) | 📝 ficha (por desarrollar) | B04, B18, B108 |
-| [B86-C20 — Producto tensorial y registros](B86-C20.md) | 📝 ficha (por desarrollar) | B04, B18, B108 |
-| [B86-C21 — Estados separables y entrelazados](B86-C21.md) | 📝 ficha (por desarrollar) | B04, B18, B108 |
-| [B86-C22 — Estados de Bell](B86-C22.md) | 📝 ficha (por desarrollar) | B04, B18, B108 |
-| [B86-C23 — Interferencia y fases relativas](B86-C23.md) | 📝 ficha (por desarrollar) | B04, B18, B108 |
+| [B86-C19 — Puertas controladas](B86-C19.md) | ✅ desarrollada | B04, B18, B108 |
+| [B86-C20 — Producto tensorial y registros](B86-C20.md) | ✅ desarrollada | B04, B18, B108 |
+| [B86-C21 — Estados separables y entrelazados](B86-C21.md) | ✅ desarrollada | B04, B18, B108 |
+| [B86-C22 — Estados de Bell](B86-C22.md) | ✅ desarrollada | B04, B18, B108 |
+| [B86-C23 — Interferencia y fases relativas](B86-C23.md) | ✅ desarrollada | B04, B18, B108 |
 | [B86-C24 — Circuitos reversibles](B86-C24.md) | 📝 ficha (por desarrollar) | B04, B18, B108 |
 | [B86-C25 — Matrices densidad](B86-C25.md) | ✅ desarrollada | B04, B18, B108 |
 | [B86-C26 — Estados mixtos](B86-C26.md) | ✅ desarrollada | B04, B18, B108 |
-| [B86-C27 — Canales cuánticos y ruido](B86-C27.md) | 📝 ficha (por desarrollar) | B04, B18, B108 |
-| [B86-C28 — Decoherencia](B86-C28.md) | 📝 ficha (por desarrollar) | B04, B18, B108 |
-| [B86-C29 — No clonación](B86-C29.md) | 📝 ficha (por desarrollar) | B04, B18, B108 |
-| [B86-C30 — Simulación de circuitos pequeños](B86-C30.md) | 📝 ficha (por desarrollar) | B04, B18, B108 |
-| [B86-C31 — Medición repetida y error estadístico](B86-C31.md) | 📝 ficha (por desarrollar) | B04, B18, B108 |
+| [B86-C27 — Canales cuánticos y ruido](B86-C27.md) | ✅ desarrollada | B04, B18, B108 |
+| [B86-C28 — Decoherencia](B86-C28.md) | ✅ desarrollada | B04, B18, B108 |
+| [B86-C29 — No clonación](B86-C29.md) | ✅ desarrollada | B04, B18, B108 |
+| [B86-C30 — Simulación de circuitos pequeños](B86-C30.md) | ✅ desarrollada | B04, B18, B108 |
+| [B86-C31 — Medición repetida y error estadístico](B86-C31.md) | ✅ desarrollada | B04, B18, B108 |
 <!-- clases:fin -->
 
 ## Clase por clase

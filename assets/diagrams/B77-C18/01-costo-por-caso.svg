@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Costo de un caso en log loss y en Brier según la probabilidad asignada al hecho</title>
+<desc>Dos curvas. El costo del log loss, menos el logaritmo natural de la probabilidad asignada a lo ocurrido, sube sin tope cuando esa probabilidad se acerca a cero: 4,6052 en 0,01. El costo del Brier se aplana cerca de 1: 0,9801 en 0,01.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Qué cuesta un caso según lo que el modelo dio al hecho</text>
+<rect x="100" y="80" width="800" height="400" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="423" x2="900" y2="423" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="100" y1="366" x2="900" y2="366" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="100" y1="309" x2="900" y2="309" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="100" y1="251" x2="900" y2="251" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="100" y1="194" x2="900" y2="194" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="100" y1="137" x2="900" y2="137" stroke="#cbd5e1" stroke-width="1"/>
+<polyline points="108,217 116,256 140,309 180,348 260,388 340,411 500,440 660,460 820,474 900,480" fill="none" stroke="#dc2626" stroke-width="5"/>
+<polyline points="108,424 116,425 140,428 180,434 260,443 340,452 500,466 660,475 820,479 900,480" fill="none" stroke="#2563eb" stroke-width="5"/>
+<text x="90" y="486" font-size="14" text-anchor="end" fill="#475569">0</text>
+<text x="90" y="428" font-size="14" text-anchor="end" fill="#475569">1</text>
+<text x="90" y="371" font-size="14" text-anchor="end" fill="#475569">2</text>
+<text x="90" y="314" font-size="14" text-anchor="end" fill="#475569">3</text>
+<text x="90" y="256" font-size="14" text-anchor="end" fill="#475569">4</text>
+<text x="90" y="199" font-size="14" text-anchor="end" fill="#475569">5</text>
+<text x="90" y="142" font-size="14" text-anchor="end" fill="#475569">6</text>
+<text x="100" y="506" font-size="14" text-anchor="middle" fill="#475569">0</text>
+<text x="500" y="506" font-size="14" text-anchor="middle" fill="#475569">0,5</text>
+<text x="900" y="506" font-size="14" text-anchor="middle" fill="#475569">1</text>
+<text x="500" y="536" font-size="16" text-anchor="middle" fill="#0f172a">Probabilidad que el modelo asignó a lo que ocurrió</text>
+<text x="34" y="280" font-size="16" text-anchor="middle" fill="#0f172a" transform="rotate(-90 34 280)">Costo del caso</text>
+<text x="300" y="262" font-size="18" fill="#dc2626" font-weight="bold">Log loss: sin tope</text>
+<text x="300" y="288" font-size="15" fill="#0f172a">p = 0,01 cuesta 4,6052</text>
+<text x="560" y="410" font-size="18" fill="#2563eb" font-weight="bold">Brier: tope en 1</text>
+<text x="560" y="436" font-size="15" fill="#0f172a">p = 0,01 cuesta 0,9801</text>
+</svg>

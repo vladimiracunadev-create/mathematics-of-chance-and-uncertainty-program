@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Lista de ocho documentos con relevancia y factor de descuento por posición</title>
+<desc>Ocho casillas con relevancias 3, 0, 2, 0, 0, 1, 0, 0 en las posiciones 1 a 8. Debajo, el factor de descuento 1 sobre log2 de posición más uno: 1,000, 0,631, 0,500, 0,431, 0,387, 0,356, 0,333 y 0,315. Resumen de métricas: P@3 0,6667, AP 0,7222, RR 1, NDCG@5 0,9049, AUC 0,7333.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">La lista pequeña: relevancia y descuento por posición</text>
+<text x="60" y="100" font-size="16" fill="#0f172a">Posición</text>
+<text x="60" y="260" font-size="16" fill="#0f172a">Descuento 1 / log2(posición + 1)</text>
+<rect x="60" y="130" width="100" height="90" fill="#166534" stroke="#334155" stroke-width="2"/>
+<rect x="170" y="130" width="100" height="90" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<rect x="280" y="130" width="100" height="90" fill="#4ade80" stroke="#334155" stroke-width="2"/>
+<rect x="390" y="130" width="100" height="90" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<rect x="500" y="130" width="100" height="90" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<rect x="610" y="130" width="100" height="90" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<rect x="720" y="130" width="100" height="90" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<rect x="830" y="130" width="100" height="90" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="110" y="122" font-size="18" text-anchor="middle" fill="#0f172a">1</text>
+<text x="220" y="122" font-size="18" text-anchor="middle" fill="#0f172a">2</text>
+<text x="330" y="122" font-size="18" text-anchor="middle" fill="#0f172a">3</text>
+<text x="440" y="122" font-size="18" text-anchor="middle" fill="#0f172a">4</text>
+<text x="550" y="122" font-size="18" text-anchor="middle" fill="#0f172a">5</text>
+<text x="660" y="122" font-size="18" text-anchor="middle" fill="#0f172a">6</text>
+<text x="770" y="122" font-size="18" text-anchor="middle" fill="#0f172a">7</text>
+<text x="880" y="122" font-size="18" text-anchor="middle" fill="#0f172a">8</text>
+<text x="110" y="187" font-size="30" text-anchor="middle" font-weight="bold" fill="#ffffff">3</text>
+<text x="220" y="187" font-size="30" text-anchor="middle" font-weight="bold" fill="#0f172a">0</text>
+<text x="330" y="187" font-size="30" text-anchor="middle" font-weight="bold" fill="#0f172a">2</text>
+<text x="440" y="187" font-size="30" text-anchor="middle" font-weight="bold" fill="#0f172a">0</text>
+<text x="550" y="187" font-size="30" text-anchor="middle" font-weight="bold" fill="#0f172a">0</text>
+<text x="660" y="187" font-size="30" text-anchor="middle" font-weight="bold" fill="#0f172a">1</text>
+<text x="770" y="187" font-size="30" text-anchor="middle" font-weight="bold" fill="#0f172a">0</text>
+<text x="880" y="187" font-size="30" text-anchor="middle" font-weight="bold" fill="#0f172a">0</text>
+<text x="110" y="300" font-size="18" text-anchor="middle" fill="#0f172a">1,000</text>
+<text x="220" y="300" font-size="18" text-anchor="middle" fill="#0f172a">0,631</text>
+<text x="330" y="300" font-size="18" text-anchor="middle" fill="#0f172a">0,500</text>
+<text x="440" y="300" font-size="18" text-anchor="middle" fill="#0f172a">0,431</text>
+<text x="550" y="300" font-size="18" text-anchor="middle" fill="#0f172a">0,387</text>
+<text x="660" y="300" font-size="18" text-anchor="middle" fill="#0f172a">0,356</text>
+<text x="770" y="300" font-size="18" text-anchor="middle" fill="#0f172a">0,333</text>
+<text x="880" y="300" font-size="18" text-anchor="middle" fill="#0f172a">0,315</text>
+<rect x="60" y="340" width="870" height="170" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="80" y="376" font-size="18" font-weight="bold" fill="#0f172a">Mismas ocho posiciones, cinco métricas</text>
+<text x="80" y="410" font-size="17" fill="#0f172a">P@3 = 2/3 = 0,6667 · R@3 = 2/3 · AP = (1 + 2/3 + 3/6) / 3 = 0,7222</text>
+<text x="80" y="440" font-size="17" fill="#0f172a">RR = 1 (el primer relevante está en la posición 1)</text>
+<text x="80" y="470" font-size="17" fill="#0f172a">DCG@5 = 7 + 1,5 = 8,5 · ideal 9,3928 · NDCG@5 = 0,9049</text>
+<text x="80" y="498" font-size="17" fill="#0f172a">AUC = 11 de 15 pares bien ordenados = 0,7333</text>
+</svg>

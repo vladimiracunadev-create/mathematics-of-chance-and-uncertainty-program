@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Error de Brier en datos externos: modelos, línea base y recalibración</title>
+<desc>Barras horizontales del error de Brier, donde menos es mejor. Modelo con marca s: interno 0,101 y externo 0,297. Modelo sin marca: interno 0,185, externo 0,221 y externo tras recalibrar el intercepto 0,199. Una constante con la tasa de A obtiene 0,306 en el sitio externo.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">El error externo es el que cuenta, y se compara con una línea base</text>
+<text x="500" y="78" font-size="16" text-anchor="middle" fill="#334155">Error de Brier (menos es mejor); las barras parten de 0</text>
+<line x1="250" y1="95" x2="250" y2="460" stroke="#334155" stroke-width="2"/>
+<text x="40" y="142" font-size="16" fill="#0f172a">con s, interno</text>
+<rect x="250" y="115" width="188" height="36" fill="#38bdf8" stroke="#334155"/>
+<text x="448" y="142" font-size="16" fill="#0f172a">0,101</text>
+<text x="40" y="202" font-size="16" fill="#0f172a">con s, externo</text>
+<rect x="250" y="175" width="552" height="36" fill="#f97316" stroke="#334155"/>
+<text x="812" y="202" font-size="16" fill="#0f172a">0,297</text>
+<text x="40" y="262" font-size="16" fill="#0f172a">sin s, interno</text>
+<rect x="250" y="235" width="344" height="36" fill="#38bdf8" stroke="#334155"/>
+<text x="604" y="262" font-size="16" fill="#0f172a">0,185</text>
+<text x="40" y="322" font-size="16" fill="#0f172a">sin s, externo</text>
+<rect x="250" y="295" width="410" height="36" fill="#f97316" stroke="#334155"/>
+<text x="670" y="322" font-size="16" fill="#0f172a">0,221</text>
+<text x="40" y="382" font-size="16" fill="#0f172a">sin s, recalibrado</text>
+<rect x="250" y="355" width="370" height="36" fill="#22c55e" stroke="#334155"/>
+<text x="630" y="382" font-size="16" fill="#0f172a">0,199</text>
+<text x="40" y="442" font-size="16" fill="#0f172a">constante de A</text>
+<rect x="250" y="415" width="568" height="36" fill="#94a3b8" stroke="#334155"/>
+<text x="828" y="442" font-size="16" fill="#0f172a">0,306</text>
+<rect x="40" y="475" width="920" height="70" rx="8" fill="#e0f2fe" stroke="#0369a1"/>
+<text x="60" y="503" font-size="16" fill="#0f172a">El modelo con la marca queda casi en la línea base (0,297 frente a 0,306). El modelo sin la marca la supera,</text>
+<text x="60" y="527" font-size="16" fill="#0f172a">y corregir solo el intercepto con 500 filas del sitio nuevo baja su error de 0,221 a 0,199.</text>
+</svg>

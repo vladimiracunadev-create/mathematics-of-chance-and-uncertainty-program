@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Estructura de la validación cruzada anidada</title>
+<desc>Cinco pliegues exteriores. El tercero es la prueba exterior. El entrenamiento exterior, formado por los otros cuatro, se divide en cuatro pliegues interiores que sirven solo para elegir la configuración. La prueba exterior queda fuera de la elección.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">El bucle interior elige, el exterior mide</text>
+<text x="60" y="90" font-size="18" font-weight="bold" fill="#0f172a">Bucle exterior: 5 pliegues, el tercero es la prueba</text>
+<rect x="60" y="105" width="160" height="60" fill="#93c5fd" stroke="#334155" stroke-width="2"/>
+<rect x="220" y="105" width="160" height="60" fill="#93c5fd" stroke="#334155" stroke-width="2"/>
+<rect x="380" y="105" width="160" height="60" fill="#fcd34d" stroke="#334155" stroke-width="3"/>
+<rect x="540" y="105" width="160" height="60" fill="#93c5fd" stroke="#334155" stroke-width="2"/>
+<rect x="700" y="105" width="160" height="60" fill="#93c5fd" stroke="#334155" stroke-width="2"/>
+<text x="140" y="142" font-size="16" text-anchor="middle" fill="#0f172a">Pliegue 1</text>
+<text x="300" y="142" font-size="16" text-anchor="middle" fill="#0f172a">Pliegue 2</text>
+<text x="460" y="142" font-size="16" text-anchor="middle" fill="#0f172a">Prueba exterior</text>
+<text x="620" y="142" font-size="16" text-anchor="middle" fill="#0f172a">Pliegue 4</text>
+<text x="780" y="142" font-size="16" text-anchor="middle" fill="#0f172a">Pliegue 5</text>
+<line x1="140" y1="165" x2="140" y2="230" stroke="#334155" stroke-width="2"/>
+<line x1="780" y1="165" x2="780" y2="230" stroke="#334155" stroke-width="2"/>
+<line x1="140" y1="230" x2="780" y2="230" stroke="#334155" stroke-width="2"/>
+<text x="460" y="225" font-size="16" text-anchor="middle" fill="#475569">entrenamiento exterior (los otros cuatro pliegues)</text>
+<text x="60" y="275" font-size="18" font-weight="bold" fill="#0f172a">Bucle interior sobre el entrenamiento exterior: 4 pliegues</text>
+<rect x="60" y="290" width="200" height="60" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<rect x="260" y="290" width="200" height="60" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<rect x="460" y="290" width="200" height="60" fill="#86efac" stroke="#334155" stroke-width="3"/>
+<rect x="660" y="290" width="200" height="60" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="160" y="327" font-size="16" text-anchor="middle" fill="#0f172a">Interior 1</text>
+<text x="360" y="327" font-size="16" text-anchor="middle" fill="#0f172a">Interior 2</text>
+<text x="560" y="327" font-size="16" text-anchor="middle" fill="#0f172a">Validación interior</text>
+<text x="760" y="327" font-size="16" text-anchor="middle" fill="#0f172a">Interior 4</text>
+<rect x="60" y="385" width="400" height="95" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="260" y="415" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">Se elige la mejor configuración</text>
+<text x="260" y="442" font-size="16" text-anchor="middle" fill="#0f172a">probando cada valor de la rejilla</text>
+<text x="260" y="465" font-size="16" text-anchor="middle" fill="#0f172a">solo con datos de entrenamiento exterior</text>
+<rect x="540" y="385" width="400" height="95" fill="#fef3c7" stroke="#334155" stroke-width="2"/>
+<text x="740" y="415" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">Se mide una sola vez</text>
+<text x="740" y="442" font-size="16" text-anchor="middle" fill="#0f172a">en la prueba exterior, con la</text>
+<text x="740" y="465" font-size="16" text-anchor="middle" fill="#0f172a">configuración ya elegida</text>
+<line x1="460" y1="432" x2="540" y2="432" stroke="#334155" stroke-width="3"/>
+<text x="500" y="525" font-size="16" text-anchor="middle" fill="#475569">Ajustes totales: K · (L · g + 1) = 5 · (4 · 6 + 1) = 125 con seis configuraciones</text>
+</svg>

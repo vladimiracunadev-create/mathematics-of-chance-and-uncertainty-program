@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Precisión y recall según el umbral con prevalencia baja</title>
+<desc>Dos curvas sobre seis umbrales de 0,3 a 0,8 en un mundo sintético con prevalencia 0,02. El recall baja de 0,982 a 0,280 y la precisión sube de 0,036 a 0,482. Las curvas se cruzan cerca del umbral 0,75.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Subir el umbral compra precisión con recall</text>
+<line x1="100" y1="480" x2="600" y2="480" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="480" x2="100" y2="100" stroke="#334155" stroke-width="2"/>
+<text x="350" y="530" font-size="16" text-anchor="middle" fill="#0f172a">Umbral de decisión</text>
+<text x="44" y="290" font-size="16" text-anchor="middle" fill="#0f172a" transform="rotate(-90 44 290)">Valor de la métrica</text>
+<text x="100" y="502" font-size="14" text-anchor="middle" fill="#475569">0,3</text>
+<text x="200" y="502" font-size="14" text-anchor="middle" fill="#475569">0,4</text>
+<text x="300" y="502" font-size="14" text-anchor="middle" fill="#475569">0,5</text>
+<text x="400" y="502" font-size="14" text-anchor="middle" fill="#475569">0,6</text>
+<text x="500" y="502" font-size="14" text-anchor="middle" fill="#475569">0,7</text>
+<text x="600" y="502" font-size="14" text-anchor="middle" fill="#475569">0,8</text>
+<text x="86" y="486" font-size="14" text-anchor="end" fill="#475569">0</text>
+<text x="86" y="290" font-size="14" text-anchor="end" fill="#475569">0,5</text>
+<text x="86" y="106" font-size="14" text-anchor="end" fill="#475569">1</text>
+<polyline points="100,466.3 200,460.2 300,448.5 400,427.9 500,389.6 600,296.8" fill="none" stroke="#2563eb" stroke-width="4"/>
+<polyline points="100,106.8 200,128.1 300,161.9 400,220.8 500,296.4 600,373.6" fill="none" stroke="#16a34a" stroke-width="4"/>
+<circle cx="100" cy="466.3" r="6" fill="#2563eb"/>
+<circle cx="200" cy="460.2" r="6" fill="#2563eb"/>
+<circle cx="300" cy="448.5" r="6" fill="#2563eb"/>
+<circle cx="400" cy="427.9" r="6" fill="#2563eb"/>
+<circle cx="500" cy="389.6" r="6" fill="#2563eb"/>
+<circle cx="600" cy="296.8" r="6" fill="#2563eb"/>
+<circle cx="100" cy="106.8" r="6" fill="#16a34a"/>
+<circle cx="200" cy="128.1" r="6" fill="#16a34a"/>
+<circle cx="300" cy="161.9" r="6" fill="#16a34a"/>
+<circle cx="400" cy="220.8" r="6" fill="#16a34a"/>
+<circle cx="500" cy="296.4" r="6" fill="#16a34a"/>
+<circle cx="600" cy="373.6" r="6" fill="#16a34a"/>
+<rect x="640" y="110" width="330" height="130" rx="10" fill="#dbeafe" stroke="#334155" stroke-width="2"/>
+<text x="805" y="145" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Azul: precisión</text>
+<text x="805" y="178" font-size="16" text-anchor="middle" fill="#0f172a">Sube de 0,036 a 0,482.</text>
+<text x="805" y="203" font-size="16" text-anchor="middle" fill="#0f172a">Con umbral 0,3 marca 10.741</text>
+<text x="805" y="228" font-size="16" text-anchor="middle" fill="#0f172a">casos y casi todos son falsos.</text>
+<rect x="640" y="260" width="330" height="130" rx="10" fill="#dcfce7" stroke="#334155" stroke-width="2"/>
+<text x="805" y="295" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Verde: recall</text>
+<text x="805" y="328" font-size="16" text-anchor="middle" fill="#0f172a">Baja de 0,982 a 0,280.</text>
+<text x="805" y="353" font-size="16" text-anchor="middle" fill="#0f172a">Con umbral 0,8 pierde casi</text>
+<text x="805" y="378" font-size="16" text-anchor="middle" fill="#0f172a">tres de cada cuatro positivos.</text>
+<rect x="640" y="410" width="330" height="90" rx="10" fill="#fef3c7" stroke="#334155" stroke-width="2"/>
+<text x="805" y="445" font-size="16" text-anchor="middle" fill="#0f172a">Ningún umbral sube las dos</text>
+<text x="805" y="470" font-size="16" text-anchor="middle" fill="#0f172a">a la vez: es un compromiso.</text>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>El mismo modelo evaluado con una partición aleatoria y con una temporal</title>
+<desc>Cuatro barras horizontales de MAE. La media por día de la semana da 19,433 con partición aleatoria y 44,443 con división temporal. Interpolar entre vecinos con partición aleatoria da 6,368, mientras que la mejor regla disponible al pronosticar, la de hace siete días, da 7,857 en la misma división temporal.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Mezclar los días hace parecer mejor al modelo</text>
+<line x1="330" y1="100" x2="330" y2="520" stroke="#334155" stroke-width="2"/>
+<text x="20" y="148" font-size="16" fill="#0f172a">media semanal, partición aleatoria</text>
+<text x="20" y="238" font-size="16" fill="#0f172a">media semanal, división temporal</text>
+<text x="20" y="328" font-size="16" fill="#0f172a">vecinos, partición aleatoria</text>
+<text x="20" y="418" font-size="16" fill="#0f172a">hace 7 días, división temporal</text>
+<rect x="330" y="120" width="155" height="40" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<rect x="330" y="210" width="356" height="40" fill="#fca5a5" stroke="#334155" stroke-width="2"/>
+<rect x="330" y="300" width="51" height="40" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<rect x="330" y="390" width="63" height="40" fill="#4ade80" stroke="#334155" stroke-width="2"/>
+<text x="495" y="148" font-size="16" fill="#0f172a">19,433</text>
+<text x="696" y="238" font-size="16" fill="#0f172a">44,443</text>
+<text x="391" y="328" font-size="16" fill="#0f172a">6,368</text>
+<text x="403" y="418" font-size="16" fill="#0f172a">7,857</text>
+<rect x="640" y="400" width="340" height="120" rx="10" fill="#fef3c7" stroke="#334155" stroke-width="2"/>
+<text x="810" y="435" font-size="16" text-anchor="middle" fill="#0f172a">Escala: 8 píxeles por unidad.</text>
+<text x="810" y="465" font-size="16" text-anchor="middle" fill="#0f172a">Los vecinos futuros no existen</text>
+<text x="810" y="490" font-size="16" text-anchor="middle" fill="#0f172a">al pronosticar de verdad.</text>
+</svg>

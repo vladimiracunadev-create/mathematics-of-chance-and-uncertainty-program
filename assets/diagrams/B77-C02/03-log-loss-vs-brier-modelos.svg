@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Pérdida logarítmica y Brier de seis pronosticadores sintéticos</title>
+<desc>Seis filas con una barra de pérdida logarítmica y, a la derecha, el Brier de cada pronosticador. Oráculo 0,5873 y 0,2017; tímido 0,6429 y 0,2252; climatología 0,6737 y 0,2403; siempre 0,5 con 0,6931 y 0,2500; sobreconfiado 0,7045 y 0,2235; muy sobreconfiado 1,2721 y 0,2639. El sobreconfiado es segundo por Brier pero queda peor que la climatología y que siempre 0,5 por pérdida logarítmica.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La certeza exagerada se paga más en pérdida logarítmica</text>
+<text x="250" y="86" font-size="16" fill="#475569">Pérdida logarítmica media (nats, menor es mejor)</text>
+<text x="880" y="86" font-size="16" text-anchor="middle" fill="#475569">Brier</text>
+<line x1="250" y1="96" x2="250" y2="520" stroke="#334155" stroke-width="2"/>
+<line x1="504" y1="96" x2="504" y2="520" stroke="#94a3b8" stroke-width="1" stroke-dasharray="6 6"/>
+<text x="504" y="540" font-size="14" text-anchor="middle" fill="#475569">ln 2 = 0,6931</text>
+<text x="40" y="136" font-size="18" fill="#0f172a">oráculo</text>
+<text x="40" y="204" font-size="18" fill="#0f172a">tímido</text>
+<text x="40" y="272" font-size="18" fill="#0f172a">climatología</text>
+<text x="40" y="340" font-size="18" fill="#0f172a">siempre 0,5</text>
+<text x="40" y="408" font-size="18" fill="#0f172a">sobreconfiado</text>
+<text x="40" y="476" font-size="18" fill="#0f172a">muy sobreconfiado</text>
+<rect x="250" y="112" width="215" height="36" fill="#4ade80" stroke="#334155" stroke-width="2"/>
+<rect x="250" y="180" width="235" height="36" fill="#93c5fd" stroke="#334155" stroke-width="2"/>
+<rect x="250" y="248" width="247" height="36" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<rect x="250" y="316" width="254" height="36" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<rect x="250" y="384" width="258" height="36" fill="#fca5a5" stroke="#334155" stroke-width="2"/>
+<rect x="250" y="452" width="466" height="36" fill="#f87171" stroke="#334155" stroke-width="2"/>
+<text x="730" y="136" font-size="16" fill="#0f172a">0,5873</text>
+<text x="730" y="204" font-size="16" fill="#0f172a">0,6429</text>
+<text x="730" y="272" font-size="16" fill="#0f172a">0,6737</text>
+<text x="730" y="340" font-size="16" fill="#0f172a">0,6931</text>
+<text x="730" y="408" font-size="16" fill="#0f172a">0,7045</text>
+<text x="730" y="476" font-size="16" fill="#0f172a">1,2721</text>
+<text x="880" y="136" font-size="18" text-anchor="middle" fill="#0f172a">0,2017</text>
+<text x="880" y="204" font-size="18" text-anchor="middle" fill="#0f172a">0,2252</text>
+<text x="880" y="272" font-size="18" text-anchor="middle" fill="#0f172a">0,2403</text>
+<text x="880" y="340" font-size="18" text-anchor="middle" fill="#0f172a">0,2500</text>
+<text x="880" y="408" font-size="18" text-anchor="middle" fill="#0f172a">0,2235</text>
+<text x="880" y="476" font-size="18" text-anchor="middle" fill="#0f172a">0,2639</text>
+</svg>

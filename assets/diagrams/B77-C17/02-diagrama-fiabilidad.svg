@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Diagrama de fiabilidad de tres modelos sintéticos</title>
+<desc>Gráfico con el pronóstico medio de cada cubo en el eje horizontal y la frecuencia observada en el eje vertical. El oráculo sigue la diagonal, el modelo sobreconfiado es más plano que la diagonal y el modelo tímido es más empinado y ocupa solo un tramo central.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Diagrama de fiabilidad (cubos de ancho 0,1)</text>
+<rect x="120" y="80" width="400" height="400" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<line x1="120" y1="480" x2="520" y2="80" stroke="#64748b" stroke-width="2" stroke-dasharray="8 6"/>
+<polyline points="148,452 180,420 220,380 260,344 300,296 340,256 380,224 416,180 456,132 492,112" fill="none" stroke="#16a34a" stroke-width="4"/>
+<polyline points="132,408 180,348 220,332 260,300 300,284 340,280 380,244 420,232 460,216 500,160" fill="none" stroke="#dc2626" stroke-width="4"/>
+<polyline points="272,436 300,348 336,228 364,120" fill="none" stroke="#2563eb" stroke-width="4"/>
+<circle cx="148" cy="452" r="5" fill="#16a34a"/>
+<circle cx="492" cy="112" r="5" fill="#16a34a"/>
+<circle cx="132" cy="408" r="5" fill="#dc2626"/>
+<circle cx="500" cy="160" r="5" fill="#dc2626"/>
+<circle cx="272" cy="436" r="5" fill="#2563eb"/>
+<circle cx="364" cy="120" r="5" fill="#2563eb"/>
+<text x="320" y="526" font-size="16" text-anchor="middle" fill="#0f172a">Pronóstico medio del cubo</text>
+<text x="52" y="280" font-size="16" text-anchor="middle" fill="#0f172a" transform="rotate(-90 52 280)">Frecuencia observada</text>
+<text x="120" y="502" font-size="14" text-anchor="middle" fill="#475569">0</text>
+<text x="520" y="502" font-size="14" text-anchor="middle" fill="#475569">1</text>
+<text x="108" y="486" font-size="14" text-anchor="end" fill="#475569">0</text>
+<text x="108" y="90" font-size="14" text-anchor="end" fill="#475569">1</text>
+<rect x="580" y="100" width="380" height="330" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<line x1="600" y1="140" x2="650" y2="140" stroke="#16a34a" stroke-width="5"/>
+<text x="664" y="146" font-size="16" fill="#0f172a">Oráculo: sigue la diagonal</text>
+<line x1="600" y1="200" x2="650" y2="200" stroke="#dc2626" stroke-width="5"/>
+<text x="664" y="206" font-size="16" fill="#0f172a">Sobreconfiado: más plano</text>
+<text x="664" y="228" font-size="15" fill="#475569">declara 0,03 y ocurre 0,18</text>
+<text x="664" y="250" font-size="15" fill="#475569">declara 0,95 y ocurre 0,80</text>
+<line x1="600" y1="300" x2="650" y2="300" stroke="#2563eb" stroke-width="5"/>
+<text x="664" y="306" font-size="16" fill="#0f172a">Tímido: más empinado</text>
+<text x="664" y="328" font-size="15" fill="#475569">declara 0,38 y ocurre 0,11</text>
+<text x="664" y="350" font-size="15" fill="#475569">declara 0,61 y ocurre 0,90</text>
+<line x1="600" y1="395" x2="650" y2="395" stroke="#64748b" stroke-width="3" stroke-dasharray="8 6"/>
+<text x="664" y="401" font-size="16" fill="#0f172a">Diagonal: calibración ideal</text>
+</svg>

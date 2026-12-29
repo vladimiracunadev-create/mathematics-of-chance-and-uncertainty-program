@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Máximo esperado de varias exactitudes que solo dependen del azar</title>
+<desc>Barras con la exactitud esperada del mejor de m configuraciones independientes en 100 casos, cuando todas aciertan con probabilidad un medio: 1 configuración 0,500, 5 dan 0,558, 25 dan 0,598, 125 dan 0,629 y 1000 dan 0,661. Una línea marca 0,5.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">El mejor de muchos azares parece una habilidad</text>
+<text x="500" y="78" font-size="16" text-anchor="middle" fill="#334155">Exactitud esperada del mejor de m configuraciones, 100 casos, azar puro (cálculo exacto)</text>
+<line x1="100" y1="420" x2="940" y2="420" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="260" x2="940" y2="260" stroke="#94a3b8" stroke-dasharray="6 6"/>
+<text x="90" y="266" font-size="16" text-anchor="end" fill="#0f172a">0,50</text>
+<rect x="150" y="260" width="110" height="160" fill="#38bdf8" stroke="#334155"/>
+<rect x="320" y="241" width="110" height="179" fill="#38bdf8" stroke="#334155"/>
+<rect x="490" y="229" width="110" height="191" fill="#38bdf8" stroke="#334155"/>
+<rect x="660" y="219" width="110" height="201" fill="#f97316" stroke="#334155"/>
+<rect x="830" y="208" width="110" height="212" fill="#f97316" stroke="#334155"/>
+<text x="205" y="250" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">0,500</text>
+<text x="375" y="231" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">0,558</text>
+<text x="545" y="219" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">0,598</text>
+<text x="715" y="209" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">0,629</text>
+<text x="885" y="198" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">0,661</text>
+<text x="205" y="448" font-size="16" text-anchor="middle" fill="#0f172a">m = 1</text>
+<text x="375" y="448" font-size="16" text-anchor="middle" fill="#0f172a">m = 5</text>
+<text x="545" y="448" font-size="16" text-anchor="middle" fill="#0f172a">m = 25</text>
+<text x="715" y="448" font-size="16" text-anchor="middle" fill="#0f172a">m = 125</text>
+<text x="885" y="448" font-size="16" text-anchor="middle" fill="#0f172a">m = 1000</text>
+<rect x="40" y="470" width="920" height="70" rx="8" fill="#fee2e2" stroke="#b91c1c"/>
+<text x="60" y="498" font-size="16" fill="#0f172a">Todas las configuraciones aciertan con probabilidad 0,5 en cada caso. Aun así, el mejor de 1000 parece</text>
+<text x="60" y="522" font-size="16" fill="#0f172a">acertar un 66 %. La simulación de la clase (validación 0,623 con 125) queda cerca de 0,629.</text>
+</svg>

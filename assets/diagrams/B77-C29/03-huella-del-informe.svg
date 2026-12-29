@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>La huella de un informe detecta cualquier cambio</title>
+<desc>Dos filas. Fila superior: la configuración fija pasa por el experimento, produce un informe y su huella 70d03f37b82a; al repetir se obtiene la misma huella. Fila inferior: con un solo parámetro cambiado (201 remuestreos en lugar de 200) la huella pasa a adac3b471068. La huella no dice qué cambió, solo que algo cambió.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Mismo procedimiento, misma huella; un cambio, otra huella</text>
+<rect x="40" y="95" width="200" height="90" rx="8" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="140" y="130" font-size="16" text-anchor="middle" fill="#0f172a">configuración fija</text>
+<text x="140" y="155" font-size="16" text-anchor="middle" fill="#0f172a">200 remuestreos</text>
+<rect x="300" y="95" width="200" height="90" rx="8" fill="#fef9c3" stroke="#a16207" stroke-width="2"/>
+<text x="400" y="130" font-size="16" text-anchor="middle" fill="#0f172a">experimento</text>
+<text x="400" y="155" font-size="16" text-anchor="middle" fill="#0f172a">semillas fijas</text>
+<rect x="560" y="95" width="180" height="90" rx="8" fill="#fef9c3" stroke="#a16207" stroke-width="2"/>
+<text x="650" y="130" font-size="16" text-anchor="middle" fill="#0f172a">informe JSON</text>
+<text x="650" y="155" font-size="16" text-anchor="middle" fill="#0f172a">AUC, Brier, IC</text>
+<rect x="800" y="95" width="160" height="90" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="880" y="130" font-size="16" text-anchor="middle" fill="#0f172a">huella</text>
+<text x="880" y="155" font-size="16" text-anchor="middle" fill="#0f172a">70d03f37b82a</text>
+<line x1="242" y1="140" x2="298" y2="140" stroke="#334155" stroke-width="3"/>
+<polygon points="298,140 286,133 286,147" fill="#334155"/>
+<line x1="502" y1="140" x2="558" y2="140" stroke="#334155" stroke-width="3"/>
+<polygon points="558,140 546,133 546,147" fill="#334155"/>
+<line x1="742" y1="140" x2="798" y2="140" stroke="#334155" stroke-width="3"/>
+<polygon points="798,140 786,133 786,147" fill="#334155"/>
+<text x="500" y="222" font-size="18" text-anchor="middle" fill="#15803d" font-weight="bold">Se repite con lo mismo: la huella es idéntica (verdadero)</text>
+<rect x="40" y="275" width="200" height="90" rx="8" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+<text x="140" y="310" font-size="16" text-anchor="middle" fill="#0f172a">un parámetro distinto</text>
+<text x="140" y="335" font-size="16" text-anchor="middle" fill="#0f172a">201 remuestreos</text>
+<rect x="300" y="275" width="200" height="90" rx="8" fill="#fef9c3" stroke="#a16207" stroke-width="2"/>
+<text x="400" y="310" font-size="16" text-anchor="middle" fill="#0f172a">experimento</text>
+<text x="400" y="335" font-size="16" text-anchor="middle" fill="#0f172a">semillas fijas</text>
+<rect x="560" y="275" width="180" height="90" rx="8" fill="#fef9c3" stroke="#a16207" stroke-width="2"/>
+<text x="650" y="310" font-size="16" text-anchor="middle" fill="#0f172a">informe JSON</text>
+<text x="650" y="335" font-size="16" text-anchor="middle" fill="#0f172a">AUC, Brier, IC</text>
+<rect x="800" y="275" width="160" height="90" rx="8" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+<text x="880" y="310" font-size="16" text-anchor="middle" fill="#0f172a">huella</text>
+<text x="880" y="335" font-size="16" text-anchor="middle" fill="#0f172a">adac3b471068</text>
+<line x1="242" y1="320" x2="298" y2="320" stroke="#334155" stroke-width="3"/>
+<polygon points="298,320 286,313 286,327" fill="#334155"/>
+<line x1="502" y1="320" x2="558" y2="320" stroke="#334155" stroke-width="3"/>
+<polygon points="558,320 546,313 546,327" fill="#334155"/>
+<line x1="742" y1="320" x2="798" y2="320" stroke="#334155" stroke-width="3"/>
+<polygon points="798,320 786,313 786,327" fill="#334155"/>
+<text x="500" y="402" font-size="18" text-anchor="middle" fill="#b91c1c" font-weight="bold">Un solo cambio: la huella es otra</text>
+<rect x="40" y="430" width="920" height="105" rx="8" fill="#e0f2fe" stroke="#0369a1"/>
+<text x="60" y="460" font-size="16" fill="#0f172a">La huella sirve para comprobar que dos ejecuciones coinciden, pero no dice qué cambió ni por qué.</text>
+<text x="60" y="488" font-size="16" fill="#0f172a">Por eso se guarda también la configuración completa dentro del informe, y se compara campo a campo.</text>
+<text x="60" y="516" font-size="16" fill="#0f172a">Reproducir exactamente es posible con semillas fijas; reproducir en esencia exige además varias particiones.</text>
+</svg>

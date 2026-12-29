@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cómo elegir la partición según qué será nuevo en producción</title>
+<desc>Árbol de decisión con dos preguntas: si llegarán entidades nuevas y si se predice el futuro. Las cuatro respuestas llevan a partición por filas, por grupos, temporal o por grupos y temporal a la vez.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">¿Qué será nuevo cuando se use el modelo?</text>
+<rect x="300" y="70" width="400" height="70" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="500" y="100" font-size="18" text-anchor="middle" fill="#0f172a">¿Llegarán entidades nuevas</text>
+<text x="500" y="125" font-size="18" text-anchor="middle" fill="#0f172a">(personas, máquinas, tiendas)?</text>
+<line x1="400" y1="140" x2="250" y2="210" stroke="#334155" stroke-width="3"/>
+<line x1="600" y1="140" x2="750" y2="210" stroke="#334155" stroke-width="3"/>
+<text x="300" y="165" font-size="18" fill="#15803d" font-weight="bold">Sí</text>
+<text x="690" y="165" font-size="18" fill="#b91c1c" font-weight="bold">No</text>
+<rect x="60" y="210" width="380" height="70" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="250" y="240" font-size="18" text-anchor="middle" fill="#0f172a">¿Se predice además</text>
+<text x="250" y="265" font-size="18" text-anchor="middle" fill="#0f172a">una fecha posterior?</text>
+<rect x="560" y="210" width="380" height="70" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="750" y="240" font-size="18" text-anchor="middle" fill="#0f172a">¿Se predice</text>
+<text x="750" y="265" font-size="18" text-anchor="middle" fill="#0f172a">una fecha posterior?</text>
+<line x1="160" y1="280" x2="120" y2="350" stroke="#334155" stroke-width="3"/>
+<line x1="340" y1="280" x2="380" y2="350" stroke="#334155" stroke-width="3"/>
+<line x1="660" y1="280" x2="620" y2="350" stroke="#334155" stroke-width="3"/>
+<line x1="840" y1="280" x2="880" y2="350" stroke="#334155" stroke-width="3"/>
+<text x="110" y="318" font-size="16" fill="#b91c1c" font-weight="bold">No</text>
+<text x="370" y="318" font-size="16" fill="#15803d" font-weight="bold">Sí</text>
+<text x="610" y="318" font-size="16" fill="#b91c1c" font-weight="bold">No</text>
+<text x="870" y="318" font-size="16" fill="#15803d" font-weight="bold">Sí</text>
+<rect x="20" y="350" width="230" height="110" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="135" y="385" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">Por grupos</text>
+<text x="135" y="415" font-size="16" text-anchor="middle" fill="#0f172a">Entidades enteras</text>
+<text x="135" y="438" font-size="16" text-anchor="middle" fill="#0f172a">a un solo lado</text>
+<rect x="270" y="350" width="230" height="110" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="385" y="385" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">Grupos y tiempo</text>
+<text x="385" y="415" font-size="16" text-anchor="middle" fill="#0f172a">Entidades nuevas y</text>
+<text x="385" y="438" font-size="16" text-anchor="middle" fill="#0f172a">fechas posteriores</text>
+<rect x="510" y="350" width="230" height="110" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="625" y="385" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">Por filas</text>
+<text x="625" y="415" font-size="16" text-anchor="middle" fill="#0f172a">Solo si las filas son</text>
+<text x="625" y="438" font-size="16" text-anchor="middle" fill="#0f172a">realmente independientes</text>
+<rect x="760" y="350" width="230" height="110" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="875" y="385" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">Temporal</text>
+<text x="875" y="415" font-size="16" text-anchor="middle" fill="#0f172a">Corte en el tiempo,</text>
+<text x="875" y="438" font-size="16" text-anchor="middle" fill="#0f172a">con hueco si hace falta</text>
+<text x="500" y="505" font-size="18" text-anchor="middle" fill="#0f172a">La partición debe ser tan estricta como la producción, y no más</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#475569">Demasiado laxa infla la métrica; demasiado estricta la deprime</text>
+</svg>

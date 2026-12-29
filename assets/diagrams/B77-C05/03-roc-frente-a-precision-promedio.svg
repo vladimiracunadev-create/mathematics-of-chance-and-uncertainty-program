@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>AUC ROC y precisión promedio con dos prevalencias</title>
+<desc>Barras agrupadas para dos mundos sintéticos con el mismo tipo de puntuación. Con prevalencia 0,30, el AUC ROC es 0,8990 y la precisión promedio 0,8138. Con prevalencia 0,02, el AUC ROC es 0,9082 y la precisión promedio cae a 0,3294.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La ROC no nota la rareza; la precisión promedio sí</text>
+<line x1="100" y1="480" x2="600" y2="480" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="480" x2="100" y2="100" stroke="#334155" stroke-width="2"/>
+<text x="44" y="290" font-size="16" text-anchor="middle" fill="#0f172a" transform="rotate(-90 44 290)">Valor de la métrica</text>
+<text x="86" y="486" font-size="14" text-anchor="end" fill="#475569">0</text>
+<text x="86" y="290" font-size="14" text-anchor="end" fill="#475569">0,5</text>
+<text x="86" y="106" font-size="14" text-anchor="end" fill="#475569">1</text>
+<rect x="150" y="138.4" width="90" height="341.6" fill="#93c5fd" stroke="#334155" stroke-width="2"/>
+<rect x="250" y="170.8" width="90" height="309.2" fill="#4ade80" stroke="#334155" stroke-width="2"/>
+<rect x="400" y="135" width="90" height="345" fill="#93c5fd" stroke="#334155" stroke-width="2"/>
+<rect x="500" y="354.8" width="90" height="125.2" fill="#fca5a5" stroke="#334155" stroke-width="2"/>
+<text x="195" y="129" font-size="16" text-anchor="middle" fill="#0f172a">0,8990</text>
+<text x="295" y="162" font-size="16" text-anchor="middle" fill="#0f172a">0,8138</text>
+<text x="445" y="126" font-size="16" text-anchor="middle" fill="#0f172a">0,9082</text>
+<text x="545" y="346" font-size="16" text-anchor="middle" fill="#0f172a">0,3294</text>
+<text x="245" y="508" font-size="16" text-anchor="middle" fill="#0f172a">prevalencia 0,30</text>
+<text x="495" y="508" font-size="16" text-anchor="middle" fill="#0f172a">prevalencia 0,02</text>
+<rect x="640" y="110" width="330" height="130" rx="10" fill="#dbeafe" stroke="#334155" stroke-width="2"/>
+<text x="805" y="145" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Azul: AUC ROC</text>
+<text x="805" y="178" font-size="16" text-anchor="middle" fill="#0f172a">Casi igual en ambos mundos:</text>
+<text x="805" y="203" font-size="16" text-anchor="middle" fill="#0f172a">0,899 y 0,908.</text>
+<rect x="640" y="260" width="330" height="130" rx="10" fill="#dcfce7" stroke="#334155" stroke-width="2"/>
+<text x="805" y="295" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Verde y rojo: precisión promedio</text>
+<text x="805" y="328" font-size="16" text-anchor="middle" fill="#0f172a">Cae de 0,814 a 0,329 al</text>
+<text x="805" y="353" font-size="16" text-anchor="middle" fill="#0f172a">volverse raros los positivos.</text>
+<rect x="640" y="410" width="330" height="90" rx="10" fill="#fef3c7" stroke="#334155" stroke-width="2"/>
+<text x="805" y="445" font-size="16" text-anchor="middle" fill="#0f172a">Misma separación, otra utilidad</text>
+<text x="805" y="470" font-size="16" text-anchor="middle" fill="#0f172a">práctica para quien recibe alarmas.</text>
+</svg>

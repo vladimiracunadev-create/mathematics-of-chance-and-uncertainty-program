@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Tres conjuntos con funciones distintas: entrenar, elegir y medir</title>
+<desc>Esquema con tres bloques. Entrenamiento: ajusta los parámetros del modelo. Validación: sirve para elegir hiperparámetros y puede usarse muchas veces. Prueba: se usa una sola vez al final, con la configuración ya fijada. Una flecha tachada muestra que elegir con la prueba la contamina.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cada conjunto tiene una sola tarea</text>
+<rect x="40" y="90" width="270" height="150" rx="10" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="175" y="125" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Entrenamiento</text>
+<text x="175" y="160" font-size="16" text-anchor="middle" fill="#0f172a">ajusta los parámetros</text>
+<text x="175" y="185" font-size="16" text-anchor="middle" fill="#0f172a">del modelo</text>
+<text x="175" y="215" font-size="16" text-anchor="middle" fill="#0f172a">(pesos, umbrales)</text>
+<rect x="365" y="90" width="270" height="150" rx="10" fill="#fef9c3" stroke="#a16207" stroke-width="2"/>
+<text x="500" y="125" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Validación</text>
+<text x="500" y="160" font-size="16" text-anchor="middle" fill="#0f172a">elige hiperparámetros</text>
+<text x="500" y="185" font-size="16" text-anchor="middle" fill="#0f172a">se puede consultar</text>
+<text x="500" y="215" font-size="16" text-anchor="middle" fill="#0f172a">muchas veces</text>
+<rect x="690" y="90" width="270" height="150" rx="10" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="825" y="125" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Prueba</text>
+<text x="825" y="160" font-size="16" text-anchor="middle" fill="#0f172a">mide el resultado final</text>
+<text x="825" y="185" font-size="16" text-anchor="middle" fill="#0f172a">se abre una sola vez</text>
+<text x="825" y="215" font-size="16" text-anchor="middle" fill="#0f172a">con todo ya fijado</text>
+<line x1="312" y1="165" x2="363" y2="165" stroke="#334155" stroke-width="3"/>
+<polygon points="363,165 351,158 351,172" fill="#334155"/>
+<line x1="637" y1="165" x2="688" y2="165" stroke="#334155" stroke-width="3"/>
+<polygon points="688,165 676,158 676,172" fill="#334155"/>
+<path d="M825 245 L825 300 L500 300 L500 246" fill="none" stroke="#b91c1c" stroke-width="3" stroke-dasharray="8 6"/>
+<line x1="640" y1="285" x2="680" y2="315" stroke="#b91c1c" stroke-width="5"/>
+<line x1="680" y1="285" x2="640" y2="315" stroke="#b91c1c" stroke-width="5"/>
+<text x="500" y="345" font-size="18" text-anchor="middle" fill="#b91c1c" font-weight="bold">Prohibido: volver a elegir mirando la prueba</text>
+<rect x="40" y="375" width="920" height="155" rx="8" fill="#e0f2fe" stroke="#0369a1"/>
+<text x="60" y="407" font-size="18" fill="#0f172a" font-weight="bold">Qué pasa si se rompe la regla</text>
+<text x="60" y="437" font-size="16" fill="#0f172a">Cada vez que se mira la prueba para decidir algo, la prueba pasa a funcionar como validación.</text>
+<text x="60" y="465" font-size="16" fill="#0f172a">Entonces el número final ya no mide un caso nuevo: mide el mejor de todos los intentos.</text>
+<text x="60" y="493" font-size="16" fill="#0f172a">Si no queda ningún conjunto virgen, hay que reunir datos nuevos para poder medir.</text>
+<text x="60" y="518" font-size="16" fill="#0f172a">Con pocos datos se usa validación cruzada anidada, que repite este esquema por capas.</text>
+</svg>

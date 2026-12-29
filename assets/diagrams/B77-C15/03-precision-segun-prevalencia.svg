@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Precisión de un modelo con recall 0,8 según la prevalencia</title>
+<desc>Curva de la precisión en función de la prevalencia, en escala logarítmica, para un modelo con recall 0,8 y tasa de falsos positivos 0,2551. Pasa por 0,031 con prevalencia 0,01, por 0,258 con 0,1 y por 0,758 con 0,5.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">El mismo modelo, con recall 0,8, en mundos de distinta prevalencia</text>
+<line x1="100" y1="440" x2="900" y2="440" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="100" x2="100" y2="440" stroke="#334155" stroke-width="2"/>
+<text x="90" y="445" font-size="16" text-anchor="end" fill="#0f172a">0</text>
+<text x="90" y="275" font-size="16" text-anchor="end" fill="#0f172a">0,5</text>
+<text x="90" y="110" font-size="16" text-anchor="end" fill="#0f172a">1</text>
+<line x1="100" y1="270" x2="900" y2="270" stroke="#e2e8f0" stroke-width="1"/>
+<polyline points="100,435 134,433 167,432 201,430 235,427 268,424 302,420 336,416 370,410 403,403 437,395 471,385 504,373 538,359 572,342 605,324 639,303 673,279 706,254 740,228 774,200 808,172 841,145 875,119" fill="none" stroke="#1d4ed8" stroke-width="4"/>
+<circle cx="205" cy="430" r="9" fill="#f87171" stroke="#334155" stroke-width="2"/>
+<circle cx="552" cy="352" r="9" fill="#fcd34d" stroke="#334155" stroke-width="2"/>
+<circle cx="795" cy="182" r="9" fill="#4ade80" stroke="#334155" stroke-width="2"/>
+<text x="215" y="405" font-size="18" fill="#0f172a">0,031</text>
+<text x="215" y="385" font-size="16" fill="#0f172a">prevalencia 0,01</text>
+<text x="562" y="335" font-size="18" fill="#0f172a">0,258</text>
+<text x="562" y="315" font-size="16" fill="#0f172a">prevalencia 0,1</text>
+<text x="640" y="165" font-size="18" fill="#0f172a">0,758</text>
+<text x="640" y="145" font-size="16" fill="#0f172a">prevalencia 0,5</text>
+<text x="100" y="465" font-size="16" text-anchor="middle" fill="#0f172a">0,005</text>
+<text x="448" y="465" font-size="16" text-anchor="middle" fill="#0f172a">0,05</text>
+<text x="900" y="465" font-size="16" text-anchor="middle" fill="#0f172a">1</text>
+<text x="500" y="495" font-size="16" text-anchor="middle" fill="#0f172a">Prevalencia (escala logarítmica)</text>
+<text x="500" y="525" font-size="16" text-anchor="middle" fill="#475569">Precisión = π · 0,8 / (π · 0,8 + (1 − π) · 0,2551): las propiedades del modelo no cambian, la precisión sí</text>
+</svg>

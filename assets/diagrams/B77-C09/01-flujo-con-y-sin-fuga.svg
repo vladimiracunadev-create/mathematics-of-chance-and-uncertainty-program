@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Dos flujos de evaluación: con fuga y sin fuga</title>
+<desc>A la izquierda, un flujo incorrecto que selecciona columnas con todos los datos antes de partir. A la derecha, un flujo correcto que parte primero y selecciona dentro de cada pliegue de entrenamiento.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">El orden de los pasos decide si hay fuga</text>
+<text x="250" y="85" font-size="20" text-anchor="middle" font-weight="bold" fill="#b91c1c">Con fuga</text>
+<text x="750" y="85" font-size="20" text-anchor="middle" font-weight="bold" fill="#15803d">Sin fuga</text>
+<line x1="500" y1="65" x2="500" y2="530" stroke="#94a3b8" stroke-width="2" stroke-dasharray="6 6"/>
+<rect x="80" y="105" width="340" height="60" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="250" y="142" font-size="18" text-anchor="middle" fill="#0f172a">1. Elegir 10 columnas (todos)</text>
+<rect x="80" y="205" width="340" height="60" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="250" y="242" font-size="18" text-anchor="middle" fill="#0f172a">2. Partir en pliegues</text>
+<rect x="80" y="305" width="340" height="60" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="250" y="342" font-size="18" text-anchor="middle" fill="#0f172a">3. Entrenar con los pliegues</text>
+<rect x="80" y="405" width="340" height="60" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="250" y="442" font-size="18" text-anchor="middle" fill="#0f172a">4. Medir en el pliegue de prueba</text>
+<line x1="250" y1="165" x2="250" y2="205" stroke="#334155" stroke-width="3"/>
+<line x1="250" y1="265" x2="250" y2="305" stroke="#334155" stroke-width="3"/>
+<line x1="250" y1="365" x2="250" y2="405" stroke="#334155" stroke-width="3"/>
+<text x="250" y="500" font-size="16" text-anchor="middle" fill="#b91c1c">La prueba ya influyó en el paso 1</text>
+<text x="250" y="523" font-size="16" text-anchor="middle" fill="#0f172a">Exactitud sobre ruido: 0,8233</text>
+<rect x="580" y="105" width="340" height="60" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="750" y="142" font-size="18" text-anchor="middle" fill="#0f172a">1. Partir en pliegues</text>
+<rect x="540" y="205" width="420" height="205" fill="#dcfce7" stroke="#15803d" stroke-width="3"/>
+<text x="750" y="232" font-size="16" text-anchor="middle" font-weight="bold" fill="#15803d">Dentro de cada vuelta</text>
+<rect x="580" y="245" width="340" height="45" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="750" y="274" font-size="18" text-anchor="middle" fill="#0f172a">2. Elegir 10 columnas (entren.)</text>
+<rect x="580" y="298" width="340" height="45" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="750" y="327" font-size="18" text-anchor="middle" fill="#0f172a">3. Entrenar con entrenamiento</text>
+<rect x="580" y="351" width="340" height="45" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="750" y="380" font-size="18" text-anchor="middle" fill="#0f172a">4. Medir en la prueba de la vuelta</text>
+<line x1="750" y1="165" x2="750" y2="205" stroke="#334155" stroke-width="3"/>
+<rect x="580" y="430" width="340" height="40" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="750" y="457" font-size="18" text-anchor="middle" fill="#0f172a">5. Promediar los pliegues</text>
+<line x1="750" y1="410" x2="750" y2="430" stroke="#334155" stroke-width="3"/>
+<text x="750" y="500" font-size="16" text-anchor="middle" fill="#15803d">La prueba solo se usa para contar</text>
+<text x="750" y="523" font-size="16" text-anchor="middle" fill="#0f172a">Exactitud sobre ruido: 0,4633</text>
+</svg>
