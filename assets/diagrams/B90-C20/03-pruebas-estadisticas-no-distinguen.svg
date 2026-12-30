@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Tres generadores dentro de la banda de una prueba chi-cuadrado</title>
+<desc>Valores de chi-cuadrado sobre 200 000 bytes con 255 grados de libertad, media 255 y desviación típica 22,6. El generador criptográfico con hash da 245,7; el Mersenne Twister, 270,5; un congruencial lineal con sus bits altos, 251,2. Los tres caen dentro de la banda de dos desviaciones, de 210 a 300, aunque el congruencial es predecible y el Mersenne Twister no es criptográfico.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La prueba no ve la diferencia que importa</text>
+<text x="500" y="68" font-size="16" text-anchor="middle" fill="#475569">Chi-cuadrado sobre 200 000 bytes; esperado 255 con desviación típica 22,6</text>
+<rect x="173" y="130" width="654" height="260" fill="#dcfce7" stroke="#86efac"/>
+<line x1="100" y1="410" x2="900" y2="410" stroke="#334155" stroke-width="2"/>
+<line x1="500" y1="130" x2="500" y2="410" stroke="#15803d" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="173" y="436" font-size="15" text-anchor="middle" fill="#0f172a">210</text>
+<text x="500" y="436" font-size="15" text-anchor="middle" fill="#0f172a">255</text>
+<text x="827" y="436" font-size="15" text-anchor="middle" fill="#0f172a">300</text>
+<text x="500" y="122" font-size="15" text-anchor="middle" fill="#15803d">media esperada</text>
+<text x="500" y="458" font-size="15" text-anchor="middle" fill="#475569">banda de dos desviaciones típicas</text>
+<circle cx="432" cy="180" r="12" fill="#1d4ed8" stroke="#1e3a8a" stroke-width="2"/>
+<circle cx="612" cy="270" r="12" fill="#b45309" stroke="#78350f" stroke-width="2"/>
+<circle cx="472" cy="360" r="12" fill="#b91c1c" stroke="#7f1d1d" stroke-width="2"/>
+<text x="460" y="186" font-size="16" fill="#0f172a">generador con hash: 245,7</text>
+<text x="640" y="276" font-size="16" fill="#0f172a">Mersenne Twister: 270,5</text>
+<text x="500" y="366" font-size="16" fill="#0f172a">congruencial, bits altos: 251,2</text>
+<text x="500" y="500" font-size="16" text-anchor="middle" fill="#0f172a">Los tres pasan. El congruencial se predice con una sola salida y el Mersenne Twister no es criptográfico.</text>
+<text x="500" y="530" font-size="15" text-anchor="middle" fill="#475569">La salida que parece uniforme no dice quién conoce el estado.</text>
+</svg>

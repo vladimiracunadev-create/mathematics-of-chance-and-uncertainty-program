@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Regla de von Neumann para parejas de bits</title>
+<desc>Las cuatro parejas posibles 00, 01, 10 y 11 con sus probabilidades para una fuente con P(1)=0,7: 0,09, 0,21, 0,21 y 0,49. Las parejas 00 y 11 se descartan; 01 produce un cero y 10 produce un uno, ambos con probabilidad 0,21.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Von Neumann: se leen parejas y se descartan las iguales</text>
+<text x="130" y="110" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Pareja</text>
+<text x="330" y="110" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Probabilidad</text>
+<text x="640" y="110" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Decisión</text>
+<rect x="60" y="130" width="140" height="60" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="130" y="168" font-size="22" text-anchor="middle" fill="#0f172a">00</text>
+<rect x="230" y="145" width="64" height="30" fill="#94a3b8" stroke="#334155"/>
+<text x="310" y="168" font-size="18" fill="#0f172a">0,09</text>
+<rect x="500" y="130" width="400" height="60" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="700" y="168" font-size="18" text-anchor="middle" fill="#0f172a">se descarta</text>
+<rect x="60" y="210" width="140" height="60" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="130" y="248" font-size="22" text-anchor="middle" fill="#0f172a">01</text>
+<rect x="230" y="225" width="150" height="30" fill="#38bdf8" stroke="#334155"/>
+<text x="396" y="248" font-size="18" fill="#0f172a">0,21</text>
+<rect x="500" y="210" width="400" height="60" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="700" y="248" font-size="18" text-anchor="middle" fill="#0f172a">sale un 0</text>
+<rect x="60" y="290" width="140" height="60" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="130" y="328" font-size="22" text-anchor="middle" fill="#0f172a">10</text>
+<rect x="230" y="305" width="150" height="30" fill="#38bdf8" stroke="#334155"/>
+<text x="396" y="328" font-size="18" fill="#0f172a">0,21</text>
+<rect x="500" y="290" width="400" height="60" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="700" y="328" font-size="18" text-anchor="middle" fill="#0f172a">sale un 1</text>
+<rect x="60" y="370" width="140" height="60" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="130" y="408" font-size="22" text-anchor="middle" fill="#0f172a">11</text>
+<rect x="230" y="385" width="350" height="30" fill="#94a3b8" stroke="#334155"/>
+<text x="596" y="408" font-size="18" fill="#0f172a">0,49</text>
+<rect x="500" y="370" width="400" height="60" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="700" y="408" font-size="18" text-anchor="middle" fill="#0f172a">se descarta</text>
+<text x="500" y="480" font-size="18" text-anchor="middle" fill="#0f172a">Las dos parejas que sobreviven tienen la misma probabilidad: la salida es justa.</text>
+<text x="500" y="515" font-size="16" text-anchor="middle" fill="#475569">Solo vale si los bits son independientes y el sesgo es el mismo en cada posición.</text>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Sesgo residual tras combinar k bits con XOR</title>
+<desc>Barras del sesgo teórico de la salida al combinar k bits de una fuente con sesgo 0,2: 0,2000 para k igual a 1, 0,0800 para 2, 0,0320 para 3 y 0,0128 para 4. Debajo se indica que la cantidad de bits de salida se divide por k.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">XOR de k bits: menos sesgo, menos bits</text>
+<line x1="120" y1="400" x2="900" y2="400" stroke="#334155" stroke-width="2"/>
+<line x1="120" y1="400" x2="120" y2="100" stroke="#334155" stroke-width="2"/>
+<text x="110" y="405" font-size="16" text-anchor="end" fill="#0f172a">0</text>
+<text x="110" y="110" font-size="16" text-anchor="end" fill="#0f172a">0,20</text>
+<rect x="170" y="100" width="120" height="300" fill="#ef4444" stroke="#334155"/>
+<rect x="350" y="280" width="120" height="120" fill="#f59e0b" stroke="#334155"/>
+<rect x="530" y="352" width="120" height="48" fill="#38bdf8" stroke="#334155"/>
+<rect x="710" y="381" width="120" height="19" fill="#16a34a" stroke="#334155"/>
+<text x="230" y="90" font-size="18" text-anchor="middle" fill="#0f172a">0,2000</text>
+<text x="410" y="270" font-size="18" text-anchor="middle" fill="#0f172a">0,0800</text>
+<text x="590" y="342" font-size="18" text-anchor="middle" fill="#0f172a">0,0320</text>
+<text x="770" y="371" font-size="18" text-anchor="middle" fill="#0f172a">0,0128</text>
+<text x="230" y="430" font-size="18" text-anchor="middle" fill="#0f172a">k = 1</text>
+<text x="410" y="430" font-size="18" text-anchor="middle" fill="#0f172a">k = 2</text>
+<text x="590" y="430" font-size="18" text-anchor="middle" fill="#0f172a">k = 3</text>
+<text x="770" y="430" font-size="18" text-anchor="middle" fill="#0f172a">k = 4</text>
+<text x="230" y="460" font-size="16" text-anchor="middle" fill="#475569">200 000 bits</text>
+<text x="410" y="460" font-size="16" text-anchor="middle" fill="#475569">100 000 bits</text>
+<text x="590" y="460" font-size="16" text-anchor="middle" fill="#475569">66 666 bits</text>
+<text x="770" y="460" font-size="16" text-anchor="middle" fill="#475569">50 000 bits</text>
+<text x="500" y="505" font-size="18" text-anchor="middle" fill="#0f172a">Sesgo de salida = 2^(k-1) · sesgo^k, si los bits son independientes.</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#475569">Altura: sesgo teórico. Debajo: bits de salida para 200 000 de entrada.</text>
+</svg>

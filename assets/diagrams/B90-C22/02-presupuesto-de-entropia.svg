@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Presupuesto de entropía mínima según el sesgo del umbral</title>
+<desc>Barras de la entropía mínima por bit para sesgos de umbral de 0, 0,01, 0,02, 0,05 y 0,10: 1,0000, 0,9714, 0,9434, 0,8625 y 0,7370 bits. A la derecha, una nota indica que los disparos en oscuridad descuentan además una fracción d de los bits como no cuánticos.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cada defecto se descuenta de la entropía</text>
+<line x1="80" y1="400" x2="620" y2="400" stroke="#334155" stroke-width="2"/>
+<line x1="80" y1="400" x2="80" y2="100" stroke="#334155" stroke-width="2"/>
+<text x="70" y="405" font-size="16" text-anchor="end" fill="#0f172a">0</text>
+<text x="70" y="110" font-size="16" text-anchor="end" fill="#0f172a">1</text>
+<rect x="100" y="100" width="80" height="300" fill="#16a34a" stroke="#334155"/>
+<rect x="200" y="109" width="80" height="291" fill="#38bdf8" stroke="#334155"/>
+<rect x="300" y="117" width="80" height="283" fill="#38bdf8" stroke="#334155"/>
+<rect x="400" y="141" width="80" height="259" fill="#f59e0b" stroke="#334155"/>
+<rect x="500" y="179" width="80" height="221" fill="#ef4444" stroke="#334155"/>
+<text x="140" y="90" font-size="16" text-anchor="middle" fill="#0f172a">1,0000</text>
+<text x="240" y="99" font-size="16" text-anchor="middle" fill="#0f172a">0,9714</text>
+<text x="340" y="107" font-size="16" text-anchor="middle" fill="#0f172a">0,9434</text>
+<text x="440" y="131" font-size="16" text-anchor="middle" fill="#0f172a">0,8625</text>
+<text x="540" y="169" font-size="16" text-anchor="middle" fill="#0f172a">0,7370</text>
+<text x="140" y="428" font-size="16" text-anchor="middle" fill="#0f172a">e = 0</text>
+<text x="240" y="428" font-size="16" text-anchor="middle" fill="#0f172a">e = 0,01</text>
+<text x="340" y="428" font-size="16" text-anchor="middle" fill="#0f172a">e = 0,02</text>
+<text x="440" y="428" font-size="16" text-anchor="middle" fill="#0f172a">e = 0,05</text>
+<text x="540" y="428" font-size="16" text-anchor="middle" fill="#0f172a">e = 0,10</text>
+<text x="350" y="460" font-size="16" text-anchor="middle" fill="#475569">Entropía mínima por bit si P(1) = 1/2 + e</text>
+<rect x="660" y="100" width="310" height="300" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="815" y="135" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Disparos en oscuridad</text>
+<text x="815" y="170" font-size="16" text-anchor="middle" fill="#0f172a">Fracción d de bits sin origen</text>
+<text x="815" y="192" font-size="16" text-anchor="middle" fill="#0f172a">cuántico: no se cuenta.</text>
+<text x="815" y="235" font-size="16" text-anchor="middle" fill="#0f172a">d = 0,01: valen 990 de 1000</text>
+<text x="815" y="265" font-size="16" text-anchor="middle" fill="#0f172a">d = 0,05: valen 950 de 1000</text>
+<text x="815" y="295" font-size="16" text-anchor="middle" fill="#0f172a">d = 0,20: valen 800 de 1000</text>
+<text x="815" y="345" font-size="16" text-anchor="middle" fill="#475569">Los dos descuentos se</text>
+<text x="815" y="367" font-size="16" text-anchor="middle" fill="#475569">acumulan en el presupuesto.</text>
+<text x="500" y="520" font-size="18" text-anchor="middle" fill="#0f172a">Presupuesto: bits cuánticos contables × entropía mínima por bit.</text>
+</svg>

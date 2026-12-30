@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Memoria del ruido filtrado según la velocidad de muestreo</title>
+<desc>Barras de la probabilidad de que un bit repita al anterior para cuatro cocientes entre período de muestreo y constante de tiempo del filtro: 0,5161 con 3,0; 0,6187 con 1,0; 0,7075 con 0,5; y 0,8610 con 0,1. Un valor de 0,5 sería una fuente sin memoria.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Muestrear rápido un ruido lento: los bits se repiten</text>
+<line x1="120" y1="420" x2="900" y2="420" stroke="#334155" stroke-width="2"/>
+<line x1="120" y1="420" x2="120" y2="100" stroke="#334155" stroke-width="2"/>
+<text x="110" y="425" font-size="16" text-anchor="end" fill="#0f172a">0,5</text>
+<text x="110" y="105" font-size="16" text-anchor="end" fill="#0f172a">0,9</text>
+<line x1="120" y1="420" x2="900" y2="420" stroke="#16a34a" stroke-width="2" stroke-dasharray="6 4"/>
+<rect x="170" y="407" width="120" height="13" fill="#16a34a" stroke="#334155"/>
+<rect x="350" y="325" width="120" height="95" fill="#38bdf8" stroke="#334155"/>
+<rect x="530" y="254" width="120" height="166" fill="#f59e0b" stroke="#334155"/>
+<rect x="710" y="131" width="120" height="289" fill="#ef4444" stroke="#334155"/>
+<text x="230" y="398" font-size="18" text-anchor="middle" fill="#0f172a">0,5161</text>
+<text x="410" y="316" font-size="18" text-anchor="middle" fill="#0f172a">0,6187</text>
+<text x="590" y="245" font-size="18" text-anchor="middle" fill="#0f172a">0,7075</text>
+<text x="770" y="122" font-size="18" text-anchor="middle" fill="#0f172a">0,8610</text>
+<text x="230" y="450" font-size="18" text-anchor="middle" fill="#0f172a">Ts/τ = 3,0</text>
+<text x="410" y="450" font-size="18" text-anchor="middle" fill="#0f172a">Ts/τ = 1,0</text>
+<text x="590" y="450" font-size="18" text-anchor="middle" fill="#0f172a">Ts/τ = 0,5</text>
+<text x="770" y="450" font-size="18" text-anchor="middle" fill="#0f172a">Ts/τ = 0,1</text>
+<text x="500" y="490" font-size="18" text-anchor="middle" fill="#0f172a">Altura: probabilidad de que un bit repita al anterior. Línea verde: 0,5, sin memoria.</text>
+<text x="500" y="525" font-size="16" text-anchor="middle" fill="#475569">Ts es el período de muestreo y τ la constante de tiempo del filtro; ruido gaussiano simulado.</text>
+</svg>

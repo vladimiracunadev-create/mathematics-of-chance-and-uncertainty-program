@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Comparación entre un generador criptográfico determinista y una fuente física</title>
+<desc>Cuadro de seis filas y dos columnas. Origen de la imprevisibilidad: la semilla frente al fenómeno físico. Reproducibilidad: total frente a ninguna. Modelo de seguridad: computacional frente a teoría de la información bajo un modelo físico. Modo de fallo típico: semilla repetida o conocida frente a avería silenciosa. Verificación: indirecta, por el diseño, frente a pruebas de salud continuas. Uso natural: dar muchos bits desde una semilla frente a producir la semilla.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Dos herramientas con trabajos distintos</text>
+<rect x="190" y="60" width="380" height="44" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+<text x="380" y="89" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Generador criptográfico determinista</text>
+<rect x="580" y="60" width="390" height="44" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="775" y="89" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Fuente física (QRNG, ruido)</text>
+<rect x="30" y="112" width="150" height="62" fill="#e2e8f0" stroke="#475569"/>
+<text x="105" y="148" font-size="15" text-anchor="middle" fill="#0f172a" font-weight="bold">Imprevisibilidad</text>
+<rect x="190" y="112" width="380" height="62" fill="#ffffff" stroke="#94a3b8"/>
+<text x="380" y="149" font-size="15" text-anchor="middle" fill="#0f172a">viene toda de la semilla</text>
+<rect x="580" y="112" width="390" height="62" fill="#ffffff" stroke="#94a3b8"/>
+<text x="775" y="149" font-size="15" text-anchor="middle" fill="#0f172a">viene de un fenómeno físico</text>
+<rect x="30" y="182" width="150" height="62" fill="#e2e8f0" stroke="#475569"/>
+<text x="105" y="218" font-size="15" text-anchor="middle" fill="#0f172a" font-weight="bold">Reproducibilidad</text>
+<rect x="190" y="182" width="380" height="62" fill="#ffffff" stroke="#94a3b8"/>
+<text x="380" y="219" font-size="15" text-anchor="middle" fill="#0f172a">total: misma semilla, misma salida</text>
+<rect x="580" y="182" width="390" height="62" fill="#ffffff" stroke="#94a3b8"/>
+<text x="775" y="219" font-size="15" text-anchor="middle" fill="#0f172a">ninguna: cada ejecución es nueva</text>
+<rect x="30" y="252" width="150" height="62" fill="#e2e8f0" stroke="#475569"/>
+<text x="105" y="288" font-size="15" text-anchor="middle" fill="#0f172a" font-weight="bold">Seguridad</text>
+<rect x="190" y="252" width="380" height="62" fill="#ffffff" stroke="#94a3b8"/>
+<text x="380" y="289" font-size="15" text-anchor="middle" fill="#0f172a">computacional: depende de un supuesto</text>
+<rect x="580" y="252" width="390" height="62" fill="#ffffff" stroke="#94a3b8"/>
+<text x="775" y="289" font-size="15" text-anchor="middle" fill="#0f172a">de teoría de la información, bajo un modelo</text>
+<rect x="30" y="322" width="150" height="62" fill="#e2e8f0" stroke="#475569"/>
+<text x="105" y="358" font-size="15" text-anchor="middle" fill="#0f172a" font-weight="bold">Fallo típico</text>
+<rect x="190" y="322" width="380" height="62" fill="#ffffff" stroke="#94a3b8"/>
+<text x="380" y="359" font-size="15" text-anchor="middle" fill="#0f172a">semilla corta, repetida o conocida</text>
+<rect x="580" y="322" width="390" height="62" fill="#ffffff" stroke="#94a3b8"/>
+<text x="775" y="359" font-size="15" text-anchor="middle" fill="#0f172a">avería o deriva que nadie nota</text>
+<rect x="30" y="392" width="150" height="62" fill="#e2e8f0" stroke="#475569"/>
+<text x="105" y="428" font-size="15" text-anchor="middle" fill="#0f172a" font-weight="bold">Verificación</text>
+<rect x="190" y="392" width="380" height="62" fill="#ffffff" stroke="#94a3b8"/>
+<text x="380" y="429" font-size="15" text-anchor="middle" fill="#0f172a">por el diseño; la salida no basta</text>
+<rect x="580" y="392" width="390" height="62" fill="#ffffff" stroke="#94a3b8"/>
+<text x="775" y="429" font-size="15" text-anchor="middle" fill="#0f172a">estimación y pruebas de salud continuas</text>
+<rect x="30" y="462" width="150" height="62" fill="#e2e8f0" stroke="#475569"/>
+<text x="105" y="498" font-size="15" text-anchor="middle" fill="#0f172a" font-weight="bold">Uso natural</text>
+<rect x="190" y="462" width="380" height="62" fill="#ffffff" stroke="#94a3b8"/>
+<text x="380" y="499" font-size="15" text-anchor="middle" fill="#0f172a">repartir muchos bits desde una semilla</text>
+<rect x="580" y="462" width="390" height="62" fill="#ffffff" stroke="#94a3b8"/>
+<text x="775" y="499" font-size="15" text-anchor="middle" fill="#0f172a">producir y renovar esa semilla</text>
+<text x="500" y="548" font-size="15" text-anchor="middle" fill="#475569">No son rivales: el primero necesita al segundo, al menos para empezar.</text>
+</svg>

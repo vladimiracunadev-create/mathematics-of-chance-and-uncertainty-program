@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Estimadores de entropía mínima por bit sobre tres fuentes</title>
+<desc>Para una fuente independiente con p igual a 0,5: teórica 1,0000, Shannon 1,0000, valor más común 0,9683 y Markov 0,9917. Para p igual a 0,7: 0,5146, 0,8819, 0,4985 y 0,5096. Para una cadena de Markov que permanece con probabilidad 0,9: teórica 0,1520, Shannon 1,0000, valor más común 0,9714 y Markov 0,1499. Los estimadores que suponen independencia sobrestiman la entropía de la fuente con memoria.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Veinte mil bits, tres fuentes, cuatro cifras</text>
+<line x1="90" y1="430" x2="940" y2="430" stroke="#334155" stroke-width="2"/>
+<line x1="90" y1="100" x2="90" y2="430" stroke="#334155" stroke-width="2"/>
+<text x="80" y="436" font-size="14" text-anchor="end" fill="#475569">0</text>
+<text x="80" y="283" font-size="14" text-anchor="end" fill="#475569">0,5</text>
+<text x="80" y="136" font-size="14" text-anchor="end" fill="#475569">1,0</text>
+<line x1="90" y1="283" x2="940" y2="283" stroke="#e2e8f0"/>
+<line x1="90" y1="130" x2="940" y2="130" stroke="#e2e8f0"/>
+<rect x="120" y="130" width="50" height="300" fill="#94a3b8" stroke="#334155"/>
+<rect x="175" y="130" width="50" height="300" fill="#38bdf8" stroke="#0c4a6e"/>
+<rect x="230" y="139" width="50" height="291" fill="#fbbf24" stroke="#92400e"/>
+<rect x="285" y="133" width="50" height="297" fill="#4ade80" stroke="#166534"/>
+<rect x="415" y="274" width="50" height="156" fill="#94a3b8" stroke="#334155"/>
+<rect x="470" y="165" width="50" height="265" fill="#38bdf8" stroke="#0c4a6e"/>
+<rect x="525" y="280" width="50" height="150" fill="#fbbf24" stroke="#92400e"/>
+<rect x="580" y="277" width="50" height="153" fill="#4ade80" stroke="#166534"/>
+<rect x="680" y="384" width="50" height="46" fill="#94a3b8" stroke="#334155"/>
+<rect x="735" y="130" width="50" height="300" fill="#38bdf8" stroke="#0c4a6e"/>
+<rect x="790" y="139" width="50" height="291" fill="#fbbf24" stroke="#92400e"/>
+<rect x="845" y="385" width="50" height="45" fill="#4ade80" stroke="#166534"/>
+<text x="145" y="122" font-size="14" text-anchor="middle" fill="#0f172a">1,000</text>
+<text x="200" y="122" font-size="14" text-anchor="middle" fill="#0f172a">1,000</text>
+<text x="255" y="131" font-size="14" text-anchor="middle" fill="#0f172a">0,968</text>
+<text x="310" y="125" font-size="14" text-anchor="middle" fill="#0f172a">0,992</text>
+<text x="440" y="266" font-size="14" text-anchor="middle" fill="#0f172a">0,515</text>
+<text x="495" y="157" font-size="14" text-anchor="middle" fill="#0f172a">0,882</text>
+<text x="550" y="272" font-size="14" text-anchor="middle" fill="#0f172a">0,499</text>
+<text x="605" y="269" font-size="14" text-anchor="middle" fill="#0f172a">0,510</text>
+<text x="705" y="376" font-size="14" text-anchor="middle" fill="#0f172a">0,152</text>
+<text x="760" y="122" font-size="14" text-anchor="middle" fill="#0f172a">1,000</text>
+<text x="815" y="131" font-size="14" text-anchor="middle" fill="#0f172a">0,971</text>
+<text x="870" y="377" font-size="14" text-anchor="middle" fill="#0f172a">0,150</text>
+<text x="227" y="458" font-size="15" text-anchor="middle" fill="#0f172a">independiente p = 0,5</text>
+<text x="522" y="458" font-size="15" text-anchor="middle" fill="#0f172a">independiente p = 0,7</text>
+<text x="787" y="458" font-size="15" text-anchor="middle" fill="#0f172a">Markov, permanece 0,9</text>
+<rect x="120" y="485" width="20" height="16" fill="#94a3b8" stroke="#334155"/>
+<text x="148" y="499" font-size="15" fill="#0f172a">teórica</text>
+<rect x="260" y="485" width="20" height="16" fill="#38bdf8" stroke="#0c4a6e"/>
+<text x="288" y="499" font-size="15" fill="#0f172a">Shannon de frecuencias</text>
+<rect x="520" y="485" width="20" height="16" fill="#fbbf24" stroke="#92400e"/>
+<text x="548" y="499" font-size="15" fill="#0f172a">valor más común</text>
+<rect x="710" y="485" width="20" height="16" fill="#4ade80" stroke="#166534"/>
+<text x="738" y="499" font-size="15" fill="#0f172a">camino de Markov</text>
+<text x="500" y="537" font-size="15" text-anchor="middle" fill="#475569">Bits de entropía por bit. A la derecha, solo el estimador con memoria se acerca a la teórica.</text>
+</svg>

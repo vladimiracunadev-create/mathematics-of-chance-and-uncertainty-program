@@ -3,9 +3,9 @@
 
 # 📘 Bloque 106 — Seguridad personal, estafas, familia y continuidad patrimonial
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 2198 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 2224 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-2198-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-2224-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -112,44 +112,44 @@ Lo valioso del protocolo es que no depende de reconocer la estafa. Funciona aunq
 | [B106-C01 — Mapa de amenazas personales y familiares](B106-C01.md) | ✅ desarrollada | B66, B70, B91, B94, B101 |
 | [B106-C02 — Exposición pública, privacidad y huella digital](B106-C02.md) | ✅ desarrollada | B66, B70, B91, B94, B101 |
 | [B106-C03 — Suplantación de identidad y fraude de premio](B106-C03.md) | ✅ desarrollada | B66, B70, B91, B94, B101 |
-| [B106-C04 — Phishing, vishing y smishing financieros](B106-C04.md) | 📝 ficha (por desarrollar) | B66, B70, B91, B94, B101 |
-| [B106-C05 — Deepfakes y fraude mediante inteligencia artificial](B106-C05.md) | 📝 ficha (por desarrollar) | B66, B70, B91, B94, B101 |
-| [B106-C06 — Estafas piramidales, Ponzi y promesas garantizadas](B106-C06.md) | 📝 ficha (por desarrollar) | B66, B70, B91, B94, B101 |
-| [B106-C07 — Falsos asesores, abogados y gestores](B106-C07.md) | 📝 ficha (por desarrollar) | B66, B70, B91, B94, B101 |
+| [B106-C04 — Phishing, vishing y smishing financieros](B106-C04.md) | ✅ desarrollada | B66, B70, B91, B94, B101 |
+| [B106-C05 — Deepfakes y fraude mediante inteligencia artificial](B106-C05.md) | ✅ desarrollada | B66, B70, B91, B94, B101 |
+| [B106-C06 — Estafas piramidales, Ponzi y promesas garantizadas](B106-C06.md) | ✅ desarrollada | B66, B70, B91, B94, B101 |
+| [B106-C07 — Falsos asesores, abogados y gestores](B106-C07.md) | ✅ desarrollada | B66, B70, B91, B94, B101 |
 | [B106-C08 — Extorsión, amenazas y respuesta con autoridades](B106-C08.md) | ✅ desarrollada | B66, B70, B91, B94, B101 |
 | [B106-C09 — Protección de domicilio y desplazamientos sin vigilancia invasiva](B106-C09.md) | ✅ desarrollada | B66, B70, B91, B94, B101 |
 | [B106-C10 — Seguridad de correo, teléfono y cuentas bancarias](B106-C10.md) | ✅ desarrollada | B66, B70, B91, B94, B101 |
 | [B106-C11 — Autenticación multifactor y recuperación segura](B106-C11.md) | ✅ desarrollada | B66, B70, B91, B94, B101 |
-| [B106-C12 — Fraude interno, poderes y segregación de funciones](B106-C12.md) | 📝 ficha (por desarrollar) | B66, B70, B91, B94, B101 |
-| [B106-C13 — Incidentes bancarios y conservación de evidencias](B106-C13.md) | 📝 ficha (por desarrollar) | B66, B70, B91, B94, B101 |
-| [B106-C14 — Fraude romántico y manipulación emocional](B106-C14.md) | 📝 ficha (por desarrollar) | B66, B70, B91, B94, B101 |
+| [B106-C12 — Fraude interno, poderes y segregación de funciones](B106-C12.md) | ✅ desarrollada | B66, B70, B91, B94, B101 |
+| [B106-C13 — Incidentes bancarios y conservación de evidencias](B106-C13.md) | ✅ desarrollada | B66, B70, B91, B94, B101 |
+| [B106-C14 — Fraude romántico y manipulación emocional](B106-C14.md) | ✅ desarrollada | B66, B70, B91, B94, B101 |
 | [B106-C15 — Presión de familiares y solicitudes de dinero](B106-C15.md) | ✅ desarrollada | B66, B70, B91, B94, B101 |
 | [B106-C16 — Salud mental, aislamiento y adaptación a la riqueza](B106-C16.md) | ✅ desarrollada | B66, B70, B91, B94, B101 |
 | [B106-C17 — Filantropía responsable y verificación de beneficiarios](B106-C17.md) | ✅ desarrollada | B66, B70, B91, B94, B101 |
-| [B106-C18 — Herederos, incapacidad y continuidad de acceso](B106-C18.md) | 📝 ficha (por desarrollar) | B66, B70, B91, B94, B101 |
-| [B106-C19 — Plan de emergencia, seguros y recuperación patrimonial](B106-C19.md) | 📝 ficha (por desarrollar) | B66, B70, B91, B94, B101 |
-| [B106-C20 — Proyecto integrador: proteger patrimonio durante toda la vida](B106-C20.md) | 📝 ficha (por desarrollar) | B66, B70, B91, B94, B101 |
-| [B106-C21 — Modelo de amenazas según nivel de exposición](B106-C21.md) | 📝 ficha (por desarrollar) | B66, B70, B91, B94, B101 |
+| [B106-C18 — Herederos, incapacidad y continuidad de acceso](B106-C18.md) | ✅ desarrollada | B66, B70, B91, B94, B101 |
+| [B106-C19 — Plan de emergencia, seguros y recuperación patrimonial](B106-C19.md) | ✅ desarrollada | B66, B70, B91, B94, B101 |
+| [B106-C20 — Proyecto integrador: proteger patrimonio durante toda la vida](B106-C20.md) | ✅ desarrollada | B66, B70, B91, B94, B101 |
+| [B106-C21 — Modelo de amenazas según nivel de exposición](B106-C21.md) | ✅ desarrollada | B66, B70, B91, B94, B101 |
 | [B106-C22 — Minimización de datos y búsqueda de exposición pública](B106-C22.md) | ✅ desarrollada | B66, B70, B91, B94, B101 |
-| [B106-C23 — Seguridad de identidad y recuperación de cuentas](B106-C23.md) | 📝 ficha (por desarrollar) | B66, B70, B91, B94, B101 |
-| [B106-C24 — SIM swap y controles preventivos](B106-C24.md) | 📝 ficha (por desarrollar) | B66, B70, B91, B94, B101 |
-| [B106-C25 — Fraude por correo, mensajería y llamadas](B106-C25.md) | 📝 ficha (por desarrollar) | B66, B70, B91, B94, B101 |
-| [B106-C26 — Verificación independiente de solicitudes de transferencia](B106-C26.md) | 📝 ficha (por desarrollar) | B66, B70, B91, B94, B101 |
-| [B106-C27 — Deepfakes de voz y video: protocolo de confirmación](B106-C27.md) | 📝 ficha (por desarrollar) | B66, B70, B91, B94, B101 |
+| [B106-C23 — Seguridad de identidad y recuperación de cuentas](B106-C23.md) | ✅ desarrollada | B66, B70, B91, B94, B101 |
+| [B106-C24 — SIM swap y controles preventivos](B106-C24.md) | ✅ desarrollada | B66, B70, B91, B94, B101 |
+| [B106-C25 — Fraude por correo, mensajería y llamadas](B106-C25.md) | ✅ desarrollada | B66, B70, B91, B94, B101 |
+| [B106-C26 — Verificación independiente de solicitudes de transferencia](B106-C26.md) | ✅ desarrollada | B66, B70, B91, B94, B101 |
+| [B106-C27 — Deepfakes de voz y video: protocolo de confirmación](B106-C27.md) | ✅ desarrollada | B66, B70, B91, B94, B101 |
 | [B106-C28 — Falsas plataformas e inversiones fraudulentas](B106-C28.md) | 📝 ficha (por desarrollar) | B66, B70, B91, B94, B101 |
 | [B106-C29 — Estafas de recuperación de fondos](B106-C29.md) | ✅ desarrollada | B66, B70, B91, B94, B101 |
-| [B106-C30 — Presión familiar y límites de comunicación](B106-C30.md) | 📝 ficha (por desarrollar) | B66, B70, B91, B94, B101 |
-| [B106-C31 — Planificación de ayuda a familiares sin dependencia](B106-C31.md) | 📝 ficha (por desarrollar) | B66, B70, B91, B94, B101 |
-| [B106-C32 — Abuso económico y coerción](B106-C32.md) | 📝 ficha (por desarrollar) | B66, B70, B91, B94, B101 |
-| [B106-C33 — Privacidad de menores y dependientes](B106-C33.md) | 📝 ficha (por desarrollar) | B66, B70, B91, B94, B101 |
+| [B106-C30 — Presión familiar y límites de comunicación](B106-C30.md) | ✅ desarrollada | B66, B70, B91, B94, B101 |
+| [B106-C31 — Planificación de ayuda a familiares sin dependencia](B106-C31.md) | ✅ desarrollada | B66, B70, B91, B94, B101 |
+| [B106-C32 — Abuso económico y coerción](B106-C32.md) | ✅ desarrollada | B66, B70, B91, B94, B101 |
+| [B106-C33 — Privacidad de menores y dependientes](B106-C33.md) | ✅ desarrollada | B66, B70, B91, B94, B101 |
 | [B106-C34 — Seguros y exclusiones de cobertura](B106-C34.md) | 📝 ficha (por desarrollar) | B66, B70, B91, B94, B101 |
 | [B106-C35 — Amenazas y conservación lícita de evidencia](B106-C35.md) | 📝 ficha (por desarrollar) | B66, B70, B91, B94, B101 |
-| [B106-C36 — Respuesta coordinada con bancos y autoridades](B106-C36.md) | 📝 ficha (por desarrollar) | B66, B70, B91, B94, B101 |
-| [B106-C37 — Salud mental y cambio de identidad social](B106-C37.md) | 📝 ficha (por desarrollar) | B66, B70, B91, B94, B101 |
-| [B106-C38 — Filantropía con debida diligencia](B106-C38.md) | 📝 ficha (por desarrollar) | B66, B70, B91, B94, B101 |
-| [B106-C39 — Incapacidad, poderes y gobernanza de acceso](B106-C39.md) | 📝 ficha (por desarrollar) | B66, B70, B91, B94, B101 |
-| [B106-C40 — Sucesión digital y continuidad de patrimonio](B106-C40.md) | 📝 ficha (por desarrollar) | B66, B70, B91, B94, B101 |
-| [B106-C41 — Plan anual de revisión y ejercicios de contingencia](B106-C41.md) | 📝 ficha (por desarrollar) | B66, B70, B91, B94, B101 |
+| [B106-C36 — Respuesta coordinada con bancos y autoridades](B106-C36.md) | ✅ desarrollada | B66, B70, B91, B94, B101 |
+| [B106-C37 — Salud mental y cambio de identidad social](B106-C37.md) | ✅ desarrollada | B66, B70, B91, B94, B101 |
+| [B106-C38 — Filantropía con debida diligencia](B106-C38.md) | ✅ desarrollada | B66, B70, B91, B94, B101 |
+| [B106-C39 — Incapacidad, poderes y gobernanza de acceso](B106-C39.md) | ✅ desarrollada | B66, B70, B91, B94, B101 |
+| [B106-C40 — Sucesión digital y continuidad de patrimonio](B106-C40.md) | ✅ desarrollada | B66, B70, B91, B94, B101 |
+| [B106-C41 — Plan anual de revisión y ejercicios de contingencia](B106-C41.md) | ✅ desarrollada | B66, B70, B91, B94, B101 |
 <!-- clases:fin -->
 
 ## Clase por clase

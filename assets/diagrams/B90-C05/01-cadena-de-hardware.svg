@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cadena de un generador de bits por ruido electrónico</title>
+<desc>Cuatro etapas encadenadas: fuente de ruido, amplificador y filtro, comparador con umbral y muestreador con reloj. Bajo cada etapa se indica el defecto típico: ruido propio y temperatura, ancho de banda, desplazamiento del umbral y velocidad de muestreo excesiva.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Una cadena física, cuatro etapas, cuatro defectos</text>
+<rect x="30" y="110" width="200" height="110" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="130" y="155" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Fuente de ruido</text>
+<text x="130" y="185" font-size="16" text-anchor="middle" fill="#0f172a">resistencia, diodo</text>
+<rect x="280" y="110" width="200" height="110" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="380" y="155" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Amplificador</text>
+<text x="380" y="185" font-size="16" text-anchor="middle" fill="#0f172a">y filtro de banda</text>
+<rect x="530" y="110" width="200" height="110" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="630" y="155" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Comparador</text>
+<text x="630" y="185" font-size="16" text-anchor="middle" fill="#0f172a">umbral: 0 o 1</text>
+<rect x="780" y="110" width="190" height="110" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="875" y="155" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Muestreador</text>
+<text x="875" y="185" font-size="16" text-anchor="middle" fill="#0f172a">reloj de lectura</text>
+<line x1="230" y1="165" x2="280" y2="165" stroke="#334155" stroke-width="3"/>
+<line x1="480" y1="165" x2="530" y2="165" stroke="#334155" stroke-width="3"/>
+<line x1="730" y1="165" x2="780" y2="165" stroke="#334155" stroke-width="3"/>
+<text x="130" y="275" font-size="16" text-anchor="middle" fill="#0f172a">Ruido térmico:</text>
+<text x="130" y="300" font-size="16" text-anchor="middle" fill="#0f172a">sqrt(4kTRB)</text>
+<text x="130" y="325" font-size="16" text-anchor="middle" fill="#0f172a">cambia con T</text>
+<text x="380" y="275" font-size="16" text-anchor="middle" fill="#0f172a">Ancho de banda:</text>
+<text x="380" y="300" font-size="16" text-anchor="middle" fill="#0f172a">filtrar crea</text>
+<text x="380" y="325" font-size="16" text-anchor="middle" fill="#0f172a">memoria</text>
+<text x="630" y="275" font-size="16" text-anchor="middle" fill="#0f172a">Desplazamiento:</text>
+<text x="630" y="300" font-size="16" text-anchor="middle" fill="#0f172a">umbral fuera de 0</text>
+<text x="630" y="325" font-size="16" text-anchor="middle" fill="#0f172a">crea sesgo</text>
+<text x="875" y="275" font-size="16" text-anchor="middle" fill="#0f172a">Velocidad:</text>
+<text x="875" y="300" font-size="16" text-anchor="middle" fill="#0f172a">muestrear más rápido</text>
+<text x="875" y="325" font-size="16" text-anchor="middle" fill="#0f172a">que el filtro repite</text>
+<rect x="60" y="390" width="880" height="110" fill="#ecfeff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="430" font-size="18" text-anchor="middle" fill="#0f172a">Cada etapa añade su propia imperfección, y todas se acumulan.</text>
+<text x="500" y="465" font-size="18" text-anchor="middle" fill="#0f172a">El hardware envejece: lo medido hoy no está garantizado mañana.</text>
+</svg>

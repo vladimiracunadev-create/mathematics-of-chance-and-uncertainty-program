@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Error aleatorio frente a error sistemático al repetir la medición</title>
+<desc>Para n igual a 1, 100 y 10000 lecturas, barras del ruido aleatorio esperado (1,0, 0,1 y 0,01) y del error medido de la media (0,83, 0,29 y 0,30). El ruido baja con la raíz de n, pero el error medido se queda cerca del sesgo sistemático de 0,3.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Repetir compensa el ruido, no el sesgo</text>
+<line x1="100" y1="400" x2="920" y2="400" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="400" x2="100" y2="100" stroke="#334155" stroke-width="2"/>
+<text x="90" y="405" font-size="16" text-anchor="end" fill="#0f172a">0</text>
+<text x="90" y="110" font-size="16" text-anchor="end" fill="#0f172a">1,0</text>
+<line x1="100" y1="316" x2="920" y2="316" stroke="#dc2626" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="915" y="304" font-size="16" text-anchor="end" fill="#b91c1c">sesgo fijo 0,3</text>
+<rect x="150" y="120" width="90" height="280" fill="#38bdf8" stroke="#334155"/>
+<rect x="250" y="167" width="90" height="233" fill="#f59e0b" stroke="#334155"/>
+<rect x="430" y="372" width="90" height="28" fill="#38bdf8" stroke="#334155"/>
+<rect x="530" y="319" width="90" height="81" fill="#f59e0b" stroke="#334155"/>
+<rect x="710" y="397" width="90" height="3" fill="#38bdf8" stroke="#334155"/>
+<rect x="810" y="317" width="90" height="83" fill="#f59e0b" stroke="#334155"/>
+<text x="195" y="110" font-size="16" text-anchor="middle" fill="#0f172a">1,00</text>
+<text x="295" y="157" font-size="16" text-anchor="middle" fill="#0f172a">0,83</text>
+<text x="475" y="362" font-size="16" text-anchor="middle" fill="#0f172a">0,10</text>
+<text x="575" y="344" font-size="16" text-anchor="middle" fill="#0f172a">0,29</text>
+<text x="755" y="388" font-size="16" text-anchor="middle" fill="#0f172a">0,01</text>
+<text x="855" y="345" font-size="16" text-anchor="middle" fill="#0f172a">0,30</text>
+<text x="245" y="430" font-size="18" text-anchor="middle" fill="#0f172a">n = 1</text>
+<text x="525" y="430" font-size="18" text-anchor="middle" fill="#0f172a">n = 100</text>
+<text x="805" y="430" font-size="18" text-anchor="middle" fill="#0f172a">n = 10 000</text>
+<rect x="150" y="458" width="22" height="22" fill="#38bdf8" stroke="#334155"/>
+<text x="182" y="476" font-size="16" fill="#0f172a">ruido esperado: 1 entre raíz de n</text>
+<rect x="520" y="458" width="22" height="22" fill="#f59e0b" stroke="#334155"/>
+<text x="552" y="476" font-size="16" fill="#0f172a">error medido de la media (valor absoluto)</text>
+<text x="500" y="522" font-size="16" text-anchor="middle" fill="#475569">Magnitud verdadera 10,0; desviación aleatoria 1,0; sesgo sistemático 0,3. Datos simulados.</text>
+</svg>

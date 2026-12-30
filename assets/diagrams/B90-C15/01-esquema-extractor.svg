@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Esquema de un extractor con semilla</title>
+<desc>Diagrama de flujo: una fuente de n bits con entropía mínima k entra a un extractor que también recibe una semilla uniforme y pública; la salida de m bits queda a distancia épsilon de la uniforme. Debajo, la regla de presupuesto m aproximadamente igual a k menos dos veces el logaritmo de uno sobre épsilon.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un extractor con semilla</text>
+<rect x="340" y="85" width="320" height="70" rx="8" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="500" y="115" font-size="18" text-anchor="middle" fill="#0f172a">Semilla s, uniforme</text>
+<text x="500" y="141" font-size="16" text-anchor="middle" fill="#334155">puede ser pública</text>
+<line x1="500" y1="155" x2="500" y2="225" stroke="#0369a1" stroke-width="3"/>
+<polygon points="500,235 491,215 509,215" fill="#0369a1"/>
+<rect x="30" y="235" width="270" height="110" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="165" y="272" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Fuente cruda X</text>
+<text x="165" y="300" font-size="16" text-anchor="middle" fill="#0f172a">n bits, sesgo posible</text>
+<text x="165" y="325" font-size="16" text-anchor="middle" fill="#0f172a">entropía mínima k</text>
+<line x1="300" y1="290" x2="355" y2="290" stroke="#b45309" stroke-width="3"/>
+<polygon points="365,290 345,281 345,299" fill="#b45309"/>
+<rect x="365" y="235" width="270" height="110" rx="8" fill="#ede9fe" stroke="#6d28d9" stroke-width="2"/>
+<text x="500" y="272" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Extractor Ext(x, s)</text>
+<text x="500" y="300" font-size="16" text-anchor="middle" fill="#0f172a">familia universal de hashes</text>
+<text x="500" y="325" font-size="16" text-anchor="middle" fill="#0f172a">o producto interno</text>
+<line x1="635" y1="290" x2="690" y2="290" stroke="#6d28d9" stroke-width="3"/>
+<polygon points="700,290 680,281 680,299" fill="#6d28d9"/>
+<rect x="700" y="235" width="270" height="110" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="835" y="272" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Salida de m bits</text>
+<text x="835" y="300" font-size="16" text-anchor="middle" fill="#0f172a">a distancia ε de la</text>
+<text x="835" y="325" font-size="16" text-anchor="middle" fill="#0f172a">uniforme, con m &lt; k</text>
+<rect x="120" y="395" width="760" height="120" rx="8" fill="#ffffff" stroke="#475569" stroke-width="2"/>
+<text x="500" y="432" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Presupuesto de bits</text>
+<text x="500" y="465" font-size="18" text-anchor="middle" fill="#0f172a">m ≈ k − 2·log2(1/ε)</text>
+<text x="500" y="495" font-size="16" text-anchor="middle" fill="#475569">Con ε = 2^-64 se pierden 128 bits; con k = 256 quedan 128 bits de salida.</text>
+</svg>

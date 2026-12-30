@@ -3,9 +3,9 @@
 
 # 📘 Bloque 105 — Monedas digitales, criptoactivos y custodia tecnológica
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 2198 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 2224 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-2198-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-2224-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -151,7 +151,7 @@ La figura no dice cuál modelo es «mejor». Dice que cada uno traslada el riesg
 | [B105-C32 — Firmas múltiples y límites operativos](B105-C32.md) | ✅ desarrollada | B92, B103 |
 | [B105-C33 — Dispositivos falsificados y cadena de suministro](B105-C33.md) | ✅ desarrollada | B92, B103 |
 | [B105-C34 — Contratos inteligentes, oráculos y auditorías](B105-C34.md) | ✅ desarrollada | B92, B103 |
-| [B105-C35 — Puentes y riesgos entre redes](B105-C35.md) | 📝 ficha (por desarrollar) | B92, B103 |
+| [B105-C35 — Puentes y riesgos entre redes](B105-C35.md) | ✅ desarrollada | B92, B103 |
 | [B105-C36 — Registros de costo fiscal y reportes](B105-C36.md) | ✅ desarrollada | B92, B103 |
 | [B105-C37 — Regulación y debida diligencia de proveedores](B105-C37.md) | ✅ desarrollada | B92, B103 |
 | [B105-C38 — Criptoactivos y riesgo de moneda](B105-C38.md) | ✅ desarrollada | B92, B103 |

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Rendimiento de cuatro opciones sintéticas tras la extracción</title>
+<desc>Fracción de los bits crudos que sobrevive como salida útil con bloques de 1024 bits y épsilon 2 elevado a menos 64. Oscilador en chip: 2,0 Mbit por segundo crudos y 0,350 útiles, 17,5 por ciento. Módulo de ruido electrónico: 10,0 y 4,750, 47,5 por ciento. QRNG óptico de sobremesa: 400 y 310, 77,5 por ciento. QRNG en tarjeta: 1000 y 825, 82,5 por ciento. Todas las cifras son sintéticas.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cuánto de lo que produce el aparato llega a ser útil</text>
+<text x="500" y="68" font-size="16" text-anchor="middle" fill="#475569">Cifras sintéticas: bloques crudos de 1024 bits y ε = 2^-64 (se pierden 128 bits por bloque)</text>
+<line x1="330" y1="100" x2="330" y2="440" stroke="#334155" stroke-width="2"/>
+<line x1="830" y1="100" x2="830" y2="440" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="6 6"/>
+<text x="330" y="462" font-size="14" text-anchor="middle" fill="#475569">0 %</text>
+<text x="830" y="462" font-size="14" text-anchor="middle" fill="#475569">100 %</text>
+<text x="320" y="146" font-size="16" text-anchor="end" fill="#0f172a">A: oscilador en chip</text>
+<text x="320" y="226" font-size="16" text-anchor="end" fill="#0f172a">B: ruido electrónico</text>
+<text x="320" y="306" font-size="16" text-anchor="end" fill="#0f172a">C: QRNG de sobremesa</text>
+<text x="320" y="386" font-size="16" text-anchor="end" fill="#0f172a">D: QRNG en tarjeta</text>
+<rect x="330" y="120" width="87.5" height="40" fill="#f87171" stroke="#7f1d1d"/>
+<rect x="330" y="200" width="237.5" height="40" fill="#fbbf24" stroke="#92400e"/>
+<rect x="330" y="280" width="387.5" height="40" fill="#38bdf8" stroke="#0c4a6e"/>
+<rect x="330" y="360" width="412.5" height="40" fill="#4ade80" stroke="#166534"/>
+<text x="427" y="146" font-size="16" fill="#0f172a">17,5 %: 2,0 → 0,350 Mbit/s</text>
+<text x="577" y="226" font-size="16" fill="#0f172a">47,5 %: 10 → 4,75 Mbit/s</text>
+<text x="727" y="306" font-size="16" fill="#0f172a">77,5 %: 400 → 310</text>
+<text x="752" y="386" font-size="16" fill="#0f172a">82,5 %: 1000 → 825</text>
+<text x="500" y="500" font-size="16" text-anchor="middle" fill="#0f172a">Con poca entropía por bit crudo, el margen fijo de 128 bits por bloque se come casi todo.</text>
+<text x="500" y="530" font-size="15" text-anchor="middle" fill="#475569">Entropías mínimas supuestas: 0,30; 0,60; 0,90 y 0,95 bits por bit crudo.</text>
+</svg>

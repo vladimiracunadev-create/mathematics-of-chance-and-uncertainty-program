@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cuatro escenarios de mezcla y lo que ocurre en cada uno</title>
+<desc>Escenario uno: XOR con un flujo público; la salida parece equilibrada, con frecuencia de unos 0,4960, pero quien conoce el flujo recupera la fuente física con coincidencia 1,0000. Escenario dos: la segunda fuente es el complemento de la primera; el XOR vale siempre uno. Escenario tres: un acumulador con solo 20 bits desconocidos se rompe en 777 778 intentos. Escenario cuatro: dos generadores con el mismo estado dan la misma salida hasta que uno recibe entropía nueva y divergen.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cuatro maneras de mezclar mal y bien</text>
+<rect x="30" y="70" width="460" height="215" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="260" y="102" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">1. XOR con un flujo público</text>
+<text x="260" y="136" font-size="16" text-anchor="middle" fill="#0f172a">Fuente física con p = 0,62.</text>
+<text x="260" y="162" font-size="16" text-anchor="middle" fill="#0f172a">La salida tiene 0,4960 de unos: parece buena.</text>
+<text x="260" y="188" font-size="16" text-anchor="middle" fill="#0f172a">Quien conoce el flujo recupera la</text>
+<text x="260" y="214" font-size="16" text-anchor="middle" fill="#0f172a">fuente física: coincidencia 1,0000.</text>
+<text x="260" y="250" font-size="16" text-anchor="middle" fill="#b45309" font-weight="bold">Mejora el aspecto, no la entropía.</text>
+<rect x="510" y="70" width="460" height="215" rx="8" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+<text x="740" y="102" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">2. Fuentes que no son independientes</text>
+<text x="740" y="136" font-size="16" text-anchor="middle" fill="#0f172a">A es uniforme y B es el complemento de A.</text>
+<text x="740" y="162" font-size="16" text-anchor="middle" fill="#0f172a">El XOR vale siempre 1: frecuencia 1,0000.</text>
+<text x="740" y="188" font-size="16" text-anchor="middle" fill="#0f172a">Una fuente que observa a la otra puede</text>
+<text x="740" y="214" font-size="16" text-anchor="middle" fill="#0f172a">anular su aportación a voluntad.</text>
+<text x="740" y="250" font-size="16" text-anchor="middle" fill="#b91c1c" font-weight="bold">La independencia es una hipótesis.</text>
+<rect x="30" y="305" width="460" height="215" rx="8" fill="#ede9fe" stroke="#6d28d9" stroke-width="2"/>
+<text x="260" y="337" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">3. Acumulador con poca entropía</text>
+<text x="260" y="371" font-size="16" text-anchor="middle" fill="#0f172a">Todo es público salvo 20 bits físicos.</text>
+<text x="260" y="397" font-size="16" text-anchor="middle" fill="#0f172a">Se hallan en 777 778 intentos de 1 048 576.</text>
+<text x="260" y="423" font-size="16" text-anchor="middle" fill="#0f172a">Con 128 bits se esperarían unos 1,7·10^38.</text>
+<text x="260" y="449" font-size="16" text-anchor="middle" fill="#0f172a">El hash no crea incertidumbre.</text>
+<text x="260" y="490" font-size="16" text-anchor="middle" fill="#6d28d9" font-weight="bold">Cuenta solo la entropía desconocida.</text>
+<rect x="510" y="305" width="460" height="215" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="740" y="337" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">4. Estado copiado y reinyección</text>
+<text x="740" y="371" font-size="16" text-anchor="middle" fill="#0f172a">Con el mismo estado, víctima y atacante</text>
+<text x="740" y="397" font-size="16" text-anchor="middle" fill="#0f172a">generan la misma salida.</text>
+<text x="740" y="423" font-size="16" text-anchor="middle" fill="#0f172a">Tras reinyectar entropía en la víctima,</text>
+<text x="740" y="449" font-size="16" text-anchor="middle" fill="#0f172a">las salidas divergen por completo.</text>
+<text x="740" y="490" font-size="16" text-anchor="middle" fill="#15803d" font-weight="bold">La reinyección cura un compromiso.</text>
+<text x="500" y="548" font-size="15" text-anchor="middle" fill="#475569">Cifras de una simulación sintética con semillas fijas.</text>
+</svg>

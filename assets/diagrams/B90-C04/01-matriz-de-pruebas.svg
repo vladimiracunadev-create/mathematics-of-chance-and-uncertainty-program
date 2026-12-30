@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cinco fuentes frente a tres pruebas</title>
+<desc>Matriz de resultados. Mersenne con semilla pública pasa frecuencia, rachas y chi-cuadrado. La fuente con sesgo 0,505 falla la frecuencia al 5 por ciento pero pasa las otras. El congruencial de bit bajo pasa frecuencia y falla rachas y chi-cuadrado. La alternante falla rachas y chi-cuadrado. La determinista pasa todas.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Quién pasa qué prueba (cien mil bits)</text>
+<text x="330" y="105" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Frecuencia</text>
+<text x="530" y="105" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Rachas</text>
+<text x="730" y="105" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Chi-cuadrado</text>
+<text x="880" y="105" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">r1</text>
+<text x="40" y="160" font-size="18" fill="#0f172a">Mersenne (justo)</text>
+<text x="40" y="220" font-size="18" fill="#0f172a">Sesgo 0,505</text>
+<text x="40" y="280" font-size="18" fill="#0f172a">Congruencial</text>
+<text x="40" y="340" font-size="18" fill="#0f172a">Alternante</text>
+<text x="40" y="400" font-size="18" fill="#0f172a">Determinista</text>
+<rect x="250" y="130" width="160" height="45" fill="#bbf7d0" stroke="#334155"/><text x="330" y="160" font-size="18" text-anchor="middle" fill="#0f172a">p = 0,7327</text>
+<rect x="450" y="130" width="160" height="45" fill="#bbf7d0" stroke="#334155"/><text x="530" y="160" font-size="18" text-anchor="middle" fill="#0f172a">p = 0,2421</text>
+<rect x="650" y="130" width="160" height="45" fill="#bbf7d0" stroke="#334155"/><text x="730" y="160" font-size="18" text-anchor="middle" fill="#0f172a">z = +0,54</text>
+<text x="880" y="160" font-size="18" text-anchor="middle" fill="#0f172a">+0,0037</text>
+<rect x="250" y="190" width="160" height="45" fill="#fde68a" stroke="#334155"/><text x="330" y="220" font-size="18" text-anchor="middle" fill="#0f172a">p = 0,0375</text>
+<rect x="450" y="190" width="160" height="45" fill="#bbf7d0" stroke="#334155"/><text x="530" y="220" font-size="18" text-anchor="middle" fill="#0f172a">p = 0,2085</text>
+<rect x="650" y="190" width="160" height="45" fill="#bbf7d0" stroke="#334155"/><text x="730" y="220" font-size="18" text-anchor="middle" fill="#0f172a">z = +0,07</text>
+<text x="880" y="220" font-size="18" text-anchor="middle" fill="#0f172a">+0,0040</text>
+<rect x="250" y="250" width="160" height="45" fill="#bbf7d0" stroke="#334155"/><text x="330" y="280" font-size="18" text-anchor="middle" fill="#0f172a">p = 0,9244</text>
+<rect x="450" y="250" width="160" height="45" fill="#fecaca" stroke="#334155"/><text x="530" y="280" font-size="18" text-anchor="middle" fill="#0f172a">p &lt; 0,0001</text>
+<rect x="650" y="250" width="160" height="45" fill="#fecaca" stroke="#334155"/><text x="730" y="280" font-size="18" text-anchor="middle" fill="#0f172a">z = +3,88</text>
+<text x="880" y="280" font-size="18" text-anchor="middle" fill="#0f172a">+0,0133</text>
+<rect x="250" y="310" width="160" height="45" fill="#bbf7d0" stroke="#334155"/><text x="330" y="340" font-size="18" text-anchor="middle" fill="#0f172a">p = 0,0842</text>
+<rect x="450" y="310" width="160" height="45" fill="#fecaca" stroke="#334155"/><text x="530" y="340" font-size="18" text-anchor="middle" fill="#0f172a">p &lt; 0,0001</text>
+<rect x="650" y="310" width="160" height="45" fill="#fecaca" stroke="#334155"/><text x="730" y="340" font-size="18" text-anchor="middle" fill="#0f172a">z = +28666</text>
+<text x="880" y="340" font-size="18" text-anchor="middle" fill="#0f172a">-0,6415</text>
+<rect x="250" y="370" width="160" height="45" fill="#bbf7d0" stroke="#334155"/><text x="330" y="400" font-size="18" text-anchor="middle" fill="#0f172a">p = 0,5607</text>
+<rect x="450" y="370" width="160" height="45" fill="#bbf7d0" stroke="#334155"/><text x="530" y="400" font-size="18" text-anchor="middle" fill="#0f172a">p = 0,6989</text>
+<rect x="650" y="370" width="160" height="45" fill="#bbf7d0" stroke="#334155"/><text x="730" y="400" font-size="18" text-anchor="middle" fill="#0f172a">z = -0,46</text>
+<text x="880" y="400" font-size="18" text-anchor="middle" fill="#0f172a">-0,0012</text>
+<text x="500" y="460" font-size="18" text-anchor="middle" fill="#0f172a">Verde: pasa al 1 %. Amarillo: dudoso (p entre 0,01 y 0,05). Rojo: falla.</text>
+<text x="500" y="500" font-size="16" text-anchor="middle" fill="#475569">El generador determinista Mersenne pasa todo y no tiene entropía propia: la semilla es pública.</text>
+</svg>

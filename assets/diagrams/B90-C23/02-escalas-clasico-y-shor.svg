@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Escalas de coste: criba clásica frente a Shor</title>
+<desc>Barras del exponente de dos del coste heurístico: para módulos RSA de 512, 1024, 2048 y 3072 bits, la criba clásica cuesta aproximadamente 2 elevado a 63,9, 86,8, 116,9 y 138,7 operaciones, mientras que el orden n al cubo de Shor es 2 elevado a 27,0, 30,0, 33,0 y 34,8. Son órdenes de magnitud sin constantes y no incluyen la corrección de errores.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Exponente de dos del coste (orden de magnitud)</text>
+<line x1="100" y1="410" x2="940" y2="410" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="410" x2="100" y2="100" stroke="#334155" stroke-width="2"/>
+<text x="90" y="415" font-size="16" text-anchor="end" fill="#0f172a">0</text>
+<text x="90" y="268" font-size="16" text-anchor="end" fill="#0f172a">70</text>
+<text x="90" y="121" font-size="16" text-anchor="end" fill="#0f172a">140</text>
+<line x1="100" y1="263" x2="940" y2="263" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="100" y1="116" x2="940" y2="116" stroke="#cbd5e1" stroke-width="1"/>
+<rect x="130" y="276" width="70" height="134" fill="#ef4444" stroke="#334155"/>
+<rect x="205" y="353" width="70" height="57" fill="#16a34a" stroke="#334155"/>
+<rect x="340" y="228" width="70" height="182" fill="#ef4444" stroke="#334155"/>
+<rect x="415" y="341" width="70" height="69" fill="#16a34a" stroke="#334155"/>
+<rect x="550" y="165" width="70" height="245" fill="#ef4444" stroke="#334155"/>
+<rect x="625" y="333" width="70" height="77" fill="#16a34a" stroke="#334155"/>
+<rect x="760" y="119" width="70" height="291" fill="#ef4444" stroke="#334155"/>
+<rect x="835" y="329" width="70" height="81" fill="#16a34a" stroke="#334155"/>
+<text x="165" y="268" font-size="16" text-anchor="middle" fill="#0f172a">63,9</text>
+<text x="240" y="345" font-size="16" text-anchor="middle" fill="#0f172a">27,0</text>
+<text x="375" y="220" font-size="16" text-anchor="middle" fill="#0f172a">86,8</text>
+<text x="450" y="333" font-size="16" text-anchor="middle" fill="#0f172a">30,0</text>
+<text x="585" y="157" font-size="16" text-anchor="middle" fill="#0f172a">116,9</text>
+<text x="660" y="325" font-size="16" text-anchor="middle" fill="#0f172a">33,0</text>
+<text x="795" y="111" font-size="16" text-anchor="middle" fill="#0f172a">138,7</text>
+<text x="870" y="321" font-size="16" text-anchor="middle" fill="#0f172a">34,8</text>
+<text x="203" y="438" font-size="18" text-anchor="middle" fill="#0f172a">512 bits</text>
+<text x="413" y="438" font-size="18" text-anchor="middle" fill="#0f172a">1024 bits</text>
+<text x="623" y="438" font-size="18" text-anchor="middle" fill="#0f172a">2048 bits</text>
+<text x="833" y="438" font-size="18" text-anchor="middle" fill="#0f172a">3072 bits</text>
+<rect x="250" y="468" width="22" height="22" fill="#ef4444" stroke="#334155"/>
+<text x="282" y="486" font-size="16" fill="#0f172a">criba general (heurística)</text>
+<rect x="560" y="468" width="22" height="22" fill="#16a34a" stroke="#334155"/>
+<text x="592" y="486" font-size="16" fill="#0f172a">Shor: n al cubo (sin errores)</text>
+<text x="500" y="530" font-size="16" text-anchor="middle" fill="#475569">Sin constantes ni corrección de errores: compara pendientes, no fechas.</text>
+</svg>

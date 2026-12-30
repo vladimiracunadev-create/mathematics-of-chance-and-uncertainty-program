@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Esquema de un QRNG de divisor de haz</title>
+<desc>Un fotón entra por la izquierda, llega a un espejo semitransparente y sale por uno de dos caminos, cada uno con un detector. El detector superior anota uno y el inferior anota cero. Debajo se indica que cada camino tiene probabilidad un medio en el caso ideal.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un bit a partir de un fotón y un espejo semitransparente</text>
+<rect x="40" y="230" width="170" height="80" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="125" y="265" font-size="18" text-anchor="middle" fill="#0f172a">Fuente de</text>
+<text x="125" y="290" font-size="18" text-anchor="middle" fill="#0f172a">fotones</text>
+<line x1="210" y1="270" x2="470" y2="270" stroke="#0369a1" stroke-width="4"/>
+<polygon points="470,270 455,262 455,278" fill="#0369a1"/>
+<polygon points="470,300 500,240 520,240 490,300" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="500" y="335" font-size="16" text-anchor="middle" fill="#0f172a">espejo semitransparente</text>
+<line x1="510" y1="240" x2="510" y2="130" stroke="#0369a1" stroke-width="4"/>
+<polygon points="510,130 502,146 518,146" fill="#0369a1"/>
+<line x1="520" y1="270" x2="760" y2="270" stroke="#0369a1" stroke-width="4"/>
+<polygon points="760,270 744,262 744,278" fill="#0369a1"/>
+<rect x="440" y="75" width="140" height="55" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="510" y="108" font-size="18" text-anchor="middle" fill="#0f172a">Detector A</text>
+<rect x="760" y="230" width="140" height="80" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="830" y="275" font-size="18" text-anchor="middle" fill="#0f172a">Detector B</text>
+<text x="620" y="110" font-size="18" fill="#0f172a">clic en A: bit 1</text>
+<text x="620" y="250" font-size="18" fill="#0f172a">camino recto</text>
+<text x="830" y="335" font-size="18" text-anchor="middle" fill="#0f172a">clic en B: bit 0</text>
+<rect x="60" y="400" width="880" height="120" fill="#ecfeff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="435" font-size="18" text-anchor="middle" fill="#0f172a">Caso ideal: P(1) = 1/2 y P(0) = 1/2, según la regla de Born.</text>
+<text x="500" y="468" font-size="18" text-anchor="middle" fill="#0f172a">Caso real: reflectividad distinta de 1/2, clics repetidos, tiempo muerto.</text>
+<text x="500" y="501" font-size="18" text-anchor="middle" fill="#0f172a">La física promete el caso ideal; el aparato entrega el real.</text>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Oscilador rápido muestreado con un reloj ruidoso</title>
+<desc>Una onda cuadrada representa el oscilador rápido. Cuatro instantes de muestreo con su incertidumbre de tiempo, el jitter, dibujada como una banda gris. Cuando la banda cae en medio de un nivel, el bit es casi seguro; cuando cubre un flanco, el bit es impredecible. La entropía depende de cuántos flancos cubre la banda.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La imprevisibilidad nace de la incertidumbre en el instante</text>
+<rect x="232" y="140" width="16" height="150" fill="#94a3b8" opacity="0.6"/>
+<rect x="385" y="140" width="70" height="150" fill="#94a3b8" opacity="0.6"/>
+<rect x="592" y="140" width="16" height="150" fill="#94a3b8" opacity="0.6"/>
+<rect x="695" y="140" width="90" height="150" fill="#94a3b8" opacity="0.6"/>
+<path d="M60 260 L60 180 L100 180 L100 260 L140 260 L140 180 L180 180 L180 260 L220 260 L220 180 L260 180 L260 260 L300 260 L300 180 L340 180 L340 260 L380 260 L380 180 L420 180 L420 260 L460 260 L460 180 L500 180 L500 260 L540 260 L540 180 L580 180 L580 260 L620 260 L620 180 L660 180 L660 260 L700 260 L700 180 L740 180 L740 260 L780 260 L780 180 L820 180 L820 260 L860 260 L860 180 L900 180 L900 260 L940 260 L940 180" fill="none" stroke="#2563eb" stroke-width="4"/>
+<line x1="240" y1="125" x2="240" y2="300" stroke="#dc2626" stroke-width="3"/>
+<line x1="420" y1="125" x2="420" y2="300" stroke="#dc2626" stroke-width="3"/>
+<line x1="600" y1="125" x2="600" y2="300" stroke="#dc2626" stroke-width="3"/>
+<line x1="740" y1="125" x2="740" y2="300" stroke="#dc2626" stroke-width="3"/>
+<text x="240" y="112" font-size="16" text-anchor="middle" fill="#0f172a">muestra 1</text>
+<text x="420" y="112" font-size="16" text-anchor="middle" fill="#0f172a">muestra 2</text>
+<text x="600" y="112" font-size="16" text-anchor="middle" fill="#0f172a">muestra 3</text>
+<text x="740" y="112" font-size="16" text-anchor="middle" fill="#0f172a">muestra 4</text>
+<text x="240" y="335" font-size="16" text-anchor="middle" fill="#0f172a">banda estrecha,</text>
+<text x="240" y="357" font-size="16" text-anchor="middle" fill="#0f172a">centro del nivel alto:</text>
+<text x="240" y="379" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">bit 1 casi seguro</text>
+<text x="420" y="335" font-size="16" text-anchor="middle" fill="#0f172a">banda ancha sobre</text>
+<text x="420" y="357" font-size="16" text-anchor="middle" fill="#0f172a">un flanco:</text>
+<text x="420" y="379" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">bit impredecible</text>
+<text x="600" y="335" font-size="16" text-anchor="middle" fill="#0f172a">banda estrecha,</text>
+<text x="600" y="357" font-size="16" text-anchor="middle" fill="#0f172a">centro del nivel bajo:</text>
+<text x="600" y="379" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">bit 0 casi seguro</text>
+<text x="830" y="335" font-size="16" text-anchor="middle" fill="#0f172a">banda ancha sobre</text>
+<text x="830" y="357" font-size="16" text-anchor="middle" fill="#0f172a">un flanco:</text>
+<text x="830" y="379" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">bit impredecible</text>
+<text x="500" y="440" font-size="18" text-anchor="middle" fill="#0f172a">Mismo oscilador, mismo reloj: lo que cambia es cuánto ruido de tiempo hay.</text>
+<text x="500" y="472" font-size="16" text-anchor="middle" fill="#475569">Si el ruido es mucho menor que el semiperiodo, casi todos los bits se pueden predecir.</text>
+<text x="500" y="500" font-size="16" text-anchor="middle" fill="#475569">Esquema cualitativo: las anchuras de las bandas no corresponden a ninguna medida real.</text>
+</svg>

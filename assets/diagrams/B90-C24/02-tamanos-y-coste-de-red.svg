@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Tamaño de los mensajes: clásico frente a poscuántico</title>
+<desc>Barras horizontales en bytes: intercambio de claves clásico X25519 con 64 bytes y el híbrido X25519 con ML-KEM-768 con 2336 bytes, un factor 36,5; clave pública más firma RSA-2048 con 512 bytes y ML-DSA-65 con 5261 bytes, un factor 10,3. Los tamaños proceden de los estándares recordados y están por verificar.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Lo poscuántico pesa más en la red</text>
+<text x="30" y="118" font-size="18" fill="#0f172a" font-weight="bold">Intercambio de claves</text>
+<text x="30" y="148" font-size="16" fill="#0f172a">X25519 (ambas partes)</text>
+<rect x="260" y="128" width="7" height="30" fill="#16a34a" stroke="#334155"/>
+<text x="280" y="150" font-size="16" fill="#0f172a">64 bytes</text>
+<text x="30" y="208" font-size="16" fill="#0f172a">Híbrido X25519 + ML-KEM-768</text>
+<rect x="260" y="188" width="267" height="30" fill="#f59e0b" stroke="#334155"/>
+<text x="540" y="210" font-size="16" fill="#0f172a">2336 bytes (36,5 veces)</text>
+<text x="30" y="298" font-size="18" fill="#0f172a" font-weight="bold">Firma más clave pública</text>
+<text x="30" y="328" font-size="16" fill="#0f172a">RSA-2048</text>
+<rect x="260" y="308" width="58" height="30" fill="#16a34a" stroke="#334155"/>
+<text x="330" y="330" font-size="16" fill="#0f172a">512 bytes</text>
+<text x="30" y="388" font-size="16" fill="#0f172a">ML-DSA-65</text>
+<rect x="260" y="368" width="600" height="30" fill="#f59e0b" stroke="#334155"/>
+<text x="870" y="390" font-size="16" fill="#0f172a">5261</text>
+<text x="500" y="438" font-size="16" text-anchor="middle" fill="#475569">Escala común: 100 bytes equivalen a 11,4 píxeles. 5261 bytes son 10,3 veces 512.</text>
+<text x="500" y="488" font-size="16" text-anchor="middle" fill="#0f172a">Tamaños recordados de los estándares FIPS 203 y 204: verificar antes de usarlos.</text>
+<text x="500" y="518" font-size="16" text-anchor="middle" fill="#475569">Más bytes implican más paquetes, más latencia y más memoria en dispositivos pequeños.</text>
+</svg>

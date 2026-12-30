@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Combinación híbrida y criptoagilidad</title>
+<desc>Arriba, dos secretos, uno clásico y otro poscuántico, entran en un combinador HMAC-SHA256 que entrega una clave final: si un secreto se rompe, el otro sigue protegiendo. Abajo, una cadena de configuración elige el algoritmo en un registro de implementaciones, de modo que cambiar de sha256 a sha3_256 solo cambia una cadena.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Híbrido para sumar defensas, agilidad para cambiar</text>
+<rect x="40" y="75" width="230" height="70" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="155" y="105" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Secreto clásico</text>
+<text x="155" y="130" font-size="16" text-anchor="middle" fill="#0f172a">por ejemplo X25519</text>
+<rect x="40" y="175" width="230" height="70" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="155" y="205" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Secreto poscuántico</text>
+<text x="155" y="230" font-size="16" text-anchor="middle" fill="#0f172a">por ejemplo ML-KEM-768</text>
+<rect x="400" y="105" width="230" height="110" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="515" y="145" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Combinador</text>
+<text x="515" y="172" font-size="16" text-anchor="middle" fill="#0f172a">HMAC-SHA256 de</text>
+<text x="515" y="194" font-size="16" text-anchor="middle" fill="#0f172a">ambos secretos</text>
+<rect x="760" y="120" width="200" height="80" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="860" y="155" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Clave final</text>
+<text x="860" y="180" font-size="16" text-anchor="middle" fill="#0f172a">depende de los dos</text>
+<line x1="270" y1="110" x2="400" y2="140" stroke="#334155" stroke-width="3"/>
+<line x1="270" y1="210" x2="400" y2="180" stroke="#334155" stroke-width="3"/>
+<line x1="630" y1="160" x2="760" y2="160" stroke="#334155" stroke-width="3"/>
+<text x="500" y="268" font-size="16" text-anchor="middle" fill="#475569">Con el secreto clásico conocido y un secreto poscuántico falso, la clave no coincide.</text>
+<line x1="40" y1="295" x2="960" y2="295" stroke="#94a3b8" stroke-width="2" stroke-dasharray="8 6"/>
+<rect x="40" y="330" width="250" height="100" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="165" y="365" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Configuración</text>
+<text x="165" y="395" font-size="16" text-anchor="middle" fill="#0f172a">huella = sha256</text>
+<text x="165" y="417" font-size="16" text-anchor="middle" fill="#0f172a">(una cadena de texto)</text>
+<rect x="390" y="330" width="250" height="100" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="515" y="365" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Registro</text>
+<text x="515" y="395" font-size="16" text-anchor="middle" fill="#0f172a">nombre -> función</text>
+<text x="515" y="417" font-size="16" text-anchor="middle" fill="#0f172a">sha256, sha3_256, ...</text>
+<rect x="740" y="330" width="220" height="100" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="850" y="365" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Resultado</text>
+<text x="850" y="395" font-size="16" text-anchor="middle" fill="#0f172a">5db3a6... con sha256</text>
+<text x="850" y="417" font-size="16" text-anchor="middle" fill="#0f172a">ab98e8... con sha3_256</text>
+<line x1="290" y1="380" x2="390" y2="380" stroke="#334155" stroke-width="3"/>
+<line x1="640" y1="380" x2="740" y2="380" stroke="#334155" stroke-width="3"/>
+<text x="500" y="480" font-size="18" text-anchor="middle" fill="#0f172a">Agilidad: cambiar de algoritmo debe ser cambiar configuración, no reescribir el sistema.</text>
+<text x="500" y="515" font-size="16" text-anchor="middle" fill="#475569">Primero hay que saber dónde está cada algoritmo: el inventario.</text>
+</svg>

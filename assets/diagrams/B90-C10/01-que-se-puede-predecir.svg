@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Qué se puede predecir y qué no</title>
+<desc>Diagrama de decisión. Se pregunta si el proceso tiene estructura que un observador pueda aprender. Si es un generador determinista con estado deducible, como un registro de desplazamiento de 16 bits o el Mersenne Twister tras 624 salidas, la predicción es posible. Si es un proceso genuinamente aleatorio con probabilidades fijas, solo se puede acertar con la probabilidad de la opción más probable.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Predecir exige estructura</text>
+<rect x="320" y="70" width="360" height="70" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="500" y="100" font-size="18" text-anchor="middle" fill="#0f172a">¿Hay una regla o un estado</text>
+<text x="500" y="124" font-size="18" text-anchor="middle" fill="#0f172a">que un observador pueda deducir?</text>
+<line x1="400" y1="140" x2="230" y2="210" stroke="#334155" stroke-width="3"/>
+<line x1="600" y1="140" x2="770" y2="210" stroke="#334155" stroke-width="3"/>
+<text x="280" y="170" font-size="18" fill="#0f172a" font-weight="bold">Sí</text>
+<text x="705" y="170" font-size="18" fill="#0f172a" font-weight="bold">No</text>
+<rect x="40" y="210" width="380" height="200" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="230" y="245" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Generador determinista</text>
+<text x="230" y="285" font-size="16" text-anchor="middle" fill="#0f172a">Registro de 16 bits: acierto 0,836</text>
+<text x="230" y="315" font-size="16" text-anchor="middle" fill="#0f172a">con contexto de 16 bits.</text>
+<text x="230" y="350" font-size="16" text-anchor="middle" fill="#0f172a">Mersenne Twister: 624 salidas</text>
+<text x="230" y="380" font-size="16" text-anchor="middle" fill="#0f172a">bastan; acierto 1000 de 1000.</text>
+<rect x="580" y="210" width="380" height="200" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="770" y="245" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Proceso genuinamente aleatorio</text>
+<text x="770" y="285" font-size="16" text-anchor="middle" fill="#0f172a">Bits justos: acierto 0,500</text>
+<text x="770" y="315" font-size="16" text-anchor="middle" fill="#0f172a">con cualquier predictor.</text>
+<text x="770" y="350" font-size="16" text-anchor="middle" fill="#0f172a">Bits con P(1)=0,7: acierto 0,70,</text>
+<text x="770" y="380" font-size="16" text-anchor="middle" fill="#0f172a">el máximo posible.</text>
+<rect x="40" y="440" width="920" height="90" fill="#fef9c3" stroke="#334155" stroke-width="2"/>
+<text x="500" y="475" font-size="18" text-anchor="middle" fill="#0f172a">Un modelo más potente no crea estructura donde no la hay.</text>
+<text x="500" y="505" font-size="16" text-anchor="middle" fill="#475569">Solo aprende lo que ya estaba en los datos: el sesgo, si existe, y nada más.</text>
+</svg>

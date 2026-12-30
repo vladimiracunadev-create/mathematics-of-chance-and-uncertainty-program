@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Entropía mínima por bit frente al ruido de fase</title>
+<desc>Curva de la entropía mínima condicional por bit en función de la desviación típica del ruido de fase sigma, medida en periodos. Valores: 0,02 da 0,047; 0,05 da 0,120; 0,1 da 0,251; 0,2 da 0,548; 0,3 da 0,815; 0,5 da 0,992; 1,0 da 1,000. La curva crece y se aplana cerca de 1 bit.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Poco ruido de fase, poca entropía por bit</text>
+<line x1="100" y1="470" x2="900" y2="470" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="470" x2="100" y2="90" stroke="#334155" stroke-width="2"/>
+<text x="90" y="476" font-size="16" text-anchor="end" fill="#0f172a">0</text>
+<text x="90" y="286" font-size="16" text-anchor="end" fill="#0f172a">0,5</text>
+<text x="90" y="96" font-size="16" text-anchor="end" fill="#0f172a">1</text>
+<text x="100" y="496" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<text x="500" y="496" font-size="16" text-anchor="middle" fill="#0f172a">0,5</text>
+<text x="900" y="496" font-size="16" text-anchor="middle" fill="#0f172a">1,0</text>
+<text x="500" y="526" font-size="16" text-anchor="middle" fill="#0f172a">Ruido de fase sigma, en periodos del oscilador rápido</text>
+<text x="38" y="280" font-size="16" fill="#0f172a" transform="rotate(-90 38 280)" text-anchor="middle">Entropía mínima (bits por lectura)</text>
+<rect x="100" y="90" width="120" height="380" fill="#fecaca" opacity="0.5"/>
+<text x="160" y="125" font-size="16" text-anchor="middle" fill="#0f172a">casi</text>
+<text x="160" y="147" font-size="16" text-anchor="middle" fill="#0f172a">determinista</text>
+<polyline points="116,452 140,424 180,375 260,262 340,160 500,93 900,90" fill="none" stroke="#2563eb" stroke-width="4"/>
+<circle cx="116" cy="452" r="6" fill="#0f172a"/>
+<circle cx="140" cy="424" r="6" fill="#0f172a"/>
+<circle cx="180" cy="375" r="6" fill="#0f172a"/>
+<circle cx="260" cy="262" r="6" fill="#0f172a"/>
+<circle cx="340" cy="160" r="6" fill="#0f172a"/>
+<circle cx="500" cy="93" r="6" fill="#0f172a"/>
+<text x="240" y="440" font-size="16" fill="#0f172a">sigma 0,02: 0,047</text>
+<text x="232" y="395" font-size="16" fill="#0f172a">0,05: 0,120</text>
+<text x="300" y="330" font-size="16" fill="#0f172a">0,1: 0,251</text>
+<text x="380" y="250" font-size="16" fill="#0f172a">0,2: 0,548</text>
+<text x="420" y="180" font-size="16" fill="#0f172a">0,3: 0,815</text>
+<text x="540" y="140" font-size="16" fill="#0f172a">0,5: 0,992</text>
+<text x="700" y="320" font-size="18" fill="#0f172a" font-weight="bold">Para 256 bits de entropía:</text>
+<text x="700" y="350" font-size="16" fill="#0f172a">sigma 0,3: 315 lecturas</text>
+<text x="700" y="378" font-size="16" fill="#0f172a">sigma 0,1: 1021 lecturas</text>
+</svg>

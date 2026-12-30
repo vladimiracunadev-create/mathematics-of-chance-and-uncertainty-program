@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Las dos pruebas de salud en línea sobre un flujo de muestras</title>
+<desc>Un flujo de muestras de la fuente alimenta dos pruebas en paralelo. La prueba de repetición cuenta cuántas muestras iguales seguidas hay y da alarma al llegar al corte C. La prueba de proporción adaptativa toma la primera muestra de una ventana de 1024, cuenta cuántas veces aparece en la ventana y da alarma al llegar al corte c. Ambas alarmas detienen la salida.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Dos pruebas baratas vigilan cada muestra</text>
+<rect x="40" y="215" width="190" height="110" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="135" y="255" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Fuente cruda</text>
+<text x="135" y="283" font-size="16" text-anchor="middle" fill="#0f172a">una muestra tras</text>
+<text x="135" y="305" font-size="16" text-anchor="middle" fill="#0f172a">otra, sin pausa</text>
+<line x1="230" y1="250" x2="300" y2="165" stroke="#334155" stroke-width="3"/>
+<line x1="230" y1="290" x2="300" y2="375" stroke="#334155" stroke-width="3"/>
+<rect x="300" y="95" width="400" height="140" rx="8" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="500" y="128" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Prueba de repetición</text>
+<text x="500" y="158" font-size="16" text-anchor="middle" fill="#0f172a">cuenta muestras iguales seguidas</text>
+<text x="500" y="184" font-size="16" text-anchor="middle" fill="#0f172a">alarma si la racha llega a C</text>
+<text x="500" y="212" font-size="16" text-anchor="middle" fill="#475569">C = 1 + ⌈20 / H⌉ para α = 2^-20</text>
+<rect x="300" y="305" width="400" height="140" rx="8" fill="#ede9fe" stroke="#6d28d9" stroke-width="2"/>
+<text x="500" y="338" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Prueba de proporción adaptativa</text>
+<text x="500" y="368" font-size="16" text-anchor="middle" fill="#0f172a">ventana de 1024; cuenta cuántas veces</text>
+<text x="500" y="392" font-size="16" text-anchor="middle" fill="#0f172a">aparece la primera muestra</text>
+<text x="500" y="422" font-size="16" text-anchor="middle" fill="#475569">alarma si el conteo llega a c (binomial)</text>
+<line x1="700" y1="165" x2="770" y2="250" stroke="#334155" stroke-width="3"/>
+<line x1="700" y1="375" x2="770" y2="290" stroke="#334155" stroke-width="3"/>
+<rect x="770" y="215" width="200" height="110" rx="8" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+<text x="870" y="255" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Alarma</text>
+<text x="870" y="283" font-size="16" text-anchor="middle" fill="#0f172a">se detiene la salida</text>
+<text x="870" y="305" font-size="16" text-anchor="middle" fill="#0f172a">y se registra el hecho</text>
+<text x="500" y="490" font-size="16" text-anchor="middle" fill="#0f172a">Las dos pruebas ven fallos distintos: rachas largas y exceso de un valor en una ventana.</text>
+<text x="500" y="520" font-size="15" text-anchor="middle" fill="#475569">Ninguna de las dos ve una alternancia 0101: esa avería exige otra prueba.</text>
+</svg>

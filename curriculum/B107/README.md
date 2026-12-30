@@ -3,9 +3,9 @@
 
 # 📘 Bloque 107 — Loterías de África y Oriente Medio
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 2198 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 2224 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-2198-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-2224-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -115,19 +115,19 @@ En la matriz de ejemplo hay veinte celdas. Seis están verificadas, cuatro son p
 <!-- clases:inicio -->
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
-| [B107-C01 — Sudáfrica: regulación y operador de lotería](B107-C01.md) | 📝 ficha (por desarrollar) | B41, B96 |
-| [B107-C02 — Kenia: fuentes y marco institucional](B107-C02.md) | 📝 ficha (por desarrollar) | B41, B96 |
-| [B107-C03 — Nigeria: diferencias nacionales y regionales](B107-C03.md) | 📝 ficha (por desarrollar) | B41, B96 |
-| [B107-C04 — Ghana: estructura de lotería](B107-C04.md) | 📝 ficha (por desarrollar) | B41, B96 |
-| [B107-C05 — Marruecos: marco y fuentes oficiales](B107-C05.md) | 📝 ficha (por desarrollar) | B41, B96 |
-| [B107-C06 — Egipto: alcance de productos autorizados](B107-C06.md) | 📝 ficha (por desarrollar) | B41, B96 |
+| [B107-C01 — Sudáfrica: regulación y operador de lotería](B107-C01.md) | ✅ desarrollada | B41, B96 |
+| [B107-C02 — Kenia: fuentes y marco institucional](B107-C02.md) | ✅ desarrollada | B41, B96 |
+| [B107-C03 — Nigeria: diferencias nacionales y regionales](B107-C03.md) | ✅ desarrollada | B41, B96 |
+| [B107-C04 — Ghana: estructura de lotería](B107-C04.md) | ✅ desarrollada | B41, B96 |
+| [B107-C05 — Marruecos: marco y fuentes oficiales](B107-C05.md) | ✅ desarrollada | B41, B96 |
+| [B107-C06 — Egipto: alcance de productos autorizados](B107-C06.md) | ✅ desarrollada | B41, B96 |
 | [B107-C07 — Otros países africanos: investigación por disponibilidad de fuentes](B107-C07.md) | 📝 ficha (por desarrollar) | B41, B96 |
 | [B107-C08 — Israel: lotería y regulación](B107-C08.md) | 📝 ficha (por desarrollar) | B41, B96 |
 | [B107-C09 — Turquía: evolución de concesiones](B107-C09.md) | 📝 ficha (por desarrollar) | B41, B96 |
-| [B107-C10 — Emiratos Árabes Unidos: marco y evolución regulatoria](B107-C10.md) | 📝 ficha (por desarrollar) | B41, B96 |
-| [B107-C11 — Países del Golfo: distinguir prohibición, autorización y ausencia de evidencia](B107-C11.md) | 📝 ficha (por desarrollar) | B41, B96 |
-| [B107-C12 — Comparación con Asia y Oceanía](B107-C12.md) | 📝 ficha (por desarrollar) | B41, B96 |
-| [B107-C13 — Canales digitales y licencias](B107-C13.md) | 📝 ficha (por desarrollar) | B41, B96 |
+| [B107-C10 — Emiratos Árabes Unidos: marco y evolución regulatoria](B107-C10.md) | ✅ desarrollada | B41, B96 |
+| [B107-C11 — Países del Golfo: distinguir prohibición, autorización y ausencia de evidencia](B107-C11.md) | ✅ desarrollada | B41, B96 |
+| [B107-C12 — Comparación con Asia y Oceanía](B107-C12.md) | ✅ desarrollada | B41, B96 |
+| [B107-C13 — Canales digitales y licencias](B107-C13.md) | ✅ desarrollada | B41, B96 |
 | [B107-C14 — Protección del consumidor y menores](B107-C14.md) | 📝 ficha (por desarrollar) | B41, B96 |
 | [B107-C15 — Fiscalidad y cobro remitidos a B102](B107-C15.md) | 📝 ficha (por desarrollar) | B41, B96 |
 | [B107-C16 — Comparación de cambios normativos con fechas](B107-C16.md) | 📝 ficha (por desarrollar) | B41, B96 |

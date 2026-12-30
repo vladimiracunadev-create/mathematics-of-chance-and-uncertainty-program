@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Arquitectura de un simulador de generador de bits</title>
+<desc>Cinco bloques en cadena: parámetros del modelo, modelo físico del dispositivo, generador pseudoaleatorio con semilla, tira de bits simulada y pruebas de calidad y extractores. Una nota indica que la fuente de azar de la simulación es determinista, por lo que la simulación no produce aleatoriedad cuántica.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un simulador imita el aspecto del azar con supuestos explícitos</text>
+<rect x="25" y="130" width="170" height="110" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="110" y="175" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Parámetros</text>
+<text x="110" y="203" font-size="16" text-anchor="middle" fill="#0f172a">sesgo, ruido, deriva</text>
+<rect x="225" y="130" width="170" height="110" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="310" y="175" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Modelo físico</text>
+<text x="310" y="203" font-size="16" text-anchor="middle" fill="#0f172a">estado y medición</text>
+<rect x="425" y="130" width="170" height="110" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="510" y="175" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">PRNG con semilla</text>
+<text x="510" y="203" font-size="16" text-anchor="middle" fill="#0f172a">determinista</text>
+<rect x="625" y="130" width="170" height="110" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="710" y="175" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Tira simulada</text>
+<text x="710" y="203" font-size="16" text-anchor="middle" fill="#0f172a">bits reproducibles</text>
+<rect x="825" y="130" width="150" height="110" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="900" y="175" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Análisis</text>
+<text x="900" y="203" font-size="16" text-anchor="middle" fill="#0f172a">pruebas, extractor</text>
+<line x1="195" y1="185" x2="225" y2="185" stroke="#334155" stroke-width="3"/>
+<line x1="395" y1="185" x2="425" y2="185" stroke="#334155" stroke-width="3"/>
+<line x1="595" y1="185" x2="625" y2="185" stroke="#334155" stroke-width="3"/>
+<line x1="795" y1="185" x2="825" y2="185" stroke="#334155" stroke-width="3"/>
+<rect x="60" y="300" width="880" height="190" fill="#ecfeff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="340" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Qué se obtiene y qué no</text>
+<text x="500" y="378" font-size="18" text-anchor="middle" fill="#0f172a">Se obtiene: probar ideas, comprobar fórmulas, entrenar pruebas, repetir exactamente.</text>
+<text x="500" y="412" font-size="18" text-anchor="middle" fill="#0f172a">No se obtiene: aleatoriedad cuántica ni garantía sobre un aparato real.</text>
+<text x="500" y="446" font-size="18" text-anchor="middle" fill="#0f172a">La misma semilla produce la misma tira: eso es reproducibilidad, no azar.</text>
+<text x="500" y="525" font-size="16" text-anchor="middle" fill="#475569">Toda simulación vale lo que valen sus supuestos.</text>
+</svg>

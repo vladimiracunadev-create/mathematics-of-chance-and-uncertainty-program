@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Presupuesto de entropía de un extractor con hash universal</title>
+<desc>Una entrada de 64 bits con probabilidad de uno 0,9 contiene unos 9,73 bits de entropía mínima. Un hash tipo Toeplitz la comprime a 4 bits. La cota del lema del resto del hash da una distancia a la uniforme de a lo sumo 0,0687, y la simulación mide 0,0118.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Se extrae menos de lo que se tiene</text>
+<rect x="50" y="130" width="400" height="90" fill="#94a3b8" stroke="#334155" stroke-width="2"/>
+<text x="250" y="170" font-size="18" text-anchor="middle" fill="#0f172a">Entrada: 64 bits</text>
+<text x="250" y="198" font-size="16" text-anchor="middle" fill="#0f172a">con P(1) = 0,9</text>
+<rect x="50" y="250" width="123" height="90" fill="#f59e0b" stroke="#334155" stroke-width="2"/>
+<text x="112" y="290" font-size="18" text-anchor="middle" fill="#0f172a">9,73</text>
+<text x="112" y="316" font-size="16" text-anchor="middle" fill="#0f172a">bits de Hmin</text>
+<rect x="560" y="250" width="30" height="90" fill="#16a34a" stroke="#334155" stroke-width="2"/>
+<text x="610" y="290" font-size="18" fill="#0f172a">4 bits de salida</text>
+<text x="610" y="316" font-size="16" fill="#0f172a">hash Toeplitz</text>
+<line x1="173" y1="295" x2="555" y2="295" stroke="#334155" stroke-width="3"/>
+<polygon points="560,295 546,287 546,303" fill="#334155"/>
+<text x="365" y="285" font-size="16" text-anchor="middle" fill="#0f172a">semilla pública</text>
+<rect x="60" y="400" width="880" height="120" fill="#ecfeff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="435" font-size="18" text-anchor="middle" fill="#0f172a">Lema del resto del hash: distancia a la uniforme ≤ ½ · 2^((m − k)/2).</text>
+<text x="500" y="468" font-size="18" text-anchor="middle" fill="#0f172a">Con m = 4 y k = 9,73 la cota vale 0,0687; la simulación midió 0,0118.</text>
+<text x="500" y="501" font-size="16" text-anchor="middle" fill="#475569">Conviene dejar un margen entre k y m: cuanto mayor es k − m, mejor la salida.</text>
+</svg>

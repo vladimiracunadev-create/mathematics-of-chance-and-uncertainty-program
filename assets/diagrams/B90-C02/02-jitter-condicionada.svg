@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Oscilador muestreado: entropía marginal frente a condicionada</title>
+<desc>Cuatro grupos de barras para jitter 0,02, 0,10, 0,30 y 1,00. La entropía mínima marginal es casi 1 en todos. La estimada condicionada a los cuatro bits previos es 0,1516, 0,2525, 0,6174 y 0,9721.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un bit de aspecto justo puede esconder una fuente casi determinista</text>
+<line x1="120" y1="440" x2="900" y2="440" stroke="#334155" stroke-width="2"/>
+<line x1="120" y1="440" x2="120" y2="100" stroke="#334155" stroke-width="2"/>
+<text x="110" y="445" font-size="16" text-anchor="end" fill="#0f172a">0</text>
+<text x="110" y="105" font-size="16" text-anchor="end" fill="#0f172a">1</text>
+<rect x="150" y="104" width="60" height="336" fill="#94a3b8" stroke="#334155"/>
+<rect x="215" y="388" width="60" height="52" fill="#ef4444" stroke="#334155"/>
+<rect x="340" y="104" width="60" height="336" fill="#94a3b8" stroke="#334155"/>
+<rect x="405" y="354" width="60" height="86" fill="#ef4444" stroke="#334155"/>
+<rect x="530" y="104" width="60" height="336" fill="#94a3b8" stroke="#334155"/>
+<rect x="595" y="230" width="60" height="210" fill="#ef4444" stroke="#334155"/>
+<rect x="720" y="105" width="60" height="335" fill="#94a3b8" stroke="#334155"/>
+<rect x="785" y="110" width="60" height="330" fill="#ef4444" stroke="#334155"/>
+<text x="210" y="470" font-size="18" text-anchor="middle" fill="#0f172a">jitter 0,02</text>
+<text x="400" y="470" font-size="18" text-anchor="middle" fill="#0f172a">jitter 0,10</text>
+<text x="590" y="470" font-size="18" text-anchor="middle" fill="#0f172a">jitter 0,30</text>
+<text x="780" y="470" font-size="18" text-anchor="middle" fill="#0f172a">jitter 1,00</text>
+<text x="245" y="380" font-size="16" text-anchor="middle" fill="#0f172a">0,15</text>
+<text x="435" y="346" font-size="16" text-anchor="middle" fill="#0f172a">0,25</text>
+<text x="625" y="222" font-size="16" text-anchor="middle" fill="#0f172a">0,62</text>
+<text x="815" y="102" font-size="16" text-anchor="middle" fill="#0f172a">0,97</text>
+<rect x="150" y="75" width="18" height="18" fill="#94a3b8"/><text x="176" y="90" font-size="16" fill="#0f172a">marginal (frecuencia de unos)</text>
+<rect x="520" y="75" width="18" height="18" fill="#ef4444"/><text x="546" y="90" font-size="16" fill="#0f172a">condicionada a 4 bits previos</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#475569">Entropía mínima por bit, estimada con 20 000 bits simulados.</text>
+</svg>

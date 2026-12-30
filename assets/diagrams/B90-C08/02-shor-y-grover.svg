@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Efecto de Shor y de Grover sobre la seguridad</title>
+<desc>Barras horizontales de bits de seguridad. Para claves simétricas de 128 y 256 bits la búsqueda de Grover reduce el esfuerzo de 2 elevado a 128 y 2 elevado a 256 a unos 2 elevado a 64 y 2 elevado a 128 iteraciones. Para RSA y curvas elípticas el algoritmo de Shor no reduce a la mitad: rompe el problema en tiempo polinómico en un ordenador cuántico suficientemente grande.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Grover recorta a la mitad; Shor derriba</text>
+<text x="40" y="95" font-size="18" fill="#0f172a" font-weight="bold">Clave simétrica de 128 bits</text>
+<rect x="40" y="108" width="563" height="34" fill="#38bdf8" stroke="#334155"/>
+<text x="615" y="132" font-size="16" fill="#0f172a">clásico 2^128</text>
+<rect x="40" y="148" width="282" height="34" fill="#fb923c" stroke="#334155"/>
+<text x="334" y="172" font-size="16" fill="#0f172a">Grover ~2^63,65 iteraciones</text>
+<text x="40" y="235" font-size="18" fill="#0f172a" font-weight="bold">Clave simétrica de 256 bits</text>
+<rect x="40" y="248" width="900" height="34" fill="#38bdf8" stroke="#334155"/>
+<text x="500" y="271" font-size="16" fill="#0f172a">clásico 2^256 (escala comprimida)</text>
+<rect x="40" y="288" width="450" height="34" fill="#fb923c" stroke="#334155"/>
+<text x="502" y="312" font-size="16" fill="#0f172a">Grover ~2^127,65 iteraciones</text>
+<text x="40" y="375" font-size="18" fill="#0f172a" font-weight="bold">RSA y curvas elípticas actuales</text>
+<rect x="40" y="388" width="900" height="34" fill="#38bdf8" stroke="#334155"/>
+<text x="490" y="411" font-size="16" fill="#0f172a">clásico: esfuerzo subexponencial o exponencial</text>
+<rect x="40" y="428" width="60" height="34" fill="#ef4444" stroke="#334155"/>
+<text x="112" y="452" font-size="16" fill="#0f172a">Shor: tiempo polinómico en un ordenador cuántico grande</text>
+<text x="500" y="505" font-size="16" text-anchor="middle" fill="#475569">Barras proporcionales dentro de cada grupo; las cifras 63,65 y 127,65 salen del laboratorio.</text>
+<text x="500" y="532" font-size="16" text-anchor="middle" fill="#475569">Un ordenador cuántico de ese tamaño no existe hoy: el riesgo es de planificación, no de pánico.</text>
+</svg>

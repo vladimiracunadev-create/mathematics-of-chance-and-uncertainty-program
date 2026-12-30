@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Comparador con umbral desplazado</title>
+<desc>Campana gaussiana de la tensión de ruido cuyo centro está desplazado un cuarto de desviación típica a la derecha del umbral de decisión. El área a la derecha del umbral, sombreada, es la probabilidad de que el bit sea uno: 0,5987. La entropía mínima baja a 0,7401 bits.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un umbral desplazado inclina la balanza</text>
+<path d="M500 420 L 500 129.2 L 510 123.4 L 520 120.4 L 530 120.4 L 540 123.4 L 550 129.2 L 560 137.8 L 570 148.9 L 580 162.1 L 590 177.1 L 600 193.5 L 610 211.0 L 620 229.0 L 630 247.1 L 640 265.1 L 650 282.6 L 660 299.4 L 670 315.1 L 680 329.8 L 690 343.1 L 700 355.1 L 710 365.8 L 720 375.2 L 730 383.3 L 740 390.3 L 750 396.1 L 760 401.0 L 770 405.1 L 780 408.4 L 790 411.0 L 800 413.2 L 810 414.8 L 820 416.1 L 820 420 Z" fill="#38bdf8" opacity="0.6"/>
+<path d="M 230 416.1 L 240 414.8 L 250 413.2 L 260 411.0 L 270 408.4 L 280 405.1 L 290 401.0 L 300 396.1 L 310 390.3 L 320 383.3 L 330 375.2 L 340 365.8 L 350 355.1 L 360 343.1 L 370 329.8 L 380 315.1 L 390 299.4 L 400 282.6 L 410 265.1 L 420 247.1 L 430 229.0 L 440 211.0 L 450 193.5 L 460 177.1 L 470 162.1 L 480 148.9 L 490 137.8 L 500 129.2 L 510 123.4 L 520 120.4 L 530 120.4 L 540 123.4 L 550 129.2 L 560 137.8 L 570 148.9 L 580 162.1 L 590 177.1 L 600 193.5 L 610 211.0 L 620 229.0 L 630 247.1 L 640 265.1 L 650 282.6 L 660 299.4 L 670 315.1 L 680 329.8 L 690 343.1 L 700 355.1 L 710 365.8 L 720 375.2 L 730 383.3 L 740 390.3 L 750 396.1 L 760 401.0 L 770 405.1 L 780 408.4 L 790 411.0 L 800 413.2 L 810 414.8 L 820 416.1" fill="none" stroke="#1e3a8a" stroke-width="4"/>
+<line x1="150" y1="420" x2="900" y2="420" stroke="#334155" stroke-width="2"/>
+<line x1="500" y1="100" x2="500" y2="440" stroke="#dc2626" stroke-width="4" stroke-dasharray="12 6"/>
+<line x1="525" y1="100" x2="525" y2="420" stroke="#1e3a8a" stroke-width="2"/>
+<text x="500" y="88" font-size="16" text-anchor="end" fill="#dc2626">umbral</text>
+<text x="535" y="88" font-size="16" fill="#1e3a8a">centro del ruido (mu)</text>
+<text x="400" y="470" font-size="18" text-anchor="middle" fill="#0f172a">bit 0: P = 0,4013</text>
+<text x="660" y="470" font-size="18" text-anchor="middle" fill="#0f172a">bit 1: P = 0,5987</text>
+<text x="500" y="510" font-size="18" text-anchor="middle" fill="#0f172a">Desplazamiento mu/sigma = 0,25: la entropía mínima baja de 1 a 0,7401 bits.</text>
+<text x="500" y="538" font-size="16" text-anchor="middle" fill="#475569">Con mu/sigma = 0,01 el bit sigue en 0,5040 y 0,9885 bits: el ojo no ve el defecto, la medida sí.</text>
+</svg>

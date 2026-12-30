@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cadena de generación y dónde entra cada defecto</title>
+<desc>Cuatro etapas: preparación del estado, medición con detectores, estimación de la entropía mínima y extracción. Bajo cada etapa se indica el defecto que la afecta y el efecto medido en el laboratorio: error de preparación 0,1 rad da P(0)=0,4501; error de lectura 0,02 da P(1)=0,5100; detectores de eficiencia 0,9 y 0,8 dan P(1)=0,4706; el extractor corrige el sesgo constante pero no una etiqueta conocida por el adversario.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cada etapa añade su propio defecto</text>
+<rect x="20" y="70" width="220" height="90" fill="#dbeafe" stroke="#334155" stroke-width="2"/>
+<text x="130" y="108" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">1. Preparación</text>
+<text x="130" y="135" font-size="16" text-anchor="middle" fill="#0f172a">estado y ángulo</text>
+<rect x="270" y="70" width="220" height="90" fill="#dcfce7" stroke="#334155" stroke-width="2"/>
+<text x="380" y="108" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">2. Medición</text>
+<text x="380" y="135" font-size="16" text-anchor="middle" fill="#0f172a">detectores y umbral</text>
+<rect x="520" y="70" width="220" height="90" fill="#fef9c3" stroke="#334155" stroke-width="2"/>
+<text x="630" y="108" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">3. Estimación</text>
+<text x="630" y="135" font-size="16" text-anchor="middle" fill="#0f172a">entropía mínima</text>
+<rect x="770" y="70" width="210" height="90" fill="#fee2e2" stroke="#334155" stroke-width="2"/>
+<text x="875" y="108" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">4. Extracción</text>
+<text x="875" y="135" font-size="16" text-anchor="middle" fill="#0f172a">bits finales</text>
+<line x1="240" y1="115" x2="270" y2="115" stroke="#334155" stroke-width="3"/>
+<line x1="490" y1="115" x2="520" y2="115" stroke="#334155" stroke-width="3"/>
+<line x1="740" y1="115" x2="770" y2="115" stroke="#334155" stroke-width="3"/>
+<text x="130" y="215" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Defecto</text>
+<text x="130" y="240" font-size="16" text-anchor="middle" fill="#0f172a">Error angular</text>
+<text x="130" y="262" font-size="16" text-anchor="middle" fill="#0f172a">de 0,1 rad</text>
+<text x="130" y="300" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Efecto</text>
+<text x="130" y="325" font-size="16" text-anchor="middle" fill="#0f172a">P(0) = 0,4501</text>
+<text x="130" y="347" font-size="16" text-anchor="middle" fill="#0f172a">H = 0,8627</text>
+<text x="380" y="215" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Defecto</text>
+<text x="380" y="240" font-size="16" text-anchor="middle" fill="#0f172a">Lectura errónea 0,02</text>
+<text x="380" y="262" font-size="16" text-anchor="middle" fill="#0f172a">o eficiencias 0,9/0,8</text>
+<text x="380" y="300" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Efecto</text>
+<text x="380" y="325" font-size="16" text-anchor="middle" fill="#0f172a">P(1) = 0,5100 o 0,4706</text>
+<text x="380" y="347" font-size="16" text-anchor="middle" fill="#0f172a">H = 0,9714 o 0,9175</text>
+<text x="630" y="215" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Defecto</text>
+<text x="630" y="240" font-size="16" text-anchor="middle" fill="#0f172a">Estimar con pocos datos</text>
+<text x="630" y="262" font-size="16" text-anchor="middle" fill="#0f172a">o sin cota de confianza</text>
+<text x="630" y="300" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Efecto</text>
+<text x="630" y="325" font-size="16" text-anchor="middle" fill="#0f172a">Presupuesto de entropía</text>
+<text x="630" y="347" font-size="16" text-anchor="middle" fill="#0f172a">demasiado optimista</text>
+<text x="875" y="215" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Defecto</text>
+<text x="875" y="240" font-size="16" text-anchor="middle" fill="#0f172a">Etiqueta conocida</text>
+<text x="875" y="262" font-size="16" text-anchor="middle" fill="#0f172a">por el adversario</text>
+<text x="875" y="300" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Efecto</text>
+<text x="875" y="325" font-size="16" text-anchor="middle" fill="#0f172a">Adivinar con prob. 1,0000</text>
+<text x="875" y="347" font-size="16" text-anchor="middle" fill="#0f172a">en la mezcla 50/50</text>
+<rect x="20" y="400" width="960" height="120" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="500" y="440" font-size="18" text-anchor="middle" fill="#0f172a">Un sesgo constante se corrige con un extractor; un adversario que conoce la etiqueta, no.</text>
+<text x="500" y="475" font-size="16" text-anchor="middle" fill="#475569">Por eso la garantía no es solo de la física del bit, sino del modelo de lo que sabe quien ataca.</text>
+<text x="500" y="503" font-size="16" text-anchor="middle" fill="#475569">Cifras del laboratorio de esta clase; los dispositivos reales exigen medirlas.</text>
+</svg>

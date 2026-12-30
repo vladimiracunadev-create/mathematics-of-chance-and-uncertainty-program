@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Preparar un estado y medirlo para obtener un bit</title>
+<desc>Esquema de un qubit: se parte del estado cero, una rotación lo lleva al ecuador de la esfera de Bloch y una medición en la base de cálculo da cero con probabilidad coseno cuadrado de theta medio y uno con probabilidad seno cuadrado de theta medio. Con theta igual a pi medios las dos probabilidades son un medio.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un bit cuántico: preparar, medir, anotar</text>
+<rect x="40" y="110" width="150" height="80" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="115" y="158" font-size="22" text-anchor="middle" fill="#0f172a">estado |0&gt;</text>
+<line x1="190" y1="150" x2="290" y2="150" stroke="#334155" stroke-width="3"/>
+<rect x="290" y="105" width="190" height="90" fill="#dbeafe" stroke="#334155" stroke-width="2"/>
+<text x="385" y="143" font-size="18" text-anchor="middle" fill="#0f172a">Rotación</text>
+<text x="385" y="170" font-size="18" text-anchor="middle" fill="#0f172a">por el ángulo theta</text>
+<line x1="480" y1="150" x2="580" y2="150" stroke="#334155" stroke-width="3"/>
+<rect x="580" y="105" width="190" height="90" fill="#fef9c3" stroke="#334155" stroke-width="2"/>
+<text x="675" y="143" font-size="18" text-anchor="middle" fill="#0f172a">Medición en la</text>
+<text x="675" y="170" font-size="18" text-anchor="middle" fill="#0f172a">base de cálculo</text>
+<line x1="770" y1="150" x2="840" y2="150" stroke="#334155" stroke-width="3"/>
+<rect x="840" y="110" width="120" height="80" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="900" y="158" font-size="22" text-anchor="middle" fill="#0f172a">bit 0 o 1</text>
+<circle cx="250" cy="390" r="100" fill="#ffffff" stroke="#334155" stroke-width="3"/>
+<line x1="150" y1="390" x2="350" y2="390" stroke="#94a3b8" stroke-width="2"/>
+<line x1="250" y1="290" x2="250" y2="490" stroke="#94a3b8" stroke-width="2"/>
+<line x1="250" y1="390" x2="320" y2="390" stroke="#dc2626" stroke-width="4"/>
+<circle cx="320" cy="390" r="7" fill="#dc2626"/>
+<text x="250" y="274" font-size="16" text-anchor="middle" fill="#0f172a">|0&gt; arriba</text>
+<text x="250" y="518" font-size="16" text-anchor="middle" fill="#0f172a">|1&gt; abajo</text>
+<text x="380" y="388" font-size="16" fill="#dc2626">ecuador: theta = pi/2</text>
+<text x="380" y="412" font-size="16" fill="#dc2626">P(0) = P(1) = 1/2</text>
+<text x="640" y="290" font-size="18" fill="#0f172a" font-weight="bold">Regla de Born:</text>
+<text x="640" y="325" font-size="18" fill="#0f172a">P(0) = coseno cuadrado de theta/2</text>
+<text x="640" y="355" font-size="18" fill="#0f172a">P(1) = seno cuadrado de theta/2</text>
+<text x="640" y="400" font-size="16" fill="#475569">Si theta se desvía del ideal,</text>
+<text x="640" y="424" font-size="16" fill="#475569">el punto sale del ecuador</text>
+<text x="640" y="448" font-size="16" fill="#475569">y un resultado gana probabilidad.</text>
+</svg>

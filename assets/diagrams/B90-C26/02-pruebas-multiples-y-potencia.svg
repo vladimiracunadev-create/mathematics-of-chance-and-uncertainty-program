@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Pasar pruebas: probabilidad conjunta y potencia</title>
+<desc>A la izquierda, la probabilidad de que un generador perfecto pase todas las pruebas de una batería al nivel del 1 por ciento: 0,990 con 1 prueba, 0,860 con 15, 0,366 con 100 y 0,134 con 200. A la derecha, el valor absoluto del estadístico z de una fuente con probabilidad de uno de 0,52 según el tamaño: 0,89 con 1000 bits (pasa), 3,20 con 10000 y 12,62 con 100000 (fallan); el umbral es 2,58.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="250" y="42" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Un generador perfecto pasa todas</text>
+<text x="750" y="42" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Fuente sesgada: |z| según n</text>
+<line x1="60" y1="400" x2="460" y2="400" stroke="#334155" stroke-width="2"/>
+<line x1="60" y1="400" x2="60" y2="100" stroke="#334155" stroke-width="2"/>
+<text x="50" y="405" font-size="16" text-anchor="end" fill="#0f172a">0</text>
+<text x="50" y="110" font-size="16" text-anchor="end" fill="#0f172a">1</text>
+<rect x="80" y="103" width="70" height="297" fill="#16a34a" stroke="#334155"/>
+<rect x="165" y="142" width="70" height="258" fill="#16a34a" stroke="#334155"/>
+<rect x="250" y="290" width="70" height="110" fill="#f59e0b" stroke="#334155"/>
+<rect x="335" y="360" width="70" height="40" fill="#ef4444" stroke="#334155"/>
+<text x="115" y="93" font-size="16" text-anchor="middle" fill="#0f172a">0,990</text>
+<text x="200" y="132" font-size="16" text-anchor="middle" fill="#0f172a">0,860</text>
+<text x="285" y="280" font-size="16" text-anchor="middle" fill="#0f172a">0,366</text>
+<text x="370" y="350" font-size="16" text-anchor="middle" fill="#0f172a">0,134</text>
+<text x="115" y="428" font-size="16" text-anchor="middle" fill="#0f172a">1</text>
+<text x="200" y="428" font-size="16" text-anchor="middle" fill="#0f172a">15</text>
+<text x="285" y="428" font-size="16" text-anchor="middle" fill="#0f172a">100</text>
+<text x="370" y="428" font-size="16" text-anchor="middle" fill="#0f172a">200</text>
+<text x="250" y="455" font-size="16" text-anchor="middle" fill="#475569">número de pruebas (nivel 1 %)</text>
+<line x1="540" y1="400" x2="950" y2="400" stroke="#334155" stroke-width="2"/>
+<line x1="540" y1="400" x2="540" y2="100" stroke="#334155" stroke-width="2"/>
+<text x="530" y="405" font-size="16" text-anchor="end" fill="#0f172a">0</text>
+<text x="530" y="272" font-size="16" text-anchor="end" fill="#0f172a">6</text>
+<text x="530" y="139" font-size="16" text-anchor="end" fill="#0f172a">12</text>
+<line x1="540" y1="343" x2="950" y2="343" stroke="#dc2626" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="548" y="331" font-size="16" fill="#b91c1c">umbral 2,58</text>
+<rect x="580" y="378" width="80" height="22" fill="#16a34a" stroke="#334155"/>
+<rect x="690" y="329" width="80" height="71" fill="#ef4444" stroke="#334155"/>
+<rect x="800" y="120" width="80" height="280" fill="#ef4444" stroke="#334155"/>
+<text x="620" y="368" font-size="16" text-anchor="middle" fill="#0f172a">0,89</text>
+<text x="730" y="319" font-size="16" text-anchor="middle" fill="#0f172a">3,20</text>
+<text x="840" y="110" font-size="16" text-anchor="middle" fill="#0f172a">12,62</text>
+<text x="620" y="428" font-size="16" text-anchor="middle" fill="#0f172a">1000</text>
+<text x="730" y="428" font-size="16" text-anchor="middle" fill="#0f172a">10 000</text>
+<text x="840" y="428" font-size="16" text-anchor="middle" fill="#0f172a">100 000</text>
+<text x="745" y="455" font-size="16" text-anchor="middle" fill="#475569">bits probados (P(1) = 0,52)</text>
+<text x="500" y="505" font-size="18" text-anchor="middle" fill="#0f172a">Pasar no prueba virtud; fallar con muestra grande sí revela un defecto.</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#475569">Datos simulados con semillas fijas.</text>
+</svg>
