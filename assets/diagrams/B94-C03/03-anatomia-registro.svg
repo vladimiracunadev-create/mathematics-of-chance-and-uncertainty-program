@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Anatomía de un buen registro de auditoría</title>
+<desc>Seis preguntas que un registro de auditoría debe responder: quién, qué, sobre qué, cuándo, desde dónde y con qué resultado. Un séptimo campo guarda la huella encadenada. Se indican los riesgos cuando falta cada campo.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Lo que debe contestar cada registro</text>
+<rect x="30" y="70" width="150" height="50" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="105" y="102" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Campo</text>
+<rect x="180" y="70" width="330" height="50" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="345" y="102" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Pregunta</text>
+<rect x="510" y="70" width="460" height="50" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="740" y="102" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Si falta</text>
+<rect x="30" y="120" width="150" height="48" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="105" y="150" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">usuario</text>
+<rect x="180" y="120" width="330" height="48" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="345" y="150" font-size="16" text-anchor="middle" fill="#0f172a">¿Quién actuó?</text>
+<rect x="510" y="120" width="460" height="48" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="740" y="150" font-size="16" text-anchor="middle" fill="#0f172a">No hay responsable ni cuenta que revisar</text>
+<rect x="30" y="168" width="150" height="48" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="105" y="198" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">acción</text>
+<rect x="180" y="168" width="330" height="48" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="345" y="198" font-size="16" text-anchor="middle" fill="#0f172a">¿Qué hizo?</text>
+<rect x="510" y="168" width="460" height="48" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="740" y="198" font-size="16" text-anchor="middle" fill="#0f172a">No se distingue una consulta de un borrado</text>
+<rect x="30" y="216" width="150" height="48" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="105" y="246" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">objeto</text>
+<rect x="180" y="216" width="330" height="48" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="345" y="246" font-size="16" text-anchor="middle" fill="#0f172a">¿Sobre qué dato u operación?</text>
+<rect x="510" y="216" width="460" height="48" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="740" y="246" font-size="16" text-anchor="middle" fill="#0f172a">No se puede reconstruir la historia de una operación</text>
+<rect x="30" y="264" width="150" height="48" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="105" y="294" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">instante</text>
+<rect x="180" y="264" width="330" height="48" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="345" y="294" font-size="16" text-anchor="middle" fill="#0f172a">¿Cuándo, con reloj sincronizado?</text>
+<rect x="510" y="264" width="460" height="48" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="740" y="294" font-size="16" text-anchor="middle" fill="#0f172a">No se ordena lo ocurrido ni se cruzan sistemas</text>
+<rect x="30" y="312" width="150" height="48" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="105" y="342" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">origen</text>
+<rect x="180" y="312" width="330" height="48" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="345" y="342" font-size="16" text-anchor="middle" fill="#0f172a">¿Desde qué sesión o equipo?</text>
+<rect x="510" y="312" width="460" height="48" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="740" y="342" font-size="16" text-anchor="middle" fill="#0f172a">Una cuenta robada y su titular parecen iguales</text>
+<rect x="30" y="360" width="150" height="48" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="105" y="390" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">resultado</text>
+<rect x="180" y="360" width="330" height="48" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="345" y="390" font-size="16" text-anchor="middle" fill="#0f172a">¿Funcionó, falló o se denegó?</text>
+<rect x="510" y="360" width="460" height="48" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="740" y="390" font-size="16" text-anchor="middle" fill="#0f172a">Los intentos fallidos pasan desapercibidos</text>
+<rect x="30" y="408" width="150" height="48" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="105" y="438" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">huella</text>
+<rect x="180" y="408" width="330" height="48" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="345" y="438" font-size="16" text-anchor="middle" fill="#0f172a">¿Se puede detectar un cambio?</text>
+<rect x="510" y="408" width="460" height="48" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="740" y="438" font-size="16" text-anchor="middle" fill="#0f172a">El registro puede editarse sin dejar rastro</text>
+<text x="500" y="500" font-size="16" text-anchor="middle" fill="#475569">Y lo que no debe guardarse: contraseñas, datos personales de más, contenido completo de los mensajes.</text>
+</svg>

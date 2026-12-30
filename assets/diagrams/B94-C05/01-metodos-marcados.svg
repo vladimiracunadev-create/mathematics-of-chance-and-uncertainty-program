@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Valores marcados por cada método sobre 503 importes sintéticos</title>
+<desc>Barras horizontales con los valores marcados por cinco métodos. En verde los atípicos plantados hallados, en rojo los falsos. El z clásico marca 2 y halla 2; el z robusto marca 24 con 22 falsos; el rango intercuartílico marca 29 con 27 falsos; con logaritmo, el z clásico marca 3 y halla los 3 y el z robusto marca 4 con 1 falso.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cinco reglas sobre los mismos 503 importes</text>
+<text x="500" y="68" font-size="16" text-anchor="middle" fill="#475569">Hay 3 atípicos plantados. Verde: plantados hallados. Rojo: marcados que no lo eran.</text>
+<text x="300" y="130" font-size="16" text-anchor="end" fill="#0f172a" font-weight="bold">z clásico</text>
+<rect x="320" y="105" width="40" height="36" fill="#22c55e" stroke="#334155" stroke-width="2"/>
+<text x="380" y="130" font-size="16" fill="#0f172a">2 marcados, 0 falsos</text>
+<text x="300" y="205" font-size="16" text-anchor="end" fill="#0f172a" font-weight="bold">z robusto</text>
+<rect x="320" y="180" width="40" height="36" fill="#22c55e" stroke="#334155" stroke-width="2"/>
+<rect x="360" y="180" width="440" height="36" fill="#ef4444" stroke="#334155" stroke-width="2"/>
+<text x="810" y="205" font-size="16" fill="#0f172a">24, 22 falsos</text>
+<text x="300" y="280" font-size="16" text-anchor="end" fill="#0f172a" font-weight="bold">Rango intercuartílico</text>
+<rect x="320" y="255" width="40" height="36" fill="#22c55e" stroke="#334155" stroke-width="2"/>
+<rect x="360" y="255" width="540" height="36" fill="#ef4444" stroke="#334155" stroke-width="2"/>
+<text x="910" y="280" font-size="16" fill="#0f172a">29</text>
+<text x="300" y="355" font-size="16" text-anchor="end" fill="#0f172a" font-weight="bold">z clásico, logaritmo</text>
+<rect x="320" y="330" width="60" height="36" fill="#22c55e" stroke="#334155" stroke-width="2"/>
+<text x="400" y="355" font-size="16" fill="#0f172a">3 marcados, 0 falsos</text>
+<text x="300" y="430" font-size="16" text-anchor="end" fill="#0f172a" font-weight="bold">z robusto, logaritmo</text>
+<rect x="320" y="405" width="60" height="36" fill="#22c55e" stroke="#334155" stroke-width="2"/>
+<rect x="380" y="405" width="20" height="36" fill="#ef4444" stroke="#334155" stroke-width="2"/>
+<text x="420" y="430" font-size="16" fill="#0f172a">4 marcados, 1 falso</text>
+<text x="500" y="500" font-size="16" text-anchor="middle" fill="#475569">Los importes tienen cola larga: la misma regla cambia mucho según la escala en que se mida.</text>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Probabilidad de que toda la cadena cumpla</title>
+<desc>Barras con la probabilidad de que cumplan todos los eslabones cuando cada uno cumple con probabilidad 0,95 de forma independiente: un eslabón 0,9500, tres 0,8574, cuatro 0,8145 y seis 0,7351.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cada eslabón cumple al 95 %, pero la cadena se debilita</text>
+<line x1="150" y1="90" x2="150" y2="420" stroke="#0f172a" stroke-width="3"/>
+<line x1="150" y1="420" x2="940" y2="420" stroke="#0f172a" stroke-width="3"/>
+<text x="140" y="425" font-size="14" text-anchor="end" fill="#0f172a">0</text>
+<text x="140" y="100" font-size="14" text-anchor="end" fill="#0f172a">1,0</text>
+<line x1="145" y1="95" x2="155" y2="95" stroke="#0f172a" stroke-width="2"/>
+<text x="140" y="262" font-size="14" text-anchor="end" fill="#0f172a">0,5</text>
+<line x1="145" y1="257" x2="155" y2="257" stroke="#0f172a" stroke-width="2"/>
+<rect x="190" y="112" width="130" height="308" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="255" y="102" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">0,9500</text>
+<text x="255" y="448" font-size="15" text-anchor="middle" fill="#0f172a">1 eslabón</text>
+<rect x="370" y="142" width="130" height="278" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="435" y="132" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">0,8574</text>
+<text x="435" y="448" font-size="15" text-anchor="middle" fill="#0f172a">3 eslabones</text>
+<rect x="550" y="156" width="130" height="264" fill="#fed7aa" stroke="#334155" stroke-width="2"/>
+<text x="615" y="146" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">0,8145</text>
+<text x="615" y="448" font-size="15" text-anchor="middle" fill="#0f172a">4 eslabones</text>
+<rect x="730" y="182" width="130" height="238" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="795" y="172" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">0,7351</text>
+<text x="795" y="448" font-size="15" text-anchor="middle" fill="#0f172a">6 eslabones</text>
+<text x="500" y="492" font-size="16" text-anchor="middle" fill="#0f172a">P(todos cumplen) = 0,95 elevado al número de eslabones, bajo independencia.</text>
+<text x="500" y="520" font-size="15" text-anchor="middle" fill="#475569">Modelo ilustrativo y sintético: la independencia no se verifica en sistemas reales.</text>
+</svg>

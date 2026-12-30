@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Árbol de Merkle con ocho hojas</title>
+<desc>Ocho hojas se combinan por parejas en cuatro nodos, luego en dos y por último en una raíz. Para comprobar la hoja 6 basta con la huella de la hoja 5, la del nodo contiguo del segundo nivel y la del nodo del otro lado, es decir tres huellas.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Una raíz resume ocho hojas</text>
+<rect x="400" y="70" width="200" height="56" rx="10" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="500" y="105" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Raíz (se ancla)</text>
+<rect x="190" y="190" width="200" height="56" rx="10" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="290" y="225" font-size="15" text-anchor="middle" fill="#0f172a">Nodo 1-4</text>
+<rect x="610" y="190" width="200" height="56" rx="10" fill="#fecaca" stroke="#991b1b" stroke-width="3"/>
+<text x="710" y="225" font-size="15" text-anchor="middle" fill="#0f172a">Nodo 5-8 (cambia)</text>
+<rect x="80" y="305" width="120" height="50" rx="8" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="140" y="337" font-size="15" text-anchor="middle" fill="#0f172a">Nodo 1-2</text>
+<rect x="290" y="305" width="120" height="50" rx="8" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="350" y="337" font-size="15" text-anchor="middle" fill="#0f172a">Nodo 3-4</text>
+<rect x="590" y="305" width="120" height="50" rx="8" fill="#fecaca" stroke="#991b1b" stroke-width="3"/>
+<text x="650" y="337" font-size="15" text-anchor="middle" fill="#0f172a">Nodo 5-6</text>
+<rect x="800" y="305" width="120" height="50" rx="8" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="860" y="337" font-size="15" text-anchor="middle" fill="#0f172a">Nodo 7-8</text>
+<rect x="30" y="420" width="100" height="44" rx="6" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="80" y="448" font-size="15" text-anchor="middle" fill="#0f172a">Hoja 1</text>
+<rect x="140" y="420" width="100" height="44" rx="6" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="190" y="448" font-size="15" text-anchor="middle" fill="#0f172a">Hoja 2</text>
+<rect x="250" y="420" width="100" height="44" rx="6" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="300" y="448" font-size="15" text-anchor="middle" fill="#0f172a">Hoja 3</text>
+<rect x="360" y="420" width="100" height="44" rx="6" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="410" y="448" font-size="15" text-anchor="middle" fill="#0f172a">Hoja 4</text>
+<rect x="540" y="420" width="100" height="44" rx="6" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="590" y="448" font-size="15" text-anchor="middle" fill="#0f172a">Hoja 5</text>
+<rect x="650" y="420" width="100" height="44" rx="6" fill="#fecaca" stroke="#991b1b" stroke-width="3"/>
+<text x="700" y="448" font-size="15" text-anchor="middle" fill="#0f172a">Hoja 6</text>
+<rect x="760" y="420" width="100" height="44" rx="6" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="810" y="448" font-size="15" text-anchor="middle" fill="#0f172a">Hoja 7</text>
+<rect x="870" y="420" width="100" height="44" rx="6" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="920" y="448" font-size="15" text-anchor="middle" fill="#0f172a">Hoja 8</text>
+<line x1="450" y1="126" x2="320" y2="188" stroke="#0f172a" stroke-width="2"/>
+<line x1="550" y1="126" x2="680" y2="188" stroke="#991b1b" stroke-width="3"/>
+<line x1="250" y1="246" x2="150" y2="303" stroke="#0f172a" stroke-width="2"/>
+<line x1="330" y1="246" x2="350" y2="303" stroke="#0f172a" stroke-width="2"/>
+<line x1="670" y1="246" x2="650" y2="303" stroke="#991b1b" stroke-width="3"/>
+<line x1="750" y1="246" x2="850" y2="303" stroke="#0f172a" stroke-width="2"/>
+<line x1="650" y1="355" x2="700" y2="418" stroke="#991b1b" stroke-width="3"/>
+<line x1="620" y1="355" x2="590" y2="418" stroke="#0f172a" stroke-width="2"/>
+<text x="500" y="505" font-size="16" text-anchor="middle" fill="#0f172a">Comprobar la hoja 6 pide tres huellas: hoja 5 (verde), nodo 7-8 y nodo 1-4.</text>
+<text x="500" y="535" font-size="15" text-anchor="middle" fill="#475569">Rojo: el camino que cambia si la hoja 6 se modifica. Verde: huellas aportadas.</text>
+</svg>

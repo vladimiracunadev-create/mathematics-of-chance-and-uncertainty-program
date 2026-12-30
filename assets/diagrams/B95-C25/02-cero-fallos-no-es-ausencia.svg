@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cero fallos en n pruebas: la cota superior de la tasa de fallo</title>
+<desc>Cuatro barras horizontales, una por cada tamaño de prueba: 10, 100, 1000 y 10000 casos sin fallos. La longitud es proporcional al logaritmo del número de casos. Junto a cada una, la cota superior al 95 por ciento: 25,9 por ciento, 2,95 por ciento, 0,299 por ciento y 0,030 por ciento.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="44" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cero fallos en n casos: qué tasa de fallo sigue posible</text>
+<text x="500" y="76" font-size="16" text-anchor="middle" fill="#0f172a">Cota superior con 95 % de confianza; la longitud de la barra crece con el logaritmo de n</text>
+<line x1="230" y1="105" x2="230" y2="440" stroke="#0f172a" stroke-width="2"/>
+<text x="215" y="170" font-size="18" text-anchor="end" fill="#0f172a" font-weight="bold">n = 10</text>
+<rect x="230" y="140" width="140" height="50" fill="#fca5a5" stroke="#7f1d1d" stroke-width="2"/>
+<text x="385" y="173" font-size="18" fill="#0f172a" font-weight="bold">hasta 25,9 %</text>
+<text x="215" y="250" font-size="18" text-anchor="end" fill="#0f172a" font-weight="bold">n = 100</text>
+<rect x="230" y="220" width="280" height="50" fill="#fdba74" stroke="#7c2d12" stroke-width="2"/>
+<text x="525" y="253" font-size="18" fill="#0f172a" font-weight="bold">hasta 2,95 %</text>
+<text x="215" y="330" font-size="18" text-anchor="end" fill="#0f172a" font-weight="bold">n = 1000</text>
+<rect x="230" y="300" width="420" height="50" fill="#fde047" stroke="#713f12" stroke-width="2"/>
+<text x="665" y="333" font-size="18" fill="#0f172a" font-weight="bold">hasta 0,299 %</text>
+<text x="215" y="410" font-size="18" text-anchor="end" fill="#0f172a" font-weight="bold">n = 10 000</text>
+<rect x="230" y="380" width="560" height="50" fill="#86efac" stroke="#14532d" stroke-width="2"/>
+<text x="805" y="413" font-size="18" fill="#0f172a" font-weight="bold">hasta 0,030 %</text>
+<text x="500" y="486" font-size="16" text-anchor="middle" fill="#0f172a">Regla aproximada de tres: la cota es cerca de 3 dividido entre n.</text>
+<text x="500" y="514" font-size="16" text-anchor="middle" fill="#0f172a">Diez veces más pruebas reducen la cota diez veces, pero nunca la llevan a cero.</text>
+</svg>

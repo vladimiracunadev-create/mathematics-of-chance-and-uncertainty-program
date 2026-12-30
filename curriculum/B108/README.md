@@ -3,9 +3,9 @@
 
 # 📘 Bloque 108 — Cálculo científico y reproducibilidad numérica
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 2305 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 2383 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-2305-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-2383-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -122,23 +122,23 @@ La parte baja muestra la consecuencia. Cerca de diez mil billones (1e16), el hue
 | [B108-C03 — Aritmética racional y decimal exacta](B108-C03.md) | ✅ desarrollada | B01, B03, B04, B05 |
 | [B108-C04 — Error absoluto y relativo](B108-C04.md) | ✅ desarrollada | B01, B03, B04, B05 |
 | [B108-C05 — Estabilidad numérica y cancelación](B108-C05.md) | ✅ desarrollada | B01, B03, B04, B05 |
-| [B108-C06 — Condicionamiento de problemas](B108-C06.md) | 📝 ficha (por desarrollar) | B01, B03, B04, B05 |
-| [B108-C07 — Suma compensada](B108-C07.md) | 📝 ficha (por desarrollar) | B01, B03, B04, B05 |
+| [B108-C06 — Condicionamiento de problemas](B108-C06.md) | ✅ desarrollada | B01, B03, B04, B05 |
+| [B108-C07 — Suma compensada](B108-C07.md) | ✅ desarrollada | B01, B03, B04, B05 |
 | [B108-C08 — Evaluación estable de probabilidades pequeñas](B108-C08.md) | ✅ desarrollada | B01, B03, B04, B05 |
 | [B108-C09 — Log-sum-exp y underflow](B108-C09.md) | ✅ desarrollada | B01, B03, B04, B05 |
 | [B108-C10 — Interpolación y aproximación](B108-C10.md) | ✅ desarrollada | B01, B03, B04, B05 |
 | [B108-C11 — Búsqueda de raíces por bisección y Newton](B108-C11.md) | ✅ desarrollada | B01, B03, B04, B05 |
 | [B108-C12 — Integración y cuadratura numérica](B108-C12.md) | ✅ desarrollada | B01, B03, B04, B05 |
-| [B108-C13 — Solución numérica de ecuaciones diferenciales](B108-C13.md) | 📝 ficha (por desarrollar) | B01, B03, B04, B05 |
-| [B108-C14 — Métodos iterativos de álgebra lineal](B108-C14.md) | 📝 ficha (por desarrollar) | B01, B03, B04, B05 |
+| [B108-C13 — Solución numérica de ecuaciones diferenciales](B108-C13.md) | ✅ desarrollada | B01, B03, B04, B05 |
+| [B108-C14 — Métodos iterativos de álgebra lineal](B108-C14.md) | ✅ desarrollada | B01, B03, B04, B05 |
 | [B108-C15 — Comparación de precisión con SymPy](B108-C15.md) | ✅ desarrollada | B01, B03, B04, B05 |
 | [B108-C16 — Vectorización y memoria](B108-C16.md) | ✅ desarrollada | B01, B03, B04, B05 |
 | [B108-C17 — Benchmarks de tiempo y recursos](B108-C17.md) | ✅ desarrollada | B01, B03, B04, B05 |
 | [B108-C18 — Pruebas de tolerancias y propiedades](B108-C18.md) | ✅ desarrollada | B01, B03, B04, B05 |
 | [B108-C19 — Reproducibilidad de semillas y versiones](B108-C19.md) | ✅ desarrollada | B01, B03, B04, B05 |
-| [B108-C20 — Cuadernos científicos autónomos](B108-C20.md) | 📝 ficha (por desarrollar) | B01, B03, B04, B05 |
-| [B108-C21 — Comparación Python R Julia y C++](B108-C21.md) | 📝 ficha (por desarrollar) | B01, B03, B04, B05 |
-| [B108-C22 — Registros de experimentos y verificación independiente](B108-C22.md) | 📝 ficha (por desarrollar) | B01, B03, B04, B05 |
+| [B108-C20 — Cuadernos científicos autónomos](B108-C20.md) | ✅ desarrollada | B01, B03, B04, B05 |
+| [B108-C21 — Comparación Python R Julia y C++](B108-C21.md) | ✅ desarrollada | B01, B03, B04, B05 |
+| [B108-C22 — Registros de experimentos y verificación independiente](B108-C22.md) | ✅ desarrollada | B01, B03, B04, B05 |
 <!-- clases:fin -->
 
 ## Clase por clase

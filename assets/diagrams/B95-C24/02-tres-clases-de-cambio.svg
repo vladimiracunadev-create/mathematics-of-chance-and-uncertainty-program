@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Tres clases de cambio y cuántas pruebas hay que repetir</title>
+<desc>Tres columnas. Un cambio en mensajes no afecta a lo certificado y repite 0 de 20 pruebas. Un cambio en tabla-pagos exige pruebas parciales: 13 de 20. Un cambio en biblioteca-aleatoria o rng-core exige reevaluación completa; en rng-core el análisis directo de impacto toca 14 de 20 pruebas, pero la evaluación se rehace entera.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="44" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Según el impacto, se repite poco, algo o todo</text>
+<rect x="30" y="80" width="300" height="380" rx="12" fill="#dcfce7" stroke="#166534" stroke-width="2"/>
+<text x="180" y="118" font-size="20" text-anchor="middle" fill="#052e16" font-weight="bold">Sin impacto</text>
+<text x="180" y="150" font-size="16" text-anchor="middle" fill="#0f172a">Ejemplo: texto de</text>
+<text x="180" y="172" font-size="16" text-anchor="middle" fill="#0f172a">un mensaje</text>
+<text x="180" y="215" font-size="16" text-anchor="middle" fill="#0f172a">Pruebas a repetir</text>
+<rect x="60" y="235" width="240" height="30" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="180" y="300" font-size="22" text-anchor="middle" fill="#052e16" font-weight="bold">0 de 20</text>
+<text x="180" y="345" font-size="16" text-anchor="middle" fill="#0f172a">Se registra el cambio</text>
+<text x="180" y="368" font-size="16" text-anchor="middle" fill="#0f172a">y la nueva huella,</text>
+<text x="180" y="391" font-size="16" text-anchor="middle" fill="#0f172a">con la razón escrita</text>
+<rect x="350" y="80" width="300" height="380" rx="12" fill="#fef9c3" stroke="#a16207" stroke-width="2"/>
+<text x="500" y="118" font-size="20" text-anchor="middle" fill="#422006" font-weight="bold">Repetición parcial</text>
+<text x="500" y="150" font-size="16" text-anchor="middle" fill="#0f172a">Ejemplo: tabla de</text>
+<text x="500" y="172" font-size="16" text-anchor="middle" fill="#0f172a">pagos</text>
+<text x="500" y="215" font-size="16" text-anchor="middle" fill="#0f172a">Pruebas a repetir</text>
+<rect x="380" y="235" width="240" height="30" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<rect x="380" y="235" width="156" height="30" fill="#f59e0b" stroke="#334155" stroke-width="2"/>
+<text x="500" y="300" font-size="22" text-anchor="middle" fill="#422006" font-weight="bold">13 de 20</text>
+<text x="500" y="345" font-size="16" text-anchor="middle" fill="#0f172a">Las que tocan el</text>
+<text x="500" y="368" font-size="16" text-anchor="middle" fill="#0f172a">componente o a quien</text>
+<text x="500" y="391" font-size="16" text-anchor="middle" fill="#0f172a">depende de él</text>
+<rect x="670" y="80" width="300" height="380" rx="12" fill="#fee2e2" stroke="#991b1b" stroke-width="2"/>
+<text x="820" y="118" font-size="20" text-anchor="middle" fill="#7f1d1d" font-weight="bold">Reevaluación completa</text>
+<text x="820" y="150" font-size="16" text-anchor="middle" fill="#0f172a">Ejemplo: cambiar el</text>
+<text x="820" y="172" font-size="16" text-anchor="middle" fill="#0f172a">generador aleatorio</text>
+<text x="820" y="215" font-size="16" text-anchor="middle" fill="#0f172a">Impacto directo</text>
+<rect x="700" y="235" width="240" height="30" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<rect x="700" y="235" width="168" height="30" fill="#ef4444" stroke="#334155" stroke-width="2"/>
+<text x="820" y="300" font-size="22" text-anchor="middle" fill="#7f1d1d" font-weight="bold">14 de 20</text>
+<text x="820" y="345" font-size="16" text-anchor="middle" fill="#0f172a">Pero se rehace la</text>
+<text x="820" y="368" font-size="16" text-anchor="middle" fill="#0f172a">evaluación entera: las</text>
+<text x="820" y="391" font-size="16" text-anchor="middle" fill="#0f172a">propiedades cambian</text>
+<text x="500" y="505" font-size="16" text-anchor="middle" fill="#0f172a">Las barras muestran la fracción de las 20 pruebas del plan que toca el análisis de impacto.</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#0f172a">El número de pruebas es un mínimo: la clasificación puede subir el alcance, nunca bajarlo.</text>
+</svg>

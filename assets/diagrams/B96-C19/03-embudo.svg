@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Embudo de cien mil operaciones sintéticas</title>
+<desc>De 100.000 operaciones, 100 son ilícitas y 99.900 lícitas. De las ilícitas, 90 generan alerta real y 10 no se detectan. De las lícitas, 1.998 generan alerta falsa. El total de alertas es 2.088, de las que 90 son reales.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Del conjunto de operaciones a las alertas por revisar</text>
+<rect x="350" y="60" width="300" height="55" rx="10" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="500" y="95" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">100.000 operaciones</text>
+<line x1="450" y1="115" x2="300" y2="165" stroke="#0f172a" stroke-width="3"/>
+<line x1="550" y1="115" x2="700" y2="165" stroke="#0f172a" stroke-width="3"/>
+<rect x="150" y="165" width="300" height="70" rx="10" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="300" y="195" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">100 ilícitas</text>
+<text x="300" y="218" font-size="15" text-anchor="middle" fill="#0f172a">prevalencia: 1 por mil</text>
+<rect x="550" y="165" width="300" height="70" rx="10" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="700" y="195" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">99.900 lícitas</text>
+<text x="700" y="218" font-size="15" text-anchor="middle" fill="#0f172a">falsos positivos: 2 %</text>
+<line x1="230" y1="235" x2="135" y2="295" stroke="#0f172a" stroke-width="3"/>
+<line x1="370" y1="235" x2="385" y2="295" stroke="#0f172a" stroke-width="3"/>
+<line x1="700" y1="235" x2="700" y2="295" stroke="#0f172a" stroke-width="3"/>
+<rect x="20" y="295" width="230" height="80" rx="10" fill="#86efac" stroke="#334155" stroke-width="2"/>
+<text x="135" y="326" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">90 alertas reales</text>
+<text x="135" y="351" font-size="15" text-anchor="middle" fill="#0f172a">sensibilidad 90 %</text>
+<rect x="270" y="295" width="230" height="80" rx="10" fill="#fca5a5" stroke="#334155" stroke-width="2"/>
+<text x="385" y="326" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">10 no detectadas</text>
+<text x="385" y="351" font-size="15" text-anchor="middle" fill="#0f172a">sin alerta</text>
+<rect x="560" y="295" width="280" height="80" rx="10" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="700" y="326" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">1.998 alertas falsas</text>
+<text x="700" y="351" font-size="15" text-anchor="middle" fill="#0f172a">lícitas marcadas</text>
+<line x1="135" y1="375" x2="135" y2="410" stroke="#0f172a" stroke-width="3"/>
+<line x1="700" y1="375" x2="700" y2="410" stroke="#0f172a" stroke-width="3"/>
+<line x1="135" y1="410" x2="700" y2="410" stroke="#0f172a" stroke-width="3"/>
+<line x1="417" y1="410" x2="417" y2="440" stroke="#0f172a" stroke-width="3"/>
+<polygon points="417,448 410,434 424,434" fill="#0f172a"/>
+<rect x="170" y="450" width="660" height="70" rx="10" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="500" y="480" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">2.088 alertas por revisar</text>
+<text x="500" y="505" font-size="15" text-anchor="middle" fill="#0f172a">90 son reales: valor predictivo 90 / 2.088 = 0,0431 (cifras sintéticas)</text>
+</svg>

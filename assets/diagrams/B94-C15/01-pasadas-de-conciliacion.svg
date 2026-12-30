@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Pasadas sucesivas de una conciliación</title>
+<desc>Dos libros, el interno y el extracto externo, entran en tres pasadas de emparejamiento: exacta, por monto y fecha, y uno a muchos. Lo que no se empareja se clasifica como residuo y se envía a revisión humana.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="44" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">De dos libros a una lista corta de residuos</text>
+<rect x="30" y="90" width="190" height="90" rx="10" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="125" y="125" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Libro interno</text>
+<text x="125" y="152" font-size="15" text-anchor="middle" fill="#0f172a">40 operaciones</text>
+<rect x="30" y="220" width="190" height="90" rx="10" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="125" y="255" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Extracto externo</text>
+<text x="125" y="282" font-size="15" text-anchor="middle" fill="#0f172a">41 líneas</text>
+<line x1="220" y1="135" x2="270" y2="190" stroke="#0f172a" stroke-width="3"/>
+<line x1="220" y1="265" x2="270" y2="215" stroke="#0f172a" stroke-width="3"/>
+<rect x="270" y="150" width="200" height="100" rx="10" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="370" y="185" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Pasada 1: exacta</text>
+<text x="370" y="212" font-size="15" text-anchor="middle" fill="#0f172a">referencia y monto</text>
+<text x="370" y="234" font-size="15" text-anchor="middle" fill="#0f172a">36 pares</text>
+<rect x="500" y="150" width="200" height="100" rx="10" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="600" y="185" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Pasada 2: tolerancia</text>
+<text x="600" y="212" font-size="15" text-anchor="middle" fill="#0f172a">monto y ventana de fecha</text>
+<text x="600" y="234" font-size="15" text-anchor="middle" fill="#0f172a">1 par</text>
+<rect x="730" y="150" width="240" height="100" rx="10" fill="#fed7aa" stroke="#334155" stroke-width="2"/>
+<text x="850" y="185" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Pasada 3: uno a muchos</text>
+<text x="850" y="212" font-size="15" text-anchor="middle" fill="#0f172a">suma de partes igual al total</text>
+<text x="850" y="234" font-size="15" text-anchor="middle" fill="#0f172a">1 grupo</text>
+<line x1="470" y1="200" x2="498" y2="200" stroke="#0f172a" stroke-width="3"/>
+<polygon points="498,200 487,194 487,206" fill="#0f172a"/>
+<line x1="700" y1="200" x2="728" y2="200" stroke="#0f172a" stroke-width="3"/>
+<polygon points="728,200 717,194 717,206" fill="#0f172a"/>
+<line x1="850" y1="250" x2="850" y2="310" stroke="#0f172a" stroke-width="3"/>
+<polygon points="850,310 844,299 856,299" fill="#0f172a"/>
+<text x="860" y="290" font-size="15" fill="#0f172a">lo que sobra</text>
+<rect x="330" y="315" width="640" height="105" rx="10" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="650" y="348" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Residuos clasificados: 3 partidas</text>
+<text x="650" y="376" font-size="15" text-anchor="middle" fill="#0f172a">diferencia de importe · duplicado en extracto · ausente en extracto</text>
+<text x="650" y="402" font-size="15" text-anchor="middle" fill="#0f172a">cada una con dueño, causa probable y fecha de cierre</text>
+<rect x="30" y="455" width="940" height="75" rx="10" fill="#ffffff" stroke="#475569" stroke-width="2"/>
+<text x="500" y="487" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Las reglas van de la más estricta a la más laxa</text>
+<text x="500" y="515" font-size="15" text-anchor="middle" fill="#0f172a">Una partida ya emparejada no vuelve a ofrecerse a las pasadas siguientes.</text>
+</svg>

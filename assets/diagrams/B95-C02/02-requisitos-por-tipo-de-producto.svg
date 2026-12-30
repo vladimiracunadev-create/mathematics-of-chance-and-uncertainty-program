@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Requisitos aplicables y cubiertos por tipo de producto</title>
+<desc>Matriz sintética con tres tipos de producto en filas y diez requisitos Q1 a Q10 en columnas. Las celdas verdes indican requisito aplicable y cubierto por una prueba, las rojas aplicable sin prueba y las vacías no aplicable.</desc>
+<rect width="1000" height="560" fill="#fbf8f1"/>
+<text x="500" y="44" font-size="24" font-weight="bold" text-anchor="middle" fill="#2a2a2a">Qué exige cada producto y qué prueba existe</text>
+<g font-size="18" font-weight="bold" text-anchor="middle" fill="#2a2a2a">
+<text x="235" y="120">Q1</text><text x="305" y="120">Q2</text><text x="375" y="120">Q3</text><text x="445" y="120">Q4</text><text x="515" y="120">Q5</text>
+<text x="585" y="120">Q6</text><text x="655" y="120">Q7</text><text x="725" y="120">Q8</text><text x="795" y="120">Q9</text><text x="865" y="120">Q10</text>
+</g>
+<g font-size="18" font-weight="bold" fill="#2a2a2a">
+<text x="30" y="185">Generador</text>
+<text x="30" y="265">Juego en línea</text>
+<text x="30" y="345">Terminal</text>
+</g>
+<g fill="#fff" stroke="#bbb" stroke-width="1.5">
+<rect x="200" y="150" width="700" height="60"/>
+<rect x="200" y="230" width="700" height="60"/>
+<rect x="200" y="310" width="700" height="60"/>
+</g>
+<g fill="#cfe8cb" stroke="#2f7a3a" stroke-width="2">
+<rect x="200" y="150" width="70" height="60"/><rect x="270" y="150" width="70" height="60"/><rect x="340" y="150" width="70" height="60"/>
+<rect x="270" y="230" width="70" height="60"/><rect x="340" y="230" width="70" height="60"/><rect x="480" y="230" width="70" height="60"/><rect x="550" y="230" width="70" height="60"/>
+<rect x="340" y="310" width="70" height="60"/><rect x="690" y="310" width="70" height="60"/><rect x="760" y="310" width="70" height="60"/>
+</g>
+<g fill="#f3c9c3" stroke="#a23b2c" stroke-width="2">
+<rect x="410" y="150" width="70" height="60"/>
+<rect x="620" y="230" width="70" height="60"/>
+<rect x="830" y="310" width="70" height="60"/>
+</g>
+<g font-size="16" text-anchor="middle" fill="#2a2a2a">
+<text x="235" y="186">cubierto</text><text x="305" y="186">cubierto</text><text x="375" y="186">cubierto</text><text x="445" y="186" font-weight="bold">hueco</text>
+<text x="305" y="266">cubierto</text><text x="375" y="266">cubierto</text><text x="515" y="266">cubierto</text><text x="585" y="266">cubierto</text><text x="655" y="266" font-weight="bold">hueco</text>
+<text x="375" y="346">cubierto</text><text x="725" y="346">cubierto</text><text x="795" y="346">cubierto</text><text x="865" y="346" font-weight="bold">hueco</text>
+</g>
+<rect x="200" y="420" width="28" height="28" fill="#cfe8cb" stroke="#2f7a3a" stroke-width="2"/>
+<text x="240" y="441" font-size="16" fill="#333">Aplicable y cubierto</text>
+<rect x="450" y="420" width="28" height="28" fill="#f3c9c3" stroke="#a23b2c" stroke-width="2"/>
+<text x="490" y="441" font-size="16" fill="#333">Aplicable sin prueba (hueco)</text>
+<rect x="760" y="420" width="28" height="28" fill="#fff" stroke="#bbb" stroke-width="1.5"/>
+<text x="800" y="441" font-size="16" fill="#333">No aplicable</text>
+<text x="500" y="500" font-size="16" text-anchor="middle" fill="#555">Cobertura: generador 3 de 4, juego en línea 4 de 5, terminal 3 de 4. Datos y nombres sintéticos.</text>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Solicitudes malas que pasan según el tipo de revisión</title>
+<desc>Tres barras verticales sobre 20 solicitudes malas: con un revisor pasan 6, con dos revisores independientes pasan 1,8 y con dos revisores donde el segundo está anclado pasan 4,32.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">De 20 solicitudes malas, ¿cuántas pasan?</text>
+<line x1="110" y1="70" x2="110" y2="370" stroke="#334155" stroke-width="2"/>
+<line x1="110" y1="370" x2="940" y2="370" stroke="#334155" stroke-width="2"/>
+<text x="100" y="376" font-size="15" text-anchor="end" fill="#0f172a">0</text>
+<text x="100" y="316" font-size="15" text-anchor="end" fill="#0f172a">2</text>
+<text x="100" y="256" font-size="15" text-anchor="end" fill="#0f172a">4</text>
+<text x="100" y="196" font-size="15" text-anchor="end" fill="#0f172a">6</text>
+<line x1="110" y1="310" x2="940" y2="310" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="110" y1="250" x2="940" y2="250" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="110" y1="190" x2="940" y2="190" stroke="#cbd5e1" stroke-width="1"/>
+<rect x="170" y="190" width="170" height="180" fill="#f59e0b" stroke="#92400e" stroke-width="2"/>
+<text x="255" y="178" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">6</text>
+<rect x="415" y="316" width="170" height="54" fill="#16a34a" stroke="#14532d" stroke-width="2"/>
+<text x="500" y="304" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">1,8</text>
+<rect x="660" y="240.4" width="170" height="129.6" fill="#ef4444" stroke="#7f1d1d" stroke-width="2"/>
+<text x="745" y="228" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">4,32</text>
+<text x="255" y="402" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Un revisor</text>
+<text x="255" y="426" font-size="15" text-anchor="middle" fill="#334155">probabilidad 0,30</text>
+<text x="500" y="402" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Dos independientes</text>
+<text x="500" y="426" font-size="15" text-anchor="middle" fill="#334155">probabilidad 0,09</text>
+<text x="745" y="402" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Dos con anclaje</text>
+<text x="745" y="426" font-size="15" text-anchor="middle" fill="#334155">probabilidad 0,216</text>
+<rect x="40" y="450" width="920" height="90" rx="8" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<text x="500" y="482" font-size="16" text-anchor="middle" fill="#0f172a">Detección supuesta de 0,70 por revisor; el anclaje reduce la del segundo en un 60 %.</text>
+<text x="500" y="510" font-size="16" text-anchor="middle" fill="#0f172a">Dos firmas con anclaje recortan menos de 30 % lo que pasa; dos independientes, 70 %.</text>
+</svg>

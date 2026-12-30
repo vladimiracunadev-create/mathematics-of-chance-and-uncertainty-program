@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Bits necesarios para detectar un sesgo en la frecuencia de unos</title>
+<desc>Barras en escala logarítmica: para detectar un sesgo de 0,05, 0,01, 0,005 y 0,001 en la frecuencia de unos, con nivel 0,01 y potencia 0,90, hacen falta 1.488, 37.198, 148.794 y 3.719.847 bits.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Cuanto menor el sesgo, muchos más datos (escala logarítmica)</text>
+<line x1="120" y1="440" x2="940" y2="440" stroke="#0f172a" stroke-width="2"/>
+<line x1="120" y1="60" x2="120" y2="440" stroke="#0f172a" stroke-width="2"/>
+<line x1="114" y1="440" x2="126" y2="440" stroke="#0f172a" stroke-width="2"/>
+<text x="108" y="445" font-size="14" text-anchor="end" fill="#0f172a">10^3</text>
+<line x1="114" y1="337" x2="126" y2="337" stroke="#0f172a" stroke-width="2"/>
+<text x="108" y="342" font-size="14" text-anchor="end" fill="#0f172a">10^4</text>
+<line x1="114" y1="233" x2="126" y2="233" stroke="#0f172a" stroke-width="2"/>
+<text x="108" y="238" font-size="14" text-anchor="end" fill="#0f172a">10^5</text>
+<line x1="114" y1="130" x2="126" y2="130" stroke="#0f172a" stroke-width="2"/>
+<text x="108" y="135" font-size="14" text-anchor="end" fill="#0f172a">10^6</text>
+<rect x="160" y="422" width="150" height="18" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="235" y="414" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">1.488</text>
+<text x="235" y="468" font-size="15" text-anchor="middle" fill="#0f172a">sesgo 0,05</text>
+<rect x="340" y="278" width="150" height="162" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="415" y="270" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">37.198</text>
+<text x="415" y="468" font-size="15" text-anchor="middle" fill="#0f172a">sesgo 0,01</text>
+<rect x="520" y="216" width="150" height="224" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="595" y="208" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">148.794</text>
+<text x="595" y="468" font-size="15" text-anchor="middle" fill="#0f172a">sesgo 0,005</text>
+<rect x="700" y="71" width="150" height="369" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="775" y="63" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">3.719.847</text>
+<text x="775" y="468" font-size="15" text-anchor="middle" fill="#0f172a">sesgo 0,001</text>
+<text x="500" y="505" font-size="16" text-anchor="middle" fill="#0f172a">Prueba bilateral de la frecuencia de unos, nivel 0,01 y potencia 0,90. Las barras parten de 10^3.</text>
+<text x="500" y="530" font-size="15" text-anchor="middle" fill="#0f172a">Dividir el sesgo por diez multiplica los bits por cien.</text></svg>

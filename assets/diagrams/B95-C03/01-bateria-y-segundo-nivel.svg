@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560 " width="1000" height="560" font-family="sans-serif">
+<title>Batería de pruebas y análisis de segundo nivel</title>
+<desc>Flujo de una batería estadística: muchas secuencias de bits pasan por una prueba, cada una produce un valor p, y esos valores se resumen de dos maneras: proporción de secuencias que superan el nivel y uniformidad de los propios valores p.</desc>
+<rect width="1000" height="560" fill="#fbf8f1"/>
+<text x="500" y="44" font-size="24" font-weight="bold" text-anchor="middle" fill="#2a2a2a">De muchas secuencias a un veredicto</text>
+<rect x="30" y="200" width="200" height="140" rx="10" fill="#efe6d2" stroke="#8a6d3b" stroke-width="2"/>
+<text x="130" y="240" font-size="18" font-weight="bold" text-anchor="middle" fill="#2a2a2a">m secuencias</text>
+<text x="130" y="272" font-size="16" text-anchor="middle" fill="#333">de n bits cada una</text>
+<text x="130" y="298" font-size="16" text-anchor="middle" fill="#333">(m = 1.000, n = 1.000)</text>
+<rect x="290" y="200" width="200" height="140" rx="10" fill="#dce6f5" stroke="#35599a" stroke-width="2"/>
+<text x="390" y="240" font-size="18" font-weight="bold" text-anchor="middle" fill="#2a2a2a">Una prueba</text>
+<text x="390" y="272" font-size="16" text-anchor="middle" fill="#333">monobit o rachas</text>
+<text x="390" y="298" font-size="16" text-anchor="middle" fill="#333">sobre cada secuencia</text>
+<rect x="550" y="200" width="180" height="140" rx="10" fill="#efe6d2" stroke="#8a6d3b" stroke-width="2"/>
+<text x="640" y="240" font-size="18" font-weight="bold" text-anchor="middle" fill="#2a2a2a">m valores p</text>
+<text x="640" y="272" font-size="16" text-anchor="middle" fill="#333">uno por secuencia</text>
+<text x="640" y="298" font-size="16" text-anchor="middle" fill="#333">entre 0 y 1</text>
+<rect x="790" y="110" width="190" height="130" rx="10" fill="#d9ecd6" stroke="#2f7a3a" stroke-width="2"/>
+<text x="885" y="148" font-size="18" font-weight="bold" text-anchor="middle" fill="#2a2a2a">Nivel 1</text>
+<text x="885" y="176" font-size="16" text-anchor="middle" fill="#333">Proporción de</text>
+<text x="885" y="200" font-size="16" text-anchor="middle" fill="#333">p mayores que 0,01</text>
+<text x="885" y="224" font-size="16" text-anchor="middle" fill="#333">dentro de un margen</text>
+<rect x="790" y="300" width="190" height="130" rx="10" fill="#d9ecd6" stroke="#2f7a3a" stroke-width="2"/>
+<text x="885" y="338" font-size="18" font-weight="bold" text-anchor="middle" fill="#2a2a2a">Nivel 2</text>
+<text x="885" y="366" font-size="16" text-anchor="middle" fill="#333">Uniformidad de los</text>
+<text x="885" y="390" font-size="16" text-anchor="middle" fill="#333">valores p en diez</text>
+<text x="885" y="414" font-size="16" text-anchor="middle" fill="#333">casillas</text>
+<g fill="#8a6d3b">
+<polygon points="232,270 286,270 276,260 276,280"/>
+<polygon points="492,270 546,270 536,260 536,280"/>
+</g>
+<line x1="732" y1="250" x2="780" y2="205" stroke="#8a6d3b" stroke-width="4"/>
+<polygon points="788,198 766,203 782,220" fill="#8a6d3b"/>
+<line x1="732" y1="290" x2="780" y2="335" stroke="#8a6d3b" stroke-width="4"/>
+<polygon points="788,342 766,337 782,320" fill="#8a6d3b"/>
+<text x="500" y="500" font-size="16" text-anchor="middle" fill="#555">Cifras de esta clase: datos sintéticos generados con semilla fija.</text>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Probabilidad de detectar un registro defectuoso según el tamaño de la muestra</title>
+<desc>Gráfico de barras para 200 registros con 6 defectuosos: con muestras de 10, 20, 30, 50 y 80 registros la probabilidad de encontrar al menos uno es 26,8, 47,3, 62,8, 82,7 y 95,6 por ciento.</desc>
+<rect width="1000" height="560" fill="#fbf8f1"/>
+<text x="500" y="44" font-size="24" font-weight="bold" text-anchor="middle" fill="#2a2a2a">Cuánto se ve al revisar una muestra</text>
+<line x1="120" y1="430" x2="920" y2="430" stroke="#444" stroke-width="2"/>
+<line x1="120" y1="90" x2="120" y2="430" stroke="#444" stroke-width="2"/>
+<g font-size="14" fill="#555" text-anchor="end">
+<text x="108" y="435">0 %</text><text x="108" y="367">20 %</text><text x="108" y="299">40 %</text>
+<text x="108" y="231">60 %</text><text x="108" y="163">80 %</text><text x="108" y="95">100 %</text>
+</g>
+<rect x="160" y="339" width="110" height="91" fill="#c9a24a"/>
+<rect x="320" y="269" width="110" height="161" fill="#c9a24a"/>
+<rect x="480" y="217" width="110" height="213" fill="#d38a3a"/>
+<rect x="640" y="149" width="110" height="281" fill="#6b9a4a"/>
+<rect x="800" y="105" width="110" height="325" fill="#2f7a3a"/>
+<g font-size="18" font-weight="bold" fill="#2a2a2a" text-anchor="middle">
+<text x="215" y="327">26,8 %</text><text x="375" y="257">47,3 %</text><text x="535" y="205">62,8 %</text>
+<text x="695" y="137">82,7 %</text><text x="855" y="93">95,6 %</text>
+</g>
+<g font-size="16" fill="#333" text-anchor="middle">
+<text x="215" y="458">10 registros</text><text x="375" y="458">20 registros</text><text x="535" y="458">30 registros</text>
+<text x="695" y="458">50 registros</text><text x="855" y="458">80 registros</text>
+</g>
+<text x="500" y="500" font-size="16" text-anchor="middle" fill="#555">Población de 200 registros, 6 con desviación; muestra sin reemplazo; cálculo exacto hipergeométrico.</text>
+<text x="500" y="526" font-size="16" text-anchor="middle" fill="#555">Una auditoría con muestra pequeña no encuentra todo: encuentra lo que la muestra roza.</text>
+</svg>

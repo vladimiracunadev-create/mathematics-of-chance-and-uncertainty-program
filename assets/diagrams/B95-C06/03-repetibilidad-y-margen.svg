@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Repetibilidad de una prueba y cercanía al umbral</title>
+<desc>Recta numérica del estadístico chi cuadrado de 0 a 20 con el umbral 16,919. La semilla 7 da 16,462, muy cerca del umbral pero por debajo, repetido idéntico en dos ejecuciones, y la semilla 8 da 6,706. Debajo, dos huellas distintas del plan antes y después de cambiar un umbral.</desc>
+<rect width="1000" height="560" fill="#fbf8f1"/>
+<text x="500" y="44" font-size="24" font-weight="bold" text-anchor="middle" fill="#2a2a2a">Mismo plan, mismo resultado; otra semilla, otra cifra</text>
+<rect x="100" y="120" width="680" height="60" fill="#cfe8cb" stroke="#2f7a3a" stroke-width="2"/>
+<rect x="780" y="120" width="120" height="60" fill="#f3c9c3" stroke="#a23b2c" stroke-width="2"/>
+<text x="440" y="157" font-size="18" font-weight="bold" text-anchor="middle" fill="#2a2a2a">Pasa</text>
+<text x="840" y="157" font-size="18" font-weight="bold" text-anchor="middle" fill="#2a2a2a">Falla</text>
+<line x1="100" y1="220" x2="900" y2="220" stroke="#444" stroke-width="3"/>
+<g stroke="#444" stroke-width="2">
+<line x1="100" y1="210" x2="100" y2="230"/><line x1="300" y1="210" x2="300" y2="230"/>
+<line x1="500" y1="210" x2="500" y2="230"/><line x1="700" y1="210" x2="700" y2="230"/><line x1="900" y1="210" x2="900" y2="230"/>
+</g>
+<g font-size="16" fill="#333" text-anchor="middle">
+<text x="100" y="256">0</text><text x="300" y="256">5</text><text x="500" y="256">10</text><text x="700" y="256">15</text><text x="900" y="256">20</text>
+</g>
+<line x1="777" y1="110" x2="777" y2="230" stroke="#a23b2c" stroke-width="3"/>
+<text x="777" y="102" font-size="16" font-weight="bold" text-anchor="middle" fill="#a23b2c">Umbral 16,919</text>
+<circle cx="758" cy="200" r="10" fill="#2f5aa8"/>
+<text x="700" y="300" font-size="16" text-anchor="middle" fill="#2a2a2a">Semilla 7: 16,462</text>
+<text x="700" y="322" font-size="16" text-anchor="middle" fill="#2a2a2a">pasa por poco, y se repite igual</text>
+<circle cx="368" cy="200" r="10" fill="#2f5aa8"/>
+<text x="368" y="300" font-size="16" text-anchor="middle" fill="#2a2a2a">Semilla 8: 6,706</text>
+<text x="368" y="322" font-size="16" text-anchor="middle" fill="#2a2a2a">pasa con holgura</text>
+<rect x="40" y="370" width="440" height="110" rx="8" fill="#fff" stroke="#999" stroke-width="2"/>
+<rect x="520" y="370" width="440" height="110" rx="8" fill="#fff" stroke="#999" stroke-width="2"/>
+<g font-size="16" text-anchor="middle" fill="#333">
+<text x="260" y="402" font-weight="bold">Plan original</text>
+<text x="260" y="430">huella 854a975eab554e2f</text>
+<text x="260" y="456">igual al recalcularla</text>
+<text x="740" y="402" font-weight="bold">Plan con un umbral cambiado</text>
+<text x="740" y="430">huella 40b08ad62558c648</text>
+<text x="740" y="456">distinta: el cambio queda a la vista</text>
+</g>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#555">10.000 sorteos sintéticos por ejecución; el valor depende de la semilla y se conserva si se anota.</text>
+</svg>

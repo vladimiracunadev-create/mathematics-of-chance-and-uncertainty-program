@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Probabilidad de colisión de huellas truncadas con mil versiones</title>
+<desc>Tres barras horizontales con longitud proporcional al número de ceros decimales de protección. Huella de 16 bits: probabilidad de colisión 0,9995, casi seguro. Huella de 32 bits: 1,163 por diez mil, unos 3,9 ceros. Huella de 64 bits: 2,7 por diez elevado a catorce negativo, unos 13,6 ceros.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="44" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Colisión de huellas truncadas con 1000 versiones</text>
+<text x="500" y="76" font-size="16" text-anchor="middle" fill="#0f172a">Longitud de la barra: cifras de protección, es decir, menos el logaritmo decimal de la probabilidad</text>
+<line x1="220" y1="110" x2="220" y2="440" stroke="#0f172a" stroke-width="2"/>
+<text x="220" y="465" font-size="15" text-anchor="middle" fill="#0f172a">0</text>
+<text x="420" y="465" font-size="15" text-anchor="middle" fill="#0f172a">4</text>
+<text x="620" y="465" font-size="15" text-anchor="middle" fill="#0f172a">8</text>
+<text x="820" y="465" font-size="15" text-anchor="middle" fill="#0f172a">12</text>
+<line x1="420" y1="110" x2="420" y2="440" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="620" y1="110" x2="620" y2="440" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="820" y1="110" x2="820" y2="440" stroke="#cbd5e1" stroke-width="1"/>
+<text x="205" y="170" font-size="18" text-anchor="end" fill="#0f172a" font-weight="bold">16 bits</text>
+<rect x="220" y="140" width="4" height="50" fill="#dc2626"/>
+<text x="240" y="172" font-size="16" fill="#7f1d1d">P = 0,9995: casi seguro que hay una colisión</text>
+<text x="205" y="270" font-size="18" text-anchor="end" fill="#0f172a" font-weight="bold">32 bits</text>
+<rect x="220" y="240" width="197" height="50" fill="#f59e0b"/>
+<text x="430" y="272" font-size="16" fill="#0f172a">P = 1,2 por diez mil</text>
+<text x="205" y="370" font-size="18" text-anchor="end" fill="#0f172a" font-weight="bold">64 bits</text>
+<rect x="220" y="340" width="679" height="50" fill="#16a34a"/>
+<text x="560" y="372" font-size="16" fill="#ffffff" font-weight="bold">P = 2,7 por diez a la menos catorce</text>
+<text x="500" y="515" font-size="16" text-anchor="middle" fill="#0f172a">Con SHA-256 completo (256 bits) la cuenta es tan pequeña que otros riesgos pesan más.</text>
+</svg>

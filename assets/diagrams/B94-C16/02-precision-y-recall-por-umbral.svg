@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Precisión, recall y F1 según el umbral de alerta</title>
+<desc>Tres líneas sobre cinco umbrales de 0,5 a 0,05 en datos de prueba sintéticos: la precisión baja de 0,951 a 0,142, el recall sube de 0,322 a 0,934 y la medida F1 alcanza su máximo cerca de 0,68 en umbrales intermedios.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Bajar el umbral gana recall y pierde precisión</text>
+<line x1="110" y1="440" x2="900" y2="440" stroke="#475569" stroke-width="2"/>
+<line x1="110" y1="90" x2="110" y2="440" stroke="#475569" stroke-width="2"/>
+<text x="100" y="445" font-size="15" text-anchor="end" fill="#0f172a">0</text>
+<text x="100" y="272" font-size="15" text-anchor="end" fill="#0f172a">0,5</text>
+<text x="100" y="97" font-size="15" text-anchor="end" fill="#0f172a">1</text>
+<line x1="110" y1="265" x2="900" y2="265" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="6 6"/>
+<text x="180" y="470" font-size="15" text-anchor="middle" fill="#0f172a">0,5</text>
+<text x="340" y="470" font-size="15" text-anchor="middle" fill="#0f172a">0,3</text>
+<text x="500" y="470" font-size="15" text-anchor="middle" fill="#0f172a">0,2</text>
+<text x="660" y="470" font-size="15" text-anchor="middle" fill="#0f172a">0,1</text>
+<text x="820" y="470" font-size="15" text-anchor="middle" fill="#0f172a">0,05</text>
+<text x="500" y="500" font-size="16" text-anchor="middle" fill="#0f172a">Umbral de alerta (más a la derecha, más sensible)</text>
+<polyline points="180,107 340,167 500,219 660,326 820,390" fill="none" stroke="#2563eb" stroke-width="4"/>
+<polyline points="180,327 340,235 500,182 660,136 820,113" fill="none" stroke="#dc2626" stroke-width="4"/>
+<polyline points="180,272 340,205 500,202 660,274 820,354" fill="none" stroke="#16a34a" stroke-width="4" stroke-dasharray="12 6"/>
+<circle cx="180" cy="107" r="6" fill="#2563eb"/><circle cx="340" cy="167" r="6" fill="#2563eb"/><circle cx="500" cy="219" r="6" fill="#2563eb"/><circle cx="660" cy="326" r="6" fill="#2563eb"/><circle cx="820" cy="390" r="6" fill="#2563eb"/>
+<circle cx="180" cy="327" r="6" fill="#dc2626"/><circle cx="340" cy="235" r="6" fill="#dc2626"/><circle cx="500" cy="182" r="6" fill="#dc2626"/><circle cx="660" cy="136" r="6" fill="#dc2626"/><circle cx="820" cy="113" r="6" fill="#dc2626"/>
+<circle cx="180" cy="272" r="6" fill="#16a34a"/><circle cx="340" cy="205" r="6" fill="#16a34a"/><circle cx="500" cy="202" r="6" fill="#16a34a"/><circle cx="660" cy="274" r="6" fill="#16a34a"/><circle cx="820" cy="354" r="6" fill="#16a34a"/>
+<text x="215" y="100" font-size="15" fill="#2563eb" font-weight="bold">Precisión 0,951</text>
+<text x="215" y="350" font-size="15" fill="#dc2626" font-weight="bold">Recall 0,322</text>
+<text x="835" y="405" font-size="15" fill="#2563eb" font-weight="bold">0,142</text>
+<text x="835" y="128" font-size="15" fill="#dc2626" font-weight="bold">0,934</text>
+<text x="430" y="148" font-size="15" text-anchor="middle" fill="#16a34a" font-weight="bold">F1 máximo 0,679 (umbral 0,2)</text>
+<rect x="640" y="62" width="300" height="20" fill="#f8fafc"/>
+<text x="660" y="78" font-size="15" fill="#0f172a">Azul precisión · rojo recall · verde F1</text>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Probabilidad de detectar un fallo residual según el número de pruebas</title>
+<desc>Dos curvas crecientes. Con una tasa de fallo residual de 5 por ciento la probabilidad de detección llega casi a 1 antes de 100 pruebas. Con 1 por ciento sube más despacio y alcanza 0,951 en 300 pruebas. Los ejes van de 0 a 300 pruebas y de 0 a 1.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cuántas pruebas hacen falta para ver un residuo</text>
+<line x1="100" y1="460" x2="900" y2="460" stroke="#0f172a" stroke-width="2"/>
+<line x1="100" y1="460" x2="100" y2="100" stroke="#0f172a" stroke-width="2"/>
+<line x1="100" y1="118" x2="900" y2="118" stroke="#94a3b8" stroke-width="1" stroke-dasharray="6 6"/>
+<text x="90" y="124" font-size="15" text-anchor="end" fill="#0f172a">0,95</text>
+<text x="90" y="466" font-size="15" text-anchor="end" fill="#0f172a">0</text>
+<text x="90" y="106" font-size="15" text-anchor="end" fill="#0f172a">1</text>
+<text x="100" y="486" font-size="15" text-anchor="middle" fill="#0f172a">0</text>
+<text x="367" y="486" font-size="15" text-anchor="middle" fill="#0f172a">100</text>
+<text x="633" y="486" font-size="15" text-anchor="middle" fill="#0f172a">200</text>
+<text x="900" y="486" font-size="15" text-anchor="middle" fill="#0f172a">300</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#0f172a">Número de casos de la prueba de verificación</text>
+<polyline points="100,460 127,316 153,229 180,177 207,146 233,128 260,117 287,110 313,106 340,104 367,102 393,101 420,101 447,100 900,100" fill="none" stroke="#1d4ed8" stroke-width="4"/>
+<polyline points="100,460 127,426 153,394 180,366 207,341 233,318 260,297 287,278 313,261 340,246 367,232 393,219 420,208 447,197 473,188 500,180 527,172 553,165 580,159 607,153 633,148 660,144 687,139 713,136 740,132 767,129 793,126 820,124 847,122 873,120 900,118" fill="none" stroke="#b45309" stroke-width="4"/>
+<rect x="560" y="240" width="330" height="90" rx="8" fill="#ffffff" stroke="#475569" stroke-width="2"/>
+<line x1="580" y1="270" x2="630" y2="270" stroke="#1d4ed8" stroke-width="4"/>
+<text x="645" y="276" font-size="16" fill="#0f172a">fallo residual del 5 %</text>
+<line x1="580" y1="305" x2="630" y2="305" stroke="#b45309" stroke-width="4"/>
+<text x="645" y="311" font-size="16" fill="#0f172a">fallo residual del 1 %</text>
+<circle cx="153" cy="229" r="6" fill="#1d4ed8"/>
+<circle cx="367" cy="232" r="6" fill="#b45309"/>
+<text x="175" y="300" font-size="16" fill="#1d4ed8">20 casos y 5 %: 0,64</text>
+<text x="300" y="350" font-size="16" fill="#b45309">100 casos y 1 %: 0,63</text>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Segunda etapa de revisión y efecto de muchas reglas</title>
+<desc>Panel izquierdo: el valor predictivo positivo pasa de 0,083 tras la primera etapa a 0,590 con una segunda etapa independiente y a 0,194 si las falsas alarmas están correlacionadas. Panel derecho: la probabilidad de que una operación legítima dispare alguna de k reglas con 1 por ciento cada una crece de 0,010 con una regla a 0,395 con cincuenta.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Dos formas de cambiar la proporción de falsas alarmas</text>
+<text x="255" y="75" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Etapas de revisión (VPP)</text>
+<line x1="50" y1="400" x2="470" y2="400" stroke="#475569" stroke-width="2"/>
+<line x1="50" y1="100" x2="50" y2="400" stroke="#475569" stroke-width="2"/>
+<text x="42" y="405" font-size="15" text-anchor="end" fill="#0f172a">0</text>
+<text x="42" y="105" font-size="15" text-anchor="end" fill="#0f172a">1</text>
+<rect x="75" y="375" width="90" height="25" fill="#dc2626"/>
+<text x="120" y="365" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">0,083</text>
+<text x="120" y="425" font-size="15" text-anchor="middle" fill="#0f172a">1.ª etapa</text>
+<rect x="185" y="223" width="90" height="177" fill="#16a34a"/>
+<text x="230" y="213" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">0,590</text>
+<text x="230" y="425" font-size="15" text-anchor="middle" fill="#0f172a">2.ª etapa</text>
+<text x="230" y="445" font-size="15" text-anchor="middle" fill="#0f172a">independiente</text>
+<rect x="295" y="342" width="90" height="58" fill="#f59e0b"/>
+<text x="340" y="332" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">0,194</text>
+<text x="340" y="425" font-size="15" text-anchor="middle" fill="#0f172a">2.ª etapa con</text>
+<text x="340" y="445" font-size="15" text-anchor="middle" fill="#0f172a">falsas alarmas</text>
+<text x="340" y="465" font-size="15" text-anchor="middle" fill="#0f172a">correlacionadas</text>
+<text x="745" y="75" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">P(alguna falsa alarma) con k reglas</text>
+<line x1="530" y1="400" x2="960" y2="400" stroke="#475569" stroke-width="2"/>
+<line x1="530" y1="100" x2="530" y2="400" stroke="#475569" stroke-width="2"/>
+<text x="522" y="405" font-size="15" text-anchor="end" fill="#0f172a">0</text>
+<text x="522" y="255" font-size="15" text-anchor="end" fill="#0f172a">0,5</text>
+<text x="522" y="105" font-size="15" text-anchor="end" fill="#0f172a">1</text>
+<rect x="550" y="397" width="70" height="3" fill="#2563eb"/>
+<text x="585" y="387" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">0,010</text>
+<text x="585" y="425" font-size="15" text-anchor="middle" fill="#0f172a">1 regla</text>
+<rect x="640" y="385" width="70" height="15" fill="#2563eb"/>
+<text x="675" y="375" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">0,049</text>
+<text x="675" y="425" font-size="15" text-anchor="middle" fill="#0f172a">5 reglas</text>
+<rect x="730" y="345" width="70" height="55" fill="#f59e0b"/>
+<text x="765" y="335" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">0,182</text>
+<text x="765" y="425" font-size="15" text-anchor="middle" fill="#0f172a">20 reglas</text>
+<rect x="820" y="281" width="70" height="119" fill="#dc2626"/>
+<text x="855" y="271" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">0,395</text>
+<text x="855" y="425" font-size="15" text-anchor="middle" fill="#0f172a">50 reglas</text>
+<text x="500" y="520" font-size="15" text-anchor="middle" fill="#475569">Cada regla tiene 1 % de falsas alarmas y las reglas se suponen independientes.</text>
+</svg>

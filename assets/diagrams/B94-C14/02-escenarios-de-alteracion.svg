@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Tres escenarios de alteración de un registro y qué mecanismo los detecta</title>
+<desc>Tres filas. Edición simple: la verificación interna falla en la entrada 3. Reescritura completa: la verificación interna pasa pero el ancla externa no coincide. Reescritura con clave: sin la clave el sello difiere.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Qué detecta cada mecanismo</text>
+<rect x="30" y="65" width="940" height="45" fill="#1e3a8a"/>
+<text x="190" y="95" font-size="17" text-anchor="middle" fill="#ffffff" font-weight="bold">Alteración</text>
+<text x="500" y="95" font-size="17" text-anchor="middle" fill="#ffffff" font-weight="bold">Verificación interna</text>
+<text x="800" y="95" font-size="17" text-anchor="middle" fill="#ffffff" font-weight="bold">Mecanismo que la delata</text>
+<rect x="30" y="110" width="940" height="120" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<text x="190" y="150" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">1. Edición simple</text>
+<text x="190" y="176" font-size="15" text-anchor="middle" fill="#334155">se cambia la entrada 3</text>
+<text x="190" y="198" font-size="15" text-anchor="middle" fill="#334155">y no se recalcula nada</text>
+<rect x="400" y="135" width="200" height="70" rx="8" fill="#fecaca" stroke="#b91c1c" stroke-width="2"/>
+<text x="500" y="165" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Falla</text>
+<text x="500" y="189" font-size="15" text-anchor="middle" fill="#0f172a">en la posición 3</text>
+<text x="800" y="165" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">La propia cadena</text>
+<text x="800" y="189" font-size="15" text-anchor="middle" fill="#334155">se invalidan 3 huellas</text>
+<rect x="30" y="230" width="940" height="130" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<text x="190" y="272" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">2. Reescritura completa</text>
+<text x="190" y="298" font-size="15" text-anchor="middle" fill="#334155">se edita y se recalcula</text>
+<text x="190" y="320" font-size="15" text-anchor="middle" fill="#334155">toda la cadena</text>
+<rect x="400" y="255" width="200" height="80" rx="8" fill="#fde68a" stroke="#92400e" stroke-width="2"/>
+<text x="500" y="287" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Pasa</text>
+<text x="500" y="311" font-size="15" text-anchor="middle" fill="#0f172a">sin fallos internos</text>
+<text x="800" y="287" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Ancla guardada fuera</text>
+<text x="800" y="311" font-size="15" text-anchor="middle" fill="#334155">la última huella no coincide</text>
+<rect x="30" y="360" width="940" height="130" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<text x="190" y="402" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">3. Reescritura sin la clave</text>
+<text x="190" y="428" font-size="15" text-anchor="middle" fill="#334155">quien edita no conoce</text>
+<text x="190" y="450" font-size="15" text-anchor="middle" fill="#334155">la clave del sello</text>
+<rect x="400" y="385" width="200" height="80" rx="8" fill="#fecaca" stroke="#b91c1c" stroke-width="2"/>
+<text x="500" y="417" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Sello distinto</text>
+<text x="500" y="441" font-size="15" text-anchor="middle" fill="#0f172a">d00ee22d8b11 frente a</text>
+<text x="800" y="417" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">HMAC con clave</text>
+<text x="800" y="441" font-size="15" text-anchor="middle" fill="#334155">custodiada aparte</text>
+<text x="500" y="518" font-size="15" text-anchor="middle" fill="#475569">fa02b0e84d20: el sello de la cadena recalculada no coincide con el original.</text>
+<text x="500" y="542" font-size="14" text-anchor="middle" fill="#475569">Ningún mecanismo es absoluto: se combinan. La clave de la demostración no protege nada.</text>
+</svg>

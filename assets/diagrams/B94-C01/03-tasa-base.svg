@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Tasa base y alertas sobre 2000 empleados</title>
+<desc>Embudo sintético: de 2000 empleados, uno es malicioso. Un indicador con 90 por ciento de sensibilidad y 5 por ciento de falsas alarmas genera unas 101 alertas, de las cuales menos de una es verdadera; la precisión es de 0,89 por ciento.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Por qué una alerta no es una prueba</text>
+<rect x="150" y="80" width="700" height="70" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="500" y="123" font-size="18" text-anchor="middle" fill="#0f172a">2.000 empleados: 1 malicioso y 1.999 que no lo son</text>
+<line x1="330" y1="150" x2="250" y2="210" stroke="#334155" stroke-width="2"/>
+<line x1="670" y1="150" x2="750" y2="210" stroke="#334155" stroke-width="2"/>
+<rect x="60" y="210" width="380" height="80" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="250" y="243" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">1 malicioso</text>
+<text x="250" y="270" font-size="16" text-anchor="middle" fill="#0f172a">el indicador salta con 0,90</text>
+<rect x="560" y="210" width="380" height="80" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="750" y="243" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">1.999 que no lo son</text>
+<text x="750" y="270" font-size="16" text-anchor="middle" fill="#0f172a">el indicador salta con 0,05</text>
+<line x1="250" y1="290" x2="250" y2="350" stroke="#334155" stroke-width="2"/>
+<line x1="750" y1="290" x2="750" y2="350" stroke="#334155" stroke-width="2"/>
+<rect x="60" y="350" width="380" height="70" fill="#fca5a5" stroke="#334155" stroke-width="2"/>
+<text x="250" y="392" font-size="18" text-anchor="middle" fill="#0f172a">0,9 alertas verdaderas</text>
+<rect x="560" y="350" width="380" height="70" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="750" y="392" font-size="18" text-anchor="middle" fill="#0f172a">99,95 alertas falsas</text>
+<text x="500" y="465" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Precisión: 0,9 entre 100,85 alertas, es decir 0,0089</text>
+<text x="500" y="505" font-size="16" text-anchor="middle" fill="#475569">Con tan pocos casos reales, casi toda alerta señala a una persona inocente.</text>
+</svg>

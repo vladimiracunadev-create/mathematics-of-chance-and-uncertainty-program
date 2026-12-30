@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Lo que demuestra una cadena de huellas con ancla y lo que no demuestra</title>
+<desc>Dos columnas. A la izquierda, lo que demuestra: las entradas son las registradas, en el mismo orden, sin eliminaciones ni inserciones. A la derecha, lo que no demuestra: que se registró todo, que lo registrado es cierto, que el cambio estaba autorizado y que se pudo impedir.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Una cadena de huellas: alcance honesto</text>
+<rect x="30" y="65" width="450" height="50" rx="8" fill="#166534"/>
+<text x="255" y="98" font-size="20" text-anchor="middle" fill="#ffffff" font-weight="bold">Sí demuestra</text>
+<rect x="30" y="125" width="450" height="80" rx="8" fill="#dcfce7" stroke="#166534" stroke-width="2"/>
+<text x="255" y="157" font-size="16" text-anchor="middle" fill="#0f172a">Las entradas actuales son</text>
+<text x="255" y="182" font-size="16" text-anchor="middle" fill="#0f172a">las que se registraron entonces</text>
+<rect x="30" y="215" width="450" height="80" rx="8" fill="#dcfce7" stroke="#166534" stroke-width="2"/>
+<text x="255" y="247" font-size="16" text-anchor="middle" fill="#0f172a">El orden se conserva: nada se</text>
+<text x="255" y="272" font-size="16" text-anchor="middle" fill="#0f172a">reordenó, borró ni insertó después</text>
+<rect x="30" y="305" width="450" height="80" rx="8" fill="#dcfce7" stroke="#166534" stroke-width="2"/>
+<text x="255" y="337" font-size="16" text-anchor="middle" fill="#0f172a">Una edición parcial se detecta</text>
+<text x="255" y="362" font-size="16" text-anchor="middle" fill="#0f172a">y se localiza en su primera entrada</text>
+<rect x="30" y="395" width="450" height="80" rx="8" fill="#dcfce7" stroke="#166534" stroke-width="2"/>
+<text x="255" y="427" font-size="16" text-anchor="middle" fill="#0f172a">Con ancla externa, una reescritura</text>
+<text x="255" y="452" font-size="16" text-anchor="middle" fill="#0f172a">completa también se detecta</text>
+<rect x="520" y="65" width="450" height="50" rx="8" fill="#b91c1c"/>
+<text x="745" y="98" font-size="20" text-anchor="middle" fill="#ffffff" font-weight="bold">No demuestra</text>
+<rect x="520" y="125" width="450" height="80" rx="8" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+<text x="745" y="157" font-size="16" text-anchor="middle" fill="#0f172a">Que se registraron todos los hechos</text>
+<text x="745" y="182" font-size="16" text-anchor="middle" fill="#0f172a">(la omisión exige conciliar)</text>
+<rect x="520" y="215" width="450" height="80" rx="8" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+<text x="745" y="247" font-size="16" text-anchor="middle" fill="#0f172a">Que lo registrado sea verdadero</text>
+<text x="745" y="272" font-size="16" text-anchor="middle" fill="#0f172a">(conserva fielmente incluso una mentira)</text>
+<rect x="520" y="305" width="450" height="80" rx="8" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+<text x="745" y="337" font-size="16" text-anchor="middle" fill="#0f172a">Que el cambio estuviera autorizado</text>
+<text x="745" y="362" font-size="16" text-anchor="middle" fill="#0f172a">(eso lo da la aprobación, no la huella)</text>
+<rect x="520" y="395" width="450" height="80" rx="8" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+<text x="745" y="427" font-size="16" text-anchor="middle" fill="#0f172a">Que el cambio se pudiera impedir</text>
+<text x="745" y="452" font-size="16" text-anchor="middle" fill="#0f172a">(la huella detecta, no previene)</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#0f172a">Un informe que use una cadena de huellas debe citar estos cuatro límites.</text>
+<text x="500" y="545" font-size="14" text-anchor="middle" fill="#475569">Registros y valores sintéticos.</text>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Grafo de dependencias de un sistema ficticio y alcance certificado</title>
+<desc>Siete componentes. Dentro de un recuadro punteado de alcance certificado están logica-juego, tabla-pagos, rng-core y biblioteca-aleatoria. Fuera están mensajes, interfaz e informes. Las flechas van del componente que cambia hacia los que dependen de él.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un cambio se propaga hacia quien depende de él</text>
+<rect x="160" y="180" width="740" height="340" rx="14" fill="#eff6ff" stroke="#1d4ed8" stroke-width="3" stroke-dasharray="10 6"/>
+<text x="178" y="206" font-size="16" fill="#1e3a8a" font-weight="bold">Alcance certificado</text>
+<rect x="30" y="80" width="200" height="64" rx="10" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="130" y="119" font-size="18" text-anchor="middle" fill="#0f172a">mensajes</text>
+<rect x="300" y="80" width="200" height="64" rx="10" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="400" y="119" font-size="18" text-anchor="middle" fill="#0f172a">interfaz</text>
+<rect x="640" y="80" width="200" height="64" rx="10" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="740" y="119" font-size="18" text-anchor="middle" fill="#0f172a">informes</text>
+<rect x="400" y="200" width="200" height="64" rx="10" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="500" y="239" font-size="18" text-anchor="middle" fill="#0f172a">logica-juego</text>
+<rect x="240" y="320" width="200" height="64" rx="10" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="340" y="359" font-size="18" text-anchor="middle" fill="#0f172a">rng-core</text>
+<rect x="660" y="320" width="200" height="64" rx="10" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="760" y="359" font-size="18" text-anchor="middle" fill="#0f172a">tabla-pagos</text>
+<rect x="215" y="440" width="250" height="64" rx="10" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="340" y="479" font-size="18" text-anchor="middle" fill="#0f172a">biblioteca-aleatoria</text>
+<line x1="230" y1="112" x2="296" y2="112" stroke="#0f172a" stroke-width="3"/>
+<polygon points="298,112 286,106 286,118" fill="#0f172a"/>
+<line x1="450" y1="200" x2="420" y2="148" stroke="#0f172a" stroke-width="3"/>
+<polygon points="418,146 430,152 420,160" fill="#0f172a"/>
+<line x1="560" y1="200" x2="700" y2="148" stroke="#0f172a" stroke-width="3"/>
+<polygon points="702,146 694,158 688,148" fill="#0f172a"/>
+<line x1="420" y1="320" x2="450" y2="268" stroke="#0f172a" stroke-width="3"/>
+<polygon points="452,266 448,278 438,272" fill="#0f172a"/>
+<line x1="700" y1="320" x2="580" y2="268" stroke="#0f172a" stroke-width="3"/>
+<polygon points="578,266 590,268 586,278" fill="#0f172a"/>
+<line x1="340" y1="440" x2="340" y2="388" stroke="#0f172a" stroke-width="3"/>
+<polygon points="340,386 334,398 346,398" fill="#0f172a"/>
+<text x="500" y="548" font-size="16" text-anchor="middle" fill="#0f172a">Cambiar mensajes no toca lo certificado; cambiar biblioteca-aleatoria llega hasta la interfaz.</text>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Lo que ve cada prueba según el generador</title>
+<desc>Tabla visual con tres generadores sintéticos y dos pruebas. El generador estándar supera ambas, el sesgado supera las rachas pero casi siempre falla la frecuencia con proporción 0,889, y la secuencia alternante supera la frecuencia con valor p 1 y falla las rachas.</desc>
+<rect width="1000" height="560" fill="#fbf8f1"/>
+<text x="500" y="44" font-size="24" font-weight="bold" text-anchor="middle" fill="#2a2a2a">Cada prueba mira una propiedad distinta</text>
+<text x="640" y="110" font-size="20" font-weight="bold" text-anchor="middle" fill="#2a2a2a">Frecuencia (monobit)</text>
+<text x="860" y="110" font-size="20" font-weight="bold" text-anchor="middle" fill="#2a2a2a">Rachas</text>
+<g font-size="18" font-weight="bold" fill="#2a2a2a">
+<text x="30" y="190">Generador estándar</text>
+<text x="30" y="290">Sesgado: P(1) = 0,52</text>
+<text x="30" y="390">Alternante 0101...</text>
+</g>
+<g font-size="15" fill="#555">
+<text x="30" y="212">Bits de la biblioteca estándar</text>
+<text x="30" y="312">Un 2 % más de unos</text>
+<text x="30" y="412">Perfectamente regular</text>
+</g>
+<g stroke="#2f7a3a" stroke-width="2" fill="#cfe8cb">
+<rect x="530" y="140" width="220" height="90" rx="8"/>
+<rect x="770" y="140" width="180" height="90" rx="8"/>
+<rect x="770" y="240" width="180" height="90" rx="8"/>
+<rect x="530" y="340" width="220" height="90" rx="8"/>
+</g>
+<g stroke="#a23b2c" stroke-width="2" fill="#f3c9c3">
+<rect x="530" y="240" width="220" height="90" rx="8"/>
+<rect x="770" y="340" width="180" height="90" rx="8"/>
+</g>
+<g font-size="17" text-anchor="middle" fill="#2a2a2a">
+<text x="640" y="178" font-weight="bold">Pasa: 98,6 %</text>
+<text x="640" y="204">de las secuencias</text>
+<text x="860" y="178" font-weight="bold">Pasa: 99,2 %</text>
+<text x="860" y="204">de las secuencias</text>
+<text x="640" y="278" font-weight="bold">Falla: solo pasa</text>
+<text x="640" y="304">el 88,9 %</text>
+<text x="860" y="278" font-weight="bold">Pasa: 98,6 %</text>
+<text x="860" y="304">de las secuencias</text>
+<text x="640" y="378" font-weight="bold">Pasa: p = 1,0000</text>
+<text x="640" y="404">no ve el defecto</text>
+<text x="860" y="378" font-weight="bold">Falla</text>
+<text x="860" y="404">p inferior a 1e-200</text>
+</g>
+<text x="500" y="480" font-size="16" text-anchor="middle" fill="#555">Una secuencia predecible puede superar la prueba de frecuencia; por eso se usan baterías.</text>
+<text x="500" y="506" font-size="16" text-anchor="middle" fill="#555">1.000 secuencias de 1.000 bits, nivel 0,01; el alternante es una única secuencia.</text>
+</svg>

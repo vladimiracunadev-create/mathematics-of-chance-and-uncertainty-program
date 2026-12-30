@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Árbol de frecuencias naturales con prevalencia del 0,1 por ciento</title>
+<desc>De 100.000 operaciones, 100 son fraude y 99.900 son legítimas. Con sensibilidad 0,90 y especificidad 0,99 hay 90 alertas verdaderas, 10 fraudes sin alerta, 999 falsas alarmas y 98.901 legítimas sin alerta. De 1.089 alertas solo 90 son fraude.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cien mil operaciones, cien fraudes, mil alertas</text>
+<rect x="380" y="60" width="240" height="56" rx="10" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="500" y="95" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">100.000 operaciones</text>
+<line x1="450" y1="116" x2="260" y2="170" stroke="#0f172a" stroke-width="3"/>
+<line x1="550" y1="116" x2="740" y2="170" stroke="#0f172a" stroke-width="3"/>
+<rect x="130" y="170" width="260" height="60" rx="10" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="260" y="196" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">100 fraudes</text>
+<text x="260" y="218" font-size="15" text-anchor="middle" fill="#0f172a">prevalencia 0,1 %</text>
+<rect x="610" y="170" width="260" height="60" rx="10" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="740" y="196" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">99.900 legítimas</text>
+<text x="740" y="218" font-size="15" text-anchor="middle" fill="#0f172a">99,9 % del total</text>
+<line x1="210" y1="230" x2="130" y2="290" stroke="#0f172a" stroke-width="3"/>
+<line x1="310" y1="230" x2="360" y2="290" stroke="#0f172a" stroke-width="3"/>
+<line x1="690" y1="230" x2="640" y2="290" stroke="#0f172a" stroke-width="3"/>
+<line x1="790" y1="230" x2="860" y2="290" stroke="#0f172a" stroke-width="3"/>
+<text x="140" y="268" font-size="15" text-anchor="end" fill="#0f172a">90 %</text>
+<text x="365" y="268" font-size="15" fill="#0f172a">10 %</text>
+<text x="630" y="268" font-size="15" text-anchor="end" fill="#0f172a">1 %</text>
+<text x="868" y="268" font-size="15" fill="#0f172a">99 %</text>
+<rect x="30" y="290" width="200" height="90" rx="10" fill="#fdba74" stroke="#334155" stroke-width="2"/>
+<text x="130" y="320" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">90</text>
+<text x="130" y="344" font-size="15" text-anchor="middle" fill="#0f172a">alerta y es</text>
+<text x="130" y="364" font-size="15" text-anchor="middle" fill="#0f172a">fraude</text>
+<rect x="260" y="290" width="200" height="90" rx="10" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="360" y="320" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">10</text>
+<text x="360" y="344" font-size="15" text-anchor="middle" fill="#0f172a">fraude sin</text>
+<text x="360" y="364" font-size="15" text-anchor="middle" fill="#0f172a">alerta</text>
+<rect x="540" y="290" width="200" height="90" rx="10" fill="#fdba74" stroke="#334155" stroke-width="2"/>
+<text x="640" y="320" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">999</text>
+<text x="640" y="344" font-size="15" text-anchor="middle" fill="#0f172a">alerta pero</text>
+<text x="640" y="364" font-size="15" text-anchor="middle" fill="#0f172a">es legítima</text>
+<rect x="770" y="290" width="200" height="90" rx="10" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="870" y="320" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">98.901</text>
+<text x="870" y="344" font-size="15" text-anchor="middle" fill="#0f172a">legítima sin</text>
+<text x="870" y="364" font-size="15" text-anchor="middle" fill="#0f172a">alerta</text>
+<rect x="60" y="420" width="880" height="110" rx="10" fill="#ffffff" stroke="#475569" stroke-width="2"/>
+<text x="500" y="452" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Alertas totales: 90 + 999 = 1.089</text>
+<text x="500" y="482" font-size="16" text-anchor="middle" fill="#0f172a">Valor predictivo positivo = 90 / 1.089 = 0,083</text>
+<text x="500" y="510" font-size="15" text-anchor="middle" fill="#0f172a">Con sensibilidad 0,90 y especificidad 0,99, más de nueve de cada diez alertas son falsas.</text>
+</svg>

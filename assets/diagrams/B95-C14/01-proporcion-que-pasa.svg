@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Proporción de secuencias que superan dos pruebas según el generador</title>
+<desc>Barras agrupadas con la proporción de cien secuencias de mil bits que superan la prueba de frecuencia y la de rachas al nivel 0,01. Generador hash: 0,99 y 0,99. Generador sesgado: 0,97 y 0,97. Generador alternante con ruido: 1,00 y 0,00. El intervalo aceptable empieza en 0,9602.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Cada prueba ve un defecto distinto</text>
+<rect x="300" y="55" width="16" height="16" fill="#38bdf8" stroke="#334155"/>
+<text x="322" y="69" font-size="16" fill="#0f172a">frecuencia</text>
+<rect x="450" y="55" width="16" height="16" fill="#f59e0b" stroke="#334155"/>
+<text x="472" y="69" font-size="16" fill="#0f172a">rachas</text>
+<line x1="100" y1="470" x2="940" y2="470" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="100" x2="100" y2="470" stroke="#334155" stroke-width="2"/>
+<text x="92" y="476" font-size="14" text-anchor="end" fill="#0f172a">0</text>
+<text x="92" y="106" font-size="14" text-anchor="end" fill="#0f172a">1</text>
+<line x1="100" y1="100" x2="940" y2="100" stroke="#cbd5e1"/>
+<line x1="100" y1="115" x2="940" y2="115" stroke="#b91c1c" stroke-width="2" stroke-dasharray="8 6"/>
+<line x1="590" y1="63" x2="620" y2="63" stroke="#b91c1c" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="628" y="69" font-size="16" fill="#b91c1c">límite inferior aceptable 0,9602</text>
+<rect x="170" y="104" width="80" height="366" fill="#38bdf8" stroke="#334155"/>
+<rect x="255" y="104" width="80" height="366" fill="#f59e0b" stroke="#334155"/>
+<text x="210" y="97" font-size="16" text-anchor="middle" fill="#0f172a">0,99</text>
+<text x="295" y="97" font-size="16" text-anchor="middle" fill="#0f172a">0,99</text>
+<text x="252" y="505" font-size="18" text-anchor="middle" fill="#0f172a">hash</text>
+<rect x="430" y="110" width="80" height="360" fill="#38bdf8" stroke="#334155"/>
+<rect x="515" y="110" width="80" height="360" fill="#f59e0b" stroke="#334155"/>
+<text x="470" y="210" font-size="16" text-anchor="middle" fill="#0f172a">0,97</text>
+<text x="555" y="210" font-size="16" text-anchor="middle" fill="#0f172a">0,97</text>
+<text x="512" y="505" font-size="18" text-anchor="middle" fill="#0f172a">sesgado 0,52</text>
+<rect x="690" y="100" width="80" height="370" fill="#38bdf8" stroke="#334155"/>
+<rect x="775" y="468" width="80" height="2" fill="#f59e0b" stroke="#334155"/>
+<text x="730" y="210" font-size="16" text-anchor="middle" fill="#0f172a">1,00</text>
+<text x="815" y="458" font-size="16" text-anchor="middle" fill="#0f172a">0,00</text>
+<text x="772" y="505" font-size="18" text-anchor="middle" fill="#0f172a">alternante</text>
+<text x="500" y="540" font-size="16" text-anchor="middle" fill="#475569">100 secuencias de 1000 bits por generador, nivel 0,01. Datos simulados con semillas fijas.</text>
+</svg>

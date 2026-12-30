@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Intentos esperados para forzar una coincidencia según los bits de la huella</title>
+<desc>Escala logarítmica del número esperado de intentos para hallar otro texto con la misma huella truncada: 16 bits, 65.536; 32 bits, unos 4,3 por 10 a la 9; 64 bits, 1,8 por 10 a la 19; 128 bits, 3,4 por 10 a la 38; 256 bits, 1,2 por 10 a la 77.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Intentos esperados para forzar una coincidencia (exponente de 10)</text>
+<line x1="120" y1="440" x2="940" y2="440" stroke="#0f172a" stroke-width="2"/>
+<line x1="120" y1="70" x2="120" y2="440" stroke="#0f172a" stroke-width="2"/>
+<text x="108" y="445" font-size="14" text-anchor="end" fill="#0f172a">0</text>
+<line x1="120" y1="440" x2="940" y2="440" stroke="#cbd5e1" stroke-width="1"/>
+<text x="108" y="355" font-size="14" text-anchor="end" fill="#0f172a">20</text>
+<line x1="120" y1="350" x2="940" y2="350" stroke="#cbd5e1" stroke-width="1"/>
+<text x="108" y="265" font-size="14" text-anchor="end" fill="#0f172a">40</text>
+<line x1="120" y1="260" x2="940" y2="260" stroke="#cbd5e1" stroke-width="1"/>
+<text x="108" y="175" font-size="14" text-anchor="end" fill="#0f172a">60</text>
+<line x1="120" y1="170" x2="940" y2="170" stroke="#cbd5e1" stroke-width="1"/>
+<text x="108" y="85" font-size="14" text-anchor="end" fill="#0f172a">80</text>
+<line x1="120" y1="80" x2="940" y2="80" stroke="#cbd5e1" stroke-width="1"/>
+<rect x="150" y="418" width="120" height="22" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="210" y="410" font-size="15" text-anchor="middle" fill="#0f172a" font-weight="bold">65.536</text>
+<text x="210" y="468" font-size="15" text-anchor="middle" fill="#0f172a">16 bits</text>
+<rect x="308" y="397" width="120" height="43" fill="#fdba74" stroke="#334155" stroke-width="2"/>
+<text x="368" y="389" font-size="15" text-anchor="middle" fill="#0f172a" font-weight="bold">4,3 × 10^9</text>
+<text x="368" y="468" font-size="15" text-anchor="middle" fill="#0f172a">32 bits</text>
+<rect x="466" y="353" width="120" height="87" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="526" y="345" font-size="15" text-anchor="middle" fill="#0f172a" font-weight="bold">1,8 × 10^19</text>
+<text x="526" y="468" font-size="15" text-anchor="middle" fill="#0f172a">64 bits</text>
+<rect x="624" y="267" width="120" height="173" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="684" y="259" font-size="15" text-anchor="middle" fill="#0f172a" font-weight="bold">3,4 × 10^38</text>
+<text x="684" y="468" font-size="15" text-anchor="middle" fill="#0f172a">128 bits</text>
+<rect x="782" y="93" width="120" height="347" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="842" y="85" font-size="15" text-anchor="middle" fill="#0f172a" font-weight="bold">1,2 × 10^77</text>
+<text x="842" y="468" font-size="15" text-anchor="middle" fill="#0f172a">256 bits</text>
+<text x="500" y="510" font-size="16" text-anchor="middle" fill="#0f172a">Valor esperado 2 elevado al número de bits, para una coincidencia con un objetivo fijo.</text>
+<text x="500" y="535" font-size="15" text-anchor="middle" fill="#0f172a">Truncar la huella a 16 bits la hace falsificable con unos 65.000 intentos.</text>
+</svg>

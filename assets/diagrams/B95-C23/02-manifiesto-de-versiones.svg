@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Manifiesto de versiones aprobadas frente a lo desplegado</title>
+<desc>Tres filas comparan la lista aprobada con lo desplegado. rng-core versión 2.4.1 coincide, juego-A aprobado 1.9.0 frente a desplegado 1.9.1 no coincide, y pagos 3.0.2 coincide. Al pie, la regla: sin coincidencia exacta no se puede decir que sea lo certificado.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="44" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Lo aprobado y lo desplegado, fila por fila</text>
+<rect x="40" y="80" width="920" height="50" fill="#cbd5e1" stroke="#334155" stroke-width="2"/>
+<text x="150" y="112" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Componente</text>
+<text x="400" y="112" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Aprobado</text>
+<text x="650" y="112" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Desplegado</text>
+<text x="860" y="112" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Resultado</text>
+<rect x="40" y="130" width="920" height="80" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="150" y="178" font-size="18" text-anchor="middle" fill="#0f172a">rng-core</text>
+<text x="400" y="178" font-size="18" text-anchor="middle" fill="#0f172a">2.4.1</text>
+<text x="650" y="178" font-size="18" text-anchor="middle" fill="#0f172a">2.4.1</text>
+<rect x="780" y="145" width="160" height="50" rx="8" fill="#bbf7d0" stroke="#166534" stroke-width="2"/>
+<text x="860" y="177" font-size="18" text-anchor="middle" fill="#052e16" font-weight="bold">coincide</text>
+<rect x="40" y="210" width="920" height="80" fill="#fef2f2" stroke="#334155" stroke-width="2"/>
+<text x="150" y="258" font-size="18" text-anchor="middle" fill="#0f172a">juego-A</text>
+<text x="400" y="258" font-size="18" text-anchor="middle" fill="#0f172a">1.9.0</text>
+<text x="650" y="258" font-size="18" text-anchor="middle" fill="#0f172a">1.9.1</text>
+<rect x="780" y="225" width="160" height="50" rx="8" fill="#fecaca" stroke="#991b1b" stroke-width="2"/>
+<text x="860" y="257" font-size="18" text-anchor="middle" fill="#7f1d1d" font-weight="bold">NO coincide</text>
+<rect x="40" y="290" width="920" height="80" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="150" y="338" font-size="18" text-anchor="middle" fill="#0f172a">pagos</text>
+<text x="400" y="338" font-size="18" text-anchor="middle" fill="#0f172a">3.0.2</text>
+<text x="650" y="338" font-size="18" text-anchor="middle" fill="#0f172a">3.0.2</text>
+<rect x="780" y="305" width="160" height="50" rx="8" fill="#bbf7d0" stroke="#166534" stroke-width="2"/>
+<text x="860" y="337" font-size="18" text-anchor="middle" fill="#052e16" font-weight="bold">coincide</text>
+<rect x="40" y="400" width="920" height="100" rx="10" fill="#ede9fe" stroke="#334155" stroke-width="2"/>
+<text x="500" y="435" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Regla del manifiesto</text>
+<text x="500" y="465" font-size="16" text-anchor="middle" fill="#0f172a">La comparación es de huellas completas, no de números de versión escritos a mano.</text>
+<text x="500" y="488" font-size="16" text-anchor="middle" fill="#0f172a">Sin coincidencia exacta no se puede afirmar que lo desplegado sea lo certificado.</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#0f172a">Un componente distinto abre un cambio, que se clasifica en la clase siguiente.</text>
+</svg>

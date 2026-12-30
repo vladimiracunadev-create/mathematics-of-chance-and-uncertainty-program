@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Dos errores que se compensan y un total que no los delata</title>
+<desc>Comparación de dos métodos. Comparar solo los totales deja pasar dos errores de importe de más 2,50 y menos 2,50 porque suman cero. Comparar operación por operación los encuentra. Se muestra también una segunda verificación, el número de operaciones.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Por qué no basta con comparar totales</text>
+<rect x="30" y="80" width="460" height="380" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<rect x="30" y="80" width="460" height="50" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="260" y="113" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Solo totales</text>
+<text x="260" y="170" font-size="16" text-anchor="middle" fill="#0f172a">op-013: extracto + 2,50</text>
+<text x="260" y="198" font-size="16" text-anchor="middle" fill="#0f172a">op-030: extracto - 2,50</text>
+<line x1="130" y1="215" x2="390" y2="215" stroke="#334155" stroke-width="2"/>
+<text x="260" y="245" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Efecto sobre el total: 0,00</text>
+<text x="260" y="300" font-size="16" text-anchor="middle" fill="#0f172a">El total parece correcto,</text>
+<text x="260" y="324" font-size="16" text-anchor="middle" fill="#0f172a">aunque dos operaciones</text>
+<text x="260" y="348" font-size="16" text-anchor="middle" fill="#0f172a">tienen un importe equivocado.</text>
+<text x="260" y="410" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Resultado: no se detecta</text>
+<rect x="510" y="80" width="460" height="380" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<rect x="510" y="80" width="460" height="50" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="740" y="113" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Operación por operación</text>
+<text x="740" y="170" font-size="16" text-anchor="middle" fill="#0f172a">op-013: importe distinto, + 2,50</text>
+<text x="740" y="198" font-size="16" text-anchor="middle" fill="#0f172a">op-030: importe distinto, - 2,50</text>
+<line x1="610" y1="215" x2="870" y2="215" stroke="#334155" stroke-width="2"/>
+<text x="740" y="245" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Dos partidas abiertas</text>
+<text x="740" y="300" font-size="16" text-anchor="middle" fill="#0f172a">Cada diferencia aparece</text>
+<text x="740" y="324" font-size="16" text-anchor="middle" fill="#0f172a">con su identificador, aunque</text>
+<text x="740" y="348" font-size="16" text-anchor="middle" fill="#0f172a">la suma sea cero.</text>
+<text x="740" y="410" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Resultado: se detecta</text>
+<text x="500" y="505" font-size="16" text-anchor="middle" fill="#475569">Un total que cuadra es necesario, pero no suficiente: se concilia partida a partida.</text>
+</svg>

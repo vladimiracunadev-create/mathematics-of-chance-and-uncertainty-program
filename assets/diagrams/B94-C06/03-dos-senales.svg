@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Una señal frente a dos señales independientes</title>
+<desc>Comparación con umbral 2,0 en cada señal. Con una señal: precisión 0,1325, sensibilidad 0,6915 y 226,4 falsos positivos. Con dos señales independientes que deben saltar a la vez: precisión 0,8228, sensibilidad 0,4781 y 5,1 falsos positivos.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Exigir dos señales independientes</text>
+<rect x="30" y="80" width="450" height="360" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<rect x="30" y="80" width="450" height="50" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="255" y="113" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Una señal</text>
+<text x="255" y="170" font-size="16" text-anchor="middle" fill="#475569">Precisión</text>
+<rect x="60" y="180" width="390" height="30" fill="#e2e8f0" stroke="#334155"/>
+<rect x="60" y="180" width="52" height="30" fill="#dc2626" stroke="#334155"/>
+<text x="255" y="202" font-size="16" text-anchor="middle" fill="#0f172a">0,1325</text>
+<text x="255" y="250" font-size="16" text-anchor="middle" fill="#475569">Sensibilidad</text>
+<rect x="60" y="260" width="390" height="30" fill="#e2e8f0" stroke="#334155"/>
+<rect x="60" y="260" width="270" height="30" fill="#2563eb" stroke="#334155"/>
+<text x="255" y="282" font-size="16" text-anchor="middle" fill="#ffffff">0,6915</text>
+<text x="255" y="340" font-size="16" text-anchor="middle" fill="#475569">Falsos positivos esperados</text>
+<text x="255" y="385" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">226,4</text>
+<rect x="520" y="80" width="450" height="360" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<rect x="520" y="80" width="450" height="50" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="745" y="113" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Dos señales a la vez</text>
+<text x="745" y="170" font-size="16" text-anchor="middle" fill="#475569">Precisión</text>
+<rect x="550" y="180" width="390" height="30" fill="#e2e8f0" stroke="#334155"/>
+<rect x="550" y="180" width="321" height="30" fill="#dc2626" stroke="#334155"/>
+<text x="745" y="202" font-size="16" text-anchor="middle" fill="#ffffff">0,8228</text>
+<text x="745" y="250" font-size="16" text-anchor="middle" fill="#475569">Sensibilidad</text>
+<rect x="550" y="260" width="390" height="30" fill="#e2e8f0" stroke="#334155"/>
+<rect x="550" y="260" width="186" height="30" fill="#2563eb" stroke="#334155"/>
+<text x="650" y="282" font-size="16" text-anchor="middle" fill="#ffffff">0,4781</text>
+<text x="745" y="340" font-size="16" text-anchor="middle" fill="#475569">Falsos positivos esperados</text>
+<text x="745" y="385" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">5,1</text>
+<text x="500" y="480" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">La precisión sube seis veces; se pierde un tercio de la sensibilidad.</text>
+<text x="500" y="515" font-size="16" text-anchor="middle" fill="#475569">Solo vale si las señales son de verdad independientes: dos copias de la misma información no suman.</text>
+</svg>

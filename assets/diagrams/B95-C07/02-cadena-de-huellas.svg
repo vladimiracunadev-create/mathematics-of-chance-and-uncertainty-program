@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Cadena de huellas de cuatro registros y detección de una edición</title>
+<desc>Cuatro registros encadenados, cada uno con la huella del anterior. Al editar el segundo, la verificación falla desde ese registro en adelante; la huella final es cbb26ad610b3efc5.</desc>
+<rect width="1000" height="560" fill="#fbf8f1"/>
+<text x="500" y="44" font-size="24" font-weight="bold" text-anchor="middle" fill="#2a2a2a">Cada registro lleva la huella del anterior</text>
+<g stroke-width="2">
+<rect x="30" y="100" width="200" height="150" rx="8" fill="#dce6f5" stroke="#35599a"/>
+<rect x="270" y="100" width="200" height="150" rx="8" fill="#f3c9c3" stroke="#a23b2c"/>
+<rect x="510" y="100" width="200" height="150" rx="8" fill="#f6e7c6" stroke="#b58a1f"/>
+<rect x="750" y="100" width="200" height="150" rx="8" fill="#f6e7c6" stroke="#b58a1f"/>
+</g>
+<g font-size="18" font-weight="bold" text-anchor="middle" fill="#2a2a2a">
+<text x="130" y="135">Registro 1</text><text x="370" y="135">Registro 2</text>
+<text x="610" y="135">Registro 3</text><text x="850" y="135">Registro 4</text>
+</g>
+<g font-size="16" text-anchor="middle" fill="#333">
+<text x="130" y="175">Caso T1</text><text x="130" y="200">huella previa: ceros</text><text x="130" y="225">íntegro</text>
+<text x="370" y="175">Caso T2</text><text x="370" y="200">resultado editado</text><text x="370" y="225">verificación falla</text>
+<text x="610" y="175">Caso T3</text><text x="610" y="200">incluye huella de 2</text><text x="610" y="225">ya no coincide</text>
+<text x="850" y="175">Caso T4</text><text x="850" y="200">incluye huella de 3</text><text x="850" y="225">ya no coincide</text>
+</g>
+<g fill="#444">
+<polygon points="234,175 266,175 258,167 258,183"/>
+<polygon points="474,175 506,175 498,167 498,183"/>
+<polygon points="714,175 746,175 738,167 738,183"/>
+</g>
+<rect x="150" y="320" width="700" height="100" rx="8" fill="#fff" stroke="#8a6d3b" stroke-width="2"/>
+<text x="500" y="356" font-size="18" font-weight="bold" text-anchor="middle" fill="#2a2a2a">Huella final de la cadena íntegra</text>
+<text x="500" y="386" font-size="20" text-anchor="middle" fill="#2a2a2a">cbb26ad610b3efc5</text>
+<text x="500" y="410" font-size="16" text-anchor="middle" fill="#555">(primeros 16 caracteres de SHA-256)</text>
+<text x="500" y="470" font-size="16" text-anchor="middle" fill="#555">Editar un registro rompe la verificación en ese punto y en todos los siguientes.</text>
+<text x="500" y="496" font-size="16" text-anchor="middle" fill="#555">La verificación señaló el índice 1, es decir, el segundo registro.</text>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Permisos necesarios frente a permisos concedidos</title>
+<desc>Barras horizontales muestran, para cada rol sintético, cuántos usuarios tienen exactamente los permisos necesarios y cuántos acumulan permisos de más; en total 18 de 40 usuarios tienen exceso.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Acumulación de privilegios en 40 usuarios sintéticos</text>
+<text x="500" y="85" font-size="16" text-anchor="middle" fill="#475569">Cada permiso ajeno al rol se añadió con probabilidad 0,08 (semilla 94)</text>
+<rect x="60" y="130" width="880" height="330" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="170" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">40 usuarios en total</text>
+<rect x="100" y="195" width="440" height="70" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="320" y="238" font-size="18" text-anchor="middle" fill="#0f172a">22 con solo lo necesario</text>
+<rect x="540" y="195" width="360" height="70" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="720" y="238" font-size="18" text-anchor="middle" fill="#0f172a">18 con permisos de más</text>
+<text x="500" y="320" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Los 19 permisos de más</text>
+<rect x="100" y="345" width="300" height="60" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="250" y="382" font-size="16" text-anchor="middle" fill="#0f172a">10 de consulta o aprobación</text>
+<rect x="400" y="345" width="500" height="60" fill="#fca5a5" stroke="#334155" stroke-width="2"/>
+<text x="650" y="382" font-size="16" text-anchor="middle" fill="#0f172a">9 sensibles: premios, configuración o borrado de registros</text>
+<text x="500" y="440" font-size="16" text-anchor="middle" fill="#475569">Los nueve sensibles son los que obligan a una revisión periódica de accesos</text>
+<text x="500" y="500" font-size="16" text-anchor="middle" fill="#0f172a">Mínimo privilegio: cada cuenta solo con lo que su tarea exige, y revisión de lo que sobra.</text>
+</svg>

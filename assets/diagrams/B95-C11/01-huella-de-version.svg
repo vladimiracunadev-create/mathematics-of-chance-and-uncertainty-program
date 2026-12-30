@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Un cambio de un carácter cambia casi toda la huella</title>
+<desc>Dos versiones sintéticas de una función de sorteo que difieren en una cifra, 12345 frente a 12346, producen huellas SHA-256 cuyos primeros dieciséis dígitos son 3075b8a58adde7e1 y 4977895f376a61f4. De 64 dígitos hexadecimales, 58 son distintos.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="23" text-anchor="middle" fill="#0f172a" font-weight="bold">La huella identifica la versión exacta</text>
+<rect x="40" y="80" width="430" height="130" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+<text x="60" y="110" font-size="18" fill="#0f172a" font-weight="bold">Versión 4.2</text>
+<text x="60" y="145" font-size="16" font-family="monospace" fill="#0f172a">return (semilla * 1103515245</text>
+<text x="60" y="172" font-size="16" font-family="monospace" fill="#0f172a">  + 12345) % 2**31</text>
+<rect x="530" y="80" width="430" height="130" fill="#fef3c7" stroke="#334155" stroke-width="2"/>
+<text x="550" y="110" font-size="18" fill="#0f172a" font-weight="bold">Versión 4.3</text>
+<text x="550" y="145" font-size="16" font-family="monospace" fill="#0f172a">return (semilla * 1103515245</text>
+<text x="550" y="172" font-size="16" font-family="monospace" fill="#0f172a">  + 12346) % 2**31</text>
+<line x1="255" y1="210" x2="255" y2="275" stroke="#334155" stroke-width="2"/>
+<polygon points="245,270 265,270 255,288" fill="#334155"/>
+<line x1="745" y1="210" x2="745" y2="275" stroke="#334155" stroke-width="2"/>
+<polygon points="735,270 755,270 745,288" fill="#334155"/>
+<text x="275" y="250" font-size="16" fill="#0f172a">SHA-256</text>
+<text x="765" y="250" font-size="16" fill="#0f172a">SHA-256</text>
+<rect x="40" y="290" width="430" height="70" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="255" y="333" font-size="22" text-anchor="middle" font-family="monospace" fill="#0f172a">3075b8a58adde7e1…</text>
+<rect x="530" y="290" width="430" height="70" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="745" y="333" font-size="22" text-anchor="middle" font-family="monospace" fill="#0f172a">4977895f376a61f4…</text>
+<rect x="200" y="400" width="600" height="100" fill="#ede9fe" stroke="#334155" stroke-width="2"/>
+<text x="500" y="440" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">58 de 64 dígitos hexadecimales distintos</text>
+<text x="500" y="473" font-size="16" text-anchor="middle" fill="#0f172a">Una diferencia mínima del código se ve de inmediato en la huella.</text>
+<text x="500" y="540" font-size="16" text-anchor="middle" fill="#475569">Se muestran los primeros 16 dígitos de cada huella. Código sintético de la clase.</text>
+</svg>

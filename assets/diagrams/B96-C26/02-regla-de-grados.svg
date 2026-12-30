@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Regla para asignar el grado A, B, C o D a una afirmación</title>
+<desc>Diagrama de decisión con tres preguntas. Sin fuente o sin fecha: grado D. Fuente primaria verificada: grado A si la consulta es reciente y B si es antigua. Fuente secundaria reciente y sin contradicción: grado B. Cualquier otro caso: grado C.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cómo se asigna el grado</text>
+<rect x="40" y="70" width="330" height="80" rx="8" fill="#bfdbfe" stroke="#1e3a8a" stroke-width="2"/>
+<text x="205" y="104" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">1. ¿Hay fuente y fecha</text>
+<text x="205" y="130" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">de consulta?</text>
+<rect x="640" y="70" width="320" height="80" rx="8" fill="#fecaca" stroke="#991b1b" stroke-width="2"/>
+<text x="800" y="102" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">No: grado D</text>
+<text x="800" y="130" font-size="16" text-anchor="middle" fill="#0f172a">afirmación sin respaldo</text>
+<line x1="370" y1="110" x2="620" y2="110" stroke="#334155" stroke-width="3"/>
+<polygon points="640,110 620,101 620,119" fill="#334155"/>
+<line x1="205" y1="150" x2="205" y2="190" stroke="#334155" stroke-width="3"/>
+<polygon points="205,205 196,185 214,185" fill="#334155"/>
+<text x="225" y="182" font-size="16" fill="#334155">sí</text>
+<rect x="40" y="205" width="330" height="80" rx="8" fill="#bfdbfe" stroke="#1e3a8a" stroke-width="2"/>
+<text x="205" y="238" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">2. ¿Fuente primaria y</text>
+<text x="205" y="264" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">estado verificado?</text>
+<rect x="640" y="205" width="320" height="80" rx="8" fill="#bbf7d0" stroke="#166534" stroke-width="2"/>
+<text x="800" y="238" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Sí y reciente: A</text>
+<text x="800" y="266" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Sí y antigua: B</text>
+<line x1="370" y1="245" x2="620" y2="245" stroke="#334155" stroke-width="3"/>
+<polygon points="640,245 620,236 620,254" fill="#334155"/>
+<line x1="205" y1="285" x2="205" y2="325" stroke="#334155" stroke-width="3"/>
+<polygon points="205,340 196,320 214,320" fill="#334155"/>
+<text x="225" y="317" font-size="16" fill="#334155">no</text>
+<rect x="40" y="340" width="330" height="80" rx="8" fill="#bfdbfe" stroke="#1e3a8a" stroke-width="2"/>
+<text x="205" y="373" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">3. ¿Secundaria, reciente</text>
+<text x="205" y="399" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">y sin contradicción?</text>
+<rect x="640" y="340" width="320" height="80" rx="8" fill="#fde68a" stroke="#92400e" stroke-width="2"/>
+<text x="800" y="372" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Sí: grado B</text>
+<text x="800" y="400" font-size="16" text-anchor="middle" fill="#0f172a">orientativa, a verificar</text>
+<line x1="370" y1="380" x2="620" y2="380" stroke="#334155" stroke-width="3"/>
+<polygon points="640,380 620,371 620,389" fill="#334155"/>
+<line x1="205" y1="420" x2="205" y2="460" stroke="#334155" stroke-width="3"/>
+<polygon points="205,475 196,455 214,455" fill="#334155"/>
+<text x="225" y="452" font-size="16" fill="#334155">no</text>
+<rect x="40" y="475" width="330" height="60" rx="8" fill="#fed7aa" stroke="#9a3412" stroke-width="2"/>
+<text x="205" y="512" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Cualquier otro caso: C</text>
+<text x="640" y="500" font-size="16" fill="#334155">Los umbrales (365 días) son una</text>
+<text x="640" y="524" font-size="16" fill="#334155">decisión del equipo y se declaran.</text>
+</svg>

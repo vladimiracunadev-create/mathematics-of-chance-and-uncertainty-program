@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Error de calibración y puntuación de Brier por método</title>
+<desc>Dos paneles con tres barras cada uno: sin calibrar, calibración de Platt y calibración por histograma. El error de calibración esperado baja de 0,0872 a 0,0018 y 0,0025; la puntuación de Brier baja de 0,0466 a 0,0204 y 0,0205.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Calibrar corrige el error sin cambiar el orden</text>
+<text x="255" y="80" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Error de calibración esperado</text>
+<line x1="50" y1="400" x2="470" y2="400" stroke="#475569" stroke-width="2"/>
+<rect x="75" y="150" width="90" height="250" fill="#dc2626"/>
+<text x="120" y="140" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">0,0872</text>
+<text x="120" y="425" font-size="15" text-anchor="middle" fill="#0f172a">Sin calibrar</text>
+<rect x="185" y="395" width="90" height="5" fill="#16a34a"/>
+<text x="230" y="385" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">0,0018</text>
+<text x="230" y="425" font-size="15" text-anchor="middle" fill="#0f172a">Platt</text>
+<rect x="295" y="393" width="90" height="7" fill="#2563eb"/>
+<text x="340" y="383" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">0,0025</text>
+<text x="340" y="425" font-size="15" text-anchor="middle" fill="#0f172a">Histograma</text>
+<text x="745" y="80" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Puntuación de Brier</text>
+<line x1="530" y1="400" x2="950" y2="400" stroke="#475569" stroke-width="2"/>
+<rect x="555" y="150" width="90" height="250" fill="#dc2626"/>
+<text x="600" y="140" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">0,0466</text>
+<text x="600" y="425" font-size="15" text-anchor="middle" fill="#0f172a">Sin calibrar</text>
+<rect x="665" y="291" width="90" height="109" fill="#16a34a"/>
+<text x="710" y="281" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">0,0204</text>
+<text x="710" y="425" font-size="15" text-anchor="middle" fill="#0f172a">Platt</text>
+<rect x="775" y="290" width="90" height="110" fill="#2563eb"/>
+<text x="820" y="280" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">0,0205</text>
+<text x="820" y="425" font-size="15" text-anchor="middle" fill="#0f172a">Histograma</text>
+<rect x="100" y="455" width="800" height="75" rx="10" fill="#ffffff" stroke="#475569" stroke-width="2"/>
+<text x="500" y="486" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Menos es mejor en ambas medidas</text>
+<text x="500" y="513" font-size="15" text-anchor="middle" fill="#0f172a">Las dos calibraciones son monótonas: reordenan las probabilidades, no el orden de las alertas.</text>
+</svg>

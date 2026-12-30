@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Estadístico chi-cuadrado de dos generadores de bytes</title>
+<desc>Barras horizontales sobre una escala de 0 a 350. El generador Mersenne Twister da 245,7, cerca de la media esperada 255 y bajo el valor crítico 293,25. El generador congruencial de bits bajos da 0,0, muy lejos de la media: demasiado uniforme para ser aleatorio.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="44" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Pasar la prueba no basta: 0,0 también es sospechoso</text>
+<text x="500" y="76" font-size="16" text-anchor="middle" fill="#0f172a">51 200 bytes por generador; 255 grados de libertad</text>
+<line x1="150" y1="110" x2="150" y2="420" stroke="#0f172a" stroke-width="2"/>
+<line x1="150" y1="420" x2="900" y2="420" stroke="#0f172a" stroke-width="2"/>
+<text x="150" y="446" font-size="15" text-anchor="middle" fill="#0f172a">0</text>
+<text x="364" y="446" font-size="15" text-anchor="middle" fill="#0f172a">100</text>
+<text x="579" y="446" font-size="15" text-anchor="middle" fill="#0f172a">200</text>
+<text x="793" y="446" font-size="15" text-anchor="middle" fill="#0f172a">300</text>
+<line x1="364" y1="110" x2="364" y2="420" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="579" y1="110" x2="579" y2="420" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="793" y1="110" x2="793" y2="420" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="697" y1="110" x2="697" y2="420" stroke="#16a34a" stroke-width="3" stroke-dasharray="8 6"/>
+<text x="697" y="102" font-size="16" text-anchor="middle" fill="#166534" font-weight="bold">media esperada 255</text>
+<line x1="779" y1="130" x2="779" y2="420" stroke="#dc2626" stroke-width="3" stroke-dasharray="8 6"/>
+<text x="790" y="152" font-size="16" fill="#991b1b">crítico 293,25</text>
+<text x="140" y="205" font-size="18" text-anchor="end" fill="#0f172a" font-weight="bold">Mersenne</text>
+<text x="140" y="227" font-size="18" text-anchor="end" fill="#0f172a" font-weight="bold">Twister</text>
+<rect x="150" y="180" width="526" height="60" fill="#3b82f6" stroke="#1e3a8a" stroke-width="2"/>
+<text x="400" y="218" font-size="20" text-anchor="middle" fill="#ffffff" font-weight="bold">245,7</text>
+<text x="140" y="335" font-size="18" text-anchor="end" fill="#0f172a" font-weight="bold">Congruencial</text>
+<text x="140" y="357" font-size="18" text-anchor="end" fill="#0f172a" font-weight="bold">bits bajos</text>
+<rect x="150" y="310" width="4" height="60" fill="#ea580c"/>
+<text x="170" y="348" font-size="20" fill="#9a3412" font-weight="bold">0,0 con 256 valores exactamente repartidos</text>
+<text x="500" y="500" font-size="16" text-anchor="middle" fill="#0f172a">Un valor tan bajo indica periodicidad corta: la secuencia repite un ciclo de 256 valores.</text>
+<text x="500" y="528" font-size="16" text-anchor="middle" fill="#0f172a">Un cambio de generador exige mirar las dos colas de la prueba, no solo la superior.</text>
+</svg>

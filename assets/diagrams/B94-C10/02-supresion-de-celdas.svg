@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Supresión de celdas pequeñas y supresión complementaria</title>
+<desc>Dos tablas de recuentos por sucursal con umbral 5. A la izquierda, dos celdas pequeñas (3 y 2) se ocultan. A la derecha, solo una celda es pequeña (3); se oculta también la menor de las visibles (8) para que no se recupere restando del total.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Umbral k = 5: qué se publica y qué se oculta</text>
+<text x="250" y="85" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Caso A: dos celdas pequeñas</text>
+<rect x="40" y="105" width="420" height="44" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="140" y="134" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Sucursal</text>
+<text x="260" y="134" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Real</text>
+<text x="380" y="134" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Publicado</text>
+<rect x="40" y="149" width="420" height="44" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<text x="140" y="178" font-size="16" text-anchor="middle" fill="#0f172a">Norte</text>
+<text x="260" y="178" font-size="16" text-anchor="middle" fill="#0f172a">12</text>
+<text x="380" y="178" font-size="16" text-anchor="middle" fill="#0f172a">12</text>
+<rect x="40" y="193" width="420" height="44" fill="#fecaca" stroke="#334155" stroke-width="1.5"/>
+<text x="140" y="222" font-size="16" text-anchor="middle" fill="#0f172a">Centro</text>
+<text x="260" y="222" font-size="16" text-anchor="middle" fill="#0f172a">3</text>
+<text x="380" y="222" font-size="16" text-anchor="middle" fill="#b91c1c" font-weight="bold">oculto</text>
+<rect x="40" y="237" width="420" height="44" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<text x="140" y="266" font-size="16" text-anchor="middle" fill="#0f172a">Sur</text>
+<text x="260" y="266" font-size="16" text-anchor="middle" fill="#0f172a">25</text>
+<text x="380" y="266" font-size="16" text-anchor="middle" fill="#0f172a">25</text>
+<rect x="40" y="281" width="420" height="44" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<text x="140" y="310" font-size="16" text-anchor="middle" fill="#0f172a">Este</text>
+<text x="260" y="310" font-size="16" text-anchor="middle" fill="#0f172a">8</text>
+<text x="380" y="310" font-size="16" text-anchor="middle" fill="#0f172a">8</text>
+<rect x="40" y="325" width="420" height="44" fill="#fecaca" stroke="#334155" stroke-width="1.5"/>
+<text x="140" y="354" font-size="16" text-anchor="middle" fill="#0f172a">Oeste</text>
+<text x="260" y="354" font-size="16" text-anchor="middle" fill="#0f172a">2</text>
+<text x="380" y="354" font-size="16" text-anchor="middle" fill="#b91c1c" font-weight="bold">oculto</text>
+<text x="250" y="398" font-size="16" text-anchor="middle" fill="#0f172a">Total 50: lo oculto suma 5,</text>
+<text x="250" y="422" font-size="16" text-anchor="middle" fill="#0f172a">pero no se sabe cuánto es cada celda</text>
+<text x="750" y="85" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Caso B: una sola celda pequeña</text>
+<rect x="540" y="105" width="420" height="44" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="640" y="134" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Sucursal</text>
+<text x="760" y="134" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Real</text>
+<text x="880" y="134" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Publicado</text>
+<rect x="540" y="149" width="420" height="44" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<text x="640" y="178" font-size="16" text-anchor="middle" fill="#0f172a">Norte</text>
+<text x="760" y="178" font-size="16" text-anchor="middle" fill="#0f172a">12</text>
+<text x="880" y="178" font-size="16" text-anchor="middle" fill="#0f172a">12</text>
+<rect x="540" y="193" width="420" height="44" fill="#fecaca" stroke="#334155" stroke-width="1.5"/>
+<text x="640" y="222" font-size="16" text-anchor="middle" fill="#0f172a">Centro</text>
+<text x="760" y="222" font-size="16" text-anchor="middle" fill="#0f172a">3</text>
+<text x="880" y="222" font-size="16" text-anchor="middle" fill="#b91c1c" font-weight="bold">oculto</text>
+<rect x="540" y="237" width="420" height="44" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<text x="640" y="266" font-size="16" text-anchor="middle" fill="#0f172a">Sur</text>
+<text x="760" y="266" font-size="16" text-anchor="middle" fill="#0f172a">25</text>
+<text x="880" y="266" font-size="16" text-anchor="middle" fill="#0f172a">25</text>
+<rect x="540" y="281" width="420" height="44" fill="#fde68a" stroke="#334155" stroke-width="1.5"/>
+<text x="640" y="310" font-size="16" text-anchor="middle" fill="#0f172a">Este</text>
+<text x="760" y="310" font-size="16" text-anchor="middle" fill="#0f172a">8</text>
+<text x="880" y="310" font-size="16" text-anchor="middle" fill="#92400e" font-weight="bold">oculto (compl.)</text>
+<text x="750" y="398" font-size="16" text-anchor="middle" fill="#0f172a">Total 48: sin la celda complementaria,</text>
+<text x="750" y="422" font-size="16" text-anchor="middle" fill="#0f172a">48 − 12 − 25 − 8 revelaría el 3</text>
+<rect x="40" y="455" width="920" height="80" rx="8" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<text x="500" y="488" font-size="16" text-anchor="middle" fill="#0f172a">Con dos celdas ocultas solo se deduce su suma: 5 en el caso A y 11 en el caso B.</text>
+<text x="500" y="516" font-size="16" text-anchor="middle" fill="#0f172a">Es una protección parcial: tablas cruzadas o datos externos pueden recomponer lo oculto.</text>
+</svg>

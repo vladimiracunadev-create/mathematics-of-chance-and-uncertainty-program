@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Embudo de alertas por dispositivo nuevo en 200.000 inicios de sesión</title>
+<desc>De 200000 inicios de sesión, 200 son suplantaciones y 199800 son legítimos. La alerta salta en 160 suplantaciones y en 5994 inicios legítimos. De las 6154 alertas, solo 160 son verdaderas: una probabilidad de 0,026.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">De 200.000 inicios, 6.154 alertas, 160 verdaderas</text>
+<rect x="300" y="70" width="400" height="70" rx="10" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="500" y="100" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">200.000 inicios de sesión</text>
+<text x="500" y="126" font-size="15" text-anchor="middle" fill="#0f172a">tasa base de suplantación: 0,001</text>
+<rect x="60" y="200" width="300" height="80" rx="10" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="210" y="233" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">200 suplantaciones</text>
+<text x="210" y="260" font-size="15" text-anchor="middle" fill="#0f172a">la alerta salta en el 80 %</text>
+<rect x="540" y="200" width="400" height="80" rx="10" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="740" y="233" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">199.800 inicios legítimos</text>
+<text x="740" y="260" font-size="15" text-anchor="middle" fill="#0f172a">la alerta salta en el 3 %</text>
+<line x1="450" y1="140" x2="230" y2="198" stroke="#0f172a" stroke-width="2"/>
+<line x1="550" y1="140" x2="730" y2="198" stroke="#0f172a" stroke-width="2"/>
+<rect x="60" y="350" width="300" height="80" rx="10" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="210" y="383" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">160 alertas verdaderas</text>
+<text x="210" y="410" font-size="15" text-anchor="middle" fill="#0f172a">suplantaciones detectadas</text>
+<rect x="540" y="350" width="400" height="80" rx="10" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="740" y="383" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">5.994 alertas falsas</text>
+<text x="740" y="410" font-size="15" text-anchor="middle" fill="#0f172a">personas legítimas molestadas</text>
+<line x1="210" y1="282" x2="210" y2="348" stroke="#0f172a" stroke-width="2"/>
+<line x1="740" y1="282" x2="740" y2="348" stroke="#0f172a" stroke-width="2"/>
+<rect x="150" y="470" width="700" height="70" rx="10" fill="#ffffff" stroke="#475569" stroke-width="2"/>
+<text x="500" y="500" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Probabilidad de suplantación dada una alerta: 160 / 6.154 = 0,026</text>
+<text x="500" y="526" font-size="15" text-anchor="middle" fill="#475569">Con tasa base baja, casi toda alerta es falsa aunque la señal sea buena.</text>
+</svg>

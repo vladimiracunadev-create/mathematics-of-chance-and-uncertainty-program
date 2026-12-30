@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Orden de preguntas para resolver un choque entre dos normas</title>
+<desc>Diagrama de flujo con tres preguntas en cadena: primero la jerarquía, luego la especialidad y por último la fecha. Cada pregunta tiene una salida a la derecha con la norma ganadora y, si no decide, pasa a la siguiente.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Tres preguntas, siempre en este orden</text>
+<rect x="60" y="80" width="400" height="90" rx="8" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="260" y="120" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Dos normas dicen cosas</text>
+<text x="260" y="146" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">distintas sobre lo mismo</text>
+<line x1="260" y1="170" x2="260" y2="200" stroke="#334155" stroke-width="3"/>
+<polygon points="260,210 250,190 270,190" fill="#334155"/>
+<rect x="60" y="210" width="400" height="90" rx="8" fill="#bfdbfe" stroke="#1e3a8a" stroke-width="2"/>
+<text x="260" y="250" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">1. ¿Tienen distinto nivel?</text>
+<text x="260" y="276" font-size="16" text-anchor="middle" fill="#0f172a">(jerarquía)</text>
+<rect x="600" y="210" width="340" height="90" rx="8" fill="#bbf7d0" stroke="#166534" stroke-width="2"/>
+<text x="770" y="250" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Sí: gana la de nivel</text>
+<text x="770" y="276" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">más alto</text>
+<line x1="460" y1="255" x2="590" y2="255" stroke="#334155" stroke-width="3"/>
+<polygon points="600,255 580,245 580,265" fill="#334155"/>
+<text x="525" y="245" font-size="16" text-anchor="middle" fill="#334155">sí</text>
+<line x1="260" y1="300" x2="260" y2="330" stroke="#334155" stroke-width="3"/>
+<polygon points="260,340 250,320 270,320" fill="#334155"/>
+<text x="285" y="322" font-size="16" fill="#334155">no, igual nivel</text>
+<rect x="60" y="340" width="400" height="90" rx="8" fill="#bfdbfe" stroke="#1e3a8a" stroke-width="2"/>
+<text x="260" y="380" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">2. ¿Una es especial y otra general?</text>
+<text x="260" y="406" font-size="16" text-anchor="middle" fill="#0f172a">(especialidad)</text>
+<rect x="600" y="340" width="340" height="90" rx="8" fill="#bbf7d0" stroke="#166534" stroke-width="2"/>
+<text x="770" y="380" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Sí: gana la norma</text>
+<text x="770" y="406" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">especial</text>
+<line x1="460" y1="385" x2="590" y2="385" stroke="#334155" stroke-width="3"/>
+<polygon points="600,385 580,375 580,395" fill="#334155"/>
+<text x="525" y="375" font-size="16" text-anchor="middle" fill="#334155">sí</text>
+<line x1="260" y1="430" x2="260" y2="455" stroke="#334155" stroke-width="3"/>
+<polygon points="260,465 250,445 270,445" fill="#334155"/>
+<text x="285" y="452" font-size="16" fill="#334155">no, igual alcance</text>
+<rect x="60" y="465" width="400" height="75" rx="8" fill="#bfdbfe" stroke="#1e3a8a" stroke-width="2"/>
+<text x="260" y="500" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">3. ¿Cuál es posterior? (fecha)</text>
+<rect x="600" y="465" width="340" height="75" rx="8" fill="#bbf7d0" stroke="#166534" stroke-width="2"/>
+<text x="770" y="510" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Gana la más reciente</text>
+<line x1="460" y1="502" x2="590" y2="502" stroke="#334155" stroke-width="3"/>
+<polygon points="600,502 580,492 580,512" fill="#334155"/>
+</svg>

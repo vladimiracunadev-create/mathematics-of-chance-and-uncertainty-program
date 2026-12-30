@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Ficha de un caso de prueba completo</title>
+<desc>Ficha con los ocho campos de un caso de prueba repetible: identificador, requisito de origen, objetivo, datos de entrada, pasos, resultado esperado, criterio de decisión y evidencia a conservar, con el ejemplo sintético de la prueba de uniformidad.</desc>
+<rect width="1000" height="560" fill="#fbf8f1"/>
+<text x="500" y="44" font-size="24" font-weight="bold" text-anchor="middle" fill="#2a2a2a">Un caso de prueba que otra persona puede repetir</text>
+<rect x="40" y="70" width="920" height="440" rx="12" fill="#fff" stroke="#8a6d3b" stroke-width="3"/>
+<g fill="#efe6d2" stroke="#bbb" stroke-width="1.5">
+<rect x="60" y="90" width="230" height="44"/><rect x="60" y="144" width="230" height="44"/>
+<rect x="60" y="198" width="230" height="44"/><rect x="60" y="252" width="230" height="44"/>
+<rect x="60" y="306" width="230" height="44"/><rect x="60" y="360" width="230" height="44"/>
+<rect x="60" y="414" width="230" height="44"/><rect x="60" y="468" width="230" height="30"/>
+</g>
+<g font-size="17" font-weight="bold" fill="#2a2a2a">
+<text x="75" y="118">1. Identificador</text>
+<text x="75" y="172">2. Requisito de origen</text>
+<text x="75" y="226">3. Objetivo</text>
+<text x="75" y="280">4. Datos de entrada</text>
+<text x="75" y="334">5. Pasos</text>
+<text x="75" y="388">6. Resultado esperado</text>
+<text x="75" y="442">7. Criterio de decisión</text>
+<text x="75" y="490">8. Evidencia</text>
+</g>
+<g font-size="16" fill="#333">
+<text x="310" y="118">T1</text>
+<text x="310" y="172">R2: frecuencia de los diez resultados uniforme</text>
+<text x="310" y="226">Comprobar la uniformidad con un estadístico chi²</text>
+<text x="310" y="280">10.000 sorteos, semilla 7, versión del generador anotada</text>
+<text x="310" y="334">Generar, contar cada resultado, calcular el estadístico</text>
+<text x="310" y="388">Estadístico por debajo del umbral con 9 grados de libertad</text>
+<text x="310" y="442">Pasa si chi² es menor que 16,919; si no, falla</text>
+<text x="310" y="490">Registro con huella, fecha, ejecutor y valor obtenido</text>
+</g>
+</svg>

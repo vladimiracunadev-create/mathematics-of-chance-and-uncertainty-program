@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Precisión y sensibilidad según el umbral</title>
+<desc>Dos líneas sobre cinco umbrales, de 1,5 a 3,5. La sensibilidad baja de 0,84 a 0,16. La precisión sube de 0,06 a 0,77. Al endurecer el umbral se pierden casos reales y se ganan alertas más fiables.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Endurecer el umbral cambia un problema por otro</text>
+<line x1="120" y1="420" x2="940" y2="420" stroke="#334155" stroke-width="2"/>
+<line x1="120" y1="420" x2="120" y2="100" stroke="#334155" stroke-width="2"/>
+<text x="110" y="426" font-size="16" text-anchor="end" fill="#0f172a">0</text>
+<text x="110" y="266" font-size="16" text-anchor="end" fill="#0f172a">0,5</text>
+<text x="110" y="106" font-size="16" text-anchor="end" fill="#0f172a">1,0</text>
+<line x1="120" y1="260" x2="940" y2="260" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="6 6"/>
+<polyline points="180,150.8 360,198.7 540,260 720,321.3 900,369.2" fill="none" stroke="#2563eb" stroke-width="4"/>
+<polyline points="180,401 360,377.6 540,327.8 720,249 900,172.3" fill="none" stroke="#dc2626" stroke-width="4"/>
+<circle cx="180" cy="150.8" r="7" fill="#2563eb"/>
+<circle cx="360" cy="198.7" r="7" fill="#2563eb"/>
+<circle cx="540" cy="260" r="7" fill="#2563eb"/>
+<circle cx="720" cy="321.3" r="7" fill="#2563eb"/>
+<circle cx="900" cy="369.2" r="7" fill="#2563eb"/>
+<circle cx="180" cy="401" r="7" fill="#dc2626"/>
+<circle cx="360" cy="377.6" r="7" fill="#dc2626"/>
+<circle cx="540" cy="327.8" r="7" fill="#dc2626"/>
+<circle cx="720" cy="249" r="7" fill="#dc2626"/>
+<circle cx="900" cy="172.3" r="7" fill="#dc2626"/>
+<text x="180" y="448" font-size="16" text-anchor="middle" fill="#0f172a">1,5</text>
+<text x="360" y="448" font-size="16" text-anchor="middle" fill="#0f172a">2,0</text>
+<text x="540" y="448" font-size="16" text-anchor="middle" fill="#0f172a">2,5</text>
+<text x="720" y="448" font-size="16" text-anchor="middle" fill="#0f172a">3,0</text>
+<text x="900" y="448" font-size="16" text-anchor="middle" fill="#0f172a">3,5</text>
+<text x="530" y="475" font-size="16" text-anchor="middle" fill="#0f172a">Umbral de la puntuación</text>
+<text x="215" y="140" font-size="16" fill="#2563eb" font-weight="bold">Sensibilidad 0,84</text>
+<text x="700" y="360" font-size="16" fill="#2563eb" font-weight="bold">0,31 y 0,16</text>
+<text x="215" y="393" font-size="16" fill="#dc2626" font-weight="bold">Precisión 0,06</text>
+<text x="640" y="236" font-size="16" fill="#dc2626" font-weight="bold">0,53</text>
+<text x="720" y="150" font-size="16" fill="#dc2626" font-weight="bold">Precisión 0,77</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#475569">Prevalencia 0,5 %, separación 2,5 desviaciones: la precisión solo llega a 0,5 con umbrales que dejan pasar dos tercios de los casos.</text>
+</svg>

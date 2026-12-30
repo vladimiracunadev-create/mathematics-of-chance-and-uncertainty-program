@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Potencia de una prueba para detectar una moneda sesgada</title>
+<desc>Dos curvas de potencia frente al número de lanzamientos en escala logarítmica, de 100 a 100000. Para un sesgo de 0,51 la potencia es 0,055, 0,097, 0,516 y 1,000. Para un sesgo de 0,55 es 0,169, 0,887, 1,000 y 1,000.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">No detectar un sesgo no prueba que no exista</text>
+<line x1="150" y1="460" x2="900" y2="460" stroke="#0f172a" stroke-width="2"/>
+<line x1="150" y1="460" x2="150" y2="110" stroke="#0f172a" stroke-width="2"/>
+<text x="140" y="466" font-size="15" text-anchor="end" fill="#0f172a">0</text>
+<text x="140" y="290" font-size="15" text-anchor="end" fill="#0f172a">0,5</text>
+<text x="140" y="126" font-size="15" text-anchor="end" fill="#0f172a">1</text>
+<line x1="150" y1="120" x2="900" y2="120" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="150" y1="290" x2="900" y2="290" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="6 6"/>
+<text x="150" y="486" font-size="15" text-anchor="middle" fill="#0f172a">100</text>
+<text x="370" y="486" font-size="15" text-anchor="middle" fill="#0f172a">1000</text>
+<text x="590" y="486" font-size="15" text-anchor="middle" fill="#0f172a">10 000</text>
+<text x="810" y="486" font-size="15" text-anchor="middle" fill="#0f172a">100 000</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#0f172a">Número de lanzamientos de la moneda sintética (escala logarítmica)</text>
+<polyline points="150,441 370,427 590,285 810,120" fill="none" stroke="#b45309" stroke-width="4"/>
+<polyline points="150,402 370,158 590,120 810,120" fill="none" stroke="#1d4ed8" stroke-width="4"/>
+<circle cx="150" cy="441" r="6" fill="#b45309"/>
+<circle cx="370" cy="427" r="6" fill="#b45309"/>
+<circle cx="590" cy="285" r="6" fill="#b45309"/>
+<circle cx="810" cy="120" r="6" fill="#b45309"/>
+<circle cx="150" cy="402" r="6" fill="#1d4ed8"/>
+<circle cx="370" cy="158" r="6" fill="#1d4ed8"/>
+<circle cx="590" cy="120" r="6" fill="#1d4ed8"/>
+<circle cx="810" cy="120" r="6" fill="#1d4ed8"/>
+<text x="166" y="395" font-size="16" fill="#1d4ed8">0,169</text>
+<text x="385" y="150" font-size="16" fill="#1d4ed8">0,887</text>
+<text x="166" y="432" font-size="16" fill="#b45309">0,055</text>
+<text x="385" y="446" font-size="16" fill="#b45309">0,097</text>
+<text x="605" y="305" font-size="16" fill="#b45309">0,516</text>
+<rect x="640" y="340" width="250" height="84" rx="8" fill="#ffffff" stroke="#475569" stroke-width="2"/>
+<line x1="656" y1="366" x2="696" y2="366" stroke="#1d4ed8" stroke-width="4"/>
+<text x="706" y="372" font-size="16" fill="#0f172a">sesgo real 0,55</text>
+<line x1="656" y1="400" x2="696" y2="400" stroke="#b45309" stroke-width="4"/>
+<text x="706" y="406" font-size="16" fill="#0f172a">sesgo real 0,51</text>
+</svg>

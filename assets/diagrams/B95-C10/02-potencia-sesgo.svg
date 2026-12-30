@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Potencia de una prueba de frecuencia frente a sesgos pequeños</title>
+<desc>Barras con la fracción de simulaciones en que la prueba de frecuencia rechaza el generador al nivel 0,01. Con p igual a 0,50 y mil bits rechaza 0,0085. Con 0,51 rechaza 0,0330, con 0,52 rechaza 0,1085 y con 0,55 rechaza 0,7435. Con 0,51 y diez mil bits rechaza 0,2950.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="23" text-anchor="middle" fill="#0f172a" font-weight="bold">Una prueba finita deja pasar sesgos pequeños</text>
+<line x1="100" y1="450" x2="940" y2="450" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="90" x2="100" y2="450" stroke="#334155" stroke-width="2"/>
+<text x="92" y="456" font-size="14" text-anchor="end" fill="#0f172a">0</text>
+<text x="92" y="96" font-size="14" text-anchor="end" fill="#0f172a">1</text>
+<line x1="100" y1="90" x2="940" y2="90" stroke="#cbd5e1"/>
+<rect x="130" y="447" width="110" height="3" fill="#94a3b8" stroke="#334155"/>
+<text x="185" y="437" font-size="18" text-anchor="middle" fill="#0f172a">0,0085</text>
+<text x="185" y="478" font-size="16" text-anchor="middle" fill="#0f172a">p = 0,50</text>
+<text x="185" y="498" font-size="16" text-anchor="middle" fill="#0f172a">n = 1000</text>
+<rect x="270" y="438" width="110" height="12" fill="#fbbf24" stroke="#334155"/>
+<text x="325" y="428" font-size="18" text-anchor="middle" fill="#0f172a">0,0330</text>
+<text x="325" y="478" font-size="16" text-anchor="middle" fill="#0f172a">p = 0,51</text>
+<text x="325" y="498" font-size="16" text-anchor="middle" fill="#0f172a">n = 1000</text>
+<rect x="410" y="411" width="110" height="39" fill="#fbbf24" stroke="#334155"/>
+<text x="465" y="401" font-size="18" text-anchor="middle" fill="#0f172a">0,1085</text>
+<text x="465" y="478" font-size="16" text-anchor="middle" fill="#0f172a">p = 0,52</text>
+<text x="465" y="498" font-size="16" text-anchor="middle" fill="#0f172a">n = 1000</text>
+<rect x="550" y="182" width="110" height="268" fill="#fbbf24" stroke="#334155"/>
+<text x="605" y="172" font-size="18" text-anchor="middle" fill="#0f172a">0,7435</text>
+<text x="605" y="478" font-size="16" text-anchor="middle" fill="#0f172a">p = 0,55</text>
+<text x="605" y="498" font-size="16" text-anchor="middle" fill="#0f172a">n = 1000</text>
+<rect x="760" y="344" width="110" height="106" fill="#38bdf8" stroke="#334155"/>
+<text x="815" y="334" font-size="18" text-anchor="middle" fill="#0f172a">0,2950</text>
+<text x="815" y="478" font-size="16" text-anchor="middle" fill="#0f172a">p = 0,51</text>
+<text x="815" y="498" font-size="16" text-anchor="middle" fill="#0f172a">n = 10000</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#475569">Altura = fracción de simulaciones en que la prueba rechaza (nivel 0,01). La barra gris es la falsa alarma.</text>
+</svg>
