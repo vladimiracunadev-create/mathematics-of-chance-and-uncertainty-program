@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Atención de «ladraba» sobre tres palabras</title>
+<desc>A la izquierda, tres palabras con sus vectores de valor. En el centro, los pesos de atención que «ladraba» reparte: 0,0911 para «el», 0,5339 para «perro» y 0,3749 para «ladraba». A la derecha, la salida mezclada (1,9089; 1,6302).</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">«ladraba» reparte su atención y mezcla valores</text>
+<text x="170" y="100" font-size="18" text-anchor="middle" fill="#475569">Palabra y valor v</text>
+<text x="540" y="100" font-size="18" text-anchor="middle" fill="#475569">Peso de atención (suma 1)</text>
+<text x="880" y="100" font-size="18" text-anchor="middle" fill="#475569">Salida</text>
+<rect x="40" y="130" width="260" height="90" rx="8" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="170" y="165" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">el</text>
+<text x="170" y="200" font-size="18" text-anchor="middle" fill="#0f172a">v = (1; 0)</text>
+<rect x="40" y="260" width="260" height="90" rx="8" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="170" y="295" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">perro</text>
+<text x="170" y="330" font-size="18" text-anchor="middle" fill="#0f172a">v = (2; 2)</text>
+<rect x="40" y="390" width="260" height="90" rx="8" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="170" y="425" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">ladraba</text>
+<text x="170" y="460" font-size="18" text-anchor="middle" fill="#0f172a">v = (2; 1,5)</text>
+<rect x="380" y="150" width="46" height="50" fill="#f97316" stroke="#334155" stroke-width="2"/>
+<rect x="380" y="280" width="256" height="50" fill="#f97316" stroke="#334155" stroke-width="2"/>
+<rect x="380" y="410" width="180" height="50" fill="#f97316" stroke="#334155" stroke-width="2"/>
+<text x="446" y="183" font-size="20" fill="#0f172a" font-weight="bold">0,0911</text>
+<text x="656" y="313" font-size="20" fill="#0f172a" font-weight="bold">0,5339</text>
+<text x="580" y="443" font-size="20" fill="#0f172a" font-weight="bold">0,3749</text>
+<line x1="300" y1="175" x2="380" y2="175" stroke="#64748b" stroke-width="2"/>
+<line x1="300" y1="305" x2="380" y2="305" stroke="#64748b" stroke-width="2"/>
+<line x1="300" y1="435" x2="380" y2="435" stroke="#64748b" stroke-width="2"/>
+<line x1="760" y1="270" x2="780" y2="270" stroke="#64748b" stroke-width="2"/>
+<rect x="780" y="190" width="200" height="160" rx="8" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="880" y="235" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">salida de ladraba</text>
+<text x="880" y="275" font-size="20" text-anchor="middle" fill="#0f172a">(1,9089;</text>
+<text x="880" y="305" font-size="20" text-anchor="middle" fill="#0f172a">1,6302)</text>
+<text x="880" y="335" font-size="16" text-anchor="middle" fill="#475569">suma de peso x valor</text>
+<text x="500" y="525" font-size="16" text-anchor="middle" fill="#475569">Puntajes escalados: 0,3536; 2,1213 y 1,7678; después softmax</text>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>El XOR en el plano: una recta no basta, dos rectas sí</title>
+<desc>Dos cuadrados con los puntos (0,0) y (1,1) de la clase 0 y (0,1) y (1,0) de la clase 1. A la izquierda una sola recta deja siempre un punto mal clasificado. A la derecha dos rectas paralelas forman una franja que contiene los puntos de la clase 1.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Por qué hace falta una capa oculta</text>
+<text x="250" y="100" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Una neurona: una recta</text>
+<text x="730" y="100" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Dos neuronas ocultas: una franja</text>
+<rect x="100" y="140" width="300" height="300" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<rect x="580" y="140" width="300" height="300" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<rect x="600" y="147" width="0" height="0" fill="none"/>
+<polygon points="590,277 743,433 873,303 717,147" fill="#fde68a" fill-opacity="0.45" stroke="none"/>
+<line x1="100" y1="330" x2="400" y2="250" stroke="#b91c1c" stroke-width="3"/>
+<line x1="587" y1="277" x2="743" y2="433" stroke="#15803d" stroke-width="3"/>
+<line x1="717" y1="147" x2="873" y2="303" stroke="#15803d" stroke-width="3"/>
+<circle cx="120" cy="420" r="16" fill="#38bdf8" stroke="#0f172a" stroke-width="2"/>
+<circle cx="380" cy="160" r="16" fill="#38bdf8" stroke="#0f172a" stroke-width="2"/>
+<rect x="104" y="144" width="32" height="32" fill="#f97316" stroke="#0f172a" stroke-width="2"/>
+<rect x="364" y="404" width="32" height="32" fill="#f97316" stroke="#0f172a" stroke-width="2"/>
+<circle cx="600" cy="420" r="16" fill="#38bdf8" stroke="#0f172a" stroke-width="2"/>
+<circle cx="860" cy="160" r="16" fill="#38bdf8" stroke="#0f172a" stroke-width="2"/>
+<rect x="584" y="144" width="32" height="32" fill="#f97316" stroke="#0f172a" stroke-width="2"/>
+<rect x="844" y="404" width="32" height="32" fill="#f97316" stroke="#0f172a" stroke-width="2"/>
+<text x="250" y="475" font-size="16" text-anchor="middle" fill="#b91c1c">Siempre queda algún punto del lado equivocado</text>
+<text x="730" y="475" font-size="16" text-anchor="middle" fill="#15803d">La capa de salida decide: dentro de la franja = 1</text>
+<circle cx="200" cy="520" r="12" fill="#38bdf8" stroke="#0f172a" stroke-width="2"/>
+<text x="224" y="526" font-size="16" fill="#0f172a">Clase 0: (0,0) y (1,1)</text>
+<rect x="520" y="508" width="24" height="24" fill="#f97316" stroke="#0f172a" stroke-width="2"/>
+<text x="554" y="526" font-size="16" fill="#0f172a">Clase 1: (0,1) y (1,0)</text>
+</svg>

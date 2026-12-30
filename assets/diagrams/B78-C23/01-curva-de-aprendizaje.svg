@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+
+<title>Error en la tarea objetivo según los datos disponibles: tarea cercana</title>
+<desc>Curvas del error de prueba para tres estrategias: usar solo el modelo de la fuente (alrededor de 1,7), entrenar desde cero con pocos datos (de 11,9 con 5 ejemplos a 1,04 con 160) y ajuste fino hacia la fuente (1,69 con 5 ejemplos y 1,04 con 160). El ajuste fino gana sobre todo con pocos datos.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La transferencia rinde cuando faltan datos propios</text>
+<line x1="110" y1="470" x2="930" y2="470" stroke="#334155" stroke-width="2"/>
+<line x1="110" y1="90" x2="110" y2="470" stroke="#334155" stroke-width="2"/>
+<line x1="110" y1="470.0" x2="930" y2="470.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="100" y="475.0" font-size="16" text-anchor="end" fill="#0f172a">0</text>
+<line x1="110" y1="406.7" x2="930" y2="406.7" stroke="#e2e8f0" stroke-width="1"/>
+<text x="100" y="411.7" font-size="16" text-anchor="end" fill="#0f172a">1</text>
+<line x1="110" y1="343.3" x2="930" y2="343.3" stroke="#e2e8f0" stroke-width="1"/>
+<text x="100" y="348.3" font-size="16" text-anchor="end" fill="#0f172a">2</text>
+<line x1="110" y1="280.0" x2="930" y2="280.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="100" y="285.0" font-size="16" text-anchor="end" fill="#0f172a">3</text>
+<line x1="110" y1="216.7" x2="930" y2="216.7" stroke="#e2e8f0" stroke-width="1"/>
+<text x="100" y="221.7" font-size="16" text-anchor="end" fill="#0f172a">4</text>
+<line x1="110" y1="153.3" x2="930" y2="153.3" stroke="#e2e8f0" stroke-width="1"/>
+<text x="100" y="158.3" font-size="16" text-anchor="end" fill="#0f172a">5</text>
+<line x1="110" y1="90.0" x2="930" y2="90.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="100" y="95.0" font-size="16" text-anchor="end" fill="#0f172a">6+</text>
+<text x="110.0" y="494" font-size="16" text-anchor="middle" fill="#0f172a">5</text>
+<text x="274.0" y="494" font-size="16" text-anchor="middle" fill="#0f172a">10</text>
+<text x="438.0" y="494" font-size="16" text-anchor="middle" fill="#0f172a">20</text>
+<text x="602.0" y="494" font-size="16" text-anchor="middle" fill="#0f172a">40</text>
+<text x="766.0" y="494" font-size="16" text-anchor="middle" fill="#0f172a">80</text>
+<text x="930.0" y="494" font-size="16" text-anchor="middle" fill="#0f172a">160</text>
+<polyline points="110.0,366.1 274.0,359.5 438.0,358.5 602.0,359.8 766.0,364.0 930.0,365.9" fill="none" stroke="#94a3b8" stroke-width="4" stroke-dasharray="10 6"/><circle cx="110.0" cy="366.1" r="6" fill="#94a3b8"/><circle cx="274.0" cy="359.5" r="6" fill="#94a3b8"/><circle cx="438.0" cy="358.5" r="6" fill="#94a3b8"/><circle cx="602.0" cy="359.8" r="6" fill="#94a3b8"/><circle cx="766.0" cy="364.0" r="6" fill="#94a3b8"/><circle cx="930.0" cy="365.9" r="6" fill="#94a3b8"/>
+<polyline points="110.0,90.0 274.0,170.5 438.0,360.6 602.0,389.8 766.0,399.4 930.0,403.9" fill="none" stroke="#dc2626" stroke-width="4" /><circle cx="110.0" cy="90.0" r="6" fill="#dc2626"/><circle cx="274.0" cy="170.5" r="6" fill="#dc2626"/><circle cx="438.0" cy="360.6" r="6" fill="#dc2626"/><circle cx="602.0" cy="389.8" r="6" fill="#dc2626"/><circle cx="766.0" cy="399.4" r="6" fill="#dc2626"/><circle cx="930.0" cy="403.9" r="6" fill="#dc2626"/>
+<polyline points="110.0,363.1 274.0,363.9 438.0,374.2 602.0,389.7 766.0,399.4 930.0,404.1" fill="none" stroke="#16a34a" stroke-width="4" /><circle cx="110.0" cy="363.1" r="6" fill="#16a34a"/><circle cx="274.0" cy="363.9" r="6" fill="#16a34a"/><circle cx="438.0" cy="374.2" r="6" fill="#16a34a"/><circle cx="602.0" cy="389.7" r="6" fill="#16a34a"/><circle cx="766.0" cy="399.4" r="6" fill="#16a34a"/><circle cx="930.0" cy="404.1" r="6" fill="#16a34a"/>
+<text x="330" y="112" font-size="16" fill="#dc2626" font-weight="bold">desde cero (11,9 con 5 ejemplos, fuera de escala)</text>
+<text x="288.0" y="166.5" font-size="16" fill="#dc2626">4,7</text>
+<text x="736.0" y="348.3" font-size="16" fill="#64748b" font-weight="bold">solo la fuente: 1,7</text>
+<text x="602.0" y="424.0" font-size="16" fill="#16a34a" font-weight="bold">ajuste fino</text>
+<text x="520" y="520" font-size="18" text-anchor="middle" fill="#0f172a">Número de ejemplos del dominio objetivo (escala logarítmica); el ruido irreducible vale 1</text>
+<text x="30" y="280" font-size="16" fill="#0f172a" transform="rotate(-90 30 280)" text-anchor="middle">Error cuadrático medio</text>
+</svg>

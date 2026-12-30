@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Rejilla de 9 puntos frente a 9 puntos aleatorios</title>
+<desc>Dos cuadrados con nueve puntos cada uno. A la izquierda, una rejilla de tres por tres que explora solo tres valores del eje horizontal. A la derecha, nueve puntos aleatorios que exploran nueve valores. Una banda vertical marca la zona de calidad alta alrededor de x = 0,62, y la calidad depende solo del eje horizontal.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Solo importa el eje x: ¿cuántos valores distintos de x se prueban?</text>
+<text x="260" y="85" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Rejilla: 3 valores de x</text>
+<text x="720" y="85" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Aleatoria: 9 valores de x</text>
+<rect x="80" y="110" width="360" height="360" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<rect x="285" y="110" width="36" height="360" fill="#bbf7d0" fill-opacity="0.8"/>
+<g fill="#2563eb" stroke="#0f172a" stroke-width="2">
+<circle cx="116" cy="434" r="9"/><circle cx="116" cy="290" r="9"/><circle cx="116" cy="146" r="9"/>
+<circle cx="260" cy="434" r="9"/><circle cx="260" cy="290" r="9"/><circle cx="260" cy="146" r="9"/>
+<circle cx="404" cy="434" r="9"/><circle cx="404" cy="290" r="9"/><circle cx="404" cy="146" r="9"/>
+</g>
+<rect x="540" y="110" width="360" height="360" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<rect x="745" y="110" width="36" height="360" fill="#bbf7d0" fill-opacity="0.8"/>
+<g fill="#f97316" stroke="#0f172a" stroke-width="2">
+<circle cx="558" cy="238" r="9"/><circle cx="605" cy="418" r="9"/><circle cx="652" cy="166" r="9"/>
+<circle cx="699" cy="328" r="9"/><circle cx="749" cy="382" r="9"/><circle cx="788" cy="202" r="9"/>
+<circle cx="817" cy="454" r="9"/><circle cx="857" cy="274" r="9"/><circle cx="882" cy="310" r="9"/>
+</g>
+<text x="260" y="500" font-size="16" text-anchor="middle" fill="#0f172a">Mejor calidad alcanzada: 0,2369</text>
+<text x="720" y="500" font-size="16" text-anchor="middle" fill="#0f172a">Mejor calidad media (2000 repeticiones): 0,7572</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#475569">Banda verde: zona de calidad alta, alrededor de x = 0,62. El eje vertical no influye en la calidad</text>
+</svg>

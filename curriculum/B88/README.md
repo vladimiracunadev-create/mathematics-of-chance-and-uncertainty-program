@@ -3,9 +3,9 @@
 
 # 📘 Bloque 88 — Optimización cuántica
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 1882 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 1910 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-1882-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-1910-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -108,33 +108,33 @@ El mensaje de la figura es una regla de higiene. La conclusión que puedas escri
 <!-- clases:inicio -->
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
-| [B88-C01 — QUBO](B88-C01.md) | 📝 ficha (por desarrollar) | B31, B32, B86 |
-| [B88-C02 — Ising](B88-C02.md) | 📝 ficha (por desarrollar) | B31, B32, B86 |
-| [B88-C03 — QAOA](B88-C03.md) | 📝 ficha (por desarrollar) | B31, B32, B86 |
-| [B88-C04 — Annealing](B88-C04.md) | 📝 ficha (por desarrollar) | B31, B32, B86 |
-| [B88-C05 — VQE](B88-C05.md) | 📝 ficha (por desarrollar) | B31, B32, B86 |
-| [B88-C06 — Optimizadores híbridos](B88-C06.md) | 📝 ficha (por desarrollar) | B31, B32, B86 |
-| [B88-C07 — Restricciones](B88-C07.md) | 📝 ficha (por desarrollar) | B31, B32, B86 |
-| [B88-C08 — Comparación clásica](B88-C08.md) | 📝 ficha (por desarrollar) | B31, B32, B86 |
-| [B88-C09 — Escalabilidad](B88-C09.md) | 📝 ficha (por desarrollar) | B31, B32, B86 |
-| [B88-C10 — Ventaja cuántica](B88-C10.md) | 📝 ficha (por desarrollar) | B31, B32, B86 |
-| [B88-C11 — Transformación de problemas binarios a QUBO](B88-C11.md) | 📝 ficha (por desarrollar) | B31, B32, B86 |
-| [B88-C12 — Hamiltonianos Ising](B88-C12.md) | 📝 ficha (por desarrollar) | B31, B32, B86 |
-| [B88-C13 — Penalizaciones y factibilidad](B88-C13.md) | 📝 ficha (por desarrollar) | B31, B32, B86 |
-| [B88-C14 — Mapeo de restricciones](B88-C14.md) | 📝 ficha (por desarrollar) | B31, B32, B86 |
-| [B88-C15 — QAOA y circuitos alternantes](B88-C15.md) | 📝 ficha (por desarrollar) | B31, B32, B86 |
-| [B88-C16 — Parámetros y optimización clásica](B88-C16.md) | 📝 ficha (por desarrollar) | B31, B32, B86 |
-| [B88-C17 — Annealing cuántico y modelos físicos](B88-C17.md) | 📝 ficha (por desarrollar) | B31, B32, B86 |
+| [B88-C01 — QUBO](B88-C01.md) | ✅ desarrollada | B31, B32, B86 |
+| [B88-C02 — Ising](B88-C02.md) | ✅ desarrollada | B31, B32, B86 |
+| [B88-C03 — QAOA](B88-C03.md) | ✅ desarrollada | B31, B32, B86 |
+| [B88-C04 — Annealing](B88-C04.md) | ✅ desarrollada | B31, B32, B86 |
+| [B88-C05 — VQE](B88-C05.md) | ✅ desarrollada | B31, B32, B86 |
+| [B88-C06 — Optimizadores híbridos](B88-C06.md) | ✅ desarrollada | B31, B32, B86 |
+| [B88-C07 — Restricciones](B88-C07.md) | ✅ desarrollada | B31, B32, B86 |
+| [B88-C08 — Comparación clásica](B88-C08.md) | ✅ desarrollada | B31, B32, B86 |
+| [B88-C09 — Escalabilidad](B88-C09.md) | ✅ desarrollada | B31, B32, B86 |
+| [B88-C10 — Ventaja cuántica](B88-C10.md) | ✅ desarrollada | B31, B32, B86 |
+| [B88-C11 — Transformación de problemas binarios a QUBO](B88-C11.md) | ✅ desarrollada | B31, B32, B86 |
+| [B88-C12 — Hamiltonianos Ising](B88-C12.md) | ✅ desarrollada | B31, B32, B86 |
+| [B88-C13 — Penalizaciones y factibilidad](B88-C13.md) | ✅ desarrollada | B31, B32, B86 |
+| [B88-C14 — Mapeo de restricciones](B88-C14.md) | ✅ desarrollada | B31, B32, B86 |
+| [B88-C15 — QAOA y circuitos alternantes](B88-C15.md) | ✅ desarrollada | B31, B32, B86 |
+| [B88-C16 — Parámetros y optimización clásica](B88-C16.md) | ✅ desarrollada | B31, B32, B86 |
+| [B88-C17 — Annealing cuántico y modelos físicos](B88-C17.md) | ✅ desarrollada | B31, B32, B86 |
 | [B88-C18 — VQE y principio variacional](B88-C18.md) | 📝 ficha (por desarrollar) | B31, B32, B86 |
-| [B88-C19 — Embedding y conectividad](B88-C19.md) | 📝 ficha (por desarrollar) | B31, B32, B86 |
+| [B88-C19 — Embedding y conectividad](B88-C19.md) | ✅ desarrollada | B31, B32, B86 |
 | [B88-C20 — Ruido y muestreo de soluciones](B88-C20.md) | 📝 ficha (por desarrollar) | B31, B32, B86 |
 | [B88-C21 — Brecha de optimalidad](B88-C21.md) | 📝 ficha (por desarrollar) | B31, B32, B86 |
-| [B88-C22 — Comparación con CP-SAT](B88-C22.md) | 📝 ficha (por desarrollar) | B31, B32, B86 |
-| [B88-C23 — Comparación con heurísticas clásicas](B88-C23.md) | 📝 ficha (por desarrollar) | B31, B32, B86 |
-| [B88-C24 — Costo total de ejecución](B88-C24.md) | 📝 ficha (por desarrollar) | B31, B32, B86 |
-| [B88-C25 — Benchmarks escalables](B88-C25.md) | 📝 ficha (por desarrollar) | B31, B32, B86 |
-| [B88-C26 — Validación de soluciones](B88-C26.md) | 📝 ficha (por desarrollar) | B31, B32, B86 |
-| [B88-C27 — No prometer ventaja cuántica sin evidencia](B88-C27.md) | 📝 ficha (por desarrollar) | B31, B32, B86 |
+| [B88-C22 — Comparación con CP-SAT](B88-C22.md) | ✅ desarrollada | B31, B32, B86 |
+| [B88-C23 — Comparación con heurísticas clásicas](B88-C23.md) | ✅ desarrollada | B31, B32, B86 |
+| [B88-C24 — Costo total de ejecución](B88-C24.md) | ✅ desarrollada | B31, B32, B86 |
+| [B88-C25 — Benchmarks escalables](B88-C25.md) | ✅ desarrollada | B31, B32, B86 |
+| [B88-C26 — Validación de soluciones](B88-C26.md) | ✅ desarrollada | B31, B32, B86 |
+| [B88-C27 — No prometer ventaja cuántica sin evidencia](B88-C27.md) | ✅ desarrollada | B31, B32, B86 |
 <!-- clases:fin -->
 
 ## Clase por clase

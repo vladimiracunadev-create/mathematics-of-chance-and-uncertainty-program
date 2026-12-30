@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cuatro pasos del cálculo de atención para la tercera palabra</title>
+<desc>La consulta de la tercera palabra, (1,1), se compara con las tres claves y da puntajes 1, 1 y 2. Se dividen entre la raíz de 2 y dan 0,71, 0,71 y 1,41. El softmax los convierte en pesos 0,2483, 0,2483 y 0,5035. Los pesos mezclan los tres valores y dan la salida (1,7587; 2,0070).</desc>
+<defs><marker id="f" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Atención de la palabra 3 en cuatro pasos</text>
+<rect x="20" y="90" width="200" height="300" rx="14" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="120" y="125" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">1. Comparar</text>
+<text x="120" y="160" font-size="18" text-anchor="middle" fill="#0f172a">consulta (1, 1)</text>
+<text x="120" y="200" font-size="18" text-anchor="middle" fill="#0f172a">con clave 1: 1</text>
+<text x="120" y="235" font-size="18" text-anchor="middle" fill="#0f172a">con clave 2: 1</text>
+<text x="120" y="270" font-size="18" text-anchor="middle" fill="#0f172a">con clave 3: 2</text>
+<text x="120" y="330" font-size="16" text-anchor="middle" fill="#475569">producto escalar</text>
+<rect x="270" y="90" width="200" height="300" rx="14" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="370" y="125" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">2. Escalar</text>
+<text x="370" y="160" font-size="18" text-anchor="middle" fill="#0f172a">dividir entre √2</text>
+<text x="370" y="200" font-size="18" text-anchor="middle" fill="#0f172a">0,7071</text>
+<text x="370" y="235" font-size="18" text-anchor="middle" fill="#0f172a">0,7071</text>
+<text x="370" y="270" font-size="18" text-anchor="middle" fill="#0f172a">1,4142</text>
+<text x="370" y="330" font-size="16" text-anchor="middle" fill="#475569">d = 2</text>
+<rect x="520" y="90" width="200" height="300" rx="14" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="620" y="125" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">3. Softmax</text>
+<text x="620" y="160" font-size="18" text-anchor="middle" fill="#0f172a">pesos que suman 1</text>
+<text x="620" y="200" font-size="18" text-anchor="middle" fill="#0f172a">0,2483</text>
+<text x="620" y="235" font-size="18" text-anchor="middle" fill="#0f172a">0,2483</text>
+<text x="620" y="270" font-size="18" text-anchor="middle" fill="#0f172a">0,5035</text>
+<text x="620" y="330" font-size="16" text-anchor="middle" fill="#475569">suma = 1,0001</text>
+<rect x="770" y="90" width="210" height="300" rx="14" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="875" y="125" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">4. Mezclar</text>
+<text x="875" y="160" font-size="18" text-anchor="middle" fill="#0f172a">suma de valores</text>
+<text x="875" y="200" font-size="18" text-anchor="middle" fill="#0f172a">pesada por los pesos</text>
+<text x="875" y="250" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">salida:</text>
+<text x="875" y="285" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">(1,7587; 2,0070)</text>
+<g stroke="#334155" stroke-width="2.5" fill="none" marker-end="url(#f)">
+<line x1="222" y1="240" x2="266" y2="240"/>
+<line x1="472" y1="240" x2="516" y2="240"/>
+<line x1="722" y1="240" x2="766" y2="240"/>
+</g>
+<text x="500" y="440" font-size="18" text-anchor="middle" fill="#0f172a">Valores: v1 = (1, 0), v2 = (0, 2), v3 = (3, 3). La palabra 3 pone más de la mitad del peso sobre sí misma.</text>
+<text x="500" y="480" font-size="18" text-anchor="middle" fill="#475569">Comparar, escalar, normalizar, mezclar: la misma receta se repite para cada palabra</text>
+</svg>

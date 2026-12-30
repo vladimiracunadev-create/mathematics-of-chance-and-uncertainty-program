@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Alarma CUSUM sobre el error diario</title>
+<desc>Dos gráficos apilados. Arriba, el error cuadrático diario es bajo hasta el día 60 y salta después. Abajo, la suma acumulada CUSUM permanece en cero y cruza el umbral 15 en el día 60, donde suena la alarma.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Vigilar el error: la suma acumulada delata el cambio</text>
+<text x="80" y="76" font-size="18" fill="#0f172a" font-weight="bold">Error cuadrático diario (esquema)</text>
+<line x1="80" y1="250" x2="940" y2="250" stroke="#334155" stroke-width="2"/>
+<line x1="80" y1="90" x2="80" y2="250" stroke="#334155" stroke-width="2"/>
+<polyline points="80,235 120,228 160,238 200,230 240,236 280,226 320,234 360,229 400,237 440,231 480,233 505,232 520,150 560,118 600,170 640,105 680,140 720,112 760,150 800,125 840,160 880,120 920,140" fill="none" stroke="#0369a1" stroke-width="3"/>
+<line x1="80" y1="232" x2="940" y2="232" stroke="#15803d" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="940" y="224" font-size="16" text-anchor="end" fill="#15803d">error base 1,431</text>
+<line x1="510" y1="90" x2="510" y2="250" stroke="#b45309" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="500" y="110" font-size="16" text-anchor="end" fill="#b45309">el mundo cambia: día 60</text>
+<text x="80" y="330" font-size="18" fill="#0f172a" font-weight="bold">Suma acumulada CUSUM (esquema)</text>
+<line x1="80" y1="500" x2="940" y2="500" stroke="#334155" stroke-width="2"/>
+<line x1="80" y1="345" x2="80" y2="500" stroke="#334155" stroke-width="2"/>
+<polyline points="80,500 120,498 160,500 200,497 240,500 280,498 320,500 360,499 400,500 440,498 480,500 510,500 530,440 560,400 600,375 640,360 680,350 720,345 760,342 800,340 840,340 880,340 920,340" fill="none" stroke="#7c3aed" stroke-width="3"/>
+<line x1="80" y1="400" x2="940" y2="400" stroke="#dc2626" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="940" y="392" font-size="16" text-anchor="end" fill="#dc2626">umbral 15</text>
+<circle cx="560" cy="400" r="8" fill="#dc2626"/>
+<text x="574" y="430" font-size="16" text-anchor="start" fill="#dc2626">alarma</text>
+<text x="500" y="540" font-size="16" text-anchor="middle" fill="#475569">Eje horizontal: días 0 a 119. La alarma real del laboratorio saltó en el día 60.</text>
+</svg>

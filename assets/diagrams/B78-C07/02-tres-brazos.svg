@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Exactitud de los tres brazos según el parecido de las tareas y los datos de ajuste</title>
+<desc>Seis grupos de tres barras: sin ajustar, ajustado y desde cero. Parecido 0,95 con 10 ejemplos: 0,86; 0,85; 0,74. Con 100: 0,87; 0,90; 0,88. Parecido 0,5 con 10: 0,69; 0,78; 0,75. Con 100: 0,63; 0,86; 0,87. Parecido menos 0,8 con 10: 0,22; 0,55; 0,72. Con 100: 0,22; 0,83; 0,87.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La transferencia ayuda con tareas parecidas y pocos datos</text>
+<rect x="150" y="60" width="22" height="22" fill="#94a3b8" stroke="#334155" stroke-width="2"/>
+<text x="180" y="78" font-size="16" fill="#0f172a">Sin ajustar</text>
+<rect x="340" y="60" width="22" height="22" fill="#f97316" stroke="#334155" stroke-width="2"/>
+<text x="370" y="78" font-size="16" fill="#0f172a">Preentrenado y ajustado</text>
+<rect x="640" y="60" width="22" height="22" fill="#38bdf8" stroke="#334155" stroke-width="2"/>
+<text x="670" y="78" font-size="16" fill="#0f172a">Entrenado desde cero</text>
+<line x1="50" y1="450" x2="960" y2="450" stroke="#334155" stroke-width="2"/>
+<line x1="50" y1="150" x2="960" y2="150" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="6 6"/>
+<text x="46" y="156" font-size="14" text-anchor="end" fill="#475569">1,0</text>
+<line x1="50" y1="300" x2="960" y2="300" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="6 6"/>
+<text x="46" y="306" font-size="14" text-anchor="end" fill="#475569">0,5</text>
+<g stroke="#334155" stroke-width="1.5">
+<rect x="70" y="191" width="40" height="259" fill="#94a3b8"/><rect x="112" y="195" width="40" height="255" fill="#f97316"/><rect x="154" y="227" width="40" height="223" fill="#38bdf8"/>
+<rect x="212" y="189" width="40" height="261" fill="#94a3b8"/><rect x="254" y="181" width="40" height="269" fill="#f97316"/><rect x="296" y="186" width="40" height="264" fill="#38bdf8"/>
+<rect x="354" y="243" width="40" height="207" fill="#94a3b8"/><rect x="396" y="217" width="40" height="233" fill="#f97316"/><rect x="438" y="225" width="40" height="225" fill="#38bdf8"/>
+<rect x="496" y="260" width="40" height="190" fill="#94a3b8"/><rect x="538" y="192" width="40" height="258" fill="#f97316"/><rect x="580" y="188" width="40" height="262" fill="#38bdf8"/>
+<rect x="638" y="384" width="40" height="66" fill="#94a3b8"/><rect x="680" y="284" width="40" height="166" fill="#f97316"/><rect x="722" y="234" width="40" height="216" fill="#38bdf8"/>
+<rect x="780" y="384" width="40" height="66" fill="#94a3b8"/><rect x="822" y="202" width="40" height="248" fill="#f97316"/><rect x="864" y="189" width="40" height="261" fill="#38bdf8"/>
+</g>
+<g font-size="14" text-anchor="middle" fill="#0f172a">
+<text x="90" y="185">0,86</text><text x="132" y="189">0,85</text><text x="174" y="221">0,74</text>
+<text x="232" y="183">0,87</text><text x="274" y="175">0,90</text><text x="316" y="180">0,88</text>
+<text x="374" y="237">0,69</text><text x="416" y="211">0,78</text><text x="458" y="219">0,75</text>
+<text x="516" y="254">0,63</text><text x="558" y="186">0,86</text><text x="600" y="182">0,87</text>
+<text x="658" y="378">0,22</text><text x="700" y="278">0,55</text><text x="742" y="228">0,72</text>
+<text x="800" y="378">0,22</text><text x="842" y="196">0,83</text><text x="884" y="183">0,87</text>
+</g>
+<g font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">
+<text x="132" y="480">parecido 0,95</text><text x="132" y="502" font-weight="normal">10 ejemplos</text>
+<text x="274" y="480">parecido 0,95</text><text x="274" y="502" font-weight="normal">100 ejemplos</text>
+<text x="416" y="480">parecido 0,5</text><text x="416" y="502" font-weight="normal">10 ejemplos</text>
+<text x="558" y="480">parecido 0,5</text><text x="558" y="502" font-weight="normal">100 ejemplos</text>
+<text x="700" y="480">parecido -0,8</text><text x="700" y="502" font-weight="normal">10 ejemplos</text>
+<text x="842" y="480">parecido -0,8</text><text x="842" y="502" font-weight="normal">100 ejemplos</text>
+</g>
+<text x="500" y="540" font-size="16" text-anchor="middle" fill="#475569">Promedio de 15 tareas nuevas; la altura es la exactitud de 0 a 1</text>
+</svg>

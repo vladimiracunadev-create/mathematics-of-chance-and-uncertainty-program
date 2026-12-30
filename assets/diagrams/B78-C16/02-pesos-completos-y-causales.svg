@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Matriz de pesos de atención completa y con máscara causal</title>
+<desc>Dos cuadrículas de tres por tres. La completa tiene filas 0,4011 0,1978 0,4011; 0,1978 0,4011 0,4011; 0,2483 0,2483 0,5035. La causal tiene 1; 0,3302 0,6698; 0,2483 0,2483 0,5035, con ceros sobre la diagonal.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Quién mira a quién</text>
+<text x="250" y="95" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Atención completa</text>
+<text x="750" y="95" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Atención causal (solo hacia atrás)</text>
+<g font-size="16" fill="#475569" text-anchor="middle">
+<text x="170" y="140">mira a 1</text><text x="250" y="140">mira a 2</text><text x="330" y="140">mira a 3</text>
+<text x="670" y="140">mira a 1</text><text x="750" y="140">mira a 2</text><text x="830" y="140">mira a 3</text>
+</g>
+<g font-size="16" fill="#475569" text-anchor="end">
+<text x="120" y="196">palabra 1</text><text x="120" y="276">palabra 2</text><text x="120" y="356">palabra 3</text>
+<text x="620" y="196">palabra 1</text><text x="620" y="276">palabra 2</text><text x="620" y="356">palabra 3</text>
+</g>
+<g stroke="#334155" stroke-width="2" font-size="18" text-anchor="middle" fill="#0f172a">
+<rect x="130" y="155" width="80" height="60" fill="#60a5fa"/><text x="170" y="192" stroke="none">0,4011</text>
+<rect x="210" y="155" width="80" height="60" fill="#dbeafe"/><text x="250" y="192" stroke="none">0,1978</text>
+<rect x="290" y="155" width="80" height="60" fill="#60a5fa"/><text x="330" y="192" stroke="none">0,4011</text>
+<rect x="130" y="235" width="80" height="60" fill="#dbeafe"/><text x="170" y="272" stroke="none">0,1978</text>
+<rect x="210" y="235" width="80" height="60" fill="#60a5fa"/><text x="250" y="272" stroke="none">0,4011</text>
+<rect x="290" y="235" width="80" height="60" fill="#60a5fa"/><text x="330" y="272" stroke="none">0,4011</text>
+<rect x="130" y="315" width="80" height="60" fill="#bfdbfe"/><text x="170" y="352" stroke="none">0,2483</text>
+<rect x="210" y="315" width="80" height="60" fill="#bfdbfe"/><text x="250" y="352" stroke="none">0,2483</text>
+<rect x="290" y="315" width="80" height="60" fill="#3b82f6"/><text x="330" y="352" stroke="none">0,5035</text>
+<rect x="630" y="155" width="80" height="60" fill="#1d4ed8"/><text x="670" y="192" stroke="none" fill="#ffffff">1,0000</text>
+<rect x="710" y="155" width="80" height="60" fill="#e2e8f0"/><text x="750" y="192" stroke="none">0</text>
+<rect x="790" y="155" width="80" height="60" fill="#e2e8f0"/><text x="830" y="192" stroke="none">0</text>
+<rect x="630" y="235" width="80" height="60" fill="#bfdbfe"/><text x="670" y="272" stroke="none">0,3302</text>
+<rect x="710" y="235" width="80" height="60" fill="#60a5fa"/><text x="750" y="272" stroke="none">0,6698</text>
+<rect x="790" y="235" width="80" height="60" fill="#e2e8f0"/><text x="830" y="272" stroke="none">0</text>
+<rect x="630" y="315" width="80" height="60" fill="#bfdbfe"/><text x="670" y="352" stroke="none">0,2483</text>
+<rect x="710" y="315" width="80" height="60" fill="#bfdbfe"/><text x="750" y="352" stroke="none">0,2483</text>
+<rect x="790" y="315" width="80" height="60" fill="#3b82f6"/><text x="830" y="352" stroke="none">0,5035</text>
+</g>
+<text x="500" y="435" font-size="18" text-anchor="middle" fill="#0f172a">Cada fila suma 1. Con la máscara, la palabra 1 solo puede mirarse a sí misma.</text>
+<text x="500" y="470" font-size="18" text-anchor="middle" fill="#0f172a">La fila 3 no cambia: ya miraba solo hacia atrás y hacia sí misma.</text>
+<text x="500" y="520" font-size="18" text-anchor="middle" fill="#475569">La máscara se aplica antes del softmax, poniendo un número muy negativo donde no se debe mirar</text>
+</svg>

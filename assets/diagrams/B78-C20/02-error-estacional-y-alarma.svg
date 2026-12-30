@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Error del pronóstico estacional ingenuo mes a mes</title>
+<desc>El error del estacional ingenuo es pequeño hasta el mes 71, salta a unos 36 entre los meses 72 y 83 por el cambio de nivel, vuelve a valores normales después, y muestra un pico de 54,5 en el mes 40 y un valle de menos 41,1 en el mes 52, un año después del atípico. La alarma CUSUM suena en el mes 74.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">El estacional ingenuo se equivoca dos veces por un atípico</text>
+<rect x="562.2" y="110" width="96.4" height="310" fill="#fde68a" opacity="0.7"/>
+<line x1="80" y1="284.7" x2="940" y2="284.7" stroke="#94a3b8" stroke-width="2"/>
+<polyline points="80.0,256.3 88.0,264.3 96.1,260.4 104.1,288.0 112.1,303.4 120.2,224.4 128.2,244.3 136.3,254.1 144.3,273.8 152.3,273.8 160.4,271.1 168.4,272.6 176.4,249.1 184.5,269.3 192.5,306.8 200.6,249.9 208.6,239.2 216.6,299.3 224.7,262.8 232.7,261.6 240.7,310.7 248.8,256.0 256.8,249.5 264.9,236.0 272.9,264.6 280.9,289.2 289.0,232.4 297.0,259.8 305.0,124.7 313.1,253.2 321.1,309.5 329.2,257.3 337.2,242.7 345.2,259.2 353.3,274.8 361.3,290.2 369.3,305.0 377.4,253.1 385.4,289.3 393.5,270.3 401.5,405.3 409.5,252.9 417.6,243.3 425.6,275.7 433.6,266.8 441.7,286.6 449.7,261.2 457.8,248.2 465.8,230.6 473.8,262.0 481.9,268.9 489.9,242.9 497.9,273.2 506.0,292.1 514.0,253.2 522.1,280.9 530.1,260.7 538.1,251.3 546.2,281.3 554.2,263.2 562.2,189.3 570.3,184.0 578.3,135.7 586.4,185.8 594.4,168.8 602.4,176.0 610.5,215.1 618.5,187.3 626.5,187.1 634.6,178.9 642.6,161.6 650.7,199.5 658.7,271.8 666.7,252.2 674.8,298.0 682.8,276.1 690.8,262.9 698.9,260.7 706.9,242.7 715.0,272.3 723.0,242.6 731.0,302.9 739.1,280.9 747.1,266.7 755.1,256.5 763.2,274.3 771.2,264.1 779.3,296.1 787.3,279.9 795.3,282.3 803.4,270.7 811.4,252.7 819.4,281.8 827.5,248.9 835.5,277.6 843.6,265.5 851.6,266.7 859.6,256.4 867.7,272.2 875.7,258.3 883.7,271.2 891.8,248.7 899.8,284.9 907.9,274.1 915.9,290.3 923.9,250.1 932.0,258.0 940.0,273.7" fill="none" stroke="#0f172a" stroke-width="1.8"/>
+<circle cx="305.0" cy="124.7" r="9" fill="none" stroke="#2563eb" stroke-width="3"/>
+<circle cx="401.5" cy="405.3" r="9" fill="none" stroke="#2563eb" stroke-width="3"/>
+<text x="319.0" y="130.7" font-size="16" fill="#2563eb" font-weight="bold">mes 40: +54,5</text>
+<text x="415.5" y="411.3" font-size="16" fill="#2563eb" font-weight="bold">mes 52: -41,1</text>
+<line x1="578.3" y1="110" x2="578.3" y2="420" stroke="#b91c1c" stroke-width="3" stroke-dasharray="7 5"/>
+<text x="670" y="410" font-size="16" fill="#b91c1c" font-weight="bold">alarma CUSUM (mes 74)</text>
+<text x="610.5" y="132" font-size="16" text-anchor="middle" fill="#0f172a">72 a 83</text>
+<text x="500" y="470" font-size="18" text-anchor="middle" fill="#0f172a">Error = valor real menos el de hace 12 meses. La zona amarilla es el año posterior al cambio</text>
+<text x="500" y="505" font-size="18" text-anchor="middle" fill="#475569">El atípico del mes 40 reaparece, con signo contrario, al copiarlo doce meses después</text>
+</svg>

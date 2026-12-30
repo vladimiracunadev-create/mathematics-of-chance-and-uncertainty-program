@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Una neurona y la frontera recta que traza</title>
+<desc>A la izquierda, una neurona con dos entradas x1 y x2, pesos 1 y 1, sesgo menos 1,5 y una función de paso. A la derecha, el plano de las cuatro entradas binarias con la recta x1 más x2 igual a 1,5, que deja el punto (1,1) de un lado y los otros tres del otro.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Una neurona separa con una recta</text>
+<circle cx="90" cy="190" r="32" fill="#e0f2fe" stroke="#0369a1" stroke-width="3"/>
+<text x="90" y="197" font-size="20" text-anchor="middle" fill="#0f172a">x1</text>
+<circle cx="90" cy="370" r="32" fill="#e0f2fe" stroke="#0369a1" stroke-width="3"/>
+<text x="90" y="377" font-size="20" text-anchor="middle" fill="#0f172a">x2</text>
+<circle cx="330" cy="280" r="55" fill="#fef3c7" stroke="#b45309" stroke-width="3"/>
+<text x="330" y="272" font-size="18" text-anchor="middle" fill="#0f172a">suma</text>
+<text x="330" y="296" font-size="18" text-anchor="middle" fill="#0f172a">y paso</text>
+<line x1="122" y1="196" x2="278" y2="262" stroke="#334155" stroke-width="3"/>
+<line x1="122" y1="364" x2="278" y2="298" stroke="#334155" stroke-width="3"/>
+<text x="185" y="205" font-size="18" fill="#0f172a">peso 1</text>
+<text x="185" y="372" font-size="18" fill="#0f172a">peso 1</text>
+<text x="330" y="380" font-size="18" text-anchor="middle" fill="#0f172a">sesgo -1,5</text>
+<line x1="385" y1="280" x2="450" y2="280" stroke="#334155" stroke-width="3"/>
+<text x="420" y="268" font-size="18" text-anchor="middle" fill="#0f172a">y</text>
+<text x="60" y="470" font-size="16" fill="#0f172a">Sale 1 si x1 + x2 - 1,5 es mayor que 0;</text>
+<text x="60" y="494" font-size="16" fill="#0f172a">sale 0 en caso contrario. Eso es la función AND.</text>
+<line x1="560" y1="440" x2="940" y2="440" stroke="#334155" stroke-width="2"/>
+<line x1="560" y1="440" x2="560" y2="110" stroke="#334155" stroke-width="2"/>
+<text x="950" y="446" font-size="18" fill="#0f172a">x1</text>
+<text x="540" y="104" font-size="18" fill="#0f172a">x2</text>
+<line x1="680" y1="137" x2="920" y2="347" stroke="#b45309" stroke-width="3" stroke-dasharray="9 6"/>
+<circle cx="620" cy="400" r="14" fill="#0369a1"/>
+<circle cx="620" cy="190" r="14" fill="#0369a1"/>
+<circle cx="860" cy="400" r="14" fill="#0369a1"/>
+<circle cx="860" cy="190" r="14" fill="#15803d"/>
+<text x="650" y="406" font-size="16" fill="#0f172a">(0,0)</text>
+<text x="650" y="196" font-size="16" fill="#0f172a">(0,1)</text>
+<text x="780" y="430" font-size="16" fill="#0f172a">(1,0)</text>
+<text x="780" y="170" font-size="16" fill="#0f172a">(1,1)</text>
+<text x="750" y="500" font-size="16" text-anchor="middle" fill="#475569">Azul: salida 0. Verde: salida 1. Recta: x1 + x2 = 1,5.</text>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Tres pronósticos y su promedio frente al valor verdadero</title>
+<desc>Una recta numérica de 6 a 14 con el valor verdadero 10, los pronósticos 8, 13 y 9,5 y su promedio 10,1667. Debajo, la identidad: error cuadrático medio individual 4,4167 menos desacuerdo 4,3889 igual a 0,0278, el error cuadrático del promedio.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Los errores en direcciones opuestas se compensan</text>
+<line x1="100" y1="230" x2="900" y2="230" stroke="#334155" stroke-width="3"/>
+<g font-size="16" text-anchor="middle" fill="#475569">
+<text x="100" y="262">6</text><text x="300" y="262">8</text><text x="500" y="262">10</text><text x="700" y="262">12</text><text x="900" y="262">14</text>
+</g>
+<line x1="500" y1="110" x2="500" y2="250" stroke="#15803d" stroke-width="3" stroke-dasharray="8 5"/>
+<text x="500" y="98" font-size="18" text-anchor="middle" fill="#15803d" font-weight="bold">verdad = 10</text>
+<circle cx="300" cy="230" r="12" fill="#38bdf8" stroke="#0f172a" stroke-width="2"/>
+<circle cx="800" cy="230" r="12" fill="#38bdf8" stroke="#0f172a" stroke-width="2"/>
+<circle cx="450" cy="230" r="12" fill="#38bdf8" stroke="#0f172a" stroke-width="2"/>
+<rect x="505" y="219" width="24" height="24" transform="rotate(45 517 231)" fill="#f97316" stroke="#0f172a" stroke-width="2"/>
+<text x="300" y="195" font-size="18" text-anchor="middle" fill="#0f172a">modelo A: 8</text>
+<text x="800" y="195" font-size="18" text-anchor="middle" fill="#0f172a">modelo B: 13</text>
+<text x="420" y="300" font-size="18" text-anchor="middle" fill="#0f172a">modelo C: 9,5</text>
+<text x="620" y="300" font-size="18" text-anchor="middle" fill="#c2410c" font-weight="bold">promedio: 10,1667</text>
+<rect x="100" y="350" width="800" height="150" rx="8" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="385" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Error cuadrático del promedio = error medio individual - desacuerdo</text>
+<text x="500" y="430" font-size="20" text-anchor="middle" fill="#0f172a">0,0278 = 4,4167 - 4,3889</text>
+<text x="500" y="470" font-size="16" text-anchor="middle" fill="#475569">Casi todo el error individual era desacuerdo entre los modelos, y por eso el promedio acierta</text>
+</svg>

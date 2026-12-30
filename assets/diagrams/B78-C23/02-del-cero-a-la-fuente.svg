@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>El ajuste fino como un punto entre entrenar desde cero y copiar la fuente</title>
+<desc>Una barra horizontal va de lambda igual a cero, que equivale a entrenar solo con los datos objetivo, a lambda muy grande, que equivale a usar el modelo de la fuente sin cambios. El ajuste fino ocupa el tramo intermedio. Con 10 ejemplos y una tarea cercana los errores son 4,729, 1,676 y 1,745.</desc>
+<defs><marker id="f" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un solo mando: cuánto confiar en la fuente</text>
+<defs><linearGradient id="g" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#fecaca"/><stop offset="0.5" stop-color="#bbf7d0"/><stop offset="1" stop-color="#bfdbfe"/></linearGradient></defs>
+<rect x="60" y="100" width="880" height="70" rx="12" fill="url(#g)" stroke="#334155" stroke-width="2"/>
+<text x="500" y="143" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">penalización lambda: de 0 a muy grande</text>
+<rect x="60" y="210" width="270" height="170" rx="10" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<text x="195" y="245" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">lambda cerca de 0</text>
+<text x="195" y="278" font-size="16" text-anchor="middle" fill="#0f172a">Se ignora la fuente: solo</text>
+<text x="195" y="302" font-size="16" text-anchor="middle" fill="#0f172a">cuentan los pocos datos</text>
+<text x="195" y="326" font-size="16" text-anchor="middle" fill="#0f172a">propios. Mucha varianza.</text>
+<text x="195" y="362" font-size="18" text-anchor="middle" fill="#b91c1c" font-weight="bold">error 4,729</text>
+<rect x="365" y="210" width="270" height="170" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="500" y="245" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">lambda intermedio</text>
+<text x="500" y="278" font-size="16" text-anchor="middle" fill="#0f172a">Se parte de la fuente y</text>
+<text x="500" y="302" font-size="16" text-anchor="middle" fill="#0f172a">se corrige con los datos</text>
+<text x="500" y="326" font-size="16" text-anchor="middle" fill="#0f172a">propios. Ajuste fino.</text>
+<text x="500" y="362" font-size="18" text-anchor="middle" fill="#15803d" font-weight="bold">error 1,676</text>
+<rect x="670" y="210" width="270" height="170" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="805" y="245" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">lambda muy grande</text>
+<text x="805" y="278" font-size="16" text-anchor="middle" fill="#0f172a">Se copia la fuente sin</text>
+<text x="805" y="302" font-size="16" text-anchor="middle" fill="#0f172a">cambios. Mucho sesgo si</text>
+<text x="805" y="326" font-size="16" text-anchor="middle" fill="#0f172a">la tarea es distinta.</text>
+<text x="805" y="362" font-size="18" text-anchor="middle" fill="#1d4ed8" font-weight="bold">error 1,745</text>
+<line x1="195" y1="172" x2="195" y2="208" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<line x1="500" y1="172" x2="500" y2="208" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<line x1="805" y1="172" x2="805" y2="208" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<rect x="60" y="420" width="880" height="100" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="500" y="455" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Datos del laboratorio: 10 ejemplos objetivo y una tarea cercana</text>
+<text x="500" y="485" font-size="16" text-anchor="middle" fill="#0f172a">El mando se elige con validación cruzada dentro de los propios datos objetivo</text>
+<text x="500" y="508" font-size="16" text-anchor="middle" fill="#0f172a">ruido irreducible: 1,0</text>
+</svg>

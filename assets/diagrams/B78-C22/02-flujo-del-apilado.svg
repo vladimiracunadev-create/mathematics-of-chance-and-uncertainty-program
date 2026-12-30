@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Flujo del apilado con predicciones fuera de pliegue</title>
+<desc>Los datos de entrenamiento se dividen en cinco pliegues. Cada modelo base predice el pliegue que no vio. Esas predicciones fuera de pliegue forman la tabla con la que se ajusta el metamodelo. Después los modelos base se reajustan con todos los datos y el metamodelo combina sus predicciones sobre la prueba.</desc>
+<defs><marker id="f" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Apilado: el metamodelo solo ve predicciones honestas</text>
+<rect x="40" y="80" width="260" height="120" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="170" y="115" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Entrenamiento</text>
+<text x="170" y="145" font-size="16" text-anchor="middle" fill="#0f172a">150 puntos, 5 pliegues</text>
+<text x="170" y="172" font-size="16" text-anchor="middle" fill="#0f172a">de 30 puntos cada uno</text>
+<rect x="370" y="80" width="260" height="120" rx="10" fill="#fef9c3" stroke="#ca8a04" stroke-width="2"/>
+<text x="500" y="115" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Tres modelos base</text>
+<text x="500" y="145" font-size="16" text-anchor="middle" fill="#0f172a">cada uno se ajusta con 4</text>
+<text x="500" y="172" font-size="16" text-anchor="middle" fill="#0f172a">pliegues y predice el quinto</text>
+<rect x="700" y="80" width="260" height="120" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="830" y="115" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Tabla fuera de pliegue</text>
+<text x="830" y="145" font-size="16" text-anchor="middle" fill="#0f172a">150 filas y 3 columnas:</text>
+<text x="830" y="172" font-size="16" text-anchor="middle" fill="#0f172a">una por modelo base</text>
+<line x1="300" y1="140" x2="368" y2="140" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<line x1="630" y1="140" x2="698" y2="140" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<rect x="700" y="270" width="260" height="110" rx="10" fill="#fce7f3" stroke="#be185d" stroke-width="2"/>
+<text x="830" y="305" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Metamodelo</text>
+<text x="830" y="335" font-size="16" text-anchor="middle" fill="#0f172a">mínimos cuadrados sobre</text>
+<text x="830" y="360" font-size="16" text-anchor="middle" fill="#0f172a">la tabla y el valor real</text>
+<line x1="830" y1="200" x2="830" y2="268" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<rect x="370" y="270" width="260" height="110" rx="10" fill="#fef9c3" stroke="#ca8a04" stroke-width="2"/>
+<text x="500" y="305" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Modelos base finales</text>
+<text x="500" y="335" font-size="16" text-anchor="middle" fill="#0f172a">reajustados con los</text>
+<text x="500" y="360" font-size="16" text-anchor="middle" fill="#0f172a">150 puntos completos</text>
+<line x1="170" y1="200" x2="170" y2="325" stroke="#334155" stroke-width="3"/>
+<line x1="170" y1="325" x2="368" y2="325" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<rect x="40" y="440" width="920" height="90" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="500" y="475" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Prueba: los modelos base finales predicen y el metamodelo combina</text>
+<text x="500" y="505" font-size="16" text-anchor="middle" fill="#0f172a">pesos obtenidos: 0,037 lineal, 0,577 vecinos y 0,396 árbol</text>
+<line x1="830" y1="380" x2="830" y2="438" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<line x1="500" y1="380" x2="500" y2="438" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+</svg>

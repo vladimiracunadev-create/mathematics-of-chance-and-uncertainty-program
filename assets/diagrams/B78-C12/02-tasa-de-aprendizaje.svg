@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Efecto de la tasa de aprendizaje en una parábola</title>
+<desc>Cuatro paneles con la trayectoria del peso w en seis pasos de descenso del gradiente sobre la función w al cuadrado, partiendo de w igual a 1. Con tasa 0,1 el peso baja despacio; con 0,5 llega a cero en un paso; con 1,0 rebota entre 1 y menos 1; con 1,1 oscila con amplitud creciente y se aleja.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La tasa de aprendizaje decide si el descenso llega</text>
+<text x="500" y="85" font-size="16" text-anchor="middle" fill="#475569">Cada punto es el valor de w tras un paso; la línea horizontal es w = 0, el mínimo.</text>
+<rect x="25" y="110" width="230" height="330" rx="8" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="140" y="140" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Tasa 0,1</text>
+<line x1="35" y1="300" x2="245" y2="300" stroke="#334155" stroke-width="2"/>
+<polyline points="45,260 75,268 105,274 135,280 165,284 195,287 225,290" fill="none" stroke="#0369a1" stroke-width="3"/>
+<circle cx="45" cy="260" r="5" fill="#b45309"/>
+<circle cx="75" cy="268" r="5" fill="#b45309"/>
+<circle cx="105" cy="274" r="5" fill="#b45309"/>
+<circle cx="135" cy="280" r="5" fill="#b45309"/>
+<circle cx="165" cy="284" r="5" fill="#b45309"/>
+<circle cx="195" cy="287" r="5" fill="#b45309"/>
+<circle cx="225" cy="290" r="5" fill="#b45309"/>
+<rect x="265" y="110" width="230" height="330" rx="8" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="380" y="140" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Tasa 0,5</text>
+<line x1="275" y1="300" x2="485" y2="300" stroke="#334155" stroke-width="2"/>
+<polyline points="285,260 315,300 345,300 375,300 405,300 435,300 465,300" fill="none" stroke="#0369a1" stroke-width="3"/>
+<circle cx="285" cy="260" r="5" fill="#b45309"/>
+<circle cx="315" cy="300" r="5" fill="#b45309"/>
+<circle cx="345" cy="300" r="5" fill="#b45309"/>
+<circle cx="375" cy="300" r="5" fill="#b45309"/>
+<circle cx="405" cy="300" r="5" fill="#b45309"/>
+<circle cx="435" cy="300" r="5" fill="#b45309"/>
+<circle cx="465" cy="300" r="5" fill="#b45309"/>
+<rect x="505" y="110" width="230" height="330" rx="8" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="620" y="140" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Tasa 1,0</text>
+<line x1="515" y1="300" x2="725" y2="300" stroke="#334155" stroke-width="2"/>
+<polyline points="525,260 555,340 585,260 615,340 645,260 675,340 705,260" fill="none" stroke="#0369a1" stroke-width="3"/>
+<circle cx="525" cy="260" r="5" fill="#b45309"/>
+<circle cx="555" cy="340" r="5" fill="#b45309"/>
+<circle cx="585" cy="260" r="5" fill="#b45309"/>
+<circle cx="615" cy="340" r="5" fill="#b45309"/>
+<circle cx="645" cy="260" r="5" fill="#b45309"/>
+<circle cx="675" cy="340" r="5" fill="#b45309"/>
+<circle cx="705" cy="260" r="5" fill="#b45309"/>
+<rect x="745" y="110" width="230" height="330" rx="8" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="860" y="140" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Tasa 1,1</text>
+<line x1="755" y1="300" x2="965" y2="300" stroke="#334155" stroke-width="2"/>
+<polyline points="765,260 795,348 825,242 855,369 885,217 915,400 945,181" fill="none" stroke="#0369a1" stroke-width="3"/>
+<circle cx="765" cy="260" r="5" fill="#b45309"/>
+<circle cx="795" cy="348" r="5" fill="#b45309"/>
+<circle cx="825" cy="242" r="5" fill="#b45309"/>
+<circle cx="855" cy="369" r="5" fill="#b45309"/>
+<circle cx="885" cy="217" r="5" fill="#b45309"/>
+<circle cx="915" cy="400" r="5" fill="#b45309"/>
+<circle cx="945" cy="181" r="5" fill="#b45309"/>
+<text x="140" y="422" font-size="16" text-anchor="middle" fill="#0f172a">baja despacio</text>
+<text x="380" y="422" font-size="16" text-anchor="middle" fill="#0f172a">llega en un paso</text>
+<text x="620" y="422" font-size="16" text-anchor="middle" fill="#0f172a">rebota sin bajar</text>
+<text x="860" y="422" font-size="16" text-anchor="middle" fill="#0f172a">se aleja</text>
+<text x="500" y="500" font-size="16" text-anchor="middle" fill="#0f172a">En esta parábola cada paso multiplica w por (1 - 2 por la tasa): converge si la tasa es menor que 1.</text>
+</svg>

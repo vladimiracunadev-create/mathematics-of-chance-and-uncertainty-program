@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Coseno entre rey, reina y mesa</title>
+<desc>Esquema con tres flechas desde un origen: rey y reina casi paralelas con coseno 0,9955, y mesa casi perpendicular a ellas, con cosenos 0,1947 con rey y 0,2284 con reina. Es una proyección esquemática, no a escala.</desc>
+<defs>
+<marker id="punta" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse">
+<path d="M0,0 L12,6 L0,12 z" fill="#0f172a"/>
+</marker>
+</defs>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">El ángulo entre vectores mide el parecido de uso</text>
+<line x1="100" y1="480" x2="640" y2="480" stroke="#94a3b8" stroke-width="1.5"/>
+<line x1="100" y1="480" x2="100" y2="90" stroke="#94a3b8" stroke-width="1.5"/>
+<line x1="100" y1="480" x2="605" y2="436" stroke="#2563eb" stroke-width="4" marker-end="url(#punta)"/>
+<line x1="100" y1="480" x2="615" y2="385" stroke="#15803d" stroke-width="4" marker-end="url(#punta)"/>
+<line x1="100" y1="480" x2="150" y2="95" stroke="#b91c1c" stroke-width="4" marker-end="url(#punta)"/>
+<text x="625" y="448" font-size="20" fill="#2563eb" font-weight="bold">rey</text>
+<text x="635" y="385" font-size="20" fill="#15803d" font-weight="bold">reina</text>
+<text x="170" y="120" font-size="20" fill="#b91c1c" font-weight="bold">mesa</text>
+<rect x="690" y="150" width="280" height="250" rx="8" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="830" y="190" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Cosenos calculados</text>
+<text x="710" y="240" font-size="18" fill="#0f172a">rey - reina: 0,9955</text>
+<text x="710" y="280" font-size="18" fill="#0f172a">rey - mesa: 0,1947</text>
+<text x="710" y="320" font-size="18" fill="#0f172a">reina - mesa: 0,2284</text>
+<text x="710" y="370" font-size="16" fill="#475569">Distancia rey - reina: 0,1225</text>
+<text x="500" y="525" font-size="16" text-anchor="middle" fill="#475569">Esquema: tres vectores de tres dimensiones no caben exactamente en un plano</text>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Peso máximo medio del softmax con y sin escalar por raíz de d</title>
+<desc>Para dimensiones 4, 64 y 1024, el peso máximo medio entre ocho claves es 0,53, 0,865 y 0,972 sin escalar, y 0,348, 0,357 y 0,362 al dividir entre la raíz de d. Sin escalar el softmax se satura; escalado se mantiene estable.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Sin escalar, el softmax se queda con una sola clave</text>
+<text x="500" y="75" font-size="18" text-anchor="middle" fill="#475569">Peso máximo medio entre 8 claves aleatorias (300 repeticiones, semilla 11)</text>
+<line x1="150" y1="440" x2="950" y2="440" stroke="#334155" stroke-width="2"/>
+<line x1="150" y1="110" x2="150" y2="440" stroke="#334155" stroke-width="2"/>
+<g font-size="16" fill="#475569" text-anchor="end">
+<text x="140" y="445">0</text><text x="140" y="360">0,25</text><text x="140" y="278">0,5</text><text x="140" y="196">0,75</text><text x="140" y="115">1</text>
+</g>
+<g stroke="none">
+<rect x="190" y="265" width="70" height="175" fill="#ef4444"/>
+<rect x="270" y="325" width="70" height="115" fill="#3b82f6"/>
+<rect x="460" y="155" width="70" height="285" fill="#ef4444"/>
+<rect x="540" y="322" width="70" height="118" fill="#3b82f6"/>
+<rect x="730" y="120" width="70" height="320" fill="#ef4444"/>
+<rect x="810" y="320" width="70" height="120" fill="#3b82f6"/>
+</g>
+<g font-size="18" fill="#0f172a" text-anchor="middle">
+<text x="225" y="255">0,53</text><text x="305" y="315">0,348</text>
+<text x="495" y="145">0,865</text><text x="575" y="312">0,357</text>
+<text x="765" y="110">0,972</text><text x="845" y="310">0,362</text>
+<text x="265" y="470">d = 4</text><text x="535" y="470">d = 64</text><text x="805" y="470">d = 1024</text>
+</g>
+<rect x="300" y="495" width="22" height="22" fill="#ef4444"/>
+<text x="332" y="513" font-size="18" fill="#0f172a">sin escalar</text>
+<rect x="520" y="495" width="22" height="22" fill="#3b82f6"/>
+<text x="552" y="513" font-size="18" fill="#0f172a">dividido entre raíz de d</text>
+</svg>

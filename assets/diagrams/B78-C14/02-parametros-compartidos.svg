@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Compartir pesos ahorra parámetros</title>
+<desc>Panel izquierdo en escala logarítmica: una capa convolucional de 3 por 3 con 8 filtros tiene 80 parámetros frente a 4.245.280 de una capa densa equivalente sobre una imagen de 28 por 28. Panel derecho: dos capas convolucionales de 3 por 3 con 16 canales tienen 4.608 pesos y una de 5 por 5 tiene 6.400, con el mismo campo receptivo.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Los mismos pesos en todas partes</text>
+<text x="250" y="66" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Convolución frente a capa densa</text>
+<text x="250" y="88" font-size="16" text-anchor="middle" fill="#475569">escala logarítmica (cada marca es 10 veces más)</text>
+<line x1="70" y1="440" x2="440" y2="440" stroke="#334155" stroke-width="2"/>
+<rect x="110" y="352" width="110" height="88" fill="#0369a1"/>
+<rect x="270" y="132" width="110" height="308" fill="#b45309"/>
+<text x="165" y="340" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">80</text>
+<text x="325" y="122" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">4.245.280</text>
+<text x="165" y="468" font-size="16" text-anchor="middle" fill="#0f172a">convolución 3x3</text>
+<text x="165" y="490" font-size="16" text-anchor="middle" fill="#0f172a">8 filtros</text>
+<text x="325" y="468" font-size="16" text-anchor="middle" fill="#0f172a">densa equivalente</text>
+<text x="325" y="490" font-size="16" text-anchor="middle" fill="#0f172a">28x28 a 8x26x26</text>
+<line x1="500" y1="80" x2="500" y2="500" stroke="#94a3b8" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="750" y="66" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Dos 3x3 frente a una 5x5</text>
+<text x="750" y="88" font-size="16" text-anchor="middle" fill="#475569">16 canales, mismo campo receptivo 5x5</text>
+<line x1="560" y1="440" x2="940" y2="440" stroke="#334155" stroke-width="2"/>
+<rect x="600" y="218" width="110" height="222" fill="#0369a1"/>
+<rect x="780" y="132" width="110" height="308" fill="#b45309"/>
+<text x="655" y="208" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">4.608</text>
+<text x="835" y="122" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">6.400</text>
+<text x="655" y="468" font-size="16" text-anchor="middle" fill="#0f172a">dos capas 3x3</text>
+<text x="835" y="468" font-size="16" text-anchor="middle" fill="#0f172a">una capa 5x5</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#475569">Menos parámetros no significa menos operaciones: la 3x3 de 8 filtros hace 48.672 multiplicaciones sobre 28x28.</text>
+</svg>

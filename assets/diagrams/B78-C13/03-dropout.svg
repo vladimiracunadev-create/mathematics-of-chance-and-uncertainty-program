@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Dropout durante el entrenamiento y al usar la red</title>
+<desc>Dos redes de tres capas lado a lado. A la izquierda, en entrenamiento, algunas neuronas ocultas aparecen apagadas y tachadas, y las que quedan se reescalan por uno sobre uno menos p. A la derecha, al usar la red, todas las neuronas están activas y no se aplica máscara.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Dropout: apagar al azar solo mientras se aprende</text>
+<text x="250" y="90" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Entrenamiento</text>
+<text x="750" y="90" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Uso</text>
+<line x1="500" y1="70" x2="500" y2="440" stroke="#94a3b8" stroke-width="2" stroke-dasharray="8 6"/>
+<g stroke="#94a3b8" stroke-width="2">
+<line x1="90" y1="170" x2="250" y2="140"/><line x1="90" y1="170" x2="250" y2="260"/><line x1="90" y1="170" x2="250" y2="380"/>
+<line x1="90" y1="330" x2="250" y2="140"/><line x1="90" y1="330" x2="250" y2="260"/><line x1="90" y1="330" x2="250" y2="380"/>
+<line x1="250" y1="140" x2="410" y2="250"/><line x1="250" y1="260" x2="410" y2="250"/><line x1="250" y1="380" x2="410" y2="250"/>
+<line x1="590" y1="170" x2="750" y2="140"/><line x1="590" y1="170" x2="750" y2="260"/><line x1="590" y1="170" x2="750" y2="380"/>
+<line x1="590" y1="330" x2="750" y2="140"/><line x1="590" y1="330" x2="750" y2="260"/><line x1="590" y1="330" x2="750" y2="380"/>
+<line x1="750" y1="140" x2="910" y2="250"/><line x1="750" y1="260" x2="910" y2="250"/><line x1="750" y1="380" x2="910" y2="250"/>
+</g>
+<circle cx="90" cy="170" r="28" fill="#e0f2fe" stroke="#0369a1" stroke-width="3"/>
+<circle cx="90" cy="330" r="28" fill="#e0f2fe" stroke="#0369a1" stroke-width="3"/>
+<circle cx="250" cy="140" r="28" fill="#fef3c7" stroke="#b45309" stroke-width="3"/>
+<circle cx="250" cy="260" r="28" fill="#e2e8f0" stroke="#94a3b8" stroke-width="3" stroke-dasharray="5 4"/>
+<line x1="232" y1="242" x2="268" y2="278" stroke="#dc2626" stroke-width="4"/>
+<line x1="268" y1="242" x2="232" y2="278" stroke="#dc2626" stroke-width="4"/>
+<circle cx="250" cy="380" r="28" fill="#fef3c7" stroke="#b45309" stroke-width="3"/>
+<circle cx="410" cy="250" r="28" fill="#dcfce7" stroke="#15803d" stroke-width="3"/>
+<circle cx="590" cy="170" r="28" fill="#e0f2fe" stroke="#0369a1" stroke-width="3"/>
+<circle cx="590" cy="330" r="28" fill="#e0f2fe" stroke="#0369a1" stroke-width="3"/>
+<circle cx="750" cy="140" r="28" fill="#fef3c7" stroke="#b45309" stroke-width="3"/>
+<circle cx="750" cy="260" r="28" fill="#fef3c7" stroke="#b45309" stroke-width="3"/>
+<circle cx="750" cy="380" r="28" fill="#fef3c7" stroke="#b45309" stroke-width="3"/>
+<circle cx="910" cy="250" r="28" fill="#dcfce7" stroke="#15803d" stroke-width="3"/>
+<text x="250" y="425" font-size="16" text-anchor="middle" fill="#0f172a">cada neurona se apaga con probabilidad p;</text>
+<text x="250" y="449" font-size="16" text-anchor="middle" fill="#0f172a">las que quedan se multiplican por 1/(1-p)</text>
+<text x="750" y="425" font-size="16" text-anchor="middle" fill="#0f172a">todas activas, sin máscara ni reescalado;</text>
+<text x="750" y="449" font-size="16" text-anchor="middle" fill="#0f172a">la media de la salida se conserva</text>
+<text x="500" y="510" font-size="16" text-anchor="middle" fill="#475569">Con p = 0,5 el laboratorio mide una media de la máscara de 0,996, cercana a 1.</text>
+</svg>

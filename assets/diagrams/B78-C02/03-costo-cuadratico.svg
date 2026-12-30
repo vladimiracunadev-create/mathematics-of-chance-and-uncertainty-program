@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Costo cuadrático de la atención</title>
+<desc>Tres barras con los pares de posiciones y la memoria de una matriz de pesos en coma flotante de 32 bits: 128 elementos, 16 384 pares y 0,06 MiB; 1024 elementos, 1 048 576 pares y 4 MiB; 8192 elementos, 67 108 864 pares y 256 MiB. La altura es proporcional al logaritmo del número de pares.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Longitud x64, pares x4096</text>
+<line x1="80" y1="430" x2="940" y2="430" stroke="#334155" stroke-width="2"/>
+<rect x="140" y="313" width="160" height="117" fill="#38bdf8" stroke="#334155" stroke-width="2"/>
+<rect x="420" y="261" width="160" height="169" fill="#38bdf8" stroke="#334155" stroke-width="2"/>
+<rect x="700" y="212" width="160" height="218" fill="#f97316" stroke="#334155" stroke-width="2"/>
+<text x="220" y="295" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">16 384 pares</text>
+<text x="500" y="243" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">1 048 576 pares</text>
+<text x="780" y="194" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">67 108 864 pares</text>
+<text x="220" y="462" font-size="18" text-anchor="middle" fill="#0f172a">n = 128</text>
+<text x="500" y="462" font-size="18" text-anchor="middle" fill="#0f172a">n = 1024</text>
+<text x="780" y="462" font-size="18" text-anchor="middle" fill="#0f172a">n = 8192</text>
+<text x="220" y="488" font-size="16" text-anchor="middle" fill="#475569">0,06 MiB</text>
+<text x="500" y="488" font-size="16" text-anchor="middle" fill="#475569">4 MiB</text>
+<text x="780" y="488" font-size="16" text-anchor="middle" fill="#475569">256 MiB</text>
+<text x="500" y="525" font-size="16" text-anchor="middle" fill="#475569">Altura proporcional al logaritmo de los pares; memoria por cabeza y por capa, en float32</text>
+<text x="500" y="100" font-size="18" text-anchor="middle" fill="#475569">Una matriz de pesos n x n por cabeza y por capa</text>
+</svg>

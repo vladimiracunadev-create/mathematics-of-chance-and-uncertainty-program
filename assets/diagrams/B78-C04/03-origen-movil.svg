@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Validación con origen móvil</title>
+<desc>Cuatro filas sobre el eje del tiempo de 140 días. Cada fila tiene entrenamiento hasta el origen (84, 98, 112 y 126) y siete días de prueba a continuación. Los errores absolutos medios del ingenuo estacional son 3,995; 1,837; 2,640 y 2,330.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">El futuro nunca entrena al pasado</text>
+<line x1="100" y1="440" x2="900" y2="440" stroke="#334155" stroke-width="2"/>
+<g font-size="16" text-anchor="middle" fill="#475569">
+<text x="100" y="465">día 0</text>
+<text x="580" y="465">día 84</text>
+<text x="900" y="465">día 140</text>
+</g>
+<text x="60" y="120" font-size="16" text-anchor="middle" fill="#0f172a">Origen 84</text>
+<text x="60" y="200" font-size="16" text-anchor="middle" fill="#0f172a">Origen 98</text>
+<text x="60" y="280" font-size="16" text-anchor="middle" fill="#0f172a">Origen 112</text>
+<text x="60" y="360" font-size="16" text-anchor="middle" fill="#0f172a">Origen 126</text>
+<rect x="100" y="95" width="480" height="40" fill="#38bdf8" stroke="#334155" stroke-width="2"/>
+<rect x="580" y="95" width="40" height="40" fill="#f97316" stroke="#334155" stroke-width="2"/>
+<rect x="100" y="175" width="560" height="40" fill="#38bdf8" stroke="#334155" stroke-width="2"/>
+<rect x="660" y="175" width="40" height="40" fill="#f97316" stroke="#334155" stroke-width="2"/>
+<rect x="100" y="255" width="640" height="40" fill="#38bdf8" stroke="#334155" stroke-width="2"/>
+<rect x="740" y="255" width="40" height="40" fill="#f97316" stroke="#334155" stroke-width="2"/>
+<rect x="100" y="335" width="720" height="40" fill="#38bdf8" stroke="#334155" stroke-width="2"/>
+<rect x="820" y="335" width="40" height="40" fill="#f97316" stroke="#334155" stroke-width="2"/>
+<text x="640" y="121" font-size="18" fill="#0f172a" font-weight="bold">MAE 3,995</text>
+<text x="720" y="201" font-size="18" fill="#0f172a" font-weight="bold">MAE 1,837</text>
+<text x="800" y="281" font-size="18" fill="#0f172a" font-weight="bold">MAE 2,640</text>
+<text x="745" y="400" font-size="18" fill="#0f172a" font-weight="bold">MAE 2,330</text>
+<rect x="110" y="480" width="22" height="22" fill="#38bdf8" stroke="#334155" stroke-width="2"/>
+<text x="142" y="498" font-size="16" fill="#0f172a">Entrenamiento (pasado)</text>
+<rect x="400" y="480" width="22" height="22" fill="#f97316" stroke="#334155" stroke-width="2"/>
+<text x="432" y="498" font-size="16" fill="#0f172a">Prueba: 7 días siguientes al origen</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#475569">Pronosticador: ingenuo estacional (valor de hace 7 días)</text>
+</svg>

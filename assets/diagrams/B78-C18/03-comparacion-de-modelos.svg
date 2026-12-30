@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Comparación de cuatro pronósticos de un día en la prueba</title>
+<desc>Error absoluto medio en 100 días de prueba: media de 7 días 3,823; ingenuo 3,773; estacional ingenuo 2,684; regresión con rezagos 1, 7 y 14 2,027. Una media centrada que incluye el valor del día da 1,828 pero no es un pronóstico real.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cuatro modelos, un mismo examen</text>
+<text x="500" y="75" font-size="18" text-anchor="middle" fill="#475569">MAE a un día, menor es mejor</text>
+<text x="40" y="162" font-size="18" fill="#0f172a">Media de 7 días</text>
+<rect x="360" y="130" width="441.8" height="50" fill="#94a3b8"/>
+<text x="813.8" y="163" font-size="20" fill="#0f172a" font-weight="bold">3,823</text>
+<text x="40" y="247" font-size="18" fill="#0f172a">Ingenuo (ayer)</text>
+<rect x="360" y="215" width="436.0" height="50" fill="#94a3b8"/>
+<text x="808.0" y="248" font-size="20" fill="#0f172a" font-weight="bold">3,773</text>
+<text x="40" y="332" font-size="18" fill="#0f172a">Estacional (t-7)</text>
+<rect x="360" y="300" width="310.2" height="50" fill="#60a5fa"/>
+<text x="682.2" y="333" font-size="20" fill="#0f172a" font-weight="bold">2,684</text>
+<text x="40" y="417" font-size="18" fill="#0f172a">Regresión con rezagos 1, 7, 14</text>
+<rect x="360" y="385" width="234.2" height="50" fill="#22c55e"/>
+<text x="606.2" y="418" font-size="20" fill="#0f172a" font-weight="bold">2,027</text>
+<rect x="40" y="480" width="920" height="50" rx="10" fill="#fecaca" stroke="#b91c1c" stroke-width="2"/>
+<text x="500" y="512" font-size="18" text-anchor="middle" fill="#0f172a">Trampa: una media centrada que incluye y[t] da 1,828 y no es un pronóstico</text>
+</svg>

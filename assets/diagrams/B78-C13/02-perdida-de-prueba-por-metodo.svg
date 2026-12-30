@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Pérdida de prueba según la técnica de regularización</title>
+<desc>Barras horizontales con la pérdida de prueba: sin regularizar 1,0034, L2 con lambda 0,001 de 0,9428, L2 con 0,01 de 0,7321, L2 con 0,1 de 0,6077, dropout de entradas 0,9516 y parada temprana 0,6142. Dos líneas verticales marcan 0,693 de una predicción sin información y 0,332 del suelo teórico.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Pérdida de prueba por técnica (menos es mejor)</text>
+<line x1="300" y1="70" x2="300" y2="480" stroke="#334155" stroke-width="2"/>
+<text x="30" y="122" font-size="18" fill="#0f172a">Sin regularizar</text>
+<rect x="301" y="100" width="601" height="32" fill="#b45309"/>
+<text x="910" y="124" font-size="18" fill="#0f172a">1,0034</text>
+<text x="30" y="182" font-size="18" fill="#0f172a">Dropout 0,3</text>
+<rect x="301" y="160" width="570" height="32" fill="#0369a1"/>
+<text x="880" y="184" font-size="18" fill="#0f172a">0,9516</text>
+<text x="30" y="242" font-size="18" fill="#0f172a">L2 0,001</text>
+<rect x="301" y="220" width="565" height="32" fill="#0369a1"/>
+<text x="875" y="244" font-size="18" fill="#0f172a">0,9428</text>
+<text x="30" y="302" font-size="18" fill="#0f172a">L2 0,01</text>
+<rect x="301" y="280" width="439" height="32" fill="#0369a1"/>
+<text x="750" y="304" font-size="18" fill="#0f172a">0,7321</text>
+<text x="30" y="362" font-size="18" fill="#0f172a">Parada temprana</text>
+<rect x="301" y="340" width="368" height="32" fill="#15803d"/>
+<text x="679" y="364" font-size="18" fill="#0f172a">0,6142</text>
+<text x="30" y="422" font-size="18" fill="#0f172a">L2 0,1</text>
+<rect x="301" y="400" width="364" height="32" fill="#0369a1"/>
+<text x="675" y="424" font-size="18" fill="#0f172a">0,6077</text>
+<line x1="716" y1="80" x2="716" y2="470" stroke="#dc2626" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="722" y="90" font-size="16" fill="#dc2626">0,693 sin información</text>
+<line x1="500" y1="80" x2="500" y2="470" stroke="#475569" stroke-width="2" stroke-dasharray="3 5"/>
+<text x="506" y="460" font-size="16" fill="#475569">0,332 suelo</text>
+<text x="500" y="525" font-size="16" text-anchor="middle" fill="#475569">Escala: 600 píxeles por unidad. Todas las técnicas quedan lejos del suelo con solo 30 ejemplos.</text>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Tres particiones para una selección honesta</title>
+<desc>Los datos se dividen en entrenamiento, validación y prueba. La búsqueda de configuraciones ajusta con entrenamiento y puntúa con validación. La prueba se abre una sola vez, al final, con el modelo ya elegido, y su resultado se informa sin volver a decidir nada.</desc>
+<defs><marker id="f" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La prueba se abre una sola vez</text>
+<rect x="40" y="80" width="500" height="70" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="290" y="123" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Entrenamiento</text>
+<rect x="540" y="80" width="200" height="70" rx="8" fill="#fef9c3" stroke="#ca8a04" stroke-width="2"/>
+<text x="640" y="123" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Validación</text>
+<rect x="740" y="80" width="220" height="70" rx="8" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<text x="850" y="123" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Prueba (sellada)</text>
+<rect x="40" y="210" width="700" height="190" rx="12" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="390" y="243" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Bucle de búsqueda (AutoML o a mano)</text>
+<text x="390" y="278" font-size="17" text-anchor="middle" fill="#0f172a">1. Proponer una configuración</text>
+<text x="390" y="306" font-size="17" text-anchor="middle" fill="#0f172a">2. Ajustar con el entrenamiento</text>
+<text x="390" y="334" font-size="17" text-anchor="middle" fill="#0f172a">3. Puntuar con la validación</text>
+<text x="390" y="362" font-size="17" text-anchor="middle" fill="#0f172a">4. Repetir y quedarse con la mejor</text>
+<text x="390" y="388" font-size="16" text-anchor="middle" fill="#b45309">La puntuación del mejor ya está inflada</text>
+<line x1="290" y1="150" x2="290" y2="208" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<line x1="640" y1="150" x2="640" y2="208" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<rect x="780" y="230" width="180" height="150" rx="12" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="870" y="265" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Modelo elegido</text>
+<text x="870" y="297" font-size="16" text-anchor="middle" fill="#0f172a">una sola</text>
+<text x="870" y="320" font-size="16" text-anchor="middle" fill="#0f172a">configuración,</text>
+<text x="870" y="343" font-size="16" text-anchor="middle" fill="#0f172a">congelada</text>
+<line x1="740" y1="305" x2="778" y2="305" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<line x1="850" y1="150" x2="850" y2="228" stroke="#dc2626" stroke-width="3" stroke-dasharray="8 6" marker-end="url(#f)"/>
+<rect x="40" y="440" width="920" height="90" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="500" y="475" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Informe final: la puntuación sobre la prueba, sin volver al bucle</text>
+<text x="500" y="505" font-size="16" text-anchor="middle" fill="#0f172a">Si algo se cambia después de verla, la prueba pasa a ser otra validación</text>
+<line x1="870" y1="380" x2="870" y2="438" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+</svg>

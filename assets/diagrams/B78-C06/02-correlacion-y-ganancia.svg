@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Error del promedio según el número de modelos y la correlación</title>
+<desc>Tres curvas del error cuadrático teórico del promedio rho + (1 - rho)/M para M de 1 a 10. Con correlación 0 baja hasta 0,1; con 0,5 hasta 0,55; con 0,9 hasta 0,91.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La correlación fija el suelo del error del promedio</text>
+<line x1="100" y1="440" x2="900" y2="440" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="120" x2="100" y2="440" stroke="#334155" stroke-width="2"/>
+<g font-size="16" text-anchor="end" fill="#475569">
+<text x="90" y="126">1,0</text><text x="90" y="286">0,5</text><text x="90" y="446">0</text>
+</g>
+<g font-size="16" text-anchor="middle" fill="#475569">
+<text x="100" y="465">1</text><text x="278" y="465">3</text><text x="456" y="465">5</text><text x="633" y="465">7</text><text x="811" y="465">9</text><text x="900" y="465">10</text>
+</g>
+<polyline points="100,120 189,280 278,333 367,360 456,376 544,387 633,394 722,400 811,404 900,408" fill="none" stroke="#2563eb" stroke-width="4"/>
+<polyline points="100,120 189,200 278,227 367,240 456,248 544,253 633,257 722,260 811,262 900,264" fill="none" stroke="#15803d" stroke-width="4"/>
+<polyline points="100,120 189,136 278,141 367,144 456,146 544,147 633,147 722,148 811,148 900,149" fill="none" stroke="#b91c1c" stroke-width="4"/>
+<text x="700" y="388" font-size="18" fill="#2563eb" font-weight="bold">rho = 0: 0,1 con 10 modelos</text>
+<text x="640" y="238" font-size="18" fill="#15803d" font-weight="bold">rho = 0,5: 0,55</text>
+<text x="640" y="172" font-size="18" fill="#b91c1c" font-weight="bold">rho = 0,9: 0,91</text>
+<text x="500" y="495" font-size="18" text-anchor="middle" fill="#0f172a">Número de modelos M</text>
+<text x="500" y="530" font-size="16" text-anchor="middle" fill="#475569">Error cuadrático del promedio con errores de varianza 1: rho + (1 - rho)/M</text>
+</svg>

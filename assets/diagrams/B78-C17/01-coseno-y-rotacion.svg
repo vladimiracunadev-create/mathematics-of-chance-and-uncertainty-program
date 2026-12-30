@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>El coseno no cambia al rotar el espacio</title>
+<desc>Dos vectores a = (1; 0,5) y b = (0,2; 0,9) forman un ángulo cuyo coseno es 0,6306. Tras girar todo el espacio 40 grados, las coordenadas de a pasan a (0,4447; 1,0258) pero el coseno sigue siendo 0,6306.</desc>
+<defs><marker id="f" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Lo que importa es el ángulo, no las coordenadas</text>
+<rect x="30" y="70" width="450" height="360" rx="12" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<rect x="520" y="70" width="450" height="360" rx="12" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="255" y="105" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Antes</text>
+<text x="745" y="105" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Después de girar 40 grados</text>
+<line x1="80" y1="390" x2="440" y2="390" stroke="#94a3b8" stroke-width="2"/>
+<line x1="80" y1="390" x2="80" y2="130" stroke="#94a3b8" stroke-width="2"/>
+<g stroke-width="3" marker-end="url(#f)" fill="none">
+<line x1="80" y1="390" x2="320" y2="270" stroke="#2563eb"/>
+<line x1="80" y1="390" x2="128" y2="174" stroke="#dc2626"/>
+</g>
+<text x="250" y="255" font-size="18" fill="#2563eb" font-weight="bold">a (1; 0,5)</text>
+<text x="150" y="190" font-size="18" fill="#dc2626" font-weight="bold">b (0,2; 0,9)</text>
+<text x="255" y="420" font-size="18" text-anchor="middle" fill="#0f172a">coseno = 0,6306</text>
+<line x1="560" y1="390" x2="940" y2="390" stroke="#94a3b8" stroke-width="2"/>
+<line x1="700" y1="390" x2="700" y2="130" stroke="#94a3b8" stroke-width="2"/>
+<g stroke-width="3" marker-end="url(#f)" fill="none">
+<line x1="700" y1="390" x2="807" y2="144" stroke="#2563eb"/>
+<line x1="700" y1="390" x2="598" y2="194" stroke="#dc2626"/>
+</g>
+<text x="878" y="215" font-size="18" text-anchor="middle" fill="#2563eb" font-weight="bold">a (0,4447; 1,0258)</text>
+<text x="545" y="180" font-size="18" fill="#dc2626" font-weight="bold">b girado</text>
+<text x="745" y="420" font-size="18" text-anchor="middle" fill="#0f172a">coseno = 0,6306</text>
+<text x="500" y="480" font-size="18" text-anchor="middle" fill="#0f172a">Las coordenadas cambiaron; el ángulo entre a y b es el mismo</text>
+<text x="500" y="515" font-size="18" text-anchor="middle" fill="#475569">Por eso ninguna dimensión suelta tiene un significado propio</text>
+</svg>

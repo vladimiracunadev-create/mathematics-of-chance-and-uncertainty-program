@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cuánto se mueven los pesos con dos tasas de aprendizaje</title>
+<desc>Plano de los pesos (w1, w2). El punto de partida (2; -1). Con tasa 0,1 los pesos pasan a (2,05; -0,9), un desplazamiento de 0,112 y probabilidad 0,5622. Con tasa 1 pasan a (2,5; 0), un desplazamiento de 1,118 y probabilidad 0,9241.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un paso grande aprende el ejemplo nuevo y olvida lo anterior</text>
+<defs>
+<marker id="flecha" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse">
+<path d="M0,0 L12,6 L0,12 z" fill="#0f172a"/>
+</marker>
+</defs>
+<rect x="60" y="80" width="520" height="420" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="320" y="530" font-size="16" text-anchor="middle" fill="#475569">peso w1 (horizontal) y peso w2 (vertical)</text>
+<line x1="320" y1="360" x2="500" y2="140" stroke="#c2410c" stroke-width="4" marker-end="url(#flecha)"/>
+<line x1="320" y1="360" x2="340" y2="340" stroke="#15803d" stroke-width="4" marker-end="url(#flecha)"/>
+<circle cx="320" cy="360" r="10" fill="#38bdf8" stroke="#0f172a" stroke-width="2"/>
+<circle cx="340" cy="340" r="8" fill="#15803d" stroke="#0f172a" stroke-width="2"/>
+<circle cx="500" cy="140" r="10" fill="#f97316" stroke="#0f172a" stroke-width="2"/>
+<text x="250" y="395" font-size="18" fill="#0f172a" font-weight="bold">partida (2; -1)</text>
+<text x="360" y="332" font-size="16" fill="#15803d" font-weight="bold">tasa 0,1</text>
+<text x="400" y="210" font-size="18" fill="#c2410c" font-weight="bold">tasa 1</text>
+<text x="400" y="132" font-size="16" fill="#0f172a">(2,5; 0)</text>
+<rect x="620" y="100" width="340" height="170" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="790" y="135" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Tasa 0,1</text>
+<text x="790" y="170" font-size="18" text-anchor="middle" fill="#0f172a">pesos (2,05; -0,9)</text>
+<text x="790" y="200" font-size="18" text-anchor="middle" fill="#0f172a">desplazamiento 0,112</text>
+<text x="790" y="230" font-size="18" text-anchor="middle" fill="#0f172a">probabilidad 0,5622</text>
+<rect x="620" y="300" width="340" height="170" rx="8" fill="#ffedd5" stroke="#c2410c" stroke-width="2"/>
+<text x="790" y="335" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Tasa 1</text>
+<text x="790" y="370" font-size="18" text-anchor="middle" fill="#0f172a">pesos (2,5; 0)</text>
+<text x="790" y="400" font-size="18" text-anchor="middle" fill="#0f172a">desplazamiento 1,118</text>
+<text x="790" y="430" font-size="18" text-anchor="middle" fill="#0f172a">probabilidad 0,9241</text>
+<text x="790" y="458" font-size="14" text-anchor="middle" fill="#475569">el segundo peso pasó de -1 a 0</text>
+</svg>

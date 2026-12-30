@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>RNN escalar desplegada en tres pasos de tiempo</title>
+<desc>Una red recurrente con un solo estado oculto se despliega en tres pasos. Las entradas son 1, 0 y 0, el estado inicial es 0 y los estados valen 0,7616, 0,5436 y 0,4094. Las mismas tres constantes w, u y b se reutilizan en cada paso.</desc>
+<defs><marker id="f" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La misma celda, usada tres veces</text>
+<text x="500" y="78" font-size="18" text-anchor="middle" fill="#475569">h_t = tanh(0,8 · h_(t-1) + 1,0 · x_t + 0)</text>
+<rect x="30" y="215" width="120" height="80" rx="12" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="90" y="248" font-size="18" text-anchor="middle" fill="#0f172a">estado</text>
+<text x="90" y="274" font-size="18" text-anchor="middle" fill="#0f172a">h0 = 0</text>
+<rect x="260" y="200" width="160" height="110" rx="14" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="340" y="238" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">paso 1</text>
+<text x="340" y="272" font-size="20" text-anchor="middle" fill="#0f172a">h1 = 0,7616</text>
+<rect x="540" y="200" width="160" height="110" rx="14" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="620" y="238" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">paso 2</text>
+<text x="620" y="272" font-size="20" text-anchor="middle" fill="#0f172a">h2 = 0,5436</text>
+<rect x="820" y="200" width="160" height="110" rx="14" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="900" y="238" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">paso 3</text>
+<text x="900" y="272" font-size="20" text-anchor="middle" fill="#0f172a">h3 = 0,4094</text>
+<g stroke="#334155" stroke-width="2.5" fill="none" marker-end="url(#f)">
+<line x1="150" y1="255" x2="256" y2="255"/>
+<line x1="420" y1="255" x2="536" y2="255"/>
+<line x1="700" y1="255" x2="816" y2="255"/>
+<line x1="340" y1="430" x2="340" y2="314"/>
+<line x1="620" y1="430" x2="620" y2="314"/>
+<line x1="900" y1="430" x2="900" y2="314"/>
+</g>
+<text x="205" y="238" font-size="16" text-anchor="middle" fill="#b91c1c">× 0,8</text>
+<text x="478" y="238" font-size="16" text-anchor="middle" fill="#b91c1c">× 0,8</text>
+<text x="758" y="238" font-size="16" text-anchor="middle" fill="#b91c1c">× 0,8</text>
+<rect x="270" y="435" width="140" height="50" rx="10" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="340" y="468" font-size="20" text-anchor="middle" fill="#0f172a">x1 = 1</text>
+<rect x="550" y="435" width="140" height="50" rx="10" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="620" y="468" font-size="20" text-anchor="middle" fill="#0f172a">x2 = 0</text>
+<rect x="830" y="435" width="140" height="50" rx="10" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="900" y="468" font-size="20" text-anchor="middle" fill="#0f172a">x3 = 0</text>
+<text x="500" y="145" font-size="18" text-anchor="middle" fill="#0f172a">El recuerdo del primer 1 se apaga solo: 0,7616, luego 0,5436, luego 0,4094</text>
+<text x="500" y="530" font-size="18" text-anchor="middle" fill="#475569">Los tres pasos comparten los mismos pesos; solo cambian la entrada y el estado que llega</text>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Un vecino más cercano frente a 25 con bagging</title>
+<desc>Curva verdadera del seno de 0 a 2 pi, el ajuste escalonado de un único vecino más cercano con 30 datos ruidosos, y el promedio de 25 ajustes con bagging, más cercano a la curva. Es una ilustración con 30 puntos y semilla distinta de la del laboratorio.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">El promedio de muchos ajustes ruidosos suaviza el ruido</text>
+<line x1="80" y1="300" x2="920" y2="300" stroke="#94a3b8" stroke-width="1.5"/>
+<polyline points="80,302 87,302 87,308 101,308 101,260 185,260 185,198 192,198 192,269 206,269 206,198 241,198 241,205 262,205 262,166 276,166 276,193 304,193 304,157 395,157 395,199 479,199 479,297 507,297 507,316 556,316 556,330 584,330 584,377 605,377 605,290 619,290 619,460 668,460 668,442 703,442 703,398 717,398 717,406 738,406 738,409 752,409 752,369 787,369 787,377 829,377 829,329 850,329 850,344 857,344 857,355 864,355 864,243 878,243 878,366 920,366" fill="none" stroke="#f97316" stroke-width="2.5"/>
+<polyline points="80,294 94,288 108,280 122,280 136,256 150,240 164,240 178,240 192,261 206,217 220,213 234,199 248,203 262,177 276,187 290,186 304,166 318,166 332,166 346,166 360,166 374,173 388,178 402,207 416,207 430,238 444,252 458,252 472,252 486,295 500,295 514,310 528,319 542,319 556,332 570,342 584,352 598,373 612,358 626,433 640,433 654,454 668,437 682,432 696,432 710,406 724,405 738,400 752,381 766,380 780,371 794,363 808,361 822,361 836,333 850,346 864,285 878,329 892,329 906,329 920,329" fill="none" stroke="#2563eb" stroke-width="3.5"/>
+<polyline points="80,300 108,281 136,263 164,247 192,233 220,222 248,214 276,210 304,210 332,214 360,222 388,233 416,247 444,263 472,281 500,300 528,319 556,337 584,353 612,367 640,378 668,386 696,390 724,390 752,386 780,378 808,367 836,353 864,337 892,319 920,300" fill="none" stroke="#15803d" stroke-width="3.5" stroke-dasharray="10 6"/>
+<line x1="150" y1="498" x2="190" y2="498" stroke="#15803d" stroke-width="3.5" stroke-dasharray="10 6"/>
+<text x="200" y="504" font-size="16" fill="#0f172a">Curva verdadera</text>
+<line x1="380" y1="498" x2="420" y2="498" stroke="#f97316" stroke-width="2.5"/>
+<text x="430" y="504" font-size="16" fill="#0f172a">Un vecino más cercano: 0,1433</text>
+<line x1="700" y1="498" x2="740" y2="498" stroke="#2563eb" stroke-width="3.5"/>
+<text x="750" y="504" font-size="16" fill="#0f172a">25 con bagging: 0,0721</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#475569">Errores cuadráticos medios medidos en el laboratorio; el dibujo usa 30 datos de una semilla distinta</text>
+</svg>

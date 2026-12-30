@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Red 784-128-10 con la primera capa congelada</title>
+<desc>Esquema de una red con entrada de 784, capa oculta de 128 y salida de 10. La primera capa preentrenada tiene 100 480 parámetros congelados. La segunda capa, nueva, tiene 1 290 parámetros entrenables, el 1,27 por ciento del total de 101 770.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Congelar lo general, entrenar lo específico</text>
+<rect x="40" y="180" width="140" height="120" rx="8" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="110" y="228" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Entrada</text>
+<text x="110" y="260" font-size="18" text-anchor="middle" fill="#0f172a">784</text>
+<rect x="280" y="150" width="240" height="180" rx="8" fill="#cbd5e1" stroke="#334155" stroke-width="3"/>
+<text x="400" y="190" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Capa 1 (preentrenada)</text>
+<text x="400" y="225" font-size="18" text-anchor="middle" fill="#0f172a">784 a 128</text>
+<text x="400" y="258" font-size="18" text-anchor="middle" fill="#0f172a">100 480 parámetros</text>
+<text x="400" y="300" font-size="18" text-anchor="middle" fill="#1d4ed8" font-weight="bold">CONGELADOS</text>
+<rect x="620" y="150" width="200" height="180" rx="8" fill="#fed7aa" stroke="#c2410c" stroke-width="3"/>
+<text x="720" y="190" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Capa 2 (nueva)</text>
+<text x="720" y="225" font-size="18" text-anchor="middle" fill="#0f172a">128 a 10</text>
+<text x="720" y="258" font-size="18" text-anchor="middle" fill="#0f172a">1 290 parámetros</text>
+<text x="720" y="300" font-size="18" text-anchor="middle" fill="#c2410c" font-weight="bold">ENTRENABLES</text>
+<rect x="880" y="180" width="100" height="120" rx="8" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="930" y="228" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Salida</text>
+<text x="930" y="260" font-size="18" text-anchor="middle" fill="#0f172a">10</text>
+<line x1="180" y1="240" x2="280" y2="240" stroke="#334155" stroke-width="3"/>
+<line x1="520" y1="240" x2="620" y2="240" stroke="#334155" stroke-width="3"/>
+<line x1="820" y1="240" x2="880" y2="240" stroke="#334155" stroke-width="3"/>
+<text x="570" y="228" font-size="16" text-anchor="middle" fill="#475569">128</text>
+<rect x="100" y="380" width="800" height="130" rx="8" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="420" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Se entrena el 1,27 % de los parámetros</text>
+<text x="500" y="455" font-size="18" text-anchor="middle" fill="#0f172a">1 290 de 101 770 (100 480 + 1 290). Con ajuste completo serían el 100 %.</text>
+<text x="500" y="490" font-size="16" text-anchor="middle" fill="#475569">Los gradientes de la tarea de destino solo llegan a la capa 2</text>
+</svg>

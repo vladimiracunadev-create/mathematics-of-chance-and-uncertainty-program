@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Componentes de la serie de demanda diaria</title>
+<desc>Tres paneles apilados: la tendencia, una recta que sube 0,2 por día desde 100; el patrón semanal de siete valores 0, -4, -6, -2, 3, 9 y 6 repetido dos veces; y una muestra de ruido con desviación 2. La suma de los tres da la serie observada.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Serie = tendencia + ciclo semanal + ruido</text>
+<rect x="60" y="60" width="880" height="140" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="80" y="88" font-size="18" fill="#2563eb" font-weight="bold">Tendencia: 100 + 0,2 t</text>
+<line x1="100" y1="180" x2="900" y2="100" stroke="#2563eb" stroke-width="4"/>
+<text x="900" y="192" font-size="16" text-anchor="end" fill="#475569">día 140: nivel 128</text>
+<rect x="60" y="215" width="880" height="160" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="80" y="243" font-size="18" fill="#15803d" font-weight="bold">Ciclo semanal (se repite cada 7 días)</text>
+<line x1="100" y1="320" x2="900" y2="320" stroke="#94a3b8" stroke-width="1.5"/>
+<g fill="#15803d" stroke="#14532d" stroke-width="1.5">
+<rect x="110" y="319" width="40" height="1"/>
+<rect x="170" y="320" width="40" height="16"/>
+<rect x="230" y="320" width="40" height="24"/>
+<rect x="290" y="320" width="40" height="8"/>
+<rect x="350" y="308" width="40" height="12"/>
+<rect x="410" y="284" width="40" height="36"/>
+<rect x="470" y="296" width="40" height="24"/>
+<rect x="530" y="319" width="40" height="1"/>
+<rect x="590" y="320" width="40" height="16"/>
+<rect x="650" y="320" width="40" height="24"/>
+<rect x="710" y="320" width="40" height="8"/>
+<rect x="770" y="308" width="40" height="12"/>
+<rect x="830" y="284" width="40" height="36"/>
+</g>
+<text x="130" y="362" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<text x="190" y="362" font-size="16" text-anchor="middle" fill="#0f172a">-4</text>
+<text x="250" y="362" font-size="16" text-anchor="middle" fill="#0f172a">-6</text>
+<text x="310" y="362" font-size="16" text-anchor="middle" fill="#0f172a">-2</text>
+<text x="370" y="362" font-size="16" text-anchor="middle" fill="#0f172a">3</text>
+<text x="430" y="362" font-size="16" text-anchor="middle" fill="#0f172a">9</text>
+<text x="490" y="362" font-size="16" text-anchor="middle" fill="#0f172a">6</text>
+<text x="880" y="362" font-size="16" text-anchor="end" fill="#475569">y así sucesivamente</text>
+<rect x="60" y="390" width="880" height="140" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="80" y="418" font-size="18" fill="#b91c1c" font-weight="bold">Ruido (desviación 2)</text>
+<polyline points="100,470 140,455 180,488 220,462 260,500 300,458 340,480 380,452 420,492 460,466 500,484 540,456 580,498 620,470 660,450 700,490 740,462 780,480 820,454 860,494 900,468" fill="none" stroke="#b91c1c" stroke-width="2.5"/>
+</svg>

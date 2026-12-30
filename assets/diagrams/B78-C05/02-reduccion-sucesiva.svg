@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Reducción sucesiva con 27, 9 y 3 configuraciones</title>
+<desc>Tres rondas. Ronda 1: 27 configuraciones con presupuesto 1, costo 27. Ronda 2: 9 configuraciones con presupuesto 3, costo 27. Ronda 3: 3 configuraciones con presupuesto 9, costo 27. Queda una configuración. Costo total 81 frente a 243 si se evalúa todo con presupuesto 9.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Menos configuraciones, más presupuesto: cada ronda cuesta lo mismo</text>
+<rect x="60" y="100" width="240" height="270" rx="8" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="180" y="140" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Ronda 1</text>
+<text x="180" y="190" font-size="18" text-anchor="middle" fill="#0f172a">27 configuraciones</text>
+<text x="180" y="225" font-size="18" text-anchor="middle" fill="#0f172a">presupuesto 1</text>
+<text x="180" y="300" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">costo 27</text>
+<rect x="380" y="170" width="240" height="140" rx="8" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="500" y="205" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Ronda 2</text>
+<text x="500" y="238" font-size="18" text-anchor="middle" fill="#0f172a">9 configuraciones</text>
+<text x="500" y="266" font-size="18" text-anchor="middle" fill="#0f172a">presupuesto 3</text>
+<text x="500" y="298" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">costo 27</text>
+<rect x="700" y="215" width="240" height="95" rx="8" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="820" y="243" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Ronda 3</text>
+<text x="820" y="268" font-size="16" text-anchor="middle" fill="#0f172a">3 configuraciones, presupuesto 9</text>
+<text x="820" y="297" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">costo 27</text>
+<line x1="300" y1="240" x2="378" y2="240" stroke="#334155" stroke-width="3"/>
+<line x1="620" y1="250" x2="698" y2="250" stroke="#334155" stroke-width="3"/>
+<text x="340" y="228" font-size="16" text-anchor="middle" fill="#475569">pasan 9</text>
+<text x="660" y="238" font-size="16" text-anchor="middle" fill="#475569">pasan 3</text>
+<rect x="60" y="410" width="880" height="110" rx="8" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="450" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Costo total: 27 + 27 + 27 = 81 frente a 27 x 9 = 243 si todo se evalúa a fondo</text>
+<text x="500" y="490" font-size="18" text-anchor="middle" fill="#0f172a">En 500 repeticiones eligió la mejor de las 27 en 298 ocasiones</text>
+</svg>

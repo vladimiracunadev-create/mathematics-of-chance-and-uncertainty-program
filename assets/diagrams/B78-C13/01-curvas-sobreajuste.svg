@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Curvas de entrenamiento y validación con sobreajuste</title>
+<desc>Dos curvas sobre el número de épocas en escala logarítmica de 10 a 1000. La pérdida de entrenamiento baja de 0,4459 a 0,0119. La pérdida de validación sube de 0,6468 a 1,0381. Una línea discontinua marca la época 20, donde la validación fue mínima y donde pararía la parada temprana.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Entrenar de más: lo que baja y lo que sube</text>
+<line x1="120" y1="470" x2="900" y2="470" stroke="#334155" stroke-width="2"/>
+<line x1="120" y1="100" x2="120" y2="470" stroke="#334155" stroke-width="2"/>
+<text x="120" y="496" font-size="16" text-anchor="middle" fill="#0f172a">10</text>
+<text x="386" y="496" font-size="16" text-anchor="middle" fill="#0f172a">50</text>
+<text x="614" y="496" font-size="16" text-anchor="middle" fill="#0f172a">200</text>
+<text x="766" y="496" font-size="16" text-anchor="middle" fill="#0f172a">500</text>
+<text x="880" y="496" font-size="16" text-anchor="middle" fill="#0f172a">1000</text>
+<text x="108" y="475" font-size="16" text-anchor="end" fill="#0f172a">0</text>
+<text x="108" y="311" font-size="16" text-anchor="end" fill="#0f172a">0,5</text>
+<text x="108" y="148" font-size="16" text-anchor="end" fill="#0f172a">1,0</text>
+<text x="510" y="526" font-size="16" text-anchor="middle" fill="#475569">Épocas (escala logarítmica)</text>
+<text x="40" y="90" font-size="16" fill="#475569">Entropía cruzada</text>
+<polyline points="120,324 386,406 614,451 766,462 880,466" fill="none" stroke="#0369a1" stroke-width="4"/>
+<circle cx="120" cy="324" r="6" fill="#0369a1"/>
+<circle cx="386" cy="406" r="6" fill="#0369a1"/>
+<circle cx="614" cy="451" r="6" fill="#0369a1"/>
+<circle cx="766" cy="462" r="6" fill="#0369a1"/>
+<circle cx="880" cy="466" r="6" fill="#0369a1"/>
+<polyline points="120,258 386,256 614,214 766,169 880,131" fill="none" stroke="#b45309" stroke-width="4"/>
+<circle cx="120" cy="258" r="6" fill="#b45309"/>
+<circle cx="386" cy="256" r="6" fill="#b45309"/>
+<circle cx="614" cy="214" r="6" fill="#b45309"/>
+<circle cx="766" cy="169" r="6" fill="#b45309"/>
+<circle cx="880" cy="131" r="6" fill="#b45309"/>
+<line x1="234" y1="110" x2="234" y2="470" stroke="#15803d" stroke-width="3" stroke-dasharray="8 6"/>
+<text x="244" y="130" font-size="16" fill="#15803d">época 20: mejor validación</text>
+<text x="640" y="446" font-size="18" fill="#0369a1" font-weight="bold">entrenamiento: 0,0119</text>
+<text x="500" y="145" font-size="18" fill="#b45309" font-weight="bold">validación: 1,0381</text>
+<line x1="120" y1="243" x2="900" y2="243" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 5"/>
+<text x="905" y="248" font-size="16" fill="#475569">0,693</text>
+</svg>

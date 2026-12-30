@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Error de tres pronósticos de un paso sobre una serie con incrementos AR(1)</title>
+<desc>En los 100 puntos de prueba el error absoluto medio es 0,994 para el ingenuo, 0,932 para la deriva y 0,766 para ARIMA(1,1,0). La media global da 77,94 y queda fuera de escala.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cada ingrediente baja el error un poco</text>
+<text x="500" y="75" font-size="18" text-anchor="middle" fill="#475569">MAE a un paso en 100 puntos de prueba, menor es mejor</text>
+<text x="40" y="172" font-size="20" fill="#0f172a">Ingenuo</text>
+<rect x="260" y="140" width="433.7" height="50" fill="#94a3b8"/>
+<text x="705.7" y="173" font-size="20" fill="#0f172a" font-weight="bold">0,994</text>
+<text x="40" y="257" font-size="20" fill="#0f172a">Deriva</text>
+<rect x="260" y="225" width="406.7" height="50" fill="#94a3b8"/>
+<text x="678.7" y="258" font-size="20" fill="#0f172a" font-weight="bold">0,932</text>
+<text x="40" y="342" font-size="20" fill="#0f172a">ARIMA(1,1,0)</text>
+<rect x="260" y="310" width="334.3" height="50" fill="#22c55e"/>
+<text x="606.3" y="343" font-size="20" fill="#0f172a" font-weight="bold">0,766</text>
+<rect x="40" y="420" width="920" height="90" rx="10" fill="#fecaca" stroke="#b91c1c" stroke-width="2"/>
+<text x="500" y="458" font-size="20" text-anchor="middle" fill="#0f172a">La media global da 77,94 y no cabe en la escala:</text>
+<text x="500" y="490" font-size="20" text-anchor="middle" fill="#0f172a">ignorar la tendencia es el peor error posible</text>
+</svg>

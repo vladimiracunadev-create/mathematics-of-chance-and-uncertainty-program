@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Optimizadores y ruido del minilote</title>
+<desc>A la izquierda, tres barras con los pasos que necesita cada método para acercarse al mínimo de una parábola mal condicionada: descenso simple 361, con momento 108 y Adam 82. A la derecha, tres barras con la varianza observada del gradiente de un minilote de 1, 10 y 100 ejemplos: 33,74, 3,369 y 0,341.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Más inteligencia en el paso y menos ruido en el gradiente</text>
+<text x="250" y="95" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Pasos hasta acercarse al mínimo</text>
+<text x="750" y="95" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Varianza del gradiente</text>
+<line x1="500" y1="110" x2="500" y2="480" stroke="#94a3b8" stroke-width="2"/>
+<text x="30" y="190" font-size="18" fill="#0f172a">Simple</text>
+<rect x="130" y="165" width="288" height="36" fill="#0369a1"/>
+<text x="425" y="192" font-size="18" fill="#0f172a">361</text>
+<text x="30" y="290" font-size="18" fill="#0f172a">Momento</text>
+<rect x="130" y="265" width="86" height="36" fill="#0369a1"/>
+<text x="224" y="292" font-size="18" fill="#0f172a">108</text>
+<text x="30" y="390" font-size="18" fill="#0f172a">Adam</text>
+<rect x="130" y="365" width="65" height="36" fill="#0369a1"/>
+<text x="203" y="392" font-size="18" fill="#0f172a">82</text>
+<text x="520" y="190" font-size="18" fill="#0f172a">b = 1</text>
+<rect x="600" y="165" width="300" height="36" fill="#b45309"/>
+<text x="908" y="192" font-size="18" fill="#0f172a">33,74</text>
+<text x="520" y="290" font-size="18" fill="#0f172a">b = 10</text>
+<rect x="600" y="265" width="30" height="36" fill="#b45309"/>
+<text x="640" y="292" font-size="18" fill="#0f172a">3,369</text>
+<text x="520" y="390" font-size="18" fill="#0f172a">b = 100</text>
+<rect x="600" y="365" width="3" height="36" fill="#b45309"/>
+<text x="614" y="392" font-size="18" fill="#0f172a">0,341</text>
+<text x="500" y="525" font-size="16" text-anchor="middle" fill="#475569">Izquierda: parábola 0,5 (100 x al cuadrado + y al cuadrado). Derecha: b es el tamaño del minilote.</text>
+</svg>

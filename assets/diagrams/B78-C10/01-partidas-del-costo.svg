@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Las partidas del costo de un modelo</title>
+<desc>Seis cajas ordenadas en dos filas: datos, entrenamiento, búsqueda de configuraciones, uso o inferencia, vigilancia y mantenimiento, y reproducibilidad. Cada caja trae una cifra o idea del laboratorio, como 625 entrenamientos para una rejilla o 1,00 kilovatio hora para un entrenamiento hipotético.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">El costo de un modelo tiene seis partidas</text>
+<rect x="30" y="80" width="300" height="190" rx="10" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="180" y="112" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">1. Datos</text>
+<text x="180" y="148" font-size="16" text-anchor="middle" fill="#0f172a">Recoger, limpiar, etiquetar</text>
+<text x="180" y="172" font-size="16" text-anchor="middle" fill="#0f172a">y guardar. Más datos ayudan,</text>
+<text x="180" y="196" font-size="16" text-anchor="middle" fill="#0f172a">pero con rendimientos</text>
+<text x="180" y="220" font-size="16" text-anchor="middle" fill="#0f172a">decrecientes.</text>
+<text x="180" y="252" font-size="16" text-anchor="middle" fill="#475569">Dividir el exceso entre 2: 4 veces más</text>
+<rect x="350" y="80" width="300" height="190" rx="10" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="500" y="112" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">2. Entrenamiento</text>
+<text x="500" y="148" font-size="16" text-anchor="middle" fill="#0f172a">Operaciones, memoria y</text>
+<text x="500" y="172" font-size="16" text-anchor="middle" fill="#0f172a">energía de ajustar los pesos.</text>
+<text x="500" y="196" font-size="16" text-anchor="middle" fill="#0f172a">Se paga una vez por versión.</text>
+<text x="500" y="252" font-size="16" text-anchor="middle" fill="#475569">Ejemplo: 1,20e18 FLOP, 1,00 kWh</text>
+<rect x="670" y="80" width="300" height="190" rx="10" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="820" y="112" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">3. Búsqueda</text>
+<text x="820" y="148" font-size="16" text-anchor="middle" fill="#0f172a">Probar configuraciones y</text>
+<text x="820" y="172" font-size="16" text-anchor="middle" fill="#0f172a">pliegues multiplica el</text>
+<text x="820" y="196" font-size="16" text-anchor="middle" fill="#0f172a">entrenamiento.</text>
+<text x="820" y="252" font-size="16" text-anchor="middle" fill="#475569">Rejilla 5x5x5 con 5 pliegues: 625</text>
+<rect x="30" y="300" width="300" height="190" rx="10" fill="#fce7f3" stroke="#be185d" stroke-width="2"/>
+<text x="180" y="332" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">4. Uso</text>
+<text x="180" y="368" font-size="16" text-anchor="middle" fill="#0f172a">Cada consulta cuesta. Con</text>
+<text x="180" y="392" font-size="16" text-anchor="middle" fill="#0f172a">muchas consultas, esta partida</text>
+<text x="180" y="416" font-size="16" text-anchor="middle" fill="#0f172a">domina sobre el entrenamiento.</text>
+<text x="180" y="472" font-size="16" text-anchor="middle" fill="#475569">Costo total = entrenar + uso</text>
+<rect x="350" y="300" width="300" height="190" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="500" y="332" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">5. Vigilancia</text>
+<text x="500" y="368" font-size="16" text-anchor="middle" fill="#0f172a">Detectar deriva, reentrenar,</text>
+<text x="500" y="392" font-size="16" text-anchor="middle" fill="#0f172a">corregir fallos y atender</text>
+<text x="500" y="416" font-size="16" text-anchor="middle" fill="#0f172a">a las personas afectadas.</text>
+<text x="500" y="472" font-size="16" text-anchor="middle" fill="#475569">Rara vez entra en la cuenta</text>
+<rect x="670" y="300" width="300" height="190" rx="10" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="820" y="332" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">6. Reproducir</text>
+<text x="820" y="368" font-size="16" text-anchor="middle" fill="#0f172a">Guardar versiones, semillas</text>
+<text x="820" y="392" font-size="16" text-anchor="middle" fill="#0f172a">y entornos para poder repetir</text>
+<text x="820" y="416" font-size="16" text-anchor="middle" fill="#0f172a">el resultado más adelante.</text>
+<text x="820" y="472" font-size="16" text-anchor="middle" fill="#475569">Sin esto, nadie puede auditar</text>
+<text x="500" y="530" font-size="16" text-anchor="middle" fill="#475569">Cifras de ejemplo con supuestos inventados, explicados en el laboratorio.</text>
+</svg>

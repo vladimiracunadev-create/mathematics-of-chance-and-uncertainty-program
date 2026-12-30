@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Inflación del mejor de k configuraciones idénticas</title>
+<desc>Cuatro barras con el máximo medio de la precisión de validación cuando todas las configuraciones valen 0,70: 0,6999 con 1 configuración, 0,7511 con 10, 0,7799 con 100 y 0,8023 con 1000. Una línea marca la calidad verdadera 0,70. La altura es proporcional a la precisión sobre una base de 0,65.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Mismo valor real, puntaje cada vez más alto</text>
+<line x1="80" y1="460" x2="940" y2="460" stroke="#334155" stroke-width="2"/>
+<rect x="130" y="372" width="140" height="88" fill="#38bdf8" stroke="#334155" stroke-width="2"/>
+<rect x="340" y="282" width="140" height="178" fill="#38bdf8" stroke="#334155" stroke-width="2"/>
+<rect x="550" y="231" width="140" height="229" fill="#fb923c" stroke="#334155" stroke-width="2"/>
+<rect x="760" y="190" width="140" height="270" fill="#ef4444" stroke="#334155" stroke-width="2"/>
+<line x1="80" y1="372" x2="940" y2="372" stroke="#15803d" stroke-width="3" stroke-dasharray="10 6"/>
+<text x="895" y="362" font-size="16" text-anchor="end" fill="#15803d" font-weight="bold">verdadera 0,70</text>
+<text x="200" y="500" font-size="18" text-anchor="middle" fill="#0f172a">k = 1</text>
+<text x="410" y="500" font-size="18" text-anchor="middle" fill="#0f172a">k = 10</text>
+<text x="620" y="500" font-size="18" text-anchor="middle" fill="#0f172a">k = 100</text>
+<text x="830" y="500" font-size="18" text-anchor="middle" fill="#0f172a">k = 1000</text>
+<text x="200" y="415" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">0,6999</text>
+<text x="410" y="325" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">0,7511</text>
+<text x="620" y="274" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">0,7799</text>
+<text x="830" y="233" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">0,8023</text>
+<text x="500" y="85" font-size="18" text-anchor="middle" fill="#475569">Máximo medio de validación (200 casos) entre k configuraciones idénticas</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#475569">Altura proporcional a la precisión sobre una base de 0,65; la diferencia con la línea verde es pura selección sobre ruido</text>
+</svg>
