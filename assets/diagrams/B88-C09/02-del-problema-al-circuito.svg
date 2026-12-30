@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Del problema al circuito en un recorrido de ocho ciudades</title>
+<desc>Cadena de cinco pasos. Un recorrido de ocho ciudades tiene 40.320 órdenes posibles; su formulación uno de n usa 64 variables; hay 896 acoplos no nulos de 2.016 pares posibles; un circuito de una capa lleva 1.792 puertas de dos cúbits; con un error de una milésima por puerta la fidelidad estimada es 0,166.</desc>
+<defs>
+<marker id="fl2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker>
+</defs>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cada paso del camino cambia la cifra</text>
+<text x="500" y="72" font-size="16" text-anchor="middle" fill="#475569">Caso de c = 8 ciudades, una capa (p = 1) y error hipotético de 0,001 por puerta</text>
+
+<rect x="16" y="130" width="176" height="210" rx="10" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="104" y="165" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Problema</text>
+<text x="104" y="205" font-size="16" text-anchor="middle" fill="#0f172a">8 ciudades</text>
+<text x="104" y="235" font-size="16" text-anchor="middle" fill="#0f172a">8! = 40.320</text>
+<text x="104" y="260" font-size="16" text-anchor="middle" fill="#0f172a">recorridos</text>
+<text x="104" y="310" font-size="16" text-anchor="middle" fill="#475569">paso 1</text>
+
+<rect x="214" y="130" width="176" height="210" rx="10" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="302" y="165" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Variables</text>
+<text x="302" y="205" font-size="16" text-anchor="middle" fill="#0f172a">64 = 8 x 8</text>
+<text x="302" y="235" font-size="16" text-anchor="middle" fill="#0f172a">una por ciudad</text>
+<text x="302" y="260" font-size="16" text-anchor="middle" fill="#0f172a">y posición</text>
+<text x="302" y="310" font-size="16" text-anchor="middle" fill="#475569">paso 2</text>
+
+<rect x="412" y="130" width="176" height="210" rx="10" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="500" y="165" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Acoplos</text>
+<text x="500" y="205" font-size="16" text-anchor="middle" fill="#0f172a">896 no nulos</text>
+<text x="500" y="235" font-size="16" text-anchor="middle" fill="#0f172a">de 2.016 pares</text>
+<text x="500" y="260" font-size="16" text-anchor="middle" fill="#0f172a">posibles</text>
+<text x="500" y="310" font-size="16" text-anchor="middle" fill="#475569">paso 3</text>
+
+<rect x="610" y="130" width="176" height="210" rx="10" fill="#fed7aa" stroke="#334155" stroke-width="2"/>
+<text x="698" y="165" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Puertas</text>
+<text x="698" y="205" font-size="16" text-anchor="middle" fill="#0f172a">1.792 de dos</text>
+<text x="698" y="235" font-size="16" text-anchor="middle" fill="#0f172a">cúbits (dos por</text>
+<text x="698" y="260" font-size="16" text-anchor="middle" fill="#0f172a">cada acoplo)</text>
+<text x="698" y="310" font-size="16" text-anchor="middle" fill="#475569">paso 4</text>
+
+<rect x="808" y="130" width="176" height="210" rx="10" fill="#fca5a5" stroke="#334155" stroke-width="2"/>
+<text x="896" y="165" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Fidelidad</text>
+<text x="896" y="205" font-size="16" text-anchor="middle" fill="#0f172a">0,999 elevado</text>
+<text x="896" y="235" font-size="16" text-anchor="middle" fill="#0f172a">a 1.792 da</text>
+<text x="896" y="260" font-size="16" text-anchor="middle" fill="#0f172a">0,166</text>
+<text x="896" y="310" font-size="16" text-anchor="middle" fill="#475569">paso 5</text>
+
+<line x1="193" y1="235" x2="211" y2="235" stroke="#334155" stroke-width="3" marker-end="url(#fl2)"/>
+<line x1="391" y1="235" x2="409" y2="235" stroke="#334155" stroke-width="3" marker-end="url(#fl2)"/>
+<line x1="589" y1="235" x2="607" y2="235" stroke="#334155" stroke-width="3" marker-end="url(#fl2)"/>
+<line x1="787" y1="235" x2="805" y2="235" stroke="#334155" stroke-width="3" marker-end="url(#fl2)"/>
+
+<rect x="16" y="380" width="968" height="130" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="418" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Lectura honesta de la escalabilidad</text>
+<text x="500" y="450" font-size="16" text-anchor="middle" fill="#0f172a">El problema original tiene 8 ciudades; el circuito, más de mil puertas de dos cúbits.</text>
+<text x="500" y="476" font-size="16" text-anchor="middle" fill="#0f172a">El error por puerta es una hipótesis, no la medida de un dispositivo concreto.</text>
+<text x="500" y="500" font-size="16" text-anchor="middle" fill="#475569">Las cifras de los pasos 2 a 5 salen del programa del laboratorio.</text>
+</svg>

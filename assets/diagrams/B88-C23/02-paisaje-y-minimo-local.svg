@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Paisaje de energía con un mínimo local y uno global</title>
+<desc>Curva con dos valles. La búsqueda local queda atrapada en el valle de la izquierda, que es un mínimo local. El recocido simulado puede cruzar la colina intermedia con una probabilidad que depende de la temperatura y llegar al valle más profundo de la derecha.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Por qué mejorar siempre no basta</text>
+<polyline points="60,200 130,130 200,230 260,380 310,310 370,190 430,140 500,250 580,440 650,340 720,210 800,140 940,190" fill="none" stroke="#1e293b" stroke-width="4" stroke-linejoin="round"/>
+<line x1="40" y1="480" x2="960" y2="480" stroke="#94a3b8" stroke-width="2"/>
+<text x="500" y="508" font-size="16" text-anchor="middle" fill="#475569">repartos de los nodos (cada punto es un reparto; vecinos = un nodo cambiado de lado)</text>
+<text x="50" y="90" font-size="16" fill="#475569">energía = −(aristas cortadas)</text>
+<text x="50" y="112" font-size="16" fill="#475569">menor es mejor</text>
+<circle cx="260" cy="380" r="13" fill="#2563eb"/>
+<text x="260" y="425" font-size="17" text-anchor="middle" fill="#1e3a8a" font-weight="bold">mínimo local</text>
+<text x="260" y="448" font-size="16" text-anchor="middle" fill="#1e3a8a">la búsqueda local se detiene</text>
+<circle cx="580" cy="440" r="13" fill="#16a34a"/>
+<text x="580" y="466" font-size="17" text-anchor="middle" fill="#14532d" font-weight="bold">mínimo global</text>
+<path d="M 275 345 C 340 120 480 120 565 405" fill="none" stroke="#d97706" stroke-width="4" stroke-dasharray="10 7"/>
+<polygon points="565,405 551,392 571,388" fill="#d97706"/>
+<text x="420" y="92" font-size="17" text-anchor="middle" fill="#78350f" font-weight="bold">recocido: sube la colina con</text>
+<text x="420" y="115" font-size="17" text-anchor="middle" fill="#78350f" font-weight="bold">probabilidad exp(−Δ/T)</text>
+<text x="780" y="300" font-size="16" fill="#0f172a">T alta: cruza casi siempre,</text>
+<text x="780" y="324" font-size="16" fill="#0f172a">pero no se queda abajo.</text>
+<text x="780" y="360" font-size="16" fill="#0f172a">T baja: se queda abajo,</text>
+<text x="780" y="384" font-size="16" fill="#0f172a">pero ya no cruza.</text>
+</svg>

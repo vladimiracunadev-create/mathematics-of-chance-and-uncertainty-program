@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Probabilidad del estado fundamental según el tiempo total del recocido</title>
+<desc>Barras de la probabilidad de terminar en el estado fundamental clásico del anillo de cuatro espines: 0,147 con T igual a 1, 0,311 con T igual a 2, 0,532 con 5, 0,696 con 10, 0,863 con 20 y 0,991 con 50. Una línea discontinua marca la estimación adiabática de unos 7 de tiempo.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Recocer más despacio acerca la probabilidad a 1</text>
+<line x1="130" y1="440" x2="900" y2="440" stroke="#334155" stroke-width="2"/>
+<line x1="130" y1="140" x2="130" y2="440" stroke="#334155" stroke-width="2"/>
+<g stroke="#cbd5e1" stroke-width="1">
+<line x1="130" y1="290" x2="900" y2="290"/>
+<line x1="130" y1="140" x2="900" y2="140"/>
+</g>
+<g font-size="16" fill="#475569" text-anchor="end">
+<text x="120" y="446">0</text>
+<text x="120" y="296">0,5</text>
+<text x="120" y="146">1</text>
+</g>
+<g fill="#1f6feb" stroke="#334155" stroke-width="1">
+<rect x="160" y="396" width="90" height="44"/>
+<rect x="285" y="347" width="90" height="93"/>
+<rect x="410" y="281" width="90" height="159"/>
+<rect x="590" y="231" width="90" height="209"/>
+<rect x="715" y="181" width="90" height="259"/>
+<rect x="820" y="143" width="70" height="297"/>
+</g>
+<g font-size="18" fill="#0f172a" text-anchor="middle" font-weight="bold">
+<text x="205" y="386">0,147</text>
+<text x="330" y="337">0,311</text>
+<text x="455" y="271">0,532</text>
+<text x="635" y="221">0,696</text>
+<text x="760" y="171">0,863</text>
+<text x="855" y="133">0,991</text>
+</g>
+<g font-size="18" fill="#0f172a" text-anchor="middle">
+<text x="205" y="468">T = 1</text>
+<text x="330" y="468">T = 2</text>
+<text x="455" y="468">T = 5</text>
+<text x="635" y="468">T = 10</text>
+<text x="760" y="468">T = 20</text>
+<text x="855" y="468">T = 50</text>
+</g>
+<line x1="545" y1="170" x2="545" y2="440" stroke="#e11d48" stroke-width="2" stroke-dasharray="10 6"/>
+<rect x="505" y="150" width="80" height="26" rx="5" fill="#ffe4e6" stroke="#e11d48" stroke-width="1"/>
+<text x="545" y="169" font-size="16" text-anchor="middle" fill="#881337">T ≈ 7</text>
+<text x="500" y="505" font-size="16" text-anchor="middle" fill="#475569">La estimación T mucho mayor que 7 sirve de orden de magnitud: con T = 10 aún se pierde un 30 %.</text>
+<text x="500" y="530" font-size="16" text-anchor="middle" fill="#475569">Simulación exacta de 4 espines sin ruido ni temperatura; no describe un dispositivo real.</text>
+</svg>

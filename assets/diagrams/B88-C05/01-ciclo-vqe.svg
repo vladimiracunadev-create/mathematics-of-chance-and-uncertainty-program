@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>El ciclo de VQE entre el procesador cuántico y el clásico</title>
+<desc>Cuatro cajas conectadas en ciclo. Los parámetros theta alimentan un circuito de preparación; el estado se mide en varias bases para estimar los términos del hamiltoniano; la energía estimada pasa a un optimizador clásico que propone nuevos parámetros. Una nota recuerda que la energía de cualquier estado de prueba es mayor o igual que la energía mínima.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Preparar, medir, sumar y corregir</text>
+<rect x="60" y="100" width="260" height="130" rx="12" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="190" y="140" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">1. Circuito con parámetros</text>
+<text x="190" y="172" font-size="16" text-anchor="middle" fill="#0f172a">prepara el estado de prueba</text>
+<text x="190" y="196" font-size="16" text-anchor="middle" fill="#0f172a">|psi(theta)&gt; a partir de |0...0&gt;</text>
+<rect x="680" y="100" width="260" height="130" rx="12" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="810" y="140" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">2. Medición</text>
+<text x="810" y="172" font-size="16" text-anchor="middle" fill="#0f172a">muchos disparos por cada base</text>
+<text x="810" y="196" font-size="16" text-anchor="middle" fill="#0f172a">(Z, X, ...) según los términos de H</text>
+<rect x="680" y="340" width="260" height="130" rx="12" fill="#dcfce7" stroke="#334155" stroke-width="2"/>
+<text x="810" y="380" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">3. Energía estimada</text>
+<text x="810" y="412" font-size="16" text-anchor="middle" fill="#0f172a">suma de los promedios por los</text>
+<text x="810" y="436" font-size="16" text-anchor="middle" fill="#0f172a">coeficientes: E(theta) aproximada</text>
+<rect x="60" y="340" width="260" height="130" rx="12" fill="#fed7aa" stroke="#334155" stroke-width="2"/>
+<text x="190" y="380" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">4. Optimizador clásico</text>
+<text x="190" y="412" font-size="16" text-anchor="middle" fill="#0f172a">elige nuevos theta para bajar E</text>
+<text x="190" y="436" font-size="16" text-anchor="middle" fill="#0f172a">(gradiente o búsqueda directa)</text>
+<g stroke="#334155" stroke-width="4" fill="none">
+<line x1="322" y1="165" x2="668" y2="165"/><line x1="810" y1="232" x2="810" y2="328"/><line x1="678" y1="405" x2="332" y2="405"/><line x1="190" y1="338" x2="190" y2="242"/>
+</g>
+<g fill="#334155">
+<polygon points="680,165 664,157 664,173"/><polygon points="810,338 802,322 818,322"/><polygon points="320,405 336,397 336,413"/><polygon points="190,230 182,246 198,246"/>
+</g>
+<rect x="350" y="255" width="300" height="62" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="282" font-size="16" text-anchor="middle" fill="#0f172a">Principio variacional:</text>
+<text x="500" y="304" font-size="16" text-anchor="middle" fill="#0f172a">E(theta) nunca baja de E0</text>
+<text x="500" y="510" font-size="16" text-anchor="middle" fill="#334155">El ciclo se repite hasta que E deja de bajar o se agota el presupuesto de disparos.</text>
+</svg>

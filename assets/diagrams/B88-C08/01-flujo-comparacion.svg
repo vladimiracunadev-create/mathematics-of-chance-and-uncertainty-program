@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Flujo de una comparación justa con líneas base clásicas</title>
+<desc>Tres columnas de izquierda a derecha. Primero se fijan instancias, óptimo exacto y presupuesto. Después compiten el muestreo aleatorio, el descenso voraz, el recocido simulado y el método cuántico. Al final se miden la brecha de optimalidad, la tasa de éxito y el tiempo hasta la solución. Una flecha de retorno indica añadir instancias si el resultado depende de ellas.</desc>
+<defs>
+<marker id="fl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker>
+</defs>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Una comparación justa fija las reglas antes de medir</text>
+<text x="170" y="95" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">1. Se fija antes</text>
+<text x="500" y="95" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">2. Compiten</text>
+<text x="830" y="95" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">3. Se miden</text>
+
+<rect x="40" y="110" width="260" height="75" rx="8" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="170" y="142" font-size="18" text-anchor="middle" fill="#0f172a">Instancias</text>
+<text x="170" y="168" font-size="16" text-anchor="middle" fill="#334155">con semilla declarada</text>
+<rect x="40" y="200" width="260" height="75" rx="8" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="170" y="232" font-size="18" text-anchor="middle" fill="#0f172a">Óptimo exacto</text>
+<text x="170" y="258" font-size="16" text-anchor="middle" fill="#334155">por enumeración</text>
+<rect x="40" y="290" width="260" height="75" rx="8" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="170" y="322" font-size="18" text-anchor="middle" fill="#0f172a">Mismo presupuesto</text>
+<text x="170" y="348" font-size="16" text-anchor="middle" fill="#334155">600 evaluaciones</text>
+
+<rect x="370" y="110" width="260" height="75" rx="8" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="500" y="142" font-size="18" text-anchor="middle" fill="#0f172a">Muestreo aleatorio</text>
+<text x="500" y="168" font-size="16" text-anchor="middle" fill="#334155">el suelo</text>
+<rect x="370" y="200" width="260" height="75" rx="8" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="500" y="232" font-size="18" text-anchor="middle" fill="#0f172a">Descenso voraz</text>
+<text x="500" y="258" font-size="16" text-anchor="middle" fill="#334155">con reinicios</text>
+<rect x="370" y="290" width="260" height="75" rx="8" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="500" y="322" font-size="18" text-anchor="middle" fill="#0f172a">Recocido simulado</text>
+<text x="500" y="348" font-size="16" text-anchor="middle" fill="#334155">con ajuste declarado</text>
+<rect x="370" y="380" width="260" height="75" rx="8" fill="#ffffff" stroke="#334155" stroke-width="2" stroke-dasharray="8 5"/>
+<text x="500" y="412" font-size="18" text-anchor="middle" fill="#0f172a">Método cuántico</text>
+<text x="500" y="438" font-size="16" text-anchor="middle" fill="#334155">simulado o medido</text>
+
+<rect x="700" y="110" width="260" height="75" rx="8" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="830" y="142" font-size="18" text-anchor="middle" fill="#0f172a">Brecha</text>
+<text x="830" y="168" font-size="16" text-anchor="middle" fill="#334155">distancia al óptimo</text>
+<rect x="700" y="200" width="260" height="75" rx="8" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="830" y="232" font-size="18" text-anchor="middle" fill="#0f172a">Tasa de éxito</text>
+<text x="830" y="258" font-size="16" text-anchor="middle" fill="#334155">frecuencia del óptimo</text>
+<rect x="700" y="290" width="260" height="75" rx="8" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="830" y="322" font-size="18" text-anchor="middle" fill="#0f172a">Tiempo hasta solución</text>
+<text x="830" y="348" font-size="16" text-anchor="middle" fill="#334155">coste al 99 %</text>
+
+<line x1="302" y1="237" x2="366" y2="237" stroke="#334155" stroke-width="3" marker-end="url(#fl)"/>
+<line x1="632" y1="237" x2="696" y2="237" stroke="#334155" stroke-width="3" marker-end="url(#fl)"/>
+
+<path d="M830 368 L830 525 L170 525 L170 370" fill="none" stroke="#b45309" stroke-width="3" stroke-dasharray="10 6" marker-end="url(#fl)"/>
+<text x="500" y="508" font-size="16" text-anchor="middle" fill="#0f172a">Si depende de la instancia: añadir instancias, no elegir las favorables</text>
+</svg>

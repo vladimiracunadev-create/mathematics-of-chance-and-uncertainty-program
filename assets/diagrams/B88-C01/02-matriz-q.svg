@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>La matriz Q del problema de corte máximo</title>
+<desc>Matriz triangular superior de cinco por cinco. La diagonal contiene menos el grado de cada nodo y las posiciones de las aristas contienen el número 2. El resto de las celdas vale cero.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La matriz Q: diagonal = lineal, fuera de la diagonal = pares</text>
+<g font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">
+<text x="210" y="125">x0</text><text x="290" y="125">x1</text><text x="370" y="125">x2</text><text x="450" y="125">x3</text><text x="530" y="125">x4</text>
+<text x="120" y="187">x0</text><text x="120" y="267">x1</text><text x="120" y="347">x2</text><text x="120" y="427">x3</text><text x="120" y="507">x4</text>
+</g>
+<g stroke="#334155" stroke-width="2">
+<rect x="170" y="140" width="80" height="80" fill="#fed7aa"/><rect x="250" y="140" width="80" height="80" fill="#bae6fd"/><rect x="330" y="140" width="80" height="80" fill="#bae6fd"/><rect x="410" y="140" width="80" height="80" fill="#ffffff"/><rect x="490" y="140" width="80" height="80" fill="#bae6fd"/>
+<rect x="170" y="220" width="80" height="80" fill="#e2e8f0"/><rect x="250" y="220" width="80" height="80" fill="#fed7aa"/><rect x="330" y="220" width="80" height="80" fill="#bae6fd"/><rect x="410" y="220" width="80" height="80" fill="#ffffff"/><rect x="490" y="220" width="80" height="80" fill="#ffffff"/>
+<rect x="170" y="300" width="80" height="80" fill="#e2e8f0"/><rect x="250" y="300" width="80" height="80" fill="#e2e8f0"/><rect x="330" y="300" width="80" height="80" fill="#fed7aa"/><rect x="410" y="300" width="80" height="80" fill="#bae6fd"/><rect x="490" y="300" width="80" height="80" fill="#ffffff"/>
+<rect x="170" y="380" width="80" height="80" fill="#e2e8f0"/><rect x="250" y="380" width="80" height="80" fill="#e2e8f0"/><rect x="330" y="380" width="80" height="80" fill="#e2e8f0"/><rect x="410" y="380" width="80" height="80" fill="#fed7aa"/><rect x="490" y="380" width="80" height="80" fill="#bae6fd"/>
+<rect x="170" y="460" width="80" height="60" fill="#e2e8f0"/><rect x="250" y="460" width="80" height="60" fill="#e2e8f0"/><rect x="330" y="460" width="80" height="60" fill="#e2e8f0"/><rect x="410" y="460" width="80" height="60" fill="#e2e8f0"/><rect x="490" y="460" width="80" height="60" fill="#fed7aa"/>
+</g>
+<g font-size="22" text-anchor="middle" fill="#0f172a">
+<text x="210" y="188">-3</text><text x="290" y="188">2</text><text x="370" y="188">2</text><text x="450" y="188">0</text><text x="530" y="188">2</text>
+<text x="290" y="268">-2</text><text x="370" y="268">2</text><text x="450" y="268">0</text><text x="530" y="268">0</text>
+<text x="370" y="348">-3</text><text x="450" y="348">2</text><text x="530" y="348">0</text>
+<text x="450" y="428">-2</text><text x="530" y="428">2</text>
+<text x="530" y="498">-2</text>
+</g>
+<rect x="620" y="130" width="340" height="300" rx="12" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<g font-size="16" fill="#0f172a">
+<text x="640" y="162" font-weight="bold" font-size="18">Leyenda</text>
+<rect x="640" y="180" width="22" height="22" fill="#fed7aa" stroke="#334155"/><text x="672" y="198">Diagonal: menos el grado</text>
+<rect x="640" y="215" width="22" height="22" fill="#bae6fd" stroke="#334155"/><text x="672" y="233">Arista: coeficiente 2</text>
+<rect x="640" y="250" width="22" height="22" fill="#ffffff" stroke="#334155"/><text x="672" y="268">Sin arista: cero</text>
+<rect x="640" y="285" width="22" height="22" fill="#e2e8f0" stroke="#334155"/><text x="672" y="303">Triángulo inferior: vacío</text>
+<text x="640" y="345">Los grados son 3, 2, 3, 2 y 2.</text>
+<text x="640" y="375">Hay seis aristas, seis números 2.</text>
+<text x="640" y="405">Valor: f(x) = suma de Q[i][j] x_i x_j.</text>
+</g>
+</svg>

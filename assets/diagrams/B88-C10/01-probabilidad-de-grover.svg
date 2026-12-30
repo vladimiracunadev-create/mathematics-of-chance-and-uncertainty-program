@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Probabilidad de éxito de Grover con 6 cúbits y una solución</title>
+<desc>Curva de la probabilidad de medir la solución marcada, en función del número de iteraciones del algoritmo de Grover, de 0 a 12. Sube desde 0,016 hasta 0,997 en la sexta iteración y vuelve a bajar hasta casi cero en la duodécima.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Grover: acertar a tiempo y no pasarse</text>
+<text x="500" y="64" font-size="16" text-anchor="middle" fill="#475569">N = 64 asignaciones, una solución marcada, simulación con amplitudes reales</text>
+
+<line x1="100" y1="470" x2="100" y2="110" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="470" x2="920" y2="470" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="130" x2="920" y2="130" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="100" y1="300" x2="920" y2="300" stroke="#cbd5e1" stroke-width="1"/>
+<text x="90" y="476" font-size="16" text-anchor="end" fill="#0f172a">0</text>
+<text x="90" y="306" font-size="16" text-anchor="end" fill="#0f172a">0,5</text>
+<text x="90" y="136" font-size="16" text-anchor="end" fill="#0f172a">1</text>
+
+<rect x="470" y="110" width="60" height="360" fill="#bbf7d0" opacity="0.5"/>
+<polyline points="100.0,464.7 166.7,424.2 233.3,353.1 300.0,268.9 366.7,192.4 433.3,142.4 500.0,131.2 566.7,161.5 633.3,225.9 700.0,308.5 766.7,389.1 833.3,447.7 900.0,470.0" fill="none" stroke="#2563eb" stroke-width="4"/>
+<circle cx="100.0" cy="464.7" r="6" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<circle cx="166.7" cy="424.2" r="6" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<circle cx="233.3" cy="353.1" r="6" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<circle cx="300.0" cy="268.9" r="6" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<circle cx="366.7" cy="192.4" r="6" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<circle cx="433.3" cy="142.4" r="6" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<circle cx="500.0" cy="131.2" r="8" fill="#86efac" stroke="#334155" stroke-width="2"/>
+<circle cx="566.7" cy="161.5" r="6" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<circle cx="633.3" cy="225.9" r="6" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<circle cx="700.0" cy="308.5" r="6" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<circle cx="766.7" cy="389.1" r="6" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<circle cx="833.3" cy="447.7" r="6" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<circle cx="900.0" cy="470.0" r="6" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+
+<text x="100.0" y="494" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<text x="166.7" y="494" font-size="16" text-anchor="middle" fill="#0f172a">1</text>
+<text x="233.3" y="494" font-size="16" text-anchor="middle" fill="#0f172a">2</text>
+<text x="300.0" y="494" font-size="16" text-anchor="middle" fill="#0f172a">3</text>
+<text x="366.7" y="494" font-size="16" text-anchor="middle" fill="#0f172a">4</text>
+<text x="433.3" y="494" font-size="16" text-anchor="middle" fill="#0f172a">5</text>
+<text x="500.0" y="494" font-size="16" text-anchor="middle" fill="#0f172a">6</text>
+<text x="566.7" y="494" font-size="16" text-anchor="middle" fill="#0f172a">7</text>
+<text x="633.3" y="494" font-size="16" text-anchor="middle" fill="#0f172a">8</text>
+<text x="700.0" y="494" font-size="16" text-anchor="middle" fill="#0f172a">9</text>
+<text x="766.7" y="494" font-size="16" text-anchor="middle" fill="#0f172a">10</text>
+<text x="833.3" y="494" font-size="16" text-anchor="middle" fill="#0f172a">11</text>
+<text x="900.0" y="494" font-size="16" text-anchor="middle" fill="#0f172a">12</text>
+
+<text x="500" y="102" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">k = 6: probabilidad 0,997</text>
+<text x="205" y="238" font-size="16" text-anchor="middle" fill="#0f172a">sube casi</text>
+<text x="205" y="258" font-size="16" text-anchor="middle" fill="#0f172a">cuadráticamente</text>
+<text x="810" y="240" font-size="16" text-anchor="middle" fill="#0f172a">pasarse de</text>
+<text x="810" y="260" font-size="16" text-anchor="middle" fill="#0f172a">iteraciones empeora</text>
+<text x="500" y="525" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Número de iteraciones k</text>
+</svg>

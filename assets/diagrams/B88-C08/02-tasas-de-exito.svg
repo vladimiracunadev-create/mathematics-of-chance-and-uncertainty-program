@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Tasas de éxito de tres métodos clásicos con el mismo presupuesto</title>
+<desc>Gráfico de barras horizontales con la tasa de éxito sobre 500 ejecuciones de instancias sintéticas de doce variables y 600 evaluaciones de presupuesto: muestreo aleatorio 0,154, descenso voraz con reinicios 0,976 y recocido simulado 0,878. Bajo cada barra se indica el tiempo hasta la solución con confianza del 99 por ciento.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Mismo presupuesto, resultados muy distintos</text>
+<text x="500" y="72" font-size="16" text-anchor="middle" fill="#475569">Banco sintético: 5 instancias, 100 repeticiones cada una, 600 evaluaciones por ejecución</text>
+
+<line x1="260" y1="100" x2="260" y2="470" stroke="#334155" stroke-width="2"/>
+<line x1="260" y1="470" x2="940" y2="470" stroke="#334155" stroke-width="2"/>
+<line x1="430" y1="100" x2="430" y2="470" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="600" y1="100" x2="600" y2="470" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="770" y1="100" x2="770" y2="470" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="940" y1="100" x2="940" y2="470" stroke="#cbd5e1" stroke-width="1"/>
+<text x="260" y="495" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<text x="430" y="495" font-size="16" text-anchor="middle" fill="#0f172a">0,25</text>
+<text x="600" y="495" font-size="16" text-anchor="middle" fill="#0f172a">0,50</text>
+<text x="770" y="495" font-size="16" text-anchor="middle" fill="#0f172a">0,75</text>
+<text x="940" y="495" font-size="16" text-anchor="middle" fill="#0f172a">1</text>
+<text x="600" y="526" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Tasa de éxito (fracción de ejecuciones que hallan el óptimo)</text>
+
+<text x="245" y="152" font-size="18" text-anchor="end" fill="#0f172a">Aleatorio</text>
+<rect x="260" y="120" width="104.7" height="60" fill="#fca5a5" stroke="#334155" stroke-width="2"/>
+<text x="376" y="157" font-size="18" fill="#0f172a" font-weight="bold">0,154</text>
+<text x="260" y="203" font-size="16" fill="#475569">TTS al 99 %: 16.522 evaluaciones</text>
+
+<text x="245" y="282" font-size="18" text-anchor="end" fill="#0f172a">Voraz</text>
+<rect x="260" y="250" width="663.7" height="60" fill="#86efac" stroke="#334155" stroke-width="2"/>
+<text x="740" y="287" font-size="18" fill="#0f172a" font-weight="bold">0,976</text>
+<text x="260" y="333" font-size="16" fill="#475569">TTS al 99 %: 741 evaluaciones</text>
+
+<text x="245" y="412" font-size="18" text-anchor="end" fill="#0f172a">Recocido</text>
+<rect x="260" y="380" width="597" height="60" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="680" y="417" font-size="18" fill="#0f172a" font-weight="bold">0,878</text>
+<text x="260" y="463" font-size="16" fill="#475569">TTS al 99 %: 1.313 evaluaciones</text>
+</svg>

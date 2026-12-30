@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>La energía del modelo y el validador independiente</title>
+<desc>Diagrama de flujo. Un muestreador devuelve la cadena 10010101. De ahí salen dos caminos: la energía del modelo QUBO con penalización 2, que vale menos 26, y el validador independiente, que recalcula en el problema original que hay cuatro proyectos elegidos en lugar de tres y por eso rechaza la cadena aunque su energía sea baja.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">No fiarse de la energía: recalcular en el problema original</text>
+<rect x="40" y="215" width="200" height="120" rx="10" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="140" y="255" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Muestreador</text>
+<text x="140" y="283" font-size="16" text-anchor="middle" fill="#0f172a">devuelve la cadena</text>
+<text x="140" y="308" font-size="18" text-anchor="middle" fill="#0f172a" font-family="monospace">10010101</text>
+<line x1="240" y1="250" x2="330" y2="160" stroke="#334155" stroke-width="3"/>
+<polygon points="330,160 312,164 322,176" fill="#334155"/>
+<line x1="240" y1="300" x2="330" y2="390" stroke="#334155" stroke-width="3"/>
+<polygon points="330,390 322,374 312,386" fill="#334155"/>
+<rect x="330" y="80" width="340" height="150" rx="10" fill="#fef3c7" stroke="#92400e" stroke-width="2"/>
+<text x="500" y="115" font-size="18" text-anchor="middle" fill="#78350f" font-weight="bold">Energía del modelo QUBO</text>
+<text x="500" y="145" font-size="16" text-anchor="middle" fill="#0f172a">−valor + solapes + P (suma − 3)²</text>
+<text x="500" y="173" font-size="16" text-anchor="middle" fill="#0f172a">Con P = 2 la energía vale −26,</text>
+<text x="500" y="196" font-size="16" text-anchor="middle" fill="#0f172a">la más baja de las 256 cadenas,</text>
+<text x="500" y="219" font-size="16" text-anchor="middle" fill="#0f172a">y la regla pide exactamente 3.</text>
+<rect x="330" y="320" width="340" height="170" rx="10" fill="#dcfce7" stroke="#166534" stroke-width="2"/>
+<text x="500" y="352" font-size="18" text-anchor="middle" fill="#14532d" font-weight="bold">Validador independiente</text>
+<text x="500" y="382" font-size="16" text-anchor="middle" fill="#0f172a">1. formato: 8 símbolos, 0 o 1</text>
+<text x="500" y="408" font-size="16" text-anchor="middle" fill="#0f172a">2. proyectos elegidos: 4, no 3</text>
+<text x="500" y="434" font-size="16" text-anchor="middle" fill="#0f172a">3. valor y solapes recalculados</text>
+<text x="500" y="460" font-size="16" text-anchor="middle" fill="#0f172a">4. objetivo declarado = recalculado</text>
+<line x1="670" y1="155" x2="750" y2="230" stroke="#92400e" stroke-width="3" stroke-dasharray="8 6"/>
+<line x1="670" y1="405" x2="750" y2="330" stroke="#166534" stroke-width="3"/>
+<rect x="750" y="215" width="210" height="130" rx="10" fill="#e0e7ff" stroke="#3730a3" stroke-width="2"/>
+<text x="855" y="250" font-size="18" text-anchor="middle" fill="#1e1b4b" font-weight="bold">Veredicto</text>
+<text x="855" y="280" font-size="16" text-anchor="middle" fill="#0f172a">decide solo el validador</text>
+<text x="855" y="306" font-size="16" text-anchor="middle" fill="#0f172a">RECHAZADA: 4 ≠ 3</text>
+<text x="855" y="332" font-size="16" text-anchor="middle" fill="#0f172a">objetivo real 28</text>
+<text x="500" y="525" font-size="16" text-anchor="middle" fill="#475569">La línea punteada indica que la energía informa, pero no decide.</text>
+</svg>

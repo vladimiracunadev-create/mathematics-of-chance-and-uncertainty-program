@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Rejilla de tres tareas por tres franjas con sus reglas</title>
+<desc>Rejilla de nueve variables binarias, filas para tareas y columnas para franjas. Cada fila debe tener exactamente un uno, cada columna como máximo un uno, y las tareas 0 y 1 no pueden ocupar franjas contiguas. Se marca la asignación óptima: tarea 0 en la franja 0, tarea 1 en la franja 2 y tarea 2 en la franja 1, con coste total 11.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Nueve variables, tres tipos de regla</text>
+<g font-size="18" fill="#0f172a" text-anchor="middle" font-weight="bold">
+<text x="270" y="105">franja 0</text>
+<text x="400" y="105">franja 1</text>
+<text x="530" y="105">franja 2</text>
+</g>
+<g font-size="18" fill="#0f172a" text-anchor="end" font-weight="bold">
+<text x="195" y="168">tarea 0</text>
+<text x="195" y="298">tarea 1</text>
+<text x="195" y="428">tarea 2</text>
+</g>
+<g stroke="#334155" stroke-width="2">
+<rect x="210" y="120" width="120" height="120" fill="#bbf7d0"/>
+<rect x="340" y="120" width="120" height="120" fill="#ffffff"/>
+<rect x="470" y="120" width="120" height="120" fill="#ffffff"/>
+<rect x="210" y="250" width="120" height="120" fill="#ffffff"/>
+<rect x="340" y="250" width="120" height="120" fill="#ffffff"/>
+<rect x="470" y="250" width="120" height="120" fill="#bbf7d0"/>
+<rect x="210" y="380" width="120" height="120" fill="#ffffff"/>
+<rect x="340" y="380" width="120" height="120" fill="#bbf7d0"/>
+<rect x="470" y="380" width="120" height="120" fill="#ffffff"/>
+</g>
+<g font-size="20" fill="#0f172a" text-anchor="middle">
+<text x="270" y="170">coste 2</text>
+<text x="400" y="170">coste 5</text>
+<text x="530" y="170">coste 6</text>
+<text x="270" y="300">coste 4</text>
+<text x="400" y="300">coste 1</text>
+<text x="530" y="300">coste 5</text>
+<text x="270" y="430">coste 3</text>
+<text x="400" y="430">coste 4</text>
+<text x="530" y="430">coste 2</text>
+</g>
+<g font-size="22" fill="#166534" text-anchor="middle" font-weight="bold">
+<text x="270" y="205">x = 1</text>
+<text x="530" y="335">x = 1</text>
+<text x="400" y="465">x = 1</text>
+</g>
+<rect x="630" y="120" width="340" height="380" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<g font-size="18" fill="#0f172a">
+<text x="650" y="155" font-weight="bold">Reglas</text>
+<text x="650" y="195">Fila: exactamente un 1</text>
+<text x="650" y="220" fill="#334155">penalización A, 3 acoplos por fila</text>
+<text x="650" y="265">Columna: como máximo un 1</text>
+<text x="650" y="290" fill="#334155">penalización B, 3 acoplos por columna</text>
+<text x="650" y="335">Tarea 0 y tarea 1 no contiguas</text>
+<text x="650" y="360" fill="#334155">penalización C, 4 acoplos</text>
+<text x="650" y="410" font-weight="bold">Óptimo factible</text>
+<text x="650" y="440">coste 2 + 5 + 4 = 11</text>
+<text x="650" y="470" fill="#334155">22 acoplos en total, de 36 posibles</text>
+</g>
+</svg>

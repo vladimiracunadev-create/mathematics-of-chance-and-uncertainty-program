@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cúbits físicos mínimos para grafos completos en rejillas pequeñas</title>
+<desc>Tabla gráfica de cuántos cúbits físicos exige encajar un grafo completo de tres, cuatro y cinco variables en rejillas de 2 por 2, 2 por 3, 3 por 3 y 3 por 4, con cadenas de hasta tres cúbits. K3 cabe siempre con 4 cúbits. K4 solo cabe desde la rejilla 3 por 3 y usa 9 cúbits. K5 no cabe en ninguna rejilla porque no es un grafo plano.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cuántos cúbits cuesta cada grafo completo</text>
+<g font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">
+<text x="190" y="105">Rejilla</text>
+<text x="400" y="105">K3 (3 variables)</text>
+<text x="620" y="105">K4 (4 variables)</text>
+<text x="840" y="105">K5 (5 variables)</text>
+</g>
+<line x1="60" y1="120" x2="940" y2="120" stroke="#334155" stroke-width="2"/>
+<g font-size="18" fill="#0f172a" text-anchor="middle">
+<text x="190" y="175">2×2 (4 cúbits)</text>
+<text x="190" y="260">2×3 (6 cúbits)</text>
+<text x="190" y="345">3×3 (9 cúbits)</text>
+<text x="190" y="430">3×4 (12 cúbits)</text>
+</g>
+<g>
+<rect x="300" y="145" width="200" height="45" rx="8" fill="#bbf7d0" stroke="#15803d" stroke-width="2"/>
+<rect x="300" y="230" width="200" height="45" rx="8" fill="#bbf7d0" stroke="#15803d" stroke-width="2"/>
+<rect x="300" y="315" width="200" height="45" rx="8" fill="#bbf7d0" stroke="#15803d" stroke-width="2"/>
+<rect x="300" y="400" width="200" height="45" rx="8" fill="#bbf7d0" stroke="#15803d" stroke-width="2"/>
+<rect x="520" y="145" width="200" height="45" rx="8" fill="#fecaca" stroke="#b91c1c" stroke-width="2"/>
+<rect x="520" y="230" width="200" height="45" rx="8" fill="#fecaca" stroke="#b91c1c" stroke-width="2"/>
+<rect x="520" y="315" width="200" height="45" rx="8" fill="#fde68a" stroke="#92400e" stroke-width="2"/>
+<rect x="520" y="400" width="200" height="45" rx="8" fill="#fde68a" stroke="#92400e" stroke-width="2"/>
+<rect x="740" y="145" width="200" height="45" rx="8" fill="#fecaca" stroke="#b91c1c" stroke-width="2"/>
+<rect x="740" y="230" width="200" height="45" rx="8" fill="#fecaca" stroke="#b91c1c" stroke-width="2"/>
+<rect x="740" y="315" width="200" height="45" rx="8" fill="#fecaca" stroke="#b91c1c" stroke-width="2"/>
+<rect x="740" y="400" width="200" height="45" rx="8" fill="#fecaca" stroke="#b91c1c" stroke-width="2"/>
+</g>
+<g font-size="18" fill="#0f172a" text-anchor="middle">
+<text x="400" y="175">4 cúbits</text>
+<text x="400" y="260">4 cúbits</text>
+<text x="400" y="345">4 cúbits</text>
+<text x="400" y="430">4 cúbits</text>
+<text x="620" y="175">no cabe</text>
+<text x="620" y="260">no cabe</text>
+<text x="620" y="345">9 cúbits</text>
+<text x="620" y="430">9 cúbits</text>
+<text x="840" y="175">no cabe</text>
+<text x="840" y="260">no cabe</text>
+<text x="840" y="345">no cabe</text>
+<text x="840" y="430">no cabe</text>
+</g>
+<text x="500" y="485" font-size="16" text-anchor="middle" fill="#475569">Búsqueda exhaustiva con cadenas conexas de hasta 3 cúbits. Verde: cabe con poco coste. Ámbar: cabe pagando 5 cúbits extra.</text>
+<text x="500" y="512" font-size="16" text-anchor="middle" fill="#475569">K5 no es plano: ninguna rejilla plana lo contiene como menor, por grande que sea.</text>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>El mismo método, dos rivales: cociente de tiempos por instancia</title>
+<desc>Escala logarítmica de 0,5 a 200 con una línea vertical en 1, que indica empate. Frente al rival débil, el azar con 100 asignaciones por lectura, el cociente de tiempo de acierto va de 10,14 en la peor instancia a 19,92 en la mediana y 109,95 en la mejor. Frente a la búsqueda local con reinicios va de 0,57 en la peor a 0,81 en la mediana y 1,52 en la mejor. Valores mayores que 1 significan que el recocido simulado gana.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La ventaja depende de contra quién se mide</text>
+<text x="500" y="68" font-size="16" text-anchor="middle" fill="#475569">Cociente = tiempo del rival / tiempo del recocido; 10 instancias; escala logarítmica</text>
+<line x1="120" y1="440" x2="900" y2="440" stroke="#334155" stroke-width="2"/>
+<line x1="210" y1="95" x2="210" y2="440" stroke="#166534" stroke-width="3" stroke-dasharray="8 6"/>
+<text x="210" y="88" font-size="15" text-anchor="middle" fill="#166534" font-weight="bold">1 = empate</text>
+<line x1="120" y1="436" x2="120" y2="446" stroke="#334155" stroke-width="2"/>
+<text x="120" y="468" font-size="14" text-anchor="middle" fill="#475569">0,5</text>
+<line x1="300" y1="436" x2="300" y2="446" stroke="#334155" stroke-width="2"/>
+<text x="300" y="468" font-size="14" text-anchor="middle" fill="#475569">2</text>
+<line x1="510" y1="436" x2="510" y2="446" stroke="#334155" stroke-width="2"/>
+<text x="510" y="468" font-size="14" text-anchor="middle" fill="#475569">10</text>
+<line x1="720" y1="436" x2="720" y2="446" stroke="#334155" stroke-width="2"/>
+<text x="720" y="468" font-size="14" text-anchor="middle" fill="#475569">50</text>
+<line x1="900" y1="436" x2="900" y2="446" stroke="#334155" stroke-width="2"/>
+<text x="900" y="468" font-size="14" text-anchor="middle" fill="#475569">200</text>
+<text x="40" y="170" font-size="17" fill="#0f172a" font-weight="bold">Rival débil</text>
+<text x="40" y="192" font-size="15" fill="#475569">azar, 100 por lectura</text>
+<line x1="512" y1="180" x2="822" y2="180" stroke="#334155" stroke-width="4"/>
+<circle cx="512" cy="180" r="10" fill="#fca5a5" stroke="#991b1b" stroke-width="2"/>
+<circle cx="600" cy="180" r="12" fill="#86efac" stroke="#166534" stroke-width="2"/>
+<circle cx="822" cy="180" r="10" fill="#bae6fd" stroke="#1e3a8a" stroke-width="2"/>
+<text x="512" y="150" font-size="15" text-anchor="middle" fill="#0f172a">peor 10,14</text>
+<text x="600" y="222" font-size="15" text-anchor="middle" fill="#0f172a">mediana 19,92</text>
+<text x="822" y="150" font-size="15" text-anchor="middle" fill="#0f172a">mejor 109,95</text>
+<text x="40" y="262" font-size="17" fill="#0f172a" font-weight="bold">Rival serio</text>
+<text x="40" y="284" font-size="15" fill="#475569">local con reinicios</text>
+<line x1="137" y1="340" x2="265" y2="340" stroke="#334155" stroke-width="4"/>
+<circle cx="137" cy="340" r="10" fill="#fca5a5" stroke="#991b1b" stroke-width="2"/>
+<circle cx="183" cy="340" r="12" fill="#86efac" stroke="#166534" stroke-width="2"/>
+<circle cx="265" cy="340" r="10" fill="#bae6fd" stroke="#1e3a8a" stroke-width="2"/>
+<text x="150" y="310" font-size="15" text-anchor="middle" fill="#0f172a">peor 0,57</text>
+<text x="105" y="382" font-size="15" fill="#0f172a">mediana 0,81</text>
+<text x="300" y="310" font-size="15" text-anchor="middle" fill="#0f172a">mejor 1,52</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#475569">A la derecha de la línea gana el recocido; a la izquierda gana el rival.</text>
+</svg>

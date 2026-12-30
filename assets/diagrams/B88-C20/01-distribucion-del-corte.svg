@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Distribución de probabilidad del corte tras una ejecución de QAOA</title>
+<desc>Histograma de la probabilidad de cada valor de corte en un grafo ficticio de seis nodos y nueve aristas. Corte 0: 0,002; cortes 1 y 2: cero; corte 3: 0,075; corte 4: 0,028; corte 5: 0,260; corte 6: 0,224; corte 7, el máximo: 0,411. La barra del corte 7 es la de un óptimo y suma la probabilidad p igual a 0,4114.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Una ejecución devuelve una muestra, no una respuesta</text>
+<line x1="110" y1="80" x2="110" y2="440" stroke="#334155" stroke-width="2"/>
+<line x1="110" y1="440" x2="930" y2="440" stroke="#334155" stroke-width="2"/>
+<g font-size="16" fill="#475569" text-anchor="end">
+<text x="100" y="446">0</text>
+<text x="100" y="326">0,2</text>
+<text x="100" y="206">0,4</text>
+</g>
+<line x1="110" y1="320" x2="930" y2="320" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="110" y1="200" x2="930" y2="200" stroke="#e2e8f0" stroke-width="1"/>
+<g fill="#1f6feb">
+<rect x="140" y="439" width="70" height="1"/>
+<rect x="470" y="395" width="70" height="45"/>
+<rect x="570" y="423" width="70" height="17"/>
+<rect x="670" y="284" width="70" height="156"/>
+<rect x="770" y="306" width="70" height="134"/>
+</g>
+<rect x="860" y="193" width="70" height="247" fill="#2e8b57"/>
+<g font-size="16" fill="#0f172a" text-anchor="middle">
+<text x="175" y="430">0,002</text>
+<text x="505" y="387">0,075</text>
+<text x="605" y="415">0,028</text>
+<text x="705" y="276">0,260</text>
+<text x="805" y="298">0,224</text>
+<text x="895" y="185">0,411</text>
+</g>
+<g font-size="18" fill="#0f172a" text-anchor="middle">
+<text x="175" y="468">0</text>
+<text x="275" y="468">1</text>
+<text x="375" y="468">2</text>
+<text x="505" y="468">3</text>
+<text x="605" y="468">4</text>
+<text x="705" y="468">5</text>
+<text x="805" y="468">6</text>
+<text x="895" y="468">7</text>
+</g>
+<text x="500" y="500" font-size="18" text-anchor="middle" fill="#334155">Valor del corte (aristas cortadas de 9)</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#475569">Verde: corte máximo 7, alcanzado por 6 de las 64 configuraciones. Simulación exacta de QAOA con p = 1, datos sintéticos.</text>
+</svg>

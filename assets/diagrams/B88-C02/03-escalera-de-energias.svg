@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Escalera de energías del corte máximo de cinco nodos</title>
+<desc>Cinco niveles de energía del modelo de Ising del grafo de cinco nodos. La energía menos 5 tiene 4 estados, menos 4 tiene 6, menos 3 tiene 12, menos 2 tiene 8 y 0 tiene 2. El nivel más bajo es el estado fundamental.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Los 32 estados ordenados por energía</text>
+<line x1="150" y1="90" x2="150" y2="500" stroke="#334155" stroke-width="2"/>
+<text x="140" y="110" font-size="16" text-anchor="end" fill="#0f172a">más alta</text>
+<text x="140" y="500" font-size="16" text-anchor="end" fill="#0f172a">más baja</text>
+<g stroke="#334155" stroke-width="4">
+<line x1="180" y1="110" x2="520" y2="110"/>
+<line x1="180" y1="210" x2="520" y2="210"/>
+<line x1="180" y1="290" x2="520" y2="290"/>
+<line x1="180" y1="370" x2="520" y2="370"/>
+<line x1="180" y1="470" x2="520" y2="470" stroke="#16a34a" stroke-width="7"/>
+</g>
+<g font-size="20" fill="#0f172a" font-weight="bold">
+<text x="540" y="117">E = 0</text>
+<text x="540" y="217">E = -2</text>
+<text x="540" y="297">E = -3</text>
+<text x="540" y="377">E = -4</text>
+<text x="540" y="477">E = -5</text>
+</g>
+<g font-size="18" fill="#0f172a">
+<text x="650" y="117">2 estados (todos iguales)</text>
+<text x="650" y="217">8 estados</text>
+<text x="650" y="297">12 estados</text>
+<text x="650" y="377">6 estados</text>
+<text x="650" y="477">4 estados: fundamental</text>
+</g>
+<text x="500" y="525" font-size="16" text-anchor="middle" fill="#334155">Energía de Ising = menos el número de aristas cortadas. Cada nivel contiene estados en pares opuestos.</text>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Tabla de verdad de la penalización de la compuerta AND</title>
+<desc>Tabla con las ocho asignaciones de x, y y z, si cumplen z igual a x por y, y el valor de la penalización xy menos 2xz menos 2yz más 3z. Las cuatro asignaciones válidas valen 0 y las cuatro inválidas valen 3, 1, 1 y 1.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La penalización de AND: cero dentro, al menos uno fuera</text>
+<text x="500" y="66" font-size="18" text-anchor="middle" fill="#334155">P = x y - 2 x z - 2 y z + 3 z</text>
+
+<rect x="150" y="82" width="140" height="40" fill="#0f172a"/>
+<rect x="290" y="82" width="140" height="40" fill="#0f172a"/>
+<rect x="430" y="82" width="140" height="40" fill="#0f172a"/>
+<rect x="570" y="82" width="140" height="40" fill="#0f172a"/>
+<rect x="710" y="82" width="140" height="40" fill="#0f172a"/>
+<text x="220" y="109" font-size="18" text-anchor="middle" fill="#ffffff" font-weight="bold">x</text>
+<text x="360" y="109" font-size="18" text-anchor="middle" fill="#ffffff" font-weight="bold">y</text>
+<text x="500" y="109" font-size="18" text-anchor="middle" fill="#ffffff" font-weight="bold">z</text>
+<text x="640" y="109" font-size="18" text-anchor="middle" fill="#ffffff" font-weight="bold">¿z = x y?</text>
+<text x="780" y="109" font-size="18" text-anchor="middle" fill="#ffffff" font-weight="bold">P</text>
+
+<g font-size="18" text-anchor="middle" fill="#0f172a" stroke="#334155" stroke-width="2">
+<rect x="150" y="122" width="700" height="46" fill="#bbf7d0"/>
+<rect x="150" y="168" width="700" height="46" fill="#fca5a5"/>
+<rect x="150" y="214" width="700" height="46" fill="#bbf7d0"/>
+<rect x="150" y="260" width="700" height="46" fill="#fca5a5"/>
+<rect x="150" y="306" width="700" height="46" fill="#bbf7d0"/>
+<rect x="150" y="352" width="700" height="46" fill="#fca5a5"/>
+<rect x="150" y="398" width="700" height="46" fill="#fca5a5"/>
+<rect x="150" y="444" width="700" height="46" fill="#bbf7d0"/>
+</g>
+<g font-size="18" text-anchor="middle" fill="#0f172a">
+<text x="220" y="152">0</text><text x="360" y="152">0</text><text x="500" y="152">0</text><text x="640" y="152">sí</text><text x="780" y="152" font-weight="bold">0</text>
+<text x="220" y="198">0</text><text x="360" y="198">0</text><text x="500" y="198">1</text><text x="640" y="198">no</text><text x="780" y="198" font-weight="bold">3</text>
+<text x="220" y="244">0</text><text x="360" y="244">1</text><text x="500" y="244">0</text><text x="640" y="244">sí</text><text x="780" y="244" font-weight="bold">0</text>
+<text x="220" y="290">0</text><text x="360" y="290">1</text><text x="500" y="290">1</text><text x="640" y="290">no</text><text x="780" y="290" font-weight="bold">1</text>
+<text x="220" y="336">1</text><text x="360" y="336">0</text><text x="500" y="336">0</text><text x="640" y="336">sí</text><text x="780" y="336" font-weight="bold">0</text>
+<text x="220" y="382">1</text><text x="360" y="382">0</text><text x="500" y="382">1</text><text x="640" y="382">no</text><text x="780" y="382" font-weight="bold">1</text>
+<text x="220" y="428">1</text><text x="360" y="428">1</text><text x="500" y="428">0</text><text x="640" y="428">no</text><text x="780" y="428" font-weight="bold">1</text>
+<text x="220" y="474">1</text><text x="360" y="474">1</text><text x="500" y="474">1</text><text x="640" y="474">sí</text><text x="780" y="474" font-weight="bold">0</text>
+</g>
+<text x="500" y="525" font-size="16" text-anchor="middle" fill="#0f172a">Verde: la relación se cumple y P vale 0. Rojo: se viola y P vale al menos 1.</text>
+</svg>

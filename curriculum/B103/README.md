@@ -3,9 +3,9 @@
 
 # 📘 Bloque 103 — Banca nacional, internacional y gestión financiera
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 2150 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 2177 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-2150-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-2177-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -128,8 +128,8 @@ A la izquierda hay una sola columna: una parte verde, cubierta hasta el tope, y 
 | [B103-C10 — Transferencias internacionales, SWIFT y costos](B103-C10.md) | ✅ desarrollada | B01, B63, B101 |
 | [B103-C11 — Divisas, spread cambiario y riesgo de moneda](B103-C11.md) | ✅ desarrollada | B01, B63, B101 |
 | [B103-C12 — UF, inflación y poder adquisitivo](B103-C12.md) | ✅ desarrollada | B01, B63, B101 |
-| [B103-C13 — Bancos corresponsales y tiempos de liquidación](B103-C13.md) | 📝 ficha (por desarrollar) | B01, B63, B101 |
-| [B103-C14 — Cuentas en el extranjero y obligaciones de reporte](B103-C14.md) | 📝 ficha (por desarrollar) | B01, B63, B101 |
+| [B103-C13 — Bancos corresponsales y tiempos de liquidación](B103-C13.md) | ✅ desarrollada | B01, B63, B101 |
+| [B103-C14 — Cuentas en el extranjero y obligaciones de reporte](B103-C14.md) | ✅ desarrollada | B01, B63, B101 |
 | [B103-C15 — Riesgo de contraparte e insolvencia bancaria](B103-C15.md) | ✅ desarrollada | B01, B63, B101 |
 | [B103-C16 — Conciliación y control de movimientos](B103-C16.md) | ✅ desarrollada | B01, B63, B101 |
 | [B103-C17 — Tarifas bancarias y costos totales](B103-C17.md) | ✅ desarrollada | B01, B63, B101 |
@@ -150,9 +150,9 @@ A la izquierda hay una sola columna: una parte verde, cubierta hasta el tope, y 
 | [B103-C32 — Controles de doble autorización](B103-C32.md) | ✅ desarrollada | B01, B63, B101 |
 | [B103-C33 — Prevención de errores y fraude en transferencias](B103-C33.md) | ✅ desarrollada | B01, B63, B101 |
 | [B103-C34 — Auditoría de estados de cuenta](B103-C34.md) | ✅ desarrollada | B01, B63, B101 |
-| [B103-C35 — Riesgo de inflación y moneda en reservas](B103-C35.md) | 📝 ficha (por desarrollar) | B01, B63, B101 |
-| [B103-C36 — Plan de contingencia ante caída de servicios](B103-C36.md) | 📝 ficha (por desarrollar) | B01, B63, B101 |
-| [B103-C37 — Comparación documental de productos y comisiones](B103-C37.md) | 📝 ficha (por desarrollar) | B01, B63, B101 |
+| [B103-C35 — Riesgo de inflación y moneda en reservas](B103-C35.md) | ✅ desarrollada | B01, B63, B101 |
+| [B103-C36 — Plan de contingencia ante caída de servicios](B103-C36.md) | ✅ desarrollada | B01, B63, B101 |
+| [B103-C37 — Comparación documental de productos y comisiones](B103-C37.md) | ✅ desarrollada | B01, B63, B101 |
 <!-- clases:fin -->
 
 ## Clase por clase

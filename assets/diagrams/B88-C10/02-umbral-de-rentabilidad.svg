@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Umbral de rentabilidad de la aceleración cuadrática de Grover</title>
+<desc>Tres barras horizontales sobre una recta que mide el número de variables binarias, de 0 a 50. Para un coste relativo de la consulta cuántica de 10, el umbral está en 7,9 variables; para 1.000, en 21,2; para un millón, en 41,2. A la izquierda de cada umbral gana el método clásico y a la derecha gana Grover en el modelo.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">El tamaño mínimo crece con el cuadrado del coste de la consulta</text>
+<text x="500" y="64" font-size="16" text-anchor="middle" fill="#475569">Modelo sintético: coste cuántico r · (pi/4) · raíz de N, coste clásico N / 2</text>
+
+<text x="80" y="112" font-size="18" fill="#0f172a" font-weight="bold">r = 10: umbral en N = 246,7 (n = 7,9)</text>
+<rect x="80" y="124" width="132.7" height="56" fill="#fca5a5" stroke="#334155" stroke-width="2"/>
+<rect x="212.7" y="124" width="707.3" height="56" fill="#86efac" stroke="#334155" stroke-width="2"/>
+<text x="146" y="158" font-size="16" text-anchor="middle" fill="#0f172a">clásico</text>
+<text x="566" y="158" font-size="18" text-anchor="middle" fill="#0f172a">gana Grover</text>
+
+<text x="80" y="232" font-size="18" fill="#0f172a" font-weight="bold">r = 1.000: umbral en N = 2,47 millones (n = 21,2)</text>
+<rect x="80" y="244" width="356.2" height="56" fill="#fca5a5" stroke="#334155" stroke-width="2"/>
+<rect x="436.2" y="244" width="483.8" height="56" fill="#86efac" stroke="#334155" stroke-width="2"/>
+<text x="258" y="278" font-size="18" text-anchor="middle" fill="#0f172a">gana el clásico</text>
+<text x="678" y="278" font-size="18" text-anchor="middle" fill="#0f172a">gana Grover</text>
+
+<text x="80" y="352" font-size="18" fill="#0f172a" font-weight="bold">r = 1.000.000: umbral en N = 2,47 billones (n = 41,2)</text>
+<rect x="80" y="364" width="692.2" height="56" fill="#fca5a5" stroke="#334155" stroke-width="2"/>
+<rect x="772.2" y="364" width="147.8" height="56" fill="#86efac" stroke="#334155" stroke-width="2"/>
+<text x="426" y="398" font-size="18" text-anchor="middle" fill="#0f172a">gana el clásico</text>
+<text x="846" y="398" font-size="16" text-anchor="middle" fill="#0f172a">Grover</text>
+
+<line x1="80" y1="440" x2="920" y2="440" stroke="#334155" stroke-width="2"/>
+<line x1="80" y1="434" x2="80" y2="446" stroke="#334155" stroke-width="2"/>
+<line x1="248" y1="434" x2="248" y2="446" stroke="#334155" stroke-width="2"/>
+<line x1="416" y1="434" x2="416" y2="446" stroke="#334155" stroke-width="2"/>
+<line x1="584" y1="434" x2="584" y2="446" stroke="#334155" stroke-width="2"/>
+<line x1="752" y1="434" x2="752" y2="446" stroke="#334155" stroke-width="2"/>
+<line x1="920" y1="434" x2="920" y2="446" stroke="#334155" stroke-width="2"/>
+<text x="80" y="468" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<text x="248" y="468" font-size="16" text-anchor="middle" fill="#0f172a">10</text>
+<text x="416" y="468" font-size="16" text-anchor="middle" fill="#0f172a">20</text>
+<text x="584" y="468" font-size="16" text-anchor="middle" fill="#0f172a">30</text>
+<text x="752" y="468" font-size="16" text-anchor="middle" fill="#0f172a">40</text>
+<text x="920" y="468" font-size="16" text-anchor="middle" fill="#0f172a">50</text>
+<text x="500" y="500" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Número de variables binarias n</text>
+<text x="500" y="530" font-size="16" text-anchor="middle" fill="#475569">El valor de r es una hipótesis para explorar, no la medida de un dispositivo</text>
+</svg>

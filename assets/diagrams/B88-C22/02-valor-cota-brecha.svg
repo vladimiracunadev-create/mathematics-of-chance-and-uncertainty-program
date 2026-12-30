@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Valor, cota y brecha en una recta numérica</title>
+<desc>Recta de valores de corte de 15 a 32 con cuatro marcas: la incumbente del solver truncado en 21, el mejor muestreo al azar en 23, el óptimo verdadero en 25 y la cota superior en 30. Debajo, dos barras muestran la brecha reportada de 30 por ciento y la holgura de la cota.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Lo que el solver sabe y lo que no sabe (semilla 0)</text>
+<line x1="80" y1="300" x2="940" y2="300" stroke="#334155" stroke-width="3"/>
+<line x1="80" y1="290" x2="80" y2="310" stroke="#334155" stroke-width="2"/>
+<text x="80" y="332" font-size="14" text-anchor="middle" fill="#475569">15</text>
+<line x1="920" y1="290" x2="920" y2="310" stroke="#334155" stroke-width="2"/>
+<text x="920" y="332" font-size="14" text-anchor="middle" fill="#475569">32</text>
+<circle cx="376" cy="300" r="10" fill="#2563eb"/>
+<line x1="376" y1="290" x2="376" y2="250" stroke="#2563eb" stroke-width="2"/>
+<text x="366" y="244" font-size="16" text-anchor="end" fill="#1e3a8a" font-weight="bold">incumbente (tope 500 nodos): 21</text>
+<circle cx="475" cy="300" r="10" fill="#d97706"/>
+<line x1="475" y1="310" x2="475" y2="360" stroke="#d97706" stroke-width="2"/>
+<text x="475" y="382" font-size="16" text-anchor="middle" fill="#78350f" font-weight="bold">mejor de 500 cadenas al azar: 23</text>
+<circle cx="574" cy="300" r="10" fill="#16a34a"/>
+<line x1="574" y1="290" x2="574" y2="200" stroke="#16a34a" stroke-width="2"/>
+<text x="574" y="192" font-size="16" text-anchor="middle" fill="#14532d" font-weight="bold">óptimo verdadero: 25</text>
+<circle cx="821" cy="300" r="10" fill="#dc2626"/>
+<line x1="821" y1="290" x2="821" y2="250" stroke="#dc2626" stroke-width="2"/>
+<text x="821" y="244" font-size="16" text-anchor="middle" fill="#7f1d1d" font-weight="bold">cota superior: 30</text>
+<rect x="376" y="425" width="445" height="26" fill="#fecaca" stroke="#7f1d1d" stroke-width="2"/>
+<text x="598" y="444" font-size="16" text-anchor="middle" fill="#7f1d1d">brecha reportada: (30 − 21) / 30 = 30 %</text>
+<rect x="574" y="470" width="247" height="26" fill="#fde68a" stroke="#78350f" stroke-width="2"/>
+<text x="697" y="489" font-size="16" text-anchor="middle" fill="#78350f">holgura de la cota: 5 aristas</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#0f172a">La brecha mide lo que el solver puede probar, no lo que realmente falta.</text>
+</svg>

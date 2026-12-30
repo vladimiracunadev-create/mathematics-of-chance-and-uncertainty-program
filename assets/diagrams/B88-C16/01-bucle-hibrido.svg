@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>El bucle híbrido de QAOA: circuito cuántico y optimizador clásico</title>
+<desc>Cuatro cajas en ciclo. Los parámetros gamma y beta alimentan el circuito, que se ejecuta k veces. Las k mediciones se promedian para estimar el corte esperado. El optimizador clásico compara la estimación con las anteriores y propone nuevos parámetros. El ciclo se repite hasta que se agota el presupuesto o la mejora es menor que el ruido.</desc>
+<defs>
+<marker id="flecha" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#334155"/></marker>
+</defs>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Una evaluación = k ejecuciones del circuito</text>
+<rect x="70" y="110" width="320" height="130" rx="12" fill="#ede9fe" stroke="#7c5cff" stroke-width="2"/>
+<text x="230" y="150" font-size="20" text-anchor="middle" fill="#4c1d95" font-weight="bold">1. Parámetros</text>
+<text x="230" y="185" font-size="18" text-anchor="middle" fill="#0f172a">γ1…γp y β1…βp</text>
+<text x="230" y="215" font-size="16" text-anchor="middle" fill="#475569">2p números reales</text>
+<rect x="610" y="110" width="320" height="130" rx="12" fill="#dbeafe" stroke="#1f6feb" stroke-width="2"/>
+<text x="770" y="150" font-size="20" text-anchor="middle" fill="#1e3a8a" font-weight="bold">2. Circuito cuántico</text>
+<text x="770" y="185" font-size="18" text-anchor="middle" fill="#0f172a">se ejecuta k veces</text>
+<text x="770" y="215" font-size="16" text-anchor="middle" fill="#475569">cada vez devuelve un corte</text>
+<rect x="610" y="330" width="320" height="130" rx="12" fill="#dcfce7" stroke="#2e8b57" stroke-width="2"/>
+<text x="770" y="370" font-size="20" text-anchor="middle" fill="#14532d" font-weight="bold">3. Estimación</text>
+<text x="770" y="405" font-size="18" text-anchor="middle" fill="#0f172a">promedio de los k cortes</text>
+<text x="770" y="435" font-size="16" text-anchor="middle" fill="#475569">error típico σ / √k</text>
+<rect x="70" y="330" width="320" height="130" rx="12" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="230" y="370" font-size="20" text-anchor="middle" fill="#78350f" font-weight="bold">4. Optimizador clásico</text>
+<text x="230" y="405" font-size="18" text-anchor="middle" fill="#0f172a">compara y propone</text>
+<text x="230" y="435" font-size="16" text-anchor="middle" fill="#475569">no ve el estado, solo números</text>
+<line x1="395" y1="175" x2="600" y2="175" stroke="#334155" stroke-width="3" marker-end="url(#flecha)"/>
+<line x1="770" y1="245" x2="770" y2="320" stroke="#334155" stroke-width="3" marker-end="url(#flecha)"/>
+<line x1="600" y1="395" x2="400" y2="395" stroke="#334155" stroke-width="3" marker-end="url(#flecha)"/>
+<line x1="230" y1="325" x2="230" y2="250" stroke="#334155" stroke-width="3" marker-end="url(#flecha)"/>
+<text x="500" y="505" font-size="18" text-anchor="middle" fill="#0f172a">Coste total = evaluaciones × repeticiones k × arranques</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#475569">Con 241 evaluaciones y k = 1000 son 241.000 ejecuciones, aunque el circuito tenga solo 16 CNOT.</text>
+</svg>

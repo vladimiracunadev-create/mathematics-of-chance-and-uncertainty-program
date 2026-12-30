@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Correspondencia entre un QUBO y su modelo de Ising</title>
+<desc>A la izquierda el QUBO f igual a 3 x1 menos 2 x2 más 4 x1 x2; a la derecha su modelo de Ising con acoplo 1, campos menos 5 medios y 0, y desplazamiento 3 medios. En el centro, las cuatro asignaciones con energías 0, menos 2, 3 y 5 idénticas en ambos lenguajes.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un mismo problema en dos lenguajes: x = (1 - s) / 2</text>
+<rect x="30" y="70" width="270" height="200" rx="10" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+<text x="165" y="102" font-size="20" text-anchor="middle" fill="#1e3a8a" font-weight="bold">QUBO (bits x)</text>
+<text x="165" y="140" font-size="18" text-anchor="middle" fill="#0f172a">f = 3 x1 - 2 x2</text>
+<text x="165" y="168" font-size="18" text-anchor="middle" fill="#0f172a">+ 4 x1 x2</text>
+<text x="165" y="206" font-size="16" text-anchor="middle" fill="#334155">a = (3, -2), b12 = 4, c = 0</text>
+<text x="165" y="240" font-size="16" text-anchor="middle" fill="#334155">x vale 0 o 1</text>
+<rect x="700" y="70" width="270" height="200" rx="10" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="835" y="102" font-size="20" text-anchor="middle" fill="#78350f" font-weight="bold">Ising (espines s)</text>
+<text x="835" y="140" font-size="18" text-anchor="middle" fill="#0f172a">H = s1 s2 - 5/2 s1</text>
+<text x="835" y="168" font-size="18" text-anchor="middle" fill="#0f172a">+ 0 s2 + 3/2</text>
+<text x="835" y="206" font-size="16" text-anchor="middle" fill="#334155">J12 = 1, h = (-5/2, 0), d = 3/2</text>
+<text x="835" y="240" font-size="16" text-anchor="middle" fill="#334155">s vale +1 o -1</text>
+<line x1="305" y1="150" x2="695" y2="150" stroke="#475569" stroke-width="3"/>
+<polygon points="305,150 325,140 325,160" fill="#475569"/>
+<polygon points="695,150 675,140 675,160" fill="#475569"/>
+<text x="500" y="125" font-size="17" text-anchor="middle" fill="#0f172a">J = b / 4</text>
+<text x="500" y="145" font-size="16" text-anchor="middle" fill="#334155">h = -a/2 - suma b/4</text>
+<text x="500" y="182" font-size="16" text-anchor="middle" fill="#334155">d = c + suma a/2 + suma b/4</text>
+<text x="500" y="215" font-size="16" text-anchor="middle" fill="#334155">igualdad de funciones</text>
+<rect x="150" y="300" width="700" height="40" fill="#0f172a"/>
+<text x="220" y="327" font-size="18" text-anchor="middle" fill="#ffffff" font-weight="bold">x1 x2</text>
+<text x="380" y="327" font-size="18" text-anchor="middle" fill="#ffffff" font-weight="bold">s1 s2</text>
+<text x="560" y="327" font-size="18" text-anchor="middle" fill="#ffffff" font-weight="bold">f (QUBO)</text>
+<text x="760" y="327" font-size="18" text-anchor="middle" fill="#ffffff" font-weight="bold">H (Ising)</text>
+<rect x="150" y="340" width="700" height="44" fill="#e2e8f0" stroke="#334155" stroke-width="1"/>
+<rect x="150" y="384" width="700" height="44" fill="#f1f5f9" stroke="#334155" stroke-width="1"/>
+<rect x="150" y="428" width="700" height="44" fill="#e2e8f0" stroke="#334155" stroke-width="1"/>
+<rect x="150" y="472" width="700" height="44" fill="#f1f5f9" stroke="#334155" stroke-width="1"/>
+<g font-size="18" text-anchor="middle" fill="#0f172a">
+<text x="220" y="368">0 0</text><text x="380" y="368">+1 +1</text><text x="560" y="368">0</text><text x="760" y="368">0</text>
+<text x="220" y="412">0 1</text><text x="380" y="412">+1 -1</text><text x="560" y="412">-2</text><text x="760" y="412">-2</text>
+<text x="220" y="456">1 0</text><text x="380" y="456">-1 +1</text><text x="560" y="456">3</text><text x="760" y="456">3</text>
+<text x="220" y="500">1 1</text><text x="380" y="500">-1 -1</text><text x="560" y="500">5</text><text x="760" y="500">5</text>
+</g>
+<text x="500" y="546" font-size="16" text-anchor="middle" fill="#334155">Las cuatro energías coinciden: el mínimo es -2 en x = (0, 1), es decir s = (+1, -1)</text>
+</svg>

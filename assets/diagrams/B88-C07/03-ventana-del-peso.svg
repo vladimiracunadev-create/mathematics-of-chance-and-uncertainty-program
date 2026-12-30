@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>La ventana útil del peso de penalización</title>
+<desc>Eje horizontal del peso A con tres zonas: hasta 6 la cardinalidad se viola, a partir de 6 es exacta, y con pesos muy grandes el coeficiente máximo del QUBO supera cientos de veces la dispersión de los valores del objetivo. Una tabla muestra la razón 2,3; 5,7; 43,2 y 834,8 para A igual a 1, 5, 50 y 1000.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Ni muy pequeño ni muy grande</text>
+<rect x="60" y="80" width="330" height="110" fill="#fecaca" stroke="#b91c1c" stroke-width="2"/>
+<rect x="390" y="80" width="260" height="110" fill="#bbf7d0" stroke="#15803d" stroke-width="2"/>
+<rect x="650" y="80" width="290" height="110" fill="#fde68a" stroke="#b45309" stroke-width="2"/>
+<g font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">
+<text x="225" y="115">A menor o igual que 6</text>
+<text x="520" y="115">A mayor que 6</text>
+<text x="795" y="115">A muy grande</text>
+</g>
+<g font-size="16" text-anchor="middle" fill="#0f172a">
+<text x="225" y="145">el óptimo del QUBO</text><text x="225" y="170">viola la cardinalidad</text>
+<text x="520" y="145">el óptimo tiene</text><text x="520" y="170">exactamente 3 proyectos</text>
+<text x="795" y="145">el objetivo queda</text><text x="795" y="170">aplastado por la penalización</text>
+</g>
+<line x1="60" y1="215" x2="940" y2="215" stroke="#334155" stroke-width="2"/>
+<g font-size="16" text-anchor="middle" fill="#334155">
+<text x="60" y="240">0</text><text x="390" y="240">6</text><text x="940" y="240">mayor</text>
+</g>
+<text x="500" y="285" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Coeficiente máximo frente a la dispersión de valores (9 - 3 = 6)</text>
+<rect x="150" y="305" width="700" height="40" fill="#0f172a"/>
+<g font-size="17" text-anchor="middle" fill="#ffffff" font-weight="bold">
+<text x="260" y="331">A</text><text x="400" y="331">coef. máximo</text><text x="540" y="331">coef. mín. no nulo</text><text x="740" y="331">máximo / dispersión</text>
+</g>
+<g stroke="#334155" stroke-width="1">
+<rect x="150" y="345" width="700" height="38" fill="#e2e8f0"/>
+<rect x="150" y="383" width="700" height="38" fill="#f1f5f9"/>
+<rect x="150" y="421" width="700" height="38" fill="#e2e8f0"/>
+<rect x="150" y="459" width="700" height="38" fill="#f1f5f9"/>
+</g>
+<g font-size="17" text-anchor="middle" fill="#0f172a">
+<text x="260" y="371">1</text><text x="400" y="371">14</text><text x="540" y="371">2</text><text x="740" y="371">2,3</text>
+<text x="260" y="409">5</text><text x="400" y="409">34</text><text x="540" y="409">10</text><text x="740" y="409">5,7</text>
+<text x="260" y="447">50</text><text x="400" y="447">259</text><text x="540" y="447">100</text><text x="740" y="447">43,2</text>
+<text x="260" y="485">1000</text><text x="400" y="485">5009</text><text x="540" y="485">2000</text><text x="740" y="485">834,8</text>
+</g>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#334155">QUBO de solo cardinalidad del laboratorio; las cifras salen del Paso 6</text>
+</svg>

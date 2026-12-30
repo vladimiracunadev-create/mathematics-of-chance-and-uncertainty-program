@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Frustración en un triángulo antiferromagnético</title>
+<desc>Triángulo de tres espines con acoplamientos J igual a 1. Un espín se dibuja arriba y dos abajo; una de las tres aristas queda insatisfecha. A la derecha, una tabla con las ocho configuraciones: seis tienen energía menos 1 y dos tienen energía 3.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Tres espines que no pueden estar todos en desacuerdo</text>
+<line x1="250" y1="140" x2="130" y2="400" stroke="#16a34a" stroke-width="6"/>
+<line x1="130" y1="400" x2="370" y2="400" stroke="#16a34a" stroke-width="6"/>
+<line x1="250" y1="140" x2="370" y2="400" stroke="#dc2626" stroke-width="6" stroke-dasharray="14 8"/>
+<g stroke="#0f172a" stroke-width="2">
+<circle cx="250" cy="140" r="32" fill="#fed7aa"/>
+<circle cx="130" cy="400" r="32" fill="#bae6fd"/>
+<circle cx="370" cy="400" r="32" fill="#fed7aa"/>
+</g>
+<g font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">
+<text x="250" y="148">+1</text><text x="130" y="408">-1</text><text x="370" y="408">+1</text>
+</g>
+<g font-size="16" fill="#0f172a">
+<text x="250" y="95" text-anchor="middle">espín 0</text>
+<text x="130" y="460" text-anchor="middle">espín 1</text>
+<text x="370" y="460" text-anchor="middle">espín 2</text>
+<text x="25" y="250">J = +1, satisfecha</text>
+<text x="330" y="255">J = +1, insatisfecha</text>
+</g>
+<text x="250" y="500" font-size="16" text-anchor="middle" fill="#334155">Verde: espines opuestos. Rojo discontinuo: espines iguales.</text>
+<rect x="530" y="100" width="420" height="380" rx="12" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="740" y="135" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Energía E = s0 s1 + s1 s2 + s0 s2</text>
+<g font-size="18" fill="#0f172a">
+<text x="560" y="180" font-weight="bold">Configuración</text><text x="800" y="180" font-weight="bold">Energía</text>
+<text x="560" y="220">+ + +  y  - - -</text><text x="830" y="220">3 (2 estados)</text>
+<text x="560" y="260">+ + -  y  - - +</text><text x="830" y="260">-1</text>
+<text x="560" y="300">+ - +  y  - + -</text><text x="830" y="300">-1</text>
+<text x="560" y="340">- + +  y  + - -</text><text x="830" y="340">-1</text>
+</g>
+<text x="560" y="395" font-size="16" fill="#0f172a">Seis estados fundamentales con energía -1.</text>
+<text x="560" y="425" font-size="16" fill="#0f172a">Ninguno logra las tres aristas satisfechas.</text>
+<text x="560" y="455" font-size="16" fill="#0f172a">Cota ingenua: -3, inalcanzable.</text>
+</svg>

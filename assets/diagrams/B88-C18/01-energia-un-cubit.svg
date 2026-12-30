@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Energía de un cúbit en función del ángulo del circuito</title>
+<desc>Curva de la energía E igual a coseno de theta más 0,5 por seno de theta para theta entre 0 y 2 pi. La curva nunca baja de menos 1,118, que es la energía exacta, y alcanza ese mínimo en theta igual a 3,605. Se marcan los puntos de theta igual a 0, pi medios, pi y tres pi medios, con energías 1, 0,5, menos 1 y menos 0,5.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La curva variacional no cruza la energía exacta</text>
+<text x="500" y="68" font-size="16" text-anchor="middle" fill="#334155">H = Z + 0,5 X con el circuito Ry(theta) sobre el estado 0</text>
+<rect x="100" y="100" width="800" height="360" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="280" x2="900" y2="280" stroke="#94a3b8" stroke-width="1"/>
+<line x1="100" y1="420" x2="900" y2="420" stroke="#dc2626" stroke-width="3" stroke-dasharray="12 6"/>
+<text x="890" y="410" font-size="18" text-anchor="end" fill="#991b1b" font-weight="bold">E0 = menos 1,118 (exacta)</text>
+<polyline fill="none" stroke="#1d4ed8" stroke-width="4" points="100,155 113,149 125,145 138,142 151,141 163,140 176,142 189,144 202,148 214,153 227,160 240,167 252,176 265,186 278,197 290,208 303,221 316,234 329,247 341,261 354,274 367,288 379,302 392,316 405,329 417,342 430,354 443,366 456,376 468,386 481,394 494,402 506,408 519,413 532,417 544,419 557,420 570,419 583,417 595,414 608,410 621,404 633,397 646,388 659,379 671,369 684,358 697,346 710,333 722,320 735,306 748,293 760,279 773,265 786,251 798,237 811,224 824,212 837,200 849,189 862,179 875,170 887,162 900,155"/>
+<g fill="#f59e0b" stroke="#78350f" stroke-width="2">
+<circle cx="100" cy="155" r="9"/>
+<circle cx="300" cy="218" r="9"/>
+<circle cx="500" cy="405" r="9"/>
+<circle cx="700" cy="342" r="9"/>
+</g>
+<circle cx="559" cy="420" r="11" fill="#16a34a" stroke="#14532d" stroke-width="3"/>
+<g font-size="18" fill="#0f172a">
+<text x="125" y="190">theta = 0: 1,0</text>
+<text x="310" y="250">theta = pi/2: 0,5</text>
+<text x="360" y="448">theta = pi: menos 1,0</text>
+<text x="718" y="360">3pi/2: menos 0,5</text>
+</g>
+<text x="565" y="490" font-size="18" fill="#166534" font-weight="bold" text-anchor="middle">mínimo en theta = 3,605</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#334155">Horizontal: theta de 0 a 2 pi. Vertical: energía media del estado. El mínimo toca E0 y no pasa por debajo.</text>
+</svg>

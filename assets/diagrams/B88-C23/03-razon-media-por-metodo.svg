@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Razón media al óptimo de cinco métodos con el mismo presupuesto</title>
+<desc>Barras horizontales con la razón media entre el valor hallado y el óptimo en diez grafos de 18 nodos: azar 0,8694, voraz 0,9224, recocido con temperatura alta fija 0,9596, búsqueda local con reinicios 1,0000 y recocido con enfriamiento 1,0000.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Con el mismo presupuesto, el ajuste decide</text>
+<text x="500" y="68" font-size="16" text-anchor="middle" fill="#475569">Razón media valor/óptimo en 10 grafos de 18 nodos; el eje va de 0,80 a 1,00</text>
+<line x1="300" y1="95" x2="300" y2="455" stroke="#334155" stroke-width="2"/>
+<line x1="900" y1="95" x2="900" y2="455" stroke="#94a3b8" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="300" y="480" font-size="15" text-anchor="middle" fill="#475569">0,80</text>
+<text x="600" y="480" font-size="15" text-anchor="middle" fill="#475569">0,90</text>
+<text x="900" y="480" font-size="15" text-anchor="middle" fill="#475569">1,00 (óptimo)</text>
+<text x="290" y="132" font-size="17" text-anchor="end" fill="#0f172a">azar</text>
+<rect x="300" y="110" width="208" height="38" fill="#cbd5e1" stroke="#475569"/>
+<text x="518" y="136" font-size="16" fill="#0f172a">0,8694 · 0/10</text>
+<text x="290" y="199" font-size="17" text-anchor="end" fill="#0f172a">voraz</text>
+<rect x="300" y="177" width="367" height="38" fill="#bae6fd" stroke="#0369a1"/>
+<text x="677" y="203" font-size="16" fill="#0f172a">0,9224 · 0/10</text>
+<text x="290" y="266" font-size="17" text-anchor="end" fill="#0f172a">recocido, T fija alta</text>
+<rect x="300" y="244" width="479" height="38" fill="#fde68a" stroke="#92400e"/>
+<text x="789" y="270" font-size="16" fill="#0f172a">0,9596 · 1/10</text>
+<text x="290" y="333" font-size="17" text-anchor="end" fill="#0f172a">local con reinicios</text>
+<rect x="300" y="311" width="600" height="38" fill="#86efac" stroke="#166534"/>
+<text x="890" y="337" font-size="16" text-anchor="end" fill="#0f172a">1,0000 · 10/10</text>
+<text x="290" y="400" font-size="17" text-anchor="end" fill="#0f172a">recocido enfriado</text>
+<rect x="300" y="378" width="600" height="38" fill="#86efac" stroke="#166534"/>
+<text x="890" y="404" font-size="16" text-anchor="end" fill="#0f172a">1,0000 · 10/10</text>
+<text x="500" y="525" font-size="16" text-anchor="middle" fill="#0f172a">El mismo recocido pasa de 0,9596 a 1,0000 solo por cambiar la temperatura.</text>
+</svg>

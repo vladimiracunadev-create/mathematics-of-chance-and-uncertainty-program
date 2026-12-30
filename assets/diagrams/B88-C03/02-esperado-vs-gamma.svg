@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Corte esperado en función de gamma con beta fijo</title>
+<desc>Curva del corte esperado de QAOA con una capa para el grafo de cinco nodos, con beta igual a 0,3665 y gamma de 0 a 11 pi entre 12. Sube de 3 a un máximo de casi 4,07 cerca de gamma igual a pi entre 5, después baja por debajo de 3 y vuelve a 3. Dos líneas horizontales marcan el corte medio al azar, 3, y el máximo posible, 5.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">El corte esperado sube y baja con el parámetro gamma</text>
+<line x1="100" y1="480" x2="920" y2="480" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="480" x2="100" y2="90" stroke="#334155" stroke-width="2"/>
+<g stroke="#16a34a" stroke-width="3" stroke-dasharray="12 6"><line x1="100" y1="100" x2="920" y2="100"/></g>
+<g stroke="#dc2626" stroke-width="3" stroke-dasharray="12 6"><line x1="100" y1="404" x2="920" y2="404"/></g>
+<text x="930" y="106" font-size="16" fill="#0f172a">5</text>
+<text x="930" y="410" font-size="16" fill="#0f172a">3</text>
+<text x="500" y="85" font-size="16" text-anchor="middle" fill="#15803d">Máximo posible: 5 aristas</text>
+<text x="300" y="432" font-size="16" text-anchor="middle" fill="#b91c1c">Corte medio al azar: 3</text>
+<polyline fill="none" stroke="#1d4ed8" stroke-width="4" points="120,404 190,299 260,242 330,243 400,289 470,351 540,404 610,432 680,434 750,422 820,409 890,404"/>
+<g fill="#1d4ed8" stroke="#0f172a" stroke-width="1.5">
+<circle cx="120" cy="404" r="6"/><circle cx="190" cy="299" r="6"/><circle cx="260" cy="242" r="6"/><circle cx="330" cy="243" r="6"/><circle cx="400" cy="289" r="6"/><circle cx="470" cy="351" r="6"/><circle cx="540" cy="404" r="6"/><circle cx="610" cy="432" r="6"/><circle cx="680" cy="434" r="6"/><circle cx="750" cy="422" r="6"/><circle cx="820" cy="409" r="6"/><circle cx="890" cy="404" r="6"/>
+</g>
+<text x="295" y="215" font-size="16" text-anchor="middle" fill="#0f172a">cerca de 4,07</text>
+<text x="640" y="470" font-size="16" text-anchor="middle" fill="#0f172a">por debajo del azar</text>
+<g font-size="16" fill="#0f172a" text-anchor="middle">
+<text x="120" y="505">0</text><text x="330" y="505">3 pi/12</text><text x="540" y="505">6 pi/12</text><text x="750" y="505">9 pi/12</text><text x="890" y="505">11 pi/12</text>
+</g>
+<text x="510" y="535" font-size="16" text-anchor="middle" fill="#334155">gamma (radianes), beta fijo en 0,3665</text>
+</svg>

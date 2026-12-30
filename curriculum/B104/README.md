@@ -3,9 +3,9 @@
 
 # 📘 Bloque 104 — Inversiones, preservación y crecimiento patrimonial
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 2150 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 2177 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-2150-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-2177-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -109,16 +109,16 @@ Estas dos imágenes son las dos caras del bloque. La primera dice que el tiempo 
 | [B104-C02 — Interés simple y compuesto](B104-C02.md) | ✅ desarrollada | B03, B18, B30, B34, B103 |
 | [B104-C03 — Valor presente y futuro de flujos](B104-C03.md) | ✅ desarrollada | B03, B18, B30, B34, B103 |
 | [B104-C04 — Rentabilidad nominal, real y neta de costos](B104-C04.md) | ✅ desarrollada | B03, B18, B30, B34, B103 |
-| [B104-C05 — Riesgo, volatilidad y pérdidas máximas](B104-C05.md) | 📝 ficha (por desarrollar) | B03, B18, B30, B34, B103 |
-| [B104-C06 — Liquidez y reserva para contingencias](B104-C06.md) | 📝 ficha (por desarrollar) | B03, B18, B30, B34, B103 |
-| [B104-C07 — Deuda, obligaciones y costo de oportunidad](B104-C07.md) | 📝 ficha (por desarrollar) | B03, B18, B30, B34, B103 |
+| [B104-C05 — Riesgo, volatilidad y pérdidas máximas](B104-C05.md) | ✅ desarrollada | B03, B18, B30, B34, B103 |
+| [B104-C06 — Liquidez y reserva para contingencias](B104-C06.md) | ✅ desarrollada | B03, B18, B30, B34, B103 |
+| [B104-C07 — Deuda, obligaciones y costo de oportunidad](B104-C07.md) | ✅ desarrollada | B03, B18, B30, B34, B103 |
 | [B104-C08 — Renta fija, duración y riesgo crediticio](B104-C08.md) | ✅ desarrollada | B03, B18, B30, B34, B103 |
 | [B104-C09 — Acciones y derechos económicos](B104-C09.md) | ✅ desarrollada | B03, B18, B30, B34, B103 |
 | [B104-C10 — Fondos mutuos, ETF y costos](B104-C10.md) | ✅ desarrollada | B03, B18, B30, B34, B103 |
-| [B104-C11 — Bienes raíces y concentración patrimonial](B104-C11.md) | 📝 ficha (por desarrollar) | B03, B18, B30, B34, B103 |
-| [B104-C12 — Seguros y transferencia de riesgos](B104-C12.md) | 📝 ficha (por desarrollar) | B03, B18, B30, B34, B103 |
-| [B104-C13 — Diversificación y correlación bajo crisis](B104-C13.md) | 📝 ficha (por desarrollar) | B03, B18, B30, B34, B103 |
-| [B104-C14 — Asignación de activos como problema de investigación](B104-C14.md) | 📝 ficha (por desarrollar) | B03, B18, B30, B34, B103 |
+| [B104-C11 — Bienes raíces y concentración patrimonial](B104-C11.md) | ✅ desarrollada | B03, B18, B30, B34, B103 |
+| [B104-C12 — Seguros y transferencia de riesgos](B104-C12.md) | ✅ desarrollada | B03, B18, B30, B34, B103 |
+| [B104-C13 — Diversificación y correlación bajo crisis](B104-C13.md) | ✅ desarrollada | B03, B18, B30, B34, B103 |
+| [B104-C14 — Asignación de activos como problema de investigación](B104-C14.md) | ✅ desarrollada | B03, B18, B30, B34, B103 |
 | [B104-C15 — Simulación Monte Carlo de patrimonio](B104-C15.md) | ✅ desarrollada | B03, B18, B30, B34, B103 |
 | [B104-C16 — Riesgo de secuencia y retiros periódicos](B104-C16.md) | ✅ desarrollada | B03, B18, B30, B34, B103 |
 | [B104-C17 — Escenarios de inflación, deflación y devaluación](B104-C17.md) | ✅ desarrollada | B03, B18, B30, B34, B103 |
@@ -128,24 +128,24 @@ Estas dos imágenes son las dos caras del bloque. La primera dice que el tiempo 
 | [B104-C21 — Flujos de caja y anualidades](B104-C21.md) | ✅ desarrollada | B03, B18, B30, B34, B103 |
 | [B104-C22 — Capitalización continua y tasas equivalentes](B104-C22.md) | ✅ desarrollada | B03, B18, B30, B34, B103 |
 | [B104-C23 — Tasa interna de retorno y valor presente neto](B104-C23.md) | ✅ desarrollada | B03, B18, B30, B34, B103 |
-| [B104-C24 — Tasa real y ecuación de Fisher](B104-C24.md) | 📝 ficha (por desarrollar) | B03, B18, B30, B34, B103 |
-| [B104-C25 — Riesgo de mercado, crédito y liquidez](B104-C25.md) | 📝 ficha (por desarrollar) | B03, B18, B30, B34, B103 |
-| [B104-C26 — Curva de rendimientos y convexidad](B104-C26.md) | 📝 ficha (por desarrollar) | B03, B18, B30, B34, B103 |
-| [B104-C27 — Bonos indexados a inflación](B104-C27.md) | 📝 ficha (por desarrollar) | B03, B18, B30, B34, B103 |
-| [B104-C28 — Renta variable y valoración fundamental introductoria](B104-C28.md) | 📝 ficha (por desarrollar) | B03, B18, B30, B34, B103 |
+| [B104-C24 — Tasa real y ecuación de Fisher](B104-C24.md) | ✅ desarrollada | B03, B18, B30, B34, B103 |
+| [B104-C25 — Riesgo de mercado, crédito y liquidez](B104-C25.md) | ✅ desarrollada | B03, B18, B30, B34, B103 |
+| [B104-C26 — Curva de rendimientos y convexidad](B104-C26.md) | ✅ desarrollada | B03, B18, B30, B34, B103 |
+| [B104-C27 — Bonos indexados a inflación](B104-C27.md) | ✅ desarrollada | B03, B18, B30, B34, B103 |
+| [B104-C28 — Renta variable y valoración fundamental introductoria](B104-C28.md) | ✅ desarrollada | B03, B18, B30, B34, B103 |
 | [B104-C29 — Fondos y ETF: tracking error y estructura de costos](B104-C29.md) | ✅ desarrollada | B03, B18, B30, B34, B103 |
-| [B104-C30 — Custodia y separación de activos](B104-C30.md) | 📝 ficha (por desarrollar) | B03, B18, B30, B34, B103 |
-| [B104-C31 — Bienes raíces: liquidez, impuestos y mantenimiento](B104-C31.md) | 📝 ficha (por desarrollar) | B03, B18, B30, B34, B103 |
-| [B104-C32 — Alternativos y activos ilíquidos](B104-C32.md) | 📝 ficha (por desarrollar) | B03, B18, B30, B34, B103 |
-| [B104-C33 — Diversificación por factores y geografías](B104-C33.md) | 📝 ficha (por desarrollar) | B03, B18, B30, B34, B103 |
-| [B104-C34 — Frontera de Markowitz y sus limitaciones](B104-C34.md) | 📝 ficha (por desarrollar) | B03, B18, B30, B34, B103 |
-| [B104-C35 — Riesgo de estimación de correlaciones](B104-C35.md) | 📝 ficha (por desarrollar) | B03, B18, B30, B34, B103 |
+| [B104-C30 — Custodia y separación de activos](B104-C30.md) | ✅ desarrollada | B03, B18, B30, B34, B103 |
+| [B104-C31 — Bienes raíces: liquidez, impuestos y mantenimiento](B104-C31.md) | ✅ desarrollada | B03, B18, B30, B34, B103 |
+| [B104-C32 — Alternativos y activos ilíquidos](B104-C32.md) | ✅ desarrollada | B03, B18, B30, B34, B103 |
+| [B104-C33 — Diversificación por factores y geografías](B104-C33.md) | ✅ desarrollada | B03, B18, B30, B34, B103 |
+| [B104-C34 — Frontera de Markowitz y sus limitaciones](B104-C34.md) | ✅ desarrollada | B03, B18, B30, B34, B103 |
+| [B104-C35 — Riesgo de estimación de correlaciones](B104-C35.md) | ✅ desarrollada | B03, B18, B30, B34, B103 |
 | [B104-C36 — Simulación de shocks y pérdidas de cola](B104-C36.md) | 📝 ficha (por desarrollar) | B03, B18, B30, B34, B103 |
-| [B104-C37 — Retiros sostenibles como hipótesis](B104-C37.md) | 📝 ficha (por desarrollar) | B03, B18, B30, B34, B103 |
-| [B104-C38 — Longevidad y riesgo de secuencia](B104-C38.md) | 📝 ficha (por desarrollar) | B03, B18, B30, B34, B103 |
-| [B104-C39 — Costos, impuestos y rentabilidad neta](B104-C39.md) | 📝 ficha (por desarrollar) | B03, B18, B30, B34, B103 |
-| [B104-C40 — Inversiones empresariales y riesgo de concentración](B104-C40.md) | 📝 ficha (por desarrollar) | B03, B18, B30, B34, B103 |
-| [B104-C41 — Fraudes de inversión y conflictos de interés](B104-C41.md) | 📝 ficha (por desarrollar) | B03, B18, B30, B34, B103 |
+| [B104-C37 — Retiros sostenibles como hipótesis](B104-C37.md) | ✅ desarrollada | B03, B18, B30, B34, B103 |
+| [B104-C38 — Longevidad y riesgo de secuencia](B104-C38.md) | ✅ desarrollada | B03, B18, B30, B34, B103 |
+| [B104-C39 — Costos, impuestos y rentabilidad neta](B104-C39.md) | ✅ desarrollada | B03, B18, B30, B34, B103 |
+| [B104-C40 — Inversiones empresariales y riesgo de concentración](B104-C40.md) | ✅ desarrollada | B03, B18, B30, B34, B103 |
+| [B104-C41 — Fraudes de inversión y conflictos de interés](B104-C41.md) | ✅ desarrollada | B03, B18, B30, B34, B103 |
 | [B104-C42 — Política de decisiones y revisión profesional](B104-C42.md) | 📝 ficha (por desarrollar) | B03, B18, B30, B34, B103 |
 | [B104-C43 — Escenarios de sucesión y objetivos intergeneracionales](B104-C43.md) | 📝 ficha (por desarrollar) | B03, B18, B30, B34, B103 |
 <!-- clases:fin -->

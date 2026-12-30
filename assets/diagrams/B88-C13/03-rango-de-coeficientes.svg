@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Coeficiente máximo del QUBO según el peso de la penalización</title>
+<desc>Tres barras verticales: con A igual a 1 el coeficiente de mayor módulo vale 14 y el menor 2; con A igual a 5 vale 34 y el menor 10; con A igual a 50 vale 259 y el menor 100. La altura de las barras crece con A, lo que consume precisión del dispositivo.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un peso grande se paga en precisión</text>
+<text x="500" y="62" font-size="16" text-anchor="middle" fill="#334155">Coeficiente de mayor módulo del QUBO desarrollado (altura proporcional a su valor)</text>
+<line x1="120" y1="460" x2="900" y2="460" stroke="#334155" stroke-width="2"/>
+<rect x="190" y="441" width="140" height="19" fill="#3b82f6"/>
+<rect x="430" y="413" width="140" height="47" fill="#f59e0b"/>
+<rect x="670" y="100" width="140" height="360" fill="#dc2626"/>
+<g font-size="20" fill="#0f172a" font-weight="bold" text-anchor="middle">
+<text x="260" y="432">14</text>
+<text x="500" y="404">34</text>
+<text x="740" y="90">259</text>
+</g>
+<g font-size="18" fill="#0f172a" text-anchor="middle">
+<text x="260" y="490">A = 1</text>
+<text x="500" y="490">A = 5</text>
+<text x="740" y="490">A = 50</text>
+</g>
+<g font-size="16" fill="#334155" text-anchor="middle">
+<text x="260" y="515">menor: 2; cociente 7,0</text>
+<text x="500" y="515">menor: 10; cociente 3,4</text>
+<text x="740" y="515">menor: 100; cociente 2,6</text>
+</g>
+<rect x="110" y="110" width="450" height="110" fill="#ffffff" stroke="#334155" stroke-width="1"/>
+<text x="335" y="142" font-size="18" text-anchor="middle" fill="#0f172a">Con A grande, los coeficientes de la</text>
+<text x="335" y="168" font-size="18" text-anchor="middle" fill="#0f172a">penalización dominan y el objetivo útil</text>
+<text x="335" y="194" font-size="18" text-anchor="middle" fill="#0f172a">queda aplastado en unas pocas unidades.</text>
+</svg>

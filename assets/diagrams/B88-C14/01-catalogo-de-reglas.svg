@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Catálogo de reglas y sus penalizaciones QUBO</title>
+<desc>Tabla ilustrada con seis reglas: exclusión de dos variables, implicación, igualdad, exactamente una de m, como máximo una de m y desigualdad con holgura. Para cada regla se indica la penalización que vale cero si se cumple y al menos uno si no, y su coste en variables y acoplos.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">De la regla escrita al término del QUBO</text>
+<rect x="30" y="65" width="940" height="44" fill="#1e3a8a"/>
+<g font-size="18" fill="#ffffff" font-weight="bold">
+<text x="45" y="94">Regla</text>
+<text x="330" y="94">Penalización (vale 0 si se cumple)</text>
+<text x="730" y="94">Variables nuevas</text>
+<text x="880" y="94">Acoplos</text>
+</g>
+<g font-size="18" fill="#0f172a">
+<rect x="30" y="109" width="940" height="62" fill="#ffffff"/>
+<text x="45" y="146">x e y no a la vez</text>
+<text x="330" y="146">x · y</text>
+<text x="780" y="146" text-anchor="middle">0</text>
+<text x="925" y="146" text-anchor="middle">1</text>
+<rect x="30" y="171" width="940" height="62" fill="#e2e8f0"/>
+<text x="45" y="208">si x entonces y</text>
+<text x="330" y="208">x − x · y</text>
+<text x="780" y="208" text-anchor="middle">0</text>
+<text x="925" y="208" text-anchor="middle">1</text>
+<rect x="30" y="233" width="940" height="62" fill="#ffffff"/>
+<text x="45" y="270">x igual a y</text>
+<text x="330" y="270">x + y − 2 · x · y</text>
+<text x="780" y="270" text-anchor="middle">0</text>
+<text x="925" y="270" text-anchor="middle">1</text>
+<rect x="30" y="295" width="940" height="62" fill="#e2e8f0"/>
+<text x="45" y="332">exactamente una de m</text>
+<text x="330" y="332">A · (suma de x − 1) al cuadrado</text>
+<text x="780" y="332" text-anchor="middle">0</text>
+<text x="925" y="332" text-anchor="middle">m(m−1)/2</text>
+<rect x="30" y="357" width="940" height="62" fill="#ffffff"/>
+<text x="45" y="394">como máximo una de m</text>
+<text x="330" y="394">suma de x_i · x_j por parejas</text>
+<text x="780" y="394" text-anchor="middle">0</text>
+<text x="925" y="394" text-anchor="middle">m(m−1)/2</text>
+<rect x="30" y="419" width="940" height="62" fill="#e2e8f0"/>
+<text x="45" y="456">suma de a_i x_i menor o igual a C</text>
+<text x="330" y="456">cuadrado de (suma + holgura − C)</text>
+<text x="780" y="456" text-anchor="middle">bits de holgura</text>
+<text x="925" y="456" text-anchor="middle">crece</text>
+</g>
+<rect x="30" y="495" width="940" height="50" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="500" y="526" font-size="18" text-anchor="middle" fill="#78350f">Cada penalización se multiplica por un peso; el peso se calibra aparte, regla por regla.</text>
+</svg>

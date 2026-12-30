@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Frecuencia de alcanzar el óptimo con k búsquedas locales</title>
+<desc>Barras para k igual a 1, 3, 10 y 30 búsquedas locales con arranques distintos sobre un grafo ficticio de 18 nodos cuyo óptimo es 31. La frecuencia de alcanzar el óptimo en 200 repeticiones es 0,09, 0,22, 0,59 y 0,92. El corte medio del mejor sube de 29,155 a 30,040, 30,590 y 30,920.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Más reinicios acercan el mejor corte al óptimo</text>
+<line x1="130" y1="90" x2="130" y2="430" stroke="#334155" stroke-width="2"/>
+<line x1="130" y1="430" x2="900" y2="430" stroke="#334155" stroke-width="2"/>
+<g font-size="16" fill="#475569" text-anchor="end">
+<text x="120" y="436">0</text>
+<text x="120" y="266">0,5</text>
+<text x="120" y="106">1</text>
+</g>
+<line x1="130" y1="260" x2="900" y2="260" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="130" y1="100" x2="900" y2="100" stroke="#e2e8f0" stroke-width="1"/>
+<g fill="#2e8b57">
+<rect x="180" y="403" width="100" height="27"/>
+<rect x="360" y="364" width="100" height="66"/>
+<rect x="540" y="253" width="100" height="177"/>
+<rect x="720" y="154" width="100" height="276"/>
+</g>
+<g font-size="18" fill="#0f172a" text-anchor="middle" font-weight="bold">
+<text x="230" y="395">0,09</text>
+<text x="410" y="356">0,22</text>
+<text x="590" y="245">0,59</text>
+<text x="770" y="146">0,92</text>
+</g>
+<g font-size="18" fill="#0f172a" text-anchor="middle">
+<text x="230" y="458">k = 1</text>
+<text x="410" y="458">k = 3</text>
+<text x="590" y="458">k = 10</text>
+<text x="770" y="458">k = 30</text>
+</g>
+<g font-size="16" fill="#334155" text-anchor="middle">
+<text x="230" y="484">mejor medio 29,155</text>
+<text x="410" y="484">30,040</text>
+<text x="590" y="484">30,590</text>
+<text x="770" y="484">30,920</text>
+</g>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#475569">Frecuencia de alcanzar el óptimo 31 en 200 repeticiones del procedimiento «mejor de k búsquedas locales».</text>
+<text x="500" y="545" font-size="16" text-anchor="middle" fill="#475569">Grafo ficticio de 18 nodos y 40 aristas; la brecha del mejor medio baja de 0,059 a 0,003.</text>
+</svg>

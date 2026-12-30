@@ -3,9 +3,9 @@
 
 # 📘 Bloque 105 — Monedas digitales, criptoactivos y custodia tecnológica
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 2150 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 2177 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-2150-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-2177-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -117,29 +117,29 @@ La figura no dice cuál modelo es «mejor». Dice que cada uno traslada el riesg
 <!-- clases:inicio -->
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
-| [B105-C01 — Dinero fiduciario, saldo bancario y dinero electrónico](B105-C01.md) | 📝 ficha (por desarrollar) | B92, B103 |
-| [B105-C02 — Moneda digital de banco central y proyectos CBDC](B105-C02.md) | 📝 ficha (por desarrollar) | B92, B103 |
-| [B105-C03 — Bitcoin y criptoactivos: naturaleza y riesgos](B105-C03.md) | 📝 ficha (por desarrollar) | B92, B103 |
-| [B105-C04 — Stablecoins y riesgo de desvinculación](B105-C04.md) | 📝 ficha (por desarrollar) | B92, B103 |
-| [B105-C05 — Tokenización de activos y derechos jurídicos](B105-C05.md) | 📝 ficha (por desarrollar) | B92, B103 |
+| [B105-C01 — Dinero fiduciario, saldo bancario y dinero electrónico](B105-C01.md) | ✅ desarrollada | B92, B103 |
+| [B105-C02 — Moneda digital de banco central y proyectos CBDC](B105-C02.md) | ✅ desarrollada | B92, B103 |
+| [B105-C03 — Bitcoin y criptoactivos: naturaleza y riesgos](B105-C03.md) | ✅ desarrollada | B92, B103 |
+| [B105-C04 — Stablecoins y riesgo de desvinculación](B105-C04.md) | ✅ desarrollada | B92, B103 |
+| [B105-C05 — Tokenización de activos y derechos jurídicos](B105-C05.md) | ✅ desarrollada | B92, B103 |
 | [B105-C06 — Plataformas de intercambio y custodia de terceros](B105-C06.md) | 📝 ficha (por desarrollar) | B92, B103 |
 | [B105-C07 — Autocustodia, claves privadas y recuperación](B105-C07.md) | 📝 ficha (por desarrollar) | B92, B103 |
-| [B105-C08 — Billeteras de hardware y verificación de dispositivos](B105-C08.md) | 📝 ficha (por desarrollar) | B92, B103 |
-| [B105-C09 — Firmas múltiples y gestión institucional de claves](B105-C09.md) | 📝 ficha (por desarrollar) | B92, B103 |
-| [B105-C10 — Copias de respaldo y continuidad sin revelar secretos](B105-C10.md) | 📝 ficha (por desarrollar) | B92, B103 |
+| [B105-C08 — Billeteras de hardware y verificación de dispositivos](B105-C08.md) | ✅ desarrollada | B92, B103 |
+| [B105-C09 — Firmas múltiples y gestión institucional de claves](B105-C09.md) | ✅ desarrollada | B92, B103 |
+| [B105-C10 — Copias de respaldo y continuidad sin revelar secretos](B105-C10.md) | ✅ desarrollada | B92, B103 |
 | [B105-C11 — Transacciones irreversibles, comisiones y errores](B105-C11.md) | 📝 ficha (por desarrollar) | B92, B103 |
 | [B105-C12 — Estafas de inversión cripto y falsas plataformas](B105-C12.md) | 📝 ficha (por desarrollar) | B92, B103 |
 | [B105-C13 — Riesgos de contratos inteligentes y puentes](B105-C13.md) | 📝 ficha (por desarrollar) | B92, B103 |
 | [B105-C14 — Finanzas descentralizadas y riesgos de contraparte](B105-C14.md) | 📝 ficha (por desarrollar) | B92, B103 |
-| [B105-C15 — Volatilidad, liquidez y concentración cripto](B105-C15.md) | 📝 ficha (por desarrollar) | B92, B103 |
-| [B105-C16 — Tributación de activos digitales y registros de operaciones](B105-C16.md) | 📝 ficha (por desarrollar) | B92, B103 |
+| [B105-C15 — Volatilidad, liquidez y concentración cripto](B105-C15.md) | ✅ desarrollada | B92, B103 |
+| [B105-C16 — Tributación de activos digitales y registros de operaciones](B105-C16.md) | ✅ desarrollada | B92, B103 |
 | [B105-C17 — Regulación fintech, supervisión y reporte internacional](B105-C17.md) | 📝 ficha (por desarrollar) | B92, B103 |
 | [B105-C18 — Privacidad legítima frente a ocultamiento ilícito](B105-C18.md) | 📝 ficha (por desarrollar) | B92, B103 |
 | [B105-C19 — Criptografía poscuántica y límites de migración](B105-C19.md) | 📝 ficha (por desarrollar) | B92, B103 |
 | [B105-C20 — Plan de custodia experimental y respuesta a incidentes](B105-C20.md) | 📝 ficha (por desarrollar) | B92, B103 |
 | [B105-C21 — Contabilidad de dinero electrónico y depósitos tokenizados](B105-C21.md) | 📝 ficha (por desarrollar) | B92, B103 |
-| [B105-C22 — CBDC minorista y mayorista](B105-C22.md) | 📝 ficha (por desarrollar) | B92, B103 |
-| [B105-C23 — Blockchain pública y permisos](B105-C23.md) | 📝 ficha (por desarrollar) | B92, B103 |
+| [B105-C22 — CBDC minorista y mayorista](B105-C22.md) | ✅ desarrollada | B92, B103 |
+| [B105-C23 — Blockchain pública y permisos](B105-C23.md) | ✅ desarrollada | B92, B103 |
 | [B105-C24 — Consenso y finalidad de transacciones](B105-C24.md) | 📝 ficha (por desarrollar) | B92, B103 |
 | [B105-C25 — Riesgos de redes y gobernanza](B105-C25.md) | 📝 ficha (por desarrollar) | B92, B103 |
 | [B105-C26 — Stablecoins respaldadas y algorítmicas](B105-C26.md) | 📝 ficha (por desarrollar) | B92, B103 |

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Evaluaciones necesarias: rejillas frente a ascenso local</title>
+<desc>Barras horizontales en escala logarítmica. El ascenso local sobre el cuadrado con dos capas usó 241 evaluaciones. Una rejilla de 60 valores por parámetro exige 3.600 evaluaciones con una capa, 12.960.000 con dos capas y 46.656.000.000 con tres capas.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Número de evaluaciones, en escala logarítmica</text>
+<text x="500" y="72" font-size="16" text-anchor="middle" fill="#475569">Cada marca de la regla multiplica por diez</text>
+<g stroke="#cbd5e1" stroke-width="1">
+<line x1="260" y1="95" x2="260" y2="440"/>
+<line x1="320" y1="95" x2="320" y2="440"/>
+<line x1="380" y1="95" x2="380" y2="440"/>
+<line x1="440" y1="95" x2="440" y2="440"/>
+<line x1="500" y1="95" x2="500" y2="440"/>
+<line x1="560" y1="95" x2="560" y2="440"/>
+<line x1="620" y1="95" x2="620" y2="440"/>
+<line x1="680" y1="95" x2="680" y2="440"/>
+<line x1="740" y1="95" x2="740" y2="440"/>
+<line x1="800" y1="95" x2="800" y2="440"/>
+<line x1="860" y1="95" x2="860" y2="440"/>
+</g>
+<g font-size="16" fill="#475569" text-anchor="middle">
+<text x="260" y="462">1</text>
+<text x="380" y="462">100</text>
+<text x="500" y="462">10⁴</text>
+<text x="620" y="462">10⁶</text>
+<text x="740" y="462">10⁸</text>
+<text x="860" y="462">10¹⁰</text>
+</g>
+<g font-size="18" fill="#0f172a" text-anchor="end">
+<text x="245" y="140">ascenso local</text>
+<text x="245" y="228">rejilla, p = 1</text>
+<text x="245" y="316">rejilla, p = 2</text>
+<text x="245" y="404">rejilla, p = 3</text>
+</g>
+<rect x="260" y="115" width="143" height="40" fill="#2e8b57" stroke="#334155" stroke-width="1"/>
+<rect x="260" y="203" width="214" height="40" fill="#7c5cff" stroke="#334155" stroke-width="1"/>
+<rect x="260" y="291" width="427" height="40" fill="#1f6feb" stroke="#334155" stroke-width="1"/>
+<rect x="260" y="379" width="640" height="40" fill="#e11d48" stroke="#334155" stroke-width="1"/>
+<g font-size="18" fill="#0f172a">
+<text x="415" y="142">241</text>
+<text x="486" y="230">3.600</text>
+<text x="699" y="318">12.960.000</text>
+</g>
+<text x="890" y="404" font-size="18" fill="#ffffff" text-anchor="end">46.656.000.000</text>
+<text x="500" y="500" font-size="16" text-anchor="middle" fill="#475569">El número de evaluaciones de una rejilla es 60 elevado a 2p: crece de forma exponencial en p.</text>
+<text x="500" y="528" font-size="16" text-anchor="middle" fill="#475569">El ascenso local no escala así, pero puede quedarse en un máximo local.</text>
+</svg>

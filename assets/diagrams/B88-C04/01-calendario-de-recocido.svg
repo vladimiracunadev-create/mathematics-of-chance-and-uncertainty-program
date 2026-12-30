@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Calendario de un recocido cuántico</title>
+<desc>Dos rectas en función del parámetro u de 0 a 1. La recta que baja es el peso del término de mezcla o transverso, igual a 1 menos u. La recta que sube es el peso del hamiltoniano del problema, igual a u. Se cruzan en u igual a 0,5. A la izquierda está el estado inicial fácil y a la derecha el estado fundamental del problema.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">El peso pasa del término fácil al término del problema</text>
+<line x1="120" y1="440" x2="880" y2="440" stroke="#334155" stroke-width="2"/>
+<line x1="120" y1="440" x2="120" y2="120" stroke="#334155" stroke-width="2"/>
+<line x1="120" y1="140" x2="880" y2="440" stroke="#2563eb" stroke-width="5"/>
+<line x1="120" y1="440" x2="880" y2="140" stroke="#ea580c" stroke-width="5"/>
+<line x1="500" y1="290" x2="500" y2="440" stroke="#64748b" stroke-width="2" stroke-dasharray="8 6"/>
+<g font-size="16" fill="#0f172a">
+<text x="105" y="145" text-anchor="end">1</text><text x="105" y="445" text-anchor="end">0</text>
+<text x="120" y="468" text-anchor="middle">u = 0</text><text x="500" y="468" text-anchor="middle">u = 0,5</text><text x="880" y="468" text-anchor="middle">u = 1</text>
+</g>
+<text x="270" y="235" font-size="18" fill="#1d4ed8" font-weight="bold">peso de la mezcla: 1 - u</text>
+<text x="620" y="215" font-size="18" fill="#c2410c" font-weight="bold">peso del problema: u</text>
+<rect x="120" y="70" width="270" height="34" rx="8" fill="#bae6fd" stroke="#334155"/>
+<text x="255" y="93" font-size="16" text-anchor="middle" fill="#0f172a">Inicio: estado fácil de preparar</text>
+<rect x="610" y="70" width="270" height="34" rx="8" fill="#fed7aa" stroke="#334155"/>
+<text x="745" y="93" font-size="16" text-anchor="middle" fill="#0f172a">Final: estado fundamental</text>
+<line x1="120" y1="500" x2="880" y2="500" stroke="#334155" stroke-width="3"/>
+<polygon points="884,500 868,492 868,508" fill="#334155"/>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#0f172a">Tiempo total T: u = t / T. Cuanto menor sea la brecha de energía, mayor debe ser T.</text>
+</svg>

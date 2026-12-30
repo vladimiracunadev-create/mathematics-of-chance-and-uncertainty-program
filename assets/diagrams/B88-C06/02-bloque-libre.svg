@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Un bloque libre y el resto fijo</title>
+<desc>Dieciséis variables repartidas en cuatro bloques de cuatro. El segundo bloque está libre y se enumera con sus 16 asignaciones; los otros tres están fijos y sus valores se convierten en términos lineales y constantes del subproblema. Debajo se muestra el ejemplo de cuatro variables con el bloque x2, x3 libre.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Descomposición en bloques: uno libre, los demás fijos</text>
+
+<g stroke="#334155" stroke-width="2">
+<rect x="40" y="70" width="210" height="80" fill="#e2e8f0"/>
+<rect x="270" y="70" width="210" height="80" fill="#fde68a"/>
+<rect x="500" y="70" width="210" height="80" fill="#e2e8f0"/>
+<rect x="730" y="70" width="210" height="80" fill="#e2e8f0"/>
+</g>
+<g font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">
+<text x="145" y="102">bloque 1 (fijo)</text><text x="375" y="102">bloque 2 (libre)</text><text x="605" y="102">bloque 3 (fijo)</text><text x="835" y="102">bloque 4 (fijo)</text>
+</g>
+<g font-size="16" text-anchor="middle" fill="#334155">
+<text x="145" y="130">x0 a x3</text><text x="375" y="130">x4 a x7: 16 opciones</text><text x="605" y="130">x8 a x11</text><text x="835" y="130">x12 a x15</text>
+</g>
+<text x="500" y="185" font-size="17" text-anchor="middle" fill="#0f172a">Los valores fijos entran en el subproblema como términos lineales y constantes</text>
+
+<rect x="40" y="215" width="920" height="320" rx="12" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="500" y="247" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Ejemplo de cuatro variables: libres x2 y x3, fijos x1 = 1 y x4 = 1</text>
+<text x="500" y="280" font-size="17" text-anchor="middle" fill="#0f172a">f = 2x1 - 3x2 + x3 - 2x4 + 4x1x2 - 3x2x3 + 2x3x4</text>
+<text x="500" y="310" font-size="17" text-anchor="middle" fill="#0f172a">Subproblema: g = x2 + 3 x3 - 3 x2 x3 (constante 0)</text>
+<rect x="150" y="335" width="700" height="38" fill="#0f172a"/>
+<g font-size="17" text-anchor="middle" fill="#ffffff" font-weight="bold"><text x="270" y="361">x2 x3</text><text x="500" y="361">g</text><text x="730" y="361">f total</text></g>
+<rect x="150" y="373" width="700" height="38" fill="#bbf7d0" stroke="#334155"/>
+<rect x="150" y="411" width="700" height="38" fill="#f1f5f9" stroke="#334155"/>
+<rect x="150" y="449" width="700" height="38" fill="#f1f5f9" stroke="#334155"/>
+<rect x="150" y="487" width="700" height="38" fill="#f1f5f9" stroke="#334155"/>
+<g font-size="17" text-anchor="middle" fill="#0f172a">
+<text x="270" y="399">0 0</text><text x="500" y="399">0</text><text x="730" y="399">0</text>
+<text x="270" y="437">0 1</text><text x="500" y="437">3</text><text x="730" y="437">3</text>
+<text x="270" y="475">1 0</text><text x="500" y="475">1</text><text x="730" y="475">1</text>
+<text x="270" y="513">1 1</text><text x="500" y="513">1</text><text x="730" y="513">1</text>
+</g>
+</svg>

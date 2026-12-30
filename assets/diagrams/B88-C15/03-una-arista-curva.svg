@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Una sola arista: probabilidad de cortarla según el ángulo de mezcla</title>
+<desc>Curva de la probabilidad de que los dos cúbits midan valores distintos cuando gamma vale pi medios, en función de beta entre 0 y pi medios. La curva es (1 más seno de 4 beta) dividido entre 2. Vale 0,5 en beta cero, llega a 1 en beta igual a pi octavos y baja a 0 en beta igual a 3 pi octavos.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Una arista, γ = π/2: P(cortar) = (1 + sen 4β) / 2</text>
+<line x1="150" y1="470" x2="850" y2="470" stroke="#334155" stroke-width="2"/>
+<line x1="150" y1="110" x2="150" y2="470" stroke="#334155" stroke-width="2"/>
+<g stroke="#cbd5e1" stroke-width="1">
+<line x1="150" y1="300" x2="850" y2="300"/>
+<line x1="150" y1="130" x2="850" y2="130"/>
+</g>
+<g font-size="16" fill="#475569" text-anchor="end">
+<text x="140" y="476">0</text>
+<text x="140" y="306">0,5</text>
+<text x="140" y="136">1</text>
+</g>
+<polyline fill="none" stroke="#1f6feb" stroke-width="4" points="150,300 172,267 194,235 216,206 238,180 259,159 281,143 303,133 325,130 347,133 369,143 391,159 412,180 434,206 456,235 478,267 500,300 522,333 544,365 566,394 588,420 609,441 631,457 653,467 675,470 697,467 719,457 741,441 762,420 784,394 806,365 828,333 850,300"/>
+<circle cx="325" cy="130" r="9" fill="#2e8b57"/>
+<circle cx="675" cy="470" r="9" fill="#e11d48"/>
+<g font-size="18" fill="#0f172a" text-anchor="middle">
+<text x="150" y="500">0</text>
+<text x="325" y="500">π/8</text>
+<text x="500" y="500">π/4</text>
+<text x="675" y="500">3π/8</text>
+<text x="850" y="500">π/2</text>
+</g>
+<rect x="355" y="76" width="330" height="40" fill="#dcfce7" stroke="#2e8b57" stroke-width="1" rx="6"/>
+<text x="520" y="102" font-size="18" text-anchor="middle" fill="#14532d">β = π/8: siempre se corta</text>
+<rect x="560" y="404" width="270" height="40" fill="#ffe4e6" stroke="#e11d48" stroke-width="1" rx="6"/>
+<text x="695" y="430" font-size="18" text-anchor="middle" fill="#881337">β = 3π/8: nunca se corta</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#475569">Con γ = 0 la curva sería plana en 0,5: sin fase, la mezcla no puede distinguir configuraciones.</text>
+</svg>

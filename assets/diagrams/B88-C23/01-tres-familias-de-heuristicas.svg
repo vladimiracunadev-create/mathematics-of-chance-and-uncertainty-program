@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Tres familias de heurísticas clásicas para el corte máximo</title>
+<desc>Tres columnas comparan el algoritmo voraz, la búsqueda local con reinicios y el recocido simulado según cómo trabajan, cuánto cuesta cada paso y qué garantía ofrecen.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Tres rivales clásicos, baratos y distintos</text>
+<rect x="30" y="70" width="300" height="440" rx="10" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="180" y="105" font-size="21" text-anchor="middle" fill="#0c4a6e" font-weight="bold">Voraz</text>
+<text x="50" y="150" font-size="16" fill="#0f172a">Cómo trabaja:</text>
+<text x="50" y="176" font-size="16" fill="#0f172a">coloca cada nodo, uno por</text>
+<text x="50" y="200" font-size="16" fill="#0f172a">uno, del lado que corta más</text>
+<text x="50" y="224" font-size="16" fill="#0f172a">aristas con los ya puestos.</text>
+<text x="50" y="275" font-size="16" fill="#0f172a">Costo: una sola pasada,</text>
+<text x="50" y="299" font-size="16" fill="#0f172a">sin aleatoriedad.</text>
+<text x="50" y="350" font-size="16" fill="#0f172a">Garantía: al menos la mitad</text>
+<text x="50" y="374" font-size="16" fill="#0f172a">de las aristas cortadas.</text>
+<text x="50" y="400" font-size="16" fill="#0c4a6e" font-weight="bold">En el laboratorio:</text>
+<text x="50" y="426" font-size="16" fill="#0f172a">razón media 0,9224;</text>
+<text x="50" y="450" font-size="16" fill="#0f172a">óptimo en 0 de 10.</text>
+<rect x="350" y="70" width="300" height="440" rx="10" fill="#dcfce7" stroke="#166534" stroke-width="2"/>
+<text x="500" y="105" font-size="21" text-anchor="middle" fill="#14532d" font-weight="bold">Búsqueda local</text>
+<text x="370" y="150" font-size="16" fill="#0f172a">Cómo trabaja:</text>
+<text x="370" y="176" font-size="16" fill="#0f172a">cambia de lado un nodo si</text>
+<text x="370" y="200" font-size="16" fill="#0f172a">eso mejora el corte; reinicia</text>
+<text x="370" y="224" font-size="16" fill="#0f172a">desde otro reparto al azar.</text>
+<text x="370" y="275" font-size="16" fill="#0f172a">Costo: grado del nodo por</text>
+<text x="370" y="299" font-size="16" fill="#0f172a">cada cambio evaluado.</text>
+<text x="370" y="350" font-size="16" fill="#0f172a">Garantía: al menos la mitad</text>
+<text x="370" y="374" font-size="16" fill="#0f172a">de las aristas cortadas.</text>
+<text x="370" y="415" font-size="16" fill="#14532d" font-weight="bold">En el laboratorio:</text>
+<text x="370" y="441" font-size="16" fill="#0f172a">razón media 1,0000;</text>
+<text x="370" y="465" font-size="16" fill="#0f172a">óptimo en 10 de 10.</text>
+<rect x="670" y="70" width="300" height="440" rx="10" fill="#fef3c7" stroke="#92400e" stroke-width="2"/>
+<text x="820" y="105" font-size="21" text-anchor="middle" fill="#78350f" font-weight="bold">Recocido simulado</text>
+<text x="690" y="150" font-size="16" fill="#0f172a">Cómo trabaja:</text>
+<text x="690" y="176" font-size="16" fill="#0f172a">acepta empeorar con</text>
+<text x="690" y="200" font-size="16" fill="#0f172a">probabilidad exp(Δ/T) y</text>
+<text x="690" y="224" font-size="16" fill="#0f172a">enfría T poco a poco.</text>
+<text x="690" y="275" font-size="16" fill="#0f172a">Costo: grado del nodo por</text>
+<text x="690" y="299" font-size="16" fill="#0f172a">cada paso propuesto.</text>
+<text x="690" y="350" font-size="16" fill="#0f172a">Garantía: ninguna a tiempo</text>
+<text x="690" y="374" font-size="16" fill="#0f172a">finito; depende del ajuste.</text>
+<text x="690" y="415" font-size="16" fill="#78350f" font-weight="bold">En el laboratorio:</text>
+<text x="690" y="441" font-size="16" fill="#0f172a">razón media 1,0000;</text>
+<text x="690" y="465" font-size="16" fill="#0f172a">óptimo en 10 de 10.</text>
+<text x="500" y="540" font-size="16" text-anchor="middle" fill="#334155">Las tres cuestan milisegundos con 18 nodos: son el rival que hay que superar.</text>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>El conjunto factible se encoge al añadir reglas</title>
+<desc>Cinco barras horizontales con el número de asignaciones que cumplen todas las reglas activas: 256 sin reglas, 56 con la cardinalidad exacta de tres, 49 con el presupuesto, 42 con los conflictos y 29 con la implicación.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cada regla recorta el espacio de decisiones</text>
+<text x="500" y="64" font-size="16" text-anchor="middle" fill="#334155">Ocho proyectos binarios: 256 asignaciones posibles</text>
+<line x1="300" y1="90" x2="300" y2="500" stroke="#334155" stroke-width="2"/>
+<g font-size="17" fill="#0f172a" text-anchor="end">
+<text x="290" y="132">sin reglas</text>
+<text x="290" y="212">+ exactamente 3</text>
+<text x="290" y="292">+ presupuesto &lt;= 20</text>
+<text x="290" y="372">+ conflictos</text>
+<text x="290" y="452">+ implicación 6 =&gt; 1</text>
+</g>
+<rect x="300" y="105" width="640" height="40" fill="#94a3b8"/>
+<rect x="300" y="185" width="140" height="40" fill="#60a5fa"/>
+<rect x="300" y="265" width="122.5" height="40" fill="#3b82f6"/>
+<rect x="300" y="345" width="105" height="40" fill="#2563eb"/>
+<rect x="300" y="425" width="72.5" height="40" fill="#1d4ed8"/>
+<g font-size="17" fill="#0f172a">
+<text x="780" y="132" fill="#ffffff" font-weight="bold">256</text>
+<text x="450" y="212">56 (C(8,3), todas las de tamaño 3)</text>
+<text x="432" y="292">49</text>
+<text x="415" y="372">42</text>
+<text x="382" y="452">29</text>
+</g>
+<text x="500" y="526" font-size="16" text-anchor="middle" fill="#334155">Escala: 256 asignaciones equivalen a 640 píxeles de barra. Mejor solución factible: objetivo -21</text>
+</svg>

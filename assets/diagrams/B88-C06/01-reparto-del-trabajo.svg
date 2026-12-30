@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Reparto del trabajo en un bucle híbrido</title>
+<desc>Esquema de un bucle híbrido: el procesador clásico propone parámetros, el dispositivo cuántico o su simulador evalúa un circuito con un número finito de disparos y devuelve una estimación ruidosa del valor esperado; el optimizador clásico la usa para actualizar los parámetros. Debajo se indica qué se cuenta como coste.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Dos procesadores, un solo bucle</text>
+
+<rect x="40" y="90" width="300" height="190" rx="12" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+<text x="190" y="125" font-size="20" text-anchor="middle" fill="#1e3a8a" font-weight="bold">Procesador clásico</text>
+<text x="190" y="160" font-size="16" text-anchor="middle" fill="#0f172a">elige parámetros (a, b)</text>
+<text x="190" y="188" font-size="16" text-anchor="middle" fill="#0f172a">calcula el gradiente</text>
+<text x="190" y="216" font-size="16" text-anchor="middle" fill="#0f172a">decide el siguiente paso</text>
+<text x="190" y="252" font-size="16" text-anchor="middle" fill="#334155">también corrige y valida</text>
+
+<rect x="660" y="90" width="300" height="190" rx="12" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="810" y="125" font-size="20" text-anchor="middle" fill="#78350f" font-weight="bold">Dispositivo cuántico</text>
+<text x="810" y="160" font-size="16" text-anchor="middle" fill="#0f172a">prepara el estado del circuito</text>
+<text x="810" y="188" font-size="16" text-anchor="middle" fill="#0f172a">lo mide en N disparos</text>
+<text x="810" y="216" font-size="16" text-anchor="middle" fill="#0f172a">devuelve bits, no energías</text>
+<text x="810" y="252" font-size="16" text-anchor="middle" fill="#334155">aquí, un simulador clásico</text>
+
+<line x1="340" y1="140" x2="650" y2="140" stroke="#334155" stroke-width="3"/>
+<polygon points="660,140 640,130 640,150" fill="#334155"/>
+<text x="500" y="128" font-size="17" text-anchor="middle" fill="#0f172a">parámetros (a, b)</text>
+<line x1="660" y1="230" x2="350" y2="230" stroke="#334155" stroke-width="3"/>
+<polygon points="340,230 360,220 360,240" fill="#334155"/>
+<text x="500" y="218" font-size="17" text-anchor="middle" fill="#0f172a">estimación de E con ruido</text>
+<text x="500" y="256" font-size="16" text-anchor="middle" fill="#475569">desviación = sigma / raíz de N</text>
+
+<rect x="40" y="320" width="920" height="210" rx="12" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="500" y="352" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Qué se cuenta como coste (resultados del laboratorio)</text>
+<rect x="70" y="372" width="260" height="130" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1"/>
+<text x="200" y="402" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Por paso</text>
+<text x="200" y="432" font-size="16" text-anchor="middle" fill="#0f172a">4 evaluaciones de circuito</text>
+<text x="200" y="458" font-size="16" text-anchor="middle" fill="#0f172a">(2 parámetros x 2 desplazamientos)</text>
+<text x="200" y="484" font-size="16" text-anchor="middle" fill="#334155">40 pasos = 160 evaluaciones</text>
+<rect x="370" y="372" width="260" height="130" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1"/>
+<text x="500" y="402" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Por evaluación</text>
+<text x="500" y="432" font-size="16" text-anchor="middle" fill="#0f172a">N disparos</text>
+<text x="500" y="458" font-size="16" text-anchor="middle" fill="#0f172a">N = 10, 100 o 1000</text>
+<text x="500" y="484" font-size="16" text-anchor="middle" fill="#334155">más disparos, menos ruido</text>
+<rect x="670" y="372" width="260" height="130" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1"/>
+<text x="800" y="402" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Total</text>
+<text x="800" y="432" font-size="16" text-anchor="middle" fill="#0f172a">160 x 100 = 16000 disparos</text>
+<text x="800" y="458" font-size="16" text-anchor="middle" fill="#0f172a">E final exacta = -3.9994</text>
+<text x="800" y="484" font-size="16" text-anchor="middle" fill="#334155">mínimo exacto = -4</text>
+</svg>

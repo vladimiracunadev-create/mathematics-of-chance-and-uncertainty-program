@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Etapas del camino de un problema hasta una solución validada</title>
+<desc>Dos filas de cajas conectadas por flechas. La fila superior muestra seis etapas del camino con un dispositivo: formulación, embedding, cola, ajuste, disparos y validación, con la indicación de cuáles se pagan una vez por familia y cuáles por instancia. La fila inferior muestra el camino clásico, que solo tiene evaluación y validación.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">El costo es de punta a punta</text>
+<text x="40" y="92" font-size="18" fill="#0f172a" font-weight="bold">Camino con dispositivo</text>
+<rect x="30" y="110" width="140" height="90" rx="8" fill="#a5b4fc" stroke="#334155" stroke-width="2"/>
+<text x="100" y="150" font-size="16" text-anchor="middle" fill="#0f172a">1. Formular</text>
+<text x="100" y="174" font-size="16" text-anchor="middle" fill="#0f172a">QUBO</text>
+<rect x="180" y="110" width="140" height="90" rx="8" fill="#86efac" stroke="#334155" stroke-width="2"/>
+<text x="250" y="150" font-size="16" text-anchor="middle" fill="#0f172a">2. Embedding</text>
+<text x="250" y="174" font-size="16" text-anchor="middle" fill="#0f172a">y compilar</text>
+<rect x="330" y="110" width="140" height="90" rx="8" fill="#fca5a5" stroke="#334155" stroke-width="2"/>
+<text x="400" y="150" font-size="16" text-anchor="middle" fill="#0f172a">3. Esperar</text>
+<text x="400" y="174" font-size="16" text-anchor="middle" fill="#0f172a">en cola</text>
+<rect x="480" y="110" width="140" height="90" rx="8" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="550" y="150" font-size="16" text-anchor="middle" fill="#0f172a">4. Ajustar</text>
+<text x="550" y="174" font-size="16" text-anchor="middle" fill="#0f172a">parámetros</text>
+<rect x="630" y="110" width="140" height="90" rx="8" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="700" y="150" font-size="16" text-anchor="middle" fill="#0f172a">5. Disparar</text>
+<text x="700" y="174" font-size="16" text-anchor="middle" fill="#0f172a">y leer</text>
+<rect x="780" y="110" width="190" height="90" rx="8" fill="#e9d5ff" stroke="#334155" stroke-width="2"/>
+<text x="875" y="150" font-size="16" text-anchor="middle" fill="#0f172a">6. Validar en el</text>
+<text x="875" y="174" font-size="16" text-anchor="middle" fill="#0f172a">problema original</text>
+<polygon points="170,155 180,149 180,161" fill="#334155"/>
+<polygon points="320,155 330,149 330,161" fill="#334155"/>
+<polygon points="470,155 480,149 480,161" fill="#334155"/>
+<polygon points="620,155 630,149 630,161" fill="#334155"/>
+<polygon points="770,155 780,149 780,161" fill="#334155"/>
+<text x="100" y="232" font-size="16" text-anchor="middle" fill="#334155">por instancia</text>
+<text x="250" y="232" font-size="16" text-anchor="middle" fill="#334155">por instancia</text>
+<text x="400" y="232" font-size="16" text-anchor="middle" fill="#334155">por trabajo</text>
+<text x="550" y="232" font-size="16" text-anchor="middle" fill="#334155">por familia</text>
+<text x="700" y="232" font-size="16" text-anchor="middle" fill="#334155">por instancia</text>
+<text x="875" y="232" font-size="16" text-anchor="middle" fill="#334155">por instancia</text>
+<text x="40" y="320" font-size="18" fill="#0f172a" font-weight="bold">Camino clásico (heurística local)</text>
+<rect x="30" y="338" width="240" height="90" rx="8" fill="#bef264" stroke="#334155" stroke-width="2"/>
+<text x="150" y="378" font-size="16" text-anchor="middle" fill="#0f172a">A. Evaluar cambios de</text>
+<text x="150" y="402" font-size="16" text-anchor="middle" fill="#0f172a">nodo (unos 55)</text>
+<rect x="330" y="338" width="240" height="90" rx="8" fill="#e9d5ff" stroke="#334155" stroke-width="2"/>
+<text x="450" y="378" font-size="16" text-anchor="middle" fill="#0f172a">B. Validar en el</text>
+<text x="450" y="402" font-size="16" text-anchor="middle" fill="#0f172a">problema original</text>
+<polygon points="270,383 330,383 320,377 320,389" fill="#334155"/>
+<line x1="270" y1="383" x2="320" y2="383" stroke="#334155" stroke-width="3"/>
+<rect x="40" y="470" width="920" height="52" rx="8" fill="#e0e7ff" stroke="#3730a3" stroke-width="2"/>
+<text x="500" y="503" font-size="17" text-anchor="middle" fill="#1e1b4b">Comparar solo la caja 5 con la caja A deja fuera cinco de las seis etapas.</text>
+</svg>

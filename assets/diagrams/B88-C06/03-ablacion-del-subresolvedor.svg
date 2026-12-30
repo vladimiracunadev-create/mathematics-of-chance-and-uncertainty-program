@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Ablación del subresolvedor y del tamaño de bloque</title>
+<desc>Gráfico de barras horizontales con los aciertos sobre 40 inicios para siete variantes: bloques de 1, 2, 4 y 8 fijos con subresolvedor exacto dan 30, 30, 29 y 18; bloques móviles de 4 y de 8 dan 29 y 37; bloques de 4 con subresolvedor al azar dan 6. Se añade el coste en evaluaciones de f por inicio.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Quién aporta el mérito: aciertos sobre 40 inicios</text>
+<text x="500" y="64" font-size="16" text-anchor="middle" fill="#334155">QUBO de 16 variables, óptimo único -117, seis barridos por inicio</text>
+<line x1="330" y1="90" x2="330" y2="480" stroke="#334155" stroke-width="2"/>
+<g font-size="16" fill="#0f172a" text-anchor="end">
+<text x="320" y="124">bloques de 1, exacto</text>
+<text x="320" y="184">bloques de 2, exacto</text>
+<text x="320" y="244">bloques de 4, exacto</text>
+<text x="320" y="304">bloques de 8, exacto</text>
+<text x="320" y="364">bloques de 4 móviles</text>
+<text x="320" y="424">bloques de 8 móviles</text>
+<text x="320" y="484">bloques de 4, al azar</text>
+</g>
+<g>
+<rect x="330" y="100" width="450" height="34" fill="#60a5fa"/>
+<rect x="330" y="160" width="450" height="34" fill="#60a5fa"/>
+<rect x="330" y="220" width="435" height="34" fill="#60a5fa"/>
+<rect x="330" y="280" width="270" height="34" fill="#93c5fd"/>
+<rect x="330" y="340" width="435" height="34" fill="#2563eb"/>
+<rect x="330" y="400" width="555" height="34" fill="#1d4ed8"/>
+<rect x="330" y="460" width="90" height="34" fill="#f87171"/>
+</g>
+<g font-size="16" fill="#0f172a">
+<text x="790" y="123">30 (192 evaluaciones)</text>
+<text x="790" y="183">30 (192)</text>
+<text x="775" y="243">29 (384)</text>
+<text x="610" y="303">18 (3072)</text>
+<text x="775" y="363">29 (384)</text>
+<text x="895" y="423">37 (3072)</text>
+<text x="430" y="483">6 (72)</text>
+</g>
+<text x="500" y="530" font-size="16" text-anchor="middle" fill="#334155">Escala: 40 aciertos equivalen a 600 píxeles de barra; entre paréntesis, evaluaciones de f por inicio</text>
+</svg>

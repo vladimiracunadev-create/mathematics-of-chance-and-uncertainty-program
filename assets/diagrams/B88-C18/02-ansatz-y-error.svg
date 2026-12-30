@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Energía alcanzada por dos familias de circuitos frente a la energía exacta</title>
+<desc>Tres barras horizontales para el hamiltoniano de dos cúbits. La energía exacta vale menos 1,7205. El circuito de producto con dos parámetros llega a menos 1,49, con un error de 0,2305. El circuito con una puerta CNOT y cuatro parámetros llega a menos 1,7205, con un error prácticamente nulo.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La familia de circuitos fija el error de partida</text>
+<text x="500" y="68" font-size="16" text-anchor="middle" fill="#334155">H = menos ZZ menos 0,7 (X1 + X2); longitud de barra proporcional a menos la energía</text>
+<g font-size="18" fill="#0f172a" text-anchor="end">
+<text x="270" y="152">Energía exacta E0</text>
+<text x="270" y="262">Circuito de producto</text>
+<text x="270" y="287" fill="#334155">2 parámetros</text>
+<text x="270" y="372">Circuito con CNOT</text>
+<text x="270" y="397" fill="#334155">4 parámetros</text>
+</g>
+<line x1="290" y1="100" x2="290" y2="440" stroke="#334155" stroke-width="2"/>
+<rect x="290" y="120" width="602" height="50" fill="#dc2626"/>
+<rect x="290" y="240" width="521" height="50" fill="#f59e0b"/>
+<rect x="290" y="350" width="602" height="50" fill="#16a34a"/>
+<g font-size="20" fill="#ffffff" font-weight="bold" text-anchor="end">
+<text x="880" y="153">menos 1,7205</text>
+<text x="800" y="273">menos 1,4900</text>
+<text x="880" y="383">menos 1,7205</text>
+</g>
+<rect x="811" y="240" width="81" height="50" fill="#fef3c7" stroke="#b45309" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="851" y="228" font-size="18" text-anchor="middle" fill="#78350f" font-weight="bold">error 0,2305</text>
+<rect x="90" y="455" width="820" height="85" fill="#ffffff" stroke="#334155" stroke-width="1"/>
+<text x="500" y="486" font-size="18" text-anchor="middle" fill="#0f172a">Ninguna optimización de parámetros puede cruzar la línea de E0.</text>
+<text x="500" y="512" font-size="18" text-anchor="middle" fill="#0f172a">Si el circuito no entrelaza, el error que queda no depende del optimizador.</text>
+</svg>

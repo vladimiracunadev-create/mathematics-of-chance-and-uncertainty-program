@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Probabilidad de cada tamaño de corte con 0, 1 y 2 capas</title>
+<desc>Barras agrupadas por tamaño de corte 0, 2, 3, 4 y 5. Tres series: estado uniforme, QAOA con una capa y QAOA con dos capas. La probabilidad de medir el corte máximo de 5 aristas sube de 0,125 a 0,416 y a 0,707.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Más capas desplazan la probabilidad hacia cortes grandes</text>
+<line x1="100" y1="470" x2="940" y2="470" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="470" x2="100" y2="150" stroke="#334155" stroke-width="2"/>
+<g font-size="16" fill="#0f172a" text-anchor="end"><text x="90" y="475">0</text><text x="90" y="375">0,25</text><text x="90" y="275">0,50</text><text x="90" y="175">0,75</text></g>
+<g stroke="#cbd5e1" stroke-width="1"><line x1="100" y1="370" x2="940" y2="370"/><line x1="100" y1="270" x2="940" y2="270"/><line x1="100" y1="170" x2="940" y2="170"/></g>
+<g stroke="#334155" stroke-width="1.5">
+<rect x="125" y="445" width="40" height="25" fill="#cbd5e1"/><rect x="170" y="466" width="40" height="4" fill="#38bdf8"/><rect x="215" y="468" width="40" height="2" fill="#f97316"/>
+<rect x="285" y="370" width="40" height="100" fill="#cbd5e1"/><rect x="330" y="461" width="40" height="9" fill="#38bdf8"/><rect x="375" y="464" width="40" height="6" fill="#f97316"/>
+<rect x="445" y="320" width="40" height="150" fill="#cbd5e1"/><rect x="490" y="380" width="40" height="90" fill="#38bdf8"/><rect x="535" y="459" width="40" height="11" fill="#f97316"/>
+<rect x="605" y="395" width="40" height="75" fill="#cbd5e1"/><rect x="650" y="339" width="40" height="131" fill="#38bdf8"/><rect x="695" y="373" width="40" height="97" fill="#f97316"/>
+<rect x="765" y="420" width="40" height="50" fill="#cbd5e1"/><rect x="810" y="304" width="40" height="166" fill="#38bdf8"/><rect x="855" y="187" width="40" height="283" fill="#f97316"/>
+</g>
+<g font-size="18" fill="#0f172a" text-anchor="middle"><text x="190" y="498">corte 0</text><text x="350" y="498">corte 2</text><text x="510" y="498">corte 3</text><text x="670" y="498">corte 4</text><text x="830" y="498">corte 5</text></g>
+<g font-size="16" fill="#0f172a" text-anchor="middle"><text x="875" y="178">0,707</text><text x="830" y="296">0,416</text><text x="785" y="412">0,125</text></g>
+<rect x="150" y="105" width="22" height="22" fill="#cbd5e1" stroke="#334155"/><text x="180" y="123" font-size="16" fill="#0f172a">Uniforme (sin capas)</text>
+<rect x="400" y="105" width="22" height="22" fill="#38bdf8" stroke="#334155"/><text x="430" y="123" font-size="16" fill="#0f172a">QAOA, 1 capa</text>
+<rect x="620" y="105" width="22" height="22" fill="#f97316" stroke="#334155"/><text x="650" y="123" font-size="16" fill="#0f172a">QAOA, 2 capas</text>
+<text x="520" y="532" font-size="16" text-anchor="middle" fill="#334155">Probabilidades calculadas por simulación exacta del vector de estado.</text>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Energía del mejor subconjunto de cada tamaño según el peso A</title>
+<desc>Tres líneas con la energía mínima por tamaño k de 1 a 6 para los pesos A igual a 2, 6 y 10. Con A igual a 2 el mínimo está en los tamaños 4 y 5, con A igual a 6 hay empate entre los tamaños 3 y 4 en menos 24, y con A igual a 10 el mínimo único está en el tamaño 3.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">El peso A decide qué tamaño gana</text>
+<text x="500" y="64" font-size="16" text-anchor="middle" fill="#334155">Energía mínima = mejor objetivo del tamaño k + A (k - 3)^2</text>
+<line x1="120" y1="100" x2="120" y2="470" stroke="#334155" stroke-width="2"/>
+<line x1="120" y1="470" x2="880" y2="470" stroke="#334155" stroke-width="2"/>
+<line x1="120" y1="433" x2="880" y2="433" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="6 6"/>
+<text x="112" y="438" font-size="15" text-anchor="end" fill="#334155">-24</text>
+<text x="112" y="105" font-size="15" text-anchor="end" fill="#334155">50</text>
+<text x="112" y="474" font-size="15" text-anchor="end" fill="#334155">-30</text>
+<g font-size="16" text-anchor="middle" fill="#0f172a">
+<text x="200" y="495">k = 1</text><text x="320" y="495">k = 2</text><text x="440" y="495">k = 3</text><text x="560" y="495">k = 4</text><text x="680" y="495">k = 5</text><text x="800" y="495">k = 6</text>
+</g>
+<polyline points="200,329.5 320,392.5 440,433 560,451 680,451 800,428.5" fill="none" stroke="#ea580c" stroke-width="3"/>
+<polyline points="200,257.5 320,374.5 440,433 560,433 680,379 800,266.5" fill="none" stroke="#7c3aed" stroke-width="3"/>
+<polyline points="200,185.5 320,356.5 440,433 560,415 680,307 800,104.5" fill="none" stroke="#15803d" stroke-width="3"/>
+<g fill="#ea580c"><circle cx="560" cy="451" r="6"/><circle cx="680" cy="451" r="6"/></g>
+<g fill="#7c3aed"><circle cx="440" cy="433" r="6"/><circle cx="560" cy="433" r="6"/></g>
+<g fill="#15803d"><circle cx="440" cy="433" r="7"/></g>
+<rect x="640" y="110" width="320" height="130" rx="8" fill="#ffffff" stroke="#94a3b8" stroke-width="1"/>
+<line x1="655" y1="135" x2="695" y2="135" stroke="#ea580c" stroke-width="3"/>
+<text x="705" y="140" font-size="16" fill="#0f172a">A = 2: gana k = 4 o 5 (-28)</text>
+<line x1="655" y1="170" x2="695" y2="170" stroke="#7c3aed" stroke-width="3"/>
+<text x="705" y="175" font-size="16" fill="#0f172a">A = 6: empate k = 3 y 4</text>
+<line x1="655" y1="205" x2="695" y2="205" stroke="#15803d" stroke-width="3"/>
+<text x="705" y="210" font-size="16" fill="#0f172a">A = 10: gana k = 3 (-24)</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#334155">Umbral exacto del ejemplo: A debe ser estrictamente mayor que 6</text>
+</svg>

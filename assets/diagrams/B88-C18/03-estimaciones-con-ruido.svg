@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Dispersión de la estimación de energía según el número de disparos</title>
+<desc>Tres barras verticales con la desviación típica de la estimación de la energía del estado óptimo: 0,1610 con 50 disparos, 0,0540 con 500 y 0,0159 con 5000. Debajo de cada barra se indica cuántas de 400 estimaciones quedaron por debajo de la energía exacta: 217, 194 y 195.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Más disparos, menos dispersión; el ruido no desaparece</text>
+<text x="500" y="68" font-size="16" text-anchor="middle" fill="#334155">Desviación típica de 400 estimaciones de la energía del mejor estado del circuito con CNOT</text>
+<line x1="120" y1="380" x2="900" y2="380" stroke="#334155" stroke-width="2"/>
+<rect x="190" y="130" width="140" height="250" fill="#dc2626"/>
+<rect x="430" y="296" width="140" height="84" fill="#f59e0b"/>
+<rect x="670" y="355" width="140" height="25" fill="#16a34a"/>
+<g font-size="22" fill="#0f172a" font-weight="bold" text-anchor="middle">
+<text x="260" y="120">0,1610</text>
+<text x="500" y="286">0,0540</text>
+<text x="740" y="345">0,0159</text>
+</g>
+<g font-size="18" fill="#0f172a" text-anchor="middle" font-weight="bold">
+<text x="260" y="408">50 disparos</text>
+<text x="500" y="408">500 disparos</text>
+<text x="740" y="408">5000 disparos</text>
+</g>
+<g font-size="18" fill="#334155" text-anchor="middle">
+<text x="260" y="436">217 de 400 por debajo de E0</text>
+<text x="500" y="436">194 de 400 por debajo de E0</text>
+<text x="740" y="436">195 de 400 por debajo de E0</text>
+</g>
+<rect x="90" y="458" width="820" height="82" fill="#ffffff" stroke="#334155" stroke-width="1"/>
+<text x="500" y="488" font-size="18" text-anchor="middle" fill="#0f172a">Cerca de la mitad de las estimaciones queda por debajo de la energía exacta.</text>
+<text x="500" y="514" font-size="18" text-anchor="middle" fill="#0f172a">La cota variacional vale para la energía exacta, no para una estimación con ruido.</text>
+</svg>

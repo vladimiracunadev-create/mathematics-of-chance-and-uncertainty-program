@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Nodos del solver frente a asignaciones posibles</title>
+<desc>Gráfico de barras horizontales en escala logarítmica para n igual a 12, 16, 20 y 22. Para cada tamaño, una barra gris con el número de asignaciones 2 elevado a n y una barra verde con los nodos visitados por el solver con incumbente inicial.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La poda ahorra, pero el crecimiento sigue siendo exponencial</text>
+<text x="500" y="68" font-size="16" text-anchor="middle" fill="#475569">Longitud de cada barra = 120 px por cada potencia de diez (escala logarítmica)</text>
+<line x1="150" y1="90" x2="150" y2="470" stroke="#334155" stroke-width="2"/>
+<text x="140" y="140" font-size="18" text-anchor="end" fill="#0f172a" font-weight="bold">n = 12</text>
+<rect x="150" y="105" width="433" height="26" fill="#cbd5e1" stroke="#475569"/>
+<text x="595" y="124" font-size="15" fill="#0f172a">4.096 asignaciones</text>
+<rect x="150" y="137" width="271" height="26" fill="#4ade80" stroke="#166534"/>
+<text x="433" y="156" font-size="15" fill="#0f172a">182 nodos</text>
+<text x="140" y="245" font-size="18" text-anchor="end" fill="#0f172a" font-weight="bold">n = 16</text>
+<rect x="150" y="205" width="578" height="26" fill="#cbd5e1" stroke="#475569"/>
+<text x="740" y="224" font-size="15" fill="#0f172a">65.536 asignaciones</text>
+<rect x="150" y="237" width="448" height="26" fill="#4ade80" stroke="#166534"/>
+<text x="610" y="256" font-size="15" fill="#0f172a">5.366 nodos</text>
+<text x="140" y="345" font-size="18" text-anchor="end" fill="#0f172a" font-weight="bold">n = 20</text>
+<rect x="150" y="305" width="722" height="26" fill="#cbd5e1" stroke="#475569"/>
+<text x="880" y="324" font-size="15" fill="#0f172a">≈ 1,05 M</text>
+<rect x="150" y="337" width="560" height="26" fill="#4ade80" stroke="#166534"/>
+<text x="722" y="356" font-size="15" fill="#0f172a">47.190 nodos</text>
+<text x="140" y="445" font-size="18" text-anchor="end" fill="#0f172a" font-weight="bold">n = 22</text>
+<rect x="150" y="405" width="794" height="26" fill="#cbd5e1" stroke="#475569"/>
+<text x="690" y="424" font-size="15" fill="#0f172a">≈ 4,19 M asignaciones</text>
+<rect x="150" y="437" width="632" height="26" fill="#4ade80" stroke="#166534"/>
+<text x="794" y="456" font-size="15" fill="#0f172a">187.494 nodos</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#0f172a">El solver visita entre el 4 % y el 8 % de las asignaciones, pero cada dos nodos del grafo más multiplican el trabajo por casi 4.</text>
+</svg>
