@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Los cinco ingredientes de un proceso de decisión de Markov</title>
+<desc>Cinco cajas con los componentes de un MDP: estados, acciones, transiciones, recompensas y descuento, cada una con su valor en la cadena de cuatro estados.</desc>
+<rect width="1000" height="560" fill="#fbf8f1"/>
+<text x="500" y="42" font-size="24" font-weight="bold" text-anchor="middle" fill="#2a2a2a">Un MDP es una tupla de cinco piezas</text>
+<rect x="40" y="90" width="170" height="250" rx="12" fill="#e3e6f3" stroke="#4a55a0" stroke-width="2"/>
+<text x="125" y="125" font-size="20" font-weight="bold" text-anchor="middle" fill="#2c3470">Estados S</text>
+<text x="125" y="170" font-size="16" text-anchor="middle" fill="#2c3470">s0, s1, s2</text>
+<text x="125" y="198" font-size="16" text-anchor="middle" fill="#2c3470">y la meta s3,</text>
+<text x="125" y="226" font-size="16" text-anchor="middle" fill="#2c3470">que es terminal</text>
+<rect x="225" y="90" width="170" height="250" rx="12" fill="#dcebe3" stroke="#3b7a5a" stroke-width="2"/>
+<text x="310" y="125" font-size="20" font-weight="bold" text-anchor="middle" fill="#1f4d36">Acciones A</text>
+<text x="310" y="170" font-size="16" text-anchor="middle" fill="#1f4d36">avanzar</text>
+<text x="310" y="198" font-size="16" text-anchor="middle" fill="#1f4d36">esperar</text>
+<text x="310" y="226" font-size="16" text-anchor="middle" fill="#1f4d36">retroceder</text>
+<text x="310" y="254" font-size="15" text-anchor="middle" fill="#1f4d36">(solo en s1 y s2)</text>
+<rect x="410" y="90" width="170" height="250" rx="12" fill="#efe6d2" stroke="#8a7a55" stroke-width="2"/>
+<text x="495" y="125" font-size="20" font-weight="bold" text-anchor="middle" fill="#5a4a22">Transición P</text>
+<text x="495" y="170" font-size="16" text-anchor="middle" fill="#5a4a22">avanzar: 0,8</text>
+<text x="495" y="198" font-size="16" text-anchor="middle" fill="#5a4a22">sube un estado;</text>
+<text x="495" y="226" font-size="16" text-anchor="middle" fill="#5a4a22">0,2 se queda</text>
+<text x="495" y="262" font-size="15" text-anchor="middle" fill="#5a4a22">suma 1 por acción</text>
+<rect x="595" y="90" width="170" height="250" rx="12" fill="#f6e3dc" stroke="#b85c38" stroke-width="2"/>
+<text x="680" y="125" font-size="20" font-weight="bold" text-anchor="middle" fill="#7a3b1d">Recompensa R</text>
+<text x="680" y="170" font-size="16" text-anchor="middle" fill="#7a3b1d">-1 por paso</text>
+<text x="680" y="198" font-size="16" text-anchor="middle" fill="#7a3b1d">+10 al llegar</text>
+<text x="680" y="226" font-size="16" text-anchor="middle" fill="#7a3b1d">a la meta</text>
+<rect x="780" y="90" width="180" height="250" rx="12" fill="#f0e8f5" stroke="#7a4a9a" stroke-width="2"/>
+<text x="870" y="125" font-size="20" font-weight="bold" text-anchor="middle" fill="#4a2a66">Descuento γ</text>
+<text x="870" y="170" font-size="16" text-anchor="middle" fill="#4a2a66">γ = 0,9</text>
+<text x="870" y="198" font-size="16" text-anchor="middle" fill="#4a2a66">el premio tardío</text>
+<text x="870" y="226" font-size="16" text-anchor="middle" fill="#4a2a66">pesa menos</text>
+<rect x="40" y="380" width="920" height="130" rx="12" fill="#fff" stroke="#bbb" stroke-width="2"/>
+<text x="500" y="415" font-size="19" font-weight="bold" text-anchor="middle" fill="#333">El MDP describe el problema; no dice cómo resolverlo</text>
+<text x="500" y="448" font-size="17" text-anchor="middle" fill="#333">Con una política que elija acciones, el MDP se convierte en una cadena de Markov.</text>
+<text x="500" y="476" font-size="17" text-anchor="middle" fill="#333">Con un algoritmo de aprendizaje, se busca la política que maximiza el retorno esperado.</text>
+</svg>

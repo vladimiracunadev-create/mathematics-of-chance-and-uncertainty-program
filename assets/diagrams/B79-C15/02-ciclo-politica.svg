@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Ciclo de evaluación y mejora de la iteración de política</title>
+<desc>Un ciclo de dos cajas: evaluar la política con sus valores V y mejorarla eligiendo la acción codiciosa. En la primera vuelta la política caminar siempre da V de 4,32 en la casilla 0; la mejora la cambia a correr en las casillas 0, 1 y 2, y en la segunda vuelta ya no cambia nada.</desc>
+<rect width="1000" height="560" fill="#fbf8f1"/>
+<text x="500" y="40" font-size="22" font-weight="bold" text-anchor="middle" fill="#2a2a2a">Iteración de política: evaluar, mejorar y repetir hasta que no cambie</text>
+<defs><marker id="f" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#444"/></marker></defs>
+<rect x="60" y="100" width="330" height="150" rx="14" fill="#e6f0ea" stroke="#3b7a5a" stroke-width="3"/>
+<text x="225" y="135" font-size="20" font-weight="bold" text-anchor="middle" fill="#1f4d36">1. Evaluar</text>
+<text x="225" y="168" font-size="16" text-anchor="middle" fill="#333">dada la política, calcular V</text>
+<text x="225" y="196" font-size="16" text-anchor="middle" fill="#333">(resolver la ecuación de Bellman</text>
+<text x="225" y="222" font-size="16" text-anchor="middle" fill="#333">de esa política)</text>
+<rect x="610" y="100" width="330" height="150" rx="14" fill="#f6e7de" stroke="#b85c38" stroke-width="3"/>
+<text x="775" y="135" font-size="20" font-weight="bold" text-anchor="middle" fill="#7a3b1d">2. Mejorar</text>
+<text x="775" y="168" font-size="16" text-anchor="middle" fill="#333">en cada casilla elegir la acción</text>
+<text x="775" y="196" font-size="16" text-anchor="middle" fill="#333">de mayor valor Q según ese V</text>
+<text x="775" y="222" font-size="16" text-anchor="middle" fill="#333">(política codiciosa)</text>
+<line x1="390" y1="150" x2="606" y2="150" stroke="#444" stroke-width="3" marker-end="url(#f)"/>
+<line x1="775" y1="254" x2="775" y2="290" stroke="#444" stroke-width="3"/>
+<line x1="775" y1="290" x2="225" y2="290" stroke="#444" stroke-width="3"/>
+<line x1="225" y1="290" x2="225" y2="254" stroke="#444" stroke-width="3" marker-end="url(#f)"/>
+<text x="500" y="140" font-size="16" text-anchor="middle" fill="#333">V</text>
+<text x="500" y="316" font-size="16" text-anchor="middle" fill="#333">nueva política</text>
+<rect x="60" y="350" width="880" height="80" rx="10" fill="#fff" stroke="#999" stroke-width="2"/>
+<text x="80" y="382" font-size="17" font-weight="bold" fill="#2a2a2a">Vuelta 1:</text>
+<text x="180" y="382" font-size="17" fill="#333">caminar siempre → V(0) = 4,32; V(1) = 5,74; V(2) = 7,25; V(3) = 8,84</text>
+<text x="80" y="414" font-size="17" fill="#333">la mejora cambia las casillas 0, 1 y 2 a «correr»; la casilla 3 sigue en «caminar».</text>
+<rect x="60" y="445" width="880" height="80" rx="10" fill="#fff" stroke="#999" stroke-width="2"/>
+<text x="80" y="477" font-size="17" font-weight="bold" fill="#2a2a2a">Vuelta 2:</text>
+<text x="180" y="477" font-size="17" fill="#333">correr, correr, correr, caminar → V(0) = 4,87; V(1) = 5,98; V(2) = 7,49</text>
+<text x="80" y="509" font-size="17" fill="#333">la mejora ya no cambia nada: la política es estable y, por tanto, óptima.</text>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Discretizar una acción continua en cinco niveles</title>
+<desc>Curva de la probabilidad de éxito según la potencia, con máximo 0,95 en la potencia 0,6, y cinco barras en las potencias 0,1, 0,3, 0,5, 0,7 y 0,9 que muestran lo mejor que puede lograr una acción discretizada en cinco niveles.</desc>
+<rect width="1000" height="560" fill="#fbf8f1"/>
+<text x="500" y="40" font-size="22" font-weight="bold" text-anchor="middle" fill="#2a2a2a">Cinco niveles aproximan la curva, pero se pierden dos puntos</text>
+<line x1="100" y1="440" x2="900" y2="440" stroke="#444" stroke-width="2"/>
+<line x1="100" y1="90" x2="100" y2="440" stroke="#444" stroke-width="2"/>
+<text x="90" y="446" font-size="15" text-anchor="end" fill="#444">0</text>
+<line x1="96" y1="90" x2="900" y2="90" stroke="#ddd" stroke-width="1"/>
+<text x="90" y="96" font-size="15" text-anchor="end" fill="#444">1,0</text>
+<line x1="96" y1="265" x2="900" y2="265" stroke="#ddd" stroke-width="1"/>
+<text x="90" y="271" font-size="15" text-anchor="end" fill="#444">0,5</text>
+<rect x="140" y="326" width="80" height="114" fill="#b8c9e8" stroke="#4a55a0" stroke-width="2"/>
+<rect x="300" y="186" width="80" height="254" fill="#b8c9e8" stroke="#4a55a0" stroke-width="2"/>
+<rect x="460" y="116" width="80" height="324" fill="#b8c9e8" stroke="#4a55a0" stroke-width="2"/>
+<rect x="620" y="116" width="80" height="324" fill="#b8c9e8" stroke="#4a55a0" stroke-width="2"/>
+<rect x="780" y="186" width="80" height="254" fill="#b8c9e8" stroke="#4a55a0" stroke-width="2"/>
+<polyline points="100,422 140,372 180,326 220,285 260,247 300,215 340,186 380,162 420,142 460,127 500,116 540,110 580,108 620,110 660,116 700,127 740,143 780,162 820,186 860,215 900,248" fill="none" stroke="#b85c38" stroke-width="4"/>
+<text x="180" y="316" font-size="16" font-weight="bold" text-anchor="middle" fill="#2c3470">0,325</text>
+<text x="340" y="176" font-size="16" font-weight="bold" text-anchor="middle" fill="#2c3470">0,725</text>
+<text x="500" y="106" font-size="16" font-weight="bold" text-anchor="middle" fill="#2c3470">0,925</text>
+<text x="660" y="106" font-size="16" font-weight="bold" text-anchor="middle" fill="#2c3470">0,925</text>
+<text x="820" y="176" font-size="16" font-weight="bold" text-anchor="middle" fill="#2c3470">0,725</text>
+<text x="180" y="466" font-size="16" text-anchor="middle" fill="#333">u = 0,1</text>
+<text x="340" y="466" font-size="16" text-anchor="middle" fill="#333">u = 0,3</text>
+<text x="500" y="466" font-size="16" text-anchor="middle" fill="#333">u = 0,5</text>
+<text x="660" y="466" font-size="16" text-anchor="middle" fill="#333">u = 0,7</text>
+<text x="820" y="466" font-size="16" text-anchor="middle" fill="#333">u = 0,9</text>
+<text x="580" y="76" font-size="16" font-weight="bold" text-anchor="middle" fill="#7a3b1d">máximo continuo 0,95 en u = 0,6</text>
+<rect x="150" y="490" width="26" height="6" fill="#b85c38"/>
+<text x="186" y="499" font-size="16" fill="#333">probabilidad de éxito con cualquier potencia</text>
+<rect x="560" y="486" width="22" height="16" fill="#b8c9e8" stroke="#4a55a0" stroke-width="2"/>
+<text x="592" y="499" font-size="16" fill="#333">las cinco potencias de la tabla</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#555">Lo mejor que ofrece la tabla es 0,925: una pérdida de 0,025 frente al óptimo continuo.</text>
+</svg>

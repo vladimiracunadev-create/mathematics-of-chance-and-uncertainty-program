@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Ruido y sesgo de tres objetivos del gradiente de política</title>
+<desc>A la izquierda, desviación típica por episodio del estimador con retorno, con retorno menos valor y con error de TD, usando el crítico exacto: 5,001, 1,437 y 0,663. A la derecha, media estimada del gradiente con un crítico a la mitad: 0,1141, 0,1249 y 0,4468, frente al valor exacto 0,1530.</desc>
+<rect width="1000" height="560" fill="#fbf8f1"/>
+<text x="500" y="40" font-size="22" font-weight="bold" text-anchor="middle" fill="#2a2a2a">Menos ruido con el crítico, pero un crítico malo puede sesgar</text>
+<text x="270" y="90" font-size="18" font-weight="bold" text-anchor="middle" fill="#333">Ruido: crítico exacto</text>
+<text x="740" y="90" font-size="18" font-weight="bold" text-anchor="middle" fill="#333">Media estimada: crítico a la mitad</text>
+<line x1="60" y1="420" x2="480" y2="420" stroke="#444" stroke-width="2"/>
+<line x1="540" y1="420" x2="960" y2="420" stroke="#444" stroke-width="2"/>
+<rect x="80" y="141" width="105" height="279" fill="#2f5f9e"/>
+<text x="132" y="133" font-size="17" font-weight="bold" text-anchor="middle" fill="#333">5,001</text>
+<text x="132" y="445" font-size="16" text-anchor="middle" fill="#333">retorno G</text>
+<rect x="215" y="340" width="105" height="80" fill="#2f5f9e"/>
+<text x="267" y="332" font-size="17" font-weight="bold" text-anchor="middle" fill="#333">1,437</text>
+<text x="267" y="445" font-size="16" text-anchor="middle" fill="#333">G − V(s)</text>
+<rect x="350" y="383" width="105" height="37" fill="#2f5f9e"/>
+<text x="402" y="375" font-size="17" font-weight="bold" text-anchor="middle" fill="#333">0,663</text>
+<text x="402" y="445" font-size="16" text-anchor="middle" fill="#333">error de TD</text>
+<rect x="560" y="354" width="105" height="66" fill="#2f5f9e"/>
+<text x="612" y="346" font-size="17" font-weight="bold" text-anchor="middle" fill="#333">0,1141</text>
+<text x="612" y="445" font-size="16" text-anchor="middle" fill="#333">retorno G</text>
+<rect x="695" y="348" width="105" height="72" fill="#2f5f9e"/>
+<text x="747" y="340" font-size="17" font-weight="bold" text-anchor="middle" fill="#333">0,1249</text>
+<text x="747" y="445" font-size="16" text-anchor="middle" fill="#333">G − V(s)</text>
+<rect x="830" y="161" width="105" height="259" fill="#b85c38"/>
+<text x="882" y="153" font-size="17" font-weight="bold" text-anchor="middle" fill="#333">0,4468</text>
+<text x="882" y="445" font-size="16" text-anchor="middle" fill="#333">error de TD</text>
+<line x1="540" y1="331" x2="960" y2="331" stroke="#2a2a2a" stroke-width="2" stroke-dasharray="8 5"/>
+<text x="825" y="323" font-size="15" text-anchor="end" fill="#2a2a2a">gradiente exacto 0,1530</text>
+<text x="270" y="480" font-size="15" text-anchor="middle" fill="#555">desviación típica por episodio (menor es mejor)</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#555">30.000 episodios con la política de un parámetro en θ = 1. El error típico de cada media está en el texto.</text>
+</svg>

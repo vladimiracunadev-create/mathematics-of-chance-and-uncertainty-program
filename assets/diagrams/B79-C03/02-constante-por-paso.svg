@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Valor óptimo según la recompensa constante por paso</title>
+<desc>Barras con el valor óptimo del estado inicial para cinco valores de la recompensa por paso c. Con c de menos 1 a 0,9 la política óptima es avanzar; con c igual a 1,5 la óptima es esperar, y el valor sube a 15.</desc>
+<rect width="1000" height="560" fill="#fbf8f1"/>
+<text x="500" y="38" font-size="22" font-weight="bold" text-anchor="middle" fill="#2a2a2a">Sumar una constante por paso puede cambiar la conducta óptima</text>
+<text x="500" y="64" font-size="16" text-anchor="middle" fill="#555">Valor óptimo del estado inicial; la meta sigue dando 10 y el descuento es 0,9</text>
+<line x1="100" y1="440" x2="960" y2="440" stroke="#444" stroke-width="2"/>
+<line x1="100" y1="90" x2="100" y2="440" stroke="#444" stroke-width="2"/>
+<text x="90" y="446" font-size="15" text-anchor="end" fill="#444">0</text>
+<line x1="96" y1="240" x2="960" y2="240" stroke="#ddd" stroke-width="1"/>
+<text x="90" y="246" font-size="15" text-anchor="end" fill="#444">10</text>
+<rect x="140" y="339" width="110" height="101" fill="#3b7a5a"/>
+<text x="195" y="329" font-size="18" font-weight="bold" text-anchor="middle" fill="#333">5,043</text>
+<text x="195" y="470" font-size="17" text-anchor="middle" fill="#333">c = -1,0</text>
+<text x="195" y="494" font-size="16" text-anchor="middle" fill="#555">avanzar</text>
+<rect x="305" y="290" width="110" height="150" fill="#3b7a5a"/>
+<text x="360" y="280" font-size="18" font-weight="bold" text-anchor="middle" fill="#333">7,522</text>
+<text x="360" y="470" font-size="17" text-anchor="middle" fill="#333">c = 0,0</text>
+<text x="360" y="494" font-size="16" text-anchor="middle" fill="#555">avanzar</text>
+<rect x="470" y="265" width="110" height="175" fill="#3b7a5a"/>
+<text x="525" y="255" font-size="18" font-weight="bold" text-anchor="middle" fill="#333">8,761</text>
+<text x="525" y="470" font-size="17" text-anchor="middle" fill="#333">c = 0,5</text>
+<text x="525" y="494" font-size="16" text-anchor="middle" fill="#555">avanzar</text>
+<rect x="635" y="245" width="110" height="195" fill="#3b7a5a"/>
+<text x="690" y="235" font-size="18" font-weight="bold" text-anchor="middle" fill="#333">9,752</text>
+<text x="690" y="470" font-size="17" text-anchor="middle" fill="#333">c = 0,9</text>
+<text x="690" y="494" font-size="16" text-anchor="middle" fill="#555">avanzar</text>
+<rect x="800" y="140" width="110" height="300" fill="#b85c38"/>
+<text x="855" y="130" font-size="18" font-weight="bold" text-anchor="middle" fill="#333">15,000</text>
+<text x="855" y="470" font-size="17" text-anchor="middle" fill="#333">c = 1,5</text>
+<text x="855" y="494" font-size="16" text-anchor="middle" fill="#555">esperar</text>
+<rect x="300" y="514" width="22" height="22" fill="#3b7a5a"/>
+<text x="332" y="532" font-size="16" fill="#333">óptimo: avanzar hasta la meta</text>
+<rect x="620" y="514" width="22" height="22" fill="#b85c38"/>
+<text x="652" y="532" font-size="16" fill="#333">óptimo: esperar para siempre</text>
+</svg>

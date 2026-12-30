@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Error de la tabla Q frente a los valores óptimos según los episodios</title>
+<desc>Línea con el error máximo de la tabla Q respecto de Q estrella en una corrida de Q-learning: 7,661 tras 10 episodios, 3,610 tras 100, 0,301 tras 500, 0,250 tras 2000 y 0,180 tras 10000. El eje horizontal es logarítmico.</desc>
+<rect width="1000" height="560" fill="#fbf8f1"/>
+<text x="500" y="38" font-size="22" font-weight="bold" text-anchor="middle" fill="#2a2a2a">La tabla se acerca a Q* rápido al principio y despacio después</text>
+<text x="500" y="64" font-size="16" text-anchor="middle" fill="#555">Una corrida con α = 0,1, ε = 0,2 y semilla 79007; error máximo entre las ocho entradas de la tabla</text>
+<line x1="100" y1="440" x2="900" y2="440" stroke="#444" stroke-width="2"/>
+<line x1="100" y1="100" x2="100" y2="440" stroke="#444" stroke-width="2"/>
+<line x1="367" y1="100" x2="367" y2="440" stroke="#ddd" stroke-width="1"/>
+<line x1="633" y1="100" x2="633" y2="440" stroke="#ddd" stroke-width="1"/>
+<line x1="900" y1="100" x2="900" y2="440" stroke="#ddd" stroke-width="1"/>
+<text x="90" y="446" font-size="15" text-anchor="end" fill="#444">0</text>
+<line x1="96" y1="280" x2="900" y2="280" stroke="#ddd" stroke-width="1"/>
+<text x="90" y="285" font-size="15" text-anchor="end" fill="#444">4</text>
+<line x1="96" y1="120" x2="900" y2="120" stroke="#ddd" stroke-width="1"/>
+<text x="90" y="125" font-size="15" text-anchor="end" fill="#444">8</text>
+<polyline points="100,134 367,296 553,428 714,430 900,433" fill="none" stroke="#3b7a5a" stroke-width="4"/>
+<circle cx="100" cy="134" r="7" fill="#3b7a5a"/>
+<circle cx="367" cy="296" r="7" fill="#3b7a5a"/>
+<circle cx="553" cy="428" r="7" fill="#3b7a5a"/>
+<circle cx="714" cy="430" r="7" fill="#3b7a5a"/>
+<circle cx="900" cy="433" r="7" fill="#3b7a5a"/>
+<text x="118" y="118" font-size="17" font-weight="bold" text-anchor="start" fill="#1f4d36">7,661</text>
+<text x="367" y="280" font-size="17" font-weight="bold" text-anchor="middle" fill="#1f4d36">3,61</text>
+<text x="553" y="412" font-size="17" font-weight="bold" text-anchor="middle" fill="#1f4d36">0,301</text>
+<text x="714" y="414" font-size="17" font-weight="bold" text-anchor="middle" fill="#1f4d36">0,25</text>
+<text x="900" y="417" font-size="17" font-weight="bold" text-anchor="middle" fill="#1f4d36">0,18</text>
+<text x="100" y="470" font-size="16" text-anchor="middle" fill="#333">10</text>
+<text x="367" y="470" font-size="16" text-anchor="middle" fill="#333">100</text>
+<text x="633" y="470" font-size="16" text-anchor="middle" fill="#333">1.000</text>
+<text x="900" y="470" font-size="16" text-anchor="middle" fill="#333">10.000</text>
+<text x="500" y="500" font-size="17" text-anchor="middle" fill="#333">episodios de entrenamiento (escala logarítmica)</text>
+<text x="500" y="530" font-size="16" text-anchor="middle" fill="#555">La política ya era la óptima desde el episodio 10, aunque la tabla aún tenía un error de 7,7.</text>
+</svg>

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Error de TD(0) y de Monte Carlo en el paseo de cinco casillas</title>
+<desc>Barras agrupadas con el error cuadrático medio tras 10, 50 y 100 episodios, promediado en 100 corridas, para TD cero con alfa 0,05 y 0,15 y Monte Carlo de paso constante con alfa 0,02 y 0,04. TD cero obtiene errores menores en casi todos los casos.</desc>
+<rect width="1000" height="560" fill="#fbf8f1"/>
+<text x="500" y="40" font-size="22" font-weight="bold" text-anchor="middle" fill="#2a2a2a">TD(0) aprende más rápido que Monte Carlo en el paseo</text>
+<line x1="90" y1="430" x2="950" y2="430" stroke="#444" stroke-width="2"/>
+<line x1="90" y1="80" x2="90" y2="430" stroke="#444" stroke-width="2"/>
+<text x="80" y="436" font-size="15" text-anchor="end" fill="#444">0</text>
+<line x1="86" y1="255" x2="950" y2="255" stroke="#ddd" stroke-width="1"/>
+<text x="80" y="261" font-size="15" text-anchor="end" fill="#444">0,10</text>
+<line x1="86" y1="80" x2="950" y2="80" stroke="#ddd" stroke-width="1"/>
+<text x="80" y="86" font-size="15" text-anchor="end" fill="#444">0,20</text>
+<text x="34" y="255" font-size="16" fill="#555" transform="rotate(-90 34 255)" text-anchor="middle">error cuadrático medio</text>
+<rect x="120" y="123" width="62" height="307" fill="#3b7a5a"/>
+<text x="151" y="116" font-size="14" font-weight="bold" text-anchor="middle" fill="#1f4d36">0,1753</text>
+<rect x="188" y="261" width="62" height="169" fill="#6fae8c"/>
+<text x="219" y="254" font-size="14" font-weight="bold" text-anchor="middle" fill="#2e6b4d">0,0963</text>
+<rect x="256" y="81" width="62" height="349" fill="#b85c38"/>
+<text x="287" y="74" font-size="14" font-weight="bold" text-anchor="middle" fill="#7a3b1d">0,1994</text>
+<rect x="324" y="109" width="62" height="321" fill="#d99a7a"/>
+<text x="355" y="102" font-size="14" font-weight="bold" text-anchor="middle" fill="#8a4a2a">0,1837</text>
+<text x="256" y="458" font-size="17" text-anchor="middle" fill="#333">10 episodios</text>
+<rect x="420" y="336" width="62" height="94" fill="#3b7a5a"/>
+<text x="451" y="329" font-size="14" font-weight="bold" text-anchor="middle" fill="#1f4d36">0,0536</text>
+<rect x="488" y="300" width="62" height="130" fill="#6fae8c"/>
+<text x="519" y="293" font-size="14" font-weight="bold" text-anchor="middle" fill="#2e6b4d">0,0741</text>
+<rect x="556" y="235" width="62" height="195" fill="#b85c38"/>
+<text x="587" y="228" font-size="14" font-weight="bold" text-anchor="middle" fill="#7a3b1d">0,1112</text>
+<rect x="624" y="236" width="62" height="194" fill="#d99a7a"/>
+<text x="655" y="229" font-size="14" font-weight="bold" text-anchor="middle" fill="#8a4a2a">0,1106</text>
+<text x="556" y="458" font-size="17" text-anchor="middle" fill="#333">50 episodios</text>
+<rect x="720" y="366" width="62" height="64" fill="#3b7a5a"/>
+<text x="751" y="359" font-size="14" font-weight="bold" text-anchor="middle" fill="#1f4d36">0,0366</text>
+<rect x="788" y="304" width="62" height="126" fill="#6fae8c"/>
+<text x="819" y="297" font-size="14" font-weight="bold" text-anchor="middle" fill="#2e6b4d">0,0718</text>
+<rect x="856" y="293" width="62" height="137" fill="#b85c38"/>
+<text x="887" y="286" font-size="14" font-weight="bold" text-anchor="middle" fill="#7a3b1d">0,0783</text>
+<rect x="924" y="245" width="62" height="185" fill="#d99a7a"/>
+<text x="955" y="238" font-size="14" font-weight="bold" text-anchor="middle" fill="#8a4a2a">0,1057</text>
+<text x="856" y="458" font-size="17" text-anchor="middle" fill="#333">100 episodios</text>
+<rect x="150" y="482" width="24" height="14" fill="#3b7a5a"/>
+<text x="182" y="494" font-size="16" fill="#333">TD α=0,05</text>
+<rect x="350" y="482" width="24" height="14" fill="#6fae8c"/>
+<text x="382" y="494" font-size="16" fill="#333">TD α=0,15</text>
+<rect x="550" y="482" width="24" height="14" fill="#b85c38"/>
+<text x="582" y="494" font-size="16" fill="#333">MC α=0,02</text>
+<rect x="750" y="482" width="24" height="14" fill="#d99a7a"/>
+<text x="782" y="494" font-size="16" fill="#333">MC α=0,04</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#555">Promedio de 100 corridas. Con paso grande el error de TD deja de bajar: ruido de paso constante.</text>
+</svg>

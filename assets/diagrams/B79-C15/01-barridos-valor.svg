@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Valores de las cuatro casillas barrido tras barrido</title>
+<desc>Cuatro líneas muestran cómo los valores V_k de las casillas 0 a 3 del pasillo suben desde cero hasta 4,87, 5,98, 7,49 y 8,84 en unos doce barridos de iteración de valor con gamma igual a 0,95.</desc>
+<rect width="1000" height="560" fill="#fbf8f1"/>
+<text x="500" y="40" font-size="22" font-weight="bold" text-anchor="middle" fill="#2a2a2a">Iteración de valor: cada barrido acerca V_k a V*</text>
+<line x1="130" y1="380" x2="850" y2="380" stroke="#444" stroke-width="2"/>
+<line x1="130" y1="80" x2="130" y2="440" stroke="#444" stroke-width="2"/>
+<line x1="126" y1="380" x2="850" y2="380" stroke="#999" stroke-width="1"/>
+<text x="118" y="386" font-size="15" text-anchor="end" fill="#444">0</text>
+<line x1="126" y1="230" x2="850" y2="230" stroke="#ddd" stroke-width="1"/>
+<text x="118" y="236" font-size="15" text-anchor="end" fill="#444">5</text>
+<line x1="126" y1="80" x2="850" y2="80" stroke="#ddd" stroke-width="1"/>
+<text x="118" y="86" font-size="15" text-anchor="end" fill="#444">10</text>
+<text x="118" y="416" font-size="15" text-anchor="end" fill="#444">-1</text>
+<text x="40" y="260" font-size="16" fill="#555" transform="rotate(-90 40 260)" text-anchor="middle">valor V_k de la casilla</text>
+<text x="130" y="466" font-size="15" text-anchor="middle" fill="#333">0</text>
+<text x="250" y="466" font-size="15" text-anchor="middle" fill="#333">2</text>
+<text x="370" y="466" font-size="15" text-anchor="middle" fill="#333">4</text>
+<text x="490" y="466" font-size="15" text-anchor="middle" fill="#333">6</text>
+<text x="610" y="466" font-size="15" text-anchor="middle" fill="#333">8</text>
+<text x="730" y="466" font-size="15" text-anchor="middle" fill="#333">10</text>
+<text x="850" y="466" font-size="15" text-anchor="middle" fill="#333">12</text>
+<text x="490" y="492" font-size="16" text-anchor="middle" fill="#555">número de barridos k</text>
+<polyline points="130,380 190,140 250,117 310,115 370,115 430,115 490,115 550,115 610,115 670,115 730,115 790,115 850,115" fill="none" stroke="#3b7a5a" stroke-width="4"/>
+<polyline points="130,380 190,215 250,187 310,167 370,160 430,157 490,156 550,155 610,155 670,155 730,155 790,155 850,155" fill="none" stroke="#2f5f9e" stroke-width="4"/>
+<polyline points="130,380 190,410 250,272 310,224 370,209 430,204 490,202 550,201 610,201 670,201 730,200 790,200 850,200" fill="none" stroke="#b8862f" stroke-width="4"/>
+<polyline points="130,380 190,410 250,324 310,280 370,255 430,243 490,238 550,236 610,235 670,235 730,234 790,234 850,234" fill="none" stroke="#b85c38" stroke-width="4"/>
+<text x="866" y="121" font-size="16" font-weight="bold" fill="#1f4d36">casilla 3: 8,84</text>
+<text x="866" y="161" font-size="16" font-weight="bold" fill="#1f3f6e">casilla 2: 7,49</text>
+<text x="866" y="206" font-size="16" font-weight="bold" fill="#7a5a14">casilla 1: 5,98</text>
+<text x="866" y="251" font-size="16" font-weight="bold" fill="#7a3b1d">casilla 0: 4,87</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#555">La casilla 3 se fija casi de inmediato; la 0 tarda más porque depende de todas las demás.</text>
+</svg>

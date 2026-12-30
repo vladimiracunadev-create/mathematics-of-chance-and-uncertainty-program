@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Valor de las ocho políticas deterministas del taller</title>
+<desc>Ocho barras con el valor de la máquina nueva bajo cada política determinista. Las dos mejores valen 35,138; hay dos intermedias de 18,273 y 18,084; y cuatro valen menos diez porque mantienen siempre la máquina nueva.</desc>
+<rect width="1000" height="560" fill="#fbf8f1"/>
+<text x="500" y="38" font-size="22" font-weight="bold" text-anchor="middle" fill="#2a2a2a">Mismo MDP, ocho políticas, valores muy distintos</text>
+<text x="500" y="64" font-size="16" text-anchor="middle" fill="#555">Valor de empezar con la máquina nueva; γ = 0,9</text>
+<line x1="60" y1="330" x2="960" y2="330" stroke="#444" stroke-width="2"/>
+<text x="52" y="335" font-size="15" text-anchor="end" fill="#444">0</text>
+<rect x="70" y="102" width="80" height="228" fill="#3b7a5a"/>
+<text x="110" y="94" font-size="16" font-weight="bold" text-anchor="middle" fill="#1f4d36">35,138</text>
+<text x="110" y="420" font-size="15" text-anchor="middle" fill="#333">operar</text>
+<text x="110" y="442" font-size="15" text-anchor="middle" fill="#333">mantener</text>
+<text x="110" y="464" font-size="15" text-anchor="middle" fill="#333">operar</text>
+<rect x="180" y="102" width="80" height="228" fill="#3b7a5a"/>
+<text x="220" y="94" font-size="16" font-weight="bold" text-anchor="middle" fill="#1f4d36">35,138</text>
+<text x="220" y="420" font-size="15" text-anchor="middle" fill="#333">operar</text>
+<text x="220" y="442" font-size="15" text-anchor="middle" fill="#333">mantener</text>
+<text x="220" y="464" font-size="15" text-anchor="middle" fill="#333">mantener</text>
+<rect x="290" y="211" width="80" height="119" fill="#3b7a5a"/>
+<text x="330" y="203" font-size="16" font-weight="bold" text-anchor="middle" fill="#1f4d36">18,273</text>
+<text x="330" y="420" font-size="15" text-anchor="middle" fill="#333">operar</text>
+<text x="330" y="442" font-size="15" text-anchor="middle" fill="#333">operar</text>
+<text x="330" y="464" font-size="15" text-anchor="middle" fill="#333">operar</text>
+<rect x="400" y="212" width="80" height="118" fill="#3b7a5a"/>
+<text x="440" y="204" font-size="16" font-weight="bold" text-anchor="middle" fill="#1f4d36">18,084</text>
+<text x="440" y="420" font-size="15" text-anchor="middle" fill="#333">operar</text>
+<text x="440" y="442" font-size="15" text-anchor="middle" fill="#333">operar</text>
+<text x="440" y="464" font-size="15" text-anchor="middle" fill="#333">mantener</text>
+<rect x="510" y="330" width="80" height="65" fill="#b85c38"/>
+<text x="550" y="318" font-size="16" font-weight="bold" text-anchor="middle" fill="#7a3b1d">-10</text>
+<text x="550" y="420" font-size="15" text-anchor="middle" fill="#333">mantener</text>
+<text x="550" y="442" font-size="15" text-anchor="middle" fill="#333">operar</text>
+<text x="550" y="464" font-size="15" text-anchor="middle" fill="#333">operar</text>
+<rect x="620" y="330" width="80" height="65" fill="#b85c38"/>
+<text x="660" y="318" font-size="16" font-weight="bold" text-anchor="middle" fill="#7a3b1d">-10</text>
+<text x="660" y="420" font-size="15" text-anchor="middle" fill="#333">mantener</text>
+<text x="660" y="442" font-size="15" text-anchor="middle" fill="#333">operar</text>
+<text x="660" y="464" font-size="15" text-anchor="middle" fill="#333">mantener</text>
+<rect x="730" y="330" width="80" height="65" fill="#b85c38"/>
+<text x="770" y="318" font-size="16" font-weight="bold" text-anchor="middle" fill="#7a3b1d">-10</text>
+<text x="770" y="420" font-size="15" text-anchor="middle" fill="#333">mantener</text>
+<text x="770" y="442" font-size="15" text-anchor="middle" fill="#333">mantener</text>
+<text x="770" y="464" font-size="15" text-anchor="middle" fill="#333">operar</text>
+<rect x="840" y="330" width="80" height="65" fill="#b85c38"/>
+<text x="880" y="318" font-size="16" font-weight="bold" text-anchor="middle" fill="#7a3b1d">-10</text>
+<text x="880" y="420" font-size="15" text-anchor="middle" fill="#333">mantener</text>
+<text x="880" y="442" font-size="15" text-anchor="middle" fill="#333">mantener</text>
+<text x="880" y="464" font-size="15" text-anchor="middle" fill="#333">mantener</text>
+<text x="500" y="492" font-size="16" text-anchor="middle" fill="#555">Bajo cada barra, de arriba abajo: acción en nueva, en usada y en averiada.</text>
+<text x="500" y="520" font-size="17" text-anchor="middle" fill="#333">Las dos primeras políticas difieren solo en el estado «averiada», que ninguna de las dos visita.</text>
+<text x="500" y="546" font-size="17" text-anchor="middle" fill="#7a3b1d">Mantener siempre la máquina nueva cuesta uno por paso y no produce nada.</text>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Blindaje de acciones entre el agente y el entorno</title>
+<desc>Esquema donde la acción propuesta por el agente pasa por un blindaje que filtra las acciones prohibidas antes de llegar al entorno, y un monitor de costos registra los incidentes.</desc>
+<rect width="1000" height="560" fill="#fbf8f1"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#222" font-weight="bold">Un blindaje filtra la acción antes de que llegue al entorno</text>
+<rect x="40" y="150" width="190" height="110" rx="12" fill="#e3e6f3" stroke="#4a55a0" stroke-width="2"/><text x="135.0" y="201.0" font-size="20" text-anchor="middle" fill="#222" font-weight="bold">Agente</text>
+<text x="135.0" y="229.0" font-size="16" text-anchor="middle" fill="#222">propone acción</text>
+<rect x="310" y="150" width="190" height="110" rx="12" fill="#f6e3dc" stroke="#b85c38" stroke-width="2"/><text x="405.0" y="201.0" font-size="20" text-anchor="middle" fill="#222" font-weight="bold">Blindaje</text>
+<text x="405.0" y="229.0" font-size="16" text-anchor="middle" fill="#222">quita acciones</text>
+<rect x="580" y="150" width="190" height="110" rx="12" fill="#dcebe3" stroke="#3b7a5a" stroke-width="2"/><text x="675.0" y="201.0" font-size="20" text-anchor="middle" fill="#222" font-weight="bold">Entorno</text>
+<text x="675.0" y="229.0" font-size="16" text-anchor="middle" fill="#222">transición y costo</text>
+<rect x="790" y="150" width="170" height="110" rx="12" fill="#efe6d2" stroke="#8a7a55" stroke-width="2"/><text x="875.0" y="201.0" font-size="20" text-anchor="middle" fill="#222" font-weight="bold">Monitor</text>
+<text x="875.0" y="229.0" font-size="16" text-anchor="middle" fill="#222">cuenta incidentes</text>
+<line x1="232" y1="205" x2="308" y2="205" stroke="#333" stroke-width="3"/><polygon points="308,205 296,198 296,212" fill="#333"/>
+<line x1="502" y1="205" x2="578" y2="205" stroke="#333" stroke-width="3"/><polygon points="578,205 566,198 566,212" fill="#333"/>
+<line x1="772" y1="205" x2="788" y2="205" stroke="#333" stroke-width="3"/><polygon points="788,205 776,198 776,212" fill="#333"/>
+<text x="270" y="140" font-size="16" text-anchor="middle" fill="#222">a</text>
+<text x="540" y="140" font-size="16" text-anchor="middle" fill="#222">a segura</text>
+<path d="M865 265 C865 330 150 330 135 265" fill="none" stroke="#555" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="500" y="350" font-size="16" text-anchor="middle" fill="#555">el agente recibe estado, recompensa y costo</text>
+<rect x="40" y="390" width="920" height="140" rx="10" fill="#fff" stroke="#bbb" stroke-width="2"/>
+<text x="500" y="425" font-size="18" text-anchor="middle" fill="#222" font-weight="bold">En el entrenamiento simulado de la clase, 30 corridas de 400 episodios:</text>
+<text x="500" y="458" font-size="18" text-anchor="middle" fill="#7a3b1d">sin blindaje: 185,6 incidentes por corrida en promedio.</text>
+<text x="500" y="488" font-size="18" text-anchor="middle" fill="#1f4d36">con blindaje (solo avanzar): 0,0 incidentes, pero tampoco aprende a saltar.</text>
+<text x="500" y="518" font-size="18" text-anchor="middle" fill="#222">La seguridad se compra con oportunidad perdida; hay que medir ambas.</text>
+</svg>

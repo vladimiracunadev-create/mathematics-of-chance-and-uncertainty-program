@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Probabilidad de avanzar según el paso anterior</title>
+<desc>Gráfico de barras agrupadas para las casillas 1, 2 y 3 del pasillo: la probabilidad de avanzar es mucho mayor cuando el paso anterior avanzó que cuando falló, lo que delata que la casilla sola no es un estado de Markov.</desc>
+<rect width="1000" height="560" fill="#fbf8f1"/>
+<text x="500" y="40" font-size="22" font-weight="bold" text-anchor="middle" fill="#2a2a2a">La casilla sola no basta: el paso anterior cambia la probabilidad</text>
+<line x1="110" y1="440" x2="940" y2="440" stroke="#444" stroke-width="2"/>
+<line x1="110" y1="90" x2="110" y2="440" stroke="#444" stroke-width="2"/>
+<text x="100" y="446" font-size="15" text-anchor="end" fill="#444">0</text>
+<line x1="106" y1="265" x2="940" y2="265" stroke="#ddd" stroke-width="1"/>
+<text x="100" y="271" font-size="15" text-anchor="end" fill="#444">0,5</text>
+<line x1="106" y1="90" x2="940" y2="90" stroke="#ddd" stroke-width="1"/>
+<text x="100" y="96" font-size="15" text-anchor="end" fill="#444">1,0</text>
+<rect x="170" y="187" width="90" height="253" fill="#3b7a5a"/>
+<text x="215" y="178" font-size="16" font-weight="bold" text-anchor="middle" fill="#1f4d36">0,723</text>
+<rect x="270" y="386" width="90" height="54" fill="#b85c38"/>
+<text x="315" y="377" font-size="16" font-weight="bold" text-anchor="middle" fill="#7a3b1d">0,153</text>
+<text x="265" y="470" font-size="18" text-anchor="middle" fill="#333">casilla 1</text>
+<rect x="450" y="268" width="90" height="172" fill="#3b7a5a"/>
+<text x="495" y="259" font-size="16" font-weight="bold" text-anchor="middle" fill="#1f4d36">0,492</text>
+<rect x="550" y="400" width="90" height="40" fill="#b85c38"/>
+<text x="595" y="391" font-size="16" font-weight="bold" text-anchor="middle" fill="#7a3b1d">0,115</text>
+<text x="545" y="470" font-size="18" text-anchor="middle" fill="#333">casilla 2</text>
+<rect x="730" y="328" width="90" height="112" fill="#3b7a5a"/>
+<text x="775" y="319" font-size="16" font-weight="bold" text-anchor="middle" fill="#1f4d36">0,319</text>
+<rect x="830" y="403" width="90" height="37" fill="#b85c38"/>
+<text x="875" y="394" font-size="16" font-weight="bold" text-anchor="middle" fill="#7a3b1d">0,106</text>
+<text x="825" y="470" font-size="18" text-anchor="middle" fill="#333">casilla 3</text>
+<rect x="320" y="496" width="22" height="22" fill="#3b7a5a"/>
+<text x="352" y="514" font-size="17" fill="#333">el paso anterior avanzó</text>
+<rect x="600" y="496" width="22" height="22" fill="#b85c38"/>
+<text x="632" y="514" font-size="17" fill="#333">el paso anterior falló</text>
+<text x="500" y="72" font-size="16" text-anchor="middle" fill="#555">Probabilidad de que «avanzar» funcione, estimada con 318.925 pasos simulados</text>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Clases de políticas anidadas</title>
+<desc>Cuatro rectángulos anidados: políticas con historia, políticas markovianas, políticas estacionarias estocásticas y políticas estacionarias deterministas. Con descuento y estados finitos, el valor óptimo se alcanza en la clase más pequeña.</desc>
+<rect width="1000" height="560" fill="#fbf8f1"/>
+<text x="500" y="38" font-size="24" font-weight="bold" text-anchor="middle" fill="#2a2a2a">Cuatro clases de políticas, una dentro de otra</text>
+<rect x="30" y="60" width="620" height="440" rx="14" fill="#e3e6f3" stroke="#4a55a0" stroke-width="2"/>
+<text x="340" y="92" font-size="19" font-weight="bold" text-anchor="middle" fill="#2c3470">Con historia: la acción depende de todo lo ocurrido</text>
+<rect x="60" y="110" width="560" height="360" rx="14" fill="#dcebe3" stroke="#3b7a5a" stroke-width="2"/>
+<text x="340" y="142" font-size="19" font-weight="bold" text-anchor="middle" fill="#1f4d36">Markovianas: dependen del estado y del instante</text>
+<rect x="90" y="160" width="500" height="280" rx="14" fill="#efe6d2" stroke="#8a7a55" stroke-width="2"/>
+<text x="340" y="192" font-size="19" font-weight="bold" text-anchor="middle" fill="#5a4a22">Estacionarias estocásticas: π(a | s)</text>
+<rect x="120" y="212" width="440" height="200" rx="14" fill="#f6e3dc" stroke="#b85c38" stroke-width="2"/>
+<text x="340" y="246" font-size="19" font-weight="bold" text-anchor="middle" fill="#7a3b1d">Estacionarias deterministas: a = π(s)</text>
+<text x="340" y="290" font-size="17" text-anchor="middle" fill="#7a3b1d">En el taller son 2³ = 8 políticas.</text>
+<text x="340" y="322" font-size="17" text-anchor="middle" fill="#7a3b1d">Aquí vive la política óptima:</text>
+<text x="340" y="354" font-size="17" text-anchor="middle" fill="#7a3b1d">operar, mantener, mantener.</text>
+<text x="340" y="386" font-size="17" text-anchor="middle" fill="#7a3b1d">V* = 35,138 · 29,633 · 18,791</text>
+<rect x="680" y="60" width="290" height="440" rx="14" fill="#fff" stroke="#bbb" stroke-width="2"/>
+<text x="825" y="98" font-size="19" font-weight="bold" text-anchor="middle" fill="#333">Qué dice el teorema</text>
+<text x="825" y="140" font-size="17" text-anchor="middle" fill="#333">Con descuento γ &lt; 1 y</text>
+<text x="825" y="166" font-size="17" text-anchor="middle" fill="#333">estados y acciones finitos,</text>
+<text x="825" y="192" font-size="17" text-anchor="middle" fill="#333">existe una política</text>
+<text x="825" y="218" font-size="17" text-anchor="middle" fill="#333">determinista estacionaria</text>
+<text x="825" y="244" font-size="17" text-anchor="middle" fill="#333">óptima desde todo estado.</text>
+<text x="825" y="290" font-size="17" text-anchor="middle" fill="#333">Recordar la historia, o</text>
+<text x="825" y="316" font-size="17" text-anchor="middle" fill="#333">lanzar monedas, no da</text>
+<text x="825" y="342" font-size="17" text-anchor="middle" fill="#333">más valor esperado.</text>
+<text x="825" y="388" font-size="17" text-anchor="middle" fill="#333">Pueden existir empates:</text>
+<text x="825" y="414" font-size="17" text-anchor="middle" fill="#333">varias políticas óptimas.</text>
+<text x="500" y="535" font-size="17" text-anchor="middle" fill="#555">El teorema no vale sin descuento ni con restricciones: allí puede hacer falta azar.</text>
+</svg>

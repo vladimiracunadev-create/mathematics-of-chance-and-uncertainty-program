@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Cadena de Markov inducida por la política avanzar siempre</title>
+<desc>Cuatro estados en fila. De cada estado no terminal sale una flecha hacia el siguiente con probabilidad 0,8 y un bucle que vuelve al mismo estado con probabilidad 0,2. Debajo, los valores de la política: 5,043, 7,133 y 9,512.</desc>
+<rect width="1000" height="560" fill="#fbf8f1"/>
+<text x="500" y="42" font-size="24" font-weight="bold" text-anchor="middle" fill="#2a2a2a">Fijar la política convierte el MDP en una cadena de Markov</text>
+<circle cx="130" cy="220" r="52" fill="#e3e6f3" stroke="#4a55a0" stroke-width="3"/>
+<text x="130" y="228" font-size="22" font-weight="bold" text-anchor="middle" fill="#2c3470">s0</text>
+<circle cx="360" cy="220" r="52" fill="#e3e6f3" stroke="#4a55a0" stroke-width="3"/>
+<text x="360" y="228" font-size="22" font-weight="bold" text-anchor="middle" fill="#2c3470">s1</text>
+<circle cx="590" cy="220" r="52" fill="#e3e6f3" stroke="#4a55a0" stroke-width="3"/>
+<text x="590" y="228" font-size="22" font-weight="bold" text-anchor="middle" fill="#2c3470">s2</text>
+<circle cx="820" cy="220" r="52" fill="#dcebe3" stroke="#3b7a5a" stroke-width="4"/>
+<text x="820" y="228" font-size="20" font-weight="bold" text-anchor="middle" fill="#1f4d36">meta</text>
+<line x1="184" y1="220" x2="304" y2="220" stroke="#555" stroke-width="3"/>
+<polygon points="304,212 322,220 304,228" fill="#555"/>
+<text x="244" y="206" font-size="18" font-weight="bold" text-anchor="middle" fill="#333">0,8</text>
+<line x1="414" y1="220" x2="534" y2="220" stroke="#555" stroke-width="3"/>
+<polygon points="534,212 552,220 534,228" fill="#555"/>
+<text x="474" y="206" font-size="18" font-weight="bold" text-anchor="middle" fill="#333">0,8</text>
+<line x1="644" y1="220" x2="764" y2="220" stroke="#3b7a5a" stroke-width="3"/>
+<polygon points="764,212 782,220 764,228" fill="#3b7a5a"/>
+<text x="704" y="206" font-size="18" font-weight="bold" text-anchor="middle" fill="#1f4d36">0,8</text>
+<path d="M 105 172 C 70 110 190 110 155 172" fill="none" stroke="#b85c38" stroke-width="3"/>
+<polygon points="146,160 160,176 140,176" fill="#b85c38"/>
+<text x="130" y="108" font-size="18" font-weight="bold" text-anchor="middle" fill="#7a3b1d">0,2</text>
+<path d="M 335 172 C 300 110 420 110 385 172" fill="none" stroke="#b85c38" stroke-width="3"/>
+<polygon points="376,160 390,176 370,176" fill="#b85c38"/>
+<text x="360" y="108" font-size="18" font-weight="bold" text-anchor="middle" fill="#7a3b1d">0,2</text>
+<path d="M 565 172 C 530 110 650 110 615 172" fill="none" stroke="#b85c38" stroke-width="3"/>
+<polygon points="606,160 620,176 600,176" fill="#b85c38"/>
+<text x="590" y="108" font-size="18" font-weight="bold" text-anchor="middle" fill="#7a3b1d">0,2</text>
+<text x="130" y="320" font-size="18" text-anchor="middle" fill="#333">V = 5,043</text>
+<text x="360" y="320" font-size="18" text-anchor="middle" fill="#333">V = 7,133</text>
+<text x="590" y="320" font-size="18" text-anchor="middle" fill="#333">V = 9,512</text>
+<text x="820" y="320" font-size="18" text-anchor="middle" fill="#333">V = 0</text>
+<rect x="60" y="370" width="880" height="140" rx="12" fill="#fff" stroke="#bbb" stroke-width="2"/>
+<text x="500" y="406" font-size="18" font-weight="bold" text-anchor="middle" fill="#333">Probabilidad de la trayectoria s0, s1, s1, s2, meta: 0,8 · 0,2 · 0,8 · 0,8 = 0,1024</text>
+<text x="500" y="440" font-size="17" text-anchor="middle" fill="#333">Retorno descontado de esa trayectoria: -1 - 0,9 - 0,81 + 7,29 = 4,58 (cuatro pasos y un fallo)</text>
+<text x="500" y="474" font-size="17" text-anchor="middle" fill="#555">Los valores V resumen todas las trayectorias posibles, ponderadas por su probabilidad.</text>
+</svg>

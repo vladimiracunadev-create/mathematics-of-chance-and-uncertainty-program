@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Media y dispersión de cuatro estimadores con n = 1000</title>
+<desc>Para cada estimador se muestra la media de 200 repeticiones y una banda de una desviación típica a cada lado, frente al valor verdadero 0,7 marcado con una línea vertical.</desc>
+<rect width="1000" height="560" fill="#fbf8f1"/>
+<text x="500" y="40" font-size="24" font-weight="bold" text-anchor="middle" fill="#2a2a2a">Cuatro estimadores frente a la verdad (0,7), con n = 1000</text>
+<line x1="300" y1="90" x2="300" y2="400" stroke="#ddd" stroke-width="1"/>
+<text x="300" y="425" font-size="16" text-anchor="middle" fill="#555">0,4</text>
+<line x1="450" y1="90" x2="450" y2="400" stroke="#ddd" stroke-width="1"/>
+<text x="450" y="425" font-size="16" text-anchor="middle" fill="#555">0,5</text>
+<line x1="600" y1="90" x2="600" y2="400" stroke="#ddd" stroke-width="1"/>
+<text x="600" y="425" font-size="16" text-anchor="middle" fill="#555">0,6</text>
+<line x1="750" y1="90" x2="750" y2="400" stroke="#ddd" stroke-width="1"/>
+<text x="750" y="425" font-size="16" text-anchor="middle" fill="#555">0,7</text>
+<line x1="900" y1="90" x2="900" y2="400" stroke="#ddd" stroke-width="1"/>
+<text x="900" y="425" font-size="16" text-anchor="middle" fill="#555">0,8</text>
+<line x1="750" y1="85" x2="750" y2="405" stroke="#222" stroke-width="3" stroke-dasharray="8 5"/>
+<text x="750" y="76" font-size="17" font-weight="bold" text-anchor="middle" fill="#222">verdad 0,7</text>
+<text x="270" y="136" font-size="18" text-anchor="end" fill="#333">promedio ingenuo</text>
+<line x1="339" y1="130" x2="392" y2="130" stroke="#b85c38" stroke-width="6"/>
+<circle cx="366" cy="130" r="9" fill="#b85c38"/>
+<text x="270" y="206" font-size="18" text-anchor="end" fill="#333">IS ordinario</text>
+<line x1="642" y1="200" x2="838" y2="200" stroke="#4a55a0" stroke-width="6"/>
+<circle cx="740" cy="200" r="9" fill="#4a55a0"/>
+<text x="270" y="276" font-size="18" text-anchor="end" fill="#333">IS ponderado</text>
+<line x1="698" y1="270" x2="794" y2="270" stroke="#3b7a5a" stroke-width="6"/>
+<circle cx="746" cy="270" r="9" fill="#3b7a5a"/>
+<text x="270" y="346" font-size="18" text-anchor="end" fill="#333">IS con tope 5</text>
+<line x1="388" y1="340" x2="502" y2="340" stroke="#8a7a55" stroke-width="6"/>
+<circle cx="445" cy="340" r="9" fill="#8a7a55"/>
+<text x="500" y="470" font-size="18" text-anchor="middle" fill="#333">Punto: media. Línea gruesa: una desviación típica a cada lado.</text>
+<text x="500" y="500" font-size="18" text-anchor="middle" fill="#333">El ingenuo y el de tope 5 son precisos pero sesgados; los dos de importancia acertan.</text>
+<text x="500" y="530" font-size="18" text-anchor="middle" fill="#333">El ponderado tiene casi la mitad de dispersión que el ordinario.</text>
+</svg>

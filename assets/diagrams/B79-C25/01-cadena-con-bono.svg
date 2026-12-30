@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>La cadena con un bono mal puesto</title>
+<desc>Cadena de estados cero, uno, dos y meta; un bono por llegar al estado uno crea un bucle entre los estados uno y dos que paga más que llegar a la meta.</desc>
+<rect width="1000" height="560" fill="#fbf8f1"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#222" font-weight="bold">Un bono por llegar al estado 1 abre un bucle rentable</text>
+<rect x="50" y="150" width="120" height="80" rx="12" fill="#e3e6f3" stroke="#4a55a0" stroke-width="2"/><text x="110" y="198" font-size="19" text-anchor="middle" fill="#222" font-weight="bold">estado 0</text>
+<rect x="270" y="150" width="120" height="80" rx="12" fill="#e3e6f3" stroke="#4a55a0" stroke-width="2"/><text x="330" y="198" font-size="19" text-anchor="middle" fill="#222" font-weight="bold">estado 1</text>
+<rect x="490" y="150" width="120" height="80" rx="12" fill="#e3e6f3" stroke="#4a55a0" stroke-width="2"/><text x="550" y="198" font-size="19" text-anchor="middle" fill="#222" font-weight="bold">estado 2</text>
+<rect x="770" y="150" width="120" height="80" rx="12" fill="#dcebe3" stroke="#3b7a5a" stroke-width="2"/><text x="830" y="198" font-size="19" text-anchor="middle" fill="#222" font-weight="bold">meta</text>
+<line x1="170" y1="175" x2="270" y2="175" stroke="#2c3470" stroke-width="3"/><polygon points="270,175 258,168 258,182" fill="#2c3470"/>
+<line x1="390" y1="175" x2="490" y2="175" stroke="#2c3470" stroke-width="3"/><polygon points="490,175 478,168 478,182" fill="#2c3470"/>
+<line x1="610" y1="175" x2="770" y2="175" stroke="#2c3470" stroke-width="3"/><polygon points="770,175 758,168 758,182" fill="#2c3470"/>
+<text x="220" y="160" font-size="16" text-anchor="middle" fill="#2c3470">avanzar</text>
+<text x="440" y="160" font-size="16" text-anchor="middle" fill="#2c3470">avanzar</text>
+<text x="690" y="160" font-size="16" text-anchor="middle" fill="#2c3470">avanzar</text>
+<path d="M520 235 C480 320 400 320 360 235" fill="none" stroke="#b85c38" stroke-width="4"/><polygon points="360,235 354,250 372,246" fill="#b85c38"/>
+<text x="440" y="322" font-size="17" text-anchor="middle" fill="#7a3b1d" font-weight="bold">retroceder de 2 a 1: cobra el bono</text>
+<text x="330" y="262" font-size="18" text-anchor="end" fill="#7a3b1d" font-weight="bold">+bono</text>
+<rect x="40" y="370" width="920" height="150" rx="10" fill="#fff" stroke="#bbb" stroke-width="2"/>
+<text x="500" y="405" font-size="18" text-anchor="middle" fill="#222">Objetivo real: llegar a la meta pronto (costo 1 por paso).</text>
+<text x="500" y="435" font-size="18" text-anchor="middle" fill="#222">Recompensa escrita: costo 1 por paso, más un bono cada vez que se llega al estado 1.</text>
+<text x="500" y="465" font-size="18" text-anchor="middle" fill="#222">Con bono 4 la política óptima para la recompensa escrita nunca llega a la meta:</text>
+<text x="500" y="495" font-size="18" text-anchor="middle" fill="#7a3b1d" font-weight="bold">oscila entre los estados 1 y 2 y su valor real es -10, el peor posible.</text>
+</svg>

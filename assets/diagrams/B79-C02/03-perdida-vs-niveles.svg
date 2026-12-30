@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Pérdida según el número de niveles y la cantidad de pruebas</title>
+<desc>Dos líneas que muestran la pérdida media de elegir un nivel de potencia para K igual a 3, 5, 10 y 20 niveles. Con 30 pruebas por nivel la pérdida baja al refinar; con 6 pruebas por nivel sube.</desc>
+<rect width="1000" height="560" fill="#fbf8f1"/>
+<text x="500" y="40" font-size="22" font-weight="bold" text-anchor="middle" fill="#2a2a2a">Refinar la acción ayuda solo si hay datos para aprovecharlo</text>
+<line x1="120" y1="440" x2="900" y2="440" stroke="#444" stroke-width="2"/>
+<line x1="120" y1="90" x2="120" y2="440" stroke="#444" stroke-width="2"/>
+<text x="110" y="446" font-size="15" text-anchor="end" fill="#444">0</text>
+<line x1="116" y1="265" x2="900" y2="265" stroke="#ddd" stroke-width="1"/>
+<text x="110" y="271" font-size="15" text-anchor="end" fill="#444">0,07</text>
+<line x1="116" y1="90" x2="900" y2="90" stroke="#ddd" stroke-width="1"/>
+<text x="110" y="96" font-size="15" text-anchor="end" fill="#444">0,14</text>
+<text x="40" y="270" font-size="16" fill="#555" transform="rotate(-90 40 270)" text-anchor="middle">pérdida media</text>
+<text x="200" y="468" font-size="16" text-anchor="middle" fill="#333">K = 3</text>
+<text x="400" y="468" font-size="16" text-anchor="middle" fill="#333">K = 5</text>
+<text x="600" y="468" font-size="16" text-anchor="middle" fill="#333">K = 10</text>
+<text x="800" y="468" font-size="16" text-anchor="middle" fill="#333">K = 20</text>
+<polyline points="200,360 400,373 600,391 800,393" fill="none" stroke="#3b7a5a" stroke-width="4"/>
+<polyline points="200,300 400,280 600,223 800,113" fill="none" stroke="#b85c38" stroke-width="4"/>
+<circle cx="200" cy="360" r="7" fill="#3b7a5a"/><circle cx="400" cy="373" r="7" fill="#3b7a5a"/><circle cx="600" cy="391" r="7" fill="#3b7a5a"/><circle cx="800" cy="393" r="7" fill="#3b7a5a"/>
+<circle cx="200" cy="300" r="7" fill="#b85c38"/><circle cx="400" cy="280" r="7" fill="#b85c38"/><circle cx="600" cy="223" r="7" fill="#b85c38"/><circle cx="800" cy="113" r="7" fill="#b85c38"/>
+<text x="200" y="347" font-size="16" font-weight="bold" text-anchor="middle" fill="#1f4d36">0,0319</text>
+<text x="400" y="360" font-size="16" font-weight="bold" text-anchor="middle" fill="#1f4d36">0,0267</text>
+<text x="600" y="378" font-size="16" font-weight="bold" text-anchor="middle" fill="#1f4d36">0,0195</text>
+<text x="800" y="380" font-size="16" font-weight="bold" text-anchor="middle" fill="#1f4d36">0,0188</text>
+<text x="200" y="287" font-size="16" font-weight="bold" text-anchor="middle" fill="#7a3b1d">0,0562</text>
+<text x="400" y="267" font-size="16" font-weight="bold" text-anchor="middle" fill="#7a3b1d">0,0641</text>
+<text x="600" y="210" font-size="16" font-weight="bold" text-anchor="middle" fill="#7a3b1d">0,0870</text>
+<text x="800" y="100" font-size="16" font-weight="bold" text-anchor="middle" fill="#7a3b1d">0,1309</text>
+<rect x="250" y="490" width="26" height="6" fill="#3b7a5a"/>
+<text x="286" y="499" font-size="16" fill="#333">30 pruebas por nivel</text>
+<rect x="560" y="490" width="26" height="6" fill="#b85c38"/>
+<text x="596" y="499" font-size="16" fill="#333">6 pruebas por nivel</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#555">Más niveles reducen el error de aproximación, pero aumentan el error de elegir con poca información.</text>
+</svg>

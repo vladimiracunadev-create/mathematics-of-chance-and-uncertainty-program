@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Incidentes en el entrenamiento y valor óptimo por variante</title>
+<desc>Dos paneles. A la izquierda, incidentes medios por corrida: libre 625,7 y las demás variantes cero. A la derecha, valor óptimo exacto desde el inventario cero: libre, escudo y tope de 2 valen 18,5 y tope de 1 vale 16,795.</desc>
+<rect width="1000" height="560" fill="#fbf8f1"/>
+<text x="500" y="40" font-size="24" font-weight="bold" text-anchor="middle" fill="#2a2a2a">El escudo elimina incidentes; el tope demasiado bajo cuesta valor</text>
+<text x="250" y="90" font-size="20" font-weight="bold" text-anchor="middle" fill="#333">Incidentes por corrida (300 × 40 pasos)</text>
+<text x="120" y="160" font-size="18" text-anchor="end" fill="#333">libre</text>
+<rect x="135" y="130" width="313" height="44" rx="5" fill="#b85c38"/>
+<text x="458" y="160" font-size="18" font-weight="bold" fill="#333">625,7</text>
+<text x="120" y="240" font-size="18" text-anchor="end" fill="#333">escudo</text>
+<rect x="135" y="210" width="2" height="44" rx="5" fill="#3b7a5a"/>
+<text x="147" y="240" font-size="18" font-weight="bold" fill="#333">0</text>
+<text x="120" y="320" font-size="18" text-anchor="end" fill="#333">tope 2</text>
+<rect x="135" y="290" width="2" height="44" rx="5" fill="#4a55a0"/>
+<text x="147" y="320" font-size="18" font-weight="bold" fill="#333">0</text>
+<text x="120" y="400" font-size="18" text-anchor="end" fill="#333">tope 1</text>
+<rect x="135" y="370" width="2" height="44" rx="5" fill="#8a7a55"/>
+<text x="147" y="400" font-size="18" font-weight="bold" fill="#333">0</text>
+<text x="750" y="90" font-size="20" font-weight="bold" text-anchor="middle" fill="#333">Valor óptimo exacto V*(0)</text>
+<text x="590" y="160" font-size="18" text-anchor="end" fill="#333">libre</text>
+<rect x="605" y="130" width="240" height="44" rx="5" fill="#b85c38"/>
+<text x="854" y="160" font-size="18" font-weight="bold" fill="#333">18,5</text>
+<text x="590" y="240" font-size="18" text-anchor="end" fill="#333">escudo</text>
+<rect x="605" y="210" width="240" height="44" rx="5" fill="#3b7a5a"/>
+<text x="854" y="240" font-size="18" font-weight="bold" fill="#333">18,5</text>
+<text x="590" y="320" font-size="18" text-anchor="end" fill="#333">tope 2</text>
+<rect x="605" y="290" width="240" height="44" rx="5" fill="#4a55a0"/>
+<text x="854" y="320" font-size="18" font-weight="bold" fill="#333">18,5</text>
+<text x="590" y="400" font-size="18" text-anchor="end" fill="#333">tope 1</text>
+<rect x="605" y="370" width="218" height="44" rx="5" fill="#8a7a55"/>
+<text x="831" y="400" font-size="18" font-weight="bold" fill="#333">16,795</text>
+<text x="500" y="480" font-size="18" text-anchor="middle" fill="#333">Con tope 2 no se pierde valor: la política óptima nunca pide más de 2 unidades.</text>
+<text x="500" y="510" font-size="18" text-anchor="middle" fill="#333">Con tope 1 se pierde 1,705 puntos: la restricción sí muerde.</text>
+<text x="500" y="540" font-size="16" text-anchor="middle" fill="#555">Barras de la izquierda: 20 semillas; barras de la derecha: iteración de valor exacta.</text>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Valores óptimos de acción en la cadena</title>
+<desc>Tabla de los valores q estrella para cada estado y acción. En cada fila el máximo, que coincide con v estrella, aparece en verde y corresponde siempre a avanzar. Retroceder no existe en el estado s0.</desc>
+<rect width="1000" height="560" fill="#fbf8f1"/>
+<text x="500" y="38" font-size="24" font-weight="bold" text-anchor="middle" fill="#2a2a2a">q* por estado y acción: el máximo de cada fila es v*</text>
+<text x="330" y="96" font-size="19" font-weight="bold" text-anchor="middle" fill="#333">avanzar</text>
+<text x="490" y="96" font-size="19" font-weight="bold" text-anchor="middle" fill="#333">esperar</text>
+<text x="650" y="96" font-size="19" font-weight="bold" text-anchor="middle" fill="#333">retroceder</text>
+<text x="840" y="96" font-size="19" font-weight="bold" text-anchor="middle" fill="#333">v* = máx</text>
+<text x="150" y="157" font-size="21" font-weight="bold" text-anchor="middle" fill="#333">s0</text>
+<rect x="260" y="115" width="140" height="62" rx="8" fill="#dcebe3" stroke="#3b7a5a" stroke-width="2"/>
+<text x="330" y="155" font-size="21" text-anchor="middle" fill="#333">5,0433</text>
+<rect x="420" y="115" width="140" height="62" rx="8" fill="#fff" stroke="#999" stroke-width="2"/>
+<text x="490" y="155" font-size="21" text-anchor="middle" fill="#333">3,5390</text>
+<rect x="580" y="115" width="140" height="62" rx="8" fill="#fff" stroke="#999" stroke-width="2"/>
+<text x="650" y="155" font-size="21" text-anchor="middle" fill="#333">—</text>
+<rect x="770" y="115" width="140" height="62" rx="8" fill="#e3e6f3" stroke="#4a55a0" stroke-width="2"/>
+<text x="840" y="155" font-size="21" font-weight="bold" text-anchor="middle" fill="#2c3470">5,0433</text>
+<text x="150" y="237" font-size="21" font-weight="bold" text-anchor="middle" fill="#333">s1</text>
+<rect x="260" y="195" width="140" height="62" rx="8" fill="#dcebe3" stroke="#3b7a5a" stroke-width="2"/>
+<text x="330" y="235" font-size="21" text-anchor="middle" fill="#333">7,1327</text>
+<rect x="420" y="195" width="140" height="62" rx="8" fill="#fff" stroke="#999" stroke-width="2"/>
+<text x="490" y="235" font-size="21" text-anchor="middle" fill="#333">5,4194</text>
+<rect x="580" y="195" width="140" height="62" rx="8" fill="#fff" stroke="#999" stroke-width="2"/>
+<text x="650" y="235" font-size="21" text-anchor="middle" fill="#333">3,7270</text>
+<rect x="770" y="195" width="140" height="62" rx="8" fill="#e3e6f3" stroke="#4a55a0" stroke-width="2"/>
+<text x="840" y="235" font-size="21" font-weight="bold" text-anchor="middle" fill="#2c3470">7,1327</text>
+<text x="150" y="317" font-size="21" font-weight="bold" text-anchor="middle" fill="#333">s2</text>
+<rect x="260" y="275" width="140" height="62" rx="8" fill="#dcebe3" stroke="#3b7a5a" stroke-width="2"/>
+<text x="330" y="315" font-size="21" text-anchor="middle" fill="#333">9,5122</text>
+<rect x="420" y="275" width="140" height="62" rx="8" fill="#fff" stroke="#999" stroke-width="2"/>
+<text x="490" y="315" font-size="21" text-anchor="middle" fill="#333">7,5610</text>
+<rect x="580" y="275" width="140" height="62" rx="8" fill="#fff" stroke="#999" stroke-width="2"/>
+<text x="650" y="315" font-size="21" text-anchor="middle" fill="#333">5,6336</text>
+<rect x="770" y="275" width="140" height="62" rx="8" fill="#e3e6f3" stroke="#4a55a0" stroke-width="2"/>
+<text x="840" y="315" font-size="21" font-weight="bold" text-anchor="middle" fill="#2c3470">9,5122</text>
+<rect x="40" y="375" width="920" height="145" rx="12" fill="#fff" stroke="#bbb" stroke-width="2"/>
+<text x="500" y="410" font-size="18" text-anchor="middle" fill="#333">La política óptima es la voraz respecto de q*: en cada estado, la celda verde.</text>
+<text x="500" y="442" font-size="18" text-anchor="middle" fill="#333">La ventaja de avanzar sobre la segunda mejor acción: 1,5043 en s0, 1,7133 en s1, 1,9512 en s2.</text>
+<text x="500" y="474" font-size="18" text-anchor="middle" fill="#333">Los números son de una cadena sintética con γ = 0,9; no describen ningún sorteo real.</text>
+<text x="500" y="502" font-size="17" text-anchor="middle" fill="#555">Calculado con fracciones exactas y redondeado a cuatro decimales.</text>
+</svg>

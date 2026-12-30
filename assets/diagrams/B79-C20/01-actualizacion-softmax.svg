@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Una actualización de gradiente de política con preferencias softmax</title>
+<desc>Tres brazos con probabilidad un tercio cada uno. Se elige el brazo 3, que da recompensa 1, con línea base 0,4167 y paso 0,1. Las preferencias cambian en menos 0,0194, menos 0,0194 y más 0,0389, y las probabilidades pasan a 0,3268, 0,3268 y 0,3464.</desc>
+<rect width="1000" height="560" fill="#fbf8f1"/>
+<text x="500" y="40" font-size="22" font-weight="bold" text-anchor="middle" fill="#2a2a2a">Subir lo que salió mejor que la línea base, bajar lo demás</text>
+<defs><marker id="f" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#444"/></marker></defs>
+<text x="190" y="85" font-size="18" font-weight="bold" text-anchor="middle" fill="#333">antes</text>
+<text x="810" y="85" font-size="18" font-weight="bold" text-anchor="middle" fill="#333">después</text>
+<line x1="60" y1="400" x2="320" y2="400" stroke="#444" stroke-width="2"/>
+<line x1="680" y1="400" x2="940" y2="400" stroke="#444" stroke-width="2"/>
+<rect x="70" y="150" width="60" height="250" fill="#2f5f9e"/>
+<text x="100" y="142" font-size="16" font-weight="bold" text-anchor="middle" fill="#333">0,3333</text>
+<text x="100" y="424" font-size="16" text-anchor="middle" fill="#333">brazo 1</text>
+<rect x="150" y="150" width="60" height="250" fill="#2f5f9e"/>
+<text x="180" y="142" font-size="16" font-weight="bold" text-anchor="middle" fill="#333">0,3333</text>
+<text x="180" y="424" font-size="16" text-anchor="middle" fill="#333">brazo 2</text>
+<rect x="230" y="150" width="60" height="250" fill="#3b7a5a"/>
+<text x="260" y="142" font-size="16" font-weight="bold" text-anchor="middle" fill="#333">0,3333</text>
+<text x="260" y="424" font-size="16" text-anchor="middle" fill="#333">brazo 3</text>
+<rect x="690" y="155" width="60" height="245" fill="#2f5f9e"/>
+<text x="720" y="147" font-size="16" font-weight="bold" text-anchor="middle" fill="#333">0,3268</text>
+<text x="720" y="424" font-size="16" text-anchor="middle" fill="#333">brazo 1</text>
+<rect x="770" y="155" width="60" height="245" fill="#2f5f9e"/>
+<text x="800" y="147" font-size="16" font-weight="bold" text-anchor="middle" fill="#333">0,3268</text>
+<text x="800" y="424" font-size="16" text-anchor="middle" fill="#333">brazo 2</text>
+<rect x="850" y="140" width="60" height="260" fill="#3b7a5a"/>
+<text x="880" y="132" font-size="16" font-weight="bold" text-anchor="middle" fill="#333">0,3464</text>
+<text x="880" y="424" font-size="16" text-anchor="middle" fill="#333">brazo 3</text>
+<line x1="335" y1="250" x2="665" y2="250" stroke="#444" stroke-width="3" marker-end="url(#f)"/>
+<text x="500" y="120" font-size="17" font-weight="bold" text-anchor="middle" fill="#333">Se elige el brazo 3 y se obtiene R = 1</text>
+<text x="500" y="160" font-size="16" text-anchor="middle" fill="#333">ventaja = R − b = 1 − 0,4167 = 0,5833</text>
+<text x="500" y="195" font-size="16" text-anchor="middle" fill="#333">Δh_i = α · ventaja · (1[i = brazo 3] − π_i)</text>
+<text x="500" y="230" font-size="16" text-anchor="middle" fill="#333">con α = 0,1:</text>
+<text x="500" y="282" font-size="16" text-anchor="middle" fill="#333">Δh = (−0,0194; −0,0194; +0,0389)</text>
+<text x="500" y="312" font-size="16" text-anchor="middle" fill="#333">la suma de los cambios es cero</text>
+<text x="500" y="500" font-size="16" text-anchor="middle" fill="#555">Si la ventaja fuera negativa, el brazo elegido bajaría y los otros dos subirían.</text>
+</svg>

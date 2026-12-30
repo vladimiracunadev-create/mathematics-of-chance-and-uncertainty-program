@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<defs><marker id="fa" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#4a55a0"/></marker><marker id="fb" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#3b7a5a"/></marker></defs>
+<title>El taller como proceso de decisión de Markov</title>
+<desc>Tres estados, nueva, usada y averiada, con flechas azules para la acción operar y verdes para mantener. Cada flecha lleva su probabilidad de transición y la recompensa de la acción.</desc>
+<rect width="1000" height="560" fill="#fbf8f1"/>
+<text x="500" y="36" font-size="24" font-weight="bold" text-anchor="middle" fill="#2a2a2a">Grafo del taller: probabilidad · recompensa</text>
+<circle cx="150" cy="250" r="58" fill="#e3e6f3" stroke="#555" stroke-width="2"/>
+<text x="150" y="257" font-size="20" font-weight="bold" text-anchor="middle" fill="#333">nueva</text>
+<circle cx="500" cy="250" r="58" fill="#efe6d2" stroke="#555" stroke-width="2"/>
+<text x="500" y="257" font-size="20" font-weight="bold" text-anchor="middle" fill="#333">usada</text>
+<circle cx="850" cy="250" r="58" fill="#f6e3dc" stroke="#555" stroke-width="2"/>
+<text x="850" y="257" font-size="20" font-weight="bold" text-anchor="middle" fill="#333">averiada</text>
+<path d="M120,196 C80,90 220,90 180,196" stroke="#4a55a0" stroke-width="3" fill="none" marker-end="url(#fa)"/>
+<text x="150" y="112" font-size="17" font-weight="bold" text-anchor="middle" fill="#2c3470">0,7 · +5</text>
+<path d="M470,196 C430,90 570,90 530,196" stroke="#4a55a0" stroke-width="3" fill="none" marker-end="url(#fa)"/>
+<text x="500" y="112" font-size="17" font-weight="bold" text-anchor="middle" fill="#2c3470">0,6 · +3</text>
+<path d="M820,196 C780,90 920,90 880,196" stroke="#4a55a0" stroke-width="3" fill="none" marker-end="url(#fa)"/>
+<text x="850" y="112" font-size="17" font-weight="bold" text-anchor="middle" fill="#2c3470">1 · 0</text>
+<path d="M205,215 Q325,130 445,215" stroke="#4a55a0" stroke-width="3" fill="none" marker-end="url(#fa)"/>
+<text x="325" y="150" font-size="17" font-weight="bold" text-anchor="middle" fill="#2c3470">0,3 · +5</text>
+<path d="M555,215 Q675,130 795,215" stroke="#4a55a0" stroke-width="3" fill="none" marker-end="url(#fa)"/>
+<text x="675" y="150" font-size="17" font-weight="bold" text-anchor="middle" fill="#2c3470">0,4 · +3</text>
+<path d="M180,304 C220,410 80,410 120,304" stroke="#3b7a5a" stroke-width="3" fill="none" marker-end="url(#fb)"/>
+<text x="150" y="410" font-size="17" font-weight="bold" text-anchor="middle" fill="#1f4d36">1 · −1</text>
+<path d="M530,304 C570,410 430,410 470,304" stroke="#3b7a5a" stroke-width="3" fill="none" marker-end="url(#fb)"/>
+<text x="500" y="410" font-size="17" font-weight="bold" text-anchor="middle" fill="#1f4d36">0,2 · −1</text>
+<path d="M880,304 C920,410 780,410 820,304" stroke="#3b7a5a" stroke-width="3" fill="none" marker-end="url(#fb)"/>
+<text x="850" y="410" font-size="17" font-weight="bold" text-anchor="middle" fill="#1f4d36">0,5 · −3</text>
+<path d="M445,285 Q325,370 205,285" stroke="#3b7a5a" stroke-width="3" fill="none" marker-end="url(#fb)"/>
+<text x="325" y="365" font-size="17" font-weight="bold" text-anchor="middle" fill="#1f4d36">0,8 · −1</text>
+<path d="M795,285 Q675,370 555,285" stroke="#3b7a5a" stroke-width="3" fill="none" marker-end="url(#fb)"/>
+<text x="675" y="365" font-size="17" font-weight="bold" text-anchor="middle" fill="#1f4d36">0,5 · −3</text>
+<line x1="200" y1="470" x2="250" y2="470" stroke="#4a55a0" stroke-width="3"/>
+<text x="262" y="476" font-size="17" fill="#333">operar (arriba)</text>
+<line x1="450" y1="470" x2="500" y2="470" stroke="#3b7a5a" stroke-width="3"/>
+<text x="512" y="476" font-size="17" fill="#333">mantener (abajo)</text>
+<text x="500" y="520" font-size="17" text-anchor="middle" fill="#333">Las probabilidades que salen de cada estado con una misma acción suman 1.</text>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Valor de la política según la probabilidad de esperar</title>
+<desc>Línea que muestra el valor del estado inicial cuando la política avanza con probabilidad 1 menos épsilon y espera con épsilon. Baja de 5,043 con épsilon 0 hasta menos 10 con épsilon 1. Una línea punteada marca el valor de la política uniforme al azar, menos 4,385.</desc>
+<rect width="1000" height="560" fill="#fbf8f1"/>
+<text x="500" y="40" font-size="22" font-weight="bold" text-anchor="middle" fill="#2a2a2a">Cada décima de espera erosiona el valor de la política</text>
+<line x1="100" y1="430" x2="900" y2="430" stroke="#444" stroke-width="2"/>
+<line x1="100" y1="110" x2="100" y2="430" stroke="#444" stroke-width="2"/>
+<line x1="96" y1="230" x2="900" y2="230" stroke="#bbb" stroke-width="1"/>
+<text x="90" y="235" font-size="15" text-anchor="end" fill="#444">0</text>
+<text x="90" y="135" font-size="15" text-anchor="end" fill="#444">5</text>
+<text x="90" y="435" font-size="15" text-anchor="end" fill="#444">-10</text>
+<line x1="96" y1="330" x2="900" y2="330" stroke="#ddd" stroke-width="1"/>
+<text x="90" y="335" font-size="15" text-anchor="end" fill="#444">-5</text>
+<line x1="100" y1="318" x2="900" y2="318" stroke="#b85c38" stroke-width="2" stroke-dasharray="10 8"/>
+<text x="115" y="342" font-size="16" text-anchor="start" fill="#7a3b1d">política uniforme al azar: -4,385</text>
+<polyline points="100,129 180,141 300,163 500,217 700,312 900,430" fill="none" stroke="#3b7a5a" stroke-width="4"/>
+<circle cx="100" cy="129" r="7" fill="#3b7a5a"/>
+<circle cx="180" cy="141" r="7" fill="#3b7a5a"/>
+<circle cx="300" cy="163" r="7" fill="#3b7a5a"/>
+<circle cx="500" cy="217" r="7" fill="#3b7a5a"/>
+<circle cx="700" cy="312" r="7" fill="#3b7a5a"/>
+<circle cx="900" cy="430" r="7" fill="#3b7a5a"/>
+<text x="100" y="115" font-size="16" font-weight="bold" text-anchor="middle" fill="#1f4d36">5,043</text>
+<text x="180" y="127" font-size="16" font-weight="bold" text-anchor="middle" fill="#1f4d36">4,448</text>
+<text x="300" y="149" font-size="16" font-weight="bold" text-anchor="middle" fill="#1f4d36">3,348</text>
+<text x="500" y="203" font-size="16" font-weight="bold" text-anchor="middle" fill="#1f4d36">0,652</text>
+<text x="700" y="298" font-size="16" font-weight="bold" text-anchor="middle" fill="#1f4d36">-4,096</text>
+<text x="870" y="416" font-size="16" font-weight="bold" text-anchor="middle" fill="#1f4d36">-10,0</text>
+<text x="100" y="460" font-size="16" text-anchor="middle" fill="#333">0</text>
+<text x="300" y="460" font-size="16" text-anchor="middle" fill="#333">0,25</text>
+<text x="500" y="460" font-size="16" text-anchor="middle" fill="#333">0,5</text>
+<text x="700" y="460" font-size="16" text-anchor="middle" fill="#333">0,75</text>
+<text x="900" y="460" font-size="16" text-anchor="middle" fill="#333">1</text>
+<text x="500" y="488" font-size="17" text-anchor="middle" fill="#333">épsilon: probabilidad de esperar en lugar de avanzar</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#555">Con épsilon 0,5 el valor ya es casi cero: la mitad de las decisiones desperdicia un paso.</text>
+</svg>

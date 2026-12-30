@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Qué tan bien aprende Q-learning con cada presupuesto de pasos</title>
+<desc>Línea con el valor medio de la política aprendida para 50, 200, 1000, 3000 y 6000 pasos, y la fracción de semillas que alcanza la regla simple; la referencia es 63,562.</desc>
+<rect width="1000" height="560" fill="#fbf8f1"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#222" font-weight="bold">Aprendiz frente a regla simple, según los pasos de entrenamiento</text>
+<line x1="130" y1="430" x2="890" y2="430" stroke="#555" stroke-width="2"/><line x1="130" y1="130" x2="130" y2="430" stroke="#555" stroke-width="2"/>
+<text x="122" y="435" font-size="15" text-anchor="end" fill="#222">20</text>
+<line x1="130" y1="430" x2="890" y2="430" stroke="#ddd"/>
+<text x="122" y="375" font-size="15" text-anchor="end" fill="#222">30</text>
+<line x1="130" y1="370" x2="890" y2="370" stroke="#ddd"/>
+<text x="122" y="315" font-size="15" text-anchor="end" fill="#222">40</text>
+<line x1="130" y1="310" x2="890" y2="310" stroke="#ddd"/>
+<text x="122" y="255" font-size="15" text-anchor="end" fill="#222">50</text>
+<line x1="130" y1="250" x2="890" y2="250" stroke="#ddd"/>
+<text x="122" y="195" font-size="15" text-anchor="end" fill="#222">60</text>
+<line x1="130" y1="190" x2="890" y2="190" stroke="#ddd"/>
+<text x="122" y="135" font-size="15" text-anchor="end" fill="#222">70</text>
+<line x1="130" y1="130" x2="890" y2="130" stroke="#ddd"/>
+<line x1="130" y1="169" x2="890" y2="169" stroke="#3b7a5a" stroke-width="3" stroke-dasharray="8 6"/>
+<text x="886" y="160" font-size="16" text-anchor="end" fill="#1f4d36" font-weight="bold">regla simple: 63,562</text>
+<polyline points="130,384 320,314 510,213 700,198 890,172" fill="none" stroke="#4a55a0" stroke-width="4"/>
+<circle cx="130" cy="384" r="7" fill="#4a55a0"/><text x="130" y="456" font-size="16" text-anchor="middle" fill="#222">50 pasos</text>
+<text x="130" y="412" font-size="15" text-anchor="middle" fill="#2c3470">27,651</text>
+<text x="130" y="480" font-size="15" text-anchor="middle" fill="#7a3b1d">iguala: 5,0 %</text>
+<circle cx="320" cy="314" r="7" fill="#4a55a0"/><text x="320" y="456" font-size="16" text-anchor="middle" fill="#222">200 pasos</text>
+<text x="320" y="342" font-size="15" text-anchor="middle" fill="#2c3470">39,288</text>
+<text x="320" y="480" font-size="15" text-anchor="middle" fill="#7a3b1d">iguala: 5,0 %</text>
+<circle cx="510" cy="213" r="7" fill="#4a55a0"/><text x="510" y="456" font-size="16" text-anchor="middle" fill="#222">1000 pasos</text>
+<text x="510" y="241" font-size="15" text-anchor="middle" fill="#2c3470">56,162</text>
+<text x="510" y="480" font-size="15" text-anchor="middle" fill="#7a3b1d">iguala: 5,0 %</text>
+<circle cx="700" cy="198" r="7" fill="#4a55a0"/><text x="700" y="456" font-size="16" text-anchor="middle" fill="#222">3000 pasos</text>
+<text x="700" y="226" font-size="15" text-anchor="middle" fill="#2c3470">58,628</text>
+<text x="700" y="480" font-size="15" text-anchor="middle" fill="#7a3b1d">iguala: 36,7 %</text>
+<circle cx="890" cy="172" r="7" fill="#4a55a0"/><text x="890" y="456" font-size="16" text-anchor="middle" fill="#222">6000 pasos</text>
+<text x="890" y="199" font-size="15" text-anchor="middle" fill="#2c3470">63,042</text>
+<text x="890" y="480" font-size="15" text-anchor="middle" fill="#7a3b1d">iguala: 93,3 %</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#222">Valor medio de la política aprendida (60 semillas) y porcentaje de semillas que iguala a la regla.</text>
+</svg>

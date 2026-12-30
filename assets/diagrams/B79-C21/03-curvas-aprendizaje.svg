@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Valor de la política aprendida según el número de episodios</title>
+<desc>Valor medio de 20 corridas tras 30, 100, 300, 1000 y 3000 episodios. REINFORCE con línea base: 4,5054, 4,6396, 4,7598, 4,8112, 4,8308. Actor-crítico: 4,7703, 4,8450, 4,8584, 4,8643, 4,8667. El óptimo es 4,8693.</desc>
+<rect width="1000" height="560" fill="#fbf8f1"/>
+<text x="500" y="40" font-size="22" font-weight="bold" text-anchor="middle" fill="#2a2a2a">El actor-crítico llega antes al valor óptimo</text>
+<line x1="100" y1="430" x2="920" y2="430" stroke="#444" stroke-width="2"/>
+<line x1="100" y1="90" x2="100" y2="430" stroke="#444" stroke-width="2"/>
+<line x1="96" y1="430" x2="920" y2="430" stroke="#ddd" stroke-width="1"/>
+<text x="90" y="435" font-size="15" text-anchor="end" fill="#444">4,4</text>
+<line x1="96" y1="298" x2="920" y2="298" stroke="#ddd" stroke-width="1"/>
+<text x="90" y="303" font-size="15" text-anchor="end" fill="#444">4,6</text>
+<line x1="96" y1="166" x2="920" y2="166" stroke="#ddd" stroke-width="1"/>
+<text x="90" y="171" font-size="15" text-anchor="end" fill="#444">4,8</text>
+<line x1="100" y1="120" x2="920" y2="120" stroke="#555" stroke-width="2" stroke-dasharray="8 5"/>
+<text x="915" y="112" font-size="15" text-anchor="end" fill="#444">óptimo 4,8693</text>
+<polyline points="130,360 329,272 510,193 709,159 890,146" fill="none" stroke="#b85c38" stroke-width="4"/>
+<circle cx="130" cy="360" r="6" fill="#b85c38"/>
+<circle cx="329" cy="272" r="6" fill="#b85c38"/>
+<circle cx="510" cy="193" r="6" fill="#b85c38"/>
+<circle cx="709" cy="159" r="6" fill="#b85c38"/>
+<circle cx="890" cy="146" r="6" fill="#b85c38"/>
+<polyline points="130,186 329,136 510,127 709,124 890,122" fill="none" stroke="#3b7a5a" stroke-width="4"/>
+<circle cx="130" cy="186" r="6" fill="#3b7a5a"/>
+<circle cx="329" cy="136" r="6" fill="#3b7a5a"/>
+<circle cx="510" cy="127" r="6" fill="#3b7a5a"/>
+<circle cx="709" cy="124" r="6" fill="#3b7a5a"/>
+<circle cx="890" cy="122" r="6" fill="#3b7a5a"/>
+<text x="130" y="456" font-size="16" text-anchor="middle" fill="#333">30</text>
+<text x="329" y="456" font-size="16" text-anchor="middle" fill="#333">100</text>
+<text x="510" y="456" font-size="16" text-anchor="middle" fill="#333">300</text>
+<text x="709" y="456" font-size="16" text-anchor="middle" fill="#333">1000</text>
+<text x="890" y="456" font-size="16" text-anchor="middle" fill="#333">3000</text>
+<text x="510" y="482" font-size="16" text-anchor="middle" fill="#555">episodios (escala logarítmica)</text>
+<rect x="560" y="115" width="340" height="70" fill="#fbf8f1" stroke="#ccc"/>
+<line x1="575" y1="140" x2="615" y2="140" stroke="#3b7a5a" stroke-width="4"/>
+<text x="625" y="146" font-size="16" fill="#333">actor-crítico de un paso</text>
+<line x1="575" y1="167" x2="615" y2="167" stroke="#b85c38" stroke-width="4"/>
+<text x="625" y="173" font-size="16" fill="#333">REINFORCE con línea base</text>
+<text x="500" y="525" font-size="16" text-anchor="middle" fill="#555">Media de 20 corridas; peor corrida a 3000 episodios: 4,6129 frente a 4,8620.</text>
+</svg>

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Diagramas de respaldo de las dos familias de ecuaciones de Bellman</title>
+<desc>Dos árboles de un paso. A la izquierda, la ecuación de esperanza: el valor de un estado es un promedio sobre las acciones de la política y sobre los estados siguientes. A la derecha, la ecuación de optimalidad: se toma el máximo sobre las acciones.</desc>
+<rect width="1000" height="560" fill="#fbf8f1"/>
+<text x="250" y="40" font-size="22" font-weight="bold" text-anchor="middle" fill="#2a2a2a">Esperanza: v de una política</text>
+<text x="750" y="40" font-size="22" font-weight="bold" text-anchor="middle" fill="#2a2a2a">Optimalidad: v*</text>
+<circle cx="250" cy="110" r="30" fill="#e3e6f3" stroke="#4a55a0" stroke-width="3"/>
+<text x="250" y="117" font-size="20" font-weight="bold" text-anchor="middle" fill="#333">s</text>
+<line x1="250" y1="140" x2="140" y2="225" stroke="#4a55a0" stroke-width="3"/>
+<circle cx="140" cy="235" r="11" fill="#4a55a0"/>
+<line x1="140" y1="246" x2="95" y2="320" stroke="#4a55a0" stroke-width="2"/>
+<circle cx="95" cy="335" r="20" fill="#fff" stroke="#4a55a0" stroke-width="2"/>
+<text x="95" y="341" font-size="16" text-anchor="middle" fill="#333">s′</text>
+<line x1="140" y1="246" x2="185" y2="320" stroke="#4a55a0" stroke-width="2"/>
+<circle cx="185" cy="335" r="20" fill="#fff" stroke="#4a55a0" stroke-width="2"/>
+<text x="185" y="341" font-size="16" text-anchor="middle" fill="#333">s′</text>
+<line x1="250" y1="140" x2="360" y2="225" stroke="#4a55a0" stroke-width="3"/>
+<circle cx="360" cy="235" r="11" fill="#4a55a0"/>
+<line x1="360" y1="246" x2="315" y2="320" stroke="#4a55a0" stroke-width="2"/>
+<circle cx="315" cy="335" r="20" fill="#fff" stroke="#4a55a0" stroke-width="2"/>
+<text x="315" y="341" font-size="16" text-anchor="middle" fill="#333">s′</text>
+<line x1="360" y1="246" x2="405" y2="320" stroke="#4a55a0" stroke-width="2"/>
+<circle cx="405" cy="335" r="20" fill="#fff" stroke="#4a55a0" stroke-width="2"/>
+<text x="405" y="341" font-size="16" text-anchor="middle" fill="#333">s′</text>
+<circle cx="750" cy="110" r="30" fill="#dcebe3" stroke="#3b7a5a" stroke-width="3"/>
+<text x="750" y="117" font-size="20" font-weight="bold" text-anchor="middle" fill="#333">s</text>
+<line x1="750" y1="140" x2="640" y2="225" stroke="#3b7a5a" stroke-width="3"/>
+<circle cx="640" cy="235" r="11" fill="#3b7a5a"/>
+<line x1="640" y1="246" x2="595" y2="320" stroke="#3b7a5a" stroke-width="2"/>
+<circle cx="595" cy="335" r="20" fill="#fff" stroke="#3b7a5a" stroke-width="2"/>
+<text x="595" y="341" font-size="16" text-anchor="middle" fill="#333">s′</text>
+<line x1="640" y1="246" x2="685" y2="320" stroke="#3b7a5a" stroke-width="2"/>
+<circle cx="685" cy="335" r="20" fill="#fff" stroke="#3b7a5a" stroke-width="2"/>
+<text x="685" y="341" font-size="16" text-anchor="middle" fill="#333">s′</text>
+<line x1="750" y1="140" x2="860" y2="225" stroke="#3b7a5a" stroke-width="3"/>
+<circle cx="860" cy="235" r="11" fill="#3b7a5a"/>
+<line x1="860" y1="246" x2="815" y2="320" stroke="#3b7a5a" stroke-width="2"/>
+<circle cx="815" cy="335" r="20" fill="#fff" stroke="#3b7a5a" stroke-width="2"/>
+<text x="815" y="341" font-size="16" text-anchor="middle" fill="#333">s′</text>
+<line x1="860" y1="246" x2="905" y2="320" stroke="#3b7a5a" stroke-width="2"/>
+<circle cx="905" cy="335" r="20" fill="#fff" stroke="#3b7a5a" stroke-width="2"/>
+<text x="905" y="341" font-size="16" text-anchor="middle" fill="#333">s′</text>
+<text x="130" y="195" font-size="16" fill="#2c3470">π(a₁|s)</text>
+<text x="305" y="195" font-size="16" fill="#2c3470">π(a₂|s)</text>
+<path d="M645,205 Q750,170 855,205" fill="none" stroke="#7a3b1d" stroke-width="3"/>
+<text x="750" y="190" font-size="19" font-weight="bold" text-anchor="middle" fill="#7a3b1d">máx</text>
+<text x="250" y="395" font-size="15" text-anchor="middle" fill="#2c3470">v(s) = Σₐ π(a|s) [ r(s,a) + γ Σ P(s′|s,a) v(s′) ]</text>
+<text x="750" y="395" font-size="15" text-anchor="middle" fill="#1f4d36">v*(s) = máxₐ [ r(s,a) + γ Σ P(s′|s,a) v*(s′) ]</text>
+<text x="250" y="430" font-size="17" text-anchor="middle" fill="#2c3470">Lineal en v: se resuelve como sistema.</text>
+<text x="750" y="430" font-size="17" text-anchor="middle" fill="#1f4d36">No lineal por el máximo: se resuelve iterando.</text>
+<text x="500" y="500" font-size="17" text-anchor="middle" fill="#333">Los círculos son estados; los puntos, acciones. Cada ecuación mira un solo paso adelante.</text>
+<text x="500" y="528" font-size="17" text-anchor="middle" fill="#333">El resto del futuro está resumido en el valor del estado siguiente.</text>
+</svg>

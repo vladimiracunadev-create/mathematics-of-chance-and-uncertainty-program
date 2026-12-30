@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Un paso de la ecuación de Bellman en el estado dos</title>
+<desc>Árbol de un paso desde el estado dos con la acción avanzar. Con probabilidad 0,8 se llega a la meta con recompensa 10 y valor futuro 0. Con probabilidad 0,2 se vuelve al estado dos con recompensa menos 1 y valor futuro descontado 0,9 por V. Despejando, V vale 9,512.</desc>
+<rect width="1000" height="560" fill="#fbf8f1"/>
+<text x="500" y="40" font-size="23" font-weight="bold" text-anchor="middle" fill="#2a2a2a">El valor de hoy es la recompensa inmediata más el valor descontado de mañana</text>
+<circle cx="150" cy="250" r="55" fill="#e3e6f3" stroke="#4a55a0" stroke-width="3"/>
+<text x="150" y="246" font-size="22" font-weight="bold" text-anchor="middle" fill="#2c3470">s2</text>
+<text x="150" y="272" font-size="16" text-anchor="middle" fill="#2c3470">valor V</text>
+<line x1="205" y1="250" x2="330" y2="250" stroke="#555" stroke-width="3"/>
+<circle cx="345" cy="250" r="12" fill="#3b7a5a"/>
+<text x="268" y="236" font-size="17" font-weight="bold" text-anchor="middle" fill="#1f4d36">avanzar</text>
+<line x1="357" y1="244" x2="590" y2="150" stroke="#3b7a5a" stroke-width="3"/>
+<line x1="357" y1="256" x2="590" y2="350" stroke="#b85c38" stroke-width="3"/>
+<text x="480" y="180" font-size="18" font-weight="bold" text-anchor="middle" fill="#1f4d36">prob. 0,8</text>
+<text x="480" y="340" font-size="18" font-weight="bold" text-anchor="middle" fill="#7a3b1d">prob. 0,2</text>
+<circle cx="660" cy="140" r="55" fill="#dcebe3" stroke="#3b7a5a" stroke-width="3"/>
+<text x="660" y="146" font-size="20" font-weight="bold" text-anchor="middle" fill="#1f4d36">meta</text>
+<circle cx="660" cy="360" r="55" fill="#e3e6f3" stroke="#4a55a0" stroke-width="3"/>
+<text x="660" y="356" font-size="22" font-weight="bold" text-anchor="middle" fill="#2c3470">s2</text>
+<text x="660" y="382" font-size="16" text-anchor="middle" fill="#2c3470">otra vez</text>
+<text x="860" y="132" font-size="18" fill="#1f4d36">recompensa +10</text>
+<text x="860" y="160" font-size="18" fill="#1f4d36">valor futuro 0</text>
+<text x="860" y="352" font-size="18" fill="#7a3b1d">recompensa -1</text>
+<text x="800" y="380" font-size="18" fill="#7a3b1d">valor futuro 0,9 · V</text>
+<rect x="60" y="440" width="880" height="100" rx="12" fill="#fff" stroke="#bbb" stroke-width="2"/>
+<text x="500" y="474" font-size="19" font-weight="bold" text-anchor="middle" fill="#333">V = 0,8 · (10 + 0) + 0,2 · (-1 + 0,9 · V)</text>
+<text x="500" y="506" font-size="18" text-anchor="middle" fill="#333">V · (1 - 0,18) = 7,8, de donde V = 7,8 / 0,82 = 9,512</text>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Tres maneras de evaluar una política</title>
+<desc>Tres cajas: el sistema lineal exacto, que exige conocer el modelo; la iteración por barridos, que también exige el modelo pero escala mejor; y la simulación por episodios, que solo exige poder ejecutar la política y devuelve una estimación con error.</desc>
+<rect width="1000" height="560" fill="#fbf8f1"/>
+<text x="500" y="40" font-size="24" font-weight="bold" text-anchor="middle" fill="#2a2a2a">Un mismo valor, tres caminos</text>
+<rect x="30" y="80" width="300" height="330" rx="12" fill="#e3e6f3" stroke="#4a55a0" stroke-width="2"/>
+<text x="180" y="118" font-size="20" font-weight="bold" text-anchor="middle" fill="#2c3470">1. Sistema lineal</text>
+<text x="180" y="165" font-size="16" text-anchor="middle" fill="#2c3470">Resolver (I − γP)v = r.</text>
+<text x="180" y="201" font-size="16" text-anchor="middle" fill="#2c3470">Necesita el modelo completo.</text>
+<text x="180" y="237" font-size="16" text-anchor="middle" fill="#2c3470">Resultado exacto.</text>
+<text x="180" y="273" font-size="16" text-anchor="middle" fill="#2c3470">Costo crece con n³ estados.</text>
+<text x="180" y="309" font-size="16" text-anchor="middle" fill="#2c3470">En la cadena: 5,0433 · 7,1327</text>
+<text x="180" y="345" font-size="16" text-anchor="middle" fill="#2c3470">· 9,5122 (fracciones).</text>
+<rect x="350" y="80" width="300" height="330" rx="12" fill="#dcebe3" stroke="#3b7a5a" stroke-width="2"/>
+<text x="500" y="118" font-size="20" font-weight="bold" text-anchor="middle" fill="#1f4d36">2. Barridos iterativos</text>
+<text x="500" y="165" font-size="16" text-anchor="middle" fill="#1f4d36">Aplicar la ecuación una y otra</text>
+<text x="500" y="201" font-size="16" text-anchor="middle" fill="#1f4d36">vez hasta que no cambie.</text>
+<text x="500" y="237" font-size="16" text-anchor="middle" fill="#1f4d36">Necesita el modelo.</text>
+<text x="500" y="273" font-size="16" text-anchor="middle" fill="#1f4d36">Error baja como γ^k.</text>
+<text x="500" y="309" font-size="16" text-anchor="middle" fill="#1f4d36">En la cadena: 15 barridos</text>
+<text x="500" y="345" font-size="16" text-anchor="middle" fill="#1f4d36">(13 si se recorre hacia atrás).</text>
+<rect x="670" y="80" width="300" height="330" rx="12" fill="#f6e3dc" stroke="#b85c38" stroke-width="2"/>
+<text x="820" y="118" font-size="20" font-weight="bold" text-anchor="middle" fill="#7a3b1d">3. Simulación</text>
+<text x="820" y="165" font-size="16" text-anchor="middle" fill="#7a3b1d">Ejecutar episodios y promediar.</text>
+<text x="820" y="201" font-size="16" text-anchor="middle" fill="#7a3b1d">No necesita el modelo.</text>
+<text x="820" y="237" font-size="16" text-anchor="middle" fill="#7a3b1d">Resultado con error de muestreo.</text>
+<text x="820" y="273" font-size="16" text-anchor="middle" fill="#7a3b1d">El error baja como 1/√N.</text>
+<text x="820" y="309" font-size="16" text-anchor="middle" fill="#7a3b1d">En la cadena: unos 790 episodios</text>
+<text x="820" y="345" font-size="16" text-anchor="middle" fill="#7a3b1d">para un error típico de 0,05.</text>
+<rect x="30" y="435" width="940" height="95" rx="12" fill="#fff" stroke="#bbb" stroke-width="2"/>
+<text x="500" y="470" font-size="18" text-anchor="middle" fill="#333">Los tres apuntan al mismo número cuando el modelo es el del problema.</text>
+<text x="500" y="500" font-size="18" text-anchor="middle" fill="#333">Con un solo episodio, el camino 3 no es una evaluación: es una anécdota.</text>
+</svg>

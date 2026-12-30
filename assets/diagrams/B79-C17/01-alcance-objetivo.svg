@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Hasta dónde mira el objetivo de cada método</title>
+<desc>Tres filas con la misma cadena de casillas. Monte Carlo usa todas las recompensas hasta el final del episodio. TD cero usa la primera recompensa y el valor estimado de la casilla siguiente. TD de n pasos usa n recompensas y el valor estimado de la casilla n pasos adelante.</desc>
+<rect width="1000" height="560" fill="#fbf8f1"/>
+<text x="500" y="40" font-size="22" font-weight="bold" text-anchor="middle" fill="#2a2a2a">Tres maneras de formar el objetivo de actualización</text>
+<text x="40" y="126" font-size="18" font-weight="bold" fill="#b85c38">Monte Carlo</text>
+<text x="40" y="152" font-size="15" fill="#444">objetivo = G (retorno completo)</text>
+<circle cx="380" cy="130" r="30" fill="#f6e7de" stroke="#b85c38" stroke-width="3"/>
+<text x="380" y="136" font-size="16" font-weight="bold" text-anchor="middle" fill="#333">s0</text>
+<circle cx="470" cy="130" r="30" fill="#fff" stroke="#b85c38" stroke-width="3"/>
+<text x="470" y="136" font-size="16" font-weight="bold" text-anchor="middle" fill="#333">s1</text>
+<circle cx="560" cy="130" r="30" fill="#fff" stroke="#b85c38" stroke-width="3"/>
+<text x="560" y="136" font-size="16" font-weight="bold" text-anchor="middle" fill="#333">s2</text>
+<circle cx="650" cy="130" r="30" fill="#fff" stroke="#b85c38" stroke-width="3"/>
+<text x="650" y="136" font-size="16" font-weight="bold" text-anchor="middle" fill="#333">s3</text>
+<circle cx="740" cy="130" r="30" fill="#fff" stroke="#b85c38" stroke-width="3"/>
+<text x="740" y="136" font-size="16" font-weight="bold" text-anchor="middle" fill="#333">s4</text>
+<circle cx="830" cy="130" r="30" fill="#fff" stroke="#b85c38" stroke-width="3"/>
+<text x="830" y="136" font-size="16" font-weight="bold" text-anchor="middle" fill="#333">meta</text>
+<line x1="412" y1="130" x2="438" y2="130" stroke="#b85c38" stroke-width="4"/>
+<line x1="502" y1="130" x2="528" y2="130" stroke="#b85c38" stroke-width="4"/>
+<line x1="592" y1="130" x2="618" y2="130" stroke="#b85c38" stroke-width="4"/>
+<line x1="682" y1="130" x2="708" y2="130" stroke="#b85c38" stroke-width="4"/>
+<line x1="772" y1="130" x2="798" y2="130" stroke="#b85c38" stroke-width="4"/>
+<rect x="792" y="86" width="76" height="26" rx="6" fill="#f6e7de" stroke="#b85c38" stroke-width="2"/>
+<text x="830" y="104" font-size="15" font-weight="bold" text-anchor="middle" fill="#333">fin real</text>
+<text x="40" y="266" font-size="18" font-weight="bold" fill="#3b7a5a">TD(0)</text>
+<text x="40" y="292" font-size="15" fill="#444">objetivo = r + γ V(s siguiente)</text>
+<circle cx="380" cy="270" r="30" fill="#e6f0ea" stroke="#3b7a5a" stroke-width="3"/>
+<text x="380" y="276" font-size="16" font-weight="bold" text-anchor="middle" fill="#333">s0</text>
+<circle cx="470" cy="270" r="30" fill="#fff" stroke="#3b7a5a" stroke-width="3"/>
+<text x="470" y="276" font-size="16" font-weight="bold" text-anchor="middle" fill="#333">s1</text>
+<circle cx="560" cy="270" r="30" fill="#fff" stroke="#999" stroke-width="2"/>
+<text x="560" y="276" font-size="16" font-weight="bold" text-anchor="middle" fill="#333">s2</text>
+<circle cx="650" cy="270" r="30" fill="#fff" stroke="#999" stroke-width="2"/>
+<text x="650" y="276" font-size="16" font-weight="bold" text-anchor="middle" fill="#333">s3</text>
+<circle cx="740" cy="270" r="30" fill="#fff" stroke="#999" stroke-width="2"/>
+<text x="740" y="276" font-size="16" font-weight="bold" text-anchor="middle" fill="#333">s4</text>
+<circle cx="830" cy="270" r="30" fill="#fff" stroke="#999" stroke-width="2"/>
+<text x="830" y="276" font-size="16" font-weight="bold" text-anchor="middle" fill="#333">meta</text>
+<line x1="412" y1="270" x2="438" y2="270" stroke="#3b7a5a" stroke-width="4"/>
+<line x1="502" y1="270" x2="528" y2="270" stroke="#bbb" stroke-width="2" stroke-dasharray="6 5"/>
+<line x1="592" y1="270" x2="618" y2="270" stroke="#bbb" stroke-width="2" stroke-dasharray="6 5"/>
+<line x1="682" y1="270" x2="708" y2="270" stroke="#bbb" stroke-width="2" stroke-dasharray="6 5"/>
+<line x1="772" y1="270" x2="798" y2="270" stroke="#bbb" stroke-width="2" stroke-dasharray="6 5"/>
+<rect x="432" y="226" width="76" height="26" rx="6" fill="#e6f0ea" stroke="#3b7a5a" stroke-width="2"/>
+<text x="470" y="244" font-size="15" font-weight="bold" text-anchor="middle" fill="#333">usa V</text>
+<text x="40" y="406" font-size="18" font-weight="bold" fill="#2f5f9e">TD de n pasos (n = 3)</text>
+<text x="40" y="432" font-size="15" fill="#444">objetivo = r1 + r2 + r3 + γ³ V(s+3)</text>
+<circle cx="380" cy="410" r="30" fill="#dfe8f5" stroke="#2f5f9e" stroke-width="3"/>
+<text x="380" y="416" font-size="16" font-weight="bold" text-anchor="middle" fill="#333">s0</text>
+<circle cx="470" cy="410" r="30" fill="#fff" stroke="#2f5f9e" stroke-width="3"/>
+<text x="470" y="416" font-size="16" font-weight="bold" text-anchor="middle" fill="#333">s1</text>
+<circle cx="560" cy="410" r="30" fill="#fff" stroke="#2f5f9e" stroke-width="3"/>
+<text x="560" y="416" font-size="16" font-weight="bold" text-anchor="middle" fill="#333">s2</text>
+<circle cx="650" cy="410" r="30" fill="#fff" stroke="#2f5f9e" stroke-width="3"/>
+<text x="650" y="416" font-size="16" font-weight="bold" text-anchor="middle" fill="#333">s3</text>
+<circle cx="740" cy="410" r="30" fill="#fff" stroke="#999" stroke-width="2"/>
+<text x="740" y="416" font-size="16" font-weight="bold" text-anchor="middle" fill="#333">s4</text>
+<circle cx="830" cy="410" r="30" fill="#fff" stroke="#999" stroke-width="2"/>
+<text x="830" y="416" font-size="16" font-weight="bold" text-anchor="middle" fill="#333">meta</text>
+<line x1="412" y1="410" x2="438" y2="410" stroke="#2f5f9e" stroke-width="4"/>
+<line x1="502" y1="410" x2="528" y2="410" stroke="#2f5f9e" stroke-width="4"/>
+<line x1="592" y1="410" x2="618" y2="410" stroke="#2f5f9e" stroke-width="4"/>
+<line x1="682" y1="410" x2="708" y2="410" stroke="#bbb" stroke-width="2" stroke-dasharray="6 5"/>
+<line x1="772" y1="410" x2="798" y2="410" stroke="#bbb" stroke-width="2" stroke-dasharray="6 5"/>
+<rect x="612" y="366" width="76" height="26" rx="6" fill="#dfe8f5" stroke="#2f5f9e" stroke-width="2"/>
+<text x="650" y="384" font-size="15" font-weight="bold" text-anchor="middle" fill="#333">usa V</text>
+<text x="500" y="485" font-size="17" text-anchor="middle" fill="#333">Línea gruesa: recompensas reales que el objetivo suma. Línea punteada: tramo que el objetivo no mira.</text>
+<text x="500" y="515" font-size="17" text-anchor="middle" fill="#333">Más recompensas reales significan menos sesgo y más varianza; más estimaciones significan lo contrario.</text>
+</svg>

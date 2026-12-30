@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Política determinista y política estocástica</title>
+<desc>A la izquierda, una política determinista que asigna una sola acción a cada estado. A la derecha, una política estocástica que asigna a cada estado una distribución de probabilidad entre avanzar y esperar.</desc>
+<rect width="1000" height="560" fill="#fbf8f1"/>
+<text x="500" y="40" font-size="24" font-weight="bold" text-anchor="middle" fill="#2a2a2a">Una política es una regla de decisión por estado</text>
+<rect x="40" y="80" width="430" height="330" rx="14" fill="#e3e6f3" stroke="#4a55a0" stroke-width="2"/>
+<text x="255" y="116" font-size="21" font-weight="bold" text-anchor="middle" fill="#2c3470">Determinista</text>
+<text x="255" y="144" font-size="16" text-anchor="middle" fill="#2c3470">una acción por estado</text>
+<rect x="80" y="170" width="350" height="50" rx="8" fill="#fff" stroke="#4a55a0" stroke-width="1"/>
+<text x="110" y="203" font-size="19" fill="#333">estado s0</text>
+<text x="400" y="203" font-size="19" font-weight="bold" text-anchor="end" fill="#1f4d36">avanzar</text>
+<rect x="80" y="236" width="350" height="50" rx="8" fill="#fff" stroke="#4a55a0" stroke-width="1"/>
+<text x="110" y="269" font-size="19" fill="#333">estado s1</text>
+<text x="400" y="269" font-size="19" font-weight="bold" text-anchor="end" fill="#1f4d36">avanzar</text>
+<rect x="80" y="302" width="350" height="50" rx="8" fill="#fff" stroke="#4a55a0" stroke-width="1"/>
+<text x="110" y="335" font-size="19" fill="#333">estado s2</text>
+<text x="400" y="335" font-size="19" font-weight="bold" text-anchor="end" fill="#1f4d36">avanzar</text>
+<text x="255" y="388" font-size="16" text-anchor="middle" fill="#2c3470">2 x 3 x 3 = 18 políticas posibles</text>
+<rect x="530" y="80" width="430" height="330" rx="14" fill="#dcebe3" stroke="#3b7a5a" stroke-width="2"/>
+<text x="745" y="116" font-size="21" font-weight="bold" text-anchor="middle" fill="#1f4d36">Estocástica</text>
+<text x="745" y="144" font-size="16" text-anchor="middle" fill="#1f4d36">una distribución por estado</text>
+<rect x="570" y="170" width="350" height="50" rx="8" fill="#fff" stroke="#3b7a5a" stroke-width="1"/>
+<text x="590" y="203" font-size="19" fill="#333">s0</text>
+<rect x="640" y="182" width="198" height="26" fill="#3b7a5a"/>
+<rect x="838" y="182" width="22" height="26" fill="#b8883a"/>
+<text x="900" y="203" font-size="17" text-anchor="end" fill="#333">0,9 | 0,1</text>
+<rect x="570" y="236" width="350" height="50" rx="8" fill="#fff" stroke="#3b7a5a" stroke-width="1"/>
+<text x="590" y="269" font-size="19" fill="#333">s1</text>
+<rect x="640" y="248" width="198" height="26" fill="#3b7a5a"/>
+<rect x="838" y="248" width="22" height="26" fill="#b8883a"/>
+<text x="900" y="269" font-size="17" text-anchor="end" fill="#333">0,9 | 0,1</text>
+<rect x="570" y="302" width="350" height="50" rx="8" fill="#fff" stroke="#3b7a5a" stroke-width="1"/>
+<text x="590" y="335" font-size="19" fill="#333">s2</text>
+<rect x="640" y="314" width="198" height="26" fill="#3b7a5a"/>
+<rect x="838" y="314" width="22" height="26" fill="#b8883a"/>
+<text x="900" y="335" font-size="17" text-anchor="end" fill="#333">0,9 | 0,1</text>
+<text x="745" y="388" font-size="16" text-anchor="middle" fill="#1f4d36">verde: avanzar · ocre: esperar</text>
+<text x="500" y="458" font-size="18" text-anchor="middle" fill="#333">La determinista es un caso particular: toda la probabilidad en una acción.</text>
+<text x="500" y="488" font-size="18" text-anchor="middle" fill="#333">Se evalúa por el retorno medio de muchos episodios, nunca por uno solo.</text>
+<text x="500" y="518" font-size="16" text-anchor="middle" fill="#7a3b1d">De las 18 políticas deterministas, solo una llega a la meta desde el estado inicial.</text>
+</svg>

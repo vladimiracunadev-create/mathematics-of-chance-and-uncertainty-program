@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Evaluar con y sin exploración, y el sesgo de maximización</title>
+<desc>A la izquierda, pérdida media de las tablas finales: con eps igual a 0, SARSA 17,00 y Q-learning 13,00; con eps igual a 0,1, SARSA 22,03 y Q-learning 48,38. A la derecha, fracción de veces que se elige la acción izquierda en A: Q-learning 0,376 y Q doble 0,125, con un mínimo posible de 0,05.</desc>
+<rect width="1000" height="560" fill="#fbf8f1"/>
+<text x="500" y="40" font-size="22" font-weight="bold" text-anchor="middle" fill="#2a2a2a">Dos matices: cómo se evalúa y el sesgo del máximo</text>
+<line x1="70" y1="430" x2="520" y2="430" stroke="#444" stroke-width="2"/>
+<line x1="70" y1="90" x2="70" y2="430" stroke="#444" stroke-width="2"/>
+<text x="60" y="436" font-size="15" text-anchor="end" fill="#444">0</text>
+<line x1="66" y1="260" x2="520" y2="260" stroke="#ddd" stroke-width="1"/>
+<text x="60" y="266" font-size="15" text-anchor="end" fill="#444">25</text>
+<line x1="66" y1="90" x2="520" y2="90" stroke="#ddd" stroke-width="1"/>
+<text x="60" y="96" font-size="15" text-anchor="end" fill="#444">50</text>
+<text x="295" y="75" font-size="17" font-weight="bold" text-anchor="middle" fill="#333">pérdida media de la tabla final</text>
+<rect x="90" y="314" width="85" height="116" fill="#2f5f9e"/>
+<text x="132" y="306" font-size="17" font-weight="bold" text-anchor="middle" fill="#1f3f6e">17,00</text>
+<rect x="190" y="342" width="85" height="88" fill="#b85c38"/>
+<text x="232" y="334" font-size="17" font-weight="bold" text-anchor="middle" fill="#7a3b1d">13,00</text>
+<rect x="320" y="280" width="85" height="150" fill="#2f5f9e"/>
+<text x="362" y="272" font-size="17" font-weight="bold" text-anchor="middle" fill="#1f3f6e">22,03</text>
+<rect x="420" y="101" width="85" height="329" fill="#b85c38"/>
+<text x="462" y="93" font-size="17" font-weight="bold" text-anchor="middle" fill="#7a3b1d">48,38</text>
+<text x="187" y="456" font-size="16" text-anchor="middle" fill="#333">eps = 0</text>
+<text x="417" y="456" font-size="16" text-anchor="middle" fill="#333">eps = 0,1</text>
+<rect x="110" y="480" width="24" height="14" fill="#2f5f9e"/><text x="142" y="492" font-size="16" fill="#333">SARSA</text>
+<rect x="250" y="480" width="24" height="14" fill="#b85c38"/><text x="282" y="492" font-size="16" fill="#333">Q-learning</text>
+<line x1="600" y1="430" x2="940" y2="430" stroke="#444" stroke-width="2"/>
+<line x1="600" y1="90" x2="600" y2="430" stroke="#444" stroke-width="2"/>
+<text x="590" y="436" font-size="15" text-anchor="end" fill="#444">0</text>
+<line x1="596" y1="260" x2="940" y2="260" stroke="#ddd" stroke-width="1"/>
+<text x="590" y="266" font-size="15" text-anchor="end" fill="#444">0,2</text>
+<line x1="596" y1="90" x2="940" y2="90" stroke="#ddd" stroke-width="1"/>
+<text x="590" y="96" font-size="15" text-anchor="end" fill="#444">0,4</text>
+<text x="770" y="75" font-size="17" font-weight="bold" text-anchor="middle" fill="#333">veces que elige «izquierda» en A</text>
+<rect x="620" y="110" width="100" height="320" fill="#b85c38"/>
+<text x="670" y="102" font-size="17" font-weight="bold" text-anchor="middle" fill="#7a3b1d">0,376</text>
+<text x="670" y="456" font-size="16" text-anchor="middle" fill="#333">Q-learning</text>
+<rect x="730" y="324" width="100" height="106" fill="#3b7a5a"/>
+<text x="780" y="316" font-size="17" font-weight="bold" text-anchor="middle" fill="#1f4d36">0,125</text>
+<text x="780" y="456" font-size="16" text-anchor="middle" fill="#333">Q doble</text>
+<line x1="600" y1="388" x2="940" y2="388" stroke="#444" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="940" y="366" font-size="15" text-anchor="end" fill="#333">mínimo</text>
+<text x="940" y="382" font-size="15" text-anchor="end" fill="#333">posible 0,05</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#555">Izquierda es peor que derecha (−0,1 frente a 0): cada elección de izquierda por encima de 0,05 es sesgo.</text>
+</svg>

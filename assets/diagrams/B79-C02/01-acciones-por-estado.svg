@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Acciones disponibles y efecto de cada una en la cadena</title>
+<desc>Tres columnas, una por cada estado no terminal de la cadena. Cada columna lista las acciones válidas y la probabilidad con que cambian de estado: avanzar 0,8, esperar 0, retroceder 0,9, que solo está disponible en los estados 1 y 2.</desc>
+<rect width="1000" height="560" fill="#fbf8f1"/>
+<text x="500" y="44" font-size="24" font-weight="bold" text-anchor="middle" fill="#2a2a2a">Las acciones válidas cambian de un estado a otro</text>
+<rect x="40" y="90" width="280" height="50" rx="10" fill="#e3e6f3" stroke="#4a55a0" stroke-width="2"/>
+<text x="180" y="123" font-size="20" font-weight="bold" text-anchor="middle" fill="#2c3470">Estado 0</text>
+<rect x="360" y="90" width="280" height="50" rx="10" fill="#e3e6f3" stroke="#4a55a0" stroke-width="2"/>
+<text x="500" y="123" font-size="20" font-weight="bold" text-anchor="middle" fill="#2c3470">Estado 1</text>
+<rect x="680" y="90" width="280" height="50" rx="10" fill="#e3e6f3" stroke="#4a55a0" stroke-width="2"/>
+<text x="820" y="123" font-size="20" font-weight="bold" text-anchor="middle" fill="#2c3470">Estado 2</text>
+<rect x="40" y="170" width="280" height="70" rx="10" fill="#dcebe3" stroke="#3b7a5a" stroke-width="2"/>
+<text x="180" y="198" font-size="19" font-weight="bold" text-anchor="middle" fill="#1f4d36">avanzar</text>
+<text x="180" y="224" font-size="16" text-anchor="middle" fill="#1f4d36">se mueve con prob. 0,8</text>
+<rect x="360" y="170" width="280" height="70" rx="10" fill="#dcebe3" stroke="#3b7a5a" stroke-width="2"/>
+<text x="500" y="198" font-size="19" font-weight="bold" text-anchor="middle" fill="#1f4d36">avanzar</text>
+<text x="500" y="224" font-size="16" text-anchor="middle" fill="#1f4d36">se mueve con prob. 0,8</text>
+<rect x="680" y="170" width="280" height="70" rx="10" fill="#dcebe3" stroke="#3b7a5a" stroke-width="2"/>
+<text x="820" y="198" font-size="19" font-weight="bold" text-anchor="middle" fill="#1f4d36">avanzar</text>
+<text x="820" y="224" font-size="16" text-anchor="middle" fill="#1f4d36">se mueve con prob. 0,8</text>
+<rect x="40" y="260" width="280" height="70" rx="10" fill="#efe6d2" stroke="#8a7a55" stroke-width="2"/>
+<text x="180" y="288" font-size="19" font-weight="bold" text-anchor="middle" fill="#5a4a22">esperar</text>
+<text x="180" y="314" font-size="16" text-anchor="middle" fill="#5a4a22">se queda siempre</text>
+<rect x="360" y="260" width="280" height="70" rx="10" fill="#efe6d2" stroke="#8a7a55" stroke-width="2"/>
+<text x="500" y="288" font-size="19" font-weight="bold" text-anchor="middle" fill="#5a4a22">esperar</text>
+<text x="500" y="314" font-size="16" text-anchor="middle" fill="#5a4a22">se queda siempre</text>
+<rect x="680" y="260" width="280" height="70" rx="10" fill="#efe6d2" stroke="#8a7a55" stroke-width="2"/>
+<text x="820" y="288" font-size="19" font-weight="bold" text-anchor="middle" fill="#5a4a22">esperar</text>
+<text x="820" y="314" font-size="16" text-anchor="middle" fill="#5a4a22">se queda siempre</text>
+<rect x="40" y="350" width="280" height="70" rx="10" fill="#f3f3f3" stroke="#bbb" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="180" y="378" font-size="19" text-anchor="middle" fill="#888">retroceder</text>
+<text x="180" y="404" font-size="16" text-anchor="middle" fill="#888">no disponible aquí</text>
+<rect x="360" y="350" width="280" height="70" rx="10" fill="#f6e3dc" stroke="#b85c38" stroke-width="2"/>
+<text x="500" y="378" font-size="19" font-weight="bold" text-anchor="middle" fill="#7a3b1d">retroceder</text>
+<text x="500" y="404" font-size="16" text-anchor="middle" fill="#7a3b1d">se mueve con prob. 0,9</text>
+<rect x="680" y="350" width="280" height="70" rx="10" fill="#f6e3dc" stroke="#b85c38" stroke-width="2"/>
+<text x="820" y="378" font-size="19" font-weight="bold" text-anchor="middle" fill="#7a3b1d">retroceder</text>
+<text x="820" y="404" font-size="16" text-anchor="middle" fill="#7a3b1d">se mueve con prob. 0,9</text>
+<text x="500" y="470" font-size="18" text-anchor="middle" fill="#333">Pares estado-acción válidos: 2 + 3 + 3 = 8, no 9</text>
+<text x="500" y="502" font-size="17" text-anchor="middle" fill="#555">La acción elegida no fija el resultado: avanzar falla una de cada cinco veces.</text>
+<text x="500" y="530" font-size="17" text-anchor="middle" fill="#555">El estado 3 es la meta y no tiene acciones.</text>
+</svg>

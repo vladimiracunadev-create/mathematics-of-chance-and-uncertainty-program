@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Valor verdadero y aproximación por diez grupos</title>
+<desc>Curva del valor verdadero de las cien casillas del paseo, casi una recta de menos 0,91 a más 0,91, y dos escalones de diez grupos: el mejor ajuste por mínimos cuadrados y el punto fijo de TD cero, que queda más aplanado hacia el centro.</desc>
+<rect width="1000" height="560" fill="#fbf8f1"/>
+<text x="500" y="40" font-size="22" font-weight="bold" text-anchor="middle" fill="#2a2a2a">Diez grupos aproximan una recta con escalones</text>
+<line x1="120" y1="260.0" x2="900" y2="260.0" stroke="#bbb" stroke-width="1"/>
+<line x1="120" y1="80" x2="120" y2="440" stroke="#444" stroke-width="2"/>
+<line x1="116" y1="90.0" x2="900" y2="90.0" stroke="#ddd" stroke-width="1"/>
+<text x="110" y="95.0" font-size="15" text-anchor="end" fill="#444">1</text>
+<line x1="116" y1="175.0" x2="900" y2="175.0" stroke="#ddd" stroke-width="1"/>
+<text x="110" y="180.0" font-size="15" text-anchor="end" fill="#444">0,5</text>
+<line x1="116" y1="260.0" x2="900" y2="260.0" stroke="#ddd" stroke-width="1"/>
+<text x="110" y="265.0" font-size="15" text-anchor="end" fill="#444">0</text>
+<line x1="116" y1="345.0" x2="900" y2="345.0" stroke="#ddd" stroke-width="1"/>
+<text x="110" y="350.0" font-size="15" text-anchor="end" fill="#444">-0,5</text>
+<line x1="116" y1="430.0" x2="900" y2="430.0" stroke="#ddd" stroke-width="1"/>
+<text x="110" y="435.0" font-size="15" text-anchor="end" fill="#444">-1</text>
+<polyline points="120,401 198,401 198,371 276,371 276,339 354,339 354,307 432,307 432,275 510,275 510,244 588,244 588,213 666,213 666,181 744,181 744,149 822,149 822,119 900,119" fill="none" stroke="#2f5f9e" stroke-width="4" />
+<polyline points="120,381 198,381 198,345 276,345 276,314 354,314 354,287 432,287 432,262 510,262 510,240 588,240 588,217 666,217 666,193 744,193 744,166 822,166 822,134 900,134" fill="none" stroke="#b85c38" stroke-width="4" stroke-dasharray="9 5"/>
+<polyline points="124,415 132,413 140,411 147,408 155,405 163,403 171,400 178,396 186,393 194,390 202,386 210,383 218,380 225,377 233,374 241,370 249,367 256,364 264,361 272,358 280,354 288,351 296,348 303,345 311,342 319,338 327,335 334,332 342,329 350,326 358,322 366,319 374,316 381,313 389,310 397,306 405,303 412,300 420,297 428,294 436,290 444,287 452,284 459,281 467,278 475,274 483,271 490,268 498,265 506,262 514,258 522,255 530,252 537,249 545,246 553,242 561,239 568,236 576,233 584,230 592,226 600,223 608,220 615,217 623,214 631,210 639,207 646,204 654,201 662,198 670,194 678,191 686,188 693,185 701,182 709,178 717,175 724,172 732,169 740,166 748,162 756,159 764,156 771,153 779,150 787,146 795,143 802,140 810,137 818,134 826,130 834,127 842,124 849,120 857,117 865,115 873,112 880,109 888,107 896,105" fill="none" stroke="#2a2a2a" stroke-width="3"/>
+<text x="124" y="458" font-size="15" text-anchor="middle" fill="#444">1</text>
+<text x="311" y="458" font-size="15" text-anchor="middle" fill="#444">25</text>
+<text x="506" y="458" font-size="15" text-anchor="middle" fill="#444">50</text>
+<text x="701" y="458" font-size="15" text-anchor="middle" fill="#444">75</text>
+<text x="896" y="458" font-size="15" text-anchor="middle" fill="#444">100</text>
+<text x="510" y="482" font-size="15" text-anchor="middle" fill="#555">casilla</text>
+<line x1="150" y1="508" x2="180" y2="508" stroke="#2a2a2a" stroke-width="3"/><text x="188" y="513" font-size="15" fill="#333">valor verdadero</text>
+<line x1="350" y1="508" x2="380" y2="508" stroke="#2f5f9e" stroke-width="4"/><text x="388" y="513" font-size="15" fill="#333">mejor ajuste (MC): error 0,0538</text>
+<line x1="650" y1="508" x2="680" y2="508" stroke="#b85c38" stroke-width="4" stroke-dasharray="9 5"/><text x="688" y="513" font-size="15" fill="#333">punto fijo de TD: 0,1072</text>
+<text x="500" y="540" font-size="16" text-anchor="middle" fill="#555">Todas las casillas de un grupo comparten un valor: actualizar una casilla mueve a las nueve vecinas.</text>
+</svg>

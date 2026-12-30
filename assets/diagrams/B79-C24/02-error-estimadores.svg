@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Error de cinco estimadores con 500 datos</title>
+<desc>Barras con el error cuadrático medio de cinco estimadores del valor de la política objetivo con 500 datos, junto a su sesgo medio.</desc>
+<rect width="1000" height="560" fill="#fbf8f1"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#222" font-weight="bold">Error (RMSE) y sesgo con 500 datos; valor real 0,60</text>
+<line x1="110" y1="420" x2="940" y2="420" stroke="#555" stroke-width="2"/><line x1="110" y1="120" x2="110" y2="420" stroke="#555" stroke-width="2"/>
+<text x="102" y="425" font-size="15" text-anchor="end" fill="#222">0,00</text>
+<line x1="110" y1="420" x2="940" y2="420" stroke="#ddd"/>
+<text x="102" y="350" font-size="15" text-anchor="end" fill="#222">0,05</text>
+<line x1="110" y1="345" x2="940" y2="345" stroke="#ddd"/>
+<text x="102" y="275" font-size="15" text-anchor="end" fill="#222">0,10</text>
+<line x1="110" y1="270" x2="940" y2="270" stroke="#ddd"/>
+<text x="102" y="200" font-size="15" text-anchor="end" fill="#222">0,15</text>
+<line x1="110" y1="195" x2="940" y2="195" stroke="#ddd"/>
+<text x="102" y="125" font-size="15" text-anchor="end" fill="#222">0,20</text>
+<line x1="110" y1="120" x2="940" y2="120" stroke="#ddd"/>
+<rect x="150" y="333" width="90" height="87" rx="5" fill="#4a55a0" opacity="0.85"/><text x="195" y="324" font-size="17" text-anchor="middle" fill="#222" font-weight="bold">0,0581</text>
+<text x="195" y="448" font-size="17" text-anchor="middle" fill="#222">DM</text>
+<text x="195" y="472" font-size="15" text-anchor="middle" fill="#7a3b1d">sesgo -0,0335</text>
+<rect x="305" y="247" width="90" height="173" rx="5" fill="#4a55a0" opacity="0.85"/><text x="350" y="238" font-size="17" text-anchor="middle" fill="#222" font-weight="bold">0,1155</text>
+<text x="350" y="448" font-size="17" text-anchor="middle" fill="#222">IPS</text>
+<text x="350" y="472" font-size="15" text-anchor="middle" fill="#7a3b1d">sesgo -0,0033</text>
+<rect x="460" y="319" width="90" height="101" rx="5" fill="#4a55a0" opacity="0.85"/><text x="505" y="310" font-size="17" text-anchor="middle" fill="#222" font-weight="bold">0,0675</text>
+<text x="505" y="448" font-size="17" text-anchor="middle" fill="#222">SNIPS</text>
+<text x="505" y="472" font-size="15" text-anchor="middle" fill="#7a3b1d">sesgo -0,0052</text>
+<rect x="615" y="145" width="90" height="275" rx="5" fill="#4a55a0" opacity="0.85"/><text x="660" y="137" font-size="17" text-anchor="middle" fill="#222" font-weight="bold">0,1833</text>
+<text x="660" y="448" font-size="17" text-anchor="middle" fill="#222">IPS recort.</text>
+<text x="660" y="472" font-size="15" text-anchor="middle" fill="#7a3b1d">sesgo -0,1733</text>
+<rect x="770" y="320" width="90" height="100" rx="5" fill="#4a55a0" opacity="0.85"/><text x="815" y="311" font-size="17" text-anchor="middle" fill="#222" font-weight="bold">0,0669</text>
+<text x="815" y="448" font-size="17" text-anchor="middle" fill="#222">DR</text>
+<text x="815" y="472" font-size="15" text-anchor="middle" fill="#7a3b1d">sesgo -0,0073</text>
+<text x="500" y="525" font-size="17" text-anchor="middle" fill="#222">Recortar los pesos baja la varianza pero introduce un sesgo grande y persistente.</text>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Contraejemplo de Baird: la norma de los pesos según el reparto de las actualizaciones</title>
+<desc>Escala logarítmica de la norma de los pesos tras 1, 10, 100, 500 y 1000 actualizaciones. Con actualizaciones repartidas por igual en las siete casillas la norma crece de 10,5 a 734 millones; con actualizaciones solo en la casilla de destino de la política objetivo baja de 10,3 a 8,84.</desc>
+<rect width="1000" height="560" fill="#fbf8f1"/>
+<text x="500" y="40" font-size="22" font-weight="bold" text-anchor="middle" fill="#2a2a2a">Mismo modelo, mismas características, distinto reparto de actualizaciones</text>
+<line x1="130" y1="430" x2="900" y2="430" stroke="#444" stroke-width="2"/>
+<line x1="130" y1="80" x2="130" y2="430" stroke="#444" stroke-width="2"/>
+<line x1="126" y1="430" x2="900" y2="430" stroke="#ddd" stroke-width="1"/>
+<text x="120" y="435" font-size="15" text-anchor="end" fill="#444">1</text>
+<line x1="126" y1="313" x2="900" y2="313" stroke="#ddd" stroke-width="1"/>
+<text x="120" y="318" font-size="15" text-anchor="end" fill="#444">1.000</text>
+<line x1="126" y1="197" x2="900" y2="197" stroke="#ddd" stroke-width="1"/>
+<text x="120" y="202" font-size="15" text-anchor="end" fill="#444">1 millón</text>
+<line x1="126" y1="80" x2="900" y2="80" stroke="#ddd" stroke-width="1"/>
+<text x="120" y="85" font-size="15" text-anchor="end" fill="#444">1.000 millones</text>
+<polyline points="200,390 360,385 520,342 680,226 840,85" fill="none" stroke="#b85c38" stroke-width="4"/>
+<circle cx="200" cy="390" r="7" fill="#b85c38"/>
+<circle cx="360" cy="385" r="7" fill="#b85c38"/>
+<circle cx="520" cy="342" r="7" fill="#b85c38"/>
+<circle cx="680" cy="226" r="7" fill="#b85c38"/>
+<circle cx="840" cy="85" r="7" fill="#b85c38"/>
+<polyline points="200,391 360,391 520,392 680,393 840,393" fill="none" stroke="#3b7a5a" stroke-width="4"/>
+<circle cx="200" cy="391" r="7" fill="#3b7a5a"/>
+<circle cx="360" cy="391" r="7" fill="#3b7a5a"/>
+<circle cx="520" cy="392" r="7" fill="#3b7a5a"/>
+<circle cx="680" cy="393" r="7" fill="#3b7a5a"/>
+<circle cx="840" cy="393" r="7" fill="#3b7a5a"/>
+<text x="200" y="376" font-size="16" font-weight="bold" text-anchor="middle" fill="#7a3b1d">10,5</text>
+<text x="360" y="371" font-size="16" font-weight="bold" text-anchor="middle" fill="#7a3b1d">14</text>
+<text x="520" y="328" font-size="16" font-weight="bold" text-anchor="middle" fill="#7a3b1d">187</text>
+<text x="680" y="212" font-size="16" font-weight="bold" text-anchor="middle" fill="#7a3b1d">181.000</text>
+<text x="840" y="71" font-size="16" font-weight="bold" text-anchor="middle" fill="#7a3b1d">734 millones</text>
+<text x="200" y="419" font-size="16" font-weight="bold" text-anchor="middle" fill="#1f4d36">10,3</text>
+<text x="360" y="419" font-size="16" font-weight="bold" text-anchor="middle" fill="#1f4d36">10,2</text>
+<text x="520" y="420" font-size="16" font-weight="bold" text-anchor="middle" fill="#1f4d36">9,62</text>
+<text x="680" y="421" font-size="16" font-weight="bold" text-anchor="middle" fill="#1f4d36">8,89</text>
+<text x="840" y="421" font-size="16" font-weight="bold" text-anchor="middle" fill="#1f4d36">8,84</text>
+<text x="200" y="458" font-size="16" text-anchor="middle" fill="#333">k = 1</text>
+<text x="360" y="458" font-size="16" text-anchor="middle" fill="#333">k = 10</text>
+<text x="520" y="458" font-size="16" text-anchor="middle" fill="#333">k = 100</text>
+<text x="680" y="458" font-size="16" text-anchor="middle" fill="#333">k = 500</text>
+<text x="840" y="458" font-size="16" text-anchor="middle" fill="#333">k = 1000</text>
+<text x="515" y="482" font-size="15" text-anchor="middle" fill="#555">número de actualizaciones esperadas</text>
+<line x1="230" y1="506" x2="260" y2="506" stroke="#b85c38" stroke-width="4"/><text x="268" y="511" font-size="15" fill="#333">reparto uniforme (comportamiento): diverge</text>
+<line x1="590" y1="506" x2="620" y2="506" stroke="#3b7a5a" stroke-width="4"/><text x="628" y="511" font-size="15" fill="#333">solo casilla de destino: se estabiliza</text>
+<text x="500" y="540" font-size="16" text-anchor="middle" fill="#555">Aproximar, hacer bootstrapping y actualizar fuera de la distribución de la política es la tríada peligrosa.</text>
+</svg>

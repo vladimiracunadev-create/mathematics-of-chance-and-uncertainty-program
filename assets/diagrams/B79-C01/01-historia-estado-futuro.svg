@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>La historia, el estado y el futuro</title>
+<desc>Esquema de tres cajas: la historia completa de pasos pasados se resume en un estado, y el estado basta para predecir el paso siguiente cuando se cumple la propiedad de Markov.</desc>
+<rect width="1000" height="560" fill="#fbf8f1"/>
+<text x="500" y="44" font-size="24" font-weight="bold" text-anchor="middle" fill="#2a2a2a">Un estado resume la historia lo bastante bien para decidir</text>
+<rect x="40" y="110" width="270" height="250" rx="14" fill="#efe6d2" stroke="#8a7a55" stroke-width="2"/>
+<text x="175" y="145" font-size="20" font-weight="bold" text-anchor="middle" fill="#333">Historia completa</text>
+<text x="175" y="185" font-size="16" text-anchor="middle" fill="#333">paso 1: casilla 0, avanzó</text>
+<text x="175" y="215" font-size="16" text-anchor="middle" fill="#333">paso 2: casilla 1, falló</text>
+<text x="175" y="245" font-size="16" text-anchor="middle" fill="#333">paso 3: casilla 1, avanzó</text>
+<text x="175" y="275" font-size="16" text-anchor="middle" fill="#333">paso 4: casilla 2, falló</text>
+<text x="175" y="305" font-size="16" text-anchor="middle" fill="#333">...</text>
+<text x="175" y="340" font-size="16" text-anchor="middle" fill="#7a3b1d">crece con cada paso</text>
+<rect x="365" y="150" width="270" height="170" rx="14" fill="#dcebe3" stroke="#3b7a5a" stroke-width="2"/>
+<text x="500" y="190" font-size="20" font-weight="bold" text-anchor="middle" fill="#1f4d36">Estado actual</text>
+<text x="500" y="235" font-size="18" text-anchor="middle" fill="#1f4d36">casilla = 2</text>
+<text x="500" y="268" font-size="18" text-anchor="middle" fill="#1f4d36">batería = 1</text>
+<text x="500" y="302" font-size="16" text-anchor="middle" fill="#1f4d36">tamaño fijo</text>
+<rect x="690" y="110" width="270" height="250" rx="14" fill="#e3e6f3" stroke="#4a55a0" stroke-width="2"/>
+<text x="825" y="145" font-size="20" font-weight="bold" text-anchor="middle" fill="#2c3470">Lo que viene</text>
+<text x="825" y="195" font-size="16" text-anchor="middle" fill="#2c3470">próxima casilla</text>
+<text x="825" y="225" font-size="16" text-anchor="middle" fill="#2c3470">próxima batería</text>
+<text x="825" y="255" font-size="16" text-anchor="middle" fill="#2c3470">recompensa</text>
+<text x="825" y="305" font-size="16" text-anchor="middle" fill="#2c3470">se predicen con</text>
+<text x="825" y="335" font-size="16" text-anchor="middle" fill="#2c3470">la acción elegida</text>
+<line x1="312" y1="235" x2="362" y2="235" stroke="#555" stroke-width="3"/>
+<polygon points="362,227 378,235 362,243" fill="#555"/>
+<line x1="637" y1="235" x2="687" y2="235" stroke="#555" stroke-width="3"/>
+<polygon points="687,227 703,235 687,243" fill="#555"/>
+<text x="338" y="215" font-size="15" text-anchor="middle" fill="#555">resumir</text>
+<text x="663" y="215" font-size="15" text-anchor="middle" fill="#555">predecir</text>
+<rect x="40" y="410" width="920" height="110" rx="14" fill="#fff" stroke="#bbb" stroke-width="2"/>
+<text x="500" y="448" font-size="18" font-weight="bold" text-anchor="middle" fill="#333">Propiedad de Markov</text>
+<text x="500" y="480" font-size="17" text-anchor="middle" fill="#333">Si conoces el estado y la acción, la historia anterior no cambia las probabilidades de lo que sigue.</text>
+<text x="500" y="506" font-size="16" text-anchor="middle" fill="#7a3b1d">Si la historia sí cambia esas probabilidades, el estado se quedó corto.</text>
+</svg>

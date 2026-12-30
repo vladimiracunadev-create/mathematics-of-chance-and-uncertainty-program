@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>El error de Monte Carlo baja con la raíz del número de episodios</title>
+<desc>Cuatro barras con el error cuadrático medio de la estimación del valor de la casilla 0: 0,1773 con 25 episodios, 0,0807 con 100, 0,0426 con 400 y 0,0206 con 1600. Cada vez que se cuadruplican los episodios, el error se divide aproximadamente por dos.</desc>
+<rect width="1000" height="560" fill="#fbf8f1"/>
+<text x="500" y="40" font-size="22" font-weight="bold" text-anchor="middle" fill="#2a2a2a">Cuadruplicar los episodios divide el error entre dos</text>
+<line x1="130" y1="430" x2="900" y2="430" stroke="#444" stroke-width="2"/>
+<line x1="130" y1="80" x2="130" y2="430" stroke="#444" stroke-width="2"/>
+<text x="120" y="436" font-size="15" text-anchor="end" fill="#444">0</text>
+<line x1="126" y1="255" x2="900" y2="255" stroke="#ddd" stroke-width="1"/>
+<text x="120" y="261" font-size="15" text-anchor="end" fill="#444">0,09</text>
+<line x1="126" y1="80" x2="900" y2="80" stroke="#ddd" stroke-width="1"/>
+<text x="120" y="86" font-size="15" text-anchor="end" fill="#444">0,18</text>
+<text x="44" y="255" font-size="16" fill="#555" transform="rotate(-90 44 255)" text-anchor="middle">error cuadrático medio de V(0)</text>
+<rect x="190" y="85" width="110" height="345" fill="#2f5f9e"/>
+<text x="245" y="75" font-size="17" font-weight="bold" text-anchor="middle" fill="#1f3f6e">0,1773</text>
+<text x="245" y="458" font-size="16" text-anchor="middle" fill="#333">n = 25</text>
+<rect x="375" y="273" width="110" height="157" fill="#2f5f9e"/>
+<text x="430" y="263" font-size="17" font-weight="bold" text-anchor="middle" fill="#1f3f6e">0,0807</text>
+<text x="430" y="458" font-size="16" text-anchor="middle" fill="#333">n = 100</text>
+<rect x="560" y="347" width="110" height="83" fill="#2f5f9e"/>
+<text x="615" y="337" font-size="17" font-weight="bold" text-anchor="middle" fill="#1f3f6e">0,0426</text>
+<text x="615" y="458" font-size="16" text-anchor="middle" fill="#333">n = 400</text>
+<rect x="745" y="390" width="110" height="40" fill="#2f5f9e"/>
+<text x="800" y="380" font-size="17" font-weight="bold" text-anchor="middle" fill="#1f3f6e">0,0206</text>
+<text x="800" y="458" font-size="16" text-anchor="middle" fill="#333">n = 1600</text>
+<text x="335" y="120" font-size="16" text-anchor="middle" fill="#7a3b1d">÷ 2,20</text>
+<text x="520" y="120" font-size="16" text-anchor="middle" fill="#7a3b1d">÷ 1,90</text>
+<text x="705" y="120" font-size="16" text-anchor="middle" fill="#7a3b1d">÷ 2,06</text>
+<text x="500" y="500" font-size="16" text-anchor="middle" fill="#555">Las divisiones indican cuánto bajó el error respecto de la barra anterior (cuatro veces más episodios).</text>
+<text x="500" y="530" font-size="16" text-anchor="middle" fill="#555">La teoría predice un cociente de 2 porque el error típico es la desviación entre la raíz de n.</text>
+</svg>

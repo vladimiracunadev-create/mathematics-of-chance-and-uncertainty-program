@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Aprendizaje en línea frente a aprendizaje offline</title>
+<desc>Dos esquemas: en línea el agente actúa y recibe respuesta; offline aprende de un lote fijo y solo después se evalúa la política.</desc>
+<rect width="1000" height="560" fill="#fbf8f1"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#222" font-weight="bold">Quién genera los datos: el agente o alguien más</text>
+<rect x="40" y="80" width="430" height="190" rx="12" fill="#e3e6f3" stroke="#4a55a0" stroke-width="2"/>
+<text x="255" y="112" font-size="21" text-anchor="middle" fill="#2c3470" font-weight="bold">En línea</text>
+<rect x="70" y="140" width="150" height="90" rx="10" fill="#fff" stroke="#4a55a0" stroke-width="2"/><text x="145" y="180" font-size="20" text-anchor="middle" fill="#222">Agente</text>
+<text x="145" y="206" font-size="16" text-anchor="middle" fill="#222">elige acción</text>
+<rect x="290" y="140" width="150" height="90" rx="10" fill="#fff" stroke="#4a55a0" stroke-width="2"/><text x="365" y="180" font-size="20" text-anchor="middle" fill="#222">Entorno</text>
+<text x="365" y="206" font-size="16" text-anchor="middle" fill="#222">responde</text>
+<path d="M222 165 L288 165" stroke="#2c3470" stroke-width="3"/><path d="M288 208 L222 208" stroke="#2c3470" stroke-width="3"/>
+<text x="255" y="255" font-size="16" text-anchor="middle" fill="#2c3470">puede probar lo que no sabe</text>
+<rect x="530" y="80" width="430" height="190" rx="12" fill="#f6e3dc" stroke="#b85c38" stroke-width="2"/>
+<text x="745" y="112" font-size="21" text-anchor="middle" fill="#7a3b1d" font-weight="bold">Offline</text>
+<rect x="550" y="140" width="170" height="90" rx="10" fill="#fff" stroke="#b85c38" stroke-width="2"/><text x="635" y="178" font-size="20" text-anchor="middle" fill="#222">Lote fijo</text>
+<text x="635" y="204" font-size="16" text-anchor="middle" fill="#222">(s, a, r, s')</text>
+<rect x="780" y="140" width="160" height="90" rx="10" fill="#fff" stroke="#b85c38" stroke-width="2"/><text x="860" y="178" font-size="20" text-anchor="middle" fill="#222">Agente</text>
+<text x="860" y="204" font-size="16" text-anchor="middle" fill="#222">solo lee</text>
+<path d="M722 185 L778 185" stroke="#7a3b1d" stroke-width="3"/>
+<text x="745" y="255" font-size="16" text-anchor="middle" fill="#7a3b1d">no puede probar nada nuevo</text>
+<rect x="40" y="310" width="920" height="200" rx="12" fill="#fff" stroke="#bbb" stroke-width="2"/>
+<text x="500" y="345" font-size="21" text-anchor="middle" fill="#222" font-weight="bold">Consecuencia central del modo offline</text>
+<text x="500" y="385" font-size="18" text-anchor="middle" fill="#222">Un par estado-acción que el lote nunca muestra no tiene evidencia.</text>
+<text x="500" y="415" font-size="18" text-anchor="middle" fill="#222">Si el algoritmo le asigna un valor por extrapolación, puede equivocarse</text>
+<text x="500" y="445" font-size="18" text-anchor="middle" fill="#222">en cualquier dirección, y el máximo sobre acciones elige el error más optimista.</text>
+<text x="500" y="485" font-size="18" text-anchor="middle" fill="#7a3b1d" font-weight="bold">Por eso importa la cobertura del lote, no solo su tamaño.</text>
+</svg>

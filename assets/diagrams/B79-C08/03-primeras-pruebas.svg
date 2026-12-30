@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>A qué brazo se aferra el agente voraz tras probar cada uno una vez</title>
+<desc>Tres cajas con la probabilidad exacta de que el agente voraz se quede con el brazo 0, el brazo 1 o el brazo 2 después de una prueba de cada brazo: 0,44, 0,35 y 0,21.</desc>
+<rect width="1000" height="560" fill="#fbf8f1"/>
+<text x="500" y="40" font-size="24" font-weight="bold" text-anchor="middle" fill="#2a2a2a">Tres pruebas deciden a qué brazo se aferra el voraz</text>
+<rect x="250" y="70" width="500" height="70" rx="10" fill="#fff" stroke="#999" stroke-width="2"/>
+<text x="500" y="100" font-size="18" text-anchor="middle" fill="#333">Se prueba una vez cada brazo (premio 0,3 · 0,5 · 0,6)</text>
+<text x="500" y="126" font-size="18" text-anchor="middle" fill="#333">y luego se repite el de mayor promedio</text>
+<line x1="500" y1="140" x2="170" y2="200" stroke="#777" stroke-width="2"/>
+<line x1="500" y1="140" x2="500" y2="200" stroke="#777" stroke-width="2"/>
+<line x1="500" y1="140" x2="830" y2="200" stroke="#777" stroke-width="2"/>
+<rect x="40" y="200" width="260" height="190" rx="12" fill="#f6e3dc" stroke="#b85c38" stroke-width="2"/>
+<text x="170" y="236" font-size="20" font-weight="bold" text-anchor="middle" fill="#7a3b1d">Brazo 0 (peor)</text>
+<text x="170" y="280" font-size="34" font-weight="bold" text-anchor="middle" fill="#7a3b1d">0,44</text>
+<text x="170" y="316" font-size="16" text-anchor="middle" fill="#7a3b1d">Gana si da premio (0,3)</text>
+<text x="170" y="340" font-size="16" text-anchor="middle" fill="#7a3b1d">o si los tres fallan (0,14)</text>
+<rect x="370" y="200" width="260" height="190" rx="12" fill="#efe6d2" stroke="#8a7a55" stroke-width="2"/>
+<text x="500" y="236" font-size="20" font-weight="bold" text-anchor="middle" fill="#5a4a22">Brazo 1 (medio)</text>
+<text x="500" y="280" font-size="34" font-weight="bold" text-anchor="middle" fill="#5a4a22">0,35</text>
+<text x="500" y="316" font-size="16" text-anchor="middle" fill="#5a4a22">El brazo 0 falla (0,7)</text>
+<text x="500" y="340" font-size="16" text-anchor="middle" fill="#5a4a22">y el brazo 1 acierta (0,5)</text>
+<rect x="700" y="200" width="260" height="190" rx="12" fill="#dcebe3" stroke="#3b7a5a" stroke-width="2"/>
+<text x="830" y="236" font-size="20" font-weight="bold" text-anchor="middle" fill="#1f4d36">Brazo 2 (mejor)</text>
+<text x="830" y="280" font-size="34" font-weight="bold" text-anchor="middle" fill="#1f4d36">0,21</text>
+<text x="830" y="316" font-size="16" text-anchor="middle" fill="#1f4d36">Fallan los brazos 0 y 1</text>
+<text x="830" y="340" font-size="16" text-anchor="middle" fill="#1f4d36">y acierta el 2: 0,7·0,5·0,6</text>
+<rect x="40" y="425" width="920" height="105" rx="12" fill="#fff" stroke="#bbb" stroke-width="2"/>
+<text x="500" y="460" font-size="18" text-anchor="middle" fill="#333">En empate de promedios gana el brazo de menor índice.</text>
+<text x="500" y="490" font-size="18" text-anchor="middle" fill="#333">Solo una de cada cinco veces el voraz arranca ya pegado al mejor brazo.</text>
+<text x="500" y="516" font-size="18" text-anchor="middle" fill="#333">Después puede corregirse, pero sin explorar a menudo no lo hace.</text>
+</svg>

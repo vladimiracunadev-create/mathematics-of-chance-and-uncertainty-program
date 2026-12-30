@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>El error de la evaluación iterativa cae en cada barrido</title>
+<desc>Gráfico con eje vertical logarítmico: el error máximo de la evaluación iterativa de avanzar siempre pasa de 8,13 en el barrido 1 a 0,315 en el 5, 2,55 por 10 a la menos 4 en el 10 y 3,76 por 10 a la menos 11 en el 20.</desc>
+<rect width="1000" height="560" fill="#fbf8f1"/>
+<text x="500" y="38" font-size="22" font-weight="bold" text-anchor="middle" fill="#2a2a2a">Aplicar la ecuación una y otra vez converge a la solución</text>
+<text x="500" y="64" font-size="16" text-anchor="middle" fill="#555">Error máximo respecto del valor exacto, en escala logarítmica</text>
+<line x1="96" y1="100" x2="900" y2="100" stroke="#ddd" stroke-width="1"/>
+<text x="90" y="105" font-size="15" text-anchor="end" fill="#444">10^1</text>
+<line x1="96" y1="155" x2="900" y2="155" stroke="#ddd" stroke-width="1"/>
+<text x="90" y="160" font-size="15" text-anchor="end" fill="#444">10^−1</text>
+<line x1="96" y1="210" x2="900" y2="210" stroke="#ddd" stroke-width="1"/>
+<text x="90" y="215" font-size="15" text-anchor="end" fill="#444">10^−3</text>
+<line x1="96" y1="265" x2="900" y2="265" stroke="#ddd" stroke-width="1"/>
+<text x="90" y="270" font-size="15" text-anchor="end" fill="#444">10^−5</text>
+<line x1="96" y1="320" x2="900" y2="320" stroke="#ddd" stroke-width="1"/>
+<text x="90" y="325" font-size="15" text-anchor="end" fill="#444">10^−7</text>
+<line x1="96" y1="375" x2="900" y2="375" stroke="#ddd" stroke-width="1"/>
+<text x="90" y="380" font-size="15" text-anchor="end" fill="#444">10^−9</text>
+<line x1="96" y1="430" x2="900" y2="430" stroke="#ddd" stroke-width="1"/>
+<text x="90" y="435" font-size="15" text-anchor="end" fill="#444">10^−11</text>
+<line x1="100" y1="100" x2="100" y2="430" stroke="#444" stroke-width="2"/>
+<line x1="100" y1="430" x2="900" y2="430" stroke="#444" stroke-width="2"/>
+<polyline points="100,102 142,104 184,114 268,141 479,226 900,414" fill="none" stroke="#3b7a5a" stroke-width="4"/>
+<circle cx="100" cy="102" r="7" fill="#3b7a5a"/>
+<circle cx="142" cy="104" r="7" fill="#3b7a5a"/>
+<circle cx="184" cy="114" r="7" fill="#3b7a5a"/>
+<circle cx="268" cy="141" r="7" fill="#3b7a5a"/>
+<circle cx="479" cy="226" r="7" fill="#3b7a5a"/>
+<circle cx="900" cy="414" r="7" fill="#3b7a5a"/>
+<text x="114" y="88" font-size="16" font-weight="bold" text-anchor="start" fill="#1f4d36">8,13</text>
+<text x="156" y="90" font-size="16" font-weight="bold" text-anchor="start" fill="#1f4d36">6,94</text>
+<text x="198" y="100" font-size="16" font-weight="bold" text-anchor="start" fill="#1f4d36">3,19</text>
+<text x="268" y="127" font-size="16" font-weight="bold" text-anchor="middle" fill="#1f4d36">0,315</text>
+<text x="479" y="212" font-size="16" font-weight="bold" text-anchor="middle" fill="#1f4d36">2,55 · 10^-4</text>
+<text x="890" y="400" font-size="16" font-weight="bold" text-anchor="end" fill="#1f4d36">3,76 · 10^-11</text>
+<text x="100" y="458" font-size="16" text-anchor="middle" fill="#333">1</text>
+<text x="268" y="458" font-size="16" text-anchor="middle" fill="#333">5</text>
+<text x="479" y="458" font-size="16" text-anchor="middle" fill="#333">10</text>
+<text x="689" y="458" font-size="16" text-anchor="middle" fill="#333">15</text>
+<text x="900" y="458" font-size="16" text-anchor="middle" fill="#333">20</text>
+<text x="500" y="486" font-size="17" text-anchor="middle" fill="#333">número de barridos</text>
+<text x="500" y="540" font-size="16" text-anchor="middle" fill="#555">Tras 20 barridos el error es menor que una milmillonésima: la ecuación se cumple en la práctica.</text>
+</svg>

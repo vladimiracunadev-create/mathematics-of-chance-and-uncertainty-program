@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>La regla de actualización del Q-learning con un ejemplo numérico</title>
+<desc>Esquema de la regla: el valor nuevo es el valor viejo más alfa por el error temporal, donde el objetivo es la recompensa más gamma por el mejor valor del estado siguiente. Ejemplo: valor viejo 7,0, recompensa menos 1, mejor valor siguiente 9,0, alfa 0,1, valor nuevo 7,01.</desc>
+<rect width="1000" height="560" fill="#fbf8f1"/>
+<text x="500" y="40" font-size="23" font-weight="bold" text-anchor="middle" fill="#2a2a2a">Cada paso corrige un poco el valor hacia lo que se acaba de observar</text>
+<rect x="40" y="80" width="920" height="90" rx="12" fill="#e3e6f3" stroke="#4a55a0" stroke-width="2"/>
+<text x="500" y="118" font-size="22" font-weight="bold" text-anchor="middle" fill="#2c3470">Q(s, a) ← Q(s, a) + α · [ r + γ · max Q(s', ·) − Q(s, a) ]</text>
+<text x="500" y="152" font-size="17" text-anchor="middle" fill="#2c3470">valor nuevo = valor viejo + tasa de aprendizaje × error temporal</text>
+<rect x="40" y="200" width="290" height="150" rx="12" fill="#efe6d2" stroke="#8a7a55" stroke-width="2"/>
+<text x="185" y="232" font-size="19" font-weight="bold" text-anchor="middle" fill="#5a4a22">Lo observado</text>
+<text x="185" y="266" font-size="17" text-anchor="middle" fill="#5a4a22">estado s1, acción avanzar</text>
+<text x="185" y="294" font-size="17" text-anchor="middle" fill="#5a4a22">recompensa r = -1</text>
+<text x="185" y="322" font-size="17" text-anchor="middle" fill="#5a4a22">siguiente estado: s2</text>
+<rect x="355" y="200" width="290" height="150" rx="12" fill="#dcebe3" stroke="#3b7a5a" stroke-width="2"/>
+<text x="500" y="232" font-size="19" font-weight="bold" text-anchor="middle" fill="#1f4d36">Lo que se creía</text>
+<text x="500" y="266" font-size="17" text-anchor="middle" fill="#1f4d36">Q(s1, avanzar) = 7,0</text>
+<text x="500" y="294" font-size="17" text-anchor="middle" fill="#1f4d36">mejor Q en s2 = 9,0</text>
+<text x="500" y="322" font-size="17" text-anchor="middle" fill="#1f4d36">γ = 0,9 y α = 0,1</text>
+<rect x="670" y="200" width="290" height="150" rx="12" fill="#f6e3dc" stroke="#b85c38" stroke-width="2"/>
+<text x="815" y="232" font-size="19" font-weight="bold" text-anchor="middle" fill="#7a3b1d">La corrección</text>
+<text x="815" y="266" font-size="17" text-anchor="middle" fill="#7a3b1d">objetivo = -1 + 0,9 · 9,0 = 7,1</text>
+<text x="815" y="294" font-size="17" text-anchor="middle" fill="#7a3b1d">error = 7,1 - 7,0 = 0,1</text>
+<text x="815" y="322" font-size="17" text-anchor="middle" fill="#7a3b1d">nuevo = 7,0 + 0,1 · 0,1 = 7,01</text>
+<line x1="330" y1="275" x2="350" y2="275" stroke="#555" stroke-width="3"/>
+<line x1="645" y1="275" x2="665" y2="275" stroke="#555" stroke-width="3"/>
+<rect x="40" y="390" width="920" height="130" rx="12" fill="#fff" stroke="#bbb" stroke-width="2"/>
+<text x="500" y="424" font-size="18" font-weight="bold" text-anchor="middle" fill="#333">Dos rasgos que lo distinguen</text>
+<text x="500" y="456" font-size="17" text-anchor="middle" fill="#333">No necesita conocer las probabilidades de transición: basta una muestra por paso.</text>
+<text x="500" y="486" font-size="17" text-anchor="middle" fill="#333">El máximo del objetivo apunta a la mejor acción, aunque el agente haya actuado de otro modo.</text>
+</svg>

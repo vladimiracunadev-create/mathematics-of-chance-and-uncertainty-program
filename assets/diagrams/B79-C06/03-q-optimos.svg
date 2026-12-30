@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Valores óptimos de cada acción en cada estado</title>
+<desc>Barras con Q estrella para cada pareja estado-acción de la cadena. En los tres estados la acción avanzar tiene el mayor valor: 5,043 en s0, 7,133 en s1 y 9,512 en s2.</desc>
+<rect width="1000" height="560" fill="#fbf8f1"/>
+<text x="500" y="38" font-size="22" font-weight="bold" text-anchor="middle" fill="#2a2a2a">La política óptima elige en cada estado la acción de mayor valor</text>
+<line x1="70" y1="440" x2="960" y2="440" stroke="#444" stroke-width="2"/>
+<rect x="90" y="309" width="74" height="131" fill="#3b7a5a"/>
+<text x="127" y="301" font-size="16" font-weight="bold" text-anchor="middle" fill="#333">5,043</text>
+<rect x="172" y="348" width="74" height="92" fill="#b8883a"/>
+<text x="209" y="340" font-size="16" font-weight="bold" text-anchor="middle" fill="#333">3,539</text>
+<text x="168" y="470" font-size="20" font-weight="bold" text-anchor="middle" fill="#333">estado s0</text>
+<rect x="294" y="255" width="74" height="185" fill="#3b7a5a"/>
+<text x="331" y="247" font-size="16" font-weight="bold" text-anchor="middle" fill="#333">7,133</text>
+<rect x="376" y="299" width="74" height="141" fill="#b8883a"/>
+<text x="413" y="291" font-size="16" font-weight="bold" text-anchor="middle" fill="#333">5,419</text>
+<rect x="458" y="343" width="74" height="97" fill="#b85c38"/>
+<text x="495" y="335" font-size="16" font-weight="bold" text-anchor="middle" fill="#333">3,727</text>
+<text x="413" y="470" font-size="20" font-weight="bold" text-anchor="middle" fill="#333">estado s1</text>
+<rect x="580" y="193" width="74" height="247" fill="#3b7a5a"/>
+<text x="617" y="185" font-size="16" font-weight="bold" text-anchor="middle" fill="#333">9,512</text>
+<rect x="662" y="243" width="74" height="197" fill="#b8883a"/>
+<text x="699" y="235" font-size="16" font-weight="bold" text-anchor="middle" fill="#333">7,561</text>
+<rect x="744" y="294" width="74" height="146" fill="#b85c38"/>
+<text x="781" y="286" font-size="16" font-weight="bold" text-anchor="middle" fill="#333">5,634</text>
+<text x="699" y="470" font-size="20" font-weight="bold" text-anchor="middle" fill="#333">estado s2</text>
+<rect x="250" y="500" width="22" height="22" fill="#3b7a5a"/><text x="280" y="518" font-size="17" fill="#333">avanzar</text>
+<rect x="400" y="500" width="22" height="22" fill="#b8883a"/><text x="430" y="518" font-size="17" fill="#333">esperar</text>
+<rect x="550" y="500" width="22" height="22" fill="#b85c38"/><text x="580" y="518" font-size="17" fill="#333">retroceder</text>
+<text x="500" y="70" font-size="16" text-anchor="middle" fill="#555">Q*(s, a) con γ = 0,9; el estado s0 no tiene la acción retroceder</text>
+</svg>

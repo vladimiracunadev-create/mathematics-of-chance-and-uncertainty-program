@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Barridos necesarios según gamma, con y sin meta</title>
+<desc>Barras en escala logarítmica con el número de barridos de iteración de valor hasta una tolerancia de una millonésima para gamma 0,5, 0,9, 0,95, 0,99 y 0,999. Con meta absorbente son entre 13 y 20; en la versión sin fin son 22, 138, 283, 1437 y 14425.</desc>
+<rect width="1000" height="560" fill="#fbf8f1"/>
+<text x="500" y="40" font-size="22" font-weight="bold" text-anchor="middle" fill="#2a2a2a">Cuántos barridos hacen falta según gamma (escala logarítmica)</text>
+<line x1="110" y1="440" x2="920" y2="440" stroke="#444" stroke-width="2"/>
+<line x1="110" y1="80" x2="110" y2="440" stroke="#444" stroke-width="2"/>
+<line x1="106" y1="440" x2="920" y2="440" stroke="#999" stroke-width="1"/>
+<text x="100" y="446" font-size="15" text-anchor="end" fill="#444">10</text>
+<line x1="106" y1="320" x2="920" y2="320" stroke="#ddd" stroke-width="1"/>
+<text x="100" y="326" font-size="15" text-anchor="end" fill="#444">100</text>
+<line x1="106" y1="200" x2="920" y2="200" stroke="#ddd" stroke-width="1"/>
+<text x="100" y="206" font-size="15" text-anchor="end" fill="#444">1.000</text>
+<line x1="106" y1="80" x2="920" y2="80" stroke="#ddd" stroke-width="1"/>
+<text x="100" y="86" font-size="15" text-anchor="end" fill="#444">10.000</text>
+<rect x="150" y="426" width="50" height="14" fill="#3b7a5a"/>
+<text x="175" y="418" font-size="16" font-weight="bold" text-anchor="middle" fill="#1f4d36">13</text>
+<rect x="205" y="399" width="50" height="41" fill="#b85c38"/>
+<text x="230" y="391" font-size="16" font-weight="bold" text-anchor="middle" fill="#7a3b1d">22</text>
+<rect x="310" y="407" width="50" height="33" fill="#3b7a5a"/>
+<text x="335" y="399" font-size="16" font-weight="bold" text-anchor="middle" fill="#1f4d36">19</text>
+<rect x="365" y="303" width="50" height="137" fill="#b85c38"/>
+<text x="390" y="295" font-size="16" font-weight="bold" text-anchor="middle" fill="#7a3b1d">138</text>
+<rect x="470" y="404" width="50" height="36" fill="#3b7a5a"/>
+<text x="495" y="396" font-size="16" font-weight="bold" text-anchor="middle" fill="#1f4d36">20</text>
+<rect x="525" y="266" width="50" height="174" fill="#b85c38"/>
+<text x="550" y="258" font-size="16" font-weight="bold" text-anchor="middle" fill="#7a3b1d">283</text>
+<rect x="630" y="416" width="50" height="24" fill="#3b7a5a"/>
+<text x="655" y="408" font-size="16" font-weight="bold" text-anchor="middle" fill="#1f4d36">16</text>
+<rect x="685" y="181" width="50" height="259" fill="#b85c38"/>
+<text x="710" y="173" font-size="16" font-weight="bold" text-anchor="middle" fill="#7a3b1d">1.437</text>
+<rect x="790" y="416" width="50" height="24" fill="#3b7a5a"/>
+<text x="815" y="408" font-size="16" font-weight="bold" text-anchor="middle" fill="#1f4d36">16</text>
+<rect x="845" y="61" width="50" height="379" fill="#b85c38"/>
+<text x="870" y="85" font-size="16" font-weight="bold" text-anchor="middle" fill="#fff">14.425</text>
+<text x="202" y="466" font-size="16" text-anchor="middle" fill="#333">γ = 0,5</text>
+<text x="362" y="466" font-size="16" text-anchor="middle" fill="#333">γ = 0,9</text>
+<text x="522" y="466" font-size="16" text-anchor="middle" fill="#333">γ = 0,95</text>
+<text x="682" y="466" font-size="16" text-anchor="middle" fill="#333">γ = 0,99</text>
+<text x="842" y="466" font-size="16" text-anchor="middle" fill="#333">γ = 0,999</text>
+<rect x="250" y="488" width="26" height="14" fill="#3b7a5a"/>
+<text x="286" y="500" font-size="16" fill="#333">con meta absorbente</text>
+<rect x="560" y="488" width="26" height="14" fill="#b85c38"/>
+<text x="596" y="500" font-size="16" fill="#333">sin fin (reinicia en la casilla 0)</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#555">Cuando el horizonte es largo, el descuento cercano a 1 multiplica el trabajo.</text>
+</svg>

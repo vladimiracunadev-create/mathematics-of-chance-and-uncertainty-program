@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Varianza del estimador de gradiente según la línea base</title>
+<desc>Barras con la varianza total exacta del estimador de gradiente en una máquina de tres brazos para líneas base 0, 0,30, 0,4167, 0,80 y 1,50: 0,2754, 0,1687, 0,1596, 0,2576 y 0,9420. La esperanza del gradiente es la misma en todos los casos.</desc>
+<rect width="1000" height="560" fill="#fbf8f1"/>
+<text x="500" y="40" font-size="22" font-weight="bold" text-anchor="middle" fill="#2a2a2a">La línea base no cambia la dirección media, solo el ruido</text>
+<line x1="110" y1="430" x2="920" y2="430" stroke="#444" stroke-width="2"/>
+<line x1="110" y1="80" x2="110" y2="430" stroke="#444" stroke-width="2"/>
+<text x="100" y="436" font-size="15" text-anchor="end" fill="#444">0</text>
+<line x1="106" y1="255" x2="920" y2="255" stroke="#ddd" stroke-width="1"/>
+<text x="100" y="261" font-size="15" text-anchor="end" fill="#444">0,5</text>
+<line x1="106" y1="80" x2="920" y2="80" stroke="#ddd" stroke-width="1"/>
+<text x="100" y="86" font-size="15" text-anchor="end" fill="#444">1,0</text>
+<text x="40" y="255" font-size="16" fill="#555" transform="rotate(-90 40 255)" text-anchor="middle">varianza total</text>
+<rect x="150" y="334" width="110" height="96" fill="#2f5f9e"/>
+<text x="205" y="326" font-size="17" font-weight="bold" text-anchor="middle" fill="#333">0,2754</text>
+<text x="205" y="456" font-size="16" text-anchor="middle" fill="#333">b = 0</text>
+<rect x="305" y="371" width="110" height="59" fill="#2f5f9e"/>
+<text x="360" y="363" font-size="17" font-weight="bold" text-anchor="middle" fill="#333">0,1687</text>
+<text x="360" y="456" font-size="16" text-anchor="middle" fill="#333">b = 0,30</text>
+<rect x="460" y="374" width="110" height="56" fill="#3b7a5a"/>
+<text x="515" y="366" font-size="17" font-weight="bold" text-anchor="middle" fill="#333">0,1596</text>
+<text x="515" y="456" font-size="16" text-anchor="middle" fill="#333">b = 0,4167</text>
+<rect x="615" y="340" width="110" height="90" fill="#2f5f9e"/>
+<text x="670" y="332" font-size="17" font-weight="bold" text-anchor="middle" fill="#333">0,2576</text>
+<text x="670" y="456" font-size="16" text-anchor="middle" fill="#333">b = 0,80</text>
+<rect x="770" y="100" width="110" height="330" fill="#2f5f9e"/>
+<text x="825" y="92" font-size="17" font-weight="bold" text-anchor="middle" fill="#333">0,9420</text>
+<text x="825" y="456" font-size="16" text-anchor="middle" fill="#333">b = 1,50</text>
+<text x="500" y="495" font-size="16" text-anchor="middle" fill="#555">Esperanza del gradiente en todos los casos: (−0,0389; +0,0278; +0,0111).</text>
+<text x="500" y="525" font-size="16" text-anchor="middle" fill="#555">La barra verde usa el valor de la política (0,4167) como línea base: 42 % menos varianza que sin línea base.</text>
+</svg>

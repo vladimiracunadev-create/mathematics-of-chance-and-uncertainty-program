@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Valor de la política aprendida según el paso de aprendizaje</title>
+<desc>Valor medio de la política tras 3000 episodios de REINFORCE con línea base para cuatro pasos de aprendizaje, con el mínimo y el máximo de 20 corridas. Con 0,001 la media es 4,5114; con 0,01, 4,8078; con 0,1, 4,8658; con 0,5, 4,6193 y un mínimo de 3,4565. El óptimo es 4,8693.</desc>
+<rect width="1000" height="560" fill="#fbf8f1"/>
+<text x="500" y="40" font-size="22" font-weight="bold" text-anchor="middle" fill="#2a2a2a">El paso de aprendizaje decide si la política llega o se desboca</text>
+<line x1="110" y1="430" x2="920" y2="430" stroke="#444" stroke-width="2"/>
+<line x1="110" y1="80" x2="110" y2="430" stroke="#444" stroke-width="2"/>
+<line x1="106" y1="430" x2="920" y2="430" stroke="#ddd" stroke-width="1"/>
+<text x="100" y="435" font-size="15" text-anchor="end" fill="#444">3,0</text>
+<line x1="106" y1="255" x2="920" y2="255" stroke="#ddd" stroke-width="1"/>
+<text x="100" y="260" font-size="15" text-anchor="end" fill="#444">4,0</text>
+<line x1="106" y1="80" x2="920" y2="80" stroke="#ddd" stroke-width="1"/>
+<text x="100" y="85" font-size="15" text-anchor="end" fill="#444">5,0</text>
+<text x="40" y="255" font-size="16" fill="#555" transform="rotate(-90 40 255)" text-anchor="middle">valor J de la política</text>
+<rect x="170" y="166" width="110" height="264" fill="#2f5f9e"/>
+<line x1="225" y1="177" x2="225" y2="155" stroke="#2a2a2a" stroke-width="3"/>
+<line x1="210" y1="177" x2="240" y2="177" stroke="#2a2a2a" stroke-width="3"/>
+<line x1="210" y1="155" x2="240" y2="155" stroke="#2a2a2a" stroke-width="3"/>
+<text x="225" y="196" font-size="17" font-weight="bold" text-anchor="middle" fill="#fff">4,5114</text>
+<text x="225" y="456" font-size="16" text-anchor="middle" fill="#333">α = 0,001</text>
+<rect x="355" y="114" width="110" height="316" fill="#2f5f9e"/>
+<line x1="410" y1="144" x2="410" y2="108" stroke="#2a2a2a" stroke-width="3"/>
+<line x1="395" y1="144" x2="425" y2="144" stroke="#2a2a2a" stroke-width="3"/>
+<line x1="395" y1="108" x2="425" y2="108" stroke="#2a2a2a" stroke-width="3"/>
+<text x="410" y="144" font-size="17" font-weight="bold" text-anchor="middle" fill="#fff">4,8078</text>
+<text x="410" y="456" font-size="16" text-anchor="middle" fill="#333">α = 0,01</text>
+<rect x="540" y="103" width="110" height="327" fill="#2f5f9e"/>
+<line x1="595" y1="106" x2="595" y2="103" stroke="#2a2a2a" stroke-width="3"/>
+<line x1="580" y1="106" x2="610" y2="106" stroke="#2a2a2a" stroke-width="3"/>
+<line x1="580" y1="103" x2="610" y2="103" stroke="#2a2a2a" stroke-width="3"/>
+<text x="595" y="133" font-size="17" font-weight="bold" text-anchor="middle" fill="#fff">4,8658</text>
+<text x="595" y="456" font-size="16" text-anchor="middle" fill="#333">α = 0,1</text>
+<rect x="725" y="147" width="110" height="283" fill="#2f5f9e"/>
+<line x1="780" y1="350" x2="780" y2="103" stroke="#2a2a2a" stroke-width="3"/>
+<line x1="765" y1="350" x2="795" y2="350" stroke="#2a2a2a" stroke-width="3"/>
+<line x1="765" y1="103" x2="795" y2="103" stroke="#2a2a2a" stroke-width="3"/>
+<text x="780" y="177" font-size="17" font-weight="bold" text-anchor="middle" fill="#fff">4,6193</text>
+<text x="780" y="456" font-size="16" text-anchor="middle" fill="#333">α = 0,5</text>
+<line x1="110" y1="103" x2="920" y2="103" stroke="#b85c38" stroke-width="2" stroke-dasharray="8 5"/>
+<text x="915" y="95" font-size="15" text-anchor="end" fill="#7a3b1d">óptimo determinista: 4,8693</text>
+<text x="500" y="500" font-size="16" text-anchor="middle" fill="#555">Barra: media de 20 corridas. Línea negra: de la peor a la mejor corrida.</text>
+<text x="500" y="528" font-size="16" text-anchor="middle" fill="#555">Con α = 0,5 alguna corrida cae a 3,4565: un paso grande puede fijar mal la política.</text>
+</svg>

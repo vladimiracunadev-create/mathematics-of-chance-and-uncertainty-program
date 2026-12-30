@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Error de la iteración de valor frente a la cota geométrica</title>
+<desc>Gráfico en escala logarítmica del error en norma del máximo de la iteración de valor del taller en seis iteraciones, siempre por debajo de la cota gamma elevado a k por el error inicial.</desc>
+<rect width="1000" height="560" fill="#fbf8f1"/>
+<text x="500" y="38" font-size="24" font-weight="bold" text-anchor="middle" fill="#2a2a2a">El error baja al menos como 0,9 elevado a k</text>
+<line x1="100" y1="440" x2="940" y2="440" stroke="#ddd" stroke-width="1"/>
+<text x="90" y="446" font-size="16" text-anchor="end" fill="#555">0,1</text>
+<line x1="100" y1="318" x2="940" y2="318" stroke="#ddd" stroke-width="1"/>
+<text x="90" y="324" font-size="16" text-anchor="end" fill="#555">1</text>
+<line x1="100" y1="196" x2="940" y2="196" stroke="#ddd" stroke-width="1"/>
+<text x="90" y="202" font-size="16" text-anchor="end" fill="#555">10</text>
+<text x="30" y="250" font-size="16" fill="#555" transform="rotate(-90 40 250)">error (escala logarítmica)</text>
+<text x="140" y="470" font-size="17" text-anchor="middle" fill="#333">k = 1</text>
+<text x="290" y="470" font-size="17" text-anchor="middle" fill="#333">k = 2</text>
+<text x="440" y="470" font-size="17" text-anchor="middle" fill="#333">k = 5</text>
+<text x="590" y="470" font-size="17" text-anchor="middle" fill="#333">k = 10</text>
+<text x="740" y="470" font-size="17" text-anchor="middle" fill="#333">k = 20</text>
+<text x="890" y="470" font-size="17" text-anchor="middle" fill="#333">k = 50</text>
+<polyline points="140,134 290,140 440,157 590,185 740,241 890,408" fill="none" stroke="#b85c38" stroke-width="3" stroke-dasharray="9 6"/>
+<polyline points="140,137 290,144 440,162 590,190 740,246 890,414" fill="none" stroke="#3b7a5a" stroke-width="3" />
+<circle cx="140" cy="137" r="7" fill="#3b7a5a"/>
+<text x="150" y="163" font-size="15" fill="#1f4d36">30,138</text>
+<circle cx="290" cy="144" r="7" fill="#3b7a5a"/>
+<text x="300" y="170" font-size="15" fill="#1f4d36">26,178</text>
+<circle cx="440" cy="162" r="7" fill="#3b7a5a"/>
+<text x="450" y="188" font-size="15" fill="#1f4d36">18,853</text>
+<circle cx="590" cy="190" r="7" fill="#3b7a5a"/>
+<text x="600" y="216" font-size="15" fill="#1f4d36">11,132</text>
+<circle cx="740" cy="246" r="7" fill="#3b7a5a"/>
+<text x="750" y="272" font-size="15" fill="#1f4d36">3,881</text>
+<circle cx="890" cy="414" r="7" fill="#3b7a5a"/>
+<text x="900" y="440" font-size="15" fill="#1f4d36">0,165</text>
+<line x1="560" y1="80" x2="610" y2="80" stroke="#3b7a5a" stroke-width="3"/>
+<text x="620" y="86" font-size="17" fill="#333">error real</text>
+<line x1="740" y1="80" x2="790" y2="80" stroke="#b85c38" stroke-width="3" stroke-dasharray="9 6"/>
+<text x="800" y="86" font-size="17" fill="#333">cota 0,9^k · error inicial</text>
+<text x="500" y="510" font-size="17" text-anchor="middle" fill="#333">Error inicial 35,138 en norma del máximo. A los 50 pasos el error es 0,1645 y la cota 0,1811.</text>
+</svg>

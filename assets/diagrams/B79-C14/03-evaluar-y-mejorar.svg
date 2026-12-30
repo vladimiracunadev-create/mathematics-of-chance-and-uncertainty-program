@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Evaluar y mejorar, ronda por ronda, desde esperar siempre</title>
+<desc>Cuatro filas, una por ronda: la política de cada ronda en los estados s0, s1 y s2 y su valor exacto. El avance de la mejora llega primero a s2, luego a s1 y por último a s0, hasta llegar a avanzar siempre.</desc>
+<rect width="1000" height="560" fill="#fbf8f1"/>
+<text x="500" y="38" font-size="24" font-weight="bold" text-anchor="middle" fill="#2a2a2a">Evaluar, mejorar, evaluar: la mejora viaja hacia atrás</text>
+<text x="80" y="88" font-size="17" font-weight="bold" text-anchor="middle" fill="#333">Ronda</text>
+<text x="260" y="88" font-size="19" font-weight="bold" text-anchor="middle" fill="#333">s0: política · valor</text>
+<text x="480" y="88" font-size="19" font-weight="bold" text-anchor="middle" fill="#333">s1: política · valor</text>
+<text x="700" y="88" font-size="19" font-weight="bold" text-anchor="middle" fill="#333">s2: política · valor</text>
+<text x="80" y="153" font-size="22" font-weight="bold" text-anchor="middle" fill="#333">1</text>
+<rect x="160" y="105" width="200" height="76" rx="8" fill="#f6e3dc" stroke="#b85c38" stroke-width="2"/>
+<text x="260" y="137" font-size="19" font-weight="bold" text-anchor="middle" fill="#333">esperar</text>
+<text x="260" y="165" font-size="19" text-anchor="middle" fill="#333">v = −10</text>
+<rect x="380" y="105" width="200" height="76" rx="8" fill="#f6e3dc" stroke="#b85c38" stroke-width="2"/>
+<text x="480" y="137" font-size="19" font-weight="bold" text-anchor="middle" fill="#333">esperar</text>
+<text x="480" y="165" font-size="19" text-anchor="middle" fill="#333">v = −10</text>
+<rect x="600" y="105" width="200" height="76" rx="8" fill="#f6e3dc" stroke="#b85c38" stroke-width="2"/>
+<text x="700" y="137" font-size="19" font-weight="bold" text-anchor="middle" fill="#333">esperar</text>
+<text x="700" y="165" font-size="19" text-anchor="middle" fill="#333">v = −10</text>
+<text x="80" y="245" font-size="22" font-weight="bold" text-anchor="middle" fill="#333">2</text>
+<rect x="160" y="197" width="200" height="76" rx="8" fill="#f6e3dc" stroke="#b85c38" stroke-width="2"/>
+<text x="260" y="229" font-size="19" font-weight="bold" text-anchor="middle" fill="#333">esperar</text>
+<text x="260" y="257" font-size="19" text-anchor="middle" fill="#333">v = −10</text>
+<rect x="380" y="197" width="200" height="76" rx="8" fill="#f6e3dc" stroke="#b85c38" stroke-width="2"/>
+<text x="480" y="229" font-size="19" font-weight="bold" text-anchor="middle" fill="#333">esperar</text>
+<text x="480" y="257" font-size="19" text-anchor="middle" fill="#333">v = −10</text>
+<rect x="600" y="197" width="200" height="76" rx="8" fill="#dcebe3" stroke="#3b7a5a" stroke-width="2"/>
+<text x="700" y="229" font-size="19" font-weight="bold" text-anchor="middle" fill="#333">avanzar</text>
+<text x="700" y="257" font-size="19" text-anchor="middle" fill="#333">v = 9,512</text>
+<text x="80" y="337" font-size="22" font-weight="bold" text-anchor="middle" fill="#333">3</text>
+<rect x="160" y="289" width="200" height="76" rx="8" fill="#f6e3dc" stroke="#b85c38" stroke-width="2"/>
+<text x="260" y="321" font-size="19" font-weight="bold" text-anchor="middle" fill="#333">esperar</text>
+<text x="260" y="349" font-size="19" text-anchor="middle" fill="#333">v = −10</text>
+<rect x="380" y="289" width="200" height="76" rx="8" fill="#dcebe3" stroke="#3b7a5a" stroke-width="2"/>
+<text x="480" y="321" font-size="19" font-weight="bold" text-anchor="middle" fill="#333">avanzar</text>
+<text x="480" y="349" font-size="19" text-anchor="middle" fill="#333">v = 7,133</text>
+<rect x="600" y="289" width="200" height="76" rx="8" fill="#dcebe3" stroke="#3b7a5a" stroke-width="2"/>
+<text x="700" y="321" font-size="19" font-weight="bold" text-anchor="middle" fill="#333">avanzar</text>
+<text x="700" y="349" font-size="19" text-anchor="middle" fill="#333">v = 9,512</text>
+<text x="80" y="429" font-size="22" font-weight="bold" text-anchor="middle" fill="#333">4</text>
+<rect x="160" y="381" width="200" height="76" rx="8" fill="#dcebe3" stroke="#3b7a5a" stroke-width="2"/>
+<text x="260" y="413" font-size="19" font-weight="bold" text-anchor="middle" fill="#333">avanzar</text>
+<text x="260" y="441" font-size="19" text-anchor="middle" fill="#333">v = 5,043</text>
+<rect x="380" y="381" width="200" height="76" rx="8" fill="#dcebe3" stroke="#3b7a5a" stroke-width="2"/>
+<text x="480" y="413" font-size="19" font-weight="bold" text-anchor="middle" fill="#333">avanzar</text>
+<text x="480" y="441" font-size="19" text-anchor="middle" fill="#333">v = 7,133</text>
+<rect x="600" y="381" width="200" height="76" rx="8" fill="#dcebe3" stroke="#3b7a5a" stroke-width="2"/>
+<text x="700" y="413" font-size="19" font-weight="bold" text-anchor="middle" fill="#333">avanzar</text>
+<text x="700" y="441" font-size="19" text-anchor="middle" fill="#333">v = 9,512</text>
+<text x="500" y="500" font-size="17" text-anchor="middle" fill="#333">Cada ronda evalúa con el sistema lineal y mejora eligiendo la acción de mayor valor de un paso.</text>
+<text x="500" y="528" font-size="17" text-anchor="middle" fill="#333">Tras la ronda 4 la mejora ya no cambia la política: es la óptima de la cadena.</text>
+</svg>
