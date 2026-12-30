@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Probabilidad de que exista una copia según cuánto tarda el borrado</title>
+<desc>Tres barras verticales: si una publicación se borra a los 10 minutos, la probabilidad de que alguien haya guardado una copia es 0,455; a los 60 minutos, 0,974; a los 240 minutos, prácticamente 1. Se supone que se ven 3 veces por minuto y que cada vista guarda copia con probabilidad 0,02.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Borrar después no deshace lo que ya se vio</text>
+<text x="500" y="64" font-size="16" text-anchor="middle" fill="#334155">Supuesto: 3 vistas por minuto; cada vista guarda una copia con probabilidad 0,02</text>
+<g font-size="16" fill="#0f172a">
+<line x1="120" y1="440" x2="900" y2="440" stroke="#475569" stroke-width="2"/>
+<line x1="120" y1="100" x2="120" y2="440" stroke="#475569" stroke-width="2"/>
+<rect x="190" y="285" width="150" height="155" fill="#d97706"/>
+<text x="265" y="275" text-anchor="middle" font-weight="bold">0,455</text>
+<text x="265" y="468" text-anchor="middle">Borrada a los 10 min</text>
+<text x="265" y="490" text-anchor="middle">(30 vistas)</text>
+<rect x="425" y="109" width="150" height="331" fill="#dc2626"/>
+<text x="500" y="99" text-anchor="middle" font-weight="bold">0,974</text>
+<text x="500" y="468" text-anchor="middle">Borrada a los 60 min</text>
+<text x="500" y="490" text-anchor="middle">(180 vistas)</text>
+<rect x="660" y="100" width="150" height="340" fill="#991b1b"/>
+<text x="735" y="90" text-anchor="middle" font-weight="bold">≈ 1</text>
+<text x="735" y="468" text-anchor="middle">Borrada a los 240 min</text>
+<text x="735" y="490" text-anchor="middle">(720 vistas)</text>
+<text x="500" y="530" text-anchor="middle">Escala: probabilidad 1,00 equivale a 340 píxeles de altura.</text>
+</g>
+</svg>

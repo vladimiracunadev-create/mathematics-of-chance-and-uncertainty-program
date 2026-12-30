@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cómo elegir la fuente de datos de un proyecto</title>
+<desc>Árbol de decisión de arriba abajo. Primero se pregunta si basta con datos sintéticos; si sí, se generan con semilla. Si no, se pregunta si existe un conjunto público con licencia y sin personas; si sí, se cita y se resguarda su huella. Si no, el proyecto se detiene y se redefine la pregunta.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="44" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Orden de preferencia para obtener datos</text>
+<rect x="330" y="70" width="340" height="64" rx="10" fill="#dbeafe" stroke="#1e40af" stroke-width="2"/>
+<text x="500" y="98" font-size="18" text-anchor="middle" fill="#1e3a8a" font-weight="bold">¿Responde la pregunta un dato</text>
+<text x="500" y="122" font-size="18" text-anchor="middle" fill="#1e3a8a" font-weight="bold">sintético que yo genero?</text>
+<path d="M330 102 H210 V190" stroke="#334155" stroke-width="3" fill="none"/>
+<path d="M202 180 L210 192 L218 180" stroke="#334155" stroke-width="3" fill="none"/>
+<text x="260" y="94" font-size="18" fill="#166534" font-weight="bold">Sí</text>
+<rect x="60" y="195" width="300" height="110" rx="10" fill="#dcfce7" stroke="#166534" stroke-width="2"/>
+<text x="210" y="228" font-size="18" text-anchor="middle" fill="#14532d" font-weight="bold">Generar con semilla fija</text>
+<text x="210" y="256" font-size="16" text-anchor="middle" fill="#14532d">Guardar semilla, versión del código</text>
+<text x="210" y="280" font-size="16" text-anchor="middle" fill="#14532d">y huella del resultado</text>
+<path d="M500 134 V330" stroke="#334155" stroke-width="3" fill="none"/>
+<path d="M492 320 L500 332 L508 320" stroke="#334155" stroke-width="3" fill="none"/>
+<text x="514" y="240" font-size="18" fill="#b45309" font-weight="bold">No</text>
+<rect x="330" y="335" width="340" height="64" rx="10" fill="#fef3c7" stroke="#92400e" stroke-width="2"/>
+<text x="500" y="363" font-size="18" text-anchor="middle" fill="#78350f" font-weight="bold">¿Hay un conjunto público con</text>
+<text x="500" y="387" font-size="18" text-anchor="middle" fill="#78350f" font-weight="bold">licencia y sin datos personales?</text>
+<path d="M670 367 H790 V420" stroke="#334155" stroke-width="3" fill="none"/>
+<path d="M782 410 L790 422 L798 410" stroke="#334155" stroke-width="3" fill="none"/>
+<text x="700" y="358" font-size="18" fill="#166534" font-weight="bold">Sí</text>
+<rect x="640" y="425" width="320" height="110" rx="10" fill="#dcfce7" stroke="#166534" stroke-width="2"/>
+<text x="800" y="458" font-size="18" text-anchor="middle" fill="#14532d" font-weight="bold">Citar y resguardar</text>
+<text x="800" y="486" font-size="16" text-anchor="middle" fill="#14532d">Fuente, fecha de consulta, licencia</text>
+<text x="800" y="510" font-size="16" text-anchor="middle" fill="#14532d">y huella de la copia usada</text>
+<path d="M500 399 V425" stroke="#334155" stroke-width="3" fill="none"/>
+<path d="M492 415 L500 427 L508 415" stroke="#334155" stroke-width="3" fill="none"/>
+<text x="514" y="418" font-size="18" fill="#b45309" font-weight="bold">No</text>
+<rect x="330" y="430" width="270" height="105" rx="10" fill="#fee2e2" stroke="#991b1b" stroke-width="2"/>
+<text x="465" y="464" font-size="18" text-anchor="middle" fill="#7f1d1d" font-weight="bold">Detenerse</text>
+<text x="465" y="492" font-size="16" text-anchor="middle" fill="#7f1d1d">Redefinir la pregunta;</text>
+<text x="465" y="516" font-size="16" text-anchor="middle" fill="#7f1d1d">nunca raspar ni inventar</text>
+</svg>

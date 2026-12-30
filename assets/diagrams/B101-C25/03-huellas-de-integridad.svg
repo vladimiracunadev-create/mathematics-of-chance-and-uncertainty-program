@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Huellas SHA-256 para comprobar que una copia no cambió</title>
+<desc>Tres documentos de texto ficticio con sus huellas SHA-256 abreviadas a 16 caracteres hexadecimales. El original y la copia fiel tienen la misma huella ec81e8e0503d0821. La copia alterada, en la que cambió un solo dígito, tiene una huella distinta, 9a6dfb03491126c4.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Un cambio de un dígito cambia toda la huella</text>
+<text x="500" y="68" font-size="16" text-anchor="middle" fill="#334155">Huellas SHA-256 de un acta ficticia, mostradas con sus primeros 16 caracteres</text>
+<g font-size="16" fill="#0f172a">
+<rect x="30" y="100" width="290" height="230" rx="10" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+<text x="175" y="132" font-size="20" text-anchor="middle" font-weight="bold">Original</text>
+<text x="50" y="170">Acta ficticia: el boleto</text>
+<text x="50" y="194">000000000000 fue guardado</text>
+<text x="50" y="218">el día 1.</text>
+<text x="50" y="268" font-weight="bold">Huella:</text>
+<text x="50" y="296" font-family="monospace" font-size="16">ec81e8e0503d0821</text>
+<rect x="355" y="100" width="290" height="230" rx="10" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="500" y="132" font-size="20" text-anchor="middle" font-weight="bold">Copia fiel</text>
+<text x="375" y="170">Acta ficticia: el boleto</text>
+<text x="375" y="194">000000000000 fue guardado</text>
+<text x="375" y="218">el día 1.</text>
+<text x="375" y="268" font-weight="bold">Huella:</text>
+<text x="375" y="296" font-family="monospace" font-size="16">ec81e8e0503d0821</text>
+<rect x="680" y="100" width="290" height="230" rx="10" fill="#fee2e2" stroke="#991b1b" stroke-width="2"/>
+<text x="825" y="132" font-size="20" text-anchor="middle" font-weight="bold">Copia alterada</text>
+<text x="700" y="170">Acta ficticia: el boleto</text>
+<text x="700" y="194">000000000001 fue guardado</text>
+<text x="700" y="218">el día 1.</text>
+<text x="700" y="268" font-weight="bold">Huella:</text>
+<text x="700" y="296" font-family="monospace" font-size="16">9a6dfb03491126c4</text>
+</g>
+<text x="337" y="226" font-size="28" text-anchor="middle" fill="#166534" font-weight="bold">=</text>
+<text x="662" y="226" font-size="28" text-anchor="middle" fill="#991b1b" font-weight="bold">≠</text>
+<rect x="40" y="370" width="920" height="160" rx="8" fill="#e0f2fe" stroke="#075985" stroke-width="1.5"/>
+<g font-size="16" fill="#0f172a">
+<text x="60" y="402">La huella no dice quién escribió el documento ni si su contenido es verdadero.</text>
+<text x="60" y="430">Solo permite comprobar que dos archivos son idénticos byte a byte.</text>
+<text x="60" y="458">Se guarda la huella aparte y se recalcula al abrir una copia guardada: si coincide,</text>
+<text x="60" y="486">la copia no cambió desde que se calculó la huella.</text>
+<text x="60" y="514">Una huella nunca incluye datos sensibles que el propio documento no contenga.</text>
+</g>
+</svg>

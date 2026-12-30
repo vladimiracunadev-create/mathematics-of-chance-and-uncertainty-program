@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Árbol de obligaciones según residencia y fuente</title>
+<desc>Árbol de dos preguntas: si la persona es residente y si la renta tiene fuente extranjera. Residente con fuente extranjera: declarar la renta extranjera y documentar el impuesto pagado afuera. Residente con fuente local: régimen del premio nacional. No residente con fuente extranjera: sin obligación local en el modelo. No residente con fuente local: evaluar tributación por fuente.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Dos preguntas, cuatro ramas (modelo hipotético)</text>
+<rect x="350" y="65" width="300" height="60" rx="8" fill="#e0e7ff" stroke="#3730a3" stroke-width="2"/>
+<text x="500" y="102" font-size="19" text-anchor="middle" fill="#1e1b4b">¿Es residente?</text>
+<line x1="450" y1="125" x2="250" y2="190" stroke="#475569" stroke-width="3"/>
+<line x1="550" y1="125" x2="750" y2="190" stroke="#475569" stroke-width="3"/>
+<text x="330" y="150" font-size="18" fill="#0f172a" font-weight="bold">sí</text>
+<text x="660" y="150" font-size="18" fill="#0f172a" font-weight="bold">no</text>
+<rect x="100" y="190" width="300" height="60" rx="8" fill="#fef3c7" stroke="#92400e" stroke-width="2"/>
+<text x="250" y="227" font-size="18" text-anchor="middle" fill="#78350f">¿Fuente extranjera?</text>
+<rect x="600" y="190" width="300" height="60" rx="8" fill="#fef3c7" stroke="#92400e" stroke-width="2"/>
+<text x="750" y="227" font-size="18" text-anchor="middle" fill="#78350f">¿Fuente extranjera?</text>
+<line x1="200" y1="250" x2="130" y2="310" stroke="#475569" stroke-width="3"/>
+<line x1="300" y1="250" x2="370" y2="310" stroke="#475569" stroke-width="3"/>
+<line x1="700" y1="250" x2="630" y2="310" stroke="#475569" stroke-width="3"/>
+<line x1="800" y1="250" x2="870" y2="310" stroke="#475569" stroke-width="3"/>
+<rect x="20" y="310" width="230" height="190" rx="8" fill="#dcfce7" stroke="#166534" stroke-width="2"/>
+<text x="135" y="345" font-size="17" text-anchor="middle" fill="#14532d" font-weight="bold">Sí y sí</text>
+<text x="135" y="380" font-size="16" text-anchor="middle" fill="#14532d">declarar la renta</text>
+<text x="135" y="403" font-size="16" text-anchor="middle" fill="#14532d">extranjera y</text>
+<text x="135" y="426" font-size="16" text-anchor="middle" fill="#14532d">documentar el</text>
+<text x="135" y="449" font-size="16" text-anchor="middle" fill="#14532d">impuesto pagado afuera</text>
+<rect x="260" y="310" width="230" height="190" rx="8" fill="#dbeafe" stroke="#1e40af" stroke-width="2"/>
+<text x="375" y="345" font-size="17" text-anchor="middle" fill="#1e3a8a" font-weight="bold">Sí y no</text>
+<text x="375" y="385" font-size="16" text-anchor="middle" fill="#1e3a8a">régimen del premio</text>
+<text x="375" y="408" font-size="16" text-anchor="middle" fill="#1e3a8a">nacional según su</text>
+<text x="375" y="431" font-size="16" text-anchor="middle" fill="#1e3a8a">tipo (clases previas)</text>
+<rect x="510" y="310" width="230" height="190" rx="8" fill="#ede9fe" stroke="#5b21b6" stroke-width="2"/>
+<text x="625" y="345" font-size="17" text-anchor="middle" fill="#4c1d95" font-weight="bold">No y sí</text>
+<text x="625" y="385" font-size="16" text-anchor="middle" fill="#4c1d95">sin obligación local</text>
+<text x="625" y="408" font-size="16" text-anchor="middle" fill="#4c1d95">por esta renta</text>
+<text x="625" y="431" font-size="16" text-anchor="middle" fill="#4c1d95">(supuesto a verificar)</text>
+<rect x="750" y="310" width="230" height="190" rx="8" fill="#fee2e2" stroke="#991b1b" stroke-width="2"/>
+<text x="865" y="345" font-size="17" text-anchor="middle" fill="#7f1d1d" font-weight="bold">No y no</text>
+<text x="865" y="385" font-size="16" text-anchor="middle" fill="#7f1d1d">evaluar tributación</text>
+<text x="865" y="408" font-size="16" text-anchor="middle" fill="#7f1d1d">por fuente local</text>
+<text x="500" y="535" font-size="17" text-anchor="middle" fill="#334155">Ninguna rama es una norma real: cada una debe confirmarse en la fuente primaria</text>
+</svg>

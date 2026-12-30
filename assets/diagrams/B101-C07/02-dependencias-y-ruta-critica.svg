@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Dependencias entre las tareas y ruta crítica</title>
+<desc>Diagrama de ocho tareas con sus dependencias. Verificar el resultado precede a fotografiar el boleto, anotar plazos y abrir el registro. Fotografiar precede a guardar el original y a la copia cifrada. Guardar y anotar plazos preceden a avisar a una persona. Avisar, la copia y el registro preceden a revisar la lista y dormir. La ruta crítica pasa por verificar, fotografiar, guardar, avisar y dormir: 570 minutos en total.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Qué va antes de qué</text>
+<text x="500" y="64" font-size="16" text-anchor="middle" fill="#475569">Ruta crítica en azul: 30 + 20 + 10 + 30 + 480 = 570 minutos; el resto va en paralelo</text>
+<path d="M180,250 L250,125" stroke="#1d4ed8" stroke-width="3" fill="none"/>
+<path d="M180,250 L250,250" stroke="#475569" stroke-width="2" fill="none"/>
+<path d="M180,250 L250,445" stroke="#475569" stroke-width="2" fill="none"/>
+<path d="M400,125 L470,125" stroke="#1d4ed8" stroke-width="3" fill="none"/>
+<path d="M400,125 L470,315" stroke="#475569" stroke-width="2" fill="none"/>
+<path d="M620,125 L690,230" stroke="#1d4ed8" stroke-width="3" fill="none"/>
+<path d="M400,250 L690,250" stroke="#475569" stroke-width="2" fill="none"/>
+<path d="M820,230 L850,230" stroke="#1d4ed8" stroke-width="3" fill="none"/>
+<path d="M620,315 L880,315 L880,265" stroke="#475569" stroke-width="2" fill="none"/>
+<path d="M400,445 L930,445 L930,265" stroke="#475569" stroke-width="2" fill="none"/>
+<rect x="30" y="215" width="150" height="70" rx="8" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="3"/>
+<text x="105" y="245" font-size="16" text-anchor="middle" fill="#0f172a">Verificar</text>
+<text x="105" y="267" font-size="15" text-anchor="middle" fill="#0f172a">0-30 min</text>
+<rect x="250" y="90" width="150" height="70" rx="8" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="3"/>
+<text x="325" y="120" font-size="16" text-anchor="middle" fill="#0f172a">Fotografiar</text>
+<text x="325" y="142" font-size="15" text-anchor="middle" fill="#0f172a">30-50 min</text>
+<rect x="250" y="215" width="150" height="70" rx="8" fill="#ffffff" stroke="#475569" stroke-width="2"/>
+<text x="325" y="245" font-size="16" text-anchor="middle" fill="#0f172a">Anotar plazos</text>
+<text x="325" y="267" font-size="15" text-anchor="middle" fill="#0f172a">30-60 min</text>
+<rect x="250" y="410" width="150" height="70" rx="8" fill="#ffffff" stroke="#475569" stroke-width="2"/>
+<text x="325" y="440" font-size="16" text-anchor="middle" fill="#0f172a">Abrir registro</text>
+<text x="325" y="462" font-size="15" text-anchor="middle" fill="#0f172a">30-45 min</text>
+<rect x="470" y="90" width="150" height="70" rx="8" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="3"/>
+<text x="545" y="120" font-size="16" text-anchor="middle" fill="#0f172a">Guardar original</text>
+<text x="545" y="142" font-size="15" text-anchor="middle" fill="#0f172a">50-60 min</text>
+<rect x="470" y="280" width="150" height="70" rx="8" fill="#ffffff" stroke="#475569" stroke-width="2"/>
+<text x="545" y="305" font-size="15" text-anchor="middle" fill="#0f172a">Copia cifrada</text>
+<text x="545" y="325" font-size="15" text-anchor="middle" fill="#0f172a">y huella</text>
+<text x="545" y="342" font-size="14" text-anchor="middle" fill="#0f172a">50-80 min</text>
+<rect x="690" y="195" width="130" height="70" rx="8" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="3"/>
+<text x="755" y="222" font-size="16" text-anchor="middle" fill="#0f172a">Avisar a</text>
+<text x="755" y="242" font-size="16" text-anchor="middle" fill="#0f172a">una persona</text>
+<text x="755" y="259" font-size="14" text-anchor="middle" fill="#0f172a">60-90 min</text>
+<rect x="850" y="195" width="130" height="70" rx="8" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="3"/>
+<text x="915" y="222" font-size="16" text-anchor="middle" fill="#0f172a">Revisar lista</text>
+<text x="915" y="242" font-size="16" text-anchor="middle" fill="#0f172a">y dormir</text>
+<text x="915" y="259" font-size="14" text-anchor="middle" fill="#0f172a">90-570 min</text>
+<rect x="450" y="395" width="500" height="120" rx="8" fill="#fef9c3" stroke="#a16207" stroke-width="1.5"/>
+<text x="700" y="428" font-size="16" text-anchor="middle" fill="#0f172a">En paralelo todo se hace en 570 minutos;</text>
+<text x="700" y="452" font-size="16" text-anchor="middle" fill="#0f172a">una tarea tras otra, sumarían 645.</text>
+<text x="700" y="482" font-size="16" text-anchor="middle" fill="#0f172a">Avisar no puede empezar antes de guardar</text>
+<text x="700" y="504" font-size="16" text-anchor="middle" fill="#0f172a">el original: esa cadena fija la duración.</text>
+</svg>

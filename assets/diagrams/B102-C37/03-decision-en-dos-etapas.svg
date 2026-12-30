@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Decisión secuencial en dos etapas de una reclamación</title>
+<desc>Árbol de decisión. Primera etapa: costo 300 y probabilidad de éxito 40 por ciento, con ganancia de 5000. Si se pierde, con 60 por ciento, se decide si continuar a la segunda etapa con costo 900 y probabilidad condicional de 15 por ciento. El valor esperado de continuar es menos 150, de modo que no se continúa. El valor esperado total es 1700; si se continuara siempre sería 1610.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Decidir etapa por etapa</text>
+<text x="500" y="62" font-size="16" text-anchor="middle" fill="#334155">Cifras ficticias; las probabilidades son supuestos de quien razona</text>
+<defs><marker id="h" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#0f172a"/></marker></defs>
+<rect x="30" y="230" width="190" height="90" rx="8" fill="#dbeafe" stroke="#1e3a8a" stroke-width="2"/>
+<text x="125" y="262" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Etapa 1</text>
+<text x="125" y="288" font-size="16" text-anchor="middle" fill="#0f172a">costo 300</text>
+<text x="125" y="308" font-size="16" text-anchor="middle" fill="#0f172a">monto 5000</text>
+<line x1="220" y1="255" x2="420" y2="170" stroke="#0f172a" stroke-width="3" marker-end="url(#h)"/>
+<rect x="280" y="190" width="100" height="26" rx="4" fill="#f8fafc"/>
+<text x="330" y="209" font-size="16" text-anchor="middle" fill="#14532d" font-weight="bold">gana 40 %</text>
+<rect x="430" y="125" width="260" height="80" rx="8" fill="#dcfce7" stroke="#14532d" stroke-width="2"/>
+<text x="560" y="157" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Se cobra 5000</text>
+<text x="560" y="183" font-size="16" text-anchor="middle" fill="#0f172a">fin del proceso</text>
+<line x1="220" y1="295" x2="420" y2="370" stroke="#0f172a" stroke-width="3" marker-end="url(#h)"/>
+<rect x="270" y="345" width="110" height="26" rx="4" fill="#f8fafc"/>
+<text x="325" y="364" font-size="16" text-anchor="middle" fill="#7f1d1d" font-weight="bold">pierde 60 %</text>
+<rect x="430" y="330" width="260" height="90" rx="8" fill="#fef9c3" stroke="#713f12" stroke-width="2"/>
+<text x="560" y="360" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">¿Continuar?</text>
+<text x="560" y="386" font-size="16" text-anchor="middle" fill="#0f172a">etapa 2: costo 900,</text>
+<text x="560" y="408" font-size="16" text-anchor="middle" fill="#0f172a">éxito 15 %</text>
+<line x1="690" y1="375" x2="750" y2="375" stroke="#0f172a" stroke-width="3" marker-end="url(#h)"/>
+<rect x="755" y="320" width="225" height="110" rx="8" fill="#ffffff" stroke="#64748b" stroke-width="2"/>
+<text x="867" y="352" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">0,15 x 5000 - 900</text>
+<text x="867" y="380" font-size="17" text-anchor="middle" fill="#7f1d1d" font-weight="bold">= -150: no seguir</text>
+<text x="867" y="408" font-size="16" text-anchor="middle" fill="#334155">valor de la etapa 2: 0</text>
+<rect x="60" y="460" width="880" height="80" rx="8" fill="#ffffff" stroke="#64748b"/>
+<text x="500" y="492" font-size="17" text-anchor="middle" fill="#0f172a">Valor esperado: -300 + 0,40 x 5000 + 0,60 x 0 = 1700</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#334155">Si se siguiera siempre: 1610. Poder detenerse vale 90</text>
+</svg>

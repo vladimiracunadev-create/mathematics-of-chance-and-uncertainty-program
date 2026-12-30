@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Probabilidad de saldo negativo mientras el cobro se demora</title>
+<desc>Barras horizontales con la probabilidad de que el saldo ficticio se agote antes de cobrar, según el ingreso y el nivel de gasto. Con sueldo completo es cero; con horas reducidas es 0,85 si se mantiene el gasto total y 0,60 si solo se paga lo esencial; sin sueldo y solo con gasto esencial es 0,85.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Riesgo de quedarse sin saldo antes de cobrar</text>
+<text x="500" y="64" font-size="16" text-anchor="middle" fill="#334155">Reserva de 2.900 tras trámites; demora ficticia de 1 a 9 meses</text>
+<g font-size="16" fill="#0f172a">
+<line x1="340" y1="90" x2="340" y2="480" stroke="#475569" stroke-width="2"/>
+<text x="330" y="132" text-anchor="end">Sueldo completo,</text>
+<text x="330" y="152" text-anchor="end">gasto total</text>
+<text x="350" y="148" font-weight="bold">0,00</text>
+<text x="330" y="202" text-anchor="end">Sueldo completo,</text>
+<text x="330" y="222" text-anchor="end">solo esencial</text>
+<text x="350" y="218" font-weight="bold">0,00</text>
+<text x="330" y="272" text-anchor="end">Horas reducidas,</text>
+<text x="330" y="292" text-anchor="end">gasto total</text>
+<rect x="340" y="256" width="510" height="44" fill="#dc2626"/>
+<text x="860" y="286" font-weight="bold">0,85</text>
+<text x="330" y="342" text-anchor="end">Horas reducidas,</text>
+<text x="330" y="362" text-anchor="end">solo esencial</text>
+<rect x="340" y="326" width="360" height="44" fill="#d97706"/>
+<text x="710" y="356" font-weight="bold">0,60</text>
+<text x="330" y="412" text-anchor="end">Sin sueldo,</text>
+<text x="330" y="432" text-anchor="end">solo esencial</text>
+<rect x="340" y="396" width="510" height="44" fill="#dc2626"/>
+<text x="860" y="426" font-weight="bold">0,85</text>
+<text x="500" y="510" text-anchor="middle">Escala: 1,00 equivale a 600 píxeles. Recortar lo diferible ayuda,</text>
+<text x="500" y="534" text-anchor="middle">pero no reemplaza una reserva suficiente ni cobrar antes.</text>
+</g>
+</svg>

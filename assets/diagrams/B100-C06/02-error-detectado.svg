@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Un error de programación se ve a decenas de errores típicos</title>
+<desc>Eje horizontal con la distancia, en errores típicos, entre la frecuencia simulada del seis y el valor teórico 1/6. El programa correcto queda en menos 1,06. El programa con un error, que olvida la cara seis, queda en menos 44,72. La banda gris marca el umbral de aceptación de más o menos 4.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Qué tan lejos queda cada programa del valor teórico</text>
+<text x="500" y="68" font-size="16" text-anchor="middle" fill="#475569">Dado justo, 10.000 lanzamientos, frecuencia del seis medida en errores típicos</text>
+<line x1="100" y1="330" x2="900" y2="330" stroke="#0f172a" stroke-width="2"/>
+<rect x="468" y="150" width="64" height="180" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="500" y="140" font-size="16" text-anchor="middle" fill="#475569">zona aceptada (±4)</text>
+<line x1="500" y1="150" x2="500" y2="345" stroke="#0f172a" stroke-width="2"/>
+<text x="500" y="370" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<line x1="100" y1="324" x2="100" y2="336" stroke="#0f172a" stroke-width="2"/>
+<text x="100" y="370" font-size="16" text-anchor="middle" fill="#0f172a">−50</text>
+<line x1="300" y1="324" x2="300" y2="336" stroke="#0f172a" stroke-width="2"/>
+<text x="300" y="370" font-size="16" text-anchor="middle" fill="#0f172a">−25</text>
+<line x1="700" y1="324" x2="700" y2="336" stroke="#0f172a" stroke-width="2"/>
+<text x="700" y="370" font-size="16" text-anchor="middle" fill="#0f172a">25</text>
+<line x1="900" y1="324" x2="900" y2="336" stroke="#0f172a" stroke-width="2"/>
+<text x="900" y="370" font-size="16" text-anchor="middle" fill="#0f172a">50</text>
+<rect x="491.5" y="210" width="8.5" height="60" fill="#22c55e" stroke="#166534" stroke-width="2"/>
+<text x="620" y="236" font-size="18" fill="#166534" font-weight="bold">Programa correcto: −1,06</text>
+<text x="620" y="260" font-size="16" fill="#166534">frecuencia del seis 0,1627</text>
+<rect x="142.2" y="270" width="357.8" height="60" fill="#f87171" stroke="#991b1b" stroke-width="2"/>
+<text x="40" y="258" font-size="18" fill="#991b1b" font-weight="bold">Programa con error: −44,72 (frecuencia 0,0)</text>
+<text x="500" y="430" font-size="18" text-anchor="middle" fill="#0f172a">El fallo del programa defectuoso es de otro orden de magnitud</text>
+<text x="500" y="458" font-size="16" text-anchor="middle" fill="#475569">Por eso una regla de cuatro errores típicos separa sin ambigüedad lo correcto de lo roto</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#475569">Errores sutiles, de unas décimas de error típico, exigen más repeticiones o más datos</text>
+</svg>

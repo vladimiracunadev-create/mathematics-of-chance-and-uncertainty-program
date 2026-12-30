@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Prueba de estrés: la conclusión cambia según la dependencia real de la moneda</title>
+<desc>Cuatro intervalos del 95 por ciento de la diferencia de Brier entre baseline y alternativa, para monedas que repiten con probabilidad 0,5, 0,55, 0,6 y 0,7, con 5.000 lanzamientos. Medias y rangos: menos 0,0357 de menos 0,0413 a menos 0,0302; menos 0,0158 de menos 0,0213 a menos 0,0103; 0,0052 de menos 0,0002 a 0,0107; 0,0443 de 0,0393 a 0,0493.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">La misma alternativa en cuatro monedas</text>
+<text x="500" y="68" font-size="16" text-anchor="middle" fill="#475569">Diferencia de Brier con IC95; positivo favorece a la alternativa (0,3 y 0,7)</text>
+<line x1="100" y1="440" x2="900" y2="440" stroke="#0f172a" stroke-width="2"/>
+<line x1="500" y1="100" x2="500" y2="450" stroke="#0f172a" stroke-width="2.5" stroke-dasharray="8 6"/>
+<text x="500" y="474" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<line x1="100" y1="434" x2="100" y2="446" stroke="#0f172a" stroke-width="2"/>
+<text x="100" y="474" font-size="16" text-anchor="middle" fill="#0f172a">−0,06</text>
+<line x1="300" y1="434" x2="300" y2="446" stroke="#0f172a" stroke-width="2"/>
+<text x="300" y="474" font-size="16" text-anchor="middle" fill="#0f172a">−0,03</text>
+<line x1="700" y1="434" x2="700" y2="446" stroke="#0f172a" stroke-width="2"/>
+<text x="700" y="474" font-size="16" text-anchor="middle" fill="#0f172a">0,03</text>
+<line x1="900" y1="434" x2="900" y2="446" stroke="#0f172a" stroke-width="2"/>
+<text x="900" y="474" font-size="16" text-anchor="middle" fill="#0f172a">0,06</text>
+<text x="90" y="160" font-size="18" text-anchor="start" fill="#0f172a" font-weight="bold">repite 0,50</text>
+<line x1="225" y1="180" x2="299" y2="180" stroke="#dc2626" stroke-width="5"/>
+<line x1="225" y1="168" x2="225" y2="192" stroke="#dc2626" stroke-width="5"/>
+<line x1="299" y1="168" x2="299" y2="192" stroke="#dc2626" stroke-width="5"/>
+<circle cx="262" cy="180" r="9" fill="#dc2626" stroke="#7f1d1d" stroke-width="2"/>
+<text x="262" y="218" font-size="16" text-anchor="middle" fill="#0f172a">−0,0357: gana el baseline</text>
+<text x="90" y="240" font-size="18" text-anchor="start" fill="#0f172a" font-weight="bold">repite 0,55</text>
+<line x1="358" y1="260" x2="431" y2="260" stroke="#dc2626" stroke-width="5"/>
+<line x1="358" y1="248" x2="358" y2="272" stroke="#dc2626" stroke-width="5"/>
+<line x1="431" y1="248" x2="431" y2="272" stroke="#dc2626" stroke-width="5"/>
+<circle cx="395" cy="260" r="9" fill="#dc2626" stroke="#7f1d1d" stroke-width="2"/>
+<text x="560" y="266" font-size="16" fill="#0f172a">−0,0158: gana el baseline</text>
+<text x="90" y="320" font-size="18" text-anchor="start" fill="#0f172a" font-weight="bold">repite 0,60</text>
+<line x1="499" y1="340" x2="571" y2="340" stroke="#d97706" stroke-width="5"/>
+<line x1="499" y1="328" x2="499" y2="352" stroke="#d97706" stroke-width="5"/>
+<line x1="571" y1="328" x2="571" y2="352" stroke="#d97706" stroke-width="5"/>
+<circle cx="535" cy="340" r="9" fill="#d97706" stroke="#78350f" stroke-width="2"/>
+<text x="600" y="346" font-size="16" fill="#0f172a">0,0052: empate (toca el cero)</text>
+<text x="90" y="400" font-size="18" text-anchor="start" fill="#0f172a" font-weight="bold">repite 0,70</text>
+<line x1="762" y1="400" x2="829" y2="400" stroke="#16a34a" stroke-width="5"/>
+<line x1="762" y1="388" x2="762" y2="412" stroke="#16a34a" stroke-width="5"/>
+<line x1="829" y1="388" x2="829" y2="412" stroke="#16a34a" stroke-width="5"/>
+<circle cx="795" cy="400" r="9" fill="#16a34a" stroke="#14532d" stroke-width="2"/>
+<text x="515" y="406" font-size="16" fill="#0f172a">0,0443: gana la alternativa</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#475569">El punto de cambio teórico está en 0,6: por debajo pierde, por encima gana</text>
+</svg>

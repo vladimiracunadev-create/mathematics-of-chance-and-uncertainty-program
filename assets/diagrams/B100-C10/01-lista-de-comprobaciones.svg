@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Las seis comprobaciones de una auditoría de datos</title>
+<desc>Seis cajas numeradas en dos filas: contar registros, unicidad, rangos, coherencia interna, plausibilidad estadística y secretos con huella. Una flecha conecta cada caja con la siguiente y una franja inferior recuerda que cada hallazgo se anota.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Auditoría: seis comprobaciones, siempre en el mismo orden</text>
+<rect x="40" y="90" width="270" height="150" rx="10" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="175" y="125" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">1. Contar</text>
+<text x="175" y="160" font-size="16" text-anchor="middle" fill="#0f172a">¿Cuántos registros hay</text>
+<text x="175" y="185" font-size="16" text-anchor="middle" fill="#0f172a">y cuántos esperaba?</text>
+<text x="175" y="218" font-size="16" text-anchor="middle" fill="#475569">401 frente a 400</text>
+<rect x="365" y="90" width="270" height="150" rx="10" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="500" y="125" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">2. Unicidad</text>
+<text x="500" y="160" font-size="16" text-anchor="middle" fill="#0f172a">¿Hay identificadores</text>
+<text x="500" y="185" font-size="16" text-anchor="middle" fill="#0f172a">o filas repetidas?</text>
+<text x="500" y="218" font-size="16" text-anchor="middle" fill="#475569">400 ids únicos</text>
+<rect x="690" y="90" width="270" height="150" rx="10" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="825" y="125" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">3. Rangos</text>
+<text x="825" y="160" font-size="16" text-anchor="middle" fill="#0f172a">¿Cada valor cabe en</text>
+<text x="825" y="185" font-size="16" text-anchor="middle" fill="#0f172a">su dominio posible?</text>
+<text x="825" y="218" font-size="16" text-anchor="middle" fill="#475569">bolas entre 1 y 45</text>
+<rect x="40" y="300" width="270" height="150" rx="10" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+<text x="175" y="335" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">4. Coherencia</text>
+<text x="175" y="370" font-size="16" text-anchor="middle" fill="#0f172a">¿Las reglas internas</text>
+<text x="175" y="395" font-size="16" text-anchor="middle" fill="#0f172a">se cumplen en cada fila?</text>
+<text x="175" y="428" font-size="16" text-anchor="middle" fill="#475569">seis bolas distintas</text>
+<rect x="365" y="300" width="270" height="150" rx="10" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+<text x="500" y="335" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">5. Plausibilidad</text>
+<text x="500" y="370" font-size="16" text-anchor="middle" fill="#0f172a">¿Las frecuencias son</text>
+<text x="500" y="395" font-size="16" text-anchor="middle" fill="#0f172a">las que el azar permite?</text>
+<text x="500" y="428" font-size="16" text-anchor="middle" fill="#475569">banda de 3 desviaciones</text>
+<rect x="690" y="300" width="270" height="150" rx="10" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+<text x="825" y="335" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">6. Secretos y huella</text>
+<text x="825" y="370" font-size="16" text-anchor="middle" fill="#0f172a">¿Hay claves en el texto</text>
+<text x="825" y="395" font-size="16" text-anchor="middle" fill="#0f172a">y qué huella tiene el archivo?</text>
+<text x="825" y="428" font-size="16" text-anchor="middle" fill="#475569">sha256 del archivo limpio</text>
+<path d="M310 165 L365 165" stroke="#334155" stroke-width="3" fill="none"/>
+<path d="M355 156 L365 165 L355 174" stroke="#334155" stroke-width="3" fill="none"/>
+<path d="M635 165 L690 165" stroke="#334155" stroke-width="3" fill="none"/>
+<path d="M680 156 L690 165 L680 174" stroke="#334155" stroke-width="3" fill="none"/>
+<path d="M310 375 L365 375" stroke="#334155" stroke-width="3" fill="none"/>
+<path d="M355 366 L365 375 L355 384" stroke="#334155" stroke-width="3" fill="none"/>
+<path d="M635 375 L690 375" stroke="#334155" stroke-width="3" fill="none"/>
+<path d="M680 366 L690 375 L680 384" stroke="#334155" stroke-width="3" fill="none"/>
+<path d="M825 240 L825 270 L175 270 L175 296" stroke="#334155" stroke-width="3" fill="none" stroke-dasharray="8 6"/>
+<path d="M166 286 L175 296 L184 286" stroke="#334155" stroke-width="3" fill="none"/>
+<rect x="40" y="480" width="920" height="50" rx="8" fill="#e2e8f0" stroke="#64748b" stroke-width="2"/>
+<text x="500" y="512" font-size="18" text-anchor="middle" fill="#0f172a">Cada hallazgo se anota con su cuenta y su decisión; nada se borra en silencio.</text>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Ciclo de verificación de una simulación</title>
+<desc>Cinco cajas dispuestas en ciclo: calcular el valor exacto, simular con semilla fija, comparar con el error típico, someter a pruebas de casos extremos y semillas distintas, y registrar. Una flecha de retorno lleva de la comparación fallida a corregir el programa.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Verificar antes de confiar</text>
+<text x="500" y="68" font-size="16" text-anchor="middle" fill="#475569">Un programa que corre sin errores no es, por eso, un programa correcto</text>
+<rect x="60" y="110" width="250" height="110" rx="10" fill="#dbeafe" stroke="#1e40af" stroke-width="2"/>
+<text x="185" y="148" font-size="20" text-anchor="middle" font-weight="bold" fill="#1e3a8a">1. Valor exacto</text>
+<text x="185" y="176" font-size="16" text-anchor="middle" fill="#1e3a8a">Calcular a mano o con</text>
+<text x="185" y="198" font-size="16" text-anchor="middle" fill="#1e3a8a">fracciones, antes de simular</text>
+<rect x="375" y="110" width="250" height="110" rx="10" fill="#dcfce7" stroke="#166534" stroke-width="2"/>
+<text x="500" y="148" font-size="20" text-anchor="middle" font-weight="bold" fill="#14532d">2. Simulación</text>
+<text x="500" y="176" font-size="16" text-anchor="middle" fill="#14532d">Semilla fija, n anotado,</text>
+<text x="500" y="198" font-size="16" text-anchor="middle" fill="#14532d">reglas escritas en el código</text>
+<rect x="690" y="110" width="250" height="110" rx="10" fill="#fef3c7" stroke="#92400e" stroke-width="2"/>
+<text x="815" y="148" font-size="20" text-anchor="middle" font-weight="bold" fill="#78350f">3. Comparación</text>
+<text x="815" y="176" font-size="16" text-anchor="middle" fill="#78350f">Diferencia medida en</text>
+<text x="815" y="198" font-size="16" text-anchor="middle" fill="#78350f">errores típicos</text>
+<path d="M310 165 H375 M625 165 H690" stroke="#334155" stroke-width="3" fill="none"/>
+<path d="M365 158 L375 165 L365 172 M680 158 L690 165 L680 172" stroke="#334155" stroke-width="3" fill="none"/>
+<path d="M815 220 V290" stroke="#334155" stroke-width="3" fill="none"/>
+<path d="M808 280 L815 290 L822 280" stroke="#334155" stroke-width="3" fill="none"/>
+<rect x="690" y="295" width="250" height="110" rx="10" fill="#fce7f3" stroke="#9d174d" stroke-width="2"/>
+<text x="815" y="333" font-size="20" text-anchor="middle" font-weight="bold" fill="#831843">4. Pruebas</text>
+<text x="815" y="361" font-size="16" text-anchor="middle" fill="#831843">Casos extremos, otras</text>
+<text x="815" y="383" font-size="16" text-anchor="middle" fill="#831843">semillas y otros tamaños</text>
+<path d="M690 350 H625" stroke="#334155" stroke-width="3" fill="none"/>
+<path d="M635 343 L625 350 L635 357" stroke="#334155" stroke-width="3" fill="none"/>
+<rect x="375" y="295" width="250" height="110" rx="10" fill="#ede9fe" stroke="#5b21b6" stroke-width="2"/>
+<text x="500" y="333" font-size="20" text-anchor="middle" font-weight="bold" fill="#4c1d95">5. Registro</text>
+<text x="500" y="361" font-size="16" text-anchor="middle" fill="#4c1d95">Qué se probó, con qué</text>
+<text x="500" y="383" font-size="16" text-anchor="middle" fill="#4c1d95">semilla y qué resultó</text>
+<rect x="60" y="295" width="250" height="110" rx="10" fill="#fee2e2" stroke="#991b1b" stroke-width="2"/>
+<text x="185" y="333" font-size="20" text-anchor="middle" font-weight="bold" fill="#7f1d1d">Si falla: corregir</text>
+<text x="185" y="361" font-size="16" text-anchor="middle" fill="#7f1d1d">Buscar el error en el</text>
+<text x="185" y="383" font-size="16" text-anchor="middle" fill="#7f1d1d">programa, no en el valor</text>
+<path d="M375 350 H310" stroke="#334155" stroke-width="3" fill="none"/>
+<path d="M320 343 L310 350 L320 357" stroke="#334155" stroke-width="3" fill="none" />
+<path d="M185 295 V225" stroke="#b91c1c" stroke-width="2.5" stroke-dasharray="8 6" fill="none"/>
+<path d="M178 235 L185 223 L192 235" stroke="#b91c1c" stroke-width="2.5" fill="none"/>
+<text x="500" y="460" font-size="18" text-anchor="middle" fill="#0f172a">La flecha roja vuelve a empezar: tras corregir, se repiten todas las comprobaciones</text>
+<text x="500" y="500" font-size="16" text-anchor="middle" fill="#475569">Verificar no prueba que el programa sea perfecto; reduce la probabilidad de que un error grave pase inadvertido</text>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Valor presente esperado de la anualidad con riesgo de incumplimiento</title>
+<desc>Tres barras con unidades inventadas, a tasa de descuento de 4 %: sin riesgo 539.511, con riesgo anual de 0,5 % 509.411 y con riesgo anual de 2 % 432.545. Una línea marca el pago único de 600.000. A la derecha, el pago único neto invertido al 4 % sostiene la cuota neta durante 23 años, frente a 30 cuotas de la anualidad.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="23" text-anchor="middle" fill="#0f172a" font-weight="bold">Qué pasa si quien paga puede fallar</text>
+<line x1="100" y1="70" x2="100" y2="400" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="400" x2="560" y2="400" stroke="#334155" stroke-width="2"/>
+<g font-size="15" fill="#0f172a" text-anchor="end"><text x="90" y="405">0</text><text x="90" y="328">200.000</text><text x="90" y="256">400.000</text><text x="90" y="184">600.000</text></g>
+<g stroke="#cbd5e1"><line x1="100" y1="328" x2="560" y2="328"/><line x1="100" y1="256" x2="560" y2="256"/></g>
+<rect x="130" y="206" width="100" height="194" fill="#bfdbfe" stroke="#1e40af" stroke-width="2"/>
+<rect x="260" y="217" width="100" height="183" fill="#fde68a" stroke="#a16207" stroke-width="2"/>
+<rect x="390" y="244" width="100" height="156" fill="#fecaca" stroke="#991b1b" stroke-width="2"/>
+<line x1="100" y1="184" x2="560" y2="184" stroke="#b91c1c" stroke-width="3" stroke-dasharray="10 6"/>
+<text x="560" y="172" font-size="15" text-anchor="end" fill="#b91c1c" font-weight="bold">pago único: 600.000</text>
+<g font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold"><text x="180" y="198">539.511</text><text x="310" y="236">509.411</text><text x="440" y="264">432.545</text></g>
+<g font-size="15" text-anchor="middle" fill="#0f172a"><text x="180" y="424">riesgo 0 %</text><text x="310" y="424">riesgo 0,5 %</text><text x="440" y="424">riesgo 2 %</text></g>
+<text x="330" y="450" font-size="15" text-anchor="middle" fill="#334155">probabilidad anual de que el pagador falle</text>
+<rect x="600" y="80" width="360" height="330" rx="10" fill="#ffffff" stroke="#475569" stroke-width="1.5"/>
+<g font-size="17" fill="#0f172a">
+<text x="620" y="115" font-weight="bold">Pago único neto invertido</text>
+<text x="620" y="145">Neto: 417.500</text>
+<text x="620" y="173">Rendimiento supuesto: 4 %</text>
+<text x="620" y="201">Retiro anual neto: 27.000</text>
+<text x="620" y="245" font-weight="bold" fill="#7f1d1d">Dura 23 años</text>
+<text x="620" y="273">La anualidad paga 30 cuotas.</text>
+<text x="620" y="317" font-size="15" fill="#334155">Sin imprevistos, sin cambios de tasa</text>
+<text x="620" y="339" font-size="15" fill="#334155">y con retiro al inicio de cada año.</text>
+<text x="620" y="375" font-size="15" fill="#334155">Todo es un supuesto de clase.</text>
+</g>
+<rect x="40" y="480" width="920" height="65" rx="10" fill="#fef9c3" stroke="#a16207" stroke-width="1.5"/>
+<text x="500" y="508" font-size="16" text-anchor="middle" fill="#0f172a">El riesgo de incumplimiento baja el valor presente esperado de la anualidad.</text>
+<text x="500" y="531" font-size="16" text-anchor="middle" fill="#0f172a">El pago único traslada a la persona el riesgo de gestionar el dinero.</text>
+</svg>

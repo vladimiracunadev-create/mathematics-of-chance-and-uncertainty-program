@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cadena de huellas de seis documentos y efecto de alterar el cuarto</title>
+<desc>Seis bloques encadenados, D1 a D6, cada uno con una huella de 12 caracteres calculada a partir del documento y del bloque anterior. Al alterar D4, cambian las huellas de D4, D5 y D6; D1, D2 y D3 no cambian.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="23" text-anchor="middle" fill="#0f172a" font-weight="bold">Alterar un documento deja huella en todos los siguientes</text>
+<g font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">
+<rect x="20" y="80" width="150" height="90" rx="8" fill="#dcfce7" stroke="#166534" stroke-width="2"/><text x="95" y="110">D1 Boleto</text><text x="95" y="138" font-size="15" font-weight="normal">c73f841609e5</text>
+<rect x="177" y="80" width="150" height="90" rx="8" fill="#dcfce7" stroke="#166534" stroke-width="2"/><text x="252" y="110">D2 Resultado</text><text x="252" y="138" font-size="15" font-weight="normal">d321f480d76e</text>
+<rect x="334" y="80" width="150" height="90" rx="8" fill="#dcfce7" stroke="#166534" stroke-width="2"/><text x="409" y="110">D3 Reclamo</text><text x="409" y="138" font-size="15" font-weight="normal">fe862dd780ba</text>
+<rect x="491" y="80" width="150" height="90" rx="8" fill="#fee2e2" stroke="#991b1b" stroke-width="3"/><text x="566" y="110">D4 Liquidación</text><text x="566" y="138" font-size="15" font-weight="normal">cambia</text>
+<rect x="648" y="80" width="150" height="90" rx="8" fill="#fee2e2" stroke="#991b1b" stroke-width="3"/><text x="723" y="110">D5 Depósito</text><text x="723" y="138" font-size="15" font-weight="normal">cambia</text>
+<rect x="805" y="80" width="170" height="90" rx="8" fill="#fee2e2" stroke="#991b1b" stroke-width="3"/><text x="890" y="110">D6 Informe</text><text x="890" y="138" font-size="15" font-weight="normal">cambia</text>
+</g>
+<g stroke="#475569" stroke-width="3"><line x1="170" y1="125" x2="177" y2="125"/><line x1="327" y1="125" x2="334" y2="125"/><line x1="484" y1="125" x2="491" y2="125"/><line x1="641" y1="125" x2="648" y2="125"/><line x1="798" y1="125" x2="805" y2="125"/></g>
+<text x="252" y="205" font-size="17" text-anchor="middle" fill="#14532d" font-weight="bold">3 eslabones intactos</text>
+<text x="723" y="205" font-size="17" text-anchor="middle" fill="#7f1d1d" font-weight="bold">3 eslabones cambian</text>
+<rect x="60" y="240" width="880" height="110" rx="10" fill="#ffffff" stroke="#475569" stroke-width="1.5"/>
+<g font-size="17" fill="#0f172a">
+<text x="80" y="272">Cada huella resume el texto del documento y la huella anterior.</text>
+<text x="80" y="300">Si se cambia «retención 100000» por «retención 90000» en D4,</text>
+<text x="80" y="328">la huella de D4 cambia, y con ella las de D5 y D6.</text>
+</g>
+<rect x="60" y="375" width="880" height="160" rx="10" fill="#fef9c3" stroke="#a16207" stroke-width="1.5"/>
+<g font-size="17" fill="#0f172a">
+<text x="80" y="407">La huella detecta un cambio; no dice quién lo hizo ni por qué.</text>
+<text x="80" y="435">Una huella guardada solo junto al documento puede rehacerse con él.</text>
+<text x="80" y="463">Por eso las huellas se anotan en otro lugar, con fecha, y no solo en el expediente.</text>
+<text x="80" y="491">Una huella no prueba que el documento sea verdadero, solo que no cambió.</text>
+</g>
+</svg>

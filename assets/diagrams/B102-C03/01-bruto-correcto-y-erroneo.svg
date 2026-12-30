@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Calcular el bruto a partir del líquido: camino correcto y camino erróneo</title>
+<desc>Dos columnas para un líquido deseado de ochocientas cincuenta unidades con tasa supuesta de quince por ciento. A la izquierda, dividir por cero coma ochenta y cinco da un bruto de mil y devuelve ochocientas cincuenta. A la derecha, multiplicar por uno coma quince da novecientos setenta y siete con cincuenta y devuelve ochocientos treinta con ochenta y ocho.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Líquido deseado: 850 con tasa supuesta de 15 %</text>
+<rect x="40" y="70" width="430" height="55" rx="8" fill="#dcfce7" stroke="#166534" stroke-width="2"/>
+<text x="255" y="105" font-size="20" text-anchor="middle" fill="#14532d" font-weight="bold">Camino correcto</text>
+<rect x="530" y="70" width="430" height="55" rx="8" fill="#fee2e2" stroke="#991b1b" stroke-width="2"/>
+<text x="745" y="105" font-size="20" text-anchor="middle" fill="#7f1d1d" font-weight="bold">Camino erróneo</text>
+<rect x="60" y="160" width="390" height="80" rx="8" fill="#ffffff" stroke="#475569" stroke-width="1.5"/>
+<text x="255" y="193" font-size="18" text-anchor="middle" fill="#0f172a">bruto = 850 / (1 − 0,15)</text>
+<text x="255" y="222" font-size="18" text-anchor="middle" fill="#0f172a">bruto = 1.000,00</text>
+<rect x="550" y="160" width="390" height="80" rx="8" fill="#ffffff" stroke="#475569" stroke-width="1.5"/>
+<text x="745" y="193" font-size="18" text-anchor="middle" fill="#0f172a">bruto = 850 × (1 + 0,15)</text>
+<text x="745" y="222" font-size="18" text-anchor="middle" fill="#0f172a">bruto = 977,50</text>
+<line x1="255" y1="240" x2="255" y2="285" stroke="#475569" stroke-width="3"/>
+<line x1="745" y1="240" x2="745" y2="285" stroke="#475569" stroke-width="3"/>
+<rect x="60" y="285" width="390" height="80" rx="8" fill="#ffffff" stroke="#475569" stroke-width="1.5"/>
+<text x="255" y="318" font-size="18" text-anchor="middle" fill="#0f172a">retención: 15 % de 1.000 = 150</text>
+<text x="255" y="347" font-size="18" text-anchor="middle" fill="#0f172a">líquido: 1.000 − 150 = 850</text>
+<rect x="550" y="285" width="390" height="80" rx="8" fill="#ffffff" stroke="#475569" stroke-width="1.5"/>
+<text x="745" y="318" font-size="18" text-anchor="middle" fill="#0f172a">retención: 15 % de 977,50 = 146,63</text>
+<text x="745" y="347" font-size="18" text-anchor="middle" fill="#0f172a">líquido: 977,50 − 146,63 = 830,87</text>
+<line x1="255" y1="365" x2="255" y2="410" stroke="#166534" stroke-width="3"/>
+<line x1="745" y1="365" x2="745" y2="410" stroke="#991b1b" stroke-width="3"/>
+<rect x="60" y="410" width="390" height="70" rx="8" fill="#bbf7d0" stroke="#166534" stroke-width="2"/>
+<text x="255" y="452" font-size="20" text-anchor="middle" fill="#14532d" font-weight="bold">Coincide con lo deseado</text>
+<rect x="550" y="410" width="390" height="70" rx="8" fill="#fecaca" stroke="#991b1b" stroke-width="2"/>
+<text x="745" y="452" font-size="20" text-anchor="middle" fill="#7f1d1d" font-weight="bold">Faltan 19,13 respecto de 850</text>
+<text x="500" y="525" font-size="17" text-anchor="middle" fill="#334155">La tasa se aplica sobre el bruto, no sobre el líquido; cifras ficticias</text>
+</svg>

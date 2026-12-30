@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Tres condiciones antes de probar un modelo alternativo</title>
+<desc>Cadena de tres preguntas de arriba abajo. Si hay una razón de fondo, si está escrito el criterio de abandono y si la mejora se medirá contra el baseline, se prueba la alternativa. Si alguna respuesta es no, se queda con el baseline y se anota por qué.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">¿Vale la pena complicar el modelo?</text>
+<rect x="300" y="80" width="400" height="80" rx="10" fill="#dbeafe" stroke="#1e40af" stroke-width="2"/>
+<text x="500" y="112" font-size="18" text-anchor="middle" font-weight="bold" fill="#1e3a8a">1. ¿Hay una razón de fondo para</text>
+<text x="500" y="138" font-size="18" text-anchor="middle" font-weight="bold" fill="#1e3a8a">esperar que mejore al baseline?</text>
+<rect x="300" y="215" width="400" height="80" rx="10" fill="#dcfce7" stroke="#166534" stroke-width="2"/>
+<text x="500" y="247" font-size="18" text-anchor="middle" font-weight="bold" fill="#14532d">2. ¿Está escrito qué resultado</text>
+<text x="500" y="273" font-size="18" text-anchor="middle" font-weight="bold" fill="#14532d">te haría abandonarla?</text>
+<rect x="300" y="350" width="400" height="80" rx="10" fill="#fef3c7" stroke="#92400e" stroke-width="2"/>
+<text x="500" y="382" font-size="18" text-anchor="middle" font-weight="bold" fill="#78350f">3. ¿Se medirá con los mismos datos</text>
+<text x="500" y="408" font-size="18" text-anchor="middle" font-weight="bold" fill="#78350f">y la misma puntuación?</text>
+<path d="M500 160 V215 M500 295 V350" stroke="#334155" stroke-width="3" fill="none"/>
+<path d="M492 205 L500 217 L508 205 M492 340 L500 352 L508 340" stroke="#334155" stroke-width="3" fill="none"/>
+<text x="514" y="192" font-size="18" fill="#166534" font-weight="bold">Sí</text>
+<text x="514" y="327" font-size="18" fill="#166534" font-weight="bold">Sí</text>
+<rect x="300" y="480" width="400" height="56" rx="10" fill="#dcfce7" stroke="#166534" stroke-width="2"/>
+<text x="500" y="515" font-size="18" text-anchor="middle" font-weight="bold" fill="#14532d">Sí: se prueba la alternativa</text>
+<path d="M500 430 V480" stroke="#334155" stroke-width="3" fill="none"/>
+<path d="M492 470 L500 482 L508 470" stroke="#334155" stroke-width="3" fill="none"/>
+<text x="514" y="462" font-size="18" fill="#166534" font-weight="bold">Sí</text>
+<rect x="760" y="190" width="220" height="130" rx="10" fill="#fee2e2" stroke="#991b1b" stroke-width="2"/>
+<text x="870" y="226" font-size="18" text-anchor="middle" font-weight="bold" fill="#7f1d1d">Si alguna es «no»:</text>
+<text x="870" y="254" font-size="16" text-anchor="middle" fill="#7f1d1d">se queda el baseline</text>
+<text x="870" y="278" font-size="16" text-anchor="middle" fill="#7f1d1d">y se anota por qué</text>
+<text x="870" y="302" font-size="16" text-anchor="middle" fill="#7f1d1d">no se probó</text>
+<path d="M700 120 H870 V190 M700 255 H760 M700 390 H870 V320" stroke="#b91c1c" stroke-width="2.5" stroke-dasharray="8 6" fill="none"/>
+<text x="740" y="112" font-size="16" fill="#b91c1c">No</text>
+<text x="715" y="247" font-size="16" fill="#b91c1c">No</text>
+<text x="740" y="382" font-size="16" fill="#b91c1c">No</text>
+</svg>

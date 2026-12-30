@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Huellas de tres ejecuciones y efecto del generador compartido</title>
+<desc>A la izquierda, tres ejecuciones de la moneda justa: dos con semilla 2024 con la misma huella 76494ab311db y una con semilla 2025 con huella distinta e8d2f54d388a. A la derecha, la comparación entre un generador global compartido, que rompe la repetición, y un generador por componente, que la conserva.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Misma semilla, misma huella; y un generador por componente</text>
+<text x="250" y="90" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Tres ejecuciones</text>
+<rect x="30" y="110" width="440" height="110" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="50" y="145" font-size="18" fill="#0f172a">Ejecución 1 · semilla 2024</text>
+<text x="50" y="175" font-size="16" fill="#0f172a">4954 caras · huella 76494ab311db</text>
+<text x="50" y="203" font-size="16" fill="#475569">primera vez</text>
+<rect x="30" y="235" width="440" height="110" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="50" y="270" font-size="18" fill="#0f172a">Ejecución 2 · semilla 2024</text>
+<text x="50" y="300" font-size="16" fill="#0f172a">4954 caras · huella 76494ab311db</text>
+<text x="50" y="328" font-size="16" fill="#475569">idéntica a la primera: reproducido</text>
+<rect x="30" y="360" width="440" height="110" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="50" y="395" font-size="18" fill="#0f172a">Ejecución 3 · semilla 2025</text>
+<text x="50" y="425" font-size="16" fill="#0f172a">5088 caras · huella e8d2f54d388a</text>
+<text x="50" y="453" font-size="16" fill="#475569">distinta, y compatible con el azar (z = 1,90)</text>
+<text x="745" y="90" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Generador compartido o propio</text>
+<rect x="510" y="110" width="460" height="170" rx="8" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+<text x="530" y="145" font-size="18" fill="#0f172a" font-weight="bold">Un solo generador global</text>
+<text x="530" y="178" font-size="16" fill="#0f172a">Otro código consume un número</text>
+<text x="530" y="203" font-size="16" fill="#0f172a">y la secuencia se desplaza.</text>
+<text x="530" y="245" font-size="16" fill="#b91c1c" font-weight="bold">Resultado igual: falso</text>
+<rect x="510" y="300" width="460" height="170" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="530" y="335" font-size="18" fill="#0f172a" font-weight="bold">Un generador por componente</text>
+<text x="530" y="368" font-size="16" fill="#0f172a">Cada parte usa su propia semilla</text>
+<text x="530" y="393" font-size="16" fill="#0f172a">y no interfiere con las demás.</text>
+<text x="530" y="435" font-size="16" fill="#15803d" font-weight="bold">Resultado igual: verdadero</text>
+<text x="500" y="525" font-size="18" text-anchor="middle" fill="#0f172a">La huella de la salida se guarda en el manifiesto y se recalcula al reproducir.</text>
+</svg>

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Orden del preregistro: escribir y sellar antes de simular</title>
+<desc>Línea de cuatro pasos: escribir el preregistro, sellarlo con una huella, ejecutar lo preregistrado y comparar la huella antes de informar. Una banda indica que lo decidido antes del sello no puede cambiar sin dejar constancia y una segunda banda reúne lo que sí es libre después: análisis adicionales rotulados como exploratorios.</desc>
+<defs>
+<marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker>
+</defs>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="22" text-anchor="middle" font-weight="bold" fill="#0f172a">Primero se decide, luego se mira</text>
+<g stroke="#334155" stroke-width="2">
+<rect x="30" y="80" width="200" height="130" rx="10" fill="#bae6fd"/>
+<rect x="270" y="80" width="200" height="130" rx="10" fill="#bae6fd"/>
+<rect x="510" y="80" width="200" height="130" rx="10" fill="#fde68a"/>
+<rect x="750" y="80" width="220" height="130" rx="10" fill="#bbf7d0"/>
+</g>
+<g font-size="16" text-anchor="middle" fill="#0f172a">
+<text x="130" y="116" font-weight="bold">1. Escribir</text>
+<text x="130" y="146">hipótesis, medida,</text>
+<text x="130" y="168">tamaño, regla,</text>
+<text x="130" y="190">exclusiones</text>
+<text x="370" y="116" font-weight="bold">2. Sellar</text>
+<text x="370" y="146">huella del texto</text>
+<text x="370" y="168">y fecha guardadas</text>
+<text x="370" y="190">en el repositorio</text>
+<text x="610" y="116" font-weight="bold">3. Ejecutar</text>
+<text x="610" y="146">exactamente lo</text>
+<text x="610" y="168">escrito, con la</text>
+<text x="610" y="190">semilla anotada</text>
+<text x="860" y="116" font-weight="bold">4. Informar</text>
+<text x="860" y="146">recalcular la huella,</text>
+<text x="860" y="168">decir qué cambió y</text>
+<text x="860" y="190">qué fue exploratorio</text>
+</g>
+<g stroke="#334155" stroke-width="2" marker-end="url(#k)">
+<line x1="230" y1="145" x2="268" y2="145"/>
+<line x1="470" y1="145" x2="508" y2="145"/>
+<line x1="710" y1="145" x2="748" y2="145"/>
+</g>
+<rect x="30" y="250" width="440" height="110" rx="10" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="250" y="288" font-size="17" text-anchor="middle" font-weight="bold" fill="#0f172a">Antes del sello</text>
+<text x="250" y="318" font-size="16" text-anchor="middle" fill="#0f172a">Se puede cambiar todo, sin mirar datos.</text>
+<text x="250" y="342" font-size="16" text-anchor="middle" fill="#0f172a">Lo que se decide aquí queda fijado.</text>
+<rect x="510" y="250" width="460" height="110" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="740" y="288" font-size="17" text-anchor="middle" font-weight="bold" fill="#0f172a">Después del sello</text>
+<text x="740" y="318" font-size="16" text-anchor="middle" fill="#0f172a">Un cambio exige una versión nueva con fecha</text>
+<text x="740" y="342" font-size="16" text-anchor="middle" fill="#0f172a">y motivo; lo no previsto es exploratorio.</text>
+<rect x="30" y="400" width="940" height="120" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="438" font-size="17" text-anchor="middle" font-weight="bold" fill="#0f172a">La huella no prueba que la hipótesis sea buena</text>
+<text x="500" y="470" font-size="16" text-anchor="middle" fill="#0f172a">Solo prueba que el texto no cambió después de sellarlo. Un preregistro puede ser</text>
+<text x="500" y="494" font-size="16" text-anchor="middle" fill="#0f172a">malo y estar perfectamente sellado: la calidad se revisa aparte, antes del sello.</text>
+</svg>

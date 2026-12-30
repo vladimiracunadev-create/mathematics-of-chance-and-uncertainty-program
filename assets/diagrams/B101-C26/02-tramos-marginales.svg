@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Retención por tramos marginales sobre 480.000</title>
+<desc>Un premio ficticio de 480.000 se divide en tres tramos: los primeros 100.000 al 10 por ciento pagan 10.000; los siguientes 200.000 al 20 por ciento pagan 40.000; los últimos 180.000 al 30 por ciento pagan 54.000. La retención total es 104.000 y la tasa efectiva 21,67 por ciento.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Cada tramo paga su propia tasa, no toda la suma</text>
+<text x="500" y="68" font-size="16" text-anchor="middle" fill="#334155">Tramos y tasas inventados; el ancho de cada bloque es proporcional al monto</text>
+<g font-size="16" fill="#0f172a" text-anchor="middle">
+<rect x="40" y="120" width="167" height="110" fill="#bbf7d0" stroke="#15803d" stroke-width="2"/>
+<text x="123" y="160" font-weight="bold">100.000</text><text x="123" y="188">tasa 10 %</text><text x="123" y="212">paga 10.000</text>
+<rect x="207" y="120" width="333" height="110" fill="#fde68a" stroke="#a16207" stroke-width="2"/>
+<text x="373" y="160" font-weight="bold">200.000</text><text x="373" y="188">tasa 20 %</text><text x="373" y="212">paga 40.000</text>
+<rect x="540" y="120" width="300" height="110" fill="#fecaca" stroke="#991b1b" stroke-width="2"/>
+<text x="690" y="160" font-weight="bold">180.000</text><text x="690" y="188">tasa 30 %</text><text x="690" y="212">paga 54.000</text>
+</g>
+<text x="40" y="270" font-size="16" fill="#0f172a">Total pagado: 10.000 + 40.000 + 54.000 = 104.000</text>
+<text x="40" y="298" font-size="16" fill="#0f172a">Tasa efectiva: 104.000 / 480.000 = 0,2167</text>
+<text x="40" y="326" font-size="16" fill="#0f172a">Tasa marginal del último tramo: 0,30</text>
+<rect x="40" y="355" width="920" height="170" rx="8" fill="#e0f2fe" stroke="#075985" stroke-width="1.5"/>
+<g font-size="16" fill="#0f172a">
+<text x="60" y="388">Error típico: aplicar la tasa del último tramo a todo el monto da 144.000.</text>
+<text x="60" y="416">Eso sería 40.000 de más: 480.000 por 0,30 menos los 104.000 que corresponden.</text>
+<text x="60" y="450">Cuando un tramo cambia, solo se mueve lo que cae dentro de ese tramo.</text>
+<text x="60" y="478">Estos tramos son un ejemplo para practicar el cálculo; la norma real, si existe,</text>
+<text x="60" y="506">la fija la fuente primaria vigente y la explica un contador habilitado.</text>
+</g>
+</svg>

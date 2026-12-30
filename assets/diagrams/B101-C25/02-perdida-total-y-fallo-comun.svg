@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Probabilidad de perder todas las copias, con y sin fallo común</title>
+<desc>Barras horizontales comparan, con probabilidad de fallo por copia de 0,10, la probabilidad de perder todo con 1, 2 y 3 copias. Con copias independientes: 0,100, 0,010 y 0,001. Con un fallo común de 0,05: 0,145, 0,0595 y 0,05095. Las copias adicionales ayudan menos cuando existe un fallo que las afecta a todas a la vez.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Más copias ayudan, salvo contra el fallo común</text>
+<text x="500" y="68" font-size="16" text-anchor="middle" fill="#334155">Probabilidad de perder todo; fallo por copia 0,10; fallo común (por ejemplo un robo en casa) 0,05</text>
+<g font-size="16" fill="#0f172a">
+<text x="40" y="132" font-weight="bold">1 copia</text>
+<rect x="190" y="110" width="400" height="30" fill="#60a5fa"/><text x="600" y="132">0,100 independientes</text>
+<rect x="190" y="146" width="580" height="30" fill="#ef4444"/><text x="780" y="168">0,145 con fallo común</text>
+<text x="40" y="242" font-weight="bold">2 copias</text>
+<rect x="190" y="220" width="40" height="30" fill="#60a5fa"/><text x="240" y="242">0,010 independientes</text>
+<rect x="190" y="256" width="238" height="30" fill="#ef4444"/><text x="438" y="278">0,0595 con fallo común</text>
+<text x="40" y="352" font-weight="bold">3 copias</text>
+<rect x="190" y="330" width="4" height="30" fill="#60a5fa"/><text x="204" y="352">0,001 independientes</text>
+<rect x="190" y="366" width="204" height="30" fill="#ef4444"/><text x="404" y="388">0,05095 con fallo común</text>
+</g>
+<rect x="40" y="430" width="920" height="100" rx="8" fill="#fef9c3" stroke="#a16207" stroke-width="1.5"/>
+<text x="60" y="462" font-size="16" fill="#0f172a">Tres copias en el mismo cajón son casi una sola: el robo o el incendio se lleva las tres.</text>
+<text x="60" y="490" font-size="16" fill="#0f172a">Con fallo común, pasar de 2 a 3 copias solo baja de 0,0595 a 0,05095.</text>
+<text x="60" y="518" font-size="16" fill="#0f172a">Lo que de verdad reduce el riesgo es repartirlas en lugares distintos.</text>
+</svg>

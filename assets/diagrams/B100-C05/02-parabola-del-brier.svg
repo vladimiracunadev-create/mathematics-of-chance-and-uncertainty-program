@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>La puntuación de Brier de una constante es una parábola con mínimo en la probabilidad verdadera</title>
+<desc>Curva de la puntuación de Brier esperada en función de la predicción constante q para una moneda con probabilidad de cara 0,6. Pasa por 0,60 en q igual a 0, por 0,25 en q igual a 0,5, alcanza su mínimo 0,24 en q igual a 0,6 y sube hasta 0,40 en q igual a 1.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Brier esperado según la constante que se predice</text>
+<text x="500" y="68" font-size="16" text-anchor="middle" fill="#475569">Moneda con probabilidad de cara 0,6: el mejor pronóstico constante es 0,6</text>
+<line x1="100" y1="470" x2="920" y2="470" stroke="#0f172a" stroke-width="2"/>
+<line x1="100" y1="100" x2="100" y2="470" stroke="#0f172a" stroke-width="2"/>
+<text x="500" y="520" font-size="18" text-anchor="middle" fill="#0f172a">predicción constante q</text>
+<text x="100" y="494" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<text x="300" y="494" font-size="16" text-anchor="middle" fill="#0f172a">0,25</text>
+<text x="500" y="494" font-size="16" text-anchor="middle" fill="#0f172a">0,5</text>
+<text x="700" y="494" font-size="16" text-anchor="middle" fill="#0f172a">0,75</text>
+<text x="900" y="494" font-size="16" text-anchor="middle" fill="#0f172a">1</text>
+<text x="90" y="456" font-size="16" text-anchor="end" fill="#0f172a">0,2</text>
+<text x="90" y="116" font-size="16" text-anchor="end" fill="#0f172a">0,6</text>
+<line x1="96" y1="450" x2="104" y2="450" stroke="#0f172a" stroke-width="2"/>
+<line x1="96" y1="110" x2="104" y2="110" stroke="#0f172a" stroke-width="2"/>
+<polyline points="100,110 180,203.5 260,280 340,339.5 420,382 500,407.5 580,416 660,407.5 740,382 820,339.5 900,280" fill="none" stroke="#1d4ed8" stroke-width="4"/>
+<circle cx="500" cy="407.5" r="9" fill="#94a3b8" stroke="#334155" stroke-width="2"/>
+<circle cx="580" cy="416" r="9" fill="#22c55e" stroke="#334155" stroke-width="2"/>
+<line x1="580" y1="416" x2="580" y2="470" stroke="#22c55e" stroke-width="2" stroke-dasharray="6 5"/>
+<rect x="300" y="150" width="270" height="86" rx="8" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="435" y="180" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">Siempre 0,5: Brier 0,2500</text>
+<text x="435" y="208" font-size="18" text-anchor="middle" font-weight="bold" fill="#166534">Siempre 0,6: Brier 0,2400</text>
+<text x="435" y="228" font-size="14" text-anchor="middle" fill="#475569">(el mínimo es p por (1 − p))</text>
+<path d="M500 398 L450 238" stroke="#475569" stroke-width="1.5" fill="none"/>
+<path d="M590 407 L600 340 L760 300" stroke="#166534" stroke-width="1.5" fill="none"/>
+<text x="765" y="296" font-size="16" fill="#166534">mínimo en q = p = 0,6</text>
+</svg>

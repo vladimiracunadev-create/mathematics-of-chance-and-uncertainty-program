@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Credenciales falsas que pasan según el tipo de verificación</title>
+<desc>De 1000 candidatos sintéticos, 50 tienen credencial falsa. Con verificación débil, el certificado enviado por el candidato, pasan 40 falsos y 950 legítimos, y la probabilidad de que uno que pasa sea falso es 0,0404. Con verificación fuerte, el registro propio, pasa 1 falso y 940,5 legítimos, probabilidad 0,0011.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="23" text-anchor="middle" fill="#0f172a" font-weight="bold">Cuántas credenciales falsas pasan, de 50 que se presentan</text>
+<line x1="150" y1="70" x2="150" y2="420" stroke="#334155" stroke-width="2"/>
+<line x1="150" y1="420" x2="940" y2="420" stroke="#334155" stroke-width="2"/>
+<g font-size="15" fill="#0f172a" text-anchor="end"><text x="140" y="425">0</text><text x="140" y="345">10</text><text x="140" y="265">20</text><text x="140" y="185">30</text><text x="140" y="105">40</text></g>
+<g stroke="#cbd5e1"><line x1="150" y1="340" x2="940" y2="340"/><line x1="150" y1="260" x2="940" y2="260"/><line x1="150" y1="180" x2="940" y2="180"/><line x1="150" y1="100" x2="940" y2="100"/></g>
+<rect x="240" y="100" width="170" height="320" fill="#fecaca" stroke="#991b1b" stroke-width="2"/>
+<rect x="640" y="412" width="170" height="8" fill="#bbf7d0" stroke="#166534" stroke-width="2"/>
+<g font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold"><text x="325" y="90">40</text><text x="725" y="400">1</text></g>
+<g font-size="17" text-anchor="middle" fill="#0f172a"><text x="325" y="450">Verificación débil</text><text x="325" y="472">certificado enviado</text><text x="725" y="450">Verificación fuerte</text><text x="725" y="472">registro por canal propio</text></g>
+<g font-size="16" text-anchor="middle" fill="#7f1d1d"><text x="325" y="200">P(falso | pasa)</text><text x="325" y="224" font-weight="bold">0,0404</text></g>
+<g font-size="16" text-anchor="middle" fill="#14532d"><text x="725" y="350">P(falso | pasa)</text><text x="725" y="374" font-weight="bold">0,0011</text></g>
+<rect x="40" y="495" width="920" height="55" rx="10" fill="#fef9c3" stroke="#a16207" stroke-width="1.5"/>
+<text x="500" y="529" font-size="17" text-anchor="middle" fill="#0f172a">Tasa base de 5 % y detección de 20 % frente a 98 %: supuestos inventados que muestran la estructura.</text>
+</svg>

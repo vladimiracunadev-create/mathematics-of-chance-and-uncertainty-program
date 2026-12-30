@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Costo según horas para tres estructuras de honorarios</title>
+<desc>Gráfico de líneas con unidades inventadas. Por hora: 4.500, 6.000, 9.000 y 13.500 para 30, 40, 60 y 90 horas. Fijo con exceso: 7.000, 7.000, 8.500 y 13.000. Porcentaje: 7.500 constante.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cuánto cuesta el mismo trabajo según cómo se cobre</text>
+<line x1="110" y1="70" x2="110" y2="440" stroke="#334155" stroke-width="2"/>
+<line x1="110" y1="440" x2="960" y2="440" stroke="#334155" stroke-width="2"/>
+<g font-size="15" fill="#0f172a" text-anchor="end"><text x="100" y="445">0</text><text x="100" y="315">5.000</text><text x="100" y="190">10.000</text></g>
+<g stroke="#cbd5e1"><line x1="110" y1="315" x2="960" y2="315"/><line x1="110" y1="190" x2="960" y2="190"/></g>
+<g font-size="16" fill="#0f172a" text-anchor="middle"><text x="150" y="465">30 h</text><text x="268" y="465">40 h</text><text x="504" y="465">60 h</text><text x="858" y="465">90 h</text></g>
+<polyline points="150,327.5 268,290 504,215 858,102.5" fill="none" stroke="#1d4ed8" stroke-width="4"/>
+<polyline points="150,265 268,265 504,227.5 858,115" fill="none" stroke="#b45309" stroke-width="4"/>
+<polyline points="150,252.5 858,252.5" fill="none" stroke="#15803d" stroke-width="4" stroke-dasharray="10 6"/>
+<g fill="#1d4ed8"><circle cx="150" cy="327.5" r="6"/><circle cx="268" cy="290" r="6"/><circle cx="504" cy="215" r="6"/><circle cx="858" cy="102.5" r="6"/></g>
+<g fill="#b45309"><circle cx="150" cy="265" r="6"/><circle cx="268" cy="265" r="6"/><circle cx="504" cy="227.5" r="6"/><circle cx="858" cy="115" r="6"/></g>
+<g font-size="16" font-weight="bold">
+<text x="140" y="95" fill="#1d4ed8">Línea azul: por hora</text>
+<text x="140" y="120" fill="#b45309">Línea ocre: fijo con exceso</text>
+<text x="400" y="238" fill="#15803d" text-anchor="middle">porcentaje fijo: 7.500</text>
+</g>
+<rect x="40" y="485" width="920" height="62" rx="10" fill="#fef9c3" stroke="#a16207" stroke-width="1.5"/>
+<text x="500" y="513" font-size="17" text-anchor="middle" fill="#0f172a">El porcentaje no depende de las horas, pero paga muy distinto por cada hora de trabajo:</text>
+<text x="500" y="536" font-size="17" text-anchor="middle" fill="#0f172a">250 por hora con 30 horas y 83 con 90. Cada estructura premia un comportamiento distinto.</text>
+</svg>

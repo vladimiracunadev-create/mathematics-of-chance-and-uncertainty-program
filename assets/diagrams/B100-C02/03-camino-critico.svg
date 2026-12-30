@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Camino crítico del proyecto y holgura de las otras ramas</title>
+<desc>Cadena crítica de cinco pasos con sus horas acumuladas: conteo 0, coeficiente binomial 1,2, hipergeométrica 5,2, potencia y tamaño de muestra 10,2 y proyecto 16,2. Debajo, la rama de informe reproducible acumula solo 5,8 horas antes del proyecto, de modo que tiene una holgura de 4,4 horas respecto de la potencia.</desc>
+<defs>
+<marker id="h" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker>
+</defs>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="22" text-anchor="middle" font-weight="bold" fill="#0f172a">La cadena más larga manda sobre el calendario</text>
+<text x="40" y="94" font-size="17" font-weight="bold" fill="#0f172a">Camino crítico: 16,2 horas</text>
+<g stroke="#334155" stroke-width="2">
+<rect x="30" y="110" width="150" height="90" rx="8" fill="#fecaca"/>
+<rect x="215" y="110" width="150" height="90" rx="8" fill="#fecaca"/>
+<rect x="400" y="110" width="150" height="90" rx="8" fill="#fecaca"/>
+<rect x="585" y="110" width="170" height="90" rx="8" fill="#fecaca"/>
+<rect x="790" y="110" width="170" height="90" rx="8" fill="#fecaca"/>
+</g>
+<g font-size="16" text-anchor="middle" fill="#0f172a">
+<text x="105" y="142">Conteo</text>
+<text x="105" y="170">acumula 0</text>
+<text x="290" y="142">Coef. binomial</text>
+<text x="290" y="170">acumula 1,2</text>
+<text x="475" y="142">Hipergeométrica</text>
+<text x="475" y="170">acumula 5,2</text>
+<text x="670" y="134">Potencia y tamaño</text>
+<text x="670" y="156">de muestra</text>
+<text x="670" y="182">acumula 10,2</text>
+<text x="875" y="142">Proyecto</text>
+<text x="875" y="170">acumula 16,2</text>
+</g>
+<g stroke="#334155" stroke-width="2" marker-end="url(#h)">
+<line x1="180" y1="155" x2="213" y2="155"/>
+<line x1="365" y1="155" x2="398" y2="155"/>
+<line x1="550" y1="155" x2="583" y2="155"/>
+<line x1="755" y1="155" x2="788" y2="155"/>
+</g>
+<text x="40" y="274" font-size="17" font-weight="bold" fill="#0f172a">Rama con holgura: 5,8 horas antes del proyecto</text>
+<g stroke="#334155" stroke-width="2">
+<rect x="30" y="290" width="150" height="90" rx="8" fill="#bbf7d0"/>
+<rect x="215" y="290" width="150" height="90" rx="8" fill="#fde68a"/>
+<rect x="400" y="290" width="150" height="90" rx="8" fill="#fecaca"/>
+<rect x="585" y="290" width="170" height="90" rx="8" fill="#fecaca"/>
+</g>
+<g font-size="16" text-anchor="middle" fill="#0f172a">
+<text x="105" y="322">Python básico</text>
+<text x="105" y="350">acumula 0</text>
+<text x="290" y="322">Generador</text>
+<text x="290" y="350">acumula 0,8</text>
+<text x="475" y="322">Semillas</text>
+<text x="475" y="350">acumula 2,8</text>
+<text x="670" y="322">Informe reproducible</text>
+<text x="670" y="350">acumula 5,8</text>
+</g>
+<g stroke="#334155" stroke-width="2" marker-end="url(#h)">
+<line x1="180" y1="335" x2="213" y2="335"/>
+<line x1="365" y1="335" x2="398" y2="335"/>
+<line x1="550" y1="335" x2="583" y2="335"/>
+</g>
+<rect x="60" y="420" width="880" height="100" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="458" font-size="16" text-anchor="middle" fill="#0f172a">La potencia llega con 10,2 horas acumuladas y el informe con 5,8: holgura de 4,4 horas.</text>
+<text x="500" y="486" font-size="16" text-anchor="middle" fill="#0f172a">Retrasar el informe hasta 4,4 horas no mueve el final; retrasar la hipergeométrica sí.</text>
+</svg>

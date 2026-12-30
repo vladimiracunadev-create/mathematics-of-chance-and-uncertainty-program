@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Embudo del anonimato en una población sintética</title>
+<desc>Barras en escala logarítmica con las personas compatibles al ir revelando datos de una persona ficticia en una población sintética de 60000: sin datos 60000; con la ciudad 23999; con ciudad y edad 1203; con ciudad, edad y oficio 130; con ciudad, edad, oficio y barrio 43. Los bits revelados suben de 0 a 10,45.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cada dato «inocente» estrecha el embudo</text>
+<text x="500" y="72" font-size="16" text-anchor="middle" fill="#475569">Población sintética de 60.000 personas. Largo de barra proporcional al logaritmo del número de compatibles</text>
+<text x="330" y="140" font-size="17" text-anchor="end" fill="#0f172a">nada revelado</text>
+<rect x="350" y="110" width="580" height="44" fill="#86efac" stroke="#334155" stroke-width="1"/>
+<text x="360" y="139" font-size="18" fill="#0f172a">60.000 · 0 bits</text>
+<text x="330" y="212" font-size="17" text-anchor="end" fill="#0f172a">+ ciudad</text>
+<rect x="350" y="182" width="532" height="44" fill="#bef264" stroke="#334155" stroke-width="1"/>
+<text x="360" y="211" font-size="18" fill="#0f172a">23.999 · 1,32 bits</text>
+<text x="330" y="284" font-size="17" text-anchor="end" fill="#0f172a">+ edad</text>
+<rect x="350" y="254" width="374" height="44" fill="#fde68a" stroke="#334155" stroke-width="1"/>
+<text x="360" y="283" font-size="18" fill="#0f172a">1.203 · 5,64 bits</text>
+<text x="330" y="356" font-size="17" text-anchor="end" fill="#0f172a">+ oficio</text>
+<rect x="350" y="326" width="257" height="44" fill="#fdba74" stroke="#334155" stroke-width="1"/>
+<text x="360" y="355" font-size="18" fill="#0f172a">130 · 8,85 bits</text>
+<text x="330" y="428" font-size="17" text-anchor="end" fill="#0f172a">+ barrio</text>
+<rect x="350" y="398" width="198" height="44" fill="#fca5a5" stroke="#334155" stroke-width="1"/>
+<text x="362" y="427" font-size="18" fill="#0f172a">43 · 10,45 bits</text>
+<text x="500" y="490" font-size="17" text-anchor="middle" fill="#334155">Ningún dato aislado parece identificar; juntos dejan a 43 candidatos en una ciudad de 60.000.</text>
+<text x="500" y="518" font-size="17" text-anchor="middle" fill="#334155">Cada bit divide a la mitad el número de personas compatibles.</text>
+</svg>

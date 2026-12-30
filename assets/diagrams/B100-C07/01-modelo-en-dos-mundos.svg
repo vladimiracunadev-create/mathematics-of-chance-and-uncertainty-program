@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Un modelo alternativo solo gana donde hay algo que aprender</title>
+<desc>Barras de la puntuación de Brier para tres métodos en dos mundos sintéticos. En la moneda justa: baseline 0,2500, modelo de Markov de orden uno 0,2500 y copiar el anterior 0,5023. En la moneda pegajosa con probabilidad 0,7 de repetir: baseline 0,2500, Markov 0,2099 y copiar 0,2995.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">El mismo modelo en dos mundos distintos</text>
+<text x="500" y="68" font-size="16" text-anchor="middle" fill="#475569">Puntuación de Brier en la mitad de prueba (5.000 lanzamientos): menor es mejor</text>
+<rect x="560" y="84" width="16" height="16" fill="#94a3b8" stroke="#334155"/>
+<text x="582" y="98" font-size="16" fill="#0f172a">baseline 0,5</text>
+<rect x="690" y="84" width="16" height="16" fill="#22c55e" stroke="#334155"/>
+<text x="712" y="98" font-size="16" fill="#0f172a">Markov orden 1</text>
+<rect x="840" y="84" width="16" height="16" fill="#f87171" stroke="#334155"/>
+<text x="862" y="98" font-size="16" fill="#0f172a">copiar anterior</text>
+<line x1="110" y1="450" x2="950" y2="450" stroke="#0f172a" stroke-width="2"/>
+<line x1="110" y1="130" x2="110" y2="450" stroke="#0f172a" stroke-width="2"/>
+<text x="100" y="456" font-size="16" text-anchor="end" fill="#0f172a">0</text>
+<text x="100" y="306" font-size="16" text-anchor="end" fill="#0f172a">0,25</text>
+<text x="100" y="156" font-size="16" text-anchor="end" fill="#0f172a">0,5</text>
+<line x1="106" y1="300" x2="114" y2="300" stroke="#0f172a" stroke-width="2"/>
+<line x1="106" y1="150" x2="114" y2="150" stroke="#0f172a" stroke-width="2"/>
+<line x1="110" y1="300" x2="950" y2="300" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="6 6"/>
+<rect x="150" y="300" width="90" height="150" fill="#94a3b8" stroke="#334155"/>
+<text x="195" y="290" font-size="16" text-anchor="middle" fill="#0f172a">0,2500</text>
+<rect x="250" y="300" width="90" height="150" fill="#22c55e" stroke="#334155"/>
+<text x="295" y="290" font-size="16" text-anchor="middle" fill="#0f172a">0,2500</text>
+<rect x="350" y="148" width="90" height="302" fill="#f87171" stroke="#334155"/>
+<text x="395" y="138" font-size="16" text-anchor="middle" fill="#0f172a">0,5023</text>
+<text x="295" y="486" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">Moneda justa</text>
+<text x="295" y="508" font-size="16" text-anchor="middle" fill="#475569">no hay nada que aprender</text>
+<rect x="570" y="300" width="90" height="150" fill="#94a3b8" stroke="#334155"/>
+<text x="615" y="290" font-size="16" text-anchor="middle" fill="#0f172a">0,2500</text>
+<rect x="670" y="323.7" width="90" height="126.3" fill="#22c55e" stroke="#334155"/>
+<text x="715" y="313" font-size="16" text-anchor="middle" fill="#0f172a">0,2099</text>
+<rect x="770" y="270.9" width="90" height="179.1" fill="#f87171" stroke="#334155"/>
+<text x="815" y="260" font-size="16" text-anchor="middle" fill="#0f172a">0,2995</text>
+<text x="715" y="486" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">Moneda pegajosa (repite con 0,7)</text>
+<text x="715" y="508" font-size="16" text-anchor="middle" fill="#475569">hay dependencia que aprender</text>
+</svg>

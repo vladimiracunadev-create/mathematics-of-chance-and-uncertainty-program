@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Dinero en mano y saldo posterior según el mecanismo</title>
+<desc>Tres barras horizontales para un premio de 100.000 con otros ingresos de 40.000. Con impuesto único quedan en mano 85.000 y 15.000 se pagaron ya; el saldo posterior es 0. Con retención quedan en mano 90.000, se retuvieron 10.000 y queda un saldo por pagar de 8.000. Con declaración sin retención quedan en mano 100.000 y queda un saldo por pagar de 18.000. El impuesto final es 15.000, 18.000 y 18.000 respectivamente.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Lo que hay en mano el día del cobro no es lo que queda</text>
+<text x="500" y="68" font-size="16" text-anchor="middle" fill="#334155">Premio sintético de 100.000; otros ingresos de 40.000</text>
+<rect x="150" y="100" width="18" height="18" fill="#4ade80" stroke="#14532d"/>
+<text x="176" y="115" font-size="16" fill="#0f172a">En mano el día del cobro</text>
+<rect x="400" y="100" width="18" height="18" fill="#f59e0b" stroke="#78350f"/>
+<text x="426" y="115" font-size="16" fill="#0f172a">Ya descontado por el pagador</text>
+<rect x="700" y="100" width="18" height="18" fill="#f87171" stroke="#7f1d1d"/>
+<text x="726" y="115" font-size="16" fill="#0f172a">Saldo por pagar después</text>
+<text x="140" y="205" font-size="18" text-anchor="end" fill="#0f172a" font-weight="bold">Único</text>
+<rect x="150" y="170" width="425" height="60" fill="#4ade80" stroke="#14532d"/>
+<rect x="575" y="170" width="75" height="60" fill="#f59e0b" stroke="#78350f"/>
+<text x="362" y="206" font-size="16" text-anchor="middle" fill="#0f172a">85.000</text>
+<text x="612" y="206" font-size="16" text-anchor="middle" fill="#0f172a">15.000</text>
+<text x="150" y="258" font-size="16" fill="#334155">Impuesto final 15.000; saldo posterior 0</text>
+<text x="140" y="325" font-size="18" text-anchor="end" fill="#0f172a" font-weight="bold">Retención</text>
+<rect x="150" y="290" width="450" height="60" fill="#4ade80" stroke="#14532d"/>
+<rect x="600" y="290" width="50" height="60" fill="#f59e0b" stroke="#78350f"/>
+<rect x="650" y="290" width="40" height="60" fill="#f87171" stroke="#7f1d1d"/>
+<text x="375" y="326" font-size="16" text-anchor="middle" fill="#0f172a">90.000</text>
+<text x="625" y="282" font-size="16" text-anchor="middle" fill="#0f172a">10.000</text>
+<text x="700" y="378" font-size="16" text-anchor="middle" fill="#7f1d1d" font-weight="bold">8.000 por pagar</text>
+<text x="150" y="378" font-size="16" fill="#334155">Impuesto final 18.000 = 10.000 retenidos + 8.000 de saldo</text>
+<text x="140" y="445" font-size="18" text-anchor="end" fill="#0f172a" font-weight="bold">Declaración</text>
+<rect x="150" y="410" width="500" height="60" fill="#4ade80" stroke="#14532d"/>
+<rect x="650" y="410" width="90" height="60" fill="#f87171" stroke="#7f1d1d"/>
+<text x="400" y="446" font-size="16" text-anchor="middle" fill="#0f172a">100.000</text>
+<text x="695" y="446" font-size="16" text-anchor="middle" fill="#0f172a">18.000</text>
+<text x="150" y="498" font-size="16" fill="#334155">Impuesto final 18.000; todo se paga después</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#334155">Cada barra mide 100.000 más, a la derecha, lo que se debe: lo verde se puede gastar solo si se reserva el saldo</text>
+</svg>

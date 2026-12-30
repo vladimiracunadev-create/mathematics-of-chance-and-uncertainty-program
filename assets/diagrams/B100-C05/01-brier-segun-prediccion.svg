@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Puntuación de Brier esperada de tres predicciones constantes</title>
+<desc>Barras agrupadas para tres monedas con probabilidad de cara 0,5, 0,6 y 0,9. Para cada una se muestra la puntuación de Brier de predecir siempre 0,5, de predecir la probabilidad verdadera y de predecir siempre 0,99. Valores: 0,25, 0,25 y 0,4901 para p 0,5; 0,25, 0,24 y 0,3921 para p 0,6; 0,25, 0,09 y 0,0981 para p 0,9.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Qué puntuación obtiene cada predicción constante</text>
+<text x="500" y="68" font-size="16" text-anchor="middle" fill="#475569">Puntuación de Brier esperada: menor es mejor</text>
+<rect x="640" y="84" width="16" height="16" fill="#94a3b8" stroke="#334155"/>
+<text x="662" y="98" font-size="16" fill="#0f172a">siempre 0,5</text>
+<rect x="760" y="84" width="16" height="16" fill="#22c55e" stroke="#334155"/>
+<text x="782" y="98" font-size="16" fill="#0f172a">la verdadera</text>
+<rect x="880" y="84" width="16" height="16" fill="#f87171" stroke="#334155"/>
+<text x="902" y="98" font-size="16" fill="#0f172a">siempre 0,99</text>
+<line x1="110" y1="450" x2="950" y2="450" stroke="#0f172a" stroke-width="2"/>
+<line x1="110" y1="130" x2="110" y2="450" stroke="#0f172a" stroke-width="2"/>
+<text x="100" y="456" font-size="16" text-anchor="end" fill="#0f172a">0</text>
+<text x="100" y="306" font-size="16" text-anchor="end" fill="#0f172a">0,25</text>
+<text x="100" y="156" font-size="16" text-anchor="end" fill="#0f172a">0,5</text>
+<line x1="106" y1="300" x2="114" y2="300" stroke="#0f172a" stroke-width="2"/>
+<line x1="106" y1="150" x2="114" y2="150" stroke="#0f172a" stroke-width="2"/>
+<line x1="110" y1="300" x2="950" y2="300" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="6 6"/>
+<rect x="150" y="300" width="70" height="150" fill="#94a3b8" stroke="#334155"/>
+<text x="185" y="290" font-size="16" text-anchor="middle" fill="#0f172a">0,2500</text>
+<rect x="225" y="300" width="70" height="150" fill="#22c55e" stroke="#334155"/>
+<text x="260" y="290" font-size="16" text-anchor="middle" fill="#0f172a">0,2500</text>
+<rect x="300" y="156" width="70" height="294" fill="#f87171" stroke="#334155"/>
+<text x="335" y="146" font-size="16" text-anchor="middle" fill="#0f172a">0,4901</text>
+<text x="260" y="486" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">p = 0,5</text>
+<rect x="430" y="300" width="70" height="150" fill="#94a3b8" stroke="#334155"/>
+<text x="465" y="290" font-size="16" text-anchor="middle" fill="#0f172a">0,2500</text>
+<rect x="505" y="306" width="70" height="144" fill="#22c55e" stroke="#334155"/>
+<text x="540" y="296" font-size="16" text-anchor="middle" fill="#0f172a">0,2400</text>
+<rect x="580" y="215" width="70" height="235" fill="#f87171" stroke="#334155"/>
+<text x="615" y="205" font-size="16" text-anchor="middle" fill="#0f172a">0,3921</text>
+<text x="540" y="486" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">p = 0,6</text>
+<rect x="710" y="300" width="70" height="150" fill="#94a3b8" stroke="#334155"/>
+<text x="745" y="290" font-size="16" text-anchor="middle" fill="#0f172a">0,2500</text>
+<rect x="785" y="396" width="70" height="54" fill="#22c55e" stroke="#334155"/>
+<text x="820" y="386" font-size="16" text-anchor="middle" fill="#0f172a">0,0900</text>
+<rect x="860" y="391" width="70" height="59" fill="#f87171" stroke="#334155"/>
+<text x="895" y="381" font-size="16" text-anchor="middle" fill="#0f172a">0,0981</text>
+<text x="820" y="486" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">p = 0,9</text>
+<text x="500" y="530" font-size="16" text-anchor="middle" fill="#475569">Con p = 0,5 la predicción 0,5 ya es la mejor posible; con p = 0,9 queda muy lejos de ella</text>
+</svg>

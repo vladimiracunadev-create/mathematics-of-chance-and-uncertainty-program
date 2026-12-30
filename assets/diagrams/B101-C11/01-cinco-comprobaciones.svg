@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cinco comprobaciones en cadena para una credencial ficticia</title>
+<desc>Cinco cajas en fila: formato y dígito, registro, nombre, estado y vigencia. Debajo de cada una, el caso ficticio que cae allí. Solo el caso que supera las cinco comprobaciones es aceptado.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="23" text-anchor="middle" fill="#0f172a" font-weight="bold">Una credencial se acepta solo si pasa las cinco puertas</text>
+<g font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">
+<rect x="20" y="70" width="175" height="80" rx="8" fill="#dbeafe" stroke="#1e40af" stroke-width="2"/><text x="107" y="105">1. Formato</text><text x="107" y="128">y dígito</text>
+<rect x="215" y="70" width="175" height="80" rx="8" fill="#dbeafe" stroke="#1e40af" stroke-width="2"/><text x="302" y="105">2. Número en</text><text x="302" y="128">el registro</text>
+<rect x="410" y="70" width="175" height="80" rx="8" fill="#dbeafe" stroke="#1e40af" stroke-width="2"/><text x="497" y="105">3. Nombre</text><text x="497" y="128">coincide</text>
+<rect x="605" y="70" width="175" height="80" rx="8" fill="#dbeafe" stroke="#1e40af" stroke-width="2"/><text x="692" y="105">4. Estado</text><text x="692" y="128">activo</text>
+<rect x="800" y="70" width="175" height="80" rx="8" fill="#dbeafe" stroke="#1e40af" stroke-width="2"/><text x="887" y="105">5. Vigencia</text><text x="887" y="128">al día</text>
+</g>
+<g stroke="#475569" stroke-width="3"><line x1="195" y1="110" x2="215" y2="110"/><line x1="390" y1="110" x2="410" y2="110"/><line x1="585" y1="110" x2="605" y2="110"/><line x1="780" y1="110" x2="800" y2="110"/></g>
+<g stroke="#991b1b" stroke-width="3"><line x1="107" y1="150" x2="107" y2="200"/><line x1="302" y1="150" x2="302" y2="200"/><line x1="497" y1="150" x2="497" y2="200"/><line x1="692" y1="150" x2="692" y2="200"/><line x1="887" y1="150" x2="887" y2="200"/></g>
+<g font-size="15" text-anchor="middle" fill="#7f1d1d">
+<rect x="20" y="200" width="175" height="150" rx="8" fill="#fee2e2" stroke="#991b1b" stroke-width="2"/><text x="107" y="230" font-weight="bold">Cae aquí</text><text x="107" y="256">licencia</text><text x="107" y="276">104233-1</text><text x="107" y="302">el dígito de</text><text x="107" y="322">control no cuadra</text>
+<rect x="215" y="200" width="175" height="150" rx="8" fill="#fee2e2" stroke="#991b1b" stroke-width="2"/><text x="302" y="230" font-weight="bold">Cae aquí</text><text x="302" y="256">licencia</text><text x="302" y="276">555555-8</text><text x="302" y="302">el número no</text><text x="302" y="322">figura</text>
+<rect x="410" y="200" width="175" height="150" rx="8" fill="#fee2e2" stroke="#991b1b" stroke-width="2"/><text x="497" y="230" font-weight="bold">Cae aquí</text><text x="497" y="256">nombre distinto</text><text x="497" y="276">del titular</text><text x="497" y="302">número ajeno</text><text x="497" y="322">prestado</text>
+<rect x="605" y="200" width="175" height="150" rx="8" fill="#fee2e2" stroke="#991b1b" stroke-width="2"/><text x="692" y="230" font-weight="bold">Cae aquí</text><text x="692" y="256">titular con</text><text x="692" y="276">estado</text><text x="692" y="302">«suspendida»</text>
+<rect x="800" y="200" width="175" height="150" rx="8" fill="#fee2e2" stroke="#991b1b" stroke-width="2"/><text x="887" y="230" font-weight="bold">Cae aquí</text><text x="887" y="256">titular activa</text><text x="887" y="276">pero vencida</text><text x="887" y="302">en 2025</text>
+</g>
+<rect x="20" y="385" width="955" height="70" rx="8" fill="#dcfce7" stroke="#166534" stroke-width="2"/>
+<text x="497" y="415" font-size="18" text-anchor="middle" fill="#14532d" font-weight="bold">Aceptada: solo el caso que pasa las cinco comprobaciones</text>
+<text x="497" y="441" font-size="16" text-anchor="middle" fill="#14532d">formato, registro, nombre, estado y vigencia coinciden</text>
+<rect x="20" y="475" width="955" height="70" rx="10" fill="#fef9c3" stroke="#a16207" stroke-width="1.5"/>
+<text x="497" y="503" font-size="16" text-anchor="middle" fill="#0f172a">El registro se consulta por un canal propio, no por el enlace que envía el candidato.</text>
+<text x="497" y="527" font-size="16" text-anchor="middle" fill="#0f172a">Todos los nombres y números de la figura son inventados.</text>
+</svg>

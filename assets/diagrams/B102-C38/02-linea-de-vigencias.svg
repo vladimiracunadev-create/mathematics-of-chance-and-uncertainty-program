@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Línea de tiempo de vigencias con una fecha de corte</title>
+<desc>Una línea de tiempo con dos reglas ficticias: V1 vigente del 1 de enero de 2024 al 31 de diciembre de 2025 y V2 vigente desde el 1 de enero de 2026. Dos cobros, el 31 de diciembre de 2025 y el 1 de enero de 2026, caen en reglas distintas. Debajo, ejemplos de conjuntos defectuosos: solape y hueco.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La fecha del hecho decide la regla</text>
+<text x="500" y="62" font-size="16" text-anchor="middle" fill="#334155">Dos reglas ficticias y un corte de un solo día</text>
+<rect x="60" y="110" width="500" height="60" fill="#dbeafe" stroke="#1e3a8a" stroke-width="2"/>
+<text x="310" y="147" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">V1: único 10 %, retención 5 %</text>
+<rect x="560" y="110" width="380" height="60" fill="#dcfce7" stroke="#14532d" stroke-width="2"/>
+<text x="750" y="147" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">V2: único 15 %, retención 10 %</text>
+<text x="60" y="200" font-size="16" fill="#334155">1 ene 2024</text>
+<text x="560" y="200" font-size="16" text-anchor="middle" fill="#334155">1 ene 2026</text>
+<text x="940" y="200" font-size="16" text-anchor="end" fill="#334155">sin fin</text>
+<line x1="545" y1="215" x2="545" y2="260" stroke="#7f1d1d" stroke-width="3"/>
+<line x1="575" y1="215" x2="575" y2="260" stroke="#7f1d1d" stroke-width="3"/>
+<text x="500" y="285" font-size="17" text-anchor="middle" fill="#7f1d1d" font-weight="bold">cobro 31 dic 2025: V1</text>
+<text x="660" y="285" font-size="17" fill="#7f1d1d" font-weight="bold">cobro 1 ene 2026: V2</text>
+<rect x="60" y="310" width="880" height="80" rx="8" fill="#ffffff" stroke="#64748b"/>
+<text x="500" y="340" font-size="17" text-anchor="middle" fill="#0f172a">Mismo premio de 100000 y otros ingresos de 40000: saldo con retención +13000 con V1</text>
+<text x="500" y="368" font-size="17" text-anchor="middle" fill="#0f172a">y +4000 con V2; un día de diferencia cambia todas las cifras</text>
+<text x="500" y="420" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">Defectos que el validador debe atrapar</text>
+<rect x="60" y="440" width="430" height="95" rx="8" fill="#fee2e2" stroke="#7f1d1d" stroke-width="2"/>
+<text x="275" y="472" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Solape</text>
+<text x="275" y="500" font-size="16" text-anchor="middle" fill="#0f172a">dos reglas vigentes el mismo día:</text>
+<text x="275" y="522" font-size="16" text-anchor="middle" fill="#0f172a">el resultado sería ambiguo</text>
+<rect x="510" y="440" width="430" height="95" rx="8" fill="#fef9c3" stroke="#713f12" stroke-width="2"/>
+<text x="725" y="472" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Hueco</text>
+<text x="725" y="500" font-size="16" text-anchor="middle" fill="#0f172a">fechas sin ninguna regla:</text>
+<text x="725" y="522" font-size="16" text-anchor="middle" fill="#0f172a">se detiene, no inventa</text>
+</svg>

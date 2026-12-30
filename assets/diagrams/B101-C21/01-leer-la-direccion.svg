@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cómo leer una dirección para saber a quién pertenece</title>
+<desc>Una dirección sintética con cuatro bloques separados por puntos: loteria-ejemplo, test, cobro-rapido y test. Los dos últimos bloques, cobro-rapido.test, son el dominio real; lo que está a la izquierda es solo un prefijo que puede escribir cualquiera. Debajo, la clasificación de siete direcciones sintéticas.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">El dueño de una dirección está al final, no al principio</text>
+<rect x="40" y="70" width="270" height="60" rx="8" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<rect x="320" y="70" width="90" height="60" rx="8" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<rect x="420" y="70" width="230" height="60" rx="8" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<rect x="660" y="70" width="90" height="60" rx="8" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="175" y="108" font-size="17" text-anchor="middle" fill="#0f172a">loteria-ejemplo</text>
+<text x="365" y="108" font-size="17" text-anchor="middle" fill="#0f172a">test</text>
+<text x="535" y="108" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">cobro-rapido</text>
+<text x="705" y="108" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">test</text>
+<text x="240" y="160" font-size="15" text-anchor="middle" fill="#92400e">prefijo que puede escribir cualquiera</text>
+<text x="600" y="160" font-size="15" text-anchor="middle" fill="#991b1b" font-weight="bold">dominio real: cobro-rapido.test</text>
+<text x="770" y="104" font-size="14" fill="#475569">Se lee de derecha</text><text x="770" y="124" font-size="14" fill="#475569">a izquierda</text>
+<rect x="40" y="190" width="920" height="320" rx="10" fill="#ffffff" stroke="#475569" stroke-width="2"/>
+<text x="500" y="222" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Dominio oficial sintético: loteria-ejemplo.test</text>
+<g font-size="15" fill="#0f172a">
+<text x="70" y="262">loteria-ejemplo.test</text><text x="560" y="262" fill="#166534" font-weight="bold">oficial</text>
+<text x="70" y="294">premios.loteria-ejemplo.test</text><text x="560" y="294" fill="#92400e" font-weight="bold">subdominio: comprobar el principal</text>
+<text x="70" y="326">loteria-ejernplo.test</text><text x="560" y="326" fill="#991b1b" font-weight="bold">parecido engañoso (rn por m)</text>
+<text x="70" y="358">l0teria-ejemplo.test</text><text x="560" y="358" fill="#991b1b" font-weight="bold">parecido engañoso (0 por o)</text>
+<text x="70" y="390">loteria-ejemplo-premios.test</text><text x="560" y="390" fill="#991b1b" font-weight="bold">contiene el nombre, no es oficial</text>
+<text x="70" y="422">loteria-ejemplo.test.cobro-rapido.test</text><text x="560" y="422" fill="#991b1b" font-weight="bold">dominio real: cobro-rapido.test</text>
+<text x="70" y="470">otra-cosa.test</text><text x="560" y="470" fill="#991b1b" font-weight="bold">ajeno</text>
+</g>
+</svg>

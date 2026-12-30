@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Intervalo de Wilson para 7 defectuosas de 200 según dos implementaciones y una con defecto</title>
+<desc>Eje horizontal de 0 a 0,08. Tres barras de intervalo: la implementación del autor y la del revisor coinciden de 0,0171 a 0,0705; la versión con el valor z equivocado de 1,64 queda más estrecha, de 0,0191 a 0,0632, y la comparación la delata.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Dos implementaciones independientes: coinciden o delatan un defecto</text>
+<text x="500" y="78" font-size="16" text-anchor="middle" fill="#475569">Intervalo de Wilson del 95 % para 7 defectuosas entre 200 piezas</text>
+<line x1="80" y1="450" x2="920" y2="450" stroke="#334155" stroke-width="2"/>
+<line x1="80" y1="440" x2="80" y2="460" stroke="#334155" stroke-width="2"/>
+<text x="80" y="485" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<line x1="290" y1="440" x2="290" y2="460" stroke="#334155" stroke-width="2"/>
+<text x="290" y="485" font-size="16" text-anchor="middle" fill="#0f172a">0,02</text>
+<line x1="500" y1="440" x2="500" y2="460" stroke="#334155" stroke-width="2"/>
+<text x="500" y="485" font-size="16" text-anchor="middle" fill="#0f172a">0,04</text>
+<line x1="710" y1="440" x2="710" y2="460" stroke="#334155" stroke-width="2"/>
+<text x="710" y="485" font-size="16" text-anchor="middle" fill="#0f172a">0,06</text>
+<line x1="920" y1="440" x2="920" y2="460" stroke="#334155" stroke-width="2"/>
+<text x="920" y="485" font-size="16" text-anchor="middle" fill="#0f172a">0,08</text>
+<text x="80" y="135" font-size="18" fill="#0f172a" font-weight="bold">Autor (fórmula cerrada)</text>
+<rect x="260" y="150" width="560" height="36" fill="#2563eb"/>
+<text x="260" y="212" font-size="16" fill="#0f172a">0,0171</text>
+<text x="820" y="212" font-size="16" text-anchor="end" fill="#0f172a">0,0705</text>
+<text x="80" y="255" font-size="18" fill="#0f172a" font-weight="bold">Revisor (bisección desde la definición)</text>
+<rect x="260" y="270" width="560" height="36" fill="#16a34a"/>
+<text x="260" y="332" font-size="16" fill="#0f172a">0,0171</text>
+<text x="820" y="332" font-size="16" text-anchor="end" fill="#0f172a">0,0705</text>
+<text x="540" y="332" font-size="16" text-anchor="middle" fill="#15803d" font-weight="bold">diferencia entre ambos: 1,4e-17</text>
+<text x="80" y="375" font-size="18" fill="#0f172a" font-weight="bold">Autor con z = 1,64 por error</text>
+<rect x="281" y="390" width="463" height="36" fill="#dc2626"/>
+<text x="512" y="415" font-size="16" text-anchor="middle" fill="#ffffff" font-weight="bold">0,0191 a 0,0632: distinto, detectado</text>
+</svg>
