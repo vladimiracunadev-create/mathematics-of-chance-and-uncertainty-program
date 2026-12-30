@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Circuito que prepara los cuatro estados de Bell</title>
+<desc>Un circuito con una puerta H sobre el primer qubit seguida de una CNOT. A la derecha, la tabla de entradas y salidas: 00 produce Phi más, 01 produce Psi más, 10 produce Phi menos y 11 produce Psi menos.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">H y luego CNOT: de cuatro bits a cuatro estados</text>
+<text x="40" y="190" font-size="20" fill="#0f172a">q0 = x</text>
+<text x="40" y="320" font-size="20" fill="#0f172a">q1 = y</text>
+<line x1="130" y1="185" x2="470" y2="185" stroke="#334155" stroke-width="3"/>
+<line x1="130" y1="315" x2="470" y2="315" stroke="#334155" stroke-width="3"/>
+<rect x="170" y="155" width="70" height="60" rx="8" fill="#ffedd5" stroke="#f97316" stroke-width="2"/>
+<text x="205" y="195" font-size="26" text-anchor="middle" fill="#0f172a">H</text>
+<circle cx="360" cy="185" r="12" fill="#0f172a"/>
+<line x1="360" y1="185" x2="360" y2="315" stroke="#0f172a" stroke-width="3"/>
+<circle cx="360" cy="315" r="28" fill="#ffffff" stroke="#0f172a" stroke-width="3"/>
+<line x1="332" y1="315" x2="388" y2="315" stroke="#0f172a" stroke-width="3"/>
+<line x1="360" y1="287" x2="360" y2="343" stroke="#0f172a" stroke-width="3"/>
+<text x="300" y="420" font-size="19" text-anchor="middle" fill="#0f172a">Entrada |xy&#8250;, salida |&#946;xy&#8250;</text>
+<text x="300" y="450" font-size="17" text-anchor="middle" fill="#475569">Primero H sobre q0, despu&#233;s CNOT con control q0.</text>
+<rect x="540" y="90" width="420" height="360" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="750" y="128" font-size="21" font-weight="bold" text-anchor="middle" fill="#0f172a">Tabla del circuito</text>
+<rect x="560" y="150" width="380" height="60" fill="#dbeafe"/>
+<text x="590" y="188" font-size="22" fill="#0f172a">00</text><text x="660" y="188" font-size="22" fill="#0f172a">&#8594;</text><text x="710" y="188" font-size="22" fill="#0f172a">&#934;+ = (00 + 11)/&#8730;2</text>
+<rect x="560" y="220" width="380" height="60" fill="#dcfce7"/>
+<text x="590" y="258" font-size="22" fill="#0f172a">01</text><text x="660" y="258" font-size="22" fill="#0f172a">&#8594;</text><text x="710" y="258" font-size="22" fill="#0f172a">&#936;+ = (01 + 10)/&#8730;2</text>
+<rect x="560" y="290" width="380" height="60" fill="#fef9c3"/>
+<text x="590" y="328" font-size="22" fill="#0f172a">10</text><text x="660" y="328" font-size="22" fill="#0f172a">&#8594;</text><text x="710" y="328" font-size="22" fill="#0f172a">&#934;&#8722; = (00 &#8722; 11)/&#8730;2</text>
+<rect x="560" y="360" width="380" height="60" fill="#fee2e2"/>
+<text x="590" y="398" font-size="22" fill="#0f172a">11</text><text x="660" y="398" font-size="22" fill="#0f172a">&#8594;</text><text x="710" y="398" font-size="22" fill="#0f172a">&#936;&#8722; = (01 &#8722; 10)/&#8730;2</text>
+<text x="500" y="510" font-size="18" text-anchor="middle" fill="#0f172a">Los cuatro estados son ortonormales: forman una base de dos qubits.</text>
+<text x="500" y="538" font-size="16" text-anchor="middle" fill="#475569">Secci&#243;n 1 y 2 del laboratorio.</text>
+</svg>

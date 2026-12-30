@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Tres fuentes de error a lo largo de un circuito</title>
+<desc>Una línea de tiempo con tres tramos: preparación, puertas y espera, y lectura. Debajo de cada tramo, una caja describe el tipo de error: error de preparación, error de puerta y de espera que se acumula, y error de lectura. Una flecha final indica que los errores de puerta crecen con la profundidad.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Dónde entra el ruido en un circuito real</text>
+<line x1="60" y1="130" x2="940" y2="130" stroke="#0f172a" stroke-width="4"/>
+<polygon points="940,130 922,121 922,139" fill="#0f172a"/>
+<rect x="70" y="100" width="200" height="60" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="170" y="138" font-size="20" text-anchor="middle" fill="#0f172a">preparar |0⟩</text>
+<rect x="340" y="100" width="300" height="60" fill="#c7d2fe" stroke="#334155" stroke-width="2"/>
+<text x="490" y="138" font-size="20" text-anchor="middle" fill="#0f172a">puertas y esperas</text>
+<rect x="710" y="100" width="200" height="60" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="810" y="138" font-size="20" text-anchor="middle" fill="#0f172a">leer</text>
+<line x1="170" y1="160" x2="170" y2="230" stroke="#334155" stroke-width="2"/>
+<line x1="490" y1="160" x2="490" y2="230" stroke="#334155" stroke-width="2"/>
+<line x1="810" y1="160" x2="810" y2="230" stroke="#334155" stroke-width="2"/>
+<rect x="40" y="230" width="260" height="170" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="170" y="265" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">Error de preparación</text>
+<text x="170" y="300" font-size="17" text-anchor="middle" fill="#0f172a">El estado inicial no es</text>
+<text x="170" y="325" font-size="17" text-anchor="middle" fill="#0f172a">exactamente cero.</text>
+<text x="170" y="360" font-size="17" text-anchor="middle" fill="#0f172a">Ocurre una vez.</text>
+<rect x="350" y="230" width="280" height="170" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="490" y="265" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">Error de puerta y espera</text>
+<text x="490" y="300" font-size="17" text-anchor="middle" fill="#0f172a">Cada puerta falla un poco</text>
+<text x="490" y="325" font-size="17" text-anchor="middle" fill="#0f172a">y el tiempo degrada el estado.</text>
+<text x="490" y="360" font-size="17" text-anchor="middle" fill="#0f172a">Se acumula con la profundidad.</text>
+<rect x="680" y="230" width="260" height="170" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="810" y="265" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">Error de lectura</text>
+<text x="810" y="300" font-size="17" text-anchor="middle" fill="#0f172a">El medidor da el bit</text>
+<text x="810" y="325" font-size="17" text-anchor="middle" fill="#0f172a">equivocado a veces.</text>
+<text x="810" y="360" font-size="17" text-anchor="middle" fill="#0f172a">Ocurre una vez por qubit.</text>
+<rect x="100" y="440" width="800" height="90" fill="#fef3c7" stroke="#334155" stroke-width="2"/>
+<text x="500" y="478" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">Solo el tramo central crece con la longitud del circuito</text>
+<text x="500" y="508" font-size="17" text-anchor="middle" fill="#0f172a">Por eso los circuitos poco profundos son más fiables que los largos.</text>
+</svg>

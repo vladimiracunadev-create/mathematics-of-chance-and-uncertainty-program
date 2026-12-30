@@ -3,9 +3,9 @@
 
 # 📘 Bloque 103 — Banca nacional, internacional y gestión financiera
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 2092 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 2123 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-2092-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-2123-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -116,8 +116,8 @@ A la izquierda hay una sola columna: una parte verde, cubierta hasta el tope, y 
 <!-- clases:inicio -->
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
-| [B103-C01 — Qué es un depósito y qué es un activo custodiado](B103-C01.md) | 📝 ficha (por desarrollar) | B01, B63, B101 |
-| [B103-C02 — Cuentas corrientes, vista y ahorro](B103-C02.md) | 📝 ficha (por desarrollar) | B01, B63, B101 |
+| [B103-C01 — Qué es un depósito y qué es un activo custodiado](B103-C01.md) | ✅ desarrollada | B01, B63, B101 |
+| [B103-C02 — Cuentas corrientes, vista y ahorro](B103-C02.md) | ✅ desarrollada | B01, B63, B101 |
 | [B103-C03 — Depósitos a plazo y certificados de depósito](B103-C03.md) | 📝 ficha (por desarrollar) | B01, B63, B101 |
 | [B103-C04 — Garantía estatal y cobertura según producto y titular](B103-C04.md) | 📝 ficha (por desarrollar) | B01, B63, B101 |
 | [B103-C05 — Riesgo de concentración bancaria](B103-C05.md) | 📝 ficha (por desarrollar) | B01, B63, B101 |

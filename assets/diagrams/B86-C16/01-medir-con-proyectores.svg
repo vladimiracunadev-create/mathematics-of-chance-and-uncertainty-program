@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Medir con proyectores: la longitud al cuadrado de la parte proyectada es la probabilidad</title>
+<desc>Plano con el eje horizontal del estado cero y el vertical del estado uno. El estado de amplitudes 0,6 y 0,8 se proyecta sobre cada eje. La parte sobre cero tiene longitud 0,6 y la sobre uno 0,8; los cuadrados, 0,36 y 0,64, son las probabilidades. Tras la medición el vector proyectado se normaliza y queda uno de los dos ejes.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Proyectar, medir la longitud al cuadrado y normalizar</text>
+<line x1="220" y1="430" x2="590" y2="430" stroke="#334155" stroke-width="2"/>
+<line x1="250" y1="460" x2="250" y2="150" stroke="#334155" stroke-width="2"/>
+<text x="590" y="456" font-size="18" text-anchor="middle" fill="#0f172a">|0⟩</text>
+<text x="226" y="166" font-size="18" text-anchor="middle" fill="#0f172a">|1⟩</text>
+<line x1="250" y1="430" x2="430.0" y2="190.0" stroke="#dc2626" stroke-width="4"/>
+<circle cx="430.0" cy="190.0" r="7" fill="#dc2626"/>
+<text x="444.0" y="184.0" font-size="18" text-anchor="start" fill="#0f172a">ψ (0,6; 0,8)</text>
+<line x1="430.0" y1="190.0" x2="430.0" y2="430" stroke="#64748b" stroke-width="2" stroke-dasharray="7 5"/>
+<line x1="430.0" y1="190.0" x2="250" y2="190.0" stroke="#64748b" stroke-width="2" stroke-dasharray="7 5"/>
+<line x1="250" y1="424" x2="430.0" y2="424" stroke="#2563eb" stroke-width="6"/>
+<line x1="256" y1="430" x2="256" y2="190.0" stroke="#16a34a" stroke-width="6"/>
+<text x="340.0" y="460" font-size="17" text-anchor="middle" fill="#0f172a">P₀ψ: longitud 0,6</text>
+<text x="272" y="310.0" font-size="17" text-anchor="start" fill="#0f172a">P₁ψ: longitud 0,8</text>
+<rect x="600" y="110" width="370" height="380" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="785" y="148" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">Regla de Born con proyectores</text>
+<text x="620" y="192" font-size="18" text-anchor="start" fill="#0f172a">p₀ = ‖P₀ψ‖² = 0,6² = 0,36</text>
+<text x="620" y="224" font-size="18" text-anchor="start" fill="#0f172a">p₁ = ‖P₁ψ‖² = 0,8² = 0,64</text>
+<text x="620" y="256" font-size="18" text-anchor="start" fill="#0f172a">p₀ + p₁ = 1</text>
+<text x="620" y="304" font-size="18" text-anchor="start" fill="#0f172a" font-weight="bold">Estado posterior:</text>
+<text x="620" y="334" font-size="17" text-anchor="start" fill="#0f172a">si sale 0, P₀ψ / 0,6 = |0⟩</text>
+<text x="620" y="362" font-size="17" text-anchor="start" fill="#0f172a">si sale 1, P₁ψ / 0,8 = |1⟩</text>
+<text x="620" y="410" font-size="17" text-anchor="start" fill="#0f172a">El divisor de la normalización</text>
+<text x="620" y="436" font-size="17" text-anchor="start" fill="#0f172a">es la raíz de la probabilidad.</text>
+</svg>

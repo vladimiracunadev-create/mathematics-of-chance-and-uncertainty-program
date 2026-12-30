@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>La puerta CNOT copia la base computacional pero entrelaza una superposición</title>
+<desc>Circuito con una puerta CNOT cuyo control es el qubit a copiar y cuyo objetivo empieza en cero. Para cero y uno la salida es una copia exacta, con fidelidad 1. Para el estado más, la salida es un par entrelazado y la fidelidad con dos copias de más es 0,5.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">CNOT copia bits, no estados cuánticos</text>
+<line x1="80" y1="130" x2="420" y2="130" stroke="#334155" stroke-width="3"/>
+<line x1="80" y1="210" x2="420" y2="210" stroke="#334155" stroke-width="3"/>
+<circle cx="250" cy="130" r="9" fill="#334155"/>
+<line x1="250" y1="130" x2="250" y2="228" stroke="#334155" stroke-width="3"/>
+<circle cx="250" cy="210" r="18" fill="#f8fafc" stroke="#334155" stroke-width="3"/>
+<line x1="232" y1="210" x2="268" y2="210" stroke="#334155" stroke-width="3"/>
+<text x="70" y="136" font-size="18" text-anchor="end" fill="#0f172a">|ψ⟩</text>
+<text x="70" y="216" font-size="18" text-anchor="end" fill="#0f172a">|0⟩</text>
+<text x="500" y="136" font-size="18" fill="#0f172a">a|0⟩ + b|1⟩ entra como control</text>
+<text x="500" y="216" font-size="18" fill="#0f172a">objetivo inicial |0⟩</text>
+<text x="500" y="270" font-size="18" fill="#0f172a" font-weight="bold">salida: a|00⟩ + b|11⟩</text>
+<rect x="40" y="310" width="290" height="190" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="185" y="345" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">ψ = |0⟩</text>
+<text x="185" y="378" font-size="18" text-anchor="middle" fill="#0f172a">sale |00⟩</text>
+<text x="185" y="411" font-size="18" text-anchor="middle" fill="#0f172a">ideal |00⟩</text>
+<text x="185" y="454" font-size="18" text-anchor="middle" fill="#14532d" font-weight="bold">fidelidad 1</text>
+<rect x="355" y="310" width="290" height="190" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="500" y="345" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">ψ = |1⟩</text>
+<text x="500" y="378" font-size="18" text-anchor="middle" fill="#0f172a">sale |11⟩</text>
+<text x="500" y="411" font-size="18" text-anchor="middle" fill="#0f172a">ideal |11⟩</text>
+<text x="500" y="454" font-size="18" text-anchor="middle" fill="#14532d" font-weight="bold">fidelidad 1</text>
+<rect x="670" y="310" width="290" height="190" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="815" y="345" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">ψ = |+⟩</text>
+<text x="815" y="378" font-size="18" text-anchor="middle" fill="#0f172a">sale (|00⟩ + |11⟩)/√2</text>
+<text x="815" y="411" font-size="18" text-anchor="middle" fill="#0f172a">ideal |+⟩|+⟩</text>
+<text x="815" y="454" font-size="18" text-anchor="middle" fill="#7f1d1d" font-weight="bold">fidelidad 0,5</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#475569">La puerta es la misma; solo copia los estados de la base en que actúa como control.</text>
+</svg>

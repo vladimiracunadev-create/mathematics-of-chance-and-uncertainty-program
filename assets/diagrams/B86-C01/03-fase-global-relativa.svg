@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Fase global y fase relativa de un qubit</title>
+<desc>Dos paneles. En el izquierdo, multiplicar ambas amplitudes por el mismo factor de fase no cambia el punto de la esfera ni ninguna probabilidad. En el derecho, multiplicar solo una amplitud cambia el punto, aunque la probabilidad en la base Z no cambie.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Dos fases distintas, dos efectos distintos</text>
+<rect x="30" y="70" width="450" height="440" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<rect x="520" y="70" width="450" height="440" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="255" y="105" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Fase global</text>
+<text x="745" y="105" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Fase relativa</text>
+<rect x="70" y="130" width="370" height="60" rx="8" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="255" y="168" font-size="18" text-anchor="middle" fill="#0f172a">(a, b)  →  (e^{iγ} a, e^{iγ} b)</text>
+<rect x="560" y="130" width="370" height="60" rx="8" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="745" y="168" font-size="18" text-anchor="middle" fill="#0f172a">(a, b)  →  (a, e^{iφ} b)</text>
+<circle cx="255" cy="320" r="85" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+<circle cx="255" cy="320" r="9" fill="#0f172a"/>
+<text x="255" y="300" font-size="16" text-anchor="middle" fill="#0f172a">mismo punto</text>
+<circle cx="745" cy="320" r="85" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+<ellipse cx="745" cy="320" rx="85" ry="26" fill="none" stroke="#64748b" stroke-width="2" stroke-dasharray="6 5"/>
+<circle cx="800" cy="340" r="9" fill="#0f172a"/>
+<circle cx="700" cy="300" r="9" fill="#b45309"/>
+<text x="860" y="346" font-size="16" fill="#0f172a">φ = π/2</text>
+<text x="620" y="296" font-size="16" fill="#92400e">φ = 0</text>
+<text x="255" y="445" font-size="16" text-anchor="middle" fill="#0f172a">Ninguna probabilidad cambia,</text>
+<text x="255" y="472" font-size="16" text-anchor="middle" fill="#0f172a">en ninguna base. No es observable.</text>
+<text x="745" y="445" font-size="16" text-anchor="middle" fill="#0f172a">P(0) y P(1) no cambian,</text>
+<text x="745" y="472" font-size="16" text-anchor="middle" fill="#0f172a">pero sí las de otras bases.</text>
+<text x="500" y="540" font-size="16" text-anchor="middle" fill="#334155">Ejemplo de la clase: |+⟩ y |i⟩ difieren en una fase relativa de π/2.</text>
+</svg>

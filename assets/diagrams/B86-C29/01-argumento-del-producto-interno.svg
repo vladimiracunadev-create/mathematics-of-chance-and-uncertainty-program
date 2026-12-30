@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>El argumento del producto interno contra la clonación universal</title>
+<desc>Un clonador unitario ideal llevaría el estado psi con un registro en cero a dos copias de psi. Como las operaciones unitarias conservan el producto interno, el producto interno x antes del clonado debería ser igual a x al cuadrado después. Esa ecuación solo se cumple si x vale 0 o 1. Una recta numérica marca los valores permitidos y el valor 0,707 de cero y más, que no cumple la igualdad.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un clonador unitario obligaría a que x = x²</text>
+<rect x="40" y="80" width="260" height="90" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="170" y="115" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Antes</text>
+<text x="170" y="148" font-size="18" text-anchor="middle" fill="#0f172a">|ψ⟩|0⟩ y |φ⟩|0⟩</text>
+<line x1="305" y1="125" x2="395" y2="125" stroke="#334155" stroke-width="3"/>
+<polygon points="395,115 415,125 395,135" fill="#334155"/>
+<text x="355" y="105" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">U</text>
+<rect x="420" y="80" width="260" height="90" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="550" y="115" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Después</text>
+<text x="550" y="148" font-size="18" text-anchor="middle" fill="#0f172a">|ψ⟩|ψ⟩ y |φ⟩|φ⟩</text>
+<text x="170" y="205" font-size="18" text-anchor="middle" fill="#0f172a">producto interno: x</text>
+<text x="550" y="205" font-size="18" text-anchor="middle" fill="#0f172a">producto interno: x²</text>
+<text x="500" y="250" font-size="18" text-anchor="middle" fill="#0f172a">U conserva productos internos, así que x = x²</text>
+<line x1="100" y1="380" x2="900" y2="380" stroke="#334155" stroke-width="3"/>
+<circle cx="100" cy="380" r="12" fill="#16a34a"/>
+<circle cx="900" cy="380" r="12" fill="#16a34a"/>
+<circle cx="666" cy="380" r="12" fill="#dc2626"/>
+<text x="100" y="425" font-size="18" text-anchor="middle" fill="#0f172a">0</text>
+<text x="900" y="425" font-size="18" text-anchor="middle" fill="#0f172a">1</text>
+<text x="666" y="425" font-size="18" text-anchor="middle" fill="#0f172a">0,707</text>
+<text x="100" y="345" font-size="16" text-anchor="middle" fill="#14532d">ortogonales</text>
+<text x="900" y="345" font-size="16" text-anchor="middle" fill="#14532d">iguales</text>
+<text x="666" y="345" font-size="16" text-anchor="middle" fill="#7f1d1d">|0⟩ y |+⟩</text>
+<text x="500" y="480" font-size="18" text-anchor="middle" fill="#0f172a">Solo x = 0 o x = 1 admiten copia: un conjunto de estados</text>
+<text x="500" y="510" font-size="18" text-anchor="middle" fill="#0f172a">mutuamente ortogonales o idénticos, nunca un estado cualquiera.</text>
+<text x="500" y="545" font-size="16" text-anchor="middle" fill="#475569">Para |0⟩ y |+⟩: x = 0,707 pero x² = 0,5, así que ninguna U copia ambos.</text>
+</svg>

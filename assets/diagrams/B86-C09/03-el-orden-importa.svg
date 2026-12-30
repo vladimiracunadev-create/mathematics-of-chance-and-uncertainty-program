@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Dos circuitos con las mismas puertas en distinto orden</title>
+<desc>A la izquierda, H y después CNOT produce un estado con 00 y 11, correlacionados. A la derecha, CNOT y después H produce un estado con 00 y 10, donde el segundo qubit vale siempre cero. Las mismas puertas en otro orden dan otro resultado.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Las mismas puertas, en otro orden, otro resultado</text>
+<line x1="500" y1="70" x2="500" y2="540" stroke="#94a3b8" stroke-width="2"/>
+<text x="250" y="95" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">A: primero H, luego CNOT</text>
+<text x="750" y="95" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">B: primero CNOT, luego H</text>
+<line x1="40" y1="170" x2="460" y2="170" stroke="#334155" stroke-width="3"/>
+<line x1="40" y1="260" x2="460" y2="260" stroke="#334155" stroke-width="3"/>
+<rect x="100" y="140" width="60" height="60" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="130" y="179" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">H</text>
+<circle cx="300" cy="170" r="9" fill="#0f172a"/>
+<line x1="300" y1="170" x2="300" y2="282" stroke="#0f172a" stroke-width="3"/>
+<circle cx="300" cy="260" r="22" fill="#ffffff" stroke="#0f172a" stroke-width="3"/>
+<line x1="278" y1="260" x2="322" y2="260" stroke="#0f172a" stroke-width="3"/>
+<line x1="540" y1="170" x2="960" y2="170" stroke="#334155" stroke-width="3"/>
+<line x1="540" y1="260" x2="960" y2="260" stroke="#334155" stroke-width="3"/>
+<circle cx="600" cy="170" r="9" fill="#0f172a"/>
+<line x1="600" y1="170" x2="600" y2="282" stroke="#0f172a" stroke-width="3"/>
+<circle cx="600" cy="260" r="22" fill="#ffffff" stroke="#0f172a" stroke-width="3"/>
+<line x1="578" y1="260" x2="622" y2="260" stroke="#0f172a" stroke-width="3"/>
+<rect x="770" y="140" width="60" height="60" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="800" y="179" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">H</text>
+<rect x="60" y="330" width="380" height="120" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="250" y="365" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Resultado</text>
+<text x="250" y="400" font-size="18" text-anchor="middle" fill="#0f172a">0,7071|00⟩ + 0,7071|11⟩</text>
+<text x="250" y="430" font-size="18" text-anchor="middle" fill="#0f172a">Entrelazado</text>
+<rect x="560" y="330" width="380" height="120" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="750" y="365" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Resultado</text>
+<text x="750" y="400" font-size="18" text-anchor="middle" fill="#0f172a">0,7071|00⟩ + 0,7071|10⟩</text>
+<text x="750" y="430" font-size="18" text-anchor="middle" fill="#0f172a">Producto: el segundo qubit es 0</text>
+<text x="500" y="500" font-size="18" text-anchor="middle" fill="#0f172a">La multiplicación de matrices no es conmutativa: CNOT · (H ⊗ I) ≠ (H ⊗ I) · CNOT</text>
+</svg>

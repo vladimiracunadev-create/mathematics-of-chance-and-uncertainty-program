@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Memoria necesaria para simular n qubits con un vector de estado</title>
+<desc>Gráfico de barras en escala logarítmica. Para 10 qubits hacen falta 16 kibibytes, para 20 qubits 16 mebibytes, para 30 qubits 16 gibibytes, para 40 qubits 16 tebibytes y para 50 qubits 16 pebibytes, a razón de 16 bytes por amplitud compleja.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cada qubit añadido duplica la memoria</text>
+<line x1="100" y1="440" x2="640" y2="440" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="90" x2="100" y2="440" stroke="#334155" stroke-width="2"/>
+<rect x="130" y="356" width="70" height="84" fill="#60a5fa"/>
+<rect x="228" y="296" width="70" height="144" fill="#3b82f6"/>
+<rect x="326" y="236" width="70" height="204" fill="#2563eb"/>
+<rect x="424" y="176" width="70" height="264" fill="#1d4ed8"/>
+<rect x="522" y="116" width="70" height="324" fill="#1e3a8a"/>
+<text x="165" y="345" font-size="16" text-anchor="middle" fill="#0f172a">16 KiB</text>
+<text x="263" y="285" font-size="16" text-anchor="middle" fill="#0f172a">16 MiB</text>
+<text x="361" y="225" font-size="16" text-anchor="middle" fill="#0f172a">16 GiB</text>
+<text x="459" y="165" font-size="16" text-anchor="middle" fill="#0f172a">16 TiB</text>
+<text x="557" y="105" font-size="16" text-anchor="middle" fill="#0f172a">16 PiB</text>
+<text x="165" y="466" font-size="16" text-anchor="middle" fill="#0f172a">n = 10</text>
+<text x="263" y="466" font-size="16" text-anchor="middle" fill="#0f172a">n = 20</text>
+<text x="361" y="466" font-size="16" text-anchor="middle" fill="#0f172a">n = 30</text>
+<text x="459" y="466" font-size="16" text-anchor="middle" fill="#0f172a">n = 40</text>
+<text x="557" y="466" font-size="16" text-anchor="middle" fill="#0f172a">n = 50</text>
+<text x="370" y="510" font-size="16" text-anchor="middle" fill="#475569">altura en escala logarítmica: cada barra es 1024 veces la anterior</text>
+<rect x="680" y="100" width="290" height="340" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="825" y="135" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Qué enseña</text>
+<text x="700" y="180" font-size="16" fill="#0f172a">2ⁿ amplitudes complejas,</text>
+<text x="700" y="203" font-size="16" fill="#0f172a">16 bytes cada una.</text>
+<text x="700" y="250" font-size="16" fill="#0f172a">Hasta unos 25 qubits cabe</text>
+<text x="700" y="273" font-size="16" fill="#0f172a">en un portátil corriente;</text>
+<text x="700" y="296" font-size="16" fill="#0f172a">con 50 ya no cabe en</text>
+<text x="700" y="319" font-size="16" fill="#0f172a">ninguna memoria común.</text>
+<text x="700" y="366" font-size="16" fill="#0f172a">Un simulador así sirve para</text>
+<text x="700" y="389" font-size="16" fill="#0f172a">aprender y depurar circuitos</text>
+<text x="700" y="412" font-size="16" fill="#0f172a">pequeños, no para escalar.</text>
+</svg>

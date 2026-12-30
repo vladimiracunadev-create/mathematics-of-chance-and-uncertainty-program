@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Medir en otra base equivale a girar y medir en Z</title>
+<desc>Dos caminos paralelos. El camino de arriba mide directamente en la base X con probabilidad 0,8105. El de abajo aplica la puerta H y mide en la base Z, con el mismo resultado 0,8105. Al final se anota el estado que queda tras la medición.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Dos formas de decir lo mismo</text>
+<rect x="40" y="120" width="190" height="90" rx="10" fill="#e0f2fe" stroke="#0ea5e9" stroke-width="2"/>
+<text x="135" y="160" font-size="20" text-anchor="middle" fill="#0f172a">Estado</text>
+<text x="135" y="188" font-size="20" text-anchor="middle" fill="#0f172a">&#968; (theta 1,1)</text>
+<rect x="330" y="120" width="300" height="90" rx="10" fill="#ffedd5" stroke="#f97316" stroke-width="2"/>
+<text x="480" y="160" font-size="20" text-anchor="middle" fill="#0f172a">Proyectar sobre</text>
+<text x="480" y="188" font-size="20" text-anchor="middle" fill="#0f172a">|+&#8250; y |-&#8250;</text>
+<rect x="730" y="120" width="230" height="90" rx="10" fill="#dcfce7" stroke="#22c55e" stroke-width="2"/>
+<text x="845" y="160" font-size="20" text-anchor="middle" fill="#0f172a">P(+) = 0,8105</text>
+<text x="845" y="188" font-size="20" text-anchor="middle" fill="#0f172a">queda |+&#8250;</text>
+<line x1="230" y1="165" x2="330" y2="165" stroke="#334155" stroke-width="3"/>
+<line x1="630" y1="165" x2="730" y2="165" stroke="#334155" stroke-width="3"/>
+<rect x="40" y="330" width="190" height="90" rx="10" fill="#e0f2fe" stroke="#0ea5e9" stroke-width="2"/>
+<text x="135" y="370" font-size="20" text-anchor="middle" fill="#0f172a">Estado</text>
+<text x="135" y="398" font-size="20" text-anchor="middle" fill="#0f172a">&#968; (theta 1,1)</text>
+<rect x="290" y="330" width="130" height="90" rx="10" fill="#fef9c3" stroke="#eab308" stroke-width="2"/>
+<text x="355" y="382" font-size="22" text-anchor="middle" fill="#0f172a">Puerta H</text>
+<rect x="500" y="330" width="190" height="90" rx="10" fill="#ffedd5" stroke="#f97316" stroke-width="2"/>
+<text x="595" y="360" font-size="20" text-anchor="middle" fill="#0f172a">Medir en Z</text>
+<text x="595" y="390" font-size="18" text-anchor="middle" fill="#0f172a">|0&#8250; o |1&#8250;</text>
+<rect x="770" y="330" width="190" height="90" rx="10" fill="#dcfce7" stroke="#22c55e" stroke-width="2"/>
+<text x="865" y="360" font-size="20" text-anchor="middle" fill="#0f172a">P(0) = 0,8105</text>
+<text x="865" y="390" font-size="18" text-anchor="middle" fill="#0f172a">mismo valor</text>
+<line x1="230" y1="375" x2="290" y2="375" stroke="#334155" stroke-width="3"/>
+<line x1="420" y1="375" x2="500" y2="375" stroke="#334155" stroke-width="3"/>
+<line x1="690" y1="375" x2="770" y2="375" stroke="#334155" stroke-width="3"/>
+<text x="500" y="85" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Camino 1: medir directamente en X</text>
+<text x="500" y="295" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Camino 2: girar con H y medir en Z</text>
+<text x="500" y="490" font-size="17" text-anchor="middle" fill="#475569">Los equipos reales miden solo en Z; cualquier otra base se obtiene girando antes.</text>
+<text x="500" y="520" font-size="17" text-anchor="middle" fill="#475569">Las dos rutas dan la misma distribución de resultados.</text>
+</svg>

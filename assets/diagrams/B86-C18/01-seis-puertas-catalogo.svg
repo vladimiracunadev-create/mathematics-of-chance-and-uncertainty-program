@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Catálogo de seis puertas de un qubit</title>
+<desc>Seis tarjetas con las puertas X, Y, Z, H, S y T. Cada una indica su matriz y qué hace sobre la esfera de Bloch: X, Y y Z son medias vueltas sobre cada eje, H intercambia los ejes z y x, S y T son giros de fase de 90 y 45 grados.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Seis puertas y su efecto sobre la esfera</text>
+<rect x="30" y="70" width="300" height="200" rx="10" fill="#e0f2fe" stroke="#0ea5e9" stroke-width="2"/>
+<text x="50" y="105" font-size="24" font-weight="bold" fill="#0f172a">X</text>
+<text x="50" y="140" font-size="18" fill="#0f172a">matriz [0 1; 1 0]</text>
+<text x="50" y="175" font-size="17" fill="#0f172a">Media vuelta sobre x.</text>
+<text x="50" y="203" font-size="17" fill="#0f172a">Cambia |0&#8250; por |1&#8250;.</text>
+<text x="50" y="231" font-size="17" fill="#475569">Es el NOT cuántico.</text>
+<rect x="350" y="70" width="300" height="200" rx="10" fill="#e0f2fe" stroke="#0ea5e9" stroke-width="2"/>
+<text x="370" y="105" font-size="24" font-weight="bold" fill="#0f172a">Y</text>
+<text x="370" y="140" font-size="18" fill="#0f172a">matriz [0 -i; i 0]</text>
+<text x="370" y="175" font-size="17" fill="#0f172a">Media vuelta sobre y.</text>
+<text x="370" y="203" font-size="17" fill="#0f172a">Cambia |0&#8250; por i|1&#8250;.</text>
+<text x="370" y="231" font-size="17" fill="#475569">Mezcla NOT y fase.</text>
+<rect x="670" y="70" width="300" height="200" rx="10" fill="#e0f2fe" stroke="#0ea5e9" stroke-width="2"/>
+<text x="690" y="105" font-size="24" font-weight="bold" fill="#0f172a">Z</text>
+<text x="690" y="140" font-size="18" fill="#0f172a">matriz [1 0; 0 -1]</text>
+<text x="690" y="175" font-size="17" fill="#0f172a">Media vuelta sobre z.</text>
+<text x="690" y="203" font-size="17" fill="#0f172a">Cambia |+&#8250; por |-&#8250;.</text>
+<text x="690" y="231" font-size="17" fill="#475569">No altera probabilidades en Z.</text>
+<rect x="30" y="290" width="300" height="200" rx="10" fill="#ffedd5" stroke="#f97316" stroke-width="2"/>
+<text x="50" y="325" font-size="24" font-weight="bold" fill="#0f172a">H (Hadamard)</text>
+<text x="50" y="360" font-size="18" fill="#0f172a">matriz [1 1; 1 -1] / &#8730;2</text>
+<text x="50" y="395" font-size="17" fill="#0f172a">Intercambia los ejes z y x.</text>
+<text x="50" y="423" font-size="17" fill="#0f172a">|0&#8250; pasa a |+&#8250;.</text>
+<text x="50" y="451" font-size="17" fill="#475569">Es su propia inversa.</text>
+<rect x="350" y="290" width="300" height="200" rx="10" fill="#dcfce7" stroke="#22c55e" stroke-width="2"/>
+<text x="370" y="325" font-size="24" font-weight="bold" fill="#0f172a">S</text>
+<text x="370" y="360" font-size="18" fill="#0f172a">matriz [1 0; 0 i]</text>
+<text x="370" y="395" font-size="17" fill="#0f172a">Giro de fase de 90 grados.</text>
+<text x="370" y="423" font-size="17" fill="#0f172a">|+&#8250; pasa a |i&#8250;.</text>
+<text x="370" y="451" font-size="17" fill="#475569">S dos veces es Z.</text>
+<rect x="670" y="290" width="300" height="200" rx="10" fill="#dcfce7" stroke="#22c55e" stroke-width="2"/>
+<text x="690" y="325" font-size="24" font-weight="bold" fill="#0f172a">T</text>
+<text x="690" y="360" font-size="18" fill="#0f172a">matriz [1 0; 0 e^(i&#960;/4)]</text>
+<text x="690" y="395" font-size="17" fill="#0f172a">Giro de fase de 45 grados.</text>
+<text x="690" y="423" font-size="17" fill="#0f172a">T dos veces es S.</text>
+<text x="690" y="451" font-size="17" fill="#475569">Ocho veces es la identidad.</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#475569">Todas son unitarias: conservan la norma y se pueden deshacer.</text>
+</svg>

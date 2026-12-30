@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Calcular, copiar y descomputar con un bit auxiliar</title>
+<desc>Cinco líneas: a, b, c, un auxiliar y la salida. Una Toffoli calcula a AND b en el auxiliar, una segunda Toffoli escribe auxiliar AND c en la salida, y una tercera Toffoli deshace el auxiliar, que vuelve a cero.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">El bit auxiliar sale tan limpio como entr&#243;</text>
+<line x1="150" y1="110" x2="780" y2="110" stroke="#334155" stroke-width="3"/>
+<text x="130" y="117" font-size="20" text-anchor="end" fill="#0f172a">a</text>
+<text x="800" y="117" font-size="19" text-anchor="start" fill="#0f172a">a</text>
+<line x1="150" y1="185" x2="780" y2="185" stroke="#334155" stroke-width="3"/>
+<text x="130" y="192" font-size="20" text-anchor="end" fill="#0f172a">b</text>
+<text x="800" y="192" font-size="19" text-anchor="start" fill="#0f172a">b</text>
+<line x1="150" y1="260" x2="780" y2="260" stroke="#334155" stroke-width="3"/>
+<text x="130" y="267" font-size="20" text-anchor="end" fill="#0f172a">c</text>
+<text x="800" y="267" font-size="19" text-anchor="start" fill="#0f172a">c</text>
+<line x1="150" y1="335" x2="780" y2="335" stroke="#334155" stroke-width="3"/>
+<text x="130" y="342" font-size="20" text-anchor="end" fill="#0f172a">aux = 0</text>
+<text x="800" y="342" font-size="19" text-anchor="start" fill="#0f172a">aux = 0</text>
+<line x1="150" y1="410" x2="780" y2="410" stroke="#334155" stroke-width="3"/>
+<text x="130" y="417" font-size="20" text-anchor="end" fill="#0f172a">salida = 0</text>
+<text x="800" y="417" font-size="19" text-anchor="start" fill="#0f172a">a&#183;b&#183;c</text>
+<circle cx="270" cy="110" r="11" fill="#0f172a"/>
+<circle cx="270" cy="185" r="11" fill="#0f172a"/>
+<line x1="270" y1="110" x2="270" y2="309" stroke="#0f172a" stroke-width="3"/>
+<circle cx="270" cy="335" r="26" fill="#ffffff" stroke="#0f172a" stroke-width="3"/>
+<line x1="244" y1="335" x2="296" y2="335" stroke="#0f172a" stroke-width="3"/>
+<line x1="270" y1="309" x2="270" y2="361" stroke="#0f172a" stroke-width="3"/>
+<circle cx="450" cy="335" r="11" fill="#0f172a"/>
+<circle cx="450" cy="260" r="11" fill="#0f172a"/>
+<line x1="450" y1="260" x2="450" y2="384" stroke="#0f172a" stroke-width="3"/>
+<circle cx="450" cy="410" r="26" fill="#ffffff" stroke="#0f172a" stroke-width="3"/>
+<line x1="424" y1="410" x2="476" y2="410" stroke="#0f172a" stroke-width="3"/>
+<line x1="450" y1="384" x2="450" y2="436" stroke="#0f172a" stroke-width="3"/>
+<circle cx="630" cy="110" r="11" fill="#0f172a"/>
+<circle cx="630" cy="185" r="11" fill="#0f172a"/>
+<line x1="630" y1="110" x2="630" y2="309" stroke="#0f172a" stroke-width="3"/>
+<circle cx="630" cy="335" r="26" fill="#ffffff" stroke="#0f172a" stroke-width="3"/>
+<line x1="604" y1="335" x2="656" y2="335" stroke="#0f172a" stroke-width="3"/>
+<line x1="630" y1="309" x2="630" y2="361" stroke="#0f172a" stroke-width="3"/>
+<text x="270" y="70" font-size="18" text-anchor="middle" fill="#475569">calcula</text>
+<text x="450" y="70" font-size="18" text-anchor="middle" fill="#475569">copia</text>
+<text x="630" y="70" font-size="18" text-anchor="middle" fill="#475569">descomputa</text>
+<rect x="60" y="460" width="880" height="75" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="2"/>
+<text x="500" y="492" font-size="18" text-anchor="middle" fill="#0f172a">aux = a&#183;b tras el primer paso; la salida recibe aux&#183;c; la tercera puerta repite la primera</text>
+<text x="500" y="520" font-size="18" text-anchor="middle" fill="#0f172a">y devuelve aux a 0. Tres puertas Toffoli, sin residuo (laboratorio, secci&#243;n 6).</text>
+</svg>

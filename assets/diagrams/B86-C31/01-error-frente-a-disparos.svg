@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>El error típico disminuye como la raíz del número de disparos</title>
+<desc>Gráfico con ambos ejes en escala logarítmica. El error típico de una frecuencia con probabilidad un medio vale 0,158 con 10 disparos, 0,05 con 100, 0,0158 con 1000, 0,005 con 10000 y 0,00158 con 100000. Los puntos caen en una recta de pendiente menos un medio.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cien veces más disparos, diez veces menos error</text>
+<line x1="100" y1="440" x2="680" y2="440" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="90" x2="100" y2="440" stroke="#334155" stroke-width="2"/>
+<text x="120" y="466" font-size="16" text-anchor="middle" fill="#0f172a">10</text>
+<text x="250" y="466" font-size="16" text-anchor="middle" fill="#0f172a">100</text>
+<text x="380" y="466" font-size="16" text-anchor="middle" fill="#0f172a">1000</text>
+<text x="510" y="466" font-size="16" text-anchor="middle" fill="#0f172a">10 000</text>
+<text x="640" y="466" font-size="16" text-anchor="middle" fill="#0f172a">100 000</text>
+<text x="380" y="500" font-size="18" text-anchor="middle" fill="#0f172a">número de disparos N (escala logarítmica)</text>
+<text x="40" y="265" font-size="16" text-anchor="middle" fill="#0f172a" transform="rotate(-90 40 265)">error típico (escala logarítmica)</text>
+<text x="90" y="120" font-size="16" text-anchor="end" fill="#0f172a">0,16</text>
+<text x="90" y="192" font-size="16" text-anchor="end" fill="#0f172a">0,05</text>
+<text x="90" y="266" font-size="16" text-anchor="end" fill="#0f172a">0,016</text>
+<text x="90" y="340" font-size="16" text-anchor="end" fill="#0f172a">0,005</text>
+<text x="90" y="414" font-size="16" text-anchor="end" fill="#0f172a">0,0016</text>
+<polyline points="120,115 250,189 380,263 510,337 640,411" fill="none" stroke="#2563eb" stroke-width="4"/>
+<circle cx="120" cy="115" r="8" fill="#dc2626"/>
+<circle cx="250" cy="189" r="8" fill="#dc2626"/>
+<circle cx="380" cy="263" r="8" fill="#dc2626"/>
+<circle cx="510" cy="337" r="8" fill="#dc2626"/>
+<circle cx="640" cy="411" r="8" fill="#dc2626"/>
+<rect x="710" y="100" width="260" height="340" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="840" y="135" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Fórmula</text>
+<text x="840" y="175" font-size="18" text-anchor="middle" fill="#0f172a">EE = √(p(1−p)/N)</text>
+<text x="730" y="225" font-size="16" fill="#0f172a">Con p = 0,5:</text>
+<text x="730" y="250" font-size="16" fill="#0f172a">EE = 0,5/√N.</text>
+<text x="730" y="295" font-size="16" fill="#0f172a">Multiplicar N por 100</text>
+<text x="730" y="318" font-size="16" fill="#0f172a">divide el error por 10.</text>
+<text x="730" y="363" font-size="16" fill="#0f172a">Precisión ×2 cuesta</text>
+<text x="730" y="386" font-size="16" fill="#0f172a">cuatro veces más disparos.</text>
+<text x="730" y="425" font-size="16" fill="#475569">Rendimientos decrecientes.</text>
+</svg>

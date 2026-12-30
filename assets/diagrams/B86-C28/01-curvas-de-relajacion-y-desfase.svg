@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Evolución de un qubit inicial en más bajo relajación y desfase</title>
+<desc>Gráfico con el tiempo en el eje horizontal de 0 a 80 unidades. La curva azul es la coherencia, que decae como e elevado a menos t entre T2 con T2 igual a 40. La curva verde es la componente z del vector de Bloch, que sube hacia 1 con constante T1 igual a 50. Se marca el instante 27,7 en que la coherencia vale un medio.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La coherencia se pierde y la energía relaja</text>
+<line x1="100" y1="440" x2="640" y2="440" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="100" x2="100" y2="440" stroke="#334155" stroke-width="2"/>
+<text x="90" y="446" font-size="16" text-anchor="end" fill="#0f172a">0</text>
+<text x="90" y="106" font-size="16" text-anchor="end" fill="#0f172a">1</text>
+<text x="90" y="276" font-size="16" text-anchor="end" fill="#0f172a">0,5</text>
+<text x="370" y="495" font-size="18" text-anchor="middle" fill="#0f172a">tiempo t (unidades arbitrarias)</text>
+<text x="100" y="465" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<text x="235" y="465" font-size="16" text-anchor="middle" fill="#0f172a">20</text>
+<text x="370" y="465" font-size="16" text-anchor="middle" fill="#0f172a">40</text>
+<text x="505" y="465" font-size="16" text-anchor="middle" fill="#0f172a">60</text>
+<text x="640" y="465" font-size="16" text-anchor="middle" fill="#0f172a">80</text>
+<line x1="100" y1="270" x2="640" y2="270" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="6 5"/>
+<polyline points="100,100 134,140 168,175 201,206 235,234 269,258 302,279 336,298 370,315 404,330 438,343 471,354 505,364 539,373 572,381 606,388 640,394" fill="none" stroke="#2563eb" stroke-width="4"/>
+<polyline points="100,440 134,408 168,378 201,352 235,328 269,306 302,287 336,269 370,253 404,238 438,225 471,213 505,202 539,193 572,184 606,176 640,169" fill="none" stroke="#16a34a" stroke-width="4"/>
+<circle cx="287" cy="270" r="8" fill="#dc2626"/>
+<text x="287" y="250" font-size="16" text-anchor="middle" fill="#7f1d1d">t = 27,7</text>
+<rect x="680" y="100" width="290" height="340" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="825" y="135" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Parámetros sintéticos</text>
+<text x="700" y="175" font-size="16" fill="#2563eb" font-weight="bold">Azul: x = e^(−t/T2)</text>
+<text x="700" y="198" font-size="16" fill="#0f172a">T2 = 40, coherencia</text>
+<text x="700" y="240" font-size="16" fill="#16a34a" font-weight="bold">Verde: z = 1 − e^(−t/T1)</text>
+<text x="700" y="263" font-size="16" fill="#0f172a">T1 = 50, relajación</text>
+<text x="700" y="305" font-size="16" fill="#0f172a">Punto rojo: x vale 1/2</text>
+<text x="700" y="328" font-size="16" fill="#0f172a">en t = T2 ln 2 ≈ 27,7.</text>
+<text x="700" y="370" font-size="16" fill="#0f172a">T2 ≤ 2·T1 siempre:</text>
+<text x="700" y="393" font-size="16" fill="#0f172a">aquí 40 ≤ 100.</text>
+<text x="500" y="530" font-size="16" text-anchor="middle" fill="#475569">Cifras de ejemplo; no describen ningún aparato real.</text>
+</svg>

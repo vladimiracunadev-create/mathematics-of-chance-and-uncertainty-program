@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Sumador completo reversible con cuatro líneas</title>
+<desc>Cuatro líneas con entradas a, b, cin y 0. Una puerta Toffoli, una CNOT, otra Toffoli y otra CNOT. Las salidas son a, a XOR b, la suma y el acarreo.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Sumador completo: cuatro puertas, ning&#250;n bit se pierde</text>
+<line x1="110" y1="130" x2="860" y2="130" stroke="#334155" stroke-width="3"/>
+<text x="80" y="137" font-size="22" text-anchor="end" fill="#0f172a">a</text>
+<text x="890" y="137" font-size="19" text-anchor="start" fill="#0f172a">a</text>
+<line x1="110" y1="210" x2="860" y2="210" stroke="#334155" stroke-width="3"/>
+<text x="80" y="217" font-size="22" text-anchor="end" fill="#0f172a">b</text>
+<text x="890" y="217" font-size="19" text-anchor="start" fill="#0f172a">a &#8853; b</text>
+<line x1="110" y1="290" x2="860" y2="290" stroke="#334155" stroke-width="3"/>
+<text x="80" y="297" font-size="22" text-anchor="end" fill="#0f172a">cin</text>
+<text x="890" y="297" font-size="19" text-anchor="start" fill="#0f172a">suma</text>
+<line x1="110" y1="370" x2="860" y2="370" stroke="#334155" stroke-width="3"/>
+<text x="80" y="377" font-size="22" text-anchor="end" fill="#0f172a">0</text>
+<text x="890" y="377" font-size="19" text-anchor="start" fill="#0f172a">acarreo</text>
+<circle cx="240" cy="130" r="11" fill="#0f172a"/>
+<circle cx="240" cy="210" r="11" fill="#0f172a"/>
+<line x1="240" y1="130" x2="240" y2="344" stroke="#0f172a" stroke-width="3"/>
+<circle cx="240" cy="370" r="26" fill="#ffffff" stroke="#0f172a" stroke-width="3"/>
+<line x1="214" y1="370" x2="266" y2="370" stroke="#0f172a" stroke-width="3"/>
+<line x1="240" y1="344" x2="240" y2="396" stroke="#0f172a" stroke-width="3"/>
+<circle cx="380" cy="130" r="11" fill="#0f172a"/>
+<line x1="380" y1="130" x2="380" y2="184" stroke="#0f172a" stroke-width="3"/>
+<circle cx="380" cy="210" r="26" fill="#ffffff" stroke="#0f172a" stroke-width="3"/>
+<line x1="354" y1="210" x2="406" y2="210" stroke="#0f172a" stroke-width="3"/>
+<line x1="380" y1="184" x2="380" y2="236" stroke="#0f172a" stroke-width="3"/>
+<circle cx="520" cy="210" r="11" fill="#0f172a"/>
+<circle cx="520" cy="290" r="11" fill="#0f172a"/>
+<line x1="520" y1="210" x2="520" y2="344" stroke="#0f172a" stroke-width="3"/>
+<circle cx="520" cy="370" r="26" fill="#ffffff" stroke="#0f172a" stroke-width="3"/>
+<line x1="494" y1="370" x2="546" y2="370" stroke="#0f172a" stroke-width="3"/>
+<line x1="520" y1="344" x2="520" y2="396" stroke="#0f172a" stroke-width="3"/>
+<circle cx="660" cy="210" r="11" fill="#0f172a"/>
+<line x1="660" y1="210" x2="660" y2="264" stroke="#0f172a" stroke-width="3"/>
+<circle cx="660" cy="290" r="26" fill="#ffffff" stroke="#0f172a" stroke-width="3"/>
+<line x1="634" y1="290" x2="686" y2="290" stroke="#0f172a" stroke-width="3"/>
+<line x1="660" y1="264" x2="660" y2="316" stroke="#0f172a" stroke-width="3"/>
+<text x="240" y="95" font-size="20" text-anchor="middle" fill="#475569">1</text>
+<text x="380" y="95" font-size="20" text-anchor="middle" fill="#475569">2</text>
+<text x="520" y="95" font-size="20" text-anchor="middle" fill="#475569">3</text>
+<text x="660" y="95" font-size="20" text-anchor="middle" fill="#475569">4</text>
+<text x="500" y="440" font-size="17" text-anchor="middle" fill="#0f172a">Tras 1: d = a&#183;b.  Tras 2: b = a &#8853; b.  Tras 3: d = a&#183;b &#8853; (a&#8853;b)&#183;cin.  Tras 4: cin = suma.</text>
+<text x="500" y="470" font-size="17" text-anchor="middle" fill="#475569">d es la mayor&#237;a de a, b y cin, es decir, el acarreo. Se comprueba en la secci&#243;n 5 del laboratorio.</text>
+<text x="500" y="515" font-size="17" text-anchor="middle" fill="#475569">Las cuatro puertas son reversibles: el circuito inverso es el mismo en orden contrario.</text>
+</svg>

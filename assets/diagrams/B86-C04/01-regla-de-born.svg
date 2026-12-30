@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>De las amplitudes a las probabilidades con la regla de Born</title>
+<desc>Tabla con cuatro filas para un estado de dos qubits. Cada fila muestra la etiqueta, la amplitud compleja, el módulo al cuadrado y una barra proporcional a la probabilidad: 0,125 para 00, 0,125 para 01, 0,25 para 10 y 0,5 para 11. La suma es uno.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Regla de Born: probabilidad = módulo de la amplitud al cuadrado</text>
+<rect x="40" y="70" width="920" height="50" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="100" y="103" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Resultado</text>
+<text x="330" y="103" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Amplitud</text>
+<text x="540" y="103" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">|amplitud|²</text>
+<text x="780" y="103" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Barra de probabilidad</text>
+<rect x="40" y="120" width="920" height="70" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="100" y="163" font-size="20" text-anchor="middle" fill="#0f172a">00</text>
+<text x="330" y="163" font-size="18" text-anchor="middle" fill="#0f172a">0,3536 + 0i</text>
+<text x="540" y="163" font-size="18" text-anchor="middle" fill="#0f172a">0,1250</text>
+<rect x="640" y="140" width="60" height="30" fill="#38bdf8"/>
+<rect x="40" y="190" width="920" height="70" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="100" y="233" font-size="20" text-anchor="middle" fill="#0f172a">01</text>
+<text x="330" y="233" font-size="18" text-anchor="middle" fill="#0f172a">0 + 0,3536i</text>
+<text x="540" y="233" font-size="18" text-anchor="middle" fill="#0f172a">0,1250</text>
+<rect x="640" y="210" width="60" height="30" fill="#38bdf8"/>
+<rect x="40" y="260" width="920" height="70" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="100" y="303" font-size="20" text-anchor="middle" fill="#0f172a">10</text>
+<text x="330" y="303" font-size="18" text-anchor="middle" fill="#0f172a">−0,3536 + 0,3536i</text>
+<text x="540" y="303" font-size="18" text-anchor="middle" fill="#0f172a">0,2500</text>
+<rect x="640" y="280" width="120" height="30" fill="#38bdf8"/>
+<rect x="40" y="330" width="920" height="70" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="100" y="373" font-size="20" text-anchor="middle" fill="#0f172a">11</text>
+<text x="330" y="373" font-size="18" text-anchor="middle" fill="#0f172a">0,7071 + 0i</text>
+<text x="540" y="373" font-size="18" text-anchor="middle" fill="#0f172a">0,5000</text>
+<rect x="640" y="350" width="240" height="30" fill="#38bdf8"/>
+<text x="500" y="445" font-size="18" text-anchor="middle" fill="#0f172a">Suma de las cuatro probabilidades: 0,1250 + 0,1250 + 0,2500 + 0,5000 = 1,0000</text>
+<text x="500" y="480" font-size="16" text-anchor="middle" fill="#0f172a">La fase de cada amplitud (positiva, imaginaria, negativa) no cambia su probabilidad.</text>
+<text x="500" y="510" font-size="16" text-anchor="middle" fill="#334155">Barra de 480 unidades de ancho equivale a probabilidad 1; estado de la simulación de la clase.</text>
+</svg>

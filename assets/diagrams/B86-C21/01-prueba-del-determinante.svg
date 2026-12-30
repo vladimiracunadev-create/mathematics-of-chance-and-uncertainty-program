@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Prueba del determinante para estados de dos qubits</title>
+<desc>Dos matrices de coeficientes de dos por dos. A la izquierda, el estado producto más cero con determinante cero. A la derecha, el estado de Bell con determinante un medio. Si el determinante es cero el estado es separable; si no, está entrelazado.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Un solo número decide si el estado es un producto</text>
+<rect x="40" y="80" width="430" height="400" rx="10" fill="#dcfce7" stroke="#22c55e" stroke-width="2"/>
+<text x="255" y="120" font-size="22" font-weight="bold" text-anchor="middle" fill="#0f172a">Separable: |+&#8250;|0&#8250;</text>
+<rect x="150" y="150" width="210" height="140" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="205" y="210" font-size="24" text-anchor="middle" fill="#0f172a">0,707</text>
+<text x="305" y="210" font-size="24" text-anchor="middle" fill="#0f172a">0</text>
+<text x="205" y="265" font-size="24" text-anchor="middle" fill="#0f172a">0,707</text>
+<text x="305" y="265" font-size="24" text-anchor="middle" fill="#0f172a">0</text>
+<text x="255" y="330" font-size="20" text-anchor="middle" fill="#0f172a">det = 0,707 &#183; 0 &#8722; 0 &#183; 0,707 = 0</text>
+<text x="255" y="370" font-size="20" text-anchor="middle" fill="#0f172a">concurrencia C = 0</text>
+<text x="255" y="410" font-size="18" text-anchor="middle" fill="#0f172a">Las filas son proporcionales.</text>
+<text x="255" y="440" font-size="18" text-anchor="middle" fill="#475569">Se factoriza como producto.</text>
+<rect x="530" y="80" width="430" height="400" rx="10" fill="#ffedd5" stroke="#f97316" stroke-width="2"/>
+<text x="745" y="120" font-size="22" font-weight="bold" text-anchor="middle" fill="#0f172a">Entrelazado: (|00&#8250;+|11&#8250;)/&#8730;2</text>
+<rect x="640" y="150" width="210" height="140" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="695" y="210" font-size="24" text-anchor="middle" fill="#0f172a">0,707</text>
+<text x="795" y="210" font-size="24" text-anchor="middle" fill="#0f172a">0</text>
+<text x="695" y="265" font-size="24" text-anchor="middle" fill="#0f172a">0</text>
+<text x="795" y="265" font-size="24" text-anchor="middle" fill="#0f172a">0,707</text>
+<text x="745" y="330" font-size="20" text-anchor="middle" fill="#0f172a">det = 0,707 &#183; 0,707 &#8722; 0 = 0,5</text>
+<text x="745" y="370" font-size="20" text-anchor="middle" fill="#0f172a">concurrencia C = 2 &#183; 0,5 = 1</text>
+<text x="745" y="410" font-size="18" text-anchor="middle" fill="#0f172a">Las filas no son proporcionales.</text>
+<text x="745" y="440" font-size="18" text-anchor="middle" fill="#475569">No se factoriza.</text>
+<text x="500" y="525" font-size="17" text-anchor="middle" fill="#475569">Filas: valor del primer qubit. Columnas: valor del segundo. Vale para estados puros de dos qubits.</text>
+</svg>

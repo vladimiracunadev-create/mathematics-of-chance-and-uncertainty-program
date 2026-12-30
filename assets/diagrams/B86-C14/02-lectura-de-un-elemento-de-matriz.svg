@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cómo se lee un elemento de matriz entre un bra y un ket</title>
+<desc>La expresión bra phi, operador A, ket psi se lee de derecha a izquierda como un proceso: se parte del estado psi, se le aplica A y se compara el resultado con phi. El ejemplo es el bra uno, la puerta H y el ket cero, que vale 0,7071.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un sándwich ⟨φ| A |ψ⟩ se lee desde la derecha</text>
+<rect x="120" y="110" width="200" height="90" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="220" y="148" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="bold">|ψ⟩</text>
+<text x="220" y="180" font-size="17" text-anchor="middle" fill="#0f172a">estado de partida</text>
+<rect x="400" y="110" width="200" height="90" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="500" y="148" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="bold">A</text>
+<text x="500" y="180" font-size="17" text-anchor="middle" fill="#0f172a">operador o puerta</text>
+<rect x="680" y="110" width="200" height="90" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="780" y="148" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="bold">⟨φ|</text>
+<text x="780" y="180" font-size="17" text-anchor="middle" fill="#0f172a">estado comparado</text>
+<line x1="320" y1="155" x2="395" y2="155" stroke="#0f172a" stroke-width="3"/><polygon points="400,155 386,148 386,162" fill="#0f172a"/>
+<line x1="600" y1="155" x2="675" y2="155" stroke="#0f172a" stroke-width="3"/><polygon points="680,155 666,148 666,162" fill="#0f172a"/>
+<text x="500" y="250" font-size="19" text-anchor="middle" fill="#0f172a">Resultado: un número complejo, la amplitud de pasar de |ψ⟩ a ⟨φ| tras A</text>
+<rect x="100" y="290" width="800" height="230" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="328" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Ejemplo: ⟨1| H |0⟩</text>
+<text x="500" y="368" font-size="19" text-anchor="middle" fill="#0f172a">H |0⟩ = 0,7071 |0⟩ + 0,7071 |1⟩</text>
+<text x="500" y="402" font-size="18" text-anchor="middle" fill="#0f172a">⟨1| aplicado a ese estado se queda con la componente de |1⟩</text>
+<text x="500" y="436" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">⟨1| H |0⟩ = 0,7071</text>
+<text x="500" y="470" font-size="18" text-anchor="middle" fill="#0f172a">Probabilidad de ir de 0 a 1 con H: 0,7071² = 0,5</text>
+<text x="500" y="500" font-size="17" text-anchor="middle" fill="#334155">Con H|1⟩ en su lugar: ⟨1| H |1⟩ = -0,7071, de módulo igual.</text>
+</svg>

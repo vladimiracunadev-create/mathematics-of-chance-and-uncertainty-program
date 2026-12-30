@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Estado de Bell medido con error de lectura</title>
+<desc>Barras para las cadenas 00, 01, 10 y 11. En gris, la distribución ideal: 0,5 para 00 y 11 y cero para las otras. En naranja, la distribución con un error de lectura de 0,02 por qubit: 0,4804 para 00 y 11 y 0,0196 para 01 y 10.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Bell ideal frente a Bell con error de lectura e = 0,02</text>
+<line x1="100" y1="430" x2="900" y2="430" stroke="#334155" stroke-width="2"/>
+<rect x="140" y="130.0" width="60" height="300.0" fill="#94a3b8"/>
+<rect x="210" y="141.8" width="60" height="288.2" fill="#f59e0b"/>
+<text x="205" y="460" font-size="18" text-anchor="middle" fill="#0f172a">00</text>
+<text x="170" y="118.0" font-size="16" text-anchor="middle" fill="#0f172a">0,5</text>
+<text x="240" y="129.8" font-size="16" text-anchor="middle" fill="#0f172a">0,4804</text>
+<rect x="330" y="430.0" width="60" height="0.5" fill="#94a3b8"/>
+<rect x="400" y="418.2" width="60" height="11.8" fill="#f59e0b"/>
+<text x="395" y="460" font-size="18" text-anchor="middle" fill="#0f172a">01</text>
+<text x="360" y="418.0" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<text x="430" y="406.2" font-size="16" text-anchor="middle" fill="#0f172a">0,0196</text>
+<rect x="520" y="430.0" width="60" height="0.5" fill="#94a3b8"/>
+<rect x="590" y="418.2" width="60" height="11.8" fill="#f59e0b"/>
+<text x="585" y="460" font-size="18" text-anchor="middle" fill="#0f172a">10</text>
+<text x="550" y="418.0" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<text x="620" y="406.2" font-size="16" text-anchor="middle" fill="#0f172a">0,0196</text>
+<rect x="710" y="130.0" width="60" height="300.0" fill="#94a3b8"/>
+<rect x="780" y="141.8" width="60" height="288.2" fill="#f59e0b"/>
+<text x="775" y="460" font-size="18" text-anchor="middle" fill="#0f172a">11</text>
+<text x="740" y="118.0" font-size="16" text-anchor="middle" fill="#0f172a">0,5</text>
+<text x="810" y="129.8" font-size="16" text-anchor="middle" fill="#0f172a">0,4804</text>
+<rect x="150" y="80" width="30" height="20" fill="#94a3b8"/>
+<text x="190" y="97" font-size="18" fill="#0f172a">ideal</text>
+<rect x="300" y="80" width="30" height="20" fill="#f59e0b"/>
+<text x="340" y="97" font-size="18" fill="#0f172a">con error de lectura</text>
+<text x="500" y="520" font-size="18" text-anchor="middle" fill="#0f172a">Aparecen 01 y 10 aunque el circuito ideal los prohíbe: suman 0,0392</text>
+</svg>

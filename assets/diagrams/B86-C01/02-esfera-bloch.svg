@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Esfera de Bloch con los seis estados cardinales</title>
+<desc>Esfera dibujada en perspectiva con el eje z vertical. El polo norte es el estado cero y el polo sur es el estado uno. En el ecuador están los estados más, menos, i y menos i. A la derecha una tabla resume las coordenadas y la probabilidad de medir cero.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cada qubit puro es un punto de la esfera de Bloch</text>
+<circle cx="300" cy="300" r="190" fill="#e0f2fe" stroke="#334155" stroke-width="3"/>
+<ellipse cx="300" cy="300" rx="190" ry="60" fill="none" stroke="#64748b" stroke-width="2" stroke-dasharray="8 6"/>
+<line x1="300" y1="95" x2="300" y2="505" stroke="#0f172a" stroke-width="2"/>
+<line x1="110" y1="300" x2="490" y2="300" stroke="#0f172a" stroke-width="2"/>
+<line x1="420" y1="355" x2="180" y2="245" stroke="#0f172a" stroke-width="2"/>
+<circle cx="300" cy="110" r="9" fill="#0f172a"/>
+<circle cx="300" cy="490" r="9" fill="#0f172a"/>
+<circle cx="490" cy="300" r="9" fill="#b45309"/>
+<circle cx="110" cy="300" r="9" fill="#b45309"/>
+<circle cx="400" cy="341" r="9" fill="#7c3aed"/>
+<circle cx="200" cy="259" r="9" fill="#7c3aed"/>
+<text x="300" y="80" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">|0⟩  (z = +1)</text>
+<text x="300" y="530" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">|1⟩  (z = −1)</text>
+<text x="500" y="278" font-size="18" fill="#92400e" font-weight="bold">|+⟩</text>
+<text x="60" y="288" font-size="18" fill="#92400e" font-weight="bold">|−⟩</text>
+<text x="415" y="385" font-size="18" fill="#5b21b6" font-weight="bold">|i⟩</text>
+<text x="120" y="232" font-size="18" fill="#5b21b6" font-weight="bold">|−i⟩</text>
+<text x="545" y="316" font-size="16" fill="#334155">eje x</text>
+<text x="345" y="440" font-size="16" fill="#334155">eje y</text>
+<rect x="580" y="120" width="390" height="300" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="775" y="152" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Estado: (x, y, z) y P(medir 0)</text>
+<text x="600" y="192" font-size="16" fill="#0f172a">|0⟩: (0, 0, 1), P = 1</text>
+<text x="600" y="224" font-size="16" fill="#0f172a">|1⟩: (0, 0, −1), P = 0</text>
+<text x="600" y="256" font-size="16" fill="#0f172a">|+⟩: (1, 0, 0), P = 1/2</text>
+<text x="600" y="288" font-size="16" fill="#0f172a">|−⟩: (−1, 0, 0), P = 1/2</text>
+<text x="600" y="320" font-size="16" fill="#0f172a">|i⟩: (0, 1, 0), P = 1/2</text>
+<text x="600" y="352" font-size="16" fill="#0f172a">|−i⟩: (0, −1, 0), P = 1/2</text>
+<text x="600" y="395" font-size="16" fill="#0f172a">Regla general: P(0) = (1 + z) / 2.</text>
+<text x="775" y="470" font-size="16" text-anchor="middle" fill="#0f172a">Los puntos del ecuador difieren solo en la fase.</text>
+<text x="775" y="500" font-size="16" text-anchor="middle" fill="#0f172a">La medición en Z no los distingue.</text>
+</svg>

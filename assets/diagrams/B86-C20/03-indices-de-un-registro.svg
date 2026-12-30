@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Índices de un registro de tres qubits y puerta sobre un solo qubit</title>
+<desc>A la izquierda, tres líneas de qubit con una puerta H sobre la del medio. A la derecha, la tabla de los ocho índices del registro, de 000 a 111, con la regla: el primer qubit es el dígito más significativo. La puerta H del medio mezcla pares de índices que difieren solo en el dígito central.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Una puerta sobre un qubit mezcla pares de índices</text>
+<text x="40" y="160" font-size="20" fill="#0f172a">q0</text>
+<text x="40" y="260" font-size="20" fill="#0f172a">q1</text>
+<text x="40" y="360" font-size="20" fill="#0f172a">q2</text>
+<line x1="90" y1="155" x2="450" y2="155" stroke="#334155" stroke-width="3"/>
+<line x1="90" y1="255" x2="450" y2="255" stroke="#334155" stroke-width="3"/>
+<line x1="90" y1="355" x2="450" y2="355" stroke="#334155" stroke-width="3"/>
+<rect x="230" y="225" width="70" height="60" rx="8" fill="#ffedd5" stroke="#f97316" stroke-width="2"/>
+<text x="265" y="264" font-size="24" text-anchor="middle" fill="#0f172a">H</text>
+<text x="270" y="430" font-size="19" text-anchor="middle" fill="#0f172a">Matriz del conjunto: I &#8855; H &#8855; I</text>
+<text x="270" y="460" font-size="17" text-anchor="middle" fill="#475569">tama&#241;o 8 x 8; q0 es el d&#237;gito de la izquierda.</text>
+<rect x="540" y="80" width="420" height="420" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="750" y="115" font-size="20" font-weight="bold" text-anchor="middle" fill="#0f172a">&#205;ndice = q0 q1 q2 en binario</text>
+<rect x="560" y="130" width="380" height="40" fill="#dbeafe"/>
+<text x="580" y="158" font-size="20" fill="#0f172a">0 = 000</text><text x="838" y="158" font-size="20" fill="#0f172a">&#8596; 2 = 010</text>
+<rect x="560" y="180" width="380" height="40" fill="#dbeafe"/>
+<text x="580" y="208" font-size="20" fill="#0f172a">1 = 001</text><text x="838" y="208" font-size="20" fill="#0f172a">&#8596; 3 = 011</text>
+<rect x="560" y="230" width="380" height="40" fill="#dcfce7"/>
+<text x="580" y="258" font-size="20" fill="#0f172a">4 = 100</text><text x="838" y="258" font-size="20" fill="#0f172a">&#8596; 6 = 110</text>
+<rect x="560" y="280" width="380" height="40" fill="#dcfce7"/>
+<text x="580" y="308" font-size="20" fill="#0f172a">5 = 101</text><text x="838" y="308" font-size="20" fill="#0f172a">&#8596; 7 = 111</text>
+<text x="750" y="370" font-size="19" text-anchor="middle" fill="#0f172a">Cada flecha une dos amplitudes que H mezcla.</text>
+<text x="750" y="400" font-size="19" text-anchor="middle" fill="#0f172a">Solo cambia el d&#237;gito central (q1).</text>
+<text x="750" y="445" font-size="17" text-anchor="middle" fill="#475569">Cuatro pares independientes: no hace falta</text>
+<text x="750" y="470" font-size="17" text-anchor="middle" fill="#475569">construir la matriz de 8 x 8 completa.</text>
+</svg>

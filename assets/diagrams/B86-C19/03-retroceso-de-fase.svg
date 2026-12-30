@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Retroceso de fase: el objetivo no cambia y el control sí</title>
+<desc>Un CNOT con el control en el estado más y el objetivo en el estado menos. Antes de la puerta el control es más y el objetivo es menos. Después el control es menos y el objetivo sigue siendo menos: el signo del objetivo pasó al control.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">El signo del objetivo sube al control</text>
+<text x="60" y="190" font-size="22" fill="#0f172a">control</text>
+<text x="60" y="320" font-size="22" fill="#0f172a">objetivo</text>
+<rect x="190" y="160" width="130" height="50" rx="8" fill="#e0f2fe" stroke="#0ea5e9" stroke-width="2"/>
+<text x="255" y="193" font-size="22" text-anchor="middle" fill="#0f172a">|+&#8250;</text>
+<rect x="190" y="290" width="130" height="50" rx="8" fill="#e0f2fe" stroke="#0ea5e9" stroke-width="2"/>
+<text x="255" y="323" font-size="22" text-anchor="middle" fill="#0f172a">|-&#8250;</text>
+<line x1="320" y1="185" x2="680" y2="185" stroke="#334155" stroke-width="3"/>
+<line x1="320" y1="315" x2="680" y2="315" stroke="#334155" stroke-width="3"/>
+<circle cx="500" cy="185" r="12" fill="#0f172a"/>
+<line x1="500" y1="185" x2="500" y2="315" stroke="#0f172a" stroke-width="3"/>
+<circle cx="500" cy="315" r="28" fill="#ffffff" stroke="#0f172a" stroke-width="3"/>
+<line x1="472" y1="315" x2="528" y2="315" stroke="#0f172a" stroke-width="3"/>
+<line x1="500" y1="287" x2="500" y2="343" stroke="#0f172a" stroke-width="3"/>
+<rect x="680" y="160" width="130" height="50" rx="8" fill="#ffedd5" stroke="#f97316" stroke-width="2"/>
+<text x="745" y="193" font-size="22" text-anchor="middle" fill="#0f172a">|-&#8250;</text>
+<rect x="680" y="290" width="130" height="50" rx="8" fill="#ffedd5" stroke="#f97316" stroke-width="2"/>
+<text x="745" y="323" font-size="22" text-anchor="middle" fill="#0f172a">|-&#8250;</text>
+<text x="255" y="130" font-size="18" text-anchor="middle" fill="#475569">antes</text>
+<text x="745" y="130" font-size="18" text-anchor="middle" fill="#475569">despu&#233;s</text>
+<rect x="60" y="390" width="880" height="110" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="2"/>
+<text x="80" y="425" font-size="19" fill="#0f172a">En la base de &#177;, el objetivo es un autovector de X con autovalor &#8722;1.</text>
+<text x="80" y="455" font-size="19" fill="#0f172a">La puerta controlada multiplica la rama |1&#8250; del control por ese &#8722;1.</text>
+<text x="80" y="485" font-size="19" fill="#0f172a">Esa fase relativa convierte |+&#8250; en |-&#8250; en el control.</text>
+</svg>

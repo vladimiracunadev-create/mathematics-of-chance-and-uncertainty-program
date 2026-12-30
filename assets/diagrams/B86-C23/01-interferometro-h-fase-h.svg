@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Interferómetro de un qubit: H, fase, H</title>
+<desc>Circuito de una sola línea con una puerta H, una puerta de fase phi y otra puerta H. Debajo, el estado tras cada etapa: cero, superposición con signos iguales, superposición con fase relativa phi y, al final, probabilidad de cero igual a coseno cuadrado de phi medios.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Dividir, desfasar y recombinar</text>
+<text x="40" y="190" font-size="22" fill="#0f172a">|0&#8250;</text>
+<line x1="100" y1="185" x2="920" y2="185" stroke="#334155" stroke-width="3"/>
+<rect x="190" y="150" width="90" height="70" rx="8" fill="#ffedd5" stroke="#f97316" stroke-width="2"/>
+<text x="235" y="195" font-size="28" text-anchor="middle" fill="#0f172a">H</text>
+<rect x="430" y="150" width="140" height="70" rx="8" fill="#dcfce7" stroke="#22c55e" stroke-width="2"/>
+<text x="500" y="195" font-size="26" text-anchor="middle" fill="#0f172a">fase &#966;</text>
+<rect x="720" y="150" width="90" height="70" rx="8" fill="#ffedd5" stroke="#f97316" stroke-width="2"/>
+<text x="765" y="195" font-size="28" text-anchor="middle" fill="#0f172a">H</text>
+<rect x="840" y="150" width="100" height="70" rx="8" fill="#e0f2fe" stroke="#0ea5e9" stroke-width="2"/>
+<text x="890" y="190" font-size="18" text-anchor="middle" fill="#0f172a">medir</text>
+<text x="890" y="210" font-size="18" text-anchor="middle" fill="#0f172a">en Z</text>
+<rect x="100" y="270" width="250" height="110" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="225" y="305" font-size="19" text-anchor="middle" fill="#0f172a">Tras la primera H</text>
+<text x="225" y="335" font-size="18" text-anchor="middle" fill="#0f172a">(|0&#8250; + |1&#8250;)/&#8730;2</text>
+<text x="225" y="362" font-size="16" text-anchor="middle" fill="#475569">dos caminos, mismo signo</text>
+<rect x="375" y="270" width="250" height="110" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="305" font-size="19" text-anchor="middle" fill="#0f172a">Tras la fase</text>
+<text x="500" y="335" font-size="18" text-anchor="middle" fill="#0f172a">(|0&#8250; + e^(i&#966;)|1&#8250;)/&#8730;2</text>
+<text x="500" y="362" font-size="16" text-anchor="middle" fill="#475569">fase relativa entre caminos</text>
+<rect x="650" y="270" width="290" height="110" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="795" y="305" font-size="19" text-anchor="middle" fill="#0f172a">Tras la segunda H</text>
+<text x="795" y="335" font-size="18" text-anchor="middle" fill="#0f172a">P(0) = cos&#178;(&#966;/2)</text>
+<text x="795" y="362" font-size="16" text-anchor="middle" fill="#475569">las amplitudes se suman</text>
+<text x="500" y="440" font-size="19" text-anchor="middle" fill="#0f172a">&#966; = 0: P(0) = 1 (suma constructiva).  &#966; = 180 grados: P(0) = 0 (destructiva).</text>
+<text x="500" y="475" font-size="17" text-anchor="middle" fill="#475569">La fase no cambia ninguna probabilidad antes de la segunda H.</text>
+</svg>

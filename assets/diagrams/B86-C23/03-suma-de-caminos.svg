@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Suma de caminos en H seguida de H</title>
+<desc>Desde cero se pasa por dos estados intermedios, cero y uno. Hacia el resultado cero los dos caminos aportan un medio cada uno y suman uno. Hacia el resultado uno aportan un medio y menos un medio y se cancelan. Un recuadro compara con la mezcla clásica, que da un medio y un medio.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Las amplitudes se suman antes de elevar al cuadrado</text>
+<circle cx="120" cy="260" r="38" fill="#e0f2fe" stroke="#0ea5e9" stroke-width="2"/>
+<text x="120" y="268" font-size="22" text-anchor="middle" fill="#0f172a">0</text>
+<circle cx="440" cy="150" r="38" fill="#ffedd5" stroke="#f97316" stroke-width="2"/>
+<text x="440" y="158" font-size="22" text-anchor="middle" fill="#0f172a">0</text>
+<circle cx="440" cy="370" r="38" fill="#ffedd5" stroke="#f97316" stroke-width="2"/>
+<text x="440" y="378" font-size="22" text-anchor="middle" fill="#0f172a">1</text>
+<circle cx="760" cy="150" r="38" fill="#dcfce7" stroke="#22c55e" stroke-width="2"/>
+<text x="760" y="158" font-size="22" text-anchor="middle" fill="#0f172a">0</text>
+<circle cx="760" cy="370" r="38" fill="#fee2e2" stroke="#ef4444" stroke-width="2"/>
+<text x="760" y="378" font-size="22" text-anchor="middle" fill="#0f172a">1</text>
+<line x1="157" y1="248" x2="403" y2="162" stroke="#334155" stroke-width="3"/>
+<line x1="157" y1="272" x2="403" y2="358" stroke="#334155" stroke-width="3"/>
+<line x1="478" y1="150" x2="722" y2="150" stroke="#334155" stroke-width="3"/>
+<line x1="470" y1="177" x2="730" y2="345" stroke="#334155" stroke-width="3"/>
+<line x1="478" y1="370" x2="722" y2="370" stroke="#334155" stroke-width="3"/>
+<line x1="470" y1="343" x2="730" y2="175" stroke="#334155" stroke-width="3"/>
+<text x="260" y="190" font-size="18" fill="#0f172a">+0,707</text>
+<text x="260" y="350" font-size="18" fill="#0f172a">+0,707</text>
+<text x="570" y="135" font-size="18" fill="#0f172a">+0,707</text>
+<text x="570" y="395" font-size="18" fill="#0f172a">&#8722;0,707</text>
+<text x="500" y="230" font-size="17" fill="#0f172a">+0,707</text>
+<text x="500" y="305" font-size="17" fill="#0f172a">+0,707</text>
+<text x="860" y="125" font-size="19" fill="#0f172a">0,5 + 0,5 = 1</text>
+<text x="860" y="150" font-size="19" fill="#0f172a">P = 1</text>
+<text x="860" y="345" font-size="19" fill="#0f172a">0,5 &#8722; 0,5 = 0</text>
+<text x="860" y="370" font-size="19" fill="#0f172a">P = 0</text>
+<rect x="60" y="450" width="880" height="80" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="2"/>
+<text x="500" y="485" font-size="18" text-anchor="middle" fill="#0f172a">Con probabilidades (sin signos) los caminos sumar&#237;an 0,25 + 0,25 en cada salida: 0,5 y 0,5.</text>
+<text x="500" y="513" font-size="18" text-anchor="middle" fill="#0f172a">El signo menos de la &#250;ltima H es lo que permite la cancelaci&#243;n.</text>
+</svg>

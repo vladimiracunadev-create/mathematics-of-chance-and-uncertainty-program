@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Composición de matrices unitarias y su inversa</title>
+<desc>Fila superior: un estado pasa por las matrices H, R, S y H, de izquierda a derecha en el tiempo, y el producto U se escribe con el orden inverso. Fila inferior: el camino de vuelta con las matrices adjuntas en orden contrario devuelve el estado inicial. A la derecha se resumen la desviación de U†U y el módulo del determinante.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Producto de unitarias: unitaria; inversa: la adjunta</text>
+<text x="40" y="100" font-size="18" fill="#0f172a" font-weight="bold">Ida (el tiempo avanza hacia la derecha)</text>
+<rect x="40" y="120" width="120" height="70" rx="8" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="100" y="164" font-size="18" text-anchor="middle" fill="#0f172a">estado</text>
+<rect x="220" y="120" width="100" height="70" rx="8" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="270" y="164" font-size="20" text-anchor="middle" fill="#0f172a">H</text>
+<rect x="380" y="120" width="100" height="70" rx="8" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="430" y="164" font-size="20" text-anchor="middle" fill="#0f172a">R</text>
+<rect x="540" y="120" width="100" height="70" rx="8" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="590" y="164" font-size="20" text-anchor="middle" fill="#0f172a">S</text>
+<rect x="700" y="120" width="100" height="70" rx="8" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="750" y="164" font-size="20" text-anchor="middle" fill="#0f172a">H</text>
+<rect x="860" y="120" width="100" height="70" rx="8" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="910" y="164" font-size="18" text-anchor="middle" fill="#0f172a">estado'</text>
+<line x1="160" y1="155" x2="218" y2="155" stroke="#0f172a" stroke-width="3"/>
+<line x1="320" y1="155" x2="378" y2="155" stroke="#0f172a" stroke-width="3"/>
+<line x1="480" y1="155" x2="538" y2="155" stroke="#0f172a" stroke-width="3"/>
+<line x1="640" y1="155" x2="698" y2="155" stroke="#0f172a" stroke-width="3"/>
+<line x1="800" y1="155" x2="858" y2="155" stroke="#0f172a" stroke-width="3"/>
+<text x="500" y="235" font-size="18" text-anchor="middle" fill="#0f172a">Como matriz: U = H · S · R · H (la primera puerta queda a la derecha)</text>
+<text x="40" y="300" font-size="18" fill="#0f172a" font-weight="bold">Vuelta con las adjuntas en orden contrario</text>
+<rect x="40" y="320" width="120" height="70" rx="8" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="100" y="364" font-size="18" text-anchor="middle" fill="#0f172a">estado'</text>
+<rect x="220" y="320" width="100" height="70" rx="8" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="270" y="364" font-size="20" text-anchor="middle" fill="#0f172a">H†</text>
+<rect x="380" y="320" width="100" height="70" rx="8" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="430" y="364" font-size="20" text-anchor="middle" fill="#0f172a">S†</text>
+<rect x="540" y="320" width="100" height="70" rx="8" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="590" y="364" font-size="20" text-anchor="middle" fill="#0f172a">R†</text>
+<rect x="700" y="320" width="100" height="70" rx="8" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="750" y="364" font-size="20" text-anchor="middle" fill="#0f172a">H†</text>
+<rect x="860" y="320" width="100" height="70" rx="8" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="910" y="364" font-size="18" text-anchor="middle" fill="#0f172a">estado</text>
+<line x1="160" y1="355" x2="218" y2="355" stroke="#0f172a" stroke-width="3"/>
+<line x1="320" y1="355" x2="378" y2="355" stroke="#0f172a" stroke-width="3"/>
+<line x1="480" y1="355" x2="538" y2="355" stroke="#0f172a" stroke-width="3"/>
+<line x1="640" y1="355" x2="698" y2="355" stroke="#0f172a" stroke-width="3"/>
+<line x1="800" y1="355" x2="858" y2="355" stroke="#0f172a" stroke-width="3"/>
+<text x="500" y="435" font-size="18" text-anchor="middle" fill="#0f172a">Como matriz: U† = H† · R† · S† · H† , y U†U = I</text>
+<rect x="150" y="465" width="700" height="70" rx="8" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="495" font-size="16" text-anchor="middle" fill="#0f172a">Laboratorio: desviación de U†U respecto de I = 0,0000 y |det U| = 1,0000.</text>
+<text x="500" y="522" font-size="16" text-anchor="middle" fill="#0f172a">Ninguna información se pierde: el camino de vuelta existe siempre.</text>
+</svg>

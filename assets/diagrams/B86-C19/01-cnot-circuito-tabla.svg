@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Puerta CNOT: símbolo de circuito y tabla de verdad</title>
+<desc>A la izquierda, un circuito de dos líneas con un punto de control en la superior y el símbolo de objetivo en la inferior. A la derecha, la tabla de verdad: 00 queda en 00, 01 en 01, 10 pasa a 11 y 11 pasa a 10.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">CNOT: el objetivo cambia solo si el control vale 1</text>
+<text x="40" y="170" font-size="20" fill="#0f172a">control</text>
+<text x="40" y="330" font-size="20" fill="#0f172a">objetivo</text>
+<line x1="140" y1="160" x2="470" y2="160" stroke="#334155" stroke-width="3"/>
+<line x1="140" y1="320" x2="470" y2="320" stroke="#334155" stroke-width="3"/>
+<circle cx="305" cy="160" r="12" fill="#0f172a"/>
+<line x1="305" y1="160" x2="305" y2="320" stroke="#0f172a" stroke-width="3"/>
+<circle cx="305" cy="320" r="30" fill="#ffffff" stroke="#0f172a" stroke-width="3"/>
+<line x1="275" y1="320" x2="335" y2="320" stroke="#0f172a" stroke-width="3"/>
+<line x1="305" y1="290" x2="305" y2="350" stroke="#0f172a" stroke-width="3"/>
+<text x="305" y="410" font-size="20" text-anchor="middle" fill="#0f172a">punto = control, &#8853; = X</text>
+<text x="305" y="440" font-size="18" text-anchor="middle" fill="#475569">Se lee de izquierda a derecha.</text>
+<rect x="560" y="90" width="400" height="360" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="760" y="130" font-size="20" font-weight="bold" text-anchor="middle" fill="#0f172a">Entrada &#8594; salida</text>
+<rect x="580" y="150" width="360" height="60" fill="#e0f2fe"/>
+<text x="620" y="190" font-size="22" fill="#0f172a">|00&#8250;</text>
+<text x="760" y="190" font-size="22" text-anchor="middle" fill="#0f172a">&#8594;</text>
+<text x="900" y="190" font-size="22" text-anchor="end" fill="#0f172a">|00&#8250;</text>
+<rect x="580" y="220" width="360" height="60" fill="#e0f2fe"/>
+<text x="620" y="260" font-size="22" fill="#0f172a">|01&#8250;</text>
+<text x="760" y="260" font-size="22" text-anchor="middle" fill="#0f172a">&#8594;</text>
+<text x="900" y="260" font-size="22" text-anchor="end" fill="#0f172a">|01&#8250;</text>
+<rect x="580" y="290" width="360" height="60" fill="#ffedd5"/>
+<text x="620" y="330" font-size="22" fill="#0f172a">|10&#8250;</text>
+<text x="760" y="330" font-size="22" text-anchor="middle" fill="#0f172a">&#8594;</text>
+<text x="900" y="330" font-size="22" text-anchor="end" fill="#0f172a">|11&#8250;</text>
+<rect x="580" y="360" width="360" height="60" fill="#ffedd5"/>
+<text x="620" y="400" font-size="22" fill="#0f172a">|11&#8250;</text>
+<text x="760" y="400" font-size="22" text-anchor="middle" fill="#0f172a">&#8594;</text>
+<text x="900" y="400" font-size="22" text-anchor="end" fill="#0f172a">|10&#8250;</text>
+<text x="500" y="500" font-size="18" text-anchor="middle" fill="#0f172a">Primer dígito: control. Segundo dígito: objetivo. Las filas naranja son las que cambian.</text>
+<text x="500" y="530" font-size="17" text-anchor="middle" fill="#475569">Sobre superposiciones la puerta actúa de forma lineal, fila por fila.</text>
+</svg>

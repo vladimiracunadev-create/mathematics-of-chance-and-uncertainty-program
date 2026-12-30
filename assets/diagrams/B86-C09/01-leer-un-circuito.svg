@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cómo se lee un circuito cuántico de dos qubits</title>
+<desc>Circuito con dos líneas, q0 y q1, ambas iniciadas en cero. Sobre q0 hay una puerta H, después una puerta CNOT con control en q0 y objetivo en q1, y al final una medición en cada línea. Debajo se indica que el tiempo avanza de izquierda a derecha y que la matriz total se escribe en orden inverso.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un circuito se lee de izquierda a derecha</text>
+<text x="60" y="130" font-size="18" fill="#0f172a">q0 : |0⟩</text>
+<text x="60" y="270" font-size="18" fill="#0f172a">q1 : |0⟩</text>
+<line x1="150" y1="125" x2="880" y2="125" stroke="#334155" stroke-width="3"/>
+<line x1="150" y1="265" x2="880" y2="265" stroke="#334155" stroke-width="3"/>
+<rect x="240" y="95" width="70" height="60" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="275" y="134" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">H</text>
+<circle cx="480" cy="125" r="9" fill="#0f172a"/>
+<line x1="480" y1="125" x2="480" y2="287" stroke="#0f172a" stroke-width="3"/>
+<circle cx="480" cy="265" r="22" fill="#ffffff" stroke="#0f172a" stroke-width="3"/>
+<line x1="458" y1="265" x2="502" y2="265" stroke="#0f172a" stroke-width="3"/>
+<rect x="670" y="95" width="80" height="60" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="710" y="133" font-size="18" text-anchor="middle" fill="#0f172a">medir</text>
+<rect x="670" y="235" width="80" height="60" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="710" y="273" font-size="18" text-anchor="middle" fill="#0f172a">medir</text>
+<text x="275" y="200" font-size="18" text-anchor="middle" fill="#0f172a">paso 1</text>
+<text x="480" y="200" font-size="18" text-anchor="middle" fill="#0f172a">paso 2</text>
+<text x="710" y="340" font-size="18" text-anchor="middle" fill="#0f172a">paso 3</text>
+<text x="275" y="228" font-size="16" text-anchor="middle" fill="#334155">superposición</text>
+<text x="480" y="330" font-size="16" text-anchor="middle" fill="#334155">control y objetivo</text>
+<line x1="150" y1="385" x2="880" y2="385" stroke="#0f172a" stroke-width="3"/>
+<polygon points="880,385 862,377 862,393" fill="#0f172a"/>
+<text x="515" y="375" font-size="18" text-anchor="middle" fill="#0f172a">el tiempo avanza hacia la derecha</text>
+<rect x="100" y="425" width="800" height="100" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="465" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Matriz total: U = CNOT · (H ⊗ I)</text>
+<text x="500" y="500" font-size="18" text-anchor="middle" fill="#0f172a">La primera puerta del dibujo queda a la derecha, junto al vector.</text>
+</svg>

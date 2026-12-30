@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Una puerta controlada como matriz de dos bloques</title>
+<desc>Matriz de cuatro por cuatro dividida en cuatro bloques de dos por dos. El bloque superior izquierdo es la identidad, el inferior derecho es la puerta U y los otros dos son ceros. Las filas y columnas se rotulan 00, 01, 10 y 11.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">La puerta controlada tiene dos bloques en la diagonal</text>
+<text x="215" y="110" font-size="20" text-anchor="middle" fill="#0f172a">00</text>
+<text x="285" y="110" font-size="20" text-anchor="middle" fill="#0f172a">01</text>
+<text x="355" y="110" font-size="20" text-anchor="middle" fill="#0f172a">10</text>
+<text x="425" y="110" font-size="20" text-anchor="middle" fill="#0f172a">11</text>
+<text x="150" y="165" font-size="20" text-anchor="end" fill="#0f172a">00</text>
+<text x="150" y="235" font-size="20" text-anchor="end" fill="#0f172a">01</text>
+<text x="150" y="305" font-size="20" text-anchor="end" fill="#0f172a">10</text>
+<text x="150" y="375" font-size="20" text-anchor="end" fill="#0f172a">11</text>
+<rect x="170" y="120" width="140" height="140" fill="#dbeafe" stroke="#334155" stroke-width="2"/>
+<text x="240" y="200" font-size="34" text-anchor="middle" fill="#0f172a">I</text>
+<rect x="310" y="120" width="140" height="140" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+<text x="380" y="200" font-size="34" text-anchor="middle" fill="#475569">0</text>
+<rect x="170" y="260" width="140" height="140" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+<text x="240" y="340" font-size="34" text-anchor="middle" fill="#475569">0</text>
+<rect x="310" y="260" width="140" height="140" fill="#ffedd5" stroke="#334155" stroke-width="2"/>
+<text x="380" y="340" font-size="34" text-anchor="middle" fill="#0f172a">U</text>
+<rect x="520" y="120" width="440" height="140" rx="10" fill="#dbeafe" stroke="#0ea5e9" stroke-width="2"/>
+<text x="540" y="155" font-size="19" fill="#0f172a">Control en |0&#8250;: no pasa nada.</text>
+<text x="540" y="185" font-size="19" fill="#0f172a">El objetivo queda como estaba (bloque I).</text>
+<text x="540" y="215" font-size="19" fill="#0f172a">Ejemplo: |00&#8250; y |01&#8250; no cambian.</text>
+<rect x="520" y="270" width="440" height="140" rx="10" fill="#ffedd5" stroke="#f97316" stroke-width="2"/>
+<text x="540" y="305" font-size="19" fill="#0f172a">Control en |1&#8250;: se aplica U.</text>
+<text x="540" y="335" font-size="19" fill="#0f172a">El objetivo se transforma (bloque U).</text>
+<text x="540" y="365" font-size="19" fill="#0f172a">Con U = X resulta CNOT; con U = Z, CZ.</text>
+<text x="500" y="450" font-size="19" text-anchor="middle" fill="#0f172a">Los ceros de fuera de la diagonal significan que el control nunca cambia de valor.</text>
+<text x="500" y="485" font-size="17" text-anchor="middle" fill="#475569">Filas: salida. Columnas: entrada. El primer dígito de cada etiqueta es el control.</text>
+</svg>

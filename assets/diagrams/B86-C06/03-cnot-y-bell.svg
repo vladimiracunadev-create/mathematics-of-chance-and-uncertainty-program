@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Tabla de verdad de CNOT y circuito que prepara el estado de Bell</title>
+<desc>A la izquierda, la tabla de CNOT sobre la base de dos qubits: cero cero va a cero cero, cero uno a cero uno, uno cero a uno uno y uno uno a uno cero. A la derecha, un circuito con una puerta H sobre el primer qubit seguida de CNOT que convierte el estado cero cero en una superposición de cero cero y uno uno con amplitudes 0,7071.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">CNOT y el circuito que prepara un par de Bell</text>
+<text x="200" y="95" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Tabla de CNOT</text>
+<rect x="60" y="110" width="280" height="50" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="130" y="143" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Entrada</text>
+<text x="270" y="143" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Salida</text>
+<rect x="60" y="160" width="280" height="50" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="130" y="193" font-size="18" text-anchor="middle" fill="#0f172a">00</text>
+<text x="270" y="193" font-size="18" text-anchor="middle" fill="#0f172a">00</text>
+<rect x="60" y="210" width="280" height="50" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="130" y="243" font-size="18" text-anchor="middle" fill="#0f172a">01</text>
+<text x="270" y="243" font-size="18" text-anchor="middle" fill="#0f172a">01</text>
+<rect x="60" y="260" width="280" height="50" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="130" y="293" font-size="18" text-anchor="middle" fill="#0f172a">10</text>
+<text x="270" y="293" font-size="18" text-anchor="middle" fill="#0f172a">11</text>
+<rect x="60" y="310" width="280" height="50" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="130" y="343" font-size="18" text-anchor="middle" fill="#0f172a">11</text>
+<text x="270" y="343" font-size="18" text-anchor="middle" fill="#0f172a">10</text>
+<text x="200" y="400" font-size="16" text-anchor="middle" fill="#0f172a">El segundo bit se invierte</text>
+<text x="200" y="425" font-size="16" text-anchor="middle" fill="#0f172a">solo si el primero vale 1.</text>
+<text x="700" y="95" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Circuito de Bell</text>
+<text x="420" y="205" font-size="18" fill="#0f172a">q1: |0⟩</text>
+<text x="420" y="325" font-size="18" fill="#0f172a">q2: |0⟩</text>
+<line x1="500" y1="200" x2="920" y2="200" stroke="#0f172a" stroke-width="3"/>
+<line x1="500" y1="320" x2="920" y2="320" stroke="#0f172a" stroke-width="3"/>
+<rect x="560" y="170" width="60" height="60" rx="6" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="590" y="210" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">H</text>
+<circle cx="760" cy="200" r="9" fill="#0f172a"/>
+<line x1="760" y1="209" x2="760" y2="290" stroke="#0f172a" stroke-width="3"/>
+<circle cx="760" cy="320" r="30" fill="#ffffff" stroke="#0f172a" stroke-width="3"/>
+<line x1="730" y1="320" x2="790" y2="320" stroke="#0f172a" stroke-width="3"/>
+<line x1="760" y1="290" x2="760" y2="350" stroke="#0f172a" stroke-width="3"/>
+<rect x="430" y="400" width="500" height="110" rx="8" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="680" y="432" font-size="16" text-anchor="middle" fill="#0f172a">Después de H: (|00⟩ + |10⟩) / √2</text>
+<text x="680" y="460" font-size="16" text-anchor="middle" fill="#0f172a">Después de CNOT: (|00⟩ + |11⟩) / √2</text>
+<text x="680" y="488" font-size="16" text-anchor="middle" fill="#0f172a">Amplitudes del laboratorio: 0,7071, 0, 0, 0,7071</text>
+</svg>
