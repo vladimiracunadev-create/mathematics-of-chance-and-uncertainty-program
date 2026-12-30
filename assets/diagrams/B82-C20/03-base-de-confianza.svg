@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cadena de confianza de un resultado con certificado</title>
+<desc>Cinco bloques en fila: problema, traducción, solver, certificado y comprobador, con un veredicto al final. La traducción, el enunciado y el comprobador están marcados como elementos de confianza. El solver está marcado como no confiable porque su error se detecta.</desc>
+<defs>
+<marker id="ptu" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#334155"/></marker>
+</defs>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">El certificado traslada la confianza, no la elimina</text>
+<rect x="20" y="110" width="170" height="110" rx="10" fill="#fde68a" stroke="#0f172a" stroke-width="4"/>
+<text x="105" y="152" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Enunciado</text>
+<text x="105" y="180" font-size="16" text-anchor="middle" fill="#0f172a">lo que se quería</text>
+<text x="105" y="202" font-size="16" text-anchor="middle" fill="#0f172a">probar</text>
+<rect x="215" y="110" width="170" height="110" rx="10" fill="#fde68a" stroke="#0f172a" stroke-width="4"/>
+<text x="300" y="152" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Traducción</text>
+<text x="300" y="180" font-size="16" text-anchor="middle" fill="#0f172a">a cláusulas</text>
+<rect x="410" y="110" width="170" height="110" rx="10" fill="#e2e8f0" stroke="#475569" stroke-width="3" stroke-dasharray="8 6"/>
+<text x="495" y="152" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Solver</text>
+<text x="495" y="180" font-size="16" text-anchor="middle" fill="#0f172a">grande y rápido</text>
+<text x="495" y="202" font-size="16" text-anchor="middle" fill="#0f172a">no se confía</text>
+<rect x="605" y="110" width="170" height="110" rx="10" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="690" y="152" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Certificado</text>
+<text x="690" y="180" font-size="16" text-anchor="middle" fill="#0f172a">modelo o</text>
+<text x="690" y="202" font-size="16" text-anchor="middle" fill="#0f172a">refutación</text>
+<rect x="800" y="110" width="180" height="110" rx="10" fill="#fde68a" stroke="#0f172a" stroke-width="4"/>
+<text x="890" y="152" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Comprobador</text>
+<text x="890" y="180" font-size="16" text-anchor="middle" fill="#0f172a">pequeño y</text>
+<text x="890" y="202" font-size="16" text-anchor="middle" fill="#0f172a">revisable</text>
+<line x1="192" y1="165" x2="213" y2="165" stroke="#334155" stroke-width="2" marker-end="url(#ptu)"/>
+<line x1="387" y1="165" x2="408" y2="165" stroke="#334155" stroke-width="2" marker-end="url(#ptu)"/>
+<line x1="582" y1="165" x2="603" y2="165" stroke="#334155" stroke-width="2" marker-end="url(#ptu)"/>
+<line x1="777" y1="165" x2="798" y2="165" stroke="#334155" stroke-width="2" marker-end="url(#ptu)"/>
+<line x1="890" y1="222" x2="890" y2="290" stroke="#334155" stroke-width="2" marker-end="url(#ptu)"/>
+<rect x="760" y="295" width="220" height="70" rx="10" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="870" y="337" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">Veredicto: acepta</text>
+<rect x="20" y="300" width="700" height="210" rx="10" fill="#ffffff" stroke="#64748b" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="370" y="335" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">Trazo grueso: lo que sigue exigiendo confianza</text>
+<text x="370" y="372" font-size="17" text-anchor="middle" fill="#0f172a">El enunciado: que sea la afirmación que se pretendía.</text>
+<text x="370" y="402" font-size="17" text-anchor="middle" fill="#0f172a">La traducción: que la fórmula represente el problema.</text>
+<text x="370" y="432" font-size="17" text-anchor="middle" fill="#0f172a">El comprobador: que acepte solo pruebas válidas.</text>
+<text x="370" y="472" font-size="16" text-anchor="middle" fill="#475569">Trazo discontinuo: el solver, cuyo error el comprobador detecta.</text>
+</svg>

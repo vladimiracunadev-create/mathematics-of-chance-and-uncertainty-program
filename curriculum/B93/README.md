@@ -3,9 +3,9 @@
 
 # 📘 Bloque 93 — Auditoría de aleatoriedad
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 1990 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 2017 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-1990-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-2017-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -143,7 +143,7 @@ La lección del gráfico es que un generador defectuoso puede aprobar si la mues
 | [B93-C18 — Pruebas múltiples y FDR](B93-C18.md) | ✅ desarrollada | B23, B35, B92 |
 | [B93-C19 — Potencia ante sesgos conocidos](B93-C19.md) | ✅ desarrollada | B23, B35, B92 |
 | [B93-C20 — Estimación de entropía mínima](B93-C20.md) | ✅ desarrollada | B23, B35, B92 |
-| [B93-C21 — Fuentes físicas y pruebas de salud](B93-C21.md) | 📝 ficha (por desarrollar) | B23, B35, B92 |
+| [B93-C21 — Fuentes físicas y pruebas de salud](B93-C21.md) | ✅ desarrollada | B23, B35, B92 |
 | [B93-C22 — NIST SP 800-90 y alcance](B93-C22.md) | ✅ desarrollada | B23, B35, B92 |
 | [B93-C23 — Suites estadísticas y límites](B93-C23.md) | ✅ desarrollada | B23, B35, B92 |
 | [B93-C24 — Muestras sintéticas con defectos](B93-C24.md) | ✅ desarrollada | B23, B35, B92 |

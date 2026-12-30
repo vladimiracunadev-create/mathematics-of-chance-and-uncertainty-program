@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Refutación del palomar de tres palomas y dos huecos</title>
+<desc>Tres lemas. El primero, menos 1, se comprueba suponiendo la variable 1 verdadera y propagando hasta un conflicto. El segundo, 1, se comprueba suponiendo la variable 1 falsa. El tercero es la cláusula vacía, que se comprueba porque los dos lemas anteriores se contradicen.</desc>
+<defs>
+<marker id="ptt" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#334155"/></marker>
+</defs>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Tres lemas bastan para refutar 3 palomas en 2 huecos</text>
+<rect x="30" y="65" width="940" height="145" rx="10" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="60" y="100" font-size="20" fill="#0f172a" font-weight="bold">Lema 1: [-1]  «la paloma 0 no está en el hueco 0»</text>
+<text x="60" y="137" font-size="17" fill="#0f172a">Se supone x1 verdadera. Entonces x3 y x5 son falsas, porque cada una comparte hueco con x1.</text>
+<text x="60" y="165" font-size="17" fill="#0f172a">Las palomas 1 y 2 deben ir al hueco 1: x4 y x6 verdaderas.</text>
+<text x="60" y="193" font-size="17" fill="#b91c1c" font-weight="bold">Conflicto: dos palomas en el hueco 1 contradicen la cláusula [-4, -6].</text>
+<line x1="500" y1="212" x2="500" y2="236" stroke="#334155" stroke-width="2" marker-end="url(#ptt)"/>
+<rect x="30" y="240" width="940" height="145" rx="10" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="60" y="275" font-size="20" fill="#0f172a" font-weight="bold">Lema 2: [1]  «la paloma 0 sí está en el hueco 0»</text>
+<text x="60" y="312" font-size="17" fill="#0f172a">Se supone x1 falsa. Entonces x2 es verdadera, y con ella x4 y x6 son falsas.</text>
+<text x="60" y="340" font-size="17" fill="#0f172a">Las palomas 1 y 2 deben ir al hueco 0: x3 y x5 verdaderas.</text>
+<text x="60" y="368" font-size="17" fill="#b91c1c" font-weight="bold">Conflicto: dos palomas en el hueco 0 contradicen la cláusula [-3, -5].</text>
+<line x1="500" y1="387" x2="500" y2="411" stroke="#334155" stroke-width="2" marker-end="url(#ptt)"/>
+<rect x="30" y="415" width="940" height="100" rx="10" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="60" y="450" font-size="20" fill="#0f172a" font-weight="bold">Lema 3: [ ]  la cláusula vacía</text>
+<text x="60" y="485" font-size="17" fill="#0f172a">Los lemas [-1] y [1] ya están en la base: uno obliga a x1 falsa y el otro a x1 verdadera.</text>
+<text x="60" y="508" font-size="17" fill="#0f172a">La propagación halla el conflicto sin suponer nada, y la fórmula no tiene modelo.</text>
+</svg>

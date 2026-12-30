@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Un patrón de ocho bits leído sin signo y con signo</title>
+<desc>Un círculo con los 256 patrones de ocho bits. Arriba, en la lectura sin signo, la cuenta pasa de 255 a 0. Abajo, en la lectura con signo, pasa de 127 a menos 128. A los lados, qué valores toma cada mitad en las dos lecturas.</desc>
+<defs>
+<marker id="ptv" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b91c1c"/></marker>
+</defs>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">El mismo patrón, dos números distintos</text>
+<circle cx="500" cy="300" r="150" fill="#ffffff" stroke="#334155" stroke-width="3"/>
+<line x1="500" y1="150" x2="500" y2="450" stroke="#94a3b8" stroke-width="2" stroke-dasharray="6 6"/>
+<circle cx="500" cy="150" r="9" fill="#b91c1c"/>
+<circle cx="500" cy="450" r="9" fill="#b91c1c"/>
+<text x="500" y="285" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">256 patrones</text>
+<text x="500" y="312" font-size="16" text-anchor="middle" fill="#475569">en un círculo</text>
+<text x="500" y="92" font-size="18" text-anchor="middle" fill="#b91c1c" font-weight="bold">Sin signo: 255 + 1 vuelve a 0</text>
+<text x="500" y="118" font-size="16" text-anchor="middle" fill="#0f172a">(00000000 es el 0 en las dos lecturas)</text>
+<text x="500" y="500" font-size="18" text-anchor="middle" fill="#b91c1c" font-weight="bold">Con signo: 127 + 1 pasa a -128</text>
+<text x="500" y="526" font-size="16" text-anchor="middle" fill="#0f172a">(01111111 + 1 = 10000000)</text>
+<rect x="30" y="200" width="270" height="200" rx="10" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="165" y="235" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">Mitad izquierda</text>
+<text x="165" y="272" font-size="17" text-anchor="middle" fill="#0f172a">Sin signo: de 128 a 255</text>
+<text x="165" y="302" font-size="17" text-anchor="middle" fill="#0f172a">Con signo: de -128 a -1</text>
+<text x="165" y="345" font-size="16" text-anchor="middle" fill="#475569">Aquí las dos lecturas</text>
+<text x="165" y="370" font-size="16" text-anchor="middle" fill="#475569">dan números distintos</text>
+<rect x="700" y="200" width="270" height="200" rx="10" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="835" y="235" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">Mitad derecha</text>
+<text x="835" y="272" font-size="17" text-anchor="middle" fill="#0f172a">Sin signo: de 0 a 127</text>
+<text x="835" y="302" font-size="17" text-anchor="middle" fill="#0f172a">Con signo: de 0 a 127</text>
+<text x="835" y="345" font-size="16" text-anchor="middle" fill="#475569">Aquí las dos lecturas</text>
+<text x="835" y="370" font-size="16" text-anchor="middle" fill="#475569">coinciden</text>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Por qué la comprensión ingenua es inconsistente: el argumento de Russell</title>
+<desc>Una cadena de cuatro pasos: se supone un conjunto r que contiene exactamente a los x que no se pertenecen a sí mismos; se toma x igual a r; resulta que r pertenece a r si y solo si r no pertenece a r; es una contradicción. A la derecha, el recuento por computadora: ninguna de las 65536 relaciones de pertenencia sobre cuatro elementos tiene un conjunto así.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<defs><marker id="f" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#334155"/></marker></defs>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un axioma demasiado generoso rompe todo el sistema</text>
+<rect x="30" y="75" width="520" height="85" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="290" y="108" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Axioma ingenuo de comprensión</text>
+<text x="290" y="136" font-size="16" text-anchor="middle" fill="#0f172a">toda propiedad define un conjunto</text>
+<path d="M290 160 L290 190" stroke="#334155" stroke-width="2" marker-end="url(#f)"/>
+<rect x="30" y="195" width="520" height="85" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="290" y="228" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Propiedad: «x no pertenece a x»</text>
+<text x="290" y="256" font-size="16" text-anchor="middle" fill="#0f172a">define r: x está en r si y solo si x no está en x</text>
+<path d="M290 280 L290 310" stroke="#334155" stroke-width="2" marker-end="url(#f)"/>
+<rect x="30" y="315" width="520" height="85" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="290" y="348" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Se toma x = r</text>
+<text x="290" y="376" font-size="16" text-anchor="middle" fill="#0f172a">r está en r si y solo si r no está en r</text>
+<path d="M290 400 L290 430" stroke="#334155" stroke-width="2" marker-end="url(#f)"/>
+<rect x="30" y="435" width="520" height="85" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="290" y="468" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Contradicción</text>
+<text x="290" y="496" font-size="16" text-anchor="middle" fill="#0f172a">ninguna de las dos opciones es posible</text>
+<rect x="590" y="75" width="380" height="445" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="780" y="110" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Comprobación por computadora</text>
+<text x="780" y="145" font-size="16" text-anchor="middle" fill="#0f172a">Relaciones de pertenencia sobre</text>
+<text x="780" y="167" font-size="16" text-anchor="middle" fill="#0f172a">n elementos con un conjunto r así:</text>
+<text x="780" y="215" font-size="16" text-anchor="middle" fill="#0f172a">n = 1: 0 de 2</text>
+<text x="780" y="245" font-size="16" text-anchor="middle" fill="#0f172a">n = 2: 0 de 16</text>
+<text x="780" y="275" font-size="16" text-anchor="middle" fill="#0f172a">n = 3: 0 de 512</text>
+<text x="780" y="305" font-size="16" text-anchor="middle" fill="#0f172a">n = 4: 0 de 65536</text>
+<text x="780" y="355" font-size="16" text-anchor="middle" fill="#0f172a">No es casualidad del tamaño: el</text>
+<text x="780" y="377" font-size="16" text-anchor="middle" fill="#0f172a">argumento vale para cualquier n.</text>
+<text x="780" y="425" font-size="16" text-anchor="middle" fill="#0f172a">Teorías posteriores restringen la</text>
+<text x="780" y="447" font-size="16" text-anchor="middle" fill="#0f172a">comprensión para evitarlo.</text>
+</svg>

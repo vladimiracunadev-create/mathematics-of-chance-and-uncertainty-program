@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Elaborador grande y núcleo pequeño en Lean</title>
+<desc>Un archivo fuente pasa por el analizador y el elaborador, que es grande y no es de confianza, y produce un término completo que el núcleo pequeño comprueba. El resultado es aceptado o rechazado.</desc>
+<defs><marker id="f" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Lo grande propone, lo pequeño decide</text>
+<rect x="20" y="110" width="150" height="120" rx="8" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="95" y="160" font-size="17" text-anchor="middle" fill="#0f172a">Archivo</text>
+<text x="95" y="185" font-size="17" text-anchor="middle" fill="#0f172a">fuente</text>
+<rect x="215" y="110" width="150" height="120" rx="8" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="290" y="160" font-size="17" text-anchor="middle" fill="#0f172a">Analizador</text>
+<text x="290" y="185" font-size="17" text-anchor="middle" fill="#0f172a">sintáctico</text>
+<rect x="410" y="110" width="270" height="120" rx="8" fill="#fde68a" stroke="#b45309" stroke-width="3"/>
+<text x="545" y="150" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Elaborador</text>
+<text x="545" y="178" font-size="16" text-anchor="middle" fill="#0f172a">tácticas, notación,</text>
+<text x="545" y="202" font-size="16" text-anchor="middle" fill="#0f172a">inferencia de tipos</text>
+<rect x="725" y="110" width="250" height="120" rx="8" fill="#bbf7d0" stroke="#15803d" stroke-width="3"/>
+<text x="850" y="150" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Núcleo</text>
+<text x="850" y="178" font-size="16" text-anchor="middle" fill="#0f172a">comprueba el término</text>
+<text x="850" y="202" font-size="16" text-anchor="middle" fill="#0f172a">completo</text>
+<line x1="170" y1="170" x2="213" y2="170" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<line x1="365" y1="170" x2="408" y2="170" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<line x1="680" y1="170" x2="723" y2="170" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<rect x="410" y="290" width="270" height="110" rx="8" fill="#ffffff" stroke="#b45309" stroke-width="2"/>
+<text x="545" y="325" font-size="17" text-anchor="middle" fill="#0f172a">Grande y complejo.</text>
+<text x="545" y="352" font-size="17" text-anchor="middle" fill="#0f172a">Si se equivoca, el</text>
+<text x="545" y="379" font-size="17" text-anchor="middle" fill="#0f172a">núcleo lo detecta.</text>
+<rect x="725" y="290" width="250" height="110" rx="8" fill="#ffffff" stroke="#15803d" stroke-width="2"/>
+<text x="850" y="325" font-size="17" text-anchor="middle" fill="#0f172a">Pequeño y auditable.</text>
+<text x="850" y="352" font-size="17" text-anchor="middle" fill="#0f172a">Es la parte en la que</text>
+<text x="850" y="379" font-size="17" text-anchor="middle" fill="#0f172a">se confía.</text>
+<line x1="545" y1="232" x2="545" y2="288" stroke="#b45309" stroke-width="2" stroke-dasharray="6 5"/>
+<line x1="850" y1="232" x2="850" y2="288" stroke="#15803d" stroke-width="2" stroke-dasharray="6 5"/>
+<rect x="150" y="450" width="700" height="70" rx="8" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="500" y="480" font-size="17" text-anchor="middle" fill="#0f172a">Salida: aceptado, o un error que señala la línea.</text>
+<text x="500" y="506" font-size="17" text-anchor="middle" fill="#0f172a">Un teorema con «sorry» se acepta con advertencia.</text>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Tres sucesos independientes por parejas pero no mutuamente</title>
+<desc>Tabla con los cuatro resultados equiprobables de dos bits X e Y y su suma módulo dos Z. Los sucesos A, B y C son X igual a 1, Y igual a 1 y Z igual a 1. A la derecha, las probabilidades: cada suceso 1/2, cada pareja 1/4, y los tres juntos 0 en lugar de 1/8.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Independientes de dos en dos no es independientes</text>
+<rect x="30" y="80" width="520" height="46" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="110" y="110" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">(X, Y, Z)</text>
+<text x="270" y="110" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">A: X=1</text>
+<text x="390" y="110" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">B: Y=1</text>
+<text x="500" y="110" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">C: Z=1</text>
+<rect x="30" y="126" width="520" height="62" fill="#ffffff" stroke="#334155" stroke-width="1"/>
+<text x="110" y="164" font-size="18" text-anchor="middle" fill="#0f172a">(0, 0, 0)</text>
+<text x="270" y="164" font-size="18" text-anchor="middle" fill="#475569">no</text>
+<text x="390" y="164" font-size="18" text-anchor="middle" fill="#475569">no</text>
+<text x="500" y="164" font-size="18" text-anchor="middle" fill="#475569">no</text>
+<rect x="30" y="188" width="520" height="62" fill="#f1f5f9" stroke="#334155" stroke-width="1"/>
+<text x="110" y="226" font-size="18" text-anchor="middle" fill="#0f172a">(0, 1, 1)</text>
+<text x="270" y="226" font-size="18" text-anchor="middle" fill="#475569">no</text>
+<text x="390" y="226" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">sí</text>
+<text x="500" y="226" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">sí</text>
+<rect x="30" y="250" width="520" height="62" fill="#ffffff" stroke="#334155" stroke-width="1"/>
+<text x="110" y="288" font-size="18" text-anchor="middle" fill="#0f172a">(1, 0, 1)</text>
+<text x="270" y="288" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">sí</text>
+<text x="390" y="288" font-size="18" text-anchor="middle" fill="#475569">no</text>
+<text x="500" y="288" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">sí</text>
+<rect x="30" y="312" width="520" height="62" fill="#f1f5f9" stroke="#334155" stroke-width="1"/>
+<text x="110" y="350" font-size="18" text-anchor="middle" fill="#0f172a">(1, 1, 0)</text>
+<text x="270" y="350" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">sí</text>
+<text x="390" y="350" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">sí</text>
+<text x="500" y="350" font-size="18" text-anchor="middle" fill="#475569">no</text>
+<text x="290" y="410" font-size="17" text-anchor="middle" fill="#0f172a">Cuatro resultados, cada uno con probabilidad 1/4.</text>
+<rect x="590" y="80" width="380" height="330" rx="8" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="780" y="114" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">Probabilidades exactas</text>
+<text x="610" y="154" font-size="17" fill="#0f172a">P(A) = P(B) = P(C) = 1/2</text>
+<text x="610" y="194" font-size="17" fill="#0f172a">P(A y B) = 1/4 = 1/2 · 1/2</text>
+<text x="610" y="224" font-size="17" fill="#0f172a">P(A y C) = 1/4 = 1/2 · 1/2</text>
+<text x="610" y="254" font-size="17" fill="#0f172a">P(B y C) = 1/4 = 1/2 · 1/2</text>
+<text x="610" y="296" font-size="17" fill="#15803d" font-weight="bold">Por parejas: independientes.</text>
+<text x="610" y="340" font-size="17" fill="#0f172a">P(A y B y C) = 0</text>
+<text x="610" y="368" font-size="17" fill="#0f172a">y 1/2 · 1/2 · 1/2 = 1/8</text>
+<text x="610" y="398" font-size="17" fill="#b91c1c" font-weight="bold">Juntos: no son independientes.</text>
+<text x="500" y="470" font-size="17" text-anchor="middle" fill="#0f172a">En ningún espacio equiprobable de uno, dos o tres puntos existe un ejemplo así.</text>
+<text x="500" y="498" font-size="17" text-anchor="middle" fill="#0f172a">Con cuatro puntos hay 48 ternas ordenadas de sucesos con ese fallo.</text>
+</svg>

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Regiones de un círculo con n puntos en la circunferencia frente a las potencias de dos</title>
+<desc>Barras pareadas para n de 1 a 8. Las regiones reales son 1, 2, 4, 8, 16, 31, 57 y 99; las potencias de dos son 1, 2, 4, 8, 16, 32, 64 y 128. Las dos series coinciden hasta n igual 5 y se separan desde n igual 6.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un patrón de cinco casos que se rompe en el sexto</text>
+<text x="500" y="64" font-size="16" text-anchor="middle" fill="#334155">Regiones al unir n puntos de una circunferencia (azul) frente a 2^(n-1) (naranja)</text>
+<line x1="90" y1="440" x2="950" y2="440" stroke="#334155" stroke-width="2"/>
+<line x1="90" y1="95" x2="90" y2="440" stroke="#334155" stroke-width="2"/>
+<rect x="110" y="436" width="40" height="4" fill="#7dd3fc" stroke="#334155" stroke-width="2"/>
+<rect x="154" y="436" width="40" height="4" fill="#fdba74" stroke="#334155" stroke-width="2"/>
+<text x="130" y="428" font-size="15" text-anchor="middle" fill="#0f172a">1</text>
+<text x="174" y="428" font-size="15" text-anchor="middle" fill="#0f172a">1</text>
+<text x="152" y="465" font-size="16" text-anchor="middle" fill="#0f172a">n = 1</text>
+<rect x="215" y="435" width="40" height="5" fill="#7dd3fc" stroke="#334155" stroke-width="2"/>
+<rect x="259" y="435" width="40" height="5" fill="#fdba74" stroke="#334155" stroke-width="2"/>
+<text x="235" y="427" font-size="15" text-anchor="middle" fill="#0f172a">2</text>
+<text x="279" y="427" font-size="15" text-anchor="middle" fill="#0f172a">2</text>
+<text x="257" y="465" font-size="16" text-anchor="middle" fill="#0f172a">n = 2</text>
+<rect x="320" y="430" width="40" height="10" fill="#7dd3fc" stroke="#334155" stroke-width="2"/>
+<rect x="364" y="430" width="40" height="10" fill="#fdba74" stroke="#334155" stroke-width="2"/>
+<text x="340" y="422" font-size="15" text-anchor="middle" fill="#0f172a">4</text>
+<text x="384" y="422" font-size="15" text-anchor="middle" fill="#0f172a">4</text>
+<text x="362" y="465" font-size="16" text-anchor="middle" fill="#0f172a">n = 3</text>
+<rect x="425" y="419" width="40" height="21" fill="#7dd3fc" stroke="#334155" stroke-width="2"/>
+<rect x="469" y="419" width="40" height="21" fill="#fdba74" stroke="#334155" stroke-width="2"/>
+<text x="445" y="411" font-size="15" text-anchor="middle" fill="#0f172a">8</text>
+<text x="489" y="411" font-size="15" text-anchor="middle" fill="#0f172a">8</text>
+<text x="467" y="465" font-size="16" text-anchor="middle" fill="#0f172a">n = 4</text>
+<rect x="530" y="399" width="40" height="41" fill="#7dd3fc" stroke="#334155" stroke-width="2"/>
+<rect x="574" y="399" width="40" height="41" fill="#fdba74" stroke="#334155" stroke-width="2"/>
+<text x="550" y="391" font-size="15" text-anchor="middle" fill="#0f172a">16</text>
+<text x="594" y="391" font-size="15" text-anchor="middle" fill="#0f172a">16</text>
+<text x="572" y="465" font-size="16" text-anchor="middle" fill="#0f172a">n = 5</text>
+<rect x="635" y="360" width="40" height="80" fill="#7dd3fc" stroke="#334155" stroke-width="2"/>
+<rect x="679" y="358" width="40" height="82" fill="#fdba74" stroke="#334155" stroke-width="2"/>
+<text x="655" y="352" font-size="15" text-anchor="middle" fill="#0f172a">31</text>
+<text x="699" y="350" font-size="15" text-anchor="middle" fill="#0f172a">32</text>
+<text x="677" y="465" font-size="16" text-anchor="middle" fill="#0f172a">n = 6</text>
+<rect x="740" y="293" width="40" height="147" fill="#7dd3fc" stroke="#334155" stroke-width="2"/>
+<rect x="784" y="275" width="40" height="165" fill="#fdba74" stroke="#334155" stroke-width="2"/>
+<text x="760" y="285" font-size="15" text-anchor="middle" fill="#0f172a">57</text>
+<text x="804" y="267" font-size="15" text-anchor="middle" fill="#0f172a">64</text>
+<text x="782" y="465" font-size="16" text-anchor="middle" fill="#0f172a">n = 7</text>
+<rect x="845" y="185" width="40" height="255" fill="#7dd3fc" stroke="#334155" stroke-width="2"/>
+<rect x="889" y="110" width="40" height="330" fill="#fdba74" stroke="#334155" stroke-width="2"/>
+<text x="865" y="177" font-size="15" text-anchor="middle" fill="#0f172a">99</text>
+<text x="909" y="102" font-size="15" text-anchor="middle" fill="#0f172a">128</text>
+<text x="887" y="465" font-size="16" text-anchor="middle" fill="#0f172a">n = 8</text>
+<rect x="40" y="485" width="920" height="55" fill="#e0e7ff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="508" font-size="16" text-anchor="middle" fill="#0f172a">Cinco coincidencias seguidas no garantizan la sexta: para n = 6 hay 31 regiones, no 32.</text>
+<text x="500" y="529" font-size="16" text-anchor="middle" fill="#0f172a">La fórmula correcta es C(n,4) + C(n,2) + 1, que solo se parece a 2^(n-1) al principio.</text>
+</svg>

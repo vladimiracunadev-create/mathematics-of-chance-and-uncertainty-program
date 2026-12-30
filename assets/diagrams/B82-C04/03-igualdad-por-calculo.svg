@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Igualdades que el verificador acepta por cálculo y las que no</title>
+<desc>Tabla de seis igualdades entre sumas de números naturales con su resultado en el laboratorio. Aceptadas por cálculo: n más cero igual a n, dos más tres igual a cinco, n más dos igual a sucesor del sucesor de n. Rechazadas sin una prueba general: cero más n igual a n, m más n igual a n más m, y dos más n igual a sucesor del sucesor de n.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Calcular no basta cuando hay variables</text>
+<rect x="30" y="70" width="940" height="46" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="50" y="100" font-size="18" fill="#0f172a" font-weight="bold">Igualdad que se pide</text>
+<text x="620" y="100" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Veredicto</text>
+<text x="840" y="100" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Por qué</text>
+<rect x="30" y="116" width="940" height="56" fill="#ffffff" stroke="#334155" stroke-width="1"/>
+<text x="50" y="151" font-size="19" fill="#0f172a">n + 0 = n</text>
+<text x="620" y="151" font-size="18" text-anchor="middle" fill="#15803d" font-weight="bold">acepta</text>
+<text x="840" y="151" font-size="16" text-anchor="middle" fill="#0f172a">regla de la suma</text>
+<rect x="30" y="172" width="940" height="56" fill="#ffffff" stroke="#334155" stroke-width="1"/>
+<text x="50" y="207" font-size="19" fill="#0f172a">2 + 3 = 5</text>
+<text x="620" y="207" font-size="18" text-anchor="middle" fill="#15803d" font-weight="bold">acepta</text>
+<text x="840" y="207" font-size="16" text-anchor="middle" fill="#0f172a">cálculo con números</text>
+<rect x="30" y="228" width="940" height="56" fill="#ffffff" stroke="#334155" stroke-width="1"/>
+<text x="50" y="263" font-size="19" fill="#0f172a">n + 2 = s(s(n))</text>
+<text x="620" y="263" font-size="18" text-anchor="middle" fill="#15803d" font-weight="bold">acepta</text>
+<text x="840" y="263" font-size="16" text-anchor="middle" fill="#0f172a">segundo sumando conocido</text>
+<rect x="30" y="284" width="940" height="56" fill="#fecaca" stroke="#334155" stroke-width="1"/>
+<text x="50" y="319" font-size="19" fill="#0f172a">0 + n = n</text>
+<text x="620" y="319" font-size="18" text-anchor="middle" fill="#b91c1c" font-weight="bold">rechaza</text>
+<text x="840" y="319" font-size="16" text-anchor="middle" fill="#0f172a">n bloquea el cálculo</text>
+<rect x="30" y="340" width="940" height="56" fill="#fecaca" stroke="#334155" stroke-width="1"/>
+<text x="50" y="375" font-size="19" fill="#0f172a">2 + n = s(s(n))</text>
+<text x="620" y="375" font-size="18" text-anchor="middle" fill="#b91c1c" font-weight="bold">rechaza</text>
+<text x="840" y="375" font-size="16" text-anchor="middle" fill="#0f172a">n bloquea el cálculo</text>
+<rect x="30" y="396" width="940" height="56" fill="#fecaca" stroke="#334155" stroke-width="1"/>
+<text x="50" y="431" font-size="19" fill="#0f172a">m + n = n + m</text>
+<text x="620" y="431" font-size="18" text-anchor="middle" fill="#b91c1c" font-weight="bold">rechaza</text>
+<text x="840" y="431" font-size="16" text-anchor="middle" fill="#0f172a">dos variables</text>
+<text x="500" y="492" font-size="17" text-anchor="middle" fill="#0f172a">Con numerales de 0 a 5 la conmutatividad se cumple en 36 de 36 pares.</text>
+<text x="500" y="520" font-size="17" text-anchor="middle" fill="#0f172a">Treinta y seis ejemplos no son una prueba de «para todo».</text>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>La demostración en papel frente a la formalización</title>
+<desc>A la izquierda, tres líneas de una demostración de que la suma de dos pares es par. A la derecha, seis pasos formales equivalentes, con cinco resaltados que el papel dejaba implícitos.</desc>
+<defs>
+<marker id="ptd" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#334155"/></marker>
+</defs>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Tres líneas de papel, seis pasos formales</text>
+<text x="190" y="95" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">En papel</text>
+<rect x="30" y="110" width="320" height="100" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="190" y="152" font-size="17" text-anchor="middle" fill="#0f172a">Sean m y n pares.</text>
+<rect x="30" y="230" width="320" height="100" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="190" y="272" font-size="17" text-anchor="middle" fill="#0f172a">Entonces m = 2a</text>
+<text x="190" y="300" font-size="17" text-anchor="middle" fill="#0f172a">y n = 2b.</text>
+<rect x="30" y="350" width="320" height="100" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="190" y="392" font-size="17" text-anchor="middle" fill="#0f172a">Luego m + n = 2(a + b),</text>
+<text x="190" y="420" font-size="17" text-anchor="middle" fill="#0f172a">que es par.</text>
+<line x1="352" y1="160" x2="458" y2="130" stroke="#334155" stroke-width="2" marker-end="url(#ptd)"/>
+<line x1="352" y1="280" x2="458" y2="240" stroke="#334155" stroke-width="2" marker-end="url(#ptd)"/>
+<line x1="352" y1="400" x2="458" y2="410" stroke="#334155" stroke-width="2" marker-end="url(#ptd)"/>
+<text x="720" y="95" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">En el asistente de pruebas</text>
+<rect x="460" y="110" width="520" height="56" rx="8" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="720" y="145" font-size="17" text-anchor="middle" fill="#0f172a">1. Desplegar: par es existe r, n = r + r</text>
+<rect x="460" y="176" width="520" height="56" rx="8" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="720" y="211" font-size="17" text-anchor="middle" fill="#0f172a">2. Extraer el testigo r de la hipótesis de m</text>
+<rect x="460" y="242" width="520" height="56" rx="8" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="720" y="277" font-size="17" text-anchor="middle" fill="#0f172a">3. Extraer el testigo s de la hipótesis de n</text>
+<rect x="460" y="308" width="520" height="56" rx="8" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="720" y="343" font-size="17" text-anchor="middle" fill="#0f172a">4. Elegir el testigo r + s para m + n</text>
+<rect x="460" y="374" width="520" height="56" rx="8" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="720" y="409" font-size="17" text-anchor="middle" fill="#0f172a">5. Aritmética: m + n = (r + s) + (r + s)</text>
+<rect x="460" y="440" width="520" height="56" rx="8" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="720" y="475" font-size="17" text-anchor="middle" fill="#0f172a">6. Cerrar el objetivo existencial</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#475569">Amarillo: pasos que el papel daba por obvios</text>
+</svg>

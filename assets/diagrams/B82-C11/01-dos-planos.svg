@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Sintaxis y semántica: dos planos que deben coincidir</title>
+<desc>Dos columnas: a la izquierda el plano de la forma, con cadenas, árboles y reglas de derivación; a la derecha el plano del significado, con valoraciones y verdad. Flechas horizontales de interpretación y dos propiedades: corrección y completitud.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La forma y el significado son planos distintos</text>
+<rect x="40" y="90" width="360" height="330" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+<text x="220" y="130" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Sintaxis (forma)</text>
+<text x="220" y="185" font-size="16" text-anchor="middle" fill="#0f172a">Cadenas de símbolos</text>
+<text x="220" y="230" font-size="16" text-anchor="middle" fill="#0f172a">Gramática: ¿está bien formada?</text>
+<text x="220" y="275" font-size="16" text-anchor="middle" fill="#0f172a">Árbol de la fórmula</text>
+<text x="220" y="320" font-size="16" text-anchor="middle" fill="#0f172a">Reglas de inferencia</text>
+<text x="220" y="365" font-size="16" text-anchor="middle" fill="#0f172a">Derivable: se puede probar</text>
+<rect x="600" y="90" width="360" height="330" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="780" y="130" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Semántica (significado)</text>
+<text x="780" y="185" font-size="16" text-anchor="middle" fill="#0f172a">Valoraciones de las variables</text>
+<text x="780" y="230" font-size="16" text-anchor="middle" fill="#0f172a">Evaluar el árbol paso a paso</text>
+<text x="780" y="275" font-size="16" text-anchor="middle" fill="#0f172a">Valor verdadero o falso</text>
+<text x="780" y="320" font-size="16" text-anchor="middle" fill="#0f172a">Tabla de verdad</text>
+<text x="780" y="365" font-size="16" text-anchor="middle" fill="#0f172a">Válida: cierta en toda valoración</text>
+<path d="M400 200 L600 200" stroke="#334155" stroke-width="3" fill="none"/>
+<text x="500" y="185" font-size="16" text-anchor="middle" fill="#0f172a">interpretar</text>
+<path d="M600 300 L400 300" stroke="#334155" stroke-width="3" fill="none"/>
+<text x="500" y="285" font-size="16" text-anchor="middle" fill="#0f172a">escribir fórmulas</text>
+<rect x="40" y="450" width="920" height="85" fill="#dcfce7" stroke="#334155" stroke-width="2"/>
+<text x="500" y="483" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Corrección: lo derivable es siempre válido</text>
+<text x="500" y="515" font-size="16" text-anchor="middle" fill="#0f172a">Completitud: lo válido es derivable (se cumple en la lógica clásica completa, no en un sistema recortado)</text>
+</svg>

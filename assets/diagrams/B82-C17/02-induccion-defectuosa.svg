@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Valores de verdad de 2 elevado a n mayor que n al cuadrado</title>
+<desc>Fila de nueve casillas para n de 0 a 8. La propiedad es verdadera en 0, 1, 5, 6, 7 y 8, y falsa en 2, 3 y 4. Una flecha marca el paso de 1 a 2 que falla y un recuadro marca la zona desde 5 donde la inducción funciona.</desc>
+<defs>
+<marker id="ptj" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b91c1c"/></marker>
+</defs>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">2^n &gt; n^2: dónde falla el paso y dónde empieza a valer</text>
+<text x="60" y="190" font-size="18" fill="#0f172a">n</text>
+<text x="60" y="262" font-size="18" fill="#0f172a">P(n)</text>
+<rect x="110" y="160" width="95" height="60" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="157" y="198" font-size="22" text-anchor="middle" fill="#0f172a">0</text>
+<rect x="205" y="160" width="95" height="60" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="252" y="198" font-size="22" text-anchor="middle" fill="#0f172a">1</text>
+<rect x="300" y="160" width="95" height="60" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="347" y="198" font-size="22" text-anchor="middle" fill="#0f172a">2</text>
+<rect x="395" y="160" width="95" height="60" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="442" y="198" font-size="22" text-anchor="middle" fill="#0f172a">3</text>
+<rect x="490" y="160" width="95" height="60" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="537" y="198" font-size="22" text-anchor="middle" fill="#0f172a">4</text>
+<rect x="585" y="160" width="95" height="60" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="632" y="198" font-size="22" text-anchor="middle" fill="#0f172a">5</text>
+<rect x="680" y="160" width="95" height="60" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="727" y="198" font-size="22" text-anchor="middle" fill="#0f172a">6</text>
+<rect x="775" y="160" width="95" height="60" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="822" y="198" font-size="22" text-anchor="middle" fill="#0f172a">7</text>
+<rect x="870" y="160" width="95" height="60" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="917" y="198" font-size="22" text-anchor="middle" fill="#0f172a">8</text>
+<rect x="110" y="220" width="95" height="60" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="157" y="258" font-size="20" text-anchor="middle" fill="#0f172a">V</text>
+<rect x="205" y="220" width="95" height="60" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="252" y="258" font-size="20" text-anchor="middle" fill="#0f172a">V</text>
+<rect x="300" y="220" width="95" height="60" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="347" y="258" font-size="20" text-anchor="middle" fill="#0f172a">F</text>
+<rect x="395" y="220" width="95" height="60" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="442" y="258" font-size="20" text-anchor="middle" fill="#0f172a">F</text>
+<rect x="490" y="220" width="95" height="60" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="537" y="258" font-size="20" text-anchor="middle" fill="#0f172a">F</text>
+<rect x="585" y="220" width="95" height="60" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="632" y="258" font-size="20" text-anchor="middle" fill="#0f172a">V</text>
+<rect x="680" y="220" width="95" height="60" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="727" y="258" font-size="20" text-anchor="middle" fill="#0f172a">V</text>
+<rect x="775" y="220" width="95" height="60" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="822" y="258" font-size="20" text-anchor="middle" fill="#0f172a">V</text>
+<rect x="870" y="220" width="95" height="60" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="917" y="258" font-size="20" text-anchor="middle" fill="#0f172a">V</text>
+<path d="M 252 155 Q 300 105 347 155" fill="none" stroke="#b91c1c" stroke-width="3" marker-end="url(#ptj)"/>
+<text x="300" y="92" font-size="17" text-anchor="middle" fill="#b91c1c" font-weight="bold">El paso de 1 a 2 falla:</text>
+<text x="300" y="116" font-size="17" text-anchor="middle" fill="#b91c1c">P(1) es V y P(2) es F</text>
+<rect x="580" y="295" width="390" height="80" rx="10" fill="none" stroke="#15803d" stroke-width="3"/>
+<text x="775" y="328" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Desde n = 5 la inducción vale</text>
+<text x="775" y="356" font-size="17" text-anchor="middle" fill="#0f172a">Base en 5 y paso sin fallos</text>
+<text x="500" y="430" font-size="18" text-anchor="middle" fill="#0f172a">V: la propiedad es verdadera.  F: la propiedad es falsa.</text>
+<text x="500" y="470" font-size="18" text-anchor="middle" fill="#0f172a">El paso sirve para fijar dónde poner la base:</text>
+<text x="500" y="498" font-size="18" text-anchor="middle" fill="#0f172a">la base se elige mirando el paso, no la intuición.</text>
+</svg>

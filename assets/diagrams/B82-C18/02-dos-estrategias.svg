@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Dos estrategias de reescritura con el mismo resultado</title>
+<desc>A la izquierda la estrategia de más adentro con cuatro pasos y a la derecha la de más afuera con nueve pasos. Ambas llegan a la misma forma normal, x más x por y.</desc>
+<defs>
+<marker id="ptm" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#334155"/></marker>
+</defs>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La estrategia cambia el coste, no el resultado</text>
+<rect x="30" y="70" width="440" height="300" rx="10" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="250" y="105" font-size="21" text-anchor="middle" fill="#0f172a" font-weight="bold">Más adentro: 4 pasos</text>
+<text x="250" y="150" font-size="17" text-anchor="middle" fill="#0f172a">1. Se limpia x + 0</text>
+<text x="250" y="188" font-size="17" text-anchor="middle" fill="#0f172a">2. Se limpia 0 + y</text>
+<text x="250" y="226" font-size="17" text-anchor="middle" fill="#0f172a">3. Se distribuye una sola vez</text>
+<text x="250" y="264" font-size="17" text-anchor="middle" fill="#0f172a">4. Se quita el factor 1</text>
+<text x="250" y="320" font-size="16" text-anchor="middle" fill="#475569">Primero se limpia lo pequeño</text>
+<rect x="530" y="70" width="440" height="300" rx="10" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="750" y="105" font-size="21" text-anchor="middle" fill="#0f172a" font-weight="bold">Más afuera: 9 pasos</text>
+<text x="750" y="150" font-size="17" text-anchor="middle" fill="#0f172a">1. Se distribuye en la raíz</text>
+<text x="750" y="188" font-size="17" text-anchor="middle" fill="#0f172a">y la parte x + 0 queda duplicada</text>
+<text x="750" y="226" font-size="17" text-anchor="middle" fill="#0f172a">2 a 9. Se limpian las dos copias</text>
+<text x="750" y="264" font-size="17" text-anchor="middle" fill="#0f172a">y los sumandos que quedan</text>
+<text x="750" y="320" font-size="16" text-anchor="middle" fill="#475569">Se actúa antes de simplificar</text>
+<line x1="250" y1="372" x2="450" y2="430" stroke="#334155" stroke-width="2" marker-end="url(#ptm)"/>
+<line x1="750" y1="372" x2="550" y2="430" stroke="#334155" stroke-width="2" marker-end="url(#ptm)"/>
+<rect x="350" y="435" width="300" height="60" rx="10" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="500" y="473" font-size="22" text-anchor="middle" fill="#0f172a" font-family="monospace">x + (x * y)</text>
+<text x="500" y="525" font-size="17" text-anchor="middle" fill="#475569">Misma forma normal en 903 términos probados</text>
+</svg>

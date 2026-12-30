@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Pruebas encontradas por el laboratorio para siete enunciados</title>
+<desc>Tabla de siete enunciados de lógica proposicional con el número de pruebas en forma normal halladas con una profundidad máxima de nueve pasos: uno, uno, dos, uno, uno, cero y cero. Los dos enunciados sin prueba son A implica B y la ley de Peirce.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cuántas pruebas halla la búsqueda acotada</text>
+<rect x="40" y="80" width="920" height="50" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="60" y="113" font-size="18" fill="#0f172a" font-weight="bold">Enunciado</text>
+<text x="640" y="113" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Pruebas</text>
+<text x="830" y="113" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Lectura</text>
+<rect x="40" y="130" width="920" height="46" fill="#ffffff" stroke="#334155" stroke-width="1"/>
+<text x="60" y="161" font-size="17" fill="#0f172a">A → A</text>
+<text x="640" y="161" font-size="17" text-anchor="middle" fill="#0f172a">1</text>
+<text x="830" y="161" font-size="16" text-anchor="middle" fill="#15803d">identidad</text>
+<rect x="40" y="176" width="920" height="46" fill="#ffffff" stroke="#334155" stroke-width="1"/>
+<text x="60" y="207" font-size="17" fill="#0f172a">A → B → A</text>
+<text x="640" y="207" font-size="17" text-anchor="middle" fill="#0f172a">1</text>
+<text x="830" y="207" font-size="16" text-anchor="middle" fill="#15803d">descartar</text>
+<rect x="40" y="222" width="920" height="46" fill="#ffffff" stroke="#334155" stroke-width="1"/>
+<text x="60" y="253" font-size="17" fill="#0f172a">A → A → A</text>
+<text x="640" y="253" font-size="17" text-anchor="middle" fill="#0f172a">2</text>
+<text x="830" y="253" font-size="16" text-anchor="middle" fill="#15803d">dos pruebas</text>
+<rect x="40" y="268" width="920" height="46" fill="#ffffff" stroke="#334155" stroke-width="1"/>
+<text x="60" y="299" font-size="17" fill="#0f172a">A ∧ B → B ∧ A</text>
+<text x="640" y="299" font-size="17" text-anchor="middle" fill="#0f172a">1</text>
+<text x="830" y="299" font-size="16" text-anchor="middle" fill="#15803d">intercambio</text>
+<rect x="40" y="314" width="920" height="46" fill="#ffffff" stroke="#334155" stroke-width="1"/>
+<text x="60" y="345" font-size="17" fill="#0f172a">(A → B) → (B → C) → A → C</text>
+<text x="640" y="345" font-size="17" text-anchor="middle" fill="#0f172a">1</text>
+<text x="830" y="345" font-size="16" text-anchor="middle" fill="#15803d">composición</text>
+<rect x="40" y="360" width="920" height="46" fill="#fecaca" stroke="#334155" stroke-width="1"/>
+<text x="60" y="391" font-size="17" fill="#0f172a">A → B</text>
+<text x="640" y="391" font-size="17" text-anchor="middle" fill="#0f172a">0</text>
+<text x="830" y="391" font-size="16" text-anchor="middle" fill="#b91c1c">no es teorema</text>
+<rect x="40" y="406" width="920" height="46" fill="#fecaca" stroke="#334155" stroke-width="1"/>
+<text x="60" y="437" font-size="17" fill="#0f172a">((A → B) → A) → A</text>
+<text x="640" y="437" font-size="17" text-anchor="middle" fill="#0f172a">0</text>
+<text x="830" y="437" font-size="16" text-anchor="middle" fill="#b91c1c">ley de Peirce</text>
+<text x="500" y="495" font-size="17" text-anchor="middle" fill="#0f172a">Cero pruebas con profundidad nueve no demuestra que no existan.</text>
+<text x="500" y="522" font-size="16" text-anchor="middle" fill="#475569">La inexistencia se prueba con otro argumento, no con una búsqueda acotada.</text>
+</svg>

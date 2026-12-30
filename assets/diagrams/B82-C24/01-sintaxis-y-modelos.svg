@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Dos caminos para hablar de consistencia: derivar y construir un modelo</title>
+<desc>Un recuadro central con los axiomas. A la derecha, una flecha hacia los teoremas que se derivan con reglas. A la izquierda, una flecha hacia los modelos que satisfacen los axiomas. Debajo, dos conclusiones: si hay un modelo el sistema es consistente, y si se deriva una contradicción cualquier enunciado es derivable.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<defs><marker id="f" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#334155"/></marker></defs>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Consistencia: dos maneras de mirar el mismo sistema</text>
+<rect x="380" y="85" width="240" height="100" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="500" y="125" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Axiomas</text>
+<text x="500" y="155" font-size="16" text-anchor="middle" fill="#0f172a">lo que se acepta sin probar</text>
+<path d="M620 135 L730 135" stroke="#334155" stroke-width="2" marker-end="url(#f)"/>
+<text x="675" y="120" font-size="16" text-anchor="middle" fill="#0f172a">reglas</text>
+<rect x="735" y="85" width="240" height="100" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="855" y="125" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Teoremas</text>
+<text x="855" y="155" font-size="16" text-anchor="middle" fill="#0f172a">lo que se deriva (sintaxis)</text>
+<path d="M380 135 L270 135" stroke="#334155" stroke-width="2" marker-end="url(#f)"/>
+<text x="325" y="120" font-size="16" text-anchor="middle" fill="#0f172a">se cumplen en</text>
+<rect x="25" y="85" width="240" height="100" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="145" y="125" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Modelos</text>
+<text x="145" y="155" font-size="16" text-anchor="middle" fill="#0f172a">estructuras (semántica)</text>
+<rect x="25" y="250" width="450" height="190" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="250" y="285" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Si existe un modelo</text>
+<text x="250" y="320" font-size="16" text-anchor="middle" fill="#0f172a">los axiomas no pueden llevar a una</text>
+<text x="250" y="344" font-size="16" text-anchor="middle" fill="#0f172a">contradicción: en el modelo todo lo</text>
+<text x="250" y="368" font-size="16" text-anchor="middle" fill="#0f172a">derivable es verdadero. El sistema es</text>
+<text x="250" y="392" font-size="16" text-anchor="middle" fill="#0f172a">consistente respecto de la teoría en</text>
+<text x="250" y="416" font-size="16" text-anchor="middle" fill="#0f172a">la que se construyó el modelo.</text>
+<rect x="525" y="250" width="450" height="190" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="750" y="285" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Si se deriva una contradicción</text>
+<text x="750" y="320" font-size="16" text-anchor="middle" fill="#0f172a">de p y no p se deriva cualquier q.</text>
+<text x="750" y="344" font-size="16" text-anchor="middle" fill="#0f172a">Todos los enunciados son «teoremas»</text>
+<text x="750" y="368" font-size="16" text-anchor="middle" fill="#0f172a">y la demostración deja de distinguir</text>
+<text x="750" y="392" font-size="16" text-anchor="middle" fill="#0f172a">lo verdadero de lo falso.</text>
+<path d="M145 185 L145 245" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/>
+<path d="M855 185 L855 245" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/>
+<rect x="25" y="465" width="950" height="75" fill="#e0e7ff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="495" font-size="16" text-anchor="middle" fill="#0f172a">Que no se haya encontrado una contradicción no demuestra consistencia.</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#0f172a">Un modelo sí la demuestra, aunque solo respecto del sistema donde se construye.</text>
+</svg>

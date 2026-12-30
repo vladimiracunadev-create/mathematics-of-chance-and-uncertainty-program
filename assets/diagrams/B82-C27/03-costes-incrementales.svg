@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Segundos de recompilación según el módulo editado, frente a la compilación completa de 240 segundos</title>
+<desc>Barras horizontales: editar Basic cuesta 210 segundos, Logic 142, Nat 187, List 102, Algebra 110, Order 72, Sets 98, Groups 80, Primes 87, Lemas 62, Teoremas 40 e Informe 5. Una línea vertical marca los 240 segundos de la compilación completa y otra la media de 99,6 segundos.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cuánto cuesta un cambio según dónde ocurre</text>
+<text x="500" y="60" font-size="16" text-anchor="middle" fill="#334155">Segundos de recompilación al editar cada módulo (costes sintéticos)</text>
+<text x="140" y="100" font-size="16" text-anchor="end" fill="#0f172a">Basic</text>
+<rect x="150" y="80" width="542" height="26" fill="#fdba74" stroke="#334155" stroke-width="2"/>
+<text x="158" y="99" font-size="15" fill="#0f172a">210 s (10 módulos)</text>
+<text x="140" y="133" font-size="16" text-anchor="end" fill="#0f172a">Logic</text>
+<rect x="150" y="113" width="367" height="26" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="158" y="132" font-size="15" fill="#0f172a">142 s (7 módulos)</text>
+<text x="140" y="166" font-size="16" text-anchor="end" fill="#0f172a">Nat</text>
+<rect x="150" y="146" width="483" height="26" fill="#fdba74" stroke="#334155" stroke-width="2"/>
+<text x="158" y="165" font-size="15" fill="#0f172a">187 s (8 módulos)</text>
+<text x="140" y="199" font-size="16" text-anchor="end" fill="#0f172a">List</text>
+<rect x="150" y="179" width="264" height="26" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="158" y="198" font-size="15" fill="#0f172a">102 s (5 módulos)</text>
+<text x="140" y="232" font-size="16" text-anchor="end" fill="#0f172a">Algebra</text>
+<rect x="150" y="212" width="284" height="26" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="158" y="231" font-size="15" fill="#0f172a">110 s (4 módulos)</text>
+<text x="140" y="265" font-size="16" text-anchor="end" fill="#0f172a">Order</text>
+<rect x="150" y="245" width="186" height="26" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="158" y="264" font-size="15" fill="#0f172a">72 s (4 módulos)</text>
+<text x="140" y="298" font-size="16" text-anchor="end" fill="#0f172a">Sets</text>
+<rect x="150" y="278" width="253" height="26" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="158" y="297" font-size="15" fill="#0f172a">98 s (4 módulos)</text>
+<text x="140" y="331" font-size="16" text-anchor="end" fill="#0f172a">Groups</text>
+<rect x="150" y="311" width="207" height="26" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="158" y="330" font-size="15" fill="#0f172a">80 s (3 módulos)</text>
+<text x="140" y="364" font-size="16" text-anchor="end" fill="#0f172a">Primes</text>
+<rect x="150" y="344" width="225" height="26" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="158" y="363" font-size="15" fill="#0f172a">87 s (4 módulos)</text>
+<text x="140" y="397" font-size="16" text-anchor="end" fill="#0f172a">Lemas</text>
+<rect x="150" y="377" width="160" height="26" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="158" y="396" font-size="15" fill="#0f172a">62 s (3 módulos)</text>
+<text x="140" y="430" font-size="16" text-anchor="end" fill="#0f172a">Teoremas</text>
+<rect x="150" y="410" width="103" height="26" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="261" y="429" font-size="15" fill="#0f172a">40 s (2 módulos)</text>
+<text x="140" y="463" font-size="16" text-anchor="end" fill="#0f172a">Informe</text>
+<rect x="150" y="443" width="13" height="26" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="171" y="462" font-size="15" fill="#0f172a">5 s (1 módulos)</text>
+<line x1="770" y1="72" x2="770" y2="478" stroke="#b91c1c" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="770" y="496" font-size="15" text-anchor="middle" fill="#b91c1c">completa: 240 s</text>
+<line x1="407" y1="72" x2="407" y2="478" stroke="#15803d" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="407" y="496" font-size="15" text-anchor="middle" fill="#15803d">media: 99,6 s</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#0f172a">La caché ahorra más cuando los cambios ocurren cerca de los resultados finales que de los cimientos.</text>
+</svg>

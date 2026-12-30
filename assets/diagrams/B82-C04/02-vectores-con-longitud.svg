@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Vectores con la longitud en el tipo</title>
+<desc>Una cadena de tres cajas muestra cómo se construye un vector: la lista vacía tiene tipo Vec 0, añadir un elemento da Vec 1 y añadir otro da Vec 2. Debajo, dos filas comparan la función head sobre un vector de longitud 2, aceptada, y sobre la lista vacía, rechazada por el verificador antes de ejecutar nada.</desc>
+<defs><marker id="f" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La longitud viaja en el tipo</text>
+<rect x="40" y="90" width="250" height="110" rx="8" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="165" y="130" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">nil</text>
+<text x="165" y="165" font-size="18" text-anchor="middle" fill="#0f172a">Vec 0</text>
+<rect x="375" y="90" width="250" height="110" rx="8" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="500" y="130" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">cons a nil</text>
+<text x="500" y="165" font-size="18" text-anchor="middle" fill="#0f172a">Vec 1</text>
+<rect x="710" y="90" width="250" height="110" rx="8" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="835" y="130" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">cons b (cons a nil)</text>
+<text x="835" y="165" font-size="18" text-anchor="middle" fill="#0f172a">Vec 2</text>
+<line x1="290" y1="145" x2="373" y2="145" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<line x1="625" y1="145" x2="708" y2="145" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<text x="331" y="130" font-size="15" text-anchor="middle" fill="#0f172a">cons</text>
+<text x="666" y="130" font-size="15" text-anchor="middle" fill="#0f172a">cons</text>
+<rect x="40" y="260" width="920" height="90" rx="8" fill="#ffffff" stroke="#15803d" stroke-width="3"/>
+<text x="60" y="296" font-size="18" fill="#0f172a" font-weight="bold">head (cons b (cons a nil))</text>
+<text x="60" y="326" font-size="17" fill="#0f172a">Se exige Vec (n+1); el argumento es Vec 2 = Vec (1+1). Aceptado.</text>
+<rect x="40" y="380" width="920" height="90" rx="8" fill="#ffffff" stroke="#b91c1c" stroke-width="3"/>
+<text x="60" y="416" font-size="18" fill="#0f172a" font-weight="bold">head nil</text>
+<text x="60" y="446" font-size="17" fill="#0f172a">Se exige Vec (n+1); el argumento es Vec 0, que no es sucesor. Rechazado al comprobar tipos.</text>
+<text x="500" y="520" font-size="17" text-anchor="middle" fill="#0f172a">El error aparece antes de ejecutar nada, no durante una ejecución.</text>
+</svg>

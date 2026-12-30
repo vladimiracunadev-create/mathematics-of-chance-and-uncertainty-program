@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Esquema de la prueba de que el problema de la parada no es decidible</title>
+<desc>Cadena de cuatro pasos. Se supone un programa H que decide si un programa para con una entrada. Se construye un programa D que, con la entrada p, consulta a H sobre p con entrada p y hace lo contrario. Se ejecuta D sobre su propio código. Si D para, H dijo que no paraba, y viceversa: contradicción, de modo que H no existe.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<defs><marker id="f" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#334155"/></marker></defs>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Ningún programa decide la parada de todos los programas</text>
+<rect x="30" y="75" width="940" height="85" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="500" y="108" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">1. Suposición: existe H(p, x)</text>
+<text x="500" y="136" font-size="15" text-anchor="middle" fill="#0f172a">H siempre termina y responde «para» o «no para» según lo que haga el programa p con la entrada x</text>
+<path d="M500 160 L500 190" stroke="#334155" stroke-width="2" marker-end="url(#f)"/>
+<rect x="30" y="195" width="940" height="85" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="500" y="228" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">2. Construcción: D(p)</text>
+<text x="500" y="256" font-size="15" text-anchor="middle" fill="#0f172a">D pregunta a H qué hace p con la entrada p; si H dice «para», D entra en un bucle; si dice «no para», D termina</text>
+<path d="M500 280 L500 310" stroke="#334155" stroke-width="2" marker-end="url(#f)"/>
+<rect x="30" y="315" width="940" height="85" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="500" y="348" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">3. Autoaplicación: se ejecuta D con su propio código</text>
+<text x="500" y="376" font-size="15" text-anchor="middle" fill="#0f172a">Si D(D) para, H dijo «no para», pero H acierta siempre: contradicción. Si D(D) no para, H dijo «para»: contradicción</text>
+<path d="M500 400 L500 430" stroke="#334155" stroke-width="2" marker-end="url(#f)"/>
+<rect x="30" y="435" width="940" height="95" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="500" y="468" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">4. Conclusión: H no existe</text>
+<text x="500" y="496" font-size="15" text-anchor="middle" fill="#0f172a">La parada es semidecidible (se puede esperar) pero no decidible (no hay procedimiento que siempre responda)</text>
+</svg>

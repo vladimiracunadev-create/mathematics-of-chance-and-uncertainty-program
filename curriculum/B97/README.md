@@ -3,9 +3,9 @@
 
 # 📘 Bloque 97 — Contramedidas y política pública
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 1990 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 2017 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-1990-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-2017-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -107,28 +107,28 @@ Lo importante de la figura no es el número, sino la estructura. Hay un antes y 
 <!-- clases:inicio -->
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
-| [B97-C01 — Ampliación de formatos](B97-C01.md) | 📝 ficha (por desarrollar) | B37, B41, B96 |
-| [B97-C02 — Reglas de venta](B97-C02.md) | 📝 ficha (por desarrollar) | B37, B41, B96 |
+| [B97-C01 — Ampliación de formatos](B97-C01.md) | ✅ desarrollada | B37, B41, B96 |
+| [B97-C02 — Reglas de venta](B97-C02.md) | ✅ desarrollada | B37, B41, B96 |
 | [B97-C03 — Redistribución de premios](B97-C03.md) | 📝 ficha (por desarrollar) | B37, B41, B96 |
 | [B97-C04 — Límites](B97-C04.md) | 📝 ficha (por desarrollar) | B37, B41, B96 |
 | [B97-C05 — Intermediación](B97-C05.md) | 📝 ficha (por desarrollar) | B37, B41, B96 |
 | [B97-C06 — Auditoría](B97-C06.md) | 📝 ficha (por desarrollar) | B37, B41, B96 |
 | [B97-C07 — Causalidad histórica](B97-C07.md) | 📝 ficha (por desarrollar) | B37, B41, B96 |
-| [B97-C08 — Impactos distributivos](B97-C08.md) | 📝 ficha (por desarrollar) | B37, B41, B96 |
-| [B97-C09 — Evaluación de políticas](B97-C09.md) | 📝 ficha (por desarrollar) | B37, B41, B96 |
+| [B97-C08 — Impactos distributivos](B97-C08.md) | ✅ desarrollada | B37, B41, B96 |
+| [B97-C09 — Evaluación de políticas](B97-C09.md) | ✅ desarrollada | B37, B41, B96 |
 | [B97-C10 — Proporcionalidad](B97-C10.md) | 📝 ficha (por desarrollar) | B37, B41, B96 |
 | [B97-C11 — Tipos de cambios de formato](B97-C11.md) | 📝 ficha (por desarrollar) | B37, B41, B96 |
 | [B97-C12 — Cambio de probabilidades y distribución de premios](B97-C12.md) | 📝 ficha (por desarrollar) | B37, B41, B96 |
 | [B97-C13 — Restricciones de ventas y logística](B97-C13.md) | 📝 ficha (por desarrollar) | B37, B41, B96 |
 | [B97-C14 — Regulación de grupos e intermediarios](B97-C14.md) | 📝 ficha (por desarrollar) | B37, B41, B96 |
-| [B97-C15 — Auditoría de mecanismos de redistribución](B97-C15.md) | 📝 ficha (por desarrollar) | B37, B41, B96 |
+| [B97-C15 — Auditoría de mecanismos de redistribución](B97-C15.md) | ✅ desarrollada | B37, B41, B96 |
 | [B97-C16 — Casos documentados Australia e Irlanda](B97-C16.md) | 📝 ficha (por desarrollar) | B37, B41, B96 |
 | [B97-C17 — Casos documentados Estados Unidos](B97-C17.md) | 📝 ficha (por desarrollar) | B37, B41, B96 |
 | [B97-C18 — Reformas de protección del consumidor](B97-C18.md) | 📝 ficha (por desarrollar) | B37, B41, B96 |
 | [B97-C19 — Cambios comerciales no atribuibles a matemáticos](B97-C19.md) | 📝 ficha (por desarrollar) | B37, B41, B96 |
 | [B97-C20 — Cronologías y fuentes primarias](B97-C20.md) | 📝 ficha (por desarrollar) | B37, B41, B96 |
 | [B97-C21 — Inferencia causal de reformas](B97-C21.md) | 📝 ficha (por desarrollar) | B37, B41, B96 |
-| [B97-C22 — Efectos distributivos](B97-C22.md) | 📝 ficha (por desarrollar) | B37, B41, B96 |
+| [B97-C22 — Efectos distributivos](B97-C22.md) | ✅ desarrollada | B37, B41, B96 |
 | [B97-C23 — Proporcionalidad y debido proceso](B97-C23.md) | 📝 ficha (por desarrollar) | B37, B41, B96 |
 | [B97-C24 — Evaluación de políticas mediante datos](B97-C24.md) | 📝 ficha (por desarrollar) | B37, B41, B96 |
 | [B97-C25 — Transparencia y recomendaciones regulatorias no comerciales](B97-C25.md) | 📝 ficha (por desarrollar) | B37, B41, B96 |

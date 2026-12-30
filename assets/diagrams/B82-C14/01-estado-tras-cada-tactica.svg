@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Estado de la prueba tras cada táctica</title>
+<desc>Tabla de cinco pasos con la táctica aplicada, los objetivos pendientes y su descripción para demostrar que A y B implica B y A: intro, cases, constructor y dos exact.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">A y B implica B y A: el estado tras cada táctica</text>
+<rect x="30" y="65" width="230" height="45" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+<text x="145" y="95" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Táctica</text>
+<rect x="260" y="65" width="150" height="45" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+<text x="335" y="95" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Objetivos</text>
+<rect x="410" y="65" width="560" height="45" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+<text x="690" y="95" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Lo que queda por probar</text>
+<rect x="30" y="110" width="230" height="70" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="145" y="152" font-size="18" text-anchor="middle" fill="#0f172a">1. intro h</text>
+<rect x="260" y="110" width="150" height="70" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="335" y="152" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">1</text>
+<rect x="410" y="110" width="560" height="70" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="690" y="152" font-size="18" text-anchor="middle" fill="#0f172a">B y A, con h : A y B</text>
+<rect x="30" y="180" width="230" height="70" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="145" y="222" font-size="18" text-anchor="middle" fill="#0f172a">2. cases h h1 h2</text>
+<rect x="260" y="180" width="150" height="70" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="335" y="222" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">1</text>
+<rect x="410" y="180" width="560" height="70" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="690" y="222" font-size="18" text-anchor="middle" fill="#0f172a">B y A, con h1 : A y h2 : B</text>
+<rect x="30" y="250" width="230" height="70" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="145" y="292" font-size="18" text-anchor="middle" fill="#0f172a">3. constructor</text>
+<rect x="260" y="250" width="150" height="70" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="335" y="292" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">2</text>
+<rect x="410" y="250" width="560" height="70" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="690" y="292" font-size="18" text-anchor="middle" fill="#0f172a">primero B, después A</text>
+<rect x="30" y="320" width="230" height="70" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="145" y="362" font-size="18" text-anchor="middle" fill="#0f172a">4. exact h2</text>
+<rect x="260" y="320" width="150" height="70" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="335" y="362" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">1</text>
+<rect x="410" y="320" width="560" height="70" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="690" y="362" font-size="18" text-anchor="middle" fill="#0f172a">solo A</text>
+<rect x="30" y="390" width="230" height="70" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="145" y="432" font-size="18" text-anchor="middle" fill="#0f172a">5. exact h1</text>
+<rect x="260" y="390" width="150" height="70" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="335" y="432" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">0</text>
+<rect x="410" y="390" width="560" height="70" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="690" y="432" font-size="18" text-anchor="middle" fill="#0f172a">nada: prueba completa</text>
+<text x="500" y="500" font-size="18" text-anchor="middle" fill="#0f172a">El tercer paso divide el objetivo en dos; cada exact cierra uno</text>
+<text x="500" y="530" font-size="16" text-anchor="middle" fill="#475569">Con cero objetivos pendientes, el núcleo comprueba el término de prueba construido</text>
+</svg>

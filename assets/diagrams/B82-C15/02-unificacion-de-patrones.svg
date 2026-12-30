@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Unificación de un patrón con un objetivo</title>
+<desc>El patrón a por paréntesis b más c se empareja con la expresión 2 por paréntesis x más 3. La sustitución asigna a igual a 2, b igual a x y c igual a 3, y el lado derecho del lema se convierte en 2 por x más 2 por 3.</desc>
+<defs>
+<marker id="ptb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#334155"/></marker>
+</defs>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Aplicar un lema es encontrar una sustitución</text>
+<text x="230" y="100" font-size="18" text-anchor="middle" fill="#475569">Patrón del lema</text>
+<rect x="80" y="115" width="300" height="70" rx="10" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="230" y="161" font-size="26" text-anchor="middle" fill="#0f172a" font-family="monospace">a * (b + c)</text>
+<text x="770" y="100" font-size="18" text-anchor="middle" fill="#475569">Parte del objetivo</text>
+<rect x="620" y="115" width="300" height="70" rx="10" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="770" y="161" font-size="26" text-anchor="middle" fill="#0f172a" font-family="monospace">2 * (x + 3)</text>
+<line x1="385" y1="150" x2="615" y2="150" stroke="#334155" stroke-width="2" marker-end="url(#ptb)"/>
+<text x="500" y="138" font-size="16" text-anchor="middle" fill="#0f172a">¿encaja?</text>
+<rect x="200" y="235" width="600" height="130" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="270" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Sustitución encontrada</text>
+<text x="500" y="305" font-size="22" text-anchor="middle" fill="#0f172a" font-family="monospace">a = 2     b = x     c = 3</text>
+<text x="500" y="345" font-size="16" text-anchor="middle" fill="#475569">Cada hueco recibe un único valor, aunque aparezca varias veces</text>
+<line x1="500" y1="368" x2="500" y2="408" stroke="#334155" stroke-width="2" marker-end="url(#ptb)"/>
+<rect x="80" y="410" width="300" height="70" rx="10" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="230" y="456" font-size="24" text-anchor="middle" fill="#0f172a" font-family="monospace">a*b + a*c</text>
+<text x="230" y="505" font-size="16" text-anchor="middle" fill="#475569">Lado derecho del lema</text>
+<line x1="385" y1="445" x2="615" y2="445" stroke="#334155" stroke-width="2" marker-end="url(#ptb)"/>
+<text x="500" y="433" font-size="16" text-anchor="middle" fill="#0f172a">se sustituye</text>
+<rect x="620" y="410" width="300" height="70" rx="10" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="770" y="456" font-size="24" text-anchor="middle" fill="#0f172a" font-family="monospace">2*x + 2*3</text>
+<text x="770" y="505" font-size="16" text-anchor="middle" fill="#475569">Objetivo reescrito</text>
+</svg>

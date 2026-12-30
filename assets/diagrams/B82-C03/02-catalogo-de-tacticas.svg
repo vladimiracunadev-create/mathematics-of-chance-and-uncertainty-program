@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Seis tácticas básicas y su efecto sobre la meta</title>
+<desc>Seis tarjetas en dos filas de tres. intro mueve el antecedente de una implicación a las hipótesis. apply reduce la meta a las premisas de una hipótesis. exact cierra la meta con un término. constructor divide una conjunción en dos metas. cases descompone una hipótesis. sorry cierra la meta dejando un hueco declarado.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Seis tácticas y lo que hacen con la meta</text>
+<rect x="30" y="70" width="300" height="200" rx="8" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="180" y="102" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">intro</text>
+<text x="180" y="140" font-size="16" text-anchor="middle" fill="#0f172a">Meta: A → B.</text>
+<text x="180" y="168" font-size="16" text-anchor="middle" fill="#0f172a">Pasa A a las hipótesis</text>
+<text x="180" y="196" font-size="16" text-anchor="middle" fill="#0f172a">y deja la meta B.</text>
+<text x="180" y="240" font-size="16" text-anchor="middle" fill="#475569">como «suponer A»</text>
+<rect x="350" y="70" width="300" height="200" rx="8" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="500" y="102" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">apply h</text>
+<text x="500" y="140" font-size="16" text-anchor="middle" fill="#0f172a">h : P → Q y meta Q.</text>
+<text x="500" y="168" font-size="16" text-anchor="middle" fill="#0f172a">La meta pasa a ser P.</text>
+<text x="500" y="240" font-size="16" text-anchor="middle" fill="#475569">razonar hacia atrás</text>
+<rect x="670" y="70" width="300" height="200" rx="8" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="820" y="102" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">exact t</text>
+<text x="820" y="140" font-size="16" text-anchor="middle" fill="#0f172a">Cierra la meta con el</text>
+<text x="820" y="168" font-size="16" text-anchor="middle" fill="#0f172a">término t, si su tipo</text>
+<text x="820" y="196" font-size="16" text-anchor="middle" fill="#0f172a">coincide con la meta.</text>
+<text x="820" y="240" font-size="16" text-anchor="middle" fill="#475569">el núcleo lo comprueba</text>
+<rect x="30" y="300" width="300" height="200" rx="8" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="180" y="332" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">constructor</text>
+<text x="180" y="370" font-size="16" text-anchor="middle" fill="#0f172a">Meta: P ∧ Q.</text>
+<text x="180" y="398" font-size="16" text-anchor="middle" fill="#0f172a">Se parte en dos metas:</text>
+<text x="180" y="426" font-size="16" text-anchor="middle" fill="#0f172a">una para P, otra para Q.</text>
+<text x="180" y="470" font-size="16" text-anchor="middle" fill="#475569">una prueba por cada parte</text>
+<rect x="350" y="300" width="300" height="200" rx="8" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="500" y="332" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">cases h</text>
+<text x="500" y="370" font-size="16" text-anchor="middle" fill="#0f172a">h : P ∧ Q.</text>
+<text x="500" y="398" font-size="16" text-anchor="middle" fill="#0f172a">Se separa en dos</text>
+<text x="500" y="426" font-size="16" text-anchor="middle" fill="#0f172a">hipótesis, P y Q.</text>
+<text x="500" y="470" font-size="16" text-anchor="middle" fill="#475569">desarma lo que se sabe</text>
+<rect x="670" y="300" width="300" height="200" rx="8" fill="#fecaca" stroke="#b91c1c" stroke-width="2"/>
+<text x="820" y="332" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">sorry</text>
+<text x="820" y="370" font-size="16" text-anchor="middle" fill="#0f172a">Cierra la meta sin</text>
+<text x="820" y="398" font-size="16" text-anchor="middle" fill="#0f172a">probarla y deja un</text>
+<text x="820" y="426" font-size="16" text-anchor="middle" fill="#0f172a">hueco declarado.</text>
+<text x="820" y="470" font-size="16" text-anchor="middle" fill="#b91c1c">no es una prueba</text>
+</svg>

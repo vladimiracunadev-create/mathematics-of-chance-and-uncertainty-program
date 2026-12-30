@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Una derivación y su programa, paso a paso</title>
+<desc>Cinco pasos de arriba abajo: hipótesis x de tipo A, hipótesis y de tipo B, uso de x para concluir A, introducción de la flecha con y y introducción de la flecha con x, con el programa que corresponde a cada paso.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Probar A implica (B implica A) es escribir lambda x, lambda y, x</text>
+<rect x="60" y="70" width="500" height="45" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+<text x="310" y="100" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Paso de la prueba</text>
+<rect x="560" y="70" width="380" height="45" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="750" y="100" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Programa</text>
+<rect x="60" y="115" width="500" height="72" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="310" y="158" font-size="18" text-anchor="middle" fill="#0f172a">1. Suponer A (hipótesis x)</text>
+<rect x="560" y="115" width="380" height="72" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="750" y="158" font-size="18" text-anchor="middle" fill="#0f172a">x : A</text>
+<rect x="60" y="187" width="500" height="72" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+<text x="310" y="230" font-size="18" text-anchor="middle" fill="#0f172a">2. Suponer B (hipótesis y)</text>
+<rect x="560" y="187" width="380" height="72" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+<text x="750" y="230" font-size="18" text-anchor="middle" fill="#0f172a">y : B</text>
+<rect x="60" y="259" width="500" height="72" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="310" y="302" font-size="18" text-anchor="middle" fill="#0f172a">3. Con x se tiene A</text>
+<rect x="560" y="259" width="380" height="72" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="750" y="302" font-size="18" text-anchor="middle" fill="#0f172a">x : A</text>
+<rect x="60" y="331" width="500" height="72" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+<text x="310" y="374" font-size="18" text-anchor="middle" fill="#0f172a">4. Descargar B: B implica A</text>
+<rect x="560" y="331" width="380" height="72" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+<text x="750" y="374" font-size="18" text-anchor="middle" fill="#0f172a">lambda y. x : B -> A</text>
+<rect x="60" y="403" width="500" height="72" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="310" y="446" font-size="18" text-anchor="middle" fill="#0f172a">5. Descargar A: A implica (B implica A)</text>
+<rect x="560" y="403" width="380" height="72" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="750" y="446" font-size="18" text-anchor="middle" fill="#0f172a">lambda x. lambda y. x</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#475569">La variable y no se usa: la hipótesis B se descarta sin consumirla</text>
+</svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Etapas de una integración continua para un proyecto de pruebas formales</title>
+<desc>Cinco etapas en fila: cambio propuesto, fijar versiones de herramientas y bibliotecas, compilar solo lo afectado con caché, barrera de calidad que busca pruebas incompletas y axiomas no autorizados, y decisión de aceptar o rechazar. Debajo de cada etapa, una nota sobre lo que protege.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<defs><marker id="f" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#334155"/></marker></defs>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Una prueba sigue siendo válida si alguien la vuelve a comprobar</text>
+<rect x="20" y="85" width="170" height="100" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="105" y="125" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">1. Cambio</text>
+<text x="105" y="152" font-size="15" text-anchor="middle" fill="#0f172a">propuesto por</text>
+<text x="105" y="172" font-size="15" text-anchor="middle" fill="#0f172a">una persona</text>
+<rect x="215" y="85" width="170" height="100" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="300" y="125" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">2. Versiones</text>
+<text x="300" y="152" font-size="15" text-anchor="middle" fill="#0f172a">herramientas y</text>
+<text x="300" y="172" font-size="15" text-anchor="middle" fill="#0f172a">bibliotecas fijas</text>
+<rect x="410" y="85" width="170" height="100" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="495" y="125" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">3. Compilar</text>
+<text x="495" y="152" font-size="15" text-anchor="middle" fill="#0f172a">solo lo afectado,</text>
+<text x="495" y="172" font-size="15" text-anchor="middle" fill="#0f172a">con caché</text>
+<rect x="605" y="85" width="170" height="100" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="690" y="125" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">4. Barrera</text>
+<text x="690" y="152" font-size="15" text-anchor="middle" fill="#0f172a">sorry y axiomas</text>
+<text x="690" y="172" font-size="15" text-anchor="middle" fill="#0f172a">no autorizados</text>
+<rect x="800" y="85" width="180" height="100" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="890" y="125" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">5. Decisión</text>
+<text x="890" y="152" font-size="15" text-anchor="middle" fill="#0f172a">aceptar o</text>
+<text x="890" y="172" font-size="15" text-anchor="middle" fill="#0f172a">rechazar el cambio</text>
+<path d="M190 135 L212 135" stroke="#334155" stroke-width="2" marker-end="url(#f)"/>
+<path d="M385 135 L407 135" stroke="#334155" stroke-width="2" marker-end="url(#f)"/>
+<path d="M580 135 L602 135" stroke="#334155" stroke-width="2" marker-end="url(#f)"/>
+<path d="M775 135 L797 135" stroke="#334155" stroke-width="2" marker-end="url(#f)"/>
+<rect x="20" y="230" width="460" height="130" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="250" y="260" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Qué protege cada etapa</text>
+<text x="250" y="290" font-size="15" text-anchor="middle" fill="#0f172a">2: que el resultado no dependa de «lo que había instalado»</text>
+<text x="250" y="314" font-size="15" text-anchor="middle" fill="#0f172a">3: que una definición cambiada rompa lo que la usa</text>
+<text x="250" y="338" font-size="15" text-anchor="middle" fill="#0f172a">4: que nada entre con una prueba incompleta o un axioma extra</text>
+<rect x="520" y="230" width="460" height="130" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="750" y="260" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Lo que la máquina no puede decidir</text>
+<text x="750" y="290" font-size="15" text-anchor="middle" fill="#0f172a">que el enunciado sea fiel al problema original</text>
+<text x="750" y="314" font-size="15" text-anchor="middle" fill="#0f172a">que un axioma autorizado sea el adecuado</text>
+<text x="750" y="338" font-size="15" text-anchor="middle" fill="#0f172a">que la lista de autorizados esté bien elegida</text>
+<rect x="20" y="395" width="960" height="140" fill="#e0e7ff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="428" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Regla de oro</text>
+<text x="500" y="458" font-size="16" text-anchor="middle" fill="#0f172a">Un cambio no entra si cualquier etapa falla. La barrera no se puede saltar sin dejar registro.</text>
+<text x="500" y="484" font-size="16" text-anchor="middle" fill="#0f172a">El verde de la integración continua certifica que las pruebas compilan con las reglas del proyecto,</text>
+<text x="500" y="510" font-size="16" text-anchor="middle" fill="#0f172a">no que digan lo que se quería decir: eso sigue siendo trabajo de revisión humana.</text>
+</svg>

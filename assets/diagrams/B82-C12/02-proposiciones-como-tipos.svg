@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Proposiciones como tipos</title>
+<desc>Tabla de tres filas: la proposición n es par es un tipo cuyos habitantes son números k con n igual a 2k; la proposición verdadera es un tipo con un habitante; la proposición falsa es un tipo sin habitantes.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Probar es construir un habitante</text>
+<rect x="40" y="80" width="280" height="50" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+<text x="180" y="112" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Proposición</text>
+<rect x="320" y="80" width="320" height="50" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+<text x="480" y="112" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Tipo</text>
+<rect x="640" y="80" width="320" height="50" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+<text x="800" y="112" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Habitantes (pruebas)</text>
+<rect x="40" y="130" width="280" height="62" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="180" y="167" font-size="16" text-anchor="middle" fill="#0f172a">n es par (n = 10)</text>
+<rect x="320" y="130" width="320" height="62" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="480" y="167" font-size="16" text-anchor="middle" fill="#0f172a">Even 10</text>
+<rect x="640" y="130" width="320" height="62" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="800" y="167" font-size="16" text-anchor="middle" fill="#0f172a">el número 5, porque 10 = 2 por 5</text>
+<rect x="40" y="192" width="280" height="62" fill="#fee2e2" stroke="#334155" stroke-width="2"/>
+<text x="180" y="229" font-size="16" text-anchor="middle" fill="#0f172a">n es par (n = 7)</text>
+<rect x="320" y="192" width="320" height="62" fill="#fee2e2" stroke="#334155" stroke-width="2"/>
+<text x="480" y="229" font-size="16" text-anchor="middle" fill="#0f172a">Even 7</text>
+<rect x="640" y="192" width="320" height="62" fill="#fee2e2" stroke="#334155" stroke-width="2"/>
+<text x="800" y="229" font-size="16" text-anchor="middle" fill="#0f172a">ninguno: tipo vacío</text>
+<rect x="40" y="254" width="280" height="62" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="180" y="291" font-size="16" text-anchor="middle" fill="#0f172a">Verdadero</text>
+<rect x="320" y="254" width="320" height="62" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="480" y="291" font-size="16" text-anchor="middle" fill="#0f172a">Unit</text>
+<rect x="640" y="254" width="320" height="62" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="800" y="291" font-size="16" text-anchor="middle" fill="#0f172a">un único habitante</text>
+<rect x="40" y="316" width="280" height="62" fill="#fee2e2" stroke="#334155" stroke-width="2"/>
+<text x="180" y="353" font-size="16" text-anchor="middle" fill="#0f172a">Falso</text>
+<rect x="320" y="316" width="320" height="62" fill="#fee2e2" stroke="#334155" stroke-width="2"/>
+<text x="480" y="353" font-size="16" text-anchor="middle" fill="#0f172a">Empty</text>
+<rect x="640" y="316" width="320" height="62" fill="#fee2e2" stroke="#334155" stroke-width="2"/>
+<text x="800" y="353" font-size="16" text-anchor="middle" fill="#0f172a">ninguno: tipo vacío</text>
+<rect x="40" y="378" width="280" height="62" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="180" y="415" font-size="16" text-anchor="middle" fill="#0f172a">Existe n &lt; 10 par</text>
+<rect x="320" y="378" width="320" height="62" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="480" y="415" font-size="16" text-anchor="middle" fill="#0f172a">Sigma n, Even n</text>
+<rect x="640" y="378" width="320" height="62" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="800" y="415" font-size="16" text-anchor="middle" fill="#0f172a">5 pares (n, k)</text>
+<text x="500" y="490" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Una proposición es verdadera cuando su tipo tiene al menos un habitante</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#475569">El verificador comprueba que el habitante construido tiene el tipo exacto</text>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Árbol de prueba de A y B implica B y A</title>
+<desc>Árbol de seis nodos. Dos hojas de axioma, dos eliminaciones de la conjunción, una introducción de la conjunción y, en la raíz, una introducción de la implicación.</desc>
+<defs>
+<marker id="pte" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#334155"/></marker>
+</defs>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Seis nodos, seis reglas</text>
+<rect x="120" y="80" width="280" height="56" rx="8" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="260" y="114" font-size="16" text-anchor="middle" fill="#0f172a">ax: A∧B está en el contexto</text>
+<rect x="600" y="80" width="280" height="56" rx="8" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="740" y="114" font-size="16" text-anchor="middle" fill="#0f172a">ax: A∧B está en el contexto</text>
+<line x1="260" y1="138" x2="260" y2="186" stroke="#334155" stroke-width="2" marker-end="url(#pte)"/>
+<line x1="740" y1="138" x2="740" y2="186" stroke="#334155" stroke-width="2" marker-end="url(#pte)"/>
+<rect x="120" y="190" width="280" height="56" rx="8" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="260" y="224" font-size="16" text-anchor="middle" fill="#0f172a">yE2: de A∧B se obtiene B</text>
+<rect x="600" y="190" width="280" height="56" rx="8" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="740" y="224" font-size="16" text-anchor="middle" fill="#0f172a">yE1: de A∧B se obtiene A</text>
+<line x1="260" y1="248" x2="450" y2="296" stroke="#334155" stroke-width="2" marker-end="url(#pte)"/>
+<line x1="740" y1="248" x2="550" y2="296" stroke="#334155" stroke-width="2" marker-end="url(#pte)"/>
+<rect x="360" y="300" width="280" height="56" rx="8" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="500" y="334" font-size="16" text-anchor="middle" fill="#0f172a">yI: se concluye B∧A</text>
+<line x1="500" y1="358" x2="500" y2="406" stroke="#334155" stroke-width="2" marker-end="url(#pte)"/>
+<rect x="320" y="410" width="360" height="56" rx="8" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="500" y="444" font-size="16" text-anchor="middle" fill="#0f172a">iI: se concluye (A∧B) → (B∧A)</text>
+<text x="500" y="500" font-size="16" text-anchor="middle" fill="#475569">Hasta yI el contexto contiene A∧B; en la raíz queda vacío,</text>
+<text x="500" y="526" font-size="16" text-anchor="middle" fill="#475569">porque la hipótesis se descarga al introducir la implicación</text>
+</svg>

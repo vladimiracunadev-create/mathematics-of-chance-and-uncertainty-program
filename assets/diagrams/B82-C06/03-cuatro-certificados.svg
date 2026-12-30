@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cuatro afirmaciones, sus certificados y lo que comprueba el verificador</title>
+<desc>Tabla de cuatro filas. Un número es compuesto: se entrega un divisor y se comprueba una división. Un número es primo: se entrega un árbol de potencias y se comprueban exponenciaciones modulares. Una fórmula es satisfacible: se entrega una asignación y se evalúan las cláusulas. Una fórmula es insatisfacible: se entrega una refutación por resolución y se comprueba cada resolvente.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cada afirmación, su certificado y su comprobación</text>
+<rect x="20" y="64" width="960" height="46" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="150" y="94" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Afirmación</text>
+<text x="420" y="94" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Certificado</text>
+<text x="780" y="94" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Qué comprueba el verificador</text>
+<rect x="20" y="110" width="960" height="92" fill="#ffffff" stroke="#334155" stroke-width="1"/>
+<text x="150" y="150" font-size="18" text-anchor="middle" fill="#0f172a">N es compuesto</text>
+<text x="420" y="150" font-size="18" text-anchor="middle" fill="#0f172a">un divisor d</text>
+<text x="780" y="143" font-size="17" text-anchor="middle" fill="#0f172a">1 &lt; d &lt; N y</text>
+<text x="780" y="171" font-size="17" text-anchor="middle" fill="#0f172a">d divide a N</text>
+<rect x="20" y="202" width="960" height="92" fill="#f1f5f9" stroke="#334155" stroke-width="1"/>
+<text x="150" y="242" font-size="18" text-anchor="middle" fill="#0f172a">p es primo</text>
+<text x="420" y="235" font-size="17" text-anchor="middle" fill="#0f172a">árbol de Pratt: raíz g y</text>
+<text x="420" y="263" font-size="17" text-anchor="middle" fill="#0f172a">primos que dividen p - 1</text>
+<text x="780" y="235" font-size="17" text-anchor="middle" fill="#0f172a">potencias módulo p y,</text>
+<text x="780" y="263" font-size="17" text-anchor="middle" fill="#0f172a">recursivamente, los hijos</text>
+<rect x="20" y="294" width="960" height="92" fill="#ffffff" stroke="#334155" stroke-width="1"/>
+<text x="150" y="328" font-size="18" text-anchor="middle" fill="#0f172a">una fórmula tiene</text>
+<text x="150" y="356" font-size="18" text-anchor="middle" fill="#0f172a">solución</text>
+<text x="420" y="342" font-size="18" text-anchor="middle" fill="#0f172a">una asignación</text>
+<text x="780" y="328" font-size="17" text-anchor="middle" fill="#0f172a">que cada cláusula tenga</text>
+<text x="780" y="356" font-size="17" text-anchor="middle" fill="#0f172a">un literal verdadero</text>
+<rect x="20" y="386" width="960" height="104" fill="#f1f5f9" stroke="#334155" stroke-width="1"/>
+<text x="150" y="420" font-size="18" text-anchor="middle" fill="#0f172a">una fórmula no</text>
+<text x="150" y="448" font-size="18" text-anchor="middle" fill="#0f172a">tiene solución</text>
+<text x="420" y="420" font-size="17" text-anchor="middle" fill="#0f172a">refutación por resolución</text>
+<text x="420" y="448" font-size="17" text-anchor="middle" fill="#0f172a">que termina en la cláusula vacía</text>
+<text x="780" y="420" font-size="17" text-anchor="middle" fill="#0f172a">que cada línea sea un</text>
+<text x="780" y="448" font-size="17" text-anchor="middle" fill="#0f172a">resolvente de dos anteriores</text>
+<text x="500" y="525" font-size="16" text-anchor="middle" fill="#475569">En los cuatro casos la comprobación es corta frente a la búsqueda del certificado.</text>
+</svg>

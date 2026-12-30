@@ -3,9 +3,9 @@
 
 # 📘 Bloque 96 — Derecho comparado
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 1990 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 2017 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-1990-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-2017-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -121,31 +121,31 @@ Lee los filtros en orden, de arriba abajo. El primero, la jerarquía, evita comp
 <!-- clases:inicio -->
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
-| [B96-C01 — Jerarquía normativa](B96-C01.md) | 📝 ficha (por desarrollar) | B05 |
-| [B96-C02 — Licencias](B96-C02.md) | 📝 ficha (por desarrollar) | B05 |
-| [B96-C03 — Jurisdicción](B96-C03.md) | 📝 ficha (por desarrollar) | B05 |
-| [B96-C04 — Impuestos](B96-C04.md) | 📝 ficha (por desarrollar) | B05 |
-| [B96-C05 — Protección del consumidor](B96-C05.md) | 📝 ficha (por desarrollar) | B05 |
-| [B96-C06 — Publicidad](B96-C06.md) | 📝 ficha (por desarrollar) | B05 |
-| [B96-C07 — Intermediarios](B96-C07.md) | 📝 ficha (por desarrollar) | B05 |
-| [B96-C08 — Protección de datos](B96-C08.md) | 📝 ficha (por desarrollar) | B05 |
-| [B96-C09 — Vigencia](B96-C09.md) | 📝 ficha (por desarrollar) | B05 |
-| [B96-C10 — Evidencia primaria](B96-C10.md) | 📝 ficha (por desarrollar) | B05 |
-| [B96-C11 — Constitución, leyes y reglamentos](B96-C11.md) | 📝 ficha (por desarrollar) | B05 |
-| [B96-C12 — Competencia administrativa y judicial](B96-C12.md) | 📝 ficha (por desarrollar) | B05 |
-| [B96-C13 — Jurisdicciones nacionales y subnacionales](B96-C13.md) | 📝 ficha (por desarrollar) | B05 |
-| [B96-C14 — Licencias y concesiones](B96-C14.md) | 📝 ficha (por desarrollar) | B05 |
-| [B96-C15 — Monopolios y modelos mixtos](B96-C15.md) | 📝 ficha (por desarrollar) | B05 |
-| [B96-C16 — Legalidad de operadores digitales](B96-C16.md) | 📝 ficha (por desarrollar) | B05 |
-| [B96-C17 — Publicidad y menores](B96-C17.md) | 📝 ficha (por desarrollar) | B05 |
-| [B96-C18 — Intermediarios y pagos](B96-C18.md) | 📝 ficha (por desarrollar) | B05 |
-| [B96-C19 — Prevención de lavado de activos](B96-C19.md) | 📝 ficha (por desarrollar) | B05 |
+| [B96-C01 — Jerarquía normativa](B96-C01.md) | ✅ desarrollada | B05 |
+| [B96-C02 — Licencias](B96-C02.md) | ✅ desarrollada | B05 |
+| [B96-C03 — Jurisdicción](B96-C03.md) | ✅ desarrollada | B05 |
+| [B96-C04 — Impuestos](B96-C04.md) | ✅ desarrollada | B05 |
+| [B96-C05 — Protección del consumidor](B96-C05.md) | ✅ desarrollada | B05 |
+| [B96-C06 — Publicidad](B96-C06.md) | ✅ desarrollada | B05 |
+| [B96-C07 — Intermediarios](B96-C07.md) | ✅ desarrollada | B05 |
+| [B96-C08 — Protección de datos](B96-C08.md) | ✅ desarrollada | B05 |
+| [B96-C09 — Vigencia](B96-C09.md) | ✅ desarrollada | B05 |
+| [B96-C10 — Evidencia primaria](B96-C10.md) | ✅ desarrollada | B05 |
+| [B96-C11 — Constitución, leyes y reglamentos](B96-C11.md) | ✅ desarrollada | B05 |
+| [B96-C12 — Competencia administrativa y judicial](B96-C12.md) | ✅ desarrollada | B05 |
+| [B96-C13 — Jurisdicciones nacionales y subnacionales](B96-C13.md) | ✅ desarrollada | B05 |
+| [B96-C14 — Licencias y concesiones](B96-C14.md) | ✅ desarrollada | B05 |
+| [B96-C15 — Monopolios y modelos mixtos](B96-C15.md) | ✅ desarrollada | B05 |
+| [B96-C16 — Legalidad de operadores digitales](B96-C16.md) | ✅ desarrollada | B05 |
+| [B96-C17 — Publicidad y menores](B96-C17.md) | ✅ desarrollada | B05 |
+| [B96-C18 — Intermediarios y pagos](B96-C18.md) | ✅ desarrollada | B05 |
+| [B96-C19 — Prevención de lavado de activos](B96-C19.md) | ✅ desarrollada | B05 |
 | [B96-C20 — Fiscalidad y remisión a B102](B96-C20.md) | 📝 ficha (por desarrollar) | B05 |
 | [B96-C21 — Contratos y controversias](B96-C21.md) | 📝 ficha (por desarrollar) | B05 |
-| [B96-C22 — Regulación transfronteriza](B96-C22.md) | 📝 ficha (por desarrollar) | B05 |
-| [B96-C23 — Historia legislativa y versiones](B96-C23.md) | 📝 ficha (por desarrollar) | B05 |
-| [B96-C24 — Lectura de resoluciones y sentencias](B96-C24.md) | 📝 ficha (por desarrollar) | B05 |
-| [B96-C25 — Comparación jurídica y límites](B96-C25.md) | 📝 ficha (por desarrollar) | B05 |
+| [B96-C22 — Regulación transfronteriza](B96-C22.md) | ✅ desarrollada | B05 |
+| [B96-C23 — Historia legislativa y versiones](B96-C23.md) | ✅ desarrollada | B05 |
+| [B96-C24 — Lectura de resoluciones y sentencias](B96-C24.md) | ✅ desarrollada | B05 |
+| [B96-C25 — Comparación jurídica y límites](B96-C25.md) | ✅ desarrollada | B05 |
 | [B96-C26 — Matriz de evidencia con fecha de consulta](B96-C26.md) | 📝 ficha (por desarrollar) | B05 |
 <!-- clases:fin -->
 

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Inducción estructural sobre listas</title>
+<desc>Una lista de tres elementos construida a partir de la lista vacía con tres aplicaciones del constructor que añade un elemento al frente, y la regla de inducción estructural con un caso por constructor.</desc>
+<defs>
+<marker id="ptk" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#334155"/></marker>
+</defs>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Una lista se construye con dos constructores</text>
+<rect x="30" y="110" width="150" height="70" rx="8" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="105" y="152" font-size="19" text-anchor="middle" fill="#0f172a">vacía</text>
+<rect x="240" y="110" width="170" height="70" rx="8" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="325" y="152" font-size="19" text-anchor="middle" fill="#0f172a">c añade a [ ]</text>
+<rect x="470" y="110" width="200" height="70" rx="8" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="570" y="152" font-size="19" text-anchor="middle" fill="#0f172a">b añade a [c]</text>
+<rect x="730" y="110" width="240" height="70" rx="8" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="850" y="152" font-size="19" text-anchor="middle" fill="#0f172a">a añade a [b, c]</text>
+<line x1="182" y1="145" x2="238" y2="145" stroke="#334155" stroke-width="2" marker-end="url(#ptk)"/>
+<line x1="412" y1="145" x2="468" y2="145" stroke="#334155" stroke-width="2" marker-end="url(#ptk)"/>
+<line x1="672" y1="145" x2="728" y2="145" stroke="#334155" stroke-width="2" marker-end="url(#ptk)"/>
+<text x="500" y="225" font-size="18" text-anchor="middle" fill="#475569">Resultado final: la lista [a, b, c], con tres aplicaciones del segundo constructor</text>
+<rect x="30" y="270" width="440" height="230" rx="10" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="250" y="308" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Caso de la lista vacía</text>
+<text x="250" y="350" font-size="17" text-anchor="middle" fill="#0f172a">Se demuestra P para la lista vacía.</text>
+<text x="250" y="380" font-size="17" text-anchor="middle" fill="#0f172a">No hay hipótesis de inducción,</text>
+<text x="250" y="410" font-size="17" text-anchor="middle" fill="#0f172a">porque no contiene otra lista.</text>
+<rect x="530" y="270" width="440" height="230" rx="10" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="750" y="308" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Caso de añadir un elemento</text>
+<text x="750" y="350" font-size="17" text-anchor="middle" fill="#0f172a">Se supone P para la lista zs</text>
+<text x="750" y="380" font-size="17" text-anchor="middle" fill="#0f172a">(hipótesis de inducción) y se</text>
+<text x="750" y="410" font-size="17" text-anchor="middle" fill="#0f172a">demuestra P para x delante de zs.</text>
+<text x="500" y="535" font-size="17" text-anchor="middle" fill="#475569">Un caso por constructor: el sistema no deja olvidar ninguno</text>
+</svg>

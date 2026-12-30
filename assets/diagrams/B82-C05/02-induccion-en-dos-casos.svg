@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Prueba por inducción de 0 + n = n en dos casos</title>
+<desc>Dos columnas. A la izquierda, el caso base: de cero más cero se llega a cero con la regla add_zero. A la derecha, el paso inductivo: de cero más s de k se llega a s de cero más k con add_succ, y a s de k con la hipótesis de inducción.</desc>
+<defs><marker id="f" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Inducción: un caso base y un paso</text>
+<rect x="30" y="70" width="430" height="56" rx="8" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="245" y="106" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Caso base: n = 0</text>
+<rect x="540" y="70" width="430" height="56" rx="8" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="755" y="106" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Paso: n = s(k), con la hipótesis</text>
+<rect x="130" y="170" width="230" height="56" rx="8" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="245" y="206" font-size="20" text-anchor="middle" fill="#0f172a">0 + 0</text>
+<line x1="245" y1="228" x2="245" y2="298" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<text x="262" y="268" font-size="17" fill="#0f172a">add_zero</text>
+<rect x="130" y="300" width="230" height="56" rx="8" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="245" y="336" font-size="20" text-anchor="middle" fill="#0f172a">0</text>
+<rect x="640" y="170" width="230" height="56" rx="8" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="755" y="206" font-size="20" text-anchor="middle" fill="#0f172a">0 + s(k)</text>
+<line x1="755" y1="228" x2="755" y2="298" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<text x="772" y="268" font-size="17" fill="#0f172a">add_succ</text>
+<rect x="640" y="300" width="230" height="56" rx="8" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="755" y="336" font-size="20" text-anchor="middle" fill="#0f172a">s(0 + k)</text>
+<line x1="755" y1="358" x2="755" y2="428" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<text x="772" y="398" font-size="17" fill="#0f172a">hipótesis: 0 + k = k</text>
+<rect x="640" y="430" width="230" height="56" rx="8" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="755" y="466" font-size="20" text-anchor="middle" fill="#0f172a">s(k)</text>
+<text x="500" y="530" font-size="17" text-anchor="middle" fill="#0f172a">Los dos casos juntos cubren todos los naturales: 0, s(0), s(s(0)), ...</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Dos comprobaciones baratas con distinta potencia</title>
+<desc>Barras: de 10.240 errores de un dígito, el módulo 9 no detecta 194 y el módulo 11 no deja ninguno sin detectar; de 846 transposiciones de dígitos adyacentes, el módulo 9 no detecta ninguna y el módulo 11 las detecta todas.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Un control barato detecta unas cosas y deja pasar otras</text>
+<text x="280" y="85" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Errores de un dígito (10.240)</text>
+<text x="740" y="85" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Transposiciones (846)</text>
+<path d="M60 470 L500 470 M520 470 L960 470" stroke="#334155" stroke-width="2" fill="none"/>
+<rect x="110" y="465" width="120" height="5" fill="#fcd34d" stroke="#334155" stroke-width="2"/>
+<text x="170" y="448" font-size="16" text-anchor="middle" fill="#0f172a">194</text>
+<text x="170" y="495" font-size="14" text-anchor="middle" fill="#0f172a">No detecta mod 9</text>
+<rect x="300" y="469" width="120" height="1" fill="#86efac" stroke="#334155" stroke-width="2"/>
+<text x="360" y="448" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<text x="360" y="495" font-size="14" text-anchor="middle" fill="#0f172a">No detecta mod 11</text>
+<rect x="570" y="150" width="120" height="320" fill="#fcd34d" stroke="#334155" stroke-width="2"/>
+<text x="630" y="142" font-size="16" text-anchor="middle" fill="#0f172a">846</text>
+<text x="630" y="495" font-size="14" text-anchor="middle" fill="#0f172a">No detecta mod 9</text>
+<rect x="780" y="469" width="120" height="1" fill="#86efac" stroke="#334155" stroke-width="2"/>
+<text x="840" y="448" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<text x="840" y="495" font-size="14" text-anchor="middle" fill="#0f172a">No detecta mod 11</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#475569">Las alturas están a la misma escala dentro de cada panel; 194 de 10.240 es 1,89 %</text>
+</svg>

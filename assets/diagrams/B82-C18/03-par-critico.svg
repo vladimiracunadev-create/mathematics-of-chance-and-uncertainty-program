@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Un par crítico y su reparación</title>
+<desc>El término cero más cero se reescribe con dos reglas distintas, dando cero por un lado y dos por cero por el otro. Una regla añadida, a por cero se reescribe como cero, une los dos resultados.</desc>
+<defs>
+<marker id="ptn" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#334155"/></marker>
+<marker id="pto" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#15803d"/></marker>
+</defs>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Reparar un par crítico es cerrar el diamante</text>
+<rect x="400" y="70" width="200" height="70" rx="10" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="500" y="115" font-size="26" text-anchor="middle" fill="#0f172a" font-family="monospace">0 + 0</text>
+<line x1="440" y1="142" x2="250" y2="268" stroke="#334155" stroke-width="2" marker-end="url(#ptn)"/>
+<line x1="560" y1="142" x2="750" y2="268" stroke="#334155" stroke-width="2" marker-end="url(#ptn)"/>
+<text x="230" y="190" font-size="17" text-anchor="middle" fill="#0f172a">regla a + 0 → a</text>
+<text x="770" y="190" font-size="17" text-anchor="middle" fill="#0f172a">regla a + a → 2 * a</text>
+<rect x="150" y="270" width="200" height="70" rx="10" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="250" y="315" font-size="26" text-anchor="middle" fill="#0f172a" font-family="monospace">0</text>
+<rect x="650" y="270" width="200" height="70" rx="10" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="750" y="315" font-size="26" text-anchor="middle" fill="#0f172a" font-family="monospace">2 * 0</text>
+<line x1="648" y1="305" x2="352" y2="305" stroke="#15803d" stroke-width="3" stroke-dasharray="9 6" marker-end="url(#pto)"/>
+<text x="500" y="285" font-size="17" text-anchor="middle" fill="#15803d" font-weight="bold">regla añadida: a * 0 → 0</text>
+<rect x="60" y="400" width="880" height="120" rx="10" fill="#ffffff" stroke="#64748b" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="500" y="436" font-size="18" text-anchor="middle" fill="#0f172a">Sin la regla añadida hay dos formas normales distintas: 0 y 2 * 0.</text>
+<text x="500" y="466" font-size="18" text-anchor="middle" fill="#0f172a">Con ella los dos caminos se reúnen y la única forma normal es 0.</text>
+<text x="500" y="500" font-size="16" text-anchor="middle" fill="#475569">Las dos reglas originales eran correctas; faltaba una tercera.</text>
+</svg>
