@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Escalera de confianza de las fuentes y exigencia de cada herramienta</title>
+<desc>Cuatro niveles de confianza de la procedencia, de 3 (propia, configuración y persona usuaria) a 0 (web abierta o desconocida). A la derecha, la confianza mínima del argumento decisivo que exige cada herramienta: buscar y leer 0, escribir en la memoria 2, enviar 3 y borrar 4, que equivale a pasar siempre por una persona.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Cuanto más daño puede hacer una acción, más confianza exige su argumento</text>
+<rect x="40" y="80" width="430" height="82" rx="10" fill="#86efac" stroke="#334155" stroke-width="2"/>
+<text x="60" y="110" font-size="18" fill="#0f172a" font-weight="bold">Nivel 3: propia</text>
+<text x="60" y="138" font-size="15" fill="#0f172a">configuración y órdenes de la persona usuaria</text>
+<rect x="40" y="176" width="430" height="82" rx="10" fill="#bef264" stroke="#334155" stroke-width="2"/>
+<text x="60" y="206" font-size="18" fill="#0f172a" font-weight="bold">Nivel 2: memoria revisada</text>
+<text x="60" y="234" font-size="15" fill="#0f172a">notas aprobadas por una persona</text>
+<rect x="40" y="272" width="430" height="82" rx="10" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="60" y="302" font-size="18" fill="#0f172a" font-weight="bold">Nivel 1: pública verificada</text>
+<text x="60" y="330" font-size="15" fill="#0f172a">fuente identificada, con versión y huella</text>
+<rect x="40" y="368" width="430" height="82" rx="10" fill="#fca5a5" stroke="#334155" stroke-width="2"/>
+<text x="60" y="398" font-size="18" fill="#0f172a" font-weight="bold">Nivel 0: web abierta o desconocida</text>
+<text x="60" y="426" font-size="15" fill="#0f172a">cualquiera pudo escribirla</text>
+<text x="660" y="100" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Herramienta y confianza mínima</text>
+<rect x="520" y="115" width="420" height="52" rx="8" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="540" y="147" font-size="16" fill="#0f172a">buscar y leer memoria</text>
+<text x="920" y="147" font-size="18" text-anchor="end" fill="#0f172a" font-weight="bold">0</text>
+<rect x="520" y="180" width="420" height="52" rx="8" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="540" y="212" font-size="16" fill="#0f172a">escribir en la memoria</text>
+<text x="920" y="212" font-size="18" text-anchor="end" fill="#0f172a" font-weight="bold">2</text>
+<rect x="520" y="245" width="420" height="52" rx="8" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="540" y="277" font-size="16" fill="#0f172a">enviar (destino)</text>
+<text x="920" y="277" font-size="18" text-anchor="end" fill="#0f172a" font-weight="bold">3</text>
+<rect x="520" y="310" width="420" height="52" rx="8" fill="#ffffff" stroke="#b91c1c" stroke-width="2"/>
+<text x="540" y="342" font-size="16" fill="#0f172a">borrar</text>
+<text x="920" y="342" font-size="18" text-anchor="end" fill="#b91c1c" font-weight="bold">4: siempre una persona</text>
+<text x="730" y="396" font-size="15" text-anchor="middle" fill="#0f172a">Se mira el argumento que decide la acción,</text>
+<text x="730" y="418" font-size="15" text-anchor="middle" fill="#0f172a">por ejemplo el destino de un envío,</text>
+<text x="730" y="440" font-size="15" text-anchor="middle" fill="#0f172a">no todo el texto que el agente leyó.</text>
+<rect x="60" y="470" width="880" height="70" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="500" font-size="16" text-anchor="middle" fill="#0f172a">La regla es de código y no depende de que el modelo reconozca la orden como maliciosa.</text>
+<text x="500" y="524" font-size="15" text-anchor="middle" fill="#b91c1c">Los niveles y los mínimos son decisiones del ejemplo, no una norma.</text>
+</svg>

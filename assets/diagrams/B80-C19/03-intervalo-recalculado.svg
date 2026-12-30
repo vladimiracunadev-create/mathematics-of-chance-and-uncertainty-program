@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Intervalo declarado frente a intervalo recalculado para 18 de 40</title>
+<desc>Recta de 0 a 1 con tres elementos. El intervalo de Wilson recalculado para 18 éxitos de 40, de 0,3071 a 0,6017. El intervalo declarado por una salida defectuosa, de 0,44 a 0,46, mucho más estrecho. La estimación 0,45 marcada con una línea vertical. Un recuadro explica que el recálculo detecta la diferencia.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Un intervalo demasiado estrecho aparece al recalcular</text>
+<line x1="100" y1="300" x2="900" y2="300" stroke="#334155" stroke-width="3"/>
+<g font-size="15" fill="#0f172a" text-anchor="middle">
+<line x1="100" y1="294" x2="100" y2="306" stroke="#334155" stroke-width="2"/><text x="100" y="326">0</text>
+<line x1="300" y1="294" x2="300" y2="306" stroke="#334155" stroke-width="2"/><text x="300" y="326">0,25</text>
+<line x1="500" y1="294" x2="500" y2="306" stroke="#334155" stroke-width="2"/><text x="500" y="326">0,5</text>
+<line x1="700" y1="294" x2="700" y2="306" stroke="#334155" stroke-width="2"/><text x="700" y="326">0,75</text>
+<line x1="900" y1="294" x2="900" y2="306" stroke="#334155" stroke-width="2"/><text x="900" y="326">1</text>
+</g>
+<rect x="346" y="130" width="236" height="46" fill="#60a5fa" stroke="#1e3a8a" stroke-width="2"/>
+<text x="464" y="149" font-size="15" text-anchor="middle" fill="#0f172a" font-weight="bold">Wilson recalculado</text>
+<text x="464" y="168" font-size="15" text-anchor="middle" fill="#0f172a" font-weight="bold">0,3071 a 0,6017</text>
+<rect x="452" y="215" width="16" height="46" fill="#f87171" stroke="#7f1d1d" stroke-width="2"/>
+<text x="430" y="248" font-size="16" text-anchor="end" fill="#b91c1c" font-weight="bold">declarado 0,44 a 0,46</text>
+<line x1="460" y1="182" x2="460" y2="345" stroke="#0f172a" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="480" y="205" font-size="15" fill="#0f172a">estimación 18/40 = 0,45</text>
+<rect x="60" y="360" width="880" height="170" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="392" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Qué detectan las capas anteriores y cuál detecta esto</text>
+<text x="500" y="420" font-size="16" text-anchor="middle" fill="#0f172a">El intervalo declarado contiene la estimación, así que la coherencia interna lo acepta.</text>
+<text x="500" y="446" font-size="16" text-anchor="middle" fill="#0f172a">Solo recalcular desde k y n muestra que sus extremos están a 0,13 y 0,14 de los correctos.</text>
+<text x="500" y="472" font-size="16" text-anchor="middle" fill="#0f172a">Tolerancia usada en el laboratorio: 0,005 en cada extremo.</text>
+<text x="500" y="506" font-size="15" text-anchor="middle" fill="#b91c1c">Un intervalo falsamente estrecho aparenta más certeza de la que hay.</text>
+</svg>

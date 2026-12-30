@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Probabilidad de una falsa victoria al mirar muchas métricas</title>
+<desc>Gráfico de barras con la probabilidad de obtener al menos un resultado con p menor que 0,05 por pura casualidad al revisar 1, 5, 10 y 20 métricas independientes: 0,05, 0,226, 0,401 y 0,642. Un marcador indica que la simulación con la prueba exacta discreta dio 0,436 para 20 métricas.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cuantas más métricas, más «victorias» por azar</text>
+<line x1="120" y1="80" x2="120" y2="410" stroke="#334155" stroke-width="2"/>
+<line x1="120" y1="410" x2="900" y2="410" stroke="#334155" stroke-width="2"/>
+<text x="108" y="415" font-size="14" text-anchor="end" fill="#0f172a">0</text>
+<text x="108" y="248" font-size="14" text-anchor="end" fill="#0f172a">0,5</text>
+<text x="108" y="90" font-size="14" text-anchor="end" fill="#0f172a">1</text>
+<line x1="120" y1="245" x2="900" y2="245" stroke="#cbd5e1" stroke-width="1"/>
+<rect x="180" y="395" width="120" height="15" fill="#16a34a"/>
+<rect x="360" y="342" width="120" height="68" fill="#f59e0b"/>
+<rect x="540" y="290" width="120" height="120" fill="#f59e0b"/>
+<rect x="720" y="217" width="120" height="193" fill="#ef4444"/>
+<text x="240" y="385" font-size="16" text-anchor="middle" fill="#0f172a">0,050</text>
+<text x="420" y="332" font-size="16" text-anchor="middle" fill="#0f172a">0,226</text>
+<text x="600" y="280" font-size="16" text-anchor="middle" fill="#0f172a">0,401</text>
+<text x="780" y="207" font-size="16" text-anchor="middle" fill="#0f172a">0,642</text>
+<text x="240" y="436" font-size="16" text-anchor="middle" fill="#0f172a">1 métrica</text>
+<text x="420" y="436" font-size="16" text-anchor="middle" fill="#0f172a">5 métricas</text>
+<text x="600" y="436" font-size="16" text-anchor="middle" fill="#0f172a">10 métricas</text>
+<text x="780" y="436" font-size="16" text-anchor="middle" fill="#0f172a">20 métricas</text>
+<line x1="720" y1="279" x2="840" y2="279" stroke="#0f172a" stroke-width="3"/>
+<text x="780" y="272" font-size="14" text-anchor="middle" fill="#0f172a">simulado: 0,436</text>
+<rect x="60" y="460" width="880" height="84" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="490" font-size="16" text-anchor="middle" fill="#0f172a">Barras: 1 - 0,95 elevado al número de métricas, si fueran independientes y continuas.</text>
+<text x="500" y="516" font-size="16" text-anchor="middle" fill="#0f172a">La línea negra es la simulación con la prueba exacta, que es discreta y más conservadora.</text>
+<text x="500" y="536" font-size="14" text-anchor="middle" fill="#b91c1c">Remedio: fijar las métricas y el criterio antes de ver los resultados.</text>
+</svg>

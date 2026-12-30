@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Precisión y recuerdo según k fragmentos recuperados</title>
+<desc>Barras agrupadas para k igual a 1, 2, 3 y 5. La precisión vale 1,00, 0,80, 0,60 y 0,36. El recuerdo vale 0,667, 0,933, 1,00 y 1,00.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Traer más fragmentos sube el recuerdo y baja la precisión</text>
+<line x1="100" y1="80" x2="100" y2="420" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="420" x2="940" y2="420" stroke="#334155" stroke-width="2"/>
+<text x="90" y="425" font-size="14" text-anchor="end" fill="#0f172a">0</text>
+<text x="90" y="250" font-size="14" text-anchor="end" fill="#0f172a">0,5</text>
+<text x="90" y="95" font-size="14" text-anchor="end" fill="#0f172a">1,0</text>
+<line x1="100" y1="90" x2="940" y2="90" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="6 6"/>
+<line x1="100" y1="255" x2="940" y2="255" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="6 6"/>
+<rect x="140" y="90" width="70" height="330" fill="#38bdf8" stroke="#334155" stroke-width="2"/>
+<rect x="215" y="200" width="70" height="220" fill="#fbbf24" stroke="#334155" stroke-width="2"/>
+<rect x="340" y="156" width="70" height="264" fill="#38bdf8" stroke="#334155" stroke-width="2"/>
+<rect x="415" y="112" width="70" height="308" fill="#fbbf24" stroke="#334155" stroke-width="2"/>
+<rect x="540" y="222" width="70" height="198" fill="#38bdf8" stroke="#334155" stroke-width="2"/>
+<rect x="615" y="90" width="70" height="330" fill="#fbbf24" stroke="#334155" stroke-width="2"/>
+<rect x="740" y="301" width="70" height="119" fill="#38bdf8" stroke="#334155" stroke-width="2"/>
+<rect x="815" y="90" width="70" height="330" fill="#fbbf24" stroke="#334155" stroke-width="2"/>
+<text x="175" y="80" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">1,00</text>
+<text x="250" y="190" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">0,67</text>
+<text x="375" y="146" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">0,80</text>
+<text x="450" y="102" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">0,93</text>
+<text x="575" y="212" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">0,60</text>
+<text x="650" y="80" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">1,00</text>
+<text x="775" y="291" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">0,36</text>
+<text x="850" y="80" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">1,00</text>
+<text x="212" y="448" font-size="17" text-anchor="middle" fill="#0f172a">k = 1</text>
+<text x="412" y="448" font-size="17" text-anchor="middle" fill="#0f172a">k = 2</text>
+<text x="612" y="448" font-size="17" text-anchor="middle" fill="#0f172a">k = 3</text>
+<text x="812" y="448" font-size="17" text-anchor="middle" fill="#0f172a">k = 5</text>
+<rect x="320" y="478" width="22" height="22" fill="#38bdf8" stroke="#334155" stroke-width="2"/>
+<text x="352" y="496" font-size="16" fill="#0f172a">Precisión en k</text>
+<rect x="540" y="478" width="22" height="22" fill="#fbbf24" stroke="#334155" stroke-width="2"/>
+<text x="572" y="496" font-size="16" fill="#0f172a">Recuerdo en k</text>
+<text x="500" y="535" font-size="15" text-anchor="middle" fill="#475569">Promedio de cinco preguntas sobre diez fragmentos sintéticos; recuperación por tf-idf y coseno.</text>
+</svg>

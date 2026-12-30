@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Recuperar primero y redactar después</title>
+<desc>Esquema de cuatro pasos: la pregunta, la recuperación de los k fragmentos más cercanos, la comprobación de un umbral de similitud y la redacción con citas. Si ningún fragmento supera el umbral, el sistema responde que no encontró evidencia.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Separar «encontrar» de «redactar»</text>
+<rect x="25" y="130" width="190" height="100" rx="10" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="120" y="172" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Pregunta</text>
+<text x="120" y="200" font-size="16" text-anchor="middle" fill="#0f172a">en lenguaje natural</text>
+<rect x="265" y="130" width="190" height="100" rx="10" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="360" y="172" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Recuperar</text>
+<text x="360" y="200" font-size="16" text-anchor="middle" fill="#0f172a">k fragmentos</text>
+<rect x="505" y="130" width="190" height="100" rx="10" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="600" y="172" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Umbral</text>
+<text x="600" y="200" font-size="16" text-anchor="middle" fill="#0f172a">¿alguno sirve?</text>
+<rect x="745" y="130" width="230" height="100" rx="10" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="860" y="172" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Redactar con citas</text>
+<text x="860" y="200" font-size="16" text-anchor="middle" fill="#0f172a">modelo + fragmentos</text>
+<line x1="215" y1="180" x2="263" y2="180" stroke="#0f172a" stroke-width="3"/>
+<polygon points="264,180 252,174 252,186" fill="#0f172a"/>
+<line x1="455" y1="180" x2="503" y2="180" stroke="#0f172a" stroke-width="3"/>
+<polygon points="504,180 492,174 492,186" fill="#0f172a"/>
+<line x1="695" y1="180" x2="743" y2="180" stroke="#15803d" stroke-width="3"/>
+<polygon points="744,180 732,174 732,186" fill="#15803d"/>
+<text x="720" y="165" font-size="15" text-anchor="middle" fill="#15803d">sí</text>
+<polyline points="600,230 600,320" fill="none" stroke="#b91c1c" stroke-width="3"/>
+<polygon points="600,321 594,309 606,309" fill="#b91c1c"/>
+<text x="650" y="280" font-size="15" text-anchor="start" fill="#b91c1c">no</text>
+<rect x="470" y="322" width="260" height="80" rx="10" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="600" y="357" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">No encontré evidencia</text>
+<text x="600" y="383" font-size="15" text-anchor="middle" fill="#0f172a">respuesta honesta, sin inventar</text>
+<rect x="40" y="290" width="380" height="190" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="230" y="323" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Dos fallos distintos</text>
+<text x="230" y="355" font-size="16" text-anchor="middle" fill="#0f172a">Recuperar mal: el modelo recibe</text>
+<text x="230" y="378" font-size="16" text-anchor="middle" fill="#0f172a">fragmentos que no responden.</text>
+<text x="230" y="415" font-size="16" text-anchor="middle" fill="#0f172a">Redactar mal: el modelo ignora o</text>
+<text x="230" y="438" font-size="16" text-anchor="middle" fill="#0f172a">distorsiona lo que recibió.</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#0f172a">Cada fallo se mide por separado: primero la recuperación, luego la redacción.</text>
+</svg>

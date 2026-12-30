@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Ejecuciones esperadas con y sin punto de control</title>
+<desc>Barras horizontales con las ejecuciones de pasos necesarias para completar una cadena de nueve pasos con fallo de 0,2 por intento. Sin punto de control, que reinicia todo al fallar, la fórmula da 32,25 y la simulación 31,83. Con punto de control, que reanuda en el último paso hecho, la fórmula da 11,25 y la simulación 11,27.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Reanudar ahorra casi dos tercios del trabajo</text>
+<line x1="300" y1="80" x2="300" y2="360" stroke="#334155" stroke-width="2"/>
+<text x="290" y="124" font-size="16" text-anchor="end" fill="#0f172a">sin punto de control</text>
+<text x="290" y="144" font-size="14" text-anchor="end" fill="#0f172a">fórmula</text>
+<text x="290" y="204" font-size="16" text-anchor="end" fill="#0f172a">sin punto de control</text>
+<text x="290" y="224" font-size="14" text-anchor="end" fill="#0f172a">simulado</text>
+<text x="290" y="284" font-size="16" text-anchor="end" fill="#0f172a">con punto de control</text>
+<text x="290" y="304" font-size="14" text-anchor="end" fill="#0f172a">fórmula</text>
+<text x="290" y="344" font-size="16" text-anchor="end" fill="#0f172a">con punto de control</text>
+<text x="290" y="364" font-size="14" text-anchor="end" fill="#0f172a">simulado</text>
+<rect x="300" y="100" width="580" height="40" fill="#ef4444"/>
+<rect x="300" y="180" width="572" height="40" fill="#ef4444"/>
+<rect x="300" y="260" width="202" height="40" fill="#16a34a"/>
+<rect x="300" y="340" width="203" height="40" fill="#16a34a"/>
+<text x="890" y="127" font-size="18" fill="#0f172a" font-weight="bold">32,25</text>
+<text x="882" y="207" font-size="18" fill="#0f172a" font-weight="bold">31,83</text>
+<text x="512" y="287" font-size="18" fill="#0f172a" font-weight="bold">11,25</text>
+<text x="513" y="367" font-size="18" fill="#0f172a" font-weight="bold">11,27</text>
+<rect x="60" y="410" width="880" height="130" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="442" font-size="16" text-anchor="middle" fill="#0f172a">Sin punto de control, un fallo en el paso 8 obliga a repetir los siete anteriores.</text>
+<text x="500" y="468" font-size="16" text-anchor="middle" fill="#0f172a">Con punto de control, el estado guardado permite reanudar donde se quedó.</text>
+<text x="500" y="494" font-size="16" text-anchor="middle" fill="#0f172a">Fórmulas: (1 - q^n) / ((1 - q) q^n) y n / q, con q = 0,8 y n = 9.</text>
+<text x="500" y="522" font-size="14" text-anchor="middle" fill="#b91c1c">Reanudar exige que los pasos sean repetibles sin duplicar efectos (idempotencia).</text>
+</svg>

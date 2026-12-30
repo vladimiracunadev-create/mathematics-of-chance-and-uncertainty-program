@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Registro encadenado por huellas</title>
+<desc>Tres entradas del registro: inicio, herramienta y resultado. Cada una guarda la huella de la anterior. Si se altera la entrada 2 sin recalcular, su propia huella no coincide. Si solo se recalcula su huella, se rompe el enlace de la entrada 3. Si se recalcula toda la cadena, la huella final difiere del ancla guardada aparte.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cada entrada lleva la huella de la anterior</text>
+<rect x="40" y="90" width="280" height="190" rx="10" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="180" y="125" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Entrada 1: inicio</text>
+<text x="180" y="165" font-size="16" text-anchor="middle" fill="#0f172a">datos: semilla 5</text>
+<text x="180" y="200" font-size="16" text-anchor="middle" fill="#0f172a">previa: 000…0</text>
+<text x="180" y="235" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">huella h1</text>
+<rect x="360" y="90" width="280" height="190" rx="10" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="500" y="125" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Entrada 2: herramienta</text>
+<text x="500" y="165" font-size="16" text-anchor="middle" fill="#0f172a">datos: fuentes A, B, D</text>
+<text x="500" y="200" font-size="16" text-anchor="middle" fill="#0f172a">previa: h1</text>
+<text x="500" y="235" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">huella h2</text>
+<rect x="680" y="90" width="280" height="190" rx="10" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="820" y="125" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Entrada 3: resultado</text>
+<text x="820" y="165" font-size="16" text-anchor="middle" fill="#0f172a">datos: estimación 0,4667</text>
+<text x="820" y="200" font-size="16" text-anchor="middle" fill="#0f172a">previa: h2</text>
+<text x="820" y="235" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">huella h3 (ancla)</text>
+<line x1="320" y1="185" x2="360" y2="185" stroke="#334155" stroke-width="4"/>
+<line x1="640" y1="185" x2="680" y2="185" stroke="#334155" stroke-width="4"/>
+<rect x="40" y="330" width="920" height="190" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="368" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Qué detecta la verificación</text>
+<text x="500" y="406" font-size="17" text-anchor="middle" fill="#0f172a">Se altera la entrada 2 sin más: falla la entrada 2.</text>
+<text x="500" y="436" font-size="17" text-anchor="middle" fill="#0f172a">Se recalcula solo h2: falla la entrada 3, porque su previa ya no es h2.</text>
+<text x="500" y="466" font-size="17" text-anchor="middle" fill="#0f172a">Se recalcula toda la cadena: parece íntegra, pero h3 ya no es el ancla.</text>
+<text x="500" y="500" font-size="16" text-anchor="middle" fill="#475569">El ancla se guarda fuera del registro y de quien puede escribir en él.</text>
+</svg>

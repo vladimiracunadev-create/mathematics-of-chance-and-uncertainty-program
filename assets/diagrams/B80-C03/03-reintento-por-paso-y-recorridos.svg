@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Reintento por paso y espacio de recorridos</title>
+<desc>A la izquierda, tres barras con la fiabilidad de una cadena de cinco pasos con p igual a 0,95 por paso: 0,774 sin reintento, 0,988 con dos intentos por paso y 0,999 con tres. A la derecha, una comparación del número de recorridos: 1 con flujo fijo, 120 con orden libre de cinco pasos y 488.280 con repetición hasta ocho pasos.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Reintentar por paso protege; la libertad total no se puede auditar</text>
+<text x="250" y="85" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Cadena de 5 pasos, p = 0,95</text>
+<line x1="60" y1="110" x2="60" y2="390" stroke="#334155" stroke-width="2"/>
+<line x1="60" y1="390" x2="450" y2="390" stroke="#334155" stroke-width="2"/>
+<rect x="90" y="167" width="90" height="223" fill="#f87171" stroke="#334155" stroke-width="2"/>
+<rect x="200" y="115" width="90" height="275" fill="#fbbf24" stroke="#334155" stroke-width="2"/>
+<rect x="310" y="112" width="90" height="278" fill="#4ade80" stroke="#334155" stroke-width="2"/>
+<text x="135" y="157" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">0,774</text>
+<text x="245" y="105" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">0,988</text>
+<text x="355" y="102" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">0,999</text>
+<text x="135" y="415" font-size="15" text-anchor="middle" fill="#0f172a">1 intento</text>
+<text x="245" y="415" font-size="15" text-anchor="middle" fill="#0f172a">2 intentos</text>
+<text x="355" y="415" font-size="15" text-anchor="middle" fill="#0f172a">3 intentos</text>
+<text x="250" y="440" font-size="15" text-anchor="middle" fill="#475569">por paso</text>
+<line x1="500" y1="80" x2="500" y2="440" stroke="#cbd5e1" stroke-width="2"/>
+<text x="750" y="85" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Recorridos posibles</text>
+<rect x="540" y="125" width="420" height="70" rx="10" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="750" y="153" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Flujo fijo</text>
+<text x="750" y="180" font-size="16" text-anchor="middle" fill="#0f172a">1 orden de 5 pasos</text>
+<rect x="540" y="225" width="420" height="70" rx="10" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="750" y="253" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Orden libre</text>
+<text x="750" y="280" font-size="16" text-anchor="middle" fill="#0f172a">120 órdenes de 5 pasos</text>
+<rect x="540" y="325" width="420" height="70" rx="10" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="750" y="353" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Libre con repetición, hasta 8 pasos</text>
+<text x="750" y="380" font-size="16" text-anchor="middle" fill="#0f172a">488.280 recorridos</text>
+<text x="500" y="495" font-size="16" text-anchor="middle" fill="#0f172a">Un flujo escrito se revisa entero; un flujo libre solo se muestrea.</text>
+<text x="500" y="523" font-size="15" text-anchor="middle" fill="#475569">Cifras calculadas con el laboratorio de la clase.</text>
+</svg>

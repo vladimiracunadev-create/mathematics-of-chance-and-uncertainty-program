@@ -3,9 +3,9 @@
 
 # 📘 Bloque 90 — Aleatoriedad y futuro cuántico
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 1937 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 1963 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-1937-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-1963-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -126,16 +126,16 @@ Debajo de cada etapa hay una caja con su fallo típico. Esa es la idea pedagógi
 | [B90-C09 — Costos](B90-C09.md) | ✅ desarrollada | B86, B92 |
 | [B90-C10 — Límites predictivos](B90-C10.md) | ✅ desarrollada | B86, B92 |
 | [B90-C11 — Fuentes físicas de entropía](B90-C11.md) | ✅ desarrollada | B86, B92 |
-| [B90-C12 — Generación por medición cuántica](B90-C12.md) | 📝 ficha (por desarrollar) | B86, B92 |
-| [B90-C13 — Sesgo de dispositivos](B90-C13.md) | 📝 ficha (por desarrollar) | B86, B92 |
-| [B90-C14 — Modelos de adversario para QRNG](B90-C14.md) | 📝 ficha (por desarrollar) | B86, B92 |
+| [B90-C12 — Generación por medición cuántica](B90-C12.md) | ✅ desarrollada | B86, B92 |
+| [B90-C13 — Sesgo de dispositivos](B90-C13.md) | ✅ desarrollada | B86, B92 |
+| [B90-C14 — Modelos de adversario para QRNG](B90-C14.md) | ✅ desarrollada | B86, B92 |
 | [B90-C15 — Extractores de aleatoriedad](B90-C15.md) | ✅ desarrollada | B86, B92 |
 | [B90-C16 — Entropía mínima](B90-C16.md) | ✅ desarrollada | B86, B92 |
 | [B90-C17 — Pruebas de salud de fuentes](B90-C17.md) | ✅ desarrollada | B86, B92 |
-| [B90-C18 — Certificación de QRNG](B90-C18.md) | 📝 ficha (por desarrollar) | B86, B92 |
-| [B90-C19 — Generadores híbridos](B90-C19.md) | 📝 ficha (por desarrollar) | B86, B92 |
-| [B90-C20 — Comparación con CSPRNG](B90-C20.md) | 📝 ficha (por desarrollar) | B86, B92 |
-| [B90-C21 — Costos de hardware](B90-C21.md) | 📝 ficha (por desarrollar) | B86, B92 |
+| [B90-C18 — Certificación de QRNG](B90-C18.md) | ✅ desarrollada | B86, B92 |
+| [B90-C19 — Generadores híbridos](B90-C19.md) | ✅ desarrollada | B86, B92 |
+| [B90-C20 — Comparación con CSPRNG](B90-C20.md) | ✅ desarrollada | B86, B92 |
+| [B90-C21 — Costos de hardware](B90-C21.md) | ✅ desarrollada | B86, B92 |
 | [B90-C22 — Errores de medición](B90-C22.md) | ✅ desarrollada | B86, B92 |
 | [B90-C23 — Riesgo criptográfico por Shor](B90-C23.md) | ✅ desarrollada | B86, B92 |
 | [B90-C24 — Migración poscuántica y criptoagilidad](B90-C24.md) | ✅ desarrollada | B86, B92 |

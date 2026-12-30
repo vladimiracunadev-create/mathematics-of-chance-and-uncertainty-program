@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Un contrato vigila la entrada y la salida de la herramienta</title>
+<desc>Flujo de izquierda a derecha: la llamada propuesta por el modelo pasa por la comprobación de precondiciones, luego la herramienta se ejecuta y la postcondición revisa el resultado antes de devolverlo. Desde las dos comprobaciones salen flechas rojas con errores estructurados hacia abajo.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">El contrato se cumple en dos puertas</text>
+<rect x="20" y="110" width="170" height="120" rx="10" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="105" y="152" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Llamada</text>
+<text x="105" y="180" font-size="16" text-anchor="middle" fill="#0f172a">propuesta por</text>
+<text x="105" y="202" font-size="16" text-anchor="middle" fill="#0f172a">el modelo</text>
+<rect x="240" y="110" width="200" height="120" rx="10" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="340" y="146" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Precondición</text>
+<text x="340" y="174" font-size="16" text-anchor="middle" fill="#0f172a">campos, tipos,</text>
+<text x="340" y="196" font-size="16" text-anchor="middle" fill="#0f172a">rangos y relaciones</text>
+<rect x="490" y="110" width="200" height="120" rx="10" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="590" y="152" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Herramienta</text>
+<text x="590" y="180" font-size="16" text-anchor="middle" fill="#0f172a">calcula con</text>
+<text x="590" y="202" font-size="16" text-anchor="middle" fill="#0f172a">código fijo</text>
+<rect x="740" y="110" width="200" height="120" rx="10" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="840" y="146" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Postcondición</text>
+<text x="840" y="174" font-size="16" text-anchor="middle" fill="#0f172a">el resultado cumple</text>
+<text x="840" y="196" font-size="16" text-anchor="middle" fill="#0f172a">lo prometido</text>
+<line x1="190" y1="170" x2="238" y2="170" stroke="#0f172a" stroke-width="3"/>
+<polygon points="238,170 226,163 226,177" fill="#0f172a"/>
+<line x1="440" y1="170" x2="488" y2="170" stroke="#0f172a" stroke-width="3"/>
+<polygon points="488,170 476,163 476,177" fill="#0f172a"/>
+<line x1="690" y1="170" x2="738" y2="170" stroke="#0f172a" stroke-width="3"/>
+<polygon points="738,170 726,163 726,177" fill="#0f172a"/>
+<line x1="340" y1="230" x2="340" y2="300" stroke="#b91c1c" stroke-width="3"/>
+<polygon points="340,300 333,288 347,288" fill="#b91c1c"/>
+<line x1="840" y1="230" x2="840" y2="300" stroke="#b91c1c" stroke-width="3"/>
+<polygon points="840,300 833,288 847,288" fill="#b91c1c"/>
+<rect x="190" y="305" width="300" height="70" rx="10" fill="#fecaca" stroke="#b91c1c" stroke-width="2"/>
+<text x="340" y="335" font-size="16" text-anchor="middle" fill="#0f172a">error de entrada: campo y motivo</text>
+<text x="340" y="358" font-size="14" text-anchor="middle" fill="#0f172a">la herramienta no se ejecuta</text>
+<rect x="690" y="305" width="300" height="70" rx="10" fill="#fecaca" stroke="#b91c1c" stroke-width="2"/>
+<text x="840" y="335" font-size="16" text-anchor="middle" fill="#0f172a">error de salida: promesa rota</text>
+<text x="840" y="358" font-size="14" text-anchor="middle" fill="#0f172a">el resultado no se entrega</text>
+<rect x="60" y="410" width="880" height="130" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="442" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Qué declara el contrato además de los campos</text>
+<text x="500" y="474" font-size="16" text-anchor="middle" fill="#0f172a">Nombre, errores posibles y efectos: «ninguno» si solo calcula, o qué escribe y dónde.</text>
+<text x="500" y="500" font-size="16" text-anchor="middle" fill="#0f172a">El error es un dato estructurado que el modelo puede leer y corregir; nunca un silencio.</text>
+<text x="500" y="526" font-size="14" text-anchor="middle" fill="#b91c1c">La postcondición necesita tolerancia numérica: un 0 puede salir como -7e-18.</text>
+</svg>

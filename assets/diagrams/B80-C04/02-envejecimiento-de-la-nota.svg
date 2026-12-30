@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Probabilidad de que una nota ya sea obsoleta según su edad</title>
+<desc>Barras con la probabilidad exacta de que el documento de origen haya cambiado si cambia a tasa 0,10 por mes: 0,095 a un mes, 0,259 a tres meses, 0,451 a seis meses, 0,699 a doce meses y 0,909 a veinticuatro meses.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Una nota envejece aunque nadie la toque</text>
+<line x1="110" y1="85" x2="110" y2="420" stroke="#334155" stroke-width="2"/>
+<line x1="110" y1="420" x2="930" y2="420" stroke="#334155" stroke-width="2"/>
+<text x="100" y="425" font-size="14" text-anchor="end" fill="#0f172a">0</text>
+<text x="100" y="260" font-size="14" text-anchor="end" fill="#0f172a">0,5</text>
+<text x="100" y="95" font-size="14" text-anchor="end" fill="#0f172a">1,0</text>
+<line x1="110" y1="90" x2="930" y2="90" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="6 6"/>
+<line x1="110" y1="255" x2="930" y2="255" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="6 6"/>
+<rect x="150" y="389" width="100" height="31" fill="#4ade80" stroke="#334155" stroke-width="2"/>
+<rect x="300" y="335" width="100" height="85" fill="#a3e635" stroke="#334155" stroke-width="2"/>
+<rect x="450" y="271" width="100" height="149" fill="#fbbf24" stroke="#334155" stroke-width="2"/>
+<rect x="600" y="189" width="100" height="231" fill="#fb923c" stroke="#334155" stroke-width="2"/>
+<rect x="780" y="120" width="100" height="300" fill="#f87171" stroke="#334155" stroke-width="2"/>
+<text x="200" y="379" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">0,095</text>
+<text x="350" y="325" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">0,259</text>
+<text x="500" y="261" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">0,451</text>
+<text x="650" y="179" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">0,699</text>
+<text x="830" y="110" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">0,909</text>
+<text x="200" y="448" font-size="16" text-anchor="middle" fill="#0f172a">1 mes</text>
+<text x="350" y="448" font-size="16" text-anchor="middle" fill="#0f172a">3 meses</text>
+<text x="500" y="448" font-size="16" text-anchor="middle" fill="#0f172a">6 meses</text>
+<text x="650" y="448" font-size="16" text-anchor="middle" fill="#0f172a">12 meses</text>
+<text x="830" y="448" font-size="16" text-anchor="middle" fill="#0f172a">24 meses</text>
+<text x="500" y="495" font-size="16" text-anchor="middle" fill="#0f172a">P(obsoleta) = 1 menos e elevado a (menos lambda por edad), con lambda = 0,10 por mes.</text>
+<text x="500" y="523" font-size="15" text-anchor="middle" fill="#475569">Valores exactos; la simulación del laboratorio los reproduce con 20.000 notas.</text>
+</svg>

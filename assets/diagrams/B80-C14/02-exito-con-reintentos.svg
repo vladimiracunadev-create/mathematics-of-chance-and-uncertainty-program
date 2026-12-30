@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Éxito de una cadena de nueve pasos según los reintentos</title>
+<desc>Barras con la probabilidad de que una cadena de nueve pasos termine, con probabilidad de fallo 0,2 por intento: sin reintentos 0,1342, con un reintento 0,6925, con dos reintentos 0,9303 y con tres reintentos 0,9857.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cadena de 9 pasos, fallo 0,2 por intento</text>
+<line x1="120" y1="80" x2="120" y2="380" stroke="#334155" stroke-width="2"/>
+<line x1="120" y1="380" x2="920" y2="380" stroke="#334155" stroke-width="2"/>
+<text x="108" y="386" font-size="14" text-anchor="end" fill="#0f172a">0</text>
+<text x="108" y="236" font-size="14" text-anchor="end" fill="#0f172a">0,5</text>
+<text x="108" y="90" font-size="14" text-anchor="end" fill="#0f172a">1</text>
+<rect x="170" y="340" width="130" height="40" fill="#ef4444"/>
+<rect x="360" y="172" width="130" height="208" fill="#f59e0b"/>
+<rect x="550" y="101" width="130" height="279" fill="#16a34a"/>
+<rect x="740" y="84" width="130" height="296" fill="#16a34a"/>
+<text x="235" y="330" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">0,1342</text>
+<text x="425" y="162" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">0,6925</text>
+<text x="615" y="91" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">0,9303</text>
+<text x="805" y="76" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">0,9857</text>
+<text x="235" y="408" font-size="16" text-anchor="middle" fill="#0f172a">0 reintentos</text>
+<text x="425" y="408" font-size="16" text-anchor="middle" fill="#0f172a">1 reintento</text>
+<text x="615" y="408" font-size="16" text-anchor="middle" fill="#0f172a">2 reintentos</text>
+<text x="805" y="408" font-size="16" text-anchor="middle" fill="#0f172a">3 reintentos</text>
+<rect x="60" y="440" width="880" height="100" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="472" font-size="16" text-anchor="middle" fill="#0f172a">Éxito por paso: 1 menos 0,2 elevado a (reintentos + 1). Éxito de la cadena: ese valor elevado a 9.</text>
+<text x="500" y="498" font-size="16" text-anchor="middle" fill="#0f172a">Con dos reintentos, el simulador da 0,9321 y la fórmula 0,9303: coinciden salvo ruido.</text>
+<text x="500" y="524" font-size="14" text-anchor="middle" fill="#b91c1c">Los reintentos suponen fallos independientes; si el fallo es persistente, reintentar no ayuda.</text>
+</svg>

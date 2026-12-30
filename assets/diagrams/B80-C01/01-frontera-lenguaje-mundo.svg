@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>La herramienta como frontera entre el lenguaje y el mundo</title>
+<desc>Esquema de cuatro cajas en fila: el modelo de lenguaje, el contrato que valida la llamada, la herramienta que ejecuta y los datos del mundo. Flechas de ida con la petición y flechas de vuelta con el resultado o el error.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Una herramienta separa lo que se dice de lo que se hace</text>
+<rect x="30" y="150" width="190" height="130" rx="10" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="125" y="195" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Modelo</text>
+<text x="125" y="225" font-size="16" text-anchor="middle" fill="#0f172a">propone una</text>
+<text x="125" y="248" font-size="16" text-anchor="middle" fill="#0f172a">llamada en texto</text>
+<rect x="270" y="150" width="190" height="130" rx="10" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="365" y="195" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Contrato</text>
+<text x="365" y="225" font-size="16" text-anchor="middle" fill="#0f172a">comprueba tipos</text>
+<text x="365" y="248" font-size="16" text-anchor="middle" fill="#0f172a">y argumentos</text>
+<rect x="510" y="150" width="190" height="130" rx="10" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="605" y="195" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Herramienta</text>
+<text x="605" y="225" font-size="16" text-anchor="middle" fill="#0f172a">ejecuta código</text>
+<text x="605" y="248" font-size="16" text-anchor="middle" fill="#0f172a">determinista</text>
+<rect x="750" y="150" width="220" height="130" rx="10" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="860" y="195" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Mundo</text>
+<text x="860" y="225" font-size="16" text-anchor="middle" fill="#0f172a">archivos, tablas,</text>
+<text x="860" y="248" font-size="16" text-anchor="middle" fill="#0f172a">datos sintéticos</text>
+<line x1="220" y1="190" x2="268" y2="190" stroke="#0f172a" stroke-width="3"/>
+<polygon points="268,190 256,183 256,197" fill="#0f172a"/>
+<line x1="460" y1="190" x2="508" y2="190" stroke="#0f172a" stroke-width="3"/>
+<polygon points="508,190 496,183 496,197" fill="#0f172a"/>
+<line x1="700" y1="190" x2="748" y2="190" stroke="#0f172a" stroke-width="3"/>
+<polygon points="748,190 736,183 736,197" fill="#0f172a"/>
+<line x1="748" y1="250" x2="702" y2="250" stroke="#b91c1c" stroke-width="3"/>
+<polygon points="702,250 714,243 714,257" fill="#b91c1c"/>
+<line x1="508" y1="250" x2="462" y2="250" stroke="#b91c1c" stroke-width="3"/>
+<polygon points="462,250 474,243 474,257" fill="#b91c1c"/>
+<line x1="268" y1="250" x2="222" y2="250" stroke="#b91c1c" stroke-width="3"/>
+<polygon points="222,250 234,243 234,257" fill="#b91c1c"/>
+<text x="245" y="175" font-size="14" text-anchor="middle" fill="#0f172a">pide</text>
+<text x="245" y="275" font-size="14" text-anchor="middle" fill="#b91c1c">vuelve</text>
+<rect x="60" y="340" width="880" height="170" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="378" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Qué ocurre en cada paso</text>
+<text x="500" y="414" font-size="16" text-anchor="middle" fill="#0f172a">Ida (negro): el texto del modelo se convierte en una llamada con argumentos tipados.</text>
+<text x="500" y="442" font-size="16" text-anchor="middle" fill="#0f172a">Si el contrato la rechaza, la herramienta ni siquiera se ejecuta.</text>
+<text x="500" y="470" font-size="16" text-anchor="middle" fill="#b91c1c">Vuelta (rojo): un resultado exacto o un error explícito, nunca un silencio.</text>
+<text x="500" y="496" font-size="16" text-anchor="middle" fill="#0f172a">La fluidez del modelo no interviene en el valor que devuelve la herramienta.</text>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Ocho llamadas de ejemplo y el veredicto del contrato</title>
+<desc>Tabla visual con ocho llamadas a la herramienta de intervalo de Wilson. Las dos primeras, válidas, se aceptan. Las otras seis se rechazan con un motivo: tipo incorrecto por texto, tipo incorrecto por valor lógico, aciertos mayores que el total, campo faltante, campo desconocido y valor no numérico.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Ocho llamadas, un veredicto con motivo</text>
+<rect x="40" y="62" width="920" height="36" fill="#e2e8f0" stroke="#334155" stroke-width="1.5"/>
+<text x="60" y="86" font-size="16" fill="#0f172a" font-weight="bold">N.º  Llamada</text>
+<text x="560" y="86" font-size="16" fill="#0f172a" font-weight="bold">Veredicto y motivo</text>
+<rect x="40" y="98" width="920" height="46" fill="#bbf7d0" stroke="#334155" stroke-width="1.5"/>
+<text x="60" y="127" font-size="16" fill="#0f172a">1    aciertos 31, total 40</text>
+<text x="560" y="127" font-size="16" fill="#0f172a">ACEPTA</text>
+<rect x="40" y="144" width="920" height="46" fill="#bbf7d0" stroke="#334155" stroke-width="1.5"/>
+<text x="60" y="173" font-size="16" fill="#0f172a">2    aciertos 31, total 40, nivel 0,99</text>
+<text x="560" y="173" font-size="16" fill="#0f172a">ACEPTA</text>
+<rect x="40" y="190" width="920" height="46" fill="#fecaca" stroke="#334155" stroke-width="1.5"/>
+<text x="60" y="219" font-size="16" fill="#0f172a">3    aciertos «31» (texto), total 40</text>
+<text x="560" y="219" font-size="16" fill="#0f172a">RECHAZA: aciertos, tipo incorrecto</text>
+<rect x="40" y="236" width="920" height="46" fill="#fecaca" stroke="#334155" stroke-width="1.5"/>
+<text x="60" y="265" font-size="16" fill="#0f172a">4    aciertos verdadero (lógico), total 40</text>
+<text x="560" y="265" font-size="16" fill="#0f172a">RECHAZA: aciertos, tipo incorrecto</text>
+<rect x="40" y="282" width="920" height="46" fill="#fecaca" stroke="#334155" stroke-width="1.5"/>
+<text x="60" y="311" font-size="16" fill="#0f172a">5    aciertos 41, total 40</text>
+<text x="560" y="311" font-size="16" fill="#0f172a">RECHAZA: aciertos mayor que total</text>
+<rect x="40" y="328" width="920" height="46" fill="#fecaca" stroke="#334155" stroke-width="1.5"/>
+<text x="60" y="357" font-size="16" fill="#0f172a">6    aciertos 31, sin total</text>
+<text x="560" y="357" font-size="16" fill="#0f172a">RECHAZA: total, falta</text>
+<rect x="40" y="374" width="920" height="46" fill="#fecaca" stroke="#334155" stroke-width="1.5"/>
+<text x="60" y="403" font-size="16" fill="#0f172a">7    aciertos 31, total 40, campo extra</text>
+<text x="560" y="403" font-size="16" fill="#0f172a">RECHAZA: extra, campo desconocido</text>
+<rect x="40" y="420" width="920" height="46" fill="#fecaca" stroke="#334155" stroke-width="1.5"/>
+<text x="60" y="449" font-size="16" fill="#0f172a">8    aciertos 31, total 40, nivel no numérico (NaN)</text>
+<text x="560" y="449" font-size="16" fill="#0f172a">RECHAZA: nivel, tipo incorrecto</text>
+<text x="500" y="500" font-size="16" text-anchor="middle" fill="#0f172a">Cada rechazo nombra el campo y el motivo, de modo que el modelo puede reintentar con datos corregidos.</text>
+<text x="500" y="530" font-size="14" text-anchor="middle" fill="#b91c1c">En Python el valor lógico es un entero; el contrato debe excluirlo de forma explícita.</text>
+</svg>

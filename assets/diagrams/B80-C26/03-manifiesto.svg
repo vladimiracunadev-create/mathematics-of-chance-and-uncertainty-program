@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Manifiesto de una ejecución: qué hay que fijar para poder repetirla</title>
+<desc>Seis cajas alrededor de un centro. El manifiesto fija el agente y su versión, las herramientas y sus versiones, las indicaciones mediante una huella, la semilla, los datos de entrada y la configuración. Debajo, una advertencia: los servicios externos y el muestreo de un modelo pueden quedar fuera del control.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">El manifiesto fija lo que se puede fijar</text>
+<rect x="380" y="200" width="240" height="110" rx="55" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="500" y="248" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Ejecución</text>
+<text x="500" y="278" font-size="16" text-anchor="middle" fill="#0f172a">huella del manifiesto</text>
+<rect x="40" y="80" width="300" height="80" rx="10" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="190" y="115" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Agente y versión</text>
+<text x="190" y="143" font-size="16" text-anchor="middle" fill="#0f172a">demo-1</text>
+<rect x="350" y="80" width="300" height="80" rx="10" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="500" y="115" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Herramientas y versiones</text>
+<text x="500" y="143" font-size="16" text-anchor="middle" fill="#0f172a">buscar: v1</text>
+<rect x="660" y="80" width="300" height="80" rx="10" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="810" y="115" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Indicaciones</text>
+<text x="810" y="143" font-size="16" text-anchor="middle" fill="#0f172a">huella 0f06e40a7464</text>
+<rect x="40" y="350" width="300" height="80" rx="10" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="190" y="385" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Semilla</text>
+<text x="190" y="413" font-size="16" text-anchor="middle" fill="#0f172a">5</text>
+<rect x="350" y="350" width="300" height="80" rx="10" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="500" y="385" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Datos de entrada</text>
+<text x="500" y="413" font-size="16" text-anchor="middle" fill="#0f172a">identificados por huella</text>
+<rect x="660" y="350" width="300" height="80" rx="10" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="810" y="385" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Configuración</text>
+<text x="810" y="413" font-size="16" text-anchor="middle" fill="#0f172a">topes y permisos</text>
+<line x1="190" y1="160" x2="400" y2="205" stroke="#334155" stroke-width="2"/>
+<line x1="500" y1="160" x2="500" y2="200" stroke="#334155" stroke-width="2"/>
+<line x1="810" y1="160" x2="600" y2="205" stroke="#334155" stroke-width="2"/>
+<line x1="190" y1="350" x2="400" y2="305" stroke="#334155" stroke-width="2"/>
+<line x1="500" y1="350" x2="500" y2="310" stroke="#334155" stroke-width="2"/>
+<line x1="810" y1="350" x2="600" y2="305" stroke="#334155" stroke-width="2"/>
+<rect x="40" y="465" width="920" height="70" rx="10" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="500" y="495" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Fuera de control: servicios externos y muestreo interno del modelo</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#0f172a">Por eso se graba la salida de cada herramienta, además de fijar la semilla.</text>
+</svg>

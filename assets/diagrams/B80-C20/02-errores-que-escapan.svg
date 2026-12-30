@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Fracción de errores que escapan a uno y a dos críticos</title>
+<desc>Barras horizontales. Un crítico deja escapar 0,3078 de los errores en la simulación. Dos críticos, según el cálculo ingenuo que supone independencia, dejarían escapar 0,0961. Con dificultad compartida, el cálculo exacto da 0,1990 y la simulación 0,1974, el doble de lo que el cálculo ingenuo anuncia.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Dos críticos no multiplican sus aciertos si fallan en lo mismo</text>
+<line x1="330" y1="70" x2="330" y2="410" stroke="#334155" stroke-width="2"/>
+<text x="310" y="122" font-size="16" text-anchor="end" fill="#0f172a">un crítico (simulado)</text>
+<rect x="330" y="95" width="308" height="40" fill="#60a5fa"/>
+<text x="648" y="123" font-size="16" fill="#0f172a">0,3078</text>
+<text x="310" y="202" font-size="16" text-anchor="end" fill="#0f172a">dos, cálculo ingenuo</text>
+<rect x="330" y="175" width="96" height="40" fill="#4ade80"/>
+<text x="436" y="203" font-size="16" fill="#0f172a">0,0961</text>
+<text x="310" y="282" font-size="16" text-anchor="end" fill="#0f172a">dos, cálculo exacto</text>
+<rect x="330" y="255" width="199" height="40" fill="#f87171"/>
+<text x="539" y="283" font-size="16" fill="#0f172a">0,1990</text>
+<text x="310" y="362" font-size="16" text-anchor="end" fill="#0f172a">dos, simulación</text>
+<rect x="330" y="335" width="197" height="40" fill="#f87171"/>
+<text x="537" y="363" font-size="16" fill="#0f172a">0,1974</text>
+<text x="330" y="60" font-size="14" fill="#0f172a">0</text>
+<text x="630" y="60" font-size="14" fill="#0f172a">0,30</text>
+<rect x="60" y="425" width="880" height="110" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="456" font-size="16" text-anchor="middle" fill="#0f172a">Si los fallos fueran independientes, 0,3078 al cuadrado daría unos 0,095.</text>
+<text x="500" y="482" font-size="16" text-anchor="middle" fill="#b91c1c">Pero los errores difíciles lo son para ambos: casi la quinta parte sigue escapando.</text>
+<text x="500" y="512" font-size="14" text-anchor="middle" fill="#0f172a">Modelo sintético: 30 % de errores difíciles, 0,20 de detección en los difíciles y 0,90 en los fáciles.</text>
+</svg>

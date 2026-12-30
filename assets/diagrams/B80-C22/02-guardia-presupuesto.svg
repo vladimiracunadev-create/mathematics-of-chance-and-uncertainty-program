@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Guardia de presupuesto antes de cada llamada</title>
+<desc>Diagrama de flujo. Antes de cada llamada se estima el costo y se compara con lo que queda de tokens y de llamadas. Si cabe, se llama y se registra el uso. Si no cabe, se detiene la tarea y se informa de lo que quedó pendiente.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La guardia decide antes de gastar</text>
+<rect x="40" y="200" width="200" height="90" rx="10" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="140" y="238" font-size="18" text-anchor="middle" fill="#0f172a">Paso del plan</text>
+<text x="140" y="264" font-size="16" text-anchor="middle" fill="#0f172a">pide una llamada</text>
+<rect x="300" y="200" width="220" height="90" rx="10" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="410" y="238" font-size="18" text-anchor="middle" fill="#0f172a">Estimar costo</text>
+<text x="410" y="264" font-size="16" text-anchor="middle" fill="#0f172a">entrada + salida máx.</text>
+<polygon points="680,180 800,245 680,310 560,245" fill="#ddd6fe" stroke="#334155" stroke-width="2"/>
+<text x="680" y="240" font-size="18" text-anchor="middle" fill="#0f172a">¿Cabe?</text>
+<text x="680" y="264" font-size="16" text-anchor="middle" fill="#0f172a">tokens y llamadas</text>
+<rect x="780" y="80" width="200" height="90" rx="10" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="880" y="118" font-size="18" text-anchor="middle" fill="#0f172a">Llamar y</text>
+<text x="880" y="144" font-size="16" text-anchor="middle" fill="#0f172a">registrar el uso</text>
+<rect x="780" y="380" width="200" height="110" rx="10" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="880" y="418" font-size="18" text-anchor="middle" fill="#0f172a">Detener y</text>
+<text x="880" y="444" font-size="16" text-anchor="middle" fill="#0f172a">informar lo pendiente</text>
+<text x="880" y="468" font-size="16" text-anchor="middle" fill="#0f172a">a la persona</text>
+<line x1="240" y1="245" x2="300" y2="245" stroke="#334155" stroke-width="3"/>
+<line x1="520" y1="245" x2="560" y2="245" stroke="#334155" stroke-width="3"/>
+<line x1="740" y1="213" x2="830" y2="170" stroke="#15803d" stroke-width="3"/>
+<line x1="740" y1="277" x2="830" y2="380" stroke="#b91c1c" stroke-width="3"/>
+<text x="750" y="170" font-size="17" fill="#15803d" font-weight="bold">sí</text>
+<text x="770" y="350" font-size="17" fill="#b91c1c" font-weight="bold">no</text>
+<text x="500" y="540" font-size="16" text-anchor="middle" fill="#475569">Sin guardia, el límite se descubre cuando la factura ya existe.</text>
+</svg>

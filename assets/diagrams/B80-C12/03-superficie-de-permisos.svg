@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Superficie de permisos de tres diseños</title>
+<desc>Dos grupos de barras para tres diseños. Pares rol-acción permitidos: monolito 6, permisos compartidos 30, permisos mínimos 7. Roles con la combinación tóxica de leer público, leer privado y enviar externo: monolito 1, compartidos 5, mínimos 0.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Tres diseños, dos medidas</text>
+<text x="270" y="64" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Pares rol-acción permitidos</text>
+<line x1="60" y1="380" x2="480" y2="380" stroke="#334155" stroke-width="2"/>
+<rect x="90" y="326" width="80" height="54" fill="#f59e0b"/>
+<rect x="210" y="110" width="80" height="270" fill="#ef4444"/>
+<rect x="330" y="317" width="80" height="63" fill="#16a34a"/>
+<text x="130" y="316" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">6</text>
+<text x="250" y="100" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">30</text>
+<text x="370" y="307" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">7</text>
+<text x="130" y="406" font-size="14" text-anchor="middle" fill="#0f172a">monolito</text>
+<text x="250" y="406" font-size="14" text-anchor="middle" fill="#0f172a">compartido</text>
+<text x="370" y="406" font-size="14" text-anchor="middle" fill="#0f172a">mínimo</text>
+<text x="750" y="64" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Roles con la combinación tóxica</text>
+<line x1="540" y1="380" x2="960" y2="380" stroke="#334155" stroke-width="2"/>
+<rect x="570" y="326" width="80" height="54" fill="#f59e0b"/>
+<rect x="690" y="110" width="80" height="270" fill="#ef4444"/>
+<rect x="810" y="376" width="80" height="4" fill="#16a34a"/>
+<text x="610" y="316" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">1</text>
+<text x="730" y="100" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">5</text>
+<text x="850" y="366" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">0</text>
+<text x="610" y="406" font-size="14" text-anchor="middle" fill="#0f172a">monolito</text>
+<text x="730" y="406" font-size="14" text-anchor="middle" fill="#0f172a">compartido</text>
+<text x="850" y="406" font-size="14" text-anchor="middle" fill="#0f172a">mínimo</text>
+<rect x="60" y="430" width="880" height="110" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="462" font-size="16" text-anchor="middle" fill="#0f172a">El monolito tiene pocas celdas porque tiene un solo rol, pero ese rol lo puede todo.</text>
+<text x="500" y="488" font-size="16" text-anchor="middle" fill="#0f172a">El diseño compartido separa en roles sin separar permisos: cinco puntos de fallo con todo el poder.</text>
+<text x="500" y="514" font-size="16" text-anchor="middle" fill="#0f172a">El mínimo cuesta una celda más que el monolito y elimina la combinación tóxica.</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Tokens de entrada por paso: historial completo frente a resumen fijo</title>
+<desc>Gráfico de líneas de doce pasos. Con historial completo la entrada crece de 800 a 5200 tokens y cruza la ventana de 4000 en el paso 10. Con resumen fijo la entrada se mantiene en 1200 tokens.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Tokens de entrada en cada paso del agente</text>
+<line x1="100" y1="480" x2="900" y2="480" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="100" x2="100" y2="480" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="200" x2="900" y2="200" stroke="#dc2626" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="880" y="190" font-size="16" fill="#dc2626">ventana 4000</text>
+<polyline points="100,424 170,396 240,368 310,340 380,312 450,284 520,256 590,228 660,200 730,172 800,144 870,116" fill="none" stroke="#1d4ed8" stroke-width="4"/>
+<polyline points="100,396 870,396" fill="none" stroke="#15803d" stroke-width="4"/>
+<circle cx="730" cy="172" r="7" fill="#dc2626"/>
+<text x="560" y="150" font-size="17" fill="#1d4ed8" font-weight="bold">Historial completo: 800 a 5200</text>
+<text x="560" y="380" font-size="17" fill="#15803d" font-weight="bold">Resumen fijo: 1200 en todos los pasos</text>
+<text x="730" y="218" font-size="16" text-anchor="middle" fill="#dc2626">paso 10 desborda</text>
+<text x="100" y="505" font-size="16" text-anchor="middle" fill="#0f172a">1</text>
+<text x="450" y="505" font-size="16" text-anchor="middle" fill="#0f172a">6</text>
+<text x="870" y="505" font-size="16" text-anchor="middle" fill="#0f172a">12</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#475569">Paso del agente</text>
+<text x="90" y="95" font-size="16" text-anchor="end" fill="#475569">tokens</text>
+<text x="90" y="485" font-size="16" text-anchor="end" fill="#475569">0</text>
+</svg>

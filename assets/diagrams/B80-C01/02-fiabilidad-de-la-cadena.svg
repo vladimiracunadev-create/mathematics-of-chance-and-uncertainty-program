@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>La fiabilidad de una cadena de llamadas se multiplica</title>
+<desc>Gráfico de barras con la probabilidad de que una cadena entera salga bien cuando cada llamada acierta con probabilidad 0,95: 0,950 con una llamada, 0,774 con cinco, 0,599 con diez y 0,358 con veinte.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cada llamada acierta el 95 %: ¿y la cadena completa?</text>
+<line x1="120" y1="440" x2="900" y2="440" stroke="#334155" stroke-width="2"/>
+<line x1="120" y1="90" x2="120" y2="440" stroke="#334155" stroke-width="2"/>
+<text x="105" y="445" font-size="14" text-anchor="end" fill="#0f172a">0</text>
+<text x="105" y="270" font-size="14" text-anchor="end" fill="#0f172a">0,5</text>
+<text x="105" y="100" font-size="14" text-anchor="end" fill="#0f172a">1,0</text>
+<line x1="120" y1="95" x2="900" y2="95" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="6 6"/>
+<line x1="120" y1="267" x2="900" y2="267" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="6 6"/>
+<rect x="180" y="108" width="120" height="332" fill="#38bdf8" stroke="#334155" stroke-width="2"/>
+<rect x="340" y="169" width="120" height="271" fill="#38bdf8" stroke="#334155" stroke-width="2"/>
+<rect x="500" y="230" width="120" height="210" fill="#fbbf24" stroke="#334155" stroke-width="2"/>
+<rect x="660" y="315" width="120" height="125" fill="#f87171" stroke="#334155" stroke-width="2"/>
+<text x="240" y="98" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">0,950</text>
+<text x="400" y="159" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">0,774</text>
+<text x="560" y="220" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">0,599</text>
+<text x="720" y="305" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">0,358</text>
+<text x="240" y="470" font-size="16" text-anchor="middle" fill="#0f172a">1 llamada</text>
+<text x="400" y="470" font-size="16" text-anchor="middle" fill="#0f172a">5 llamadas</text>
+<text x="560" y="470" font-size="16" text-anchor="middle" fill="#0f172a">10 llamadas</text>
+<text x="720" y="470" font-size="16" text-anchor="middle" fill="#0f172a">20 llamadas</text>
+<text x="500" y="515" font-size="17" text-anchor="middle" fill="#0f172a">Fórmula: P(cadena correcta) = p elevado a n, con p = 0,95 por llamada.</text>
+<text x="500" y="540" font-size="15" text-anchor="middle" fill="#475569">Cifras calculadas con el laboratorio de la clase; las llamadas se suponen independientes.</text>
+</svg>

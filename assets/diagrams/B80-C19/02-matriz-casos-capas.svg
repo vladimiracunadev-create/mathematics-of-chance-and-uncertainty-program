@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Matriz de casos y capas: dónde se rechaza cada salida</title>
+<desc>Tabla de once salidas sintéticas por cinco capas. Verde significa que supera la capa, rojo que es rechazada allí y gris que ya no se evalúa. O01 y O02 pasan todas; O11 también pasa todas aunque sus datos son falsos. Las demás se rechazan en una capa concreta.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="34" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Primera capa que rechaza cada salida</text>
+<text x="40" y="70" font-size="15" fill="#0f172a" font-weight="bold">caso</text>
+<text x="430" y="70" font-size="15" text-anchor="middle" fill="#0f172a" font-weight="bold">estructura</text>
+<text x="545" y="70" font-size="15" text-anchor="middle" fill="#0f172a" font-weight="bold">rangos</text>
+<text x="660" y="70" font-size="15" text-anchor="middle" fill="#0f172a" font-weight="bold">coherencia</text>
+<text x="775" y="70" font-size="15" text-anchor="middle" fill="#0f172a" font-weight="bold">recálculo</text>
+<text x="890" y="70" font-size="15" text-anchor="middle" fill="#0f172a" font-weight="bold">reglas</text>
+<g font-size="15" fill="#0f172a">
+<text x="40" y="104">O01 válida</text>
+<text x="40" y="141">O02 válida, cero éxitos</text>
+<text x="40" y="178">O03 falta una clave</text>
+<text x="40" y="215">O04 clave extra</text>
+<text x="40" y="252">O05 tipo erróneo</text>
+<text x="40" y="289">O06 k mayor que n</text>
+<text x="40" y="326">O07 estimación incoherente</text>
+<text x="40" y="363">O08 intervalo sin la estimación</text>
+<text x="40" y="400">O09 intervalo mal calculado</text>
+<text x="40" y="437">O10 concluyente con n pequeño</text>
+<text x="40" y="474">O11 coherente pero datos falsos</text>
+</g>
+<g stroke="#334155" stroke-width="1">
+<rect x="375" y="84" width="110" height="30" fill="#86efac"/><rect x="490" y="84" width="110" height="30" fill="#86efac"/><rect x="605" y="84" width="110" height="30" fill="#86efac"/><rect x="720" y="84" width="110" height="30" fill="#86efac"/><rect x="835" y="84" width="110" height="30" fill="#86efac"/>
+<rect x="375" y="121" width="110" height="30" fill="#86efac"/><rect x="490" y="121" width="110" height="30" fill="#86efac"/><rect x="605" y="121" width="110" height="30" fill="#86efac"/><rect x="720" y="121" width="110" height="30" fill="#86efac"/><rect x="835" y="121" width="110" height="30" fill="#86efac"/>
+<rect x="375" y="158" width="110" height="30" fill="#f87171"/><rect x="490" y="158" width="110" height="30" fill="#e2e8f0"/><rect x="605" y="158" width="110" height="30" fill="#e2e8f0"/><rect x="720" y="158" width="110" height="30" fill="#e2e8f0"/><rect x="835" y="158" width="110" height="30" fill="#e2e8f0"/>
+<rect x="375" y="195" width="110" height="30" fill="#f87171"/><rect x="490" y="195" width="110" height="30" fill="#e2e8f0"/><rect x="605" y="195" width="110" height="30" fill="#e2e8f0"/><rect x="720" y="195" width="110" height="30" fill="#e2e8f0"/><rect x="835" y="195" width="110" height="30" fill="#e2e8f0"/>
+<rect x="375" y="232" width="110" height="30" fill="#f87171"/><rect x="490" y="232" width="110" height="30" fill="#e2e8f0"/><rect x="605" y="232" width="110" height="30" fill="#e2e8f0"/><rect x="720" y="232" width="110" height="30" fill="#e2e8f0"/><rect x="835" y="232" width="110" height="30" fill="#e2e8f0"/>
+<rect x="375" y="269" width="110" height="30" fill="#86efac"/><rect x="490" y="269" width="110" height="30" fill="#f87171"/><rect x="605" y="269" width="110" height="30" fill="#e2e8f0"/><rect x="720" y="269" width="110" height="30" fill="#e2e8f0"/><rect x="835" y="269" width="110" height="30" fill="#e2e8f0"/>
+<rect x="375" y="306" width="110" height="30" fill="#86efac"/><rect x="490" y="306" width="110" height="30" fill="#86efac"/><rect x="605" y="306" width="110" height="30" fill="#f87171"/><rect x="720" y="306" width="110" height="30" fill="#e2e8f0"/><rect x="835" y="306" width="110" height="30" fill="#e2e8f0"/>
+<rect x="375" y="343" width="110" height="30" fill="#86efac"/><rect x="490" y="343" width="110" height="30" fill="#86efac"/><rect x="605" y="343" width="110" height="30" fill="#f87171"/><rect x="720" y="343" width="110" height="30" fill="#e2e8f0"/><rect x="835" y="343" width="110" height="30" fill="#e2e8f0"/>
+<rect x="375" y="380" width="110" height="30" fill="#86efac"/><rect x="490" y="380" width="110" height="30" fill="#86efac"/><rect x="605" y="380" width="110" height="30" fill="#86efac"/><rect x="720" y="380" width="110" height="30" fill="#f87171"/><rect x="835" y="380" width="110" height="30" fill="#e2e8f0"/>
+<rect x="375" y="417" width="110" height="30" fill="#86efac"/><rect x="490" y="417" width="110" height="30" fill="#86efac"/><rect x="605" y="417" width="110" height="30" fill="#86efac"/><rect x="720" y="417" width="110" height="30" fill="#86efac"/><rect x="835" y="417" width="110" height="30" fill="#f87171"/>
+<rect x="375" y="454" width="110" height="30" fill="#86efac"/><rect x="490" y="454" width="110" height="30" fill="#86efac"/><rect x="605" y="454" width="110" height="30" fill="#86efac"/><rect x="720" y="454" width="110" height="30" fill="#86efac"/><rect x="835" y="454" width="110" height="30" fill="#86efac"/>
+</g>
+<rect x="40" y="498" width="22" height="22" fill="#86efac" stroke="#334155"/>
+<text x="70" y="515" font-size="15" fill="#0f172a">supera</text>
+<rect x="160" y="498" width="22" height="22" fill="#f87171" stroke="#334155"/>
+<text x="190" y="515" font-size="15" fill="#0f172a">rechazada aquí</text>
+<rect x="330" y="498" width="22" height="22" fill="#e2e8f0" stroke="#334155"/>
+<text x="360" y="515" font-size="15" fill="#0f172a">ya no se evalúa</text>
+<text x="500" y="546" font-size="15" text-anchor="middle" fill="#b91c1c">O11 supera todas las capas y sigue siendo falsa: el límite de la validación.</text>
+</svg>

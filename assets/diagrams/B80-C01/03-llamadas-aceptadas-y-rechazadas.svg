@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Siete llamadas ante un contrato: tres aceptadas y cuatro rechazadas</title>
+<desc>Tabla con las siete llamadas del laboratorio. Cada fila indica la herramienta, el veredicto del contrato y el motivo. Las filas aceptadas van en verde y las rechazadas en rojo claro.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">El contrato decide antes de que nada se ejecute</text>
+<rect x="40" y="65" width="920" height="44" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="60" y="94" font-size="17" fill="#0f172a" font-weight="bold">Llamada</text>
+<text x="300" y="94" font-size="17" fill="#0f172a" font-weight="bold">Veredicto</text>
+<text x="450" y="94" font-size="17" fill="#0f172a" font-weight="bold">Motivo registrado</text>
+<rect x="40" y="109" width="920" height="52" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="60" y="141" font-size="16" fill="#0f172a">media(valores=lista)</text>
+<text x="300" y="141" font-size="16" fill="#0f172a">acepta</text>
+<text x="450" y="141" font-size="16" fill="#0f172a">ok; devuelve 18</text>
+<rect x="40" y="161" width="920" height="52" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="60" y="193" font-size="16" fill="#0f172a">media(valores=texto)</text>
+<text x="300" y="193" font-size="16" fill="#0f172a">rechaza</text>
+<text x="450" y="193" font-size="16" fill="#0f172a">tipo incorrecto en valores</text>
+<rect x="40" y="213" width="920" height="52" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="60" y="245" font-size="16" fill="#0f172a">leer_nota(id=2)</text>
+<text x="300" y="245" font-size="16" fill="#0f172a">acepta</text>
+<text x="450" y="245" font-size="16" fill="#0f172a">ok; devuelve la nota 2</text>
+<rect x="40" y="265" width="920" height="52" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="60" y="297" font-size="16" fill="#0f172a">leer_nota(id="2")</text>
+<text x="300" y="297" font-size="16" fill="#0f172a">rechaza</text>
+<text x="450" y="297" font-size="16" fill="#0f172a">tipo incorrecto en id</text>
+<rect x="40" y="317" width="920" height="52" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="60" y="349" font-size="16" fill="#0f172a">leer_nota(id=2, extra=1)</text>
+<text x="300" y="349" font-size="16" fill="#0f172a">rechaza</text>
+<text x="450" y="349" font-size="16" fill="#0f172a">argumentos distintos del contrato</text>
+<rect x="40" y="369" width="920" height="52" fill="#fef08a" stroke="#334155" stroke-width="2"/>
+<text x="60" y="401" font-size="16" fill="#0f172a">borrar_nota(id=1)</text>
+<text x="300" y="401" font-size="16" fill="#0f172a">acepta</text>
+<text x="450" y="401" font-size="16" fill="#0f172a">pero bloqueada: modifica y exige aprobación</text>
+<rect x="40" y="421" width="920" height="52" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="60" y="453" font-size="16" fill="#0f172a">enviar_correo(a=...)</text>
+<text x="300" y="453" font-size="16" fill="#0f172a">rechaza</text>
+<text x="450" y="453" font-size="16" fill="#0f172a">herramienta desconocida</text>
+<text x="500" y="505" font-size="17" text-anchor="middle" fill="#0f172a">Aceptadas por el contrato: 3 de 7. Ejecutadas con efecto: 2; la tercera quedó retenida.</text>
+<text x="500" y="535" font-size="15" text-anchor="middle" fill="#475569">Amarillo: pasa el contrato de tipos, pero el efecto «modifica» requiere aprobación humana.</text>
+</svg>

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Grafo de dependencias del plan de nueve tareas</title>
+<desc>Nueve tareas ordenadas en siete capas. La pregunta lleva a las fuentes, de ahí salen tres lecturas en paralelo, que convergen en la extracción de afirmaciones, seguida de contraste, redacción y revisión. El camino crítico, resaltado, pasa por la lectura C y suma 180 minutos; la suma secuencial es 235.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<defs>
+<marker id="flecha" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+<path d="M 0 0 L 10 5 L 0 10 z" fill="#0f172a"/>
+</marker>
+</defs>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un plan es un grafo: dependencias, paralelismo y camino crítico</text>
+<g stroke="#0f172a" stroke-width="2.5" fill="none" marker-end="url(#flecha)">
+<line x1="130" y1="225" x2="158" y2="225"/>
+<line x1="265" y1="225" x2="293" y2="105"/>
+<line x1="265" y1="225" x2="293" y2="225"/>
+<line x1="265" y1="225" x2="293" y2="345"/>
+<line x1="400" y1="105" x2="428" y2="215"/>
+<line x1="400" y1="225" x2="428" y2="225"/>
+<line x1="400" y1="345" x2="428" y2="235"/>
+<line x1="535" y1="225" x2="563" y2="225"/>
+<line x1="670" y1="225" x2="698" y2="225"/>
+<line x1="805" y1="225" x2="833" y2="225"/>
+</g>
+<g stroke="#334155" stroke-width="2">
+<rect x="25" y="190" width="105" height="70" rx="8" fill="#fed7aa"/>
+<rect x="160" y="190" width="105" height="70" rx="8" fill="#fed7aa"/>
+<rect x="295" y="70" width="105" height="70" rx="8" fill="#bae6fd"/>
+<rect x="295" y="190" width="105" height="70" rx="8" fill="#bae6fd"/>
+<rect x="295" y="310" width="105" height="70" rx="8" fill="#fed7aa"/>
+<rect x="430" y="190" width="105" height="70" rx="8" fill="#fed7aa"/>
+<rect x="565" y="190" width="105" height="70" rx="8" fill="#fed7aa"/>
+<rect x="700" y="190" width="105" height="70" rx="8" fill="#fed7aa"/>
+<rect x="835" y="190" width="105" height="70" rx="8" fill="#fed7aa"/>
+</g>
+<g font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">
+<text x="77" y="215">T1</text><text x="212" y="215">T2</text><text x="347" y="95">T3</text><text x="347" y="215">T4</text><text x="347" y="335">T5</text><text x="482" y="215">T6</text><text x="617" y="215">T7</text><text x="752" y="215">T8</text><text x="887" y="215">T9</text>
+</g>
+<g font-size="14" text-anchor="middle" fill="#0f172a">
+<text x="77" y="236">pregunta</text><text x="77" y="254">10 min</text>
+<text x="212" y="236">fuentes</text><text x="212" y="254">20 min</text>
+<text x="347" y="116">leer A</text><text x="347" y="134">30 min</text>
+<text x="347" y="236">leer B</text><text x="347" y="254">25 min</text>
+<text x="347" y="356">leer C</text><text x="347" y="374">40 min</text>
+<text x="482" y="236">extraer</text><text x="482" y="254">20 min</text>
+<text x="617" y="236">contrastar</text><text x="617" y="254">30 min</text>
+<text x="752" y="236">redactar</text><text x="752" y="254">40 min</text>
+<text x="887" y="236">revisar</text><text x="887" y="254">20 min</text>
+</g>
+<rect x="60" y="420" width="880" height="120" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<rect x="80" y="440" width="22" height="16" fill="#fed7aa" stroke="#334155" stroke-width="1.5"/>
+<text x="112" y="454" font-size="16" fill="#0f172a">camino crítico: 10 + 20 + 40 + 20 + 30 + 40 + 20 = 180 min</text>
+<rect x="80" y="468" width="22" height="16" fill="#bae6fd" stroke="#334155" stroke-width="1.5"/>
+<text x="112" y="482" font-size="16" fill="#0f172a">tareas con holgura: leer A (10 min) y leer B (15 min)</text>
+<text x="500" y="518" font-size="16" text-anchor="middle" fill="#0f172a">Sumar todo da 235 minutos; el paralelismo y las dependencias dejan el mínimo en 180.</text>
+</svg>

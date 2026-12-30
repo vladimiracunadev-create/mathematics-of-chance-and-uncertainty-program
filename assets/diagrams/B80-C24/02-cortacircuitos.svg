@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cortacircuitos de dos estados</title>
+<desc>Dos estados. En el estado cerrado las llamadas pasan y se cuentan los fallos seguidos. Tras tres fallos seguidos se pasa al estado abierto, que rechaza cinco llamadas sin tocar el servicio. Después vuelve al estado cerrado y empieza de nuevo la cuenta. Con un servicio caído, de cien llamadas solo treinta y nueve llegan al servicio.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cortacircuitos: dejar de insistir en lo que está caído</text>
+<rect x="60" y="160" width="300" height="150" rx="12" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="210" y="205" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Cerrado</text>
+<text x="210" y="240" font-size="17" text-anchor="middle" fill="#0f172a">las llamadas pasan</text>
+<text x="210" y="270" font-size="17" text-anchor="middle" fill="#0f172a">cuenta fallos seguidos</text>
+<rect x="640" y="160" width="300" height="150" rx="12" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="790" y="205" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Abierto</text>
+<text x="790" y="240" font-size="17" text-anchor="middle" fill="#0f172a">rechaza sin llamar</text>
+<text x="790" y="270" font-size="17" text-anchor="middle" fill="#0f172a">durante 5 llamadas</text>
+<line x1="360" y1="205" x2="640" y2="205" stroke="#b91c1c" stroke-width="3"/>
+<text x="500" y="190" font-size="17" text-anchor="middle" fill="#b91c1c" font-weight="bold">3 fallos seguidos</text>
+<line x1="640" y1="270" x2="360" y2="270" stroke="#15803d" stroke-width="3"/>
+<text x="500" y="300" font-size="17" text-anchor="middle" fill="#15803d" font-weight="bold">pasan las 5 pausas</text>
+<rect x="60" y="380" width="880" height="130" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="420" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">Servicio caído, 100 llamadas pedidas</text>
+<text x="500" y="455" font-size="18" text-anchor="middle" fill="#0f172a">Sin cortacircuitos llegan 100 al servicio. Con él llegan 39 y se rechazan 61.</text>
+<text x="500" y="487" font-size="16" text-anchor="middle" fill="#475569">Los sistemas reales añaden un estado de prueba antes de cerrar del todo.</text>
+</svg>

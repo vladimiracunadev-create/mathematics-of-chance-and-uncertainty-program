@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Similitud espuria entre frases no relacionadas según la dimensión</title>
+<desc>Barras con el coseno medio entre ocho frases no relacionadas representadas por trigramas de caracteres con hash: 0,831 con 8 dimensiones, 0,628 con 32, 0,346 con 128 y 0,183 con 1024. Los máximos son 0,946, 0,753, 0,517 y 0,338.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Pocas dimensiones vuelven parecido lo que no lo es</text>
+<line x1="120" y1="440" x2="900" y2="440" stroke="#334155" stroke-width="2"/>
+<line x1="120" y1="70" x2="120" y2="440" stroke="#334155" stroke-width="2"/>
+<text x="110" y="446" font-size="14" text-anchor="end" fill="#0f172a">0</text>
+<text x="110" y="256" font-size="14" text-anchor="end" fill="#0f172a">0,5</text>
+<text x="110" y="76" font-size="14" text-anchor="end" fill="#0f172a">1</text>
+<rect x="170" y="141" width="70" height="299" fill="#2563eb"/>
+<rect x="250" y="99" width="30" height="341" fill="#93c5fd"/>
+<text x="205" y="132" font-size="15" text-anchor="middle" fill="#0f172a">0,831</text>
+<text x="265" y="90" font-size="15" text-anchor="middle" fill="#0f172a">0,946</text>
+<text x="245" y="470" font-size="16" text-anchor="middle" fill="#0f172a">8 dim.</text>
+<rect x="370" y="214" width="70" height="226" fill="#2563eb"/>
+<rect x="450" y="169" width="30" height="271" fill="#93c5fd"/>
+<text x="405" y="205" font-size="15" text-anchor="middle" fill="#0f172a">0,628</text>
+<text x="465" y="160" font-size="15" text-anchor="middle" fill="#0f172a">0,753</text>
+<text x="445" y="470" font-size="16" text-anchor="middle" fill="#0f172a">32 dim.</text>
+<rect x="570" y="315" width="70" height="125" fill="#2563eb"/>
+<rect x="650" y="254" width="30" height="186" fill="#93c5fd"/>
+<text x="605" y="306" font-size="15" text-anchor="middle" fill="#0f172a">0,346</text>
+<text x="665" y="245" font-size="15" text-anchor="middle" fill="#0f172a">0,517</text>
+<text x="645" y="470" font-size="16" text-anchor="middle" fill="#0f172a">128 dim.</text>
+<rect x="770" y="374" width="70" height="66" fill="#2563eb"/>
+<rect x="850" y="318" width="30" height="122" fill="#93c5fd"/>
+<text x="805" y="365" font-size="15" text-anchor="middle" fill="#0f172a">0,183</text>
+<text x="865" y="309" font-size="15" text-anchor="middle" fill="#0f172a">0,338</text>
+<text x="845" y="470" font-size="16" text-anchor="middle" fill="#0f172a">1024 dim.</text>
+<rect x="640" y="60" width="20" height="20" fill="#2563eb"/>
+<text x="668" y="76" font-size="15" fill="#0f172a">coseno medio (28 pares)</text>
+<rect x="640" y="86" width="20" height="20" fill="#93c5fd"/>
+<text x="668" y="102" font-size="15" fill="#0f172a">coseno máximo</text>
+<rect x="60" y="490" width="880" height="56" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="514" font-size="16" text-anchor="middle" fill="#0f172a">Ocho frases sin relación entre sí; colisiones de hash inflan el coseno cuando hay pocas casillas.</text>
+<text x="500" y="536" font-size="15" text-anchor="middle" fill="#0f172a">Incluso con 1024 dimensiones queda un parecido por letras compartidas, no por significado.</text>
+</svg>

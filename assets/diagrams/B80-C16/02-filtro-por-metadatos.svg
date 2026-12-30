@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Filtro por metadatos: qué pasajes sobreviven</title>
+<desc>Tabla de cinco pasajes con coseno, estado y fecha. El filtro exige estado vigente y fecha desde 2025. Descarta el pasaje obsoleto n1-v1, lo que es correcto, y también n4-v1, que era el más cercano en significado pero es anterior a 2025, lo que es un efecto colateral.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">El filtro acierta con la versión vieja y se lleva por delante otra</text>
+<rect x="40" y="70" width="920" height="46" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="60" y="100" font-size="17" fill="#0f172a" font-weight="bold">pasaje</text>
+<text x="200" y="100" font-size="17" fill="#0f172a" font-weight="bold">coseno</text>
+<text x="330" y="100" font-size="17" fill="#0f172a" font-weight="bold">estado</text>
+<text x="480" y="100" font-size="17" fill="#0f172a" font-weight="bold">fecha</text>
+<text x="650" y="100" font-size="17" fill="#0f172a" font-weight="bold">tras el filtro</text>
+<rect x="40" y="116" width="920" height="50" fill="#fecaca" stroke="#334155" stroke-width="1"/>
+<text x="60" y="148" font-size="17" fill="#0f172a">n4-v1</text>
+<text x="200" y="148" font-size="17" fill="#0f172a">0,956</text>
+<text x="330" y="148" font-size="17" fill="#0f172a">vigente</text>
+<text x="480" y="148" font-size="17" fill="#0f172a">2024-05-02</text>
+<text x="650" y="148" font-size="17" fill="#b91c1c" font-weight="bold">excluido: fecha anterior a 2025</text>
+<rect x="40" y="166" width="920" height="50" fill="#fecaca" stroke="#334155" stroke-width="1"/>
+<text x="60" y="198" font-size="17" fill="#0f172a">n1-v1</text>
+<text x="200" y="198" font-size="17" fill="#0f172a">0,707</text>
+<text x="330" y="198" font-size="17" fill="#0f172a">obsoleta</text>
+<text x="480" y="198" font-size="17" fill="#0f172a">2023-03-10</text>
+<text x="650" y="198" font-size="17" fill="#b91c1c" font-weight="bold">excluido: obsoleta (correcto)</text>
+<rect x="40" y="216" width="920" height="50" fill="#bbf7d0" stroke="#334155" stroke-width="1"/>
+<text x="60" y="248" font-size="17" fill="#0f172a">n1-v2</text>
+<text x="200" y="248" font-size="17" fill="#0f172a">0,707</text>
+<text x="330" y="248" font-size="17" fill="#0f172a">vigente</text>
+<text x="480" y="248" font-size="17" fill="#0f172a">2026-02-18</text>
+<text x="650" y="248" font-size="17" fill="#166534" font-weight="bold">se conserva: primero</text>
+<rect x="40" y="266" width="920" height="50" fill="#bbf7d0" stroke="#334155" stroke-width="1"/>
+<text x="60" y="298" font-size="17" fill="#0f172a">n2-v1</text>
+<text x="200" y="298" font-size="17" fill="#0f172a">0,000</text>
+<text x="330" y="298" font-size="17" fill="#0f172a">vigente</text>
+<text x="480" y="298" font-size="17" fill="#0f172a">2025-07-01</text>
+<text x="650" y="298" font-size="17" fill="#166534">se conserva, sin relación</text>
+<rect x="40" y="316" width="920" height="50" fill="#bbf7d0" stroke="#334155" stroke-width="1"/>
+<text x="60" y="348" font-size="17" fill="#0f172a">n3-v1</text>
+<text x="200" y="348" font-size="17" fill="#0f172a">0,000</text>
+<text x="330" y="348" font-size="17" fill="#0f172a">vigente</text>
+<text x="480" y="348" font-size="17" fill="#0f172a">2025-11-20</text>
+<text x="650" y="348" font-size="17" fill="#166534">se conserva, sin relación</text>
+<rect x="60" y="400" width="880" height="130" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="434" font-size="17" text-anchor="middle" fill="#0f172a">Regla del ejemplo: estado igual a vigente y fecha desde 2025-01-01.</text>
+<text x="500" y="464" font-size="16" text-anchor="middle" fill="#0f172a">Una fecha de corte es un instrumento tosco: separa por antigüedad, no por validez.</text>
+<text x="500" y="494" font-size="16" text-anchor="middle" fill="#b91c1c">Antes de filtrar, decide qué metadato expresa de verdad «ya no vale».</text>
+</svg>

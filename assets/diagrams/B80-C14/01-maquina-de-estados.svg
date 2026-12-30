@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Máquina de estados de una tarea del agente</title>
+<desc>Cinco estados: pendiente, en curso, hecho, fallido y abortado. Las siete transiciones legales son iniciar, terminar, fallar, reintentar con un máximo de dos y tres flechas de abortar desde los estados no terminales. Hecho y abortado son terminales.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<defs>
+<marker id="p" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#0f172a"/></marker>
+<marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#b91c1c"/></marker>
+</defs>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cinco estados, siete transiciones legales</text>
+<rect x="40" y="110" width="200" height="70" rx="10" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="140" y="153" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">PENDIENTE</text>
+<rect x="400" y="110" width="200" height="70" rx="10" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="500" y="153" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">EN_CURSO</text>
+<rect x="760" y="110" width="200" height="70" rx="10" fill="#bbf7d0" stroke="#334155" stroke-width="3"/>
+<text x="860" y="148" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">HECHO</text>
+<text x="860" y="170" font-size="14" text-anchor="middle" fill="#0f172a">terminal</text>
+<rect x="200" y="290" width="180" height="60" rx="10" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="290" y="327" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">FALLIDO</text>
+<rect x="40" y="430" width="920" height="70" rx="10" fill="#fecaca" stroke="#334155" stroke-width="3"/>
+<text x="500" y="462" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">ABORTADO (terminal)</text>
+<text x="500" y="486" font-size="14" text-anchor="middle" fill="#0f172a">abortar: desde PENDIENTE, EN_CURSO o FALLIDO</text>
+<line x1="240" y1="145" x2="398" y2="145" stroke="#0f172a" stroke-width="3" marker-end="url(#p)"/>
+<text x="319" y="135" font-size="16" text-anchor="middle" fill="#0f172a">iniciar</text>
+<line x1="600" y1="145" x2="758" y2="145" stroke="#0f172a" stroke-width="3" marker-end="url(#p)"/>
+<text x="679" y="135" font-size="16" text-anchor="middle" fill="#0f172a">terminar</text>
+<line x1="450" y1="182" x2="350" y2="288" stroke="#0f172a" stroke-width="3" marker-end="url(#p)"/>
+<text x="440" y="250" font-size="16" fill="#0f172a">fallar</text>
+<line x1="250" y1="288" x2="170" y2="182" stroke="#0f172a" stroke-width="3" marker-end="url(#p)"/>
+<text x="40" y="250" font-size="16" fill="#0f172a">reintentar (máx. 2)</text>
+<line x1="100" y1="182" x2="100" y2="428" stroke="#b91c1c" stroke-width="3" stroke-dasharray="8 6" marker-end="url(#r)"/>
+<line x1="520" y1="182" x2="520" y2="428" stroke="#b91c1c" stroke-width="3" stroke-dasharray="8 6" marker-end="url(#r)"/>
+<line x1="290" y1="352" x2="290" y2="428" stroke="#b91c1c" stroke-width="3" stroke-dasharray="8 6" marker-end="url(#r)"/>
+<text x="540" y="380" font-size="16" fill="#b91c1c">abortar</text>
+<text x="640" y="300" font-size="16" fill="#0f172a">Ninguna flecha sale de HECHO ni de</text>
+<text x="640" y="322" font-size="16" fill="#0f172a">ABORTADO: lo terminado no se reabre.</text>
+<text x="500" y="535" font-size="14" text-anchor="middle" fill="#0f172a">De 20 pares de estados distintos, solo 7 son transiciones legales; las otras 13 se rechazan.</text>
+</svg>

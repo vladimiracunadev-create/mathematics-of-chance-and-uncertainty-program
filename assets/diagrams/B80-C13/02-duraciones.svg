@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Duración planeada frente a duración simulada</title>
+<desc>Barras horizontales en minutos: camino crítico planeado 180, duración media simulada 212,5, suma secuencial de las medianas 235 y percentil 90 simulado 269,8. La duración media simulada supera el plan aunque cada tarea tenga el plan como mediana.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">El plan es la mediana de cada tarea, no el tiempo esperado</text>
+<line x1="320" y1="80" x2="320" y2="400" stroke="#334155" stroke-width="2"/>
+<text x="310" y="132" font-size="16" text-anchor="end" fill="#0f172a">plan (camino crítico)</text>
+<text x="310" y="212" font-size="16" text-anchor="end" fill="#0f172a">media simulada</text>
+<text x="310" y="292" font-size="16" text-anchor="end" fill="#0f172a">suma secuencial</text>
+<text x="310" y="372" font-size="16" text-anchor="end" fill="#0f172a">percentil 90 simulado</text>
+<rect x="320" y="105" width="396" height="40" fill="#16a34a"/>
+<rect x="320" y="185" width="468" height="40" fill="#f59e0b"/>
+<rect x="320" y="265" width="517" height="40" fill="#94a3b8"/>
+<rect x="320" y="345" width="594" height="40" fill="#ef4444"/>
+<text x="726" y="132" font-size="18" fill="#0f172a" font-weight="bold">180</text>
+<text x="798" y="212" font-size="18" fill="#0f172a" font-weight="bold">212,5</text>
+<text x="847" y="292" font-size="18" fill="#0f172a" font-weight="bold">235</text>
+<text x="924" y="372" font-size="18" fill="#0f172a" font-weight="bold">269,8</text>
+<rect x="60" y="440" width="880" height="100" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="472" font-size="16" text-anchor="middle" fill="#0f172a">Cada tarea tiene como mediana su duración planeada, pero la cola larga eleva la media.</text>
+<text x="500" y="498" font-size="16" text-anchor="middle" fill="#0f172a">Además, el máximo de varias ramas en paralelo siempre es mayor que cada rama sola.</text>
+<text x="500" y="524" font-size="14" text-anchor="middle" fill="#b91c1c">Escala: 2,2 píxeles por minuto; datos sintéticos con dispersión supuesta.</text>
+</svg>
